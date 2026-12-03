@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-026",
+  "type_bleo": "full_test",
+  "titre": "Peint pendant son séjour à l'asile de Saint-Rémy. Il le comptait parmi ses meilleures toiles de l'été. 🌾 #art #histoire #peinture #vangogh",
+  "musique_titre": "Einaudi: Experience",
+  "musique_url": "https://www.tiktok.com/music/einaudi-experience-6749405407854200834",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Wheat Field with Cypresses, Vincent van Gogh, 1889, The Met 1993.132, objet 436535, domaine public. Faits (Wikipédia en « Wheat Field with Cypresses », lu le 3/12) : patient volontaire à l'asile Saint-Paul-de-Mausole à Saint-Rémy de mai 1889 à mai 1890 ; la vue vers les Alpilles ; première version peinte fin juin ou début juillet 1889, probablement en plein air près du sujet (« likely ») ; lettre à Theo du 2 juillet 1889 : « a blue sky like a piece of Scotch plaid » ; il le considérait comme l'une de ses meilleures toiles de l'été ; trois versions en 1889 ; en 1993, entre au Met pour 57 millions de dollars, financés par Walter Annenberg. Coquelicots : la lettre cite « some poppies ». Accroches écartées : « IL L'A PEINT DEPUIS UN ASILE », « 57 MILLIONS POUR UN CHAMP DE BLÉ ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "88241f12",
+      "texte_overlay": "IL VIVAIT DANS UN ASILE\nET POURTANT ...",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "369fce76",
+      "texte_overlay": "Saint-Rémy-de-Provence, été 1889.\nVan Gogh est patient volontaire\nà l'asile Saint-Paul.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "8aa50e1e",
+      "texte_overlay": "Au loin, les Alpilles.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "aba34dfd",
+      "texte_overlay": "Il peint sans doute dehors,\ndevant le champ.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0eac8f08",
+      "texte_overlay": "Il écrit à son frère Theo :\ndes cyprès, des épis, des coquelicots…",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c7033322",
+      "texte_overlay": "« … un ciel bleu\ncomme un tissu écossais. »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "6cd785bf",
+      "texte_overlay": "Il en peindra trois versions.\nEn 1993, celle-ci entre au Met :\n57 millions de dollars.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "64ff9401",
+      "texte_overlay": "Champ de blé avec cyprès\nVincent van Gogh\n1889",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

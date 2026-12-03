@@ -1,0 +1,417 @@
+{
+ "post_id": "var-retrouver-4",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to become smart",
+      "again"
+     ],
+     "fr": "10/10 habitudes pour réveiller ton cerveau",
+     "texte": "10/10 навика да върнеш мозъка си във форма"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "fr": "(approuvé par la science)",
+     "texte": "(потвърдено от проучвания)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_17f636d9.jpg",
+      "boite": [
+       0,
+       166,
+       2368,
+       1594
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "use your non-dominant hand"
+     ],
+     "fr": "utilise ta [[main non dominante]]",
+     "texte": "[[познавай]], преди да учиш"
+    },
+    "T2": {
+     "en": [
+      "brush your teeth, eat, or use your phone with your",
+      "other hand for a few minutes a day"
+     ],
+     "fr": "brosse-toi les dents, mange ou prends ton tel avec [[ton autre main]] quelques minutes par jour",
+     "texte": "преди да четеш глава, опитай да отговориш на въпросите ѝ, дори ако [[нямаш идея]]"
+    },
+    "T3": {
+     "en": [
+      "your brain is forced",
+      "to build new",
+      "connections instead",
+      "of running on",
+      "autopilot"
+     ],
+     "fr": "ton cerveau doit [[créer de nouvelles connexions]] au lieu de rester en [[pilote auto]]",
+     "texte": "в проучване от 2009 г. налучкването преди верния отговор [[подобри запомнянето]]"
+    },
+    "T4": {
+     "en": [
+      "it's the easiest way to train neuroplasticity without",
+      "changing anything else about your day"
+     ],
+     "fr": "le moyen le plus simple d'[[entraîner ta neuroplasticité]] sans rien changer d'autre à ta journée",
+     "texte": "като първо сгрешиш, мозъкът ти [[се подготвя да запомни]] верния отговор"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0f4215fd.jpg",
+      "boite": [
+       0,
+       600,
+       1760,
+       1248
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read a book everyday"
+     ],
+     "fr": "lis un livre [[chaque jour]]",
+     "texte": "питай се [[защо]]"
+    },
+    "T2": {
+     "en": [
+      "neuroplasticity works both ways, doomscrolling is",
+      "rewiring your brain too, ruining your attention span"
+     ],
+     "fr": "la neuroplasticité va dans les deux sens, le doomscroll [[recâble ton cerveau]] et tue ton attention",
+     "texte": "когато научиш някакъв факт, спри и се запитай защо е така, после опитай да си отговориш"
+    },
+    "T3": {
+     "en": [
+      "books do the opposite,",
+      "they make you focus and",
+      "think for yourself again"
+     ],
+     "fr": "les livres, c'est l'inverse : tu te [[concentres]] et tu [[penses par toi-même]]",
+     "texte": "проучване от 1988 г.: въпросът „защо“ [[помага да запомниш]] фактите"
+    },
+    "T4": {
+     "en": [
+      "i used to scroll all day until i",
+      "found this which blocks my",
+      "apps until i read for 20",
+      "minutes"
+     ],
+     "fr": "[[avant je scrollais H24]], maintenant mes pauses tel, c'est [[une leçon de 5 min sur l'appli Sophia]]",
+     "texte": "днес 5 минути в [[приложението Sophia]]: защо Ренесансът започва точно в Италия. мисля за това цял ден"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "dont instantly google every",
+      "thought"
+     ],
+     "fr": "cherche pas [[direct]] chaque question",
+     "texte": "[[смесвай]] видовете задачи"
+    },
+    "T2": {
+     "en": [
+      "looking something up straight away means your",
+      "brain skips the hard part"
+     ],
+     "fr": "si tu cherches tout de suite, ton cerveau [[saute la partie difficile]]",
+     "texte": "не решавай 10 еднакви задачи подред, [[разбъркай видовете]]"
+    },
+    "T4": {
+     "en": [
+      "struggling to",
+      "remember for even",
+      "10 seconds",
+      "strengthens the",
+      "connection"
+     ],
+     "fr": "galérer à te souvenir, même 10 secondes, [[renforce la connexion]]",
+     "texte": "проучване от 2007 г.: със смесени задачи тестът седмица по-късно [[мина много по-добре]]"
+    },
+    "T8": {
+     "en": [
+      "neuroplasticity is use it or lose it, if your brain never",
+      "has to work, it gets lazy"
+     ],
+     "fr": "neuroplasticité : [[sers-t'en ou perds-la]]. un cerveau qui bosse jamais [[devient flemmard]]",
+     "texte": "докато го правиш, е по-трудно и точно затова работи: учиш се [[да избираш верния метод]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_089955dd.jpg",
+      "boite": [
+       0,
+       900,
+       1760,
+       1173
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 45,
+      "y": 224,
+      "l": 744,
+      "h": 134
+     },
+     "lignes": [
+      {
+       "x": 48,
+       "y": 224,
+       "l": 741,
+       "h": 64,
+       "base": 282
+      },
+      {
+       "x": 45,
+       "y": 300,
+       "l": 216,
+       "h": 58,
+       "base": 354
+      }
+     ],
+     "pas": 72,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 50,
+      "y": 400,
+      "l": 865,
+      "h": 89
+     },
+     "lignes": [
+      {
+       "x": 50,
+       "y": 400,
+       "l": 865,
+       "h": 41,
+       "base": 431
+      },
+      {
+       "x": 51,
+       "y": 449,
+       "l": 441,
+       "h": 40,
+       "base": 486
+      }
+     ],
+     "pas": 55,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 40,
+      "y": 553,
+      "l": 557,
+      "h": 372
+     }
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 629,
+      "y": 593,
+      "l": 343,
+      "h": 232
+     },
+     "lignes": [
+      {
+       "x": 631,
+       "y": 593,
+       "l": 225,
+       "h": 40,
+       "base": 623
+      },
+      {
+       "x": 632,
+       "y": 640,
+       "l": 340,
+       "h": 33,
+       "base": 671
+      },
+      {
+       "x": 630,
+       "y": 688,
+       "l": 205,
+       "h": 34,
+       "base": 720
+      },
+      {
+       "x": 629,
+       "y": 739,
+       "l": 289,
+       "h": 39,
+       "base": 775
+      },
+      {
+       "x": 629,
+       "y": 784,
+       "l": 203,
+       "h": 41,
+       "base": 823
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T8",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 1001,
+      "l": 924,
+      "h": 90
+     },
+     "lignes": [
+      {
+       "x": 36,
+       "y": 1001,
+       "l": 924,
+       "h": 41,
+       "base": 1040
+      },
+      {
+       "x": 36,
+       "y": 1051,
+       "l": 426,
+       "h": 40,
+       "base": 1088
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write things by hand"
+     ],
+     "fr": "écris tout [[à la main]]",
+     "texte": "запиши [[тревогите си]] преди изпит"
+    },
+    "T2": {
+     "en": [
+      "typing your notes feels faster, but your brain",
+      "barely has to work"
+     ],
+     "fr": "taper tes notes, ça va plus vite, mais [[ton cerveau bosse à peine]]",
+     "texte": "10 минути, само ти и лист, преди изпитът да започне"
+    },
+    "T3": {
+     "en": [
+      "writing by hand makes",
+      "you slow down and",
+      "process every idea",
+      "before it hits the page"
+     ],
+     "fr": "écrire à la main te force à [[ralentir et assimiler]] chaque idée avant de la poser",
+     "texte": "в проучване от 2011 г. стресираните ученици, които го направиха, [[се справиха по-добре]]"
+    },
+    "T4": {
+     "en": [
+      "it's proven to help you remember more and understand",
+      "things better than typing"
+     ],
+     "fr": "c'est [[prouvé]], tu [[retiens plus]] et tu comprends mieux qu'au clavier",
+     "texte": "когато сложиш стреса на хартия, [[освобождаваш главата си]] за истинските въпроси"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_08d5de00.jpg",
+      "boite": [
+       0,
+       22,
+       2368,
+       1716
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to juggle"
+     ],
+     "fr": "apprends à [[jongler]]",
+     "texte": "научи се да [[жонглираш]]"
+    },
+    "T2": {
+     "en": [
+      "scientists found that people who learned to juggle",
+      "grew more grey matter in just a few months"
+     ],
+     "fr": "des chercheurs ont montré qu'apprendre à jongler [[augmente la matière grise]] en quelques mois",
+     "texte": "в проучване от 2004 г. хората, учили жонглиране 3 месеца, [[имаха повече сиво вещество]]"
+    },
+    "T3": {
+     "en": [
+      "your brain physically",
+      "changes when you",
+      "learn a new skill"
+     ],
+     "fr": "ton cerveau [[change physiquement]] quand t'apprends un truc",
+     "texte": "мозъкът ти [[буквално се променя]], когато учиш ново умение"
+    },
+    "T4": {
+     "en": [
+      "and it's a fun one to",
+      "practice with friends!!"
+     ],
+     "fr": "et en plus c'est fun à faire [[entre potes]] !!",
+     "texte": "а и е забавно [[с приятели]]!!"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

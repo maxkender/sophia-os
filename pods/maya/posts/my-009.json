@@ -1,0 +1,611 @@
+{
+ "id": "my-009",
+ "format": "liste",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7709564029022293270",
+  "vues": 24900,
+  "publie_le": "2026-11-18",
+  "accroche": "séance fessiers (liste, 4 slides)"
+ },
+ "titre": {
+  "fr": "Tes fessiers ne grossiront PAS tant que tu sauteras l’activation",
+  "en": "Your glutes WON'T grow as long as you skip activation",
+  "sr": "Gluteusi ti NEĆE rasti dok god preskačeš aktivaciju",
+  "hu": "A feneked NEM fog nőni, amíg kihagyod az aktiválást",
+  "it": "I tuoi glutei NON cresceranno finché salti l’attivazione",
+  "ro": "Fesierii tăi NU vor crește cât timp sari peste activare",
+  "de": "Dein Po wird NICHT wachsen, solange du die Aktivierung auslässt"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance 💗 #seancefessier #fessiers #gymgirls",
+  "en": "save it for your next glute day 💗 #gluteworkout #glutes #gymgirls",
+  "sr": "sačuvaj za sledeći trening gluteusa 💗 #gluteusi #trening #gymgirls",
+  "hu": "mentsd el a következő fenékedzésedre 💗 #fenekedzes #farizom #gymgirls",
+  "it": "salvalo per il tuo prossimo allenamento glutei 💗 #allenamentoglutei #glutei #gymgirls",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 💗 #antrenamentfesieri #fesieri #gymgirls",
+  "de": "speicher es dir für deinen nächsten Po-Tag 💗 #potraining #glutes #gymgirls"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Full test (02/12) au format liste de sa séance fessiers (24,9 k vues, 18/11) et de ses listes « taille fine » : #1 l’activation (3 exercices), #2 la slide Calyra (une phrase neuve, l’appli qui estime les calories et les macros d’une photo, pods/CALYRA.md), #3 la séance (3 exercices et « à éviter »). Accroche neuve dans sa famille « Tes fessiers ne grossiront pas tant que… » : « tant que tu sauteras l’activation ». Illustrations générées (Seedream) ; couverture de la banque du podz (celle de my-001, au fond sombre qui garde le texte lisible), visage caché par le téléphone. 7 langues traduites à la main.",
+ "images": {
+  "images/exercices/pont-fessier-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, lying on her back on a pink mat doing a glute bridge, knees bent, feet flat, hips lifted high in a straight line from knees to shoulders, arms on the floor, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/marche-laterale-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, in a half squat with knees bent and hands together at her chest, a small pink loop band around both legs just above the knees, taking a small step sideways, front view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/hip-thrust-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a barbell hip thrust, upper back resting on a flat bench, feet flat on the floor, a padded barbell across her hips, hips lifted level with the shoulders, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/squat-bulgare-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a Bulgarian split squat holding two dumbbells, back foot resting on a flat bench behind her, front knee bent, torso slightly leaning forward, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/sdt-roumain-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a Romanian deadlift with a barbell, hips pushed back, back flat, knees slightly bent, the bar sliding down along the thighs to mid-shin, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/kickback-sol-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, on all fours on a pink mat, hands under shoulders and knees under hips, ONE leg lifted behind her with the knee bent at 90 degrees and the sole of the foot pushing up toward the ceiling, the other knee stays on the mat, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  },
+  "images/photos/couverture-salle-sombre.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "soul_2",
+   "prompt": "Realistic phone photo, mirror selfie in a modern dark gym with warm moody lighting: a young woman with long dark wavy hair holds a plain white phone in front of her face so her face is completely hidden, wearing a plain solid black sports bra with no print and loose plain black cargo pants, toned midriff, relaxed confident pose, gym machines blurred in the background. All clothing plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "trois spots du plafond effacés au pinceau, sous le texte (02/12)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-salle-sombre.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Tes fessiers ne grossiront PAS tant que tu sauteras l’activation, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your glutes WON'T grow as long as you skip activation, do this instead:"
+   },
+   "sr": {
+    "texte": "Gluteusi ti NEĆE rasti dok god preskačeš aktivaciju, radije uradi ovo:"
+   },
+   "hu": {
+    "texte": "A feneked NEM fog nőni, amíg kihagyod az aktiválást, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "I tuoi glutei NON cresceranno finché salti l’attivazione, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Fesierii tăi NU vor crește cât timp sari peste activare, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Dein Po wird NICHT wachsen, solange du die Aktivierung auslässt, mach lieber das:"
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#1",
+   "items": [
+    {
+     "image": "images/exercices/pont-fessier-illus.jpg"
+    },
+    {
+     "image": "images/exercices/marche-laterale-illus.jpg"
+    },
+    {
+     "image": "images/exercices/kickback-sol-illus.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "activation · 5 minutes avant ta séance",
+    "titre": [
+     "fessiers",
+     "ronds"
+    ],
+    "items": [
+     {
+      "nom": "Pont fessier",
+      "badge": "2 × 15 reps",
+      "note": "Serre les fessiers 2 secondes en haut"
+     },
+     {
+      "nom": "Marche latérale",
+      "badge": "2 × 12 pas / côté",
+      "note": "Élastique aux jambes, reste en demi-squat"
+     },
+     {
+      "nom": "Kickback au sol",
+      "badge": "2 × 12 reps / jambe",
+      "note": "Pousse le talon vers le plafond, sans cambrer"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "activation · 5 minutes before your workout",
+    "titre": [
+     "round",
+     "glutes"
+    ],
+    "items": [
+     {
+      "nom": "Glute bridge",
+      "badge": "2 × 15 reps",
+      "note": "Squeeze your glutes for 2 seconds at the top"
+     },
+     {
+      "nom": "Lateral band walk",
+      "badge": "2 × 12 steps / side",
+      "note": "Band around your legs, stay in a half squat"
+     },
+     {
+      "nom": "Floor kickback",
+      "badge": "2 × 12 reps / leg",
+      "note": "Push your heel toward the ceiling, don’t arch"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "aktivacija · 5 minuta pre treninga",
+    "titre": [
+     "okrugli",
+     "gluteusi"
+    ],
+    "items": [
+     {
+      "nom": "Most za gluteus",
+      "badge": "2 × 15 pon.",
+      "note": "Stegni gluteuse 2 sekunde gore"
+     },
+     {
+      "nom": "Bočni hod sa trakom",
+      "badge": "2 × 12 koraka / strana",
+      "note": "Traka oko nogu, ostani u polučučnju"
+     },
+     {
+      "nom": "Kickback na podu",
+      "badge": "2 × 12 pon. / nogu",
+      "note": "Guraj petu ka plafonu, bez uvijanja leđa"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "aktiválás · 5 perc edzés előtt",
+    "titre": [
+     "kerek",
+     "fenék"
+    ],
+    "items": [
+     {
+      "nom": "Csípőemelés",
+      "badge": "2 × 15 ism.",
+      "note": "Fent 2 másodpercig feszítsd meg a farizmod"
+     },
+     {
+      "nom": "Oldalazás gumiszalaggal",
+      "badge": "2 × 12 lépés / oldal",
+      "note": "Szalag a lábakon, maradj félguggolásban"
+     },
+     {
+      "nom": "Hátrarúgás a földön",
+      "badge": "2 × 12 ism. / láb",
+      "note": "Told a sarkad a plafon felé, ne homoríts"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "attivazione · 5 minuti prima dell’allenamento",
+    "titre": [
+     "glutei",
+     "rotondi"
+    ],
+    "items": [
+     {
+      "nom": "Ponte glutei",
+      "badge": "2 × 15 rip.",
+      "note": "Stringi i glutei 2 secondi in alto"
+     },
+     {
+      "nom": "Camminata laterale",
+      "badge": "2 × 12 passi / lato",
+      "note": "Elastico alle gambe, resta in mezzo squat"
+     },
+     {
+      "nom": "Kickback a terra",
+      "badge": "2 × 12 rip. / gamba",
+      "note": "Spingi il tallone verso il soffitto, senza inarcare"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "activare · 5 minute înainte de antrenament",
+    "titre": [
+     "fesieri",
+     "rotunzi"
+    ],
+    "items": [
+     {
+      "nom": "Pod fesier",
+      "badge": "2 × 15 rep.",
+      "note": "Strânge fesierii 2 secunde sus"
+     },
+     {
+      "nom": "Pași laterali cu bandă",
+      "badge": "2 × 12 pași / parte",
+      "note": "Banda pe picioare, rămâi în semi-genuflexiune"
+     },
+     {
+      "nom": "Kickback pe sol",
+      "badge": "2 × 12 rep. / picior",
+      "note": "Împinge călcâiul spre tavan, fără să arcuiești spatele"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Aktivierung · 5 Minuten vor dem Training",
+    "titre": [
+     "runder",
+     "po"
+    ],
+    "items": [
+     {
+      "nom": "Glute Bridge",
+      "badge": "2 × 15 Wdh.",
+      "note": "Oben 2 Sekunden den Po anspannen"
+     },
+     {
+      "nom": "Seitwärtsgehen mit Band",
+      "badge": "2 × 12 Schritte / Seite",
+      "note": "Band um die Beine, bleib in der halben Kniebeuge"
+     },
+     {
+      "nom": "Kickback am Boden",
+      "badge": "2 × 12 Wdh. / Bein",
+      "note": "Ferse Richtung Decke, kein Hohlkreuz"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "marque": "#2",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Tes fessiers se construisent à la salle et dans ton assiette : des protéines à chaque repas, sans te priver. Avant de manger, je prends mon assiette en photo sur **l’appli Calyra** : elle m’estime les calories et les macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Your glutes are built at the gym and on your plate: protein at every meal, without depriving yourself. Before I eat, I snap my plate on **the Calyra app**: it estimates the calories and macros for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Gluteusi se grade u teretani i na tanjiru: proteini u svakom obroku, bez odricanja. Pre jela slikam tanjir u **aplikaciji Calyra**: ona mi proceni kalorije i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A feneked az edzőteremben és a tányérodon épül: fehérje minden étkezésnél, lemondás nélkül. Evés előtt lefotózom a tányérom a **Calyra alkalmazásban**, és megbecsüli a kalóriákat és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "I glutei si costruiscono in palestra e nel piatto: proteine a ogni pasto, senza privarti di nulla. Prima di mangiare fotografo il piatto con **l’app Calyra**: mi stima calorie e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Fesierii se construiesc la sală și în farfurie: proteine la fiecare masă, fără să te privezi. Înainte să mănânc, îmi fotografiez farfuria în **aplicația Calyra**: îmi estimează caloriile și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Dein Po entsteht im Gym und auf deinem Teller: Protein zu jeder Mahlzeit, ohne Verzicht. Vor dem Essen fotografiere ich meinen Teller in der **Calyra-App**: Sie schätzt mir die Kalorien und Makros.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#3",
+   "items": [
+    {
+     "image": "images/exercices/hip-thrust-illus.jpg"
+    },
+    {
+     "image": "images/exercices/squat-bulgare-illus.jpg"
+    },
+    {
+     "image": "images/exercices/sdt-roumain-illus.jpg"
+    },
+    {
+     "eviter": true
+    }
+   ],
+   "fr": {
+    "sous_titre": "séance · une fois réveillés",
+    "titre": [
+     "fessiers",
+     "ronds"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 reps",
+      "note": "Menton rentré, pousse le bassin jusqu’en haut"
+     },
+     {
+      "nom": "Squat bulgare",
+      "badge": "3 × 10 reps / jambe",
+      "note": "Buste légèrement penché vers l’avant"
+     },
+     {
+      "nom": "Soulevé de terre roumain",
+      "badge": "3 × 10 reps",
+      "note": "Hanches en arrière, dos bien plat"
+     },
+     {
+      "nom": "À éviter",
+      "badge": "charger lourd à froid",
+      "note": "Commence toujours par l’activation"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "workout · once they’re awake",
+    "titre": [
+     "round",
+     "glutes"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 reps",
+      "note": "Chin tucked, push your hips all the way up"
+     },
+     {
+      "nom": "Bulgarian split squat",
+      "badge": "3 × 10 reps / leg",
+      "note": "Lean your torso slightly forward"
+     },
+     {
+      "nom": "Romanian deadlift",
+      "badge": "3 × 10 reps",
+      "note": "Hips back, flat back"
+     },
+     {
+      "nom": "Avoid",
+      "badge": "lifting heavy cold",
+      "note": "Always start with activation"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "trening · kad su probuđeni",
+    "titre": [
+     "okrugli",
+     "gluteusi"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 pon.",
+      "note": "Brada uvučena, kukove gurni skroz gore"
+     },
+     {
+      "nom": "Bugarski čučanj",
+      "badge": "3 × 10 pon. / nogu",
+      "note": "Trup blago nagnut napred"
+     },
+     {
+      "nom": "Rumunsko mrtvo dizanje",
+      "badge": "3 × 10 pon.",
+      "note": "Kukovi unazad, ravna leđa"
+     },
+     {
+      "nom": "Izbegavaj",
+      "badge": "teško dizanje bez zagrevanja",
+      "note": "Uvek počni aktivacijom"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "edzés · ha már ébren vannak",
+    "titre": [
+     "kerek",
+     "fenék"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 ism.",
+      "note": "Állad behúzva, a csípőd told fel teljesen"
+     },
+     {
+      "nom": "Bolgár guggolás",
+      "badge": "3 × 10 ism. / láb",
+      "note": "Törzs kicsit előredöntve"
+     },
+     {
+      "nom": "Román felhúzás",
+      "badge": "3 × 10 ism.",
+      "note": "Csípő hátra, egyenes hát"
+     },
+     {
+      "nom": "Kerüld",
+      "badge": "nehéz súly bemelegítés nélkül",
+      "note": "Mindig aktiválással kezdj"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "allenamento · una volta svegli",
+    "titre": [
+     "glutei",
+     "rotondi"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 rip.",
+      "note": "Mento in dentro, spingi il bacino fino in alto"
+     },
+     {
+      "nom": "Squat bulgaro",
+      "badge": "3 × 10 rip. / gamba",
+      "note": "Busto leggermente in avanti"
+     },
+     {
+      "nom": "Stacco rumeno",
+      "badge": "3 × 10 rip.",
+      "note": "Anche indietro, schiena piatta"
+     },
+     {
+      "nom": "Da evitare",
+      "badge": "carichi pesanti a freddo",
+      "note": "Inizia sempre con l’attivazione"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "antrenament · după ce s-au trezit",
+    "titre": [
+     "fesieri",
+     "rotunzi"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 8-10 rep.",
+      "note": "Bărbia în piept, împinge bazinul până sus"
+     },
+     {
+      "nom": "Genuflexiuni bulgărești",
+      "badge": "3 × 10 rep. / picior",
+      "note": "Bustul ușor aplecat în față"
+     },
+     {
+      "nom": "Îndreptări românești",
+      "badge": "3 × 10 rep.",
+      "note": "Șoldurile în spate, spatele drept"
+     },
+     {
+      "nom": "De evitat",
+      "badge": "greutăți mari la rece",
+      "note": "Începe mereu cu activarea"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Training · wenn er wach ist",
+    "titre": [
+     "runder",
+     "po"
+    ],
+    "items": [
+     {
+      "nom": "Hip Thrust",
+      "badge": "4 × 8-10 Wdh.",
+      "note": "Kinn eingezogen, Hüfte ganz nach oben"
+     },
+     {
+      "nom": "Bulgarische Kniebeuge",
+      "badge": "3 × 10 Wdh. / Bein",
+      "note": "Oberkörper leicht nach vorn"
+     },
+     {
+      "nom": "Rumänisches Kreuzheben",
+      "badge": "3 × 10 Wdh.",
+      "note": "Hüfte nach hinten, Rücken gerade"
+     },
+     {
+      "nom": "Vermeiden",
+      "badge": "schwer und kalt starten",
+      "note": "Fang immer mit der Aktivierung an"
+     }
+    ]
+   }
+  }
+ ]
+}

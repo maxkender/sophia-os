@@ -1,0 +1,463 @@
+{
+ "id": "pa-005",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7456138891255500054",
+  "vues": 118700,
+  "publie_le": "2025-01-04",
+  "accroche": "Meilleurs exos biceps >>>>"
+ },
+ "titre": {
+  "fr": "Tu veux des bras plus toniques ?",
+  "en": "Want more toned arms?",
+  "hu": "Szeretnél feszesebb karokat?",
+  "sr": "Želiš zategnutije ruke?",
+  "it": "Vuoi braccia più toniche?",
+  "ro": "Vrei brațe mai tonifiate?",
+  "pt-BR": "Quer braços mais definidos?"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance bras 💪\n\n#muscu #biceps #salledesport #musculationfemme #pourtoi",
+  "en": "save it for your next arm day 💪\n\n#armworkout #biceps #gymgirl #gym #fyp",
+  "hu": "mentsd el a következő karedzésedre 💪\n\n#karedzés #bicepsz #edzőterem #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening ruku 💪\n\n#ruke #biceps #teretana #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento braccia 💪\n\n#braccia #bicipiti #palestra #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de brațe 💪\n\n#brate #biceps #sala #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de braço 💪\n\n#braco #biceps #academia #fitness #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7200104443256376070"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, au format de sa couverture du 27/01 (« Tu veux… ? Alors essaye ça >>> »), « Tu veux des bras plus toniques ? », sur SA séance biceps (« Meilleurs exos biceps >>>> », 118,7 k vues, 04/01/2025). SANS IA : sa couverture et 3 de ses 4 exercices au pixel près (images/source/7456138891255500054) ; sa 5e slide (« Curl prise marteau haltères ») est laissée : son texte mord les cheveux du dessin, l’effacer l’abîmerait. Ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée. Page Calyra ajoutée en 4e (« Et tes repas ? ») : des bras plus toniques, c’est du muscle, qui a besoin de protéines ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7456138891255500054/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456138891255500054",
+   "slide": 1
+  },
+  "images/source/7456138891255500054/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456138891255500054",
+   "slide": 2
+  },
+  "images/source/7456138891255500054/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456138891255500054",
+   "slide": 3
+  },
+  "images/source/7456138891255500054/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456138891255500054",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7456138891255500054/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      86,
+      1070,
+      908,
+      88
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      70,
+      915,
+      940,
+      160
+     ],
+     "taille": 63
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      130,
+      1080,
+      820,
+      66
+     ],
+     "taille": 55
+    }
+   ],
+   "fr": {
+    "q": "Tu veux des bras\nplus toniques ?",
+    "a": "Alors essaye ça >>>"
+   },
+   "en": {
+    "q": "Want more toned arms?",
+    "a": "Then try this >>>"
+   },
+   "hu": {
+    "q": "Szeretnél feszesebb karokat?",
+    "a": "Akkor próbáld ki ezt >>>"
+   },
+   "sr": {
+    "q": "Želiš zategnutije ruke?",
+    "a": "Onda probaj ovo >>>"
+   },
+   "it": {
+    "q": "Vuoi braccia più toniche?",
+    "a": "Allora prova questo >>>"
+   },
+   "ro": {
+    "q": "Vrei brațe mai tonifiate?",
+    "a": "Atunci încearcă asta >>>"
+   },
+   "pt-BR": {
+    "q": "Quer braços mais definidos?",
+    "a": "Então tenta isso >>>"
+   }
+  },
+  {
+   "image": "images/source/7456138891255500054/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      476,
+      924,
+      78
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Curl haltère incliné"
+   },
+   "en": {
+    "t": "Incline dumbbell curl"
+   },
+   "hu": {
+    "t": "Ferde padon bicepszhajlítás"
+   },
+   "sr": {
+    "t": "Pregib na kosoj klupi"
+   },
+   "it": {
+    "t": "Curl su panca inclinata"
+   },
+   "ro": {
+    "t": "Flexii pe bancă înclinată"
+   },
+   "pt-BR": {
+    "t": "Rosca inclinada com halteres"
+   }
+  },
+  {
+   "image": "images/source/7456138891255500054/3.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      388,
+      562,
+      108,
+      12
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      500,
+      918,
+      72
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Curl pupitre barre EZ"
+   },
+   "en": {
+    "t": "EZ-bar preacher curl"
+   },
+   "hu": {
+    "t": "Scott-padozás EZ rúddal"
+   },
+   "sr": {
+    "t": "Skot pregib sa EZ šipkom"
+   },
+   "it": {
+    "t": "Curl alla panca Scott con EZ"
+   },
+   "ro": {
+    "t": "Flexii la pupitru cu bara EZ"
+   },
+   "pt-BR": {
+    "t": "Rosca Scott com barra W"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et tes repas ?",
+    "c": "des bras plus toniques, c’est du muscle, et le muscle a besoin de protéines : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And your meals?",
+    "c": "toned arms are muscle, and muscle needs protein: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És az étkezéseid?",
+    "c": "a feszes kar izom, az izomnak pedig fehérje kell: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A tvoji obroci?",
+    "c": "zategnute ruke su mišići, a mišićima trebaju proteini: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E i tuoi pasti?",
+    "c": "braccia toniche sono muscoli, e i muscoli hanno bisogno di proteine: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Dar mesele tale?",
+    "c": "brațele tonifiate înseamnă mușchi, iar mușchii au nevoie de proteine: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E as suas refeições?",
+    "c": "braços definidos são músculo, e músculo precisa de proteína: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7456138891255500054/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      464,
+      920,
+      86
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Waiter curl"
+   },
+   "en": {
+    "t": "Waiter curl"
+   },
+   "hu": {
+    "t": "Waiter curl"
+   },
+   "sr": {
+    "t": "Waiter curl"
+   },
+   "it": {
+    "t": "Waiter curl"
+   },
+   "ro": {
+    "t": "Waiter curl"
+   },
+   "pt-BR": {
+    "t": "Rosca garçom"
+   }
+  }
+ ]
+}

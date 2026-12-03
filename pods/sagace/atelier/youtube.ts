@@ -369,7 +369,7 @@ export function dateAppli(date: string, langue = "en"): string {
     const mot = { "g.": un ? "gada" : "gadiem", "mēn.": un ? "mēneša" : "mēnešiem", "ned.": un ? "nedēļas" : "nedēļām", "d.": un ? "dienas" : "dienām", "st.": un ? "stundas" : "stundām", "min.": un ? "minūtes" : "minūtēm" }[lv[2]];
     return `pirms ${k} ${mot}`;
   }
-  const sv = date.match(/^för (\d+)\s*(år|mån\.|v\.|veckor|vecka|d\.|dagar|dag|tim\.|min\.)\s+sen$/);
+  const sv = date.match(/^för (\d+)\s*(år|mån\.|v\.|veckor|vecka|d\.|dagar|dag|tim\.|min\.)\s+(?:sen|sedan)$/);
   if (langue === "sv" && sv) {
     const un = sv[1] === "1";
     const mot = { år: "år", "mån.": un ? "månad" : "månader", "v.": un ? "vecka" : "veckor", veckor: "veckor", vecka: "vecka", "d.": un ? "dag" : "dagar", dagar: "dagar", dag: "dag", "tim.": un ? "timme" : "timmar", "min.": un ? "minut" : "minuter" }[sv[2]];

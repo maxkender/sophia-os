@@ -1189,9 +1189,8 @@ async function nudgeJeudiRuul(db: Db, lundi: string, comptes: string[], simuler:
       bilan.deja++;
       continue;
     }
-    const { data: compte } = await db.from("comptes").select("pays").eq("id", n.compte_id).maybeSingle();
-    const { data: lg } = await db.rpc("parrainage_langue_pays", { p_pays: compte?.pays ?? null });
-    const langue = typeof lg === "string" ? lg : null;
+    // 2/12 (0913) : la langue du posteur, pas celle du compte.
+    const langue = await langueDuPosteur(db, n.poster_id);
     const texte = await traduire(n.texte_en, langue);
     if (simuler) {
       if (bilan.exemples.length < 3) bilan.exemples.push({ langue, texte });
@@ -1274,9 +1273,13 @@ async function envoyerDoublement(db: Db, o: { poster: string; canal: string; cle
   return { canaux, erreur: erreurs.length ? erreurs.join(" ; ") : null };
 }
 
-async function langueDuPays(db: Db, pays: string | null): Promise<string | null> {
-  const { data } = await db.rpc("parrainage_langue_pays", { p_pays: pays });
-  return typeof data === "string" ? data : null;
+/**
+ * 2/12 (0913) : la langue du POSTEUR (le pays où il vit : email_langue_poster), jamais celle de son compte TikTok
+ * (un posteur au Kenya sur un compte hongrois recevait « Your 2 accounts » en hongrois). Illisible : anglais.
+ */
+async function langueDuPosteur(db: Db, posterId: string): Promise<string | null> {
+  const { data } = await db.rpc("email_langue_poster", { p_poster: posterId });
+  return typeof data === "string" && data.trim() ? data.trim() : null;
 }
 
 /** 21/11 (Max) : les propositions de 2e compte à envoyer (OUI de Max le jeudi, jamais envoyées). */
@@ -1287,7 +1290,7 @@ async function doublesOffres(db: Db, simuler: boolean) {
   if (error) throw new Error(error.message);
   const bilan = { envoyees: 0, erreurs: [] as string[], exemples: [] as { langue: string | null; canal: string; texte_en: string; texte: string }[] };
   for (const o of (data ?? []) as { id: string; poster_id: string; prenom: string | null; canal_paie: string; pays: string | null; handle: string | null; label: string | null; lundi: string; tarif: number | null }[]) {
-    const langue = await langueDuPays(db, o.pays);
+    const langue = await langueDuPosteur(db, o.poster_id);
     const canal = o.canal_paie === "ruul" ? "ruul" : "upwork";
     const en = texteOffreDouble({ prenom: o.prenom, handle: o.handle, tarif: o.tarif === null ? null : Number(o.tarif), lundi: o.lundi, canal });
     const texte = await traduireSoigne(en, langue);
@@ -1313,7 +1316,7 @@ async function doublesDemarrages(db: Db, simuler: boolean) {
   if (error) throw new Error(error.message);
   const bilan = { envoyes: 0, erreurs: [] as string[], exemples: [] as { langue: string | null; texte: string }[] };
   for (const o of (data ?? []) as { id: string; poster_id: string; canal_paie: string; pays: string | null; handle1: string | null; handle2: string | null; lundi: string; tarif: number | null }[]) {
-    const langue = await langueDuPays(db, o.pays);
+    const langue = await langueDuPosteur(db, o.poster_id);
     const en = texteDemarrageDouble({ handle1: o.handle1, handle2: o.handle2, tarif: o.tarif === null ? null : Number(o.tarif), lundi: o.lundi, canal: o.canal_paie });
     const texte = await traduireSoigne(en, langue);
     if (simuler) {
@@ -1572,8 +1575,8 @@ async function appliquerRegles(
     fixe(TEXTES.lien_post, "lien_post");
     plan.incident = { cle: "lien_post", titre: "Liens de posts impossibles à ajouter", groupe_seul: true };
   } else if (cas === "upwork_demande") {
-    // 21/11 (Max) : pays refusé par Ruul → Upwork sans discuter ; 1re demande → une réponse (pas de frais, payé chaque
-    // lundi, 5 minutes, sa prochaine étape) ; 2e demande → exception Upwork, sans discuter.
+    // 21/11 (Max) : pays refusé par Ruul → Upwork sans discuter ; 1re demande → une réponse (pas de frais, même tarif
+    // par semaine, 5 minutes, sa prochaine étape) ; 2e demande → exception Upwork, sans discuter.
     const avant = o.poster ? await tentativesRuul(db, o.poster, "upwork_demande") : 0;
     const refuse = o.poster ? await paysRuulRefuse(db, o.poster) : false;
     if (decisionUpwork({ paysRefuse: refuse, demandesAvant: avant }) === "exception") {
@@ -1703,7 +1706,10 @@ async function appliquerRegles(
         // 21/11 (Max) : demande claire = fin immédiate : le message de fin (avec la dernière semaine si elle est due),
         // puis l'arrêt (arrets) : posteur et comptes désactivés, Slack, relances coupées, contrat fermé après la paie.
         const due = s.a_payer.length > 0 || (o.etat.posts_semaine?.publies ?? 0) > 0;
-        const en = TEXTE_FIN_IMMEDIAT + (due ? ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.` : "");
+        // 02/12 (Max) : Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement) : « with your next payment ».
+        const en = TEXTE_FIN_IMMEDIAT + (!due ? "" : o.etat.canal_paie === "ruul"
+          ? " Your last validated weeks will of course be paid via Ruul with your next payment."
+          : ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.`);
         fixe(en, "arret");
         plan.cas = "arret";
         plan.arret_immediat = { en };

@@ -11,7 +11,7 @@ Deno.test("relance KYC : adaptée à ce qui manque, avec l'email exact", () => {
   for (const m of ["inscription", "identite", "banque", "identite_refusee"] as const) {
     const t = texteKyc(m, "a@b.zz");
     assertStringIncludes(t, "\"It's done\"");
-    assertStringIncludes(t, "this week can't be paid");
+    assertStringIncludes(t, "we can't send your payments");
     assert(!/\b(bot|automatic|AI)\b/i.test(t));
   }
   assert(estManque("banque") && !estManque("autre"));

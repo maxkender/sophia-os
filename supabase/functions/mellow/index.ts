@@ -193,11 +193,14 @@ Deno.serve(async (request) => {
       case "sync":
         return json(await sync());
       case "payer": {
-        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut")
+        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at")
           .in("statut", ["a_creer", "creee"]);
         if (Array.isArray(corps.cles)) q = q.in("cle", corps.cles.map(String));
-        const { data: lignes, error } = await q.limit(1000);
+        const { data: brutes, error } = await q.limit(1000);
         if (error) throw new Error(error.message);
+        // Une ligne « à vérifier » (plafond, calcul, bonus à valider) ne part qu'une fois validée par Max.
+        const lignes = (brutes ?? []).filter((l: { a_verifier?: string[] | null; valide_at?: string | null }) =>
+          !(l.a_verifier?.length) || l.valide_at);
         const executer = corps.executer === true;
         if (executer) {
           const solde = await lire<{ balanceAmount?: number }>("/customer/balance");

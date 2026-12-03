@@ -1,0 +1,1905 @@
+{
+ "id": "mx-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7712543629239160086",
+  "vues": 148200,
+  "publie_le": "2026-11-26",
+  "accroche": "HOW CARDIO CHANGES YOUR FACE (More isn't better)"
+ },
+ "papier": "images/source/7712543629239160086/papier.jpg",
+ "titre": {
+  "en": "How cardio changes your face",
+  "hu": "Mit tesz a kardió az arcoddal",
+  "sr": "Kako kardio menja tvoje lice",
+  "it": "Come il cardio cambia il tuo viso",
+  "pt-BR": "Como o cardio muda seu rosto",
+  "tr": "Kardiyo yüzünü nasıl değiştirir",
+  "de": "Wie Cardio dein Gesicht verändert"
+ },
+ "legendes": {
+  "en": "More isn't better 🏃 #cardio #running #glowup #fitness #selfimprovement",
+  "hu": "A több nem jobb 🏃 #kardio #futas #glowup #fitnesz #onfejlesztes",
+  "sr": "Više nije bolje 🏃 #kardio #trcanje #glowup #fitnes #samorazvoj",
+  "it": "Di più non è meglio 🏃 #cardio #corsa #glowup #fitness #crescitapersonale",
+  "pt-BR": "Mais não é melhor 🏃 #cardio #corrida #glowup #fitness #autocuidado",
+  "tr": "Fazlası daha iyi değil 🏃 #kardiyo #koşu #glowup #fitness #kişiselgelişim",
+  "de": "Mehr ist nicht besser 🏃 #cardio #laufen #glowup #fitness #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7683837782476720929"
+ },
+ "notes": "Son post du 26/11 (148,2 k vues), 5 slides : couverture, WRONG | RIGHT, CARDIO DONE WRONG, CARDIO DONE RIGHT, fin. Il n'a pas de slide d'appli : le point Calyra est AJOUTÉ en 5e (avant sa fin), sur son papier recomposé, dans le gabarit de sa slide 4 (« CARDIO NEEDS / FUEL », deux points, sa flèche reprise de la slide 4), la vraie capture de l'appli à gauche, SANS logo ni nom de l'appli (efface en tête de capture). Ses textes effacés au papier (npm run papier) ; « THEMODERNMAN » et ses @ effacés ; ses marques retouchées : Technogym (tapis, couverture), virgules Nike (chaussure et chaussette de la couverture, chaussures et chrono de la slide 3).",
+ "images": {
+  "images/source/7712543629239160086/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7712543629239160086",
+   "slide": 1
+  },
+  "images/source/7712543629239160086/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7712543629239160086",
+   "slide": 2
+  },
+  "images/source/7712543629239160086/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7712543629239160086",
+   "slide": 3
+  },
+  "images/source/7712543629239160086/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7712543629239160086",
+   "slide": 4
+  },
+  "images/source/7712543629239160086/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7712543629239160086",
+   "slide": 5
+  },
+  "images/source/7712543629239160086/papier.jpg": {
+   "source": "son papier, recomposé de ses 5 slides sans texte (npm run papier, sans IA)",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7712543629239160086",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712543629239160086/1.jpg",
+   "zones": [
+    {
+     "id": "e_hl",
+     "type": "efface",
+     "box": [
+      86,
+      157,
+      234,
+      72
+     ]
+    },
+    {
+     "id": "e_hr",
+     "type": "efface",
+     "box": [
+      673,
+      157,
+      297,
+      40
+     ]
+    },
+    {
+     "id": "e_t",
+     "type": "efface",
+     "box": [
+      135,
+      265,
+      845,
+      525
+     ]
+    },
+    {
+     "id": "e_s",
+     "type": "efface",
+     "box": [
+      315,
+      828,
+      520,
+      70
+     ]
+    },
+    {
+     "id": "e_wm",
+     "type": "efface",
+     "box": [
+      148,
+      1466,
+      240,
+      42
+     ]
+    },
+    {
+     "id": "m_tg",
+     "type": "masque",
+     "box": [
+      342,
+      1801,
+      62,
+      25
+     ],
+     "teinte": "clair",
+     "seuil": 120
+    },
+    {
+     "id": "m_tg2",
+     "type": "masque",
+     "box": [
+      804,
+      1352,
+      38,
+      17
+     ],
+     "teinte": "clair",
+     "seuil": 110
+    },
+    {
+     "id": "m_sw",
+     "type": "masque",
+     "box": [
+      535,
+      1713,
+      54,
+      25
+     ],
+     "teinte": "clair",
+     "seuil": 130,
+     "contour": [
+      536,
+      1721,
+      547,
+      1737,
+      587,
+      1737,
+      588,
+      1716,
+      568,
+      1714,
+      566,
+      1724,
+      552,
+      1723
+     ]
+    },
+    {
+     "id": "m_ch",
+     "type": "masque",
+     "box": [
+      376,
+      1578,
+      18,
+      28
+     ],
+     "teinte": "sombre",
+     "seuil": 150
+    },
+    {
+     "id": "m_stl",
+     "type": "masque",
+     "box": [
+      488,
+      1816,
+      282,
+      44
+     ],
+     "teinte": "clair",
+     "seuil": 200
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      110,
+      268,
+      860,
+      515
+     ],
+     "taille": 163,
+     "espace": 0.054,
+     "pas": 1.18,
+     "lignes": 3,
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      183,
+      836,
+      780,
+      56
+     ],
+     "lignes": 1
+    },
+    {
+     "id": "stl",
+     "type": "blanc",
+     "box": [
+      420,
+      1822,
+      414,
+      40
+     ],
+     "valign": "haut"
+    }
+   ],
+   "en": {
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "t": "HOW *CARDIO*\nCHANGES YOUR\nFACE",
+    "s": "(More isn't better)",
+    "stl": "slide to learn"
+   },
+   "hu": {
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "t": "MIT TESZ A *KARDIÓ* AZ ARCODDAL",
+    "s": "(A több nem jobb)",
+    "stl": "lapozz tovább"
+   },
+   "sr": {
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "t": "KAKO *KARDIO* MENJA TVOJE LICE",
+    "s": "(Više nije bolje)",
+    "stl": "prevuci dalje"
+   },
+   "it": {
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "t": "COME IL *CARDIO* CAMBIA IL TUO VISO",
+    "s": "(Di più non è meglio)",
+    "stl": "scorri per scoprire"
+   },
+   "pt-BR": {
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "t": "COMO O *CARDIO* MUDA SEU ROSTO",
+    "s": "(Mais não é melhor)",
+    "stl": "arraste para aprender"
+   },
+   "tr": {
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "t": "*KARDİYO* YÜZÜNÜ NASIL DEĞİŞTİRİR",
+    "s": "(Fazlası daha iyi değil)",
+    "stl": "öğrenmek için kaydır"
+   },
+   "de": {
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "t": "WIE *CARDIO* DEIN GESICHT VERÄNDERT",
+    "s": "(Mehr ist nicht besser)",
+    "stl": "wisch weiter"
+   }
+  },
+  {
+   "image": "images/source/7712543629239160086/2.jpg",
+   "zones": [
+    {
+     "id": "e_hl",
+     "type": "efface",
+     "box": [
+      86,
+      157,
+      234,
+      72
+     ]
+    },
+    {
+     "id": "e_hr",
+     "type": "efface",
+     "box": [
+      673,
+      157,
+      297,
+      40
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      372,
+      1704,
+      330,
+      50
+     ]
+    },
+    {
+     "id": "e_w",
+     "type": "efface",
+     "box": [
+      28,
+      384,
+      452,
+      154
+     ]
+    },
+    {
+     "id": "e_r",
+     "type": "efface",
+     "box": [
+      572,
+      384,
+      380,
+      154
+     ]
+    },
+    {
+     "id": "e_c1",
+     "type": "efface",
+     "box": [
+      160,
+      1432,
+      242,
+      56
+     ]
+    },
+    {
+     "id": "e_c2",
+     "type": "efface",
+     "box": [
+      682,
+      1431,
+      258,
+      66
+     ]
+    },
+    {
+     "id": "e_f",
+     "type": "efface",
+     "box": [
+      292,
+      1532,
+      372,
+      58
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      396,
+      470,
+      135
+     ],
+     "taille": 186,
+     "espace": 0.043,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      585,
+      396,
+      455,
+      135
+     ],
+     "taille": 186,
+     "espace": 0.043,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "c1",
+     "type": "intertitre",
+     "box": [
+      50,
+      1444,
+      450,
+      50
+     ],
+     "taille": 44,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "rouge"
+    },
+    {
+     "id": "c2",
+     "type": "intertitre",
+     "box": [
+      580,
+      1443,
+      450,
+      50
+     ],
+     "taille": 44,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1545,
+      594,
+      40
+     ],
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "w": "WRONG",
+    "r": "RIGHT",
+    "c1": "Too much.",
+    "c2": "Right dose.",
+    "f": "SLIDE FOR WHY"
+   },
+   "hu": {
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "w": "ROSSZ",
+    "r": "JÓ",
+    "c1": "Túl sok.",
+    "c2": "Épp elég.",
+    "f": "LAPOZZ A MIÉRTÉRT"
+   },
+   "sr": {
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "w": "POGREŠNO",
+    "r": "ISPRAVNO",
+    "c1": "Previše.",
+    "c2": "Prava doza.",
+    "f": "PREVUCI ZA OBJAŠNJENJE"
+   },
+   "it": {
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "w": "SBAGLIATO",
+    "r": "GIUSTO",
+    "c1": "Troppo.",
+    "c2": "La dose giusta.",
+    "f": "SCORRI PER IL PERCHÉ"
+   },
+   "pt-BR": {
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "w": "ERRADO",
+    "r": "CERTO",
+    "c1": "Demais.",
+    "c2": "Na dose certa.",
+    "f": "ARRASTE PARA ENTENDER"
+   },
+   "tr": {
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "w": "YANLIŞ",
+    "r": "DOĞRU",
+    "c1": "Fazla.",
+    "c2": "Doğru doz.",
+    "f": "NEDENİ İÇİN KAYDIR"
+   },
+   "de": {
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "w": "FALSCH",
+    "r": "RICHTIG",
+    "c1": "Zu viel.",
+    "c2": "Richtige Dosis.",
+    "f": "WISCH FÜR DAS WARUM"
+   }
+  },
+  {
+   "image": "images/source/7712543629239160086/3.jpg",
+   "zones": [
+    {
+     "id": "e_hl",
+     "type": "efface",
+     "box": [
+      86,
+      157,
+      234,
+      72
+     ]
+    },
+    {
+     "id": "e_hr",
+     "type": "efface",
+     "box": [
+      673,
+      157,
+      297,
+      40
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      372,
+      1704,
+      330,
+      50
+     ]
+    },
+    {
+     "id": "e_i",
+     "type": "efface",
+     "box": [
+      358,
+      640,
+      662,
+      845
+     ]
+    },
+    {
+     "id": "e_f",
+     "type": "efface",
+     "box": [
+      146,
+      1590,
+      615,
+      60
+     ]
+    },
+    {
+     "id": "m_sw",
+     "type": "masque",
+     "box": [
+      216,
+      705,
+      66,
+      57
+     ],
+     "teinte": "clair",
+     "seuil": 120,
+     "contour": [
+      216,
+      734,
+      220,
+      758,
+      233,
+      760,
+      255,
+      747,
+      280,
+      722,
+      280,
+      706,
+      266,
+      707,
+      240,
+      729,
+      222,
+      727
+     ]
+    },
+    {
+     "id": "m_n1",
+     "type": "masque",
+     "box": [
+      214,
+      681,
+      22,
+      22
+     ],
+     "teinte": "clair",
+     "seuil": 110
+    },
+    {
+     "id": "m_n2",
+     "type": "masque",
+     "box": [
+      176,
+      666,
+      22,
+      20
+     ],
+     "teinte": "clair",
+     "seuil": 110,
+     "contour": [
+      175,
+      674,
+      180,
+      669,
+      190,
+      667,
+      197,
+      671,
+      199,
+      687,
+      176,
+      687
+     ]
+    },
+    {
+     "id": "m_az",
+     "type": "masque",
+     "box": [
+      192,
+      778,
+      24,
+      10
+     ],
+     "teinte": "sombre",
+     "seuil": 170
+    },
+    {
+     "id": "m_ch",
+     "type": "masque",
+     "box": [
+      297,
+      782,
+      22,
+      12
+     ],
+     "teinte": "clair",
+     "seuil": 140
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "e_t1",
+     "type": "efface",
+     "box": [
+      210,
+      273,
+      668,
+      136
+     ]
+    },
+    {
+     "id": "e_t2",
+     "type": "efface",
+     "box": [
+      358,
+      440,
+      372,
+      140
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      130,
+      285,
+      820,
+      125
+     ],
+     "valign": "haut",
+     "lignes": 1,
+     "souligne": true,
+     "couleur": "noir"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      130,
+      453,
+      820,
+      125
+     ],
+     "valign": "haut",
+     "lignes": 1,
+     "souligne": true,
+     "couleur": "rouge"
+    },
+    {
+     "id": "i1",
+     "type": "bloc",
+     "box": [
+      372,
+      656,
+      640,
+      220
+     ],
+     "parties": [
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "rouge"
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 76,
+       "taille": 37.3,
+       "pas": 1.23
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "bloc",
+     "box": [
+      372,
+      961,
+      640,
+      220
+     ],
+     "parties": [
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "rouge"
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 76,
+       "taille": 37.3,
+       "pas": 1.23
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "bloc",
+     "box": [
+      372,
+      1266,
+      640,
+      220
+     ],
+     "parties": [
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "rouge"
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 76,
+       "taille": 37.3,
+       "pas": 1.23
+      }
+     ]
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1603,
+      696,
+      40
+     ],
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "t1": "CARDIO DONE",
+    "t2": "WRONG",
+    "i1.titre": "Fasted 60-min runs",
+    "i1.corps": "Emptied glycogen drags its stored water out with it, so the face flattens.",
+    "i2.titre": "Hours of steady cardio",
+    "i2.corps": "Constant AMPK signalling blunts muscle growth while the deficit strips cheek fat.",
+    "i3.titre": "Daily all-out HIIT",
+    "i3.corps": "Hard sessions need 48 hours to recover. Daily, stress stacks and the face looks drawn.",
+    "f": "SLIDE TO SEE WHAT TO DO"
+   },
+   "hu": {
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "t1": "KARDIÓ",
+    "t2": "ROSSZUL",
+    "i1.titre": "Éhgyomri 60 perces futás",
+    "i1.corps": "A kiürült glikogén a tárolt vizet is magával viszi, így az arc elveszti a teltségét.",
+    "i2.titre": "Órákig tartó kardió",
+    "i2.corps": "A folyamatos AMPK-jelzés fékezi az izomépítést, a deficit pedig leolvasztja az arcod zsírját.",
+    "i3.titre": "Napi maximális HIIT",
+    "i3.corps": "A kemény edzés után 48 óra pihenő kell. Naponta a stressz halmozódik, és az arc beesik.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT"
+   },
+   "sr": {
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "t1": "KARDIO RAĐEN",
+    "t2": "POGREŠNO",
+    "i1.titre": "Trčanje 60 min natašte",
+    "i1.corps": "Ispražnjen glikogen sa sobom izvlači i vodu koju vezuje, pa lice gubi punoću.",
+    "i2.titre": "Satima ujednačen kardio",
+    "i2.corps": "Stalni AMPK signal koči rast mišića, a deficit topi masnoću sa obraza.",
+    "i3.titre": "Svakodnevni HIIT do kraja",
+    "i3.corps": "Teškim treninzima treba 48 sati oporavka. Svaki dan se stres gomila i lice izgleda iscrpljeno.",
+    "f": "PREVUCI DA VIDIŠ ŠTA DA RADIŠ"
+   },
+   "it": {
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "t1": "CARDIO FATTO",
+    "t2": "MALE",
+    "i1.titre": "Corse di 60 min a digiuno",
+    "i1.corps": "Il glicogeno svuotato si porta via l'acqua che trattiene, e il viso si appiattisce.",
+    "i2.titre": "Ore di cardio costante",
+    "i2.corps": "Il segnale AMPK continuo frena la crescita muscolare, mentre il deficit scioglie il grasso delle guance.",
+    "i3.titre": "HIIT a tutta ogni giorno",
+    "i3.corps": "Le sessioni dure chiedono 48 ore di recupero. Ogni giorno lo stress sale e il viso appare tirato.",
+    "f": "SCORRI PER SAPERE COSA FARE"
+   },
+   "pt-BR": {
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "t1": "CARDIO FEITO",
+    "t2": "ERRADO",
+    "i1.titre": "Correr 1 h em jejum",
+    "i1.corps": "O glicogênio esvaziado leva junto a água que armazena, e o rosto fica achatado.",
+    "i2.titre": "Horas de cardio contínuo",
+    "i2.corps": "O sinal constante de AMPK freia o ganho de músculo, enquanto o déficit tira a gordura das bochechas.",
+    "i3.titre": "HIIT no máximo todo dia",
+    "i3.corps": "Treinos pesados pedem 48 horas de recuperação. Todo dia, o estresse acumula e o rosto parece abatido.",
+    "f": "ARRASTE PARA VER O QUE FAZER"
+   },
+   "tr": {
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "t1": "KARDİYONUN",
+    "t2": "YANLIŞI",
+    "i1.titre": "Aç karnına 60 dk koşu",
+    "i1.corps": "Boşalan glikojen depoladığı suyu da beraberinde götürür ve yüz dolgunluğunu kaybeder.",
+    "i2.titre": "Saatlerce sabit kardiyo",
+    "i2.corps": "Sürekli AMPK sinyali kas gelişimini frenler, kalori açığı da yanaklardaki yağı eritir.",
+    "i3.titre": "Her gün tam güç HIIT",
+    "i3.corps": "Ağır antrenmanlar 48 saat toparlanma ister. Her gün yapınca stres birikir ve yüz çökük görünür.",
+    "f": "NE YAPMALI, KAYDIR GÖR"
+   },
+   "de": {
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "t1": "CARDIO",
+    "t2": "FALSCH GEMACHT",
+    "i1.titre": "Nüchtern 60 Min. laufen",
+    "i1.corps": "Geleertes Glykogen zieht sein gespeichertes Wasser mit, und das Gesicht wirkt flach.",
+    "i2.titre": "Stundenlang Cardio",
+    "i2.corps": "Dauerhafte AMPK-Signale bremsen den Muskelaufbau, während das Defizit das Wangenfett abbaut.",
+    "i3.titre": "Täglich HIIT am Limit",
+    "i3.corps": "Harte Einheiten brauchen 48 h Erholung. Täglich staut sich Stress, das Gesicht wirkt hager.",
+    "f": "WISCH FÜR DAS RICHTIGE"
+   }
+  },
+  {
+   "image": "images/source/7712543629239160086/4.jpg",
+   "zones": [
+    {
+     "id": "e_hl",
+     "type": "efface",
+     "box": [
+      86,
+      157,
+      234,
+      72
+     ]
+    },
+    {
+     "id": "e_hr",
+     "type": "efface",
+     "box": [
+      673,
+      157,
+      297,
+      40
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      372,
+      1704,
+      330,
+      50
+     ]
+    },
+    {
+     "id": "e_i",
+     "type": "efface",
+     "box": [
+      358,
+      625,
+      662,
+      535
+     ]
+    },
+    {
+     "id": "e_i3",
+     "type": "efface",
+     "box": [
+      448,
+      1182,
+      572,
+      436
+     ]
+    },
+    {
+     "id": "e_f",
+     "type": "efface",
+     "box": [
+      196,
+      1640,
+      520,
+      60
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "e_t1",
+     "type": "efface",
+     "box": [
+      210,
+      273,
+      668,
+      136
+     ]
+    },
+    {
+     "id": "e_t2",
+     "type": "efface",
+     "box": [
+      358,
+      440,
+      372,
+      140
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      130,
+      285,
+      820,
+      125
+     ],
+     "valign": "haut",
+     "lignes": 1,
+     "souligne": true,
+     "couleur": "noir"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      130,
+      453,
+      820,
+      125
+     ],
+     "valign": "haut",
+     "lignes": 1,
+     "souligne": true,
+     "couleur": "vert"
+    },
+    {
+     "id": "i1",
+     "type": "bloc",
+     "box": [
+      372,
+      639,
+      645,
+      262
+     ],
+     "parties": [
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "vert"
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 57,
+       "lignes": 4,
+       "taille": 36,
+       "pas": 1.27
+      },
+      {
+       "cle": "plan",
+       "type": "texte",
+       "couleur": "noir",
+       "ecart": 52,
+       "lignes": 2,
+       "taille": 36,
+       "pas": 1.27
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "bloc",
+     "box": [
+      372,
+      914,
+      645,
+      250
+     ],
+     "parties": [
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "vert",
+       "taille": 44
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 47,
+       "lignes": 4,
+       "taille": 36,
+       "pas": 1.27
+      },
+      {
+       "cle": "plan",
+       "type": "texte",
+       "couleur": "noir",
+       "ecart": 51,
+       "lignes": 2,
+       "taille": 36,
+       "pas": 1.27
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "bloc",
+     "box": [
+      460,
+      1194,
+      560,
+      425
+     ],
+     "parties": [
+      {
+       "cle": "meilleur",
+       "type": "intertitre",
+       "taille": 46,
+       "couleur": "rouge",
+       "souligne": true,
+       "lignes": 1
+      },
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "vert",
+       "ecart": 64,
+       "taille": 53
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 64,
+       "lignes": 5,
+       "taille": 36.7,
+       "pas": 1.24
+      },
+      {
+       "cle": "plan",
+       "type": "texte",
+       "couleur": "noir",
+       "ecart": 66,
+       "lignes": 2,
+       "taille": 36.7,
+       "pas": 1.24
+      }
+     ]
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1653,
+      646,
+      40
+     ],
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "t1": "CARDIO DONE",
+    "t2": "RIGHT",
+    "i1.titre": "Incline walking",
+    "i1.corps": "At a 10% incline it burns about 23% more energy than flat, with almost no recovery cost.",
+    "i1.plan": "Plan: 30-45 min, twice a week.",
+    "i2.titre": "Easy jog or cycle",
+    "i2.corps": "Talk-pace effort runs on fat as fuel without the recovery cost, so muscle stays.",
+    "i2.plan": "Plan: 30-45 min, once a week.",
+    "i3.meilleur": "THE BEST",
+    "i3.titre": "Sprint intervals",
+    "i3.corps": "All-out efforts spike growth hormone and IGF-1 and protect muscle, so you lean out without going gaunt.",
+    "i3.plan": "Plan: 8 x 20 sec hard, 2 min easy, once a week.",
+    "f": "SLIDE FOR THE FUEL"
+   },
+   "hu": {
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "t1": "KARDIÓ",
+    "t2": "HELYESEN",
+    "i1.titre": "Emelkedős séta",
+    "i1.corps": "10%-os emelkedőn kb. 23%-kal több energiát éget, mint síkon, szinte regenerációs teher nélkül.",
+    "i1.plan": "Terv: 30–45 perc, hetente kétszer.",
+    "i2.titre": "Könnyű kocogás vagy bicikli",
+    "i2.corps": "Beszélgetős tempóban a test zsírt használ üzemanyagnak, regenerációs teher nélkül, így az izom marad.",
+    "i2.plan": "Terv: 30–45 perc, hetente egyszer.",
+    "i3.meilleur": "A LEGJOBB",
+    "i3.titre": "Sprintintervallumok",
+    "i3.corps": "A maximális sprintek emelik a növekedési hormont és az IGF-1-et, védik az izmot: szálkásodsz, beesett arc nélkül.",
+    "i3.plan": "Terv: 8 × 20 mp kemény, 2 perc könnyű, hetente egyszer.",
+    "f": "LAPOZZ AZ ÜZEMANYAGÉRT"
+   },
+   "sr": {
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "t1": "KARDIO RAĐEN",
+    "t2": "ISPRAVNO",
+    "i1.titre": "Hodanje uzbrdo",
+    "i1.corps": "Na nagibu od 10% troši oko 23% više energije nego na ravnom, gotovo bez cene oporavka.",
+    "i1.plan": "Plan: 30–45 min, dvaput nedeljno.",
+    "i2.titre": "Lagano trčanje ili bicikl",
+    "i2.corps": "Tempo u kom možeš da pričaš koristi mast kao gorivo, bez cene oporavka, pa mišić ostaje.",
+    "i2.plan": "Plan: 30–45 min, jednom nedeljno.",
+    "i3.meilleur": "NAJBOLJE",
+    "i3.titre": "Sprint intervali",
+    "i3.corps": "Maksimalni napori podižu hormon rasta i IGF-1 i štite mišić, pa se isušiš, a lice ti ne upadne.",
+    "i3.plan": "Plan: 8 × 20 s jako, 2 min lagano, jednom nedeljno.",
+    "f": "PREVUCI ZA GORIVO"
+   },
+   "it": {
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "t1": "CARDIO FATTO",
+    "t2": "BENE",
+    "i1.titre": "Camminata in salita",
+    "i1.corps": "Al 10% di pendenza brucia circa il 23% di energia in più che in piano, quasi senza costo di recupero.",
+    "i1.plan": "Piano: 30-45 min, 2 volte a settimana.",
+    "i2.titre": "Corsa leggera o bici",
+    "i2.corps": "A ritmo di chiacchiera il corpo brucia grassi senza costo di recupero, e il muscolo resta.",
+    "i2.plan": "Piano: 30-45 min, 1 volta a settimana.",
+    "i3.meilleur": "IL MIGLIORE",
+    "i3.titre": "Sprint a intervalli",
+    "i3.corps": "Gli sprint al massimo alzano ormone della crescita e IGF-1 e salvano il muscolo: ti asciughi senza viso scavato.",
+    "i3.plan": "Piano: 8 × 20 s a tutta, 2 min piano, 1 volta a settimana.",
+    "f": "SCORRI PER IL CARBURANTE"
+   },
+   "pt-BR": {
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "t1": "CARDIO FEITO",
+    "t2": "CERTO",
+    "i1.titre": "Caminhada inclinada",
+    "i1.corps": "Com 10% de inclinação, gasta cerca de 23% mais energia que no plano, quase sem custo de recuperação.",
+    "i1.plan": "Plano: 30-45 min, 2x por semana.",
+    "i2.titre": "Trote leve ou bike",
+    "i2.corps": "No ritmo de conversa, o corpo usa gordura como combustível, sem custo de recuperação, e o músculo fica.",
+    "i2.plan": "Plano: 30-45 min, 1x por semana.",
+    "i3.meilleur": "O MELHOR",
+    "i3.titre": "Tiros intervalados",
+    "i3.corps": "Tiros no máximo elevam o hormônio do crescimento e o IGF-1 e protegem o músculo: você seca sem o rosto abatido.",
+    "i3.plan": "Plano: 8 × 20 s forte, 2 min leve, 1x por semana.",
+    "f": "ARRASTE PARA O COMBUSTÍVEL"
+   },
+   "tr": {
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "t1": "KARDİYONUN",
+    "t2": "DOĞRUSU",
+    "i1.titre": "Eğimli yürüyüş",
+    "i1.corps": "%10 eğimde düz zemine göre yaklaşık %23 daha fazla enerji yakar, toparlanma yükü neredeyse yoktur.",
+    "i1.plan": "Plan: 30-45 dk, haftada iki kez.",
+    "i2.titre": "Hafif koşu veya bisiklet",
+    "i2.corps": "Konuşabildiğin tempoda vücut yakıt olarak yağı kullanır, toparlanma yükü olmadan kas korunur.",
+    "i2.plan": "Plan: 30-45 dk, haftada bir kez.",
+    "i3.meilleur": "EN İYİSİ",
+    "i3.titre": "Sprint aralıkları",
+    "i3.corps": "Tam güç eforlar büyüme hormonunu ve IGF-1'i yükseltir, kası korur; yüzün çökmeden incelirsin.",
+    "i3.plan": "Plan: 8 × 20 sn sert, 2 dk hafif, haftada bir kez.",
+    "f": "YAKIT İÇİN KAYDIR"
+   },
+   "de": {
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "t1": "CARDIO",
+    "t2": "RICHTIG GEMACHT",
+    "i1.titre": "Gehen mit Steigung",
+    "i1.corps": "Bei 10 % Steigung verbrennt es etwa 23 % mehr Energie als in der Ebene, fast ohne Erholungskosten.",
+    "i1.plan": "Plan: 30–45 Min., zweimal pro Woche.",
+    "i2.titre": "Lockerer Lauf oder Rad",
+    "i2.corps": "Im Plaudertempo nutzt der Körper Fett als Brennstoff, ohne Erholungskosten: der Muskel bleibt.",
+    "i2.plan": "Plan: 30–45 Min., einmal pro Woche.",
+    "i3.meilleur": "AM BESTEN",
+    "i3.titre": "Sprintintervalle",
+    "i3.corps": "Maximale Sprints heben Wachstumshormon und IGF-1, schützen den Muskel: Du wirst schlank, nicht hager.",
+    "i3.plan": "Plan: 8 × 20 Sek. hart, 2 Min. locker, einmal pro Woche.",
+    "f": "WISCH FÜR DEN BRENNSTOFF"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7712543629239160086/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      130,
+      285,
+      820,
+      125
+     ],
+     "valign": "haut",
+     "lignes": 1,
+     "souligne": true,
+     "couleur": "noir"
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      130,
+      453,
+      820,
+      125
+     ],
+     "valign": "haut",
+     "lignes": 1,
+     "souligne": true,
+     "couleur": "vert"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      40,
+      640,
+      410,
+      960
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "i1",
+     "type": "bloc",
+     "box": [
+      478,
+      690,
+      545,
+      330
+     ],
+     "parties": [
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "vert"
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 57,
+       "lignes": 5,
+       "taille": 36,
+       "pas": 1.27
+      },
+      {
+       "cle": "plan",
+       "type": "texte",
+       "couleur": "noir",
+       "ecart": 52,
+       "lignes": 2,
+       "taille": 36,
+       "pas": 1.27
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "bloc",
+     "box": [
+      478,
+      1100,
+      545,
+      420
+     ],
+     "parties": [
+      {
+       "cle": "titre",
+       "type": "intertitre",
+       "couleur": "vert"
+      },
+      {
+       "cle": "corps",
+       "type": "texte",
+       "couleur": "encre",
+       "ecart": 57,
+       "lignes": 6,
+       "taille": 36,
+       "pas": 1.27
+      }
+     ]
+    },
+    {
+     "id": "fl",
+     "type": "piece",
+     "box": [
+      815,
+      1636,
+      190,
+      70
+     ],
+     "de": "images/source/7712543629239160086/4.jpg"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1653,
+      646,
+      40
+     ],
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "t1": "CARDIO NEEDS",
+    "t2": "FUEL",
+    "i1.titre": "Enough protein",
+    "i1.corps": "Too big a deficit takes the muscle with the fat, and the face goes gaunt.",
+    "i1.plan": "Plan: protein at every meal.",
+    "i2.titre": "Know your plate",
+    "i2.corps": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo.",
+    "f": "SLIDE FOR THE FINISH",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "t1": "A KARDIÓNAK",
+    "t2": "ÜZEMANYAG KELL",
+    "i1.titre": "Elég fehérje",
+    "i1.corps": "A túl nagy deficit a zsírral együtt az izmot is viszi, és az arc beesik.",
+    "i1.plan": "Terv: fehérje minden étkezésnél.",
+    "i2.titre": "Tudd, mi van a tányérodon",
+    "i2.corps": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "f": "LAPOZZ A ZÁRÁSHOZ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "t1": "KARDIO TRAŽI",
+    "t2": "GORIVO",
+    "i1.titre": "Dovoljno proteina",
+    "i1.corps": "Prevelik deficit sa mašću odnosi i mišić, i lice upadne.",
+    "i1.plan": "Plan: proteini u svakom obroku.",
+    "i2.titre": "Znaj šta ti je u tanjiru",
+    "i2.corps": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti.",
+    "f": "PREVUCI ZA KRAJ",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "t1": "IL CARDIO VUOLE",
+    "t2": "CARBURANTE",
+    "i1.titre": "Abbastanza proteine",
+    "i1.corps": "Un deficit troppo grande porta via il muscolo insieme al grasso, e il viso si scava.",
+    "i1.plan": "Piano: proteine a ogni pasto.",
+    "i2.titre": "Sappi cosa hai nel piatto",
+    "i2.corps": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi.",
+    "f": "SCORRI PER LA FINE",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "t1": "O CARDIO PEDE",
+    "t2": "COMBUSTÍVEL",
+    "i1.titre": "Proteína suficiente",
+    "i1.corps": "Um déficit grande demais leva o músculo junto com a gordura, e o rosto fica abatido.",
+    "i1.plan": "Plano: proteína em toda refeição.",
+    "i2.titre": "Saiba o que tem no prato",
+    "i2.corps": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras.",
+    "f": "ARRASTE PARA O FINAL",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "t1": "KARDİYO",
+    "t2": "YAKIT İSTER",
+    "i1.titre": "Yeterli protein",
+    "i1.corps": "Fazla büyük bir kalori açığı yağla birlikte kası da götürür ve yüz çöker.",
+    "i1.plan": "Plan: her öğünde protein.",
+    "i2.titre": "Tabağında ne olduğunu bil",
+    "i2.corps": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor.",
+    "f": "SONU İÇİN KAYDIR",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "t1": "CARDIO BRAUCHT",
+    "t2": "BRENNSTOFF",
+    "i1.titre": "Genug Protein",
+    "i1.corps": "Ein zu großes Defizit nimmt mit dem Fett auch Muskel mit, und das Gesicht fällt ein.",
+    "i1.plan": "Plan: Protein zu jeder Mahlzeit.",
+    "i2.titre": "Wisse, was auf dem Teller ist",
+    "i2.corps": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett.",
+    "f": "WISCH ZUM SCHLUSS",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7712543629239160086/5.jpg",
+   "zones": [
+    {
+     "id": "e_hl",
+     "type": "efface",
+     "box": [
+      86,
+      157,
+      234,
+      72
+     ]
+    },
+    {
+     "id": "e_hr",
+     "type": "efface",
+     "box": [
+      673,
+      157,
+      297,
+      40
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      372,
+      1704,
+      330,
+      50
+     ]
+    },
+    {
+     "id": "e_t",
+     "type": "efface",
+     "box": [
+      258,
+      702,
+      560,
+      332
+     ]
+    },
+    {
+     "id": "e_r",
+     "type": "efface",
+     "box": [
+      126,
+      1168,
+      815,
+      138
+     ]
+    },
+    {
+     "id": "e_f",
+     "type": "efface",
+     "box": [
+      130,
+      1414,
+      820,
+      262
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      110,
+      700,
+      860,
+      340
+     ],
+     "taille": 163,
+     "espace": 0.015,
+     "pas": 1.18,
+     "lignes": 3
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      110,
+      1172,
+      860,
+      130
+     ],
+     "taille": 45.4,
+     "pas": 1.54,
+     "lignes": 3,
+     "couleur": "rouge"
+    },
+    {
+     "id": "f",
+     "type": "sous",
+     "box": [
+      110,
+      1420,
+      860,
+      250
+     ],
+     "taille": 61,
+     "pas": 1.55,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge"
+    }
+   ],
+   "en": {
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "t": "RUN EASY\nSTAY LEAN",
+    "r": "(SEND THIS TO THE FRIEND WHO RUNS TOO MUCH)",
+    "f": "FOLLOW *FOR MORE*"
+   },
+   "hu": {
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "t": "FUSS KÖNNYEDÉN,\nMARADJ SZÁLKÁS",
+    "r": "(KÜLDD EL ANNAK A HAVERODNAK, AKI TÚL SOKAT FUT)",
+    "f": "KÖVESS *TÖBBÉRT*"
+   },
+   "sr": {
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "t": "TRČI LAGANO,\nOSTANI SUV",
+    "r": "(POŠALJI OVO DRUGU KOJI PREVIŠE TRČI)",
+    "f": "ZAPRATI ZA *JOŠ*"
+   },
+   "it": {
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "t": "CORRI PIANO,\nRESTA ASCIUTTO",
+    "r": "(MANDALO ALL'AMICO CHE CORRE TROPPO)",
+    "f": "SEGUI PER *ALTRO*"
+   },
+   "pt-BR": {
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "t": "CORRA LEVE,\nFIQUE SECO",
+    "r": "(MANDE PARA AQUELE AMIGO QUE CORRE DEMAIS)",
+    "f": "SIGA PARA *MAIS*"
+   },
+   "tr": {
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "t": "RAHAT KOŞ,\nFİT KAL",
+    "r": "(ÇOK KOŞAN ARKADAŞINA GÖNDER)",
+    "f": "DAHA FAZLASI İÇİN *TAKİP ET*"
+   },
+   "de": {
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "t": "LOCKER LAUFEN,\nSCHLANK BLEIBEN",
+    "r": "(SCHICK DAS DEM FREUND, DER ZU VIEL LÄUFT)",
+    "f": "FOLG MIR FÜR *MEHR*"
+   }
+  }
+ ]
+}

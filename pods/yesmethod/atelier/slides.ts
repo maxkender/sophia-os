@@ -151,18 +151,26 @@ function viderPastille(ctx: Ctx, [x, y, l, h]: Zone["box"]): Forme {
         n++;
       }
     }
-    if (a < 0 || n < (b - a + 1) * 0.15) {
-      etendues.push(null);
-      continue;
-    }
-    etendues.push([x + a, x + b]);
-    for (let i = a; i <= b; i++) {
+    etendues.push(a < 0 || n < (b - a + 1) * 0.15 ? null : [a, b]);
+  }
+  // Une rangée isolée qui dépasse de ses voisines de plus de 12 px (un pixel rose de la photo) : ramenée à ses voisines.
+  const net = etendues.map((e, j) => {
+    if (!e) return e;
+    const v = [-3, -2, -1, 1, 2, 3].map((k) => etendues[j + k]).filter((q): q is [number, number] => !!q);
+    if (v.length < 4) return e;
+    const g = Math.min(...v.map((q) => q[0])), dr = Math.max(...v.map((q) => q[1]));
+    return [e[0] < g - 12 ? g : e[0], e[1] > dr + 12 ? dr : e[1]] as [number, number];
+  });
+  for (let j = 0; j < h; j++) {
+    const e = net[j];
+    if (!e) continue;
+    for (let i = e[0]; i <= e[1]; i++) {
       const k = (j * l + i) * 4;
       d[k] = rose[0]; d[k + 1] = rose[1]; d[k + 2] = rose[2];
     }
   }
   ctx.putImageData(img, x, y);
-  return { rose, rangs: etendues };
+  return { rose, rangs: net.map((e) => (e ? [x + e[0], x + e[1]] as [number, number] : null)) };
 }
 function coupe(ctx: Ctx, texte: string, max: number): string[] {
   const out: string[] = [];
@@ -200,35 +208,75 @@ function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: str
   const cx = xs.length ? (Math.min(...xs.map((r) => r[0])) + Math.max(...xs.map((r) => r[1]))) / 2 : x + l / 2;
   const padX = t * 0.42;
   const rose = `rgb(${forme.rose[0]},${forme.rose[1]},${forme.rose[2]})`;
-  // 1. Ses pastilles, une par ligne, ajustées à leur texte (le style Canva), centrées sur sa forme.
-  const pas = t * pasK;
-  const y0 = (haut + bas) / 2 - (lignes.length * pas) / 2;
-  const boites = lignes.map((s, i) => {
-    const w = ctx.measureText(s).width + 2 * padX;
-    return { x0: Math.max(4, cx - w / 2), x1: Math.min(L - 4, cx + w / 2), y0: y0 + i * pas, y1: y0 + (i + 1) * pas };
+  // 1. Ses pastilles, une par ligne, ajustées à leur texte (le style Canva), centrées sur sa forme,
+  //    posées sur SES lignes : on découpe sa forme en autant de bandes que nous avons de lignes, chaque
+  //    bande assez étroite pour tenir dans la pastille de sa ligne (ses rangées roses doivent toutes
+  //    tomber dans une des nôtres, de bord à bord), les hauteurs les plus égales possible.
+  type Boite = { x0: number; x1: number; y0: number; y1: number };
+  const largeurs = lignes.map((s) => ctx.measureText(s).width + 2 * padX);
+  const n = lignes.length;
+  const bx = largeurs.map((w) => [Math.max(4, cx - w / 2), Math.min(L - 4, cx + w / 2)] as const);
+  const pasDefaut = t * pasK;
+  const j0 = haut - y, j1 = bas - y; // ses rangées : [j0, j1)
+  // horsDe[i][j] : nombre de ses rangées de j0 à j (exclu) qui débordent de la pastille de la ligne i.
+  const horsDe = bx.map(([x0, x1]) => {
+    const c = [0];
+    for (let j = j0; j < j1; j++) {
+      const e = forme.rangs[j];
+      c.push(c.at(-1)! + (e && (e[0] < x0 - 1 || e[1] > x1 + 1) ? 1 : 0));
+    }
+    return c;
   });
-  // 2. Elles couvrent sa forme ? Chaque rangée rose doit tomber dans une de nos pastilles, de bord à bord.
-  const couvre = forme.rangs.every((e, j) => {
-    if (!e) return true;
-    const yy = y + j + 0.5;
-    const b = boites.find((q) => yy >= q.y0 - 0.5 && yy <= q.y1 + 0.5);
-    return !!b && b.x0 <= e[0] + 1 && b.x1 >= e[1] - 1;
-  });
+  const cible = (j1 - j0) / n, mini = Math.max(8, t * 0.9);
+  // cout[i][k] : le meilleur découpage des k premières rangées en i bandes ; dernier[i][k] : sa dernière coupe.
+  const cout = Array.from({ length: n + 1 }, () => new Array(j1 - j0 + 1).fill(Infinity));
+  const dernier = Array.from({ length: n + 1 }, () => new Array(j1 - j0 + 1).fill(-1));
+  cout[0][0] = 0;
+  for (let i = 1; i <= n; i++)
+    for (let k = 1; k <= j1 - j0; k++)
+      for (let a = 0; a + mini <= k; a++) {
+        if (cout[i - 1][a] === Infinity || horsDe[i - 1][k] - horsDe[i - 1][a] > 0) continue;
+        const c = cout[i - 1][a] + (k - a - cible) ** 2;
+        if (c < cout[i][k]) { cout[i][k] = c; dernier[i][k] = a; }
+      }
+  let boites: Boite[] = [];
+  let couvre = cout[n][j1 - j0] < Infinity;
+  if (couvre) {
+    const coupes = [j1 - j0];
+    for (let i = n; i > 0; i--) coupes.unshift(dernier[i][coupes[0]]);
+    boites = lignes.map((_, i) => {
+      // La bande, resserrée sur ses rangées roses (ses pastilles séparées gardent leur écart), assez haute pour le texte.
+      let a = j0 + coupes[i], b = j0 + coupes[i + 1];
+      while (a < b && !forme.rangs[a]) a++;
+      while (b > a && !forme.rangs[b - 1]) b--;
+      let y0 = y + a, y1 = y + b;
+      if (y1 - y0 < t * 1.1) { const m = (y0 + y1) / 2; y0 = m - t * 0.55; y1 = m + t * 0.55; }
+      return { x0: bx[i][0], x1: bx[i][1], y0, y1 };
+    });
+    // Une bande bien plus haute que le texte (une de nos lignes posée sur deux des siennes) : pas le style Canva, on passe au bloc.
+    if (boites.some((q) => q.y1 - q.y0 > Math.max(t * 1.55, pasDefaut * 1.2))) couvre = false;
+  }
+  if (!couvre) {
+    const y0 = (haut + bas) / 2 - (n * pasDefaut) / 2;
+    boites = lignes.map((_, i) => ({ x0: bx[i][0], x1: bx[i][1], y0: y0 + i * pasDefaut, y1: y0 + (i + 1) * pasDefaut }));
+  }
+  if (process.env.YM_DEBUG) console.error(ou, couvre ? "lignes" : "bloc", lignes);
   ctx.fillStyle = rose;
   if (couvre) {
-    const r = Math.min(t * 0.32, pas * 0.3);
+    const r = Math.min(t * 0.32, (boites[0].y1 - boites[0].y0) * 0.3);
     for (const q of boites) {
       rectArrondi(ctx, q.x0, q.y0, q.x1 - q.x0, q.y1 - q.y0 + 1, r);
       ctx.fill();
     }
     ctx.fillStyle = NOIR;
-    for (const [i, s] of lignes.entries()) ctx.fillText(s, cx - ctx.measureText(s).width / 2, y0 + i * pas + pas / 2 + t * 0.36);
+    for (const [i, s] of lignes.entries()) ctx.fillText(s, cx - ctx.measureText(s).width / 2, (boites[i].y0 + boites[i].y1) / 2 + t * 0.36);
     return;
   }
   // 3. Sinon, un seul bloc arrondi qui contient sa forme et tout notre texte : propre, sans reste de la sienne.
+  const pas = pasDefaut;
   const bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
   const bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
-  const by0 = Math.min(boites[0].y0, haut - 1), by1 = Math.max(boites.at(-1)!.y1, bas + 1);
+  const by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
   rectArrondi(ctx, bx0, by0, bx1 - bx0, by1 - by0, Math.min(t * 0.45, 34));
   ctx.fill();
   ctx.fillStyle = NOIR;

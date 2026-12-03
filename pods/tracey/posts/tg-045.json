@@ -1,0 +1,731 @@
+{
+ "id": "tg-045",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ae8f1edb-058e-4b3c-be06-c867fe01e808",
+ "titre": {
+  "en": "10/10 morning habits that actually work if you have adhd",
+  "bg": "10/10 сутрешни навика, които наистина работят при адхд",
+  "cs": "10/10 ranních návyků, co fakt fungují s adhd",
+  "de": "10/10 morgengewohnheiten, die bei adhs wirklich funktionieren",
+  "el": "10/10 πρωινές συνήθειες που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hábitos de la mañana que sí funcionan si tienes tdah",
+  "fr": "10/10 habitudes du matin qui marchent vraiment quand on a un tdah",
+  "hu": "10/10 reggeli szokás, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 abitudini del mattino che funzionano davvero se hai l'adhd",
+  "lv": "10/10 rīta ieradumi, kas tiešām der, ja tev ir adhd",
+  "pt-BR": "10/10 hábitos matinais que funcionam se você tem tdah",
+  "ro": "10/10 obiceiuri de dimineață care chiar merg dacă ai adhd",
+  "sr": "10/10 jutarnjih navika koje stvarno pomažu ako imaš adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan sabah alışkanlıkları"
+ },
+ "legendes": {
+  "en": "#adhd #morningroutine #focus #brain #selfimprovement",
+  "bg": "#адхд #сутрешнарутина #фокус #мозък #саморазвитие",
+  "cs": "#adhd #rannirutina #fokus #mozek #seberozvoj",
+  "de": "#adhs #morgenroutine #fokus #gehirn #selbstverbesserung",
+  "el": "#δεπυ #πρωινήρουτίνα #συγκέντρωση #εγκέφαλος #αυτοβελτίωση",
+  "es-419": "#tdah #rutinademañana #enfoque #cerebro #crecimientopersonal",
+  "fr": "#tdah #routinedumatin #concentration #cerveau #developpementpersonnel",
+  "hu": "#adhd #reggelirutin #fókusz #agy #önfejlesztés",
+  "it": "#adhd #routinemattutina #concentrazione #cervello #crescitapersonale",
+  "lv": "#adhd #rītarutīna #fokuss #smadzenes #pašattīstība",
+  "pt-BR": "#tdah #rotinamatinal #foco #cerebro #autodesenvolvimento",
+  "ro": "#adhd #rutinadedimineata #focus #creier #dezvoltarepersonala",
+  "sr": "#adhd #jutarnjarutina #fokus #mozak #samorazvoj",
+  "tr": "#dehb #sabahrutini #odak #beyin #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-018 (famille gagnante de la boîte du 03/12 : pt-BR 2,8 k, hu 2,2 k, bg 1,3 k), titre du parent mot pour mot, autres habitudes, autres images. Couverture : une IRM neuve (irm-045). Slide Calyra (« eggs before emails », angle « manger plus sain », photo de repas de la banque a77fa488, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0c849dc7, Edmund Blair Leighton, domaine public), cta Artura A. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-045.jpg": "a77fa488-f7a1-4b63-a7c2-323e9bd6bd14",
+  "images/banque/a-adieu.jpg": "0c849dc7-ffa9-43cf-a011-f4313582729c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-045.jpg",
+   "en": {
+    "titre": "10/10 morning habits that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 сутрешни навика, които\nнаистина работят при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 ranních návyků, co\nfakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 morgenroutinen, die bei\nadhs wirklich funktionieren",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 πρωινές συνήθειες που\nδουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hábitos de la mañana que\nsí funcionan si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 habitudes du matin qui\nmarchent vraiment avec un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 reggeli szokás, ami\ntényleg működik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 abitudini del mattino che\nfunzionano se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 rīta ieradumi, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hábitos matinais que\nfuncionam se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 obiceiuri de dimineață\ncare chiar merg dacă ai adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 jutarnjih navika koje\nstvarno pomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten işe\nyarayan sabah alışkanlıkları",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/eau-froide.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cold water on your face",
+    "accroche": "a _reset button_ for a foggy head",
+    "colonne": [
+     "a splash of cold water is a quick jolt of alertness, so your brain stops floating and starts the day"
+    ],
+    "chute": "ten seconds at the sink, before anything else"
+   },
+   "bg": {
+    "nom": "студена вода на лицето",
+    "accroche": "_бутон за рестарт_ за мъглива глава",
+    "colonne": [
+     "шепа студена вода те разбужда бързо и мозъкът спира да се рее и започва деня"
+    ],
+    "chute": "десет секунди на мивката, преди всичко"
+   },
+   "cs": {
+    "nom": "studená voda na obličej",
+    "accroche": "_tlačítko reset_ pro zamlženou hlavu",
+    "colonne": [
+     "šplíchnutí studené vody tě rychle probere a mozek přestane plout a začne den"
+    ],
+    "chute": "deset vteřin u umyvadla, před vším ostatním"
+   },
+   "de": {
+    "nom": "kaltes wasser ins gesicht",
+    "accroche": "ein _reset-knopf_ für den nebligen kopf",
+    "colonne": [
+     "ein schwall kaltes wasser macht kurz hellwach, und dein gehirn hört auf zu schweben"
+    ],
+    "chute": "zehn sekunden am waschbecken, vor allem anderen"
+   },
+   "el": {
+    "nom": "κρύο νερό στο πρόσωπο",
+    "accroche": "ένα _κουμπί reset_ για θολό μυαλό",
+    "colonne": [
+     "λίγο κρύο νερό σε ξυπνάει απότομα, και ο εγκέφαλος σταματά να αιωρείται και ξεκινά τη μέρα"
+    ],
+    "chute": "δέκα δευτερόλεπτα στον νιπτήρα, πριν από όλα"
+   },
+   "es-419": {
+    "nom": "agua fría en la cara",
+    "accroche": "un _botón de reinicio_ para la mente nublada",
+    "colonne": [
+     "un poco de agua fría te despierta de golpe, y tu cerebro deja de flotar y arranca el día"
+    ],
+    "chute": "diez segundos en el lavabo, antes que nada"
+   },
+   "fr": {
+    "nom": "de l'eau froide sur le visage",
+    "accroche": "un _bouton reset_ pour une tête dans le brouillard",
+    "colonne": [
+     "un peu d'eau froide réveille d'un coup, et ton cerveau arrête de flotter pour démarrer la journée"
+    ],
+    "chute": "dix secondes au lavabo, avant tout le reste"
+   },
+   "hu": {
+    "nom": "hideg víz az arcodra",
+    "accroche": "_reset gomb_ a ködös fejnek",
+    "colonne": [
+     "egy kis hideg víz gyorsan felébreszt, és az agyad abbahagyja a lebegést, elindul a nap"
+    ],
+    "chute": "tíz másodperc a mosdónál, minden más előtt"
+   },
+   "it": {
+    "nom": "acqua fredda sul viso",
+    "accroche": "un _tasto reset_ per la testa annebbiata",
+    "colonne": [
+     "uno schizzo d'acqua fredda ti sveglia di colpo, e il cervello smette di fluttuare e inizia la giornata"
+    ],
+    "chute": "dieci secondi al lavandino, prima di tutto"
+   },
+   "lv": {
+    "nom": "auksts ūdens sejā",
+    "accroche": "_restarta poga_ miglainai galvai",
+    "colonne": [
+     "šļakatas auksta ūdens ātri uzmundrina, un smadzenes beidz peldēt un sāk dienu"
+    ],
+    "chute": "desmit sekundes pie izlietnes, pirms visa cita"
+   },
+   "pt-BR": {
+    "nom": "água fria no rosto",
+    "accroche": "um _botão de reset_ pra cabeça nublada",
+    "colonne": [
+     "um jato de água fria é um choque rápido de alerta, e o cérebro para de flutuar e começa o dia"
+    ],
+    "chute": "dez segundos na pia, antes de tudo"
+   },
+   "ro": {
+    "nom": "apă rece pe față",
+    "accroche": "un _buton de reset_ pentru capul încețoșat",
+    "colonne": [
+     "un strop de apă rece te trezește rapid, iar creierul nu mai plutește și începe ziua"
+    ],
+    "chute": "zece secunde la chiuvetă, înainte de orice"
+   },
+   "sr": {
+    "nom": "hladna voda na lice",
+    "accroche": "_dugme za reset_ za maglovitu glavu",
+    "colonne": [
+     "malo hladne vode te brzo razbudi, i mozak prestane da lebdi i krene u dan"
+    ],
+    "chute": "deset sekundi na lavabou, pre svega ostalog"
+   },
+   "tr": {
+    "nom": "yüzüne soğuk su",
+    "accroche": "bulanık kafa için _reset tuşu_",
+    "colonne": [
+     "bir avuç soğuk su seni hızla uyandırır, beynin süzülmeyi bırakıp güne başlar"
+    ],
+    "chute": "lavaboda on saniye, her şeyden önce"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-045.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "eggs before emails",
+    "accroche": "fuel _first_, inbox _later_",
+    "colonne": [
+     "protein in the morning keeps your energy steady, so focus doesn't fade before lunch",
+     "i snap my breakfast with the calyra app and it shows me the protein, carbs and fat"
+    ],
+    "chute": "two eggs on toast take five minutes"
+   },
+   "bg": {
+    "nom": "яйца преди имейлите",
+    "accroche": "първо _храна_, после _пощата_",
+    "colonne": [
+     "протеинът сутрин държи енергията стабилна и фокусът не изчезва преди обяд",
+     "снимам закуската си с приложението calyra и то ми показва протеина, въглехидратите и мазнините"
+    ],
+    "chute": "две яйца на филия са пет минути"
+   },
+   "cs": {
+    "nom": "vajíčka před e-maily",
+    "accroche": "_nejdřív_ jídlo, schránka _potom_",
+    "colonne": [
+     "bílkoviny ráno drží energii stabilní a soustředění nezmizí před obědem",
+     "fotím si snídani v aplikaci calyra a ukáže mi bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "dvě vajíčka na toastu za pět minut"
+   },
+   "de": {
+    "nom": "eier vor e-mails",
+    "accroche": "erst _essen_, dann _postfach_",
+    "colonne": [
+     "eiweiß am morgen hält die energie stabil, und der fokus lässt nicht vor dem mittag nach",
+     "ich fotografiere mein frühstück mit der calyra-app, sie zeigt mir eiweiß, kohlenhydrate und fett"
+    ],
+    "chute": "zwei eier auf toast dauern fünf minuten"
+   },
+   "el": {
+    "nom": "αυγά πριν από τα email",
+    "accroche": "πρώτα _φαγητό_, τα email _μετά_",
+    "colonne": [
+     "η πρωτεΐνη το πρωί κρατά την ενέργεια σταθερή, και η συγκέντρωση αντέχει ως το μεσημέρι",
+     "φωτογραφίζω το πρωινό μου με την εφαρμογή calyra και μου δείχνει πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "δύο αυγά σε φρυγανιά, πέντε λεπτά"
+   },
+   "es-419": {
+    "nom": "huevos antes que correos",
+    "accroche": "primero _comer_, el correo _después_",
+    "colonne": [
+     "la proteína en la mañana mantiene tu energía estable, y el enfoque aguanta hasta el almuerzo",
+     "le tomo foto a mi desayuno con la app calyra y me muestra la proteína, los carbohidratos y la grasa"
+    ],
+    "chute": "dos huevos sobre pan, cinco minutos"
+   },
+   "fr": {
+    "nom": "des œufs avant les mails",
+    "accroche": "d'abord _manger_, la boîte mail _après_",
+    "colonne": [
+     "des protéines le matin gardent ton énergie stable, et ta concentration tient jusqu'au déjeuner",
+     "je prends mon petit-déj en photo avec l'appli calyra et elle me montre les protéines, glucides et lipides"
+    ],
+    "chute": "deux œufs sur une tartine, cinq minutes"
+   },
+   "hu": {
+    "nom": "tojás az e-mailek előtt",
+    "accroche": "előbb _enni_, az e-mail _később_",
+    "colonne": [
+     "a reggeli fehérje egyenletesen tartja az energiát, így a fókusz kitart ebédig",
+     "lefotózom a reggelimet a calyra alkalmazással, és megmutatja a fehérjét, szénhidrátot és zsírt"
+    ],
+    "chute": "két tojás pirítóson, öt perc"
+   },
+   "it": {
+    "nom": "uova prima delle email",
+    "accroche": "prima _mangi_, le email _dopo_",
+    "colonne": [
+     "le proteine al mattino tengono stabile l'energia, così la concentrazione dura fino a pranzo",
+     "fotografo la colazione con l'app calyra e mi mostra proteine, carboidrati e grassi"
+    ],
+    "chute": "due uova sul pane, cinque minuti"
+   },
+   "lv": {
+    "nom": "olas pirms e-pastiem",
+    "accroche": "_vispirms_ ēdiens, pasts _pēc tam_",
+    "colonne": [
+     "olbaltumvielas no rīta uztur enerģiju stabilu, un fokuss nepazūd līdz pusdienām",
+     "es nofotografēju brokastis ar lietotni calyra, un tā parāda olbaltumvielas, ogļhidrātus un taukus"
+    ],
+    "chute": "divas olas uz grauzdiņa, piecas minūtes"
+   },
+   "pt-BR": {
+    "nom": "ovos antes dos e-mails",
+    "accroche": "comida _primeiro_, caixa de entrada _depois_",
+    "colonne": [
+     "proteína de manhã mantém a energia estável, e o foco não some antes do almoço",
+     "fotografo meu café da manhã com o app calyra e ele me mostra a proteína, os carboidratos e a gordura"
+    ],
+    "chute": "dois ovos na torrada levam cinco minutos"
+   },
+   "ro": {
+    "nom": "ouă înainte de emailuri",
+    "accroche": "_întâi_ mâncarea, emailul _apoi_",
+    "colonne": [
+     "proteinele dimineața țin energia stabilă, iar focusul nu dispare înainte de prânz",
+     "îmi fotografiez micul dejun cu aplicația calyra și îmi arată proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "două ouă pe pâine prăjită, cinci minute"
+   },
+   "sr": {
+    "nom": "jaja pre mejlova",
+    "accroche": "prvo _jedi_, mejlovi _posle_",
+    "colonne": [
+     "proteini ujutru drže energiju stabilnom, pa fokus traje do ručka",
+     "slikam doručak aplikacijom calyra i ona mi pokaže proteine, ugljene hidrate i masti"
+    ],
+    "chute": "dva jaja na hlebu, pet minuta"
+   },
+   "tr": {
+    "nom": "e-postalardan önce yumurta",
+    "accroche": "_önce_ yemek, gelen kutusu _sonra_",
+    "colonne": [
+     "sabah proteini enerjini dengede tutar, odağın öğleden önce dağılmaz",
+     "kahvaltımın fotoğrafını calyra uygulamasıyla çekiyorum, bana protein, karbonhidrat ve yağı gösteriyor"
+    ],
+    "chute": "tost üstüne iki yumurta beş dakika sürer"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a five minute walk outside",
+    "accroche": "daylight _before_ screens",
+    "colonne": [
+     "morning light tells your body it's daytime, and moving a little wakes a slow brain up gently"
+    ],
+    "chute": "once around the block, phone in your pocket"
+   },
+   "bg": {
+    "nom": "пет минути разходка навън",
+    "accroche": "дневна светлина _преди_ екраните",
+    "colonne": [
+     "сутрешната светлина казва на тялото, че е ден, а малко движение събужда бавния мозък"
+    ],
+    "chute": "една обиколка на квартала, телефонът в джоба"
+   },
+   "cs": {
+    "nom": "pět minut venku",
+    "accroche": "denní světlo _před_ obrazovkami",
+    "colonne": [
+     "ranní světlo řekne tělu, že je den, a trocha pohybu jemně probudí pomalý mozek"
+    ],
+    "chute": "jedno kolečko kolem bloku, telefon v kapse"
+   },
+   "de": {
+    "nom": "fünf minuten nach draußen",
+    "accroche": "tageslicht _vor_ bildschirmen",
+    "colonne": [
+     "morgenlicht sagt deinem körper, dass es tag ist, und ein bisschen bewegung weckt ein müdes gehirn sanft"
+    ],
+    "chute": "einmal um den block, handy in der tasche"
+   },
+   "el": {
+    "nom": "πέντε λεπτά περπάτημα έξω",
+    "accroche": "φως _πριν_ από οθόνες",
+    "colonne": [
+     "το πρωινό φως λέει στο σώμα ότι είναι μέρα, και λίγη κίνηση ξυπνάει απαλά έναν αργό εγκέφαλο"
+    ],
+    "chute": "ένας γύρος του τετραγώνου, κινητό στην τσέπη"
+   },
+   "es-419": {
+    "nom": "caminar cinco minutos afuera",
+    "accroche": "luz del día _antes_ de pantallas",
+    "colonne": [
+     "la luz de la mañana le dice a tu cuerpo que es de día, y moverte un poco despierta suave a un cerebro lento"
+    ],
+    "chute": "una vuelta a la cuadra, el celular en el bolsillo"
+   },
+   "fr": {
+    "nom": "cinq minutes de marche dehors",
+    "accroche": "la lumière _avant_ les écrans",
+    "colonne": [
+     "la lumière du matin dit à ton corps que c'est le jour, et bouger un peu réveille doucement un cerveau lent"
+    ],
+    "chute": "un tour du pâté de maisons, téléphone en poche"
+   },
+   "hu": {
+    "nom": "öt perc séta a szabadban",
+    "accroche": "fény _a képernyők előtt_",
+    "colonne": [
+     "a reggeli fény jelzi a testnek, hogy nappal van, és egy kis mozgás finoman felébreszti a lassú agyat"
+    ],
+    "chute": "egy kör a háztömb körül, telefon a zsebben"
+   },
+   "it": {
+    "nom": "cinque minuti a piedi fuori",
+    "accroche": "la luce _prima_ degli schermi",
+    "colonne": [
+     "la luce del mattino dice al corpo che è giorno, e muoversi un po' sveglia piano un cervello lento"
+    ],
+    "chute": "un giro dell'isolato, telefono in tasca"
+   },
+   "lv": {
+    "nom": "piecas minūtes pastaigas",
+    "accroche": "dienasgaisma _pirms_ ekrāniem",
+    "colonne": [
+     "rīta gaisma pasaka ķermenim, ka ir diena, un neliela kustība maigi pamodina lēnas smadzenes"
+    ],
+    "chute": "viens aplis ap kvartālu, telefons kabatā"
+   },
+   "pt-BR": {
+    "nom": "cinco minutos de caminhada",
+    "accroche": "luz do dia _antes_ das telas",
+    "colonne": [
+     "a luz da manhã avisa o corpo que é dia, e se mexer um pouco acorda devagar um cérebro lento"
+    ],
+    "chute": "uma volta no quarteirão, celular no bolso"
+   },
+   "ro": {
+    "nom": "cinci minute de mers afară",
+    "accroche": "lumina zilei _înaintea_ ecranelor",
+    "colonne": [
+     "lumina dimineții îi spune corpului că e zi, iar puțină mișcare trezește blând un creier lent"
+    ],
+    "chute": "o tură în jurul blocului, telefonul în buzunar"
+   },
+   "sr": {
+    "nom": "pet minuta šetnje napolju",
+    "accroche": "dnevno svetlo _pre_ ekrana",
+    "colonne": [
+     "jutarnje svetlo kaže telu da je dan, a malo kretanja nežno razbudi spor mozak"
+    ],
+    "chute": "jedan krug oko bloka, telefon u džepu"
+   },
+   "tr": {
+    "nom": "dışarıda beş dakika yürüyüş",
+    "accroche": "ekranlardan _önce_ gün ışığı",
+    "colonne": [
+     "sabah ışığı vücuduna gündüz olduğunu söyler, biraz hareket de yavaş bir beyni nazikçe uyandırır"
+    ],
+    "chute": "mahallede bir tur, telefon cebinde"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-adieu.jpg",
+   "cadrage": {
+    "y": 0.35
+   },
+   "en": {
+    "nom": "one painting, three details",
+    "accroche": "a _treasure hunt_ with your coffee",
+    "colonne": [
+     "old paintings are packed with tiny stories, and finding three of them wakes your eyes up better than a feed",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one painting and find three details"
+   },
+   "bg": {
+    "nom": "една картина, три детайла",
+    "accroche": "_търсене на съкровища_ с кафето",
+    "colonne": [
+     "старите картини са пълни с малки истории и откриването на три от тях събужда очите повече от фийда",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "избери една картина и намери три детайла"
+   },
+   "cs": {
+    "nom": "jeden obraz, tři detaily",
+    "accroche": "_hledání pokladu_ u kávy",
+    "colonne": [
+     "staré obrazy jsou plné malých příběhů a najít tři z nich probudí oči líp než feed",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "vyber jeden obraz a najdi tři detaily"
+   },
+   "de": {
+    "nom": "ein gemälde, drei details",
+    "accroche": "eine _schatzsuche_ zum kaffee",
+    "colonne": [
+     "alte gemälde stecken voller kleiner geschichten, und drei davon zu finden weckt die augen besser als ein feed",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "wähle ein gemälde und finde drei details"
+   },
+   "el": {
+    "nom": "ένας πίνακας, τρεις λεπτομέρειες",
+    "accroche": "ένα _κυνήγι θησαυρού_ με τον καφέ",
+    "colonne": [
+     "οι παλιοί πίνακες είναι γεμάτοι μικρές ιστορίες, και τρεις από αυτές ξυπνούν τα μάτια σου καλύτερα από ένα feed",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "διάλεξε έναν πίνακα και βρες τρεις λεπτομέρειες"
+   },
+   "es-419": {
+    "nom": "una pintura, tres detalles",
+    "accroche": "una _búsqueda del tesoro_ con tu café",
+    "colonne": [
+     "las pinturas antiguas están llenas de pequeñas historias, y encontrar tres despierta tus ojos mejor que un feed",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "elige una pintura y encuentra tres detalles"
+   },
+   "fr": {
+    "nom": "un tableau, trois détails",
+    "accroche": "une _chasse au trésor_ avec ton café",
+    "colonne": [
+     "les vieux tableaux sont pleins de petites histoires, et en trouver trois réveille mieux tes yeux qu'un fil d'actu",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "choisis un tableau et trouves-y trois détails"
+   },
+   "hu": {
+    "nom": "egy festmény, három részlet",
+    "accroche": "_kincsvadászat_ a kávé mellé",
+    "colonne": [
+     "a régi festmények tele vannak apró történetekkel, és hármat megtalálni jobban felébreszti a szemed, mint egy feed",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "válassz egy festményt, és keress rajta három részletet"
+   },
+   "it": {
+    "nom": "un dipinto, tre dettagli",
+    "accroche": "una _caccia al tesoro_ col caffè",
+    "colonne": [
+     "i dipinti antichi sono pieni di piccole storie, e trovarne tre sveglia gli occhi meglio di un feed",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "scegli un dipinto e trova tre dettagli"
+   },
+   "lv": {
+    "nom": "viena glezna, trīs detaļas",
+    "accroche": "_dārgumu meklēšana_ pie kafijas",
+    "colonne": [
+     "vecas gleznas ir pilnas ar mazām vēsturēm, un trīs atrašana pamodina acis labāk nekā lenta",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "izvēlies vienu gleznu un atrodi trīs detaļas"
+   },
+   "pt-BR": {
+    "nom": "uma pintura, três detalhes",
+    "accroche": "uma _caça ao tesouro_ com seu café",
+    "colonne": [
+     "pinturas antigas estão cheias de pequenas histórias, e achar três delas acorda os olhos melhor que um feed",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "escolha uma pintura e ache três detalhes"
+   },
+   "ro": {
+    "nom": "un tablou, trei detalii",
+    "accroche": "o _vânătoare de comori_ la cafea",
+    "colonne": [
+     "tablourile vechi sunt pline de povești mici, iar găsirea a trei te trezește mai bine decât un feed",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "alege un tablou și găsește trei detalii"
+   },
+   "sr": {
+    "nom": "jedna slika, tri detalja",
+    "accroche": "_lov na blago_ uz kafu",
+    "colonne": [
+     "stare slike su pune malih priča, a pronaći tri bolje razbudi oči nego bilo koji feed",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "izaberi jednu sliku i nađi tri detalja"
+   },
+   "tr": {
+    "nom": "bir tablo, üç detay",
+    "accroche": "kahveyle bir _hazine avı_",
+    "colonne": [
+     "eski tablolar küçük hikayelerle dolu, üçünü bulmak gözlerini bir akıştan daha iyi uyandırır",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bir tablo seç ve üç detay bul"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/enceinte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "music while you get ready",
+    "accroche": "one _upbeat_ song, then _go_",
+    "colonne": [
+     "a song gives your routine a timer and a rhythm, and an adhd brain moves faster with a beat"
+    ],
+    "chute": "one playlist, the same one every morning"
+   },
+   "bg": {
+    "nom": "музика, докато се приготвяш",
+    "accroche": "една _бодра_ песен и _тръгваш_",
+    "colonne": [
+     "песента дава на рутината таймер и ритъм, а мозъкът с адхд се движи по-бързо с ритъм"
+    ],
+    "chute": "един плейлист, същият всяка сутрин"
+   },
+   "cs": {
+    "nom": "hudba při chystání",
+    "accroche": "jedna _veselá_ písnička a _jdeš_",
+    "colonne": [
+     "písnička dá rutině časovač a rytmus a mozek s adhd se s rytmem hýbe rychleji"
+    ],
+    "chute": "jeden playlist, každé ráno stejný"
+   },
+   "de": {
+    "nom": "musik beim fertigmachen",
+    "accroche": "ein _flotter_ song, dann _los_",
+    "colonne": [
+     "ein song gibt deiner routine einen timer und einen rhythmus, und ein adhs-gehirn ist mit beat schneller"
+    ],
+    "chute": "eine playlist, jeden morgen dieselbe"
+   },
+   "el": {
+    "nom": "μουσική ενώ ετοιμάζεσαι",
+    "accroche": "ένα _ζωηρό_ τραγούδι και _πάμε_",
+    "colonne": [
+     "ένα τραγούδι δίνει στη ρουτίνα σου χρονόμετρο και ρυθμό, και ένας εγκέφαλος με ΔΕΠΥ κινείται πιο γρήγορα με ρυθμό"
+    ],
+    "chute": "μία playlist, η ίδια κάθε πρωί"
+   },
+   "es-419": {
+    "nom": "música mientras te arreglas",
+    "accroche": "una canción _con ritmo_, y _vamos_",
+    "colonne": [
+     "una canción le da a tu rutina un temporizador y un ritmo, y un cerebro con tdah se mueve más rápido con música"
+    ],
+    "chute": "una playlist, la misma cada mañana"
+   },
+   "fr": {
+    "nom": "de la musique en se préparant",
+    "accroche": "une chanson _qui bouge_, puis _go_",
+    "colonne": [
+     "une chanson donne à ta routine un minuteur et un rythme, et un cerveau tdah avance plus vite en musique"
+    ],
+    "chute": "une playlist, la même chaque matin"
+   },
+   "hu": {
+    "nom": "zene, amíg készülődsz",
+    "accroche": "egy _pörgős_ dal, aztán _indulás_",
+    "colonne": [
+     "egy dal időzítőt és ritmust ad a rutinodnak, és egy adhd-s agy ütemre gyorsabban halad"
+    ],
+    "chute": "egy playlist, minden reggel ugyanaz"
+   },
+   "it": {
+    "nom": "musica mentre ti prepari",
+    "accroche": "una canzone _carica_, poi _vai_",
+    "colonne": [
+     "una canzone dà alla routine un timer e un ritmo, e un cervello adhd si muove più veloce a tempo"
+    ],
+    "chute": "una playlist, la stessa ogni mattina"
+   },
+   "lv": {
+    "nom": "mūzika, kamēr gatavojies",
+    "accroche": "viena _jautra_ dziesma, tad _ej_",
+    "colonne": [
+     "dziesma dod rutīnai taimeri un ritmu, un smadzenes ar adhd ar ritmu kustas ātrāk"
+    ],
+    "chute": "viens saraksts, katru rītu tas pats"
+   },
+   "pt-BR": {
+    "nom": "música enquanto se arruma",
+    "accroche": "uma música _animada_ e _vai_",
+    "colonne": [
+     "uma música dá à rotina um cronômetro e um ritmo, e um cérebro com tdah anda mais rápido com batida"
+    ],
+    "chute": "uma playlist, a mesma toda manhã"
+   },
+   "ro": {
+    "nom": "muzică în timp ce te pregătești",
+    "accroche": "o melodie _veselă_, apoi _pleci_",
+    "colonne": [
+     "o melodie îi dă rutinei un cronometru și un ritm, iar un creier cu adhd merge mai repede pe ritm"
+    ],
+    "chute": "un playlist, același în fiecare dimineață"
+   },
+   "sr": {
+    "nom": "muzika dok se spremaš",
+    "accroche": "jedna _živahna_ pesma, pa _kreni_",
+    "colonne": [
+     "pesma daje rutini tajmer i ritam, a adhd mozak se brže kreće uz ritam"
+    ],
+    "chute": "jedna plejlista, ista svako jutro"
+   },
+   "tr": {
+    "nom": "hazırlanırken müzik",
+    "accroche": "_hareketli_ bir şarkı, sonra _çık_",
+    "colonne": [
+     "bir şarkı rutinine bir zamanlayıcı ve ritim verir, dehb'li beyin ritimle daha hızlı ilerler"
+    ],
+    "chute": "tek bir çalma listesi, her sabah aynı"
+   }
+  }
+ ]
+}

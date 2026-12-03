@@ -102,6 +102,10 @@ export interface FaitsRelance {
    * connaît (celle de ses emails : email_langue_poster, sinon email_langue_pays du pays retenu). null : anglais.
    */
   langue?: string | null;
+  /** 0913 : ajouté par la fonction whatsapp : pourquoi le posteur ne doit plus être relancé (relances_bloquees). */
+  bloque?: string | null;
+  /** 0913 : ajouté par la fonction whatsapp : Meta a déjà refusé ce numéro pour de bon (131026, 130497). */
+  injoignable?: boolean;
 }
 
 const JOUR = 24 * 3600_000;
@@ -246,6 +250,17 @@ export interface DecisionRelance {
 export const cleBienvenue = (posterId: string) => `welcome:${posterId}`;
 
 /**
+ * 0913 (2/12) : les garde-fous ajoutés après les messages mal partis : profil désactivé, posteur qui ne doit plus être
+ * relancé (contrat terminé, STOP ouvert…), numéro refusé pour de bon par Meta (l'email, lui, part toujours).
+ */
+export function refusGardes(f: Pick<FaitsRelance, "poster_id" | "is_active" | "bloque" | "injoignable">): string | null {
+  if (f.poster_id && f.is_active === false) return "profil désactivé";
+  if (f.bloque) return `relance bloquée : ${f.bloque}`;
+  if (f.injoignable) return "numéro injoignable (131026 / 130497 déjà reçu)";
+  return null;
+}
+
+/**
  * La relance à faire pour ce numéro (la première due), garde-fous compris : `refus` dit pourquoi elle ne part pas.
  * null : rien n'est dû aujourd'hui. `approuves` : les modèles APPROVED chez Meta (absent : tous supposés approuvés).
  */
@@ -267,7 +282,7 @@ export function deciderRelance(
     envoisJour: f.envois_jour ?? 0,
     envoisSemaine: f.envois_semaine ?? 0,
     heureOk: heureOkPays(pays, maintenant),
-  }) ?? (modele ? null : "modèle pas approuvé chez Meta");
+  }) ?? refusGardes(f) ?? (modele ? null : "modèle pas approuvé chez Meta");
   const qui = f.poster_id ?? `site-${f.site_id ?? f.contact_id}`;
   return {
     type,

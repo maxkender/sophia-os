@@ -38,3 +38,15 @@ Deno.test("Start Tuesday : dimanche 22:45 → lundi 00:00 (choix auto) ; lundi 2
   assertEquals(momentReportLundi(new Date("2026-11-02T23:00:00Z"), lundi), true); // mardi 00:00 Paris
   assertEquals(momentReportLundi(new Date("2026-11-03T23:00:00Z"), lundi), false); // mercredi 00:00 Paris
 });
+
+Deno.test("2/12 : compte TikTok inconnu (relevé illisible) : jamais « create your TikTok »", () => {
+  const x = { ...base, premiere_connexion_at: "2026-10-30T10:00:00Z", tiktok_existe: null, email: "ana@sophia.com" } as RecrueAccueil;
+  const etats = etatsAccueil(x, DELAIS_ACCUEIL_DEFAUT);
+  assertEquals(elementsManquants(x, etats), ["warmup"]);
+  const t = texteDebutMardi(TEXTES_RELANCE_DEFAUT, x, etats, o);
+  assertEquals(t.includes("create your TikTok"), false);
+  assertEquals(t.includes("click Start warmup"), true);
+  // Compte vu sur TikTok : seulement Start warmup.
+  const y = { ...x, tiktok_existe: true } as RecrueAccueil;
+  assertEquals(elementsManquants(y, etatsAccueil(y, DELAIS_ACCUEIL_DEFAUT)), ["warmup"]);
+});

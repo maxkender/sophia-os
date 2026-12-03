@@ -321,6 +321,7 @@ export default function Dashboard({ t, langue, moi, onMaj }: { t: T; langue: str
           {moi.mellow_etapes && <SousEtapesMellow t={t} e={moi.mellow_etapes} />}
           <p>{t("chk.mellow.body", { email: moi.mellow_email ?? moi.ruul_email ?? moi.candidature.email })}</p>
           <p className="discret">{t("chk.mellow.tax")}</p>
+          <p className="discret">{t("chk.mellow.support")}</p>
           <Lien href={liens.mellow ?? LIEN_MELLOW}>{t("chk.mellow.open")}</Lien>
         </Etape>
         ) : (

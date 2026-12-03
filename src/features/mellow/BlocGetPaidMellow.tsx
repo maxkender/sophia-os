@@ -75,6 +75,7 @@ export function VueGetPaidMellow({ m, maintenant }: { m: MonMellow; maintenant?:
       </Button>
       <p className="text-sm">{t("mellow.bloc.paie")}</p>
       <p className="text-sm font-medium">{t("mellow.bloc.limite")}</p>
+      <p className="text-xs text-muted-foreground" data-testid="mellow-support">{t("mellow.bloc.support")}</p>
       <Link className="text-xs text-primary underline" to={`/createur/help?mellow=${bloquee}`} data-testid="probleme-mellow">
         {t("mellow.bloc.probleme")}
       </Link>

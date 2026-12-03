@@ -642,7 +642,7 @@ function ecransCohorteMellow(email: string | null): Record<string, Ecran> {
         {
           type: "etapes",
           items: [
-            `Open the **invitation email from Mellow**, sent to **${email ?? "the email address you applied with"}**. No email? Check your spam, or sign up on **my.mellow.io** with that same address.`,
+            `Open the **invitation email from Mellow**, sent to **${email ?? "the email address you applied with"}**. No email? Check your spam folder; still nothing, tell us in Help.`,
             "Create your account with **that same email**: don't change it.",
             "Complete your **profile**: in most countries, your **tax number** is simply your national ID number.",
             "Add your **Visa or Mastercard** debit card, in EUR or USD (not Maestro, UnionPay, Payoneer or US cards).",
@@ -654,6 +654,10 @@ function ecransCohorteMellow(email: string | null): Record<string, Ecran> {
           ton: "orange",
           titre: "Same email address",
           items: ["If you change the email address of the invitation, your account isn't linked to us and **we cannot pay you**."],
+        },
+        {
+          type: "p",
+          texte: "**For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.** Tell us in Help only if you got no invitation after checking your spam, or if Mellow refuses your email or says it already exists.",
         },
         { type: "alerte", ton: "orange", items: [REGLE_ARGENT] },
         { type: "identite" },

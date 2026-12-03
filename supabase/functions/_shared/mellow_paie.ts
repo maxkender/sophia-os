@@ -19,6 +19,71 @@ export interface LigneTache {
   tache_uuid: string | null;
   statut: string;
   libelle?: string | null;
+  // La source de la ligne (0928) : relue juste avant de créer / payer (jamais deux paiements).
+  semaine?: string | null;
+  source?: string | null;
+  bonus_ids?: string[] | null;
+  ruul_paiement_id?: string | null;
+}
+
+export const SOURCE_DEJA_PAYEE = "source déjà payée ailleurs";
+
+/**
+ * La devise du solde de l'entreprise chez Mellow (en EUR) : celle que donne /customer/balance, sinon celle de la
+ * société (/customer/companies), sinon EUR. Les noms de champ ne sont pas documentés : plusieurs sont essayés.
+ */
+export function deviseSolde(solde: unknown, societe: unknown): string {
+  const champs = ["currency", "currencyCode", "balanceCurrency", "baseCurrency", "currencyIso", "isoCode"];
+  const code = (v: unknown) => (typeof v === "string" && /^[A-Za-z]{3}$/.test(v) ? v.toUpperCase() : null);
+  for (const o of [solde, societe]) {
+    if (!o || typeof o !== "object") continue;
+    for (const c of champs) {
+      const v = (o as Record<string, unknown>)[c];
+      const direct = code(v);
+      if (direct) return direct;
+      if (v && typeof v === "object") {
+        const imbrique = code((v as Record<string, unknown>).code) ?? code((v as Record<string, unknown>).isoCode);
+        if (imbrique) return imbrique;
+      }
+    }
+  }
+  return "EUR";
+}
+
+type Ligne = Record<string, unknown>;
+async function lignes(q: PromiseLike<{ data: unknown; error: { message: string } | null }>): Promise<Ligne[]> {
+  const { data, error } = await q;
+  if (error) throw new Error(`relecture de la source : ${error.message}`);
+  return (data ?? []) as Ligne[];
+}
+
+/**
+ * La source de la ligne a-t-elle déjà été payée ailleurs ? Bonus payé, ligne Ruul payée, semaine payée sur Upwork
+ * (paie_semaines.paye_at) ou via Ruul, ou une autre ligne Mellow « payee » pour la même semaine et le même posteur.
+ * Renvoie la raison, ou null. Une erreur de lecture est levée : dans le doute, la ligne ne part pas.
+ */
+export async function sourceDejaPayee(supabase: Supabase, l: LigneTache): Promise<string | null> {
+  const bonus = (l.bonus_ids ?? []).filter(Boolean);
+  if (bonus.length) {
+    const b = await lignes(supabase.from("bonus").select("id, statut, paye_at").in("id", bonus));
+    if (b.some((x) => x.statut === "paye" || x.paye_at)) return "bonus déjà payé";
+  }
+  if (l.ruul_paiement_id) {
+    const r = await lignes(supabase.from("ruul_paiements").select("id, statut, paye_at").eq("id", l.ruul_paiement_id));
+    if (r.some((x) => x.statut === "paye" || x.paye_at)) return "déjà payé via Ruul";
+  }
+  if (l.semaine && (l.source === "semaine" || l.source === "reste_ruul")) {
+    const ps = await lignes(supabase.from("paie_semaines").select("paye_at").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
+    if (ps.some((x) => x.paye_at)) return "semaine déjà payée sur Upwork";
+    if (l.source === "semaine") {
+      const rp = await lignes(supabase.from("ruul_paiements").select("statut, paye_at").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
+      if (rp.some((x) => x.statut === "paye" || x.paye_at)) return "semaine déjà payée via Ruul";
+    }
+    const m = await lignes(supabase.from("mellow_taches").select("id, source, statut")
+      .eq("poster_id", l.poster_id).eq("semaine", l.semaine).eq("statut", "payee"));
+    if (m.some((x) => x.id !== l.id && (x.source === "semaine" || x.source === "reste_ruul"))) return "semaine déjà payée via Mellow";
+  }
+  return null;
 }
 
 export function corpsTache(l: LigneTache, workerId: number, serviceId: number, maintenant = new Date()) {
@@ -52,6 +117,22 @@ export async function payerLignes(
       .eq("poster_id", l.poster_id).maybeSingle();
     if (!m?.freelancer_id || !m?.freelancer_uuid) {
       res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "pas_sur_mellow" });
+      continue;
+    }
+    // Jamais deux paiements : la source est relue juste avant (aperçu : signalée seulement, rien n'est écrit).
+    let dejaPayee: string | null;
+    try {
+      dejaPayee = await sourceDejaPayee(supabase, l);
+    } catch (e) {
+      res.erreurs++;
+      res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "erreur", erreur: (e instanceof Error ? e.message : String(e)).slice(0, 200) });
+      continue;
+    }
+    if (dejaPayee) {
+      if (opts.executer) {
+        await supabase.from("mellow_taches").update({ statut: "annulee", erreur: SOURCE_DEJA_PAYEE }).eq("id", l.id);
+      }
+      res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "source_deja_payee", raison: dejaPayee });
       continue;
     }
     if (!opts.executer) {

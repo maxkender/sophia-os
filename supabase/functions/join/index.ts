@@ -914,7 +914,7 @@ async function whatsappRappel(
     return;
   }
   // La langue du candidat si le modèle y est APPROVED chez Meta (sinon l'anglais) ; le modèle reste décrit en anglais.
-  const r = await envoyerWhatsApp(db, { e164: c.whatsapp_e164, posterId: pid, motif: `relance:${type}`, cle, modele, langueCible: c.langue });
+  const r = await envoyerWhatsApp(db, { e164: c.whatsapp_e164, posterId: pid, motif: `relance:${type}`, cle, modele, langueCible: c.langue, sauterSiInjoignable: true });
   await journaliserRelance(db, c, d.cle, "whatsapp", r.ok ? "envoye" : "bloque", { ...detail, ...(r.ok ? {} : { raison: r.erreur ?? r.statut }) });
 }
 

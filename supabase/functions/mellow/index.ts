@@ -46,15 +46,19 @@ async function etat() {
   if (!solde.ok && /connexion|secrets|double authentification|réseau/.test(solde.error)) {
     return { ok: false, etape: "connexion", error: solde.error };
   }
+  const societes = await lire<unknown>("/customer/companies");
+  const liste = societes.ok ? (Array.isArray(societes.data) ? societes.data : ((societes.data as { items?: unknown[] })?.items ?? [])) : [];
+  const companyId = (liste[0] as { id?: number } | undefined)?.id ?? null;
   const [services, attributs, devises, freelances] = await Promise.all([
     lire("/v2/customer/lookups/services"),
     lire("/customer/lookups/service-attributes?size=500"),
-    lire("/customer/tasks/allowed-currencies"),
+    lire(`/customer/tasks/allowed-currencies${companyId ? `?companyId=${companyId}` : ""}`),
     lire<{ total?: number; totalElements?: number; items?: unknown[] }>("/customer/freelancers?size=1"),
   ]);
   return {
     ok: true,
     connexion: "ok",
+    societes,
     solde,
     services,
     attributs,

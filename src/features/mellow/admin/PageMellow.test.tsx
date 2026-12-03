@@ -40,7 +40,7 @@ describe("Page admin Mellow (03/12)", () => {
   beforeEach(() => {
     vi.clearAllMocks();
     api.lireLotMellow.mockResolvedValue(LIGNES);
-    api.lireEtatMellow.mockResolvedValue({ ok: true, solde: { ok: true, data: { balanceAmount: 1234.5, currency: "USD" } } });
+    api.lireEtatMellow.mockResolvedValue({ ok: true, devise: "EUR", solde: { ok: true, data: { balanceAmount: 1234.5 } } });
     api.preparerLotMellow.mockResolvedValue({ ok: true, semaine: "2026-11-23", lignes: 3, posteurs: 2, total: 75, a_verifier: 1, annulees: 0 });
     api.apercuPaiementMellow.mockResolvedValue({ ok: true, executer: false, payees: 0, en_attente: 0, erreurs: 0, total: 30, details: [{ cle: base.cle, poster_id: "p1", etat: "apercu", montant: 20 }] });
     api.payerMellow.mockResolvedValue({ ok: true, executer: true, payees: 2, en_attente: 0, erreurs: 0, total: 30, details: [] });
@@ -48,7 +48,7 @@ describe("Page admin Mellow (03/12)", () => {
 
   it("solde, lignes rangées par statut, raison à vérifier et état Mellow", async () => {
     rendu();
-    expect(await screen.findByTestId("mellow-solde-valeur")).toHaveTextContent("1 234,5 $");
+    expect(await screen.findByTestId("mellow-solde-valeur")).toHaveTextContent("1 234,5 €");
     expect(await screen.findAllByTestId("mellow-ligne")).toHaveLength(4);
     const aPayer = screen.getByTestId("groupe-a_creer");
     expect(within(aPayer).getAllByTestId("mellow-ligne")).toHaveLength(3);
@@ -56,6 +56,12 @@ describe("Page admin Mellow (03/12)", () => {
     expect(screen.getByText("À vérifier : au-dessus du plafond (30 $)")).toBeTruthy();
     expect(screen.getByText("Pas sur Mellow")).toBeTruthy();
     expect(screen.getAllByText("Prêt chez Mellow").length).toBeGreaterThan(0);
+  });
+
+  it("solde sans devise renvoyée : EUR par défaut", async () => {
+    api.lireEtatMellow.mockResolvedValue({ ok: true, solde: { ok: true, data: { balanceAmount: 50 } } });
+    rendu();
+    expect(await screen.findByTestId("mellow-solde-valeur")).toHaveTextContent("50 €");
   });
 
   it("Préparer le lot appelle mellow_lot_preparer pour la semaine choisie", async () => {

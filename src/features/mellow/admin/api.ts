@@ -73,7 +73,9 @@ export interface EtatMellow {
   ok: boolean;
   etape?: string;
   error?: string;
-  solde?: Lecture<{ balanceAmount?: number; currency?: string; currencyCode?: string }>;
+  solde?: Lecture<{ balanceAmount?: number }>;
+  /** La devise du solde, lue par l'action « etat » (EUR par défaut). */
+  devise?: string;
   freelances?: { ok: boolean; total?: number | null };
 }
 
@@ -87,7 +89,7 @@ export interface ResultatPayer {
   en_attente: number;
   erreurs: number;
   total: number;
-  details: { cle: string; poster_id: string; etat: string; montant?: number; erreur?: string; blocages?: unknown }[];
+  details: { cle: string; poster_id: string; etat: string; montant?: number; erreur?: string; raison?: string; blocages?: unknown }[];
 }
 
 /** Aperçu : l'action « payer » SANS executer (rien n'est créé ni payé chez Mellow). */

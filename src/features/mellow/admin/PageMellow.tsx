@@ -174,7 +174,7 @@ function CarteSolde() {
             <p className="text-sm text-destructive">Connexion à Mellow impossible : {e.error}</p>
           ) : solde ? (
             <p className="text-xl font-semibold tabular-nums" data-testid="mellow-solde-valeur">
-              {montant(Number(solde.balanceAmount ?? 0), solde.currency ?? solde.currencyCode ?? "USD")}
+              {montant(Number(solde.balanceAmount ?? 0), e?.devise || "EUR")}
             </p>
           ) : (
             <p className="text-sm text-destructive">Solde illisible{e?.solde && !e.solde.ok ? ` : ${e.solde.error}` : ""}</p>
@@ -297,7 +297,14 @@ function ResultatPaiement({ r, lignes, titre }: { r: ResultatPayer; lignes: Lign
             <li key={d.cle} className="flex flex-wrap justify-between gap-2 px-3 py-1.5">
               <span>{noms.get(d.cle) ?? d.cle}</span>
               <span className="text-muted-foreground">
-                {{ apercu: "partirait", pas_sur_mellow: "pas sur Mellow : sautée", bloque: "bloquée chez Mellow", erreur: "erreur" }[d.etat] ?? d.etat}
+                {{
+                  apercu: "partirait",
+                  pas_sur_mellow: "pas sur Mellow : sautée",
+                  bloque: "bloquée chez Mellow",
+                  erreur: "erreur",
+                  source_deja_payee: "source déjà payée ailleurs : sautée",
+                }[d.etat] ?? d.etat}
+                {d.raison ? ` (${d.raison})` : ""}
                 {d.montant != null ? ` · ${montant(d.montant)}` : ""}
                 {d.erreur ? ` · ${d.erreur}` : ""}
               </span>

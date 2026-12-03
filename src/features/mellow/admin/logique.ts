@@ -128,5 +128,10 @@ export const semaineParDefaut = (maintenant = new Date()): string => decalerSema
 export const libelleSemaine = (lundi: string): string =>
   `sem. du ${new Date(`${lundi}T12:00:00Z`).toLocaleDateString("fr-FR", { day: "numeric", month: "short", timeZone: "UTC" })}`;
 
-export const montant = (n: number, devise?: string | null): string =>
-  `${Number(n).toLocaleString("fr-FR", { maximumFractionDigits: 2 })} ${devise && devise !== "USD" ? devise : "$"}`;
+const SYMBOLES: Record<string, string> = { USD: "$", EUR: "€" };
+
+/** Un montant : $ par défaut (les lignes sont en USD), € pour le solde Mellow (EUR), sinon le code. */
+export const montant = (n: number, devise?: string | null): string => {
+  const d = (devise || "USD").toUpperCase();
+  return `${Number(n).toLocaleString("fr-FR", { maximumFractionDigits: 2 })} ${SYMBOLES[d] ?? d}`;
+};

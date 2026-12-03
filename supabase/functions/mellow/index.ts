@@ -22,7 +22,7 @@
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
 import { ErreurMellow } from "../_shared/mellow_api.ts";
-import { type LigneTache, payerLignes } from "../_shared/mellow_paie.ts";
+import { deviseSolde, type LigneTache, payerLignes } from "../_shared/mellow_paie.ts";
 import { appelMellow as appelBrut, type CoffreMellow, connecterMellow } from "../_shared/mellow_api.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
@@ -65,6 +65,8 @@ async function etat() {
     connexion: "ok",
     societes,
     solde,
+    // Le solde de l'entreprise est en EUR : la devise lue dans la réponse (solde, puis société), EUR par défaut.
+    devise: deviseSolde(solde.ok ? solde.data : null, liste[0]),
     services,
     attributs,
     devises,
@@ -213,7 +215,7 @@ Deno.serve(async (request) => {
       case "sync":
         return json(await sync());
       case "payer": {
-        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at")
+        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at, semaine, source, bonus_ids, ruul_paiement_id")
           .in("statut", ["a_creer", "creee"]);
         if (Array.isArray(corps.cles)) q = q.in("cle", corps.cles.map(String));
         const { data: brutes, error } = await q.limit(1000);

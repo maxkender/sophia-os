@@ -15,9 +15,14 @@
  *   POST { action: "sync" }   cron : relit la liste des freelances Mellow (500 par page) → mellow_posteurs
  *       (inscrit, vérifié), et pour les inscrits pas encore complets, leurs infos fiscales (profil_complet).
  *
+ *   POST { action: "payer", cles?, executer? }   admin, après l'OK de Max : règle les lignes mellow_taches « a_creer » ou
+ *       « creee » (ou seulement celles de cles). Sans executer : aperçu (qui, combien) sans rien créer chez Mellow.
+ *       Le solde est contrôlé avant : un lot plus gros que le solde n'est pas lancé.
+ *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
 import { ErreurMellow } from "../_shared/mellow_api.ts";
+import { type LigneTache, payerLignes } from "../_shared/mellow_paie.ts";
 import { appelMellow as appelBrut, type CoffreMellow, connecterMellow } from "../_shared/mellow_api.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
@@ -187,6 +192,25 @@ Deno.serve(async (request) => {
         return json(await inviter(corps));
       case "sync":
         return json(await sync());
+      case "payer": {
+        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut")
+          .in("statut", ["a_creer", "creee"]);
+        if (Array.isArray(corps.cles)) q = q.in("cle", corps.cles.map(String));
+        const { data: lignes, error } = await q.limit(1000);
+        if (error) throw new Error(error.message);
+        const executer = corps.executer === true;
+        if (executer) {
+          const solde = await lire<{ balanceAmount?: number }>("/customer/balance");
+          const total = (lignes ?? []).reduce((s, l) => s + Number(l.montant), 0);
+          if (!solde.ok) return json({ ok: false, error: `solde illisible : ${solde.error}` });
+          if ((solde.data.balanceAmount ?? 0) < total) {
+            return json({ ok: false, error: `solde insuffisant : ${solde.data.balanceAmount} < ${total}` });
+          }
+        }
+        const { data: r } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
+        const serviceId = Number((r?.valeur as Record<string, unknown> | null)?.service_id ?? 3086);
+        return json({ ok: true, executer, ...(await payerLignes(supabase, coffre, (lignes ?? []) as LigneTache[], { serviceId, executer })) });
+      }
       case "code": {
         const code = String(corps.code ?? "").trim();
         if (!/^\d{4,8}$/.test(code)) return json({ ok: false, error: "code SMS invalide" }, 400);

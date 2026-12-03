@@ -9489,6 +9489,33 @@
     "url_tiktok": "https://www.tiktok.com/music/x-7041742373038066478"
    },
    "statut": "nouveau"
+  },
+  {
+   "post_id": "var-story-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#histoires #habitudes #sortir",
+   "musique": {
+    "titre": "original sound - Sean | Bangkok Photographer",
+    "auteur": "Sean | Bangkok Photographer",
+    "original": true,
+    "id": "7670141900171217672",
+    "url_tiktok": "https://www.tiktok.com/music/x-7670141900171217672"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7694778035337235744_1",
+    "2": "7699939278847085857_4",
+    "3": "7699523873712164128_4",
+    "4": "7702412215902571809_5",
+    "5": "7698667830635400470_5",
+    "6": "7697728269335924001_3"
+   },
+   "notes": "declinaison G1 de original-108, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "c3e24f15-297c-4878-bd68-39416411e83c"
   }
  ]
 }

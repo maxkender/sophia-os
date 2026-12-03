@@ -1,0 +1,107 @@
+{
+ "id": "tg-045",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ae8f1edb-058e-4b3c-be06-c867fe01e808",
+ "titre": {
+  "en": "10/10 morning habits that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #morningroutine #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-018 (famille gagnante de la boîte du 03/12 : pt-BR 2,8 k, hu 2,2 k, bg 1,3 k), titre du parent mot pour mot, autres habitudes, autres images. Couverture : une IRM neuve (irm-045). Slide Calyra (« eggs before emails », angle « manger plus sain », photo de repas de la banque a77fa488, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0c849dc7, Edmund Blair Leighton, domaine public), cta Artura A. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-045.jpg": "a77fa488-f7a1-4b63-a7c2-323e9bd6bd14",
+  "images/banque/a-adieu.jpg": "0c849dc7-ffa9-43cf-a011-f4313582729c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-045.jpg",
+   "en": {
+    "titre": "10/10 morning habits that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/eau-froide.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cold water on your face",
+    "accroche": "a _reset button_ for a foggy head",
+    "colonne": [
+     "a splash of cold water is a quick jolt of alertness, so your brain stops floating and starts the day"
+    ],
+    "chute": "ten seconds at the sink, before anything else"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-045.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "eggs before emails",
+    "accroche": "fuel _first_, inbox _later_",
+    "colonne": [
+     "protein in the morning keeps your energy steady, so focus doesn't fade before lunch",
+     "i snap my breakfast with the calyra app and it shows me the protein, carbs and fat"
+    ],
+    "chute": "two eggs on toast take five minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a five minute walk outside",
+    "accroche": "daylight _before_ screens",
+    "colonne": [
+     "morning light tells your body it's daytime, and moving a little wakes a slow brain up gently"
+    ],
+    "chute": "once around the block, phone in your pocket"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-adieu.jpg",
+   "cadrage": {
+    "y": 0.35
+   },
+   "en": {
+    "nom": "one painting, three details",
+    "accroche": "a _treasure hunt_ with your coffee",
+    "colonne": [
+     "old paintings are packed with tiny stories, and finding three of them wakes your eyes up better than a feed",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one painting and find three details"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/enceinte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "music while you get ready",
+    "accroche": "one _upbeat_ song, then _go_",
+    "colonne": [
+     "a song gives your routine a timer and a rhythm, and an adhd brain moves faster with a beat"
+    ],
+    "chute": "one playlist, the same one every morning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "tg-046",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 things that make studying less painful with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #studytips #focus #brain #student"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 things that make studying less painful with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-046). Slide Calyra (« a snack before you study », angle « manger plus sain », photo de repas de la banque 36c4241e, sans logo ni « pro tip »), slide Artura sur une salle de musée de la banque (501b051b), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-046.jpg": "36c4241e-c319-4ca1-a117-e94155c03d1d",
+  "images/banque/a-hall-met.jpg": "501b051b-7275-42b4-9034-1ddd440b0908"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-046.jpg",
+   "en": {
+    "titre": "5 things that make studying\nless painful with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/minuteur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "study in 20 minute blocks",
+    "accroche": "a _finish line_ you can _see_",
+    "colonne": [
+     "a short block feels doable, so your brain actually starts instead of waiting for the perfect moment"
+    ],
+    "chute": "20 minutes on, 5 minutes off, three rounds"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-046.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a snack before you study",
+    "accroche": "a _hungry_ brain can't _focus_",
+    "colonne": [
+     "a snack with fruit and some protein keeps your energy steady through a study session",
+     "i snap my snack with the calyra app to see how much protein it really has"
+    ],
+    "chute": "fruit and something with protein, then start the timer"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etude-duo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "study next to a friend",
+    "accroche": "the _body double_ trick",
+    "colonne": [
+     "working next to someone who is also working makes it easier to stay on task, even in silence"
+    ],
+    "chute": "same table, same timer, no talking"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-hall-met.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "nom": "a five minute art break",
+    "accroche": "rest your eyes on _something beautiful_",
+    "colonne": [
+     "a short break looking at art lets your brain reset without the pull of a feed",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting between two study blocks"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/pause-marche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a walk between sessions",
+    "accroche": "your brain _files it away_",
+    "colonne": [
+     "a short walk after studying gives your brain a quiet moment, and moving helps you come back fresh"
+    ],
+    "chute": "ten minutes outside, no podcast"
+   }
+  }
+ ]
+}

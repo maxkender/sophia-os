@@ -750,8 +750,7 @@ Deno.test("mellow : contrat join-v6 = join-v5 avec Mellow à la place de Ruul, r
 Deno.test("mellow : lien d'inscription personnel seulement avec l'identifiant de la société, email sans + ni -", () => {
   assertEquals(lienInscriptionMellow(null, "abc"), LIEN_MELLOW);
   assertEquals(lienInscriptionMellow("42", null), LIEN_MELLOW);
-  assertEquals(lienInscriptionMellow("42", "u-1"),
-    "https://my.mellow.io/registration/invite?utm_source=company_invite&utm_medium=invite&invite_from=42&hashtoken=u-1&type=freelancer-registration");
+  assertEquals(lienInscriptionMellow("42", "u-1"), LIEN_MELLOW);
   assert(emailRefuseParMellow("alex+tiktok@example.com"));
   assert(emailRefuseParMellow("alex-b@example.com"));
   assert(!emailRefuseParMellow("alex.b@my-mail.com"));

@@ -54,9 +54,8 @@ beforeEach(async () => {
 
 describe("03/12 : Mellow, données", () => {
   it("le lien d'inscription : l'invitation quand on a la société et le posteur, sinon my.mellow.io", () => {
-    expect(lienInscriptionMellow("42", UUID)).toBe(
-      `https://my.mellow.io/registration/invite?utm_source=company_invite&utm_medium=invite&invite_from=42&hashtoken=${UUID}&type=freelancer-registration`,
-    );
+    // 04/12 : plus de lien d'invitation (« User … was not found » chez Mellow) : toujours la page de Mellow.
+    expect(lienInscriptionMellow("42", UUID)).toBe("https://my.mellow.io");
     expect(lienInscriptionMellow(null, UUID)).toBe("https://my.mellow.io");
     expect(lienInscriptionMellow("42", null)).toBe("https://my.mellow.io");
   });
@@ -94,7 +93,7 @@ describe("03/12 : Mellow, le bloc « Get paid »", () => {
     expect(screen.getByText("To get paid every Monday, set up Mellow (once, about 10 minutes):")).toBeTruthy();
     expect(screen.getByText(/sent to alex@example.com/)).toBeTruthy();
     expect(screen.getByTestId("mellow-etape-invitation").getAttribute("data-fait")).toBe("false");
-    expect(screen.getByTestId("ouvrir-mellow").getAttribute("href")).toContain("hashtoken=" + UUID);
+    expect(screen.getByTestId("ouvrir-mellow").getAttribute("href")).toBe("https://my.mellow.io");
     expect(screen.getByTestId("mellow-fiscal").textContent).toContain("Hungary");
     expect(screen.getByTestId("probleme-mellow").getAttribute("href")).toBe("/createur/help?mellow=invitation");
     expect(screen.getByText(/paid every Monday through Mellow/)).toBeTruthy();

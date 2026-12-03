@@ -1,0 +1,710 @@
+{
+ "id": "pt-044",
+ "source": null,
+ "titre": {
+  "en": "tiny hobbies so you never get bored again",
+  "fr": "des mini hobbies pour ne plus jamais t'ennuyer",
+  "es": "mini hobbies para no volver a aburrirte nunca",
+  "es-419": "mini hobbies para no volver a aburrirte nunca",
+  "it": "piccoli hobby per non annoiarti mai più",
+  "tr": "bir daha asla sıkılmaman için minik hobiler",
+  "pt-BR": "mini hobbies pra você nunca mais ficar entediada",
+  "sl": "drobni hobiji, da se ti nikoli več ne bo dolgčas",
+  "de": "kleine hobbys, damit dir nie wieder langweilig ist",
+  "sk": "malé hobby, aby sa ti už nikdy nenudilo",
+  "sv": "små hobbyer så att du aldrig har tråkigt igen",
+  "hu": "apró hobbik, hogy soha többé ne unatkozz",
+  "sr": "mali hobiji da ti nikad više ne bude dosadno"
+ },
+ "legendes": {
+  "en": "tiny hobbies, big difference. pick one for this weekend <3 #girlblogger #selfimprovement #hobbies #learning #cozyhobbies",
+  "fr": "des mini hobbies, une grande différence. choisis-en un pour ce week-end <3 #girlblogger #developpementpersonnel #hobbies #apprendre #cozyhobbies",
+  "es": "mini hobbies, gran diferencia. elige uno para este finde <3 #girlblogger #desarrollopersonal #hobbies #aprender #cozyhobbies",
+  "es-419": "mini hobbies, gran diferencia. elige uno para este fin de semana <3 #girlblogger #desarrollopersonal #hobbies #aprender #cozyhobbies",
+  "it": "piccoli hobby, grande differenza. scegline uno per questo weekend <3 #girlblogger #crescitapersonale #hobby #imparare #cozyhobbies",
+  "tr": "minik hobiler, büyük fark. bu hafta sonu için birini seç <3 #girlblogger #kişiselgelişim #hobiler #öğrenmek #cozyhobbies",
+  "pt-BR": "mini hobbies, grande diferença. escolhe um pra esse fim de semana <3 #girlblogger #autodesenvolvimento #hobbies #aprender #cozyhobbies",
+  "sl": "drobni hobiji, velika razlika. izberi enega za ta vikend <3 #girlblogger #osebnirazvoj #hobiji #učenje #cozyhobbies",
+  "de": "kleine hobbys, großer unterschied. such dir eins fürs wochenende aus <3 #girlblogger #selbstverbesserung #hobbys #lernen #cozyhobbies",
+  "sk": "malé hobby, veľký rozdiel. vyber si jedno na tento víkend <3 #girlblogger #osobnyrozvoj #hobby #ucenie #cozyhobbies",
+  "sv": "små hobbyer, stor skillnad. välj en till helgen <3 #girlblogger #självutveckling #hobbyer #lärande #cozyhobbies",
+  "hu": "apró hobbik, nagy különbség. válassz egyet erre a hétvégére <3 #girlblogger #önfejlesztés #hobbik #tanulás #cozyhobbies",
+  "sr": "mali hobiji, velika razlika. izaberi jedan za ovaj vikend <3 #girlblogger #licnirazvoj #hobiji #ucenje #cozyhobbies"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7041742373038066478"
+ },
+ "notes": "Déclinaison G2 (BLEO, 03/12) de pt-020 « small hobbies that make you impossible to bore » (G1 gagnante : en 1,7 k r 2,17 ; fr 1,7 k r 1,62) : même promesse (ne plus jamais s'ennuyer), autres mots. Faits : Satie a écrit sa première Gymnopédie en 1888 (vrai) ; le thé vert s'infuse vers 70-80 °C, pas à l'eau bouillante (vrai) ; un pain carbonisé de Pompéi, cuit en 79, a été retrouvé encore découpé en huit parts (vrai, musée de Naples) ; l'ikebana, l'art japonais des fleurs, laisse beaucoup de vide (vrai). Photos neuves, cta C (pt-020 : B).",
+ "banque": {
+  "images/banque/couv-filet-clementines.jpg": "7f6f3600-0557-4963-9e11-66e7a740292c",
+  "images/banque/couv-tasse-bleue-nuit.jpg": "84349d25-6c87-4bb0-ac5b-bd81ac43f531",
+  "images/banque/piano-main-bas-pois.jpg": "3aa32476-204e-4554-9bfc-a411343120e6",
+  "images/banque/piano-salle-ornee.jpg": "c5138958-f4ae-4e61-b0ab-9f45239d3a15",
+  "images/banque/service-the-mer-soir.jpg": "4b701ae5-b0cc-4693-97cb-d98cae926c0b",
+  "images/banque/tasses-porcelaine-fleurs.jpg": "5dec7f4c-41c8-4a29-a4c7-da5419a930b7",
+  "images/banque/feu-cheminee-centrale.jpg": "465b4f7d-88a7-4736-96ee-069e73d64dda",
+  "images/banque/pain-carbonise-pompei.jpg": "39c048a7-8c29-4973-80bc-2b96b449471c",
+  "images/banque/tranches-pain-levain.jpg": "e17202a2-99b9-4de4-b39b-781a02fc2f13",
+  "images/banque/porte-japonaise-jardin.jpg": "2102922d-e59f-4ed2-b937-7a58d3d1700d",
+  "images/banque/panier-fleurs-zinnias.jpg": "2711b21f-3957-4734-bf22-b83e351db259"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-filet-clementines.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-tasse-bleue-nuit.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "tiny hobbies so\nyou never get\nbored again"
+   },
+   "fr": {
+    "titre": "des mini hobbies\npour ne plus jamais\nt'ennuyer"
+   },
+   "es": {
+    "titre": "mini hobbies\npara no volver a\naburrirte nunca"
+   },
+   "es-419": {
+    "titre": "mini hobbies\npara no volver a\naburrirte nunca"
+   },
+   "it": {
+    "titre": "piccoli hobby\nper non annoiarti\nmai più"
+   },
+   "tr": {
+    "titre": "bir daha asla\nsıkılmaman için\nminik hobiler"
+   },
+   "pt-BR": {
+    "titre": "mini hobbies pra\nvocê nunca mais\nficar entediada"
+   },
+   "sl": {
+    "titre": "drobni hobiji, da\nse ti nikoli več\nne bo dolgčas"
+   },
+   "de": {
+    "titre": "kleine hobbys,\ndamit dir nie wieder\nlangweilig ist"
+   },
+   "sk": {
+    "titre": "malé hobby, aby\nsa ti už nikdy\nnenudilo"
+   },
+   "sv": {
+    "titre": "små hobbyer så\natt du aldrig har\ntråkigt igen"
+   },
+   "hu": {
+    "titre": "apró hobbik,\nhogy soha többé\nne unatkozz"
+   },
+   "sr": {
+    "titre": "mali hobiji da ti\nnikad više ne bude\ndosadno"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/piano-main-bas-pois.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/piano-salle-ornee.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. one piece on the piano",
+    "paragraphes": [
+     "Learn just one slow piece, nothing else. satie wrote his first gymnopédie in 1888, and it's gentle enough for beginners.",
+     "One piece you can play by heart, and every piano you walk past is a little invitation"
+    ]
+   },
+   "fr": {
+    "titre": "1. un seul morceau au piano",
+    "paragraphes": [
+     "Apprends un seul morceau lent, rien d'autre. satie a écrit sa première gymnopédie en 1888, et elle est assez douce pour débuter.",
+     "Un morceau que tu joues par cœur, et chaque piano croisé devient une petite invitation"
+    ]
+   },
+   "es": {
+    "titre": "1. una sola pieza al piano",
+    "paragraphes": [
+     "Aprende una sola pieza lenta, nada más. satie escribió su primera gymnopédie en 1888, y es lo bastante suave para empezar.",
+     "Una pieza que tocas de memoria, y cada piano que ves es una pequeña invitación"
+    ]
+   },
+   "es-419": {
+    "titre": "1. una sola pieza en el piano",
+    "paragraphes": [
+     "Aprende una sola pieza lenta, nada más. satie escribió su primera gymnopédie en 1888, y es suave para principiantes.",
+     "Una pieza que tocas de memoria, y cada piano que ves es una pequeña invitación"
+    ]
+   },
+   "it": {
+    "titre": "1. un solo brano al pianoforte",
+    "paragraphes": [
+     "Impara un solo brano lento, nient'altro. satie ha scritto la sua prima gymnopédie nel 1888, ed è abbastanza dolce per chi inizia.",
+     "Un brano che suoni a memoria, e ogni pianoforte che incontri diventa un piccolo invito"
+    ]
+   },
+   "tr": {
+    "titre": "1. piyanoda tek bir parça",
+    "paragraphes": [
+     "Sadece tek bir yavaş parça öğren, başka bir şey değil. satie ilk gymnopédie'sini 1888'de yazdı ve yeni başlayanlar için yeterince yumuşak.",
+     "Ezbere çaldığın bir parça, ve önünden geçtiğin her piyano küçük bir davet olur"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. uma música só no piano",
+    "paragraphes": [
+     "Aprenda uma única peça lenta, mais nada. satie escreveu a primeira gymnopédie em 1888, e ela é suave o bastante pra iniciantes.",
+     "Uma peça que você toca de cor, e todo piano que você vê vira um convite"
+    ]
+   },
+   "sl": {
+    "titre": "1. ena skladba na klavirju",
+    "paragraphes": [
+     "Nauči se samo ene počasne skladbe, nič drugega. satie je prvo gymnopédie napisal leta 1888 in je dovolj nežna za začetnice.",
+     "Skladba, ki jo igraš na pamet, in vsak klavir, mimo katerega greš, postane majhno povabilo"
+    ]
+   },
+   "de": {
+    "titre": "1. ein einziges stück am klavier",
+    "paragraphes": [
+     "Lern nur ein langsames stück, sonst nichts. satie schrieb seine erste gymnopédie 1888, und sie ist sanft genug für anfängerinnen.",
+     "Ein stück, das du auswendig kannst, und jedes klavier wird zur kleinen einladung"
+    ]
+   },
+   "sk": {
+    "titre": "1. jedna skladba na klavíri",
+    "paragraphes": [
+     "Nauč sa len jednu pomalú skladbu, nič iné. satie napísal svoju prvú gymnopédie v roku 1888 a je dosť jemná pre začiatočníčky.",
+     "Skladba, ktorú hráš naspamäť, a každý klavír, okolo ktorého prejdeš, je malé pozvanie"
+    ]
+   },
+   "sv": {
+    "titre": "1. ett enda stycke på piano",
+    "paragraphes": [
+     "Lär dig bara ett långsamt stycke, inget annat. satie skrev sin första gymnopédie 1888, och den är lagom lugn för nybörjare.",
+     "Ett stycke du kan utantill, och varje piano du går förbi blir en liten inbjudan"
+    ]
+   },
+   "hu": {
+    "titre": "1. egyetlen darab zongorán",
+    "paragraphes": [
+     "Tanulj meg egyetlen lassú darabot, semmi mást. satie 1888-ban írta az első gymnopédie-t, és elég lágy a kezdőknek.",
+     "Egy darab, amit fejből játszol, és minden zongora egy kis meghívás lesz"
+    ]
+   },
+   "sr": {
+    "titre": "1. jedna kompozicija na klaviru",
+    "paragraphes": [
+     "Nauči samo jednu sporu kompoziciju, ništa drugo. sati je prvu gimnopediju napisao 1888. i dovoljno je nežna za početnice.",
+     "Kompozicija koju sviraš napamet, i svaki klavir pored kog prođeš postaje mali poziv"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/service-the-mer-soir.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/tasses-porcelaine-fleurs.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. brewing tea properly",
+    "paragraphes": [
+     "Learn the right water for each tea. green tea likes it around 80°C, never boiling, or it turns bitter.",
+     "A small ritual that makes every cup better, and people always ask how you do it"
+    ]
+   },
+   "fr": {
+    "titre": "2. bien infuser le thé",
+    "paragraphes": [
+     "Apprends la bonne eau pour chaque thé. le thé vert l'aime autour de 80 °C, jamais bouillante, sinon il devient amer.",
+     "Un petit rituel qui rend chaque tasse meilleure, et on te demande toujours ton secret"
+    ]
+   },
+   "es": {
+    "titre": "2. preparar bien el té",
+    "paragraphes": [
+     "Aprende el agua justa para cada té. el té verde la prefiere a unos 80 °C, nunca hirviendo, o se vuelve amargo.",
+     "Un pequeño ritual que mejora cada taza, y siempre te preguntan cómo lo haces"
+    ]
+   },
+   "es-419": {
+    "titre": "2. preparar bien el té",
+    "paragraphes": [
+     "Aprende la temperatura justa para cada té. el té verde la prefiere a unos 80 °C, nunca hirviendo, o se pone amargo.",
+     "Un pequeño ritual que mejora cada taza, y siempre te preguntan cómo lo haces"
+    ]
+   },
+   "it": {
+    "titre": "2. preparare bene il tè",
+    "paragraphes": [
+     "Impara l'acqua giusta per ogni tè. il tè verde la vuole intorno agli 80 °C, mai bollente, o diventa amaro.",
+     "Un piccolo rituale che migliora ogni tazza, e tutti ti chiedono come fai"
+    ]
+   },
+   "tr": {
+    "titre": "2. çayı doğru demlemek",
+    "paragraphes": [
+     "Her çay için doğru suyu öğren. yeşil çay suyu 80 °C civarında sever, asla kaynar değil, yoksa acılaşır.",
+     "Her fincanı güzelleştiren küçük bir ritüel, ve herkes sırrını sorar"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. fazer chá do jeito certo",
+    "paragraphes": [
+     "Aprenda a água certa pra cada chá. o chá verde gosta dela por volta de 80 °C, nunca fervendo, senão fica amargo.",
+     "Um pequeno ritual que deixa cada xícara melhor, e todo mundo pergunta como você faz"
+    ]
+   },
+   "sl": {
+    "titre": "2. pravilno pripravljen čaj",
+    "paragraphes": [
+     "Nauči se prave vode za vsak čaj. zeleni čaj ima rad okoli 80 °C, nikoli vrele, sicer postane grenak.",
+     "Majhen ritual, ki izboljša vsako skodelico, in vsi te vprašajo, kako to narediš"
+    ]
+   },
+   "de": {
+    "titre": "2. tee richtig aufgießen",
+    "paragraphes": [
+     "Lern das richtige wasser für jeden tee. grüner tee mag es um die 80 °C, nie kochend, sonst wird er bitter.",
+     "Ein kleines ritual, das jede tasse besser macht, und alle fragen, wie du das machst"
+    ]
+   },
+   "sk": {
+    "titre": "2. správne pripravený čaj",
+    "paragraphes": [
+     "Nauč sa správnu vodu pre každý čaj. zelený čaj má rád okolo 80 °C, nikdy nie vriacu, inak zhorkne.",
+     "Malý rituál, vďaka ktorému je každá šálka lepšia, a všetci sa pýtajú, ako to robíš"
+    ]
+   },
+   "sv": {
+    "titre": "2. att brygga te rätt",
+    "paragraphes": [
+     "Lär dig rätt vatten för varje te. grönt te vill ha runt 80 °C, aldrig kokande, annars blir det beskt.",
+     "En liten ritual som gör varje kopp bättre, och alla frågar hur du gör"
+    ]
+   },
+   "hu": {
+    "titre": "2. a tea helyes főzése",
+    "paragraphes": [
+     "Tanuld meg, milyen víz kell az egyes teákhoz. a zöld tea 80 °C körül szereti, soha nem forrón, különben keserű lesz.",
+     "Egy kis rituálé, amitől minden csésze jobb, és mindenki megkérdezi, hogyan csinálod"
+    ]
+   },
+   "sr": {
+    "titre": "2. pravilno spremljen čaj",
+    "paragraphes": [
+     "Nauči pravu vodu za svaki čaj. zeleni čaj voli oko 80 °C, nikad ključalu, inače postane gorak.",
+     "Mali ritual od kog je svaka šolja bolja, i svi te pitaju kako to radiš"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/feu-cheminee-centrale.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson by the fire",
+    "paragraphes": [
+     "One lesson a day on Sophia, like why we dream, with a little quiz after. I do mine by the fire with a tea.",
+     "Ten minutes, and the quiet evenings stopped feeling empty"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon au coin du feu",
+    "paragraphes": [
+     "Une leçon par jour sur Sophia, genre pourquoi on rêve, avec un petit quiz après. je fais la mienne au coin du feu avec un thé.",
+     "Dix minutes, et les soirées calmes ont arrêté de sembler vides"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección junto al fuego",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un pequeño quiz al final. yo la hago junto al fuego con un té.",
+     "Diez minutos, y las noches tranquilas dejaron de sentirse vacías"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección junto al fuego",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un quiz chiquito al final. yo la hago junto al fuego con un té.",
+     "Diez minutos, y las noches tranquilas dejaron de sentirse vacías"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione davanti al fuoco",
+    "paragraphes": [
+     "Una lezione al giorno su Sophia, tipo perché sogniamo, con un piccolo quiz alla fine. io la faccio davanti al fuoco con un tè.",
+     "Dieci minuti, e le serate tranquille hanno smesso di sembrare vuote"
+    ]
+   },
+   "tr": {
+    "titre": "3. ateşin başında bir ders",
+    "paragraphes": [
+     "Her gün Sophia'da bir ders, mesela neden rüya görürüz, sonunda da küçük bir test. ben kendiminkini ateşin başında bir çayla yapıyorum.",
+     "On dakika, ve sakin akşamlar artık boş gelmiyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula perto do fogo",
+    "paragraphes": [
+     "Uma aula por dia no Sophia, tipo por que a gente sonha, com um quizzinho no final. eu faço a minha perto do fogo com um chá.",
+     "Dez minutos, e as noites calmas pararam de parecer vazias"
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija ob ognju",
+    "paragraphes": [
+     "Ena lekcija na dan v aplikaciji Sophia, recimo zakaj sanjamo, na koncu pa kratek kviz. svojo naredim ob ognju s čajem.",
+     "Deset minut, in mirni večeri niso več prazni"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion am kamin",
+    "paragraphes": [
+     "Eine lektion am tag auf Sophia, zum beispiel warum wir träumen, mit einem kleinen quiz danach. ich mache meine am kamin mit einem tee.",
+     "Zehn minuten, und die ruhigen abende fühlen sich nicht mehr leer an"
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia pri ohni",
+    "paragraphes": [
+     "Jedna lekcia denne v aplikácii Sophia, napríklad prečo snívame, a na konci malý kvíz. ja si ju dávam pri ohni s čajom.",
+     "Desať minút, a pokojné večery už nepôsobia prázdne"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion vid brasan",
+    "paragraphes": [
+     "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. jag gör min vid brasan med en kopp te.",
+     "Tio minuter, och de lugna kvällarna känns inte längre tomma"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke a tűz mellett",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. én a tűz mellett csinálom egy teával.",
+     "Tíz perc, és a csendes esték többé nem tűnnek üresnek"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija pored vatre",
+    "paragraphes": [
+     "Jedna lekcija dnevno u aplikaciji Sophia, na primer zašto sanjamo, sa malim kvizom na kraju. ja je radim pored vatre uz čaj.",
+     "Deset minuta, i mirne večeri više nisu delovale prazno"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/pain-carbonise-pompei.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/tranches-pain-levain.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. baking your own bread",
+    "paragraphes": [
+     "Bake one loaf a week. a loaf baked in pompeii in 79 ad was found still cut into eight pieces.",
+     "Your kitchen smells amazing, and people have done exactly this for thousands of years"
+    ]
+   },
+   "fr": {
+    "titre": "4. faire son propre pain",
+    "paragraphes": [
+     "Fais un pain par semaine. un pain cuit à pompéi en 79 a été retrouvé encore découpé en huit parts.",
+     "Ta cuisine sent divinement bon, et on fait exactement ça depuis des milliers d'années"
+    ]
+   },
+   "es": {
+    "titre": "4. hacer tu propio pan",
+    "paragraphes": [
+     "Hornea un pan a la semana. en pompeya se encontró un pan horneado en el año 79, todavía cortado en ocho partes.",
+     "Tu cocina huele de maravilla, y la gente lleva miles de años haciendo exactamente esto"
+    ]
+   },
+   "es-419": {
+    "titre": "4. hacer tu propio pan",
+    "paragraphes": [
+     "Hornea un pan por semana. en pompeya encontraron un pan horneado en el año 79, todavía cortado en ocho partes.",
+     "Tu cocina huele riquísimo, y la gente lleva miles de años haciendo exactamente esto"
+    ]
+   },
+   "it": {
+    "titre": "4. fare il pane in casa",
+    "paragraphes": [
+     "Fai una pagnotta a settimana. a pompei è stato ritrovato un pane cotto nel 79, ancora diviso in otto spicchi.",
+     "La cucina ha un profumo incredibile, e lo facciamo esattamente così da migliaia di anni"
+    ]
+   },
+   "tr": {
+    "titre": "4. kendi ekmeğini yapmak",
+    "paragraphes": [
+     "Haftada bir ekmek pişir. pompeii'de 79 yılında pişmiş bir ekmek, hâlâ sekiz dilime ayrılmış hâlde bulundu.",
+     "Mutfağın harika kokar, ve insanlar binlerce yıldır tam olarak bunu yapıyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. fazer o próprio pão",
+    "paragraphes": [
+     "Asse um pão por semana. um pão assado em pompeia no ano 79 foi encontrado ainda cortado em oito pedaços.",
+     "Sua cozinha fica com um cheiro incrível, e as pessoas fazem exatamente isso há milhares de anos"
+    ]
+   },
+   "sl": {
+    "titre": "4. peka lastnega kruha",
+    "paragraphes": [
+     "Speci en hlebec na teden. v pompejih so našli kruh, pečen leta 79, še vedno razrezan na osem kosov.",
+     "Kuhinja čudovito diši, in ljudje to počnemo že tisoče let"
+    ]
+   },
+   "de": {
+    "titre": "4. eigenes brot backen",
+    "paragraphes": [
+     "Back ein brot pro woche. in pompeji fand man ein brot aus dem jahr 79, noch in acht stücke geteilt.",
+     "Deine küche riecht herrlich, und menschen machen genau das seit tausenden von jahren"
+    ]
+   },
+   "sk": {
+    "titre": "4. vlastný chlieb",
+    "paragraphes": [
+     "Upeč jeden bochník týždenne. v pompejách našli chlieb upečený v roku 79, stále rozdelený na osem kúskov.",
+     "Kuchyňa krásne vonia, a ľudia robia presne toto už tisíce rokov"
+    ]
+   },
+   "sv": {
+    "titre": "4. att baka eget bröd",
+    "paragraphes": [
+     "Baka ett bröd i veckan. i pompeji hittade man ett bröd bakat år 79, fortfarande delat i åtta bitar.",
+     "Köket doftar underbart, och människor har gjort exakt det här i tusentals år"
+    ]
+   },
+   "hu": {
+    "titre": "4. saját kenyér sütése",
+    "paragraphes": [
+     "Süss hetente egy kenyeret. pompejiben találtak egy 79-ben sütött kenyeret, még mindig nyolc szeletre vágva.",
+     "A konyhád csodás illatú lesz, és az emberek több ezer éve pont ezt csinálják"
+    ]
+   },
+   "sr": {
+    "titre": "4. pravljenje svog hleba",
+    "paragraphes": [
+     "Ispeci jedan hleb nedeljno. u pompeji je pronađen hleb pečen 79. godine, još uvek isečen na osam delova.",
+     "Kuhinja divno miriše, a ljudi ovo isto rade hiljadama godina"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/porte-japonaise-jardin.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/panier-fleurs-zinnias.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. arranging flowers",
+    "paragraphes": [
+     "Try ikebana, the japanese art of flowers: a few stems, lots of empty space, and every angle chosen.",
+     "You'll never just put flowers in a vase again"
+    ]
+   },
+   "fr": {
+    "titre": "5. composer des bouquets",
+    "paragraphes": [
+     "Essaie l'ikebana, l'art japonais des fleurs : quelques tiges, beaucoup de vide, et chaque angle choisi.",
+     "Tu ne mettras plus jamais des fleurs dans un vase comme avant"
+    ]
+   },
+   "es": {
+    "titre": "5. arreglar flores",
+    "paragraphes": [
+     "Prueba el ikebana, el arte japonés de las flores: pocos tallos, mucho espacio vacío y cada ángulo elegido.",
+     "Nunca más vas a poner flores en un jarrón sin pensar"
+    ]
+   },
+   "es-419": {
+    "titre": "5. arreglos de flores",
+    "paragraphes": [
+     "Prueba el ikebana, el arte japonés de las flores: pocos tallos, mucho espacio vacío y cada ángulo elegido.",
+     "Nunca más vas a poner flores en un florero sin pensar"
+    ]
+   },
+   "it": {
+    "titre": "5. comporre i fiori",
+    "paragraphes": [
+     "Prova l'ikebana, l'arte giapponese dei fiori: pochi steli, tanto spazio vuoto e ogni angolo scelto.",
+     "Non metterai mai più i fiori in un vaso a caso"
+    ]
+   },
+   "tr": {
+    "titre": "5. çiçek düzenlemek",
+    "paragraphes": [
+     "Japonların çiçek sanatı ikebana'yı dene: birkaç sap, bolca boşluk ve özenle seçilmiş her açı.",
+     "Bir daha çiçekleri vazoya öylece koymayacaksın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. montar arranjos de flores",
+    "paragraphes": [
+     "Experimente o ikebana, a arte japonesa das flores: poucos galhos, muito espaço vazio e cada ângulo escolhido.",
+     "Você nunca mais vai só enfiar flores num vaso"
+    ]
+   },
+   "sl": {
+    "titre": "5. aranžiranje cvetja",
+    "paragraphes": [
+     "Preizkusi ikebano, japonsko umetnost cvetja: nekaj stebel, veliko praznega prostora in vsak kot izbran.",
+     "Rož nikoli več ne boš kar tako dala v vazo"
+    ]
+   },
+   "de": {
+    "titre": "5. blumen arrangieren",
+    "paragraphes": [
+     "Probier ikebana, die japanische kunst der blumen: wenige stiele, viel leerer raum und jeder winkel bewusst gewählt.",
+     "Du stellst blumen nie wieder einfach so in eine vase"
+    ]
+   },
+   "sk": {
+    "titre": "5. aranžovanie kvetov",
+    "paragraphes": [
+     "Skús ikebanu, japonské umenie kvetov: pár stoniek, veľa prázdneho priestoru a každý uhol vybraný.",
+     "Kvety už nikdy len tak nestrčíš do vázy"
+    ]
+   },
+   "sv": {
+    "titre": "5. att arrangera blommor",
+    "paragraphes": [
+     "Testa ikebana, den japanska blomsterkonsten: några stjälkar, mycket tomrum och varje vinkel vald.",
+     "Du kommer aldrig mer bara ställa blommor i en vas"
+    ]
+   },
+   "hu": {
+    "titre": "5. virágok elrendezése",
+    "paragraphes": [
+     "Próbáld ki az ikebanát, a virágok japán művészetét: néhány szár, sok üres tér, és minden szög megválasztva.",
+     "Soha többé nem csak úgy teszed a virágot a vázába"
+    ]
+   },
+   "sr": {
+    "titre": "5. aranžiranje cveća",
+    "paragraphes": [
+     "Probaj ikebanu, japansku umetnost cveća: nekoliko stabljika, mnogo praznog prostora i svaki ugao biran.",
+     "Nikad više nećeš samo tako staviti cveće u vazu"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "cae96f3d-9b77-4903-9f03-47422fdddf4b"
+}

@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o436",
+  "type_bleo": "full_test",
+  "titre": "les choses que j'ai arrêté de faire pour être plus sûre de moi #confiance #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Aucun fait daté. Angle : confiance. Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "88326854",
+      "texte_overlay": "les choses que j'ai arrêté de faire\npour être plus sûre de moi",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f57baf59",
+      "texte_overlay": "1. m'excuser pour tout\n\n« pardon de déranger »\nn'existe plus.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f21f78ed",
+      "texte_overlay": "2. me comparer en ligne\n\nchacune avance\nà son rythme.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0c9f8245",
+      "texte_overlay": "3. attendre d'être prête\n\non ne l'est jamais vraiment.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "93040a87",
+      "texte_overlay": "4. me taire quand je ne suis pas d'accord\n\ncalmement,\nmais je le dis.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1a6ef553",
+      "texte_overlay": "5. me sentir moins cultivée que les autres\n\navant, je me taisais quand on parlait d'art.\nmaintenant, j'apprends un truc sur le monde chaque matin. et j'en sais souvent plus que je ne crois.",
+      "texte_sophia": "5. me sentir moins cultivée que les autres\n\navant, je me taisais quand on parlait d'art.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et j'en sais souvent plus que je ne crois.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "314d83cd",
+      "texte_overlay": "tu as arrêté quoi, toi ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

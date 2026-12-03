@@ -11,7 +11,8 @@
   "sl": "kaj dodati v teden, da imaš vedno kaj novega za povedati",
   "de": "was in deine woche gehört, damit du immer etwas neues zu erzählen hast",
   "sk": "čo pridať do týždňa, aby si mala vždy o čom rozprávať",
-  "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om"
+  "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om",
+  "hu": "dolgok, amiket a hetedbe tehetsz, hogy mindig legyen miről beszélned"
  },
  "legendes": {
   "en": "five small things for your week, and you'll never run out of things to say. save it <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "pet majhnih stvari za tvoj teden in nikoli ti ne zmanjka tem. shrani si <3 #girlblogger #osebnirazvoj #učenje #studytok #thatgirl",
   "de": "fünf kleine dinge für deine woche, und dir gehen nie die themen aus. speicher es dir <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
   "sk": "päť malých vecí na tvoj týždeň a nikdy ti nedôjdu témy. ulož si to <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
-  "sv": "fem små saker för din vecka, och du står aldrig utan samtalsämne. spara den <3 #girlblogger #självutveckling #lärande #studytok #thatgirl"
+  "sv": "fem små saker för din vecka, och du står aldrig utan samtalsämne. spara den <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
+  "hu": "öt apró dolog a hetedbe, és soha nem fogysz ki a témákból. mentsd el <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl"
  },
  "musique": {
   "titre": "Solace",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "saker att lägga in i\nveckan så att du\nalltid har något nytt\natt prata om"
+   },
+   "hu": {
+    "titre": "dolgok, amiket a\nhetedbe tehetsz,\nhogy mindig legyen\nmiről beszélned"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Köp ett te du aldrig druckit, som rooibos eller oolong, och läs var det växer medan det drar. rooibos växer bara i en liten region i sydafrika.",
      "En kopp blir en liten karta, och du tänker på det varje gång du dricker det"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy tea, amit még nem ittál",
+    "paragraphes": [
+     "Vegyél egy teát, amit még sosem ittál, például rooibost vagy oolongot, és olvass utána, hol terem, amíg ázik. a rooibos csak dél-afrika egyetlen kis régiójában nő.",
+     "Egy csésze kis térképpé válik, és minden kortyolásnál eszedbe jut"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Sätt på ett album från innan du föddes och lyssna från början till slut, utan shuffle. läs om året det kom ut.",
      "Du hör det som det var tänkt, och lär dig ett helt år på fyrtio minuter"
     ]
+   },
+   "hu": {
+    "titre": "2. egy egész album, sorrendben",
+    "paragraphes": [
+     "Tegyél fel egy albumot a születésed előttről, és hallgasd végig az elejétől a végéig, keverés nélkül. olvass arról az évről, amikor megjelent.",
+     "Úgy hallod, ahogy szánták, és negyven perc alatt megismersz egy egész évet"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. på söndagar väljer jag alltid historia eller filosofi.",
      "Tio minuter, och jag går in i måndagen med något nytt att prata om"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke a hét előtt",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. vasárnap mindig történelmet vagy filozófiát választok.",
+     "Tíz perc, és úgy kezdem a hétfőt, hogy van valami új, amiről beszélhetek"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Skriv ner tre saker du lärt dig den här veckan, och en fråga du vill ha svar på till nästa söndag.",
      "Veckorna slutar flyta ihop, och frågan bär dig genom nästa"
     ]
+   },
+   "hu": {
+    "titre": "4. egy oldal a hetedről",
+    "paragraphes": [
+     "Írj le három dolgot, amit a héten tanultál, és egy kérdést, amire jövő vasárnapig választ akarsz.",
+     "A heteid nem folynak többé össze, és a kérdés végigvisz a következőn"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Gå ut i solnedgången och ta reda på varför himlen blir orange: ljuset passerar mer luft, och det blå sprids bort först.",
      "Du ser aldrig en solnedgång på samma sätt igen, och du vill förklara det för alla"
     ]
+   },
+   "hu": {
+    "titre": "5. a naplemente, megmagyarázva",
+    "paragraphes": [
+     "Menj ki napnyugtakor, és nézz utána, miért lesz narancssárga az ég: a fény több levegőn halad át, és a kék szóródik szét először.",
+     "Soha többé nem látsz ugyanúgy naplementét, és mindenkinek el akarod majd magyarázni"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

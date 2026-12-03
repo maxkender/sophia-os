@@ -53,6 +53,7 @@ import {
   PIED_EN,
 } from "../_shared/ruul.ts";
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
+import { ANNONCE_RYTHME_EN, REPERES_RYTHME, remplirRythme, reperesIntacts, sansGras, variablesRythmeWhatsApp } from "../_shared/ruul_rythme.ts";
 import { avecPiedHelp } from "../_shared/relance_jour.ts";
 import { generateTextFast } from "../_shared/gemini.ts";
 import { type AbsenceLue, lireReponseAbsence, parleAbsence, promptAbsence } from "../_shared/absence_message.ts";
@@ -82,7 +83,7 @@ import {
 import { urlEmailSite } from "../_shared/site.ts";
 import { avecLienMotDePasse, LIEN_APERCU, VAR_LIEN_MOT_DE_PASSE } from "../_shared/lien_mot_de_passe.ts";
 import { lireParLots } from "../_shared/lots.ts";
-import { envoyerWhatsApp, lireModeWhatsApp, modelesApprouves } from "../_shared/whatsapp_envoi.ts";
+import { contactWhatsApp, envoyerWhatsApp, lireModeWhatsApp, modelesApprouves, numeroBloque } from "../_shared/whatsapp_envoi.ts";
 import { type FaitsRelance, modeleRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { fenetreOuverte, heureOk as heureOkWhatsApp, modeLive, numeroAutorise, refusRelance } from "../_shared/whatsapp.ts";
 import {
@@ -136,7 +137,8 @@ Deno.serve(async (request) => {
       const { data, error } = await supabase.rpc("ruul_pret_jeton", { p_jeton: pret });
       if (error) return PAGE("Something went wrong", "Please try again later.");
       if (data === null) return PAGE("Link not valid", "This link is not valid.");
-      return PAGE("Thank you!", "Your Ruul account is ready. You'll be paid there every week.");
+      // 02/12 (Max) : plus « every week » : Ruul impose 50 € au moins par paiement.
+      return PAGE("Thank you!", "Your Ruul account is ready. You'll be paid there as soon as your validated weeks add up to our payment provider's 50 € minimum. Your dashboard shows your next payment date and amount.");
     }
     // 0688 (Max, 12/11) : « I do not wish to continue » → « Are you sure? » → compte désactivé.
     const arreter = url.searchParams.get("arreter");
@@ -210,6 +212,12 @@ Deno.serve(async (request) => {
   }
   try {
     if (body?.action === "envoyer") return json(await envoyer(supabase));
+    // 2/12 (Max) : l'annonce du rythme Ruul (minimum 50 €) : pop-up + email, dans la langue du posteur, une fois.
+    if (body?.action === "rythme_annonce") {
+      return json(body?.whatsapp === true
+        ? await rythmeAnnonceWhatsApp(supabase, body?.confirmer === true)
+        : await rythmeAnnonce(supabase, body?.confirmer === true, body?.email !== false));
+    }
     if (body?.action === "candidatures") return json(await candidatures(supabase));
     // 0688 : le parcours Ruul (toutes les heures) ; l'aperçu de ses emails pour un posteur (rien n'est envoyé).
     if (body?.action === "parcours") return json(await parcours(supabase, body?.forcer === true, body?.simuler === true));
@@ -282,7 +290,7 @@ async function textesAB(supabase: Supabase): Promise<{ a_objet: string; a_texte:
   const { data } = await supabase.from("reglages").select("valeur").eq("cle", "ruul_textes_ab").maybeSingle();
   const v = (data?.valeur ?? {}) as Record<string, string>;
   return {
-    a_objet: v.a_objet ?? "Action needed: set up Ruul so we can pay you every Monday",
+    a_objet: v.a_objet ?? "Action needed: set up Ruul so we can pay you",
     a_texte: v.a_texte ?? "",
     b_objet: v.b_objet ?? "You're connected on Ruul: one last check to get paid",
     b_texte: v.b_texte ?? "",
@@ -825,6 +833,121 @@ async function absencesMessages(supabase: Supabase, simuler: boolean) {
   return { ok: true, simulation: simuler, ...bilan };
 }
 
+/**
+ * 2/12 (Max) : l'annonce du rythme de paiement Ruul à chaque posteur Ruul actif : un pop-up (posteur_annonces, reste
+ * affiché jusqu'au clic) et un email à son adresse joignable, dans sa langue, avec SON rythme, la date et le montant de
+ * SON prochain paiement (ruul_rythme_tableau). Le texte est traduit une fois par langue (repères gardés), puis rempli.
+ * Une seule fois par posteur (ruul_rythme_annonces). Sans confirmer: true : un aperçu, rien n'est écrit ni envoyé.
+ */
+async function rythmeAnnonce(supabase: Supabase, confirmer: boolean, avecEmail: boolean) {
+  const { data, error } = await supabase.rpc("ruul_rythme_tableau");
+  if (error) throw error;
+  const lignes = (data ?? []) as { poster_id: string; nom: string | null; langue: string | null; rythme: number; prochain_paiement: string; montant_prevu: number }[];
+  const { data: faits } = await supabase.from("ruul_rythme_annonces").select("poster_id, popup_at, email_at");
+  const deja = new Map(((faits ?? []) as { poster_id: string; popup_at: string | null; email_at: string | null }[]).map((f) => [f.poster_id, f]));
+  const traductions = new Map<string, { objet: string; corps: string; bouton: string }>();
+  const gabarit = async (langue: string) => {
+    if (traductions.has(langue)) return traductions.get(langue)!;
+    let t = { ...ANNONCE_RYTHME_EN, bouton: "Open my dashboard" };
+    if (langueTraduite(langue)) {
+      try {
+        const { champs } = await traduireChamps(supabase, langue, { ...ANNONCE_RYTHME_EN, bouton: "Open my dashboard" }, [...REPERES_RYTHME]);
+        if (champs.objet && champs.corps && reperesIntacts(champs.corps)) t = { objet: champs.objet, corps: champs.corps, bouton: champs.bouton || t.bouton };
+      } catch { /* l'anglais */ }
+    }
+    traductions.set(langue, t);
+    return t;
+  };
+  const reste = lignes.filter((l) => !deja.get(l.poster_id)?.popup_at || (avecEmail && !deja.get(l.poster_id)?.email_at));
+  if (!confirmer) {
+    const ex = reste[0];
+    const langue = normaliserLangue(ex?.langue ?? "en");
+    const t = ex ? await gabarit(langue) : null;
+    return {
+      ok: true, simulation: true, posteurs: lignes.length, a_prevenir: reste.length,
+      exemple: ex && t ? { langue, objet: t.objet, texte: remplirRythme(t.corps, { prenom: ex.nom, semaines: ex.rythme, date: ex.prochain_paiement, montant: Number(ex.montant_prevu), langue }) } : null,
+      consigne: "rien n'est parti : confirmer: true pour envoyer",
+    };
+  }
+  const bilan = { popups: 0, emails: 0, sans_email: 0, erreurs: [] as string[], reste: 0 };
+  const debut = Date.now();
+  for (const l of reste) {
+    if (Date.now() - debut > 110_000) { bilan.reste = reste.length - bilan.popups; break; }
+    const langue = normaliserLangue(l.langue ?? "en");
+    const t = await gabarit(langue);
+    const v = { prenom: l.nom, semaines: l.rythme, date: l.prochain_paiement, montant: Number(l.montant_prevu), langue };
+    const texte = remplirRythme(t.corps, v);
+    const etat = deja.get(l.poster_id);
+    const maj: Record<string, unknown> = { poster_id: l.poster_id, langue, prochain_paiement: l.prochain_paiement, montant: l.montant_prevu, rythme: l.rythme };
+    if (!etat?.popup_at) {
+      const { error: e } = await supabase.from("posteur_annonces").upsert({ poster_id: l.poster_id, cle: "ruul_rythme:2026-12", texte }, { onConflict: "poster_id,cle", ignoreDuplicates: true });
+      if (e) bilan.erreurs.push(`${l.poster_id} : pop-up ${e.message}`);
+      else { maj.popup_at = new Date().toISOString(); bilan.popups++; }
+    }
+    if (avecEmail && !etat?.email_at) {
+      const { data: adresse } = await supabase.rpc("ruul_adresse_joignable", { p_poster: l.poster_id });
+      const { data: pr } = await supabase.from("profiles").select("ruul_jeton").eq("id", l.poster_id).maybeSingle();
+      if (typeof adresse === "string" && adresse && pr?.ruul_jeton) {
+        const lienStop = `${URL_FONCTION}?stop=${pr.ruul_jeton}`;
+        const pied = langueTraduite(langue) ? (await traduireChamps(supabase, langue, { ...PIED_EN })).champs : undefined;
+        const e = rendreEmailRuul({ objet: t.objet, corps: sansGras(texte), lienStop, langue, pied, bouton: { texte: t.bouton, lien: URL_DASHBOARD } });
+        const r = await envoyerEmail(adresse, t.objet, e.html, e.texte, lienStop, ["ruul", "rythme_annonce"]);
+        if (r.ok) { maj.email_at = new Date().toISOString(); bilan.emails++; } else bilan.erreurs.push(`${l.poster_id} : email ${r.erreur}`);
+      } else bilan.sans_email++;
+    }
+    const { error: e2 } = await supabase.from("ruul_rythme_annonces").upsert(maj, { onConflict: "poster_id" });
+    if (e2) bilan.erreurs.push(`${l.poster_id} : suivi ${e2.message}`);
+  }
+  return { ok: true, posteurs: lignes.length, ...bilan };
+}
+
+/**
+ * 2/12 (Max) : la même annonce par WhatsApp, modèle ruul_payment_schedule (anglais), une fois APPROVED chez Meta,
+ * seulement aux posteurs qui ont donné leur accord WhatsApp (ni STOP, ni « ne plus contacter », ni arrêtés, numéro
+ * joignable), entre 9 h et 21 h chez eux. Une fois par posteur (ruul_rythme_annonces.whatsapp_at, et la clé
+ * anti-doublon de whatsapp_envois). Sans confirmer: true : le nombre de destinataires, rien ne part.
+ */
+async function rythmeAnnonceWhatsApp(supabase: Supabase, confirmer: boolean) {
+  const MODELE = "ruul_payment_schedule";
+  const approuve = (await modelesApprouves(supabase)).has(MODELE);
+  const { data, error } = await supabase.rpc("ruul_rythme_tableau");
+  if (error) throw error;
+  const lignes = (data ?? []) as { poster_id: string; nom: string | null; pays: string | null; rythme: number; prochain_paiement: string; montant_prevu: number }[];
+  // Seulement après le pop-up et l'email (sa ligne de suivi existe), et une seule fois.
+  const { data: faits } = await supabase.from("ruul_rythme_annonces").select("poster_id").not("popup_at", "is", null).is("whatsapp_at", null);
+  const prevenus = new Set(((faits ?? []) as { poster_id: string }[]).map((f) => f.poster_id));
+  const bilan = { envoyes: 0, sans_accord: 0, bloques: 0, hors_heure: 0, erreurs: [] as string[], reste: 0 };
+  const candidats: { l: (typeof lignes)[number]; e164: string }[] = [];
+  for (const l of lignes.filter((x) => prevenus.has(x.poster_id))) {
+    const c = await contactWhatsApp(supabase, l.poster_id);
+    if (!c.e164 || !c.optin || c.optout) { bilan.sans_accord++; continue; }
+    if (await numeroBloque(supabase, c.e164, l.poster_id)) { bilan.bloques++; continue; }
+    if (!heureOkWhatsApp(l.pays)) { bilan.hors_heure++; continue; }
+    candidats.push({ l, e164: c.e164 });
+  }
+  if (!confirmer || !approuve) {
+    return {
+      ok: true, simulation: true, modele_approuve: approuve, a_envoyer: candidats.length, ...bilan,
+      consigne: approuve ? "rien n'est parti : confirmer: true pour envoyer" : `rien ne part tant que ${MODELE} n'est pas APPROVED`,
+    };
+  }
+  const debut = Date.now();
+  for (const [i, { l, e164: numero }] of candidats.entries()) {
+    if (Date.now() - debut > 110_000) { bilan.reste = candidats.length - i; break; }
+    const variables = variablesRythmeWhatsApp({ prenom: l.nom, semaines: l.rythme, date: l.prochain_paiement, montant: Number(l.montant_prevu) });
+    const r = await envoyerWhatsApp(supabase, {
+      e164: numero, posterId: l.poster_id, motif: "rythme_ruul", cle: `ruul_rythme:2026-12:${l.poster_id}`,
+      modele: { nom: MODELE, langue: "en", variables }, sauterSiInjoignable: true,
+    });
+    if (r.ok) {
+      bilan.envoyes++;
+      const { error: e } = await supabase.from("ruul_rythme_annonces").update({ whatsapp_at: new Date().toISOString() }).eq("poster_id", l.poster_id);
+      if (e) bilan.erreurs.push(`${l.poster_id} : suivi ${e.message}`);
+    } else bilan.erreurs.push(`${l.poster_id} : ${r.statut} ${r.erreur ?? ""}`.trim());
+  }
+  return { ok: true, a_envoyer: candidats.length, ...bilan };
+}
+
 /** Le texte du nudge Ruul (point 2), en anglais : pas commencé, ou X posts sur Y. */
 function texteNudgeRuul(prenom: string | null, liens: number, prevus: number, pasCommence: boolean): string {
   const debut = `Hi ${(prenom ?? "").trim() || "there"}, `;
@@ -1050,8 +1173,8 @@ const SYNC_ESSAIS = 5;
 const URL_DASHBOARD = "https://sophia-marketing-orga.vercel.app";
 const EMAIL_RUUL_OBJET = "Add your Ruul email so we can pay you";
 // 26/11 (Max) : Ruul n'envoie plus d'invitation : le lien personnel d'inscription (API Ruul) est sur le dashboard.
-const EMAIL_RUUL_TEXTE = "Hi {prenom},\n\nWe still need your Ruul email to pay you every Monday. Log in to your dashboard (Sophia OS) and add it at the top of the page.\n\nNo Ruul account yet? You don't need to wait for an email from Ruul: once your Ruul email is saved, your personal Ruul link is on your dashboard (« Open my Ruul setup »). Create your account with the address shown on your dashboard.";
-const EMAIL_RUUL_SLACK = "Hi {prenom}! We still need your Ruul email to pay you every Monday. Please add it at the top of your Sophia dashboard: https://sophia-marketing-orga.vercel.app 🙏";
+const EMAIL_RUUL_TEXTE = "Hi {prenom},\n\nWe still need your Ruul email to pay you. Log in to your dashboard (Sophia OS) and add it at the top of the page.\n\nNo Ruul account yet? You don't need to wait for an email from Ruul: once your Ruul email is saved, your personal Ruul link is on your dashboard (« Open my Ruul setup »). Create your account with the address shown on your dashboard.";
+const EMAIL_RUUL_SLACK = "Hi {prenom}! We still need your Ruul email to pay you. Please add it at the top of your Sophia dashboard: https://sophia-marketing-orga.vercel.app 🙏";
 
 interface RelanceEmailRuul {
   poster_id: string;
@@ -2108,6 +2231,8 @@ async function relanceCohorte(supabase: Supabase, body: any) {
         const langue = await langueDuPosteur(supabase, l.p.id);
         const w = await envoyerWhatsApp(supabase, {
           e164: l.wa!.e164, posterId: l.p.id, motif: "relance_cohorte", cle: `relance_cohorte:${l.p.id}:${jour}`, modele: l.wa!.modele, langueCible: langue,
+          // 0913 : un numéro refusé pour de bon par Meta (131026, 130497) n'est plus essayé.
+          sauterSiInjoignable: true,
         });
         if (w.ok) base.canaux.push("whatsapp");
         else base.erreur = `whatsapp : ${w.erreur ?? w.statut}`;
@@ -2155,6 +2280,8 @@ async function relanceCohorte(supabase: Supabase, body: any) {
           const w = await envoyerWhatsApp(supabase, {
             e164: l.wa.e164, posterId: l.p.id, motif: "relance_cohorte", cle: `relance_cohorte:${l.p.id}:${jour}`,
             ...(m.waTexte ? { texte: m.waTexte } : { modele: m.modele, langueCible: m.langue }),
+            // 0913 : un numéro refusé pour de bon par Meta (131026, 130497) n'est plus essayé (l'email part quand même).
+            sauterSiInjoignable: true,
           });
           if (w.ok) base.canaux.push("whatsapp");
           else erreurs.push(`whatsapp : ${w.erreur ?? w.statut}`);

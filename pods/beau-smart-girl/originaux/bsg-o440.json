@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o440",
+  "type_bleo": "full_test",
+  "titre": "ce que la lecture m'a appris sur l'indépendance #independance #lecture #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Aucun fait daté. Angle : indépendance, savoir plus que la plupart des filles de son âge. Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3cfbf024",
+      "texte_overlay": "ce que la lecture\nm'a appris sur l'indépendance",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a51eeb3a",
+      "texte_overlay": "1. on peut voyager seule\n\nun livre suffit\npour partir loin.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "29f50eae",
+      "texte_overlay": "2. on peut penser par soi-même\n\nchaque livre\nun nouvel avis.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "5d503bc0",
+      "texte_overlay": "3. on n'a pas besoin d'approbation\n\nles héroïnes que j'aime\nn'en demandaient pas.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "b29f4af3",
+      "texte_overlay": "4. on peut apprendre seule\n\nsans prof,\nsans programme.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "6dad7e60",
+      "texte_overlay": "5. on se suffit davantage\n\navant, j'avais besoin des autres pour m'occuper.\nmaintenant, j'apprends un truc sur le monde chaque matin. et une soirée seule est un vrai plaisir.",
+      "texte_sophia": "5. on se suffit davantage\n\navant, j'avais besoin des autres pour m'occuper.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et une soirée seule est un vrai plaisir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "c'est quel livre, pour toi ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "647cb5ea"
+    }
+  ]
+}

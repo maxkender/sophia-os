@@ -11,7 +11,10 @@
   "hu": "10/10 egyedül űzhető hobbi, ami tényleg működik, ha adhd-s vagy",
   "it": "10/10 hobby da fare da soli che funzionano se hai l'adhd",
   "pt-BR": "10/10 hobbies solo que funcionam de verdade se você tem tdah",
-  "sr": "10/10 hobija za sebe koji stvarno pomažu ako imaš adhd"
+  "sr": "10/10 hobija za sebe koji stvarno pomažu ako imaš adhd",
+  "cs": "10/10 koníčků o samotě, co fakt fungují s adhd",
+  "lv": "10/10 hobiji vienatnē, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan yalnız hobiler"
  },
  "legendes": {
   "en": "#adhd #hobbies #solo #focus #brain",
@@ -23,7 +26,10 @@
   "hu": "#adhd #hobbi #egyedül #fókusz #agy",
   "it": "#adhd #hobby #dasoli #concentrazione #cervello",
   "pt-BR": "#tdah #hobbies #sozinha #foco #cerebro",
-  "sr": "#adhd #hobi #sam #fokus #mozak"
+  "sr": "#adhd #hobi #sam #fokus #mozak",
+  "cs": "#adhd #konicky #osamote #fokus #mozek",
+  "lv": "#adhd #hobiji #vienatnē #fokuss #smadzenes",
+  "tr": "#dehb #hobiler #yalnız #odak #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +83,18 @@
    "sr": {
     "titre": "10/10 hobija za sebe koji\nstvarno pomažu ako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků o samotě, co\nfakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji vienatnē, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten işe\nyarayan yalnız hobiler",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -164,6 +182,30 @@
      "ograničen film te tera da primetiš svetlo i staneš pre okidanja, a čekanje na slike je _malo uzbuđenje_"
     ],
     "chute": "jeftin polovan aparat i jedan film"
+   },
+   "cs": {
+    "nom": "analogová fotografie",
+    "accroche": "jen _36 snímků_, takže _vybíráš_",
+    "colonne": [
+     "omezený film tě naučí všímat si světla a zastavit se před fotkou, a čekání na fotky je _malé vzrušení_"
+    ],
+    "chute": "levný foťák z bazaru a jeden film"
+   },
+   "lv": {
+    "nom": "filmu fotogrāfija",
+    "accroche": "tikai _36 kadri_, tāpēc tu _izvēlies_",
+    "colonne": [
+     "ierobežota filmiņa liek pamanīt gaismu un apstāties pirms kadra, un gaidīt bildes ir _mazs prieks_"
+    ],
+    "chute": "lēts lietots fotoaparāts un viena filmiņa"
+   },
+   "tr": {
+    "nom": "analog fotoğraf",
+    "accroche": "sadece _36 kare_, o yüzden _seçersin_",
+    "colonne": [
+     "sınırlı bir film ışığı fark ettirir ve çekmeden önce durdurur, fotoğrafları beklemek de _küçük bir heyecan_"
+    ],
+    "chute": "ucuz ikinci el bir makine ve bir rulo film"
    }
   },
   {
@@ -384,6 +426,30 @@
      "seckanje i tajming drže ruke zauzetim, a večera je dokaz da si nešto _završio_"
     ],
     "chute": "jedan novi recept svake nedelje"
+   },
+   "cs": {
+    "nom": "jeden nový recept",
+    "accroche": "_jasný seznam_ kroků a _odměna_ na konci",
+    "colonne": [
+     "krájení a hlídání času zaměstná ruce a večeře je důkaz, že jsi něco _dokončil_"
+    ],
+    "chute": "jeden nový recept každou neděli"
+   },
+   "lv": {
+    "nom": "viena jauna recepte",
+    "accroche": "_skaidrs soļu saraksts_ un _balva_ beigās",
+    "colonne": [
+     "griešana un laiks tur rokas aizņemtas, un vakariņas ir pierādījums, ka tu kaut ko _pabeidzi_"
+    ],
+    "chute": "viena jauna recepte katru svētdienu"
+   },
+   "tr": {
+    "nom": "yeni bir tarif denemek",
+    "accroche": "_net bir adım listesi_ ve sonunda bir _ödül_",
+    "colonne": [
+     "doğramak ve zamanlamak ellerini meşgul eder, akşam yemeği bir şeyi _bitirdiğinin_ kanıtı"
+    ],
+    "chute": "her pazar yeni bir tarif"
    }
   },
   {
@@ -481,6 +547,33 @@
      "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
     ],
     "chute": "jedna sala, jedan sat, pa izlaziš"
+   },
+   "cs": {
+    "nom": "jít do muzea sám",
+    "accroche": "nikoho nenásleduješ, _vlastní tempo_",
+    "colonne": [
+     "přeskočíš, co tě nudí, a u jednoho obrazu zůstaneš, jak dlouho chceš",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden sál, jedna hodina, pak odejdi"
+   },
+   "lv": {
+    "nom": "iet uz muzeju vienam",
+    "accroche": "nav jāseko nevienam, _savs temps_",
+    "colonne": [
+     "tu izlaid to, kas garlaiko, un paliec pie vienas gleznas, cik ilgi vien gribi",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena zāle, viena stunda, tad ej"
+   },
+   "tr": {
+    "nom": "müzeye tek başına gitmek",
+    "accroche": "takip edecek kimse yok, _kendi hızın_",
+    "colonne": [
+     "sıkıldığın yeri atlar, bir tablonun önünde istediğin kadar kalırsın",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir salon, bir saat, sonra çık"
    }
   },
   {
@@ -568,6 +661,30 @@
      "pisanje usporava trkački um na brzinu tvoje ruke, a papir _ne osuđuje_"
     ],
     "chute": "tri reda pred spavanje su dovoljna"
+   },
+   "cs": {
+    "nom": "psaní deníku",
+    "accroche": "myšlenky _z hlavy_ _na papír_",
+    "colonne": [
+     "psaní zpomalí uhánějící mysl na rychlost ruky a stránka _nesoudí_"
+    ],
+    "chute": "stačí tři řádky před spaním"
+   },
+   "lv": {
+    "nom": "dienasgrāmata",
+    "accroche": "domas _no galvas_ _uz papīra_",
+    "colonne": [
+     "rakstīšana palēnina skrienošu prātu līdz rokas ātrumam, un lapa _nenosoda_"
+    ],
+    "chute": "pietiek ar trim rindām pirms gulētiešanas"
+   },
+   "tr": {
+    "nom": "günlük yazmak",
+    "accroche": "düşüncelerin _kafandan çıkıp_ _kağıda_",
+    "colonne": [
+     "yazmak koşan bir zihni elinin hızına indirir, sayfa da _yargılamaz_"
+    ],
+    "chute": "yatmadan önce üç satır yeter"
    }
   }
  ]

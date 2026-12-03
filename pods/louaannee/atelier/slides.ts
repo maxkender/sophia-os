@@ -92,6 +92,10 @@ export type Zone = {
   decalage?: [number, number];
   /** `tiktok` : les lettres posées sur un décor à part (x de début et de fin), refaites de la photo décalée qui le continue. */
   pieces?: { x: [number, number]; decalage: [number, number] }[];
+  /** `tiktok` : l'image PROPRE aussi refaite de la photo décalée (`decalage`), pas par la retouche par exemples (une texture répétée : des quartiers de fruits). */
+  copie?: boolean;
+  /** `tiktok` : pixels de plus autour de ses lettres et de leur ombre (une ombre plus large que celle de TikTok). */
+  marge?: number;
   /** `tiktok` : largeur où le nouveau texte peut s’étaler, centré sur le sien (840 par défaut, comme les retours à la ligne de TikTok). */
   largeur?: number;
   /** `flou` : un flou doux en ellipse de ce rayon (px) au lieu de la pixellisation (le relief d'une marque). */
@@ -757,7 +761,7 @@ function effacerPolice(ctx: Ctx, base: Pixels, z: Zone, cal: Calage[], lignes: s
     }
   };
   // Ses lettres, leur liseré, puis l'ombre de TikTok (un peu plus bas).
-  dilate(masque, 4);
+  dilate(masque, 4 + (z.marge ?? 0));
   const ombre = masque.slice();
   for (let j = Hh - 1; j >= 4; j--) for (let i = 0; i < W; i++) if (ombre[(j - 2) * W + i] || ombre[(j - 3) * W + i] || ombre[(j - 4) * W + i]) masque[j * W + i] = 1;
   // Les franges claires qui restent autour (jusqu'à 4 px de plus).
@@ -776,7 +780,7 @@ function effacerPolice(ctx: Ctx, base: Pixels, z: Zone, cal: Calage[], lignes: s
         masque[p] = 0;
       }
   }
-  if (exemplaire) inpainter(d, masque, W, Hh);
+  if (exemplaire && !(z.copie && z.decalage)) inpainter(d, masque, W, Hh);
   else if (z.decalage) {
     const [dx, dy] = z.decalage;
     // Le masque adouci d'un pixel vers l'extérieur : la texture recopiée se fond dans la photo.

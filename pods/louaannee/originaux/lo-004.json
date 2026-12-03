@@ -13,7 +13,7 @@
  "musique_titre": "Bancroft by Lemtom",
  "musique_url": "https://www.tiktok.com/music/Bancroft-7220987005978168069",
  "inspirations": [],
- "notes": "Premier original d'après @visionboards4u (3e compte modèle, 02/12) : « best foods for weight loss » (1,4 M vues, 03/08, 5 slides). Sur chaque slide, trois plats l'un sur l'autre, chacun avec son nom en capitales et une phrase blanche ; aucune marque, aucune célébrité. Images PROPRES sans IA : ses lettres recalées dans leur police (une zone par ligne, son texte est aligné à gauche) et refaites par retouche par exemples ; le titre noir de sa couverture (sur le tapis gris) refait par retouche par exemples. Le texte de chaque slide en anglais, minuscules, trois lignes (une par plat ; sa référence montre où poser chacune) ; « fulllonger », sa coquille, corrigée en « full longer ». Slide 6, la DERNIÈRE : la slide Calyra (slide_app), un bol saumon-quinoa de la banque de l'OS (5b5c288b) et la vraie capture de Calyra, libellés anglais ; son texte pont sans appli, réécrit par l'OS avec la pub Calyra. Sa dernière slide à elle (une pub d'une autre appli) n'existe pas dans ce post. Full test. ÉTAT 02/12 : PAS DÉPOSÉ. Rendu propre parfait sur la couverture (titre refait par motif), les baies et le poulet ; ailleurs, des restes de ses lettres et de leur ombre (pommes, pastèque, orange, œufs, concombre, patate douce, avoine, avocat, épinards, thon) : sa police est plus fine que le Classique SemiBold recalé, le masque ne couvre pas tout. À reprendre : élargir l'effacement de l'ombre ou une zone motif serrée par ligne, sans chevauchement (essai motif sur les boîtes entières : pire).",
+ "notes": "Premier original d'après @visionboards4u (3e compte modèle, 02/12) : « best foods for weight loss » (1,4 M vues, 03/08, 5 slides). Sur chaque slide, trois plats l'un sur l'autre, chacun avec son nom en capitales et une phrase blanche ; aucune marque, aucune célébrité. Images PROPRES sans IA : ses lettres recalées dans leur police (une zone par ligne, son texte est aligné à gauche) et refaites par retouche par exemples ; le titre noir de sa couverture (sur le tapis gris) refait par retouche par exemples. Le texte de chaque slide en anglais, minuscules, trois lignes (une par plat ; sa référence montre où poser chacune) ; « fulllonger », sa coquille, corrigée en « full longer ». Slide 6, la DERNIÈRE : la slide Calyra (slide_app), un bol saumon-quinoa de la banque de l'OS (5b5c288b) et la vraie capture de Calyra, libellés anglais ; son texte pont sans appli, réécrit par l'OS avec la pub Calyra. Sa dernière slide à elle (une pub d'une autre appli) n'existe pas dans ce post. Full test. ÉTAT 02/12 : PAS DÉPOSÉ. Rendu propre parfait sur la couverture (titre refait par motif), les baies et le poulet ; ailleurs, des restes de ses lettres et de leur ombre (pommes, pastèque, orange, œufs, concombre, patate douce, avoine, avocat, épinards, thon) : sa police est plus fine que le Classique SemiBold recalé, le masque ne couvre pas tout. À reprendre : élargir l'effacement de l'ombre ou une zone motif serrée par ligne, sans chevauchement (essai motif sur les boîtes entières : pire). 03/12 : essais (marge d'ombre +3 px : pire ; copie de la photo décalée : pire, sauf sur le thon, gardée). Ce gabarit (texte fin sur des textures de fruits) ne se rend pas propre avec la retouche de l'atelier : lo-004 reste NON DÉPOSÉ.",
  "images": {
   "images/source/7669909708622286111/1.jpg": {
    "source": "sa slide",
@@ -432,7 +432,12 @@
       164,
       69
      ],
-     "ancien": "TUNA"
+     "ancien": "TUNA",
+     "decalage": [
+      150,
+      -180
+     ],
+     "copie": true
     },
     {
      "id": "c2",
@@ -443,7 +448,12 @@
       492,
       79
      ],
-     "ancien": "high protein & filling"
+     "ancien": "high protein & filling",
+     "decalage": [
+      150,
+      -180
+     ],
+     "copie": true
     }
    ],
    "texte_overlay": "chicken breast: lean protein, supports muscle\nspinach: low calorie & nutrient dense\ntuna: high protein & filling",

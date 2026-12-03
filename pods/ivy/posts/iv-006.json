@@ -30,12 +30,68 @@
   "titre": "swing lynn",
   "url": "https://www.tiktok.com/music/swing-lynn-6805307191386557190"
  },
- "notes": "Full test : accroche neuve « 3 Cosas que puedes aprender en lugar de hacer scroll », au format de sa famille « 3 Hobbies… » (927,6 k et 439,9 k), thème « amarillo ». Points à nous (mythologie grecque, un tableau par jour, origami), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Faits : le talon d’Achille vient du mythe où Thétis plonge Achille dans le Styx en le tenant par le talon (Stace, Achilléide) ; Van Gogh a peint Wheat Field with Cypresses en juin 1889 pendant son séjour à l’asile Saint-Paul de Saint-Rémy-de-Provence, où il était entré volontairement en mai 1889 (notice du Met, 436535). 7 langues traduites à la main (3/12).",
- "oeuvres": {},
+ "notes": "Full test : accroche neuve « 3 Cosas que puedes aprender en lugar de hacer scroll », au format de sa famille « 3 Hobbies… » (927,6 k et 439,9 k), thème « amarillo ». Points à nous (mythologie grecque, un tableau par jour, origami), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Faits : le talon d’Achille vient du mythe où Thétis plonge Achille dans le Styx en le tenant par le talon (Stace, Achilléide) ; Van Gogh a peint Wheat Field with Cypresses en juin 1889 pendant son séjour à l’asile Saint-Paul de Saint-Rémy-de-Provence, où il était entré volontairement en mai 1889 (notice du Met, 436535). 7 langues traduites à la main (3/12). Images : objets du Met détourés sans IA (miroir égyptien vers 1490 av. J.-C., éventail plié vers 1775, statuette d’Athéna à la chouette vers 460 av. J.-C., modèles de pliage japonais Origata tehon de 1697) ; Van Gogh, Wheat Field with Cypresses (1889, Met 436535).",
+ "oeuvres": {
+  "images/objets/miroir-egyptien.png": {
+   "musee": "The Met",
+   "id": "545128",
+   "titre": "Mirror",
+   "artiste": "",
+   "date": "ca. 1491–1473 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/545128"
+  },
+  "images/objets/eventail-plie.png": {
+   "musee": "The Met",
+   "id": "209729",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1775",
+   "url": "https://www.metmuseum.org/art/collection/search/209729"
+  },
+  "images/objets/athena-chouette.png": {
+   "musee": "The Met",
+   "id": "254648",
+   "titre": "Bronze statuette of Athena flying her owl",
+   "artiste": "",
+   "date": "ca. 460 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/254648"
+  },
+  "images/oeuvres/champ-cypres.jpg": {
+   "musee": "The Met",
+   "id": "436535",
+   "titre": "Wheat Field with Cypresses",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436535"
+  },
+  "images/objets/pliages.png": {
+   "musee": "The Met",
+   "id": "78428",
+   "titre": "Models of Paper Folding (Origata tehon)",
+   "artiste": "",
+   "date": "1697",
+   "url": "https://www.metmuseum.org/art/collection/search/78428"
+  }
+ },
  "slides": [
   {
    "type": "couverture",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/miroir-egyptien.png",
+     "x": 20,
+     "y": -40,
+     "l": 200,
+     "rot": -18
+    },
+    {
+     "image": "images/objets/eventail-plie.png",
+     "x": 640,
+     "y": 1010,
+     "l": 440,
+     "rot": -6
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -114,7 +170,15 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/athena-chouette.png",
+     "x": 780,
+     "y": 560,
+     "l": 270,
+     "rot": 3
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -220,6 +284,13 @@
      "x": 800,
      "y": 540,
      "l": 220
+    },
+    {
+     "image": "images/oeuvres/champ-cypres.jpg",
+     "x": 730,
+     "y": 920,
+     "l": 330,
+     "rot": 3
     }
    ],
    "deco": [
@@ -231,7 +302,7 @@
     }
    ],
    "largeur": {
-    "liste": 560
+    "liste": 540
    },
    "es": {
     "surtitre": "Descubre",
@@ -313,7 +384,15 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/pliages.png",
+     "x": 720,
+     "y": 990,
+     "l": 400,
+     "rot": -4
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",

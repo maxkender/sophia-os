@@ -1,0 +1,276 @@
+{
+ "post_id": "7714750141558836502",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to fix your",
+      "doomscrolling addiction"
+     ],
+     "fr": "10/10 habitudes pour arrêter de doomscroller",
+     "texte": "10/10 Gewohnheiten gegen deine Doomscrolling-Sucht"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(wissenschaftlich belegt)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_6547226f.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "turn your phone grayscale"
+     ],
+     "fr": "passe ton tel [[en noir et blanc]]",
+     "texte": "Handy auf [[Graustufen]]"
+    },
+    "T2": {
+     "en": [
+      "settings, accessibility, colour filters, grayscale. it",
+      "takes 10 seconds"
+     ],
+     "fr": "réglages, accessibilité, filtres couleur, niveaux de gris. [[10 secondes]] chrono",
+     "texte": "Einstellungen, Bedienungshilfen, Farbfilter, Graustufen. dauert [[10 Sekunden]]"
+    },
+    "T3": {
+     "en": [
+      "apps use bright",
+      "colours on purpose,",
+      "they give your brain a",
+      "little hit of dopamine",
+      "every time you open",
+      "them"
+     ],
+     "fr": "les applis sont [[super colorées]] exprès, ça file à ton cerveau une mini dose de dopamine à chaque ouverture",
+     "texte": "Apps nutzen [[knallige Farben]] mit Absicht, sie geben deinem Gehirn bei jedem Öffnen einen kleinen Dopamin-Kick"
+    },
+    "T4": {
+     "en": [
+      "in black and white tiktok suddenly looks boring,",
+      "and you put your phone down way sooner"
+     ],
+     "fr": "en noir et blanc, tiktok devient d'un coup [[chiant]], et tu lâches ton tel [[bien plus tôt]]",
+     "texte": "in Schwarz-Weiß wirkt tiktok plötzlich [[langweilig]] und du legst das Handy [[viel früher]] weg"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "actually read the slides"
+     ],
+     "fr": "[[lis les slides]] pour de vrai",
+     "texte": "[[lies die Slides]] richtig"
+    },
+    "T2": {
+     "en": [
+      "if you just skimmed the headings, that's exactly",
+      "what doomscrolling trained you to do"
+     ],
+     "fr": "si t'as juste survolé les titres, c'est exactement [[ce que le doomscroll t'a appris à faire]]",
+     "texte": "wenn du nur die Überschriften überflogen hast, genau [[das hat dir Doomscrolling beigebracht]]"
+    },
+    "T4": {
+     "en": [
+      "your brain wants the",
+      "next thing before it's",
+      "finished the last one"
+     ],
+     "fr": "ton cerveau veut la suite [[avant d'avoir fini le truc d'avant]]",
+     "texte": "dein Gehirn will das Nächste, [[bevor das Letzte fertig ist]]"
+    },
+    "T5": {
+     "en": [
+      "most people won't",
+      "even read this part,",
+      "so go back and read",
+      "the slides properly"
+     ],
+     "fr": "presque personne ne lira ce passage, alors remonte et [[lis vraiment les slides]]",
+     "texte": "die meisten lesen diesen Teil nicht mal, also geh zurück und [[lies die Slides richtig]]"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "replace it instead of quitting"
+     ],
+     "fr": "remplace-le [[au lieu d'arrêter]]",
+     "texte": "ersetz es, [[statt aufzuhören]]"
+    },
+    "T2": {
+     "en": [
+      "when you get bored, the",
+      "urge to scroll will come",
+      "anyway, so have something",
+      "ready"
+     ],
+     "fr": "quand tu t'ennuies, l'envie de scroller [[reviendra quoi qu'il arrive]], alors prévois un truc",
+     "texte": "wenn dir langweilig ist, kommt der Drang zu scrollen [[sowieso]], also halt was bereit"
+    },
+    "T3": {
+     "en": [
+      "a book, a walk, a",
+      "sketchbook, anything",
+      "offline"
+     ],
+     "fr": "un livre, une balade, un carnet, [[appeler un pote]]",
+     "texte": "ein Buch, ein Spaziergang, Skizzen, [[ein Anruf]]"
+    },
+    "T4": {
+     "en": [
+      "i use this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "fr": "et si je prends mon tel quand même, [[5 min de leçon sur l'appli Sophia]]",
+     "texte": "und wenn ich doch zum Handy greife: [[5 Min Lektion in der Sophia-App]]"
+    },
+    "T5": {
+     "en": [
+      "your brain just needs a new",
+      "routine for the same trigger"
+     ],
+     "fr": "ton cerveau veut juste [[une nouvelle routine]] pour le même déclic",
+     "texte": "dein Hirn braucht nur [[eine neue Routine]] für denselben Trigger"
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T6",
+      "T7"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "put your phones in the middle"
+     ],
+     "fr": "posez vos tels [[au milieu]]",
+     "texte": "legt eure Handys [[in die Mitte]]"
+    },
+    "T2": {
+     "en": [
+      "out with friends? stack your phones on the table,",
+      "first one to grab theirs pays the bill"
+     ],
+     "fr": "entre potes ? empilez vos tels sur la table, le premier qui craque [[paie l'addition]]",
+     "texte": "mit Freunden unterwegs? Handys auf einen Stapel, wer zuerst zugreift, [[zahlt die Rechnung]]"
+    },
+    "T3": {
+     "en": [
+      "you'll realise how often",
+      "you reach for it without",
+      "thinking"
+     ],
+     "fr": "tu verras combien de fois tu [[le prends sans réfléchir]]",
+     "texte": "du merkst, wie oft du [[ohne Nachdenken danach greifst]]"
+    },
+    "T4": {
+     "en": [
+      "and you actually talk to",
+      "each other for once, it's",
+      "so fun!!"
+     ],
+     "fr": "et vous [[vous parlez vraiment]] pour une fois, c'est trop bien !!",
+     "texte": "und ihr [[redet endlich mal miteinander]], macht so viel Spaß!!"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop scrolling in bed"
+     ],
+     "fr": "arrête de scroller [[au lit]]",
+     "texte": "kein Scrollen [[im Bett]]"
+    },
+    "T2": {
+     "en": [
+      "one more video turns into 2am, and your brain",
+      "starts linking bed with scrolling instead of sleep"
+     ],
+     "fr": "une vidéo de plus et il est [[2h du mat]], et ton cerveau associe le lit [[au scroll au lieu du sommeil]]",
+     "texte": "ein Video noch wird zu [[2 Uhr nachts]] und dein Gehirn verbindet das Bett mit [[Scrollen statt Schlafen]]"
+    },
+    "T3": {
+     "en": [
+      "charge your phone",
+      "across the room",
+      "and read a few",
+      "pages instead"
+     ],
+     "fr": "charge ton tel [[à l'autre bout de la pièce]] et lis quelques pages",
+     "texte": "lad dein Handy [[am anderen Ende des Zimmers]] und lies ein paar Seiten"
+    },
+    "T4": {
+     "en": [
+      "you fall asleep faster and wake up without",
+      "reaching for your phone"
+     ],
+     "fr": "tu t'endors plus vite et tu te réveilles [[sans te jeter sur ton tel]]",
+     "texte": "du schläfst schneller ein und wachst auf, [[ohne nach dem Handy zu greifen]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

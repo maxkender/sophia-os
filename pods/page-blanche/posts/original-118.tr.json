@@ -1,0 +1,312 @@
+{
+ "post_id": "original-118",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "texte": "hayatını [[sessizce yöneten]] 5 bilişsel önyargı"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(artık her yerde göreceksin)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1af791a2.jpg",
+      "boite": [
+       0,
+       0,
+       2496,
+       1664
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "try body doubling"
+     ],
+     "texte": "[[doğrulama yanlılığı]]"
+    },
+    "T2": {
+     "en": [
+      "work next to someone else, a friend on facetime,",
+      "a library, a café full of people"
+     ],
+     "texte": "sana hak veren şeyleri fark edip gerisini geçiyorsun, sonra buna araştırma diyorsun"
+    },
+    "T3": {
+     "en": [
+      "just having another",
+      "person there makes it",
+      "way easier to start",
+      "and stay on task"
+     ],
+     "texte": "yeni iş arkadaşına bir kez kaba de, [[artık sadece kaba anlarını hatırlarsın]]"
+    },
+    "T4": {
+     "en": [
+      "it's one of the most",
+      "popular adhd tricks",
+      "for a reason,",
+      "especially when you",
+      "can't make yourself",
+      "start"
+     ],
+     "texte": "nasıl fark edilir: bir şey sana fazla kolay hak veriyorsa, [[fikrini neyin değiştireceğini]] sor"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0c06f4bc.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop checking your phone first thing",
+      "in the morning"
+     ],
+     "texte": "[[batık maliyet yanılgısı]], yani \"buraya kadar geldim\""
+    },
+    "T2": {
+     "en": [
+      "the first thing you see sets the tone, and right",
+      "now it’s notifications and other people’s lives"
+     ],
+     "texte": "devam ediyorsun çünkü zaten çok emek verdin, hâlâ buna değdiği için değil"
+    },
+    "T3": {
+     "en": [
+      "give yourself the",
+      "first 30 minutes",
+      "without your phone"
+     ],
+     "texte": "kötü bir filmi [[bileti aldın diye]] sonuna kadar izlemek"
+    },
+    "T4": {
+     "en": [
+      "you start the day doing what you chose, instead of",
+      "reacting to whatever your phone throws at you"
+     ],
+     "texte": "nasıl fark edilir: \"bugün başlıyor olsam [[yine bunu seçer miydim?]]\" diye sor. giden zaman zaten gitti"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_c88fae78.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn a second language"
+     ],
+     "texte": "[[spot ışığı etkisi]]"
+    },
+    "T2": {
+     "en": [
+      "hearing someone switch into another language",
+      "is instantly attractive"
+     ],
+     "texte": "lekeni, yazım hatanı, garip el sallamanı herkesin gördüğünü sanıyorsun"
+    },
+    "T3": {
+     "en": [
+      "duolingo, shows",
+      "with subtitles,",
+      "talking to people,",
+      "whatever works",
+      "for you"
+     ],
+     "texte": "çoğu kişi fark etmedi bile. [[herkes kendi gafını düşünmekle meşgul]]"
+    },
+    "T4": {
+     "en": [
+      "and you get to talk to more people, which makes",
+      "you way more interesting"
+     ],
+     "texte": "nasıl fark edilir: başkasının utanç anını hatırlamaya çalış. [[hatırlayamazsın]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_287e0065.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "[[her gün bir önyargı]] öğren"
+    },
+    "T2": {
+     "en": [
+      "short form content is",
+      "frying your attention span"
+     ],
+     "texte": "onlarca var ve her birinin bir adı var"
+    },
+    "T3": {
+     "en": [
+      "books are proven to make",
+      "you smarter, more",
+      "empathetic and more",
+      "successful"
+     ],
+     "texte": "adını öğrenince onu [[kendi kafanda yakalamaya]] başlıyorsun"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i",
+      "read for 20 minutes"
+     ],
+     "texte": "bugün [[Sophia uygulamasında]] 5 dakikam: rönesans neden italya'da başladı. yarın belki bir önyargı"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write it down the second you think of it"
+     ],
+     "texte": "[[erişilebilirlik yanılgısı]]"
+    },
+    "T2": {
+     "en": [
+      "a task, an idea, something you need to buy. if you",
+      "don't write it down right away, it's gone in 30",
+      "seconds"
+     ],
+     "texte": "olasılığı, aklına ne kadar hızlı örnek geldiğine göre ölçüyorsun. haberde bir uçak kazası görünce uçmak riskli geliyor"
+    },
+    "T3": {
+     "en": [
+      "your brain can only hold",
+      "a few things at once."
+     ],
+     "texte": "korkutucu bir hikâye [[sıkıcı bir gerçeği ezer]]"
+    },
+    "T4": {
+     "en": [
+      "so give it a notebook and",
+      "stop trying to remember",
+      "everything."
+     ],
+     "texte": "nasıl fark edilir: [[\"bu yaygın mı, yoksa sadece akılda kalıcı mı?\"]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_4e403e23.jpg",
+      "boite": [
+       0,
+       0,
+       2208,
+       1888
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "[[çapa etkisi]]"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "gördüğün ilk sayı, sonraki her tahminini büküyor"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "60 liralık kahve pahalı gelir, yanındaki 90 lira olana kadar. [[artık 60 normal]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "nasıl fark edilir: [[önce kendi rakamını belirle]]. bunu [[her indirime kanan]] arkadaşına gönder"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_18e9b6ce.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  }
+ }
+}

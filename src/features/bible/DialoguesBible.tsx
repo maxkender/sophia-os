@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 
 import { resoudreLiens } from "./api";
 import {
-  ajouterComptes, type CarteLabel, type GenreLabel, carteDuLabel, carteValidable, type CompteBible, creerCarte, detacherCarte, fusionnerCartes, handlesDuTexte, type LabelOs, labelsSansBloc, LIBELLE_BADGE, marquerPodz, modifierCarte,
+  ajouterComptes, bilanAjout, type CarteLabel, type GenreLabel, carteDuLabel, carteValidable, type CompteBible, creerCarte, detacherCarte, fusionnerCartes, handlesDuTexte, type LabelOs, labelsSansBloc, LIBELLE_BADGE, marquerPodz, modifierCarte,
   nomCarte, PREFIXE_LABEL, rafraichirMiniatures, rattacherCarte, REMARQUE_UGC, type Section, SECTIONS, sectionsApps, validerCarte,
 } from "./moodboard";
 import { genreDuLabel } from "@/features/moteur/themeLabel";
@@ -387,7 +387,12 @@ export function DialogueFusion({ carte, cartes, nbComptes, onFermer, onFini }: {
   );
 }
 
-export function DialogueAjout({ ouvert, cartes, labels = [], onFermer, onFini }: { ouvert: boolean; cartes: CarteLabel[]; labels?: LabelOs[]; onFermer: () => void; onFini: () => void }) {
+export function DialogueAjout({ ouvert, cartes, labels = [], ouEstLaSource, onFermer, onFini }: {
+  ouvert: boolean; cartes: CarteLabel[]; labels?: LabelOs[];
+  /** Où trouver un compte déjà importé : l'onglet de sa source et ses labels (nul : source inconnue de la page). */
+  ouEstLaSource?: (handle: string) => { onglet: string; labels: string[] } | null;
+  onFermer: () => void; onFini: () => void;
+}) {
   const [texte, setTexte] = React.useState("");
   const [apps, setApps] = React.useState<Section[]>([]);
   const [valeur, setValeur] = React.useState("");
@@ -419,7 +424,7 @@ export function DialogueAjout({ ouvert, cartes, labels = [], onFermer, onFini }:
       const r = await ajouterComptes(handles, carte, sections, { remarques: rem });
       // « À podzer » se marque sur le label choisi (0786), plus sur chaque compte.
       if (podzer && carte && !carte.a_podzer) await marquerPodz(carte.id, true);
-      setBilan(`${r.crees.length} ajouté${r.crees.length > 1 ? "s" : ""}${r.deja.length ? `, ${r.deja.length} déjà dans la Bible (rangé${r.deja.length > 1 ? "s" : ""} ici)` : ""}. Les miniatures arrivent dans une minute.`);
+      setBilan(bilanAjout(r, ouEstLaSource));
       setTexte("");
       setRemarques({});
       onFini();

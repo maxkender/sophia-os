@@ -1,0 +1,431 @@
+{
+ "id": "at-039",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 296100,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "first marathon do and don’ts",
+  "fr": "premier marathon : les do & don’ts",
+  "de": "erster marathon: die do & don’ts",
+  "it": "prima maratona: i do & don’ts",
+  "es-419": "primer maratón: los do & don’ts",
+  "hu": "első maraton: a do & don’ts",
+  "ro": "primul maraton: do & don’ts",
+  "tr": "ilk maraton: do & don’ts",
+  "el": "πρώτος μαραθώνιος: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #marathontraining #firstmarathon #girlswhorun #runningtips",
+  "fr": "#courseapied #marathon #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Full test (accroche jamais faite chez nous : le premier marathon), au format de leur tube (@hannah.run5, 296 k), style `objets`. Aucun objet neuf ; couverture : coureuse-longue. Carte Calyra au milieu des « Do » de la slide 3 (la cuisine). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-longue.png",
+   "en": {
+    "titre": "first marathon\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "premier marathon :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "erster marathon:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "prima maratona:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "primer maratón:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "első maraton:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "primul maraton:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "ilk maraton:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "πρώτος μαραθώνιος:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/montre.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/medaille.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the months before",
+    "do": [
+     "a 16-week plan",
+     "mostly\neasy runs",
+     "a rest day\nevery week"
+    ],
+    "dont": [
+     "racing your\nlong runs",
+     "skipping\nrest weeks"
+    ]
+   },
+   "fr": {
+    "titre": "les mois avant",
+    "do": [
+     "un plan sur\n16 semaines",
+     "surtout\ndu footing",
+     "un jour off\nchaque semaine"
+    ],
+    "dont": [
+     "tes sorties\nlongues à fond",
+     "jamais de\nsemaine cool"
+    ]
+   },
+   "de": {
+    "titre": "die monate davor",
+    "do": [
+     "16-wochen-plan",
+     "meist\nlockere läufe",
+     "ein ruhetag\npro woche"
+    ],
+    "dont": [
+     "lange läufe\nals rennen",
+     "ohne\nruhewochen"
+    ]
+   },
+   "it": {
+    "titre": "i mesi prima",
+    "do": [
+     "piano di\n16 settimane",
+     "quasi sempre\ncorse lente",
+     "un giorno\ndi riposo"
+    ],
+    "dont": [
+     "lunghi\na tutta",
+     "zero settimane\ndi scarico"
+    ]
+   },
+   "es-419": {
+    "titre": "los meses antes",
+    "do": [
+     "plan de\n16 semanas",
+     "casi todo\ntrote suave",
+     "un día\nde descanso"
+    ],
+    "dont": [
+     "fondos\na tope",
+     "cero semanas\nde descarga"
+    ]
+   },
+   "hu": {
+    "titre": "a hónapok előtte",
+    "do": [
+     "16 hetes terv",
+     "főleg\nkönnyű futás",
+     "heti egy\npihenőnap"
+    ],
+    "dont": [
+     "hosszúk\nteljes erővel",
+     "nincs\nkönnyített hét"
+    ]
+   },
+   "ro": {
+    "titre": "lunile dinainte",
+    "do": [
+     "plan de\n16 săptămâni",
+     "mai ales\nritm ușor",
+     "o zi de pauză\npe săptămână"
+    ],
+    "dont": [
+     "lungile\nla maximum",
+     "zero săptămâni\nde pauză"
+    ]
+   },
+   "tr": {
+    "titre": "önceki aylar",
+    "do": [
+     "16 haftalık\nplan",
+     "çoğunlukla\nkolay koşu",
+     "haftada bir\ndinlenme"
+    ],
+    "dont": [
+     "uzun koşuyu\nyarış gibi",
+     "hiç hafif\nhafta yok"
+    ]
+   },
+   "el": {
+    "titre": "οι μήνες πριν",
+    "do": [
+     "πλάνο\n16 εβδομάδων",
+     "κυρίως\nήρεμο τρέξιμο",
+     "μία μέρα\nξεκούραση"
+    ],
+    "dont": [
+     "τα μεγάλα\nστο φουλ",
+     "χωρίς\nχαλαρή βδομάδα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "calyra",
+    "images/objets/gel.png"
+   ],
+   "dont": [
+    "images/objets/vin.png",
+    "images/objets/assiette-vide.png"
+   ],
+   "en": {
+    "titre": "the kitchen",
+    "do": [
+     "carbs before\nlong runs",
+     "your macros in\nthe calyra app",
+     "practice\nyour gels"
+    ],
+    "dont": [
+     "big nights out",
+     "under-eating\nin peak weeks"
+    ]
+   },
+   "fr": {
+    "titre": "la cuisine",
+    "do": [
+     "des glucides\navant le long",
+     "tes macros via\nl’appli calyra",
+     "tester\ntes gels"
+    ],
+    "dont": [
+     "sortir\ntard le soir",
+     "des repas\ntrop légers"
+    ]
+   },
+   "de": {
+    "titre": "die küche",
+    "do": [
+     "carbs vor\nlangen läufen",
+     "makros in der\ncalyra-app",
+     "gels\nvorher testen"
+    ],
+    "dont": [
+     "partynächte",
+     "zu wenig essen"
+    ]
+   },
+   "it": {
+    "titre": "la cucina",
+    "do": [
+     "carbo prima\ndel lungo",
+     "i tuoi macro\nnell’app calyra",
+     "prova\ni tuoi gel"
+    ],
+    "dont": [
+     "serate\nfino a tardi",
+     "mangiare\ntroppo poco"
+    ]
+   },
+   "es-419": {
+    "titre": "la cocina",
+    "do": [
+     "carbos antes\ndel fondo",
+     "tus macros en\nla app calyra",
+     "prueba\ntus geles"
+    ],
+    "dont": [
+     "salir de\nfiesta tarde",
+     "comer\nmuy poco"
+    ]
+   },
+   "hu": {
+    "titre": "a konyha",
+    "do": [
+     "szénhidrát a\nhosszú előtt",
+     "makrók a\ncalyra\nalkalmazásban",
+     "gélek\nkipróbálása"
+    ],
+    "dont": [
+     "éjszakai bulik",
+     "túl kevés étel"
+    ]
+   },
+   "ro": {
+    "titre": "bucătăria",
+    "do": [
+     "carbo înainte\nde lungă",
+     "macro-urile în\naplicația\ncalyra",
+     "testezi\ngelurile"
+    ],
+    "dont": [
+     "petreceri\npână târziu",
+     "mănânci\nprea puțin"
+    ]
+   },
+   "tr": {
+    "titre": "mutfak",
+    "do": [
+     "uzundan önce\nkarbonhidrat",
+     "makrolar\ncalyra\nuygulamasında",
+     "jelleri\nönceden dene"
+    ],
+    "dont": [
+     "geç saate\nkadar parti",
+     "çok az\nyemek"
+    ]
+   },
+   "el": {
+    "titre": "η κουζίνα",
+    "do": [
+     "υδατάνθρακες\nπριν τρέξεις",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "δοκίμασε\nτα gel σου"
+    ],
+    "dont": [
+     "ξενύχτια",
+     "πολύ λίγο\nφαγητό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "images/objets/gobelet.png",
+    "images/objets/epingles.png"
+   ],
+   "dont": [
+    "images/objets/boite-chaussures.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "race day",
+    "do": [
+     "a breakfast\nyou’ve tested",
+     "sips at\naid stations",
+     "your bib,\npinned early"
+    ],
+    "dont": [
+     "new shoes\non race day",
+     "a fast\nfirst 10k"
+    ]
+   },
+   "fr": {
+    "titre": "le jour j",
+    "do": [
+     "un petit-déj\ndéjà testé",
+     "de l’eau\naux ravitos",
+     "ton dossard\nprêt la veille"
+    ],
+    "dont": [
+     "baskets neuves\nle jour j",
+     "un 10 km\ntrop rapide"
+    ]
+   },
+   "de": {
+    "titre": "renntag",
+    "do": [
+     "frühstück,\nschon getestet",
+     "wasser an\njeder station",
+     "startnummer\nam vorabend"
+    ],
+    "dont": [
+     "neue schuhe\nam renntag",
+     "zu schnelle\nerste 10 km"
+    ]
+   },
+   "it": {
+    "titre": "la gara",
+    "do": [
+     "colazione\ngià provata",
+     "acqua\nai ristori",
+     "pettorale\ngià pronto"
+    ],
+    "dont": [
+     "scarpe nuove\nin gara",
+     "primi 10 km\ntroppo veloci"
+    ]
+   },
+   "es-419": {
+    "titre": "el día de la carrera",
+    "do": [
+     "un desayuno\nya probado",
+     "agua en\ncada puesto",
+     "dorsal listo\ndesde antes"
+    ],
+    "dont": [
+     "tenis nuevos\nen la carrera",
+     "salir\nmuy rápido"
+    ]
+   },
+   "hu": {
+    "titre": "a verseny napja",
+    "do": [
+     "bevált reggeli",
+     "víz minden\nfrissítőnél",
+     "rajtszám\nelőző este"
+    ],
+    "dont": [
+     "új cipő\na versenyen",
+     "túl gyors\nelső 10 km"
+    ]
+   },
+   "ro": {
+    "titre": "ziua cursei",
+    "do": [
+     "mic dejun\ndeja testat",
+     "apă la\nfiecare punct",
+     "numărul pus\nde cu seară"
+    ],
+    "dont": [
+     "pantofi noi\nîn ziua cursei",
+     "primii 10 km\nprea repede"
+    ]
+   },
+   "tr": {
+    "titre": "yarış günü",
+    "do": [
+     "denenmiş\nbir kahvaltı",
+     "her istasyonda\nsu",
+     "numaran\nönceden hazır"
+    ],
+    "dont": [
+     "yarışta\nyeni ayakkabı",
+     "hızlı ilk\n10 km"
+    ]
+   },
+   "el": {
+    "titre": "η μέρα του αγώνα",
+    "do": [
+     "πρωινό\nδοκιμασμένο",
+     "νερό\nστους σταθμούς",
+     "νούμερο\nαπό το βράδυ"
+    ],
+    "dont": [
+     "καινούργια\nπαπούτσια",
+     "γρήγορα\nπρώτα 10 χλμ"
+    ]
+   }
+  }
+ ]
+}

@@ -115,7 +115,7 @@ describe("Questionnaire (15/11)", () => {
   it("20/11 : textes à traduire (clés), variables, pays dans la langue du posteur", () => {
     const d = dictionnaireAnglais();
     expect(d["ui.popup_titre"]).toBe("Hey! You'll get a $5 bonus for answering this (about 5 minutes).");
-    expect(d["ui.merci_bonus"]).toBe("Thanks! Your $5 bonus will be added to your payment on Monday {date}.");
+    expect(d["ui.merci_bonus"]).toBe("Thanks! Your $5 bonus will be added to your next payment.");
     expect(d["s.routine"]).toBe("Your daily posting routine");
     expect(d["a.montage"]).toContain("which app you use".replace("which", "Which"));
     expect(d["o.duree_post.0"]).toBe("Less than 5 min");
@@ -136,7 +136,7 @@ describe("Questionnaire (15/11)", () => {
     localStorage.setItem("questionnaire:top-posters:brouillon", JSON.stringify({ ...base, captures: { capture_temps: ["p/1.png"] } }));
     rendu();
     fireEvent.click(screen.getByTestId("suivant"));
-    expect(await screen.findByTestId("merci-bonus")).toHaveTextContent("Thanks! Your $5 bonus will be added to your payment on Monday 23 November.");
+    expect(await screen.findByTestId("merci-bonus")).toHaveTextContent("Thanks! Your $5 bonus will be added to your next payment.");
     const appel = a.sauverReponses.mock.calls.at(-1)!;
     expect(appel[3]).toBe(true);
   });

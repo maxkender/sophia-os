@@ -1,0 +1,50 @@
+{
+  "source_id": "ad-035",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "215db31e-b50c-4ba6-b861-23a338bd6e23",
+  "titre": "heard every one of these 🙃 #adhd #adhdtiktok #neurodivergent #adhdcheck #fyp",
+  "musique_titre": "Where Is My Mind by Pixies SLOWED",
+  "musique_url": "https://www.tiktok.com/music/where-is-my-mind-by-pixies-slowed-7004748428429478658",
+  "inspirations": [
+    "215db31e"
+  ],
+  "notes": "Parent 215db31e (« \"ADHD can't be that bad\" », r 2,11 en tr). Déclinaison G1 : slide 1 = accroche du parent mot pour mot (la colonne « accroche » de la boîte affiche la légende ou la slide de pub, pas la slide 1). Items neufs, aucune appli, aucun diagnostic.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "75a53a4c",
+      "texte_overlay": "“ADHD can't\nbe that bad”",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702510259385961730/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "e062c9a8",
+      "texte_overlay": "\"just tidy as you go\"\n\nthe mess builds up because\nstarting feels impossible,\nnot because you don't care",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702510259385961730/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "56f20907",
+      "texte_overlay": "\"write it down then\"\n\nyou did. in 4 different notebooks\nyou can't find",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702510259385961730/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "cb1d5074",
+      "texte_overlay": "\"you're always so far away\"\n\nyour mind wanders off\neven when you want to stay",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702510259385961730/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "fb29cf7b",
+      "texte_overlay": "\"just eat at normal times\"\n\nyou forgot until\nyour body reminded you at 11pm",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702510259385961730/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "fee810c3",
+      "texte_overlay": "\"you'll grow out of it\"\n\nyou didn't.\nyou just got better at hiding it",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702510259385961730/2.jpg"
+    }
+  ]
+}

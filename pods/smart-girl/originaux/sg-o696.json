@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o696",
+ "type_bleo": "full_test",
+ "titre": "secret passages hidden in famous buildings #secrets #history #architecture #smartgirl #didyouknow",
+ "musique_titre": "The Spins",
+ "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta C. Full test 6/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« secret passages » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « secret passages hidden in famous buildings » (retenue : mystère), « hidden places » (écartée : vague), « architecture secrets » (écartée : sèche). Faits vérifiés : le Passetto di Borgo (couloir surélevé entre le Vatican et le château Saint-Ange, emprunté par un pape en 1527), une salle derrière la tête d'Abraham Lincoln au mont Rushmore, la torche de la statue de la Liberté fermée au public depuis 1916, le Club 33 caché dans Disneyland, des escaliers cachés au château de Versailles pour les domestiques. Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "ba930ba8",
+   "texte_overlay": "secret passages hidden in\nfamous buildings",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "8c2df5db",
+   "texte_overlay": "the vatican\n\na raised corridor a pope used\nto escape in 1527.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "5b53e327",
+   "texte_overlay": "mount rushmore\n\na hidden room behind lincoln's head.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "60022faf",
+   "texte_overlay": "the statue of liberty\n\nher torch has been closed\nsince 1916.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "e4d41f1c",
+   "texte_overlay": "versailles\n\nhidden staircases for the servants.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "30a388cc",
+   "texte_overlay": "disneyland\n\na secret members' club.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "cbca0f5c",
+   "texte_overlay": "one secret a day instead of an hour\nof scrolling.",
+   "texte_sophia": "one secret a day on an app like Sophia\ninstead of an hour of scrolling.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

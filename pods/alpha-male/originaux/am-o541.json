@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o541",
+ "type_bleo": "full_test",
+ "titre": "How to wear a scarf like you mean it #men #style #winter #scarf #menswear",
+ "musique_titre": "Interstellar",
+ "musique_url": "https://www.tiktok.com/music/interstellar-7396002037526710273",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Full test du jour (3 sur 10, jauge : 10 sur 34 ; thèmes de saison). Accroche jamais faite chez nous : aucun « scarf » dans donnees/label.json. reference_url : slides du deck de référence 7689579601852468487, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "5a5c8c99",
+   "texte_overlay": "How to wear a scarf like\nyou mean it",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "6abad0fe",
+   "texte_overlay": "1. Wool or cashmere. Nothing shiny.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/3.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "40158f31",
+   "texte_overlay": "2. Match it to your coat, not your shoes",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/4.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "8d6587f1",
+   "texte_overlay": "3. The simple drape for mild days",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/5.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "23cbff4b",
+   "texte_overlay": "4. The loop knot for real cold",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/6.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5c11574e",
+   "texte_overlay": "5. Know why it works\n\nA man who explains his style gets listened to.",
+   "texte_sophia": "5. Know why it works\n\nI learned the history on the Sophia app.\nNow people ask me.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/7.jpg"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source_id": "wa-o391",
+ "type_bleo": "full_test",
+ "titre": "weird habits of highly intelligent people #intelligence #brain #habits #psychology #smart",
+ "musique_titre": "Flowers (Nature Sounds)",
+ "musique_url": "https://www.tiktok.com/music/flowers-nature-sounds-7636329965952911377",
+ "inspirations": [
+  "9177d058-fa9f-4b97-beec-d0143cb1fa5b"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mentoridaily, 9177d058). full test BLEO : accroche jamais faite (format « weird habits of highly X people »). cta C (slide Sophia en position 4, conseil à la 1re personne). Slide Sophia en position 4.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "036f807f-9f66-49e2-bb96-87839c8df345",
+   "texte_overlay": "weird habits of highly\nintelligent people",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7655394935960653078/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "3db39f9d-bcbe-460b-9b27-b7ecac1468dd",
+   "texte_overlay": "they talk to themselves\n\nthey think out loud when a problem gets hard. hearing your own reasoning slows it down, and studies link self talk with better focus and fewer silly mistakes.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7655394935960653078/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "8777e8ac-2801-44e0-ae09-682ccff7aa3d",
+   "texte_overlay": "they doodle in meetings\n\ntheir notebooks are full of little drawings. doodling keeps a restless brain busy just enough to stay focused, and people who doodle often remember more of what they hear.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7655394935960653078/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "db4ab0b5-9ddf-43c4-80fb-a3c708f587af",
+   "texte_overlay": "they think for themselves\n\nthey would rather form their own opinion than repeat whatever is trending on their feed. a mind of your own needs fresh material, and they feed it with real knowledge.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7655394935960653078/4.jpg",
+   "texte_sophia": "they think for themselves\n\ni don't want my opinions to come from my feed. i spend 5 minutes a day on one lesson in the Sophia app, history or science, so i have my own material to think with."
+  },
+  {
+   "position": 5,
+   "media_id": "2c5c9b67-996e-4b7c-b2cb-401e872c476c",
+   "texte_overlay": "they stay up late\n\nmany curious minds feel most awake at night, when the house is quiet. the calm hours give them space to read, think and follow one strange idea a little further.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7655394935960653078/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "c3ffab65-5ea2-42ed-b0b0-a76fd09a4d4f",
+   "texte_overlay": "they ask strange questions\n\nwhy is the sky blue, why do we dream, why do cats purr. they never stopped asking the questions children ask, and that curiosity keeps their minds sharp for years.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7655394935960653078/6.jpg"
+  }
+ ]
+}

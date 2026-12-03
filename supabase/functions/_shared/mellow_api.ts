@@ -54,6 +54,13 @@ export async function connecterMellow(coffre?: CoffreMellow, code?: string): Pro
     if (refresh) {
       const { r, corps } = await posterAuth("/token/refresh", { refreshToken: refresh });
       if (r?.ok && typeof corps.token === "string") return await garder(coffre, corps);
+      // 03/12 : Mellow change le jeton de renouvellement à chaque usage. Si une autre instance vient de le
+      // changer, celui qu'on a lu est périmé : on relit le coffre une fois et on réessaie, avant tout SMS.
+      const relu = await coffre.lire();
+      if (relu && relu !== refresh) {
+        const essai = await posterAuth("/token/refresh", { refreshToken: relu });
+        if (essai.r?.ok && typeof essai.corps.token === "string") return await garder(coffre, essai.corps);
+      }
       // 03/12 : le renouvellement a échoué une fois sans trace. On note le statut et les NOMS des champs reçus
       // (jamais leurs valeurs), pour comprendre pourquoi Mellow redemande un code SMS.
       console.warn(`mellow : /token/refresh refusé (HTTP ${r?.status ?? "réseau"}), champs : ${Object.keys(corps).join(",")} ${resumeErreur(corps)}`);

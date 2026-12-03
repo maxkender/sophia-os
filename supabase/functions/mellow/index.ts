@@ -188,6 +188,26 @@ Deno.serve(async (request) => {
         }
         return json({ ok: true, pays: res });
       }
+      case "inviter_test": {
+        // Une invitation de test à une adresse donnée par l'admin (pas un posteur : rien n'est écrit en base).
+        const email = String(corps.email ?? "").trim().toLowerCase();
+        if (!/^[a-z0-9._]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(email)) return json({ ok: false, error: "email invalide" }, 400);
+        let f: { uuid?: string; freelancerId?: number; id?: number };
+        try {
+          f = await appelBrut("POST", "/customer/freelancers", {
+            email, firstName: corps.prenom ?? undefined, lastName: corps.nom ?? undefined, sendEmail: true, inEnglish: true,
+          }, coffre);
+        } catch (e) {
+          if (!/already|exist/i.test(messageErreur(e))) throw e;
+          f = await appelBrut("GET", `/customer/freelancer-by-email/${encodeURIComponent(email)}`, undefined, coffre);
+        }
+        const { data: r } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
+        const company = (r?.valeur as Record<string, unknown> | null)?.company_id;
+        const lien = f.uuid && company
+          ? `https://my.mellow.io/registration/invite?utm_source=company_invite&utm_medium=invite&invite_from=${company}&hashtoken=${f.uuid}&type=freelancer-registration`
+          : null;
+        return json({ ok: true, freelancer_id: f.freelancerId ?? f.id ?? null, freelancer_uuid: f.uuid ?? null, lien });
+      }
       case "inviter":
         return json(await inviter(corps));
       case "sync":

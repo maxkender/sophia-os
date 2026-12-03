@@ -61,6 +61,11 @@ comme avant, et la page Assistant montre ce que le cerveau aurait fait.
   cerveau ne lit le Manager Guide que pour un manager. Un poster qui demande son
   montant reçoit la règle (« celui de ton contrat Upwork, demande à ton
   manager en privé »).
+- **Paie Mellow (03/12/2026)** : les posteurs hors US sont payés par Mellow, les
+  posteurs US restent sur Ruul, Upwork ne change pas (voir `docs/paie-mellow.md`).
+  Les réponses Mellow ont la portée `mellow`. Le 03/12, le Poster Guide Notion
+  ne parle encore que de Ruul : tant que Max ne l'a pas mis à jour dans Notion,
+  il peut contredire les réponses Mellow.
 
 ## Quand il n'est pas sûr
 

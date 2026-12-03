@@ -2,10 +2,36 @@
  "id": "tg-046",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 things that make studying less painful with adhd"
+  "en": "5 things that make studying less painful with adhd",
+  "bg": "5 неща, които правят ученето с адхд по-леко",
+  "cs": "5 věcí, které s adhd ulehčí učení",
+  "de": "5 dinge, die lernen mit adhs leichter machen",
+  "el": "5 πράγματα που κάνουν το διάβασμα πιο εύκολο με ΔΕΠΥ",
+  "es-419": "5 cosas que hacen que estudiar duela menos con tdah",
+  "fr": "5 choses qui rendent les révisions moins pénibles avec un tdah",
+  "hu": "5 dolog, amitől a tanulás könnyebb adhd-val",
+  "it": "5 cose che rendono lo studio meno pesante con l'adhd",
+  "lv": "5 lietas, kas ar adhd padara mācīšanos vieglāku",
+  "pt-BR": "5 coisas que deixam estudar menos doloroso com tdah",
+  "ro": "5 lucruri care fac învățatul mai ușor cu adhd",
+  "sr": "5 stvari zbog kojih je učenje lakše sa adhd",
+  "tr": "dehb ile ders çalışmayı kolaylaştıran 5 şey"
  },
  "legendes": {
-  "en": "#adhd #studytips #focus #brain #student"
+  "en": "#adhd #studytips #focus #brain #student",
+  "bg": "#адхд #съветизаучене #фокус #мозък #студент",
+  "cs": "#adhd #uceni #fokus #mozek #student",
+  "de": "#adhs #lerntipps #fokus #gehirn #studium",
+  "el": "#δεπυ #διάβασμα #συγκέντρωση #εγκέφαλος #φοιτητής",
+  "es-419": "#tdah #tipsdeestudio #enfoque #cerebro #estudiante",
+  "fr": "#tdah #astucesrevision #concentration #cerveau #etudiant",
+  "hu": "#adhd #tanulás #fókusz #agy #diák",
+  "it": "#adhd #consiglistudio #concentrazione #cervello #studente",
+  "lv": "#adhd #mācīšanās #fokuss #smadzenes #students",
+  "pt-BR": "#tdah #dicasdeestudo #foco #cerebro #estudante",
+  "ro": "#adhd #sfaturideinvatat #focus #creier #student",
+  "sr": "#adhd #ucenje #fokus #mozak #student",
+  "tr": "#dehb #dersçalışma #odak #beyin #öğrenci"
  },
  "musique": {
   "titre": "original sound",
@@ -23,6 +49,58 @@
    "en": {
     "titre": "5 things that make studying\nless painful with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща, които правят\nученето с адхд по-леко",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, které s adhd\nulehčí učení",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge, die lernen mit\nadhs leichter machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα που κάνουν το\nδιάβασμα πιο εύκολο με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas que hacen que estudiar\nduela menos con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 choses qui rendent les\nrévisions moins pénibles",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog, amitől a tanulás\nkönnyebb adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose che rendono lo studio\nmeno pesante con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, kas ar adhd padara\nmācīšanos vieglāku",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que deixam estudar\nmenos doloroso com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri care fac învățatul\nmai ușor cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari zbog kojih je učenje\nlakše sa adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile ders çalışmayı\nkolaylaştıran 5 şey",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -38,6 +116,110 @@
      "a short block feels doable, so your brain actually starts instead of waiting for the perfect moment"
     ],
     "chute": "20 minutes on, 5 minutes off, three rounds"
+   },
+   "bg": {
+    "nom": "учи на блокове от 20 минути",
+    "accroche": "_финална линия_, която _виждаш_",
+    "colonne": [
+     "краткият блок изглежда постижим, затова мозъкът наистина започва, вместо да чака идеалния момент"
+    ],
+    "chute": "20 минути учене, 5 почивка, три кръга"
+   },
+   "cs": {
+    "nom": "uč se ve 20minutových blocích",
+    "accroche": "_cílová páska_, kterou _vidíš_",
+    "colonne": [
+     "krátký blok působí zvládnutelně, takže mozek opravdu začne a nečeká na dokonalou chvíli"
+    ],
+    "chute": "20 minut učení, 5 pauza, tři kola"
+   },
+   "de": {
+    "nom": "lernen in 20-minuten-blöcken",
+    "accroche": "eine _ziellinie_, die du _siehst_",
+    "colonne": [
+     "ein kurzer block wirkt machbar, also fängt dein gehirn wirklich an, statt auf den perfekten moment zu warten"
+    ],
+    "chute": "20 minuten lernen, 5 pause, drei runden"
+   },
+   "el": {
+    "nom": "διάβασμα σε κομμάτια των 20 λεπτών",
+    "accroche": "ένας _τερματισμός_ που _βλέπεις_",
+    "colonne": [
+     "ένα σύντομο κομμάτι μοιάζει εφικτό, έτσι ο εγκέφαλος ξεκινά αντί να περιμένει την τέλεια στιγμή"
+    ],
+    "chute": "20 λεπτά διάβασμα, 5 διάλειμμα, τρεις γύροι"
+   },
+   "es-419": {
+    "nom": "estudiar en bloques de 20 minutos",
+    "accroche": "una _meta_ que puedes _ver_",
+    "colonne": [
+     "un bloque corto se siente posible, así que tu cerebro empieza en vez de esperar el momento perfecto"
+    ],
+    "chute": "20 minutos de estudio, 5 de pausa, tres rondas"
+   },
+   "fr": {
+    "nom": "réviser par blocs de 20 minutes",
+    "accroche": "une _ligne d'arrivée_ qu'on _voit_",
+    "colonne": [
+     "un bloc court semble faisable, alors ton cerveau commence au lieu d'attendre le moment parfait"
+    ],
+    "chute": "20 minutes de travail, 5 de pause, trois fois"
+   },
+   "hu": {
+    "nom": "tanulj 20 perces blokkokban",
+    "accroche": "egy _cél_, amit _látsz_",
+    "colonne": [
+     "egy rövid blokk megoldhatónak tűnik, így az agyad nekiáll, ahelyett hogy a tökéletes pillanatra várna"
+    ],
+    "chute": "20 perc tanulás, 5 perc szünet, három kör"
+   },
+   "it": {
+    "nom": "studiare a blocchi di 20 minuti",
+    "accroche": "un _traguardo_ che _vedi_",
+    "colonne": [
+     "un blocco corto sembra fattibile, così il cervello parte invece di aspettare il momento perfetto"
+    ],
+    "chute": "20 minuti di studio, 5 di pausa, tre giri"
+   },
+   "lv": {
+    "nom": "mācies 20 minūšu blokos",
+    "accroche": "_finiša līnija_, ko tu _redzi_",
+    "colonne": [
+     "īss bloks šķiet izdarāms, tāpēc smadzenes tiešām sāk, nevis gaida perfekto brīdi"
+    ],
+    "chute": "20 minūtes mācies, 5 pauze, trīs apļi"
+   },
+   "pt-BR": {
+    "nom": "estude em blocos de 20 minutos",
+    "accroche": "uma _linha de chegada_ que dá pra _ver_",
+    "colonne": [
+     "um bloco curto parece possível, então o cérebro começa de verdade em vez de esperar o momento perfeito"
+    ],
+    "chute": "20 minutos estudando, 5 de pausa, três rodadas"
+   },
+   "ro": {
+    "nom": "învață în blocuri de 20 de minute",
+    "accroche": "o _linie de sosire_ pe care o _vezi_",
+    "colonne": [
+     "un bloc scurt pare posibil, așa că creierul chiar începe în loc să aștepte momentul perfect"
+    ],
+    "chute": "20 de minute învățat, 5 pauză, trei runde"
+   },
+   "sr": {
+    "nom": "uči u blokovima od 20 minuta",
+    "accroche": "_cilj_ koji možeš da _vidiš_",
+    "colonne": [
+     "kratak blok deluje izvodljivo, pa mozak krene umesto da čeka savršen trenutak"
+    ],
+    "chute": "20 minuta učenja, 5 pauze, tri kruga"
+   },
+   "tr": {
+    "nom": "20 dakikalık bloklarla çalış",
+    "accroche": "_görebildiğin_ bir _bitiş çizgisi_",
+    "colonne": [
+     "kısa bir blok yapılabilir görünür, beynin mükemmel anı beklemek yerine gerçekten başlar"
+    ],
+    "chute": "20 dakika çalış, 5 dakika ara, üç tur"
    }
   },
   {
@@ -54,6 +236,123 @@
      "i snap my snack with the calyra app to see how much protein it really has"
     ],
     "chute": "fruit and something with protein, then start the timer"
+   },
+   "bg": {
+    "nom": "закуска преди ученето",
+    "accroche": "_гладен_ мозък не може да се _фокусира_",
+    "colonne": [
+     "закуска с плод и малко протеин държи енергията стабилна по време на ученето",
+     "снимам закуската си с приложението calyra, за да видя колко протеин има наистина"
+    ],
+    "chute": "плод и нещо с протеин, после пусни таймера"
+   },
+   "cs": {
+    "nom": "svačina před učením",
+    "accroche": "_hladový_ mozek se nesoustředí",
+    "colonne": [
+     "svačina s ovocem a trochou bílkovin drží energii při učení stabilní",
+     "fotím si svačinu v aplikaci calyra, abych viděl, kolik má doopravdy bílkovin"
+    ],
+    "chute": "ovoce a něco s bílkovinou, pak spusť časovač"
+   },
+   "de": {
+    "nom": "ein snack vor dem lernen",
+    "accroche": "ein _hungriges_ gehirn kann sich nicht _fokussieren_",
+    "colonne": [
+     "ein snack mit obst und etwas eiweiß hält die energie beim lernen stabil",
+     "ich fotografiere meinen snack mit der calyra-app, um zu sehen, wie viel eiweiß er hat"
+    ],
+    "chute": "obst und etwas mit eiweiß, dann den timer starten"
+   },
+   "el": {
+    "nom": "ένα σνακ πριν το διάβασμα",
+    "accroche": "ένας _πεινασμένος_ εγκέφαλος δεν _συγκεντρώνεται_",
+    "colonne": [
+     "ένα σνακ με φρούτα και λίγη πρωτεΐνη κρατά την ενέργεια σταθερή όσο διαβάζεις",
+     "φωτογραφίζω το σνακ μου με την εφαρμογή calyra για να δω πόση πρωτεΐνη έχει στ' αλήθεια"
+    ],
+    "chute": "φρούτα και λίγη πρωτεΐνη, μετά το χρονόμετρο"
+   },
+   "es-419": {
+    "nom": "un snack antes de estudiar",
+    "accroche": "un cerebro _con hambre_ no se _enfoca_",
+    "colonne": [
+     "un snack con fruta y algo de proteína mantiene tu energía estable mientras estudias",
+     "le tomo foto a mi snack con la app calyra para ver cuánta proteína tiene en realidad"
+    ],
+    "chute": "fruta y algo de proteína, y luego el temporizador"
+   },
+   "fr": {
+    "nom": "un en-cas avant de réviser",
+    "accroche": "un cerveau _qui a faim_ ne se _concentre_ pas",
+    "colonne": [
+     "un en-cas avec des fruits et un peu de protéines garde ton énergie stable pendant les révisions",
+     "je prends mon en-cas en photo avec l'appli calyra pour voir combien de protéines il a vraiment"
+    ],
+    "chute": "des fruits et un peu de protéines, puis lance le minuteur"
+   },
+   "hu": {
+    "nom": "egy nasi tanulás előtt",
+    "accroche": "_éhes_ agy nem _fókuszál_",
+    "colonne": [
+     "egy gyümölcsös, kis fehérjés nasi egyenletesen tartja az energiát tanulás közben",
+     "lefotózom a nasit a calyra alkalmazással, hogy lássam, mennyi fehérje van benne"
+    ],
+    "chute": "gyümölcs és egy kis fehérje, aztán indul az időzítő"
+   },
+   "it": {
+    "nom": "uno spuntino prima di studiare",
+    "accroche": "un cervello _affamato_ non si _concentra_",
+    "colonne": [
+     "uno spuntino con frutta e un po' di proteine tiene l'energia stabile mentre studi",
+     "fotografo lo spuntino con l'app calyra per vedere quante proteine ha davvero"
+    ],
+    "chute": "frutta e un po' di proteine, poi parte il timer"
+   },
+   "lv": {
+    "nom": "uzkoda pirms mācībām",
+    "accroche": "_izsalkušas_ smadzenes nevar _koncentrēties_",
+    "colonne": [
+     "uzkoda ar augļiem un nedaudz olbaltumvielu uztur enerģiju stabilu mācību laikā",
+     "es nofotografēju uzkodu ar lietotni calyra, lai redzētu, cik tajā ir olbaltumvielu"
+    ],
+    "chute": "augļi un kaut kas ar olbaltumvielām, tad taimeris"
+   },
+   "pt-BR": {
+    "nom": "um lanche antes de estudar",
+    "accroche": "cérebro com _fome_ não tem _foco_",
+    "colonne": [
+     "um lanche com fruta e um pouco de proteína mantém a energia estável durante o estudo",
+     "fotografo meu lanche com o app calyra pra ver quanta proteína ele tem de verdade"
+    ],
+    "chute": "fruta e algo com proteína, depois liga o timer"
+   },
+   "ro": {
+    "nom": "o gustare înainte de învățat",
+    "accroche": "un creier _flămând_ nu se poate _concentra_",
+    "colonne": [
+     "o gustare cu fructe și puține proteine ține energia stabilă cât înveți",
+     "îmi fotografiez gustarea cu aplicația calyra ca să văd câte proteine are de fapt"
+    ],
+    "chute": "fructe și ceva cu proteine, apoi pornește cronometrul"
+   },
+   "sr": {
+    "nom": "užina pre učenja",
+    "accroche": "_gladan_ mozak se ne _fokusira_",
+    "colonne": [
+     "užina sa voćem i malo proteina drži energiju stabilnom dok učiš",
+     "slikam užinu aplikacijom calyra da vidim koliko proteina zaista ima"
+    ],
+    "chute": "voće i malo proteina, pa pokreni tajmer"
+   },
+   "tr": {
+    "nom": "çalışmadan önce bir atıştırmalık",
+    "accroche": "_aç_ bir beyin _odaklanamaz_",
+    "colonne": [
+     "meyve ve biraz protein içeren bir atıştırmalık çalışırken enerjini dengede tutar",
+     "atıştırmalığımın fotoğrafını calyra uygulamasıyla çekip ne kadar protein olduğuna bakıyorum"
+    ],
+    "chute": "meyve ve proteinli bir şey, sonra zamanlayıcıyı başlat"
    }
   },
   {
@@ -69,6 +368,110 @@
      "working next to someone who is also working makes it easier to stay on task, even in silence"
     ],
     "chute": "same table, same timer, no talking"
+   },
+   "bg": {
+    "nom": "учи до приятел",
+    "accroche": "трикът _body double_",
+    "colonne": [
+     "когато работиш до някой, който също работи, е по-лесно да останеш в задачата, дори в тишина"
+    ],
+    "chute": "една маса, един таймер, без говорене"
+   },
+   "cs": {
+    "nom": "uč se vedle kamaráda",
+    "accroche": "trik _body double_",
+    "colonne": [
+     "pracovat vedle někoho, kdo taky pracuje, pomáhá zůstat u úkolu, i v tichu"
+    ],
+    "chute": "stejný stůl, stejný časovač, žádné povídání"
+   },
+   "de": {
+    "nom": "neben einer freundin lernen",
+    "accroche": "der _body-double_-trick",
+    "colonne": [
+     "neben jemandem zu arbeiten, der auch arbeitet, hilft dir dranzubleiben, sogar in stille"
+    ],
+    "chute": "gleicher tisch, gleicher timer, kein reden"
+   },
+   "el": {
+    "nom": "διάβασμα δίπλα σε φίλο",
+    "accroche": "το κόλπο του _body_ _doubling_",
+    "colonne": [
+     "όταν δουλεύεις δίπλα σε κάποιον που επίσης δουλεύει, μένεις πιο εύκολα συγκεντρωμένος, ακόμα και σιωπηλά"
+    ],
+    "chute": "ίδιο τραπέζι, ίδιο χρονόμετρο, χωρίς κουβέντα"
+   },
+   "es-419": {
+    "nom": "estudiar junto a un amigo",
+    "accroche": "el truco del _body_ _doubling_",
+    "colonne": [
+     "trabajar al lado de alguien que también trabaja ayuda a no dispersarte, aunque sea en silencio"
+    ],
+    "chute": "misma mesa, mismo temporizador, sin hablar"
+   },
+   "fr": {
+    "nom": "réviser à côté d'un ami",
+    "accroche": "l'astuce du _body_ _doubling_",
+    "colonne": [
+     "travailler à côté de quelqu'un qui travaille aussi aide à rester concentré, même en silence"
+    ],
+    "chute": "même table, même minuteur, sans parler"
+   },
+   "hu": {
+    "nom": "tanulj egy barát mellett",
+    "accroche": "a _body_ _doubling_ trükk",
+    "colonne": [
+     "ha valaki melletted szintén dolgozik, könnyebb a feladatnál maradni, akár csendben is"
+    ],
+    "chute": "ugyanaz az asztal, ugyanaz az időzítő, nincs beszélgetés"
+   },
+   "it": {
+    "nom": "studiare accanto a un amico",
+    "accroche": "il trucco del _body_ _doubling_",
+    "colonne": [
+     "lavorare accanto a qualcuno che sta lavorando aiuta a restare sul compito, anche in silenzio"
+    ],
+    "chute": "stesso tavolo, stesso timer, niente chiacchiere"
+   },
+   "lv": {
+    "nom": "mācies blakus draugam",
+    "accroche": "_body double_ triks",
+    "colonne": [
+     "strādāt blakus kādam, kurš arī strādā, palīdz palikt pie uzdevuma pat klusumā"
+    ],
+    "chute": "tas pats galds, tas pats taimeris, bez runāšanas"
+   },
+   "pt-BR": {
+    "nom": "estude ao lado de um amigo",
+    "accroche": "o truque do _body double_",
+    "colonne": [
+     "trabalhar perto de alguém que também está trabalhando ajuda a manter a tarefa, mesmo em silêncio"
+    ],
+    "chute": "mesma mesa, mesmo timer, sem conversa"
+   },
+   "ro": {
+    "nom": "învață lângă un prieten",
+    "accroche": "trucul _body double_",
+    "colonne": [
+     "să lucrezi lângă cineva care lucrează și el te ajută să rămâi la sarcină, chiar și în liniște"
+    ],
+    "chute": "aceeași masă, același cronometru, fără vorbă"
+   },
+   "sr": {
+    "nom": "uči pored prijatelja",
+    "accroche": "trik _body_ _doubling_",
+    "colonne": [
+     "kad radiš pored nekoga ko takođe radi, lakše ostaneš na zadatku, čak i u tišini"
+    ],
+    "chute": "isti sto, isti tajmer, bez pričanja"
+   },
+   "tr": {
+    "nom": "bir arkadaşının yanında çalış",
+    "accroche": "_body double_ hilesi",
+    "colonne": [
+     "çalışan birinin yanında çalışmak, sessizlikte bile işe odaklı kalmayı kolaylaştırır"
+    ],
+    "chute": "aynı masa, aynı zamanlayıcı, konuşma yok"
    }
   },
   {
@@ -85,6 +488,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "one painting between two study blocks"
+   },
+   "bg": {
+    "nom": "пет минути почивка с изкуство",
+    "accroche": "отпусни очите на _нещо красиво_",
+    "colonne": [
+     "кратката почивка с изкуство рестартира мозъка без дърпането на фийда",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "една картина между два блока учене"
+   },
+   "cs": {
+    "nom": "pětiminutová pauza s uměním",
+    "accroche": "odpočiň si očima na _něčem krásném_",
+    "colonne": [
+     "krátká pauza u umění nechá mozek vydechnout bez tahu feedu",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden obraz mezi dvěma bloky učení"
+   },
+   "de": {
+    "nom": "fünf minuten kunstpause",
+    "accroche": "ruh die augen an _etwas schönem_ aus",
+    "colonne": [
+     "eine kurze pause mit kunst lässt dein gehirn durchatmen, ohne den sog eines feeds",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "ein gemälde zwischen zwei lernblöcken"
+   },
+   "el": {
+    "nom": "πέντε λεπτά διάλειμμα με τέχνη",
+    "accroche": "ξεκούρασε τα μάτια σε _κάτι όμορφο_",
+    "colonne": [
+     "ένα σύντομο διάλειμμα κοιτώντας τέχνη αφήνει τον εγκέφαλο να κάνει reset χωρίς το τράβηγμα ενός feed",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας πίνακας ανάμεσα σε δύο κομμάτια διαβάσματος"
+   },
+   "es-419": {
+    "nom": "una pausa de arte de cinco minutos",
+    "accroche": "descansa la vista en _algo bonito_",
+    "colonne": [
+     "una pausa corta mirando arte deja que tu cerebro se reinicie sin el gancho de un feed",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una pintura entre dos bloques de estudio"
+   },
+   "fr": {
+    "nom": "une pause art de cinq minutes",
+    "accroche": "pose tes yeux sur _quelque chose de beau_",
+    "colonne": [
+     "une courte pause devant de l'art laisse ton cerveau se remettre à zéro sans l'appel d'un fil d'actu",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un tableau entre deux blocs de révision"
+   },
+   "hu": {
+    "nom": "öt perc művészeti szünet",
+    "accroche": "pihentesd a szemed _valami szépen_",
+    "colonne": [
+     "egy rövid szünet egy műalkotás előtt újraindítja az agyad, a feed húzása nélkül",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy festmény két tanulási blokk között"
+   },
+   "it": {
+    "nom": "una pausa d'arte di cinque minuti",
+    "accroche": "posa gli occhi su _qualcosa di bello_",
+    "colonne": [
+     "una breve pausa davanti all'arte fa ripartire il cervello senza il richiamo di un feed",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un dipinto tra due blocchi di studio"
+   },
+   "lv": {
+    "nom": "piecu minūšu mākslas pauze",
+    "accroche": "atpūtini acis uz _kaut ko skaistu_",
+    "colonne": [
+     "īsa pauze, skatoties mākslu, ļauj smadzenēm atjaunoties bez lentas vilinājuma",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena glezna starp diviem mācību blokiem"
+   },
+   "pt-BR": {
+    "nom": "cinco minutos de arte",
+    "accroche": "descanse os olhos em _algo bonito_",
+    "colonne": [
+     "uma pausa curta olhando arte deixa o cérebro se recompor sem a puxada de um feed",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma pintura entre dois blocos de estudo"
+   },
+   "ro": {
+    "nom": "o pauză de artă de cinci minute",
+    "accroche": "odihnește-ți ochii pe _ceva frumos_",
+    "colonne": [
+     "o pauză scurtă privind artă îi dă creierului un reset fără atracția unui feed",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un tablou între două blocuri de învățat"
+   },
+   "sr": {
+    "nom": "pet minuta pauze uz umetnost",
+    "accroche": "odmori oči na _nečem lepom_",
+    "colonne": [
+     "kratka pauza uz umetnost pusti mozak da se resetuje bez vučenja feeda",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedna slika između dva bloka učenja"
+   },
+   "tr": {
+    "nom": "beş dakikalık sanat molası",
+    "accroche": "gözlerini _güzel bir şeyde_ dinlendir",
+    "colonne": [
+     "sanata bakarak verilen kısa bir mola, akışın çekimi olmadan beynini toparlar",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "iki çalışma bloğu arasında bir tablo"
    }
   },
   {
@@ -100,6 +620,110 @@
      "a short walk after studying gives your brain a quiet moment, and moving helps you come back fresh"
     ],
     "chute": "ten minutes outside, no podcast"
+   },
+   "bg": {
+    "nom": "разходка между сесиите",
+    "accroche": "мозъкът ти _подрежда_ наученото",
+    "colonne": [
+     "кратката разходка след учене дава на мозъка тих момент, а движението помага да се върнеш свеж"
+    ],
+    "chute": "десет минути навън, без подкаст"
+   },
+   "cs": {
+    "nom": "procházka mezi bloky",
+    "accroche": "mozek si to _uloží_",
+    "colonne": [
+     "krátká procházka po učení dá mozku chvíli klidu a pohyb ti pomůže vrátit se svěží"
+    ],
+    "chute": "deset minut venku, bez podcastu"
+   },
+   "de": {
+    "nom": "ein spaziergang dazwischen",
+    "accroche": "dein gehirn _sortiert ein_",
+    "colonne": [
+     "ein kurzer spaziergang nach dem lernen gibt dem gehirn ruhe, und bewegung hilft dir, frisch zurückzukommen"
+    ],
+    "chute": "zehn minuten draußen, kein podcast"
+   },
+   "el": {
+    "nom": "περπάτημα ανάμεσα στα διαβάσματα",
+    "accroche": "ο εγκέφαλος τα _βάζει σε τάξη_",
+    "colonne": [
+     "ένας σύντομος περίπατος μετά το διάβασμα δίνει στον εγκέφαλο μια ήσυχη στιγμή, και η κίνηση σε φέρνει πίσω φρέσκο"
+    ],
+    "chute": "δέκα λεπτά έξω, χωρίς podcast"
+   },
+   "es-419": {
+    "nom": "caminar entre sesiones",
+    "accroche": "tu cerebro lo _guarda_ en _orden_",
+    "colonne": [
+     "una caminata corta después de estudiar le da un momento de calma a tu cerebro, y moverte te ayuda a volver fresco"
+    ],
+    "chute": "diez minutos afuera, sin podcast"
+   },
+   "fr": {
+    "nom": "marcher entre deux sessions",
+    "accroche": "ton cerveau _range_ tout _ça_",
+    "colonne": [
+     "une petite marche après les révisions offre un moment calme à ton cerveau, et bouger aide à revenir frais"
+    ],
+    "chute": "dix minutes dehors, sans podcast"
+   },
+   "hu": {
+    "nom": "séta két tanulás között",
+    "accroche": "az agyad _elrendezi_ _a tanultakat_",
+    "colonne": [
+     "egy rövid séta tanulás után csendes pillanatot ad az agyadnak, és a mozgás frissen hoz vissza"
+    ],
+    "chute": "tíz perc kint, podcast nélkül"
+   },
+   "it": {
+    "nom": "una camminata tra le sessioni",
+    "accroche": "il cervello _mette in ordine_",
+    "colonne": [
+     "una breve camminata dopo lo studio regala al cervello un momento di calma, e muoversi ti fa tornare fresco"
+    ],
+    "chute": "dieci minuti fuori, senza podcast"
+   },
+   "lv": {
+    "nom": "pastaiga starp sesijām",
+    "accroche": "smadzenes _noliek visu vietā_",
+    "colonne": [
+     "īsa pastaiga pēc mācībām dod smadzenēm klusu brīdi, un kustība palīdz atgriezties svaigam"
+    ],
+    "chute": "desmit minūtes ārā, bez podkāsta"
+   },
+   "pt-BR": {
+    "nom": "uma caminhada entre sessões",
+    "accroche": "seu cérebro _guarda tudo_",
+    "colonne": [
+     "uma caminhada curta depois de estudar dá ao cérebro um momento quieto, e se mexer ajuda a voltar descansado"
+    ],
+    "chute": "dez minutos lá fora, sem podcast"
+   },
+   "ro": {
+    "nom": "o plimbare între sesiuni",
+    "accroche": "creierul tău _pune totul la loc_",
+    "colonne": [
+     "o plimbare scurtă după învățat îi dă creierului un moment liniștit, iar mișcarea te ajută să revii odihnit"
+    ],
+    "chute": "zece minute afară, fără podcast"
+   },
+   "sr": {
+    "nom": "šetnja između učenja",
+    "accroche": "mozak sve _slaže_ na _mesto_",
+    "colonne": [
+     "kratka šetnja posle učenja daje mozgu miran trenutak, a kretanje te vraća svežeg"
+    ],
+    "chute": "deset minuta napolju, bez podkasta"
+   },
+   "tr": {
+    "nom": "oturumlar arasında yürüyüş",
+    "accroche": "beynin _yerine koyar_",
+    "colonne": [
+     "çalıştıktan sonra kısa bir yürüyüş beynine sessiz bir an verir, hareket de zinde dönmene yardım eder"
+    ],
+    "chute": "dışarıda on dakika, podcast yok"
    }
   }
  ]

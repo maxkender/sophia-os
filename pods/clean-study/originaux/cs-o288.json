@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o288",
+  "type_bleo": "full_test",
+  "titre": "how i solve physics problems step by step #studytok #studytips #physics",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 3/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre. Gestes vrais : lire deux fois, un schéma, les données et l'inconnue, la formule avant les chiffres, les unités, l'histoire du phénomène (slide Sophia, 6), vérifier l'ordre de grandeur. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f765010a",
+      "texte_overlay": "how i solve physics problems\nstep by step",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "3b8f7eb8",
+      "texte_overlay": "i read it twice.\nthe second time with a pencil.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "e29809f2",
+      "texte_overlay": "a quick drawing of the situation.\narrows for forces, always.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "b89c8ecc",
+      "texte_overlay": "i list what i know and what i'm looking for.\ntwo columns.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "ca67e60f",
+      "texte_overlay": "formula first, numbers last.\nunits all the way through.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "da93bc2d",
+      "texte_overlay": "when it doesn't make sense, i read how it was discovered.\nthe story makes the formula click.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "when it doesn't make sense, i read how it was discovered\non a micro-learning app like the Sophia app.\nthe story makes the formula click."
+    },
+    {
+      "position": 7,
+      "media_id": "032ce839",
+      "texte_overlay": "does the answer make sense?\na car at 3000 km/h is a mistake.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

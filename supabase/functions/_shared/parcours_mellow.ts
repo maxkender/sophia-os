@@ -71,16 +71,19 @@ const OBJETS: Record<Exclude<EtapeMellow, "pas_invite" | "pret">, string> = {
 
 /**
  * L'email de relance (anglais). La 1re relance s'excuse du changement ; ensuite, seulement l'étape. Pas de mot « bot »,
- * « IA » ni « automatique ».
+ * « IA » ni « automatique ». 03/12 (parcours Mellow) : `excuses` force le choix (une nouvelle recrue, jamais passée par
+ * Ruul, n'a pas d'excuses à recevoir).
  */
-export function emailRelanceMellow(e: EtatRelanceMellow, numero: number): { objet: string; corps: string } {
+export function emailRelanceMellow(
+  e: SuiviMellow & Pick<EtatRelanceMellow, "prenom" | "pays">, numero: number, o: { excuses?: boolean } = {},
+): { objet: string; corps: string } {
   const etape = etapeMellow(e, e.pays);
   const objet = etape === "pas_invite" || etape === "pret" ? "Your Mellow account" : OBJETS[etape];
   const prenom = (e.prenom ?? "").trim();
   const prochaine = texteEtapeMellow(e, e.pays);
   const paragraphes = [
     prenom ? `Hi ${prenom},` : "Hi,",
-    ...(numero <= 1 ? [TEXTES_MELLOW.excuses] : []),
+    ...((o.excuses ?? numero <= 1) ? [TEXTES_MELLOW.excuses] : []),
     `Your next step to get paid: ${prochaine}`,
     "The whole setup takes about 10 minutes. Once your Mellow account is ready, you're paid every Monday via Mellow, and the weeks you've already validated are kept.",
     "Stuck on a step? Contact Mellow support (the chat in the Mellow app, or support@mellow.io) for anything on Mellow's side.",

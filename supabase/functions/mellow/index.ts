@@ -22,6 +22,11 @@
  *   POST { action: "payer", cles?, executer? }   admin, après l'OK de Max : règle les lignes mellow_taches « a_creer » ou
  *       « creee » (ou seulement celles de cles). Sans executer : aperçu (qui, combien) sans rien créer chez Mellow.
  *       Le solde est contrôlé avant : un lot plus gros que le solde n'est pas lancé.
+ *   POST { action: "relances", executer?, poster_ids? }   cron (une fois par jour, pas encore planifié) : un email aux
+ *       posteurs Mellow (canal_paie = 'mellow') invités et pas encore prêts, avec l'étape qui leur manque
+ *       (parcours_mellow.ts) : une par jour au plus, 7 au plus, jamais à qui est en STOP / ne plus contacter. Sans
+ *       executer : aperçu seulement (rien n'est envoyé ni écrit, pas de traduction). Les posteurs Ruul (US) gardent
+ *       leurs relances Ruul (fonction ruul), qui ne visent que canal_paie = 'ruul'.
  *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
@@ -32,6 +37,12 @@ import {
   champsListe, champsPret, detailsAFaire, type FreelanceMellow, lireMoyens, type MoyensPaiement, profilComplet,
 } from "../_shared/mellow_suivi.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { dansFenetreMellow, decisionRelanceMellow, emailRelanceMellow, type EtatRelanceMellow } from "../_shared/parcours_mellow.ts";
+import { aideDejaDite, PIED_EN, rendreEmailRuul } from "../_shared/ruul.ts";
+import { envoyerSuivi } from "../_shared/emails.ts";
+import { adresseDeConnexion } from "../_shared/ruul_adresses.ts";
+import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
+import { bloquer, PAUSE } from "../_shared/pause.ts";
 
 const supabase = serviceClient();
 const coffre: CoffreMellow = {
@@ -218,6 +229,118 @@ async function sync() {
   };
 }
 
+const OS_URL = "https://sophia-marketing-orga.vercel.app";
+const URL_RUUL = "https://mbikecieskoobeizixig.supabase.co/functions/v1/ruul";
+
+/** Par lots de 200 (la liste d'ids d'un .in() reste courte). */
+async function parLots<T>(ids: string[], lire: (lot: string[]) => PromiseLike<{ data: T[] | null; error: { message: string } | null }>): Promise<T[]> {
+  const tout: T[] = [];
+  for (let i = 0; i < ids.length; i += 200) {
+    const { data, error } = await lire(ids.slice(i, i + 200));
+    if (error) throw new Error(error.message);
+    tout.push(...(data ?? []));
+  }
+  return tout;
+}
+
+/**
+ * 03/12 (Max) : les relances Mellow, une fois par jour. Seulement canal_paie = 'mellow' (les posteurs Ruul, aux États-Unis,
+ * gardent les relances Ruul). Sans executer : l'aperçu (qui, quelle étape, le texte anglais), rien n'est envoyé ni écrit.
+ */
+async function relances(corps: Record<string, unknown>) {
+  const executer = corps.executer === true;
+  const maintenant = new Date();
+  if (executer) {
+    if (await bloquer(supabase, { fonction: "mellow", action: "relances" })) return { ok: false, error: PAUSE };
+    if (!dansFenetreMellow(maintenant)) return { ok: false, error: "hors de la fenêtre 9 h–20 h (Paris) : rien n'est parti" };
+  }
+  // 1. Les suivis Mellow invités et pas encore prêts.
+  let q = supabase.from("mellow_posteurs")
+    .select("poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur")
+    .not("invite_at", "is", null).eq("pret", false);
+  const filtre = Array.isArray(corps.poster_ids) ? corps.poster_ids.map(String) : null;
+  if (filtre) q = q.in("poster_id", filtre);
+  const { data: suivis, error } = await q;
+  if (error) throw new Error(error.message);
+  type Suivi = { poster_id: string; email: string; invite_at: string; inscrit: boolean; profil_complet: boolean; verifie: boolean; contrat_signe: boolean; pret: boolean; erreur: string | null };
+  const liste = (suivis ?? []) as Suivi[];
+  const ids = liste.map((s) => s.poster_id);
+
+  // 2. Le profil (canal de paie, actif, STOP), le pays et les relances déjà faites.
+  const [profils, hubs, faites] = await Promise.all([
+    parLots<{ id: string; prenom: string | null; canal_paie: string | null; is_active: boolean; relances_stop_at: string | null; ruul_jeton: string | null }>(ids, (lot) =>
+      supabase.from("profiles").select("id, prenom, canal_paie, is_active, relances_stop_at, ruul_jeton").in("id", lot)),
+    parLots<{ profile_id: string; pays_code: string | null }>(ids, (lot) => supabase.from("hub_posteurs").select("profile_id, pays_code").in("profile_id", lot)),
+    parLots<{ poster_id: string; envoye_at: string; canaux: string[] | null }>(ids, (lot) =>
+      supabase.from("mellow_relances").select("poster_id, envoye_at, canaux").in("poster_id", lot)),
+  ]);
+  const profil = new Map(profils.map((p) => [p.id, p]));
+  const pays = new Map(hubs.map((h) => [h.profile_id, h.pays_code ? String(h.pays_code).toUpperCase() : null]));
+  const historique = new Map<string, { n: number; derniere: string | null }>();
+  for (const f of faites) {
+    const h = historique.get(f.poster_id) ?? { n: 0, derniere: null };
+    // Une relance compte quand elle est partie (canal email) ; la dernière tentative compte pour « une par jour ».
+    if ((f.canaux ?? []).includes("email")) h.n++;
+    if (!h.derniere || f.envoye_at > h.derniere) h.derniere = f.envoye_at;
+    historique.set(f.poster_id, h);
+  }
+
+  const bilan = { suivis: liste.length, a_relancer: 0, envoyees: 0, ignores: {} as Record<string, number>, erreurs: [] as { poster_id: string; erreur: string }[],
+    apercu: [] as { poster_id: string; etape: string; numero: number; objet: string; corps: string }[] };
+  for (const s of liste) {
+    const p = profil.get(s.poster_id);
+    const h = historique.get(s.poster_id) ?? { n: 0, derniere: null };
+    const e: EtatRelanceMellow = {
+      ...s, poster_id: s.poster_id, prenom: p?.prenom ?? null, canal_paie: p?.canal_paie ?? null, actif: p?.is_active === true,
+      bloque: !!p?.relances_stop_at, pays: pays.get(s.poster_id) ?? null, relances: h.n, derniere_at: h.derniere,
+    };
+    let d = decisionRelanceMellow(e, maintenant);
+    // « Ne plus contacter » (arrêt, STOP par un autre canal) : lu seulement pour ceux qu'on relancerait.
+    if (d.envoyer) {
+      const { data: stop } = await supabase.rpc("ne_plus_contacter_bloque", { p_poster: s.poster_id });
+      if (stop === true) d = { envoyer: false, raison: "STOP / ne plus contacter", etape: d.etape };
+    }
+    if (d.envoyer && adresseDeConnexion(s.email)) d = { envoyer: false, raison: "adresse de connexion @sophia.com", etape: d.etape };
+    if (!d.envoyer) {
+      bilan.ignores[d.raison] = (bilan.ignores[d.raison] ?? 0) + 1;
+      continue;
+    }
+    bilan.a_relancer++;
+    const mail = emailRelanceMellow(e, d.numero);
+    if (!executer) {
+      if (bilan.apercu.length < 10) bilan.apercu.push({ poster_id: s.poster_id, etape: d.etape, numero: d.numero, ...mail });
+      continue;
+    }
+    const lienStop = p?.ruul_jeton ? `${URL_RUUL}?stop=${p.ruul_jeton}` : OS_URL;
+    let erreur: string | null = null;
+    try {
+      const rendu = await emailTraduit(s.poster_id, { objet: mail.objet, corps: mail.corps, lienStop }, [e.prenom, s.email]);
+      const r = await envoyerSuivi({ to: s.email, objet: rendu.objet, html: rendu.html, texte: rendu.texte, stop: lienStop, tags: ["mellow", "mellow_relance"] });
+      if (!r.ok) erreur = String(r.erreur ?? "échec");
+    } catch (x) {
+      erreur = messageErreur(x);
+    }
+    await supabase.from("mellow_relances").insert({ poster_id: s.poster_id, numero: d.numero, etape: d.etape, canaux: erreur ? [] : ["email"], erreur });
+    if (erreur) bilan.erreurs.push({ poster_id: s.poster_id, erreur });
+    else bilan.envoyees++;
+  }
+  return { ok: true, simulation: !executer, ...bilan };
+}
+
+/** L'email dans la langue du posteur (pays de son compte, sinon de sa candidature), comme les emails Ruul. */
+async function emailTraduit(posterId: string, e: { objet: string; corps: string; lienStop: string }, secrets: (string | null | undefined)[]) {
+  const { data } = await supabase.rpc("email_langue_poster", { p_poster: posterId });
+  const langue = normaliserLangue(typeof data === "string" ? data : "en");
+  if (!langueTraduite(langue)) return { objet: e.objet, ...rendreEmailRuul({ ...e, titre: "Vik Studios" }) };
+  const s = secrets.filter((x): x is string => typeof x === "string" && !!x);
+  const [{ champs: t }, { champs: pied }] = await Promise.all([
+    traduireChamps(supabase, langue, { objet: e.objet, corps: e.corps }, s),
+    traduireChamps(supabase, langue, { ...PIED_EN }),
+  ]);
+  const r = rendreEmailRuul({ ...e, titre: "Vik Studios", objet: t.objet, corps: t.corps, langue, pied, aideDansTexte: aideDejaDite(e.corps) });
+  return { objet: t.objet, ...r };
+}
+
 Deno.serve(async (request) => {
   const refus = await assertAuthorised(request);
   if (refus) return refus;
@@ -267,6 +390,8 @@ Deno.serve(async (request) => {
         return json(await inviterNouveaux(corps));
       case "sync":
         return json(await sync());
+      case "relances":
+        return json(await relances(corps));
       case "payer": {
         let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at, semaine, source, bonus_ids, ruul_paiement_id")
           .in("statut", ["a_creer", "creee"]);

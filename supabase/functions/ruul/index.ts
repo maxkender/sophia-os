@@ -687,7 +687,9 @@ async function rappelReportes(supabase: Supabase, semaineDemandee: string | null
     const base = { poster: l.poster_id, prenom: p.prenom, cas, montant, canaux: [] as string[], erreur: null as string | null };
     const email = (p.ruul_email ?? "").trim();
     let ignore: string | null = null;
-    if (p.ruul_onboarding === "READY") ignore = "READY : repris dans le lot suivant";
+    // 03/12 : Ruul ne garde que les posteurs US (canal_paie = 'ruul') ; un posteur passé sur Mellow a ses relances Mellow.
+    if (p.canal_paie !== "ruul") ignore = `canal de paie ${p.canal_paie ?? "?"} (plus Ruul)`;
+    else if (p.ruul_onboarding === "READY") ignore = "READY : repris dans le lot suivant";
     else if (!cas) ignore = `statut Ruul ${p.ruul_onboarding ?? "?"} : pas un des 3 cas`;
     else if (arretes.has(l.poster_id) || p.relances_stop_at) ignore = "arrêté / STOP";
     else if (!(montant > 0)) ignore = "montant 0";

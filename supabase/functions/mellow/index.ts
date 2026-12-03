@@ -12,8 +12,12 @@
  *       (mellow_candidats). Sans executer : aperçu seulement (personne n'est invité). executer ET poster_ids : ces
  *       posteurs-là. executer sans poster_ids : tout le monde, seulement si reglages.mellow.invitations_actives (Max).
  *       Mellow envoie lui-même l'email d'invitation (en anglais) ; un email déjà connu chez Mellow est rattaché.
+ *   POST { action: "inviter_nouveaux", jours?, executer? }   cron (plus tard) : invite les candidats créés depuis
+ *       `jours` jours (7). Tant que reglages.mellow.invitations_actives est faux : aperçu seulement, personne n'est invité.
  *   POST { action: "sync" }   cron : relit la liste des freelances Mellow (500 par page) → mellow_posteurs
- *       (inscrit, vérifié), et pour les inscrits pas encore complets, leurs infos fiscales (profil_complet).
+ *       (inscrit, vérifié, email / téléphone confirmés), et pour les inscrits, ce qui manque encore : infos fiscales
+ *       (profil_complet) et moyens de paiement (carte, moyen_paiement), 150 appels de détail au plus par passage.
+ *       Calcule pret (inscrit + profil complet + moyen de paiement + pas de blocage) et pret_at (première fois).
  *
  *   POST { action: "payer", cles?, executer? }   admin, après l'OK de Max : règle les lignes mellow_taches « a_creer » ou
  *       « creee » (ou seulement celles de cles). Sans executer : aperçu (qui, combien) sans rien créer chez Mellow.
@@ -24,6 +28,9 @@
 import { ErreurMellow } from "../_shared/mellow_api.ts";
 import { type LigneTache, payerLignes } from "../_shared/mellow_paie.ts";
 import { appelMellow as appelBrut, type CoffreMellow, connecterMellow } from "../_shared/mellow_api.ts";
+import {
+  champsListe, champsPret, detailsAFaire, type FreelanceMellow, lireMoyens, type MoyensPaiement, profilComplet,
+} from "../_shared/mellow_suivi.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
 const supabase = serviceClient();
@@ -74,24 +81,18 @@ async function etat() {
   };
 }
 
-interface Freelance {
-  id: number;
-  uuid: string;
-  email: string;
-  isVerified?: boolean;
-  isRegistered?: boolean;
-}
-
 async function reglage(): Promise<{ invitations_actives: boolean }> {
   const { data } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
   const v = (data?.valeur ?? {}) as Record<string, unknown>;
   return { invitations_actives: v.invitations_actives === true };
 }
 
+interface Candidat { poster_id: string; email: string; prenom: string | null; nom: string | null; pays: string | null }
+
 async function inviter(corps: Record<string, unknown>) {
   const { data, error } = await supabase.rpc("mellow_candidats");
   if (error) throw new Error(error.message);
-  let candidats = (data ?? []) as { poster_id: string; email: string; prenom: string | null; nom: string | null; pays: string | null }[];
+  let candidats = (data ?? []) as Candidat[];
   const ids = Array.isArray(corps.poster_ids) ? new Set(corps.poster_ids.map(String)) : null;
   if (ids) candidats = candidats.filter((c) => ids.has(c.poster_id));
   if (corps.executer !== true) {
@@ -100,6 +101,30 @@ async function inviter(corps: Record<string, unknown>) {
   if (!ids && !(await reglage()).invitations_actives) {
     return { ok: false, error: "invitations en masse éteintes (reglages.mellow.invitations_actives) : OK de Max requis" };
   }
+  return { ok: true, ...(await inviterListe(candidats)) };
+}
+
+/**
+ * Invitation automatique des nouvelles recrues (profils créés depuis `jours` jours, 7 par défaut, au plus 50 par
+ * passage). Tant que reglages.mellow.invitations_actives est faux : aperçu seulement, personne n'est invité, quel que
+ * soit le corps de l'appel. Pas de cron pour l'instant (à ajouter le jour où Max allume les invitations).
+ */
+async function inviterNouveaux(corps: Record<string, unknown>) {
+  const jours = Math.min(Math.max(Number(corps.jours ?? 7) || 7, 1), 60);
+  const { data, error } = await supabase.rpc("mellow_candidats_recents", { p_jours: jours });
+  if (error) throw new Error(error.message);
+  const candidats = ((data ?? []) as Candidat[]).slice(0, 50);
+  const actives = (await reglage()).invitations_actives;
+  if (!actives || corps.executer === false) {
+    return {
+      ok: true, apercu: true, invitations_actives: actives, jours, a_inviter: candidats.length,
+      exemples: candidats.slice(0, 10).map((c) => ({ poster_id: c.poster_id, pays: c.pays })),
+    };
+  }
+  return { ok: true, jours, ...(await inviterListe(candidats)) };
+}
+
+async function inviterListe(candidats: Candidat[]) {
   const res = { invites: 0, rattaches: 0, erreurs: [] as { poster_id: string; erreur: string }[] };
   for (const c of candidats) {
     let f: { uuid?: string; freelancerId?: number; id?: number } | null = null;
@@ -128,41 +153,67 @@ async function inviter(corps: Record<string, unknown>) {
     if (f) rattache ? res.rattaches++ : res.invites++;
     await new Promise((r) => setTimeout(r, 300)); // 250 appels par minute au plus chez Mellow
   }
-  return { ok: true, ...res };
+  return res;
 }
 
+/** Appels de détail (infos fiscales, moyens de paiement) par passage de sync : ~250 par minute chez Mellow. */
+const DETAILS_MAX = 150;
+
 async function sync() {
-  const tous: Freelance[] = [];
+  const tous: FreelanceMellow[] = [];
   for (let page = 1; page <= 20; page++) {
-    const r = await appelBrut<{ items?: Freelance[]; pagination?: { pages?: number } }>(
+    const r = await appelBrut<{ items?: FreelanceMellow[]; pagination?: { pages?: number } }>(
       "GET", `/customer/freelancers?size=500&page=${page}`, undefined, coffre);
     tous.push(...(r.items ?? []));
     if (!r.pagination?.pages || page >= r.pagination.pages) break;
   }
   const parEmail = new Map(tous.map((f) => [String(f.email).toLowerCase(), f]));
-  const { data: suivis } = await supabase.from("mellow_posteurs").select("poster_id, email, profil_complet, freelancer_id");
-  let maj = 0, complets = 0;
+  const { data: suivis, error } = await supabase.from("mellow_posteurs")
+    .select("poster_id, email, profil_complet, moyen_paiement, carte, blocages, pret, pret_at").limit(999);
+  if (error) throw new Error(error.message);
+  let maj = 0, complets = 0, cartes = 0, prets = 0, details = 0, reportes = 0;
   for (const m of suivis ?? []) {
     const f = parEmail.get(String(m.email).toLowerCase());
     if (!f) continue;
-    const ligne: Record<string, unknown> = {
-      freelancer_id: f.id, freelancer_uuid: f.uuid, inscrit: f.isRegistered === true, verifie: f.isVerified === true,
-      lu_at: new Date().toISOString(),
-    };
-    if (f.isRegistered && !m.profil_complet) {
-      try {
-        const t = await appelBrut<{ taxNumber?: string | null; taxResidenceCountry?: string | null }>(
-          "GET", `/customer/freelancers/tax-info/${f.id}`, undefined, coffre);
-        if (t?.taxResidenceCountry) {
-          ligne.profil_complet = true;
-          complets++;
-        }
-      } catch { /* relu au prochain passage */ }
+    const ligne: Record<string, unknown> = { ...champsListe(f), lu_at: new Date().toISOString() };
+    const etat = { ...m, inscrit: ligne.inscrit === true };
+    const aFaire = detailsAFaire(etat.inscrit, m);
+    if ((aFaire.fiscal || aFaire.moyens) && details >= DETAILS_MAX) reportes++;
+    else {
+      if (aFaire.fiscal) {
+        details++;
+        try {
+          const t = await appelBrut<{ taxResidenceCountry?: string | null }>("GET", `/customer/freelancers/tax-info/${f.id}`, undefined, coffre);
+          if (profilComplet(t)) {
+            ligne.profil_complet = etat.profil_complet = true;
+            complets++;
+          }
+        } catch { /* relu au prochain passage */ }
+        await new Promise((r) => setTimeout(r, 250));
+      }
+      if (aFaire.moyens) {
+        details++;
+        try {
+          const p = await appelBrut<MoyensPaiement>("GET", `/customer/freelancers/payout-endpoints?freelancerId=${f.id}`, undefined, coffre);
+          const mo = lireMoyens(p);
+          Object.assign(ligne, mo, { moyens_lu_at: new Date().toISOString() });
+          etat.carte = mo.carte;
+          etat.moyen_paiement = mo.moyen_paiement;
+          if (mo.carte) cartes++;
+        } catch { /* relu au prochain passage */ }
+        await new Promise((r) => setTimeout(r, 250));
+      }
     }
+    const p = champsPret(etat);
+    Object.assign(ligne, p);
+    if (p.pret && !m.pret) prets++;
     await supabase.from("mellow_posteurs").update(ligne).eq("poster_id", m.poster_id);
     maj++;
   }
-  return { ok: true, freelances_mellow: tous.length, suivis: suivis?.length ?? 0, maj, nouveaux_complets: complets };
+  return {
+    ok: true, freelances_mellow: tous.length, suivis: suivis?.length ?? 0, maj, nouveaux_complets: complets,
+    nouvelles_cartes: cartes, nouveaux_prets: prets, appels_detail: details, reportes,
+  };
 }
 
 Deno.serve(async (request) => {
@@ -210,6 +261,8 @@ Deno.serve(async (request) => {
       }
       case "inviter":
         return json(await inviter(corps));
+      case "inviter_nouveaux":
+        return json(await inviterNouveaux(corps));
       case "sync":
         return json(await sync());
       case "payer": {

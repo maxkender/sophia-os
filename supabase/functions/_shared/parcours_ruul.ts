@@ -480,7 +480,7 @@ export function guideMellow(d: DonneesEmail): string[] {
   const email = d.mellow?.email ?? d.ruul_email;
   const verif = verificationNecessaire(d.pays);
   return [
-    `1. Open the invitation email from Mellow (about joining Vik Studios)${email ? `, sent to ${email}` : ""}, and click the link. Keep the email address that's already filled in: don't change it, otherwise we can't pay you. No email? Check your spam, or sign up on my.mellow.io with this same email address.`,
+    `1. Open the invitation email from Mellow (about joining Vik Studios)${email ? `, sent to ${email}` : ""}, and click the link. Keep the email address that's already filled in: don't change it, otherwise we can't pay you. No email? Check your spam folder first; still nothing, tell us (Help in your dashboard) and we'll send it again.`,
     "2. Create your account: your first and last name exactly as on your ID, a password (8+ characters with an uppercase letter, a number and a special character like ! or ?), then the 6-digit code Mellow sends you by email.",
     `3. Complete your profile (Tasks tab → « Complete Sign Up »): date of birth, citizenship, phone number with the SMS code, your country of tax residence and tax number, and your home address. ${texteNumeroFiscal(d.pays)}`,
     ...(verif ? ["4. Verify your identity (Profile → « Get verified »): a photo of your original ID with the 4 corners visible, a short video selfie and a proof of address less than 6 months old. About 20 minutes, without a VPN."] : []),
@@ -500,7 +500,8 @@ export function blocMellow(d: DonneesEmail, avant: string | null): string {
     ...guideMellow(d),
     "",
     `How you get paid: ${PAIE_MELLOW}`,
-    "Problem with Mellow? Click Help in your dashboard.",
+    TEXTES_MELLOW.ligne_support,
+    "Tell us (Help in your dashboard) only if Mellow refuses your email or says it already exists, or if you got no invitation after checking your spam.",
   ].join("\n");
 }
 
@@ -697,8 +698,8 @@ export function emailParcours(type: TypeEmailParcours, d: DonneesEmail, lienPret
         corps: [bonjour(d),
           "Finish your Mellow account before Monday so your next payment isn't held.",
           `Your next step: ${prochaineEtapeMellow(d)}`,
-          "If it's not done by Monday, your pay isn't lost: your validated weeks are kept and paid once your account is ready.",
-          "Stuck on a step? Contact Mellow support (the chat in the Mellow app, or support@mellow.io) for anything on Mellow's side."].join("\n\n"),
+          "If it's not done by Monday, your pay isn't lost: the weeks you've already done are kept and paid on Mellow once your account is ready.",
+          TEXTES_MELLOW.ligne_support].join("\n\n"),
         bouton: boutonMellow(d),
       };
     case "desactivation":

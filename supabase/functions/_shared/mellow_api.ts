@@ -20,27 +20,51 @@ interface Session {
 
 let session: Session | null = null;
 
-/** Connexion (jeton gardé en mémoire de l'instance seulement, jamais en base). */
-export async function connecterMellow(): Promise<Session> {
-  if (session && session.expire > Date.now() + 60_000) return session;
+/** Lecture / écriture du jeton de renouvellement (chiffré dans Vault, migration 0924). */
+export interface CoffreMellow {
+  lire(): Promise<string | null>;
+  ecrire(token: string): Promise<void>;
+}
+
+async function posterAuth(chemin: string, corps: unknown): Promise<{ r: Response | null; corps: Record<string, unknown> }> {
+  const r = await fetch(`${BASE_MELLOW}${chemin}`, {
+    method: "POST",
+    headers: { "content-type": "application/json", accept: "application/json" },
+    body: JSON.stringify(corps),
+  }).catch(() => null);
+  return { r, corps: r ? ((await r.json().catch(() => ({}))) as Record<string, unknown>) : {} };
+}
+
+async function garder(coffre: CoffreMellow | undefined, corps: Record<string, unknown>): Promise<Session> {
+  if (coffre && typeof corps.refreshToken === "string") await coffre.ecrire(corps.refreshToken);
+  session = { token: String(corps.token), expire: Date.now() + 55 * 60_000, companyId: Deno.env.get("MELLOW_COMPANY_ID") ?? null };
+  return session;
+}
+
+/**
+ * Connexion (jeton d'accès en mémoire de l'instance seulement). Ordre : jeton encore valable → jeton de
+ * renouvellement du coffre (POST /token/refresh, sans SMS) → identifiants (+ code SMS s'il est donné).
+ */
+export async function connecterMellow(coffre?: CoffreMellow, code?: string): Promise<Session> {
+  if (!code && session && session.expire > Date.now() + 60_000) return session;
+  if (!code && coffre) {
+    const refresh = await coffre.lire();
+    if (refresh) {
+      const { r, corps } = await posterAuth("/token/refresh", { refreshToken: refresh });
+      if (r?.ok && typeof corps.token === "string") return await garder(coffre, corps);
+    }
+  }
   const username = Deno.env.get("MELLOW_USERNAME");
   const password = Deno.env.get("MELLOW_PASSWORD");
   if (!username || !password) throw new ErreurMellow("secrets MELLOW_USERNAME / MELLOW_PASSWORD absents");
-  const r = await fetch(`${BASE_MELLOW}/login`, {
-    method: "POST",
-    headers: { "content-type": "application/json", accept: "application/json" },
-    body: JSON.stringify({ username, password }),
-  }).catch(() => null);
+  const { r, corps } = await posterAuth("/login", code ? { username, password, code } : { username, password });
   if (!r) throw new ErreurMellow("Mellow injoignable (réseau)");
-  const corps = (await r.json().catch(() => ({}))) as Record<string, unknown>;
   if (!r.ok) throw new ErreurMellow(`connexion refusée (HTTP ${r.status}) ${resumeErreur(corps)}`, r.status);
   if (typeof corps.token !== "string") {
     // Double authentification : Mellow envoie un SMS et renvoie un objet 2FA au lieu du jeton.
-    throw new ErreurMellow("double authentification active sur ce compte : un code SMS est demandé à chaque connexion");
+    throw new ErreurMellow("double authentification : code SMS envoyé, relancer avec { action: \"code\", code }");
   }
-  const envCompany = Deno.env.get("MELLOW_COMPANY_ID") ?? null;
-  session = { token: corps.token, expire: Date.now() + 55 * 60_000, companyId: envCompany };
-  return session;
+  return await garder(coffre, corps);
 }
 
 function resumeErreur(corps: Record<string, unknown>): string {
@@ -53,8 +77,9 @@ export async function appelMellow<T = unknown>(
   methode: "GET" | "POST" | "PUT" | "DELETE",
   chemin: string,
   corps?: unknown,
+  coffre?: CoffreMellow,
 ): Promise<T> {
-  const s = await connecterMellow();
+  const s = await connecterMellow(coffre);
   const headers: Record<string, string> = { authorization: `Bearer ${s.token}`, accept: "application/json" };
   if (s.companyId) headers["x-company-id"] = s.companyId;
   if (corps !== undefined) headers["content-type"] = "application/json";

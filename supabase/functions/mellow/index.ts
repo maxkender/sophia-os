@@ -5,14 +5,30 @@
  *       le solde de l'entreprise, les listes de services et d'attributs de tâche (pour choisir ceux de
  *       « TikTok content posting »), les devises permises et le nombre de freelances déjà rattachés.
  *
+ *   POST { action: "code", code }   admin : connexion avec le code SMS de la double authentification ; le jeton de
+ *       renouvellement (40 jours) est gardé chiffré dans Vault, puis « etat » est lu. Plus de SMS tant qu'il vit.
+ *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
-import { appelMellow, ErreurMellow } from "../_shared/mellow_api.ts";
-import { assertAuthorised, json, messageErreur } from "../_shared/supabase.ts";
+import { ErreurMellow } from "../_shared/mellow_api.ts";
+import { appelMellow as appelBrut, type CoffreMellow, connecterMellow } from "../_shared/mellow_api.ts";
+import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+
+const supabase = serviceClient();
+const coffre: CoffreMellow = {
+  async lire() {
+    const { data } = await supabase.rpc("mellow_refresh_lire");
+    return typeof data === "string" && data ? data : null;
+  },
+  async ecrire(token: string) {
+    const { error } = await supabase.rpc("mellow_refresh_ecrire", { p_token: token });
+    if (error) throw new Error(`coffre : ${error.message}`);
+  },
+};
 
 async function lire<T>(chemin: string): Promise<{ ok: true; data: T } | { ok: false; error: string }> {
   try {
-    return { ok: true, data: await appelMellow<T>("GET", chemin) };
+    return { ok: true, data: await appelBrut<T>("GET", chemin, undefined, coffre) };
   } catch (e) {
     return { ok: false, error: messageErreur(e) };
   }
@@ -55,6 +71,12 @@ Deno.serve(async (request) => {
     switch (corps.action) {
       case "etat":
         return json(await etat());
+      case "code": {
+        const code = String(corps.code ?? "").trim();
+        if (!/^\d{4,8}$/.test(code)) return json({ ok: false, error: "code SMS invalide" }, 400);
+        await connecterMellow(coffre, code);
+        return json(await etat());
+      }
       default:
         return json({ ok: false, error: "action inconnue" }, 400);
     }

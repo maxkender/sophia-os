@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o691",
+ "type_bleo": "full_test",
+ "titre": "women composers history almost erased #classicalmusic #womeninhistory #music #smartgirl #history",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Full test 1/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« women composers » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « women composers history almost erased » (retenue : injustice + musique), « classical music facts » (écartée : proche de nos compositeurs), « female musicians » (écartée : plate). Faits vérifiés : Hildegard von Bingen (XIIe siècle), Fanny Mendelssohn (certaines œuvres publiées sous le nom de son frère Felix), Clara Schumann, Ethel Smyth (son hymne des suffragettes, qu'elle aurait dirigé avec une brosse à dents depuis la prison de Holloway, 1912), Florence Price (première femme noire jouée par un grand orchestre américain, Chicago, 1933), Lili Boulanger. Sophia au milieu, angle « getting the references » (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "eef4391b",
+   "texte_overlay": "women composers history\nalmost erased",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "df00d924",
+   "texte_overlay": "hildegard von bingen\n\na 12th-century nun whose music\nis still sung.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "d1bffa47",
+   "texte_overlay": "fanny mendelssohn\n\nsome of her songs came out under\nher brother's name.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "c76a2e82",
+   "texte_overlay": "ethel smyth\n\nshe wrote the suffragettes' anthem.",
+   "texte_sophia": "ethel smyth wrote the suffragettes' anthem.\ni read about her on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "5e9ee975",
+   "texte_overlay": "florence price, 1933\n\nthe first black woman played by\na major american orchestra.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "aa4ebd5f",
+   "texte_overlay": "lili boulanger\n\nshe won the prix de rome at 19.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "7a35bca4",
+   "texte_overlay": "save this",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

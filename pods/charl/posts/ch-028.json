@@ -1,0 +1,479 @@
+{
+  "id": "ch-028",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706621727106682144",
+    "vues": 403900,
+    "publie_le": "2026-11-10",
+    "accroche": "cómo arreglar tu DOPAMINA"
+  },
+  "titre": {
+    "es": "cómo tener más paciencia (según la ciencia)",
+    "fr": "comment avoir plus de patience (selon la science)",
+    "it": "come avere più pazienza (secondo la scienza)",
+    "pt-BR": "como ter mais paciência (segundo a ciência)",
+    "de": "so hast du mehr geduld (laut wissenschaft)",
+    "ro": "cum să ai mai multă răbdare (după știință)",
+    "hu": "hogyan legyen több türelmed (a tudomány szerint)",
+    "es-419": "cómo tener más paciencia (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#paciencia #disciplina #autocontrol #habitos #exito",
+    "fr": "#patience #discipline #maitrisedesoi #habitudes #reussite",
+    "it": "#pazienza #disciplina #autocontrollo #abitudini #successo",
+    "pt-BR": "#paciencia #disciplina #autocontrole #habitos #sucesso",
+    "de": "#geduld #disziplin #selbstkontrolle #gewohnheiten #erfolg",
+    "ro": "#rabdare #disciplina #autocontrol #obiceiuri #succes",
+    "hu": "#turelem #fegyelem #onuralom #szokasok #siker",
+    "es-419": "#paciencia #disciplina #autocontrol #habitos #exito"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7334779717684185861"
+  },
+  "notes": "Full test (jauge du 03/12 : 1 full test sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ » (son « cómo arreglar tu DOPAMINA », 403,9 k vues). Faits vérifiés : Mischel et Ebbesen (1970) puis Mischel, Ebbesen et Zeiss (1972, Journal of Personality and Social Psychology, Stanford) : des enfants attendent bien plus longtemps la récompense plus grande quand elle est cachée ou quand ils se distraient ; Kidd, Palmeri et Aslin (2013, Cognition, université de Rochester) : après un adulte qui a tenu sa promesse, les enfants attendent environ quatre fois plus longtemps (environ 12 minutes contre 3) ; Fujita, Trope, Liberman et Levin-Sagi (2006, Journal of Personality and Social Psychology, New York University) : penser au « pourquoi » plutôt qu'au « comment » augmente la préférence pour une récompense plus grande et plus tardive. Rien de médical. Slide Sophia (4) : LOGO, cta A. Images : 11 Seedream (IRM, objets, silhouettes de dos) et 3 de @charl.focus ; la slide Sophia sans visage (un bonsaï, une silhouette dans l'ombre).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s28-irm.jpg"
+        },
+        {
+          "image": "images/photos/s28-reloj-arena.jpg"
+        },
+        {
+          "image": "images/photos/s28-coupes.jpg"
+        },
+        {
+          "image": "images/photos/c-7710972158259858720-2-p0.jpg"
+        },
+        {
+          "image": "images/photos/s28-semilla.jpg"
+        },
+        {
+          "image": "images/photos/c-7706258701463653664-1-couv2.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo tener más",
+        "mot": "PACIENCIA",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment avoir plus de",
+        "mot": "PATIENCE",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come avere più",
+        "mot": "PAZIENZA",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como ter mais",
+        "mot": "PACIÊNCIA",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so hast du mehr",
+        "mot": "GEDULD",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să ai mai multă",
+        "mot": "RĂBDARE",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "hogyan legyen több",
+        "mot": "TÜRELMED",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo tener más",
+        "mot": "PACIENCIA",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s28-pastel.jpg"
+        },
+        {
+          "image": "images/photos/s28-ajedrez.jpg"
+        }
+      ],
+      "es": {
+        "titre": "aparta la vista.",
+        "paragraphes": [
+          "en stanford, en los años 70, unos niños podían comerse **un dulce ya** o esperar y **ganar dos**.",
+          "los que **lo tenían tapado** o **se distraían** con otra cosa esperaban **mucho más** que los que lo miraban.",
+          "la paciencia no es aguantar mirando: **es mirar a otro lado**."
+        ]
+      },
+      "fr": {
+        "titre": "détourne le regard.",
+        "paragraphes": [
+          "à stanford, dans les années 70, des enfants pouvaient manger **une friandise tout de suite** ou attendre et **en avoir deux**.",
+          "ceux qui **l'avaient cachée** ou **se distrayaient** avec autre chose attendaient **bien plus longtemps** que ceux qui la regardaient.",
+          "la patience, ce n'est pas tenir en fixant: **c'est regarder ailleurs**."
+        ]
+      },
+      "it": {
+        "titre": "distogli lo sguardo.",
+        "paragraphes": [
+          "a stanford, negli anni 70, alcuni bambini potevano mangiare **un dolcetto subito** o aspettare e **averne due**.",
+          "chi **lo aveva coperto** o **si distraeva** con altro aspettava **molto di più** di chi lo guardava.",
+          "la pazienza non è resistere fissandolo: **è guardare altrove**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "desvia o olhar.",
+        "paragraphes": [
+          "em stanford, nos anos 70, crianças podiam comer **um doce na hora** ou esperar e **ganhar dois**.",
+          "as que **tinham o doce coberto** ou **se distraíam** com outra coisa esperavam **muito mais** do que as que ficavam olhando.",
+          "paciência não é aguentar olhando: **é olhar pro outro lado**."
+        ]
+      },
+      "de": {
+        "titre": "schau weg.",
+        "paragraphes": [
+          "in stanford konnten kinder in den 70ern **eine süßigkeit sofort** essen oder warten und **zwei bekommen**.",
+          "wer sie **abgedeckt hatte** oder **sich ablenkte**, wartete **viel länger** als die, die sie anschauten.",
+          "geduld heißt nicht, hinzustarren und auszuhalten: **sondern wegzuschauen**."
+        ]
+      },
+      "ro": {
+        "titre": "întoarce privirea.",
+        "paragraphes": [
+          "la stanford, în anii 70, niște copii puteau mânca **o bomboană pe loc** sau aștepta și **primi două**.",
+          "cei care **o aveau acoperită** sau **se distrăgeau** cu altceva așteptau **mult mai mult** decât cei care se uitau la ea.",
+          "răbdarea nu înseamnă să reziști privind: **înseamnă să te uiți în altă parte**."
+        ]
+      },
+      "hu": {
+        "titre": "nézz máshová.",
+        "paragraphes": [
+          "a stanfordon a 70-es években gyerekek **azonnal megehettek egy édességet**, vagy várhattak, és **kaphattak kettőt**.",
+          "akiknek **le volt takarva**, vagy **mással foglalták el magukat**, **sokkal tovább** vártak, mint akik nézték.",
+          "a türelem nem az, hogy bámulod és kibírod: **hanem hogy máshová nézel**."
+        ]
+      },
+      "es-419": {
+        "titre": "aparta la vista.",
+        "paragraphes": [
+          "en stanford, en los años 70, unos niños podían comerse **un dulce ya** o esperar y **ganar dos**.",
+          "los que **lo tenían tapado** o **se distraían** con otra cosa esperaban **mucho más** que los que lo miraban.",
+          "la paciencia no es aguantar mirando: **es mirar a otro lado**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s28-banco-estacion.jpg"
+        },
+        {
+          "image": "images/photos/s28-tren.jpg"
+        }
+      ],
+      "es": {
+        "titre": "confía en el proceso",
+        "paragraphes": [
+          "en rochester, a unos niños les prometieron material mejor para dibujar. a unos **se lo trajeron**; a otros, **no**.",
+          "después, en la prueba del dulce, los que habían visto cumplir la promesa **esperaron unas cuatro veces más**.",
+          "esperas mejor **cuando confías en que llegará**."
+        ]
+      },
+      "fr": {
+        "titre": "fais confiance",
+        "paragraphes": [
+          "à rochester, on a promis à des enfants du meilleur matériel pour dessiner. à certains, **on l'a apporté**; à d'autres, **non**.",
+          "ensuite, au test de la friandise, ceux qui avaient vu la promesse tenue **ont attendu environ quatre fois plus**.",
+          "tu attends mieux **quand tu crois que ça va arriver**."
+        ]
+      },
+      "it": {
+        "titre": "fidati del processo",
+        "paragraphes": [
+          "a rochester, ad alcuni bambini promisero materiale migliore per disegnare. ad alcuni **lo portarono**; ad altri **no**.",
+          "poi, nella prova del dolcetto, chi aveva visto la promessa mantenuta **aspettò circa quattro volte di più**.",
+          "aspetti meglio **quando ti fidi che arriverà**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "confia no processo",
+        "paragraphes": [
+          "em rochester, prometeram a crianças material melhor pra desenhar. pra umas **trouxeram**; pra outras, **não**.",
+          "depois, no teste do doce, as que viram a promessa cumprida **esperaram umas quatro vezes mais**.",
+          "você espera melhor **quando confia que vai chegar**."
+        ]
+      },
+      "de": {
+        "titre": "vertrau dem prozess",
+        "paragraphes": [
+          "in rochester versprach man kindern besseres malzeug. manchen **brachte man es**, anderen **nicht**.",
+          "danach, beim süßigkeitentest, warteten die, die das versprechen gehalten sahen, **etwa viermal so lang**.",
+          "du wartest besser, **wenn du darauf vertraust, dass es kommt**."
+        ]
+      },
+      "ro": {
+        "titre": "ai încredere",
+        "paragraphes": [
+          "la rochester, unor copii li s-au promis materiale mai bune de desen. unora **li s-au adus**; altora, **nu**.",
+          "apoi, la testul cu bomboana, cei care văzuseră promisiunea ținută **au așteptat de vreo patru ori mai mult**.",
+          "aștepți mai bine **când ai încredere că va veni**."
+        ]
+      },
+      "hu": {
+        "titre": "bízz a folyamatban",
+        "paragraphes": [
+          "rochesterben gyerekeknek jobb rajzeszközöket ígértek. egyeseknek **elhozták**, másoknak **nem**.",
+          "utána az édességes próbán azok, akik látták az ígéretet betartva, **nagyjából négyszer tovább vártak**.",
+          "jobban vársz, **ha bízol benne, hogy megérkezik**."
+        ]
+      },
+      "es-419": {
+        "titre": "confía en el proceso",
+        "paragraphes": [
+          "en rochester, a unos niños les prometieron material mejor para dibujar. a unos **se lo trajeron**; a otros, **no**.",
+          "después, en la prueba del dulce, los que habían visto cumplir la promesa **esperaron unas cuatro veces más**.",
+          "esperas mejor **cuando confías en que llegará**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s28-bonsai.jpg"
+        }
+      ],
+      "es": {
+        "titre": "algo pequeño cada día",
+        "paragraphes": [
+          "la paciencia se entrena con **cosas que no dan premio inmediato**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "un tema al día, **sin prisa**: lo que aprendes se va sumando."
+        ]
+      },
+      "fr": {
+        "titre": "un petit truc chaque jour",
+        "paragraphes": [
+          "la patience s'entraîne avec **des choses qui ne récompensent pas tout de suite**.",
+          "j'ai remplacé le premier scroll de la journée par **une courte leçon sur Sophia**: 10 minutes et un quiz à la fin.",
+          "un sujet par jour, **sans se presser**: ce que tu apprends s'additionne."
+        ]
+      },
+      "it": {
+        "titre": "qualcosa di piccolo",
+        "paragraphes": [
+          "la pazienza si allena con **cose che non danno un premio subito**.",
+          "ho cambiato il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "un tema al giorno, **senza fretta**: quello che impari si somma."
+        ]
+      },
+      "pt-BR": {
+        "titre": "algo pequeno todo dia",
+        "paragraphes": [
+          "a paciência se treina com **coisas que não dão prêmio na hora**.",
+          "troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "um tema por dia, **sem pressa**: o que você aprende vai somando."
+        ]
+      },
+      "de": {
+        "titre": "jeden tag etwas kleines",
+        "paragraphes": [
+          "geduld trainierst du mit **dingen, die nicht sofort belohnen**.",
+          "ich habe das erste scrollen am tag durch **eine kurze lektion in Sophia** ersetzt: 10 minuten und ein quiz am ende.",
+          "ein thema am tag, **ohne eile**: was du lernst, summiert sich."
+        ]
+      },
+      "ro": {
+        "titre": "ceva mic în fiecare zi",
+        "paragraphes": [
+          "răbdarea se antrenează cu **lucruri care nu te răsplătesc imediat**.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "o temă pe zi, **fără grabă**: ce înveți se adună."
+        ]
+      },
+      "hu": {
+        "titre": "valami apró minden nap",
+        "paragraphes": [
+          "a türelem **olyan dolgokkal** edződik, **amik nem jutalmaznak azonnal**.",
+          "a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "napi egy téma, **sietség nélkül**: amit tanulsz, összeadódik."
+        ]
+      },
+      "es-419": {
+        "titre": "algo pequeño cada día",
+        "paragraphes": [
+          "la paciencia se entrena con **cosas que no dan premio inmediato**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "un tema al día, **sin prisa**: lo que aprendes se va sumando."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s28-montana.jpg"
+        },
+        {
+          "image": "images/photos/c-7708847243444423969-5-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "pregúntate por qué.",
+        "paragraphes": [
+          "en nueva york, unas personas pensaron en **por qué** hacían algo; otras, en **cómo** lo hacían.",
+          "las del «por qué» **preferían esperar** una recompensa mayor en vez de tomar una pequeña ya.",
+          "cuando quieras rendirte, **recuerda para qué empezaste**."
+        ]
+      },
+      "fr": {
+        "titre": "pense au pourquoi.",
+        "paragraphes": [
+          "à new york, des gens ont pensé à **pourquoi** ils faisaient quelque chose; d'autres, à **comment**.",
+          "ceux du «pourquoi» **préféraient attendre** une plus grosse récompense plutôt qu'en prendre une petite tout de suite.",
+          "quand tu as envie d'abandonner, **rappelle-toi pourquoi tu as commencé**."
+        ]
+      },
+      "it": {
+        "titre": "chiediti perché.",
+        "paragraphes": [
+          "a new york, alcune persone pensarono al **perché** facevano qualcosa; altre al **come**.",
+          "quelle del «perché» **preferivano aspettare** una ricompensa più grande invece di prenderne una piccola subito.",
+          "quando vuoi mollare, **ricorda perché hai iniziato**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "pergunta por quê.",
+        "paragraphes": [
+          "em nova york, algumas pessoas pensaram no **porquê** de fazer algo; outras, no **como**.",
+          "as do «porquê» **preferiam esperar** uma recompensa maior em vez de pegar uma pequena na hora.",
+          "quando quiser desistir, **lembra por que você começou**."
+        ]
+      },
+      "de": {
+        "titre": "frag dich, warum.",
+        "paragraphes": [
+          "in new york dachten manche menschen darüber nach, **warum** sie etwas tun; andere darüber, **wie**.",
+          "die mit dem «warum» **warteten lieber** auf eine größere belohnung, statt sofort eine kleine zu nehmen.",
+          "wenn du aufgeben willst, **denk daran, warum du angefangen hast**."
+        ]
+      },
+      "ro": {
+        "titre": "întreabă-te de ce.",
+        "paragraphes": [
+          "la new york, unii oameni s-au gândit **de ce** fac ceva; alții, **cum** fac.",
+          "cei cu «de ce» **preferau să aștepte** o recompensă mai mare decât să ia una mică pe loc.",
+          "când vrei să renunți, **amintește-ți de ce ai început**."
+        ]
+      },
+      "hu": {
+        "titre": "kérdezd meg, miért.",
+        "paragraphes": [
+          "new yorkban néhányan azon gondolkodtak, **miért** csinálnak valamit; mások azon, **hogyan**.",
+          "a «miért» csoport **inkább kivárt** egy nagyobb jutalmat, ahelyett hogy azonnal elvett volna egy kicsit.",
+          "ha fel akarod adni, **emlékezz, miért kezdted**."
+        ]
+      },
+      "es-419": {
+        "titre": "pregúntate por qué.",
+        "paragraphes": [
+          "en nueva york, unas personas pensaron en **por qué** hacían algo; otras, en **cómo** lo hacían.",
+          "las del «por qué» **preferían esperar** una recompensa mayor en vez de tomar una pequeña ya.",
+          "cuando quieras rendirte, **recuerda para qué empezaste**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s28-pan.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la paciencia se entrena.",
+        "paragraphes": [
+          "no es un rasgo: **es una habilidad**.",
+          "aparta la vista, **confía en el proceso** y recuerda para qué empezaste.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **cuando quieras rendirte**."
+        ]
+      },
+      "fr": {
+        "titre": "la patience s'entraîne.",
+        "paragraphes": [
+          "ce n'est pas un trait: **c'est une compétence**.",
+          "détourne le regard, **fais confiance au processus** et rappelle-toi pourquoi tu as commencé.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour **quand tu voudras abandonner**."
+        ]
+      },
+      "it": {
+        "titre": "la pazienza si allena.",
+        "paragraphes": [
+          "non è un tratto: **è un'abilità**.",
+          "distogli lo sguardo, **fidati del processo** e ricorda perché hai iniziato.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per **quando vorrai mollare**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "paciência se treina.",
+        "paragraphes": [
+          "não é um traço: **é uma habilidade**.",
+          "desvia o olhar, **confia no processo** e lembra por que você começou.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pra **quando quiser desistir**."
+        ]
+      },
+      "de": {
+        "titre": "geduld ist training.",
+        "paragraphes": [
+          "sie ist keine eigenschaft: **sie ist eine fähigkeit**.",
+          "schau weg, **vertrau dem prozess** und denk daran, warum du angefangen hast.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für **den moment, in dem du aufgeben willst**."
+        ]
+      },
+      "ro": {
+        "titre": "răbdarea se antrenează.",
+        "paragraphes": [
+          "nu e o trăsătură: **e o abilitate**.",
+          "întoarce privirea, **ai încredere în proces** și amintește-ți de ce ai început.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru **când vrei să renunți**."
+        ]
+      },
+      "hu": {
+        "titre": "a türelem edzhető.",
+        "paragraphes": [
+          "nem tulajdonság: **képesség**.",
+          "nézz máshová, **bízz a folyamatban**, és emlékezz, miért kezdted.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el **arra a pillanatra, amikor fel akarod adni**."
+        ]
+      },
+      "es-419": {
+        "titre": "la paciencia se entrena.",
+        "paragraphes": [
+          "no es un rasgo: **es una habilidad**.",
+          "aparta la vista, **confía en el proceso** y recuerda para qué empezaste.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **cuando quieras rendirte**."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+ "post_id": "var-ennuient-2",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that make you",
+      "disgustingly attractive"
+     ],
+     "fr": "10/10 habitudes qui te rendent follement irrésistible",
+     "texte": "10/10 hábitos de la gente que no sabe lo que es aburrirse"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(edición nicho)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_2c972d94.jpg",
+      "boite": [
+       0,
+       450,
+       1760,
+       1294
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "start working out"
+     ],
+     "fr": "mets-toi [[au sport]]",
+     "texte": "cultivan algo [[desde una semilla]]"
+    },
+    "T2": {
+     "en": [
+      "I KNOW everyone says this, but it's true. the gym,",
+      "running, pilates, whatever you'll stick to"
+     ],
+     "fr": "JE SAIS, tout le monde le dit, mais c'est vrai. la salle, la course, le pilates, [[ce que tu tiendras sur la durée]]",
+     "texte": "un hueso de aguacate, albahaca en la ventana, un limonero que tardará [[años]]"
+    },
+    "T3": {
+     "en": [
+      "exercise is proven to",
+      "boost your mood and",
+      "confidence, not just",
+      "how you look"
+     ],
+     "fr": "c'est [[prouvé]] : le sport booste ton [[moral et ta confiance]], pas juste ton physique",
+     "texte": "mirar cada mañana si ha salido una hoja nueva es [[extrañamente emocionante]]"
+    },
+    "T4": {
+     "en": [
+      "you have more energy, more confidence, and",
+      "that is what makes you attractive"
+     ],
+     "fr": "t'as plus d'énergie, [[plus confiance en toi]], et [[c'est exactement ça qui attire]]",
+     "texte": "va lento a propósito, y justo [[por eso nunca aburre]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_bbba29ed.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read a book everyday"
+     ],
+     "fr": "lis un livre [[tous les jours]]",
+     "texte": "aprenden [[una cosa random]] al día"
+    },
+    "T2": {
+     "en": [
+      "if you only consume short form content, you run out",
+      "of things to talk about"
+     ],
+     "fr": "si tu consommes que des vidéos courtes, [[t'as vite plus rien à raconter]]",
+     "texte": "una guerra, un pintor, un planeta. algo [[para sacar en la cena]]"
+    },
+    "T3": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i read",
+      "for 20 minutes"
+     ],
+     "fr": "avant je [[scrollais tous les soirs]], maintenant si je prends mon tel, c'est pour [[une leçon de 5 min sur l'appli Sophia]]",
+     "texte": "antes me pasaba el día haciendo scroll, ahora cuando estoy con el móvil igualmente hago [[una lección de 5 min en la app Sophia]]"
+    },
+    "T4": {
+     "en": [
+      "books are proven to make",
+      "you smarter and more",
+      "empathetic, and people can",
+      "feel that"
+     ],
+     "fr": "c'est [[prouvé]] : lire [[muscle ton cerveau]] et rend [[plus empathique]], et ça se sent",
+     "texte": "hoy: por qué el cielo es azul. [[no he parado de hablar de eso]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn a second language"
+     ],
+     "fr": "apprends [[une deuxième langue]]",
+     "texte": "son [[turistas]] en su propia ciudad"
+    },
+    "T2": {
+     "en": [
+      "hearing someone switch into another language",
+      "is instantly attractive"
+     ],
+     "fr": "entendre quelqu'un passer d'une langue à l'autre, c'est [[instantanément attirant]]",
+     "texte": "una vez al mes eligen un barrio que nunca han pisado"
+    },
+    "T3": {
+     "en": [
+      "duolingo, shows",
+      "with subtitles,",
+      "talking to people,",
+      "whatever works",
+      "for you"
+     ],
+     "fr": "une appli de langues, des séries sous-titrées, parler aux gens, ce qui te va",
+     "texte": "sin plan ni lista, caminan hasta que [[algo les llama la atención]]"
+    },
+    "T4": {
+     "en": [
+      "and you get to talk to more people, which makes",
+      "you way more interesting"
+     ],
+     "fr": "et tu peux parler à [[plus de monde]], du coup t'as [[bien plus de conversation]]",
+     "texte": "una panadería pequeña, un patio escondido, una calle que se vuelve [[su nueva favorita]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1273c216.jpg",
+      "boite": [
+       0,
+       180,
+       1504,
+       1110
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "learn to make things with your",
+      "hands"
+     ],
+     "fr": "apprends à faire des trucs [[de tes mains]]",
+     "texte": "dicen que sí a los planes que [[normalmente se saltarían]]"
+    },
+    "T1b": {
+     "en": [
+      "cooking, pottery, sewing, fixing your own bike,",
+      "anything where you can see your mistakes"
+     ],
+     "fr": "cuisine, poterie, couture, réparer ton propre vélo, tout ce qui te [[montre tes erreurs]]",
+     "texte": "un baño al amanecer, el concierto del coro de un amigo, una noche de juegos con desconocidos"
+    },
+    "T2": {
+     "en": [
+      "you can't just watch a",
+      "video and know it,",
+      "you have to try, mess",
+      "up, and adjust"
+     ],
+     "fr": "regarder une vidéo suffit pas pour savoir faire, faut [[essayer, rater et ajuster]]",
+     "texte": "la mitad están bien sin más. la otra mitad se convierte en [[la mejor historia del mes]]"
+    },
+    "T3": {
+     "en": [
+      "that's how capable people learn everything, by actually",
+      "doing it instead of just watching"
+     ],
+     "fr": "c'est comme ça que les gens capables apprennent tout, [[en le faisant vraiment]] au lieu de juste regarder",
+     "texte": "el aburrimiento crece en una agenda donde [[nunca entra nada nuevo]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1610e036.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn an instrument"
+     ],
+     "fr": "apprends [[un instrument]]",
+     "texte": "buscan [[vinilos viejos]]"
+    },
+    "T2": {
+     "en": [
+      "everyone stops to listen when someone can",
+      "actually play"
+     ],
+     "fr": "tout le monde écoute quand quelqu'un [[sait vraiment jouer]]",
+     "texte": "o postales, mapas antiguos. algo que hay que [[rebuscar]]"
+    },
+    "T3": {
+     "en": [
+      "piano, guitar, drums,",
+      "whatever. you'll be bad",
+      "at it for months, and",
+      "most people quit"
+     ],
+     "fr": "piano, guitare, batterie, peu importe. tu vas [[galérer pendant des mois]], et la plupart abandonnent",
+     "texte": "pasan los domingos por la mañana rebuscando entre cajas en rastros y tiendas de segunda mano"
+    },
+    "T4": {
+     "en": [
+      "so when you can play, it shows patience and a passion",
+      "of your own, and that's really attractive"
+     ],
+     "fr": "alors quand tu sais jouer, ça montre [[ta patience]] et [[une vraie passion à toi]], et ça c'est [[ultra attirant]]",
+     "texte": "casi siempre no encuentran nada, y por eso [[ese único buen hallazgo]] vale tanto"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_023ae7ff.jpg",
+      "boite": [
+       0,
+       500,
+       1504,
+       1300
+      ]
+     }
+    }
+   }
+  }
+ }
+}

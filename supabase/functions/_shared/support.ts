@@ -248,7 +248,7 @@ export type Verdict = "probleme_confirme" | "pas_de_probleme" | "incertain";
 
 /** Le prompt du verdict : le problème signalé, comparé aux données de l'OS. Réponse en JSON, phrase en français. */
 export function promptVerdict(o: { categorie: string; texte: string; fiche: string; contexte: string }): string {
-  return `Tu vérifies un problème signalé par un posteur (créateur TikTok payé chaque semaine). Tu ne fais rien : tu compares ce qu'il dit aux données de l'OS.
+  return `Tu vérifies un problème signalé par un posteur (créateur TikTok payé selon un tarif par semaine). Tu ne fais rien : tu compares ce qu'il dit aux données de l'OS.
 
 Catégorie : ${o.categorie}
 Ce qu'il dit : « ${o.texte} »

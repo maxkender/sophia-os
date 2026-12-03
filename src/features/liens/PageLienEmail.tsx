@@ -20,7 +20,8 @@ const TEXTES: Record<Action, { titre: string; question: string; bouton: string; 
     titre: "Ruul account ready",
     question: "Confirm that your Ruul account is created, your ID is verified and your bank account is added.",
     bouton: "It's done",
-    fait: "Thank you! Your Ruul account is ready. You'll be paid there every Monday.",
+    // 02/12 (Max) : plus « every Monday » : Ruul impose 50 € au moins par paiement.
+    fait: "Thank you! Your Ruul account is ready. You'll be paid there as soon as your validated weeks add up to our payment provider's 50 € minimum. Your dashboard shows your next payment date and amount.",
   },
   password: {
     titre: "Get a new password",

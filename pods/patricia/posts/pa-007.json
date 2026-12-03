@@ -1,0 +1,555 @@
+{
+ "id": "pa-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7479948498570579202",
+  "vues": 291700,
+  "publie_le": "2025-03-09",
+  "accroche": "Tu veux une taille fine avec des abdos renforcés ? Alors fait cette séance >>>>"
+ },
+ "titre": {
+  "fr": "Tu veux une taille fine avec des abdos renforcés ?",
+  "en": "Want a slim waist and stronger abs?",
+  "hu": "Karcsú derekat és erős hasizmokat szeretnél?",
+  "sr": "Želiš tanak struk i jače trbušnjake?",
+  "it": "Vuoi un punto vita sottile e addominali più forti?",
+  "ro": "Vrei o talie subțire și abdomene mai puternice?",
+  "pt-BR": "Quer uma cintura fina e um abdômen mais forte?"
+ },
+ "legendes": {
+  "fr": "garde-la pour ta prochaine séance 🔥\n\n#abdos #taillefine #muscu #musculationfemme #pourtoi",
+  "en": "keep it for your next workout 🔥\n\n#absworkout #waist #core #gymgirl #fyp",
+  "hu": "tedd el a következő edzésedre 🔥\n\n#hasizom #derék #edzés #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening 🔥\n\n#trbušnjaci #struk #trening #fitnes #fyp",
+  "it": "tienilo per il tuo prossimo allenamento 🔥\n\n#addominali #puntovita #allenamento #fitness #perte",
+  "ro": "păstrează-l pentru următorul antrenament 🔥\n\n#abdomen #talie #antrenament #fitness #pentrutine",
+  "pt-BR": "guarda pro seu próximo treino 🔥\n\n#abdomen #cintura #treino #fitness #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7436386724683025207"
+ },
+ "notes": "Preuve : son 5e post le plus vu, « Tu veux une taille fine avec des abdos renforcés ? Alors fait cette séance >>>> » (291,7 k vues, 16,8 k enregistrements, 09/03/2025). Remake SANS IA : ses 5 slides au pixel près (images/source/7479948498570579202 : la couverture en salle de sport, puis ses 4 exercices illustrés), ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture : la marque des disques floutée. Page Calyra ajoutée en 4e (« Savoir ce que tu manges ») : quand on veut une taille plus fine, ça aide de savoir ce qu’on mange ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7479948498570579202/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7479948498570579202",
+   "slide": 1
+  },
+  "images/source/7479948498570579202/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7479948498570579202",
+   "slide": 2
+  },
+  "images/source/7479948498570579202/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7479948498570579202",
+   "slide": 3
+  },
+  "images/source/7479948498570579202/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7479948498570579202",
+   "slide": 4
+  },
+  "images/source/7479948498570579202/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7479948498570579202",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7479948498570579202/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      190,
+      962,
+      700,
+      240
+     ],
+     "taille": 65
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      160,
+      1353,
+      760,
+      112
+     ],
+     "taille": 44
+    }
+   ],
+   "fr": {
+    "q": "Tu veux une taille fine avec des abdos renforcés ?",
+    "a": "Alors fais cette séance\n>>>>"
+   },
+   "en": {
+    "q": "Want a slim waist and stronger abs?",
+    "a": "Then do this workout\n>>>>"
+   },
+   "hu": {
+    "q": "Karcsú derekat és erős hasizmokat szeretnél?",
+    "a": "Akkor csináld ezt az edzést\n>>>>"
+   },
+   "sr": {
+    "q": "Želiš tanak struk i jače trbušnjake?",
+    "a": "Onda uradi ovaj trening\n>>>>"
+   },
+   "it": {
+    "q": "Vuoi un punto vita sottile e addominali più forti?",
+    "a": "Allora fai questo allenamento\n>>>>"
+   },
+   "ro": {
+    "q": "Vrei o talie subțire și abdomene mai puternice?",
+    "a": "Atunci fă acest antrenament\n>>>>"
+   },
+   "pt-BR": {
+    "q": "Quer uma cintura fina e um abdômen mais forte?",
+    "a": "Então faz esse treino\n>>>>"
+   }
+  },
+  {
+   "image": "images/source/7479948498570579202/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      82,
+      601,
+      900,
+      82
+     ],
+     "taille": 63
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      260,
+      675,
+      560,
+      46
+     ],
+     "taille": 40
+    }
+   ],
+   "fr": {
+    "t": "Gainage",
+    "r": "4x30sec"
+   },
+   "en": {
+    "t": "Plank",
+    "r": "4x30 sec"
+   },
+   "hu": {
+    "t": "Plank",
+    "r": "4x30 mp"
+   },
+   "sr": {
+    "t": "Plank",
+    "r": "4x30 sek"
+   },
+   "it": {
+    "t": "Plank",
+    "r": "4x30 sec"
+   },
+   "ro": {
+    "t": "Planșă",
+    "r": "4x30 sec"
+   },
+   "pt-BR": {
+    "t": "Prancha",
+    "r": "4x30 seg"
+   }
+  },
+  {
+   "image": "images/source/7479948498570579202/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      81,
+      575,
+      900,
+      82
+     ],
+     "taille": 62
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      260,
+      656,
+      560,
+      50
+     ],
+     "taille": 44
+    }
+   ],
+   "fr": {
+    "t": "Gainage latéral",
+    "r": "4x30sec"
+   },
+   "en": {
+    "t": "Side plank",
+    "r": "4x30 sec"
+   },
+   "hu": {
+    "t": "Oldalsó plank",
+    "r": "4x30 mp"
+   },
+   "sr": {
+    "t": "Bočni plank",
+    "r": "4x30 sek"
+   },
+   "it": {
+    "t": "Plank laterale",
+    "r": "4x30 sec"
+   },
+   "ro": {
+    "t": "Planșă laterală",
+    "r": "4x30 sec"
+   },
+   "pt-BR": {
+    "t": "Prancha lateral",
+    "r": "4x30 seg"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Savoir ce que tu manges",
+    "c": "quand tu veux une taille plus fine, ça aide de savoir ce que tu manges : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Know what you eat",
+    "c": "when you want a slimmer waist, it helps to know what you eat: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "Tudd, mit eszel",
+    "c": "ha karcsúbb derekat szeretnél, segít, ha tudod, mit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Znaj šta jedeš",
+    "c": "kad želiš tanji struk, pomaže da znaš šta jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Sapere cosa mangi",
+    "c": "quando vuoi un punto vita più sottile, aiuta sapere cosa mangi: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Să știi ce mănânci",
+    "c": "când îți dorești o talie mai subțire, ajută să știi ce mănânci: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "Saber o que você come",
+    "c": "quando você quer uma cintura mais fina, ajuda saber o que você come: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7479948498570579202/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      81,
+      583,
+      900,
+      66
+     ],
+     "taille": 60
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      260,
+      652,
+      560,
+      51
+     ],
+     "taille": 46
+    }
+   ],
+   "fr": {
+    "t": "Touché de talon",
+    "r": "4x16reps"
+   },
+   "en": {
+    "t": "Heel touches",
+    "r": "4x16 reps"
+   },
+   "hu": {
+    "t": "Sarokérintés",
+    "r": "4x16 ismétlés"
+   },
+   "sr": {
+    "t": "Dodirivanje peta",
+    "r": "4x16 ponavljanja"
+   },
+   "it": {
+    "t": "Tocchi ai talloni",
+    "r": "4x16 ripetizioni"
+   },
+   "ro": {
+    "t": "Atingeri de călcâie",
+    "r": "4x16 repetări"
+   },
+   "pt-BR": {
+    "t": "Toque no calcanhar",
+    "r": "4x16 repetições"
+   }
+  },
+  {
+   "image": "images/source/7479948498570579202/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      599,
+      900,
+      70
+     ],
+     "taille": 60
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      260,
+      682,
+      560,
+      58
+     ],
+     "taille": 42
+    }
+   ],
+   "fr": {
+    "t": "Russian twist",
+    "r": "4x16reps"
+   },
+   "en": {
+    "t": "Russian twist",
+    "r": "4x16 reps"
+   },
+   "hu": {
+    "t": "Russian twist",
+    "r": "4x16 ismétlés"
+   },
+   "sr": {
+    "t": "Russian twist",
+    "r": "4x16 ponavljanja"
+   },
+   "it": {
+    "t": "Russian twist",
+    "r": "4x16 ripetizioni"
+   },
+   "ro": {
+    "t": "Russian twist",
+    "r": "4x16 repetări"
+   },
+   "pt-BR": {
+    "t": "Russian twist",
+    "r": "4x16 repetições"
+   }
+  }
+ ]
+}

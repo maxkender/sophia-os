@@ -24,7 +24,8 @@
   "hr": "Vještine 10/10 koje možeš naučiti u jednom danu",
   "lv": "10/10 prasmes, ko vari apgūt vienā dienā",
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień",
-  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň"
+  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň",
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -42,7 +43,8 @@
   "hr": "Vještine 10/10 koje možeš naučiti u jednom danu #učinatiktoku #osobnirazvoj #vještine",
   "lv": "10/10 prasmes, ko vari apgūt vienā dienā #mācītiestiktokā #pašattīstība #prasmes",
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności",
-  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň #učímesanatiktoku #osobnýrozvoj #zručnosti"
+  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -376,6 +378,27 @@
      },
      {
       "t": "ZA JEDEN DEŇ",
+      "cap": 118
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 138
+     },
+     {
+      "t": "JOTKA OPIT",
+      "cap": 120
+     },
+     {
+      "t": "YHDESSÄ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "PÄIVÄSSÄ",
       "cap": 118
      }
     ]
@@ -750,6 +773,29 @@
     "sous": [
      "15 min na naučenie"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "VALMISTA",
+       "couleur": "#f2a516"
+      }
+     ],
+     "UPPOMUNA"
+    ],
+    "video": {
+     "id": "MNOtAqhJ__c",
+     "titre": "uppomuna",
+     "chaine": "PAISTA FI",
+     "vues": "14 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "4:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nQ3T8fzmVMrBNqh_piDThbJ4JYYp1L5NfQbFAz-IKDAQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
    }
   },
   {
@@ -1121,6 +1167,29 @@
     "sous": [
      "30 min na naučenie"
     ]
+   },
+   "fi": {
+    "titre": [
+     "OSAA",
+     [
+      {
+       "t": "KYLKIASENTO",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aKR9m63yQso",
+     "titre": "Tajuton (kylkiasento) - Ensiapu",
+     "chaine": "Uskalla Auttaa",
+     "vues": "42 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/gBFatHewKQT88DvkXZn-RYyclaZpLYe3kjcZI65nnszdHVKs6az8hiJJ-Fmlvw8MJuCWXbUvCQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
    }
   },
   {
@@ -1460,6 +1529,27 @@
     },
     "sous": [
      "5 min denne"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TULE",
+     [
+      {
+       "t": "VOITTAMATTOMAKSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -1832,6 +1922,29 @@
     "sous": [
      "10 min na naučenie"
     ]
+   },
+   "fi": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "KOTITEKOINEN MAJONEESI",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IC05g2qrNSY",
+     "titre": "Majoneesi minuutissa",
+     "chaine": "Yhteishyvä",
+     "vues": "9,2 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "0:51",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min opetteluun"
+    ]
    }
   },
   {
@@ -2203,6 +2316,29 @@
     "sous": [
      "1 hodina na naučenie"
     ]
+   },
+   "fi": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "KORTTITEMPPU",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BIj3D8-iaII",
+     "titre": "OPI KORTTITEMPPU",
+     "chaine": "Kristian Backman",
+     "vues": "44 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "8:53",
+     "avatar": "https://yt3.ggpht.com/70PvaakuWE4tRXxO5sKjvF2r7X-c_7nUueFOXNufwYVvAuPFhwVC-kK9L1xvQBsaqLtZAsQi=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -2573,6 +2709,29 @@
     },
     "sous": [
      "5 min na naučenie"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PILKO",
+     [
+      {
+       "t": "ANANAS",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hcl6YB2h88A",
+     "titre": "Näin onnistut: Ananaksen paloittelu",
+     "chaine": "K-Ruoka",
+     "vues": "88 t. katselukertaa",
+     "date": "12 vuotta sitten",
+     "duree": "0:42",
+     "avatar": "https://yt3.ggpht.com/N5IuojoNYlNSpwPyr_ndBFe3dFA43ulmrnOo4buZOnG7asuVc0DJjUdf-66CA8fQvXQ5fg4j=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min opetteluun"
     ]
    }
   }

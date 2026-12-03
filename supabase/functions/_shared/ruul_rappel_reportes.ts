@@ -40,7 +40,7 @@ export function texteRappelReporte(
     return {
       objet: `Your payment of $${m} is waiting – one step left on Ruul`,
       corps: `${debut} we can't send it yet: your identity verification on Ruul isn't finished.\n\n` +
-        "Log in to Ruul and complete the ID check (it takes about 5 minutes). As soon as it's approved, you'll receive this week's payment together with the next one.\n\n" +
+        "Log in to Ruul and complete the ID check (it takes about 5 minutes). As soon as it's approved, you'll receive this payment together with your next one.\n\n" +
         "If you're stuck on a step, contact Ruul support directly from the app." + fin,
     };
   }
@@ -48,14 +48,14 @@ export function texteRappelReporte(
     return {
       objet: `Add your payout method on Ruul to receive $${m}`,
       corps: `${debut} you haven't added a payout method on Ruul yet.\n\n` +
-        "Log in to Ruul, go to your payout settings and add your bank account (or another payout method). As soon as it's done, you'll receive this week's payment together with the next one.\n\n" +
+        "Log in to Ruul, go to your payout settings and add your bank account (or another payout method). As soon as it's done, you'll receive this payment together with your next one.\n\n" +
         "If you have trouble, contact Ruul support directly from the app." + fin,
     };
   }
   return {
     objet: `Create your Ruul account to get paid ($${m} waiting)`,
     corps: `${debut} you haven't created your Ruul account yet. That's how we pay you.\n\n` +
-      `Open the Ruul invitation we sent to ${ruulEmail} (check your spam folder too), create your account, verify your identity and add your payout method. As soon as it's done, you'll receive this week's payment together with the next one.\n\n` +
+      `Open the Ruul invitation we sent to ${ruulEmail} (check your spam folder too), create your account, verify your identity and add your payout method. As soon as it's done, you'll receive this payment together with your next one.\n\n` +
       "If you can't find the invitation, reply to this email and we'll send it again." + fin,
   };
 }

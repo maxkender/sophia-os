@@ -11,7 +11,10 @@
   "hu": "10/10 hétvégi hobbi, ami tényleg működik, ha adhd-s vagy",
   "it": "10/10 hobby da weekend che funzionano se hai l'adhd",
   "pt-BR": "10/10 hobbies de fim de semana que funcionam de verdade se você tem tdah",
-  "sr": "10/10 vikend hobija koji stvarno pomažu ako imaš adhd"
+  "sr": "10/10 vikend hobija koji stvarno pomažu ako imaš adhd",
+  "cs": "10/10 víkendových koníčků, co fakt fungují s adhd",
+  "lv": "10/10 nedēļas nogales hobiji, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan hafta sonu hobileri"
  },
  "legendes": {
   "en": "#adhd #hobbies #weekend #focus #brain",
@@ -23,7 +26,10 @@
   "hu": "#adhd #hobbi #hétvége #fókusz #agy",
   "it": "#adhd #hobby #weekend #concentrazione #cervello",
   "pt-BR": "#tdah #hobbies #fimdesemana #foco #cerebro",
-  "sr": "#adhd #hobi #vikend #fokus #mozak"
+  "sr": "#adhd #hobi #vikend #fokus #mozak",
+  "cs": "#adhd #konicky #vikend #fokus #mozek",
+  "lv": "#adhd #hobiji #nedēļasnogale #fokuss #smadzenes",
+  "tr": "#dehb #hobi #haftasonu #odak #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +83,18 @@
    "sr": {
     "titre": "10/10 vikend hobija koji\nstvarno pomažu ako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 víkendových koníčků,\nco fakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 nedēļas nogales hobiji,\nkas tiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de işe yarayan\nhafta sonu hobileri",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -164,6 +182,30 @@
      "staza se menja na svakom koraku, a vrh daje rasutom mozgu _pravu ciljnu liniju_"
     ],
     "chute": "počni sa krugom od 2 sata u blizini"
+   },
+   "cs": {
+    "nom": "turistika",
+    "accroche": "_vrchol_ je ten _nejjasnější cíl_",
+    "colonne": [
+     "stezka se mění s každým krokem a dojít nahoru dá roztěkanému mozku _opravdovou cílovou čáru_"
+    ],
+    "chute": "začni dvouhodinovým okruhem kousek od domu"
+   },
+   "lv": {
+    "nom": "pārgājieni",
+    "accroche": "_virsotne_ ir _skaidrākais mērķis_",
+    "colonne": [
+     "taka mainās ar katru soli, un nokļūšana augšā izklaidīgām smadzenēm dod _īstu finiša līniju_"
+    ],
+    "chute": "sāc ar 2 stundu apli netālu no mājām"
+   },
+   "tr": {
+    "nom": "yürüyüş",
+    "accroche": "_zirve_ en _net hedeftir_",
+    "colonne": [
+     "patika her adımda değişir, tepeye varmak dağınık bir beyne _gerçek bir bitiş çizgisi_ verir"
+    ],
+    "chute": "yakınında 2 saatlik bir parkurla başla"
    }
   },
   {
@@ -384,6 +426,30 @@
      "oči stalno traže tu jednu stvar vrednu nalaska, isto uzbuđenje kao feed, ali _oflajn_"
     ],
     "chute": "idi rano, sa malo keša"
+   },
+   "cs": {
+    "nom": "bleší trhy",
+    "accroche": "_hon na poklad_ u _každého stánku_",
+    "colonne": [
+     "oči pořád hledají tu jednu věc, co stojí za to, stejné vzrušení jako feed, jen _offline_"
+    ],
+    "chute": "přijď brzy a s trochou hotovosti"
+   },
+   "lv": {
+    "nom": "blusu tirgi",
+    "accroche": "_dārgumu meklēšana_ pie _katra galda_",
+    "colonne": [
+     "acis visu laiku meklē to vienu vērtīgo lietu, tas pats saviļņojums kā lentē, tikai _bezsaistē_"
+    ],
+    "chute": "ej agri ar nedaudz skaidras naudas"
+   },
+   "tr": {
+    "nom": "bit pazarları",
+    "accroche": "her _tezgahta_ bir _hazine_ avı",
+    "colonne": [
+     "gözlerin bulmaya değer tek şeyi taramaya devam eder, akıştaki heyecanın aynısı ama _çevrimdışı_"
+    ],
+    "chute": "biraz nakitle erken git"
    }
   },
   {
@@ -481,6 +547,33 @@
      "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
     ],
     "chute": "proveri šta je besplatno ovog vikenda"
+   },
+   "cs": {
+    "nom": "ráno v galerii",
+    "accroche": "káva, _jedna výstava_, _bez telefonu_",
+    "colonne": [
+     "tichá galerie o víkendovém ránu dá mozku něco nového k dívání bez hluku",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "podívej se, co je tento víkend zdarma"
+   },
+   "lv": {
+    "nom": "rīts galerijā",
+    "accroche": "kafija, _viena izstāde_, _bez telefona_",
+    "colonne": [
+     "klusa galerija nedēļas nogales rītā dod smadzenēm ko jaunu, ko skatīt, bez trokšņa",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "paskaties, kas šajā nogalē ir bez maksas"
+   },
+   "tr": {
+    "nom": "galeri sabahı",
+    "accroche": "kahve, _bir sergi_, _telefon yok_",
+    "colonne": [
+     "hafta sonu sabahı sessiz bir galeri, beynine gürültü olmadan bakacak yeni bir şey verir",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bu hafta sonu neyin ücretsiz olduğuna bak"
    }
   },
   {
@@ -568,6 +661,30 @@
      "upravljaš, kočiš, gledaš oko sebe, a nova ruta svakog vikenda ostaje _nova_"
     ],
     "chute": "izaberi stazu pored reke"
+   },
+   "cs": {
+    "nom": "cyklistika",
+    "accroche": "cesta _se pořád mění_, takže _zůstaneš u toho_",
+    "colonne": [
+     "pořád řídíš, brzdíš a rozhlížíš se a nová trasa každý víkend to drží _nové_"
+    ],
+    "chute": "vyber cestu podél řeky a jeď, dokud nejsi napůl unavený"
+   },
+   "lv": {
+    "nom": "riteņbraukšana",
+    "accroche": "ceļš _mainās_, tāpēc tu _paliec klāt_",
+    "colonne": [
+     "tu stūrē, bremzē un skaties apkārt visu laiku, un jauns maršruts katru nogali to notur _svaigu_"
+    ],
+    "chute": "izvēlies ceļu gar upi un brauc, līdz esi pusnoguris"
+   },
+   "tr": {
+    "nom": "bisiklet",
+    "accroche": "yol _sürekli değişir_, _onunla kalırsın_",
+    "colonne": [
+     "sürekli direksiyon kırar, fren yapar, etrafa bakarsın, her hafta sonu yeni bir rota onu _yeni_ tutar"
+    ],
+    "chute": "bir nehir yolu seç ve yarı yorulana kadar sür"
    }
   }
  ]

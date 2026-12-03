@@ -117,8 +117,8 @@ const ruulPret: EtatReel = { ...base, canal_paie: "ruul", contrat_upwork: null, 
 
 Deno.test("19/11 : demande d'arrêt : samedi, lundi de paie, arrêter de poster (jamais « continue de poster »)", () => {
   const t = texteArret("ruul", JEUDI);
-  assertEquals(t, "Your stop request is registered. It will be processed on Saturday 21 Nov. Your last week will be paid on Monday 23 Nov via Ruul. You can stop posting from Saturday 21 Nov.");
-  assertEquals(texteArret("upwork", JEUDI).includes("via Upwork"), true);
+  assertEquals(t, "Your stop request is registered. It will be processed on Saturday 21 Nov. Your last validated weeks will be paid via Ruul with your next payment. You can stop posting from Saturday 21 Nov.");
+  assertEquals(texteArret("upwork", JEUDI).includes("Your last week will be paid on Monday 23 Nov via Upwork."), true);
   assertEquals(t.includes("keep posting"), false);
   assertEquals(samediDeTraitement(new Date("2026-11-21T09:00:00Z")), "2026-11-21");
   assertEquals(samediDeTraitement(new Date("2026-11-22T09:00:00Z")), "2026-11-28");
@@ -147,7 +147,8 @@ Deno.test("19/11 : « quand serai-je payé ? » : le vrai statut Ruul", () => {
   // Payé.
   const paye = textePaieRuul({ ...ruulPret, paie: [{ semaine: "2026-11-09", total: 10, statut: "paye", ruul_statut: "PAID", paye_at: "2026-11-18T15:06:15Z" }] }, JEUDI);
   assertEquals(paye.startsWith("Your payment of 10 $ for the week of 9 Nov was paid on 18 Nov via Ruul."), true);
-  assertEquals(paye.includes("Monday 23 Nov"), true);
+  assertEquals(paye.endsWith(REGLE_PAIE_RUUL), true);
+  assertEquals(paye.includes("every Monday"), false);
   // Envoyé, en attente de son action.
   const envoye = textePaieRuul({ ...ruulPret, ruul: { onboarding: "PENDING_KYC", statut: "invite", compte: "active" }, paie: [{ semaine: "2026-11-09", total: 10, statut: "a_payer", ruul_statut: "PENDING", paye_at: null }] }, JEUDI);
   assertEquals(envoye.includes("waiting for your action there (identity or bank)"), true);
@@ -155,8 +156,9 @@ Deno.test("19/11 : « quand serai-je payé ? » : le vrai statut Ruul", () => {
   assertEquals(textePaieRuul({ ...ruulPret, ruul: { onboarding: "PENDING_KYC", statut: "invite", compte: "active" } }, JEUDI).startsWith("Not payable yet: you still need to verify your identity (KYC)"), true);
   assertEquals(textePaieRuul({ ...ruulPret, ruul: { onboarding: "PENDING_COLLECTION_ACCOUNT", statut: "pret", compte: "active" } }, JEUDI).includes("add your bank account"), true);
   assertEquals(textePaieRuul({ ...ruulPret, ruul: null }, JEUDI, "ana@example.com").includes("create your Ruul account"), true);
-  // Prêt, rien de payé encore : chaque lundi.
-  assertEquals(textePaieRuul(ruulPret, JEUDI), `${REGLE_PAIE_RUUL} Your Ruul account is ready, so your next payment is on Monday 23 Nov.`);
+  // Prêt, rien de payé encore : la règle (02/12 : minimum de 50 € par paiement, la date sur le dashboard).
+  assertEquals(textePaieRuul(ruulPret, JEUDI), `Your Ruul account is ready. ${REGLE_PAIE_RUUL}`);
+  assertEquals(REGLE_PAIE_RUUL.includes("minimum of 50 € per payment"), true);
   // 21/11 : lot parti, compte prêt : la validation bancaire (1 à 2 jours ouvrés), escalade à partir du jeudi.
   const envoi = { ...ruulPret, paie: [{ semaine: "2026-11-09", total: 10, statut: "a_payer", ruul_statut: "PROCESSING", paye_at: null }] };
   const mardi = paieRuulEnRoute(envoi, new Date("2026-11-17T10:00:00Z"));

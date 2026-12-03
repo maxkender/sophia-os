@@ -1,0 +1,68 @@
+{
+  "source_id": "ah-020",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8b4f84f3-df3b-4663-b84e-8632269535df",
+  "titre": "Sie durfte nicht zu ihrem sterbenden Sohn. Die Geschichte von Alexander, König von Griechenland. 🕯️ #kunst #geschichte #malerei #griechenland",
+  "musique_titre": "La Maritza",
+  "musique_url": "https://www.tiktok.com/music/la-maritza-7384670424590862352",
+  "inspirations": [
+    "8b4f84f3-df3b-4663-b84e-8632269535df"
+  ],
+  "notes": "Déclinaison G1 de « ihr sohn lag im sterben und rief nach ihr man ließ sie nicht zu ihm » (parent 8b4f84f3, @encantre, de ; 54,4 k vues en el, r 13,14), en allemand (langue source du parent), accroche mot pour mot. Nouvel angle : la vie du fils, Alexandre. Images : celles du parent (seules images de cette histoire dans la banque), dans un autre ordre ; aucune attribution de peintre sur la dernière slide (non vérifiée). Faits (Wikipédia en « Alexander of Greece ») : fils de Constantin Ier et de Sophie de Prusse ; roi du 11 juin 1917 au 25 octobre 1920 ; en 1917 la famille part en exil, sauf Alexandre ; mariage controversé en 1919 avec la roturière Aspasia Manos, grand scandale ; mordu par un macaque domestique, plaies nettoyées et pansées mais pas cautérisées ; le 19 octobre, délirant, il appelle sa mère, le gouvernement grec refuse qu'elle revienne de son exil en Suisse ; seule la reine douairière Olga, sa grand-mère, est autorisée à venir ; mort à 27 ans d'une septicémie.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "9eb3f596",
+      "texte_overlay": "Ihr Sohn lag im Sterben\nund rief nach ihr.\nMan ließ sie nicht zu ihm.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "b9d5fd0b",
+      "texte_overlay": "Ihr Sohn: Alexander,\nseit 1917 König von Griechenland.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "609796ce",
+      "texte_overlay": "1917 muss die Familie ins Exil.\nNur Alexander bleibt in Athen.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "66706203",
+      "texte_overlay": "1919 heiratet er eine Bürgerliche,\nAspasia Manos. Ein Skandal.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "dffec40f",
+      "texte_overlay": "1920 beißt ihn ein Affe.\nDie Wunden werden versorgt,\naber nicht ausgebrannt.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "15a4700d",
+      "texte_overlay": "Im Fieber ruft er nach seiner Mutter.\nDie Regierung lässt sie\nnicht aus dem Exil zurück.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5c0079ab",
+      "texte_overlay": "Nur seine Großmutter Olga\ndarf allein nach Athen.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "f0772506",
+      "texte_overlay": "Alexander stirbt mit 27 Jahren\nan einer Blutvergiftung.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/8.jpg"
+    },
+    {
+      "position": 9,
+      "media_id": "8dda26cf",
+      "texte_overlay": "Sophie von Preußen,\nKönigin von Griechenland",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7707568605226978592/9.jpg"
+    }
+  ]
+}

@@ -83,27 +83,25 @@ if (enLegende.length) throw new Error(`${id} : pas de Calyra dans le titre ni la
 // Jamais un @ ni son nom.
 const arobase = post.slides.flatMap((s, i) => (langues.some((l) => /@|kai\.?maxed/i.test(textesSlide(s, l))) ? [i + 1] : []));
 if (arobase.length) throw new Error(`${id} : pas de @ ni de nom de compte sur les slides (${arobase.join(", ")})`);
-// Les garde-fous de Calyra (0879), dans toutes les langues, slides, titre et légende :
-// jamais un résultat promis (kilos, durée, ventre plat, avant/après), jamais un chiffre
-// de calories à suivre, jamais la restriction ni la culpabilité, jamais le médical.
+// Les règles de Calyra (pods/CALYRA.md, assouplies le 01/12), dans toutes les langues,
+// slides, titre et légende. Permis : la perte de poids, la sèche, les calories et les
+// macros d'un repas, un objectif personnel en témoignage, « tracker ». Interdits : une
+// promesse chiffrée garantie, l'extrême, le médical, « exact / au gramme près ».
 const tout = (l: string) => [post.titre[l] ?? "", post.legendes[l] ?? "", ...post.slides.map((s) => textesSlide(s, l))].join(" — ");
 const GARDE_FOUS: [string, RegExp][] = [
-  ["un résultat promis", /\d+\s?(kg|kilos?|lbs?|pounds?|livres)\b|\bventre plat|flat (belly|stomach|tummy)|flacher? bauch|pancia piatta|burt[ăa] plat[ăa]|lapos has|ravan stomak|düz karın|tu vas maigrir|sans effort|effortless|ohne anstrengung|senza sforzo|f[ăa]r[ăa] efort|er[őo]fesz[íi]t[ée]s n[ée]lk[üu]l|bez napora|avant\s*\/\s*apr[èe]s|before\s*\/\s*after|vorher\s*\/\s*nachher|\b\d+\s?(jours|days|tage|giorni|zile|nap|dana|gün)\b/i],
-  ["un chiffre de calories", /\d[\d\s.,]*\s?(k?cal\b|calories|calorie|kalorien|calorii|kal[óo]ri|kalorij)/i],
-  ["la restriction ou la culpabilité", /br[ûu]ler ce que|te rattraper|m[ée]riter (ton|tes) repas|aliments? interdits?|sauter (un|le|des) repas|skip(ping)? (a |your )?meals?|burn (it )?off|earn your (meal|food)|cheat meal|mahlzeit(en)? (auslassen|überspringen)|saltare i pasti|s[ăa]ri (peste )?mese|kihagy(ni|od) (az )?[ée]tkez|preskakanje obroka|preskoči(ti)? obrok/i],
-  ["le médical", /gu[ée]ri[rs]?|\bsoigne[rz]?\b|diagnosti|\bheal(s|ing)?\b|\bcure[sd]?\b|heilen|guarire|vindec|gy[óo]gy[íi]t|izle[čc]i|m[ée]decin|doctor|arzt|medico|medic\b|orvos|lekar|doktor|tedavi|teşhis|iyileştir/i],
+  ["une promesse chiffrée garantie", /-?\d+\s?(kg|kilos?|lbs?|pounds?|livres)\s+(en|in|în|za|alatt|içinde|binnen|entro)\s+\d+|\bventre plat|flat (belly|stomach|tummy)|flacher? bauch|pancia piatta|burt[ăa] plat[ăa]|lapos has|ravan stomak|düz karın|tu vas maigrir|you will lose|sans effort|effortless|ohne anstrengung|senza sforzo|f[ăa]r[ăa] efort|er[őo]fesz[íi]t[ée]s n[ée]lk[üu]l|bez napora|avant\s*\/\s*apr[èe]s|before\s*\/\s*after|vorher\s*\/\s*nachher|garanti|guarantee/i],
+  ["l'extrême", /\b([1-9]\d{2}|1[01]\d{2})\s?k?cal\w*\s*(\/|par|per|pro|al|pe|na|a|dnevno|naponta|günlük)\s*(jour|day|tag|giorno|zi|nap|dan|gün)|je[ûu]ne de (plusieurs|\d+) jours|multi-day fast|br[ûu]ler ce que|te rattraper|m[ée]riter (ton|tes) repas|sauter (un|le|des) repas|skip(ping)? (a |your )?meals?|burn (it )?off|earn your (meal|food)|mahlzeit(en)? (auslassen|überspringen)|saltare i pasti|s[ăa]ri (peste )?mese|kihagy(ni|od) (az )?[ée]tkez|preskakanje obroka|preskoči(ti)? obrok|vomi|purge/i],
+  ["le médical", /gu[ée]ri[rs]?|\bsoigne[rz]?\b|diagnosti|\bheal(s|ing)?\b|\bcure[sd]?\b|heilen|guarire|vindec|gy[óo]gy[íi]t|izle[čc]i|m[ée]decin|doctor|arzt|medico|medic\b|orvos|lekar|doktor|tedavi|teşhis|iyileştir|diab[eè]t|anorex|boulimi|bulimi|m[ée]dicament|medication/i],
+  ["une précision promise (ce sont des estimations)", /au gramme pr[èe]s|to the gram|aufs gramm|al grammo|100\s?%\s?(pr[ée]cis|accurate|genau|preciso|precis|pontos|tačn|doğru)|\bexact(ly|e)?\b|\bexakt/i],
 ];
 for (const [quoi, re] of GARDE_FOUS) {
   const ou = langues.filter((l) => re.test(tout(l)));
-  if (ou.length) throw new Error(`${id} : ${quoi} (garde-fous de Calyra, 0879) : ${ou.join(", ")} (« ${tout(ou[0]).match(re)?.[0]} »)`);
+  if (ou.length) throw new Error(`${id} : ${quoi} (pods/CALYRA.md) : ${ou.join(", ")} (« ${tout(ou[0]).match(re)?.[0]} »)`);
 }
-// « tracker » hors de l'anglais : le mot simple de la langue.
-const tracker = langues.filter((l) => l !== "en" && /\btrack(er|en|ing)?\b/i.test(tout(l)));
-if (tracker.length) throw new Error(`${id} : « tracker » hors de l'anglais (${tracker.join(", ")}) : le mot simple de la langue`);
 // Jamais une formule de pub.
-const PUB = /t[ée]l[ée]charge|lien en bio|gratuit|essai gratuit|la meilleure appli|r[ée]volutionnaire|\bdownload|link in (my |der )?bio|\bfree\b|free trial|the best app|herunterladen|kostenlos|scarica|gratis|la migliore app|descarc[ăa]|gratuit[ăa]?|cea mai bun[ăa] aplica|let[öo]lt|ingyenes|preuzmi|besplatn|najbolja aplikacija|ücretsiz|\bindir\b|biyo|en iyi uygulama|\b@/i;
+const PUB = /t[ée]l[ée]charge|\bessaie\b|\btry it\b|abonnement|subscription|lien en bio|gratuit|essai gratuit|la meilleure appli|r[ée]volutionnaire|\bdownload|link in (my |der )?bio|\bfree\b|free trial|the best app|herunterladen|kostenlos|scarica|gratis|la migliore app|descarc[ăa]|gratuit[ăa]?|cea mai bun[ăa] aplica|let[öo]lt|ingyenes|preuzmi|besplatn|najbolja aplikacija|ücretsiz|\bindir\b|biyo|en iyi uygulama|\b@/i;
 const pub = langues.filter((l) => PUB.test(textesSlide(post.slides[app[0]], l)) || PUB.test(post.legendes[l] ?? ""));
-if (pub.length) throw new Error(`${id} : formule de pub (télécharger, lien en bio, gratuit, la meilleure appli, @) : ${pub.join(", ")}`);
+if (pub.length) throw new Error(`${id} : formule de pub (télécharger, essaie, lien en bio, gratuit, la meilleure appli, abonnement, @) : ${pub.join(", ")}`);
 
 const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_app?: "calyra" }[] }> = {};
 for (const langue of langues) {

@@ -1,0 +1,537 @@
+{
+ "id": "aw-024",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7694962320807709984",
+  "vues": 5714,
+  "accroche": "les habitudes que j'ai volées aux filles toujours parfaites"
+ },
+ "titre": {
+  "en": "habits i stole from girls who always have their life together",
+  "fr": "les habitudes que j'ai volées aux filles qui gèrent toujours tout",
+  "de": "gewohnheiten, die ich mädchen geklaut hab, die immer alles im griff haben",
+  "it": "le abitudini che ho rubato alle ragazze che hanno sempre tutto sotto controllo",
+  "hu": "szokások, amiket azoktól a lányoktól loptam, akiknek mindig minden rendben van",
+  "ro": "obiceiuri furate de la fetele care au mereu totul sub control",
+  "el": "συνήθειες που έκλεψα από κορίτσια που τα έχουν πάντα όλα υπό έλεγχο"
+ },
+ "legendes": {
+  "en": "sunday reset, calmer week 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare",
+  "fr": "reset du dimanche, semaine plus calme 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare",
+  "de": "sonntags-reset, ruhigere woche 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare",
+  "it": "reset della domenica, settimana più calma 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare",
+  "hu": "vasárnapi reset, nyugodtabb hét 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare",
+  "ro": "reset de duminică, săptămână mai liniștită 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare",
+  "el": "κυριακάτικο reset, πιο ήρεμη βδομάδα 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2, jauge à 1 full test, puis boîte vide : ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 03/12). Famille « les habitudes que j'ai volées aux filles toujours parfaites » (155.5k chez @healthy_with_emma6), sujet : le reset du dimanche. 7 slides, Calyra en 5e (variante V10 : le dîner qui cale, photo repas-24.jpg, la vraie carte calories et macros de l'appli, sans logo). Aucune promesse ni chiffre de santé. Photos : banque de l'OS, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/lt-couv-a.jpg": "900d6905-41c0-441f-b461-6350511354a6",
+  "images/banque/lt-couv-b.jpg": "32f7974f-99d9-46bc-8f8c-22e825e39f41",
+  "images/banque/lt-tulipes.jpg": "2bcbf840-8e5c-45c0-8178-b2927382d008",
+  "images/banque/lt-tricot.jpg": "846a3885-e567-49e4-90e6-df0ebadc9df5",
+  "images/banque/lt-echarpe.jpg": "b3cac957-bf49-4ae3-a94b-ca1713a70316",
+  "images/banque/repas-24.jpg": "09434366-cf2c-401b-b1df-fea14d476ec8",
+  "images/banque/lt-feu.jpg": "1d37d344-9ad7-4b7c-9237-4d78d2fa0e6e",
+  "images/banque/lt-bougie.jpg": "bccbead6-8731-40c1-872b-20cd70b81d3a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/lt-couv-a.jpg",
+    "images/banque/lt-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who always have their life together",
+    "note": "(sunday reset edition)"
+   },
+   "fr": {
+    "titre": "les habitudes que j'ai volées aux filles qui gèrent toujours tout",
+    "note": "(spécial reset du dimanche)"
+   },
+   "de": {
+    "titre": "gewohnheiten, die ich mädchen geklaut hab, die immer alles im griff haben",
+    "note": "(sonntags-reset edition)"
+   },
+   "it": {
+    "titre": "le abitudini che ho rubato alle ragazze che hanno sempre tutto sotto controllo",
+    "note": "(edizione reset della domenica)"
+   },
+   "hu": {
+    "titre": "szokások, amiket azoktól a lányoktól loptam, akiknek mindig minden rendben van",
+    "note": "(vasárnapi reset kiadás)"
+   },
+   "ro": {
+    "titre": "obiceiuri furate de la fetele care au mereu totul sub control",
+    "note": "(ediția reset de duminică)"
+   },
+   "el": {
+    "titre": "συνήθειες που έκλεψα από κορίτσια που τα έχουν πάντα όλα υπό έλεγχο",
+    "note": "(έκδοση κυριακάτικο reset)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-tulipes.jpg",
+   "en": {
+    "titre": "fresh flowers _every sunday_",
+    "intro": "a little bunch, _a whole week of joy_",
+    "paragraphes": [
+     "a vase on the table makes the whole room _feel taken care of_",
+     "tulips in winter, _peonies in spring_"
+    ],
+    "chute": "small thing, _big mood_"
+   },
+   "fr": {
+    "titre": "des fleurs _chaque dimanche_",
+    "intro": "un petit bouquet, _une semaine de bonheur_",
+    "paragraphes": [
+     "un vase sur la table et toute la pièce _a l'air chouchoutée_",
+     "des tulipes en hiver, _des pivoines au printemps_"
+    ],
+    "chute": "petit geste, _grosse vibe_"
+   },
+   "de": {
+    "titre": "frische blumen _jeden sonntag_",
+    "intro": "ein kleiner strauß, _eine ganze woche freude_",
+    "paragraphes": [
+     "eine vase auf dem tisch und der ganze raum wirkt _liebevoll umsorgt_",
+     "tulpen im winter, _pfingstrosen im frühling_"
+    ],
+    "chute": "kleines ding, _große vibes_"
+   },
+   "it": {
+    "titre": "fiori freschi _ogni domenica_",
+    "intro": "un mazzetto, _una settimana di gioia_",
+    "paragraphes": [
+     "un vaso sul tavolo e tutta la stanza _sembra coccolata_",
+     "tulipani d'inverno, _peonie in primavera_"
+    ],
+    "chute": "piccola cosa, _grande mood_"
+   },
+   "hu": {
+    "titre": "friss virág _minden vasárnap_",
+    "intro": "egy kis csokor, _egy egész hétnyi öröm_",
+    "paragraphes": [
+     "egy váza az asztalon, és az egész szoba _olyan, mintha törődnének vele_",
+     "tulipán télen, _bazsarózsa tavasszal_"
+    ],
+    "chute": "apróság, _nagy hangulat_"
+   },
+   "ro": {
+    "titre": "flori proaspete _duminica_",
+    "intro": "un buchețel, _o săptămână de bucurie_",
+    "paragraphes": [
+     "o vază pe masă și toată camera _pare îngrijită cu drag_",
+     "lalele iarna, _bujori primăvara_"
+    ],
+    "chute": "lucru mic, _vibe mare_"
+   },
+   "el": {
+    "titre": "φρέσκα λουλούδια _κάθε κυριακή_",
+    "intro": "ένα μπουκετάκι, _μια βδομάδα χαράς_",
+    "paragraphes": [
+     "ένα βάζο στο τραπέζι και όλο το δωμάτιο _δείχνει περιποιημένο_",
+     "τουλίπες τον χειμώνα, _παιώνιες την άνοιξη_"
+    ],
+    "chute": "μικρό πράγμα, _μεγάλο mood_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-tricot.jpg",
+   "en": {
+    "titre": "knit _instead of scrolling_",
+    "intro": "hands busy, _phone away_",
+    "paragraphes": [
+     "one row at a time, your evening _slows right down_",
+     "a scarf takes weeks, _that's the point_"
+    ],
+    "chute": "slow hands, _quiet head_"
+   },
+   "fr": {
+    "titre": "tricoter _au lieu de scroller_",
+    "intro": "les mains occupées, _le tel loin_",
+    "paragraphes": [
+     "un rang après l'autre, ta soirée _ralentit enfin_",
+     "une écharpe prend des semaines, _c'est tout l'intérêt_"
+    ],
+    "chute": "mains lentes, _tête calme_"
+   },
+   "de": {
+    "titre": "stricken _statt scrollen_",
+    "intro": "hände beschäftigt, _handy weg_",
+    "paragraphes": [
+     "reihe für reihe wird dein abend _richtig langsam_",
+     "ein schal dauert wochen, _das ist ja der sinn_"
+    ],
+    "chute": "langsame hände, _ruhiger kopf_"
+   },
+   "it": {
+    "titre": "sferruzzare _invece di scrollare_",
+    "intro": "mani occupate, _telefono lontano_",
+    "paragraphes": [
+     "un giro alla volta, la tua serata _rallenta davvero_",
+     "una sciarpa ci mette settimane, _ed è questo il bello_"
+    ],
+    "chute": "mani lente, _testa tranquilla_"
+   },
+   "hu": {
+    "titre": "kötés _görgetés helyett_",
+    "intro": "elfoglalt kezek, _telefon félre_",
+    "paragraphes": [
+     "soronként _lelassul az egész estéd_",
+     "egy sál hetekig tart, _ez benne a lényeg_"
+    ],
+    "chute": "lassú kezek, _csendes fej_"
+   },
+   "ro": {
+    "titre": "tricotat _în loc de scroll_",
+    "intro": "mâinile ocupate, _telefonul departe_",
+    "paragraphes": [
+     "rând cu rând, seara ta _încetinește de tot_",
+     "un fular durează săptămâni, _asta e ideea_"
+    ],
+    "chute": "mâini lente, _minte liniștită_"
+   },
+   "el": {
+    "titre": "πλέξιμο _αντί για scroll_",
+    "intro": "χέρια απασχολημένα, _κινητό μακριά_",
+    "paragraphes": [
+     "σειρά τη σειρά, η βραδιά σου _κόβει ταχύτητα_",
+     "ένα κασκόλ θέλει βδομάδες, _αυτό είναι το νόημα_"
+    ],
+    "chute": "αργά χέρια, _ήσυχο μυαλό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-echarpe.jpg",
+   "en": {
+    "titre": "a sunday walk, _scarf on_",
+    "intro": "cold air, _clear head_",
+    "paragraphes": [
+     "30 minutes outside resets you for _the week ahead_",
+     "no destination, _just walk_"
+    ],
+    "chute": "bundle up, _go out_"
+   },
+   "fr": {
+    "titre": "balade du dimanche _en écharpe_",
+    "intro": "air frais, _tête claire_",
+    "paragraphes": [
+     "30 minutes dehors et t'es prête pour _la semaine qui arrive_",
+     "pas de destination, _juste marcher_"
+    ],
+    "chute": "on se couvre, _on sort_"
+   },
+   "de": {
+    "titre": "sonntagsspaziergang, _schal an_",
+    "intro": "kalte luft, _klarer kopf_",
+    "paragraphes": [
+     "30 minuten draußen und du bist bereit für _die neue woche_",
+     "kein ziel, _einfach gehen_"
+    ],
+    "chute": "warm einpacken, _rausgehen_"
+   },
+   "it": {
+    "titre": "domenica a spasso, _in sciarpa_",
+    "intro": "aria fredda, _testa libera_",
+    "paragraphes": [
+     "30 minuti fuori ti resettano per _la settimana che arriva_",
+     "nessuna meta, _cammina e basta_"
+    ],
+    "chute": "copriti bene, _ed esci_"
+   },
+   "hu": {
+    "titre": "vasárnapi séta, _sállal_",
+    "intro": "hideg levegő, _tiszta fej_",
+    "paragraphes": [
+     "30 perc a szabadban, és készen állsz _a következő hétre_",
+     "nincs úti cél, _csak sétálj_"
+    ],
+    "chute": "öltözz melegen, _és irány ki_"
+   },
+   "ro": {
+    "titre": "plimbare duminica, _cu fularul_",
+    "intro": "aer rece, _minte limpede_",
+    "paragraphes": [
+     "30 de minute afară te resetează pentru _săptămâna care vine_",
+     "fără destinație, _doar mergi_"
+    ],
+    "chute": "îmbracă-te bine, _și ieși_"
+   },
+   "el": {
+    "titre": "κυριακάτικη βόλτα, _με κασκόλ_",
+    "intro": "κρύος αέρας, _καθαρό μυαλό_",
+    "paragraphes": [
+     "30 λεπτά έξω σε φρεσκάρουν για _τη βδομάδα που έρχεται_",
+     "χωρίς προορισμό, _απλώς περπάτα_"
+    ],
+    "chute": "ντύσου ζεστά, _βγες έξω_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-24.jpg",
+   "en": {
+    "titre": "a dinner that _actually holds you_",
+    "intro": "a tiny dinner had me _in the fridge at 11pm_",
+    "paragraphes": [
+     "protein, veggies and good carbs on one plate _keep you full all evening_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "un dîner qui _te cale vraiment_",
+    "intro": "un dîner minuscule et j'étais _dans le frigo à 23h_",
+    "paragraphes": [
+     "protéines, légumes et bons glucides dans une assiette _te calent toute la soirée_",
+     "mon tip : je prends mon assiette en photo avec l'appli Calyra et je vois _ses calories et macros_ en quelques secondes"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "ein dinner, das _echt satt macht_",
+    "intro": "ein mini-abendessen, und ich stand _um 23 uhr am kühlschrank_",
+    "paragraphes": [
+     "protein, gemüse und gute kohlenhydrate auf einem teller _halten dich den ganzen abend satt_",
+     "mein tipp: ich fotografiere meinen teller mit der Calyra-App und sehe _kalorien und makros_ in sekunden"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "una cena che _ti sazia davvero_",
+    "intro": "una cena minuscola e mi sono ritrovata _al frigo alle 23_",
+    "paragraphes": [
+     "proteine, verdure e carboidrati buoni in un piatto _ti tengono sazia tutta la sera_",
+     "il mio consiglio: fotografo il piatto con l'app Calyra e vedo _calorie e macro_ in pochi secondi"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "egy vacsora, ami _tényleg kitart_",
+    "intro": "egy pici vacsora után _este 11-kor a hűtőnél álltam_",
+    "paragraphes": [
+     "fehérje, zöldség és jó szénhidrát egy tányéron _egész este jóllakottan tart_",
+     "a tippem: lefotózom a tányéromat a Calyra alkalmazással, és pár másodperc alatt látom _a kalóriáit és a makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "o cină care _chiar te satură_",
+    "intro": "o cină mică și m-am trezit _la frigider la 23_",
+    "paragraphes": [
+     "proteine, legume și carbohidrați buni într-o farfurie _te țin sătulă toată seara_",
+     "sfatul meu: îmi fac poză la farfurie cu aplicația Calyra și văd _caloriile și macro-urile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "βραδινό που _όντως σε χορταίνει_",
+    "intro": "ένα μίνι βραδινό και βρέθηκα _στο ψυγείο στις 11 το βράδυ_",
+    "paragraphes": [
+     "πρωτεΐνη, λαχανικά και καλοί υδατάνθρακες σε ένα πιάτο _σε κρατούν χορτάτη όλο το βράδυ_",
+     "το tip μου: φωτογραφίζω το πιάτο μου με την εφαρμογή Calyra και βλέπω _θερμίδες και macros_ σε δευτερόλεπτα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-feu.jpg",
+   "en": {
+    "titre": "feet up, _no guilt_",
+    "intro": "sunday evening _is for resting_",
+    "paragraphes": [
+     "the to-do list can wait. warm socks, _a cozy spot_",
+     "rest is part of _the routine_"
+    ],
+    "chute": "rest now, _run the week later_"
+   },
+   "fr": {
+    "titre": "on lève les pieds, _zéro culpa_",
+    "intro": "le dimanche soir, _c'est fait pour se reposer_",
+    "paragraphes": [
+     "la to-do peut attendre. chaussettes chaudes, _un coin cosy_",
+     "le repos fait partie _de la routine_"
+    ],
+    "chute": "repos maintenant, _on gère la semaine après_"
+   },
+   "de": {
+    "titre": "füße hoch, _ganz ohne reue_",
+    "intro": "der sonntagabend _ist zum ausruhen da_",
+    "paragraphes": [
+     "die to-do-liste kann warten. warme socken, _ein gemütlicher platz_",
+     "ausruhen gehört _zur routine_"
+    ],
+    "chute": "jetzt ausruhen, _die woche später rocken_"
+   },
+   "it": {
+    "titre": "piedi in su, _zero sensi di colpa_",
+    "intro": "la domenica sera _è per riposare_",
+    "paragraphes": [
+     "la to-do list può aspettare. calzini caldi, _un angolino cozy_",
+     "il riposo fa parte _della routine_"
+    ],
+    "chute": "riposa ora, _spacca la settimana dopo_"
+   },
+   "hu": {
+    "titre": "fel a lábat, _bűntudat nélkül_",
+    "intro": "a vasárnap este _a pihenésé_",
+    "paragraphes": [
+     "a teendők várhatnak. meleg zokni, _egy kuckós sarok_",
+     "a pihenés is _a rutin része_"
+    ],
+    "chute": "most pihenj, _a hetet majd utána_"
+   },
+   "ro": {
+    "titre": "picioarele sus, _fără vinovăție_",
+    "intro": "seara de duminică _e pentru odihnă_",
+    "paragraphes": [
+     "lista de to-do poate aștepta. șosete calde, _un colț cozy_",
+     "odihna face parte _din rutină_"
+    ],
+    "chute": "odihnește-te acum, _cucerește săptămâna după_"
+   },
+   "el": {
+    "titre": "πόδια ψηλά, _χωρίς τύψεις_",
+    "intro": "η κυριακή βράδυ _είναι για ξεκούραση_",
+    "paragraphes": [
+     "η to-do λίστα μπορεί να περιμένει. ζεστές κάλτσες, _μια cozy γωνιά_",
+     "η ξεκούραση είναι μέρος _της ρουτίνας_"
+    ],
+    "chute": "ξεκουράσου τώρα, _η βδομάδα μετά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-bougie.jpg",
+   "en": {
+    "titre": "a candle at 8pm, _day done_",
+    "intro": "the signal _to slow down_",
+    "paragraphes": [
+     "lights low, candle on: your evening _knows it's over_",
+     "no emails _after the flame_"
+    ],
+    "chute": "light it, _let go_"
+   },
+   "fr": {
+    "titre": "une bougie à 20h, _journée finie_",
+    "intro": "le signal _pour ralentir_",
+    "paragraphes": [
+     "lumière tamisée, bougie allumée : ta soirée _sait que c'est fini_",
+     "plus de mails _après la flamme_"
+    ],
+    "chute": "allume-la, _lâche prise_"
+   },
+   "de": {
+    "titre": "eine kerze um 20 uhr, _tag vorbei_",
+    "intro": "das signal, _runterzufahren_",
+    "paragraphes": [
+     "licht gedimmt, kerze an: dein abend _weiß, dass er vorbei ist_",
+     "keine mails _nach der flamme_"
+    ],
+    "chute": "anzünden, _loslassen_"
+   },
+   "it": {
+    "titre": "candela alle 20, _giornata chiusa_",
+    "intro": "il segnale _per rallentare_",
+    "paragraphes": [
+     "luci basse, candela accesa: la tua serata _sa che è finita_",
+     "niente email _dopo la fiamma_"
+    ],
+    "chute": "accendila, _lascia andare_"
+   },
+   "hu": {
+    "titre": "gyertya 8-kor, _vége a napnak_",
+    "intro": "a jel, _hogy lassíts_",
+    "paragraphes": [
+     "halk fények, égő gyertya: az estéd _tudja, hogy vége_",
+     "nincs email _a láng után_"
+    ],
+    "chute": "gyújtsd meg, _engedd el_"
+   },
+   "ro": {
+    "titre": "o lumânare la 20, _ziua gata_",
+    "intro": "semnalul _să încetinești_",
+    "paragraphes": [
+     "lumini slabe, lumânare aprinsă: seara ta _știe că s-a terminat_",
+     "fără mailuri _după flacără_"
+    ],
+    "chute": "aprinde-o, _dă drumul_"
+   },
+   "el": {
+    "titre": "ένα κερί στις 8, _τέλος η μέρα_",
+    "intro": "το σήμα _να χαλαρώσεις_",
+    "paragraphes": [
+     "χαμηλά φώτα, αναμμένο κερί: η βραδιά σου _ξέρει ότι τελείωσε_",
+     "χωρίς emails _μετά τη φλόγα_"
+    ],
+    "chute": "άναψέ το, _άφησέ τα όλα_"
+   }
+  }
+ ]
+}

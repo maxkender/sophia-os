@@ -107,3 +107,10 @@ Deno.test("19/11 : la signature dans la langue de la réponse", () => {
   assertEquals(signer("Hi", "xx"), "Hi\n\n— the Vik Studios team");
   assertEquals(signer("Hola\n\n— el equipo de Vik Studios", "es"), "Hola\n\n— el equipo de Vik Studios");
 });
+
+Deno.test("2/12 : « Oh now I understand » et « j'ai compris » ne reçoivent rien", () => {
+  for (const t of ["Oh now i understand.", "I understand", "ok I got it", "Now I get it", "ich verstehe", "ok now i understand", "makes sense now", "anladım", "értem"]) {
+    assertEquals(accuseReception(t), true, t);
+  }
+  for (const t of ["I don't understand", "I understand but where do I put the extra text?", "now what?"]) assertEquals(accuseReception(t), false, t);
+});

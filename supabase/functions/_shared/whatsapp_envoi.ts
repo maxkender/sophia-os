@@ -7,6 +7,7 @@ import { messageErreur, type serviceClient } from "./supabase.ts";
 import { corpsModele, corpsTexte, coutEstime, e164, fenetreOuverte, GRAPH, numeroAutorise, paysDuNumero } from "./whatsapp.ts";
 import { avecPiedWhatsApp, banniereActive } from "./whatsapp_relances.ts";
 import { choisirLangueEnvoi, cleModeleLangue, langueMeta } from "./whatsapp_traductions.ts";
+import { ERREURS_WHATSAPP_DEFINITIVES, erreurWhatsAppDefinitive } from "./garde_relances.ts";
 
 type Db = ReturnType<typeof serviceClient>;
 
@@ -83,6 +84,47 @@ export interface EnvoiWhatsApp {
    */
   langueCible?: string | null;
   texte?: string | null;
+  /**
+   * 0913 (2/12) : ne pas essayer un numéro que Meta a déjà refusé pour de bon (131026 injoignable, 130497 pays
+   * restreint) : l'envoi est noté « bloque », rien ne part. Pour les relances de l'OS (l'email, lui, part toujours).
+   */
+  sauterSiInjoignable?: boolean;
+}
+
+/**
+ * 0913 : les numéros et les posteurs que Meta a déjà refusés pour de bon (131026, 130497), lus dans whatsapp_envois.
+ * Une lecture en échec ne bloque rien.
+ */
+export async function injoignablesWhatsApp(db: Db, o: { e164s?: readonly string[]; posterIds?: readonly string[] }): Promise<Set<string>> {
+  const res = new Set<string>();
+  const filtre = ERREURS_WHATSAPP_DEFINITIVES.map((c) => `erreur.like.${c}*`).join(",");
+  const lots: [string, string[]][] = [
+    ["e164", [...new Set((o.e164s ?? []).filter(Boolean))]],
+    ["poster_id", [...new Set((o.posterIds ?? []).filter(Boolean))]],
+  ];
+  for (const [col, ids] of lots) {
+    for (let i = 0; i < ids.length; i += 150) {
+      const { data, error } = await db.from("whatsapp_envois").select("e164, poster_id, erreur")
+        .in(col, ids.slice(i, i + 150)).eq("statut", "echec").or(filtre).limit(2000);
+      if (error) {
+        console.warn(`[whatsapp] injoignables : ${error.message}`);
+        continue;
+      }
+      for (const x of (data ?? []) as { e164: string | null; poster_id: string | null; erreur: string | null }[]) {
+        if (!erreurWhatsAppDefinitive(x.erreur)) continue;
+        if (x.e164) res.add(x.e164);
+        if (x.poster_id) res.add(x.poster_id);
+      }
+    }
+  }
+  return res;
+}
+
+/** 0913 : ce numéro (ou ce posteur) a-t-il déjà été refusé pour de bon par Meta ? */
+export async function numeroInjoignable(db: Db, numero: string, posterId?: string | null): Promise<boolean> {
+  const n = e164(numero);
+  const s = await injoignablesWhatsApp(db, { e164s: n ? [n] : [], posterIds: posterId ? [posterId] : [] });
+  return (!!n && s.has(n)) || (!!posterId && s.has(posterId));
 }
 
 /**
@@ -112,6 +154,9 @@ export async function envoyerWhatsApp(db: Db, envoi: EnvoiWhatsApp): Promise<{ o
   const test = (mode as { mode?: string })?.mode !== "live";
   let refus: string | null = null;
   if (!numeroAutorise(mode, numero)) refus = "mode test : numéro non autorisé";
+  if (!refus && o.sauterSiInjoignable && await numeroInjoignable(db, numero, o.posterId)) {
+    refus = "numéro injoignable sur WhatsApp (131026 / 130497 déjà reçu) : plus d'essai";
+  }
   if (!refus && type === "texte") {
     const { data: dernier } = await db.from("whatsapp_recus").select("recu_at").eq("de", numero).order("recu_at", { ascending: false }).limit(1).maybeSingle();
     if (!fenetreOuverte(dernier?.recu_at as string | undefined)) refus = "fenêtre de 24 h fermée";

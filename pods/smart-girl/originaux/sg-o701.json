@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o701",
+  "type_bleo": "full_test",
+  "titre": "the secrets of the world's most famous statues #statues #art #history #smartgirl #travel",
+  "musique_titre": "i love this song",
+  "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta A. Full test 11/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« statues » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the secrets of the world's most famous statues » (retenue : art + voyage ; angle « getting the references »), « famous sculptures » (écartée : plate), « monuments facts » (écartée : vague). Faits vérifiés : la statue de la Liberté, brune de cuivre puis verte en une vingtaine d'années, sa structure par Gustave Eiffel ; le David de Michel-Ange, sculpté dans un bloc de marbre abandonné par d'autres ; la Vénus de Milo trouvée sans bras en 1820 ; la Petite Sirène de Copenhague décapitée deux fois ; le Christ Rédempteur frappé par la foudre. Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "bd2a0116",
+      "texte_overlay": "the secrets of the world's most\nfamous statues",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "bc2e36c2",
+      "texte_overlay": "the statue of liberty\n\nshe was brown copper before\nturning green.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "06734908",
+      "texte_overlay": "its skeleton\n\nbuilt by gustave eiffel.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f861e996",
+      "texte_overlay": "michelangelo's david\n\ncarved from a block others\nhad given up on.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "6e25e502",
+      "texte_overlay": "venus de milo\n\nfound without arms in 1820.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "cb4cf58d",
+      "texte_overlay": "christ the redeemer\n\nstruck by lightning several times.\ni learned it this morning.",
+      "texte_sophia": "christ the redeemer\n\nstruck by lightning several times. i learned\nit on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "4245fcf7",
+      "texte_overlay": "which one have you seen?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

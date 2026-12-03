@@ -8,7 +8,21 @@
   "de": "3 Alltagsskills, die dir niemand beibringt",
   "it": "3 abilità che nessuno ti insegna",
   "pt-BR": "3 habilidades que ninguém te ensina",
-  "es-419": "3 habilidades que nadie te enseña"
+  "es-419": "3 habilidades que nadie te enseña",
+  "cs": "3 životní dovednosti, které tě nikdo nenaučí",
+  "et": "3 eluoskust, mida keegi sulle ei õpeta",
+  "fi": "3 elämäntaitoa, joita kukaan ei opeta sinulle",
+  "hr": "3 životne vještine koje te nitko ne uči",
+  "hu": "3 életkészség, amit senki nem tanít meg",
+  "lt": "3 gyvenimo įgūdžiai, kurių niekas neišmoko",
+  "nl": "3 life skills die niemand je leert",
+  "no": "3 livsferdigheter som ingen lærer deg",
+  "pl": "3 życiowe umiejętności, których nikt cię nie uczy",
+  "ro": "3 abilități de viață pe care nimeni nu ți le predă",
+  "sl": "3 življenjske veščine, ki te jih nihče ne nauči",
+  "sr": "3 životne veštine koje te niko ne uči",
+  "sv": "3 livskunskaper som ingen lär dig",
+  "tr": "Kimsenin sana öğretmediği 3 hayat becerisi"
  },
  "legendes": {
   "en": "3 Life Skills Nobody Teaches You #lifeskills #learnontiktok #adulting",
@@ -17,13 +31,27 @@
   "de": "3 Alltagsskills, die dir niemand beibringt #lifehacks #lernenmittiktok #alltag",
   "it": "3 abilità che nessuno ti insegna #trucchi #imparacontiktok #vitadaadulti",
   "pt-BR": "3 habilidades que ninguém te ensina #dicas #aprendanotiktok #vidaadulta",
-  "es-419": "3 habilidades que nadie te enseña #trucos #aprendeentiktok #vidaadulta"
+  "es-419": "3 habilidades que nadie te enseña #trucos #aprendeentiktok #vidaadulta",
+  "cs": "3 životní dovednosti, které tě nikdo nenaučí #dovednosti #seberozvoj #vzdělávání",
+  "et": "3 eluoskust, mida keegi sulle ei õpeta #oskused #eneseareng #õppimine",
+  "fi": "3 elämäntaitoa, joita kukaan ei opeta sinulle #taidot #itsensäkehittäminen #oppiminen",
+  "hr": "3 životne vještine koje te nitko ne uči #vještine #osobnirazvoj #učenje",
+  "hu": "3 életkészség, amit senki nem tanít meg #készségek #önfejlesztés #tanulás",
+  "lt": "3 gyvenimo įgūdžiai, kurių niekas neišmoko #įgūdžiai #saviugda #mokymasis",
+  "nl": "3 life skills die niemand je leert #skills #zelfontwikkeling #leren",
+  "no": "3 livsferdigheter som ingen lærer deg #ferdigheter #selvutvikling #læring",
+  "pl": "3 życiowe umiejętności, których nikt cię nie uczy #umiejętności #rozwójosobisty #nauka",
+  "ro": "3 abilități de viață pe care nimeni nu ți le predă #abilități #dezvoltarepersonală #învățare",
+  "sl": "3 življenjske veščine, ki te jih nihče ne nauči #veščine #osebnarast #učenje",
+  "sr": "3 životne veštine koje te niko ne uči #veštine #ličnirazvoj #učenje",
+  "sv": "3 livskunskaper som ingen lär dig #färdigheter #självutveckling #lärande",
+  "tr": "Kimsenin sana öğretmediği 3 hayat becerisi #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta A. Full test (jauge BLEO du 12/11) : accroche neuve au format liste de @fathom0g (« 3 Life Skills Nobody Teaches You »), jamais faite chez nous. Étapes : riz, chemise, Sophia, couteau. Langues des comptes du label (en, fr, es, de, it, pt-BR, es-419), vidéos natives par langue.",
+ "notes": "cta A. Full test (jauge BLEO du 12/11) : accroche neuve au format liste de @fathom0g (« 3 Life Skills Nobody Teaches You »), jamais faite chez nous. Étapes : riz, chemise, Sophia, couteau. Langues des comptes du label (en, fr, es, de, it, pt-BR, es-419), vidéos natives par langue. 03/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr (règle du 02/12) ; vidéos natives sauf, en anglais : hr couteau; sl riz, couteau; sr couteau.",
  "slides": [
   {
    "type": "couverture",
@@ -146,6 +174,256 @@
       }
      ]
     ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "3 ŽIVOTNÍ DOVEDNOSTI",
+       "bronze": true
+      }
+     ],
+     [
+      {
+       "t": "KTERÉ TĚ NIKDO "
+      },
+      {
+       "t": "NENAUČÍ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "3 ELUOSKUST",
+       "bronze": true
+      }
+     ],
+     "MIDA KEEGI SULLE",
+     [
+      {
+       "t": "EI ÕPETA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "3 ELÄMÄNTAITOA",
+       "bronze": true
+      }
+     ],
+     "JOITA KUKAAN EI",
+     [
+      {
+       "t": "OPETA SINULLE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "3 ŽIVOTNE VJEŠTINE",
+       "bronze": true
+      }
+     ],
+     [
+      {
+       "t": "KOJE TE NITKO "
+      },
+      {
+       "t": "NE UČI",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "3 ÉLETKÉSZSÉG",
+       "bronze": true
+      }
+     ],
+     "AMIT SENKI",
+     [
+      {
+       "t": "NEM TANÍT MEG",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "3 GYVENIMO ĮGŪDŽIAI",
+       "bronze": true
+      }
+     ],
+     [
+      {
+       "t": "KURIŲ NIEKAS "
+      },
+      {
+       "t": "NEIŠMOKO",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "3 LIFE SKILLS",
+       "bronze": true
+      }
+     ],
+     "DIE NIEMAND",
+     [
+      {
+       "t": "JE LEERT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "3 LIVSFERDIGHETER",
+       "bronze": true
+      }
+     ],
+     "SOM INGEN",
+     [
+      {
+       "t": "LÆRER DEG",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "3 ŻYCIOWE UMIEJĘTNOŚCI",
+       "bronze": true
+      }
+     ],
+     "KTÓRYCH NIKT",
+     [
+      {
+       "t": "CIĘ NIE UCZY",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "3 ABILITĂȚI DE VIAȚĂ",
+       "bronze": true
+      }
+     ],
+     "PE CARE NIMENI",
+     [
+      {
+       "t": "NU ȚI LE PREDĂ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "3 ŽIVLJENJSKE VEŠČINE",
+       "bronze": true
+      }
+     ],
+     [
+      {
+       "t": "KI TE JIH NIHČE "
+      },
+      {
+       "t": "NE NAUČI",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "3 ŽIVOTNE VEŠTINE",
+       "bronze": true
+      }
+     ],
+     [
+      {
+       "t": "KOJE TE NIKO "
+      },
+      {
+       "t": "NE UČI",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "3 LIVSKUNSKAPER",
+       "bronze": true
+      }
+     ],
+     [
+      {
+       "t": "SOM INGEN "
+      },
+      {
+       "t": "LÄR DIG",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "KİMSENİN SANA",
+     [
+      {
+       "t": "ÖĞRETMEDİĞİ",
+       "bronze": true
+      }
+     ],
+     [
+      {
+       "t": "3 HAYAT BECERİSİ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -253,6 +531,216 @@
      "date": "hace 6 años",
      "duree": "4:49",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPEjc_z0-7WlXH5zdvZL-8mnnt0ycjiIIvoB5oGNJAvvs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "UVAŘ DOKONALOU",
+     "RÝŽI"
+    ],
+    "video": {
+     "id": "_p6QgmFOqkQ",
+     "titre": "Jak uvařit rýži? - Roman Paulus - Kulinářská Akademie Lidlu",
+     "chaine": "Kuchyně Lidlu",
+     "vues": "218 tis. zhlédnutí",
+     "date": "před 9 lety",
+     "duree": "4:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnHNf9fovCFxmB1zs1daJyyEKBWmYOXRObn13YH-Q1TaE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KEEDA TÄIUSLIK",
+     "RIIS"
+    ],
+    "video": {
+     "id": "yPIn84hq6Fo",
+     "titre": "Kuidas keeta riisi",
+     "chaine": "kokka kodus",
+     "vues": "6,7 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lDQNltssBQvZAp2J1evvCUDbrVnlthfJdt_ClYjbXseQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "KEITÄ TÄYDELLINEN",
+     "RIISI"
+    ],
+    "video": {
+     "id": "ClSNGfu2gUc",
+     "titre": "Riisin keittäminen",
+     "chaine": "Iskän Kokkailut",
+     "vues": "12 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "4.50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCCOE0GdirClHV3TTHKghofvQhfsF6euKSpI_fb3Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "SKUHAJ SAVRŠENU",
+     "RIŽU"
+    ],
+    "video": {
+     "id": "2UqiFT6tWdk",
+     "titre": "Kako skuhati savršenu rižu?",
+     "chaine": "Moji Recepti",
+     "vues": "254 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "2:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kmC5_FFBhs-OnNgp3WEf6DaRRHj6WH-4XSxnM0IMLsb48=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "FŐZZ TÖKÉLETES",
+     "RIZST"
+    ],
+    "video": {
+     "id": "KFadwDLw6Mo",
+     "titre": "Hogyan főzzünk rizst?",
+     "chaine": "Tibi Turmix",
+     "vues": "92 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "4:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKbSYpgUf1Upf2aMl_IDpmnnDc1TDQegq_z6TkU547pA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠVIRK TOBULUS",
+     "RYŽIUS"
+    ],
+    "video": {
+     "id": "SVNy_sYJV7s",
+     "titre": "Kaip išvirti birius ryžius, kaip virti ir paruošti ryžius namuose - Smagus Užkandis",
+     "chaine": "Smagus užkandis",
+     "vues": "6,1 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "02:03",
+     "avatar": "https://yt3.ggpht.com/Ii9_RLM8hDztYrM9J6POZhuqLG0UoFhBlpp89yikM-_da-IQTMO7us8o1uX9CrpqdqVWxslt=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "KOOK PERFECTE",
+     "RIJST"
+    ],
+    "video": {
+     "id": "uA-SqWUF6JM",
+     "titre": "Instructievideo: Rijst koken",
+     "chaine": "Jumbo Supermarkten",
+     "vues": "218K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "1:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKFyAh9WuJsdUfQg4T_VWPpB8ZfCl1z23aWRoSdami_w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "KOK PERFEKT",
+     "RIS"
+    ],
+    "video": {
+     "id": "Y7_V4FzVzbU",
+     "titre": "Hvordan koke ris",
+     "chaine": "MENY",
+     "vues": "12k avspillinger",
+     "date": "for 7 år siden",
+     "duree": "1:44",
+     "avatar": "https://yt3.ggpht.com/TGUm8vObMOTvOFm53SeA6RiLyLM-WTrAvUCaPnaXPepEUR5BLTIavPl8gIs_TWUVH6tel-hlu3o=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "UGOTUJ IDEALNY",
+     "RYŻ"
+    ],
+    "video": {
+     "id": "NUzkcV40M60",
+     "titre": "Jak ugotować ryż na sypko",
+     "chaine": "Środa Gotuje",
+     "vues": "448 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "6:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGLlo8CFYjiDciacCwkpo7AwsYZGgTz8e31YMJ5Adq-V8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "FIERBE OREZUL",
+     "PERFECT"
+    ],
+    "video": {
+     "id": "h5ePxTUpUjc",
+     "titre": "Cum fierbem corect orezul, cum îl spălăm şi cât timp îl lăsăm la foc",
+     "chaine": "Emisiunea \"ACASĂ\"",
+     "vues": "93 K de vizionări",
+     "date": "acum 3 ani",
+     "duree": "4:58",
+     "avatar": "https://yt3.ggpht.com/TGZjVI7gtwPPHM0ZDYZOmNiQM2JZGF7NdPFTdael0I238h5kLxRVhqjtjcvcIfeD4QSHMCw6Hw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "SKUHAJ POPOLN",
+     "RIŽ"
+    ],
+    "video": {
+     "id": "Xx7sxWI9FNI",
+     "titre": "How To Cook Perfect Rice Every Time",
+     "chaine": "Tasty",
+     "vues": "13 mio. ogledov",
+     "date": "pred 9 leti",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/CfYIjL1dN06jrOxVxw4ElFs_0ShkZw9WpFmfkgoEx_-tdmG5Iv6CtlFmi3L-jkTmvTKfBXtMoMw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SKUVAJ SAVRŠEN",
+     "PIRINAČ"
+    ],
+    "video": {
+     "id": "ajKk3yZUA2g",
+     "titre": "Pirinač - Način pripreme koji uvek uspe | Gastro Brat",
+     "chaine": "GastroBrat®",
+     "vues": "369 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "2.35",
+     "avatar": "https://yt3.ggpht.com/JM2JhivdUwDGznVHleyj2mcRoiDO5xfsbVr8JgBvOjQjNyTz4dujoqyUdAT46CJWIrsFi5qMSQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "KOKA PERFEKT",
+     "RIS"
+    ],
+    "video": {
+     "id": "JaH3j9lLbqA",
+     "titre": "Se & gör: Koka perfekt ris",
+     "chaine": "Köket",
+     "vues": "119 111 visningar",
+     "date": "för 10 år sen",
+     "duree": "1:12",
+     "avatar": "https://yt3.ggpht.com/shX0wVow2LGlhD0JlIJssWEeOE7eCYrJonP65LJVpswv0H4Z8qS_isJAUNKHiwyZYbzBl3wbog=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "MÜKEMMEL",
+     "PİLAV YAP"
+    ],
+    "video": {
+     "id": "8eUFgKsstwQ",
+     "titre": "Tane Tane Pirinç Pilavı Nasıl Yapılır? | Nefis Yemek Tarifleri",
+     "chaine": "Nefis Yemek Tarifleri",
+     "vues": "17 Mn görüntüleme",
+     "date": "12 yıl önce",
+     "duree": "2:04",
+     "avatar": "https://yt3.ggpht.com/tX0tJPs42-5_5cy9RbtEDs90jzkQuKvgWO3Hj-lzIG8aQdtME1ffs1jloPkNzBtFDZ0GNqY0rA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -362,6 +850,216 @@
      "duree": "2:16",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mqYuI4Z_LuwGTmN6sZkN39nZ_P1ZRKO_Tqxf7DILNstQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "VYŽEHLI",
+     "KOŠILI"
+    ],
+    "video": {
+     "id": "fnp8AL9X6CA",
+     "titre": "Jak jednoduše vyžehlit košili za 5 minut | Gentleman Store 💛",
+     "chaine": "Gentleman Store",
+     "vues": "91 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "6:59",
+     "avatar": "https://yt3.ggpht.com/mVVd67U0aZ0HqnVihPuZEOwOmw97NKNYSgHPmBNpQ3IZAmOio3yW1QdKl9AOz30iPHEtWEjsYRI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "TRIIGI",
+     "SÄRK"
+    ],
+    "video": {
+     "id": "w_R7FMXyKVw",
+     "titre": "Kuidas T-särk kiiresti ära triikida ja kokku voltida? I aurugeneraator Braun CareStyle Compact",
+     "chaine": "Braun Household",
+     "vues": "295 vaatamist",
+     "date": "4 aasta eest",
+     "duree": "0:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nlaDy90O9fZAKyp_TesZmAEENo9UCdhUvh078sKmLCLJY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "SILITÄ",
+     "KAULUSPAITA"
+    ],
+    "video": {
+     "id": "aF0Y1CxwkHk",
+     "titre": "Näin silität kauluspaidan",
+     "chaine": "Yhteishyvä",
+     "vues": "31 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "2.45",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "IZGLAČAJ",
+     "KOŠULJU"
+    ],
+    "video": {
+     "id": "5DewER4jyh0",
+     "titre": "Kako izglačati košulju sa Tefal Ixeo Power?",
+     "chaine": "Tefal Hrvatska",
+     "vues": "85 pregleda",
+     "date": "prije 6 godina",
+     "duree": "1:22",
+     "avatar": "https://yt3.ggpht.com/JZpnIkhciMQiBY5jcslf_Exd3bTkX8g9VifrxHyIJxqESkU-zyOYt5H4E4hrYDb8QH_dxHXA9A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "VASALJ KI",
+     "EGY INGET"
+    ],
+    "video": {
+     "id": "3ON1y92_WDM",
+     "titre": "Hogyan vasalj ki gyorsan és egyszerűen egy inget?  | Philips Magyarország",
+     "chaine": "Philips Magyarország",
+     "vues": "176 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "2:08",
+     "avatar": "https://yt3.ggpht.com/pUezHvY9ANCIOfV_39-PRh6uH6XqXOBd-7nhBQn76oQ2Q2Rd17NSxRhUVL6cuODxNe-L2M77TdU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠLYGINK",
+     "MARŠKINIUS"
+    ],
+    "video": {
+     "id": "0ai9yowIvRY",
+     "titre": "Kaip teisingai išlyginti marškinius: patarimai ir gudrybės",
+     "chaine": "Karaliaus Mindaugo profesinio mokymo centras",
+     "vues": "2,5 tūkst. peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "07:27",
+     "avatar": "https://yt3.ggpht.com/8UJtB46b9rAhb8Zq5a7OdRbNlfghCbvStdX7fByuS3-uIopH6bWMDPV_aPwGLISbHqkrA5PSiJE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "STRIJK",
+     "EEN OVERHEMD"
+    ],
+    "video": {
+     "id": "rdc22kXrUuk",
+     "titre": "Laurastar - Hoe strijkt u uw hemd in 2 minuten?",
+     "chaine": "Laurastar",
+     "vues": "293K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/rVLyzx-wNQnBf7B-SRmN3lrjDov8rHejb6nwJqAMgU3AnXEYUgMnhrL0jE6n1z1zyyG_xMjN3QE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "STRYK",
+     "EN SKJORTE"
+    ],
+    "video": {
+     "id": "7VZuv2Lg4ew",
+     "titre": "Paleet presenterer: Hvordan stryke skjorte",
+     "chaine": "Paleet Oslo",
+     "vues": "32k avspillinger",
+     "date": "for 10 år siden",
+     "duree": "4:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m28IemHdIv6p3GObOL-hXeVuafNF23P0dxTrmuEZBa4Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "WYPRASUJ",
+     "KOSZULĘ"
+    ],
+    "video": {
+     "id": "dnEafzyVPnQ",
+     "titre": "Jak wyprasować w 3 minuty koszulę | 4 proste i łatwe kroki do elegancko wyprasowanej koszuli :)",
+     "chaine": "Take Look",
+     "vues": "158 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nEKmwsc9fr_67YHQh44UxmJIFGQ8rZmuBYeDPQzOrr1H0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CALCĂ",
+     "O CĂMAȘĂ"
+    ],
+    "video": {
+     "id": "lYJbgzIqHgk",
+     "titre": "Cum se calca corect o camasa - Tudor Tailor",
+     "chaine": "Tudor. Personal Tailor",
+     "vues": "313 K de vizionări",
+     "date": "acum 8 ani",
+     "duree": "2:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lrlXPqPQOYujY61SfKUY3iMCum6NZ5Jddo74BXQZ7KsVg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZLIKAJ",
+     "SRAJCO"
+    ],
+    "video": {
+     "id": "XF9VBEwVXHQ",
+     "titre": "Video priročnik: Kako zlikati srajico? La Vaporella",
+     "chaine": "VALUMA",
+     "vues": "2 tis. ogledov",
+     "date": "pred 4 leti",
+     "duree": "0:52",
+     "avatar": "https://yt3.ggpht.com/k23sDHupOGvY3kBjRjF5S8qOR7PCe4sYL4ATM-YjqD4xljLHJCy_JIXS4OXiFfdgHR2Xv6o5=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ISPEGLAJ",
+     "KOŠULJU"
+    ],
+    "video": {
+     "id": "YfAYgK7d4F4",
+     "titre": "Kako ispeglati i složiti košulju - Uradi sam.flv",
+     "chaine": "Uradimo",
+     "vues": "79 hilj. pregleda",
+     "date": "pre 15 godina",
+     "duree": "3.07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nHiLBTMZ_eB9Q8WsoVabklYjFXdEk_tHwShqQA3BQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "STRYK",
+     "EN SKJORTA"
+    ],
+    "video": {
+     "id": "vDSac3SJ4y4",
+     "titre": "Stilskolan: Så stryker du din skjorta",
+     "chaine": "Café",
+     "vues": "101 656 visningar",
+     "date": "för 13 år sen",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kToPZPlsTp4FBaFhCILJ6hpv3VHBsVHbcrToeWWmP27sI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "GÖMLEK",
+     "ÜTÜLE"
+    ],
+    "video": {
+     "id": "nVh_df3lxoE",
+     "titre": "Gömlek nasıl ütülenir?",
+     "chaine": "Mynet",
+     "vues": "466 B görüntüleme",
+     "date": "11 yıl önce",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/IdixDFIZLwUdq0ehR6KxdYTm0yY6jG-yk0MKdVZsv9UsWYmgZ-r18q4CPILZVf0biab6oNo=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -455,6 +1153,188 @@
      "texte": [
       "aprende algo nuevo cada día,",
       "en 5 minutos."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE",
+     "NĚCO NOVÉHO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den něco nového,",
+      "za 5 minut."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "MIDAGI UUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev midagi uut,",
+      "5 minutiga."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "JOTAIN UUTTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi joka päivä jotain uutta,",
+      "5 minuutissa."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI",
+     "NEŠTO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ",
+     "VALAMI ÚJAT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj minden nap valami újat,",
+      "5 perc alatt."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK",
+     "KAŽKO NAUJO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kasdien išmok ką nors naujo,",
+      "per 5 minutes."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     "IETS NIEUWS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag iets nieuws,",
+      "in 5 minuten."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR",
+     "NOE NYTT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noe nytt hver dag,",
+      "på 5 minutter."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ",
+     "CZEGOŚ NOWEGO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ucz się codziennie czegoś nowego,",
+      "w 5 minut."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ",
+     "CEVA NOU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou în fiecare zi,",
+      "în 5 minute."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "NEKAJ NOVEGA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "vsak dan se nauči nekaj novega,",
+      "v 5 minutah."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI",
+     "NEŠTO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     "NÅGOT NYTT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt varje dag,",
+      "på 5 minuter."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "YENİ BİR ŞEY",
+     "ÖĞREN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni bir şey öğren,",
+      "5 dakikada."
      ]
     }
    }
@@ -564,6 +1444,216 @@
      "date": "hace 2 años",
      "duree": "2:46",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lZaslzAhddlgMf4WBh94Ulg8OkZj06yNwISXMN6DpyqQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "NABRUS",
+     "NŮŽ"
+    ],
+    "video": {
+     "id": "a0K5hMVoQV0",
+     "titre": "🔪 Jak si doma nabrousit nůž – ruční brousek vs. Tormek | Těhotnej kuchař",
+     "chaine": "Těhotnej kuchař",
+     "vues": "90 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "7:38",
+     "avatar": "https://yt3.ggpht.com/QLOVgWKTOteXiN-R5kWh5VD68bfD1-EDPnHHxAqvcoMC5UczA2qbxdEK3bh5fv8DyyD0YQA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "TERITA",
+     "NUGA"
+    ],
+    "video": {
+     "id": "Vcf63Pdbz9A",
+     "titre": "NoaNohikud: Miks eelistada vesiluisku ja kuidas hoida õiget teritusnurka?",
+     "chaine": "NoaNohikud",
+     "vues": "2,8 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nxQGQNstvCze3LVEgWFBNGiaweriHwmA9dgKzYXfw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "TEROITA",
+     "VEITSI"
+    ],
+    "video": {
+     "id": "EwoV8K-x2Uw",
+     "titre": "Veitsen teroitus hiomakivellä on yksinkertaista. Tässä perusteet, Osa1",
+     "chaine": "HIOMAKIVI.FI",
+     "vues": "147 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "11.44",
+     "avatar": "https://yt3.ggpht.com/VM8VSfWScvRTKeLK8vWxImsWBWkVwhBpHoypTE-Jvj5CtK_voj59ibGD9gihjvptyl6xnEgN_J4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAOŠTRI",
+     "NOŽ"
+    ],
+    "video": {
+     "id": "h6faatE8b9Q",
+     "titre": "How to Sharpen a Knife with a Whetstone – Sharpening Dull Kitchen Knife to Extremely Sharp",
+     "chaine": "TheRenderQ",
+     "vues": "2 mil. pregleda",
+     "date": "prije 9 godina",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcWCFJZG8af-evu1iF8aFhOjUmpCqoqNphAV-5kVk77w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "ÉLEZZ MEG",
+     "EGY KÉST"
+    ],
+    "video": {
+     "id": "xNNNwwQ2YK0",
+     "titre": "Késélezés kezdőknek fenőkő segítségével - konyhavilág",
+     "chaine": "konyhavilág",
+     "vues": "137 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "11:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNKCRTqB8weAYfTHTJNY9PkLpM_Xre8telXQLqop91VA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠGALĄSK",
+     "PEILĮ"
+    ],
+    "video": {
+     "id": "jxZ9dcQuCg4",
+     "titre": "Peilių ir kirvių galandimas (pirma dalis)",
+     "chaine": "Bushcraft Lietuva",
+     "vues": "45 tūkst. peržiūrų",
+     "date": "prieš 14 metų",
+     "duree": "08:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLnt-k4-AQD5tkCkQqZTMbAqTeiIRSuRgZHw1kxFHgDw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "SLIJP",
+     "EEN MES"
+    ],
+    "video": {
+     "id": "Vwgm6tJro_I",
+     "titre": "Mes slijpen op een slijpsteen",
+     "chaine": "knivesandtools",
+     "vues": "545K weergaven",
+     "date": "17 jaar geleden",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/IXmhf5vJqSBUWXIGtRWJ4x9r1eU75ygOLIdgDKszZsQQbTmN5AwMv9J8psWE2w32W_ZQYus2JmM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SLIP",
+     "EN KNIV"
+    ],
+    "video": {
+     "id": "i4Hi5WAU790",
+     "titre": "Skarpekniver.com - Hvordan slipe kniver med brynestein/slipestein",
+     "chaine": "skarpekniver",
+     "vues": "200k avspillinger",
+     "date": "for 10 år siden",
+     "duree": "4:06",
+     "avatar": "https://yt3.ggpht.com/f-TYS5-MMSz_InL4MhJvaj7E4s7JWXnptmQk_7QnN47vinsmohlzIrF5G8YKL8Y2dCYIcsu-ZQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAOSTRZ",
+     "NÓŻ"
+    ],
+    "video": {
+     "id": "XANDSmJ4MiU",
+     "titre": "Jak naostrzyć nóż? 🔪5 DOMOWYCH sposobów ❇️ Jak to zrobić BEZ OSTRZAŁKI 🔥🔥🔥",
+     "chaine": "Jak TO zrobić?",
+     "vues": "14 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/n66eI_dmFXMXFwymrDi6CNVQloKi__uoddOxGwlsa0et4o5TV-egr523lU5zBIDXfPvs2NMUqg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ASCUTE",
+     "UN CUȚIT"
+    ],
+    "video": {
+     "id": "NUFGQMcOqWE",
+     "titre": "Cum să ascuți corect un cuțit, cu o Piatra de ascuțit 1000/6000",
+     "chaine": "La Sebi Acasa",
+     "vues": "10 K de vizionări",
+     "date": "acum 1 an",
+     "duree": "4:19",
+     "avatar": "https://yt3.ggpht.com/ps7hKEFjTQevRSQg2Ne02byakxBQrOaGka7TxHX-8VgJnNVoW05PizOP87ww-aQrtI0kqTsCeIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NABRUSI",
+     "NOŽ"
+    ],
+    "video": {
+     "id": "h6faatE8b9Q",
+     "titre": "How to Sharpen a Knife with a Whetstone – Sharpening Dull Kitchen Knife to Extremely Sharp",
+     "chaine": "TheRenderQ",
+     "vues": "2 mio. ogledov",
+     "date": "pred 9 leti",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcWCFJZG8af-evu1iF8aFhOjUmpCqoqNphAV-5kVk77w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAOŠTRI",
+     "NOŽ"
+    ],
+    "video": {
+     "id": "h6faatE8b9Q",
+     "titre": "How to Sharpen a Knife with a Whetstone – Sharpening Dull Kitchen Knife to Extremely Sharp",
+     "chaine": "TheRenderQ",
+     "vues": "2 mil. pregleda",
+     "date": "pre 9 godina",
+     "duree": "2.27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcWCFJZG8af-evu1iF8aFhOjUmpCqoqNphAV-5kVk77w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SLIPA",
+     "EN KNIV"
+    ],
+    "video": {
+     "id": "U_Oj1Os6aTg",
+     "titre": "Lär dig slipa knivar på bästa sätt",
+     "chaine": "Vikingsun - Knivakademien",
+     "vues": "210 428 visningar",
+     "date": "för 8 år sen",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmRCd0GcP_TP37FXaAQQoO2hssJNlcmwnIsi5TDaPmEg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "BIÇAK",
+     "BİLE"
+    ],
+    "video": {
+     "id": "SPbxH0ZdbPc",
+     "titre": "bıçak nasıl bilenir bıçak bileme",
+     "chaine": "Bıçak Bileme Knife Sharpening",
+     "vues": "42 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/kLvs7NYpHUxzGvI5BBFr1tnyCL3RETweaetaoGKvF-hLVPNb1-l7pBR8aU7WGLkattZ9-duGEw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

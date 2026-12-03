@@ -1,0 +1,389 @@
+{
+ "id": "kx-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7706286627139734792",
+  "vues": 395900,
+  "publie_le": "2026-11-09",
+  "accroche": "HOW TO BECOME HANDSOME AS F**K"
+ },
+ "titre": {
+  "en": "How to become handsome as f**k",
+  "sr": "Kako da postaneš neodoljiv muškarac",
+  "hu": "Hogyan legyél őrületesen jóképű",
+  "it": "Come diventare bello da morire",
+  "ro": "Cum să devii frumos de pici",
+  "de": "Wie du unverschämt gut aussiehst",
+  "tr": "Nasıl çok yakışıklı olunur"
+ },
+ "legendes": {
+  "en": "Start taking care of yourself 🔥 #GlowUp #glowuptips #SelfImprovement #groomingtips #attractiveness",
+  "sr": "Počni da brineš o sebi 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Kezdj el törődni magaddal 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Inizia a prenderti cura di te 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Începe să ai grijă de tine 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Fang an, auf dich zu achten 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Kendine bakmaya başla 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "original sound - atal karz",
+  "url": "https://www.tiktok.com/music/original-sound-7676673923664710414"
+ },
+ "notes": "Remake de son post « HOW TO BECOME HANDSOME AS F**K » (9/11, 395,9 k vues), même musique. SES slides 1, 2, 4 et 5 au pixel près, son personnage compris ; son gabarit en quatre cases, l'en-tête posé sur le trait de séparation (options `base`, `epais`, `souligne`, `trait` de l'en-tête, ajoutées à l'atelier le 1/12). Retirées : sa slide 3 (« NOSE TAPING », scotch pour affiner le nez, conseil douteux dessiné) et sa slide 6 (« BE IN SHAPE », « burns fat » ; son personnage passe sous l'en-tête, on ne peut pas l'effacer sans le couper). « Whitens teeth… reduces bacteria » devient « fresher breath: after brushing, never instead » ; « THICKER EYEBROWS » avec Vaseline devient « NEATER EYEBROWS », un baume simple, la marque floutée (trois zones `flou`). Sa case LooksLab (captures « Hair Analysis », logo, « LINK IN MY BIO ») devient la case Calyra : le cheveu est fait de kératine, une protéine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (1/12).",
+ "images": {
+  "images/source/7706286627139734792/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706286627139734792",
+   "slide": 1
+  },
+  "images/source/7706286627139734792/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706286627139734792",
+   "slide": 2
+  },
+  "images/source/7706286627139734792/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706286627139734792",
+   "slide": 4
+  },
+  "images/source/7706286627139734792/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7706286627139734792",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706286627139734792/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      190,
+      1320,
+      575
+     ],
+     "taille": 208
+    }
+   ],
+   "en": {
+    "t": "HOW TO BECOME\n{HANDSOME}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA POSTANEŠ\n{NEODOLJIV}\nMUŠKARAC"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\n{ŐRÜLETESEN}\nJÓKÉPŰ"
+   },
+   "it": {
+    "t": "COME DIVENTARE\n{BELLO}\nDA MORIRE"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\n{FRUMOS}\nDE PICI"
+   },
+   "de": {
+    "t": "WIE DU\n{UNVERSCHÄMT GUT}\nAUSSIEHST"
+   },
+   "tr": {
+    "t": "NASIL ÇOK\n{YAKIŞIKLI}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7706286627139734792/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      765,
+      1440,
+      150
+     ],
+     "taille": 166,
+     "base": 888,
+     "ecart": 7,
+     "epais": 14,
+     "trait": {
+      "y": 894,
+      "h": 6,
+      "gris": 197
+     }
+    },
+    {
+     "id": "s",
+     "type": "entete",
+     "box": [
+      0,
+      915,
+      1440,
+      95
+     ],
+     "taille": 80,
+     "base": 994,
+     "souligne": false
+    }
+   ],
+   "en": {
+    "t": "{COCONUT OIL} PULLING",
+    "s": "FRESHER BREATH: AFTER BRUSHING, NEVER INSTEAD"
+   },
+   "sr": {
+    "t": "{ISPIRANJE} KOKOSOVIM ULJEM",
+    "s": "SVEŽ DAH: POSLE PRANJA ZUBA, NIKAD UMESTO"
+   },
+   "hu": {
+    "t": "{KÓKUSZOLAJOS} ÖBLÍTÉS",
+    "s": "FRISS LEHELET: FOGMOSÁS UTÁN, SOSE HELYETTE"
+   },
+   "it": {
+    "t": "{SCIACQUI} ALL'OLIO DI COCCO",
+    "s": "ALITO FRESCO: DOPO LO SPAZZOLINO, MAI AL POSTO"
+   },
+   "ro": {
+    "t": "{CLĂTIRE} CU ULEI DE COCOS",
+    "s": "RESPIRAȚIE PROASPĂTĂ: DUPĂ PERIAJ, NICIODATĂ ÎN LOC"
+   },
+   "de": {
+    "t": "{ÖLZIEHEN} MIT KOKOSÖL",
+    "s": "FRISCHER ATEM: NACH DEM ZÄHNEPUTZEN, NIE STATTDESSEN"
+   },
+   "tr": {
+    "t": "{HİNDİSTAN CEVİZİ} YAĞI ÇEKME",
+    "s": "TAZE NEFES: DİŞ FIRÇALADIKTAN SONRA, ASLA YERİNE DEĞİL"
+   }
+  },
+  {
+   "image": "images/source/7706286627139734792/4.jpg",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      15,
+      30,
+      695,
+      530
+     ]
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      12,
+      558,
+      702,
+      208
+     ],
+     "taille": 42
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      765,
+      1440,
+      150
+     ],
+     "taille": 166,
+     "base": 888,
+     "ecart": 7,
+     "epais": 14,
+     "trait": {
+      "y": 894,
+      "h": 6,
+      "gris": 197
+     }
+    },
+    {
+     "id": "s",
+     "type": "entete",
+     "box": [
+      0,
+      915,
+      1440,
+      95
+     ],
+     "taille": 80,
+     "base": 994,
+     "souligne": false
+    }
+   ],
+   "en": {
+    "t": "{HEALTHY} HAIR",
+    "s": "CONDITIONS HAIR AND ADDS SHINE",
+    "x": "Hair is made of keratin, a protein. The Calyra app shows your protein from one photo.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "{ZDRAVA} KOSA",
+    "s": "NEGUJE KOSU I DAJE JOJ SJAJ",
+    "x": "Kosa je građena od keratina, proteina. Aplikacija Calyra ti sa jedne slike pokaže proteine.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "{EGÉSZSÉGES} HAJ",
+    "s": "ÁPOLJA A HAJAT ÉS FÉNYT AD NEKI",
+    "x": "A haj keratinból, egy fehérjéből áll. A Calyra alkalmazás egy fotóból mutatja a fehérjét.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "{CAPELLI} SANI",
+    "s": "NUTRE I CAPELLI E LI RENDE LUCENTI",
+    "x": "I capelli sono cheratina, una proteina. L'app Calyra ti mostra le proteine da una foto.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "{PĂR} SĂNĂTOS",
+    "s": "HRĂNEȘTE PĂRUL ȘI ÎI DĂ STRĂLUCIRE",
+    "x": "Părul e făcut din keratină, o proteină. Aplicația Calyra îți arată proteinele dintr-o poză.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "{GESUNDE} HAARE",
+    "s": "PFLEGT DIE HAARE UND GIBT GLANZ",
+    "x": "Haare sind aus Keratin, einem Protein. Die Calyra-App zeigt dein Protein per Foto.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "{SAĞLIKLI} SAÇ",
+    "s": "SAÇI BESLER VE PARLAKLIK KATAR",
+    "x": "Saç, bir protein olan keratinden oluşur. Calyra uygulaması proteini fotoğraftan gösterir.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706286627139734792/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      765,
+      1440,
+      150
+     ],
+     "taille": 166,
+     "base": 888,
+     "ecart": 7,
+     "epais": 14,
+     "trait": {
+      "y": 894,
+      "h": 6,
+      "gris": 197
+     }
+    },
+    {
+     "id": "s",
+     "type": "entete",
+     "box": [
+      0,
+      915,
+      1440,
+      95
+     ],
+     "taille": 80,
+     "base": 994,
+     "souligne": false
+    },
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      940,
+      455,
+      165,
+      85
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      945,
+      262,
+      245,
+      46
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "flou",
+     "box": [
+      1128,
+      1602,
+      64,
+      34
+     ]
+    }
+   ],
+   "en": {
+    "t": "{NEATER} EYEBROWS",
+    "s": "A PLAIN BALM KEEPS BROWS SOFT AND IN PLACE"
+   },
+   "sr": {
+    "t": "{UREDNIJE} OBRVE",
+    "s": "OBIČAN BALZAM DRŽI OBRVE MEKIM I NA MESTU"
+   },
+   "hu": {
+    "t": "{RENDEZETTEBB} SZEMÖLDÖK",
+    "s": "EGY EGYSZERŰ BALZSAM PUHÁN ÉS A HELYÉN TARTJA"
+   },
+   "it": {
+    "t": "{SOPRACCIGLIA} IN ORDINE",
+    "s": "UN BALSAMO SEMPLICE LE TIENE MORBIDE E A POSTO"
+   },
+   "ro": {
+    "t": "{SPRÂNCENE} ARANJATE",
+    "s": "UN BALSAM SIMPLU LE ȚINE MOI ȘI LA LOCUL LOR"
+   },
+   "de": {
+    "t": "{GEPFLEGTE} AUGENBRAUEN",
+    "s": "EIN EINFACHER BALSAM HÄLT SIE WEICH UND IN FORM"
+   },
+   "tr": {
+    "t": "{DÜZENLİ} KAŞLAR",
+    "s": "SADE BİR BALSAM KAŞLARI YUMUŞAK VE DÜZENLİ TUTAR"
+   }
+  }
+ ]
+}

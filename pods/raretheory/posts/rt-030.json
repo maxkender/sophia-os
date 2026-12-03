@@ -1,0 +1,811 @@
+{
+  "id": "rt-030",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "math topics that are actually beautiful",
+    "sv": "saker om matte som är faktiskt vackra",
+    "it": "argomenti di matematica che sono davvero belli",
+    "de": "mathe, die wirklich schön ist",
+    "ro": "teme de matematică frumoase pe bune",
+    "tr": "aslında harika olan matematik konuları",
+    "hu": "a matek témái, amik tényleg gyönyörűek",
+    "fr": "sujets de maths qui sont vraiment beaux"
+  },
+  "legendes": {
+    "en": "math class made it boring. the math itself never was.\n\nfamous numbers, patterns hiding in nature, paradoxes, unsolved problems and the math that quietly runs the world.\n\npick one and look it up. no homework, promise.\n\nsave this for the next time someone says math is useless.\n\n#math #science #learning #curiosity #studytok",
+    "sv": "mattelektionerna gjorde det tråkigt. själva matten var aldrig tråkig.\n\nkända tal, mönster som gömmer sig i naturen, paradoxer, olösta problem och matten som i tysthet styr världen.\n\nvälj ett och googla det. inga läxor, lovar.\n\nspara det här till nästa gång någon säger att matte är meningslöst.\n\n#matte #matematik #learning #studytok #fördig",
+    "it": "le lezioni di mate l'hanno resa noiosa. la matematica in sé non lo è mai stata.\n\nnumeri famosi, schemi nascosti nella natura, paradossi, problemi irrisolti e la matematica che fa girare il mondo senza che te ne accorga.\n\nscegline uno e cercalo. niente compiti, promesso.\n\nsalvalo per la prossima volta che qualcuno dice che la matematica non serve.\n\n#math #science #learning #curiosity #studytok #matematica #imparaconte #perte",
+    "de": "der matheunterricht hat es langweilig gemacht. die mathe selbst war es nie.\n\nberühmte zahlen, muster, die sich in der natur verstecken, paradoxa, ungelöste probleme und die mathe, die still die welt am laufen hält.\n\nsuch dir eins aus und schau es nach. keine hausaufgaben, versprochen.\n\nspeicher dir das für das nächste mal, wenn jemand sagt, mathe ist nutzlos.\n\n#studytok #learning #mathe #wissenschaft #allgemeinwissen",
+    "ro": "ora de mate a făcut-o plictisitoare. matematica în sine n-a fost niciodată.\n\nnumere celebre, tipare ascunse în natură, paradoxuri, probleme nerezolvate și matematica ce conduce lumea pe tăcute.\n\nalege unul și caută-l. fără teme, promit.\n\nsalvează asta pt data viitoare când cineva zice că mate e inutilă.\n\n#studytok #learning #matematica #curiozitati #romania",
+    "tr": "matematiği sıkıcı yapan matematik dersiydi. matematiğin kendisi hiç sıkıcı değildi.\n\nünlü sayılar, doğada saklanan örüntüler, paradokslar, çözülmemiş problemler ve dünyayı sessizce döndüren matematik.\n\nbirini seç ve araştır. ödev yok, söz.\n\nbiri bir dahaki sefere matematik işe yaramaz dediğinde diye kaydet.\n\n#studytok #learning #matematik #bilim #keşfet",
+    "hu": "a matekóra unalmassá tette. maga a matek sosem volt az.\n\nhíres számok, a természetben rejtőző minták, paradoxonok, megoldatlan problémák, és a matek, ami csendben működteti a világot.\n\nválassz egyet, és nézz utána. nincs házi, ígérem.\n\nmentsd el arra az esetre, ha valaki legközelebb azt mondja, hogy a matek haszontalan.\n\n#matek #tudomány #magyartiktok #studytok #learning",
+    "fr": "les cours de maths les ont rendues chiantes. les maths elles-mêmes l'ont jamais été.\n\ndes nombres célèbres, des motifs cachés dans la nature, des paradoxes, des problèmes non résolus et les maths qui font tourner le monde sans bruit.\n\nchoisis-en un et cherche-le. pas de devoirs, promis.\n\nenregistre ça pour la prochaine fois que quelqu'un dit que les maths servent à rien.\n\n#maths #sciences #apprendresurtiktok #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/escalier-spirale.jpg": "5d7c458f-804e-4aa2-bb2a-25bc3df548e2",
+    "images/banque/cage-escalier.jpg": "58c37a42-f35d-4e87-9858-8c701e095fd3"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de mathématiques, vérifiées (problèmes ouverts et résolus bien distingués dans la catégorie « Famous Problems »). Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : escalier en spirale (5d7c458f), cage d'escalier vue d'en haut (58c37a42), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/escalier-spirale.jpg",
+          "cadrage": {
+            "x": 0.3,
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/cage-escalier.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "math topics that are\nactually beautiful",
+        "sous_titre": "even if u hated math"
+      },
+      "sv": {
+        "titre": "saker om matte som\när faktiskt vackra",
+        "sous_titre": "även om du hatade matte"
+      },
+      "it": {
+        "titre": "cose di matematica\nbelle davvero",
+        "sous_titre": "anche se odiavi mate"
+      },
+      "de": {
+        "titre": "mathe, die wirklich\nschön ist",
+        "sous_titre": "auch wenn du mathe hasst"
+      },
+      "ro": {
+        "titre": "teme de matematică\nfrumoase pe bune",
+        "sous_titre": "chiar dacă urai mate"
+      },
+      "tr": {
+        "titre": "aslında harika olan\nmatematik konuları",
+        "sous_titre": "matematiği hiç sevmesen de"
+      },
+      "hu": {
+        "titre": "a matek témái, amik\ntényleg gyönyörűek",
+        "sous_titre": "még ha utáltad is a matekot"
+      },
+      "fr": {
+        "titre": "sujets de maths qui\nsont vraiment beaux",
+        "sous_titre": "même si tu hais les maths"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Numbers",
+        "sujets": [
+          "Pi",
+          "Euler's Number",
+          "The Golden Ratio",
+          "Zero",
+          "Infinity",
+          "Imaginary Numbers",
+          "Prime Numbers",
+          "Perfect Numbers",
+          "The Square Root of Two",
+          "Graham's Number",
+          "A Googol"
+        ]
+      },
+      "sv": {
+        "titre": "Kända tal",
+        "sujets": [
+          "Pi",
+          "Eulers tal",
+          "Gyllene snittet",
+          "Noll",
+          "Oändligheten",
+          "Imaginära tal",
+          "Primtal",
+          "Perfekta tal",
+          "Kvadratroten ur två",
+          "Grahams tal",
+          "Googol"
+        ]
+      },
+      "it": {
+        "titre": "Numeri famosi",
+        "sujets": [
+          "Pi greco",
+          "Il numero di Nepero",
+          "La sezione aurea",
+          "Lo zero",
+          "L'infinito",
+          "I numeri immaginari",
+          "I numeri primi",
+          "I numeri perfetti",
+          "La radice quadrata di due",
+          "Il numero di Graham",
+          "Il googol"
+        ]
+      },
+      "de": {
+        "titre": "Berühmte Zahlen",
+        "sujets": [
+          "Pi",
+          "Die eulersche Zahl",
+          "Der Goldene Schnitt",
+          "Die Null",
+          "Die Unendlichkeit",
+          "Imaginäre Zahlen",
+          "Primzahlen",
+          "Vollkommene Zahlen",
+          "Die Wurzel aus zwei",
+          "Grahams Zahl",
+          "Ein Googol"
+        ]
+      },
+      "ro": {
+        "titre": "Numere celebre",
+        "sujets": [
+          "Numărul pi",
+          "Numărul lui Euler",
+          "Secțiunea de aur",
+          "Zero",
+          "Infinitul",
+          "Numerele imaginare",
+          "Numerele prime",
+          "Numerele perfecte",
+          "Radical din doi",
+          "Numărul lui Graham",
+          "Googol"
+        ]
+      },
+      "tr": {
+        "titre": "Ünlü sayılar",
+        "sujets": [
+          "Pi sayısı",
+          "Euler sayısı",
+          "Altın oran",
+          "Sıfır",
+          "Sonsuzluk",
+          "Sanal sayılar",
+          "Asal sayılar",
+          "Mükemmel sayılar",
+          "İkinin karekökü",
+          "Graham sayısı",
+          "Googol"
+        ]
+      },
+      "hu": {
+        "titre": "Híres számok",
+        "sujets": [
+          "A pí",
+          "Az Euler-szám",
+          "Az aranymetszés",
+          "A nulla",
+          "A végtelen",
+          "Képzetes számok",
+          "Prímszámok",
+          "Tökéletes számok",
+          "A kettő négyzetgyöke",
+          "A Graham-szám",
+          "A googol"
+        ]
+      },
+      "fr": {
+        "titre": "Nombres célèbres",
+        "sujets": [
+          "Pi",
+          "Le nombre e",
+          "Nombre d'or",
+          "Zéro",
+          "Infini",
+          "Nombres imaginaires",
+          "Nombres premiers",
+          "Nombres parfaits",
+          "Racine carrée de deux",
+          "Nombre de Graham",
+          "Gogol"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Patterns in Nature",
+        "sujets": [
+          "The Fibonacci Sequence",
+          "Fractals",
+          "Spirals in Sunflowers",
+          "Hexagons in Honeycombs",
+          "Symmetry",
+          "The Mandelbrot Set",
+          "Tessellations",
+          "Snowflake Geometry",
+          "Voronoi Patterns",
+          "Sine Waves"
+        ]
+      },
+      "sv": {
+        "titre": "Mönster i naturen",
+        "sujets": [
+          "Fibonaccitalen",
+          "Fraktaler",
+          "Spiralerna i solrosor",
+          "Hexagoner i bikakor",
+          "Symmetri",
+          "Mandelbrotmängden",
+          "Tesselering",
+          "Snöflingornas geometri",
+          "Voronoidiagram",
+          "Sinusvågor"
+        ]
+      },
+      "it": {
+        "titre": "Schemi nella natura",
+        "sujets": [
+          "La successione di Fibonacci",
+          "I frattali",
+          "Le spirali dei girasoli",
+          "Gli esagoni degli alveari",
+          "La simmetria",
+          "L'insieme di Mandelbrot",
+          "Le tassellature",
+          "La geometria dei fiocchi di neve",
+          "I diagrammi di Voronoi",
+          "Le onde sinusoidali"
+        ]
+      },
+      "de": {
+        "titre": "Muster in der Natur",
+        "sujets": [
+          "Die Fibonacci-Folge",
+          "Fraktale",
+          "Spiralen in Sonnenblumen",
+          "Sechsecke in Bienenwaben",
+          "Symmetrie",
+          "Die Mandelbrot-Menge",
+          "Parkettierungen",
+          "Die Geometrie von Schneeflocken",
+          "Voronoi-Muster",
+          "Sinuswellen"
+        ]
+      },
+      "ro": {
+        "titre": "Tipare în natură",
+        "sujets": [
+          "Șirul lui Fibonacci",
+          "Fractalii",
+          "Spiralele din floarea-soarelui",
+          "Hexagoanele din faguri",
+          "Simetria",
+          "Mulțimea Mandelbrot",
+          "Teselările",
+          "Geometria fulgilor de nea",
+          "Diagramele Voronoi",
+          "Undele sinusoidale"
+        ]
+      },
+      "tr": {
+        "titre": "Doğadaki örüntüler",
+        "sujets": [
+          "Fibonacci dizisi",
+          "Fraktallar",
+          "Ayçiçeklerindeki sarmallar",
+          "Petekteki altıgenler",
+          "Simetri",
+          "Mandelbrot kümesi",
+          "Mozaikleme",
+          "Kar tanesi geometrisi",
+          "Voronoi örüntüleri",
+          "Sinüs dalgaları"
+        ]
+      },
+      "hu": {
+        "titre": "Minták a természetben",
+        "sujets": [
+          "A Fibonacci-számok",
+          "Fraktálok",
+          "Spirálok a napraforgóban",
+          "Hatszögek a lépben",
+          "Szimmetria",
+          "A Mandelbrot-halmaz",
+          "Parkettázások",
+          "A hópelyhek geometriája",
+          "Voronoi-diagramok",
+          "Szinuszhullámok"
+        ]
+      },
+      "fr": {
+        "titre": "Motifs dans la nature",
+        "sujets": [
+          "Suite de Fibonacci",
+          "Fractales",
+          "Spirales des tournesols",
+          "Hexagones des alvéoles",
+          "Symétrie",
+          "Ensemble de Mandelbrot",
+          "Pavages",
+          "Géométrie des flocons",
+          "Diagrammes de Voronoï",
+          "Sinusoïdes"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Paradoxes",
+        "sujets": [
+          "Zeno's Paradoxes",
+          "The Monty Hall Problem",
+          "The Birthday Paradox",
+          "Hilbert's Hotel",
+          "The Banach–Tarski Paradox",
+          "The Coastline Paradox",
+          "Russell's Paradox",
+          "Simpson's Paradox",
+          "Gabriel's Horn",
+          "The Liar Paradox"
+        ]
+      },
+      "sv": {
+        "titre": "Paradoxer",
+        "sujets": [
+          "Zenons paradoxer",
+          "Monty Hall-problemet",
+          "Födelsedagsparadoxen",
+          "Hilberts hotell",
+          "Banach–Tarskis paradox",
+          "Kustlinjeparadoxen",
+          "Russells paradox",
+          "Simpsons paradox",
+          "Gabriels horn",
+          "Lögnarparadoxen"
+        ]
+      },
+      "it": {
+        "titre": "Paradossi",
+        "sujets": [
+          "I paradossi di Zenone",
+          "Il problema di Monty Hall",
+          "Il paradosso del compleanno",
+          "L'hotel di Hilbert",
+          "Il paradosso di Banach-Tarski",
+          "Il paradosso della linea costiera",
+          "Il paradosso di Russell",
+          "Il paradosso di Simpson",
+          "La tromba di Torricelli",
+          "Il paradosso del mentitore"
+        ]
+      },
+      "de": {
+        "titre": "Paradoxa",
+        "sujets": [
+          "Zenons Paradoxien",
+          "Das Ziegenproblem",
+          "Das Geburtstagsparadoxon",
+          "Hilberts Hotel",
+          "Das Banach-Tarski-Paradoxon",
+          "Das Küstenlinienparadoxon",
+          "Die Russellsche Antinomie",
+          "Das Simpson-Paradoxon",
+          "Gabriels Horn",
+          "Das Lügner-Paradox"
+        ]
+      },
+      "ro": {
+        "titre": "Paradoxuri",
+        "sujets": [
+          "Paradoxurile lui Zenon",
+          "Problema Monty Hall",
+          "Paradoxul zilei de naștere",
+          "Hotelul lui Hilbert",
+          "Paradoxul Banach–Tarski",
+          "Paradoxul liniei de coastă",
+          "Paradoxul lui Russell",
+          "Paradoxul lui Simpson",
+          "Cornul lui Gabriel",
+          "Paradoxul mincinosului"
+        ]
+      },
+      "tr": {
+        "titre": "Paradokslar",
+        "sujets": [
+          "Zenon paradoksları",
+          "Monty Hall problemi",
+          "Doğum günü paradoksu",
+          "Hilbert'in oteli",
+          "Banach–Tarski paradoksu",
+          "Kıyı şeridi paradoksu",
+          "Russell paradoksu",
+          "Simpson paradoksu",
+          "Gabriel'in borusu",
+          "Yalancı paradoksu"
+        ]
+      },
+      "hu": {
+        "titre": "Paradoxonok",
+        "sujets": [
+          "Zénón paradoxonjai",
+          "A Monty Hall-probléma",
+          "A születésnap-paradoxon",
+          "Hilbert szállodája",
+          "A Banach–Tarski-paradoxon",
+          "A partvonal-paradoxon",
+          "A Russell-paradoxon",
+          "A Simpson-paradoxon",
+          "Gabriel kürtje",
+          "A hazug-paradoxon"
+        ]
+      },
+      "fr": {
+        "titre": "Paradoxes",
+        "sujets": [
+          "Paradoxes de Zénon",
+          "Problème de Monty Hall",
+          "Paradoxe des anniversaires",
+          "Hôtel de Hilbert",
+          "Paradoxe de Banach-Tarski",
+          "Paradoxe du littoral",
+          "Paradoxe de Russell",
+          "Paradoxe de Simpson",
+          "Trompette de Gabriel",
+          "Paradoxe du menteur"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and things i used to find boring suddenly got interesting."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och saker jag tyckte var tråkiga blev plötsligt intressanta."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e cose che trovavo noiose all'improvviso sono diventate interessanti."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und dinge, die ich früher langweilig fand, wurden plötzlich spannend."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și lucruri care mi se păreau plictisitoare au devenit brusc interesante."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve eskiden sıkıcı bulduğum şeyler birden ilginçleşti."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és amit régen unalmasnak tartottam, hirtelen érdekes lett."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et des trucs que je trouvais chiants sont d'un coup devenus intéressants."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Problems",
+        "sujets": [
+          "Fermat's Last Theorem",
+          "The Riemann Hypothesis",
+          "The Four Color Theorem",
+          "The Seven Bridges of Königsberg",
+          "P vs NP",
+          "The Poincaré Conjecture",
+          "Goldbach's Conjecture",
+          "The Collatz Conjecture",
+          "Squaring the Circle",
+          "The Twin Prime Conjecture"
+        ]
+      },
+      "sv": {
+        "titre": "Kända problem",
+        "sujets": [
+          "Fermats stora sats",
+          "Riemannhypotesen",
+          "Fyrfärgssatsen",
+          "Königsbergs sju broar",
+          "P mot NP",
+          "Poincarés förmodan",
+          "Goldbachs förmodan",
+          "Collatz förmodan",
+          "Cirkelns kvadratur",
+          "Primtalstvillingsförmodan"
+        ]
+      },
+      "it": {
+        "titre": "Problemi famosi",
+        "sujets": [
+          "L'ultimo teorema di Fermat",
+          "L'ipotesi di Riemann",
+          "Il teorema dei quattro colori",
+          "I sette ponti di Königsberg",
+          "P contro NP",
+          "La congettura di Poincaré",
+          "La congettura di Goldbach",
+          "La congettura di Collatz",
+          "La quadratura del cerchio",
+          "La congettura dei primi gemelli"
+        ]
+      },
+      "de": {
+        "titre": "Berühmte Probleme",
+        "sujets": [
+          "Der Große Fermatsche Satz",
+          "Die Riemannsche Vermutung",
+          "Der Vier-Farben-Satz",
+          "Das Königsberger Brückenproblem",
+          "P vs. NP",
+          "Die Poincaré-Vermutung",
+          "Die Goldbachsche Vermutung",
+          "Das Collatz-Problem",
+          "Die Quadratur des Kreises",
+          "Die Primzahlzwillings-Vermutung"
+        ]
+      },
+      "ro": {
+        "titre": "Probleme celebre",
+        "sujets": [
+          "Marea teoremă a lui Fermat",
+          "Ipoteza lui Riemann",
+          "Teorema celor patru culori",
+          "Cele șapte poduri din Königsberg",
+          "P vs NP",
+          "Conjectura lui Poincaré",
+          "Conjectura lui Goldbach",
+          "Conjectura lui Collatz",
+          "Cuadratura cercului",
+          "Conjectura numerelor prime gemene"
+        ]
+      },
+      "tr": {
+        "titre": "Ünlü problemler",
+        "sujets": [
+          "Fermat'nın Son Teoremi",
+          "Riemann hipotezi",
+          "Dört renk teoremi",
+          "Königsberg'in yedi köprüsü",
+          "P ve NP problemi",
+          "Poincaré sanısı",
+          "Goldbach sanısı",
+          "Collatz sanısı",
+          "Dairenin karesi",
+          "İkiz asallar sanısı"
+        ]
+      },
+      "hu": {
+        "titre": "Híres problémák",
+        "sujets": [
+          "A nagy Fermat-tétel",
+          "A Riemann-sejtés",
+          "A négyszíntétel",
+          "A königsbergi hidak problémája",
+          "P vs. NP",
+          "A Poincaré-sejtés",
+          "A Goldbach-sejtés",
+          "A Collatz-sejtés",
+          "A kör négyszögesítése",
+          "Az ikerprím-sejtés"
+        ]
+      },
+      "fr": {
+        "titre": "Problèmes célèbres",
+        "sujets": [
+          "Dernier théorème de Fermat",
+          "Hypothèse de Riemann",
+          "Théorème des quatre couleurs",
+          "Les sept ponts de Königsberg",
+          "Problème P = NP",
+          "Conjecture de Poincaré",
+          "Conjecture de Goldbach",
+          "Conjecture de Syracuse",
+          "Quadrature du cercle",
+          "Nombres premiers jumeaux"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Math That Runs the World",
+        "sujets": [
+          "Probability",
+          "Statistics",
+          "Cryptography",
+          "Game Theory",
+          "Compound Interest",
+          "Algorithms",
+          "Binary Code",
+          "Graph Theory",
+          "Chaos Theory",
+          "Exponential Growth",
+          "Topology"
+        ]
+      },
+      "sv": {
+        "titre": "Matte som styr världen",
+        "sujets": [
+          "Sannolikhet",
+          "Statistik",
+          "Kryptografi",
+          "Spelteori",
+          "Ränta på ränta",
+          "Algoritmer",
+          "Binär kod",
+          "Grafteori",
+          "Kaosteori",
+          "Exponentiell tillväxt",
+          "Topologi"
+        ]
+      },
+      "it": {
+        "titre": "La matematica che fa girare il mondo",
+        "sujets": [
+          "La probabilità",
+          "La statistica",
+          "La crittografia",
+          "La teoria dei giochi",
+          "L'interesse composto",
+          "Gli algoritmi",
+          "Il codice binario",
+          "La teoria dei grafi",
+          "La teoria del caos",
+          "La crescita esponenziale",
+          "La topologia"
+        ]
+      },
+      "de": {
+        "titre": "Mathe, die die Welt steuert",
+        "sujets": [
+          "Wahrscheinlichkeit",
+          "Statistik",
+          "Kryptographie",
+          "Spieltheorie",
+          "Der Zinseszins",
+          "Algorithmen",
+          "Binärcode",
+          "Graphentheorie",
+          "Chaostheorie",
+          "Exponentielles Wachstum",
+          "Topologie"
+        ]
+      },
+      "ro": {
+        "titre": "Matematica ce conduce lumea",
+        "sujets": [
+          "Probabilitatea",
+          "Statistica",
+          "Criptografia",
+          "Teoria jocurilor",
+          "Dobânda compusă",
+          "Algoritmii",
+          "Codul binar",
+          "Teoria grafurilor",
+          "Teoria haosului",
+          "Creșterea exponențială",
+          "Topologia"
+        ]
+      },
+      "tr": {
+        "titre": "Dünyayı döndüren matematik",
+        "sujets": [
+          "Olasılık",
+          "İstatistik",
+          "Kriptografi",
+          "Oyun teorisi",
+          "Bileşik faiz",
+          "Algoritmalar",
+          "İkili kod",
+          "Çizge teorisi",
+          "Kaos teorisi",
+          "Üstel büyüme",
+          "Topoloji"
+        ]
+      },
+      "hu": {
+        "titre": "Matek, ami a világot működteti",
+        "sujets": [
+          "Valószínűség",
+          "Statisztika",
+          "Kriptográfia",
+          "Játékelmélet",
+          "Kamatos kamat",
+          "Algoritmusok",
+          "Bináris kód",
+          "Gráfelmélet",
+          "Káoszelmélet",
+          "Exponenciális növekedés",
+          "Topológia"
+        ]
+      },
+      "fr": {
+        "titre": "Les maths qui font tourner le monde",
+        "sujets": [
+          "Probabilités",
+          "Statistiques",
+          "Cryptographie",
+          "Théorie des jeux",
+          "Intérêts composés",
+          "Algorithmes",
+          "Code binaire",
+          "Théorie des graphes",
+          "Théorie du chaos",
+          "Croissance exponentielle",
+          "Topologie"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. watch one explainer about it tonight and see if it doesn't blow ur mind.",
+        "gras": "OR.. keep saying u're just not a math person."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett ämne. kolla på en förklaringsvideo om det i kväll och se om det inte knäcker din hjärna.",
+        "gras": "ELLER.. fortsätt säga att du bara inte är en mattemänniska."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. stasera guarda un video che lo spiega e vedi se non ti esplode la testa.",
+        "gras": "O.. continua a ripeterti che la matematica non fa per te."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir ein thema aus. schau dir heute abend ein erklärvideo dazu an und sag mir, dass es dich nicht umhaut.",
+        "gras": "ODER.. sag weiter, dass du kein mathe-mensch bist."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. uită-te diseară la un video care îl explică și vezi dacă nu-ți explodează mintea.",
+        "gras": "SAU.. zi în continuare că mate pur și simplu nu e de tine."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. bu gece onu anlatan bir video izle ve aklını uçurmuyor mu, gör.",
+        "gras": "YA DA.. matematik bana göre değil demeye devam et."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. nézz meg róla ma este egy magyarázó videót, és meglátod, hogy leesik-e az állad.",
+        "gras": "VAGY.. mondogasd tovább, hogy te egyszerűen nem vagy matekos."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un sujet. regarde une vidéo qui l'explique ce soir, et dis-moi si ça te retourne pas le cerveau.",
+        "gras": "OU.. continue de dire que les maths, c'est pas pour toi."
+      }
+    }
+  ]
+}

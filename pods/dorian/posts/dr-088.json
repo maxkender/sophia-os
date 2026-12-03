@@ -1,0 +1,150 @@
+{
+ "id": "dr-088",
+ "format": "liste",
+ "titre": {
+  "en": "5 animals that are secretly geniuses",
+  "de": "5 tiere, die heimlich genies sind",
+  "hu": "5 állat, ami titokban zseni"
+ },
+ "legendes": {
+  "en": "#animals #science #facts #smarttok",
+  "de": "#tiere #wissenschaft #wissen #fakten",
+  "hu": "#állatok #tudomány #érdekességek #tudás"
+ },
+ "musique": {
+  "titre": "original sound - ale",
+  "url": "https://www.tiktok.com/music/original-sound-7644418890860202765"
+ },
+ "notes": "Déclinaison G2 de dr-067 (2/3 ; passage de 3,8 k) : accroche reformulée (« secretly geniuses »), autres animaux. Faits : Chaser (Pilley et Reid 2011, 1 022 jouets) ; dialectes des orques ; enseignement en tandem chez Temnothorax (Franks et Richardson 2006) ; détours planifiés de Portia ; mémoire des visages chez le mouton (Kendrick et al. 2001). Images Seedream. Pas de classement ni de liste de conseils : angle de placement sans objet, item Sophia habituel. En, de, hu ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 animals that are secretly geniuses",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(science backed)"
+   },
+   "de": {
+    "titre": "5 tiere, die heimlich genies sind",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(wissenschaftlich belegt)"
+   },
+   "hu": {
+    "titre": "5 állat, ami titokban zseni",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(tudományosan igazolt)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Border collies",
+    "texte": "a border collie named chaser learned the names of 1,022 toys. in a 2011 study she could fetch any one of them by name",
+    "image": "images/border-collie.jpg"
+   },
+   "de": {
+    "titre": "Border Collies",
+    "texte": "eine border collie namens chaser lernte die namen von 1.022 spielzeugen. in einer studie von 2011 konnte sie jedes davon auf zuruf holen",
+    "image": "images/border-collie.jpg"
+   },
+   "hu": {
+    "titre": "Border collie-k",
+    "texte": "egy chaser nevű border collie 1022 játék nevét tanulta meg. egy 2011-es kutatásban bármelyiket elhozta, ha kimondták a nevét",
+    "image": "images/border-collie.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Orcas",
+    "texte": "different orca groups have their own calls, like dialects, passed down from mother to calf. some groups hunt in ways the others never use",
+    "image": "images/orques.jpg"
+   },
+   "de": {
+    "titre": "Orcas",
+    "texte": "verschiedene orca-gruppen haben eigene rufe, wie dialekte, die von der mutter ans kalb weitergegeben werden. manche gruppen jagen auf eine art, die andere nie nutzen",
+    "image": "images/orques.jpg"
+   },
+   "hu": {
+    "titre": "Kardszárnyú delfinek",
+    "texte": "a különböző csoportoknak saját hívóhangjaik vannak, mint a dialektusok, amiket az anyák adnak tovább a borjaiknak. egyes csoportok olyan módon vadásznak, amit mások sosem használnak",
+    "image": "images/orques.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. biology, history, science, a bit every day",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. biologie, geschichte, wissenschaft, jeden tag ein bisschen",
+    "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. biológia, történelem, tudomány, minden nap egy kicsi",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Ants",
+    "texte": "in 2006 scientists showed that rock ants teach: a leader walks a follower to food, slowing down and waiting until it catches up",
+    "image": "images/fourmis.jpg"
+   },
+   "de": {
+    "titre": "Ameisen",
+    "texte": "2006 zeigten forscher, dass felsenameisen unterrichten: eine anführerin führt eine schülerin zum futter, wird langsamer und wartet, bis sie aufholt",
+    "image": "images/fourmis.jpg"
+   },
+   "hu": {
+    "titre": "Hangyák",
+    "texte": "2006-ban kutatók kimutatták, hogy a sziklahangyák tanítanak: egy vezető elvezet egy követőt az élelemhez, lelassít, és megvárja, amíg utoléri",
+    "image": "images/fourmis.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Jumping spiders",
+    "texte": "portia jumping spiders plan a route to their prey, even taking detours where they lose sight of it for a while",
+    "image": "images/araignee.jpg"
+   },
+   "de": {
+    "titre": "Springspinnen",
+    "texte": "portia-springspinnen planen eine route zu ihrer beute und nehmen sogar umwege, auf denen sie sie eine weile aus den augen verlieren",
+    "image": "images/araignee.jpg"
+   },
+   "hu": {
+    "titre": "Ugrópókok",
+    "texte": "a portia ugrópókok megtervezik az útvonalat a zsákmányukhoz, még kerülőket is tesznek, ahol egy időre szem elől tévesztik",
+    "image": "images/araignee.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Sheep",
+    "texte": "in a 2001 study, sheep remembered the faces of 50 other sheep for up to two years",
+    "image": "images/mouton.jpg"
+   },
+   "de": {
+    "titre": "Schafe",
+    "texte": "in einer studie von 2001 erinnerten sich schafe bis zu zwei jahre lang an die gesichter von 50 anderen schafen",
+    "image": "images/mouton.jpg"
+   },
+   "hu": {
+    "titre": "Juhok",
+    "texte": "egy 2001-es kutatásban a juhok akár két évig emlékeztek 50 másik juh arcára",
+    "image": "images/mouton.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c07521fe-fe7e-4087-bf10-c874c9d5fc51"
+}

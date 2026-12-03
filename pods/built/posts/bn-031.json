@@ -1,0 +1,340 @@
+{
+ "id": "bn-031",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7706497431722151175",
+  "vues": 129200,
+  "publie_le": "2026-11-10",
+  "accroche": "How To Become Extremely Attractive."
+ },
+ "titre": {
+  "en": "how to become more attractive this winter",
+  "de": "wie du diesen winter attraktiver wirst",
+  "es-419": "cómo volverte más atractivo este invierno",
+  "it": "come diventare più attraente quest'inverno",
+  "pl": "jak stać się atrakcyjniejszym tej zimy",
+  "tr": "bu kış nasıl daha çekici olunur",
+  "hu": "hogyan legyél vonzóbb ezen a télen",
+  "el": "πώς να γίνεις πιο ελκυστικός αυτόν τον χειμώνα",
+  "ro": "cum să devii mai atrăgător iarna asta",
+  "sr": "kako da budeš privlačniji ove zime"
+ },
+ "legendes": {
+  "en": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "de": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "es-419": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "it": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "pl": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "tr": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "hu": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "el": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "ro": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive",
+  "sr": "winter arc #glowup #glowupformen #winterarc #tipsformen #attractive"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7204936507338001158"
+ },
+ "notes": "Full test (boîte vide). Famille « How To Become Extremely Attractive. » de @built.not.born61 (129.2 k vues à la veille du 30/11, 2026-11-10), même gabarit. Pas d'angle de placement (03/12). Slide Calyra (conseil 3, pods/CALYRA.md) : bol de ragoût détouré et logo de Calyra ; argument : les repas d'hiver qui s'additionnent. En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-31.png",
+   "en": {
+    "titre": "HOW TO BECOME\nMORE ATTRACTIVE\nTHIS WINTER."
+   },
+   "de": {
+    "titre": "WIE DU DIESEN\nWINTER ATTRAKTIVER\nWIRST."
+   },
+   "es-419": {
+    "titre": "CÓMO VOLVERTE\nMÁS ATRACTIVO\nESTE INVIERNO."
+   },
+   "it": {
+    "titre": "COME DIVENTARE\nPIÙ ATTRAENTE\nQUEST'INVERNO."
+   },
+   "pl": {
+    "titre": "JAK STAĆ SIĘ\nATRAKCYJNIEJSZYM\nTEJ ZIMY."
+   },
+   "tr": {
+    "titre": "BU KIŞ NASIL\nDAHA ÇEKİCİ\nOLUNUR."
+   },
+   "hu": {
+    "titre": "HOGYAN LEGYÉL\nVONZÓBB\nEZEN A TÉLEN."
+   },
+   "el": {
+    "titre": "ΠΩΣ ΝΑ ΓΙΝΕΙΣ\nΠΙΟ ΕΛΚΥΣΤΙΚΟΣ\nΑΥΤΟΝ ΤΟΝ ΧΕΙΜΩΝΑ."
+   },
+   "ro": {
+    "titre": "CUM SĂ DEVII\nMAI ATRĂGĂTOR\nIARNA ASTA."
+   },
+   "sr": {
+    "titre": "KAKO DA BUDEŠ\nPRIVLAČNIJI\nOVE ZIME."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/nettoyant.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "1. Moisturize twice a day",
+    "texte": "Cold air and heating dry out your skin. A simple moisturizer morning and night keeps it smooth."
+   },
+   "de": {
+    "titre": "1. Zweimal täglich eincremen",
+    "texte": "Kalte Luft und Heizung trocknen die Haut aus. Eine einfache Feuchtigkeitscreme morgens und abends hält sie glatt."
+   },
+   "es-419": {
+    "titre": "1. Hidrátate dos veces al día",
+    "texte": "El frío y la calefacción resecan la piel. Una crema sencilla en la mañana y en la noche la mantiene suave."
+   },
+   "it": {
+    "titre": "1. Idratati due volte al giorno",
+    "texte": "Freddo e riscaldamento seccano la pelle. Una crema semplice mattina e sera la mantiene liscia."
+   },
+   "pl": {
+    "titre": "1. Nawilżaj dwa razy dziennie",
+    "texte": "Zimne powietrze i ogrzewanie wysuszają skórę. Prosty krem rano i wieczorem utrzymuje ją gładką."
+   },
+   "tr": {
+    "titre": "1. Günde iki kez nemlendir",
+    "texte": "Soğuk hava ve kalorifer cildi kurutur. Sabah ve akşam sade bir nemlendirici cildini pürüzsüz tutar."
+   },
+   "hu": {
+    "titre": "1. Hidratálj naponta kétszer",
+    "texte": "A hideg és a fűtés kiszárítja a bőrt. Egy egyszerű krém reggel és este simán tartja."
+   },
+   "el": {
+    "titre": "1. Ενυδάτωση δύο φορές",
+    "texte": "Το κρύο και η θέρμανση ξεραίνουν το δέρμα. Μια απλή κρέμα πρωί και βράδυ το κρατά απαλό."
+   },
+   "ro": {
+    "titre": "1. Hidratează-te de două ori",
+    "texte": "Frigul și caloriferul usucă pielea. O cremă simplă dimineața și seara o păstrează fină."
+   },
+   "sr": {
+    "titre": "1. Hidriraj kožu dvaput dnevno",
+    "texte": "Hladan vazduh i grejanje isušuju kožu. Obična krema ujutru i uveče je drži glatkom."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/manteau.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "2. Own one great coat",
+    "texte": "A dark wool coat that fits your shoulders makes every winter outfit look sharp."
+   },
+   "de": {
+    "titre": "2. Ein richtig guter Mantel",
+    "texte": "Ein dunkler Wollmantel, der an den Schultern sitzt, macht jedes Winter-Outfit scharf."
+   },
+   "es-419": {
+    "titre": "2. Un abrigo muy bueno",
+    "texte": "Un abrigo de lana oscuro que te quede bien de hombros hace que cualquier outfit de invierno se vea mejor."
+   },
+   "it": {
+    "titre": "2. Un cappotto davvero buono",
+    "texte": "Un cappotto scuro di lana che veste bene le spalle rende curato ogni outfit invernale."
+   },
+   "pl": {
+    "titre": "2. Jeden naprawdę dobry płaszcz",
+    "texte": "Ciemny wełniany płaszcz dobrze leżący w barkach poprawia każdą zimową stylizację."
+   },
+   "tr": {
+    "titre": "2. Gerçekten iyi bir palto",
+    "texte": "Omzuna oturan koyu renk yün bir palto her kış kombinini şık gösterir."
+   },
+   "hu": {
+    "titre": "2. Egy igazán jó kabát",
+    "texte": "Egy vállban jól álló sötét gyapjúkabát minden téli szettet élesebbé tesz."
+   },
+   "el": {
+    "titre": "2. Ένα πολύ καλό παλτό",
+    "texte": "Ένα σκούρο μάλλινο παλτό που σου κάθεται στους ώμους κάνει κάθε χειμωνιάτικο ντύσιμο πιο κοφτό."
+   },
+   "ro": {
+    "titre": "2. Un palton foarte bun",
+    "texte": "Un palton închis din lână, bine pe umeri, face orice ținută de iarnă mai elegantă."
+   },
+   "sr": {
+    "titre": "2. Jedan stvarno dobar kaput",
+    "texte": "Taman vuneni kaput koji ti stoji u ramenima čini svaki zimski outfit oštrijim."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/ragout.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "3. Watch the comfort food",
+    "texte": "Winter meals add up fast. Snap your plate on the Calyra app and it estimates the calories and protein for you."
+   },
+   "de": {
+    "titre": "3. Achte aufs Soulfood",
+    "texte": "Wintermahlzeiten summieren sich schnell. Fotografier deinen Teller in der Calyra-App, sie schätzt Kalorien und Eiweiß für dich."
+   },
+   "es-419": {
+    "titre": "3. Cuida la comida reconfortante",
+    "texte": "Las comidas de invierno suman rápido. Toma foto de tu plato en la app Calyra y te estima las calorías y la proteína."
+   },
+   "it": {
+    "titre": "3. Occhio al cibo consolatorio",
+    "texte": "I pasti invernali si sommano in fretta. Fotografa il piatto con l'app Calyra e ti stima calorie e proteine."
+   },
+   "pl": {
+    "titre": "3. Uważaj na zimowe jedzenie",
+    "texte": "Zimowe posiłki szybko się sumują. Zrób zdjęcie talerza w aplikacji Calyra, a oszacuje kalorie i białko."
+   },
+   "tr": {
+    "titre": "3. Kış yemeklerine dikkat",
+    "texte": "Kış yemekleri hızla birikir. Tabağının fotoğrafını Calyra uygulamasında çek, kalori ve proteini senin için tahmin eder."
+   },
+   "hu": {
+    "titre": "3. Figyelj a téli kajákra",
+    "texte": "A téli ételek gyorsan összeadódnak. Fotózd le a tányérod a Calyra alkalmazásban, és megbecsüli a kalóriát és a fehérjét."
+   },
+   "el": {
+    "titre": "3. Πρόσεχε το βαρύ φαγητό",
+    "texte": "Τα χειμωνιάτικα γεύματα αθροίζονται γρήγορα. Φωτογράφισε το πιάτο στην εφαρμογή Calyra και εκτιμά θερμίδες και πρωτεΐνη."
+   },
+   "ro": {
+    "titre": "3. Atenție la mâncarea de iarnă",
+    "texte": "Mesele de iarnă se adună repede. Fă o poză farfuriei în aplicația Calyra și îți estimează caloriile și proteinele."
+   },
+   "sr": {
+    "titre": "3. Pazi na zimsku hranu",
+    "texte": "Zimski obroci se brzo saberu. Slikaj tanjir u aplikaciji Calyra i ona proceni kalorije i proteine."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/soleil.png",
+   "mode": "bas",
+   "taille": 560,
+   "en": {
+    "titre": "4. Get daylight every morning",
+    "texte": "Short days drain your energy. Ten minutes outside in the morning helps your sleep rhythm."
+   },
+   "de": {
+    "titre": "4. Jeden Morgen Tageslicht",
+    "texte": "Kurze Tage rauben Energie. Zehn Minuten draußen am Morgen helfen deinem Schlafrhythmus."
+   },
+   "es-419": {
+    "titre": "4. Luz de día cada mañana",
+    "texte": "Los días cortos te quitan energía. Diez minutos afuera en la mañana ayudan a tu ritmo de sueño."
+   },
+   "it": {
+    "titre": "4. Luce ogni mattina",
+    "texte": "Le giornate corte tolgono energia. Dieci minuti fuori al mattino aiutano il ritmo del sonno."
+   },
+   "pl": {
+    "titre": "4. Dzienne światło co rano",
+    "texte": "Krótkie dni zabierają energię. Dziesięć minut na dworze rano pomaga rytmowi snu."
+   },
+   "tr": {
+    "titre": "4. Her sabah gün ışığı",
+    "texte": "Kısa günler enerjini alır. Sabah dışarıda on dakika uyku düzenine yardım eder."
+   },
+   "hu": {
+    "titre": "4. Reggeli napfény",
+    "texte": "A rövid napok elszívják az energiát. Reggel tíz perc a szabadban segíti az alvásritmusod."
+   },
+   "el": {
+    "titre": "4. Πρωινό φως κάθε μέρα",
+    "texte": "Οι μικρές μέρες σου ρίχνουν την ενέργεια. Δέκα λεπτά έξω το πρωί βοηθούν τον ύπνο σου."
+   },
+   "ro": {
+    "titre": "4. Lumină în fiecare dimineață",
+    "texte": "Zilele scurte îți iau energia. Zece minute afară dimineața îți ajută somnul."
+   },
+   "sr": {
+    "titre": "4. Dnevno svetlo svako jutro",
+    "texte": "Kratki dani crpe energiju. Deset minuta napolju ujutru pomaže ritmu spavanja."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/haltere.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "5. Train indoors",
+    "texte": "Too cold to go out? Lifting at home three times a week keeps your shape all winter."
+   },
+   "de": {
+    "titre": "5. Trainier drinnen",
+    "texte": "Zu kalt draußen? Dreimal pro Woche Gewichte zu Hause halten dich den ganzen Winter in Form."
+   },
+   "es-419": {
+    "titre": "5. Entrena en casa",
+    "texte": "¿Hace demasiado frío? Pesas en casa tres veces por semana te mantienen en forma todo el invierno."
+   },
+   "it": {
+    "titre": "5. Allenati in casa",
+    "texte": "Troppo freddo per uscire? Pesi a casa tre volte a settimana ti tengono in forma tutto l'inverno."
+   },
+   "pl": {
+    "titre": "5. Trenuj w domu",
+    "texte": "Za zimno na wyjście? Ciężary w domu trzy razy w tygodniu trzymają formę przez całą zimę."
+   },
+   "tr": {
+    "titre": "5. Evde antrenman yap",
+    "texte": "Dışarısı çok mu soğuk? Haftada üç kez evde ağırlık seni bütün kış formda tutar."
+   },
+   "hu": {
+    "titre": "5. Edz otthon",
+    "texte": "Túl hideg van kint? Heti háromszor otthoni súlyzózás egész télen formában tart."
+   },
+   "el": {
+    "titre": "5. Γυμνάσου μέσα",
+    "texte": "Πολύ κρύο για έξω; Βάρη στο σπίτι τρεις φορές τη βδομάδα σε κρατούν σε φόρμα όλο τον χειμώνα."
+   },
+   "ro": {
+    "titre": "5. Antrenează-te în casă",
+    "texte": "Prea frig afară? Greutăți acasă de trei ori pe săptămână te țin în formă toată iarna."
+   },
+   "sr": {
+    "titre": "5. Treniraj kod kuće",
+    "texte": "Prehladno za napolje? Tegovi kod kuće tri puta nedeljno drže te u formi cele zime."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-6.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

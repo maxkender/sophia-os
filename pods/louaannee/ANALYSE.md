@@ -82,3 +82,26 @@ Ses alternatives saines disent déjà « mange mieux sans te priver » : la
 slide Calyra en dernier (le bol saumon et la capture, comme l'ancienne page de
 lo-002, sans texte) continue la liste, « bonus: track what you eat too », que
 l'OS réécrit avec la pub Calyra.
+
+## @visionboards4u (relevé du 02/12, 3e compte modèle)
+
+40 posts relevés (Apify, 02/12), des diaporamas en anglais, 40,6 k abonnés,
+26 posts en 30 jours (médiane 13 k vues).
+
+| Post | Vues | Enreg. | Gabarit |
+| --- | --- | --- | --- |
+| 24/07 | **11,8 M** | 644 k | « healthy snack inspo » : plat détouré + ingrédients de marque |
+| 30/07 | 2,9 M | 165 k | idem |
+| 3/08 | **1,4 M** | 87 k | « best foods for weight loss » : trois plats par slide, sans marque |
+| 22/10 | 484 k | 24 k | « healthy snack inspo » |
+| 10/11 | 321 k | 17,6 k | « healthy snacks inspo » (preuve valable) |
+
+- **« best foods for weight loss »** : trois photos de plats l'une sur l'autre,
+  chacune avec son nom en capitales et une phrase blanche (« WATERMELON /
+  hydrating & low calorie ») ; aucune marque : le plus simple à rendre propre.
+- **« healthy snack inspo »** : fond blanc, un plat détouré en haut, son nom en
+  serif fine, ses ingrédients en produits de supermarché détourés, presque
+  tous de marque (Chobani, Philadelphia, Lindt, POM, Kikkoman…) : chaque
+  emballage est à effacer ou à remplacer par la banque.
+- Sa dernière slide est une pub HealthMeter (« don't forget to track your
+  macros! … link in bio! ») : jamais reprise, la slide Calyra la remplace.

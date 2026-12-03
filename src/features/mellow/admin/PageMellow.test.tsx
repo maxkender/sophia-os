@@ -15,6 +15,7 @@ const api = vi.hoisted(() => ({
   payerMellow: vi.fn(),
 }));
 vi.mock("./api", () => api);
+vi.mock("./SuiviMellow", () => ({ SuiviMellow: () => null }));
 
 import { PageMellow } from "./PageMellow";
 

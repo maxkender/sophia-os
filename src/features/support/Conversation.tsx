@@ -83,7 +83,7 @@ export function ConversationPosteur({ posterId, demandeId = null, source = null 
     ...(demandeId ? (["help"] as const) : []),
     ...(c.canaux.email ? (["email"] as const) : []),
     ...(c.canaux.slack ? (["slack"] as const) : []),
-    ...(c.canaux.upwork && c.canaux.plateforme !== "ruul" ? (["upwork"] as const) : []),
+    ...(c.canaux.upwork && c.canaux.plateforme !== "ruul" && c.canaux.plateforme !== "mellow" ? (["upwork"] as const) : []),
     // 0839 : WhatsApp (texte libre, fenêtre de 24 h ; sinon le support renvoie une erreur claire).
     ...(whatsappPossible(source, c.fil) ? (["whatsapp"] as const) : []),
   ];
@@ -172,7 +172,7 @@ export function ConversationPosteur({ posterId, demandeId = null, source = null 
         <p className="font-semibold text-sm">{f?.nom ?? "?"}</p>
         {f ? (
           <dl className="grid grid-cols-[auto_1fr] gap-x-2 gap-y-0.5">
-            <dt className="text-muted-foreground">Plateforme</dt><dd>{f.plateforme === "ruul" ? "Ruul" : "Upwork"}{f.debut ? ` · début ${f.debut}` : ""}</dd>
+            <dt className="text-muted-foreground">Plateforme</dt><dd>{f.plateforme === "ruul" ? "Ruul (US)" : f.plateforme === "mellow" ? "Mellow" : "Upwork"}{f.debut ? ` · début ${f.debut}` : ""}</dd>
             <dt className="text-muted-foreground">Étape</dt><dd>{f.manque.length ? `manque : ${f.manque.join(", ")}` : "tout fait"}</dd>
             <dt className="text-muted-foreground">Paie</dt>
             <dd>{f.derniere_paie?.semaine ? `${f.derniere_paie.semaine} · ${f.derniere_paie.statut ?? "?"}${f.derniere_paie.montant != null ? ` · ${f.derniere_paie.montant} $` : ""}` : "—"}</dd>

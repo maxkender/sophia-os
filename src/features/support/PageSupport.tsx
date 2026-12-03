@@ -86,12 +86,13 @@ function Filtres({ f, setF }: { f: FiltresSupport; setF: (f: FiltresSupport) => 
     <div className="flex flex-wrap items-center gap-2 text-sm" data-testid="support-filtres">
       <select aria-label={t(`${A}.filtres.plateforme`)} className={sel} value={f.plateforme} onChange={(e) => setF({ ...f, plateforme: e.target.value as FiltresSupport["plateforme"] })}>
         <option value="">{t(`${A}.filtres.plateforme`)} : {t(`${A}.filtres.toutes`)}</option>
-        <option value="ruul">Ruul</option>
+        <option value="mellow">Mellow</option>
+        <option value="ruul">Ruul (US)</option>
         <option value="upwork">Upwork</option>
       </select>
       <select aria-label={t(`${A}.filtres.categorie`)} className={sel} value={f.categorie} onChange={(e) => setF({ ...f, categorie: e.target.value })}>
         <option value="">{t(`${A}.filtres.categorie`)} : {t(`${A}.filtres.toutes`)}</option>
-        {CATEGORIES.map((c) => <option key={c} value={c}>{c === "compte" ? "Ruul / Upwork" : t(`${H}.categories.${c}`)}</option>)}
+        {CATEGORIES.map((c) => <option key={c} value={c}>{c === "compte" ? "Mellow / Ruul / Upwork" : t(`${H}.categories.${c}`)}</option>)}
       </select>
       <select aria-label={t(`${A}.filtres.statut`)} className={sel} value={f.statut} onChange={(e) => setF({ ...f, statut: e.target.value as FiltresSupport["statut"] })}>
         <option value="">{t(`${A}.filtres.statutOuverts`)}</option>
@@ -116,7 +117,7 @@ function Ligne({ l, paie, actif, onClick }: { l: LigneSupport; paie?: boolean; a
       <span className="min-w-0 flex-1 space-y-0.5">
         <span className="flex flex-wrap items-center gap-1.5">
           <span className="font-medium">{t(`${H}.categories.${cleLibelle(l.type, l.categorie, l.plateforme)}`)}</span>
-          <span className="text-muted-foreground">· {l.nom}</span> <BadgePlateforme ruul={l.plateforme === "ruul"} />
+          <span className="text-muted-foreground">· {l.nom}</span> <BadgePlateforme plateforme={l.plateforme} />
           {paie && <Badge variant="error" data-testid="badge-paie">Paie</Badge>}
           {l.en_retard && <Badge variant="error">{t(`${A}.late`)}</Badge>}
           {l.statut !== "ouvert" && <Badge variant="outline">{t(`${A}.statuts.${l.statut}`)}</Badge>}
@@ -166,7 +167,7 @@ function PanneauDetail({ d, rafraichir, onFini }: { d: DetailSupport; rafraichir
         <div className="flex flex-wrap items-center gap-2">
           <span className={`size-2.5 rounded-full ${PASTILLE[d.urgence]}`} />
           <span className="font-semibold">{t(`${H}.categories.${cleLibelle(d.type, d.categorie, d.plateforme)}`)}</span>
-          <BadgePlateforme ruul={d.plateforme === "ruul"} />
+          <BadgePlateforme plateforme={d.plateforme} />
           <Badge variant="secondary">{t(`${A}.source.${d.source}`)}</Badge>
           <Badge variant="outline">{t(`${A}.statuts.${d.statut}`)}</Badge>
           {d.en_retard && <Badge variant="error">{t(`${A}.late`)}</Badge>}

@@ -26,6 +26,7 @@ import {
   aVerifier, decalerSemaine, grouperParStatut, LIBELLE_SOURCE, LIBELLE_STATUT, libelleSemaine, type LigneMellow, montant,
   preparation, resumeLot, semaineParDefaut, type StatutTache,
 } from "./logique";
+import { SuiviMellow } from "./SuiviMellow";
 
 const VARIANTE_STATUT: Record<StatutTache, "info" | "success" | "warning" | "error" | "neutral"> = {
   a_creer: "info",
@@ -141,6 +142,8 @@ export function PageMellow() {
           </section>
         ))
       )}
+
+      <SuiviMellow />
 
       <DialogPayer
         ouvert={confirmation}

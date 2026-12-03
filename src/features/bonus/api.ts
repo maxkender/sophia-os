@@ -105,7 +105,9 @@ export interface LigneBonusLundi {
   envoi_at: string | null;
   paye_at: string | null;
   /** 0585 : le canal du parrain ; « ruul » = à payer via Ruul (jamais sur Upwork). */
-  canal_paie?: "upwork" | "ruul";
+  canal_paie?: "upwork" | "ruul" | "mellow";
+  /** 0937 (03/12) : le canal du posteur aujourd'hui ; « mellow » = la ligne part dans le lot Mellow du lundi. */
+  canal_posteur?: string | null;
 }
 
 export interface CarteBonusLundi {

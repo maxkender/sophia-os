@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o435",
+  "type_bleo": "full_test",
+  "titre": "les choses à savoir avant de visiter un château de la loire #chateaux #histoire #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Faits généraux et connus (Chambord et son escalier à double révolution, Chenonceau et ses arches sur le Cher, Léonard de Vinci au Clos Lucé à Amboise). Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "1cbf7128",
+      "texte_overlay": "les choses à savoir\navant de visiter un château de la loire",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "b8d077fa",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "8a966a1b",
+      "texte_overlay": "1. chambord\n\nson escalier à double révolution.\non monte sans se croiser.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "c50a524e",
+      "texte_overlay": "2. chenonceau\n\nle château\nqui enjambe la rivière.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "6c40b241",
+      "texte_overlay": "3. amboise\n\nléonard de vinci\na fini sa vie tout près.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "95a91385",
+      "texte_overlay": "4. les jardins\n\nà la française,\nà voir du haut des tours.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "f1d29f28",
+      "texte_overlay": "5. y aller en vélo\n\nd'un château à l'autre,\nle long de la loire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "3c3a381a",
+      "texte_overlay": "tu en as visité un ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

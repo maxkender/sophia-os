@@ -1,0 +1,799 @@
+{
+  "id": "hl-034",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "c26ea24c-6ad4-479b-ab76-9d1d8dfd637c",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Déclinaison G1 de hl-014 (« How to flirt without being creepy. », titre mot pour mot ; passages es 150,8 k (r 124,06), hu 32,3 k, it 5,6 k). Même gabarit de conseils titrés, autres conseils, autre tableau, autre cta. Carte Artura (3) : « Share a story, not a line. », Watteau, Mezzetin (The Met 437926), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : Mezzetin, personnage de la commedia dell'arte, chante une sérénade ; derrière lui, une statue de femme lui tourne le dos. (Gérôme, Pygmalion and Galatea écarté : statue nue.) Routine du 03/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/watteau-mezzetin.jpg": {
+      "musee": "The Met",
+      "id": "437926",
+      "titre": "Mezzetin",
+      "artiste": "Antoine Watteau",
+      "date": "ca. 1718–20",
+      "url": "https://www.metmuseum.org/art/collection/search/437926"
+    }
+  },
+  "titre": {
+    "en": "How to flirt without being creepy.",
+    "el": "Πώς να φλερτάρεις χωρίς να γίνεσαι ενοχλητικός.",
+    "es-419": "Cómo coquetear sin incomodar.",
+    "it": "Come flirtare senza essere invadente.",
+    "hu": "Hogyan flörtölj anélkül, hogy kellemetlen lennél.",
+    "sr": "Kako da flertuješ a da ne budeš napadan.",
+    "pt-BR": "Como paquerar sem ser inconveniente.",
+    "ro": "Cum să flirtezi fără să fii ciudat.",
+    "de": "Wie du flirtest, ohne aufdringlich zu sein.",
+    "tr": "Rahatsız etmeden nasıl flört edersin.",
+    "lv": "Kā flirtēt, neesot uzmācīgam.",
+    "cs": "Jak flirtovat a nebýt dotěrný.",
+    "sk": "Ako flirtovať a nebyť dotierny.",
+    "es": "Cómo coquetear sin incomodar."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #flirting ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO FLIRT\nWITHOUT BEING\nCREEPY."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ\nΦΛΕΡΤΑΡΕΙΣ ΧΩΡΙΣ\nΝΑ ΓΙΝΕΣΑΙ\nΕΝΟΧΛΗΤΙΚΟΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO COQUETEAR\nSIN INCOMODAR."
+      },
+      "it": {
+        "titre": "COME FLIRTARE\nSENZA ESSERE\nINVADENTE."
+      },
+      "hu": {
+        "titre": "HOGYAN FLÖRTÖLJ\nANÉLKÜL, HOGY\nKELLEMETLEN\nLENNÉL."
+      },
+      "sr": {
+        "titre": "KAKO DA\nFLERTUJEŠ\nA DA NE BUDEŠ\nNAPADAN."
+      },
+      "pt-BR": {
+        "titre": "COMO PAQUERAR\nSEM SER\nINCONVENIENTE."
+      },
+      "ro": {
+        "titre": "CUM SĂ FLIRTEZI\nFĂRĂ SĂ FII\nCIUDAT."
+      },
+      "de": {
+        "titre": "WIE DU FLIRTEST,\nOHNE AUFDRINGLICH\nZU SEIN."
+      },
+      "tr": {
+        "titre": "RAHATSIZ\nETMEDEN NASIL\nFLÖRT EDERSİN."
+      },
+      "lv": {
+        "titre": "KĀ FLIRTĒT,\nNEESOT\nUZMĀCĪGAM."
+      },
+      "cs": {
+        "titre": "JAK FLIRTOVAT\nA NEBÝT\nDOTĚRNÝ."
+      },
+      "sk": {
+        "titre": "AKO FLIRTOVAŤ\nA NEBYŤ\nDOTIERNY."
+      },
+      "es": {
+        "titre": "CÓMO COQUETEAR\nSIN INCOMODAR."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Be curious, not clever.",
+        "paragraphes": [
+          "Ask a second question\nabout her answer.",
+          "Interest is the best compliment."
+        ]
+      },
+      "el": {
+        "titre": "Να είσαι περίεργος, όχι έξυπνος.",
+        "paragraphes": [
+          "Κάνε μια δεύτερη ερώτηση πάνω στην απάντησή της.",
+          "Το ενδιαφέρον είναι το καλύτερο κομπλιμέντο."
+        ]
+      },
+      "es-419": {
+        "titre": "Sé curioso, no ingenioso.",
+        "paragraphes": [
+          "Haz una segunda pregunta sobre su respuesta.",
+          "El interés es el mejor cumplido."
+        ]
+      },
+      "it": {
+        "titre": "Sii curioso, non brillante.",
+        "paragraphes": [
+          "Fai una seconda domanda sulla sua risposta.",
+          "L'interesse è il miglior complimento."
+        ]
+      },
+      "hu": {
+        "titre": "Légy kíváncsi, ne okos.",
+        "paragraphes": [
+          "Kérdezz rá még egyszer a válaszára.",
+          "Az érdeklődés a legjobb bók."
+        ]
+      },
+      "sr": {
+        "titre": "Budi radoznao, ne pametan.",
+        "paragraphes": [
+          "Postavi drugo pitanje o njenom odgovoru.",
+          "Interesovanje je najbolji kompliment."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Seja curioso, não espertinho.",
+        "paragraphes": [
+          "Faça uma segunda pergunta sobre a resposta dela.",
+          "Interesse é o melhor elogio."
+        ]
+      },
+      "ro": {
+        "titre": "Fii curios, nu isteț.",
+        "paragraphes": [
+          "Pune o a doua întrebare despre răspunsul ei.",
+          "Interesul e cel mai bun compliment."
+        ]
+      },
+      "de": {
+        "titre": "Sei neugierig, nicht schlagfertig.",
+        "paragraphes": [
+          "Stell eine zweite Frage zu ihrer Antwort.",
+          "Interesse ist das beste Kompliment."
+        ]
+      },
+      "tr": {
+        "titre": "Zeki değil, meraklı ol.",
+        "paragraphes": [
+          "Cevabı üzerine ikinci bir soru sor.",
+          "İlgi en iyi iltifattır."
+        ]
+      },
+      "lv": {
+        "titre": "Esi ziņkārīgs, nevis asprātīgs.",
+        "paragraphes": [
+          "Uzdod otru jautājumu par viņas atbildi.",
+          "Interese ir labākais kompliments."
+        ]
+      },
+      "cs": {
+        "titre": "Buď zvědavý, ne chytrý.",
+        "paragraphes": [
+          "Zeptej se ještě jednou na její odpověď.",
+          "Zájem je nejlepší kompliment."
+        ]
+      },
+      "sk": {
+        "titre": "Buď zvedavý, nie múdry.",
+        "paragraphes": [
+          "Opýtaj sa ešte raz na jej odpoveď.",
+          "Záujem je najlepší kompliment."
+        ]
+      },
+      "es": {
+        "titre": "Sé curioso, no ingenioso.",
+        "paragraphes": [
+          "Haz una segunda pregunta sobre su respuesta.",
+          "El interés es el mejor cumplido."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Hold eye contact, then smile.",
+        "paragraphes": [
+          "Not a stare. A moment.",
+          "Then look away like it's nothing."
+        ]
+      },
+      "el": {
+        "titre": "Κράτα το βλέμμα, μετά χαμογέλα.",
+        "paragraphes": [
+          "Όχι επίμονο κοίταγμα. Μια στιγμή.",
+          "Μετά κοίτα αλλού σαν να μη συμβαίνει τίποτα."
+        ]
+      },
+      "es-419": {
+        "titre": "Sostén la mirada y sonríe.",
+        "paragraphes": [
+          "No es mirarla fijo. Es un momento.",
+          "Luego mira hacia otro lado como si nada."
+        ]
+      },
+      "it": {
+        "titre": "Reggi lo sguardo, poi sorridi.",
+        "paragraphes": [
+          "Non fissarla. Un attimo.",
+          "Poi distogli lo sguardo come se niente fosse."
+        ]
+      },
+      "hu": {
+        "titre": "Nézz a szemébe, aztán mosolyogj.",
+        "paragraphes": [
+          "Nem bámulás. Egy pillanat.",
+          "Aztán nézz el, mintha mi sem történt volna."
+        ]
+      },
+      "sr": {
+        "titre": "Zadrži pogled, pa se nasmeši.",
+        "paragraphes": [
+          "Ne buljenje. Trenutak.",
+          "Onda skreni pogled kao da nije ništa."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Sustente o olhar e sorria.",
+        "paragraphes": [
+          "Não é encarar. É um instante.",
+          "Depois olhe pro lado como se nada fosse."
+        ]
+      },
+      "ro": {
+        "titre": "Ține privirea, apoi zâmbește.",
+        "paragraphes": [
+          "Nu holbat. O clipă.",
+          "Apoi uită-te în altă parte de parcă nimic."
+        ]
+      },
+      "de": {
+        "titre": "Halte Blickkontakt, dann lächle.",
+        "paragraphes": [
+          "Kein Starren. Ein Moment.",
+          "Dann schau weg, als wäre nichts."
+        ]
+      },
+      "tr": {
+        "titre": "Göz temasını tut, sonra gülümse.",
+        "paragraphes": [
+          "Dik dik bakmak değil. Bir an.",
+          "Sonra hiçbir şey olmamış gibi başka yere bak."
+        ]
+      },
+      "lv": {
+        "titre": "Noturi skatienu, tad pasmaidi.",
+        "paragraphes": [
+          "Nevis blenzt. Mirklis.",
+          "Tad paskaties prom, it kā nekas."
+        ]
+      },
+      "cs": {
+        "titre": "Udrž pohled, pak se usměj.",
+        "paragraphes": [
+          "Ne zírání. Okamžik.",
+          "Pak se podívej jinam, jako by nic."
+        ]
+      },
+      "sk": {
+        "titre": "Udrž pohľad, potom sa usmej.",
+        "paragraphes": [
+          "Nie zízanie. Okamih.",
+          "Potom sa pozri inam, akoby nič."
+        ]
+      },
+      "es": {
+        "titre": "Mantén la mirada y sonríe.",
+        "paragraphes": [
+          "No es mirarla fijamente. Es un momento.",
+          "Luego mira hacia otro lado como si nada."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/watteau-mezzetin.jpg",
+      "en": {
+        "titre": "Share a story, not a line.",
+        "avant": [
+          "Watteau's Mezzetin sings a love song.\nBehind him, a statue turns her back.",
+          "Ask her: “Does he have a chance?”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Πες μια ιστορία, όχι ατάκα.",
+        "avant": [
+          "Ο Μετζετέν του Βατό τραγουδά ερωτικό τραγούδι. Πίσω του, ένα άγαλμα του γυρίζει την πλάτη. Ρώτα τη: «Έχει ελπίδες;»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuenta una historia, no una frase.",
+        "avant": [
+          "El Mezzetin de Watteau canta una canción de amor. Detrás, una estatua le da la espalda. Pregúntale: “¿Tiene alguna oportunidad?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Racconta una storia, non una frase fatta.",
+        "avant": [
+          "Il Mezzettino di Watteau canta una canzone d'amore. Dietro di lui, una statua gli volta le spalle. Chiedile: “Secondo te ha speranze?”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Történetet mesélj, ne dumát.",
+        "avant": [
+          "Watteau Mezzetinje szerelmes dalt énekel. Mögötte egy szobor hátat fordít neki. Kérdezd meg: „Szerinted van esélye?”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Ispričaj priču, ne frazu.",
+        "avant": [
+          "Vatoov Mecetin peva ljubavnu pesmu. Iza njega mu statua okreće leđa. Pitaj je: „Ima li šanse?”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Conte uma história, não uma cantada.",
+        "avant": [
+          "O Mezzetin de Watteau canta uma canção de amor. Atrás dele, uma estátua vira as costas. Pergunte: “Será que ele tem chance?”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "ro": {
+        "titre": "Spune o poveste, nu o replică.",
+        "avant": [
+          "Mezzetin al lui Watteau cântă un cântec de dragoste. În spatele lui, o statuie îi întoarce spatele. Întreab-o: „Crezi că are vreo șansă?”"
+        ],
+        "apres": [
+          "Învăț un tablou pe zi pe Artura, așa că am mereu o poveste pregătită."
+        ]
+      },
+      "de": {
+        "titre": "Erzähl eine Geschichte, keinen Spruch.",
+        "avant": [
+          "Watteaus Mezzetin singt ein Liebeslied. Hinter ihm dreht ihm eine Statue den Rücken zu. Frag sie: „Hat er eine Chance?“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "tr": {
+        "titre": "Laf atma, hikâye anlat.",
+        "avant": [
+          "Watteau'nun Mezzetin'i bir aşk şarkısı söylüyor. Arkasında bir heykel ona sırtını dönmüş. Ona sor: “Sence şansı var mı?”"
+        ],
+        "apres": [
+          "Artura'da her gün bir tablo öğreniyorum, böylece hep anlatacak bir hikâyem oluyor."
+        ]
+      },
+      "lv": {
+        "titre": "Pastāsti stāstu, nevis frāzi.",
+        "avant": [
+          "Vatō Mecetēns dzied mīlas dziesmu. Aiz viņa statuja pagriezusi muguru. Pajautā: „Vai viņam ir izredzes?”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "cs": {
+        "titre": "Vyprávěj příběh, ne hlášku.",
+        "avant": [
+          "Watteauův Mezzetin zpívá milostnou píseň. Za ním se k němu socha otáčí zády. Zeptej se: „Má podle tebe šanci?“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "sk": {
+        "titre": "Rozprávaj príbeh, nie hlášku.",
+        "avant": [
+          "Watteauov Mezzetin spieva ľúbostnú pieseň. Za ním sa k nemu socha otáča chrbtom. Opýtaj sa: „Má podľa teba šancu?“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Cuenta una historia, no una frase.",
+        "avant": [
+          "El Mezzetin de Watteau canta una canción de amor. Detrás, una estatua le da la espalda. Pregúntale: “¿Tiene alguna oportunidad?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Respect a no the first time.",
+        "paragraphes": [
+          "No pushing, no second try.",
+          "That's what makes you safe\nto flirt with."
+        ]
+      },
+      "el": {
+        "titre": "Σεβάσου το «όχι» από την πρώτη φορά.",
+        "paragraphes": [
+          "Χωρίς πίεση, χωρίς δεύτερη προσπάθεια.",
+          "Αυτό σε κάνει ασφαλή για φλερτ."
+        ]
+      },
+      "es-419": {
+        "titre": "Respeta un no a la primera.",
+        "paragraphes": [
+          "Sin insistir, sin segundo intento.",
+          "Eso te hace alguien seguro para coquetear."
+        ]
+      },
+      "it": {
+        "titre": "Rispetta un no la prima volta.",
+        "paragraphes": [
+          "Niente insistenze, niente secondo tentativo.",
+          "È questo che ti rende sicuro con cui flirtare."
+        ]
+      },
+      "hu": {
+        "titre": "Tartsd tiszteletben az első nemet.",
+        "paragraphes": [
+          "Semmi erőltetés, semmi második próba.",
+          "Ettől lesz veled biztonságos flörtölni."
+        ]
+      },
+      "sr": {
+        "titre": "Poštuj ne iz prve.",
+        "paragraphes": [
+          "Bez navaljivanja, bez drugog pokušaja.",
+          "Zbog toga je s tobom sigurno flertovati."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Respeite o não de primeira.",
+        "paragraphes": [
+          "Sem insistir, sem segunda tentativa.",
+          "É isso que faz você alguém seguro pra flertar."
+        ]
+      },
+      "ro": {
+        "titre": "Respectă un nu de prima dată.",
+        "paragraphes": [
+          "Fără insistențe, fără a doua încercare.",
+          "Asta te face cineva sigur cu care să flirtezi."
+        ]
+      },
+      "de": {
+        "titre": "Akzeptier ein Nein beim ersten Mal.",
+        "paragraphes": [
+          "Kein Drängen, kein zweiter Versuch.",
+          "Genau das macht dich sicher zum Flirten."
+        ]
+      },
+      "tr": {
+        "titre": "Bir hayırı ilk seferde kabul et.",
+        "paragraphes": [
+          "Israr yok, ikinci deneme yok.",
+          "Seninle flörtü güvenli yapan bu."
+        ]
+      },
+      "lv": {
+        "titre": "Cieni „nē” jau pirmajā reizē.",
+        "paragraphes": [
+          "Bez uzstāšanās, bez otra mēģinājuma.",
+          "Tieši tas padara flirtu ar tevi drošu."
+        ]
+      },
+      "cs": {
+        "titre": "Respektuj ne hned napoprvé.",
+        "paragraphes": [
+          "Žádné naléhání, žádný druhý pokus.",
+          "Právě díky tomu je s tebou bezpečné flirtovat."
+        ]
+      },
+      "sk": {
+        "titre": "Rešpektuj nie hneď napoprvýkrát.",
+        "paragraphes": [
+          "Žiadne naliehanie, žiadny druhý pokus.",
+          "Práve vďaka tomu je s tebou bezpečné flirtovať."
+        ]
+      },
+      "es": {
+        "titre": "Respeta un no a la primera.",
+        "paragraphes": [
+          "Sin insistir, sin segundo intento.",
+          "Eso te hace alguien seguro para coquetear."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Tease the moment, not her.",
+        "paragraphes": [
+          "Joke about the slow barista,\nnot about her outfit."
+        ]
+      },
+      "el": {
+        "titre": "Πείραξε τη στιγμή, όχι εκείνη.",
+        "paragraphes": [
+          "Αστειέψου με τον αργό μπαρίστα, όχι με το ντύσιμό της."
+        ]
+      },
+      "es-419": {
+        "titre": "Bromea con el momento, no con ella.",
+        "paragraphes": [
+          "Bromea sobre el barista lento, no sobre su ropa."
+        ]
+      },
+      "it": {
+        "titre": "Scherza sul momento, non su di lei.",
+        "paragraphes": [
+          "Scherza sul barista lento, non sul suo outfit."
+        ]
+      },
+      "hu": {
+        "titre": "A helyzetet ugrasd, ne őt.",
+        "paragraphes": [
+          "A lassú baristán viccelődj, ne a ruháján."
+        ]
+      },
+      "sr": {
+        "titre": "Šali se na račun trenutka, ne nje.",
+        "paragraphes": [
+          "Šali se na sporog baristu, ne na njenu odeću."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Brinque com o momento, não com ela.",
+        "paragraphes": [
+          "Brinque com o barista lento, não com a roupa dela."
+        ]
+      },
+      "ro": {
+        "titre": "Glumește pe seama momentului, nu a ei.",
+        "paragraphes": [
+          "Glumește despre baristul încet, nu despre ținuta ei."
+        ]
+      },
+      "de": {
+        "titre": "Zieh den Moment auf, nicht sie.",
+        "paragraphes": [
+          "Witzel über den langsamen Barista, nicht über ihr Outfit."
+        ]
+      },
+      "tr": {
+        "titre": "Anla dalga geç, onunla değil.",
+        "paragraphes": [
+          "Yavaş baristayla şakalaş, kıyafetiyle değil."
+        ]
+      },
+      "lv": {
+        "titre": "Joko par brīdi, ne par viņu.",
+        "paragraphes": [
+          "Joko par lēno baristu, nevis par viņas apģērbu."
+        ]
+      },
+      "cs": {
+        "titre": "Dělej si legraci z chvíle, ne z ní.",
+        "paragraphes": [
+          "Vtipkuj o pomalém baristovi, ne o jejím oblečení."
+        ]
+      },
+      "sk": {
+        "titre": "Rob si srandu z chvíle, nie z nej.",
+        "paragraphes": [
+          "Vtipkuj o pomalom baristovi, nie o jej oblečení."
+        ]
+      },
+      "es": {
+        "titre": "Bromea con el momento, no con ella.",
+        "paragraphes": [
+          "Bromea sobre el camarero lento, no sobre su ropa."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Good flirting leaves her more\ncomfortable, not less.",
+          "**A boy performs.**\n**A man pays attention.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το καλό φλερτ την κάνει να νιώθει πιο άνετα, όχι λιγότερο.",
+          "**Το αγόρι κάνει σόου.**\n**Ο άντρας δίνει προσοχή.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Coquetear bien la hace sentir más cómoda, no menos.",
+          "**Un niño actúa.**\n**Un hombre presta atención.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Flirtare bene la mette più a suo agio, non meno.",
+          "**Un ragazzino recita.**\n**Un uomo presta attenzione.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A jó flörttől jobban érzi magát, nem kevésbé.",
+          "**A kisfiú szerepel.**\n**A férfi figyel.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Dobar flert je opušta, a ne obrnuto.",
+          "**Dečak glumi.**\n**Muškarac obraća pažnju.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Um bom flerte deixa ela mais à vontade, não menos.",
+          "**O garoto se exibe.**\n**O homem presta atenção.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Un flirt bun o face să se simtă mai în largul ei, nu mai puțin.",
+          "**Băiatul joacă teatru.**\n**Bărbatul e atent.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Gutes Flirten lässt sie sich wohler fühlen, nicht weniger.",
+          "**Ein Junge spielt eine Show.**\n**Ein Mann hört zu.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "İyi flört onu daha rahat hissettirir, daha az değil.",
+          "**Çocuk gösteri yapar.**\n**Adam dikkat eder.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Labs flirts liek viņai justies brīvāk, nevis otrādi.",
+          "**Puika izrādās.**\n**Vīrietis ir uzmanīgs.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Dobrý flirt jí dodá klid, ne naopak.",
+          "**Kluk předvádí show.**\n**Chlap dává pozor.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Dobrý flirt jej dodá pokoj, nie naopak.",
+          "**Chlapec predvádza šou.**\n**Muž dáva pozor.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Coquetear bien la hace sentir más cómoda, no menos.",
+          "**Un niño actúa.**\n**Un hombre presta atención.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

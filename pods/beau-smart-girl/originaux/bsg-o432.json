@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o432",
+  "type_bleo": "full_test",
+  "titre": "comment je prépare mes oraux grâce à ma culture générale #oral #etudes #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Aucun fait daté. Angle : études, culture comme avantage. Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3d28377f",
+      "texte_overlay": "comment je prépare mes oraux\ngrâce à ma culture générale",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "648e0057",
+      "texte_overlay": "1. un exemple concret par idée\n\nun livre, un événement,\nune œuvre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "aef28519",
+      "texte_overlay": "2. une citation bien choisie\n\nune seule,\nau bon moment.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "bf442d96",
+      "texte_overlay": "3. un plan simple\n\ndeux parties,\ntrois exemples.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "37498c9e",
+      "texte_overlay": "4. une répétition à voix haute\n\ndevant le miroir,\nchronomètre en main.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "5b0b12a6",
+      "texte_overlay": "5. des exemples qui sortent du lot\n\navant, je donnais les mêmes exemples que tout le monde.\nmaintenant, j'apprends un truc sur le monde chaque matin. et mes oraux se démarquent.",
+      "texte_sophia": "5. des exemples qui sortent du lot\n\navant, je donnais les mêmes exemples que tout le monde.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et mes oraux se démarquent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "ac154c16",
+      "texte_overlay": "tu as un oral bientôt ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

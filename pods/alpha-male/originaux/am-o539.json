@@ -1,0 +1,54 @@
+{
+ "source_id": "am-o539",
+ "type_bleo": "full_test",
+ "titre": "How to pick a bottle of whisky as a gift #men #whisky #gifts #christmas #holidays",
+ "musique_titre": "angels",
+ "musique_url": "https://www.tiktok.com/music/angels-7439542776280451089",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Full test du jour (1 sur 10, jauge : 10 sur 34 ; thèmes de saison). Accroche jamais faite chez nous : aucun « whisky » dans donnees/label.json. reference_url : slides du deck de référence 7609286012627373334, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "e6ffb547",
+   "texte_overlay": "How to pick a bottle of whisky\nas a gift",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "4899dfa8",
+   "texte_overlay": "1. Ask what they already drink",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "e3916e2d",
+   "texte_overlay": "2. Single malt for the curious, blend for mixing",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4dd13282",
+   "texte_overlay": "3. 12 years is a safe sweet spot",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "0a494d52",
+   "texte_overlay": "4. Skip the novelty bottles",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "15415d6d",
+   "texte_overlay": "5. Add a short handwritten note",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "a068c914",
+   "texte_overlay": "6. Know the story of the region\n\nA man who knows what he's giving is taken seriously.",
+   "texte_sophia": "6. Know the story of the region\n\nI read up on the Sophia app.\nPeople take that seriously.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/7.jpg"
+  }
+ ]
+}

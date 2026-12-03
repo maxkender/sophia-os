@@ -1,0 +1,26 @@
+{
+  "name": "pod-corpse",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 55 — remakes de @corpseprize (listes d'activités créatives en collages sur fond blanc cassé : « fun journaling prompts to enhance your creativity ») pour Sophia ET Artura, au palier 1 (7 langues) : SES slides et ses images au pixel près, ses textes effacés et réécrits dans chaque langue ; une slide d'appli au milieu, le logo de Sophia dans le deck Sophia, celui d'Artura dans la variante Artura, à la même position.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts",
+    "oeuvre": "NODE_USE_ENV_PROXY=1 node atelier/cli-oeuvre.ts"
+  }
+}

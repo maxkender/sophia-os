@@ -11,7 +11,8 @@
   "sl": "majhni hobiji, zaradi katerih ti ni nikoli dolgčas",
   "de": "kleine hobbys, mit denen dir nie langweilig wird",
   "sk": "malé hobby, vďaka ktorým sa nikdy nenudíš",
-  "sv": "små hobbys som gör att du aldrig blir uttråkad"
+  "sv": "små hobbys som gör att du aldrig blir uttråkad",
+  "hu": "apró hobbik, amikkel soha nem unatkozol"
  },
  "legendes": {
   "en": "the small ones are the ones you actually keep. save one for this weekend <3 #girlblogger #selfimprovement #hobbies #learning #booktok",
@@ -24,7 +25,8 @@
   "sl": "majhni so tisti, ki jih res obdržiš. shrani enega za ta vikend <3 #girlblogger #osebnirazvoj #hobiji #učenje #booktok",
   "de": "die kleinen sind die, die man wirklich behält. speicher dir eins fürs wochenende <3 #girlblogger #selbstverbesserung #hobbys #lernen #booktokdeutschland",
   "sk": "tie malé sú tie, ktoré si naozaj udržíš. ulož si jedno na tento víkend <3 #girlblogger #osobnyrozvoj #hobby #ucenie #booktok",
-  "sv": "de små är de man faktiskt håller fast vid. spara en till helgen <3 #girlblogger #självutveckling #hobbys #lärande #booktoksverige"
+  "sv": "de små är de man faktiskt håller fast vid. spara en till helgen <3 #girlblogger #självutveckling #hobbys #lärande #booktoksverige",
+  "hu": "az apróakat tartod meg igazán. ments el egyet erre a hétvégére <3 #girlblogger #önfejlesztés #hobbik #tanulás #booktok"
  },
  "musique": {
   "titre": "Float in a Waking Dream",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "små hobbys som gör\natt du aldrig\nblir uttråkad"
+   },
+   "hu": {
+    "titre": "apró hobbik,\namikkel soha\nnem unatkozol"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Lär dig de tio huvudtyperna av moln: cumulus, cirrus, stratus och de andra. titta upp varje gång du är ute och namnge ett.",
      "Himlen blir något du kan läsa, och du börjar förutse regnet"
+    ]
+   },
+   "hu": {
+    "titre": "1. a felhők nevei",
+    "paragraphes": [
+     "Tanuld meg a tíz fő felhőtípust: gomolyfelhő, pehelyfelhő, rétegfelhő és a többi. valahányszor kint vagy, nézz fel és nevezz meg egyet.",
+     "Az égbolt olvashatóvá válik, és elkezded megjósolni az esőt"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Sätt dig framför en gammal byggnad med ett litet block och teckna bara fönstren. ta sedan reda på när den byggdes.",
      "Du börjar se stilar överallt, gotik, barock, art déco, och din stad blir ett museum"
     ]
+   },
+   "hu": {
+    "titre": "2. régi épületek rajzolása",
+    "paragraphes": [
+     "Ülj le egy régi épület elé egy kis füzettel, és csak az ablakait rajzold le. aztán nézz utána, mikor épült.",
+     "Mindenhol észreveszed a stílusokat, gótika, barokk, art deco, és a városod múzeummá válik"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, naturvetenskap, och ett litet quiz efteråt.",
      "Tio minuter i sängen, och jag vaknar med något nytt i huvudet"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke lefekvés előtt",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, tudomány, a végén egy kis kvízzel.",
+     "Tíz perc az ágyban, és valami új gondolattal ébredek"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Köp vykortet med den tavla du gillade mest på varje museum. skriv på baksidan en sak du lärde dig om den.",
      "Efter ett år har du ett eget litet museum, med alla historier på baksidan"
     ]
+   },
+   "hu": {
+    "titre": "4. képeslap minden múzeumból",
+    "paragraphes": [
+     "Minden múzeumban vedd meg annak a festménynek a képeslapját, ami a legjobban tetszett. a hátuljára írj egy dolgot, amit megtudtál róla.",
+     "Egy év után saját kis múzeumod lesz, a hátulján az összes történettel"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Varje gång du köper blommor, lär dig vad de heter och var de kommer ifrån. tulpanerna kom till nederländerna från osmanska riket.",
      "Varje bukett kommer med en historia, och varje promenad förbi en trädgård också"
     ]
+   },
+   "hu": {
+    "titre": "5. a virágok nevei",
+    "paragraphes": [
+     "Valahányszor virágot veszel, tanuld meg a nevüket, és hogy honnan származnak. a tulipán az oszmán birodalomból jutott hollandiába.",
+     "Minden csokorhoz jár egy történet, és minden kert melletti sétához is"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

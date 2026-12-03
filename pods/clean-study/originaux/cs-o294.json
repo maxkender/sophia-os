@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o294",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "58b3743e-abb6-45bc-ac94-b3c256eb0212",
+  "titre": "no friends at school? what actually helped me (honest advice) #studytok #school #highschool",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [
+    "58b3743e-abb6-45bc-ac94-b3c256eb0212"
+  ],
+  "notes": "Déclinaison G2 de 58b3743e (génération 1, issu de notre cs-o181), ligne 2 de la boîte, 1re déclinaison de la famille. Accroche reformulée (même promesse, autres mots). Conseils neufs, aucun du parent ni de cs-o162, cs-o181, cs-o191. On garde la fin rassurante (un adulte de confiance). Angle par défaut : l'élève qui comprend les références. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "d621bc4b",
+      "texte_overlay": "𐐪 𐑂 no friends at school?\nwhat actually helped me (honest advice) 𐐪 𐑂",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ffa5a07a",
+      "texte_overlay": "1) arrive a few minutes early\nthe calm before class is the easiest time to talk.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "7fc5ccc2",
+      "texte_overlay": "2) ask people about themselves\n\"what are you reading?\" works every time.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "db830350",
+      "texte_overlay": "3) know a little about everything\nthe one who gets the references always has something to say.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg",
+      "texte_sophia": "3) know a little about everything\na few minutes a day on a micro-learning app like the Sophia app.\nthe one who gets the references always has something to say."
+    },
+    {
+      "position": 5,
+      "media_id": "cfc79a56",
+      "texte_overlay": "4) join one activity you actually like\nchoir, chess, volunteering. people come with it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "33294b1c",
+      "texte_overlay": "5) be your own good company\nwalks, music, a good book. you're not waiting for anyone.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "695b093c",
+      "texte_overlay": "and if it feels heavy, talk to an adult you trust.\nyou don't have to carry it alone.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

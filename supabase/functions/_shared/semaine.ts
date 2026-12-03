@@ -95,11 +95,15 @@ export function jeudiRecrueDu(
  */
 export function ceQuiManqueRecrue(
   etats: EtatAccueil[],
-  o: { url: string; handle: string | null; warmupClique?: boolean },
+  o: { url: string; handle: string | null; warmupClique?: boolean; tiktokExiste?: boolean | null },
 ): string | null {
   const e = etats.find((x) => !x.fait);
   if (!e) return null;
   if (e.etape === "connexion") return `log in to your dashboard (${o.url})`;
+  // 2/12 : compte TikTok inconnu (relevé illisible) : jamais « create your TikTok account » (il l'a peut-être créé).
+  if (e.etape === "tiktok" && !o.warmupClique && o.tiktokExiste !== undefined && o.tiktokExiste !== false) {
+    return 'click "Start warmup" on your dashboard, then follow 5 accounts';
+  }
   const handle = o.handle ? o.handle.replace(/^@/, "") : null;
   // Start warmup cliqué mais @ introuvable : jamais « create your account », on demande le bon @.
   if (e.etape === "tiktok" && o.warmupClique) {

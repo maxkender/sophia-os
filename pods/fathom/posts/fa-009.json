@@ -12,7 +12,21 @@
   "it": "10/10 abilità da imparare in una settimana.",
   "es-419": "10/10 habilidades para aprender en una semana.",
   "fr": "10/10 compétences à apprendre en une semaine.",
-  "es": "10/10 habilidades que puedes aprender en una semana."
+  "es": "10/10 habilidades que puedes aprender en una semana.",
+  "cs": "10/10 dovedností, které se naučíš za týden.",
+  "et": "10/10 oskust, mida saad nädalaga selgeks.",
+  "fi": "10/10 taitoa, jotka opit viikossa.",
+  "hr": "10/10 vještina koje možeš naučiti za tjedan dana.",
+  "hu": "10/10 készség, amit egy hét alatt megtanulhatsz.",
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per savaitę.",
+  "nl": "10/10 skills die je in een week leert.",
+  "no": "10/10 ferdigheter du kan lære på en uke.",
+  "pl": "10/10 umiejętności, których nauczysz się w tydzień.",
+  "ro": "10/10 abilități pe care le înveți într-o săptămână.",
+  "sl": "10/10 veščin, ki se jih naučiš v enem tednu.",
+  "sr": "10/10 veština koje možeš naučiti za nedelju dana.",
+  "sv": "10/10 färdigheter du kan lära dig på en vecka.",
+  "tr": "Bir haftada öğrenebileceğin 10/10 beceri."
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Week. #skills #learnontiktok #selfimprovement",
@@ -21,13 +35,27 @@
   "it": "10/10 abilità da imparare in una settimana. #imparacontiktok #crescitapersonale #abilità",
   "es-419": "10/10 habilidades para aprender en una semana. #aprendeentiktok #desarrollopersonal #habilidades",
   "fr": "10/10 compétences à apprendre en une semaine. #apprendresurtiktok #développementpersonnel #compétences",
-  "es": "10/10 habilidades que puedes aprender en una semana. #aprendeentiktok #desarrollopersonal #habilidades"
+  "es": "10/10 habilidades que puedes aprender en una semana. #aprendeentiktok #desarrollopersonal #habilidades",
+  "cs": "10/10 dovedností, které se naučíš za týden. #dovednosti #seberozvoj #vzdělávání",
+  "et": "10/10 oskust, mida saad nädalaga selgeks. #oskused #eneseareng #õppimine",
+  "fi": "10/10 taitoa, jotka opit viikossa. #taidot #itsensäkehittäminen #oppiminen",
+  "hr": "10/10 vještina koje možeš naučiti za tjedan dana. #vještine #osobnirazvoj #učenje",
+  "hu": "10/10 készség, amit egy hét alatt megtanulhatsz. #készségek #önfejlesztés #tanulás",
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per savaitę. #įgūdžiai #saviugda #mokymasis",
+  "nl": "10/10 skills die je in een week leert. #skills #zelfontwikkeling #leren",
+  "no": "10/10 ferdigheter du kan lære på en uke. #ferdigheter #selvutvikling #læring",
+  "pl": "10/10 umiejętności, których nauczysz się w tydzień. #umiejętności #rozwójosobisty #nauka",
+  "ro": "10/10 abilități pe care le înveți într-o săptămână. #abilități #dezvoltarepersonală #învățare",
+  "sl": "10/10 veščin, ki se jih naučiš v enem tednu. #veščine #osebnarast #učenje",
+  "sr": "10/10 veština koje možeš naučiti za nedelju dana. #veštine #ličnirazvoj #učenje",
+  "sv": "10/10 färdigheter du kan lära dig på en vecka. #färdigheter #självutveckling #lärande",
+  "tr": "Bir haftada öğrenebileceğin 10/10 beceri. #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7636068211729599264"
  },
- "notes": "cta C (« what I open / instead of scrolling. », 1re personne, 2e position). Sophia en carte d'appli à l'étape 2 « LEARN RANDOM FACTS ». Pas d'UnSwipe. Son « CHANGE YOUR VOCAL TONE » tombe (déjà la voix dans fa-007). en, de et pt (Portugal), vidéos natives par langue.",
+ "notes": "cta C (« what I open / instead of scrolling. », 1re personne, 2e position). Sophia en carte d'appli à l'étape 2 « LEARN RANDOM FACTS ». Pas d'UnSwipe. Son « CHANGE YOUR VOCAL TONE » tombe (déjà la voix dans fa-007). en, de et pt (Portugal), vidéos natives par langue. 03/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr (règle du 02/12) ; vidéos natives sauf, en anglais : cs électronique; et électronique, dessin; fi dessin; hr boussole, électronique; lt dessin; no électronique, dessin; ro dessin; sl boussole, origami, électronique, dessin; sr électronique, dessin.",
  "slides": [
   {
    "type": "couverture",
@@ -126,6 +154,174 @@
        "bronze": true
       }
      ]
+    ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "DOVEDNOSTÍ, KTERÉ SE",
+     "NAUČÍŠ ZA TÝDEN."
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "OSKUST, MIDA SAAD",
+     "NÄDALAGA SELGEKS."
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "TAITOA, JOTKA OPIT",
+     "VIIKOSSA."
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VJEŠTINA KOJE MOŽEŠ",
+     "NAUČITI ZA TJEDAN DANA."
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "KÉSZSÉG, AMIT EGY HÉT",
+     "ALATT MEGTANULHATSZ."
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ĮGŪDŽIŲ, KURIUOS",
+     "IŠMOKSI PER SAVAITĘ."
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS DIE JE IN",
+     "EEN WEEK LEERT."
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FERDIGHETER DU KAN",
+     "LÆRE PÅ EN UKE."
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "UMIEJĘTNOŚCI, KTÓRYCH",
+     "NAUCZYSZ SIĘ W TYDZIEŃ."
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ABILITĂȚI PE CARE LE",
+     "ÎNVEȚI ÎNTR-O SĂPTĂMÂNĂ."
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠČIN, KI SE JIH",
+     "NAUČIŠ V ENEM TEDNU."
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠTINA KOJE MOŽEŠ",
+     "NAUČITI ZA NEDELJU DANA."
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FÄRDIGHETER DU KAN",
+     "LÄRA DIG PÅ EN VECKA."
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "BİR HAFTADA",
+     "ÖĞRENEBİLECEĞİN BECERİLER."
     ]
    }
   },
@@ -230,6 +426,202 @@
      "duree": "1:51",
      "avatar": "https://yt3.ggpht.com/2UY78EdDjKStlcJhTNi0M3JPHtoL7bwfUGKS94_38imwBkuE1YkDB1o74Isee9y0tEPqMMkwRdw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE POUŽÍVAT BUZOLU"
+    ],
+    "video": {
+     "id": "QvFdxobz9s8",
+     "titre": "Nastavení azimutu pomocí buzoly",
+     "chaine": "Sporticus",
+     "vues": "30 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k8c4CPq-l3i9LRrzvwqqF_xPw6DFLyFHwfYJDq1Kj_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI KOMPASSI KASUTAMA"
+    ],
+    "video": {
+     "id": "Hbm0-pJhALs",
+     "titre": "Kompass ja kaart",
+     "chaine": "Metslased",
+     "vues": "2,6 tuh vaatamist",
+     "date": "4 aasta eest",
+     "duree": "25:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lw7TAzmThzMe2bUS84qqYFQtdh97p5ICGfYBSPw35EIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI KÄYTTÄMÄÄN KOMPASSIA"
+    ],
+    "video": {
+     "id": "kG6zbc_h5jc",
+     "titre": "Luontoliikunta: Kompassin käyttö",
+     "chaine": "Sporttipankki",
+     "vues": "56 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "1.26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9drGjaX_f0WJ2SNmBWwsJTx5oC0MxgPy3Qt2AuA0SAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI KORISTITI KOMPAS"
+    ],
+    "video": {
+     "id": "0cF0ovA3FtY",
+     "titre": "How to Use a Compass || REI",
+     "chaine": "REI",
+     "vues": "3,5 mil. pregleda",
+     "date": "prije 9 godina",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUHsFlWaQfLNKhYHZLgGcKJi5KSUr85H6SVO7smUbsrng=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ IRÁNYTŰT HASZNÁLNI"
+    ],
+    "video": {
+     "id": "Qaxp2MTGcSY",
+     "titre": "Tájékozódás (5.) ötödik rész, a tájoló (iránytű) használata",
+     "chaine": "Cserkészkedjünk",
+     "vues": "17 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "6:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lg1Ckx_yNT6d713G6ESK__tVWmE3seE8yEOXjEHFTJDw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK NAUDOTIS KOMPASU"
+    ],
+    "video": {
+     "id": "uFxCFHK702Q",
+     "titre": "Kaip naudotis kompasu ir žemėlapiu?",
+     "chaine": "Siauras Kelias",
+     "vues": "5,2 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "04:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRyEKMFDr5yEZmz2YQvNCXwqzjqEAvTvME-un_SzEI4w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER EEN KOMPAS GEBRUIKEN"
+    ],
+    "video": {
+     "id": "ZnU7fwL0MXk",
+     "titre": "Oriënteren van een kaart met een kompas + peilen (schieten) met het kompas.",
+     "chaine": "Scoutstechnieken met Ram",
+     "vues": "3,2K weergaven",
+     "date": "3 jaar geleden",
+     "duree": "14:32",
+     "avatar": "https://yt3.ggpht.com/LGWidz7C5JOU1H1JiuZ_NgYmloCh34vm-IerqqPdF9fA77ZkSN0GLAW8CvABFetgUy8ACkabMA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG Å BRUKE KOMPASS"
+    ],
+    "video": {
+     "id": "TkDoOVtS2GE",
+     "titre": "Hvordan ta ut kompasskurs | Kart og kompass på 1-2-3",
+     "chaine": "DNT ung",
+     "vues": "80k avspillinger",
+     "date": "for 10 år siden",
+     "duree": "0:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l8EvB6y2sAP99iTbluBWfdnmWmZ2eLEra7Cwk3Kny17Y0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ UŻYWAĆ KOMPASU"
+    ],
+    "video": {
+     "id": "hDi_0bQ46ag",
+     "titre": "Jak używać mapy i kompasu - skalnik.pl",
+     "chaine": "Skalnik",
+     "vues": "215 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/wR8zOVvvQ8WvKT5AouWSPq3dE5RorXSqTY4Gh6yEFtAXuEIOewdhq-WWA-PorTUqVn1p_E57QAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ SĂ FOLOSEȘTI BUSOLA"
+    ],
+    "video": {
+     "id": "y5NkxhWXn-Y",
+     "titre": "Busolă | Nord magnetic | Nord geografic | Declinație magnetică 🧭",
+     "chaine": "Ionuț Tudose",
+     "vues": "43 K de vizionări",
+     "date": "acum 10 ani",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/-euIUkfhfEHiz2GNQixlGmK698zvOBjorxbpoDljanABpvX9NrmkbG-XFSAhNzh9I4weLjANGg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE UPORABLJATI KOMPAS"
+    ],
+    "video": {
+     "id": "0cF0ovA3FtY",
+     "titre": "How to Use a Compass || REI",
+     "chaine": "REI",
+     "vues": "3,5 mio. ogledov",
+     "date": "pred 9 leti",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUHsFlWaQfLNKhYHZLgGcKJi5KSUr85H6SVO7smUbsrng=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI DA KORISTIŠ KOMPAS"
+    ],
+    "video": {
+     "id": "YN-iakTXIAc",
+     "titre": "Orijentacija, 1. deo - kompas i pravac kretanja (azimut)",
+     "chaine": "Kosta Marinkovic - Bushcraft",
+     "vues": "27 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "6.49",
+     "avatar": "https://yt3.ggpht.com/cX6JP4168NJVyt9CcFWmuxfLwIH0AnCszmVumx9a0V3PLzttiZE8nAH0F6jo9s3370Ve9NE2y04=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG ANVÄNDA KOMPASS"
+    ],
+    "video": {
+     "id": "SHjSZmmh-I8",
+     "titre": "Hur man använder en kompass",
+     "chaine": "Annaidrott",
+     "vues": "67 303 visningar",
+     "date": "för 11 år sen",
+     "duree": "2:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m-BeUmOt3SoueFTaS4Awd0DdTlVJWjHOt32C3TDPLe0w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "PUSULA KULLANMAYI ÖĞREN"
+    ],
+    "video": {
+     "id": "zdivLnTO8ZI",
+     "titre": "Pusula ile Yön Bulma",
+     "chaine": "LAW of Nature Sports",
+     "vues": "95 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "1:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nj26uwx1BF1up5b5OccHZDP-GVBiZdYtJMT6PMUoQrQV8=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -318,6 +710,174 @@
      "texte": [
       "lo que abro",
       "en vez de hacer scroll."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE ZAJÍMAVOSTI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI HUVITAVAID FAKTE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI HAUSKOJA FAKTOJA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mitä avaan",
+      "selaamisen sijaan."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI ZANIMLJIVE ČINJENICE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umjesto skrolanja."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ ÉRDEKES TÉNYEKET"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "SUŽINOK ĮDOMIŲ FAKTŲ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ką atidarau",
+      "vietoj naršymo."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER LEUKE WEETJES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR MORSOMME FAKTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "POZNAWAJ CIEKAWOSTKI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otwieram",
+      "zamiast scrollowania."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ CURIOZITĂȚI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE ZANIMIVOSTI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kar odprem",
+      "namesto skrolanja."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI ZANIMLJIVE ČINJENICE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umesto skrolovanja."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG KUL FAKTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "İLGİNÇ BİLGİLER ÖĞREN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
      ]
     }
    }
@@ -423,6 +983,202 @@
      "duree": "7:25",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZ8-6Z5EhWGTY_Wo5z5mopp6vN5c1ATWWX3Dx4RZdLtA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE ORIGAMI"
+    ],
+    "video": {
+     "id": "aJG3LW7lCHk",
+     "titre": "Jak složit origami jeřáb (Origami Crane) - Vyrobte si symbol dlouhověkosti",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "17 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "3:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI ORIGAMIT"
+    ],
+    "video": {
+     "id": "-6odh9g2ZBI",
+     "titre": "Origami kurg",
+     "chaine": "kirke",
+     "vues": "87 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ngRB5573lCQQCDbttqKt5LEuTnYqNqtCJm8hBKhROgzctp8kdESRIcRFD2r9DO68HznQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI ORIGAMIA"
+    ],
+    "video": {
+     "id": "61UWpebTW0k",
+     "titre": "Ohje: Kurkiorigami",
+     "chaine": "OrigamiSuomi",
+     "vues": "14 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "14.18",
+     "avatar": "https://yt3.ggpht.com/ZJbG7VLVcCyZTUiFtagihw48kSe-AqZGRc-7TjePSJG9boBw-jN6uuh3bOpnN2npOdOMfONeqw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI ORIGAMI"
+    ],
+    "video": {
+     "id": "l6MuhyHfCQo",
+     "titre": "Kako napraviti Origami Ždral // Origami Ždrala.",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "11 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ ORIGAMIT"
+    ],
+    "video": {
+     "id": "tfC4VFVT2uk",
+     "titre": "Origami daru madár hajtogatás néhány egyszerű lépésben",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "51 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK ORIGAMI"
+    ],
+    "video": {
+     "id": "QMoQtdVG4CM",
+     "titre": "Gervė (origamis)",
+     "chaine": "rovore rovore",
+     "vues": "8,4 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "04:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_niQ-vY-LspNbMSW04avTu9Dm5ekHEUFgTvBq1l8Ya8RCA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER ORIGAMI"
+    ],
+    "video": {
+     "id": "Mk2killzERc",
+     "titre": "DIY Origami - Kraanvogel Vouwen Voor Kinderen - Makkelijk",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "364K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR ORIGAMI"
+    ],
+    "video": {
+     "id": "ersbbrM4dOk",
+     "titre": "Hvordan folder man en trane i papir?? - Origami",
+     "chaine": "Friluftsaktiviteter",
+     "vues": "36k avspillinger",
+     "date": "for 6 år siden",
+     "duree": "8:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kQBs9R1OPx7uTAdYkrctOS0n7ciTb56NlAQjftR1U6uNw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ ORIGAMI"
+    ],
+    "video": {
+     "id": "h-lR3H2qHWc",
+     "titre": "Origami - Żuraw",
+     "chaine": "Vinci",
+     "vues": "567 tys. wyświetleń",
+     "date": "12 lat temu",
+     "duree": "6:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l79072PjdBUDs2ZluMwdO-yHLdrSg9x_v019ZpaEqEyqg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ ORIGAMI"
+    ],
+    "video": {
+     "id": "T41RRchbP08",
+     "titre": "Faceți origami ușor - Cocor",
+     "chaine": "SIKANA Română",
+     "vues": "11 K de vizionări",
+     "date": "acum 6 ani",
+     "duree": "7:53",
+     "avatar": "https://yt3.ggpht.com/HACqt7Gr62GpCSHT3AVroOldaISFH_Y5-7EVRtMCF9-lHp3X1IT2mufiCqLXJMrepxEfQFkp1l0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE ORIGAMIJA"
+    ],
+    "video": {
+     "id": "GC_Szxdqh2Y",
+     "titre": "How To Make a Paper Crane - Origami Crane Easy - Step by Step Tutorial",
+     "chaine": "Easy Paper Origami",
+     "vues": "8,5 mio. ogledov",
+     "date": "pred 5 leti",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGp-GWu8LkHNkzKa6QTz9iOqiFa8wuO_TJ8J1UCAH-MUM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI ORIGAMI"
+    ],
+    "video": {
+     "id": "l6MuhyHfCQo",
+     "titre": "Kako napraviti Origami Ždral // Origami Ždrala.",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "11 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "3.52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG ORIGAMI"
+    ],
+    "video": {
+     "id": "64aoBTHy5kY",
+     "titre": "Lär dig vika en trana -  origami",
+     "chaine": "Världskulturmuseerna",
+     "vues": "47 581 visningar",
+     "date": "för 5 år sen",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/WqyyhDEqb5rWpZs40fU3a0y3n9lUoz3c0xtR8XtORm2GAgxivWO5i532bFcDRtd4qcrplEnbhQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ORİGAMİ ÖĞREN"
+    ],
+    "video": {
+     "id": "eUiR3_1QW-s",
+     "titre": "Origami Turna Kuşu Yapımı Kolay, Kağıttan Kuş Nasıl Yapılır?",
+     "chaine": "Origami Mate",
+     "vues": "168 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "9:09",
+     "avatar": "https://yt3.ggpht.com/i_3vIHPGKFuZtzT_7pCsQDVEyqgWIJ1eHouWSapJkp6Gz24pbKg_R_gnI_31n1O4BqPW6rYH-w=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -526,6 +1282,202 @@
      "duree": "7:39",
      "avatar": "https://yt3.ggpht.com/knA-fjkPlS0_ChgTalTm-fImHApk7NjCrRIRaVi5JpvxAbvX2FPUoMocCXVRdca4vli50cVo9g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE ZÁKLADY ELEKTRONIKY"
+    ],
+    "video": {
+     "id": "uXr4lXYjXuU",
+     "titre": "Basic Electronics For Beginners",
+     "chaine": "The Organic Chemistry Tutor",
+     "vues": "2,8 mil. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "30:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI ELEKTROONIKA ALUSEID"
+    ],
+    "video": {
+     "id": "uXr4lXYjXuU",
+     "titre": "Basic Electronics For Beginners",
+     "chaine": "The Organic Chemistry Tutor",
+     "vues": "2,8 mln vaatamist",
+     "date": "5 aasta eest",
+     "duree": "30:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI ELEKTRONIIKAN PERUSTEET"
+    ],
+    "video": {
+     "id": "bRMYZjafKa4",
+     "titre": "Alkeita elektroniikan peruskomponenteista",
+     "chaine": "Lehtori K Kotro",
+     "vues": "3,1 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "6.27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l7KAjQDC3lZxFHTzEUQwLJbWBwur0uzv9hCJKl--Odbw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI OSNOVE ELEKTRONIKE"
+    ],
+    "video": {
+     "id": "uXr4lXYjXuU",
+     "titre": "Basic Electronics For Beginners",
+     "chaine": "The Organic Chemistry Tutor",
+     "vues": "2,8 mil. pregleda",
+     "date": "prije 5 godina",
+     "duree": "30:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULD MEG AZ ELEKTRONIKA ALAPJAIT"
+    ],
+    "video": {
+     "id": "Iux9xXy5PxY",
+     "titre": "Elektronika Konyhanyelven Első rész.(Feszültség előállítás és a Galvánuborka telep)",
+     "chaine": "EcoPityu",
+     "vues": "56 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "23:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lB7xE1yZ2iPohKtGUmmAum9ecKYK-XgMNsF1aCOEWkAA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK ELEKTRONIKOS PAGRINDŲ"
+    ],
+    "video": {
+     "id": "JeexkYSC2kM",
+     "titre": "Elektronikos pagrindai",
+     "chaine": "Šiaulių Sandoros progimnazija",
+     "vues": "689 peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "04:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m5Yss_3OZKvoTnG2s278nearxHYbzdfmYar5aAMMuf4co=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER BASISELEKTRONICA"
+    ],
+    "video": {
+     "id": "U5LqkpltPRs",
+     "titre": "Schemalezen elektronica... hoe en wat? Lees mee!",
+     "chaine": "Rob Hoevenaars Robs Tech",
+     "vues": "28K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/FRrqWmBDpWMdYCGSke2wznA9ArKLoGNarOWr3jKCrIS_A2eLbzrUp-AgcZQqC3Uj4uXDbtHQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR GRUNNLEGGENDE ELEKTRONIKK"
+    ],
+    "video": {
+     "id": "uXr4lXYjXuU",
+     "titre": "Basic Electronics For Beginners",
+     "chaine": "The Organic Chemistry Tutor",
+     "vues": "2,8 mill. avspillinger",
+     "date": "for 5 år siden",
+     "duree": "30:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ PODSTAW ELEKTRONIKI"
+    ],
+    "video": {
+     "id": "vzCpkWHAKig",
+     "titre": "Zrozumieć Elektronikę: Zacznijmy od podstaw",
+     "chaine": "Piotr Górecki",
+     "vues": "410 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "38:32",
+     "avatar": "https://yt3.ggpht.com/zlgnRgnZGRzQQxoS8j5MguaOU1HFhuFzwVgSmNN_QB595qGUjXx14kGyeKSRcTASRBmNpBZt=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ BAZELE ELECTRONICII"
+    ],
+    "video": {
+     "id": "TR3R_DuLBnc",
+     "titre": "Kit de electronica pentru incepatori - Programarea ledurilor curcubeu",
+     "chaine": "ROBOTescu",
+     "vues": "454 de vizionări",
+     "date": "acum 5 ani",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfQL533Jol7wczeQKovq8B59ERaoio5XFll_bsysPLjg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE OSNOV ELEKTRONIKE"
+    ],
+    "video": {
+     "id": "uXr4lXYjXuU",
+     "titre": "Basic Electronics For Beginners",
+     "chaine": "The Organic Chemistry Tutor",
+     "vues": "2,8 mio. ogledov",
+     "date": "pred 5 leti",
+     "duree": "30:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI OSNOVE ELEKTRONIKE"
+    ],
+    "video": {
+     "id": "uXr4lXYjXuU",
+     "titre": "Basic Electronics For Beginners",
+     "chaine": "The Organic Chemistry Tutor",
+     "vues": "2,8 mil. pregleda",
+     "date": "pre 5 godina",
+     "duree": "30.15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOQikQsmqQS3dG9VBvbJ03Eqqw7NshUvDNorj5UAZL6M0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG GRUNDLÄGGANDE ELEKTRONIK"
+    ],
+    "video": {
+     "id": "Q-BPmnOf8KI",
+     "titre": "Enkel Elektronik För Nybörjare 1",
+     "chaine": "alltidstibbe",
+     "vues": "8 353 visningar",
+     "date": "för 12 år sen",
+     "duree": "5:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIPg_ALKxhDjZTXhf0deVi-aOE35JcWsuv8vRZhi3d3w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "TEMEL ELEKTRONİK ÖĞREN"
+    ],
+    "video": {
+     "id": "SoH3zCsASz8",
+     "titre": "20 Dakikada Temel Elektronik...  Gerilim, Akım, Direnç, Kondansatör, Bobin, Diyot, Transistör",
+     "chaine": "Hasan Kaya",
+     "vues": "1 Mn görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "20:52",
+     "avatar": "https://yt3.ggpht.com/WJ3Ljj3eBdSdOj7xRAdHpbwcc2IUqUZW4hduLSLC_x4OR_jnhm7UzKPm3-XWQOr9IhGuvq3W=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -628,6 +1580,202 @@
      "date": "hace 3 años",
      "duree": "26:02",
      "avatar": "https://yt3.ggpht.com/266tAyMbCkh7oNrrwYNWtkjWNsNsTvYxMAwMpdUAH7hESLpBFqWdJtYfcMP61TMZ0s_O_Wu-7g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE KRESLIT"
+    ],
+    "video": {
+     "id": "rjRkDt19tFg",
+     "titre": "SKICÁŘ - Základy kresby 01 - Jak nakreslit cokoliv...hezky od začátku. Jak držet tužku a jak kreslit",
+     "chaine": "Nevzdělanci",
+     "vues": "58 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "32:57",
+     "avatar": "https://yt3.ggpht.com/WKqygxSzmzix3M0lpadsBxt-3scq4YJo4fX0kQZoucXIwJlKIV7945DoWHDL9LJRrINu-Wb7iw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI JOONISTAMA"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mln vaatamist",
+     "date": "3 aasta eest",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI PIIRTÄMÄÄN"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 milj. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "22.52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI CRTATI"
+    ],
+    "video": {
+     "id": "aUCjzsdd_8w",
+     "titre": "Kako sam naucio DOODLE tehniku crtanja za samo jedan dan?",
+     "chaine": "Deny",
+     "vues": "67 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "5:06",
+     "avatar": "https://yt3.ggpht.com/2WfIQLYvEV_yc6OHX1Mc70WlY0TWMgsrK3LXtYZ4B9wc6OW89st-99_dZk9PJ1fua5sKEoFeQQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG RAJZOLNI"
+    ],
+    "video": {
+     "id": "LzmZbx4qat8",
+     "titre": "Gyorstalpaló Kezdő Digitális Rajzosoknak",
+     "chaine": "Palotás Adél",
+     "vues": "238 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "16:02",
+     "avatar": "https://yt3.ggpht.com/5e-sqVzzRTuKKFd_MQzHodBKjO8Ag_DIqqPAFSQ_l3XcCGLHlO7Xchi70Sxw0dyyxQKESbLdgA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK PIEŠTI"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mln. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER TEKENEN"
+    ],
+    "video": {
+     "id": "hf6YYZAGIOE",
+     "titre": "Ik Leerde Realistisch Tekenen Binnen 7 Dagen!",
+     "chaine": "FrankVD",
+     "vues": "1 mln. weergaven",
+     "date": "3 jaar geleden",
+     "duree": "9:16",
+     "avatar": "https://yt3.ggpht.com/QJkt5DnMLzRqX7SWj-kc72dI8UEKVDZx4RY5I5cojt9J4VoMMD60NzAN9ap5HWuHpMxGrxxWBw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG Å TEGNE"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mill. avspillinger",
+     "date": "for 3 år siden",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ RYSOWAĆ"
+    ],
+    "video": {
+     "id": "duQXylVVhMk",
+     "titre": "Jak nauczyć się RYSOWAĆ w miesiąc",
+     "chaine": "Mosak Marcin",
+     "vues": "49 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "11:51",
+     "avatar": "https://yt3.ggpht.com/EUs2U2HKyxWtRCSMm7k2zlSSdU_KfbmfB2hiOZJiA4L6VnSPQSZArDn2ZqHdxxhvvc3nsS7myg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ SĂ DESENEZI"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mil. de vizionări",
+     "date": "acum 3 ani",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE RISATI"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mio. ogledov",
+     "date": "pred 3 leti",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI DA CRTAŠ"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mil. pregleda",
+     "date": "pre 3 godine",
+     "duree": "22.52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG RITA"
+    ],
+    "video": {
+     "id": "ll-HsrajyA8",
+     "titre": "Hur man ritar ett realistiskt öga – Lätt lär dig teckna-video med svenska röstinstruktioner!",
+     "chaine": "Teckna med Elise",
+     "vues": "263 773 visningar",
+     "date": "för 7 år sen",
+     "duree": "13:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m75ULAwo5-hPA59oG922zAjE0dnmwnh2dJw_vef0byEz8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ÇİZİM YAPMAYI ÖĞREN"
+    ],
+    "video": {
+     "id": "JHFiFtSUWlc",
+     "titre": "Sıfırdan Çizmeyi Öğrendim... (acı verici)",
+     "chaine": "Tobi",
+     "vues": "49 B görüntüleme",
+     "date": "4 ay önce",
+     "duree": "8:31",
+     "avatar": "https://yt3.ggpht.com/-DMIhz3pnW_F25ZDixG8x6QqlgYnsjOddWDjM_U8dQ72_N-dJ0KodKk4_5GTMG40fSlBF7h2Sw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -11,7 +11,10 @@
   "hu": "10/10 reggeli szokás, ami tényleg működik, ha adhd-s vagy",
   "it": "10/10 abitudini del mattino che funzionano davvero se hai l'adhd",
   "pt-BR": "10/10 hábitos matinais que funcionam se você tem tdah",
-  "sr": "10/10 jutarnjih navika koje stvarno pomažu ako imaš adhd"
+  "sr": "10/10 jutarnjih navika koje stvarno pomažu ako imaš adhd",
+  "cs": "10/10 ranních návyků, co fakt fungují s adhd",
+  "lv": "10/10 rīta ieradumi, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan sabah alışkanlıkları"
  },
  "legendes": {
   "en": "#adhd #morningroutine #focus #brain #selfimprovement",
@@ -23,7 +26,10 @@
   "hu": "#adhd #reggelirutin #fókusz #agy #önfejlesztés",
   "it": "#adhd #routinemattutina #concentrazione #cervello #crescitapersonale",
   "pt-BR": "#tdah #rotinamatinal #foco #cerebro #autodesenvolvimento",
-  "sr": "#adhd #jutarnjarutina #fokus #mozak #samorazvoj"
+  "sr": "#adhd #jutarnjarutina #fokus #mozak #samorazvoj",
+  "cs": "#adhd #rannirutina #fokus #mozek #seberozvoj",
+  "lv": "#adhd #rītarutīna #fokuss #smadzenes #pašattīstība",
+  "tr": "#dehb #sabahrutini #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +83,18 @@
    "sr": {
     "titre": "10/10 jutarnjih navika koje\nstvarno pomažu ako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 ranních návyků, co\nfakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 rīta ieradumi, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten işe\nyarayan sabah alışkanlıkları",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -164,6 +182,30 @@
      "traje minut, a kad dan počneš nečim urađenim, sledeći zadatak je _lakše_ početi"
     ],
     "chute": "uradi to pre nego što uzmeš telefon"
+   },
+   "cs": {
+    "nom": "ustel si postel",
+    "accroche": "jeden _hotový_ úkol _před osmou_",
+    "colonne": [
+     "zabere to minutu a začít den něčím hotovým ti _usnadní_ začít další úkol"
+    ],
+    "chute": "udělej to, než sáhneš na telefon"
+   },
+   "lv": {
+    "nom": "saklāj gultu",
+    "accroche": "viens _pabeigts_ darbs _pirms 8_",
+    "colonne": [
+     "tas aizņem minūti, un sākt dienu ar paveiktu lietu padara nākamo darbu _vieglāk_ sākamu"
+    ],
+    "chute": "izdari to, pirms pieskaries telefonam"
+   },
+   "tr": {
+    "nom": "yatağını topla",
+    "accroche": "saat _8'den önce_ _bitmiş_ bir iş",
+    "colonne": [
+     "bir dakika sürer ve güne bitmiş bir şeyle başlamak sıradaki işe başlamayı _kolaylaştırır_"
+    ],
+    "chute": "telefonuna dokunmadan önce yap"
    }
   },
   {
@@ -384,6 +426,30 @@
      "jelo bez fida pušta mozak da se polako probudi umesto da dan počne _preopterećen_"
     ],
     "chute": "telefon ostaje u drugoj sobi dok ne završiš"
+   },
+   "cs": {
+    "nom": "snídaně bez telefonu",
+    "accroche": "tvých _prvních_ deset minut zůstane _tvých_",
+    "colonne": [
+     "jídlo bez feedu nechá mozek probouzet se pomalu, místo aby začal den _přetížený_"
+    ],
+    "chute": "telefon zůstane v jiném pokoji, dokud nedojíš"
+   },
+   "lv": {
+    "nom": "brokastis bez telefona",
+    "accroche": "tavas _pirmās_ desmit minūtes paliek _tavas_",
+    "colonne": [
+     "ēšana bez lentas ļauj smadzenēm mosties lēnām, nevis sākt dienu _pārslogotām_"
+    ],
+    "chute": "telefons paliek citā istabā, līdz esi paēdis"
+   },
+   "tr": {
+    "nom": "telefonsuz kahvaltı",
+    "accroche": "_ilk_ on dakikan _senin_ kalır",
+    "colonne": [
+     "akış olmadan yemek, beyninin güne _aşırı yüklenmiş_ başlamak yerine yavaşça uyanmasını sağlar"
+    ],
+    "chute": "bitirene kadar telefon başka odada kalır"
    }
   },
   {
@@ -481,6 +547,33 @@
      "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
     ],
     "chute": "pogledaj je pre nego što otvoriš bilo koju drugu aplikaciju"
+   },
+   "cs": {
+    "nom": "jeden obraz ke kávě",
+    "accroche": "něco _krásného_ před _zprávami_",
+    "colonne": [
+     "obraz a jeho příběh je klidná, nová věc na dívání, zatímco kafe chladne",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "podívej se dřív, než otevřeš jinou aplikaci"
+   },
+   "lv": {
+    "nom": "viena glezna pie kafijas",
+    "accroche": "kaut kas _skaists_ pirms _ziņām_",
+    "colonne": [
+     "glezna un tās stāsts ir mierīga, jauna lieta, ko skatīt, kamēr kafija atdziest",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "paskaties, pirms atver jebkuru citu lietotni"
+   },
+   "tr": {
+    "nom": "kahveyle bir tablo",
+    "accroche": "_haberlerden_ önce _güzel_ bir şey",
+    "colonne": [
+     "bir tablo ve hikayesi, kahven soğurken bakılacak sakin ve yeni bir şey",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "başka bir uygulamayı açmadan önce bak"
    }
   },
   {
@@ -568,6 +661,30 @@
      "jutarnje svetlo i svež vazduh su lak način da se razbudiš pre posla"
     ],
     "chute": "ponesi kafu do prozora ili na terasu"
+   },
+   "cs": {
+    "nom": "10 minut denního světla",
+    "accroche": "jdi ven, _než_ si _sedneš_",
+    "colonne": [
+     "ranní světlo a čerstvý vzduch jsou snadný způsob, jak se cítit vzhůru před prací"
+    ],
+    "chute": "vezmi si kafe k oknu nebo na balkon"
+   },
+   "lv": {
+    "nom": "10 minūtes dienasgaismas",
+    "accroche": "izej ārā, _pirms_ _apsēdies_",
+    "colonne": [
+     "rīta gaisma un svaigs gaiss ir viegls veids justies možam pirms darba"
+    ],
+    "chute": "aiznes kafiju pie loga vai uz balkona"
+   },
+   "tr": {
+    "nom": "10 dakika gün ışığı",
+    "accroche": "_oturmadan_ _önce_ dışarı çık",
+    "colonne": [
+     "sabah ışığı ve temiz hava, iş başlamadan uyanık hissetmenin kolay bir yolu"
+    ],
+    "chute": "kahveni pencereye ya da balkona götür"
    }
   }
  ]

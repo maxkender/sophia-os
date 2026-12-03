@@ -5,6 +5,7 @@
  */
 import { useQuery } from "@tanstack/react-query";
 
+import { invoke } from "@/features/moteur/api";
 import type { MonOnboardingRuul } from "@/features/ruul/api";
 import { supabase } from "@/lib/supabase/client";
 
@@ -154,6 +155,43 @@ export async function lireMonMellow(): Promise<MonMellow | null> {
     companyId: companyId ? String(companyId) : null,
     pays: pays ? pays.toUpperCase() : null,
   };
+}
+
+// --- Le bloc « Get paid » dans la langue du posteur (03/12, comme le bloc Ruul) ---
+
+/**
+ * Les textes du bloc « Get paid » Mellow, traduits par le serveur dans la langue du posteur (ruul-api, action
+ * setup_textes, plateforme "mellow" ; source : supabase/functions/_shared/mellow_setup.ts). Variables : {email}, {ligne}.
+ * « fiscal » : la ligne du numéro fiscal de son pays, traduite (absente hors liste).
+ */
+export interface TextesMellowSetup {
+  excuse: string;
+  titre: string;
+  invitation: string;
+  invitationSansEmail: string;
+  pasDEmail: string;
+  profil: string;
+  fiscalPays: string;
+  carte: string;
+  paie: string;
+  limite: string;
+  probleme: string;
+  ouvrir: string;
+  pret: string;
+  fiscal?: string;
+}
+
+/** null : pas traduit (anglais, langue inconnue, erreur) : le bloc garde les textes du dashboard (EN / FR). */
+export async function lireTextesMellow(): Promise<TextesMellowSetup | null> {
+  try {
+    const r = await invoke<{ ok: boolean; traduit?: boolean; textes?: Partial<TextesMellowSetup> }>("ruul-api", { action: "setup_textes", plateforme: "mellow" });
+    if (!r.ok || !r.traduit || !r.textes) return null;
+    const t = r.textes;
+    const cles: (keyof TextesMellowSetup)[] = ["excuse", "titre", "invitation", "invitationSansEmail", "pasDEmail", "profil", "fiscalPays", "carte", "paie", "limite", "probleme", "ouvrir", "pret"];
+    return cles.every((c) => typeof t[c] === "string" && t[c]!.trim()) ? (t as TextesMellowSetup) : null;
+  } catch {
+    return null;
+  }
 }
 
 // --- La checklist « Before you start » d'un posteur Mellow (données de ruul_mon_onboarding, quel que soit le canal) ---

@@ -583,7 +583,7 @@ export function PosterCalendrierPage() {
       {/* Prompt 27 : « I'll be away » (l'OS note l'absence ; rien ne part, rien n'est mis en pause). */}
       {!debutRuul && <BoutonAbsence />}
 
-      {debutRuul && <BandeauCohorteRuul />}
+      {debutRuul && <BandeauCohorteRuul mellow={estMellow} />}
 
       {/* Prompt 15, point 6b : la carte identité se replie une fois le warm-up fini. */}
       {compte &&

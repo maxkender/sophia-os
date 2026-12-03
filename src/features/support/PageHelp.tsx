@@ -67,7 +67,7 @@ export function PageHelp({ apercu }: { apercu?: ApercuHelp } = {}) {
   const [probleme, setProbleme] = React.useState(Boolean(ruulBloque || mellowBloque));
   // 03/12 : payé par Mellow : « Mellow account » à la place de « Ruul account » (le type Plateforme ne change pas).
   const monMellow = useMonMellow(!apercu && !!userId);
-  const mellow = !apercu && monMellow.data?.canal === "mellow";
+  const mellow = (!apercu && monMellow.data?.canal === "mellow") || apercu?.plateforme === "mellow";
   const initialProbleme = mellowBloque
     ? { categorie: "compte", texte: texteProblemeMellow(mellowBloque) }
     : ruulBloque ? { categorie: "compte", texte: texteProblemeRuul(ruulBloque) } : undefined;

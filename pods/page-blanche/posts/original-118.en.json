@@ -1,0 +1,312 @@
+{
+ "post_id": "original-118",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "texte": "5 cognitive biases quietly [[running your life]]"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(now you'll see them everywhere)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_960b510d.jpg",
+      "boite": [
+       0,
+       0,
+       2496,
+       1664
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "try body doubling"
+     ],
+     "texte": "[[confirmation bias]]"
+    },
+    "T2": {
+     "en": [
+      "work next to someone else, a friend on facetime,",
+      "a library, a café full of people"
+     ],
+     "texte": "you notice what agrees with you and skim past what doesn't, then call it research"
+    },
+    "T3": {
+     "en": [
+      "just having another",
+      "person there makes it",
+      "way easier to start",
+      "and stay on task"
+     ],
+     "texte": "decide a new coworker is rude and [[you'll only remember the rude moments]]"
+    },
+    "T4": {
+     "en": [
+      "it's one of the most",
+      "popular adhd tricks",
+      "for a reason,",
+      "especially when you",
+      "can't make yourself",
+      "start"
+     ],
+     "texte": "to spot it: when something proves you right a little too easily, ask [[what would change your mind]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0c06f4bc.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop checking your phone first thing",
+      "in the morning"
+     ],
+     "texte": "the [[sunk cost fallacy]], aka \"i've come this far\""
+    },
+    "T2": {
+     "en": [
+      "the first thing you see sets the tone, and right",
+      "now it’s notifications and other people’s lives"
+     ],
+     "texte": "you keep going because of what you already put in, not because it's still worth it"
+    },
+    "T3": {
+     "en": [
+      "give yourself the",
+      "first 30 minutes",
+      "without your phone"
+     ],
+     "texte": "sitting through a bad movie [[because you paid for it]]"
+    },
+    "T4": {
+     "en": [
+      "you start the day doing what you chose, instead of",
+      "reacting to whatever your phone throws at you"
+     ],
+     "texte": "to spot it: ask \"if i were starting today, [[would i still choose this?]]\" the time is gone either way"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_c88fae78.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn a second language"
+     ],
+     "texte": "the [[spotlight effect]]"
+    },
+    "T2": {
+     "en": [
+      "hearing someone switch into another language",
+      "is instantly attractive"
+     ],
+     "texte": "you think everyone noticed your stain, your typo, your awkward wave"
+    },
+    "T3": {
+     "en": [
+      "duolingo, shows",
+      "with subtitles,",
+      "talking to people,",
+      "whatever works",
+      "for you"
+     ],
+     "texte": "most people barely noticed. [[they're busy worrying about their own]]"
+    },
+    "T4": {
+     "en": [
+      "and you get to talk to more people, which makes",
+      "you way more interesting"
+     ],
+     "texte": "to spot it: try to recall someone else's awkward moment. [[you can't]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_287e0065.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "learn [[one bias a day]]"
+    },
+    "T2": {
+     "en": [
+      "short form content is",
+      "frying your attention span"
+     ],
+     "texte": "there are dozens, and every one has a name"
+    },
+    "T3": {
+     "en": [
+      "books are proven to make",
+      "you smarter, more",
+      "empathetic and more",
+      "successful"
+     ],
+     "texte": "once you know the name, you start [[catching it in your own head]]"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i",
+      "read for 20 minutes"
+     ],
+     "texte": "today's 5 min on [[the Sophia app]]: why the renaissance started in italy. tomorrow, maybe a bias"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write it down the second you think of it"
+     ],
+     "texte": "the [[availability bias]]"
+    },
+    "T2": {
+     "en": [
+      "a task, an idea, something you need to buy. if you",
+      "don't write it down right away, it's gone in 30",
+      "seconds"
+     ],
+     "texte": "you judge how likely things are by how fast an example comes to mind. one crash on the news and flying feels risky"
+    },
+    "T3": {
+     "en": [
+      "your brain can only hold",
+      "a few things at once."
+     ],
+     "texte": "one scary story [[outweighs a boring fact]]"
+    },
+    "T4": {
+     "en": [
+      "so give it a notebook and",
+      "stop trying to remember",
+      "everything."
+     ],
+     "texte": "to spot it: ask [[\"is this common, or just memorable?\"]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_4e403e23.jpg",
+      "boite": [
+       0,
+       0,
+       2208,
+       1888
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "the [[anchoring effect]]"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "the first number you see bends all your guesses"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "a coffee for 6 feels steep, until the one next to it costs 9. [[now 6 is fine]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "to spot it: pick [[your own number first]]. send this to the friend who [[falls for every sale]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_18e9b6ce.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  }
+ }
+}

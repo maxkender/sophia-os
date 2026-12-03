@@ -1,0 +1,708 @@
+{
+ "id": "pt-042",
+ "titre": {
+  "en": "slow mornings that make you smarter",
+  "fr": "des matins lents qui rendent plus cultivée",
+  "es": "mañanas lentas que te hacen más culta",
+  "es-419": "mañanas lentas que te hacen más culta",
+  "it": "mattine lente che ti rendono più colta",
+  "tr": "seni daha bilgili yapan yavaş sabahlar",
+  "pt-BR": "manhãs lentas que te deixam mais culta",
+  "sl": "počasna jutra, ki te naredijo bolj razgledano",
+  "de": "langsame morgen, die dich klüger machen",
+  "sk": "pomalé rána, vďaka ktorým budeš múdrejšia",
+  "sv": "långsamma morgnar som gör dig klokare",
+  "hu": "lassú reggelek, amiktől okosabb leszel",
+  "sr": "spora jutra koja te čine pametnijom"
+ },
+ "legendes": {
+  "en": "no rush, no phone, just a slow morning and something new. save it <3 #girlblogger #slowmorning #learning #selfimprovement #thatgirl",
+  "fr": "pas de course, pas de téléphone, juste un matin lent et quelque chose de nouveau. enregistre <3 #girlblogger #slowmorning #apprendre #developpementpersonnel #thatgirl",
+  "es": "sin prisa, sin móvil, solo una mañana lenta y algo nuevo. guárdalo <3 #girlblogger #slowmorning #aprender #desarrollopersonal #thatgirl",
+  "es-419": "sin prisa, sin celular, solo una mañana lenta y algo nuevo. guárdalo <3 #girlblogger #slowmorning #aprender #desarrollopersonal #thatgirl",
+  "it": "niente fretta, niente telefono, solo una mattina lenta e qualcosa di nuovo. salvalo <3 #girlblogger #slowmorning #imparare #crescitapersonale #thatgirl",
+  "tr": "acele yok, telefon yok, sadece yavaş bir sabah ve yeni bir şey. kaydet <3 #girlblogger #slowmorning #öğrenmek #kişiselgelişim #thatgirl",
+  "pt-BR": "sem pressa, sem celular, só uma manhã devagar e algo novo. salva <3 #girlblogger #slowmorning #aprender #autodesenvolvimento #thatgirl",
+  "sl": "brez naglice, brez telefona, samo počasno jutro in nekaj novega. shrani si <3 #girlblogger #slowmorning #učenje #osebnirazvoj #thatgirl",
+  "de": "keine eile, kein handy, nur ein langsamer morgen und etwas neues. speicher es dir <3 #girlblogger #slowmorning #lernen #selbstverbesserung #thatgirl",
+  "sk": "žiadny zhon, žiadny mobil, len pomalé ráno a niečo nové. ulož si to <3 #girlblogger #slowmorning #ucenie #osobnyrozvoj #thatgirl",
+  "sv": "ingen stress, ingen mobil, bara en långsam morgon och något nytt. spara den <3 #girlblogger #slowmorning #lärande #självutveckling #thatgirl",
+  "hu": "nincs rohanás, nincs telefon, csak egy lassú reggel és valami új. mentsd el <3 #girlblogger #slowmorning #tanulás #önfejlesztés #thatgirl",
+  "sr": "bez žurbe, bez telefona, samo sporo jutro i nešto novo. sačuvaj <3 #girlblogger #slowmorning #učenje #samorazvoj #thatgirl"
+ },
+ "musique": {
+  "titre": "Contemplation",
+  "url": "https://www.tiktok.com/music/Contemplation-6834268077673154561"
+ },
+ "notes": "Full test (BLEO, 02/12) : accroche neuve chez nous (« slow mornings »), au gabarit des listes d'habitudes de @polytay (famille « things that made me smarter »). Éléments : un tableau avec le petit-déjeuner (L'Abbaye dans une forêt de chênes de Caspar David Friedrich, 1809-1810, vrai) ; une boisson chaude et une page ; Sophia ; un carnet du matin ; des fleurs de saison et leur nom. cta A.",
+ "banque": {
+  "images/banque/abbaye-chenes-friedrich.jpg": "0572dad0-1791-4fa6-9259-fa3e7ac288be",
+  "images/banque/bureau-livre-fleurs.jpg": "0c4852fa-223c-4b7a-bce5-ec3f04b83f52",
+  "images/banque/tulipes-miroir.jpg": "3419ab12-5858-480b-a53d-50c3f82553bc",
+  "images/banque/tulipes-bougie-fenetre.jpg": "bccbead6-8731-40c1-872b-20cd70b81d3a",
+  "images/banque/bol-petit-dej.jpg": "605b8545-48ee-4818-ae69-1b8bdd7a6793",
+  "images/banque/couv-the-citron-lit.jpg": "2310d501-51e3-4160-a0b3-8b188d12939e",
+  "images/banque/verre-citron-lit.jpg": "527d6209-14db-4a31-b17c-9c98f84dcd4e",
+  "images/banque/the-gingembre-citron.jpg": "3dfe3f15-90fa-46d9-b2be-8ccb9e29a2b6",
+  "images/banque/mer-lune-peinture.jpg": "11f7abf0-36e7-40ef-9c36-25be42fe3871",
+  "images/banque/couv-petit-dej-fruits.jpg": "e25187fd-f06a-4cbd-8a65-c9a9a0fc2920",
+  "images/banque/carnets-vitrail.jpg": "1ab47e77-575f-479c-b839-17cfae0b6bca"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-the-citron-lit.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-petit-dej-fruits.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "slow mornings\nthat make you\nsmarter"
+   },
+   "fr": {
+    "titre": "des matins lents\nqui rendent plus\ncultivée"
+   },
+   "es": {
+    "titre": "mañanas lentas\nque te hacen\nmás culta"
+   },
+   "es-419": {
+    "titre": "mañanas lentas\nque te hacen\nmás culta"
+   },
+   "it": {
+    "titre": "mattine lente\nche ti rendono\npiù colta"
+   },
+   "tr": {
+    "titre": "seni daha bilgili\nyapan yavaş\nsabahlar"
+   },
+   "pt-BR": {
+    "titre": "manhãs lentas\nque te deixam\nmais culta"
+   },
+   "sl": {
+    "titre": "počasna jutra,\nki te naredijo\nbolj razgledano"
+   },
+   "de": {
+    "titre": "langsame morgen,\ndie dich klüger\nmachen"
+   },
+   "sk": {
+    "titre": "pomalé rána,\nvďaka ktorým\nbudeš múdrejšia"
+   },
+   "sv": {
+    "titre": "långsamma\nmorgnar som gör\ndig klokare"
+   },
+   "hu": {
+    "titre": "lassú reggelek,\namiktől okosabb\nleszel"
+   },
+   "sr": {
+    "titre": "spora jutra koja\nte čine\npametnijom"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/abbaye-chenes-friedrich.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/mer-lune-peinture.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. a painting with breakfast",
+    "paragraphes": [
+     "Look at one painting with your coffee and read three lines about it. start with abbey in the oakwood by caspar david friedrich, 1809.",
+     "Your day starts with something beautiful instead of the news"
+    ]
+   },
+   "fr": {
+    "titre": "1. un tableau au petit-déjeuner",
+    "paragraphes": [
+     "Regarde un tableau avec ton café et lis trois lignes à son sujet. commence par l'abbaye dans une forêt de chênes de caspar david friedrich, 1809.",
+     "Ta journée commence par quelque chose de beau au lieu des infos"
+    ]
+   },
+   "es": {
+    "titre": "1. un cuadro en el desayuno",
+    "paragraphes": [
+     "Mira un cuadro con tu café y lee tres líneas sobre él. empieza por la abadía en el robledal de caspar david friedrich, 1809.",
+     "Tu día empieza con algo bonito en lugar de las noticias"
+    ]
+   },
+   "es-419": {
+    "titre": "1. una pintura en el desayuno",
+    "paragraphes": [
+     "Mira una pintura con tu café y lee tres líneas sobre ella. empieza con la abadía en el robledal de caspar david friedrich, 1809.",
+     "Tu día empieza con algo bonito en vez de las noticias"
+    ]
+   },
+   "it": {
+    "titre": "1. un quadro a colazione",
+    "paragraphes": [
+     "Guarda un quadro con il caffè e leggi tre righe su di lui. comincia da abbazia nel querceto di caspar david friedrich, 1809.",
+     "La giornata inizia con qualcosa di bello invece che con le notizie"
+    ]
+   },
+   "tr": {
+    "titre": "1. kahvaltıda bir tablo",
+    "paragraphes": [
+     "Kahvenle bir tabloya bak ve hakkında üç satır oku. caspar david friedrich'in meşe ormanındaki manastır, 1809 ile başla.",
+     "Günün haberler yerine güzel bir şeyle başlar"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. um quadro no café da manhã",
+    "paragraphes": [
+     "Olha um quadro com seu café e lê três linhas sobre ele. começa com a abadia no carvalhal de caspar david friedrich, 1809.",
+     "Seu dia começa com algo bonito em vez das notícias"
+    ]
+   },
+   "sl": {
+    "titre": "1. slika ob zajtrku",
+    "paragraphes": [
+     "Ob kavi poglej eno sliko in preberi tri vrstice o njej. začni z opatijo v hrastovem gozdu caspar davida friedricha, 1809.",
+     "Tvoj dan se začne z nečim lepim namesto z novicami"
+    ]
+   },
+   "de": {
+    "titre": "1. ein gemälde zum frühstück",
+    "paragraphes": [
+     "Schau dir zum kaffee ein gemälde an und lies drei zeilen darüber. fang mit abtei im eichwald von caspar david friedrich an, 1809.",
+     "Dein tag beginnt mit etwas schönem statt mit den nachrichten"
+    ]
+   },
+   "sk": {
+    "titre": "1. obraz pri raňajkách",
+    "paragraphes": [
+     "Pri káve si pozri jeden obraz a prečítaj si o ňom tri riadky. začni opátstvom v dubovom lese od caspara davida friedricha, 1809.",
+     "Tvoj deň začína niečím krásnym namiesto správ"
+    ]
+   },
+   "sv": {
+    "titre": "1. en målning till frukosten",
+    "paragraphes": [
+     "Titta på en målning till kaffet och läs tre rader om den. börja med klostret i ekskogen av caspar david friedrich, 1809.",
+     "Din dag börjar med något vackert i stället för nyheterna"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy festmény reggelire",
+    "paragraphes": [
+     "Nézz meg egy festményt a kávéd mellett, és olvass róla három sort. kezdd caspar david friedrich apátság a tölgyesben című képével, 1809.",
+     "A napod valami széppel kezdődik a hírek helyett"
+    ]
+   },
+   "sr": {
+    "titre": "1. slika uz doručak",
+    "paragraphes": [
+     "Uz kafu pogledaj jednu sliku i pročitaj tri reda o njoj. počni od opatije u hrastovoj šumi kaspara davida fridriha, 1809.",
+     "Tvoj dan počinje nečim lepim umesto vestima"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/the-gingembre-citron.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/verre-citron-lit.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. a warm drink and one page",
+    "paragraphes": [
+     "Before the phone, make a warm drink and read one page of a real book. just one.",
+     "The first thoughts of your day are your own, not the feed's"
+    ]
+   },
+   "fr": {
+    "titre": "2. une boisson chaude et une page",
+    "paragraphes": [
+     "Avant le téléphone, prépare une boisson chaude et lis une page d'un vrai livre. une seule.",
+     "Les premières pensées de ta journée sont à toi, pas au feed"
+    ]
+   },
+   "es": {
+    "titre": "2. una bebida caliente y una página",
+    "paragraphes": [
+     "Antes del móvil, prepárate una bebida caliente y lee una página de un libro de verdad. solo una.",
+     "Los primeros pensamientos de tu día son tuyos, no del feed"
+    ]
+   },
+   "es-419": {
+    "titre": "2. una bebida caliente y una página",
+    "paragraphes": [
+     "Antes del celular, prepárate una bebida caliente y lee una página de un libro de verdad. solo una.",
+     "Los primeros pensamientos de tu día son tuyos, no del feed"
+    ]
+   },
+   "it": {
+    "titre": "2. una bevanda calda e una pagina",
+    "paragraphes": [
+     "Prima del telefono, preparati una bevanda calda e leggi una pagina di un vero libro. una sola.",
+     "I primi pensieri della giornata sono tuoi, non del feed"
+    ]
+   },
+   "tr": {
+    "titre": "2. sıcak bir içecek ve bir sayfa",
+    "paragraphes": [
+     "Telefondan önce sıcak bir içecek hazırla ve gerçek bir kitaptan bir sayfa oku. sadece bir.",
+     "Günün ilk düşünceleri akışın değil, senin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. uma bebida quente e uma página",
+    "paragraphes": [
+     "Antes do celular, faz uma bebida quente e lê uma página de um livro de verdade. só uma.",
+     "Os primeiros pensamentos do seu dia são seus, não do feed"
+    ]
+   },
+   "sl": {
+    "titre": "2. topel napitek in ena stran",
+    "paragraphes": [
+     "Pred telefonom si pripravi topel napitek in preberi eno stran prave knjige. samo eno.",
+     "Prve misli dneva so tvoje, ne od feeda"
+    ]
+   },
+   "de": {
+    "titre": "2. ein heißes getränk, eine seite",
+    "paragraphes": [
+     "Mach dir vor dem handy ein warmes getränk und lies eine seite in einem echten buch. nur eine.",
+     "Die ersten gedanken deines tages gehören dir, nicht dem feed"
+    ]
+   },
+   "sk": {
+    "titre": "2. teplý nápoj a jedna strana",
+    "paragraphes": [
+     "Pred mobilom si priprav teplý nápoj a prečítaj si jednu stranu skutočnej knihy. len jednu.",
+     "Prvé myšlienky tvojho dňa patria tebe, nie feedu"
+    ]
+   },
+   "sv": {
+    "titre": "2. en varm dryck och en sida",
+    "paragraphes": [
+     "Före mobilen, gör en varm dryck och läs en sida i en riktig bok. bara en.",
+     "Dagens första tankar är dina, inte flödets"
+    ]
+   },
+   "hu": {
+    "titre": "2. egy meleg ital és egy oldal",
+    "paragraphes": [
+     "A telefon előtt készíts egy meleg italt, és olvass el egy oldalt egy igazi könyvből. csak egyet.",
+     "A napod első gondolatai a tieid, nem a feedé"
+    ]
+   },
+   "sr": {
+    "titre": "2. topao napitak i jedna strana",
+    "paragraphes": [
+     "Pre telefona, pripremi topao napitak i pročitaj jednu stranu prave knjige. samo jednu.",
+     "Prve misli tvog dana su tvoje, ne od fida"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/bol-petit-dej.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson with breakfast",
+    "paragraphes": [
+     "I do one short lesson on Sophia every morning instead of scrolling. history, philosophy or science, written by actual professors.",
+     "Ten minutes over breakfast, and I leave the house with a new idea"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon au petit-déjeuner",
+    "paragraphes": [
+     "Je fais une courte leçon sur Sophia chaque matin au lieu de scroller. histoire, philo ou sciences, écrites par de vrais profs.",
+     "Dix minutes au petit-déjeuner, et je sors avec une nouvelle idée"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección en el desayuno",
+    "paragraphes": [
+     "Cada mañana hago una lección corta en Sophia en vez de hacer scroll. historia, filosofía o ciencia, escritas por profesores de verdad.",
+     "Diez minutos en el desayuno, y salgo de casa con una idea nueva"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección en el desayuno",
+    "paragraphes": [
+     "Cada mañana hago una lección corta en Sophia en vez de scrollear. historia, filosofía o ciencia, escritas por profesores de verdad.",
+     "Diez minutos en el desayuno, y salgo de casa con una idea nueva"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione a colazione",
+    "paragraphes": [
+     "Ogni mattina faccio una breve lezione su Sophia invece di scrollare. storia, filosofia o scienza, scritte da veri professori.",
+     "Dieci minuti a colazione, ed esco di casa con un'idea nuova"
+    ]
+   },
+   "tr": {
+    "titre": "3. kahvaltıda bir ders",
+    "paragraphes": [
+     "Her sabah kaydırmak yerine Sophia'da kısa bir ders yapıyorum. tarih, felsefe ya da bilim, gerçek profesörlerin kaleminden.",
+     "Kahvaltıda on dakika, ve evden yeni bir fikirle çıkıyorum"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula no café da manhã",
+    "paragraphes": [
+     "Toda manhã eu faço uma aula curta no Sophia em vez de rolar o feed. história, filosofia ou ciência, escritas por professores de verdade.",
+     "Dez minutos no café da manhã, e eu saio de casa com uma ideia nova"
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija ob zajtrku",
+    "paragraphes": [
+     "Vsako jutro namesto skrolanja naredim kratko lekcijo v aplikaciji Sophia. zgodovina, filozofija ali znanost, ki jih pišejo pravi profesorji.",
+     "Deset minut ob zajtrku, in od doma odidem z novo idejo"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion zum frühstück",
+    "paragraphes": [
+     "Ich mache jeden morgen statt zu scrollen eine kurze lektion auf Sophia. geschichte, philosophie oder wissenschaft, geschrieben von echten professoren.",
+     "Zehn minuten beim frühstück, und ich gehe mit einer neuen idee aus dem haus"
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia pri raňajkách",
+    "paragraphes": [
+     "Každé ráno si namiesto scrollovania dám krátku lekciu v aplikácii Sophia. história, filozofia alebo veda od skutočných profesorov.",
+     "Desať minút pri raňajkách a z domu odchádzam s novou myšlienkou"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion till frukosten",
+    "paragraphes": [
+     "Jag gör en kort lektion på Sophia varje morgon i stället för att scrolla. historia, filosofi eller vetenskap, skrivna av riktiga professorer.",
+     "Tio minuter vid frukosten, och jag går hemifrån med en ny idé"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke reggelinél",
+    "paragraphes": [
+     "Minden reggel görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól.",
+     "Tíz perc a reggelinél, és egy új gondolattal indulok el otthonról"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija uz doručak",
+    "paragraphes": [
+     "Svakog jutra umesto skrolovanja uradim kratku lekciju u aplikaciji Sophia. istorija, filozofija ili nauka, koju pišu pravi profesori.",
+     "Deset minuta uz doručak, i iz kuće izlazim sa novom idejom"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/carnets-vitrail.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/bureau-livre-fleurs.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. a morning notebook",
+    "paragraphes": [
+     "Write three lines every morning: one thing you learned yesterday, one question, one plan.",
+     "Your mornings slow down, and your questions stop getting lost"
+    ]
+   },
+   "fr": {
+    "titre": "4. un carnet du matin",
+    "paragraphes": [
+     "Écris trois lignes chaque matin : une chose apprise hier, une question, un projet.",
+     "Tes matins ralentissent, et tes questions ne se perdent plus"
+    ]
+   },
+   "es": {
+    "titre": "4. un cuaderno de mañana",
+    "paragraphes": [
+     "Escribe tres líneas cada mañana: algo que aprendiste ayer, una pregunta, un plan.",
+     "Tus mañanas van más despacio, y tus preguntas dejan de perderse"
+    ]
+   },
+   "es-419": {
+    "titre": "4. un cuaderno de la mañana",
+    "paragraphes": [
+     "Escribe tres líneas cada mañana: algo que aprendiste ayer, una pregunta, un plan.",
+     "Tus mañanas van más lento, y tus preguntas dejan de perderse"
+    ]
+   },
+   "it": {
+    "titre": "4. un quaderno del mattino",
+    "paragraphes": [
+     "Scrivi tre righe ogni mattina: una cosa imparata ieri, una domanda, un piano.",
+     "Le mattine rallentano, e le domande smettono di perdersi"
+    ]
+   },
+   "tr": {
+    "titre": "4. bir sabah defteri",
+    "paragraphes": [
+     "Her sabah üç satır yaz: dün öğrendiğin bir şey, bir soru, bir plan.",
+     "Sabahların yavaşlar, ve soruların kaybolmaz"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. um caderno da manhã",
+    "paragraphes": [
+     "Escreve três linhas toda manhã: uma coisa que aprendeu ontem, uma pergunta, um plano.",
+     "Suas manhãs desaceleram, e suas perguntas param de se perder"
+    ]
+   },
+   "sl": {
+    "titre": "4. jutranji zvezek",
+    "paragraphes": [
+     "Vsako jutro zapiši tri vrstice: eno stvar, ki si se je naučila včeraj, eno vprašanje, en načrt.",
+     "Jutra se upočasnijo, in vprašanja se ne izgubljajo več"
+    ]
+   },
+   "de": {
+    "titre": "4. ein morgen-notizbuch",
+    "paragraphes": [
+     "Schreib jeden morgen drei zeilen: etwas, das du gestern gelernt hast, eine frage, einen plan.",
+     "Deine morgen werden langsamer, und deine fragen gehen nicht mehr verloren"
+    ]
+   },
+   "sk": {
+    "titre": "4. ranný zošit",
+    "paragraphes": [
+     "Každé ráno napíš tri riadky: jednu vec, ktorú si sa včera naučila, jednu otázku, jeden plán.",
+     "Tvoje rána spomalia, a tvoje otázky sa prestanú strácať"
+    ]
+   },
+   "sv": {
+    "titre": "4. en morgonanteckningsbok",
+    "paragraphes": [
+     "Skriv tre rader varje morgon: en sak du lärde dig igår, en fråga, en plan.",
+     "Morgnarna saktar ner, och frågorna slutar försvinna"
+    ]
+   },
+   "hu": {
+    "titre": "4. egy reggeli füzet",
+    "paragraphes": [
+     "Írj minden reggel három sort: egy dolgot, amit tegnap tanultál, egy kérdést, egy tervet.",
+     "A reggeleid lelassulnak, és a kérdéseid nem vesznek el"
+    ]
+   },
+   "sr": {
+    "titre": "4. jutarnja sveska",
+    "paragraphes": [
+     "Svakog jutra napiši tri reda: jednu stvar koju si naučila juče, jedno pitanje, jedan plan.",
+     "Tvoja jutra se uspore, a pitanja prestanu da se gube"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/tulipes-miroir.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/tulipes-bougie-fenetre.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. flowers on the table",
+    "paragraphes": [
+     "Buy one bunch of seasonal flowers a week and learn its name and where it first grew.",
+     "Every breakfast has something alive on the table, and a story to go with it"
+    ]
+   },
+   "fr": {
+    "titre": "5. des fleurs sur la table",
+    "paragraphes": [
+     "Achète un bouquet de fleurs de saison chaque semaine et apprends son nom et d'où il vient.",
+     "Chaque petit-déjeuner a quelque chose de vivant sur la table, et une histoire avec"
+    ]
+   },
+   "es": {
+    "titre": "5. flores en la mesa",
+    "paragraphes": [
+     "Compra un ramo de flores de temporada cada semana y aprende su nombre y de dónde viene.",
+     "Cada desayuno tiene algo vivo en la mesa, y una historia con él"
+    ]
+   },
+   "es-419": {
+    "titre": "5. flores en la mesa",
+    "paragraphes": [
+     "Compra un ramo de flores de temporada cada semana y aprende su nombre y de dónde viene.",
+     "Cada desayuno tiene algo vivo en la mesa, y una historia con él"
+    ]
+   },
+   "it": {
+    "titre": "5. fiori sul tavolo",
+    "paragraphes": [
+     "Compra un mazzo di fiori di stagione ogni settimana e impara il loro nome e da dove vengono.",
+     "Ogni colazione ha qualcosa di vivo sul tavolo, e una storia con sé"
+    ]
+   },
+   "tr": {
+    "titre": "5. masada çiçekler",
+    "paragraphes": [
+     "Her hafta mevsim çiçeklerinden bir buket al ve adını ve nereden geldiğini öğren.",
+     "Her kahvaltıda masada canlı bir şey olur, ve onunla bir hikâye"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. flores na mesa",
+    "paragraphes": [
+     "Compra um buquê de flores da estação toda semana e aprende o nome e de onde ele vem.",
+     "Todo café da manhã tem algo vivo na mesa, e uma história junto"
+    ]
+   },
+   "sl": {
+    "titre": "5. rože na mizi",
+    "paragraphes": [
+     "Vsak teden kupi šopek sezonskih rož in se nauči njihovo ime in od kod prihajajo.",
+     "Vsak zajtrk ima na mizi nekaj živega, in zgodbo zraven"
+    ]
+   },
+   "de": {
+    "titre": "5. blumen auf dem tisch",
+    "paragraphes": [
+     "Kauf jede woche einen strauß saisonblumen und lern ihren namen und woher sie kommen.",
+     "Jedes frühstück hat etwas lebendiges auf dem tisch, und eine geschichte dazu"
+    ]
+   },
+   "sk": {
+    "titre": "5. kvety na stole",
+    "paragraphes": [
+     "Každý týždeň si kúp kytičku sezónnych kvetov a nauč sa ich meno a odkiaľ pochádzajú.",
+     "Každé raňajky majú na stole niečo živé, a k tomu príbeh"
+    ]
+   },
+   "sv": {
+    "titre": "5. blommor på bordet",
+    "paragraphes": [
+     "Köp en bukett säsongsblommor varje vecka och lär dig vad de heter och var de kommer ifrån.",
+     "Varje frukost har något levande på bordet, och en historia till"
+    ]
+   },
+   "hu": {
+    "titre": "5. virág az asztalon",
+    "paragraphes": [
+     "Vegyél hetente egy csokor szezonális virágot, és tanuld meg a nevét, és hogy honnan származik.",
+     "Minden reggelinél van valami élő az asztalon, és egy történet hozzá"
+    ]
+   },
+   "sr": {
+    "titre": "5. cveće na stolu",
+    "paragraphes": [
+     "Svake nedelje kupi buket sezonskog cveća i nauči kako se zove i odakle potiče.",
+     "Svaki doručak ima nešto živo na stolu, i priču uz to"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

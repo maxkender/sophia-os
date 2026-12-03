@@ -1,5 +1,6 @@
 import { dansFenetre, type Delais, instantLocal, lireMode, lundiParis, partiesLocales, rappelsEnPause } from "../_shared/relances.ts";
-import type { MalgreStop } from "../_shared/stop.ts";
+import { type MalgreStop, relancesBloquees } from "../_shared/stop.ts";
+import { type EnvoiGarde, familleGarde, plusRecente, refusGarde } from "../_shared/garde_relances.ts";
 import { automationEnPause, noterBloquee, PAUSE } from "../_shared/pause.ts";
 import { passageDu } from "../_shared/frequences.ts";
 import { decouperEnLots, LOT_IDS, lireParLots } from "../_shared/lots.ts";
@@ -405,6 +406,8 @@ interface Bilan {
   choixDebut?: Map<string, ChoixDebut>;
   /** Interne (1/11) : hors du périmètre des relances (a déjà publié, contrat hors VIk Studios, STOP dans ses derniers messages). */
   perimetre?: PerimetreRelances;
+  /** Interne (2/12) : les recrues dont le compte TikTok a été relu à ce passage (l'état frais, pour la file d'envoi). */
+  frais?: Map<string, RecrueAccueil>;
   /** Interne (0444) : Start warmup cliqué, @ introuvable deux fois de suite, par compte. */
   handles?: Map<string, HandleIntrouvable>;
   /** Interne (0444) : les textes « we can't find your TikTok account ». */
@@ -547,7 +550,7 @@ async function apercu(supabase: Supabase, maintenant: Date, o: { demain?: boolea
     const x = recrue.get(p.poster_id);
     const nouvelle = p.cohorte_lundi === prochain;
     const manque = nouvelle && x
-      ? ceQuiManqueRecrue(etatsAccueil(x, r.etapes), { url: OS_URL, handle: x.handle, warmupClique: Boolean(x.warmup_started_at) })
+      ? ceQuiManqueRecrue(etatsAccueil(x, r.etapes), { url: OS_URL, handle: x.handle, warmupClique: Boolean(x.warmup_started_at), tiktokExiste: x.tiktok_existe })
       : null;
     const { canal, doublon } = canalPour(bilanVide, p, "lundi", prochain);
     if (!doublon && canal) noterPrepare(bilanVide, p, "lundi", prochain);
@@ -755,6 +758,8 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
     if (aRelever) {
       frais = await releverTiktok(supabase, x).catch(() => null);
       if (frais) {
+        // 2/12 : la file d'envoi (plus bas) reprend cet état relu, pas celui lu au début du passage.
+        (bilan.frais ??= new Map()).set(frais.poster_id + (frais.deuxieme ? "|2" : ""), frais);
         x = maintenant >= debutCohorte(frais) ? { ...frais, videos: null } : frais;
         etats = etatsAccueil(x, r.etapes);
       }
@@ -807,7 +812,7 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
 
 /** Le bilan rendu, sans les champs internes. */
 function nettoyer(bilan: Bilan): Bilan {
-  const { prevuesConnues: _p, valides: _v, servis: _s, onDepuis: _o, relancesFaites: _r, relanceEnFile: _f, pauses: _z, preparees: _q, upworkPlein: _u, relancesUpwork: _w, contratsTest: _t, handles: _h, textesHandle: _x, slackSansReaction: _ss, historique: _hi, choixDebut: _cd, ...reste } = bilan;
+  const { prevuesConnues: _p, valides: _v, servis: _s, onDepuis: _o, relancesFaites: _r, relanceEnFile: _f, pauses: _z, preparees: _q, upworkPlein: _u, relancesUpwork: _w, contratsTest: _t, handles: _h, textesHandle: _x, slackSansReaction: _ss, historique: _hi, choixDebut: _cd, frais: _fr, ...reste } = bilan;
   return reste;
 }
 
@@ -1105,6 +1110,53 @@ function donneesRelance(x: RecrueAccueil, plan: ReturnType<typeof planRelance>, 
 }
 
 /**
+ * 2/12 (0913) : les garde-fous d'une relance d'installation (« setup »), relus juste avant de la préparer ou de
+ * l'envoyer. Rend la raison du refus, ou null :
+ *   - le posteur ne doit plus être relancé (relances_bloquees : désactivé, STOP, contrat terminé, accès retiré…) ;
+ *   - la bienvenue a moins de 48 h ; une relance d'installation est partie il y a moins de 48 h (tous canaux) ;
+ *   - 3 relances d'installation sans aucune réaction (réponse, connexion, compte vu, Start warmup) : plus rien, et
+ *     le posteur va dans Problèmes (« zero_post », une fois par série) si `signaler`.
+ * Une lecture du journal en échec ne bloque pas (comme les autres garde-fous).
+ */
+async function gardeSetup(
+  supabase: Supabase,
+  x: Pick<RecrueAccueil, "poster_id" | "bienvenue_at" | "repondu_at" | "premiere_connexion_at" | "warmup_started_at" | "tiktok_vu_at" | "contrat_id" | "prenom">,
+  maintenant: Date,
+  signaler: boolean,
+): Promise<string | null> {
+  const bloque = await relancesBloquees(supabase, x.poster_id);
+  if (bloque) return `relance bloquée : ${bloque}`;
+  const { data, error } = await supabase.from("nudges").select("type, envoye_at, canaux, slack_erreur")
+    .eq("poster_id", x.poster_id).gte("envoye_at", new Date(maintenant.getTime() - 60 * 86_400_000).toISOString())
+    .order("envoye_at", { ascending: false }).limit(300);
+  if (error) {
+    console.warn(`[recrues-check] garde ${x.poster_id} : ${error.message}`);
+    return null;
+  }
+  // Seuls les messages vraiment partis comptent (une ligne en échec, sans canal, ne compte pas).
+  const envois: EnvoiGarde[] = ((data ?? []) as { type: string; envoye_at: string | null; canaux: string[] | null; slack_erreur: string | null }[])
+    .filter((n) => n.envoye_at && !(n.slack_erreur && !(n.canaux ?? []).length))
+    .map((n) => ({ type: n.type, at: n.envoye_at! }));
+  const refus = refusGarde({
+    envois, famille: "setup", maintenant, bienvenueAt: x.bienvenue_at,
+    reactions: [x.repondu_at, x.premiere_connexion_at, x.warmup_started_at, x.tiktok_vu_at],
+  });
+  if (!refus) return null;
+  if (refus.plafond && signaler) {
+    const derniere = plusRecente(envois.filter((e) => familleGarde(e.type) === "setup").map((e) => e.at));
+    const { error: errP } = await supabase.rpc("probleme_ajouter", {
+      p_type: "relances_sans_reaction", p_ref: `${x.poster_id}:${derniere ? new Date(derniere).toISOString() : "?"}`,
+      p_poster: x.poster_id, p_contrat: x.contrat_id ?? null, p_categorie: "zero_post",
+      p_resume: "3 relances d'installation sans réaction : l'OS ne relance plus",
+      p_texte: `${x.prenom ?? "Ce posteur"} n'a réagi à aucune des 3 dernières relances d'installation (ni réponse, ni connexion, ni compte, ni warm-up). Plus aucune relance automatique : à décider (Kill, ou relance à la main).`,
+      p_at: maintenant.toISOString(), p_lien: null, p_canal: "os", p_par: null,
+    });
+    if (errP) console.warn(`[recrues-check] Problèmes ${x.poster_id} : ${errP.message}`);
+  }
+  return refus.raison;
+}
+
+/**
  * Prompt 25 : la relance du jour d'une recrue, une seule par jour (jour du
  * pays), entre 10 h et 20 h, avec seulement ce qui lui manque. Test : notée
  * « prévue » ; Approve : préparée dans To approve ; On : dans la file d'envoi
@@ -1139,6 +1191,9 @@ async function relanceDuJour(
     await noterBloquee(supabase, { fonction: "recrues-check", action: "relance", poster_id: x.poster_id });
     return;
   }
+  // 2/12 (0913) : posteur qui ne doit plus être relancé, une relance d'installation dans les 48 h, la bienvenue de
+  // moins de 48 h, 3 relances sans réaction : rien n'est préparé (revérifié aussi à l'envoi).
+  if (await gardeSetup(supabase, x, maintenant, r.mode === "on")) return;
   // 10/11 (Upwork saturé) : pas relié à Slack : l'email d'abord (via le site) ; Upwork seulement en dernier recours.
   if (choisie.choix.canal === "upwork" && choisie.texte && await relanceEmailRuul(supabase, r, x, plan, jour, choisie.texte, bilan)) {
     bilan.relancesFaites?.add(`${x.poster_id}|${jour}`);
@@ -1589,10 +1644,31 @@ async function envoyerFile(supabase: Supabase, r: Reglages, recrues: RecrueAccue
       sortir();
       continue;
     }
+    // 2/12 (0913) : relu juste avant l'envoi : désactivé, STOP, contrat terminé, accès retiré… (la bienvenue a ses règles).
+    if (l.type !== "accueil") {
+      const bloque = await relancesBloquees(supabase, l.poster_id);
+      if (bloque) {
+        await marquer(l, "ecarte", `relance bloquée : ${bloque}`);
+        bilan.file.perimes++;
+        sortir();
+        continue;
+      }
+    }
+    // 2/12 : un message de démarrage (lundi, lundi 20 h) attendu dans la file : jamais avant le début du posteur
+    // (cohorte dans le futur, reporté, Start Tuesday), relu en base au moment de l'envoi.
+    if (l.type === "lundi_soir" || l.type === "lundi") {
+      const refus = l.type === "lundi_soir" ? await refusLundiSoir(supabase, l.poster_id, l.periode) : await refusDemarrage(supabase, l.poster_id, l.periode);
+      if (refus && (l.type === "lundi_soir" || refus.startsWith("cohorte du"))) {
+        await marquer(l, "ecarte", `pas de démarrage : ${refus}`);
+        bilan.file.perimes++;
+        sortir();
+        continue;
+      }
+    }
     // 1/11 : une relance est recalculée juste avant l'envoi (jamais le texte préparé tel quel) :
     // périmètre, étape vraiment manquante maintenant, une fois par étape et par canal, 9 h–21 h chez elle.
     if (l.type === "relance") {
-      const x = recrues ? recrueDe.get(l.poster_id) : undefined;
+      let x = recrues ? bilan.frais?.get(l.poster_id) ?? recrueDe.get(l.poster_id) : undefined;
       if (!recrues) {
         sortir();
         continue;
@@ -1609,9 +1685,30 @@ async function envoyerFile(supabase: Supabase, r: Reglages, recrues: RecrueAccue
         sortir();
         continue;
       }
-      const plan = planRelance(x, etatsAccueil(x, r.etapes), maintenant, r.etapes, { slack: Boolean(r.slackLien) });
+      let plan = planRelance(x, etatsAccueil(x, r.etapes), maintenant, r.etapes, { slack: Boolean(r.slackLien) });
+      // 2/12 : une relance sur le compte TikTok (« create your TikTok », abonnements) part sur un relevé fait MAINTENANT
+      // (jamais sur l'état du moment où elle a été préparée) ; relevé illisible : elle attend.
+      if ((plan.element === "tiktok" || plan.element === "follows") && x.handle && x.compte_id && !bilan.frais?.has(x.poster_id)) {
+        const relu = await releverTiktok(supabase, x).catch(() => null);
+        if (!relu) {
+          sortir();
+          continue;
+        }
+        (bilan.frais ??= new Map()).set(x.poster_id, relu);
+        x = maintenant >= debutCohorte(relu) ? { ...relu, videos: null } : relu;
+        plan = planRelance(x, etatsAccueil(x, r.etapes), maintenant, r.etapes, { slack: Boolean(r.slackLien) });
+      }
       if (plan.element === null) {
         await marquer(l, "ecarte", "inutile : étape faite");
+        bilan.file.perimes++;
+        sortir();
+        continue;
+      }
+      // 2/12 (0913) : une relance d'installation au plus toutes les 48 h, rien dans les 48 h après la bienvenue,
+      // plus rien après 3 relances sans réaction.
+      const garde = await gardeSetup(supabase, x, maintenant, true);
+      if (garde) {
+        await marquer(l, "ecarte", garde);
         bilan.file.perimes++;
         sortir();
         continue;
@@ -1631,6 +1728,17 @@ async function envoyerFile(supabase: Supabase, r: Reglages, recrues: RecrueAccue
       const h = [...bilan.handles.values()].find((x) => x.poster_id === l.poster_id);
       if (!h || (l.donnees?.handle && h.handle !== l.donnees.handle) || (l.type === "handle_upwork" && h.reaction_at)) {
         await marquer(l, "perime");
+        bilan.file.perimes++;
+        sortir();
+        continue;
+      }
+    }
+    // 2/12 (0913) : le @ introuvable est une relance d'installation : mêmes garde-fous (48 h, bienvenue, 3 sans réaction).
+    if (l.type === "handle" || l.type === "handle_upwork") {
+      const x = recrueDe.get(l.poster_id);
+      const garde = x ? await gardeSetup(supabase, x, maintenant, true) : null;
+      if (garde) {
+        await marquer(l, "ecarte", garde);
         bilan.file.perimes++;
         sortir();
         continue;
@@ -1992,6 +2100,13 @@ async function choisirDebut(
   par: string | null,
 ): Promise<{ erreur: string | null; canal?: string | null; statut?: string | null; texte?: string | null }> {
   const lundi = x.cohorte_lundi;
+  // 2/12 : « your setup isn't finished: create your TikTok » se calcule sur l'état de MAINTENANT : le compte TikTok
+  // relu avant d'écrire le texte (relevé illisible : jamais « create », voir elementsManquants).
+  if (choix === "mardi" && r.mode === "on" && x.handle && x.compte_id && !x.warmup_started_at) {
+    const relu = await releverTiktok(supabase, x).catch(() => null);
+    if (relu) x = relu;
+    else x = { ...x, tiktok_existe: x.tiktok_existe === false ? null : x.tiktok_existe };
+  }
   const texte = choix === "mardi"
     ? texteDebutMardi(r.textesRelance, x, etatsAccueil(x, r.etapes), {
       url: OS_URL, lien_etapes: r.lienEtapes || OS_URL,
@@ -2018,6 +2133,25 @@ async function choisirDebut(
     await supabase.rpc("debut_choix_message", { p_poster: x.poster_id, p_lundi: lundi, p_canal: null, p_statut: "pas_envoye", p_erreur: `Step reminders : ${r.mode}` });
     return { erreur: null, canal: null, statut: "pas_envoye", texte };
   }
+  // 2/12 (0913) : la relance hebdomadaire « your setup isn't finished » : pas à un posteur qui ne doit plus être relancé,
+  // pas dans les 48 h d'une autre relance d'installation ou de la bienvenue, plus rien après 3 relances sans réaction.
+  const garde = await gardeSetup(supabase, x, new Date(), true);
+  if (garde) {
+    await supabase.rpc("debut_choix_message", { p_poster: x.poster_id, p_lundi: lundi, p_canal: null, p_statut: "pas_envoye", p_erreur: garde });
+    return { erreur: null, canal: null, statut: "pas_envoye", texte };
+  }
+  // Noté dans nudges (le journal des envois, lu par les garde-fous) avant l'envoi : une seule fois par lundi.
+  const { data: ligne, error: errLigne } = await supabase.from("nudges").insert({
+    poster_id: x.poster_id, type: "debut_mardi", periode: lundi, compte_id: null, cible: "recrues-check",
+    canal: x.slack_user_id ? "slack" : "upwork", texte, raison: "Start Tuesday : installation pas finie",
+  }).select("id").single();
+  if (errLigne) {
+    const deja = errLigne.code === "23505";
+    await supabase.rpc("debut_choix_message", {
+      p_poster: x.poster_id, p_lundi: lundi, p_canal: null, p_statut: "pas_envoye", p_erreur: deja ? "déjà envoyé (nudges)" : errLigne.message,
+    });
+    return { erreur: null, canal: null, statut: "pas_envoye", texte };
+  }
   let canal: string | null = null;
   let erreur: string | null = null;
   const lien = await avecLienMotDePasse(supabase, x.poster_id, texte, OS_URL, "debut_mardi");
@@ -2034,6 +2168,7 @@ async function choisirDebut(
     erreur = "ni Slack ni contrat Upwork";
   }
   const statut = erreur ? "erreur" : "envoye";
+  await supabase.from("nudges").update(erreur ? { canaux: [], slack_erreur: erreur } : { canaux: [canal] }).eq("id", ligne.id);
   await supabase.rpc("debut_choix_message", { p_poster: x.poster_id, p_lundi: lundi, p_canal: canal, p_statut: statut, p_erreur: erreur });
   return { erreur: null, canal, statut, texte };
 }
@@ -2182,7 +2317,7 @@ async function semaine(supabase: Supabase, r: Reglages, recrues: RecrueAccueil[]
     // 3/11 : le message de démarrage ne part jamais à une cohorte future, un report, un Start Tuesday.
     if (nouvelle && (await refusDemarrage(supabase, p.poster_id, lundi))) continue;
     const manque = nouvelle && x
-      ? ceQuiManqueRecrue(etatsAccueil(x, r.etapes), { url: OS_URL, handle: x.handle, warmupClique: Boolean(x.warmup_started_at) })
+      ? ceQuiManqueRecrue(etatsAccueil(x, r.etapes), { url: OS_URL, handle: x.handle, warmupClique: Boolean(x.warmup_started_at), tiktokExiste: x.tiktok_existe })
       : null;
     const texte = texteLundi(r.textesLundi, { prenom: p.prenom, nouvelleCohorte: nouvelle, ceQuiManque: manque });
     await envoyerSemaine(supabase, posteur, "lundi", lundi, texte, r.lundi === "on", bilan, r.boutons, r, {
@@ -2630,10 +2765,27 @@ async function refusDemarrage(supabase: Supabase, posterId: string, lundi: strin
   return null;
 }
 
+/**
+ * 2/12 : « today is your first posting day and we don't see any post » : seulement à quelqu'un qui démarre vraiment
+ * ce lundi (refusDemarrage) ET qui avait des posts prévus ce jour-là sur un compte actif. Sans post prévu (cohorte
+ * dans le futur, warm-up pas fini, report), le message n'a pas de sens : il ne part pas. Rend la raison, ou null.
+ */
+async function refusLundiSoir(supabase: Supabase, posterId: string, lundi: string): Promise<string | null> {
+  const refus = await refusDemarrage(supabase, posterId, lundi);
+  if (refus) return refus;
+  const { data: comptes } = await supabase.from("comptes").select("id").eq("poster_id", posterId).eq("is_active", true);
+  const ids = (comptes ?? []).map((c) => c.id as string);
+  if (!ids.length) return "aucun compte actif";
+  const { count, error } = await supabase.from("passages").select("id", { count: "exact", head: true })
+    .in("compte_id", ids).eq("date_publication_prevue", lundi);
+  if (error) return null;
+  return (count ?? 0) > 0 ? null : "aucun post prévu ce lundi (pas encore son premier jour)";
+}
+
 /** Sur Upwork seulement (dans la conversation du contrat), une fois. */
 async function envoyerLundiSoir(supabase: Supabase, r: Reglages, p: PosteurLundiSoir, lundi: string, test: boolean, bilan: Bilan) {
   const cle = { poster_id: p.poster_id, type: "lundi_soir", periode: lundi };
-  const refus = await refusDemarrage(supabase, p.poster_id, lundi);
+  const refus = await refusLundiSoir(supabase, p.poster_id, lundi);
   if (refus) {
     await supabase.from("relances_prevues").upsert({ ...cle, statut: "bloque", canal: null, texte: null, raison: `pas de démarrage : ${refus}`, maj_at: new Date().toISOString() });
     bilan.bloques++;

@@ -11,7 +11,8 @@
   "sl": "kaj dodati v teden, da imaš vedno kaj novega za povedati",
   "de": "was in deine woche gehört, damit du immer etwas neues zu erzählen hast",
   "sk": "čo pridať do týždňa, aby si mala vždy o čom rozprávať",
-  "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om"
+  "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om",
+  "hu": "dolgok, amiket a hetedbe tehetsz, hogy mindig legyen miről beszélned"
  },
  "legendes": {
   "en": "seven small things, one week, endless conversations. save the week <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "ena majhna stvar na dan in nikoli ti ne zmanjka tem. shrani teden <3 #girlblogger #osebnirazvoj #učenje #studytok #thatgirl",
   "de": "eine kleine sache am tag und dir gehen nie die themen aus. speicher dir die woche <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
   "sk": "jedna malá vec denne a nikdy ti nedôjdu témy. ulož si týždeň <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
-  "sv": "en liten sak om dagen och du står aldrig utan samtalsämne. spara veckan <3 #girlblogger #självutveckling #lärande #studytok #thatgirl"
+  "sv": "en liten sak om dagen och du står aldrig utan samtalsämne. spara veckan <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
+  "hu": "hét apró dolog, egy hét, végtelen beszélgetés. mentsd el a hetet <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl"
  },
  "musique": {
   "titre": "life is moving",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "saker att lägga in i\nveckan så att du\nalltid har något nytt\natt prata om"
+   },
+   "hu": {
+    "titre": "dolgok, amiket a\nhetedbe tehetsz,\nhogy mindig legyen\nmiről beszélned"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Välj en stad du förmodligen aldrig kommer att besöka och läs om den i tio minuter. kyoto har över tusen tempel.",
      "Det är den sortens fakta som startar ett helt samtal om resor"
+    ]
+   },
+   "hu": {
+    "titre": "1. hétfő: egy város",
+    "paragraphes": [
+     "Válassz egy várost, ahová valószínűleg sosem jutsz el, és olvass róla tíz percig. kiotóban több mint ezer templom van.",
+     "Pont az a fajta tény, amiből egy egész beszélgetés indul az utazásról"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Läs en kort dikt och skriv av din favoritrad i anteckningarna. ta reda på vem som skrev den och när.",
      "En rad redo för varje stund, och den låter alltid bättre än ett citat från flödet"
     ]
+   },
+   "hu": {
+    "titre": "2. kedd: egy vers",
+    "paragraphes": [
+     "Olvass el egy rövid verset, és írd ki a kedvenc soradat a jegyzeteidbe. nézz utána, ki és mikor írta.",
+     "Egy sor minden alkalomra, és mindig jobban hangzik, mint egy idézet a feedből"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. onsdagens tar jag alltid upp på torsdagen.",
      "Tio minuter, och mitten av veckan får plötsligt en historia"
+    ]
+   },
+   "hu": {
+    "titre": "3. szerda: egy lecke",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. a szerdait mindig csütörtökön mesélem el.",
+     "Tíz perc, és a hét közepének hirtelen története lesz"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Läs om en forskares liv. marie curie var den första personen som fick nobelpris i två olika vetenskaper.",
      "Riktiga liv är bättre än vilken serie som helst, och alla vill höra dem"
     ]
+   },
+   "hu": {
+    "titre": "4. csütörtök: egy tudós",
+    "paragraphes": [
+     "Olvasd el egy tudós életét. marie curie volt az első ember, aki két különböző tudományágban kapott nobel-díjat.",
+     "Az igazi életek jobbak bármelyik sorozatnál, és mindenki hallani akarja őket"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Välj en gammal låt du älskar och ta reda på dess historia: vem skrev den, för vem, vilket år.",
      "Du kommer aldrig att höra den likadant igen, och inte dina vänner heller"
     ]
+   },
+   "hu": {
+    "titre": "5. péntek: egy dal története",
+    "paragraphes": [
+     "Válassz egy régi dalt, amit szeretsz, és nézz utána a történetének: ki írta, kinek, melyik évben.",
+     "Soha többé nem hallod ugyanúgy, és a barátaid sem"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

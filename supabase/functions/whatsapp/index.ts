@@ -35,8 +35,9 @@ import {
   type StatutRecu, texteFinWhatsApp,
 } from "../_shared/whatsapp.ts";
 import {
-  envoyerWhatsApp, graph, lireModeWhatsApp, modelesApprouves, modelesApprouvesLangues, secretsWhatsApp, wabaId,
+  envoyerWhatsApp, graph, injoignablesWhatsApp, lireModeWhatsApp, modelesApprouves, modelesApprouvesLangues, secretsWhatsApp, wabaId,
 } from "../_shared/whatsapp_envoi.ts";
+import { relancesBloquees } from "../_shared/stop.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
 import { MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
@@ -656,11 +657,22 @@ async function relances(db: Db, simuler: boolean, commeLive = false) {
   // 25/11 : la langue du posteur (celle de ses emails) et les modèles APPROVED dans chaque langue.
   const approuvesLangues = await modelesApprouvesLangues(db);
   const langueDe = langueDuPosteur(db);
+  // 0913 (2/12) : un numéro déjà refusé pour de bon par Meta (131026, 130497) n'est plus essayé (l'email part toujours).
+  const injoignables = await injoignablesWhatsApp(db, {
+    e164s: faits.map((f) => f.e164), posterIds: faits.map((f) => f.poster_id).filter((x): x is string => !!x),
+  });
   for (const f of faits) {
     bilan.numeros++;
+    f.injoignable = injoignables.has(f.e164) || (!!f.poster_id && injoignables.has(f.poster_id));
     const modeAutorise = commeLive || numeroAutorise(mode, f.e164);
     let d = deciderRelance(f, { modeAutorise, maintenant, approuves });
     if (!d) continue;
+    // 0913 : relue seulement pour une relance qui partirait : le posteur peut-il encore être relancé (désactivé,
+    // contrat terminé, STOP ouvert, accès retiré) ?
+    if (!d.refus && f.poster_id) {
+      f.bloque = await relancesBloquees(db, f.poster_id);
+      if (f.bloque) d = deciderRelance(f, { modeAutorise, maintenant, approuves }) ?? d;
+    }
     if (d.type === "warmup_start" && !d.refus && d.modele?.nom === "warmup_start" && f.poster_id) {
       // La niche du compte (null : texte générique « your topic »), lue seulement quand elle sert.
       f.niche = await nicheOuNull(db, f.poster_id);
@@ -690,7 +702,7 @@ async function relances(db: Db, simuler: boolean, commeLive = false) {
       bilan.detail.push({ ...ligne, simule: true, variables: modele.variables });
       continue;
     }
-    const r = await envoyerWhatsApp(db, { e164: f.e164, posterId: f.poster_id, motif: d.motif, cle: d.cle, modele, langueCible });
+    const r = await envoyerWhatsApp(db, { e164: f.e164, posterId: f.poster_id, motif: d.motif, cle: d.cle, modele, langueCible, sauterSiInjoignable: true });
     if (r.ok) pm.envoyees++;
     if (r.ok) bilan.envoyees++;
     else bilan.erreurs++;

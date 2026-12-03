@@ -2,8 +2,8 @@ import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import { MODELES_V2, motsInterdits, problemesModele, problemesTraduction, requeteModele } from "./whatsapp_modeles_v2.ts";
 
-Deno.test("les 5 modèles v2 respectent les règles de Meta et les nôtres", () => {
-  assertEquals(MODELES_V2.length, 5);
+Deno.test("les 6 modèles v2 (dont ruul_payment_schedule, 2/12) respectent les règles de Meta et les nôtres", () => {
+  assertEquals(MODELES_V2.length, 6);
   for (const m of MODELES_V2) assertEquals(problemesModele(m), [], m.nom);
 });
 

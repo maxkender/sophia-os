@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o704",
+ "type_bleo": "full_test",
+ "titre": "the women who invented the fashion magazine #fashion #vogue #fashionhistory #smartgirl #magazine",
+ "musique_titre": "Swan Lake 01 (Full Oke Normal Edition)(982830)",
+ "musique_url": "https://www.tiktok.com/music/swan-lake-01-full-oke-normal-edition-982-6940662992498919425",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta A. Full test 14/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« fashion magazine » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the women who invented the fashion magazine » (retenue : mode + femmes), « fashion history » (écartée : vague), « vogue facts » (écartée : étroite). Faits vérifiés : Harper's Bazaar (1867, le plus ancien magazine de mode américain encore publié), Vogue (1892), la première couverture photo en couleur de Vogue (1932, Edward Steichen), Carmel Snow et Diana Vreeland qui font de Harper's Bazaar une référence, Anna Wintour à la tête de Vogue depuis 1988. Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "858b2c1e",
+   "texte_overlay": "the women who invented the\nfashion magazine",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "00736c3e",
+   "texte_overlay": "harper's bazaar, 1867\n\nthe oldest still published\nin the us.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "28496760",
+   "texte_overlay": "vogue, 1892",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "3b873b70",
+   "texte_overlay": "1932\n\nvogue's first colour photo cover.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "60d25eed",
+   "texte_overlay": "carmel snow & diana vreeland\n\nthey made bazaar legendary.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5b368691",
+   "texte_overlay": "anna wintour, since 1988\n\ni read about all of them\nthis morning.",
+   "texte_sophia": "anna wintour, since 1988\n\ni read about all of them on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "ced89778",
+   "texte_overlay": "save this",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

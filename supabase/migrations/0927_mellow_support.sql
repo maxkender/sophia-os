@@ -87,9 +87,9 @@ begin
     if m.poster_id is null or m.invite_at is null then
       v_manque := array_append(v_manque, 'nothing to do for Mellow yet: we send you an invitation from Mellow by email, then the setup takes about 10 minutes');
     elsif not coalesce(m.inscrit, false) then
-      v_manque := array_append(v_manque, 'open the invitation email from Mellow and create your account with the email already filled in (' || m.email || '), without changing it; no email: check spam, or sign up on my.mellow.io with this same email');
+      v_manque := array_append(v_manque, 'open the invitation email from Mellow and create your account with the email already filled in (' || m.email || '), without changing it; no email: check spam; still nothing: tell us and we send it again');
     elsif not coalesce(m.profil_complet, false) then
-      v_manque := array_append(v_manque, 'in Mellow, Tasks tab, « Complete Sign Up »: date of birth, citizenship, phone number + SMS code, country of tax residence + tax number, home address');
+      v_manque := array_append(v_manque, 'in Mellow, Tasks tab, « Complete Sign Up »: date of birth, citizenship, phone number + SMS code, country of tax residence + tax number (in most countries your national ID number), home address');
     elsif v_pays = any (array['BG','BA','KE','VN','BO','DZ','LB','PA','KW','NA','NP','CM','CI','AO','IQ','VE','YE']) and not coalesce(m.verifie, false) then
       v_manque := array_append(v_manque, 'in Mellow, Profile, « Get verified » (needed in your country): photo of your ID, video selfie, proof of address');
     else
@@ -157,10 +157,10 @@ $function$;
 insert into public.support_consignes (texte, actif)
 select x.texte, true
   from (values
-    ($t$[Règle fixe] POSTEUR MELLOW (plateforme de paie « Mellow » sur sa fiche) : il est payé CHAQUE LUNDI via Mellow pour la semaine qui vient de finir (pas de minimum de 50 €, pas « toutes les N semaines » : ça, c'est Ruul). Ne lui parle JAMAIS de Ruul ni d'Upwork. Toutes les consignes, règles et réponses qui parlent de Ruul ne valent que pour les posteurs Ruul (posteurs aux États-Unis). Les excuses pour le passage de Ruul à Mellow sont ajoutées par l'OS, une seule fois : ne les répète pas.$t$),
-    ($t$[Règle fixe] Mellow, la mise en place (environ 10 minutes) : 1) ouvrir l'email d'invitation de Mellow et créer le compte avec l'email déjà rempli, sans le changer (pas d'email : spams, ou s'inscrire sur my.mellow.io avec la même adresse) ; 2) prénom et nom comme sur la pièce d'identité, mot de passe 8 caractères avec majuscule, chiffre et caractère spécial, code à 6 chiffres reçu par email ; 3) onglet Tasks, « Complete Sign Up » : naissance, nationalité, téléphone + SMS, pays de résidence fiscale + numéro fiscal, adresse ; 4) Finances : carte Visa ou Mastercard de débit en EUR ou USD (pas Maestro, UnionPay, Payoneer ni carte émise aux États-Unis). Dis-lui seulement l'étape qui lui manque d'après sa fiche Mellow.$t$),
-    ($t$[Règle fixe] Mellow, vérification d'identité : PAS nécessaire pour la plupart (retrait jusqu'à 2 500 € par an sur carte sans elle). Seulement s'il vit dans un pays de la liste Mellow (Bulgarie, Bosnie-Herzégovine, Kenya, Vietnam, Bolivie, Algérie, Liban, Panama, Koweït, Namibie, Népal, Cameroun, Côte d'Ivoire, Angola, Irak, Venezuela, Yémen…) ou pour retirer sur un compte bancaire (SEPA) ou un portefeuille crypto : Profile → « Get verified » (pièce d'identité originale, 4 coins visibles ; selfie vidéo ; justificatif de domicile de moins de 6 mois ; pas de VPN). Problème technique chez Mellow : support Mellow (chat dans l'appli, support@mellow.io).$t$),
-    ($t$[Règle fixe] Mellow, problèmes connus : email avec « + » ou « - » avant le @ refusé par Mellow → qu'il nous donne une autre adresse (on l'invite de nouveau) ; « Email already exists » → il a déjà un compte Mellow : il se connecte, c'est relié ; « already an account using this tax number » → il a un compte Mellow avec un autre email : qu'il nous dise lequel ; carte refusée au retrait → l'argent revient sur son solde Mellow en 1 à 2 jours ouvrés, ajouter une autre Visa/Mastercard ; code SMS qui n'arrive pas → attendre 10 minutes et redemander. Mellow ne prend aucun frais de retrait. Deux comptes TikTok : un seul compte Mellow.$t$),
+    ($t$[Règle fixe] POSTEUR MELLOW (plateforme de paie « Mellow » sur sa fiche) : il est payé CHAQUE LUNDI via Mellow pour la semaine qui vient de finir (pas de minimum de 50 €, pas « toutes les N semaines » : ça, c'est Ruul). Ne lui parle JAMAIS de Ruul ni d'Upwork. Toutes les consignes, règles et réponses qui parlent de Ruul ne valent que pour les posteurs Ruul (posteurs aux États-Unis). Les excuses pour le passage à Mellow sont ajoutées par l'OS, une seule fois : ne les répète pas. Ce qu'elles disent (à ne pas contredire) : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow ; pour continuer d'être payé (dès ce lundi), créer son compte Mellow (environ 10 minutes) ; les semaines déjà faites sont gardées et payées sur Mellow ; les bonus de performance (s'il y a droit) vont à ceux qui passent sur Mellow et continuent avec nous. Ne parle jamais de bot, d'IA ni d'automatisation.$t$),
+    ($t$[Règle fixe] Mellow, la mise en place (environ 10 minutes) : 1) ouvrir l'email d'invitation de Mellow et créer le compte avec l'email déjà rempli, sans le changer (pas d'email : regarder les spams ; toujours rien : qu'il nous le dise, on la renvoie) ; 2) prénom et nom comme sur la pièce d'identité, mot de passe 8 caractères avec majuscule, chiffre et caractère spécial, code à 6 chiffres reçu par email ; 3) onglet Tasks, « Complete Sign Up » : naissance, nationalité, téléphone + SMS, pays de résidence fiscale + numéro fiscal (le plus souvent son numéro d'identité national), adresse ; 4) Finances : carte Visa ou Mastercard de débit en EUR ou USD (pas Maestro, UnionPay, Payoneer ni carte émise aux États-Unis). Dis-lui seulement l'étape qui lui manque d'après sa fiche Mellow.$t$),
+    ($t$[Règle fixe] Mellow, vérification d'identité : PAS nécessaire pour la plupart (retrait jusqu'à 2 500 € par an sur carte sans elle). Seulement s'il vit dans un pays de la liste Mellow (Bulgarie, Bosnie-Herzégovine, Kenya, Vietnam, Bolivie, Algérie, Liban, Panama, Koweït, Namibie, Népal, Cameroun, Côte d'Ivoire, Angola, Irak, Venezuela, Yémen…) ou pour retirer sur un compte bancaire (SEPA) ou un portefeuille crypto : Profile → « Get verified » (pièce d'identité originale, 4 coins visibles ; selfie vidéo ; justificatif de domicile de moins de 6 mois ; pas de VPN). Tout problème avec Mellow lui-même : il contacte directement le support Mellow (chat dans l'appli Mellow, support@mellow.io).$t$),
+    ($t$[Règle fixe] Mellow, qui règle quoi : pour TOUT problème avec Mellow lui-même (compte, vérification, carte, numéro fiscal, SMS, retrait), il contacte DIRECTEMENT le support Mellow : le chat dans l'appli Mellow ou support@mellow.io (dis-le à chaque réponse sur ces sujets). « Dis-le-nous » seulement pour ce que nous seuls pouvons régler : email refusé par Mellow (« + » ou « - » avant le @) ou mauvaise adresse → qu'il nous donne une autre adresse, on l'invite de nouveau ; « Email already exists » → il a déjà un compte Mellow : il se connecte et nous le dit, on le relie ; « already an account using this tax number » → il a un compte Mellow avec un autre email : qu'il nous dise lequel ; aucune invitation reçue après avoir regardé les spams → on la renvoie. Conseils : carte refusée au retrait → l'argent revient sur son solde Mellow en 1 à 2 jours ouvrés, ajouter une autre Visa/Mastercard ; code SMS qui n'arrive pas → attendre 10 minutes et redemander. Mellow ne prend aucun frais de retrait. Deux comptes TikTok : un seul compte Mellow.$t$),
     ($t$[Règle fixe] Posteurs Ruul = seulement les posteurs aux États-Unis (Mellow ne paie pas les cartes américaines) : rien ne change pour eux, ne leur parle jamais de Mellow.$t$)
   ) as x(texte)
  where not exists (select 1 from public.support_consignes s where s.texte = x.texte);
@@ -170,7 +170,7 @@ insert into public.regles_bots (bot, regle, active)
 select 'tous', x.regle, true
   from (values
     ($t$Posteur Mellow (canal_paie = mellow) : payé chaque lundi via Mellow pour la semaine qui vient de finir ; l'argent arrive sur son solde Mellow et il le retire sur sa carte, sans frais. Jamais Ruul ni Upwork. Un seul compte Mellow pour 2 comptes TikTok.$t$),
-    ($t$Posteur Mellow pas encore prêt (fiche Mellow) : ses semaines validées sont gardées et payées dès que son compte Mellow est prêt ; donne-lui l'étape qui manque, jamais une étape déjà faite, jamais la vérification d'identité si son pays ne l'exige pas.$t$)
+    ($t$Posteur Mellow pas encore prêt (fiche Mellow) : ses semaines déjà faites sont gardées et payées sur Mellow dès que son compte Mellow est prêt ; problème avec Mellow lui-même (compte, vérification, carte, numéro fiscal, SMS, retrait) → support Mellow directement (chat dans l'appli Mellow, support@mellow.io) ; donne-lui l'étape qui manque, jamais une étape déjà faite, jamais la vérification d'identité si son pays ne l'exige pas.$t$)
   ) as x(regle)
  where not exists (select 1 from public.regles_bots r where r.regle = x.regle);
 
@@ -178,10 +178,12 @@ select 'tous', x.regle, true
 insert into public.support_documents (titre, contenu, audience, actif, ordre)
 select 'Parcours Mellow (seulement les posteurs payés par Mellow)', $doc$Mellow: how posters set up their account and get paid (for posters paid via Mellow only; posters in the United States are not concerned).
 
-Pay: every Monday via Mellow, for the week that just ended. The money lands on the Mellow balance; the poster withdraws it to their card (usually arrives in minutes). Mellow charges no fee for withdrawals. Weeks validated before the account is ready are kept and paid once it is ready.
+Why: we're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), posters set up their Mellow account (about 10 minutes). Weeks already done are kept and paid on Mellow. Performance bonuses (if eligible) go to those who move to Mellow and keep going with us.
+
+Pay: every Monday via Mellow, for the week that just ended. The money lands on the Mellow balance; the poster withdraws it to their card (usually arrives in minutes). Mellow charges no fee for withdrawals. Weeks already done are kept and paid on Mellow once the account is ready.
 
 Setup (about 10 minutes):
-1. Open the invitation email from Mellow (sender: Mellow, about joining Vik Studios) and click the link. The email address is already filled in: don't change it, otherwise the account isn't linked to us. No email? Check spam, or sign up on https://my.mellow.io with the same email address: it links to your invitation.
+1. Open the invitation email from Mellow (sender: Mellow, about joining Vik Studios) and click the link. The email address is already filled in: don't change it, otherwise the account isn't linked to us. No email? Check spam first; still nothing, tell us and we send it again.
 2. Create the account: first and last name as on the ID, a password of 8+ characters with an uppercase letter, a number and a special character (like ! or ?). Confirm the 6-digit code sent by email.
 3. Complete the profile (Tasks tab, "Complete Sign Up"): date of birth, citizenship (country of the passport or ID), phone number + SMS code (one phone number = one Mellow account), country of tax residence (where you live) and tax number (in most countries the national ID number), home address.
 4. Add a card (Finances): Visa or Mastercard debit card in EUR or USD. Not accepted: Maestro, UnionPay, Payoneer cards, US-issued cards.
@@ -191,7 +193,11 @@ Identity verification: not needed for most people (up to €2,500 per year can b
 
 Tax number by country: Hungary adóazonosító jel (10 digits, tax card "adókártya"); Brazil CPF; Serbia optional (PIB), can stay empty; Turkey T.C. Kimlik No (11 digits, ID card); Poland PESEL (11 digits); Romania CNP (13 digits, ID card); Latvia personas kods (11 digits); Lithuania asmens kodas (11 digits, ID); Italy codice fiscale (health card "tessera sanitaria"); Czech Republic and Slovakia rodné číslo (ID card); Greece AFM (9 digits); France numéro fiscal (13 digits, tax notice or impots.gouv.fr); Finland henkilötunnus; Montenegro JMBG (13 digits, ID card); Bosnia and Herzegovina JMBG/JIB (13 digits, ID card); Germany Steuerliche Identifikationsnummer (11 digits); Croatia OIB (11 digits, ID card); Spain DNI or NIE; Bulgaria EGN (10 digits, ID card); Sweden personnummer; Argentina CUIL (on the DNI); United Kingdom National Insurance number. No tax number at all: Mellow support (chat in the app or support@mellow.io).
 
-Common problems: email with "+" or "-" before the @ is refused by Mellow → give us another address, we invite it. "Email already exists" → already a Mellow account: just log in, we link it. "There's already an account using this tax number" → already a Mellow account with another email: tell us which one. Card refused on withdrawal → the money comes back to the Mellow balance in 1–2 business days; add another Visa/Mastercard. SMS code not arriving → wait 10 minutes and request again. Anything technical on Mellow's side → Mellow support (chat in the app, support@mellow.io).
+Mellow support: For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.
+
+Tell us only for what only we can fix: Mellow refuses your email ("+" or "-" before the @) or it's the wrong address → give us another address, we invite it. "Email already exists" → you already have a Mellow account: log in and tell us, we link it. "There's already an account using this tax number" → you already have a Mellow account with another email: tell us which one. No invitation after checking spam → tell us, we send it again.
+
+Tips before contacting Mellow support: card refused on withdrawal → the money comes back to the Mellow balance in 1–2 business days; add another Visa/Mastercard. SMS code not arriving → wait 10 minutes and request again.
 
 Two TikTok accounts: one Mellow account is enough, both are paid there.$doc$, 'poster', true, 20
  where not exists (select 1 from public.support_documents d where d.titre = 'Parcours Mellow (seulement les posteurs payés par Mellow)');
@@ -201,31 +207,31 @@ insert into public.reponses_officielles (question, reponse, ordre, actif, valide
 select x.question, x.reponse, x.ordre, true, now(), 'mellow', x.categorie, x.formulations, null, 'bot'
   from (values
     ($q$When am I paid?$q$,
-     $r$Every Monday via Mellow, for the week that just ended. The money lands on your Mellow balance and you withdraw it to your card (it usually arrives in minutes). Mellow charges you no fee. Weeks that are not validated are not paid.$r$,
+     $r$Every Monday via Mellow, for the week that just ended. The money lands on your Mellow balance and you withdraw it to your card (it usually arrives in minutes). Mellow charges you no fee. The weeks you've already done are kept and paid on Mellow; weeks that are not validated are not paid.$r$,
      4, 'paiement', array['when do I get paid', 'payment day', 'how often am I paid']),
     ($q$How do I set up my Mellow account?$q$,
-     $r$It takes about 10 minutes: open the invitation email from Mellow and create your account with the email already filled in (don't change it). Then, in the Tasks tab, click "Complete Sign Up" (date of birth, citizenship, phone + SMS code, country of tax residence and tax number, address), and add your Visa or Mastercard debit card in Finances. That's it: you're paid every Monday.$r$,
+     $r$It takes about 10 minutes: open the invitation email from Mellow (check your spam) and create your account with the email already filled in (don't change it). Then, in the Tasks tab, click "Complete Sign Up" (date of birth, citizenship, phone + SMS code, country of tax residence and tax number, which is your national ID number in most countries, address), and add a Visa or Mastercard debit card in EUR or USD in Finances. That's it: you're paid every Monday. For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$r$,
      5, 'paiement', array['how do I get paid', 'how to create my Mellow account', 'Mellow setup']),
     ($q$Why do I need a Mellow account?$q$,
-     $r$Mellow is the payment provider we now use to pay you, sorry for the extra step. It works the same way: you set up your account once (about 10 minutes), add your card, and you're paid every Monday.$r$,
+     $r$We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), set up your Mellow account (about 10 minutes): open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card in EUR or USD. The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.$r$,
      6, 'paiement', array['what is Mellow', 'is Mellow safe', 'why Mellow']),
     ($q$I didn't receive the Mellow invitation$q$,
-     $r$The invitation comes from Mellow (about joining Vik Studios). Check your spam folder. If it's not there, sign up on my.mellow.io with the same email address we pay you on: it links to your invitation.$r$,
+     $r$The invitation comes from Mellow (about joining Vik Studios). Check your spam folder. If it's not there either, reply here and we'll send you a new invitation.$r$,
      7, 'compte', array['no email from Mellow', 'where is the Mellow link', 'Mellow invite not received']),
     ($q$Which tax number does Mellow ask for?$q$,
-     $r$The tax number of your country of tax residence (where you live). In most countries it's simply your national ID number (for example PESEL in Poland, CNP in Romania, codice fiscale in Italy, CPF in Brazil, T.C. Kimlik No in Turkey). In Serbia it's optional. If you have no tax number at all, contact Mellow support (chat in the app or support@mellow.io).$r$,
+     $r$The tax number of your country of tax residence (where you live). In most countries it's simply your national ID number (for example PESEL in Poland, CNP in Romania, codice fiscale in Italy, CPF in Brazil, T.C. Kimlik No in Turkey). In Serbia it's optional. If you have no tax number at all, contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$r$,
      8, 'compte', array['tax number', 'TIN', 'tax ID Mellow']),
     ($q$Do I need to verify my identity on Mellow?$q$,
-     $r$Most people don't: you can withdraw up to €2,500 per year to a card without it. Mellow only asks for it in some countries, or if you want to withdraw to a bank account or a crypto wallet. If you need it: Profile → "Get verified" (photo of your ID, a short video selfie and a recent proof of address), about 20 minutes, without a VPN.$r$,
+     $r$Most people don't: you can withdraw up to €2,500 per year to a card without it. Mellow only asks for it in some countries, or if you want to withdraw to a bank account or a crypto wallet. If you need it: Profile → "Get verified" (photo of your ID, a short video selfie and a recent proof of address), about 20 minutes, without a VPN. For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$r$,
      9, 'compte', array['KYC Mellow', 'Mellow verification', 'Get verified']),
     ($q$Which card can I add on Mellow?$q$,
-     $r$A Visa or Mastercard debit card in EUR or USD, in Mellow under Finances. Maestro, UnionPay, Payoneer cards and US-issued cards aren't accepted.$r$,
+     $r$A Visa or Mastercard debit card in EUR or USD, in Mellow under Finances. Maestro, UnionPay, Payoneer cards and US-issued cards aren't accepted. For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$r$,
      10, 'paiement', array['card refused', 'can I use Revolut', 'bank account Mellow']),
     ($q$My card was refused when I withdrew my money$q$,
-     $r$The money comes back to your Mellow balance in 1 to 2 business days. Add another Visa or Mastercard debit card (EUR or USD, not Maestro, UnionPay, Payoneer or US-issued) and withdraw again.$r$,
+     $r$The money comes back to your Mellow balance in 1 to 2 business days. Add another Visa or Mastercard debit card (EUR or USD, not Maestro, UnionPay, Payoneer or US-issued) and withdraw again. For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$r$,
      11, 'paiement', array['withdrawal failed', 'withdrawal declined']),
     ($q$Mellow says my email already exists$q$,
-     $r$That means you already have a Mellow account with this address: just log in on my.mellow.io, it's linked to your invitation.$r$,
+     $r$That means you already have a Mellow account with this address: log in on my.mellow.io with it, and tell us here so we link it to Vik Studios on our side.$r$,
      12, 'compte', array['email already exists', 'I already have a Mellow account']),
     ($q$Mellow refuses my email address$q$,
      $r$Mellow doesn't accept addresses with a "+" or a "-" before the @. Reply here with another email address and we'll send you a new Mellow invitation.$r$,
@@ -252,15 +258,15 @@ select x.titre, x.contenu, 'poster', true, 'mellow', x.categorie
     ($q$Mellow: the SMS code doesn't arrive$q$,
      $c$Question : The SMS code from Mellow doesn't arrive.
 
-Réponse : Wait 10 minutes and request it again. One phone number can only be used for one Mellow account. Still nothing? Contact Mellow support (chat in the app or support@mellow.io).$c$, 'compte'),
+Réponse : Wait 10 minutes and request it again. One phone number can only be used for one Mellow account. Still nothing? Contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$c$, 'compte'),
     ($q$Mellow: password rules$q$,
      $c$Question : Mellow refuses my password.
 
-Réponse : Use at least 8 characters with an uppercase letter, a number and a special character (like ! or ?).$c$, 'compte'),
+Réponse : Use at least 8 characters with an uppercase letter, a number and a special character (like ! or ?). For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$c$, 'compte'),
     ($q$Mellow: where is my money after a payment$q$,
      $c$Question : Where is my money after I'm paid?
 
-Réponse : Every Monday your pay lands on your Mellow balance. Withdraw it to your Visa or Mastercard debit card in Mellow (it usually arrives in minutes, with no fee from Mellow).$c$, 'paiement')
+Réponse : Every Monday your pay lands on your Mellow balance. Withdraw it to your Visa or Mastercard debit card in Mellow (it usually arrives in minutes, with no fee from Mellow). For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.$c$, 'paiement')
   ) as x(titre, contenu, categorie)
  where not exists (select 1 from public.chatbot_contexte cc where cc.portee = 'mellow' and cc.titre = x.titre);
 

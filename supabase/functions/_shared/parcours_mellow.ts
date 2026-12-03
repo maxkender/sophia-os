@@ -82,8 +82,9 @@ export function emailRelanceMellow(e: EtatRelanceMellow, numero: number): { obje
     prenom ? `Hi ${prenom},` : "Hi,",
     ...(numero <= 1 ? [TEXTES_MELLOW.excuses] : []),
     `Your next step to get paid: ${prochaine}`,
-    "The whole setup takes about 10 minutes. Once your Mellow account is ready, you're paid every Monday via Mellow, and the weeks you've already validated are kept.",
-    "Stuck on a step? Contact Mellow support (the chat in the Mellow app, or support@mellow.io) for anything on Mellow's side.",
+    "The whole setup takes about 10 minutes: open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card in EUR or USD. Once your Mellow account is ready, you're paid every Monday via Mellow, and the weeks you've already done are kept and paid on Mellow.",
+    TEXTES_MELLOW.ligne_support,
+    "Tell us only if Mellow refuses your email or says it already exists, or if you got no invitation after checking your spam: just reply to this email.",
   ];
   return { objet, corps: paragraphes.join("\n\n") };
 }

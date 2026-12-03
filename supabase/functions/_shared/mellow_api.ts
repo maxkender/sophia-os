@@ -36,7 +36,9 @@ async function posterAuth(chemin: string, corps: unknown): Promise<{ r: Response
 }
 
 async function garder(coffre: CoffreMellow | undefined, corps: Record<string, unknown>): Promise<Session> {
-  if (coffre && typeof corps.refreshToken === "string") await coffre.ecrire(corps.refreshToken);
+  const refresh = corps.refreshToken ?? corps.refresh_token;
+  if (coffre && typeof refresh === "string") await coffre.ecrire(refresh);
+  else if (coffre) console.warn(`mellow : pas de jeton de renouvellement dans la réponse (champs : ${Object.keys(corps).join(",")})`);
   session = { token: String(corps.token), expire: Date.now() + 55 * 60_000, companyId: Deno.env.get("MELLOW_COMPANY_ID") ?? null };
   return session;
 }
@@ -52,6 +54,18 @@ export async function connecterMellow(coffre?: CoffreMellow, code?: string): Pro
     if (refresh) {
       const { r, corps } = await posterAuth("/token/refresh", { refreshToken: refresh });
       if (r?.ok && typeof corps.token === "string") return await garder(coffre, corps);
+      // 03/12 : Mellow change le jeton de renouvellement à chaque usage. Si une autre instance vient de le
+      // changer, celui qu'on a lu est périmé : on relit le coffre une fois et on réessaie, avant tout SMS.
+      const relu = await coffre.lire();
+      if (relu && relu !== refresh) {
+        const essai = await posterAuth("/token/refresh", { refreshToken: relu });
+        if (essai.r?.ok && typeof essai.corps.token === "string") return await garder(coffre, essai.corps);
+      }
+      // 03/12 : le renouvellement a échoué une fois sans trace. On note le statut et les NOMS des champs reçus
+      // (jamais leurs valeurs), pour comprendre pourquoi Mellow redemande un code SMS.
+      console.warn(`mellow : /token/refresh refusé (HTTP ${r?.status ?? "réseau"}), champs : ${Object.keys(corps).join(",")} ${resumeErreur(corps)}`);
+    } else {
+      console.warn("mellow : aucun jeton de renouvellement dans le coffre");
     }
   }
   const username = Deno.env.get("MELLOW_USERNAME");
@@ -65,6 +79,22 @@ export async function connecterMellow(coffre?: CoffreMellow, code?: string): Pro
     throw new ErreurMellow("double authentification : code SMS envoyé, relancer avec { action: \"code\", code }");
   }
   return await garder(coffre, corps);
+}
+
+/**
+ * 03/12 : teste le seul renouvellement (POST /token/refresh) sans jamais retomber sur /login, donc sans SMS.
+ * Renvoie le statut et les NOMS des champs reçus (jamais les valeurs) ; garde le nouveau jeton s'il y en a un.
+ */
+export async function testerRenouvellement(coffre: CoffreMellow): Promise<Record<string, unknown>> {
+  const refresh = await coffre.lire();
+  if (!refresh) return { ok: false, raison: "aucun jeton de renouvellement dans le coffre" };
+  const { r, corps } = await posterAuth("/token/refresh", { refreshToken: refresh });
+  const champs = Object.keys(corps);
+  if (r?.ok && typeof corps.token === "string") {
+    await garder(coffre, corps);
+    return { ok: true, statut: r.status, champs, nouveau_jeton_garde: typeof (corps.refreshToken ?? corps.refresh_token) === "string" };
+  }
+  return { ok: false, statut: r?.status ?? null, champs, erreur: resumeErreur(corps) };
 }
 
 function resumeErreur(corps: Record<string, unknown>): string {

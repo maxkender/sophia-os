@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o441",
+  "type_bleo": "full_test",
+  "titre": "les mots qui viennent de noms de personnes #mots #etymologie #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Éponymes connus : poubelle (préfet Poubelle), silhouette (Étienne de Silhouette), sandwich (comte de Sandwich), guillotine (Joseph-Ignace Guillotin), braille (Louis Braille). Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "texte_overlay": "les mots qui viennent\nde noms de personnes",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "742b6877"
+    },
+    {
+      "position": 2,
+      "media_id": "f11214f7",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "texte_overlay": "1. poubelle\n\nle préfet poubelle\nimposa les boîtes à ordures à paris.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "73113275"
+    },
+    {
+      "position": 4,
+      "texte_overlay": "2. silhouette\n\nétienne de silhouette,\nun ministre au nom devenu un mot.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "7b4f0f4e"
+    },
+    {
+      "position": 5,
+      "texte_overlay": "3. sandwich\n\nun comte anglais\nqui mangeait sans quitter son jeu.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "618c0198"
+    },
+    {
+      "position": 6,
+      "texte_overlay": "4. guillotine\n\ndu docteur guillotin,\nqui ne l'a pas inventée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "6ca710b2"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "5. braille\n\nlouis braille,\nqui l'a créé tout jeune.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "52808fc4"
+    },
+    {
+      "position": 8,
+      "texte_overlay": "tu en connais d'autres ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "72263cf7"
+    }
+  ]
+}

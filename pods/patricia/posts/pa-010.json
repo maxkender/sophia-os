@@ -1,0 +1,609 @@
+{
+ "id": "pa-010",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7486652887733488918",
+  "vues": 51900,
+  "publie_le": "2025-03-28",
+  "accroche": "Tu veux une séance abdos fessier à la maison ? Alors fait cette séance >>>"
+ },
+ "titre": {
+  "fr": "Séance express fessiers et abdos, sans matériel",
+  "en": "Quick glutes & abs workout, no equipment",
+  "hu": "Gyors fenék- és hasizomedzés, eszköz nélkül",
+  "sr": "Brzi trening za zadnjicu i stomak, bez opreme",
+  "it": "Allenamento veloce glutei e addominali, senza attrezzi",
+  "ro": "Antrenament rapid pentru fesieri și abdomen, fără echipament",
+  "pt-BR": "Treino rápido de glúteos e abdômen, sem equipamento"
+ },
+ "legendes": {
+  "fr": "à faire à la maison 🍑🔥\n\n#fessiers #abdos #sportalamaison #musculationfemme #pourtoi",
+  "en": "do it at home 🍑🔥\n\n#gluteworkout #absworkout #homeworkout #gymgirl #fyp",
+  "hu": "otthon is megy 🍑🔥\n\n#fenékedzés #hasizom #otthoniedzés #fitness #fyp",
+  "sr": "može i kod kuće 🍑🔥\n\n#zadnjica #stomak #treningkodkuće #fitnes #fyp",
+  "it": "da fare a casa 🍑🔥\n\n#glutei #addominali #allenamentoacasa #fitness #perte",
+  "ro": "de făcut acasă 🍑🔥\n\n#fesieri #abdomen #antrenamentacasa #fitness #pentrutine",
+  "pt-BR": "pra fazer em casa 🍑🔥\n\n#gluteos #abdomen #treinoemcasa #fitness #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7359622533177412353"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, « Séance express fessiers et abdos, sans matériel >>> », sur SA séance abdos-fessiers à la maison (51,9 k vues, 28/03/2025). SANS IA : sa couverture et 5 de ses 6 exercices au pixel près (images/source/7486652887733488918) ; sa 7e slide (« Montée de genoux oblique ») est laissée : ses répétitions touchent la tête du dessin. Ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée. Page Calyra ajoutée en 5e (« Et à table ? ») : fessiers et abdos se construisent avec la séance et ce qu’on mange ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7486652887733488918/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486652887733488918",
+   "slide": 1
+  },
+  "images/source/7486652887733488918/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486652887733488918",
+   "slide": 2
+  },
+  "images/source/7486652887733488918/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486652887733488918",
+   "slide": 3
+  },
+  "images/source/7486652887733488918/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486652887733488918",
+   "slide": 4
+  },
+  "images/source/7486652887733488918/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486652887733488918",
+   "slide": 5
+  },
+  "images/source/7486652887733488918/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486652887733488918",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7486652887733488918/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      300,
+      1254,
+      480,
+      104
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      80,
+      915,
+      920,
+      260
+     ],
+     "taille": 66
+    }
+   ],
+   "fr": {
+    "q": "Séance express fessiers et abdos, sans matériel >>>"
+   },
+   "en": {
+    "q": "Quick glutes & abs workout, no equipment >>>"
+   },
+   "hu": {
+    "q": "Gyors fenék- és hasizomedzés, eszköz nélkül >>>"
+   },
+   "sr": {
+    "q": "Brzi trening za zadnjicu i stomak, bez opreme >>>"
+   },
+   "it": {
+    "q": "Allenamento veloce glutei e addominali, senza attrezzi >>>"
+   },
+   "ro": {
+    "q": "Antrenament rapid pentru fesieri și abdomen, fără echipament >>>"
+   },
+   "pt-BR": {
+    "q": "Treino rápido de glúteos e abdômen, sem equipamento >>>"
+   }
+  },
+  {
+   "image": "images/source/7486652887733488918/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      74,
+      558,
+      920,
+      54
+     ],
+     "taille": 52
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      400,
+      622,
+      270,
+      56
+     ],
+     "taille": 46
+    }
+   ],
+   "fr": {
+    "t": "Fentes arrières",
+    "r": "4x10reps"
+   },
+   "en": {
+    "t": "Reverse lunges",
+    "r": "4x10 reps"
+   },
+   "hu": {
+    "t": "Hátrafelé kitörés",
+    "r": "4x10 ism."
+   },
+   "sr": {
+    "t": "Iskoraci unazad",
+    "r": "4x10 pon."
+   },
+   "it": {
+    "t": "Affondi indietro",
+    "r": "4x10 rip."
+   },
+   "ro": {
+    "t": "Fandări înapoi",
+    "r": "4x10 rep."
+   },
+   "pt-BR": {
+    "t": "Afundo para trás",
+    "r": "4x10 rep."
+   }
+  },
+  {
+   "image": "images/source/7486652887733488918/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      74,
+      530,
+      920,
+      78
+     ],
+     "taille": 61
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      294,
+      610,
+      480,
+      52
+     ],
+     "taille": 42
+    }
+   ],
+   "fr": {
+    "t": "Donkey kicks",
+    "r": "4x10reps"
+   },
+   "en": {
+    "t": "Donkey kicks",
+    "r": "4x10 reps"
+   },
+   "hu": {
+    "t": "Térdelő hátralendítés",
+    "r": "4x10 ism."
+   },
+   "sr": {
+    "t": "Donkey kicks",
+    "r": "4x10 pon."
+   },
+   "it": {
+    "t": "Donkey kicks",
+    "r": "4x10 rip."
+   },
+   "ro": {
+    "t": "Donkey kicks",
+    "r": "4x10 rep."
+   },
+   "pt-BR": {
+    "t": "Coice",
+    "r": "4x10 rep."
+   }
+  },
+  {
+   "image": "images/source/7486652887733488918/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      74,
+      576,
+      920,
+      74
+     ],
+     "taille": 58
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      294,
+      668,
+      480,
+      58
+     ],
+     "taille": 45
+    }
+   ],
+   "fr": {
+    "t": "Squat",
+    "r": "3x10reps"
+   },
+   "en": {
+    "t": "Squat",
+    "r": "3x10 reps"
+   },
+   "hu": {
+    "t": "Guggolás",
+    "r": "3x10 ism."
+   },
+   "sr": {
+    "t": "Čučanj",
+    "r": "3x10 pon."
+   },
+   "it": {
+    "t": "Squat",
+    "r": "3x10 rip."
+   },
+   "ro": {
+    "t": "Genuflexiuni",
+    "r": "3x10 rep."
+   },
+   "pt-BR": {
+    "t": "Agachamento",
+    "r": "3x10 rep."
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et à table ?",
+    "c": "fessiers et abdos se construisent avec la séance et avec ce que tu manges : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And at the table?",
+    "c": "glutes and abs are built with your workout and with what you eat: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És az asztalnál?",
+    "c": "a fenék- és hasizmok az edzéssel és azzal épülnek, amit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A za stolom?",
+    "c": "zadnjica i stomak se grade treningom i onim što jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E a tavola?",
+    "c": "glutei e addominali si costruiscono con l’allenamento e con quello che mangi: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Și la masă?",
+    "c": "fesierii și abdomenul se construiesc cu antrenament și cu ce mănânci: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E na mesa?",
+    "c": "glúteos e abdômen se constroem com o treino e com o que você come: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7486652887733488918/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      74,
+      628,
+      920,
+      68
+     ],
+     "taille": 53
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      294,
+      703,
+      480,
+      58
+     ],
+     "taille": 44
+    }
+   ],
+   "fr": {
+    "t": "Crunch oblique",
+    "r": "3x12reps"
+   },
+   "en": {
+    "t": "Oblique crunch",
+    "r": "3x12 reps"
+   },
+   "hu": {
+    "t": "Ferde hasprés",
+    "r": "3x12 ism."
+   },
+   "sr": {
+    "t": "Kosi trbušnjaci",
+    "r": "3x12 pon."
+   },
+   "it": {
+    "t": "Crunch obliquo",
+    "r": "3x12 rip."
+   },
+   "ro": {
+    "t": "Abdomene oblice",
+    "r": "3x12 rep."
+   },
+   "pt-BR": {
+    "t": "Abdominal oblíquo",
+    "r": "3x12 rep."
+   }
+  },
+  {
+   "image": "images/source/7486652887733488918/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      570,
+      920,
+      130
+     ],
+     "taille": 52
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      322,
+      718,
+      420,
+      50
+     ],
+     "taille": 41
+    }
+   ],
+   "fr": {
+    "t": "Rapprochement de\njambes",
+    "r": "3x12reps"
+   },
+   "en": {
+    "t": "Tuck-ups",
+    "r": "3x12 reps"
+   },
+   "hu": {
+    "t": "Térdfelhúzás\nülésben",
+    "r": "3x12 ism."
+   },
+   "sr": {
+    "t": "Privlačenje\nkolena",
+    "r": "3x12 pon."
+   },
+   "it": {
+    "t": "Raccolte",
+    "r": "3x12 rip."
+   },
+   "ro": {
+    "t": "Strângeri\nde genunchi",
+    "r": "3x12 rep."
+   },
+   "pt-BR": {
+    "t": "Encolhimento\nde pernas",
+    "r": "3x12 rep."
+   }
+  }
+ ]
+}

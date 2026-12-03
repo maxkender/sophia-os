@@ -1,0 +1,132 @@
+{
+ "id": "dr-089",
+ "format": "liste",
+ "titre": {
+  "en": "5 philosophy ideas that hit different once you get them",
+  "it": "5 idee filosofiche che ti colpiscono quando le capisci",
+  "tr": "anladığında başka vuran 5 felsefi fikir"
+ },
+ "legendes": {
+  "en": "#philosophy #stoicism #mindset #lockedin",
+  "it": "#filosofia #stoicismo #pensiero #crescitapersonale",
+  "tr": "#felsefe #stoacılık #düşünce #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "оригинальный звук - butazer",
+  "url": "https://www.tiktok.com/music/original-sound-7648276161688062742"
+ },
+ "notes": "Déclinaison G2 de dr-065 (meilleur passage it 14 k, r 4,91) : accroche reformulée (« hit different once you get them »), autres idées. Faits : Héraclite (fr. B12/B91) ; Descartes, Discours de la méthode (1637) ; Épicure (pain et eau, « un petit pot de fromage ») ; Sénèque, Lettres à Lucilius, 13. Images Seedream et tableau de la banque. Angle de placement sans objet (ni classement ni conseils). En, it, tr ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 philosophy ideas that hit different once you get them",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(part six)"
+   },
+   "it": {
+    "titre": "5 idee filosofiche che ti colpiscono quando le capisci",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(parte sei)"
+   },
+   "tr": {
+    "titre": "anladığında başka vuran 5 felsefi fikir",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(altıncı bölüm)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Panta rhei",
+    "texte": "heraclitus, around 500 bc: you can't step into the same river twice, because it's not the same water, and you're not the same person",
+    "image": "images/riviere.jpg"
+   },
+   "it": {
+    "titre": "Panta rhei",
+    "texte": "eraclito, intorno al 500 a.c.: non puoi entrare due volte nello stesso fiume, perché non è la stessa acqua e tu non sei la stessa persona",
+    "image": "images/riviere.jpg"
+   },
+   "tr": {
+    "titre": "Panta rhei",
+    "texte": "herakleitos, mö 500 civarı: aynı nehre iki kez giremezsin, çünkü ne su aynı sudur ne de sen aynı kişisin",
+    "image": "images/riviere.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "I think, therefore I am",
+    "texte": "in 1637 descartes decided to doubt everything he could. the one thing left standing: the fact that he was doubting. so he had to exist",
+    "image": "images/bougie-plume.jpg"
+   },
+   "it": {
+    "titre": "Penso, dunque sono",
+    "texte": "nel 1637 cartesio decise di dubitare di tutto il possibile. l'unica cosa rimasta in piedi: il fatto che stava dubitando. quindi doveva esistere",
+    "image": "images/bougie-plume.jpg"
+   },
+   "tr": {
+    "titre": "Düşünüyorum, öyleyse varım",
+    "texte": "1637'de descartes şüphe edebileceği her şeyden şüphe etmeye karar verdi. ayakta kalan tek şey: şüphe ettiği gerçeği. demek ki var olmalıydı",
+    "image": "images/bougie-plume.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes, a lesson written by an actual professor, then a quiz so it sticks. one big idea a day",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti, una lezione scritta da un vero professore, poi un quiz per fissarla. una grande idea al giorno",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. günde bir büyük fikir",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Simple pleasures",
+    "texte": "epicurus is famous for pleasure, but he lived on bread and water and said a little pot of cheese was a feast. his point: need less, enjoy more",
+    "image": "images/pain-eau.jpg"
+   },
+   "it": {
+    "titre": "Piaceri semplici",
+    "texte": "epicuro è famoso per il piacere, ma viveva di pane e acqua e diceva che un po' di formaggio era un banchetto. il punto: avere bisogno di meno, godere di più",
+    "image": "images/pain-eau.jpg"
+   },
+   "tr": {
+    "titre": "Basit zevkler",
+    "texte": "epikuros hazla ünlüdür ama ekmek ve suyla yaşardı ve biraz peynirin ona ziyafet gibi geldiğini söylerdi. mesele: daha az ihtiyaç, daha çok keyif",
+    "image": "images/pain-eau.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Suffering in advance",
+    "texte": "seneca, letter 13: we suffer more often in imagination than in reality. most of what you fear tonight won't happen the way you picture it",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "it": {
+    "titre": "Soffrire in anticipo",
+    "texte": "seneca, lettera 13: soffriamo più spesso nell'immaginazione che nella realtà. quasi tutto quello che temi stasera non andrà come te lo immagini",
+    "image": "images/lectrice-endormie.jpg"
+   },
+   "tr": {
+    "titre": "Önceden acı çekmek",
+    "texte": "seneca, 13. mektup: gerçekte olduğundan daha sık hayalimizde acı çekeriz. bu gece korktuğun şeylerin çoğu hayal ettiğin gibi olmayacak",
+    "image": "images/lectrice-endormie.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "52cfad26-30ba-4655-ae00-cc6e3bd58943"
+}

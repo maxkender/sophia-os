@@ -49,6 +49,8 @@ import {
   type RemarqueType,
   trier,
   choisirRetoursAEnvoyer,
+  estLangueRtl,
+  RAISON_RTL,
   DELAI_ENTRE_RETOURS_JOURS,
   ENVOI_MANUEL_JOURS_MAX,
   ERREUR_JETON_REFUSE,
@@ -628,7 +630,7 @@ interface LigneEnvoi {
   remarques: unknown;
   defauts: Defaut[];
   comptes: { handle_tiktok: string | null; persona_nom: string | null } | null;
-  passages: { contenus: { source_url: string | null; contenu_labels: Array<{ label_id: string }> | null } | null } | null;
+  passages: { langue?: string | null; contenus: { source_url: string | null; contenu_labels: Array<{ label_id: string }> | null } | null } | null;
 }
 
 /**
@@ -660,14 +662,19 @@ async function envoyerRetours(supabase: Client, types: RemarqueType[], jourManue
 
   const { data, error } = await supabase
     .from("relectures_auto")
-    .select("id, post_id, poster_id, publie_url, brouillon, remarques, defauts, comptes(handle_tiktok, persona_nom), passages(contenus(source_url, contenu_labels(label_id)))")
+    .select("id, post_id, poster_id, publie_url, brouillon, remarques, defauts, comptes(handle_tiktok, persona_nom), passages(langue, contenus(source_url, contenu_labels(label_id)))")
     .eq("jour", jour)
     .eq("origine", "cron")
     .eq("statut", "fait")
     .not("brouillon", "is", null)
     .is("envoi", null);
   if (error) throw error;
-  const lignes = (data ?? []) as unknown as LigneEnvoi[];
+  const toutes = (data ?? []) as unknown as LigneEnvoi[];
+  // 2/12 (Max) : pas de retour de mise en page pour l'hébreu, l'arabe… (droite à gauche) : noté, jamais envoyé.
+  const langueDe = (l: LigneEnvoi) => (Array.isArray(l.passages) ? l.passages[0] : l.passages)?.langue ?? null;
+  const rtl = toutes.filter((l) => estLangueRtl(langueDe(l))).map((l) => l.id);
+  for (let i = 0; i < rtl.length; i += 100) await maj(supabase, rtl.slice(i, i + 100), { envoi: RAISON_RTL, envoi_at: new Date().toISOString() });
+  const lignes = toutes.filter((l) => !estLangueRtl(langueDe(l)));
   if (lignes.length === 0) return 0;
 
   const postIds = [...new Set(lignes.map((l) => l.post_id).filter((x): x is string => Boolean(x)))];

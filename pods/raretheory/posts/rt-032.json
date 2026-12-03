@@ -5,13 +5,15 @@
     "en": "deep ideas that will rewire ur brain",
     "de": "tiefe ideen, die dein hirn neu verdrahten",
     "it": "idee profonde che ti riprogrammano il cervello",
-    "sv": "djupa idéer som kan koppla om hjärnan"
+    "sv": "djupa idéer som kan koppla om hjärnan",
+    "ro": "idei profunde care îți resetează creierul"
   },
   "legendes": {
     "en": "people have been asking the same big questions for 2,500 years. the answers are still worth knowing.\n\nschools of thought, thought experiments, eastern philosophy, the big questions and the philosophers worth reading.\n\npick one and think about it on ur next walk.\n\nsave this for ur next 3am thought.\n\n#philosophy #stoicism #learning #curiosity #studytok",
     "de": "menschen stellen seit 2.500 jahren dieselben großen fragen. die antworten lohnen sich immer noch.\n\ndenkschulen, gedankenexperimente, östliche philosophie, die großen fragen und die philosophen, die sich zu lesen lohnen.\n\nsuch dir eins aus und denk bei deinem nächsten spaziergang darüber nach.\n\nspeicher dir das für deinen nächsten gedanken um 3 uhr nachts.\n\n#studytok #learning #philosophie #stoizismus #allgemeinwissen",
     "it": "da 2.500 anni le persone si fanno le stesse grandi domande. le risposte vale ancora la pena conoscerle.\n\nscuole di pensiero, esperimenti mentali, filosofia orientale, le grandi domande e i filosofi da leggere.\n\nscegline uno e pensaci durante la prossima passeggiata.\n\nsalvalo per il tuo prossimo pensiero delle 3 di notte.\n\n#philosophy #stoicism #learning #curiosity #studytok #filosofia #imparaconte #perte",
-    "sv": "folk har ställt samma stora frågor i 2 500 år. svaren är fortfarande värda att känna till.\n\nfilosofiska skolor, tankeexperiment, österländsk filosofi, de stora frågorna och filosoferna som är värda att läsa.\n\nvälj en och tänk på den på nästa promenad.\n\nspara det här till nästa tanke klockan 3 på natten.\n\n#filosofi #stoicism #learning #studytok #fördig"
+    "sv": "folk har ställt samma stora frågor i 2 500 år. svaren är fortfarande värda att känna till.\n\nfilosofiska skolor, tankeexperiment, österländsk filosofi, de stora frågorna och filosoferna som är värda att läsa.\n\nvälj en och tänk på den på nästa promenad.\n\nspara det här till nästa tanke klockan 3 på natten.\n\n#filosofi #stoicism #learning #studytok #fördig",
+    "ro": "oamenii pun aceleași întrebări mari de 2.500 de ani. răspunsurile încă merită știute.\n\nșcoli de gândire, experimente mentale, filozofie orientală, marile întrebări și filozofii care merită citiți.\n\nalege una și gândește-te la ea la următoarea plimbare.\n\nsalvează asta pt următorul gând de la 3 noaptea.\n\n#studytok #learning #filozofie #stoicism #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -55,6 +57,10 @@
       "sv": {
         "titre": "djupa idéer som kan\nkoppla om hjärnan",
         "sous_titre": "direkt från filosofin"
+      },
+      "ro": {
+        "titre": "idei profunde care îți\nresetează creierul",
+        "sous_titre": "direct din filozofie"
       }
     },
     {
@@ -126,6 +132,23 @@
           "Nihilism",
           "Transcendentalism"
         ]
+      },
+      "ro": {
+        "titre": "Școli de gândire",
+        "sujets": [
+          "Stoicismul",
+          "Existențialismul",
+          "Epicureismul",
+          "Absurdismul",
+          "Cinismul",
+          "Utilitarismul",
+          "Pragmatismul",
+          "Raționalismul",
+          "Empirismul",
+          "Scepticismul",
+          "Nihilismul",
+          "Transcendentalismul"
+        ]
       }
     },
     {
@@ -193,6 +216,22 @@
           "Fångarnas dilemma",
           "Descartes demon"
         ]
+      },
+      "ro": {
+        "titre": "Experimente mentale",
+        "sujets": [
+          "Peștera lui Platon",
+          "Corabia lui Tezeu",
+          "Mașina experiențelor",
+          "Vălul ignoranței",
+          "Creierul în cuvă",
+          "Camera lui Mary",
+          "Camera chinezească",
+          "Măgarul lui Buridan",
+          "Pariul lui Pascal",
+          "Dilema prizonierului",
+          "Geniul rău al lui Descartes"
+        ]
       }
     },
     {
@@ -223,6 +262,13 @@
         "paragraphes": [
           "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
           "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. filosofi är min favorit."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. filozofia e preferata mea."
         ]
       }
     },
@@ -288,6 +334,22 @@
           "Bhagavadgita",
           "Advaita vedanta",
           "Mohism",
+          "Wabi-sabi",
+          "Mono no aware"
+        ]
+      },
+      "ro": {
+        "titre": "Filozofie orientală",
+        "sujets": [
+          "Taoismul",
+          "Confucianismul",
+          "Budismul zen",
+          "Wu wei",
+          "Yin și yang",
+          "Calea de mijloc",
+          "Bhagavad Gita",
+          "Advaita Vedanta",
+          "Mohismul",
           "Wabi-sabi",
           "Mono no aware"
         ]
@@ -357,6 +419,22 @@
           "Medvetandet",
           "Induktionsproblemet",
           "Moralisk tur"
+        ]
+      },
+      "ro": {
+        "titre": "Marile întrebări",
+        "sujets": [
+          "Liberul arbitru",
+          "Identitatea personală",
+          "Problema minte-corp",
+          "Ce este cunoașterea?",
+          "Sensul vieții",
+          "Ce este timpul?",
+          "Ce face arta să fie artă?",
+          "Ce este dreptatea?",
+          "Conștiința",
+          "Problema inducției",
+          "Norocul moral"
         ]
       }
     },
@@ -429,6 +507,23 @@
           "Simone de Beauvoir",
           "Albert Camus"
         ]
+      },
+      "ro": {
+        "titre": "Filozofi care merită citiți",
+        "sujets": [
+          "Socrate",
+          "Platon",
+          "Aristotel",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epictet",
+          "Confucius",
+          "Lao Zi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
       }
     },
     {
@@ -448,6 +543,10 @@
       "sv": {
         "texte": "spara det här och välj en idé. lev med den en hel dag och se om du fortfarande tänker likadant.",
         "gras": "ELLER.. fortsätt att aldrig fråga varför."
+      },
+      "ro": {
+        "texte": "salvează asta și alege o idee. stai cu ea o zi întreagă și vezi dacă mai gândești la fel.",
+        "gras": "SAU.. continuă să nu întrebi niciodată de ce."
       }
     }
   ]

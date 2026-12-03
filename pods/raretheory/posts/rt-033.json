@@ -5,13 +5,15 @@
     "en": "civilizations school forgot to mention",
     "de": "zivilisationen, die die schule übersprungen hat",
     "it": "civiltà di cui a scuola non ti hanno parlato",
-    "sv": "kulturer som skolan glömde att nämna"
+    "sv": "kulturer som skolan glömde att nämna",
+    "ro": "civilizații ignorate de ora de istorie"
   },
   "legendes": {
     "en": "history class went egypt, greece, rome. it skipped half the planet.\n\ncultures older than egypt, africa's great kingdoms, asia, the americas and the mediterranean before the greeks.\n\npick one and look at the ruins tonight.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok",
     "de": "im geschichtsunterricht hieß es ägypten, griechenland, rom. die halbe welt wurde übersprungen.\n\nkulturen, die älter sind als ägypten, die großen königreiche afrikas, asien, amerika und das mittelmeer vor den griechen.\n\nsuch dir eins aus und schau dir heute abend die ruinen an.\n\nspeicher dir das für dein nächstes geschichts-rabbit-hole.\n\n#studytok #learning #geschichte #antike #allgemeinwissen",
     "it": "a storia abbiamo fatto egitto, grecia, roma. e metà del pianeta è rimasta fuori.\n\nculture più antiche dell'egitto, i grandi regni dell'africa, l'asia, le americhe e il mediterraneo prima dei greci.\n\nscegline una e guarda le sue rovine stasera.\n\nsalvalo per il tuo prossimo rabbit hole di storia.\n\n#history #ancienthistory #learning #curiosity #studytok #storia #storiaantica #perte",
-    "sv": "historielektionerna gick egypten, grekland, rom. de hoppade över halva planeten.\n\nkulturer äldre än egypten, afrikas stora riken, asien, amerika och medelhavet före grekerna.\n\nvälj en och kolla på ruinerna i kväll.\n\nspara det här till ditt nästa historiska kaninhål.\n\n#historia #antiken #learning #studytok #fördig"
+    "sv": "historielektionerna gick egypten, grekland, rom. de hoppade över halva planeten.\n\nkulturer äldre än egypten, afrikas stora riken, asien, amerika och medelhavet före grekerna.\n\nvälj en och kolla på ruinerna i kväll.\n\nspara det här till ditt nästa historiska kaninhål.\n\n#historia #antiken #learning #studytok #fördig",
+    "ro": "la ora de istorie am trecut prin egipt, grecia, roma. și am sărit peste jumătate din planetă.\n\nculturi mai vechi decât egiptul, marile regate ale africii, asia, americile și mediterana dinainte de greci.\n\nalege una și uită-te diseară la ruinele ei.\n\nsalvează asta pt următorul tău rabbit hole istoric.\n\n#studytok #learning #istorie #istorieantica #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -55,6 +57,10 @@
       "sv": {
         "titre": "kulturer som skolan\nglömde att nämna",
         "sous_titre": "de flesta är äldre än du tror"
+      },
+      "ro": {
+        "titre": "civilizații ignorate de\nora de istorie",
+        "sous_titre": "mai vechi decât ai crede"
       }
     },
     {
@@ -117,6 +123,21 @@
           "Nabta Playa",
           "'Ain Ghazal",
           "Vinčakulturen"
+        ]
+      },
+      "ro": {
+        "titre": "Mai vechi decât Egiptul",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Ierihon",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "Cultura Vinča"
         ]
       }
     },
@@ -181,6 +202,21 @@
           "Mapungubwe",
           "Garamanterna"
         ]
+      },
+      "ro": {
+        "titre": "Africa",
+        "sujets": [
+          "Regatul Kush",
+          "Aksum",
+          "Marele Zimbabwe",
+          "Imperiul Mali",
+          "Cartagina",
+          "Cultura Nok",
+          "Coasta Swahili",
+          "Regatul Benin",
+          "Mapungubwe",
+          "Garamanții"
+        ]
       }
     },
     {
@@ -244,6 +280,21 @@
           "Kushanriket",
           "Champa"
         ]
+      },
+      "ro": {
+        "titre": "Asia",
+        "sujets": [
+          "Valea Indusului",
+          "Imperiul Khmer",
+          "Dinastia Shang",
+          "Sanxingdui",
+          "Regatul Ryukyu",
+          "Imperiul Srivijaya",
+          "Regatul Silla",
+          "Bagan",
+          "Imperiul Kușan",
+          "Champa"
+        ]
       }
     },
     {
@@ -274,6 +325,13 @@
         "paragraphes": [
           "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
           "10 minuter om dagen, och världen blev mycket större än min historiebok."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și lumea a devenit mult mai mare decât manualul meu de istorie."
         ]
       }
     },
@@ -342,6 +400,22 @@
           "Chaco Canyon",
           "Mochekulturen"
         ]
+      },
+      "ro": {
+        "titre": "Americile",
+        "sujets": [
+          "Olmecii",
+          "Mayașii",
+          "Teotihuacan",
+          "Zapotecii",
+          "Caral",
+          "Cultura Nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "Chimú",
+          "Canionul Chaco",
+          "Cultura Moche"
+        ]
       }
     },
     {
@@ -405,6 +479,21 @@
           "Urartu",
           "Kykladkulturen"
         ]
+      },
+      "ro": {
+        "titre": "Înainte de greci",
+        "sujets": [
+          "Minoicii",
+          "Micenienii",
+          "Etruscii",
+          "Fenicienii",
+          "Hitiții",
+          "Civilizația nuragică",
+          "Tracii",
+          "Tartessos",
+          "Urartu",
+          "Cultura cicladică"
+        ]
       }
     },
     {
@@ -424,6 +513,10 @@
       "sv": {
         "texte": "spara det här och välj en att börja med. kolla upp hur de levde, vad de byggde och varför de försvann.",
         "gras": "ELLER.. fortsätt tro att historia bara är grekland och rom."
+      },
+      "ro": {
+        "texte": "salvează asta și alege una ca să începi. caută cum trăiau, ce au construit și de ce au dispărut.",
+        "gras": "SAU.. crede în continuare că istoria înseamnă doar grecia și roma."
       }
     }
   ]

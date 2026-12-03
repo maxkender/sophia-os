@@ -36,7 +36,7 @@ export const NUMEROS_FISCAUX: Record<string, string> = {
   HU: "Hungary: your adóazonosító jel (10 digits, on your tax card « adókártya »)",
   BR: "Brazil: your CPF",
   RS: "Serbia: optional (PIB), you can leave it empty",
-  TR: "Turkey: your T.C. Kimlik No (11 digits, on your ID card)",
+  TR: "Turkey: your T.C. Kimlik No (11 digits, on your ID card) and your Vergi Kimlik Numarası (VKN, 10 digits, on ivd.gib.gov.tr). Add a card, not a bank account: Turkey is not in Mellow's bank account list, that's normal",
   PL: "Poland: your PESEL (11 digits)",
   RO: "Romania: your CNP (13 digits, on your ID card)",
   LV: "Latvia: your personas kods (11 digits)",
@@ -61,7 +61,7 @@ export const NUMEROS_FISCAUX: Record<string, string> = {
 
 /** Les noms locaux des numéros (jamais traduits). */
 export const NOMS_NUMEROS_FISCAUX = [
-  "adóazonosító jel", "adókártya", "CPF", "PIB", "T.C. Kimlik No", "PESEL", "CNP", "personas kods", "asmens kodas",
+  "adóazonosító jel", "adókártya", "CPF", "PIB", "T.C. Kimlik No", "Vergi Kimlik Numarası", "VKN", "ivd.gib.gov.tr", "PESEL", "CNP", "personas kods", "asmens kodas",
   "codice fiscale", "tessera sanitaria", "rodné číslo", "AFM", "numéro fiscal", "impots.gouv.fr", "henkilötunnus", "JMBG/JIB",
   "JMBG", "Steuerliche Identifikationsnummer", "Steuer-ID", "OIB", "DNI", "NIE", "EGN", "personnummer", "CUIL",
   "National Insurance number",

@@ -8,10 +8,22 @@
   "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
  },
  "titre": {
-  "en": "6 wellness habits that make winter feel cozier in a week"
+  "en": "6 wellness habits that make winter feel cozier in a week",
+  "fr": "6 habitudes wellness pour un hiver plus cosy en une semaine",
+  "de": "6 wellness-gewohnheiten, die den winter in einer woche gemütlicher machen",
+  "it": "6 abitudini wellness che rendono l'inverno più cozy in una settimana",
+  "hu": "6 wellness szokás, amitől egy hét alatt meghittebb lesz a tél",
+  "ro": "6 obiceiuri wellness care fac iarna mai cozy într-o săptămână",
+  "el": "6 wellness συνήθειες που κάνουν τον χειμώνα πιο cozy σε μια βδομάδα"
  },
  "legendes": {
-  "en": "winter, but make it cozy 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving"
+  "en": "winter, but make it cozy 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving",
+  "fr": "l'hiver, mais en version cosy 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving",
+  "de": "winter, aber gemütlich 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving",
+  "it": "inverno, ma in versione cozy 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving",
+  "hu": "tél, de cozy verzióban 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving",
+  "ro": "iarnă, dar în varianta cozy 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving",
+  "el": "χειμώνας, αλλά cozy 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving"
  },
  "musique": {
   "titre": "save a prayer",
@@ -38,6 +50,30 @@
    "en": {
     "titre": "6 wellness habits that make winter feel cozier in a week",
     "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness pour un hiver plus cosy en une semaine",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "6 wellness-gewohnheiten, die den winter in einer woche gemütlicher machen",
+    "note": "(die echt wirken)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness che rendono l'inverno più cozy in una settimana",
+    "note": "(funzionano davvero)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, amitől egy hét alatt meghittebb lesz a tél",
+    "note": "(tényleg működnek)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness care fac iarna mai cozy într-o săptămână",
+    "note": "(chiar funcționează)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες που κάνουν τον χειμώνα πιο cozy σε μια βδομάδα",
+    "note": "(που όντως πιάνουν)"
    }
   },
   {
@@ -51,6 +87,60 @@
      "two or three candles, _a small lamp_"
     ],
     "chute": "soft light, _soft mood_"
+   },
+   "fr": {
+    "titre": "des bougies _au lieu du plafonnier_",
+    "intro": "après 18h, _que de la lumière douce_",
+    "paragraphes": [
+     "une lumière chaude et basse rend la soirée _calme au lieu de déprimante_",
+     "deux ou trois bougies, _une petite lampe_"
+    ],
+    "chute": "lumière douce, _humeur douce_"
+   },
+   "de": {
+    "titre": "kerzen _statt deckenlicht_",
+    "intro": "ab 18 uhr _nur sanftes licht_",
+    "paragraphes": [
+     "warmes, gedimmtes licht macht einen dunklen abend _ruhig statt trist_",
+     "zwei, drei kerzen, _eine kleine lampe_"
+    ],
+    "chute": "sanftes licht, _sanfte stimmung_"
+   },
+   "it": {
+    "titre": "candele _invece della luce grande_",
+    "intro": "dopo le 18, _solo luce soffusa_",
+    "paragraphes": [
+     "una luce calda e bassa rende una sera buia _calma invece che triste_",
+     "due o tre candele, _una piccola lampada_"
+    ],
+    "chute": "luce soffice, _mood soffice_"
+   },
+   "hu": {
+    "titre": "gyertyák _a nagy lámpa helyett_",
+    "intro": "este 6 után _csak lágy fény_",
+    "paragraphes": [
+     "a meleg, tompa fénytől a sötét este _nyugodt lesz, nem nyomasztó_",
+     "két-három gyertya, _egy kis lámpa_"
+    ],
+    "chute": "lágy fény, _lágy hangulat_"
+   },
+   "ro": {
+    "titre": "lumânări _în loc de lustră_",
+    "intro": "după 18, _doar lumină caldă_",
+    "paragraphes": [
+     "lumina caldă și slabă face o seară întunecată _liniștită, nu mohorâtă_",
+     "două-trei lumânări, _o veioză_"
+    ],
+    "chute": "lumină blândă, _stare blândă_"
+   },
+   "el": {
+    "titre": "κεριά _αντί για το μεγάλο φως_",
+    "intro": "μετά τις 6, _μόνο απαλό φως_",
+    "paragraphes": [
+     "το ζεστό, χαμηλό φως κάνει ένα σκοτεινό βράδυ _ήρεμο αντί για μουντό_",
+     "δύο-τρία κεριά, _ένα μικρό φωτιστικό_"
+    ],
+    "chute": "απαλό φως, _απαλή διάθεση_"
    }
   },
   {
@@ -64,6 +154,60 @@
      "herbal after 4pm, _so sleep stays easy_"
     ],
     "chute": "warm hands, _calm head_"
+   },
+   "fr": {
+    "titre": "un thé _sous le plaid_",
+    "intro": "le rituel de 16h _que l'hiver mérite_",
+    "paragraphes": [
+     "une tasse chaude entre les mains, c'est _la pause la plus cosy_ de la journée",
+     "infusion après 16h, _pour bien dormir_"
+    ],
+    "chute": "mains au chaud, _tête calme_"
+   },
+   "de": {
+    "titre": "tee _unter der decke_",
+    "intro": "das 16-uhr-ritual, _das der winter verdient_",
+    "paragraphes": [
+     "eine warme tasse in den händen ist _die gemütlichste pause_ des tages",
+     "nach 16 uhr kräutertee, _damit der schlaf leicht bleibt_"
+    ],
+    "chute": "warme hände, _ruhiger kopf_"
+   },
+   "it": {
+    "titre": "tè _sotto la coperta_",
+    "intro": "il rituale delle 16 _che l'inverno merita_",
+    "paragraphes": [
+     "una tazza calda tra le mani è _la pausa più cozy_ della giornata",
+     "tisana dopo le 16, _così il sonno resta facile_"
+    ],
+    "chute": "mani calde, _testa calma_"
+   },
+   "hu": {
+    "titre": "tea _a takaró alatt_",
+    "intro": "a délután 4-es rituálé, _ami jár a télnek_",
+    "paragraphes": [
+     "egy meleg bögre a kezedben _a nap legmeghittebb szünete_",
+     "4 után gyógytea, _hogy könnyen aludj_"
+    ],
+    "chute": "meleg kezek, _nyugodt fej_"
+   },
+   "ro": {
+    "titre": "ceai _sub pătură_",
+    "intro": "ritualul de la 16 _pe care iarna îl merită_",
+    "paragraphes": [
+     "o cană caldă în mâini e _cea mai cozy pauză_ a zilei",
+     "ceai de plante după 16, _ca somnul să vină ușor_"
+    ],
+    "chute": "mâini calde, _minte calmă_"
+   },
+   "el": {
+    "titre": "τσάι _κάτω από την κουβέρτα_",
+    "intro": "το τελετουργικό των 4 _που αξίζει στον χειμώνα_",
+    "paragraphes": [
+     "μια ζεστή κούπα στα χέρια είναι _το πιο cozy διάλειμμα_ της μέρας",
+     "αφέψημα μετά τις 4, _για να κοιμάσαι εύκολα_"
+    ],
+    "chute": "ζεστά χέρια, _ήρεμο μυαλό_"
    }
   },
   {
@@ -77,6 +221,60 @@
      "a cup, a candle, _no screen_"
     ],
     "chute": "slow down _with the light_"
+   },
+   "fr": {
+    "titre": "une tasse _à la fenêtre le soir_",
+    "intro": "il fait nuit à 16h de toute façon, _alors pause_",
+    "paragraphes": [
+     "cinq minutes au calme à regarder les lampadaires s'allumer _et la journée paraît complète_",
+     "une tasse, une bougie, _zéro écran_"
+    ],
+    "chute": "ralentis _avec la lumière_"
+   },
+   "de": {
+    "titre": "ein tee _am fenster bei dämmerung_",
+    "intro": "um 16 uhr ist's eh dunkel, _also pause_",
+    "paragraphes": [
+     "fünf ruhige minuten, in denen die straßenlaternen angehen, _und der tag fühlt sich rund an_",
+     "eine tasse, eine kerze, _kein bildschirm_"
+    ],
+    "chute": "runterfahren _mit dem licht_"
+   },
+   "it": {
+    "titre": "una tazza _all'imbrunire_",
+    "intro": "tanto alle 16 è già buio, _quindi pausa_",
+    "paragraphes": [
+     "cinque minuti tranquilli a guardare i lampioni accendersi _e la giornata sembra completa_",
+     "una tazza, una candela, _niente schermi_"
+    ],
+    "chute": "rallenta _con la luce_"
+   },
+   "hu": {
+    "titre": "egy bögre _az ablaknál alkonyatkor_",
+    "intro": "délután 4-kor úgyis sötét van, _szóval állj meg_",
+    "paragraphes": [
+     "öt csendes perc, ahogy kigyúlnak az utcai lámpák, _és teljesnek érzed a napot_",
+     "egy bögre, egy gyertya, _semmi képernyő_"
+    ],
+    "chute": "lassíts _a fénnyel együtt_"
+   },
+   "ro": {
+    "titre": "o cană _la fereastră, în amurg_",
+    "intro": "oricum e întuneric la 16, _așa că ia o pauză_",
+    "paragraphes": [
+     "cinci minute liniștite privind cum se aprind felinarele _și ziua pare completă_",
+     "o cană, o lumânare, _fără ecran_"
+    ],
+    "chute": "încetinește _odată cu lumina_"
+   },
+   "el": {
+    "titre": "κούπα _στο παράθυρο το σούρουπο_",
+    "intro": "έτσι κι αλλιώς σκοτεινιάζει στις 4, _οπότε κάνε παύση_",
+    "paragraphes": [
+     "πέντε ήσυχα λεπτά βλέποντας τα φώτα του δρόμου ν' ανάβουν _και η μέρα μοιάζει ολοκληρωμένη_",
+     "μια κούπα, ένα κερί, _καμία οθόνη_"
+    ],
+    "chute": "χαλάρωσε _μαζί με το φως_"
    }
   },
   {
@@ -98,6 +296,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "_plats chauds_, pas de livraison",
+    "intro": "l'hiver, j'ai envie de _tout me faire livrer_",
+    "paragraphes": [
+     "patate douce rôtie et poulet, c'est tout aussi cosy et _bien plus rassasiant_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon assiette avec une seule photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_warme teller_ statt lieferdienst",
+    "intro": "im winter will ich mir _alles liefern lassen_",
+    "paragraphes": [
+     "ofen-süßkartoffel mit hähnchen ist mindestens so gemütlich und _viel sättigender_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "_piatti caldi_, non delivery",
+    "intro": "d'inverno vorrei _farmi portare tutto a casa_",
+    "paragraphes": [
+     "patata dolce al forno e pollo sono altrettanto cozy e _molto più sazianti_",
+     "il mio consiglio: l'app Calyra mi mostra _calorie e macro_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_meleg tányérok_, nem rendelés",
+    "intro": "télen _mindent házhoz rendelnék_",
+    "paragraphes": [
+     "a sült édesburgonya csirkével ugyanolyan meghitt, és _sokkal laktatóbb_",
+     "a tippem: a Calyra alkalmazás egyetlen fotóból megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_farfurii calde_, nu livrare",
+    "intro": "iarna îmi vine _să comand totul acasă_",
+    "paragraphes": [
+     "cartoful dulce copt cu pui e la fel de cozy și _mult mai sățios_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ farfuriei dintr-o singură poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_ζεστά πιάτα_, όχι ντελίβερι",
+    "intro": "ο χειμώνας με κάνει να θέλω _να παραγγέλνω τα πάντα_",
+    "paragraphes": [
+     "ψητή γλυκοπατάτα με κοτόπουλο είναι εξίσου cozy και _χορταίνει πολύ περισσότερο_",
+     "το tip μου: η εφαρμογή Calyra μου δείχνει _θερμίδες και macros_ του πιάτου μου από μία φωτογραφία"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -111,6 +411,60 @@
      "one candle, _no phone_"
     ],
     "chute": "warm up, _wind down_"
+   },
+   "fr": {
+    "titre": "un bain chaud _avant de dormir_",
+    "intro": "la façon la plus cosy _de finir la journée_",
+    "paragraphes": [
+     "eau chaude puis draps frais : _tu t'endors plus facilement_",
+     "une bougie, _pas de tel_"
+    ],
+    "chute": "on se réchauffe, _on décompresse_"
+   },
+   "de": {
+    "titre": "ein warmes bad _vor dem schlafen_",
+    "intro": "der gemütlichste weg, _den tag zu beenden_",
+    "paragraphes": [
+     "warmes wasser, dann kühle laken: _du schläfst leichter ein_",
+     "eine kerze, _kein handy_"
+    ],
+    "chute": "aufwärmen, _runterkommen_"
+   },
+   "it": {
+    "titre": "un bagno caldo _prima di dormire_",
+    "intro": "il modo più cozy _per chiudere la giornata_",
+    "paragraphes": [
+     "acqua calda e poi lenzuola fresche: _ti addormenti più facilmente_",
+     "una candela, _niente telefono_"
+    ],
+    "chute": "scaldati, _rilassati_"
+   },
+   "hu": {
+    "titre": "meleg fürdő _lefekvés előtt_",
+    "intro": "a legmeghittebb módja, _hogy zárd a napot_",
+    "paragraphes": [
+     "meleg víz, aztán hűvös ágynemű: _könnyebben elalszol_",
+     "egy gyertya, _semmi telefon_"
+    ],
+    "chute": "melegedj fel, _lazulj el_"
+   },
+   "ro": {
+    "titre": "o baie caldă _înainte de culcare_",
+    "intro": "cel mai cozy mod _de a încheia ziua_",
+    "paragraphes": [
+     "apă caldă, apoi cearșafuri răcoroase: _adormi mai ușor_",
+     "o lumânare, _fără telefon_"
+    ],
+    "chute": "încălzește-te, _relaxează-te_"
+   },
+   "el": {
+    "titre": "ζεστό μπάνιο _πριν τον ύπνο_",
+    "intro": "ο πιο cozy τρόπος _να κλείσεις τη μέρα_",
+    "paragraphes": [
+     "ζεστό νερό και μετά δροσερά σεντόνια: _σε παίρνει ο ύπνος πιο εύκολα_",
+     "ένα κερί, _χωρίς κινητό_"
+    ],
+    "chute": "ζεστάσου, _χαλάρωσε_"
    }
   },
   {
@@ -124,6 +478,60 @@
      "call a friend, _read a chapter_"
     ],
     "chute": "stay in, _feel good_"
+   },
+   "fr": {
+    "titre": "des soirées _au coin du feu_",
+    "intro": "ou dans le _coin le plus cosy_",
+    "paragraphes": [
+     "un plaid, un coin chaud, rien à faire : _l'hiver paraît plus doux_",
+     "appelle une amie, _lis un chapitre_"
+    ],
+    "chute": "on reste au chaud, _on se sent bien_"
+   },
+   "de": {
+    "titre": "abende _am kaminfeuer_",
+    "intro": "oder in der nächsten _gemütlichen ecke_",
+    "paragraphes": [
+     "eine decke, ein warmer platz, nichts zu tun: _der winter fühlt sich weicher an_",
+     "ruf eine freundin an, _lies ein kapitel_"
+    ],
+    "chute": "drinbleiben, _wohlfühlen_"
+   },
+   "it": {
+    "titre": "serate _davanti al fuoco_",
+    "intro": "o nel _cantuccio più cozy_",
+    "paragraphes": [
+     "una coperta, un posto caldo, niente da fare: _l'inverno sembra più dolce_",
+     "chiama un'amica, _leggi un capitolo_"
+    ],
+    "chute": "resta a casa, _stai bene_"
+   },
+   "hu": {
+    "titre": "esték _a tűz mellett_",
+    "intro": "vagy a legközelebbi _kuckós sarokban_",
+    "paragraphes": [
+     "egy pléd, egy meleg zug, semmi dolog: _a tél puhábbnak tűnik_",
+     "hívd fel egy barátnődet, _olvass el egy fejezetet_"
+    ],
+    "chute": "maradj bent, _érezd jól magad_"
+   },
+   "ro": {
+    "titre": "seri _lângă foc_",
+    "intro": "sau în cel mai apropiat _colț cozy_",
+    "paragraphes": [
+     "o pătură, un loc cald, nimic de făcut: _iarna pare mai blândă_",
+     "sună o prietenă, _citește un capitol_"
+    ],
+    "chute": "stai în casă, _simte-te bine_"
+   },
+   "el": {
+    "titre": "βραδιές _δίπλα στο τζάκι_",
+    "intro": "ή στην πιο κοντινή _cozy γωνιά_",
+    "paragraphes": [
+     "μια κουβέρτα, μια ζεστή γωνιά, τίποτα να κάνεις: _ο χειμώνας μοιάζει πιο γλυκός_",
+     "πάρε μια φίλη τηλέφωνο, _διάβασε ένα κεφάλαιο_"
+    ],
+    "chute": "μείνε μέσα, _νιώσε ωραία_"
    }
   }
  ]

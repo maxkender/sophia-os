@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o555",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ca5fff8c-e200-49cb-91e2-bfdb1bdd746e",
+ "titre": "5 emotions a man must never speak of #men #emotions #stoic #mindset #life",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7458397927627885334",
+ "inspirations": [
+  "ca5fff8c-e200-49cb-91e2-bfdb1bdd746e"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 74 de la boîte (parent ca5fff8c, @millyjhino). Accroche du parent mot pour mot. Même format : une émotion par slide + une ligne. Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b1796e89",
+   "texte_overlay": "5 emotions a man must never\nspeak of",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681421004786208007/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "751a346c",
+   "texte_overlay": "1. Jealousy of a friend's win.\n\nCongratulate him. Work harder.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681421004786208007/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "e6b8a494",
+   "texte_overlay": "2. Bitterness about a lost job.\n\nIt shows. It costs you the next one.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681421004786208007/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "970e93e1",
+   "texte_overlay": "3. Self-pity on a bad week.\n\nNobody needs the update.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681421004786208007/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "bb08a318",
+   "texte_overlay": "4. Pride after a small win.\n\nLet results talk.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681421004786208007/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5456869c",
+   "texte_overlay": "5. Boredom.\n\nBoring men are bored men. Stay curious.",
+   "texte_sophia": "5. Boredom.\n\nI open the Sophia app instead.\nStay the interesting one.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681421004786208007/6.jpg"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o290",
+  "type_bleo": "full_test",
+  "titre": "how i got my motivation back for a subject after a bad grade #studytok #studymotivation #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 3/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle motivation : un fait curieux. Gestes vrais : un jour de pause, regarder les erreurs sans se juger, un objectif minuscule, un fait curieux sur la matière (slide Sophia, 5), demander de l'aide, fêter le premier progrès. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a6856e74",
+      "texte_overlay": "how i got my motivation back\nfor a subject after a bad grade",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "007fe02d",
+      "texte_overlay": "i gave myself one day off from it.\nno guilt.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "396dad03",
+      "texte_overlay": "then i looked at my mistakes.\nfacts, not feelings.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "710f1d5f",
+      "texte_overlay": "one tiny goal.\n\"get this one exercise right.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "95c8bc5e",
+      "texte_overlay": "i read one curious fact about the subject.\nsuddenly i wanted to open the textbook again.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i read one curious fact about the subject\non a micro-learning app like the Sophia app.\nsuddenly i wanted to open the textbook again."
+    },
+    {
+      "position": 6,
+      "media_id": "d61380e5",
+      "texte_overlay": "i asked my teacher for one extra exercise.\nthey said yes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "3305d884",
+      "texte_overlay": "the next small win, i celebrated.\nthat's what kept me going.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

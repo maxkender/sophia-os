@@ -1,0 +1,745 @@
+{
+ "id": "mi-048",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7683191907333180702",
+  "vues": 142100,
+  "publie_le": "2026-09-08",
+  "accroche": "Habits / that increase / Intelligence"
+ },
+ "fond": "gris_noir",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d6cfd1ed-a33a-42d0-876e-a18dee13eacf",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Déclinaison G1 de mi-028 « Habits that increase Creativity » (ligne 2 de la boîte du 03/12, passages es-419 4,3 k vues r 4,8 et tr 1,3 k) : titre et couverture du parent mot pour mot dans chaque langue, autres conseils, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : après une tâche ennuyeuse (recopier des numéros de téléphone), les participants trouvaient plus d'usages créatifs à des gobelets en plastique (Mann et Cadman, Creativity Research Journal 2014) ; le temps passé à vivre à l'étranger allait avec plus de créativité dans plusieurs tâches (Maddux et Galinsky, Journal of Personality and Social Psychology 2009) ; des personnes qui cherchaient des idées chacune de leur côté en produisaient davantage, une fois mises en commun, que des groupes qui faisaient un brainstorming ensemble (Diehl et Stroebe, Journal of Personality and Social Psychology 1987). 11 langues. Images : banque (cerveau-3d, irm-surlignee, dti), sans texte, aucune du parent.",
+ "titre": {
+  "en": "Habits that increase Creativity",
+  "fr": "Habitudes qui augmentent la Créativité",
+  "es": "Hábitos que aumentan la Creatividad",
+  "es-419": "Hábitos que aumentan la Creatividad",
+  "it": "Abitudini che aumentano la Creatività",
+  "tr": "Yaratıcılığı artıran Alışkanlıklar",
+  "pt-BR": "Hábitos que aumentam a Criatividade",
+  "sl": "Navade, ki povečajo Ustvarjalnost",
+  "hr": "Navike koje povećavaju Kreativnost",
+  "de": "Gewohnheiten, die deine Kreativität steigern",
+  "hu": "Szokások, amelyek növelik a Kreativitást"
+ },
+ "legendes": {
+  "en": "boredom, new worlds, time alone #creativity #ideas #brain #psychology #habits",
+  "fr": "l'ennui, d'autres mondes, du temps seul #créativité #idées #cerveau #psychologie #habitudes",
+  "es": "aburrimiento, otros mundos, tiempo a solas #creatividad #ideas #cerebro #psicología #hábitos",
+  "es-419": "aburrimiento, otros mundos, tiempo a solas #creatividad #ideas #cerebro #psicología #hábitos",
+  "it": "noia, altri mondi, tempo da soli #creatività #idee #cervello #psicologia #abitudini",
+  "tr": "sıkılmak, başka dünyalar, yalnız zaman #yaratıcılık #fikirler #beyin #psikoloji #alışkanlıklar",
+  "pt-BR": "tédio, outros mundos, tempo sozinho #criatividade #ideias #cerebro #psicologia #habitos",
+  "sl": "dolgčas, drugi svetovi, čas zase #ustvarjalnost #ideje #možgani #psihologija #navade",
+  "hr": "dosada, drugi svjetovi, vrijeme nasamo #kreativnost #ideje #mozak #psihologija #navike",
+  "de": "langeweile, andere welten, zeit allein #kreativität #ideen #gehirn #psychologie #gewohnheiten",
+  "hu": "unalom, más világok, egyedül töltött idő #kreativitás #ötletek #agy #pszichológia #szokások"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/cerveau-3d.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "Habits",
+      "taille": "grand"
+     },
+     {
+      "t": "that increase",
+      "taille": "petit"
+     },
+     {
+      "t": "Creativity",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Habitudes",
+      "taille": "grand"
+     },
+     {
+      "t": "qui augmentent la",
+      "taille": "petit"
+     },
+     {
+      "t": "Créativité",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "que aumentan la",
+      "taille": "petit"
+     },
+     {
+      "t": "Creatividad",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "que aumentan la",
+      "taille": "petit"
+     },
+     {
+      "t": "Creatividad",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Abitudini",
+      "taille": "grand"
+     },
+     {
+      "t": "che aumentano la",
+      "taille": "petit"
+     },
+     {
+      "t": "Creatività",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Yaratıcılığı",
+      "taille": "grand"
+     },
+     {
+      "t": "artıran",
+      "taille": "petit"
+     },
+     {
+      "t": "Alışkanlıklar",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "que aumentam a",
+      "taille": "petit"
+     },
+     {
+      "t": "Criatividade",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Navade,",
+      "taille": "grand"
+     },
+     {
+      "t": "ki povečajo",
+      "taille": "petit"
+     },
+     {
+      "t": "Ustvarjalnost",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Navike",
+      "taille": "grand"
+     },
+     {
+      "t": "koje povećavaju",
+      "taille": "petit"
+     },
+     {
+      "t": "Kreativnost",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Gewohnheiten,",
+      "taille": "grand"
+     },
+     {
+      "t": "die deine",
+      "taille": "petit"
+     },
+     {
+      "t": "Kreativität",
+      "taille": "grand"
+     },
+     {
+      "t": "steigern",
+      "taille": "petit"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Szokások,",
+      "taille": "grand"
+     },
+     {
+      "t": "amelyek növelik a",
+      "taille": "petit"
+     },
+     {
+      "t": "Kreativitást",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Let Yourself Get Bored",
+    "blocs": [
+     {
+      "p": "Boredom can spark ideas. In one experiment, people who first spent time copying numbers from a phone book came up with more creative uses for plastic cups than people who went straight to the task."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Leave some empty moments in your day without reaching for your phone. A wandering mind starts making its own connections."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Autorise-toi à t'ennuyer",
+    "blocs": [
+     {
+      "p": "L'ennui peut faire naître des idées. Dans une expérience, des personnes qui avaient d'abord recopié des numéros dans un annuaire trouvaient plus d'usages créatifs à des gobelets en plastique que celles qui passaient directement à la tâche."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Garde des moments vides dans ta journée sans attraper ton téléphone. Un esprit qui vagabonde se met à faire ses propres liens."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Permítete aburrirte",
+    "blocs": [
+     {
+      "p": "El aburrimiento puede despertar ideas. En un experimento, quienes primero copiaban números de una guía telefónica encontraban más usos creativos para unos vasos de plástico que quienes iban directos a la tarea."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Deja ratos vacíos en tu día sin coger el móvil. Una mente que divaga empieza a hacer sus propias conexiones."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Permítete aburrirte",
+    "blocs": [
+     {
+      "p": "El aburrimiento puede despertar ideas. En un experimento, quienes primero copiaban números de un directorio telefónico encontraban más usos creativos para unos vasos de plástico que quienes iban directo a la tarea."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Deja ratos vacíos en tu día sin agarrar el celular. Una mente que divaga empieza a hacer sus propias conexiones."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Concediti di annoiarti",
+    "blocs": [
+     {
+      "p": "La noia può accendere le idee. In un esperimento, chi prima copiava numeri da un elenco telefonico trovava più usi creativi per dei bicchieri di plastica di chi passava subito al compito."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Lascia momenti vuoti nella giornata senza prendere il telefono. Una mente che vaga inizia a fare i propri collegamenti."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Sıkılmaya izin ver",
+    "blocs": [
+     {
+      "p": "Can sıkıntısı fikir doğurabilir. Bir deneyde önce telefon rehberinden numara kopyalayanlar, plastik bardaklar için doğrudan göreve geçenlerden daha fazla yaratıcı kullanım buldu."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Gününde telefona uzanmadan boş anlar bırak. Dolaşan bir zihin kendi bağlantılarını kurmaya başlar."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Permita-se ficar entediado",
+    "blocs": [
+     {
+      "p": "O tédio pode despertar ideias. Num experimento, quem primeiro copiou números de uma lista telefônica encontrou mais usos criativos para copos de plástico do que quem foi direto para a tarefa."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Deixe momentos vazios no seu dia sem pegar o celular. Uma mente que vagueia começa a fazer as próprias conexões."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Dovoli si dolgčas",
+    "blocs": [
+     {
+      "p": "Dolgčas lahko sproži ideje. V enem poskusu so ljudje, ki so najprej prepisovali številke iz telefonskega imenika, našli več ustvarjalnih načinov uporabe plastičnih kozarcev kot tisti, ki so takoj začeli z nalogo."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "V dnevu pusti prazne trenutke, ne da bi segel po telefonu. Um, ki tava, začne sam ustvarjati povezave."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Dopusti si da ti bude dosadno",
+    "blocs": [
+     {
+      "p": "Dosada može potaknuti ideje. U jednom pokusu ljudi koji su najprije prepisivali brojeve iz telefonskog imenika smislili su više kreativnih načina korištenja plastičnih čaša od onih koji su odmah krenuli na zadatak."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Ostavi u danu prazne trenutke bez posezanja za mobitelom. Um koji luta počne sam stvarati veze."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Erlaub dir Langeweile",
+    "blocs": [
+     {
+      "p": "Langeweile kann Ideen wecken. In einem Experiment fanden Menschen, die zuerst Nummern aus einem Telefonbuch abschrieben, mehr kreative Verwendungen für Plastikbecher als jene, die direkt mit der Aufgabe begannen."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Lass leere Momente im Tag, ohne zum Handy zu greifen. Ein umherschweifender Geist beginnt, eigene Verbindungen zu knüpfen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Engedd meg magadnak, hogy unatkozz",
+    "blocs": [
+     {
+      "p": "Az unalom ötleteket szülhet. Egy kísérletben azok, akik előbb telefonkönyvből másoltak számokat, több kreatív felhasználást találtak műanyag poharakra, mint akik rögtön a feladatba kezdtek."
+     },
+     {
+      "image": "images/irm-surlignee.jpg"
+     },
+     {
+      "p": "Hagyj üres pillanatokat a napodban, anélkül hogy a telefonod után nyúlnál. A kalandozó elme elkezdi a saját kapcsolatait építeni."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Explore Other Worlds",
+    "blocs": [
+     {
+      "p": "New perspectives feed creativity. In a series of studies, people who had spent more time living abroad performed better on several creativity tasks, as if each culture had given them another way to see problems."
+     },
+     {
+      "p": "You can travel without leaving home: every evening, like a training session, explore one short lesson on a place, an era or a field you know nothing about."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Explore d'autres mondes",
+    "blocs": [
+     {
+      "p": "De nouvelles perspectives nourrissent la créativité. Dans une série d'études, les personnes qui avaient vécu plus longtemps à l'étranger réussissaient mieux plusieurs tâches de créativité, comme si chaque culture leur avait donné une autre façon de voir les problèmes."
+     },
+     {
+      "p": "Tu peux voyager sans quitter ta chambre : chaque soir, comme une séance d'entraînement, explore une courte leçon sur un lieu, une époque ou un domaine que tu ne connais pas."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Explora otros mundos",
+    "blocs": [
+     {
+      "p": "Las nuevas perspectivas alimentan la creatividad. En una serie de estudios, las personas que habían vivido más tiempo en el extranjero rendían mejor en varias tareas de creatividad, como si cada cultura les hubiera dado otra forma de ver los problemas."
+     },
+     {
+      "p": "Puedes viajar sin salir de casa: cada noche, como una sesión de entrenamiento, explora una lección corta sobre un lugar, una época o un campo que no conoces."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Explora otros mundos",
+    "blocs": [
+     {
+      "p": "Las nuevas perspectivas alimentan la creatividad. En una serie de estudios, las personas que habían vivido más tiempo en el extranjero rendían mejor en varias tareas de creatividad, como si cada cultura les hubiera dado otra forma de ver los problemas."
+     },
+     {
+      "p": "Puedes viajar sin salir de tu casa: cada noche, como una sesión de entrenamiento, explora una lección corta sobre un lugar, una época o un campo que no conoces."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Esplora altri mondi",
+    "blocs": [
+     {
+      "p": "Nuove prospettive nutrono la creatività. In una serie di studi, chi aveva vissuto più a lungo all'estero andava meglio in diversi compiti di creatività, come se ogni cultura avesse dato un altro modo di vedere i problemi."
+     },
+     {
+      "p": "Puoi viaggiare senza uscire di casa: ogni sera, come un allenamento, esplora una breve lezione su un luogo, un'epoca o un campo che non conosci."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Başka dünyaları keşfet",
+    "blocs": [
+     {
+      "p": "Yeni bakış açıları yaratıcılığı besler. Bir dizi çalışmada yurt dışında daha uzun yaşamış kişiler birçok yaratıcılık görevinde daha iyi sonuç aldı; adeta her kültür onlara sorunlara bakmanın başka bir yolunu vermişti."
+     },
+     {
+      "p": "Evden çıkmadan seyahat edebilirsin: her akşam bir antrenman gibi, hiç bilmediğin bir yer, dönem ya da alan hakkında kısa bir ders keşfet."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Explore outros mundos",
+    "blocs": [
+     {
+      "p": "Novas perspectivas alimentam a criatividade. Numa série de estudos, pessoas que tinham morado mais tempo no exterior foram melhor em várias tarefas de criatividade, como se cada cultura tivesse dado outro jeito de ver os problemas."
+     },
+     {
+      "p": "Dá para viajar sem sair de casa: toda noite, como um treino, explore uma lição curta sobre um lugar, uma época ou uma área que você não conhece."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Raziskuj druge svetove",
+    "blocs": [
+     {
+      "p": "Novi pogledi hranijo ustvarjalnost. V vrsti raziskav so bili ljudje, ki so dlje živeli v tujini, uspešnejši pri več nalogah ustvarjalnosti, kot da bi jim vsaka kultura dala drug način gledanja na probleme."
+     },
+     {
+      "p": "Potuješ lahko, ne da bi zapustil dom: vsak večer, kot trening, raziskuj kratko lekcijo o kraju, obdobju ali področju, ki ga ne poznaš."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Istražuj druge svjetove",
+    "blocs": [
+     {
+      "p": "Nove perspektive hrane kreativnost. U nizu istraživanja ljudi koji su dulje živjeli u inozemstvu bolje su rješavali nekoliko zadataka kreativnosti, kao da im je svaka kultura dala drukčiji pogled na probleme."
+     },
+     {
+      "p": "Možeš putovati ne izlazeći iz kuće: svake večeri, kao trening, istraži kratku lekciju o mjestu, razdoblju ili području koje ne poznaješ."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Erkunde andere Welten",
+    "blocs": [
+     {
+      "p": "Neue Blickwinkel nähren die Kreativität. In einer Reihe von Studien schnitten Menschen, die länger im Ausland gelebt hatten, in mehreren Kreativitätsaufgaben besser ab, als hätte ihnen jede Kultur eine weitere Sicht auf Probleme gegeben."
+     },
+     {
+      "p": "Du kannst reisen, ohne das Haus zu verlassen: Erkunde jeden Abend, wie eine Trainingseinheit, eine kurze Lektion über einen Ort, eine Epoche oder ein Fach, das du nicht kennst."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Fedezz fel más világokat",
+    "blocs": [
+     {
+      "p": "Az új nézőpontok táplálják a kreativitást. Egy vizsgálatsorozatban azok, akik hosszabb ideig éltek külföldön, jobban teljesítettek több kreativitási feladatban, mintha minden kultúra egy újabb nézőpontot adott volna a problémákra."
+     },
+     {
+      "p": "Utazhatsz otthonról is: minden este, mint egy edzés, fedezz fel egy rövid leckét egy helyről, korszakról vagy területről, amelyet nem ismersz."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Brainstorm Alone First",
+    "blocs": [
+     {
+      "p": "Group brainstorming produces fewer ideas than it feels like. In a classic study, people who generated ideas on their own and then pooled them came up with more ideas than groups who brainstormed together."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Before any meeting or project, write down your own ideas alone for ten minutes. Then share and build on them."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Cherche des idées seul d'abord",
+    "blocs": [
+     {
+      "p": "Le brainstorming en groupe produit moins d'idées qu'on ne le croit. Dans une étude classique, des personnes qui cherchaient des idées seules puis les mettaient en commun en trouvaient davantage que des groupes qui réfléchissaient ensemble."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Avant une réunion ou un projet, note tes idées seul pendant dix minutes. Ensuite, partage-les et construis dessus."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Busca ideas a solas primero",
+    "blocs": [
+     {
+      "p": "La lluvia de ideas en grupo produce menos ideas de lo que parece. En un estudio clásico, quienes generaban ideas por su cuenta y luego las juntaban reunían más que los grupos que pensaban juntos."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Antes de una reunión o un proyecto, apunta tus ideas a solas durante diez minutos. Luego compártelas y construye sobre ellas."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Busca ideas a solas primero",
+    "blocs": [
+     {
+      "p": "La lluvia de ideas en grupo produce menos ideas de lo que parece. En un estudio clásico, quienes generaban ideas por su cuenta y luego las juntaban reunían más que los grupos que pensaban juntos."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Antes de una junta o un proyecto, anota tus ideas a solas durante diez minutos. Luego compártelas y construye sobre ellas."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Cerca idee da solo, prima",
+    "blocs": [
+     {
+      "p": "Il brainstorming di gruppo produce meno idee di quanto sembri. In uno studio classico, chi generava idee da solo e poi le metteva insieme ne raccoglieva di più dei gruppi che ragionavano insieme."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Prima di una riunione o di un progetto, scrivi le tue idee da solo per dieci minuti. Poi condividile e costruiscici sopra."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Önce tek başına fikir üret",
+    "blocs": [
+     {
+      "p": "Grup halinde beyin fırtınası sanıldığından daha az fikir üretir. Klasik bir çalışmada fikirleri tek başına bulup sonra bir araya getirenler, birlikte düşünen gruplardan daha fazla fikir topladı."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Bir toplantıdan ya da projeden önce on dakika tek başına fikirlerini yaz. Sonra paylaş ve üzerine inşa et."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Busque ideias sozinho primeiro",
+    "blocs": [
+     {
+      "p": "O brainstorming em grupo produz menos ideias do que parece. Num estudo clássico, quem gerava ideias sozinho e depois juntava tudo chegava a mais ideias do que grupos que pensavam juntos."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Antes de uma reunião ou projeto, anote suas ideias sozinho por dez minutos. Depois compartilhe e construa em cima delas."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Najprej išči ideje sam",
+    "blocs": [
+     {
+      "p": "Skupinsko zbiranje idej prinese manj idej, kot se zdi. V klasični raziskavi so ljudje, ki so ideje iskali sami in jih nato združili, zbrali več idej kot skupine, ki so razmišljale skupaj."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Pred sestankom ali projektom deset minut sam zapisuj svoje ideje. Nato jih deli in jih nadgrajuj."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Najprije sam traži ideje",
+    "blocs": [
+     {
+      "p": "Grupno smišljanje ideja daje manje ideja nego što se čini. U klasičnom istraživanju ljudi koji su ideje smišljali sami pa ih zatim spojili prikupili su više ideja od grupa koje su razmišljale zajedno."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Prije sastanka ili projekta deset minuta sam zapisuj svoje ideje. Zatim ih podijeli i nadograđuj."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Sammle Ideen erst allein",
+    "blocs": [
+     {
+      "p": "Brainstorming in der Gruppe bringt weniger Ideen, als es sich anfühlt. In einer klassischen Studie kamen Menschen, die allein Ideen sammelten und sie dann zusammenlegten, auf mehr Ideen als Gruppen, die gemeinsam nachdachten."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Schreib vor einem Meeting oder Projekt zehn Minuten lang allein deine Ideen auf. Dann teil sie und bau darauf auf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Előbb egyedül gyűjts ötleteket",
+    "blocs": [
+     {
+      "p": "A csoportos ötletelés kevesebb ötletet hoz, mint amilyennek tűnik. Egy klasszikus vizsgálatban akik egyedül gyűjtöttek ötleteket, majd összeadták őket, több ötletig jutottak, mint a közösen gondolkodó csoportok."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Egy megbeszélés vagy projekt előtt tíz percig egyedül írd le az ötleteidet. Aztán oszd meg őket, és építs rájuk."
+     }
+    ]
+   }
+  }
+ ]
+}

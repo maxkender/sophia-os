@@ -1,0 +1,63 @@
+{
+ "source_id": "am-o565",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ebb6c1a3-8342-44dc-abf3-c167c59abec8",
+ "titre": "9 topics a man must be educated on #men #knowledge #education #selfimprovement #learning",
+ "musique_titre": "alkuperäinen ääni",
+ "musique_url": "https://www.tiktok.com/music/alkuperainen-aani-7438536346848742177",
+ "inspirations": [
+  "ebb6c1a3-8342-44dc-abf3-c167c59abec8"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 94 de la boîte (parent ebb6c1a3, @millyjhino). Accroche du parent mot pour mot. Même format : un sujet par slide + pourquoi. Items neufs, aucun du parent. reference_url du parent (3 à 10) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "d556baae",
+   "texte_overlay": "9 topics a man must be\neducated on",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/3.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1b4b8774",
+   "texte_overlay": "1. Personal finance\n\nCompound interest, debt, taxes.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/4.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "1a77a56c",
+   "texte_overlay": "2. Geography and history\n\nWhy the world looks like it does.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/5.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "f9bb0d49",
+   "texte_overlay": "3. Nutrition and cooking",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/6.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "1bd94117",
+   "texte_overlay": "4. Contracts and basic law\n\n5. First aid",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/7.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "6eb82ea0",
+   "texte_overlay": "6. A bit of everything\n\nThe man who knows is the man they listen to.",
+   "texte_sophia": "6. A bit of everything\n\nI learn daily on the Sophia app.\nThe man who knows gets listened to.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/8.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "2822b8e7",
+   "texte_overlay": "7. How a car works\n\n8. Negotiation",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/9.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "1aa68a37",
+   "texte_overlay": "9. Philosophy\n\nIt teaches you how to think.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686567778601422088/10.jpg"
+  }
+ ]
+}

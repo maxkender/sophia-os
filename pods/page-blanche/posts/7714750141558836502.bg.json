@@ -1,0 +1,276 @@
+{
+ "post_id": "7714750141558836502",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to fix your",
+      "doomscrolling addiction"
+     ],
+     "fr": "10/10 habitudes pour arrêter de doomscroller",
+     "texte": "10/10 навика срещу безкрайното скролване"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(одобрено от невронауката)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_85751175.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "turn your phone grayscale"
+     ],
+     "fr": "passe ton tel [[en noir et blanc]]",
+     "texte": "направи телефона [[черно-бял]]"
+    },
+    "T2": {
+     "en": [
+      "settings, accessibility, colour filters, grayscale. it",
+      "takes 10 seconds"
+     ],
+     "fr": "réglages, accessibilité, filtres couleur, niveaux de gris. [[10 secondes]] chrono",
+     "texte": "настройки, достъпност, цветови филтри, сива скала. отнема [[10 секунди]]"
+    },
+    "T3": {
+     "en": [
+      "apps use bright",
+      "colours on purpose,",
+      "they give your brain a",
+      "little hit of dopamine",
+      "every time you open",
+      "them"
+     ],
+     "fr": "les applis sont [[super colorées]] exprès, ça file à ton cerveau une mini dose de dopamine à chaque ouverture",
+     "texte": "приложенията ползват [[ярки цветове]] нарочно, дават на мозъка ти малка доза допамин всеки път, щом ги отвориш"
+    },
+    "T4": {
+     "en": [
+      "in black and white tiktok suddenly looks boring,",
+      "and you put your phone down way sooner"
+     ],
+     "fr": "en noir et blanc, tiktok devient d'un coup [[chiant]], et tu lâches ton tel [[bien plus tôt]]",
+     "texte": "в черно-бяло tiktok изведнъж става [[скучен]] и оставяш телефона [[много по-рано]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "actually read the slides"
+     ],
+     "fr": "[[lis les slides]] pour de vrai",
+     "texte": "[[прочети слайдовете]] наистина"
+    },
+    "T2": {
+     "en": [
+      "if you just skimmed the headings, that's exactly",
+      "what doomscrolling trained you to do"
+     ],
+     "fr": "si t'as juste survolé les titres, c'est exactement [[ce que le doomscroll t'a appris à faire]]",
+     "texte": "ако четеш само заглавията, точно [[това те е научило скролването да правиш]]"
+    },
+    "T4": {
+     "en": [
+      "your brain wants the",
+      "next thing before it's",
+      "finished the last one"
+     ],
+     "fr": "ton cerveau veut la suite [[avant d'avoir fini le truc d'avant]]",
+     "texte": "мозъкът ти иска следващото [[преди да е свършил с предишното]]"
+    },
+    "T5": {
+     "en": [
+      "most people won't",
+      "even read this part,",
+      "so go back and read",
+      "the slides properly"
+     ],
+     "fr": "presque personne ne lira ce passage, alors remonte et [[lis vraiment les slides]]",
+     "texte": "почти никой няма да прочете това, затова се върни и [[прочети слайдовете]]"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "replace it instead of quitting"
+     ],
+     "fr": "remplace-le [[au lieu d'arrêter]]",
+     "texte": "замени го [[вместо да спираш]]"
+    },
+    "T2": {
+     "en": [
+      "when you get bored, the",
+      "urge to scroll will come",
+      "anyway, so have something",
+      "ready"
+     ],
+     "fr": "quand tu t'ennuies, l'envie de scroller [[reviendra quoi qu'il arrive]], alors prévois un truc",
+     "texte": "когато ти е скучно, желанието да скролваш [[ще дойде така или иначе]], така че имай нещо готово"
+    },
+    "T3": {
+     "en": [
+      "a book, a walk, a",
+      "sketchbook, anything",
+      "offline"
+     ],
+     "fr": "un livre, une balade, un carnet, [[appeler un pote]]",
+     "texte": "книга, разходка, скицник, [[обаждане на приятел]]"
+    },
+    "T4": {
+     "en": [
+      "i use this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "fr": "et si je prends mon tel quand même, [[5 min de leçon sur l'appli Sophia]]",
+     "texte": "а ако все пак взема телефона, [[5 мин урок в приложението Sophia]]"
+    },
+    "T5": {
+     "en": [
+      "your brain just needs a new",
+      "routine for the same trigger"
+     ],
+     "fr": "ton cerveau veut juste [[une nouvelle routine]] pour le même déclic",
+     "texte": "на мозъка ти просто му трябва [[нов навик]] за същия тригер"
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T6",
+      "T7"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "put your phones in the middle"
+     ],
+     "fr": "posez vos tels [[au milieu]]",
+     "texte": "сложете телефоните [[в средата]]"
+    },
+    "T2": {
+     "en": [
+      "out with friends? stack your phones on the table,",
+      "first one to grab theirs pays the bill"
+     ],
+     "fr": "entre potes ? empilez vos tels sur la table, le premier qui craque [[paie l'addition]]",
+     "texte": "навън с приятели? телефоните на купчина на масата, който пръв посегне [[плаща сметката]]"
+    },
+    "T3": {
+     "en": [
+      "you'll realise how often",
+      "you reach for it without",
+      "thinking"
+     ],
+     "fr": "tu verras combien de fois tu [[le prends sans réfléchir]]",
+     "texte": "ще видиш колко често [[посягаш към него без да мислиш]]"
+    },
+    "T4": {
+     "en": [
+      "and you actually talk to",
+      "each other for once, it's",
+      "so fun!!"
+     ],
+     "fr": "et vous [[vous parlez vraiment]] pour une fois, c'est trop bien !!",
+     "texte": "и най-после [[си говорите истински]], толкова е забавно!!"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop scrolling in bed"
+     ],
+     "fr": "arrête de scroller [[au lit]]",
+     "texte": "спри да скролваш [[в леглото]]"
+    },
+    "T2": {
+     "en": [
+      "one more video turns into 2am, and your brain",
+      "starts linking bed with scrolling instead of sleep"
+     ],
+     "fr": "une vidéo de plus et il est [[2h du mat]], et ton cerveau associe le lit [[au scroll au lieu du sommeil]]",
+     "texte": "още едно видео става [[2 през нощта]], а мозъкът ти свързва леглото [[със скрол вместо сън]]"
+    },
+    "T3": {
+     "en": [
+      "charge your phone",
+      "across the room",
+      "and read a few",
+      "pages instead"
+     ],
+     "fr": "charge ton tel [[à l'autre bout de la pièce]] et lis quelques pages",
+     "texte": "зареждай телефона [[в другия край на стаята]] и прочети няколко страници"
+    },
+    "T4": {
+     "en": [
+      "you fall asleep faster and wake up without",
+      "reaching for your phone"
+     ],
+     "fr": "tu t'endors plus vite et tu te réveilles [[sans te jeter sur ton tel]]",
+     "texte": "заспиваш по-бързо и се събуждаш [[без да посягаш към телефона]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

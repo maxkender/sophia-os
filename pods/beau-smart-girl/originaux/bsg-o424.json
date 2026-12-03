@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o424",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8e3dea7c-7097-4a4c-8125-9d6eccf5f1e7",
+  "titre": "les mots latins à sortir au bon moment pour faire sourire tout le monde #latin #culture #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [
+    "8e3dea7c-7097-4a4c-8125-9d6eccf5f1e7"
+  ],
+  "notes": "G2, déclinaison de 8e3dea7c (« les phrases latines à glisser dans une conversation », G1 gagnante, génération 1 en français ; meilleur passage it 22,2 k vues, r 33,28), en français, 3e et dernière déclinaison G2 (après bsg-o388 et o406). Accroche reformulée : « les mots latins à sortir au bon moment pour faire sourire tout le monde ». cta A. Expressions neuves (rien de bsg-o225, o300, o388, o406), sens usuels. Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3329b5f9",
+      "texte_overlay": "les mots latins à sortir au bon moment\npour faire sourire tout le monde",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "07f88bd6",
+      "texte_overlay": "1. statu quo\n\nrien ne bouge.\nla réunion du lundi, en somme.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "fbfbec5b",
+      "texte_overlay": "2. lapsus\n\nle mot qui sort tout seul.\net qui en dit long.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0d20cc09",
+      "texte_overlay": "3. ex aequo\n\nà égalité.\npour finir une dispute avec élégance.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "68aa4bcd",
+      "texte_overlay": "4. nota bene\n\nà retenir.\nle « n.b. » de nos lettres.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1cbaab50",
+      "texte_overlay": "5. et l'envie d'en connaître d'autres\n\navant, je trouvais le latin réservé aux profs.\nmaintenant, j'apprends un truc sur le monde chaque matin. et chaque mot a sa petite histoire.",
+      "texte_sophia": "5. et l'envie d'en connaître d'autres\n\navant, je trouvais le latin réservé aux profs.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et chaque mot a sa petite histoire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "00483f10",
+      "texte_overlay": "tu en utilises un ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

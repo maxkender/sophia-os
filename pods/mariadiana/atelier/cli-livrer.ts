@@ -71,6 +71,21 @@ for (const [i, s] of post.slides.entries()) {
   }
 }
 if (new Set(images).size !== images.length) throw new Error(`${id} : une image sert deux fois`);
+// Jamais deux fois la même œuvre dans un mois, même sous un autre nom de fichier (03/12 : comparé par id du musée).
+// La date d'un autre post : son premier commit (git) ; un post jamais commité compte comme d'aujourd'hui.
+{
+  const { execSync } = await import("node:child_process");
+  const ids = new Set(Object.values(post.oeuvres ?? {}).map((f) => `${f.musee}:${f.id}`));
+  const ilYaUnMois = Date.now() - 31 * 864e5;
+  for (const f of readdirSync(join(RACINE, "posts")).filter((f) => f.endsWith(".json") && f !== `${id}.json`)) {
+    const autre = JSON.parse(readFileSync(join(RACINE, "posts", f), "utf8")) as { oeuvres?: Record<string, { musee: string; id: string; titre?: string }> };
+    const communes = Object.values(autre.oeuvres ?? {}).filter((o) => ids.has(`${o.musee}:${o.id}`));
+    if (!communes.length) continue;
+    let le = Date.now();
+    try { le = Date.parse(execSync(`git log --diff-filter=A --format=%cI -- posts/${f}`, { cwd: RACINE, encoding: "utf8" }).trim().split("\n").pop() || "") || Date.now(); } catch {}
+    if (le > ilYaUnMois) throw new Error(`${id} : œuvre déjà postée ce mois-ci dans ${f} : ${communes.map((o) => o.titre ?? o.id).join(", ")}`);
+  }
+}
 // Jamais une capture de l'appli : seul le logo, posé au rendu.
 const captures = images.filter((p) => /artura|capture|screenshot/i.test(p));
 if (captures.length) throw new Error(`${id} : pas de capture d'Artura, seulement son logo (posé au rendu) : ${captures.join(", ")}`);

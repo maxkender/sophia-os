@@ -1,56 +1,56 @@
 {
  "source_id": "rh-o431",
  "type_bleo": "full_test",
- "titre": "ce que je réponds quand un recruteur me demande mon salaire actuel #salaire #entretien #rechercheemploi #emploi #jobtips",
+ "titre": "les signes qu'une offre d'emploi est une arnaque #offredemploi #rechercheemploi #arnaque #emploi #jobtips",
  "musique_titre": "Aquarelle",
  "musique_url": "https://www.tiktok.com/music/aquarelle-7476158515262818305",
  "inspirations": [
   "63ffa170-7c0e-4890-acf5-b1522aad1cfa",
   "48eff43a-0fb2-4cf8-9bbd-b9ec45ff4c93"
  ],
- "notes": "BLEO voie 1, routine du 03/12 (toute la banque, sans tri de fond, angle de placement appliqué). cta B (consigne : « utilise l'appli Sophia… »), slide Sophia en position 6. Full test : accroche jamais faite chez nous (le salaire actuel). Réponses vraies seulement, sujet traité en général. Angle : en entretien, la culture générale rend mémorable. Inspirations reprises de rh-o235. On recadre sans rien inventer, aucune vraie entreprise.",
+ "notes": "BLEO voie 1, routine du 03/12 (toute la banque, sans tri de fond, angle de placement appliqué). cta B (consigne : « utilise l'appli Sophia… »), slide Sophia en position 6. Full test : accroche jamais faite chez nous (les fausses offres d'emploi). 2e version : la 1re (salaire actuel) a été refusée en theme_gagnant. Angle : en entretien, la culture générale rend mémorable. Inspirations reprises de rh-o235. On recadre sans rien inventer, aucune vraie entreprise.",
  "slides": [
   {
    "position": 1,
    "media_id": "fc7f718c",
-   "texte_overlay": "ce que je réponds\nquand un recruteur me demande\nmon salaire actuel",
+   "texte_overlay": "les signes\nqu'une offre d'emploi\nest une arnaque",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680581117312797984/1.jpg"
   },
   {
    "position": 2,
    "media_id": "38abcfc3",
-   "texte_overlay": "je ne mens pas sur le chiffre\nça se vérifie",
+   "texte_overlay": "on te recrute sans entretien\nsur une simple messagerie",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667224275685838112/2.jpg"
   },
   {
    "position": 3,
    "media_id": "c8709de4",
-   "texte_overlay": "je parle plutôt de ce que je vise\n« pour ce poste, je vise entre X et Y »",
+   "texte_overlay": "on te demande de payer\nune formation, du matériel, des frais",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680581117312797984/2.jpg"
   },
   {
    "position": 4,
    "media_id": "449e90a0",
-   "texte_overlay": "j'explique ma fourchette\nle marché, mes compétences, le périmètre",
+   "texte_overlay": "le salaire est énorme pour très peu d'heures",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667224275685838112/3.jpg"
   },
   {
    "position": 5,
    "media_id": "5b9161d3",
-   "texte_overlay": "je montre ce que j'apporte en plus\nun exemple concret",
+   "texte_overlay": "l'adresse mail ne correspond à aucune entreprise",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680581117312797984/3.jpg"
   },
   {
    "position": 6,
    "media_id": "28714101",
-   "texte_overlay": "et je montre que je connais le secteur\nun chiffre, une tendance. 5 minutes par jour à apprendre, ça se voit tout de suite",
-   "texte_sophia": "et je montre que je connais le secteur\nun chiffre, une tendance. utilise l'appli Sophia 5 minutes par jour, ça se voit tout de suite",
+   "texte_overlay": "et le réflexe qui protège\nvérifier, comparer, savoir comment marche le secteur. 5 minutes par jour à apprendre, ça aiguise l'œil",
+   "texte_sophia": "et le réflexe qui protège\nvérifier, comparer, savoir comment marche le secteur. utilise l'appli Sophia 5 minutes par jour, ça aiguise l'œil",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667224275685838112/7.jpg"
   },
   {
    "position": 7,
    "media_id": "6d8e82f4",
-   "texte_overlay": "on te l'a déjà demandé ?",
+   "texte_overlay": "t'en as déjà reçu une ?",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667224275685838112/7.jpg"
   }
  ]

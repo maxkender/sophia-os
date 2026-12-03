@@ -49,6 +49,13 @@ une semaine que l'OS croyait payée (jalon soumis jamais libéré) ; un « bonus
 12 posts dans une semaine (règle : `parrainage_semaine_filleul`) ; des commentaires « impayés » qui étaient simplement dans
 la prochaine période (Comment Masters payés toutes les 4 semaines, `bonus_prochain_lundi`).
 
+**Toujours trouver la cause et la solution avant d'écrire (Max, 3/12).** Un point ne remonte jamais comme un simple
+constat (« dashboard vide », « pas de posts ») : tu vas jusqu'à la cause en base, dans le code et dans les journaux, tu
+essaies la correction quand elle est sans risque (relancer une étape, simulation d'abord), et tu écris : la cause, ce que tu
+as déjà fait, la solution exacte et comment la faire (clic, lien, requête), puis ce qu'il faut à Max (OK, clic, décision).
+Exemple du 3/12 : « 0 post » venait d'un compte sans label et d'un autre au mauvais label (msclzz, anglais seul, sur un
+compte serbe) ; le moteur l'explique si on lance `minuit-vnext` `{etapes:["assignation"], compteId}`.
+
 ## Le récap (#os-audit, un message, en français)
 
 ```

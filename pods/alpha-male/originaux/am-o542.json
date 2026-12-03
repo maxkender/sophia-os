@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o542",
+ "type_bleo": "full_test",
+ "titre": "How to roast a chicken for guests #men #cooking #roastchicken #dinner #hosting",
+ "musique_titre": "realization",
+ "musique_url": "https://www.tiktok.com/music/realization-7489031318131918849",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Full test du jour (4 sur 10, jauge : 10 sur 34 ; thèmes de saison). Accroche jamais faite chez nous : aucun « roast chicken » dans donnees/label.json. reference_url : slides du deck de référence 7682893617211378962, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "8e948fe8",
+   "texte_overlay": "How to roast a chicken\nfor guests",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7682893617211378962/2.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "a528cbaa",
+   "texte_overlay": "1. Salt it the night before",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7682893617211378962/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "166fb15f",
+   "texte_overlay": "2. Butter and herbs under the skin",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7682893617211378962/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "a74cd33f",
+   "texte_overlay": "3. Hot oven, 220°C, one hour",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7682893617211378962/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "56d86d89",
+   "texte_overlay": "4. Rest 15 minutes before carving",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7682893617211378962/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5ca56ce2",
+   "texte_overlay": "5. Know one story about the dish\n\nThe host who knows things owns the table.",
+   "texte_sophia": "5. Know one story about the dish\n\nUse a micro-learning app like the\nSophia app. The host who knows owns the table.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7682893617211378962/6.jpg"
+  }
+ ]
+}

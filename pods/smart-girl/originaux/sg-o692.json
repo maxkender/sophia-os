@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o692",
+ "type_bleo": "full_test",
+ "titre": "the strangest hairstyles in history #hairhistory #history #fashion #smartgirl #didyouknow",
+ "musique_titre": "i love this song",
+ "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta A. Full test 2/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« hairstyles in history » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the strangest hairstyles in history » (retenue : surprise + mode), « vintage hair » (écartée : tutoriel), « beauty history » (écartée : proche des secrets de beauté déjà faits). Faits vérifiés : les perruques des Égyptiens (contre la chaleur et les poux), les postiches des Romaines, le « pouf » de Marie-Antoinette avec un bateau (« à la Belle Poule », 1778), la poudre blanche des perruques au XVIIIe siècle, la Gibson girl (vers 1900), le carré des années 1920. Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "7501fc75",
+   "texte_overlay": "the strangest hairstyles in history",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "7fc33427",
+   "texte_overlay": "ancient egypt\n\nshaved heads under wigs.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "8a8a63d8",
+   "texte_overlay": "roman women\n\nbought hairpieces made from\nother people's hair.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "8f84d1ed",
+   "texte_overlay": "1778\n\na hairstyle with a whole ship on top,\nfor marie antoinette's court.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "e92fc168",
+   "texte_overlay": "the 1700s\n\npowdered white wigs.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "0cf734d4",
+   "texte_overlay": "the 1920s\n\nthe bob was a scandal.\ni read about it this morning.",
+   "texte_sophia": "the 1920s\n\nthe bob was a scandal. i read about it on an\napp like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "8665f044",
+   "texte_overlay": "which era is your hair?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

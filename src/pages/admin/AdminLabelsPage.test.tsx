@@ -198,18 +198,27 @@ describe("AdminLabelsPage", () => {
     await screen.findByTestId("groupe-labels-sophia");
     expect(await within(ligne("RH")).findByText("angles missing")).toBeInTheDocument();
     const badge = await within(ligne("white_bg")).findByText("angles missing");
-    expect(badge).toHaveAttribute("title", "Ce label de podz n’a aucun angle. Déplie la ligne pour en ajouter un, à blanc.");
+    expect(badge).toHaveAttribute("title", "Ce label de podz n’a aucun angle. Déplie la ligne pour en ajouter un et l’activer : le podz le lira.");
   });
 
-  it("30/11 : un angle à blanc suffit à un label de podz à slides finies : plus d'« angles missing »", async () => {
+  it("02/12 : label de podz à slides finies, un angle en test est « en test, pas lu », un angle actif est « lu par le podz »", async () => {
     angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     angles.listerAnglesPlacement.mockResolvedValue([
       { id: "a9", label_id: "l2", application_id: ID_SOPHIA, texte: "La carte promet 5 minutes par jour", statut: "test", created_at: "2026-11-30T00:00:00Z" },
     ]);
+    const { unmount } = renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(await within(ligne("white_bg")).findByText("angle en test, pas lu")).toBeInTheDocument();
+    expect(within(ligne("white_bg")).queryByText("angle lu par le podz")).toBeNull();
+    expect(within(ligne("white_bg")).queryByText("angles missing")).toBeNull();
+    unmount();
+    angles.listerAnglesPlacement.mockResolvedValue([
+      { id: "a9", label_id: "l2", application_id: ID_SOPHIA, texte: "La carte promet 5 minutes par jour", statut: "actif", created_at: "2026-11-30T00:00:00Z" },
+    ]);
     renderPage();
     await screen.findByTestId("groupe-labels-sophia");
-    expect(await within(ligne("white_bg")).findByText("angle à blanc")).toBeInTheDocument();
-    expect(within(ligne("white_bg")).queryByText("angles missing")).toBeNull();
+    expect(await within(ligne("white_bg")).findByText("angle lu par le podz")).toBeInTheDocument();
+    expect(within(ligne("white_bg")).queryByText("angle en test, pas lu")).toBeNull();
   });
 
   it("« 100 % podz » sur un label dont tout le stock vient d'un podz, qu'il livre des slides finies ou du texte", async () => {
@@ -225,27 +234,20 @@ describe("AdminLabelsPage", () => {
     expect(within(ligne("white_bg")).getByText("angles missing")).toBeInTheDocument();
   });
 
-  it("30/11 : sur un label de podz à slides finies, un angle s'ajoute à blanc seulement, jamais actif", async () => {
+  it("02/12 : sur un label de podz à slides finies, un angle s'active comme ailleurs (le podz lit l'actif)", async () => {
     angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     angles.listerAnglesPlacement.mockResolvedValue([
       { id: "a9", label_id: "l2", application_id: ID_SOPHIA, texte: "La carte promet 5 minutes par jour", statut: "test", created_at: "2026-11-30T00:00:00Z" },
     ]);
     renderPage();
     await screen.findByTestId("groupe-labels-sophia");
-    expect(await within(ligne("white_bg")).findByText("angle à blanc")).toBeInTheDocument();
-    const rangee = ligne("white_bg");
-    fireEvent.click(rangee);
+    expect(await within(ligne("white_bg")).findByText("angle en test, pas lu")).toBeInTheDocument();
+    fireEvent.click(ligne("white_bg"));
     const carte = await screen.findByTestId("carte-angles");
-    expect(await within(carte).findByTestId("angles-a-blanc")).toHaveTextContent("Les agents des podz ne les lisent pas encore");
-    expect(within(carte).getByRole("button", { name: "Ajouter à blanc" })).toBeInTheDocument();
-    expect(within(carte).queryByRole("button", { name: "Ajouter actif" })).toBeNull();
-    expect(within(carte).queryByRole("button", { name: "Activer" })).toBeNull();
-    // Un label que l'OS place lui-même garde ses deux boutons.
-    fireEvent.click(rangee);
-    fireEvent.click(ligne("RH"));
-    const carteRh = await screen.findByTestId("carte-angles");
-    expect(within(carteRh).getByRole("button", { name: "Ajouter actif" })).toBeInTheDocument();
-    expect(within(carteRh).getByRole("button", { name: "Ajouter en test" })).toBeInTheDocument();
+    expect(within(carte).queryByTestId("angles-a-blanc")).toBeNull();
+    expect(within(carte).getByRole("button", { name: "Activer" })).toBeInTheDocument();
+    expect(within(carte).getByRole("button", { name: "Ajouter actif" })).toBeInTheDocument();
+    expect(within(carte).getByRole("button", { name: "Ajouter en test" })).toBeInTheDocument();
   });
 
   it("une ligne dépliée montre la DA du label en petit et ses comptes de référence", async () => {

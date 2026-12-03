@@ -192,7 +192,7 @@
      },
      {
       "t": "CARE ÎȚI",
-      "cap": 200,
+      "cap": 170,
       "couleur": "brun"
      },
      {
@@ -201,7 +201,7 @@
      },
      {
       "t": "VIAȚA",
-      "cap": 198,
+      "cap": 170,
       "couleur": "brun"
      }
     ]
@@ -1991,10 +1991,10 @@
    },
    "en": {
     "titre": [
-     "KEEP",
+     "LEARN",
      [
       {
-       "t": "LEARNING",
+       "t": "THE ESSENTIALS",
        "couleur": "#e07aa6"
       }
      ]

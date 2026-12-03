@@ -431,12 +431,16 @@ async function lireRecrues(supabase: Supabase): Promise<RecrueAccueil[]> {
   const slackConnus = new Set<string>();
   // 0592 : les posteurs Ruul (payés par Ruul, pas de contrat Upwork).
   const ruuls = new Set<string>();
+  const canaux = new Map<string, string | null>();
   for (let i = 0; i < ids.length; i += 200) {
     const lot = ids.slice(i, i + 200);
     const { data: pr } = await supabase.from("profiles").select("id, email, canal_paie").in("id", lot);
     for (const x of pr ?? []) {
       emails.set(x.id as string, (x.email as string | null) ?? null);
-      if (x.canal_paie === "ruul") ruuls.add(x.id as string);
+      canaux.set(x.id as string, (x.canal_paie as string | null) ?? null);
+      // 03/12 : un posteur Mellow (ex-cohorte Ruul, ou recrue du site) n'a pas de contrat Upwork : même mise à l'écart
+      // que Ruul (jamais de relance générique par Upwork) ; ses relances viennent du moteur Mellow.
+      if (x.canal_paie === "ruul" || x.canal_paie === "mellow") ruuls.add(x.id as string);
     }
     const { data: ac } = await supabase.from("accueils").select("poster_id").in("poster_id", lot).eq("statut", "envoye").not("message_at", "is", null);
     for (const x of ac ?? []) bienvenues.add(x.poster_id as string);
@@ -451,6 +455,7 @@ async function lireRecrues(supabase: Supabase): Promise<RecrueAccueil[]> {
     bienvenue_os: bienvenues.has(x.poster_id),
     slack_connu: slackConnus.has(x.poster_id),
     ruul: ruuls.has(x.poster_id),
+    canal_paie: canaux.get(x.poster_id) ?? null,
   }));
 }
 
@@ -1174,7 +1179,7 @@ async function relanceDuJour(
   if (killEnCours(x) || bilan.pauses?.has(x.poster_id) || bilan.rappelsEnPause) return;
   if (horsPerimetre(x, bilan, maintenant)) return;
   // 0688 (Max, 12/11) : un posteur Ruul n'a qu'un seul moteur de relances, le parcours Ruul (fonction ruul).
-  if (x.ruul && await parcoursRuulActif(supabase)) return;
+  if (x.ruul && (x.canal_paie === "mellow" || await parcoursRuulActif(supabase))) return;
   const planComplet = planRelance(x, etats, maintenant, r.etapes, { slack: Boolean(r.slackLien) });
   if (planComplet.needsYou) bilan.needsYou++;
   if (!planComplet.element || !dansFenetre(maintenant, x.fuseau, r.etapes as unknown as Delais)) return;
@@ -1954,7 +1959,7 @@ async function upworkPossible(supabase: Supabase, contratId: string): Promise<bo
  */
 async function rougeDimanche(supabase: Supabase, r: Reglages, x: RecrueAccueil, maintenant: Date, bilan: Bilan) {
   // Parcours Ruul (points 5 et 8) : pas de « Start Tuesday » pour un posteur Ruul ; pas prêt, il passe au lundi suivant (moteur ruul).
-  if (x.ruul && await parcoursRuulActif(supabase)) return;
+  if (x.ruul && (x.canal_paie === "mellow" || await parcoursRuulActif(supabase))) return;
   const etape = etapeRouge(x, r.etapes);
   // 1/11 : pas prête dimanche 22:45 (Paris), aucun choix : « Start Tuesday » (avant l'assignation de lundi, 23:00).
   if (etape !== null && momentChoixAuto(maintenant, x.cohorte_lundi)) {

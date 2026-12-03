@@ -91,7 +91,7 @@ describe("03/12 : Mellow, données", () => {
 describe("03/12 : Mellow, le bloc « Get paid »", () => {
   it("3 étapes, le lien de l'invitation, la ligne fiscale du pays, le Help prérempli", () => {
     avec(<VueGetPaidMellow m={base} />);
-    expect(screen.getByText("To get paid, set up Mellow (once, about 10 minutes):")).toBeTruthy();
+    expect(screen.getByText("To get paid every Monday, set up Mellow (once, about 10 minutes):")).toBeTruthy();
     expect(screen.getByText(/sent to alex@example.com/)).toBeTruthy();
     expect(screen.getByTestId("mellow-etape-invitation").getAttribute("data-fait")).toBe("false");
     expect(screen.getByTestId("ouvrir-mellow").getAttribute("href")).toContain("hashtoken=" + UUID);
@@ -99,13 +99,15 @@ describe("03/12 : Mellow, le bloc « Get paid »", () => {
     expect(screen.getByTestId("probleme-mellow").getAttribute("href")).toBe("/createur/help?mellow=invitation");
     expect(screen.getByText(/paid every Monday through Mellow/)).toBeTruthy();
     expect(screen.queryByTestId("mellow-excuse")).toBeNull();
+    expect(screen.getByTestId("mellow-support").textContent).toContain("support@mellow.io");
     expect(document.body.textContent).not.toMatch(/Ruul/);
     expect(document.body.textContent?.match(INTERDITS)?.[0]).toBeUndefined();
   });
 
   it("un ancien posteur Ruul : la ligne d'excuse, une seule fois", () => {
     avec(<VueGetPaidMellow m={{ ...base, ancienRuul: true }} />);
-    expect(screen.getAllByText("We moved payments from Ruul to Mellow — sorry for the extra step.")).toHaveLength(1);
+    expect(screen.getAllByText(/serious problem with our payment contractor/)).toHaveLength(1);
+    expect(screen.getByTestId("mellow-excuse").textContent).toMatch(/kept and paid on Mellow.*performance bonuses/);
   });
 
   it("03/12 : traduit par le serveur (langue du posteur) : ses textes, {email} et la ligne fiscale traduite", () => {

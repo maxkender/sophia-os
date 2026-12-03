@@ -24,13 +24,28 @@ import {
   texteEtape,
 } from "../_shared/ruul_bot.ts";
 import {
+  avecExcuses,
+  type CasMellow,
+  CLE_EXCUSES_MELLOW,
+  detecterCasMellow,
+  escaladerMellow,
+  etapeMellow,
+  reponseCasMellow,
+  type SuiviMellow,
+  TEXTES_MELLOW,
+  texteCodeMellow,
+  textePaieMellow,
+} from "../_shared/mellow_bot.ts";
+import {
   CATEGORIES_PROBLEME,
   contexteTexte,
   estCategorie,
   type Fiche,
   ficheTexte,
+  nomPlateforme,
   parleDeLAutrePlateforme,
   type Plateforme,
+  plateformeDe,
   TEXTE_ENVOYE_EQUIPE,
   texteAlerteMax,
   texteEmailReponse,
@@ -221,7 +236,7 @@ Deno.serve(async (request) => {
         if (!admin) return json({ ok: false, error: "forbidden" }, 403);
         return json(await messageSlack(db, {
           canal: String(body.canal ?? ""), ts: String(body.ts ?? ""), auteur: String(body.auteur ?? ""), texte: String(body.texte ?? ""),
-          nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" ? body.plateforme : null,
+          nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" || body.plateforme === "mellow" ? body.plateforme : null,
         }));
       case "brevo_entrants":
         // 18/11 (Max) : la réception des emails ne marche plus depuis le 16/11 : ce que Brevo a reçu, et ses
@@ -279,7 +294,7 @@ Deno.serve(async (request) => {
           if (!body.auteur || !body.ts) return json({ ok: true, ignore: "pas une demande suivie" });
           return json(await messageSlack(db, {
             canal, ts: String(body.ts), fil: parent, auteur: String(body.auteur), texte: texteSuite,
-            nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" ? body.plateforme : null,
+            nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" || body.plateforme === "mellow" ? body.plateforme : null,
           }));
         }
         return json(await suiteFilSlack(db, { canal, parent_ts: parent, texte: texteSuite, demande: dem.id as string, poster: (dem.poster_id as string | null) ?? null }));
@@ -340,7 +355,7 @@ async function contexte(db: Db, poster: string): Promise<string> {
 
 /** Le bot sur une question (ou un problème, pour le brouillon de l'équipe). Ne lève pas. */
 async function cerveau(db: Db, f: Fiche | null, texte: string, ctx = "") {
-  const plateforme: Plateforme = f?.plateforme === "ruul" ? "ruul" : "upwork";
+  const plateforme: Plateforme = plateformeDe(f?.plateforme);
   try {
     const charge = await chargerBase(db, "poster", plateforme);
     const live = ctx ? `${ficheTexte(f)}\n\n${ctx}` : ficheTexte(f);
@@ -436,6 +451,11 @@ async function executerActionBrute(
 ): Promise<{ texte: string; ok: boolean; details?: Record<string, unknown> }> {
   const t = (texte: string, ok = true) => ({ texte, ok });
   try {
+    // 03/12 (Max) : les actions Ruul ne touchent jamais un posteur Mellow (sa paie et son email Ruul ne servent plus).
+    if (d.action === "email_ruul" || d.action === "invitation_ruul" || d.action === "nom_legal") {
+      const { data: canal } = await db.from("profiles").select("canal_paie").eq("id", poster).maybeSingle();
+      if (canal?.canal_paie === "mellow") return t(`${d.action} : posteur Mellow, rien changé (l'équipe gère Mellow)`, false);
+    }
     switch (d.action) {
       case "lien_mot_de_passe":
         return t(`lien de mot de passe : ${await envoyerLienMotDePasse(db, poster, null)}`);
@@ -501,7 +521,7 @@ async function executerActionBrute(
         if (!jeton) return t("Max pas prévenu : jeton Slack absent", false);
         const f = await fiche(db, poster);
         const r = await posterSlack(jeton, MAX_SLACK, texteBugMax({
-          nom: f?.nom ?? "?", plateforme: f?.plateforme === "ruul" ? "ruul" : "upwork", message, reponse: d.reponse, raison: d.raison,
+          nom: f?.nom ?? "?", plateforme: plateformeDe(f?.plateforme), message, reponse: d.reponse, raison: d.raison,
         }, OS_URL));
         return r.ok ? t("Max prévenu (bug)") : t(`Max pas prévenu : ${r.error}`, false);
       }
@@ -518,7 +538,7 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
   if (!(CATEGORIES_PROBLEME as readonly string[]).includes(categorie)) return { ok: false, error: "Please choose a category." };
   if (texte.length < 3) return { ok: false, error: "Please tell us what happens." };
   const [f, ctx] = await Promise.all([fiche(db, poster), contexte(db, poster)]);
-  const plateforme: Plateforme = f?.plateforme === "ruul" ? "ruul" : "upwork";
+  const plateforme: Plateforme = plateformeDe(f?.plateforme);
 
   // L'OS tente d'abord seul.
   let auto: "lien_envoye" | "arret" | null = null;
@@ -742,7 +762,7 @@ async function alertes(db: Db) {
       : { data: null };
     const nom = [p?.prenom, p?.nom].filter(Boolean).join(" ") || p?.email || "?";
     if (await alerterMax(db, d.id, {
-      nom, plateforme: d.plateforme === "ruul" ? "ruul" : "upwork", categorie: d.categorie, texte: d.texte,
+      nom, plateforme: plateformeDe(d.plateforme), categorie: d.categorie, texte: d.texte,
       raison: d.categorie === "paiement" ? "paiement" : "compte_24h",
     })) envoyees++;
   }
@@ -755,7 +775,7 @@ async function alertes(db: Db) {
 
 /** Un faux posteur pour le bac à sable (/admin/bot). */
 interface ProfilFictif {
-  plateforme?: "ruul" | "upwork";
+  plateforme?: Plateforme;
   zone?: string;
   etape?: string;
   statut?: string;
@@ -768,8 +788,10 @@ const TEXTE_LIEN_ENVOYE = "I've just emailed you your login and a personal link 
 
 function ficheFictive(p: ProfilFictif): string {
   return [
-    `Posteur FICTIF (test) : ${p.prenom ?? "Alex"}. Plateforme de paie : ${p.plateforme === "ruul" ? "Ruul" : "Upwork"}.`,
-    p.plateforme === "ruul"
+    `Posteur FICTIF (test) : ${p.prenom ?? "Alex"}. Plateforme de paie : ${nomPlateforme(p.plateforme)}.`,
+    p.plateforme === "mellow"
+      ? "RÈGLE : ce posteur est payé chaque lundi via Mellow. Ne parle JAMAIS d'Upwork ni de Ruul."
+      : p.plateforme === "ruul"
       ? "RÈGLE : ce posteur est payé par Ruul. Ne parle JAMAIS d'Upwork (ni contrat, ni milestone, ni message Upwork)."
       : "RÈGLE : ce posteur est payé par Upwork. Ne parle JAMAIS de Ruul.",
     `Zone : ${p.zone ?? "?"}. Étape : ${p.etape ?? "?"}. Statut : ${p.statut ?? "actif"}.`,
@@ -805,9 +827,11 @@ async function deciderBot(
       ? db.from("support_demandes").select("cree_at, categorie, texte, bot_reponse").eq("poster_id", o.poster).order("cree_at", { ascending: false }).limit(10)
       : Promise.resolve({ data: [] as { cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[] }),
   ]);
-  const plateforme: "ruul" | "upwork" | null = f?.plateforme ?? (fictif ? (o.profil!.plateforme === "ruul" ? "ruul" : "upwork") : null);
   // 17/11 (Max, point 2) : le dashboard et le bot lisent la même source (support_etat_reel).
   const etat = o.poster ? await etatReel(db, o.poster) : null;
+  // 03/12 : le canal de paie réel (canal_paie = 'mellow') prime, même si la fiche n'est pas encore à jour.
+  const plateforme: Plateforme | null = etat?.canal_paie === "mellow" ? "mellow"
+    : f?.plateforme ? plateformeDe(f.plateforme) : (fictif ? plateformeDe(o.profil!.plateforme) : null);
   // 0680 : consignes, catalogue et documents lus exactement là où Support les montre.
   const sources = await chargerSourcesSupport(db, { plateforme, poster: o.poster });
   const entree = {
@@ -904,7 +928,13 @@ async function deciderBot(
 
 /** Ce qui doit se passer après la réponse (écritures faites par apresDemande, jamais en simulation). */
 export interface PlanRegles {
-  cas: CasFixe | "statut" | "arret" | "ecart_dashboard" | "code_ruul" | "paie_ruul" | `ruul_${CasRuul}` | "double_jeudi" | `situation_${CleSituation}` | "annule" | null;
+  cas:
+    | CasFixe | "statut" | "arret" | "ecart_dashboard" | "code_ruul" | "paie_ruul" | `ruul_${CasRuul}` | "double_jeudi" | `situation_${CleSituation}` | "annule"
+    | "code_mellow" | "paie_mellow" | `mellow_${CasMellow}` | null;
+  /** 03/12 (Max) : escalade Mellow (3e message sur le même problème) → ticket dans #a-os-tickets. */
+  escalade_mellow?: boolean;
+  /** 03/12 (Max) : les excuses pour le passage de Ruul à Mellow sont dans cette réponse (notées : une seule fois). */
+  excuses_mellow?: boolean;
   /** 21/11 (Max) : la demande se ferme dès la réponse envoyée. */
   fermer?: boolean;
   /** 21/11 : le contenu du jour est signalé à la qualité (jamais à Max). */
@@ -958,7 +988,7 @@ async function traduire(texte: string, langue: string | null | undefined): Promi
   if (!l || l.startsWith("en")) return texte;
   try {
     const r = (await generateTextFast(
-      `Translate this message into the language whose ISO code is "${l}". Keep links, numbers, "$", "Upwork" and "Ruul" unchanged. ` +
+      `Translate this message into the language whose ISO code is "${l}". Keep links, numbers, "$", "Upwork", "Ruul" and "Mellow" (a company name) unchanged. ` +
         `Same meaning, natural and short, nothing added. Reply with the translation only.\n\n${texte}`,
     )).trim().replace(/^["«“]+|["»”]+$/g, "");
     return r && r.length < texte.length * 3 ? r : texte;
@@ -972,7 +1002,7 @@ async function traduireEn(texte: string): Promise<string> {
   try {
     const r = (await generateTextFast(
       "Translate this message into natural, friendly English, as written by a support team to a freelancer. Keep links, @ handles, " +
-        "numbers, dates, \"$\", \"Ruul\", \"Upwork\", \"TikTok\" and \"Slack\" unchanged. If it is already in English, return it as is. " +
+        "numbers, dates, \"$\", \"Ruul\", \"Mellow\", \"Upwork\", \"TikTok\" and \"Slack\" unchanged. If it is already in English, return it as is. " +
         `Reply with the message only.\n\n${texte}`,
     )).trim().replace(/^["«“]+|["»”]+$/g, "");
     return r && r.length < texte.length * 3 ? r : texte;
@@ -1051,7 +1081,7 @@ async function traduireSoigne(texte: string, langue: string | null | undefined):
     const r = (await generateTextFast(
       `Below is an English message and its translation into the language whose ISO code is "${l}". Proofread the translation: ` +
         `fix any mistranslation, wrong, English or non-existent word, so it reads like a native speaker wrote it. Keep "Accept" ` +
-        `(a button name), "@" handles, "TikTok", numbers, dates and "$" unchanged. Same meaning, nothing added. Reply with the ` +
+        `(a button name), "@" handles, "TikTok", "Mellow", numbers, dates and "$" unchanged. Same meaning, nothing added. Reply with the ` +
         `corrected translation only.\n\nENGLISH:\n${texte}\n\nTRANSLATION:\n${premier}`,
     )).trim().replace(/^["«“]+|["»”]+$/g, "");
     return r && r.length < texte.length * 3 ? r : premier;
@@ -1291,7 +1321,7 @@ async function doublesOffres(db: Db, simuler: boolean) {
   const bilan = { envoyees: 0, erreurs: [] as string[], exemples: [] as { langue: string | null; canal: string; texte_en: string; texte: string }[] };
   for (const o of (data ?? []) as { id: string; poster_id: string; prenom: string | null; canal_paie: string; pays: string | null; handle: string | null; label: string | null; lundi: string; tarif: number | null }[]) {
     const langue = await langueDuPosteur(db, o.poster_id);
-    const canal = o.canal_paie === "ruul" ? "ruul" : "upwork";
+    const canal = plateformeDe(o.canal_paie);
     const en = texteOffreDouble({ prenom: o.prenom, handle: o.handle, tarif: o.tarif === null ? null : Number(o.tarif), lundi: o.lundi, canal });
     const texte = await traduireSoigne(en, langue);
     if (simuler) {
@@ -1323,7 +1353,7 @@ async function doublesDemarrages(db: Db, simuler: boolean) {
       bilan.exemples.push({ langue, texte });
       continue;
     }
-    const r = await envoyerDoublement(db, { poster: o.poster_id, canal: o.canal_paie === "ruul" ? "ruul" : "upwork", cle: `double_demarrage:${o.id}`, en, texte, langue, objet: "Your 2 accounts", tag: "double_demarrage" });
+    const r = await envoyerDoublement(db, { poster: o.poster_id, canal: plateformeDe(o.canal_paie), cle: `double_demarrage:${o.id}`, en, texte, langue, objet: "Your 2 accounts", tag: "double_demarrage" });
     if (r.canaux.some((c) => c !== "dashboard")) {
       await db.rpc("double_demarrage_noter", { p_id: o.id });
       bilan.envoyes++;
@@ -1463,10 +1493,38 @@ async function tentativesRuul(db: Db, poster: string, cle: string): Promise<numb
   return Number(data?.n ?? 0);
 }
 
+/**
+ * 03/12 (Max) : les excuses pour le changement ne vont qu'à qui a été payé (ou invité) par Ruul avant ; une nouvelle
+ * recrue Mellow n'en reçoit pas (même règle que vient_de_ruul de mellow_parcours_etat, 0930). Déjà excusé : vrai aussi.
+ */
+async function sansExcusesMellow(db: Db, poster: string): Promise<boolean> {
+  if ((await tentativesRuul(db, poster, CLE_EXCUSES_MELLOW)) > 0) return true;
+  return !(await vientDeRuul(db, poster));
+}
+
+/** Passé par Ruul avant Mellow (compte, statut ou emails A/B Ruul). */
+async function vientDeRuul(db: Db, poster: string): Promise<boolean> {
+  const { data: p } = await db.from("profiles").select("ruul_compte, ruul_statut, ruul_email_a_at, ruul_email_b_at").eq("id", poster).maybeSingle();
+  return !!p && (p.ruul_compte != null || ["invite", "pret", "paye_1x"].includes(String(p.ruul_statut ?? "")) ||
+    p.ruul_email_a_at != null || p.ruul_email_b_at != null);
+}
+
 async function paysRuulRefuse(db: Db, poster: string): Promise<boolean> {
   const { data } = await db.rpc("ruul_pays_refuse", { p_poster: poster });
   return data === true;
 }
+
+/** 03/12 : son avancée dans Mellow (mellow_posteurs) et son pays (numéro fiscal, vérification). Ne lève pas. */
+async function suiviMellow(db: Db, poster: string): Promise<{ suivi: SuiviMellow | null; pays: string | null }> {
+  const [{ data: m }, { data: h }] = await Promise.all([
+    db.from("mellow_posteurs").select("email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur").eq("poster_id", poster).maybeSingle(),
+    db.from("hub_posteurs").select("pays_code").eq("profile_id", poster).maybeSingle(),
+  ]);
+  return { suivi: (m ?? null) as SuiviMellow | null, pays: h?.pays_code ? String(h.pays_code).toUpperCase() : null };
+}
+
+/** 03/12 : les cas Mellow (réponses fixes) qui reçoivent les excuses pour le changement, une seule fois. */
+const CAS_EXCUSES_MELLOW = /^(mellow_|code_mellow$|paie_mellow$|situation_(frais_mellow|mellow_deux_comptes|pas_freelance_mellow)$)/;
 
 /** Ses 3 étapes Ruul et son email de candidature. */
 async function setupRuul(db: Db, poster: string): Promise<{ etapes: { inscrit: boolean; identite: boolean; banque: boolean; refus_identite?: number }; email: string | null }> {
@@ -1482,7 +1540,7 @@ async function setupRuul(db: Db, poster: string): Promise<{ etapes: { inscrit: b
 
 async function appliquerRegles(
   db: Db,
-  o: { message: string; poster: string | null; plateforme: "ruul" | "upwork" | null; etat: EtatReel | null; decision: DecisionBot; historique: { bot_reponse?: string | null }[]; simulation: boolean },
+  o: { message: string; poster: string | null; plateforme: Plateforme | null; etat: EtatReel | null; decision: DecisionBot; historique: { bot_reponse?: string | null }[]; simulation: boolean },
 ): Promise<PlanRegles> {
   const d = o.decision;
   const plan: PlanRegles = {
@@ -1497,6 +1555,14 @@ async function appliquerRegles(
     d.action = null;
     d.action_valeur = null;
     d.risque = d.risque.filter((r) => r !== "argent_tiers" && r !== "hors_plateforme");
+  };
+  // 03/12 (Max) : un posteur Mellow : les excuses pour le passage de Ruul à Mellow devant sa 1re réponse Mellow, une seule fois.
+  const mellow = o.plateforme === "mellow" || o.etat?.canal_paie === "mellow";
+  const excuserMellow = async () => {
+    if (!mellow || !plan.cas || !CAS_EXCUSES_MELLOW.test(plan.cas)) return;
+    const deja = o.poster ? await sansExcusesMellow(db, o.poster) : false;
+    d.reponse = avecExcuses(d.reponse, deja);
+    plan.excuses_mellow = !deja;
   };
   // 21/11 (Max) : une proposition de 2e compte en cours et un « yes » / « no » court (Upwork, email, Help) : la réponse
   // est enregistrée (le 2e compte est créé s'il ne l'est pas encore) et le posteur reçoit la confirmation.
@@ -1537,6 +1603,7 @@ async function appliquerRegles(
     if (sit.jourCompte) plan.jour_compte = "Contenu faux signalé par le posteur : jour compté comme fait";
     if (sit.ticket) plan.ticket = sit.ticket;
     plan.resume = plan.resume ?? `Situation « ${sit.cle} » : réponse fixe.`;
+    await excuserMellow();
     d.reponse = await traduire(d.reponse, d.langue);
     return plan;
   }
@@ -1609,7 +1676,8 @@ async function appliquerRegles(
   if (cas && cas !== "pas_regle") plan.cas = cas;
 
   // 19/11 (Max) : posteurs Ruul : le code à 6 chiffres (il vient de Ruul) et « quand serai-je payé ? » (le vrai statut).
-  const ruul = o.plateforme === "ruul" || o.etat?.canal_paie === "ruul";
+  // 03/12 : un posteur Mellow n'est jamais traité comme un posteur Ruul (les US restent sur Ruul).
+  const ruul = !mellow && (o.plateforme === "ruul" || o.etat?.canal_paie === "ruul");
   // 21/11 (Max) : réponse à la question « Do you want to end our collaboration? » : « yes » = arrêt, « no » = rien.
   const derniereReponse = o.historique.find((h) => h.bot_reponse)?.bot_reponse ?? null;
   const suiteQuestion = aDemandeArret(derniereReponse) ? reponseDouble(o.message) : null;
@@ -1622,6 +1690,55 @@ async function appliquerRegles(
     // Frustration ou condition : une seule question, jamais d'arrêt sur un doute.
     fixe(QUESTION_ARRET, "arret");
     plan.cas = "arret";
+  }
+  // 03/12 (Max) : posteurs Mellow : les cas connus (invitation, numéro fiscal, vérification, carte…), le code à 6 chiffres
+  // et « quand serai-je payé ? » (payé chaque lundi via Mellow, d'après son avancée dans Mellow). Le même problème une
+  // 3e fois : le support Mellow pour le posteur, un ticket pour l'équipe.
+  if (!plan.cas && mellow && !demandeArretMsg) {
+    const { suivi, pays } = o.poster ? await suiviMellow(db, o.poster) : { suivi: null, pays: null };
+    const paie = estQuestionPaie(o.message) && !estCodeRuul(o.message);
+    const casM0 = paie ? null : detecterCasMellow(o.message, { categorie: d.categorie });
+    // Un bug avec sa capture : on ne redemande pas la capture, la réponse du modèle reste.
+    const casM = casM0 === "bug" && contientCapture(o.message) ? null : casM0;
+    if (casM) {
+      const cle = `mellow_${casM}` as const;
+      const avant = o.poster ? await tentativesRuul(db, o.poster, cle) : 0;
+      plan.cas = cle;
+      plan.tentative_ruul = cle;
+      d.personnel = true;
+      const nouveau = casM === "pourquoi" && o.poster ? !(await vientDeRuul(db, o.poster)) : false;
+      const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant, nouveau });
+      if (escaladerMellow(avant)) {
+        fixe(TEXTES_MELLOW.support_mellow, "mellow");
+        d.niveau = "adrien";
+        plan.escalade_mellow = true;
+        plan.resume = `Mellow bloqué à l'étape « ${etapeMellow(suivi, pays)} » (${casM}) : 3e demande sur le même problème.`;
+        plan.action_proposee = plan.action_proposee ?? "regarder son compte Mellow (sync) ou contacter le support Mellow";
+      } else {
+        fixe(r.texte, "mellow");
+        if (r.nouvelle_adresse) {
+          // Une nouvelle adresse pour Mellow : l'équipe l'invite (action inviter de la fonction mellow) ; rien n'est changé ici.
+          d.niveau = "adrien";
+          plan.resume = `Posteur Mellow : nouvelle adresse donnée (${r.nouvelle_adresse}) : à inviter sur Mellow.`;
+          plan.action_proposee = `inviter ${r.nouvelle_adresse} sur Mellow (fonction mellow, action inviter, poster_ids)`;
+        }
+      }
+    } else if (estCodeRuul(o.message)) {
+      fixe(texteCodeMellow(suivi?.email ?? null), "mellow");
+      plan.cas = "code_mellow";
+      d.personnel = true;
+    } else if (paie) {
+      fixe(textePaieMellow(suivi, pays), "paie");
+      plan.cas = "paie_mellow";
+      d.personnel = true;
+      // Prêt chez Mellow mais « pas reçu » : on vérifie, Max regarde (jamais de litige sans lui).
+      if (ditPasRecu(o.message) && etapeMellow(suivi, pays) === "pret") {
+        fixe(TEXTES_MELLOW.paie_en_verification, "paie");
+        d.niveau = "max";
+        plan.resume = "Posteur Mellow prêt : dit ne pas avoir reçu sa paie.";
+        plan.action_proposee = "vérifier ses tâches Mellow (mellow_taches) et le paiement chez Mellow";
+      }
+    }
   }
   // 21/11 (Max) : « je n'arrive pas à activer Ruul » : les cas connus réglés par le bot ; le même problème une 3e fois,
   // escalade (#a-os-tickets) avec l'étape bloquée, ce qui a été tenté et une réponse proposée.
@@ -1759,6 +1876,15 @@ async function appliquerRegles(
     plan.incident = { cle: d.bug_cle, titre: plan.resume ?? d.raison ?? d.bug_cle, groupe_seul: false };
   }
 
+  // 03/12 (Max) : les excuses pour le passage à Mellow, une seule fois (réponse fixe Mellow, ou réponse du modèle sur Mellow).
+  await excuserMellow();
+  if (mellow && !plan.cas && d.niveau === "bot" && /^mellow/.test(d.categorie) && d.reponse !== TEXTE_ON_VERIFIE) {
+    const deja = o.poster ? await sansExcusesMellow(db, o.poster) : false;
+    // La réponse du modèle est déjà dans la langue du posteur : les excuses sont traduites à part.
+    if (!deja) d.reponse = `${await traduire(TEXTES_MELLOW.excuses, d.langue)} ${d.reponse}`.trim();
+    plan.excuses_mellow = !deja;
+  }
+
   // 5. La langue du message : les textes fixes sont traduits ; « We're checking » aussi.
   if (plan.cas || d.reponse === TEXTE_ON_VERIFIE) d.reponse = await traduire(d.reponse, d.langue);
   if (!d.reponse.trim()) d.reponse = await traduire(TEXTES.equipe, d.langue);
@@ -1794,6 +1920,14 @@ async function apresDemande(
         { onConflict: "poster_id" },
       );
       fait.push(error ? `support Ruul : ${error.message}` : `renvoyé au support Ruul (échéance ${plan.support_ruul.echeance})`);
+    }
+    if (o.poster && plan.excuses_mellow) {
+      const { error } = await db.rpc("support_ruul_tentative_noter", { p_poster: o.poster, p_cle: CLE_EXCUSES_MELLOW });
+      if (error) fait.push(`excuses Mellow : ${error.message}`);
+    }
+    if (plan.escalade_mellow) {
+      const r = await envoyerTicket(db, null, o.demande, "Mellow : le même problème pour la 3e fois. Adrien regarde son compte Mellow (sync) ou contacte le support Mellow, puis valide la réponse (Boîte).");
+      fait.push(r.ok ? "escalade Mellow : ticket #a-os-tickets" : `escalade Mellow : ${(r as { error?: string }).error ?? "échec"}`);
     }
     if (plan.escalade_ruul) {
       const r = await envoyerTicket(db, null, o.demande, "Ruul : le bot a échoué 2 fois sur le même problème. Adrien valide la réponse proposée en un clic (Boîte) ou contacte le support Ruul.");
@@ -1886,7 +2020,7 @@ async function incidentAjouter(db: Db, poster: string | null, demande: string, i
     await db.from("support_demandes").update({ ticket_at: r.ticket_at, ticket_slack_ts: r.ticket_ts }).eq("id", demande);
     if (r.nouveau_posteur && jeton && poster) {
       const f = await fiche(db, poster);
-      await posterSlack(jeton, CANAL_TICKETS, `+ ${f?.nom ?? "un posteur"} (${f?.plateforme === "ruul" ? "Ruul" : "Upwork"}) — même problème.`, r.ticket_ts);
+      await posterSlack(jeton, CANAL_TICKETS, `+ ${f?.nom ?? "un posteur"} (${nomPlateforme(f?.plateforme)}) — même problème.`, r.ticket_ts);
     }
     return `incident ${inc.cle} (${r.nb} posteurs, ticket existant)`;
   }
@@ -1896,7 +2030,7 @@ async function incidentAjouter(db: Db, poster: string | null, demande: string, i
   const i = await lire();
   const texte = [
     `🎫 Ticket (Support OS) — Incident groupé : ${i?.titre ?? inc.titre} (${r.nb} posteurs aujourd'hui)`,
-    ...(i?.posteurs ?? []).map((p) => `• ${p.nom} (${p.plateforme === "ruul" ? "Ruul" : "Upwork"})`),
+    ...(i?.posteurs ?? []).map((p) => `• ${p.nom} (${nomPlateforme(p.plateforme)})`),
     ...(i?.messages ?? []).slice(0, 5).map((m) => `« ${m.replace(/\s+/g, " ")} »`),
     "Réponse déjà envoyée à chacun : « As long as you posted, it's fine… » (pas d'escalade individuelle).",
     `Action proposée : corriger le bug d'ajout du lien. Support : ${OS_URL}/admin/auto/support`,
@@ -2137,7 +2271,7 @@ async function traiterCarteMessage(
       if (d.niveau === "max") {
         const f = await fiche(db, c.poster_id);
         await alerterMax(db, id, {
-          nom: f?.nom ?? "?", plateforme: f?.plateforme === "ruul" ? "ruul" : "upwork", categorie: d.categorie, texte, raison: "urgent",
+          nom: f?.nom ?? "?", plateforme: plateformeDe(f?.plateforme), categorie: d.categorie, texte, raison: "urgent",
           os: d.raison, action: brouillonDe(r) ?? d.reponse,
         });
       }
@@ -2239,7 +2373,7 @@ async function trierDemande(db: Db, id: string) {
   await db.from("support_demandes").update({ ...maj, niveau, raison: os, brouillon }).eq("id", id);
   if (niveau === "max") {
     await alerterMax(db, id, {
-      nom: f?.nom ?? "?", plateforme: dem.plateforme === "ruul" ? "ruul" : "upwork", categorie: dem.categorie, texte: dem.texte,
+      nom: f?.nom ?? "?", plateforme: plateformeDe(dem.plateforme), categorie: dem.categorie, texte: dem.texte,
       raison: dem.categorie === "paiement" ? "paiement" : "urgent", os, action: brouillon,
     });
   }
@@ -2666,7 +2800,7 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
  * va à Max (« We're checking » dans le fil seulement pour une vraie remontée). Jamais de renvoi vers Help ni #questions
  * quand on connaît le posteur. Tout passe par la page Contrôle.
  */
-async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string; auteur: string; texte: string; nom: string | null; plateforme: "ruul" | "upwork" | null }) {
+async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string; auteur: string; texte: string; nom: string | null; plateforme: Plateforme | null }) {
   const filReponse = o.fil ?? o.ts;
   const texte = o.texte.trim();
   if (!o.canal || !o.ts || texte.length < 2) return { ok: false, error: "canal, ts et texte requis" };
@@ -2795,7 +2929,7 @@ async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: 
   if (!o.e164 || texte.length < 2) return { ok: false, error: "e164 et texte requis" };
   const poster = o.poster;
   const { data: prof } = poster ? await db.from("profiles").select("prenom, nom, canal_paie").eq("id", poster).maybeSingle() : { data: null };
-  const plateforme = prof?.canal_paie === "ruul" ? "ruul" : poster ? "upwork" : null;
+  const plateforme = poster ? plateformeDe(prof?.canal_paie) : null;
   const nom = prof ? [prof.prenom, prof.nom].filter(Boolean).join(" ") : o.e164;
 
   if (o.apresFin) {

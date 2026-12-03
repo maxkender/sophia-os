@@ -9,6 +9,7 @@ import { lireCohorteAccueil } from "@/features/moteur/api";
 import { PaiementsMellow } from "@/features/mellow/PaiementsMellow";
 import { useMonMellow } from "@/features/mellow/setup";
 import { lireMesPaiementsRuul, type MaPaieRuul } from "@/features/ruul/api";
+import { MesPaiementsMellow } from "@/features/mellow/MesPaiementsMellow";
 import { useRegles } from "@/features/regles/api";
 import { finPremiereSemaineRuul, formaterJour, partiesParis, premierPaiementRuul } from "@/features/onboarding/datesRuul";
 
@@ -70,6 +71,8 @@ export function PosterPaiementsPage() {
       </Card>
 
       <MesPaiements />
+      {/* 03/12 : ce qui a été payé par Mellow (rien tant qu'aucune ligne n'est payée). */}
+      <MesPaiementsMellow />
 
       <Card>
         <CardHeader>

@@ -2,10 +2,16 @@
   "id": "rt-034",
   "type_bleo": "full_test",
   "titre": {
-    "en": "inventions with wild origin stories"
+    "en": "inventions with wild origin stories",
+    "de": "erfindungen mit irren entstehungsgeschichten",
+    "it": "invenzioni con storie di origine assurde",
+    "sv": "saker som uppfanns på galna sätt"
   },
   "legendes": {
-    "en": "half the things u use every day were invented by accident, by someone nobody remembers.\n\nhappy accidents, everyday objects, inventions that changed everything, machines way ahead of their time and the inventors worth knowing.\n\npick one and look up its story.\n\nsave this for ur next fun fact.\n\n#inventions #history #learning #curiosity #studytok"
+    "en": "half the things u use every day were invented by accident, by someone nobody remembers.\n\nhappy accidents, everyday objects, inventions that changed everything, machines way ahead of their time and the inventors worth knowing.\n\npick one and look up its story.\n\nsave this for ur next fun fact.\n\n#inventions #history #learning #curiosity #studytok",
+    "de": "die hälfte der dinge, die du jeden tag benutzt, wurde aus versehen erfunden, von jemandem, an den sich keiner erinnert.\n\nglückliche zufälle, alltagsgegenstände, erfindungen, die alles verändert haben, maschinen, die ihrer zeit weit voraus waren, und erfinder, die man kennen sollte.\n\nsuch dir eins aus und lies seine geschichte nach.\n\nspeicher dir das für deinen nächsten fun fact.\n\n#studytok #learning #erfindungen #geschichte #allgemeinwissen",
+    "it": "metà delle cose che usi ogni giorno sono state inventate per caso, da qualcuno che nessuno ricorda.\n\nincidenti fortunati, oggetti di tutti i giorni, invenzioni che hanno cambiato tutto, macchine molto avanti per i loro tempi e gli inventori da conoscere.\n\nscegline una e cerca la sua storia.\n\nsalvalo per la tua prossima curiosità.\n\n#inventions #history #learning #curiosity #studytok #invenzioni #storia #perte",
+    "sv": "hälften av sakerna du använder varje dag uppfanns av en slump, av någon som ingen minns.\n\nlyckliga slumpar, vardagsprylar, uppfinningar som ändrade allt, maskiner långt före sin tid och uppfinnarna som är värda att känna till.\n\nvälj en och kolla upp historien bakom.\n\nspara det här till nästa fun fact.\n\n#uppfinningar #historia #learning #studytok #fördig"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +43,18 @@
       "en": {
         "titre": "inventions with wild\norigin stories",
         "sous_titre": "most of them were accidents"
+      },
+      "de": {
+        "titre": "erfindungen mit irrer\nvorgeschichte",
+        "sous_titre": "die meisten waren zufälle"
+      },
+      "it": {
+        "titre": "invenzioni con storie\ndi origine assurde",
+        "sous_titre": "quasi tutte per sbaglio"
+      },
+      "sv": {
+        "titre": "saker som uppfanns\npå galna sätt",
+        "sous_titre": "de flesta kom till av misstag"
       }
     },
     {
@@ -54,6 +72,51 @@
           "Superglue",
           "Stainless Steel",
           "Synthetic Plastic"
+        ]
+      },
+      "de": {
+        "titre": "Glückliche Zufälle",
+        "sujets": [
+          "Die Mikrowelle",
+          "Sicherheitsglas",
+          "Vulkanisierter Kautschuk",
+          "Der Farbstoff Mauvein",
+          "Kartoffelchips",
+          "Cornflakes",
+          "Saccharin",
+          "Sekundenkleber",
+          "Edelstahl",
+          "Kunststoff"
+        ]
+      },
+      "it": {
+        "titre": "Incidenti fortunati",
+        "sujets": [
+          "Il forno a microonde",
+          "Il vetro di sicurezza",
+          "La gomma vulcanizzata",
+          "La malveina",
+          "Le patatine fritte",
+          "I corn flakes",
+          "La saccarina",
+          "La supercolla",
+          "L'acciaio inossidabile",
+          "La plastica sintetica"
+        ]
+      },
+      "sv": {
+        "titre": "Lyckliga slumpar",
+        "sujets": [
+          "Mikrovågsugnen",
+          "Säkerhetsglas",
+          "Vulkaniserat gummi",
+          "Mauvein",
+          "Chips",
+          "Cornflakes",
+          "Sackarin",
+          "Superlim",
+          "Rostfritt stål",
+          "Syntetisk plast"
         ]
       }
     },
@@ -75,6 +138,57 @@
           "Soap",
           "Scissors"
         ]
+      },
+      "de": {
+        "titre": "Alltagsgegenstände",
+        "sujets": [
+          "Die Gabel",
+          "Die Zahnbürste",
+          "Knöpfe",
+          "Reißverschlüsse",
+          "Büroklammern",
+          "Der Bleistift",
+          "Die Brille",
+          "Regenschirme",
+          "Streichhölzer",
+          "Spiegel",
+          "Seife",
+          "Die Schere"
+        ]
+      },
+      "it": {
+        "titre": "Oggetti di tutti i giorni",
+        "sujets": [
+          "La forchetta",
+          "Lo spazzolino",
+          "I bottoni",
+          "Le cerniere lampo",
+          "Le graffette",
+          "La matita",
+          "Gli occhiali",
+          "Gli ombrelli",
+          "I fiammiferi",
+          "Gli specchi",
+          "Il sapone",
+          "Le forbici"
+        ]
+      },
+      "sv": {
+        "titre": "Vardagsprylar",
+        "sujets": [
+          "Gaffeln",
+          "Tandborsten",
+          "Knappar",
+          "Blixtlås",
+          "Gem",
+          "Blyertspennan",
+          "Glasögon",
+          "Paraplyer",
+          "Tändstickor",
+          "Speglar",
+          "Tvål",
+          "Saxar"
+        ]
       }
     },
     {
@@ -84,6 +198,27 @@
         "paragraphes": [
           "i don't find these stories by accident. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
           "they're written by actual professors, with a little quiz after. it's the best 10 minutes of my day."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "auf diese geschichten stoße ich nicht zufällig. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. das sind die besten 10 minuten meines tages."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "queste storie non le trovo per caso. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. sono i 10 minuti migliori della mia giornata."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "jag hittar inte de här historierna av en slump. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. det är de bästa 10 minuterna på min dag."
         ]
       }
     },
@@ -105,6 +240,57 @@
           "Refrigeration",
           "The Internet"
         ]
+      },
+      "de": {
+        "titre": "Hat alles verändert",
+        "sujets": [
+          "Das Rad",
+          "Die Schrift",
+          "Das Papier",
+          "Der Kompass",
+          "Der Buchdruck",
+          "Die mechanische Uhr",
+          "Die Dampfmaschine",
+          "Die Elektrizität",
+          "Das Telefon",
+          "Die Glühbirne",
+          "Die Kältetechnik",
+          "Das Internet"
+        ]
+      },
+      "it": {
+        "titre": "Hanno cambiato tutto",
+        "sujets": [
+          "La ruota",
+          "La scrittura",
+          "La carta",
+          "La bussola",
+          "La stampa a caratteri mobili",
+          "L'orologio meccanico",
+          "La macchina a vapore",
+          "L'elettricità",
+          "Il telefono",
+          "La lampadina",
+          "La refrigerazione",
+          "Internet"
+        ]
+      },
+      "sv": {
+        "titre": "Ändrade allt",
+        "sujets": [
+          "Hjulet",
+          "Skriften",
+          "Papperet",
+          "Kompassen",
+          "Boktryckarkonsten",
+          "Mekaniska ur",
+          "Ångmaskinen",
+          "Elektriciteten",
+          "Telefonen",
+          "Glödlampan",
+          "Kylteknik",
+          "Internet"
+        ]
       }
     },
     {
@@ -122,6 +308,51 @@
           "The Jacquard Loom",
           "Babbage's Difference Engine",
           "Ada Lovelace's First Program"
+        ]
+      },
+      "de": {
+        "titre": "Ihrer Zeit voraus",
+        "sujets": [
+          "Der Mechanismus von Antikythera",
+          "Herons Dampfmaschine",
+          "Römischer Beton",
+          "Damaszenerstahl",
+          "Der Uhrturm von Su Song",
+          "Die Maschinen von al-Dschazarī",
+          "Leonardos Flugmaschinen",
+          "Der Jacquardwebstuhl",
+          "Babbages Differenzmaschine",
+          "Ada Lovelaces erstes Programm"
+        ]
+      },
+      "it": {
+        "titre": "In anticipo sui tempi",
+        "sujets": [
+          "La macchina di Anticitera",
+          "L'eolipila di Erone",
+          "Il calcestruzzo romano",
+          "L'acciaio di Damasco",
+          "La torre astronomica di Su Song",
+          "Le macchine di al-Jazari",
+          "Le macchine volanti di Leonardo",
+          "Il telaio Jacquard",
+          "La macchina differenziale di Babbage",
+          "Il primo programma di Ada Lovelace"
+        ]
+      },
+      "sv": {
+        "titre": "Långt före sin tid",
+        "sujets": [
+          "Antikytheramekanismen",
+          "Herons ångmaskin",
+          "Romersk betong",
+          "Damaskusstål",
+          "Su Songs klocktorn",
+          "al-Jazaris maskiner",
+          "Leonardos flygmaskiner",
+          "Jacquardvävstolen",
+          "Babbages differensmaskin",
+          "Ada Lovelaces första program"
         ]
       }
     },
@@ -143,6 +374,57 @@
           "Thomas Edison",
           "Tim Berners-Lee"
         ]
+      },
+      "de": {
+        "titre": "Erfinder, die man kennen sollte",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "it": {
+        "titre": "Inventori da conoscere",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "sv": {
+        "titre": "Uppfinnare värda att känna till",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
       }
     },
     {
@@ -150,6 +432,18 @@
       "en": {
         "texte": "save this and pick one to look up. find out who made it and what they were really trying to do.",
         "gras": "OR.. keep using things without asking where they came from."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum nachlesen aus. finde raus, wer es gemacht hat und was er eigentlich vorhatte.",
+        "gras": "ODER.. benutz weiter dinge, ohne zu fragen, woher sie kommen."
+      },
+      "it": {
+        "texte": "salvalo e scegli un'invenzione da cercare. scopri chi l'ha inventata e cosa stava davvero cercando di fare.",
+        "gras": "O.. continua a usare le cose senza chiederti da dove vengono."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att kolla upp. ta reda på vem som gjorde den och vad hen egentligen försökte göra.",
+        "gras": "ELLER.. fortsätt använda saker utan att fråga var de kommer ifrån."
       }
     }
   ]

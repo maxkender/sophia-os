@@ -2,10 +2,16 @@
   "id": "rt-033",
   "type_bleo": "full_test",
   "titre": {
-    "en": "civilizations school forgot to mention"
+    "en": "civilizations school forgot to mention",
+    "de": "zivilisationen, die die schule übersprungen hat",
+    "it": "civiltà di cui a scuola non ti hanno parlato",
+    "sv": "kulturer som skolan glömde att nämna"
   },
   "legendes": {
-    "en": "history class went egypt, greece, rome. it skipped half the planet.\n\ncultures older than egypt, africa's great kingdoms, asia, the americas and the mediterranean before the greeks.\n\npick one and look at the ruins tonight.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok"
+    "en": "history class went egypt, greece, rome. it skipped half the planet.\n\ncultures older than egypt, africa's great kingdoms, asia, the americas and the mediterranean before the greeks.\n\npick one and look at the ruins tonight.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok",
+    "de": "im geschichtsunterricht hieß es ägypten, griechenland, rom. die halbe welt wurde übersprungen.\n\nkulturen, die älter sind als ägypten, die großen königreiche afrikas, asien, amerika und das mittelmeer vor den griechen.\n\nsuch dir eins aus und schau dir heute abend die ruinen an.\n\nspeicher dir das für dein nächstes geschichts-rabbit-hole.\n\n#studytok #learning #geschichte #antike #allgemeinwissen",
+    "it": "a storia abbiamo fatto egitto, grecia, roma. e metà del pianeta è rimasta fuori.\n\nculture più antiche dell'egitto, i grandi regni dell'africa, l'asia, le americhe e il mediterraneo prima dei greci.\n\nscegline una e guarda le sue rovine stasera.\n\nsalvalo per il tuo prossimo rabbit hole di storia.\n\n#history #ancienthistory #learning #curiosity #studytok #storia #storiaantica #perte",
+    "sv": "historielektionerna gick egypten, grekland, rom. de hoppade över halva planeten.\n\nkulturer äldre än egypten, afrikas stora riken, asien, amerika och medelhavet före grekerna.\n\nvälj en och kolla på ruinerna i kväll.\n\nspara det här till ditt nästa historiska kaninhål.\n\n#historia #antiken #learning #studytok #fördig"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +43,18 @@
       "en": {
         "titre": "civilizations school\nforgot to mention",
         "sous_titre": "most are older than u'd think"
+      },
+      "de": {
+        "titre": "zivilisationen, die die\nschule übersprang",
+        "sous_titre": "meist älter, als du denkst"
+      },
+      "it": {
+        "titre": "civiltà di cui a scuola\nnon ti hanno parlato",
+        "sous_titre": "più antiche di quanto pensi"
+      },
+      "sv": {
+        "titre": "kulturer som skolan\nglömde att nämna",
+        "sous_titre": "de flesta är äldre än du tror"
       }
     },
     {
@@ -54,6 +72,51 @@
           "Nabta Playa",
           "'Ain Ghazal",
           "The Vinča Culture"
+        ]
+      },
+      "de": {
+        "titre": "Älter als Ägypten",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jericho",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "Die Vinča-Kultur"
+        ]
+      },
+      "it": {
+        "titre": "Più antiche dell'Egitto",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Gerico",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "La cultura di Vinča"
+        ]
+      },
+      "sv": {
+        "titre": "Äldre än Egypten",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jeriko",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "Vinčakulturen"
         ]
       }
     },
@@ -73,6 +136,51 @@
           "Mapungubwe",
           "The Garamantes"
         ]
+      },
+      "de": {
+        "titre": "Afrika",
+        "sujets": [
+          "Das Königreich Kusch",
+          "Aksum",
+          "Great Zimbabwe",
+          "Das Mali-Reich",
+          "Karthago",
+          "Die Nok-Kultur",
+          "Die Swahili-Küste",
+          "Das Königreich Benin",
+          "Mapungubwe",
+          "Die Garamanten"
+        ]
+      },
+      "it": {
+        "titre": "Africa",
+        "sujets": [
+          "Il regno di Kush",
+          "Axum",
+          "Grande Zimbabwe",
+          "L'impero del Mali",
+          "Cartagine",
+          "La cultura Nok",
+          "La costa swahili",
+          "Il regno del Benin",
+          "Mapungubwe",
+          "I Garamanti"
+        ]
+      },
+      "sv": {
+        "titre": "Afrika",
+        "sujets": [
+          "Kungariket Kush",
+          "Aksum",
+          "Stora Zimbabwe",
+          "Maliriket",
+          "Karthago",
+          "Nokkulturen",
+          "Swahilikusten",
+          "Kungariket Benin",
+          "Mapungubwe",
+          "Garamanterna"
+        ]
       }
     },
     {
@@ -91,6 +199,51 @@
           "The Kushan Empire",
           "Champa"
         ]
+      },
+      "de": {
+        "titre": "Asien",
+        "sujets": [
+          "Die Indus-Kultur",
+          "Das Khmer-Reich",
+          "Die Shang-Dynastie",
+          "Sanxingdui",
+          "Das Königreich Ryūkyū",
+          "Das Srivijaya-Reich",
+          "Das Königreich Silla",
+          "Bagan",
+          "Das Kuschana-Reich",
+          "Champa"
+        ]
+      },
+      "it": {
+        "titre": "Asia",
+        "sujets": [
+          "La valle dell'Indo",
+          "L'impero khmer",
+          "La dinastia Shang",
+          "Sanxingdui",
+          "Il regno delle Ryūkyū",
+          "L'impero di Srivijaya",
+          "Il regno di Silla",
+          "Bagan",
+          "L'impero kushan",
+          "Champa"
+        ]
+      },
+      "sv": {
+        "titre": "Asien",
+        "sujets": [
+          "Induskulturen",
+          "Khmerriket",
+          "Shangdynastin",
+          "Sanxingdui",
+          "Ryukyuriket",
+          "Srivijayariket",
+          "Sillariket",
+          "Bagan",
+          "Kushanriket",
+          "Champa"
+        ]
       }
     },
     {
@@ -100,6 +253,27 @@
         "paragraphes": [
           "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
           "10 minutes a day, and the world got a lot bigger than my history textbook."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und die welt wurde viel größer als mein geschichtsbuch."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e il mondo è diventato molto più grande del mio libro di storia."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och världen blev mycket större än min historiebok."
         ]
       }
     },
@@ -120,6 +294,54 @@
           "Chaco Canyon",
           "The Moche"
         ]
+      },
+      "de": {
+        "titre": "Amerika",
+        "sujets": [
+          "Die Olmeken",
+          "Die Maya",
+          "Teotihuacán",
+          "Die Zapoteken",
+          "Caral",
+          "Die Nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "Die Chimú",
+          "Chaco Canyon",
+          "Die Moche"
+        ]
+      },
+      "it": {
+        "titre": "Le Americhe",
+        "sujets": [
+          "Gli olmechi",
+          "I maya",
+          "Teotihuacan",
+          "Gli zapotechi",
+          "Caral",
+          "I nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "I chimú",
+          "Il Chaco Canyon",
+          "I moche"
+        ]
+      },
+      "sv": {
+        "titre": "Amerika",
+        "sujets": [
+          "Olmekerna",
+          "Mayafolket",
+          "Teotihuacán",
+          "Zapotekerna",
+          "Caral",
+          "Nazcakulturen",
+          "Tiwanaku",
+          "Cahokia",
+          "Chimúriket",
+          "Chaco Canyon",
+          "Mochekulturen"
+        ]
       }
     },
     {
@@ -138,6 +360,51 @@
           "Urartu",
           "The Cycladic Culture"
         ]
+      },
+      "de": {
+        "titre": "Vor den Griechen",
+        "sujets": [
+          "Die Minoer",
+          "Die Mykener",
+          "Die Etrusker",
+          "Die Phönizier",
+          "Die Hethiter",
+          "Die Nuraghenkultur",
+          "Die Thraker",
+          "Tartessos",
+          "Urartu",
+          "Die Kykladenkultur"
+        ]
+      },
+      "it": {
+        "titre": "Prima dei greci",
+        "sujets": [
+          "I minoici",
+          "I micenei",
+          "Gli etruschi",
+          "I fenici",
+          "Gli ittiti",
+          "La civiltà nuragica",
+          "I traci",
+          "Tartesso",
+          "Urartu",
+          "La civiltà cicladica"
+        ]
+      },
+      "sv": {
+        "titre": "Före grekerna",
+        "sujets": [
+          "Minoerna",
+          "Mykenerna",
+          "Etruskerna",
+          "Fenicierna",
+          "Hettiterna",
+          "Nuragekulturen",
+          "Trakerna",
+          "Tartessos",
+          "Urartu",
+          "Kykladkulturen"
+        ]
       }
     },
     {
@@ -145,6 +412,18 @@
       "en": {
         "texte": "save this and pick one to start with. look up how they lived, what they built and why they vanished.",
         "gras": "OR.. keep thinking history is greece and rome."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eine zum anfangen aus. schau nach, wie sie gelebt, was sie gebaut haben und warum sie verschwunden sind.",
+        "gras": "ODER.. glaub weiter, geschichte ist nur griechenland und rom."
+      },
+      "it": {
+        "texte": "salvalo e scegli la civiltà da cui partire. scopri come vivevano, cosa hanno costruito e perché sono scomparsi.",
+        "gras": "O.. continua a pensare che la storia sia solo grecia e roma."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att börja med. kolla upp hur de levde, vad de byggde och varför de försvann.",
+        "gras": "ELLER.. fortsätt tro att historia bara är grekland och rom."
       }
     }
   ]

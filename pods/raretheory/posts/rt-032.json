@@ -2,10 +2,16 @@
   "id": "rt-032",
   "type_bleo": "full_test",
   "titre": {
-    "en": "deep ideas that will rewire ur brain"
+    "en": "deep ideas that will rewire ur brain",
+    "de": "tiefe ideen, die dein hirn neu verdrahten",
+    "it": "idee profonde che ti riprogrammano il cervello",
+    "sv": "djupa idéer som kan koppla om hjärnan"
   },
   "legendes": {
-    "en": "people have been asking the same big questions for 2,500 years. the answers are still worth knowing.\n\nschools of thought, thought experiments, eastern philosophy, the big questions and the philosophers worth reading.\n\npick one and think about it on ur next walk.\n\nsave this for ur next 3am thought.\n\n#philosophy #stoicism #learning #curiosity #studytok"
+    "en": "people have been asking the same big questions for 2,500 years. the answers are still worth knowing.\n\nschools of thought, thought experiments, eastern philosophy, the big questions and the philosophers worth reading.\n\npick one and think about it on ur next walk.\n\nsave this for ur next 3am thought.\n\n#philosophy #stoicism #learning #curiosity #studytok",
+    "de": "menschen stellen seit 2.500 jahren dieselben großen fragen. die antworten lohnen sich immer noch.\n\ndenkschulen, gedankenexperimente, östliche philosophie, die großen fragen und die philosophen, die sich zu lesen lohnen.\n\nsuch dir eins aus und denk bei deinem nächsten spaziergang darüber nach.\n\nspeicher dir das für deinen nächsten gedanken um 3 uhr nachts.\n\n#studytok #learning #philosophie #stoizismus #allgemeinwissen",
+    "it": "da 2.500 anni le persone si fanno le stesse grandi domande. le risposte vale ancora la pena conoscerle.\n\nscuole di pensiero, esperimenti mentali, filosofia orientale, le grandi domande e i filosofi da leggere.\n\nscegline uno e pensaci durante la prossima passeggiata.\n\nsalvalo per il tuo prossimo pensiero delle 3 di notte.\n\n#philosophy #stoicism #learning #curiosity #studytok #filosofia #imparaconte #perte",
+    "sv": "folk har ställt samma stora frågor i 2 500 år. svaren är fortfarande värda att känna till.\n\nfilosofiska skolor, tankeexperiment, österländsk filosofi, de stora frågorna och filosoferna som är värda att läsa.\n\nvälj en och tänk på den på nästa promenad.\n\nspara det här till nästa tanke klockan 3 på natten.\n\n#filosofi #stoicism #learning #studytok #fördig"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +43,18 @@
       "en": {
         "titre": "deep ideas that will\nrewire ur brain",
         "sous_titre": "straight from philosophy"
+      },
+      "de": {
+        "titre": "tiefe ideen, die dein\nhirn neu verdrahten",
+        "sous_titre": "direkt aus der philosophie"
+      },
+      "it": {
+        "titre": "idee profonde che ti\ncambiano il cervello",
+        "sous_titre": "dritte dalla filosofia"
+      },
+      "sv": {
+        "titre": "djupa idéer som kan\nkoppla om hjärnan",
+        "sous_titre": "direkt från filosofin"
       }
     },
     {
@@ -53,6 +71,57 @@
           "Pragmatism",
           "Rationalism",
           "Empiricism",
+          "Skepticism",
+          "Nihilism",
+          "Transcendentalism"
+        ]
+      },
+      "de": {
+        "titre": "Denkschulen",
+        "sujets": [
+          "Stoizismus",
+          "Existenzialismus",
+          "Epikureismus",
+          "Absurdismus",
+          "Kynismus",
+          "Utilitarismus",
+          "Pragmatismus",
+          "Rationalismus",
+          "Empirismus",
+          "Skeptizismus",
+          "Nihilismus",
+          "Transzendentalismus"
+        ]
+      },
+      "it": {
+        "titre": "Scuole di pensiero",
+        "sujets": [
+          "Lo stoicismo",
+          "L'esistenzialismo",
+          "L'epicureismo",
+          "L'assurdismo",
+          "Il cinismo",
+          "L'utilitarismo",
+          "Il pragmatismo",
+          "Il razionalismo",
+          "L'empirismo",
+          "Lo scetticismo",
+          "Il nichilismo",
+          "Il trascendentalismo"
+        ]
+      },
+      "sv": {
+        "titre": "Filosofiska skolor",
+        "sujets": [
+          "Stoicism",
+          "Existentialism",
+          "Epikureism",
+          "Absurdism",
+          "Kynism",
+          "Utilitarism",
+          "Pragmatism",
+          "Rationalism",
+          "Empirism",
           "Skepticism",
           "Nihilism",
           "Transcendentalism"
@@ -76,6 +145,54 @@
           "The Prisoner's Dilemma",
           "Descartes' Demon"
         ]
+      },
+      "de": {
+        "titre": "Gedankenexperimente",
+        "sujets": [
+          "Platons Höhlengleichnis",
+          "Das Schiff des Theseus",
+          "Die Erlebnismaschine",
+          "Der Schleier des Nichtwissens",
+          "Gehirn im Tank",
+          "Marys Zimmer",
+          "Das Chinesische Zimmer",
+          "Buridans Esel",
+          "Die Pascalsche Wette",
+          "Das Gefangenendilemma",
+          "Descartes' böser Dämon"
+        ]
+      },
+      "it": {
+        "titre": "Esperimenti mentali",
+        "sujets": [
+          "Il mito della caverna",
+          "La nave di Teseo",
+          "La macchina dell'esperienza",
+          "Il velo d'ignoranza",
+          "Il cervello nella vasca",
+          "La stanza di Mary",
+          "La stanza cinese",
+          "L'asino di Buridano",
+          "La scommessa di Pascal",
+          "Il dilemma del prigioniero",
+          "Il genio maligno di Cartesio"
+        ]
+      },
+      "sv": {
+        "titre": "Tankeexperiment",
+        "sujets": [
+          "Platons grottliknelse",
+          "Theseus skepp",
+          "Upplevelsemaskinen",
+          "Okunnighetens slöja",
+          "Hjärna i ett kar",
+          "Marys rum",
+          "Det kinesiska rummet",
+          "Buridans åsna",
+          "Pascals vad",
+          "Fångarnas dilemma",
+          "Descartes demon"
+        ]
       }
     },
     {
@@ -85,6 +202,27 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. philosophy is my favorite one."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. philosophie ist mein lieblingsthema."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. la filosofia è la mia preferita."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. filosofi är min favorit."
         ]
       }
     },
@@ -105,6 +243,54 @@
           "Wabi-Sabi",
           "Mono no Aware"
         ]
+      },
+      "de": {
+        "titre": "Östliche Philosophie",
+        "sujets": [
+          "Daoismus",
+          "Konfuzianismus",
+          "Zen-Buddhismus",
+          "Wu wei",
+          "Yin und Yang",
+          "Der Mittlere Weg",
+          "Die Bhagavad Gita",
+          "Advaita Vedanta",
+          "Mohismus",
+          "Wabi-Sabi",
+          "Mono no aware"
+        ]
+      },
+      "it": {
+        "titre": "Filosofia orientale",
+        "sujets": [
+          "Il taoismo",
+          "Il confucianesimo",
+          "Il buddismo zen",
+          "Il wu wei",
+          "Yin e yang",
+          "La via di mezzo",
+          "La Bhagavad Gita",
+          "L'Advaita Vedanta",
+          "Il moismo",
+          "Il wabi-sabi",
+          "Il mono no aware"
+        ]
+      },
+      "sv": {
+        "titre": "Österländsk filosofi",
+        "sujets": [
+          "Taoism",
+          "Konfucianism",
+          "Zenbuddhism",
+          "Wu wei",
+          "Yin och yang",
+          "Medelvägen",
+          "Bhagavadgita",
+          "Advaita vedanta",
+          "Mohism",
+          "Wabi-sabi",
+          "Mono no aware"
+        ]
       }
     },
     {
@@ -123,6 +309,54 @@
           "Consciousness",
           "The Problem of Induction",
           "Moral Luck"
+        ]
+      },
+      "de": {
+        "titre": "Große Fragen",
+        "sujets": [
+          "Der freie Wille",
+          "Personale Identität",
+          "Das Leib-Seele-Problem",
+          "Was ist Wissen?",
+          "Der Sinn des Lebens",
+          "Was ist Zeit?",
+          "Was macht Kunst zu Kunst?",
+          "Was ist Gerechtigkeit?",
+          "Bewusstsein",
+          "Das Induktionsproblem",
+          "Moralisches Glück"
+        ]
+      },
+      "it": {
+        "titre": "Le grandi domande",
+        "sujets": [
+          "Il libero arbitrio",
+          "L'identità personale",
+          "Il problema mente-corpo",
+          "Che cos'è la conoscenza?",
+          "Il senso della vita",
+          "Che cos'è il tempo?",
+          "Che cosa rende l'arte arte?",
+          "Che cos'è la giustizia?",
+          "La coscienza",
+          "Il problema dell'induzione",
+          "La fortuna morale"
+        ]
+      },
+      "sv": {
+        "titre": "Stora frågor",
+        "sujets": [
+          "Fri vilja",
+          "Personlig identitet",
+          "Kropp–själ-problemet",
+          "Vad är kunskap?",
+          "Meningen med livet",
+          "Vad är tid?",
+          "Vad gör konst till konst?",
+          "Vad är rättvisa?",
+          "Medvetandet",
+          "Induktionsproblemet",
+          "Moralisk tur"
         ]
       }
     },
@@ -144,6 +378,57 @@
           "Simone de Beauvoir",
           "Albert Camus"
         ]
+      },
+      "de": {
+        "titre": "Philosophen, die man lesen sollte",
+        "sujets": [
+          "Sokrates",
+          "Platon",
+          "Aristoteles",
+          "Mark Aurel",
+          "Seneca",
+          "Epiktet",
+          "Konfuzius",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "it": {
+        "titre": "Filosofi da leggere",
+        "sujets": [
+          "Socrate",
+          "Platone",
+          "Aristotele",
+          "Marco Aurelio",
+          "Seneca",
+          "Epitteto",
+          "Confucio",
+          "Laozi",
+          "Cartesio",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "sv": {
+        "titre": "Filosofer värda att läsa",
+        "sujets": [
+          "Sokrates",
+          "Platon",
+          "Aristoteles",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epiktetos",
+          "Konfucius",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
       }
     },
     {
@@ -151,6 +436,18 @@
       "en": {
         "texte": "save this and pick one idea. sit with it for a day and see if u still think the same way.",
         "gras": "OR.. keep never asking why."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eine idee aus. denk einen tag lang darüber nach und schau, ob du danach noch genauso denkst.",
+        "gras": "ODER.. frag weiter nie nach dem warum."
+      },
+      "it": {
+        "texte": "salvalo e scegli un'idea. tienila con te per un giorno e vedi se la pensi ancora allo stesso modo.",
+        "gras": "O.. continua a non chiederti mai perché."
+      },
+      "sv": {
+        "texte": "spara det här och välj en idé. lev med den en hel dag och se om du fortfarande tänker likadant.",
+        "gras": "ELLER.. fortsätt att aldrig fråga varför."
       }
     }
   ]

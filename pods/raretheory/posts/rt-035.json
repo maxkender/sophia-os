@@ -2,10 +2,16 @@
   "id": "rt-035",
   "type_bleo": "full_test",
   "titre": {
-    "en": "art movements that changed how u see"
+    "en": "art movements that changed how u see",
+    "de": "kunststile, die dein sehen verändern",
+    "it": "correnti artistiche che ti aprono gli occhi",
+    "sv": "konstriktningar som ändrade hur du ser"
   },
   "legendes": {
-    "en": "every painting in a museum belongs to a movement. once u know them, museums make sense.\n\nthe early movements, the modern ones, art after 1945, art from beyond europe and the techniques behind it all.\n\npick one and look up three paintings from it tonight.\n\nsave this for ur next museum trip.\n\n#arthistory #art #learning #curiosity #studytok"
+    "en": "every painting in a museum belongs to a movement. once u know them, museums make sense.\n\nthe early movements, the modern ones, art after 1945, art from beyond europe and the techniques behind it all.\n\npick one and look up three paintings from it tonight.\n\nsave this for ur next museum trip.\n\n#arthistory #art #learning #curiosity #studytok",
+    "de": "jedes gemälde im museum gehört zu einer kunstrichtung. sobald du sie kennst, ergeben museen sinn.\n\ndie frühen epochen, die modernen, kunst nach 1945, kunst jenseits von europa und die techniken hinter allem.\n\nsuch dir eine aus und schau dir heute abend drei gemälde daraus an.\n\nspeicher dir das für deinen nächsten museumsbesuch.\n\n#studytok #learning #kunstgeschichte #kunst #allgemeinwissen",
+    "it": "ogni quadro in un museo appartiene a una corrente. quando le conosci, i musei acquistano senso.\n\nle prime correnti, quelle moderne, l'arte dopo il 1945, l'arte oltre l'europa e le tecniche dietro a tutto.\n\nscegline una e cerca tre quadri stasera.\n\nsalvalo per la tua prossima visita al museo.\n\n#arthistory #art #learning #curiosity #studytok #storiadellarte #arte #perte",
+    "sv": "varje målning på ett museum hör till en konstriktning. när du väl kan dem går museer ihop.\n\nde tidiga riktningarna, de moderna, konsten efter 1945, konst från utanför europa och teknikerna bakom alltihop.\n\nvälj en och kolla upp tre målningar från den i kväll.\n\nspara det här till nästa museibesök.\n\n#konsthistoria #konst #learning #studytok #fördig"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +43,18 @@
       "en": {
         "titre": "art movements that\nchanged how u see",
         "sous_titre": "museums will make sense"
+      },
+      "de": {
+        "titre": "kunststile, die dein\nsehen verändern",
+        "sous_titre": "museen ergeben dann sinn"
+      },
+      "it": {
+        "titre": "correnti d'arte che ti\naprono gli occhi",
+        "sous_titre": "i musei avranno senso"
+      },
+      "sv": {
+        "titre": "konstriktningar som\nändrade hur du ser",
+        "sous_titre": "museer kommer gå ihop"
       }
     },
     {
@@ -54,6 +72,51 @@
           "Romanticism",
           "Realism",
           "The Pre-Raphaelites"
+        ]
+      },
+      "de": {
+        "titre": "Frühe Epochen",
+        "sujets": [
+          "Byzantinische Kunst",
+          "Gotik",
+          "Die Renaissance",
+          "Manierismus",
+          "Barock",
+          "Rokoko",
+          "Klassizismus",
+          "Romantik",
+          "Realismus",
+          "Die Präraffaeliten"
+        ]
+      },
+      "it": {
+        "titre": "Le prime correnti",
+        "sujets": [
+          "L'arte bizantina",
+          "L'arte gotica",
+          "Il Rinascimento",
+          "Il manierismo",
+          "Il barocco",
+          "Il rococò",
+          "Il neoclassicismo",
+          "Il romanticismo",
+          "Il realismo",
+          "I preraffaelliti"
+        ]
+      },
+      "sv": {
+        "titre": "Tidiga riktningar",
+        "sujets": [
+          "Bysantinsk konst",
+          "Gotisk konst",
+          "Renässansen",
+          "Manierismen",
+          "Barocken",
+          "Rokokon",
+          "Nyklassicismen",
+          "Romantiken",
+          "Realismen",
+          "Prerafaeliterna"
         ]
       }
     },
@@ -74,6 +137,54 @@
           "Surrealism",
           "De Stijl"
         ]
+      },
+      "de": {
+        "titre": "Moderne Strömungen",
+        "sujets": [
+          "Impressionismus",
+          "Postimpressionismus",
+          "Pointillismus",
+          "Jugendstil",
+          "Fauvismus",
+          "Expressionismus",
+          "Kubismus",
+          "Futurismus",
+          "Dada",
+          "Surrealismus",
+          "De Stijl"
+        ]
+      },
+      "it": {
+        "titre": "Le correnti moderne",
+        "sujets": [
+          "L'impressionismo",
+          "Il postimpressionismo",
+          "Il puntinismo",
+          "L'Art Nouveau",
+          "Il fauvismo",
+          "L'espressionismo",
+          "Il cubismo",
+          "Il futurismo",
+          "Il dadaismo",
+          "Il surrealismo",
+          "De Stijl"
+        ]
+      },
+      "sv": {
+        "titre": "Moderna riktningar",
+        "sujets": [
+          "Impressionismen",
+          "Postimpressionismen",
+          "Pointillismen",
+          "Jugendstil",
+          "Fauvismen",
+          "Expressionismen",
+          "Kubismen",
+          "Futurismen",
+          "Dada",
+          "Surrealismen",
+          "De Stijl"
+        ]
       }
     },
     {
@@ -83,6 +194,27 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. my museum trips are so much better now."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. meine museumsbesuche sind jetzt so viel besser."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. ora le mie visite ai musei sono molto più belle."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. mina museibesök är så mycket bättre nu."
         ]
       }
     },
@@ -102,6 +234,51 @@
           "Performance Art",
           "Video Art"
         ]
+      },
+      "de": {
+        "titre": "Nach 1945",
+        "sujets": [
+          "Abstrakter Expressionismus",
+          "Pop-Art",
+          "Minimal Art",
+          "Op-Art",
+          "Konzeptkunst",
+          "Land Art",
+          "Fotorealismus",
+          "Street-Art",
+          "Performancekunst",
+          "Videokunst"
+        ]
+      },
+      "it": {
+        "titre": "Dopo il 1945",
+        "sujets": [
+          "L'espressionismo astratto",
+          "La pop art",
+          "Il minimalismo",
+          "L'op art",
+          "L'arte concettuale",
+          "La land art",
+          "Il fotorealismo",
+          "La street art",
+          "La performance",
+          "La videoarte"
+        ]
+      },
+      "sv": {
+        "titre": "Efter 1945",
+        "sujets": [
+          "Abstrakt expressionism",
+          "Popkonst",
+          "Minimalism",
+          "Op art",
+          "Konceptkonst",
+          "Land art",
+          "Fotorealism",
+          "Gatukonst",
+          "Performance",
+          "Videokonst"
+        ]
       }
     },
     {
@@ -119,6 +296,51 @@
           "The Harlem Renaissance",
           "Gond Art",
           "Haitian Naïve Painting"
+        ]
+      },
+      "de": {
+        "titre": "Jenseits von Europa",
+        "sujets": [
+          "Ukiyo-e",
+          "Chinesische Tuschmalerei",
+          "Mogul-Miniaturen",
+          "Persische Miniaturen",
+          "Islamische geometrische Kunst",
+          "Aboriginal Dot Painting",
+          "Mexikanischer Muralismus",
+          "Die Harlem Renaissance",
+          "Gond-Kunst",
+          "Haitianische naive Malerei"
+        ]
+      },
+      "it": {
+        "titre": "Oltre l'Europa",
+        "sujets": [
+          "L'ukiyo-e",
+          "La pittura a inchiostro cinese",
+          "Le miniature moghul",
+          "Le miniature persiane",
+          "L'arte geometrica islamica",
+          "La dot painting aborigena",
+          "Il muralismo messicano",
+          "Il Rinascimento di Harlem",
+          "L'arte gond",
+          "La pittura naïf haitiana"
+        ]
+      },
+      "sv": {
+        "titre": "Utanför Europa",
+        "sujets": [
+          "Ukiyo-e",
+          "Kinesiskt tuschmåleri",
+          "Mogulminiatyrer",
+          "Persiska miniatyrer",
+          "Islamisk geometrisk konst",
+          "Aboriginsk punktmålning",
+          "Mexikansk muralism",
+          "Harlemrenässansen",
+          "Gondkonst",
+          "Haitiskt naivistiskt måleri"
         ]
       }
     },
@@ -139,6 +361,54 @@
           "Collage",
           "Readymades"
         ]
+      },
+      "de": {
+        "titre": "Techniken",
+        "sujets": [
+          "Chiaroscuro",
+          "Sfumato",
+          "Zentralperspektive",
+          "Fresko",
+          "Tempera",
+          "Öllasur",
+          "Impasto",
+          "Trompe-l'œil",
+          "Grisaille",
+          "Collage",
+          "Readymades"
+        ]
+      },
+      "it": {
+        "titre": "Le tecniche",
+        "sujets": [
+          "Il chiaroscuro",
+          "Lo sfumato",
+          "La prospettiva lineare",
+          "L'affresco",
+          "La tempera",
+          "Le velature a olio",
+          "L'impasto",
+          "Il trompe-l'œil",
+          "La grisaille",
+          "Il collage",
+          "I ready-made"
+        ]
+      },
+      "sv": {
+        "titre": "Tekniker",
+        "sujets": [
+          "Chiaroscuro",
+          "Sfumato",
+          "Centralperspektiv",
+          "Freskomåleri",
+          "Tempera",
+          "Lasyr i olja",
+          "Impasto",
+          "Trompe-l'œil",
+          "Grisaille",
+          "Collage",
+          "Readymades"
+        ]
       }
     },
     {
@@ -146,6 +416,18 @@
       "en": {
         "texte": "save this and pick one to start with. find three paintings from it and spot what they share.",
         "gras": "OR.. keep walking past paintings without seeing them."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eine zum anfangen aus. such dir drei gemälde daraus und schau, was sie gemeinsam haben.",
+        "gras": "ODER.. lauf weiter an gemälden vorbei, ohne sie zu sehen."
+      },
+      "it": {
+        "texte": "salvalo e scegline una da cui partire. trova tre quadri di quella corrente e scopri cosa hanno in comune.",
+        "gras": "O.. continua a passare davanti ai quadri senza vederli."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att börja med. hitta tre målningar från den och se vad de har gemensamt.",
+        "gras": "ELLER.. fortsätt gå förbi målningar utan att se dem."
       }
     }
   ]

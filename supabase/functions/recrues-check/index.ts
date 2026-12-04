@@ -16,7 +16,6 @@ import {
   killEnCours,
   killEtape,
   lireDelaisAccueil,
-  nuitDuRouge,
   type RecrueAccueil,
 } from "../_shared/etapes.ts";
 import { lireModeAuto, messageAccueil, type ModeAuto } from "../_shared/accueil.ts";
@@ -35,7 +34,7 @@ import {
   trierFile,
   upworkAccorde,
 } from "../_shared/garde_fous.ts";
-import { type ChoixDebut, momentChoixAuto, momentReportLundi, texteDebutMardi } from "../_shared/debut_mardi.ts";
+import { type ChoixDebut, momentReportLundi, texteDebutMardi } from "../_shared/debut_mardi.ts";
 import {
   avecLigneStop,
   messageDeRetrait,
@@ -673,11 +672,11 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
         });
       }
     }
-    // Prompt 13 : pas prête dimanche 23 h 59 (Paris) → reportée à la cohorte suivante, même sur Off
-    // (aucun message ; jamais d'arrêt automatique).
+    // Tout fait : le rouge pas décidé de la cohorte s'efface, même sur Off (04/12 : plus de Start Tuesday ni de report
+    // le dimanche ; aucun message, jamais d'arrêt automatique).
     for (const x of await lireRecrues(supabase)) {
       if (x.deuxieme) continue;
-      await rougeDimanche(supabase, r, maintenant >= debutCohorte(x) ? { ...x, videos: null } : x, maintenant, bilan);
+      await rougeDimanche(supabase, r, maintenant >= debutCohorte(x) ? { ...x, videos: null } : x);
     }
     await reportsDuLundi(supabase, maintenant, bilan);
     // Les messages validés à la main (Thursday, To approve) partent quand même, peu à peu.
@@ -779,7 +778,7 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
     // 0444 : @ introuvable après Start warmup : « we can't find your TikTok account », jamais « create ».
     if (releveOk) await handleDuJour(supabase, r, x, maintenant, bilan);
     // Le 2e compte d'un Double ne reporte jamais la cohorte du posteur.
-    if (!x.deuxieme) await rougeDimanche(supabase, r, x, maintenant, bilan);
+    if (!x.deuxieme) await rougeDimanche(supabase, r, x);
   }
   // 1/11 : lundi 23:59 : les « Start Tuesday » sans Start warmup avant midi passent au lundi suivant.
   await reportsDuLundi(supabase, maintenant, bilan);
@@ -1954,48 +1953,31 @@ async function upworkPossible(supabase: Supabase, contratId: string): Promise<bo
 }
 
 /**
- * Dimanche minuit (heure du pays), une étape pas faite : rouge, pas de posts
- * lundi. Tout fait : le rouge pas encore décidé de cette cohorte s'efface.
+ * Tout fait : le rouge pas encore décidé de cette cohorte s'efface.
+ *
+ * 04/12 (Max) : plus de « Start Tuesday » (ni à dimanche 22:45, ni à minuit) :
+ * tout le monde de la cohorte commence lundi. Pas prête dimanche : rien ici ;
+ * le 1er post lui dit ce qui manque (follows, 5 minutes de warm-up), et
+ * connectée lundi sans compte TikTok installé, elle passe au lundi suivant par
+ * le chemin Postpone (debut_lundi_sans_tiktok, 0950). Les Start Tuesday déjà
+ * notés suivent leur cours (report de lundi 23:59, reportsDuLundi).
  */
-async function rougeDimanche(supabase: Supabase, r: Reglages, x: RecrueAccueil, maintenant: Date, bilan: Bilan) {
-  // Parcours Ruul (points 5 et 8) : pas de « Start Tuesday » pour un posteur Ruul ; pas prêt, il passe au lundi suivant (moteur ruul).
+async function rougeDimanche(supabase: Supabase, r: Reglages, x: RecrueAccueil) {
+  // Parcours Ruul (points 5 et 8) : pas prêt, il passe au lundi suivant (moteur ruul).
   if (x.ruul && (x.canal_paie === "mellow" || await parcoursRuulActif(supabase))) return;
-  const etape = etapeRouge(x, r.etapes);
-  // 1/11 : pas prête dimanche 22:45 (Paris), aucun choix : « Start Tuesday » (avant l'assignation de lundi, 23:00).
-  if (etape !== null && momentChoixAuto(maintenant, x.cohorte_lundi)) {
-    bilan.choixDebut ??= await lireChoixDebut(supabase);
-    if (!bilan.choixDebut.has(`${x.poster_id}|${x.cohorte_lundi}`)) {
-      const res = await choisirDebut(supabase, r, x, "mardi", "auto_dimanche", null);
-      if (res.erreur) bilan.erreurs.push(`start tuesday ${x.poster_id} : ${res.erreur}`);
-      else bilan.choixDebut.set(`${x.poster_id}|${x.cohorte_lundi}`, "mardi");
-    }
-    return;
-  }
-  if (etape === null) {
-    await supabase.from("recrues_rouges").delete()
-      .eq("poster_id", x.poster_id)
-      .eq("periode", x.cohorte_lundi)
-      .is("decision", null)
-      .in("etape", ["acces", "tiktok", "warmup"]);
-    return;
-  }
-  if (!nuitDuRouge(x, maintenant)) return;
-  // 1/11 : le report automatique de dimanche minuit devient « Start Tuesday » (s'il n'y a aucun choix :
-  // le passage de 22:45 a été manqué). Keep, Start Tuesday ou Postpone déjà choisis : rien.
-  bilan.choixDebut ??= await lireChoixDebut(supabase);
-  if (bilan.choixDebut.has(`${x.poster_id}|${x.cohorte_lundi}`)) return;
-  const res = await choisirDebut(supabase, r, x, "mardi", "auto_dimanche", null);
-  if (res.erreur) bilan.erreurs.push(`start tuesday ${x.poster_id} : ${res.erreur}`);
-  else {
-    bilan.choixDebut.set(`${x.poster_id}|${x.cohorte_lundi}`, "mardi");
-    bilan.rouges++;
-  }
+  if (etapeRouge(x, r.etapes) !== null) return;
+  await supabase.from("recrues_rouges").delete()
+    .eq("poster_id", x.poster_id)
+    .eq("periode", x.cohorte_lundi)
+    .is("decision", null)
+    .in("etape", ["acces", "tiktok", "warmup"]);
 }
 
 /** 1/11 : le choix de l'admin pour une recrue de la cohorte (Sunday: warm-up). */
 async function choisirDebutAdmin(supabase: Supabase, posterId: string, lundi: string, choix: string, par: string | null) {
-  if (!posterId || !/^\d{4}-\d{2}-\d{2}$/.test(lundi) || !["keep", "mardi", "reporter"].includes(choix)) {
-    return { ok: false, error: "poster_id, lundi et choix (keep, mardi, reporter) requis" };
+  if (!posterId || !/^\d{4}-\d{2}-\d{2}$/.test(lundi) || !["keep", "reporter"].includes(choix)) {
+    // 04/12 (Max) : plus de Start Tuesday (« mardi ») : tout le monde commence lundi.
+    return { ok: false, error: "poster_id, lundi et choix (keep, reporter) requis ; Start Tuesday n'existe plus" };
   }
   const r = await reglages(supabase);
   const x = (await lireRecrues(supabase)).find((y) => y.poster_id === posterId && !y.deuxieme);

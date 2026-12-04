@@ -2,10 +2,12 @@
   "id": "rt-039",
   "type_bleo": "full_test",
   "titre": {
-    "en": "building styles u'll start noticing"
+    "en": "building styles u'll start noticing",
+    "de": "baustile, die dir bald überall auffallen"
   },
   "legendes": {
-    "en": "once u learn a few building styles, every street turns into a history lesson.\n\nancient styles, medieval to baroque, modern architecture, the architects worth knowing and the details hiding on every facade.\n\npick one and look up next time u walk outside.\n\nsave this for ur next city trip.\n\n#architecture #history #learning #curiosity #studytok"
+    "en": "once u learn a few building styles, every street turns into a history lesson.\n\nancient styles, medieval to baroque, modern architecture, the architects worth knowing and the details hiding on every facade.\n\npick one and look up next time u walk outside.\n\nsave this for ur next city trip.\n\n#architecture #history #learning #curiosity #studytok",
+    "de": "sobald du ein paar baustile kennst, wird jede straße zu einer geschichtsstunde.\n\nantike stile, vom mittelalter bis zum barock, moderne architektur, architekten, die man kennen sollte, und die details, die sich an jeder fassade verstecken.\n\nsuch dir einen aus und schau beim nächsten spaziergang nach oben.\n\nspeicher dir das für deinen nächsten städtetrip.\n\n#studytok #learning #architektur #geschichte #allgemeinwissen"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +39,10 @@
       "en": {
         "titre": "every building style\nu'll start noticing",
         "sous_titre": "once u know their names"
+      },
+      "de": {
+        "titre": "baustile, die dir bald\nüberall auffallen",
+        "sous_titre": "wenn du ihre namen kennst"
       }
     },
     {
@@ -54,6 +60,21 @@
           "Persian Iwans",
           "Stupas",
           "Mayan Pyramids"
+        ]
+      },
+      "de": {
+        "titre": "Antike Stile",
+        "sujets": [
+          "Ägyptische Tempel",
+          "Zikkurate",
+          "Dorische Säulen",
+          "Ionische Säulen",
+          "Korinthische Säulen",
+          "Römische Bögen",
+          "Römische Kuppeln",
+          "Persische Iwane",
+          "Stupas",
+          "Maya-Pyramiden"
         ]
       }
     },
@@ -74,6 +95,22 @@
           "Rococo Interiors",
           "Half-Timbering"
         ]
+      },
+      "de": {
+        "titre": "Mittelalter bis Barock",
+        "sujets": [
+          "Romanik",
+          "Gotik",
+          "Kreuzrippengewölbe",
+          "Strebebögen",
+          "Fensterrosen",
+          "Hufeisenbögen",
+          "Maurische Fliesenkunst",
+          "Renaissancekuppeln",
+          "Barockfassaden",
+          "Rokoko-Innenräume",
+          "Fachwerk"
+        ]
       }
     },
     {
@@ -93,6 +130,22 @@
           "High-Tech Architecture",
           "Organic Architecture"
         ]
+      },
+      "de": {
+        "titre": "Moderne Stile",
+        "sujets": [
+          "Klassizismus",
+          "Beaux-Arts",
+          "Jugendstil",
+          "Art déco",
+          "Bauhaus",
+          "Moderne",
+          "Brutalismus",
+          "Postmoderne",
+          "Dekonstruktivismus",
+          "High-Tech-Architektur",
+          "Organische Architektur"
+        ]
       }
     },
     {
@@ -102,6 +155,13 @@
         "paragraphes": [
           "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
           "10 minutes a day, and now i can't walk past a building without reading it."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und jetzt kann ich an keinem gebäude mehr vorbeigehen, ohne es zu lesen."
         ]
       }
     },
@@ -121,6 +181,23 @@
           "Le Corbusier",
           "Oscar Niemeyer",
           "Tadao Ando",
+          "Zaha Hadid"
+        ]
+      },
+      "de": {
+        "titre": "Architekten, die man kennen sollte",
+        "sujets": [
+          "Imhotep",
+          "Vitruv",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Andō",
           "Zaha Hadid"
         ]
       }
@@ -143,6 +220,23 @@
           "Mansard Roofs",
           "Mullions"
         ]
+      },
+      "de": {
+        "titre": "Details zum Entdecken",
+        "sujets": [
+          "Wasserspeier",
+          "Karyatiden",
+          "Gesimse",
+          "Giebelfelder",
+          "Schlusssteine",
+          "Friese",
+          "Pilaster",
+          "Balustraden",
+          "Erker",
+          "Gauben",
+          "Mansarddächer",
+          "Fensterpfosten"
+        ]
       }
     },
     {
@@ -150,6 +244,10 @@
       "en": {
         "texte": "save this and pick one to start with. find one example on ur street this week and figure out its style.",
         "gras": "OR.. keep walking past buildings without seeing them."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir einen zum anfangen aus. finde diese woche ein beispiel in deiner straße und bestimm seinen stil.",
+        "gras": "ODER.. lauf weiter an gebäuden vorbei, ohne sie zu sehen."
       }
     }
   ]

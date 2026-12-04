@@ -2,10 +2,12 @@
   "id": "rt-037",
   "type_bleo": "full_test",
   "titre": {
-    "en": "fashion history that explains ur closet"
+    "en": "fashion history that explains ur closet",
+    "de": "modegeschichte, die deinen kleiderschrank erklärt"
   },
   "legendes": {
-    "en": "everything in ur closet has a history, and most of it is weirder than u'd think.\n\nancient clothing, historical garments, fabrics and dyes, textile techniques and the stories behind what we wear today.\n\npick one and look it up before u get dressed tomorrow.\n\nsave this for ur next outfit crisis.\n\n#fashionhistory #history #learning #curiosity #studytok"
+    "en": "everything in ur closet has a history, and most of it is weirder than u'd think.\n\nancient clothing, historical garments, fabrics and dyes, textile techniques and the stories behind what we wear today.\n\npick one and look it up before u get dressed tomorrow.\n\nsave this for ur next outfit crisis.\n\n#fashionhistory #history #learning #curiosity #studytok",
+    "de": "alles in deinem kleiderschrank hat eine geschichte, und die meisten sind seltsamer, als du denkst.\n\nkleidung der antike, historische kleidungsstücke, stoffe und farbstoffe, textiltechniken und die geschichten hinter dem, was wir heute tragen.\n\nsuch dir eins aus und schau es nach, bevor du dich morgen anziehst.\n\nspeicher dir das für deine nächste outfit-krise.\n\n#studytok #learning #modegeschichte #geschichte #allgemeinwissen"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +39,10 @@
       "en": {
         "titre": "fashion history that\nexplains ur closet",
         "sous_titre": "every outfit has a story"
+      },
+      "de": {
+        "titre": "modegeschichte, die\ndeinen look erklärt",
+        "sous_titre": "jedes outfit erzählt was"
       }
     },
     {
@@ -57,6 +63,23 @@
           "The Kilt",
           "The Poncho"
         ]
+      },
+      "de": {
+        "titre": "Kleidung der Antike",
+        "sujets": [
+          "Die Toga",
+          "Der Chiton",
+          "Ägyptisches Leinen",
+          "Die Tunika",
+          "Der Kimono",
+          "Der Sari",
+          "Der Hanbok",
+          "Der Hanfu",
+          "Der Qipao",
+          "Kente-Stoff",
+          "Der Kilt",
+          "Der Poncho"
+        ]
       }
     },
     {
@@ -76,6 +99,22 @@
           "The Top Hat",
           "Ermine Robes"
         ]
+      },
+      "de": {
+        "titre": "Historische Kleidung",
+        "sujets": [
+          "Die Halskrause",
+          "Das Korsett",
+          "Der Reifrock",
+          "Die Krinoline",
+          "Die Tournüre",
+          "Das Wams",
+          "Gepuderte Perücken",
+          "Chopinen",
+          "Die Krawatte",
+          "Der Zylinder",
+          "Hermelinmäntel"
+        ]
       }
     },
     {
@@ -85,6 +124,13 @@
         "paragraphes": [
           "i didn't learn this from fashion videos. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
           "they're written by actual professors, with a little quiz after. history hits different when u're wearing it."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "das hab ich nicht aus mode-videos gelernt. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. geschichte fühlt sich anders an, wenn du sie trägst."
         ]
       }
     },
@@ -105,6 +151,22 @@
           "Indigo",
           "Cochineal Red"
         ]
+      },
+      "de": {
+        "titre": "Stoffe und Farbstoffe",
+        "sujets": [
+          "Seide",
+          "Leinen",
+          "Wolle",
+          "Baumwolle",
+          "Samt",
+          "Damast",
+          "Musselin",
+          "Spitze",
+          "Tyrischer Purpur",
+          "Indigo",
+          "Karmin aus Cochenille"
+        ]
       }
     },
     {
@@ -124,6 +186,22 @@
           "Quilting",
           "Felting"
         ]
+      },
+      "de": {
+        "titre": "Textiltechniken",
+        "sujets": [
+          "Weben",
+          "Bildwirkerei",
+          "Stickerei",
+          "Brokat",
+          "Batik",
+          "Ikat",
+          "Shibori",
+          "Blockdruck",
+          "Klöppeln",
+          "Quilten",
+          "Filzen"
+        ]
       }
     },
     {
@@ -142,6 +220,21 @@
           "School Uniforms",
           "Why Suits Have Lapels"
         ]
+      },
+      "de": {
+        "titre": "Warum wir das tragen",
+        "sujets": [
+          "Der Ursprung der Krawatte",
+          "Warum Jeans Nieten haben",
+          "Warum Knöpfe auf verschiedenen Seiten sitzen",
+          "Als Absätze für Männer waren",
+          "Das kleine Schwarze",
+          "Die Erfindung des T-Shirts",
+          "Die Geschichte der Hosentasche",
+          "Das weiße Brautkleid",
+          "Schuluniformen",
+          "Warum Anzüge Revers haben"
+        ]
       }
     },
     {
@@ -149,6 +242,10 @@
       "en": {
         "texte": "save this and pick one to start with. look at what u're wearing right now and find out where it came from.",
         "gras": "OR.. keep getting dressed without knowing why."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. schau dir an, was du gerade trägst, und finde raus, woher es kommt.",
+        "gras": "ODER.. zieh dich weiter an, ohne zu wissen, warum."
       }
     }
   ]

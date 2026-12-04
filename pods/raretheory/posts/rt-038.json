@@ -2,10 +2,12 @@
   "id": "rt-038",
   "type_bleo": "full_test",
   "titre": {
-    "en": "ancient games that people still play"
+    "en": "ancient games that people still play",
+    "de": "antike spiele, die wir heute noch spielen"
   },
   "legendes": {
-    "en": "people were playing board games 5,000 years ago. some of them are still played today.\n\nancient board games, the history of chess, cards and dice, puzzles and why humans love to play.\n\npick one and look up how it was played.\n\nsave this for ur next game night.\n\n#games #history #learning #curiosity #studytok"
+    "en": "people were playing board games 5,000 years ago. some of them are still played today.\n\nancient board games, the history of chess, cards and dice, puzzles and why humans love to play.\n\npick one and look up how it was played.\n\nsave this for ur next game night.\n\n#games #history #learning #curiosity #studytok",
+    "de": "vor 5.000 jahren haben menschen schon brettspiele gespielt. manche davon spielt man heute noch.\n\nantike brettspiele, die geschichte des schachs, karten und würfel, rätsel und warum menschen so gern spielen.\n\nsuch dir eins aus und schau nach, wie es gespielt wurde.\n\nspeicher dir das für deinen nächsten spieleabend.\n\n#studytok #learning #spiele #geschichte #allgemeinwissen"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -36,6 +38,10 @@
       "en": {
         "titre": "ancient games that\npeople still play",
         "sous_titre": "plus the oldest puzzles"
+      },
+      "de": {
+        "titre": "antike spiele, die wir\nheute noch spielen",
+        "sous_titre": "plus die ältesten rätsel"
       }
     },
     {
@@ -56,6 +62,23 @@
           "Nine Men's Morris",
           "Ludus Latrunculorum"
         ]
+      },
+      "de": {
+        "titre": "Antike Brettspiele",
+        "sujets": [
+          "Senet",
+          "Das Königliche Spiel von Ur",
+          "Mehen",
+          "Go",
+          "Mancala",
+          "Backgammon",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Mühle",
+          "Ludus latrunculorum"
+        ]
       }
     },
     {
@@ -74,6 +97,21 @@
           "The Immortal Game",
           "Famous Openings"
         ]
+      },
+      "de": {
+        "titre": "Die Geschichte des Schachs",
+        "sujets": [
+          "Chaturanga",
+          "Schatrandsch",
+          "Xiangqi",
+          "Shōgi",
+          "Die Lewis-Schachfiguren",
+          "Wie die Dame so stark wurde",
+          "Der Schachtürke",
+          "Die Schachnotation",
+          "Die Unsterbliche Partie",
+          "Berühmte Eröffnungen"
+        ]
       }
     },
     {
@@ -83,6 +121,13 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. it's my favorite game of the day."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. das ist mein lieblingsspiel am tag."
         ]
       }
     },
@@ -101,6 +146,21 @@
           "Dominoes",
           "Hanafuda",
           "Solitaire"
+        ]
+      },
+      "de": {
+        "titre": "Karten und Würfel",
+        "sujets": [
+          "Antike Würfel",
+          "Knöchelspiel",
+          "Würfel im alten Rom",
+          "Die ersten Spielkarten",
+          "Kartenfarben weltweit",
+          "Die Ursprünge des Tarot",
+          "Mahjong",
+          "Domino",
+          "Hanafuda",
+          "Patience"
         ]
       }
     },
@@ -121,6 +181,22 @@
           "Nonograms",
           "Logic Grid Puzzles"
         ]
+      },
+      "de": {
+        "titre": "Rätsel",
+        "sujets": [
+          "Das Tangram",
+          "Magische Quadrate",
+          "Die Türme von Hanoi",
+          "Irrgärten und Labyrinthe",
+          "Das Rätsel der Sphinx",
+          "Puzzles",
+          "Kreuzworträtsel",
+          "Sudoku",
+          "Das 15-Puzzle",
+          "Nonogramme",
+          "Logicals"
+        ]
       }
     },
     {
@@ -139,6 +215,21 @@
           "Why Kids Play Pretend",
           "Why Winning Feels So Good"
         ]
+      },
+      "de": {
+        "titre": "Warum wir spielen",
+        "sujets": [
+          "Spieltheorie",
+          "Das Nash-Gleichgewicht",
+          "Nullsummenspiele",
+          "Der Spielerfehlschluss",
+          "Wahrscheinlichkeit",
+          "Mustererkennung",
+          "Strategisches Denken",
+          "Spielen bei Tieren",
+          "Warum Kinder Rollenspiele spielen",
+          "Warum Gewinnen so gut tut"
+        ]
       }
     },
     {
@@ -146,6 +237,10 @@
       "en": {
         "texte": "save this and pick one to start with. learn the rules tonight and teach it to someone this weekend.",
         "gras": "OR.. keep playing the same three games forever."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. lern heute abend die spielregeln und bring es am wochenende jemandem bei.",
+        "gras": "ODER.. spiel weiter für immer dieselben drei spiele."
       }
     }
   ]

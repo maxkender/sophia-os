@@ -2,10 +2,12 @@
   "id": "rt-036",
   "type_bleo": "full_test",
   "titre": {
-    "en": "money topics that'll explain the world"
+    "en": "money topics that'll explain the world",
+    "de": "geld-themen, die dir die welt erklären"
   },
   "legendes": {
-    "en": "nobody teaches u how money actually works. these topics do.\n\nhow money began, the big ideas of economics, the psychology of spending, famous booms and crashes, and the economists worth knowing.\n\npick one and look it up before u buy anything this week.\n\nsave this for ur next late-night rabbit hole.\n\n#economics #money #learning #curiosity #studytok"
+    "en": "nobody teaches u how money actually works. these topics do.\n\nhow money began, the big ideas of economics, the psychology of spending, famous booms and crashes, and the economists worth knowing.\n\npick one and look it up before u buy anything this week.\n\nsave this for ur next late-night rabbit hole.\n\n#economics #money #learning #curiosity #studytok",
+    "de": "niemand bringt dir bei, wie geld wirklich funktioniert. diese themen schon.\n\nwie geld entstanden ist, die großen ideen der wirtschaft, die psychologie des geldausgebens, berühmte booms und crashs und die ökonomen, die man kennen sollte.\n\nsuch dir eins aus und schau es nach, bevor du diese woche irgendwas kaufst.\n\nspeicher dir das für dein nächstes rabbit hole spät in der nacht.\n\n#studytok #learning #wirtschaft #geld #allgemeinwissen"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +39,10 @@
       "en": {
         "titre": "money topics that'll\nexplain the world",
         "sous_titre": "no math required"
+      },
+      "de": {
+        "titre": "geld-themen, die dir\ndie welt erklären",
+        "sous_titre": "ganz ohne mathe"
       }
     },
     {
@@ -55,6 +61,22 @@
           "Central Banks",
           "Fiat Money",
           "Credit"
+        ]
+      },
+      "de": {
+        "titre": "Wie Geld entstand",
+        "sujets": [
+          "Tauschhandel",
+          "Kaurischnecken",
+          "Salz als Zahlungsmittel",
+          "Die Steinräder von Yap",
+          "Die ersten Münzen aus Lydien",
+          "Papiergeld in China",
+          "Banknoten",
+          "Der Goldstandard",
+          "Zentralbanken",
+          "Fiatgeld",
+          "Kredit"
         ]
       }
     },
@@ -75,6 +97,22 @@
           "The Tragedy of the Commons",
           "Game Theory"
         ]
+      },
+      "de": {
+        "titre": "Große Ideen",
+        "sujets": [
+          "Angebot und Nachfrage",
+          "Die unsichtbare Hand",
+          "Opportunitätskosten",
+          "Inflation",
+          "Der Zinseszins",
+          "Knappheit",
+          "Der komparative Vorteil",
+          "Abnehmender Grenzertrag",
+          "Externe Effekte",
+          "Die Tragik der Allmende",
+          "Spieltheorie"
+        ]
       }
     },
     {
@@ -93,6 +131,21 @@
           "The Paradox of Choice",
           "The Endowment Effect"
         ]
+      },
+      "de": {
+        "titre": "Psychologie des Geldes",
+        "sujets": [
+          "Die Verlustaversion",
+          "Die Sunk-Cost-Falle",
+          "Der Ankereffekt",
+          "Mentale Buchführung",
+          "Der Köder-Effekt",
+          "Die hedonische Anpassung",
+          "Die Gegenwartsverzerrung",
+          "Herdenverhalten",
+          "Das Paradox der Wahl",
+          "Der Besitztumseffekt"
+        ]
       }
     },
     {
@@ -102,6 +155,13 @@
         "paragraphes": [
           "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
           "10 minutes a day, and the news finally started making sense."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und die nachrichten haben endlich sinn ergeben."
         ]
       }
     },
@@ -119,6 +179,20 @@
           "The Bretton Woods System",
           "The Dot-Com Bubble",
           "The 2008 Financial Crisis"
+        ]
+      },
+      "de": {
+        "titre": "Booms und Crashs",
+        "sujets": [
+          "Die Tulpenmanie",
+          "Die Südseeblase",
+          "Die Bank der Medici",
+          "Die erste Börse",
+          "Die Weltwirtschaftskrise",
+          "Hyperinflation",
+          "Das Bretton-Woods-System",
+          "Die Dotcom-Blase",
+          "Die Finanzkrise 2008"
         ]
       }
     },
@@ -138,6 +212,21 @@
           "Daniel Kahneman",
           "Esther Duflo"
         ]
+      },
+      "de": {
+        "titre": "Ökonomen, die man kennen sollte",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich August von Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
       }
     },
     {
@@ -145,6 +234,10 @@
       "en": {
         "texte": "save this and pick one to start with. look it up and notice it the next time u spend money.",
         "gras": "OR.. keep asking urself where all ur money went."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. schau es nach und achte darauf, wenn du das nächste mal geld ausgibst.",
+        "gras": "ODER.. frag dich weiter, wo dein ganzes geld geblieben ist."
       }
     }
   ]

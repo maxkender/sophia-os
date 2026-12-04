@@ -1,0 +1,433 @@
+{
+ "id": "sm-047",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7a8b47b9-e6fb-4df5-90f6-56826567174f",
+ "musique": {
+  "titre": "on & on",
+  "url": "https://www.tiktok.com/music/on-on-7122836057481021441"
+ },
+ "notes": "Déclinaison G1 du 04/12 (pods/ROUTINE.md §4.3 et §5.2) de sm-008 « cozy apps for a calmer study routine » (accroche du parent mot pour mot), la 3e et dernière après sm-043 et sm-045. Changé : le papier vert, d'autres applis douces (Study Time With Rain, Todoist, Flow Free), Sophia en 2e carte avec le cta B comme le parent mais d'autres stickers, une autre photo et une autre bulle. Angle de placement du label (révisions) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Applis lues sur leur fiche App Store : Study Time With Rain (pomodoro avec un petit fantôme, iOS seul), Todoist (liste de tâches), Flow Free (jeu de logique). Toutes sur l'App Store des 10 pays (lookup iTunes du 20 et du 21/11). Musique : celle du parent.",
+ "titre": {
+  "en": "cozy apps for a calmer study routine",
+  "fr": "des applis cosy pour réviser plus sereine",
+  "es": "apps cozy para estudiar con más calma",
+  "es-419": "apps cozy para estudiar con más calma",
+  "it": "app cozy per una routine di studio più tranquilla",
+  "tr": "daha sakin bir ders rutini için cozy uygulamalar",
+  "pt-BR": "apps aconchegantes pra uma rotina de estudos mais calma",
+  "de": "gemütliche apps fürs ruhige lernen",
+  "sl": "prijetne aplikacije za bolj umirjeno učenje",
+  "hu": "cozy appok egy nyugodtabb tanulási rutinhoz"
+ },
+ "legendes": {
+  "en": "rainy study days are my comfort zone 🌧️📚 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "les journées de révision sous la pluie, mon cocon 🌧️📚 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "los días de estudio con lluvia son mi lugar seguro 🌧️📚 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "los días de estudio con lluvia son mi lugar seguro 🌧️📚 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "le giornate di studio con la pioggia sono il mio rifugio 🌧️📚 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "yağmurlu ders günleri benim konfor alanım 🌧️📚 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "dias de estudo com chuva são minha zona de conforto 🌧️📚 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "regnerische lerntage sind meine komfortzone 🌧️📚 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "deževni dnevi učenja so moja cona udobja 🌧️📚 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "az esős tanulós napok a komfortzónám 🌧️📚 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/fiches.png",
+     "x": 30,
+     "y": 140,
+     "l": 240,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 830,
+     "y": 130,
+     "l": 180,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 30,
+     "y": 730,
+     "l": 270,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 830,
+     "y": 760,
+     "l": 180,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "cozy apps for\na calmer\nstudy routine",
+    "sous": "rainy study\ndays"
+   },
+   "fr": {
+    "titre": "des applis cosy\npour réviser\nplus sereine",
+    "sous": "révisions\nsous la pluie"
+   },
+   "es": {
+    "titre": "apps cozy\npara estudiar\ncon más calma",
+    "sous": "estudiar\ncon lluvia"
+   },
+   "es-419": {
+    "titre": "apps cozy\npara estudiar\ncon más calma",
+    "sous": "estudiar\ncon lluvia"
+   },
+   "it": {
+    "titre": "app cozy per\nstudiare con\npiù calma",
+    "sous": "studio sotto\nla pioggia"
+   },
+   "tr": {
+    "titre": "daha sakin\nçalışmak\niçin cozy\nuygulamalar",
+    "sous": "yağmurlu\nders günleri"
+   },
+   "pt-BR": {
+    "titre": "apps cozy pra\nestudar com\nmais calma",
+    "sous": "estudar\ncom chuva"
+   },
+   "de": {
+    "titre": "gemütliche\napps fürs\nruhige lernen",
+    "sous": "lernen\nbei regen"
+   },
+   "sl": {
+    "titre": "prijetne\naplikacije\nza mirnejše\nučenje",
+    "sous": "učenje\nob dežju"
+   },
+   "hu": {
+    "titre": "cozy appok a\nnyugodtabb\ntanuláshoz",
+    "sous": "esős\ntanulós napok"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/study-time-rain/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "a little ghost studies next to me while it rains. every session adds to my cozy study stats."
+   },
+   "fr": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un petit fantôme révise à côté de moi pendant qu'il pleut. chaque session s'ajoute à mes stats de révision toutes douces."
+   },
+   "es": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un fantasmita estudia a mi lado mientras llueve. cada sesión suma a mis estadísticas de estudio más cozy."
+   },
+   "es-419": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un fantasmita estudia a mi lado mientras llueve. cada sesión suma a mis estadísticas de estudio más cozy."
+   },
+   "it": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un piccolo fantasma studia accanto a me mentre piove. ogni sessione si aggiunge alle mie statistiche di studio più cozy."
+   },
+   "tr": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "yağmur yağarken minik bir hayalet yanımda ders çalışıyor. her seans cozy çalışma istatistiklerime ekleniyor."
+   },
+   "pt-BR": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "um fantasminha estuda do meu lado enquanto chove. cada sessão soma nas minhas estatísticas de estudo mais cozy."
+   },
+   "de": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "ein kleiner geist lernt neben mir, während es regnet. jede session landet in meiner gemütlichen lernstatistik."
+   },
+   "sl": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "mali duhec se uči ob meni, medtem ko dežuje. vsaka seja se doda moji prijetni statistiki učenja."
+   },
+   "hu": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "egy kis szellem tanul mellettem, miközben esik. minden menet hozzáadódik a cozy tanulási statisztikámhoz."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bureau.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 10
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "short lessons written by actual professors, so you learn something new every day in 10 minutes!",
+    "bulle": "my favorite break: a lesson just for fun!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "des leçons courtes écrites par de vrais profs, pour apprendre un truc nouveau chaque jour en 10 minutes !",
+    "bulle": "ma pause préférée : une leçon juste pour le plaisir !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "mi pausa favorita: una lección solo por gusto!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "mi pausa favorita: una lección solo por gusto!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lezioni brevi scritte da veri professori, così impari qualcosa di nuovo ogni giorno in 10 minuti!",
+    "bulle": "la mia pausa preferita: una lezione solo per piacere!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "gerçek öğretmenlerin yazdığı kısa dersler, her gün 10 dakikada yeni bir şey öğrenmek için!",
+    "bulle": "en sevdiğim mola: sırf keyif için bir ders!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aulas curtas escritas por professores de verdade, pra aprender algo novo todo dia em 10 minutos!",
+    "bulle": "minha pausa favorita: uma aula só por prazer!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kurze lektionen von echten profs, damit du jeden tag in 10 minuten etwas neues lernst!",
+    "bulle": "meine lieblingspause: eine lektion nur zum spaß!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kratke lekcije, ki jih pišejo pravi profesorji, da se vsak dan v 10 minutah naučiš nekaj novega!",
+    "bulle": "moj najljubši odmor: lekcija samo za zabavo!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "rövid leckék, amiket igazi tanárok írnak, hogy minden nap 10 perc alatt tanulj valami újat!",
+    "bulle": "a kedvenc szünetem: egy lecke csak kedvtelésből!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/todoist/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "every task for the week in one simple list. i only look at today, so nothing feels too big."
+   },
+   "fr": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "toutes les tâches de la semaine dans une seule liste toute simple. je ne regarde qu'aujourd'hui, donc rien ne paraît trop gros."
+   },
+   "es": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "todas las tareas de la semana en una lista sencilla. solo miro las de hoy, así nada parece demasiado."
+   },
+   "es-419": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "todos los pendientes de la semana en una lista sencilla. solo veo los de hoy, así nada parece demasiado."
+   },
+   "it": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "tutti i compiti della settimana in una lista semplice. guardo solo quelli di oggi, così niente sembra troppo."
+   },
+   "tr": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "haftanın tüm görevleri tek bir basit listede. sadece bugüne bakıyorum, böylece hiçbir şey gözümde büyümüyor."
+   },
+   "pt-BR": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "todas as tarefas da semana numa lista simples. eu só olho as de hoje, então nada parece grande demais."
+   },
+   "de": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "alle aufgaben der woche in einer einfachen liste. ich schaue nur auf heute, so wirkt nichts zu groß."
+   },
+   "sl": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "vse naloge tedna na enem preprostem seznamu. gledam samo današnje, zato se nič ne zdi preveliko."
+   },
+   "hu": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "a hét összes feladata egy egyszerű listában. csak a mait nézem, így semmi sem tűnik túl soknak."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/flow-free/icone.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/puzzle.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 820,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "connect the colors without crossing the pipes. my calm 5-minute break between two chapters."
+   },
+   "fr": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "relier les couleurs sans croiser les tuyaux. ma petite pause calme de 5 minutes entre deux chapitres."
+   },
+   "es": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "une los colores sin cruzar las tuberías. mi pausa tranquila de 5 minutos entre dos temas."
+   },
+   "es-419": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "une los colores sin cruzar las tuberías. mi pausa tranquila de 5 minutos entre dos temas."
+   },
+   "it": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "collega i colori senza incrociare i tubi. la mia pausa tranquilla di 5 minuti tra due capitoli."
+   },
+   "tr": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "boruları kesiştirmeden renkleri birleştir. iki bölüm arasındaki sakin 5 dakikalık molam."
+   },
+   "pt-BR": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "ligue as cores sem cruzar os canos. minha pausa tranquila de 5 minutos entre dois capítulos."
+   },
+   "de": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "farben verbinden, ohne dass sich die rohre kreuzen. meine ruhige 5-minuten-pause zwischen zwei kapiteln."
+   },
+   "sl": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "poveži barve, ne da bi se cevi križale. moj mirni 5-minutni odmor med dvema poglavjema."
+   },
+   "hu": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "színeket kötök össze keresztezés nélkül. a nyugodt 5 perces szünetem két fejezet között."
+   }
+  }
+ ]
+}

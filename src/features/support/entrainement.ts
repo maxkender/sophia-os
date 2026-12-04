@@ -22,12 +22,16 @@ export interface QuestionType {
   nb: number;
   upwork: boolean;
   ruul: boolean;
+  /** 03/12 (0934) : posée par des posteurs Mellow ; absente avant la migration. */
+  mellow?: boolean;
   exemples: Exemple[];
   reponse_actuelle: string | null;
   statut: StatutType;
   choix: Choix | null;
   reponse_upwork: string | null;
   reponse_ruul: string | null;
+  /** 03/12 (0934) : la version Mellow (portée mellow du catalogue). */
+  reponse_mellow?: string | null;
   action: string | null;
   action_bot: string | null;
   escalade_vers: "adrien" | "max" | null;

@@ -1,3 +1,4 @@
+import { NOM_PLATEFORME, plateformeDuCanal } from "@/features/ruul/canal";
 import { useQuery } from "@tanstack/react-query";
 import * as React from "react";
 
@@ -73,7 +74,7 @@ export function SuiviPosteurs({ slug }: { slug: string }) {
                 <tr key={l.poster_id} className="border-b last:border-0" data-testid="suivi-ligne">
                   <td className="py-1.5 pr-2 font-medium">{l.nom}</td>
                   <td className="py-1.5 pr-2">{l.comptes ?? "—"}</td>
-                  <td className="py-1.5 pr-2">{l.canal_paie === "ruul" ? "Ruul" : "Upwork"}</td>
+                  <td className="py-1.5 pr-2">{NOM_PLATEFORME[plateformeDuCanal(l.canal_paie)]}</td>
                   <td className="py-1.5 pr-2">{l.langue}</td>
                   <td className={cn("py-1.5 pr-2 font-medium", COULEUR[l.statut])} data-testid="suivi-statut">{LIBELLE_STATUT[l.statut]}</td>
                   <td className="py-1.5 pr-2 tabular-nums">{jjmm(l.vu_at)}</td>

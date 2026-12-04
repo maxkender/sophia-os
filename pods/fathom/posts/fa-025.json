@@ -24,7 +24,10 @@
   "sv": "10/10 hobbys för en smartare hjärna!",
   "tr": "Zekanı geliştiren 10/10 hobi!",
   "fi": "10/10 harrastusta, jotka kasvattavat älykkyyttä!",
-  "no": "10/10 hobbyer for en smartere hjerne!"
+  "no": "10/10 hobbyer for en smartere hjerne!",
+  "et": "10/10 hobit, mis arendavad intellekti!",
+  "lt": "10/10 pomėgių, lavinančių intelektą!",
+  "sr": "10/10 hobija za pametniji mozak!"
  },
  "legendes": {
   "en": "10/10 Hobbies To Build Intelligence! #skills #learnontiktok #selfimprovement",
@@ -45,13 +48,16 @@
   "sv": "10/10 hobbys för en smartare hjärna! #hobby #självutveckling #lärande",
   "tr": "Zekanı geliştiren 10/10 hobi! #hobi #kişiselgelişim #öğrenme",
   "fi": "10/10 harrastusta, jotka kasvattavat älykkyyttä! #harrastukset #itsensäkehittäminen #oppiminen",
-  "no": "10/10 hobbyer for en smartere hjerne! #hobbyer #selvutvikling #læring"
+  "no": "10/10 hobbyer for en smartere hjerne! #hobbyer #selvutvikling #læring",
+  "et": "10/10 hobit, mis arendavad intellekti! #oskused #eneseareng #õppimine",
+  "lt": "10/10 pomėgių, lavinančių intelektą! #įgūdžiai #saviugda #mokymasis",
+  "sr": "10/10 hobija za pametniji mozak! #veštine #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7541284794651527966"
  },
- "notes": "cta A. Sophia en carte d'appli à l'étape 4 « LEARN A FUN FACT A DAY ». Pas d'UnSwipe. Ses slides n'étaient pas en cache : son format de liste déjà mesuré, nos étapes. en, de et pt (Portugal), vidéos natives par langue. 29/11 : ajouté en fi et no ; faute de vidéo native, le ciel étoilé devient le piano et le sudoku le code en fi et no, et la langue étrangère la guitare en no.",
+ "notes": "cta A. Sophia en carte d'appli à l'étape 4 « LEARN A FUN FACT A DAY ». Pas d'UnSwipe. Ses slides n'étaient pas en cache : son format de liste déjà mesuré, nos étapes. en, de et pt (Portugal), vidéos natives par langue. 29/11 : ajouté en fi et no ; faute de vidéo native, le ciel étoilé devient le piano et le sudoku le code en fi et no, et la langue étrangère la guitare en no. 04/12 : ajouté en et, lt, sr ; le ciel étoilé en anglais dans les trois, le sudoku en anglais en et et lt, la langue en anglais en et.",
  "slides": [
   {
    "type": "couverture",
@@ -382,6 +388,57 @@
       }
      ]
     ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HOBIT, MIS ARENDAVAD",
+     [
+      {
+       "t": "INTELLEKTI!",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "POMĖGIŲ, LAVINANČIŲ",
+     [
+      {
+       "t": "INTELEKTĄ!",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HOBIJA ZA",
+     [
+      {
+       "t": "PAMETNIJI MOZAK!",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -654,6 +711,48 @@
      "date": "for 8 år siden",
      "duree": "11:11",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxA6rlqHJJgrSKBZqOI3keARBM7EM_Cx-wYI5mpXw9Mg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MÄNGI MALET"
+    ],
+    "video": {
+     "id": "K0xpelIi_nU",
+     "titre": "Terevisiooni malekool 1",
+     "chaine": "Eesti Rahvusringhääling",
+     "vues": "6,7 tuh vaatamist",
+     "date": "10 aasta eest",
+     "duree": "10:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF85r8dMMJ3s8xAbus085FZ8pOOcuDjX2ZRZGf1zDquw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽAISK ŠACHMATAIS"
+    ],
+    "video": {
+     "id": "WEE1RgXXM5M",
+     "titre": "Šakutė žaidžiant šachmatais",
+     "chaine": "Lietuvos šachmatų mokykla",
+     "vues": "886 peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "57:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mb4EE68VOkHooF-XhHaTbt-Zqk6TxLY8jKQd3o3hWlGA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "IGRAJ ŠAH"
+    ],
+    "video": {
+     "id": "hMr58ok-jhI",
+     "titre": "Šta treba raditi u otvaranju, a šta ne?! (PRINCIPI OTVARANJA)",
+     "chaine": "Šah Klub Pobednik",
+     "vues": "136 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "13.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjBA5upHpUrthDa14X-VDRz16APU8qJJ8BImB4w4chGQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -943,6 +1042,51 @@
      "duree": "1:52",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJ1nhz90M_BD1ojrO79Vn6VEll9SDACVbWxL0wpcjpnZg5=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "ÕPI TUNDMA",
+     "TÄHISTAEVAST"
+    ],
+    "video": {
+     "id": "XUbG8jboh4M",
+     "titre": "Getting oriented to better learn the night sky: Stargazing Basics 1 of 3",
+     "chaine": "Eyes on the Sky",
+     "vues": "864 tuh vaatamist",
+     "date": "14 aasta eest",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_luiP2AsWM7Pr_7qVuszyco4yMkRZhNGV9aLeiIDXWpiNY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "PAŽINK",
+     "NAKTINĮ DANGŲ"
+    ],
+    "video": {
+     "id": "XUbG8jboh4M",
+     "titre": "Getting oriented to better learn the night sky: Stargazing Basics 1 of 3",
+     "chaine": "Eyes on the Sky",
+     "vues": "864 tūkst. peržiūrų",
+     "date": "prieš 14 metų",
+     "duree": "05:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_luiP2AsWM7Pr_7qVuszyco4yMkRZhNGV9aLeiIDXWpiNY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "UPOZNAJ",
+     "NOĆNO NEBO"
+    ],
+    "video": {
+     "id": "XUbG8jboh4M",
+     "titre": "Getting oriented to better learn the night sky: Stargazing Basics 1 of 3",
+     "chaine": "Eyes on the Sky",
+     "vues": "864 hilj. pregleda",
+     "date": "pre 14 godina",
+     "duree": "5.59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_luiP2AsWM7Pr_7qVuszyco4yMkRZhNGV9aLeiIDXWpiNY=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1219,6 +1363,48 @@
      "duree": "21:34",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kmTjDIv0iy8bTm7qTu9QONLdZXnMQIbrWk8a1V-KtaGg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "LAHENDA SUDOKUT"
+    ],
+    "video": {
+     "id": "kvU9_MVAiE0",
+     "titre": "How to Play Sudoku for Absolute Beginners",
+     "chaine": "Learn Something",
+     "vues": "2,8 mln vaatamist",
+     "date": "8 aasta eest",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/WnNfcfe-7CU9iowL8UDJDxlVt8V6L3cMvZ0Dn0TvR1S_yGEr2aotV6tLUrxvyDaBp0eF6NXc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SPRĘSK SUDOKU"
+    ],
+    "video": {
+     "id": "kvU9_MVAiE0",
+     "titre": "How to Play Sudoku for Absolute Beginners",
+     "chaine": "Learn Something",
+     "vues": "2,8 mln. peržiūrų",
+     "date": "prieš 8 metus",
+     "duree": "08:00",
+     "avatar": "https://yt3.ggpht.com/WnNfcfe-7CU9iowL8UDJDxlVt8V6L3cMvZ0Dn0TvR1S_yGEr2aotV6tLUrxvyDaBp0eF6NXc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "REŠAVAJ SUDOKU"
+    ],
+    "video": {
+     "id": "hbKmPbDDShs",
+     "titre": "Kako resiti sudoku",
+     "chaine": "Srdjan Paunovic",
+     "vues": "25 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "6.16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfCk0XswCBRfevJW1PxRfC89mWS7xTR9FkQEbzs0aT-Mo=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1468,6 +1654,45 @@
      "texte": [
       "lær noe nytt hver dag,",
       "på 5 minutter."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÜKS PÕNEV FAKT",
+     "PÄEVAS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev midagi uut,",
+      "5 minutiga."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "VIENAS ĮDOMUS FAKTAS",
+     "PER DIENĄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kasdien išmok ką nors naujo,",
+      "per 5 minutes."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "JEDNA ZANIMLJIVOST",
+     "DNEVNO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
      ]
     }
    }
@@ -1757,6 +1982,51 @@
      "date": "for 5 år siden",
      "duree": "11:53",
      "avatar": "https://yt3.ggpht.com/0iPmTaKBlkJlObt6O3mBW2Em5PTdRv96BAS9r3_yOVreIbxcuhca1mgko5hnHEdYnN8JM6J0Jw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "VÕÕRKEELT"
+    ],
+    "video": {
+     "id": "h1DTZlLu17o",
+     "titre": "How polyglots learn languages | The book that changed my life",
+     "chaine": "Saniiat",
+     "vues": "1,1 mln vaatamist",
+     "date": "1 aasta eest",
+     "duree": "20:49",
+     "avatar": "https://yt3.ggpht.com/G-TrD7WrqIMlsVQvMVHhOBYe9pgwTti0y-NyKoyprDCi7IGn9-LYDK0NBlsutzxWxtzROxEDMA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK",
+     "UŽSIENIO KALBĄ"
+    ],
+    "video": {
+     "id": "TzEdqcklCPo",
+     "titre": "Kaip išmokti užsienio kalbą? 4 etapai norint išmokti anglų kalbą",
+     "chaine": "Gitas Sobolevskis",
+     "vues": "2,2 tūkst. peržiūrų",
+     "date": "prieš 11 metų",
+     "duree": "05:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m5QPdZp5JLEiz4yzanVwm45q7bHJtIkAOnl1qxxToLhA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI",
+     "STRANI JEZIK"
+    ],
+    "video": {
+     "id": "xlb_hJPiOGU",
+     "titre": "Kako sam naučio 5 stranih jezika BEZ KURSEVA?",
+     "chaine": "Robert Dacešin",
+     "vues": "217 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "15.04",
+     "avatar": "https://yt3.ggpht.com/zQ59EkdX2frcC7NHifTBGAG0Yr9qL0ReEns9zbVFPiy6gpSwx-22RTZFQh7JFhdL5HyFu7qIvYA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

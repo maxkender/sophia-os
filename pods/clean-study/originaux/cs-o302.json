@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o302",
+  "type_bleo": "full_test",
+  "titre": "how i learn geography case studies so i can use them in an exam #studytok #studytips #geography",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 4/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens : la culture hors programme. Gestes vrais : une fiche par étude de cas, trois chiffres vrais du cours, une carte, causes et conséquences, un détail hors programme (slide Sophia, 5), s'entraîner à l'écrire en un paragraphe. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a298720c",
+      "texte_overlay": "how i learn geography case studies\nso i can use them in an exam",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ae9cb745",
+      "texte_overlay": "one card per case study.\nplace, problem, solution.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "8fcfed36",
+      "texte_overlay": "3 numbers from the lesson.\nexaminers love precise facts.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "868b64ef",
+      "texte_overlay": "a tiny map in the corner.\nwhere it is matters.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "318b0e07",
+      "texte_overlay": "one detail from outside the syllabus.\nthat's what makes my answer stand out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "one detail from outside the syllabus,\nfrom courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "ccd30873",
+      "texte_overlay": "causes on the left, consequences on the right.\nmy whole answer, in two columns.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "f640c242",
+      "texte_overlay": "then i write it as one paragraph.\ntimer on, 8 minutes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

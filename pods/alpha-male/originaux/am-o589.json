@@ -1,0 +1,45 @@
+{
+ "source_id": "am-o589",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "4f0c9963-1bad-42cd-bd94-0ffd46077977",
+ "titre": "5 habits quietly killing your energy #men #habits #energy #discipline #life",
+ "musique_titre": "ominous (slowed + reverb)",
+ "musique_url": "https://www.tiktok.com/music/ominous-slowed-reverb-7520047082217113616",
+ "inspirations": [
+  "4f0c9963-1bad-42cd-bd94-0ffd46077977"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 04/12. Déclinaison G1 de la ligne 46 de la boîte (parent 4f0c9963, @millyjhino). Accroche du parent mot pour mot. Même format : une habitude par slide. Items neufs, aucun du parent. reference_url du parent (1 à 5) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 04/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "bb3ed4e8",
+   "texte_overlay": "5 habits quietly killing\nyour energy",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7511397146281790725/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "785f9df5",
+   "texte_overlay": "1. Phone first thing in the morning",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7511397146281790725/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "c29a91b1",
+   "texte_overlay": "2. Coffee instead of breakfast",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7511397146281790725/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "20c5d362",
+   "texte_overlay": "3. Sitting all day without a walk",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7511397146281790725/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "95fd170b",
+   "texte_overlay": "4. Doing nothing new\n\nA daily lesson is the habit that wakes you up.",
+   "texte_sophia": "4. Doing nothing new\n\nI do a daily lesson on the Sophia app.\nIt wakes you up.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7511397146281790725/5.jpg"
+  }
+ ]
+}

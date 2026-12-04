@@ -14,7 +14,8 @@
     "hu": "Így írj neki: mint egy férfi, ne mint egy kisfiú.",
     "sr": "Kako da joj pišeš kao muškarac, a ne kao dečak.",
     "pt-BR": "Como mandar mensagem como homem, não como garoto.",
-    "es": "Cómo escribirle como un hombre, no como un niño."
+    "es": "Cómo escribirle como un hombre, no como un niño.",
+    "sk": "Ako písať ako chlap, nie ako chlapec."
   },
   "legendes": {
     "en": "#textingadvice #datingtips #tipsformen ",
@@ -24,7 +25,8 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "sk": "#vztahy #radyprechlapov #randenie "
   },
   "musique": {
     "titre": "M83 Solitude",
@@ -67,6 +69,9 @@
       },
       "es": {
         "titre": "CÓMO ESCRIBIRLE\nCOMO UN HOMBRE,\nNO COMO UN NIÑO."
+      },
+      "sk": {
+        "titre": "AKO PÍSAŤ\nAKO CHLAP,\nNIE AKO CHLAPEC."
       }
     },
     {
@@ -126,6 +131,13 @@
           "**En vez de:**\n“¿¿Hola?? ¿Viste mi mensaje?”",
           "**Dile:**\nNada. Responde cuando veas el suyo, como un hombre con vida propia."
         ]
+      },
+      "sk": {
+        "titre": "Keď jej odpoveď trvá hodiny.",
+        "paragraphes": [
+          "**Namiesto:**\n„Halo?? Videla si moju správu?“",
+          "**Napíš:**\nNič. Odpíš, keď uvidíš jej správu, ako chlap, ktorý má vlastný život."
+        ]
       }
     },
     {
@@ -184,6 +196,13 @@
         "paragraphes": [
           "**En vez de:**\n“Deberíamos vernos algún día.”",
           "**Dile:**\n“Café el sábado a las 11. Conozco un buen lugar.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď ju pozývaš von.",
+        "paragraphes": [
+          "**Namiesto:**\n„Mali by sme niekedy niekam zájsť.“",
+          "**Napíš:**\n„Káva v sobotu o 11? Viem o dobrom mieste.“"
         ]
       }
     },
@@ -277,6 +296,17 @@
           "Artura me da una obra al día y su historia.",
           "Diez minutos, y eres el hombre más interesante del lugar."
         ]
+      },
+      "sk": {
+        "titre": "Píš jej o umení.",
+        "avant": [
+          "**Namiesto:** „čo robíš“",
+          "**Napíš:** „Videl som Van Gogha, kde sa obloha hýbe. Páčil by sa ti.“"
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
       }
     },
     {
@@ -335,6 +365,13 @@
         "paragraphes": [
           "**En vez de:**\n“¿Te lo pasaste bien? Sé sincera jaja”",
           "**Dile:**\n“Hoy ha sido fácil contigo. Repitámoslo.”"
+        ]
+      },
+      "sk": {
+        "titre": "Po skvelom rande.",
+        "paragraphes": [
+          "**Namiesto:**\n„Bavila si sa? Úprimne haha“",
+          "**Napíš:**\n„Dnešok bol ľahký. Zopakujme si to.“"
         ]
       }
     },
@@ -395,6 +432,13 @@
           "**En vez de:**\n“Como quieras.”",
           "**Dile:**\n“Te escucho. ¿Te llamo esta noche?”"
         ]
+      },
+      "sk": {
+        "titre": "Keď sa na teba hnevá.",
+        "paragraphes": [
+          "**Namiesto:**\n„Dobre, ako chceš.“",
+          "**Napíš:**\n„Počujem ťa. Môžem ti večer zavolať?“"
+        ]
       }
     },
     {
@@ -454,6 +498,13 @@
           "Un mensaje no es la conversación. Es la invitación a tenerla.",
           "**Un niño escribe por atención.**\n**Un hombre escribe para verla.**"
         ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Správa nie je rozhovor. Je to pozvánka naň.",
+          "**Chlapec píše, aby sa cítil chcený.**\n**Muž píše, aby niečo naplánoval.**"
+        ]
       }
     },
     {
@@ -496,6 +547,11 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
       }
     }
   ]

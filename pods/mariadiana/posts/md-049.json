@@ -1,0 +1,346 @@
+{
+ "id": "md-049",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Portraits Of People Who Quietly Changed History",
+  "fr": "Ces portraits de gens qui ont changé l'histoire",
+  "es-419": "Retratos de gente que cambió la historia en silencio",
+  "it": "Ritratti di chi ha cambiato la storia in silenzio",
+  "el": "Πορτρέτα ανθρώπων που άλλαξαν σιωπηλά την ιστορία",
+  "hu": "Portrék, akik csendben megváltoztatták a történelmet",
+  "sr": "Portreti ljudi koji su tiho promenili istoriju",
+  "hr": "Portreti ljudi koji su tiho promijenili povijest",
+  "lv": "Portreti cilvēkiem, kas klusi mainīja vēsturi",
+  "ro": "Portrete ale celor care au schimbat istoria în tăcere",
+  "pt-BR": "Retratos de quem mudou a história em silêncio",
+  "cs": "Portréty lidí, kteří tiše změnili dějiny",
+  "de": "Porträts von Menschen, die leise Geschichte schrieben",
+  "tr": "Tarihi sessizce değiştiren insanların portreleri"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #goya #greuze #museum",
+  "fr": "#histoiredelart #peinture #goya #greuze #musee",
+  "es-419": "#historiadelarte #pintura #goya #greuze #museo",
+  "it": "#storiadellarte #pittura #goya #greuze #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #γκόγια #γκρεζ #μουσείο",
+  "hu": "#művészettörténet #festészet #goya #greuze #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #goja #grez #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #goya #greuze #muzej",
+  "lv": "#mākslasvēsture #glezniecība #goya #greuze #muzejs",
+  "ro": "#istoriaartei #pictura #goya #greuze #muzeu",
+  "pt-BR": "#historiadaarte #pintura #goya #greuze #museu",
+  "cs": "#dejinyumeni #malirstvi #goya #greuze #muzeum",
+  "de": "#kunstgeschichte #malerei #goya #greuze #museum",
+  "tr": "#sanattarihi #resim #goya #greuze #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/mengs-winckelmann.jpg": {
+   "musee": "The Met",
+   "id": "437067",
+   "titre": "Johann Joachim Winckelmann (1717–1768)",
+   "artiste": "Anton Raphael Mengs",
+   "date": "ca. 1777",
+   "url": "https://www.metmuseum.org/art/collection/search/437067"
+  },
+  "images/oeuvres/greuze-angiviller.jpg": {
+   "musee": "The Met",
+   "id": "436581",
+   "titre": "Charles Claude de Flahaut (1730–1809), Comte d'Angiviller",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "1763",
+   "url": "https://www.metmuseum.org/art/collection/search/436581"
+  },
+  "images/oeuvres/goya-ferdinand.jpg": {
+   "musee": "The Met",
+   "id": "436551",
+   "titre": "Ferdinand VII (1784–1833), When Prince of Asturias",
+   "artiste": "Goya",
+   "date": "ca. 1800",
+   "url": "https://www.metmuseum.org/art/collection/search/436551"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin8-01.jpg": "https://www.pinterest.com/pin/676877019036524967/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Mengs, Johann Joachim Winckelmann (vers 1777) : Winckelmann (1717-1768), « père de l'histoire de l'art » (Histoire de l'art de l'Antiquité, 1764) ; assassiné à Trieste le 8 juin 1768 par Francesco Arcangeli, à qui il avait montré ses médailles. Greuze, Comte d'Angiviller (1763) : directeur des Bâtiments du roi (1774), projet du Louvre en musée public ; émigré en 1791, mort à Altona en 1809. Goya et atelier (fiche du Met : « Goya and Workshop »), Ferdinand VII prince des Asturies (vers 1800) : soulèvement d'Aranjuez (mars 1808), abdication de Charles IV, puis abdications de Bayonne au profit de Napoléon. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 4/12, après-midi), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin8-01.jpg",
+   "en": {
+    "titre": "Portraits Of People Who Quietly Changed History"
+   },
+   "fr": {
+    "titre": "Ces portraits de gens qui ont changé l'histoire"
+   },
+   "es-419": {
+    "titre": "Retratos de gente que cambió la historia en silencio"
+   },
+   "it": {
+    "titre": "Ritratti di chi ha cambiato la storia in silenzio"
+   },
+   "el": {
+    "titre": "Πορτρέτα ανθρώπων που άλλαξαν σιωπηλά την ιστορία"
+   },
+   "hu": {
+    "titre": "Portrék, akik csendben megváltoztatták a történelmet"
+   },
+   "sr": {
+    "titre": "Portreti ljudi koji su tiho promenili istoriju"
+   },
+   "hr": {
+    "titre": "Portreti ljudi koji su tiho promijenili povijest"
+   },
+   "lv": {
+    "titre": "Portreti cilvēkiem, kas klusi mainīja vēsturi"
+   },
+   "ro": {
+    "titre": "Portrete ale celor care au schimbat istoria în tăcere"
+   },
+   "pt-BR": {
+    "titre": "Retratos de quem mudou a história em silêncio"
+   },
+   "cs": {
+    "titre": "Portréty lidí, kteří tiše změnili dějiny"
+   },
+   "de": {
+    "titre": "Porträts von Menschen, die leise Geschichte schrieben"
+   },
+   "tr": {
+    "titre": "Tarihi sessizce değiştiren insanların portreleri"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/mengs-winckelmann.jpg",
+   "en": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "is the scholar often called the father of art history. In 1768 he was murdered in a hotel in Trieste by a stranger he had shown his gold medals to.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "fr": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "est le savant qu'on appelle souvent le père de l'histoire de l'art. En 1768, il a été assassiné dans un hôtel de Trieste par un inconnu à qui il avait montré ses médailles en or.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "es-419": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "es el erudito al que a menudo llaman el padre de la historia del arte. En 1768 fue asesinado en un hotel de Trieste por un desconocido al que le había mostrado sus medallas de oro.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "it": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "è lo studioso spesso chiamato il padre della storia dell'arte. Nel 1768 fu assassinato in un albergo di Trieste da uno sconosciuto a cui aveva mostrato le sue medaglie d'oro.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "el": {
+    "titre": "Γιόχαν Γιοάχιμ Βίνκελμαν",
+    "texte": "είναι ο λόγιος που συχνά αποκαλούν πατέρα της ιστορίας της τέχνης. Το 1768 δολοφονήθηκε σε ένα ξενοδοχείο της Τεργέστης από έναν άγνωστο στον οποίο είχε δείξει τα χρυσά του μετάλλια.",
+    "artiste": "Άντον Ράφαελ Μενγκς"
+   },
+   "hu": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "az a tudós, akit gyakran a művészettörténet atyjának neveznek. 1768-ban egy trieszti szállodában meggyilkolta egy idegen, akinek korábban megmutatta az aranyérmeit.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "sr": {
+    "titre": "Johan Joakim Vinkelman",
+    "texte": "je učenjak kog često zovu ocem istorije umetnosti. Godine 1768. ubio ga je u jednom hotelu u Trstu stranac kome je pokazao svoje zlatne medalje.",
+    "artiste": "Anton Rafael Mengs"
+   },
+   "hr": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "učenjak je kojeg često zovu ocem povijesti umjetnosti. Godine 1768. ubio ga je u jednom hotelu u Trstu stranac kojemu je pokazao svoje zlatne medalje.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "lv": {
+    "titre": "Johans Joahims Vinkelmans",
+    "texte": "ir zinātnieks, ko bieži dēvē par mākslas vēstures tēvu. 1768. gadā viņu kādā Triestes viesnīcā nogalināja svešinieks, kuram viņš bija parādījis savas zelta medaļas.",
+    "artiste": "Antons Rafaels Mengss"
+   },
+   "ro": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "este savantul numit adesea părintele istoriei artei. În 1768 a fost ucis într-un hotel din Trieste de un străin căruia îi arătase medaliile sale de aur.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "pt-BR": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "é o estudioso muitas vezes chamado de pai da história da arte. Em 1768 ele foi assassinado num hotel de Trieste por um desconhecido a quem tinha mostrado suas medalhas de ouro.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "cs": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "je učenec, kterému se často říká otec dějin umění. Roku 1768 ho v jednom hotelu v Terstu zavraždil cizinec, jemuž předtím ukázal své zlaté medaile.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "de": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "ist der Gelehrte, den man oft den Vater der Kunstgeschichte nennt. 1768 wurde er in einem Hotel in Triest von einem Fremden ermordet, dem er seine Goldmedaillen gezeigt hatte.",
+    "artiste": "Anton Raphael Mengs"
+   },
+   "tr": {
+    "titre": "Johann Joachim Winckelmann",
+    "texte": "sanat tarihinin babası diye anılan bilgindir. 1768'de Trieste'de bir otelde, altın madalyalarını gösterdiği bir yabancı tarafından öldürüldü.",
+    "artiste": "Anton Raphael Mengs"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/greuze-angiviller.jpg",
+   "en": {
+    "titre": "Comte d'Angiviller",
+    "texte": "was painted by Greuze in 1763. As director of the king's buildings, d'Angiviller planned to turn the Louvre into a public museum. The Revolution drove him into exile, and he never came back.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "fr": {
+    "titre": "Le comte d'Angiviller",
+    "texte": "a été peint par Greuze en 1763. Directeur des bâtiments du roi, d'Angiviller voulait faire du Louvre un musée public. La Révolution l'a poussé à l'exil, et il n'est jamais revenu.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "es-419": {
+    "titre": "El conde de Angiviller",
+    "texte": "fue pintado por Greuze en 1763. Como director de los edificios del rey, Angiviller planeó convertir el Louvre en un museo público. La Revolución lo empujó al exilio y nunca volvió.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "it": {
+    "titre": "Il conte d'Angiviller",
+    "texte": "fu dipinto da Greuze nel 1763. Come direttore degli edifici del re, d'Angiviller progettò di trasformare il Louvre in un museo pubblico. La Rivoluzione lo costrinse all'esilio, e non tornò mai più.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "el": {
+    "titre": "Ο κόμης ντ' Ανζιβιγιέ",
+    "texte": "ζωγραφίστηκε από τον Γκρεζ το 1763. Ως διευθυντής των βασιλικών κτιρίων, ο ντ' Ανζιβιγιέ σχεδίασε να κάνει το Λούβρο δημόσιο μουσείο. Η Επανάσταση τον έστειλε στην εξορία και δεν γύρισε ποτέ.",
+    "artiste": "Ζαν-Μπατίστ Γκρεζ"
+   },
+   "hu": {
+    "titre": "D'Angiviller grófja",
+    "texte": "Greuze festette 1763-ban. A király építkezéseinek igazgatójaként d'Angiviller közmúzeummá akarta alakítani a Louvre-t. A forradalom elől száműzetésbe kényszerült, és soha nem tért vissza.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "sr": {
+    "titre": "Grof d'Anživije",
+    "texte": "naslikao je Grez 1763. godine. Kao upravnik kraljevskih zdanja, d'Anživije je planirao da Luvr pretvori u javni muzej. Revolucija ga je oterala u izgnanstvo i nikada se nije vratio.",
+    "artiste": "Žan-Batist Grez"
+   },
+   "hr": {
+    "titre": "Grof d'Angiviller",
+    "texte": "naslikao je Greuze 1763. godine. Kao ravnatelj kraljevskih zgrada, d'Angiviller je planirao Louvre pretvoriti u javni muzej. Revolucija ga je otjerala u progonstvo i nikada se nije vratio.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "lv": {
+    "titre": "Grāfs d'Anživjē",
+    "texte": "gleznoja Grēzs 1763. gadā. Būdams karaļa celtņu direktors, d'Anživjē plānoja Luvru pārvērst par publisku muzeju. Revolūcija viņu aizdzina trimdā, un viņš tā arī neatgriezās.",
+    "artiste": "Žans Batists Grēzs"
+   },
+   "ro": {
+    "titre": "Contele d'Angiviller",
+    "texte": "a fost pictat de Greuze în 1763. Ca director al clădirilor regelui, d'Angiviller plănuia să transforme Luvrul într-un muzeu public. Revoluția l-a alungat în exil și nu s-a mai întors niciodată.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "pt-BR": {
+    "titre": "O conde de Angiviller",
+    "texte": "foi pintado por Greuze em 1763. Como diretor dos edifícios do rei, Angiviller planejou transformar o Louvre num museu público. A Revolução o levou ao exílio, e ele nunca voltou.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "cs": {
+    "titre": "Hrabě d'Angiviller",
+    "texte": "namaloval Greuze v roce 1763. Jako ředitel královských staveb chtěl d'Angiviller udělat z Louvru veřejné muzeum. Revoluce ho vyhnala do exilu a už se nikdy nevrátil.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "de": {
+    "titre": "Graf d'Angiviller",
+    "texte": "wurde 1763 von Greuze gemalt. Als Direktor der königlichen Bauten plante d'Angiviller, den Louvre zu einem öffentlichen Museum zu machen. Die Revolution trieb ihn ins Exil, und er kehrte nie zurück.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "tr": {
+    "titre": "Kont d'Angiviller",
+    "texte": "1763'te Greuze tarafından yapıldı. Kralın binalarının yöneticisi olarak d'Angiviller, Louvre'u halka açık bir müzeye dönüştürmeyi planladı. Devrim onu sürgüne gönderdi ve bir daha hiç dönmedi.",
+    "artiste": "Jean-Baptiste Greuze"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/goya-ferdinand.jpg",
+   "en": {
+    "titre": "Ferdinand VII",
+    "texte": "was painted around 1800, when he was still a prince. In 1808 he forced his own father to give up the throne, and Napoleon then took it from both of them. I learned to see the medals Goya piled on his chest on Artura, one artwork a day with its story.",
+    "artiste": "Goya and workshop"
+   },
+   "fr": {
+    "titre": "Ferdinand VII",
+    "texte": "a été peint vers 1800, quand il n'était encore qu'un prince. En 1808, il a forcé son propre père à abdiquer, puis Napoléon leur a pris le trône à tous les deux. J'ai appris à voir les médailles que Goya a empilées sur sa poitrine dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Goya et son atelier"
+   },
+   "es-419": {
+    "titre": "Fernando VII",
+    "texte": "fue pintado hacia 1800, cuando todavía era príncipe. En 1808 obligó a su propio padre a dejar el trono, y luego Napoleón se lo quitó a los dos. Aprendí a ver las medallas que Goya amontonó en su pecho en la app Artura, una obra al día con su historia.",
+    "artiste": "Goya y su taller"
+   },
+   "it": {
+    "titre": "Ferdinando VII",
+    "texte": "fu dipinto intorno al 1800, quando era ancora principe. Nel 1808 costrinse il proprio padre a lasciare il trono, e poi Napoleone lo tolse a entrambi. Ho imparato a vedere le medaglie che Goya gli ha ammucchiato sul petto sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Goya e la sua bottega"
+   },
+   "el": {
+    "titre": "Φερδινάνδος Ζ΄",
+    "texte": "ζωγραφίστηκε γύρω στο 1800, όταν ήταν ακόμα πρίγκιπας. Το 1808 ανάγκασε τον ίδιο του τον πατέρα να παραιτηθεί από τον θρόνο, και μετά ο Ναπολέων τον πήρε και από τους δύο. Έμαθα να βλέπω τα μετάλλια που στοίβαξε ο Γκόγια στο στήθος του στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Γκόγια και εργαστήριο"
+   },
+   "hu": {
+    "titre": "VII. Ferdinánd",
+    "texte": "1800 körül készült, amikor még csak herceg volt. 1808-ban lemondásra kényszerítette a saját apját, aztán Napóleon mindkettőjüktől elvette a trónt. Az Artura appban tanultam meg látni az érmeket, amelyeket Goya a mellkasára halmozott, napi egy műalkotás a történetével.",
+    "artiste": "Goya és műhelye"
+   },
+   "sr": {
+    "titre": "Ferdinand VII",
+    "texte": "naslikan je oko 1800, dok je još bio princ. Godine 1808. naterao je rođenog oca da se odrekne prestola, a onda je Napoleon presto oduzeo obojici. U aplikaciji Artura naučila sam da vidim medalje koje mu je Goja nagomilao na grudima, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Goja i radionica"
+   },
+   "hr": {
+    "titre": "Ferdinand VII.",
+    "texte": "naslikan je oko 1800., dok je još bio princ. Godine 1808. prisilio je vlastitog oca da se odrekne prijestolja, a onda ga je Napoleon oduzeo obojici. U aplikaciji Artura naučila sam vidjeti medalje koje mu je Goya nagomilao na prsima, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Goya i radionica"
+   },
+   "lv": {
+    "titre": "Ferdinands VII",
+    "texte": "gleznots ap 1800. gadu, kad viņš vēl bija princis. 1808. gadā viņš piespieda paša tēvu atteikties no troņa, un tad Napoleons to atņēma viņiem abiem. Lietotnē Artura iemācījos redzēt medaļas, ko Goija sakrāvis viņam uz krūtīm, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Goija un darbnīca"
+   },
+   "ro": {
+    "titre": "Ferdinand al VII-lea",
+    "texte": "a fost pictat în jurul anului 1800, pe când era încă prinț. În 1808 și-a forțat propriul tată să renunțe la tron, iar apoi Napoleon l-a luat de la amândoi. Am învățat să văd medaliile pe care Goya i le-a îngrămădit pe piept în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Goya și atelierul său"
+   },
+   "pt-BR": {
+    "titre": "Fernando VII",
+    "texte": "foi pintado por volta de 1800, quando ainda era príncipe. Em 1808 ele obrigou o próprio pai a deixar o trono, e depois Napoleão o tomou dos dois. Aprendi a ver as medalhas que Goya empilhou no peito dele no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Goya e ateliê"
+   },
+   "cs": {
+    "titre": "Ferdinand VII.",
+    "texte": "byl namalován kolem roku 1800, kdy byl ještě princem. Roku 1808 donutil vlastního otce vzdát se trůnu a Napoleon jim ho pak vzal oběma. V aplikaci Artura jsem se naučila vidět medaile, které mu Goya nakupil na hruď, jedno dílo denně s jeho příběhem.",
+    "artiste": "Goya a dílna"
+   },
+   "de": {
+    "titre": "Ferdinand VII.",
+    "texte": "wurde um 1800 gemalt, als er noch Prinz war. 1808 zwang er seinen eigenen Vater, den Thron aufzugeben, und dann nahm Napoleon ihn beiden weg. In der App Artura habe ich gelernt, die Orden zu sehen, die Goya ihm auf die Brust gehäuft hat, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Goya und Werkstatt"
+   },
+   "tr": {
+    "titre": "VII. Ferdinand",
+    "texte": "1800 civarında, o daha prensken yapıldı. 1808'de kendi babasını tahttan çekilmeye zorladı, ardından Napolyon tahtı ikisinin de elinden aldı. Goya'nın göğsüne yığdığı madalyaları görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "Goya ve atölyesi"
+   }
+  }
+ ]
+}

@@ -53,11 +53,25 @@ import { chargerPrompt, messageErreur } from "./supabase.ts";
  * tentés), faux quand il sort du cache. L'assignation ne compte comme « panne
  * systémique » que les échecs réellement cuits.
  */
+/**
+ * Slide d'un deck d'application.
+ *
+ *  - `media_id` : image finie d'un contenu livré par un pod (deck fourni) ;
+ *  - `image_concurrente` : la slide de la SOURCE à cette position faisait la
+ *    promo d'un concurrent de l'application (Countr IA pour Calyra…). Son image
+ *    nettoyée montre souvent l'appli concurrente (capture d'écran, logo) : à la
+ *    matérialisation, elle n'est jamais recopiée (`positionImageNeutre`). Absent
+ *    sur une slide Sophia imposée : son image reste celle d'avant.
+ */
+export type SlideDeckApplication = SlideLangue & {
+  media_id?: string | null;
+  image_concurrente?: boolean;
+};
+
 export type DeckApplicationResultat =
   | {
     statut: "pret";
-    /** `media_id` : image finie d'un contenu livré par un pod (deck fourni). */
-    slides: Array<SlideLangue & { media_id?: string | null }>;
+    slides: SlideDeckApplication[];
     hashtags: string | null;
     cuit?: boolean;
   }
@@ -108,6 +122,12 @@ type Placement = {
   chosenPosition: number;
   /** Slide qui citait un concurrent de l'application, imposée au placement. */
   positionImposee?: number;
+  /**
+   * Vrai quand `positionImposee` vient d'une slide CONCURRENTE, faux quand
+   * c'est une slide Sophia de la base. Absent des placements cuits avant :
+   * voir `imposeeEstConcurrente`.
+   */
+  imposeeConcurrente?: boolean;
   prompt_cle: string;
   /**
    * Angle du label ajouté au prompt (angle_placement.ts). Absent quand il n'y
@@ -117,7 +137,12 @@ type Placement = {
 };
 
 type Cuisson =
-  | { statut: "pret"; slides: SlideLangue[]; placement: Placement; baseCible: SlideLangue[] }
+  | {
+    statut: "pret";
+    slides: SlideDeckApplication[];
+    placement: Placement;
+    baseCible: SlideLangue[];
+  }
   | { statut: "ineligible" | "echec"; raison: string; placement?: Partial<Placement> };
 
 const horsDelai = (opts: OptionsDeckApplication) =>
@@ -139,9 +164,15 @@ const porteSophia = (s: SlideLangue) =>
  * faisait déjà la promo de l'appli (@studyavec_lea, carte App Store
  * incrustée). Mesuré sur le stock (2026-10-14) : la slide écrasée était
  * presque toujours DÉJÀ un emplacement de pub (Sophia, ou un concurrent comme
- * Vent Now que Sophia avait remplacé), et son image nettoyée est neutre. On la
- * traite donc comme une slide concurrente : c'est la position imposée du
- * placement, réécrite en entier par la pub de l'application. Les refus sont
+ * Vent Now que Sophia avait remplacé). On la traite donc comme une slide
+ * concurrente : c'est la position imposée du placement, réécrite en entier par
+ * la pub de l'application. Seul son TEXTE est réécrit, et son image nettoyée
+ * n'est PAS forcément neutre : une slide qui fait la promo d'une appli porte
+ * souvent sa capture d'écran ou son logo (une source fitness qui vante
+ * Countr IA : la slide disait « Calyra » sur une capture de Countr). L'image
+ * d'une slide CONCURRENTE imposée n'est donc jamais reprise
+ * (`image_concurrente`, `positionImageNeutre`) ; celle d'une slide Sophia
+ * imposée l'est toujours, comme avant. Les refus sont
  * ceux des concurrents (`motifConcurrenceRefusee`), pour les mêmes raisons :
  *
  *  - la couverture porte Sophia (elle porte l'accroche) ;
@@ -173,16 +204,103 @@ export function analyserSophiaBase(
 /**
  * Position imposée du placement : la slide concurrente, sinon la slide Sophia.
  * Deux emplacements de pub DIFFÉRENTS (un concurrent ici, Sophia là) feraient
- * un post à deux pubs une fois l'un remplacé : refus.
+ * un post à deux pubs une fois l'un remplacé : refus. `concurrente` dit d'où
+ * vient la position (l'image d'une slide concurrente n'est pas reprise).
  */
 function positionPub(
   concurrent: number | undefined,
   sophia: number | undefined,
-): { position?: number; refus?: string } {
+): { position?: number; concurrente?: boolean; refus?: string } {
   if (concurrent !== undefined && sophia !== undefined && concurrent !== sophia) {
     return { refus: "une slide Sophia et une slide concurrente" };
   }
-  return { position: concurrent ?? sophia };
+  return { position: concurrent ?? sophia, concurrente: concurrent !== undefined };
+}
+
+/**
+ * La position imposée d'un placement venait-elle d'une slide concurrente ?
+ * Lu sur `placement.imposeeConcurrente` quand il y est ; pour un deck mis en
+ * cache avant ce champ, déduit de la base de la langue (`slides_base`) : la
+ * slide imposée qui cite le concurrent, ou qui ne porte pas Sophia, était la
+ * slide concurrente. Base absente : prudence, on la tient pour concurrente
+ * (au pire, la slide reçoit l'image d'une autre slide du contenu).
+ */
+export function imposeeEstConcurrente(
+  placement: { positionImposee?: unknown; imposeeConcurrente?: unknown } | null | undefined,
+  base: readonly SlideLangue[] | null | undefined,
+  motif: RegExp,
+): boolean {
+  if (typeof placement?.imposeeConcurrente === "boolean") return placement.imposeeConcurrente;
+  const position = placement?.positionImposee;
+  if (typeof position !== "number") return false;
+  const imposee = (base ?? []).find((s) => Number(s.position) === position);
+  if (!imposee) return true;
+  return citeConcurrent(imposee.texte_overlay, motif) || !porteSophia(imposee);
+}
+
+/** Visuel d'une slide de `contenus.structure_slides` (seuls les champs lus ici). */
+export interface VisuelStructure {
+  position: number | string;
+  media_id?: string | null;
+}
+
+/**
+ * Image NEUTRE pour la slide `position` dont l'image source montre un
+ * concurrent : la position d'une AUTRE slide du même contenu dont on reprend
+ * l'image (la plus proche, la précédente à égalité), jamais la couverture
+ * (elle porte l'accroche) ni une slide `exclue`. `utilisable` filtre les
+ * médias (existants…). `null` : aucune image neutre.
+ */
+export function positionImageNeutre(
+  structure: readonly VisuelStructure[],
+  position: number,
+  opts: { exclues?: ReadonlySet<number>; utilisable?: (mediaId: string) => boolean } = {},
+): number | null {
+  const positions = structure.map((s) => Number(s.position)).filter(Number.isFinite);
+  if (positions.length === 0) return null;
+  const premiere = Math.min(...positions);
+  const candidates = structure
+    .map((s) => ({ position: Number(s.position), media: s.media_id ?? null }))
+    .filter((s) =>
+      Number.isFinite(s.position) &&
+      s.position !== position &&
+      s.position !== premiere &&
+      s.position > 1 &&
+      !opts.exclues?.has(s.position) &&
+      typeof s.media === "string" && s.media.length > 0 &&
+      (opts.utilisable ? opts.utilisable(s.media) : true)
+    )
+    .sort((a, b) =>
+      Math.abs(a.position - position) - Math.abs(b.position - position) || a.position - b.position
+    );
+  return candidates[0]?.position ?? null;
+}
+
+/**
+ * Pourquoi la slide concurrente imposée en `position` rend le contenu
+ * inéligible pour l'application, ou `null`. Son image source montre le
+ * concurrent : il faut une autre image du contenu pour la remplacer. Aucune
+ * image stockée à cette position (rien à fuiter, la banque du label la tire
+ * comme avant) → `null`.
+ */
+export function refusImageConcurrente(
+  structure: readonly VisuelStructure[] | null | undefined,
+  position: number,
+): string | null {
+  const visuels = structure ?? [];
+  const source = visuels.find((s) => Number(s.position) === position);
+  if (!source?.media_id) return null;
+  return positionImageNeutre(visuels, position) === null
+    ? "aucune image neutre pour remplacer l'image de la slide concurrente"
+    : null;
+}
+
+/** Marque `image_concurrente` sur la slide `position` du deck. */
+export function marquerImageConcurrente<T extends SlideLangue>(
+  deck: readonly T[],
+  position: number,
+): Array<T & { image_concurrente?: boolean }> {
+  return deck.map((s) => (Number(s.position) === position ? { ...s, image_concurrente: true } : s));
 }
 
 /**
@@ -345,6 +463,7 @@ async function cuire(
     titre: string | null;
     langue_source: string | null;
     compte_reference_id: string | null;
+    structure_slides?: VisuelStructure[] | null;
   },
   ligne: LigneCible,
   langue: string,
@@ -435,8 +554,15 @@ async function cuire(
   );
   if (pubCible.refus) return { statut: "ineligible", raison: `base ${langue} : ${pubCible.refus}` };
   const positionImposee = pubCible.position;
+  const imposeeConcurrente = positionImposee !== undefined && Boolean(pubCible.concurrente);
   const refusCible = motifConcurrenceRefusee(baseCible, positionImposee, motif);
   if (refusCible) return { statut: "ineligible", raison: `base ${langue} : ${refusCible}` };
+  // L'image de la slide concurrente ne part jamais : sans autre image du
+  // contenu pour la remplacer, plutôt inéligible que la capture du concurrent.
+  if (imposeeConcurrente) {
+    const refusImage = refusImageConcurrente(contenu.structure_slides, positionImposee);
+    if (refusImage) return { statut: "ineligible", raison: refusImage };
+  }
   if (!aDuTexte(baseCible)) return { statut: "echec", raison: `base ${langue} sans texte` };
 
   // 4. Placement, avec l'angle du label du contenu pour cette application
@@ -478,11 +604,13 @@ async function cuire(
   for (const index of ordre) {
     const deck = construireDeckPlace(baseCible, placement.chosenPosition, placement.variants[index]);
     if (!deck) continue;
+    // Par sécurité : aucune mention de concurrent ne part, même si la slide
+    // imposée n'a pas été celle remplacée.
+    const propre = sansConcurrent(deck, motif).slides;
     return {
       statut: "pret",
-      // Par sécurité : aucune mention de concurrent ne part, même si la slide
-      // imposée n'a pas été celle remplacée.
-      slides: sansConcurrent(deck, motif).slides,
+      // L'image source de la slide concurrente n'est jamais reprise.
+      slides: imposeeConcurrente ? marquerImageConcurrente(propre, positionImposee) : propre,
       // Base des hashtags : sans pub ET sans la slide concurrente ou Sophia
       // gardée pour le modèle.
       baseCible: sansConcurrent(baseCible, motif).slides.filter((s) => !porteSophia(s)),
@@ -492,6 +620,7 @@ async function cuire(
         bestIndex: index,
         chosenPosition: placement.chosenPosition,
         positionImposee,
+        imposeeConcurrente,
         prompt_cle: cle,
         ...traceAngle,
       },
@@ -544,18 +673,36 @@ export async function assurerDeckApplication(
 
   const { data: cache, error: errCache } = await supabase
     .from("contenu_langue_decks")
-    .select("statut, raison, slides, updated_at")
+    .select("statut, raison, slides, placement, updated_at")
     .eq("contenu_langue_id", ligne.id)
     .eq("variante", app.slug)
     .maybeSingle();
   if (errCache) throw new Error(`contenu_langue_decks : ${messageErreur(errCache)}`);
 
   if (cache && !opts.ignorerCache) {
-    const slides = (cache.slides ?? []) as SlideLangue[];
+    let slides = (cache.slides ?? []) as SlideDeckApplication[];
+    const motif = motifConcurrentApplication(app.slug);
     // Un deck en cache qui cite un concurrent de l'application (motif élargi
     // depuis) est recuit plutôt que servi.
-    const sansMention = !sansConcurrent(slides, motifConcurrentApplication(app.slug)).modifie;
+    const sansMention = !sansConcurrent(slides, motif).modifie;
     if (cache.statut === "pret" && estDeckPret(slides) && sansMention) {
+      // Deck cuit avant `image_concurrente` : la slide concurrente imposée est
+      // retrouvée (placement + base de la langue) pour que son image ne parte
+      // pas, ou le contenu refusé s'il n'a pas d'autre image.
+      const placement = (cache.placement ?? null) as Partial<Placement> | null;
+      const position = placement?.positionImposee;
+      if (
+        typeof position === "number" &&
+        !slides.some((s) => s.image_concurrente) &&
+        imposeeEstConcurrente(placement, ligne.slides_base as SlideLangue[] | null, motif)
+      ) {
+        const refusImage = refusImageConcurrente(
+          (contenu.structure_slides ?? null) as VisuelStructure[] | null,
+          position,
+        );
+        if (refusImage) return { statut: "ineligible", raison: refusImage };
+        slides = marquerImageConcurrente(slides, position);
+      }
       const hashtags = await hashtagsDe(
         supabase,
         ligne,

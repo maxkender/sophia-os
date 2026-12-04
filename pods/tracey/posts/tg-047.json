@@ -1,0 +1,113 @@
+{
+ "id": "tg-047",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "6609cdf9-4017-43ac-9f52-c7dac174bcd0",
+ "titre": {
+  "en": "5 signs your brain is finally unrotting"
+ },
+ "legendes": {
+  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-036 (famille gagnante de la boîte du 04/12 : sr 3,7 k, bg 1,5 k, es-419 798), titre du parent mot pour mot, autres signes, autres images. Couverture : une IRM neuve (irm-047). Slide Calyra (« you crave real food again », angle « manger plus sain », photo de repas de la banque 15836936, sans logo ni « pro tip »), slide Artura sur un détail de tableau de la banque (0b6388aa), cta Artura A. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-047.jpg": "15836936-c620-43c3-ace4-1c89de48ca70",
+  "images/banque/a-detail-main.jpg": "0b6388aa-98d8-4ae0-b45e-115963dd024d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-047.jpg",
+   "en": {
+    "titre": "5 signs your brain is\nfinally unrotting",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/film-canape.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "you watch a whole film",
+    "accroche": "no _second screen_",
+    "colonne": [
+     "you can follow one story for two hours without reaching for your phone, and that's attention coming back"
+    ],
+    "chute": "start with a film you already love"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-047.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you crave real food again",
+    "accroche": "a salad _sounds good_ now",
+    "colonne": [
+     "when your brain isn't running on quick hits, real meals with protein and vegetables start to feel satisfying",
+     "i snap my plates with the calyra app and seeing the nutrients keeps me curious"
+    ],
+    "chute": "chicken, greens and something crunchy"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fenetre-bus.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "you're bored and it's fine",
+    "accroche": "the _window_ is _enough_",
+    "colonne": [
+     "sitting on a bus with nothing to do used to feel unbearable, now your thoughts can just wander"
+    ],
+    "chute": "one ride a week with your phone in your bag"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-detail-main.jpg",
+   "cadrage": {
+    "y": 0.62
+   },
+   "en": {
+    "nom": "you notice the brushstrokes",
+    "accroche": "one _bracelet_, ten _strokes_",
+    "colonne": [
+     "zooming into a painting and seeing how a few quick strokes make a gold bracelet is a sign your focus is back",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "zoom into one painting until you see the strokes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tel-retourne.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "your phone stays face down",
+    "accroche": "the _morning_ is _yours_",
+    "colonne": [
+     "waking up without checking notifications means your brain gets to start the day on its own terms"
+    ],
+    "chute": "charge it across the room tonight"
+   }
+  }
+ ]
+}

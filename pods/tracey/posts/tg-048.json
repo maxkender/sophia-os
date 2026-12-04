@@ -1,0 +1,106 @@
+{
+ "id": "tg-048",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 small ways to feel less overwhelmed with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #overwhelm #brain #selfcare #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 small ways to feel less overwhelmed with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-048). Slide Calyra (« a simple warm dinner », angle « manger plus sain », photo de repas de la banque c54d775b, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0b1a0ef4), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-048.jpg": "c54d775b-2c13-4076-9552-2231ff816415",
+  "images/banque/a-sommeil.jpg": "0b1a0ef4-90c4-4148-8f70-066e6ef7e34d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-048.jpg",
+   "en": {
+    "titre": "5 small ways to feel less\noverwhelmed with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bureau-range.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "clear one surface",
+    "accroche": "less _to look at_",
+    "colonne": [
+     "visual clutter keeps pulling at a busy brain, and one clear surface gives your eyes somewhere to rest"
+    ],
+    "chute": "just the desk, five minutes, then stop"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-048.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "nom": "a simple warm dinner",
+    "accroche": "one pan, _no decisions_",
+    "colonne": [
+     "skipping dinner when you're overwhelmed makes everything feel heavier, and a simple plate with protein helps you reset",
+     "i snap my dinner with the calyra app and it shows me the protein, carbs and fat"
+    ],
+    "chute": "salmon, rice and greens in twenty minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/douche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a warm shower",
+    "accroche": "a _pause button_ with water",
+    "colonne": [
+     "warm water and steam give your senses one calm thing to focus on, and the noise in your head gets quieter"
+    ],
+    "chute": "ten minutes, no podcast, just the water"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-sommeil.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "one calm painting",
+    "accroche": "a _quiet room_ in a frame",
+    "colonne": [
+     "a soft, quiet painting slows your breathing down for a minute, no feed, no noise",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at it for two minutes before the next task"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/post-it.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "pick just one task",
+    "accroche": "_one_ note, _one_ thing",
+    "colonne": [
+     "a long list freezes an adhd brain, one task on one note gives it a clear place to start"
+    ],
+    "chute": "write one task, do it, then pick the next"
+   }
+  }
+ ]
+}

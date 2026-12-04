@@ -459,3 +459,37 @@ Posts anglais Sophia des 63 derniers jours, selon la langue d'origine du contenu
 2. **Donner le label mentalmaxxing aux comptes anglais et US ; servir Dorian (et Kaja) surtout hors anglais.**
    - Qui : admin (labels des comptes), moteur.
    - Comment on saura : percée en anglais de ces labels le 18/12.
+
+## Complément 5 : pourquoi ne pas servir que des gagnants partout ? Et le test des reprises « rhabillées »
+
+**Percée selon le passé du contenu au moment du post, toutes langues** (Sophia, 63 jours ; « déjà gagnant » = a percé dans une autre langue au moins 2 jours avant ; « neuf » = premier passage du contenu chez nous) :
+
+| Zone | Passé du contenu | n | r médian | Percée | % ≥ 10 k |
+| --- | --- | --- | --- | --- | --- |
+| Anglais | déjà gagnant ailleurs | 788 | 1,10 | 22,1 % | 6,1 % |
+| Anglais | neuf | 690 | 0,95 | 10,9 % | 2,0 % |
+| Anglais | testé, pas gagnant | 415 | 0,92 | 7,2 % | 1,0 % |
+| fr, de, es, it | déjà gagnant ailleurs | 3 011 | 1,25 | 28,4 % | 11,2 % |
+| fr, de, es, it | neuf | 2 611 | 0,93 | 13,2 % | 6,2 % |
+| fr, de, es, it | testé, pas gagnant | 1 929 | 0,88 | 8,7 % | 2,0 % |
+| Autres langues | déjà gagnant ailleurs | 8 184 | 1,28 | 25,8 % | 16,8 % |
+| Autres langues | neuf | 5 151 | 0,86 | 12,1 % | 6,5 % |
+| Autres langues | testé, pas gagnant | 4 007 | 0,83 | 8,8 % | 2,7 % |
+
+**1. On ne peut pas servir que des gagnants partout : les gagnants naissent des tests.**
+- Partout, un gagnant perce environ deux fois plus qu'un contenu neuf. Tester coûte donc environ la moitié de la percée, dans toutes les langues.
+- Les contenus neufs font environ 32 % des posts : c'est le budget de test qui fabrique les gagnants (environ 240 par semaine). Sans lui, le stock s'épuise en quelques semaines.
+- La question est donc où tester. Il faut tester là où une vue rapporte le moins, et récolter là où elle rapporte le plus. L'anglais (et surtout les US) est le marché qui paie le mieux par vue (rapport principal) : on y récolte et on teste ailleurs.
+
+**2. Ce qui se fait partout : arrêter de resservir les contenus testés qui n'ont pas gagné.**
+- Ils font 24 % de tous les posts (6 351 en 63 jours, environ 700 par semaine) et percent à 7-9 %, moins bien qu'un contenu neuf (11-13 %).
+- Cause probable : la forme de BLEO part de 2 fois la valeur par défaut. Un contenu à r = 0,8 sur ses 2 tests garde donc une forme proche de la moyenne, et il reste servi. À vérifier dans le moteur.
+- Proposition : après 2 passages mûrs sans percée (r < 3 et < 10 k), le contenu sort du pool, dans toutes les langues. Il peut revenir s'il perce un jour ailleurs.
+- Gain attendu : environ 700 posts par semaine passent de 8-9 % de percée à 12 % (remplacés par du neuf) ou à 26 % (remplacés par des gagnants). En plus, le budget de test se libère pour du neuf.
+- Comment on saura : la part de « testé, pas gagnant » dans les posts (cible : sous 5 %) et la percée globale, chaque semaine.
+
+**3. Le test des reprises « rhabillées » (P49, point 2) : le complément 4 y répond déjà en partie.**
+- La question : une reprise anglaise copiée telle quelle flope-t-elle parce que le public l'a déjà vue (marché saturé), ou parce que TikTok reconnaît la copie (détection) ?
+- Ce qu'on sait déjà : un contenu neuf traduit vers l'anglais (texte réécrit, mêmes images) fait 6,3 % de percée, et une VO anglaise copiée 6,5 %. Réécrire le texte ne sauve donc pas un contenu faible. Et les remakes des podz, refaits au pixel près avec un texte réécrit, font comme les autres en anglais (complément 4). La piste « détection de copie » est affaiblie, et la qualité du contenu (testé ou non) explique l'essentiel.
+- Recommandation : **ne pas monter ce test maintenant**. Le filtre « gagnants seulement » règle le problème, que la cause soit la saturation ou la détection.
+- Si on veut quand même trancher plus tard, voici le bon montage. Prendre 30 sources anglaises à 500 k ou plus jamais postées. Chacune est postée deux fois le même jour, sur deux comptes anglais de mêmes labels : une copie telle quelle, et une version rhabillée par le podz du label (images de la banque, texte réécrit). On alterne les comptes d'une source à l'autre. On lit le r médian apparié au bout de 2 semaines. Coût : 30 rhabillages pour les podz.

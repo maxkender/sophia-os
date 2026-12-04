@@ -184,3 +184,10 @@ et l'ouverture d'une session interactive pour la suite.
   toujours `(select public.is_admin())`, `(select auth.uid())`.
 - Garde chaque passage sous ~25 min : un ticket qui dépasse attend le
   passage suivant (le `⏳` le protège).
+
+## Paie des posteurs du Hub (03/12/2026)
+
+Depuis le 03/12/2026, les posteurs hors US sont payés par Mellow (`canal_paie = 'mellow'`) ; Ruul ne reste que pour
+les posteurs US ; Upwork est inchangé. Tout est dans `docs/paie-mellow.md` (tables `mellow_*`, interrupteurs, paie du
+lundi). Un problème avec Mellow lui-même (compte, carte, code SMS, retrait) n'est pas un ticket : le posteur va à
+Mellow support. Ne jamais allumer un interrupteur Mellow ni déployer la fonction `mellow` sans Max.

@@ -31,7 +31,8 @@ export function VoirPaie({ t, langue, pays, valeur, onChoix }: {
       {valeur && (choisi?.tarif != null ? (
         <div aria-live="polite">
           <p className="paie__resultat">${choisi.tarif} <small>{t("pay.perWeekUnit")}</small></p>
-          <p className="discret">{t("pay.resultNote")}</p>
+          {/* 03/12 : Mellow, sauf aux États-Unis (Ruul). */}
+          <p className="discret">{t(valeur.toUpperCase() === "US" ? "pay.resultNote" : "pay.resultNote.mellow")}</p>
         </div>
       ) : <p className="paie__vide" aria-live="polite">{t("pay.unavailable")}</p>)}
     </div>

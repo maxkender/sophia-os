@@ -23,7 +23,7 @@ import {
 import { Catalogue, Erreur } from "./PageBot";
 
 const SEL = "h-8 rounded-md border bg-background px-2 text-sm";
-const PORTEE: Record<Portee, string> = { tous: "Tous", upwork: "Upwork", ruul: "Ruul" };
+const PORTEE: Record<Portee, string> = { tous: "Tous", upwork: "Upwork", ruul: "Ruul (US)", mellow: "Mellow" };
 
 /**
  * 0680 (Max, 12/11) : le Catalogue de Support montre TOUT ce que le bot peut répondre :
@@ -220,7 +220,7 @@ function LigneAutre({ e }: { e: EntreeAutre }) {
             </label>
             <label className="space-y-1">Plateforme
               <select className={`${SEL} block`} value={c.portee} onChange={(x) => setC({ ...c, portee: x.target.value as Portee })}>
-                <option value="tous">Tous</option><option value="upwork">Upwork</option><option value="ruul">Ruul</option>
+                <option value="tous">Tous</option><option value="upwork">Upwork</option><option value="mellow">Mellow</option><option value="ruul">Ruul (US)</option>
               </select>
             </label>
             <label className="flex items-end gap-1 pb-1"><input type="checkbox" checked={c.actif} onChange={(x) => setC({ ...c, actif: x.target.checked })} />Utilisée par le bot</label>

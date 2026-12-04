@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o592",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ea3bfd47-a6e1-43eb-82d5-49cf48cda336",
+ "titre": "5 truths that quietly change how you see people #psychology #men #people #truth #life",
+ "musique_titre": "som original",
+ "musique_url": "https://www.tiktok.com/music/som-original-7548607095471049478",
+ "inspirations": [
+  "ea3bfd47-a6e1-43eb-82d5-49cf48cda336"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 04/12. Déclinaison G1 de la ligne 81 de la boîte (parent ea3bfd47, @relatableoutof10). Accroche du parent mot pour mot. Même format : une vérité par slide. Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 04/12) appliqué à la slide Sophia — conversations : toujours avoir quelque chose d'intéressant à dire.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "bc13a7cd",
+   "texte_overlay": "5 truths that quietly change\nhow you see people",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620013061998497046/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "85088916",
+   "texte_overlay": "1. Most people are insecure.\nIt just looks different on each one.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620013061998497046/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "213e5341",
+   "texte_overlay": "2. People remember how you made them feel,\nnot what you said.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620013061998497046/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "21ed02dc",
+   "texte_overlay": "3. Everyone loves to be asked about themselves.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620013061998497046/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "59e5117b",
+   "texte_overlay": "4. Interesting people are curious people.\n\nAlways have something to add.",
+   "texte_sophia": "4. Interesting people are curious people.\n\nI always have something to add,\nthanks to the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620013061998497046/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "32a8b1d2",
+   "texte_overlay": "5. Kindness is remembered longer than wit.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620013061998497046/6.jpg"
+  }
+ ]
+}

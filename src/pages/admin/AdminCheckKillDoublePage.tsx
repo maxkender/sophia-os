@@ -47,7 +47,7 @@ export function AdminCheckKillDoublePage() {
   const jeudiFait = Boolean(faitDansCycle(faits.data ?? [], "jeudi", aujourdhuiParis()));
   const [onglet, choisir] = useOnglet(ONGLETS, ongletDuJour(new Date(), jeudiFait), ANCIENNES_VUES);
   const aDeciderSamedi = useNombreADecider(GROUPES_SAMEDI);
-  // Parcours Ruul, point 8 : Upwork et Ruul séparés (listes du samedi et du dimanche).
+  // Parcours Ruul, point 8 : Upwork et Ruul séparés (listes du samedi et du dimanche). 03/12 : + Mellow (hors US).
   const [plateforme, setPlateforme] = React.useState<Plateforme>("upwork");
 
   if (params.get("vue") === "cohorte") return <Navigate to="/admin/auto/recruits" replace />;
@@ -78,7 +78,7 @@ export function AdminCheckKillDoublePage() {
 
       <Segments
         libelle="Plateforme"
-        options={[{ cle: "upwork", contenu: "Upwork" }, { cle: "ruul", contenu: "Ruul" }]}
+        options={[{ cle: "upwork", contenu: "Upwork" }, { cle: "mellow", contenu: "Mellow" }, { cle: "ruul", contenu: "Ruul (US)" }]}
         actif={plateforme}
         onChange={setPlateforme}
       />

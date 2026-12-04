@@ -10,7 +10,9 @@
   "sl": "majhni načini, kako učenje narediti romantično",
   "de": "kleine wege, lernen romantisch zu machen",
   "sk": "malé spôsoby, ako urobiť učenie romantickým",
-  "sv": "små sätt att romantisera lärandet"
+  "sv": "små sätt att romantisera lärandet",
+  "hu": "apró módok, hogy romantikussá tedd a tanulást",
+  "pt-BR": "pequenas formas de romantizar o aprendizado"
  },
  "legendes": {
   "en": "learning feels different when it feels like a ritual. steal one for this week <3 #girlblogger #romanticizeyourlife #learning #studytok #booktok",
@@ -22,7 +24,9 @@
   "sl": "učenje je drugačno, ko postane obred. ukradi enega ta teden <3 #girlblogger #romanticizeyourlife #učenje #studytok #booktok",
   "de": "lernen fühlt sich anders an, wenn es ein ritual ist. klau dir eins diese woche <3 #girlblogger #romanticizeyourlife #lernen #studytok #booktokdeutschland",
   "sk": "učenie je iné, keď sa z neho stane rituál. ukradni si jeden tento týždeň <3 #girlblogger #romanticizeyourlife #ucenie #studytok #booktok",
-  "sv": "att lära sig känns annorlunda när det blir en ritual. sno en den här veckan <3 #girlblogger #romanticizeyourlife #lärande #studytok #booktoksverige"
+  "sv": "att lära sig känns annorlunda när det blir en ritual. sno en den här veckan <3 #girlblogger #romanticizeyourlife #lärande #studytok #booktoksverige",
+  "hu": "a tanulás más, ha rituálé. lopj el egyet erre a hétre <3 #girlblogger #romanticizeyourlife #tanulás #studytok #booktok",
+  "pt-BR": "aprender fica diferente quando vira um ritual. pega um pra essa semana <3 #girlblogger #romanticizeyourlife #aprender #studytok #booktok"
  },
  "musique": {
   "titre": "life is moving",
@@ -94,6 +98,12 @@
    },
    "sv": {
     "titre": "små sätt att\nromantisera\nlärandet"
+   },
+   "hu": {
+    "titre": "apró módok, hogy\nromantikussá tedd\na tanulást"
+   },
+   "pt-BR": {
+    "titre": "pequenas formas\nde romantizar\no aprendizado"
    }
   },
   {
@@ -176,6 +186,20 @@
     "paragraphes": [
      "Tänd ett ljus när du sätter dig för att lära dig något, och blås ut det när du slutar. alltid samma ljus.",
      "Hjärnan lär sig signalen. en tändsticka och du är redan fokuserad"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy gyertya a kezdéshez",
+    "paragraphes": [
+     "Gyújts gyertyát, amikor leülsz tanulni valamit, és fújd el, amikor abbahagyod. mindig ugyanazt a gyertyát.",
+     "Az agyad megtanulja a jelet. egy gyufa, és már koncentrálsz"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. uma vela pra começar",
+    "paragraphes": [
+     "Acenda uma vela quando sentar pra aprender algo, e apague quando parar. sempre a mesma vela.",
+     "Seu cérebro aprende o sinal. um fósforo e você já está focada"
     ]
    }
   },
@@ -260,6 +284,20 @@
      "Sätt på piano eller stråkar, inget med text. chopins nocturner är en bra början.",
      "Rummet känns som ett bibliotek, och timmarna går tyst"
     ]
+   },
+   "hu": {
+    "titre": "2. zene szöveg nélkül",
+    "paragraphes": [
+     "Tegyél fel zongorát vagy vonósokat, semmi dalszöveget. chopin noktürnjei jó kezdés.",
+     "A szoba olyan lesz, mint egy könyvtár, és az órák csendben telnek"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. música sem letra",
+    "paragraphes": [
+     "Coloque piano ou cordas, nada com letra. os noturnos de chopin são um bom começo.",
+     "O quarto parece uma biblioteca, e as horas passam em silêncio"
+    ]
    }
   },
   {
@@ -338,6 +376,20 @@
     "paragraphes": [
      "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. samma tid, samma fåtölj, med ett te.",
      "Det slutade kännas som läxor. det är min favoritdel av kvällen"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke rituáléként",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. ugyanabban az időben, ugyanabban a székben, egy teával.",
+     "Többé nem érzem házi feladatnak. ez lett az esték kedvenc része"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma lição como ritual",
+    "paragraphes": [
+     "Uma lição por dia no Sophia, tipo por que a gente sonha, com um quizzinho no final. mesmo horário, mesma cadeira, com um chá.",
+     "Deixou de parecer lição de casa. virou a minha parte favorita da noite"
     ]
    }
   },
@@ -422,6 +474,20 @@
      "Köp en begagnad bok i månaden om något du inte vet något om. läs anteckningarna som förra ägaren lämnade i marginalen.",
      "Du lär dig av boken och av en främling på samma gång"
     ]
+   },
+   "hu": {
+    "titre": "4. régi könyvek, igazi papír",
+    "paragraphes": [
+     "Minden hónapban vegyél egy használt könyvet egy témáról, amiről semmit sem tudsz. olvasd el a jegyzeteket, amiket az előző tulajdonos hagyott a margón.",
+     "Egyszerre tanulsz a könyvből és egy idegentől"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. livros velhos, papel de verdade",
+    "paragraphes": [
+     "Todo mês, compre um livro usado sobre um assunto que você não conhece. leia as anotações que o dono anterior deixou nas margens.",
+     "Você aprende com o livro e com um desconhecido ao mesmo tempo"
+    ]
    }
   },
   {
@@ -505,6 +571,20 @@
      "Välj en ljudbok om historia och sticka medan du lyssnar. händerna är upptagna, huvudet är någonstans på 1800-talet.",
      "En halsduk, en hel bok. och du minns den bättre än om du hade scrollat"
     ]
+   },
+   "hu": {
+    "titre": "5. kötés hangoskönyvvel",
+    "paragraphes": [
+     "Válassz egy történelmi hangoskönyvet, és köss, amíg hallgatod. a kezed dolgozik, a fejed valahol az 1800-as években jár.",
+     "Egy sál, egy egész könyv. és jobban emlékszel rá, mintha görgettél volna"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. tricô com audiolivro",
+    "paragraphes": [
+     "Escolha um audiolivro de história e faça tricô enquanto ouve. as mãos ocupadas, a cabeça em algum lugar dos anos 1800.",
+     "Um cachecol, um livro inteiro. e você lembra melhor do que se tivesse ficado rolando a tela"
+    ]
    }
   },
   {
@@ -562,6 +642,18 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
     ]
    }
   }

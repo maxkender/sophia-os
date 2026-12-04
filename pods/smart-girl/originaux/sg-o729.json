@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o729",
+  "type_bleo": "full_test",
+  "titre": "when the river thames froze and london threw a party on the ice #london #history #winter #smartgirl #frostfair",
+  "musique_titre": "i love this song",
+  "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+  "inspirations": [
+    "577cae13-0359-486e-ac83-6c2d0d347df6"
+  ],
+  "notes": "cta A. Full test 2/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« frost fair » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « when the river thames froze and london threw a party on the ice » (retenue : de saison, image forte), « frost fairs » (écartée : inconnu), « london history » (écartée : large). Faits vérifiés : la grande gelée de 1683-1684 et sa foire sur la Tamise, des imprimeurs qui vendaient des noms imprimés « sur la glace », des boutiques, du patinage et des jeux, la dernière foire du gel en 1814 avec un éléphant qui aurait traversé sous Blackfriars, l'ancien pont de Londres qui ralentissait le courant. Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "cc297843",
+      "texte_overlay": "when the river thames froze and\nlondon threw a party on the ice",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8b45881d",
+      "texte_overlay": "the frost fairs\n\nshops, games and food,\nright on the river.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "3d1644cb",
+      "texte_overlay": "1683-1684\n\nthe great frost.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "5772b887",
+      "texte_overlay": "souvenirs\n\nprinters sold your name\n\"printed on the ice\".",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "4c626445",
+      "texte_overlay": "why it froze\n\nthe old london bridge slowed\nthe river down.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "bcbd8b11",
+      "texte_overlay": "1814\n\nthe last one. legend says an elephant\nwalked across. i read it this morning.",
+      "texte_sophia": "1814\n\nthe last one: legend says an elephant walked\nacross. i read it on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "fb43cc91",
+      "texte_overlay": "save this for winter",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+    }
+  ]
+}

@@ -76,6 +76,8 @@ export type Bloc = {
   droiteSous?: number;
   /** Réduction permise (défaut 0,72). */
   min?: number;
+  /** Le sous-titre ne descend pas sous cette taille quand le bloc se réduit (px). */
+  sousMin?: number;
 };
 /** Son approche, plus serrée qu'Arimo (mesurée sur ses 18 lignes du 02/12) : en em. */
 const APPROCHE = { titre: -0.016, sous: -0.006 } as const;
@@ -112,6 +114,8 @@ export type Post = {
   /** Les tableaux de la slide d'appli : leur fiche au musée (`npm run oeuvre` la donne). */
   oeuvres?: Record<string, { musee: string; id: string; titre: string; artiste: string; date: string; url: string }>;
   slides: Slide[];
+  /** Ses couleurs quand ce ne sont pas celles par défaut (ses posts roses : fond rose pâle, titre rose, sous-titre noir). */
+  couleurs?: { fond?: string; titre?: string; sous?: string };
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
 };
@@ -274,13 +278,31 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     }
     if (!ok) continue;
     const nTitre = lignes.length;
+    // Son gribouillis suit le dernier titre : le bloc se réduit jusqu'à ce qu'il tienne aussi.
+    if (s.decor) {
+      const der = lignes[nTitre - 1];
+      police(ctx, der.taille, der.approche);
+      const gx = der.x + ctx.measureText(der.texte).width + s.decor.ecart * k;
+      const gy = der.base + s.decor.dy * k;
+      if (gx + s.decor.de[2] > largeurLibre(s, b.x, gy, gy + s.decor.de[3]) + b.x) continue;
+    }
     if (t.sous && b.sous) {
-      const ts = b.sous * k;
-      const pasS = (b.pasSous ?? b.sous) * k;
+      const ks = Math.max(k, (b.sousMin ?? 0) / b.sous);
+      const ts = b.sous * ks;
+      const pasS = (b.pasSous ?? b.sous) * ks;
       police(ctx, ts, APPROCHE.sous);
       // Son écart est mesuré sur SES titres ; un dernier titre à jambages (g, p, y, ç, ș…) pousse le sous-titre de `jambage`.
-      const jambage = JAMBAGES.test(lignes[nTitre - 1].texte) ? (b.jambage ?? 0) : 0;
-      let bs = lignes[nTitre - 1].base + ((b.ecart ?? b.sous * 1.3) + jambage) * k;
+      // Seuls comptent les jambages au-dessus du sous-titre (à droite de son retrait).
+      const der = lignes[nTitre - 1];
+      police(ctx, der.taille, der.approche);
+      const xs = b.xSous ?? b.x;
+      const sousLeJambage = [...der.texte].some(
+        (ch, i) => JAMBAGES.test(ch) && der.x + ctx.measureText(der.texte.slice(0, i + 1)).width > xs,
+      );
+      police(ctx, ts, APPROCHE.sous);
+      const jambage = sousLeJambage ? (b.jambage ?? 0) : 0;
+      // Un sous-titre gardé plus grand que le bloc réduit (`sousMin`) descend d'autant que sa hauteur en plus.
+      let bs = lignes[nTitre - 1].base + ((b.ecart ?? b.sous * 1.3) + jambage) * k + (ks - k) * ASC * b.sous;
       for (const para of t.sous.split("\n")) {
         const ls = couler(ctx, s, para, ts, APPROCHE.sous, b.xSous ?? b.x, bs, pasS, true);
         if (!ls) { ok = false; break; }
@@ -357,9 +379,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const ou = `${post.id} ${langue}${estSlideApp(s) ? ` ${app}` : ""} #${n}`;
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
+  const fond = post.couleurs?.fond ?? FOND;
   if (s.image === "fond") {
     if (!estSlideApp(s)) throw new Error(`${ou} : « fond » est réservé à la slide d'appli`);
-    ctx.fillStyle = FOND;
+    ctx.fillStyle = fond;
     ctx.fillRect(0, 0, L, H);
   } else {
     const src = await image(s.image);
@@ -378,13 +401,13 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
     dansLaSlide(r.box, `${ou} ${r.type}`);
     if (r.type === "flou") flouter(c, ctx, r.box, r.rayon, r.pas);
     else {
-      ctx.fillStyle = !r.couleur || r.couleur === "auto" ? couleurPourtour(ctx, r.box) : r.couleur === "fond" ? FOND : r.couleur;
+      ctx.fillStyle = !r.couleur || r.couleur === "auto" ? couleurPourtour(ctx, r.box) : r.couleur === "fond" ? fond : r.couleur;
       ctx.fillRect(...r.box);
     }
   }
   for (const e of s.efface ?? []) {
     dansLaSlide(e, `${ou} efface`);
-    ctx.fillStyle = FOND;
+    ctx.fillStyle = fond;
     ctx.fillRect(...e);
   }
   const oeuvre = s.oeuvre?.[app];
@@ -406,8 +429,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const t = textes(s, langue, app);
   if (!t || !t.titre?.trim()) throw new Error(`${ou} : textes manquants`);
   const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou);
-  ctx.fillStyle = NOIR;
-  for (const ln of lignes) {
+  for (const [i, ln] of lignes.entries()) {
+    ctx.fillStyle = i < nTitre ? (post.couleurs?.titre ?? NOIR) : (post.couleurs?.sous ?? NOIR);
     police(ctx, ln.taille, ln.approche);
     ctx.fillText(ln.texte, ln.x, ln.base);
   }

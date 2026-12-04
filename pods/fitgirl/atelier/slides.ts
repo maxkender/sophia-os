@@ -53,6 +53,7 @@ const STYLE: Record<"titre" | "script" | "texte" | "pastille", Style> = {
   texte: { police: POLICE.texte, taille: 36, pas: 1.3, min: 0.65, lignes: 5 },
 };
 
+type NomPolice = "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras" | "notes" | "notesGras" | "tiktok";
 export type Zone = {
   id: string;
   type: "titre" | "script" | "texte" | "pastille" | "calyra" | "efface" | "flou";
@@ -69,9 +70,13 @@ export type Zone = {
   /** Une couleur de sa palette lavande, ou un hex (ses slides crème). */
   couleur?: "sombre" | "violet" | "blanc" | "gris" | `#${string}`;
   /** Ses slides crème : `rond` (Paytone One) pour un titre, `noir` (Nunito 800) pour un texte. */
-  police?: "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras";
+  police?: NomPolice;
   /** La police des segments `*…*` (sinon Nunito 800 dans un texte, la même dans un titre). */
-  policeAccent?: "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras";
+  policeAccent?: NomPolice;
+  /** `masque` sur sa photo : ses lettres et leur ombre reprennent sa photo décalée de [dx, dy] (son sol propre), mise à la lumière de l'endroit. */
+  recopie?: [number, number];
+  /** Une ombre douce sous le texte (son texte blanc sur photo). */
+  ombre?: boolean;
   /** L'espacement des lettres, en part de la taille (ses étiquettes « AT HOME » : 0,15). */
   espacement?: number;
   /** La couleur des segments `*…*` (son « CORE » rose, son « Gymeo: » orange). */
@@ -376,7 +381,7 @@ const dilate = (m: Uint8Array, l: number, h: number, R: number) => {
  * fond et de cette couleur, bords adoucis compris), puis son halo clair autour (3 px), reprend le
  * fond ; un pixel d'une autre teinte (un éclat orange, sa pastille, un dessin) reste.
  */
-export function effacerMasque(ctx: Ctx, [x, y, l, h]: Zone["box"], couleur: string, dans?: string) {
+export function effacerMasque(ctx: Ctx, [x, y, l, h]: Zone["box"], couleur: string, dans?: string, recopie?: [number, number]) {
   const img = ctx.getImageData(x, y, l, h);
   const d = img.data;
   const t = hex(couleur);
@@ -386,7 +391,8 @@ export function effacerMasque(ctx: Ctx, [x, y, l, h]: Zone["box"], couleur: stri
   for (let j = 0; j < h; j++) for (const i of [0, l - 1]) { const k = (j * l + i) * 4; bord.push([d[k], d[k + 1], d[k + 2]]); }
   const g0 = [0, 1, 2].map((c) => bord.map((p) => p[c]).sort((a, b) => a - b)[bord.length >> 1]);
   // Ses lettres et leur halo clair (son contour blanc) hors du calcul du fond : 8 px.
-  const brut = dilate(lettres(d, l, h, t, () => g0), l, h, 8);
+  // Sur sa photo (`grain`), son ombre douce déborde de ses lettres d'une quinzaine de pixels : 20 px.
+  const brut = dilate(lettres(d, l, h, t, () => g0), l, h, recopie ? 20 : 8);
   const f = fondLocal(d, l, h, t, brut);
   const fk = (k: number) => [f[k * 3], f[k * 3 + 1], f[k * 3 + 2]];
   const lettre = lettres(d, l, h, t, fk);
@@ -402,6 +408,36 @@ export function effacerMasque(ctx: Ctx, [x, y, l, h]: Zone["box"], couleur: stri
       }
       for (let j = 0; j < h; j++) if (a < 0 || j <= a + 5 || j >= b - 3) zone[j * l + i] = 0;
     }
+  }
+  if (recopie) {
+    // Sur sa photo : ses lettres et leur ombre douce (15 px autour) reprennent sa photo décalée de [dx, dy] (son sol propre),
+    // corrigée de l'écart de lumière mesuré sur l'anneau juste autour (15 à 22 px), puis fondue sur cet anneau.
+    const [dx, dy] = recopie;
+    const src = ctx.getImageData(x + dx, y + dy, l, h).data;
+    const coeur = dilate(lettre, l, h, 15);
+    const bord = dilate(lettre, l, h, 22);
+    const ec = [0, 0, 0];
+    let n = 0;
+    for (let k = 0; k < l * h; k++) if (bord[k] && !coeur[k]) { for (let c = 0; c < 3; c++) ec[c] += d[k * 4 + c] - src[k * 4 + c]; n++; }
+    for (let c = 0; c < 3; c++) ec[c] /= Math.max(1, n);
+    // La distance (en px, jusqu'à 7) de chaque pixel de l'anneau au cœur : le fondu.
+    const dist = new Float32Array(l * h).fill(99);
+    for (let k = 0; k < l * h; k++) if (coeur[k]) dist[k] = 0;
+    for (let r = 1; r <= 7; r++) {
+      const prev = dist.slice();
+      for (let j = 0; j < h; j++) for (let i = 0; i < l; i++) {
+        const k = j * l + i;
+        if (prev[k] < 99) continue;
+        if ((i > 0 && prev[k - 1] === r - 1) || (i < l - 1 && prev[k + 1] === r - 1) || (j > 0 && prev[k - l] === r - 1) || (j < h - 1 && prev[k + l] === r - 1)) dist[k] = r;
+      }
+    }
+    for (let k = 0; k < l * h; k++) {
+      if (dist[k] > 7) continue;
+      const a = 1 - dist[k] / 8;
+      for (let c = 0; c < 3; c++) d[k * 4 + c] = Math.round(a * (src[k * 4 + c] + ec[c]) + (1 - a) * d[k * 4 + c]);
+    }
+    ctx.putImageData(img, x, y);
+    return;
   }
   // Un texte sombre : ses éclats et sa pastille orange (rouge vif, bleu bas) ne sont jamais touchés, même leurs bords.
   const sombre = t[0] + t[1] + t[2] < 300;
@@ -604,7 +640,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     }
     if (z.type === "flou") flouter(ctx, z.box);
     else if (z.type === "calyra") continue;
-    else if (z.masque) effacerMasque(ctx, z.efface ?? z.box, z.masque, z.dans);
+    else if (z.masque) effacerMasque(ctx, z.efface ?? z.box, z.masque, z.dans, z.recopie);
     else if (z.lisse) effacerLisse(ctx, z.efface ?? z.box, z.lisse);
     else if (z.fond) {
       ctx.fillStyle = z.fond;
@@ -622,7 +658,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const base = STYLE[z.type];
-    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras } as const;
+    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras, notes: POLICE.notes, notesGras: POLICE.notesGras, tiktok: POLICE.tiktok } as const;
     // Paytone One seulement pour un titre et Nunito 800 pour un texte (fg-002) ; ses polices serif et Inter partout.
     const nomPolice = z.police === "rond" ? (z.type === "titre" ? POLICE.rond : base.police) : z.police === "noir" ? (z.type === "texte" ? POLICE.texteNoir : base.police) : z.police ? POL[z.police] : z.type === "texte" && z.leger ? POLICE.texteLeger : base.police;
     espacementCourant = z.espacement ?? 0;
@@ -641,7 +677,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     police(ctx, st.police, r.taille);
     const pasL = r.taille * st.pas;
     // La hauteur visible d'une ligne : la capitale (League Gothic 0,74), l'ascendante et la jambe (Great Vibes), Nunito ; mesurée pour Paytone One.
-    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras] as string[];
+    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras, POLICE.notes, POLICE.notesGras, POLICE.tiktok] as string[];
     const capK = mesuree.includes(st.police) ? capitale(ctx, st.police) : z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * capK;
     const vertical = z.vertical ?? "centre";
@@ -701,7 +737,13 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
           ctx.fillStyle = z.accent;
           ctx.strokeStyle = z.accent;
         } else fixe();
+        if (z.ombre) {
+          ctx.shadowColor = "rgba(0,0,0,0.45)";
+          ctx.shadowBlur = r.taille * 0.12;
+          ctx.shadowOffsetY = r.taille * 0.03;
+        }
         ctx.fillText(sg.t, sx, ly);
+        ctx.shadowColor = "transparent";
         // Ses titres sont un peu plus gras que League Gothic : un trait de la même couleur autour de chaque lettre.
         const tr = z.trait ?? (z.type === "titre" && st.police === POLICE.titre ? 0.022 : 0);
         if (tr) {

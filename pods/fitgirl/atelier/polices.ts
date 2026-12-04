@@ -14,6 +14,9 @@
 // Ses slides serif (« Want a rounder booty? », 03/12) : Source Serif 4 Black (ses
 // titres), Source Serif 4 Italic 600 (ses sous-titres), Inter 500 à 700 (ses étiquettes
 // espacées, ses noms d'exercices, ses phrases).
+// Ses posts « notes » (« You will NOT get abs until you understand this », 04/12) :
+// DM Sans 400 et 700 (ses notes iPhone, ses planches d'anatomie), TikTok Sans 600
+// (le texte de sa couverture photo).
 
 import { GlobalFonts } from "@napi-rs/canvas";
 import { join } from "node:path";
@@ -34,6 +37,9 @@ export const POLICE = {
   sans: "FG Inter Medium",
   sansDemi: "FG Inter SemiBold",
   sansGras: "FG Inter Bold",
+  notes: "FG DM Sans",
+  notesGras: "FG DM Sans Bold",
+  tiktok: "FG TikTok Sans SemiBold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -48,3 +54,6 @@ GlobalFonts.registerFromPath(join(DOSSIER, "SourceSerif4-Italic-600.ttf"), POLIC
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-500.ttf"), POLICE.sans);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-600.ttf"), POLICE.sansDemi);
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-700.ttf"), POLICE.sansGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-400.ttf"), POLICE.notes);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-700.ttf"), POLICE.notesGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-600.ttf"), POLICE.tiktok);

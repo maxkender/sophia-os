@@ -1,0 +1,151 @@
+{
+  "id": "rt-036",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "money topics that'll explain the world"
+  },
+  "legendes": {
+    "en": "nobody teaches u how money actually works. these topics do.\n\nhow money began, the big ideas of economics, the psychology of spending, famous booms and crashes, and the economists worth knowing.\n\npick one and look it up before u buy anything this week.\n\nsave this for ur next late-night rabbit hole.\n\n#economics #money #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/pieces-collection.jpg": "641ef2ca-52e9-4665-b587-ed7bc2d1430f",
+    "images/banque/pieces-tableau.jpg": "8a7b2c3b-8bdc-4b93-b09e-2c10ce398349"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions et faits réels d'économie, vérifiés ; rien de politique brûlant (pas de doctrine partisane), pas de conseil d'investissement ni de cryptomonnaie. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : mains sur une collection de pièces (641ef2ca, étiquettes illisibles), pièces d'or dans un tableau ancien (8a7b2c3b), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/pieces-collection.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/pieces-tableau.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.6
+          }
+        }
+      ],
+      "en": {
+        "titre": "money topics that'll\nexplain the world",
+        "sous_titre": "no math required"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Money Began",
+        "sujets": [
+          "Barter",
+          "Cowrie Shells",
+          "Salt as Currency",
+          "The Rai Stones of Yap",
+          "The First Coins of Lydia",
+          "Paper Money in China",
+          "Banknotes",
+          "The Gold Standard",
+          "Central Banks",
+          "Fiat Money",
+          "Credit"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Big Ideas",
+        "sujets": [
+          "Supply and Demand",
+          "The Invisible Hand",
+          "Opportunity Cost",
+          "Inflation",
+          "Compound Interest",
+          "Scarcity",
+          "Comparative Advantage",
+          "Diminishing Returns",
+          "Externalities",
+          "The Tragedy of the Commons",
+          "Game Theory"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Money Psychology",
+        "sujets": [
+          "Loss Aversion",
+          "The Sunk Cost Fallacy",
+          "Anchoring",
+          "Mental Accounting",
+          "The Decoy Effect",
+          "Hedonic Adaptation",
+          "Present Bias",
+          "Herd Behavior",
+          "The Paradox of Choice",
+          "The Endowment Effect"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and the news finally started making sense."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Booms and Crashes",
+        "sujets": [
+          "Tulip Mania",
+          "The South Sea Bubble",
+          "The Medici Bank",
+          "The First Stock Exchange",
+          "The Great Depression",
+          "Hyperinflation",
+          "The Bretton Woods System",
+          "The Dot-Com Bubble",
+          "The 2008 Financial Crisis"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Economists Worth Knowing",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. look it up and notice it the next time u spend money.",
+        "gras": "OR.. keep wondering where ur money goes."
+      }
+    }
+  ]
+}

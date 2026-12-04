@@ -1,0 +1,156 @@
+{
+  "id": "rt-039",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "building styles u'll start noticing"
+  },
+  "legendes": {
+    "en": "once u learn a few building styles, every street turns into a history lesson.\n\nancient styles, medieval to baroque, modern architecture, the architects worth knowing and the details hiding on every facade.\n\npick one and look up next time u walk outside.\n\nsave this for ur next city trip.\n\n#architecture #history #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/voute-etoilee.jpg": "0d887391-4fff-4702-945e-b7f511ad36d1",
+    "images/banque/rosace-facade.jpg": "218c1379-2ea4-4be9-bbc9-7b5d52f8d9e6"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Styles, architectes et éléments réels, vérifiés. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : voûte étoilée d'une cathédrale (0d887391), façade gothique à rosace (218c1379, cadrée en haut, loin du filigrane du coin bas), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/voute-etoilee.jpg",
+          "cadrage": {
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/rosace-facade.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.3
+          }
+        }
+      ],
+      "en": {
+        "titre": "every building style\nu'll start noticing",
+        "sous_titre": "once u know their names"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Styles",
+        "sujets": [
+          "Egyptian Temples",
+          "Ziggurats",
+          "Doric Columns",
+          "Ionic Columns",
+          "Corinthian Columns",
+          "Roman Arches",
+          "Roman Domes",
+          "Persian Iwans",
+          "Stupas",
+          "Mayan Pyramids"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Medieval to Baroque",
+        "sujets": [
+          "Romanesque",
+          "Gothic",
+          "Rib Vaults",
+          "Flying Buttresses",
+          "Rose Windows",
+          "Horseshoe Arches",
+          "Moorish Tilework",
+          "Renaissance Domes",
+          "Baroque Facades",
+          "Rococo Interiors",
+          "Half-Timbering"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Modern Styles",
+        "sujets": [
+          "Neoclassical",
+          "Beaux-Arts",
+          "Art Nouveau",
+          "Art Deco",
+          "Bauhaus",
+          "Modernism",
+          "Brutalism",
+          "Postmodernism",
+          "Deconstructivism",
+          "High-Tech Architecture",
+          "Organic Architecture"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and now i can't walk past a building without reading it."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Architects Worth Knowing",
+        "sujets": [
+          "Imhotep",
+          "Vitruvius",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Ando",
+          "Zaha Hadid"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Details to Spot",
+        "sujets": [
+          "Gargoyles",
+          "Caryatids",
+          "Cornices",
+          "Pediments",
+          "Keystones",
+          "Friezes",
+          "Pilasters",
+          "Balustrades",
+          "Bay Windows",
+          "Dormers",
+          "Mansard Roofs",
+          "Mullions"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. find one example on ur street this week and figure out its style.",
+        "gras": "OR.. keep walking past buildings without seeing them."
+      }
+    }
+  ]
+}

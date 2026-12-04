@@ -1,0 +1,152 @@
+{
+  "id": "rt-038",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "ancient games that people still play"
+  },
+  "legendes": {
+    "en": "people were playing board games 5,000 years ago. some of them are still played today.\n\nancient board games, the history of chess, cards and dice, puzzles and why humans love to play.\n\npick one and look up how it was played.\n\nsave this for ur next game night.\n\n#games #history #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/echiquier-dessus.jpg": "348fc5cc-d0a4-4f23-9340-e3bb5f146305",
+    "images/banque/pion-ombre.jpg": "2ef26f8a-4c1c-4a6c-8587-501ce03c88f6"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Jeux, casse-tête et notions réels, vérifiés ; aucun jeu de marque (Rubik, Monopoly… écartés), rien sur les jeux d'argent. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : pion et ombre du roi (2ef26f8a), échiquier vu de dessus (348fc5cc), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/echiquier-dessus.jpg",
+          "cadrage": {
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/pion-ombre.jpg",
+          "cadrage": {
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "ancient games that\npeople still play",
+        "sous_titre": "plus the oldest puzzles"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Board Games",
+        "sujets": [
+          "Senet",
+          "The Royal Game of Ur",
+          "Mehen",
+          "Go",
+          "Mancala",
+          "Backgammon",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Nine Men's Morris",
+          "Ludus Latrunculorum"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The History of Chess",
+        "sujets": [
+          "Chaturanga",
+          "Shatranj",
+          "Xiangqi",
+          "Shogi",
+          "The Lewis Chessmen",
+          "How the Queen Got Powerful",
+          "The Mechanical Turk",
+          "Chess Notation",
+          "The Immortal Game",
+          "Famous Openings"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it's my favorite game of the day."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Cards and Dice",
+        "sujets": [
+          "Ancient Dice",
+          "Knucklebones",
+          "Dice in Ancient Rome",
+          "The First Playing Cards",
+          "Card Suits Around the World",
+          "The Origins of Tarot Cards",
+          "Mahjong",
+          "Dominoes",
+          "Hanafuda",
+          "Solitaire"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Puzzles",
+        "sujets": [
+          "The Tangram",
+          "Magic Squares",
+          "The Tower of Hanoi",
+          "Mazes and Labyrinths",
+          "The Riddle of the Sphinx",
+          "Jigsaw Puzzles",
+          "Crosswords",
+          "Sudoku",
+          "The Fifteen Puzzle",
+          "Nonograms",
+          "Logic Grid Puzzles"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Why We Play",
+        "sujets": [
+          "Game Theory",
+          "Nash Equilibrium",
+          "Zero-Sum Games",
+          "The Gambler's Fallacy",
+          "Probability",
+          "Pattern Recognition",
+          "Strategic Thinking",
+          "Play in Animals",
+          "Why Kids Play Pretend",
+          "Why Winning Feels So Good"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. learn the rules tonight and teach it to someone this weekend.",
+        "gras": "OR.. keep playing the same three games forever."
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "rt-037",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "fashion history that explains ur closet"
+  },
+  "legendes": {
+    "en": "everything in ur closet has a history, and most of it is weirder than u'd think.\n\nancient clothing, historical garments, fabrics and dyes, textile techniques and the stories behind what we wear today.\n\npick one and look it up before u get dressed tomorrow.\n\nsave this for ur next outfit crisis.\n\n#fashionhistory #history #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/robe-brodee.jpg": "5171ef22-795f-49c3-9177-c9ef1e889c9a",
+    "images/banque/manteau-hermine.jpg": "2942ac7a-03ab-4b95-bfdb-e29a7ad33948"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Vêtements, étoffes et techniques réels, vérifiés ; aucune marque ni créateur cité. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : détail d'une robe brodée dans un tableau ancien (5171ef22), manteau d'hermine peint (2942ac7a), sans visage.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/robe-brodee.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/manteau-hermine.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "fashion history that\nexplains ur closet",
+        "sous_titre": "every outfit has a story"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Clothing",
+        "sujets": [
+          "The Toga",
+          "The Chiton",
+          "Egyptian Linen",
+          "The Tunic",
+          "The Kimono",
+          "The Sari",
+          "The Hanbok",
+          "The Hanfu",
+          "The Qipao",
+          "Kente Cloth",
+          "The Kilt",
+          "The Poncho"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Historical Garments",
+        "sujets": [
+          "The Ruff",
+          "The Corset",
+          "The Farthingale",
+          "The Crinoline",
+          "The Bustle",
+          "The Doublet",
+          "Powdered Wigs",
+          "Chopines",
+          "The Cravat",
+          "The Top Hat",
+          "Ermine Robes"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i didn't learn this from fashion videos. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. history hits different when u're wearing it."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Fabrics and Dyes",
+        "sujets": [
+          "Silk",
+          "Linen",
+          "Wool",
+          "Cotton",
+          "Velvet",
+          "Damask",
+          "Muslin",
+          "Lace",
+          "Tyrian Purple",
+          "Indigo",
+          "Cochineal Red"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Textile Techniques",
+        "sujets": [
+          "Weaving",
+          "Tapestry",
+          "Embroidery",
+          "Brocade",
+          "Batik",
+          "Ikat",
+          "Shibori",
+          "Block Printing",
+          "Lacemaking",
+          "Quilting",
+          "Felting"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Why We Wear It",
+        "sujets": [
+          "The Origin of the Necktie",
+          "Why Jeans Have Rivets",
+          "Why Buttons Sit on Different Sides",
+          "When Heels Were for Men",
+          "The Little Black Dress",
+          "The Invention of the T-Shirt",
+          "The History of Pockets",
+          "The White Wedding Dress",
+          "School Uniforms",
+          "Why Suits Have Lapels"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. look at what u're wearing right now and find out where it came from.",
+        "gras": "OR.. keep getting dressed without knowing why."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o444",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "37ca4bf2-f12f-49b3-9545-a732221562a6",
+  "titre": "comment devenir douée pour les petites conversations #conversation #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [
+    "37ca4bf2-f12f-49b3-9545-a732221562a6"
+  ],
+  "notes": "G2, déclinaison de 37ca4bf2 (« ୨୧ how to master the art of small talk », G1 gagnante, génération 1 en français ; meilleur passage en 4 k vues, r 6,26), en français, 1re déclinaison. Accroche reformulée : « ୨୧ comment devenir douée pour les petites conversations » (glyphe retiré : non affiché par la police). cta C, comme le parent. Conseils neufs. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "7490a2f8",
+      "texte_overlay": "comment devenir douée\npour les petites conversations",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "0c0a5b97",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "779350fc",
+      "texte_overlay": "1. commencer par le lieu\n\n« c'est la première fois que tu viens ici ? »\nsimple et efficace.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "1f299f1f",
+      "texte_overlay": "2. poser des questions ouvertes\n\n« qu'est-ce qui t'amène ? »\nplutôt que « ça va ? ».",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "191f230d",
+      "texte_overlay": "3. rebondir sur un mot\n\nils parlent de voyage ?\n« où rêves-tu d'aller ? »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "3c88b82b",
+      "texte_overlay": "4. accepter les silences\n\nun sourire, une gorgée,\net on repart.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "10febfae",
+      "texte_overlay": "5. finir avec chaleur\n\n« j'ai adoré parler avec toi »\nreste longtemps.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "8fa2694d",
+      "texte_overlay": "garde-la pour ta prochaine soirée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

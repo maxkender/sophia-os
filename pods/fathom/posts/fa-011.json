@@ -12,7 +12,21 @@
   "it": "5 argomenti da approfondire",
   "es-419": "5 temas que vale la pena explorar",
   "fr": "5 sujets dans lesquels se perdre",
-  "es": "5 temas en los que vale la pena perderse"
+  "es": "5 temas en los que vale la pena perderse",
+  "cs": "5 témat, do kterých se vyplatí ponořit",
+  "et": "5 teemat, millesse tasub sukelduda",
+  "fi": "5 kaninkoloa, joihin kannattaa pudota",
+  "hr": "5 tema u koje se isplati zaroniti",
+  "hu": "5 téma, amibe érdemes belemerülni",
+  "lt": "5 temos, į kurias verta pasinerti",
+  "nl": "5 rabbit holes die het waard zijn",
+  "no": "5 kaninhull verdt å falle ned i",
+  "pl": "5 tematów, w które warto się zagłębić",
+  "ro": "5 subiecte în care merită să te afunzi",
+  "sl": "5 tem, v katere se splača potopiti",
+  "sr": "5 tema u koje vredi zaroniti",
+  "sv": "5 ämnen som är värda att gräva ner sig i",
+  "tr": "İçine dalmaya değer 5 konu"
  },
  "legendes": {
   "en": "5 Rabbit Holes Worth Going Down #rabbithole #learnontiktok #curiosity",
@@ -21,13 +35,27 @@
   "it": "5 argomenti da approfondire #imparacontiktok #crescitapersonale #abilità",
   "es-419": "5 temas que vale la pena explorar #aprendeentiktok #desarrollopersonal #habilidades",
   "fr": "5 sujets dans lesquels se perdre #apprendresurtiktok #développementpersonnel #culture",
-  "es": "5 temas en los que vale la pena perderse #aprendeentiktok #desarrollopersonal #cultura"
+  "es": "5 temas en los que vale la pena perderse #aprendeentiktok #desarrollopersonal #cultura",
+  "cs": "5 témat, do kterých se vyplatí ponořit #dovednosti #seberozvoj #vzdělávání",
+  "et": "5 teemat, millesse tasub sukelduda #teadmised #uudishimu #õppimine",
+  "fi": "5 kaninkoloa, joihin kannattaa pudota #tiede #itsensäkehittäminen #oppiminen",
+  "hr": "5 tema u koje se isplati zaroniti #vještine #osobnirazvoj #učenje",
+  "hu": "5 téma, amibe érdemes belemerülni #készségek #önfejlesztés #tanulás",
+  "lt": "5 temos, į kurias verta pasinerti #žinios #smalsumas #mokymasis",
+  "nl": "5 rabbit holes die het waard zijn #skills #zelfontwikkeling #leren",
+  "no": "5 kaninhull verdt å falle ned i #vitenskap #selvutvikling #læring",
+  "pl": "5 tematów, w które warto się zagłębić #umiejętności #rozwójosobisty #nauka",
+  "ro": "5 subiecte în care merită să te afunzi #abilități #dezvoltarepersonală #învățare",
+  "sl": "5 tem, v katere se splača potopiti #veščine #osebnarast #učenje",
+  "sr": "5 tema u koje vredi zaroniti #veštine #ličnirazvoj #učenje",
+  "sv": "5 ämnen som är värda att gräva ner sig i #färdigheter #självutveckling #lärande",
+  "tr": "İçine dalmaya değer 5 konu #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta B. Sophia en carte d'appli à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Son « HOW THE INTERNET PHYSICALLY WORKS » tombe. en, de et pt (Portugal), vidéos natives par langue.",
+ "notes": "cta B. Sophia en carte d'appli à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Son « HOW THE INTERNET PHYSICALLY WORKS » tombe. en, de et pt (Portugal), vidéos natives par langue. 04/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr (couverture, titre et CTA de fa-023) ; vidéos natives sauf, en anglais : et sommeil, puce, monnaie, immunité; fi puce; hr sommeil; hu monnaie; lt puce, monnaie; nl monnaie; no puce; pl monnaie; ro puce; sl sommeil, puce, monnaie; sr monnaie, immunité; sv puce, immunité; tr immunité.",
  "slides": [
   {
    "type": "couverture",
@@ -135,6 +163,171 @@
        "bronze": true
       }
      ]
+    ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "5 TÉMAT",
+       "bronze": true
+      }
+     ],
+     "DO KTERÝCH SE VYPLATÍ",
+     "PONOŘIT"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEEMAT",
+       "bronze": true
+      }
+     ],
+     "MILLESSE TASUB",
+     "SUKELDUDA"
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "5 KANINKOLOA",
+       "bronze": true
+      }
+     ],
+     "JOIHIN KANNATTAA",
+     "PUDOTA"
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMA",
+       "bronze": true
+      }
+     ],
+     "U KOJE SE ISPLATI",
+     "ZARONITI"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "5 TÉMA",
+       "bronze": true
+      }
+     ],
+     "AMIBE ÉRDEMES",
+     "BELEMERÜLNI"
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMOS",
+       "bronze": true
+      }
+     ],
+     "Į KURIAS VERTA PASINERTI"
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "5 RABBIT HOLES",
+       "bronze": true
+      }
+     ],
+     "DIE HET",
+     "WAARD ZIJN"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "5 KANINHULL",
+       "bronze": true
+      }
+     ],
+     "VERDT Å FALLE NED I"
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMATÓW",
+       "bronze": true
+      }
+     ],
+     "W KTÓRE WARTO",
+     "SIĘ ZAGŁĘBIĆ"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "5 SUBIECTE",
+       "bronze": true
+      }
+     ],
+     "ÎN CARE MERITĂ",
+     "SĂ TE AFUNZI"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEM",
+       "bronze": true
+      }
+     ],
+     "V KATERE SE SPLAČA",
+     "POTOPITI"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMA",
+       "bronze": true
+      }
+     ],
+     "U KOJE VREDI",
+     "ZARONITI"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "5 ÄMNEN",
+       "bronze": true
+      }
+     ],
+     "SOM ÄR VÄRDA ATT",
+     "GRÄVA NER SIG I"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "5 KONU",
+       "bronze": true
+      }
+     ],
+     "İÇİNE DALMAYA DEĞER"
     ]
    }
   },
@@ -244,6 +437,216 @@
      "duree": "3:15",
      "avatar": "https://yt3.ggpht.com/nehTFfi2o1UAld9fmPEbhuut8yTBNFsFUENdRm_eGGRA0kbnodhcBb5PwjfaCKaZdtU8W3OxjU0=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "CO SE DĚJE,",
+     "KDYŽ SPÍME"
+    ],
+    "video": {
+     "id": "FiKyjCguLm8",
+     "titre": "Proč Spíme? Co se děje v mozku během spánku a jak spánek ovlivňuje Zdraví, Paměť a Emoce?",
+     "chaine": "WebMaxi CZ",
+     "vues": "5,9 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "13:49",
+     "avatar": "https://yt3.ggpht.com/y2V9hWIXBSYTH0Tzsju16wjbg_Z15h93IM9_WbDT3rd7T4Vec0WQHYW9N4mqf1Af7b_RQxUduA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MIS JUHTUB,",
+     "KUI ME MAGAME"
+    ],
+    "video": {
+     "id": "eTgNgGO_bLs",
+     "titre": "What happens when we sleep?",
+     "chaine": "The Economist",
+     "vues": "10 mln vaatamist",
+     "date": "7 aasta eest",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/pBw3GOKlTYBarIE0qE5-cNoIHMNbPGsER61kuJC5MSI6HzqV16fcaQZQlUSxlJMUFi0_-S9VAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MITÄ TAPAHTUU,",
+     "KUN NUKUMME"
+    ],
+    "video": {
+     "id": "i_-SRVE6GzE",
+     "titre": "Mitä kehossa tapahtuu unen aikana?",
+     "chaine": "Opetushallitus – Utbildningsstyrelsen",
+     "vues": "4 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "3.57",
+     "avatar": "https://yt3.ggpht.com/FFsDAZUHTPTrHNaRai2oYFaHMWEDxl9uHqdnznCMC574rwIYVCmpl76MDAWXleRmlEQBHvCnKQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ŠTO SE DOGAĐA",
+     "DOK SPAVAMO"
+    ],
+    "video": {
+     "id": "eTgNgGO_bLs",
+     "titre": "What happens when we sleep?",
+     "chaine": "The Economist",
+     "vues": "10 mil. pregleda",
+     "date": "prije 7 godina",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/pBw3GOKlTYBarIE0qE5-cNoIHMNbPGsER61kuJC5MSI6HzqV16fcaQZQlUSxlJMUFi0_-S9VAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MI TÖRTÉNIK",
+     "ALVÁS KÖZBEN"
+    ],
+    "video": {
+     "id": "HNVUDpphs_0",
+     "titre": "MIÉRT? Fontos az alvás? Mi történik alvás közben?",
+     "chaine": "MIértek",
+     "vues": "1,4 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/NUYsd97hH2fypWIHA69eWUagMmXTUVXY423t2BU-_HEPktw3rQqvPAZxovKacxddJyZC8_ks=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAS VYKSTA,",
+     "KAI MIEGAME"
+    ],
+    "video": {
+     "id": "7Quc6rGRDes",
+     "titre": "Kas vyksta, kai miegame?",
+     "chaine": "Mokslo sriuba",
+     "vues": "3,8 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "18:00",
+     "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "WAT ER GEBEURT",
+     "ALS WE SLAPEN"
+    ],
+    "video": {
+     "id": "Ab_A9jSYWqU",
+     "titre": "Wat gebeurt er als we slapen?",
+     "chaine": "University of Groningen",
+     "vues": "2,5K weergaven",
+     "date": "17 jaar geleden",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kUMp6i5nTN1VTQRokAAJDcc-Wpg0Ed8Z7-ZLEDPU5S9us=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVA SOM SKJER",
+     "NÅR VI SOVER"
+    ],
+    "video": {
+     "id": "RPyM5qtgHAM",
+     "titre": "Hva Skjer i Hjernen Vår Når Vi Sover?",
+     "chaine": "WWU Klipp",
+     "vues": "315 avspillinger",
+     "date": "for 4 år siden",
+     "duree": "21:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m1mfR0LWhRxE9r4HNbZTDgBOCTA0ybjs4qC565Xj7aWg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "CO SIĘ DZIEJE,",
+     "GDY ŚPIMY"
+    ],
+    "video": {
+     "id": "ThbFmhzWMcg",
+     "titre": "CO SIĘ DZIEJE PODCZAS SNU?",
+     "chaine": "Kolega Ignacy",
+     "vues": "366 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "11:04",
+     "avatar": "https://yt3.ggpht.com/VGsxrMPJqemhopIhfadtWM3KEl3pAAkMHtzSb8DQDDyaygAhaKqGnp4Okd1HYIQlOziMJ0QaHNs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CE SE ÎNTÂMPLĂ",
+     "CÂND DORMIM"
+    ],
+    "video": {
+     "id": "Hv7sr7DmRcM",
+     "titre": "Ce Se Întâmplă Cu Tine Noaptea",
+     "chaine": "Zaiafet",
+     "vues": "232 K de vizionări",
+     "date": "acum 7 ani",
+     "duree": "17:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nT5M26_8AN9GZyCJxONHYqfli5Rm32zy9ppy-niD4OiA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAJ SE ZGODI,",
+     "KO SPIMO"
+    ],
+    "video": {
+     "id": "eTgNgGO_bLs",
+     "titre": "What happens when we sleep?",
+     "chaine": "The Economist",
+     "vues": "10 mio. ogledov",
+     "date": "pred 7 leti",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/pBw3GOKlTYBarIE0qE5-cNoIHMNbPGsER61kuJC5MSI6HzqV16fcaQZQlUSxlJMUFi0_-S9VAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ŠTA SE DEŠAVA",
+     "DOK SPAVAMO"
+    ],
+    "video": {
+     "id": "JoRNsTY2ho8",
+     "titre": "Šta Se Dešava Kada Spavamo?",
+     "chaine": "Svet tajni",
+     "vues": "19 hilj. pregleda",
+     "date": "pre 1 mesec",
+     "duree": "9.08",
+     "avatar": "https://yt3.ggpht.com/BCMsJzlC1rSDXPrulekudoOtQEMNcKLEH0brVdqGsCLVdt0BuPDtxgnVcd1xFqagKN_B0IeifeY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VAD SOM HÄNDER",
+     "NÄR VI SOVER"
+    ],
+    "video": {
+     "id": "YHfG0CswGyE",
+     "titre": "Vad Händer när vi Sover & Varför är det så Viktigt? - Ulf Ellervik",
+     "chaine": "Alexander Pärleros",
+     "vues": "16 220 visningar",
+     "date": "för 2 år sen",
+     "duree": "56:22",
+     "avatar": "https://yt3.ggpht.com/ocmvBedLHa1vCci3C-wWIARKT__m0ngmTGXSsLlrXGLBLK14JN44V9wH5gQf61PT_dUgoNA0qw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "UYURKEN",
+     "NE OLUYOR?"
+    ],
+    "video": {
+     "id": "yH2V5P8fJMI",
+     "titre": "Uyku: Neden Uyuyoruz? Günde Kaç Saat ve Kaç Defa Uyumalıyız?",
+     "chaine": "Evrim Ağacı",
+     "vues": "5,7 Mn görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "21:16",
+     "avatar": "https://yt3.ggpht.com/yy48QgMLjlpIqzRqWM-ecSuL6g8KggV2pi8YS7wNzkugZHH_-eNNxJ5-BenWWYp-K8gUliIpwVo=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -352,6 +755,216 @@
      "duree": "11:16",
      "avatar": "https://yt3.ggpht.com/BgN5-NAi7VNVZHjf_ZAJQtvSg4FVsCaxUUa4aFIRFnAze4mIYws8yzkT8GKCB0puVfNECHDc2g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "JAK SE VYRÁBÍ",
+     "POČÍTAČOVÝ ČIP"
+    ],
+    "video": {
+     "id": "HpnN2R1BC7k",
+     "titre": "Jak Se Vyrábí Čip? Od Písku až na obchodní pulty │Zajímavosti o čipech 2│",
+     "chaine": "Farky",
+     "vues": "104 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "13:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mEPfVQ0UT3Nyp-2Vr9kaBRp35q4vyHFsK1bdJ-12kw3lg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KUIDAS VALMIB",
+     "ARVUTIKIIP"
+    ],
+    "video": {
+     "id": "IkRXpFIRUl4",
+     "titre": "How are microchips made? - George Zaidan and Sajan Saini",
+     "chaine": "TED-Ed",
+     "vues": "1,1 mln vaatamist",
+     "date": "1 aasta eest",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MITEN MIKROSIRU",
+     "VALMISTETAAN"
+    ],
+    "video": {
+     "id": "IkRXpFIRUl4",
+     "titre": "How are microchips made? - George Zaidan and Sajan Saini",
+     "chaine": "TED-Ed",
+     "vues": "1,1 milj. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "5.29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "KAKO SE",
+     "PROIZVODI ČIP"
+    ],
+    "video": {
+     "id": "14-IycvI_Hg",
+     "titre": "Čipovi - najvažniji industrijski proizvod današnjice",
+     "chaine": "Codex Militaria",
+     "vues": "14 tis. pregleda",
+     "date": "prije 1 godinu",
+     "duree": "27:04",
+     "avatar": "https://yt3.ggpht.com/jxe45afMJfXzorUvLHLTdgFQc3Nd-05BaztPxadR6tY9uzw3989qAUYKh39Fq8qvMfzIFYhvgw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "HOGYAN KÉSZÜL",
+     "EGY CHIP"
+    ],
+    "video": {
+     "id": "SHZ-w3sFrsE",
+     "titre": "Hogyan készült? A processzor.",
+     "chaine": "kotsip",
+     "vues": "114 E megtekintés",
+     "date": "17 évvel ezelőtt",
+     "duree": "5:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lg-lrW3AfsRH-zi_z8QLYhTT02yUl-1zMTwOIpLvU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAIP GAMINAMAS",
+     "KOMPIUTERIO LUSTAS"
+    ],
+    "video": {
+     "id": "IkRXpFIRUl4",
+     "titre": "How are microchips made? - George Zaidan and Sajan Saini",
+     "chaine": "TED-Ed",
+     "vues": "1,1 mln. peržiūrų",
+     "date": "prieš 1 metus",
+     "duree": "05:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "HOE EEN COMPUTER-",
+     "CHIP WORDT GEMAAKT"
+    ],
+    "video": {
+     "id": "Linky8HfEr4",
+     "titre": "Van zand tot smartphone: zo worden chips gemaakt!",
+     "chaine": "tweakers",
+     "vues": "16K weergaven",
+     "date": "1 jaar geleden",
+     "duree": "7:51",
+     "avatar": "https://yt3.ggpht.com/RurV3hpoA2NDn3PdTgrZoyO4xKnR5rwJuAK3l9s_w7zuPBpSP_z491YKtAefz73Yn-6NOC4OzA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORDAN EN",
+     "DATABRIKKE LAGES"
+    ],
+    "video": {
+     "id": "IkRXpFIRUl4",
+     "titre": "How are microchips made? - George Zaidan and Sajan Saini",
+     "chaine": "TED-Ed",
+     "vues": "1,1 mill. avspillinger",
+     "date": "for 1 år siden",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "JAK POWSTAJE",
+     "CHIP KOMPUTEROWY"
+    ],
+    "video": {
+     "id": "N8Wmyi8rGt0",
+     "titre": "Jak Powstają Chipy? Produkcja Półprzewodników, Tranzystory, Fotolitografia i Wafery Krzemowe!",
+     "chaine": "WebMaxi PL",
+     "vues": "35 tys. wyświetleń",
+     "date": "10 mies. temu",
+     "duree": "15:18",
+     "avatar": "https://yt3.ggpht.com/2aUjmN_l-rBGaR7I2WE3irdByiqeYKIO_wwOc6lcKVZ8qDDFgM7LpN1ESBB0XQn2H85hcAOK=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CUM SE FACE",
+     "UN CIP"
+    ],
+    "video": {
+     "id": "IkRXpFIRUl4",
+     "titre": "How are microchips made? - George Zaidan and Sajan Saini",
+     "chaine": "TED-Ed",
+     "vues": "1,1 mil. de vizionări",
+     "date": "acum 1 an",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAKO NASTANE",
+     "RAČUNALNIŠKI ČIP"
+    ],
+    "video": {
+     "id": "IkRXpFIRUl4",
+     "titre": "How are microchips made? - George Zaidan and Sajan Saini",
+     "chaine": "TED-Ed",
+     "vues": "1,1 mio. ogledov",
+     "date": "pred 1 l.",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO SE PRAVI",
+     "KOMPJUTERSKI ČIP"
+    ],
+    "video": {
+     "id": "14-IycvI_Hg",
+     "titre": "Čipovi - najvažniji industrijski proizvod današnjice",
+     "chaine": "Codex Militaria",
+     "vues": "14 hilj. pregleda",
+     "date": "pre 1 godinu",
+     "duree": "27.04",
+     "avatar": "https://yt3.ggpht.com/jxe45afMJfXzorUvLHLTdgFQc3Nd-05BaztPxadR6tY9uzw3989qAUYKh39Fq8qvMfzIFYhvgw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "HUR ETT DATOR-",
+     "CHIP TILLVERKAS"
+    ],
+    "video": {
+     "id": "IkRXpFIRUl4",
+     "titre": "How are microchips made? - George Zaidan and Sajan Saini",
+     "chaine": "TED-Ed",
+     "vues": "1,1 mn visningar",
+     "date": "för 1 år sen",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "BİLGİSAYAR ÇİPİ",
+     "NASIL ÜRETİLİR?"
+    ],
+    "video": {
+     "id": "d-faWKL-aiw",
+     "titre": "Mikroçip Nasıl Üretilir?",
+     "chaine": "Ayhan Tarakcı",
+     "vues": "98 B görüntüleme",
+     "date": "10 ay önce",
+     "duree": "11:27",
+     "avatar": "https://yt3.ggpht.com/JH_1w2XaCuYRB6oTD3m1dAdtJHrEnyEZEcFt_jjqzt6HzL3MBs4uyLTdjmFk6_njvy12hRqBz8k=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -445,6 +1058,188 @@
      "texte": [
       "5 minutos al día",
       "para saber un poco de todo."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "NOVÉ TÉMA",
+     "KAŽDÝ DEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut denně",
+      "a víš trochu o všem."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "UUS TEEMA",
+     "IGA PÄEV"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutit päevas,",
+      "et teada natuke kõigest."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "UUSI KANINKOLO",
+     "JOKA PÄIVÄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuuttia päivässä",
+      "tietääksesi vähän kaikesta."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "NOVA TEMA",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "ÚJ TÉMA",
+     "MINDEN NAP"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "napi 5 perc,",
+      "hogy mindenről tudj egy kicsit."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "NAUJA TEMA",
+     "KASDIEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutės per dieną,",
+      "kad žinotum po truputį apie viską."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "ELKE DAG EEN",
+     "NIEUW ONDERWERP"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuten per dag",
+      "om van alles iets te weten."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "ET NYTT KANINHULL",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "NOWY TEMAT",
+     "CODZIENNIE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut dziennie,",
+      "by wiedzieć trochę o wszystkim."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "UN SUBIECT NOU",
+     "ÎN FIECARE ZI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minute pe zi",
+      "ca să știi câte puțin din toate."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "NOVA TEMA",
+     "VSAK DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut na dan",
+      "da veš malo o vsem."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NOVA TEMA",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "ETT NYTT ÄMNE",
+     "VARJE DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuter om dagen",
+      "för att kunna lite om allt."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "HER GÜN",
+     "YENİ BİR KONU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "günde 5 dakika,",
+      "her şeyden biraz bilmek için."
      ]
     }
    }
@@ -555,6 +1350,216 @@
      "duree": "8:17",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l89oG9s6YKY6P_THqW4Z6MXqCnf87sfRnDWrvOqPOyCA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "JAK DOOPRAVDY",
+     "VZNIKAJÍ PENÍZE"
+    ],
+    "video": {
+     "id": "S-dqaxSTZKQ",
+     "titre": "Jak vznikají peníze v ekonomice",
+     "chaine": "Česká národní banka",
+     "vues": "17 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/Br2eZuDjoqqToFjdaDXWADjgHOqOoLD45_qaD5Z-5TD26AWyC80YjQVDwkYgNwfjoDleRelG=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KUIDAS RAHA",
+     "TEGELIKULT TEKIB"
+    ],
+    "video": {
+     "id": "mzoX7zEZ6h4",
+     "titre": "How is Money Created? – Everything You Need to Know",
+     "chaine": "ColdFusion",
+     "vues": "5,8 mln vaatamist",
+     "date": "6 aasta eest",
+     "duree": "29:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MITEN RAHA",
+     "OIKEASTI SYNTYY"
+    ],
+    "video": {
+     "id": "PfVwuPTbP9E",
+     "titre": "Asiat, joita et tiennyt rahasta: näin raha syntyy tyhjästä",
+     "chaine": "Asiat, jotka sinun tulisi tietää",
+     "vues": "172 katselukertaa",
+     "date": "8 kuukautta sitten",
+     "duree": "8.02",
+     "avatar": "https://yt3.ggpht.com/d7Yd0hBprnSXMMFTiprjICVn87NSzdgU7_I2lRK7DLKapaGBQxT-orEITKQitGH6hHO3nMSyeQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "KAKO NOVAC",
+     "ZAPRAVO NASTAJE"
+    ],
+    "video": {
+     "id": "F_6c_mpZ0rE",
+     "titre": "Kako nastaje novac",
+     "chaine": "Robertina Rimay",
+     "vues": "7,6 tis. pregleda",
+     "date": "prije 10 godina",
+     "duree": "5:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nLEqf_1JNqoEDnGZGg4bwQRza40ldOf9DSmH-G7Bx2Iw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "HOGYAN SZÜLETIK",
+     "VALÓJÁBAN A PÉNZ"
+    ],
+    "video": {
+     "id": "mzoX7zEZ6h4",
+     "titre": "How is Money Created? – Everything You Need to Know",
+     "chaine": "ColdFusion",
+     "vues": "5,8 M megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "29:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAIP IŠ TIKRŲJŲ",
+     "ATSIRANDA PINIGAI"
+    ],
+    "video": {
+     "id": "mzoX7zEZ6h4",
+     "titre": "How is Money Created? – Everything You Need to Know",
+     "chaine": "ColdFusion",
+     "vues": "5,8 mln. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "29:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "HOE GELD",
+     "ECHT ONTSTAAT"
+    ],
+    "video": {
+     "id": "mzoX7zEZ6h4",
+     "titre": "How is Money Created? – Everything You Need to Know",
+     "chaine": "ColdFusion",
+     "vues": "5,8 mln. weergaven",
+     "date": "6 jaar geleden",
+     "duree": "29:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORDAN PENGER",
+     "EGENTLIG SKAPES"
+    ],
+    "video": {
+     "id": "QcdPg969njY",
+     "titre": "Hvordan skapes penger ?",
+     "chaine": "Lasse Meholm",
+     "vues": "661 avspillinger",
+     "date": "for 9 år siden",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mnq472atQ7Mzvfj-rHYZRrMWXEi2wR-n6dHQn18NNuJMM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "JAK NAPRAWDĘ",
+     "POWSTAJĄ PIENIĄDZE"
+    ],
+    "video": {
+     "id": "mzoX7zEZ6h4",
+     "titre": "How is Money Created? – Everything You Need to Know",
+     "chaine": "ColdFusion",
+     "vues": "5,8 mln wyświetleń",
+     "date": "6 lat temu",
+     "duree": "29:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CUM SE CREEAZĂ",
+     "DE FAPT BANII"
+    ],
+    "video": {
+     "id": "v4nWbFeguCg",
+     "titre": "„Cum creează băncile bani din nimic”",
+     "chaine": "Cyp Edge",
+     "vues": "5,6 K de vizionări",
+     "date": "acum 7 luni",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/yfwULVR9_AfzAAo3PMYHvTzotceujh5cXmEvcwhAiVL2r_-98_3aU4QJQxgKQMvVgBEwH9kQ4Wc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAKO V RESNICI",
+     "NASTANE DENAR"
+    ],
+    "video": {
+     "id": "mzoX7zEZ6h4",
+     "titre": "How is Money Created? – Everything You Need to Know",
+     "chaine": "ColdFusion",
+     "vues": "5,8 mio. ogledov",
+     "date": "pred 6 leti",
+     "duree": "29:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO NOVAC",
+     "ZAPRAVO NASTAJE"
+    ],
+    "video": {
+     "id": "mzoX7zEZ6h4",
+     "titre": "How is Money Created? – Everything You Need to Know",
+     "chaine": "ColdFusion",
+     "vues": "5,8 mil. pregleda",
+     "date": "pre 6 godina",
+     "duree": "29.56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "HUR PENGAR",
+     "EGENTLIGEN SKAPAS"
+    ],
+    "video": {
+     "id": "5dHHsf2KCak",
+     "titre": "Hur skapas pengar?",
+     "chaine": "Sveriges riksbank",
+     "vues": "11 331 visningar",
+     "date": "för 4 år sen",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/i9x8UlwCL7PpHCgxYD1vE87kl1V7nHwnMzitKEu9W54wXizA8ZrdlEikRSOL7iNqlBC2f4sSA68=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "PARA ASLINDA",
+     "NASIL YARATILIR?"
+    ],
+    "video": {
+     "id": "00F6GE2w_00",
+     "titre": "Para Nasıl Yaratılır?",
+     "chaine": "Gürkanzone",
+     "vues": "29 B görüntüleme",
+     "date": "5 ay önce",
+     "duree": "13:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9VOd9qs4j3inBNAC-wzUAQwpGVbm2jAaApqBJTBIZFUQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -662,6 +1667,216 @@
      "date": "hace 2 años",
      "duree": "9:53",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "JAK FUNGUJE",
+     "IMUNITNÍ SYSTÉM"
+    ],
+    "video": {
+     "id": "9kQ8rFWnhh8",
+     "titre": "Jak funguje naše imunita – NEZkreslená věda I",
+     "chaine": "Otevřená věda",
+     "vues": "312 tis. zhlédnutí",
+     "date": "před 12 lety",
+     "duree": "9:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kkBqW7uAONvhqfe-SlW7Jn9L1YgmBytSmhMHkhjlllzDM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KUIDAS TÖÖTAB",
+     "IMMUUNSÜSTEEM"
+    ],
+    "video": {
+     "id": "lXfEK8G8CUI",
+     "titre": "How The Immune System ACTUALLY Works – IMMUNE",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "26 mln vaatamist",
+     "date": "5 aasta eest",
+     "duree": "10:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MITEN IMMUUNI-",
+     "JÄRJESTELMÄ TOIMII"
+    ],
+    "video": {
+     "id": "0XtRJyJDPeA",
+     "titre": "Kuinka keho pitää sinut elossa - immuunijärjestelmä ja syöpä",
+     "chaine": "Biologiikka",
+     "vues": "12 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "17.27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n7hrX4684Nvd_rtSpaHkJbedky47QTTXTWHBYxqDJjWw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "KAKO RADI",
+     "IMUNOSNI SUSTAV"
+    ],
+    "video": {
+     "id": "TMVbGRly6k8",
+     "titre": "Biologija 7. r OŠ - Imunosni sustav čovjeka",
+     "chaine": "Škola za život",
+     "vues": "8,9 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "13:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nEF5nk6QQ7zgUCtAeAalFh1DgzeriGL8Fr42EIB1Pcrw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "HOGYAN MŰKÖDIK",
+     "AZ IMMUNRENDSZER"
+    ],
+    "video": {
+     "id": "3EDFvOIA3lY",
+     "titre": "KliniKaland: Immunrendszer – Hogyan védekezik a szervezetünk a kórokozók ellen?",
+     "chaine": "Semmelweis Egyetem",
+     "vues": "54 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "6:43",
+     "avatar": "https://yt3.ggpht.com/zNwtFLW86GUJt_n3c2z4GsS0o68zWH6M4phjo9ENJ_gk6_Bh3u_FlaUMB8uea7HXQYEQT97OQQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAIP VEIKIA",
+     "IMUNINĖ SISTEMA"
+    ],
+    "video": {
+     "id": "I6ZODd01CWk",
+     "titre": "Kas yra imuninė sistema?",
+     "chaine": "Mitybos Inžinerija",
+     "vues": "2,3 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "08:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZYxy2VFYucvnjadqF2CdfoHJIFuN2urOi3Ft87RyVCR0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "HOE JE IMMUUN-",
+     "SYSTEEM WERKT"
+    ],
+    "video": {
+     "id": "n9V2vB4KpkY",
+     "titre": "Hoe werkt je immuunsysteem?",
+     "chaine": "Clipphanger",
+     "vues": "36K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "1:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxxIwZDguWdNA0eOuAKrxr9WaAPS2CdDh77Sm868TP9A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORDAN IMMUN-",
+     "FORSVARET VIRKER"
+    ],
+    "video": {
+     "id": "XFjVfELyrKo",
+     "titre": "Immunsystemet: Tillært immunforsvar og immunitet enkelt forklart",
+     "chaine": "Helsefordeler - Vitenskapen bak Naturlig Helse",
+     "vues": "25k avspillinger",
+     "date": "for 14 år siden",
+     "duree": "3:56",
+     "avatar": "https://yt3.ggpht.com/C-FSYyePlxghsfcj9MZMkTkECPiu40W4ADZYgeUw1XWGk3nVv7NtQ54NWU4sBMjtSi9ysnvqVA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "JAK DZIAŁA UKŁAD",
+     "ODPORNOŚCIOWY"
+    ],
+    "video": {
+     "id": "38wp7fA0ths",
+     "titre": "Układ odpornościowy czyli immunologiczny. Rodzaje odporności i dlaczego powinniśmy być mu wdzięczni!",
+     "chaine": "OdwróconaLekcja",
+     "vues": "247 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "10:08",
+     "avatar": "https://yt3.ggpht.com/INYKi90MagIFq4wpixrf1Pk3NqFI1ucV-FDK461qeTOmLXkAKZFfabCdmsEJ8pSit6usTlq0fQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CUM FUNCȚIONEAZĂ",
+     "SISTEMUL IMUNITAR"
+    ],
+    "video": {
+     "id": "llIuXDRPYow",
+     "titre": "Cum funcționează sistemul imunitar?",
+     "chaine": "Anastasios Medical",
+     "vues": "1,5 K de vizionări",
+     "date": "acum 4 ani",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/QPva-8KgiUZMSvuNr5EJhzev_jpgGh3eOMNbQDPetDcMNL6mfk4tcouPDdV5OEn37BPH5OqORps=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAKO DELUJE",
+     "IMUNSKI SISTEM"
+    ],
+    "video": {
+     "id": "TcrHB1ZhNYg",
+     "titre": "Infodrom: KAJ JE IMUNSKI SISTEM",
+     "chaine": "TVInfodrom",
+     "vues": "4,7 tis. ogledov",
+     "date": "pred 6 leti",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/9GGXR9O9nX2Jb9Yl7WTWGL-Y-oAz_6Dd0XnfhGIxDyOcbQUjToBeBjsoPjVwN9tax6dNETPw8RE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO RADI",
+     "IMUNI SISTEM"
+    ],
+    "video": {
+     "id": "lXfEK8G8CUI",
+     "titre": "How The Immune System ACTUALLY Works – IMMUNE",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "26 mil. pregleda",
+     "date": "pre 5 godina",
+     "duree": "10.48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "HUR IMMUN-",
+     "FÖRSVARET FUNGERAR"
+    ],
+    "video": {
+     "id": "lXfEK8G8CUI",
+     "titre": "How The Immune System ACTUALLY Works – IMMUNE",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "26 mn visningar",
+     "date": "för 5 år sen",
+     "duree": "10:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "BAĞIŞIKLIK SİSTEMİ",
+     "NASIL ÇALIŞIR?"
+    ],
+    "video": {
+     "id": "lXfEK8G8CUI",
+     "titre": "Bağışıklık Sistemi ASLINDA Nasıl İşler? – Immune (Bağışık)",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "26 Mn görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "10:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -1,3 +1,4 @@
+import { NOM_PLATEFORME, plateformeDuCanal } from "@/features/ruul/canal";
 import * as React from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
@@ -77,7 +78,7 @@ function Ligne({ l, choix, onChange }: { l: LigneRattrapage; choix: ChoixRattrap
     <TRow data-compte={l.compte_id}>
       <TCell>
         <div className="font-medium">{l.nom ?? "?"}</div>
-        <div className="text-xs text-muted-foreground">@{l.handle ?? "?"} · {l.canal_paie === "ruul" ? "Ruul" : "Upwork"}</div>
+        <div className="text-xs text-muted-foreground">@{l.handle ?? "?"} · {NOM_PLATEFORME[plateformeDuCanal(l.canal_paie)]}</div>
       </TCell>
       <TCell className="text-xs">
         {l.regle ? LIBELLE_REGLE[l.regle] ?? l.regle : "choisi à la main"}

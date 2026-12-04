@@ -23,6 +23,8 @@ const PAR_CATEGORIE: Record<string, Responsable> = {
   paiement: "pay_bot", paie: "pay_bot", milestone: "pay_bot", bonus: "pay_bot", parrainage: "pay_bot",
   // Ruul : invitation, email, identité
   ruul: "ruul_bot", invitation_ruul: "ruul_bot", email_ruul: "ruul_bot", identite: "ruul_bot",
+  // 03/12 : Mellow (invitation, numéro fiscal, carte, vérification) : le même bot que Ruul (plateforme de paie).
+  mellow: "ruul_bot", invitation_mellow: "ruul_bot",
   // technique
   bug: "os_tickets", technique: "os_tickets",
   // fraude, litige
@@ -42,10 +44,13 @@ export function botResponsable(o: {
   aPoste?: boolean | null;
   /** Une demande Ruul (canal de paie) : un « compte » parle alors de Ruul. */
   ruul?: boolean | null;
+  /** 03/12 : une demande Mellow (canal de paie) : un « compte » parle alors de Mellow. */
+  mellow?: boolean | null;
 }): Responsable {
   if (o.niveau === "max" || (o.risques ?? []).some((r) => RISQUES_MAX.has(r))) return "max";
   const c = (o.categorie ?? "").trim().toLowerCase();
-  if (c === "compte" && o.ruul) return "ruul_bot";
+  if (c === "compte" && (o.ruul || o.mellow)) return "ruul_bot";
+  if (c.startsWith("mellow_")) return "ruul_bot";
   const r = PAR_CATEGORIE[c];
   if (r) return r;
   return o.aPoste ? "control_bot" : "new_cohort_bot";

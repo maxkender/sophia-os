@@ -7,17 +7,19 @@
  },
  "titre": {
   "en": "How To Step Outside Of Your Comfort Zone",
-  "de": "Wie du deine Komfortzone verlässt"
+  "de": "Wie du deine Komfortzone verlässt",
+  "pt-BR": "Como sair da sua zona de conforto"
  },
  "legendes": {
   "en": "How To Step Outside Of Your Comfort Zone #comfortzone #selfimprovement #learnontiktok",
-  "de": "Wie du deine Komfortzone verlässt #komfortzone #selbstverbesserung #lernenmittiktok"
+  "de": "Wie du deine Komfortzone verlässt #komfortzone #selbstverbesserung #lernenmittiktok",
+  "pt-BR": "Como sair da sua zona de conforto #zonadeconforto #autodesenvolvimento #aprendanotiktok"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7435207007541480224"
  },
- "notes": "remplace fa-008 (carte UnSwipe retirée). L'étape 2 « STOP DOOMSCROLLING » redevient une étape normale avec sa vraie vidéo YouTube native ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré dans les langues où le label a un compte (en, de).",
+ "notes": "remplace fa-008 (carte UnSwipe retirée). L'étape 2 « STOP DOOMSCROLLING » redevient une étape normale avec sa vraie vidéo YouTube native ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré dans les langues où le label a un compte (en, de). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
  "slides": [
   {
    "type": "couverture",
@@ -44,6 +46,23 @@
      ],
      "KOMFORTZONE",
      "VERLÄSST"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "COMO SAIR",
+       "bronze": true
+      }
+     ],
+     "DA SUA",
+     [
+      {
+       "t": "ZONA DE CONFORTO",
+       "bronze": true
+      }
+     ]
     ]
    }
   },
@@ -75,6 +94,21 @@
      "date": "vor 1 Jahr",
      "duree": "4:52",
      "avatar": "https://yt3.ggpht.com/tcG4x42OIRF-cI7KSZRCigHnQJY3ZhoFkkkV6leq_ASxmxGWGVcHQF-kMGBmq0pXM6qulhO5DA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "CONVERSE COM",
+     "ESTRANHOS"
+    ],
+    "video": {
+     "id": "STyvk8paWgo",
+     "titre": "COMO COMEÇAR UMA CONVERSA COM QUALQUER PESSOA",
+     "chaine": "Fe Alves",
+     "vues": "126 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "30:18",
+     "avatar": "https://yt3.ggpht.com/dt69n0mG9uvraal_jn52X0uCNcQST3Udkbfth3QyNSkPC75NTOtNxFIPIdwR4ZrtLBeKfpYaQA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -108,6 +142,21 @@
      "duree": "11:38",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lslzPhC1Mi2zV0rzu-6XhXhGTI2I7XFui1fs3z2TD_ug=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "PARE DE ROLAR",
+     "O FEED"
+    ],
+    "video": {
+     "id": "BV4GBmIQlYA",
+     "titre": "Cansado de rolar o feed sem parar? Tente isso",
+     "chaine": "Matheus Menucci",
+     "vues": "103 mil visualizações",
+     "date": "há 10 meses",
+     "duree": "8:34",
+     "avatar": "https://yt3.ggpht.com/70ZPupeNBy6oFWokZPzOhL5IZQ3xLaSt6pudXwkRsW9Ovel2JSDN0zeji0FII0fVYALjz3OKQbI=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -139,6 +188,20 @@
      "duree": "4:26",
      "avatar": "https://yt3.ggpht.com/cJ4iH2q69T5Lp5P6CNWdCCvrKRl58BV3tHclsfsJ25b0fMsjiz8F5edkWCkpGCWdjg1WgQcE=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "VIAJE SOZINHO"
+    ],
+    "video": {
+     "id": "wvoc6CeKvwg",
+     "titre": "COMO PLANEJAR SUA PRIMEIRA VIAGEM SOZINHA DO ZERO! (passo a passo, dicas, como economizar) pt. 1",
+     "chaine": "Mika Serur",
+     "vues": "83 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "28:03",
+     "avatar": "https://yt3.ggpht.com/kaaafOyPViY7fESHMAn9_fEiSzCMBbaLZXyk3D6gQVIiJa0E3S_NXwls-S6Cafljnj9aNOLO=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -165,6 +228,19 @@
      "texte": [
       "5 Minuten am Tag,",
       "um von allem etwas zu wissen."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "EXPLORE",
+     "TEMAS NOVOS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos por dia",
+      "para saber um pouco de tudo."
      ]
     }
    }
@@ -197,6 +273,20 @@
      "date": "vor 3 Jahren",
      "duree": "6:11",
      "avatar": "https://yt3.ggpht.com/xq3NSK7955nCqVKP_Qkqtbv1bmX0upU-tURqDpWT3ESSeS8cZNSDNmoQAHtTmsgzq0hrTipBAX8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "ACORDE CEDO"
+    ],
+    "video": {
+     "id": "dvrYL7BSKek",
+     "titre": "COMO ACORDAR CEDO MUDOU MINHA VIDA!",
+     "chaine": "Eslen Delanogare",
+     "vues": "401 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "7:59",
+     "avatar": "https://yt3.ggpht.com/OTYFvyU919jH9jY4pdu5OJsqzEnxtCIie48q6M85JhHoVngTN4q6PoWWJ1F7ia73rqSOZUF5mw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

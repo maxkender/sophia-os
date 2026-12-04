@@ -1,0 +1,558 @@
+{
+ "id": "iv-007",
+ "theme": "elegante",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7689277465910545671",
+  "vues": 35100,
+  "publie_le": "2026-09-25",
+  "accroche": "5 Habilidades que pueden cambiar tus conversaciones"
+ },
+ "titre": {
+  "es": "5 Hábitos de las personas que siempre tienen algo que contar",
+  "en": "5 Habits of people who always have something to talk about",
+  "sr": "5 navika ljudi koji uvek imaju šta da ispričaju",
+  "hu": "5 szokás, amitől mindig lesz miről mesélned",
+  "it": "5 abitudini delle persone che hanno sempre qualcosa da raccontare",
+  "ro": "5 obiceiuri ale oamenilor care au mereu ceva de povestit",
+  "de": "5 Gewohnheiten von Menschen, die immer etwas zu erzählen haben"
+ },
+ "legendes": {
+  "es": "Tener conversación empieza por tener algo que contar 💬✨ #conversacion #habitos #curiosidad #crecimientopersonal #fyp",
+  "en": "Good conversation starts with having something to say 💬✨ #conversation #habits #curiosity #selfimprovement #fyp",
+  "sr": "Dobar razgovor počinje kad imaš šta da ispričaš 💬✨ #razgovor #navike #radoznalost #samorazvoj #fyp",
+  "hu": "A jó beszélgetés ott kezdődik, hogy van miről mesélned 💬✨ #beszélgetés #szokások #kíváncsiság #önfejlesztés #fyp",
+  "it": "Una bella conversazione inizia dall'avere qualcosa da raccontare 💬✨ #conversazione #abitudini #curiosità #crescitapersonale #fyp",
+  "ro": "O conversație bună începe când ai ceva de povestit 💬✨ #conversatie #obiceiuri #curiozitate #dezvoltarepersonala #fyp",
+  "de": "Gute Gespräche beginnen damit, etwas zu erzählen zu haben 💬✨ #gespräche #gewohnheiten #neugier #selbstverbesserung #fyp"
+ },
+ "musique": {
+  "titre": "ecoute cherie",
+  "url": "https://www.tiktok.com/music/ecoute-cherie-7066841102959266566"
+ },
+ "notes": "Full test : accroche neuve « 5 Hábitos de las personas que siempre tienen algo que contar », au format elegante de sa famille « 5 Habilidades… » (35,1 k). Habitudes à nous (lire chaque jour, sortir de sa bulle, une œuvre par jour, une passion, noter les anecdotes), jamais ses compétences ni celles d’iv-002. Artura au point 3 sur 5, logo au rendu. Fait : La Mort de Socrate de Jacques-Louis David (1787, Met 436105) montre Socrate condamné, qui continue de parler à ses disciples en tendant la main vers la coupe de ciguë (notice du Met). Objets du Met détourés sans IA, repris de nos posts précédents. 7 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/objets/eventail-plie.png": {
+   "musee": "The Met",
+   "id": "209729",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1775",
+   "url": "https://www.metmuseum.org/art/collection/search/209729"
+  },
+  "images/objets/chouette-2.png": {
+   "musee": "The Met",
+   "id": "202557",
+   "titre": "Owl",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "1753–58",
+   "url": "https://www.metmuseum.org/art/collection/search/202557"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/oeuvres/mort-socrate.jpg": {
+   "musee": "The Met",
+   "id": "436105",
+   "titre": "The Death of Socrates",
+   "artiste": "Jacques Louis David",
+   "date": "1787",
+   "url": "https://www.metmuseum.org/art/collection/search/436105"
+  },
+  "images/objets/chat-egyptien.png": {
+   "musee": "The Met",
+   "id": "552880",
+   "titre": "Statuette of a cat",
+   "artiste": "",
+   "date": "664–332 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/552880"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/sablier-verre.png": {
+   "musee": "The Met",
+   "id": "202374",
+   "titre": "Hourglass",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/202374"
+  },
+  "images/objets/horloge-table.png": {
+   "musee": "The Met",
+   "id": "194107",
+   "titre": "Table clock",
+   "artiste": "Bartholomew Newsam",
+   "date": "1580–85",
+   "url": "https://www.metmuseum.org/art/collection/search/194107"
+  },
+  "images/objets/astrolabe.png": {
+   "musee": "The Met",
+   "id": "923639",
+   "titre": "Astrolabe",
+   "artiste": "Regiomontanus",
+   "date": "1462",
+   "url": "https://www.metmuseum.org/art/collection/search/923639"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/eventail-plie.png",
+     "x": -60,
+     "y": 40,
+     "l": 380,
+     "rot": -12
+    },
+    {
+     "image": "images/objets/horloge-table.png",
+     "x": 50,
+     "y": 960,
+     "l": 250,
+     "rot": -5
+    },
+    {
+     "image": "images/objets/chouette-2.png",
+     "x": 820,
+     "y": 930,
+     "l": 190
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    }
+   ],
+   "es": {
+    "numero": "5",
+    "lignes": [
+     "# Hábitos",
+     "de las personas que",
+     "~ siempre",
+     "tienen algo que",
+     "# Contar"
+    ]
+   },
+   "en": {
+    "numero": "5",
+    "lignes": [
+     "# Habits",
+     "of people who",
+     "~ always",
+     "have something to",
+     "# Talk About"
+    ]
+   },
+   "sr": {
+    "numero": "5",
+    "lignes": [
+     "# Navika",
+     "ljudi koji",
+     "~ uvek",
+     "imaju šta da",
+     "# Ispričaju"
+    ]
+   },
+   "hu": {
+    "numero": "5",
+    "lignes": [
+     "# Szokás,",
+     "amitől",
+     "~ mindig",
+     "lesz miről",
+     "# Mesélned"
+    ]
+   },
+   "it": {
+    "numero": "5",
+    "lignes": [
+     "# Abitudini",
+     "delle persone che",
+     "~ hanno sempre",
+     "qualcosa da",
+     "# Raccontare"
+    ]
+   },
+   "ro": {
+    "numero": "5",
+    "lignes": [
+     "# Obiceiuri",
+     "ale oamenilor care",
+     "~ au mereu",
+     "ceva de",
+     "# Povestit"
+    ]
+   },
+   "de": {
+    "numero": "5",
+    "lignes": [
+     "# Gewohnheiten",
+     "von Menschen, die",
+     "~ immer",
+     "etwas zu erzählen",
+     "haben"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 740,
+     "y": 720,
+     "l": 300,
+     "rot": -8
+    }
+   ],
+   "es": {
+    "titre": "Leer un poco\nCADA DÍA",
+    "chapo": "Diez páginas bastan",
+    "texte": "Un libro, un artículo, una revista: lo que lees hoy es lo que **contarás** mañana."
+   },
+   "en": {
+    "titre": "Read a little\nEVERY DAY",
+    "chapo": "Ten pages are enough",
+    "texte": "A book, an article, a magazine: what you read today is what you'll **talk about** tomorrow."
+   },
+   "sr": {
+    "titre": "Čitaj malo\nSVAKI DAN",
+    "chapo": "Deset strana je dovoljno",
+    "texte": "Knjiga, članak, časopis: ono što pročitaš danas, sutra ćeš **ispričati**."
+   },
+   "hu": {
+    "titre": "Olvass egy kicsit\nMINDEN NAP",
+    "chapo": "Tíz oldal is elég",
+    "texte": "Egy könyv, egy cikk, egy magazin: amit ma olvasol, arról **mesélsz** holnap."
+   },
+   "it": {
+    "titre": "Leggere un po'\nOGNI GIORNO",
+    "chapo": "Bastano dieci pagine",
+    "texte": "Un libro, un articolo, una rivista: quello che leggi oggi è quello che **racconterai** domani."
+   },
+   "ro": {
+    "titre": "Citește puțin\nÎN FIECARE ZI",
+    "chapo": "Zece pagini sunt de ajuns",
+    "texte": "O carte, un articol, o revistă: ce citești azi e ce vei **povesti** mâine."
+   },
+   "de": {
+    "titre": "Lies jeden Tag\nEIN BISSCHEN",
+    "chapo": "Zehn Seiten reichen",
+    "texte": "Ein Buch, ein Artikel, ein Magazin: Was du heute liest, wirst du morgen **erzählen**."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/astrolabe.png",
+     "x": 740,
+     "y": 760,
+     "l": 300,
+     "rot": 8
+    }
+   ],
+   "es": {
+    "titre": "Salir de tu\nBURBUJA",
+    "chapo": "Prueba cosas nuevas",
+    "texte": "Un taller, una ruta, un plato que nunca has probado: cada **experiencia nueva** es una historia más."
+   },
+   "en": {
+    "titre": "Step out of\nTHE BUBBLE",
+    "chapo": "Try new things",
+    "texte": "A workshop, a new route, a dish you've never tried: every **new experience** is one more story."
+   },
+   "sr": {
+    "titre": "Izađi iz\nZONE KOMFORA",
+    "chapo": "Probaj nove stvari",
+    "texte": "Radionica, nova ruta, jelo koje nikad nisi probala: svako **novo iskustvo** je još jedna priča."
+   },
+   "hu": {
+    "titre": "Lépj ki a\nBUBORÉKODBÓL",
+    "chapo": "Próbálj ki új dolgokat",
+    "texte": "Egy workshop, egy új útvonal, egy étel, amit még sosem kóstoltál: minden **új élmény** egy újabb történet."
+   },
+   "it": {
+    "titre": "Uscire dalla\nBOLLA",
+    "chapo": "Prova cose nuove",
+    "texte": "Un laboratorio, un percorso, un piatto mai assaggiato: ogni **esperienza nuova** è una storia in più."
+   },
+   "ro": {
+    "titre": "Ieși din\nBULA TA",
+    "chapo": "Încearcă lucruri noi",
+    "texte": "Un atelier, un traseu nou, un fel de mâncare pe care nu l-ai gustat: fiecare **experiență nouă** e încă o poveste."
+   },
+   "de": {
+    "titre": "Raus aus der\nBLASE",
+    "chapo": "Probier Neues aus",
+    "texte": "Ein Workshop, eine neue Route, ein Gericht, das du nie probiert hast: Jede **neue Erfahrung** ist eine Geschichte mehr."
+   }
+  },
+  {
+   "type": "artura",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/oeuvres/mort-socrate.jpg",
+     "x": 640,
+     "y": 1000,
+     "l": 420,
+     "rot": -3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 790,
+     "y": 470,
+     "l": 180
+    }
+   ],
+   "largeur": {
+    "texte": 600
+   },
+   "es": {
+    "titre": "Ver una obra\nAL DÍA",
+    "chapo": "Y conocer su historia",
+    "texte": "Saber por qué **David** pintó a **Sócrates** tan tranquilo ante la cicuta da tema para una cena entera. Con **Artura** descubres una obra al día y su historia."
+   },
+   "en": {
+    "titre": "One artwork\nA DAY",
+    "chapo": "And its story",
+    "texte": "Knowing why **David** painted **Socrates** so calm before the hemlock fills a whole dinner. With **Artura** you discover one artwork a day and its story."
+   },
+   "sr": {
+    "titre": "Jedno delo\nDNEVNO",
+    "chapo": "I njegova priča",
+    "texte": "Kad znaš zašto je **David** naslikao **Sokrata** smirenog pred kukutom, imaš temu za celu večeru. U aplikaciji **Artura** otkrivaš jedno delo dnevno i njegovu priču."
+   },
+   "hu": {
+    "titre": "Napi egy\nMŰALKOTÁS",
+    "chapo": "És a története",
+    "texte": "Ha tudod, miért festette **David** ilyen nyugodtnak **Szókratészt**, egy egész vacsorára van témád. Az **Artura** appban naponta megismersz egy művet és a történetét."
+   },
+   "it": {
+    "titre": "Un'opera\nAL GIORNO",
+    "chapo": "E la sua storia",
+    "texte": "Sapere perché **David** dipinse **Socrate** così sereno davanti alla cicuta riempie una cena intera. Con **Artura** scopri un'opera al giorno e la sua storia."
+   },
+   "ro": {
+    "titre": "O operă\nPE ZI",
+    "chapo": "Și povestea ei",
+    "texte": "Să știi de ce l-a pictat **David** pe **Socrate** atât de calm în fața cucutei ajunge pentru o cină întreagă. Cu **Artura** descoperi o operă pe zi și povestea ei."
+   },
+   "de": {
+    "titre": "Ein Kunstwerk\nAM TAG",
+    "chapo": "Und seine Geschichte",
+    "texte": "Zu wissen, warum **David** **Sokrates** so ruhig malte, reicht für ein ganzes Abendessen. Mit **Artura** entdeckst du jeden Tag ein Kunstwerk und seine Geschichte."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/chat-egyptien.png",
+     "x": 790,
+     "y": 700,
+     "l": 200
+    }
+   ],
+   "es": {
+    "titre": "Tener una\nPASIÓN",
+    "chapo": "Un tema que domines",
+    "texte": "Los volcanes, el jazz, los faraones: saber mucho de **un tema** hace que hablar contigo sea interesante."
+   },
+   "en": {
+    "titre": "Have a\nPASSION",
+    "chapo": "A topic you know well",
+    "texte": "Volcanoes, jazz, the pharaohs: knowing a lot about **one topic** makes talking to you interesting."
+   },
+   "sr": {
+    "titre": "Imaj\nSTRAST",
+    "chapo": "Temu koju dobro znaš",
+    "texte": "Vulkani, džez, faraoni: kad mnogo znaš o **jednoj temi**, razgovor sa tobom je zanimljiv."
+   },
+   "hu": {
+    "titre": "Legyen egy\nSZENVEDÉLYED",
+    "chapo": "Egy téma, amit jól ismersz",
+    "texte": "Vulkánok, jazz, fáraók: ha sokat tudsz **egy témáról**, veled beszélgetni érdekes."
+   },
+   "it": {
+    "titre": "Avere una\nPASSIONE",
+    "chapo": "Un tema che conosci bene",
+    "texte": "I vulcani, il jazz, i faraoni: sapere tanto di **un tema** rende interessante parlare con te."
+   },
+   "ro": {
+    "titre": "Ai o\nPASIUNE",
+    "chapo": "Un subiect pe care îl știi bine",
+    "texte": "Vulcanii, jazzul, faraonii: când știi mult despre **un subiect**, discuțiile cu tine sunt interesante."
+   },
+   "de": {
+    "titre": "Eine\nLEIDENSCHAFT",
+    "chapo": "Ein Thema, das du gut kennst",
+    "texte": "Vulkane, Jazz, Pharaonen: Wer viel über **ein Thema** weiß, mit dem redet man gern."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/reliure.png",
+     "x": 690,
+     "y": 860,
+     "l": 360,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "titre": "Apuntar las\nANÉCDOTAS",
+    "chapo": "Lo curioso se olvida rápido",
+    "texte": "Anota en el móvil lo curioso que vives o escuchas para **no olvidarlo** y poder contarlo después."
+   },
+   "en": {
+    "titre": "Write down\nANECDOTES",
+    "chapo": "Funny things fade fast",
+    "texte": "Note the curious things you live or hear on your phone, so you **don't forget** them and can tell them later."
+   },
+   "sr": {
+    "titre": "Zapisuj\nANEGDOTE",
+    "chapo": "Zanimljivo se brzo zaboravi",
+    "texte": "Zapiši u telefon zanimljivosti koje doživiš ili čuješ, da ih **ne zaboraviš** i ispričaš kasnije."
+   },
+   "hu": {
+    "titre": "Jegyezd fel az\nANEKDOTÁKAT",
+    "chapo": "Az érdekes dolgok gyorsan elfelejtődnek",
+    "texte": "Írd fel a telefonodba, ami érdekes történik veled, hogy **ne felejtsd el**, és később elmesélhesd."
+   },
+   "it": {
+    "titre": "Annotare gli\nANEDDOTI",
+    "chapo": "Le cose curiose si dimenticano in fretta",
+    "texte": "Annota sul telefono le cose curiose che vivi o senti, per **non dimenticarle** e raccontarle dopo."
+   },
+   "ro": {
+    "titre": "Notează\nANECDOTELE",
+    "chapo": "Lucrurile amuzante se uită repede",
+    "texte": "Notează în telefon ce trăiești sau auzi interesant, ca să **nu uiți** și să poți povesti mai târziu."
+   },
+   "de": {
+    "titre": "Anekdoten\nNOTIEREN",
+    "chapo": "Lustiges vergisst man schnell",
+    "texte": "Notier dir im Handy, was du Kurioses erlebst oder hörst, damit du es **nicht vergisst** und später erzählen kannst."
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/sablier-verre.png",
+     "x": 760,
+     "y": 760,
+     "l": 230,
+     "rot": 5
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    },
+    {
+     "type": "etincelles",
+     "x": 150,
+     "y": 1080,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Las personas {CURIOSAS} nunca se quedan sin tema"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "{CURIOUS} people never run out of things to say"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "{RADOZNALI} ljudi nikad ne ostanu bez teme"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A {KÍVÁNCSI} emberek sosem fogynak ki a témából"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Le persone {CURIOSE} non restano mai senza argomenti"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Oamenii {CURIOȘI} nu rămân niciodată fără subiect"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "{NEUGIERIGEN} Menschen gehen die Themen nie aus"
+    ]
+   }
+  }
+ ]
+}

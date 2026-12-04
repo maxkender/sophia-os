@@ -13,7 +13,10 @@ import {
   analyserSophiaBase,
   assurerDeckApplication,
   construireDeckPlace,
+  imposeeEstConcurrente,
   motifConcurrenceRefusee,
+  positionImageNeutre,
+  refusImageConcurrente,
 } from "./deck_application.ts";
 import { oublierSondeMultiApp } from "./applications_moteur.ts";
 import { motifConcurrentApplication } from "./concurrents.ts";
@@ -1083,4 +1086,179 @@ Deno.test("angle imposé SANS ignorerCache (hors test à blanc) : ignoré, seul 
   const prompt = promptPlacement(prompts);
   assertStringIncludes(prompt, ANGLE);
   assert(!prompt.includes("angle en test"), "un angle en test ne passe jamais hors du test à blanc");
+});
+
+// ---------------------------------------------------------------------------
+// Image de la slide concurrente : jamais reprise (capture / logo du concurrent).
+// ---------------------------------------------------------------------------
+
+/** Structure d'un contenu importé : une image nettoyée par slide. */
+const structureAvecImages = (n: number) =>
+  Array.from({ length: n }, (_, i) => ({ position: i + 1, media_id: `m${i + 1}` }));
+
+Deno.test("slide concurrente imposée : marquée image_concurrente, placement imposeeConcurrente", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = monde({
+    contenus: [{
+      id: "c1",
+      titre: "#digitaldetox",
+      langue_source: "fr",
+      compte_reference_id: null,
+      structure_slides: structureAvecImages(8),
+    }],
+    contenu_langues: [{
+      id: "cl-fr",
+      contenu_id: "c1",
+      langue: "fr",
+      slides: BASE_OPAL,
+      slides_base: null,
+      hashtags: "#fr",
+    }],
+  });
+  const { resultat } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat.statut, "pret");
+  if (resultat.statut !== "pret") return;
+  assertEquals(resultat.slides.filter((s) => s.image_concurrente).map((s) => s.position), [3]);
+  const cache = tables.contenu_langue_decks[0];
+  assertEquals((cache.placement as { imposeeConcurrente?: boolean }).imposeeConcurrente, true);
+  assertEquals(
+    (cache.slides as Array<{ position: number; image_concurrente?: boolean }>)
+      .filter((s) => s.image_concurrente).map((s) => s.position),
+    [3],
+  );
+  aucuneEcritureDeSlides(ecritures);
+});
+
+Deno.test("slide Sophia imposée : aucune marque, son image reste reprise comme avant", async () => {
+  oublierSondeMultiApp();
+  const tables = monde({
+    contenus: [{
+      id: "c1",
+      titre: "#digitaldetox",
+      langue_source: "fr",
+      compte_reference_id: null,
+      structure_slides: structureAvecImages(5),
+    }],
+    contenu_langues: [{
+      id: "cl-fr",
+      contenu_id: "c1",
+      langue: "fr",
+      slides: BASE_POLLUEE,
+      slides_base: null,
+      hashtags: "#fr",
+    }],
+  });
+  const { resultat } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, []), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat.statut, "pret");
+  if (resultat.statut !== "pret") return;
+  assertEquals(resultat.slides.filter((s) => s.position_sophia).map((s) => s.position), [3]);
+  assert(resultat.slides.every((s) => !s.image_concurrente));
+  assertEquals(
+    (tables.contenu_langue_decks[0].placement as { imposeeConcurrente?: boolean }).imposeeConcurrente,
+    false,
+  );
+});
+
+Deno.test("slide concurrente sans autre image du contenu : inéligible, sans appel modèle", async () => {
+  oublierSondeMultiApp();
+  const tables = monde({
+    contenus: [{
+      id: "c1",
+      titre: "#digitaldetox",
+      langue_source: "fr",
+      compte_reference_id: null,
+      // Seules la couverture et la slide concurrente ont une image.
+      structure_slides: [{ position: 1, media_id: "m1" }, { position: 3, media_id: "m3" }],
+    }],
+    contenu_langues: [{
+      id: "cl-fr",
+      contenu_id: "c1",
+      langue: "fr",
+      slides: BASE_OPAL,
+      slides_base: null,
+      hashtags: "#fr",
+    }],
+  });
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, []), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat.statut, "ineligible");
+  assertEquals(prompts.length, 0);
+});
+
+Deno.test("deck en cache d'avant la marque : slide concurrente retrouvée et marquée", async () => {
+  oublierSondeMultiApp();
+  const deck = BASE_OPAL.map((s) =>
+    s.position === 3 ? slide(3, "2. l'appli Unswipe m'aide", true) : s
+  );
+  const avecCache = (slidesBase: SlideLangue[]) =>
+    monde({
+      contenus: [{
+        id: "c1",
+        titre: "#digitaldetox",
+        langue_source: "fr",
+        compte_reference_id: null,
+        structure_slides: structureAvecImages(8),
+      }],
+      contenu_langues: [{
+        id: "cl-fr",
+        contenu_id: "c1",
+        langue: "fr",
+        slides: BASE_OPAL,
+        slides_base: slidesBase,
+        hashtags: "#fr",
+      }],
+      contenu_langue_decks: [{
+        contenu_langue_id: "cl-fr",
+        variante: "unswipe",
+        statut: "pret",
+        slides: deck,
+        placement: { positionImposee: 3, chosenPosition: 3 },
+        updated_at: new Date().toISOString(),
+      }],
+    });
+
+  // Base qui cite le concurrent à la position imposée : marquée.
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(avecCache(BASE_OPAL), []), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(prompts.length, 0);
+  assertEquals(resultat.statut, "pret");
+  if (resultat.statut !== "pret") return;
+  assertEquals(resultat.slides.filter((s) => s.image_concurrente).map((s) => s.position), [3]);
+
+  // Base dont la slide imposée était une slide Sophia : inchangé.
+  oublierSondeMultiApp();
+  const baseSophia = BASE_OPAL.map((s) =>
+    s.position === 3 ? slide(3, "2. l'appli Sophia", true) : s
+  );
+  const sophia = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(avecCache(baseSophia), []), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(sophia.resultat.statut, "pret");
+  if (sophia.resultat.statut !== "pret") return;
+  assertEquals(sophia.resultat.slides, deck);
+});
+
+Deno.test("positionImageNeutre / refusImageConcurrente : autre slide la plus proche, jamais la couverture", () => {
+  const structure = structureAvecImages(5);
+  assertEquals(positionImageNeutre(structure, 3), 2);
+  assertEquals(positionImageNeutre(structure, 2), 3);
+  assertEquals(positionImageNeutre(structure, 3, { exclues: new Set([2]) }), 4);
+  assertEquals(positionImageNeutre(structure, 3, { utilisable: (id) => id === "m5" }), 5);
+  assertEquals(positionImageNeutre([{ position: 1, media_id: "m1" }, { position: 2, media_id: "m2" }], 2), null);
+  assertEquals(refusImageConcurrente(structure, 3), null);
+  assertEquals(refusImageConcurrente([], 3), null, "aucune image stockée : rien à fuiter");
+  assert(refusImageConcurrente([{ position: 1, media_id: "m1" }, { position: 3, media_id: "m3" }], 3));
+  assertEquals(
+    imposeeEstConcurrente({ positionImposee: 3, imposeeConcurrente: false }, BASE_OPAL, motifConcurrentApplication("unswipe")),
+    false,
+  );
+  assertEquals(imposeeEstConcurrente({}, BASE_OPAL, motifConcurrentApplication("unswipe")), false);
+  assertEquals(imposeeEstConcurrente({ positionImposee: 3 }, null, motifConcurrentApplication("unswipe")), true);
 });

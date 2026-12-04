@@ -1,10 +1,36 @@
 {
  "id": "sc-028",
  "titre": {
-  "en": "How the weather you notice in a painting reveals your mood today"
+  "en": "How the weather you notice in a painting reveals your mood today",
+  "de": "Welches Wetter du auf einem Gemälde bemerkst, verrät deine Stimmung heute",
+  "fr": "Le temps que tu remarques dans un tableau révèle ton humeur du jour",
+  "it": "Il tempo che noti in un dipinto rivela il tuo umore di oggi",
+  "es": "El tiempo que notas en un cuadro revela tu estado de ánimo hoy",
+  "pt-BR": "O clima que você nota numa pintura revela seu humor hoje",
+  "nl": "Het weer dat je in een schilderij opvalt, verraadt je stemming van vandaag",
+  "pl": "Pogoda, którą zauważasz na obrazie, zdradza twój dzisiejszy nastrój",
+  "tr": "Bir tabloda fark ettiğin hava bugünkü ruh halini ele veriyor",
+  "sr": "Vreme koje primetiš na slici otkriva tvoje današnje raspoloženje",
+  "hu": "Az időjárás, amit egy festményen észreveszel, elárulja a mai hangulatodat",
+  "ro": "Vremea pe care o observi într-un tablou îți dezvăluie starea de azi",
+  "lv": "Laikapstākļi, ko pamani gleznā, atklāj tavu šodienas noskaņojumu",
+  "cs": "Počasí, kterého si všimneš na obraze, prozradí tvou dnešní náladu"
  },
  "legendes": {
-  "en": "what did you see first? ☁️\n#art #paintings #weather #arthistory #slowliving"
+  "en": "what did you see first? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "de": "was hast du zuerst gesehen? ☁️\n#art #gemälde #wetter #kunstgeschichte #slowliving",
+  "fr": "t'as vu quoi en premier ? ☁️\n#art #peinture #meteo #histoiredelart #slowliving",
+  "it": "cosa hai visto per primo? ☁️\n#art #dipinti #meteo #storiadellarte #slowliving",
+  "es": "¿qué viste primero? ☁️\n#art #pinturas #clima #historiadelarte #slowliving",
+  "pt-BR": "o que você viu primeiro? ☁️\n#art #pinturas #clima #historiadaarte #slowliving",
+  "nl": "wat zag jij als eerste? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "pl": "co widzisz najpierw? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "tr": "ilk ne gördün? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "sr": "šta ti je prvo zapalo za oko? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "hu": "te mit láttál először? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "ro": "tu ce ai văzut primul? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "lv": "ko tu ieraudzīji pirmo? ☁️\n#art #paintings #weather #arthistory #slowliving",
+  "cs": "co tě zaujalo jako první? ☁️\n#art #paintings #weather #arthistory #slowliving"
  },
  "musique": {
   "titre": "void",
@@ -62,6 +88,45 @@
    },
    "en": {
     "titre": "How the weather you notice in a painting reveals {your mood today}"
+   },
+   "de": {
+    "titre": "Welches Wetter du auf einem Gemälde bemerkst, verrät {deine Stimmung heute}"
+   },
+   "fr": {
+    "titre": "Le temps que tu remarques dans un tableau révèle {ton humeur du jour}"
+   },
+   "it": {
+    "titre": "Il tempo che noti in un dipinto rivela {il tuo umore di oggi}"
+   },
+   "es": {
+    "titre": "El tiempo que notas en un cuadro revela {tu estado de ánimo hoy}"
+   },
+   "pt-BR": {
+    "titre": "O clima que você nota numa pintura revela {seu humor hoje}"
+   },
+   "nl": {
+    "titre": "Het weer dat je in een schilderij opvalt, verraadt {je stemming van vandaag}"
+   },
+   "pl": {
+    "titre": "Pogoda, którą zauważasz na obrazie, zdradza {twój dzisiejszy nastrój}"
+   },
+   "tr": {
+    "titre": "Bir tabloda fark ettiğin hava {bugünkü ruh halini} ele veriyor"
+   },
+   "sr": {
+    "titre": "Vreme koje primetiš na slici otkriva {tvoje današnje raspoloženje}"
+   },
+   "hu": {
+    "titre": "Az időjárás, amit egy festményen észreveszel, elárulja {a mai hangulatodat}"
+   },
+   "ro": {
+    "titre": "Vremea pe care o observi într-un tablou îți dezvăluie {starea de azi}"
+   },
+   "lv": {
+    "titre": "Laikapstākļi, ko pamani gleznā, atklāj {tavu šodienas noskaņojumu}"
+   },
+   "cs": {
+    "titre": "Počasí, kterého si všimneš na obraze, prozradí {tvou dnešní náladu}"
    }
   },
   {
@@ -70,6 +135,58 @@
    "en": {
     "titre": "If you see still water",
     "texte": "You need things to slow down. Thaulow painted a quiet river where every ripple catches the light."
+   },
+   "de": {
+    "titre": "Wenn du stilles Wasser siehst",
+    "texte": "Du willst, dass alles langsamer wird. Thaulow hat einen ruhigen Fluss gemalt, in dem jede kleine Welle das Licht fängt."
+   },
+   "fr": {
+    "titre": "Si tu vois l'eau calme",
+    "texte": "Tu as besoin que tout ralentisse. Thaulow a peint une rivière paisible où chaque ride attrape la lumière."
+   },
+   "it": {
+    "titre": "Se vedi l'acqua calma",
+    "texte": "Hai bisogno di rallentare. Thaulow ha dipinto un fiume tranquillo dove ogni increspatura cattura la luce."
+   },
+   "es": {
+    "titre": "Si ves agua tranquila",
+    "texte": "Necesitas que todo vaya más despacio. Thaulow pintó un río en calma donde cada onda atrapa la luz."
+   },
+   "pt-BR": {
+    "titre": "Se você vê água parada",
+    "texte": "Você precisa desacelerar. Thaulow pintou um rio tranquilo onde cada ondulação pega a luz."
+   },
+   "nl": {
+    "titre": "Als je stil water ziet",
+    "texte": "Je wilt dat alles even trager gaat. Thaulow schilderde een kalme rivier waarin elk rimpeltje het licht vangt."
+   },
+   "pl": {
+    "titre": "Jeśli widzisz spokojną wodę",
+    "texte": "Potrzebujesz, żeby wszystko zwolniło. Thaulow namalował cichą rzekę, w której każda zmarszczka łapie światło."
+   },
+   "tr": {
+    "titre": "Durgun su görüyorsan",
+    "texte": "Her şeyin biraz yavaşlamasına ihtiyacın var. Thaulow, her dalgacığın ışığı yakaladığı sakin bir nehir resmetmiş."
+   },
+   "sr": {
+    "titre": "Ako vidiš mirnu vodu",
+    "texte": "Treba ti da sve malo uspori. Thaulow je naslikao tihu reku u kojoj svaki talasić hvata svetlost."
+   },
+   "hu": {
+    "titre": "Ha a csendes vizet látod",
+    "texte": "Lassításra van szükséged. Thaulow egy nyugodt folyót festett, ahol minden fodor elkapja a fényt."
+   },
+   "ro": {
+    "titre": "Dacă vezi apa liniștită",
+    "texte": "Ai nevoie să încetinești. Thaulow a pictat un râu liniștit în care fiecare unduire prinde lumina."
+   },
+   "lv": {
+    "titre": "Ja tu redzi rāmu ūdeni",
+    "texte": "Tev vajag visu palēnināt. Thaulow uzgleznoja klusu upi, kur katrs vilnītis noķer gaismu."
+   },
+   "cs": {
+    "titre": "Když vidíš klidnou vodu",
+    "texte": "Potřebuješ zpomalit. Thaulow namaloval tichou řeku, kde každá vlnka chytá světlo."
    }
   },
   {
@@ -78,6 +195,58 @@
    "en": {
     "titre": "If you see the wind",
     "texte": "You've got energy to spend. Courbet painted a boat pulled up on the sand, with the sea still rough behind it."
+   },
+   "de": {
+    "titre": "Wenn du den Wind siehst",
+    "texte": "Du hast Energie übrig. Courbet hat ein Boot gemalt, das auf den Sand gezogen ist, dahinter noch das raue Meer."
+   },
+   "fr": {
+    "titre": "Si tu vois le vent",
+    "texte": "Tu as de l'énergie à revendre. Courbet a peint une barque tirée sur le sable, avec la mer encore agitée derrière."
+   },
+   "it": {
+    "titre": "Se vedi il vento",
+    "texte": "Hai energia da vendere. Courbet ha dipinto una barca tirata in secca sulla sabbia, con il mare ancora mosso alle spalle."
+   },
+   "es": {
+    "titre": "Si ves el viento",
+    "texte": "Te sobra energía. Courbet pintó una barca varada en la arena, con el mar todavía agitado detrás."
+   },
+   "pt-BR": {
+    "titre": "Se você vê o vento",
+    "texte": "Você está com energia de sobra. Courbet pintou um barco puxado pra areia, com o mar ainda agitado atrás."
+   },
+   "nl": {
+    "titre": "Als je de wind ziet",
+    "texte": "Je hebt energie over. Courbet schilderde een boot op het zand, met de zee nog woelig erachter."
+   },
+   "pl": {
+    "titre": "Jeśli widzisz wiatr",
+    "texte": "Masz energię do wykorzystania. Courbet namalował łódź wyciągniętą na piasek, a za nią wciąż wzburzone morze."
+   },
+   "tr": {
+    "titre": "Rüzgârı görüyorsan",
+    "texte": "Harcayacak enerjin var. Courbet kumsala çekilmiş bir tekne resmetmiş, arkasında deniz hâlâ dalgalı."
+   },
+   "sr": {
+    "titre": "Ako vidiš vetar",
+    "texte": "Imaš energije na pretek. Courbet je naslikao čamac izvučen na pesak, a iza njega more je još uvek nemirno."
+   },
+   "hu": {
+    "titre": "Ha a szelet látod",
+    "texte": "Van energiád bőven. Courbet egy partra húzott csónakot festett, mögötte még mindig háborog a tenger."
+   },
+   "ro": {
+    "titre": "Dacă vezi vântul",
+    "texte": "Ai energie de consumat. Courbet a pictat o barcă trasă pe nisip, cu marea încă agitată în spate."
+   },
+   "lv": {
+    "titre": "Ja tu redzi vēju",
+    "texte": "Tev ir enerģija, ko iztērēt. Courbet uzgleznoja laivu, kas izvilkta smiltīs, un aiz tās jūra vēl viļņojas."
+   },
+   "cs": {
+    "titre": "Když vidíš vítr",
+    "texte": "Máš energie na rozdávání. Courbet namaloval loďku vytaženou na písek a za ní pořád rozbouřené moře."
    }
   },
   {
@@ -86,6 +255,58 @@
    "en": {
     "titre": "If you see the warmth",
     "texte": "You want to stay a while. Degas painted a small town in soft orange light, roofs piled on roofs. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Wenn du die Wärme siehst",
+    "texte": "Du willst ein bisschen bleiben. Degas hat eine kleine Stadt in weichem, orangem Licht gemalt, Dächer über Dächern. Ich schaue mir auf Artura jeden Tag ein Gemälde an, und jetzt fallen mir überall Details auf."
+   },
+   "fr": {
+    "titre": "Si tu vois la chaleur",
+    "texte": "Tu as envie de rester un peu. Degas a peint une petite ville dans une douce lumière orangée, des toits empilés sur des toits. Je regarde un tableau par jour sur Artura, et maintenant je remarque des détails partout."
+   },
+   "it": {
+    "titre": "Se vedi il calore",
+    "texte": "Hai voglia di restare un po'. Degas ha dipinto una cittadina in una morbida luce arancione, tetti ammucchiati su tetti. Guardo un dipinto al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Si ves la calidez",
+    "texte": "Quieres quedarte un rato. Degas pintó un pueblito bajo una suave luz naranja, tejados amontonados sobre tejados. Miro un cuadro al día en Artura, y ahora veo detalles en todas partes."
+   },
+   "pt-BR": {
+    "titre": "Se você vê o calor",
+    "texte": "Você quer ficar mais um pouco. Degas pintou uma cidadezinha numa luz laranja suave, telhados em cima de telhados. Eu vejo uma pintura por dia no Artura, e agora reparo em detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Als je de warmte ziet",
+    "texte": "Je wilt nog even blijven. Degas schilderde een stadje in zacht oranje licht, daken op daken. Ik bekijk elke dag één schilderij op Artura en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Jeśli widzisz ciepło",
+    "texte": "Chcesz zostać tu chwilę dłużej. Degas namalował miasteczko w miękkim, pomarańczowym świetle, dach przy dachu. W aplikacji Artura oglądam jeden obraz dziennie i teraz wszędzie wyłapuję szczegóły."
+   },
+   "tr": {
+    "titre": "Sıcaklığı görüyorsan",
+    "texte": "Biraz daha kalmak istiyorsun. Degas yumuşak turuncu bir ışıkta küçük bir kasaba resmetmiş, çatılar üst üste. Artura uygulamasında her gün bir tabloya bakıyorum, artık her yerde ayrıntı yakalıyorum."
+   },
+   "sr": {
+    "titre": "Ako vidiš toplinu",
+    "texte": "Želiš da ostaneš još malo. Degas je naslikao gradić u mekoj narandžastoj svetlosti, krovove naslagane jedne na druge. U aplikaciji Artura gledam jednu sliku dnevno i sada svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Ha a melegséget látod",
+    "texte": "Maradnál még egy kicsit. Degas egy kisvárost festett lágy narancs fényben, háztető háztetőn. Az Artura alkalmazásban minden nap megnézek egy festményt, és most már mindenhol észreveszem a részleteket."
+   },
+   "ro": {
+    "titre": "Dacă vezi căldura",
+    "texte": "Vrei să mai rămâi puțin. Degas a pictat un orășel într-o lumină portocalie blândă, acoperișuri peste acoperișuri. În aplicația Artura mă uit la un tablou pe zi, iar acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Ja tu redzi siltumu",
+    "texte": "Tu gribi mazliet pakavēties. Degas uzgleznoja mazpilsētu maigā oranžā gaismā, jumti uz jumtiem. Lietotnē Artura es katru dienu aplūkoju vienu gleznu, un tagad pamanu detaļas visur."
+   },
+   "cs": {
+    "titre": "Když vidíš teplo",
+    "texte": "Chceš chvíli zůstat. Degas namaloval městečko v jemném oranžovém světle, střechy na střechách. V aplikaci Artura se každý den dívám na jeden obraz a teď si všímám detailů všude."
    }
   },
   {
@@ -94,6 +315,58 @@
    "en": {
     "titre": "If you see the clouds",
     "texte": "You're thinking. Boudin gave the sky most of the canvas and kept the village small and still beneath it."
+   },
+   "de": {
+    "titre": "Wenn du die Wolken siehst",
+    "texte": "Du bist in Gedanken. Boudin hat fast die ganze Leinwand dem Himmel gegeben und das Dorf darunter klein und still gelassen."
+   },
+   "fr": {
+    "titre": "Si tu vois les nuages",
+    "texte": "Tu réfléchis. Boudin a donné presque toute la toile au ciel et a gardé le village petit et immobile en dessous."
+   },
+   "it": {
+    "titre": "Se vedi le nuvole",
+    "texte": "Stai pensando. Boudin ha dato quasi tutta la tela al cielo e ha lasciato il villaggio piccolo e immobile lì sotto."
+   },
+   "es": {
+    "titre": "Si ves las nubes",
+    "texte": "Estás pensando. Boudin le dio casi todo el lienzo al cielo y dejó el pueblo pequeño y quieto debajo."
+   },
+   "pt-BR": {
+    "titre": "Se você vê as nuvens",
+    "texte": "Você está pensativo. Boudin deu quase toda a tela pro céu e deixou a vila pequena e quieta embaixo."
+   },
+   "nl": {
+    "titre": "Als je de wolken ziet",
+    "texte": "Je bent aan het nadenken. Boudin gaf de lucht het grootste deel van het doek en hield het dorp eronder klein en stil."
+   },
+   "pl": {
+    "titre": "Jeśli widzisz chmury",
+    "texte": "Rozmyślasz. Boudin oddał niebu większość płótna, a wioskę pod nim zostawił małą i cichą."
+   },
+   "tr": {
+    "titre": "Bulutları görüyorsan",
+    "texte": "Düşüncelere dalmışsın. Boudin tuvalin çoğunu gökyüzüne vermiş, altındaki köyü küçük ve sessiz bırakmış."
+   },
+   "sr": {
+    "titre": "Ako vidiš oblake",
+    "texte": "Razmišljaš. Boudin je nebu dao veći deo platna, a selo ispod ostavio malo i mirno."
+   },
+   "hu": {
+    "titre": "Ha a felhőket látod",
+    "texte": "Gondolkodsz. Boudin a vászon nagy részét az égnek adta, alatta a falu kicsi és mozdulatlan maradt."
+   },
+   "ro": {
+    "titre": "Dacă vezi norii",
+    "texte": "Ești pe gânduri. Boudin a dat cerului aproape toată pânza, iar satul a rămas mic și liniștit dedesubt."
+   },
+   "lv": {
+    "titre": "Ja tu redzi mākoņus",
+    "texte": "Tu domā. Boudin lielāko audekla daļu atdeva debesīm, bet ciematu zem tām atstāja mazu un rāmu."
+   },
+   "cs": {
+    "titre": "Když vidíš mraky",
+    "texte": "Přemýšlíš. Boudin dal většinu plátna nebi a vesnici pod ním nechal malou a tichou."
    }
   }
  ],

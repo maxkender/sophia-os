@@ -3,11 +3,23 @@
   "type_bleo": "full_test",
   "titre": {
     "en": "money topics that'll explain the world",
-    "de": "geld-themen, die dir die welt erklären"
+    "de": "geld-themen, die dir die welt erklären",
+    "it": "argomenti sui soldi che ti spiegano il mondo",
+    "fr": "sujets sur le fric qui expliquent le monde",
+    "hu": "pénzügyek, amikből megérted a világot",
+    "tr": "dünyayı açıklayacak para konuları",
+    "sv": "allt om pengar som förklarar världen",
+    "ro": "teme despre bani ce îți explică lumea"
   },
   "legendes": {
     "en": "nobody teaches u how money actually works. these topics do.\n\nhow money began, the big ideas of economics, the psychology of spending, famous booms and crashes, and the economists worth knowing.\n\npick one and look it up before u buy anything this week.\n\nsave this for ur next late-night rabbit hole.\n\n#economics #money #learning #curiosity #studytok",
-    "de": "niemand bringt dir bei, wie geld wirklich funktioniert. diese themen schon.\n\nwie geld entstanden ist, die großen ideen der wirtschaft, die psychologie des geldausgebens, berühmte booms und crashs und die ökonomen, die man kennen sollte.\n\nsuch dir eins aus und schau es nach, bevor du diese woche irgendwas kaufst.\n\nspeicher dir das für dein nächstes rabbit hole spät in der nacht.\n\n#studytok #learning #wirtschaft #geld #allgemeinwissen"
+    "de": "niemand bringt dir bei, wie geld wirklich funktioniert. diese themen schon.\n\nwie geld entstanden ist, die großen ideen der wirtschaft, die psychologie des geldausgebens, berühmte booms und crashs und die ökonomen, die man kennen sollte.\n\nsuch dir eins aus und schau es nach, bevor du diese woche irgendwas kaufst.\n\nspeicher dir das für dein nächstes rabbit hole spät in der nacht.\n\n#studytok #learning #wirtschaft #geld #allgemeinwissen",
+    "it": "nessuno ti insegna come funzionano davvero i soldi. questi argomenti sì.\n\ncome sono nati i soldi, le grandi idee dell'economia, la psicologia della spesa, boom e crolli famosi e gli economisti da conoscere.\n\nscegline uno e cercalo prima di comprare qualcosa questa settimana.\n\nsalvalo per il tuo prossimo rabbit hole notturno.\n\n#economics #money #learning #curiosity #studytok #economia #soldi #perte",
+    "fr": "personne t'apprend comment l'argent marche vraiment. ces sujets, si.\n\nles débuts de l'argent, les grandes idées de l'économie, la psychologie de la dépense, les bulles et les krachs célèbres, et les économistes à connaître.\n\nchoisis-en un et cherche-le avant d'acheter quoi que ce soit cette semaine.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#economie #argent #apprendresurtiktok #studytok #learning",
+    "hu": "senki nem tanítja meg, hogyan működik valójában a pénz. ezek a témák igen.\n\nhogyan kezdődött a pénz, a közgazdaságtan nagy gondolatai, a költekezés pszichológiája, híres fellendülések és összeomlások, és közgazdászok, akiket érdemes ismerni.\n\nválassz egyet, és nézz utána, mielőtt bármit veszel ezen a héten.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#közgazdaságtan #pénz #magyartiktok #studytok #learning",
+    "tr": "kimse sana paranın gerçekte nasıl çalıştığını öğretmiyor. bu konular öğretiyor.\n\nparanın nasıl başladığı, ekonominin büyük fikirleri, harcamanın psikolojisi, ünlü yükselişler ve çöküşler ve bilinmesi gereken iktisatçılar.\n\nbirini seç ve bu hafta bir şey almadan önce araştır.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #ekonomi #para #keşfet",
+    "sv": "ingen lär dig hur pengar faktiskt funkar. de här ämnena gör det.\n\nhur pengar uppstod, ekonomins stora idéer, psykologin bakom hur vi spenderar, kända bubblor och krascher och ekonomerna som är värda att känna till.\n\nvälj ett och googla det innan du köper något den här veckan.\n\nspara det här till nästa sena kaninhål.\n\n#ekonomi #pengar #learning #studytok #fördig",
+    "ro": "nimeni nu te învață cum funcționează de fapt banii. subiectele astea o fac.\n\ncum au apărut banii, marile idei ale economiei, psihologia cheltuielilor, boom-uri și crahuri celebre și economiștii care merită știuți.\n\nalege unul și caută-l înainte să cumperi ceva săptămâna asta.\n\nsalvează asta pt următorul rabbit hole de noapte.\n\n#studytok #learning #economie #bani #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -43,6 +55,30 @@
       "de": {
         "titre": "geld-themen, die dir\ndie welt erklären",
         "sous_titre": "ganz ohne mathe"
+      },
+      "it": {
+        "titre": "soldi: argomenti che\nspiegano il mondo",
+        "sous_titre": "zero calcoli"
+      },
+      "fr": {
+        "titre": "sujets sur le fric qui\nexpliquent le monde",
+        "sous_titre": "zéro calcul"
+      },
+      "hu": {
+        "titre": "pénzügyek, amikből\nmegérted a világot",
+        "sous_titre": "matek nélkül"
+      },
+      "tr": {
+        "titre": "dünyayı açıklayacak\npara konuları",
+        "sous_titre": "matematik gerekmiyor"
+      },
+      "sv": {
+        "titre": "allt om pengar som\nförklarar världen",
+        "sous_titre": "ingen matte behövs"
+      },
+      "ro": {
+        "titre": "teme despre bani ce\nîți explică lumea",
+        "sous_titre": "fără pic de matematică"
       }
     },
     {
@@ -77,6 +113,102 @@
           "Zentralbanken",
           "Fiatgeld",
           "Kredit"
+        ]
+      },
+      "it": {
+        "titre": "Come sono nati i soldi",
+        "sujets": [
+          "Il baratto",
+          "Le conchiglie di cauri",
+          "Il sale come moneta",
+          "Le pietre rai di Yap",
+          "Le prime monete della Lidia",
+          "La cartamoneta in Cina",
+          "Le banconote",
+          "Il gold standard",
+          "Le banche centrali",
+          "La moneta fiduciaria",
+          "Il credito"
+        ]
+      },
+      "fr": {
+        "titre": "Les débuts de l'argent",
+        "sujets": [
+          "Troc",
+          "Cauris",
+          "Le sel comme monnaie",
+          "Les pierres rai de Yap",
+          "Premières pièces de Lydie",
+          "Papier-monnaie en Chine",
+          "Billets de banque",
+          "Étalon-or",
+          "Banques centrales",
+          "Monnaie fiduciaire",
+          "Crédit"
+        ]
+      },
+      "hu": {
+        "titre": "A pénz kezdetei",
+        "sujets": [
+          "Cserekereskedelem",
+          "Kauricsigák",
+          "A só mint fizetőeszköz",
+          "Yap kőpénzei",
+          "Lüdia első érméi",
+          "Papírpénz Kínában",
+          "Bankjegyek",
+          "Az aranystandard",
+          "Központi bankok",
+          "Fiat pénz",
+          "Hitel"
+        ]
+      },
+      "tr": {
+        "titre": "Para nasıl başladı",
+        "sujets": [
+          "Takas",
+          "Kauri kabukları",
+          "Para olarak tuz",
+          "Yap'ın rai taşları",
+          "Lidya'nın ilk sikkeleri",
+          "Çin'de kâğıt para",
+          "Banknotlar",
+          "Altın standardı",
+          "Merkez bankaları",
+          "İtibari para",
+          "Kredi"
+        ]
+      },
+      "sv": {
+        "titre": "Hur pengar uppstod",
+        "sujets": [
+          "Byteshandel",
+          "Kaurisnäckor",
+          "Salt som betalmedel",
+          "Raistenarna på Yap",
+          "De första mynten i Lydien",
+          "Papperspengar i Kina",
+          "Sedlar",
+          "Guldmyntfoten",
+          "Centralbanker",
+          "Fiatpengar",
+          "Kredit"
+        ]
+      },
+      "ro": {
+        "titre": "Cum au apărut banii",
+        "sujets": [
+          "Trocul",
+          "Scoicile cauri",
+          "Sarea ca monedă",
+          "Pietrele rai din Yap",
+          "Primele monede din Lidia",
+          "Banii de hârtie în China",
+          "Bancnotele",
+          "Etalonul aur",
+          "Băncile centrale",
+          "Moneda fiduciară",
+          "Creditul"
         ]
       }
     },
@@ -113,6 +245,102 @@
           "Die Tragik der Allmende",
           "Spieltheorie"
         ]
+      },
+      "it": {
+        "titre": "Le grandi idee",
+        "sujets": [
+          "Domanda e offerta",
+          "La mano invisibile",
+          "Il costo opportunità",
+          "L'inflazione",
+          "L'interesse composto",
+          "La scarsità",
+          "Il vantaggio comparato",
+          "I rendimenti decrescenti",
+          "Le esternalità",
+          "La tragedia dei beni comuni",
+          "La teoria dei giochi"
+        ]
+      },
+      "fr": {
+        "titre": "Grandes idées",
+        "sujets": [
+          "Offre et demande",
+          "Main invisible",
+          "Coût d'opportunité",
+          "Inflation",
+          "Intérêts composés",
+          "Rareté",
+          "Avantage comparatif",
+          "Rendements décroissants",
+          "Externalités",
+          "Tragédie des biens communs",
+          "Théorie des jeux"
+        ]
+      },
+      "hu": {
+        "titre": "Nagy gondolatok",
+        "sujets": [
+          "Kereslet és kínálat",
+          "A láthatatlan kéz",
+          "Alternatív költség",
+          "Infláció",
+          "Kamatos kamat",
+          "Szűkösség",
+          "Komparatív előny",
+          "Csökkenő hozadék",
+          "Externáliák",
+          "A közlegelők tragédiája",
+          "Játékelmélet"
+        ]
+      },
+      "tr": {
+        "titre": "Büyük fikirler",
+        "sujets": [
+          "Arz ve talep",
+          "Görünmez el",
+          "Fırsat maliyeti",
+          "Enflasyon",
+          "Bileşik faiz",
+          "Kıtlık",
+          "Karşılaştırmalı üstünlük",
+          "Azalan verimler",
+          "Dışsallıklar",
+          "Ortak malların trajedisi",
+          "Oyun teorisi"
+        ]
+      },
+      "sv": {
+        "titre": "Stora idéer",
+        "sujets": [
+          "Utbud och efterfrågan",
+          "Den osynliga handen",
+          "Alternativkostnad",
+          "Inflation",
+          "Ränta på ränta",
+          "Knapphet",
+          "Komparativa fördelar",
+          "Avtagande avkastning",
+          "Externaliteter",
+          "Allmänningens tragedi",
+          "Spelteori"
+        ]
+      },
+      "ro": {
+        "titre": "Marile idei",
+        "sujets": [
+          "Cererea și oferta",
+          "Mâna invizibilă",
+          "Costul de oportunitate",
+          "Inflația",
+          "Dobânda compusă",
+          "Raritatea",
+          "Avantajul comparativ",
+          "Randamentele descrescătoare",
+          "Externalitățile",
+          "Tragedia bunurilor comune",
+          "Teoria jocurilor"
+        ]
       }
     },
     {
@@ -146,6 +374,96 @@
           "Das Paradox der Wahl",
           "Der Besitztumseffekt"
         ]
+      },
+      "it": {
+        "titre": "La psicologia dei soldi",
+        "sujets": [
+          "L'avversione alla perdita",
+          "La fallacia dei costi irrecuperabili",
+          "L'effetto ancoraggio",
+          "La contabilità mentale",
+          "L'effetto esca",
+          "L'adattamento edonico",
+          "Il bias del presente",
+          "L'effetto gregge",
+          "Il paradosso della scelta",
+          "L'effetto dotazione"
+        ]
+      },
+      "fr": {
+        "titre": "Psychologie de l'argent",
+        "sujets": [
+          "Aversion à la perte",
+          "Coûts irrécupérables",
+          "Biais d'ancrage",
+          "Comptabilité mentale",
+          "Effet leurre",
+          "Adaptation hédonique",
+          "Biais du présent",
+          "Comportement moutonnier",
+          "Paradoxe du choix",
+          "Effet de dotation"
+        ]
+      },
+      "hu": {
+        "titre": "A pénz pszichológiája",
+        "sujets": [
+          "Veszteségkerülés",
+          "Az elsüllyedt költségek csapdája",
+          "Horgonyhatás",
+          "Mentális könyvelés",
+          "A csalétekhatás",
+          "Hedonikus adaptáció",
+          "Jelen-torzítás",
+          "Csordaszellem",
+          "A választás paradoxona",
+          "A birtoklási hatás"
+        ]
+      },
+      "tr": {
+        "titre": "Para psikolojisi",
+        "sujets": [
+          "Kayıptan kaçınma",
+          "Batık maliyet yanılgısı",
+          "Çıpalama etkisi",
+          "Zihinsel muhasebe",
+          "Tuzak etkisi",
+          "Hedonik adaptasyon",
+          "Şimdiki zaman yanlılığı",
+          "Sürü davranışı",
+          "Seçim paradoksu",
+          "Sahiplik etkisi"
+        ]
+      },
+      "sv": {
+        "titre": "Pengapsykologi",
+        "sujets": [
+          "Förlustaversion",
+          "Sunk cost-fällan",
+          "Förankringseffekten",
+          "Mental bokföring",
+          "Lockbeteseffekten",
+          "Hedonisk anpassning",
+          "Nutidsbias",
+          "Flockbeteende",
+          "Valets paradox",
+          "Ägandeeffekten"
+        ]
+      },
+      "ro": {
+        "titre": "Psihologia banilor",
+        "sujets": [
+          "Aversiunea față de pierdere",
+          "Eroarea costurilor irecuperabile",
+          "Ancorarea",
+          "Contabilitatea mentală",
+          "Efectul momeală",
+          "Adaptarea hedonică",
+          "Preferința pentru prezent",
+          "Comportamentul de turmă",
+          "Paradoxul alegerii",
+          "Efectul de înzestrare"
+        ]
       }
     },
     {
@@ -162,6 +480,48 @@
         "paragraphes": [
           "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
           "10 minuten am tag, und die nachrichten haben endlich sinn ergeben."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e finalmente le notizie hanno iniziato ad avere senso."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et j'ai enfin commencé à comprendre les infos."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és a hírek végre kezdtek értelmet nyerni."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve haberler sonunda anlam kazanmaya başladı."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och nyheterna började äntligen gå ihop."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și în sfârșit știrile au început să aibă sens."
         ]
       }
     },
@@ -193,6 +553,90 @@
           "Das Bretton-Woods-System",
           "Die Dotcom-Blase",
           "Die Finanzkrise 2008"
+        ]
+      },
+      "it": {
+        "titre": "Boom e crolli",
+        "sujets": [
+          "La bolla dei tulipani",
+          "La bolla dei Mari del Sud",
+          "Il Banco dei Medici",
+          "La prima borsa valori",
+          "La Grande depressione",
+          "L'iperinflazione",
+          "Il sistema di Bretton Woods",
+          "La bolla delle dot-com",
+          "La crisi finanziaria del 2008"
+        ]
+      },
+      "fr": {
+        "titre": "Bulles et krachs",
+        "sujets": [
+          "Tulipomanie",
+          "Bulle des mers du Sud",
+          "Banque Médicis",
+          "Première Bourse",
+          "Grande Dépression",
+          "Hyperinflation",
+          "Accords de Bretton Woods",
+          "Bulle internet",
+          "Crise financière de 2008"
+        ]
+      },
+      "hu": {
+        "titre": "Fellendülések és összeomlások",
+        "sujets": [
+          "A tulipánmánia",
+          "A déltengeri buborék",
+          "A Medici bank",
+          "Az első tőzsde",
+          "A nagy gazdasági világválság",
+          "Hiperinfláció",
+          "A Bretton Woods-i rendszer",
+          "A dotkom-lufi",
+          "A 2008-as pénzügyi válság"
+        ]
+      },
+      "tr": {
+        "titre": "Yükselişler ve çöküşler",
+        "sujets": [
+          "Lale çılgınlığı",
+          "Güney Denizi Balonu",
+          "Medici Bankası",
+          "İlk borsa",
+          "Büyük Buhran",
+          "Hiperenflasyon",
+          "Bretton Woods sistemi",
+          "Dot-com balonu",
+          "2008 finansal krizi"
+        ]
+      },
+      "sv": {
+        "titre": "Bubblor och krascher",
+        "sujets": [
+          "Tulpanmanin",
+          "Söderhavsbubblan",
+          "Medicibanken",
+          "Den första börsen",
+          "Den stora depressionen",
+          "Hyperinflation",
+          "Bretton Woods-systemet",
+          "IT-bubblan",
+          "Finanskrisen 2008"
+        ]
+      },
+      "ro": {
+        "titre": "Boom-uri și crahuri",
+        "sujets": [
+          "Mania lalelelor",
+          "Bula Mării Sudului",
+          "Banca Medici",
+          "Prima bursă de valori",
+          "Marea Criză",
+          "Hiperinflația",
+          "Sistemul Bretton Woods",
+          "Bula dot-com",
+          "Criza financiară din 2008"
         ]
       }
     },
@@ -227,6 +671,96 @@
           "Daniel Kahneman",
           "Esther Duflo"
         ]
+      },
+      "it": {
+        "titre": "Economisti da conoscere",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
+      },
+      "fr": {
+        "titre": "Économistes à connaître",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
+      },
+      "hu": {
+        "titre": "Közgazdászok, akiket érdemes ismerni",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
+      },
+      "tr": {
+        "titre": "Bilinmesi gereken iktisatçılar",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
+      },
+      "sv": {
+        "titre": "Ekonomer värda att känna till",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
+      },
+      "ro": {
+        "titre": "Economiști care merită știuți",
+        "sujets": [
+          "Adam Smith",
+          "David Ricardo",
+          "Thomas Malthus",
+          "John Maynard Keynes",
+          "Friedrich Hayek",
+          "Joseph Schumpeter",
+          "Elinor Ostrom",
+          "Amartya Sen",
+          "Daniel Kahneman",
+          "Esther Duflo"
+        ]
       }
     },
     {
@@ -238,6 +772,30 @@
       "de": {
         "texte": "speicher dir das und such dir eins zum anfangen aus. schau es nach und achte darauf, wenn du das nächste mal geld ausgibst.",
         "gras": "ODER.. frag dich weiter, wo dein ganzes geld geblieben ist."
+      },
+      "it": {
+        "texte": "salvalo e scegli l'argomento da cui partire. cercalo e notalo la prossima volta che spendi.",
+        "gras": "O.. continua a chiederti dove sono finiti tutti i tuoi soldi."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. cherche-le et repère-le la prochaine fois que tu dépenses de l'argent.",
+        "gras": "OU.. continue de te demander où est passé tout ton argent."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. nézz utána, aztán figyeld meg, amikor legközelebb pénzt költesz.",
+        "gras": "VAGY.. kérdezgesd tovább, hova lett az összes pénzed."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. araştır, sonra bir dahaki alışverişinde onu fark et.",
+        "gras": "YA DA.. bütün paran nereye gitti diye sorup dur."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett att börja med. googla det och lägg märke till det nästa gång du handlar.",
+        "gras": "ELLER.. fortsätt att undra vart alla dina pengar tog vägen."
+      },
+      "ro": {
+        "texte": "salvează asta și alege unul ca să începi. caută-l și observă-l data viitoare când cheltui bani.",
+        "gras": "SAU.. întreabă-te iar unde s-au dus toți banii."
       }
     }
   ]

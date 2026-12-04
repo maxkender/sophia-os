@@ -3,11 +3,23 @@
   "type_bleo": "full_test",
   "titre": {
     "en": "fashion history that explains ur closet",
-    "de": "modegeschichte, die deinen kleiderschrank erklärt"
+    "de": "modegeschichte, die deinen kleiderschrank erklärt",
+    "it": "la storia della moda che spiega il tuo armadio",
+    "fr": "l'histoire de la mode explique ton placard",
+    "hu": "divattörténet, amiből megérted a ruháidat",
+    "tr": "giydiklerini açıklayan moda tarihi",
+    "sv": "historien bakom allt i din garderob",
+    "ro": "istoria modei care-ți explică garderoba"
   },
   "legendes": {
     "en": "everything in ur closet has a history, and most of it is weirder than u'd think.\n\nancient clothing, historical garments, fabrics and dyes, textile techniques and the stories behind what we wear today.\n\npick one and look it up before u get dressed tomorrow.\n\nsave this for ur next outfit crisis.\n\n#fashionhistory #history #learning #curiosity #studytok",
-    "de": "alles in deinem kleiderschrank hat eine geschichte, und die meisten sind seltsamer, als du denkst.\n\nkleidung der antike, historische kleidungsstücke, stoffe und farbstoffe, textiltechniken und die geschichten hinter dem, was wir heute tragen.\n\nsuch dir eins aus und schau es nach, bevor du dich morgen anziehst.\n\nspeicher dir das für deine nächste outfit-krise.\n\n#studytok #learning #modegeschichte #geschichte #allgemeinwissen"
+    "de": "alles in deinem kleiderschrank hat eine geschichte, und die meisten sind seltsamer, als du denkst.\n\nkleidung der antike, historische kleidungsstücke, stoffe und farbstoffe, textiltechniken und die geschichten hinter dem, was wir heute tragen.\n\nsuch dir eins aus und schau es nach, bevor du dich morgen anziehst.\n\nspeicher dir das für deine nächste outfit-krise.\n\n#studytok #learning #modegeschichte #geschichte #allgemeinwissen",
+    "it": "tutto quello che hai nell'armadio ha una storia, e quasi sempre è più strana di quanto pensi.\n\nabiti antichi, capi storici, tessuti e tinture, tecniche tessili e le storie dietro quello che indossiamo oggi.\n\nscegline uno e cercalo prima di vestirti domani.\n\nsalvalo per la tua prossima crisi da outfit.\n\n#fashionhistory #history #learning #curiosity #studytok #storiadellamoda #moda #perte",
+    "fr": "tout ce qu'il y a dans ton placard a une histoire, et la plupart sont plus bizarres que tu crois.\n\nles vêtements anciens, les vêtements historiques, les tissus et les teintures, les techniques textiles et les histoires derrière ce qu'on porte aujourd'hui.\n\nchoisis-en un et cherche-le avant de t'habiller demain.\n\nenregistre ça pour ta prochaine crise de tenue.\n\n#histoiredelamode #histoire #apprendresurtiktok #studytok #learning",
+    "hu": "mindennek, ami a szekrényedben van, megvan a saját története, és a legtöbb furább, mint gondolnád.\n\nókori viseletek, történelmi ruhadarabok, anyagok és festékek, textiltechnikák, és a történetek amögött, amit ma hordunk.\n\nválassz egyet, és nézz utána, mielőtt holnap felöltözöl.\n\nmentsd el a következő outfitválságodra.\n\n#divattörténet #történelem #magyartiktok #studytok #learning",
+    "tr": "dolabındaki her şeyin bir tarihi var ve çoğu sandığından daha tuhaf.\n\nantik giysiler, tarihî kıyafetler, kumaşlar ve boyalar, tekstil teknikleri ve bugün giydiklerimizin arkasındaki hikâyeler.\n\nbirini seç ve yarın giyinmeden önce araştır.\n\nbir sonraki kombin krizin için kaydet.\n\n#studytok #learning #modatarihi #tarih #keşfet",
+    "sv": "allt i din garderob har en historia, och det mesta är konstigare än du tror.\n\nantika kläder, historiska plagg, tyger och färgämnen, textiltekniker och historierna bakom det vi har på oss i dag.\n\nvälj ett och googla det innan du klär på dig i morgon.\n\nspara det här till nästa outfitkris.\n\n#modehistoria #historia #learning #studytok #fördig",
+    "ro": "orice ai în dulap are o istorie, și de cele mai multe ori e mai ciudată decât crezi.\n\nhaine antice, piese istorice, țesături și coloranți, tehnici textile și poveștile din spatele a ce purtăm azi.\n\nalege unul și caută-l înainte să te îmbraci mâine.\n\nsalvează asta pt următoarea criză de ținută.\n\n#studytok #learning #istoriamodei #moda #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -43,6 +55,30 @@
       "de": {
         "titre": "modegeschichte, die\ndeinen look erklärt",
         "sous_titre": "jedes outfit erzählt was"
+      },
+      "it": {
+        "titre": "la storia della moda\ndentro il tuo armadio",
+        "sous_titre": "ogni outfit ha una storia"
+      },
+      "fr": {
+        "titre": "l'histoire de la mode\nexplique ton placard",
+        "sous_titre": "chaque tenue a une histoire"
+      },
+      "hu": {
+        "titre": "divattörténet, amiből\nmegérted a ruháidat",
+        "sous_titre": "minden szettnek sztorija van"
+      },
+      "tr": {
+        "titre": "giydiklerini açıklayan\nmoda tarihi",
+        "sous_titre": "her kıyafetin bir hikâyesi var"
+      },
+      "sv": {
+        "titre": "historien bakom allt\ni din garderob",
+        "sous_titre": "varje outfit har en bakgrund"
+      },
+      "ro": {
+        "titre": "istoria modei care-ți\nexplică garderoba",
+        "sous_titre": "fiecare ținută are o poveste"
       }
     },
     {
@@ -80,6 +116,108 @@
           "Der Kilt",
           "Der Poncho"
         ]
+      },
+      "it": {
+        "titre": "Abiti antichi",
+        "sujets": [
+          "La toga",
+          "Il chitone",
+          "Il lino egizio",
+          "La tunica",
+          "Il kimono",
+          "Il sari",
+          "L'hanbok",
+          "L'hanfu",
+          "Il qipao",
+          "Il kente",
+          "Il kilt",
+          "Il poncho"
+        ]
+      },
+      "fr": {
+        "titre": "Vêtements anciens",
+        "sujets": [
+          "Toge",
+          "Chiton",
+          "Lin égyptien",
+          "Tunique",
+          "Kimono",
+          "Sari",
+          "Hanbok",
+          "Hanfu",
+          "Qipao",
+          "Kente",
+          "Kilt",
+          "Poncho"
+        ]
+      },
+      "hu": {
+        "titre": "Ókori és hagyományos viseletek",
+        "sujets": [
+          "A tóga",
+          "A khitón",
+          "Egyiptomi len",
+          "A tunika",
+          "A kimonó",
+          "A szári",
+          "A hanbok",
+          "A hanfu",
+          "A csipao",
+          "A kente szövet",
+          "A skót szoknya",
+          "A poncsó"
+        ]
+      },
+      "tr": {
+        "titre": "Antik giysiler",
+        "sujets": [
+          "Toga",
+          "Khiton",
+          "Mısır keteni",
+          "Tunik",
+          "Kimono",
+          "Sari",
+          "Hanbok",
+          "Hanfu",
+          "Çipao",
+          "Kente kumaşı",
+          "Kilt",
+          "Panço"
+        ]
+      },
+      "sv": {
+        "titre": "Klassiska plagg",
+        "sujets": [
+          "Togan",
+          "Chiton",
+          "Egyptiskt linne",
+          "Tunikan",
+          "Kimonon",
+          "Sarin",
+          "Hanbok",
+          "Hanfu",
+          "Qipao",
+          "Kentetyg",
+          "Kilten",
+          "Ponchon"
+        ]
+      },
+      "ro": {
+        "titre": "Haine antice",
+        "sujets": [
+          "Toga",
+          "Chitonul",
+          "Inul egiptean",
+          "Tunica",
+          "Kimonoul",
+          "Sariul",
+          "Hanbokul",
+          "Hanfu",
+          "Qipao",
+          "Țesătura kente",
+          "Kiltul",
+          "Ponchoul"
+        ]
       }
     },
     {
@@ -115,6 +253,102 @@
           "Der Zylinder",
           "Hermelinmäntel"
         ]
+      },
+      "it": {
+        "titre": "Capi storici",
+        "sujets": [
+          "La gorgiera",
+          "Il corsetto",
+          "Il guardinfante",
+          "La crinolina",
+          "La tournure",
+          "Il farsetto",
+          "Le parrucche incipriate",
+          "Le pianelle veneziane",
+          "La cravatta seicentesca",
+          "Il cilindro",
+          "I mantelli di ermellino"
+        ]
+      },
+      "fr": {
+        "titre": "Vêtements historiques",
+        "sujets": [
+          "Fraise",
+          "Corset",
+          "Vertugadin",
+          "Crinoline",
+          "Tournure",
+          "Pourpoint",
+          "Perruques poudrées",
+          "Chopines",
+          "Cravate",
+          "Haut-de-forme",
+          "Manteaux d'hermine"
+        ]
+      },
+      "hu": {
+        "titre": "Történelmi ruhadarabok",
+        "sujets": [
+          "A malomkőgallér",
+          "A fűző",
+          "A verdugado",
+          "A krinolin",
+          "A turnűr",
+          "A dublé",
+          "Púderezett parókák",
+          "Chopine cipők",
+          "A kravátli",
+          "A cilinder",
+          "Hermelinpalástok"
+        ]
+      },
+      "tr": {
+        "titre": "Tarihî giysiler",
+        "sujets": [
+          "Fırfırlı yaka",
+          "Korse",
+          "Kasnaklı etek",
+          "Krinolin",
+          "Tornür",
+          "Dublet",
+          "Pudralı peruklar",
+          "Çopin ayakkabılar",
+          "Kravat",
+          "Yüksek tepeli şapka",
+          "Kakım kürklü pelerinler"
+        ]
+      },
+      "sv": {
+        "titre": "Historiska plagg",
+        "sujets": [
+          "Pipkragen",
+          "Korsetten",
+          "Styvkjolen",
+          "Krinolinen",
+          "Turnyren",
+          "Dubbletten",
+          "Pudrade peruker",
+          "Chopiner",
+          "Kravatten",
+          "Cylinderhatten",
+          "Hermelinmantlar"
+        ]
+      },
+      "ro": {
+        "titre": "Piese istorice",
+        "sujets": [
+          "Gulerul plisat",
+          "Corsetul",
+          "Vertugadinul",
+          "Crinolina",
+          "Turnura",
+          "Dubletul",
+          "Perucile pudrate",
+          "Pantofii chopine",
+          "Lavaliera",
+          "Jobenul",
+          "Mantiile de hermină"
+        ]
       }
     },
     {
@@ -131,6 +365,48 @@
         "paragraphes": [
           "das hab ich nicht aus mode-videos gelernt. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
           "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. geschichte fühlt sich anders an, wenn du sie trägst."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "non l'ho imparato dai video di moda. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. la storia fa un altro effetto quando ce l'hai addosso."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "j'ai pas appris ça avec des vidéos de mode. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. l'histoire a une autre saveur quand tu la portes sur toi."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "ezt nem divatvideókból tanultam. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. a történelem máshogy üt, amikor rajtad van."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "bunu moda videolarından öğrenmedim. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. tarihi üstünde taşıyınca bambaşka geliyor."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "jag lärde mig inte det här från modevideor. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. historia känns annorlunda när man har den på sig."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "n-am învățat asta din videoclipuri despre modă. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. istoria se simte altfel când o porți pe tine."
         ]
       }
     },
@@ -167,6 +443,102 @@
           "Indigo",
           "Karmin aus Cochenille"
         ]
+      },
+      "it": {
+        "titre": "Tessuti e tinture",
+        "sujets": [
+          "La seta",
+          "Il lino",
+          "La lana",
+          "Il cotone",
+          "Il velluto",
+          "Il damasco",
+          "La mussola",
+          "Il pizzo",
+          "La porpora di Tiro",
+          "L'indaco",
+          "Il rosso cocciniglia"
+        ]
+      },
+      "fr": {
+        "titre": "Tissus et teintures",
+        "sujets": [
+          "Soie",
+          "Lin",
+          "Laine",
+          "Coton",
+          "Velours",
+          "Damas",
+          "Mousseline",
+          "Dentelle",
+          "Pourpre de Tyr",
+          "Indigo",
+          "Rouge de cochenille"
+        ]
+      },
+      "hu": {
+        "titre": "Anyagok és festékek",
+        "sujets": [
+          "Selyem",
+          "Len",
+          "Gyapjú",
+          "Pamut",
+          "Bársony",
+          "Damaszt",
+          "Muszlin",
+          "Csipke",
+          "Tíruszi bíbor",
+          "Indigó",
+          "Kosenillvörös"
+        ]
+      },
+      "tr": {
+        "titre": "Kumaşlar ve boyalar",
+        "sujets": [
+          "İpek",
+          "Keten",
+          "Yün",
+          "Pamuk",
+          "Kadife",
+          "Damask",
+          "Muslin",
+          "Dantel",
+          "Tyros moru",
+          "Çivit",
+          "Koşnil kırmızısı"
+        ]
+      },
+      "sv": {
+        "titre": "Tyger och färgämnen",
+        "sujets": [
+          "Siden",
+          "Linne",
+          "Ull",
+          "Bomull",
+          "Sammet",
+          "Damast",
+          "Muslin",
+          "Spets",
+          "Tyrisk purpur",
+          "Indigo",
+          "Koschenillrött"
+        ]
+      },
+      "ro": {
+        "titre": "Țesături și coloranți",
+        "sujets": [
+          "Mătasea",
+          "Inul",
+          "Lâna",
+          "Bumbacul",
+          "Catifeaua",
+          "Damascul",
+          "Muselina",
+          "Dantela",
+          "Purpura de Tir",
+          "Indigoul",
+          "Roșul de coșenilă"
+        ]
       }
     },
     {
@@ -202,6 +574,102 @@
           "Quilten",
           "Filzen"
         ]
+      },
+      "it": {
+        "titre": "Tecniche tessili",
+        "sujets": [
+          "La tessitura",
+          "L'arazzo",
+          "Il ricamo",
+          "Il broccato",
+          "Il batik",
+          "L'ikat",
+          "Lo shibori",
+          "La stampa a blocchi",
+          "La lavorazione del merletto",
+          "La trapuntatura",
+          "L'infeltrimento"
+        ]
+      },
+      "fr": {
+        "titre": "Techniques textiles",
+        "sujets": [
+          "Tissage",
+          "Tapisserie",
+          "Broderie",
+          "Brocart",
+          "Batik",
+          "Ikat",
+          "Shibori",
+          "Impression au bloc",
+          "Dentellerie",
+          "Matelassage",
+          "Feutrage"
+        ]
+      },
+      "hu": {
+        "titre": "Textiltechnikák",
+        "sujets": [
+          "Szövés",
+          "Gobelinszövés",
+          "Hímzés",
+          "Brokát",
+          "Batik",
+          "Ikat",
+          "Sibori",
+          "Dúcnyomás",
+          "Csipkeverés",
+          "Foltvarrás",
+          "Nemezelés"
+        ]
+      },
+      "tr": {
+        "titre": "Tekstil teknikleri",
+        "sujets": [
+          "Dokuma",
+          "Goblen",
+          "Nakış",
+          "Brokar",
+          "Batik",
+          "İkat",
+          "Shibori",
+          "Kalıp baskı",
+          "Dantel yapımı",
+          "Kapitone",
+          "Keçecilik"
+        ]
+      },
+      "sv": {
+        "titre": "Textiltekniker",
+        "sujets": [
+          "Vävning",
+          "Gobelängvävnad",
+          "Broderi",
+          "Brokad",
+          "Batik",
+          "Ikat",
+          "Shibori",
+          "Blocktryck",
+          "Knyppling",
+          "Quiltning",
+          "Tovning"
+        ]
+      },
+      "ro": {
+        "titre": "Tehnici textile",
+        "sujets": [
+          "Țesutul",
+          "Tapiseria",
+          "Broderia",
+          "Brocartul",
+          "Batik",
+          "Ikat",
+          "Shibori",
+          "Imprimarea cu blocuri de lemn",
+          "Dantelăria",
+          "Matlasarea",
+          "Împâslirea"
+        ]
       }
     },
     {
@@ -235,6 +703,96 @@
           "Schuluniformen",
           "Warum Anzüge Revers haben"
         ]
+      },
+      "it": {
+        "titre": "Perché lo indossiamo",
+        "sujets": [
+          "L'origine della cravatta",
+          "Perché i jeans hanno i rivetti",
+          "Perché i bottoni stanno da lati diversi",
+          "Quando i tacchi erano da uomo",
+          "Il tubino nero",
+          "L'invenzione della maglietta",
+          "La storia delle tasche",
+          "L'abito da sposa bianco",
+          "Le divise scolastiche",
+          "Perché le giacche hanno i revers"
+        ]
+      },
+      "fr": {
+        "titre": "Pourquoi on porte ça",
+        "sujets": [
+          "L'origine de la cravate",
+          "Pourquoi les jeans ont des rivets",
+          "Pourquoi les boutons changent de côté",
+          "Quand les talons étaient pour les hommes",
+          "La petite robe noire",
+          "L'invention du t-shirt",
+          "L'histoire des poches",
+          "La robe de mariée blanche",
+          "Uniformes scolaires",
+          "Pourquoi les costumes ont des revers"
+        ]
+      },
+      "hu": {
+        "titre": "Miért ezt hordjuk",
+        "sujets": [
+          "A nyakkendő eredete",
+          "Miért van szegecs a farmeren",
+          "Miért máshol van a gomb a női és a férfi ruhán",
+          "Amikor a magas sarok a férfiaké volt",
+          "A kis fekete ruha",
+          "A póló feltalálása",
+          "A zsebek története",
+          "A fehér menyasszonyi ruha",
+          "Iskolai egyenruhák",
+          "Miért van hajtóka az öltönyön"
+        ]
+      },
+      "tr": {
+        "titre": "Neden giyiyoruz",
+        "sujets": [
+          "Kravatın kökeni",
+          "Kotlarda neden perçin var",
+          "Düğmeler neden farklı tarafta",
+          "Topukluların erkeklere ait olduğu zamanlar",
+          "Küçük siyah elbise",
+          "Tişörtün icadı",
+          "Ceplerin tarihi",
+          "Beyaz gelinlik",
+          "Okul üniformaları",
+          "Ceketlerde neden yaka var"
+        ]
+      },
+      "sv": {
+        "titre": "Varför vi bär det",
+        "sujets": [
+          "Slipsens ursprung",
+          "Varför jeans har nitar",
+          "Varför knapparna sitter på olika sidor",
+          "När klackar var för män",
+          "Den lilla svarta",
+          "T-shirtens uppfinning",
+          "Fickornas historia",
+          "Den vita brudklänningen",
+          "Skoluniformer",
+          "Varför kavajer har slag"
+        ]
+      },
+      "ro": {
+        "titre": "De ce le purtăm",
+        "sujets": [
+          "Originea cravatei",
+          "De ce au blugii nituri",
+          "De ce nasturii sunt pe părți diferite",
+          "Când tocurile erau pt bărbați",
+          "Rochița neagră",
+          "Inventarea tricoului",
+          "Istoria buzunarelor",
+          "Rochia albă de mireasă",
+          "Uniformele școlare",
+          "De ce au costumele revere"
+        ]
       }
     },
     {
@@ -246,6 +804,30 @@
       "de": {
         "texte": "speicher dir das und such dir eins zum anfangen aus. schau dir an, was du gerade trägst, und finde raus, woher es kommt.",
         "gras": "ODER.. zieh dich weiter an, ohne zu wissen, warum."
+      },
+      "it": {
+        "texte": "salvalo e scegli l'argomento da cui partire. guarda cosa indossi adesso e scopri da dove viene.",
+        "gras": "O.. continua a vestirti senza sapere perché."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. regarde ce que tu portes là, maintenant, et découvre d'où ça vient.",
+        "gras": "OU.. continue de t'habiller sans savoir pourquoi."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. nézd meg, mi van most rajtad, és derítsd ki, honnan jön.",
+        "gras": "VAGY.. öltözz fel tovább úgy, hogy nem tudod, miért."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. şu an üstündekilere bak ve nereden geldiklerini bul.",
+        "gras": "YA DA.. nedenini bilmeden giyinip dur."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett att börja med. kolla vad du har på dig just nu och ta reda på var det kom ifrån.",
+        "gras": "ELLER.. fortsätt att klä på dig utan att veta varför."
+      },
+      "ro": {
+        "texte": "salvează asta și alege unul ca să începi. uită-te la ce porți chiar acum și află de unde vine.",
+        "gras": "SAU.. continuă să te îmbraci fără să știi de ce."
       }
     }
   ]

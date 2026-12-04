@@ -1,0 +1,31 @@
+{
+ "nom": "couverture-oct8",
+ "slides": [
+  "images/source/7570296051882593558/1.jpg"
+ ],
+ "secours": [
+  {
+   "slide": "images/source/7560793699752348950/1.jpg",
+   "s": 0.955,
+   "dx": 38,
+   "dy": -2,
+   "ecart": 4.93
+  },
+  {
+   "slide": "images/source/7562870516273483030/1.jpg",
+   "s": 0.999,
+   "dx": 15,
+   "dy": -16,
+   "ecart": 4.35
+  }
+ ],
+ "zone": [
+  40,
+  940,
+  1000,
+  170
+ ],
+ "pixels_secours": 36853,
+ "pixels_refaits": 2285,
+ "le": "2026-12-03"
+}

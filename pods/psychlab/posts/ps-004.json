@@ -1,0 +1,389 @@
+{
+ "id": "ps-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+  "vues": 194400,
+  "publie_le": "2025-10-06",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology topics to explore when you're bored",
+  "hu": "pszichológiai témák, amiket felfedezhetsz, ha unatkozol",
+  "sr": "psihološke teme za istraživanje kad ti je dosadno",
+  "it": "argomenti di psicologia da esplorare quando ti annoi",
+  "ro": "subiecte de psihologie de explorat când te plictisești",
+  "pt-BR": "temas de psicologia para explorar quando bater o tédio",
+  "tr": "canın sıkıldığında keşfedecek psikoloji konuları"
+ },
+ "legendes": {
+  "en": "which one describes you best?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik illik rád a legjobban?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "koji te najbolje opisuje?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale ti descrive meglio?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "care te descrie cel mai bine?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual deles mais combina com você?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "hangisi seni en iyi anlatıyor?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "sa musique (son tube du 13/10/2025 et son post du 6/10)",
+  "url": "https://www.tiktok.com/music/original-sound-7473809427460836151"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  }
+ },
+ "notes": "Remake de son post du 6/10/2025 (194,4 k vues), même format que son tube du 13/10 : un remake du compte modèle (manifeste, rang 7), sans type_bleo. SANS IA : ses slides baroques du 6/10 au pixel près (images/source/7558113111946038551) sur son fond propre `baroque` (fait de ses quatre slides) ; sa couverture du 6/10 est un collage qu'il n'a fait qu'une fois (impossible à nettoyer sans trace) : on prend sa couverture du 13/10 (fond propre couverture-psych, l'enseigne floutée). Ses quatre points gardés (Florence Nightingale, Hedonic Treadmill, Framing, Hostile Media), la slide Sophia en 4e sur 5 (cta E : « My ten-minute habit: », le LOGO, la phrase vraie), sur sa slide 2 (la même photo que les autres). Deck ramené à 5 slides : Hostile Media laissé (4 slides baroques seulement) ; la slide Sophia en 4e sur 5.",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology topics to explore\nwhen you’re bored"
+   },
+   "hu": {
+    "c": "pszichológiai témák, amiket\nfelfedezhetsz, ha unatkozol"
+   },
+   "sr": {
+    "c": "psihološke teme za istraživanje\nkad ti je dosadno"
+   },
+   "it": {
+    "c": "argomenti di psicologia da\nesplorare quando ti annoi"
+   },
+   "ro": {
+    "c": "subiecte de psihologie de\nexplorat când te plictisești"
+   },
+   "pt-BR": {
+    "c": "temas de psicologia para\nexplorar quando bater o tédio"
+   },
+   "tr": {
+    "c": "canın sıkıldığında keşfedecek\npsikoloji konuları"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Florence Nightingale Effect:",
+    "d": "A tendency for a person to fall in love with or become attracted to someone who provides care or compassion."
+   },
+   "hu": {
+    "t": "A Florence Nightingale-hatás:",
+    "d": "Az a hajlam, hogy valaki beleszeret abba, vagy vonzódni kezd ahhoz, akitől gondoskodást vagy együttérzést kap."
+   },
+   "sr": {
+    "t": "Efekat Florens Najtingejl:",
+    "d": "Sklonost da se osoba zaljubi ili oseti privlačnost prema nekome ko joj pruža brigu ili saosećanje."
+   },
+   "it": {
+    "t": "L'effetto Florence Nightingale:",
+    "d": "La tendenza a innamorarsi o a sentirsi attratti da chi si prende cura di noi o ci mostra compassione."
+   },
+   "ro": {
+    "t": "Efectul Florence Nightingale:",
+    "d": "Tendința unei persoane de a se îndrăgosti sau de a se simți atrasă de cineva care îi oferă grijă sau compasiune."
+   },
+   "pt-BR": {
+    "t": "O efeito Florence Nightingale:",
+    "d": "A tendência de uma pessoa se apaixonar ou se sentir atraída por alguém que cuida dela ou demonstra compaixão."
+   },
+   "tr": {
+    "t": "Florence Nightingale Etkisi:",
+    "d": "Kişinin, kendisine bakım ya da şefkat gösteren birine âşık olma veya ondan etkilenme eğilimi."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Hedonic Treadmill:",
+    "d": "The ability of a person to quickly return to a relatively stable level of happiness despite major positive or negative events or life changes."
+   },
+   "hu": {
+    "t": "A hedonikus taposómalom:",
+    "d": "Az ember képessége, hogy nagy pozitív vagy negatív események és életváltozások után is gyorsan visszatérjen egy viszonylag állandó boldogságszinthez."
+   },
+   "sr": {
+    "t": "Hedonistička traka za trčanje:",
+    "d": "Sposobnost čoveka da se posle velikih pozitivnih ili negativnih događaja i životnih promena brzo vrati na relativno stabilan nivo sreće."
+   },
+   "it": {
+    "t": "Il tapis roulant edonico:",
+    "d": "La capacità di una persona di tornare in fretta a un livello di felicità relativamente stabile, nonostante grandi eventi positivi o negativi o cambiamenti di vita."
+   },
+   "ro": {
+    "t": "Banda de alergare hedonică:",
+    "d": "Capacitatea unei persoane de a reveni repede la un nivel relativ stabil de fericire, în ciuda unor evenimente pozitive sau negative majore ori a unor schimbări de viață."
+   },
+   "pt-BR": {
+    "t": "A esteira hedônica:",
+    "d": "A capacidade de uma pessoa de voltar rapidamente a um nível de felicidade relativamente estável, mesmo depois de grandes acontecimentos positivos ou negativos ou mudanças de vida."
+   },
+   "tr": {
+    "t": "Hedonik Koşu Bandı:",
+    "d": "İnsanın büyük olumlu ya da olumsuz olaylara ve hayat değişikliklerine rağmen, görece sabit bir mutluluk düzeyine hızla geri dönebilmesi."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "My ten-minute habit:",
+    "d": "Short lessons in the Sophia app, written by teachers (history, philosophy, science), with a quiz after each one."
+   },
+   "hu": {
+    "t": "A napi tízperces szokásom:",
+    "d": "Rövid leckék a Sophia alkalmazásban, amelyeket tanárok írtak (történelem, filozófia, tudomány), minden lecke után egy kvízzel."
+   },
+   "sr": {
+    "t": "Moja navika od deset minuta:",
+    "d": "Kratke lekcije u aplikaciji Sophia koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+   },
+   "it": {
+    "t": "La mia abitudine da dieci minuti:",
+    "d": "Brevi lezioni nell'app Sophia, scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+   },
+   "ro": {
+    "t": "Obiceiul meu de zece minute:",
+    "d": "Lecții scurte în aplicația Sophia, scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+   },
+   "pt-BR": {
+    "t": "Meu hábito de dez minutos:",
+    "d": "Aulas curtas no app Sophia, escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+   },
+   "tr": {
+    "t": "On dakikalık alışkanlığım:",
+    "d": "Sophia uygulamasında öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Framing Effect:",
+    "d": "Decisions are influenced by how information is presented, even if the core content is the same."
+   },
+   "hu": {
+    "t": "A keretezési hatás:",
+    "d": "Döntéseinket befolyásolja, hogyan tálalják az információt, még akkor is, ha a lényege ugyanaz."
+   },
+   "sr": {
+    "t": "Efekat uokviravanja:",
+    "d": "Na odluke utiče način na koji su informacije predstavljene, čak i kada je suština ista."
+   },
+   "it": {
+    "t": "L'effetto framing:",
+    "d": "Le decisioni sono influenzate dal modo in cui un'informazione viene presentata, anche quando il contenuto è lo stesso."
+   },
+   "ro": {
+    "t": "Efectul de încadrare:",
+    "d": "Deciziile sunt influențate de felul în care e prezentată informația, chiar dacă esența ei e aceeași."
+   },
+   "pt-BR": {
+    "t": "O efeito de enquadramento:",
+    "d": "As decisões são influenciadas pela forma como a informação é apresentada, mesmo quando o conteúdo é o mesmo."
+   },
+   "tr": {
+    "t": "Çerçeveleme Etkisi:",
+    "d": "Kararlarımız, özü aynı olsa bile bilginin nasıl sunulduğundan etkilenir."
+   }
+  }
+ ]
+}

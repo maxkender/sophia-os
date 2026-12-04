@@ -139,6 +139,22 @@ Gagnants forts par label qui ont un compte anglais. Posts anglais de la semaine 
 - **Arrêt** : créneaux vides au-dessus de 0,5 % (le réglage `ab.arret_creneaux_vides`), ou percée anglaise en baisse.
 - **Option prudente** : passer par l'A/B de BLEO (`reglages.bleo.ab`) sur la moitié des comptes anglais pendant 11 jours avant de généraliser. Mais avec environ 50 comptes anglais actifs, l'écart ne sera lisible qu'en percée, pas en 10 k.
 
+## Décision du 4/12 : phase 1 = E, C et D
+
+Max choisit de commencer par E, C et D, puis de mesurer. A et B attendront.
+
+- **E** : un réglage seul, le code existe (0661). À passer par une migration, comme 0661, pour garder la trace et le retour arrière :
+  ```sql
+  update public.reglages set valeur = jsonb_set(valeur, '{valeur,facteur_non_gagnant}', '0.35'::jsonb) where cle = 'bleo';
+  ```
+- **C** : un filtre à l'étape 3 de `bleo_tirage`, avec `file_juger.langues_sans_test = ["en"]`.
+- **D sans A** : on n'a pas encore la notion de « fort ». On applique donc 0,85 aux contenus au verdict « gagnant » en anglais. C'est presque pareil, parce que la fatigue ne joue que sur les contenus déjà servis en anglais, et que 89 % des gagnants resservis en anglais sont des forts (148 sur 166). Le garde-fou des 7 jours entre deux comptes US est optionnel en phase 1 : on mesure plutôt les reprises US → US.
+- **Gain attendu de la phase 1** : environ +2,5 à +3,5 points de percée en anglais.
+  - Les tests (27 % des posts anglais, à 8,3 %) sont remplacés par le tirage valeur, qui fait environ 15-16 % en anglais.
+  - E et D améliorent ce tirage.
+  - A et B ajouteraient environ 1 à 2 points en remplaçant la récolte faible (environ 20 % des posts anglais, à 8-12 %).
+- **Mesure** : 14 jours après la mise en prod. Si la percée anglaise reste sous 16 %, on code A et B.
+
 ## SQL des réglages (prêt, pas appliqué)
 
 À lancer seulement quand le code de A à D est déployé : le code doit lire ces clés.

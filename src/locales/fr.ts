@@ -282,7 +282,7 @@ export const fr = {
         onglets: { jeudi: "Jeudi", samedi: "Samedi", dimanche: "Dimanche : warm-up", reglages: "Réglages" },
         dimanche: {
           v2: {
-            aide: "Toute la cohorte de demain. Keep / Start Tuesday / Postpone / Kill par recrue ; rien ne s'applique avant « Valider ». Les recrues qui ont écrit STOP ou se sont retirées sont en premier, Kill pré-coché. Introuvable ou illisible par une seule méthode = « À vérifier », jamais « at risk » (il faut 2 méthodes concordantes : page TikTok ET Apify).",
+            aide: "Toute la cohorte de demain. Keep / Postpone / Kill par recrue (plus de Start Tuesday : tout le monde commence lundi ; le 1er post dit ce qui manque, et une recrue sans TikTok installé lundi passe au lundi suivant) ; rien ne s'applique avant « Valider ». Les recrues qui ont écrit STOP ou se sont retirées sont en premier, Kill pré-coché. Introuvable ou illisible par une seule méthode = « À vérifier », jamais « at risk » (il faut 2 méthodes concordantes : page TikTok ET Apify).",
             compteur: "{{risque}} à risque · {{verifier}} à vérifier · {{ok}} OK · {{report}} sans compte / sans Start warmup · {{retraits}} STOP / retraits",
             filtres: { tous: "Toutes", risque: "À risque", a_verifier: "À vérifier", decides: "Décidées" },
             filtresAria: "Recrues affichées",
@@ -319,10 +319,10 @@ export const fr = {
             okMain: "Checked OK by hand",
             annulerMain: "Annuler « vérifié à la main »",
             verifieMain: "Vérifié à la main {{date}}",
-            recap: "Keep {{keep}} · Start Tuesday {{mardi}} · Postpone {{reporter}} · Kill {{kill}}",
+            recap: "Keep {{keep}} · Postpone {{reporter}} · Kill {{kill}}",
             manqueRaison: "Un Kill sans sa raison : choisis-la (et le détail pour « Autre »).",
             valider: "Valider ({{n}})",
-            confirmer: "Appliquer {{n}} décision(s) ? Keep {{keep}} · Start Tuesday {{mardi}} · Postpone {{reporter}} · Kill {{kill}}. Kill : désactivé tout de suite, aucun message, contrat fermé selon Full stop.",
+            confirmer: "Appliquer {{n}} décision(s) ? Keep {{keep}} · Postpone {{reporter}} · Kill {{kill}}. Kill : désactivé tout de suite, aucun message, contrat fermé selon Full stop.",
             bilan: "{{n}} décision(s) appliquée(s)",
             tues: "Tuées dimanche ({{n}})",
             rembourser: "milestone financée {{montant}} $ : remboursement demandé sur Upwork",
@@ -334,13 +334,14 @@ export const fr = {
           },
           prevu: {
             keep: "Prête : commence lundi",
+            keepPasPret: "Pas prête : commence lundi quand même (le 1er post dit ce qui manque)",
             mardi: "Pas prête : Start Tuesday automatique à 22:45 (Paris) si tu ne choisis pas",
             reporter: "Reportée",
           },
           source: {
             manuel: "Choisi le {{date}}",
             auto_dimanche: "Start Tuesday mis automatiquement le {{date}}",
-            auto_lundi: "Pas de Start warmup avant lundi midi : reportée automatiquement le {{date}}",
+            auto_lundi: "Pas installée lundi (pas de TikTok / pas de Start warmup) : reportée automatiquement le {{date}}",
           },
           messagePartiSur: "Message parti sur {{canal}}",
           messageCoupe: "Step reminders est sur Off : aucun message (affiché sur le dashboard)",
@@ -8647,6 +8648,29 @@ export const fr = {
     },
     posts: {
       title: "Posts",
+      // 04/12 (Max) : avant le 1er post, ce qui manque encore à l'installation (rien de bloquant).
+      avantPremierPost: {
+        titre: "Avant de commencer",
+        followsEtWarmup_one: "Tu n'as pas encore fini : il te reste {{count}} personne à suivre, puis scrolle et repartage pendant 5 minutes seulement avant de poster.",
+        followsEtWarmup_other: "Tu n'as pas encore fini : il te reste {{count}} personnes à suivre, puis scrolle et repartage pendant 5 minutes seulement avant de poster.",
+        warmup: "Tu n'as pas encore fini : scrolle et repartage pendant 5 minutes seulement avant de poster.",
+        bouton: "Compris, continuer",
+      },
+      // 04/12 (Max) : lundi sans compte TikTok installé : départ au lundi suivant.
+      lundiSansTiktok: {
+        titre: "Tu commences lundi prochain",
+        creer: "Crée ton compte TikTok ; tu commenceras lundi prochain ({{date}}).",
+        bouton: "Compris",
+      },
+      // 04/12 : le lien collé, vérifié sur place (mêmes règles que le serveur).
+      lienRefus: {
+        pas_un_lien: "Ce n'est pas un lien. Dans TikTok, ouvre ton post, touche Partager › Copier le lien, puis colle-le ici.",
+        pas_tiktok: "Ce n'est pas un lien TikTok. Colle le lien du post que tu viens de publier.",
+        video: "Ce post a été publié en vidéo. Supprime-le et republie-le avec l'onglet Photos, puis colle le nouveau lien.",
+        profil: "C'est le lien de ton profil, pas du post. Ouvre le post lui-même, touche Partager › Copier le lien.",
+        autre_handle: "Ce post n'est pas sur ton compte @{{handle}}. Publie-le depuis @{{handle}} et colle ce lien.",
+        format: "Le lien doit ressembler à https://www.tiktok.com/@{{handle}}/photo/… Ouvre ton post, touche Partager › Copier le lien.",
+      },
       empty: "Aucun post.",
       apercu: "Aperçu",
       ouvrir: "Ouvrir",

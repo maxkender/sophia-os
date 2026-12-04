@@ -3,6 +3,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogFooter, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
 import { useAuth } from "@/features/auth/AuthContext";
+import { AnnonceReponsePopup } from "./AnnonceReponsePopup";
 import { annonceVue, lireAnnonces } from "./api";
 import { texteAvecGras } from "./gras";
 
@@ -10,7 +11,13 @@ import { texteAvecGras } from "./gras";
 export function AnnoncesPopup() {
   const { roleReel } = useAuth();
   if (roleReel !== "poster") return null;
-  return <Annonces />;
+  return (
+    <>
+      <Annonces />
+      {/* 04/12 : le pop-up du vendredi, à réponse libre (0947). */}
+      <AnnonceReponsePopup />
+    </>
+  );
 }
 
 function Annonces() {

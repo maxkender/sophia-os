@@ -1,0 +1,472 @@
+{
+ "id": "iv-009",
+ "theme": "amarillo",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7677786681818369288",
+  "vues": 439900,
+  "publie_le": "2026-08-25",
+  "accroche": "3 Hobbies que puedes aprender si estás aburrida"
+ },
+ "titre": {
+  "es": "3 Hobbies para un domingo en casa",
+  "en": "3 Hobbies for a Sunday at home",
+  "sr": "3 hobija za nedelju kod kuće",
+  "hu": "3 hobbi egy otthoni vasárnapra",
+  "it": "3 hobby per una domenica a casa",
+  "ro": "3 hobby-uri pentru o duminică acasă",
+  "de": "3 Hobbys für einen Sonntag zu Hause"
+ },
+ "legendes": {
+  "es": "Un domingo sin pantallas también puede ser increíble ☀️🎻 #hobbies #domingo #aprender #encasa #fyp",
+  "en": "A screen-free Sunday can be amazing too ☀️🎻 #hobbies #sunday #learning #athome #fyp",
+  "sr": "Nedelja bez ekrana može da bude sjajna ☀️🎻 #hobiji #nedelja #učenje #kodkuće #fyp",
+  "hu": "Egy képernyő nélküli vasárnap is lehet csodás ☀️🎻 #hobbi #vasárnap #tanulás #otthon #fyp",
+  "it": "Anche una domenica senza schermi può essere fantastica ☀️🎻 #hobby #domenica #imparare #acasa #fyp",
+  "ro": "O duminică fără ecrane poate fi minunată ☀️🎻 #hobby #duminica #invatare #acasa #fyp",
+  "de": "Ein Sonntag ohne Bildschirm kann richtig schön sein ☀️🎻 #hobbys #sonntag #lernen #zuhause #fyp"
+ },
+ "musique": {
+  "titre": "Ghibli-style nostalgic waltz",
+  "url": "https://www.tiktok.com/music/Ghibli-style-nostalgic-waltz-6817306569852585985"
+ },
+ "notes": "Full test : accroche neuve « 3 Hobbies para un domingo en casa », au format amarillo de sa famille « 3 Hobbies… » (927,6 k, 439,9 k). Hobbies à nous (musique classique, regarder des tableaux, jardinage), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Faits : Les Quatre Saisons de Vivaldi (concertos publiés en 1725) ; The Harvesters de Pieter Bruegel l’Ancien (1565, Met 435809) faisait partie d’une série de six tableaux sur les moments de l’année, dont cinq subsistent (notice du Met). 7 langues traduites à la main (4/12).",
+ "oeuvres": {},
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies",
+     "para un",
+     "{domingo}",
+     "en {casa}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies",
+     "for a",
+     "{Sunday}",
+     "at {home}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Hobija",
+     "za {nedelju}",
+     "kod {kuće}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Hobbi egy",
+     "{otthoni}",
+     "{vasárnapra}"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Hobby per",
+     "una {domenica}",
+     "a {casa}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Hobby-uri",
+     "pentru o",
+     "{duminică}",
+     "{acasă}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Hobbys für",
+     "einen {Sonntag}",
+     "zu {Hause}"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 900,
+     "y": 120,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Música clásica",
+    "texte": "¿Sabrías reconocer **Las cuatro estaciones** de **Vivaldi** al escucharlas?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Compositores famosos",
+     "Los instrumentos",
+     "Leer una partitura",
+     "Una sinfonía entera"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Classical music",
+    "texte": "Could you recognise **Vivaldi**'s **Four Seasons** when you hear them?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Famous composers",
+     "The instruments",
+     "Reading a score",
+     "A whole symphony"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Klasičnu muziku",
+    "texte": "Da li bi prepoznala **Četiri godišnja doba** od **Vivaldija** kad ih čuješ?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Čuvene kompozitore",
+     "Instrumente",
+     "Čitanje nota",
+     "Celu simfoniju"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Komolyzenét",
+    "texte": "Felismernéd **Vivaldi** **Négy évszakát**, ha meghallod?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Híres zeneszerzők",
+     "A hangszerek",
+     "Kottaolvasás",
+     "Egy teljes szimfónia"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Musica classica",
+    "texte": "Sapresti riconoscere **Le quattro stagioni** di **Vivaldi** ascoltandole?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Compositori famosi",
+     "Gli strumenti",
+     "Leggere uno spartito",
+     "Una sinfonia intera"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Muzică clasică",
+    "texte": "Ai recunoaște **Anotimpurile** lui **Vivaldi** când le auzi?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Compozitori celebri",
+     "Instrumentele",
+     "Cititul partiturii",
+     "O simfonie întreagă"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Klassische Musik",
+    "texte": "Würdest du **Vivaldis** **Vier Jahreszeiten** beim Hören erkennen?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Berühmte Komponisten",
+     "Die Instrumente",
+     "Noten lesen",
+     "Eine ganze Sinfonie"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    },
+    {
+     "image": "images/oeuvres/moissonneurs.jpg",
+     "x": 730,
+     "y": 920,
+     "l": 330,
+     "rot": 3
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Aprende a",
+    "titre": "Mirar cuadros",
+    "texte": "¿Sabías que **Los cosechadores** de **Bruegel** era parte de una serie de seis cuadros?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Las escenas ocultas",
+     "Su historia"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn to",
+    "titre": "Look at paintings",
+    "texte": "Did you know **Bruegel**'s **The Harvesters** was part of a series of six paintings?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "The hidden scenes",
+     "Its story"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči da",
+    "titre": "Gledaš slike",
+    "texte": "Da li si znala da su **Žeteoci** od **Brojgela** deo serije od šest slika?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Skrivene scene",
+     "Njihovu priču"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj meg",
+    "titre": "Képeket nézni",
+    "texte": "Tudtad, hogy **Bruegel** **Aratók** című képe egy hatrészes sorozat része volt?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "A rejtett jeleneteket",
+     "A történetét"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara a",
+    "titre": "Guardare i quadri",
+    "texte": "Sapevi che **I mietitori** di **Bruegel** faceva parte di una serie di sei quadri?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Le scene nascoste",
+     "La sua storia"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață să",
+    "titre": "Privești tablouri",
+    "texte": "Știai că **Secerătorii** lui **Bruegel** făcea parte dintr-o serie de șase tablouri?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Scenele ascunse",
+     "Povestea lui"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne,",
+    "titre": "Bilder anzusehen",
+    "texte": "Wusstest du, dass **Die Kornernte** von **Bruegel** Teil einer Serie von sechs Bildern war?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Versteckte Szenen",
+     "Seine Geschichte"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Jardinería",
+    "texte": "¿Sabrías hacer que una planta vuelva a **florecer** al año siguiente?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Plantas fáciles",
+     "Cuándo regar",
+     "Hacer esquejes",
+     "Un mini huerto"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Gardening",
+    "texte": "Could you make a plant **bloom** again the next year?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Easy plants",
+     "When to water",
+     "Taking cuttings",
+     "A mini vegetable patch"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Baštovanstvo",
+    "texte": "Da li bi umela da učiniš da biljka ponovo **procveta** sledeće godine?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Lake biljke",
+     "Kada zalivati",
+     "Reznice",
+     "Mini baštu"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Kertészkedni",
+    "texte": "Újra **virágba** tudnál hozni egy növényt a következő évben?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Könnyű növények",
+     "Mikor öntözz",
+     "Dugványozás",
+     "Egy mini kert"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Giardinaggio",
+    "texte": "Sapresti far **rifiorire** una pianta l'anno dopo?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Piante facili",
+     "Quando annaffiare",
+     "Fare talee",
+     "Un mini orto"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Grădinărit",
+    "texte": "Ai ști să faci o plantă să **înflorească** din nou anul următor?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Plante ușoare",
+     "Când să uzi",
+     "Butășirea",
+     "O mini grădină"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Gärtnern",
+    "texte": "Könntest du eine Pflanze im nächsten Jahr wieder zum **Blühen** bringen?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Pflegeleichte Pflanzen",
+     "Wann man gießt",
+     "Stecklinge ziehen",
+     "Ein Mini-Beet"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "No dejes que el {doomscrolling} te robe el {domingo}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Don't let {doomscrolling} steal your {Sunday}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ne dozvoli da ti {doomscrolling} ukrade {nedelju}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Ne hagyd, hogy a {doomscrolling} elvegye a {vasárnapodat}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Non lasciare che il {doomscrolling} ti rubi la {domenica}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Nu lăsa {doomscrolling-ul} să-ți fure {duminica}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lass dir deinen {Sonntag} nicht vom {Doomscrolling} stehlen"
+    ]
+   }
+  }
+ ]
+}

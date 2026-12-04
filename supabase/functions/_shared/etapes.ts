@@ -105,6 +105,8 @@ export interface RecrueAccueil {
   slack_connu?: boolean;
   /** 0592 : payé par Ruul (canal_paie = 'ruul') : pas de contrat Upwork, relances par email. */
   ruul?: boolean;
+  /** 03/12 : le canal de paie (upwork | ruul | mellow). */
+  canal_paie?: string | null;
   contrat_id: string | null;
   compte_id: string | null;
   handle: string | null;

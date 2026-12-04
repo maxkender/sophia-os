@@ -21,7 +21,10 @@
   "sv": "3 färdigheter som får dig att verka smartare",
   "tr": "Seni daha zeki gösteren 3 beceri",
   "et": "3 oskust, millega näed targem välja",
-  "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis"
+  "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis",
+  "fi": "3 taitoa, joilla näytät fiksummalta",
+  "no": "3 ferdigheter som får deg til å virke smartere",
+  "sr": "3 veštine zbog kojih izgledaš pametnije"
  },
  "legendes": {
   "en": "3 Skills That Make You Look Smarter #selfimprovement #learnontiktok #skills",
@@ -42,13 +45,16 @@
   "sv": "3 färdigheter som får dig att verka smartare #färdigheter #självutveckling #lärande",
   "tr": "Seni daha zeki gösteren 3 beceri #beceriler #kişiselgelişim #öğrenme",
   "et": "3 oskust, millega näed targem välja #oskused #eneseareng #õppimine",
-  "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis #įgūdžiai #saviugda #mokymasis"
+  "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis #įgūdžiai #saviugda #mokymasis",
+  "fi": "3 taitoa, joilla näytät fiksummalta #itsensäkehittäminen #oppiminen #taidot",
+  "no": "3 ferdigheter som får deg til å virke smartere #selvutvikling #læring #ferdigheter",
+  "sr": "3 veštine zbog kojih izgledaš pametnije #veštine #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "cta A. Déclinaison G1 de fa-059 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Skills That Make You Look Smarter »), traductions du parent ; autres étapes (mémoire, échecs, Rubik's cube), autre CTA, autre son (0671). Sophia à l'étape 3. Langues des comptes du label (7), vidéos natives par langue. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (titres, couverture et légendes repris du parent fa-059). 29/11 : ajouté en et et lt ; faute de vidéo native, les échecs deviennent le sudoku en et.",
+ "notes": "cta A. Déclinaison G1 de fa-059 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Skills That Make You Look Smarter »), traductions du parent ; autres étapes (mémoire, échecs, Rubik's cube), autre CTA, autre son (0671). Sophia à l'étape 3. Langues des comptes du label (7), vidéos natives par langue. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (titres, couverture et légendes repris du parent fa-059). 29/11 : ajouté en et et lt ; faute de vidéo native, les échecs deviennent le sudoku en et. 04/12 : ajouté en fi, no, sr (couverture et titre de fa-059) ; le palais de mémoire en anglais en fi.",
  "slides": [
   {
    "type": "couverture",
@@ -375,6 +381,57 @@
       }
      ]
     ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "3 TAITOA",
+       "bronze": true
+      }
+     ],
+     "JOILLA NÄYTÄT",
+     [
+      {
+       "t": "FIKSUMMALTA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "3 FERDIGHETER",
+       "bronze": true
+      }
+     ],
+     "SOM FÅR DEG TIL Å",
+     [
+      {
+       "t": "VIRKE SMARTERE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "3 VEŠTINE",
+       "bronze": true
+      }
+     ],
+     "ZBOG KOJIH",
+     [
+      {
+       "t": "IZGLEDAŠ PAMETNIJE",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -663,6 +720,51 @@
      "duree": "04:51",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjsgcpDrVz8cjFyELc-EiYYbr7yckod2gbj1tn2lxCDCM=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "MUISTA",
+     "MITÄ TAHANSA"
+    ],
+    "video": {
+     "id": "p9IOqd1LpkA",
+     "titre": "The Memory Palace : Can You Do It?",
+     "chaine": "Sprouts",
+     "vues": "718 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "3.35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HUSK",
+     "HVA SOM HELST"
+    ],
+    "video": {
+     "id": "xwbU_tMfrXM",
+     "titre": "Husketeknikk - Reiserute",
+     "chaine": "tvmarienlyst",
+     "vues": "855 avspillinger",
+     "date": "for 14 år siden",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxn4yjlKhI3GCEu9UpfySM4-umzfEI1in9qpoaXksrIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ZAPAMTI",
+     "BILO ŠTA"
+    ],
+    "video": {
+     "id": "EMDRPZjSxlA",
+     "titre": "Kako Sam Poboljšao Pamćenje Fajnmenovom Tehnikom",
+     "chaine": "Online Lekcije",
+     "vues": "120 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "3.42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -950,6 +1052,51 @@
      "duree": "57:11",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mb4EE68VOkHooF-XhHaTbt-Zqk6TxLY8jKQd3o3hWlGA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "PELAA",
+     "SHAKKIA"
+    ],
+    "video": {
+     "id": "q2Se3AGVJDE",
+     "titre": "Shakin säännöt haltuun tämän videon kautta!",
+     "chaine": "Saulin Shakki",
+     "vues": "23 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "16.31",
+     "avatar": "https://yt3.ggpht.com/VqikIqyZ6OpQZHMke6w0TXnQbAQioFex8OpA1AfE1lWTavClvyg6_mP59Akab3fSAkFlBjhBug=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SPILL",
+     "SJAKK"
+    ],
+    "video": {
+     "id": "V299mtn9Okg",
+     "titre": "Hvordan spiller man sjakk (del 1/5) - BRIKKENES BEVEGELSER",
+     "chaine": "Sjakktreneren",
+     "vues": "9,4k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "8:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxA6rlqHJJgrSKBZqOI3keARBM7EM_Cx-wYI5mpXw9Mg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "IGRAJ",
+     "ŠAH"
+    ],
+    "video": {
+     "id": "hMr58ok-jhI",
+     "titre": "Šta treba raditi u otvaranju, a šta ne?! (PRINCIPI OTVARANJA)",
+     "chaine": "Šah Klub Pobednik",
+     "vues": "136 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "13.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjBA5upHpUrthDa14X-VDRz16APU8qJJ8BImB4w4chGQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1199,6 +1346,45 @@
      "texte": [
       "kasdien išmok ką nors naujo,",
       "per 5 minutes."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "TIEDÄ AINA",
+     "HAUSKA FAKTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi joka päivä jotain uutta,",
+      "5 minuutissa."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "HA ALLTID",
+     "ET MORSOMT FAKTUM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noe nytt hver dag,",
+      "på 5 minutter."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "UVEK ZNAJ",
+     "NEKU ZANIMLJIVOST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
      ]
     }
    }
@@ -1488,6 +1674,51 @@
      "date": "prieš 9 metus",
      "duree": "21:56",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGpw2YJJ6yBSWvfTyUFz-YXHw-dXjRPBnrOXaPsIDrXzg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "RATKAISE",
+     "RUBIKIN KUUTIO"
+    ],
+    "video": {
+     "id": "dNq8GaLAKAs",
+     "titre": "Opi ratkaisemaan Rubikin kuutio 15 minuutissa (Aloittelijan metodi)",
+     "chaine": "Kuutiostore",
+     "vues": "140 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "14.25",
+     "avatar": "https://yt3.ggpht.com/T99m7K_AnKscZ8PTJ1D8dStwnu0Vyoru_nwCLZ65tBimo7B_1L01_lSUTeNQm5IpOIg9Hw3B2q4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LØS EN",
+     "RUBIKS KUBE"
+    ],
+    "video": {
+     "id": "WQZAglyeMT4",
+     "titre": "Slik Løser Du En Rubik's Kube | Trinn 1 - Bli Kjent Med Kuben",
+     "chaine": "MasterCubeStore",
+     "vues": "62k avspillinger",
+     "date": "for 3 år siden",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/R5NNz0n3F9qHH_txvrRCN1ksBA8F7c1n2-gpvNgx2i1jC27msIXR9gHGjbUG0LZ5XQVE4sShjw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SLOŽI",
+     "RUBIKOVU KOCKU"
+    ],
+    "video": {
+     "id": "r2JEev05mpk",
+     "titre": "Kako složiti Rubikovu kocku? (početnička metoda)",
+     "chaine": "Maja Zavišić",
+     "vues": "115 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "11.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxh3w-x1vh8bcy7j3XWNKRlUEl6FaR89HsNSyUww8=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

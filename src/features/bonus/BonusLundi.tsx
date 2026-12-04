@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 
 import { DonnerBonus } from "./DonnerBonus";
 import { envoyerBonus, lireCarteBonus, payerBonusRuul, retirerBonus, type LigneBonusLundi } from "./api";
-import { delaiCm, jourMois, LIBELLE_TYPE, totaux } from "./lundi";
+import { canalBonus, delaiCm, jourMois, LIBELLE_TYPE, totaux } from "./lundi";
 
 const dollars = (n: number) => `${Number(n).toFixed(2)} $`;
 
@@ -60,6 +60,7 @@ export function BonusLundi({ avecDonner = true }: { avecDonner?: boolean }) {
           <b>{dollars(t.totalFrais)}</b>
           {c.paye > 0 ? ` · déjà payé ${dollars(c.paye)}` : ""}. Rien ne part sans « Tout envoyer ».
           {t.nRuul > 0 ? <span className="block" data-testid="bonus-ruul-total">+ {t.nRuul} à payer via Ruul : {dollars(t.totalRuul)} (ajoutés automatiquement au paiement Ruul de la semaine, sans validation)</span> : null}
+          {t.nMellow > 0 ? <span className="block" data-testid="bonus-mellow-total">+ {t.nMellow} à payer via Mellow : {dollars(t.totalMellow)} (dans le lot Mellow du lundi, page Mellow)</span> : null}
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
@@ -109,13 +110,16 @@ function Ligne({ l, occupe, retirer, payerRuul }: {
   const delai = delaiCm(l);
   const retiree = l.statut === "retire";
   const envoyee = Boolean(l.envoi_at) || l.statut === "paye";
-  const ruul = l.canal_paie === "ruul";
+  const canal = canalBonus(l);
+  const ruul = canal === "ruul";
+  const mellow = canal === "mellow";
   return (
     <TRow className={`border-b border-border/40 align-top ${retiree ? "opacity-50" : ""}`} data-testid="bonus-ligne">
       <TCell className="text-xs">{LIBELLE_TYPE[l.type]}</TCell>
       <TCell className="font-medium">
         {l.nom}
         {ruul ? <Badge variant="info" className="ml-1" data-testid="badge-ruul">à payer via Ruul</Badge> : null}
+        {mellow ? <Badge variant="warning" className="ml-1" data-testid="badge-mellow">à payer via Mellow</Badge> : null}
         {!l.contrat_ok ? <span className="block text-xs text-destructive">pas de contrat VIk relié</span> : null}
       </TCell>
       <TCell className="text-xs">
@@ -125,7 +129,7 @@ function Ligne({ l, occupe, retirer, payerRuul }: {
       </TCell>
       <TCell className="text-xs">{l.tarif !== null ? `${l.tarif} $${l.zone ? ` (zone ${l.zone})` : ""}` : "—"}</TCell>
       <TCell>{dollars(l.montant)}</TCell>
-      <TCell className="text-xs">{l.statut === "paye" ? (ruul ? "Payé via Ruul" : "Payé") : retiree ? "Retirée" : envoyee ? "Envoi en cours / échec" : ruul ? "À payer via Ruul" : "À valider"}</TCell>
+      <TCell className="text-xs">{l.statut === "paye" ? (ruul ? "Payé via Ruul" : mellow ? "Payé via Mellow" : "Payé") : retiree ? "Retirée" : envoyee ? "Envoi en cours / échec" : ruul ? "À payer via Ruul" : mellow ? "À payer via Mellow (lot du lundi)" : "À valider"}</TCell>
       <TCell className="text-right">
         {ruul && !envoyee && !retiree ? (
           <Button size="xs" variant="outline" disabled={occupe !== null} onClick={payerRuul}>Payé via Ruul</Button>

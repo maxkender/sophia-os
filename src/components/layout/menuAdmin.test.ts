@@ -38,7 +38,7 @@ describe("menu admin (prompt 22)", () => {
   });
 
   it("OS clair (12/11) : 10 entrées dans le menu, les autres pages rangées dans Réglages", () => {
-    expect(MENU_AUTO.map((m) => m.cle)).toEqual(["aujourdhui", "problemes", "posteurs", "ruul", "upwork", "decisions", "rapport_kills", "paie", "support", "reglages"]);
+    expect(MENU_AUTO.map((m) => m.cle)).toEqual(["aujourdhui", "problemes", "posteurs", "ruul", "mellow", "upwork", "decisions", "rapport_kills", "paie", "support", "reglages"]);
     expect(source).toContain("items: MENU_AUTO.map((m) => ({");
     // Rien n'est perdu : chaque page est au menu ou dans Réglages.
     for (const p of PAGES_AUTO) {

@@ -15,6 +15,7 @@ import { useAuth } from "@/features/auth/AuthContext";
 import { useTranslation } from "react-i18next";
 
 import { PopupDouble } from "@/features/doubles/PopupDouble";
+import { estInfoMellow, lienMellowDuTexte } from "@/features/mellow/setup";
 
 import { marquerMessageLu, mesMessages, monTarifSemaine, repondreDouble, type MonMessage } from "./api";
 
@@ -40,6 +41,9 @@ export const EN = {
   // 18/11 : la relance « finir son installation Ruul » (même pop-up « info », autre titre et autre bouton).
   ruulTitre: "Finish your Ruul setup",
   ouvrirRuul: "Open Ruul",
+  // 03/12 : la même relance pour Mellow (tous les posteurs sauf les US).
+  mellowTitre: "Finish your Mellow setup",
+  ouvrirMellow: "Open Mellow",
 } as const;
 
 /**
@@ -106,16 +110,18 @@ function Info({ message }: { message: MonMessage }) {
     lu.mutate();
     window.setTimeout(() => document.querySelector('[data-testid="bloc-parrainer"]')?.scrollIntoView({ behavior: "smooth", block: "start" }), 300);
   };
-  const ruul = estInfoRuul(message.texte);
+  const mellow = estInfoMellow(message.texte);
+  // Un message Mellow prime (il peut citer l'ancien lien Ruul pour expliquer le changement).
+  const ruul = mellow || estInfoRuul(message.texte);
   return (
     <Dialog open disablePointerDismissal>
-      <DialogPopup showCloseButton={false} className="max-w-md" data-testid={ruul ? "popup-ruul" : "popup-info"}>
+      <DialogPopup showCloseButton={false} className="max-w-md" data-testid={mellow ? "popup-mellow" : ruul ? "popup-ruul" : "popup-info"}>
         <DialogHeader>
           <div className="flex items-center gap-3">
             <span className={ruul ? "flex size-10 items-center justify-center rounded-xl bg-warning/15 text-warning-foreground" : "flex size-10 items-center justify-center rounded-xl bg-success/15 text-success-foreground"}>
               {ruul ? <Wallet className="size-5" /> : <Gift className="size-5" />}
             </span>
-            <DialogTitle className="text-base">{ruul ? EN.ruulTitre : EN.infoTitre}</DialogTitle>
+            <DialogTitle className="text-base">{mellow ? EN.mellowTitre : ruul ? EN.ruulTitre : EN.infoTitre}</DialogTitle>
           </div>
         </DialogHeader>
         <DialogPanel>
@@ -131,10 +137,10 @@ function Info({ message }: { message: MonMessage }) {
               disabled={lu.isPending}
               onClick={() => {
                 lu.mutate();
-                window.open("https://app.ruul.io", "_blank", "noopener");
+                window.open(mellow ? lienMellowDuTexte(message.texte) : "https://app.ruul.io", "_blank", "noopener");
               }}
             >
-              {EN.ouvrirRuul}
+              {mellow ? EN.ouvrirMellow : EN.ouvrirRuul}
             </Button>
           ) : (
             <Button disabled={lu.isPending} onClick={parrainer}>

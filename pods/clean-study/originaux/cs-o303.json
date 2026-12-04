@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o303",
+  "type_bleo": "full_test",
+  "titre": "how i bounce back after a bad week at school #studytok #studymotivation #school",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 4/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle motivation. Santé générale, rien de médical. Gestes vrais : une soirée vraiment libre, écrire ce qui s'est passé, une seule chose à changer, un fait curieux pour se relancer (slide Sophia, 5), ranger son bureau, en parler à quelqu'un. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "0a1306ce",
+      "texte_overlay": "how i bounce back after a bad week\nat school",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "6484b9f7",
+      "texte_overlay": "one evening fully off.\nno books, no guilt.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a80f3e5b",
+      "texte_overlay": "i write down what happened.\nfacts, in 5 lines.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "da10719e",
+      "texte_overlay": "i pick one thing to change.\nnot ten. one.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "d305b097",
+      "texte_overlay": "monday morning, one curious fact about a lesson.\nit makes me want to open the textbook again.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "monday morning, one curious fact about a lesson\non a micro-learning app like the Sophia app.\nit makes me want to open the textbook again."
+    },
+    {
+      "position": 6,
+      "media_id": "63939bfe",
+      "texte_overlay": "i tidy my desk.\na fresh start i can see.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "96f9b31e",
+      "texte_overlay": "and i talk to someone.\na bad week is lighter when it's shared.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

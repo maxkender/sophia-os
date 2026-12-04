@@ -7,7 +7,7 @@ import { supabase } from "@/lib/supabase/client";
  */
 
 export type Niveau = "bot" | "adrien" | "max";
-export type Portee = "tous" | "ruul" | "upwork";
+export type Portee = "tous" | "ruul" | "upwork" | "mellow";
 
 export const NIVEAUX: readonly Niveau[] = ["bot", "adrien", "max"];
 export const ACTIONS = ["lien_mot_de_passe", "renvoi_parrainage", "pseudo_tiktok", "email_ruul", "arret", "lien_slack", "prevenir_max"] as const;
@@ -43,7 +43,7 @@ export interface ResultatBot {
   decision: DecisionBot;
   texte: string;
   regle_utilisee: string | null;
-  plateforme: "ruul" | "upwork" | null;
+  plateforme: "ruul" | "upwork" | "mellow" | null;
   action_prevue: { action: string; valeur: string | null; executee: boolean } | null;
   /** 0683 : ce que le bot a lu avant de répondre. */
   lu?: {
@@ -59,7 +59,7 @@ export interface ResultatBot {
 }
 
 export interface ProfilFictif {
-  plateforme: "ruul" | "upwork";
+  plateforme: "ruul" | "upwork" | "mellow";
   zone: string;
   etape: string;
   statut: string;
@@ -118,7 +118,7 @@ export interface DemandeSuivi {
   poster_id: string | null;
   type: "question" | "probleme";
   categorie: string | null;
-  plateforme: "ruul" | "upwork";
+  plateforme: "ruul" | "upwork" | "mellow";
   source: string;
   texte: string;
   bot_reponse: string | null;
@@ -159,7 +159,7 @@ export interface PosteurTrouve {
   id: string;
   nom: string;
   email: string | null;
-  plateforme: "ruul" | "upwork";
+  plateforme: "ruul" | "upwork" | "mellow";
 }
 
 /** Un vrai posteur, par prénom, nom ou email (5 au plus). */
@@ -173,7 +173,7 @@ export async function chercherPosteurs(q: string): Promise<PosteurTrouve[]> {
     id: p.id as string,
     nom: [p.prenom, p.nom].filter(Boolean).join(" ") || (p.email as string) || "?",
     email: (p.email as string | null) ?? null,
-    plateforme: p.canal_paie === "ruul" ? "ruul" : "upwork",
+    plateforme: p.canal_paie === "ruul" ? "ruul" : p.canal_paie === "mellow" ? "mellow" : "upwork",
   }));
 }
 

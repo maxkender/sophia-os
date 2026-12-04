@@ -36,6 +36,16 @@ Deno.test("bot v2 : jamais l'autre plateforme, jamais « bot » ni « IA », 3 p
   assertEquals(troisPhrases("See https://a.notion.site/x. Then post."), "See https://a.notion.site/x. Then post.");
 });
 
+Deno.test("03/12 : un posteur Mellow : la réponse du modèle ne cite ni Upwork ni Ruul", () => {
+  const m = { ...o, plateforme: "mellow" as const };
+  assertEquals(appliquerGardeFous({ ...base, reponse: "Finish your Ruul account." }, m).reponse, TEXTE_ON_VERIFIE);
+  assertEquals(appliquerGardeFous({ ...base, reponse: "Check your Upwork milestone." }, m).reponse, TEXTE_ON_VERIFIE);
+  assertEquals(appliquerGardeFous({ ...base, reponse: "You're paid every Monday via Mellow." }, m).reponse, "You're paid every Monday via Mellow.");
+  const p = promptBot({ message: "hi", source: "help", plateforme: "mellow", fiche: "F", contexte: "", infos: [], catalogue: [], historique: [] });
+  assertStringIncludes(p, "Plateforme de paie du posteur : Mellow");
+  assertStringIncludes(p, "PARCOURS MELLOW");
+});
+
 Deno.test("bot v2 : salon public, sujet perso ou montant → Help, jamais de montant", () => {
   const s = { ...o, source: "slack_salon" as const };
   assertStringIncludes(appliquerGardeFous({ ...base, personnel: true }, s).reponse, "Please use Help on your dashboard");

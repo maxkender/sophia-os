@@ -15,7 +15,8 @@
   "tr": "çabuk sıkılıyorsan öğrenmen gereken 10/10 beceriler",
   "sv": "10/10-färdigheter att lära sig om du lätt blir uttråkad",
   "nl": "10/10 skills om te leren als je je snel verveelt",
-  "hu": "10/10 készség, amit tanulj meg, ha hamar unatkozol"
+  "hu": "10/10 készség, amit tanulj meg, ha hamar unatkozol",
+  "sr": "10/10 veštine za one kojima brzo dosadi"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -25,7 +26,8 @@
   "tr": "#beceri #öğrenmek #kişiselgelişim #niş",
   "sv": "#färdigheter #lärande #självutveckling #nisch",
   "nl": "#skills #leren #zelfontwikkeling #niche",
-  "hu": "#készségek #tanulás #önfejlesztés #niche"
+  "hu": "#készségek #tanulás #önfejlesztés #niche",
+  "sr": "#veštine #samorazvoj #učenje #hobi"
  },
  "musique": {
   "titre": "nhạc nền - Gia Đình Huấn Hoa Hồng",
@@ -74,6 +76,11 @@
     "titre": "10/10 készség, amit tanulj meg, ha hamar unatkozol",
     "image": "images/cerveau-12.jpg",
     "legende": "(nem kell hozzá tehetség)"
+   },
+   "sr": {
+    "titre": "10/10 veštine za one kojima brzo dosadi",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(talenat nije potreban)"
    }
   },
   {
@@ -117,6 +124,11 @@
     "titre": "Zsonglőrködés",
     "texte": "három labda, napi tíz perc. a legtöbben pár nap alatt megtanulják az alap kaszkádot, és ez a legjobb szünet, amit az agyad kaphat",
     "image": "images/jonglage.jpg"
+   },
+   "sr": {
+    "titre": "Žongliranje",
+    "texte": "tri loptice, deset minuta dnevno. većina ljudi savlada osnovnu kaskadu za nekoliko dana, i to je najbolja pauza za mozak",
+    "image": "images/jonglage.jpg"
    }
   },
   {
@@ -159,6 +171,11 @@
    "hu": {
     "titre": "Morzeábécé",
     "texte": "hallás után tanuld, ne pontokból és vonalakból. az sos három rövid, három hosszú, három rövid. ha egyszer tudod, mindenhol hallani fogod",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "sr": {
+    "titre": "Morzeova azbuka",
+    "texte": "uči je po zvuku, ne po tačkama i crticama. sos je tri kratka, tri duga, tri kratka. kad je naučiš, čuješ je svuda",
     "image": "images/objets/manipulateur-morse.png"
    }
   },
@@ -204,6 +221,11 @@
     "titre": "Napi egy lecke a Sophián",
     "texte": "10 perc, egy igazi professzor által írt lecke, aztán egy kvíz, hogy megmaradjon. minden nap új téma, így sosem unatkozol",
     "telephone": "accueil"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. svaki dan nova tema, pa ti nikad ne dosadi",
+    "telephone": "accueil"
    }
   },
   {
@@ -247,6 +269,11 @@
     "titre": "Fejszámolás",
     "texte": "kezdd a 11-es trükkel: add össze a két számjegyet, és tedd az összeget középre. 34 × 11 = 374. aztán tanuld meg a négyzetszámokat 25-ig",
     "image": "images/heraclite-sphere.jpg"
+   },
+   "sr": {
+    "titre": "Računanje napamet",
+    "texte": "počni s trikom za 11: saberi dve cifre i stavi zbir u sredinu. 34 × 11 = 374. onda nauči kvadrate do 25",
+    "image": "images/heraclite-sphere.jpg"
    }
   },
   {
@@ -289,6 +316,11 @@
    "hu": {
     "titre": "Vakon gépelés",
     "texte": "soha ne nézz a billentyűzetre. pár hétig napi 15 perc, és soha többé nem gépelsz két ujjal",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "sr": {
+    "titre": "Kucanje bez gledanja",
+    "texte": "ne gledaj u tastaturu. 15 minuta dnevno nekoliko nedelja i zauvek prestaješ da kucaš sa dva prsta",
     "image": "images/machine-ecrire-scene.jpg"
    }
   }

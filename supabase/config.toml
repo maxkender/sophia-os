@@ -181,6 +181,9 @@ verify_jwt = false
 [functions.preparation]
 verify_jwt = false
 
+[functions.qualite-posts]
+verify_jwt = false
+
 [functions.rattrapage-elo]
 verify_jwt = false
 

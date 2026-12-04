@@ -260,7 +260,7 @@ export interface BonusQuestionnaire {
   id: string;
   poster_id: string;
   nom: string;
-  canal_paie: "upwork" | "ruul";
+  canal_paie: "upwork" | "ruul" | "mellow";
   lundi: string;
   montant: number;
   statut: "a_valider" | "a_payer" | "paye" | "retire";

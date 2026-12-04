@@ -19,6 +19,8 @@ export default function Faq({ t, onContrat, onPrivacy }: { t: T; onContrat: () =
             <details key={n} className="carte faq__item">
               <summary className="h3">{t(`faq.${n}.q`)}</summary>
               <p>{t(`faq.${n}.a`)}</p>
+              {/* 03/12 : Mellow partout, Ruul aux États-Unis. */}
+              {(n === 4 || n === 10) && <p className="discret">{t("faq.us")}</p>}
               {n === 2 && <button type="button" className="lien" onClick={onPrivacy}>{t("faq.privacy")}</button>}
               {n === 3 && <button type="button" className="lien" onClick={onContrat}>{t("faq.contract")}</button>}
             </details>

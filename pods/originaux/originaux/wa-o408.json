@@ -1,0 +1,50 @@
+{
+ "source_id": "wa-o408",
+ "type_bleo": "full_test",
+ "titre": "things you should know before turning 25 #life #advice #twenties #growth #selfimprovement",
+ "musique_titre": "worry (ultra slowed)",
+ "musique_url": "https://www.tiktok.com/music/worry-ultra-slowed-7654785567999739913",
+ "inspirations": [
+  "568ae17a-0107-43fc-b9ed-c493bf8e4bda"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mentoridaily, 568ae17a). full test BLEO : accroche jamais faite (format « things you should know before turning X »). cta C (slide Sophia en position 4, conseil à la 1re personne). Slide Sophia en position 4.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b2545d8d-887c-464b-a50d-5f995e536009",
+   "texte_overlay": "things you should know\nbefore turning 25",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7673567021400870166/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "5eeb35e7-bc4e-4206-80c3-0aeaf8df323a",
+   "texte_overlay": "friends will change\n\nsome friendships fade as everyone grows in different directions. it isn't anyone's fault, and keeping the few that truly matter is far better than keeping them all.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7673567021400870166/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "c3e502fc-d551-4af5-83ca-51e29f1526e7",
+   "texte_overlay": "nobody has it figured out\n\nthe people who look like they have everything sorted are usually just as lost as you are. everyone is learning as they go, even the adults you admire most.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7673567021400870166/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "de6ae4ea-13c1-42a6-b5c9-78c912e1727b",
+   "texte_overlay": "learning never stops\n\nschool ends, but the people who keep learning on their own are the ones who stand out for the rest of their lives. curiosity is the one habit that keeps paying you back every single year.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7673567021400870166/4.jpg",
+   "texte_sophia": "learning never stops\n\ni promised myself i'd never stop learning after school. i spend 5 minutes a day on one lesson in the Sophia app, art or history, and i know so much more than i did at 20."
+  },
+  {
+   "position": 5,
+   "media_id": "4dbfb560-4593-4931-b235-e717af947971",
+   "texte_overlay": "your health matters now\n\nthe way you sleep, eat and move in your twenties shapes how you feel for decades. small healthy habits now are a gift to the person you'll be at forty.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7673567021400870166/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "40ed8926-8b50-4922-88dc-2fdcee943261",
+   "texte_overlay": "it's ok to start over\n\nyou can change your studies, your city or your whole plan at any age. starting over is not failing, it is simply choosing a life that fits you better.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7673567021400870166/6.jpg"
+  }
+ ]
+}

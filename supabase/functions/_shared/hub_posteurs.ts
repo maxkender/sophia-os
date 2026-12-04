@@ -539,3 +539,11 @@ export function zoneEtTarifSignes(
   const tarif = tarifValide(envoye.tarif_semaine) ?? (zone ? tarifValide(tarifs[zone]) : null);
   return { zone, tarif };
 }
+
+/**
+ * 03/12 (Max) : la plateforme de paie d'un nouveau posteur du site : Ruul aux États-Unis (Mellow ne paie pas les cartes
+ * américaines), Mellow partout ailleurs. L'invitation Mellow part de la fonction `mellow` (jamais de hub-posteurs).
+ */
+export function canalPaieRecrue(pays: string | null | undefined): "ruul" | "mellow" {
+  return String(pays ?? "").trim().toUpperCase() === "US" ? "ruul" : "mellow";
+}

@@ -27,7 +27,8 @@
   "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną!",
   "no": "10/10 ferdigheter du kan lære på én dag!",
   "et": "10/10 oskust, mida saad õppida ühe päevaga!",
-  "fi": "10/10 taitoa, jotka opit yhdessä päivässä!"
+  "fi": "10/10 taitoa, jotka opit yhdessä päivässä!",
+  "sr": "10/10 veština koje možeš naučiti za jedan dan!"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Day! #skills #learnontiktok #selfmastery",
@@ -51,13 +52,14 @@
   "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną! #įgūdžiai #saviugda #mokymasis",
   "no": "10/10 ferdigheter du kan lære på én dag! #ferdigheter #selvutvikling #læring",
   "et": "10/10 oskust, mida saad õppida ühe päevaga! #oskused #eneseareng #õppimine",
-  "fi": "10/10 taitoa, jotka opit yhdessä päivässä! #taidot #itsensäkehittäminen #oppiminen"
+  "fi": "10/10 taitoa, jotka opit yhdessä päivässä! #taidot #itsensäkehittäminen #oppiminen",
+  "sr": "10/10 veština koje možeš naučiti za jedan dan! #veštine #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "cta A. Reprise de l'accroche de fa-002 et fa-020 (une seule fois sur 7 jours) : étapes nouvelles (avion de papier, mélange de cartes, Rubik's cube), autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 19/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (titre et couverture de fa-002) ; faute de vidéo native, l'avion en papier devient le dessin en perspective en sl, et le mélange de cartes aussi en hu. 20/11 soir : ajouté en lt, no, et et fi ; faute de vidéo native, l'avion en papier devient les échecs en et, et le mélange de cartes aussi en no.",
+ "notes": "cta A. Reprise de l'accroche de fa-002 et fa-020 (une seule fois sur 7 jours) : étapes nouvelles (avion de papier, mélange de cartes, Rubik's cube), autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 19/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (titre et couverture de fa-002) ; faute de vidéo native, l'avion en papier devient le dessin en perspective en sl, et le mélange de cartes aussi en hu. 20/11 soir : ajouté en lt, no, et et fi ; faute de vidéo native, l'avion en papier devient les échecs en et, et le mélange de cartes aussi en no. 04/12 : ajouté en sr (titre de fa-002 sr), vidéos natives.",
  "slides": [
   {
    "type": "couverture",
@@ -383,6 +385,23 @@
      [
       {
        "t": "YHDESSÄ PÄIVÄSSÄ!",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠTINA KOJE MOŽEŠ",
+     [
+      {
+       "t": "NAUČITI ZA JEDAN DAN!",
        "bronze": true
       }
      ]
@@ -720,6 +739,21 @@
      "duree": "1.06",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXWY3k9GLj1diHc-RylSoK7hUJ6hhIa5KPc7yFwq-NOg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVI NAJBOLJI",
+     "AVION OD PAPIRA"
+    ],
+    "video": {
+     "id": "8U5Kbp9dsw0",
+     "titre": "NAJBOLJI AVION OD PAPIRA KOJI LETI JAKO DUGO | How to Make a Paper Airplane that Flies 100 Meters",
+     "chaine": "NAJLA",
+     "vues": "103 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "3.21",
+     "avatar": "https://yt3.ggpht.com/Js9UfPG0dC6dg6db494YR66Dfmt7xtUthoEPzXFvQEjR812u_CgKcL7vS9kKRvrgDaJ-PIqsuys=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1053,6 +1087,21 @@
      "duree": "5.05",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_n3_SIQjBq88FMB9rLCFbsm0YXjU_mrirvLbInJMyYnRo4=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sr": {
+    "titre": [
+     "MEŠAJ KARTE",
+     "KAO PROFESIONALAC"
+    ],
+    "video": {
+     "id": "FIl5e-HoP_w",
+     "titre": "Kako Savrseno Promesati Karte-Faro Shuffle",
+     "chaine": "Jacks&Jokers15",
+     "vues": "102 hilj. pregleda",
+     "date": "pre 9 godina",
+     "duree": "3.56",
+     "avatar": "https://yt3.ggpht.com/H4CJR2exrE5vHLR2kWMw6c7tYKy5h34-SVZF5wjanb-J5gpPmldgBUcH9E0dVH7W_s-47ysVeg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1341,6 +1390,19 @@
      "texte": [
       "opi joka päivä jotain uutta,",
       "5 minuutissa."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI NOVU ČINJENICU",
+     "ZA 5 MINUTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
      ]
     }
    }
@@ -1675,6 +1737,21 @@
      "date": "4 vuotta sitten",
      "duree": "14.25",
      "avatar": "https://yt3.ggpht.com/T99m7K_AnKscZ8PTJ1D8dStwnu0Vyoru_nwCLZ65tBimo7B_1L01_lSUTeNQm5IpOIg9Hw3B2q4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SLOŽI",
+     "RUBIKOVU KOCKU"
+    ],
+    "video": {
+     "id": "r2JEev05mpk",
+     "titre": "Kako složiti Rubikovu kocku? (početnička metoda)",
+     "chaine": "Maja Zavišić",
+     "vues": "115 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "11.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxh3w-x1vh8bcy7j3XWNKRlUEl6FaR89HsNSyUww8=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

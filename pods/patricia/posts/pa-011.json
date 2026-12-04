@@ -1,0 +1,423 @@
+{
+ "id": "pa-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7456119980380130582",
+  "vues": 280300,
+  "publie_le": "2025-01-04",
+  "accroche": "Meilleur exos dos >>>>>"
+ },
+ "titre": {
+  "fr": "Meilleurs exos dos",
+  "en": "Best back exercises",
+  "hu": "A legjobb hátgyakorlatok",
+  "sr": "Najbolje vežbe za leđa",
+  "it": "Top esercizi per la schiena",
+  "ro": "Top exerciții pentru spate",
+  "pt-BR": "Top exercícios de costas"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance dos 💪\n\n#muscu #dos #salledesport #musculationfemme #pourtoi",
+  "en": "save it for your next back day 💪\n\n#backworkout #gymgirl #back #gym #fyp",
+  "hu": "mentsd el a következő hátedzésedre 💪\n\n#hátedzés #edzőterem #edzés #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening leđa 💪\n\n#leđa #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento schiena 💪\n\n#schiena #palestra #allenamento #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de spate 💪\n\n#spate #sala #antrenament #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de costas 💪\n\n#costas #academia #treino #fitness #fyp"
+ },
+ "musique": {
+  "titre": "7AM - Slowed + Reverb",
+  "url": "https://www.tiktok.com/music/7AM-Slowed-Reverb-7150442374261377026"
+ },
+ "notes": "Preuve : son 6e post le plus vu, « Meilleur exos dos >>>>> » (280,3 k vues, 04/01/2025). Remake SANS IA : sa couverture et 3 de ses 5 exercices au pixel près (images/source/7456119980380130582) ; sa slide 3 est laissée (le filigrane d’une marque sur le dessin), sa slide 4 aussi (son texte touche la tête du dessin). Ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée. Page Calyra ajoutée en 3e, au milieu (« Ton dos se construit aussi à table ») : pour un dos plus fort, les muscles ont besoin de protéines ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7456119980380130582/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456119980380130582",
+   "slide": 1
+  },
+  "images/source/7456119980380130582/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456119980380130582",
+   "slide": 2
+  },
+  "images/source/7456119980380130582/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456119980380130582",
+   "slide": 5
+  },
+  "images/source/7456119980380130582/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456119980380130582",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7456119980380130582/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      40,
+      1040,
+      1000,
+      80
+     ],
+     "taille": 68
+    }
+   ],
+   "fr": {
+    "q": "Meilleurs exos dos >>>>>"
+   },
+   "en": {
+    "q": "Best back exercises >>>>>"
+   },
+   "hu": {
+    "q": "A legjobb hátgyakorlatok >>>>>"
+   },
+   "sr": {
+    "q": "Najbolje vežbe za leđa >>>>>"
+   },
+   "it": {
+    "q": "Top esercizi per la schiena >>>>>"
+   },
+   "ro": {
+    "q": "Top exerciții pentru spate >>>>>"
+   },
+   "pt-BR": {
+    "q": "Top exercícios de costas >>>>>"
+   }
+  },
+  {
+   "image": "images/source/7456119980380130582/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      55,
+      462,
+      960,
+      84
+     ],
+     "taille": 61
+    }
+   ],
+   "fr": {
+    "t": "Tirage vertical prise serrée"
+   },
+   "en": {
+    "t": "Close-grip lat pulldown"
+   },
+   "hu": {
+    "t": "Szűk fogású csigás lehúzás"
+   },
+   "sr": {
+    "t": "Povlačenje uskim hvatom"
+   },
+   "it": {
+    "t": "Lat machine presa stretta"
+   },
+   "ro": {
+    "t": "Helcometru, priză îngustă"
+   },
+   "pt-BR": {
+    "t": "Puxada alta pegada fechada"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Ton dos se construit aussi à table",
+    "c": "pour un dos plus fort, tes muscles ont besoin de protéines après la séance : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Your back is built at the table too",
+    "c": "for a stronger back, your muscles need protein after the workout: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A hátad az asztalnál is épül",
+    "c": "az erősebb háthoz az izmaidnak edzés után fehérje kell: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Leđa se grade i za stolom",
+    "c": "za jača leđa mišićima posle treninga trebaju proteini: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "La schiena si costruisce anche a tavola",
+    "c": "per una schiena più forte, dopo l’allenamento i muscoli hanno bisogno di proteine: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Spatele se construiește și la masă",
+    "c": "pentru un spate mai puternic, mușchii au nevoie de proteine după antrenament: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "Suas costas também se constroem à mesa",
+    "c": "pra costas mais fortes, seus músculos precisam de proteína depois do treino: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7456119980380130582/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      50,
+      472,
+      960,
+      94
+     ],
+     "taille": 71
+    }
+   ],
+   "fr": {
+    "t": "Rowing barre"
+   },
+   "en": {
+    "t": "Barbell row"
+   },
+   "hu": {
+    "t": "Döntött törzsű evezés"
+   },
+   "sr": {
+    "t": "Veslanje sa šipkom"
+   },
+   "it": {
+    "t": "Rematore con bilanciere"
+   },
+   "ro": {
+    "t": "Ramat cu bara"
+   },
+   "pt-BR": {
+    "t": "Remada curvada"
+   }
+  },
+  {
+   "image": "images/source/7456119980380130582/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      54,
+      446,
+      960,
+      78
+     ],
+     "taille": 57
+    }
+   ],
+   "fr": {
+    "t": "Pull-over à la poulie"
+   },
+   "en": {
+    "t": "Cable pullover"
+   },
+   "hu": {
+    "t": "Csigás pullover"
+   },
+   "sr": {
+    "t": "Pulover na sajli"
+   },
+   "it": {
+    "t": "Pullover al cavo"
+   },
+   "ro": {
+    "t": "Pullover la helcometru"
+   },
+   "pt-BR": {
+    "t": "Pullover na polia"
+   }
+  }
+ ]
+}

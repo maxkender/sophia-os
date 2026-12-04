@@ -12,6 +12,8 @@
  *       { poster_id, forcer: true } par l'admin (un essai sur une personne).
  *   POST { action: "mon_lien" }   le posteur connecté (bouton « Open my Ruul setup » du dashboard) : son lien frais.
  *   POST { action: "setup_textes" }   le posteur connecté : les textes du bloc « Get paid », dans sa langue.
+ *   POST { action: "setup_textes", plateforme: "mellow" }   03/12 : pareil pour le bloc « Get paid » Mellow (posteurs
+ *       hors US), avec la ligne du numéro fiscal de son pays (« fiscal »). Rien n'est écrit, sauf le cache des traductions.
  *   POST { action: "pays" }   cron quotidien : les pays acceptés par Ruul (inscription, banque) → ruul_pays.
  *   POST { action: "devis", semaine }   admin : POST /payouts/calculate sur les lignes prêtes du lot (READY, validées).
  *       Ne crée rien chez Ruul ; le total à virer (frais compris, en EUR) est gardé sur le lot.
@@ -30,6 +32,7 @@
  */
 import { connecter, lienRuul } from "../_shared/ruul_connect.ts";
 import { TEXTES_SETUP_EN } from "../_shared/ruul_setup.ts";
+import { champsMellowSetup, NOMS_NUMEROS_FISCAUX, SECRETS_MELLOW, TEXTES_MELLOW_SETUP_EN } from "../_shared/mellow_setup.ts";
 import { normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
 import {
   appelRuul, BASES, decouperPaquets, descriptionLigne, descriptionLot, type EnvRuul, pageSuivanteWorkmates, PAGE_WORKMATES, PAQUET_LIGNES,
@@ -427,20 +430,32 @@ Deno.serve(async (request) => {
     const serveur = request.headers.get("x-cron-secret") ? (await assertAuthorised(request)) === null : false;
     const acces = serveur ? null : await assertRole(request, ["poster", "admin"]);
     if (acces instanceof Response) return acces;
+    const mellow = corps.plateforme === "mellow";
     try {
       const supabase = serviceClient();
       let langue: string;
+      const cible = serveur ? null : acces && acces.role === "admin" && typeof corps.poster_id === "string" ? corps.poster_id : acces?.userId ?? null;
       if (serveur && typeof corps.langue === "string") langue = normaliserLangue(corps.langue);
       else {
-        const cible = acces && acces.role === "admin" && typeof corps.poster_id === "string" ? corps.poster_id : acces?.userId ?? null;
         const { data: lg } = cible ? await supabase.rpc("email_langue_poster", { p_poster: cible }) : { data: null };
         langue = normaliserLangue((lg as string | null) ?? "en");
+      }
+      if (mellow) {
+        // 03/12 (Max) : le bloc « Get paid » Mellow, traduit comme celui de Ruul ; + la ligne du numéro fiscal de son pays.
+        let pays: string | null = typeof corps.pays === "string" && serveur ? corps.pays : null;
+        if (cible) {
+          const { data: c } = await supabase.from("comptes").select("pays").eq("poster_id", cible).eq("type_compte", "perso")
+            .not("pays", "is", null).order("created_at").limit(1).maybeSingle();
+          pays = (c as { pays?: string | null } | null)?.pays ?? null;
+        }
+        const { champs, traduit } = await traduireChamps(supabase, langue, champsMellowSetup(pays), [...SECRETS_MELLOW, ...NOMS_NUMEROS_FISCAUX]);
+        return json({ ok: true, langue, traduit, textes: champs });
       }
       const { champs, traduit } = await traduireChamps(supabase, langue, { ...TEXTES_SETUP_EN });
       return json({ ok: true, langue, traduit, textes: champs });
     } catch (e) {
       console.error("[ruul-api] setup_textes", messageErreur(e));
-      return json({ ok: true, langue: "en", traduit: false, textes: TEXTES_SETUP_EN });
+      return json({ ok: true, langue: "en", traduit: false, textes: mellow ? TEXTES_MELLOW_SETUP_EN : TEXTES_SETUP_EN });
     }
   }
   // Créer le paiement Ruul : un admin connecté, et seulement ceux du réglage ruul_api.payeurs (Max).

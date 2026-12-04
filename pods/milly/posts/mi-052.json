@@ -1,0 +1,740 @@
+{
+ "id": "mi-052",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "saumon",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Full test (jauge du 04/12 : 1 full test sur 3). Famille « How to [verbe] … » de @bdnf.milly, format de « How to Study for 10+ Hours » (310,8 k vues), fond saumon (texte noir). Rien de médical, des habitudes du quotidien. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta A. Faits vérifiés : cinq minutes par jour de « soupir cyclique » (expiration longue) pendant un mois ont amélioré l'humeur davantage que la méditation de pleine conscience et baissé la fréquence respiratoire au repos (Balban et al., Cell Reports Medicine 2023) ; mettre un mot sur ce qu'on ressent réduit la réponse de l'amygdale à des visages chargés d'émotion (Lieberman et al., Psychological Science 2007) ; 20 à 30 minutes dans un endroit naturel ont donné la plus forte baisse de cortisol par minute passée (Hunter, Gillespie et Chen, Frontiers in Psychology 2019). 11 langues. Images : banque (irmf-axiale, cerveau-frontal, neurones-reseau), sans texte.",
+ "titre": {
+  "en": "How to Calm your Mind",
+  "fr": "Comment calmer ton esprit",
+  "es": "Cómo calmar tu mente",
+  "es-419": "Cómo calmar tu mente",
+  "it": "Come calmare la mente",
+  "tr": "Zihnini nasıl sakinleştirirsin",
+  "pt-BR": "Como acalmar sua mente",
+  "sl": "Kako umiriti misli",
+  "hr": "Kako smiriti misli",
+  "de": "Wie du deinen Kopf beruhigst",
+  "hu": "Hogyan nyugtasd meg az elméd"
+ },
+ "legendes": {
+  "en": "slow down your breath, name the feeling #calm #stress #brain #mentalhealth #habits",
+  "fr": "ralentis ta respiration, nomme ce que tu ressens #calme #stress #cerveau #santémentale #habitudes",
+  "es": "alarga la respiración, ponle nombre a lo que sientes #calma #estrés #cerebro #saludmental #hábitos",
+  "es-419": "alarga la respiración, ponle nombre a lo que sientes #calma #estrés #cerebro #saludmental #hábitos",
+  "it": "allunga il respiro, dai un nome a ciò che senti #calma #stress #cervello #salutementale #abitudini",
+  "tr": "nefesini yavaşlat, hissine isim koy #sakinlik #stres #beyin #ruhsağlığı #alışkanlıklar",
+  "pt-BR": "alongue a respiração, dê nome ao que sente #calma #estresse #cerebro #saudemental #habitos",
+  "sl": "podaljšaj izdih, poimenuj občutek #mir #stres #možgani #duševnozdravje #navade",
+  "hr": "produži izdah, imenuj osjećaj #smirenost #stres #mozak #mentalnozdravlje #navike",
+  "de": "atme länger aus, benenne das gefühl #ruhe #stress #gehirn #mentalegesundheit #gewohnheiten",
+  "hu": "nyújtsd meg a kilégzést, nevezd meg az érzést #nyugalom #stressz #agy #mentálisegészség #szokások"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irmf-axiale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Calm",
+      "taille": "grand"
+     },
+     {
+      "t": "your Mind",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Calmer",
+      "taille": "grand"
+     },
+     {
+      "t": "ton Esprit",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Calmar",
+      "taille": "grand"
+     },
+     {
+      "t": "tu Mente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Calmar",
+      "taille": "grand"
+     },
+     {
+      "t": "tu Mente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Calmare",
+      "taille": "grand"
+     },
+     {
+      "t": "la Mente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Zihnini",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Sakinleştirirsin",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Acalmar",
+      "taille": "grand"
+     },
+     {
+      "t": "sua Mente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Umiriti",
+      "taille": "grand"
+     },
+     {
+      "t": "Misli",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Smiriti",
+      "taille": "grand"
+     },
+     {
+      "t": "Misli",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du deinen",
+      "taille": "petit"
+     },
+     {
+      "t": "Kopf",
+      "taille": "grand"
+     },
+     {
+      "t": "Beruhigst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Nyugtasd meg",
+      "taille": "grand"
+     },
+     {
+      "t": "az Elméd",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Breathe Out Longer",
+    "blocs": [
+     {
+      "p": "Your exhale is a brake. In a month-long study, people who spent five minutes a day on “cyclic sighing”, two inhales through the nose and a long, slow exhale through the mouth, improved their mood more than people who practised mindfulness meditation."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Next time you feel tense, try a few rounds: inhale, a second short inhale, then a long exhale until your lungs are empty."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Expire plus longtemps",
+    "blocs": [
+     {
+      "p": "Ton expiration est un frein. Dans une étude d'un mois, des personnes qui pratiquaient cinq minutes par jour le « soupir cyclique », deux inspirations par le nez puis une longue expiration lente par la bouche, ont vu leur humeur s'améliorer davantage que celles qui méditaient en pleine conscience."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "La prochaine fois que tu es tendu, fais quelques cycles : une inspiration, une deuxième petite inspiration, puis une longue expiration jusqu'à vider tes poumons."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Exhala más largo",
+    "blocs": [
+     {
+      "p": "Tu exhalación es un freno. En un estudio de un mes, quienes dedicaban cinco minutos al día al «suspiro cíclico», dos inspiraciones por la nariz y una exhalación larga y lenta por la boca, mejoraron su ánimo más que quienes practicaban meditación mindfulness."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "La próxima vez que estés tenso, haz unas rondas: inspira, una segunda inspiración corta y luego una exhalación larga hasta vaciar los pulmones."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Exhala más largo",
+    "blocs": [
+     {
+      "p": "Tu exhalación es un freno. En un estudio de un mes, quienes dedicaban cinco minutos al día al «suspiro cíclico», dos inhalaciones por la nariz y una exhalación larga y lenta por la boca, mejoraron su ánimo más que quienes practicaban meditación mindfulness."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "La próxima vez que estés tenso, haz unas rondas: inhala, una segunda inhalación corta y luego una exhalación larga hasta vaciar los pulmones."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Espira più a lungo",
+    "blocs": [
+     {
+      "p": "L'espirazione è un freno. In uno studio di un mese, chi dedicava cinque minuti al giorno al «sospiro ciclico», due inspirazioni dal naso e una lunga espirazione lenta dalla bocca, ha migliorato l'umore più di chi praticava la meditazione mindfulness."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "La prossima volta che sei teso, fai qualche giro: inspira, una seconda breve inspirazione, poi una lunga espirazione fino a svuotare i polmoni."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Nefesini daha uzun ver",
+    "blocs": [
+     {
+      "p": "Nefes vermek bir frendir. Bir aylık bir çalışmada, günde beş dakika “döngüsel iç çekme” yapanlar, yani burundan iki nefes alıp ağızdan uzun ve yavaş bir nefes verenler, ruh hallerini farkındalık meditasyonu yapanlardan daha çok iyileştirdi."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Bir dahaki gerildiğinde birkaç tur dene: nefes al, ikinci kısa bir nefes daha al, sonra ciğerlerin boşalana kadar uzun bir nefes ver."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Solte o ar por mais tempo",
+    "blocs": [
+     {
+      "p": "A expiração é um freio. Num estudo de um mês, quem fazia cinco minutos por dia de «suspiro cíclico», duas inspirações pelo nariz e uma expiração longa e lenta pela boca, melhorou o humor mais do que quem praticava meditação mindfulness."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Da próxima vez que ficar tenso, faça algumas rodadas: inspire, uma segunda inspiração curta e depois uma expiração longa até esvaziar os pulmões."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Izdihni dlje",
+    "blocs": [
+     {
+      "p": "Izdih je zavora. V enomesečni raziskavi so ljudje, ki so vsak dan pet minut izvajali »ciklično vzdihovanje«, dva vdiha skozi nos in dolg, počasen izdih skozi usta, izboljšali razpoloženje bolj kot tisti, ki so meditirali s čuječnostjo."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Ko boš naslednjič napet, poskusi nekaj krogov: vdih, še en kratek vdih, nato dolg izdih, dokler pljuča niso prazna."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Izdahni dulje",
+    "blocs": [
+     {
+      "p": "Izdah je kočnica. U jednomjesečnom istraživanju ljudi koji su svaki dan pet minuta radili »ciklički uzdah«, dva udaha kroz nos i dug, spor izdah kroz usta, popravili su raspoloženje više od onih koji su prakticirali mindfulness meditaciju."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Sljedeći put kad si napet, probaj nekoliko krugova: udah, još jedan kratak udah, pa dug izdah dok ne isprazniš pluća."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Atme länger aus",
+    "blocs": [
+     {
+      "p": "Das Ausatmen ist eine Bremse. In einer einmonatigen Studie verbesserten Menschen, die täglich fünf Minuten „zyklisches Seufzen“ übten, zweimal durch die Nase ein und lang und langsam durch den Mund aus, ihre Stimmung stärker als jene, die Achtsamkeitsmeditation machten."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Wenn du das nächste Mal angespannt bist, probier ein paar Runden: einatmen, ein zweites kurzes Einatmen, dann lang ausatmen, bis die Lunge leer ist."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Fújd ki hosszabban",
+    "blocs": [
+     {
+      "p": "A kilégzés fék. Egy egyhónapos vizsgálatban azok, akik naponta öt percig „ciklikus sóhajtást” végeztek, két belégzést orron át, majd egy hosszú, lassú kilégzést szájon át, jobban javítottak a hangulatukon, mint akik tudatos jelenlét meditációt gyakoroltak."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Ha legközelebb feszült vagy, próbálj ki néhány kört: belégzés, egy második rövid belégzés, aztán hosszú kilégzés, amíg ki nem ürül a tüdőd."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Name The Feeling",
+    "blocs": [
+     {
+      "p": "Putting a feeling into words calms the brain. In a brain-imaging study, simply labelling the emotion in a face, “angry” or “scared”, reduced activity in the amygdala, a region that reacts to threat."
+     },
+     {
+      "p": "When your mind is racing at night, give it something calmer to do, like a training session: one short lesson before bed instead of the endless scroll."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "I use Sophia for this: one short lesson before bed, every night, like a training session for the mind."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Mets un mot sur ce que tu ressens",
+    "blocs": [
+     {
+      "p": "Mettre des mots sur une émotion apaise le cerveau. Dans une étude d'imagerie, le simple fait de nommer l'émotion d'un visage, « en colère » ou « effrayé », réduisait l'activité de l'amygdale, une zone qui réagit à la menace."
+     },
+     {
+      "p": "Quand ton esprit s'emballe le soir, donne-lui quelque chose de plus calme à faire, comme une séance d'entraînement : une courte leçon avant de dormir plutôt que le scroll sans fin."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "J'utilise Sophia pour ça : une courte leçon avant de dormir, chaque soir, comme une séance d'entraînement pour l'esprit."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Ponle nombre a lo que sientes",
+    "blocs": [
+     {
+      "p": "Poner una emoción en palabras calma el cerebro. En un estudio de neuroimagen, solo con nombrar la emoción de una cara, «enfadado» o «asustado», bajaba la actividad de la amígdala, una zona que reacciona a las amenazas."
+     },
+     {
+      "p": "Cuando la cabeza se te acelere por la noche, dale algo más tranquilo que hacer, como una sesión de entrenamiento: una lección corta antes de dormir en vez del scroll infinito."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Uso Sophia para esto: una lección corta antes de dormir, cada noche, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Ponle nombre a lo que sientes",
+    "blocs": [
+     {
+      "p": "Poner una emoción en palabras calma el cerebro. En un estudio de neuroimagen, solo con nombrar la emoción de una cara, «enojado» o «asustado», bajaba la actividad de la amígdala, una zona que reacciona a las amenazas."
+     },
+     {
+      "p": "Cuando tu cabeza se acelere en la noche, dale algo más tranquilo que hacer, como una sesión de entrenamiento: una lección corta antes de dormir en lugar del scroll infinito."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Yo uso Sophia para esto: una lección corta antes de dormir, todas las noches, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Dai un nome a ciò che senti",
+    "blocs": [
+     {
+      "p": "Mettere in parole un'emozione calma il cervello. In uno studio di neuroimmagine, il solo nominare l'emozione di un volto, «arrabbiato» o «spaventato», riduceva l'attività dell'amigdala, una regione che reagisce alle minacce."
+     },
+     {
+      "p": "Quando la sera la mente corre, dalle qualcosa di più calmo da fare, come un allenamento: una breve lezione prima di dormire invece dello scroll infinito."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Io uso Sophia per questo: una breve lezione prima di dormire, ogni sera, come un allenamento per la mente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Hissine bir isim koy",
+    "blocs": [
+     {
+      "p": "Bir duyguyu kelimelere dökmek beyni sakinleştirir. Bir beyin görüntüleme çalışmasında bir yüzdeki duyguyu yalnızca “kızgın” ya da “korkmuş” diye adlandırmak, tehdide tepki veren amigdaladaki etkinliği azalttı."
+     },
+     {
+      "p": "Akşam zihnin hızlandığında ona daha sakin bir iş ver, bir antrenman gibi: sonsuz kaydırma yerine yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Bunun için Sophia kullanıyorum: her gece yatmadan önce kısa bir ders, zihin için bir antrenman gibi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Dê nome ao que sente",
+    "blocs": [
+     {
+      "p": "Colocar uma emoção em palavras acalma o cérebro. Num estudo de neuroimagem, só nomear a emoção de um rosto, «bravo» ou «assustado», reduzia a atividade da amígdala, uma região que reage a ameaças."
+     },
+     {
+      "p": "Quando a cabeça disparar à noite, dê a ela algo mais calmo para fazer, como um treino: uma lição curta antes de dormir em vez do scroll infinito."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Eu uso a Sophia para isso: uma lição curta antes de dormir, toda noite, como um treino para a mente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Poimenuj občutek",
+    "blocs": [
+     {
+      "p": "Ubesediti čustvo pomiri možgane. V raziskavi s slikanjem možganov je že samo poimenovanje čustva na obrazu, »jezen« ali »prestrašen«, zmanjšalo dejavnost amigdale, predela, ki se odziva na grožnjo."
+     },
+     {
+      "p": "Ko se ti zvečer misli zavrtijo, jim daj nekaj mirnejšega za početi, kot trening: kratka lekcija pred spanjem namesto neskončnega drsenja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to uporabljam Sophio: kratka lekcija pred spanjem, vsak večer, kot trening za um."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Imenuj osjećaj",
+    "blocs": [
+     {
+      "p": "Kad emociju pretočiš u riječi, mozak se smiri. U istraživanju snimanjem mozga samo imenovanje emocije na licu, »ljut« ili »uplašen«, smanjilo je aktivnost amigdale, područja koje reagira na prijetnju."
+     },
+     {
+      "p": "Kad ti se navečer misli zavrte, daj im nešto mirnije za raditi, kao trening: kratka lekcija prije spavanja umjesto beskonačnog skrolanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to koristim Sophiju: kratka lekcija prije spavanja, svake večeri, kao trening za um."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Benenne das Gefühl",
+    "blocs": [
+     {
+      "p": "Ein Gefühl in Worte zu fassen, beruhigt das Gehirn. In einer Bildgebungsstudie senkte allein das Benennen der Emotion eines Gesichts, „wütend“ oder „ängstlich“, die Aktivität der Amygdala, einer Region, die auf Bedrohung reagiert."
+     },
+     {
+      "p": "Wenn dein Kopf abends rast, gib ihm etwas Ruhigeres zu tun, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen statt endlosem Scrollen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ich nutze Sophia dafür: eine kurze Lektion vor dem Schlafen, jeden Abend, wie ein Training für den Kopf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Nevezd meg az érzést",
+    "blocs": [
+     {
+      "p": "Ha szavakba öntesz egy érzést, megnyugszik az agy. Egy agyi képalkotó vizsgálatban már az is csökkentette az amygdala, a fenyegetésre reagáló terület aktivitását, hogy megnevezték egy arc érzelmét: „dühös” vagy „ijedt”."
+     },
+     {
+      "p": "Ha este pörög az agyad, adj neki valami nyugodtabb elfoglaltságot, mint egy edzés: egy rövid lecke lefekvés előtt a végtelen görgetés helyett."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Én erre a Sophiát használom: egy rövid lecke lefekvés előtt, minden este, mint egy edzés az elmének."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Take A Nature Break",
+    "blocs": [
+     {
+      "p": "A dose of nature works fast. In one study, 20 to 30 minutes spent somewhere that felt natural, a park or a tree-lined street, gave the biggest drop in the stress hormone cortisol for the time spent."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Go outside, leave your phone in your pocket, and look at the trees, the sky or the water for a while."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Fais une pause nature",
+    "blocs": [
+     {
+      "p": "Une dose de nature agit vite. Dans une étude, 20 à 30 minutes passées dans un endroit qui semblait naturel, un parc ou une rue bordée d'arbres, donnaient la plus forte baisse de cortisol, l'hormone du stress, pour le temps passé."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Sors, laisse ton téléphone dans ta poche et regarde un moment les arbres, le ciel ou l'eau."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Haz una pausa en la naturaleza",
+    "blocs": [
+     {
+      "p": "Una dosis de naturaleza actúa rápido. En un estudio, pasar de 20 a 30 minutos en un sitio que se sentía natural, un parque o una calle con árboles, dio la mayor bajada de cortisol, la hormona del estrés, para el tiempo dedicado."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Sal, deja el móvil en el bolsillo y mira un rato los árboles, el cielo o el agua."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Toma una pausa en la naturaleza",
+    "blocs": [
+     {
+      "p": "Una dosis de naturaleza funciona rápido. En un estudio, pasar de 20 a 30 minutos en un lugar que se sentía natural, un parque o una calle con árboles, dio la mayor baja de cortisol, la hormona del estrés, para el tiempo dedicado."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Sal, deja el celular en la bolsa y mira un rato los árboles, el cielo o el agua."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Fai una pausa nella natura",
+    "blocs": [
+     {
+      "p": "Una dose di natura agisce in fretta. In uno studio, 20-30 minuti in un luogo percepito come naturale, un parco o una strada alberata, hanno dato il calo maggiore di cortisolo, l'ormone dello stress, rispetto al tempo speso."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Esci, lascia il telefono in tasca e guarda per un po' gli alberi, il cielo o l'acqua."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Doğada mola ver",
+    "blocs": [
+     {
+      "p": "Bir doz doğa hızlı etki eder. Bir çalışmada doğal hissettiren bir yerde, bir parkta ya da ağaçlı bir sokakta geçirilen 20-30 dakika, harcanan zamana göre stres hormonu kortizolde en büyük düşüşü sağladı."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Dışarı çık, telefonunu cebinde bırak ve bir süre ağaçlara, gökyüzüne ya da suya bak."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Faça uma pausa na natureza",
+    "blocs": [
+     {
+      "p": "Uma dose de natureza age rápido. Num estudo, 20 a 30 minutos num lugar que parecia natural, um parque ou uma rua arborizada, deram a maior queda de cortisol, o hormônio do estresse, pelo tempo gasto."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Saia, deixe o celular no bolso e olhe por um tempo as árvores, o céu ou a água."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Naredi odmor v naravi",
+    "blocs": [
+     {
+      "p": "Odmerek narave deluje hitro. V eni raziskavi je 20 do 30 minut v okolju, ki se je zdelo naravno, v parku ali na drevoredu, prineslo največji padec stresnega hormona kortizola glede na porabljeni čas."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Pojdi ven, pusti telefon v žepu in nekaj časa glej drevesa, nebo ali vodo."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Napravi pauzu u prirodi",
+    "blocs": [
+     {
+      "p": "Doza prirode djeluje brzo. U jednom istraživanju 20 do 30 minuta na mjestu koje je djelovalo prirodno, u parku ili drvoredu, donijelo je najveći pad hormona stresa kortizola s obzirom na utrošeno vrijeme."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Izađi, ostavi mobitel u džepu i neko vrijeme gledaj drveće, nebo ili vodu."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Mach eine Naturpause",
+    "blocs": [
+     {
+      "p": "Eine Dosis Natur wirkt schnell. In einer Studie brachten 20 bis 30 Minuten an einem Ort, der sich natürlich anfühlte, einem Park oder einer Allee, den größten Abfall des Stresshormons Cortisol im Verhältnis zur Zeit."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Geh raus, lass das Handy in der Tasche und schau eine Weile auf Bäume, Himmel oder Wasser."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tarts természetszünetet",
+    "blocs": [
+     {
+      "p": "Egy adag természet gyorsan hat. Egy vizsgálatban 20–30 perc egy természetesnek ható helyen, parkban vagy fasorban, hozta a legnagyobb csökkenést a stresszhormon kortizolban az eltöltött időhöz képest."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Menj ki, hagyd a telefonod a zsebedben, és nézd egy darabig a fákat, az eget vagy a vizet."
+     }
+    ]
+   }
+  }
+ ]
+}

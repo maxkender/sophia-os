@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o594",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "f41aef6f-ca71-4088-b144-813c63a38d5a",
+ "titre": "8 signs your social skills are holding you back #socialskills #men #conversation #confidence #growth",
+ "musique_titre": "sonido original",
+ "musique_url": "https://www.tiktok.com/music/sonido-original-7607213209031887638",
+ "inspirations": [
+  "f41aef6f-ca71-4088-b144-813c63a38d5a"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 04/12. Déclinaison G1 de la ligne 84 de la boîte (parent f41aef6f, @millyjhino). Accroche du parent mot pour mot. Même format : un signe par slide. Items neufs, aucun du parent. reference_url du parent (1, 5 à 9) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 04/12) appliqué à la slide Sophia — conversations : toujours avoir quelque chose d'intéressant à dire.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "e8f4d1d1",
+   "texte_overlay": "8 signs your social skills are\nholding you back",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7687295067442236690/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1fd0d981",
+   "texte_overlay": "1. You check your phone mid-conversation\n\n2. You only talk about yourself",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7687295067442236690/5.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "1ff8b194",
+   "texte_overlay": "3. You interrupt to sound smart\n\n4. You forget names instantly",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7687295067442236690/6.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "972200e6",
+   "texte_overlay": "5. You run out of things to say\n\nAlways have something interesting ready.",
+   "texte_sophia": "5. You run out of things to say\n\nI read one thing a day on the Sophia app.\nNow I always have something.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7687295067442236690/7.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "22539986",
+   "texte_overlay": "6. You never ask a second question\n\n7. You can't take a joke",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7687295067442236690/8.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "7ab35453",
+   "texte_overlay": "8. You avoid eye contact",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7687295067442236690/9.jpg"
+  }
+ ]
+}

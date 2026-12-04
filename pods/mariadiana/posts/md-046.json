@@ -1,0 +1,86 @@
+{
+ "id": "md-046",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings With The Strangest Backstories"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #degas #rubens #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/cappelle-hiver.jpg": {
+   "musee": "The Met",
+   "id": "435843",
+   "titre": "Winter Scene",
+   "artiste": "Jan van de Cappelle",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/435843"
+  },
+  "images/oeuvres/degas-robert-diable.jpg": {
+   "musee": "The Met",
+   "id": "436123",
+   "titre": "The Ballet from \"Robert le Diable\"",
+   "artiste": "Edgar Degas",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/436123"
+  },
+  "images/oeuvres/rubens-famille.jpg": {
+   "musee": "The Met",
+   "id": "437532",
+   "titre": "Rubens, Helena Fourment (1614–1673), and Their Son Frans (1633–1678)",
+   "artiste": "Peter Paul Rubens",
+   "date": "ca. 1635",
+   "url": "https://www.metmuseum.org/art/collection/search/437532"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin5-04.jpg": "https://www.pinterest.com/pin/376261743891326381/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Jan van de Cappelle (1626-1679), Scène d'hiver : teinturier fortuné d'Amsterdam, peintre autodidacte ; son inventaire après décès compte environ 500 dessins de Rembrandt. Degas, Le Ballet de Robert le Diable (1871) : ballet des nonnes de l'acte III (Meyerbeer) ; au premier rang Albert Hecht, jumelles tournées vers la salle (fiche du Met). Rubens, Rubens, Hélène Fourment et leur fils Frans (vers 1635) : mariage en décembre 1630, Rubens 53 ans, Hélène 16 ans ; Frans né en 1633 ; le perroquet en haut à droite. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, résultat d'une recherche Apify déjà payée), jamais d'image IA. EN ATTENTE (4/12) : le titre de couverture chevauche la silhouette ; à livrer avec une meilleure couverture.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin5-04.jpg",
+   "en": {
+    "titre": "Paintings With The Strangest Backstories"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/cappelle-hiver.jpg",
+   "en": {
+    "titre": "Winter Scene",
+    "texte": "was painted by Jan van de Cappelle, a rich Amsterdam dye-works owner who taught himself to paint. He was also a huge collector: when he died, he owned about 500 drawings by Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/degas-robert-diable.jpg",
+   "en": {
+    "titre": "The Ballet from Robert le Diable",
+    "texte": "shows a ballet of ghost nuns rising from their tombs at the Paris Opera. In the front rows Degas painted his friends, one of them turning his opera glasses on the audience instead of the stage.",
+    "artiste": "Edgar Degas"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/rubens-famille.jpg",
+   "en": {
+    "titre": "Rubens, Helena Fourment, and Their Son Frans",
+    "texte": "shows the painter at about 58 with his young wife, whom he married when she was 16 and he was 53. I learned to see the parrot watching them from the corner on Artura, one artwork a day with its story.",
+    "artiste": "Peter Paul Rubens"
+   }
+  }
+ ]
+}

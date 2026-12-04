@@ -2,13 +2,13 @@
   "id": "rt-039",
   "type_bleo": "full_test",
   "titre": {
-    "en": "building styles u'll start noticing",
+    "en": "every building style u'll start noticing",
     "de": "baustile, die dir bald überall auffallen",
     "it": "stili di edifici che inizierai a notare",
     "fr": "styles d'architecture que tu remarqueras",
     "hu": "az építészet stílusai, amikre felfigyelsz",
     "tr": "artık fark edeceğin mimari üsluplar",
-    "sv": "byggstilar du snart ser överallt",
+    "sv": "stilar i arkitekturen du snart ser överallt",
     "ro": "stilurile de clădiri pe care o să le observi"
   },
   "legendes": {
@@ -73,7 +73,7 @@
         "sous_titre": "isimlerini öğrenince"
       },
       "sv": {
-        "titre": "byggstilar du snart\nser överallt",
+        "titre": "stilar i arkitekturen\ndu snart ser överallt",
         "sous_titre": "när du väl kan namnen"
       },
       "ro": {

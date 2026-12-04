@@ -127,6 +127,10 @@ import type {
 import { localeDate } from "@/locales/localeDate";
 import { BoutonDelierSlack } from "@/features/slack/BoutonDelierSlack";
 import { VueTableauPosteurs } from "@/features/posteurs/VueTableauPosteurs";
+import { VueAnalysePosteurs, type LigneBase } from "@/features/posteurs/VueAnalysePosteurs";
+import type { Libelles } from "@/features/posteurs/analyse";
+import { plateformeDe, useIdsMellow, useIdsRuul } from "@/features/ruul/canal";
+import { nomApplication } from "@/features/moteur/applications";
 
 // Carte des zones : d3-geo et le fond de carte dans un morceau à part.
 const CarteZones = React.lazy(() => import("@/features/hiring/CarteZones"));
@@ -807,6 +811,10 @@ export function AdminPostersPage() {
   const filtreCohorte = params.get("cohorte") ?? "";
   // 17/11 (Max) : la vue tableau (labels × pays), dans l'adresse comme les autres filtres.
   const vueTableau = params.get("vue") === "tableau";
+  // 04/12 (Max) : la vue « Analyse » (une ligne par posteur, filtres combinables, totaux), dans l'adresse aussi.
+  const vueAnalyse = params.get("vue") === "analyse";
+  const idsRuul = useIdsRuul();
+  const idsMellow = useIdsMellow();
   const triParam = params.get("tri") as TriPosters | null;
   const tri: TriPosters = triParam && TRIS_POSTERS.includes(triParam) ? triParam : "phase";
   const majParam = (cle: string, valeur: string) =>
@@ -2240,6 +2248,57 @@ export function AdminPostersPage() {
   // partout et ressemblait à une perte de données.
   const erreurChargement = comptes.error ?? posters.error;
 
+  // 04/12 (Max) : les lignes de la vue Analyse, avec les mêmes règles que la liste (étape du compte principal,
+  // cohorte du profil, applications promues, labels). Les comptes actifs d'abord ; un posteur de l'Archive garde
+  // ceux qu'il avait, pour que les filtres le retrouvent. Les comptes CM n'en font pas partie.
+  const lignesAnalyse: LigneBase[] = React.useMemo(() => {
+    if (!vueAnalyse) return [];
+    const parId = new Map((posters.data ?? []).map((p) => [p.id, p]));
+    return (posters.data ?? [])
+      .filter((p) => p.role === "poster")
+      .map((p) => {
+        const siens = (comptesParPoster.get(p.id) ?? []).filter((c) => !estCompteCm(c));
+        const actifs = siens.filter(compteActif);
+        const retenus = actifs.length > 0 ? actifs : siens;
+        const labelsVus = new Map<string, string>();
+        for (const c of retenus) for (const l of labelsComptes.data?.get(c.id) ?? []) labelsVus.set(l.id, l.nom);
+        const manager = p.manager_id ? parId.get(p.manager_id) : undefined;
+        return {
+          id: p.id,
+          nom: nomAffiche(p),
+          email: p.email,
+          handles: [...new Set(retenus.map((c) => (c.handle_tiktok ?? "").replace(/^@+/, "")).filter(Boolean))],
+          hmId: p.manager_id,
+          hmNom: manager ? nomAffiche(manager) : (p.manager_nom ?? null),
+          cohorte: cohorteDe(p.id),
+          etape: etatCreateur(p).etape,
+          labels: [...labelsVus.entries()].map(([id, nom]) => ({ id, nom })),
+          langues: [...new Set(retenus.map((c) => c.langue).filter(Boolean))],
+          pays: [...new Set(retenus.map((c) => (c.pays ?? "").toUpperCase()).filter(Boolean))],
+          applications: [...new Set(retenus.flatMap((c) => applicationsCompte(c).map((a) => a.slug)))],
+          canal: plateformeDe(idsRuul, p.id, idsMellow),
+          nbComptesActifs: actifs.length,
+        };
+      });
+    // applicationsCompte suit labelsComptes, liensLabels et applications (listés ici).
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [vueAnalyse, posters.data, comptesParPoster, labelsComptes.data, liensLabels.data, applications.data, cohorteDe, etatCreateur, idsRuul, idsMellow]);
+  const libellesAnalyse: Libelles = React.useMemo(
+    () => ({
+      etape: (e) => t(`etapes.${e}`),
+      langue: (code) => nomLangue(code),
+      pays: (code) => (estCodePays(code) ? `${drapeauPays(code)} ${nomPaysIso(code)}` : code),
+      application: (slug) => {
+        const app = (applications.data ?? []).find((a) => a.slug === slug);
+        return app ? nomApplication(app) : nomApplication({ slug });
+      },
+      cohorte: (lundi) => `Lun ${dateCourte(lundi)} · S${semaineIso(lundi)}`,
+    }),
+    // dateCourte suit la langue de l'interface.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [t, applications.data, i18n.language],
+  );
+
   return (
     <div className="space-y-6">
       {seulementPostes && ayantPoste.data?.size ? (
@@ -2307,11 +2366,20 @@ export function AdminPostersPage() {
       {ajout === "recruteur" && formulaireRecruteur}
 
       <div className="flex gap-2" data-testid="bascule-vue-posteurs">
-        <Button size="sm" variant={vueTableau ? "outline" : "default"} onClick={() => majParam("vue", "")}>Liste</Button>
+        <Button size="sm" variant={vueTableau || vueAnalyse ? "outline" : "default"} onClick={() => majParam("vue", "")}>Liste</Button>
         <Button size="sm" variant={vueTableau ? "default" : "outline"} onClick={() => majParam("vue", "tableau")}>Vue tableau</Button>
+        <Button size="sm" variant={vueAnalyse ? "default" : "outline"} onClick={() => majParam("vue", "analyse")}>Analyse</Button>
       </div>
 
-      {vueTableau ? <VueTableauPosteurs onFermer={() => majParam("vue", "")} /> : (
+      {vueTableau ? <VueTableauPosteurs onFermer={() => majParam("vue", "")} /> : vueAnalyse ? (
+        <VueAnalysePosteurs
+          base={lignesAnalyse}
+          chargement={posters.isLoading || comptes.isLoading}
+          erreur={erreurChargement ? messageErreur(erreurChargement) : null}
+          libelles={libellesAnalyse}
+          onOuvrirFiche={(id) => ouvrirFiche(id)}
+        />
+      ) : (
         <>
           {barreFiltres}
           {liste}

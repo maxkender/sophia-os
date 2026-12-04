@@ -95,7 +95,7 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
   // 04/12 : l'API rend au plus 1000 lignes par appel : on lit par pages (sinon ~270 comptes manquaient).
   const entrees: EntreeVendredi[] = [];
   for (let de = 0; ; de += PAGE) {
-    const { data: brut, error } = await supabase.rpc("vendredi_entrees", { p_lundi: o.lundi }).order("compte_id").range(de, de + PAGE - 1);
+    const { data: brut, error } = await supabase.rpc("vendredi_entrees_page", { p_lundi: o.lundi, p_de: de, p_n: PAGE });
     if (error) return { ...bilan, ok: false, error: error.message };
     const page = (brut ?? []) as EntreeVendredi[];
     entrees.push(...page);

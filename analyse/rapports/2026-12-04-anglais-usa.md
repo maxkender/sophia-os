@@ -468,7 +468,7 @@ Posts anglais Sophia des 63 derniers jours, selon la langue d'origine du contenu
 | --- | --- | --- | --- | --- | --- |
 | Anglais | déjà gagnant ailleurs | 788 | 1,10 | 22,1 % | 6,1 % |
 | Anglais | neuf | 690 | 0,95 | 10,9 % | 2,0 % |
-| Anglais | testé, pas gagnant | 415 | 0,92 | 7,2 % | 1,0 % |
+| Anglais | testé, pas gagnant (définition large, voir le correctif) | 415 | 0,92 | 7,2 % | 1,0 % |
 | fr, de, es, it | déjà gagnant ailleurs | 3 011 | 1,25 | 28,4 % | 11,2 % |
 | fr, de, es, it | neuf | 2 611 | 0,93 | 13,2 % | 6,2 % |
 | fr, de, es, it | testé, pas gagnant | 1 929 | 0,88 | 8,7 % | 2,0 % |
@@ -481,12 +481,25 @@ Posts anglais Sophia des 63 derniers jours, selon la langue d'origine du contenu
 - Les contenus neufs font environ 32 % des posts : c'est le budget de test qui fabrique les gagnants (environ 240 par semaine). Sans lui, le stock s'épuise en quelques semaines.
 - La question est donc où tester. Il faut tester là où une vue rapporte le moins, et récolter là où elle rapporte le plus. L'anglais (et surtout les US) est le marché qui paie le mieux par vue (rapport principal) : on y récolte et on teste ailleurs.
 
-**2. Ce qui se fait partout : arrêter de resservir les contenus testés qui n'ont pas gagné.**
-- Ils font 24 % de tous les posts (6 351 en 63 jours, environ 700 par semaine) et percent à 7-9 %, moins bien qu'un contenu neuf (11-13 %).
-- Cause probable : la forme de BLEO part de 2 fois la valeur par défaut. Un contenu à r = 0,8 sur ses 2 tests garde donc une forme proche de la moyenne, et il reste servi. À vérifier dans le moteur.
-- Proposition : après 2 passages mûrs sans percée (r < 3 et < 10 k), le contenu sort du pool, dans toutes les langues. Il peut revenir s'il perce un jour ailleurs.
-- Gain attendu : environ 700 posts par semaine passent de 8-9 % de percée à 12 % (remplacés par du neuf) ou à 26 % (remplacés par des gagnants). En plus, le budget de test se libère pour du neuf.
-- Comment on saura : la part de « testé, pas gagnant » dans les posts (cible : sous 5 %) et la percée globale, chaque semaine.
+**2. Correctif : les contenus « testés, pas gagnants » ne sont plus resservis. BLEO l'a déjà réglé.**
+- Mon premier chiffre (24 % des posts) était faux. Il couvrait 63 jours, dont la période d'avant BLEO (2/11) et d'avant la baisse des perdants resservis (0661, 7/11). Il comptait aussi le 2e passage de test d'un contenu encore en test, et les déclinaisons d'une famille gagnante.
+- Mesure refaite avec les catégories du plan BLEO de chaque jour : posts publiés du 8/11 au 1/12, toutes applis, 95 % rattachés au plan.
+
+| Catégorie BLEO | Anglais : part des posts | Percée | % ≥ 10 k | Autres langues : part des posts | Percée | % ≥ 10 k |
+| --- | --- | --- | --- | --- | --- | --- |
+| Récolte (gagnant, langue neuve) | 44,1 % | 15,3 % | 2,9 % | 53,4 % | 18,3 % | 10,0 % |
+| Gagnant, langue déjà servie | 12,4 % | **23,5 %** | 3,6 % | 9,5 % | 18,6 % | 7,4 % |
+| À juger (test) | **26,9 %** | 8,3 % | 1,1 % | 22,0 % | 10,0 % | 6,2 % |
+| Non gagnant, langue neuve | **10,9 %** | 6,8 % | 2,7 % | 6,9 % | 7,7 % | 5,8 % |
+| Non gagnant, langue déjà servie | 0,2 % | — | — | 0,4 % | 7,0 % | 1,4 % |
+| Hors plan et rappels | 5,4 % | | | 7,9 % | | |
+
+- « Non gagnant, langue déjà servie » : 0,4 % des posts. Le levier est déjà pris.
+- Ce qui reste, c'est **« Non gagnant, langue neuve »** : un contenu pas encore gagnant, servi dans une nouvelle langue. Il fait 7 % des posts hors anglais et 11 % en anglais, et perce à 7-8 %, moins qu'un test (8-10 %). Ce sont surtout les contenus que BLEO garde parce que la forme lissée les laisse près de la moyenne (à vérifier contenu par contenu).
+- **En anglais, 38 % des posts sont des tests ou des non-gagnants** (26,9 % + 10,9 %), plus que dans les autres langues (29 %). C'est bien le levier « anglais = gagnants seulement », mais il est plus petit que je ne l'avais écrit.
+  - Gain revu : ces 38 % passeraient de 7-8 % de percée à 15-23 % (récolte et gagnants resservis en anglais), soit environ **+3 à +5 points de percée** sur l'ensemble des posts anglais. Ce n'est pas « la moitié des posts de 6-7 % à 22 % ».
+  - En anglais, un gagnant resservi (23,5 %) perce mieux qu'une récolte (15,3 %). C'est cohérent avec le complément 3, et ça soutient le facteur 0,85.
+  - La récolte en anglais (15,3 %) est moins bonne qu'avec mon seuil « gagnant fort » (r ≥ 3 ou 10 k : 22 %). BLEO déclare gagnant à r ≥ 2. Pour l'anglais, il vaut mieux viser les gagnants forts.
 
 **3. Le test des reprises « rhabillées » (P49, point 2) : le complément 4 y répond déjà en partie.**
 - La question : une reprise anglaise copiée telle quelle flope-t-elle parce que le public l'a déjà vue (marché saturé), ou parce que TikTok reconnaît la copie (détection) ?

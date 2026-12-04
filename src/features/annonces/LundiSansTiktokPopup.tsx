@@ -40,6 +40,7 @@ function LundiSansTiktok({ maintenant }: { maintenant?: Date }) {
         aPublie: Boolean(profil.data.premierPostLienAt),
         pays: warmup.data?.pays ?? null,
         warmupStartedAt: warmup.data?.warmup_started_at ?? null,
+        compteExiste: warmup.data?.existe ?? null,
       },
       maintenant ?? new Date(),
     );
@@ -71,7 +72,7 @@ function LundiSansTiktok({ maintenant }: { maintenant?: Date }) {
         </DialogHeader>
         <DialogPanel>
           <p className="text-sm leading-relaxed">
-            {t(report.compte_existe ? "posts.lundiSansTiktok.finir" : "posts.lundiSansTiktok.creer", { date })}
+            {t("posts.lundiSansTiktok.creer", { date })}
           </p>
         </DialogPanel>
         <DialogFooter>

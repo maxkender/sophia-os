@@ -8596,7 +8596,6 @@ export const fr = {
       lundiSansTiktok: {
         titre: "Tu commences lundi prochain",
         creer: "Crée ton compte TikTok ; tu commenceras lundi prochain ({{date}}).",
-        finir: "Termine l'installation de ton compte TikTok (clique sur Start warmup sur ton tableau de bord) ; tu commenceras lundi prochain ({{date}}).",
         bouton: "Compris",
       },
       // 04/12 : le lien collé, vérifié sur place (mêmes règles que le serveur).

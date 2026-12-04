@@ -11,6 +11,12 @@ describe("04/12 : connecté le lundi sans compte TikTok installé → lundi suiv
     expect(doitReporterLundi(base, LUNDI_MATIN)).toBe(true);
   });
 
+  it("compte TikTok trouvé (sans Start warmup) : pas de report ; introuvable ou inconnu : la base tranche", () => {
+    expect(doitReporterLundi({ ...base, compteExiste: true }, LUNDI_MATIN)).toBe(false);
+    expect(doitReporterLundi({ ...base, compteExiste: false }, LUNDI_MATIN)).toBe(true);
+    expect(doitReporterLundi({ ...base, compteExiste: null }, LUNDI_MATIN)).toBe(true);
+  });
+
   it("compte installé (Start warmup cliqué) ou déjà un post publié : rien", () => {
     expect(doitReporterLundi({ ...base, warmupStartedAt: "2026-12-05T10:00:00Z" }, LUNDI_MATIN)).toBe(false);
     expect(doitReporterLundi({ ...base, aPublie: true }, LUNDI_MATIN)).toBe(false);
@@ -33,7 +39,8 @@ describe("04/12 : connecté le lundi sans compte TikTok installé → lundi suiv
     expect(jourLocal(lundi1hParis, "US")).toBe("2026-12-06");
     expect(doitReporterLundi({ ...base, pays: "US" }, lundi1hParis)).toBe(false);
     expect(doitReporterLundi({ ...base, pays: "US" }, new Date("2026-12-07T20:00:00Z"))).toBe(true);
-    // Sans pays : Paris, comme la base.
-    expect(jourLocal(lundi1hParis, null)).toBe("2026-12-07");
+    // Sans pays : le défaut existant (Honolulu), comme fuseau_pays en base.
+    expect(jourLocal(lundi1hParis, null)).toBe("2026-12-06");
+    expect(jourLocal(new Date("2026-12-07T12:00:00Z"), null)).toBe("2026-12-07");
   });
 });

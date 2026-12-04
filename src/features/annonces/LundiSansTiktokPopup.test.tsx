@@ -47,10 +47,13 @@ describe("04/12 : lundi sans compte TikTok installé", () => {
     expect(window.sessionStorage.getItem("debut-popup:reporter:2026-12-07")).toBe("1");
   });
 
-  it("compte trouvé mais Start warmup pas cliqué : « Finish setting up »", async () => {
-    rpc.mockResolvedValue({ reporte: true, nouveau_lundi: "2026-12-14", compte_existe: true });
+  it("compte TikTok trouvé mais Start warmup pas cliqué : pas de report (il clique et poste dès mardi), la base n'est pas appelée", async () => {
+    monWarmup.mockResolvedValue({ compte_id: "c1", pret: false, abonnements: 0, existe: true, releve_at: null, warmup_started_at: null, pays: "FR" });
     rendre();
-    expect((await screen.findByTestId("lundi-sans-tiktok")).textContent).toContain("Finish setting up your TikTok account");
+    await waitFor(() => expect(monWarmup).toHaveBeenCalled());
+    await new Promise((r) => setTimeout(r, 0));
+    expect(rpc).not.toHaveBeenCalled();
+    expect(screen.queryByTestId("lundi-sans-tiktok")).toBeNull();
   });
 
   it("Start warmup déjà cliqué : la base n'est même pas appelée", async () => {

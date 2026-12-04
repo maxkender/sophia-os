@@ -286,6 +286,9 @@ verify_jwt = false
 [functions.variations]
 verify_jwt = false
 
+[functions.vendredi]
+verify_jwt = false
+
 [functions.bot_propositions]
 verify_jwt = false
 

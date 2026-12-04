@@ -1,0 +1,29 @@
+{
+  "slug": "mia",
+  "prenom": "Mia",
+  "age": 21,
+  "pays": "US",
+  "langue": "en-US",
+  "ville": "Miami (Brickell)",
+  "token": "miarv",
+  "visage": "visage.jpg",
+  "physique": "a slim, toned 21-year-old American woman with long dark brown wavy hair, warm brown eyes, light olive skin with a few faint freckles",
+  "style": "sunny and bright: linen sets, white tanks, bike shorts, colourful matching workout sets (coral, butter yellow, ocean blue), small gold jewellery, straw bags",
+  "palette": ["white", "coral", "butter yellow", "ocean blue", "sand"],
+  "sport": "running by the water and gym strength sessions",
+  "decors": {
+    "chambre": "high-rise bedroom with white bedding, rattan headboard and a big window over the bay and palm trees",
+    "salle_de_bain": "bright bathroom with a pill-shaped mirror, travertine counter and green plants",
+    "cuisine": "modern kitchen with a white quartz island, rattan stools and a view of the water",
+    "sport": "bright modern gym with large windows over the bay, light floors and dumbbell racks",
+    "rue": "Brickell waterfront promenade with palm trees, glass towers and turquoise water",
+    "cafe": "colourful outdoor café with striped awnings, rattan chairs and tropical plants"
+  },
+  "amies": [
+    {"prenom": "Ava", "description": "21, sleek black ponytail, golden tan, sporty, often in coral"},
+    {"prenom": "Chloe", "description": "22, light brown curly hair, big smile, linen shirts"}
+  ],
+  "ton": "upbeat, warm, lowercase captions, 'sunday reset', 'run club', a little playful",
+  "appli": {"slug": "calyra", "place": "the lunch slide: the meal she cooked, as the moment she logs it in Calyra (rules in pods/CALYRA.md)"},
+  "garde_fous": "always an adult, never sexualised, slim but healthy, no body-checking, no weight numbers"
+}

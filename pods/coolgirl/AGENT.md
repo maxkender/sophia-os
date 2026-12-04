@@ -60,7 +60,7 @@ Lance `npm install` une fois par session. `livrer`, `etat`, `boite` et `photos` 
 1. **Les langues « à PRÉPARER »** de ta boîte (`npm run boite`) : une langue qui s'ouvre se prépare et se livre le jour même (`pods/ROUTINE.md` §5.6).
 2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : ils passent ensuite.
 3. **Puis ses posts, du plus vu au moins vu** (le manifeste), jamais deux fois le même :
-	- « topics to research » à 3,8 M (3/06) : ses visages et le parapluie « CLARIDGE'S » à traiter d'abord (banque ou `flou`) ; sa carte « Culture » devient « Art » ;
+	- « topics to research » à 3,8 M (3/06) : **cg-004** (03/12 ; le parapluie « CLARIDGE'S » en `flou`, sa carte « Culture » devenue « Art ») ;
 	- « if you start playing tennis at 28… » à 2,6 M (20/02) : sa slide « if you start painting at 25 » devient le conseil Artura ; ses slides sont gardées (`images/source/7608909221005921559`), mais son texte passe sur des filets de tennis et des tenues blanches que la retouche abîme : il attend un effacement plus propre (02/12) ;
 	- « hobbies that will make you smarter » (48,2 k) : **cg-003** (full test du 02/12, 8 slides, sa slide 9 laissée), « hobbies for elegant women » (43,1 k), « how to become dangerously overeducated » (25,9 k), « 6 habits of people who quietly get very rich » (17,7 k)… : chaque fois le point d'art de sa liste devient le conseil Artura.
 	Ses vidéos (`slides: 0` dans le manifeste) ne sont pas pour ce podz.

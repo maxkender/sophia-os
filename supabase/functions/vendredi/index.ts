@@ -44,6 +44,8 @@ type Supabase = ReturnType<typeof serviceClient>;
 const BUDGET_APIFY_MS = 100_000;
 const APIFY_EN_PARALLELE = 4;
 
+const PAGE = 1000;
+
 async function reglageOn(supabase: Supabase, cle: string): Promise<boolean> {
   const { data } = await supabase.from("reglages").select("valeur").eq("cle", cle).maybeSingle();
   const v = data?.valeur as { mode?: string } | boolean | null | undefined;
@@ -90,15 +92,28 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
   const debut = Date.now();
   const bilan = { ok: true, lundi: o.lundi, comptes: 0, ecrits: 0, apify: 0, apify_echecs: 0, apify_restants: 0, inactifs: 0, popups: 0, reponses_classees: 0, erreurs: [] as string[] };
 
-  const { data: brut, error } = await supabase.rpc("vendredi_entrees", { p_lundi: o.lundi });
-  if (error) return { ...bilan, ok: false, error: error.message };
-  const entrees = ((brut ?? []) as EntreeVendredi[]);
+  // 04/12 : l'API rend au plus 1000 lignes par appel : on lit par pages (sinon ~270 comptes manquaient).
+  const entrees: EntreeVendredi[] = [];
+  for (let de = 0; ; de += PAGE) {
+    const { data: brut, error } = await supabase.rpc("vendredi_entrees", { p_lundi: o.lundi }).order("compte_id").range(de, de + PAGE - 1);
+    if (error) return { ...bilan, ok: false, error: error.message };
+    const page = (brut ?? []) as EntreeVendredi[];
+    entrees.push(...page);
+    if (page.length < PAGE) break;
+  }
   bilan.comptes = entrees.length;
   const { data: sReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_seuils").maybeSingle();
   const seuils = lireSeuils(sReg?.valeur);
 
-  const { data: exist } = await supabase.from("vendredi_decisions").select("id, cle, preuve, decision_max, execution_statut").eq("lundi", o.lundi);
-  const existantes = new Map(((exist ?? []) as LigneExistante[]).map((l) => [l.cle, l]));
+  const exist: LigneExistante[] = [];
+  for (let de = 0; ; de += PAGE) {
+    const { data, error: eEx } = await supabase.from("vendredi_decisions").select("id, cle, preuve, decision_max, execution_statut")
+      .eq("lundi", o.lundi).order("id").range(de, de + PAGE - 1);
+    if (eEx) return { ...bilan, ok: false, error: eEx.message };
+    exist.push(...((data ?? []) as LigneExistante[]));
+    if ((data ?? []).length < PAGE) break;
+  }
+  const existantes = new Map(exist.map((l) => [l.cle, l]));
 
   // Les inactifs (0797) : montrés sur la même liste ; ils restent arrêtés par les inactifs automatiques (19:07).
   const samedi = new Date(Date.parse(`${o.lundi}T12:00:00Z`) + 5 * 86_400_000).toISOString().slice(0, 10);
@@ -212,11 +227,16 @@ interface LigneDecision {
 }
 
 async function lireLignes(supabase: Supabase, lundi: string): Promise<LigneDecision[]> {
-  const { data, error } = await supabase.from("vendredi_decisions")
-    .select("id, compte_id, handle, categorie, decision_proposee, decision_max, executable, execution_statut, drapeaux, calcule_at")
-    .eq("lundi", lundi);
-  if (error) throw error;
-  return (data ?? []) as LigneDecision[];
+  const lignes: LigneDecision[] = [];
+  for (let de = 0; ; de += PAGE) {
+    const { data, error } = await supabase.from("vendredi_decisions")
+      .select("id, compte_id, handle, categorie, decision_proposee, decision_max, executable, execution_statut, drapeaux, calcule_at")
+      .eq("lundi", lundi).order("id").range(de, de + PAGE - 1);
+    if (error) throw error;
+    lignes.push(...((data ?? []) as LigneDecision[]));
+    if ((data ?? []).length < PAGE) break;
+  }
+  return lignes;
 }
 
 async function resume(supabase: Supabase, lundi: string) {

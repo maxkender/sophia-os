@@ -49,6 +49,7 @@ Deno.test("03/12 : un posteur Mellow : la réponse du modèle ne cite ni Upwork 
 Deno.test("bot v2 : salon public, sujet perso ou montant → Help, jamais de montant", () => {
   const s = { ...o, source: "slack_salon" as const };
   assertStringIncludes(appliquerGardeFous({ ...base, personnel: true }, s).reponse, "Please use Help on your dashboard");
+  assertStringIncludes(appliquerGardeFous({ ...base, personnel: true }, s).reponse, "the email you signed up with");
   assertStringIncludes(appliquerGardeFous({ ...base, reponse: "You'll get 14 $ on Monday." }, s).reponse, "Please use Help");
   assertEquals(appliquerGardeFous({ ...base, reponse: "Post 2 a day." }, s).reponse, "Post 2 a day.");
 });

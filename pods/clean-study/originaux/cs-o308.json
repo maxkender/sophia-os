@@ -1,0 +1,51 @@
+{
+  "source_id": "cs-o308",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8291a253-f9f4-48bc-afd6-87cc3f5d8f76",
+  "titre": "toxic reminders for a saturday night when you've got an exam monday #studytok #studymotivation #exams",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [
+    "8291a253-f9f4-48bc-afd6-87cc3f5d8f76"
+  ],
+  "notes": "Déclinaison G2 de 8291a253 (génération 1, issu de notre cs-o132), ligne 3 de la boîte, 2e déclinaison de la famille. Accroche reformulée, différente de cs-o295. « Toxic » = rivalité avec soi-même. Rappels neufs. Angle examens. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "147e7d71",
+      "texte_overlay": "toxic reminders for a saturday night\nwhen you've got an exam monday",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c77e6316",
+      "texte_overlay": "the photos will be on their phones.\nthe grade will be on your report.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0510a4cb",
+      "texte_overlay": "you're not missing out.\nyou're choosing.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0695540d",
+      "texte_overlay": "one evening of focus\nbuys you a guilt-free sunday.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "672dafbe",
+      "texte_overlay": "want monday to go well? go beyond the syllabus.\nthat's what teachers remember.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "want monday to go well? go beyond the syllabus\nwith courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "8794181d",
+      "texte_overlay": "next saturday is yours.\nand it'll feel twice as good.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    }
+  ]
+}

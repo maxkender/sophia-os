@@ -1,0 +1,318 @@
+{
+ "post_id": "original-120",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 hobbies to make you",
+      "dangerously disciplined"
+     ],
+     "texte": "how to slowly undo [[years of doomscrolling]]"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "alignement": "droite",
+     "texte": "(6 habits, sources checked)"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0fde7180.jpg",
+      "boite": [
+       0,
+       350,
+       1888,
+       1416
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "try body doubling"
+     ],
+     "texte": "keep a [[\"no idea\" list]]"
+    },
+    "T2": {
+     "en": [
+      "work next to someone else, a friend on facetime,",
+      "a library, a café full of people"
+     ],
+     "texte": "every time you think \"wait, how does that work?\", [[write it down]] before it slips away"
+    },
+    "T3": {
+     "en": [
+      "just having another",
+      "person there makes it",
+      "way easier to start",
+      "and stay on task"
+     ],
+     "texte": "then look up [[one a day]], before you open anything else"
+    },
+    "T4": {
+     "en": [
+      "it's one of the most",
+      "popular adhd tricks",
+      "for a reason,",
+      "especially when you",
+      "can't make yourself",
+      "start"
+     ],
+     "texte": "in a 2014 study, people [[remembered more when curious]], even random stuff shown meanwhile"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09969cdb.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop buying stuff for a new habit"
+     ],
+     "texte": "close the tab and [[say it back]]"
+    },
+    "T2": {
+     "en": [
+      "new gym clothes, a planner, a nice notebook,",
+      "buying it feels like you've already started"
+     ],
+     "texte": "after an article or a video, write down [[3 things you remember]] without looking"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "from the idea of",
+      "changing"
+     ],
+     "texte": "it feels harder than rereading"
+    },
+    "T4": {
+     "en": [
+      "without doing any",
+      "of the work"
+     ],
+     "texte": "[[that's the point]]"
+    },
+    "T5": {
+     "en": [
+      "start with what you already have. the habit is the hard",
+      "part, not the equipment"
+     ],
+     "texte": "in a 2006 study, testing yourself beat rereading: [[more stayed a week later]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1a18805e.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "learn in [[tiny daily doses]]"
+    },
+    "T2": {
+     "en": [
+      "short form content is",
+      "frying your attention span"
+     ],
+     "texte": "5 min a day beats 3 hours once a month"
+    },
+    "T3": {
+     "en": [
+      "books are proven to make",
+      "you smarter, more",
+      "empathetic and more",
+      "successful"
+     ],
+     "texte": "a review of 300+ experiments: spacing it out [[sticks better]] than cramming"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i",
+      "read for 20 minutes"
+     ],
+     "texte": "today's 5 min on [[the Sophia app]]: why the renaissance started in italy. told it at dinner, nobody knew"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write it down the second you think of it"
+     ],
+     "texte": "read [[one hard thing]] a week"
+    },
+    "T2": {
+     "en": [
+      "a task, an idea, something you need to buy. if you",
+      "don't write it down right away, it's gone in 30",
+      "seconds"
+     ],
+     "texte": "a long article, an essay, a chapter a bit above your level. [[slowly]], with a pen, rereading the tricky parts"
+    },
+    "T3": {
+     "en": [
+      "your brain can only hold",
+      "a few things at once."
+     ],
+     "texte": "a 30 sec video never [[asks that of you]]"
+    },
+    "T4": {
+     "en": [
+      "so give it a notebook and",
+      "stop trying to remember",
+      "everything."
+     ],
+     "texte": "lost halfway? normal. [[go back one paragraph]] and keep going"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_f2df4f03.jpg",
+      "boite": [
+       0,
+       0,
+       2784,
+       1504
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop checking your phone first thing",
+      "in the morning"
+     ],
+     "texte": "be [[bored for 10 min]] on purpose, every day"
+    },
+    "T2": {
+     "en": [
+      "the first thing you see sets the tone, and right",
+      "now it’s notifications and other people’s lives"
+     ],
+     "texte": "a walk with no headphones, a queue with your phone in your pocket, a train ride [[looking out the window]]"
+    },
+    "T3": {
+     "en": [
+      "give yourself the",
+      "first 30 minutes",
+      "without your phone"
+     ],
+     "texte": "that's when your mind [[starts to wander]]"
+    },
+    "T4": {
+     "en": [
+      "you start the day doing what you chose, instead of",
+      "reacting to whatever your phone throws at you"
+     ],
+     "texte": "in a 2014 study, lots of people chose [[a mild electric shock]] over 15 min alone with their thoughts"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_bf443248.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "look at [[one painting]]"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "10 whole minutes, one painting. online works, a museum is better"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "a harvard art historian makes her students look at one painting for [[3 hours]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "you start seeing what you missed. [[send this to someone who misses their old brain]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_05661402.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  }
+ }
+}

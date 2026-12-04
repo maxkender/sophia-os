@@ -85,7 +85,7 @@ export function estProfilUpwork(lien: string): boolean {
  * Le cas réglé par une réponse fixe, d'après le message seul (le modèle peut aussi l'avoir classé : voir
  * casDeCategorie). `attenteLienUpwork` : le posteur a demandé l'exception Upwork et on attend son lien.
  */
-export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" | null; attenteLienUpwork: boolean }): { cas: CasFixe; lien?: string; meme_que?: string } {
+export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" | "mellow" | null; attenteLienUpwork: boolean }): { cas: CasFixe; lien?: string; meme_que?: string } {
   const t = message.trim();
   const lien = lienUpwork(t);
   if (lien && (o.attenteLienUpwork || o.plateforme === "ruul")) return { cas: "upwork_lien", lien };
@@ -100,7 +100,7 @@ export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" 
 }
 
 /** Le cas d'après la catégorie donnée par le modèle (quand le message n'a pas été reconnu par les règles). */
-export function casDeCategorie(categorie: string, plateforme: "ruul" | "upwork" | null): CasFixe {
+export function casDeCategorie(categorie: string, plateforme: "ruul" | "upwork" | "mellow" | null): CasFixe {
   if (categorie === "lien_post") return "lien_post";
   if (categorie === "paie_upwork" && plateforme === "ruul") return "upwork_demande";
   if (categorie === "parrainage_cash") return "parrainage_cash";
@@ -169,12 +169,15 @@ function jourLong(jour: string): string {
  * 19/11 (Max) : la réponse à une demande d'arrêt, avec la vraie situation : traitée le samedi, dernière semaine payée
  * le lundi suivant (par Ruul ou Upwork), et il peut arrêter de poster dès ce samedi. Jamais « continue de poster ».
  */
-export function texteArret(canal: "ruul" | "upwork", maintenant: Date): string {
+export function texteArret(canal: "ruul" | "upwork" | "mellow", maintenant: Date): string {
   const samedi = samediDeTraitement(maintenant);
   const lundi = plusJours(samedi, 2);
   // 02/12 (Max) : un posteur Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement chez Ruul).
+  // 03/12 (Max) : un posteur Mellow est payé chaque lundi via Mellow.
   const paie = canal === "ruul"
     ? "Your last validated weeks will be paid via Ruul with your next payment."
+    : canal === "mellow"
+    ? `Your last week will be paid on ${jourLong(lundi)} via Mellow.`
     : `Your last week will be paid on ${jourLong(lundi)} via Upwork.`;
   return `Your stop request is registered. It will be processed on ${jourLong(samedi)}. ${paie} You can stop posting from ${jourLong(samedi)}.`;
 }
@@ -266,7 +269,7 @@ export function textePaieRuul(e: EtatReel, maintenant: Date, emailRuul: string |
 
 export interface EtatReel {
   actif: boolean;
-  canal_paie: "ruul" | "upwork";
+  canal_paie: "ruul" | "upwork" | "mellow";
   cohorte: string | null;
   comptes: { handle: string | null; actif: boolean; non_renouveler: boolean | null; raison: string | null; le: string | null }[];
   comptes_actifs: number;
@@ -379,7 +382,7 @@ export function ligneStatut(e: EtatReel | null): string {
     s.statut === "kill" ? `kill${s.le ? ` le ${s.le.slice(0, 10)}` : ""}${s.raison ? ` (${s.raison})` : ""}` : s.statut === "arret_en_cours" ? "arrêt en cours" : "actif",
     warmup,
     e.cohorte ? `cohorte du ${e.cohorte}` : null,
-    e.canal_paie === "ruul" ? `Ruul${e.ruul?.onboarding ? ` ${e.ruul.onboarding}` : ""}` : "Upwork",
+    e.canal_paie === "ruul" ? `Ruul${e.ruul?.onboarding ? ` ${e.ruul.onboarding}` : ""}` : e.canal_paie === "mellow" ? "Mellow" : "Upwork",
     e.posts_semaine ? `posts semaine ${e.posts_semaine.publies}/${e.posts_semaine.prevus}` : null,
   ].filter(Boolean).join(" · ");
 }
@@ -393,7 +396,7 @@ export function etatDashboardTexte(e: EtatReel | null): string {
     `- warm-up : ${texteWarmup(e.warmup)}`,
     `- posts aujourd'hui : ${e.posts_aujourdhui?.publies ?? 0} publiés sur ${e.posts_aujourdhui?.prevus ?? 0} prévus`,
     `- posts cette semaine : ${e.posts_semaine?.publies ?? 0} publiés sur ${e.posts_semaine?.prevus ?? 0} prévus (${e.posts_semaine?.liens ?? 0} avec lien)`,
-    `- canal de paie : ${e.canal_paie}${e.ruul ? ` (Ruul : ${e.ruul.onboarding ?? "?"})` : ""}`,
+    `- canal de paie : ${e.canal_paie}${e.ruul && e.canal_paie === "ruul" ? ` (Ruul : ${e.ruul.onboarding ?? "?"})` : ""}${e.canal_paie === "mellow" ? " (payé chaque lundi via Mellow ; son avancée Mellow est sur sa fiche)" : ""}`,
     `- paiements : ${e.paie.length ? e.paie.map((p) => `semaine ${p.semaine} ${p.total ?? p.montant ?? 0} $ ${p.paye_at ? "payé" : p.statut ?? ""}`).join(" ; ") : "aucun"}`,
     `- arrêt : ${e.arret ? `${e.arret.source ?? ""} ${e.arret.statut ?? ""} le ${(e.arret.le ?? "").slice(0, 10)} (${e.arret.motif ?? "sans motif"})` : "aucun"}`,
   ].join("\n");

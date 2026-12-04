@@ -123,7 +123,7 @@ export function GuideRuul({ email }: { email: string }) {
   );
 }
 
-function Pastille({ numero, fait, recommande }: { numero: number; fait: boolean; recommande?: boolean }) {
+export function Pastille({ numero, fait, recommande }: { numero: number; fait: boolean; recommande?: boolean }) {
   return (
     <span
       className={cn(
@@ -136,7 +136,7 @@ function Pastille({ numero, fait, recommande }: { numero: number; fait: boolean;
   );
 }
 
-function FormIdentite({ o }: { o: MonOnboardingRuul }) {
+export function FormIdentite({ o }: { o: MonOnboardingRuul }) {
   const { t } = useTranslation();
   const qc = useQueryClient();
   const [prenom, setPrenom] = React.useState(o.prenom_legal ?? "");

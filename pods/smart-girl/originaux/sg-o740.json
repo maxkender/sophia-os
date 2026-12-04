@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o740",
+ "type_bleo": "full_test",
+ "titre": "the most famous last words in history #history #lastwords #literature #smartgirl #didyouknow",
+ "musique_titre": "salvatore",
+ "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Full test 13/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« last words » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the most famous last words in history » (retenue : émotion + culture ; angle « getting the references »), « famous quotes » (écartée : vague), « deathbed stories » (écartée : sombre). Citations présentées comme « attribuées » : Marie-Antoinette qui s'excuse auprès du bourreau après lui avoir marché sur le pied, Oscar Wilde et le papier peint, Beethoven (« applaudissez, amis, la comédie est finie »), Emily Dickinson (« il faut que je rentre, le brouillard se lève »), Léonard de Vinci (regrets sur son œuvre, selon Vasari). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "9427f1d4",
+   "texte_overlay": "the most famous last words\nin history",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "23f94b81",
+   "texte_overlay": "marie antoinette\n\n\"pardon me, sir\", to the executioner\nwhose foot she stepped on.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "8e8bd2be",
+   "texte_overlay": "oscar wilde\n\nsomething about the wallpaper:\none of us had to go.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "5c454108",
+   "texte_overlay": "beethoven\n\n\"applaud, friends,\nthe comedy is over.\"",
+   "texte_sophia": "beethoven: \"applaud, friends, the comedy is\nover.\" i read it on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "68e43897",
+   "texte_overlay": "emily dickinson\n\n\"i must go in, the fog is rising.\"",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "580bb143",
+   "texte_overlay": "all attributed, of course",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "0cdd9d0b",
+   "texte_overlay": "which one stays with you?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

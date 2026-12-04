@@ -13,7 +13,8 @@ export interface QuestionLue {
   reponse: string | null;
   /** Le bot a répondu seul (sinon : pas de réponse, ou passée à l'équipe). */
   repondu: boolean;
-  plateforme: "upwork" | "ruul" | null;
+  /** 03/12 : « mellow » (Mellow remplace Ruul hors US ; les posteurs US restent sur Ruul). */
+  plateforme: "upwork" | "ruul" | "mellow" | null;
   source: string;
   qui: string | null;
   at: string;
@@ -36,10 +37,10 @@ export interface Groupe {
 
 export function promptRegroupement(questions: readonly QuestionLue[], existants: readonly TypeExistant[]): string {
   return [
-    "Tu regroupes les questions de posteurs TikTok (des freelances payés via Upwork ou Ruul) en QUESTIONS TYPES.",
+    "Tu regroupes les questions de posteurs TikTok (des freelances payés via Upwork, Mellow ou Ruul) en QUESTIONS TYPES.",
     "Une question type = la même demande, quelle que soit la formulation ou la langue. Ignore les messages qui ne sont pas des questions (merci, bonjour, liens de posts).",
     "Réutilise une question type existante quand le sens est le même (mets son id dans « existant »). Sinon crée-la : une phrase courte en anglais, comme un posteur la poserait.",
-    `Catégories possibles : posting, tiktok, warmup, login, slack, paie, parrainage, arret, ruul, upwork, bug, statut, autre.`,
+    `Catégories possibles : posting, tiktok, warmup, login, slack, paie, parrainage, arret, ruul, mellow, upwork, bug, statut, autre.`,
     "",
     "QUESTIONS TYPES EXISTANTES :",
     ...existants.map((e) => `- ${e.id} : ${e.question}`),
@@ -96,6 +97,8 @@ export function resumerGroupe(membres: readonly QuestionLue[]) {
     nb: membres.length,
     upwork: membres.some((m) => m.plateforme === "upwork"),
     ruul: membres.some((m) => m.plateforme === "ruul"),
+    // 03/12 : la colonne mellow de bot_questions_types (migration 0934).
+    mellow: membres.some((m) => m.plateforme === "mellow"),
     exemples: tries.slice(0, 3).map((m) => ({ qui: m.qui, at: m.at, source: m.source, texte: m.texte.slice(0, 500) })),
     sources: tries.slice(0, 200).map((m) => m.ref),
     regles: [...new Set(membres.map((m) => m.regle).filter((x): x is string => !!x))].slice(0, 20),

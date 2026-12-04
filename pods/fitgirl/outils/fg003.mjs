@@ -1,3 +1,4 @@
+// Générateur du post (zones et textes des 7 langues) : depuis pods/fitgirl/outils/, `node fg003.mjs`, puis `npm run rendu`.
 import { createCanvas, GlobalFonts } from "../node_modules/@napi-rs/canvas/index.js";
 import { readFileSync, writeFileSync } from "node:fs";
 const R = "../";

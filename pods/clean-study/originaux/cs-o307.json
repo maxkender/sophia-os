@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o307",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "58b3743e-abb6-45bc-ac94-b3c256eb0212",
+  "titre": "how i got through school without a friend group (honest advice) #studytok #school #highschool",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [
+    "58b3743e-abb6-45bc-ac94-b3c256eb0212"
+  ],
+  "notes": "Déclinaison G2 de 58b3743e (génération 1, issu de notre cs-o181), ligne 2 de la boîte, 2e déclinaison de la famille. Accroche reformulée, différente de cs-o294. Conseils neufs, aucun du parent ni de cs-o162, o181, o191, o294. Fin rassurante gardée. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ee3d04a8",
+      "texte_overlay": "𐐪 𐑂 how i got through school\nwithout a friend group (honest advice) 𐐪 𐑂",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c0b43541",
+      "texte_overlay": "1) one friend is enough\nyou don't need a group. one good person counts.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "4cf964d1",
+      "texte_overlay": "2) talk to your neighbour in class\nthe same seat every day makes it easy.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "83652116",
+      "texte_overlay": "3) the library is a social place too\nsame faces every lunch break.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "87d71093",
+      "texte_overlay": "4) be curious about everything\nthe one who gets the references always finds someone to talk to.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "4) be curious about everything\na few minutes a day on a micro-learning app like the Sophia app.\nthe one who gets the references always finds someone to talk to."
+    },
+    {
+      "position": 6,
+      "media_id": "a8034e5c",
+      "texte_overlay": "5) online clubs and pen pals count\npeople who love what you love exist.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "3b28c9d7",
+      "texte_overlay": "and if it feels heavy, talk to an adult you trust.\nyou don't have to carry it alone.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

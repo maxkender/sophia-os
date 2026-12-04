@@ -23,6 +23,7 @@ import {
   BonusPage,
   CandidatsRuulPage,
   RuulSuiviPage,
+  MellowPage,
   UpworkAAjouterPage,
   QualitePage,
   NeedsYouPage,
@@ -184,6 +185,8 @@ export function AppRouter() {
                 <Route path="/admin" element={<AdminPilotagePage />} />
               {/* 12/11 (Support propre) : le bot du support (tester, catalogue, tests, suivi), admin seulement. */}
               <Route path="/admin/bot" element={<PageBot />} />
+              {/* 03/12 (Max) : la paie Mellow (paiement réel derrière une confirmation), admin seulement. */}
+              <Route path="/admin/auto/mellow" element={<MellowPage />} />
               {/* 15/11 : les questionnaires (lien, réponses, pop-up ciblé), admin seulement. */}
               <Route path="/admin/questionnaires" element={<PageQuestionnaires />} />
               <Route path="/admin/minuit" element={<AdminMinuitPage />} />

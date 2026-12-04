@@ -1,0 +1,479 @@
+{
+  "id": "ch-030",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7713224660661407009",
+    "vues": 203500,
+    "publie_le": "2026-11-28",
+    "accroche": "cómo dejar de ser TÍMIDO (según la ciencia)"
+  },
+  "titre": {
+    "es": "cómo tener más carisma (según la ciencia)",
+    "fr": "comment avoir plus de charisme (selon la science)",
+    "it": "come avere più carisma (secondo la scienza)",
+    "pt-BR": "como ter mais carisma (segundo a ciência)",
+    "de": "so hast du mehr charisma (laut wissenschaft)",
+    "ro": "cum să ai mai multă carismă (după știință)",
+    "hu": "hogyan legyen több karizmád (a tudomány szerint)",
+    "es-419": "cómo tener más carisma (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#carisma #confianza #comunicacion #habitos #exito",
+    "fr": "#charisme #confiance #communication #habitudes #reussite",
+    "it": "#carisma #fiducia #comunicazione #abitudini #successo",
+    "pt-BR": "#carisma #confianca #comunicacao #habitos #sucesso",
+    "de": "#charisma #selbstvertrauen #kommunikation #gewohnheiten #erfolg",
+    "ro": "#carisma #incredere #comunicare #obiceiuri #succes",
+    "hu": "#karizma #onbizalom #kommunikacio #szokasok #siker",
+    "es-419": "#carisma #confianza #comunicacion #habitos #exito"
+  },
+  "musique": {
+    "titre": "retire final",
+    "url": "https://www.tiktok.com/music/retire-final-7081744314488851206"
+  },
+  "notes": "Full test (jauge du 04/12 : 2 full tests sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ » (son « cómo dejar de ser TÍMIDO », 203,5 k vues). Faits vérifiés : Ambady et Rosenthal (1993, Journal of Personality and Social Psychology, Harvard) : des jugements sur 30 secondes de vidéo muette d'enseignants prédisent les évaluations de leurs étudiants en fin de semestre ; Kellerman, Lewis et Laird (1989, Journal of Research in Personality, Clark University) : deux minutes de regard mutuel entre inconnus augmentent l'affection et l'attirance déclarées ; Willis et Todorov (2006, Psychological Science, Princeton) : 100 millisecondes suffisent pour juger un visage, avec des jugements très proches de ceux faits sans limite de temps, surtout pour la confiance. Rien de médical. Slide Sophia (4) : LOGO, cta C. Images : 12 Seedream (IRM, objets, silhouettes) et 2 de @charl.focus ; la slide Sophia sans visage (une rue de nuit, des silhouettes).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s30-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7707992236042079510-1-couv2.jpg"
+        },
+        {
+          "image": "images/photos/s30-escenario.jpg"
+        },
+        {
+          "image": "images/photos/s30-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s30-pasillo.jpg"
+        },
+        {
+          "image": "images/photos/s30-cerebro.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo tener más",
+        "mot": "CARISMA",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment avoir plus de",
+        "mot": "CHARISME",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come avere più",
+        "mot": "CARISMA",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como ter mais",
+        "mot": "CARISMA",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so hast du mehr",
+        "mot": "CHARISMA",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să ai mai multă",
+        "mot": "CARISMĂ",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "hogyan legyen több",
+        "mot": "KARIZMÁD",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo tener más",
+        "mot": "CARISMA",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s30-aula.jpg"
+        },
+        {
+          "image": "images/photos/s30-microfono.jpg"
+        }
+      ],
+      "es": {
+        "titre": "30 segundos bastan.",
+        "paragraphes": [
+          "en harvard, unos estudiantes vieron **30 segundos de vídeo sin sonido** de profesores que no conocían.",
+          "su opinión se parecía mucho a la que dieron **los alumnos de esos profesores al final del curso**.",
+          "te juzgan **antes de que hables**: cuida tu postura y tu energía."
+        ]
+      },
+      "fr": {
+        "titre": "30 secondes.",
+        "paragraphes": [
+          "à harvard, des étudiants ont vu **30 secondes de vidéo sans son** de profs qu'ils ne connaissaient pas.",
+          "leur avis ressemblait beaucoup à celui **des élèves de ces profs en fin de semestre**.",
+          "on te juge **avant que tu parles**: soigne ta posture et ton énergie."
+        ]
+      },
+      "it": {
+        "titre": "bastano 30 secondi.",
+        "paragraphes": [
+          "ad harvard, alcuni studenti videro **30 secondi di video senza audio** di professori che non conoscevano.",
+          "il loro giudizio somigliava molto a quello **degli allievi di quei professori a fine corso**.",
+          "ti giudicano **prima che parli**: cura postura ed energia."
+        ]
+      },
+      "pt-BR": {
+        "titre": "30 segundos bastam.",
+        "paragraphes": [
+          "em harvard, estudantes viram **30 segundos de vídeo sem som** de professores que não conheciam.",
+          "a opinião deles era muito parecida com a **dos alunos desses professores no fim do semestre**.",
+          "te julgam **antes de você falar**: cuida da postura e da energia."
+        ]
+      },
+      "de": {
+        "titre": "30 sekunden reichen.",
+        "paragraphes": [
+          "in harvard sahen studierende **30 sekunden stummes video** von lehrenden, die sie nicht kannten.",
+          "ihr urteil ähnelte stark dem **der studierenden dieser lehrenden am semesterende**.",
+          "man urteilt über dich, **bevor du sprichst**: achte auf haltung und energie."
+        ]
+      },
+      "ro": {
+        "titre": "ajung 30 de secunde.",
+        "paragraphes": [
+          "la harvard, niște studenți au văzut **30 de secunde de video fără sonor** cu profesori pe care nu-i cunoșteau.",
+          "părerea lor semăna mult cu cea **a elevilor acelor profesori la final de semestru**.",
+          "ești judecat **înainte să vorbești**: ai grijă de postură și de energie."
+        ]
+      },
+      "hu": {
+        "titre": "elég 30 másodperc.",
+        "paragraphes": [
+          "a harvardon diákok **30 másodpercnyi hang nélküli videót** láttak ismeretlen tanárokról.",
+          "a véleményük nagyon hasonlított **e tanárok diákjainak félév végi értékeléséhez**.",
+          "**mielőtt megszólalsz**, már megítélnek: figyelj a tartásodra és az energiádra."
+        ]
+      },
+      "es-419": {
+        "titre": "30 segundos bastan.",
+        "paragraphes": [
+          "en harvard, unos estudiantes vieron **30 segundos de vídeo sin sonido** de profesores que no conocían.",
+          "su opinión se parecía mucho a la que dieron **los alumnos de esos profesores al final del curso**.",
+          "te juzgan **antes de que hables**: cuida tu postura y tu energía."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s30-mirada.jpg"
+        },
+        {
+          "image": "images/photos/s30-cafe.jpg"
+        }
+      ],
+      "es": {
+        "titre": "mira a los ojos",
+        "paragraphes": [
+          "en un estudio de 1989, unos desconocidos se miraron **a los ojos dos minutos**.",
+          "después dijeron sentir **más afecto** por el otro que los que miraron a otra parte.",
+          "no hace falta clavar la mirada: **mira a quien te habla**."
+        ]
+      },
+      "fr": {
+        "titre": "regarde dans les yeux",
+        "paragraphes": [
+          "dans une étude de 1989, des inconnus se sont regardés **dans les yeux deux minutes**.",
+          "ensuite, ils disaient ressentir **plus d'affection** pour l'autre que ceux qui regardaient ailleurs.",
+          "pas besoin de fixer: **regarde celui qui te parle**."
+        ]
+      },
+      "it": {
+        "titre": "guarda negli occhi",
+        "paragraphes": [
+          "in uno studio del 1989, alcuni sconosciuti si guardarono **negli occhi per due minuti**.",
+          "dopo dissero di provare **più affetto** per l'altro di chi aveva guardato altrove.",
+          "non serve fissare: **guarda chi ti parla**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "olha nos olhos",
+        "paragraphes": [
+          "num estudo de 1989, desconhecidos se olharam **nos olhos por dois minutos**.",
+          "depois disseram sentir **mais afeto** pelo outro do que quem olhou pra outro lado.",
+          "não precisa encarar: **olha pra quem fala com você**."
+        ]
+      },
+      "de": {
+        "titre": "schau in die augen",
+        "paragraphes": [
+          "in einer studie von 1989 sahen sich fremde **zwei minuten in die augen**.",
+          "danach empfanden sie **mehr zuneigung** füreinander als die, die woanders hinschauten.",
+          "du musst nicht starren: **schau den an, der mit dir spricht**."
+        ]
+      },
+      "ro": {
+        "titre": "privește în ochi",
+        "paragraphes": [
+          "într-un studiu din 1989, niște necunoscuți s-au privit **în ochi două minute**.",
+          "apoi au spus că simt **mai multă afecțiune** pentru celălalt decât cei care s-au uitat în altă parte.",
+          "nu trebuie să fixezi: **privește-l pe cel care îți vorbește**."
+        ]
+      },
+      "hu": {
+        "titre": "nézz a szemébe",
+        "paragraphes": [
+          "egy 1989-es kutatásban idegenek **két percig egymás szemébe néztek**.",
+          "utána **több szeretetet** éreztek a másik iránt, mint akik máshová néztek.",
+          "nem kell bámulni: **nézz arra, aki hozzád beszél**."
+        ]
+      },
+      "es-419": {
+        "titre": "mira a los ojos",
+        "paragraphes": [
+          "en un estudio de 1989, unos desconocidos se miraron **a los ojos dos minutos**.",
+          "después dijeron sentir **más afecto** por el otro que los que miraron a otra parte.",
+          "no hace falta clavar la mirada: **mira a quien te habla**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s30-ciudad.jpg"
+        }
+      ],
+      "es": {
+        "titre": "ten de qué hablar",
+        "paragraphes": [
+          "el carisma también es **tener algo que decir**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "y en la cena tengo **una historia que nadie conoce**."
+        ]
+      },
+      "fr": {
+        "titre": "aie de quoi parler",
+        "paragraphes": [
+          "le charisme, c'est aussi **avoir quelque chose à dire**.",
+          "dans le métro, je fais **une leçon de 10 minutes sur Sophia**, avec un quiz à la fin: histoire, philosophie, sciences ou économie.",
+          "et au dîner, j'ai **une histoire que personne ne connaît**."
+        ]
+      },
+      "it": {
+        "titre": "abbi di cosa parlare",
+        "paragraphes": [
+          "il carisma è anche **avere qualcosa da dire**.",
+          "in metro faccio **una lezione di 10 minuti su Sophia**, con un quiz alla fine: storia, filosofia, scienza o economia.",
+          "e a cena ho **una storia che nessuno conosce**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "tenha do que falar",
+        "paragraphes": [
+          "carisma também é **ter algo pra dizer**.",
+          "no metrô faço **uma lição de 10 minutos no Sophia**, com um quiz no final: história, filosofia, ciência ou economia.",
+          "e no jantar tenho **uma história que ninguém conhece**."
+        ]
+      },
+      "de": {
+        "titre": "hab was zu erzählen",
+        "paragraphes": [
+          "charisma heißt auch, **etwas zu sagen zu haben**.",
+          "in der u-bahn mache ich **eine 10-minuten-lektion in Sophia**, mit einem quiz am ende: geschichte, philosophie, wissenschaft oder wirtschaft.",
+          "und beim abendessen habe ich **eine geschichte, die keiner kennt**."
+        ]
+      },
+      "ro": {
+        "titre": "ai despre ce vorbi",
+        "paragraphes": [
+          "carisma înseamnă și **să ai ceva de spus**.",
+          "în metrou fac **o lecție de 10 minute în Sophia**, cu un quiz la final: istorie, filozofie, știință sau economie.",
+          "iar la cină am **o poveste pe care n-o știe nimeni**."
+        ]
+      },
+      "hu": {
+        "titre": "legyen miről beszélned",
+        "paragraphes": [
+          "a karizma az is, hogy **van mit mondanod**.",
+          "a metrón **csinálok egy 10 perces leckét a Sophia appban**, a végén egy kvízzel: történelem, filozófia, tudomány vagy közgazdaságtan.",
+          "és a vacsoránál van **egy történetem, amit senki sem ismer**."
+        ]
+      },
+      "es-419": {
+        "titre": "ten de qué hablar",
+        "paragraphes": [
+          "el carisma también es **tener algo que decir**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "y en la cena tengo **una historia que nadie conoce**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s30-apreton.jpg"
+        },
+        {
+          "image": "images/photos/c-7709901828158229782-1-couv2.jpg"
+        }
+      ],
+      "es": {
+        "titre": "el primer segundo.",
+        "paragraphes": [
+          "en princeton, a unas personas les enseñaron caras **una décima de segundo**.",
+          "ya juzgaban si parecían **de fiar**, casi igual que cuando podían mirarlas todo el tiempo que quisieran.",
+          "sonríe y **saluda primero**: es lo primero que ven."
+        ]
+      },
+      "fr": {
+        "titre": "la 1re seconde.",
+        "paragraphes": [
+          "à princeton, on a montré des visages à des gens **pendant un dixième de seconde**.",
+          "ils jugeaient déjà s'ils avaient l'air **dignes de confiance**, presque comme avec tout le temps du monde.",
+          "souris et **dis bonjour en premier**: c'est ce qu'on voit d'abord."
+        ]
+      },
+      "it": {
+        "titre": "il primo istante.",
+        "paragraphes": [
+          "a princeton mostrarono dei volti ad alcune persone **per un decimo di secondo**.",
+          "giudicavano già se sembravano **affidabili**, quasi come con tutto il tempo del mondo.",
+          "sorridi e **saluta per primo**: è la prima cosa che vedono."
+        ]
+      },
+      "pt-BR": {
+        "titre": "cuida do 1º segundo.",
+        "paragraphes": [
+          "em princeton, mostraram rostos a algumas pessoas **por um décimo de segundo**.",
+          "elas já julgavam se pareciam **confiáveis**, quase como com todo o tempo do mundo.",
+          "sorri e **cumprimenta primeiro**: é a primeira coisa que veem."
+        ]
+      },
+      "de": {
+        "titre": "die erste sekunde.",
+        "paragraphes": [
+          "in princeton zeigte man menschen gesichter **eine zehntelsekunde lang**.",
+          "schon da urteilten sie, ob jemand **vertrauenswürdig** wirkt, fast wie mit unbegrenzter zeit.",
+          "lächle und **grüß zuerst**: das sehen sie als erstes."
+        ]
+      },
+      "ro": {
+        "titre": "contează prima clipă.",
+        "paragraphes": [
+          "la princeton, unor oameni li s-au arătat fețe **o zecime de secundă**.",
+          "judecau deja dacă par **de încredere**, aproape ca atunci când aveau tot timpul din lume.",
+          "zâmbește și **salută primul**: e primul lucru pe care îl văd."
+        ]
+      },
+      "hu": {
+        "titre": "az első pillanat.",
+        "paragraphes": [
+          "a princetonon embereknek **egy tized másodpercig** mutattak arcokat.",
+          "már ennyi alatt eldöntötték, ki tűnik **megbízhatónak**, majdnem ugyanúgy, mint korlátlan idővel.",
+          "mosolyogj, és **köszönj először**: ezt látják elsőként."
+        ]
+      },
+      "es-419": {
+        "titre": "el primer segundo.",
+        "paragraphes": [
+          "en princeton, a unas personas les enseñaron caras **una décima de segundo**.",
+          "ya juzgaban si parecían **de fiar**, casi igual que cuando podían mirarlas todo el tiempo que quisieran.",
+          "sonríe y **saluda primero**: es lo primero que ven."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s30-fuego.jpg"
+        }
+      ],
+      "es": {
+        "titre": "el carisma se aprende.",
+        "paragraphes": [
+          "no se nace con él: **se practica**.",
+          "cuida tu energía, **mira a los ojos** y ten algo que contar.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **saluda tú primero hoy**."
+        ]
+      },
+      "fr": {
+        "titre": "le charisme s'apprend.",
+        "paragraphes": [
+          "on ne naît pas avec: **ça se pratique**.",
+          "soigne ton énergie, **regarde dans les yeux** et aie quelque chose à raconter.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **dis bonjour en premier aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "il carisma si impara.",
+        "paragraphes": [
+          "non ci si nasce: **si pratica**.",
+          "cura la tua energia, **guarda negli occhi** e abbi qualcosa da raccontare.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **saluta tu per primo oggi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "carisma se aprende.",
+        "paragraphes": [
+          "ninguém nasce com: **se pratica**.",
+          "cuida da sua energia, **olha nos olhos** e tenha algo pra contar.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **cumprimenta primeiro hoje**."
+        ]
+      },
+      "de": {
+        "titre": "charisma lässt sich lernen.",
+        "paragraphes": [
+          "man wird nicht damit geboren: **man übt es**.",
+          "achte auf deine energie, **schau in die augen** und hab etwas zu erzählen.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **grüß heute als erster**."
+        ]
+      },
+      "ro": {
+        "titre": "carisma se învață.",
+        "paragraphes": [
+          "nu te naști cu ea: **se exersează**.",
+          "ai grijă de energie, **privește în ochi** și ai ceva de povestit.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **salută tu primul azi**."
+        ]
+      },
+      "hu": {
+        "titre": "a karizma tanulható.",
+        "paragraphes": [
+          "nem születünk vele: **gyakorolni kell**.",
+          "figyelj az energiádra, **nézz a szemébe**, és legyen mit mesélned.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **köszönj ma te először**."
+        ]
+      },
+      "es-419": {
+        "titre": "el carisma se aprende.",
+        "paragraphes": [
+          "no se nace con él: **se practica**.",
+          "cuida tu energía, **mira a los ojos** y ten algo que contar.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **saluda tú primero hoy**."
+        ]
+      }
+    }
+  ]
+}

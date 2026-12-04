@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o299",
+  "type_bleo": "full_test",
+  "titre": "how i catch up when i'm behind in maths #studytok #studytips #maths",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 4/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre. Gestes vrais : trouver le chapitre où ça a décroché, refaire les bases, un exercice par jour, demander au prof, l'histoire de la notion (slide Sophia, 5), ne pas tout rattraper d'un coup. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f65970f6",
+      "texte_overlay": "how i catch up when i'm behind\nin maths",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "e97c2837",
+      "texte_overlay": "i find where i got lost.\nusually it's 2 chapters back.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "05b2fa9a",
+      "texte_overlay": "i redo the basics from there.\nmaths is a staircase.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "471cbfb0",
+      "texte_overlay": "one exercise a day.\nevery single day.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f1ffbfd2",
+      "texte_overlay": "when a notion won't click, i read the story behind it.\nwho needed it, and why. then it makes sense.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "when a notion won't click, i read the story behind it\non a micro-learning app like the Sophia app.\nwho needed it, and why. then it makes sense."
+    },
+    {
+      "position": 6,
+      "media_id": "088ad524",
+      "texte_overlay": "i ask my teacher which exercises matter most.\nnot all of them do.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "4976aec4",
+      "texte_overlay": "2 weeks later, i'm back with the class.\nnot overnight. but back.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o445",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "a5356f41-f166-4668-b59e-e17449d5bfa2",
+  "titre": "comment devenir cette fille qui sait des choses complètement inutiles (et fascinantes) #culture #pourtoi",
+  "musique_titre": "son original - martin",
+  "musique_url": "https://www.tiktok.com/music/son-original-martin-7513636940659559170",
+  "inspirations": [
+    "a5356f41-f166-4668-b59e-e17449d5bfa2"
+  ],
+  "notes": "G2, déclinaison de a5356f41 (« how to become disgustingly overeducated because knowing random sh*t is hot », G1 gagnante, génération 1 en français ; meilleur passage tr 4,4 k vues, r 2,92), en français, 3e et dernière déclinaison (après bsg-o407 et o428). Accroche reformulée : « comment devenir cette fille qui sait des choses complètement inutiles (et fascinantes) ». cta B. Fait vérifié le 3/11 sur https://en.wikipedia.org/wiki/Anglo-Zanzibar_War. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "76f3ffc1",
+      "texte_overlay": "comment devenir cette fille\nqui sait des choses complètement inutiles\n(et fascinantes)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "3afac4e1",
+      "texte_overlay": "1. suivre les questions bizarres\n\npourquoi les flamants sont roses ?\nva jusqu'au bout.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "3b92f81c",
+      "texte_overlay": "2. lire les notes en bas de page\n\nles meilleures anecdotes\ny sont cachées.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "17aa45fc",
+      "texte_overlay": "3. garder les faits qui font « quoi ? »\n\nce matin, j'ai appris que la guerre la plus courte de l'histoire a duré moins d'une heure.\npersonne ne m'a crue au dîner.",
+      "texte_sophia": "3. garder les faits qui font « quoi ? »\n\nce matin, l'appli Sophia m'a appris que la guerre la plus courte de l'histoire a duré moins d'une heure.\npersonne ne m'a crue au dîner.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "8a77e2fc",
+      "texte_overlay": "4. visiter les musées étranges\n\nmusée des automates, des parfums, des cartes.\nun monde à part.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "56c2d15c",
+      "texte_overlay": "5. rire de sa propre curiosité\n\nc'est ce qui la rend attirante.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "324761da",
+      "texte_overlay": "tu commences par laquelle ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "source_id": "wa-o415",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "4b50d3b1-25bd-4cbf-841e-53d090d10b71",
+  "titre": "random healthy hacks that actually help #health #wellness #healthyhabits #selfcare #hacks",
+  "musique_titre": "Cinderella (Instrumental)",
+  "musique_url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864",
+  "inspirations": [
+    "2699cd0a-e8fa-4c9c-b02e-82d33aef0c9e"
+  ],
+  "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mentoridaily, 2699cd0a). déclinaison G1 de « random healthy hacks that actually help » (parent 4b50d3b1). cta A. Slide Sophia en position 3.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "aad313f9-4588-4956-a56d-8a5c45b49b22",
+      "texte_overlay": "random healthy hacks\nthat actually help",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7661342027338124567/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "4941f1fe-4ab4-48fe-8da7-19feea562d55",
+      "texte_overlay": "cold water on your face\n\nsplash cold water on your face when you feel tired or stressed. it triggers a calming reflex that slows your heart rate and wakes up your mind in seconds.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7661342027338124567/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "7c88f7e2-e5a2-496b-a6f0-d2a9710928ab",
+      "texte_overlay": "feed your mind too\n\nlook after your mind like you look after your body, with a few calm minutes of real learning every day. a rested and curious mind is just as important as a healthy body.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7661342027338124567/3.jpg",
+      "texte_sophia": "feed your mind too\n\ni look after my mind like my body now. i spend 5 minutes a day on one lesson in the Sophia app, a myth or a planet, and my head feels clear instead of foggy."
+    },
+    {
+      "position": 4,
+      "media_id": "a03c0602-ae8d-4610-ac22-865b1b76d798",
+      "texte_overlay": "chew slowly\n\nput your fork down between bites and chew properly. you'll digest better, enjoy your food more and notice you're full before you have eaten far too much.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7661342027338124567/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "c3635ae6-af42-468a-a911-d70d185989db",
+      "texte_overlay": "green tea after lunch\n\nswap your afternoon coffee for green tea. it gives you a gentler energy without the crash, and it won't keep you awake when you finally go to bed at night.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7661342027338124567/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1f300e4b-64ad-4021-a66e-11ced674b948",
+      "texte_overlay": "sunlight first thing\n\nstep outside for a few minutes as soon as you wake up. morning light lifts your mood, sets your body clock and helps you fall asleep much more easily at night.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7661342027338124567/6.jpg"
+    }
+  ]
+}

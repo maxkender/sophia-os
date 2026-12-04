@@ -1,0 +1,86 @@
+{
+ "id": "md-045",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Broke My Heart A Little"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #bouguereau #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/vangogh-chapeau-paille.jpg": {
+   "musee": "The Met",
+   "id": "436532",
+   "titre": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+   "artiste": "Vincent van Gogh",
+   "date": "1887",
+   "url": "https://www.metmuseum.org/art/collection/search/436532"
+  },
+  "images/oeuvres/prudhon-andromaque.jpg": {
+   "musee": "The Met",
+   "id": "437339",
+   "titre": "Andromache and Astyanax",
+   "artiste": "Pierre Paul Prud'hon",
+   "date": "?1813–17; 1823–24?",
+   "url": "https://www.metmuseum.org/art/collection/search/437339"
+  },
+  "images/oeuvres/bouguereau-bretons.jpg": {
+   "musee": "The Met",
+   "id": "435754",
+   "titre": "Breton Brother and Sister",
+   "artiste": "William Bouguereau",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/435754"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin5-03.jpg": "https://www.pinterest.com/pin/792281759490959810/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Van Gogh, Autoportrait au chapeau de paille (1887) : peint au revers de L'Éplucheuse de pommes de terre (1885), fiche du Met (« obverse: The Potato Peeler »). Prud'hon, Andromaque et Astyanax (?1813-17 ; 1823-24?) : Constance Mayer meurt en mai 1821 ; Prud'hon meurt en 1823 ; tableau achevé par son élève Boisfremont (fiche du Met). Bouguereau, Frère et sœur bretons (1871) : cinq enfants avec Nelly Monchablon, quatre morts avant lui (Jeanne 1866, Georges 1875, Maurice 1877, Paul 1900) ; Nelly meurt en 1877. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, résultat d'une recherche Apify déjà payée), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin5-03.jpg",
+   "en": {
+    "titre": "Paintings That Broke My Heart A Little"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-chapeau-paille.jpg",
+   "en": {
+    "titre": "Self-Portrait with a Straw Hat",
+    "texte": "was painted in Paris in 1887. Van Gogh was so short of money that he painted it on the back of an older canvas, The Potato Peeler.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/prudhon-andromaque.jpg",
+   "en": {
+    "titre": "Andromache and Astyanax",
+    "texte": "shows Hector's widow holding their little son. After his companion, the painter Constance Mayer, died in 1821, Prud'hon never recovered. He left this canvas unfinished, and a pupil completed it.",
+    "artiste": "Pierre-Paul Prud'hon"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/bouguereau-bretons.jpg",
+   "en": {
+    "titre": "Breton Brother and Sister",
+    "texte": "was painted in 1871. Bouguereau outlived four of his five children, and his first wife died in 1877. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "William Bouguereau"
+   }
+  }
+ ]
+}

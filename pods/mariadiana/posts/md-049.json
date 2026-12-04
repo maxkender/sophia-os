@@ -10,18 +10,18 @@
  "titre": {
   "en": "Portraits Of People Who Quietly Changed History",
   "fr": "Ces portraits de gens qui ont changé l'histoire",
-  "es-419": "Retratos de gente que cambió la historia en silencio",
+  "es-419": "Retratos de quienes cambiaron la historia",
   "it": "Ritratti di chi ha cambiato la storia in silenzio",
-  "el": "Πορτρέτα ανθρώπων που άλλαξαν σιωπηλά την ιστορία",
-  "hu": "Portrék, akik csendben megváltoztatták a történelmet",
-  "sr": "Portreti ljudi koji su tiho promenili istoriju",
-  "hr": "Portreti ljudi koji su tiho promijenili povijest",
-  "lv": "Portreti cilvēkiem, kas klusi mainīja vēsturi",
-  "ro": "Portrete ale celor care au schimbat istoria în tăcere",
+  "el": "Πορτρέτα ανθρώπων που άλλαξαν την ιστορία",
+  "hu": "Portrék, akik csendben történelmet írtak",
+  "sr": "Portreti ljudi koji su promenili istoriju",
+  "hr": "Portreti ljudi koji su promijenili povijest",
+  "lv": "Portreti cilvēkiem, kas mainīja vēsturi",
+  "ro": "Portrete ale celor care au schimbat istoria",
   "pt-BR": "Retratos de quem mudou a história em silêncio",
-  "cs": "Portréty lidí, kteří tiše změnili dějiny",
-  "de": "Porträts von Menschen, die leise Geschichte schrieben",
-  "tr": "Tarihi sessizce değiştiren insanların portreleri"
+  "cs": "Portréty lidí, kteří změnili dějiny",
+  "de": "Menschen, die leise Geschichte schrieben",
+  "tr": "Tarihi sessizce değiştirenlerin portreleri"
  },
  "legendes": {
   "en": "#arthistory #painting #goya #greuze #museum",
@@ -84,40 +84,40 @@
     "titre": "Ces portraits de gens qui ont changé l'histoire"
    },
    "es-419": {
-    "titre": "Retratos de gente que cambió la historia en silencio"
+    "titre": "Retratos de quienes cambiaron la historia"
    },
    "it": {
     "titre": "Ritratti di chi ha cambiato la storia in silenzio"
    },
    "el": {
-    "titre": "Πορτρέτα ανθρώπων που άλλαξαν σιωπηλά την ιστορία"
+    "titre": "Πορτρέτα ανθρώπων που άλλαξαν την ιστορία"
    },
    "hu": {
-    "titre": "Portrék, akik csendben megváltoztatták a történelmet"
+    "titre": "Portrék, akik csendben történelmet írtak"
    },
    "sr": {
-    "titre": "Portreti ljudi koji su tiho promenili istoriju"
+    "titre": "Portreti ljudi koji su promenili istoriju"
    },
    "hr": {
-    "titre": "Portreti ljudi koji su tiho promijenili povijest"
+    "titre": "Portreti ljudi koji su promijenili povijest"
    },
    "lv": {
-    "titre": "Portreti cilvēkiem, kas klusi mainīja vēsturi"
+    "titre": "Portreti cilvēkiem, kas mainīja vēsturi"
    },
    "ro": {
-    "titre": "Portrete ale celor care au schimbat istoria în tăcere"
+    "titre": "Portrete ale celor care au schimbat istoria"
    },
    "pt-BR": {
     "titre": "Retratos de quem mudou a história em silêncio"
    },
    "cs": {
-    "titre": "Portréty lidí, kteří tiše změnili dějiny"
+    "titre": "Portréty lidí, kteří změnili dějiny"
    },
    "de": {
-    "titre": "Porträts von Menschen, die leise Geschichte schrieben"
+    "titre": "Menschen, die leise Geschichte schrieben"
    },
    "tr": {
-    "titre": "Tarihi sessizce değiştiren insanların portreleri"
+    "titre": "Tarihi sessizce değiştirenlerin portreleri"
    }
   },
   {

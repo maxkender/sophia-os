@@ -1,0 +1,626 @@
+{
+ "id": "cp-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7704625263308475670",
+  "vues": 97900,
+  "publie_le": "2026-11-05",
+  "accroche": "craft ideas using old books"
+ },
+ "titre": {
+  "en": "craft ideas using old books",
+  "hu": "kreatív ötletek régi könyvekből",
+  "sr": "kreativne ideje od starih knjiga",
+  "it": "idee creative con i libri vecchi",
+  "pt-BR": "ideias criativas com livros antigos",
+  "ro": "idei creative din cărți vechi",
+  "tr": "eski kitaplarla el işi fikirleri"
+ },
+ "legendes": {
+  "en": "give your old books a second life.\n\n#craftideas #oldbooks #diy #bookish #journaling",
+  "hu": "adj új életet a régi könyveidnek.\n\n#kreatív #régikönyvek #diy #könyvmoly #napló",
+  "sr": "daj novi život starim knjigama.\n\n#kreativno #stareknjige #diy #knjige #rucnirad",
+  "it": "dai una seconda vita ai tuoi libri vecchi.\n\n#ideecreative #librivecchi #faidate #libri #diario",
+  "pt-BR": "dê uma segunda vida aos seus livros antigos.\n\n#ideiascriativas #livrosantigos #facavocemesma #livros #diy",
+  "ro": "dă o a doua viață cărților vechi.\n\n#ideicreative #cartivechi #diy #carti #facutdemana",
+  "tr": "eski kitaplarına ikinci bir hayat ver.\n\n#elişi #eskikitaplar #kendinyap #kitap #diy"
+ },
+ "musique": {
+  "titre": "original sound - 𝙇𝙖𝙣𝙜𝙪𝙁𝙞𝙡𝙢𝙨 - 𝙇𝙖𝙣𝙜𝙪𝙁𝙞𝙡𝙢𝙨",
+  "url": "https://www.tiktok.com/music/original-sound-7408937821156789025"
+ },
+ "notes": "Preuve : « craft ideas using old books » (97,9 k vues, 05/11), son format blanc le plus propre : ses titres posés sur du blanc, sans filigrane, des livres anciens. Remake SANS IA : ses 5 slides (1080 × 1346, complétées de 2 px avec son fond), ses titres effacés et réécrits en Arimo à ses tailles (mesurées par largeur, superposées), son gribouillis gardé en place au-dessus du titre de couverture. Retouches : couverture, sa pile de livres (titres et auteurs lisibles, une photo de visage en couverture) effacée à la couleur de son fond et remplacée par son carnet ouvert de « fun journaling prompts » (7706139216165604630, slide 6) ; slide 2, le portrait du vieil homme (probablement un écrivain connu) flouté ; slide 4 (blackout), l'en-tête « The Great Gatsby » flouté ; slide 5, les en-têtes « Rolling Stones » et « Oxford World's Classics / To the Lighthouse » et le portrait pâle de frontispice floutés. Slide d'appli en 4 : Sophia sur sa photo de carnet et de café (7706139216165604630, slide 4), « keep a page of things you learned » ; Artura sur « River with a Distant Tower » de Corot (1865, The Met 435983), « sketch a painting in the margins ». Posts écartés le 04/12 : « unique date ideas » (capture YouTube, Street View, texte sur image, titres en gras), « oddly specific journaling prompts » (titres et filigrane sur ses carnets). Traduit à la main, au féminin (sr « naučila »).",
+ "images": {
+  "images/source/7704625263308475670/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7704625263308475670",
+   "slide": 1
+  },
+  "images/source/7704625263308475670/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7704625263308475670",
+   "slide": 2
+  },
+  "images/source/7704625263308475670/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7704625263308475670",
+   "slide": 3
+  },
+  "images/source/7704625263308475670/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7704625263308475670",
+   "slide": 4
+  },
+  "images/source/7704625263308475670/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7704625263308475670",
+   "slide": 5
+  },
+  "images/source/7706139216165604630/6.jpg": {
+   "source": "sa slide (son carnet ouvert)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 6
+  },
+  "images/source/7706139216165604630/4.jpg": {
+   "source": "sa slide (son carnet sur la table)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 4
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/corot-riviere.jpg": {
+   "musee": "The Met",
+   "id": "435983",
+   "titre": "River with a Distant Tower",
+   "artiste": "Camille Corot",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435983"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7704625263308475670/1.jpg",
+   "efface": [
+    [
+     30,
+     556,
+     740,
+     140
+    ],
+    [
+     50,
+     698,
+     460,
+     82
+    ],
+    [
+     370,
+     500,
+     245,
+     72
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "efface",
+     "box": [
+      462,
+      742,
+      608,
+      600
+     ],
+     "couleur": "auto"
+    }
+   ],
+   "obstacles": [
+    [
+     515,
+     100,
+     530,
+     415
+    ],
+    [
+     505,
+     820,
+     522,
+     360
+    ]
+   ],
+   "bloc": {
+    "x": 40,
+    "base": 679,
+    "titre": 159,
+    "pas": 160,
+    "sous": 63.5,
+    "pasSous": 64,
+    "xSous": 60,
+    "ecart": 76,
+    "bas": 1300,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "craft ideas",
+    "sous": "using old books"
+   },
+   "colle": [
+    {
+     "de": "images/source/7706139216165604630/6.jpg",
+     "box": [
+      534,
+      948,
+      522,
+      360
+     ],
+     "a": [
+      505,
+      820
+     ]
+    }
+   ],
+   "hu": {
+    "titre": "kreatív ötletek",
+    "sous": "régi könyvekből"
+   },
+   "sr": {
+    "titre": "kreativne ideje",
+    "sous": "od starih knjiga"
+   },
+   "it": {
+    "titre": "idee creative",
+    "sous": "con i libri vecchi"
+   },
+   "pt-BR": {
+    "titre": "ideias criativas",
+    "sous": "com livros antigos"
+   },
+   "ro": {
+    "titre": "idei creative",
+    "sous": "din cărți vechi"
+   },
+   "tr": {
+    "titre": "el işi fikirleri",
+    "sous": "eski kitaplarla"
+   },
+   "decor": {
+    "de": [
+     375,
+     505,
+     230,
+     62
+    ],
+    "ecart": 18,
+    "dy": -128
+   }
+  },
+  {
+   "image": "images/source/7704625263308475670/2.jpg",
+   "efface": [
+    [
+     45,
+     540,
+     640,
+     150
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      600,
+      798,
+      98,
+      120
+     ],
+     "rayon": 8
+    }
+   ],
+   "obstacles": [
+    [
+     360,
+     105,
+     695,
+     410
+    ],
+    [
+     55,
+     725,
+     470,
+     540
+    ],
+    [
+     545,
+     735,
+     535,
+     550
+    ]
+   ],
+   "bloc": {
+    "x": 52,
+    "base": 657,
+    "titre": 151.6,
+    "pas": 150,
+    "bas": 720,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "poetry kit"
+   },
+   "hu": {
+    "titre": "versíró készlet"
+   },
+   "sr": {
+    "titre": "set za poeziju"
+   },
+   "it": {
+    "titre": "kit di poesia"
+   },
+   "pt-BR": {
+    "titre": "kit de poesia"
+   },
+   "ro": {
+    "titre": "kit de poezie"
+   },
+   "tr": {
+    "titre": "şiir kiti"
+   }
+  },
+  {
+   "image": "images/source/7704625263308475670/3.jpg",
+   "efface": [
+    [
+     40,
+     530,
+     700,
+     150
+    ]
+   ],
+   "obstacles": [
+    [
+     35,
+     95,
+     590,
+     400
+    ],
+    [
+     705,
+     55,
+     320,
+     440
+    ],
+    [
+     0,
+     705,
+     645,
+     630
+    ]
+   ],
+   "bloc": {
+    "x": 50,
+    "base": 648,
+    "titre": 151.2,
+    "pas": 150,
+    "bas": 700,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "secret box"
+   },
+   "hu": {
+    "titre": "titkos doboz"
+   },
+   "sr": {
+    "titre": "tajna kutija"
+   },
+   "it": {
+    "titre": "scatola segreta"
+   },
+   "pt-BR": {
+    "titre": "caixa secreta"
+   },
+   "ro": {
+    "titre": "cutie secretă"
+   },
+   "tr": {
+    "titre": "gizli kutu"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7706139216165604630/4.jpg",
+     "box": [
+      385,
+      45,
+      655,
+      490
+     ],
+     "a": [
+      395,
+      42
+     ]
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/corot-riviere.jpg",
+     "a": [
+      466,
+      64,
+      560,
+      396
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     700,
+     960,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     395,
+     42,
+     655,
+     490
+    ],
+    [
+     460,
+     60,
+     580,
+     420
+    ],
+    [
+     680,
+     950,
+     370,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 40,
+    "base": 690,
+    "titre": 124,
+    "pas": 125,
+    "sous": 60,
+    "pasSous": 60,
+    "xSous": 48,
+    "ecart": 82,
+    "bas": 1300,
+    "droiteSous": 680
+   },
+   "en": {
+    "sophia": {
+     "titre": "keep a page of\nthings you learned",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "sketch a painting\nin the margins",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "vezess egy oldalt\narról, amit tanultál",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "rajzolj le egy\nfestményt a margóra",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "vodi stranicu o\nonome što si naučila",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "nacrtaj sliku\nna marginama",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "tieni una pagina di\ncose che hai imparato",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "disegna un dipinto\nai margini",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "tenha uma página\ndo que você aprendeu",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "desenhe uma\npintura na margem",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "ține o pagină cu\nce ai învățat",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "schițează un\ntablou pe margini",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "öğrendiklerin için\nbir sayfa tut",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "kenar boşluklarına\nbir tablo çiz",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7704625263308475670/4.jpg",
+   "efface": [
+    [
+     45,
+     440,
+     580,
+     310
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      780,
+      780,
+      180,
+      32
+     ],
+     "rayon": 5
+    }
+   ],
+   "obstacles": [
+    [
+     640,
+     40,
+     405,
+     685
+    ],
+    [
+     295,
+     755,
+     750,
+     570
+    ]
+   ],
+   "bloc": {
+    "x": 54,
+    "base": 555,
+    "titre": 151.5,
+    "pas": 150,
+    "bas": 750,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "blackout\npoetry"
+   },
+   "hu": {
+    "titre": "kitakart\nversek"
+   },
+   "sr": {
+    "titre": "zatamnjena\npoezija"
+   },
+   "it": {
+    "titre": "poesia\ncancellata"
+   },
+   "pt-BR": {
+    "titre": "poesia\napagada"
+   },
+   "ro": {
+    "titre": "poezie\nînnegrită"
+   },
+   "tr": {
+    "titre": "karartma\nşiiri"
+   }
+  },
+  {
+   "image": "images/source/7704625263308475670/5.jpg",
+   "efface": [
+    [
+     20,
+     500,
+     780,
+     135
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      748,
+      128,
+      145,
+      50
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      700,
+      742,
+      215,
+      52
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      512,
+      690,
+      160,
+      560
+     ],
+     "rayon": 6
+    }
+   ],
+   "obstacles": [
+    [
+     625,
+     25,
+     360,
+     470
+    ],
+    [
+     0,
+     655,
+     505,
+     695
+    ],
+    [
+     505,
+     665,
+     510,
+     650
+    ]
+   ],
+   "bloc": {
+    "x": 31,
+    "base": 616,
+    "titre": 151.5,
+    "pas": 150,
+    "bas": 650,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "sketchbook"
+   },
+   "hu": {
+    "titre": "vázlatfüzet"
+   },
+   "sr": {
+    "titre": "blok za skice"
+   },
+   "it": {
+    "titre": "quaderno di schizzi"
+   },
+   "pt-BR": {
+    "titre": "caderno de desenho"
+   },
+   "ro": {
+    "titre": "caiet de schițe"
+   },
+   "tr": {
+    "titre": "eskiz defteri"
+   }
+  }
+ ]
+}

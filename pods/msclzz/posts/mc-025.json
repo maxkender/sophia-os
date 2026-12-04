@@ -1,0 +1,596 @@
+{
+ "id": "mc-025",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Remember Everything People Tell You",
+  "de": "So merkst du dir alles, was Menschen dir erzählen",
+  "it": "Come ricordare tutto quello che le persone ti dicono",
+  "fr": "Comment retenir tout ce que les gens te disent",
+  "pt-BR": "Como lembrar de tudo que as pessoas te contam",
+  "es-419": "Cómo recordar todo lo que la gente te cuenta",
+  "pl": "Jak zapamiętać wszystko, co mówią ci ludzie",
+  "cs": "Jak si zapamatovat všechno, co ti lidi řeknou"
+ },
+ "legendes": {
+  "en": "People don't remember what you said. They remember that you remembered.\n\n#psychology #socialskills #memory #communication #friendship",
+  "de": "Menschen erinnern sich nicht an das, was du gesagt hast. Sondern daran, dass du dich erinnert hast.\n\n#psychologie #socialskills #gedächtnis #kommunikation #freundschaft",
+  "it": "Le persone non ricordano quello che hai detto. Ricordano che tu ti sei ricordato.\n\n#psicologia #socialskills #memoria #comunicazione #amicizia",
+  "fr": "Les gens ne se souviennent pas de ce que tu as dit. Ils se souviennent que toi, tu t'en es souvenu.\n\n#psychologie #socialskills #memoire #communication #amitie",
+  "pt-BR": "As pessoas não lembram do que você disse. Lembram que você lembrou.\n\n#psicologia #habilidadessociais #memoria #comunicacao #amizade",
+  "es-419": "La gente no recuerda lo que dijiste. Recuerda que tú te acordaste.\n\n#psicologia #habilidadessociales #memoria #comunicacion #amistad",
+  "pl": "Ludzie nie pamiętają, co powiedziałeś. Pamiętają, że ty zapamiętałeś.\n\n#psychologia #umiejetnoscispoleczne #pamiec #komunikacja #przyjazn",
+  "cs": "Lidi si nepamatují, co jsi řekl. Pamatují si, že sis to zapamatoval.\n\n#psychologie #socialniskills #pamet #komunikace #pratelstvi"
+ },
+ "musique": {
+  "titre": "mafios_4 - super slowed - 77yolan",
+  "url": "https://www.tiktok.com/music/mafios_4-super-slowed-7537830129876142081"
+ },
+ "compte": {
+  "images/compte/tete-gribouillis.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 6
+  },
+  "images/compte/yeux-dessin.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 4
+  },
+  "images/compte/chouette.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7702878583785639190",
+   "slide": 3
+  },
+  "images/compte/mains-troisieme-oeil.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7692894810088148246",
+   "slide": 1
+  },
+  "images/compte/ange.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7703262649676516611",
+   "slide": 5
+  },
+  "images/compte/eclat.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 7
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : retenir ce que les gens disent (le redire une fois, l'accrocher à une image, en reparler la fois d'après). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (6) : « TRAIN YOUR MEMORY » ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Remember Everything {People Tell You}"
+   },
+   "image": "images/compte/tete-gribouillis.jpg",
+   "de": {
+    "titre": "So merkst du dir alles, {was Menschen dir erzählen}"
+   },
+   "it": {
+    "titre": "Come ricordare tutto quello {che le persone ti dicono}"
+   },
+   "fr": {
+    "titre": "Comment retenir tout ce {que les gens te disent}"
+   },
+   "pt-BR": {
+    "titre": "Como lembrar de tudo {que as pessoas te contam}"
+   },
+   "es-419": {
+    "titre": "Cómo recordar todo {lo que la gente te cuenta}"
+   },
+   "pl": {
+    "titre": "Jak zapamiętać wszystko, {co mówią ci ludzie}"
+   },
+   "cs": {
+    "titre": "Jak si zapamatovat všechno, {co ti lidi řeknou}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOUR NEXT CONVERSATION",
+    "avant": [
+     "Most people forget what you told them by the next day.",
+     "Your sister's exam, your new job, the trip you were nervous about. Gone.",
+     "[The few who remember feel like the only ones who care.]"
+    ]
+   },
+   "image": "images/compte/yeux-dessin.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS VOR DEINEM NÄCHSTEN GESPRÄCH",
+    "avant": [
+     "Die meisten vergessen bis zum nächsten Tag, was du ihnen erzählt hast.",
+     "Die Prüfung deiner Schwester, dein neuer Job, die Reise, vor der du nervös warst. Weg.",
+     "[Die wenigen, die sich erinnern, wirken wie die Einzigen, denen du wichtig bist.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DELLA TUA PROSSIMA CONVERSAZIONE",
+    "avant": [
+     "Quasi tutti dimenticano entro il giorno dopo quello che gli hai raccontato.",
+     "L'esame di tua sorella, il tuo nuovo lavoro, il viaggio che ti agitava. Sparito.",
+     "[I pochi che ricordano sembrano gli unici a cui importa.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT TA PROCHAINE CONVERSATION",
+    "avant": [
+     "La plupart des gens oublient dès le lendemain ce que tu leur as raconté.",
+     "L'examen de ta sœur, ton nouveau job, le voyage qui te stressait. Envolé.",
+     "[Les rares qui s'en souviennent ont l'air d'être les seuls à tenir à toi.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DA SUA PRÓXIMA CONVERSA",
+    "avant": [
+     "A maioria das pessoas esquece no dia seguinte o que você contou.",
+     "A prova da sua irmã, seu emprego novo, a viagem que te deixava nervoso. Sumiu.",
+     "[Os poucos que lembram parecem os únicos que se importam.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE TU PRÓXIMA CONVERSACIÓN",
+    "avant": [
+     "La mayoría de la gente olvida al día siguiente lo que le contaste.",
+     "El examen de tu hermana, tu nuevo trabajo, el viaje que te ponía nervioso. Se fue.",
+     "[Los pocos que se acuerdan parecen los únicos a los que les importas.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ PRZED NASTĘPNĄ ROZMOWĄ",
+    "avant": [
+     "Większość ludzi do następnego dnia zapomina, co im powiedziałeś.",
+     "Egzamin twojej siostry, twoja nowa praca, wyjazd, którym się stresowałeś. Zniknęło.",
+     "[Tych kilku, którzy pamiętają, wydaje się jedynymi, którym zależy.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO PŘED DALŠÍM ROZHOVOREM",
+    "avant": [
+     "Většina lidí do druhého dne zapomene, co jsi jim řekl.",
+     "Zkouška tvojí ségry, tvoje nová práce, výlet, ze kterého jsi byl nervózní. Pryč.",
+     "[Těch pár, co si to pamatuje, působí jako jediní, komu na tobě záleží.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAY IT {BACK ONCE}",
+    "avant": [
+     "When they tell you something that matters, repeat the key part out loud.",
+     "“Wait, Thursday is the interview?”"
+    ],
+    "apres": [
+     "{Saying it once moves it from hearing to remembering.}"
+    ]
+   },
+   "image": "images/compte/chouette.jpg",
+   "de": {
+    "titre": "SAG ES {EINMAL ZURÜCK}",
+    "avant": [
+     "Wenn sie dir etwas Wichtiges erzählen, wiederhole den Kern laut.",
+     "„Warte, Donnerstag ist das Vorstellungsgespräch?“"
+    ],
+    "apres": [
+     "{Einmal aussprechen macht aus Hören Erinnern.}"
+    ]
+   },
+   "it": {
+    "titre": "RIPETILO {UNA VOLTA}",
+    "avant": [
+     "Quando ti dicono qualcosa di importante, ripeti ad alta voce la parte chiave.",
+     "“Aspetta, il colloquio è giovedì?”"
+    ],
+    "apres": [
+     "{Dirlo una volta lo sposta dall'ascolto al ricordo.}"
+    ]
+   },
+   "fr": {
+    "titre": "RÉPÈTE-LE {UNE FOIS}",
+    "avant": [
+     "Quand on te dit quelque chose d'important, répète la partie clé à voix haute.",
+     "« Attends, l'entretien c'est jeudi ? »"
+    ],
+    "apres": [
+     "{Le dire une fois le fait passer d'entendu à retenu.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "REPITA {UMA VEZ}",
+    "avant": [
+     "Quando te contarem algo importante, repita a parte principal em voz alta.",
+     "“Pera, a entrevista é na quinta?”"
+    ],
+    "apres": [
+     "{Falar uma vez faz passar de ouvir pra lembrar.}"
+    ]
+   },
+   "es-419": {
+    "titre": "REPÍTELO {UNA VEZ}",
+    "avant": [
+     "Cuando te cuenten algo importante, repite la parte clave en voz alta.",
+     "“Espera, ¿la entrevista es el jueves?”"
+    ],
+    "apres": [
+     "{Decirlo una vez lo pasa de escuchar a recordar.}"
+    ]
+   },
+   "pl": {
+    "titre": "POWTÓRZ TO {RAZ}",
+    "avant": [
+     "Kiedy mówią ci coś ważnego, powtórz na głos najważniejszą część.",
+     "„Czekaj, rozmowa o pracę jest w czwartek?”"
+    ],
+    "apres": [
+     "{Powiedzenie tego raz zmienia słyszenie w pamiętanie.}"
+    ]
+   },
+   "cs": {
+    "titre": "ZOPAKUJ TO {JEDNOU}",
+    "avant": [
+     "Když ti řeknou něco důležitého, zopakuj nahlas to hlavní.",
+     "„Počkej, ten pohovor je ve čtvrtek?“"
+    ],
+    "apres": [
+     "{Jedno vyslovení z poslouchání udělá pamatování.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "GIVE IT {A PICTURE}",
+    "avant": [
+     "Your brain is bad with facts and great with images.",
+     "Their sister is a nurse? Picture her in scrubs at their kitchen table. Weird pictures stick even better."
+    ],
+    "apres": [
+     "{A strange image beats a list every time.}"
+    ]
+   },
+   "image": "images/compte/mains-troisieme-oeil.jpg",
+   "de": {
+    "titre": "GIB ES {EIN BILD}",
+    "avant": [
+     "Dein Gehirn ist schlecht mit Fakten und großartig mit Bildern.",
+     "Ihre Schwester ist Krankenschwester? Stell sie dir im Kittel an ihrem Küchentisch vor. Seltsame Bilder bleiben noch besser hängen."
+    ],
+    "apres": [
+     "{Ein seltsames Bild schlägt jede Liste.}"
+    ]
+   },
+   "it": {
+    "titre": "DAGLI {UN'IMMAGINE}",
+    "avant": [
+     "Il cervello è scarso con i fatti e bravissimo con le immagini.",
+     "Sua sorella fa l'infermiera? Immaginala in camice al loro tavolo di cucina. Le immagini strane restano ancora meglio."
+    ],
+    "apres": [
+     "{Un'immagine strana batte una lista ogni volta.}"
+    ]
+   },
+   "fr": {
+    "titre": "DONNE-LUI {UNE IMAGE}",
+    "avant": [
+     "Ton cerveau est nul avec les faits et génial avec les images.",
+     "Sa sœur est infirmière ? Imagine-la en blouse à leur table de cuisine. Les images bizarres restent encore mieux."
+    ],
+    "apres": [
+     "{Une image bizarre bat une liste à chaque fois.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DÊ {UMA IMAGEM}",
+    "avant": [
+     "Seu cérebro é ruim com fatos e ótimo com imagens.",
+     "A irmã dela é enfermeira? Imagine ela de jaleco na mesa da cozinha. Imagens estranhas grudam ainda melhor."
+    ],
+    "apres": [
+     "{Uma imagem estranha ganha de uma lista sempre.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DALE {UNA IMAGEN}",
+    "avant": [
+     "Tu cerebro es malo con los datos y buenísimo con las imágenes.",
+     "¿Su hermana es enfermera? Imagínala con bata en la mesa de su cocina. Las imágenes raras se quedan todavía mejor."
+    ],
+    "apres": [
+     "{Una imagen rara le gana a una lista siempre.}"
+    ]
+   },
+   "pl": {
+    "titre": "DAJ TEMU {OBRAZ}",
+    "avant": [
+     "Twój mózg słabo radzi sobie z faktami, a świetnie z obrazami.",
+     "Jej siostra jest pielęgniarką? Wyobraź ją sobie w fartuchu przy ich kuchennym stole. Dziwne obrazy zostają w głowie jeszcze lepiej."
+    ],
+    "apres": [
+     "{Dziwny obraz za każdym razem wygrywa z listą.}"
+    ]
+   },
+   "cs": {
+    "titre": "DEJ TOMU {OBRAZ}",
+    "avant": [
+     "Tvůj mozek je špatný na fakta a skvělý na obrazy.",
+     "Její ségra je zdravotní sestra? Představ si ji v plášti u jejich kuchyňského stolu. Divné obrazy drží ještě líp."
+    ],
+    "apres": [
+     "{Divný obraz porazí seznam pokaždé.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{ASK} ABOUT IT NEXT TIME",
+    "avant": [
+     "Next time you see them, bring it up before they do.",
+     "“So how did the interview go?”"
+    ],
+    "apres": [
+     "{Nothing makes someone feel more important than being remembered.}"
+    ]
+   },
+   "image": "images/compte/eclat.jpg",
+   "de": {
+    "titre": "{FRAG} BEIM NÄCHSTEN MAL NACH",
+    "avant": [
+     "Wenn du sie das nächste Mal siehst, sprich es an, bevor sie es tun.",
+     "„Und, wie lief das Gespräch?“"
+    ],
+    "apres": [
+     "{Nichts gibt jemandem mehr das Gefühl, wichtig zu sein, als erinnert zu werden.}"
+    ]
+   },
+   "it": {
+    "titre": "{CHIEDI} LA VOLTA DOPO",
+    "avant": [
+     "La prossima volta che li vedi, tiralo fuori prima di loro.",
+     "“Allora, com'è andato il colloquio?”"
+    ],
+    "apres": [
+     "{Niente fa sentire qualcuno più importante dell'essere ricordato.}"
+    ]
+   },
+   "fr": {
+    "titre": "{REDEMANDE} LA FOIS D'APRÈS",
+    "avant": [
+     "La prochaine fois que tu les vois, parles-en avant eux.",
+     "« Alors, ça a donné quoi l'entretien ? »"
+    ],
+    "apres": [
+     "{Rien ne donne plus d'importance à quelqu'un que de se souvenir de lui.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{PERGUNTE} NA PRÓXIMA VEZ",
+    "avant": [
+     "Na próxima vez que encontrar a pessoa, puxe o assunto antes dela.",
+     "“E aí, como foi a entrevista?”"
+    ],
+    "apres": [
+     "{Nada faz alguém se sentir mais importante do que ser lembrado.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{PREGUNTA} LA PRÓXIMA VEZ",
+    "avant": [
+     "La próxima vez que los veas, sácalo tú antes que ellos.",
+     "“¿Y qué tal la entrevista?”"
+    ],
+    "apres": [
+     "{Nada hace sentir más importante a alguien que ser recordado.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZAPYTAJ} NASTĘPNYM RAZEM",
+    "avant": [
+     "Kiedy następnym razem ich zobaczysz, porusz temat przed nimi.",
+     "„No i jak poszła rozmowa?”"
+    ],
+    "apres": [
+     "{Nic nie sprawia, że ktoś czuje się ważniejszy, niż to, że się o nim pamięta.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ZEPTEJ SE} PŘÍŠTĚ",
+    "avant": [
+     "Až je příště uvidíš, otevři to téma dřív než oni.",
+     "„Tak jak dopadl ten pohovor?“"
+    ],
+    "apres": [
+     "{Nic nedá člověku větší pocit důležitosti, než když si ho někdo pamatuje.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{TRAIN} YOUR MEMORY",
+    "avant": [
+     "Memory works like a muscle. The more you use it, the more it holds.",
+     "Learning a little every day keeps it working, and gives you more to connect new things to."
+    ],
+    "apres": [
+     "Ten minutes on {Sophia} every morning, and I never run out of things to talk about.",
+     "{The more you know, the more you remember.}"
+    ]
+   },
+   "de": {
+    "titre": "{TRAINIER} DEIN GEDÄCHTNIS",
+    "avant": [
+     "Das Gedächtnis funktioniert wie ein Muskel. Je mehr du es benutzt, desto mehr hält es.",
+     "Jeden Tag ein bisschen zu lernen hält es in Form und gibt dir mehr, woran du Neues anknüpfen kannst."
+    ],
+    "apres": [
+     "Zehn Minuten auf {Sophia} jeden Morgen, und mir gehen nie die Gesprächsthemen aus.",
+     "{Je mehr du weißt, desto mehr behältst du.}"
+    ]
+   },
+   "it": {
+    "titre": "{ALLENA} LA MEMORIA",
+    "avant": [
+     "La memoria funziona come un muscolo. Più la usi, più trattiene.",
+     "Imparare un po' ogni giorno la tiene in forma e ti dà più cose a cui collegare quelle nuove."
+    ],
+    "apres": [
+     "Dieci minuti su {Sophia} ogni mattina, e non resto mai senza cose di cui parlare.",
+     "{Più sai, più ricordi.}"
+    ]
+   },
+   "fr": {
+    "titre": "{ENTRAÎNE} TA MÉMOIRE",
+    "avant": [
+     "La mémoire marche comme un muscle. Plus tu t'en sers, plus elle retient.",
+     "Apprendre un peu chaque jour la garde en forme, et te donne plus de choses auxquelles accrocher les nouvelles."
+    ],
+    "apres": [
+     "Dix minutes sur {Sophia} chaque matin, et je ne suis jamais à court de sujets.",
+     "{Plus tu en sais, plus tu retiens.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{TREINE} SUA MEMÓRIA",
+    "avant": [
+     "A memória funciona como um músculo. Quanto mais você usa, mais ela guarda.",
+     "Aprender um pouco todo dia mantém ela funcionando e te dá mais coisas pra conectar com as novas."
+    ],
+    "apres": [
+     "Dez minutos no {Sophia} toda manhã, e nunca me faltam assuntos.",
+     "{Quanto mais você sabe, mais você lembra.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{ENTRENA} TU MEMORIA",
+    "avant": [
+     "La memoria funciona como un músculo. Entre más la usas, más guarda.",
+     "Aprender un poco cada día la mantiene en forma y te da más cosas para conectar con lo nuevo."
+    ],
+    "apres": [
+     "Diez minutos en {Sophia} cada mañana, y nunca me quedo sin temas de conversación.",
+     "{Entre más sabes, más recuerdas.}"
+    ]
+   },
+   "pl": {
+    "titre": "{TRENUJ} PAMIĘĆ",
+    "avant": [
+     "Pamięć działa jak mięsień. Im więcej jej używasz, tym więcej mieści.",
+     "Uczenie się codziennie trochę trzyma ją w formie i daje ci więcej rzeczy, z którymi łączysz nowe."
+    ],
+    "apres": [
+     "Dziesięć minut w {Sophia} każdego ranka i nigdy nie brakuje mi tematów do rozmowy.",
+     "{Im więcej wiesz, tym więcej pamiętasz.}"
+    ]
+   },
+   "cs": {
+    "titre": "{TRÉNUJ} PAMĚŤ",
+    "avant": [
+     "Paměť funguje jako sval. Čím víc ji používáš, tím víc udrží.",
+     "Učit se každý den trochu ji drží v kondici a dává ti víc věcí, ke kterým můžeš nové věci připojit."
+    ],
+    "apres": [
+     "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
+     "{Čím víc víš, tím víc si pamatuješ.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAVE THIS {FOR LATER}",
+    "avant": [
+     "Say it back once.",
+     "Give it a picture.",
+     "Ask about it next time."
+    ],
+    "apres": [
+     "{People don't remember what you said. They remember that you remembered.}"
+    ]
+   },
+   "image": "images/compte/ange.jpg",
+   "de": {
+    "titre": "SPEICHER DAS {FÜR SPÄTER}",
+    "avant": [
+     "Sag es einmal zurück.",
+     "Gib es ein Bild.",
+     "Frag beim nächsten Mal nach."
+    ],
+    "apres": [
+     "{Menschen erinnern sich nicht an das, was du gesagt hast. Sondern daran, dass du dich erinnert hast.}"
+    ]
+   },
+   "it": {
+    "titre": "SALVALO {PER DOPO}",
+    "avant": [
+     "Ripetilo una volta.",
+     "Dagli un'immagine.",
+     "Chiedi la volta dopo."
+    ],
+    "apres": [
+     "{Le persone non ricordano quello che hai detto. Ricordano che tu ti sei ricordato.}"
+    ]
+   },
+   "fr": {
+    "titre": "GARDE ÇA {POUR PLUS TARD}",
+    "avant": [
+     "Répète-le une fois.",
+     "Donne-lui une image.",
+     "Redemande la fois d'après."
+    ],
+    "apres": [
+     "{Les gens ne se souviennent pas de ce que tu as dit. Ils se souviennent que toi, tu t'en es souvenu.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SALVA ISSO {PRA DEPOIS}",
+    "avant": [
+     "Repita uma vez.",
+     "Dê uma imagem.",
+     "Pergunte na próxima vez."
+    ],
+    "apres": [
+     "{As pessoas não lembram do que você disse. Lembram que você lembrou.}"
+    ]
+   },
+   "es-419": {
+    "titre": "GUARDA ESTO {PARA DESPUÉS}",
+    "avant": [
+     "Repítelo una vez.",
+     "Dale una imagen.",
+     "Pregunta la próxima vez."
+    ],
+    "apres": [
+     "{La gente no recuerda lo que dijiste. Recuerda que tú te acordaste.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPISZ TO {NA PÓŹNIEJ}",
+    "avant": [
+     "Powtórz to raz.",
+     "Daj temu obraz.",
+     "Zapytaj następnym razem."
+    ],
+    "apres": [
+     "{Ludzie nie pamiętają, co powiedziałeś. Pamiętają, że ty zapamiętałeś.}"
+    ]
+   },
+   "cs": {
+    "titre": "ULOŽ SI TO {NA POTOM}",
+    "avant": [
+     "Zopakuj to jednou.",
+     "Dej tomu obraz.",
+     "Zeptej se příště."
+    ],
+    "apres": [
+     "{Lidi si nepamatují, co jsi řekl. Pamatují si, že sis to zapamatoval.}"
+    ]
+   }
+  }
+ ]
+}

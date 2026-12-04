@@ -1,0 +1,50 @@
+{
+ "source_id": "wa-o406",
+ "type_bleo": "full_test",
+ "titre": "how to be the friend everyone wants around #friendship #friends #socialskills #kindness #selfimprovement",
+ "musique_titre": "win again - slowed",
+ "musique_url": "https://www.tiktok.com/music/win-again-slowed-7601410032115681297",
+ "inspirations": [
+  "d4e0b578-723c-498e-a83a-a502835b249a"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mindcarefiles, d4e0b578). full test BLEO : accroche jamais faite (format « how to be the X everyone wants around »). cta C (slide Sophia en position 4, conseil à la 1re personne). Slide Sophia en position 4.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "62e63d17-4479-4ec3-9e0f-ed24145ece20",
+   "texte_overlay": "how to be the friend\neveryone wants around",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666200011310435597/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "51b1b50e-d608-45d9-aac3-954eb6c377f0",
+   "texte_overlay": "remember the little things\n\nremember birthdays, exams and the name of their new crush. small details show your friends that you really pay attention to their lives, not just your own.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666200011310435597/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "36506cf5-66b9-4fff-934c-c21b865696ff",
+   "texte_overlay": "celebrate their wins\n\nbe genuinely happy when good things happen to your friends. real support in good times means as much as being there when everything goes completely wrong.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666200011310435597/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "7d86a421-50fd-49ca-a192-505a3cf88a08",
+   "texte_overlay": "bring something new\n\nthe friend everyone loves always has a strange story or a fascinating fact to make the evening more fun. new ideas keep a friendship fresh, even after many years together.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666200011310435597/4.jpg",
+   "texte_sophia": "bring something new\n\ni'm always the friend with the weird stories now. i spend 5 minutes a day on one lesson in the Sophia app, a myth or a planet, and my friends always ask what i learned today."
+  },
+  {
+   "position": 5,
+   "media_id": "e3df8e61-c994-4ea7-a139-46e6c8a67736",
+   "texte_overlay": "keep their secrets\n\nwhat your friends tell you stays with you, always. being someone people can trust completely is one of the rarest and most valued qualities in any friendship.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666200011310435597/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "15f01c72-6812-4fc3-b0da-ae27fa2de413",
+   "texte_overlay": "show up\n\ngo to the birthday, help with the move, answer the late night call. friendship is built in the moments when showing up is a little bit inconvenient for you.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666200011310435597/6.jpg"
+  }
+ ]
+}

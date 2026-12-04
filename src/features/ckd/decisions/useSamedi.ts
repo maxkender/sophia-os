@@ -8,7 +8,7 @@ import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
 import { useResumeProblemes } from "@/features/problemes/BadgeProblemesPosteur";
 import { alerteMemoire, lireMemoireSamedi } from "@/features/doubles/memoire";
-import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
+import { plateformeDe, useIdsMellow, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
 
 import { lireContexte, relireConversationsUpwork } from "./contexte";
 import { lireEtatsHandle } from "./handlesEtat";
@@ -148,11 +148,15 @@ export function useSamedi(maintenant: Date) {
   const [bilan, setBilan] = React.useState<string | null>(null);
 
   // Parcours Ruul, point 8 : Décisions séparées Upwork | Ruul (onglet en haut de la page).
-  const idsRuul = useIdsRuul();
+  // 03/12 (Max) : + Mellow (hors US). `idsRuul` = les posteurs du Hub (Ruul US + Mellow) : même circuit (pas de contrat
+  // Upwork, cartes Hub, Kill par la désactivation Hub) ; le filtre de plateforme distingue Ruul et Mellow.
+  const idsRuulSeuls = useIdsRuul();
+  const idsMellow = useIdsMellow();
+  const idsRuul = React.useMemo(() => new Set([...idsRuulSeuls, ...idsMellow]), [idsRuulSeuls, idsMellow]);
   const plateforme = usePlateformeDecisions();
   const liste = React.useMemo(
-    () => (lu.data ?? []).filter((c) => !plateforme || plateformeDe(idsRuul, c.poster_id) === plateforme),
-    [lu.data, plateforme, idsRuul],
+    () => (lu.data ?? []).filter((c) => !plateforme || plateformeDe(idsRuulSeuls, c.poster_id, idsMellow) === plateforme),
+    [lu.data, plateforme, idsRuulSeuls, idsMellow],
   );
   // 21/11 (Max, point 5) : posteurs Ruul : absences (Away du X au Y), attente d'une réponse, compte jamais trouvé.
   const posteursRuul = React.useMemo(() => [...new Set(liste.filter((c) => idsRuul.has(c.poster_id)).map((c) => c.poster_id))].sort(), [liste, idsRuul]);
@@ -247,7 +251,7 @@ export function useSamedi(maintenant: Date) {
   const libelleRaison = (r: RaisonSansPaie) => t(`autoOnglets.decisions.liste.samedi.sansPaie.raisons.${r}`);
   // 0464 : un posteur toujours montré sans compte dans la liste : sa carte, Kill proposé.
   const forcesSansCompte = [...(forces.data?.entries() ?? [])]
-    .filter(([p]) => !posteursMontres.has(p) && (!plateforme || plateformeDe(idsRuul, p) === plateforme))
+    .filter(([p]) => !posteursMontres.has(p) && (!plateforme || plateformeDe(idsRuulSeuls, p, idsMellow) === plateforme))
     .map(([p, f]) => ({ poster_id: p, forces: f, nom: couverture.data?.find((l) => l.poster_id === p)?.nom ?? null }));
   const [choixForces, setChoixForces] = React.useState<Record<string, "kill" | "rien">>({});
   const choixForceDe = (p: string) => choixForces[p] ?? "kill";

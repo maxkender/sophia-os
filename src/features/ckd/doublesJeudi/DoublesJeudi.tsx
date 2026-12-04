@@ -3,6 +3,7 @@
  * puis % de posts viraux sur les 7 derniers jours) ; une proposition par posteur ; pour chacun OUI ou NON et le label
  * du 2e compte (toujours un autre label). Rien ne se fait sans OUI. À côté : ce qui démarre lundi par pays.
  */
+import { NOM_PLATEFORME, plateformeDuCanal } from "@/features/ruul/canal";
 import * as React from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Check, ExternalLink, Loader2, RefreshCw, Sparkles, Star, X } from "lucide-react";
@@ -115,7 +116,7 @@ function LigneProposition({ p, reponse, onChange }: { p: PropositionDouble; repo
         </p>
         <p className="truncate text-xs text-muted-foreground">
           {p.handle ? <a href={`https://www.tiktok.com/@${p.handle}`} target="_blank" rel="noreferrer" className="font-medium text-foreground hover:underline">@{p.handle}</a> : "—"}
-          {" · "}{p.label_nom ?? "?"}{p.app_nom ? ` (${p.app_nom})` : ""}{p.canal_paie === "ruul" ? " · Ruul" : ""}{p.hm_nom ? ` · HM ${p.hm_nom}` : ""}
+          {" · "}{p.label_nom ?? "?"}{p.app_nom ? ` (${p.app_nom})` : ""}{p.canal_paie === "ruul" || p.canal_paie === "mellow" ? ` · ${NOM_PLATEFORME[plateformeDuCanal(p.canal_paie)]}` : ""}{p.hm_nom ? ` · HM ${p.hm_nom}` : ""}
         </p>
       </div>
       <div className="flex items-center gap-4 text-sm">

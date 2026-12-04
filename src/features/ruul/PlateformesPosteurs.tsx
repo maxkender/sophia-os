@@ -1,4 +1,5 @@
 /**
+ * 03/12 (Max) : + Mellow (tous les posteurs hors US depuis le 03/12) et ses étapes ; Ruul ne garde que les US.
  * 21/11 (Max) : une plateforme par posteur. Combien de posteurs sur Ruul et sur Upwork, où en sont les posteurs Ruul,
  * qui vient d'un pays refusé par Ruul, et la liste des incohérences (montrée, jamais corrigée seule).
  */
@@ -12,6 +13,13 @@ import { ErreurChargement } from "@/components/ui/etats";
 interface Chiffres {
   ruul: number;
   upwork: number;
+  mellow?: number;
+  mellow_prets?: number;
+  mellow_pas_prets?: number;
+  mellow_pas_invites?: number;
+  mellow_pas_inscrits?: number;
+  mellow_sans_profil?: number;
+  mellow_sans_moyen?: number;
   ruul_prets: number;
   ruul_pas_prets: number;
   ruul_pas_inscrits: number;
@@ -39,7 +47,11 @@ export function PlateformesPosteurs() {
     <section className="space-y-3 rounded-xl border p-4 shadow-sm" data-testid="plateformes-posteurs">
       <h2 className="text-base font-semibold">Plateformes</h2>
       <div className="flex flex-wrap gap-6 text-sm">
-        <p><BadgePlateforme ruul /> <b className="tabular-nums">{c.ruul}</b> posteurs · {c.ruul_prets} prêts · {c.ruul_pas_prets} pas prêts
+        {c.mellow != null && (
+          <p data-testid="plateforme-mellow"><BadgePlateforme plateforme="mellow" /> <b className="tabular-nums">{c.mellow}</b> posteurs (hors US) · {c.mellow_prets ?? 0} prêts · {c.mellow_pas_prets ?? 0} pas prêts
+            <span className="block text-xs text-muted-foreground">{c.mellow_pas_invites ?? 0} pas invités · {c.mellow_pas_inscrits ?? 0} pas inscrits · {c.mellow_sans_profil ?? 0} sans profil · {c.mellow_sans_moyen ?? 0} sans moyen de paiement</span></p>
+        )}
+        <p><BadgePlateforme ruul /> <b className="tabular-nums">{c.ruul}</b> posteurs (US) · {c.ruul_prets} prêts · {c.ruul_pas_prets} pas prêts
           <span className="block text-xs text-muted-foreground">{c.ruul_pas_inscrits} pas inscrits · {c.ruul_sans_identite} sans identité · {c.ruul_sans_banque} sans banque</span></p>
         <p><BadgePlateforme ruul={false} /> <b className="tabular-nums">{c.upwork}</b> posteurs</p>
         <p>Pays refusé par Ruul : <b>{c.pays_refuses_ruul}</b> sur Ruul · {c.pays_refuses_upwork} sur Upwork</p>

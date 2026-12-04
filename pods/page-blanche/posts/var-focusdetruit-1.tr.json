@@ -1,0 +1,317 @@
+{
+ "post_id": "var-focusdetruit-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your focus"
+     ],
+     "texte": "odağını gizlice mahveden 10/10 alışkanlık"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "texte": "(nörobilim destekli)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_952260cf.jpg",
+      "boite": [
+       0,
+       1500,
+       1504,
+       1157
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching youtube while you eat"
+     ],
+     "texte": "telefonunu [[elinin altında]] tutmak"
+    },
+    "T2": {
+     "en": [
+      "you can't even sit through a 10 minute meal",
+      "without a video on"
+     ],
+     "texte": "ekranı aşağıda, sessizde, sen çalışırken laptopunun hemen yanında"
+    },
+    "T3": {
+     "en": [
+      "your brain learns that",
+      "every quiet moment",
+      "needs something to fill it"
+     ],
+     "texte": "telefon [[masadayken]] insanlar hafıza ve mantık testlerinde daha düşük puan alıyor"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but eat",
+      "one meal a day with",
+      "nothing on"
+     ],
+     "texte": "gerçekten düşünmen gerektiğinde onu [[başka bir odaya]] bırak"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_30148fe8.jpg",
+      "boite": [
+       0,
+       1150,
+       1504,
+       1130
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping to the best part"
+     ],
+     "texte": "[[bildirimleri]] açık bırakmak"
+    },
+    "T2": {
+     "en": [
+      "skipping intros, dragging to the drop, reading",
+      "the ending first, your brain gets the reward",
+      "without the wait"
+     ],
+     "texte": "bir titreşim, bir banner, ekranda kırmızı bir sayı. açmıyorsun bile ama bir yanın [[çoktan merak ediyor]]"
+    },
+    "T3": {
+     "en": [
+      "so anything that",
+      "builds slowly",
+      "starts feeling",
+      "unbearably",
+      "boring"
+     ],
+     "texte": "bir araştırmaya göre sadece bildirim almak bile [[odağını bölüyor]]"
+    },
+    "T4": {
+     "en": [
+      "that's why a slow film or a good book now feels",
+      "impossible to get into"
+     ],
+     "texte": "çalışırken kapat, hepsine sonra [[tek seferde]] bak"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_040f6f73.jpg",
+      "boite": [
+       0,
+       300,
+       1760,
+       1300
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching movie recaps"
+     ],
+     "texte": "[[mola vermeden]] çalışmak"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour film explained in",
+      "10 minutes feels like you're",
+      "saving time"
+     ],
+     "texte": "masada hiç kalkmadan geçen üç saat [[tam disiplin]] gibi hissettiriyor"
+    },
+    "T3": {
+     "en": [
+      "but your brain never",
+      "practises sitting through",
+      "a slow story"
+     ],
+     "texte": "ama tek bir işte [[çok uzun]] kalınca dikkat yavaş yavaş düşüyor"
+    },
+    "T4": {
+     "en": [
+      "watch the whole thing",
+      "once and notice how",
+      "hard it is not to skip"
+     ],
+     "texte": "kısa molalardan [[daha keskin]] dönersin. kalk, biraz yürü, sonra devam et"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_000eaa0e.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "texte": "[[her molada]] scroll"
+    },
+    "T2": {
+     "en": [
+      "you go on tiktok without even",
+      "realising, then lose hours of",
+      "your day to it. that is",
+      "destroying your patience"
+     ],
+     "texte": "telefonu 2 dakikalığına açıyorsun ve kafanda [[30 farklı videoyla]] geri dönüyorsun"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "texte": "eskiden doomscroll yapardım. şimdi telefonu elime alınca [[Sophia uygulamasında 5 dk]] ders yapıyorum. bugün: rönesans neden italya'da başladı"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "texte": "[[odağını koru!!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "checking how long a video is before",
+      "you press play"
+     ],
+     "texte": "[[sözlü müzikle]] kitap okumak ya da ders çalışmak"
+    },
+    "T2": {
+     "en": [
+      "if it's longer than 10",
+      "minutes you skip it, even",
+      "when it's about something",
+      "you actually care about"
+     ],
+     "texte": "en sevdiğin playlist tekrar tekrar çalarken [[odaklanmana]] yardım ediyormuş gibi geliyor"
+    },
+    "T3": {
+     "en": [
+      "your brain has decided",
+      "everything has to be quick",
+      "to be worth it"
+     ],
+     "texte": "bir araştırmada insanlar [[sözlü müzik]] çalarken okuduklarını daha az anladı"
+    },
+    "T4": {
+     "en": [
+      "pick one long video or podcast this week and finish it without",
+      "skipping"
+     ],
+     "texte": "şarkı sözlerini sonraya sakla, [[enstrümantal müzik ya da sessizlik]] dene"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_12be5ef2.jpg",
+      "boite": [
+       0,
+       0,
+       2656,
+       1600
+      ]
+     }
+    }
+   }
+  }
+ }
+}

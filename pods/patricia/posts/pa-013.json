@@ -1,0 +1,491 @@
+{
+ "id": "pa-013",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7489049927125863702",
+  "vues": 16300,
+  "publie_le": "2025-04-03",
+  "accroche": "« Je veux une taille plus fine » Alors essayes ces exos >>"
+ },
+ "titre": {
+  "fr": "Séance dos pour dessiner ta silhouette",
+  "en": "Back workout to shape your silhouette",
+  "hu": "Hátedzés a formás alakért",
+  "sr": "Trening leđa za oblikovanu figuru",
+  "it": "Allenamento schiena per scolpire la silhouette",
+  "ro": "Antrenament de spate pentru o siluetă conturată",
+  "pt-BR": "Treino de costas pra desenhar a silhueta"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance dos ⏳\n\n#taillefine #dos #salledesport #musculationfemme #pourtoi",
+  "en": "save it for your next back day ⏳\n\n#backworkout #waist #gymgirl #gym #fyp",
+  "hu": "mentsd el a következő hátedzésedre ⏳\n\n#hátedzés #derék #edzőterem #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening leđa ⏳\n\n#leđa #struk #teretana #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento schiena ⏳\n\n#schiena #puntovita #palestra #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de spate ⏳\n\n#spate #talie #sala #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de costas ⏳\n\n#costas #cintura #academia #fitness #fyp"
+ },
+ "musique": {
+  "titre": "VANNA RAINELLE яд",
+  "url": "https://www.tiktok.com/music/original-sound-7206759999028054789"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, « Séance dos pour dessiner ta silhouette >>> », sur SA séance dos de la taille fine (16,3 k vues, 03/04/2025). SANS IA : ses 5 slides au pixel près (images/source/7489049927125863702), ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée. Page Calyra ajoutée en 4e, au milieu (« Savoir ce qu’il y a dans l’assiette ») : la séance dessine le dos, savoir ce qu’on mange aide aussi ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7489049927125863702/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7489049927125863702",
+   "slide": 1
+  },
+  "images/source/7489049927125863702/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7489049927125863702",
+   "slide": 2
+  },
+  "images/source/7489049927125863702/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7489049927125863702",
+   "slide": 3
+  },
+  "images/source/7489049927125863702/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7489049927125863702",
+   "slide": 4
+  },
+  "images/source/7489049927125863702/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7489049927125863702",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7489049927125863702/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      290,
+      1280,
+      500,
+      60
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      548,
+      1068,
+      44,
+      74
+     ],
+     "efface": [
+      -60,
+      0
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      80,
+      990,
+      920,
+      150
+     ],
+     "taille": 62
+    }
+   ],
+   "fr": {
+    "q": "Séance dos pour dessiner ta silhouette >>>"
+   },
+   "en": {
+    "q": "Back workout to shape your silhouette >>>"
+   },
+   "hu": {
+    "q": "Hátedzés a formás alakért >>>"
+   },
+   "sr": {
+    "q": "Trening leđa za oblikovanu figuru >>>"
+   },
+   "it": {
+    "q": "Allenamento schiena per scolpire la silhouette >>>"
+   },
+   "ro": {
+    "q": "Antrenament de spate pentru o siluetă conturată >>>"
+   },
+   "pt-BR": {
+    "q": "Treino de costas pra desenhar a silhueta >>>"
+   }
+  },
+  {
+   "image": "images/source/7489049927125863702/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      572,
+      960,
+      78
+     ],
+     "taille": 58
+    }
+   ],
+   "fr": {
+    "t": "Rowing barre"
+   },
+   "en": {
+    "t": "Barbell row"
+   },
+   "hu": {
+    "t": "Döntött törzsű evezés"
+   },
+   "sr": {
+    "t": "Veslanje sa šipkom"
+   },
+   "it": {
+    "t": "Rematore con bilanciere"
+   },
+   "ro": {
+    "t": "Ramat cu bara"
+   },
+   "pt-BR": {
+    "t": "Remada curvada"
+   }
+  },
+  {
+   "image": "images/source/7489049927125863702/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      594,
+      960,
+      78
+     ],
+     "taille": 58
+    }
+   ],
+   "fr": {
+    "t": "Tirage horizontal"
+   },
+   "en": {
+    "t": "Seated cable row"
+   },
+   "hu": {
+    "t": "Ülő evezés csigán"
+   },
+   "sr": {
+    "t": "Veslanje na sajli"
+   },
+   "it": {
+    "t": "Pulley basso"
+   },
+   "ro": {
+    "t": "Ramat la helcometru"
+   },
+   "pt-BR": {
+    "t": "Remada baixa"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Savoir ce qu’il y a dans l’assiette",
+    "c": "la séance dessine ton dos, et savoir ce que tu manges aide aussi : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Know what’s on your plate",
+    "c": "the workout shapes your back, and knowing what you eat helps too: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "Tudd, mi van a tányérodon",
+    "c": "az edzés formálja a hátad, és az is segít, ha tudod, mit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Znaj šta ti je na tanjiru",
+    "c": "trening oblikuje leđa, a pomaže i da znaš šta jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Sapere cosa c’è nel piatto",
+    "c": "l’allenamento scolpisce la schiena, e sapere cosa mangi aiuta: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Să știi ce ai în farfurie",
+    "c": "antrenamentul îți conturează spatele, iar să știi ce mănânci ajută și el: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "Saber o que tem no prato",
+    "c": "o treino desenha suas costas, e saber o que você come também ajuda: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7489049927125863702/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      592,
+      960,
+      78
+     ],
+     "taille": 58
+    }
+   ],
+   "fr": {
+    "t": "Tirage vertical"
+   },
+   "en": {
+    "t": "Lat pulldown"
+   },
+   "hu": {
+    "t": "Csigás lehúzás"
+   },
+   "sr": {
+    "t": "Povlačenje na lat mašini"
+   },
+   "it": {
+    "t": "Lat machine"
+   },
+   "ro": {
+    "t": "Tracțiuni la helcometru"
+   },
+   "pt-BR": {
+    "t": "Puxada alta"
+   }
+  },
+  {
+   "image": "images/source/7489049927125863702/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      546,
+      960,
+      72
+     ],
+     "taille": 50
+    }
+   ],
+   "fr": {
+    "t": "Face pull"
+   },
+   "en": {
+    "t": "Face pull"
+   },
+   "hu": {
+    "t": "Face pull"
+   },
+   "sr": {
+    "t": "Face pull"
+   },
+   "it": {
+    "t": "Face pull"
+   },
+   "ro": {
+    "t": "Face pull"
+   },
+   "pt-BR": {
+    "t": "Face pull"
+   }
+  }
+ ]
+}

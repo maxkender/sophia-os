@@ -1,0 +1,1650 @@
+{
+ "id": "fa-071",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "2a57495a-e87a-4d58-bda6-fba2c247017d",
+ "titre": {
+  "en": "3 Hobbies To Start This Weekend",
+  "fr": "3 loisirs à commencer ce week-end",
+  "es": "3 hobbies para empezar este fin de semana",
+  "de": "3 Hobbys, mit denen du dieses Wochenende anfangen kannst",
+  "it": "3 hobby da iniziare questo weekend",
+  "pt-BR": "3 hobbies para começar neste fim de semana",
+  "es-419": "3 hobbies para empezar este fin de semana",
+  "tr": "Bu hafta sonu başlayabileceğin 3 hobi",
+  "pl": "3 hobby, które możesz zacząć w ten weekend",
+  "hu": "3 hobbi, amit ezen a hétvégén elkezdhetsz",
+  "nl": "3 hobby's om dit weekend mee te beginnen",
+  "sv": "3 hobbyer att börja med i helgen",
+  "ro": "3 hobby-uri de început în weekendul ăsta",
+  "cs": "3 koníčky, se kterými můžeš začít tento víkend",
+  "hr": "3 hobija koje možeš započeti ovog vikenda",
+  "sl": "3 hobiji, s katerimi lahko začneš ta vikend",
+  "lt": "3 pomėgiai, kuriuos gali pradėti šį savaitgalį",
+  "no": "3 hobbyer du kan begynne med i helgen",
+  "et": "3 hobi, millega sel nädalavahetusel alustada",
+  "fi": "3 harrastusta, jotka voit aloittaa tänä viikonloppuna",
+  "sr": "3 hobija koje možeš da započneš ovog vikenda"
+ },
+ "legendes": {
+  "en": "3 Hobbies To Start This Weekend #hobbies #learnontiktok #selfimprovement",
+  "fr": "3 loisirs à commencer ce week-end #loisirs #apprendresurtiktok #développementpersonnel",
+  "es": "3 hobbies para empezar este fin de semana #aficiones #aprendeentiktok #desarrollopersonal",
+  "de": "3 Hobbys, mit denen du dieses Wochenende anfangen kannst #hobbys #lernenmittiktok #selbstverbesserung",
+  "it": "3 hobby da iniziare questo weekend #hobby #imparacontiktok #crescitapersonale",
+  "pt-BR": "3 hobbies para começar neste fim de semana #hobbies #aprendanotiktok #desenvolvimentopessoal",
+  "es-419": "3 hobbies para empezar este fin de semana #pasatiempos #aprendeentiktok #desarrollopersonal",
+  "tr": "Bu hafta sonu başlayabileceğin 3 hobi #beceriler #kişiselgelişim #öğrenme",
+  "pl": "3 hobby, które możesz zacząć w ten weekend #umiejętności #rozwójosobisty #nauka",
+  "hu": "3 hobbi, amit ezen a hétvégén elkezdhetsz #készségek #önfejlesztés #tanulás",
+  "nl": "3 hobby's om dit weekend mee te beginnen #skills #zelfontwikkeling #leren",
+  "sv": "3 hobbyer att börja med i helgen #färdigheter #självutveckling #lärande",
+  "ro": "3 hobby-uri de început în weekendul ăsta #abilități #dezvoltarepersonală #învățare",
+  "cs": "3 koníčky, se kterými můžeš začít tento víkend #dovednosti #seberozvoj #vzdělávání",
+  "hr": "3 hobija koje možeš započeti ovog vikenda #vještine #osobnirazvoj #učenje",
+  "sl": "3 hobiji, s katerimi lahko začneš ta vikend #veščine #osebnarast #učenje",
+  "lt": "3 pomėgiai, kuriuos gali pradėti šį savaitgalį #įgūdžiai #saviugda #mokymasis",
+  "no": "3 hobbyer du kan begynne med i helgen #ferdigheter #selvutvikling #læring",
+  "et": "3 hobi, millega sel nädalavahetusel alustada #oskused #eneseareng #õppimine",
+  "fi": "3 harrastusta, jotka voit aloittaa tänä viikonloppuna #taidot #itsensäkehittäminen #oppiminen",
+  "sr": "3 hobija koje možeš da započneš ovog vikenda #veštine #ličnirazvoj #učenje"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta A (2e position, le parent avait le cta C en 3e). Déclinaison G1 de fa-060 (boîte BLEO du 04/12) : titre du parent mot pour mot (« 3 Hobbies To Start This Weekend »), autres étapes : jonglage, Sophia, grue en papier, dessin (le parent : skate, journal, Sophia, avion en papier). Toutes les langues des comptes du label ; vidéos natives (celles de fa-003 et fa-009, plus des recherches neuves en pt-BR et es-419), sauf en anglais : jonglage en lt et no ; grue en sl ; dessin en et, fi, lt, no, ro, sl, sr.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBIES",
+       "bronze": true
+      }
+     ],
+     "TO START",
+     [
+      {
+       "t": "THIS WEEKEND",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fr": {
+    "lignes": [
+     [
+      {
+       "t": "3 LOISIRS",
+       "bronze": true
+      }
+     ],
+     "À COMMENCER",
+     [
+      {
+       "t": "CE WEEK-END",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBIES",
+       "bronze": true
+      }
+     ],
+     "PARA EMPEZAR",
+     [
+      {
+       "t": "ESTE FIN DE SEMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "de": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBYS",
+       "bronze": true
+      }
+     ],
+     "FÜR DIESES",
+     [
+      {
+       "t": "WOCHENENDE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "it": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBY",
+       "bronze": true
+      }
+     ],
+     "DA INIZIARE",
+     [
+      {
+       "t": "QUESTO WEEKEND",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBIES",
+       "bronze": true
+      }
+     ],
+     "PARA COMEÇAR",
+     [
+      {
+       "t": "NESTE FIM DE SEMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBIES",
+       "bronze": true
+      }
+     ],
+     "PARA EMPEZAR",
+     [
+      {
+       "t": "ESTE FIN DE SEMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBİ",
+       "bronze": true
+      }
+     ],
+     "BU HAFTA SONU",
+     [
+      {
+       "t": "BAŞLAMAK İÇİN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBY",
+       "bronze": true
+      }
+     ],
+     "DO ZACZĘCIA",
+     [
+      {
+       "t": "W TEN WEEKEND",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBI",
+       "bronze": true
+      }
+     ],
+     "AMIT EZEN A HÉTVÉGÉN",
+     [
+      {
+       "t": "ELKEZDHETSZ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBY'S",
+       "bronze": true
+      }
+     ],
+     "OM DIT WEEKEND",
+     [
+      {
+       "t": "MEE TE BEGINNEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBYER",
+       "bronze": true
+      }
+     ],
+     "ATT BÖRJA MED",
+     [
+      {
+       "t": "I HELGEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBY-URI",
+       "bronze": true
+      }
+     ],
+     "DE ÎNCEPUT",
+     [
+      {
+       "t": "ÎN WEEKENDUL ĂSTA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "3 KONÍČKY",
+       "bronze": true
+      }
+     ],
+     "SE KTERÝMI ZAČNEŠ",
+     [
+      {
+       "t": "TENTO VÍKEND",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBIJA",
+       "bronze": true
+      }
+     ],
+     "KOJE MOŽEŠ ZAPOČETI",
+     [
+      {
+       "t": "OVOG VIKENDA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBIJI",
+       "bronze": true
+      }
+     ],
+     "S KATERIMI ZAČNEŠ",
+     [
+      {
+       "t": "TA VIKEND",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "3 POMĖGIAI",
+       "bronze": true
+      }
+     ],
+     "KURIUOS GALI PRADĖTI",
+     [
+      {
+       "t": "ŠĮ SAVAITGALĮ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBBYER",
+       "bronze": true
+      }
+     ],
+     "DU KAN BEGYNNE MED",
+     [
+      {
+       "t": "I HELGEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBI",
+       "bronze": true
+      }
+     ],
+     "MILLEGA ALUSTADA",
+     [
+      {
+       "t": "SEL NÄDALAVAHETUSEL",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "3 HARRASTUSTA",
+       "bronze": true
+      }
+     ],
+     "JOTKA VOIT ALOITTAA",
+     [
+      {
+       "t": "TÄNÄ VIIKONLOPPUNA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "3 HOBIJA",
+       "bronze": true
+      }
+     ],
+     "KOJE MOŽEŠ DA ZAPOČNEŠ",
+     [
+      {
+       "t": "OVOG VIKENDA",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "JUGGLE"
+    ],
+    "video": {
+     "id": "dCYDZDlcO6g",
+     "titre": "Learn to JUGGLE 3 BALLS - Beginner Tutorial",
+     "chaine": "Taylor Tries",
+     "vues": "2.8M views",
+     "date": "7 years ago",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOzROZXubZiy5eJJBW8B3zaYPN9Zkqd6TLUmUd1XMTwcY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fr": {
+    "titre": [
+     "APPRENDS À",
+     "JONGLER"
+    ],
+    "video": {
+     "id": "1AwZr-uhuZ8",
+     "titre": "TUTO JONGLER À 3 BALLES (simple, basique)",
+     "chaine": "Jean-Manu",
+     "vues": "412 k vues",
+     "date": "il y a 15 ans",
+     "duree": "8:31",
+     "avatar": "https://yt3.ggpht.com/O6uKo7Cn67sZ_Lvj4Xsozc3mie-rOnaGy_UDKmciuIUFj7qe1u3oeYXMqDvFmQsFJAwdSdWhCb8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE A",
+     "HACER MALABARES"
+    ],
+    "video": {
+     "id": "Ys5cJ6fMBOc",
+     "titre": "Tutorial Malabares - 3 pelotas - Cascada",
+     "chaine": "Juggler Master",
+     "vues": "529 K visualizaciones",
+     "date": "hace 9 años",
+     "duree": "3:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lEZnXAlvG06saIMplUt6JF_kSsXrNaTSlljYO6kVvecg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "de": {
+    "titre": [
+     "LERN",
+     "JONGLIEREN"
+    ],
+    "video": {
+     "id": "N4y6P6P2T5o",
+     "titre": "Jonglieren lernen mit 3 Bällen in 3 Minuten 💡 Jonglieren Tutorial",
+     "chaine": "Der Schlaumacher | Geniale Fakten, Tipps & Lifehacks",
+     "vues": "854.817 Aufrufe",
+     "date": "vor 11 Jahren",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfTS9KM2CJ-tY3C1k3_sRqukgW7aWFBjRUyuiQdUzLJmw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "it": {
+    "titre": [
+     "IMPARA A",
+     "FARE GIOCOLERIA"
+    ],
+    "video": {
+     "id": "Y8OBT5ofc2g",
+     "titre": "COME FARE il GIOCOLIERE con 3 PALLINE (in soli 3 minuti!) || Geocolerie d'appartamento",
+     "chaine": "Geo il Giocoliere",
+     "vues": "108K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgWeUiTgxRJgwfWc3pEiVV5j_UkeSqNw0WNCwDw7-iMg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDA A",
+     "FAZER MALABARISMO"
+    ],
+    "video": {
+     "id": "9pi9ZctiGu0",
+     "titre": "Como fazer malabarismo com 3 bolinhas em 3 passos",
+     "chaine": "Manual do Mundo",
+     "vues": "1,2 mi visualizações",
+     "date": "há 14 anos",
+     "duree": "6:06",
+     "avatar": "https://yt3.ggpht.com/eeXFm7_mIItuMYmrE9HRFjtwjXEG6Qvs7yJTZBdHmNyFwbi1v28gDd3tQ9JjzsjE1lSTOtb_=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE A",
+     "HACER MALABARES"
+    ],
+    "video": {
+     "id": "cO2aSyds2Oo",
+     "titre": "¿Como Hacer Malabares con 3 pelotas? / Tutorial Completo",
+     "chaine": "César L. Lam",
+     "vues": "64 k vistas",
+     "date": "hace 6 años",
+     "duree": "8:45",
+     "avatar": "https://yt3.ggpht.com/elHyVvjHmnAeI7WLzwIeFEh2m6tyHX9ahYThcNjr5m6k7DgU-dlT2M-E6QAquES0UcYtVf6_=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "JONGLÖRLÜK",
+     "ÖĞREN"
+    ],
+    "video": {
+     "id": "yfpqH5ig_1Y",
+     "titre": "Jonglörlük 3 Top Nasıl Çevirilir",
+     "chaine": "Enes Özen 2",
+     "vues": "118 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNCnz-2ZB31RgMLJ4iTrJ8WFSKlEZgmSCuZwXMgl4Hiw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ",
+     "ŻONGLOWAĆ"
+    ],
+    "video": {
+     "id": "gi0qOA2Jkp0",
+     "titre": "WF w domu - Jak nauczyć się żonglować 3 piłeczkami w mniej niż 5 minut - trening w domu",
+     "chaine": "BIELECKI-ES",
+     "vues": "95 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGEbxE3mQHl6xl08i2qsLNyySIOvnWjUMUe38Ey32-IV0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG",
+     "ZSONGLŐRKÖDNI"
+    ],
+    "video": {
+     "id": "83Vs6KyqSzY",
+     "titre": "Tanulj Meg Zsonglőrködni 5 Perc Alatt! | Zsonglőrködés 3 Labdával",
+     "chaine": "Forzor",
+     "vues": "24 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpDzoDuCpPfbsRkLC-S-JdjatqK9QDF4B1y6DIB-ZB4w8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     "JONGLEREN"
+    ],
+    "video": {
+     "id": "LgqP-xilWG4",
+     "titre": "Leren Jongleren met 3 Ballen | Tutorial | Circus-expert.nl | Balletjes",
+     "chaine": "Circus-expert.nl",
+     "vues": "309K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k58rZ6XzYqbnby6liyVbNz1lQiIvHZIF_t2NdMBujJGA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     "JONGLERA"
+    ],
+    "video": {
+     "id": "IWQGUnqXdk4",
+     "titre": "LÄR DIG JONGLERA!",
+     "chaine": "Douglas Nordenbelt",
+     "vues": "74 180 visningar",
+     "date": "för 7 år sen",
+     "duree": "9:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPPqDaGgNcgsSt1roPcZkAXbf0rb3M82Y9iYLQSJp6ZQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ SĂ",
+     "JONGLEZI"
+    ],
+    "video": {
+     "id": "q7YGTsB8DIs",
+     "titre": "Cum să jonglezi cu 3 mingi: Cascade",
+     "chaine": "Jonglator",
+     "vues": "11 K de vizionări",
+     "date": "acum 4 ani",
+     "duree": "4:28",
+     "avatar": "https://yt3.ggpht.com/qatgY5Oceiy_Fap1RRxaSuF9Qh1amlBqIBsisaayNmruQQfy14HyKrAosOnMDSuOKCNn_w8JQQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE",
+     "ŽONGLOVAT"
+    ],
+    "video": {
+     "id": "gahv1_gS9jY",
+     "titre": "🤹‍♂️ Jak na žonglování se 3 & 2 míčky? To zvládneš! | FYFT.cz",
+     "chaine": "FYFT",
+     "vues": "46 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "11:21",
+     "avatar": "https://yt3.ggpht.com/sddxRMGkrNIv0Pb4JCGs0lHz5KTnC14BcBugdJMr6QePRyNuI7ccdgKPn4lEns26tDNgnEx7=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI",
+     "ŽONGLIRATI"
+    ],
+    "video": {
+     "id": "0eTqPkeaTPI",
+     "titre": "Kako Žonglirati Sa 3 Loptice?",
+     "chaine": "DakiMC",
+     "vues": "68 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCTo2OptHGpxKfCm31FcG8rB52wT03jIJPmQLPkbvqmA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "ŽONGLIRATI"
+    ],
+    "video": {
+     "id": "2PMTMRWod9s",
+     "titre": "Kako ŽONGLIRATI s 3 žogicami - postopen vodič!",
+     "chaine": "Nik Škrlec",
+     "vues": "90 tis. ogledov",
+     "date": "pred 9 leti",
+     "duree": "7:35",
+     "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK",
+     "ŽONGLIRUOTI"
+    ],
+    "video": {
+     "id": "dCYDZDlcO6g",
+     "titre": "Learn to JUGGLE 3 BALLS - Beginner Tutorial",
+     "chaine": "Taylor Tries",
+     "vues": "2,8 mln. peržiūrų",
+     "date": "prieš 7 metus",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOzROZXubZiy5eJJBW8B3zaYPN9Zkqd6TLUmUd1XMTwcY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG",
+     "Å SJONGLERE"
+    ],
+    "video": {
+     "id": "dCYDZDlcO6g",
+     "titre": "Learn to JUGGLE 3 BALLS - Beginner Tutorial",
+     "chaine": "Taylor Tries",
+     "vues": "2,8 mill. avspillinger",
+     "date": "for 7 år siden",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOzROZXubZiy5eJJBW8B3zaYPN9Zkqd6TLUmUd1XMTwcY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "ŽONGLEERIMA"
+    ],
+    "video": {
+     "id": "y5l90iP244g",
+     "titre": "KUIDAS ŽONGLEERIDA KOLME PALLIGA? | Athlete Peak",
+     "chaine": "Athlete Peak",
+     "vues": "1,5 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "3:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNppT8bDM_5NkyqK7jEOIkAOdXavFsMAWit1qZST6cLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "JONGLEERAAMAAN"
+    ],
+    "video": {
+     "id": "ffXcLj8LxUw",
+     "titre": "Opi jongleeraus 5 minuutissa",
+     "chaine": "Herra Koskinen",
+     "vues": "20 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "5.47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbu_wDMcdNttl1LUMm9RvD7EzQ_JDStyrbJ3zYr8msyYM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI DA",
+     "ŽONGLIRAŠ"
+    ],
+    "video": {
+     "id": "0eTqPkeaTPI",
+     "titre": "Kako Žonglirati Sa 3 Loptice?",
+     "chaine": "DakiMC",
+     "vues": "68 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "3.44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCTo2OptHGpxKfCm31FcG8rB52wT03jIJPmQLPkbvqmA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN",
+     "SOMETHING NEW"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   },
+   "fr": {
+    "titre": [
+     "APPRENDS",
+     "UN TRUC NOUVEAU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau chaque jour,",
+      "en 5 minutes."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE",
+     "ALGO NUEVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
+     ]
+    }
+   },
+   "de": {
+    "titre": [
+     "LERN",
+     "ETWAS NEUES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lerne jeden Tag etwas Neues,",
+      "in 5 Minuten."
+     ]
+    }
+   },
+   "it": {
+    "titre": [
+     "IMPARA",
+     "QUALCOSA DI NUOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo ogni giorno,",
+      "in 5 minuti."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDA",
+     "ALGO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo todo dia,",
+      "em 5 minutos."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE",
+     "ALGO NUEVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "YENİ BİR ŞEY",
+     "ÖĞREN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni bir şey öğren,",
+      "5 dakikada."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ",
+     "CZEGOŚ NOWEGO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ucz się codziennie czegoś nowego,",
+      "w 5 minut."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ",
+     "VALAMI ÚJAT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj minden nap valami újat,",
+      "5 perc alatt."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     "IETS NIEUWS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag iets nieuws,",
+      "in 5 minuten."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     "NÅGOT NYTT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt varje dag,",
+      "på 5 minuter."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ",
+     "CEVA NOU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou în fiecare zi,",
+      "în 5 minute."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE",
+     "NĚCO NOVÉHO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den něco nového,",
+      "za 5 minut."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI",
+     "NEŠTO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "NEKAJ NOVEGA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "vsak dan se nauči nekaj novega,",
+      "v 5 minutah."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK",
+     "KAŽKO NAUJO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kasdien išmok ką nors naujo,",
+      "per 5 minutes."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR",
+     "NOE NYTT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noe nytt hver dag,",
+      "på 5 minutter."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "MIDAGI UUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev midagi uut,",
+      "5 minutiga."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "JOTAIN UUTTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi joka päivä jotain uutta,",
+      "5 minuutissa."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI",
+     "NEŠTO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FOLD A",
+     "PAPER CRANE"
+    ],
+    "video": {
+     "id": "GC_Szxdqh2Y",
+     "titre": "How To Make a Paper Crane - Origami Crane Easy - Step by Step Tutorial",
+     "chaine": "Easy Paper Origami",
+     "vues": "8.2M views",
+     "date": "5 years ago",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGp-GWu8LkHNkzKa6QTz9iOqiFa8wuO_TJ8J1UCAH-MUM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fr": {
+    "titre": [
+     "PLIE UNE",
+     "GRUE EN PAPIER"
+    ],
+    "video": {
+     "id": "bZcl8eKG3HU",
+     "titre": "Origami ! La Grue traditionnelle [HD]",
+     "chaine": "L'Atelier de Thomas",
+     "vues": "779 k vues",
+     "date": "il y a 10 ans",
+     "duree": "4:21",
+     "avatar": "https://yt3.ggpht.com/7rqyaoG0qMafPaa37JOyZuskBzwZwWDID-RyfsEDqJbxEY2gmT_3MVh4iWynPbYT7QbO3UXI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "DOBLA UNA",
+     "GRULLA DE PAPEL"
+    ],
+    "video": {
+     "id": "UkA-v1g5hu4",
+     "titre": "Cómo hacer una grulla de papel con origami ¡Fácil! Tutorial paso a paso",
+     "chaine": "Manualidades Play",
+     "vues": "2,9 M de visualizaciones",
+     "date": "hace 4 años",
+     "duree": "4:33",
+     "avatar": "https://yt3.ggpht.com/ebUZcUT-pZZm1MHvMXoLMMKkNS143JeRCivKEcCnJIzz7264KyODt1crMNwTOmMNrA7CxLJ45Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "de": {
+    "titre": [
+     "FALTE EINEN",
+     "PAPIERKRANICH"
+    ],
+    "video": {
+     "id": "QuNjh0HyD7Q",
+     "titre": "Origami Kranich falten lernen in 5 Minuten - einfache Anleitung",
+     "chaine": "todoki - Dein Japan Shop",
+     "vues": "52.525 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "5:20",
+     "avatar": "https://yt3.ggpht.com/8JwbEFAI4TZJXq5ZjVAkGqD8hSn77PULudPhGT8jy9dqVjmFx7o8l2hkWFpy6hDTgObwTz7dyA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "it": {
+    "titre": [
+     "PIEGA UNA",
+     "GRU DI CARTA"
+    ],
+    "video": {
+     "id": "J12yYZAq5j4",
+     "titre": "Gru / Tsuru - Origami Giapponesi Tutorial",
+     "chaine": "The Japanese Dreams",
+     "vues": "56K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lkrTlhEwGc9d-AzhsN9rarhaDacIy8JbEd52pMJa2IfgI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "DOBRE UM",
+     "TSURU DE PAPEL"
+    ],
+    "video": {
+     "id": "pzS0ToWZ9DA",
+     "titre": "Origami: Tsuru - Instruções em Português BR",
+     "chaine": "Easy Origami",
+     "vues": "10 mi visualizações",
+     "date": "há 10 anos",
+     "duree": "6:57",
+     "avatar": "https://yt3.ggpht.com/XWJAkif4NMjuBV1RnyUbjdn-KDC4outbCycA1rlgLTR7r3U5AyyPaS4ZZpB8AIh93UjFdVX2bOQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "DOBLA UNA",
+     "GRULLA DE PAPEL"
+    ],
+    "video": {
+     "id": "UkA-v1g5hu4",
+     "titre": "Cómo hacer una grulla de papel con origami ¡Fácil! Tutorial paso a paso",
+     "chaine": "Manualidades Play",
+     "vues": "3 M de vistas",
+     "date": "hace 4 años",
+     "duree": "4:33",
+     "avatar": "https://yt3.ggpht.com/ebUZcUT-pZZm1MHvMXoLMMKkNS143JeRCivKEcCnJIzz7264KyODt1crMNwTOmMNrA7CxLJ45Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "KAĞITTAN",
+     "TURNA KATLA"
+    ],
+    "video": {
+     "id": "eUiR3_1QW-s",
+     "titre": "Origami Turna Kuşu Yapımı Kolay, Kağıttan Kuş Nasıl Yapılır?",
+     "chaine": "Origami Mate",
+     "vues": "168 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "9:09",
+     "avatar": "https://yt3.ggpht.com/i_3vIHPGKFuZtzT_7pCsQDVEyqgWIJ1eHouWSapJkp6Gz24pbKg_R_gnI_31n1O4BqPW6rYH-w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZŁÓŻ",
+     "PAPIEROWEGO ŻURAWIA"
+    ],
+    "video": {
+     "id": "h-lR3H2qHWc",
+     "titre": "Origami - Żuraw",
+     "chaine": "Vinci",
+     "vues": "567 tys. wyświetleń",
+     "date": "12 lat temu",
+     "duree": "6:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l79072PjdBUDs2ZluMwdO-yHLdrSg9x_v019ZpaEqEyqg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "HAJTOGASS",
+     "PAPÍRDARUT"
+    ],
+    "video": {
+     "id": "tfC4VFVT2uk",
+     "titre": "Origami daru madár hajtogatás néhány egyszerű lépésben",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "51 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "VOUW EEN",
+     "PAPIEREN KRAANVOGEL"
+    ],
+    "video": {
+     "id": "Mk2killzERc",
+     "titre": "DIY Origami - Kraanvogel Vouwen Voor Kinderen - Makkelijk",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "364K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VIK EN",
+     "PAPPERSTRANA"
+    ],
+    "video": {
+     "id": "64aoBTHy5kY",
+     "titre": "Lär dig vika en trana -  origami",
+     "chaine": "Världskulturmuseerna",
+     "vues": "47 581 visningar",
+     "date": "för 5 år sen",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/WqyyhDEqb5rWpZs40fU3a0y3n9lUoz3c0xtR8XtORm2GAgxivWO5i532bFcDRtd4qcrplEnbhQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎMPĂTUREȘTE UN",
+     "COCOR DIN HÂRTIE"
+    ],
+    "video": {
+     "id": "T41RRchbP08",
+     "titre": "Faceți origami ușor - Cocor",
+     "chaine": "SIKANA Română",
+     "vues": "11 K de vizionări",
+     "date": "acum 6 ani",
+     "duree": "7:53",
+     "avatar": "https://yt3.ggpht.com/HACqt7Gr62GpCSHT3AVroOldaISFH_Y5-7EVRtMCF9-lHp3X1IT2mufiCqLXJMrepxEfQFkp1l0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "SLOŽ",
+     "PAPÍROVÉHO JEŘÁBA"
+    ],
+    "video": {
+     "id": "aJG3LW7lCHk",
+     "titre": "Jak složit origami jeřáb (Origami Crane) - Vyrobte si symbol dlouhověkosti",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "17 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "3:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PRESAVIJ",
+     "PAPIRNATOG ŽDRALA"
+    ],
+    "video": {
+     "id": "l6MuhyHfCQo",
+     "titre": "Kako napraviti Origami Ždral // Origami Ždrala.",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "11 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZLOŽI",
+     "PAPIRNATEGA ŽERJAVA"
+    ],
+    "video": {
+     "id": "GC_Szxdqh2Y",
+     "titre": "How To Make a Paper Crane - Origami Crane Easy - Step by Step Tutorial",
+     "chaine": "Easy Paper Origami",
+     "vues": "8,5 mio. ogledov",
+     "date": "pred 5 leti",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGp-GWu8LkHNkzKa6QTz9iOqiFa8wuO_TJ8J1UCAH-MUM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SULANKSTYK",
+     "POPIERINĘ GERVĘ"
+    ],
+    "video": {
+     "id": "QMoQtdVG4CM",
+     "titre": "Gervė (origamis)",
+     "chaine": "rovore rovore",
+     "vues": "8,4 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "04:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_niQ-vY-LspNbMSW04avTu9Dm5ekHEUFgTvBq1l8Ya8RCA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "BRETT EN",
+     "PAPIRTRANE"
+    ],
+    "video": {
+     "id": "ersbbrM4dOk",
+     "titre": "Hvordan folder man en trane i papir?? - Origami",
+     "chaine": "Friluftsaktiviteter",
+     "vues": "36k avspillinger",
+     "date": "for 6 år siden",
+     "duree": "8:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kQBs9R1OPx7uTAdYkrctOS0n7ciTb56NlAQjftR1U6uNw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "VOLDI",
+     "PABERKURG"
+    ],
+    "video": {
+     "id": "-6odh9g2ZBI",
+     "titre": "Origami kurg",
+     "chaine": "kirke",
+     "vues": "87 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ngRB5573lCQQCDbttqKt5LEuTnYqNqtCJm8hBKhROgzctp8kdESRIcRFD2r9DO68HznQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "TAITA",
+     "PAPERIKURKI"
+    ],
+    "video": {
+     "id": "61UWpebTW0k",
+     "titre": "Ohje: Kurkiorigami",
+     "chaine": "OrigamiSuomi",
+     "vues": "14 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "14.18",
+     "avatar": "https://yt3.ggpht.com/ZJbG7VLVcCyZTUiFtagihw48kSe-AqZGRc-7TjePSJG9boBw-jN6uuh3bOpnN2npOdOMfONeqw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SAVIJ",
+     "PAPIRNOG ŽDRALA"
+    ],
+    "video": {
+     "id": "l6MuhyHfCQo",
+     "titre": "Kako napraviti Origami Ždral // Origami Ždrala.",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "11 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "3.52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "DRAW"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8.4M views",
+     "date": "3 years ago",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fr": {
+    "titre": [
+     "APPRENDS À",
+     "DESSINER"
+    ],
+    "video": {
+     "id": "sCdLEruNklI",
+     "titre": "APPRENDRE À DESSINER: LA SEULE MÉTHODE QUI FONCTIONNE",
+     "chaine": "Apprendre à Dessiner",
+     "vues": "636 k vues",
+     "date": "il y a 2 ans",
+     "duree": "11:39",
+     "avatar": "https://yt3.ggpht.com/fPLVxfprU2jffNQlDjWe0---wAqtcXfhVq9zN8h6cMTy3buTDiLH0qacd8lAK454EPEUIH9V7Xo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE A",
+     "DIBUJAR"
+    ],
+    "video": {
+     "id": "hH_QrR6opTw",
+     "titre": "APRENDE  a DIBUJAR DESDE CERO a PROFESIONAL #1",
+     "chaine": "Sir Pino",
+     "vues": "2,5 M de visualizaciones",
+     "date": "hace 3 años",
+     "duree": "26:02",
+     "avatar": "https://yt3.ggpht.com/266tAyMbCkh7oNrrwYNWtkjWNsNsTvYxMAwMpdUAH7hESLpBFqWdJtYfcMP61TMZ0s_O_Wu-7g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "de": {
+    "titre": [
+     "LERN",
+     "ZEICHNEN"
+    ],
+    "video": {
+     "id": "DSkqMdGsb-c",
+     "titre": "Von 0 bis 100 Zeichnen lernen | Roadmap | DrawinglikeaSir",
+     "chaine": "Drawinglikeasir",
+     "vues": "395.338 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "19:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nZbkCqLeD02-0cFZWNhoiKBKJGZ7cLImfpN-MWQr_6miY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "it": {
+    "titre": [
+     "IMPARA A",
+     "DISEGNARE"
+    ],
+    "video": {
+     "id": "n6PRn0l1h1c",
+     "titre": "✏️ Come IMPARARE a DISEGNARE (Parte 1/2)",
+     "chaine": "Andrea Granieri",
+     "vues": "55K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "25:26",
+     "avatar": "https://yt3.ggpht.com/wtpMmZDtCByqxeLqqbQiui-X_SCet5gHDF82pr5cA4T9D9WDHMHIeIh6C6GQEYB16-cC6vTJ7Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDA A",
+     "DESENHAR"
+    ],
+    "video": {
+     "id": "r4H9tbtWsv4",
+     "titre": "COMO APRENDER A DESENHAR DO ZERO",
+     "chaine": "Vick Arts",
+     "vues": "352 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "8:26",
+     "avatar": "https://yt3.ggpht.com/4jDnBBRZLoPCW4D2dg4aau1D8sASjYbEMJV9Octxn7PXp9HJ1QtA-y3dyQCODAuRHxRrLQ1jyf8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE A",
+     "DIBUJAR"
+    ],
+    "video": {
+     "id": "hH_QrR6opTw",
+     "titre": "APRENDE  a DIBUJAR DESDE CERO a PROFESIONAL #1",
+     "chaine": "Sir Pino",
+     "vues": "2.5 M de vistas",
+     "date": "hace 3 años",
+     "duree": "26:02",
+     "avatar": "https://yt3.ggpht.com/266tAyMbCkh7oNrrwYNWtkjWNsNsTvYxMAwMpdUAH7hESLpBFqWdJtYfcMP61TMZ0s_O_Wu-7g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ÇİZİM YAPMAYI",
+     "ÖĞREN"
+    ],
+    "video": {
+     "id": "JHFiFtSUWlc",
+     "titre": "Sıfırdan Çizmeyi Öğrendim... (acı verici)",
+     "chaine": "Tobi",
+     "vues": "49 B görüntüleme",
+     "date": "4 ay önce",
+     "duree": "8:31",
+     "avatar": "https://yt3.ggpht.com/-DMIhz3pnW_F25ZDixG8x6QqlgYnsjOddWDjM_U8dQ72_N-dJ0KodKk4_5GTMG40fSlBF7h2Sw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ",
+     "RYSOWAĆ"
+    ],
+    "video": {
+     "id": "duQXylVVhMk",
+     "titre": "Jak nauczyć się RYSOWAĆ w miesiąc",
+     "chaine": "Mosak Marcin",
+     "vues": "49 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "11:51",
+     "avatar": "https://yt3.ggpht.com/EUs2U2HKyxWtRCSMm7k2zlSSdU_KfbmfB2hiOZJiA4L6VnSPQSZArDn2ZqHdxxhvvc3nsS7myg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG",
+     "RAJZOLNI"
+    ],
+    "video": {
+     "id": "LzmZbx4qat8",
+     "titre": "Gyorstalpaló Kezdő Digitális Rajzosoknak",
+     "chaine": "Palotás Adél",
+     "vues": "238 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "16:02",
+     "avatar": "https://yt3.ggpht.com/5e-sqVzzRTuKKFd_MQzHodBKjO8Ag_DIqqPAFSQ_l3XcCGLHlO7Xchi70Sxw0dyyxQKESbLdgA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     "TEKENEN"
+    ],
+    "video": {
+     "id": "hf6YYZAGIOE",
+     "titre": "Ik Leerde Realistisch Tekenen Binnen 7 Dagen!",
+     "chaine": "FrankVD",
+     "vues": "1 mln. weergaven",
+     "date": "3 jaar geleden",
+     "duree": "9:16",
+     "avatar": "https://yt3.ggpht.com/QJkt5DnMLzRqX7SWj-kc72dI8UEKVDZx4RY5I5cojt9J4VoMMD60NzAN9ap5HWuHpMxGrxxWBw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     "RITA"
+    ],
+    "video": {
+     "id": "ll-HsrajyA8",
+     "titre": "Hur man ritar ett realistiskt öga – Lätt lär dig teckna-video med svenska röstinstruktioner!",
+     "chaine": "Teckna med Elise",
+     "vues": "263 773 visningar",
+     "date": "för 7 år sen",
+     "duree": "13:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m75ULAwo5-hPA59oG922zAjE0dnmwnh2dJw_vef0byEz8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ SĂ",
+     "DESENEZI"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mil. de vizionări",
+     "date": "acum 3 ani",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE",
+     "KRESLIT"
+    ],
+    "video": {
+     "id": "rjRkDt19tFg",
+     "titre": "SKICÁŘ - Základy kresby 01 - Jak nakreslit cokoliv...hezky od začátku. Jak držet tužku a jak kreslit",
+     "chaine": "Nevzdělanci",
+     "vues": "58 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "32:57",
+     "avatar": "https://yt3.ggpht.com/WKqygxSzmzix3M0lpadsBxt-3scq4YJo4fX0kQZoucXIwJlKIV7945DoWHDL9LJRrINu-Wb7iw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI",
+     "CRTATI"
+    ],
+    "video": {
+     "id": "aUCjzsdd_8w",
+     "titre": "Kako sam naucio DOODLE tehniku crtanja za samo jedan dan?",
+     "chaine": "Deny",
+     "vues": "67 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "5:06",
+     "avatar": "https://yt3.ggpht.com/2WfIQLYvEV_yc6OHX1Mc70WlY0TWMgsrK3LXtYZ4B9wc6OW89st-99_dZk9PJ1fua5sKEoFeQQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "RISATI"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mio. ogledov",
+     "date": "pred 3 leti",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK",
+     "PIEŠTI"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mln. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG",
+     "Å TEGNE"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mill. avspillinger",
+     "date": "for 3 år siden",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "JOONISTAMA"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mln vaatamist",
+     "date": "3 aasta eest",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "PIIRTÄMÄÄN"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 milj. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "22.52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI DA",
+     "CRTAŠ"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8,7 mil. pregleda",
+     "date": "pre 3 godine",
+     "duree": "22.52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

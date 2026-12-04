@@ -1,5 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { BadgePlateforme } from "@/features/ruul/BadgePlateforme";
+import { plateformeDuCanal } from "@/features/ruul/canal";
 import * as React from "react";
 import { useSearchParams } from "react-router-dom";
 
@@ -194,7 +195,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
       else {
         await enregistrerEntree(null, {
           question: l.texte.slice(0, 500), formulations: [l.texte.slice(0, 500)], reponse: texte.trim(), action: null, niveau: "bot",
-          portee: l.plateforme === "ruul" || l.plateforme === "upwork" ? l.plateforme : "tous", categorie: l.categorie, actif: true, valide: true,
+          portee: l.plateforme === "ruul" || l.plateforme === "upwork" || l.plateforme === "mellow" ? l.plateforme : "tous", categorie: l.categorie, actif: true, valide: true,
         });
       }
     },
@@ -211,7 +212,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
           <div className="flex flex-wrap items-center gap-2">
             <b>{l.nom}</b>
             {l.email && <span className="text-muted-foreground text-xs">{l.email}</span>}
-            {l.plateforme && <BadgePlateforme ruul={l.plateforme === "ruul"} />}
+            {l.plateforme && <BadgePlateforme plateforme={plateformeDuCanal(l.plateforme)} />}
             <Badge variant="outline">{SOURCES[l.source] ?? l.source}</Badge>
             <ChezBot d={l} />
             <QuiAAgi d={l} />
@@ -230,7 +231,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
             <p className="pb-1 text-muted-foreground text-xs uppercase">La fiche</p>
             {fiche ? (
               <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-xs">
-                <dt className="text-muted-foreground">Plateforme</dt><dd>{fiche.plateforme === "ruul" ? "Ruul" : "Upwork"}{fiche.debut ? ` · début ${fiche.debut}` : ""}</dd>
+                <dt className="text-muted-foreground">Plateforme</dt><dd>{fiche.plateforme === "ruul" ? "Ruul (US)" : fiche.plateforme === "mellow" ? "Mellow" : "Upwork"}{fiche.debut ? ` · début ${fiche.debut}` : ""}</dd>
                 <dt className="text-muted-foreground">Étape</dt><dd>{fiche.manque.length ? `manque : ${fiche.manque.join(", ")}` : "tout fait"}</dd>
                 <dt className="text-muted-foreground">Paie</dt><dd>{fiche.derniere_paie?.semaine ? `${fiche.derniere_paie.semaine} · ${fiche.derniere_paie.statut ?? "?"}${fiche.derniere_paie.montant != null ? ` · ${fiche.derniere_paie.montant} $` : ""}` : "—"}</dd>
                 {fiche.ruul && <><dt className="text-muted-foreground">Ruul</dt><dd>{fiche.ruul.statut ?? "?"}</dd></>}
@@ -264,7 +265,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
               {type === "regle" ? (
                 <Textarea value={texteRegle} onChange={(e) => setRegle(e.target.value)} rows={3} aria-label="La règle apprise" />
               ) : (
-                <p className="text-muted-foreground text-xs">La question et ta réponse entrent au catalogue, validées, pour {l.plateforme === "ruul" ? "Ruul" : l.plateforme === "upwork" ? "Upwork" : "tous"}.</p>
+                <p className="text-muted-foreground text-xs">La question et ta réponse entrent au catalogue, validées, pour {l.plateforme === "ruul" ? "Ruul" : l.plateforme === "mellow" ? "Mellow" : l.plateforme === "upwork" ? "Upwork" : "tous"}.</p>
               )}
             </>
           )}
@@ -441,7 +442,7 @@ function BotSait({ initial }: { initial: SousBot }) {
 
 /** Aperçu posteur : la page Help exacte d'un posteur réel ou d'un faux profil Upwork / Ruul. */
 function ApercuPosteur() {
-  const [mode, setMode] = React.useState<"vrai" | "upwork" | "ruul">("upwork");
+  const [mode, setMode] = React.useState<"vrai" | "upwork" | "ruul" | "mellow">("upwork");
   const [recherche, setRecherche] = React.useState("");
   const [posteur, setPosteur] = React.useState<PosteurTrouve | null>(null);
   const trouves = useQuery({ queryKey: ["bot", "posteurs", recherche], queryFn: () => chercherPosteurs(recherche), enabled: mode === "vrai" && recherche.trim().length >= 2 });
@@ -452,7 +453,7 @@ function ApercuPosteur() {
       <Card>
         <CardContent className="space-y-2 p-4">
           <Segments libelle="Quel posteur" actif={mode} onChange={(m) => { setMode(m); setPosteur(null); }}
-            options={[{ cle: "upwork", contenu: "Faux profil Upwork" }, { cle: "ruul", contenu: "Faux profil Ruul" }, { cle: "vrai", contenu: "Vrai posteur" }]} />
+            options={[{ cle: "upwork", contenu: "Faux profil Upwork" }, { cle: "mellow", contenu: "Faux profil Mellow" }, { cle: "ruul", contenu: "Faux profil Ruul (US)" }, { cle: "vrai", contenu: "Vrai posteur" }]} />
           {mode === "vrai" && (
             posteur ? (
               <p className="text-sm">Vu comme <b>{posteur.nom}</b> ({posteur.plateforme === "ruul" ? "Ruul" : "Upwork"}) ·{" "}

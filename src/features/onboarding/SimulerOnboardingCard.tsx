@@ -11,6 +11,8 @@ import { NB_ETAPES } from "./parcours";
 
 /** Adresse d'exemple : le vrai parcours affiche celle donnée sur le site. */
 const COHORTE_RUUL_EXEMPLE: ContexteAccueil = { cohorteRuul: true, emailRuul: "name@example.com" };
+/** 03/12 : la même cohorte, payée par Mellow (tous sauf les US). */
+const COHORTE_MELLOW_EXEMPLE: ContexteAccueil = { ...COHORTE_RUUL_EXEMPLE, paie: "mellow" };
 
 /**
  * Aperçu admin : voir exactement l'accueil que reçoit un créateur slideshow,
@@ -23,7 +25,7 @@ const COHORTE_RUUL_EXEMPLE: ContexteAccueil = { cohorteRuul: true, emailRuul: "n
  * des posters venus du site (sans HM, payés par Ruul) au lieu de l'accueil
  * standard ; c'est une entrée à part dans les tests admin.
  */
-export function SimulerOnboardingCard({ cohorteRuul = false }: { cohorteRuul?: boolean }) {
+export function SimulerOnboardingCard({ cohorteRuul = false, mellow = false }: { cohorteRuul?: boolean; mellow?: boolean }) {
   const { t } = useTranslation();
   const [ouvert, setOuvert] = React.useState(false);
   const [depart, setDepart] = React.useState(0);
@@ -39,9 +41,9 @@ export function SimulerOnboardingCard({ cohorteRuul = false }: { cohorteRuul?: b
         <CardHeader>
           <CardTitle className="flex items-center gap-2">
             <GraduationCap className="size-4 text-primary" />
-            {t(cohorteRuul ? "tests.onboardingRuulTitre" : "tests.onboardingTitre")}
+            {t(mellow ? "tests.onboardingMellowTitre" : cohorteRuul ? "tests.onboardingRuulTitre" : "tests.onboardingTitre")}
           </CardTitle>
-          <CardDescription>{t(cohorteRuul ? "tests.onboardingRuulDesc" : "tests.onboardingDesc")}</CardDescription>
+          <CardDescription>{t(mellow ? "tests.onboardingMellowDesc" : cohorteRuul ? "tests.onboardingRuulDesc" : "tests.onboardingDesc")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
           <div className="flex flex-wrap items-center gap-2">
@@ -69,7 +71,7 @@ export function SimulerOnboardingCard({ cohorteRuul = false }: { cohorteRuul?: b
             {t("tests.onboardingOuvrir")}
           </Button>
           <p className="text-muted-foreground text-xs">
-            {t(cohorteRuul ? "tests.onboardingNoteRuul" : "tests.onboardingNote")}
+            {t(mellow ? "tests.onboardingNoteMellow" : cohorteRuul ? "tests.onboardingNoteRuul" : "tests.onboardingNote")}
           </p>
         </CardContent>
       </Card>
@@ -77,7 +79,7 @@ export function SimulerOnboardingCard({ cohorteRuul = false }: { cohorteRuul?: b
       {ouvert && (
         <OnboardingParcours
           simulation
-          contexteSimule={cohorteRuul ? COHORTE_RUUL_EXEMPLE : null}
+          contexteSimule={mellow ? COHORTE_MELLOW_EXEMPLE : cohorteRuul ? COHORTE_RUUL_EXEMPLE : null}
           etapeInitiale={depart}
           onTermine={() => setOuvert(false)}
         />

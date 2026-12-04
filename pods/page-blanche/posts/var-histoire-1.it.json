@@ -24,7 +24,7 @@
       "source": "sources/os_2eeb0299.jpg",
       "boite": [
        0,
-       820,
+       560,
        1504,
        1157
       ]
@@ -249,12 +249,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_8a29686c.jpg",
+      "source": "sources/os_08d5de00.jpg",
       "boite": [
-       400,
-       1000,
-       1300,
-       970
+       0,
+       0,
+       2368,
+       1760
       ]
      }
     }

@@ -9706,6 +9706,60 @@
    "notes": "declinaison G1 de 7713290012690779414, cta A",
    "type_bleo": "declinaison",
    "parent_contenu_id": "6cbb23d6-bff5-45d4-9725-fb8d42ac04e0"
+  },
+  {
+   "post_id": "original-120",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#cerveau #doomscroll #culturegenerale",
+   "musique": {
+    "titre": "som original - strange",
+    "auteur": "strange",
+    "original": true,
+    "id": "7650637490231708437",
+    "url_tiktok": "https://www.tiktok.com/music/x-7650637490231708437"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7691007701127564576_1",
+    "2": "7712142199261154582_2",
+    "3": "7710658274160430358_2",
+    "4": "7699523873712164128_4",
+    "5": "7712142199261154582_6",
+    "6": "7699939278847085857_4",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta B",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-histoire-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#histoire #faitshistoriques #culturegenerale",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "levxpiano",
+    "original": true,
+    "id": "7636068211729599264",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7711812169930657046_1",
+    "2": "7711812169930657046_2",
+    "3": "7711812169930657046_4",
+    "4": "7711812169930657046_3",
+    "5": "7711812169930657046_5",
+    "6": "7711812169930657046_6"
+   },
+   "notes": "declinaison G1 de original-106, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "28da8120-f017-44a2-a085-64bbc0dbe304"
   }
  ]
 }

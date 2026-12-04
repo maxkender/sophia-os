@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings That Feel Like A Memory"
+  "en": "Paintings That Feel Like A Memory",
+  "el": "Πίνακες σαν μια ανάμνηση",
+  "es-419": "Pinturas que parecen un recuerdo",
+  "it": "Quadri che sembrano un ricordo",
+  "fr": "Des tableaux comme un souvenir",
+  "hu": "Festmények, mint egy emlék",
+  "sr": "Slike kao uspomena",
+  "hr": "Slike kao uspomena",
+  "lv": "Gleznas kā atmiņa",
+  "ro": "Tablouri ca o amintire",
+  "pt-BR": "Pinturas que parecem uma lembrança",
+  "cs": "Obrazy jako vzpomínka",
+  "de": "Gemälde wie eine Erinnerung",
+  "tr": "Bir anı gibi hissettiren tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #millet #vangogh #museum"
+  "en": "#arthistory #painting #millet #vangogh #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #millet #vangogh #μουσείο",
+  "es-419": "#historiadelarte #pintura #millet #vangogh #museo",
+  "it": "#storiadellarte #pittura #millet #vangogh #museo",
+  "fr": "#histoiredelart #peinture #millet #vangogh #musée",
+  "hu": "#művészettörténet #festészet #millet #vangogh #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #millet #vangogh #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #millet #vangogh #muzej",
+  "lv": "#mākslasvēsture #glezniecība #millet #vangogh #muzejs",
+  "ro": "#istoriaartei #pictură #millet #vangogh #muzeu",
+  "pt-BR": "#históriadaarte #pintura #millet #vangogh #museu",
+  "cs": "#dějinyumění #malířství #millet #vangogh #muzeum",
+  "de": "#kunstgeschichte #malerei #millet #vangogh #museum",
+  "tr": "#sanattarihi #resim #millet #vangogh #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -61,6 +87,45 @@
    "image": "images/pinterest/pin5-01.jpg",
    "en": {
     "titre": "Paintings That Feel Like A Memory"
+   },
+   "el": {
+    "titre": "Πίνακες σαν μια ανάμνηση"
+   },
+   "es-419": {
+    "titre": "Pinturas que parecen un recuerdo"
+   },
+   "it": {
+    "titre": "Quadri che sembrano un ricordo"
+   },
+   "fr": {
+    "titre": "Des tableaux comme un souvenir"
+   },
+   "hu": {
+    "titre": "Festmények, mint egy emlék"
+   },
+   "sr": {
+    "titre": "Slike kao uspomena"
+   },
+   "hr": {
+    "titre": "Slike kao uspomena"
+   },
+   "lv": {
+    "titre": "Gleznas kā atmiņa"
+   },
+   "ro": {
+    "titre": "Tablouri ca o amintire"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que parecem uma lembrança"
+   },
+   "cs": {
+    "titre": "Obrazy jako vzpomínka"
+   },
+   "de": {
+    "titre": "Gemälde wie eine Erinnerung"
+   },
+   "tr": {
+    "titre": "Bir anı gibi hissettiren tablolar"
    }
   },
   {
@@ -69,6 +134,71 @@
    "en": {
     "titre": "The Calmady Children",
     "texte": "was painted in 1823 by Thomas Lawrence, who said it was one of the few works he was truly proud of. Prints of it sold all over Britain under a simple title: Nature.",
+    "artiste": "Thomas Lawrence"
+   },
+   "el": {
+    "titre": "Τα παιδιά Κάλμαντι",
+    "texte": "ζωγραφίστηκε το 1823 από τον Τόμας Λόρενς, που έλεγε πως ήταν από τα λίγα έργα του για τα οποία ήταν πραγματικά περήφανος. Τα αντίγραφά του πουλήθηκαν σε όλη τη Βρετανία με έναν απλό τίτλο: Φύση.",
+    "artiste": "Τόμας Λόρενς"
+   },
+   "es-419": {
+    "titre": "Los niños Calmady",
+    "texte": "fue pintado en 1823 por Thomas Lawrence, quien decía que era una de las pocas obras de las que estaba realmente orgulloso. Sus grabados se vendieron en toda Gran Bretaña con un título sencillo: Naturaleza.",
+    "artiste": "Thomas Lawrence"
+   },
+   "it": {
+    "titre": "I bambini Calmady",
+    "texte": "fu dipinto nel 1823 da Thomas Lawrence, che diceva fosse una delle poche opere di cui andava davvero fiero. Le sue stampe si vendettero in tutta la Gran Bretagna con un titolo semplice: Natura.",
+    "artiste": "Thomas Lawrence"
+   },
+   "fr": {
+    "titre": "Les Enfants Calmady",
+    "texte": "a été peint en 1823 par Thomas Lawrence, qui disait que c'était l'une des rares œuvres dont il était vraiment fier. Ses gravures se sont vendues dans toute la Grande-Bretagne sous un titre tout simple : Nature.",
+    "artiste": "Thomas Lawrence"
+   },
+   "hu": {
+    "titre": "A Calmady gyerekek",
+    "texte": "Thomas Lawrence festette 1823-ban, és azt mondta, ez egyike azon kevés művének, amelyre igazán büszke. A róla készült metszeteket egész Nagy-Britanniában árulták egy egyszerű címmel: Természet.",
+    "artiste": "Thomas Lawrence"
+   },
+   "sr": {
+    "titre": "Deca Kalmadi",
+    "texte": "naslikao je 1823. Tomas Lorens, koji je govorio da je to jedno od retkih dela na koja je zaista ponosan. Grafike po njoj prodavale su se širom Britanije pod jednostavnim naslovom: Priroda.",
+    "artiste": "Tomas Lorens"
+   },
+   "hr": {
+    "titre": "Djeca Calmady",
+    "texte": "naslikao je 1823. Thomas Lawrence, koji je govorio da je to jedno od rijetkih djela na koja je zaista ponosan. Grafike prema njoj prodavale su se diljem Britanije pod jednostavnim naslovom: Priroda.",
+    "artiste": "Thomas Lawrence"
+   },
+   "lv": {
+    "titre": "Kalmedi bērni",
+    "texte": "1823. gadā gleznoja Tomass Lorenss, kurš teica, ka tas ir viens no retajiem darbiem, ar ko viņš patiešām lepojas. Tās gravīras pārdeva visā Lielbritānijā ar vienkāršu nosaukumu: Daba.",
+    "artiste": "Tomass Lorenss"
+   },
+   "ro": {
+    "titre": "Copiii Calmady",
+    "texte": "a fost pictat în 1823 de Thomas Lawrence, care spunea că e una dintre puținele lucrări de care era cu adevărat mândru. Gravurile după el s-au vândut în toată Marea Britanie sub un titlu simplu: Natura.",
+    "artiste": "Thomas Lawrence"
+   },
+   "pt-BR": {
+    "titre": "As crianças Calmady",
+    "texte": "foi pintado em 1823 por Thomas Lawrence, que dizia ser uma das poucas obras de que tinha real orgulho. Suas gravuras foram vendidas em toda a Grã-Bretanha com um título simples: Natureza.",
+    "artiste": "Thomas Lawrence"
+   },
+   "cs": {
+    "titre": "Děti Calmadyovy",
+    "texte": "namaloval v roce 1823 Thomas Lawrence, který říkal, že je to jedno z mála děl, na která je opravdu hrdý. Rytiny podle něj se prodávaly po celé Británii pod prostým názvem: Příroda.",
+    "artiste": "Thomas Lawrence"
+   },
+   "de": {
+    "titre": "Die Calmady-Kinder",
+    "texte": "wurde 1823 von Thomas Lawrence gemalt, der sagte, es sei eines der wenigen Werke, auf die er wirklich stolz sei. Drucke davon wurden in ganz Großbritannien unter einem schlichten Titel verkauft: Natur.",
+    "artiste": "Thomas Lawrence"
+   },
+   "tr": {
+    "titre": "Calmady Çocukları",
+    "texte": "1823'te Thomas Lawrence tarafından yapıldı; Lawrence bunun gerçekten gurur duyduğu az sayıdaki eserinden biri olduğunu söylerdi. Baskıları tüm Britanya'da basit bir adla satıldı: Doğa.",
     "artiste": "Thomas Lawrence"
    }
   },
@@ -79,6 +209,71 @@
     "titre": "Two Children Teasing a Cat",
     "texte": "was painted in Bologna in the late 1580s, a rare painting, for its time, of ordinary children at play. I only noticed the crayfish about to pinch the cat because of Artura, which zooms into the details you'd miss.",
     "artiste": "Annibale Carracci"
+   },
+   "el": {
+    "titre": "Δύο παιδιά πειράζουν μια γάτα",
+    "texte": "ζωγραφίστηκε στη Μπολόνια στα τέλη της δεκαετίας του 1580, ένας σπάνιος για την εποχή του πίνακας με απλά παιδιά που παίζουν. Πρόσεξα την καραβίδα που πάει να τσιμπήσει τη γάτα μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Ανίμπαλε Καράτσι"
+   },
+   "es-419": {
+    "titre": "Dos niños molestando a un gato",
+    "texte": "fue pintado en Bolonia a finales de la década de 1580, una pintura rara para su época: niños comunes jugando. Solo noté el cangrejo de río a punto de pellizcar al gato gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Annibale Carracci"
+   },
+   "it": {
+    "titre": "Due bambini che stuzzicano un gatto",
+    "texte": "fu dipinto a Bologna alla fine degli anni 1580, un quadro raro per l'epoca: bambini qualunque che giocano. Ho notato il gambero che sta per pizzicare il gatto solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Annibale Carracci"
+   },
+   "fr": {
+    "titre": "Deux enfants taquinant un chat",
+    "texte": "a été peint à Bologne à la fin des années 1580, un tableau rare pour l'époque : de simples enfants en train de jouer. Je n'ai remarqué l'écrevisse prête à pincer le chat que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Annibale Carracci"
+   },
+   "hu": {
+    "titre": "Két gyerek egy macskát ugrat",
+    "texte": "Bolognában készült az 1580-as évek végén, a maga korában ritka kép hétköznapi, játszó gyerekekről. A macskát csípni készülő rákot csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Annibale Carracci"
+   },
+   "sr": {
+    "titre": "Dvoje dece zadirkuje mačku",
+    "texte": "naslikana je u Bolonji krajem 1580-ih, retka slika za to doba: obična deca u igri. Raka koji samo što nije uštinuo mačku primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Anibale Karači"
+   },
+   "hr": {
+    "titre": "Dvoje djece zadirkuje mačku",
+    "texte": "naslikana je u Bologni krajem 1580-ih, rijetka slika za to doba: obična djeca u igri. Raka koji samo što nije uštipnuo mačku primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Annibale Carracci"
+   },
+   "lv": {
+    "titre": "Divi bērni ķircina kaķi",
+    "texte": "gleznota Boloņā 1580. gadu beigās, tam laikam reta glezna ar parastiem bērniem rotaļās. Vēzi, kas tūlīt iekniebs kaķim, pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Annibale Karači"
+   },
+   "ro": {
+    "titre": "Doi copii care tachinează o pisică",
+    "texte": "a fost pictat la Bologna la sfârșitul anilor 1580, un tablou rar pentru vremea lui: copii obișnuiți care se joacă. Am observat racul gata să ciupească pisica doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Annibale Carracci"
+   },
+   "pt-BR": {
+    "titre": "Duas crianças provocando um gato",
+    "texte": "foi pintado em Bolonha no fim da década de 1580, uma pintura rara para a época: crianças comuns brincando. Só notei o lagostim prestes a beliscar o gato graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Annibale Carracci"
+   },
+   "cs": {
+    "titre": "Dvě děti škádlí kočku",
+    "texte": "vznikl v Bologni koncem 80. let 16. století, na svou dobu vzácný obraz obyčejných dětí při hře. Raka, který se chystá štípnout kočku, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Annibale Carracci"
+   },
+   "de": {
+    "titre": "Zwei Kinder necken eine Katze",
+    "texte": "wurde Ende der 1580er-Jahre in Bologna gemalt, für seine Zeit ein seltenes Bild ganz gewöhnlicher Kinder beim Spielen. Den Krebs, der gleich die Katze zwickt, habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Annibale Carracci"
+   },
+   "tr": {
+    "titre": "Bir Kediyi Kızdıran İki Çocuk",
+    "texte": "1580'lerin sonunda Bologna'da yapıldı; kendi dönemi için nadir bir resim: oyun oynayan sıradan çocuklar. Kediyi çimdiklemek üzere olan kereviti ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Annibale Carracci"
    }
   },
   {
@@ -88,6 +283,71 @@
     "titre": "Haystacks: Autumn",
     "texte": "was part of the four seasons Millet painted for a collector in the 1870s. He died in 1875, before he could finish the series.",
     "artiste": "Jean-François Millet"
+   },
+   "el": {
+    "titre": "Θημωνιές: Φθινόπωρο",
+    "texte": "ήταν μέρος των τεσσάρων εποχών που ζωγράφισε ο Μιγιέ για έναν συλλέκτη τη δεκαετία του 1870. Πέθανε το 1875, πριν προλάβει να τελειώσει τη σειρά.",
+    "artiste": "Ζαν-Φρανσουά Μιγιέ"
+   },
+   "es-419": {
+    "titre": "Almiares: otoño",
+    "texte": "formaba parte de las cuatro estaciones que Millet pintó para un coleccionista en la década de 1870. Murió en 1875, antes de poder terminar la serie.",
+    "artiste": "Jean-François Millet"
+   },
+   "it": {
+    "titre": "Covoni: autunno",
+    "texte": "faceva parte delle quattro stagioni che Millet dipinse per un collezionista negli anni 1870. Morì nel 1875, prima di poter finire la serie.",
+    "artiste": "Jean-François Millet"
+   },
+   "fr": {
+    "titre": "Meules : automne",
+    "texte": "faisait partie des quatre saisons que Millet a peintes pour un collectionneur dans les années 1870. Il est mort en 1875, avant d'avoir pu finir la série.",
+    "artiste": "Jean-François Millet"
+   },
+   "hu": {
+    "titre": "Szénakazlak: ősz",
+    "texte": "annak a négy évszaknak a része volt, amelyet Millet egy gyűjtőnek festett az 1870-es években. 1875-ben meghalt, mielőtt befejezhette volna a sorozatot.",
+    "artiste": "Jean-François Millet"
+   },
+   "sr": {
+    "titre": "Plastovi sena: jesen",
+    "texte": "bila je deo četiri godišnja doba koja je Mile naslikao za jednog kolekcionara 1870-ih. Umro je 1875, pre nego što je stigao da završi seriju.",
+    "artiste": "Žan-Fransoa Mile"
+   },
+   "hr": {
+    "titre": "Plastovi sijena: jesen",
+    "texte": "bila je dio četiriju godišnjih doba koja je Millet naslikao za jednog kolekcionara 1870-ih. Umro je 1875., prije nego što je stigao dovršiti seriju.",
+    "artiste": "Jean-François Millet"
+   },
+   "lv": {
+    "titre": "Siena kaudzes: rudens",
+    "texte": "bija daļa no četriem gadalaikiem, ko Milē gleznoja kādam kolekcionāram 1870. gados. Viņš nomira 1875. gadā, pirms paspēja pabeigt sēriju.",
+    "artiste": "Žans Fransuā Milē"
+   },
+   "ro": {
+    "titre": "Căpițe: toamna",
+    "texte": "făcea parte din cele patru anotimpuri pictate de Millet pentru un colecționar în anii 1870. A murit în 1875, înainte să poată termina seria.",
+    "artiste": "Jean-François Millet"
+   },
+   "pt-BR": {
+    "titre": "Medas de feno: outono",
+    "texte": "fazia parte das quatro estações que Millet pintou para um colecionador nos anos 1870. Ele morreu em 1875, antes de terminar a série.",
+    "artiste": "Jean-François Millet"
+   },
+   "cs": {
+    "titre": "Stohy: podzim",
+    "texte": "patřil ke čtyřem ročním obdobím, která Millet maloval pro sběratele v 70. letech 19. století. Zemřel v roce 1875, dřív než stihl sérii dokončit.",
+    "artiste": "Jean-François Millet"
+   },
+   "de": {
+    "titre": "Heuschober: Herbst",
+    "texte": "gehörte zu den vier Jahreszeiten, die Millet in den 1870er-Jahren für einen Sammler malte. Er starb 1875, bevor er die Serie vollenden konnte.",
+    "artiste": "Jean-François Millet"
+   },
+   "tr": {
+    "titre": "Saman Yığınları: Sonbahar",
+    "texte": "Millet'nin 1870'lerde bir koleksiyoncu için yaptığı dört mevsim serisinin parçasıydı. Millet 1875'te, seriyi bitiremeden öldü.",
+    "artiste": "Jean-François Millet"
    }
   },
   {
@@ -96,6 +356,71 @@
    "en": {
     "titre": "First Steps, after Millet",
     "texte": "was painted in 1890 at the asylum in Saint-Rémy, from a photo of a Millet drawing sent by Theo. Theo's son had just been born, and Vincent was his namesake.",
+    "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Πρώτα βήματα, κατά τον Μιγιέ",
+    "texte": "ζωγραφίστηκε το 1890 στο άσυλο του Σεν-Ρεμί, από μια φωτογραφία ενός σχεδίου του Μιγιέ που του έστειλε ο Τεό. Ο γιος του Τεό μόλις είχε γεννηθεί και πήρε το όνομα του Βίνσεντ.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "es-419": {
+    "titre": "Primeros pasos, según Millet",
+    "texte": "fue pintado en 1890 en el asilo de Saint-Rémy, a partir de una foto de un dibujo de Millet que le envió Theo. El hijo de Theo acababa de nacer y llevaba el nombre de Vincent.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "Primi passi, da Millet",
+    "texte": "fu dipinto nel 1890 nel manicomio di Saint-Rémy, da una foto di un disegno di Millet mandata da Theo. Il figlio di Theo era appena nato e portava il nome di Vincent.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "Premiers pas, d'après Millet",
+    "texte": "a été peint en 1890 à l'asile de Saint-Rémy, d'après une photo d'un dessin de Millet envoyée par Theo. Le fils de Theo venait de naître et portait le prénom de Vincent.",
+    "artiste": "Vincent van Gogh"
+   },
+   "hu": {
+    "titre": "Első lépések, Millet nyomán",
+    "texte": "1890-ben készült a Saint-Rémy-i menhelyen, egy Millet-rajz fényképe alapján, amelyet Theo küldött. Theo fia akkor született, és Vincent nevét kapta.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "Prvi koraci, po Mileu",
+    "texte": "naslikana je 1890. u azilu u Sen Remiju, prema fotografiji Mileovog crteža koju mu je poslao Teo. Teov sin se upravo rodio i dobio je Vinsentovo ime.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "Prvi koraci, prema Milletu",
+    "texte": "naslikana je 1890. u azilu u Saint-Rémyju, prema fotografiji Milletova crteža koju mu je poslao Theo. Theov se sin upravo rodio i dobio je Vincentovo ime.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "Pirmie soļi, pēc Milē",
+    "texte": "gleznota 1890. gadā Senremī patversmē pēc Milē zīmējuma fotogrāfijas, ko atsūtīja Teo. Teo dēls tikko bija piedzimis, un viņu nosauca Vinsenta vārdā.",
+    "artiste": "Vinsents van Gogs"
+   },
+   "ro": {
+    "titre": "Primii pași, după Millet",
+    "texte": "a fost pictat în 1890 la azilul din Saint-Rémy, după o fotografie a unui desen de Millet trimisă de Theo. Fiul lui Theo tocmai se născuse și primise numele lui Vincent.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "Primeiros passos, segundo Millet",
+    "texte": "foi pintado em 1890 no asilo de Saint-Rémy, a partir de uma foto de um desenho de Millet enviada por Theo. O filho de Theo tinha acabado de nascer e recebeu o nome de Vincent.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "První krůčky, podle Milleta",
+    "texte": "vznikl v roce 1890 v ústavu v Saint-Rémy podle fotografie Milletovy kresby, kterou poslal Theo. Theovi se právě narodil syn a dostal Vincentovo jméno.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "Erste Schritte, nach Millet",
+    "texte": "wurde 1890 in der Anstalt von Saint-Rémy gemalt, nach einem Foto einer Zeichnung von Millet, das Theo geschickt hatte. Theos Sohn war gerade geboren und trug Vincents Namen.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "İlk Adımlar, Millet'den Sonra",
+    "texte": "1890'da Saint-Rémy'deki akıl hastanesinde, Theo'nun gönderdiği bir Millet çiziminin fotoğrafından yapıldı. Theo'nun oğlu yeni doğmuştu ve Vincent'ın adını almıştı.",
     "artiste": "Vincent van Gogh"
    }
   }

@@ -17,7 +17,8 @@
   "pl": "Umiejętności 10/10, których będziesz żałować, że się nie nauczyłeś",
   "sk": "Zručnosti 10/10, ktoré budeš ľutovať, že si sa nenaučil",
   "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš",
-  "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis"
+  "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis",
+  "fi": "10/10-taidot, joita kadut, jos et opi niitä"
  },
  "legendes": {
   "fr": "Compétences 10/10 que tu regretteras de ne pas avoir apprises #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -35,7 +36,8 @@
   "pl": "Umiejętności 10/10, których będziesz żałować, że się nie nauczyłeś #uczsięnatiktoku #rozwójosobisty #umiejętności",
   "sk": "Zručnosti 10/10, ktoré budeš ľutovať, že si sa nenaučil #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš #učinatiktoku #osobnirazvoj #vještine",
-  "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis #mācītiestiktokā #pašattīstība #prasmes",
+  "fi": "10/10-taidot, joita kadut, jos et opi niitä #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -394,6 +396,28 @@
      {
       "t": "NEAPGUVIS",
       "cap": 120
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "JOITA",
+      "cap": 110
+     },
+     {
+      "t": "KADUT",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "JOS ET OPI NIITÄ",
+      "cap": 93
      }
     ]
    }
@@ -767,6 +791,29 @@
     "sous": [
      "≈ 30 stundas mācību"
     ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "AJAMAAN AUTOA",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3jDJ9ihZHKo",
+     "titre": "Antin Autokoulu - Liikkeellelähtö autolla",
+     "chaine": "Antin Autokoulu",
+     "vues": "130 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "2:57",
+     "avatar": "https://yt3.ggpht.com/J7oJOlIsKGND9Bfhb0we9R4WuDvk3oODDUAm2kSzd4r48Z5--dvDnrQLKfksk0xmTKuIAa9qbQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1138,6 +1185,29 @@
     "sous": [
      "≈ 6 mēneši mācību"
     ]
+   },
+   "fi": {
+    "titre": [
+     "PUHU",
+     [
+      {
+       "t": "TOISTA KIELTÄ",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yJLZ6jvxrHI",
+     "titre": "5 VINKKIÄ KIELTEN OPISKELUUN",
+     "chaine": "anskutintti",
+     "vues": "54 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kiGIuOzwACzwswXCAYOo-6OsQwrPsiPdLBVFqLHuRS4qM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 kuukautta opetteluun"
+    ]
    }
   },
   {
@@ -1477,6 +1547,27 @@
     },
     "sous": [
      "5 min dienā"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "AJOISSA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -1849,6 +1940,29 @@
     "sous": [
      "1 stunda mācību"
     ]
+   },
+   "fi": {
+    "titre": [
+     "SÄÄSTÄ",
+     [
+      {
+       "t": "JOKA KUUKAUSI",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mC42Q4RDej0",
+     "titre": "Miten säästää rahaa vuonna 2026? (Aloita helposti!)",
+     "chaine": "Mihin Sitä Säästäis?",
+     "vues": "8,9 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "16:28",
+     "avatar": "https://yt3.ggpht.com/CLHLmyNXujsUOSRCISy49vGBKlZ7R2M0fMOEbP_jbcuaszw3m6hwwXvysol8aEsKogKqyCHr-eM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -2220,6 +2334,29 @@
     "sous": [
      "2-3 stundas mācību"
     ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "TANSSIMAAN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JdVz0zgZ0UA",
+     "titre": "Lavatanssin alkeet",
+     "chaine": "Komiat Official",
+     "vues": "134 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nk2EblOjBcVZFv9f7MBuwQqSWFd_7BFIHhx2R0kXPi4fc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -2590,6 +2727,29 @@
     },
     "sous": [
      "20 min dienā"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LUE",
+     [
+      {
+       "t": "ENEMMÄN KIRJOJA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pHKQrWI9NL4",
+     "titre": "Näin luet enemmän kirjoja | VINKIT",
+     "chaine": "Bibbidi Bobbidi Book",
+     "vues": "2,2 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "12:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m1qI4lCfiKmkTGtZPjAf3osOj9bEf3FhK9f7sq4qTwew=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min päivässä"
     ]
    }
   }

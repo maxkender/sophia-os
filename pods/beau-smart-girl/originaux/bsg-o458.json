@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o458",
+  "type_bleo": "full_test",
+  "titre": "les choses que je fais pour garder mon cerveau curieux à 25 ans #curiosite #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Sans promesse santé. Angle : la fille cultivée. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "texte_overlay": "les choses que je fais\npour garder mon esprit curieux à 25 ans",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "e96ff2e7"
+    },
+    {
+      "position": 2,
+      "texte_overlay": "1. apprendre une chose difficile\n\nune langue, un instrument.\nlentement, mais sûrement.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "59ad6529"
+    },
+    {
+      "position": 3,
+      "texte_overlay": "2. changer de chemin\n\nune autre rue,\nun autre café.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "359fa809"
+    },
+    {
+      "position": 4,
+      "texte_overlay": "3. parler à des gens différents\n\nd'autres âges,\nd'autres métiers.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "fb0a4ef1"
+    },
+    {
+      "position": 5,
+      "texte_overlay": "4. lire hors de ma zone\n\nun livre de sciences,\nun livre d'histoire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "6f7aea92"
+    },
+    {
+      "position": 6,
+      "media_id": "d4c18d18",
+      "texte_overlay": "5. apprendre chaque matin\n\navant, j'avais l'impression de stagner.\nmaintenant, j'apprends un truc sur le monde chaque matin. et j'apprends quelque chose tous les jours.",
+      "texte_sophia": "5. apprendre chaque matin\n\navant, j'avais l'impression de stagner.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et j'apprends quelque chose tous les jours.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "tu fais quoi pour rester curieuse ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "f72542d9"
+    }
+  ]
+}

@@ -68,11 +68,11 @@ export interface LigneVendredi {
 export async function lireVendredi(lundi: string): Promise<LigneVendredi[]> {
   // 04/12 : l'API rend au plus 1000 lignes par appel : on lit par pages (l'ordre de vendredi_liste est fixe).
   const lignes: LigneVendredi[] = [];
-  for (let de = 0; ; de += 1000) {
-    const { data, error } = await supabase.rpc("vendredi_liste", { p_lundi: lundi }).range(de, de + 999);
+  for (let de = 0; ; de += 500) {
+    const { data, error } = await supabase.rpc("vendredi_liste", { p_lundi: lundi }).range(de, de + 499);
     if (error) throw error;
     lignes.push(...((data ?? []) as LigneVendredi[]));
-    if ((data ?? []).length < 1000) break;
+    if ((data ?? []).length < 500) break;
   }
   return lignes;
 }

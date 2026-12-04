@@ -114,6 +114,50 @@ export async function falQueueAwaitJson(
   }
 }
 
+/**
+ * Un seul coup d'œil à une requête Fal en file, sans attendre : pour les
+ * travaux suivis par la page (montage vidéo, 0947), qui repassent tant que ce
+ * n'est pas fini plutôt que de tenir une fonction ouverte.
+ */
+export async function falQueueEtat(
+  modelId: string,
+  queued: Record<string, unknown>,
+): Promise<{ statut: string; resultat: Record<string, unknown> | null; erreur: string | null }> {
+  const key = falKey();
+  if (!key) throw new Error("FAL_KEY manquant");
+  const queueBase = `https://queue.fal.run/${modelId}`;
+  const requestId = queued.request_id as string | undefined;
+  const statusUrl =
+    (queued.status_url as string | undefined) ??
+    (requestId ? `${queueBase}/requests/${requestId}/status` : null);
+  const resultUrl =
+    (queued.response_url as string | undefined) ??
+    (requestId ? `${queueBase}/requests/${requestId}` : null);
+  if (!statusUrl || !resultUrl) {
+    throw new Error(`Fal ${modelId}: queue invalide ${JSON.stringify(queued).slice(0, 200)}`);
+  }
+  const st = await fetch(`${statusUrl}?logs=0`, { headers: falAuthHeaders(key) });
+  if (!st.ok) {
+    throw new Error(`Fal ${modelId} status ${st.status}: ${(await st.text()).slice(0, 250)}`);
+  }
+  const body = await st.json();
+  const statut = String(body.status ?? "");
+  if (statut === "FAILED" || statut === "CANCELLED") {
+    return { statut, resultat: null, erreur: JSON.stringify(body.error ?? body).slice(0, 300) };
+  }
+  if (statut !== "COMPLETED") return { statut, resultat: null, erreur: null };
+  const res = await fetch(resultUrl, { headers: falAuthHeaders(key) });
+  const texte = await res.text();
+  if (!res.ok) {
+    return { statut: "FAILED", resultat: null, erreur: `result ${res.status}: ${texte.slice(0, 250)}` };
+  }
+  try {
+    return { statut, resultat: JSON.parse(texte) as Record<string, unknown>, erreur: null };
+  } catch {
+    return { statut: "FAILED", resultat: null, erreur: `JSON invalide ${texte.slice(0, 200)}` };
+  }
+}
+
 export async function falDownloadBytes(
   url: string,
   onProgress?: FalQueueProgress,

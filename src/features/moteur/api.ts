@@ -6833,6 +6833,8 @@ export async function creerLabel(
     genre?: "homme" | "femme";
     /** @deprecated Ignoré : les applications d'un label vivent dans `label_applications`. */
     application_id?: string | null;
+    /** 0947 : un label vidéo (« fond + texte »). Envoyé seulement s'il vaut `video`. */
+    format?: "slideshow" | "video";
   },
 ): Promise<Label> {
   const base = slugify(nom);
@@ -6849,6 +6851,7 @@ export async function creerLabel(
         slug,
         couleur: couleur ?? null,
         genre,
+        ...(opts?.format === "video" ? { format: "video" } : {}),
       })
       .select()
       .single();

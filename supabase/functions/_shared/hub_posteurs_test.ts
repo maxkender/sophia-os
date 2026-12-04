@@ -8,6 +8,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
+  canalPaieRecrue,
   applicationsDemandees,
   carteDesZones,
   codePays,
@@ -273,4 +274,11 @@ Deno.test("« À recruter » du samedi : la HM du pays, même si sa langue n'est
     const attendu = a.ok || a.raison === "langue_non_geree" ? a.hm.id : null;
     assertEquals(hmDuPays(code, HMS), attendu, code);
   }
+});
+
+Deno.test("03/12 : un nouveau posteur du site est payé par Mellow, sauf aux États-Unis (Ruul)", () => {
+  assertEquals(canalPaieRecrue("US"), "ruul");
+  assertEquals(canalPaieRecrue("FR"), "mellow");
+  assertEquals(canalPaieRecrue("HU"), "mellow");
+  assertEquals(canalPaieRecrue(null), "mellow");
 });

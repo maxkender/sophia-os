@@ -1,0 +1,826 @@
+{
+  "id": "hl-033",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8cca80be-09fb-4e52-a2c7-49a9beb6b41d",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G1 de hl-002 (« How to text like a man not a boy. », titre mot pour mot ; passages el 36,1 k (r 30,85), es 1,3 k). Même gabarit « Instead of: / Say: », autres situations, autre tableau, autre cta. Carte Artura (3) : « Text her something worth reading. », David, Antoine Laurent Lavoisier and Marie Anne Lavoisier (The Met 436106), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Marie Anne Lavoisier a dessiné les planches du traité de chimie de son mari ; elle prenait des leçons de dessin avec David. Routine du 03/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/david-lavoisier.jpg": {
+      "musee": "The Met",
+      "id": "436106",
+      "titre": "Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836)",
+      "artiste": "Jacques Louis David",
+      "date": "1788",
+      "url": "https://www.metmuseum.org/art/collection/search/436106"
+    }
+  },
+  "titre": {
+    "en": "How to text like a man not a boy.",
+    "el": "Πώς να στέλνεις μηνύματα σαν άντρας, όχι σαν αγόρι.",
+    "es-419": "Cómo escribirle como un hombre, no como un niño.",
+    "it": "Come scriverle da uomo, non da ragazzino.",
+    "hu": "Így írj neki: mint egy férfi, ne mint egy kisfiú.",
+    "sr": "Kako da joj pišeš kao muškarac, a ne kao dečak.",
+    "pt-BR": "Como mandar mensagem como homem, não como garoto.",
+    "ro": "Cum să scrii ca un bărbat, nu ca un băiat.",
+    "de": "Wie du wie ein Mann textest, nicht wie ein Junge.",
+    "tr": "Çocuk gibi değil, erkek gibi nasıl mesaj atarsın.",
+    "lv": "Kā rakstīt kā vīrietis, nevis kā puika.",
+    "cs": "Jak psát jako chlap, ne jako kluk.",
+    "sk": "Ako písať ako chlap, nie ako chlapec.",
+    "es": "Cómo escribirle como un hombre, no como un niño."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #texting ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO TEXT LIKE\nA MAN NOT A BOY."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΣΤΕΛΝΕΙΣ\nΜΗΝΥΜΑΤΑ\nΣΑΝ ΑΝΤΡΑΣ,\nΟΧΙ ΣΑΝ ΑΓΟΡΙ."
+      },
+      "es-419": {
+        "titre": "CÓMO ESCRIBIRLE\nCOMO UN HOMBRE,\nNO COMO UN NIÑO."
+      },
+      "it": {
+        "titre": "COME SCRIVERLE\nDA UOMO,\nNON DA RAGAZZINO."
+      },
+      "hu": {
+        "titre": "ÍGY ÍRJ NEKI:\nMINT EGY FÉRFI,\nNE MINT EGY KISFIÚ."
+      },
+      "sr": {
+        "titre": "KAKO DA JOJ PIŠEŠ\nKAO MUŠKARAC,\nA NE KAO DEČAK."
+      },
+      "pt-BR": {
+        "titre": "COMO MANDAR\nMENSAGEM COMO\nHOMEM, NÃO\nCOMO GAROTO."
+      },
+      "ro": {
+        "titre": "CUM SĂ SCRII\nCA UN BĂRBAT,\nNU CA UN BĂIAT."
+      },
+      "de": {
+        "titre": "WIE DU WIE\nEIN MANN TEXTEST,\nNICHT WIE\nEIN JUNGE."
+      },
+      "tr": {
+        "titre": "ÇOCUK GİBİ DEĞİL,\nERKEK GİBİ\nNASIL MESAJ\nATARSIN."
+      },
+      "lv": {
+        "titre": "KĀ RAKSTĪT\nKĀ VĪRIETIS,\nNEVIS KĀ PUIKA."
+      },
+      "cs": {
+        "titre": "JAK PSÁT\nJAKO CHLAP,\nNE JAKO KLUK."
+      },
+      "sk": {
+        "titre": "AKO PÍSAŤ\nAKO CHLAP,\nNIE AKO CHLAPEC."
+      },
+      "es": {
+        "titre": "CÓMO ESCRIBIRLE\nCOMO UN HOMBRE,\nNO COMO UN NIÑO."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she sends a long message.",
+        "paragraphes": [
+          "**Instead of:**\n“lol”",
+          "**Say:**\n“Wait, your sister did what?\nTell me everything.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν σου στέλνει μεγάλο μήνυμα.",
+        "paragraphes": [
+          "**Αντί για:**\n«χαχα»",
+          "**Πες:**\n«Στάσου, η αδερφή σου έκανε τι; Πες μου τα όλα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando te manda un mensaje largo.",
+        "paragraphes": [
+          "**En vez de:**\n“jaja”",
+          "**Dile:**\n“Espera, ¿tu hermana hizo qué? Cuéntamelo todo.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando ti manda un messaggio lungo.",
+        "paragraphes": [
+          "**Invece di:**\n“ahah”",
+          "**Scrivi:**\n“Aspetta, tua sorella ha fatto cosa? Raccontami tutto.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha hosszú üzenetet küld.",
+        "paragraphes": [
+          "**Ne ezt:**\n„haha”",
+          "**Hanem ezt:**\n„Várj, a húgod mit csinált? Mesélj el mindent.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad ti pošalje dugu poruku.",
+        "paragraphes": [
+          "**Umesto:**\n„haha”",
+          "**Napiši:**\n„Čekaj, tvoja sestra je uradila šta? Pričaj mi sve.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela manda mensagem longa.",
+        "paragraphes": [
+          "**Em vez de:**\n“kkk”",
+          "**Mande:**\n“Pera, sua irmã fez o quê? Me conta tudo.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când îți trimite un mesaj lung.",
+        "paragraphes": [
+          "**În loc de:**\n„haha”",
+          "**Scrie:**\n„Stai, sora ta a făcut ce? Povestește-mi tot.”"
+        ]
+      },
+      "de": {
+        "titre": "Bei einer langen Nachricht.",
+        "paragraphes": [
+          "**Statt:**\n„haha“",
+          "**Schreib:**\n„Moment, deine Schwester hat was gemacht? Erzähl mir alles.“"
+        ]
+      },
+      "tr": {
+        "titre": "Sana uzun bir mesaj attığında.",
+        "paragraphes": [
+          "**Yazma:**\n“haha”",
+          "**Yaz:**\n“Dur, kız kardeşin ne yaptı? Her şeyi anlat.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa atsūta garu ziņu.",
+        "paragraphes": [
+          "**Nevis:**\n„haha”",
+          "**Raksti:**\n„Pagaidi, tava māsa izdarīja ko? Stāsti visu.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když ti pošle dlouhou zprávu.",
+        "paragraphes": [
+          "**Místo:**\n„haha“",
+          "**Napiš:**\n„Počkej, tvoje ségra udělala co? Povídej.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď ti pošle dlhú správu.",
+        "paragraphes": [
+          "**Namiesto:**\n„haha“",
+          "**Napíš:**\n„Počkaj, tvoja sestra urobila čo? Rozprávaj.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando te manda un mensaje largo.",
+        "paragraphes": [
+          "**En vez de:**\n“jaja”",
+          "**Dile:**\n“Espera, ¿tu hermana hizo qué? Cuéntamelo todo.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When you're running late.",
+        "paragraphes": [
+          "**Instead of:**\n“omw” (you're not)",
+          "**Say:**\n“Running 10 minutes late.\nSorry, coffee's on me.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν αργείς.",
+        "paragraphes": [
+          "**Αντί για:**\n«έρχομαι» (δεν έρχεσαι)",
+          "**Πες:**\n«Αργώ 10 λεπτά. Συγγνώμη, ο καφές κερνάω εγώ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando vas tarde.",
+        "paragraphes": [
+          "**En vez de:**\n“ya voy” (no es cierto)",
+          "**Dile:**\n“Llego 10 minutos tarde. Perdón, el café lo invito yo.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando sei in ritardo.",
+        "paragraphes": [
+          "**Invece di:**\n“arrivo” (non è vero)",
+          "**Scrivi:**\n“Faccio 10 minuti di ritardo. Scusa, il caffè lo offro io.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha késésben vagy.",
+        "paragraphes": [
+          "**Ne ezt:**\n„mindjárt ott vagyok” (nem)",
+          "**Hanem ezt:**\n„10 percet késem. Bocsi, a kávét én fizetem.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kasniš.",
+        "paragraphes": [
+          "**Umesto:**\n„stižem” (ne stižeš)",
+          "**Napiši:**\n„Kasnim 10 minuta. Izvini, kafa je na meni.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando você está atrasado.",
+        "paragraphes": [
+          "**Em vez de:**\n“tô chegando” (não tá)",
+          "**Mande:**\n“Vou atrasar 10 minutos. Desculpa, o café é por minha conta.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când întârzii.",
+        "paragraphes": [
+          "**În loc de:**\n„ajung acum” (nu ajungi)",
+          "**Scrie:**\n„Întârzii 10 minute. Scuze, cafeaua e din partea mea.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn du zu spät bist.",
+        "paragraphes": [
+          "**Statt:**\n„bin unterwegs“ (bist du nicht)",
+          "**Schreib:**\n„Ich bin 10 Minuten später da. Sorry, der Kaffee geht auf mich.“"
+        ]
+      },
+      "tr": {
+        "titre": "Geç kaldığında.",
+        "paragraphes": [
+          "**Yazma:**\n“yoldayım” (değilsin)",
+          "**Yaz:**\n“10 dakika gecikeceğim. Kusura bakma, kahveler benden.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad kavējies.",
+        "paragraphes": [
+          "**Nevis:**\n„esmu ceļā” (neesi)",
+          "**Raksti:**\n„Kavēšos 10 minūtes. Piedod, kafija uz mana rēķina.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když máš zpoždění.",
+        "paragraphes": [
+          "**Místo:**\n„jsem na cestě“ (nejsi)",
+          "**Napiš:**\n„Mám 10 minut zpoždění. Promiň, kafe platím já.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď meškáš.",
+        "paragraphes": [
+          "**Namiesto:**\n„som na ceste“ (nie si)",
+          "**Napíš:**\n„Meškám 10 minút. Prepáč, kávu platím ja.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando vas tarde.",
+        "paragraphes": [
+          "**En vez de:**\n“ya voy” (no es cierto)",
+          "**Dile:**\n“Llego 10 minutos tarde. Perdona, el café lo pago yo.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/david-lavoisier.jpg",
+      "en": {
+        "titre": "Text her something worth reading.",
+        "avant": [
+          "**Instead of:** “hey”",
+          "**Say:** “Saw a portrait of a famous\nchemist. His wife drew every\nillustration in his book.”"
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Στείλε της κάτι που αξίζει να διαβάσει.",
+        "avant": [
+          "**Αντί για:** «γεια»",
+          "**Πες:** «Είδα το πορτρέτο ενός διάσημου χημικού. Η γυναίκα του σχεδίασε όλες τις εικόνες του βιβλίου του.»"
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Escríbele algo que valga la pena leer.",
+        "avant": [
+          "**En vez de:** “hola”",
+          "**Dile:** “Vi el retrato de un químico famoso. Su esposa dibujó todas las ilustraciones de su libro.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Scrivile qualcosa che merita.",
+        "avant": [
+          "**Invece di:** “ciao”",
+          "**Scrivi:** “Ho visto il ritratto di un chimico famoso. Sua moglie disegnò tutte le illustrazioni del suo libro.”"
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Írj neki olyat, amit érdemes elolvasni.",
+        "avant": [
+          "**Ne ezt:** „szia”",
+          "**Hanem ezt:** „Láttam egy híres kémikus portréját. A felesége rajzolta a könyve összes illusztrációját.”"
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Napiši joj nešto vredno čitanja.",
+        "avant": [
+          "**Umesto:** „ćao”",
+          "**Napiši:** „Video sam portret poznatog hemičara. Njegova žena je nacrtala sve ilustracije u njegovoj knjizi.”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mande algo que valha a leitura.",
+        "avant": [
+          "**Em vez de:** “oi”",
+          "**Mande:** “Vi o retrato de um químico famoso. A esposa dele desenhou todas as ilustrações do livro dele.”"
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "ro": {
+        "titre": "Scrie-i ceva ce merită citit.",
+        "avant": [
+          "**În loc de:** „hei”",
+          "**Scrie:** „Am văzut portretul unui chimist celebru. Soția lui a desenat toate ilustrațiile din cartea lui.”"
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
+      },
+      "de": {
+        "titre": "Schreib ihr etwas Lesenswertes.",
+        "avant": [
+          "**Statt:** „hey“",
+          "**Schreib:** „Sah das Porträt eines Chemikers. Seine Frau zeichnete alle Bilder seines Buches.“"
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "tr": {
+        "titre": "Ona okumaya değer bir şey yaz.",
+        "avant": [
+          "**Yazma:** “selam”",
+          "**Yaz:** “Bir kimyagerin portresini gördüm. Kitabının çizimlerini karısı yapmış.”"
+        ],
+        "apres": [
+          "Sanat hakkında hiçbir şey bilmiyordum. Artura bunu her gün bir tabloyla çözdü."
+        ]
+      },
+      "lv": {
+        "titre": "Uzraksti kaut ko lasīšanas vērtu.",
+        "avant": [
+          "**Nevis:** „čau”",
+          "**Raksti:** „Redzēju ķīmiķa portretu. Ilustrācijas viņa grāmatai zīmēja sieva.”"
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "cs": {
+        "titre": "Napiš jí něco, co stojí za to.",
+        "avant": [
+          "**Místo:** „ahoj“",
+          "**Napiš:** „Viděl jsem portrét chemika. Obrázky do jeho knihy kreslila jeho žena.“"
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "sk": {
+        "titre": "Napíš jej niečo, čo stojí za to.",
+        "avant": [
+          "**Namiesto:** „ahoj“",
+          "**Napíš:** „Videl som portrét chemika. Obrázky do jeho knihy kreslila jeho žena.“"
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Escríbele algo que valga la pena leer.",
+        "avant": [
+          "**En vez de:** “hola”",
+          "**Dile:** “He visto el retrato de un químico famoso. Su esposa dibujó todas las ilustraciones de su libro.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she cancels.",
+        "paragraphes": [
+          "**Instead of:**\n“Wow. Okay.”",
+          "**Say:**\n“No problem. Let's find\nanother day this week.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ακυρώνει.",
+        "paragraphes": [
+          "**Αντί για:**\n«Α. Οκ.»",
+          "**Πες:**\n«Κανένα πρόβλημα. Ας βρούμε άλλη μέρα μέσα στην εβδομάδα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando cancela.",
+        "paragraphes": [
+          "**En vez de:**\n“Guau. Ok.”",
+          "**Dile:**\n“No hay problema. Busquemos otro día esta semana.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando disdice.",
+        "paragraphes": [
+          "**Invece di:**\n“Wow. Ok.”",
+          "**Scrivi:**\n“Nessun problema. Troviamo un altro giorno questa settimana.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha lemondja.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Hű. Oké.”",
+          "**Hanem ezt:**\n„Semmi gond. Keressünk egy másik napot a héten.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad otkaže.",
+        "paragraphes": [
+          "**Umesto:**\n„Vau. Ok.”",
+          "**Napiši:**\n„Nema problema. Nađimo drugi dan ove nedelje.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela desmarca.",
+        "paragraphes": [
+          "**Em vez de:**\n“Nossa. Ok.”",
+          "**Mande:**\n“Sem problema. Vamos achar outro dia essa semana.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când anulează.",
+        "paragraphes": [
+          "**În loc de:**\n„Wow. Ok.”",
+          "**Scrie:**\n„Nicio problemă. Hai să găsim altă zi săptămâna asta.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie absagt.",
+        "paragraphes": [
+          "**Statt:**\n„Wow. Okay.“",
+          "**Schreib:**\n„Kein Problem. Lass uns diese Woche einen anderen Tag finden.“"
+        ]
+      },
+      "tr": {
+        "titre": "İptal ettiğinde.",
+        "paragraphes": [
+          "**Yazma:**\n“Vay. Tamam.”",
+          "**Yaz:**\n“Sorun değil. Bu hafta başka bir gün bulalım.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa atceļ.",
+        "paragraphes": [
+          "**Nevis:**\n„Vau. Labi.”",
+          "**Raksti:**\n„Nekas. Atradīsim citu dienu šonedēļ.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když to zruší.",
+        "paragraphes": [
+          "**Místo:**\n„Wow. Ok.“",
+          "**Napiš:**\n„V pohodě. Najdeme jiný den tenhle týden.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď to zruší.",
+        "paragraphes": [
+          "**Namiesto:**\n„Wow. Ok.“",
+          "**Napíš:**\n„V pohode. Nájdime iný deň tento týždeň.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando cancela.",
+        "paragraphes": [
+          "**En vez de:**\n“Guau. Ok.”",
+          "**Dile:**\n“No hay problema. Busquemos otro día esta semana.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Good morning texts.",
+        "paragraphes": [
+          "**Instead of:**\n“gm”",
+          "**Say:**\n“Good luck with the interview.\nYou've got this.”"
+        ]
+      },
+      "el": {
+        "titre": "Τα μηνύματα της καλημέρας.",
+        "paragraphes": [
+          "**Αντί για:**\n«καλημ»",
+          "**Πες:**\n«Καλή επιτυχία στη συνέντευξη. Θα τα πας τέλεια.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Los mensajes de buenos días.",
+        "paragraphes": [
+          "**En vez de:**\n“bd”",
+          "**Dile:**\n“Suerte en la entrevista. Lo vas a hacer genial.”"
+        ]
+      },
+      "it": {
+        "titre": "I messaggi del buongiorno.",
+        "paragraphes": [
+          "**Invece di:**\n“bgiorno”",
+          "**Scrivi:**\n“In bocca al lupo per il colloquio. Ce la fai.”"
+        ]
+      },
+      "hu": {
+        "titre": "A jó reggelt üzenetek.",
+        "paragraphes": [
+          "**Ne ezt:**\n„jóreggt”",
+          "**Hanem ezt:**\n„Sok sikert az interjúhoz. Ügyes leszel.”"
+        ]
+      },
+      "sr": {
+        "titre": "Poruke za dobro jutro.",
+        "paragraphes": [
+          "**Umesto:**\n„jtr”",
+          "**Napiši:**\n„Srećno na razgovoru za posao. Ti to možeš.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "As mensagens de bom dia.",
+        "paragraphes": [
+          "**Em vez de:**\n“bd”",
+          "**Mande:**\n“Boa sorte na entrevista. Você vai arrasar.”"
+        ]
+      },
+      "ro": {
+        "titre": "Mesajele de bună dimineața.",
+        "paragraphes": [
+          "**În loc de:**\n„bn”",
+          "**Scrie:**\n„Baftă la interviu. O să te descurci.”"
+        ]
+      },
+      "de": {
+        "titre": "Guten-Morgen-Nachrichten.",
+        "paragraphes": [
+          "**Statt:**\n„gm“",
+          "**Schreib:**\n„Viel Glück beim Vorstellungsgespräch. Du schaffst das.“"
+        ]
+      },
+      "tr": {
+        "titre": "Günaydın mesajları.",
+        "paragraphes": [
+          "**Yazma:**\n“gnydn”",
+          "**Yaz:**\n“Mülakatta bol şans. Başaracaksın.”"
+        ]
+      },
+      "lv": {
+        "titre": "Labrīta ziņas.",
+        "paragraphes": [
+          "**Nevis:**\n„lr”",
+          "**Raksti:**\n„Veiksmi intervijā. Tev izdosies.”"
+        ]
+      },
+      "cs": {
+        "titre": "Zprávy na dobré ráno.",
+        "paragraphes": [
+          "**Místo:**\n„dr“",
+          "**Napiš:**\n„Hodně štěstí na pohovoru. Zvládneš to.“"
+        ]
+      },
+      "sk": {
+        "titre": "Správy na dobré ráno.",
+        "paragraphes": [
+          "**Namiesto:**\n„dr“",
+          "**Napíš:**\n„Veľa šťastia na pohovore. Zvládneš to.“"
+        ]
+      },
+      "es": {
+        "titre": "Los mensajes de buenos días.",
+        "paragraphes": [
+          "**En vez de:**\n“bd”",
+          "**Dile:**\n“Suerte en la entrevista. Lo vas a bordar.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Every text should leave her\na little lighter.",
+          "**A boy texts to fill the silence.**\n**A man texts with intention.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Κάθε μήνυμα πρέπει να την αφήνει λίγο πιο ανάλαφρη.",
+          "**Το αγόρι γράφει για να γεμίσει τη σιωπή.**\n**Ο άντρας γράφει με σκοπό.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Cada mensaje debería dejarla un poco más ligera.",
+          "**Un niño escribe para llenar el silencio.**\n**Un hombre escribe con intención.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Ogni messaggio dovrebbe lasciarla un po' più leggera.",
+          "**Un ragazzino scrive per riempire il silenzio.**\n**Un uomo scrive con intenzione.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Minden üzenettől legyen egy kicsit könnyebb a napja.",
+          "**A kisfiú a csendet tölti ki.**\n**A férfi szándékkal ír.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Svaka poruka treba da joj olakša dan.",
+          "**Dečak piše da popuni tišinu.**\n**Muškarac piše s namerom.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Cada mensagem deveria deixar ela um pouco mais leve.",
+          "**O garoto escreve pra preencher o silêncio.**\n**O homem escreve com intenção.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Fiecare mesaj ar trebui s-o lase puțin mai ușoară.",
+          "**Băiatul scrie ca să umple tăcerea.**\n**Bărbatul scrie cu intenție.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Jede Nachricht sollte ihren Tag ein bisschen leichter machen.",
+          "**Ein Junge textet gegen die Stille.**\n**Ein Mann textet mit Absicht.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Her mesaj onu biraz daha hafif bırakmalı.",
+          "**Çocuk sessizliği doldurmak için yazar.**\n**Adam bir amaçla yazar.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Katrai ziņai jāatstāj viņa mazliet vieglāka.",
+          "**Puika raksta, lai aizpildītu klusumu.**\n**Vīrietis raksta ar nodomu.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Každá zpráva by jí měla trochu odlehčit den.",
+          "**Kluk píše, aby zaplnil ticho.**\n**Chlap píše s úmyslem.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Každá správa by jej mala trochu odľahčiť deň.",
+          "**Chlapec píše, aby zaplnil ticho.**\n**Muž píše s úmyslom.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Cada mensaje debería dejarla un poco más ligera.",
+          "**Un niño escribe para llenar el silencio.**\n**Un hombre escribe con intención.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

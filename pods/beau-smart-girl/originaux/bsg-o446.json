@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o446",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f803a2d4-058e-4ddc-8329-6d504b0898ec",
+  "titre": "comment être jolie et toujours savoir quoi dire #glowup #confiance #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [
+    "f803a2d4-058e-4ddc-8329-6d504b0898ec"
+  ],
+  "notes": "G2, déclinaison de f803a2d4 (« comment être jolie et vraiment intéressante en même temps », G1 gagnante, génération 1 en français ; meilleur passage ru 4 k vues, r 2,14), en français, 2e déclinaison (après bsg-o408). Accroche reformulée : « comment être jolie et toujours savoir quoi dire ». cta A. Angle : confiance. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "918b8b24",
+      "texte_overlay": "comment être jolie\net toujours savoir quoi dire",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "2079a8ad",
+      "texte_overlay": "1. un soin du matin rapide\n\ncinq minutes pour soi.\nle reste suit.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "6d97864e",
+      "texte_overlay": "2. trois sujets en réserve\n\nun livre, une expo, un voyage.\nprête pour n'importe quel dîner.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "dbea7165",
+      "texte_overlay": "3. une tenue qui ne demande pas d'y penser\n\non est plus présente\nquand on est à l'aise.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "b18b916f",
+      "texte_overlay": "4. une question qui fait parler l'autre\n\n« et toi, qu'est-ce qui te passionne ? »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1136bdf7",
+      "texte_overlay": "5. une anecdote fraîche chaque jour\n\navant, je cherchais mes mots en soirée.\nmaintenant, j'apprends un truc sur le monde chaque matin. et j'ai toujours quelque chose à raconter.",
+      "texte_sophia": "5. une anecdote fraîche chaque jour\n\navant, je cherchais mes mots en soirée.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et j'ai toujours quelque chose à raconter.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "185d9bb1",
+      "texte_overlay": "laquelle tu adoptes ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

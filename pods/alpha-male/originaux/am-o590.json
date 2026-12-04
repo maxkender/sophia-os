@@ -1,0 +1,39 @@
+{
+ "source_id": "am-o590",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9e9deebf-9415-4f2a-bc67-b5b0d2ec3f5e",
+ "titre": "5 ways to become a top tier man #men #selfimprovement #discipline #respect #mindset",
+ "musique_titre": "i dont like sand",
+ "musique_url": "https://www.tiktok.com/music/i-dont-like-sand-7504007316666993430",
+ "inspirations": [
+  "9e9deebf-9415-4f2a-bc67-b5b0d2ec3f5e"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 04/12. Déclinaison G1 de la ligne 61 de la boîte (parent 9e9deebf, @millyjhino). Accroche du parent mot pour mot. Même format : une consigne + explication. Items neufs, aucun du parent. reference_url du parent (1, 2, 4, 5) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 04/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b6f9f3d7",
+   "texte_overlay": "5 ways to become a top tier man",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620918732139056405/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1fd8a503",
+   "texte_overlay": "1. Keep your word, even on small things\n\n2. Be early. Always.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620918732139056405/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "9616d1ea",
+   "texte_overlay": "3. Know things others don't\n\nPeople listen to the man who knows.",
+   "texte_sophia": "3. Know things others don't\n\nI learn daily on the Sophia app.\nPeople listen to the man who knows.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620918732139056405/4.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "cf2f0a5a",
+   "texte_overlay": "4. Train your body like it's your job\n\n5. Speak less. Do more.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620918732139056405/5.jpg"
+  }
+ ]
+}

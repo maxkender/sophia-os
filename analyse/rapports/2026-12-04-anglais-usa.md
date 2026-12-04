@@ -262,3 +262,104 @@ Pour comparaison, un contenu de source française posté en français ne perd ri
 - Tester des reprises anglaises « rhabillées » (nouvelles images, texte réécrit) contre des copies telles quelles, 10 comptes contre 10, pour trancher entre marché saturé et détection de copie.
   - Qui : podz, moteur.
 - Comment on saura : la requête de ce complément (percée selon les vues de la source), relancée dans 3 semaines.
+
+## Complément 2 : ce qui passe en anglais, le marché US, et le stock
+
+Question posée le 04/12. Données : posts Sophia mûrs, hors rappels. r = vues ÷ médiane du compte, percée = r ≥ 3.
+
+### 1. Le meilleur filtre : n'envoyer en anglais que ce qui a déjà gagné ailleurs
+
+Posts anglais des 60 derniers jours, classés selon ce que le contenu avait fait dans les autres langues **avant** son passage en anglais :
+
+| Avant l'anglais | Posts | r médian | Percée | % ≥ 10 k | Percée US |
+| --- | --- | --- | --- | --- | --- |
+| Jamais passé ailleurs (le test se fait en anglais) | 693 (37 %) | 0,95 | 10,8 % | 2,0 % | 12,9 % |
+| Moyen ou faible ailleurs | 247 (13 %) | 0,87 | 7,3 % | 0,4 % | 6,3 % |
+| Bon ailleurs (r 1,5 à 3) | 164 (9 %) | 0,99 | 7,3 % | 1,8 % | 6,5 % |
+| **Déjà gagnant ailleurs (≥ 10 k ou r ≥ 3)** | 788 (42 %) | **1,10** | **22,1 %** | **6,1 %** | **24,3 %** |
+
+Ce que ça montre :
+- Un contenu déjà gagnant dans une autre langue perce **deux fois plus** en anglais et fait **trois fois plus** de posts à 10 k.
+- C'est un meilleur critère que les vues de la source TikTok, et il vaut pour toutes les origines : reprise anglaise, traduction et original des podz.
+- Aujourd'hui, la moitié des posts anglais part sur des contenus jamais testés ou déjà moyens ailleurs. Ces 940 posts percent à 7-11 %.
+- Une partie vient de la file « à juger » de BLEO : elle place les 2 passages de test d'un contenu sur des comptes de langues différentes, et donc parfois sur un compte anglais.
+
+### 2. Ce qui garde sa force en anglais, à contenu égal
+
+Pour les contenus passés en anglais et dans d'autres langues, on compare la percée en anglais à la percée ailleurs (le ratio). La famille d'accroche est lue sur la première slide anglaise. Les échantillons vont de 9 à 185 posts anglais par famille : ce sont des pistes.
+
+| Famille d'accroche | Percée en anglais | Percée ailleurs | Ratio |
+| --- | --- | --- | --- |
+| Images sans texte posé par nous (remakes, texte dans l'image) | 15,5 % | 12,4 % | **1,25** |
+| Compétences (« skills… ») | 26,5 % | 31,3 % | 0,85 |
+| Hobbies | 20,9 % | 25,9 % | 0,81 |
+| Faits (« facts », « did you know ») | 31,6 % | 41,2 % | 0,77 |
+| Psychologie (manipulation, langage du corps) | 28,6 % | 38,4 % | 0,74 |
+| Livres, applis, sites | 16,7 % | 26,6 % | 0,63 |
+| Signes (« signs a man… ») | 19,6 % | 36,6 % | 0,54 |
+| Histoire | 16,3 % | 30,6 % | 0,53 |
+| Habitudes | 14,9 % | 29,3 % | 0,51 |
+| Règles | 17,0 % | 34,4 % | 0,49 |
+| Tuto « how to », « tips » | 12,4 % | 25,6 % | 0,49 |
+| « Things… » | 12,7 % | 27,1 % | 0,47 |
+| Études | 11,1 % | 33,9 % | **0,33** |
+
+Lecture :
+- **Les contenus qui apprennent quelque chose de précis passent bien en anglais** : faits, psychologie, compétences, hobbies.
+- **Les listes génériques s'effondrent** : how to, things, habitudes, règles, études. Ce sont les formats les plus courants sur le TikTok anglophone ; en traduction, ils paraissent neufs.
+
+### 3. Le marché US
+
+**Côté TikTok : le contenu « homme » marche aux États-Unis, le contenu « femme » non.** Genre du label, 60 jours :
+
+| | Contenus « homme » | Contenus « femme » |
+| --- | --- | --- |
+| en-US | médiane 1 422, 13,1 % ≥ 10 k (320 posts) | médiane 484, 2,1 % (236) |
+| en-US sans @noah.focus532 | environ 800, 7,8 % ≥ 10 k (205) | — |
+| Anglais hors US | 657, 3,5 % | 611, 0,5 % |
+| Autres langues | 1 510, 13,0 % | 1 323, 8,0 % |
+
+Hors @noah.focus532, un compte US « homme » fait environ deux fois les vues d'un compte US « femme », et quatre fois plus de posts à 10 k.
+
+**Côté appli : qui installe et qui paie aux États-Unis** (réponses à l'accueil, novembre)
+- Téléphones en anglais : 58 % de femmes, 55 % de 18-24 ans, 19 % de moins de 18 ans. L'objectif « moins d'écran » y est cité plus souvent qu'ailleurs (18 %).
+- Téléphones en espagnol : 61 % d'hommes.
+- **Ceux qui prennent l'essai (US, anglais) sont plus âgés** : les 25-34 ans font 34 % des essais pour 19 % des installations, les moins de 18 ans 10 % pour 19 %.
+- Sujets choisis : histoire, sciences, comprendre le monde, au même niveau que partout. Aucune préférence US particulière.
+- Les vues viennent des contenus « homme », mais les utilisateurs anglophones de l'appli sont surtout des femmes. On ne peut pas savoir si ce sont les mêmes personnes. C'est à tester (point 4.3).
+
+### 4. Aura-t-on assez de contenu ?
+
+**En volume, oui, et largement.**
+- Sur 14 jours, les labels qui marchent aux États-Unis ont reçu environ 1 100 nouveaux contenus que la règle « pas de reprise anglaise sous 500 k » autoriserait : alpha_male 411, alpha_male_yellow 251, weird_alpha 141, male_fit 126, psychologiefaits 73, History 71, psycho_alpha_male 51.
+- S'y ajoute un stock d'environ 1 600 contenus jamais passés en anglais dans ces labels.
+- Le besoin anglais actuel est d'environ 78 posts par jour, toutes applis.
+
+**En contenus déjà gagnants (le bon filtre), c'est juste.**
+
+| | Volume |
+| --- | --- |
+| Nouveaux gagnants BLEO, toutes langues | environ 240 par semaine |
+| Contenus à ≥ 10 k ailleurs jamais passés en anglais | 294 |
+| Besoin anglais Sophia aujourd'hui | environ 550 posts par semaine |
+| Besoin anglais Sophia si les 23 comptes US Sophia démarrent | environ 1 000 posts par semaine |
+
+- Un gagnant peut être posté sur 2 ou 3 comptes anglais (BLEO baisse sa valeur à chaque post dans une langue), ce qui donne environ 500 à 700 posts gagnants par semaine.
+- **Assez pour la flotte anglaise actuelle, environ 60 % du besoin si la vague US démarre.** Le reste : reprises anglaises de sources ≥ 500 k (196 la semaine dernière), traductions du français, puis originaux.
+- Les gagnants doivent aussi être **dans les labels des comptes**. Des comptes anglais sur peu de labels (alpha, psy) épuisent plus vite leurs gagnants. Il faut donner 2 ou 3 labels proches à chaque compte anglais.
+- Les 8 petits labels qui ne vivent que de remakes de comptes anglais (Fathomly, cozy_girl, mentalmaxxing, Milly, msclzz, polytay, raretheory, ssazem) n'auraient plus rien avec la règle des 500 k. Avec le filtre « déjà gagnant ailleurs », ils gardent leurs contenus gagnants.
+
+### 5. À améliorer (complète P49)
+
+1. **Remplacer la règle « pas de reprise sous 500 k » par « en anglais, seulement des contenus déjà gagnants ailleurs »**, et compléter avec des sources ≥ 500 k quand les gagnants manquent.
+   - Qui : moteur (pool des comptes `en`, filtre ou fort bonus de valeur).
+   - Gain attendu : percée de 13-14 % à environ 20 %, % ≥ 10 k de 2-3 % à environ 5 %, sur les posts anglais.
+2. **Ne plus placer de passage de test BLEO sur un compte anglais.** Le test se fait dans les langues où la percée coûte peu (hu, pl, tr, el…), et l'anglais récolte.
+   - Qui : moteur (`bleo-assignation`, étape 3).
+   - Gain : 37 % des posts anglais passent de 11 % à 22 % de percée.
+3. **Aux États-Unis, labels « homme », psychologie, faits et compétences** pour les comptes à lancer. Garder 2 ou 3 labels par compte pour ne pas épuiser les gagnants.
+   - En parallèle, **un test de 5 comptes US « femme »** sur faits, psychologie et hobbies (pas sur les études), pour viser les utilisatrices anglophones de l'appli.
+   - Qui : admin (`compte_deplacer`), recrutement.
+4. **Côté podz anglais, écrire des faits, de la psychologie et des compétences précises, pas des listes génériques** (how to, things, habitudes, règles).
+   - Qui : chef des podz.
+- Comment on saura : les trois requêtes de ce complément (percée selon le passé du contenu, selon la famille d'accroche, et par genre de label), relancées le 18/12.

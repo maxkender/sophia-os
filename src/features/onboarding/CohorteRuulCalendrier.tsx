@@ -6,7 +6,7 @@ import { lundiApres, premierJourPosts } from "@/features/moteur/premiersPosts";
 import { useRegles } from "@/features/regles/api";
 import { cn } from "@/lib/utils";
 
-import { SALON_COHORTE_RUUL } from "./contenu";
+import { SALON_COHORTE_MELLOW, SALON_COHORTE_RUUL } from "./contenu";
 import {
   ajouterJours,
   formaterInstantParis,
@@ -69,7 +69,7 @@ export function FriseCohorteRuul({
   debutLe: string;
   warmupStartedAt: string | null;
   warmupEndsAt: string | null;
-  paiePar?: "ruul" | "upwork";
+  paiePar?: "ruul" | "upwork" | "mellow";
 }) {
   const { t, i18n } = useTranslation();
   const frise = friseRuul({ debutLe, warmupStartedAt, warmupEndsAt });
@@ -123,7 +123,17 @@ export function FriseCohorteRuul({
           quand={quandPosts}
           detail={t("calendrier.ruul.frise.postsDetail")}
         />
-        {paiePar === "upwork" ? (
+        {paiePar === "mellow" ? (
+          // 03/12 (Max) : payé par Mellow, chaque lundi, sans minimum : le lundi après la première semaine.
+          <Etape
+            numero={4}
+            etat={etats.paiement}
+            titre={t("mellow.calendrier.paiement")}
+            quand={paiement}
+            detail={t("mellow.calendrier.paiementDetail", { lundi, dimanche })}
+            derniere
+          />
+        ) : paiePar === "upwork" ? (
           <Etape
             numero={4}
             etat={etats.paiement}
@@ -151,8 +161,8 @@ export function FriseCohorteRuul({
   );
 }
 
-/** Cohorte Ruul, toujours visible : une question → Slack ; la paie → la page Payments. */
-export function BandeauCohorteRuul() {
+/** Cohorte Ruul, toujours visible : une question → Slack ; la paie → la page Payments. 03/12 : Mellow → #mellow-posters. */
+export function BandeauCohorteRuul({ mellow = false }: { mellow?: boolean } = {}) {
   const { t } = useTranslation();
   // Prompt 21, C8 : le seul lien Slack, le réglage slack_lien_invitation.
   const { slack } = useRegles();
@@ -167,7 +177,7 @@ export function BandeauCohorteRuul() {
           className="inline-flex items-center gap-1.5 font-medium text-primary underline underline-offset-2"
         >
           <MessageCircle className="size-4" />
-          {t("calendrier.ruul.rejoindreSlack", { salon: SALON_COHORTE_RUUL })}
+          {t("calendrier.ruul.rejoindreSlack", { salon: mellow ? SALON_COHORTE_MELLOW : SALON_COHORTE_RUUL })}
         </a>
       </p>
       <Link

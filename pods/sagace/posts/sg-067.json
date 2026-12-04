@@ -1,0 +1,3397 @@
+{
+ "id": "sg-067",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour rester en forme sans salle",
+  "en": "10/10 skills to stay fit without a gym",
+  "de": "10/10 Skills, um ohne Fitnessstudio fit zu bleiben",
+  "it": "Competenze 10/10 per restare in forma senza palestra",
+  "pt-BR": "Habilidades 10/10 pra ficar em forma sem academia",
+  "tr": "Spor salonu olmadan formda kalmak için 10/10 beceriler",
+  "ro": "Abilități 10/10 ca să rămâi în formă fără sală",
+  "cs": "Dovednosti 10/10, jak být fit bez posilovny",
+  "hu": "10/10 készségek, hogy edzőterem nélkül is fitt maradj",
+  "el": "Δεξιότητες 10/10 για να μένεις σε φόρμα χωρίς γυμναστήριο",
+  "sr": "Veštine 10/10 da ostaneš u formi bez teretane",
+  "es": "Habilidades 10/10 para estar en forma sin gimnasio",
+  "es-419": "Habilidades 10/10 para estar en forma sin gym",
+  "pl": "Umiejętności 10/10, by być w formie bez siłowni",
+  "sk": "Zručnosti 10/10, ako byť fit bez posilňovne",
+  "hr": "Vještine 10/10 da ostaneš u formi bez teretane",
+  "sv": "10/10 färdigheter för att hålla formen utan gym",
+  "lv": "10/10 prasmes, lai būtu formā bez sporta zāles",
+  "bg": "Умения 10/10, за да си във форма без фитнес",
+  "fi": "10/10 taidot, joilla pysyt kunnossa ilman salia",
+  "lt": "10/10 įgūdžiai, kad būtum geros formos be sporto salės"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour rester en forme sans salle #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to stay fit without a gym #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills, um ohne Fitnessstudio fit zu bleiben #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 per restare in forma senza palestra #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 pra ficar em forma sem academia #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Spor salonu olmadan formda kalmak için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 ca să rămâi în formă fără sală #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, jak být fit bez posilovny #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek, hogy edzőterem nélkül is fitt maradj #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για να μένεις σε φόρμα χωρίς γυμναστήριο #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 da ostaneš u formi bez teretane #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para estar en forma sin gimnasio #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para estar en forma sin gym #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, by być w formie bez siłowni #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ako byť fit bez posilňovne #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 da ostaneš u formi bez teretane #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter för att hålla formen utan gym #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, lai būtu formā bez sporta zāles #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, за да си във форма без фитнес #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, joilla pysyt kunnossa ilman salia #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kad būtum geros formos be sporto salės #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Full test du 04/12 : « Compétences 10/10 pour rester en forme sans salle », une promesse jamais testée chez nous (le sport sans salle). Couverture COMPÉTENCES / POUR RESTER / EN FORME / SANS SALLE (brun, noir, brun, noir), musique de sg-064. Étapes : la planche (15 min), le squat (15 min), courir sans se blesser (1 heure), Sophia en étape 4 (cta C, « ENTRAÎNER / SA TÊTE », titre neuf dans chaque langue), l'échauffement (15 min), la corde à sauter (1 heure). 105 vraies vidéos natives au titre natif, miniatures choisies sans torse nu ni brassière de sport, sans célébrité ni enfant ; chaînes doublées écartées (SIKANA, Jeremy Ethier en Español). hr : la planche devient le gainage latéral (« BOČNI PLANK », Summarum Fitness), faute de vidéo croate habillée sur la planche.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "POUR RESTER",
+      "cap": 150
+     },
+     {
+      "t": "EN FORME",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "SANS SALLE",
+      "cap": 170
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "TO STAY FIT",
+      "cap": 150
+     },
+     {
+      "t": "WITHOUT",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "A GYM",
+      "cap": 190
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "UM OHNE",
+      "cap": 150
+     },
+     {
+      "t": "FITNESSSTUDIO",
+      "couleur": "brun",
+      "cap": 170
+     },
+     {
+      "t": "FIT ZU BLEIBEN",
+      "cap": 150
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PER RESTARE",
+      "cap": 150
+     },
+     {
+      "t": "IN FORMA",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "SENZA PALESTRA",
+      "cap": 150
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRA FICAR",
+      "cap": 150
+     },
+     {
+      "t": "EM FORMA",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "SEM ACADEMIA",
+      "cap": 170
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "SPOR SALONU",
+      "cap": 150
+     },
+     {
+      "t": "OLMADAN",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "FORMDA KALMAK",
+      "cap": 150
+     },
+     {
+      "t": "İÇİN BECERİLER",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CA SĂ RĂMÂI",
+      "cap": 150
+     },
+     {
+      "t": "ÎN FORMĂ",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "FĂRĂ SALĂ",
+      "cap": 170
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "JAK BÝT",
+      "cap": 150
+     },
+     {
+      "t": "FIT",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "BEZ POSILOVNY",
+      "cap": 160
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "HOGY EDZŐTEREM",
+      "cap": 140
+     },
+     {
+      "t": "NÉLKÜL IS",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "FITT MARADJ",
+      "cap": 160
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΓΙΑ ΝΑ ΜΕΝΕΙΣ",
+      "cap": 150
+     },
+     {
+      "t": "ΣΕ ΦΟΡΜΑ",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "ΧΩΡΙΣ ΓΥΜΝΑΣΤΗΡΙΟ",
+      "cap": 130
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA OSTANEŠ",
+      "cap": 150
+     },
+     {
+      "t": "U FORMI",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "BEZ TERETANE",
+      "cap": 170
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA ESTAR",
+      "cap": 150
+     },
+     {
+      "t": "EN FORMA",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "SIN GIMNASIO",
+      "cap": 170
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA ESTAR",
+      "cap": 150
+     },
+     {
+      "t": "EN FORMA",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "SIN GYM",
+      "cap": 200
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 112
+     },
+     {
+      "t": "BY BYĆ",
+      "cap": 150
+     },
+     {
+      "t": "W FORMIE",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "BEZ SIŁOWNI",
+      "cap": 170
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "AKO BYŤ",
+      "cap": 150
+     },
+     {
+      "t": "FIT",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "BEZ POSILŇOVNE",
+      "cap": 150
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA OSTANEŠ",
+      "cap": 150
+     },
+     {
+      "t": "U FORMI",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "BEZ TERETANE",
+      "cap": 170
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "FÖR ATT HÅLLA",
+      "cap": 150
+     },
+     {
+      "t": "FORMEN",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "UTAN GYM",
+      "cap": 190
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "LAI BŪTU",
+      "cap": 150
+     },
+     {
+      "t": "FORMĀ",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "BEZ SPORTA ZĀLES",
+      "cap": 140
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ЗА ДА СИ",
+      "cap": 150
+     },
+     {
+      "t": "ВЪВ ФОРМА",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "БЕЗ ФИТНЕС",
+      "cap": 170
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "JOILLA PYSYT",
+      "cap": 150
+     },
+     {
+      "t": "KUNNOSSA",
+      "couleur": "brun",
+      "cap": 220
+     },
+     {
+      "t": "ILMAN SALIA",
+      "cap": 170
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KAD BŪTUM",
+      "cap": 150
+     },
+     {
+      "t": "GEROS FORMOS",
+      "couleur": "brun",
+      "cap": 170
+     },
+     {
+      "t": "BE SPORTO SALĖS",
+      "cap": 140
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE",
+     [
+      {
+       "t": "LA PLANCHE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cwo_p-8vgyw",
+     "titre": "Gainage ventral : 6 exercices de planche à pratiquer",
+     "chaine": "Alexandre Auffret - Tout pour ma Santé",
+     "vues": "85 k vues",
+     "date": "il y a 6 ans",
+     "duree": "6:36",
+     "avatar": "https://yt3.ggpht.com/oIa2fUXDjAPAn8zR-d1W9EMpE4ZH1jGb4qWrIDTbZ8Jmw1qYpDNDEoO-bexr_JuPuaRi4rfRoz8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "HOLD A",
+     [
+      {
+       "t": "PERFECT PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pvIjsG5Svck",
+     "titre": "Core Exercise: Plank",
+     "chaine": "Children's Hospital Colorado",
+     "vues": "3M views",
+     "date": "9 years ago",
+     "duree": "1:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kWBA718v_tCQfkKZMlSBodZh6n7yEB507mvb4TIETQ-Po=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "RICHTIG",
+     [
+      {
+       "t": "PLANKEN",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SOScR90A3mM",
+     "titre": "Unterarmstütz richtig ausführen - Personal Trainer Marcel erklärt",
+     "chaine": "Get Shaped - Personal Training",
+     "vues": "614 Aufrufe",
+     "date": "vor 8 Jahren",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mKwfJ15IpGJ7tAMZx93w_8nBX_UAh1J6hrw9hpBMDMdlU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE",
+     [
+      {
+       "t": "IL PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9YjjkTj1AnY",
+     "titre": "PLANK: come eseguirlo davvero BENE e renderlo SUPER",
+     "chaine": "Marcello Chiapponi",
+     "vues": "15K visualizzazioni",
+     "date": "6 mesi fa",
+     "duree": "8:29",
+     "avatar": "https://yt3.ggpht.com/x75B2J23gIQD5mSuz_dP0vyJ0Vgc1YXanfRX2T2M7uwEhm8PCzRcZO-KfMgdawkFX4vQO6eE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "PRANCHA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uUQKLqKMJSU",
+     "titre": "Prancha Frontal: Como fazer e quais os erros mais comuns? | Bwizer",
+     "chaine": "BwizerTV",
+     "vues": "134 mil visualizações",
+     "date": "há 9 anos",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/DlOxf2R2SvXAmCjf0_Xxl5MwbI_Z572z_rImi3jGj_JLCTdQuXL61itP50hY1vvMEX-03tsD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PLANK",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dp6xCq2ASAY",
+     "titre": "Plank Egzersizi Nasıl Yapılır? (Doğru Form & Seviyeler)",
+     "chaine": "Egzersiz Rehberim - Ege Berk BÜYÜKSU",
+     "vues": "3,5 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "2:20",
+     "avatar": "https://yt3.ggpht.com/_fdBZMBKRe_Wdsl1hExuZwt1eCLYDWlwnQgTBULjEWQF2xvh3ca0LSbuyK5nmIRiF2oLRyFYUg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "T8GjyBn7Fgo",
+     "titre": "Plansa - Cum sa faci corect exercitiul plansa?",
+     "chaine": "GymSport.ro",
+     "vues": "52 K vizionări",
+     "date": "acum 10 ani",
+     "duree": "2:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnJZWJ_AKja26ab47elYfzUqEAlmV_u8mcojxxgpJOjg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SPRÁVNÝ",
+     [
+      {
+       "t": "PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OSLJDaJuEhk",
+     "titre": "Jak správně cvičit plank?",
+     "chaine": "Životní Proměna",
+     "vues": "5,5 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/a6yc9B5899d6Iyfip0PABxOi5MMrA_EVJmxOchug0RjIOIBFKCvjUqMvCpTVkoW-Gri-ZGFF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TARTSD A",
+     [
+      {
+       "t": "PLANKOT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1ipUljBAmiY",
+     "titre": "A PLANK HELYES KIVITELEZÉSE | DUROFIT",
+     "chaine": "Durofit",
+     "vues": "6,6 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0yeZRcUPxwPYt6B4xK-zRPXPnXU0hH5XMKj2bMd0SKxA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΝΕΙΣ",
+     [
+      {
+       "t": "ΣΑΝΙΔΑ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kCzop5h8yho",
+     "titre": "PLANK TUTORIAL - ΣΑΝΙΔΑ και πως να κάνω σωστά την άσκηση - σωστή εκτέλεση τεχνικής",
+     "chaine": "Nancy Training",
+     "vues": "91 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nO0TFfhbqdWUivgVEwKCILUQjWQJHhwbWH5nuMdAK86w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "RADITI",
+     [
+      {
+       "t": "PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mKuXCa1OHho",
+     "titre": "PLANK VEŽBA",
+     "chaine": "Personalni Trener Milijana Delibasic",
+     "vues": "31 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/rhe2YAzBZCLeXJJxPUsBHNmTijAf2XH2EUeBgRwanFWNdhmxqjUFO4NzbDFsCyMe6f4PwdiD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "LA PLANCHA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7qSSz1y9FGY",
+     "titre": "¿Cómo hacer una plancha correctamente?",
+     "chaine": "NeuroFT neurological rehab & physical therapy",
+     "vues": "2,1 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "1:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mKxvTob8zqB1izQ11ISAmQDbXJKQhztdG9UOKVvxmotA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "PLANCHA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hAqEhJb9oDs",
+     "titre": "Plancha abdominal técnica correcta.",
+     "chaine": "Coach Bruno Reyes",
+     "vues": "17 k vistas",
+     "date": "hace 5 años",
+     "duree": "0:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nND60uvMAGiHH22ZWnw70cEyZPRsiazJECk4aiebdC3_Xm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROBIĆ",
+     [
+      {
+       "t": "PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7V8Z0IIip5Y",
+     "titre": "Ćwiczenia kręgosłupa- plank (deska).",
+     "chaine": "nowackichiro",
+     "vues": "18 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "1:44",
+     "avatar": "https://yt3.ggpht.com/Ij6lf2TJC0sG1jQ-z7hzeG9-78glgEkgr3ILeEm9cODBvqcMYBqJwiSB85d64amH_ujflCYf=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SPRÁVNY",
+     [
+      {
+       "t": "PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N3sgjdh7qm8",
+     "titre": "Plank, ako začať ? - 2 cviky, ktoré vám k tomu pomôžu",
+     "chaine": "Zdravý chrbát online",
+     "vues": "15 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/iFHSrLhGvtZ4ixS8f92h7QuDEbjHCqx7PMZs2qAHt4vYncbLXe97R28Mhq-mModu2QYUBt7cwg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RADITI",
+     [
+      {
+       "t": "BOČNI PLANK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "neo1aXJ98eg",
+     "titre": "Bočni plank - demonstracija, greške i progresija",
+     "chaine": "Summarum Fitness",
+     "vues": "6 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "0:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9xQm00G17GsaIrD6iNT1og31yoYZpMk18V3618UhNLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "HÅLLA",
+     [
+      {
+       "t": "PLANKAN",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kuaQ4eE4nfo",
+     "titre": "Plankan - Så här gör du!",
+     "chaine": "Sport Performance Center",
+     "vues": "3,9 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "3:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mVJepIeek5GDV0UMCbUIxFaYHgJ8Yd1AUjc1QDzSsz5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "TURĒT",
+     [
+      {
+       "t": "PLANKU",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mJ4U6CsLbWY",
+     "titre": "Planka Kustības Paterns - Piepumpēšanās",
+     "chaine": "Roberts Aubens",
+     "vues": "122 skatījumi",
+     "date": "pirms 4 gadiem",
+     "duree": "11:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mkMFwUKWS43-Mh7j2tk18P0qg4QJtjmiP7NATX36eh7HU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПРАВИШ",
+     [
+      {
+       "t": "ПЛАНК",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sLnKcNdO7-8",
+     "titre": "Планк - как правилно да го правим?",
+     "chaine": "DariaFit",
+     "vues": "1,3 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "11:32",
+     "avatar": "https://yt3.ggpht.com/-xsIOAqgQa7C02O7aRfqYvJnYa01pBawq4muKjWp3ZfGr-SHnF_GyVtaIvrEvBjTH5WqQi6R=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PIDÄ",
+     [
+      {
+       "t": "LANKKU",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ioc8y_QJ7p4",
+     "titre": "Lankku vatsaliikkeenä menee yleensä väärin! Tee näin!",
+     "chaine": "AFT",
+     "vues": "10 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "4:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kHqvTuzqEzx_Eq3p6rXLlPQPSeNz6s9q09I4-cqOQ7rsY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "DARYTI",
+     [
+      {
+       "t": "LENTĄ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Nsu5xQo5pTg",
+     "titre": "Kaip taisyklingai atlikti \"lentos\" pratimą",
+     "chaine": "Sportas Info",
+     "vues": "69 peržiūros",
+     "date": "prieš 1 metus",
+     "duree": "0:36",
+     "avatar": "https://yt3.ggpht.com/zgNWNAhhVoUkFmPvZ32v-K8eInKTpMpqfthUAm2CnEFVoRukkKhrJD6JZNYEobv14AY-V_C4q8M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉUSSIR",
+     [
+      {
+       "t": "UN SQUAT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TXXIQ0QNH4o",
+     "titre": "Bien faire les squats en 3 minutes",
+     "chaine": "COROKSTIK",
+     "vues": "40 k vues",
+     "date": "il y a 5 ans",
+     "duree": "3:21",
+     "avatar": "https://yt3.ggpht.com/RLtPuBMVV-ictPgaGShGG4aBmqgkB6qGmorvmaVFJpR2mdFcNaUnZ99lVSnSpHxU1Z1FX7EcoA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "NAIL",
+     [
+      {
+       "t": "THE SQUAT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xuf1czJv-XI",
+     "titre": "How to Do Squats Correctly [Exercise At Home]",
+     "chaine": "Babylon",
+     "vues": "140K views",
+     "date": "6 years ago",
+     "duree": "1:26",
+     "avatar": "https://yt3.ggpht.com/GtsjG6IfSosjhz1rep_-Lvv9E1VIe4tPEgdN5iU3VmhBKltJHhHNHvymkCMfWgJxqXRrZmXL=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "PERFEKTE",
+     [
+      {
+       "t": "KNIEBEUGEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vxOTCxsxIMw",
+     "titre": "Kniebeugen richtig ausführen – Deine Anleitung mit 4 Varianten für Anfänger und Fortgeschrittene",
+     "chaine": "Ergotopia",
+     "vues": "201.996 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lz-K1lq1aEppj2i_3Y-3c-F6iKLisNRy4Zs09NSQq_Ct8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE LO",
+     [
+      {
+       "t": "SQUAT PERFETTO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "q4RiiXo5mgA",
+     "titre": "Come imparare lo SQUAT correttamente!",
+     "chaine": "Project inVictus",
+     "vues": "217K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "7:56",
+     "avatar": "https://yt3.ggpht.com/GdLXFtGtLXP7LmGY0QXAe83tbdAANGbNPW3Z9Phgw1VLpIhwsnmlJ2FVnRQ888n1dhyiAwVlbkc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "AGACHAMENTO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4L5nBs8Eq7g",
+     "titre": "3 Passos Para Fazer o Agachamento Livre PERFEITO (O Guia Mais Completo)",
+     "chaine": "Laércio Refundini",
+     "vues": "618 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/socbKTvHfSJ8AeFmGpU1LjajPh3v6gqliT0ydukKyUAVBx240dK6eVufmqJjvAW9AQiU0HQOFvI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DOĞRU",
+     [
+      {
+       "t": "SQUAT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SI8IrlqQ5wo",
+     "titre": "Squat’ın gizemi çözülüyor - Doç. Dr. Gazi Huri",
+     "chaine": "OrtoMedya - Prof. Dr. Gazi Huri",
+     "vues": "219 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "9:47",
+     "avatar": "https://yt3.ggpht.com/LZYkM5fE1EHoznEHOphb3cK6XU6VRKcOk_B4x1dndz0o55AyeAuXOZfBdu8yXcB6OnCQgSwQKg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "GENUFLEXIUNI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AiILALjaRQ8",
+     "titre": "CUM SA FACI CORECT O GENUFLEXIUNE FARA SA TE DOARA GENUNCHII SAU SPATELE",
+     "chaine": "Rudolf",
+     "vues": "3,3 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "7:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nv9m5Oc-PdCi5XRPwAr9cZRFq3-LXI9Nhj1mX1bCmwyEM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SPRÁVNÝ",
+     [
+      {
+       "t": "DŘEP",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EXP6ciGhLoA",
+     "titre": "Jak správně provádět dřep, aneb jak to opravdu funguje ?",
+     "chaine": "Change Health Fit",
+     "vues": "29 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "7:24",
+     "avatar": "https://yt3.ggpht.com/6VzV4W11JV6t07B2P452cScVpvttsYOPuvCQXChaFooYElePJt7VPccbFtQVZ_gy9QPq5hjx=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TÖKÉLETES",
+     [
+      {
+       "t": "GUGGOLÁS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hN0NwcXn5DY",
+     "titre": "Gyógytornász szemmel: GUGGOLÁS",
+     "chaine": "R-Fit Klub",
+     "vues": "77 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "5:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kgmus7K_CeWNUdW57SHDBW-DhxvqtPhJC1ZfzvEzV_IQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΣΩΣΤΑ",
+     [
+      {
+       "t": "ΚΑΘΙΣΜΑΤΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8oFNmzO4_5o",
+     "titre": "Γυμναστικη στο σπιτι - Πως να κανεις σωστα τα καθισματα (Squat)",
+     "chaine": "Body In Motion - Rehab & Sports Training",
+     "vues": "23 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/Pnrm6sfwuZqMLzCc6A6O4lV-zt0P46pmx4yq2wnbPMCeK_tmt-rowe7BKOGWLq52vxEI8xr5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRAVILAN",
+     [
+      {
+       "t": "ČUČANJ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zOMon2mNv70",
+     "titre": "Kako Pravilno Raditi Cucnjeve (čučnjeve)-duboki i polu cucanj",
+     "chaine": "Bogdan Milinkovic",
+     "vues": "55 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "1:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mmUUdJsfZDWeqie3QaA5WiMZ5dMu0eyIHG32OzadZOjA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "SENTADILLAS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BjixzWEw4EY",
+     "titre": "¿Cómo hacer sentadillas correctamente? Sentadillas bien y mal hechas",
+     "chaine": "FisioOnline",
+     "vues": "4,1 M de visualizaciones",
+     "date": "hace 12 años",
+     "duree": "4:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mvsVkFUGJlyAUaKbJXPRrJu-NJqkeW4DZY49jDxRE1jw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "SENTADILLAS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MnQ6MsoPHks",
+     "titre": "Como hacer la sentadilla correctamente | técnica para glúteos y para piernas",
+     "chaine": "NAYLA Vlogs",
+     "vues": "285 k vistas",
+     "date": "hace 1 año",
+     "duree": "2:41",
+     "avatar": "https://yt3.ggpht.com/XWCRqpgTOPgTUo-_uJI2-c-xzg-fGrCca_Hrt1z2d96afmN9MRi0iZP0NxJxYQ8-DdbyVEIw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "IDEALNY",
+     [
+      {
+       "t": "PRZYSIAD",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vP8SAUJRER0",
+     "titre": "PRZYSIADY - jak i w jakim celu je wykonywać ? Marek Purczyński",
+     "chaine": "Marek Purczyński",
+     "vues": "72 tys. wyświetleń",
+     "date": "11 lat temu",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMM_dq9kKaErtAFYgNHYDx18iwN6vgT84wnoJa0oGIQ-Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SPRÁVNY",
+     [
+      {
+       "t": "DREP",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NyCXFtpym7Q",
+     "titre": "Ako robiť správny drep?",
+     "chaine": "Michal Pataky",
+     "vues": "75 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/IRLKEx2xAZ9bjCOunsHyXduaGAGE905WaNV7HJxQW8FXkgNQ8s3rE-Z_Rd3JYiChzGC0np0pHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PRAVILAN",
+     [
+      {
+       "t": "ČUČANJ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ww6nTXogGvs",
+     "titre": "ČUČANJ - pokret koji treba raditi pravilno",
+     "chaine": "Andrijana Perković",
+     "vues": "3,9 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "5:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lpXEVALLSWL0imoWiRaAKd6_s3D-VgFuFH3g_D49yZxHM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "PERFEKT",
+     [
+      {
+       "t": "KNÄBÖJ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "c62aJKv2fqY",
+     "titre": "Så här gör du KNÄBÖJ!",
+     "chaine": "Sport Performance Center",
+     "vues": "20 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "2:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mVJepIeek5GDV0UMCbUIxFaYHgJ8Yd1AUjc1QDzSsz5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAREIZI",
+     [
+      {
+       "t": "PIETUPIENI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MS7nq94H_8g",
+     "titre": "Treneris Kārlis Vanags - 4 galvenie pamatnosacījumi izpildot pietupienus.",
+     "chaine": "SPĒCĪGA NĀCIJA (STRONG NATION)",
+     "vues": "522 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "4:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kWQR48gzg1HgHRL4qssAxG8HVZjsjRviRPPpmi5n51PQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПРАВИЛЕН",
+     [
+      {
+       "t": "КЛЕК",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ilaaQlj39CA",
+     "titre": "Как да клякаме правилно – въздушен клек (Видео урок) / Air Squat",
+     "chaine": "Chudomir Grigorov",
+     "vues": "20 хил. показвания",
+     "date": "преди 10 години",
+     "duree": "1:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k6DtiYUg-33Zf0L78yq9IQ_i4NhclYS31IefARaMfo5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TÄYDELLINEN",
+     [
+      {
+       "t": "KYYKKY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LVQfbtZYIz8",
+     "titre": "kyykky kehonpainolla tekniikka",
+     "chaine": "Sportyplanner",
+     "vues": "31 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "3:16",
+     "avatar": "https://yt3.ggpht.com/2gzicvLH5A2y4MHzw5JOGSqXRH-i5m4IrgbUUlVRBZqu15CX7DTkcjcq5upyPfS4EbnKTi5qsQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAISYKLINGI",
+     [
+      {
+       "t": "PRITŪPIMAI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pI2r3bzxzmc",
+     "titre": "Raivydas  - taisyklingi pritūpimai",
+     "chaine": "Kauno Žalgirio krepšinio akademija",
+     "vues": "7,2 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mp1-dKxau4uF2ppXVbL4nbERbUshL20Gj-MZzXDS7BUQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "COURIR",
+     [
+      {
+       "t": "SANS SE BLESSER",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pP7TCO3kqoM",
+     "titre": "Technique de course : 10 conseils pour courir plus vite et sans blessure",
+     "chaine": "Running Addict",
+     "vues": "1,6 M de vues",
+     "date": "il y a 8 ans",
+     "duree": "8:15",
+     "avatar": "https://yt3.ggpht.com/zxJqY61mhOVZk3Mcs4T-hHPbO0KZm3GaOsH4sIAn0TVIYJa35a_pV-Oj1rX1DK_NPzonnvq70Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "RUN",
+     [
+      {
+       "t": "WITHOUT INJURY",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_kGESn8ArrU",
+     "titre": "How To Run Properly | Running Technique Explained",
+     "chaine": "Global Triathlon Network",
+     "vues": "4.6M views",
+     "date": "6 years ago",
+     "duree": "9:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ns7y5bTVS0-YQYpC2m3HDPnqhmcOH9dFKfvRjJ1VO72A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "LAUFEN",
+     [
+      {
+       "t": "OHNE VERLETZUNG",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CyXEjy-UWIs",
+     "titre": "LAUFTECHNIK VERBESSERN | Joggen für Anfänger | Laufstil: 5 Tipps fürs Laufen | Gesundes Laufen",
+     "chaine": "Die Laufpraxis",
+     "vues": "495.195 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "8:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMMj3dWMz3UA0Ipaci04k1WRNeSmnynmVmuqwdyo4lOw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CORRERE",
+     [
+      {
+       "t": "SENZA FARSI MALE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qirA0ZAFiAM",
+     "titre": "La Tecnica di Corsa Corretta - Come correre correttamente",
+     "chaine": "Your Personal Best",
+     "vues": "232K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "8:19",
+     "avatar": "https://yt3.ggpht.com/fIGTMynqyV9apkB6Hgq6tLgYe5UOLYZbZqZMK46dw7FAEDEAyVlrEdpRLnzTmjLqiTsKskPG=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CORRER",
+     [
+      {
+       "t": "SEM SE MACHUCAR",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OMHgktiIjMM",
+     "titre": "EDUCATIVOS E TÉCNICAS DE CORRIDA",
+     "chaine": "Melki Atleta",
+     "vues": "105 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "16:58",
+     "avatar": "https://yt3.ggpht.com/-4uW3iyQUhZCwsXjWH5OQZcc4dtQvEoCzBUaHywmJZS4T2Wq5cSdfiD8fZba4i2DOaVPjFAV=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SAKATLANMADAN",
+     [
+      {
+       "t": "KOŞMAK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sGRSzGor6hY",
+     "titre": "Adım Adım Koşu Serisi Bölüm 1 : Doğru Koşu Formu ve Tekniği",
+     "chaine": "Genç ve Fit",
+     "vues": "446 B görüntüleme",
+     "date": "11 yıl önce",
+     "duree": "7:32",
+     "avatar": "https://yt3.ggpht.com/R_Ti6uTyvXM7OnsogtdTdcKBJiukTRbOqK0_EsG_ElrSQdEZf0IHlBMw5f_4JmHayBAH5VmKHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ALERGI",
+     [
+      {
+       "t": "FĂRĂ ACCIDENTĂRI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ap3lFbYKsLk",
+     "titre": "Sfaturi pentru o tehnică de alergare bună: care trebuie să fie postura corpului și cum respiri",
+     "chaine": "G4 Media",
+     "vues": "1,9 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/GbDLlcfRf1RmdO8fP2Sfl6IsGmfg2DlMqA_EXk32N0wo29zxDyc2KgQD7xmLHTtHLGYaYBYNTg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "BĚHAT",
+     [
+      {
+       "t": "BEZ ZRANĚNÍ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t9Itz2y0rAA",
+     "titre": "Jak na správnou techniku běhu",
+     "chaine": "Sportega",
+     "vues": "86 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "11:24",
+     "avatar": "https://yt3.ggpht.com/dw5yswPnQOzMCgfuHunz3MyS6qwPzkyBwoHrYKXagLdvCc0rOmxNdcY265dtxUmjg9sZAyDe9Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FUSS",
+     [
+      {
+       "t": "SÉRÜLÉS NÉLKÜL",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rTU_Ka9tjko",
+     "titre": "A szabályos futás technikája",
+     "chaine": "Futótárs",
+     "vues": "2,8 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "1:16",
+     "avatar": "https://yt3.ggpht.com/jpv1YgSAhQhMBurD1PMYYZZpBDgjsY_79UDtbmMAFFmB1_GtTLIz3DrhiNWRRy7Ex8H-RNKHu6c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΤΡΕΧΕΙΣ",
+     [
+      {
+       "t": "ΧΩΡΙΣ ΤΡΑΥΜΑΤΙΣΜΟ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "u5VuMT8v0mA",
+     "titre": "Ποια είναι η σωστή τεχνική τρεξίματος;",
+     "chaine": "RunningNews",
+     "vues": "3,7 χιλ. προβολές",
+     "date": "πριν από 1 έτος",
+     "duree": "2:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kD3Vlsl_brYj8cz3RnCiAJc44tPvgJyRepbgJAmInlAA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "TRČATI",
+     [
+      {
+       "t": "BEZ POVREDA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TP_R6Wu8HE8",
+     "titre": "Osnovna tehnika trčanja & najčešće trkačke greške",
+     "chaine": "Runnmore",
+     "vues": "111 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njj2Eb9GPtwVW9Ot4XsCQ6t95Hg03jDAxsg74f2FCSvA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CORRER",
+     [
+      {
+       "t": "SIN LESIONARTE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ntC7mWZhLUM",
+     "titre": "5 CONCEPTOS básicos de la TÉCNICA DE CARRERA eficiente",
+     "chaine": "Mario Castellanos | Correr Inteligente",
+     "vues": "13 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "18:41",
+     "avatar": "https://yt3.ggpht.com/TnA-3P1jR3ZG2uIVuo7ak8SHX5zIYFXP1BOAN7LQYj4YZAn97obzqnh8wpMHA6U7JzaNykriHQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CORRER",
+     [
+      {
+       "t": "SIN LESIONARTE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w4hmiOZi09g",
+     "titre": "Técnica IDEAL de carrera 👌",
+     "chaine": "Correr conCiencia",
+     "vues": "1.9 M de vistas",
+     "date": "hace 5 años",
+     "duree": "9:54",
+     "avatar": "https://yt3.ggpht.com/3IfI6WfWC0NGsVEhvzV8wgkKiE9BF8HOCz6zBLwR7GG_R-lp2nHGA7auwwMX2X0A0zjLHFLMjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "BIEGAĆ",
+     [
+      {
+       "t": "BEZ KONTUZJI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qf4dm-y3YX0",
+     "titre": "Poprawna technika biegowa - odc. 4/10",
+     "chaine": "Bieganie.pl",
+     "vues": "68 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "0:51",
+     "avatar": "https://yt3.ggpht.com/rfgt2NPZtK7NPsImOuc-Dsg4yzMXbKo3Dg2bda6cWinRPhNgvDikJ9oR0d4yGBm-G6orKpOPKFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "BEHAŤ",
+     [
+      {
+       "t": "BEZ ZRANENÍ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cRHotPrG2Iw",
+     "titre": "Technika behu - 5 tipov pre začiatočníkov",
+     "chaine": "MTHIKER_SK",
+     "vues": "47 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "8:16",
+     "avatar": "https://yt3.ggpht.com/9Y7607PR3zGb7An7qgRg5bztOlq1saAqvpvEXoeKhMAKAndGXdx3_F9REa6JOGTrwFq1nuKPrj8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "TRČATI",
+     [
+      {
+       "t": "BEZ OZLJEDA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "c-9l_hNxwPs",
+     "titre": "Metodika trčanja",
+     "chaine": "Klub RUN.HR",
+     "vues": "82 tis. pregleda",
+     "date": "prije 11 godina",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKgNLDK5FHVGNYcJ9h9O5A1Mi8qsjz7na6QwrsYD7KHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SPRINGA",
+     [
+      {
+       "t": "UTAN SKADOR",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xuooBZRvEeE",
+     "titre": "Vasaloppsskolan löpning – Löpteknik",
+     "chaine": "vasaloppet",
+     "vues": "33 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "1:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l1dmj3evXKIlGi7Kdcad_4BCmYopckdyP7tar66n10HIY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SKRIET",
+     [
+      {
+       "t": "BEZ TRAUMĀM",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DhTJz94FNkg",
+     "titre": "Skriešanas tehnikas pilnveidošana",
+     "chaine": "Janis Skabardis",
+     "vues": "1,6 tūkst. skatījumu",
+     "date": "pirms 9 gadiem",
+     "duree": "2:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lINiVAbN6NMVEQjcs8V_kymWTgpvApW0V-AhJh3zralFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА БЯГАШ",
+     [
+      {
+       "t": "БЕЗ КОНТУЗИИ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EpLzj5wO4SI",
+     "titre": "Как се тича правилно - Всичко за БЯГАНЕТО, което трябва да знаеш",
+     "chaine": "Movement Academy BG",
+     "vues": "46 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "12:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKaf0pEcGM7fdXU1WY-YbqrpINsz7yKb7yDnTkbz9cEw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "JUOKSE",
+     [
+      {
+       "t": "ILMAN VAMMOJA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PIkOrBnxFuc",
+     "titre": "Opi oikea juoksutekniikka",
+     "chaine": "Yhteishyvä",
+     "vues": "113 t. katselukertaa",
+     "date": "12 vuotta sitten",
+     "duree": "2:21",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "BĖGTI",
+     [
+      {
+       "t": "BE TRAUMŲ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x8aSNTTEfUM",
+     "titre": "Bėgimo technika 🏃‍♂️ Biomechanika 🥸👨‍🔧",
+     "chaine": "Džiugas Baltrušaitis",
+     "vues": "1,9 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "10:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxzEF_FhcPuYu-JCwqBNOdQACTwSjpVpFb_JkvagngVQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "ENTRAÎNER",
+     [
+      {
+       "t": "SA TÊTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "WORK OUT",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN KOPF",
+     [
+      {
+       "t": "IN FORM HALTEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "ALLENARE",
+     [
+      {
+       "t": "IL CERVELLO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MALHAR",
+     [
+      {
+       "t": "O CÉREBRO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ZİHNİNİ",
+     [
+      {
+       "t": "FORMDA TUT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI ȚII",
+     [
+      {
+       "t": "MINTEA ÎN FORMĂ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UDRŽET",
+     [
+      {
+       "t": "HLAVU VE FORMĚ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TARTSD FITTEN",
+     [
+      {
+       "t": "AZ ELMÉDET",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΡΑΤΑ ΣΕ ΦΟΡΜΑ",
+     [
+      {
+       "t": "ΤΟ ΜΥΑΛΟ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "DRŽATI UM",
+     [
+      {
+       "t": "U FORMI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umesto skrolovanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "MANTENER",
+     [
+      {
+       "t": "LA MENTE EN FORMA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "EJERCITAR",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "TRZYMAĆ GŁOWĘ",
+     [
+      {
+       "t": "W FORMIE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UDRŽAŤ HLAVU",
+     [
+      {
+       "t": "VO FORME",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "DRŽATI UM",
+     [
+      {
+       "t": "U FORMI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "HÅLLA HJÄRNAN",
+     [
+      {
+       "t": "I FORM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "UZTURĒT FORMĀ",
+     [
+      {
+       "t": "PRĀTU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДРЪЖ УМА СИ",
+     [
+      {
+       "t": "ВЪВ ФОРМА",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това отварям",
+      "вместо да скролвам."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PIDÄ MIELI",
+     [
+      {
+       "t": "VIREÄNÄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PALAIKYK",
+     [
+      {
+       "t": "PROTO FORMĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tai atidarau",
+      "vietoj begalinio naršymo."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "S'ÉCHAUFFER",
+     [
+      {
+       "t": "CORRECTEMENT",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "r5J4SmvBo0o",
+     "titre": "échauffement Fitness RAPIDE et EFFICACE en 7 min - Alexandre Mallier - Move Your Fit",
+     "chaine": "MYF Move Your Fit",
+     "vues": "38 k vues",
+     "date": "il y a 5 ans",
+     "duree": "9:47",
+     "avatar": "https://yt3.ggpht.com/Ia4QwrOUHqeVD3jkrzN4a3Z8Sogz59dFcSpJ3GC6MSVF-6XBMJQM1Q6PkdQTyi_S3eDgvy6WTA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "WARM UP",
+     [
+      {
+       "t": "PROPERLY",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CjYHKWwHJlk",
+     "titre": "15 movements to warm up before workout | Ohio State Medical Center",
+     "chaine": "Ohio State Wexner Medical Center",
+     "vues": "1.4M views",
+     "date": "12 years ago",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/YyQeuaTGaGwGhWwjpQ90XUfipkjO5MEzs9Qjn1_xymW5KqCjbw9IQLjt50FXDxgRnorXk9Fm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "RICHTIG",
+     [
+      {
+       "t": "AUFWÄRMEN",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NgGWJI4RmsM",
+     "titre": "Warm Up Ganzkörper Workout | Richtig aufwärmen in 5 Minuten | Tina Halder",
+     "chaine": "Tina Halder",
+     "vues": "377.984 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "6:32",
+     "avatar": "https://yt3.ggpht.com/oB86BswghG7JMmoSBCLJJh2F_uEoGmsNxe86sOzKCBhiYanRIxJWJuPRIxbdaPsp6Xh51mBnPg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SCALDARSI",
+     [
+      {
+       "t": "BENE",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xWPkMyyZDzM",
+     "titre": "Esercizi Di Riscaldamento Total Body Senza Salti (7 Minuti)",
+     "chaine": "Fixfit - Fitness Lifestyle",
+     "vues": "964K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "7:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nqS_4wxWRbgQtUl9F7N6SW36zaRT5ifx28uIk--1DjojI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "AQUECER",
+     [
+      {
+       "t": "DO JEITO CERTO",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rpdxRo5eJws",
+     "titre": "MELHOR AQUECIMENTO MUSCULAR PARA INICIANTES | Nível 3",
+     "chaine": "Aurélio Alfieri",
+     "vues": "265 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "5:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMgTzrwsTBCPQOSqrq5VBIqT01u8JbxnzCpXQI5gmGnw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DOĞRU",
+     [
+      {
+       "t": "ISINMAK",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bOxkisEVC8A",
+     "titre": "6 Dakikada Tüm Vücudunu ISIT | Spor Öncesi ISINMA HAREKETLERİ",
+     "chaine": "evde fit",
+     "vues": "755 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "6:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSNzG2I3j0sEVDFdGuxqg_HJ6q0tAzSZane3zEJp4ohw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ TE ÎNCĂLZEȘTI",
+     [
+      {
+       "t": "CORECT",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kf62NGwWoLg",
+     "titre": "Incalzire Completa Inainte de Antrenament",
+     "chaine": "George VoicuFit",
+     "vues": "113 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "10:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kF2hd0SfRwf94cA5qWGS6aB1ZzTzTDgOuZGeoJokseOZc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SPRÁVNĚ SE",
+     [
+      {
+       "t": "ROZCVIČIT",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9mORrOkG31s",
+     "titre": "PROTAHOVÁNÍ | 5 minut zahřátí před cvičením. Warm up. Základní cviky pro každého.",
+     "chaine": "Fitness007",
+     "vues": "31 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "7:20",
+     "avatar": "https://yt3.ggpht.com/8mCekSINC8ijSo_8qi45yGQOSWbbvXZTRaBEImQL6MdRyIRU6-2UqTcuYVVtX7eJNl5EJVm3dcg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MELEGÍTS",
+     [
+      {
+       "t": "HELYESEN",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-frwLQtNfBE",
+     "titre": "5 perces bemelegítés (Csináld meg minden edzés előtt!)",
+     "chaine": "Gödrösi Ádám",
+     "vues": "209 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "12:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nmOXZ9S2xdD2lkU9l0kF3DubQ1TyQOdu5O1mz9sTTsZOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΣΩΣΤΗ",
+     [
+      {
+       "t": "ΠΡΟΘΕΡΜΑΝΣΗ",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t7z4Gx-C9s8",
+     "titre": "Γενική προθέρμανση για όλες τις μορφές άσκησης (Ζέσταμα)",
+     "chaine": "FitnessProject",
+     "vues": "147 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "11:29",
+     "avatar": "https://yt3.ggpht.com/zDUS3G_yxI2AEOiAcnpNORzUIV2vBkf7yK8xmnGHrTpghJMSrs1j8gIUf8dKLvsmZ3-ZVXPV=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZAGREJATI SE",
+     [
+      {
+       "t": "PRAVILNO",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0jO8CKuadmY",
+     "titre": "5 minuta - Efikasno i brzo zagrevanje pred kućni trening",
+     "chaine": "Lucija Mezei Fitness",
+     "vues": "7,6 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/RRK1ejFSSEYIE8MZSfjKbXexYBlukKJhkW0Uk4C97lbeo9KubmzserkNZleNiT3me_75BXrCHw8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CALENTAR",
+     [
+      {
+       "t": "BIEN",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rChw_kjinJ0",
+     "titre": "Evita Lesiones con este Calentamiento de Articulaciones en 10 minutos",
+     "chaine": "Sientete Bien",
+     "vues": "5,6 M de visualizaciones",
+     "date": "hace 6 años",
+     "duree": "13:42",
+     "avatar": "https://yt3.ggpht.com/FZwInlP0jQZwVpRuo8aCJidFORxJAVI6oWH47VcwlCV8TA9DLqVsyoH7uF_-BXIeUZhOibLQqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CALENTAR",
+     [
+      {
+       "t": "BIEN",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MPzfQMxrjdQ",
+     "titre": "Calentamiento Para Hacer Ejercicio ⚠️ 5 Min  Warm up",
+     "chaine": "Viviendo Fit",
+     "vues": "11 M de vistas",
+     "date": "hace 6 años",
+     "duree": "5:35",
+     "avatar": "https://yt3.ggpht.com/9pGackxn0bgk_qdkQD5QemtNDV0YTkwniPjMdJejurJ8WGkDCKV2b6i7CQ1E6WsfkmSI0lO6Rw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "DOBRZE SIĘ",
+     [
+      {
+       "t": "ROZGRZAĆ",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XV3g2c9SC-g",
+     "titre": "Rozgrzewka. Trening dla początkujących. | Ola Żelazo",
+     "chaine": "Ola Żelazo",
+     "vues": "2,7 mln wyświetleń",
+     "date": "13 lat temu",
+     "duree": "13:11",
+     "avatar": "https://yt3.ggpht.com/N5oCPMtm1cxiGYNd0gBDr6cVz-MbKnwViuYFAsuo8aTylAtIywcbhwFsSgjmAKSNbiM5wtkSBgU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SPRÁVNE SA",
+     [
+      {
+       "t": "ROZCVIČIŤ",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V89tyvanRns",
+     "titre": "Kompletná, základná ROZCVIČKA na celé telo. Prevencia pred zranením a ako sa pripraviť na tréning.",
+     "chaine": "Škola Pohybu",
+     "vues": "76 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "7:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lP6-HeRh_e9PlyxuA3N1XD5EDwgGQ2Dtf1n4QRYeEddqY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZAGRIJATI SE",
+     [
+      {
+       "t": "PRAVILNO",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LM_A8PbIrkg",
+     "titre": "ZAGRIJAVANJE I RAZGIBAVANJE ZA TRENING ILI DOBAR POCETAK DANA",
+     "chaine": "Gabudizator Conditioning",
+     "vues": "300 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "7:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m53YqgwTkuTxcCV4MvgFOLzmu1P9WBlsf3dciuNK9fdA8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "VÄRMA UPP",
+     [
+      {
+       "t": "RÄTT",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f4plTDjA4eA",
+     "titre": "7 MINUTER UPPVÄRMNING som förbereder kroppen för styrketräning - eller kör som enskild rörlighet",
+     "chaine": "Sandra Friberg",
+     "vues": "7,1 tn visningar",
+     "date": "för 6 månader sedan",
+     "duree": "6:37",
+     "avatar": "https://yt3.ggpht.com/InSCOO9NQF07nmwNKA3q4YwrItqq5Z5BnPu-sFV0Ud88Y3Q8-JIsTpTs_bA62l88QVkM5g4N=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAREIZI",
+     [
+      {
+       "t": "IESILDĪTIES",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "u1_yhuz_dKQ",
+     "titre": "6 MIN IESILDĪŠANĀS // Bez inventāra | Raivis Smukais",
+     "chaine": "WEIGHT RACE PROJECT",
+     "vues": "16 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "6:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mqg56KSWgx_dFwUQwm4jRc6kXe3lhLtNh4M4exWWIseZc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗАГРЯВАШ",
+     [
+      {
+       "t": "ПРАВИЛНО",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jTuW0QjlvEI",
+     "titre": "Разгряване преди тренировка - 5 минути",
+     "chaine": "Румяна Илиева",
+     "vues": "454 хил. показвания",
+     "date": "преди 9 години",
+     "duree": "5:01",
+     "avatar": "https://yt3.ggpht.com/V800outmSrMEfwmo3ApUyH42F4wGI-MG-7t7-Eh1190Kk8vkeXvUp4BauxqDGz57T5R9xAstcQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LÄMMITTELE",
+     [
+      {
+       "t": "OIKEIN",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9DmXEA0T14I",
+     "titre": "7 MIN LÄMMITTELY ENNEN TREENIÄ // Sopii myös taukojumpaksi",
+     "chaine": "Emmi Jokinen",
+     "vues": "3,5 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k0LHfJGfK5uAhhFtIJ8dirKqw6MSpzPoem4s-UrcjC4Zo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAISYKLINGAI",
+     [
+      {
+       "t": "APŠILTI",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I5saest7p_g",
+     "titre": "Viso Kūno Mankšta - Apšilimas 10 Minučių",
+     "chaine": "HitmanGym",
+     "vues": "7,3 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "10:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lGONP8_QTpqXUOKcmYZm1dXFsbQvBGNUJBT1tizaCZJyI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "SAUTER",
+     [
+      {
+       "t": "À LA CORDE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PqWwILQRjJE",
+     "titre": "Comment apprendre la corde à sauter en 1min30 ?",
+     "chaine": "Professor Jump Rope",
+     "vues": "184 k vues",
+     "date": "il y a 6 ans",
+     "duree": "1:27",
+     "avatar": "https://yt3.ggpht.com/PFcn7J9mDDw7G_G3wRmR-7C4-H4_pLCRYQPwJUmLw3Z_EmnBB8tlaYjYajc52n4_YoEPQSuFhs4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "JUMP",
+     [
+      {
+       "t": "ROPE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vEJ7XbbAMAg",
+     "titre": "JUMP ROPE LIKE A PRO IN 2 MINUTES l LEARN HOW TO SKIP",
+     "chaine": "Dayan Kole",
+     "vues": "208K views",
+     "date": "2 years ago",
+     "duree": "2:22",
+     "avatar": "https://yt3.ggpht.com/SYnsgIjsS611Fz0wrtU6upvb1mWaQkHaHRLWbM6NzPWyyIR_8BJlxQpTe-Msiz9i2EbNLEbjPw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SPRINGEN",
+     [
+      {
+       "t": "MIT DEM SEIL",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tUEGiK9UU4s",
+     "titre": "Seilspringen lernen - Die besten Rope Skipping Tipps für Anfänger | ARTZT",
+     "chaine": "ARTZT - Dein Kanal für Sport und Gesundheit",
+     "vues": "63.463 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/AgikdBf-jPt7njHvb4hNDoiCZH2LMxBcTBTLz2Jvl3FeSuVstoF6cs2ixd_LKlnEtgHXXyrGghM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SALTARE",
+     [
+      {
+       "t": "LA CORDA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JbKFSjmDZOI",
+     "titre": "Tutorial - Come Saltare La Corda  - allenamento adatto anche per indoor [dentro casa]",
+     "chaine": "Boxelive.it",
+     "vues": "152K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJdHQ6m62ruUjWWJvfNxj0oRvoNhF7K1NmwuV6zC7t1Bg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PULAR",
+     [
+      {
+       "t": "CORDA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EnHWr415cFY",
+     "titre": "Como aprender a PULAR CORDA corretamente [FÁCIL PARA INICIANTES]",
+     "chaine": "FELIJAO",
+     "vues": "322 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/gNuv8IFbrxGoISet4nU0bzVz-nYvXINLPugdukDj2Hqsy_b3BV97Iz-PShjAcNm87jc7Rm7STg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "İP",
+     [
+      {
+       "t": "ATLAMAK",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xYaEA9VfFkk",
+     "titre": "temel ip atlama rehberi | 4 dakikadan kısa bir sürede ip atlamayı öğrenmek istiyorsan ✍🏻",
+     "chaine": "Kübra",
+     "vues": "43 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/OETVXQ_aa2ECHRY4D5420kxJZuOruvsP3yTc2xztihRqCgF9nkxhOrwNl69WdHukHqEZwZGncw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ SARI",
+     [
+      {
+       "t": "COARDA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pQ5Yk7V2ndk",
+     "titre": "Tehnici de sărit coarda, cu Andrei Mușat, antrenor personal World Class",
+     "chaine": "World Class Romania",
+     "vues": "9,5 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "2:10",
+     "avatar": "https://yt3.ggpht.com/QRHknigTJ09h-rFWlqmqsGjfma0YIAgpHi7kqS5fVgg3ut0CBf2wCzoyiJL3HI25oK0DsGdg5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SKÁKAT PŘES",
+     [
+      {
+       "t": "ŠVIHADLO",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hYFxcFWw0xk",
+     "titre": "Jak Skákat Přes Švihadlo STŘÍDÁNÍM NOHOU?",
+     "chaine": "Švihej",
+     "vues": "79 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "1:10",
+     "avatar": "https://yt3.ggpht.com/jgfjZMPfISMJhrCwygNeiHY2IOw8CvEHnhRbT0HMVNCsIMQLFaYaHGQpqKy05GOLlagGQqdZj-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TANULJ",
+     [
+      {
+       "t": "UGRÓKÖTELEZNI",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-FY0bhS1h9s",
+     "titre": "Ugrókötél alapok #2 : öt alapvető mozgás",
+     "chaine": "Kormány Krisz",
+     "vues": "32 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "4:40",
+     "avatar": "https://yt3.ggpht.com/cDKhS_6bm1VX8RphiIVY5n6OyL0Ef1qVR0gJLmIfEZR30hIjgH6YjVBf3YvsjeYxTTlmP640=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΠΗΔΑΣ",
+     [
+      {
+       "t": "ΣΧΟΙΝΑΚΙ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bOcGiZzLQI4",
+     "titre": "ΞΕΚΙΝΑ ΣΧΟΙΝΑΚΙ ΣΕ 6 ΒΗΜΑΤΑ!!!",
+     "chaine": "Spyros Papageorge",
+     "vues": "15 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "10:20",
+     "avatar": "https://yt3.ggpht.com/Xlnf6w_YNqPiGg2zvAipIuBS3dz4GOQzKu7pF2SaiCQmYyTezYML2NfewS0w94GFBRsggoC-HA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRESKAKATI",
+     [
+      {
+       "t": "VIJAČU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Jnb6Y1OJ9Lg",
+     "titre": "PRESKAKANJE VIJAČE ZA POČETNIKE",
+     "chaine": "VEČITI TALENAT",
+     "vues": "14 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "1:54",
+     "avatar": "https://yt3.ggpht.com/AKMYJ8Zn5X9ojCw-chy7QmCo5Qd5YdZrYJgZTZ5Nu8o-jemZbbr6yBbva-2ctuAufDR30KarsrY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "SALTAR",
+     [
+      {
+       "t": "A LA COMBA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dV7SUQn674s",
+     "titre": "Aprende a Saltar la Comba desde CERO en 5 Pasos (¡MUY FÁCIL¡)",
+     "chaine": "Asgardrope®",
+     "vues": "267 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "10:06",
+     "avatar": "https://yt3.ggpht.com/UGSRRC9a9DiVERPTIva1FUVtKfdk58HXMaW2dvBR8WahZe1Yb8CO2LLlrXqwE6WQEGI8pvpJ5g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "SALTAR",
+     [
+      {
+       "t": "LA CUERDA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bufBoDarWZU",
+     "titre": "Cómo SALTAR la CUERDA Como  Boxeador",
+     "chaine": "VITERI BOXING",
+     "vues": "2.5 M de vistas",
+     "date": "hace 7 años",
+     "duree": "7:15",
+     "avatar": "https://yt3.ggpht.com/Zw6NG0lvotVVT7MSB-r6k9lq-Rsx1nCnMo-4B7EuroanB_tt0BOLAdTsxREo015-4WIQzHFMLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SKAKAĆ",
+     [
+      {
+       "t": "NA SKAKANCE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nS8gGrKXgBQ",
+     "titre": "JAK SKAKAĆ NA SKAKANCE *super skuteczna metoda*",
+     "chaine": "Człowieku, RUSZ SIĘ!",
+     "vues": "361 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "8:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lcfTF7mhhbk1QhsljrZGzhoMUvfqoro2qJLS8EhwQ6uKI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SKÁKAŤ CEZ",
+     [
+      {
+       "t": "ŠVIHADLO",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6qCO-U_2ujQ",
+     "titre": "DVOJŠVIHY / Double unders - skákanie cez švihadlo [Ľahko a jednoducho]",
+     "chaine": "Michal Pataky",
+     "vues": "4,4 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/IRLKEx2xAZ9bjCOunsHyXduaGAGE905WaNV7HJxQW8FXkgNQ8s3rE-Z_Rd3JYiChzGC0np0pHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PRESKAKATI",
+     [
+      {
+       "t": "VIJAČU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eD45snQZ6TY",
+     "titre": "KAKO PRESKAKATI VIJACU - MOJE OMILJENE VARIJACIJE",
+     "chaine": "Gabudizator Conditioning",
+     "vues": "58 tis. pregleda",
+     "date": "prije 9 godina",
+     "duree": "2:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m53YqgwTkuTxcCV4MvgFOLzmu1P9WBlsf3dciuNK9fdA8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "HOPPA",
+     [
+      {
+       "t": "HOPPREP",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5kdeKH_yaIM",
+     "titre": "Övningsbank hopprep",
+     "chaine": "Svensk Gymnastik",
+     "vues": "64 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/M1TcToZd6QmFPPO5n35-SSkE5BdDfC2MkrR9vPJri_kwfi9m4NjPv4O0-gbZV119n1ujf4VpTjo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LĒKT AR",
+     [
+      {
+       "t": "LECAMAUKLU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xAa8vUso94o",
+     "titre": "lecu ar lecamauklu (1min)",
+     "chaine": "Austris Brazevičs",
+     "vues": "69 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "1:04",
+     "avatar": "https://yt3.ggpht.com/dasgj1k8Ss99g3u8BdsRkGi8OIIf3pikqT5P_QjZp3tWumBy2lcVPFySlOXVqLM0pV_KK0Lb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СКАЧАШ",
+     [
+      {
+       "t": "НА ВЪЖЕ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tgfFQWJ-H5E",
+     "titre": "СКАЧАНЕ НА ВЪЖЕ | Как най-правилно да скачаме ?",
+     "chaine": "pookiejumps",
+     "vues": "24 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/T1U1nsIaiDCNk6FZzcJ_keB5JfOU34E2P_nJAXpsrXX0nIhX6A_9XCY0UkHIbob0pmxjx2Mb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HYPPÄÄ",
+     [
+      {
+       "t": "NARUA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZLDGcHFmdos",
+     "titre": "Hyppynaru | 25 erilaista hyppynaruhyppyä",
+     "chaine": "Voimisteluvalmentaja",
+     "vues": "11 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mw7OYYP4DUwZKXU9cNNXDC_Bp2HQpPpbZgKMmN73hpvw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "ŠOKINĖTI",
+     [
+      {
+       "t": "PER VIRVUTĘ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IY7a_5LvrpY",
+     "titre": "ŠUOLIUKAI PER ŠOKYNĘ. NUO KO PRADĖTI? 3 EFEKTYVUS PATARIMAI",
+     "chaine": "Tomas Kizelis",
+     "vues": "1,5 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXWVnRd_LoBUhQx-R4X0L01wUZIYQaGhMtlukQIbu-trs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokymosi"
+    ]
+   }
+  }
+ ]
+}

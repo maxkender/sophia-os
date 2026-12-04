@@ -1,0 +1,817 @@
+{
+  "id": "rt-038",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "ancient games that people still play",
+    "de": "antike spiele, die wir heute noch spielen",
+    "it": "giochi antichi che si giocano ancora oggi",
+    "fr": "jeux anciens encore joués aujourd'hui",
+    "hu": "ősi játékok, amiket ma is játszanak",
+    "tr": "hâlâ oynanan antik oyunlar",
+    "sv": "antika spel som folk fortfarande spelar",
+    "ro": "jocuri antice pe care le jucăm și azi"
+  },
+  "legendes": {
+    "en": "people were playing board games 5,000 years ago. some of them are still played today.\n\nancient board games, the history of chess, cards and dice, puzzles and why humans love to play.\n\npick one and look up how it was played.\n\nsave this for ur next game night.\n\n#games #history #learning #curiosity #studytok",
+    "de": "vor 5.000 jahren haben menschen schon brettspiele gespielt. manche davon spielt man heute noch.\n\nantike brettspiele, die geschichte des schachs, karten und würfel, rätsel und warum menschen so gern spielen.\n\nsuch dir eins aus und schau nach, wie es gespielt wurde.\n\nspeicher dir das für deinen nächsten spieleabend.\n\n#studytok #learning #spiele #geschichte #allgemeinwissen",
+    "it": "5.000 anni fa si giocava già ai giochi da tavolo. alcuni si giocano ancora oggi.\n\ngiochi da tavolo antichi, la storia degli scacchi, carte e dadi, rompicapi e perché agli esseri umani piace così tanto giocare.\n\nscegline uno e scopri come si giocava.\n\nsalvalo per la tua prossima serata giochi.\n\n#games #history #learning #curiosity #studytok #giochidatavolo #storia #perte",
+    "fr": "les gens jouaient à des jeux de plateau il y a 5 000 ans. certains se jouent encore aujourd'hui.\n\nles jeux de plateau antiques, l'histoire des échecs, les cartes et les dés, les casse-têtes et pourquoi les humains adorent jouer.\n\nchoisis-en un et regarde comment on y jouait.\n\nenregistre ça pour ta prochaine soirée jeux.\n\n#jeux #histoire #apprendresurtiktok #studytok #learning",
+    "hu": "az emberek már 5000 éve társasjátékoztak. némelyiket ma is játsszák.\n\nősi társasjátékok, a sakk története, kártyák és kockák, fejtörők, és hogy miért szeretünk annyira játszani.\n\nválassz egyet, és nézz utána, hogyan játszották.\n\nmentsd el a következő társasestére.\n\n#játékok #történelem #magyartiktok #studytok #learning",
+    "tr": "insanlar 5.000 yıl önce masa oyunları oynuyordu. bazıları bugün hâlâ oynanıyor.\n\nantik masa oyunları, satrancın tarihi, kartlar ve zarlar, bulmacalar ve insanların neden oynamayı sevdiği.\n\nbirini seç ve nasıl oynandığına bak.\n\nbir sonraki oyun gecen için kaydet.\n\n#studytok #learning #oyunlar #tarih #keşfet",
+    "sv": "folk spelade brädspel för 5 000 år sedan. vissa av dem spelas fortfarande i dag.\n\nuråldriga brädspel, schackets historia, kort och tärningar, pussel och varför människor älskar att spela.\n\nvälj ett och kolla upp hur det spelades.\n\nspara det här till nästa spelkväll.\n\n#spel #historia #learning #studytok #fördig",
+    "ro": "oamenii jucau jocuri de masă acum 5.000 de ani. unele se joacă și azi.\n\njocuri de masă antice, istoria șahului, cărți și zaruri, puzzle-uri și de ce le place oamenilor să se joace.\n\nalege unul și caută cum se juca.\n\nsalvează asta pt următoarea seară de jocuri.\n\n#studytok #learning #jocuri #istorie #romania"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/echiquier-dessus.jpg": "348fc5cc-d0a4-4f23-9340-e3bb5f146305",
+    "images/banque/pion-ombre.jpg": "2ef26f8a-4c1c-4a6c-8587-501ce03c88f6"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Jeux, casse-tête et notions réels, vérifiés ; aucun jeu de marque (Rubik, Monopoly… écartés), rien sur les jeux d'argent. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : pion et ombre du roi (2ef26f8a), échiquier vu de dessus (348fc5cc), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/echiquier-dessus.jpg",
+          "cadrage": {
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/pion-ombre.jpg",
+          "cadrage": {
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "ancient games that\npeople still play",
+        "sous_titre": "plus the oldest puzzles"
+      },
+      "de": {
+        "titre": "antike spiele, die wir\nheute noch spielen",
+        "sous_titre": "plus die ältesten rätsel"
+      },
+      "it": {
+        "titre": "giochi antichi che si\ngiocano ancora oggi",
+        "sous_titre": "e i rompicapi più antichi"
+      },
+      "fr": {
+        "titre": "jeux anciens encore\njoués aujourd'hui",
+        "sous_titre": "et les plus vieux casse-têtes"
+      },
+      "hu": {
+        "titre": "ősi játékok, amiket\nma is játszanak",
+        "sous_titre": "plusz a legrégebbi fejtörők"
+      },
+      "tr": {
+        "titre": "hâlâ oynanan antik\noyunlar",
+        "sous_titre": "bir de en eski bulmacalar"
+      },
+      "sv": {
+        "titre": "antika spel som folk\nfortfarande spelar",
+        "sous_titre": "plus de äldsta gåtorna"
+      },
+      "ro": {
+        "titre": "jocuri antice pe care\nle jucăm și azi",
+        "sous_titre": "și cele mai vechi puzzle-uri"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Board Games",
+        "sujets": [
+          "Senet",
+          "The Royal Game of Ur",
+          "Mehen",
+          "Go",
+          "Mancala",
+          "Backgammon",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Nine Men's Morris",
+          "Ludus Latrunculorum"
+        ]
+      },
+      "de": {
+        "titre": "Antike Brettspiele",
+        "sujets": [
+          "Senet",
+          "Das Königliche Spiel von Ur",
+          "Mehen",
+          "Go",
+          "Mancala",
+          "Backgammon",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Mühle",
+          "Ludus latrunculorum"
+        ]
+      },
+      "it": {
+        "titre": "Giochi da tavolo antichi",
+        "sujets": [
+          "Il senet",
+          "Il gioco reale di Ur",
+          "Il mehen",
+          "Il go",
+          "Il mancala",
+          "Il backgammon",
+          "L'hnefatafl",
+          "Il pachisi",
+          "Il liubo",
+          "Il patolli",
+          "Il filetto",
+          "Il ludus latrunculorum"
+        ]
+      },
+      "fr": {
+        "titre": "Jeux de plateau antiques",
+        "sujets": [
+          "Senet",
+          "Jeu royal d'Ur",
+          "Mehen",
+          "Go",
+          "Mancala",
+          "Backgammon",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Jeu du moulin",
+          "Ludus latrunculorum"
+        ]
+      },
+      "hu": {
+        "titre": "Ősi társasjátékok",
+        "sujets": [
+          "Szenet",
+          "Az uri királyi játék",
+          "Mehen",
+          "Go",
+          "Mankala",
+          "Ostábla",
+          "Hnefatafl",
+          "Pacsizi",
+          "Liubo",
+          "Patolli",
+          "Malom",
+          "Ludus latrunculorum"
+        ]
+      },
+      "tr": {
+        "titre": "Antik masa oyunları",
+        "sujets": [
+          "Senet",
+          "Ur Kraliyet Oyunu",
+          "Mehen",
+          "Go",
+          "Mangala",
+          "Tavla",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Dokuz taş",
+          "Ludus latrunculorum"
+        ]
+      },
+      "sv": {
+        "titre": "Uråldriga brädspel",
+        "sujets": [
+          "Senet",
+          "Det kungliga spelet från Ur",
+          "Mehen",
+          "Go",
+          "Mancala",
+          "Backgammon",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Kvarnspel",
+          "Ludus latrunculorum"
+        ]
+      },
+      "ro": {
+        "titre": "Jocuri de masă antice",
+        "sujets": [
+          "Senet",
+          "Jocul regal din Ur",
+          "Mehen",
+          "Go",
+          "Mancala",
+          "Tablele",
+          "Hnefatafl",
+          "Pachisi",
+          "Liubo",
+          "Patolli",
+          "Moara",
+          "Ludus latrunculorum"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The History of Chess",
+        "sujets": [
+          "Chaturanga",
+          "Shatranj",
+          "Xiangqi",
+          "Shogi",
+          "The Lewis Chessmen",
+          "How the Queen Got Powerful",
+          "The Mechanical Turk",
+          "Chess Notation",
+          "The Immortal Game",
+          "Famous Openings"
+        ]
+      },
+      "de": {
+        "titre": "Die Geschichte des Schachs",
+        "sujets": [
+          "Chaturanga",
+          "Schatrandsch",
+          "Xiangqi",
+          "Shōgi",
+          "Die Lewis-Schachfiguren",
+          "Wie die Dame so stark wurde",
+          "Der Schachtürke",
+          "Die Schachnotation",
+          "Die Unsterbliche Partie",
+          "Berühmte Eröffnungen"
+        ]
+      },
+      "it": {
+        "titre": "La storia degli scacchi",
+        "sujets": [
+          "Il chaturanga",
+          "Lo shatranj",
+          "Lo xiangqi",
+          "Lo shogi",
+          "Gli scacchi di Lewis",
+          "Come la regina è diventata potente",
+          "Il Turco meccanico",
+          "La notazione scacchistica",
+          "La partita immortale",
+          "Le aperture famose"
+        ]
+      },
+      "fr": {
+        "titre": "L'histoire des échecs",
+        "sujets": [
+          "Chaturanga",
+          "Shatranj",
+          "Xiangqi",
+          "Shōgi",
+          "Pièces d'échecs de Lewis",
+          "Comment la dame est devenue puissante",
+          "Turc mécanique",
+          "Notation des échecs",
+          "L'Immortelle",
+          "Ouvertures célèbres"
+        ]
+      },
+      "hu": {
+        "titre": "A sakk története",
+        "sujets": [
+          "Csaturanga",
+          "Satrandzs",
+          "Hsziangcsi",
+          "Sógi",
+          "A lewisi sakkfigurák",
+          "Hogyan lett erős a vezér",
+          "A mechanikus török",
+          "A sakkjelölés",
+          "A halhatatlan játszma",
+          "Híres megnyitások"
+        ]
+      },
+      "tr": {
+        "titre": "Satrancın tarihi",
+        "sujets": [
+          "Çaturanga",
+          "Şatranç",
+          "Xiangqi",
+          "Shogi",
+          "Lewis satranç taşları",
+          "Vezir nasıl güçlendi",
+          "Mekanik Türk",
+          "Satranç notasyonu",
+          "Ölümsüz Oyun",
+          "Ünlü açılışlar"
+        ]
+      },
+      "sv": {
+        "titre": "Schackets historia",
+        "sujets": [
+          "Chaturanga",
+          "Shatranj",
+          "Xiangqi",
+          "Shogi",
+          "Lewisschackpjäserna",
+          "Hur damen blev mäktig",
+          "Schackturken",
+          "Schacknotation",
+          "Det odödliga partiet",
+          "Kända öppningar"
+        ]
+      },
+      "ro": {
+        "titre": "Istoria șahului",
+        "sujets": [
+          "Chaturanga",
+          "Shatranj",
+          "Xiangqi",
+          "Shogi",
+          "Piesele de șah de pe Lewis",
+          "Cum a devenit dama atât de puternică",
+          "Turcul mecanic",
+          "Notația șahistă",
+          "Partida nemuritoare",
+          "Deschideri celebre"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it's my favorite game of the day."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. das ist mein lieblingsspiel am tag."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. è il mio gioco preferito della giornata."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. c'est mon jeu préféré de la journée."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. ez a napom kedvenc játéka."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. günün en sevdiğim oyunu."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. det är dagens bästa spel."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. e jocul meu preferat al zilei."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Cards and Dice",
+        "sujets": [
+          "Ancient Dice",
+          "Knucklebones",
+          "Dice in Ancient Rome",
+          "The First Playing Cards",
+          "Card Suits Around the World",
+          "The Origins of Tarot Cards",
+          "Mahjong",
+          "Dominoes",
+          "Hanafuda",
+          "Solitaire"
+        ]
+      },
+      "de": {
+        "titre": "Karten und Würfel",
+        "sujets": [
+          "Antike Würfel",
+          "Knöchelspiel",
+          "Würfel im alten Rom",
+          "Die ersten Spielkarten",
+          "Kartenfarben weltweit",
+          "Die Ursprünge des Tarot",
+          "Mahjong",
+          "Domino",
+          "Hanafuda",
+          "Patience"
+        ]
+      },
+      "it": {
+        "titre": "Carte e dadi",
+        "sujets": [
+          "I dadi antichi",
+          "Gli astragali",
+          "I dadi nell'antica Roma",
+          "Le prime carte da gioco",
+          "I semi delle carte nel mondo",
+          "Le origini dei tarocchi",
+          "Il mahjong",
+          "Il domino",
+          "Le hanafuda",
+          "Il solitario"
+        ]
+      },
+      "fr": {
+        "titre": "Cartes et dés",
+        "sujets": [
+          "Dés antiques",
+          "Osselets",
+          "Les dés dans la Rome antique",
+          "Premières cartes à jouer",
+          "Les couleurs des cartes dans le monde",
+          "Origines du tarot",
+          "Mahjong",
+          "Dominos",
+          "Hanafuda",
+          "Réussites"
+        ]
+      },
+      "hu": {
+        "titre": "Kártyák és kockák",
+        "sujets": [
+          "Ősi dobókockák",
+          "Bokacsontjáték",
+          "Kockajáték az ókori Rómában",
+          "Az első kártyalapok",
+          "Kártyaszínek a világban",
+          "A tarot eredete",
+          "Madzsong",
+          "Dominó",
+          "Hanafuda",
+          "Pasziánsz"
+        ]
+      },
+      "tr": {
+        "titre": "Kartlar ve zarlar",
+        "sujets": [
+          "Antik zarlar",
+          "Aşık oyunu",
+          "Antik Roma'da zar",
+          "İlk oyun kartları",
+          "Dünyadaki kart renkleri",
+          "Tarot kartlarının kökeni",
+          "Mahjong",
+          "Domino",
+          "Hanafuda",
+          "Solitaire"
+        ]
+      },
+      "sv": {
+        "titre": "Kort och tärningar",
+        "sujets": [
+          "Antika tärningar",
+          "Astragaler",
+          "Tärningar i antikens Rom",
+          "De första spelkorten",
+          "Kortfärger runt om i världen",
+          "Tarotkortens ursprung",
+          "Mahjong",
+          "Domino",
+          "Hanafuda",
+          "Patiens"
+        ]
+      },
+      "ro": {
+        "titre": "Cărți și zaruri",
+        "sujets": [
+          "Zarurile antice",
+          "Arșicele",
+          "Zarurile în Roma antică",
+          "Primele cărți de joc",
+          "Culorile cărților în lume",
+          "Originile cărților de tarot",
+          "Mahjong",
+          "Dominoul",
+          "Hanafuda",
+          "Pasiențele"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Puzzles",
+        "sujets": [
+          "The Tangram",
+          "Magic Squares",
+          "The Tower of Hanoi",
+          "Mazes and Labyrinths",
+          "The Riddle of the Sphinx",
+          "Jigsaw Puzzles",
+          "Crosswords",
+          "Sudoku",
+          "The Fifteen Puzzle",
+          "Nonograms",
+          "Logic Grid Puzzles"
+        ]
+      },
+      "de": {
+        "titre": "Rätsel",
+        "sujets": [
+          "Das Tangram",
+          "Magische Quadrate",
+          "Die Türme von Hanoi",
+          "Irrgärten und Labyrinthe",
+          "Das Rätsel der Sphinx",
+          "Puzzles",
+          "Kreuzworträtsel",
+          "Sudoku",
+          "Das 15-Puzzle",
+          "Nonogramme",
+          "Logicals"
+        ]
+      },
+      "it": {
+        "titre": "Rompicapi",
+        "sujets": [
+          "Il tangram",
+          "I quadrati magici",
+          "La torre di Hanoi",
+          "Labirinti e dedali",
+          "L'enigma della sfinge",
+          "I puzzle",
+          "Le parole crociate",
+          "Il sudoku",
+          "Il gioco del quindici",
+          "I nonogrammi",
+          "I rompicapi logici a griglia"
+        ]
+      },
+      "fr": {
+        "titre": "Casse-têtes",
+        "sujets": [
+          "Tangram",
+          "Carrés magiques",
+          "Tours de Hanoï",
+          "Dédales et labyrinthes",
+          "L'énigme du Sphinx",
+          "Puzzles",
+          "Mots croisés",
+          "Sudoku",
+          "Taquin",
+          "Logimages",
+          "Grilles logiques"
+        ]
+      },
+      "hu": {
+        "titre": "Fejtörők",
+        "sujets": [
+          "A tangram",
+          "Bűvös négyzetek",
+          "A hanoi torony",
+          "Útvesztők és labirintusok",
+          "A szfinx talánya",
+          "Kirakósok",
+          "Keresztrejtvények",
+          "Szúdoku",
+          "A tizenötös játék",
+          "Nonogramok",
+          "Logikai rácsfeladványok"
+        ]
+      },
+      "tr": {
+        "titre": "Bulmacalar",
+        "sujets": [
+          "Tangram",
+          "Sihirli kareler",
+          "Hanoi Kulesi",
+          "Labirentler",
+          "Sfenks'in bilmecesi",
+          "Yapboz",
+          "Çengel bulmaca",
+          "Sudoku",
+          "On beş bulmacası",
+          "Nonogram",
+          "Mantık tablosu bulmacaları"
+        ]
+      },
+      "sv": {
+        "titre": "Pussel och gåtor",
+        "sujets": [
+          "Tangram",
+          "Magiska kvadrater",
+          "Tornen i Hanoi",
+          "Labyrinter",
+          "Sfinxens gåta",
+          "Pussel",
+          "Korsord",
+          "Sudoku",
+          "Femtonspelet",
+          "Nonogram",
+          "Logikpussel"
+        ]
+      },
+      "ro": {
+        "titre": "Puzzle-uri",
+        "sujets": [
+          "Tangramul",
+          "Pătratele magice",
+          "Turnurile din Hanoi",
+          "Labirinturile",
+          "Ghicitoarea Sfinxului",
+          "Puzzle-urile clasice",
+          "Cuvintele încrucișate",
+          "Sudoku",
+          "Jocul de 15",
+          "Nonogramele",
+          "Problemele de logică pe grilă"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Why We Play",
+        "sujets": [
+          "Game Theory",
+          "Nash Equilibrium",
+          "Zero-Sum Games",
+          "The Gambler's Fallacy",
+          "Probability",
+          "Pattern Recognition",
+          "Strategic Thinking",
+          "Play in Animals",
+          "Why Kids Play Pretend",
+          "Why Winning Feels So Good"
+        ]
+      },
+      "de": {
+        "titre": "Warum wir spielen",
+        "sujets": [
+          "Spieltheorie",
+          "Das Nash-Gleichgewicht",
+          "Nullsummenspiele",
+          "Der Spielerfehlschluss",
+          "Wahrscheinlichkeit",
+          "Mustererkennung",
+          "Strategisches Denken",
+          "Spielen bei Tieren",
+          "Warum Kinder Rollenspiele spielen",
+          "Warum Gewinnen so gut tut"
+        ]
+      },
+      "it": {
+        "titre": "Perché giochiamo",
+        "sujets": [
+          "La teoria dei giochi",
+          "L'equilibrio di Nash",
+          "I giochi a somma zero",
+          "La fallacia del giocatore",
+          "La probabilità",
+          "Il riconoscimento di schemi",
+          "Il pensiero strategico",
+          "Il gioco negli animali",
+          "Perché i bambini giocano a fare finta",
+          "Perché vincere è così bello"
+        ]
+      },
+      "fr": {
+        "titre": "Pourquoi on joue",
+        "sujets": [
+          "Théorie des jeux",
+          "Équilibre de Nash",
+          "Jeux à somme nulle",
+          "Erreur du joueur",
+          "Probabilités",
+          "Reconnaissance des formes",
+          "Pensée stratégique",
+          "Le jeu chez les animaux",
+          "Pourquoi les enfants jouent à faire semblant",
+          "Pourquoi gagner fait autant de bien"
+        ]
+      },
+      "hu": {
+        "titre": "Miért játszunk",
+        "sujets": [
+          "Játékelmélet",
+          "Nash-egyensúly",
+          "Zéróösszegű játékok",
+          "A szerencsejátékos tévedése",
+          "Valószínűség",
+          "Mintafelismerés",
+          "Stratégiai gondolkodás",
+          "Játék az állatoknál",
+          "Miért játszanak szerepjátékot a gyerekek",
+          "Miért olyan jó nyerni"
+        ]
+      },
+      "tr": {
+        "titre": "Neden oynuyoruz",
+        "sujets": [
+          "Oyun teorisi",
+          "Nash dengesi",
+          "Sıfır toplamlı oyunlar",
+          "Kumarbaz yanılgısı",
+          "Olasılık",
+          "Örüntü tanıma",
+          "Stratejik düşünme",
+          "Hayvanlarda oyun",
+          "Çocuklar neden evcilik oynar",
+          "Kazanmak neden bu kadar iyi gelir"
+        ]
+      },
+      "sv": {
+        "titre": "Varför vi spelar",
+        "sujets": [
+          "Spelteori",
+          "Nashjämvikt",
+          "Nollsummespel",
+          "Spelarens felslut",
+          "Sannolikhet",
+          "Mönsterigenkänning",
+          "Strategiskt tänkande",
+          "Lek hos djur",
+          "Varför barn leker låtsaslekar",
+          "Varför det känns så bra att vinna"
+        ]
+      },
+      "ro": {
+        "titre": "De ce ne jucăm",
+        "sujets": [
+          "Teoria jocurilor",
+          "Echilibrul Nash",
+          "Jocurile cu sumă nulă",
+          "Eroarea jucătorului",
+          "Probabilitatea",
+          "Recunoașterea tiparelor",
+          "Gândirea strategică",
+          "Joaca la animale",
+          "De ce copiii se joacă de-a ceva",
+          "De ce câștigul e atât de plăcut"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. learn the rules tonight and teach it to someone this weekend.",
+        "gras": "OR.. keep playing the same three games forever."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. lern heute abend die spielregeln und bring es am wochenende jemandem bei.",
+        "gras": "ODER.. spiel weiter für immer dieselben drei spiele."
+      },
+      "it": {
+        "texte": "salvalo e scegli il gioco da cui partire. impara le sue regole stasera e insegnale a qualcuno nel weekend.",
+        "gras": "O.. continua a giocare agli stessi tre giochi per sempre."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. apprends les règles ce soir et apprends-les à quelqu'un ce week-end.",
+        "gras": "OU.. continue de jouer aux trois mêmes jeux pour toujours."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. tanuld meg ma este a szabályait, és a hétvégén tanítsd meg másnak is.",
+        "gras": "VAGY.. játszd örökké ugyanazt a három játékot."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. kurallarını bu gece öğren ve hafta sonu birine öğret.",
+        "gras": "YA DA.. sonsuza kadar aynı üç oyunu oyna."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett att börja med. lär dig reglerna i kväll och visa en kompis i helgen.",
+        "gras": "ELLER.. fortsätt spela samma tre spel för alltid."
+      },
+      "ro": {
+        "texte": "salvează asta și alege unul ca să începi. învață-i regulile în seara asta și arată-l cuiva în weekend.",
+        "gras": "SAU.. joacă mereu aceleași trei jocuri."
+      }
+    }
+  ]
+}

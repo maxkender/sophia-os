@@ -1,0 +1,3314 @@
+{
+ "id": "sg-068",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "1f54d720-7099-40fe-ae26-2bc69fbee635",
+ "titre": {
+  "fr": "Compétences 10/10 qui t'épargnent des galères",
+  "en": "10/10 skills that spare you the hassle",
+  "de": "10/10-Skills, die dir Stress ersparen",
+  "it": "Competenze 10/10 che ti evitano un sacco di guai",
+  "pt-BR": "Habilidades 10/10 que te poupam dor de cabeça",
+  "tr": "Seni dertten kurtaran 10/10 beceriler",
+  "ro": "Abilități 10/10 care te scapă de bătăi de cap",
+  "cs": "Dovednosti 10/10, které ti ušetří starosti",
+  "hu": "10/10 készségek, amik megkímélnek a bosszúságtól",
+  "el": "Δεξιότητες 10/10 που σε γλιτώνουν από μπελάδες",
+  "sr": "Veštine 10/10 koje ti štede živce",
+  "es": "Habilidades 10/10 que te ahorran muchos líos",
+  "es-419": "Habilidades 10/10 que te ahorran dolores de cabeza",
+  "pl": "Umiejętności 10/10, które oszczędzą ci kłopotów",
+  "sk": "Zručnosti 10/10, ktoré ti ušetria starosti",
+  "hr": "Vještine 10/10 koje ti štede živce",
+  "sv": "10/10 färdigheter som besparar dig strul",
+  "lv": "10/10 prasmes, kas pasargā no raizēm",
+  "bg": "Умения 10/10, които ти спестяват главоболия",
+  "fi": "10/10 taidot, jotka säästävät harmeilta",
+  "lt": "10/10 įgūdžiai, kurie apsaugo nuo rūpesčių"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 qui t'épargnent des galères #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills that spare you the hassle #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, die dir Stress ersparen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 che ti evitano un sacco di guai #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 que te poupam dor de cabeça #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Seni dertten kurtaran 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 care te scapă de bătăi de cap #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které ti ušetří starosti #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek, amik megkímélnek a bosszúságtól #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 που σε γλιτώνουν από μπελάδες #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 koje ti štede živce #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 que te ahorran muchos líos #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 que te ahorran dolores de cabeza #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, które oszczędzą ci kłopotów #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré ti ušetria starosti #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje ti štede živce #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter som besparar dig strul #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, kas pasargā no raizēm #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, които ти спестяват главоболия #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, jotka säästävät harmeilta #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kurie apsaugo nuo rūpesčių #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - rithu",
+  "url": "https://www.tiktok.com/music/original-sound-7514851905760512799"
+ },
+ "notes": "Déclinaison G2 de sg-049 (04/12) : même promesse (« Compétences 10/10 qui t'épargnent des galères »), couverture neuve dans son style, musique de sg-049 ; 5 gestes pratiques jamais faits chez nous : utiliser un extincteur, trier ses déchets, changer une ampoule de phare, puis Sophia en étape 4 (cta B, « EN SAVOIR / UN PEU PLUS »), décoller une étiquette (résidus de colle), économiser sa batterie. Écarts faute de vidéo native : lv phare → dégivrer le pare-brise (ReTV), lv étiquette → laver un vase étroit (darigudri), lv batterie → ouvrir une valise verrouillée (darigudri) ; sr tri des déchets → recycler le plastique (Brainz TV) ; fi batterie → mieux utiliser son téléphone (Tekniikkaluola).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUI T'ÉPARGNENT",
+      "cap": 150
+     },
+     {
+      "t": "DES GALÈRES",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "THAT SPARE YOU",
+      "cap": 150
+     },
+     {
+      "t": "THE HASSLE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "DIE DIR STRESS",
+      "cap": 150
+     },
+     {
+      "t": "ERSPAREN",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "CHE TI EVITANO",
+      "cap": 150
+     },
+     {
+      "t": "UN SACCO DI GUAI",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE TE POUPAM",
+      "cap": 150
+     },
+     {
+      "t": "DOR DE CABEÇA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "SENİ DERTTEN",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "KURTARAN",
+      "cap": 160
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "CARE TE SCAPĂ",
+      "cap": 150
+     },
+     {
+      "t": "DE BĂTĂI DE CAP",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTERÉ TI UŠETŘÍ",
+      "cap": 150
+     },
+     {
+      "t": "STAROSTI",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "AMIK MEGKÍMÉLNEK",
+      "cap": 150
+     },
+     {
+      "t": "A BOSSZÚSÁGTÓL",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΠΟΥ ΣΕ ΓΛΙΤΩΝΟΥΝ",
+      "cap": 150
+     },
+     {
+      "t": "ΑΠΟ ΜΠΕΛΑΔΕΣ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KOJE TI ŠTEDE",
+      "cap": 150
+     },
+     {
+      "t": "ŽIVCE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE TE AHORRAN",
+      "cap": 150
+     },
+     {
+      "t": "MUCHOS LÍOS",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE TE AHORRAN",
+      "cap": 150
+     },
+     {
+      "t": "DOLORES DE CABEZA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTÓRE OSZCZĘDZĄ",
+      "cap": 150
+     },
+     {
+      "t": "CI KŁOPOTÓW",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTORÉ TI UŠETRIA",
+      "cap": 150
+     },
+     {
+      "t": "STAROSTI",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KOJE TI ŠTEDE",
+      "cap": 150
+     },
+     {
+      "t": "ŽIVCE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "SOM BESPARAR",
+      "cap": 150
+     },
+     {
+      "t": "DIG STRUL",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KAS PASARGĀ",
+      "cap": 150
+     },
+     {
+      "t": "NO RAIZĒM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "КОИТО ТИ СПЕСТЯВАТ",
+      "cap": 150
+     },
+     {
+      "t": "ГЛАВОБОЛИЯ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "JOTKA SÄÄSTÄVÄT",
+      "cap": 150
+     },
+     {
+      "t": "HARMEILTA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KURIE APSAUGO",
+      "cap": 150
+     },
+     {
+      "t": "NUO RŪPESČIŲ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "UTILISER",
+     [
+      {
+       "t": "UN EXTINCTEUR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "n2UU1Dc4W44",
+     "titre": "Comment utiliser un extincteur ?",
+     "chaine": "Sdis Isère - Sdis 38",
+     "vues": "128 k vues",
+     "date": "il y a 4 ans",
+     "duree": "1:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSuknmbNa5xYdK6Q-Fp3tCjmaK_2yM5rj_kHmAdmOwvYA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "USE A",
+     [
+      {
+       "t": "FIRE EXTINGUISHER",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DQeAwADGi0M",
+     "titre": "How to Use a Fire Extinguisher",
+     "chaine": "San José Fire Department",
+     "vues": "296K views",
+     "date": "3 years ago",
+     "duree": "4:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k1s5p2jqBvss96vjld__gOGBqSdCnujJ7eq7j14mvQU_U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN FEUERLÖSCHER",
+     [
+      {
+       "t": "BENUTZEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8pESRFtuo0g",
+     "titre": "112 - Tutorial - 03 - Feuerlöscher",
+     "chaine": "BerlinerFeuerwehrTV",
+     "vues": "124.901 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/HXENuQxvjHmSbD2e110HSqpcec9pYEy1moaPWKRLZJxZlBX6bxq6oZM4tHL-dYi8Ofgwg1DqDIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "USARE",
+     [
+      {
+       "t": "UN ESTINTORE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3UIdLFg7KFM",
+     "titre": "Episodio 9: L'uso dell'estintore",
+     "chaine": "Feinar Srl",
+     "vues": "35K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "5:40",
+     "avatar": "https://yt3.ggpht.com/RvMkphM4FLaSLjm-fhBNN3ZZw9XqFId6KQ_qEZ4Hcd9d86XFis9kMzpzf5wFTQepL11ngSdNPJE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "USAR UM",
+     [
+      {
+       "t": "EXTINTOR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3_XuSJveznY",
+     "titre": "Uso do extintor",
+     "chaine": "EAD CBMES",
+     "vues": "227 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "0:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klya34cHaKB3Apz6f_YzcjFHNnAF-V_VXJSgtKNQTCoA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "YANGIN TÜPÜNÜ",
+     [
+      {
+       "t": "KULLANMAK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "u7emv-g_5Xg",
+     "titre": "YANGIN TÜPÜ NASIL KULLANILIR? | YANGIN TÜPÜ | YANGIN SÖNDÜRME TÜPÜ NASIL KULLANILIR?",
+     "chaine": "KEŞFET TV 35",
+     "vues": "102 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "2:53",
+     "avatar": "https://yt3.ggpht.com/m2DRTJmoDLQPluIHPC7zIt_1fNczKAX4Fvj94orMtnQYDbwZIlKKMa57okPJx0cPIivLVBuk3w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FOLOSEȘTI",
+     [
+      {
+       "t": "UN STINGĂTOR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ft9ung8hLNU",
+     "titre": "Cum utilizăm un stingător de incendiu cu pulbere",
+     "chaine": "Prefectura Cluj",
+     "vues": "33 K vizionări",
+     "date": "acum 10 ani",
+     "duree": "3:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k-rmPP5kgYW16i61kY6G3pxTOyKzoUJzKapGmPMapi0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "POUŽÍT",
+     [
+      {
+       "t": "HASICÍ PŘÍSTROJ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "75JGyLvT5Fw",
+     "titre": "Jak použít hasicí přístroj",
+     "chaine": "Požární služby Ústí n.L. spol. s r.o.",
+     "vues": "55 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "1:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kQbAggBaPdCjuyH2NVAJEtarlc2sYfrxXzaTu_x2o5fA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A TŰZOLTÓ KÉSZÜLÉKET",
+     [
+      {
+       "t": "HASZNÁLNI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "falEeU2xCm0",
+     "titre": "A tűzoltókészülék használata",
+     "chaine": "beol.hu",
+     "vues": "24 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "1:04",
+     "avatar": "https://yt3.ggpht.com/yrQenNQlX3Mb6nY6JaMO6tNiM65xDzjunP-NqCQu1GPdGAuB6zFCJN7LT_M_i5zsuNIg_YnWkQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΧΡΗΣΙΜΟΠΟΙΕΙΣ",
+     [
+      {
+       "t": "ΠΥΡΟΣΒΕΣΤΗΡΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rg7ggEWakng",
+     "titre": "Χρήση των 4 ειδών πυροσβεστήρων στην πράξη.",
+     "chaine": "Ομάδα 10 - Πυροσβεστική Ακαδημία 2021",
+     "vues": "14 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "1:46",
+     "avatar": "https://yt3.ggpht.com/BuqGHfLQzyY-bGsDH4hpileHQKbpUnNfWbakOCfOLAEsdMm9mXqAgqAXNvnq8vMZdyechWtl=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "KORISTITI",
+     [
+      {
+       "t": "PP APARAT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QaeuoEGMpAw",
+     "titre": "Uputstvo za korišćenje P.P.Aparata",
+     "chaine": "Aca Jelic",
+     "vues": "11 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "0:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koSPZa5A-8fXQ2L_eeR2FtTbYfaYExsfmmzM6aTHDhNz5_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "USAR",
+     [
+      {
+       "t": "UN EXTINTOR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mSVPduhaHyg",
+     "titre": "Como utilizar un extintor en caso de incendio",
+     "chaine": "David Delhom",
+     "vues": "406 K visualizaciones",
+     "date": "hace 12 años",
+     "duree": "7:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k1fxnCJbgQZs6_kFPet8iCVmFiI9XywEOUK84i3zrir_U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "USAR",
+     [
+      {
+       "t": "UN EXTINTOR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ftUJSDHQgUs",
+     "titre": "Pasos para usar un Extintor contra incendios - Tecmoser SAS",
+     "chaine": "Tecmoser SAS",
+     "vues": "715 k vistas",
+     "date": "hace 10 años",
+     "duree": "1:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_naBQFt3xvBktllh5m_X4W1VQu8I2MmnpRqQZRYKMlU0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UŻYĆ",
+     [
+      {
+       "t": "GAŚNICY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Aa_niXdG9NE",
+     "titre": "JAK UŻYĆ GAŚNICY?",
+     "chaine": "K-PAX STUDIO FILMOWE",
+     "vues": "46 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "1:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgqvksnG6IoZ7IqahzJpcJZOp2BsXZqark48CVknEOVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POUŽIŤ",
+     [
+      {
+       "t": "HASIACI PRÍSTROJ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zvQvLu27Rdg",
+     "titre": "Ako používať hasiaci prístroj",
+     "chaine": "FIREcontrol s. r. o.",
+     "vues": "3,2 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "0:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lPuOeicun9OXp3oJZCMXmMS6PgjEBBW0SV3TZ2AdS92Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "KORISTITI",
+     [
+      {
+       "t": "VATROGASNI APARAT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SH5kayRUHAU",
+     "titre": "Kako koristiti vatrogasni aparat?",
+     "chaine": "Hrvatska vatrogasna zajednica",
+     "vues": "28 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFHaqHd1_9SH9NpmZXzsWa_Q4B8_QSXDP_lcLmSpbNeg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "ANVÄNDA EN",
+     [
+      {
+       "t": "BRANDSLÄCKARE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kq8_dK2x0rc",
+     "titre": "Hur använder man en pulversläckare?",
+     "chaine": "Storstockholms brandförsvar",
+     "vues": "28 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nu9HWybxi83yS8eZfzT_CMN1sXlSAe0MgrhTs58g3LNQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LIETOT",
+     [
+      {
+       "t": "UGUNSDZĒSĪBAS APARĀTU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lF6IMPjmp7c",
+     "titre": "Aizdegusies automašīna! Kā lietot ugunsdzēsības aparātu?",
+     "chaine": "VUGD",
+     "vues": "6,1 tūkst. skatījumu",
+     "date": "pirms 8 gadiem",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lGNlafec-Ql-g8c-XnX958FAyymAvnJ4DKy7O3ftqB_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ИЗПОЛЗВАШ",
+     [
+      {
+       "t": "ПОЖАРОГАСИТЕЛ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "55HcJjEi9Kg",
+     "titre": "Как се използва пожарогасител",
+     "chaine": "СТС Инженеринг",
+     "vues": "2,6 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "3:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mwgfrCCzwebeTkBojMDcqwNNY4Ta4i5mHv_bZa69O8OQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KÄYTTÄÄ",
+     [
+      {
+       "t": "SAMMUTINTA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ARXr3y-oPVs",
+     "titre": "KÄSISAMMUTTIMEN KÄYTTÖ",
+     "chaine": "Kymenlaakson pelastuslaitos",
+     "vues": "2,7 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "0:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kEtawxEoU5LwXL_s5yJKwUPSHooW1tis_kT_tkHz0pWg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "NAUDOTIS",
+     [
+      {
+       "t": "GESINTUVU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fQPkR6-lFBA",
+     "titre": "Priešgaisrinė Sauga - Kaip Naudotis Gesintuvu",
+     "chaine": "Golden Monkey",
+     "vues": "23 tūkst. peržiūrų",
+     "date": "prieš 12 metų",
+     "duree": "9:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNb3EytnWF5Id-KsHVxaUo0xps2_KhEXUotzw6jwZnRoc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "TRIER",
+     [
+      {
+       "t": "SES DÉCHETS",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fZHPKpaE0ZA",
+     "titre": "Comment Bien Trier ses Dechets 👍♻️",
+     "chaine": "Jamy - Epicurieux",
+     "vues": "499 k vues",
+     "date": "il y a 3 ans",
+     "duree": "8:01",
+     "avatar": "https://yt3.ggpht.com/PmI8M3fQcLUOPc9oU6PO86lVIdlqwQPQ5K4T_s5YWOei67zPRJ1Knq6pzKawZNWh2Ls7H4w2Dg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SORT",
+     [
+      {
+       "t": "YOUR RECYCLING",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BnwdpR_2idA",
+     "titre": "How to Recycle Correctly | Sustainability Tips | WWF",
+     "chaine": "WWF UK",
+     "vues": "42K views",
+     "date": "5 years ago",
+     "duree": "6:03",
+     "avatar": "https://yt3.ggpht.com/H7gonc4MIOKhPQxNBUeV_iBHZ_rJKIUUU3HrUMCRiXWKE-NLH6Go9QLPooEszJSIIY-ojX4Og5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "MÜLL RICHTIG",
+     [
+      {
+       "t": "TRENNEN",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UMVyEvymYdI",
+     "titre": "Müll richtig trennen - warum heißt es Wertstoffhof? | Der Elefant | WDR",
+     "chaine": "Der Elefant",
+     "vues": "529.025 Aufrufe",
+     "date": "vor 7 Monaten",
+     "duree": "7:29",
+     "avatar": "https://yt3.ggpht.com/2lFxzlVodoKwF_7uAD34uocVHTOGu-MUEVeaEuDmVDnMzn0dGUS64-M1CVYtJCu0ny9VVU6rlA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE LA",
+     [
+      {
+       "t": "DIFFERENZIATA",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "82zaU2Fxebw",
+     "titre": "Dove e come lo butti? Guida alla raccolta differenziata",
+     "chaine": "Altroconsumo",
+     "vues": "21K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "2:39",
+     "avatar": "https://yt3.ggpht.com/SZGK0qpe7oaUga3XSAPEqI8W3Onvb52uk7Iq-FjugYMGZEUSU2ikoCkEsoSeQKSQn1QMvBKDu2s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "SEPARAR",
+     [
+      {
+       "t": "O LIXO",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xNYZQpT6aB0",
+     "titre": "Como separar o SEU LIXO em CASA !",
+     "chaine": "Ecocanal",
+     "vues": "30 mil visualizações",
+     "date": "há 8 anos",
+     "duree": "7:34",
+     "avatar": "https://yt3.ggpht.com/eijQFxcMkPxqDPXDt2ZsmSQzMlgSGpHxG4SDakrGEOmk8FIDqwgKDfP5ucDH3Ala3HD2ysFq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ATIKLARI",
+     [
+      {
+       "t": "AYRIŞTIRMAK",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eV0IK1QaY6s",
+     "titre": "Geri Dönüşüm Nedir? Nasıl Yapılır?",
+     "chaine": "Bilgi Elması",
+     "vues": "17 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "2:18",
+     "avatar": "https://yt3.ggpht.com/r7I6tHpzG55KquTe2OXHEQ3-NcGQl4gd8HxL5mwyYrLVc6X2m5jGvVgDZKackSFDhRUxHJnL=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ SORTEZI",
+     [
+      {
+       "t": "DEȘEURILE",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xW1tT-ntV6E",
+     "titre": "Cum colectăm selectiv? Oradea Colectează Selectiv",
+     "chaine": "Primăria Oradea",
+     "vues": "17 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "1:37",
+     "avatar": "https://yt3.ggpht.com/LohnDOAL0gWgyC2ZJvvTgwed_G_ceAQ6xh3AZjshcorrWqLpU3RujmqS4drJGHYXqqDWUx3LQOk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "TŘÍDIT",
+     [
+      {
+       "t": "ODPAD",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SWrjBeTRc6g",
+     "titre": "10 odpadků, které třídíme špatně. PROČ?",
+     "chaine": "TEN SMLSAL",
+     "vues": "29 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/Vb2C1XK4EMrIxrnsea6slnfYKPIkcaiyRqa4Izq9zSgl8XGXRIkBloYzM8Zk7x9xd_Xe0uo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "SZELEKTÍVEN",
+     [
+      {
+       "t": "GYŰJTENI",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eHIMAPoMT0s",
+     "titre": "8 dolog, amit nem mertél megkérdezni a szelektíven gyűjtésről | Képbehozó",
+     "chaine": "Index.hu",
+     "vues": "116 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "6:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nW_u4BFaEMCzWC6nxSIsH7Jf-ckyAu5xONjA5H6tMx=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΝΕΙΣ",
+     [
+      {
+       "t": "ΑΝΑΚΥΚΛΩΣΗ",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "79hKtPs4weU",
+     "titre": "Ποια είναι η διαδικασία ανακύκλωσης",
+     "chaine": "ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΕΙΑ ΑΞΙΟΠΟΙΗΣΗΣ ΑΝΑΚΥΚΛΩΣΗΣ",
+     "vues": "16 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "2:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kSb1mKsakFDK_MWZX6kcZRcswV7eb10ItOuYl8GGLJCQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "RECIKLIRATI",
+     [
+      {
+       "t": "PLASTIKU",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3HThm0o52t4",
+     "titre": "5 minuta za hemiju - Reciklaža plastike",
+     "chaine": "Brainz TV",
+     "vues": "9,3 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "4:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2e4hC3nHGVvGYV_MfseuFhznwZO3Exl6UriOuhKGK=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "SEPARAR",
+     [
+      {
+       "t": "LA BASURA",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YiHTNfKJwAw",
+     "titre": "¿Cómo reciclar? - Guía completa de reciclaje - Algohayquehacer",
+     "chaine": "Algo hay que hacer",
+     "vues": "1,6 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "4:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mB9eP6qcUHMgjR5LUJiqe7jtzMSWirYhOoHTVYGpn4Rg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "SEPARAR",
+     [
+      {
+       "t": "LA BASURA",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BofiLgHVT-w",
+     "titre": "Separación de residuos: cómo reciclar en casa",
+     "chaine": "Prensa GCBA",
+     "vues": "34 k vistas",
+     "date": "hace 8 años",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/74tbGC6DmjIv4ewtwv0mnJf1VsP7HEUxcw1gJBofHzJ3Dvvp7EYo1O-3dqf2ruSRYIYnw-XKLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SEGREGOWAĆ",
+     [
+      {
+       "t": "ŚMIECI",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VXtx46pSyk4",
+     "titre": "Recykling i segregacja śmieci, czy na pewno WŁAŚCIWIE SEGREGUJESZ odpadki?",
+     "chaine": "Niby wiesz",
+     "vues": "17 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kgsC0TnmXfFhHTsWX3FS4Dl0Vj_Kg80iGC3ZGMQtysZQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "TRIEDIŤ",
+     [
+      {
+       "t": "ODPAD",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MWleWdhLthk",
+     "titre": "Triedime správne - domáci odpad",
+     "chaine": "Mesto Spišská Belá",
+     "vues": "49 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "1:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lVQEs8pjWyouW03rrgChZh2QDE4DqF46d2briKY9Pz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RAZVRSTATI",
+     [
+      {
+       "t": "OTPAD",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NSYsQ2nu7fg",
+     "titre": "Izbjegnite kaznu: Ovo su pravila za razvrstavanje otpada I Dnevnik.hr",
+     "chaine": "NOVA TV",
+     "vues": "3,5 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "5:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kG0BHuijXNyr_qjZ6SAkz-X-HBKBRBh1gTsrz0hhTw21c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SORTERA",
+     [
+      {
+       "t": "SOPORNA",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oG_Ki0dSrO8",
+     "titre": "Så sorterar du i fyrfackskärlen",
+     "chaine": "VASYD1",
+     "vues": "2,3 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "0:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nI1JBJh6I7sgpFdZ0gVQkCwIa5myl0fWk0MUDFiQLszBw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ŠĶIROT",
+     [
+      {
+       "t": "ATKRITUMUS",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ReVAxDA1Lfo",
+     "titre": "ZAĻĀ JOSTA: Kā pareizi šķirot atkritumus - PLASTMASA (1.sērija)",
+     "chaine": "Zaļā josta",
+     "vues": "31 tūkst. skatījumu",
+     "date": "pirms 10 gadiem",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcZcuR9OFDs0THpdGtovG0EcgWDCxVkswiVIRdhdCFNg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СЪБИРАШ",
+     [
+      {
+       "t": "РАЗДЕЛНО",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pXs0KJCyB2Y",
+     "titre": "Как правилно да събираме разделно хартиени и картонени отпадъци?",
+     "chaine": "Община Благоевград",
+     "vues": "19 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/0BPF0hUTYDL2S0jzpFo3FZSqY20OBTXt9n5RP2oXM6GlpVcNlYxn-770DCp0e74dDkPFRKr1WA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LAJITELLA",
+     [
+      {
+       "t": "JÄTTEET",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "T9iU-_LC5sU",
+     "titre": "Jätteiden lajittelu ja kierrätys",
+     "chaine": "MartatTV",
+     "vues": "29 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "2:26",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "RŪŠIUOTI",
+     [
+      {
+       "t": "ATLIEKAS",
+       "couleur": "#3f8f4f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6fj2AzS4tls",
+     "titre": "Rūšiuoju dabar. Kaip teisingai rūšiuoti atliekas?",
+     "chaine": "Gerų Naujienų TV",
+     "vues": "21 tūkst. peržiūrų",
+     "date": "prieš 8 metus",
+     "duree": "6:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnNn-zfjyJZ-6V0LkXruLoOG-ItiYqJU6vjXK9eNM6zcQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "CHANGER UNE",
+     [
+      {
+       "t": "AMPOULE DE PHARE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uHDhOo24pZQ",
+     "titre": "Phare de voiture. CHANGER UNE AMPOULE",
+     "chaine": "BRIC A BRAC",
+     "vues": "156 k vues",
+     "date": "il y a 12 ans",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kuHgiLSzQJcRWiy9gY418gTMr4d_ERnHhnZlvYI2vyLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "CHANGE A",
+     [
+      {
+       "t": "HEADLIGHT BULB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HO3IXM3XkUU",
+     "titre": "How to Replace a Headlight Bulb (Tips and Tricks)",
+     "chaine": "ChrisFix",
+     "vues": "2.4M views",
+     "date": "12 years ago",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lsMlPXxQcSMI_EveG6eb7sd1T9vFkEQrXKruSjabO_ANY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DAS ABBLENDLICHT",
+     [
+      {
+       "t": "WECHSELN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5Qky9Rn6hk0",
+     "titre": "Abblendlicht wechseln, VW, Birne tauschen, H7 Leuchtmittel ersetzen",
+     "chaine": "Einfach Machen! by Jimmy Habich.",
+     "vues": "119.371 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/N6h0_t8Ghttjib8SUT_5YmjPEiNzfcVSxRqs083eKN5nd5JZBiEo5OcUndbxomMVRCZGLHR7-Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CAMBIARE LA",
+     [
+      {
+       "t": "LAMPADINA DEL FARO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YaXgMSEmHOs",
+     "titre": "COME SOSTITUIRE LA LAMPADINA DI UN AUTOMOBILE | TUTORIAL PRATICO",
+     "chaine": "Carter-Cash Italia",
+     "vues": "81K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "5:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nPGmL7-p2Fxtm5Lpg1uzwz6LSEJ6-8jkCL1CMytJ-NGg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TROCAR A",
+     [
+      {
+       "t": "LÂMPADA DO FAROL",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Bptf1txAxZM",
+     "titre": "Como trocar a lâmpada do farol: passo a passo",
+     "chaine": "AutoPapo",
+     "vues": "285 mil visualizações",
+     "date": "há 8 anos",
+     "duree": "0:54",
+     "avatar": "https://yt3.ggpht.com/H8VEo0gkhhLs5UzOvVJ-wFdosX2q6ZLsk38xQF4rHKljFd758GBhcqQ7ZR9liblAsB7ZzCTJAw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "FAR AMPULÜNÜ",
+     [
+      {
+       "t": "DEĞİŞTİRMEK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HlWyI2hWPcs",
+     "titre": "Corolla ön far ampul değişimi 👍 İki dakikada hallet",
+     "chaine": "kendin yaparsın",
+     "vues": "93 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/iZu7lJSIPD1nuUOyqleeuILbN9CEMacjxGvBAnvlemXIuVNqe3BTkOSfm0RgHemelPFWZvQy4f4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ SCHIMBI",
+     [
+      {
+       "t": "BECUL DE FAR",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1tCyv36L_5w",
+     "titre": "TUTORIAL: Cum schimbi bec far cu lupa (faza scurta H7) la VW Passat B6 3C in 8 pasi simpli",
+     "chaine": "TUTORIALE AUTO",
+     "vues": "240 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "6:33",
+     "avatar": "https://yt3.ggpht.com/hFGp7_izUnD7RT8O0D74ji9UYo9QkTYoainefFFkP-0VdmBnYxB0MvB6Blld41pCYzLpJsMOKJg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VYMĚNIT",
+     [
+      {
+       "t": "ŽÁROVKU VE SVĚTLE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_CAjkUlyf6I",
+     "titre": "Jak vyměnit žárovku předního světlometu u auta Škoda Octavia 2 Tour",
+     "chaine": "Wekon",
+     "vues": "168 tis. zhlédnutí",
+     "date": "před 9 lety",
+     "duree": "4:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ndL9rvXZiiIxUkkM_8atqW1fa4zz9h2zjkp3_B8XtHx70=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FÉNYSZÓRÓ IZZÓT",
+     [
+      {
+       "t": "CSERÉLNI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KTbumjv_Y8U",
+     "titre": "Izzócsere - Hogyan cseréljünk izzót szakszerűen!",
+     "chaine": "Bárdi Autó",
+     "vues": "265 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "1:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvkD6JPIfXtQCTyLLK-IRw5HDwD_AHLmlbOeKvhiRSMg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΑΛΛΑΖΕΙΣ",
+     [
+      {
+       "t": "ΛΑΜΠΑ ΦΑΝΟΥ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z_mV6tnS-4k",
+     "titre": "Αντικατάσταση Λαμπτήρα Εμπρόσθιου Φαναριού",
+     "chaine": "KTEOHellas AUTOVISION",
+     "vues": "52 χιλ. προβολές",
+     "date": "πριν από 12 έτη",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/NBgsmGCvTrEHkJkNVEqFjYZRSgEhogiNtnLCrsklyWhlW7yXaghl6QqGLShmZXOLsJw2obTgXq4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZAMENITI",
+     [
+      {
+       "t": "SIJALICU FARA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zjAuRMiWBck",
+     "titre": "Punto 2 zamena sijalice H7",
+     "chaine": "Fiat Tutorials",
+     "vues": "34 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "0:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKghGoaZ8rGn586WC4rdno-HAoeh5oA0gi3HHbD2vwkbY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CAMBIAR LA",
+     [
+      {
+       "t": "BOMBILLA DEL FARO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LiInnYYfxeA",
+     "titre": "Como Cambiar Bombilla Faro Delantero | Peugeot 308 | Luz De Cruce",
+     "chaine": "Vegacar engine",
+     "vues": "31 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "3:21",
+     "avatar": "https://yt3.ggpht.com/_I9TqkN6ZgkLmIreueCzFdg-2V8IvV74xzoe_qG15uAhAG2cywZeRJhJvuC7jeWlFpaHW8oz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CAMBIAR EL",
+     [
+      {
+       "t": "FOCO DEL FARO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FpoTZFcYNnA",
+     "titre": "Como cambiar el foco (altas y bajas) de un Chevrolet Beat",
+     "chaine": "Edgar Alan García Medina",
+     "vues": "243 k vistas",
+     "date": "hace 7 años",
+     "duree": "2:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lGaglJ2blzTr-bsrf7ZTmY26wfkDCZH242lAMl-g4KOQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYMIENIĆ",
+     [
+      {
+       "t": "ŻARÓWKĘ W LAMPIE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QxgBQxqDdUs",
+     "titre": "Jak wymienić żarówkę  H4 świateł mijania w Toyocie Yaris II [Vteka]",
+     "chaine": "Vteka",
+     "vues": "216 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "2:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvw0zZfa6F852iSQbom8KDswdocKbd9eRmQSFromzFbVw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYMENIŤ",
+     [
+      {
+       "t": "ŽIAROVKU V SVETLE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_wYJP-fVQSQ",
+     "titre": "Ako Vymeniť Žiarovku na Hlavnom Svetlomete - Hyundai ix20 [M.T.J. Show]",
+     "chaine": "M.T.J.",
+     "vues": "21 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/0DY-3N-7Wc4Q1fsl0Q3nDLt-cvV42Nl_SicvBW8Z4M315cMQQ7XmHaZss8VDTUvAiwNBoyhrcMU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PROMIJENITI",
+     [
+      {
+       "t": "ŽARULJU SVJETLA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DuwR4_IYKOc",
+     "titre": "Kako promijeniti žarulju na glavnim svjetlima? - Ispravno je sigurno by cvh",
+     "chaine": "AutoMarket.hr",
+     "vues": "63 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "3:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nREY8nVC6PX8YVzDJtS4gD45D9mduzL9etuxfoY8m5CCQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BYTA",
+     [
+      {
+       "t": "BILLAMPOR",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lJVQobsGq-c",
+     "titre": "Byta lampor - så gör du",
+     "chaine": "Mekonomen Sverige",
+     "vues": "458 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "1:53",
+     "avatar": "https://yt3.ggpht.com/_P2qptVBB3YkxtFYcn3ndvBwcocAjCNU7NPrPJvTn8mgvmtjpCRwmdMx1tpK00O5xFxsIaQBAQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "NOTĪRĪT",
+     [
+      {
+       "t": "AIZSALUŠU STIKLU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "38jBJoNBtNg",
+     "titre": "ReTV: Kā pareizi un ātrāk notīrīt mašīnu aizsalušos vējstiklus?",
+     "chaine": "ReTV",
+     "vues": "667 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "3:47",
+     "avatar": "https://yt3.ggpht.com/Nzd1rrZMfTieFOGje7mtetL6WXo5GGmh-qiVUXpQmBcshay2KV03h8ml2xn2I9bFUnyH97qbMw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СМЕНИШ",
+     [
+      {
+       "t": "КРУШКА НА ФАР",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1nG3ywT_QSk",
+     "titre": "Как се сменят крушките на преден ляв и десен фар на Опел Корса Д ?",
+     "chaine": "Борса за Части (BorsaZaChasti.com)",
+     "vues": "80 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "9:08",
+     "avatar": "https://yt3.ggpht.com/tdy7NH1TgpLpDdjY46gxyNHW4kx-YKYYjSzL-vdK7DLHtiH3VN8wwZsZsMoRJIvizbBO7pAQlQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "VAIHTAA",
+     [
+      {
+       "t": "AJOVALON POLTIN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RQRbXaR9XII",
+     "titre": "Auton polttimon / lampun vaihto (H7 ja H1) – miten se tehdään oikein?",
+     "chaine": "REDGO Hinaus- ja Tiepalvelut (aiemmin Falck)",
+     "vues": "185 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/sKjjBicDFplUfKAODPeluNP6z0vurZWU3tZANy03q7oX8PvBo_EwWCTLjfbtVxTvDOoOMOAPuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAKEISTI",
+     [
+      {
+       "t": "ŽIBINTO LEMPUTĘ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Kn3itgpwBPg",
+     "titre": "Smart Fortwo Lemputės keitimas. GregAUTO TV",
+     "chaine": "GregAUTO TV",
+     "vues": "268 peržiūros",
+     "date": "prieš 3 metus",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/KmC9PaHTrGPKCUI7U-xJo0edK-HKOvMMyzJw-yMpLSfXZN6DvOggJJxbtMIEhyJIsiK3hhnH1A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "EN SAVOIR",
+     [
+      {
+       "t": "UN PEU PLUS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "KNOW",
+     [
+      {
+       "t": "A LITTLE MORE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIN BISSCHEN",
+     [
+      {
+       "t": "MEHR WISSEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SAPERNE",
+     [
+      {
+       "t": "UN PO' DI PIÙ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "SABER",
+     [
+      {
+       "t": "UM POUCO MAIS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BİRAZ DAHA",
+     [
+      {
+       "t": "FAZLA BİLMEK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ȘTII",
+     [
+      {
+       "t": "PUȚIN MAI MULT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VĚDĚT",
+     [
+      {
+       "t": "O TROCHU VÍC",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "EGY KICSIT",
+     [
+      {
+       "t": "TÖBBET TUDNI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΞΕΡΕΙΣ",
+     [
+      {
+       "t": "ΛΙΓΟ ΠΑΡΑΠΑΝΩ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZNATI",
+     [
+      {
+       "t": "MALO VIŠE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "SABER",
+     [
+      {
+       "t": "UN POCO MÁS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "SABER",
+     [
+      {
+       "t": "UN POCO MÁS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WIEDZIEĆ",
+     [
+      {
+       "t": "TROCHĘ WIĘCEJ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VEDIEŤ",
+     [
+      {
+       "t": "TROCHU VIAC",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZNATI",
+     [
+      {
+       "t": "MALO VIŠE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "VETA",
+     [
+      {
+       "t": "LITE MER",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ZINĀT",
+     [
+      {
+       "t": "MAZLIET VAIRĀK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗНАЕШ",
+     [
+      {
+       "t": "МАЛКО ПОВЕЧЕ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TIETÄÄ",
+     [
+      {
+       "t": "VÄHÄN ENEMMÄN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "ŽINOTI",
+     [
+      {
+       "t": "ŠIEK TIEK DAUGIAU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "DÉCOLLER",
+     [
+      {
+       "t": "UNE ÉTIQUETTE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gl94omlBi64",
+     "titre": "Comment décoller les étiquettes difficiles : une solution simple et écologique !",
+     "chaine": "On passe au vert",
+     "vues": "754 k vues",
+     "date": "il y a 9 ans",
+     "duree": "1:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFVIgbHe34C4HDbuAVm7MNMzUXAprG0Tt6qu44BE2OnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "REMOVE",
+     [
+      {
+       "t": "STICKER RESIDUE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "F25pd_H4cqM",
+     "titre": "How to Remove a Sticker from Plastic",
+     "chaine": "wikiHow",
+     "vues": "227K views",
+     "date": "6 years ago",
+     "duree": "0:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lAnt7otjj3Au0r0tPKfg6k8dLPTyIa3T5hAAia0EBjWrau=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "KLEBERESTE",
+     [
+      {
+       "t": "ENTFERNEN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dKN5tvysn3s",
+     "titre": "Klebstoffreste entfernen",
+     "chaine": "selbst",
+     "vues": "96.740 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_maFldWJPEJlOsL2sXZoes0OgxWlwi5Sbx4XyxPFLJLXes=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "TOGLIERE",
+     [
+      {
+       "t": "LA COLLA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tMHqnl2SV-U",
+     "titre": "Come rimuovere la colla da superfici delicate.",
+     "chaine": "l'uomo di casa",
+     "vues": "168K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "5:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_me_JzSOxTowzCiK2ceHv0O15LnOyYb8ca77-UH2DnQaw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TIRAR COLA",
+     [
+      {
+       "t": "DE ADESIVO",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ajXMiYoy2fQ",
+     "titre": "A ETIQUETA SAI MAS A COLA FICA?? COMO TIRAR COLA  DE ADESIVO - VIDRO, GELADEIRA, PLASTICO...",
+     "chaine": "Franksângela",
+     "vues": "1,3 mi visualizações",
+     "date": "há 9 anos",
+     "duree": "3:39",
+     "avatar": "https://yt3.ggpht.com/D4W9OqOnRwUFpnbXpgJnx59WUtmDi0_2QXq9uHwPTCn6FFpUAqkNvvoU8uVkwCIUJKeM7KL7doY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ETİKET İZİNİ",
+     [
+      {
+       "t": "ÇIKARMAK",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oQV6Rk3h6no",
+     "titre": "CAMDAKİ YAPIŞKANLI ETİKETLER 5 DAKİKADA KOLAYCA NASIL ÇIKARTILIR?",
+     "chaine": "Sevinçle Kal",
+     "vues": "326 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "4:12",
+     "avatar": "https://yt3.ggpht.com/r4vEufGgiKEno526eb2tYW9iqt4XVK0tEEmZv9v8udtVXm1UveYGP4f_RzVZ6RYJjXtLY3lyTg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ SCOȚI",
+     [
+      {
+       "t": "URMELE DE LIPICI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UdJH757xDwU",
+     "titre": "Inlaturare urme adeziv, lipici, silicon - foarte rapid si simplu",
+     "chaine": "REC Anything",
+     "vues": "144 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/0LzvEjayPgHKDzxWB45unc15ZLJUtVhIblnBtPIMVOTDMxLuSDowC9tPUn8SoEQPk7dzThgtHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ODSTRANIT",
+     [
+      {
+       "t": "ZBYTKY LEPIDLA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DeGzpX23AE0",
+     "titre": "Jak odstranit zbytky izolepy,samolepek nebo lepidla",
+     "chaine": "Uklizeno SNADNO a ÚČINNĚ",
+     "vues": "4,1 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/LPeFEt5aBCor5OIu5AsCyM-6q6vr0ThNT_2O9Ntc4F2wniO1B49JELbhDeeV9tyNrREyEPvYmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A MATRICÁT",
+     [
+      {
+       "t": "LESZEDNI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rto83cGvVR0",
+     "titre": "Ragacsos matrica eltávolítása üvegről | DIY - szedd le a ragasztót házilag!",
+     "chaine": "Tippekneked",
+     "vues": "12 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "4:35",
+     "avatar": "https://yt3.ggpht.com/A8Jx1e-acyV8az_8GLJEafiS-ksg5mWthy35ejgo7JbohhkLgxEEG9--VSPrXlxNnTV3HRHlQA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΞΕΚΟΛΛΑΣ",
+     [
+      {
+       "t": "ΑΥΤΟΚΟΛΛΗΤΑ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fLhpCetQImk",
+     "titre": "Πως θα ξεκολλήσετε τα αυτοκόλλητα- 10 κόλπα",
+     "chaine": "Mea Colpa",
+     "vues": "81 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "3:43",
+     "avatar": "https://yt3.ggpht.com/bokvlgVwTAGSAekPgxZhr0Q06-T024TnLSxrRLZLD-Za970K1-02IvFOKIj7VZcuFxUWsaguOA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SKINUTI",
+     [
+      {
+       "t": "OSTATKE LEPKA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0jElarFTzrQ",
+     "titre": "Kako skinuti lepak od trake sa limarije auta 2025",
+     "chaine": "The jan",
+     "vues": "1,9 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/lEBN3MX1JpMhnzKaubqqbCO9Fbib0gRr5KAakBXdit40b3vhVRsnKYBoXtixPgBKkhiwHe8L=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "QUITAR RESTOS",
+     [
+      {
+       "t": "DE PEGAMENTO",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EzZUbvalkzI",
+     "titre": "Truco para quitar restos de pegamento fácilmente de cualquier superficie",
+     "chaine": "Mejorando lo presente",
+     "vues": "2,5 M de visualizaciones",
+     "date": "hace 11 años",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/b_n9ftkKw0EI1W-6pwXckb55N_l7aQ_nd5PlT33uue0E-Jcsc-4m1YGaWDW7Z9RIQi1Wpvm3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "QUITAR",
+     [
+      {
+       "t": "ETIQUETAS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TLL3FbA15jY",
+     "titre": "La forma más rápida y fácil de quitar etiquetas de frascos",
+     "chaine": "lo que bien me hace",
+     "vues": "707 k vistas",
+     "date": "hace 2 años",
+     "duree": "1:53",
+     "avatar": "https://yt3.ggpht.com/wwKcPSvt-PnoVBe-DJ6f4Cbfxqkaa01mtih2zOGWQwHAU5G9wAF8guvlx9KVlElBUAdkgACd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "USUNĄĆ",
+     [
+      {
+       "t": "RESZTKI KLEJU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "r33pkGTeiZU",
+     "titre": "JAK USUNĄĆ KLEJ? Zobacz ten bardzo prosty i szybki sposób!",
+     "chaine": "CST Technika",
+     "vues": "89 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "0:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kbgnWXCkNcEIPV14QbKfQhRUhxOlAPKPINSuAkOVwYscc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ODSTRÁNIŤ",
+     [
+      {
+       "t": "ETIKETY",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DnWPpByQBhc",
+     "titre": "Trik, ako jednoducho odstrániť etikety z dóz a fliaš",
+     "chaine": "TV Varecha",
+     "vues": "1,1 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "0:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mEv8wvYJDKv3Dv7z-PH-wDrF9JCcf5amrOfBWw1qSxiqs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UKLONITI",
+     [
+      {
+       "t": "OSTATKE LJEPILA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SYQFwLqofy4",
+     "titre": "Kako očistiti ljepilo sa staklenke?",
+     "chaine": "24sata",
+     "vues": "88 tis. pregleda",
+     "date": "prije 10 godina",
+     "duree": "1:16",
+     "avatar": "https://yt3.ggpht.com/5Yuph2CRsYhZkAlL3siterRJIZzObLs6m67joInBTcj8Z_g1B9vNA78Y7LIC0eeP90lYz6vT=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "TA BORT",
+     [
+      {
+       "t": "LIMRESTER",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AA-Lf8mAxsE",
+     "titre": "Ta bort gamla dekaler, klistermärken och limrester utan att skada ytan, lacken eller plasten.",
+     "chaine": "Kent Pira",
+     "vues": "13 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "10:30",
+     "avatar": "https://yt3.ggpht.com/ma-QX5VbGwcgyrNmSs5Af8nhl_wiPek0QCS8i6TzY57hAGUX-GP4G-5hZcDiDVf6LQBVeiVB7Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZMAZGĀT",
+     [
+      {
+       "t": "ŠAURU VĀZI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7PXDNULCivY",
+     "titre": "Kā izmazgāt šauru vāzi? / Dari gudri #22",
+     "chaine": "darigudri",
+     "vues": "3,8 tūkst. skatījumu",
+     "date": "pirms 15 gadiem",
+     "duree": "1:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nOd0r4ius_DD1BZLPe3WB8qTrqnDJ7ql2RSrsJOhk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА МАХНЕШ",
+     [
+      {
+       "t": "ЛЕПИЛОТО",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3JrR6b4GldE",
+     "titre": "Премахване на остатъчно лепило от етикети, лепенки и тиксо.",
+     "chaine": "MISS Benny",
+     "vues": "8,6 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "0:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kB2eJuZQTiUk-BANaN_JthE9pIdQArptTQ3BcdcNmubPNM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "POISTAA",
+     [
+      {
+       "t": "TARRAN LIIMA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OIEvwq3SP3A",
+     "titre": "Liiman (tarran) jäljet pois",
+     "chaine": "Sivexsiivous",
+     "vues": "6,6 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "0:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nwn_uq7lfB36V8orTHEfieYqYyCsXVzvdVhNcs4i0_0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "NUVALYTI",
+     [
+      {
+       "t": "LIPDUKUS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oNkaZXcNgN0",
+     "titre": "Tec7 - kaip nuvalyti lipdukus nuo stiklo",
+     "chaine": "Tec7 Lietuva",
+     "vues": "614 peržiūrų",
+     "date": "prieš 7 metus",
+     "duree": "0:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ns9Yl9Jc7SyPdL52sf_Z-e7djL43TtmJjpwXu3Y62b8w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "ÉCONOMISER",
+     [
+      {
+       "t": "SA BATTERIE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I8vHoD6q_kc",
+     "titre": "BATTERIE ANDROID - L'optimiser pour doubler l'autonomie en 10 astuces !",
+     "chaine": "VERBOZZ",
+     "vues": "167 k vues",
+     "date": "il y a 5 ans",
+     "duree": "6:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lw-lw2tlosHAVDx-ocuMl2DYN7_OB9vDfLQs1lMyWNOqQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SAVE",
+     [
+      {
+       "t": "YOUR BATTERY",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qDS3POjXTQY",
+     "titre": "Top Battery Saving Tips for All iPhones",
+     "chaine": "TechSimplify",
+     "vues": "57K views",
+     "date": "1 year ago",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/Rsk0TRcNPVrv6rcIw0Vf811hYAuqJwKAluQqwjBEsBJBhYbwcmYdfZ4m9cQ7Sq5FWsWwe-5D=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "AKKU",
+     [
+      {
+       "t": "SPAREN",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dR_drz8TA-w",
+     "titre": "Darum ist dein Handy Akku immer SCHNELL leer! DEAKTIVIERE unnötige Funktionen!",
+     "chaine": "CH3",
+     "vues": "239.698 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "9:22",
+     "avatar": "https://yt3.ggpht.com/hFTtiq0Bfko4WPUIbHkudvhFR5smhNux6rRpR0Wk4JnoyzCEyX0jjnOhtRIAPDrmvc8Vn_rdT5s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RISPARMIARE",
+     [
+      {
+       "t": "BATTERIA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jNioYDk1u6Q",
+     "titre": "Come RADDOPPIARE la BATTERIA del tuo iPhone con 10 FACILI TRUCCHI!",
+     "chaine": "GianpaoloGolden",
+     "vues": "196K visualizzazioni",
+     "date": "1 anno fa",
+     "duree": "8:59",
+     "avatar": "https://yt3.ggpht.com/qEupRYROg3vct7mXo7981oS6_ZdPIHMg7cew12y6XAILl4LpRnE9cpjNDExuPx1kyb0wYwMP=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ECONOMIZAR",
+     [
+      {
+       "t": "BATERIA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NRL8LOvozHs",
+     "titre": "Como economizar MUITA bateria no seu Samsung!",
+     "chaine": "Canaltech",
+     "vues": "411 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "29:12",
+     "avatar": "https://yt3.ggpht.com/LoKQuEeRQuLLhfqQ-cl-axuwQa51dFNnULEyl4gtgqjMAddlmGit1NTg1TMlrReeRHmORX7z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PİL ÖMRÜNÜ",
+     [
+      {
+       "t": "UZATMAK",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-5QVzCuygHg",
+     "titre": "Android Telefonlarda PİL SÜRESİ ARTTIRMA / KESİN YÖNTEM !",
+     "chaine": "RN Donanım",
+     "vues": "166 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nHU0EtZK2HY4IDtFsK-gSdWX0VrVyDnroqAekZGSv2vy1b=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ECONOMISEȘTI",
+     [
+      {
+       "t": "BATERIA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e5I1kkQCz78",
+     "titre": "Dezactivează aceste setări pe Android ca să economisești baterie",
+     "chaine": "Cristian Florea",
+     "vues": "37 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "12:01",
+     "avatar": "https://yt3.ggpht.com/cvjBQ4CJ_RDxwenu6Z7LMy1fF_j1IE3TwcERBGnZlnJMeqEqB56rmwQpsTCxe7qO8guIcysj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ŠETŘIT",
+     [
+      {
+       "t": "BATERII",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_Va8HvJqQDk",
+     "titre": "10 tipů pro delší výdrž baterie iPhonu",
+     "chaine": "TechGuy",
+     "vues": "9 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "15:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nZSz83w9GrikstOL66Dounupft93QjV6rUaxZ9r1q4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "AZ AKKUT",
+     [
+      {
+       "t": "KÍMÉLNI",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "67947zLtPwI",
+     "titre": "Amikről az Apple nem beszél: Így őrizd meg 100%-on az akkumulátorod",
+     "chaine": "novaphone",
+     "vues": "35 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "11:34",
+     "avatar": "https://yt3.ggpht.com/NB9cF5t3wEldsKPD7Wq-ezfFY673O7muIIVG_rst6FgIJ0Trthx5kXJwVb-KK19rjca0zd6Etiw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΡΑΤΑΣ",
+     [
+      {
+       "t": "ΤΗΝ ΜΠΑΤΑΡΙΑ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L8W_EPgRgYM",
+     "titre": "10+1 tips για να μην ξελιγώνεις την μπαταρία του iPhone",
+     "chaine": "Tzeza Tech",
+     "vues": "76 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "5:58",
+     "avatar": "https://yt3.ggpht.com/tf7DuZlpsTEfjphOa6dy86TCFOBAcjQAHPp6nBPw8ua5xrjjEMxjejIPhbk5xJn6BCTdsLwKE_0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "UŠTEDETI",
+     [
+      {
+       "t": "BATERIJU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OH9-Jbib5ic",
+     "titre": "Kako sacuvati bateriju na telefonu? Usporite praznjenje vase baterije!",
+     "chaine": "Joker Mobil",
+     "vues": "26 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "6:35",
+     "avatar": "https://yt3.ggpht.com/K_1y6eQGzhOjKVY1Oy8ohyeLjrrSrazscFB52TGOrRAH59esyqeYT04ezJdSYNxpRwLNuYtKrw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "BATERÍA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "F2Kg_aKlRs8",
+     "titre": "¡Apaga Esto! La Batería De Android Te Durará El Doble",
+     "chaine": "DaViD MtS tEcH",
+     "vues": "1,8 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "6:27",
+     "avatar": "https://yt3.ggpht.com/yz_AsNs2B6E5m-3ghMC8gM-WyN94QCFOGtWrKnlkMtl0ddX7BxCW7MpHfnbfwDLlXU1N1BKuZlE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "BATERÍA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "y-iJDadh7YQ",
+     "titre": "19 Tips para que tu batería dure el doble. Guía definitiva 2024 (Garantizado)",
+     "chaine": "Charlie Alvarez",
+     "vues": "295 k vistas",
+     "date": "hace 2 años",
+     "duree": "17:04",
+     "avatar": "https://yt3.ggpht.com/VpDt0RxQRcAzXXWvjWwUltQ3D3kDOJbpLHVV-_5_Jbucp_8_SiBFML5VIb4YdA5A5L_bnBl-2w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OSZCZĘDZAĆ",
+     [
+      {
+       "t": "BATERIĘ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H9922K8qFVk",
+     "titre": "To! Zżera dużo baterii w twoim telefonie",
+     "chaine": "Przydatne Rzeczy!",
+     "vues": "427 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kEX0v8wkQI2plztc5WmEd91BJ2opdKlM4Zcih56zM-OA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ŠETRIŤ",
+     [
+      {
+       "t": "BATÉRIU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "l9aRjiN6FiM",
+     "titre": "Tip na zvýšenie výdrži batérie  vo vašom Android telefóne",
+     "chaine": "DebnarAdam",
+     "vues": "2,6 tis. zhliadnutí",
+     "date": "pred 16 rokmi",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nxpC5-KGCi_ZRYEQr7q4pCG_kWPFct5QtgNoKrQ6E-6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UŠTEDJETI",
+     [
+      {
+       "t": "BATERIJU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bkCexGB6ffs",
+     "titre": "Kako uštedjeti bateriju na vašem Android uređaju ?",
+     "chaine": "TechCODE",
+     "vues": "69 tis. pregleda",
+     "date": "prije 10 godina",
+     "duree": "5:51",
+     "avatar": "https://yt3.ggpht.com/Hz4fQTP0moJwnBVQwvnp_IP8BlS-TI9cagvs5YoAw7DsnHYKlMotyUBPKe7625p2dZfwxM4CoXk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SPARA",
+     [
+      {
+       "t": "BATTERI",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "epUwXZANFcI",
+     "titre": "Så sparar du batteritid",
+     "chaine": "Telenor Sverige",
+     "vues": "1,1 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "0:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lRc71gjB_99voa38DHsqpUmn6WwoSiGEPgVC0BD90VBLM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ATVĒRT",
+     [
+      {
+       "t": "AIZSLĒGTU KOFERI",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oWCAsLCc524",
+     "titre": "Kā atvērt aizslēgtu ceļojuma koferi? / Dari gudri #8",
+     "chaine": "darigudri",
+     "vues": "7 tūkst. skatījumu",
+     "date": "pirms 15 gadiem",
+     "duree": "1:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nOd0r4ius_DD1BZLPe3WB8qTrqnDJ7ql2RSrsJOhk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПЕСТИШ",
+     [
+      {
+       "t": "БАТЕРИЯТА",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZUF9oWNBMAc",
+     "titre": "5 начина за пестене на батерия при Android смартфони",
+     "chaine": "Kostoff",
+     "vues": "4,6 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "3:24",
+     "avatar": "https://yt3.ggpht.com/hfqFt58cH9_40ltoC7GikjrNdgayVOZv8PTyRvUCDCr5ZrJ1AhooQ3VO-XPfBYEo9t0SNfcz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KÄYTTÄÄ PUHELINTA",
+     [
+      {
+       "t": "FIKSUMMIN",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0vxf_qs3orc",
+     "titre": "Viisi Android vinkkiä - Näin käytät puhelintasi yksinkertaisemmin",
+     "chaine": "Tekniikkaluola",
+     "vues": "104 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "4:54",
+     "avatar": "https://yt3.ggpht.com/ipfhMy-WFAAuB7nHHzAfgx6vdNQZnr1ScvRP1QIaWh8-sS1cD5-3IlwirxQgD5fxSmigowsYMw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAUPYTI",
+     [
+      {
+       "t": "BATERIJĄ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L5Zf49L6Ikc",
+     "titre": "Kaip taupyti Xiaomi telefono bateriją?",
+     "chaine": "Bitė Lietuva",
+     "vues": "124 tūkst. peržiūrų",
+     "date": "prieš 1 metus",
+     "duree": "1:17",
+     "avatar": "https://yt3.ggpht.com/mvmrz9Saq94t7Gdjy-KqOxTbpzeX-qKPJL0vIdgLhygGmErzCuNWTp_AwvicFUgaC4tpZFhwhUA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mokymosi"
+    ]
+   }
+  }
+ ]
+}

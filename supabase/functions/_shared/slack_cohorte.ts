@@ -52,7 +52,7 @@ export async function ajouterAuSalon(
 
 /**
  * 0592 : un posteur Ruul dont le compte Slack est relié (id connu) : invité dans
- * un salon (#ruul-posters, #posting-help). Le bot doit être membre du salon.
+ * un salon (#mellow-posters, ex-#ruul-posters ; #posting-help). Le bot doit être membre du salon.
  */
 export async function inviterDansSalon(
   token: string,

@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o742",
+ "type_bleo": "full_test",
+ "titre": "the secret history of knitting #knitting #history #cozy #smartgirl #crafts",
+ "musique_titre": "The Spins",
+ "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta C. Full test 15/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« knitting » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the secret history of knitting » (retenue : cosy + secret), « knitting for beginners » (écartée : tutoriel), « crafts history » (écartée : vague). Faits vérifiés : des chaussettes tricotées en Égypte vers l'an 1000, les motifs Fair Isle des îles Shetland, « knit for victory » pendant les deux guerres, des espionnes qui notaient les trains en mailles (résistantes belges de la Première Guerre mondiale), Phyllis Latour qui cachait des codes dans son tricot (Seconde Guerre mondiale). Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "773356b2",
+   "texte_overlay": "the secret history of knitting",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1da572d1",
+   "texte_overlay": "egypt, around the year 1000\n\nsome of the oldest knitted socks.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "e4abd189",
+   "texte_overlay": "fair isle\n\nthe patterns of the shetland islands.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "1f788f9c",
+   "texte_overlay": "\"knit for victory\"\n\nmillions of socks for soldiers.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "f30e225d",
+   "texte_overlay": "spies\n\nwomen recorded passing trains\nin their stitches.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "846a3885",
+   "texte_overlay": "phyllis latour\n\nshe hid codes in her knitting.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "cddcfcd8",
+   "texte_overlay": "one cosy story a day instead of\nthe morning scroll.",
+   "texte_sophia": "one cosy story a day on an app like Sophia\ninstead of the morning scroll.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

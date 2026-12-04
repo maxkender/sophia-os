@@ -114,7 +114,7 @@ export function consigne(langue: string, champs: Record<string, string>, regles:
     "- Reply with the JSON object only, with the same keys. No comment, no code fence.",
     "- Keep every marker like [[1]] exactly as it is, the same number of times, at the natural place in the sentence.",
     "- Keep the same paragraphs (blank lines) and the same list lines (1., 2., -).",
-    '- Keep "Vik Studios", "Ruul", "TikTok", "Slack", "Sophia OS" and the button name "Help" as they are.',
+    '- Keep "Vik Studios", "Ruul", "Mellow", "TikTok", "Slack", "Sophia OS" and the button name "Help" as they are.',
     "- Use the informal you (like tu / du / ti). Simple, short and friendly, the same meaning: nothing added, nothing removed.",
     "- Never use the words bot, AI, artificial intelligence, automatic or automated.",
     ...regles,

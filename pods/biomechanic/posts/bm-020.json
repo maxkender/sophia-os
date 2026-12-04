@@ -1,0 +1,539 @@
+{
+ "id": "bm-020",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
+  "vues": 717600,
+  "publie_le": "2026-10-19",
+  "accroche": "Morning Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "dinner tierlist for optimal health",
+  "it": "tierlist della cena per una salute ottimale",
+  "hu": "vacsora tierlist az optimális egészségért",
+  "sr": "tierlista večere za optimalno zdravlje",
+  "ro": "tierlist cină pentru o sănătate optimă",
+  "de": "abendessen tierlist für optimale gesundheit",
+  "tr": "optimal sağlık için akşam yemeği tierlist"
+ },
+ "legendes": {
+  "en": "rate your dinner honestly 🍽️ #dinner #health #nutrition #biohacking #healthydinner",
+  "it": "valuta la tua cena con sincerità 🍽️ #cena #salute #nutrizione #benessere #cenasana",
+  "hu": "értékeld őszintén a vacsorád 🍽️ #vacsora #egészség #táplálkozás #biohacking #egészségesvacsora",
+  "sr": "oceni iskreno svoju večeru 🍽️ #večera #zdravlje #ishrana #biohacking #zdravavečera",
+  "ro": "notează-ți cina sincer 🍽️ #cină #sănătate #nutriție #biohacking #cinăsănătoasă",
+  "de": "bewerte dein abendessen ehrlich 🍽️ #abendessen #gesundheit #ernährung #biohacking #gesundesabendessen",
+  "tr": "akşam yemeğini dürüstçe puanla 🍽️ #akşamyemeği #sağlık #beslenme #biohacking #sağlıklıbeslenme"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Full test du 04/12 (boîte vide, rythme 3) : nouvelle accroche « Dinner Tierlist », vérifiée libre par bleo_verifier_depot le 03/12. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis diner (Seedream), jauge CORTISOL ; 7 éléments de F à S. Élément Calyra (slide 7, second A tier) « A Dinner Plate You Snapped » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : une demi-grande pizza pepperoni ≈ 1 000 kcal (tables nutritionnelles des chaînes) ; viande transformée (OMS/CIRC, sans le dire au post) ; brocoli riche en fibres et vitamine C (USDA) ; limiter la viande rouge à quelques fois par semaine (WCRF : 350 à 500 g cuits par semaine) ; saumon riche en oméga-3 (EFSA). Rien de médical, aucun chiffre promis.",
+ "banque": {
+  "images/banque/di-pizza.jpg": "e3bff9f5-3a33-498e-9b20-d430b243f149",
+  "images/banque/di-teriyaki.jpg": "151b006e-e755-4f6f-8c5b-9141bd77e543",
+  "images/banque/di-tacos.jpg": "4dd5f74d-6507-427e-a4f3-90a4307e879b",
+  "images/banque/di-boeuf-wok.jpg": "33e8d31b-10b1-45f0-8f05-98df37191f7e",
+  "images/banque/di-steak.jpg": "644716bb-4674-4798-8aba-e7720a7cfe50",
+  "images/banque/di-calyra.jpg": "234582ad-c356-4600-ad42-15f9c466b990",
+  "images/banque/di-saumon-verdure.jpg": "fb4c4c83-55bd-4a36-82ca-02d5ba5f9858"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/diner.jpg",
+   "en": {
+    "lignes": [
+     "Dinner Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Cena",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Vacsora Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Večere",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Cină",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Abendessen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Akşam Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/di-pizza.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Delivery Pizza Late At Night",
+    "paragraphes": [
+     "Half a large pepperoni pizza can reach 1,000 calories, mostly white flour, cheese and processed meat.",
+     "Make it a weekend thing, and have it with a salad, not on its own."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Pizza a Domicilio a Tarda Sera",
+    "paragraphes": [
+     "Mezza pizza grande al salame piccante può arrivare a 1.000 calorie, quasi tutte farina bianca, formaggio e carne lavorata.",
+     "Tienila per il weekend e mangiala con un'insalata, non da sola."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Késő Esti Rendelt Pizza",
+    "paragraphes": [
+     "Egy nagy szalámis pizza fele elérheti az 1000 kalóriát, főleg fehér lisztből, sajtból és feldolgozott húsból.",
+     "Legyen hétvégi dolog, és egyél mellé salátát, ne magában."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Dostava Pice Kasno Uveče",
+    "paragraphes": [
+     "Pola velike pice sa kulenom može da dostigne 1.000 kalorija, uglavnom belo brašno, sir i prerađeno meso.",
+     "Neka bude za vikend, i jedi je uz salatu, ne samu."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Pizza Comandată Seara Târziu",
+    "paragraphes": [
+     "Jumătate dintr-o pizza mare cu salam poate ajunge la 1.000 de calorii, mai ales făină albă, brânză și carne procesată.",
+     "Păstreaz-o pentru weekend și mănânc-o cu o salată, nu singură."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Lieferpizza am Späten Abend",
+    "paragraphes": [
+     "Eine halbe große Salamipizza kann 1.000 Kalorien erreichen, vor allem Weißmehl, Käse und verarbeitetes Fleisch.",
+     "Mach es zum Wochenend-Ding und iss einen Salat dazu, nicht nur Pizza."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece Geç Saatte Sipariş Pizza",
+    "paragraphes": [
+     "Büyük bir sucuklu pizzanın yarısı 1.000 kaloriyi bulabilir; çoğu beyaz un, peynir ve işlenmiş et.",
+     "Hafta sonuna sakla ve tek başına değil, yanında salatayla ye."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/di-teriyaki.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "A Sweet Teriyaki Rice Bowl",
+    "paragraphes": [
+     "Chicken and rice is a good base, but sweet sauces add a lot of sugar, and the rice portion is often huge.",
+     "Ask for the sauce on the side and add vegetables."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Una Ciotola di Riso al Teriyaki",
+    "paragraphes": [
+     "Pollo e riso sono una buona base, ma le salse dolci aggiungono tanto zucchero e la porzione di riso è spesso enorme.",
+     "Chiedi la salsa a parte e aggiungi verdure."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Édes Teriyaki Rizstál",
+    "paragraphes": [
+     "A csirke és a rizs jó alap, de az édes szószok sok cukrot adnak, és a rizsadag gyakran óriási.",
+     "Kérd külön a szószt, és tegyél mellé zöldséget."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Slatka Teriyaki Činija sa Pirinčem",
+    "paragraphes": [
+     "Piletina i pirinač su dobra osnova, ali slatki sosovi dodaju mnogo šećera, a porcija pirinča je često ogromna.",
+     "Traži sos posebno i dodaj povrće."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Un Bol Dulce de Orez Teriyaki",
+    "paragraphes": [
+     "Puiul și orezul sunt o bază bună, dar sosurile dulci adaugă mult zahăr, iar porția de orez e des uriașă.",
+     "Cere sosul separat și adaugă legume."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Eine Süße Teriyaki-Reisbowl",
+    "paragraphes": [
+     "Hähnchen und Reis sind eine gute Basis, aber süße Soßen bringen viel Zucker, und die Reisportion ist oft riesig.",
+     "Lass die Soße extra geben und nimm Gemüse dazu."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Tatlı Teriyaki Pilav Kasesi",
+    "paragraphes": [
+     "Tavuk ve pirinç iyi bir temeldir ama tatlı soslar çok şeker ekler ve pirinç porsiyonu genelde devasadır.",
+     "Sosu ayrı iste ve sebze ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/di-tacos.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Chicken Tacos",
+    "paragraphes": [
+     "Grilled chicken in soft tortillas with greens: good protein and easy to make at home.",
+     "Go light on the creamy sauces and add more vegetables."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Tacos di Pollo",
+    "paragraphes": [
+     "Pollo alla griglia in tortillas morbide con verdure: buone proteine e facili da fare a casa.",
+     "Vai piano con le salse cremose e aggiungi più verdure."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Csirkés Taco",
+    "paragraphes": [
+     "Grillezett csirke puha tortillában zöldséggel: jó fehérje, és otthon is könnyű elkészíteni.",
+     "Csínján a krémes szószokkal, és tegyél bele több zöldséget."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Pileći Takosi",
+    "paragraphes": [
+     "Piletina sa roštilja u mekanim tortiljama sa zeleniši: dobri proteini i lako se prave kod kuće.",
+     "Ne preteruj sa kremastim sosovima i dodaj više povrća."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Tacos cu Pui",
+    "paragraphes": [
+     "Pui la grătar în tortilla moale cu verdeață: proteine bune și ușor de făcut acasă.",
+     "Fii zgârcit cu sosurile cremoase și adaugă mai multe legume."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Hähnchen-Tacos",
+    "paragraphes": [
+     "Gegrilltes Hähnchen in weichen Tortillas mit Grünzeug: gutes Eiweiß und leicht selbst gemacht.",
+     "Spar bei cremigen Soßen und nimm mehr Gemüse."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Tavuklu Tako",
+    "paragraphes": [
+     "Yumuşak tortilla içinde ızgara tavuk ve yeşillik: iyi protein, evde yapması kolay.",
+     "Kremalı sosları az kullan, daha çok sebze ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/di-boeuf-wok.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Beef And Broccoli Stir-Fry",
+    "paragraphes": [
+     "Beef gives you protein and iron, broccoli adds fibre and vitamin C, and it is ready in fifteen minutes.",
+     "Cook it with a little oil and a light sauce."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Manzo e Broccoli Saltati",
+    "paragraphes": [
+     "Il manzo dà proteine e ferro, i broccoli aggiungono fibre e vitamina C, ed è pronto in quindici minuti.",
+     "Cucinalo con poco olio e una salsa leggera."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Wokban Pirított Marha Brokkolival",
+    "paragraphes": [
+     "A marha fehérjét és vasat ad, a brokkoli rostot és C-vitamint, és tizenöt perc alatt kész.",
+     "Kevés olajjal és könnyű szósszal készítsd."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Junetina sa Brokolijem iz Voka",
+    "paragraphes": [
+     "Junetina daje proteine i gvožđe, brokoli dodaje vlakna i vitamin C, a gotovo je za petnaest minuta.",
+     "Spremi je sa malo ulja i laganim sosom."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Vită cu Broccoli la Wok",
+    "paragraphes": [
+     "Vita îți dă proteine și fier, broccoli adaugă fibre și vitamina C și e gata în cincisprezece minute.",
+     "Gătește-o cu puțin ulei și un sos ușor."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Rind mit Brokkoli aus dem Wok",
+    "paragraphes": [
+     "Rind liefert Eiweiß und Eisen, Brokkoli Ballaststoffe und Vitamin C, und es ist in fünfzehn Minuten fertig.",
+     "Mit wenig Öl und leichter Soße zubereiten."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Wokta Brokolili Dana Eti",
+    "paragraphes": [
+     "Dana eti protein ve demir verir, brokoli lif ve C vitamini ekler ve on beş dakikada hazır olur.",
+     "Az yağ ve hafif bir sosla pişir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/di-steak.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Steak, Potatoes And Asparagus",
+    "paragraphes": [
+     "Lean steak, roasted potatoes and green vegetables: protein, slow carbs and fibre on one plate.",
+     "Pick lean cuts like sirloin and keep red meat to a few times a week."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Bistecca, Patate e Asparagi",
+    "paragraphes": [
+     "Bistecca magra, patate al forno e verdure verdi: proteine, carboidrati lenti e fibre in un piatto.",
+     "Scegli tagli magri come il controfiletto e limita la carne rossa a poche volte a settimana."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Steak, Burgonya és Spárga",
+    "paragraphes": [
+     "Sovány steak, sült burgonya és zöldség: fehérje, lassú szénhidrát és rost egy tányéron.",
+     "Válassz sovány részt, például hátszínt, és a vörös húst csak hetente néhányszor egyél."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Stek, Krompir i Špargla",
+    "paragraphes": [
+     "Posni stek, pečeni krompir i zeleno povrće: proteini, spori ugljeni hidrati i vlakna na jednom tanjiru.",
+     "Biraj posne delove kao ramstek i crveno meso jedi par puta nedeljno."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Friptură, Cartofi și Sparanghel",
+    "paragraphes": [
+     "Friptură slabă, cartofi la cuptor și legume verzi: proteine, carbohidrați lenți și fibre într-o farfurie.",
+     "Alege bucăți slabe, ca vrăbioara, și mănâncă carne roșie doar de câteva ori pe săptămână."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Steak, Kartoffeln und Spargel",
+    "paragraphes": [
+     "Mageres Steak, Ofenkartoffeln und grünes Gemüse: Eiweiß, langsame Kohlenhydrate und Ballaststoffe auf einem Teller.",
+     "Nimm magere Stücke wie Hüfte und iss rotes Fleisch nur ein paarmal pro Woche."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Biftek, Patates ve Kuşkonmaz",
+    "paragraphes": [
+     "Yağsız biftek, fırın patates ve yeşil sebze: tek tabakta protein, yavaş karbonhidrat ve lif.",
+     "Bonfile gibi yağsız parçaları seç, kırmızı eti haftada birkaç kezle sınırla."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/di-calyra.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Dinner Plate You Snapped",
+    "paragraphes": [
+     "Dinner is often the biggest meal of the day, and the easiest one to underestimate.",
+     "I snap my plate with the Calyra app: it estimates the calories and protein, so I know where my day stands."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Piatto di Cena Fotografato",
+    "paragraphes": [
+     "La cena è spesso il pasto più abbondante della giornata, e il più facile da sottovalutare.",
+     "Fotografo il piatto con l'app Calyra: stima calorie e proteine, così so a che punto è la mia giornata."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egy Lefotózott Vacsoratányér",
+    "paragraphes": [
+     "A vacsora gyakran a nap legnagyobb étkezése, és a legkönnyebb alábecsülni.",
+     "Lefotózom a tányért a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így tudom, hol tart a napom."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Tanjir Večere Koji Si Slikao",
+    "paragraphes": [
+     "Večera je često najveći obrok u danu, i najlakše ju je potceniti.",
+     "Slikam tanjir aplikacijom Calyra: proceni kalorije i proteine, pa znam gde mi je dan."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Farfurie de Cină Fotografiată",
+    "paragraphes": [
+     "Cina e adesea cea mai mare masă a zilei și cel mai ușor de subestimat.",
+     "Îmi fotografiez farfuria cu aplicația Calyra: estimează caloriile și proteinele, așa știu unde mi-e ziua."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Fotografierter Abendteller",
+    "paragraphes": [
+     "Das Abendessen ist oft die größte Mahlzeit des Tages und am leichtesten zu unterschätzen.",
+     "Ich fotografiere meinen Teller mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so weiß ich, wo mein Tag steht."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Fotoğrafladığın Bir Akşam Tabağı",
+    "paragraphes": [
+     "Akşam yemeği çoğu zaman günün en büyük öğünüdür ve en kolay hafife alınanıdır.",
+     "Tabağımı Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, günümün nerede olduğunu bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/di-saumon-verdure.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Salmon With Greens And Potatoes",
+    "paragraphes": [
+     "Salmon gives you protein and omega-3 fats, the greens add fibre, and a few potatoes keep you full.",
+     "A balanced dinner that is ready in twenty minutes."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Salmone con Verdure e Patate",
+    "paragraphes": [
+     "Il salmone dà proteine e grassi omega-3, le verdure aggiungono fibre e qualche patata ti sazia.",
+     "Una cena equilibrata, pronta in venti minuti."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Lazac Zöldekkel és Burgonyával",
+    "paragraphes": [
+     "A lazac fehérjét és omega-3 zsírokat ad, a zöldek rostot, néhány burgonya pedig jóllakat.",
+     "Kiegyensúlyozott vacsora, húsz perc alatt kész."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Losos sa Zeleniši i Krompirom",
+    "paragraphes": [
+     "Losos daje proteine i omega-3 masti, zelenje dodaje vlakna, a malo krompira te zasiti.",
+     "Izbalansirana večera gotova za dvadeset minuta."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Somon cu Verdețuri și Cartofi",
+    "paragraphes": [
+     "Somonul îți dă proteine și grăsimi omega-3, verdețurile adaugă fibre, iar câțiva cartofi te satură.",
+     "O cină echilibrată, gata în douăzeci de minute."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Lachs mit Grünzeug und Kartoffeln",
+    "paragraphes": [
+     "Lachs liefert Eiweiß und Omega-3-Fette, das Grünzeug Ballaststoffe, und ein paar Kartoffeln machen satt.",
+     "Ein ausgewogenes Abendessen, in zwanzig Minuten fertig."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yeşillik ve Patatesli Somon",
+    "paragraphes": [
+     "Somon protein ve omega-3 yağları verir, yeşillik lif ekler, birkaç patates de doyurur.",
+     "Yirmi dakikada hazır, dengeli bir akşam yemeği."
+    ]
+   }
+  }
+ ]
+}

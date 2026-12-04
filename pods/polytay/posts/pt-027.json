@@ -11,7 +11,8 @@
   "sl": "majhni hobiji, zaradi katerih ti ni nikoli dolgčas",
   "de": "kleine hobbys, mit denen dir nie langweilig wird",
   "sk": "malé hobby, vďaka ktorým sa nikdy nenudíš",
-  "sv": "små hobbys som gör att du aldrig blir uttråkad"
+  "sv": "små hobbys som gör att du aldrig blir uttråkad",
+  "hu": "apró hobbik, amikkel soha nem leszel unalmas"
  },
  "legendes": {
   "en": "tiny hobbies, big brain. pick one for this winter <3 #girlblogger #hobbies #learning #cozy #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "majhni hobiji, velika glava. izberi enega za to zimo <3 #girlblogger #hobiji #učenje #cozy #thatgirl",
   "de": "kleine hobbys, großer kopf. such dir eins für diesen winter aus <3 #girlblogger #hobbys #lernen #cozy #thatgirl",
   "sk": "malé hobby, veľká hlava. vyber si jedno na túto zimu <3 #girlblogger #hobby #ucenie #cozy #thatgirl",
-  "sv": "små hobbys, stor hjärna. välj en för den här vintern <3 #girlblogger #hobbys #lärande #cozy #thatgirl"
+  "sv": "små hobbys, stor hjärna. välj en för den här vintern <3 #girlblogger #hobbys #lärande #cozy #thatgirl",
+  "hu": "apró hobbik, nagy agy. válassz egyet erre a télre <3 #girlblogger #hobbik #tanulás #cozy #thatgirl"
  },
  "musique": {
   "titre": "Float in a Waking Dream",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "små hobbys som gör\natt du aldrig\nblir uttråkad"
+   },
+   "hu": {
+    "titre": "apró hobbik,\namikkel soha nem\nleszel unalmas"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Hitta ett recept din mormor skulle känna igen, baka det i lugn och ro och läs om var det kommer ifrån medan det är i ugnen.",
      "Varje gammalt recept har en historia, och köket doftar historielektion"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy régi recept",
+    "paragraphes": [
+     "Keress egy receptet, amit a nagymamád ismerne, süsd meg lassan, és amíg a sütőben van, nézz utána, honnan származik.",
+     "Minden régi receptnek van története, és a konyha olyan illatú, mint egy történelemóra"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Lär dig de åtta faserna, titta sedan upp varje kväll i en månad och säg vilken du ser.",
      "Tio sekunder per kväll, och du börjar lägga märke till himlen överallt"
     ]
+   },
+   "hu": {
+    "titre": "2. a hold fázisai",
+    "paragraphes": [
+     "Tanuld meg a nyolc fázist, aztán egy hónapig minden este nézz fel, és nevezd meg, amelyiket látod.",
+     "Esténként tíz másodperc, és mindenhol észreveszed az eget"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. jag gör den varje kväll till mitt te.",
      "Det är min minsta hobby, och den jag pratar mest om"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke a teám mellett",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. minden este a teám mellett csinálom.",
+     "Ez a legkisebb hobbim, és mégis erről mesélek a legtöbbet"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "En gång i veckan, måla bara himlen från ditt fönster i akvarell. inga lektioner, bara ett litet kort.",
      "Du börjar se färger du aldrig märkt, och en liten hög med himlar växer"
     ]
+   },
+   "hu": {
+    "titre": "4. az ég megfestése",
+    "paragraphes": [
+     "Hetente egyszer fesd meg akvarellel csak az eget az ablakodból. semmi tanfolyam, csak egy kis kártya.",
+     "Olyan színeket kezdesz látni, amiket sosem vettél észre, és összegyűlik egy kis halom ég"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Välj ett träd på din promenad och ta reda på vad det heter och hur gammalt det kan vara. vissa ekar blir över tusen år.",
      "Din promenad blir ett besök hos väldigt gamla vänner"
     ]
+   },
+   "hu": {
+    "titre": "5. hetente egy fa",
+    "paragraphes": [
+     "Válassz egy fát a sétádon, és nézz utána a nevének és hogy hány éves lehet. egyes tölgyek több mint ezer évig élnek.",
+     "A napi séta nagyon régi barátok meglátogatása lesz"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

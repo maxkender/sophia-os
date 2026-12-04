@@ -99,3 +99,13 @@ Deno.test("2/12 : hébreu, texte caché par les icônes : la lisibilité d'abord
   assertEquals(situationFixe(m)?.cle, "contenu_rtl");
   assertEquals(situationFixe("I live in Israel, when do I get paid?")?.cle === "contenu_rtl", false);
 });
+
+Deno.test("03/12 : un posteur Mellow : les mêmes situations, avec Mellow (jamais Ruul)", () => {
+  const m = { plateforme: "mellow" as const };
+  assertEquals(situationFixe("is there a fee on Mellow when I withdraw?", m)?.cle, "frais_mellow");
+  assertEquals(situationFixe("the ruul fee on the 10 dollars, do you send it on top?", m)?.cle, "frais_mellow");
+  assertEquals(situationFixe("I would like to clarify that I am not a freelancer, and this was not a requirement", m)?.cle, "pas_freelance_mellow");
+  for (const k of ["frais_mellow", "mellow_deux_comptes", "pas_freelance_mellow"] as const) assert(!/ruul|up\s?work/i.test(TEXTES_SITUATIONS[k]), k);
+  // Un posteur Ruul (US) garde ses réponses Ruul.
+  assertEquals(situationFixe("the ruul fee on the 10 dollars, do you send it on top?", { plateforme: "ruul" })?.cle, "frais_ruul");
+});

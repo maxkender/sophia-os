@@ -29,7 +29,7 @@ export interface CompteTableau {
   labels: { id: string; nom: string }[];
   classement: Classement;
   cohorte: string | null;
-  canal: "upwork" | "ruul";
+  canal: "upwork" | "ruul" | "mellow";
   /** Vues moyennes par post au dernier relevé (null : pas encore relevé). */
   vues_post?: number | null;
 }
@@ -77,7 +77,7 @@ export async function lireComptesTableau(): Promise<CompteTableau[]> {
       labels: (l.compte_labels ?? []).map((x) => x.labels).filter((x): x is { id: string; nom: string } => !!x),
       classement: l.classement ?? "passable",
       cohorte: l.profiles?.cohorte_lundi ?? null,
-      canal: l.profiles?.canal_paie === "ruul" ? "ruul" : "upwork",
+      canal: l.profiles?.canal_paie === "ruul" ? "ruul" : l.profiles?.canal_paie === "mellow" ? "mellow" : "upwork",
       vues_post: vues.get(l.id) ?? null,
     }));
 }
@@ -122,7 +122,7 @@ const LIBELLE_CHOIX: Record<string, string> = {
 
 export interface Filtres {
   cohorte: string;
-  canal: "" | "upwork" | "ruul";
+  canal: "" | "upwork" | "ruul" | "mellow";
   classement: "" | Classement;
   recherche: string;
 }
@@ -222,7 +222,7 @@ function Case({ c, choix, taille }: { c: CompteTableau; choix: string | undefine
       </div>
       <div className="truncate opacity-85">
         {decision && <span className="font-bold" data-testid="choix-samedi">{kill ? "✕ " : "↻ "}{decision} · </span>}
-        {c.nom} <BadgePlateforme ruul={c.canal === "ruul"} />
+        {c.nom} <BadgePlateforme plateforme={c.canal} />
       </div>
     </div>
   );
@@ -273,9 +273,10 @@ export function VueTableauPosteurs({ onFermer }: { onFermer?: () => void }) {
           <option value="aucune">Sans cohorte</option>
         </select>
         <select aria-label="Paie" className="h-8 rounded-md border bg-background px-2 text-xs" value={f.canal} onChange={(e) => setF({ ...f, canal: e.target.value as Filtres["canal"] })}>
-          <option value="">Upwork et Ruul</option>
+          <option value="">Upwork, Mellow et Ruul</option>
           <option value="upwork">Upwork</option>
-          <option value="ruul">Ruul</option>
+          <option value="mellow">Mellow</option>
+          <option value="ruul">Ruul (US)</option>
         </select>
         <select aria-label="Classement" className="h-8 rounded-md border bg-background px-2 text-xs" value={f.classement} onChange={(e) => setF({ ...f, classement: e.target.value as Filtres["classement"] })}>
           <option value="">Tous les classements</option>

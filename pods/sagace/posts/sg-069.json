@@ -1,0 +1,3331 @@
+{
+ "id": "sg-069",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "5445c0b0-35d2-45ed-b8ae-24d4c4dc68ee",
+ "titre": {
+  "fr": "Compétences 10/10 des gens les plus érudits",
+  "en": "10/10 skills of the most well-read people",
+  "de": "10/10 Skills der belesensten Menschen",
+  "it": "Competenze 10/10 delle persone più erudite",
+  "pt-BR": "Habilidades 10/10 das pessoas mais eruditas",
+  "tr": "En bilgili insanların 10/10 becerileri",
+  "ro": "Abilități 10/10 ale celor mai erudiți oameni",
+  "cs": "Dovednosti 10/10 nejsečtělejších lidí",
+  "hu": "A legolvasottabb emberek 10/10-es készségei",
+  "el": "Δεξιότητες 10/10 των πιο μορφωμένων ανθρώπων",
+  "sr": "Veštine 10/10 najobrazovanijih ljudi",
+  "es": "Habilidades 10/10 de las personas más eruditas",
+  "es-419": "Habilidades 10/10 de las personas más eruditas",
+  "pl": "Umiejętności 10/10 najbardziej oczytanych ludzi",
+  "sk": "Zručnosti 10/10 najsčítanejších ľudí",
+  "hr": "Vještine 10/10 najobrazovanijih ljudi",
+  "sv": "10/10 färdigheter hos de mest belästa",
+  "lv": "Erudītāko cilvēku 10/10 prasmes",
+  "bg": "Умения 10/10 на най-начетените хора",
+  "fi": "Sivistyneimpien ihmisten 10/10 taidot",
+  "lt": "Labiausiai apsišvietusių žmonių 10/10 įgūdžiai"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 des gens les plus érudits #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills of the most well-read people #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills der belesensten Menschen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 delle persone più erudite #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 das pessoas mais eruditas #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "En bilgili insanların 10/10 becerileri #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 ale celor mai erudiți oameni #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10 nejsečtělejších lidí #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "A legolvasottabb emberek 10/10-es készségei #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 των πιο μορφωμένων ανθρώπων #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 najobrazovanijih ljudi #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 de las personas más eruditas #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 de las personas más eruditas #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10 najbardziej oczytanych ludzi #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10 najsčítanejších ľudí #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 najobrazovanijih ljudi #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter hos de mest belästa #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "Erudītāko cilvēku 10/10 prasmes #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10 на най-начетените хора #учисвтикток #саморазвитие #умения",
+  "fi": "Sivistyneimpien ihmisten 10/10 taidot #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "Labiausiai apsišvietusių žmonių 10/10 įgūdžiai #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Déclinaison G2 de sg-043 (04/12) : même promesse (gens cultivés), autres mots (« … des gens les plus érudits »), couverture neuve, musique de sg-043. Compétences : lire les grands classiques, Léonard de Vinci, les 7 merveilles, Sophia en étape 4 (cta A, « PARFAIRE / SA CULTURE »), Shakespeare, Marie Curie. Faute de vidéo native : sk Hviezdoslav au lieu de Léonard ; hr Marko Marulić au lieu de Shakespeare ; sv Mona Lisa, Strindberg et Carl von Linné ; lv Blaumanis, Rainis, l'Égypte antique et la fête des chants ; fi Aleksis Kivi et Minna Canth ; lt Donelaitis ; sk Shakespeare par la chaîne tchèque Na potítku (titre neutre). Petites vidéos : lv Shakespeare (45 vues), bg classiques (72 vues), sv Mona Lisa (342 vues).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "DES GENS LES PLUS",
+      "cap": 110
+     },
+     {
+      "t": "ÉRUDITS",
+      "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "OF THE MOST",
+      "cap": 150
+     },
+     {
+      "t": "WELL-READ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "PEOPLE",
+      "cap": 170
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "DER BELESENSTEN",
+      "cap": 120
+     },
+     {
+      "t": "MENSCHEN",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "DELLE PERSONE",
+      "cap": 150
+     },
+     {
+      "t": "PIÙ ERUDITE",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "DAS PESSOAS",
+      "cap": 150
+     },
+     {
+      "t": "MAIS ERUDITAS",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "EN BİLGİLİ",
+      "cap": 150
+     },
+     {
+      "t": "İNSANLARIN",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "BECERİLERİ",
+      "cap": 170
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "ALE CELOR MAI",
+      "cap": 140
+     },
+     {
+      "t": "ERUDIȚI",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "OAMENI",
+      "cap": 170
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "NEJSEČTĚLEJŠÍCH",
+      "cap": 120
+     },
+     {
+      "t": "LIDÍ",
+      "cap": 260,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "A LEGOLVASOTTABB",
+      "cap": 120
+     },
+     {
+      "t": "EMBEREK",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "KÉSZSÉGEI",
+      "cap": 170
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΤΩΝ ΠΙΟ",
+      "cap": 150
+     },
+     {
+      "t": "ΜΟΡΦΩΜΕΝΩΝ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΑΝΘΡΩΠΩΝ",
+      "cap": 170
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAJOBRAZOVANIJIH",
+      "cap": 120
+     },
+     {
+      "t": "LJUDI",
+      "cap": 260,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "DE LAS PERSONAS",
+      "cap": 140
+     },
+     {
+      "t": "MÁS ERUDITAS",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "DE LAS PERSONAS",
+      "cap": 140
+     },
+     {
+      "t": "MÁS ERUDITAS",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAJBARDZIEJ",
+      "cap": 150
+     },
+     {
+      "t": "OCZYTANYCH",
+      "cap": 210,
+      "couleur": "brun"
+     },
+     {
+      "t": "LUDZI",
+      "cap": 170
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAJSČÍTANEJŠÍCH",
+      "cap": 120
+     },
+     {
+      "t": "ĽUDÍ",
+      "cap": 260,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAJOBRAZOVANIJIH",
+      "cap": 120
+     },
+     {
+      "t": "LJUDI",
+      "cap": 260,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "HOS DE MEST",
+      "cap": 150
+     },
+     {
+      "t": "BELÄSTA",
+      "cap": 250,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "ERUDĪTĀKO",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "CILVĒKU",
+      "cap": 170
+     },
+     {
+      "t": "PRASMES",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "cap": 122,
+      "couleur": "brun"
+     },
+     {
+      "t": "НА НАЙ-НАЧЕТЕНИТЕ",
+      "cap": 110
+     },
+     {
+      "t": "ХОРА",
+      "cap": 260,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "SIVISTYNEIMPIEN",
+      "cap": 110
+     },
+     {
+      "t": "IHMISTEN",
+      "cap": 220,
+      "couleur": "brun"
+     },
+     {
+      "t": "TAIDOT",
+      "cap": 180
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "LABIAUSIAI",
+      "cap": 120
+     },
+     {
+      "t": "APSIŠVIETUSIŲ",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ŽMONIŲ",
+      "cap": 150
+     },
+     {
+      "t": "ĮGŪDŽIAI",
+      "couleur": "brun",
+      "cap": 170
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LIRE",
+     [
+      {
+       "t": "LES GRANDS CLASSIQUES",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yQS6EaoQwk4",
+     "titre": "10 chefs-d'œuvre pour se (re)mettre à la littérature classique !",
+     "chaine": "Ça Gargouille dans ma Tête",
+     "vues": "63 k vues",
+     "date": "il y a 3 mois",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ELgwTcRBj3bqbB8lvp5PhmwfaWWBwEf6IOUlSU8jXKgcCvINisboz5n7EvPHamw8frksDr0D=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "READ",
+     [
+      {
+       "t": "THE GREAT CLASSICS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DAj-c4DuVu8",
+     "titre": "15 Classic Books Everyone Should Read In Their Lifetime Part I",
+     "chaine": "Alux.com",
+     "vues": "786K views",
+     "date": "7 years ago",
+     "duree": "14:25",
+     "avatar": "https://yt3.ggpht.com/GyB-y4OaSnY_0JkaC3Na-Ib7O3iDPBIzujw6hUwddDkmlxXwcONWWRJVRdDJqAeAIvBjs6ax=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "KLASSIKER",
+       "couleur": "#c2393d"
+      }
+     ],
+     "LESEN"
+    ],
+    "video": {
+     "id": "FCcxCrycH8Y",
+     "titre": "11 Klassiker, die man gelesen haben muss | Suhrkamp espresso #36",
+     "chaine": "Suhrkamp Verlag",
+     "vues": "77.708 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "21:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMg97WhUyY54OuNBYcGiD9uNa54bZlsDMVf4kmCnF29w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LEGGERE",
+     [
+      {
+       "t": "I GRANDI CLASSICI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QSdDLEqYsjk",
+     "titre": "10 CLASSICI CONSIGLIATI | CLASSICI PER PRINCIPIANTI",
+     "chaine": "Ima AndtheBooks",
+     "vues": "180K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "20:37",
+     "avatar": "https://yt3.ggpht.com/lj2lKsJYAnNxPY3pHifoZXFvg61gBZm_AsKdxJyyNii2d1kd9ep7R2ptiLnxsIJt1n3GzbEc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "LER",
+     [
+      {
+       "t": "OS GRANDES CLÁSSICOS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3O7CBl7IDFc",
+     "titre": "13 livros clássicos que TODO MUNDO deveria ler",
+     "chaine": "Bárbara Torres",
+     "vues": "271 mil visualizações",
+     "date": "há 8 meses",
+     "duree": "21:38",
+     "avatar": "https://yt3.ggpht.com/Lj7vwhmyo4BAyxq7ouEfjwj87pwTF9UjYsIXegmmYmih6S_sU79YsHkoHApa8i4r2UKXXnowpQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "KLASİKLERİ",
+       "couleur": "#c2393d"
+      }
+     ],
+     "OKUMAK"
+    ],
+    "video": {
+     "id": "jrgNs3rZuyM",
+     "titre": "Okunması Gereken Muhteşem Klasikler | KİTAP ÖNERİLERİ",
+     "chaine": "Sercan Baylan",
+     "vues": "25 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/b4EhFoktTdAOjtnvvkCS7X1u6RjiQxff3tARbnrkkXbSSILwX2wJzjUo4au9ZdlXQFmEtXgqsQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ CITEȘTI",
+     [
+      {
+       "t": "MARII CLASICI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HK9u2SBDJjk",
+     "titre": "Recomandari de carti 📚 20 de romane clasice preferate",
+     "chaine": "Ascult Si Citesc",
+     "vues": "22 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "31:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n4HQR_nr1qPX3UnEgImhcGqrWPOCXpKPIazM7_pAwMJ0I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ČÍST",
+     [
+      {
+       "t": "VELKÉ KLASIKY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UsXxQpuAlSk",
+     "titre": "10 NEJLEPŠÍCH KNIH K MATURITĚ (Povinná četba, Maturita) | Čtenářský deník",
+     "chaine": "Online Učitel",
+     "vues": "13 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "5:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lomBPoDuFytvH-HNBT4T5715ImHOJfVPw7byOYbu0OxA4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "OLVASD EL A",
+     [
+      {
+       "t": "KLASSZIKUSOKAT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dEsxff8DmyE",
+     "titre": "25 KLASSZIKUS könyv 2025-re! | Magyar, skandináv, angolszász és más klasszikusok az évre",
+     "chaine": "Faltól falig könyvesvlog",
+     "vues": "5,2 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "26:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNR_stmT6uvQ47ABX6BSVkKOq5uo2OFZMr9YZWF8bb5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΔΙΑΒΑΣΕ",
+     [
+      {
+       "t": "ΤΑ ΜΕΓΑΛΑ ΚΛΑΣΙΚΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UxvMTpZwTdM",
+     "titre": "από πού να ξεκινήσω με τα κλασικά?",
+     "chaine": "Βιβλιαράκια",
+     "vues": "2,5 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "18:47",
+     "avatar": "https://yt3.ggpht.com/inbSLmSOC_RlH6yrXYxWMD17m_j996HOwWmOzt5a2OpTlAYANB2r6BwwqexOltPDliO2v46JaLQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "VELIKE KLASIKE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lZaG3zfkNlA",
+     "titre": "Klasici: 3 knjige koje su me oblikovale 📚",
+     "chaine": "Makart",
+     "vues": "20 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "20:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nTqUfn8_QWQ37AzbcUm2WRrTcV0zWAG-oJYohEPAbZTg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "LOS GRANDES CLÁSICOS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WmRBWSja2rA",
+     "titre": "50 CLÁSICOS IMPRESCINDIBLES QUE LEER EN TU VIDA | Clásicos que quiero leer o releer",
+     "chaine": "Bicheando Libros",
+     "vues": "136 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "13:54",
+     "avatar": "https://yt3.ggpht.com/ppepObTl6weo7qVgzU4XgPWr4G-CD8XHv7Ve9mXD86hMhixDmfwgdz6gS2JtfFG7XDvJB52X=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "LOS GRANDES CLÁSICOS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LQDFz-ll0rI",
+     "titre": "20 libros clásicos imprescindibles que deberías leer alguna vez en tu vida",
+     "chaine": "Ricardo Carrión Libros",
+     "vues": "64 k vistas",
+     "date": "hace 1 año",
+     "duree": "30:32",
+     "avatar": "https://yt3.ggpht.com/-EWtN78pA3F9wEoso9jWkx1qp4I2DZJhd44Jm6KYQmZ1Xwd-pQCVQrusstDDSSYIcgZPhcXkTw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "CZYTAĆ",
+     [
+      {
+       "t": "WIELKĄ KLASYKĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qusfGQig8FY",
+     "titre": "10 KLASYKÓW, które trzeba przeczytać",
+     "chaine": "Prowincjonalny",
+     "vues": "77 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "10:59",
+     "avatar": "https://yt3.ggpht.com/oOUC6wKpwfo0CHO1nQvpqfcAC6CEpDW4-p5KSdVb5S29YS2y6TUczuroebS82mCWpiGL7Cic=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ČÍTAŤ",
+     [
+      {
+       "t": "VEĽKÚ KLASIKU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NtKoTjWvFss",
+     "titre": "(Ne)povinné čítanie | Knihy, ktoré vám môžu zmeniť život (knižný podcast)",
+     "chaine": "POSTOJ TV",
+     "vues": "1 tis. zhliadnutí",
+     "date": "pred 6 mesiacmi",
+     "duree": "7:37",
+     "avatar": "https://yt3.ggpht.com/qbcvkSyUGIaBr_yGQLUahqW_P-Nfgc5R5hTNKwshP3BUrWPzGDGDRONxofwKzXmeMbVtXnC1=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "VELIKE KLASIKE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WZbstzx0pAA",
+     "titre": "Klasici koje jedva čekam pročitati I Književni klasici",
+     "chaine": "knjigajse",
+     "vues": "1,2 tis. pregleda",
+     "date": "prije 7 mjeseci",
+     "duree": "14:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXjER56_rjl7ZW-ExRzH_u_B4nlnRO4ykac0N96KH_aw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄSA",
+     [
+      {
+       "t": "DE STORA ROMANERNA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hbnc0BPTa1g",
+     "titre": "Personalens tips: Fyra romaner du bara måste läsa | Akademibokhandeln",
+     "chaine": "Akademibokhandeln",
+     "vues": "2,5 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "6:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUVVrYqmzQDo_KIApm7P70ND0SQqDp9VxcC3xTeHbtuA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEPAZĪT",
+     [
+      {
+       "t": "BLAUMANI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "czGWBbI_jK4",
+     "titre": "Rūdolfs Blaumanis. Dzīve un radošā darbība",
+     "chaine": "Mana Filmu Studija",
+     "vues": "8,1 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "10:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOWZFZv9Yf7V6T2HMnbJSj5lgrGJ3ayyHcRez5ax-PEeo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЧЕТЕШ",
+     [
+      {
+       "t": "ВЕЛИКИТЕ КЛАСИЦИ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CtosJ2PBsOA",
+     "titre": "Препоръки за класическа литература 📚✨",
+     "chaine": "Viktoria Terziyska Author 🦋",
+     "vues": "72 показвания",
+     "date": "преди 11 месеца",
+     "duree": "4:05",
+     "avatar": "https://yt3.ggpht.com/dUsnlgZeak0Ayfs3pHL7ysQiyA4d3aU3eCKIS-05jcmhyDV2dhB6j680JunyepP4IAntMdAReg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LUE",
+     [
+      {
+       "t": "SUURET KLASSIKOT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uwcdFPNgOIw",
+     "titre": "Lue nämä klassikot! 😍📚✨",
+     "chaine": "Miija reads",
+     "vues": "1,2 t. katselukertaa",
+     "date": "3 kuukautta sitten",
+     "duree": "11:19",
+     "avatar": "https://yt3.ggpht.com/orUMH-Udzwh2UO0Am510vGWyPnUIAYlNcIJB8qPRyLB2CucHCAEtJ_LLB0Fw8KYf6MWSA7rD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SKAITYTI",
+     [
+      {
+       "t": "VERTAS KNYGAS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gXEr1OEdLLA",
+     "titre": "TOP 10 KNYGŲ, KURIAS VERTA PERSKAITYTI KIEKVIENAM",
+     "chaine": "Vadimas Zizas",
+     "vues": "9,1 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "11:14",
+     "avatar": "https://yt3.ggpht.com/OrCuzc_F1qOmsAvjfVmyyBIT08uIGxGWWfx2rioYuJwuXPffZIZBpHx0TfooOLcXghfLCJAl=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "COMPRENDRE",
+     [
+      {
+       "t": "LÉONARD DE VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iLi7dFIzsrI",
+     "titre": "Léonard de Vinci I Quelle Histoire - TV5 Monde",
+     "chaine": "Quelle Histoire",
+     "vues": "560 k vues",
+     "date": "il y a 6 ans",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ljYTZq3Wu1f1_zV81hGSIw4I4MsZGipQVFpm5xafs5M7Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "UNDERSTAND",
+     [
+      {
+       "t": "LEONARDO DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XjcJG0YQSds",
+     "titre": "Leonardo da Vinci: Renaissance Artist & Inventor | Mini Bio | BIO",
+     "chaine": "Biography",
+     "vues": "243K views",
+     "date": "5 years ago",
+     "duree": "3:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_moqRjxI5MXz1L56vGkuLb4QuiK3zZ-VyJRWjB3Xwwh6Us=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "LEONARDO DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ],
+     "VERSTEHEN"
+    ],
+    "video": {
+     "id": "ZbKtJvaQiU8",
+     "titre": "Leonardo da Vinci - Leben, Werke & Malstil | Einfach erklärt!",
+     "chaine": "Akademie Digitale Berufe | Draw my Business",
+     "vues": "10.829 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "1:49",
+     "avatar": "https://yt3.ggpht.com/Jj9jcfMzIJmyyqP9ZBSRYERTuD5-D3_ZKCFtSy1EUSueIQo8SuWD6ZWpBnrSoC30egF_NuQX0A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CAPIRE",
+     [
+      {
+       "t": "LEONARDO DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "epUuCRzxfSA",
+     "titre": "Leonardo da Vinci: vita e opere in 10 punti",
+     "chaine": "Artesplorando",
+     "vues": "272K visualizzazioni",
+     "date": "10 anni fa",
+     "duree": "4:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kRJGSaY1DZ91HqU40DJpItM9knb1yV9SN-AN6Vv6dItD8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "LEONARDO DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IhQW9Tp0zT4",
+     "titre": "A HISTÓRIA DE LEONARDO DA VINCI",
+     "chaine": "Vogalizando a História",
+     "vues": "161 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "22:21",
+     "avatar": "https://yt3.ggpht.com/17c1G1kF1To7E1MNydZdCMcJ5thzq27xxnSTegilPVvsJcVPPAuQ9FZDM4GthQoLdGTpNv5xfg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "DA VINCI'Yİ",
+       "couleur": "#d0a239"
+      }
+     ],
+     "TANIMAK"
+    ],
+    "video": {
+     "id": "sLStNbupHaY",
+     "titre": "Tarihin En Yeteneklisi: Leonardo da Vinci",
+     "chaine": "Bebar Bilim",
+     "vues": "832 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "21:40",
+     "avatar": "https://yt3.ggpht.com/nfAC8V1mw7gX-IHILZlGTxvUBIHf76jZELOvwkCLTRjcK_boTNY1BKLdvFgMx1nazYS_GhyH52Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-L ÎNȚELEGI",
+     [
+      {
+       "t": "PE LEONARDO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pOfI0XoWd0Q",
+     "titre": "Leonardo da Vinci | Povestea omului care a schimbat arta și știința pentru totdeauna",
+     "chaine": "Distorsionat",
+     "vues": "32 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "27:07",
+     "avatar": "https://yt3.ggpht.com/j7RZ4hNeVwou1fW5U-lrpTzimR_xhVbkU2SkKA_px9TVk7pSA5_C2yy8UqKE4WOV6nbltg56Zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "POCHOPIT",
+     [
+      {
+       "t": "LEONARDA DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qPkvw9TNL48",
+     "titre": "Jak Leonardo Da Vinci Změnil Svět",
+     "chaine": "ZEK",
+     "vues": "15 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "14:29",
+     "avatar": "https://yt3.ggpht.com/E5pyh32lJUoQgZslwC5aL0aNZX_rYHTNZ0afB2bNgsJwH8glZ5BT76QGWo7VE4LauAqj43IFtQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ISMERD MEG",
+     [
+      {
+       "t": "LEONARDÓT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "T00tYh3AC4I",
+     "titre": "Ki volt Leonardo da Vinci? (feltaláló, művész, polihisztor) - Ki volt Ő?#2",
+     "chaine": "Tanulom Magam",
+     "vues": "66 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "16:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mk4-sIgdbmYJ9OxCU5-01xr8j-pdnrKsVK50fEZAft5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΓΝΩΡΙΣΕ",
+     [
+      {
+       "t": "ΤΟΝ ΝΤΑ ΒΙΝΤΣΙ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GcHopU9xr_s",
+     "titre": "Λεονάρντο ντα Βίντσι - Leonardo da Vinci - Μάθε ποιος ήταν / SchoolForAll",
+     "chaine": "SchoolForAll",
+     "vues": "7,4 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "5:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2BIU9rkLPYIX0p6322YnY0C_FkpU3XR1_4OThlsLRaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "RAZUMETI",
+     [
+      {
+       "t": "LEONARDA DA VINČIJA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iHkwrp7ntZA",
+     "titre": "Leonardo | HistoryCast nedeljom",
+     "chaine": "HistoryCast",
+     "vues": "37 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "2:17:24",
+     "avatar": "https://yt3.ggpht.com/xPLQ1dJl5Y-nDYPEjEa-3PkRJxyTdpSCz1fFd9U1znb3R2s5gQ---uCvadbMdZ7Fc0yo6jyB=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "A LEONARDO DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FNNQOCknExs",
+     "titre": "¿Cómo Da Vinci vio lo que nadie vio?",
+     "chaine": "Date un Vlog",
+     "vues": "2,6 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "42:48",
+     "avatar": "https://yt3.ggpht.com/SSwjoANvuIj6vwUl8KDoeZ13WJTkqPbg2dmaVjurBwbcsWWyaBeupnNWaZk6owVkLnJ31gU1Cw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "A LEONARDO DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gfsX2goHAkI",
+     "titre": "¿Por qué Leonardo da Vinci es el genio más talentoso de la historia?",
+     "chaine": "Historia Incomprendida",
+     "vues": "444 k vistas",
+     "date": "hace 1 año",
+     "duree": "22:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkaX2YC7YXkQnlPIpAfzjKQREiXUJIF3JDEwN8MNi4jQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROZUMIEĆ",
+     [
+      {
+       "t": "LEONARDA DA VINCI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FFCYds8ps_Y",
+     "titre": "10 zaskakujących faktów o Leonardzie da Vinci [TOPOWA DYCHA]",
+     "chaine": "Topowa Dycha",
+     "vues": "167 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "10:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nyDEUxzbE_5Oe2T6-GSAttNgp7jclBH7LVk0hqOBNdEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POZNAŤ",
+     [
+      {
+       "t": "HVIEZDOSLAVA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LSQZUI6et4A",
+     "titre": "Cesta životom - Pavol Országh Hviezdoslav",
+     "chaine": "Slovenská národná knižnica",
+     "vues": "4,1 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "11:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lPzFtDXeA7iSlUpqz6q5HbtdUEmDfYUeLiM3fwoLKoGof0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RAZUMJETI",
+     [
+      {
+       "t": "LEONARDA DA VINCIJA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-44moU1vzDE",
+     "titre": "Još Jedan Dokaz da je Leonardo da Vinci Bio Genij",
+     "chaine": "Iza Platna",
+     "vues": "24 tis. pregleda",
+     "date": "prije 2 mjeseca",
+     "duree": "8:21",
+     "avatar": "https://yt3.ggpht.com/pct_Oin-zXCSPqmLigkEJ_4bdCj33BG9amYoLNudC2oPdvD0L8Qcfka1ETzax35kqaiPAOn6Ww=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRSTÅ",
+     [
+      {
+       "t": "MONA LISA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "S_gIHm2FHIs",
+     "titre": "MONA LISA: mysteriet bakom världens mest berömda målning av Leonardo Da Vinci",
+     "chaine": "Fika Historier",
+     "vues": "342 visningar",
+     "date": "för 8 månader sedan",
+     "duree": "21:54",
+     "avatar": "https://yt3.ggpht.com/Lhr6CFDw-EX-RcZRV4tlUyUoUwEjeOUOugT4SKKuB8dMKnt5VF_lf8g_3KmgHNfgdKhV4dpPTw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZPRAST",
+     [
+      {
+       "t": "RAINI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IC8To9qObos",
+     "titre": "Animēts video sižets par dzejnieku Raini",
+     "chaine": "Latviešu kultūrpersonības",
+     "vues": "8,3 tūkst. skatījumu",
+     "date": "pirms 8 gadiem",
+     "duree": "4:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzGH0NbzhIOz0FY0tftvPXF79Ayx-ZY1fwJBhvaWBVOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА РАЗБЕРЕШ",
+     [
+      {
+       "t": "ЛЕОНАРДО",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_VRFspL8hhA",
+     "titre": "Как Леонардо да Винчи отказва своя учител от рисуването?",
+     "chaine": "Уча.се",
+     "vues": "59 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/KAxYv66Km8mSkA1eWjWBaGaI2glX-V1ybn0UIYJoAfpwTlLZWO49pRoGvRTk3XlLtYtt9Uyh=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "YMMÄRRÄ",
+     [
+      {
+       "t": "LEONARDO DA VINCIÄ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZXF4Lo5djek",
+     "titre": "HISTORIAN LAHJAKKAIN IHMINEN - Leonardo da Vinci",
+     "chaine": "InfoPankki",
+     "vues": "8,1 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "10:47",
+     "avatar": "https://yt3.ggpht.com/3vqqwDF7nBeqsfwq7ect8fH6-AjRIAQDpAWq__eKz_R1xa9YZPMs636_K0cWu614WhzYwiYa=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUPRASTI",
+     [
+      {
+       "t": "DA VINČĮ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4ncaW3Wm2vQ",
+     "titre": "Leonardas da Vinčis. Ar tikrai jis toks didis?  Istorija trumpai.",
+     "chaine": "Istorija Trumpai",
+     "vues": "4,2 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "10:11",
+     "avatar": "https://yt3.ggpht.com/6ITGRvz_F3NvFZYxvOLkOYy9BROVtaCIP9ipiNgYaoxeIdjsEB4V-OVY_4S9E5ZyqAf12dfQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "CITER",
+     [
+      {
+       "t": "LES 7 MERVEILLES",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WXtXzvSsCvM",
+     "titre": "L'HISTOIRE des 7 MERVEILLES du monde ANTIQUE en 10 minutes !",
+     "chaine": "Podium Culture",
+     "vues": "46 k vues",
+     "date": "il y a 2 ans",
+     "duree": "11:31",
+     "avatar": "https://yt3.ggpht.com/Tmpk7nc9uE947NcxigBxDT9RKtWs6MWLRbPci-zGXhsElsgvUY0DaAyddqk6zcx_4EG713I5bQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "NAME",
+     [
+      {
+       "t": "THE 7 WONDERS",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "86FyWTKzxpI",
+     "titre": "Seven Wonders of the Ancient World",
+     "chaine": "I Am Your Target Demographic",
+     "vues": "2.8M views",
+     "date": "8 years ago",
+     "duree": "6:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mvujJ-miJNoLCnRhimWuhzhypP6MiVzwROfJrkqJCYsno=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "DIE 7 WELTWUNDER",
+       "couleur": "#3a929a"
+      }
+     ],
+     "KENNEN"
+    ],
+    "video": {
+     "id": "dA0_Yq7AxwM",
+     "titre": "Die sieben Weltwunder der Antike | Geschichte",
+     "chaine": "MrWissen2go Geschichte | Terra X",
+     "vues": "599.540 Aufrufe",
+     "date": "vor 8 Jahren",
+     "duree": "7:15",
+     "avatar": "https://yt3.ggpht.com/FJ5ZVGDLX7teEkJhha2MsLRD1FyM1PFeh1BZGkluBiQdiyDRdK0I29x8fvwdvee_nmWuko6F=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CONOSCERE",
+     [
+      {
+       "t": "LE 7 MERAVIGLIE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cIcwCG3g3vs",
+     "titre": "Le 7 MERAVIGLIE del MONDO ANTICO",
+     "chaine": "STORICI SUBITO: la STORIA non è mai stata così SEMPLICE",
+     "vues": "97K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "5:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhysJrU6p6HC6i1pUfOWeTShKn5vlKOicdkERe0-uzuVk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CONHECER",
+     [
+      {
+       "t": "AS 7 MARAVILHAS",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jRSUaX45xE4",
+     "titre": "CONHEÇA AS 7 MARAVILHAS DO MUNDO ANTIGO!",
+     "chaine": "Sob Metamorfose",
+     "vues": "154 mil visualizações",
+     "date": "há 9 anos",
+     "duree": "5:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWMhNT4x0PUuojJwZjK-cX_Nc7t6kUVABYzY8yGeBP5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "7 HARİKAYI",
+       "couleur": "#3a929a"
+      }
+     ],
+     "BİLMEK"
+    ],
+    "video": {
+     "id": "Oc6j81s6JqY",
+     "titre": "ANTİK DÜNYANIN 7 HARİKASI - Eski Liste",
+     "chaine": "HERODOT",
+     "vues": "64 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "10:52",
+     "avatar": "https://yt3.ggpht.com/HwwO1PRlzdOCLqBA-qKCWpiT7hfnGOFK5AVLXstJxNtfwgs3ifyvV8ROB2oj37AMfVJVMoIoKQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ȘTII",
+     [
+      {
+       "t": "CELE 7 MINUNI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KJW1kz8S1Ho",
+     "titre": "Adevarul Despre Cele 7 Minuni Ale Lumii Antice",
+     "chaine": "Doza De Spatiu",
+     "vues": "27 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "10:25",
+     "avatar": "https://yt3.ggpht.com/owyPRF7dD77eP4iaJj7ryUWrAVl91FJXtMW4r1nGa90JeAZiv4ux_iBva_TDsrbb7nmzSMYoJQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZNÁT",
+     [
+      {
+       "t": "7 DIVŮ SVĚTA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AFb2iEf5Lpw",
+     "titre": "7 divů starověkého světa: Co z nich zbylo a proč nás dodnes fascinují?",
+     "chaine": "Nej Zajímavosti",
+     "vues": "12 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "14:32",
+     "avatar": "https://yt3.ggpht.com/_bXPivP2NBZgYbU6vja5quD7rmnPYQc0pBF04UEEb9L05Fxm0Kv46GX9aAjRJsZjMo4jj5drtg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A VILÁG",
+     [
+      {
+       "t": "7 CSODÁJA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JYnszP8lPXM",
+     "titre": "A VILÁG 7️⃣ CSODÁJA régen és most",
+     "chaine": "HUNiverzum",
+     "vues": "112 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "10:03",
+     "avatar": "https://yt3.ggpht.com/wPweD21CT03k670OX0S3BAJ7xPVhnCsjAVgA47VTPcj39f2bDjOZAzhVt2xRoOd8oqCi08FVJj4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΘΕ",
+     [
+      {
+       "t": "ΤΑ 7 ΘΑΥΜΑΤΑ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FClFv2NGJbM",
+     "titre": "Τα 7 Θαύματα του Αρχαίου Κόσμου  ||Αρχαία Ιστορία||",
+     "chaine": "Ιστορικός Περιηγητής",
+     "vues": "345 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "15:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lVAta40q1OgBc_KUG4TtCnh6V3832cxXOVzMSC2ugYvfA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZNATI",
+     [
+      {
+       "t": "7 SVETSKIH ČUDA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NRe6syRV7oU",
+     "titre": "7 Svetskih Čuda Starog Sveta | Neverovatna Dostignuca",
+     "chaine": "Random Clips",
+     "vues": "2,6 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "4:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l8-IugIRq7oLNEIbJgpUJxT8eYprEmrLvtg2aytNBSLHY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CONOCER",
+     [
+      {
+       "t": "LAS 7 MARAVILLAS",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yYXUsHM2fGU",
+     "titre": "LAS 7 MARAVILLAS DEL MUNDO ANTIGUO",
+     "chaine": "El Cubil de Peter",
+     "vues": "1,2 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "8:49",
+     "avatar": "https://yt3.ggpht.com/wIKhtML3-22876DeYhDQ_h67q1Nx-USvNVuipLZijNL5kSLvFzecexQxbPgA4KLuYHBekzr3Bw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CONOCER",
+     [
+      {
+       "t": "LAS 7 MARAVILLAS",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e8dXSFtd4Ro",
+     "titre": "✅¿CUÁLES eran las SIETE MARAVILLAS del MUNDO ANTIGUO? | Explicación en 10 minutos",
+     "chaine": "Memorias de Pez",
+     "vues": "348 k vistas",
+     "date": "hace 2 años",
+     "duree": "10:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM6wSYYyXw-uwi_URvB6vZr6rUr1uvtTghcmCnHyBa2kQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZNAĆ",
+     [
+      {
+       "t": "7 CUDÓW ŚWIATA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fWfDEu0vMeY",
+     "titre": "Jak Powstało 7 Cudów Świata?",
+     "chaine": "Kolega Ignacy",
+     "vues": "554 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "10:12",
+     "avatar": "https://yt3.ggpht.com/VGsxrMPJqemhopIhfadtWM3KEl3pAAkMHtzSb8DQDDyaygAhaKqGnp4Okd1HYIQlOziMJ0QaHNs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VEDIEŤ",
+     [
+      {
+       "t": "7 DIVOV SVETA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cAVPMfNW3kA",
+     "titre": "7 divov sveta",
+     "chaine": "Tom Fižol",
+     "vues": "10 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mRWlrSKA8ebEF-ARraAWUNf-CowxA-tljZoGhG3vNv4bA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZNATI",
+     [
+      {
+       "t": "7 SVJETSKIH ČUDA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Zyqu9prAk8M",
+     "titre": "7 čuda starog svijeta",
+     "chaine": "History X",
+     "vues": "8,4 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "13:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNyf5bykjjs2toWt5DuXVB7g5eZoHuvD-AfGk1GoOjnQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "KÄNNA TILL",
+     [
+      {
+       "t": "DE 7 UNDERVERKEN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dFXTvP_0zG0",
+     "titre": "Världens sju underverk",
+     "chaine": "Hedvig Francke",
+     "vues": "11 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "4:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCl54gP_UNS1vl8NuoFXhHHPttZgOaRrd6wI4yk2dZQjU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ZINĀT",
+     [
+      {
+       "t": "SENO ĒĢIPTI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "l1r5wuDkz3M",
+     "titre": "Senās Ēģiptes vēsture 3 minūtēs",
+     "chaine": "Elizabete Rebezova",
+     "vues": "3,8 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/KM7fsgsQfVOww-fohkBbiM1dB_NM2QhAQdGyw5Rrz5FGc5jX7hCG9iJYXG641pvUeJFXjZSlfq8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗНАЕШ",
+     [
+      {
+       "t": "7-ТЕ ЧУДЕСА",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QrdSWKzF2kg",
+     "titre": "7-ТЕ Чудеса на Античния Свят - Част 1",
+     "chaine": "Съзнание",
+     "vues": "53 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "13:53",
+     "avatar": "https://yt3.ggpht.com/PcFLIlpDpnyIkDAlWZex6UewxetwfgYWF8PDrx8GYmll1BQOTbTv-AK_geHN5RZWRTiUqD9p=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TUNNE",
+     [
+      {
+       "t": "MAAILMAN 7 IHMETTÄ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "__bAbFsuUoA",
+     "titre": "MUINAISEN MAAILMAN 7 IHMETTÄ",
+     "chaine": "Ville Mäkipelto",
+     "vues": "152 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "19:50",
+     "avatar": "https://yt3.ggpht.com/HJacDMz7WggkIvkqJKDpZjKwDsjHKbvxWhTGYSOKG5lzKnfIaZNt7_Lz0WABOj3rZ_JJRYatHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "ŽINOTI",
+     [
+      {
+       "t": "7 PASAULIO STEBUKLUS",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fg8gc-3Gulc",
+     "titre": "7 Pasaulio stebuklai (LT)",
+     "chaine": "JimbbasLite",
+     "vues": "19 tūkst. peržiūrų",
+     "date": "prieš 14 metų",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nXAFLw4qTtjJ7aPGitsFurznnsfKB4f8tLneZJwEo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "PARFAIRE",
+     [
+      {
+       "t": "SA CULTURE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "POLISH",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "BILDUNG",
+     [
+      {
+       "t": "VERFEINERN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kurze Kurse, geschrieben",
+      "von echten Lehrern."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "AFFINARE",
+     [
+      {
+       "t": "LA CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "corsi brevi scritti",
+      "da veri professori."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "LAPIDAR",
+     [
+      {
+       "t": "A CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aulas curtas escritas",
+      "por professores de verdade."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BİLGİNİ",
+     [
+      {
+       "t": "PARLAT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "gerçek öğretmenlerin",
+      "yazdığı kısa dersler."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI ȘLEFUIEȘTI",
+     [
+      {
+       "t": "CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lecții scurte scrise",
+      "de profesori adevărați."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PROHLUBOVAT",
+     [
+      {
+       "t": "VZDĚLÁNÍ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátké lekce od",
+      "skutečných učitelů."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "CSISZOLD",
+     [
+      {
+       "t": "A MŰVELTSÉGED",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΑΛΛΙΕΡΓΗΣΕ",
+     [
+      {
+       "t": "ΤΟ ΠΝΕΥΜΑ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "σύντομα μαθήματα",
+      "από αληθινούς καθηγητές."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRODUBITI",
+     [
+      {
+       "t": "ZNANJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PULIR",
+     [
+      {
+       "t": "TU CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AFINAR",
+     [
+      {
+       "t": "TU CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "clases cortas escritas",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SZLIFOWAĆ",
+     [
+      {
+       "t": "SWOJĄ WIEDZĘ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PREHLBOVAŤ",
+     [
+      {
+       "t": "VZDELANIE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátke lekcie od",
+      "skutočných učiteľov."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PRODUBITI",
+     [
+      {
+       "t": "OPĆE ZNANJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRFINA",
+     [
+      {
+       "t": "DIN BILDNING",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SLĪPĒT",
+     [
+      {
+       "t": "SAVU PRĀTU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "īsas nodarbības, ko raksta",
+      "īsti skolotāji."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ОБОГАТИШ",
+     [
+      {
+       "t": "ЗНАНИЯТА СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HIO",
+     [
+      {
+       "t": "YLEISSIVISTYSTÄSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TOBULINTI",
+     [
+      {
+       "t": "IŠSILAVINIMĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "trumpos pamokos, kurias",
+      "rašo tikri mokytojai."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "DÉCOUVRIR",
+     [
+      {
+       "t": "SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gFyYpLinP0A",
+     "titre": "La vie de William Shakespeare en 5 minutes - Les arTpenteurs",
+     "chaine": "Cie les arTpenteurs",
+     "vues": "67 k vues",
+     "date": "il y a 9 ans",
+     "duree": "5:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klkrOkmuD4b1skK3xN6BeKktMfGfrPobeXs8B7eUJSQOw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "DISCOVER",
+     [
+      {
+       "t": "SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-P3kPsnsPRo",
+     "titre": "The Life of Shakespeare Explained",
+     "chaine": "Scroll Through Time",
+     "vues": "15K views",
+     "date": "4 years ago",
+     "duree": "8:59",
+     "avatar": "https://yt3.ggpht.com/8LibMsnaAEAAHApEcOzXMv3CJPkUgavqA5xoFAr_XZl4ioR3igV9tpmGH8w2H6uZ9ksE2S8fbQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ],
+     "ENTDECKEN"
+    ],
+    "video": {
+     "id": "AMMlTvGX7Y8",
+     "titre": "Shakespeare - Person",
+     "chaine": "Englisch - simpleclub",
+     "vues": "43.522 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "4:13",
+     "avatar": "https://yt3.ggpht.com/st24rWS8q2BOCtMHumMR4LGusOPSTv5ee7TAYxURlitwkyZ_0fPYGwTUn1-kpTQjkszU28ZdOA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SCOPRIRE",
+     [
+      {
+       "t": "SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aDUwzCwdToE",
+     "titre": "SHAKESPEARE in 5 minuti sintesi vita opere poetica flipped classroom",
+     "chaine": "flipped prof",
+     "vues": "16K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "4:52",
+     "avatar": "https://yt3.ggpht.com/L_udTg4lQNPT_Od66kcKzHgW6cclnYpFCNeBdDx_AqPywwAIOPO1Ipj_jI_MfAXgn5IO4bhd2w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DESCOBRIR",
+     [
+      {
+       "t": "SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9hfhjYU56jA",
+     "titre": "ARQUIVO CONFIDENCIAL #34: WILLIAM SHAKESPEARE, o maior dramaturgo da história",
+     "chaine": "Canal História e Tu",
+     "vues": "136 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "23:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ncO6FRQxXGvTJRjzOBMYaMNZL3hWMmZvud2HOTSipdM_Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "SHAKESPEARE'İ",
+       "couleur": "#7b4fa0"
+      }
+     ],
+     "KEŞFETMEK"
+    ],
+    "video": {
+     "id": "eLF1W3RBKG8",
+     "titre": "William Shakespeare kimdir?",
+     "chaine": "Bilginiz Olsun",
+     "vues": "72 B görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/_VEiYtet7RoJ4WnRY2MxfUp_Dejl5azUiFGloljXAJc4Sq0jDYr0FADloEzdOjKUzfchW3Q9HA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-L DESCOPERI",
+     [
+      {
+       "t": "PE SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t-51E6ab0E0",
+     "titre": "Viata lui   William Shakespeare",
+     "chaine": "Smart Info Ro",
+     "vues": "675 vizionări",
+     "date": "acum 1 an",
+     "duree": "4:54",
+     "avatar": "https://yt3.ggpht.com/8Ry2vP9nN-4SZ05kwRnIClMFW_-ZM85W6jfYs2ZS-ejOwPilHz01iObS4e3vNkBBYBjMIBzZIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "OBJEVIT",
+     [
+      {
+       "t": "SHAKESPEARA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MoFwviuVX2U",
+     "titre": "William Shakespeare - život",
+     "chaine": "Jana Strouhalová",
+     "vues": "3,3 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "6:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nG6B3SOmbJm8hB0bjrGqpL17E0TzWdMzzTrVn0YzYLfhU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FEDEZD FEL",
+     [
+      {
+       "t": "SHAKESPEARE-T",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "INpvyaR18bA",
+     "titre": "William Shakespeare",
+     "chaine": "Kifordított Magyaróra",
+     "vues": "3,7 E megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "9:56",
+     "avatar": "https://yt3.ggpht.com/hJ2TjBNB6lNdUKCc8QkXeSKTro6DlbPQG1AfXFOyjheCyvc_P0B0r0LTWWLIxQYPKsD-PItlwHE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΑΝΑΚΑΛΥΨΕ",
+     [
+      {
+       "t": "ΤΟΝ ΣΑΙΞΠΗΡ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rq5q2nims1g",
+     "titre": "Ουίλλιαμ Σαίξπηρ - William Shakespeare - Μάθε ποιος ήταν / SchoolForAll",
+     "chaine": "SchoolForAll",
+     "vues": "2,4 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "5:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2BIU9rkLPYIX0p6322YnY0C_FkpU3XR1_4OThlsLRaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "OTKRITI",
+     [
+      {
+       "t": "ŠEKSPIRA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uVuIjfw2L20",
+     "titre": "Ko je Bio Vilijam Šekspir?",
+     "chaine": "TOP 5 Zanimljivosti",
+     "vues": "2,8 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/uR6cKbLMIk4_7mjQHE3d36rdize5-B_TbtVwYKSpaHqAHgS_NTir894w8ktS2lXrOc_Re8mK6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DESCUBRIR",
+     [
+      {
+       "t": "A SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "abBAwRhPKcs",
+     "titre": "Biografía de William Shakespeare: ¿El mejor escritor de la historia?📝",
+     "chaine": "Astraway",
+     "vues": "187 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "16:11",
+     "avatar": "https://yt3.ggpht.com/55G468zS6MpMF2MCN0-xJ9Ay0YEPYw3MzAzAtL3vu3tSTrghRZlc6sddyHkkM3k0MXPRDIic=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "DESCUBRIR",
+     [
+      {
+       "t": "A SHAKESPEARE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7hGbNcAvT60",
+     "titre": "William Shakespeare: La Biografía | Descubre el Mundo de la Literatura",
+     "chaine": "InfoLibros",
+     "vues": "78 k vistas",
+     "date": "hace 5 años",
+     "duree": "5:02",
+     "avatar": "https://yt3.ggpht.com/yYjG_622g7G8VWuUNjobhi_X1pfm-ro8XLXWPRVq_Aq8iUzs-BWBicazFzn0RfMreLj89HHi1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ODKRYĆ",
+     [
+      {
+       "t": "SZEKSPIRA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ts9wvuXYlvM",
+     "titre": "William Szekspir - życie, twórczość, kontrowersje",
+     "chaine": "EduKanał",
+     "vues": "36 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "8:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNQb80G9k96-06_EpyPeqOpoZzyujm-cdaBIigt3DcBA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OBJAVIŤ",
+     [
+      {
+       "t": "SHAKESPEARA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "b7B2yvWlkr8",
+     "titre": "EP7 william shakespeare",
+     "chaine": "Na potítku",
+     "vues": "102 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "7:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k_9Y76FJrnf1nPfqkgg3dY2iNjtkRWuWLtT6RaQ2HSi6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UPOZNATI",
+     [
+      {
+       "t": "MARKA MARULIĆA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D7PovXIKrsU",
+     "titre": "Marko Marulić, otac hrvatske književnosti",
+     "chaine": "Hrvatska radiotelevizija",
+     "vues": "4,8 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "1:40",
+     "avatar": "https://yt3.ggpht.com/JVz8XU--Ubs2eCiTUDwOqzZV0U-SjF1gaWlBtjXFyJ_deCQlNbitbR7S3XNi7BbbOURtjryD7A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "UPPTÄCKA",
+     [
+      {
+       "t": "STRINDBERG",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XRmQ2KH86oI",
+     "titre": "Vem var August STRINDBERG?",
+     "chaine": "Martin Flodkvist",
+     "vues": "8,5 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "8:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZ9I-XT32okeW1csDyP0XGys0oDS-tLw7gWqmoZeY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ATKLĀT",
+     [
+      {
+       "t": "ŠEKSPĪRU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "89tq40frKgE",
+     "titre": "Viljams Šekspīrs. Dzīve, teātris un mantojums",
+     "chaine": "Anita Arina",
+     "vues": "45 skatījumi",
+     "date": "pirms 2 mēnešiem",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/XPYx9rIDYe4br2wDjBrxZKyEbajh8BLMYpIzWimW-glczlHqpNfbbO-RywSMhPPt5pk0mRTTVg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ОТКРИЕШ",
+     [
+      {
+       "t": "ШЕКСПИР",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "20ZG9aogsps",
+     "titre": "Съществувал ли е Шекспир наистина?",
+     "chaine": "Уча.се",
+     "vues": "7,8 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "5:12",
+     "avatar": "https://yt3.ggpht.com/KAxYv66Km8mSkA1eWjWBaGaI2glX-V1ybn0UIYJoAfpwTlLZWO49pRoGvRTk3XlLtYtt9Uyh=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TUTUSTU",
+     [
+      {
+       "t": "ALEKSIS KIVEEN",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kn4RS3mQO2I",
+     "titre": "Aleksis Kivi alle 3 minuutissa",
+     "chaine": "Taisto Ahonen",
+     "vues": "30 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nb2JAL4-i1k9hks2TT9-T0H_K0v-2HaAdsDNaDw14=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAŽINTI",
+     [
+      {
+       "t": "DONELAITĮ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t_O-WEZ-0Q8",
+     "titre": "Kristijonas Donelaitis | LITERATŪROS AKCENTAI",
+     "chaine": "Literatūros akcentai",
+     "vues": "25 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "6:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrFsXoYCa6quySwK9mUTn1MqdTwrzSVmOTJuObWO6SdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RACONTER",
+     [
+      {
+       "t": "MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6dltNhU2ZZI",
+     "titre": "Marie Curie : l’histoire fascinante de la génie radioactive",
+     "chaine": "Antoine vs Science",
+     "vues": "250 k vues",
+     "date": "il y a 2 mois",
+     "duree": "29:05",
+     "avatar": "https://yt3.ggpht.com/BDwx9f6UWsAtn6vOAyqIj9YUX1c_VY-guXMbIx5vHPTZWftfAThl-W-z9NoA0zScIOQxVNfMdNM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "KNOW",
+     [
+      {
+       "t": "MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "snn29wkKTi4",
+     "titre": "How the Genius of Marie Curie Killed Her",
+     "chaine": "Newsthink",
+     "vues": "3.6M views",
+     "date": "5 years ago",
+     "duree": "12:59",
+     "avatar": "https://yt3.ggpht.com/wbWDwTJ49RDlVsxwcBDnsMETGvN2hjuVsmw1AaUULemzb4i8H2gk7a316GhgDyAF9kq5igdOtjE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ],
+     "KENNENLERNEN"
+    ],
+    "video": {
+     "id": "T-gsF8ugPZc",
+     "titre": "Marie Curie einfach erklärt - Kindheit, Erfolge, Lebenslauf - die erste Frau mit Nobelpreis!",
+     "chaine": "EinfachSchule",
+     "vues": "6736 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "6:06",
+     "avatar": "https://yt3.ggpht.com/myrPRTEZJmJ8OkUQ363rAMkRM_3OBNo7dDlw32EGg5_meblSaEMyT8dVzR96TPDuWd4dMI_d=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RACCONTARE",
+     [
+      {
+       "t": "MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "n8EkP_BY7Ck",
+     "titre": "Marie Curie, la prima donna a vincere un Nobel: fece la storia con le scoperte sulla radioattività",
+     "chaine": "Geopop",
+     "vues": "107K visualizzazioni",
+     "date": "1 anno fa",
+     "duree": "7:58",
+     "avatar": "https://yt3.ggpht.com/oE0UEzTJ3tQwypwVB-CLljtel5wErzFm07vlAg4BqUlOdK3sHA7Pt4tRyIBb3Ene0x5NCpmInK4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ADMIRAR",
+     [
+      {
+       "t": "MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ghSKCW-nNx4",
+     "titre": "Como Marie Curie descobriu a radioatividade e mudou o mundo para sempre",
+     "chaine": "BBC News Brasil",
+     "vues": "208 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "9:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nxfAGf2WYRHqMTgrScAVCAKN4ZHqwY89Z_5KirrVNsQTmi=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "MARIE CURIE'Yİ",
+       "couleur": "#2f6db5"
+      }
+     ],
+     "ANLAMAK"
+    ],
+    "video": {
+     "id": "ahn9rp9l2Uk",
+     "titre": "Bilime Adanan Bir Ömür-Marie Curie Kimdir? // Animasyon",
+     "chaine": "TÜBİTAK Bilim Genç",
+     "vues": "75 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "22:25",
+     "avatar": "https://yt3.ggpht.com/Bp41sBeTJqfPe0hFqnsLVOTYc_c80wWSJinSXnt6E0mG_wKliMNk4WsajkpYepB63hRl_vV5Fw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ O CUNOȘTI",
+     [
+      {
+       "t": "PE MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AlD9OnYKoCk",
+     "titre": "Viața lui Marie Curie, femeia care a schimbat lumea științifică, dar și concepția asupra femeilor.",
+     "chaine": "Adrian Crisan Channel",
+     "vues": "3 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/zNb9A_5Qqn65L1YB_2Iu5mI2BccaOUOJiA7UpcJLdPo992N__LHEL31onI_yYN-CHlbnTNRpVw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "POZNAT",
+     [
+      {
+       "t": "MARII CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cJ1PdgAKzgE",
+     "titre": "Životní příběh: Marie Curie Sklodowská",
+     "chaine": "Příznaky transformace - tipy pro osobní rozvoj",
+     "vues": "16 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "10:11",
+     "avatar": "https://yt3.ggpht.com/7ldjFD52iDYJviOv_6JwUToY8vQtx16Th4IUauEadWaXKaaQ3EOYthyZXGfMBb5Voz4xBFJxXw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TUDJ MINDENT",
+     [
+      {
+       "t": "MARIE CURIE-RŐL",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NLnB4q72DxQ",
+     "titre": "Marie Curie: A radioaktivitás anyja és a nők forradalma a tudományban!",
+     "chaine": "NET TANÁR Podcast",
+     "vues": "1,4 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "26:37",
+     "avatar": "https://yt3.ggpht.com/R-miZlch8Ic5yR9n5LWtzsuIaeyvB72wwPHZrk3wckZ2IMF8KVlOnIehAss6dFpLdgm9RH8z7TY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΘΑΥΜΑΣΕ",
+     [
+      {
+       "t": "ΤΗ ΜΑΡΙ ΚΙΟΥΡΙ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FZeM24VYo10",
+     "titre": "MARIE CURIE (ΜΑΡΙΑ ΚΙΟΥΡΙ) - Η πιο λαμπρή γυναίκα επιστήμονας!",
+     "chaine": "MOST Interesting.GR! - Τα ΠΙΟ ενδιαφέροντα!",
+     "vues": "3,4 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "14:06",
+     "avatar": "https://yt3.ggpht.com/dg_yIxRg6aJNYx7hCc0X6krKgPENn_zWDfZF19MRBQpW0CNUanhTBdqLvelwaEJ63cr5VfZU-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "UPOZNATI",
+     [
+      {
+       "t": "MARIJU KIRI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2SbqgBDq0Gs",
+     "titre": "Marija Kiri (kratka biografija)",
+     "chaine": "AstroRiznica",
+     "vues": "2,5 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "5:52",
+     "avatar": "https://yt3.ggpht.com/uyb17mGEL4ly0SMY7pv3LyYeG7x4l5JSiXx-MiYRWQCwgs1l8GHiAjeHedO3VhQDnYGiSnLC=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ADMIRAR",
+     [
+      {
+       "t": "A MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0Fh2Nw_W_UU",
+     "titre": "#10 Biografías científicas - Marie Curie, una mujer sin barreras",
+     "chaine": "Date un Vlog",
+     "vues": "426 K visualizaciones",
+     "date": "hace 9 años",
+     "duree": "11:19",
+     "avatar": "https://yt3.ggpht.com/SSwjoANvuIj6vwUl8KDoeZ13WJTkqPbg2dmaVjurBwbcsWWyaBeupnNWaZk6owVkLnJ31gU1Cw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ADMIRAR",
+     [
+      {
+       "t": "A MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Okgclx1vY8Q",
+     "titre": "Quién fue Marie Curie 🏅 | Científica y primera mujer en ganar un Nobel",
+     "chaine": "Supercurioso",
+     "vues": "339 k vistas",
+     "date": "hace 7 años",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPrk58T3b0r1nROeTFeBA0tMpiSnIRewRwOzaW3m2zr2s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POZNAĆ",
+     [
+      {
+       "t": "SKŁODOWSKĄ-CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "m0ql8dMsfgQ",
+     "titre": "Maria Skłodowska-Curie - WYBITNI POLACY W HISTORII 🇵🇱",
+     "chaine": "Instytut Copernicanum",
+     "vues": "190 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/otLT-noFu7gGGiAM3FbDmUd_MNcrIUmDQcBTag31keWlRAtyZyCxSdCPJ5a5w4YvBI3pnhVZYA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OBDIVOVAŤ",
+     [
+      {
+       "t": "MÁRIU CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lWee6NXEYFU",
+     "titre": "MARIE CURIE. Žena, ktorá zmenila dejiny vedy ... |Zaujímavé osobnosti histórie|",
+     "chaine": "Obdivuhodný svet",
+     "vues": "1,1 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "5:42",
+     "avatar": "https://yt3.ggpht.com/VWaQBrx4RL07C9t8ZG74fD0tJiIGxMaH0Inwu9SCyvWzqWneg9JvRaXDCBhR01CP6-CCtNv9Sw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OTKRITI",
+     [
+      {
+       "t": "MARIE CURIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WxZ_95FDFkU",
+     "titre": "🔬 Mali ljudi, veliki snovi: Marie Curie | Prva žena s Nobelovom nagradom",
+     "chaine": "Pričojed",
+     "vues": "1,6 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "2:37",
+     "avatar": "https://yt3.ggpht.com/lHThUjjpl3Wp3Vhh6iSe9dtZ-Q1OUVcQ3pirFq7xyK0OOlLBGjajIeus4fvJbfIDiIN2B8Oz6Oc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄRA KÄNNA",
+     [
+      {
+       "t": "CARL VON LINNÉ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B-BZ1PrcKAw",
+     "titre": "Historien om Carl Von Linné på UNDER 4 minuter",
+     "chaine": "HistorieNördarna",
+     "vues": "2,6 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "3:37",
+     "avatar": "https://yt3.ggpht.com/T6FQGlSP8H4FMyiANery9VWBQGscdAbp0YBT_Xp-uKnt4V1X1m0Z4g0lFwgiV3ro_mTnT6cN=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAZĪT",
+     [
+      {
+       "t": "DZIESMU SVĒTKUS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ptZ2zkAVLPM",
+     "titre": "Leģendas: Dziesmu svētki un Latvijas vēsture",
+     "chaine": "Dziesmu un deju svētki",
+     "vues": "1,9 tūkst. skatījumu",
+     "date": "pirms 13 gadiem",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/doxVTDC-eUu7KpCQFpfLGyyqfFyTWxWNuxbBkisMqfc95R0zDx48nM62Wk8_t2bmT7h56L6ledQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПОЗНАВАШ",
+     [
+      {
+       "t": "МАРИЯ КЮРИ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PZzjUItVyK4",
+     "titre": "Мария Кюри - радиоактивната жена",
+     "chaine": "ПортретЪ",
+     "vues": "4,5 хил. показвания",
+     "date": "преди 10 години",
+     "duree": "6:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrKbjRLQb8cb-eW15siT_oZ2ceXHXwmO1tGGKNCI5pUw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ARVOSTA",
+     [
+      {
+       "t": "MINNA CANTHIA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IoMhOo6q-w0",
+     "titre": "MINNA CANTH & TASA-ARVON PÄIVÄ",
+     "chaine": "Nuorten Tiedeakatemia",
+     "vues": "10 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "10:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mlmOFqAr9cKomiZr2SU8lIJolEejI0zP5V5DkVHd3N2w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUSIPAŽINTI SU",
+     [
+      {
+       "t": "MARIJA KIURI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EtMzjqHroFs",
+     "titre": "Marie Curie. Kodėl Nobelio komitetas nenorėjo įteikti jai premijos? || Moterys moksle #01",
+     "chaine": "Mokslo sriuba",
+     "vues": "3,9 tūkst. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  }
+ ]
+}

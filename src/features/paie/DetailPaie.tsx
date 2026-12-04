@@ -14,7 +14,7 @@ import { cn } from "@/lib/utils";
 export interface LigneDetail {
   poster_id: string;
   nom: string;
-  plateforme: "ruul" | "upwork";
+  plateforme: "ruul" | "upwork" | "mellow";
   comptes: number;
   tarif: number | null;
   base: number;
@@ -74,7 +74,7 @@ export function DetailPaie() {
       <ul className="mt-2 divide-y text-sm">
         {lignes.map((l) => (
           <li key={l.poster_id} className={cn("flex flex-wrap items-baseline justify-between gap-2 py-1.5", l.au_dessus_plafond && "text-destructive")}>
-            <span className="flex items-center gap-1.5 font-medium"><BadgePlateforme ruul={l.plateforme === "ruul"} />{l.nom || "—"}</span>
+            <span className="flex items-center gap-1.5 font-medium"><BadgePlateforme plateforme={l.plateforme} />{l.nom || "—"}</span>
             <span className="tabular-nums text-xs sm:text-sm">
               {formuleDetail(l)}{l.au_dessus_plafond ? " · au-dessus du plafond : à vérifier" : ""}
             </span>

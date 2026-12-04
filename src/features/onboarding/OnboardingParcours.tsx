@@ -31,6 +31,7 @@ import { useMaNiche } from "./maNiche";
 import { Mico, type EtatMico } from "./Mico";
 import { useRegles } from "@/features/regles/api";
 import { RegleTexte } from "@/features/regles/CartesRegles";
+import { useMonMellow } from "@/features/mellow/setup";
 
 import { jourAnglais, premierPostLe } from "./cinqEtapes";
 import { lireMaPremiereSemaine } from "./cinqEtapesApi";
@@ -240,10 +241,13 @@ function IdentiteRuul({
   initiale,
   simulation,
   onChange,
+  mellow = false,
 }: {
   initiale: { prenom: string; nom: string } | null;
   simulation: boolean;
   onChange: (enregistree: boolean) => void;
+  /** 03/12 : payé par Mellow : le même nom, pour Mellow. */
+  mellow?: boolean;
 }) {
   const [prenom, setPrenom] = React.useState(initiale?.prenom ?? "");
   const [nom, setNom] = React.useState(initiale?.nom ?? "");
@@ -280,7 +284,9 @@ function IdentiteRuul({
           Your legal name
         </p>
         <p className="text-muted-foreground text-sm leading-relaxed">
-          Exactly as on your ID. We need it to add you in Ruul, and Ruul checks it against your identity check.
+          {mellow
+            ? "Exactly as on your ID. We need it to invite you to Mellow, and your Mellow account must use the same name."
+            : "Exactly as on your ID. We need it to add you in Ruul, and Ruul checks it against your identity check."}
         </p>
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
@@ -425,6 +431,8 @@ export function OnboardingParcours({
   });
   // Les 5 étapes (28 oct., G) : le @ à créer et le lundi du 1er post.
   const comptes = useQuery({ queryKey: ["mes-comptes"], queryFn: mesComptes, enabled: !simulation });
+  // 03/12 (Max) : payé par Mellow (tous sauf les US) : les écrans de paie version Mellow.
+  const monMellow = useMonMellow(!simulation);
   const semaine = useQuery({ queryKey: ["ma-premiere-semaine"], queryFn: lireMaPremiereSemaine, enabled: !simulation });
   // 19/11 : la niche du warm-up, celle du label de son compte (le @ à créer).
   const niche = useMaNiche(comptePrincipal(comptes.data ?? [])?.id, !simulation);
@@ -452,8 +460,9 @@ export function OnboardingParcours({
       premierPaiement: jourAnglais(paie.toISOString().slice(0, 10)),
       montantSemaine: cohorte.data.cohorteRuul ? (semaine.data?.montantSemaine ?? null) : null,
       niche,
+      paie: monMellow.data?.canal ?? null,
     };
-  }, [simulation, contexteSimule, cohorte.data, comptes.data, semaine.data, niche]);
+  }, [simulation, contexteSimule, cohorte.data, comptes.data, semaine.data, niche, monMellow.data]);
   const ecrans = ecransPour(contexte);
   const questions = questionsPour(contexte);
 
@@ -606,6 +615,7 @@ export function OnboardingParcours({
                           initiale={contexte?.identite ?? null}
                           simulation={simulation}
                           onChange={setIdentiteSaisie}
+                          mellow={contexte?.paie === "mellow"}
                         />
                       )
                       : <BlocVue key={`${ecran.cle}-${i}`} bloc={bloc} rang={i} />

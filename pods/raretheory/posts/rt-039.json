@@ -1,0 +1,842 @@
+{
+  "id": "rt-039",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "every building style u'll start noticing",
+    "de": "baustile, die dir bald überall auffallen",
+    "it": "stili di edifici che inizierai a notare",
+    "fr": "styles d'architecture que tu remarqueras",
+    "hu": "az építészet stílusai, amikre felfigyelsz",
+    "tr": "artık fark edeceğin mimari üsluplar",
+    "sv": "stilar i arkitektur du snart ser överallt",
+    "ro": "stilurile de clădiri pe care o să le observi"
+  },
+  "legendes": {
+    "en": "once u learn a few building styles, every street turns into a history lesson.\n\nancient styles, medieval to baroque, modern architecture, the architects worth knowing and the details hiding on every facade.\n\npick one and look up next time u walk outside.\n\nsave this for ur next city trip.\n\n#architecture #history #learning #curiosity #studytok",
+    "de": "sobald du ein paar baustile kennst, wird jede straße zu einer geschichtsstunde.\n\nantike stile, vom mittelalter bis zum barock, moderne architektur, architekten, die man kennen sollte, und die details, die sich an jeder fassade verstecken.\n\nsuch dir einen aus und schau beim nächsten spaziergang nach oben.\n\nspeicher dir das für deinen nächsten städtetrip.\n\n#studytok #learning #architektur #geschichte #allgemeinwissen",
+    "it": "quando conosci qualche stile architettonico, ogni strada diventa una lezione di storia.\n\nstili antichi, dal medioevo al barocco, l'architettura moderna, gli architetti da conoscere e i dettagli nascosti su ogni facciata.\n\nscegline uno e alza lo sguardo la prossima volta che esci.\n\nsalvalo per la tua prossima gita in città.\n\n#architecture #history #learning #curiosity #studytok #architettura #storia #perte",
+    "fr": "une fois que tu connais quelques styles d'architecture, chaque rue devient un cours d'histoire.\n\nles styles antiques, du moyen âge au baroque, l'architecture moderne, les architectes à connaître et les détails cachés sur chaque façade.\n\nchoisis-en un et lève les yeux la prochaine fois que tu sors.\n\nenregistre ça pour ton prochain voyage en ville.\n\n#architecture #histoire #apprendresurtiktok #studytok #learning",
+    "hu": "ha megtanulsz pár építészeti stílust, minden utca töriórává válik.\n\nókori stílusok, a középkortól a barokkig, modern építészet, építészek, akiket érdemes ismerni, és a részletek, amik minden homlokzaton ott rejtőznek.\n\nválassz egyet, és nézz fel, amikor legközelebb kint sétálsz.\n\nmentsd el a következő városnézésre.\n\n#építészet #történelem #magyartiktok #studytok #learning",
+    "tr": "birkaç mimari üslup öğrenince her sokak bir tarih dersine dönüşüyor.\n\nantik üsluplar, orta çağ'dan barok'a, modern mimari, bilinmesi gereken mimarlar ve her cephede saklanan detaylar.\n\nbirini seç ve bir dahaki sefere dışarı çıktığında yukarı bak.\n\nbir sonraki şehir gezin için kaydet.\n\n#studytok #learning #mimari #tarih #keşfet",
+    "sv": "när du väl kan några byggstilar blir varje gata en historielektion.\n\nantika stilar, från medeltid till barock, modern arkitektur, arkitekterna som är värda att känna till och detaljerna som gömmer sig på varje fasad.\n\nvälj en och titta upp nästa gång du är ute.\n\nspara det här till nästa stadsresa.\n\n#arkitektur #historia #learning #studytok #fördig",
+    "ro": "după ce înveți câteva stiluri arhitecturale, fiecare stradă devine o lecție de istorie.\n\nstiluri antice, de la evul mediu la baroc, arhitectură modernă, arhitecții care merită știuți și detaliile ascunse pe fiecare fațadă.\n\nalege unul și uită-te în sus data viitoare când ieși.\n\nsalvează asta pt următoarea excursie într-un oraș.\n\n#studytok #learning #arhitectura #istorie #romania"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/voute-etoilee.jpg": "0d887391-4fff-4702-945e-b7f511ad36d1",
+    "images/banque/rosace-facade.jpg": "218c1379-2ea4-4be9-bbc9-7b5d52f8d9e6"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Styles, architectes et éléments réels, vérifiés. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : voûte étoilée d'une cathédrale (0d887391), façade gothique à rosace (218c1379, cadrée en haut, loin du filigrane du coin bas), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/voute-etoilee.jpg",
+          "cadrage": {
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/rosace-facade.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.3
+          }
+        }
+      ],
+      "en": {
+        "titre": "every building style\nu'll start noticing",
+        "sous_titre": "once u know their names"
+      },
+      "de": {
+        "titre": "baustile, die dir bald\nüberall auffallen",
+        "sous_titre": "wenn du ihre namen kennst"
+      },
+      "it": {
+        "titre": "stili di edifici che ora\nnoterai ovunque",
+        "sous_titre": "quando ne conosci i nomi"
+      },
+      "fr": {
+        "titre": "styles d'architecture\nque tu remarqueras",
+        "sous_titre": "dès que tu connais leur nom"
+      },
+      "hu": {
+        "titre": "az építészet stílusai,\namikre felfigyelsz",
+        "sous_titre": "ha már tudod a nevüket"
+      },
+      "tr": {
+        "titre": "artık fark edeceğin\nmimari üsluplar",
+        "sous_titre": "isimlerini öğrenince"
+      },
+      "sv": {
+        "titre": "stilar i arkitektur du\nsnart ser överallt",
+        "sous_titre": "när du väl kan namnen"
+      },
+      "ro": {
+        "titre": "stilurile de clădiri pe\ncare o să le observi",
+        "sous_titre": "odată ce le știi numele"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Styles",
+        "sujets": [
+          "Egyptian Temples",
+          "Ziggurats",
+          "Doric Columns",
+          "Ionic Columns",
+          "Corinthian Columns",
+          "Roman Arches",
+          "Roman Domes",
+          "Persian Iwans",
+          "Stupas",
+          "Mayan Pyramids"
+        ]
+      },
+      "de": {
+        "titre": "Antike Stile",
+        "sujets": [
+          "Ägyptische Tempel",
+          "Zikkurate",
+          "Dorische Säulen",
+          "Ionische Säulen",
+          "Korinthische Säulen",
+          "Römische Bögen",
+          "Römische Kuppeln",
+          "Persische Iwane",
+          "Stupas",
+          "Maya-Pyramiden"
+        ]
+      },
+      "it": {
+        "titre": "Stili antichi",
+        "sujets": [
+          "I templi egizi",
+          "Le ziggurat",
+          "Le colonne doriche",
+          "Le colonne ioniche",
+          "Le colonne corinzie",
+          "Gli archi romani",
+          "Le cupole romane",
+          "Gli iwan persiani",
+          "Gli stupa",
+          "Le piramidi maya"
+        ]
+      },
+      "fr": {
+        "titre": "Styles antiques",
+        "sujets": [
+          "Temples égyptiens",
+          "Ziggourats",
+          "Colonnes doriques",
+          "Colonnes ioniques",
+          "Colonnes corinthiennes",
+          "Arcs romains",
+          "Coupoles romaines",
+          "Iwans persans",
+          "Stupas",
+          "Pyramides mayas"
+        ]
+      },
+      "hu": {
+        "titre": "Ókori stílusok",
+        "sujets": [
+          "Egyiptomi templomok",
+          "Zikkuratok",
+          "Dór oszlopok",
+          "Ión oszlopok",
+          "Korinthoszi oszlopok",
+          "Római ívek",
+          "Római kupolák",
+          "Perzsa ivánok",
+          "Sztúpák",
+          "Maja piramisok"
+        ]
+      },
+      "tr": {
+        "titre": "Antik üsluplar",
+        "sujets": [
+          "Mısır tapınakları",
+          "Zigguratlar",
+          "Dor sütunları",
+          "İon sütunları",
+          "Korint sütunları",
+          "Roma kemerleri",
+          "Roma kubbeleri",
+          "Pers eyvanları",
+          "Stupalar",
+          "Maya piramitleri"
+        ]
+      },
+      "sv": {
+        "titre": "Antika stilar",
+        "sujets": [
+          "Egyptiska tempel",
+          "Ziqqurater",
+          "Doriska kolonner",
+          "Joniska kolonner",
+          "Korintiska kolonner",
+          "Romerska valvbågar",
+          "Romerska kupoler",
+          "Persiska iwaner",
+          "Stupor",
+          "Mayapyramider"
+        ]
+      },
+      "ro": {
+        "titre": "Stiluri antice",
+        "sujets": [
+          "Templele egiptene",
+          "Zigguratele",
+          "Coloanele dorice",
+          "Coloanele ionice",
+          "Coloanele corintice",
+          "Arcele romane",
+          "Cupolele romane",
+          "Iwanurile persane",
+          "Stupele",
+          "Piramidele maya"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Medieval to Baroque",
+        "sujets": [
+          "Romanesque",
+          "Gothic",
+          "Rib Vaults",
+          "Flying Buttresses",
+          "Rose Windows",
+          "Horseshoe Arches",
+          "Moorish Tilework",
+          "Renaissance Domes",
+          "Baroque Facades",
+          "Rococo Interiors",
+          "Half-Timbering"
+        ]
+      },
+      "de": {
+        "titre": "Mittelalter bis Barock",
+        "sujets": [
+          "Romanik",
+          "Gotik",
+          "Kreuzrippengewölbe",
+          "Strebebögen",
+          "Fensterrosen",
+          "Hufeisenbögen",
+          "Maurische Fliesenkunst",
+          "Renaissancekuppeln",
+          "Barockfassaden",
+          "Rokoko-Innenräume",
+          "Fachwerk"
+        ]
+      },
+      "it": {
+        "titre": "Dal Medioevo al barocco",
+        "sujets": [
+          "Il romanico",
+          "Il gotico",
+          "Le volte a costoloni",
+          "Gli archi rampanti",
+          "I rosoni",
+          "Gli archi a ferro di cavallo",
+          "Le piastrelle moresche",
+          "Le cupole rinascimentali",
+          "Le facciate barocche",
+          "Gli interni rococò",
+          "Le case a graticcio"
+        ]
+      },
+      "fr": {
+        "titre": "Du Moyen Âge au baroque",
+        "sujets": [
+          "Roman",
+          "Gothique",
+          "Croisées d'ogives",
+          "Arcs-boutants",
+          "Rosaces",
+          "Arcs outrepassés",
+          "Zelliges mauresques",
+          "Coupoles de la Renaissance",
+          "Façades baroques",
+          "Intérieurs rococo",
+          "Colombages"
+        ]
+      },
+      "hu": {
+        "titre": "A középkortól a barokkig",
+        "sujets": [
+          "Román stílus",
+          "Gótika",
+          "Bordás boltozatok",
+          "Támívek",
+          "Rózsaablakok",
+          "Patkóívek",
+          "Mór csempék",
+          "Reneszánsz kupolák",
+          "Barokk homlokzatok",
+          "Rokokó belső terek",
+          "Favázas szerkezet"
+        ]
+      },
+      "tr": {
+        "titre": "Orta Çağ'dan Barok'a",
+        "sujets": [
+          "Romanesk",
+          "Gotik",
+          "Kaburgalı tonozlar",
+          "Uçan payandalar",
+          "Gül pencereler",
+          "Nal kemerler",
+          "Mağribi çini işçiliği",
+          "Rönesans kubbeleri",
+          "Barok cepheler",
+          "Rokoko iç mekânlar",
+          "Yarı ahşap yapılar"
+        ]
+      },
+      "sv": {
+        "titre": "Från medeltid till barock",
+        "sujets": [
+          "Romansk stil",
+          "Gotik",
+          "Kryssvalv",
+          "Strävbågar",
+          "Rosettfönster",
+          "Hästskobågar",
+          "Morisk kakelkonst",
+          "Renässanskupoler",
+          "Barockfasader",
+          "Rokokointeriörer",
+          "Korsvirke"
+        ]
+      },
+      "ro": {
+        "titre": "De la Evul Mediu la baroc",
+        "sujets": [
+          "Romanicul",
+          "Goticul",
+          "Bolțile pe nervuri",
+          "Arcele butante",
+          "Rozetele",
+          "Arcele în potcoavă",
+          "Faianța maură",
+          "Cupolele renascentiste",
+          "Fațadele baroce",
+          "Interioarele rococo",
+          "Pereții cu schelet de lemn"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Modern Styles",
+        "sujets": [
+          "Neoclassical",
+          "Beaux-Arts",
+          "Art Nouveau",
+          "Art Deco",
+          "Bauhaus",
+          "Modernism",
+          "Brutalism",
+          "Postmodernism",
+          "Deconstructivism",
+          "High-Tech Architecture",
+          "Organic Architecture"
+        ]
+      },
+      "de": {
+        "titre": "Moderne Stile",
+        "sujets": [
+          "Klassizismus",
+          "Beaux-Arts",
+          "Jugendstil",
+          "Art déco",
+          "Bauhaus",
+          "Moderne",
+          "Brutalismus",
+          "Postmoderne",
+          "Dekonstruktivismus",
+          "High-Tech-Architektur",
+          "Organische Architektur"
+        ]
+      },
+      "it": {
+        "titre": "Stili moderni",
+        "sujets": [
+          "Il neoclassicismo",
+          "Lo stile Beaux-Arts",
+          "L'Art Nouveau",
+          "L'Art déco",
+          "Il Bauhaus",
+          "Il modernismo",
+          "Il brutalismo",
+          "Il postmodernismo",
+          "Il decostruttivismo",
+          "L'architettura high-tech",
+          "L'architettura organica"
+        ]
+      },
+      "fr": {
+        "titre": "Styles modernes",
+        "sujets": [
+          "Néoclassique",
+          "Beaux-Arts",
+          "Art nouveau",
+          "Art déco",
+          "Bauhaus",
+          "Modernisme",
+          "Brutalisme",
+          "Postmodernisme",
+          "Déconstructivisme",
+          "Architecture high-tech",
+          "Architecture organique"
+        ]
+      },
+      "hu": {
+        "titre": "Modern stílusok",
+        "sujets": [
+          "Klasszicizmus",
+          "Beaux-Arts",
+          "Szecesszió",
+          "Art déco",
+          "Bauhaus",
+          "Modernizmus",
+          "Brutalizmus",
+          "Posztmodern",
+          "Dekonstruktivizmus",
+          "High-tech építészet",
+          "Organikus építészet"
+        ]
+      },
+      "tr": {
+        "titre": "Modern üsluplar",
+        "sujets": [
+          "Neoklasik",
+          "Beaux-Arts",
+          "Art nouveau",
+          "Art deco",
+          "Bauhaus",
+          "Modernizm",
+          "Brütalizm",
+          "Postmodernizm",
+          "Dekonstrüktivizm",
+          "High-tech mimari",
+          "Organik mimari"
+        ]
+      },
+      "sv": {
+        "titre": "Moderna stilar",
+        "sujets": [
+          "Nyklassicism",
+          "Beaux-arts",
+          "Jugendstil",
+          "Art déco",
+          "Bauhaus",
+          "Modernism",
+          "Brutalism",
+          "Postmodernism",
+          "Dekonstruktivism",
+          "High-tech-arkitektur",
+          "Organisk arkitektur"
+        ]
+      },
+      "ro": {
+        "titre": "Stiluri moderne",
+        "sujets": [
+          "Neoclasicismul",
+          "Stilul Beaux-Arts",
+          "Art Nouveau",
+          "Art Deco",
+          "Bauhaus",
+          "Modernismul",
+          "Brutalismul",
+          "Postmodernismul",
+          "Deconstructivismul",
+          "Arhitectura high-tech",
+          "Arhitectura organică"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and now i can't walk past a building without reading it."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und jetzt kann ich an keinem gebäude mehr vorbeigehen, ohne es zu lesen."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e ora non riesco a passare davanti a un edificio senza leggerlo."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et maintenant je peux plus passer devant un bâtiment sans le lire."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és most már nem tudok elmenni egy épület mellett úgy, hogy ne olvassam ki belőle a történetét."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve artık bir binanın önünden onu okumadan geçemiyorum."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och nu kan jag inte gå förbi ett hus utan att läsa av det."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și acum nu mai pot trece pe lângă o clădire fără s-o citesc."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Architects Worth Knowing",
+        "sujets": [
+          "Imhotep",
+          "Vitruvius",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Ando",
+          "Zaha Hadid"
+        ]
+      },
+      "de": {
+        "titre": "Architekten, die man kennen sollte",
+        "sujets": [
+          "Imhotep",
+          "Vitruv",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Andō",
+          "Zaha Hadid"
+        ]
+      },
+      "it": {
+        "titre": "Architetti da conoscere",
+        "sujets": [
+          "Imhotep",
+          "Vitruvio",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Ando",
+          "Zaha Hadid"
+        ]
+      },
+      "fr": {
+        "titre": "Architectes à connaître",
+        "sujets": [
+          "Imhotep",
+          "Vitruve",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Andō",
+          "Zaha Hadid"
+        ]
+      },
+      "hu": {
+        "titre": "Építészek, akiket érdemes ismerni",
+        "sujets": [
+          "Imhotep",
+          "Vitruvius",
+          "Filippo Brunelleschi",
+          "Mimar Szinán",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Ando Tadao",
+          "Zaha Hadid"
+        ]
+      },
+      "tr": {
+        "titre": "Bilinmesi gereken mimarlar",
+        "sujets": [
+          "İmhotep",
+          "Vitruvius",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Ando",
+          "Zaha Hadid"
+        ]
+      },
+      "sv": {
+        "titre": "Arkitekter värda att känna till",
+        "sujets": [
+          "Imhotep",
+          "Vitruvius",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Ando",
+          "Zaha Hadid"
+        ]
+      },
+      "ro": {
+        "titre": "Arhitecți care merită știuți",
+        "sujets": [
+          "Imhotep",
+          "Vitruviu",
+          "Filippo Brunelleschi",
+          "Mimar Sinan",
+          "Andrea Palladio",
+          "Christopher Wren",
+          "Antoni Gaudí",
+          "Frank Lloyd Wright",
+          "Le Corbusier",
+          "Oscar Niemeyer",
+          "Tadao Ando",
+          "Zaha Hadid"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Details to Spot",
+        "sujets": [
+          "Gargoyles",
+          "Caryatids",
+          "Cornices",
+          "Pediments",
+          "Keystones",
+          "Friezes",
+          "Pilasters",
+          "Balustrades",
+          "Bay Windows",
+          "Dormers",
+          "Mansard Roofs",
+          "Mullions"
+        ]
+      },
+      "de": {
+        "titre": "Details zum Entdecken",
+        "sujets": [
+          "Wasserspeier",
+          "Karyatiden",
+          "Gesimse",
+          "Giebelfelder",
+          "Schlusssteine",
+          "Friese",
+          "Pilaster",
+          "Balustraden",
+          "Erker",
+          "Gauben",
+          "Mansarddächer",
+          "Fensterpfosten"
+        ]
+      },
+      "it": {
+        "titre": "Dettagli da notare",
+        "sujets": [
+          "I doccioni",
+          "Le cariatidi",
+          "I cornicioni",
+          "I frontoni",
+          "Le chiavi di volta",
+          "I fregi",
+          "Le lesene",
+          "Le balaustre",
+          "I bovindi",
+          "Gli abbaini",
+          "I tetti a mansarda",
+          "I montanti delle finestre"
+        ]
+      },
+      "fr": {
+        "titre": "Détails à repérer",
+        "sujets": [
+          "Gargouilles",
+          "Cariatides",
+          "Corniches",
+          "Frontons",
+          "Clés de voûte",
+          "Frises",
+          "Pilastres",
+          "Balustrades",
+          "Bow-windows",
+          "Lucarnes",
+          "Toits à la Mansart",
+          "Meneaux"
+        ]
+      },
+      "hu": {
+        "titre": "Részletek, amiket kiszúrhatsz",
+        "sujets": [
+          "Vízköpők",
+          "Kariatidák",
+          "Párkányok",
+          "Oromzatok",
+          "Zárókövek",
+          "Frízek",
+          "Pilaszterek",
+          "Balusztrádok",
+          "Kiugró ablakok",
+          "Tetőablakok",
+          "Manzárdtetők",
+          "Osztóbordák"
+        ]
+      },
+      "tr": {
+        "titre": "Dikkat edilecek detaylar",
+        "sujets": [
+          "Çörtenler",
+          "Karyatidler",
+          "Kornişler",
+          "Alınlıklar",
+          "Kilit taşları",
+          "Frizler",
+          "Plasterler",
+          "Korkuluklar",
+          "Cumbalar",
+          "Çatı pencereleri",
+          "Mansart çatılar",
+          "Pencere dikmeleri"
+        ]
+      },
+      "sv": {
+        "titre": "Detaljer att spana efter",
+        "sujets": [
+          "Gargoyler",
+          "Karyatider",
+          "Taklister",
+          "Frontoner",
+          "Slutstenar",
+          "Friser",
+          "Pilastrar",
+          "Balustrader",
+          "Burspråk",
+          "Takkupor",
+          "Mansardtak",
+          "Mittposter"
+        ]
+      },
+      "ro": {
+        "titre": "Detalii de observat",
+        "sujets": [
+          "Garguiele",
+          "Cariatidele",
+          "Cornișele",
+          "Frontoanele",
+          "Cheile de boltă",
+          "Frizele",
+          "Pilaștrii",
+          "Balustradele",
+          "Bovindourile",
+          "Lucarnele",
+          "Acoperișurile mansardă",
+          "Montanții ferestrelor"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. find one example on ur street this week and figure out its style.",
+        "gras": "OR.. keep walking past buildings without seeing them."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir einen zum anfangen aus. finde diese woche ein beispiel in deiner straße und bestimm seinen stil.",
+        "gras": "ODER.. lauf weiter an gebäuden vorbei, ohne sie zu sehen."
+      },
+      "it": {
+        "texte": "salvalo e scegli uno stile per iniziare. trovane un esempio nella tua via questa settimana e riconoscilo.",
+        "gras": "O.. continua a passare davanti agli edifici senza vederli."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. cette semaine, trouve un exemple dans ta rue et devine son style.",
+        "gras": "OU.. passe devant les bâtiments sans jamais les voir."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. keress rá egy példát a héten az utcádban, és fejtsd meg a stílusát.",
+        "gras": "VAGY.. sétálj el tovább az épületek mellett úgy, hogy nem is látod őket."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. bu hafta sokağında bir örnek bul ve üslubunu çöz.",
+        "gras": "YA DA.. binaları görmeden önlerinden geçip dur."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att börja med. hitta ett exempel på din gata den här veckan och lista ut vilken stil huset har.",
+        "gras": "ELLER.. fortsätt gå förbi hus utan att se dem."
+      },
+      "ro": {
+        "texte": "salvează asta și alege unul ca să începi. găsește un exemplu pe strada ta săptămâna asta și află ce stil are.",
+        "gras": "SAU.. treci în continuare pe lângă clădiri fără să le vezi."
+      }
+    }
+  ]
+}

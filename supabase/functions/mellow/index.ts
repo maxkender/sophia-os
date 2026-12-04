@@ -12,6 +12,9 @@
  *       (mellow_candidats). Sans executer : aperçu seulement (personne n'est invité). executer ET poster_ids : ces
  *       posteurs-là. executer sans poster_ids : tout le monde, seulement si reglages.mellow.invitations_actives (Max).
  *       Mellow envoie lui-même l'email d'invitation (en anglais) ; un email déjà connu chez Mellow est rattaché.
+ *   POST { action: "inviter_recrue", poster_id }   hub-posteurs (secret des crons), sans attendre, dès qu'une recrue Mellow
+ *       est créée (04/12, Max) : invite ce seul posteur s'il est candidat (mellow_candidats) ; rien tant que
+ *       reglages.mellow.invitations_actives est faux, ni pendant la pause (_shared/mellow_invitation.ts).
  *   POST { action: "inviter_nouveaux", jours?, executer? }   cron (plus tard) : invite les candidats créés depuis
  *       `jours` jours (7). Tant que reglages.mellow.invitations_actives est faux : aperçu seulement, personne n'est invité.
  *   POST { action: "sync" }   cron : relit la liste des freelances Mellow (500 par page) → mellow_posteurs
@@ -50,7 +53,8 @@ import { aideDejaDite, PIED_EN, rendreEmailRuul } from "../_shared/ruul.ts";
 import { envoyerSuivi } from "../_shared/emails.ts";
 import { adresseDeConnexion } from "../_shared/ruul_adresses.ts";
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
-import { bloquer, PAUSE } from "../_shared/pause.ts";
+import { automationEnPause, bloquer, PAUSE } from "../_shared/pause.ts";
+import { decisionInvitationRecrue, posterIdValide } from "../_shared/mellow_invitation.ts";
 
 const supabase = serviceClient();
 const coffre: CoffreMellow = {
@@ -125,6 +129,34 @@ async function inviter(corps: Record<string, unknown>) {
     return { ok: false, error: "invitations en masse éteintes (reglages.mellow.invitations_actives) : OK de Max requis" };
   }
   return { ok: true, ...(await inviterListe(candidats)) };
+}
+
+/**
+ * 04/12 (Max) : l'invitation d'UNE recrue, dès la création de sa fiche (hub-posteurs, sans attendre). Le cron
+ * quotidien inviter_nouveaux reste le filet de sécurité (même liste mellow_candidats : jamais deux invitations).
+ */
+async function inviterRecrue(corps: Record<string, unknown>) {
+  const posterId = posterIdValide(corps.poster_id);
+  if (!posterId) return { ok: false, error: "poster_id invalide" };
+  const { invitations_actives } = await reglage();
+  if (!invitations_actives) {
+    const d = decisionInvitationRecrue(posterId, { invitations_actives, pause: false, candidats: [] });
+    return { ok: true, invite: false, raison: d.inviter ? null : d.raison };
+  }
+  const pause = await automationEnPause(supabase);
+  let candidats: Candidat[] = [];
+  if (!pause) {
+    const { data, error } = await supabase.rpc("mellow_candidats");
+    if (error) throw new Error(error.message);
+    candidats = (data ?? []) as Candidat[];
+  }
+  const d = decisionInvitationRecrue(posterId, { invitations_actives, pause, candidats });
+  if (!d.inviter) {
+    if (pause) await bloquer(supabase, { fonction: "mellow", action: "inviter_recrue", poster_id: posterId });
+    return { ok: true, invite: false, raison: d.raison };
+  }
+  const r = await inviterListe([d.candidat]);
+  return { ok: r.erreurs.length === 0, invite: r.invites + r.rattaches > 0, ...r, ...(r.erreurs.length ? { error: r.erreurs[0].erreur } : {}) };
 }
 
 /**
@@ -617,6 +649,8 @@ Deno.serve(async (request) => {
         return json(await inviter(corps));
       case "inviter_nouveaux":
         return json(await inviterNouveaux(corps));
+      case "inviter_recrue":
+        return json(await inviterRecrue(corps));
       case "sync":
         return json(await sync());
       case "relances":

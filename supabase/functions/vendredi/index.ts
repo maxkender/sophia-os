@@ -92,15 +92,10 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
   const debut = Date.now();
   const bilan = { ok: true, lundi: o.lundi, comptes: 0, ecrits: 0, apify: 0, apify_echecs: 0, apify_restants: 0, inactifs: 0, popups: 0, reponses_classees: 0, erreurs: [] as string[] };
 
-  // 04/12 : l'API rend au plus 1000 lignes par appel : on lit par pages (sinon ~270 comptes manquaient).
-  const entrees: EntreeVendredi[] = [];
-  for (let de = 0; ; de += PAGE) {
-    const { data: brut, error } = await supabase.rpc("vendredi_entrees_page", { p_lundi: o.lundi, p_de: de, p_n: PAGE });
-    if (error) return { ...bilan, ok: false, error: error.message };
-    const page = (brut ?? []) as EntreeVendredi[];
-    entrees.push(...page);
-    if (page.length < PAGE) break;
-  }
+  // 04/12 : un seul tableau jsonb (0952) : l'API coupait à 1000 lignes et la lecture par pages recalculait tout à chaque page.
+  const { data: brut, error } = await supabase.rpc("vendredi_entrees_tout", { p_lundi: o.lundi });
+  if (error) return { ...bilan, ok: false, error: error.message };
+  const entrees = ((brut ?? []) as EntreeVendredi[]);
   bilan.comptes = entrees.length;
   const { data: sReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_seuils").maybeSingle();
   const seuils = lireSeuils(sReg?.valeur);

@@ -1,0 +1,711 @@
+{
+ "id": "bs-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7499658817517391150",
+  "vues": 630400,
+  "publie_le": "2025-05-02",
+  "accroche": "tips for ap exams so you end up like this monkey"
+ },
+ "titre": {
+  "en": "tips for ap exams so you end up like this monkey",
+  "hu": "tippek vizsgákra, hogy olyan legyél, mint ez a majom",
+  "sr": "saveti za ispite da završiš kao ovaj majmun",
+  "it": "consigli per gli esami così finisci come questa scimmia",
+  "pt-BR": "dicas pras provas pra você terminar igual esse macaco",
+  "ro": "sfaturi pentru examene ca să ajungi ca maimuța asta",
+  "tr": "bu maymun gibi olman için sınav ipuçları"
+ },
+ "legendes": {
+  "en": "lock in 🐒📚\n\n#examtips #studytok #highschool #studytips #student",
+  "hu": "most koncentrálj 🐒📚\n\n#vizsga #tanulás #érettségi #tanulásitippek #diák",
+  "sr": "fokus 🐒📚\n\n#ispiti #ucenje #srednjaskola #studytok #savetizaucenje",
+  "it": "concentrati 🐒📚\n\n#esami #studytok #superiori #metododistudio #studenti",
+  "pt-BR": "foco total 🐒📚\n\n#provas #studytok #ensinomedio #dicasdeestudo #estudos",
+  "ro": "concentrare 🐒📚\n\n#examene #studytok #liceu #sfaturidestudiu #elevi",
+  "tr": "odaklan 🐒📚\n\n#sınav #studytok #lise #dersçalışma #öğrenci"
+ },
+ "musique": {
+  "titre": "sonido original (le son de son post)",
+  "url": "https://www.tiktok.com/music/original-sound-7106701059963685637"
+ },
+ "notes": "Preuve : son post « tips for ap exams so you end up like this monkey » (630,4 k vues, 52,8 k enregistrements, 02/05/2025), son 3e plus vu. Remake SANS IA : ses 6 slides au pixel près (images/siennes/7499658817517391150), ses textes effacés et réécrits en Archivo Narrow dans les 7 langues du palier 1, son bleu et son bleu clair gardés, son @ effacé de la couverture. Sa slide d'appli (« #1 use knowt », une appli de fiches) devient la slide Sophia : « #1 use Sophia », la phrase vraie (de courtes leçons écrites par des profs, un quiz après chacune, dix minutes par jour) et le LOGO de Sophia à la place de son personnage, jamais une capture. Retirés : Heimler et Crash Course (une personne réelle, des marques) deviennent « review videos » ; Bluebook (l'appli du College Board) devient « official practice exams » ; « ap exams » reste en anglais, ailleurs « les examens » de chaque pays. Ses personnages sous licence (Animal Crossing : la chèvre, la chatte, l'écureuil) remplacés par des netsuke du Met (une chèvre, deux chats, un singe assis : un clin d'œil à son singe) ; slide 6 : la photo d'un homme réel qui crie et Cartman (South Park) remplacés par un masque de Hannya et un paysan endormi en netsuke ; ses ❌ et ✅ restent. Le tableau du lion et du singe de sa couverture (ni personne réelle, ni marque) reste. Son « tiktok » devient « post ».",
+ "images": {
+  "images/siennes/7499658817517391150/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7499658817517391150",
+   "slide": 1
+  },
+  "images/siennes/7499658817517391150/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7499658817517391150",
+   "slide": 2
+  },
+  "images/siennes/7499658817517391150/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7499658817517391150",
+   "slide": 3
+  },
+  "images/siennes/7499658817517391150/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7499658817517391150",
+   "slide": 4
+  },
+  "images/siennes/7499658817517391150/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7499658817517391150",
+   "slide": 5
+  },
+  "images/siennes/7499658817517391150/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7499658817517391150",
+   "slide": 6
+  },
+  "images/objets/chevre2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59159,
+   "titre": "Netsuke of Goat, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59159"
+  },
+  "images/objets/chats-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59249,
+   "titre": "Netsuke of Two Cats, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59249"
+  },
+  "images/objets/singe-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59650,
+   "titre": "Netsuke of a Seated Monkey, Masakazu, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59650"
+  },
+  "images/objets/hannya2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59425,
+   "titre": "Netsuke of Hannya Noh Mask, mid-19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59425"
+  },
+  "images/objets/dormeur-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59317,
+   "titre": "Sleeping Farmer (netsuke), second half 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59317"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7499658817517391150/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      96,
+      96,
+      940,
+      430
+     ],
+     "taille": 108,
+     "pas": 1.34,
+     "couleur": "#1B1515",
+     "accent": "#5871E0"
+    },
+    {
+     "id": "wm",
+     "type": "efface",
+     "box": [
+      100,
+      496,
+      160,
+      40
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "lab",
+     "type": "efface",
+     "box": [
+      200,
+      590,
+      680,
+      60
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "a",
+     "type": "petit",
+     "box": [
+      200,
+      598,
+      260,
+      52
+     ],
+     "taille": 44,
+     "couleur": "#5D71D5",
+     "align": "centre"
+    },
+    {
+     "id": "b",
+     "type": "petit",
+     "box": [
+      620,
+      598,
+      240,
+      52
+     ],
+     "taille": 44,
+     "couleur": "#5D71D5",
+     "align": "centre"
+    }
+   ],
+   "en": {
+    "t": "tips for *ap exams* so you end up like this monkey",
+    "a": "ap exam",
+    "b": "you"
+   },
+   "hu": {
+    "t": "tippek *vizsgákra*, hogy olyan legyél, mint ez a majom",
+    "a": "vizsga",
+    "b": "te"
+   },
+   "sr": {
+    "t": "saveti za *ispite* da završiš kao ovaj majmun",
+    "a": "ispit",
+    "b": "ti"
+   },
+   "it": {
+    "t": "consigli per gli *esami* così finisci come questa scimmia",
+    "a": "esame",
+    "b": "tu"
+   },
+   "pt-BR": {
+    "t": "dicas pras *provas* pra você terminar igual esse macaco",
+    "a": "prova",
+    "b": "você"
+   },
+   "ro": {
+    "t": "sfaturi pentru *examene* ca să ajungi ca maimuța asta",
+    "a": "examen",
+    "b": "tu"
+   },
+   "tr": {
+    "t": "bu maymun gibi olman için *sınav* ipuçları",
+    "a": "sınav",
+    "b": "sen"
+   }
+  },
+  {
+   "image": "images/siennes/7499658817517391150/2.jpg",
+   "zones": [
+    {
+     "id": "sien",
+     "type": "efface",
+     "box": [
+      90,
+      120,
+      470,
+      380
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "txt",
+     "type": "efface",
+     "box": [
+      95,
+      595,
+      470,
+      265
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "chat",
+     "type": "efface",
+     "box": [
+      585,
+      430,
+      495,
+      650
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      125,
+      520,
+      400
+     ],
+     "taille": 150,
+     "pas": 1.4,
+     "couleur": "#000000",
+     "accent": "#5769C1"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      105,
+      600,
+      500,
+      460
+     ],
+     "taille": 44,
+     "pas": 1.42,
+     "accent": "#5769C1"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      620,
+      560,
+      420,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "#1 use\n*Sophia*",
+    "n": "short lessons written by teachers (history, philosophy, science…) with a quiz after each one. ten minutes a day keeps your brain in shape (trust me on this one)"
+   },
+   "hu": {
+    "t": "#1 használd\na *Sophia* appot",
+    "n": "rövid leckék, amiket tanárok írnak (történelem, filozófia, tudomány…), és minden lecke után egy kvíz. napi tíz perc, és formában marad az agyad (ebben bízz bennem)"
+   },
+   "sr": {
+    "t": "#1 aplikacija\n*Sophia*",
+    "n": "kratke lekcije koje pišu profesori (istorija, filozofija, nauka…), sa kvizom posle svake. deset minuta dnevno drži ti mozak u formi (veruj mi na ovo)"
+   },
+   "it": {
+    "t": "#1 usa\n*Sophia*",
+    "n": "brevi lezioni scritte da professori (storia, filosofia, scienze…), con un quiz dopo ognuna. dieci minuti al giorno ti tengono il cervello allenato (fidati di me)"
+   },
+   "pt-BR": {
+    "t": "#1 usa o\n*Sophia*",
+    "n": "lições curtas escritas por professores (história, filosofia, ciência…), com um quiz depois de cada uma. dez minutos por dia deixam seu cérebro afiado (confia em mim)"
+   },
+   "ro": {
+    "t": "#1 folosește\n*Sophia*",
+    "n": "lecții scurte scrise de profesori (istorie, filozofie, științe…), cu un quiz după fiecare. zece minute pe zi îți țin mintea în formă (crede-mă pe cuvânt)"
+   },
+   "tr": {
+    "t": "#1 *Sophia*'yı\nkullan",
+    "n": "öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim…) ve her birinin ardından bir quiz. günde on dakika beynini formda tutar (bana güven)"
+   }
+  },
+  {
+   "image": "images/siennes/7499658817517391150/3.jpg",
+   "zones": [
+    {
+     "id": "sien",
+     "type": "efface",
+     "box": [
+      90,
+      115,
+      900,
+      270
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "txt",
+     "type": "efface",
+     "box": [
+      95,
+      450,
+      515,
+      510
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "chevre",
+     "type": "efface",
+     "box": [
+      605,
+      415,
+      475,
+      665
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      900,
+      280
+     ],
+     "taille": 100,
+     "pas": 1.48,
+     "couleur": "#000000",
+     "accent": "#A6D6EA"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      105,
+      450,
+      500,
+      560
+     ],
+     "taille": 42,
+     "pas": 1.36,
+     "accent": "#A6D6EA"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      640,
+      560,
+      410,
+      460
+     ],
+     "src": "images/objets/chevre2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "#2 use the *blurting* method",
+    "n": "dump everything you know about a unit onto a piece of paper *without looking at your notes*\nonce you’re done, check your notes and see what you’ve missed. keep repeating until you can write *without missing anything!*"
+   },
+   "hu": {
+    "t": "#2 használd a *blurting* módszert",
+    "n": "írj le egy papírra mindent, amit egy témakörről tudsz, *a jegyzeteid nélkül*\nha kész vagy, nézd át a jegyzeteidet, és keresd meg, mi maradt ki. ismételd, amíg *semmi sem marad ki!*"
+   },
+   "sr": {
+    "t": "#2 koristi *blurting* metodu",
+    "n": "ispiši na papir sve što znaš o jednoj lekciji *bez gledanja u beleške*\nkad završiš, proveri beleške i vidi šta ti je promaklo. ponavljaj dok sve ne napišeš *bez ijednog propusta!*"
+   },
+   "it": {
+    "t": "#2 usa il metodo del *blurting*",
+    "n": "scrivi su un foglio tutto quello che sai di un argomento *senza guardare gli appunti*\nquando hai finito, controlla gli appunti e guarda cosa ti è sfuggito. ripeti finché non scrivi tutto *senza dimenticare niente!*"
+   },
+   "pt-BR": {
+    "t": "#2 usa o método *blurting*",
+    "n": "despeja numa folha tudo o que você sabe sobre uma matéria *sem olhar o caderno*\nquando terminar, confere o caderno e vê o que ficou de fora. repete até conseguir escrever *sem esquecer nada!*"
+   },
+   "ro": {
+    "t": "#2 folosește metoda *blurting*",
+    "n": "scrie pe o foaie tot ce știi despre o lecție *fără să te uiți în notițe*\ncând ai terminat, verifică notițele și vezi ce ți-a scăpat. repetă până reușești să scrii *fără să-ți scape nimic!*"
+   },
+   "tr": {
+    "t": "#2 *blurting* yöntemini kullan",
+    "n": "bir ünite hakkında bildiğin her şeyi *notlarına bakmadan* bir kâğıda dök\nbitince notlarına bak ve neyi atladığını gör. *hiçbir şeyi atlamadan* yazabilene kadar tekrarla!"
+   }
+  },
+  {
+   "image": "images/siennes/7499658817517391150/4.jpg",
+   "zones": [
+    {
+     "id": "sien",
+     "type": "efface",
+     "box": [
+      90,
+      120,
+      900,
+      140
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "txt",
+     "type": "efface",
+     "box": [
+      95,
+      360,
+      525,
+      495
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "chat",
+     "type": "efface",
+     "box": [
+      655,
+      420,
+      330,
+      650
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      125,
+      860,
+      135
+     ],
+     "taille": 140,
+     "pas": 1.2,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      105,
+      365,
+      520,
+      640
+     ],
+     "taille": 45,
+     "pas": 1.38
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      640,
+      520,
+      400,
+      500
+     ],
+     "src": "images/objets/chats-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "#3 REVIEW VIDEOS!",
+    "n": "especially if you’re taking a history class… listen to review videos while walking in the halls at school or while doing the dishes and try to write down what you remember about the video"
+   },
+   "hu": {
+    "t": "#3 VIDEÓK!",
+    "n": "főleg ha történelmet tanulsz… hallgass összefoglaló videókat, miközben az iskola folyosóján sétálsz vagy mosogatsz, aztán próbáld leírni, mire emlékszel a videóból"
+   },
+   "sr": {
+    "t": "#3 VIDEO LEKCIJE!",
+    "n": "pogotovo ako učiš istoriju… slušaj video lekcije dok hodaš školskim hodnicima ili dok pereš sudove i pokušaj da zapišeš šta pamtiš iz videa"
+   },
+   "it": {
+    "t": "#3 VIDEO RIASSUNTI!",
+    "n": "soprattutto se studi storia… ascolta video di ripasso mentre cammini per i corridoi della scuola o mentre lavi i piatti, poi prova a scrivere cosa ricordi del video"
+   },
+   "pt-BR": {
+    "t": "#3 VIDEOAULAS!",
+    "n": "principalmente se você estuda história… escuta videoaulas de revisão andando pelos corredores da escola ou lavando a louça e tenta anotar o que lembra do vídeo"
+   },
+   "ro": {
+    "t": "#3 VIDEOURI!",
+    "n": "mai ales dacă ai istorie… ascultă videouri de recapitulare în timp ce mergi pe holurile școlii sau speli vasele și încearcă să notezi ce-ți amintești din video"
+   },
+   "tr": {
+    "t": "#3 VİDEOLAR!",
+    "n": "özellikle tarih dersin varsa… okul koridorlarında yürürken ya da bulaşık yıkarken konu anlatım videoları dinle ve videodan aklında kalanları yazmaya çalış"
+   }
+  },
+  {
+   "image": "images/siennes/7499658817517391150/5.jpg",
+   "zones": [
+    {
+     "id": "sien",
+     "type": "efface",
+     "box": [
+      90,
+      115,
+      900,
+      315
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "txt",
+     "type": "efface",
+     "box": [
+      95,
+      540,
+      495,
+      240
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "singe",
+     "type": "efface",
+     "box": [
+      630,
+      515,
+      410,
+      545
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      920,
+      320
+     ],
+     "taille": 100,
+     "pas": 1.55,
+     "couleur": "#000000",
+     "accent": "#5769C0"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      105,
+      545,
+      510,
+      460
+     ],
+     "taille": 44,
+     "pas": 1.4
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      650,
+      600,
+      360,
+      420
+     ],
+     "src": "images/objets/singe-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "#4 use *official* practice exams",
+    "n": "i said this in my last post and i will say it again.. so helpful at giving you a feel of the real test"
+   },
+   "hu": {
+    "t": "#4 oldj meg *korábbi* vizsgasorokat",
+    "n": "már az előző posztomban is mondtam, és újra mondom.. nagyon sokat segít, hogy érezd, milyen lesz az igazi vizsga"
+   },
+   "sr": {
+    "t": "#4 radi *zvanične* probne testove",
+    "n": "rekla sam ovo u prošloj objavi i reći ću opet.. mnogo pomaže da osetiš kako izgleda pravi ispit"
+   },
+   "it": {
+    "t": "#4 fai le simulazioni *ufficiali*",
+    "n": "l’ho detto nel mio ultimo post e lo ripeto.. ti aiutano tantissimo a capire com’è l’esame vero"
+   },
+   "pt-BR": {
+    "t": "#4 faz *provas antigas* de verdade",
+    "n": "falei isso no meu último post e vou falar de novo.. ajuda muito a sentir como é a prova de verdade"
+   },
+   "ro": {
+    "t": "#4 fă simulări *oficiale*",
+    "n": "am zis asta și în postarea trecută și o mai zic o dată.. te ajută enorm să simți cum e examenul adevărat"
+   },
+   "tr": {
+    "t": "#4 *gerçek* deneme sınavları çöz",
+    "n": "bunu son paylaşımımda da söyledim, yine söyleyeceğim.. gerçek sınavın havasını almak için çok faydalı"
+   }
+  },
+  {
+   "image": "images/siennes/7499658817517391150/6.jpg",
+   "zones": [
+    {
+     "id": "sien",
+     "type": "efface",
+     "box": [
+      150,
+      300,
+      780,
+      250
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "i1",
+     "type": "efface",
+     "box": [
+      90,
+      612,
+      390,
+      390
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "i2",
+     "type": "efface",
+     "box": [
+      612,
+      612,
+      414,
+      390
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      150,
+      300,
+      780,
+      290
+     ],
+     "taille": 46,
+     "pas": 1.36,
+     "align": "centre",
+     "accent": "#000000"
+    },
+    {
+     "id": "masque",
+     "type": "image",
+     "box": [
+      130,
+      625,
+      310,
+      365
+     ],
+     "src": "images/objets/hannya2-netsuke.png",
+     "pose": "bas"
+    },
+    {
+     "id": "dormeur",
+     "type": "image",
+     "box": [
+      630,
+      680,
+      380,
+      310
+     ],
+     "src": "images/objets/dormeur-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "and *NO* you should not be cramming at midnight before the test.. but *YES* you should have a good night’s sleep and go into the test with a positive mindset"
+   },
+   "hu": {
+    "t": "és *NEM*, nem kell éjfélkor magolnod a vizsga előtt.. de *IGEN*, aludd ki magad, és pozitív hozzáállással menj a vizsgára"
+   },
+   "sr": {
+    "t": "i *NE*, ne treba da bubaš u ponoć pred ispit.. ali *DA*, treba dobro da se naspavaš i odeš na ispit sa pozitivnim stavom"
+   },
+   "it": {
+    "t": "e *NO*, non devi metterti a studiare a mezzanotte prima dell’esame.. ma *SÌ*, devi dormire bene e arrivare all’esame con un atteggiamento positivo"
+   },
+   "pt-BR": {
+    "t": "e *NÃO*, você não deve virar a noite estudando antes da prova.. mas *SIM*, você deve ter uma boa noite de sono e ir pra prova com a cabeça positiva"
+   },
+   "ro": {
+    "t": "și *NU*, nu trebuie să tocești la miezul nopții înainte de examen.. dar *DA*, trebuie să dormi bine și să mergi la examen cu o atitudine pozitivă"
+   },
+   "tr": {
+    "t": "ve *HAYIR*, sınavdan önceki gece yarısı ders çalışmamalısın.. ama *EVET*, iyi bir uyku çekip sınava olumlu bir kafayla girmelisin"
+   }
+  }
+ ]
+}

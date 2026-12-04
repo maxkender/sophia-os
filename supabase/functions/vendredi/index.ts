@@ -44,7 +44,7 @@ type Supabase = ReturnType<typeof serviceClient>;
 const BUDGET_APIFY_MS = 100_000;
 const APIFY_EN_PARALLELE = 4;
 
-const PAGE = 1000;
+const PAGE = 500; // strictement sous le plafond de 1000 (garde de _shared/supabase.ts)
 
 async function reglageOn(supabase: Supabase, cle: string): Promise<boolean> {
   const { data } = await supabase.from("reglages").select("valeur").eq("cle", cle).maybeSingle();

@@ -1,0 +1,741 @@
+{
+ "id": "mi-050",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7683191907333180702",
+  "vues": 142100,
+  "publie_le": "2026-09-08",
+  "accroche": "Habits / that increase / Intelligence"
+ },
+ "fond": "brun",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d6cfd1ed-a33a-42d0-876e-a18dee13eacf",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Déclinaison G2 de mi-028 « Habits that increase Creativity » (ligne 1 de la boîte du 04/12, 1/3 ; passages es-419 4,3 k vues r 4,8 et tr 1,5 k) : même promesse, autres mots (« Habits of highly Creative People »), autres conseils que mi-028 et mi-048, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : s'imaginer avoir 7 ans avant une tâche a rendu les réponses plus originales (Zabelina et Robinson, Psychology of Aesthetics, Creativity, and the Arts 2010) ; un bruit de fond modéré (environ 70 dB, comme un café) a amélioré la créativité par rapport à un fond calme (50 dB) ou fort (85 dB) (Mehta, Zhu et Cheema, Journal of Consumer Research 2012) ; une tâche facile qui laisse l'esprit vagabonder pendant une pause a amélioré les solutions aux problèmes déjà vus, plus qu'une tâche exigeante, le repos ou pas de pause (Baird et al., Psychological Science 2012). 11 langues. Images : banque (tractographie, irm-coronale, epines), sans texte, aucune du parent.",
+ "titre": {
+  "en": "Habits of highly Creative People",
+  "fr": "Les habitudes des gens très créatifs",
+  "es": "Hábitos de las personas muy creativas",
+  "es-419": "Hábitos de las personas muy creativas",
+  "it": "Le abitudini delle persone molto creative",
+  "tr": "Çok yaratıcı insanların alışkanlıkları",
+  "pt-BR": "Hábitos de pessoas muito criativas",
+  "sl": "Navade zelo ustvarjalnih ljudi",
+  "hr": "Navike vrlo kreativnih ljudi",
+  "de": "Gewohnheiten sehr kreativer Menschen",
+  "hu": "A nagyon kreatív emberek szokásai"
+ },
+ "legendes": {
+  "en": "think like a child, work like an adult #creativity #ideas #brain #psychology #habits",
+  "fr": "penser comme un enfant, travailler comme un adulte #créativité #idées #cerveau #psychologie #habitudes",
+  "es": "piensa como un niño, trabaja como un adulto #creatividad #ideas #cerebro #psicología #hábitos",
+  "es-419": "piensa como niño, trabaja como adulto #creatividad #ideas #cerebro #psicología #hábitos",
+  "it": "pensa come un bambino, lavora come un adulto #creatività #idee #cervello #psicologia #abitudini",
+  "tr": "çocuk gibi düşün, yetişkin gibi çalış #yaratıcılık #fikirler #beyin #psikoloji #alışkanlıklar",
+  "pt-BR": "pense como criança, trabalhe como adulto #criatividade #ideias #cerebro #psicologia #habitos",
+  "sl": "misli kot otrok, delaj kot odrasel #ustvarjalnost #ideje #možgani #psihologija #navade",
+  "hr": "misli kao dijete, radi kao odrasla osoba #kreativnost #ideje #mozak #psihologija #navike",
+  "de": "denk wie ein kind, arbeite wie ein erwachsener #kreativität #ideen #gehirn #psychologie #gewohnheiten",
+  "hu": "gondolkodj gyerekként, dolgozz felnőttként #kreativitás #ötletek #agy #pszichológia #szokások"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/tractographie.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "Habits of",
+      "taille": "petit"
+     },
+     {
+      "t": "highly",
+      "taille": "petit"
+     },
+     {
+      "t": "Creative People",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Les habitudes",
+      "taille": "petit"
+     },
+     {
+      "t": "des gens très",
+      "taille": "petit"
+     },
+     {
+      "t": "Créatifs",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Hábitos de las",
+      "taille": "petit"
+     },
+     {
+      "t": "personas muy",
+      "taille": "petit"
+     },
+     {
+      "t": "Creativas",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Hábitos de las",
+      "taille": "petit"
+     },
+     {
+      "t": "personas muy",
+      "taille": "petit"
+     },
+     {
+      "t": "Creativas",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Le abitudini delle",
+      "taille": "petit"
+     },
+     {
+      "t": "persone molto",
+      "taille": "petit"
+     },
+     {
+      "t": "Creative",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Çok yaratıcı",
+      "taille": "petit"
+     },
+     {
+      "t": "insanların",
+      "taille": "petit"
+     },
+     {
+      "t": "Alışkanlıkları",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Hábitos de",
+      "taille": "petit"
+     },
+     {
+      "t": "pessoas muito",
+      "taille": "petit"
+     },
+     {
+      "t": "Criativas",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Navade zelo",
+      "taille": "petit"
+     },
+     {
+      "t": "Ustvarjalnih",
+      "taille": "grand"
+     },
+     {
+      "t": "ljudi",
+      "taille": "petit"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Navike vrlo",
+      "taille": "petit"
+     },
+     {
+      "t": "Kreativnih",
+      "taille": "grand"
+     },
+     {
+      "t": "ljudi",
+      "taille": "petit"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Gewohnheiten",
+      "taille": "grand"
+     },
+     {
+      "t": "sehr kreativer",
+      "taille": "petit"
+     },
+     {
+      "t": "Menschen",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "A nagyon",
+      "taille": "petit"
+     },
+     {
+      "t": "Kreatív",
+      "taille": "grand"
+     },
+     {
+      "t": "emberek szokásai",
+      "taille": "petit"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Think Like A Seven-Year-Old",
+    "blocs": [
+     {
+      "p": "Creative people keep a child's curiosity. In one experiment, students who imagined being seven years old for a few minutes before a task gave more original answers than students who did not."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "When you are stuck, ask the naive questions a child would ask: why is it like this, and what if it were the other way round?"
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Pense comme un enfant de sept ans",
+    "blocs": [
+     {
+      "p": "Les gens créatifs gardent la curiosité d'un enfant. Dans une expérience, des étudiants qui s'imaginaient avoir sept ans pendant quelques minutes avant une tâche donnaient des réponses plus originales que les autres."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Quand tu bloques, pose les questions naïves qu'un enfant poserait : pourquoi c'est comme ça, et si c'était l'inverse ?"
+     }
+    ]
+   },
+   "es": {
+    "titre": "Piensa como un niño de siete años",
+    "blocs": [
+     {
+      "p": "La gente creativa conserva la curiosidad de un niño. En un experimento, estudiantes que se imaginaron con siete años durante unos minutos antes de una tarea dieron respuestas más originales que los demás."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Cuando te atasques, haz las preguntas ingenuas que haría un niño: ¿por qué es así?, ¿y si fuera al revés?"
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Piensa como un niño de siete años",
+    "blocs": [
+     {
+      "p": "La gente creativa conserva la curiosidad de un niño. En un experimento, estudiantes que se imaginaron con siete años durante unos minutos antes de una tarea dieron respuestas más originales que los demás."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Cuando te atores, haz las preguntas ingenuas que haría un niño: ¿por qué es así?, ¿y si fuera al revés?"
+     }
+    ]
+   },
+   "it": {
+    "titre": "Pensa come un bambino di sette anni",
+    "blocs": [
+     {
+      "p": "Le persone creative conservano la curiosità di un bambino. In un esperimento, studenti che si immaginavano di avere sette anni per qualche minuto prima di un compito davano risposte più originali degli altri."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Quando sei bloccato, fai le domande ingenue che farebbe un bambino: perché è così, e se fosse il contrario?"
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Yedi yaşında biri gibi düşün",
+    "blocs": [
+     {
+      "p": "Yaratıcı insanlar bir çocuğun merakını korur. Bir deneyde bir görevden önce birkaç dakika yedi yaşında olduklarını hayal eden öğrenciler, diğerlerinden daha özgün cevaplar verdi."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Takıldığında bir çocuğun soracağı saf soruları sor: neden böyle, ya tam tersi olsaydı?"
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Pense como uma criança de sete anos",
+    "blocs": [
+     {
+      "p": "Pessoas criativas guardam a curiosidade de criança. Num experimento, estudantes que se imaginaram com sete anos por alguns minutos antes de uma tarefa deram respostas mais originais do que os outros."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Quando travar, faça as perguntas ingênuas que uma criança faria: por que é assim, e se fosse ao contrário?"
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Razmišljaj kot sedemletnik",
+    "blocs": [
+     {
+      "p": "Ustvarjalni ljudje ohranijo otroško radovednost. V enem poskusu so študenti, ki so si pred nalogo nekaj minut predstavljali, da so stari sedem let, dajali bolj izvirne odgovore kot drugi."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Ko se zatakneš, postavi naivna vprašanja, ki bi jih postavil otrok: zakaj je tako in kaj, če bi bilo obratno?"
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Razmišljaj kao sedmogodišnjak",
+    "blocs": [
+     {
+      "p": "Kreativni ljudi zadrže dječju znatiželju. U jednom pokusu studenti koji su nekoliko minuta prije zadatka zamišljali da imaju sedam godina dali su originalnije odgovore od ostalih."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Kad zapneš, postavi naivna pitanja koja bi postavilo dijete: zašto je tako i što ako bi bilo obrnuto?"
+     }
+    ]
+   },
+   "de": {
+    "titre": "Denk wie ein Siebenjähriger",
+    "blocs": [
+     {
+      "p": "Kreative Menschen bewahren sich kindliche Neugier. In einem Experiment gaben Studierende, die sich vor einer Aufgabe ein paar Minuten lang vorstellten, sieben Jahre alt zu sein, originellere Antworten als andere."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Wenn du feststeckst, stell die naiven Fragen eines Kindes: Warum ist das so, und was wäre, wenn es umgekehrt wäre?"
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Gondolkodj úgy, mint egy hétéves",
+    "blocs": [
+     {
+      "p": "A kreatív emberek megőrzik a gyerekes kíváncsiságot. Egy kísérletben azok a diákok, akik egy feladat előtt néhány percig elképzelték, hogy hétévesek, eredetibb válaszokat adtak, mint a többiek."
+     },
+     {
+      "image": "images/irm-coronale.jpg"
+     },
+     {
+      "p": "Ha elakadsz, tedd fel azokat a naiv kérdéseket, amelyeket egy gyerek tenne fel: miért van ez így, és mi lenne, ha fordítva lenne?"
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Collect Ideas Every Evening",
+    "blocs": [
+     {
+      "p": "New ideas are built from old ones, so creative people keep feeding their minds. The more different things you know, the more unexpected connections you can make."
+     },
+     {
+      "p": "Collect one new idea every evening, like a training session: one short lesson before bed, on something outside your usual world."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Collectionne des idées chaque soir",
+    "blocs": [
+     {
+      "p": "Les idées nouvelles se construisent avec des anciennes, alors les gens créatifs nourrissent sans cesse leur esprit. Plus tu connais de choses différentes, plus tu peux faire de liens inattendus."
+     },
+     {
+      "p": "Récolte une idée nouvelle chaque soir, comme une séance d'entraînement : une courte leçon avant de dormir, sur un sujet hors de ton monde habituel."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Colecciona ideas cada noche",
+    "blocs": [
+     {
+      "p": "Las ideas nuevas se construyen con las viejas, así que la gente creativa alimenta su mente sin parar. Cuantas más cosas distintas sabes, más conexiones inesperadas puedes hacer."
+     },
+     {
+      "p": "Recoge una idea nueva cada noche, como una sesión de entrenamiento: una lección corta antes de dormir, sobre algo fuera de tu mundo habitual."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Colecciona ideas cada noche",
+    "blocs": [
+     {
+      "p": "Las ideas nuevas se construyen con las viejas, así que la gente creativa alimenta su mente todo el tiempo. Entre más cosas distintas sabes, más conexiones inesperadas puedes hacer."
+     },
+     {
+      "p": "Junta una idea nueva cada noche, como una sesión de entrenamiento: una lección corta antes de dormir, sobre algo fuera de tu mundo de siempre."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Colleziona idee ogni sera",
+    "blocs": [
+     {
+      "p": "Le idee nuove nascono da quelle vecchie, per questo le persone creative nutrono di continuo la mente. Più cose diverse conosci, più collegamenti inaspettati puoi fare."
+     },
+     {
+      "p": "Raccogli un'idea nuova ogni sera, come un allenamento: una breve lezione prima di dormire, su qualcosa fuori dal tuo mondo abituale."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Her akşam fikir topla",
+    "blocs": [
+     {
+      "p": "Yeni fikirler eskilerinden kurulur; bu yüzden yaratıcı insanlar zihinlerini sürekli besler. Ne kadar farklı şey bilirsen o kadar beklenmedik bağlantı kurabilirsin."
+     },
+     {
+      "p": "Her akşam bir antrenman gibi yeni bir fikir topla: yatmadan önce alışık olduğun dünyanın dışında bir konuda kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Colecione ideias toda noite",
+    "blocs": [
+     {
+      "p": "Ideias novas são feitas de ideias antigas, por isso pessoas criativas alimentam a mente o tempo todo. Quanto mais coisas diferentes você sabe, mais conexões inesperadas consegue fazer."
+     },
+     {
+      "p": "Junte uma ideia nova toda noite, como um treino: uma lição curta antes de dormir, sobre algo fora do seu mundo de sempre."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Vsak večer zbiraj ideje",
+    "blocs": [
+     {
+      "p": "Nove ideje nastajajo iz starih, zato ustvarjalni ljudje svoj um nenehno hranijo. Več različnih stvari poznaš, več nepričakovanih povezav lahko narediš."
+     },
+     {
+      "p": "Vsak večer naberi novo idejo, kot trening: kratka lekcija pred spanjem, o nečem zunaj tvojega običajnega sveta."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Skupljaj ideje svake večeri",
+    "blocs": [
+     {
+      "p": "Nove ideje grade se od starih, pa kreativni ljudi neprestano hrane svoj um. Što više različitih stvari znaš, to više neočekivanih veza možeš stvoriti."
+     },
+     {
+      "p": "Svake večeri skupi novu ideju, kao trening: kratka lekcija prije spavanja, o nečemu izvan tvog uobičajenog svijeta."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Sammle jeden Abend Ideen",
+    "blocs": [
+     {
+      "p": "Neue Ideen entstehen aus alten, deshalb füttern kreative Menschen ihren Kopf ständig. Je mehr verschiedene Dinge du weißt, desto mehr unerwartete Verbindungen kannst du knüpfen."
+     },
+     {
+      "p": "Sammle jeden Abend eine neue Idee, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen, zu etwas außerhalb deiner gewohnten Welt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Gyűjts ötleteket minden este",
+    "blocs": [
+     {
+      "p": "Az új ötletek a régiekből épülnek, ezért a kreatív emberek folyton táplálják az elméjüket. Minél többféle dolgot tudsz, annál több váratlan kapcsolatot teremthetsz."
+     },
+     {
+      "p": "Gyűjts minden este egy új ötletet, mint egy edzés: egy rövid lecke lefekvés előtt, valamiről, ami kívül esik a megszokott világodon."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Work With A Little Background Noise",
+    "blocs": [
+     {
+      "p": "A gentle hum can help. In one study, a moderate level of background noise, like a busy café, improved creative thinking compared with both a quiet room and a loud one."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "And take easy breaks: people who did a simple, mind-wandering task during a pause came back with better solutions to problems they had already seen than those who rested or kept concentrating."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Travaille avec un léger bruit de fond",
+    "blocs": [
+     {
+      "p": "Un léger bourdonnement peut aider. Dans une étude, un bruit de fond modéré, comme dans un café animé, améliorait la pensée créative par rapport à une pièce calme comme à une pièce bruyante."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Et fais des pauses faciles : des personnes qui faisaient une tâche simple, qui laisse l'esprit vagabonder, revenaient avec de meilleures solutions à des problèmes déjà vus que celles qui se reposaient ou restaient concentrées."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Trabaja con un poco de ruido de fondo",
+    "blocs": [
+     {
+      "p": "Un murmullo suave puede ayudar. En un estudio, un nivel moderado de ruido de fondo, como el de una cafetería concurrida, mejoró el pensamiento creativo frente a una sala en silencio y a una ruidosa."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Y haz pausas fáciles: quienes hacían una tarea sencilla que deja divagar a la mente volvían con mejores soluciones a problemas ya vistos que quienes descansaban o seguían concentrados."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Trabaja con un poco de ruido de fondo",
+    "blocs": [
+     {
+      "p": "Un murmullo suave puede ayudar. En un estudio, un nivel moderado de ruido de fondo, como el de una cafetería llena, mejoró el pensamiento creativo frente a un cuarto en silencio y a uno ruidoso."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Y toma descansos fáciles: quienes hacían una tarea sencilla que deja divagar a la mente regresaban con mejores soluciones a problemas ya vistos que quienes descansaban o seguían concentrados."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Lavora con un po' di rumore di fondo",
+    "blocs": [
+     {
+      "p": "Un leggero brusio può aiutare. In uno studio, un rumore di fondo moderato, come in un bar affollato, migliorava il pensiero creativo rispetto sia a una stanza silenziosa sia a una rumorosa."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "E fai pause facili: chi svolgeva un compito semplice che lascia vagare la mente tornava con soluzioni migliori a problemi già visti rispetto a chi riposava o restava concentrato."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Hafif bir arka plan sesiyle çalış",
+    "blocs": [
+     {
+      "p": "Hafif bir uğultu yardımcı olabilir. Bir çalışmada kalabalık bir kafedeki gibi orta düzey bir arka plan sesi, yaratıcı düşünmeyi hem sessiz hem gürültülü bir odaya göre iyileştirdi."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Ve kolay molalar ver: zihnin dolaşmasına izin veren basit bir iş yapanlar, daha önce gördükleri problemlere dinlenenlerden ya da odaklanmaya devam edenlerden daha iyi çözümlerle döndü."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Trabalhe com um pouco de ruído",
+    "blocs": [
+     {
+      "p": "Um burburinho leve pode ajudar. Num estudo, um ruído de fundo moderado, como o de um café movimentado, melhorou o pensamento criativo em comparação a uma sala silenciosa e a uma barulhenta."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "E faça pausas leves: quem fazia uma tarefa simples, que deixa a mente vagar, voltava com soluções melhores para problemas já vistos do que quem descansava ou continuava concentrado."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Delaj ob rahlem hrupu v ozadju",
+    "blocs": [
+     {
+      "p": "Rahlo brnenje lahko pomaga. V eni raziskavi je zmeren hrup v ozadju, kot v polni kavarni, izboljšal ustvarjalno razmišljanje v primerjavi s tiho in z glasno sobo."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "In delaj lahke odmore: ljudje, ki so med premorom opravljali preprosto nalogo, ob kateri um tava, so se vrnili z boljšimi rešitvami že videnih problemov kot tisti, ki so počivali ali ostali zbrani."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Radi uz malo pozadinske buke",
+    "blocs": [
+     {
+      "p": "Lagano zujanje može pomoći. U jednom istraživanju umjerena pozadinska buka, kao u punom kafiću, poboljšala je kreativno razmišljanje u usporedbi s tihom i s bučnom prostorijom."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "I radi lagane pauze: ljudi koji su tijekom pauze radili jednostavan zadatak uz koji um luta vratili su se s boljim rješenjima već viđenih problema od onih koji su se odmarali ili ostali usredotočeni."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Arbeite mit leisem Hintergrundrauschen",
+    "blocs": [
+     {
+      "p": "Ein sanftes Summen kann helfen. In einer Studie verbesserte ein mittlerer Geräuschpegel, wie in einem belebten Café, das kreative Denken im Vergleich zu einem stillen und einem lauten Raum."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Und mach leichte Pausen: Wer in einer Pause eine einfache Aufgabe erledigte, bei der der Geist abschweifen kann, kam mit besseren Lösungen für bekannte Probleme zurück als jene, die sich ausruhten oder konzentriert blieben."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Dolgozz enyhe háttérzajjal",
+    "blocs": [
+     {
+      "p": "Egy halk zsongás segíthet. Egy vizsgálatban a mérsékelt háttérzaj, mint egy forgalmas kávézóban, javította a kreatív gondolkodást a csendes és a hangos szobához képest is."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "És tarts könnyű szüneteket: akik a szünetben egy egyszerű, kalandozást engedő feladatot végeztek, jobb megoldásokkal tértek vissza a már látott problémákhoz, mint akik pihentek vagy koncentráltak tovább."
+     }
+    ]
+   }
+  }
+ ]
+}

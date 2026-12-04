@@ -11,7 +11,10 @@
   "hu": "10/10 hobbi a görgetés helyett, ha adhd-s vagy",
   "it": "10/10 hobby per smettere di scrollare se hai l'adhd",
   "pt-BR": "10/10 hobbies pra trocar o scroll se você tem tdah",
-  "sr": "10/10 hobija umesto skrolovanja ako imaš adhd"
+  "sr": "10/10 hobija umesto skrolovanja ako imaš adhd",
+  "cs": "10/10 koníčků místo scrollování s adhd",
+  "lv": "10/10 hobiji, kas aizstāj skrollēšanu, ja tev ir adhd",
+  "tr": "10/10 dehb'de kaydırmanın yerini alan hobiler"
  },
  "legendes": {
   "en": "#adhd #hobbies #screentime #focus #brain",
@@ -23,7 +26,10 @@
   "hu": "#adhd #hobbi #képernyőidő #fókusz #agy",
   "it": "#adhd #hobby #tempodischermo #concentrazione #cervello",
   "pt-BR": "#tdah #hobbies #tempodetela #foco #cerebro",
-  "sr": "#adhd #hobi #ekran #fokus #mozak"
+  "sr": "#adhd #hobi #ekran #fokus #mozak",
+  "cs": "#adhd #konicky #casuobrazovky #fokus #mozek",
+  "lv": "#adhd #hobiji #ekrānalaiks #fokuss #smadzenes",
+  "tr": "#dehb #hobiler #ekransüresi #odak #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +83,18 @@
    "sr": {
     "titre": "10/10 hobija umesto\nskrolovanja ako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků místo\nscrollování s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas aizstāj\nskrollēšanu, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de kaydırmanın\nyerini alan hobiler",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -164,6 +182,30 @@
      "svaka pronađena reč je malo zadovoljstvo, a mreža ti tačno kaže _šta je ostalo_"
     ],
     "chute": "počni sa lakom iz vikend novina"
+   },
+   "cs": {
+    "nom": "křížovky",
+    "accroche": "_stejná_ rychlá odměna jako feed, ale _na papíře_",
+    "colonne": [
+     "každé nalezené slovo je malá radost a mřížka ti přesně ukáže, _co zbývá_"
+    ],
+    "chute": "začni tou lehkou ve víkendových novinách"
+   },
+   "lv": {
+    "nom": "krustvārdu mīklas",
+    "accroche": "_tāda pati_ ātrā balva, tikai _uz papīra_",
+    "colonne": [
+     "katrs atrastais vārds ir mazs gandarījums, un režģis tieši parāda, _kas vēl palicis_"
+    ],
+    "chute": "sāc ar vieglo nedēļas nogales avīzē"
+   },
+   "tr": {
+    "nom": "bulmaca",
+    "accroche": "akışla _aynı_ hızlı ödül, ama _kağıtta_",
+    "colonne": [
+     "bulduğun her kelime küçük bir tatmin, tablo da sana tam olarak _ne kaldığını_ söylüyor"
+    ],
+    "chute": "hafta sonu gazetesindeki kolay olandan başla"
    }
   },
   {
@@ -261,6 +303,33 @@
      "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
     ],
     "chute": "gledaj je minut pre nego što počneš da skroluješ"
+   },
+   "cs": {
+    "nom": "jeden obraz místo jednoho reelu",
+    "accroche": "vyměň _třicet sekund_ za _jeden příběh_",
+    "colonne": [
+     "obraz má drama, skryté detaily a příběh, stejnou novost jako feed, v _jednom obrázku_",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "podívej se na něj minutu, než začneš scrollovat"
+   },
+   "lv": {
+    "nom": "viena glezna viena rullīša vietā",
+    "accroche": "iemaini _trīsdesmit sekundes_ pret _vienu stāstu_",
+    "colonne": [
+     "gleznā ir drāma, slēptas detaļas un aizkulises, tas pats jaunums, ko dod plūsma, _vienā attēlā_",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "paskaties uz to minūti, pirms sāc skrollēt"
+   },
+   "tr": {
+    "nom": "bir reel yerine bir tablo",
+    "accroche": "_otuz saniyeyi_ _bir hikayeyle_ değiştir",
+    "colonne": [
+     "bir tabloda dram, gizli detaylar ve bir geçmiş var, akışın verdiği yeniliğin aynısı, _tek bir resimde_",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "kaydırmadan önce bir dakika ona bak"
    }
   },
   {
@@ -348,6 +417,30 @@
      "crtanje ulice usporava oči, a i loša skica je _završena_ stvar"
     ],
     "chute": "olovka i mala sveska u torbi"
+   },
+   "cs": {
+    "nom": "kreslit, co vidíš",
+    "accroche": "aspoň jednou se díváš _pořádně_",
+    "colonne": [
+     "kreslení ulice zpomalí tvoje oči a i špatná skica je _hotová_ věc"
+    ],
+    "chute": "tužka a malý zápisník v tašce"
+   },
+   "lv": {
+    "nom": "zīmēt to, ko redzi",
+    "accroche": "tu beidzot skaties _kārtīgi_",
+    "colonne": [
+     "ielas zīmēšana liek acīm palēnināties, un slikta skice tik un tā ir _pabeigta_ lieta"
+    ],
+    "chute": "zīmulis un maza burtnīca somā"
+   },
+   "tr": {
+    "nom": "gördüğünü çizmek",
+    "accroche": "bir kez olsun _gerçekten_ bakıyorsun",
+    "colonne": [
+     "bir sokağı çizmek gözlerini yavaşlatır, kötü bir eskiz bile _bitmiş_ bir şeydir"
+    ],
+    "chute": "çantanda bir kalem ve küçük bir defter"
    }
   },
   {
@@ -568,6 +661,30 @@
      "učenje koraka je mali dnevni izazov, a brže slaganje daje mozgu _jasan rezultat_"
     ],
     "chute": "početnu metodu naučiš za jedno veče"
+   },
+   "cs": {
+    "nom": "hlavolamová kostka",
+    "accroche": "něco do rukou, co _není telefon_",
+    "colonne": [
+     "učit se kroky je malá denní výzva a zrychlování dá mozku _jasné skóre_"
+    ],
+    "chute": "nauč se metodu pro začátečníky za jeden večer"
+   },
+   "lv": {
+    "nom": "loģikas kubs",
+    "accroche": "kaut kas rokām, kas _nav telefons_",
+    "colonne": [
+     "soļu apgūšana ir mazs ikdienas izaicinājums, un ātrums dod smadzenēm _skaidru rezultātu_"
+    ],
+    "chute": "iemācies iesācēju metodi vienā vakarā"
+   },
+   "tr": {
+    "nom": "zeka küpü",
+    "accroche": "_telefon olmayan_ bir _oyalanacak_ şey",
+    "colonne": [
+     "adımları öğrenmek küçük bir günlük meydan okuma, hızlanmak beynine _net bir skor_ verir"
+    ],
+    "chute": "başlangıç yöntemini bir akşamda öğren"
    }
   }
  ]

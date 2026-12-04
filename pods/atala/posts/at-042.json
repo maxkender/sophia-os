@@ -1,0 +1,430 @@
+{
+ "id": "at-042",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7708795924448873760",
+  "vues": 83300,
+  "publie_le": "2026-11-16",
+  "accroche": "tes erreurs en running / et comment les corriger"
+ },
+ "titre": {
+  "en": "running form do and don’ts",
+  "fr": "ta foulée : les do & don’ts",
+  "de": "laufstil: die do & don’ts",
+  "it": "la tecnica di corsa: i do & don’ts",
+  "es-419": "técnica de carrera: los do & don’ts",
+  "hu": "futótechnika: a do & don’ts",
+  "ro": "tehnica de alergare: do & don’ts",
+  "tr": "koşu tekniği: do & don’ts",
+  "el": "τεχνική τρεξίματος: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runningform #runningtips #girlswhorun #beginnerrunner",
+  "fr": "#courseapied #foulée #running #conseil #debutante",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Original tiré de leur « tes erreurs en running » (@hannah.run5, 83 k : partir trop vite, bloquer sa respiration, zéro renfo, vieilles baskets, une banane 1 h avant), au format do & don'ts de leur tube, style `objets`. Aucun objet neuf ; couverture : coureuse-matin. Carte Calyra au milieu des « Do » de la slide 3 (le carburant). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-matin.png",
+   "en": {
+    "titre": "running form\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "ta foulée :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufstil:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "la tecnica di corsa:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "técnica de carrera:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futótechnika:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "tehnica de alergare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "koşu tekniği:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τεχνική τρεξίματος:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/cone.png",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/lunettes.png"
+   ],
+   "en": {
+    "titre": "your stride",
+    "do": [
+     "short,\nlight steps",
+     "5 min of\nwalking first",
+     "a pace you\ncan talk at"
+    ],
+    "dont": [
+     "starting\ntoo fast",
+     "looking at\nyour feet"
+    ]
+   },
+   "fr": {
+    "titre": "la foulée",
+    "do": [
+     "des pas courts\net légers",
+     "5 min de\nmarche avant",
+     "assez lente\npour parler"
+    ],
+    "dont": [
+     "partir\ntrop vite",
+     "regarder\ntes pieds"
+    ]
+   },
+   "de": {
+    "titre": "der schritt",
+    "do": [
+     "kurze\nschritte",
+     "5 min gehen\nvorher",
+     "tempo zum\nplaudern"
+    ],
+    "dont": [
+     "zu schnell\nstarten",
+     "auf die füße\nschauen"
+    ]
+   },
+   "it": {
+    "titre": "il passo",
+    "do": [
+     "passi corti\ne leggeri",
+     "5 minuti\ndi camminata",
+     "un ritmo\nda chiacchiera"
+    ],
+    "dont": [
+     "partire\ntroppo forte",
+     "guardarti\ni piedi"
+    ]
+   },
+   "es-419": {
+    "titre": "la zancada",
+    "do": [
+     "pasos cortos\ny ligeros",
+     "caminar\n5 min antes",
+     "ritmo\npara platicar"
+    ],
+    "dont": [
+     "salir\nmuy rápido",
+     "ver\ntus pies"
+    ]
+   },
+   "hu": {
+    "titre": "a lépés",
+    "do": [
+     "rövid, könnyű\nlépések",
+     "5 perc\nséta előtte",
+     "beszélgetős\ntempó"
+    ],
+    "dont": [
+     "túl gyors\nkezdés",
+     "a lábad\nnézni"
+    ]
+   },
+   "ro": {
+    "titre": "pasul",
+    "do": [
+     "pași scurți\nși ușori",
+     "5 min de\nmers înainte",
+     "ritm\nde conversație"
+    ],
+    "dont": [
+     "pornire\nprea rapidă",
+     "privitul\nîn picioare"
+    ]
+   },
+   "tr": {
+    "titre": "adım",
+    "do": [
+     "kısa ve\nhafif adımlar",
+     "önce 5 dk\nyürüyüş",
+     "konuşabildiğin\ntempo"
+    ],
+    "dont": [
+     "çok hızlı\nbaşlamak",
+     "ayaklarına\nbakmak"
+    ]
+   },
+   "el": {
+    "titre": "ο διασκελισμός",
+    "do": [
+     "μικρά, ελαφριά\nβήματα",
+     "πρώτα 5 λεπτά\nπερπάτημα",
+     "ρυθμός που\nμιλάς άνετα"
+    ],
+    "dont": [
+     "πολύ γρήγορα\nστην αρχή",
+     "βλέμμα\nστα πόδια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "calyra",
+    "images/objets/gourde.png"
+   ],
+   "dont": [
+    "images/objets/cafes.png",
+    "images/objets/burger.png"
+   ],
+   "en": {
+    "titre": "the fuel",
+    "do": [
+     "a banana\n1 h before",
+     "your macros in\nthe calyra app",
+     "water through\nthe day"
+    ],
+    "dont": [
+     "only coffee\nbefore runs",
+     "a big meal\nright before"
+    ]
+   },
+   "fr": {
+    "titre": "le carburant",
+    "do": [
+     "une banane\n1 h avant",
+     "tes macros via\nl’appli calyra",
+     "boire\nen journée"
+    ],
+    "dont": [
+     "un café,\net c’est tout",
+     "un gros repas\njuste avant"
+    ]
+   },
+   "de": {
+    "titre": "die energie",
+    "do": [
+     "banane\n1 h vorher",
+     "makros in der\ncalyra-app",
+     "wasser über\nden tag"
+    ],
+    "dont": [
+     "nur kaffee\nvorher",
+     "großes essen\nkurz davor"
+    ]
+   },
+   "it": {
+    "titre": "il carburante",
+    "do": [
+     "una banana\n1 ora prima",
+     "i tuoi macro\nnell’app calyra",
+     "acqua\nnella giornata"
+    ],
+    "dont": [
+     "solo caffè\nprima",
+     "pasto pesante\nsubito prima"
+    ]
+   },
+   "es-419": {
+    "titre": "la energía",
+    "do": [
+     "un plátano\n1 h antes",
+     "tus macros en\nla app calyra",
+     "agua\ntodo el día"
+    ],
+    "dont": [
+     "solo un café\ny ya",
+     "comida pesada\njusto antes"
+    ]
+   },
+   "hu": {
+    "titre": "az energia",
+    "do": [
+     "banán\n1 órával előbb",
+     "makrók a\ncalyra\nalkalmazásban",
+     "víz egész\nnap"
+    ],
+    "dont": [
+     "csak kávé\nelőtte",
+     "nagy evés\nindulás előtt"
+    ]
+   },
+   "ro": {
+    "titre": "energia",
+    "do": [
+     "o banană\n1 h înainte",
+     "macro-urile în\naplicația\ncalyra",
+     "apă\ntoată ziua"
+    ],
+    "dont": [
+     "doar cafea\nînainte",
+     "masă mare\nchiar înainte"
+    ]
+   },
+   "tr": {
+    "titre": "enerji",
+    "do": [
+     "1 saat önce\nmuz",
+     "makrolar\ncalyra\nuygulamasında",
+     "gün boyu su"
+    ],
+    "dont": [
+     "sadece kahve\niçip koşmak",
+     "hemen önce\nağır yemek"
+    ]
+   },
+   "el": {
+    "titre": "η ενέργεια",
+    "do": [
+     "μπανάνα\n1 ώρα πριν",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "νερό όλη\nτη μέρα"
+    ],
+    "dont": [
+     "μόνο καφές\nπριν",
+     "βαρύ φαγητό\nλίγο πριν"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/poumons.png",
+    "images/objets/halteres.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/ballon.png",
+    "images/objets/boite-chaussures.png"
+   ],
+   "en": {
+    "titre": "your body",
+    "do": [
+     "rhythmic\nbreathing",
+     "2 strength\nsessions",
+     "a stretch\nafter"
+    ],
+    "dont": [
+     "holding\nyour breath",
+     "worn-out\nshoes"
+    ]
+   },
+   "fr": {
+    "titre": "le corps",
+    "do": [
+     "respirer\nen rythme",
+     "2 séances\nde renfo",
+     "s’étirer après"
+    ],
+    "dont": [
+     "bloquer\nta respiration",
+     "des baskets\nusées"
+    ]
+   },
+   "de": {
+    "titre": "der körper",
+    "do": [
+     "im rhythmus\natmen",
+     "kraft,\n2x pro woche",
+     "danach dehnen"
+    ],
+    "dont": [
+     "atem anhalten",
+     "ausgelatschte\nschuhe"
+    ]
+   },
+   "it": {
+    "titre": "il corpo",
+    "do": [
+     "respirare\na ritmo",
+     "2 sedute\ndi forza",
+     "stretching\ndopo"
+    ],
+    "dont": [
+     "trattenere\nil respiro",
+     "scarpe\nconsumate"
+    ]
+   },
+   "es-419": {
+    "titre": "el cuerpo",
+    "do": [
+     "respirar\ncon ritmo",
+     "2 sesiones\nde fuerza",
+     "estirar\nal final"
+    ],
+    "dont": [
+     "contener\nel aire",
+     "tenis\ngastados"
+    ]
+   },
+   "hu": {
+    "titre": "a test",
+    "do": [
+     "ritmusos\nlégzés",
+     "heti 2\nerősítés",
+     "nyújtás utána"
+    ],
+    "dont": [
+     "visszatartott\nlélegzet",
+     "kopott cipő"
+    ]
+   },
+   "ro": {
+    "titre": "corpul",
+    "do": [
+     "respiri\nîn ritm",
+     "2 ședințe\nde forță",
+     "stretching\ndupă"
+    ],
+    "dont": [
+     "ții aerul\nîn piept",
+     "pantofi\nuzați"
+    ]
+   },
+   "tr": {
+    "titre": "vücut",
+    "do": [
+     "ritimli\nnefes",
+     "haftada 2\nkuvvet",
+     "sonra esneme"
+    ],
+    "dont": [
+     "nefes tutmak",
+     "eskimiş\nayakkabılar"
+    ]
+   },
+   "el": {
+    "titre": "το σώμα",
+    "do": [
+     "ανάσα\nμε ρυθμό",
+     "2 φορές\nενδυνάμωση",
+     "διατάσεις μετά"
+    ],
+    "dont": [
+     "κράτημα\nτης ανάσας",
+     "φθαρμένα\nπαπούτσια"
+    ]
+   }
+  }
+ ]
+}

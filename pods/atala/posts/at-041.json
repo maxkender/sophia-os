@@ -1,0 +1,431 @@
+{
+ "id": "at-041",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 296100,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "running to lose weight do and don’ts",
+  "fr": "courir pour maigrir : les do & don’ts",
+  "de": "abnehmen mit laufen: die do & don’ts",
+  "it": "correre per dimagrire: i do & don’ts",
+  "es-419": "correr y bajar de peso: los do & don’ts",
+  "hu": "fogyás futással: a do & don’ts",
+  "ro": "slăbit prin alergare: do & don’ts",
+  "tr": "kilo vermek için koşu: do & don’ts",
+  "el": "τρέξιμο & αδυνάτισμα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runningtips #healthyhabits #girlswhorun #fitnessjourney",
+  "fr": "#courseapied #running #conseil #girlswhorun #habitudessaines",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Full test (accroche jamais faite chez nous : courir pour perdre du poids, permis par pods/CALYRA.md, sans promesse chiffrée ni extrême), au format de leur tube (@hannah.run5, 296 k), style `objets`. Aucun objet neuf ; couverture : coureuse-profil-1. Carte Calyra au milieu des « Do » de la slide 3 (la cuisine). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "running to lose weight\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir pour maigrir :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "abnehmen mit laufen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre per dimagrire:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr y bajar de peso:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "fogyás futással:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "slăbit prin alergare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "kilo vermek için koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο & αδυνάτισμα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/reveil.png",
+    "images/objets/halteres.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/medaille.png"
+   ],
+   "en": {
+    "titre": "the runs",
+    "do": [
+     "easy runs\nyou enjoy",
+     "3-4 runs\na week",
+     "strength\nonce a week"
+    ],
+    "dont": [
+     "sprinting\nevery run",
+     "doubling your\nkm overnight"
+    ]
+   },
+   "fr": {
+    "titre": "les sorties",
+    "do": [
+     "des sorties\nque tu aimes",
+     "3-4 sorties\npar semaine",
+     "du renfo\nchaque semaine"
+    ],
+    "dont": [
+     "sprinter\nà chaque fois",
+     "doubler tes km\nd’un coup"
+    ]
+   },
+   "de": {
+    "titre": "die läufe",
+    "do": [
+     "läufe, die\nspaß machen",
+     "3-4 läufe\npro woche",
+     "kraft einmal\npro woche"
+    ],
+    "dont": [
+     "jeder lauf\nein sprint",
+     "km über nacht\nverdoppeln"
+    ]
+   },
+   "it": {
+    "titre": "le corse",
+    "do": [
+     "corse\nche ami",
+     "3-4 corse\na settimana",
+     "pesi\nogni settimana"
+    ],
+    "dont": [
+     "scatti\na ogni corsa",
+     "doppiare i km\ndi colpo"
+    ]
+   },
+   "es-419": {
+    "titre": "las salidas",
+    "do": [
+     "salidas\nque disfrutes",
+     "3-4 salidas\npor semana",
+     "fuerza una\nvez por semana"
+    ],
+    "dont": [
+     "sprint\nen cada salida",
+     "doblar tus km\nde golpe"
+    ]
+   },
+   "hu": {
+    "titre": "a futások",
+    "do": [
+     "élvezetes\nfutások",
+     "heti 3-4 futás",
+     "heti egy\nerősítés"
+    ],
+    "dont": [
+     "minden futás\nsprint",
+     "hirtelen\ndupla táv"
+    ]
+   },
+   "ro": {
+    "titre": "alergările",
+    "do": [
+     "alergări\ncare îți plac",
+     "3-4 alergări\npe săptămână",
+     "forță o dată\npe săptămână"
+    ],
+    "dont": [
+     "sprint\nmereu",
+     "km dublați\npeste noapte"
+    ]
+   },
+   "tr": {
+    "titre": "koşular",
+    "do": [
+     "sevdiğin\nkoşular",
+     "haftada\n3-4 koşu",
+     "haftada bir\nkuvvet"
+    ],
+    "dont": [
+     "her koşuda\ndepar",
+     "bir anda\nçift mesafe"
+    ]
+   },
+   "el": {
+    "titre": "οι έξοδοι",
+    "do": [
+     "τρέξιμο\nπου σου αρέσει",
+     "3-4 έξοδοι\nτη βδομάδα",
+     "ενδυνάμωση\nμία φορά"
+    ],
+    "dont": [
+     "σπριντ\nσε κάθε έξοδο",
+     "διπλά χλμ\nξαφνικά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/yaourt.png",
+    "calyra",
+    "images/objets/salade.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "the kitchen",
+    "do": [
+     "protein at\nevery meal",
+     "your macros in\nthe calyra app",
+     "half the plate\nin veggies"
+    ],
+    "dont": [
+     "eating\ntoo little",
+     "sports drinks\non easy runs"
+    ]
+   },
+   "fr": {
+    "titre": "la cuisine",
+    "do": [
+     "des protéines\nà chaque repas",
+     "tes macros via\nl’appli calyra",
+     "la moitié\nen légumes"
+    ],
+    "dont": [
+     "manger\ntrop peu",
+     "boisson sucrée\nen footing"
+    ]
+   },
+   "de": {
+    "titre": "die küche",
+    "do": [
+     "eiweiß zu\njeder mahlzeit",
+     "makros in der\ncalyra-app",
+     "halber teller\ngemüse"
+    ],
+    "dont": [
+     "zu wenig essen",
+     "iso-drinks\nbeim joggen"
+    ]
+   },
+   "it": {
+    "titre": "la cucina",
+    "do": [
+     "proteine\na ogni pasto",
+     "i tuoi macro\nnell’app calyra",
+     "metà piatto\ndi verdure"
+    ],
+    "dont": [
+     "mangiare\ntroppo poco",
+     "sport drink\nnel lento"
+    ]
+   },
+   "es-419": {
+    "titre": "la cocina",
+    "do": [
+     "proteína en\ncada comida",
+     "tus macros en\nla app calyra",
+     "medio plato\nde verduras"
+    ],
+    "dont": [
+     "comer\nmuy poco",
+     "isotónicos\nal trotar"
+    ]
+   },
+   "hu": {
+    "titre": "a konyha",
+    "do": [
+     "fehérje minden\nétkezésben",
+     "makrók a\ncalyra\nalkalmazásban",
+     "fél tányér\nzöldség"
+    ],
+    "dont": [
+     "túl kevés étel",
+     "sportital\nlaza futáshoz"
+    ]
+   },
+   "ro": {
+    "titre": "bucătăria",
+    "do": [
+     "proteine\nla orice masă",
+     "macro-urile în\naplicația\ncalyra",
+     "multe legume"
+    ],
+    "dont": [
+     "mănânci\nprea puțin",
+     "izotonice\nla jogging"
+    ]
+   },
+   "tr": {
+    "titre": "mutfak",
+    "do": [
+     "her öğünde\nprotein",
+     "makrolar\ncalyra\nuygulamasında",
+     "tabağın yarısı\nsebze"
+    ],
+    "dont": [
+     "çok az\nyemek",
+     "kolay koşuda\nizotonik"
+    ]
+   },
+   "el": {
+    "titre": "η κουζίνα",
+    "do": [
+     "πρωτεΐνη\nσε κάθε γεύμα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "μισό πιάτο\nλαχανικά"
+    ],
+    "dont": [
+     "πολύ λίγο\nφαγητό",
+     "ισοτονικά\nστο χαλαρό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/masque.png",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/telephone.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the mindset",
+    "do": [
+     "small habits\nthat stick",
+     "real sleep",
+     "weeks,\nnot days"
+    ],
+    "dont": [
+     "comparing\nto others",
+     "all-or-nothing\nweeks"
+    ]
+   },
+   "fr": {
+    "titre": "le mental",
+    "do": [
+     "de petites\nhabitudes",
+     "bien dormir",
+     "des semaines,\npas des jours"
+    ],
+    "dont": [
+     "te comparer\naux autres",
+     "le tout\nou rien"
+    ]
+   },
+   "de": {
+    "titre": "der kopf",
+    "do": [
+     "kleine\ngewohnheiten",
+     "genug schlaf",
+     "wochen,\nnicht tage"
+    ],
+    "dont": [
+     "dich\nvergleichen",
+     "alles\noder nichts"
+    ]
+   },
+   "it": {
+    "titre": "la testa",
+    "do": [
+     "piccole\nabitudini",
+     "dormire bene",
+     "settimane,\nnon giorni"
+    ],
+    "dont": [
+     "confrontarti\ncon gli altri",
+     "tutto\no niente"
+    ]
+   },
+   "es-419": {
+    "titre": "la mente",
+    "do": [
+     "hábitos\npequeños",
+     "dormir bien",
+     "semanas,\nno días"
+    ],
+    "dont": [
+     "compararte\ncon otros",
+     "todo o nada"
+    ]
+   },
+   "hu": {
+    "titre": "a fejben",
+    "do": [
+     "apró\nszokások",
+     "sok alvás",
+     "hetek,\nnem napok"
+    ],
+    "dont": [
+     "mások\nméricskélése",
+     "minden\nvagy semmi"
+    ]
+   },
+   "ro": {
+    "titre": "mintea",
+    "do": [
+     "obiceiuri\nmici",
+     "somn bun",
+     "săptămâni,\nnu zile"
+    ],
+    "dont": [
+     "comparații\ncu alții",
+     "totul\nsau nimic"
+    ]
+   },
+   "tr": {
+    "titre": "zihin",
+    "do": [
+     "küçük\nalışkanlıklar",
+     "iyi uyku",
+     "haftalar,\ngünler değil"
+    ],
+    "dont": [
+     "kendini\nkıyaslamak",
+     "ya hep\nya hiç"
+    ]
+   },
+   "el": {
+    "titre": "το μυαλό",
+    "do": [
+     "μικρές\nσυνήθειες",
+     "καλός ύπνος",
+     "εβδομάδες,\nόχι μέρες"
+    ],
+    "dont": [
+     "συγκρίσεις\nμε άλλους",
+     "όλα ή τίποτα"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "id": "md-040",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9e56eaf1-1564-44c8-ac16-1cf432e93ce8",
+ "titre": {
+  "en": "Paintings People Laughed At",
+  "fr": "Des tableaux dont on s'est moqué",
+  "es-419": "Pinturas de las que se burlaron",
+  "it": "Quadri che la gente derideva",
+  "el": "Πίνακες που τους κορόιδεψαν",
+  "hu": "Festmények, amelyeken nevettek",
+  "sr": "Slike kojima su se smejali",
+  "hr": "Slike kojima su se smijali",
+  "lv": "Gleznas, par kurām smējās",
+  "ro": "Tablouri de care lumea a râs",
+  "pt-BR": "Pinturas das quais riram",
+  "cs": "Obrazy, kterým se lidé smáli",
+  "de": "Gemälde, über die man lachte",
+  "tr": "İnsanların güldüğü tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #cezanne #seurat #museum",
+  "fr": "#histoiredelart #peinture #cezanne #seurat #musee",
+  "es-419": "#historiadelarte #pintura #cezanne #seurat #museo",
+  "it": "#storiadellarte #pittura #cezanne #seurat #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #σεζάν #σερά #μουσείο",
+  "hu": "#művészettörténet #festészet #cezanne #seurat #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #sezan #sera #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #cezanne #seurat #muzej",
+  "lv": "#mākslasvēsture #glezniecība #cezanne #seurat #muzejs",
+  "ro": "#istoriaartei #pictura #cezanne #seurat #muzeu",
+  "pt-BR": "#historiadaarte #pintura #cezanne #seurat #museu",
+  "cs": "#dejinyumeni #malirstvi #cezanne #seurat #muzeum",
+  "de": "#kunstgeschichte #malerei #cezanne #seurat #museum",
+  "tr": "#sanattarihi #resim #cezanne #seurat #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/cezanne-primeveres.jpg": {
+   "musee": "The Met",
+   "id": "435882",
+   "titre": "Still Life with Apples and a Pot of Primroses",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1890",
+   "url": "https://www.metmuseum.org/art/collection/search/435882"
+  },
+  "images/oeuvres/pissarro-montmartre.jpg": {
+   "musee": "The Met",
+   "id": "437310",
+   "titre": "The Boulevard Montmartre on a Winter Morning",
+   "artiste": "Camille Pissarro",
+   "date": "1897",
+   "url": "https://www.metmuseum.org/art/collection/search/437310"
+  },
+  "images/oeuvres/seurat-parade.jpg": {
+   "musee": "The Met",
+   "id": "437654",
+   "titre": "Circus Sideshow (Parade de cirque)",
+   "artiste": "Georges Seurat",
+   "date": "1887–88",
+   "url": "https://www.metmuseum.org/art/collection/search/437654"
+  }
+ },
+ "notes": "Déclinaison G1 de md-013 (« Paintings People Laughed At », 0/3 dans la boîte du 3/12) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Cézanne, Nature morte aux pommes et pot de primevères (vers 1890) : ses toiles raillées à la première exposition impressionniste (1874, Louis Leroy) ; le tableau a appartenu à Claude Monet (historique de la fiche du Met), lui aussi moqué en 1874 (« Impression, soleil levant »). Pissarro, Le Boulevard Montmartre, matin d'hiver (1897) : peint de sa fenêtre de l'hôtel de Russie ; Albert Wolff (Le Figaro, 1876) : « cinq ou six aliénés » ; Pissarro seul à exposer aux huit expositions impressionnistes. Seurat, Parade de cirque (1887-88) : Un dimanche à la Grande Jatte moqué à la 8e exposition (1886). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée (épingle Pinterest dans `pinterest` ou id de la banque de l'OS dans `banque`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin4-15.jpg",
+   "en": {
+    "titre": "Paintings People Laughed At"
+   },
+   "fr": {
+    "titre": "Des tableaux dont on s'est moqué"
+   },
+   "es-419": {
+    "titre": "Pinturas de las que se burlaron"
+   },
+   "it": {
+    "titre": "Quadri che la gente derideva"
+   },
+   "el": {
+    "titre": "Πίνακες που τους κορόιδεψαν"
+   },
+   "hu": {
+    "titre": "Festmények, amelyeken nevettek"
+   },
+   "sr": {
+    "titre": "Slike kojima su se smejali"
+   },
+   "hr": {
+    "titre": "Slike kojima su se smijali"
+   },
+   "lv": {
+    "titre": "Gleznas, par kurām smējās"
+   },
+   "ro": {
+    "titre": "Tablouri de care lumea a râs"
+   },
+   "pt-BR": {
+    "titre": "Pinturas das quais riram"
+   },
+   "cs": {
+    "titre": "Obrazy, kterým se lidé smáli"
+   },
+   "de": {
+    "titre": "Gemälde, über die man lachte"
+   },
+   "tr": {
+    "titre": "İnsanların güldüğü tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/cezanne-primeveres.jpg",
+   "en": {
+    "titre": "Still Life with Apples and a Pot of Primroses",
+    "texte": "was painted around 1890 by Cézanne, whose canvases critics jeered at the first Impressionist show in 1874. This one later belonged to another painter who had been mocked there: Claude Monet.",
+    "artiste": "Paul Cézanne"
+   },
+   "fr": {
+    "titre": "Nature morte aux pommes et pot de primevères",
+    "texte": "a été peinte vers 1890 par Cézanne, dont les toiles avaient été raillées par les critiques à la première exposition impressionniste, en 1874. Elle a ensuite appartenu à un autre peintre moqué là-bas : Claude Monet.",
+    "artiste": "Paul Cézanne"
+   },
+   "es-419": {
+    "titre": "Naturaleza muerta con manzanas y una maceta de prímulas",
+    "texte": "fue pintada hacia 1890 por Cézanne, cuyos cuadros abuchearon los críticos en la primera exposición impresionista, en 1874. Después perteneció a otro pintor del que se burlaron allí: Claude Monet.",
+    "artiste": "Paul Cézanne"
+   },
+   "it": {
+    "titre": "Natura morta con mele e vaso di primule",
+    "texte": "fu dipinta intorno al 1890 da Cézanne, le cui tele i critici derisero alla prima mostra impressionista, nel 1874. In seguito appartenne a un altro pittore deriso in quella mostra: Claude Monet.",
+    "artiste": "Paul Cézanne"
+   },
+   "el": {
+    "titre": "Νεκρή φύση με μήλα και γλάστρα με πρίμουλες",
+    "texte": "ζωγραφίστηκε γύρω στο 1890 από τον Σεζάν, τους πίνακες του οποίου χλεύασαν οι κριτικοί στην πρώτη έκθεση των ιμπρεσιονιστών, το 1874. Αργότερα ανήκε σε έναν άλλο ζωγράφο που τον κορόιδεψαν εκεί: τον Κλοντ Μονέ.",
+    "artiste": "Πολ Σεζάν"
+   },
+   "hu": {
+    "titre": "Csendélet almákkal és kankalinos cseréppel",
+    "texte": "Cézanne festette 1890 körül, akinek a vásznait a kritikusok kigúnyolták az első impresszionista kiállításon, 1874-ben. Később egy másik festőé lett, akin ott szintén nevettek: Claude Monet-é.",
+    "artiste": "Paul Cézanne"
+   },
+   "sr": {
+    "titre": "Mrtva priroda s jabukama i saksijom jagorčevina",
+    "texte": "naslikao je Sezan oko 1890, čija su platna kritičari ismejali na prvoj izložbi impresionista 1874. Kasnije je pripadala drugom slikaru kome su se tamo rugali: Klodu Moneu.",
+    "artiste": "Pol Sezan"
+   },
+   "hr": {
+    "titre": "Mrtva priroda s jabukama i loncem jaglaca",
+    "texte": "naslikao je Cézanne oko 1890., čija su platna kritičari ismijali na prvoj izložbi impresionista 1874. Poslije je pripadala drugom slikaru kojem su se ondje rugali: Claudeu Monetu.",
+    "artiste": "Paul Cézanne"
+   },
+   "lv": {
+    "titre": "Klusā daba ar āboliem un prīmulu podu",
+    "texte": "Sezans gleznoja ap 1890. gadu; viņa audeklus kritiķi izsmēja pirmajā impresionistu izstādē 1874. gadā. Vēlāk tā piederēja citam tur izsmietam gleznotājam – Klodam Monē.",
+    "artiste": "Pols Sezans"
+   },
+   "ro": {
+    "titre": "Natură statică cu mere și ghiveci cu primule",
+    "texte": "a fost pictată pe la 1890 de Cézanne, ale cărui pânze criticii le-au luat în râs la prima expoziție impresionistă, în 1874. Mai târziu a aparținut altui pictor batjocorit acolo: Claude Monet.",
+    "artiste": "Paul Cézanne"
+   },
+   "pt-BR": {
+    "titre": "Natureza-morta com maçãs e um vaso de prímulas",
+    "texte": "foi pintada por volta de 1890 por Cézanne, cujas telas os críticos vaiaram na primeira exposição impressionista, em 1874. Depois ela pertenceu a outro pintor ridicularizado ali: Claude Monet.",
+    "artiste": "Paul Cézanne"
+   },
+   "cs": {
+    "titre": "Zátiší s jablky a květináčem prvosenek",
+    "texte": "namaloval Cézanne kolem roku 1890; jeho plátnům se kritici vysmívali na první výstavě impresionistů v roce 1874. Později patřilo jinému malíři, kterému se tam smáli: Claudu Monetovi.",
+    "artiste": "Paul Cézanne"
+   },
+   "de": {
+    "titre": "Stillleben mit Äpfeln und einem Topf Primeln",
+    "texte": "malte Cézanne um 1890, dessen Bilder die Kritiker 1874 bei der ersten Impressionisten-Ausstellung verhöhnt hatten. Später gehörte es einem anderen Maler, über den man dort gespottet hatte: Claude Monet.",
+    "artiste": "Paul Cézanne"
+   },
+   "tr": {
+    "titre": "Elmalar ve Çuha Çiçeği Saksısıyla Natürmort",
+    "texte": "Cézanne tarafından 1890 civarında yapıldı; eleştirmenler onun tuvalleriyle 1874'teki ilk empresyonist sergide alay etmişti. Tablo daha sonra orada alay edilen başka bir ressama ait oldu: Claude Monet'ye.",
+    "artiste": "Paul Cézanne"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/pissarro-montmartre.jpg",
+   "en": {
+    "titre": "The Boulevard Montmartre on a Winter Morning",
+    "texte": "was painted from a hotel window in 1897. In 1876 a critic had called the Impressionists five or six lunatics. Pissarro was the only one of them to show in all eight of their exhibitions.",
+    "artiste": "Camille Pissarro"
+   },
+   "fr": {
+    "titre": "Le Boulevard Montmartre, matin d'hiver",
+    "texte": "a été peint depuis une fenêtre d'hôtel en 1897. En 1876, un critique avait traité les impressionnistes de « cinq ou six aliénés ». Pissarro est le seul d'entre eux à avoir exposé aux huit expositions du groupe.",
+    "artiste": "Camille Pissarro"
+   },
+   "es-419": {
+    "titre": "El bulevar Montmartre en una mañana de invierno",
+    "texte": "fue pintado desde la ventana de un hotel en 1897. En 1876 un crítico había llamado a los impresionistas cinco o seis lunáticos. Pissarro fue el único de ellos que expuso en sus ocho exposiciones.",
+    "artiste": "Camille Pissarro"
+   },
+   "it": {
+    "titre": "Il boulevard Montmartre in una mattina d'inverno",
+    "texte": "fu dipinto dalla finestra di un albergo nel 1897. Nel 1876 un critico aveva definito gli impressionisti cinque o sei pazzi. Pissarro fu l'unico di loro a esporre in tutte e otto le loro mostre.",
+    "artiste": "Camille Pissarro"
+   },
+   "el": {
+    "titre": "Η λεωφόρος Μονμάρτρη ένα χειμωνιάτικο πρωινό",
+    "texte": "ζωγραφίστηκε από το παράθυρο ενός ξενοδοχείου το 1897. Το 1876 ένας κριτικός είχε αποκαλέσει τους ιμπρεσιονιστές πέντε ή έξι τρελούς. Ο Πισαρό ήταν ο μόνος τους που εξέθεσε και στις οκτώ εκθέσεις τους.",
+    "artiste": "Καμίλ Πισαρό"
+   },
+   "hu": {
+    "titre": "A Montmartre sugárút egy téli reggelen",
+    "texte": "egy szálloda ablakából készült 1897-ben. 1876-ban egy kritikus öt-hat őrültnek nevezte az impresszionistákat. Közülük egyedül Pissarro állított ki mind a nyolc kiállításukon.",
+    "artiste": "Camille Pissarro"
+   },
+   "sr": {
+    "titre": "Bulevar Monmartr jednog zimskog jutra",
+    "texte": "naslikan je s prozora hotela 1897. Jedan kritičar je 1876. nazvao impresioniste petoricom ili šestoricom ludaka. Pisaro je jedini od njih izlagao na svih osam njihovih izložbi.",
+    "artiste": "Kamij Pisaro"
+   },
+   "hr": {
+    "titre": "Bulevar Montmartre jednog zimskog jutra",
+    "texte": "naslikan je s hotelskog prozora 1897. Jedan je kritičar 1876. nazvao impresioniste petoricom ili šestoricom luđaka. Pissarro je jedini od njih izlagao na svih osam njihovih izložbi.",
+    "artiste": "Camille Pissarro"
+   },
+   "lv": {
+    "titre": "Monmartras bulvāris ziemas rītā",
+    "texte": "gleznots no viesnīcas loga 1897. gadā. 1876. gadā kāds kritiķis impresionistus nosauca par pieciem vai sešiem trakajiem. Pisāro vienīgais no viņiem piedalījās visās astoņās viņu izstādēs.",
+    "artiste": "Kamils Pisāro"
+   },
+   "ro": {
+    "titre": "Bulevardul Montmartre într-o dimineață de iarnă",
+    "texte": "a fost pictat de la fereastra unui hotel în 1897. În 1876, un critic îi numise pe impresioniști cinci sau șase nebuni. Pissarro a fost singurul dintre ei care a expus la toate cele opt expoziții ale lor.",
+    "artiste": "Camille Pissarro"
+   },
+   "pt-BR": {
+    "titre": "O Boulevard Montmartre numa manhã de inverno",
+    "texte": "foi pintado da janela de um hotel em 1897. Em 1876, um crítico tinha chamado os impressionistas de cinco ou seis lunáticos. Pissarro foi o único deles a expor em todas as oito exposições do grupo.",
+    "artiste": "Camille Pissarro"
+   },
+   "cs": {
+    "titre": "Boulevard Montmartre za zimního rána",
+    "texte": "vznikl v roce 1897 z okna hotelu. V roce 1876 nazval jeden kritik impresionisty pěti nebo šesti blázny. Pissarro byl jediný z nich, kdo vystavoval na všech osmi jejich výstavách.",
+    "artiste": "Camille Pissarro"
+   },
+   "de": {
+    "titre": "Der Boulevard Montmartre an einem Wintermorgen",
+    "texte": "wurde 1897 aus einem Hotelfenster gemalt. 1876 hatte ein Kritiker die Impressionisten fünf oder sechs Verrückte genannt. Pissarro war der Einzige von ihnen, der auf allen acht ihrer Ausstellungen zeigte.",
+    "artiste": "Camille Pissarro"
+   },
+   "tr": {
+    "titre": "Kış Sabahı Montmartre Bulvarı",
+    "texte": "1897'de bir otel penceresinden yapıldı. 1876'da bir eleştirmen empresyonistlere beş altı deli demişti. Pissarro, onların sekiz sergisinin hepsine katılan tek ressamdı.",
+    "artiste": "Camille Pissarro"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/seurat-parade.jpg",
+   "en": {
+    "titre": "Circus Sideshow",
+    "texte": "was painted in 1887–88, after critics mocked the dots of Seurat's Sunday on La Grande Jatte. He painted this night fair the same way. I learned to see how the gaslights glow from tiny dots of color on Artura, one artwork a day with its story.",
+    "artiste": "Georges Seurat"
+   },
+   "fr": {
+    "titre": "Parade de cirque",
+    "texte": "a été peinte en 1887-1888, après que les critiques se sont moqués des points de son Dimanche à la Grande Jatte. Seurat a peint cette fête de nuit de la même façon. J'ai appris à voir comment les becs de gaz brillent grâce à de minuscules points de couleur dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Georges Seurat"
+   },
+   "es-419": {
+    "titre": "Desfile de circo",
+    "texte": "fue pintado en 1887-88, después de que los críticos se burlaran de los puntos de su Domingo en la Grande Jatte. Seurat pintó esta feria nocturna de la misma manera. Aprendí a ver cómo brillan las lámparas de gas con diminutos puntos de color en la app Artura, una obra al día con su historia.",
+    "artiste": "Georges Seurat"
+   },
+   "it": {
+    "titre": "Parata del circo",
+    "texte": "fu dipinta nel 1887-88, dopo che i critici avevano deriso i puntini della sua Domenica alla Grande Jatte. Seurat dipinse questa fiera notturna allo stesso modo. Ho imparato a vedere come i lampioni a gas brillano grazie a minuscoli punti di colore sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Georges Seurat"
+   },
+   "el": {
+    "titre": "Παρέλαση τσίρκου",
+    "texte": "ζωγραφίστηκε το 1887-88, αφού οι κριτικοί είχαν κοροϊδέψει τις τελείες του πίνακά του «Κυριακή στη Γκραντ Ζατ». Ο Σερά ζωγράφισε αυτό το νυχτερινό πανηγύρι με τον ίδιο τρόπο. Έμαθα να βλέπω πώς λάμπουν τα φανάρια γκαζιού από μικροσκοπικές κουκκίδες χρώματος στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Ζορζ Σερά"
+   },
+   "hu": {
+    "titre": "Cirkuszi parádé",
+    "texte": "1887–88-ban készült, miután a kritikusok kigúnyolták a Vasárnap délután a Grande Jatte szigetén című képének pöttyeit. Seurat ezt az éjszakai vásárt ugyanígy festette meg. Az Artura appban tanultam meg látni, hogyan ragyognak a gázlámpák apró színes pöttyökből, napi egy műalkotás a történetével.",
+    "artiste": "Georges Seurat"
+   },
+   "sr": {
+    "titre": "Cirkuska parada",
+    "texte": "naslikana je 1887–88, pošto su kritičari ismejali tačkice njegove Nedelje na Grand Žatu. Sera je ovaj noćni vašar naslikao na isti način. U aplikaciji Artura naučila sam da vidim kako gasne svetiljke sijaju od sitnih tačkica boje, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Žorž Sera"
+   },
+   "hr": {
+    "titre": "Cirkuska parada",
+    "texte": "naslikana je 1887. – 1888., nakon što su kritičari ismijali točkice njegove Nedjelje na Grande Jatteu. Seurat je ovaj noćni sajam naslikao na isti način. U aplikaciji Artura naučila sam vidjeti kako plinske svjetiljke sjaje od sićušnih točkica boje, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Georges Seurat"
+   },
+   "lv": {
+    "titre": "Cirka parāde",
+    "texte": "gleznota 1887.–1888. gadā, kad kritiķi bija izsmējuši punktiņus viņa gleznā „Svētdiena Grandžatas salā”. Sera šo nakts tirgu gleznoja tāpat. Lietotnē Artura iemācījos redzēt, kā gāzes laternas mirdz no sīkiem krāsas punktiņiem, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Žoržs Sera"
+   },
+   "ro": {
+    "titre": "Parada circului",
+    "texte": "a fost pictată în 1887-1888, după ce criticii luaseră în râs punctele din tabloul său Duminică pe insula Grande Jatte. Seurat a pictat acest bâlci de noapte la fel. Am învățat să văd cum strălucesc felinarele cu gaz din puncte mărunte de culoare în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Georges Seurat"
+   },
+   "pt-BR": {
+    "titre": "Parada de circo",
+    "texte": "foi pintada em 1887-88, depois que os críticos zombaram dos pontinhos do seu Domingo na Grande Jatte. Seurat pintou esta feira noturna do mesmo jeito. Aprendi a ver como os lampiões a gás brilham com pontinhos minúsculos de cor no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Georges Seurat"
+   },
+   "cs": {
+    "titre": "Cirkusová přehlídka",
+    "texte": "vznikla v letech 1887–88, poté co se kritici vysmáli tečkám jeho Nedělního odpoledne na ostrově Grande Jatte. Seurat tuto noční pouť namaloval stejně. V aplikaci Artura jsem se naučila vidět, jak plynové lampy září z drobných teček barvy, jedno dílo denně s jeho příběhem.",
+    "artiste": "Georges Seurat"
+   },
+   "de": {
+    "titre": "Zirkusparade",
+    "texte": "entstand 1887–88, nachdem Kritiker über die Punkte seines Sonntags auf La Grande Jatte gespottet hatten. Seurat malte diesen nächtlichen Jahrmarkt genauso. In der App Artura habe ich gelernt zu sehen, wie die Gaslampen aus winzigen Farbpunkten leuchten, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Georges Seurat"
+   },
+   "tr": {
+    "titre": "Sirk Gösterisi",
+    "texte": "1887-88'de, eleştirmenler Grande Jatte'da Bir Pazar'ın noktalarıyla alay ettikten sonra yapıldı. Seurat bu gece panayırını da aynı şekilde boyadı. Gaz lambalarının minicik renk noktalarıyla nasıl parladığını görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "Georges Seurat"
+   }
+  }
+ ],
+ "pinterest": {
+  "images/pinterest/pin4-15.jpg": "https://www.pinterest.com/pin/945052303078748594/"
+ }
+}

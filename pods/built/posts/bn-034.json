@@ -1,0 +1,340 @@
+{
+ "id": "bn-034",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7708629737287044359",
+  "vues": 75300,
+  "publie_le": "2026-11-16",
+  "accroche": "6 RULES FOR MEN."
+ },
+ "titre": {
+  "en": "5 food rules for men",
+  "de": "5 essensregeln für männer",
+  "es-419": "5 reglas de comida para hombres",
+  "it": "5 regole a tavola per uomini",
+  "pl": "5 zasad jedzenia dla facetów",
+  "tr": "erkekler için 5 beslenme kuralı",
+  "hu": "5 étkezési szabály férfiaknak",
+  "el": "5 κανόνες φαγητού για άντρες",
+  "ro": "5 reguli de mâncat pentru bărbați",
+  "sr": "5 pravila ishrane za muškarce"
+ },
+ "legendes": {
+  "en": "eat like you mean it #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "de": "iss mit plan #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "es-419": "come con intención #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "it": "mangia con un piano #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "pl": "jedz z głową #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "tr": "bilerek ye #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "hu": "egyél tudatosan #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "el": "φάε με σχέδιο #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "ro": "mănâncă cu cap #nutrition #rulesformen #tipsformen #glowupformen #protein",
+  "sr": "jedi sa planom #nutrition #rulesformen #tipsformen #glowupformen #protein"
+ },
+ "musique": {
+  "titre": "Keep On Winning",
+  "url": "https://www.tiktok.com/music/keep-on-winning-7686584884982269978"
+ },
+ "notes": "Full test (boîte vide). Famille « 6 RULES FOR MEN. » de @built.not.born61 (75.3 k vues, 2026-11-16), même gabarit. Pas d'angle de placement (04/12). Slide Calyra (conseil 3, pods/CALYRA.md) : bol poke détouré et logo de Calyra ; argument : connaître ses habitudes en une semaine. En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-34.png",
+   "en": {
+    "titre": "5 FOOD RULES\nFOR MEN."
+   },
+   "de": {
+    "titre": "5 ESSENS-\nREGELN FÜR\nMÄNNER."
+   },
+   "es-419": {
+    "titre": "5 REGLAS\nDE COMIDA\nPARA HOMBRES."
+   },
+   "it": {
+    "titre": "5 REGOLE\nA TAVOLA\nPER UOMINI."
+   },
+   "pl": {
+    "titre": "5 ZASAD\nJEDZENIA\nDLA FACETÓW."
+   },
+   "tr": {
+    "titre": "ERKEKLER İÇİN\n5 BESLENME\nKURALI."
+   },
+   "hu": {
+    "titre": "5 ÉTKEZÉSI\nSZABÁLY\nFÉRFIAKNAK."
+   },
+   "el": {
+    "titre": "5 ΚΑΝΟΝΕΣ\nΦΑΓΗΤΟΥ\nΓΙΑ ΑΝΤΡΕΣ."
+   },
+   "ro": {
+    "titre": "5 REGULI\nDE MÂNCAT\nPENTRU BĂRBAȚI."
+   },
+   "sr": {
+    "titre": "5 PRAVILA\nISHRANE\nZA MUŠKARCE."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/poele.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "1. Cook more than you order",
+    "texte": "Takeout portions are big and often heavy on oil. At home, you choose."
+   },
+   "de": {
+    "titre": "1. Mehr kochen als bestellen",
+    "texte": "Lieferportionen sind groß und oft ölig. Zu Hause entscheidest du."
+   },
+   "es-419": {
+    "titre": "1. Cocina más de lo que pides",
+    "texte": "Las porciones a domicilio son grandes y suelen llevar mucho aceite. En casa decides tú."
+   },
+   "it": {
+    "titre": "1. Cucina più che ordinare",
+    "texte": "Le porzioni d'asporto sono grandi e spesso piene d'olio. A casa scegli tu."
+   },
+   "pl": {
+    "titre": "1. Gotuj częściej, niż zamawiasz",
+    "texte": "Porcje na wynos są duże i często tłuste. W domu ty decydujesz."
+   },
+   "tr": {
+    "titre": "1. Sipariş yerine yemek yap",
+    "texte": "Paket porsiyonlar büyük ve çoğu zaman yağlıdır. Evde sen seçersin."
+   },
+   "hu": {
+    "titre": "1. Főzz többet, mint rendelsz",
+    "texte": "A rendelt adagok nagyok és gyakran olajosak. Otthon te döntesz."
+   },
+   "el": {
+    "titre": "1. Μαγείρευε πιο συχνά",
+    "texte": "Οι μερίδες ντελίβερι είναι μεγάλες και συχνά λαδερές. Στο σπίτι αποφασίζεις εσύ."
+   },
+   "ro": {
+    "titre": "1. Gătește mai des decât comanzi",
+    "texte": "Porțiile la livrare sunt mari și des pline de ulei. Acasă alegi tu."
+   },
+   "sr": {
+    "titre": "1. Kuvaj češće nego što naručuješ",
+    "texte": "Porcije za dostavu su velike i često masne. Kod kuće ti biraš."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/oeufs.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "2. Protein at breakfast",
+    "texte": "Eggs or Greek yogurt in the morning keep you full until lunch."
+   },
+   "de": {
+    "titre": "2. Eiweiß zum Frühstück",
+    "texte": "Eier oder griechischer Joghurt am Morgen halten dich bis mittags satt."
+   },
+   "es-419": {
+    "titre": "2. Proteína en el desayuno",
+    "texte": "Huevos o yogur griego en la mañana te mantienen lleno hasta la comida."
+   },
+   "it": {
+    "titre": "2. Proteine a colazione",
+    "texte": "Uova o yogurt greco al mattino ti tengono sazio fino a pranzo."
+   },
+   "pl": {
+    "titre": "2. Białko na śniadanie",
+    "texte": "Jajka albo jogurt grecki rano trzymają sytość do obiadu."
+   },
+   "tr": {
+    "titre": "2. Kahvaltıda protein",
+    "texte": "Sabah yumurta ya da süzme yoğurt seni öğlene kadar tok tutar."
+   },
+   "hu": {
+    "titre": "2. Fehérje reggelire",
+    "texte": "Tojás vagy görög joghurt reggel ebédig jóllakottan tart."
+   },
+   "el": {
+    "titre": "2. Πρωτεΐνη στο πρωινό",
+    "texte": "Αυγά ή γιαούρτι το πρωί σε κρατούν χορτάτο μέχρι το μεσημέρι."
+   },
+   "ro": {
+    "titre": "2. Proteine la micul dejun",
+    "texte": "Ouăle sau iaurtul grecesc dimineața te țin sătul până la prânz."
+   },
+   "sr": {
+    "titre": "2. Proteini za doručak",
+    "texte": "Jaja ili grčki jogurt ujutru drže te sitim do ručka."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/bol-poke.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "3. Snap before you eat",
+    "texte": "A photo of each meal on the Calyra app shows its calories and macros. After a week, you know your habits."
+   },
+   "de": {
+    "titre": "3. Foto vor dem Essen",
+    "texte": "Ein Foto jeder Mahlzeit in der Calyra-App zeigt Kalorien und Makros. Nach einer Woche kennst du deine Gewohnheiten."
+   },
+   "es-419": {
+    "titre": "3. Foto antes de comer",
+    "texte": "Una foto de cada comida en la app Calyra muestra sus calorías y macros. En una semana conoces tus hábitos."
+   },
+   "it": {
+    "titre": "3. Una foto prima di mangiare",
+    "texte": "Una foto di ogni pasto con l'app Calyra mostra calorie e macro. Dopo una settimana conosci le tue abitudini."
+   },
+   "pl": {
+    "titre": "3. Zdjęcie przed jedzeniem",
+    "texte": "Zdjęcie każdego posiłku w aplikacji Calyra pokazuje kalorie i makro. Po tygodniu znasz swoje nawyki."
+   },
+   "tr": {
+    "titre": "3. Yemeden önce fotoğraf çek",
+    "texte": "Her öğünün Calyra uygulamasındaki fotoğrafı kalori ve makrolarını gösterir. Bir haftada alışkanlıklarını tanırsın."
+   },
+   "hu": {
+    "titre": "3. Fotó evés előtt",
+    "texte": "Minden étkezés fotója a Calyra alkalmazásban megmutatja a kalóriát és a makrókat. Egy hét után ismered a szokásaid."
+   },
+   "el": {
+    "titre": "3. Φωτογραφία πριν φας",
+    "texte": "Μια φωτογραφία κάθε γεύματος στην εφαρμογή Calyra δείχνει θερμίδες και μακρο. Σε μια βδομάδα ξέρεις τις συνήθειές σου."
+   },
+   "ro": {
+    "titre": "3. Poză înainte să mănânci",
+    "texte": "O poză cu fiecare masă în aplicația Calyra îți arată caloriile și macro. După o săptămână îți știi obiceiurile."
+   },
+   "sr": {
+    "titre": "3. Slikaj pre jela",
+    "texte": "Fotografija svakog obroka u aplikaciji Calyra pokazuje kalorije i makroe. Za nedelju dana znaš svoje navike."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/gourde.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "4. Keep water nearby",
+    "texte": "Thirst can feel like hunger. A bottle on your desk helps you tell the difference."
+   },
+   "de": {
+    "titre": "4. Wasser in Reichweite",
+    "texte": "Durst kann sich wie Hunger anfühlen. Eine Flasche auf dem Tisch hilft, das zu unterscheiden."
+   },
+   "es-419": {
+    "titre": "4. Agua siempre cerca",
+    "texte": "La sed se puede sentir como hambre. Una botella en tu escritorio te ayuda a notar la diferencia."
+   },
+   "it": {
+    "titre": "4. Acqua sempre vicina",
+    "texte": "La sete può sembrare fame. Una bottiglia sulla scrivania ti aiuta a distinguerle."
+   },
+   "pl": {
+    "titre": "4. Woda pod ręką",
+    "texte": "Pragnienie może przypominać głód. Butelka na biurku pomaga je odróżnić."
+   },
+   "tr": {
+    "titre": "4. Suyu yakında tut",
+    "texte": "Susuzluk açlık gibi hissettirebilir. Masanda bir şişe farkı anlamana yardım eder."
+   },
+   "hu": {
+    "titre": "4. Víz mindig kéznél",
+    "texte": "A szomjúság éhségnek tűnhet. Egy palack az asztalon segít különbséget tenni."
+   },
+   "el": {
+    "titre": "4. Νερό πάντα κοντά",
+    "texte": "Η δίψα μπορεί να μοιάζει με πείνα. Ένα μπουκάλι στο γραφείο σε βοηθά να τις ξεχωρίζεις."
+   },
+   "ro": {
+    "titre": "4. Apă mereu aproape",
+    "texte": "Setea poate semăna cu foamea. O sticlă pe birou te ajută să le deosebești."
+   },
+   "sr": {
+    "titre": "4. Voda uvek blizu",
+    "texte": "Žeđ može da liči na glad. Flaša na stolu pomaže da ih razlikuješ."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/pomme.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "5. Keep easy snacks ready",
+    "texte": "Fruit, nuts or yogurt within reach beat whatever the vending machine has."
+   },
+   "de": {
+    "titre": "5. Einfache Snacks bereit",
+    "texte": "Obst, Nüsse oder Joghurt in Reichweite schlagen alles aus dem Automaten."
+   },
+   "es-419": {
+    "titre": "5. Botanas fáciles a la mano",
+    "texte": "Fruta, nueces o yogur a la mano le ganan a lo que tenga la máquina expendedora."
+   },
+   "it": {
+    "titre": "5. Snack facili a portata",
+    "texte": "Frutta, frutta secca o yogurt a portata di mano battono quello che offre il distributore."
+   },
+   "pl": {
+    "titre": "5. Proste przekąski pod ręką",
+    "texte": "Owoce, orzechy albo jogurt pod ręką wygrywają z automatem."
+   },
+   "tr": {
+    "titre": "5. Kolay atıştırmalık hazır",
+    "texte": "El altındaki meyve, kuruyemiş ya da yoğurt otomattaki her şeyi yener."
+   },
+   "hu": {
+    "titre": "5. Egyszerű nasi kéznél",
+    "texte": "Kéznél lévő gyümölcs, dió vagy joghurt jobb, mint bármi az automatából."
+   },
+   "el": {
+    "titre": "5. Εύκολα σνακ έτοιμα",
+    "texte": "Φρούτα, ξηροί καρποί ή γιαούρτι κοντά σου νικάνε ό,τι έχει ο αυτόματος πωλητής."
+   },
+   "ro": {
+    "titre": "5. Gustări simple la îndemână",
+    "texte": "Fructe, nuci sau iaurt la îndemână bat orice din automat."
+   },
+   "sr": {
+    "titre": "5. Lake grickalice pri ruci",
+    "texte": "Voće, orašasti plodovi ili jogurt pri ruci pobeđuju sve iz automata."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-3.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

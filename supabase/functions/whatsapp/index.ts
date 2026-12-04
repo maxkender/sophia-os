@@ -10,6 +10,7 @@
  *        etat              les secrets présents (oui/non, jamais leur valeur), le numéro, le mode
  *        modeles_sync      les modèles et leur statut d'approbation chez Meta → whatsapp_modeles
  *        modele_ruul_setup soumet le modèle ruul_setup (Utility, anglais) s'il n'existe pas
+ *        soumettre_modele_mellow (03/12, Max) soumet à Meta le seul modèle mellow_payment_setup ;
  *        soumettre_modeles_v2  (23/11, Max) soumet à Meta les 5 modèles v2 (anglais) qui n'existent pas encore ;
  *                          ne change rien aux envois
  *        soumettre_traductions (25/11, Max) traduit les modèles anglais APPROVED (sauf hello_world) en es, pt_BR, it,
@@ -40,7 +41,7 @@ import {
 import { relancesBloquees } from "../_shared/stop.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
-import { MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
+import { MODELE_MELLOW_SETUP, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
 import {
   aSoumettre, categorieImposeeParMeta, choisirLangueEnvoi, cleModeleLangue, LANGUES_MODELES, langueMeta, limiteMeta, modeleDepuisComposants,
   traduireModele,
@@ -66,6 +67,8 @@ Deno.serve(async (request) => {
       case "modeles_sync": return json(await modelesSync(db));
       case "modele_ruul_setup": return json(await modeleRuulSetup(db));
       case "soumettre_modeles_v2": return json(await soumettreModelesV2(db));
+      // 03/12 (Max : « Ok ») : soumet à Meta le modèle Mellow seul. Rien n'est envoyé à personne.
+      case "soumettre_modele_mellow": return json(await soumettreModelesV2(db, [MODELE_MELLOW_SETUP]));
       case "soumettre_traductions": return json(await soumettreTraductions(db, body));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));
@@ -438,13 +441,13 @@ async function modeleRuulSetup(db: Db) {
 }
 
 /** 23/11 (Max) : soumet à Meta les modèles v2 absents (anglais, Utility). Rien n'est envoyé à personne. */
-async function soumettreModelesV2(db: Db) {
+async function soumettreModelesV2(db: Db, liste: ModeleV2[] = MODELES_V2) {
   const waba = await wabaId(db);
   if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
   const avant = await modelesSync(db);
   const existants = new Set((avant.ok ? avant.modeles ?? [] : []).filter((m) => m.langue === "en").map((m) => m.nom));
   const resultats: Record<string, unknown>[] = [];
-  for (const m of MODELES_V2) {
+  for (const m of liste) {
     const p = problemesModele(m);
     if (p.length) { resultats.push({ modele: m.nom, soumis: false, erreur: p.join(", ") }); continue; }
     if (existants.has(m.nom)) { resultats.push({ modele: m.nom, soumis: false, deja: true }); continue; }

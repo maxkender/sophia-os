@@ -50,7 +50,7 @@ describe("bonus du lundi (0564)", () => {
       ligne({ id: "d", montant: 0 }),
       ligne({ id: "e", montant: 2, statut: "paye" }),
     ]);
-    expect(t).toEqual({ n: 2, total: 34.5, frais: 3.45, totalFrais: 37.95, nRuul: 0, totalRuul: 0 });
+    expect(t).toEqual({ n: 2, total: 34.5, frais: 3.45, totalFrais: 37.95, nRuul: 0, totalRuul: 0, nMellow: 0, totalMellow: 0 });
   });
 
   it("0585 : un bonus « à payer via Ruul » ne part jamais sur Upwork", () => {
@@ -58,7 +58,17 @@ describe("bonus du lundi (0564)", () => {
       ligne({ montant: 10, type: "parrainage" }),
       ligne({ id: "r", montant: 10, type: "parrainage", canal_paie: "ruul" }),
     ]);
-    expect(t).toEqual({ n: 1, total: 10, frais: 1, totalFrais: 11, nRuul: 1, totalRuul: 10 });
+    expect(t).toEqual({ n: 1, total: 10, frais: 1, totalFrais: 11, nRuul: 1, totalRuul: 10, nMellow: 0, totalMellow: 0 });
+  });
+
+  it("03/12 : un bonus Mellow (posteur hors US) part dans le lot Mellow, jamais sur Upwork ni via Ruul", () => {
+    const t = totaux([
+      ligne({ montant: 10, type: "parrainage" }),
+      ligne({ id: "m", montant: 7, type: "parrainage", canal_paie: "mellow" }),
+      ligne({ id: "r", montant: 5, type: "parrainage", canal_paie: "ruul", canal_posteur: "mellow" }),
+      ligne({ id: "u", montant: 3, type: "parrainage", canal_paie: "ruul", canal_posteur: "ruul" }),
+    ]);
+    expect(t).toEqual({ n: 1, total: 10, frais: 1, totalFrais: 11, nRuul: 1, totalRuul: 3, nMellow: 2, totalMellow: 12 });
   });
 
   it("montre le délai des Comment Masters seulement après le 9/11", () => {

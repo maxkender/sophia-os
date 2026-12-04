@@ -1,0 +1,55 @@
+{
+  "source_id": "ah-025",
+  "type_bleo": "full_test",
+  "titre": "Le tableau le plus célèbre de l'histoire américaine… peint en Allemagne, avec un drapeau qui n'existait pas encore. 🇺🇸 #art #histoire #peinture #leutze",
+  "musique_titre": "la petite fille de la mera",
+  "musique_url": "https://www.tiktok.com/music/la-petite-fille-de-la-mera-7179941862060051206",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Washington Crossing the Delaware, Emanuel Leutze, 1851, The Met 97.34, objet 11417, domaine public. Faits (Wikipédia en « Washington Crossing the Delaware (1851 paintings) », lu le 3/12) : peint à Düsseldorf, la rivière du fond est le Rhin et non le Delaware ; le drapeau est une version du drapeau des États-Unis, dont le dessin est fixé par la résolution du 14 juin 1777, après la traversée de décembre 1776 ; debout dans une barque, Washington aurait risqué de la faire chavirer ; les vrais bateaux étaient bien plus grands, de 12 à 18 m ; la première version, abîmée par un incendie dans l'atelier, est détruite le 5 septembre 1942 par un bombardement ; cette version, exposée à New York en octobre 1851, attire plus de 50 000 visiteurs ; donnée au Met en 1897 par John Stewart Kennedy. Accroches écartées : « TOUT EST FAUX DANS CE TABLEAU », « CE N'EST PAS LE DELAWARE ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "b053d974",
+      "texte_overlay": "CE TABLEAU EST CÉLÈBRE\nET POURTANT\nIL EST PLEIN D'ERREURS",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "4d0207b9",
+      "texte_overlay": "Ce drapeau n'existait pas encore :\nil est adopté en juin 1777,\nsix mois après la traversée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "bada2d57",
+      "texte_overlay": "Debout dans une si petite barque ?\nIl aurait risqué de chavirer.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "22430b50",
+      "texte_overlay": "Les vrais bateaux étaient bien plus grands :\nde 12 à 18 mètres.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "6a2ace1e",
+      "texte_overlay": "Et cette rivière n'est pas le Delaware.\nLeutze peint à Düsseldorf :\nc'est le Rhin.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "b73eb8c8",
+      "texte_overlay": "Exposé à New York en 1851,\nil attire plus de 50 000 visiteurs.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "7389f8ac",
+      "texte_overlay": "Washington traversant le Delaware\nEmanuel Leutze\n1851",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

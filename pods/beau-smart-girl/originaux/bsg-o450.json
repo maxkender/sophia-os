@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o450",
+  "type_bleo": "full_test",
+  "titre": "les choses à savoir sur l'art moderne pour ne plus dire « mon petit frère pourrait le faire » #artmoderne #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Faits généraux connus (Malevitch et le Carré noir, Rothko, Duchamp et l'urinoir signé R. Mutt, Pollock et le dripping), sans date. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "14478d01",
+      "texte_overlay": "les choses à savoir sur l'art moderne\npour ne plus dire\n« mon petit frère pourrait le faire »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "169e2cf3",
+      "texte_overlay": "1. malevitch et le carré noir\n\nun tableau-manifeste :\npeindre sans rien représenter.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a26836ff",
+      "texte_overlay": "2. rothko\n\ndes grands aplats de couleur\nfaits pour être ressentis.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a24b26de",
+      "texte_overlay": "3. duchamp\n\nun objet du quotidien signé\net posé dans une expo.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "c44f2b13",
+      "texte_overlay": "4. pollock\n\nla peinture coulée au sol.\nle geste devient l'œuvre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "77475763",
+      "texte_overlay": "5. l'idée compte autant que l'image\n\navant, je ne comprenais rien aux expos modernes.\nmaintenant, j'apprends un truc sur le monde chaque matin. et je sais ce que je regarde.",
+      "texte_sophia": "5. l'idée compte autant que l'image\n\navant, je ne comprenais rien aux expos modernes.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et je sais ce que je regarde.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "16a64b11",
+      "texte_overlay": "tu aimes l'art moderne ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 
-import { appeler, garderJeton } from "../api";
+import { appeler, emailRefuseParMellow, garderJeton, type Paie } from "../api";
 import { texteSigne } from "../contrat";
 import { jourMois, type T } from "../i18n";
 import Societe, { ResumeTraduit } from "../Societe";
 import Etat from "./Etat";
 
-type Infos = { version: string; resume: string[]; texte: string; email?: string; nom?: string; cohorte?: string | null };
+type Infos = { version: string; resume: string[]; texte: string; email?: string; nom?: string; cohorte?: string | null; paie?: Paie };
 
 const COULEURS = ["var(--violet)", "var(--cyan)", "var(--blue)", "var(--amber)", "var(--coral)"];
 
@@ -29,7 +29,8 @@ export default function Contrat({ t, langue, onSigne, onExpiree }: { t: T; langu
     appeler<Infos>("contrat").then((r) => {
       if (!r.ok) return;
       setC(r);
-      setRuul(r.email ?? "");
+      // 03/12 : Mellow refuse « + » ou « - » avant le @ : le champ reste vide plutôt que pré-rempli avec une adresse refusée.
+      setRuul(r.paie !== "ruul" && r.email && emailRefuseParMellow(r.email) ? "" : r.email ?? "");
       setNom(r.nom ?? "");
     });
   }, []);
@@ -57,6 +58,9 @@ export default function Contrat({ t, langue, onSigne, onExpiree }: { t: T; langu
 
   if (fini) return <Etat titre={t("ctr.signed")} chargement />;
   if (!c) return <Etat titre={t("ctr.title")} chargement />;
+  // 03/12 (Max) : Mellow partout, Ruul aux États-Unis (le contrat du pays, renvoyé par l'API).
+  const mellow = c.paie !== "ruul";
+  const refuse = mellow && !!ruul && emailRefuseParMellow(ruul);
   const items = c.cohorte ? [1, 2, 3, 4, 5] : [2, 3, 4, 5];
   return (
     <main className="halo page">
@@ -67,7 +71,7 @@ export default function Contrat({ t, langue, onSigne, onExpiree }: { t: T; langu
           <p className="discret">{t("ctr.englishOnly")} ({c.version})</p>
         </div>
 
-        <ResumeTraduit t={t} langue={langue} />
+        <ResumeTraduit t={t} langue={langue} paie={mellow ? "mellow" : "ruul"} />
 
         <section style={{ display: "grid", gap: 10 }}>
           <h2 className="h3">{t("ctr.full")}</h2>
@@ -78,16 +82,16 @@ export default function Contrat({ t, langue, onSigne, onExpiree }: { t: T; langu
           <h2 className="h3">{t("ctr.after")}</h2>
           <ul className="apres">
             {items.map((n, i) => (
-              <li key={n}><span style={{ background: COULEURS[i] }}>{i + 1}</span><p>{t(`ctr.a${n}`, { monday: c.cohorte ? jourMois(c.cohorte, langue) : "" })}</p></li>
+              <li key={n}><span style={{ background: COULEURS[i] }}>{i + 1}</span><p>{t(n === 4 && mellow ? "ctr.a4.mellow" : `ctr.a${n}`, { monday: c.cohorte ? jourMois(c.cohorte, langue) : "" })}</p></li>
             ))}
           </ul>
         </section>
 
         <section className="carte formulaire">
-          <label className="champ">{t("ctr.ruul")}
+          <label className="champ">{t(mellow ? "ctr.mellow" : "ctr.ruul")}
             <input type="email" inputMode="email" autoComplete="email" value={ruul} onChange={(e) => setRuul(e.target.value)}
-              aria-invalid={champs.includes("ruul_email") || undefined} />
-            <small>{t("ctr.ruulHelp")}</small>
+              aria-invalid={champs.includes("ruul_email") || refuse || undefined} />
+            <small className={refuse ? "erreur" : undefined}>{t(mellow ? "ctr.mellowHelp" : "ctr.ruulHelp")}</small>
           </label>
           <label className="champ">{t("ctr.legalName")}
             <input autoComplete="name" value={nom} onChange={(e) => setNom(e.target.value)}
@@ -96,7 +100,7 @@ export default function Contrat({ t, langue, onSigne, onExpiree }: { t: T; langu
           </label>
           <p className="discret">{t("ctr.note")}</p>
           {erreur && <p className="erreur" role="alert">{erreur}</p>}
-          <button type="button" className="btn btn--plein" disabled={signe || !ruul || !nom} onClick={signer}>
+          <button type="button" className="btn btn--plein" disabled={signe || !ruul || !nom || refuse} onClick={signer}>
             {signe ? t("ctr.signing") : t("ctr.sign")}
           </button>
         </section>

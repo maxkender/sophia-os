@@ -1,0 +1,60 @@
+{
+ "source_id": "am-o582",
+ "type_bleo": "full_test",
+ "titre": "How to use the days between Christmas and New Year #men #holidays #newyear #plan #reset",
+ "musique_titre": "the sopranos audio",
+ "musique_url": "https://www.tiktok.com/music/the-sopranos-audio-7454354398911744814",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 04/12. Full test du jour (10 sur 11, jauge : 11 sur 35 ; thèmes de saison). Accroche jamais faite chez nous : aucun « between christmas » dans donnees/label.json. reference_url : slides du deck de référence 7691041507138112775, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 04/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "205309db",
+   "texte_overlay": "How to use the days between\nChristmas and New Year",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "b16340eb",
+   "texte_overlay": "1. Sleep in once. Then reset.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "83f60221",
+   "texte_overlay": "2. A long walk every day",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "d5582115",
+   "texte_overlay": "3. Clean your desk and inbox",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "1ef5d1e9",
+   "texte_overlay": "4. Review the year on paper",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "93f89853",
+   "texte_overlay": "5. Start the learning habit now\n\nTen minutes a day changes a man.",
+   "texte_sophia": "5. Start the learning habit now\n\nUse a micro-learning app like the\nSophia app. Ten minutes a day.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "1facb58a",
+   "texte_overlay": "6. See the friends you missed",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "1fc8b24c",
+   "texte_overlay": "7. Plan January's first week",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/8.jpg"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "source_id": "am-o601",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9ae48782-ab7d-41ef-921f-0615d5fdb235",
+ "titre": "How to host the perfect watch party #men #watchparty #football #friends #hosting",
+ "musique_titre": "alkuperäinen ääni",
+ "musique_url": "https://www.tiktok.com/music/alkuperainen-aani-7438536346848742177",
+ "inspirations": [
+  "9ae48782-ab7d-41ef-921f-0615d5fdb235"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 04/12. Déclinaison G1 de la ligne 92 de la boîte (parent 9ae48782, notre am-o370). Accroche du parent mot pour mot. Même format : une consigne par slide. Deuxième G1 de ce parent après am-o522, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 7) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 04/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "abb65d5a",
+   "texte_overlay": "How to host the perfect watch party",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "3ba03ab9",
+   "texte_overlay": "1. Pull in extra chairs the night before",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "240cb3c5",
+   "texte_overlay": "2. Order the food for halftime, not kickoff",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "6c0a3141",
+   "texte_overlay": "3. One cooler, refilled by you",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "7fed261f",
+   "texte_overlay": "4. Have one fun fact per team\n\nThe host who knows runs the room.",
+   "texte_sophia": "4. Have one fun fact per team.\nI learn them on the Sophia app.\nThe host who knows runs the room.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "ceddb7e3",
+   "texte_overlay": "5. Mute the ads, not the game",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "236f4d0f",
+   "texte_overlay": "6. Send leftovers home with people",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/7.jpg"
+  }
+ ]
+}

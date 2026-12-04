@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o300",
+  "type_bleo": "full_test",
+  "titre": "how i understand percentages for good #studytok #studytips #maths",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 4/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre. Gestes vrais : « pour cent » veut dire sur cent, 10 % puis multiplier, des exemples du quotidien, augmentation et réduction, l'histoire du mot (slide Sophia, 5), vérifier l'ordre de grandeur. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "4b9574b1",
+      "texte_overlay": "how i understand percentages\nfor good",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "7ec38bc5",
+      "texte_overlay": "\"per cent\" means \"out of a hundred\".\nthat's the whole idea.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0e14466e",
+      "texte_overlay": "10% first: divide by 10.\neverything else builds on it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "4252ace5",
+      "texte_overlay": "i practise on real prices.\n20% off a 40 euro jumper?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "1cbcb50f",
+      "texte_overlay": "i read where percentages came from.\nthe story made the idea finally click.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i read where percentages came from\non a micro-learning app like the Sophia app.\nthe story made the idea finally click."
+    },
+    {
+      "position": 6,
+      "media_id": "a950f8a4",
+      "texte_overlay": "a 50% rise then a 50% drop is not back to start.\ni test it with numbers.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "34354a9e",
+      "texte_overlay": "does my answer make sense?\n120% of a class is a mistake.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

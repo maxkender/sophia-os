@@ -20,7 +20,8 @@
   "sk": "Zručnosti 10/10 užitočnejšie ako 3 hodiny TikToku",
   "hr": "Vještine 10/10 korisnije od 3 sata TikToka",
   "sv": "10/10-färdigheter som är nyttigare än 3 timmar TikTok",
-  "lv": "10/10 prasmes, kas noderīgākas par 3 stundām TikTok"
+  "lv": "10/10 prasmes, kas noderīgākas par 3 stundām TikTok",
+  "fi": "10/10-taidot, hyödyllisempiä kuin 3 tuntia TikTokia"
  },
  "legendes": {
   "fr": "Compétences 10/10 plus utiles que 3 heures de TikTok #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -40,13 +41,14 @@
   "sk": "Zručnosti 10/10 užitočnejšie ako 3 hodiny TikToku #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "hr": "Vještine 10/10 korisnije od 3 sata TikToka #učinatiktoku #osobnirazvoj #vještine",
   "sv": "10/10-färdigheter som är nyttigare än 3 timmar TikTok #lärdigpåtiktok #självutveckling #färdigheter",
-  "lv": "10/10 prasmes, kas noderīgākas par 3 stundām TikTok #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "10/10 prasmes, kas noderīgākas par 3 stundām TikTok #mācītiestiktokā #pašattīstība #prasmes",
+  "fi": "10/10-taidot, hyödyllisempiä kuin 3 tuntia TikTokia #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - m - m",
   "url": "https://www.tiktok.com/music/original-sound-m-7638549822647159565"
  },
- "notes": "Déclinaison G2 de sg-023 (27/11) : même promesse (apprendre au lieu de scroller), autres mots (« Compétences 10/10 plus utiles que 3 heures de TikTok »), couverture neuve dans son style, musique de sg-023 ; 5 autres compétences rapides (nouer ses lacets en 2 secondes, pancakes, s'étirer le matin, bouturer une plante, œufs brouillés), vraies vidéos natives dans les 18 langues ; Sophia en étape 4, cta A « SCROLLER / UTILE ».",
+ "notes": "Déclinaison G2 de sg-023 (27/11) : même promesse (apprendre au lieu de scroller), autres mots (« Compétences 10/10 plus utiles que 3 heures de TikTok »), couverture neuve dans son style, musique de sg-023 ; 5 autres compétences rapides (nouer ses lacets en 2 secondes, pancakes, s'étirer le matin, bouturer une plante, œufs brouillés), vraies vidéos natives dans les 18 langues ; Sophia en étape 4, cta A « SCROLLER / UTILE ». fi (04/12) : lacets « en 2 secondes » devient « SOLMI NAUHAT KESTÄVÄSTI » (nœud qui ne se défait pas, Minna Kontro), faute de tuto finnois du nœud éclair ; étirements avec Reino Holopainen (miniature habillée).",
  "slides": [
   {
    "type": "couverture",
@@ -441,6 +443,28 @@
      },
      {
       "t": "TIKTOK",
+      "cap": 188,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 138
+     },
+     {
+      "t": "HYÖDYLLISEMPIÄ",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "KUIN 3 TUNTIA",
+      "cap": 149
+     },
+     {
+      "t": "TIKTOKIA",
       "cap": 188,
       "couleur": "brun"
      }
@@ -862,6 +886,29 @@
     "sous": [
      "5 min, lai iemācītos"
     ]
+   },
+   "fi": {
+    "titre": [
+     "SOLMI NAUHAT",
+     [
+      {
+       "t": "KESTÄVÄSTI",
+       "couleur": "#2f7fb8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6syWH9-AXp8",
+     "titre": "Kengännauhojen sitominen niin että ne eivät aukea.",
+     "chaine": "Siivoushullun päiväkirja / Minna Kontro",
+     "vues": "11 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "0:41",
+     "avatar": "https://yt3.ggpht.com/kfc1z_d7_z6zausb8-8EFhMEhRh3tSwEvV3fsEbDK7R_pvfYE61yx6h5R1JOQP3ck9-m3QuNDQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min opetteluun"
+    ]
    }
   },
   {
@@ -1278,6 +1325,29 @@
     },
     "sous": [
      "30 min, lai iemācītos"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "PANNUKAKKUJA",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "a416mnskxkM",
+     "titre": "Kokkaillaan Amerikkalaiset Pannukakut!",
+     "chaine": "MrTuomo",
+     "vues": "83 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "11:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nF1gWInUIe4pj_xTA1C0tFrrWyXb6rYmStLi86l4Stbg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
     ]
    }
   },
@@ -1696,6 +1766,29 @@
     "sous": [
      "10 min dienā"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "VENYTTELE",
+       "couleur": "#3c8d3a"
+      }
+     ],
+     "AAMULLA"
+    ],
+    "video": {
+     "id": "rDrMWohVkwc",
+     "titre": "Herättävä aamujumppa (10 min)",
+     "chaine": "Reino Holopainen",
+     "vues": "21 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "10:24",
+     "avatar": "https://yt3.ggpht.com/uDSk0xwtIrHIrCsXIEvkKrrwUrzRTpsBNUPJpZFB1QElZi-5xrkiXs6MnbKgPEWtmyM7Jtw9=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min päivässä"
+    ]
    }
   },
   {
@@ -2077,6 +2170,27 @@
     },
     "sous": [
      "5 min dienā"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SELAA",
+     [
+      {
+       "t": "HYÖDYLLISESTI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -2495,6 +2609,29 @@
     "sous": [
      "1 stunda, lai iemācītos"
     ]
+   },
+   "fi": {
+    "titre": [
+     "LISÄÄ KASVEJA",
+     [
+      {
+       "t": "PISTOKKAISTA",
+       "couleur": "#8a5bb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VM72hQUFBow",
+     "titre": "Pistokkaan ottaminen",
+     "chaine": "Huonekasviseura",
+     "vues": "10 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/jWGh2JRbdssY1Jhqtix6eQwhdR-cTke1K2PsSxv3IYYzE2jpnwqCzzeJqWTZwEzcY1GtViDcVQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -2911,6 +3048,29 @@
     },
     "sous": [
      "10 min, lai iemācītos"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ONNISTU",
+     [
+      {
+       "t": "MUNAKOKKELISSA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-Dp18PMijfo",
+     "titre": "Täydellinen munakokkeli | Näin onnistut | K-Ruoka",
+     "chaine": "K-Ruoka",
+     "vues": "883 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "0:52",
+     "avatar": "https://yt3.ggpht.com/N5IuojoNYlNSpwPyr_ndBFe3dFA43ulmrnOo4buZOnG7asuVc0DJjUdf-66CA8fQvXQ5fg4j=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min opetteluun"
     ]
    }
   }

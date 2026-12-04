@@ -1,0 +1,187 @@
+{
+ "id": "dr-091",
+ "format": "liste",
+ "titre": {
+  "en": "5 animals way more intelligent than people realise",
+  "de": "5 tiere, die viel intelligenter sind, als man denkt",
+  "nl": "5 dieren die veel intelligenter zijn dan je beseft",
+  "sr": "5 životinja koje su mnogo pametnije nego što misliš"
+ },
+ "legendes": {
+  "en": "#animals #science #facts #smarttok",
+  "de": "#tiere #wissenschaft #wissen #fakten",
+  "nl": "#dieren #wetenschap #weetjes #kennis",
+  "sr": "#životinje #nauka #zanimljivosti #znanje"
+ },
+ "musique": {
+  "titre": "original sound - ale",
+  "url": "https://www.tiktok.com/music/original-sound-7644418890860202765"
+ },
+ "notes": "Déclinaison G2 de dr-067 (3/3 ; passage de 3,8 k) : accroche reformulée (« way more intelligent than people realise »), autres animaux. Faits : Prior et al. 2008 (pies et miroir) ; Steele et al. 2008 (écureuils, faux enfouissements) ; Mejdell et al. 2016 (chevaux, symboles) ; Slobodchikoff (chiens de prairie, couleur des vêtements) ; Nawroth et al. 2016 (chèvres). Angle de placement « OTHERWISE » appliqué dans le cadre de l'AGENT.md : la recommandation simple est le texte de l'item Sophia (3e sur 6, pas la dernière slide). Images Seedream. En (source, plus livrée), de, nl, sr ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 animals way more intelligent than people realise",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(science backed)"
+   },
+   "de": {
+    "titre": "5 tiere, die viel intelligenter sind, als man denkt",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(wissenschaftlich belegt)"
+   },
+   "nl": {
+    "titre": "5 dieren die veel intelligenter zijn dan je beseft",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(wetenschappelijk onderbouwd)"
+   },
+   "sr": {
+    "titre": "5 životinja koje su mnogo pametnije nego što misliš",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(naučno dokazano)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Magpies",
+    "texte": "in 2008 european magpies became the first non-mammals shown to pass the mirror test: they tried to remove a sticker they could only see in a mirror",
+    "image": "images/pie-miroir.jpg"
+   },
+   "de": {
+    "titre": "Elstern",
+    "texte": "2008 bestanden elstern als erste nicht-säugetiere den spiegeltest: sie versuchten einen aufkleber zu entfernen, den sie nur im spiegel sehen konnten",
+    "image": "images/pie-miroir.jpg"
+   },
+   "nl": {
+    "titre": "Eksters",
+    "texte": "in 2008 waren eksters de eerste niet-zoogdieren die de spiegeltest haalden: ze probeerden een sticker weg te halen die ze alleen in de spiegel zagen",
+    "image": "images/pie-miroir.jpg"
+   },
+   "sr": {
+    "titre": "Svrake",
+    "texte": "2008. svrake su postale prve životinje koje nisu sisari a prošle su test ogledala: pokušavale su da skinu nalepnicu koju su mogle da vide samo u ogledalu",
+    "image": "images/pie-miroir.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Squirrels",
+    "texte": "grey squirrels sometimes only pretend to bury a nut when they know they're being watched, then hide it somewhere else",
+    "image": "images/ecureuil.jpg"
+   },
+   "de": {
+    "titre": "Eichhörnchen",
+    "texte": "grauhörnchen tun manchmal nur so, als würden sie eine nuss vergraben, wenn sie beobachtet werden, und verstecken sie dann woanders",
+    "image": "images/ecureuil.jpg"
+   },
+   "nl": {
+    "titre": "Eekhoorns",
+    "texte": "grijze eekhoorns doen soms alsof ze een noot begraven als ze weten dat ze bekeken worden, en verstoppen hem dan ergens anders",
+    "image": "images/ecureuil.jpg"
+   },
+   "sr": {
+    "titre": "Veverice",
+    "texte": "sive veverice se ponekad samo prave da zakopavaju orah kad znaju da ih neko gleda, pa ga sakriju negde drugde",
+    "image": "images/ecureuil.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "if you want to know more things like this, i recommend the sophia app: short courses written by real university professors",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "wenn du mehr solche dinge wissen willst, empfehle ich die app sophia: kurze kurse, geschrieben von echten uniprofessoren",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "als je meer van dit soort dingen wilt weten, raad ik de app sophia aan: korte cursussen, geschreven door echte universiteitsprofessoren",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ako želiš da znaš više ovakvih stvari, preporučujem aplikaciju sophia: kratki kursevi koje su napisali pravi univerzitetski profesori",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Horses",
+    "texte": "in a 2016 study, horses learned to touch symbols on a board to say whether they wanted their blanket on or off, and their choices matched the weather",
+    "image": "images/cheval-couverture.jpg"
+   },
+   "de": {
+    "titre": "Pferde",
+    "texte": "in einer studie von 2016 lernten pferde, symbole auf einer tafel zu berühren, um zu zeigen, ob sie eine decke an oder aus haben wollten, und ihre wahl passte zum wetter",
+    "image": "images/cheval-couverture.jpg"
+   },
+   "nl": {
+    "titre": "Paarden",
+    "texte": "in een studie uit 2016 leerden paarden symbolen op een bord aan te raken om te laten weten of ze een deken aan of uit wilden, en hun keuze klopte met het weer",
+    "image": "images/cheval-couverture.jpg"
+   },
+   "sr": {
+    "titre": "Konji",
+    "texte": "u studiji iz 2016. konji su naučili da dodirnu simbole na tabli da bi pokazali da li žele ćebe ili ne, i njihov izbor se slagao s vremenom",
+    "image": "images/cheval-couverture.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Prairie dogs",
+    "texte": "their alarm calls change depending on the predator, and even on the colour of a human's shirt",
+    "image": "images/chien-prairie.jpg"
+   },
+   "de": {
+    "titre": "Präriehunde",
+    "texte": "ihre warnrufe ändern sich je nach raubtier und sogar je nach farbe des t-shirts eines menschen",
+    "image": "images/chien-prairie.jpg"
+   },
+   "nl": {
+    "titre": "Prairiehonden",
+    "texte": "hun alarmroepen veranderen per roofdier, en zelfs met de kleur van het shirt van een mens",
+    "image": "images/chien-prairie.jpg"
+   },
+   "sr": {
+    "titre": "Prerijski psi",
+    "texte": "njihovi pozivi upozorenja menjaju se u zavisnosti od grabljivca, pa čak i od boje majice čoveka",
+    "image": "images/chien-prairie.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Goats",
+    "texte": "faced with a box they couldn't open, goats in a 2016 study looked at the nearest human for help, the way dogs do",
+    "image": "images/chevre.jpg"
+   },
+   "de": {
+    "titre": "Ziegen",
+    "texte": "vor einer box, die sie nicht öffnen konnten, schauten ziegen in einer studie von 2016 den nächsten menschen hilfesuchend an, so wie hunde",
+    "image": "images/chevre.jpg"
+   },
+   "nl": {
+    "titre": "Geiten",
+    "texte": "voor een doos die ze niet open kregen, keken geiten in een studie uit 2016 naar de dichtstbijzijnde mens voor hulp, net als honden",
+    "image": "images/chevre.jpg"
+   },
+   "sr": {
+    "titre": "Koze",
+    "texte": "pred kutijom koju nisu mogle da otvore, koze su u studiji iz 2016. pogledale najbližeg čoveka tražeći pomoć, kao psi",
+    "image": "images/chevre.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c07521fe-fe7e-4087-bf10-c874c9d5fc51"
+}

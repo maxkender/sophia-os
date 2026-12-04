@@ -16,13 +16,14 @@ import { LienConversation } from "@/features/upwork/LienConversation";
 import { cn } from "@/lib/utils";
 import { BadgeProblemesPosteur, useResumeProblemes } from "@/features/problemes/BadgeProblemesPosteur";
 import type { ResumeProblemes } from "@/features/problemes/api";
-import { plateformeDe, useIdsRuul } from "@/features/ruul/canal";
+import { duHub, plateformeDe, useIdsMellow, useIdsRuul } from "@/features/ruul/canal";
 
 import { ContexteJeudi } from "./ContexteJeudi";
 import { lireContexte } from "./contexte";
 import { FicheSamedi } from "./FicheSamedi";
 import { lireEtatsHandle, marquerKillSamedi, phraseStatut } from "./handlesEtat";
 import { LigneHandle } from "./LigneHandle";
+import { LigneMellow, lireDecisionsMellow } from "./LigneMellow";
 import { BadgePlateforme, LigneRuul } from "./LigneRuul";
 import { BadgesPosteur, StatutCompte } from "./LigneStatut";
 import { lundiDeLaSemaine } from "./logique";
@@ -50,7 +51,7 @@ import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetes
 
 const CHOIX: readonly ChoixJeudi[] = ["nudge", "recreate", "kill_samedi", "rien"];
 
-type FiltrePlateforme = "" | "ruul" | "upwork";
+type FiltrePlateforme = "" | "ruul" | "mellow" | "upwork";
 
 /**
  * 19/11 (Max) : pour un posteur Ruul, une relance qui n'a pas pu partir parce qu'un canal est en pause (DM Slack) n'est
@@ -100,8 +101,13 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
   const [tri, setTri] = React.useState<Tri>("posts_asc");
   const [bilan, setBilan] = React.useState<string | null>(null);
   // 19/11 (Max) : la plateforme de chaque posteur (Ruul : contrat Hub, pas de contrat Upwork).
+  // 03/12 (Max) : Mellow (hors US) est aussi un posteur du Hub : même circuit que Ruul (email + bandeau, jamais de
+  // contrat Upwork), avec ses pastilles Mellow. Ruul ne concerne plus que les posteurs US.
   const idsRuul = useIdsRuul();
-  const estRuul = React.useCallback((c: CompteSemaine) => plateformeDe(idsRuul, c.poster_id) === "ruul", [idsRuul]);
+  const idsMellow = useIdsMellow();
+  const plateformeC = React.useCallback((c: CompteSemaine) => plateformeDe(idsRuul, c.poster_id, idsMellow), [idsRuul, idsMellow]);
+  /** Posteur du Hub (Ruul ou Mellow). */
+  const estRuul = React.useCallback((c: CompteSemaine) => duHub(plateformeC(c)), [plateformeC]);
   const [plateforme, setPlateforme] = React.useState<FiltrePlateforme>("");
 
   // Correction du prompt 12 : le jeudi, seulement la nouvelle cohorte (1re semaine de posts).
@@ -125,6 +131,13 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
     queryFn: () => lireDecisionsRuul(posteursRuul),
     enabled: posteursRuul.length > 0,
   });
+  // 03/12 : les étapes Mellow (mellow_posteurs) et le contexte des posteurs Mellow de la liste.
+  const posteursMellow = React.useMemo(() => posteursListe.filter((p) => idsMellow.has(p)), [posteursListe, idsMellow]);
+  const mellow = useQuery({
+    queryKey: ["decisions-mellow", posteursMellow],
+    queryFn: () => lireDecisionsMellow(posteursMellow),
+    enabled: posteursMellow.length > 0,
+  });
   const ev = (c: CompteSemaine) => evals.get(c.compte_id)!;
   // 0531 : Recréer décidé dans Problèmes (pré-coché) ; un Kill samedi prévu grise la ligne.
   const brouillons = useQuery({ queryKey: ["jeudi-brouillons", lundi], queryFn: () => lireBrouillonsJeudi(lundi) });
@@ -144,7 +157,7 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
   const nudgesUpwork = nudges.filter((c) => !estRuul(c));
   const recreatesRuul = recreates.filter(estRuul).length;
   const recreatesUpwork = recreates.length - recreatesRuul;
-  const parPlateforme = plateforme ? liste.filter((c) => (plateforme === "ruul") === estRuul(c)) : liste;
+  const parPlateforme = plateforme ? liste.filter((c) => plateformeC(c) === plateforme) : liste;
   const visibles = trierComptes(filtrerComptes(parPlateforme, filtres), tri).sort((a, b) => ordreStatut(ev(a), ev(b)));
   // « À traiter » d'abord ; les comptes sans problème regroupés en bas, fermés.
   const principaux = visibles.filter((c) => ev(c).statut === "rouge" || ev(c).statut === "orange");
@@ -187,7 +200,7 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
     onSuccess: (r) => {
       void qc.invalidateQueries({ queryKey: ["rituels-faits"] });
       setChoix({});
-      setBilan(t("autoOnglets.decisions.liste.jeudi.bilan", r) + (r.ruulEnvoyes ? ` · Ruul : ${r.ruulEnvoyes} nudge(s) par email + bandeau` : "")
+      setBilan(t("autoOnglets.decisions.liste.jeudi.bilan", r) + (r.ruulEnvoyes ? ` · Mellow + Ruul : ${r.ruulEnvoyes} nudge(s) par email + bandeau` : "")
         + (r.erreurs.length ? ` · ${r.erreurs.join(" · ")}` : ""));
       void qc.invalidateQueries({ queryKey: ["decisions-ruul"] });
       void qc.invalidateQueries({ queryKey: ["semaine-comptes"] });
@@ -234,13 +247,15 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
                   </TCell>
                   <TCell className={TD}>
                     <div className="flex items-center gap-1.5">
-                      <BadgePlateforme ruul={estRuul(c)} />
+                      <BadgePlateforme plateforme={plateformeC(c)} />
                       <CelluleCompte c={c} />
                     </div>
                     <BadgesPosteur e={ev(c)} x={estRuul(c) ? (extras.data?.get(c.compte_id) ? { ...extras.data.get(c.compte_id)!, sans_contrat: false } : undefined) : extras.data?.get(c.compte_id)} />
                     {/* Ruul : « Ask for @ » seulement si le @ manque vraiment. */}
                     {(!estRuul(c) || !c.handle) && <LigneHandle compteId={c.compte_id} e={etats.data?.get(c.compte_id)} admin={admin} />}
-                    {estRuul(c) ? (
+                    {plateformeC(c) === "mellow" ? (
+                      <LigneMellow i={mellow.data?.get(c.poster_id)} maintenant={maintenant} />
+                    ) : estRuul(c) ? (
                       <LigneRuul i={ruul.data?.get(c.poster_id)} maintenant={maintenant} />
                     ) : (
                       <>
@@ -303,7 +318,8 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
             data-testid="filtre-plateforme"
           >
             <option value="">Plateforme : toutes</option>
-            <option value="ruul">Plateforme : Ruul</option>
+            <option value="mellow">Plateforme : Mellow</option>
+            <option value="ruul">Plateforme : Ruul (US)</option>
             <option value="upwork">Plateforme : Upwork</option>
           </select>
           <div className="min-w-0 flex-1">
@@ -345,14 +361,14 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
         )}
         <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t bg-background py-3">
           <Badge variant="info" data-testid="compteur-upwork">Upwork : {nudgesUpwork.length} nudge{nudgesUpwork.length > 1 ? "s" : ""} · {recreatesUpwork} recreate{recreatesUpwork > 1 ? "s" : ""}</Badge>
-          <Badge variant="info" data-testid="compteur-ruul">Ruul : {nudgesRuul.length} nudge{nudgesRuul.length > 1 ? "s" : ""} (email + bandeau) · {recreatesRuul} recreate{recreatesRuul > 1 ? "s" : ""}</Badge>
+          <Badge variant="info" data-testid="compteur-ruul">Mellow + Ruul : {nudgesRuul.length} nudge{nudgesRuul.length > 1 ? "s" : ""} (email + bandeau) · {recreatesRuul} recreate{recreatesRuul > 1 ? "s" : ""}</Badge>
           {admin && (
             <Button
               data-action="envoyer-jeudi"
               loading={envoyer.isPending}
               disabled={nudges.length + recreates.length === 0}
               onClick={() => {
-                if (window.confirm(`${t("autoOnglets.decisions.liste.jeudi.confirm", { nudges: nudgesUpwork.length, recreates: recreatesUpwork })}\n\nRuul : ${nudgesRuul.length} nudge(s) par email + bandeau (pas de DM Slack), ${recreatesRuul} recreate(s).`)) envoyer.mutate();
+                if (window.confirm(`${t("autoOnglets.decisions.liste.jeudi.confirm", { nudges: nudgesUpwork.length, recreates: recreatesUpwork })}\n\nMellow + Ruul : ${nudgesRuul.length} nudge(s) par email + bandeau (pas de DM Slack), ${recreatesRuul} recreate(s).`)) envoyer.mutate();
               }}
             >
               {t("autoOnglets.decisions.liste.jeudi.envoyer")}

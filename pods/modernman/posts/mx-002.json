@@ -1,0 +1,1717 @@
+{
+ "id": "mx-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+  "vues": 193400,
+  "publie_le": "2026-09-20",
+  "accroche": "WHATS ACTUALLY CAUSING YOUR ACNE BY LOCATION (Face maps you see online are mostly wrong)"
+ },
+ "papier": "images/source/7687668572247674134/papier.jpg",
+ "titre": {
+  "en": "What's actually causing your acne, by location",
+  "hu": "Mi okozza valójában a pattanásaidat, arcterületenként",
+  "sr": "Šta zapravo izaziva tvoje akne, po zonama lica",
+  "it": "Cosa causa davvero la tua acne, zona per zona",
+  "pt-BR": "O que realmente causa sua acne, em cada zona do rosto",
+  "tr": "Sivilcelerine gerçekte ne sebep oluyor, bölge bölge",
+  "de": "Was deine Akne wirklich auslöst, Zone für Zone"
+ },
+ "legendes": {
+  "en": "Face maps online are mostly wrong 🧴 #acne #skincare #menskincare #glowup #selfimprovement",
+  "hu": "Az online arctérképek nagyrészt tévesek 🧴 #pattanas #borapolas #ferfibor #glowup #onfejlesztes",
+  "sr": "Mape lica sa interneta su uglavnom pogrešne 🧴 #akne #negakoze #muskanega #glowup #samorazvoj",
+  "it": "Le mappe del viso online sono quasi tutte sbagliate 🧴 #acne #skincare #skincareuomo #glowup #crescitapersonale",
+  "pt-BR": "Os mapas do rosto da internet estão quase todos errados 🧴 #acne #skincare #skincaremasculino #glowup #autocuidado",
+  "tr": "İnternetteki yüz haritaları çoğunlukla yanlış 🧴 #sivilce #ciltbakımı #erkekciltbakımı #glowup #kişiselgelişim",
+  "de": "Gesichtskarten aus dem Netz liegen meist falsch 🧴 #akne #hautpflege #männerpflege #glowup #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "Pulsewidth",
+  "url": "https://www.tiktok.com/music/pulsewidth-6709395676733638658"
+ },
+ "notes": "Son post du 20/09 (193,4 k vues), 6 slides : couverture, FOREHEAD, CHEEKS, CHIN & JAW, NOSE & T-ZONE, fin. Il n'a pas de slide d'appli : le point Calyra est AJOUTÉ en 6e (avant sa fin), sur son papier recomposé, dans le gabarit de ses slides de zones (« YOUR PLATE », la vraie capture de l'appli au centre à la place de ses photos, SANS logo ni nom de l'appli, puis ses trois paragraphes : phrase noire, paragraphe rouge, « Fix » vert). Son « SAVE THIS AND START TODAY! » passe de sa slide 5 à la slide Calyra ; sa slide 5 reçoit à la place un pied « slide to see… » et sa flèche reprise de sa slide 4. Ses textes effacés au papier (npm run papier) ; « THEMODERNMAN » et ses @ effacés (le @ de la couverture déborde sur la photo : masque). Conseils rendus prudents : « la seule zone avec un vrai appui clinique » et « densité des récepteurs aux androgènes » deviennent « la zone la plus liée aux hormones » ; « exactement » retiré ; « Stress et manque de sommeil apparaissent ici en premier » devient « peuvent l'aggraver ». Ses photos : aucune marque lisible.",
+ "images": {
+  "images/source/7687668572247674134/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+   "slide": 1
+  },
+  "images/source/7687668572247674134/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+   "slide": 2
+  },
+  "images/source/7687668572247674134/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+   "slide": 3
+  },
+  "images/source/7687668572247674134/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+   "slide": 4
+  },
+  "images/source/7687668572247674134/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+   "slide": 5
+  },
+  "images/source/7687668572247674134/6.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+   "slide": 6
+  },
+  "images/source/7687668572247674134/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7687668572247674134",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7687668572247674134/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      65,
+      278,
+      950,
+      430
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      112,
+      748,
+      856,
+      115
+     ]
+    },
+    {
+     "id": "e_wm",
+     "type": "efface",
+     "box": [
+      28,
+      1618,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      55,
+      282,
+      970,
+      420
+     ],
+     "taille": 141,
+     "espace": 0.035,
+     "pas": 1.12,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      100,
+      752,
+      880,
+      110
+     ],
+     "taille": 44,
+     "espace": 0.1,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    }
+   ],
+   "en": {
+    "t": "WHAT'S ACTUALLY\nCAUSING YOUR *ACNE*\nBY LOCATION",
+    "s": "(Face maps you see online are\nmostly wrong)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MI OKOZZA VALÓJÁBAN\nA *PATTANÁSAIDAT*\nHELY SZERINT",
+    "s": "(Az online arctérképek\nnagyrészt tévesek)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠTA ZAPRAVO\nIZAZIVA TVOJE *AKNE*\nPO ZONAMA LICA",
+    "s": "(Mape lica sa interneta\nuglavnom su pogrešne)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COSA CAUSA DAVVERO\nLA TUA *ACNE*\nZONA PER ZONA",
+    "s": "(Le mappe del viso online\nsono quasi tutte sbagliate)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O QUE REALMENTE\nCAUSA SUA *ACNE*\nEM CADA ZONA",
+    "s": "(Os mapas do rosto da internet\nestão quase todos errados)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*SİVİLCELERİNE*\nGERÇEKTE NE SEBEP OLUYOR?\nBÖLGE BÖLGE",
+    "s": "(İnternetteki yüz haritaları\nçoğunlukla yanlış)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WAS DEINE *AKNE*\nWIRKLICH AUSLÖST –\nZONE FÜR ZONE",
+    "s": "(Gesichtskarten aus dem Netz\nliegen meist falsch)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7687668572247674134/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      275,
+      280,
+      530,
+      118
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      80,
+      960,
+      920,
+      355
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      92,
+      1362,
+      900,
+      180
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      130,
+      1598,
+      655,
+      115
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "box": [
+      90,
+      286,
+      900,
+      115
+     ],
+     "type": "titre",
+     "taille": 156,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "p",
+     "box": [
+      78,
+      968,
+      924,
+      350
+     ],
+     "lignes": 6,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "x",
+     "box": [
+      88,
+      1370,
+      904,
+      175
+     ],
+     "lignes": 3,
+     "accent": "vert",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      120,
+      1606,
+      675,
+      110
+     ],
+     "taille": 44.5,
+     "espace": 0.06,
+     "pas": 1.4,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "FOREHEAD",
+    "p": "Not digestion or liver, despite the claims. It's usually *oil*, *sweat*, *hair products* or wearing *hats* a lot. *Stress* and *poor sleep* can make it worse",
+    "x": "*Fix*: switch to a lighter, *non-comedogenic* hair product and wash it off properly",
+    "f": "SLIDE TO SEE WHAT CAUSES\nCHEEK ACNE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "HOMLOK",
+    "p": "Nem az emésztés vagy a máj, bármit is mondanak. Általában a *faggyú*, az *izzadság*, a *hajtermékek* vagy a gyakori *sapkaviselés*. A *stressz* és a *kevés alvás* ronthat rajta",
+    "x": "*Megoldás*: válts könnyebb, *nem komedogén* hajtermékre, és mosd le alaposan",
+    "f": "LAPOZZ, MI OKOZZA\nA PATTANÁST AZ ORCÁN",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ČELO",
+    "p": "Nije varenje ni jetra, šta god da tvrde. Obično su to *masnoća*, *znoj*, *proizvodi za kosu* ili često nošenje *kape*. *Stres* i *loš san* mogu da pogoršaju stanje",
+    "x": "*Rešenje*: pređi na lakši, *nekomedogeni* proizvod za kosu i dobro ga ispiraj",
+    "f": "PREVUCI DA VIDIŠ ŠTA IZAZIVA\nAKNE NA OBRAZIMA",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "FRONTE",
+    "p": "Non è digestione né fegato, checché se ne dica. Di solito sono *sebo*, *sudore*, *prodotti per capelli* o il *cappello* portato spesso. *Stress* e *poco sonno* possono peggiorarla",
+    "x": "*Soluzione*: un prodotto per capelli più leggero e *non comedogenico*, sciacquato bene",
+    "f": "SCORRI PER VEDERE COSA CAUSA\nL'ACNE SULLE GUANCE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "TESTA",
+    "p": "Não é digestão nem fígado, apesar do que dizem. Normalmente é *oleosidade*, *suor*, *produtos de cabelo* ou usar *boné* com frequência. *Estresse* e *sono ruim* podem piorar",
+    "x": "*Solução*: troque por um produto de cabelo mais leve e *não comedogênico* e enxágue bem",
+    "f": "ARRASTE PARA VER O QUE CAUSA\nACNE NAS BOCHECHAS",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ALIN",
+    "p": "Sindirim ya da karaciğer değil, ne derlerse desinler. Genelde *yağ*, *ter*, *saç ürünleri* ya da sık *şapka* takmak. *Stres* ve *kötü uyku* durumu kötüleştirebilir",
+    "x": "*Çözüm*: daha hafif, *komedojenik olmayan* bir saç ürününe geç ve iyice durula",
+    "f": "YANAKTAKİ SİVİLCELERİN\nNEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "STIRN",
+    "p": "Nicht Verdauung oder Leber, egal was behauptet wird. Meist sind es *Talg*, *Schweiß*, *Haarprodukte* oder häufiges *Cap-Tragen*. *Stress* und *schlechter Schlaf* können es verschlimmern",
+    "x": "*Lösung*: ein leichteres, *nicht komedogenes* Haarprodukt, gründlich ausgewaschen",
+    "f": "WISCH WEITER: WAS AKNE\nAN DEN WANGEN AUSLÖST",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7687668572247674134/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      335,
+      280,
+      410,
+      118
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      82,
+      955,
+      915,
+      118
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      92,
+      1130,
+      895,
+      185
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      92,
+      1352,
+      895,
+      185
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      150,
+      1588,
+      655,
+      118
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "box": [
+      90,
+      286,
+      900,
+      115
+     ],
+     "type": "titre",
+     "taille": 156,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l",
+     "box": [
+      80,
+      962,
+      920,
+      115
+     ],
+     "lignes": 2,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "p",
+     "box": [
+      90,
+      1138,
+      900,
+      180
+     ],
+     "lignes": 3,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "x",
+     "box": [
+      90,
+      1360,
+      900,
+      180
+     ],
+     "lignes": 3,
+     "accent": "vert",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      140,
+      1596,
+      675,
+      110
+     ],
+     "taille": 44.5,
+     "espace": 0.06,
+     "pas": 1.4,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "CHEEKS",
+    "l": "Not lungs — this zone is mostly about *contact*",
+    "p": "*Phones*, *pillowcases* and *dirty hands* transfer oil and bacteria straight onto the skin",
+    "x": "*Fix*: use speakerphone, change your *pillowcase* weekly and stop resting your face on your hand",
+    "f": "SLIDE TO SEE WHAT CAUSES\nJAW ACNE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ORCÁK",
+    "l": "Nem a tüdő: ez a zóna főleg az *érintésről* szól",
+    "p": "A *telefon*, a *párnahuzat* és a *koszos kéz* faggyút és baktériumot visz egyenesen a bőrre",
+    "x": "*Megoldás*: telefonálj kihangosítva, cseréld a *párnahuzatot* hetente, és ne támaszd az arcod a kezedre",
+    "f": "LAPOZZ, MI OKOZZA\nA PATTANÁST AZ ÁLLON",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "OBRAZI",
+    "l": "Nisu pluća: ova zona je uglavnom stvar *dodira*",
+    "p": "*Telefon*, *jastučnica* i *prljave ruke* prenose masnoću i bakterije pravo na kožu",
+    "x": "*Rešenje*: pričaj preko spikerfona, menjaj *jastučnicu* svake nedelje i ne naslanjaj lice na ruku",
+    "f": "PREVUCI DA VIDIŠ ŠTA IZAZIVA\nAKNE NA VILICI",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "GUANCE",
+    "l": "Non i polmoni: questa zona è soprattutto *contatto*",
+    "p": "*Telefono*, *federa* e *mani sporche* portano sebo e batteri dritti sulla pelle",
+    "x": "*Soluzione*: usa il vivavoce, cambia la *federa* ogni settimana e non appoggiare il viso sulla mano",
+    "f": "SCORRI PER VEDERE COSA CAUSA\nL'ACNE SULLA MASCELLA",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "BOCHECHAS",
+    "l": "Não é o pulmão: essa zona é quase sempre *contato*",
+    "p": "*Celular*, *fronha* e *mãos sujas* levam oleosidade e bactérias direto para a pele",
+    "x": "*Solução*: use o viva-voz, troque a *fronha* toda semana e pare de apoiar o rosto na mão",
+    "f": "ARRASTE PARA VER O QUE CAUSA\nACNE NA MANDÍBULA",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YANAKLAR",
+    "l": "Akciğer değil: bu bölge çoğunlukla *temasla* ilgili",
+    "p": "*Telefon*, *yastık kılıfı* ve *kirli eller* yağı ve bakterileri doğrudan cilde taşır",
+    "x": "*Çözüm*: hoparlörle konuş, *yastık kılıfını* her hafta değiştir ve yüzünü eline yaslama",
+    "f": "ÇENEDEKİ SİVİLCELERİN\nNEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WANGEN",
+    "l": "Nicht die Lunge: Hier geht es meist um *Kontakt*",
+    "p": "*Handy*, *Kissenbezug* und *schmutzige Hände* bringen Talg und Bakterien direkt auf die Haut",
+    "x": "*Lösung*: Lautsprecher nutzen, *Kissenbezug* wöchentlich wechseln, Kinn nicht aufstützen",
+    "f": "WISCH WEITER: WAS AKNE\nAM KIEFER AUSLÖST",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7687668572247674134/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      225,
+      280,
+      595,
+      118
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      92,
+      918,
+      895,
+      120
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      78,
+      1093,
+      925,
+      240
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      90,
+      1352,
+      900,
+      240
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      128,
+      1622,
+      660,
+      118
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "box": [
+      90,
+      286,
+      900,
+      115
+     ],
+     "type": "titre",
+     "taille": 156,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l",
+     "box": [
+      90,
+      926,
+      900,
+      115
+     ],
+     "lignes": 2,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "p",
+     "box": [
+      76,
+      1102,
+      928,
+      235
+     ],
+     "lignes": 4,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "x",
+     "box": [
+      88,
+      1362,
+      904,
+      235
+     ],
+     "lignes": 4,
+     "accent": "vert",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      120,
+      1632,
+      675,
+      110
+     ],
+     "taille": 44.5,
+     "espace": 0.06,
+     "pas": 1.4,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "CHIN & JAW",
+    "l": "The zone most linked to hormones",
+    "p": "*Hormone shifts* push extra oil here, so breakouts along the jaw are often *hormonal*",
+    "x": "*Fix*: *niacinamide*, a gentle *benzoyl peroxide* or *salicylic acid*, and check your sleep and stress levels",
+    "f": "SLIDE TO SEE WHAT CAUSES\nT-ZONE ACNE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÁLL ÉS ÁLLKAPOCS",
+    "l": "A hormonokhoz leginkább kötődő zóna",
+    "p": "A *hormonváltozások* itt több faggyút termeltetnek, ezért az állkapocs menti pattanások gyakran *hormonálisak*",
+    "x": "*Megoldás*: *niacinamid*, kíméletes *benzoil-peroxid* vagy *szalicilsav*, és figyelj az alvásodra és a stresszre",
+    "f": "LAPOZZ, MI OKOZZA\nA PATTANÁST A T-ZÓNÁBAN",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "BRADA I VILICA",
+    "l": "Zona koja je najviše povezana s hormonima",
+    "p": "*Hormonske promene* ovde pojačavaju lučenje masnoće, pa su akne duž vilice često *hormonske*",
+    "x": "*Rešenje*: *niacinamid*, blagi *benzoil-peroksid* ili *salicilna kiselina*, i proveri san i nivo stresa",
+    "f": "PREVUCI DA VIDIŠ ŠTA IZAZIVA\nAKNE U T-ZONI",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "MENTO E MASCELLA",
+    "l": "La zona più legata agli ormoni",
+    "p": "Gli *sbalzi ormonali* qui aumentano il sebo, quindi i brufoli lungo la mascella sono spesso *ormonali*",
+    "x": "*Soluzione*: *niacinamide*, un *perossido di benzoile* delicato o *acido salicilico*, e controlla sonno e stress",
+    "f": "SCORRI PER VEDERE COSA CAUSA\nL'ACNE NELLA ZONA T",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "QUEIXO E MANDÍBULA",
+    "l": "A zona mais ligada aos hormônios",
+    "p": "*Oscilações hormonais* aumentam a oleosidade aqui, então as espinhas na mandíbula costumam ser *hormonais*",
+    "x": "*Solução*: *niacinamida*, um *peróxido de benzoíla* suave ou *ácido salicílico*, e cuide do sono e do estresse",
+    "f": "ARRASTE PARA VER O QUE CAUSA\nACNE NA ZONA T",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ÇENE VE ÇENE HATTI",
+    "l": "Hormonlarla en çok bağlantılı bölge",
+    "p": "*Hormon dalgalanmaları* burada yağ üretimini artırır, bu yüzden çene hattındaki sivilceler çoğu zaman *hormonaldir*",
+    "x": "*Çözüm*: *niasinamid*, hafif bir *benzoil peroksit* ya da *salisilik asit*; uykuna ve stres seviyene de bak",
+    "f": "T BÖLGESİNDEKİ SİVİLCELERİN\nNEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "KINN & KIEFER",
+    "l": "Die Zone, die am meisten mit Hormonen zu tun hat",
+    "p": "*Hormonschwankungen* treiben hier die Talgproduktion an, daher sind Pickel am Kiefer oft *hormonell*",
+    "x": "*Lösung*: *Niacinamid*, ein mildes *Benzoylperoxid* oder *Salicylsäure*, und achte auf Schlaf und Stress",
+    "f": "WISCH WEITER: WAS AKNE\nIN DER T-ZONE AUSLÖST",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7687668572247674134/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      150,
+      280,
+      775,
+      118
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      82,
+      962,
+      895,
+      60
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      68,
+      1078,
+      945,
+      240
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      98,
+      1332,
+      885,
+      295
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      192,
+      1655,
+      696,
+      56
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "box": [
+      90,
+      286,
+      900,
+      115
+     ],
+     "type": "titre",
+     "taille": 156,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "l",
+     "box": [
+      80,
+      968,
+      920,
+      60
+     ],
+     "lignes": 1,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "p",
+     "box": [
+      66,
+      1086,
+      948,
+      235
+     ],
+     "lignes": 4,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "x",
+     "box": [
+      96,
+      1340,
+      888,
+      235
+     ],
+     "lignes": 4,
+     "accent": "vert",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "fl",
+     "type": "piece",
+     "box": [
+      788,
+      1652,
+      182,
+      66
+     ],
+     "de": "images/source/7687668572247674134/4.jpg"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      120,
+      1632,
+      675,
+      110
+     ],
+     "taille": 44.5,
+     "espace": 0.06,
+     "pas": 1.4,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "NOSE & T-ZONE",
+    "l": "Not your heart — just anatomy",
+    "p": "This area has some of the *densest oil glands* and the largest pores on your whole face",
+    "x": "*Fix*: *salicylic acid* here. It's oil-soluble, so it gets into the clogged pores this zone makes",
+    "f": "SLIDE TO SEE WHAT YOUR\nPLATE HAS TO DO WITH IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ORR ÉS T-ZÓNA",
+    "l": "Nem a szíved: egyszerűen anatómia",
+    "p": "Itt a legsűrűbbek a *faggyúmirigyek*, és itt a legnagyobbak a pórusok az egész arcodon",
+    "x": "*Megoldás*: ide *szalicilsav*. Zsírban oldódik, így bejut a zónára jellemző eltömődött pórusokba",
+    "f": "LAPOZZ: MI KÖZE HOZZÁ\nA TÁNYÉRODNAK",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "NOS I T-ZONA",
+    "l": "Nije srce, već prosto anatomija",
+    "p": "Ovde su *žlezde lojnice* među najgušćima, a pore najveće na celom licu",
+    "x": "*Rešenje*: ovde *salicilna kiselina*. Rastvorljiva je u mastima, pa ulazi u zapušene pore ove zone",
+    "f": "PREVUCI: KAKVE VEZE\nIMA TVOJ TANJIR",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "NASO E ZONA T",
+    "l": "Non è il cuore: è solo anatomia",
+    "p": "Qui le *ghiandole sebacee* sono tra le più fitte e i pori tra i più grandi di tutto il viso",
+    "x": "*Soluzione*: qui *acido salicilico*. È liposolubile, quindi entra nei pori ostruiti tipici di questa zona",
+    "f": "SCORRI: COSA C'ENTRA\nIL TUO PIATTO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "NARIZ E ZONA T",
+    "l": "Não é o coração: é só anatomia",
+    "p": "Aqui ficam algumas das *glândulas sebáceas* mais concentradas e os maiores poros do rosto",
+    "x": "*Solução*: aqui, *ácido salicílico*. Ele é lipossolúvel, então entra nos poros entupidos dessa zona",
+    "f": "ARRASTE PARA VER O QUE\nO SEU PRATO TEM A VER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "BURUN VE T BÖLGESİ",
+    "l": "Kalbin değil, sadece anatomi",
+    "p": "Bu bölgede *yağ bezleri* yüzündeki en yoğun yerlerden biridir ve gözenekler en büyüktür",
+    "x": "*Çözüm*: burada *salisilik asit*. Yağda çözünür, bu yüzden bu bölgenin tıkalı gözeneklerine girer",
+    "f": "TABAĞININ ROLÜNÜ\nGÖRMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "NASE & T-ZONE",
+    "l": "Nicht dein Herz, nur Anatomie",
+    "p": "Hier sitzen einige der *dichtesten Talgdrüsen* und die größten Poren im ganzen Gesicht",
+    "x": "*Lösung*: hier *Salicylsäure*. Sie ist fettlöslich und dringt so in die verstopften Poren dieser Zone ein",
+    "f": "WISCH WEITER: WAS DEIN\nTELLER DAMIT ZU TUN HAT",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7687668572247674134/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "box": [
+      90,
+      286,
+      900,
+      115
+     ],
+     "type": "titre",
+     "taille": 156,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      320,
+      425,
+      440,
+      535
+     ],
+     "rotation": -2
+    },
+    {
+     "id": "l",
+     "box": [
+      70,
+      990,
+      940,
+      115
+     ],
+     "lignes": 2,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "p",
+     "box": [
+      80,
+      1112,
+      920,
+      175
+     ],
+     "lignes": 3,
+     "accent": "rouge",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "x",
+     "box": [
+      80,
+      1302,
+      920,
+      350
+     ],
+     "lignes": 6,
+     "accent": "vert",
+     "couleur": "noir",
+     "type": "sous",
+     "taille": 46,
+     "espace": 0.1,
+     "pas": 1.29,
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      120,
+      1682,
+      840,
+      50
+     ],
+     "taille": 44.5,
+     "espace": 0.06,
+     "pas": 1.4,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "YOUR PLATE",
+    "l": "Not one food — your *whole diet*",
+    "p": "Diets heavy in *sugar* and *refined carbs* are linked to more breakouts in studies",
+    "x": "*Fix*: know your plate. I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "f": "SAVE THIS AND START TODAY!",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A TÁNYÉROD",
+    "l": "Nem egy étel, hanem az *egész étrended*",
+    "p": "Vizsgálatokban a sok *cukor* és *finomított szénhidrát* több pattanással jár együtt",
+    "x": "*Megoldás*: tudd, mit eszel. Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "f": "MENTSD EL, ÉS KEZDD EL MA!",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ TANJIR",
+    "l": "Nije jedna namirnica, već *cela ishrana*",
+    "p": "U studijama se ishrana puna *šećera* i *rafinisanih ugljenih hidrata* povezuje s više akni",
+    "x": "*Rešenje*: znaj šta jedeš. Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "f": "SAČUVAJ I POČNI DANAS!",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO PIATTO",
+    "l": "Non un cibo, ma *tutta la dieta*",
+    "p": "Negli studi, diete ricche di *zuccheri* e *carboidrati raffinati* sono legate a più brufoli",
+    "x": "*Soluzione*: sappi cosa mangi. Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "f": "SALVALO E INIZIA OGGI!",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU PRATO",
+    "l": "Não é um alimento: é a *dieta toda*",
+    "p": "Em estudos, dietas cheias de *açúcar* e *carboidratos refinados* estão ligadas a mais espinhas",
+    "x": "*Solução*: saiba o que come. Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "f": "SALVE E COMECE HOJE!",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "TABAĞIN",
+    "l": "Tek bir yiyecek değil, *tüm beslenmen*",
+    "p": "Araştırmalar bol *şeker* ve *rafine karbonhidratı* daha fazla sivilceyle ilişkilendiriyor",
+    "x": "*Çözüm*: ne yediğini bil. Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "f": "KAYDET VE BUGÜN BAŞLA!",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN TELLER",
+    "l": "Nicht ein Lebensmittel, sondern *deine Ernährung*",
+    "p": "In Studien hängen viel *Zucker* und *Weißmehl* mit mehr Pickeln zusammen",
+    "x": "*Lösung*: wisse, was du isst. Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "f": "SPEICHERN UND HEUTE STARTEN!",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7687668572247674134/6.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      135,
+      612,
+      805,
+      435
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      170,
+      1168,
+      725,
+      130
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      130,
+      1412,
+      820,
+      270
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      375,
+      1702,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      618,
+      880,
+      430
+     ],
+     "taille": 141,
+     "espace": 0,
+     "pas": 1.12,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      120,
+      1176,
+      840,
+      120
+     ],
+     "taille": 40,
+     "espace": 0.09,
+     "pas": 1.75,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "rouge"
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1420,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir",
+     "accent": "rouge"
+    }
+   ],
+   "en": {
+    "t": "YOUR FACE IS\nMAPPED TO YOUR\nHABITS - FIX THEM",
+    "r": "(COMMENT IF YOU STRUGGLE WITH ACNE)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "AZ ARCOD\nA SZOKÁSAIDAT TÜKRÖZI –\nJAVÍTSD KI ŐKET",
+    "r": "(ÍRD MEG KOMMENTBEN, HA TE IS KÜZDESZ A PATTANÁSOKKAL)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TVOJE LICE\nODSLIKAVA TVOJE NAVIKE –\nPOPRAVI IH",
+    "r": "(NAPIŠI U KOMENTARU AKO SE BORIŠ S AKNAMA)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL TUO VISO\nRIFLETTE LE TUE ABITUDINI –\nSISTEMALE",
+    "r": "(SCRIVI NEI COMMENTI SE COMBATTI CON L'ACNE)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SEU ROSTO\nREFLETE SEUS HÁBITOS –\nCORRIJA-OS",
+    "r": "(COMENTE SE VOCÊ SOFRE COM ACNE)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZÜN\nALIŞKANLIKLARINI YANSITIR –\nONLARI DÜZELT",
+    "r": "(SİVİLCEYLE UĞRAŞIYORSAN YORUM YAZ)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEIN GESICHT\nSPIEGELT DEINE GEWOHNHEITEN –\nÄNDERE SIE",
+    "r": "(KOMMENTIERE, WENN DU MIT AKNE KÄMPFST)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

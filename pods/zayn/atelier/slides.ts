@@ -47,8 +47,9 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Leurs réglages, mesurés sur leurs slides (01/12). */
-const STYLE: Record<"gras" | "serie" | "pilule" | "grand", Style> = {
+const STYLE: Record<"gras" | "titre" | "serie" | "pilule" | "grand", Style> = {
   gras: { police: POLICE.inter, taille: 100, espace: -0.02, pas: 1.08, min: 0.45, lignes: 3 },
+  titre: { police: POLICE.noir, taille: 160, espace: -0.03, pas: 1.05, min: 0.4, lignes: 2 },
   serie: { police: POLICE.inter, taille: 40, espace: 0, pas: 1.15, min: 0.6, lignes: 2 },
   pilule: { police: POLICE.inter, taille: 46, espace: -0.01, pas: 1.1, min: 0.55, lignes: 1 },
   grand: { police: POLICE.grand, taille: 160, espace: 0, pas: 1.0, min: 0.4, lignes: 2, casse: "majuscules" },
@@ -56,11 +57,14 @@ const STYLE: Record<"gras" | "serie" | "pilule" | "grand", Style> = {
 /** Ses couleurs (relevées le 02/12). */
 const NOIR = "#0B0B0B";
 const BLEU = "#1C3FAE";
+/** Ses « Wrong » (rouge) et « Right » (vert), relevés sur ses slides du 26/10. */
+const ROUGE = "#D3080A";
+const VERT = "#137F21";
 
-export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain";
+export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain" | "gauche";
 export type Zone = {
   id: string;
-  type: "gras" | "serie" | "pilule" | "grand" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
+  type: "gras" | "titre" | "serie" | "pilule" | "grand" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide ramenée à 1080 px de large. */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -70,7 +74,7 @@ export type Zone = {
   /** Comment effacer son texte (voir plus haut). */
   efface?: Effacement;
   /** Le texte : noir (« sombre », défaut), « bleu » (sa slide d'appli) ; « clair » ou « cerne » ne servent qu'à la retouche d'un texte clair. */
-  couleur?: "sombre" | "clair" | "cerne" | "bleu";
+  couleur?: "sombre" | "clair" | "cerne" | "bleu" | "rouge" | "vert";
   /** `pilule` : la boîte repeinte en noir sous le texte (l'intérieur de sa pastille), si elle diffère de `box`. */
   fond?: [number, number, number, number];
   /** Alignement (centré par défaut). */
@@ -117,7 +121,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["gras", "serie", "pilule", "grand"]);
+const AVEC_TEXTE = new Set(["gras", "titre", "serie", "pilule", "grand"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -356,6 +360,17 @@ function grain(ctx: Ctx, box: Zone["box"]) {
       const k = (j * l + i) * 4, v = e[(i + dec) % l];
       d[k] += v; d[k + 1] += v; d[k + 2] += v;
     }
+  }
+  ctx.putImageData(img, x, y);
+}
+/** « gauche » : chaque rangée reprend la couleur de son bord gauche seul (le bord droit touche un dessin : la touffe de son personnage sous un jambage). */
+function gauche(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  for (let j = 0; j < h; j++) {
+    let r = 0, g = 0, b = 0;
+    for (let i = 0; i < 4; i++) { const k = (j * l + i) * 4; r += d[k]; g += d[k + 1]; b += d[k + 2]; }
+    for (let i = 4; i < l; i++) { const k = (j * l + i) * 4; d[k] = r / 4; d[k + 1] = g / 4; d[k + 2] = b / 4; }
   }
   ctx.putImageData(img, x, y);
 }
@@ -698,10 +713,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.fillRect(fx, fy, fl, fh);
     } else if (z.type !== "calyra" && src && z.efface !== "aucun") {
       const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
-      const teinte = couleur === "bleu" ? "sombre" : couleur;
+      const teinte = couleur === "bleu" || couleur === "rouge" || couleur === "vert" ? "sombre" : couleur;
       if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, teinte, z.coupes, methode === "miroir" ? "miroir" : "diffusion");
       else if (methode === "rangs") rangs(ctx, z.box);
       else if (methode === "grain") grain(ctx, z.box);
+      else if (methode === "gauche") gauche(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode, z.contour);
     }
     if (z.type === "masque" || z.type === "efface") continue;
@@ -722,7 +738,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const bloc = (r.lignes.length - 1) * pasL + r.taille * 0.95;
     const base0 = y + (h - bloc) / 2 + r.taille * 0.74;
     const align = z.align ?? "centre";
-    ctx.fillStyle = z.type === "pilule" ? "#FFFFFF" : couleur === "bleu" ? BLEU : NOIR;
+    ctx.fillStyle = z.type === "pilule" ? "#FFFFFF" : couleur === "bleu" ? BLEU : couleur === "rouge" ? ROUGE : couleur === "vert" ? VERT : NOIR;
     for (const [i, ln] of r.lignes.entries()) {
       const w = ctx.measureText(ln).width;
       const lx = align === "centre" ? x + (l - w) / 2 : x;

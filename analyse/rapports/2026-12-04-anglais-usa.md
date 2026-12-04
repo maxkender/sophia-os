@@ -414,3 +414,48 @@ Hors @noah.focus532, un compte US « homme » fait environ deux fois les vues d'
    - Gain : environ 1 à 2 passages gagnants de plus par contenu, ce qui comble une bonne part du manque de stock vu au complément 2 (environ 60 % du besoin si la vague US démarre).
    - Comment on saura : la même requête relancée le 18/12, avec au moins 20 passages par case.
 2. **Ne pas créer de règle « par pays »** dans le moteur. Les données ne montrent pas de fatigue d'un pays anglophone à l'autre.
+
+## Complément 4 : stock pas traduit, et les remakes au texte dans l'image
+
+**1. Servir en anglais des contenus pas traduits (VO anglaise) : oui, à condition qu'ils aient déjà gagné ailleurs.**
+
+Posts anglais Sophia des 63 derniers jours, selon la langue d'origine du contenu et son passé :
+
+| Origine | Passé du contenu | n | Percée | % ≥ 10 k | Vues médianes |
+| --- | --- | --- | --- | --- | --- |
+| VO anglaise | déjà gagnant dans une autre langue | 710 | 21,5 % | 5,8 % | 806 |
+| Traduit vers l'anglais | déjà gagnant dans une autre langue | 294 | 23,5 % | 6,8 % | 641 |
+| VO anglaise | source < 500 k ou original, pas gagnant ailleurs | 585 | 6,5 % | 0,9 % | 600 |
+| Traduit vers l'anglais | source < 500 k ou original, pas gagnant ailleurs | 271 | 6,3 % | 0 % | 475 |
+| VO anglaise | source ≥ 500 k, pas gagnant ailleurs | 30 | 0 % | 0 % | 586 |
+
+- À passé égal, VO et traduit font pareil (21,5 % contre 23,5 % ; 6,5 % contre 6,3 %). L'écart du complément 1 (11 % contre 25 %) venait surtout de ce que les VO anglaises étaient servies sans test, pas de la langue d'origine.
+- Ce qui compte, c'est « déjà gagnant chez nous », pas « traduit ou non » ni les vues de la source : les sources ≥ 500 k jamais gagnantes ailleurs font 0 percée sur 30 (piste).
+- Ça confirme la règle du complément 2 et la rend plus simple : en anglais, seulement des contenus déjà gagnants ailleurs, VO ou traduits.
+
+**2. Les « images sans texte posé » (ratio 1,25), ce sont bien les podz.**
+- Tous sont des contenus d'import rattachés à un podz, dont les slides sont rendues avec le texte dans l'image.
+- Mais le 1,25 vient de deux ou trois podz seulement. Les autres font moins bien en anglais.
+
+| Podz (label) | Contenus | Percée en anglais (n) | Percée ailleurs (n) |
+| --- | --- | --- | --- |
+| remakes_mentalapp (mentalmaxxing) | 26 | **50,0 %** (26) | 17,5 % (126) |
+| originaux_polytay (polytay) | 19 | **15,8 %** (19) | 1,6 % (128) |
+| page_blanche (white_bg, source fr) | 68 | 17,2 % (93) | 14,8 % (352) |
+| remakes_fathom (Fathomly) | 66 | 14,5 % (83) | 12,9 % (618) |
+| remakes_sagace (Sagace, source fr) | 22 | 13,6 % (22) | 15,5 % (129) |
+| remakes_studyingsmiski (cozy_girl) | 15 | 6,7 % (15) | 0 % (80) |
+| originaux_milly (Milly) | 20 | 0 % (20) | 4,3 % (140) |
+| originaux_dorian (Dorian) | 17 | **0 %** (18) | 30,9 % (68) |
+| remakes_kaja (Kaja) | 8 | 0 % (8) | 15,6 % (32) |
+
+- Toutes les cases anglaises sont sous 30 posts : ce sont des pistes.
+- mentalmaxxing marche bien mieux en anglais qu'ailleurs : à pousser sur les comptes anglais et US.
+- Dorian fait l'inverse : 0 percée sur 18 en anglais, 31 % ailleurs. C'est cohérent avec un format très reconnaissable de @dorian.frog, déjà vu par le public anglophone. Le servir surtout hors anglais.
+
+**À améliorer.**
+1. **En anglais, servir les gagnants d'ailleurs, qu'ils soient en VO ou traduits.** Ne pas chercher à tout traduire.
+   - Qui : moteur (pool `en`).
+2. **Donner le label mentalmaxxing aux comptes anglais et US ; servir Dorian (et Kaja) surtout hors anglais.**
+   - Qui : admin (labels des comptes), moteur.
+   - Comment on saura : percée en anglais de ces labels le 18/12.

@@ -363,3 +363,54 @@ Hors @noah.focus532, un compte US « homme » fait environ deux fois les vues d'
 4. **Côté podz anglais, écrire des faits, de la psychologie et des compétences précises, pas des listes génériques** (how to, things, habitudes, règles).
    - Qui : chef des podz.
 - Comment on saura : les trois requêtes de ce complément (percée selon le passé du contenu, selon la famille d'accroche, et par genre de label), relancées le 18/12.
+
+## Complément 3 : pays ou langue ? Un contenu qui a percé au Royaume-Uni s'use-t-il aux États-Unis ?
+
+**Question.** L'OS compte l'usure d'un contenu par langue (« en »), pas par pays. Un post qui a déjà percé sur un compte GB, puis reposté sur un compte US, est-il pénalisé ?
+
+**Méthode.**
+- Posts anglais Sophia des 63 derniers jours, mûrs à J+3, rappels exclus.
+- Pour chaque contenu, on numérote ses passages anglais dans l'ordre (1er, 2e, 3e…).
+- On regarde le passage précédent : a-t-il percé (r ≥ 3 ou ≥ 10 k) ? Sur quel pays ?
+
+**1. En anglais, reposter un gagnant ne s'use pas. Dans les autres langues, si.**
+
+| Zone | Passage | Le précédent avait… | n | r médian | Percée | % ≥ 10 k |
+| --- | --- | --- | --- | --- | --- | --- |
+| Anglais | 1er | — | 204 | 1,26 | 28,4 % | 7,8 % |
+| Anglais | 2e | percé | 60 | 1,35 | **31,7 %** | 10,0 % |
+| Anglais | 2e | pas percé | 152 | 1,05 | 15,8 % | 2,6 % |
+| Anglais | 3e et plus | percé | 18 | 1,06 | 27,8 % | 16,7 % |
+| Autres langues | 1er | — | 2 043 | 1,67 | 35,9 % | 21,6 % |
+| Autres langues | 2e | percé | 964 | 1,45 | **27,2 %** | 9,9 % |
+| Autres langues | 2e | pas percé | 1 807 | 0,95 | 12,8 % | 5,2 % |
+| Autres langues | 3e et plus | percé | 394 | 1,08 | 23,1 % | 6,6 % |
+
+- Dans les autres langues, le 2e passage d'un gagnant perd un quart de sa percée et la moitié de ses posts à 10 k : c'est la fatigue que BLEO modélise (0,6 par post).
+- En anglais, le 2e passage d'un gagnant perce **autant ou mieux** que le 1er. Le marché anglophone est assez grand pour qu'un même gagnant serve plusieurs fois.
+
+**2. Découpé par pays : pas de pénalité « déjà percé en GB → US ».**
+
+| Passage précédent (gagnant) | Vers | n | Percée | % ≥ 10 k |
+| --- | --- | --- | --- | --- |
+| Compte GB | compte US | 5 | 60 % | 40 % |
+| Compte GB | autre compte anglais | 19 | 31,6 % | 10,5 % |
+| Compte US | compte US | 8 | 12,5 % | 0 % |
+| Compte US | autre compte anglais | 22 | 36,4 % | 13,6 % |
+| Autre compte anglais | compte US | 7 | 42,9 % | 14,3 % |
+
+- Toutes ces cases sont sous 20 passages : ce sont des pistes.
+- Rien n'indique qu'un gagnant GB s'use aux États-Unis. Au contraire, les 5 reprises GB → US ont bien marché (souvent le même jour, écart médian 0 jour).
+- Seule case faible : un gagnant US reposté sur un autre compte US (1 percée sur 8). C'est cohérent avec une audience US partagée, mais trop petit pour conclure.
+
+**3. Le vrai biais « pays » est ailleurs : l'attribution.**
+- Le pays d'un compte, c'est le marché qu'on lui donne. Ce n'est pas le pays de ceux qui le regardent. TikTok montre un post anglais à des Américains, des Anglais, des Australiens, etc.
+- RevenueCat compte les essais par pays de l'utilisateur. Un compte GB qui fait 1,6 M de vues amène sans doute surtout des essais US.
+- Il faut donc juger le bloc anglophone en entier (vues de tous les comptes anglais face aux essais US + GB + CA + AU), et pas compte GB face à essais GB.
+
+**À améliorer.**
+1. **Allonger la vie des gagnants en anglais.** Pour la langue « en », remplacer le facteur 0,6 par post par environ 0,85 pour les contenus qui ont percé en anglais, avec un écart d'au moins 7 jours entre deux comptes US.
+   - Qui : moteur (`bleo_valeurs`, facteur par langue).
+   - Gain : environ 1 à 2 passages gagnants de plus par contenu, ce qui comble une bonne part du manque de stock vu au complément 2 (environ 60 % du besoin si la vague US démarre).
+   - Comment on saura : la même requête relancée le 18/12, avec au moins 20 passages par case.
+2. **Ne pas créer de règle « par pays »** dans le moteur. Les données ne montrent pas de fatigue d'un pays anglophone à l'autre.

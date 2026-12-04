@@ -34,6 +34,12 @@ export const POLICE = {
   barlow700: "IK Barlow Condensed Bold",
   barlow800: "IK Barlow Condensed ExtraBold",
   roboto: "IK Roboto Condensed",
+  /** Sa semaine « every meal » (114 k) : Barlow Semi Condensed, Source Sans 3. */
+  semi800: "IK Barlow Semi Condensed ExtraBold",
+  semi900: "IK Barlow Semi Condensed Black",
+  source: "IK Source Sans 3 Medium",
+  sourceGras: "IK Source Sans 3 Bold",
+  poppins: "IK Poppins ExtraBold",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -53,5 +59,10 @@ const fichiers: Record<string, string> = {
   [POLICE.barlow700]: "BarlowCondensed-700.ttf",
   [POLICE.barlow800]: "BarlowCondensed-800.ttf",
   [POLICE.roboto]: "RobotoCondensed-400.ttf",
+  [POLICE.semi800]: "BarlowSemiCondensed-800.ttf",
+  [POLICE.semi900]: "BarlowSemiCondensed-900.ttf",
+  [POLICE.source]: "SourceSans3-500.ttf",
+  [POLICE.sourceGras]: "SourceSans3-700.ttf",
+  [POLICE.poppins]: "Poppins-800.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

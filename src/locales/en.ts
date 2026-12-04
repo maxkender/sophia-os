@@ -282,7 +282,7 @@ export const en = {
         onglets: { jeudi: "Thursday", samedi: "Saturday", dimanche: "Sunday: warm-up", reglages: "Settings" },
         dimanche: {
           v2: {
-            aide: "Tomorrow's whole cohort. Keep / Start Tuesday / Postpone / Kill per recruit; nothing applies before Validate. Recruits who wrote STOP or withdrew come first with Kill pre-selected. Not found or unreadable by a single method = « To check », never « at risk » (2 matching methods needed: TikTok page AND Apify).",
+            aide: "Tomorrow's whole cohort. Keep / Postpone / Kill per recruit (no more Start Tuesday: everyone starts Monday; the first post shows what is missing, and a recruit with no TikTok set up on Monday moves to the following Monday); nothing applies before Validate. Recruits who wrote STOP or withdrew come first with Kill pre-selected. Not found or unreadable by a single method = « To check », never « at risk » (2 matching methods needed: TikTok page AND Apify).",
             compteur: "{{risque}} at risk · {{verifier}} to check · {{ok}} OK · {{report}} no account / no Start warmup · {{retraits}} STOP / withdrawn",
             filtres: { tous: "All", risque: "At risk", a_verifier: "To check", decides: "Decided" },
             filtresAria: "Recruits shown",
@@ -319,10 +319,10 @@ export const en = {
             okMain: "Checked OK by hand",
             annulerMain: "Undo « checked by hand »",
             verifieMain: "Checked by hand {{date}}",
-            recap: "Keep {{keep}} · Start Tuesday {{mardi}} · Postpone {{reporter}} · Kill {{kill}}",
+            recap: "Keep {{keep}} · Postpone {{reporter}} · Kill {{kill}}",
             manqueRaison: "A Kill without its reason: choose it (and the detail for « Other »).",
             valider: "Validate ({{n}})",
-            confirmer: "Apply {{n}} decision(s)? Keep {{keep}} · Start Tuesday {{mardi}} · Postpone {{reporter}} · Kill {{kill}}. Kill: deactivated now, no message, contract closed per Full stop.",
+            confirmer: "Apply {{n}} decision(s)? Keep {{keep}} · Postpone {{reporter}} · Kill {{kill}}. Kill: deactivated now, no message, contract closed per Full stop.",
             bilan: "{{n}} decision(s) applied",
             tues: "Killed on Sunday ({{n}})",
             rembourser: "funded milestone {{montant}} $: refund requested on Upwork",
@@ -334,13 +334,14 @@ export const en = {
           },
           prevu: {
             keep: "Ready: starts Monday",
+            keepPasPret: "Not ready: starts Monday anyway (the first post shows what is missing)",
             mardi: "Not ready: Start Tuesday automatically at 22:45 (Paris) unless you choose",
             reporter: "Postponed",
           },
           source: {
             manuel: "Chosen {{date}}",
             auto_dimanche: "Start Tuesday set automatically {{date}}",
-            auto_lundi: "No Start warmup before Monday noon: postponed automatically {{date}}",
+            auto_lundi: "Not set up on Monday (no TikTok / no Start warmup): postponed automatically {{date}}",
           },
           messagePartiSur: "Message sent on {{canal}}",
           messageCoupe: "Step reminders is off: no message sent (shown on the dashboard)",
@@ -8570,6 +8571,29 @@ export const en = {
     },
     posts: {
       title: "Posts",
+      // 04/12 (Max) : avant le 1er post, ce qui manque encore à l'installation (rien de bloquant).
+      avantPremierPost: {
+        titre: "Before starting",
+        followsEtWarmup_one: "You have not finished yet: you need to follow {{count}} more person, then scroll and repost for just 5 minutes before posting.",
+        followsEtWarmup_other: "You have not finished yet: you need to follow {{count}} more people, then scroll and repost for just 5 minutes before posting.",
+        warmup: "You have not finished yet: scroll and repost for just 5 minutes before posting.",
+        bouton: "Got it, continue",
+      },
+      // 04/12 (Max) : lundi sans compte TikTok installé : départ au lundi suivant.
+      lundiSansTiktok: {
+        titre: "You'll start next Monday",
+        creer: "Create your TikTok account; you'll start next Monday ({{date}}).",
+        bouton: "Got it",
+      },
+      // 04/12 : le lien collé, vérifié sur place (mêmes règles que le serveur).
+      lienRefus: {
+        pas_un_lien: "This is not a link. In TikTok, open your post, tap Share › Copy link, then paste it here.",
+        pas_tiktok: "This is not a TikTok link. Paste the link of the post you just published.",
+        video: "This post was published as a video. Delete it and publish it again with the Photos tab, then paste the new link.",
+        profil: "This is the link of your profile, not of the post. Open the post itself, tap Share › Copy link.",
+        autre_handle: "This post is not on your account @{{handle}}. Publish it from @{{handle}} and paste that link.",
+        format: "The link must look like https://www.tiktok.com/@{{handle}}/photo/… Open your post, tap Share › Copy link.",
+      },
       empty: "No post.",
       apercu: "Preview",
       ouvrir: "Open",

@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o459",
+  "type_bleo": "full_test",
+  "titre": "les femmes photographes qui ont changé notre regard #photographie #femmes #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Différent de bsg-o383 (culture en photographie). Photographes connues (Dorothea Lange, Lee Miller, Vivian Maier, Diane Arbus, Annie Leibovitz), descriptions générales. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "texte_overlay": "les femmes photographes\nqui ont changé notre regard",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "f43b02be"
+    },
+    {
+      "position": 2,
+      "media_id": "d9a61fda",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "texte_overlay": "1. dorothea lange\n\nles visages\nde la grande dépression.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "12240661"
+    },
+    {
+      "position": 4,
+      "texte_overlay": "2. lee miller\n\nmannequin, puis\ncorrespondante de guerre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "f60b1f47"
+    },
+    {
+      "position": 5,
+      "texte_overlay": "3. vivian maier\n\nnounou le jour,\nphotographe de rue en secret.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "e47f88b5"
+    },
+    {
+      "position": 6,
+      "texte_overlay": "4. diane arbus\n\nles marginaux,\nphotographiés avec respect.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "f9e4042b"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "5. annie leibovitz\n\nles portraits\nles plus célèbres du monde.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "ed27d2be"
+    },
+    {
+      "position": 8,
+      "texte_overlay": "laquelle tu connaissais ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "bd0536ee"
+    }
+  ]
+}

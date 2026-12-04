@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o448",
+  "type_bleo": "full_test",
+  "titre": "ce que l'histoire de l'art m'a appris sur la beauté #art #beaute #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Aucun fait daté. Angle : art et musées. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "b14a7067",
+      "texte_overlay": "ce que l'histoire de l'art\nm'a appris sur la beauté",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "839bc0c7",
+      "texte_overlay": "1. elle change avec les siècles\n\nles canons d'hier\nne sont pas ceux d'aujourd'hui.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "5a14b6c8",
+      "texte_overlay": "2. les peintres aimaient les visages vrais\n\nles rides, les taches de rousseur,\nles regards fatigués.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "4a86d474",
+      "texte_overlay": "3. la lumière fait tout\n\nune bougie, une fenêtre,\net tout devient beau.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "a7b8f207",
+      "texte_overlay": "4. le regard compte plus que les traits\n\nles portraits qui restent\nont un regard.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "674a24bd",
+      "texte_overlay": "5. on apprend à voir autrement\n\navant, je me comparais aux images parfaites.\nmaintenant, j'apprends un truc sur le monde chaque matin. et je vois de la beauté partout.",
+      "texte_sophia": "5. on apprend à voir autrement\n\navant, je me comparais aux images parfaites.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et je vois de la beauté partout.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "a7887030",
+      "texte_overlay": "c'est quoi ton tableau préféré ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -9760,6 +9760,60 @@
    "notes": "declinaison G1 de original-106, cta C",
    "type_bleo": "declinaison",
    "parent_contenu_id": "28da8120-f017-44a2-a085-64bbc0dbe304"
+  },
+  {
+   "post_id": "var-physique-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#greenflags #relationsaines #developpementpersonnel",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "axjunior",
+    "original": true,
+    "id": "7591602615425321750",
+    "url_tiktok": "https://www.tiktok.com/music/x-7591602615425321750"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7702412215902571809_1",
+    "2": "7702412215902571809_2",
+    "3": "7699939278847085857_4",
+    "4": "7702412215902571809_4",
+    "5": "7702412215902571809_5",
+    "6": "7685071416466607382_4"
+   },
+   "notes": "declinaison G1 de original-053, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "7923535d-f7e3-406f-9e53-29e5b38fd652"
+  },
+  {
+   "post_id": "var-ennuient-3",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#habitudes #ennui #hobbies",
+   "musique": {
+    "titre": "original sound - Sean | Bangkok Photographer",
+    "auteur": "Sean | Bangkok Photographer",
+    "original": true,
+    "id": "7670141900171217672",
+    "url_tiktok": "https://www.tiktok.com/music/x-7670141900171217672"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7697728269335924001_1",
+    "2": "7699939278847085857_4",
+    "3": "7697728269335924001_3",
+    "4": "7691007701127564576_4",
+    "5": "7691007701127564576_5",
+    "6": "7697728269335924001_6"
+   },
+   "notes": "declinaison G2 de var-ennuient-1, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "cd2672a1-0d90-43b4-a5b8-0e11457304de"
   }
  ]
 }

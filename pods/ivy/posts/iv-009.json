@@ -30,12 +30,67 @@
   "titre": "Ghibli-style nostalgic waltz",
   "url": "https://www.tiktok.com/music/Ghibli-style-nostalgic-waltz-6817306569852585985"
  },
- "notes": "Full test : accroche neuve « 3 Hobbies para un domingo en casa », au format amarillo de sa famille « 3 Hobbies… » (927,6 k, 439,9 k). Hobbies à nous (musique classique, regarder des tableaux, jardinage), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Faits : Les Quatre Saisons de Vivaldi (concertos publiés en 1725) ; The Harvesters de Pieter Bruegel l’Ancien (1565, Met 435809) faisait partie d’une série de six tableaux sur les moments de l’année, dont cinq subsistent (notice du Met). 7 langues traduites à la main (4/12).",
- "oeuvres": {},
+ "notes": "Full test : accroche neuve « 3 Hobbies para un domingo en casa », au format amarillo de sa famille « 3 Hobbies… » (927,6 k, 439,9 k). Hobbies à nous (musique classique, regarder des tableaux, jardinage), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Faits : Les Quatre Saisons de Vivaldi (concertos publiés en 1725) ; The Harvesters de Pieter Bruegel l’Ancien (1565, Met 435809) faisait partie d’une série de six tableaux sur les moments de l’année, dont cinq subsistent (notice du Met). 7 langues traduites à la main (4/12). Images : objets du Met détourés sans IA (luth et violon de 1669, vase à tulipes vers 1725, oiseau de paradis de 1733).",
+ "oeuvres": {
+  "images/objets/luth.png": {
+   "musee": "The Met",
+   "id": "505741",
+   "titre": "Lute",
+   "artiste": "Pietro Railich",
+   "date": "1669",
+   "url": "https://www.metmuseum.org/art/collection/search/505741"
+  },
+  "images/objets/oiseau-paradis.png": {
+   "musee": "The Met",
+   "id": "206504",
+   "titre": "Bird of paradise (quetzal) (one of a pair)",
+   "artiste": "Meissen Manufactory",
+   "date": "1733",
+   "url": "https://www.metmuseum.org/art/collection/search/206504"
+  },
+  "images/objets/violon.png": {
+   "musee": "The Met",
+   "id": "503057",
+   "titre": "Violin",
+   "artiste": "Nicolò Amati (Cremona 1596–1684 Cremona)",
+   "date": "1669",
+   "url": "https://www.metmuseum.org/art/collection/search/503057"
+  },
+  "images/oeuvres/moissonneurs.jpg": {
+   "musee": "The Met",
+   "id": "435809",
+   "titre": "The Harvesters",
+   "artiste": "Pieter Bruegel the Elder",
+   "date": "1565",
+   "url": "https://www.metmuseum.org/art/collection/search/435809"
+  },
+  "images/objets/vase-tulipes.png": {
+   "musee": "The Met",
+   "id": "201790",
+   "titre": "Tulip vase from a garniture",
+   "artiste": "Vienna",
+   "date": "ca. 1725",
+   "url": "https://www.metmuseum.org/art/collection/search/201790"
+  }
+ },
  "slides": [
   {
    "type": "couverture",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/luth.png",
+     "x": 60,
+     "y": -170,
+     "l": 120,
+     "rot": -25
+    },
+    {
+     "image": "images/objets/oiseau-paradis.png",
+     "x": 780,
+     "y": 930,
+     "l": 240
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -110,7 +165,15 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/violon.png",
+     "x": 820,
+     "y": 560,
+     "l": 210,
+     "rot": 12
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -316,7 +379,15 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/vase-tulipes.png",
+     "x": 730,
+     "y": 980,
+     "l": 330,
+     "rot": -3
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -349,7 +420,7 @@
      "Easy plants",
      "When to water",
      "Taking cuttings",
-     "A mini vegetable patch"
+     "A mini garden"
     ]
    },
    "sr": {

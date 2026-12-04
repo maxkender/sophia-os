@@ -1,0 +1,548 @@
+{
+ "id": "iv-006",
+ "theme": "amarillo",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7688908110521502982",
+  "vues": 927600,
+  "publie_le": "2026-09-24",
+  "accroche": "3 Hobbies que te harán más interesante"
+ },
+ "titre": {
+  "es": "3 Cosas que puedes aprender en lugar de hacer scroll",
+  "en": "3 Things you can learn instead of scrolling",
+  "sr": "3 stvari koje možeš da naučiš umesto skrolovanja",
+  "hu": "3 dolog, amit görgetés helyett megtanulhatsz",
+  "it": "3 cose che puoi imparare invece di scrollare",
+  "ro": "3 lucruri pe care le poți învăța în loc să dai scroll",
+  "de": "3 Dinge, die du lernen kannst, statt zu scrollen"
+ },
+ "legendes": {
+  "es": "Menos scroll, más cosas que te hacen interesante ✨📚 #hobbies #aprender #curiosidad #cultura #fyp",
+  "en": "Less scrolling, more things that make you interesting ✨📚 #hobbies #learning #curiosity #culture #fyp",
+  "sr": "Manje skrolovanja, više stvari koje te čine zanimljivom ✨📚 #hobiji #učenje #radoznalost #kultura #fyp",
+  "hu": "Kevesebb görgetés, több dolog, amitől érdekes leszel ✨📚 #hobbi #tanulás #kíváncsiság #kultúra #fyp",
+  "it": "Meno scroll, più cose che ti rendono interessante ✨📚 #hobby #imparare #curiosità #cultura #fyp",
+  "ro": "Mai puțin scroll, mai multe lucruri care te fac interesantă ✨📚 #hobby #invatare #curiozitate #cultura #fyp",
+  "de": "Weniger Scrollen, mehr Dinge, die dich interessant machen ✨📚 #hobbys #lernen #neugier #kultur #fyp"
+ },
+ "musique": {
+  "titre": "swing lynn",
+  "url": "https://www.tiktok.com/music/swing-lynn-6805307191386557190"
+ },
+ "notes": "Full test : accroche neuve « 3 Cosas que puedes aprender en lugar de hacer scroll », au format de sa famille « 3 Hobbies… » (927,6 k et 439,9 k), thème « amarillo ». Points à nous (mythologie grecque, un tableau par jour, origami), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Faits : le talon d’Achille vient du mythe où Thétis plonge Achille dans le Styx en le tenant par le talon (Stace, Achilléide) ; Van Gogh a peint Wheat Field with Cypresses en juin 1889 pendant son séjour à l’asile Saint-Paul de Saint-Rémy-de-Provence, où il était entré volontairement en mai 1889 (notice du Met, 436535). 7 langues traduites à la main (3/12). Images : objets du Met détourés sans IA (miroir égyptien vers 1490 av. J.-C., éventail plié vers 1775, statuette d’Athéna à la chouette vers 460 av. J.-C., modèles de pliage japonais Origata tehon de 1697) ; Van Gogh, Wheat Field with Cypresses (1889, Met 436535).",
+ "oeuvres": {
+  "images/objets/miroir-egyptien.png": {
+   "musee": "The Met",
+   "id": "545128",
+   "titre": "Mirror",
+   "artiste": "",
+   "date": "ca. 1491–1473 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/545128"
+  },
+  "images/objets/eventail-plie.png": {
+   "musee": "The Met",
+   "id": "209729",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1775",
+   "url": "https://www.metmuseum.org/art/collection/search/209729"
+  },
+  "images/objets/athena-chouette.png": {
+   "musee": "The Met",
+   "id": "254648",
+   "titre": "Bronze statuette of Athena flying her owl",
+   "artiste": "",
+   "date": "ca. 460 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/254648"
+  },
+  "images/oeuvres/champ-cypres.jpg": {
+   "musee": "The Met",
+   "id": "436535",
+   "titre": "Wheat Field with Cypresses",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436535"
+  },
+  "images/objets/pliages.png": {
+   "musee": "The Met",
+   "id": "78428",
+   "titre": "Models of Paper Folding (Origata tehon)",
+   "artiste": "",
+   "date": "1697",
+   "url": "https://www.metmuseum.org/art/collection/search/78428"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/miroir-egyptien.png",
+     "x": 20,
+     "y": -40,
+     "l": 200,
+     "rot": -18
+    },
+    {
+     "image": "images/objets/eventail-plie.png",
+     "x": 640,
+     "y": 1010,
+     "l": 440,
+     "rot": -6
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Cosas que",
+     "puedes {aprender}",
+     "en lugar de",
+     "hacer {scroll}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Things you",
+     "can {learn}",
+     "instead of",
+     "{scrolling}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Stvari koje",
+     "možeš da {naučiš}",
+     "umesto",
+     "{skrolovanja}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Dolog, amit",
+     "{görgetés}",
+     "helyett",
+     "{megtanulhatsz}"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Cose che",
+     "puoi {imparare}",
+     "invece di",
+     "{scrollare}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Lucruri pe care",
+     "le poți {învăța}",
+     "în loc să dai",
+     "{scroll}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Dinge, die du",
+     "{lernen} kannst,",
+     "statt zu",
+     "{scrollen}"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/athena-chouette.png",
+     "x": 780,
+     "y": 560,
+     "l": 270,
+     "rot": 3
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 900,
+     "y": 120,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Mitología griega",
+    "texte": "¿Sabes por qué el **talón de Aquiles** se llama así?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Los dioses del Olimpo",
+     "Los trabajos de Hércules",
+     "La guerra de Troya",
+     "El viaje de Ulises"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Greek mythology",
+    "texte": "Do you know why it's called an **Achilles' heel**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "The gods of Olympus",
+     "The labours of Hercules",
+     "The Trojan War",
+     "The journey of Odysseus"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Grčku mitologiju",
+    "texte": "Znaš li zašto se kaže **Ahilova peta**?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Bogove Olimpa",
+     "Herkulove podvige",
+     "Trojanski rat",
+     "Odisejevo putovanje"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Görög mitológiát",
+    "texte": "Tudod, miért hívják **Achilles-sarknak**?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Az olümposzi istenek",
+     "Héraklész munkái",
+     "A trójai háború",
+     "Odüsszeusz utazása"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Mitologia greca",
+    "texte": "Sai perché si chiama **tallone d'Achille**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Gli dèi dell'Olimpo",
+     "Le fatiche di Ercole",
+     "La guerra di Troia",
+     "Il viaggio di Ulisse"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Mitologie greacă",
+    "texte": "Știi de ce se spune **călcâiul lui Ahile**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Zeii Olimpului",
+     "Muncile lui Hercule",
+     "Războiul Troian",
+     "Călătoria lui Ulise"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Griechische Mythologie",
+    "texte": "Weißt du, warum es **Achillesferse** heißt?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Die Götter des Olymp",
+     "Die Taten des Herakles",
+     "Der Trojanische Krieg",
+     "Die Irrfahrt des Odysseus"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    },
+    {
+     "image": "images/oeuvres/champ-cypres.jpg",
+     "x": 730,
+     "y": 920,
+     "l": 330,
+     "rot": 3
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Descubre",
+    "titre": "Un cuadro al día",
+    "texte": "¿Sabías que **Van Gogh** pintó este campo de trigo en el hospital de **Saint-Rémy**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Quién la pintó",
+     "Su historia"
+    ]
+   },
+   "en": {
+    "surtitre": "Discover",
+    "titre": "A painting a day",
+    "texte": "Did you know **Van Gogh** painted this wheat field at the asylum in **Saint-Rémy**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "Who painted it",
+     "Its story"
+    ]
+   },
+   "sr": {
+    "surtitre": "Otkrij",
+    "titre": "Jednu sliku dnevno",
+    "texte": "Da li si znala da je **Van Gog** naslikao ovo žitno polje u bolnici u **Sen Remiju**?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Ko ga je naslikao",
+     "Njegovu priču"
+    ]
+   },
+   "hu": {
+    "surtitre": "Fedezz fel",
+    "titre": "Napi egy festményt",
+    "texte": "Tudtad, hogy **Van Gogh** ezt a búzamezőt a **saint-rémyi** kórházban festette?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "Ki festette",
+     "A története"
+    ]
+   },
+   "it": {
+    "surtitre": "Scopri",
+    "titre": "Un quadro al giorno",
+    "texte": "Sapevi che **Van Gogh** dipinse questo campo di grano nell'ospedale di **Saint-Rémy**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Chi l'ha dipinta",
+     "La sua storia"
+    ]
+   },
+   "ro": {
+    "surtitre": "Descoperă",
+    "titre": "Un tablou pe zi",
+    "texte": "Știai că **Van Gogh** a pictat acest lan de grâu în spitalul din **Saint-Rémy**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Cine a pictat-o",
+     "Povestea ei"
+    ]
+   },
+   "de": {
+    "surtitre": "Entdecke",
+    "titre": "Jeden Tag ein Bild",
+    "texte": "Wusstest du, dass **Van Gogh** dieses Weizenfeld in der Klinik von **Saint-Rémy** malte?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Wer es gemalt hat",
+     "Seine Geschichte"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/pliages.png",
+     "x": 720,
+     "y": 990,
+     "l": 400,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Origami",
+    "texte": "¿Sabrías doblar una **grulla de papel** con una sola hoja?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Los pliegues básicos",
+     "Tu primera grulla",
+     "Flores de papel",
+     "Cajitas para regalar"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Origami",
+    "texte": "Could you fold a **paper crane** from a single sheet?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "The basic folds",
+     "Your first crane",
+     "Paper flowers",
+     "Little gift boxes"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Origami",
+    "texte": "Da li bi umela da presaviješ **ždrala od papira** od jednog lista?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Osnovne pregibe",
+     "Svog prvog ždrala",
+     "Cveće od papira",
+     "Kutijice za poklone"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Origamizni",
+    "texte": "Össze tudnál hajtogatni egy **papírdarut** egyetlen lapból?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Az alaphajtások",
+     "Az első darud",
+     "Papírvirágok",
+     "Kis ajándékdobozok"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Origami",
+    "texte": "Sapresti piegare una **gru di carta** con un solo foglio?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Le pieghe di base",
+     "La tua prima gru",
+     "Fiori di carta",
+     "Scatoline regalo"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Origami",
+    "texte": "Ai ști să împăturești o **cocoară de hârtie** dintr-o singură foaie?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Pliurile de bază",
+     "Prima ta cocoară",
+     "Flori de hârtie",
+     "Cutiuțe de cadou"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Origami",
+    "texte": "Könntest du aus einem einzigen Blatt einen **Papierkranich** falten?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Die Grundfalten",
+     "Dein erster Kranich",
+     "Papierblumen",
+     "Kleine Geschenkboxen"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Cambia el {scroll} por algo que te haga {crecer}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Trade the {scroll} for something that helps you {grow}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Zameni {skrolovanje} nečim što te tera da {rasteš}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Cseréld a {görgetést} valamire, amitől {fejlődsz}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Cambia lo {scroll} con qualcosa che ti fa {crescere}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Schimbă {scroll-ul} pe ceva care te ajută să {crești}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Tausch das {Scrollen} gegen etwas, das dich {wachsen} lässt"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o301",
+  "type_bleo": "full_test",
+  "titre": "how i started studying early in the morning without feeling miserable #studytok #studymotivation #morning",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 4/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle motivation : un fait curieux. Santé générale : dormir assez, se coucher plus tôt. Gestes vrais : se coucher plus tôt d'abord, la lumière, une boisson chaude, la tâche préparée la veille, un fait curieux pour démarrer (slide Sophia, 5), 30 minutes pas plus. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "080d539d",
+      "texte_overlay": "how i started studying early in the morning\nwithout feeling miserable",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "6bf33192",
+      "texte_overlay": "i moved my bedtime first.\nnot just my alarm.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "92e432f1",
+      "texte_overlay": "lights on straight away.\nbright room, awake brain.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "193a1062",
+      "texte_overlay": "a hot drink while i set up.\nit's my signal.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "7ecd9e30",
+      "texte_overlay": "i start with one curious fact about the topic.\nit makes me want to open the book.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i start with one curious fact about the topic\non a micro-learning app like the Sophia app.\nit makes me want to open the book."
+    },
+    {
+      "position": 6,
+      "media_id": "9f8e6fb2",
+      "texte_overlay": "the task is ready from the night before.\nno decisions at 6:30.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "b83f4c9f",
+      "texte_overlay": "30 minutes, not more.\nthe rest of the day feels lighter.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

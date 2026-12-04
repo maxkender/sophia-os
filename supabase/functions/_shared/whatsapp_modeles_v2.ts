@@ -113,6 +113,26 @@ export const MODELES_V2: ModeleV2[] = [
 ];
 
 /**
+ * 03/12 (Max) : Mellow remplace Ruul (sauf aux États-Unis, qui restent sur Ruul). Le modèle de mise en place du compte
+ * Mellow, à part de MODELES_V2 : soumettre_modeles_v2 ne le soumet pas. Il ne part à Meta qu'avec l'annonce, sur
+ * l'OK de Max. Jamais Ruul ni Upwork dedans (le posteur Mellow n'a plus à y penser).
+ */
+export const MODELE_MELLOW_SETUP: ModeleV2 = {
+  nom: "mellow_payment_setup",
+  variables: ["prénom", "email de l'invitation Mellow", "prochaine étape (anglais)"],
+  corps: "Hi {{1}}, we're moving our payments to Mellow. Sorry for the extra step: it works the same way, and you're still paid every Monday.\n\n" +
+    "You got an invitation from Mellow at {{2}} (check your spam). Your next step: {{3}}\n\n" +
+    "The whole setup takes about 10 minutes:\n" +
+    "1. Open the Mellow invitation and create your account with the email already filled in.\n" +
+    "2. Tasks tab, \"Complete Sign Up\": your details, phone (SMS code), tax residence and tax number, address.\n" +
+    "3. Only if Mellow asks: verify your identity.\n" +
+    "4. Finances: add a Visa or Mastercard debit card in EUR or USD (not Maestro, UnionPay or Payoneer).\n\n" +
+    "Weeks you've already validated are kept. Any question? Just reply to this message.",
+  exemples: ["Ana", "ana@example.com", "in Mellow, add your Visa or Mastercard debit card."],
+  boutons: [DASH],
+};
+
+/**
  * 25/11 (Max) : jamais les mots bot / IA / automatique, ni leurs équivalents dans les langues des modèles traduits
  * (es, pt_BR, it, de, fr, pl, ro, hu, cs, el, tr). Regex Unicode : \b de JavaScript ne connaît que l'ASCII, les
  * bornes de mot sont donc des lettres ou chiffres Unicode. Les sigles (AI, IA, KI…) sont lus en majuscules

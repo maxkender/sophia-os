@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o310",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f9896c23-26f4-4489-8ba6-37e5b8876bdb",
+  "titre": "the 3-question rule that fixed how i study #studytok #studytips #studymethod",
+  "musique_titre": "Lemon Glow",
+  "musique_url": "https://www.tiktok.com/music/lemon-glow-5000000001353635772",
+  "inspirations": [
+    "f9896c23-26f4-4489-8ba6-37e5b8876bdb"
+  ],
+  "notes": "Déclinaison G1 de f9896c23 (notre cs-o136), ligne 10 de la boîte, 3e et dernière déclinaison de la famille. Accroche du parent mot pour mot. Trois questions neuves, aucune du parent, de cs-o136 ni de cs-o297. Angle révision. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "0dc28660",
+      "texte_overlay": "the 3-question rule\nthat fixed how i study",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "3f7816a2",
+      "texte_overlay": "before i start revising a chapter, 3 questions.\nwritten at the top of the page.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "30a4f20a",
+      "texte_overlay": "1. what do i already know about it?\n2 minutes, from memory.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f3e32090",
+      "texte_overlay": "2. what will the test probably ask?\nlook at old tests.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "eac45c1c",
+      "texte_overlay": "3. what's the one thing i still can't explain?\nthat's where i start.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "58d3e438",
+      "texte_overlay": "then i add one thing from outside the syllabus.\nthat's what makes my answers stand out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "then i add one thing from outside the syllabus,\nfrom courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 7,
+      "media_id": "d1cdd27d",
+      "texte_overlay": "3 questions before, not after.\nmy revision finally has a direction.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

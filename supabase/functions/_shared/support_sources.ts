@@ -10,7 +10,7 @@ import { liensPublics } from "./guide_public.ts";
 import { messageErreur, type serviceClient } from "./supabase.ts";
 
 type Db = ReturnType<typeof serviceClient>;
-export type Plateforme = "ruul" | "upwork";
+export type Plateforme = "ruul" | "upwork" | "mellow";
 
 export interface EntreeCatalogueBot {
   id: string;

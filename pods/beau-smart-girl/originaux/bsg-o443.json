@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o443",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "81f78550-708e-42d4-b952-dc6240210131",
+  "titre": "les gestes simples qui m'ont fait une vie sociale dont je suis fière #amitie #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [
+    "81f78550-708e-42d4-b952-dc6240210131"
+  ],
+  "notes": "G2, déclinaison de 81f78550 (« how to improve your social life », G1 gagnante, génération 1 en français ; meilleur passage tr 5,2 k vues, r 3,88), en français, 2e déclinaison (après bsg-o426). Accroche reformulée : « les gestes simples qui m'ont fait une vie sociale dont je suis fière ». cta C. Gestes neufs. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "171e82c7",
+      "texte_overlay": "les gestes simples\nqui m'ont fait une vie sociale\ndont je suis fière",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "5061f045",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "1df7e215",
+      "texte_overlay": "1. dire oui une fois sur deux\n\nmême quand le canapé m'appelle.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "6248d9ce",
+      "texte_overlay": "2. rejoindre un groupe régulier\n\nchorale, club de lecture, cours de danse.\nles mêmes visages chaque semaine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "7cc7762f",
+      "texte_overlay": "3. organiser la sortie\n\ntout le monde veut sortir,\npersonne ne veut organiser.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "73522143",
+      "texte_overlay": "4. fêter les petites victoires des autres\n\nun message, un café offert.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5e84997a",
+      "texte_overlay": "5. rester en contact\n\nune carte postale,\nun appel le dimanche.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "176fb282",
+      "texte_overlay": "garde-la pour la nouvelle année.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

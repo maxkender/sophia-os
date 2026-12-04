@@ -127,6 +127,8 @@ export type Zone = {
   de?: string;
   /** `calyra` : inclinaison en degrés. */
   rotation?: number;
+  /** `titre`, `sous` : lignes pleines (coupe au plus long, comme ses paragraphes centrés) au lieu de lignes égales. */
+  remplir?: boolean;
   /** Une pièce ([dx, dy]) ou un `papier` posés seulement dans ce polygone (x1, y1, x2, y2, …). */
   contour?: number[];
 };
@@ -508,10 +510,10 @@ function ecrire(ctx: Ctx, z: Zone, texte: string, langue: string, ou: string, su
   const paras = paragraphes(casse(r, texte, langue));
   for (let t = r.taille; t >= r.taille * r.min; t -= Math.max(0.5, r.taille * 0.01)) {
     police(ctx, r.police, t, r.espace);
-    const ls = type === "titre" || type === "sous" ? coupeEgale(ctx, paras, l) : coupe(ctx, paras, l);
+    const ls = (type === "titre" || type === "sous") && !z.remplir ? coupeEgale(ctx, paras, l) : coupe(ctx, paras, l);
     const bloc = (ls.length - 1) * t * r.pas + r.cap * t;
     if (ls.some((x) => ctx.measureText(texteLigne(x)).width - r.espace * t > l) || ls.length > r.lignes || bloc > h) continue;
-    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
+    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre" || type === "sous") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
     const valign = z.valign ?? "centre";
     const haut = valign === "haut" ? y : valign === "bas" ? y + h - bloc : y + (h - bloc) / 2;
     for (const [i, ln] of ls.entries()) poserLigne(ctx, r, t, ln, x, l, haut + r.cap * t + i * t * r.pas, superposer);

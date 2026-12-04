@@ -9,7 +9,8 @@
   "hu": "5 filozófiai gondolat, ami átírja az agyad",
   "it": "5 idee filosofiche che ti ricablano il cervello",
   "nl": "5 filosofische ideeën die je brein herbedraden",
-  "tr": "beynini yeniden kuran 5 felsefi fikir"
+  "tr": "beynini yeniden kuran 5 felsefi fikir",
+  "sr": "5 filozofskih ideja koje ti prespajaju mozak"
  },
  "legendes": {
   "en": "#philosophy #stoicism #mindset #lockedin",
@@ -19,7 +20,8 @@
   "hu": "#filozófia #sztoicizmus #gondolkodás #önfejlesztés",
   "it": "#filosofia #stoicismo #riflessioni #crescitapersonale",
   "nl": "#filosofie #stoïcisme #denken #zelfontwikkeling",
-  "tr": "#felsefe #stoacılık #düşünce #kişiselgelişim"
+  "tr": "#felsefe #stoacılık #düşünce #kişiselgelişim",
+  "sr": "#filozofija #stoicizam #razmišljanje #samorazvoj"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -68,6 +70,11 @@
     "titre": "beynini yeniden kuran 5 felsefi fikir",
     "image": "images/cerveau-34.jpg",
     "legende": "(üçüncü bölüm)"
+   },
+   "sr": {
+    "titre": "5 filozofskih ideja koje ti prespajaju mozak",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(treći deo)"
    }
   },
   {
@@ -111,6 +118,11 @@
     "titre": "Memento mori",
     "texte": "\"öleceğini unutma.\" stoacılar bunu günleri boşa harcamamak için kullanırdı. marcus aurelius şöyle yazdı: hayattan şu an ayrılabilirsin, yaptığını, söylediğini ve düşündüğünü buna göre belirle",
     "image": "images/vanite.jpg"
+   },
+   "sr": {
+    "titre": "Memento mori",
+    "texte": "\"seti se da ćeš umreti.\" stoici su to koristili da prestanu da traće dane. marko aurelije je pisao: mogao bi da napustiš život odmah, neka to odluči šta radiš, govoriš i misliš",
+    "image": "images/vanite.jpg"
    }
   },
   {
@@ -153,6 +165,11 @@
    "tr": {
     "titre": "Deneyim makinesi",
     "texte": "1974'te robert nozick sordu: sana sonsuza kadar kusursuz ama sahte bir hayat veren bir makineye bağlanır mıydın? çoğu insan hayır diyor. demek ki hazdan fazlasını istiyoruz",
+    "image": "images/machine-experience.jpg"
+   },
+   "sr": {
+    "titre": "Mašina iskustava",
+    "texte": "1974. robert nozick je pitao: da li bi se priključio na mašinu koja ti zauvek daje savršen lažni život? većina kaže ne. znači, želimo više od zadovoljstva",
     "image": "images/machine-experience.jpg"
    }
   },
@@ -198,6 +215,11 @@
     "titre": "Sophia'da günde bir ders",
     "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. günde bir büyük fikir",
     "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. jedna velika ideja dnevno",
+    "telephone": "cours"
    }
   },
   {
@@ -241,6 +263,11 @@
     "titre": "Wu wei",
     "texte": "zorlamadan hareket etmeyi anlatan taocu fikir. taşı onunla savaşmadan yenen su gibi. tao te ching'de geçiyor, 2.000 yıldan eski",
     "image": "images/paysage-wang.jpg"
+   },
+   "sr": {
+    "titre": "Wu wei",
+    "texte": "taoistička ideja delovanja bez sile. kao voda, koja pobeđuje kamen tako što se ne bori s njim. nalazi se u tao te đingu, starom više od 2.000 godina",
+    "image": "images/paysage-wang.jpg"
    }
   },
   {
@@ -283,6 +310,11 @@
    "tr": {
     "titre": "Tramvay problemi",
     "texte": "philippa foot, 1967: kontrolden çıkmış bir tramvay beş kişiyi öldürecek, meğer ki bir kolu çekip bir kişiyi öldüresin. çoğu çeker. sonraki bir versiyonda bir adamı köprüden itmen gerekiyor. çoğu hayır der",
+    "image": "images/aiguillage.jpg"
+   },
+   "sr": {
+    "titre": "Problem tramvaja",
+    "texte": "philippa foot, 1967: odbegli tramvaj će ubiti pet ljudi, osim ako povučeš polugu i ubiješ jednog. većina kaže povuci. u kasnijoj verziji treba da gurneš čoveka s mosta. većina kaže ne",
     "image": "images/aiguillage.jpg"
    }
   }

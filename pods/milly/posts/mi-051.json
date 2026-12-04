@@ -1,0 +1,773 @@
+{
+ "id": "mi-051",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7681333188714646814",
+  "vues": 367000,
+  "publie_le": "2026-09-03",
+  "accroche": "The secret / to / Memorizing / Anything"
+ },
+ "fond": "gris",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "fbca5151-5443-4f10-a3ac-3b93ce51ebbe",
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7487620221440674582"
+ },
+ "notes": "Déclinaison G2 de mi-009 « The secret to Understanding Anything » (ligne 2 de la boîte du 04/12, 3/3 ; passages es-419 5,8 k vues r 7,75 et tr 2,4 k r 3) : même promesse, autres mots (« How to grasp any Difficult Idea »), autres conseils que mi-009, mi-030, mi-032 et mi-035, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : des étudiants qui se posaient entre eux des questions guidées (« pourquoi… », « quelle différence entre… ») après un cours le comprenaient mieux que ceux qui se le résumaient ou en discutaient librement (King, American Educational Research Journal 1992) ; des élèves qui s'attaquaient seuls à un problème complexe avant le cours réussissaient mieux ensuite les problèmes de transfert que ceux qui avaient eu le cours d'abord (Kapur, Cognition and Instruction 2008) ; quand l'esprit vagabonde en lisant, on comprend moins bien et on construit moins bien le modèle de l'histoire (Smallwood, McSpadden et Schooler, Memory & Cognition 2008). 11 langues. Images : banque (tep, golgi, synapse), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to grasp any Difficult Idea",
+  "fr": "Comment saisir une idée difficile",
+  "es": "Cómo captar cualquier idea difícil",
+  "es-419": "Cómo captar cualquier idea difícil",
+  "it": "Come afferrare qualsiasi idea difficile",
+  "tr": "Her zor fikri nasıl kavrarsın",
+  "pt-BR": "Como captar qualquer ideia difícil",
+  "sl": "Kako dojeti katero koli težko idejo",
+  "hr": "Kako shvatiti bilo koju tešku ideju",
+  "de": "Wie du jede schwierige Idee begreifst",
+  "hu": "Hogyan érts meg bármilyen nehéz gondolatot"
+ },
+ "legendes": {
+  "en": "hard ideas get easier with the right questions #learning #understanding #studytips #brain #psychology",
+  "fr": "les idées dures deviennent plus simples avec les bonnes questions #apprendre #comprendre #méthodedetravail #cerveau #psychologie",
+  "es": "las ideas difíciles se aclaran con buenas preguntas #aprender #entender #técnicasdeestudio #cerebro #psicología",
+  "es-419": "las ideas difíciles se aclaran con buenas preguntas #aprender #entender #tipsdeestudio #cerebro #psicología",
+  "it": "le idee difficili si chiariscono con le domande giuste #imparare #capire #metododistudio #cervello #psicologia",
+  "tr": "doğru sorularla zor fikirler kolaylaşır #öğrenme #anlamak #dersçalışma #beyin #psikoloji",
+  "pt-BR": "ideias difíceis ficam mais claras com boas perguntas #aprender #entender #dicasdeestudo #cerebro #psicologia",
+  "sl": "težke ideje se razjasnijo s pravimi vprašanji #učenje #razumevanje #učnenavade #možgani #psihologija",
+  "hr": "teške ideje postanu jasnije uz prava pitanja #učenje #razumijevanje #tehnikeučenja #mozak #psihologija",
+  "de": "schwere ideen werden mit den richtigen fragen leichter #lernen #verstehen #lerntipps #gehirn #psychologie",
+  "hu": "a nehéz gondolatok a jó kérdésektől lesznek könnyebbek #tanulás #megértés #tanulásimódszerek #agy #pszichológia"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/tep.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to grasp any",
+      "taille": "petit"
+     },
+     {
+      "t": "Difficult",
+      "taille": "grand"
+     },
+     {
+      "t": "Idea",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Saisir",
+      "taille": "grand"
+     },
+     {
+      "t": "une idée",
+      "taille": "petit"
+     },
+     {
+      "t": "Difficile",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Captar",
+      "taille": "grand"
+     },
+     {
+      "t": "cualquier idea",
+      "taille": "petit"
+     },
+     {
+      "t": "Difícil",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Captar",
+      "taille": "grand"
+     },
+     {
+      "t": "cualquier idea",
+      "taille": "petit"
+     },
+     {
+      "t": "Difícil",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Afferrare",
+      "taille": "grand"
+     },
+     {
+      "t": "qualsiasi idea",
+      "taille": "petit"
+     },
+     {
+      "t": "Difficile",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Her",
+      "taille": "petit"
+     },
+     {
+      "t": "Zor Fikri",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Kavrarsın",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Captar",
+      "taille": "grand"
+     },
+     {
+      "t": "qualquer ideia",
+      "taille": "petit"
+     },
+     {
+      "t": "Difícil",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Dojeti",
+      "taille": "grand"
+     },
+     {
+      "t": "katero koli",
+      "taille": "petit"
+     },
+     {
+      "t": "Težko Idejo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Shvatiti",
+      "taille": "grand"
+     },
+     {
+      "t": "bilo koju",
+      "taille": "petit"
+     },
+     {
+      "t": "Tešku Ideju",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du jede",
+      "taille": "petit"
+     },
+     {
+      "t": "Schwierige Idee",
+      "taille": "grand"
+     },
+     {
+      "t": "Begreifst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan érts meg",
+      "taille": "petit"
+     },
+     {
+      "t": "bármilyen",
+      "taille": "petit"
+     },
+     {
+      "t": "Nehéz Gondolatot",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Ask Better Questions",
+    "blocs": [
+     {
+      "p": "Understanding grows from questions. After a lecture, students who quizzed each other with guided questions like “why…?” and “what is the difference between…?” understood the material better than students who summarised it or discussed it freely."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "When you study, turn each idea into a “why” or “how is this different from…” question, and answer it in your own words."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Pose de meilleures questions",
+    "blocs": [
+     {
+      "p": "La compréhension naît des questions. Après un cours, des étudiants qui s'interrogeaient entre eux avec des questions guidées comme « pourquoi… ? » ou « quelle différence entre… ? » comprenaient mieux la matière que ceux qui la résumaient ou en discutaient librement."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Quand tu étudies, transforme chaque idée en question « pourquoi » ou « en quoi est-ce différent de… », et réponds avec tes mots."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Haz mejores preguntas",
+    "blocs": [
+     {
+      "p": "La comprensión nace de las preguntas. Tras una clase, los estudiantes que se interrogaban entre sí con preguntas guiadas como «¿por qué…?» o «¿qué diferencia hay entre…?» entendían mejor la materia que quienes la resumían o la comentaban libremente."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Cuando estudies, convierte cada idea en una pregunta de «por qué» o «en qué se diferencia de…» y respóndela con tus palabras."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Haz mejores preguntas",
+    "blocs": [
+     {
+      "p": "La comprensión nace de las preguntas. Después de una clase, los estudiantes que se hacían entre sí preguntas guiadas como «¿por qué…?» o «¿qué diferencia hay entre…?» entendían mejor el tema que quienes lo resumían o lo platicaban libremente."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Cuando estudies, convierte cada idea en una pregunta de «por qué» o «en qué se diferencia de…» y respóndela con tus propias palabras."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Fai domande migliori",
+    "blocs": [
+     {
+      "p": "La comprensione nasce dalle domande. Dopo una lezione, gli studenti che si interrogavano a vicenda con domande guidate come «perché…?» o «che differenza c'è tra…?» capivano meglio la materia di chi la riassumeva o ne discuteva liberamente."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Quando studi, trasforma ogni idea in una domanda «perché» o «in cosa è diverso da…» e rispondi con parole tue."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Daha iyi sorular sor",
+    "blocs": [
+     {
+      "p": "Anlamak sorulardan doğar. Bir dersten sonra birbirlerine “neden…?” ya da “…ile farkı ne?” gibi yönlendirilmiş sorular soran öğrenciler, konuyu özetleyenlerden ya da serbestçe tartışanlardan daha iyi anladı."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Çalışırken her fikri bir “neden” ya da “bundan farkı ne” sorusuna çevir ve kendi kelimelerinle cevapla."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Faça perguntas melhores",
+    "blocs": [
+     {
+      "p": "A compreensão nasce das perguntas. Depois de uma aula, alunos que se faziam perguntas guiadas como «por que…?» ou «qual a diferença entre…?» entenderam melhor a matéria do que quem resumia ou conversava livremente sobre ela."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Quando estudar, transforme cada ideia numa pergunta de «por que» ou «em que isso difere de…» e responda com suas palavras."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Postavljaj boljša vprašanja",
+    "blocs": [
+     {
+      "p": "Razumevanje raste iz vprašanj. Po predavanju so študenti, ki so drug drugega spraševali z vodenimi vprašanji, kot sta »zakaj …?« in »v čem je razlika med …?«, snov razumeli bolje kot tisti, ki so jo povzemali ali o njej prosto razpravljali."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Ko se učiš, vsako zamisel spremeni v vprašanje »zakaj« ali »v čem se razlikuje od …« in nanj odgovori s svojimi besedami."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Postavljaj bolja pitanja",
+    "blocs": [
+     {
+      "p": "Razumijevanje raste iz pitanja. Nakon predavanja studenti koji su jedni druge ispitivali vođenim pitanjima poput »zašto…?« i »koja je razlika između…?« bolje su razumjeli gradivo od onih koji su ga sažimali ili o njemu slobodno raspravljali."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Kad učiš, svaku ideju pretvori u pitanje »zašto« ili »po čemu se razlikuje od…« i odgovori svojim riječima."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Stell bessere Fragen",
+    "blocs": [
+     {
+      "p": "Verständnis wächst aus Fragen. Nach einer Vorlesung verstanden Studierende, die sich gegenseitig mit gelenkten Fragen wie „Warum …?“ oder „Was ist der Unterschied zwischen …?“ abfragten, den Stoff besser als jene, die ihn zusammenfassten oder frei diskutierten."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Mach beim Lernen aus jeder Idee eine „Warum“- oder „Worin unterscheidet sich das von …“-Frage und beantworte sie in eigenen Worten."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tegyél fel jobb kérdéseket",
+    "blocs": [
+     {
+      "p": "A megértés kérdésekből nő. Egy előadás után azok a diákok, akik irányított kérdésekkel – „miért…?”, „mi a különbség… között?” – kérdezték ki egymást, jobban megértették az anyagot, mint akik összefoglalták vagy szabadon megbeszélték."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Tanulás közben minden gondolatból csinálj egy „miért” vagy „miben különbözik ettől…” kérdést, és válaszolj rá a saját szavaiddal."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Struggle With It First",
+    "blocs": [
+     {
+      "p": "Wrestling with a hard problem before the lesson prepares your mind for it. Students who tried to solve a complex problem on their own before being taught did better on new problems afterwards than students who were taught first."
+     },
+     {
+      "p": "Try first, then learn: every evening, like a training session, one short lesson, guessing the answers before reading them."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Attaque-toi d'abord au problème",
+    "blocs": [
+     {
+      "p": "S'attaquer à un problème difficile avant le cours prépare l'esprit. Des élèves qui essayaient seuls de résoudre un problème complexe avant qu'on le leur enseigne réussissaient mieux ensuite les nouveaux problèmes que ceux qui avaient eu le cours d'abord."
+     },
+     {
+      "p": "Essaie d'abord, apprends ensuite : chaque soir, comme une séance d'entraînement, une courte leçon en devinant les réponses avant de les lire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Pelea primero con ella",
+    "blocs": [
+     {
+      "p": "Enfrentarte a un problema difícil antes de la clase prepara la mente. Alumnos que intentaban resolver solos un problema complejo antes de que se lo enseñaran resolvían luego mejor problemas nuevos que quienes recibían la clase primero."
+     },
+     {
+      "p": "Primero intenta, luego aprende: cada noche, como una sesión de entrenamiento, una lección corta adivinando las respuestas antes de leerlas."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Primero pelea con ella",
+    "blocs": [
+     {
+      "p": "Enfrentarte a un problema difícil antes de la clase prepara la mente. Alumnos que intentaban resolver solos un problema complejo antes de que se los enseñaran resolvían después mejor problemas nuevos que quienes tomaban la clase primero."
+     },
+     {
+      "p": "Primero intenta, luego aprende: cada noche, como una sesión de entrenamiento, una lección corta adivinando las respuestas antes de leerlas."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Prima lotta con il problema",
+    "blocs": [
+     {
+      "p": "Affrontare un problema difficile prima della lezione prepara la mente. Gli studenti che provavano da soli a risolvere un problema complesso prima che venisse spiegato risolvevano poi meglio problemi nuovi di chi aveva avuto la lezione prima."
+     },
+     {
+      "p": "Prima prova, poi impara: ogni sera, come un allenamento, una breve lezione indovinando le risposte prima di leggerle."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Önce onunla boğuş",
+    "blocs": [
+     {
+      "p": "Dersten önce zor bir problemle uğraşmak zihni hazırlar. Konu anlatılmadan önce karmaşık bir problemi tek başına çözmeye çalışan öğrenciler, sonra yeni problemlerde önce dersi alanlardan daha başarılı oldu."
+     },
+     {
+      "p": "Önce dene, sonra öğren: her akşam bir antrenman gibi, cevapları okumadan önce tahmin ederek kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Brigue com ela primeiro",
+    "blocs": [
+     {
+      "p": "Encarar um problema difícil antes da aula prepara a mente. Alunos que tentavam resolver sozinhos um problema complexo antes de aprender o conteúdo resolviam depois problemas novos melhor do que quem teve a aula primeiro."
+     },
+     {
+      "p": "Tente primeiro, aprenda depois: toda noite, como um treino, uma lição curta chutando as respostas antes de ler."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Najprej se spopadi z njo",
+    "blocs": [
+     {
+      "p": "Spopad s težkim problemom pred poukom pripravi um. Učenci, ki so pred razlago sami poskušali rešiti zapleten problem, so pozneje bolje reševali nove probleme kot tisti, ki so najprej dobili razlago."
+     },
+     {
+      "p": "Najprej poskusi, nato se uči: vsak večer, kot trening, kratka lekcija, pri kateri odgovore ugibaš, preden jih prebereš."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Najprije se uhvati ukoštac s njom",
+    "blocs": [
+     {
+      "p": "Borba s teškim problemom prije nastave priprema um. Učenici koji su prije objašnjenja sami pokušali riješiti složen problem poslije su bolje rješavali nove probleme od onih koji su najprije dobili objašnjenje."
+     },
+     {
+      "p": "Najprije pokušaj, zatim uči: svake večeri, kao trening, kratka lekcija u kojoj pogađaš odgovore prije nego što ih pročitaš."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Kämpf dich zuerst daran ab",
+    "blocs": [
+     {
+      "p": "Sich vor dem Unterricht an einem schweren Problem abzumühen, bereitet den Kopf vor. Schüler, die ein komplexes Problem allein zu lösen versuchten, bevor es erklärt wurde, lösten danach neue Aufgaben besser als jene, die zuerst den Unterricht bekamen."
+     },
+     {
+      "p": "Erst versuchen, dann lernen: Jeden Abend, wie eine Trainingseinheit, eine kurze Lektion, bei der du die Antworten errätst, bevor du sie liest."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Előbb birkózz meg vele",
+    "blocs": [
+     {
+      "p": "Ha egy nehéz problémával az óra előtt birkózol, az felkészíti az elmét. Azok a diákok, akik a magyarázat előtt egyedül próbáltak megoldani egy összetett problémát, utána jobban megoldották az új feladatokat, mint akik előbb kapták meg az órát."
+     },
+     {
+      "p": "Előbb próbáld, aztán tanuld: minden este, mint egy edzés, egy rövid lecke, amelynél kitalálod a válaszokat, mielőtt elolvasnád őket."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Notice When Your Mind Drifts",
+    "blocs": [
+     {
+      "p": "You can read a whole page without taking anything in. When people's minds wandered while reading a story, they understood it less well and built a poorer picture of what was going on."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Read difficult texts in short blocks. At the end of each paragraph, check: can I say what it meant? If not, go back now."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Remarque quand ton esprit s'évade",
+    "blocs": [
+     {
+      "p": "On peut lire une page entière sans rien retenir. Quand l'esprit des gens vagabondait pendant la lecture d'une histoire, ils la comprenaient moins bien et s'en faisaient une image plus pauvre."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Lis les textes difficiles par petits blocs. À la fin de chaque paragraphe, vérifie : est-ce que je peux dire ce que ça voulait dire ? Sinon, reviens en arrière tout de suite."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Fíjate cuando tu mente se va",
+    "blocs": [
+     {
+      "p": "Puedes leer una página entera sin quedarte con nada. Cuando la mente de la gente divagaba mientras leía una historia, la entendía peor y se hacía una idea más pobre de lo que pasaba."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Lee los textos difíciles en bloques cortos. Al final de cada párrafo, comprueba: ¿puedo decir qué significaba? Si no, vuelve atrás ya."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Date cuenta cuando tu mente se va",
+    "blocs": [
+     {
+      "p": "Puedes leer una página entera sin quedarte con nada. Cuando la mente de las personas divagaba mientras leían una historia, la entendían peor y se hacían una idea más pobre de lo que pasaba."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Lee los textos difíciles en bloques cortos. Al final de cada párrafo, revisa: ¿puedo decir qué significaba? Si no, regresa de inmediato."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Accorgiti quando la mente vaga",
+    "blocs": [
+     {
+      "p": "Puoi leggere un'intera pagina senza assorbire nulla. Quando la mente delle persone vagava durante la lettura di una storia, la capivano peggio e se ne facevano un'idea più povera."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Leggi i testi difficili a piccoli blocchi. Alla fine di ogni paragrafo verifica: so dire cosa significava? Se no, torna indietro subito."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Zihnin dalınca fark et",
+    "blocs": [
+     {
+      "p": "Hiçbir şey almadan koca bir sayfa okuyabilirsin. İnsanların zihni bir hikâye okurken dağıldığında, onu daha az anladılar ve olanlar hakkında daha zayıf bir resim kurdular."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Zor metinleri kısa bloklar hâlinde oku. Her paragrafın sonunda kontrol et: ne anlama geldiğini söyleyebilir miyim? Söyleyemiyorsan hemen geri dön."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Perceba quando a mente vagueia",
+    "blocs": [
+     {
+      "p": "Dá para ler uma página inteira sem absorver nada. Quando a mente das pessoas vagava durante a leitura de uma história, elas entendiam menos e formavam uma imagem mais pobre do que acontecia."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Leia textos difíceis em blocos curtos. No fim de cada parágrafo, confira: consigo dizer o que isso queria dizer? Se não, volte na hora."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Opazi, ko misli odtavajo",
+    "blocs": [
+     {
+      "p": "Lahko prebereš celo stran, ne da bi kaj ostalo. Ko so ljudem med branjem zgodbe misli odtavale, so jo slabše razumeli in si o dogajanju ustvarili revnejšo predstavo."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Težka besedila beri v kratkih delih. Na koncu vsakega odstavka preveri: ali znam povedati, kaj je pomenil? Če ne, se takoj vrni."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Primijeti kad ti um odluta",
+    "blocs": [
+     {
+      "p": "Možeš pročitati cijelu stranicu, a da ti ništa ne ostane. Kad je ljudima um lutao tijekom čitanja priče, slabije su je razumjeli i stvorili siromašniju sliku onoga što se događa."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Teške tekstove čitaj u kratkim dijelovima. Na kraju svakog odlomka provjeri: znam li reći što je značio? Ako ne, odmah se vrati."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Merk, wenn deine Gedanken abschweifen",
+    "blocs": [
+     {
+      "p": "Man kann eine ganze Seite lesen, ohne etwas aufzunehmen. Wenn Menschen beim Lesen einer Geschichte gedanklich abschweiften, verstanden sie sie schlechter und machten sich ein dürftigeres Bild vom Geschehen."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Lies schwierige Texte in kurzen Abschnitten. Prüf am Ende jedes Absatzes: Kann ich sagen, was er bedeutet? Wenn nicht, geh sofort zurück."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Vedd észre, ha elkalandozol",
+    "blocs": [
+     {
+      "p": "El lehet olvasni egy egész oldalt úgy, hogy semmi nem marad meg. Amikor az emberek gondolatai egy történet olvasása közben elkalandoztak, rosszabbul értették, és szegényesebb képet alkottak a történtekről."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "A nehéz szövegeket olvasd rövid részekben. Minden bekezdés végén ellenőrizd: el tudom mondani, mit jelentett? Ha nem, azonnal lapozz vissza."
+     }
+    ]
+   }
+  }
+ ]
+}

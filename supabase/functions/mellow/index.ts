@@ -355,8 +355,8 @@ async function annonce(corps: Record<string, unknown>) {
   const liste = (suivis ?? []) as { poster_id: string; email: string }[];
   const ids = liste.map((s) => s.poster_id);
   const [profils, hubs, faits] = await Promise.all([
-    parLots<{ id: string; prenom: string | null; canal_paie: string | null; is_active: boolean; ruul_jeton: string | null }>(ids, (lot) =>
-      supabase.from("profiles").select("id, prenom, canal_paie, is_active, ruul_jeton").in("id", lot)),
+    parLots<{ id: string; prenom: string | null; canal_paie: string | null; is_active: boolean; relances_stop_at: string | null; ruul_jeton: string | null }>(ids, (lot) =>
+      supabase.from("profiles").select("id, prenom, canal_paie, is_active, relances_stop_at, ruul_jeton").in("id", lot)),
     parLots<{ profile_id: string; pays_code: string | null }>(ids, (lot) => supabase.from("hub_posteurs").select("profile_id, pays_code").in("profile_id", lot)),
     parLots<{ empreinte: string }>(ids.map((id) => `annonce:${cle}:${id}`), (lot) =>
       supabase.from("mellow_evenements").select("empreinte").in("empreinte", lot)),
@@ -371,6 +371,8 @@ async function annonce(corps: Record<string, unknown>) {
     const p = profil.get(s.poster_id);
     if (deja.has(`annonce:${cle}:${s.poster_id}`)) { ignorer("déjà envoyé"); continue; }
     if (!p?.is_active) { ignorer("inactif"); continue; }
+    // 04/12 : un posteur qui a demandé l'arrêt (relances_stop_at) ne reçoit plus d'annonce.
+    if (p.relances_stop_at) { ignorer("arrêt demandé"); continue; }
     if (!["ruul", "mellow"].includes(String(p.canal_paie))) { ignorer("autre canal de paie"); continue; }
     if (pays.get(s.poster_id) === "US") { ignorer("US (reste sur Ruul)"); continue; }
     if (!s.email || adresseDeConnexion(s.email)) { ignorer("pas d'adresse perso"); continue; }

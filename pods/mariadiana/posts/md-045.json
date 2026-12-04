@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings That Broke My Heart A Little"
+  "en": "Paintings That Broke My Heart A Little",
+  "el": "Πίνακες που μου ράγισαν την καρδιά",
+  "es-419": "Pinturas que me rompieron el corazón",
+  "it": "Quadri che mi hanno spezzato il cuore",
+  "fr": "Des tableaux qui m'ont brisé le cœur",
+  "hu": "Festmények, amik összetörték a szívem",
+  "sr": "Slike koje su mi slomile srce",
+  "hr": "Slike koje su mi slomile srce",
+  "lv": "Gleznas, kas salauza man sirdi",
+  "ro": "Tablouri care mi-au frânt inima",
+  "pt-BR": "Pinturas que partiram meu coração",
+  "cs": "Obrazy, které mi zlomily srdce",
+  "de": "Gemälde, die mir das Herz brachen",
+  "tr": "Kalbimi biraz kıran tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #vangogh #bouguereau #museum"
+  "en": "#arthistory #painting #vangogh #bouguereau #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #βανγκογκ #μπουγκρό #μουσείο",
+  "es-419": "#historiadelarte #pintura #vangogh #bouguereau #museo",
+  "it": "#storiadellarte #pittura #vangogh #bouguereau #museo",
+  "fr": "#histoiredelart #peinture #vangogh #bouguereau #musée",
+  "hu": "#művészettörténet #festészet #vangogh #bouguereau #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #vangog #bugro #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #vangogh #bouguereau #muzej",
+  "lv": "#mākslasvēsture #glezniecība #vangogs #bugro #muzejs",
+  "ro": "#istoriaartei #pictură #vangogh #bouguereau #muzeu",
+  "pt-BR": "#históriadaarte #pintura #vangogh #bouguereau #museu",
+  "cs": "#dějinyumění #malířství #vangogh #bouguereau #muzeum",
+  "de": "#kunstgeschichte #malerei #vangogh #bouguereau #museum",
+  "tr": "#sanattarihi #resim #vangogh #bouguereau #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
    "image": "images/pinterest/pin5-03.jpg",
    "en": {
     "titre": "Paintings That Broke My Heart A Little"
+   },
+   "el": {
+    "titre": "Πίνακες που μου ράγισαν την καρδιά"
+   },
+   "es-419": {
+    "titre": "Pinturas que me rompieron el corazón"
+   },
+   "it": {
+    "titre": "Quadri che mi hanno spezzato il cuore"
+   },
+   "fr": {
+    "titre": "Des tableaux qui m'ont brisé le cœur"
+   },
+   "hu": {
+    "titre": "Festmények, amik összetörték a szívem"
+   },
+   "sr": {
+    "titre": "Slike koje su mi slomile srce"
+   },
+   "hr": {
+    "titre": "Slike koje su mi slomile srce"
+   },
+   "lv": {
+    "titre": "Gleznas, kas salauza man sirdi"
+   },
+   "ro": {
+    "titre": "Tablouri care mi-au frânt inima"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que partiram meu coração"
+   },
+   "cs": {
+    "titre": "Obrazy, které mi zlomily srdce"
+   },
+   "de": {
+    "titre": "Gemälde, die mir das Herz brachen"
+   },
+   "tr": {
+    "titre": "Kalbimi biraz kıran tablolar"
    }
   },
   {
@@ -61,6 +126,71 @@
    "en": {
     "titre": "Self-Portrait with a Straw Hat",
     "texte": "was painted in Paris in 1887. Van Gogh was so short of money that he painted it on the back of an older canvas, The Potato Peeler.",
+    "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Αυτοπροσωπογραφία με ψάθινο καπέλο",
+    "texte": "ζωγραφίστηκε στο Παρίσι το 1887. Ο Βαν Γκογκ είχε τόσο λίγα χρήματα που τη ζωγράφισε στην πίσω πλευρά ενός παλιότερου καμβά, της Γυναίκας που καθαρίζει πατάτες.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "es-419": {
+    "titre": "Autorretrato con sombrero de paja",
+    "texte": "fue pintado en París en 1887. Van Gogh tenía tan poco dinero que lo pintó en el reverso de un lienzo anterior, La pelapapas.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "Autoritratto con cappello di paglia",
+    "texte": "fu dipinto a Parigi nel 1887. Van Gogh aveva così pochi soldi che lo dipinse sul retro di una tela precedente, La pelatrice di patate.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "Autoportrait au chapeau de paille",
+    "texte": "a été peint à Paris en 1887. Van Gogh avait si peu d'argent qu'il l'a peint au dos d'une toile plus ancienne, L'Éplucheuse de pommes de terre.",
+    "artiste": "Vincent van Gogh"
+   },
+   "hu": {
+    "titre": "Önarckép szalmakalapban",
+    "texte": "1887-ben készült Párizsban. Van Goghnak olyan kevés pénze volt, hogy egy régebbi vászna, a Krumplihámozó nő hátoldalára festette.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "Autoportret sa slamnatim šeširom",
+    "texte": "naslikan je u Parizu 1887. Van Gog je imao toliko malo novca da ga je naslikao na poleđini starijeg platna, Žene koja ljušti krompir.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "Autoportret sa slamnatim šeširom",
+    "texte": "naslikan je u Parizu 1887. Van Gogh je imao tako malo novca da ga je naslikao na poleđini starijeg platna, Žene koja guli krumpir.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "Pašportrets salmu cepurē",
+    "texte": "gleznots Parīzē 1887. gadā. Van Gogam bija tik maz naudas, ka viņš to uzgleznoja uz vecāka audekla, Kartupeļu mizotājas, otras puses.",
+    "artiste": "Vincents van Gogs"
+   },
+   "ro": {
+    "titre": "Autoportret cu pălărie de paie",
+    "texte": "a fost pictat la Paris în 1887. Van Gogh avea atât de puțini bani încât l-a pictat pe spatele unei pânze mai vechi, Femeia care curăță cartofi.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "Autorretrato com chapéu de palha",
+    "texte": "foi pintado em Paris em 1887. Van Gogh tinha tão pouco dinheiro que o pintou no verso de uma tela mais antiga, A descascadora de batatas.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Autoportrét se slaměným kloboukem",
+    "texte": "vznikl v Paříži v roce 1887. Van Gogh měl tak málo peněz, že ho namaloval na rub staršího plátna, Ženy loupající brambory.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "Selbstbildnis mit Strohhut",
+    "texte": "wurde 1887 in Paris gemalt. Van Gogh hatte so wenig Geld, dass er es auf die Rückseite einer älteren Leinwand malte, der Kartoffelschälerin.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "Hasır Şapkalı Otoportre",
+    "texte": "1887'de Paris'te yapıldı. Van Gogh'un o kadar az parası vardı ki onu daha eski bir tuvalin, Patates Soyan Kadın'ın arkasına yaptı.",
     "artiste": "Vincent van Gogh"
    }
   },
@@ -71,6 +201,71 @@
     "titre": "Andromache and Astyanax",
     "texte": "shows Hector's widow holding their little son. After his companion, the painter Constance Mayer, died in 1821, Prud'hon never recovered. He left this canvas unfinished, and a pupil completed it.",
     "artiste": "Pierre-Paul Prud'hon"
+   },
+   "el": {
+    "titre": "Ανδρομάχη και Αστυάναξ",
+    "texte": "δείχνει τη χήρα του Έκτορα να κρατά τον μικρό τους γιο. Όταν πέθανε η σύντροφός του, η ζωγράφος Κονστάνς Μαγιέρ, το 1821, ο Προυντόν δεν συνήλθε ποτέ. Άφησε τον καμβά ημιτελή και τον ολοκλήρωσε ένας μαθητής του.",
+    "artiste": "Πιερ-Πωλ Προυντόν"
+   },
+   "es-419": {
+    "titre": "Andrómaca y Astianacte",
+    "texte": "muestra a la viuda de Héctor con su pequeño hijo en brazos. Tras la muerte de su compañera, la pintora Constance Mayer, en 1821, Prud'hon nunca se recuperó. Dejó este lienzo inacabado y un alumno lo terminó.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "it": {
+    "titre": "Andromaca e Astianatte",
+    "texte": "mostra la vedova di Ettore con il loro bambino tra le braccia. Dopo la morte della sua compagna, la pittrice Constance Mayer, nel 1821, Prud'hon non si riprese più. Lasciò la tela incompiuta e la terminò un allievo.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "fr": {
+    "titre": "Andromaque et Astyanax",
+    "texte": "montre la veuve d'Hector serrant leur petit garçon. Après la mort de sa compagne, la peintre Constance Mayer, en 1821, Prud'hon ne s'en est jamais remis. Il a laissé la toile inachevée, et un élève l'a terminée.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "hu": {
+    "titre": "Andromakhé és Asztüanax",
+    "texte": "Hektór özvegyét mutatja kisfiukkal a karjában. Miután 1821-ben meghalt élettársa, Constance Mayer festőnő, Prud'hon soha nem tért magához. A vásznat befejezetlenül hagyta, egy tanítványa fejezte be.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "sr": {
+    "titre": "Andromaha i Astijanakt",
+    "texte": "prikazuje Hektorovu udovicu sa njihovim malim sinom u naručju. Posle smrti svoje družice, slikarke Konstans Majer, 1821, Pridon se nikada nije oporavio. Platno je ostavio nedovršeno, a dovršio ga je jedan učenik.",
+    "artiste": "Pjer-Pol Pridon"
+   },
+   "hr": {
+    "titre": "Andromaha i Astijanaks",
+    "texte": "prikazuje Hektorovu udovicu s njihovim malim sinom u naručju. Nakon smrti svoje družice, slikarice Constance Mayer, 1821., Prud'hon se nikad nije oporavio. Platno je ostavio nedovršeno, a dovršio ga je jedan učenik.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "lv": {
+    "titre": "Andromahe un Astianakts",
+    "texte": "rāda Hektora atraitni ar viņu mazo dēlu rokās. Pēc savas dzīvesbiedres, gleznotājas Konstansas Maijeras, nāves 1821. gadā Prudons tā arī neatguvās. Audeklu viņš atstāja nepabeigtu, un to pabeidza kāds skolnieks.",
+    "artiste": "Pjērs Pols Prudons"
+   },
+   "ro": {
+    "titre": "Andromaca și Astyanax",
+    "texte": "o arată pe văduva lui Hector ținându-și în brațe fiul cel mic. După moartea tovarășei sale, pictorița Constance Mayer, în 1821, Prud'hon nu și-a mai revenit niciodată. A lăsat pânza neterminată, iar un elev a încheiat-o.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "pt-BR": {
+    "titre": "Andrômaca e Astíanax",
+    "texte": "mostra a viúva de Heitor com o filho pequeno nos braços. Depois da morte de sua companheira, a pintora Constance Mayer, em 1821, Prud'hon nunca se recuperou. Deixou esta tela inacabada, e um aluno a terminou.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "cs": {
+    "titre": "Andromaché a Astyanax",
+    "texte": "ukazuje Hektorovu vdovu s jejich malým synem v náručí. Po smrti své družky, malířky Constance Mayerové, v roce 1821 se Prud'hon už nikdy nevzpamatoval. Plátno nechal nedokončené a dokončil ho jeho žák.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "de": {
+    "titre": "Andromache und Astyanax",
+    "texte": "zeigt Hektors Witwe mit ihrem kleinen Sohn im Arm. Nach dem Tod seiner Gefährtin, der Malerin Constance Mayer, im Jahr 1821 erholte sich Prud'hon nie mehr. Er ließ die Leinwand unvollendet, ein Schüler stellte sie fertig.",
+    "artiste": "Pierre-Paul Prud'hon"
+   },
+   "tr": {
+    "titre": "Andromakhe ve Astyanaks",
+    "texte": "Hektor'un dul eşini küçük oğullarını kucağında tutarken gösteriyor. Hayat arkadaşı ressam Constance Mayer 1821'de ölünce Prud'hon bir daha kendine gelemedi. Tuvali yarım bıraktı, bir öğrencisi tamamladı.",
+    "artiste": "Pierre-Paul Prud'hon"
    }
   },
   {
@@ -79,6 +274,71 @@
    "en": {
     "titre": "Breton Brother and Sister",
     "texte": "was painted in 1871. Bouguereau outlived four of his five children, and his first wife died in 1877. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "William Bouguereau"
+   },
+   "el": {
+    "titre": "Βρετόνος αδελφός και αδελφή",
+    "texte": "ζωγραφίστηκε το 1871. Ο Μπουγκρό έζησε περισσότερο από τέσσερα από τα πέντε παιδιά του, και η πρώτη του γυναίκα πέθανε το 1877. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Ουίλιαμ Μπουγκρό"
+   },
+   "es-419": {
+    "titre": "Hermanos bretones",
+    "texte": "fue pintado en 1871. Bouguereau sobrevivió a cuatro de sus cinco hijos, y su primera esposa murió en 1877. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "William Bouguereau"
+   },
+   "it": {
+    "titre": "Fratello e sorella bretoni",
+    "texte": "fu dipinto nel 1871. Bouguereau sopravvisse a quattro dei suoi cinque figli, e la sua prima moglie morì nel 1877. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "William Bouguereau"
+   },
+   "fr": {
+    "titre": "Frère et sœur bretons",
+    "texte": "a été peint en 1871. Bouguereau a survécu à quatre de ses cinq enfants, et sa première femme est morte en 1877. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "William Bouguereau"
+   },
+   "hu": {
+    "titre": "Breton testvérek",
+    "texte": "1871-ben készült. Bouguereau öt gyermeke közül négyet túlélt, első felesége pedig 1877-ben halt meg. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "William Bouguereau"
+   },
+   "sr": {
+    "titre": "Bretonski brat i sestra",
+    "texte": "naslikani su 1871. Bugro je nadživeo četvoro od svoje petoro dece, a prva žena mu je umrla 1877. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Vilijam Bugro"
+   },
+   "hr": {
+    "titre": "Bretonski brat i sestra",
+    "texte": "naslikani su 1871. Bouguereau je nadživio četvero od svoje petero djece, a prva mu je žena umrla 1877. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "William Bouguereau"
+   },
+   "lv": {
+    "titre": "Bretoņu brālis un māsa",
+    "texte": "gleznoti 1871. gadā. Bugro pārdzīvoja četrus no saviem pieciem bērniem, un viņa pirmā sieva nomira 1877. gadā. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Viljams Bugro"
+   },
+   "ro": {
+    "titre": "Frate și soră bretoni",
+    "texte": "a fost pictat în 1871. Bouguereau a supraviețuit la patru dintre cei cinci copii ai săi, iar prima lui soție a murit în 1877. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "William Bouguereau"
+   },
+   "pt-BR": {
+    "titre": "Irmão e irmã bretões",
+    "texte": "foi pintado em 1871. Bouguereau sobreviveu a quatro de seus cinco filhos, e sua primeira esposa morreu em 1877. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "William Bouguereau"
+   },
+   "cs": {
+    "titre": "Bretonský bratr a sestra",
+    "texte": "vznikl v roce 1871. Bouguereau přežil čtyři ze svých pěti dětí a jeho první žena zemřela v roce 1877. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "William Bouguereau"
+   },
+   "de": {
+    "titre": "Bretonischer Bruder und Schwester",
+    "texte": "wurde 1871 gemalt. Bouguereau überlebte vier seiner fünf Kinder, und seine erste Frau starb 1877. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "William Bouguereau"
+   },
+   "tr": {
+    "titre": "Bretonlu Kardeşler",
+    "texte": "1871'de yapıldı. Bouguereau beş çocuğundan dördünü toprağa verdi, ilk karısı da 1877'de öldü. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
     "artiste": "William Bouguereau"
    }
   }

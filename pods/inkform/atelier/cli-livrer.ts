@@ -142,9 +142,10 @@ const corps = {
 if (essai) {
   mkdirSync(essai, { recursive: true });
   writeFileSync(join(essai, `${id}.depot.json`), JSON.stringify(corps));
+  console.log(`${id} : corps de ${(JSON.stringify(corps).length / 1e6).toFixed(1)} Mo (HTTP 546 au-delà d'environ 30 Mo : baisse \`qualite\` du post)`);
   console.log(`${id} : écrit dans ${essai} (${Object.keys(decks).join(", ")}, slide Calyra #${app[0] + 1})`);
 } else {
   const r = await appelPod<{ id?: string; langues?: string[]; applications?: Record<string, string[]> }>(corps);
-  if (!r.ok) throw new Error(`${id} : dépôt refusé : ${r.error}`);
+  if (!r.ok) throw new Error(`${id} : dépôt refusé : ${r.error} (corps de ${(JSON.stringify(corps).length / 1e6).toFixed(1)} Mo ; HTTP 546 : trop lourd, baisse \`qualite\` du post)`);
   console.log(`${id} : déposé (livraison ${r.id}) · langues ${r.langues?.join(", ")}${r.applications ? ` · applications ${JSON.stringify(r.applications)}` : ""}`);
 }

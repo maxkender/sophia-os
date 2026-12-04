@@ -94,6 +94,7 @@ import {
   resoudreAffectationSite,
   secretValide,
   zoneEtTarifSignes,
+  canalPaieRecrue,
 } from "../_shared/hub_posteurs.ts";
 import { actionPourJournal, appelReussi, erreurPourJournal } from "../_shared/hub_pont.ts";
 import { lireParLots, lireTout } from "../_shared/lots.ts";
@@ -512,12 +513,16 @@ async function creerPosteur(supabase: Supabase, body: any): Promise<Response> {
   // ceux du pays dans l'OS à cette heure) : un changement de zone plus tard (États-Unis à 30 $) ne touche que les
   // nouvelles recrues. Zones lues dans zones_paie (A, B, C, US…), plus de liste en dur.
   const signes = zoneEtTarifSignes(body, affectation.zone, tarifsZones);
+  // 03/12 (Max) : Mellow pour tous les pays, sauf les États-Unis (Ruul). Un posteur Mellow n'entre pas dans la liste
+  // « à ajouter sur Ruul » (ruul_statut laissé vide) ; son invitation Mellow part de la fonction `mellow`. L'email de
+  // paie donné à la signature reste gardé dans ruul_email (la seule colonne d'email de paie du profil).
+  const canal = canalPaieRecrue(pays);
   const { error: errProfil } = await supabase
     .from("profiles")
     .update({
       manager_id: rattachement.id,
-      canal_paie: "ruul",
-      ruul_statut: "a_ajouter",
+      canal_paie: canal,
+      ...(canal === "ruul" ? { ruul_statut: "a_ajouter" } : {}),
       ruul_email: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailRuul) ? emailRuul : null,
       ruul_zone: signes.zone,
       ruul_tarif_semaine: signes.tarif,

@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o700",
+ "type_bleo": "full_test",
+ "titre": "when a single tulip cost as much as a house #tulipmania #history #flowers #smartgirl #money",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta B. Full test 10/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« tulip » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « when a single tulip cost as much as a house » (retenue : surprise + fleurs), « the history of tulips » (écartée : sèche), « tulip mania explained » (écartée : jargon). Faits vérifiés : arrivées de l'Empire ottoman, les tulipes deviennent un luxe dans les Provinces-Unies, des bulbes « Semper Augustus » vendus à des prix comparables à une maison d'Amsterdam, l'effondrement en février 1637, les tulipes « flammées » rendues ainsi par un virus. Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "ea0f8289",
+   "texte_overlay": "when a single tulip cost as much\nas a house",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "d7b81248",
+   "texte_overlay": "they came from the ottoman empire",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "d7d8678c",
+   "texte_overlay": "the netherlands, 1630s\n\ntulips became the ultimate luxury.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "94adf04b",
+   "texte_overlay": "the striped ones were the most precious\n\nthe stripes came from a virus.",
+   "texte_sophia": "the stripes came from a virus. i read it on an\napp like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "2711b21f",
+   "texte_overlay": "one bulb, one house\n\nthe \"semper augustus\".",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "d3750941",
+   "texte_overlay": "february 1637\n\nprices collapsed overnight.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "59cd67d9",
+   "texte_overlay": "save this",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

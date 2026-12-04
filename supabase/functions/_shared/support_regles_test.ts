@@ -119,6 +119,7 @@ Deno.test("19/11 : demande d'arrêt : samedi, lundi de paie, arrêter de poster 
   const t = texteArret("ruul", JEUDI);
   assertEquals(t, "Your stop request is registered. It will be processed on Saturday 21 Nov. Your last validated weeks will be paid via Ruul with your next payment. You can stop posting from Saturday 21 Nov.");
   assertEquals(texteArret("upwork", JEUDI).includes("Your last week will be paid on Monday 23 Nov via Upwork."), true);
+  assertEquals(texteArret("mellow", JEUDI).includes("Your last week will be paid on Monday 23 Nov via Mellow."), true);
   assertEquals(t.includes("keep posting"), false);
   assertEquals(samediDeTraitement(new Date("2026-11-21T09:00:00Z")), "2026-11-21");
   assertEquals(samediDeTraitement(new Date("2026-11-22T09:00:00Z")), "2026-11-28");

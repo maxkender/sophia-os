@@ -374,6 +374,12 @@ const TESTS = [
     render: () => <SimulerOnboardingCard cohorteRuul />,
   },
   {
+    value: "onboarding-mellow",
+    titreKey: "tests.onboardingMellowTitre",
+    descKey: "tests.onboardingMellowDesc",
+    render: () => <SimulerOnboardingCard cohorteRuul mellow />,
+  },
+  {
     value: "premier-post",
     titreKey: "tests.premierPostTitre",
     descKey: "tests.premierPostDesc",

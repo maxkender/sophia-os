@@ -9,7 +9,9 @@
  * 30/11 (nettoyage, étape 2) : les cartes Problèmes, le Journal, les Réponses officielles et
  * les Règles des bots ne sont plus des pages (onglets ou sections d'une autre page, adresses redirigées).
  */
-export type PageAuto = "aujourdhui" | "reglages" | "overview" | "recruits" | "cohorts" | "decisions" | "sent" | "received" | "needs" | "problems" | "disputes" | "payroll" | "rapport_kills" | "bonus" | "candidats_ruul" | "ruul_suivi" | "upwork_ajouter" | "faq" | "support" | "parrainage" | "slack" | "qualite";
+export type PageAuto = "aujourdhui" | "reglages" | "overview" | "recruits" | "cohorts" | "decisions" | "sent" | "received" | "needs" | "problems" | "disputes" | "payroll" | "rapport_kills" | "bonus" | "candidats_ruul" | "ruul_suivi" | "upwork_ajouter" | "faq" | "support" | "parrainage" | "slack" | "qualite"
+  // 03/12 (Max) : Mellow, admin seulement : hors de PAGES_AUTO (donc hors de ROUTES_HO), au menu après Ruul.
+  | "mellow";
 
 export const PAGES_AUTO: readonly { cle: PageAuto; to: string }[] = [
   // 12/11 (OS clair) : ce que Max doit faire maintenant, et toutes les anciennes pages rangées.
@@ -54,6 +56,9 @@ export const PAGES_AUTO: readonly { cle: PageAuto; to: string }[] = [
   { cle: "qualite", to: "/admin/auto/qualite" },
 ];
 
+/** 03/12 : la page Mellow (admin seulement, route sous la porte admin du routeur). */
+export const CHEMIN_MELLOW = "/admin/auto/mellow";
+
 export const cheminAuto = (cle: PageAuto): string => PAGES_AUTO.find((p) => p.cle === cle)!.to;
 
 /**
@@ -68,13 +73,15 @@ export const HORS_MENU: readonly PageAuto[] = ["problems", "disputes"];
  * ouvertes (même adresse) et rangées dans Réglages › Anciennes pages.
  * Posteurs, Ruul, Décisions et Paie pointent vers les pages actuelles jusqu'à leur refonte.
  */
-export type EntreeMenuAuto = "aujourdhui" | "problemes" | "posteurs" | "ruul" | "upwork" | "decisions" | "rapport_kills" | "paie" | "support" | "reglages";
+export type EntreeMenuAuto = "aujourdhui" | "problemes" | "posteurs" | "ruul" | "mellow" | "upwork" | "decisions" | "rapport_kills" | "paie" | "support" | "reglages";
 export const MENU_AUTO: readonly { cle: EntreeMenuAuto; to: string; page: PageAuto }[] = [
   { cle: "aujourdhui", to: "/admin/auto/aujourdhui", page: "aujourdhui" },
   // 13/11 (Max) : UNE page « Problèmes » dans le menu (🔴 urgent, 🤖 chez les bots, 📅 samedi).
   { cle: "problemes", to: "/admin/auto/problemes", page: "needs" },
   { cle: "posteurs", to: "/admin/auto/recruits", page: "recruits" },
   { cle: "ruul", to: "/admin/auto/ruul", page: "ruul_suivi" },
+  // 03/12 (Max) : la paie Mellow (remplace Ruul hors US). Admin seulement : le menu la cache au Head of Ops.
+  { cle: "mellow", to: CHEMIN_MELLOW, page: "mellow" },
   { cle: "upwork", to: "/admin/auto/upwork-a-ajouter", page: "upwork_ajouter" },
   { cle: "decisions", to: "/admin/auto/decisions", page: "decisions" },
   { cle: "rapport_kills", to: "/admin/auto/rapport-kills", page: "rapport_kills" },

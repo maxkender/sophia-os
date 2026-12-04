@@ -1,0 +1,842 @@
+{
+  "id": "rt-034",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "inventions with wild origin stories",
+    "de": "erfindungen mit irren entstehungsgeschichten",
+    "it": "invenzioni con storie di origine assurde",
+    "sv": "saker som uppfanns på galna sätt",
+    "ro": "invenții cu începuturi de-a dreptul nebune",
+    "hu": "nagyon őrült eredetű találmányok",
+    "fr": "inventions à l'origine complètement folle",
+    "tr": "çıkış hikâyesi çılgın olan icatlar"
+  },
+  "legendes": {
+    "en": "half the things u use every day were invented by accident, by someone nobody remembers.\n\nhappy accidents, everyday objects, inventions that changed everything, machines way ahead of their time and the inventors worth knowing.\n\npick one and look up its story.\n\nsave this for ur next fun fact.\n\n#inventions #history #learning #curiosity #studytok",
+    "de": "die hälfte der dinge, die du jeden tag benutzt, wurde aus versehen erfunden, von jemandem, an den sich keiner erinnert.\n\nglückliche zufälle, alltagsgegenstände, erfindungen, die alles verändert haben, maschinen, die ihrer zeit weit voraus waren, und erfinder, die man kennen sollte.\n\nsuch dir eins aus und lies seine geschichte nach.\n\nspeicher dir das für deinen nächsten fun fact.\n\n#studytok #learning #erfindungen #geschichte #allgemeinwissen",
+    "it": "metà delle cose che usi ogni giorno sono state inventate per caso, da qualcuno che nessuno ricorda.\n\nincidenti fortunati, oggetti di tutti i giorni, invenzioni che hanno cambiato tutto, macchine molto avanti per i loro tempi e gli inventori da conoscere.\n\nscegline una e cerca la sua storia.\n\nsalvalo per la tua prossima curiosità.\n\n#inventions #history #learning #curiosity #studytok #invenzioni #storia #perte",
+    "sv": "hälften av sakerna du använder varje dag uppfanns av en slump, av någon som ingen minns.\n\nlyckliga slumpar, vardagsprylar, uppfinningar som ändrade allt, maskiner långt före sin tid och uppfinnarna som är värda att känna till.\n\nvälj en och kolla upp historien bakom.\n\nspara det här till nästa fun fact.\n\n#uppfinningar #historia #learning #studytok #fördig",
+    "ro": "jumătate din lucrurile pe care le folosești zilnic au fost inventate din greșeală, de cineva de care nu-și amintește nimeni.\n\naccidente fericite, obiecte de zi cu zi, invenții care au schimbat totul, mașinării mult înaintea vremii lor și inventatorii care merită știuți.\n\nalege una și caută-i povestea.\n\nsalvează asta pt următoarea ta curiozitate.\n\n#studytok #learning #inventii #curiozitati #romania",
+    "hu": "a dolgok felét, amiket minden nap használsz, véletlenül találta fel valaki, akire senki nem emlékszik.\n\nszerencsés véletlenek, hétköznapi tárgyak, találmányok, amik mindent megváltoztattak, gépek, amik messze megelőzték a korukat, és feltalálók, akiket érdemes ismerni.\n\nválassz egyet, és nézz utána a történetének.\n\nmentsd el a következő fun factedhez.\n\n#találmányok #történelem #magyartiktok #studytok #learning",
+    "fr": "la moitié des trucs que t'utilises tous les jours ont été inventés par accident, par quelqu'un dont personne se souvient.\n\ndes heureux hasards, des objets du quotidien, des inventions qui ont tout changé, des machines très en avance sur leur temps et les inventeurs à connaître.\n\nchoisis-en une et cherche son histoire.\n\nenregistre ça pour ta prochaine anecdote.\n\n#inventions #histoire #apprendresurtiktok #studytok #learning",
+    "tr": "her gün kullandığın şeylerin yarısı, kimsenin hatırlamadığı biri tarafından tesadüfen icat edildi.\n\nmutlu tesadüfler, gündelik eşyalar, her şeyi değiştiren icatlar, zamanının çok ötesindeki makineler ve tanınmaya değer mucitler.\n\nbirini seç ve hikâyesine bak.\n\nbir sonraki ilginç bilgin için kaydet.\n\n#studytok #learning #icatlar #tarih #keşfet"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/main-globe.jpg": "67c65287-781e-4234-8729-b719ffc8bb10",
+    "images/banque/lanternes-papier.jpg": "cbe6422b-934c-46a0-9de4-34eb08ca2591"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Inventions et inventeurs réels, vérifiés ; aucune marque déposée (Velcro, Post-it… écartés), rien de militaire ni de médical. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : main sur un globe, détail de tableau ancien (67c65287), lanternes de papier dans une salle sombre (cbe6422b, silhouettes sans visage), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/main-globe.jpg",
+          "cadrage": {
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/lanternes-papier.jpg",
+          "cadrage": {
+            "x": 0.35,
+            "y": 0.35
+          }
+        }
+      ],
+      "en": {
+        "titre": "inventions with wild\norigin stories",
+        "sous_titre": "most of them were accidents"
+      },
+      "de": {
+        "titre": "erfindungen mit irrer\nvorgeschichte",
+        "sous_titre": "die meisten waren zufälle"
+      },
+      "it": {
+        "titre": "invenzioni con storie\ndi origine assurde",
+        "sous_titre": "quasi tutte per sbaglio"
+      },
+      "sv": {
+        "titre": "saker som uppfanns\npå galna sätt",
+        "sous_titre": "de flesta kom till av misstag"
+      },
+      "ro": {
+        "titre": "invenții cu începuturi\nde-a dreptul nebune",
+        "sous_titre": "multe au fost accidente"
+      },
+      "hu": {
+        "titre": "nagyon őrült eredetű\ntalálmányok",
+        "sous_titre": "a legtöbb véletlen volt"
+      },
+      "fr": {
+        "titre": "inventions à l'origine\ncomplètement folle",
+        "sous_titre": "souvent nées par accident"
+      },
+      "tr": {
+        "titre": "çıkış hikâyesi çılgın\nolan icatlar",
+        "sous_titre": "çoğu tesadüftü"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Happy Accidents",
+        "sujets": [
+          "Microwave Ovens",
+          "Safety Glass",
+          "Vulcanized Rubber",
+          "Mauve Dye",
+          "Potato Chips",
+          "Corn Flakes",
+          "Saccharin",
+          "Superglue",
+          "Stainless Steel",
+          "Synthetic Plastic"
+        ]
+      },
+      "de": {
+        "titre": "Glückliche Zufälle",
+        "sujets": [
+          "Die Mikrowelle",
+          "Sicherheitsglas",
+          "Vulkanisierter Kautschuk",
+          "Der Farbstoff Mauvein",
+          "Kartoffelchips",
+          "Cornflakes",
+          "Saccharin",
+          "Sekundenkleber",
+          "Edelstahl",
+          "Kunststoff"
+        ]
+      },
+      "it": {
+        "titre": "Incidenti fortunati",
+        "sujets": [
+          "Il forno a microonde",
+          "Il vetro di sicurezza",
+          "La gomma vulcanizzata",
+          "La malveina",
+          "Le patatine fritte",
+          "I corn flakes",
+          "La saccarina",
+          "La supercolla",
+          "L'acciaio inossidabile",
+          "La plastica sintetica"
+        ]
+      },
+      "sv": {
+        "titre": "Lyckliga slumpar",
+        "sujets": [
+          "Mikrovågsugnen",
+          "Säkerhetsglas",
+          "Vulkaniserat gummi",
+          "Mauvein",
+          "Chips",
+          "Cornflakes",
+          "Sackarin",
+          "Superlim",
+          "Rostfritt stål",
+          "Syntetisk plast"
+        ]
+      },
+      "ro": {
+        "titre": "Accidente fericite",
+        "sujets": [
+          "Cuptorul cu microunde",
+          "Sticla securizată",
+          "Cauciucul vulcanizat",
+          "Mauveina",
+          "Chipsurile",
+          "Fulgii de porumb",
+          "Zaharina",
+          "Superglue-ul",
+          "Oțelul inoxidabil",
+          "Primul plastic sintetic"
+        ]
+      },
+      "hu": {
+        "titre": "Szerencsés véletlenek",
+        "sujets": [
+          "A mikrohullámú sütő",
+          "A biztonsági üveg",
+          "A vulkanizált gumi",
+          "A mauvein festék",
+          "A burgonyachips",
+          "A kukoricapehely",
+          "A szacharin",
+          "A pillanatragasztó",
+          "A rozsdamentes acél",
+          "A szintetikus műanyag"
+        ]
+      },
+      "fr": {
+        "titre": "Heureux hasards",
+        "sujets": [
+          "Four à micro-ondes",
+          "Verre feuilleté",
+          "Caoutchouc vulcanisé",
+          "Mauvéine",
+          "Chips",
+          "Corn flakes",
+          "Saccharine",
+          "Superglue",
+          "Acier inoxydable",
+          "Plastique synthétique"
+        ]
+      },
+      "tr": {
+        "titre": "Mutlu tesadüfler",
+        "sujets": [
+          "Mikrodalga fırın",
+          "Emniyet camı",
+          "Vulkanize kauçuk",
+          "Movein boyası",
+          "Patates cipsi",
+          "Mısır gevreği",
+          "Sakarin",
+          "Süper yapıştırıcı",
+          "Paslanmaz çelik",
+          "Sentetik plastik"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Everyday Objects",
+        "sujets": [
+          "The Fork",
+          "The Toothbrush",
+          "Buttons",
+          "Zippers",
+          "Paper Clips",
+          "The Pencil",
+          "Eyeglasses",
+          "Umbrellas",
+          "Matches",
+          "Mirrors",
+          "Soap",
+          "Scissors"
+        ]
+      },
+      "de": {
+        "titre": "Alltagsgegenstände",
+        "sujets": [
+          "Die Gabel",
+          "Die Zahnbürste",
+          "Knöpfe",
+          "Reißverschlüsse",
+          "Büroklammern",
+          "Der Bleistift",
+          "Die Brille",
+          "Regenschirme",
+          "Streichhölzer",
+          "Spiegel",
+          "Seife",
+          "Die Schere"
+        ]
+      },
+      "it": {
+        "titre": "Oggetti di tutti i giorni",
+        "sujets": [
+          "La forchetta",
+          "Lo spazzolino",
+          "I bottoni",
+          "Le cerniere lampo",
+          "Le graffette",
+          "La matita",
+          "Gli occhiali",
+          "Gli ombrelli",
+          "I fiammiferi",
+          "Gli specchi",
+          "Il sapone",
+          "Le forbici"
+        ]
+      },
+      "sv": {
+        "titre": "Vardagsprylar",
+        "sujets": [
+          "Gaffeln",
+          "Tandborsten",
+          "Knappar",
+          "Blixtlås",
+          "Gem",
+          "Blyertspennan",
+          "Glasögon",
+          "Paraplyer",
+          "Tändstickor",
+          "Speglar",
+          "Tvål",
+          "Saxar"
+        ]
+      },
+      "ro": {
+        "titre": "Obiecte de zi cu zi",
+        "sujets": [
+          "Furculița",
+          "Periuța de dinți",
+          "Nasturii",
+          "Fermoarele",
+          "Agrafele de birou",
+          "Creionul",
+          "Ochelarii",
+          "Umbrelele",
+          "Chibriturile",
+          "Oglinzile",
+          "Săpunul",
+          "Foarfecele"
+        ]
+      },
+      "hu": {
+        "titre": "Hétköznapi tárgyak",
+        "sujets": [
+          "A villa",
+          "A fogkefe",
+          "Gombok",
+          "Cipzárak",
+          "Gemkapcsok",
+          "A ceruza",
+          "A szemüveg",
+          "Esernyők",
+          "Gyufa",
+          "Tükrök",
+          "Szappan",
+          "Olló"
+        ]
+      },
+      "fr": {
+        "titre": "Objets du quotidien",
+        "sujets": [
+          "Fourchette",
+          "Brosse à dents",
+          "Boutons",
+          "Fermetures éclair",
+          "Trombones",
+          "Crayon",
+          "Lunettes",
+          "Parapluies",
+          "Allumettes",
+          "Miroirs",
+          "Savon",
+          "Ciseaux"
+        ]
+      },
+      "tr": {
+        "titre": "Gündelik eşyalar",
+        "sujets": [
+          "Çatal",
+          "Diş fırçası",
+          "Düğmeler",
+          "Fermuarlar",
+          "Ataşlar",
+          "Kurşun kalem",
+          "Gözlük",
+          "Şemsiye",
+          "Kibrit",
+          "Ayna",
+          "Sabun",
+          "Makas"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i don't find these stories by accident. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. it's the best 10 minutes of my day."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "auf diese geschichten stoße ich nicht zufällig. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. das sind die besten 10 minuten meines tages."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "queste storie non le trovo per caso. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. sono i 10 minuti migliori della mia giornata."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "jag hittar inte de här historierna av en slump. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. det är de bästa 10 minuterna på min dag."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "nu găsesc poveștile astea din întâmplare. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. sunt cele mai bune 10 minute din ziua mea."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "ezeket a történeteket nem véletlenül találom meg. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. ez a napom legjobb 10 perce."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "je trouve pas ces histoires par hasard. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. c'est les 10 meilleures minutes de ma journée."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "bu hikâyeleri tesadüfen bulmuyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. günümün en güzel 10 dakikası."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Changed Everything",
+        "sujets": [
+          "The Wheel",
+          "Writing",
+          "Paper",
+          "The Compass",
+          "The Printing Press",
+          "Mechanical Clocks",
+          "The Steam Engine",
+          "Electricity",
+          "The Telephone",
+          "The Light Bulb",
+          "Refrigeration",
+          "The Internet"
+        ]
+      },
+      "de": {
+        "titre": "Hat alles verändert",
+        "sujets": [
+          "Das Rad",
+          "Die Schrift",
+          "Das Papier",
+          "Der Kompass",
+          "Der Buchdruck",
+          "Die mechanische Uhr",
+          "Die Dampfmaschine",
+          "Die Elektrizität",
+          "Das Telefon",
+          "Die Glühbirne",
+          "Die Kältetechnik",
+          "Das Internet"
+        ]
+      },
+      "it": {
+        "titre": "Hanno cambiato tutto",
+        "sujets": [
+          "La ruota",
+          "La scrittura",
+          "La carta",
+          "La bussola",
+          "La stampa a caratteri mobili",
+          "L'orologio meccanico",
+          "La macchina a vapore",
+          "L'elettricità",
+          "Il telefono",
+          "La lampadina",
+          "La refrigerazione",
+          "Internet"
+        ]
+      },
+      "sv": {
+        "titre": "Ändrade allt",
+        "sujets": [
+          "Hjulet",
+          "Skriften",
+          "Papperet",
+          "Kompassen",
+          "Boktryckarkonsten",
+          "Mekaniska ur",
+          "Ångmaskinen",
+          "Elektriciteten",
+          "Telefonen",
+          "Glödlampan",
+          "Kylteknik",
+          "Internet"
+        ]
+      },
+      "ro": {
+        "titre": "Au schimbat totul",
+        "sujets": [
+          "Roata",
+          "Scrisul",
+          "Hârtia",
+          "Busola",
+          "Tiparul",
+          "Ceasurile mecanice",
+          "Motorul cu abur",
+          "Electricitatea",
+          "Telefonul",
+          "Becul",
+          "Refrigerarea",
+          "Internetul"
+        ]
+      },
+      "hu": {
+        "titre": "Mindent megváltoztattak",
+        "sujets": [
+          "A kerék",
+          "Az írás",
+          "A papír",
+          "Az iránytű",
+          "A könyvnyomtatás",
+          "A mechanikus óra",
+          "A gőzgép",
+          "Az elektromosság",
+          "A telefon",
+          "Az izzólámpa",
+          "A hűtés",
+          "Az internet"
+        ]
+      },
+      "fr": {
+        "titre": "Ça a tout changé",
+        "sujets": [
+          "Roue",
+          "Écriture",
+          "Papier",
+          "Boussole",
+          "Imprimerie",
+          "Horloge mécanique",
+          "Machine à vapeur",
+          "Électricité",
+          "Téléphone",
+          "Ampoule électrique",
+          "Réfrigération",
+          "Internet"
+        ]
+      },
+      "tr": {
+        "titre": "Her şeyi değiştirenler",
+        "sujets": [
+          "Tekerlek",
+          "Yazı",
+          "Kâğıt",
+          "Pusula",
+          "Matbaa",
+          "Mekanik saat",
+          "Buhar makinesi",
+          "Elektrik",
+          "Telefon",
+          "Ampul",
+          "Soğutma",
+          "İnternet"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Way Ahead of Their Time",
+        "sujets": [
+          "The Antikythera Mechanism",
+          "Heron's Steam Engine",
+          "Roman Concrete",
+          "Damascus Steel",
+          "Su Song's Clock Tower",
+          "Al-Jazari's Machines",
+          "Leonardo's Flying Machines",
+          "The Jacquard Loom",
+          "Babbage's Difference Engine",
+          "Ada Lovelace's First Program"
+        ]
+      },
+      "de": {
+        "titre": "Ihrer Zeit voraus",
+        "sujets": [
+          "Der Mechanismus von Antikythera",
+          "Herons Dampfmaschine",
+          "Römischer Beton",
+          "Damaszenerstahl",
+          "Der Uhrturm von Su Song",
+          "Die Maschinen von al-Dschazarī",
+          "Leonardos Flugmaschinen",
+          "Der Jacquardwebstuhl",
+          "Babbages Differenzmaschine",
+          "Ada Lovelaces erstes Programm"
+        ]
+      },
+      "it": {
+        "titre": "In anticipo sui tempi",
+        "sujets": [
+          "La macchina di Anticitera",
+          "L'eolipila di Erone",
+          "Il calcestruzzo romano",
+          "L'acciaio di Damasco",
+          "La torre astronomica di Su Song",
+          "Le macchine di al-Jazari",
+          "Le macchine volanti di Leonardo",
+          "Il telaio Jacquard",
+          "La macchina differenziale di Babbage",
+          "Il primo programma di Ada Lovelace"
+        ]
+      },
+      "sv": {
+        "titre": "Långt före sin tid",
+        "sujets": [
+          "Antikytheramekanismen",
+          "Herons ångmaskin",
+          "Romersk betong",
+          "Damaskusstål",
+          "Su Songs klocktorn",
+          "al-Jazaris maskiner",
+          "Leonardos flygmaskiner",
+          "Jacquardvävstolen",
+          "Babbages differensmaskin",
+          "Ada Lovelaces första program"
+        ]
+      },
+      "ro": {
+        "titre": "Mult înaintea vremii lor",
+        "sujets": [
+          "Mecanismul de la Antikythera",
+          "Motorul cu abur al lui Heron",
+          "Betonul roman",
+          "Oțelul de Damasc",
+          "Turnul cu ceas al lui Su Song",
+          "Mașinăriile lui Al-Jazari",
+          "Mașinile zburătoare ale lui Leonardo",
+          "Războiul de țesut Jacquard",
+          "Mașina diferențială a lui Babbage",
+          "Primul program al Adei Lovelace"
+        ]
+      },
+      "hu": {
+        "titre": "Messze megelőzték a korukat",
+        "sujets": [
+          "Az antiküthérai szerkezet",
+          "Hérón gőzgépe",
+          "A római beton",
+          "A damaszkuszi acél",
+          "Szu Szung óratornya",
+          "Al-Dzsazari gépei",
+          "Leonardo repülőgépei",
+          "A Jacquard-szövőszék",
+          "Babbage differenciagépe",
+          "Ada Lovelace első programja"
+        ]
+      },
+      "fr": {
+        "titre": "En avance sur leur temps",
+        "sujets": [
+          "Machine d'Anticythère",
+          "Éolipyle de Héron",
+          "Béton romain",
+          "Acier de Damas",
+          "Horloge astronomique de Su Song",
+          "Automates d'al-Jazari",
+          "Machines volantes de Léonard",
+          "Métier Jacquard",
+          "Machine à différences de Babbage",
+          "Premier programme d'Ada Lovelace"
+        ]
+      },
+      "tr": {
+        "titre": "Zamanının çok ötesinde",
+        "sujets": [
+          "Antikythera düzeneği",
+          "Heron'un buhar makinesi",
+          "Roma betonu",
+          "Şam çeliği",
+          "Su Song'un saat kulesi",
+          "Cezeri'nin makineleri",
+          "Leonardo'nun uçan makineleri",
+          "Jakarlı dokuma tezgâhı",
+          "Babbage'ın fark makinesi",
+          "Ada Lovelace'ın ilk programı"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Inventors Worth Knowing",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "de": {
+        "titre": "Erfinder, die man kennen sollte",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "it": {
+        "titre": "Inventori da conoscere",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "sv": {
+        "titre": "Uppfinnare värda att känna till",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "ro": {
+        "titre": "Inventatori care merită știuți",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "hu": {
+        "titre": "Feltalálók, akiket érdemes ismerni",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Caj Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "fr": {
+        "titre": "Inventeurs à connaître",
+        "sujets": [
+          "Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "tr": {
+        "titre": "Tanınmaya değer mucitler",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to look up. find out who made it and what they were really trying to do.",
+        "gras": "OR.. keep using things without asking where they came from."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum nachlesen aus. finde raus, wer es gemacht hat und was er eigentlich vorhatte.",
+        "gras": "ODER.. benutz weiter dinge, ohne zu fragen, woher sie kommen."
+      },
+      "it": {
+        "texte": "salvalo e scegli un'invenzione da cercare. scopri chi l'ha inventata e cosa stava davvero cercando di fare.",
+        "gras": "O.. continua a usare tutto senza chiederti da dove viene."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att kolla upp. ta reda på vem som uppfann den och varför hen gjorde det.",
+        "gras": "ELLER.. fortsätt använda saker utan att veta var de kommer ifrån."
+      },
+      "ro": {
+        "texte": "salvează asta și alege una de căutat. află cine a făcut-o și ce încerca de fapt să facă.",
+        "gras": "SAU.. folosește lucruri fără să te întrebi vreodată de unde vin."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, aminek utánanézel. derítsd ki, ki találta fel, és mit akart valójában.",
+        "gras": "VAGY.. használd tovább a dolgokat úgy, hogy nem kérdezed meg, honnan jöttek."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis une invention à chercher. découvre qui l'a faite et ce que la personne voulait vraiment faire.",
+        "gras": "OU.. continue d'utiliser des trucs sans savoir d'où ils viennent."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve araştırmak için birini seç. onu kimin yaptığını ve gerçekte ne amaçladığını öğren.",
+        "gras": "YA DA.. her şeyi nereden geldiğini sormadan kullanmaya devam et."
+      }
+    }
+  ]
+}

@@ -129,6 +129,8 @@ Lance `npm install` une fois par session. `livrer`, `etat` et `boite` demandent 
 **Un post neuf en 21 langues pèse plus de 40 Mo** : la fonction `pods` répond HTTP 546. Livre-le en deux temps, dans la même livraison :
 `npm run livrer -- <id> --langues fr,en,de,it,pt-BR,tr,ro,cs,hu,el,sr`, puis `npm run livrer -- <id> --langues es,es-419,pl,sk,hr,sv,lv,bg,fi,lt --complement` (l'OS ajoute ces decks à la livraison du jour). Un 546 ou un 520 isolé : relance après une minute. Si le 546 revient à chaque essai (images lourdes), coupe en trois : `--langues fr,en,de,it,pt-BR,tr`, puis deux `--complement` de 7 et 8 langues.
 
+**L'ordre de dépôt du jour** : les déclinaisons d'abord, puis les full tests et les rattrapages. Le guichet refuse une déclinaison dont l'accroche ressemble à une livraison déjà déposée ce jour-là (`accroche_voisine`, par exemple « … pour avoir réponse à tout » après « … pour avoir la main verte ») : reformule alors l'accroche fr (titre, légende, couverture) et relivre.
+
 Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'outil Read, avant de livrer. Pour la couverture, mets la tienne à côté de la sienne : mêmes lignes, mêmes tailles, même place.
 
 ## Écrire un remake (`posts/<id>.json`)

@@ -9,7 +9,8 @@
   "hu": "5 találmány, amit tényleg véletlenül fedeztek fel",
   "it": "5 invenzioni scoperte davvero per caso",
   "nl": "5 uitvindingen die echt per toeval zijn ontdekt",
-  "pt-BR": "5 invenções descobertas totalmente por acaso"
+  "pt-BR": "5 invenções descobertas totalmente por acaso",
+  "sr": "5 izuma koji su stvarno otkriveni slučajno"
  },
  "legendes": {
   "en": "#history #science #inventions #smarttok",
@@ -19,7 +20,8 @@
   "hu": "#történelem #tudomány #találmányok #érdekességek",
   "it": "#storia #scienza #invenzioni #curiosità",
   "nl": "#geschiedenis #wetenschap #uitvindingen #weetjes",
-  "pt-BR": "#história #ciência #invenções #curiosidades"
+  "pt-BR": "#história #ciência #invenções #curiosidades",
+  "sr": "#istorija #nauka #izumi #zanimljivosti"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -68,6 +70,11 @@
     "titre": "5 invenções descobertas totalmente por acaso",
     "image": "images/cerveau-22.jpg",
     "legende": "(tudo verdade)"
+   },
+   "sr": {
+    "titre": "5 izuma koji su stvarno otkriveni slučajno",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(sve je istina)"
    }
   },
   {
@@ -111,6 +118,11 @@
     "titre": "A penicilina",
     "texte": "em 1928, alexander fleming voltou das férias e viu que um mofo tinha matado as bactérias de uma das suas placas. esse mofo virou a penicilina",
     "image": "images/boite-petri.jpg"
+   },
+   "sr": {
+    "titre": "Penicilin",
+    "texte": "1928. alexander fleming se vratio s odmora i video da je buđ ubila bakterije u jednoj od njegovih posuda. od te buđi nastao je penicilin",
+    "image": "images/boite-petri.jpg"
    }
   },
   {
@@ -153,6 +165,11 @@
    "pt-BR": {
     "titre": "O raio X",
     "texte": "em 1895, wilhelm röntgen testava um tubo de raios catódicos quando viu uma tela brilhar do outro lado do laboratório. semanas depois, fez um raio x da mão da esposa",
+    "image": "images/radiographie.jpg"
+   },
+   "sr": {
+    "titre": "Rendgenski zraci",
+    "texte": "1895. wilhelm röntgen je, dok je testirao katodnu cev, primetio da svetli ekran na drugom kraju laboratorije. nekoliko nedelja kasnije snimio je ruku svoje žene",
     "image": "images/radiographie.jpg"
    }
   },
@@ -198,6 +215,11 @@
     "titre": "Uma lição por dia no Sophia",
     "texte": "10 minutos por dia, uma lição escrita por um professor de verdade, e depois um quiz. a história da ciência é cheia de histórias assim",
     "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. istorija nauke je puna ovakvih priča",
+    "telephone": "cours"
    }
   },
   {
@@ -240,6 +262,11 @@
    "pt-BR": {
     "titre": "O velcro",
     "texte": "em 1941, george de mestral voltou de um passeio com carrapichos grudados no cachorro. no microscópio, viu ganchinhos minúsculos. o velcro foi patenteado em 1955",
+    "image": "images/bardane.jpg"
+   },
+   "sr": {
+    "titre": "Čičak traka",
+    "texte": "1941. george de mestral se vratio iz šetnje sa čičkovima zalepljenim za psa. pod mikroskopom je video sićušne kukice. čičak traka je patentirana 1955.",
     "image": "images/bardane.jpg"
    }
   },
@@ -284,6 +311,11 @@
     "titre": "O micro-ondas",
     "texte": "em 1945, percy spencer trabalhava com radares e percebeu que uma barra de chocolate tinha derretido no bolso. no mesmo ano, pediram a patente",
     "image": "images/chocolat-fondu.jpg"
+   },
+   "sr": {
+    "titre": "Mikrotalasna",
+    "texte": "1945. percy spencer je radio na radarima i primetio da mu se u džepu otopila čokoladica. iste godine podneta je prijava za patent",
+    "image": "images/chocolat-fondu.jpg"
    }
   },
   {
@@ -326,6 +358,11 @@
    "pt-BR": {
     "titre": "A sacarina",
     "texte": "em 1879, constantin fahlberg esqueceu de lavar as mãos depois de um dia no laboratório e percebeu que o pão estava doce",
+    "image": "images/objets/pain.png"
+   },
+   "sr": {
+    "titre": "Saharin",
+    "texte": "1879. constantin fahlberg je posle dana u laboratoriji zaboravio da opere ruke i primetio da mu je hleb sladak",
     "image": "images/objets/pain.png"
    }
   }

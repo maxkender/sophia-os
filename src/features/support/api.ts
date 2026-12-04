@@ -7,7 +7,8 @@ import { supabase } from "@/lib/supabase/client";
  * demandes, sans le brouillon de l'équipe.
  */
 
-export type Plateforme = "ruul" | "upwork";
+/** 03/12 : « mellow » (Mellow remplace Ruul hors États-Unis ; les posteurs US restent sur Ruul). */
+export type Plateforme = "ruul" | "upwork" | "mellow";
 export type TypeDemande = "question" | "probleme";
 export type StatutDemande = "bot" | "ouvert" | "attente_posteur" | "resolu";
 export type Urgence = "rouge" | "orange" | "gris";
@@ -104,9 +105,9 @@ export function cleLibelle(type: TypeDemande, c: string | null | undefined, plat
   return type === "question" && !c ? "question" : cleCategorie(c, plateforme);
 }
 
-/** Ce que la plateforme du posteur permet de dire : « compte » = Ruul account ou Upwork contract. */
+/** Ce que la plateforme du posteur permet de dire : « compte » = Mellow account, Ruul account ou Upwork contract. */
 export function cleCategorie(c: string | null | undefined, plateforme: Plateforme): string {
-  if (c === "compte") return plateforme === "ruul" ? "compte_ruul" : "compte_upwork";
+  if (c === "compte") return plateforme === "mellow" ? "compte_mellow" : plateforme === "ruul" ? "compte_ruul" : "compte_upwork";
   return c && (CATEGORIES as readonly string[]).includes(c) ? c : "autre";
 }
 
@@ -268,11 +269,22 @@ export async function lienCapture(capture: string): Promise<string> {
   return data.signedUrl;
 }
 
-/** La plateforme du posteur connecté (sa fiche) : Ruul ou Upwork. */
+/**
+ * La plateforme du posteur connecté (sa fiche) : Mellow, Ruul (posteurs US) ou Upwork. 03/12 : support_fiche dit
+ * « mellow » depuis 0927 ; avant, canal_paie = 'mellow' tombait sur « upwork » : on relit aussi le canal de paie.
+ */
 export async function lireMaPlateforme(userId: string): Promise<Plateforme> {
   const { data, error } = await supabase.rpc("support_fiche", { p_poster: userId });
   if (error) throw new Error(error.message);
-  return (data as { plateforme?: string } | null)?.plateforme === "ruul" ? "ruul" : "upwork";
+  const p = (data as { plateforme?: string } | null)?.plateforme;
+  if (p === "mellow" || p === "ruul") return p;
+  const { data: canal } = await supabase.from("profiles").select("canal_paie").eq("id", userId).maybeSingle();
+  return (canal as { canal_paie?: string | null } | null)?.canal_paie === "mellow" ? "mellow" : "upwork";
+}
+
+/** 03/12 : le nom affiché d'une plateforme de paie. */
+export function nomPlateforme(p: string | null | undefined): string {
+  return p === "mellow" ? "Mellow" : p === "ruul" ? "Ruul" : "Upwork";
 }
 
 // --- 13/11 (Max) : Help en mode chat ; Support admin en 3 onglets ------------------------------

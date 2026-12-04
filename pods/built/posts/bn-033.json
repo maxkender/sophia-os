@@ -1,0 +1,340 @@
+{
+ "id": "bn-033",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7707980369747823880",
+  "vues": 559900,
+  "publie_le": "2026-11-14",
+  "accroche": "GLOW UP HACKS FOR MEN."
+ },
+ "titre": {
+  "en": "glow up hacks for skinny guys",
+  "de": "glow-up-hacks für dünne typen",
+  "es-419": "hacks de glow up para hombres flacos",
+  "it": "trucchi glow up per ragazzi magri",
+  "pl": "triki glow up dla chudych facetów",
+  "tr": "zayıf erkekler için glow up tüyoları",
+  "hu": "glow up trükkök vékony srácoknak",
+  "el": "glow up tips για αδύνατους άντρες",
+  "ro": "trucuri de glow up pentru băieții slabi",
+  "sr": "glow up trikovi za mršave momke"
+ },
+ "legendes": {
+  "en": "build the frame #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "de": "bau dein fundament #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "es-419": "construye tu cuerpo #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "it": "costruisci il fisico #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "pl": "zbuduj sylwetkę #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "tr": "vücudunu inşa et #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "hu": "építsd fel magad #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "el": "χτίσε το σώμα σου #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "ro": "construiește-ți corpul #glowup #glowupformen #skinnyguy #bulking #tipsformen",
+  "sr": "izgradi telo #glowup #glowupformen #skinnyguy #bulking #tipsformen"
+ },
+ "musique": {
+  "titre": "FUNDO DE VIDEO",
+  "url": "https://www.tiktok.com/music/fundo-de-video-7517337106206656513"
+ },
+ "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (559.9 k vues, 2026-11-14), même gabarit. Pas d'angle de placement (04/12). Slide Calyra (conseil 3, pods/CALYRA.md) : boîte repas détourée et logo de Calyra ; argument : prendre de la masse, savoir si on mange assez. En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-33.png",
+   "en": {
+    "titre": "GLOW UP HACKS\nFOR SKINNY GUYS."
+   },
+   "de": {
+    "titre": "GLOW-UP-HACKS\nFÜR DÜNNE\nTYPEN."
+   },
+   "es-419": {
+    "titre": "HACKS DE GLOW UP\nPARA HOMBRES\nFLACOS."
+   },
+   "it": {
+    "titre": "TRUCCHI GLOW UP\nPER RAGAZZI\nMAGRI."
+   },
+   "pl": {
+    "titre": "TRIKI GLOW UP\nDLA CHUDYCH\nFACETÓW."
+   },
+   "tr": {
+    "titre": "ZAYIF ERKEKLER\nİÇİN GLOW UP\nTÜYOLARI."
+   },
+   "hu": {
+    "titre": "GLOW UP TRÜKKÖK\nVÉKONY\nSRÁCOKNAK."
+   },
+   "el": {
+    "titre": "GLOW UP TIPS\nΓΙΑ ΑΔΥΝΑΤΟΥΣ\nΑΝΤΡΕΣ."
+   },
+   "ro": {
+    "titre": "TRUCURI DE GLOW UP\nPENTRU BĂIEȚII\nSLABI."
+   },
+   "sr": {
+    "titre": "GLOW UP TRIKOVI\nZA MRŠAVE\nMOMKE."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/haltere.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "1. Lift heavy three times a week",
+    "texte": "Squats, presses and rows. Big lifts build the most size in the least time."
+   },
+   "de": {
+    "titre": "1. Dreimal pro Woche schwer heben",
+    "texte": "Kniebeugen, Drücken und Rudern. Große Übungen bauen in kürzester Zeit am meisten Masse auf."
+   },
+   "es-419": {
+    "titre": "1. Pesado tres veces por semana",
+    "texte": "Sentadillas, press y remo. Los ejercicios grandes construyen más músculo en menos tiempo."
+   },
+   "it": {
+    "titre": "1. Carichi pesanti tre volte a settimana",
+    "texte": "Squat, distensioni e rematori. I grandi esercizi costruiscono più massa nel minor tempo."
+   },
+   "pl": {
+    "titre": "1. Ciężko trzy razy w tygodniu",
+    "texte": "Przysiady, wyciskania i wiosłowania. Duże ćwiczenia budują najwięcej masy w najkrótszym czasie."
+   },
+   "tr": {
+    "titre": "1. Haftada üç kez ağır kaldır",
+    "texte": "Squat, press ve row. Büyük hareketler en kısa sürede en çok kası yapar."
+   },
+   "hu": {
+    "titre": "1. Nehéz súlyok hetente háromszor",
+    "texte": "Guggolás, nyomás, evezés. A nagy gyakorlatok építik a legtöbb izmot a legrövidebb idő alatt."
+   },
+   "el": {
+    "titre": "1. Βαριά τρεις φορές τη βδομάδα",
+    "texte": "Καθίσματα, πιέσεις και κωπηλατικές. Οι μεγάλες ασκήσεις χτίζουν τον περισσότερο μυ στον λιγότερο χρόνο."
+   },
+   "ro": {
+    "titre": "1. Greu de trei ori pe săptămână",
+    "texte": "Genuflexiuni, împins și ramat. Exercițiile mari construiesc cea mai multă masă în cel mai scurt timp."
+   },
+   "sr": {
+    "titre": "1. Teško tri puta nedeljno",
+    "texte": "Čučnjevi, potisci i veslanja. Velike vežbe grade najviše mase za najkraće vreme."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/shaker.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "2. Drink some of your calories",
+    "texte": "A milk and oat shake adds easy calories when eating more feels hard."
+   },
+   "de": {
+    "titre": "2. Trink einen Teil deiner Kalorien",
+    "texte": "Ein Shake aus Milch und Haferflocken bringt leichte Kalorien, wenn mehr Essen schwerfällt."
+   },
+   "es-419": {
+    "titre": "2. Bebe parte de tus calorías",
+    "texte": "Un licuado de leche y avena suma calorías fáciles cuando comer más cuesta."
+   },
+   "it": {
+    "titre": "2. Bevi parte delle calorie",
+    "texte": "Un frullato di latte e avena aggiunge calorie facili quando mangiare di più è difficile."
+   },
+   "pl": {
+    "titre": "2. Pij część kalorii",
+    "texte": "Koktajl z mleka i owsa to łatwe kalorie, gdy trudno zjeść więcej."
+   },
+   "tr": {
+    "titre": "2. Kalorinin bir kısmını iç",
+    "texte": "Süt ve yulaflı bir shake, daha fazla yemek zor geldiğinde kolay kalori ekler."
+   },
+   "hu": {
+    "titre": "2. Idd meg a kalóriák egy részét",
+    "texte": "Egy tejes-zabos shake könnyű kalóriát ad, ha nehéz többet enni."
+   },
+   "el": {
+    "titre": "2. Πιες μέρος των θερμίδων",
+    "texte": "Ένα shake με γάλα και βρώμη δίνει εύκολες θερμίδες όταν δυσκολεύεσαι να φας κι άλλο."
+   },
+   "ro": {
+    "titre": "2. Bea o parte din calorii",
+    "texte": "Un shake cu lapte și ovăz adaugă calorii ușoare când îți e greu să mănânci mai mult."
+   },
+   "sr": {
+    "titre": "2. Popij deo kalorija",
+    "texte": "Šejk od mleka i ovsa dodaje lake kalorije kad ti je teško da jedeš više."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
+   "mode": "objet",
+   "taille": 480,
+   "en": {
+    "titre": "3. Eat more than you think",
+    "texte": "Skinny guys often eat less than they think. The Calyra app estimates each meal from a photo, so you see if you're really eating enough."
+   },
+   "de": {
+    "titre": "3. Iss mehr, als du denkst",
+    "texte": "Dünne Typen essen oft weniger, als sie denken. Die Calyra-App schätzt jede Mahlzeit per Foto, so siehst du, ob du wirklich genug isst."
+   },
+   "es-419": {
+    "titre": "3. Come más de lo que crees",
+    "texte": "Los flacos suelen comer menos de lo que creen. La app Calyra estima cada comida con una foto, así ves si de verdad comes suficiente."
+   },
+   "it": {
+    "titre": "3. Mangia più di quanto pensi",
+    "texte": "I magri spesso mangiano meno di quanto credono. L'app Calyra stima ogni pasto da una foto, così vedi se mangi davvero abbastanza."
+   },
+   "pl": {
+    "titre": "3. Jedz więcej, niż myślisz",
+    "texte": "Chudzi faceci często jedzą mniej, niż myślą. Aplikacja Calyra szacuje każdy posiłek ze zdjęcia, więc widzisz, czy naprawdę jesz dość."
+   },
+   "tr": {
+    "titre": "3. Sandığından fazla ye",
+    "texte": "Zayıf erkekler çoğu zaman sandıklarından az yer. Calyra uygulaması her öğünü fotoğraftan tahmin eder, gerçekten yeterince yiyip yemediğini görürsün."
+   },
+   "hu": {
+    "titre": "3. Egyél többet, mint hiszed",
+    "texte": "A vékony srácok gyakran kevesebbet esznek, mint hiszik. A Calyra alkalmazás fotóról becsül meg minden étkezést, így látod, eleget eszel-e."
+   },
+   "el": {
+    "titre": "3. Φάε περισσότερο απ' όσο νομίζεις",
+    "texte": "Οι αδύνατοι συχνά τρώνε λιγότερο απ' όσο νομίζουν. Η εφαρμογή Calyra εκτιμά κάθε γεύμα από μια φωτογραφία."
+   },
+   "ro": {
+    "titre": "3. Mănâncă mai mult decât crezi",
+    "texte": "Băieții slabi mănâncă des mai puțin decât cred. Aplicația Calyra estimează fiecare masă dintr-o poză, ca să vezi dacă mănânci destul."
+   },
+   "sr": {
+    "titre": "3. Jedi više nego što misliš",
+    "texte": "Mršavi momci često jedu manje nego što misle. Aplikacija Calyra procenjuje svaki obrok sa fotografije, pa vidiš da li zaista jedeš dovoljno."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/blazer.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "4. Wear structured jackets",
+    "texte": "A jacket with clean shoulders adds shape to a slim frame."
+   },
+   "de": {
+    "titre": "4. Trag strukturierte Jacken",
+    "texte": "Eine Jacke mit klaren Schultern gibt einer schmalen Figur Form."
+   },
+   "es-419": {
+    "titre": "4. Usa chamarras estructuradas",
+    "texte": "Una chamarra con hombros definidos le da forma a un cuerpo delgado."
+   },
+   "it": {
+    "titre": "4. Giacche strutturate",
+    "texte": "Una giacca con spalle definite dà forma a un fisico snello."
+   },
+   "pl": {
+    "titre": "4. Noś usztywnione kurtki",
+    "texte": "Kurtka z wyraźnymi ramionami dodaje kształtu szczupłej sylwetce."
+   },
+   "tr": {
+    "titre": "4. Yapılı ceketler giy",
+    "texte": "Omuzları belirgin bir ceket ince bir vücuda şekil verir."
+   },
+   "hu": {
+    "titre": "4. Viselj strukturált dzsekit",
+    "texte": "Egy határozott vállú dzseki formát ad a vékony alkatnak."
+   },
+   "el": {
+    "titre": "4. Σακάκια με δομή",
+    "texte": "Ένα σακάκι με καθαρούς ώμους δίνει σχήμα σε ένα λεπτό σώμα."
+   },
+   "ro": {
+    "titre": "4. Poartă geci structurate",
+    "texte": "O geacă cu umeri bine definiți dă formă unui corp suplu."
+   },
+   "sr": {
+    "titre": "4. Nosi strukturirane jakne",
+    "texte": "Jakna sa jasnim ramenima daje oblik vitkom telu."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/cintre.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "5. Skip baggy clothes",
+    "texte": "Fitted tees show more shape than oversized ones."
+   },
+   "de": {
+    "titre": "5. Keine weiten Klamotten",
+    "texte": "Gut sitzende Shirts zeigen mehr Form als Oversize."
+   },
+   "es-419": {
+    "titre": "5. Nada de ropa holgada",
+    "texte": "Las playeras a tu medida muestran más forma que las oversize."
+   },
+   "it": {
+    "titre": "5. Niente vestiti larghi",
+    "texte": "Le t-shirt della tua misura mostrano più forma di quelle oversize."
+   },
+   "pl": {
+    "titre": "5. Bez luźnych ubrań",
+    "texte": "Dopasowane T-shirty pokazują więcej niż oversize."
+   },
+   "tr": {
+    "titre": "5. Bol kıyafetlerden kaçın",
+    "texte": "Üstüne oturan tişörtler oversize olanlardan daha çok form gösterir."
+   },
+   "hu": {
+    "titre": "5. Semmi bő ruha",
+    "texte": "A jól álló póló több formát mutat, mint az oversize."
+   },
+   "el": {
+    "titre": "5. Όχι φαρδιά ρούχα",
+    "texte": "Τα εφαρμοστά μπλουζάκια δείχνουν περισσότερο σχήμα από τα oversize."
+   },
+   "ro": {
+    "titre": "5. Fără haine largi",
+    "texte": "Tricourile pe măsură arată mai multă formă decât cele oversize."
+   },
+   "sr": {
+    "titre": "5. Bez široke odeće",
+    "texte": "Majice koje ti stoje pokazuju više forme od oversize."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-2.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

@@ -15,7 +15,8 @@
   "it": "5 lingue difficili da c*zzo da imparare",
   "nl": "5 talen die echt verdomd moeilijk zijn om te leren",
   "sv": "5 språk som är sjukt jävla svåra att lära sig",
-  "hu": "5 nyelv, amit tényleg k*rva nehéz megtanulni"
+  "hu": "5 nyelv, amit tényleg k*rva nehéz megtanulni",
+  "sr": "5 jezika koje je stvarno j*beno teško naučiti"
  },
  "legendes": {
   "en": "#niche #languagelearning #polyglot #lockedin",
@@ -25,7 +26,8 @@
   "it": "#lingue #imparare #poliglotta #nicchia",
   "nl": "#talenleren #talen #polyglot #leren",
   "sv": "#språkinlärning #språk #polyglott #lärande",
-  "hu": "#nyelvtanulás #nyelvek #poliglott #tanulás"
+  "hu": "#nyelvtanulás #nyelvek #poliglott #tanulás",
+  "sr": "#jezici #učenje #poliglota #znanje"
  },
  "musique": {
   "titre": "Room Full of Strangers - Danny Bluestone",
@@ -74,6 +76,11 @@
     "titre": "5 nyelv, amit tényleg k*rva nehéz megtanulni",
     "image": "images/cerveau-31.jpg",
     "legende": "(tanórában mérve)"
+   },
+   "sr": {
+    "titre": "5 jezika koje je stvarno j*beno teško naučiti",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(u časovima nastave)"
    }
   },
   {
@@ -125,6 +132,12 @@
     "difficulte": "28/50",
     "texte": "15 eset. egy főnévnek tucatnyi alakja lehet. az amerikai diplomataképző angol anyanyelvűeknek kb. 1100 tanórával számol. a magyar rokona, mégsem érted",
     "image": "images/neige-nordique.jpg"
+   },
+   "sr": {
+    "titre": "Finski",
+    "difficulte": "28/50",
+    "texte": "15 padeža. jedna imenica može imati desetine oblika. američki institut za diplomatsku službu računa oko 1.100 časova za one kojima je engleski maternji",
+    "image": "images/neige-nordique.jpg"
    }
   },
   {
@@ -175,6 +188,12 @@
     "titre": "Koreai",
     "difficulte": "40/50",
     "texte": "az ábécét egy hétvége alatt megtanulod: szedzsong király a 15. században könnyűre tervezte. a nyelvtan és az udvariassági szintek évekig tartanak. kb. 2200 óra",
+    "image": "images/flasque-coreenne.jpg"
+   },
+   "sr": {
+    "titre": "Korejski",
+    "difficulte": "40/50",
+    "texte": "azbuka se nauči za vikend: kralj sedžong ju je u 15. veku osmislio da bude laka. gramatika i nivoi učtivosti traju godinama. oko 2.200 časova",
     "image": "images/flasque-coreenne.jpg"
    }
   },
@@ -228,6 +247,12 @@
     "difficulte": "4/50",
     "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. bemelegítés az agynak a nehéz dolgok előtt",
     "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. zagrevanje za mozak pre onog teškog",
+    "telephone": "cours"
    }
   },
   {
@@ -278,6 +303,12 @@
     "titre": "Arab",
     "difficulte": "44/50",
     "texte": "jobbról balra írják, a rövid magánhangzókat többnyire nem jelölik, és a beszélt nyelvjárások nagyon eltérnek az írott nyelvtől. kb. 2200 óra",
+    "image": "images/bol-calligraphie.jpg"
+   },
+   "sr": {
+    "titre": "Arapski",
+    "difficulte": "44/50",
+    "texte": "piše se zdesna nalevo, kratki samoglasnici se obično izostavljaju, a govorni dijalekti se mnogo razlikuju od pisanog standarda. oko 2.200 časova",
     "image": "images/bol-calligraphie.jpg"
    }
   },
@@ -330,6 +361,12 @@
     "difficulte": "46/50",
     "texte": "egyszerre három írásrendszer: hiragana, katakana és kb. 2000 mindennapi kandzsi. kb. 2200 óra",
     "image": "images/grues-neige.jpg"
+   },
+   "sr": {
+    "titre": "Japanski",
+    "difficulte": "46/50",
+    "texte": "tri pisma odjednom: hiragana, katakana i oko 2.000 svakodnevnih kanđija. oko 2.200 časova",
+    "image": "images/grues-neige.jpg"
    }
   },
   {
@@ -380,6 +417,12 @@
     "titre": "Mandarin",
     "difficulte": "48/50",
     "texte": "négy hang, így egy szótag négy dolgot is jelenthet. plusz több ezer írásjegy egy újság elolvasásához. kb. 2200 óra",
+    "image": "images/bambous-encre.jpg"
+   },
+   "sr": {
+    "titre": "Mandarinski",
+    "difficulte": "48/50",
+    "texte": "četiri tona, pa jedan slog može da znači četiri različite stvari. plus hiljade znakova da bi čitao novine. oko 2.200 časova",
     "image": "images/bambous-encre.jpg"
    }
   }

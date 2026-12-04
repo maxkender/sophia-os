@@ -30,6 +30,7 @@ Deno.test("entraînement : statut sûr / pas sûr / sans réponse, résumé du g
   ]);
   assertEquals(r.nb, 3);
   assertEquals([r.upwork, r.ruul], [true, true]);
+  assertEquals(r.mellow, false);
   assertEquals(r.exemples.map((e) => e.at), ["2026-11-13T10:42:00Z", "2026-11-12T18:05:00Z", "2026-11-10T09:00:00Z"]);
   assertEquals(r.reponse_actuelle, "Yes, tell us the new one.");
   assertEquals(r.regles, ["Changer son @"]);

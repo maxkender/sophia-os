@@ -76,7 +76,7 @@ export function lignesAujourdhui(e: EntreeAujourdhui): LigneAujourdhui[] {
     l.push({ cle: "jeudi", icone: "🗓️", rang: 3, texte: `${s(e.jeudi, "décision", "décisions")} du jeudi`, bouton: "Décider", to: "/admin/auto/decisions" });
   }
   if (e.jourSemaine === 1) {
-    l.push({ cle: "paie", icone: "💳", rang: 4, texte: "Paie du lundi : Upwork et Ruul", bouton: "Payer", to: "/admin/auto/payroll" });
+    l.push({ cle: "paie", icone: "💳", rang: 4, texte: "Paie du lundi : Upwork, Mellow et Ruul (US)", bouton: "Payer", to: "/admin/auto/payroll" });
   }
   if ((e.contratsARelier ?? 0) > 0) {
     const n = e.contratsARelier!;

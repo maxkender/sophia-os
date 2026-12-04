@@ -63,7 +63,7 @@ export interface BaseChargee {
  * petites tables (une ligne par page Notion, une par réponse validée) : un
  * plafond de 500 lignes est très au-dessus de ce qu'elles contiendront.
  */
-export async function chargerBase(db: Db, role: string, plateforme: "ruul" | "upwork" | null = null): Promise<BaseChargee> {
+export async function chargerBase(db: Db, role: string, plateforme: "ruul" | "upwork" | "mellow" | null = null): Promise<BaseChargee> {
   // 0671 : une plateforme connue ne lit que les réponses officielles de sa portée (et celles pour tous).
   let requeteOfficielles = db.from("reponses_officielles").select("question, reponse").eq("actif", true).not("valide_at", "is", null);
   if (plateforme) requeteOfficielles = requeteOfficielles.in("portee", ["tous", plateforme]);

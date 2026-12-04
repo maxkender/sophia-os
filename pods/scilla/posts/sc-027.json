@@ -1,0 +1,442 @@
+{
+ "id": "sc-027",
+ "titre": {
+  "en": "5 paintings that will help you take a walk without leaving home",
+  "de": "5 Gemälde für einen Spaziergang von zu Hause aus",
+  "fr": "5 tableaux pour faire une balade sans sortir de chez toi",
+  "it": "5 dipinti per fare una passeggiata senza uscire di casa",
+  "es": "5 cuadros para dar un paseo sin salir de casa",
+  "pt-BR": "5 pinturas pra você dar uma caminhada sem sair de casa",
+  "nl": "5 schilderijen waarmee je een wandeling maakt zonder de deur uit te gaan",
+  "pl": "5 obrazów, dzięki którym pójdziesz na spacer bez wychodzenia z domu",
+  "tr": "Evden çıkmadan yürüyüşe çıkmanı sağlayacak 5 tablo",
+  "sr": "5 slika uz koje ćeš otići u šetnju bez izlaska iz kuće",
+  "hu": "5 festmény, amivel sétálhatsz egyet anélkül, hogy kilépnél otthonról",
+  "ro": "5 tablouri care te ajută să te plimbi fără să ieși din casă",
+  "lv": "5 gleznas pastaigai bez iziešanas no mājām",
+  "cs": "5 obrazů na procházku bez odchodu z domova"
+ },
+ "legendes": {
+  "en": "save this for a day you can't go outside 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "de": "speicher dir das für einen Tag, an dem du nicht rauskannst 🌿\n#art #gemälde #landschaft #kunstgeschichte #slowliving",
+  "fr": "garde ça pour un jour où tu ne peux pas sortir 🌿\n#art #peinture #paysage #histoiredelart #slowliving",
+  "it": "salvalo per un giorno in cui non puoi uscire 🌿\n#art #dipinti #paesaggio #storiadellarte #slowliving",
+  "es": "guárdalo para un día en que no puedas salir 🌿\n#art #pinturas #paisaje #historiadelarte #slowliving",
+  "pt-BR": "salva isso pra um dia em que você não pode sair 🌿\n#art #pinturas #paisagem #historiadaarte #slowliving",
+  "nl": "bewaar dit voor een dag dat je niet naar buiten kunt 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "pl": "zapisz na dzień, kiedy nie możesz wyjść z domu 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "tr": "dışarı çıkamadığın bir gün için kaydet 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "sr": "sačuvaj za dan kad ne možeš napolje 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "hu": "mentsd el arra a napra, amikor nem tudsz kimenni 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "ro": "salvează asta pentru o zi în care nu poți ieși afară 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "lv": "saglabā šo dienai, kad nevari iziet ārā 🌿\n#art #paintings #landscape #arthistory #slowliving",
+  "cs": "ulož si to na den, kdy nemůžeš ven 🌿\n#art #paintings #landscape #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/aligny-lisiere.jpg": {
+   "musee": "The Met",
+   "id": "438618",
+   "titre": "Edge of a Wood",
+   "artiste": "Théodore Caruelle d'Aligny",
+   "date": "ca. 1850",
+   "url": "https://www.metmuseum.org/art/collection/search/438618"
+  },
+  "images/oeuvres/sruysdael-route.jpg": {
+   "musee": "The Met",
+   "id": "437586",
+   "titre": "A Country Road",
+   "artiste": "Salomon van Ruysdael",
+   "date": "1648",
+   "url": "https://www.metmuseum.org/art/collection/search/437586"
+  },
+  "images/oeuvres/crome-hautbois.jpg": {
+   "musee": "The Met",
+   "id": "436057",
+   "titre": "Hautbois Common, Norfolk",
+   "artiste": "John Crome",
+   "date": "probably ca. 1810",
+   "url": "https://www.metmuseum.org/art/collection/search/436057"
+  },
+  "images/oeuvres/nasmyth-penshurst.jpg": {
+   "musee": "The Met",
+   "id": "437179",
+   "titre": "Near Penshurst, Kent",
+   "artiste": "Patrick Nasmyth",
+   "date": "1828",
+   "url": "https://www.metmuseum.org/art/collection/search/437179"
+  },
+  "images/oeuvres/daubigny-pommiers.jpg": {
+   "musee": "The Met",
+   "id": "436085",
+   "titre": "Apple Blossoms",
+   "artiste": "Charles-François Daubigny",
+   "date": "1873",
+   "url": "https://www.metmuseum.org/art/collection/search/436085"
+  },
+  "images/oeuvres/fearnley-gudvangen.jpg": {
+   "musee": "The Met",
+   "id": "839044",
+   "titre": "Gudvangen",
+   "artiste": "Thomas Fearnley",
+   "date": "1839",
+   "url": "https://www.metmuseum.org/art/collection/search/839044"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « 5 … that will help you … » au format de @scilla2047 : se promener sans bouger, des chemins peints. Couverture : Théodore Caruelle d'Aligny, Edge of a Wood (ca. 1850, Met 438618 ; bords rognés). Faits : A Country Road (Salomon van Ruysdael, 1648, Met 437586), un chariot et du bétail sur la route ; Hautbois Common, Norfolk (John Crome, probablement ca. 1810, Met 436057) ; Near Penshurst, Kent (Patrick Nasmyth, 1828, Met 437179) ; Apple Blossoms (Daubigny, 1873, Met 436085) ; Gudvangen (Thomas Fearnley, 1839, Met 839044), un fjord de Norvège et ses cascades. Slide Artura (4) : Nasmyth avec le logo ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/aligny-lisiere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "5 paintings that will help you {take a walk} without leaving home"
+   },
+   "de": {
+    "titre": "5 Gemälde für {einen Spaziergang} von zu Hause aus"
+   },
+   "fr": {
+    "titre": "5 tableaux pour {faire une balade} sans sortir de chez toi"
+   },
+   "it": {
+    "titre": "5 dipinti per {fare una passeggiata} senza uscire di casa"
+   },
+   "es": {
+    "titre": "5 cuadros para {dar un paseo} sin salir de casa"
+   },
+   "pt-BR": {
+    "titre": "5 pinturas pra você {dar uma caminhada} sem sair de casa"
+   },
+   "nl": {
+    "titre": "5 schilderijen waarmee je {een wandeling maakt} zonder de deur uit te gaan"
+   },
+   "pl": {
+    "titre": "5 obrazów, dzięki którym {pójdziesz na spacer} bez wychodzenia z domu"
+   },
+   "tr": {
+    "titre": "Evden çıkmadan {yürüyüşe çıkmanı} sağlayacak 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika uz koje ćeš {otići u šetnju} bez izlaska iz kuće"
+   },
+   "hu": {
+    "titre": "5 festmény, amivel {sétálhatsz egyet} anélkül, hogy kilépnél otthonról"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută să {te plimbi} fără să ieși din casă"
+   },
+   "lv": {
+    "titre": "5 gleznas {pastaigai} bez iziešanas no mājām"
+   },
+   "cs": {
+    "titre": "5 obrazů na {procházku} bez odchodu z domova"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/sruysdael-route.jpg",
+   "en": {
+    "titre": "A Country Road",
+    "texte": "A cart, a few cows, a road that bends out of sight. Salomon van Ruysdael gave the sky most of the canvas and left the road for you."
+   },
+   "de": {
+    "titre": "Eine Landstraße",
+    "texte": "Ein Karren, ein paar Kühe, eine Straße, die hinter einer Kurve verschwindet. Salomon van Ruysdael hat fast die ganze Leinwand dem Himmel gegeben und dir die Straße gelassen."
+   },
+   "fr": {
+    "titre": "Une route de campagne",
+    "texte": "Une charrette, quelques vaches, une route qui disparaît dans un virage. Salomon van Ruysdael a donné presque toute la toile au ciel et t'a laissé la route."
+   },
+   "it": {
+    "titre": "Una strada di campagna",
+    "texte": "Un carro, qualche mucca, una strada che sparisce dietro una curva. Salomon van Ruysdael ha dato quasi tutta la tela al cielo e ha lasciato la strada a te."
+   },
+   "es": {
+    "titre": "Un camino rural",
+    "texte": "Un carro, unas vacas, un camino que se pierde en una curva. Salomon van Ruysdael le dio casi todo el lienzo al cielo y te dejó el camino a ti."
+   },
+   "pt-BR": {
+    "titre": "Uma estrada no campo",
+    "texte": "Uma carroça, algumas vacas, uma estrada que some numa curva. Salomon van Ruysdael deu quase toda a tela pro céu e deixou a estrada pra você."
+   },
+   "nl": {
+    "titre": "Een landweg",
+    "texte": "Een kar, een paar koeien, een weg die uit het zicht buigt. Salomon van Ruysdael gaf de lucht het grootste deel van het doek en liet de weg aan jou."
+   },
+   "pl": {
+    "titre": "Wiejska droga",
+    "texte": "Wóz, kilka krów i droga, która znika za zakrętem. Salomon van Ruysdael oddał niebu większość płótna, a drogę zostawił tobie."
+   },
+   "tr": {
+    "titre": "Bir Kır Yolu",
+    "texte": "Bir araba, birkaç inek, kıvrılıp gözden kaybolan bir yol. Salomon van Ruysdael tuvalin çoğunu gökyüzüne vermiş, yolu sana bırakmış."
+   },
+   "sr": {
+    "titre": "Seoski put",
+    "texte": "Kola, nekoliko krava i put koji nestaje iza okuke. Salomon van Ruysdael je nebu dao veći deo platna, a put ostavio tebi."
+   },
+   "hu": {
+    "titre": "Vidéki út",
+    "texte": "Egy szekér, pár tehén, egy út, ami kanyarodva eltűnik. Salomon van Ruysdael a vászon nagy részét az égnek adta, az utat pedig neked hagyta."
+   },
+   "ro": {
+    "titre": "Drum de țară",
+    "texte": "O căruță, câteva vaci, un drum care cotește și dispare. Salomon van Ruysdael a dat cerului aproape toată pânza și ți-a lăsat ție drumul."
+   },
+   "lv": {
+    "titre": "Lauku ceļš",
+    "texte": "Rati, dažas govis, ceļš, kas aizlokās no redzesloka. Salomon van Ruysdael lielāko audekla daļu atdeva debesīm, bet ceļu atstāja tev."
+   },
+   "cs": {
+    "titre": "Venkovská cesta",
+    "texte": "Vůz, pár krav, cesta, která zatáčí a mizí z dohledu. Salomon van Ruysdael dal většinu plátna nebi a cestu nechal tobě."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/crome-hautbois.jpg",
+   "en": {
+    "titre": "Hautbois Common",
+    "texte": "A line of trees, a flat English common, clouds moving in. Crome painted the kind of walk you take without a destination."
+   },
+   "de": {
+    "titre": "Hautbois Common",
+    "texte": "Eine Baumreihe, eine flache englische Wiese, aufziehende Wolken. Crome hat die Art Spaziergang gemalt, die man ohne Ziel macht."
+   },
+   "fr": {
+    "titre": "Hautbois Common",
+    "texte": "Une rangée d'arbres, une lande anglaise toute plate, des nuages qui arrivent. Crome a peint le genre de balade qu'on fait sans but."
+   },
+   "it": {
+    "titre": "Hautbois Common",
+    "texte": "Una fila di alberi, una brughiera inglese tutta piatta, nuvole in arrivo. Crome ha dipinto il tipo di passeggiata che si fa senza meta."
+   },
+   "es": {
+    "titre": "Hautbois Common",
+    "texte": "Una hilera de árboles, un prado inglés llano, nubes que se acercan. Crome pintó ese tipo de paseo que das sin rumbo."
+   },
+   "pt-BR": {
+    "titre": "Hautbois Common",
+    "texte": "Uma fileira de árvores, um campo inglês todo plano, nuvens chegando. Crome pintou aquele tipo de passeio que a gente faz sem destino."
+   },
+   "nl": {
+    "titre": "Hautbois Common",
+    "texte": "Een rij bomen, een vlakke Engelse heide, wolken die komen aanzetten. Crome schilderde het soort wandeling dat je zonder doel maakt."
+   },
+   "pl": {
+    "titre": "Hautbois Common",
+    "texte": "Rząd drzew, płaskie angielskie błonia, nadciągające chmury. Crome namalował spacer, na który idzie się bez celu."
+   },
+   "tr": {
+    "titre": "Hautbois Common",
+    "texte": "Bir sıra ağaç, dümdüz bir İngiliz çayırı, yaklaşan bulutlar. Crome, belli bir yere gitmeden yaptığın türden bir yürüyüşü resmetmiş."
+   },
+   "sr": {
+    "titre": "Hautbois Common",
+    "texte": "Niz drveća, ravna engleska livada, oblaci koji pristižu. Crome je naslikao onu šetnju u koju kreneš bez cilja."
+   },
+   "hu": {
+    "titre": "Hautbois Common",
+    "texte": "Egy sor fa, sík angol legelő, közeledő felhők. Crome azt a fajta sétát festette meg, amire cél nélkül indulsz."
+   },
+   "ro": {
+    "titre": "Hautbois Common",
+    "texte": "Un șir de copaci, o pășune englezească întinsă, nori care se apropie. Crome a pictat genul de plimbare pe care o faci fără vreo destinație."
+   },
+   "lv": {
+    "titre": "Hautbois Common",
+    "texte": "Koku rinda, līdzena angļu ganība, tuvojas mākoņi. Crome uzgleznoja tādu pastaigu, kurā dodies bez mērķa."
+   },
+   "cs": {
+    "titre": "Hautbois Common",
+    "texte": "Řada stromů, rovná anglická pastvina, přicházející mraky. Crome namaloval přesně tu procházku, na kterou jdeš bez cíle."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/nasmyth-penshurst.jpg",
+   "en": {
+    "titre": "Near Penshurst",
+    "texte": "Follow the path past the big trees and see where it takes you. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Bei Penshurst",
+    "texte": "Folge dem Weg an den großen Bäumen vorbei und schau, wohin er dich führt. Auf Artura habe ich wieder hinschauen gelernt, ein Gemälde nach dem anderen."
+   },
+   "fr": {
+    "titre": "Près de Penshurst",
+    "texte": "Suis le chemin après les grands arbres et vois où il t'emmène. J'ai réappris à regarder, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Vicino a Penshurst",
+    "texte": "Segui il sentiero oltre i grandi alberi e guarda dove ti porta. Ho imparato di nuovo a guardare, un dipinto alla volta, su Artura."
+   },
+   "es": {
+    "titre": "Cerca de Penshurst",
+    "texte": "Sigue el sendero más allá de los árboles grandes y mira adónde te lleva. Volví a aprender a mirar, cuadro a cuadro, en Artura."
+   },
+   "pt-BR": {
+    "titre": "Perto de Penshurst",
+    "texte": "Siga a trilha depois das árvores grandes e veja aonde ela te leva. Reaprendi a olhar, uma pintura de cada vez, no Artura."
+   },
+   "nl": {
+    "titre": "Bij Penshurst",
+    "texte": "Volg het pad langs de grote bomen en kijk waar het je brengt. Op Artura leerde ik opnieuw kijken, één schilderij tegelijk."
+   },
+   "pl": {
+    "titre": "W pobliżu Penshurst",
+    "texte": "Idź ścieżką obok wielkich drzew i zobacz, dokąd cię zaprowadzi. W aplikacji Artura na nowo uczę się patrzeć, obraz po obrazie."
+   },
+   "tr": {
+    "titre": "Penshurst Yakınlarında",
+    "texte": "Büyük ağaçların yanından geçen patikayı takip et, bakalım seni nereye götürecek. Artura uygulamasında tablo tablo yeniden bakmayı öğrendim."
+   },
+   "sr": {
+    "titre": "Blizu Penshursta",
+    "texte": "Prati stazu pored velikog drveća i vidi gde će te odvesti. U aplikaciji Artura ponovo učim da gledam, sliku po sliku."
+   },
+   "hu": {
+    "titre": "Penshurst közelében",
+    "texte": "Kövesd az ösvényt a nagy fák mellett, és nézd meg, hová vezet. Az Artura alkalmazásban tanultam meg újra nézni, festményről festményre."
+   },
+   "ro": {
+    "titre": "Lângă Penshurst",
+    "texte": "Urmează cărarea pe lângă copacii mari și vezi unde te duce. În aplicația Artura am învățat să privesc din nou, câte un tablou pe rând."
+   },
+   "lv": {
+    "titre": "Netālu no Penshurst",
+    "texte": "Ej pa taku garām lielajiem kokiem un paskaties, kurp tā ved. Lietotnē Artura es atkal iemācījos skatīties, pa vienai gleznai."
+   },
+   "cs": {
+    "titre": "U Penshurstu",
+    "texte": "Jdi po cestě kolem velkých stromů a uvidíš, kam tě zavede. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/daubigny-pommiers.jpg",
+   "en": {
+    "titre": "Apple Blossoms",
+    "texte": "An orchard in spring, white blossoms everywhere. Daubigny painted it so loosely you can almost smell it."
+   },
+   "de": {
+    "titre": "Apfelblüte",
+    "texte": "Ein Obstgarten im Frühling, überall weiße Blüten. Daubigny hat ihn so locker gemalt, dass man ihn fast riechen kann."
+   },
+   "fr": {
+    "titre": "Pommiers en fleurs",
+    "texte": "Un verger au printemps, des fleurs blanches partout. Daubigny l'a peint d'une touche si libre qu'on pourrait presque le sentir."
+   },
+   "it": {
+    "titre": "Meli in fiore",
+    "texte": "Un frutteto in primavera, fiori bianchi ovunque. Daubigny l'ha dipinto con una pennellata così libera che sembra quasi di sentirne il profumo."
+   },
+   "es": {
+    "titre": "Manzanos en flor",
+    "texte": "Un huerto en primavera, flores blancas por todas partes. Daubigny lo pintó con una pincelada tan suelta que casi puedes olerlo."
+   },
+   "pt-BR": {
+    "titre": "Macieiras em flor",
+    "texte": "Um pomar na primavera, flores brancas por todo lado. Daubigny pintou com uma pincelada tão solta que dá quase pra sentir o cheiro."
+   },
+   "nl": {
+    "titre": "Appelbloesem",
+    "texte": "Een boomgaard in de lente, overal witte bloesem. Daubigny schilderde het zo los dat je het bijna kunt ruiken."
+   },
+   "pl": {
+    "titre": "Kwitnące jabłonie",
+    "texte": "Sad wiosną, wszędzie białe kwiaty. Daubigny namalował go tak swobodnie, że prawie czuć ten zapach."
+   },
+   "tr": {
+    "titre": "Elma Çiçekleri",
+    "texte": "İlkbaharda bir meyve bahçesi, her yer bembeyaz çiçek. Daubigny o kadar serbest boyamış ki neredeyse kokusunu alacaksın."
+   },
+   "sr": {
+    "titre": "Cvetovi jabuke",
+    "texte": "Voćnjak u proleće, svuda beli cvetovi. Daubigny ga je naslikao tako slobodno da ga skoro možeš omirisati."
+   },
+   "hu": {
+    "titre": "Almavirágok",
+    "texte": "Tavaszi gyümölcsös, mindenütt fehér virágok. Daubigny olyan lazán festette, hogy szinte érezni az illatát."
+   },
+   "ro": {
+    "titre": "Flori de măr",
+    "texte": "O livadă primăvara, flori albe peste tot. Daubigny a pictat-o atât de liber încât aproape că-i simți mirosul."
+   },
+   "lv": {
+    "titre": "Ābeļu ziedi",
+    "texte": "Pavasara augļudārzs, visur balti ziedi. Daubigny to uzgleznoja tik brīvi, ka gandrīz var sajust smaržu."
+   },
+   "cs": {
+    "titre": "Jabloňové květy",
+    "texte": "Sad na jaře, všude bílé květy. Daubigny ho namaloval tak volně, že skoro cítíš tu vůni."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/fearnley-gudvangen.jpg",
+   "en": {
+    "titre": "Gudvangen",
+    "texte": "Steep cliffs and thin waterfalls in a Norwegian valley. Fearnley painted it in 1839, and it still feels like the end of a long hike."
+   },
+   "de": {
+    "titre": "Gudvangen",
+    "texte": "Steile Felswände und dünne Wasserfälle in einem norwegischen Tal. Fearnley hat es 1839 gemalt, und es fühlt sich immer noch an wie das Ende einer langen Wanderung."
+   },
+   "fr": {
+    "titre": "Gudvangen",
+    "texte": "Des falaises abruptes et de fines cascades dans une vallée norvégienne. Fearnley l'a peint en 1839, et on dirait encore la fin d'une longue rando."
+   },
+   "it": {
+    "titre": "Gudvangen",
+    "texte": "Pareti ripide e sottili cascate in una valle norvegese. Fearnley l'ha dipinto nel 1839, e sembra ancora la fine di una lunga escursione."
+   },
+   "es": {
+    "titre": "Gudvangen",
+    "texte": "Acantilados escarpados y finas cascadas en un valle noruego. Fearnley lo pintó en 1839, y todavía parece el final de una larga caminata."
+   },
+   "pt-BR": {
+    "titre": "Gudvangen",
+    "texte": "Penhascos íngremes e cachoeiras finas num vale norueguês. Fearnley pintou em 1839, e ainda parece o fim de uma longa trilha."
+   },
+   "nl": {
+    "titre": "Gudvangen",
+    "texte": "Steile rotswanden en dunne watervallen in een Noors dal. Fearnley schilderde het in 1839 en het voelt nog steeds als het einde van een lange tocht."
+   },
+   "pl": {
+    "titre": "Gudvangen",
+    "texte": "Strome klify i cienkie wodospady w norweskiej dolinie. Fearnley namalował ją w 1839 roku, a wciąż wygląda jak koniec długiej wędrówki."
+   },
+   "tr": {
+    "titre": "Gudvangen",
+    "texte": "Norveç'te bir vadide sarp kayalıklar ve ince şelaleler. Fearnley bunu 1839'da resmetmiş, ama hâlâ uzun bir yürüyüşün sonu gibi hissettiriyor."
+   },
+   "sr": {
+    "titre": "Gudvangen",
+    "texte": "Strme litice i tanki vodopadi u jednoj norveškoj dolini. Fearnley ju je naslikao 1839, a i dalje deluje kao kraj duge planinarske ture."
+   },
+   "hu": {
+    "titre": "Gudvangen",
+    "texte": "Meredek sziklafalak és vékony vízesések egy norvég völgyben. Fearnley 1839-ben festette, és még mindig olyan, mint egy hosszú túra vége."
+   },
+   "ro": {
+    "titre": "Gudvangen",
+    "texte": "Stânci abrupte și cascade subțiri într-o vale norvegiană. Fearnley a pictat-o în 1839 și încă pare finalul unei drumeții lungi."
+   },
+   "lv": {
+    "titre": "Gudvangen",
+    "texte": "Stāvas klintis un tievi ūdenskritumi Norvēģijas ielejā. Fearnley to uzgleznoja 1839. gadā, un tā joprojām šķiet kā gara pārgājiena beigas."
+   },
+   "cs": {
+    "titre": "Gudvangen",
+    "texte": "Strmé útesy a tenké vodopády v norském údolí. Fearnley ho namaloval v roce 1839 a pořád působí jako konec dlouhé túry."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

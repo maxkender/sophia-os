@@ -1,0 +1,480 @@
+{
+ "id": "ps-005",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology experiments to read about when you're bored",
+  "hu": "pszichológiai kísérletek, amikről olvashatsz, ha unatkozol",
+  "sr": "psihološki eksperimenti o kojima možeš da čitaš kad ti je dosadno",
+  "it": "esperimenti di psicologia da leggere quando ti annoi",
+  "ro": "experimente de psihologie despre care să citești când te plictisești",
+  "pt-BR": "experimentos de psicologia para ler quando bater o tédio",
+  "tr": "canın sıkıldığında okuyabileceğin psikoloji deneyleri"
+ },
+ "legendes": {
+  "en": "which experiment surprised you the most?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik kísérlet lepett meg a legjobban?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "koji eksperiment te je najviše iznenadio?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale esperimento ti ha sorpreso di più?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "care experiment te-a surprins cel mai mult?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual experimento mais te surpreendeu?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "en çok hangi deney seni şaşırttı?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "Echo Sax No.9 (sa musique du 8/11/2025)",
+  "url": "https://www.tiktok.com/music/echo-sax-no-9-7519915405457360913"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Full test : « psychology experiments to read about when you're bored », son accroche du 20/10/2025, jamais faite chez nous, à son format (un point par slide, serif blanc sur ses vieux livres). Ses expériences du 20/10 (Landis, Aversion Project, Little Albert : des cruautés, un bébé) ne sont pas reprises : quatre expériences classiques et sans victime (marshmallow, avec la nuance des études récentes ; Asch ; Bobo ; Robbers Cave), sans années (chiffres elzéviriens). SANS IA : ses slides de vieux livres du 2/10 (la même photo que ses expériences du 20/10) sur son fond propre `livres`, sa couverture du 8/11 (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés). Slide Sophia en 4e sur 6 (cta C, le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology experiments to read\nabout when you’re bored"
+   },
+   "hu": {
+    "c": "pszichológiai kísérletek, amikről\nolvashatsz, ha unatkozol"
+   },
+   "sr": {
+    "c": "psihološki eksperimenti o kojima\nmožeš da čitaš kad ti je dosadno"
+   },
+   "it": {
+    "c": "esperimenti di psicologia da\nleggere quando ti annoi"
+   },
+   "ro": {
+    "c": "experimente de psihologie despre\ncare să citești când te plictisești"
+   },
+   "pt-BR": {
+    "c": "experimentos de psicologia para\nler quando bater o tédio"
+   },
+   "tr": {
+    "c": "canın sıkıldığında okuyabileceğin\npsikoloji deneyleri"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Marshmallow Test:",
+    "d": "Children chose between one treat right away or two if they waited. Later studies showed that family background explains much of its link to later success."
+   },
+   "hu": {
+    "t": "A mályvacukor-teszt:",
+    "d": "A gyerekek választhattak: egy édességet azonnal, vagy kettőt, ha várnak. Későbbi kutatások szerint a későbbi sikerrel való kapcsolatát nagyrészt a családi háttér magyarázza."
+   },
+   "sr": {
+    "t": "Marshmallow test:",
+    "d": "Deca su birala između jednog slatkiša odmah ili dva ako sačekaju. Kasnije studije su pokazale da porodično poreklo u velikoj meri objašnjava njegovu vezu sa kasnijim uspehom."
+   },
+   "it": {
+    "t": "Il test del marshmallow:",
+    "d": "I bambini potevano scegliere un dolcetto subito o due se aspettavano. Studi successivi hanno mostrato che il contesto familiare spiega gran parte del legame con il successo futuro."
+   },
+   "ro": {
+    "t": "Testul marshmallow:",
+    "d": "Copiii puteau alege o bomboană pe loc sau două dacă așteptau. Studii ulterioare au arătat că mediul familial explică mare parte din legătura cu succesul de mai târziu."
+   },
+   "pt-BR": {
+    "t": "O teste do marshmallow:",
+    "d": "Crianças podiam comer um doce na hora ou ganhar dois se esperassem. Estudos posteriores mostraram que o contexto familiar explica boa parte da ligação com o sucesso futuro."
+   },
+   "tr": {
+    "t": "Marshmallow Testi:",
+    "d": "Çocuklar ya hemen bir şeker alabiliyor ya da bekleyip iki tane alabiliyordu. Sonraki çalışmalar, ileriki başarıyla bağlantısının büyük kısmını aile ortamının açıkladığını gösterdi."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Asch's Conformity Experiment:",
+    "d": "People had to compare the length of lines. When the group gave an obviously wrong answer, many participants went along with it at least once."
+   },
+   "hu": {
+    "t": "Asch konformitáskísérlete:",
+    "d": "A résztvevőknek vonalak hosszát kellett összevetniük. Amikor a csoport nyilvánvalóan rossz választ adott, sokan legalább egyszer igazodtak hozzá."
+   },
+   "sr": {
+    "t": "Ašov eksperiment konformizma:",
+    "d": "Učesnici su upoređivali dužine linija. Kada bi grupa dala očigledno pogrešan odgovor, mnogi su se bar jednom složili s njom."
+   },
+   "it": {
+    "t": "L'esperimento di Asch:",
+    "d": "I partecipanti dovevano confrontare la lunghezza di alcune linee. Quando il gruppo dava una risposta palesemente sbagliata, molti si adeguavano almeno una volta."
+   },
+   "ro": {
+    "t": "Experimentul lui Asch:",
+    "d": "Participanții trebuiau să compare lungimea unor linii. Când grupul dădea un răspuns evident greșit, mulți s-au conformat măcar o dată."
+   },
+   "pt-BR": {
+    "t": "O experimento de Asch:",
+    "d": "Os participantes comparavam o comprimento de linhas. Quando o grupo dava uma resposta claramente errada, muitos concordavam pelo menos uma vez."
+   },
+   "tr": {
+    "t": "Asch'ın Uyma Deneyi:",
+    "d": "Katılımcılar çizgilerin uzunluğunu karşılaştırıyordu. Grup açıkça yanlış bir cevap verdiğinde, pek çoğu en az bir kez gruba uydu."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "What I do instead of scrolling:",
+    "d": "I open the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Amit görgetés helyett csinálok:",
+    "d": "Megnyitom a Sophia alkalmazást: tanárok által írt rövid leckék (történelem, filozófia, tudomány), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Šta radim umesto skrolovanja:",
+    "d": "Otvorim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Cosa faccio invece di scrollare:",
+    "d": "Apro l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Ce fac în loc să dau scroll:",
+    "d": "Deschid aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "O que eu faço em vez de rolar o feed:",
+    "d": "Eu abro o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Kaydırmak yerine yaptığım şey:",
+    "d": "Sophia uygulamasını açıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Bobo Doll Experiment:",
+    "d": "Children who watched an adult hit an inflatable doll were more likely to copy it, showing how much we learn by watching others."
+   },
+   "hu": {
+    "t": "A Bobo baba kísérlet:",
+    "d": "Azok a gyerekek, akik látták, ahogy egy felnőtt üt egy felfújható babát, nagyobb eséllyel utánozták ezt, ami megmutatta, mennyit tanulunk mások megfigyeléséből."
+   },
+   "sr": {
+    "t": "Eksperiment sa lutkom Bobo:",
+    "d": "Deca koja su gledala odraslu osobu kako udara lutku na naduvavanje češće su to ponavljala, što pokazuje koliko učimo posmatrajući druge."
+   },
+   "it": {
+    "t": "L'esperimento della bambola Bobo:",
+    "d": "I bambini che avevano visto un adulto colpire una bambola gonfiabile tendevano a imitarlo, a dimostrazione di quanto impariamo osservando gli altri."
+   },
+   "ro": {
+    "t": "Experimentul cu păpușa Bobo:",
+    "d": "Copiii care vedeau un adult lovind o păpușă gonflabilă îl imitau mai des, ceea ce arată cât de mult învățăm privindu-i pe alții."
+   },
+   "pt-BR": {
+    "t": "O experimento do boneco Bobo:",
+    "d": "Crianças que viam um adulto bater em um boneco inflável tendiam a imitá-lo, mostrando o quanto aprendemos observando os outros."
+   },
+   "tr": {
+    "t": "Bobo Bebeği Deneyi:",
+    "d": "Bir yetişkinin şişme bir bebeğe vurduğunu izleyen çocuklar bunu daha çok taklit etti; bu, başkalarını izleyerek ne kadar çok öğrendiğimizi gösterdi."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Robbers Cave Experiment:",
+    "d": "Boys at a summer camp were split into two groups. Competition quickly turned into hostility, and shared goals helped bring them back together."
+   },
+   "hu": {
+    "t": "A Robbers Cave-kísérlet:",
+    "d": "Egy nyári táborban a fiúkat két csoportra osztották. A versengés hamar ellenségeskedéssé vált, a közös célok pedig segítettek újra összehozni őket."
+   },
+   "sr": {
+    "t": "Eksperiment Robbers Cave:",
+    "d": "Dečaci u letnjem kampu podeljeni su u dve grupe. Takmičenje se brzo pretvorilo u neprijateljstvo, a zajednički ciljevi su im pomogli da se ponovo zbliže."
+   },
+   "it": {
+    "t": "L'esperimento di Robbers Cave:",
+    "d": "In un campo estivo alcuni ragazzi furono divisi in due gruppi. La competizione si trasformò presto in ostilità, e degli obiettivi comuni aiutarono a riavvicinarli."
+   },
+   "ro": {
+    "t": "Experimentul Robbers Cave:",
+    "d": "Într-o tabără de vară, niște băieți au fost împărțiți în două grupuri. Competiția s-a transformat repede în ostilitate, iar scopurile comune i-au apropiat din nou."
+   },
+   "pt-BR": {
+    "t": "O experimento de Robbers Cave:",
+    "d": "Meninos em um acampamento de verão foram divididos em dois grupos. A competição logo virou hostilidade, e objetivos em comum ajudaram a reaproximá-los."
+   },
+   "tr": {
+    "t": "Robbers Cave Deneyi:",
+    "d": "Bir yaz kampındaki çocuklar iki gruba ayrıldı. Rekabet kısa sürede düşmanlığa dönüştü; ortak hedefler ise onları yeniden yakınlaştırdı."
+   }
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "id": "th-015",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : deep thinkers)"
+ },
+ "titre": {
+  "en": "5 niche habits of deep thinkers",
+  "sr": "5 neobičnih navika ljudi koji duboko razmišljaju",
+  "hu": "a mélyen gondolkodó emberek 5 különös szokása",
+  "it": "5 abitudini di nicchia dei pensatori profondi",
+  "ro": "5 obiceiuri de nișă ale celor care gândesc profund",
+  "de": "5 ungewöhnliche Gewohnheiten tiefer Denker",
+  "tr": "derin düşünen insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kas domā dziļi",
+  "pt-BR": "5 hábitos de nicho de quem pensa fundo",
+  "sk": "5 netypických zvykov ľudí, ktorí myslia do hĺbky",
+  "cs": "5 netypických zvyků lidí, kteří myslí do hloubky",
+  "hr": "5 neobičnih navika ljudi koji duboko razmišljaju",
+  "lt": "5 neįprasti giliai mąstančių žmonių įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy myślą głęboko"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #habits #selfimprovement #brainreset #learning",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (boîte vide, 3/12) dans sa famille prouvée « 5 niche habits of … » (50,5 k le 16/10), variante « deep thinkers » à 5 habitudes (th-010 en avait 7). Habitudes à nous, sans chiffre ni étude cités. Artura en dernière habitude (« looking twice »). 14 langues traduites à la main (3/12).",
+ "oeuvres": {
+  "images/oeuvres/trombe-courbet.jpg": {
+   "musee": "The Met",
+   "id": "436006",
+   "titre": "Marine: The Waterspout",
+   "artiste": "Gustave Courbet",
+   "date": "1870",
+   "url": "https://www.metmuseum.org/art/collection/search/436006"
+  },
+  "images/oeuvres/homme-velazquez.jpg": {
+   "musee": "The Met",
+   "id": "437875",
+   "titre": "Portrait of a Man",
+   "artiste": "Velázquez",
+   "date": "ca. 1650",
+   "url": "https://www.metmuseum.org/art/collection/search/437875"
+  },
+  "images/oeuvres/riviere-rochers.jpg": {
+   "musee": "The Met",
+   "id": "436020",
+   "titre": "River and Rocks",
+   "artiste": "Gustave Courbet",
+   "date": "1873–77",
+   "url": "https://www.metmuseum.org/art/collection/search/436020"
+  },
+  "images/oeuvres/garcon-epee.jpg": {
+   "musee": "The Met",
+   "id": "436948",
+   "titre": "Boy with a Sword",
+   "artiste": "Edouard Manet",
+   "date": "1861",
+   "url": "https://www.metmuseum.org/art/collection/search/436948"
+  },
+  "images/oeuvres/domaine-saint-joseph.jpg": {
+   "musee": "The Met",
+   "id": "435885",
+   "titre": "View of the Domaine Saint-Joseph",
+   "artiste": "Paul Cézanne",
+   "date": "late 1880s",
+   "url": "https://www.metmuseum.org/art/collection/search/435885"
+  },
+  "images/oeuvres/pepito-goya.jpg": {
+   "musee": "The Met",
+   "id": "436546",
+   "titre": "José Costa y Bonells (died l870), Called Pepito",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "ca. 1810",
+   "url": "https://www.metmuseum.org/art/collection/search/436546"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/trombe-courbet.jpg",
+   "en": {
+    "titre": "5 niche habits of\ndeep thinkers",
+    "legende": "(try them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika\nljudi koji duboko razmišljaju",
+    "legende": "(isprobaj ih)"
+   },
+   "hu": {
+    "titre": "a mélyen gondolkodó emberek\n5 különös szokása",
+    "legende": "(próbáld ki őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndei pensatori profondi",
+    "legende": "(provale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă\nale celor care gândesc profund",
+    "legende": "(încearcă-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\ntiefer Denker",
+    "legende": "(probier sie aus)"
+   },
+   "tr": {
+    "titre": "derin düşünen insanların\n5 niş alışkanlığı",
+    "legende": "(dene)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi\ncilvēkiem, kas domā dziļi",
+    "legende": "(izmēģini tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde quem pensa fundo",
+    "legende": "(teste)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov\nľudí, ktorí myslia do hĺbky",
+    "legende": "(vyskúšaj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků\nlidí, kteří myslí do hloubky",
+    "legende": "(vyzkoušej je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika\nljudi koji duboko razmišljaju",
+    "legende": "(isprobaj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti giliai\nmąstančių žmonių įpročiai",
+    "legende": "(išbandyk)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków\nludzi, którzy myślą głęboko",
+    "legende": "(wypróbuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/homme-velazquez.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "asking \"and then what?\"",
+    "texte": "most people stop at the first effect of a decision. they ask \"and then what?\" two or three more times, because that's where the surprises live."
+   },
+   "sr": {
+    "titre": "pitanje „a šta onda?“",
+    "texte": "većina ljudi stane na prvoj posledici neke odluke. oni još dva-tri puta pitaju „a šta onda?“, jer tu se kriju iznenađenja."
+   },
+   "hu": {
+    "titre": "„és aztán mi lesz?“",
+    "texte": "a legtöbben megállnak egy döntés első következményénél. ők még kétszer-háromszor megkérdezik: „és aztán mi lesz?“, mert ott laknak a meglepetések."
+   },
+   "it": {
+    "titre": "chiedersi \"e poi?\"",
+    "texte": "la maggior parte delle persone si ferma al primo effetto di una decisione. loro chiedono \"e poi?\" altre due o tre volte, perché è lì che stanno le sorprese."
+   },
+   "ro": {
+    "titre": "„și apoi ce?“",
+    "texte": "cei mai mulți se opresc la primul efect al unei decizii. ei mai întreabă de două-trei ori „și apoi ce?“, pentru că acolo stau surprizele."
+   },
+   "de": {
+    "titre": "„und was dann?“",
+    "texte": "die meisten hören bei der ersten Folge einer Entscheidung auf. sie fragen noch zwei-, dreimal „und was dann?“, denn genau dort wohnen die Überraschungen."
+   },
+   "tr": {
+    "titre": "„peki sonra?“ diye sormak",
+    "texte": "çoğu insan bir kararın ilk etkisinde durur. onlar iki üç kez daha „peki sonra?“ diye sorarlar, çünkü sürprizler oradadır."
+   },
+   "lv": {
+    "titre": "jautāt „un kas tad?“",
+    "texte": "lielākā daļa apstājas pie lēmuma pirmajām sekām. viņi vēl divas trīs reizes jautā „un kas tad?“, jo tieši tur mīt pārsteigumi."
+   },
+   "pt-BR": {
+    "titre": "perguntar \"e depois?\"",
+    "texte": "a maioria das pessoas para no primeiro efeito de uma decisão. eles perguntam \"e depois?\" mais duas ou três vezes, porque é ali que moram as surpresas."
+   },
+   "sk": {
+    "titre": "pýtať sa „a čo potom?“",
+    "texte": "väčšina ľudí skončí pri prvom následku rozhodnutia. oni sa ešte dva-trikrát opýtajú „a čo potom?“, lebo práve tam bývajú prekvapenia."
+   },
+   "cs": {
+    "titre": "ptát se „a co pak?“",
+    "texte": "většina lidí skončí u prvního důsledku rozhodnutí. oni se ještě dvakrát třikrát zeptají „a co pak?“, protože právě tam bydlí překvapení."
+   },
+   "hr": {
+    "titre": "pitanje „a što onda?“",
+    "texte": "većina ljudi stane na prvoj posljedici neke odluke. oni još dva-tri puta pitaju „a što onda?“, jer se tu skrivaju iznenađenja."
+   },
+   "lt": {
+    "titre": "klausti „o kas toliau?“",
+    "texte": "dauguma žmonių sustoja ties pirma sprendimo pasekme. jie dar du ar tris kartus paklausia „o kas toliau?“, nes būtent ten gyvena staigmenos."
+   },
+   "pl": {
+    "titre": "pytanie „i co dalej?“",
+    "texte": "większość ludzi zatrzymuje się na pierwszym skutku decyzji. oni pytają „i co dalej?“ jeszcze dwa, trzy razy, bo właśnie tam mieszkają niespodzianki."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/riviere-rochers.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a quiet first hour",
+    "texte": "the first hour of the day has no news, no messages, no feeds. their own thoughts get to speak before everyone else's opinions arrive."
+   },
+   "sr": {
+    "titre": "tihi prvi sat",
+    "texte": "prvi sat dana nema vesti, poruka ni fidova. njihove misli dobiju reč pre nego što stignu tuđa mišljenja."
+   },
+   "hu": {
+    "titre": "egy csendes első óra",
+    "texte": "a nap első órájában nincs hír, üzenet, hírfolyam. a saját gondolataik szóhoz jutnak, mielőtt megérkezne mindenki más véleménye."
+   },
+   "it": {
+    "titre": "una prima ora silenziosa",
+    "texte": "la prima ora del giorno è senza notizie, messaggi e feed. i loro pensieri parlano prima che arrivino le opinioni di tutti gli altri."
+   },
+   "ro": {
+    "titre": "o primă oră liniștită",
+    "texte": "prima oră din zi n-are știri, mesaje sau feeduri. gândurile lor apucă să vorbească înainte să sosească părerile tuturor celorlalți."
+   },
+   "de": {
+    "titre": "eine stille erste Stunde",
+    "texte": "die erste Stunde des Tages kommt ohne Nachrichten, Messages und Feeds aus. ihre eigenen Gedanken kommen zu Wort, bevor die Meinungen aller anderen eintreffen."
+   },
+   "tr": {
+    "titre": "sessiz bir ilk saat",
+    "texte": "günün ilk saatinde haber, mesaj, akış yoktur. herkesin fikirleri gelmeden önce kendi düşünceleri söz alır."
+   },
+   "lv": {
+    "titre": "klusa pirmā stunda",
+    "texte": "dienas pirmajā stundā nav ziņu, ziņojumu un plūsmu. viņu pašu domas tiek pie vārda, pirms ierodas visu pārējo viedokļi."
+   },
+   "pt-BR": {
+    "titre": "uma primeira hora em silêncio",
+    "texte": "a primeira hora do dia não tem notícias, mensagens nem feed. os pensamentos deles falam antes de chegarem as opiniões de todo mundo."
+   },
+   "sk": {
+    "titre": "tichá prvá hodina",
+    "texte": "prvá hodina dňa je bez správ, notifikácií a feedov. ich vlastné myšlienky dostanú slovo skôr, než dorazia názory všetkých ostatných."
+   },
+   "cs": {
+    "titre": "tichá první hodina",
+    "texte": "první hodina dne je bez zpráv, notifikací a feedů. jejich vlastní myšlenky dostanou slovo dřív, než dorazí názory všech ostatních."
+   },
+   "hr": {
+    "titre": "tihi prvi sat",
+    "texte": "prvi sat dana nema vijesti, poruka ni feedova. njihove misli dobiju riječ prije nego što stignu tuđa mišljenja."
+   },
+   "lt": {
+    "titre": "tyli pirma valanda",
+    "texte": "pirmoji dienos valanda be naujienų, žinučių ir srautų. jų pačių mintys gauna žodį anksčiau, nei atkeliauja visų kitų nuomonės."
+   },
+   "pl": {
+    "titre": "cicha pierwsza godzina",
+    "texte": "pierwsza godzina dnia jest bez wiadomości, powiadomień i feedów. ich własne myśli dochodzą do głosu, zanim przyjdą opinie wszystkich innych."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/garcon-epee.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "how often does this happen?",
+    "texte": "before reacting to a dramatic story, they ask how often this actually happens. the vivid example is rarely the typical one."
+   },
+   "sr": {
+    "titre": "koliko se često ovo dešava?",
+    "texte": "pre nego što reaguju na dramatičnu priču, pitaju se koliko se to zapravo često dešava. upečatljiv primer je retko i tipičan."
+   },
+   "hu": {
+    "titre": "milyen gyakran történik ez?",
+    "texte": "mielőtt reagálnának egy drámai történetre, megkérdezik, valójában milyen gyakran történik ilyen. a látványos példa ritkán a jellemző."
+   },
+   "it": {
+    "titre": "quanto spesso succede?",
+    "texte": "prima di reagire a una storia drammatica, si chiedono quanto spesso succeda davvero. l'esempio più vivido raramente è quello tipico."
+   },
+   "ro": {
+    "titre": "cât de des se întâmplă asta?",
+    "texte": "înainte să reacționeze la o poveste dramatică, se întreabă cât de des se întâmplă de fapt asta. exemplul spectaculos e rareori cel tipic."
+   },
+   "de": {
+    "titre": "wie oft passiert das?",
+    "texte": "bevor sie auf eine dramatische Geschichte reagieren, fragen sie, wie oft so etwas eigentlich passiert. das eindrucksvollste Beispiel ist selten das typische."
+   },
+   "tr": {
+    "titre": "bu ne sıklıkla oluyor?",
+    "texte": "dramatik bir hikâyeye tepki vermeden önce bunun aslında ne sıklıkla olduğunu sorarlar. en çarpıcı örnek nadiren tipik olandır."
+   },
+   "lv": {
+    "titre": "cik bieži tas notiek?",
+    "texte": "pirms reaģēt uz dramatisku stāstu, viņi jautā, cik bieži tas patiesībā notiek. spilgtākais piemērs reti ir tipiskais."
+   },
+   "pt-BR": {
+    "titre": "com que frequência isso acontece?",
+    "texte": "antes de reagir a uma história dramática, eles perguntam com que frequência isso acontece de verdade. o exemplo mais marcante raramente é o típico."
+   },
+   "sk": {
+    "titre": "ako často sa to stáva?",
+    "texte": "skôr než zareagujú na dramatický príbeh, opýtajú sa, ako často sa to v skutočnosti stáva. najvýraznejší príklad je zriedka ten typický."
+   },
+   "cs": {
+    "titre": "jak často se to stává?",
+    "texte": "než zareagují na dramatický příběh, zeptají se, jak často se to ve skutečnosti stává. nejvýraznější příklad je málokdy ten typický."
+   },
+   "hr": {
+    "titre": "koliko se često to događa?",
+    "texte": "prije nego što reagiraju na dramatičnu priču, pitaju se koliko se to zapravo često događa. upečatljiv primjer rijetko je i tipičan."
+   },
+   "lt": {
+    "titre": "kaip dažnai tai nutinka?",
+    "texte": "prieš reaguodami į dramatišką istoriją, jie paklausia, kaip dažnai tai iš tikrųjų nutinka. ryškiausias pavyzdys retai būna tipiškas."
+   },
+   "pl": {
+    "titre": "jak często to się zdarza?",
+    "texte": "zanim zareagują na dramatyczną historię, pytają, jak często to się naprawdę zdarza. najbardziej jaskrawy przykład rzadko bywa typowy."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/domaine-saint-joseph.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one page of philosophy",
+    "texte": "they read a single page of an old philosopher every few days. it's slow on purpose: one good sentence chewed for a week beats a summary forgotten by lunch."
+   },
+   "sr": {
+    "titre": "jedna strana filozofije",
+    "texte": "na svakih nekoliko dana pročitaju jednu stranu nekog starog filozofa. namerno je sporo: jedna dobra rečenica žvakana nedelju dana vredi više od rezimea zaboravljenog do ručka."
+   },
+   "hu": {
+    "titre": "egy oldal filozófia",
+    "texte": "néhány naponta elolvasnak egy oldalt egy régi filozófustól. szándékosan lassú: egy jó mondat, amin egy hétig rágódsz, többet ér egy ebédre elfelejtett összefoglalónál."
+   },
+   "it": {
+    "titre": "una pagina di filosofia",
+    "texte": "ogni pochi giorni leggono una sola pagina di un filosofo antico. è lento apposta: una bella frase masticata per una settimana vale più di un riassunto dimenticato prima di pranzo."
+   },
+   "ro": {
+    "titre": "o pagină de filozofie",
+    "texte": "la câteva zile citesc o singură pagină dintr-un filozof vechi. e lent intenționat: o frază bună rumegată o săptămână bate un rezumat uitat până la prânz."
+   },
+   "de": {
+    "titre": "eine Seite Philosophie",
+    "texte": "alle paar Tage lesen sie eine einzige Seite eines alten Philosophen. das ist absichtlich langsam: ein guter Satz, eine Woche lang gekaut, schlägt eine Zusammenfassung, die bis Mittag vergessen ist."
+   },
+   "tr": {
+    "titre": "bir sayfa felsefe",
+    "texte": "birkaç günde bir, eski bir filozoftan tek bir sayfa okurlar. bilerek yavaştır: bir hafta boyunca üzerinde düşünülen tek iyi cümle, öğlene kadar unutulan bir özetten iyidir."
+   },
+   "lv": {
+    "titre": "viena lappuse filozofijas",
+    "texte": "ik pēc dažām dienām viņi izlasa vienu lappusi kāda sena filozofa. tas ir lēni ar nolūku: viens labs teikums, ko gremo nedēļu, pārspēj kopsavilkumu, kas aizmirsts līdz pusdienām."
+   },
+   "pt-BR": {
+    "titre": "uma página de filosofia",
+    "texte": "a cada poucos dias eles leem uma única página de um filósofo antigo. é lento de propósito: uma frase boa mastigada por uma semana vale mais que um resumo esquecido antes do almoço."
+   },
+   "sk": {
+    "titre": "jedna strana filozofie",
+    "texte": "raz za pár dní si prečítajú jedinú stranu od starého filozofa. je to pomalé naschvál: jedna dobrá veta prežúvaná týždeň porazí zhrnutie zabudnuté do obeda."
+   },
+   "cs": {
+    "titre": "jedna stránka filozofie",
+    "texte": "jednou za pár dní si přečtou jedinou stránku od starého filozofa. je to pomalé schválně: jedna dobrá věta přežvýkaná týden porazí shrnutí zapomenuté do oběda."
+   },
+   "hr": {
+    "titre": "jedna stranica filozofije",
+    "texte": "svakih nekoliko dana pročitaju jednu stranicu nekog starog filozofa. namjerno je sporo: jedna dobra rečenica žvakana tjedan dana vrijedi više od sažetka zaboravljenog do ručka."
+   },
+   "lt": {
+    "titre": "vienas filosofijos puslapis",
+    "texte": "kas kelias dienas jie perskaito vieną seno filosofo puslapį. tai lėta tyčia: vienas geras sakinys, kramtomas savaitę, pranoksta santrauką, pamirštą iki pietų."
+   },
+   "pl": {
+    "titre": "jedna strona filozofii",
+    "texte": "co kilka dni czytają jedną stronę starego filozofa. to celowo powolne: jedno dobre zdanie przeżuwane przez tydzień wygrywa ze streszczeniem zapomnianym przed obiadem."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/pepito-goya.jpg",
+   "en": {
+    "titre": "looking twice",
+    "texte": "they look at a painting, read the story behind it, then look again. the second look is always a different painting. they do it with one masterpiece every morning."
+   },
+   "sr": {
+    "titre": "pogledati dvaput",
+    "texte": "pogledaju sliku, pročitaju priču iza nje, pa pogledaju ponovo. drugi pogled je uvek druga slika. to rade sa jednim remek-delom svakog jutra."
+   },
+   "hu": {
+    "titre": "kétszer nézni",
+    "texte": "megnéznek egy festményt, elolvassák a mögötte álló történetet, aztán újra megnézik. a második pillantás mindig egy másik festmény. minden reggel így tesznek egy mesterművel."
+   },
+   "it": {
+    "titre": "guardare due volte",
+    "texte": "guardano un quadro, leggono la sua storia, poi lo guardano di nuovo. il secondo sguardo è sempre un altro quadro. lo fanno con un capolavoro ogni mattina."
+   },
+   "ro": {
+    "titre": "să privești de două ori",
+    "texte": "se uită la un tablou, îi citesc povestea, apoi se uită din nou. a doua privire e mereu alt tablou. fac asta cu o capodoperă în fiecare dimineață."
+   },
+   "de": {
+    "titre": "zweimal hinschauen",
+    "texte": "sie schauen ein Gemälde an, lesen die Geschichte dahinter und schauen dann noch einmal. der zweite Blick ist immer ein anderes Bild. das machen sie jeden Morgen mit einem Meisterwerk."
+   },
+   "tr": {
+    "titre": "iki kez bakmak",
+    "texte": "bir tabloya bakar, arkasındaki hikâyeyi okur, sonra yeniden bakarlar. ikinci bakış hep başka bir tablodur. bunu her sabah bir şaheserle yaparlar."
+   },
+   "lv": {
+    "titre": "paskatīties divreiz",
+    "texte": "viņi paskatās uz gleznu, izlasa stāstu aiz tās un tad paskatās vēlreiz. otrais skatiens vienmēr ir cita glezna. katru rītu viņi to dara ar vienu šedevru."
+   },
+   "pt-BR": {
+    "titre": "olhar duas vezes",
+    "texte": "eles olham uma pintura, leem a história por trás dela e olham de novo. o segundo olhar é sempre outra pintura. fazem isso com uma obra-prima toda manhã."
+   },
+   "sk": {
+    "titre": "pozrieť sa dvakrát",
+    "texte": "pozrú sa na obraz, prečítajú si príbeh za ním a pozrú sa znova. druhý pohľad je vždy iný obraz. robia to s jedným majstrovským dielom každé ráno."
+   },
+   "cs": {
+    "titre": "podívat se dvakrát",
+    "texte": "podívají se na obraz, přečtou si příběh za ním a podívají se znovu. druhý pohled je vždycky jiný obraz. dělají to s jedním mistrovským dílem každé ráno."
+   },
+   "hr": {
+    "titre": "pogledati dvaput",
+    "texte": "pogledaju sliku, pročitaju priču iza nje, pa pogledaju ponovno. drugi pogled uvijek je druga slika. to rade s jednim remek-djelom svako jutro."
+   },
+   "lt": {
+    "titre": "pažiūrėti du kartus",
+    "texte": "jie pažiūri į paveikslą, perskaito jo istoriją ir pažiūri dar kartą. antras žvilgsnis visada yra kitas paveikslas. tai jie daro su vienu šedevru kiekvieną rytą."
+   },
+   "pl": {
+    "titre": "patrzenie dwa razy",
+    "texte": "patrzą na obraz, czytają jego historię i patrzą jeszcze raz. drugie spojrzenie to zawsze inny obraz. robią to z jednym arcydziełem każdego ranka."
+   }
+  }
+ ]
+}

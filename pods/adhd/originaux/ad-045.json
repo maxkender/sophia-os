@@ -1,0 +1,50 @@
+{
+  "source_id": "ad-045",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f71eb981-4984-421a-98a5-7fe6b2982bc9",
+  "titre": "not lazy, just wired differently #adhd #adhdtiktok #neurodivergent #adhdcheck #fyp",
+  "musique_titre": "Hollow Ridge",
+  "musique_url": "https://www.tiktok.com/music/hollow-ridge-7676977254018304046",
+  "inspirations": [
+    "9399b7b2"
+  ],
+  "notes": "Parent f71eb981 = notre ad-009 (« ADHD habits that look lazy (but aren't) », r 41,7 en tr). Déclinaison G1 : slide 1 = accroche du parent mot pour mot. Items neufs, aucune appli, aucun diagnostic.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "55592deb",
+      "texte_overlay": "ADHD habits\nthat look lazy\n(but aren't)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c7efe544",
+      "texte_overlay": "1. leaving a room half cleaned\n\nyou found something interesting\nhalfway through",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "8d82f3ef",
+      "texte_overlay": "2. taking ages to answer an invite\n\nsaying yes means planning,\nand planning is the hard part",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "bbd75ec1",
+      "texte_overlay": "3. ordering the same food again\n\none less decision\nat the end of a long day",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "c0641f5f",
+      "texte_overlay": "4. never finishing the last 10%\n\nthe interesting part is over\nand your brain already left",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "0e384f4f",
+      "texte_overlay": "it's not laziness.\nit's a brain that needs\na different way in",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/6.jpg"
+    }
+  ]
+}

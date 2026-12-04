@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 
-import { appeler, type PaysPaie } from "../api";
+import { appeler, type Paie, type PaysPaie } from "../api";
 import type { T } from "../i18n";
 import { texteSigne } from "../contrat";
 import Societe, { ResumeTraduit } from "../Societe";
 import { VoirPaie } from "./Arrivee";
 
-type Infos = { version: string; resume: string[]; texte: string };
+type Infos = { version: string; resume: string[]; texte: string; paie?: Paie };
 
 /**
  * Le contrat, public, AVANT de candidater : le texte signé (même version) et le tarif du pays choisi. 25/11 : le
@@ -16,9 +16,10 @@ export default function Modele({ t, langue, pays, onPostuler }: { t: T; langue: 
   const [c, setC] = useState<Infos | null>(null);
   const [choix, setChoix] = useState("");
 
+  // 03/12 : le contrat du pays choisi (Ruul aux États-Unis, Mellow ailleurs ; sans pays : Mellow).
   useEffect(() => {
-    appeler<Infos>("contrat").then((r) => r.ok && setC(r));
-  }, []);
+    appeler<Infos>("contrat", choix ? { pays: choix } : {}).then((r) => r.ok && setC(r));
+  }, [choix]);
 
   return (
     <main className="halo page">
@@ -37,7 +38,7 @@ export default function Modele({ t, langue, pays, onPostuler }: { t: T; langue: 
 
         {c ? (
           <>
-            <ResumeTraduit t={t} langue={langue} />
+            <ResumeTraduit t={t} langue={langue} paie={c.paie === "ruul" ? "ruul" : "mellow"} />
             <section style={{ display: "grid", gap: 10 }}>
               <h2 className="h3">{t("ctr.full")}</h2>
               <pre className="contrat" lang="en" tabIndex={0}>{texteSigne(c)}</pre>

@@ -7,7 +7,8 @@ function Paragraphes({ t, prefixe, n }: { t: T; prefixe: string; n: number }) {
   return <>{Array.from({ length: n }, (_, i) => <p key={i}>{t(`${prefixe}.${i + 1}`)}</p>)}</>;
 }
 
-const SOUS_TRAITANTS = ["supabase", "vercel", "ruul", "slack", "brevo", "whatsapp", "google"] as const;
+// 03/12 : Mellow (la paie hors États-Unis) ; Ruul reste pour les États-Unis.
+const SOUS_TRAITANTS = ["supabase", "vercel", "mellow", "ruul", "slack", "brevo", "whatsapp", "google"] as const;
 
 /** Mentions légales et politique de confidentialité (RGPD). `section` : l'ancre à afficher en premier. */
 export default function Legal({ t, section }: { t: T; section?: "legal" | "privacy" }) {

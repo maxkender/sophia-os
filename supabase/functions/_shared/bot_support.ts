@@ -8,7 +8,9 @@
  *   - pas de règle connue : « We're checking, you'll get an answer today » et Adrien ;
  *   - le risque d'argent ou de fraude va à Max, l'autre risque à Adrien ;
  *   - une seule action par message, choisie dans une liste fermée.
+ * 03/12 (Max) : posteur Mellow : ni Upwork ni Ruul ; le prompt contient tout le parcours Mellow (mellow_bot.ts).
  */
+import { CATEGORIES_MELLOW, GUIDE_MELLOW } from "./mellow_bot.ts";
 
 export type Niveau = "bot" | "adrien" | "max";
 export type SourceBot = "help" | "slack_salon";
@@ -21,6 +23,8 @@ export const CATEGORIES_BOT = [
   "lien_post", "paie_upwork", "parrainage_cash", "flou",
   // 21/11 (Max) : « je n'arrive pas à activer Ruul » (ruul_bot.ts) : le code règle la réponse.
   "ruul_code", "ruul_autre_email", "ruul_nom", "ruul_identite", "ruul_pays", "ruul_bug",
+  // 03/12 (Max) : posteur Mellow (mellow_bot.ts) : le code règle la réponse.
+  "mellow", ...CATEGORIES_MELLOW,
 ] as const;
 export const RISQUES = ["repetition", "enerve", "menace", "scam", "argent_tiers", "multi_comptes", "hors_plateforme"] as const;
 export type Risque = (typeof RISQUES)[number];
@@ -51,10 +55,12 @@ export interface DecisionBot {
   bug_cle?: string | null;
 }
 
+export type PlateformeBot = "ruul" | "upwork" | "mellow" | null;
+
 export interface EntreeBot {
   message: string;
   source: SourceBot;
-  plateforme: "ruul" | "upwork" | null;
+  plateforme: PlateformeBot;
   fiche: string;
   contexte: string;
   infos: { titre: string; valeur: string }[];
@@ -73,7 +79,8 @@ export interface EntreeBot {
 }
 
 export function promptBot(e: EntreeBot): string {
-  const plateforme = e.plateforme === "ruul" ? "Ruul" : e.plateforme === "upwork" ? "Upwork" : "inconnue";
+  const plateforme = e.plateforme === "ruul" ? "Ruul" : e.plateforme === "upwork" ? "Upwork" : e.plateforme === "mellow" ? "Mellow" : "inconnue";
+  const mellow = e.plateforme === "mellow";
   const infos = e.infos.map((i) => `- ${i.titre} : ${i.valeur}`).join("\n");
   const catalogue = e.catalogue.map((c) =>
     `### [${c.id}] ${c.question}${c.formulations.length ? ` (aussi : ${c.formulations.join(" / ")})` : ""}\nRéponse : ${c.reponse}\nAction : ${c.action ?? "aucune"} · Niveau : ${c.niveau}`
@@ -126,6 +133,7 @@ CAS À RÉPONSE FIXE (17/11, Max) — classe-les avec ces catégories, le code m
 - "parrainage_cash" : son filleul veut être payé en cash ou par lui. Niveau "bot" (jamais de cash, jamais d'un posteur à un autre).
 - "flou" : message vide ou flou (« me too », « help me », « I have a problem », « hello ») : niveau "bot", on lui demande ce qui se passe. Jamais d'escalade.
 - Posteur Ruul qui n'arrive pas à activer Ruul (21/11, dans n'importe quelle langue) : "ruul_code" (code pas reçu, impossible de se connecter à Ruul), "ruul_autre_email" (il a déjà un compte Ruul avec un autre email), "ruul_nom" (son nom sur Ruul ne correspond pas), "ruul_identite" (identité refusée par Ruul), "ruul_pays" (son pays ou sa banque ne sont pas acceptés par Ruul), "ruul_bug" (il ne peut pas envoyer ses infos, bug, écran bloqué). Niveau "bot" : le code met la réponse exacte.
+- Posteur Mellow (03/12, dans n'importe quelle langue) : "mellow_pourquoi" (pourquoi Mellow, qu'est-ce que Mellow, c'est sûr ?), "mellow_invitation" (pas reçu l'invitation Mellow, comment s'inscrire), "mellow_email" (Mellow refuse son adresse, « + » ou « - »), "mellow_email_existe" (« email already exists »), "mellow_fiscal_existe" (numéro fiscal déjà utilisé), "mellow_numero_fiscal" (quel numéro fiscal, où le trouver), "mellow_verification" (vérification d'identité), "mellow_carte" (quelle carte), "mellow_carte_refusee" (carte refusée au retrait), "mellow_sms" (code SMS qui n'arrive pas), "mellow_mot_de_passe" (mot de passe refusé), "mellow_frais" (frais), "mellow_deux_comptes" (2 comptes TikTok, 2e compte Mellow ?), "mellow_bug" (bloqué, erreur dans Mellow) ; "mellow" pour une autre question sur Mellow. Niveau "bot" : le code met la réponse exacte.
 
 DASHBOARD = HELP (une seule source de vérité)
 - L'ÉTAT DU DASHBOARD ci-dessous est exactement ce que le posteur voit. Ne dis jamais « tout est OK » si le dashboard montre un problème, ni l'inverse.
@@ -145,7 +153,16 @@ RÈGLES
 - Ne dis jamais que tu es un bot, une IA ou un assistant automatique.
 - Capture d'écran (24/11, Max) : si le MESSAGE contient « [Screenshot: …] », c'est la description de la capture qu'il a jointe : utilise-la et ne lui redemande jamais de capture. « [Screenshot: (screenshot not readable)] » : il en a envoyé une qu'on n'a pas pu lire ; ne la redemande pas non plus, demande-lui au besoin de décrire en une phrase ce qu'il voit.
 
-CONSIGNES DE MAX (elles passent avant tout le reste, y compris le catalogue)
+${mellow ? `POSTEUR MELLOW (03/12, prioritaire sur tout ce qui suit)
+- Il est payé CHAQUE LUNDI via Mellow (pas de minimum de 50 €, pas de paiement toutes les N semaines : ces règles-là sont celles de Ruul).
+- Les consignes, infos, documents et réponses types qui parlent de Ruul ne s'appliquent PAS à lui : traduis-les en Mellow seulement si le parcours Mellow ci-dessous dit la même chose, sinon ignore-les.
+- N'écris JAMAIS « Ruul » ni « Upwork » (le code ajoute lui-même, une seule fois, les excuses pour le changement).
+- Les actions email_ruul, invitation_ruul et nom_legal ne sont pas pour lui. Une nouvelle adresse email pour Mellow : dis qu'on la note, niveau "adrien".
+- Dis-lui seulement l'étape qui lui manque d'après sa fiche Mellow ; ne lui demande pas de vérification d'identité s'il n'en a pas besoin.
+
+${GUIDE_MELLOW}
+
+` : ""}CONSIGNES DE MAX (elles passent avant tout le reste, y compris le catalogue)
 ${(e.consignes ?? []).length ? e.consignes!.map((c) => `- ${c}`).join("\n") : "(aucune)"}
 
 INFOS À CONNAÎTRE (prioritaires, à jour)
@@ -230,13 +247,13 @@ export const PLAINTE_PAIE = /(not|n't|never|no)\s+(been\s+)?(paid|received|funde
  * 0683 : une plainte de paie d'un posteur Upwork dont l'OS n'a AUCUNE paie enregistrée (ni semaine
  * payée, ni milestone lisible) ne peut pas être réglée par une réponse type : elle va à Max.
  */
-export function plainteSansDonnees(message: string, plateforme: "ruul" | "upwork" | null, aucunePaie: boolean): boolean {
+export function plainteSansDonnees(message: string, plateforme: PlateformeBot, aucunePaie: boolean): boolean {
   return plateforme === "upwork" && aucunePaie && PLAINTE_PAIE.test(message);
 }
 
 export function appliquerGardeFous(
   d: DecisionBot,
-  o: { source: SourceBot; plateforme: "ruul" | "upwork" | null; lienHelp: string; nbMemeSujet: number; connu?: boolean },
+  o: { source: SourceBot; plateforme: PlateformeBot; lienHelp: string; nbMemeSujet: number; connu?: boolean },
 ): DecisionBot {
   const r: DecisionBot = { ...d, risque: [...d.risque] };
   if (o.nbMemeSujet >= 2 && !r.risque.includes("repetition")) r.risque.push("repetition");
@@ -244,7 +261,8 @@ export function appliquerGardeFous(
   if (r.risque.some((x) => RISQUES_MAX.includes(x))) r.niveau = "max";
   else if (r.risque.length && r.niveau === "bot") r.niveau = "adrien";
   // Jamais l'autre plateforme.
-  const autre = o.plateforme === "ruul" ? /\bup\s?work\b/i : o.plateforme === "upwork" ? /\bruul\b/i : null;
+  // 03/12 : un posteur Mellow : ni Upwork ni Ruul (les excuses pour le changement sont ajoutées par le code, après).
+  const autre = o.plateforme === "ruul" ? /\bup\s?work\b/i : o.plateforme === "upwork" ? /\bruul\b/i : o.plateforme === "mellow" ? /\bup\s?work\b|\bruul\b/i : null;
   if (autre && autre.test(r.reponse)) {
     r.reponse = TEXTE_ON_VERIFIE;
     if (r.niveau === "bot") r.niveau = "adrien";
@@ -338,7 +356,7 @@ export function texteListeAdrien(lignes: LigneAdrien[], osUrl: string): string {
   return [
     `Support : ta liste du soir (${lignes.length})`,
     ...lignes.slice(0, 40).map((l, i) =>
-      `${i + 1}. ${l.nom} (${l.plateforme === "ruul" ? "Ruul" : "Upwork"}${l.categorie ? `, ${l.categorie}` : ""}, ${age(l.heures)})${l.attente ? " · attend le posteur" : ""} : « ${l.texte.replace(/\s+/g, " ").slice(0, 140)} »`
+      `${i + 1}. ${l.nom} (${l.plateforme === "ruul" ? "Ruul" : l.plateforme === "mellow" ? "Mellow" : "Upwork"}${l.categorie ? `, ${l.categorie}` : ""}, ${age(l.heures)})${l.attente ? " · attend le posteur" : ""} : « ${l.texte.replace(/\s+/g, " ").slice(0, 140)} »`
     ),
     ...(lignes.length > 40 ? [`… et ${lignes.length - 40} de plus`] : []),
     lien,
@@ -392,9 +410,9 @@ export function texteTop10(top: Top10[], osUrl: string): string {
 }
 
 /** 12/11 : le DM à Max pour un bug du dashboard (le posteur a déjà reçu le contournement). */
-export function texteBugMax(b: { nom: string; plateforme: "ruul" | "upwork"; message: string; reponse: string; raison: string }, osUrl: string): string {
+export function texteBugMax(b: { nom: string; plateforme: "ruul" | "upwork" | "mellow"; message: string; reponse: string; raison: string }, osUrl: string): string {
   return [
-    `🛠️ Bug du dashboard — ${b.nom} (${b.plateforme === "ruul" ? "Ruul" : "Upwork"})`,
+    `🛠️ Bug du dashboard — ${b.nom} (${b.plateforme === "ruul" ? "Ruul" : b.plateforme === "mellow" ? "Mellow" : "Upwork"})`,
     `Le posteur : « ${b.message.replace(/\s+/g, " ").slice(0, 300)} »`,
     `Réponse envoyée : ${b.reponse}`,
     ...(b.raison ? [`L'OS : ${b.raison}`] : []),

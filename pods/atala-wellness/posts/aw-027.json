@@ -8,10 +8,22 @@
   "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
  },
  "titre": {
-  "en": "6 wellness habits that help you drink more water in a week"
+  "en": "6 wellness habits that help you drink more water in a week",
+  "fr": "6 habitudes wellness qui t'aident à boire plus d'eau en une semaine",
+  "de": "6 wellness-gewohnheiten, mit denen du in einer woche mehr wasser trinkst",
+  "it": "6 abitudini wellness che ti aiutano a bere più acqua in una settimana",
+  "hu": "6 wellness szokás, amitől egy hét alatt több vizet iszol",
+  "ro": "6 obiceiuri wellness care te ajută să bei mai multă apă într-o săptămână",
+  "el": "6 wellness συνήθειες που σε βοηθάνε να πίνεις περισσότερο νερό σε μια βδομάδα"
  },
  "legendes": {
-  "en": "hydration, the easy way 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare"
+  "en": "hydration, the easy way 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare",
+  "fr": "l'hydratation, version facile 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare",
+  "de": "hydration, ganz easy 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare",
+  "it": "idratazione, in modo facile 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare",
+  "hu": "hidratálás, a könnyű úton 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare",
+  "ro": "hidratare, varianta ușoară 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare",
+  "el": "ενυδάτωση, με τον εύκολο τρόπο 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare"
  },
  "musique": {
   "titre": "save a prayer",
@@ -38,6 +50,30 @@
    "en": {
     "titre": "6 wellness habits that help you drink more water in a week",
     "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness qui t'aident à boire plus d'eau en une semaine",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "6 wellness-gewohnheiten, mit denen du in einer woche mehr wasser trinkst",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness che ti aiutano a bere più acqua in una settimana",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, amitől egy hét alatt több vizet iszol",
+    "note": "(ami tényleg működik)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness care te ajută să bei mai multă apă într-o săptămână",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες που σε βοηθάνε να πίνεις περισσότερο νερό σε μια βδομάδα",
+    "note": "(που όντως πιάνουν)"
    }
   },
   {
@@ -51,6 +87,60 @@
      "lemon if you like, _plain works too_"
     ],
     "chute": "water first, _coffee second_"
+   },
+   "fr": {
+    "titre": "un verre _avant le café_",
+    "intro": "la toute première chose, _avant tout le reste_",
+    "paragraphes": [
+     "après une nuit entière sans boire, _ça fait juste du bien_",
+     "citron si tu veux, _nature ça marche aussi_"
+    ],
+    "chute": "l'eau d'abord, _le café après_"
+   },
+   "de": {
+    "titre": "ein glas _vor dem kaffee_",
+    "intro": "das allererste, _vor allem anderen_",
+    "paragraphes": [
+     "nach einer ganzen nacht ohne trinken _fühlt es sich einfach richtig an_",
+     "mit zitrone, wenn du magst, _pur geht auch_"
+    ],
+    "chute": "erst wasser, _dann kaffee_"
+   },
+   "it": {
+    "titre": "un bicchiere _prima del caffè_",
+    "intro": "la primissima cosa, _prima di tutto il resto_",
+    "paragraphes": [
+     "dopo una notte intera senza bere, _ci sta proprio_",
+     "limone se ti va, _anche liscia va bene_"
+    ],
+    "chute": "prima l'acqua, _poi il caffè_"
+   },
+   "hu": {
+    "titre": "egy pohár víz _kávé előtt_",
+    "intro": "a legelső dolog, _minden más előtt_",
+    "paragraphes": [
+     "egy egész éjszaka ivás nélkül után _egyszerűen jólesik_",
+     "citrommal, ha szereted, _simán is jó_"
+    ],
+    "chute": "előbb víz, _aztán kávé_"
+   },
+   "ro": {
+    "titre": "un pahar _înainte de cafea_",
+    "intro": "primul lucru, _înainte de orice_",
+    "paragraphes": [
+     "după o noapte întreagă fără să bei, _pur și simplu se simte bine_",
+     "cu lămâie dacă vrei, _și simplă e ok_"
+    ],
+    "chute": "întâi apa, _apoi cafeaua_"
+   },
+   "el": {
+    "titre": "ένα ποτήρι _πριν τον καφέ_",
+    "intro": "το πρώτο πρώτο, _πριν από οτιδήποτε άλλο_",
+    "paragraphes": [
+     "μετά από μια ολόκληρη νύχτα χωρίς νερό, _απλώς φαίνεται σωστό_",
+     "λεμόνι αν θες, _σκέτο κάνει κι αυτό_"
+    ],
+    "chute": "πρώτα νερό, _μετά καφές_"
    }
   },
   {
@@ -64,6 +154,60 @@
      "plain, with lemon or _a spoon of chia_"
     ],
     "chute": "in reach, _in routine_"
+   },
+   "fr": {
+    "titre": "un verre _sur ma table de nuit_",
+    "intro": "rempli avant de dormir, _là quand je me réveille_",
+    "paragraphes": [
+     "la première gorgée arrive _avant même que je me lève_",
+     "nature, avec du citron ou _une cuillère de chia_"
+    ],
+    "chute": "à portée de main, _dans la routine_"
+   },
+   "de": {
+    "titre": "ein glas _auf dem nachttisch_",
+    "intro": "vorm schlafen gefüllt, _da, wenn ich aufwache_",
+    "paragraphes": [
+     "der erste schluck kommt, _bevor ich überhaupt aufstehe_",
+     "pur, mit zitrone oder _einem löffel chia_"
+    ],
+    "chute": "in reichweite, _in der routine_"
+   },
+   "it": {
+    "titre": "un bicchiere _sul comodino_",
+    "intro": "riempito prima di dormire, _lì quando mi sveglio_",
+    "paragraphes": [
+     "il primo sorso arriva _prima ancora di alzarmi_",
+     "liscia, col limone o _un cucchiaio di chia_"
+    ],
+    "chute": "a portata di mano, _nella routine_"
+   },
+   "hu": {
+    "titre": "egy pohár _az éjjeliszekrényen_",
+    "intro": "lefekvés előtt megtöltöm, _ott van, mikor felkelek_",
+    "paragraphes": [
+     "az első korty _még felkelés előtt_ megvan",
+     "simán, citrommal vagy _egy kanál chiával_"
+    ],
+    "chute": "kéznél, _a rutinban_"
+   },
+   "ro": {
+    "titre": "un pahar _pe noptieră_",
+    "intro": "umplut înainte de culcare, _acolo când mă trezesc_",
+    "paragraphes": [
+     "prima gură vine _înainte să mă ridic din pat_",
+     "simplă, cu lămâie sau _o linguriță de chia_"
+    ],
+    "chute": "la îndemână, _în rutină_"
+   },
+   "el": {
+    "titre": "ένα ποτήρι _στο κομοδίνο_",
+    "intro": "γεμάτο πριν τον ύπνο, _εκεί όταν ξυπνάω_",
+    "paragraphes": [
+     "η πρώτη γουλιά γίνεται _πριν καν σηκωθώ_",
+     "σκέτο, με λεμόνι ή _ένα κουταλάκι chia_"
+    ],
+    "chute": "κοντά στο χέρι, _μέσα στη ρουτίνα_"
    }
   },
   {
@@ -77,6 +221,60 @@
      "the glass comes first, _always_"
     ],
     "chute": "sip, _then sip_"
+   },
+   "fr": {
+    "titre": "un verre d'eau _avec chaque café_",
+    "intro": "la règle du café, _à la maison aussi_",
+    "paragraphes": [
+     "un café, un verre : _un duo facile_ à retenir",
+     "le verre passe en premier, _toujours_"
+    ],
+    "chute": "une gorgée, _puis une autre_"
+   },
+   "de": {
+    "titre": "ein glas wasser _zu jedem kaffee_",
+    "intro": "die café-regel, _auch zu hause_",
+    "paragraphes": [
+     "ein kaffee, ein glas: _ein easy duo_, das man sich merkt",
+     "das glas kommt zuerst, _immer_"
+    ],
+    "chute": "schluck, _dann schluck_"
+   },
+   "it": {
+    "titre": "acqua _con ogni caffè_",
+    "intro": "la regola del bar, _anche a casa_",
+    "paragraphes": [
+     "un caffè, un bicchiere: _una coppia facile_ da ricordare",
+     "prima il bicchiere, _sempre_"
+    ],
+    "chute": "un sorso, _poi un altro_"
+   },
+   "hu": {
+    "titre": "egy pohár víz _minden kávéhoz_",
+    "intro": "a kávézós szabály, _otthon is_",
+    "paragraphes": [
+     "egy kávé, egy pohár: _könnyű páros_, amit nem nehéz megjegyezni",
+     "a pohár jön előbb, _mindig_"
+    ],
+    "chute": "korty, _aztán még egy_"
+   },
+   "ro": {
+    "titre": "un pahar de apă _la fiecare cafea_",
+    "intro": "regula de la cafenea, _și acasă_",
+    "paragraphes": [
+     "o cafea, un pahar: _o pereche ușoară_ de ținut minte",
+     "paharul vine primul, _mereu_"
+    ],
+    "chute": "o gură, _apoi încă una_"
+   },
+   "el": {
+    "titre": "ένα ποτήρι νερό _με κάθε καφέ_",
+    "intro": "ο κανόνας της καφετέριας, _και στο σπίτι_",
+    "paragraphes": [
+     "ένας καφές, ένα ποτήρι: _ένα εύκολο δίδυμο_ για να το θυμάσαι",
+     "το ποτήρι έρχεται πρώτο, _πάντα_"
+    ],
+    "chute": "γουλιά, _και ξανά γουλιά_"
    }
   },
   {
@@ -98,6 +296,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "_mange ton eau_ aussi",
+    "intro": "concombre, courgette, salade : _les légumes, c'est surtout de l'eau_",
+    "paragraphes": [
+     "une assiette pleine de légumes t'aide à _rester hydratée et rassasiée_",
+     "mon tip : je prends mon assiette en photo avec l'appli Calyra et je vois _ses calories et macros_ en quelques secondes"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_iss dein wasser_ auch",
+    "intro": "gurke, zucchini, salat: _gemüse ist größtenteils wasser_",
+    "paragraphes": [
+     "ein teller voller gemüse hilft dir, _hydriert und satt zu bleiben_",
+     "mein tipp: ich fotografiere meinen teller mit der Calyra-App und sehe _kalorien und makros_ in sekunden"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "_mangia la tua acqua_ anche tu",
+    "intro": "cetriolo, zucchine, insalata: _le verdure sono quasi tutta acqua_",
+    "paragraphes": [
+     "un piatto pieno di verdure ti aiuta a _restare idratata e sazia_",
+     "il mio tip: fotografo il piatto con l'app Calyra e vedo _calorie e macro_ in pochi secondi"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_edd meg a vizet_ is",
+    "intro": "uborka, cukkini, saláta: _a zöldség nagy része víz_",
+    "paragraphes": [
+     "egy tányér tele zöldséggel segít _hidratált és jóllakott maradni_",
+     "a tippem: lefotózom a tányéromat a Calyra alkalmazással, és pár másodperc alatt látom _a kalóriáit és a makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_mănâncă-ți apa_ și tu",
+    "intro": "castravete, dovlecel, salată: _legumele sunt mai mult apă_",
+    "paragraphes": [
+     "o farfurie plină de legume te ajută _să rămâi hidratată și sătulă_",
+     "sfatul meu: îmi fotografiez farfuria cu aplicația Calyra și văd _caloriile și macro-urile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_φάε το νερό σου_ κιόλας",
+    "intro": "αγγούρι, κολοκυθάκι, σαλάτα: _τα λαχανικά είναι κυρίως νερό_",
+    "paragraphes": [
+     "ένα πιάτο γεμάτο λαχανικά σε βοηθάει _να μένεις ενυδατωμένη και χορτάτη_",
+     "το tip μου: φωτογραφίζω το πιάτο μου με την εφαρμογή Calyra και βλέπω _θερμίδες και macros_ σε δευτερόλεπτα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -111,6 +411,60 @@
      "cucumber or mint _work too_"
     ],
     "chute": "make it pretty, _you'll drink it_"
+   },
+   "fr": {
+    "titre": "citrons _coupés le dimanche_",
+    "intro": "une petite boîte _dans le frigo_",
+    "paragraphes": [
+     "une rondelle dans ton verre et l'eau nature _devient un petit plaisir_",
+     "concombre ou menthe, _ça marche aussi_"
+    ],
+    "chute": "rends-la jolie, _tu la boiras_"
+   },
+   "de": {
+    "titre": "zitronen, _sonntags geschnitten_",
+    "intro": "eine kleine box _im kühlschrank_",
+    "paragraphes": [
+     "eine scheibe im glas macht pures wasser _zu einem kleinen treat_",
+     "gurke oder minze _gehen auch_"
+    ],
+    "chute": "mach es hübsch, _dann trinkst du es_"
+   },
+   "it": {
+    "titre": "limoni _tagliati la domenica_",
+    "intro": "una scatolina _in frigo_",
+    "paragraphes": [
+     "una fetta nel bicchiere rende l'acqua liscia _un piccolo sfizio_",
+     "cetriolo o menta _vanno bene uguale_"
+    ],
+    "chute": "rendila carina, _la berrai_"
+   },
+   "hu": {
+    "titre": "vasárnap _felszeletelt citrom_",
+    "intro": "egy kis doboz _a hűtőben_",
+    "paragraphes": [
+     "egy szelet a pohárban, és a sima víz _kis kényeztetés lesz_",
+     "uborka vagy menta _is jó_"
+    ],
+    "chute": "legyen csinos, _és meg is iszod_"
+   },
+   "ro": {
+    "titre": "lămâi _feliate duminica_",
+    "intro": "o cutiuță _în frigider_",
+    "paragraphes": [
+     "o felie în pahar face apa simplă _un mic răsfăț_",
+     "castravetele sau menta _merg și ele_"
+    ],
+    "chute": "fă-o drăguță, _o s-o bei_"
+   },
+   "el": {
+    "titre": "λεμόνια _κομμένα από κυριακή_",
+    "intro": "ένα κουτάκι _στο ψυγείο_",
+    "paragraphes": [
+     "μια φέτα στο ποτήρι κάνει το σκέτο νερό _μικρή απόλαυση_",
+     "αγγούρι ή δυόσμος _κάνουν κι αυτά_"
+    ],
+    "chute": "κάν' το όμορφο, _θα το πιεις_"
    }
   },
   {
@@ -124,6 +478,60 @@
      "refill it _once before dessert_"
     ],
     "chute": "every meal, _every glass_"
+   },
+   "fr": {
+    "titre": "un verre _à chaque repas_",
+    "intro": "sur la table _avant l'assiette_",
+    "paragraphes": [
+     "de l'eau à chaque repas, c'est l'habitude la plus facile _à ne jamais oublier_",
+     "remplis-le _une fois avant le dessert_"
+    ],
+    "chute": "chaque repas, _chaque verre_"
+   },
+   "de": {
+    "titre": "ein glas _zu jeder mahlzeit_",
+    "intro": "auf dem tisch, _vor dem teller_",
+    "paragraphes": [
+     "wasser zu jeder mahlzeit ist die einfachste gewohnheit, _die man nie vergisst_",
+     "einmal nachfüllen, _vor dem dessert_"
+    ],
+    "chute": "jede mahlzeit, _jedes glas_"
+   },
+   "it": {
+    "titre": "un bicchiere _a ogni pasto_",
+    "intro": "sul tavolo _prima del piatto_",
+    "paragraphes": [
+     "l'acqua a ogni pasto è l'abitudine più facile _da non dimenticare mai_",
+     "riempilo _una volta prima del dolce_"
+    ],
+    "chute": "ogni pasto, _ogni bicchiere_"
+   },
+   "hu": {
+    "titre": "egy pohár _minden étkezéshez_",
+    "intro": "az asztalon, _még a tányér előtt_",
+    "paragraphes": [
+     "víz minden étkezéshez: a legkönnyebb szokás, _amit sosem felejtesz el_",
+     "töltsd újra _egyszer desszert előtt_"
+    ],
+    "chute": "minden étkezés, _minden pohár_"
+   },
+   "ro": {
+    "titre": "un pahar _la fiecare masă_",
+    "intro": "pe masă _înaintea farfuriei_",
+    "paragraphes": [
+     "apa la fiecare masă e cel mai ușor obicei, _pe care nu-l uiți niciodată_",
+     "umple-l _o dată înainte de desert_"
+    ],
+    "chute": "fiecare masă, _fiecare pahar_"
+   },
+   "el": {
+    "titre": "ένα ποτήρι _σε κάθε γεύμα_",
+    "intro": "στο τραπέζι _πριν από το πιάτο_",
+    "paragraphes": [
+     "νερό σε κάθε γεύμα είναι η πιο εύκολη συνήθεια _για να μην την ξεχνάς ποτέ_",
+     "ξαναγέμισέ το _μία φορά πριν το γλυκό_"
+    ],
+    "chute": "κάθε γεύμα, _κάθε ποτήρι_"
    }
   }
  ]

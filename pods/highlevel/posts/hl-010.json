@@ -30,7 +30,8 @@
     "hu": "Mit tegyél, ha látta, de nem válaszol.",
     "pt-BR": "O que fazer quando ela te deixa no vácuo.",
     "es": "Qué hacer cuando te deja en visto.",
-    "sr": "Šta da radiš kad te ostavi na seen."
+    "sr": "Šta da radiš kad te ostavi na seen.",
+    "sk": "Ako odpovedať, keď ťa nechá na prečítaní."
   },
   "legendes": {
     "en": "#textingadvice #datingtips #tipsformen ",
@@ -40,7 +41,8 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
-    "sr": "#savetizamuškarce #veze #zavođenje "
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "sk": "#vztahy #radyprechlapov #randenie "
   },
   "slides": [
     {
@@ -68,6 +70,9 @@
       },
       "sr": {
         "titre": "ŠTA DA RADIŠ\nKAD TE OSTAVI\nNA SEEN."
+      },
+      "sk": {
+        "titre": "AKO ODPOVEDAŤ,\nKEĎ ŤA NECHÁ\nNA PREČÍTANÍ."
       }
     },
     {
@@ -127,6 +132,13 @@
           "**Umesto:**\n„??”",
           "**Napiši:**\nNišta. Ona živi svoj život. Živi i ti svoj."
         ]
+      },
+      "sk": {
+        "titre": "Prvá hodina.",
+        "paragraphes": [
+          "**Namiesto:**\n„??“",
+          "**Napíš:**\nNič. Žije svoj život. Ty tiež."
+        ]
       }
     },
     {
@@ -185,6 +197,13 @@
         "paragraphes": [
           "**Umesto:**\n„Jesam li rekao nešto pogrešno?”",
           "**Napiši:**\nNešto novo: „Našao sam najbolje ćevape u gradu. Odobrila bi.”"
+        ]
+      },
+      "sk": {
+        "titre": "Na druhý deň.",
+        "paragraphes": [
+          "**Namiesto:**\n„Povedal som niečo zlé?“",
+          "**Napíš:**\nNiečo nové: „Našiel som najlepšie tacos v meste. Schválila by si ich.“"
         ]
       }
     },
@@ -270,6 +289,16 @@
         "apres": [
           "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
         ]
+      },
+      "sk": {
+        "titre": "Pošli niečo, na čo sa oplatí odpovedať.",
+        "avant": [
+          "**Namiesto:** „haló??“",
+          "**Napíš:** „Klimt namaľoval toto dievča, keď mala deväť rokov. Dožila sa roku 2000.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
       }
     },
     {
@@ -328,6 +357,13 @@
         "paragraphes": [
           "**Umesto:**\n„Pa, konačno.”",
           "**Napiši:**\n„Evo je. Kakva ti je bila nedelja?”"
+        ]
+      },
+      "sk": {
+        "titre": "Ak odpíše neskoro.",
+        "paragraphes": [
+          "**Namiesto:**\n„No konečne.“",
+          "**Napíš:**\n„Tu si. Aký bol tvoj týždeň?“"
         ]
       }
     },
@@ -388,6 +424,13 @@
           "**Umesto:**\nPasus o tome kako se osećaš.",
           "**Napiši:**\nNišta. I tišina je odgovor."
         ]
+      },
+      "sk": {
+        "titre": "Ak neodpíše nikdy.",
+        "paragraphes": [
+          "**Namiesto:**\nOdstavec o tom, ako sa cítiš.",
+          "**Napíš:**\nNič. Aj ticho je odpoveď."
+        ]
       }
     },
     {
@@ -447,6 +490,13 @@
           "Njena tišina nije tvoj hitan slučaj.",
           "**Dečak juri odgovor.**\n**Muškarac živi svoj život.**"
         ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Jej ticho nie je tvoja núdzová situácia.",
+          "**Chlapec naháňa odpoveď.**\n**Muž žije svoj život.**"
+        ]
       }
     },
     {
@@ -489,6 +539,11 @@
         "gras": "Zaprati",
         "milieu": " da ne propustiš",
         "suite": "šta sledi."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
       }
     }
   ]

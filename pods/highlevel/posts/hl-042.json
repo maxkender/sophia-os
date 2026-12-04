@@ -1,0 +1,550 @@
+{
+  "id": "hl-042",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « DESTROY HER EGO WITH THESE WORDS. » (2,1 M), « She says: / You say: ». Accroche neuve « HOW TO HANDLE AN ARGUMENT LIKE A MAN. ». Carte Artura (3) : Winslow Homer, The Gulf Stream (The Met 11122), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : un marin seul sur un bateau démâté, entouré de requins, une trombe au loin. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/homer-gulf-stream.jpg": {
+      "musee": "The Met",
+      "id": "11122",
+      "titre": "The Gulf Stream",
+      "artiste": "Winslow Homer",
+      "date": "1899; reworked by 1906",
+      "url": "https://www.metmuseum.org/art/collection/search/11122"
+    }
+  },
+  "titre": {
+    "en": "How to handle an argument like a man.",
+    "el": "Πώς να χειριστείς έναν καβγά σαν άντρας.",
+    "es-419": "Cómo manejar una discusión como un hombre.",
+    "it": "Come gestire una litigata da uomo.",
+    "hu": "Hogyan kezelj egy vitát férfi módjára.",
+    "sr": "Kako da podneseš svađu kao muškarac.",
+    "pt-BR": "Como lidar com uma briga como um homem.",
+    "sk": "Ako zvládnuť hádku ako chlap.",
+    "es": "Cómo manejar una discusión como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #relationships ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO HANDLE\nAN ARGUMENT\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ\nΧΕΙΡΙΣΤΕΙΣ ΕΝΑΝ\nΚΑΒΓΑ ΣΑΝ\nΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO MANEJAR\nUNA DISCUSIÓN\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME GESTIRE\nUNA LITIGATA\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN KEZELJ\nEGY VITÁT\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA\nPODNESEŠ SVAĐU\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO LIDAR\nCOM UMA BRIGA\nCOMO UM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO ZVLÁDNUŤ\nHÁDKU\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO MANEJAR\nUNA DISCUSIÓN\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says you never listen.",
+        "paragraphes": [
+          "**She says:**\n“You never listen to me.”",
+          "**You say:**\n“You're right, I missed it.\nTell me again. I'm listening.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι δεν ακούς ποτέ.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Δεν με ακούς ποτέ.»",
+          "**Εσύ λες:**\n«Έχεις δίκιο, μου ξέφυγε. Πες μου ξανά. Ακούω.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que nunca escuchas.",
+        "paragraphes": [
+          "**Ella dice:**\n“Nunca me escuchas.”",
+          "**Tú dices:**\n“Tienes razón, se me pasó. Dímelo otra vez. Te escucho.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che non ascolti mai.",
+        "paragraphes": [
+          "**Lei dice:**\n“Non mi ascolti mai.”",
+          "**Tu dici:**\n“Hai ragione, mi è sfuggito. Dimmelo di nuovo. Ti ascolto.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, sosem figyelsz.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Sosem figyelsz rám.”",
+          "**Te mondod:**\n„Igazad van, elsiklottam felette. Mondd el újra. Figyelek.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da nikad ne slušaš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Nikad me ne slušaš.”",
+          "**Ti kažeš:**\n„U pravu si, promaklo mi je. Reci mi opet. Slušam.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que você nunca escuta.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você nunca me escuta.”",
+          "**Você diz:**\n“Você tem razão, deixei passar. Fala de novo. Tô ouvindo.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že nikdy nepočúvaš.",
+        "paragraphes": [
+          "**Ona povie:**\n„Nikdy ma nepočúvaš.“",
+          "**Ty povieš:**\n„Máš pravdu, ušlo mi to. Povedz mi to znova. Počúvam.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que nunca escuchas.",
+        "paragraphes": [
+          "**Ella dice:**\n“Nunca me escuchas.”",
+          "**Tú dices:**\n“Tienes razón, se me pasó. Dímelo otra vez. Te escucho.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she raises her voice.",
+        "paragraphes": [
+          "**She says:**\n“Are you even hearing me?!”",
+          "**You say:**\n“I am. Let's slow down.\nI want to get this right.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν υψώνει τη φωνή.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Με ακούς καν;!»",
+          "**Εσύ λες:**\n«Σε ακούω. Ας πάμε πιο αργά. Θέλω να το κάνουμε σωστά.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando levanta la voz.",
+        "paragraphes": [
+          "**Ella dice:**\n“¡¿Siquiera me estás oyendo?!”",
+          "**Tú dices:**\n“Sí. Vamos más despacio. Quiero hacerlo bien.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando alza la voce.",
+        "paragraphes": [
+          "**Lei dice:**\n“Ma mi stai almeno sentendo?!”",
+          "**Tu dici:**\n“Sì. Rallentiamo. Voglio fare le cose per bene.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha felemeli a hangját.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Egyáltalán hallod, amit mondok?!”",
+          "**Te mondod:**\n„Hallom. Lassítsunk. Jól akarom csinálni.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad podigne glas.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Da li me ti uopšte čuješ?!”",
+          "**Ti kažeš:**\n„Čujem. Hajde polako. Želim da ovo rešimo kako treba.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela levanta a voz.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você tá pelo menos me ouvindo?!”",
+          "**Você diz:**\n“Tô. Vamos com calma. Quero fazer isso direito.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď zvýši hlas.",
+        "paragraphes": [
+          "**Ona povie:**\n„Počuješ ma vôbec?!“",
+          "**Ty povieš:**\n„Počujem. Spomaľme. Chcem to urobiť dobre.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando levanta la voz.",
+        "paragraphes": [
+          "**Ella dice:**\n“¡¿Siquiera me estás oyendo?!”",
+          "**Tú dices:**\n“Sí. Vamos más despacio. Quiero hacerlo bien.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/homer-gulf-stream.jpg",
+      "en": {
+        "titre": "When she asks how you stay calm.",
+        "avant": [
+          "**She says:** “How are you so calm?”",
+          "**You say:** “Homer painted a sailor\ncalm in a storm, sharks\naround him. I practice.”"
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά πώς μένεις ήρεμος.",
+        "avant": [
+          "**Εκείνη λέει:** «Πώς είσαι τόσο ήρεμος;»",
+          "**Εσύ λες:** «Ο Χόμερ ζωγράφισε έναν ναύτη ήρεμο στην καταιγίδα, με καρχαρίες γύρω του. Εξασκούμαι.»"
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta cómo sigues tranquilo.",
+        "avant": [
+          "**Ella dice:** “¿Cómo estás tan tranquilo?”",
+          "**Tú dices:** “Homer pintó a un marinero tranquilo en la tormenta, rodeado de tiburones. Practico.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede come resti calmo.",
+        "avant": [
+          "**Lei dice:** “Come fai a essere così calmo?”",
+          "**Tu dici:** “Homer dipinse un marinaio calmo nella tempesta, tra gli squali. Mi alleno.”"
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi, hogy maradsz nyugodt.",
+        "avant": [
+          "**Ő mondja:** „Hogy lehetsz ilyen nyugodt?”",
+          "**Te mondod:** „Homer egy nyugodt tengerészt festett a viharban, cápák között. Gyakorlok.”"
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita kako ostaješ miran.",
+        "avant": [
+          "**Ona kaže:** „Kako si tako miran?”",
+          "**Ti kažeš:** „Homer je naslikao mornara mirnog u oluji, okruženog ajkulama. Vežbam.”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta como fica calmo.",
+        "avant": [
+          "**Ela diz:** “Como você fica tão calmo?”",
+          "**Você diz:** “Homer pintou um marinheiro calmo na tempestade, cercado de tubarões. Eu pratico.”"
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, ako zostávaš pokojný.",
+        "avant": [
+          "**Ona povie:** „Ako to, že si taký pokojný?“",
+          "**Ty povieš:** „Homer namaľoval námorníka pokojného v búrke, so žralokmi okolo. Trénujem.“"
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta cómo sigues tranquilo.",
+        "avant": [
+          "**Ella dice:** “¿Cómo estás tan tranquilo?”",
+          "**Tú dices:** “Homer pintó a un marinero tranquilo en la tormenta, rodeado de tiburones. Practico.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says forget it.",
+        "paragraphes": [
+          "**She says:**\n“Forget it. It's fine.”",
+          "**You say:**\n“It's not fine for you,\nso it matters to me.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει «άσ' το».",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Άσ' το. Εντάξει.»",
+          "**Εσύ λες:**\n«Για σένα δεν είναι εντάξει, άρα για μένα μετράει.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice “olvídalo”.",
+        "paragraphes": [
+          "**Ella dice:**\n“Olvídalo. Está bien.”",
+          "**Tú dices:**\n“Para ti no está bien, así que me importa.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice “lascia stare”.",
+        "paragraphes": [
+          "**Lei dice:**\n“Lascia stare. Va bene.”",
+          "**Tu dici:**\n“Per te non va bene, quindi per me conta.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, felejtsd el.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Felejtsd el. Nincs semmi baj.”",
+          "**Te mondod:**\n„Neked van baj, így nekem is számít.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže „zaboravi”.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Zaboravi. U redu je.”",
+          "**Ti kažeš:**\n„Tebi nije u redu, pa je meni važno.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz “esquece”.",
+        "paragraphes": [
+          "**Ela diz:**\n“Esquece. Tá tudo bem.”",
+          "**Você diz:**\n“Pra você não tá, então pra mim importa.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie „zabudni na to“.",
+        "paragraphes": [
+          "**Ona povie:**\n„Zabudni na to. To je v pohode.“",
+          "**Ty povieš:**\n„Pre teba to v pohode nie je, takže mne na tom záleží.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice “olvídalo”.",
+        "paragraphes": [
+          "**Ella dice:**\n“Olvídalo. Está bien.”",
+          "**Tú dices:**\n“Para ti no está bien, así que me importa.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When you were wrong.",
+        "paragraphes": [
+          "**She says:**\n“You really hurt me.”",
+          "**You say:**\n“I'm sorry. I'll do better.\nWhat would help?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν έκανες λάθος.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Με πλήγωσες πραγματικά.»",
+          "**Εσύ λες:**\n«Συγγνώμη. Θα γίνω καλύτερος. Τι θα βοηθούσε;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando te equivocaste.",
+        "paragraphes": [
+          "**Ella dice:**\n“De verdad me lastimaste.”",
+          "**Tú dices:**\n“Lo siento. Lo haré mejor. ¿Qué te ayudaría?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando hai sbagliato.",
+        "paragraphes": [
+          "**Lei dice:**\n“Mi hai ferita davvero.”",
+          "**Tu dici:**\n“Scusami. Farò meglio. Cosa ti aiuterebbe?”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha te hibáztál.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Nagyon megbántottál.”",
+          "**Te mondod:**\n„Sajnálom. Jobban fogom csinálni. Mi segítene?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad si pogrešio.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Stvarno si me povredio.”",
+          "**Ti kažeš:**\n„Izvini. Biću bolji. Šta bi ti pomoglo?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando você errou.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você me magoou de verdade.”",
+          "**Você diz:**\n“Me desculpa. Vou fazer melhor. O que te ajudaria?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď si sa mýlil.",
+        "paragraphes": [
+          "**Ona povie:**\n„Naozaj si mi ublížil.“",
+          "**Ty povieš:**\n„Prepáč. Polepším sa. Čo by ti pomohlo?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando te has equivocado.",
+        "paragraphes": [
+          "**Ella dice:**\n“De verdad me has hecho daño.”",
+          "**Tú dices:**\n“Lo siento. Lo haré mejor. ¿Qué te ayudaría?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "You're not against her.\nYou're both against the problem.",
+          "**A boy wants to win.**\n**A man wants to fix it.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Δεν είσαι εναντίον της. Είστε και οι δύο εναντίον του προβλήματος.",
+          "**Το αγόρι θέλει να κερδίσει.**\n**Ο άντρας θέλει να το λύσει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No estás contra ella. Los dos están contra el problema.",
+          "**Un niño quiere ganar.**\n**Un hombre quiere arreglarlo.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Non sei contro di lei. Siete tutti e due contro il problema.",
+          "**Un ragazzino vuole vincere.**\n**Un uomo vuole risolvere.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Nem ellene vagy. Mindketten a probléma ellen vagytok.",
+          "**A kisfiú nyerni akar.**\n**A férfi megoldani.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Nisi protiv nje. Oboje ste protiv problema.",
+          "**Dečak želi da pobedi.**\n**Muškarac želi da reši.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Você não está contra ela. Os dois estão contra o problema.",
+          "**O garoto quer vencer.**\n**O homem quer resolver.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Nie si proti nej. Obaja ste proti problému.",
+          "**Chlapec chce vyhrať.**\n**Muž to chce vyriešiť.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No estás contra ella. Los dos estáis contra el problema.",
+          "**Un niño quiere ganar.**\n**Un hombre quiere arreglarlo.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

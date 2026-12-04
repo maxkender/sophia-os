@@ -1,0 +1,186 @@
+{
+ "id": "dr-092",
+ "format": "liste",
+ "titre": {
+  "en": "5 things your body does that science still can't explain",
+  "it": "5 cose del tuo corpo che la scienza non sa spiegare",
+  "tr": "bilimin hâlâ açıklayamadığı 5 vücut olayı",
+  "pt-BR": "5 coisas que seu corpo faz e a ciência não explica"
+ },
+ "legendes": {
+  "en": "#science #body #facts #smarttok",
+  "it": "#scienza #corpoumano #curiosità #cultura",
+  "tr": "#bilim #vücut #bilgi #ilginç",
+  "pt-BR": "#ciência #corpohumano #curiosidades #aprender"
+ },
+ "musique": {
+  "titre": "original sound - 432pa.hp",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "notes": "Full test (accroche neuve) au format de ses listes à cerveau en IRM. Faits : bâillement et contagion (fonction débattue) ; hoquet (spasme du diaphragme, fermeture de la glotte, hypothèse phylogénétique de Straus et al. 2003) ; Darwin, L'Expression des émotions (1872), sur le rougissement ; placebo ouvert (Kaptchuk et al. 2010) ; fonction évolutive du sommeil (question ouverte). Angle de placement « OTHERWISE » dans l'item Sophia (3e sur 6). Images Seedream et banque. En (source), it, tr, pt-BR ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 things your body does that science still can't explain",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(seriously)"
+   },
+   "it": {
+    "titre": "5 cose del tuo corpo che la scienza non sa spiegare",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(davvero)"
+   },
+   "tr": {
+    "titre": "bilimin hâlâ açıklayamadığı 5 vücut olayı",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(cidden)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que seu corpo faz e a ciência não explica",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(sério)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Yawning",
+    "texte": "we still don't know exactly why we yawn, or why it's contagious. even reading about it can make you yawn. did it work?",
+    "image": "images/chat-baille.jpg"
+   },
+   "it": {
+    "titre": "Lo sbadiglio",
+    "texte": "non sappiamo ancora esattamente perché sbadigliamo, né perché sia contagioso. anche solo leggerne può farti sbadigliare. ha funzionato?",
+    "image": "images/chat-baille.jpg"
+   },
+   "tr": {
+    "titre": "Esnemek",
+    "texte": "neden esnediğimizi ya da neden bulaşıcı olduğunu hâlâ tam bilmiyoruz. bunu okumak bile seni esnetebilir. işe yaradı mı?",
+    "image": "images/chat-baille.jpg"
+   },
+   "pt-BR": {
+    "titre": "O bocejo",
+    "texte": "a gente ainda não sabe direito por que boceja, nem por que é contagioso. só de ler sobre isso você pode bocejar. funcionou?",
+    "image": "images/chat-baille.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Hiccups",
+    "texte": "a sudden spasm of the diaphragm, then the vocal cords snap shut. nobody is sure what they're for. one theory: a leftover from how our distant ancestors breathed",
+    "image": "images/verre-eau.jpg"
+   },
+   "it": {
+    "titre": "Il singhiozzo",
+    "texte": "uno spasmo improvviso del diaframma, poi le corde vocali si chiudono di scatto. nessuno sa bene a cosa serva. un'ipotesi: un residuo del modo di respirare dei nostri lontani antenati",
+    "image": "images/verre-eau.jpg"
+   },
+   "tr": {
+    "titre": "Hıçkırık",
+    "texte": "diyaframın ani bir kasılması, sonra ses telleri aniden kapanır. ne işe yaradığından kimse emin değil. bir teori: çok eski atalarımızın nefes alma biçiminden kalan bir iz",
+    "image": "images/verre-eau.jpg"
+   },
+   "pt-BR": {
+    "titre": "O soluço",
+    "texte": "um espasmo de repente no diafragma, e as cordas vocais se fecham de uma vez. ninguém sabe ao certo pra que serve. uma teoria: uma sobra do jeito de respirar dos nossos ancestrais distantes",
+    "image": "images/verre-eau.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "if you want to know more things like this, i recommend the sophia app: short courses written by real university professors",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "se vuoi sapere altre cose così, ti consiglio l'app sophia: corsi brevi scritti da veri professori universitari",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "böyle daha çok şey öğrenmek istersen sophia uygulamasını öneririm: gerçek üniversite profesörlerinin yazdığı kısa dersler",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "se você quer saber mais coisas assim, eu recomendo o app sophia: cursos curtos escritos por professores universitários de verdade",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Blushing",
+    "texte": "darwin called blushing the most peculiar and the most human of all expressions. why we turn red when embarrassed is still debated",
+    "image": "images/rose-rose.jpg"
+   },
+   "it": {
+    "titre": "Arrossire",
+    "texte": "darwin definì il rossore la più strana e la più umana di tutte le espressioni. perché diventiamo rossi quando siamo in imbarazzo è ancora discusso",
+    "image": "images/rose-rose.jpg"
+   },
+   "tr": {
+    "titre": "Kızarmak",
+    "texte": "darwin yüz kızarmasını tüm ifadelerin en tuhafı ve en insanisi diye tanımladı. utanınca neden kızardığımız hâlâ tartışılıyor",
+    "image": "images/rose-rose.jpg"
+   },
+   "pt-BR": {
+    "titre": "Ficar vermelho",
+    "texte": "darwin chamou o rubor de a mais peculiar e a mais humana de todas as expressões. por que a gente fica vermelho de vergonha ainda é discutido",
+    "image": "images/rose-rose.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The placebo effect",
+    "texte": "a sugar pill can ease pain if you believe it's medicine. in some studies it helped even when people were told it was a placebo",
+    "image": "images/pilules.jpg"
+   },
+   "it": {
+    "titre": "L'effetto placebo",
+    "texte": "una pillola di zucchero può alleviare il dolore se credi che sia un farmaco. in alcuni studi ha aiutato anche quando le persone sapevano che era un placebo",
+    "image": "images/pilules.jpg"
+   },
+   "tr": {
+    "titre": "Plasebo etkisi",
+    "texte": "bir şeker hap, ilaç olduğuna inanırsan ağrıyı hafifletebilir. bazı çalışmalarda insanlar plasebo olduğunu bilse bile işe yaradı",
+    "image": "images/pilules.jpg"
+   },
+   "pt-BR": {
+    "titre": "O efeito placebo",
+    "texte": "uma pílula de açúcar pode aliviar a dor se você acreditar que é remédio. em alguns estudos ajudou mesmo quando as pessoas sabiam que era placebo",
+    "image": "images/pilules.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Sleep",
+    "texte": "we spend about a third of our lives asleep. it clearly matters for memory and the brain, but why animals evolved to need it at all is still an open question",
+    "image": "images/chambre-nuit.jpg"
+   },
+   "it": {
+    "titre": "Il sonno",
+    "texte": "passiamo circa un terzo della vita a dormire. conta chiaramente per la memoria e il cervello, ma perché gli animali si siano evoluti per averne bisogno è ancora una domanda aperta",
+    "image": "images/chambre-nuit.jpg"
+   },
+   "tr": {
+    "titre": "Uyku",
+    "texte": "hayatımızın yaklaşık üçte birini uyuyarak geçiriyoruz. hafıza ve beyin için önemli olduğu açık, ama hayvanların neden uykuya ihtiyaç duyacak şekilde evrimleştiği hâlâ açık bir soru",
+    "image": "images/chambre-nuit.jpg"
+   },
+   "pt-BR": {
+    "titre": "O sono",
+    "texte": "passamos cerca de um terço da vida dormindo. é claro que importa pra memória e pro cérebro, mas por que os animais evoluíram pra precisar dele ainda é uma pergunta em aberto",
+    "image": "images/chambre-nuit.jpg"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

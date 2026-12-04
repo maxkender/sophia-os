@@ -1,0 +1,797 @@
+{
+  "id": "hl-035",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), famille « HOW TO … », conseils titrés. Accroche neuve « HOW TO LISTEN LIKE A MAN. ». Carte Artura (3) : « Notice the details. », David, The Death of Socrates (The Met 436105), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : David a placé Platon au pied du lit, alors que Platon n'était pas là ce jour-là (le Phédon dit qu'il était malade). Routine du 03/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/david-socrate.jpg": {
+      "musee": "The Met",
+      "id": "436105",
+      "titre": "The Death of Socrates",
+      "artiste": "Jacques Louis David",
+      "date": "1787",
+      "url": "https://www.metmuseum.org/art/collection/search/436105"
+    }
+  },
+  "titre": {
+    "en": "How to listen like a man.",
+    "el": "Πώς να ακούς σαν άντρας.",
+    "es-419": "Cómo escuchar como un hombre.",
+    "it": "Come ascoltare da uomo.",
+    "hu": "Hogyan figyelj férfi módjára.",
+    "sr": "Kako da slušaš kao muškarac.",
+    "pt-BR": "Como escutar como um homem.",
+    "ro": "Cum să asculți ca un bărbat.",
+    "de": "Wie du wie ein Mann zuhörst.",
+    "tr": "Bir erkek gibi nasıl dinlersin.",
+    "lv": "Kā klausīties kā vīrietis.",
+    "cs": "Jak poslouchat jako chlap.",
+    "sk": "Ako počúvať ako chlap.",
+    "es": "Cómo escuchar como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #listening ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO LISTEN\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΑΚΟΥΣ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO ESCUCHAR\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME ASCOLTARE\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN FIGYELJ\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA SLUŠAŠ\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO ESCUTAR\nCOMO UM HOMEM."
+      },
+      "ro": {
+        "titre": "CUM SĂ ASCULȚI\nCA UN BĂRBAT."
+      },
+      "de": {
+        "titre": "WIE DU\nWIE EIN MANN\nZUHÖRST."
+      },
+      "tr": {
+        "titre": "BİR ERKEK\nGİBİ NASIL\nDİNLERSİN."
+      },
+      "lv": {
+        "titre": "KĀ KLAUSĪTIES\nKĀ VĪRIETIS."
+      },
+      "cs": {
+        "titre": "JAK POSLOUCHAT\nJAKO CHLAP."
+      },
+      "sk": {
+        "titre": "AKO POČÚVAŤ\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO ESCUCHAR\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Put your phone away.",
+        "paragraphes": [
+          "Not face down. Away.",
+          "She'll notice."
+        ]
+      },
+      "el": {
+        "titre": "Βάλε το κινητό στην άκρη.",
+        "paragraphes": [
+          "Όχι ανάποδα στο τραπέζι. Μακριά.",
+          "Θα το προσέξει."
+        ]
+      },
+      "es-419": {
+        "titre": "Guarda el celular.",
+        "paragraphes": [
+          "No boca abajo. Guardado.",
+          "Lo va a notar."
+        ]
+      },
+      "it": {
+        "titre": "Metti via il telefono.",
+        "paragraphes": [
+          "Non a faccia in giù. Via.",
+          "Se ne accorgerà."
+        ]
+      },
+      "hu": {
+        "titre": "Tedd el a telefonod.",
+        "paragraphes": [
+          "Nem képernyővel lefelé. El.",
+          "Észre fogja venni."
+        ]
+      },
+      "sr": {
+        "titre": "Skloni telefon.",
+        "paragraphes": [
+          "Ne ekranom nadole. Skloni ga.",
+          "Primetiće."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Guarde o celular.",
+        "paragraphes": [
+          "Não virado pra baixo. Guardado.",
+          "Ela vai perceber."
+        ]
+      },
+      "ro": {
+        "titre": "Pune telefonul deoparte.",
+        "paragraphes": [
+          "Nu cu fața în jos. Deoparte.",
+          "O să observe."
+        ]
+      },
+      "de": {
+        "titre": "Leg dein Handy weg.",
+        "paragraphes": [
+          "Nicht umgedreht. Weg.",
+          "Sie wird es merken."
+        ]
+      },
+      "tr": {
+        "titre": "Telefonunu kaldır.",
+        "paragraphes": [
+          "Ters çevirme. Kaldır.",
+          "Fark edecek."
+        ]
+      },
+      "lv": {
+        "titre": "Noliec telefonu malā.",
+        "paragraphes": [
+          "Ne ar ekrānu uz leju. Prom.",
+          "Viņa pamanīs."
+        ]
+      },
+      "cs": {
+        "titre": "Dej mobil pryč.",
+        "paragraphes": [
+          "Ne displejem dolů. Pryč.",
+          "Všimne si."
+        ]
+      },
+      "sk": {
+        "titre": "Daj mobil preč.",
+        "paragraphes": [
+          "Nie displejom dole. Preč.",
+          "Všimne si."
+        ]
+      },
+      "es": {
+        "titre": "Guarda el móvil.",
+        "paragraphes": [
+          "No boca abajo. Guardado.",
+          "Lo notará."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Don't plan your answer.",
+        "paragraphes": [
+          "Listen to understand,\nnot to reply."
+        ]
+      },
+      "el": {
+        "titre": "Μην ετοιμάζεις την απάντησή σου.",
+        "paragraphes": [
+          "Άκου για να καταλάβεις, όχι για να απαντήσεις."
+        ]
+      },
+      "es-419": {
+        "titre": "No prepares tu respuesta.",
+        "paragraphes": [
+          "Escucha para entender, no para responder."
+        ]
+      },
+      "it": {
+        "titre": "Non preparare la risposta.",
+        "paragraphes": [
+          "Ascolta per capire, non per rispondere."
+        ]
+      },
+      "hu": {
+        "titre": "Ne a válaszodon gondolkodj.",
+        "paragraphes": [
+          "Azért figyelj, hogy megértsd, ne azért, hogy válaszolj."
+        ]
+      },
+      "sr": {
+        "titre": "Ne smišljaj odgovor.",
+        "paragraphes": [
+          "Slušaj da razumeš, ne da odgovoriš."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Não fique pensando na resposta.",
+        "paragraphes": [
+          "Escute para entender, não para responder."
+        ]
+      },
+      "ro": {
+        "titre": "Nu-ți pregăti răspunsul.",
+        "paragraphes": [
+          "Ascultă ca să înțelegi, nu ca să răspunzi."
+        ]
+      },
+      "de": {
+        "titre": "Plan nicht deine Antwort.",
+        "paragraphes": [
+          "Hör zu, um zu verstehen, nicht um zu antworten."
+        ]
+      },
+      "tr": {
+        "titre": "Cevabını planlama.",
+        "paragraphes": [
+          "Cevap vermek için değil, anlamak için dinle."
+        ]
+      },
+      "lv": {
+        "titre": "Neplāno savu atbildi.",
+        "paragraphes": [
+          "Klausies, lai saprastu, nevis lai atbildētu."
+        ]
+      },
+      "cs": {
+        "titre": "Nevymýšlej si odpověď.",
+        "paragraphes": [
+          "Poslouchej, abys pochopil, ne abys odpověděl."
+        ]
+      },
+      "sk": {
+        "titre": "Nevymýšľaj si odpoveď.",
+        "paragraphes": [
+          "Počúvaj, aby si pochopil, nie aby si odpovedal."
+        ]
+      },
+      "es": {
+        "titre": "No prepares tu respuesta.",
+        "paragraphes": [
+          "Escucha para entender, no para responder."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/david-socrate.jpg",
+      "en": {
+        "titre": "Notice the details.",
+        "avant": [
+          "David put Plato at the foot\nof Socrates' bed. Plato wasn't\nthere that day."
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Πρόσεχε τις λεπτομέρειες.",
+        "avant": [
+          "Ο Νταβίντ έβαλε τον Πλάτωνα στην άκρη του κρεβατιού του Σωκράτη. Ο Πλάτων δεν ήταν εκεί εκείνη τη μέρα."
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Fíjate en los detalles.",
+        "avant": [
+          "David puso a Platón a los pies de la cama de Sócrates. Platón no estuvo ahí ese día."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Nota i dettagli.",
+        "avant": [
+          "David mise Platone ai piedi del letto di Socrate. Platone quel giorno non c'era."
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Figyelj a részletekre.",
+        "avant": [
+          "David Platónt Szókratész ágyának lábához festette. Platón aznap nem volt ott."
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Primećuj detalje.",
+        "avant": [
+          "David je stavio Platona u podnožje Sokratovog kreveta. Platon tog dana nije bio tamo."
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Repare nos detalhes.",
+        "avant": [
+          "David pôs Platão ao pé da cama de Sócrates. Platão não estava lá naquele dia."
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "ro": {
+        "titre": "Observă detaliile.",
+        "avant": [
+          "David l-a pus pe Platon la picioarele patului lui Socrate. Platon nu era acolo în ziua aceea."
+        ],
+        "apres": [
+          "Artura îmi dă o operă pe zi și povestea ei.",
+          "Zece minute, și ești cel mai interesant bărbat din cameră."
+        ]
+      },
+      "de": {
+        "titre": "Achte auf die Details.",
+        "avant": [
+          "David setzte Platon ans Fußende von Sokrates' Bett. Platon war an dem Tag gar nicht da."
+        ],
+        "apres": [
+          "Artura gibt mir jeden Tag ein Kunstwerk und seine Geschichte.",
+          "Zehn Minuten, und du bist der interessanteste Mann im Raum."
+        ]
+      },
+      "tr": {
+        "titre": "Ayrıntıları fark et.",
+        "avant": [
+          "David, Platon'u Sokrates'in yatağının ayak ucuna koydu. Platon o gün orada değildi."
+        ],
+        "apres": [
+          "Artura bana her gün bir eser ve hikâyesini veriyor.",
+          "On dakika, ve odadaki en ilginç adam sensin."
+        ]
+      },
+      "lv": {
+        "titre": "Pamani detaļas.",
+        "avant": [
+          "Davids Platonu novietoja Sokrata gultas kājgalī. Platons tajā dienā tur nebija."
+        ],
+        "apres": [
+          "Artura man katru dienu dod vienu mākslas darbu un tā stāstu.",
+          "Desmit minūtes, un tu esi interesantākais vīrietis telpā."
+        ]
+      },
+      "cs": {
+        "titre": "Všímej si detailů.",
+        "avant": [
+          "David posadil Platóna k nohám Sókratovy postele. Platón tam ten den nebyl."
+        ],
+        "apres": [
+          "Artura mi každý den dá jedno umělecké dílo a jeho příběh.",
+          "Deset minut, a jsi nejzajímavější chlap v místnosti."
+        ]
+      },
+      "sk": {
+        "titre": "Všímaj si detaily.",
+        "avant": [
+          "David posadil Platóna k nohám Sókratovej postele. Platón tam v ten deň nebol."
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Fíjate en los detalles.",
+        "avant": [
+          "David puso a Platón a los pies de la cama de Sócrates. Platón no estuvo allí ese día."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Ask what happened next.",
+        "paragraphes": [
+          "Then let her finish.",
+          "Most people never get to."
+        ]
+      },
+      "el": {
+        "titre": "Ρώτα τι έγινε μετά.",
+        "paragraphes": [
+          "Και άφησέ τη να τελειώσει.",
+          "Οι περισσότεροι δεν τα καταφέρνουν ποτέ."
+        ]
+      },
+      "es-419": {
+        "titre": "Pregunta qué pasó después.",
+        "paragraphes": [
+          "Y déjala terminar.",
+          "A la mayoría nunca la dejan."
+        ]
+      },
+      "it": {
+        "titre": "Chiedi cosa è successo dopo.",
+        "paragraphes": [
+          "Poi lasciala finire.",
+          "Quasi nessuno ci riesce mai."
+        ]
+      },
+      "hu": {
+        "titre": "Kérdezd meg, mi történt utána.",
+        "paragraphes": [
+          "Aztán hagyd, hogy befejezze.",
+          "A legtöbben sosem jutnak el idáig."
+        ]
+      },
+      "sr": {
+        "titre": "Pitaj šta je bilo posle.",
+        "paragraphes": [
+          "Onda je pusti da završi.",
+          "Većinu nikad ne puste."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Pergunte o que aconteceu depois.",
+        "paragraphes": [
+          "Depois deixe ela terminar.",
+          "Quase ninguém deixa."
+        ]
+      },
+      "ro": {
+        "titre": "Întreabă ce s-a întâmplat apoi.",
+        "paragraphes": [
+          "Apoi las-o să termine.",
+          "Pe cei mai mulți nu-i lasă nimeni."
+        ]
+      },
+      "de": {
+        "titre": "Frag, wie es weiterging.",
+        "paragraphes": [
+          "Dann lass sie ausreden.",
+          "Das darf kaum jemand."
+        ]
+      },
+      "tr": {
+        "titre": "Sonra ne olduğunu sor.",
+        "paragraphes": [
+          "Sonra sözünü bitirmesine izin ver.",
+          "Çoğu insana bu fırsat verilmez."
+        ]
+      },
+      "lv": {
+        "titre": "Pajautā, kas notika tālāk.",
+        "paragraphes": [
+          "Tad ļauj viņai pabeigt.",
+          "Lielākajai daļai to nekad neļauj."
+        ]
+      },
+      "cs": {
+        "titre": "Zeptej se, co bylo dál.",
+        "paragraphes": [
+          "Pak ji nech domluvit.",
+          "Většina lidí se k tomu nikdy nedostane."
+        ]
+      },
+      "sk": {
+        "titre": "Opýtaj sa, čo bolo ďalej.",
+        "paragraphes": [
+          "Potom ju nechaj dohovoriť.",
+          "Väčšina ľudí sa k tomu nikdy nedostane."
+        ]
+      },
+      "es": {
+        "titre": "Pregunta qué pasó después.",
+        "paragraphes": [
+          "Y déjala terminar.",
+          "A la mayoría nunca la dejan."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Remember it later.",
+        "paragraphes": [
+          "“How did the meeting go?”\nmeans you heard her."
+        ]
+      },
+      "el": {
+        "titre": "Θυμήσου το αργότερα.",
+        "paragraphes": [
+          "«Πώς πήγε η συνάντηση;» σημαίνει ότι την άκουσες."
+        ]
+      },
+      "es-419": {
+        "titre": "Recuérdalo después.",
+        "paragraphes": [
+          "“¿Cómo te fue en la reunión?” significa que la escuchaste."
+        ]
+      },
+      "it": {
+        "titre": "Ricordalo dopo.",
+        "paragraphes": [
+          "“Com'è andata la riunione?” vuol dire che l'hai ascoltata."
+        ]
+      },
+      "hu": {
+        "titre": "Emlékezz rá később.",
+        "paragraphes": [
+          "„Hogy ment a megbeszélés?” azt jelenti, hogy figyeltél rá."
+        ]
+      },
+      "sr": {
+        "titre": "Zapamti to za kasnije.",
+        "paragraphes": [
+          "„Kako je prošao sastanak?” znači da si je čuo."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Lembre disso depois.",
+        "paragraphes": [
+          "“Como foi a reunião?” mostra que você ouviu."
+        ]
+      },
+      "ro": {
+        "titre": "Ține minte pentru mai târziu.",
+        "paragraphes": [
+          "„Cum a mers ședința?” înseamnă că ai ascultat-o."
+        ]
+      },
+      "de": {
+        "titre": "Erinnere dich später daran.",
+        "paragraphes": [
+          "„Wie lief das Meeting?“ zeigt, dass du zugehört hast."
+        ]
+      },
+      "tr": {
+        "titre": "Sonra hatırla.",
+        "paragraphes": [
+          "“Toplantı nasıl geçti?” demek, onu dinlediğin anlamına gelir."
+        ]
+      },
+      "lv": {
+        "titre": "Atceries to vēlāk.",
+        "paragraphes": [
+          "„Kā gāja sapulcē?” nozīmē, ka tu viņu dzirdēji."
+        ]
+      },
+      "cs": {
+        "titre": "Pamatuj si to.",
+        "paragraphes": [
+          "„Jak dopadla ta porada?“ znamená, že jsi ji slyšel."
+        ]
+      },
+      "sk": {
+        "titre": "Zapamätaj si to.",
+        "paragraphes": [
+          "„Ako dopadla tá porada?“ znamená, že si ju počul."
+        ]
+      },
+      "es": {
+        "titre": "Recuérdalo después.",
+        "paragraphes": [
+          "“¿Qué tal la reunión?” significa que la escuchaste."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Being truly heard is rare.\nBe the man who gives that.",
+          "**A boy waits to talk.**\n**A man listens.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το να σε ακούνε πραγματικά είναι σπάνιο. Γίνε ο άντρας που το δίνει.",
+          "**Το αγόρι περιμένει να μιλήσει.**\n**Ο άντρας ακούει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Que te escuchen de verdad es raro. Sé el hombre que lo da.",
+          "**Un niño espera su turno para hablar.**\n**Un hombre escucha.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Essere ascoltati davvero è raro. Sii l'uomo che lo fa.",
+          "**Un ragazzino aspetta di parlare.**\n**Un uomo ascolta.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Ritka, hogy valakit tényleg meghallgatnak. Légy te ez a férfi.",
+          "**A kisfiú arra vár, hogy beszélhessen.**\n**A férfi figyel.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Retko je da te neko zaista čuje. Budi taj muškarac.",
+          "**Dečak čeka da on priča.**\n**Muškarac sluša.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Ser ouvido de verdade é raro. Seja o homem que faz isso.",
+          "**O garoto espera a vez de falar.**\n**O homem escuta.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "E rar să fii ascultat cu adevărat. Fii bărbatul care oferă asta.",
+          "**Băiatul așteaptă să vorbească.**\n**Bărbatul ascultă.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Wirklich gehört zu werden ist selten. Sei der Mann, der das schenkt.",
+          "**Ein Junge wartet, bis er reden darf.**\n**Ein Mann hört zu.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Gerçekten dinlenmek nadirdir. Bunu veren adam ol.",
+          "**Çocuk konuşmak için bekler.**\n**Adam dinler.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Tikt patiesi uzklausītam ir reti. Esi vīrietis, kas to dod.",
+          "**Puika gaida savu kārtu runāt.**\n**Vīrietis klausās.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Být opravdu slyšen je vzácné. Buď chlap, který to dává.",
+          "**Kluk čeká, až může mluvit.**\n**Chlap poslouchá.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Byť naozaj vypočutý je vzácne. Buď muž, ktorý to dáva.",
+          "**Chlapec čaká, kým môže hovoriť.**\n**Muž počúva.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Que te escuchen de verdad es raro. Sé el hombre que lo da.",
+          "**Un niño espera su turno para hablar.**\n**Un hombre escucha.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

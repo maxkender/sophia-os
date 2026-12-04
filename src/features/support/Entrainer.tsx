@@ -101,6 +101,8 @@ function CarteEntrainement({ q, rang, total, onPasser }: { q: QuestionType; rang
   const [mode, setMode] = React.useState<Choix | null>(null);
   const [up, setUp] = React.useState(q.reponse_upwork ?? q.reponse_actuelle ?? "");
   const [ru, setRu] = React.useState(q.reponse_ruul ?? q.reponse_actuelle ?? "");
+  // 03/12 : la version Mellow (posteurs hors US) ; vide : le catalogue n'a pas de version Mellow (portée « tous » ou rien).
+  const [me, setMe] = React.useState(q.reponse_mellow ?? "");
   const [meme, setMeme] = React.useState(false);
   const [action, setAction] = React.useState(q.action ?? ACTIONS_CARTE[0]!.action);
   const [bot, setBot] = React.useState<string>(q.action_bot ?? "cerveau support");
@@ -116,7 +118,7 @@ function CarteEntrainement({ q, rang, total, onPasser }: { q: QuestionType; rang
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="font-medium">{LIBELLE_STATUT[q.statut]}</span>
           <span className="text-muted-foreground text-xs">
-            Carte {rang} / {total} · posée {q.nb} fois {q.upwork && <Badge variant="outline">Upwork</Badge>} {q.ruul && <Badge variant="outline">Ruul</Badge>}
+            Carte {rang} / {total} · posée {q.nb} fois {q.upwork && <Badge variant="outline">Upwork</Badge>} {q.ruul && <Badge variant="outline">Ruul</Badge>} {q.mellow && <Badge variant="outline">Mellow</Badge>}
           </span>
         </div>
         <p className="font-semibold text-base">« {q.question} »</p>
@@ -144,7 +146,7 @@ function CarteEntrainement({ q, rang, total, onPasser }: { q: QuestionType; rang
           <div className="space-y-2 rounded-md border border-dashed p-3" data-testid="panneau-corriger">
             <p className="font-medium">✏️ Corriger — ta réponse devient LA réponse</p>
             <label className="block space-y-1">
-              <span className="text-xs">{meme ? "Réponse (Upwork et Ruul)" : "Version Upwork"}</span>
+              <span className="text-xs">{meme ? "Réponse (Upwork, Ruul et Mellow)" : "Version Upwork"}</span>
               <Textarea value={up} onChange={(e) => setUp(e.target.value)} rows={3} aria-label="Version Upwork" />
             </label>
             {!meme && (
@@ -153,8 +155,14 @@ function CarteEntrainement({ q, rang, total, onPasser }: { q: QuestionType; rang
                 <Textarea value={ru} onChange={(e) => setRu(e.target.value)} rows={3} aria-label="Version Ruul" />
               </label>
             )}
-            <label className="flex items-center gap-2 text-xs"><input type="checkbox" checked={meme} onChange={(e) => setMeme(e.target.checked)} /> Même réponse pour Upwork et Ruul</label>
-            <Button size="sm" disabled={m.isPending || !up.trim()} onClick={() => m.mutate({ choix: "corriger", args: { reponse_upwork: up, reponse_ruul: meme ? null : ru, meme } })}>
+            {!meme && (
+              <label className="block space-y-1">
+                <span className="text-xs">Version Mellow (facultative ; ni Ruul ni Upwork dedans)</span>
+                <Textarea value={me} onChange={(e) => setMe(e.target.value)} rows={3} aria-label="Version Mellow" />
+              </label>
+            )}
+            <label className="flex items-center gap-2 text-xs"><input type="checkbox" checked={meme} onChange={(e) => setMeme(e.target.checked)} /> Même réponse pour Upwork, Ruul et Mellow</label>
+            <Button size="sm" disabled={m.isPending || !up.trim()} onClick={() => m.mutate({ choix: "corriger", args: { reponse_upwork: up, reponse_ruul: meme ? null : ru, reponse_mellow: meme ? null : me, meme } })}>
               Enregistrer
             </Button>
           </div>
@@ -231,7 +239,7 @@ function QuestionsTypes() {
               <tr key={x.id} className="border-border/40 border-b">
                 <td className="py-1.5 pr-3">{x.question}</td>
                 <td className="py-1.5 pr-3">{x.nb}</td>
-                <td className="py-1.5 pr-3 text-xs">{[x.upwork && "U", x.ruul && "R"].filter(Boolean).join(" ") || "—"}</td>
+                <td className="py-1.5 pr-3 text-xs">{[x.upwork && "U", x.ruul && "R", x.mellow && "M"].filter(Boolean).join(" ") || "—"}</td>
                 <td className="py-1.5 pr-3">{LIBELLE_STATUT[x.statut]}</td>
               </tr>
             ))}

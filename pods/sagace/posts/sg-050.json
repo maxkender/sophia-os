@@ -20,7 +20,8 @@
   "sk": "10 zručností 10/10, ktoré majú väčšiu cenu než diplom",
   "hr": "10 vještina 10/10 koje vrijede više od diplome",
   "sv": "10 färdigheter 10/10 som är värda mer än en examen",
-  "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu"
+  "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu",
+  "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto"
  },
  "legendes": {
   "fr": "10 compétences 10/10 qui valent plus qu'un diplôme #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -40,7 +41,8 @@
   "sk": "10 zručností 10/10, ktoré majú väčšiu cenu než diplom #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "hr": "10 vještina 10/10 koje vrijede više od diplome #učinatiktoku #osobnirazvoj #vještine",
   "sv": "10 färdigheter 10/10 som är värda mer än en examen #lärdigpåtiktok #självutveckling #färdigheter",
-  "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu #mācītiestiktokā #pašattīstība #prasmes",
+  "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "son original - psycho - psycho",
@@ -441,6 +443,28 @@
      },
      {
       "t": "DIPLOMU",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 122
+     },
+     {
+      "t": "ARVOKKAAMPIA",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "KUIN",
+      "cap": 150
+     },
+     {
+      "t": "TUTKINTO",
       "cap": 198,
       "couleur": "brun"
      }
@@ -862,6 +886,29 @@
     "sous": [
      "2-3 stundas mācību"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "NEUVOTTELE",
+       "couleur": "#d0a239"
+      }
+     ],
+     "PALKKASI"
+    ],
+    "video": {
+     "id": "U_iLBADd79c",
+     "titre": "Miten antaa osuva palkkatoive? 💰 Katso vinkit palkkaneuvotteluun 💸",
+     "chaine": "Duunivinkit",
+     "vues": "13 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l_xtCzXSJBPGeZhiq8wX3IrjHglpzP_aO-kDBH4vynfg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1279,6 +1326,29 @@
     "sous": [
      "1-2 stundas mācību"
     ]
+   },
+   "fi": {
+    "titre": [
+     "KIRJOITA",
+     [
+      {
+       "t": "HYVÄ CV",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "28ed9k0TBA4",
+     "titre": "Millainen on hyvä CV? 📝 Katso vinkit toimivan ansioluettelon tekemiseen 🙌",
+     "chaine": "Duunivinkit",
+     "vues": "143 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "2:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l_xtCzXSJBPGeZhiq8wX3IrjHglpzP_aO-kDBH4vynfg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1660,6 +1730,27 @@
     },
     "sous": [
      "5 min dienā"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OLE",
+     [
+      {
+       "t": "UTELIAS KAIKESTA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -2078,6 +2169,29 @@
     "sous": [
      "vairāku nedēļu prakse"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "OPI",
+       "couleur": "#66696f"
+      }
+     ],
+     "PYTHONIA"
+    ],
+    "video": {
+     "id": "DnQgt__0v0w",
+     "titre": "Python-ohjelmointi osa 1: aloittaminen",
+     "chaine": "Tiedeluokka Linkki",
+     "vues": "15 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "6:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLogt30r7uQLPKB-9mV2nQRxLAgfMG04NJ5a1IxX1Sk28=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Harjoittelua useita viikkoja"
+    ]
    }
   },
   {
@@ -2495,6 +2609,29 @@
     "sous": [
      "1 stunda mācību"
     ]
+   },
+   "fi": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "BUDJETTI",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qVAWr9joNXY",
+     "titre": "#Rahataito: Budjetointi | Nordea Pankki",
+     "chaine": "Nordea Suomi",
+     "vues": "5,6 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/QH3UOGY3kUyo-pp-sSzs4Qv9J8LcuwP3iacy0GYKI5MDi8vGfmLB3ZG2vVr4bUfxA1B5X9E9KA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -2911,6 +3048,29 @@
     },
     "sous": [
      "3-4 stundas mācību"
+    ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "ANNA",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ENSIAPUA"
+    ],
+    "video": {
+     "id": "21Q3Kd0v4uo",
+     "titre": "Ensiapu: Kuinka toimit onnettomuuspaikalla?",
+     "chaine": "Auta Oikein Ensiapu",
+     "vues": "87 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "2:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kUyJSN8hSs3ArQB-3nL_2YgJ2BhkwF95iMd0v3zjm0Aus=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tuntia opetteluun"
     ]
    }
   }

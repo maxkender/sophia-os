@@ -1,0 +1,122 @@
+{
+ "id": "sc-026",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7671734907604897038",
+  "vues": 110000,
+  "publie_le": "2026-08-08",
+  "accroche": "(son entourage, 5 slides ; légende #toxicenvironment)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you notice the people around you"
+ },
+ "legendes": {
+  "en": "look up from your phone at dinner tonight 👀\n#art #portrait #arthistory #paintings #slowliving"
+ },
+ "musique": {
+  "titre": "Harder to Stand (The Rose Hips)",
+  "url": "https://www.tiktok.com/music/Harder-to-Stand-7651738878612654096"
+ },
+ "oeuvres": {
+  "images/oeuvres/boudin-dieppe.jpg": {
+   "musee": "The Met",
+   "id": "437987",
+   "titre": "On the Beach, Dieppe",
+   "artiste": "Eugène Boudin",
+   "date": "1864",
+   "url": "https://www.metmuseum.org/art/collection/search/437987"
+  },
+  "images/oeuvres/renoir-berard.jpg": {
+   "musee": "The Met",
+   "id": "437425",
+   "titre": "Marguerite-Thérèse (Margot) Berard (1874–1956)",
+   "artiste": "Auguste Renoir",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/437425"
+  },
+  "images/oeuvres/courbet-breyer.jpg": {
+   "musee": "The Met",
+   "id": "436000",
+   "titre": "Madame Frederic Breyer (Fanny Hélène Van Bruyssel, 1830–1894)",
+   "artiste": "Gustave Courbet",
+   "date": "1858",
+   "url": "https://www.metmuseum.org/art/collection/search/436000"
+  },
+  "images/oeuvres/degas-dihau.jpg": {
+   "musee": "The Met",
+   "id": "436150",
+   "titre": "Marie Dihau (1843–1935)",
+   "artiste": "Edgar Degas",
+   "date": "1867–68",
+   "url": "https://www.metmuseum.org/art/collection/search/436150"
+  },
+  "images/oeuvres/rembrandt-femme.jpg": {
+   "musee": "The Met",
+   "id": "437409",
+   "titre": "Portrait of a Woman",
+   "artiste": "Rembrandt",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437409"
+  },
+  "images/oeuvres/hals-verschuur.jpg": {
+   "musee": "The Met",
+   "id": "436620",
+   "titre": "Paulus Verschuur (1606–1667)",
+   "artiste": "Frans Hals",
+   "date": "1643",
+   "url": "https://www.metmuseum.org/art/collection/search/436620"
+  }
+ },
+ "notes": "Preuve : son post du 8/08 (110 k vues, 3,7 k enregistrements, 5 slides) sur l'entourage : ici la famille « 5 … that will help you … », regarder les gens autour de soi dans des portraits ; jamais un mot sur les relations toxiques ni une promesse. Couverture : Boudin, On the Beach, Dieppe (1864, Met 437987). Faits (visibles) : Marguerite-Thérèse (Margot) Berard (Renoir, 1879, Met 437425) ; Madame Frederic Breyer (Courbet, 1858, Met 436000), les mains jointes ; Marie Dihau (Degas, 1867–68, Met 436150), une assiette devant elle, un sac à côté ; Portrait of a Woman (Rembrandt, Met 437409) ; Paulus Verschuur (Frans Hals, 1643, Met 436620), la main sur la hanche. Slide Artura (4) : Degas avec le logo ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/boudin-dieppe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "5 paintings that will help you notice {the people around you}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-berard.jpg",
+   "en": {
+    "titre": "Margot",
+    "texte": "A little girl looking past you at something we can't see. Renoir painted every single curl."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/courbet-breyer.jpg",
+   "en": {
+    "titre": "Madame Breyer",
+    "texte": "Dark dress, folded hands, a steady look. Courbet painted someone who doesn't need to perform to be seen."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/degas-dihau.jpg",
+   "en": {
+    "titre": "Marie Dihau",
+    "texte": "A plate in front of her, a bag at her side, her face turned away: Degas caught her between two moments. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/rembrandt-femme.jpg",
+   "en": {
+    "titre": "Portrait of a Woman",
+    "texte": "Rembrandt lets her come out of the dark a little at a time: the face first, then the hands, then the gold at her neck."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/hals-verschuur.jpg",
+   "en": {
+    "titre": "Paulus Verschuur",
+    "texte": "Hand on his hip, elbow out, hat on. Hals painted a man who knows exactly how much space he takes up."
+   }
+  }
+ ]
+}

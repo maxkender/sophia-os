@@ -1,0 +1,117 @@
+{
+ "id": "sc-027",
+ "titre": {
+  "en": "5 paintings that will help you take a walk without leaving home"
+ },
+ "legendes": {
+  "en": "save this for a day you can't go outside 🌿\n#art #paintings #landscape #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/aligny-lisiere.jpg": {
+   "musee": "The Met",
+   "id": "438618",
+   "titre": "Edge of a Wood",
+   "artiste": "Théodore Caruelle d'Aligny",
+   "date": "ca. 1850",
+   "url": "https://www.metmuseum.org/art/collection/search/438618"
+  },
+  "images/oeuvres/sruysdael-route.jpg": {
+   "musee": "The Met",
+   "id": "437586",
+   "titre": "A Country Road",
+   "artiste": "Salomon van Ruysdael",
+   "date": "1648",
+   "url": "https://www.metmuseum.org/art/collection/search/437586"
+  },
+  "images/oeuvres/crome-hautbois.jpg": {
+   "musee": "The Met",
+   "id": "436057",
+   "titre": "Hautbois Common, Norfolk",
+   "artiste": "John Crome",
+   "date": "probably ca. 1810",
+   "url": "https://www.metmuseum.org/art/collection/search/436057"
+  },
+  "images/oeuvres/nasmyth-penshurst.jpg": {
+   "musee": "The Met",
+   "id": "437179",
+   "titre": "Near Penshurst, Kent",
+   "artiste": "Patrick Nasmyth",
+   "date": "1828",
+   "url": "https://www.metmuseum.org/art/collection/search/437179"
+  },
+  "images/oeuvres/daubigny-pommiers.jpg": {
+   "musee": "The Met",
+   "id": "436085",
+   "titre": "Apple Blossoms",
+   "artiste": "Charles-François Daubigny",
+   "date": "1873",
+   "url": "https://www.metmuseum.org/art/collection/search/436085"
+  },
+  "images/oeuvres/fearnley-gudvangen.jpg": {
+   "musee": "The Met",
+   "id": "839044",
+   "titre": "Gudvangen",
+   "artiste": "Thomas Fearnley",
+   "date": "1839",
+   "url": "https://www.metmuseum.org/art/collection/search/839044"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « 5 … that will help you … » au format de @scilla2047 : se promener sans bouger, des chemins peints. Couverture : Théodore Caruelle d'Aligny, Edge of a Wood (ca. 1850, Met 438618 ; bords rognés). Faits : A Country Road (Salomon van Ruysdael, 1648, Met 437586), un chariot et du bétail sur la route ; Hautbois Common, Norfolk (John Crome, probablement ca. 1810, Met 436057) ; Near Penshurst, Kent (Patrick Nasmyth, 1828, Met 437179) ; Apple Blossoms (Daubigny, 1873, Met 436085) ; Gudvangen (Thomas Fearnley, 1839, Met 839044), un fjord de Norvège et ses cascades. Slide Artura (4) : Nasmyth avec le logo ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/aligny-lisiere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "5 paintings that will help you {take a walk} without leaving home"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/sruysdael-route.jpg",
+   "en": {
+    "titre": "A Country Road",
+    "texte": "A cart, a few cows, a road that bends out of sight. Salomon van Ruysdael gave the sky most of the canvas and left the road for you."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/crome-hautbois.jpg",
+   "en": {
+    "titre": "Hautbois Common",
+    "texte": "A line of trees, a flat English common, clouds moving in. Crome painted the kind of walk you take without a destination."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/nasmyth-penshurst.jpg",
+   "en": {
+    "titre": "Near Penshurst",
+    "texte": "Follow the path past the big trees and see where it takes you. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/daubigny-pommiers.jpg",
+   "en": {
+    "titre": "Apple Blossoms",
+    "texte": "An orchard in spring, white blossoms everywhere. Daubigny painted it so loosely you can almost smell it."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/fearnley-gudvangen.jpg",
+   "en": {
+    "titre": "Gudvangen",
+    "texte": "Steep cliffs and thin waterfalls in a Norwegian valley. Fearnley painted it in 1839, and it still feels like the end of a long hike."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

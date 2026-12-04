@@ -1,0 +1,101 @@
+{
+ "id": "sc-028",
+ "titre": {
+  "en": "How the weather you notice in a painting reveals your mood today"
+ },
+ "legendes": {
+  "en": "what did you see first? ☁️\n#art #paintings #weather #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "void",
+  "url": "https://www.tiktok.com/music/void-7703647475550178078"
+ },
+ "oeuvres": {
+  "images/oeuvres/gauguin-ferme.jpg": {
+   "musee": "The Met",
+   "id": "436448",
+   "titre": "A Farm in Brittany",
+   "artiste": "Paul Gauguin",
+   "date": "ca. 1894",
+   "url": "https://www.metmuseum.org/art/collection/search/436448"
+  },
+  "images/oeuvres/thaulow-picquigny.jpg": {
+   "musee": "The Met",
+   "id": "852668",
+   "titre": "Picquigny",
+   "artiste": "Frits Thaulow",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/852668"
+  },
+  "images/oeuvres/courbet-barque.jpg": {
+   "musee": "The Met",
+   "id": "436012",
+   "titre": "The Fishing Boat",
+   "artiste": "Gustave Courbet",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/436012"
+  },
+  "images/oeuvres/degas-saint-valery.jpg": {
+   "musee": "The Met",
+   "id": "459098",
+   "titre": "View of Saint-Valéry-sur-Somme",
+   "artiste": "Edgar Degas",
+   "date": "1896–98",
+   "url": "https://www.metmuseum.org/art/collection/search/459098"
+  },
+  "images/oeuvres/boudin-village.jpg": {
+   "musee": "The Met",
+   "id": "435751",
+   "titre": "Village by a River",
+   "artiste": "Eugène Boudin",
+   "date": "probably 1867",
+   "url": "https://www.metmuseum.org/art/collection/search/435751"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « How your … reveal … » au format de @scilla2047 : le temps qu'il fait dans un tableau, un jeu sur l'humeur, jamais un diagnostic. Couverture : Gauguin, A Farm in Brittany (ca. 1894, Met 436448). Faits : Picquigny (Frits Thaulow, 1899, Met 852668), une rivière calme ; The Fishing Boat (Courbet, 1865, Met 436012), une barque échouée ; View of Saint-Valéry-sur-Somme (Degas, 1896–98, Met 459098) ; Village by a River (Boudin, probablement 1867, Met 435751). Slide Artura (4) : Degas avec le logo ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/gauguin-ferme.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "How the weather you notice in a painting reveals {your mood today}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/thaulow-picquigny.jpg",
+   "en": {
+    "titre": "If you see still water",
+    "texte": "You need things to slow down. Thaulow painted a quiet river where every ripple catches the light."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/courbet-barque.jpg",
+   "en": {
+    "titre": "If you see the wind",
+    "texte": "You've got energy to spend. Courbet painted a boat pulled up on the sand, with the sea still rough behind it."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/degas-saint-valery.jpg",
+   "en": {
+    "titre": "If you see the warmth",
+    "texte": "You want to stay a while. Degas painted a small town in soft orange light, roofs piled on roofs. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/boudin-village.jpg",
+   "en": {
+    "titre": "If you see the clouds",
+    "texte": "You're thinking. Boudin gave the sky most of the canvas and kept the village small and still beneath it."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

@@ -60,6 +60,8 @@ export interface ImageBanque {
   url: string;
   caption: string | null;
   score: number;
+  /** 0953 : l'image est dans la banque du label ; sinon elle vient du reste de la banque. */
+  du_label?: boolean;
 }
 
 /** Où en est un contenu : ce qu'il lui manque pour être validé. */

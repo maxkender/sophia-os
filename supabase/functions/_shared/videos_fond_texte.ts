@@ -16,7 +16,6 @@ import {
   cheminFond,
   cheminFourniValide,
   cheminSource,
-  classerParDescription,
   CONSIGNE_EXTRACTION_VIDEO,
   corpsCompose,
   dureePlanMs,
@@ -245,12 +244,14 @@ export interface ImageBanque {
   url: string;
   caption: string | null;
   score: number;
+  /** L'image est dans la banque du label (sinon : ailleurs dans la banque). */
+  du_label: boolean;
 }
 
 /**
- * Les images de la banque d'un label dont la description contient les termes
- * cherchés, les plus proches d'abord. Seulement des images décrites et sans
- * texte restant.
+ * Les images de la banque dont la description contient les termes cherchés :
+ * celles du label d'abord, puis les plus proches, au hasard à égalité (0953).
+ * Seulement des images nettoyées, décrites et sans texte restant.
  */
 export async function chercherImagesBanque(
   supabase: Supabase,
@@ -258,22 +259,23 @@ export async function chercherImagesBanque(
 ): Promise<ImageBanque[]> {
   const termes = termesRecherche(opts.requete);
   if (termes.length === 0) throw new Error("Recherche vide : donne au moins un mot de 3 lettres");
-  const { data, error } = await supabase
-    .from("media_labels")
-    .select("media_id, media_library!inner(id, url, caption, texte_restant)")
-    .eq("label_id", opts.labelId)
-    .not("media_library.caption", "is", null)
-    .not("media_library.texte_restant", "is", true)
-    .or(termes.slice(0, 12).map((t) => `caption.ilike.*${t}*`).join(","), { referencedTable: "media_library" })
-    .limit(800);
+  // 0953 : toute la banque (images propres, légendées, sans texte), celles du
+  // label d'abord. Un label vidéo neuf n'a encore aucune image à lui.
+  const { data, error } = await supabase.rpc("videos_chercher_images", {
+    p_label: opts.labelId,
+    p_termes: termes.slice(0, 12),
+    p_limite: Math.min(Math.max(opts.limite ?? 60, 1), 200),
+  });
   if (error) throw error;
-  const images = (data ?? []).map((l) => {
-    const m = (Array.isArray(l.media_library) ? l.media_library[0] : l.media_library) as
-      | { id: string; url: string; caption: string | null }
-      | undefined;
-    return { media_id: String(m?.id ?? l.media_id), url: String(m?.url ?? ""), caption: m?.caption ?? null };
-  }).filter((i) => i.url);
-  return classerParDescription(images, termes).slice(0, Math.min(Math.max(opts.limite ?? 60, 1), 200));
+  return ((data ?? []) as Array<{ media_id: string; url: string; caption: string | null; score: number; du_label: boolean }>)
+    .filter((i) => i.url)
+    .map((i) => ({
+      media_id: String(i.media_id),
+      url: String(i.url),
+      caption: i.caption ?? null,
+      score: Number(i.score) || 0,
+      du_label: Boolean(i.du_label),
+    }));
 }
 
 /** Les URLs des images choisies, dans l'ordre donné. */

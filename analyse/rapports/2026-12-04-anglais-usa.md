@@ -224,3 +224,41 @@ Les autres pays à forte valeur par vue sont FR (21,4 €), IL (20,9 €), DE (1
 - **P14** (comptes inactifs toujours servis) : toujours ouverte, 9 comptes anglais concernés le 04/12.
 - **P7** (ouvrir les langues qui rendent des essais) : l'anglais fait 1,37 essai pour 10 k vues aux États-Unis, mais avec la plus petite portée par compte. Voir P44.
 - Nouvelles pistes P44 à P48 ajoutées dans `SUIVI.md`.
+
+## Complément : y a-t-il une fatigue des contenus repris tels quels de l'anglais ?
+
+Question posée le 04/12. Données : posts Sophia mûrs sur 60 jours, hors rappels. r = vues ÷ médiane du compte. Une « percée », c'est r ≥ 3.
+
+**Sur les comptes anglais, par origine du contenu** (1 894 posts)
+
+| Origine | Part des posts | r médian | Percée | % ≥ 10 k |
+| --- | --- | --- | --- | --- |
+| Repris d'une source anglaise | 51 % | 1,00 | 13,9 % | 2,3 % |
+| Originaux des podz | 31 % | 0,99 | 13,0 % | 4,2 % |
+| Traduits du français | 16 % | 1,04 | **19,3 %** | 4,0 % |
+
+**À contenu égal** (582 contenus de source anglaise passés à la fois sur un compte anglais et en traduction), selon les vues de la source TikTok :
+
+| Vues de la source | Posts en anglais | r en anglais | Percée en anglais | r traduit | Percée traduit |
+| --- | --- | --- | --- | --- | --- |
+| < 100 k | 545 | 1,00 | **11,0 %** | 1,21 | 25,3 % |
+| 100-500 k | 170 | 1,03 | 16,5 % | 1,35 | 30,6 % |
+| 0,5-2 M | 81 | 1,04 | 24,7 % | 1,31 | 33,9 % |
+| ≥ 2 M | 28 | 1,09 | 32,1 % | 1,42 | 35,4 % |
+
+Pour comparaison, un contenu de source française posté en français ne perd rien : il fait 1,10 fois sa version traduite (167 contenus).
+
+**Lecture**
+- **En médiane, pas de fatigue** : r de 1,00 contre 1,04 à 1,09. Un post repris fait la normale de son compte.
+- **En percée, un vrai handicap.** Le même contenu perce deux fois moins souvent en anglais qu'en traduction (11 % contre 25 % pour les petites sources). C'est donc là que l'anglais perd ses viraux.
+- **Ce n'est probablement pas « le public l'a déjà vu ».** L'écart se resserre quand la source est très vue (32 % contre 35 % au-delà de 2 M). Une fatigue de déjà-vu frapperait au contraire le plus fort les sources les plus vues.
+- **Plus probable :** en anglais, une petite source est un slideshow banal sur un marché saturé de ce format, alors qu'en traduction le même contenu est neuf.
+- **Autre piste, non mesurée :** TikTok reconnaît peut-être une copie quasi identique (mêmes images, même texte), ce qu'une traduction évite.
+
+**À améliorer**
+- Sur les comptes anglais, ne plus servir de reprises de sources anglaises à moins de 500 k vues. Elles font 57 % des posts anglais de source anglaise et percent à 11 %. Servir à la place des sources ≥ 500 k (25-32 %) et des contenus traduits du français (19 %).
+  - Qui : moteur (pertinence par langue).
+  - Gain attendu : environ +6 points de percée sur la moitié des posts anglais.
+- Tester des reprises anglaises « rhabillées » (nouvelles images, texte réécrit) contre des copies telles quelles, 10 comptes contre 10, pour trancher entre marché saturé et détection de copie.
+  - Qui : podz, moteur.
+- Comment on saura : la requête de ce complément (percée selon les vues de la source), relancée dans 3 semaines.

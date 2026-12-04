@@ -1,0 +1,463 @@
+{
+ "id": "th-017",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who never stop learning)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who never stop learning",
+  "sr": "5 neobičnih navika ljudi koji nikad ne prestaju da uče",
+  "hu": "azok 5 különös szokása, akik sosem hagyják abba a tanulást",
+  "it": "5 abitudini di nicchia di chi non smette mai di imparare",
+  "ro": "5 obiceiuri de nișă ale celor care nu se opresc din învățat",
+  "de": "5 ungewöhnliche Gewohnheiten ewig Lernender",
+  "tr": "öğrenmeyi hiç bırakmayanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kas nekad nebeidz mācīties",
+  "pt-BR": "5 hábitos de nicho de quem nunca para de aprender",
+  "sk": "5 netypických zvykov ľudí, ktorí sa nikdy neprestanú učiť",
+  "cs": "5 netypických zvyků lidí, kteří se nikdy nepřestanou učit",
+  "hr": "5 neobičnih navika ljudi koji nikad ne prestaju učiti",
+  "lt": "5 neįprasti žmonių, kurie niekada nenustoja mokytis, įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy nigdy nie przestają się uczyć"
+ },
+ "legendes": {
+  "en": "#learning #studytips #brainreset #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (4/12) dans sa famille prouvée « 5 niche habits of … », variante neuve « people who never stop learning ». Habitudes à nous, sans chiffre ni étude cités. Artura en dernière habitude (« art they never studied »). 14 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/oeuvres/clair-de-lune.jpg": {
+   "musee": "The Met",
+   "id": "441933",
+   "titre": "Moonlight, Strandgade 30",
+   "artiste": "Vilhelm Hammershøi",
+   "date": "1900–1906",
+   "url": "https://www.metmuseum.org/art/collection/search/441933"
+  },
+  "images/oeuvres/parade-cirque.jpg": {
+   "musee": "The Met",
+   "id": "437654",
+   "titre": "Circus Sideshow (Parade de cirque)",
+   "artiste": "Georges Seurat",
+   "date": "1887–88",
+   "url": "https://www.metmuseum.org/art/collection/search/437654"
+  },
+  "images/oeuvres/lettre-amour.jpg": {
+   "musee": "The Met",
+   "id": "436322",
+   "titre": "The Love Letter",
+   "artiste": "Jean Honoré Fragonard",
+   "date": "early 1770s",
+   "url": "https://www.metmuseum.org/art/collection/search/436322"
+  },
+  "images/oeuvres/champ-cypres.jpg": {
+   "musee": "The Met",
+   "id": "436535",
+   "titre": "Wheat Field with Cypresses",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436535"
+  },
+  "images/oeuvres/promayet-courbet.jpg": {
+   "musee": "The Met",
+   "id": "436008",
+   "titre": "Alphonse Promayet (1822–1872)",
+   "artiste": "Gustave Courbet",
+   "date": "1851",
+   "url": "https://www.metmuseum.org/art/collection/search/436008"
+  },
+  "images/oeuvres/femme-luth.jpg": {
+   "musee": "The Met",
+   "id": "437880",
+   "titre": "Young Woman with a Lute",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1662–63",
+   "url": "https://www.metmuseum.org/art/collection/search/437880"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/clair-de-lune.jpg",
+   "en": {
+    "titre": "5 niche habits of people\nwho never stop learning",
+    "legende": "(steal them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika ljudi\nkoji nikad ne prestaju da uče",
+    "legende": "(ukradi ih)"
+   },
+   "hu": {
+    "titre": "azok 5 különös szokása,\nakik sosem hagyják abba a tanulást",
+    "legende": "(lopd el őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia di chi\nnon smette mai di imparare",
+    "legende": "(rubale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă ale celor\ncare nu se opresc din învățat",
+    "legende": "(fură-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\newig Lernender",
+    "legende": "(klau sie)"
+   },
+   "tr": {
+    "titre": "öğrenmeyi hiç bırakmayanların\n5 niş alışkanlığı",
+    "legende": "(çal bunları)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi cilvēkiem,\nkas nekad nebeidz mācīties",
+    "legende": "(nozodz tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho de quem\nnunca para de aprender",
+    "legende": "(roube)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov ľudí,\nktorí sa nikdy neprestanú učiť",
+    "legende": "(ukradni ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků lidí,\nkteří se nikdy nepřestanou učit",
+    "legende": "(ukradni je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika ljudi\nkoji nikad ne prestaju učiti",
+    "legende": "(ukradi ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti žmonių, kurie niekada\nnenustoja mokytis, įpročiai",
+    "legende": "(pasivok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków ludzi,\nktórzy nigdy nie przestają się uczyć",
+    "legende": "(ukradnij je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/parade-cirque.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "starting an instrument late",
+    "texte": "they pick up the piano or the guitar at 30, 40 or 60 and play badly in public. being a beginner again is a skill, and most adults let it rust."
+   },
+   "sr": {
+    "titre": "instrument u kasnim godinama",
+    "texte": "sa 30, 40 ili 60 godina uzmu klavir ili gitaru i loše sviraju pred drugima. biti ponovo početnik je veština, a većina odraslih je pusti da zarđa."
+   },
+   "hu": {
+    "titre": "hangszer későn",
+    "texte": "30, 40 vagy 60 évesen kezdenek zongorázni vagy gitározni, és mások előtt is rosszul játszanak. újra kezdőnek lenni képesség, és a legtöbb felnőtt hagyja berozsdásodni."
+   },
+   "it": {
+    "titre": "iniziare uno strumento tardi",
+    "texte": "prendono in mano il pianoforte o la chitarra a 30, 40 o 60 anni e suonano male davanti agli altri. tornare principianti è un'abilità, e quasi tutti gli adulti la lasciano arrugginire."
+   },
+   "ro": {
+    "titre": "un instrument început târziu",
+    "texte": "se apucă de pian sau de chitară la 30, 40 sau 60 de ani și cântă prost în fața altora. să fii din nou începător e o abilitate, iar majoritatea adulților o lasă să ruginească."
+   },
+   "de": {
+    "titre": "spät ein Instrument lernen",
+    "texte": "mit 30, 40 oder 60 fangen sie mit Klavier oder Gitarre an und spielen vor anderen schlecht. wieder Anfänger zu sein ist eine Fähigkeit, und die meisten Erwachsenen lassen sie einrosten."
+   },
+   "tr": {
+    "titre": "geç yaşta bir enstrüman",
+    "texte": "30, 40 ya da 60 yaşında piyanoya veya gitara başlar, başkalarının önünde kötü çalarlar. yeniden acemi olmak bir beceridir ve çoğu yetişkin onu paslandırır."
+   },
+   "lv": {
+    "titre": "instruments vēlu",
+    "texte": "30, 40 vai 60 gadu vecumā viņi sāk spēlēt klavieres vai ģitāru un citu priekšā spēlē slikti. atkal būt iesācējam ir prasme, un lielākā daļa pieaugušo ļauj tai sarūsēt."
+   },
+   "pt-BR": {
+    "titre": "começar um instrumento tarde",
+    "texte": "eles começam piano ou violão aos 30, 40 ou 60 e tocam mal na frente dos outros. ser iniciante de novo é uma habilidade, e a maioria dos adultos deixa ela enferrujar."
+   },
+   "sk": {
+    "titre": "nástroj v neskorom veku",
+    "texte": "v tridsiatke, štyridsiatke či šesťdesiatke začnú s klavírom alebo gitarou a pred inými hrajú zle. byť znova začiatočníkom je zručnosť a väčšina dospelých ju nechá zhrdzavieť."
+   },
+   "cs": {
+    "titre": "nástroj v pozdějším věku",
+    "texte": "ve třiceti, čtyřiceti nebo šedesáti začnou s klavírem nebo kytarou a před ostatními hrají špatně. být znovu začátečníkem je dovednost a většina dospělých ji nechá zrezivět."
+   },
+   "hr": {
+    "titre": "instrument u kasnijim godinama",
+    "texte": "s 30, 40 ili 60 godina uzmu klavir ili gitaru i loše sviraju pred drugima. biti ponovno početnik je vještina, a većina odraslih pusti da zahrđa."
+   },
+   "lt": {
+    "titre": "instrumentas vėlai",
+    "texte": "būdami 30, 40 ar 60 metų jie pradeda groti pianinu ar gitara ir prie kitų groja prastai. vėl būti pradedančiuoju yra įgūdis, o dauguma suaugusiųjų leidžia jam surūdyti."
+   },
+   "pl": {
+    "titre": "instrument w późnym wieku",
+    "texte": "w wieku 30, 40 czy 60 lat zaczynają grać na pianinie albo gitarze i grają słabo przy innych. bycie znowu początkującym to umiejętność, a większość dorosłych pozwala jej zardzewieć."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/lettre-amour.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the weekly look back",
+    "texte": "every sunday they spend twenty minutes on the week: what they learned, what went wrong, what to try next. without it, weeks blur together."
+   },
+   "sr": {
+    "titre": "nedeljni osvrt",
+    "texte": "svake nedelje posvete dvadeset minuta protekloj sedmici: šta su naučili, šta je pošlo po zlu, šta da probaju sledeće. bez toga se nedelje stope u jednu."
+   },
+   "hu": {
+    "titre": "heti visszatekintés",
+    "texte": "minden vasárnap húsz percet szánnak a hétre: mit tanultak, mi ment félre, mit próbáljanak ki legközelebb. enélkül a hetek összefolynak."
+   },
+   "it": {
+    "titre": "lo sguardo indietro sulla settimana",
+    "texte": "ogni domenica dedicano venti minuti alla settimana: cosa hanno imparato, cosa è andato storto, cosa provare dopo. senza, le settimane si confondono."
+   },
+   "ro": {
+    "titre": "privirea înapoi la săptămână",
+    "texte": "în fiecare duminică petrec douăzeci de minute cu săptămâna: ce au învățat, ce a mers prost, ce să încerce data viitoare. fără asta, săptămânile se amestecă."
+   },
+   "de": {
+    "titre": "der Wochenrückblick",
+    "texte": "jeden Sonntag nehmen sie sich zwanzig Minuten für die Woche: was sie gelernt haben, was schiefging, was sie als Nächstes probieren. ohne das verschwimmen die Wochen."
+   },
+   "tr": {
+    "titre": "haftaya geri bakış",
+    "texte": "her pazar yirmi dakikayı geçen haftaya ayırırlar: ne öğrendiler, ne ters gitti, sırada ne denenecek. bu olmadan haftalar birbirine karışır."
+   },
+   "lv": {
+    "titre": "nedēļas atskats",
+    "texte": "katru svētdienu viņi veltī divdesmit minūtes nedēļai: ko iemācījās, kas nogāja greizi, ko pamēģināt nākamreiz. bez tā nedēļas saplūst kopā."
+   },
+   "pt-BR": {
+    "titre": "olhar a semana para trás",
+    "texte": "todo domingo eles passam vinte minutos revendo a semana: o que aprenderam, o que deu errado, o que tentar depois. sem isso, as semanas viram um borrão."
+   },
+   "sk": {
+    "titre": "týždenný pohľad späť",
+    "texte": "každú nedeľu venujú týždňu dvadsať minút: čo sa naučili, čo sa pokazilo, čo skúsiť nabudúce. bez toho týždne splývajú."
+   },
+   "cs": {
+    "titre": "týdenní ohlédnutí",
+    "texte": "každou neděli věnují týdnu dvacet minut: co se naučili, co se pokazilo, co zkusit příště. bez toho týdny splývají."
+   },
+   "hr": {
+    "titre": "tjedni osvrt",
+    "texte": "svake nedjelje posvete dvadeset minuta tjednu: što su naučili, što je pošlo po zlu, što probati sljedeće. bez toga se tjedni stope u jedan."
+   },
+   "lt": {
+    "titre": "savaitės apžvalga",
+    "texte": "kiekvieną sekmadienį jie skiria dvidešimt minučių savaitei: ko išmoko, kas nepavyko, ką išbandyti kitą kartą. be to savaitės susilieja."
+   },
+   "pl": {
+    "titre": "tygodniowe podsumowanie",
+    "texte": "w każdą niedzielę poświęcają dwadzieścia minut na tydzień: czego się nauczyli, co poszło nie tak, co spróbować dalej. bez tego tygodnie zlewają się w jedno."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/champ-cypres.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "asking the youngest person",
+    "texte": "when something new comes out, they ask the youngest person they know to show them. they learn fast, and nobody stays the expert forever."
+   },
+   "sr": {
+    "titre": "pitanje najmlađoj osobi",
+    "texte": "kad se pojavi nešto novo, zamole najmlađu osobu koju poznaju da im pokaže. brzo nauče, a niko ne ostaje stručnjak zauvek."
+   },
+   "hu": {
+    "titre": "megkérdezni a legifjabbat",
+    "texte": "ha valami új jelenik meg, megkérik a legifjabb ismerősüket, hogy mutassa meg. gyorsan tanulnak, és senki sem marad örökké szakértő."
+   },
+   "it": {
+    "titre": "chiedere al più giovane",
+    "texte": "quando esce qualcosa di nuovo, chiedono alla persona più giovane che conoscono di mostrarglielo. imparano in fretta, e nessuno resta esperto per sempre."
+   },
+   "ro": {
+    "titre": "să-l întrebi pe cel mai tânăr",
+    "texte": "când apare ceva nou, îl roagă pe cel mai tânăr om pe care îl cunosc să le arate. învață repede, iar nimeni nu rămâne expert pentru totdeauna."
+   },
+   "de": {
+    "titre": "den Jüngsten fragen",
+    "texte": "wenn etwas Neues herauskommt, bitten sie den jüngsten Menschen, den sie kennen, es ihnen zu zeigen. sie lernen schnell, und niemand bleibt für immer Experte."
+   },
+   "tr": {
+    "titre": "en gence sormak",
+    "texte": "yeni bir şey çıktığında tanıdıkları en genç kişiden göstermesini isterler. hızlı öğrenirler ve kimse sonsuza kadar uzman kalmaz."
+   },
+   "lv": {
+    "titre": "pajautāt jaunākajam",
+    "texte": "kad iznāk kaut kas jauns, viņi palūdz jaunāko pazīstamo cilvēku to parādīt. viņi mācās ātri, un neviens nepaliek eksperts mūžīgi."
+   },
+   "pt-BR": {
+    "titre": "perguntar para o mais novo",
+    "texte": "quando sai algo novo, eles pedem para a pessoa mais nova que conhecem mostrar. aprendem rápido, e ninguém continua especialista para sempre."
+   },
+   "sk": {
+    "titre": "opýtať sa najmladšieho",
+    "texte": "keď vyjde niečo nové, poprosia najmladšieho človeka, ktorého poznajú, aby im to ukázal. učia sa rýchlo a nikto nezostane expertom navždy."
+   },
+   "cs": {
+    "titre": "zeptat se nejmladšího",
+    "texte": "když vyjde něco nového, poprosí nejmladšího člověka, kterého znají, aby jim to ukázal. učí se rychle a nikdo nezůstane expertem navždy."
+   },
+   "hr": {
+    "titre": "pitanje najmlađoj osobi",
+    "texte": "kad izađe nešto novo, zamole najmlađu osobu koju poznaju da im pokaže. brzo nauče, a nitko ne ostaje stručnjak zauvijek."
+   },
+   "lt": {
+    "titre": "paklausti jauniausio",
+    "texte": "kai pasirodo kažkas nauja, jie paprašo jauniausio pažįstamo žmogaus parodyti. jie mokosi greitai, o niekas nelieka ekspertu amžinai."
+   },
+   "pl": {
+    "titre": "pytanie najmłodszej osoby",
+    "texte": "kiedy pojawia się coś nowego, proszą najmłodszą osobę, jaką znają, żeby im to pokazała. uczą się szybko, a nikt nie jest ekspertem na zawsze."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/promayet-courbet.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "a week of honest hours",
+    "texte": "once a year they write down where every hour of one week really goes. the list is always surprising, and it shows exactly where the time to learn is hiding."
+   },
+   "sr": {
+    "titre": "nedelja iskrenih sati",
+    "texte": "jednom godišnje zapišu gde zaista ode svaki sat jedne nedelje. spisak uvek iznenadi i pokaže tačno gde se krije vreme za učenje."
+   },
+   "hu": {
+    "titre": "egy hét őszinte órái",
+    "texte": "évente egyszer leírják, hová megy valójában egy hét minden órája. a lista mindig meglep, és pontosan megmutatja, hol bújik meg a tanulásra szánható idő."
+   },
+   "it": {
+    "titre": "una settimana di ore oneste",
+    "texte": "una volta all'anno scrivono dove va davvero ogni ora di una settimana. la lista sorprende sempre, e mostra esattamente dove si nasconde il tempo per imparare."
+   },
+   "ro": {
+    "titre": "o săptămână de ore sincere",
+    "texte": "o dată pe an notează unde se duce de fapt fiecare oră dintr-o săptămână. lista surprinde mereu și arată exact unde se ascunde timpul pentru învățat."
+   },
+   "de": {
+    "titre": "eine Woche ehrlicher Stunden",
+    "texte": "einmal im Jahr schreiben sie auf, wohin jede Stunde einer Woche wirklich geht. die Liste überrascht jedes Mal und zeigt genau, wo sich die Zeit zum Lernen versteckt."
+   },
+   "tr": {
+    "titre": "dürüst saatlerle bir hafta",
+    "texte": "yılda bir kez, bir haftanın her saatinin gerçekte nereye gittiğini yazarlar. liste her seferinde şaşırtır ve öğrenmeye ayrılacak zamanın tam olarak nerede saklandığını gösterir."
+   },
+   "lv": {
+    "titre": "godīgu stundu nedēļa",
+    "texte": "reizi gadā viņi pieraksta, kur patiesībā aiziet katra vienas nedēļas stunda. saraksts vienmēr pārsteidz un precīzi parāda, kur slēpjas laiks mācībām."
+   },
+   "pt-BR": {
+    "titre": "uma semana de horas honestas",
+    "texte": "uma vez por ano eles anotam para onde vai de verdade cada hora de uma semana. a lista sempre surpreende e mostra exatamente onde está escondido o tempo para aprender."
+   },
+   "sk": {
+    "titre": "týždeň úprimných hodín",
+    "texte": "raz za rok si zapíšu, kam naozaj ide každá hodina jedného týždňa. zoznam vždy prekvapí a ukáže presne, kde sa skrýva čas na učenie."
+   },
+   "cs": {
+    "titre": "týden upřímných hodin",
+    "texte": "jednou za rok si zapíšou, kam opravdu jde každá hodina jednoho týdne. seznam vždycky překvapí a ukáže přesně, kde se schovává čas na učení."
+   },
+   "hr": {
+    "titre": "tjedan iskrenih sati",
+    "texte": "jednom godišnje zapišu kamo zaista ode svaki sat jednog tjedna. popis uvijek iznenadi i pokaže točno gdje se skriva vrijeme za učenje."
+   },
+   "lt": {
+    "titre": "savaitė sąžiningų valandų",
+    "texte": "kartą per metus jie užsirašo, kur iš tikrųjų nueina kiekviena vienos savaitės valanda. sąrašas visada nustebina ir tiksliai parodo, kur slepiasi laikas mokytis."
+   },
+   "pl": {
+    "titre": "tydzień szczerych godzin",
+    "texte": "raz w roku zapisują, gdzie naprawdę idzie każda godzina jednego tygodnia. lista zawsze zaskakuje i pokazuje dokładnie, gdzie chowa się czas na naukę."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/femme-luth.jpg",
+   "en": {
+    "titre": "art they never studied",
+    "texte": "art history wasn't part of their school years, so they started late: one painting and its story every morning. it's never too late to learn how to look."
+   },
+   "sr": {
+    "titre": "umetnost koju nikad nisu učili",
+    "texte": "istorija umetnosti nije bila deo njihovog školovanja, pa su počeli kasno: jedna slika i njena priča svakog jutra. nikad nije kasno da naučiš da gledaš."
+   },
+   "hu": {
+    "titre": "a művészet, amit sosem tanultak",
+    "texte": "a művészettörténet kimaradt az iskolából, ezért később kezdték: minden reggel egy festmény és a története. sosem késő megtanulni nézni."
+   },
+   "it": {
+    "titre": "l'arte che non hanno mai studiato",
+    "texte": "la storia dell'arte non faceva parte della loro scuola, così hanno iniziato tardi: un quadro e la sua storia ogni mattina. non è mai troppo tardi per imparare a guardare."
+   },
+   "ro": {
+    "titre": "arta pe care n-au studiat-o",
+    "texte": "istoria artei n-a făcut parte din școala lor, așa că au început târziu: un tablou și povestea lui în fiecare dimineață. nu e niciodată prea târziu să înveți să privești."
+   },
+   "de": {
+    "titre": "Kunst, die sie nie gelernt haben",
+    "texte": "Kunstgeschichte kam in ihrer Schulzeit nicht vor, also haben sie spät angefangen: jeden Morgen ein Gemälde und seine Geschichte. es ist nie zu spät, sehen zu lernen."
+   },
+   "tr": {
+    "titre": "hiç okumadıkları sanat",
+    "texte": "sanat tarihi okul yıllarında yoktu, bu yüzden geç başladılar: her sabah bir tablo ve hikâyesi. bakmayı öğrenmek için asla geç değildir."
+   },
+   "lv": {
+    "titre": "māksla, ko viņi nekad nemācījās",
+    "texte": "mākslas vēsture nebija daļa no viņu skolas gadiem, tāpēc viņi sāka vēlu: katru rītu viena glezna un tās stāsts. nekad nav par vēlu iemācīties skatīties."
+   },
+   "pt-BR": {
+    "titre": "a arte que nunca estudaram",
+    "texte": "história da arte não fez parte da escola deles, então começaram tarde: uma pintura e a sua história toda manhã. nunca é tarde para aprender a olhar."
+   },
+   "sk": {
+    "titre": "umenie, ktoré sa nikdy neučili",
+    "texte": "dejiny umenia neboli súčasťou ich školy, tak začali neskoro: každé ráno jeden obraz a jeho príbeh. nikdy nie je neskoro naučiť sa pozerať."
+   },
+   "cs": {
+    "titre": "umění, které se nikdy neučili",
+    "texte": "dějiny umění nebyly součástí jejich školy, tak začali pozdě: každé ráno jeden obraz a jeho příběh. nikdy není pozdě naučit se dívat."
+   },
+   "hr": {
+    "titre": "umjetnost koju nikad nisu učili",
+    "texte": "povijest umjetnosti nije bila dio njihova školovanja, pa su počeli kasno: jedna slika i njezina priča svako jutro. nikad nije kasno naučiti gledati."
+   },
+   "lt": {
+    "titre": "menas, kurio jie nesimokė",
+    "texte": "meno istorija nebuvo jų mokyklos dalis, todėl jie pradėjo vėlai: kiekvieną rytą vienas paveikslas ir jo istorija. niekada nevėlu išmokti žiūrėti."
+   },
+   "pl": {
+    "titre": "sztuka, której nigdy się nie uczyli",
+    "texte": "historii sztuki nie było w ich szkole, więc zaczęli późno: co rano jeden obraz i jego historia. nigdy nie jest za późno, żeby nauczyć się patrzeć."
+   }
+  }
+ ]
+}

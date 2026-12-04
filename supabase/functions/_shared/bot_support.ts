@@ -276,7 +276,9 @@ export function appliquerGardeFous(
   if (o.source === "slack_salon" && (r.personnel || MONTANT.test(r.reponse)) && o.connu) {
     r.personnel = true;
   } else if (o.source === "slack_salon" && (r.personnel || MONTANT.test(r.reponse))) {
-    r.reponse = `Please use Help on your dashboard: ${o.lienHelp}`;
+    // 04/12 : posteur pas encore relié à son compte Slack : Help, ou son email pour qu'on le relie (sinon le Help qui
+    // renvoie vers Slack et Slack qui renvoie vers le Help tournent en rond).
+    r.reponse = `Please use Help on your dashboard: ${o.lienHelp} (or, if you can't, reply here with the email you signed up with and we'll find you).`;
     if (r.action !== "lien_slack") r.action = null;
   }
   if (!r.reponse || (r.niveau !== "bot" && r.reponse.length < 3)) r.reponse = TEXTE_ON_VERIFIE;

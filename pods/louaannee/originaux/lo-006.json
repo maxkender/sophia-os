@@ -1,0 +1,327 @@
+{
+  "source_id": "lo-006",
+  "compte": "thatgirlvaultco",
+  "source": {
+    "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7672577419013934344",
+    "vues": 652000,
+    "publie_le": "2026-08-11",
+    "accroche": "if you like this, try this"
+  },
+  "type_bleo": "full_test",
+  "titre": "if you like this, try this 🍓 healthy eating edition\n\n#healthyfood #healthyeating #snackideas #healthyswaps #wellness",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7584180604263238402",
+  "inspirations": [],
+  "notes": "« IF YOU LIKE THIS, TRY THIS / Healthy Eating Edition » de @thatgirlvaultco (652 k vues, 11/08, 6 slides, 5 reprises) : sur chaque slide, une envie en haut (« If you like chips… ») et son alternative en bas (« Try veggies and dip »), son texte « Classique » de TikTok sur chaque photo. Images PROPRES sans IA : ses lettres recalées et refaites par retouche par exemples (comme lo-003). Marques : couverture, sa photo du bas (un rayon de jus de marque, un sac de marque) remplacée par la banque de l'OS sur les deux rendus (bol de noix, 70a84f59) ; sa photo du milieu (une femme, son titre jaune et ses émojis) remplacée sur l'image propre seulement (bol de fruits, 2dd9a6f7) ; slide 5 (sa slide 6), sa photo du haut (des pots de glace d'une marque) remplacée sur l'image propre par la banque (un cornet de glace à l'italienne, 757ddacd), ses logos floutés sur la référence. Aucune célébrité. Un texte par slide, l'envie et l'alternative sur deux lignes, en minuscules. Slide 6, la DERNIÈRE : la slide Calyra (slide_app), le bol saumon-quinoa de la banque (5b5c288b) et la vraie capture de Calyra, libellés anglais ; son texte pont sans appli. Full test. Sa slide 2 (burger / burger bowl) n'est pas reprise : la retouche abîmait le bord du pain, et sa photo du bas est déjà dans lo-003. Slide 3 (sa slide 4, chips / crudités) : sa photo du bas (le texte sur des tomates ne se refait pas proprement) remplacée sur l'image propre par la banque (carottes et houmous, 3caf0458), sa référence la garde. Lignes du haut recalées à sa taille (51 px, centrées : `fixe`).",
+  "images": {
+    "images/source/7672577419013934344/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7672577419013934344",
+      "slide": 1
+    },
+    "images/source/7672577419013934344/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7672577419013934344",
+      "slide": 3
+    },
+    "images/source/7672577419013934344/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7672577419013934344",
+      "slide": 4
+    },
+    "images/source/7672577419013934344/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7672577419013934344",
+      "slide": 5
+    },
+    "images/source/7672577419013934344/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7672577419013934344",
+      "slide": 6
+    },
+    "images/banque/bol-fruits-raisin.jpg": {
+      "source": "banque",
+      "banque": "2dd9a6f7-a9cf-4079-a3ed-0b7407d7f424"
+    },
+    "images/banque/bol-noix.jpg": {
+      "source": "banque",
+      "banque": "70a84f59-babb-4e6b-8fdd-f343ab7b0fe2"
+    },
+    "images/banque/glace-blanche.jpg": {
+      "source": "banque",
+      "banque": "757ddacd-caac-44c9-b086-acd5779c9e67"
+    },
+    "images/banque/bol-saumon-quinoa.jpg": {
+      "source": "banque",
+      "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+    },
+    "images/banque/carottes-houmous.jpg": {
+      "source": "banque",
+      "banque": "3caf0458-6baf-4206-a9af-d505d10e76ce"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7672577419013934344/1.jpg",
+      "zones": [
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            640,
+            1080,
+            640
+          ],
+          "src": "images/banque/bol-fruits-raisin.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "photo3",
+          "type": "image",
+          "box": [
+            0,
+            1280,
+            1080,
+            640
+          ],
+          "src": "images/banque/bol-noix.jpg"
+        }
+      ],
+      "texte_overlay": "if you like this, try this\nhealthy eating edition",
+      "legende_banque": "collage of three photos: a wooden tray with apple slices, cucumber, passion fruit and a yogurt bowl with berries and nuts, a white bowl of grapes, mango, blueberries and strawberries, a green bowl of mixed nuts",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-006/1.jpg",
+      "media_id": "f39092a6-59a2-43e0-adb4-f444f5f80542"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7672577419013934344/3.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            216,
+            328,
+            656,
+            96
+          ],
+          "ancien": "If you have a sweet tooth…",
+          "fixe": {
+            "taille": 51.3,
+            "cx": 540
+          }
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            280,
+            1048,
+            520,
+            104
+          ],
+          "ancien": "Try a smoothie bowl"
+        }
+      ],
+      "texte_overlay": "if you have a sweet tooth...\ntry a smoothie bowl",
+      "legende_banque": "a white bowl of sour gummy candy above a smoothie bowl with banana, granola, raspberries, almonds and coconut",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-006/2.jpg",
+      "media_id": "943f9b99-9602-449f-9908-706e874fd8f2"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7672577419013934344/4.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            320,
+            446,
+            450,
+            100
+          ],
+          "ancien": "If you like chips…",
+          "fixe": {
+            "taille": 51.3,
+            "cx": 540
+          }
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            1080,
+            960
+          ],
+          "src": "images/banque/carottes-houmous.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "if you like chips...\ntry veggies and dip",
+      "legende_banque": "a bowl of ridged potato chips above a white bowl of carrot sticks and creamy hummus with black pepper",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-006/3.jpg",
+      "media_id": "322df583-664b-4ba6-93d8-cb12202ec110"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7672577419013934344/5.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            262,
+            606,
+            568,
+            96
+          ],
+          "ancien": "If you like milkshakes…"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            300,
+            1048,
+            490,
+            96
+          ],
+          "ancien": "Try a protein shake"
+        }
+      ],
+      "texte_overlay": "if you like milkshakes...\ntry a protein shake",
+      "legende_banque": "two milkshakes with whipped cream and glass straws in a cafe above a protein shake in a glass jar with a straw on marble",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-006/4.jpg",
+      "media_id": "4cda2197-fe89-4345-8b78-19422c01ef95"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7672577419013934344/6.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            960
+          ],
+          "src": "images/banque/glace-blanche.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "flou",
+          "box": [
+            560,
+            270,
+            440,
+            190
+          ],
+          "doux": 16,
+          "seulement": [
+            "reference"
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "flou",
+          "box": [
+            180,
+            520,
+            440,
+            175
+          ],
+          "doux": 16,
+          "seulement": [
+            "reference"
+          ]
+        },
+        {
+          "id": "m3",
+          "type": "flou",
+          "box": [
+            530,
+            895,
+            480,
+            65
+          ],
+          "doux": 16,
+          "seulement": [
+            "reference"
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            210,
+            1024,
+            664,
+            100
+          ],
+          "ancien": "Try a yogurt bowl with fruit"
+        }
+      ],
+      "texte_overlay": "if you like ice cream...\ntry a yogurt bowl with fruit",
+      "legende_banque": "a hand holding a white soft serve ice cream cone above a cobblestone street above a white bowl of yogurt with strawberries and blueberries",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-006/5.jpg",
+      "media_id": "cb42d9ab-d4b6-43fb-9594-bd7b03d7cfce"
+    },
+    {
+      "position": 6,
+      "image": "images/banque/bol-saumon-quinoa.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: know what's on your plate",
+      "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-006/6.jpg",
+      "media_id": "dd9b33d3-c926-406d-a474-87f272a49abc"
+    }
+  ]
+}

@@ -94,6 +94,8 @@ export type Zone = {
   pieces?: { x: [number, number]; decalage: [number, number] }[];
   /** `tiktok` : l'image PROPRE aussi refaite de la photo décalée (`decalage`), pas par la retouche par exemples (une texture répétée : des quartiers de fruits). */
   copie?: boolean;
+  /** `tiktok` : sa taille et son centre imposés au recalage (une ligne sur une texture qui trompe le calage : ses autres lignes donnent la taille). */
+  fixe?: { taille: number; cx: number };
   /** `tiktok` : pixels de plus autour de ses lettres et de leur ombre (une ombre plus large que celle de TikTok). */
   marge?: number;
   /** `tiktok` : largeur où le nouveau texte peut s’étaler, centré sur le sien (840 par défaut, comme les retours à la ligne de TikTok). */
@@ -725,7 +727,7 @@ export function caler(base: Pixels, z: Zone, ou: string): Calage[] {
     if (c.score < min) throw new Error(`${ou} ${z.id} : « ${ln} » mal recalé sur sa slide (score ${c.score.toFixed(2)}) : vérifie \`ancien\` et la zone`);
     return c;
   };
-  const cal = lignes.map((ln, i) => calerLigne(base, ln, part(i), `${ou} ${z.id}`));
+  const cal = lignes.map((ln, i) => calerLigne(base, ln, part(i), `${ou} ${z.id}`, z.fixe));
   if (cal.length < 2) return [net(cal[0], lignes[0], Number(process.env.CALAGE_MIN ?? 0.3))];
   // TikTok pose un bloc : une taille, des lignes centrées. La ligne la plus nette donne la taille et le centre des autres.
   const ref = net(cal.reduce((a, b) => (b.score > a.score ? b : a)), "", 0.3);

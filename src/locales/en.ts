@@ -6767,7 +6767,7 @@ export const en = {
       voirSource: "See the source",
       source: "Source video (never posted)",
       texte: "Text (source language)",
-      texteAide: "The poster lays it themselves in TikTok. It becomes the family in BLEO: it no longer changes after approval.",
+      texteAide: "The poster lays it themselves in TikTok. It becomes the family in BLEO: it no longer changes after approval. Don't write the app: BLEO weaves Sophia or Artura into the text, language by language, without touching the first block (the hook).",
       texteEnregistrer: "Save the text",
       lectureRatee: "Gemini couldn't read the video ({{erreur}}): type the text.",
       fond: "Background",

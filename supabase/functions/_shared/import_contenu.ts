@@ -9,7 +9,7 @@ import {
 import { octetsDepuisBase64 } from "./base64_octets.ts";
 import { deckLivre, estContenuLivre } from "./pods.ts";
 import { canoniserLangue, LANGUES_CIBLES } from "./langues_cibles.ts";
-import { positionConcurrent, sansConcurrent } from "./concurrents.ts";
+import { MOTIF_CONCURRENT, positionConcurrent, sansConcurrent } from "./concurrents.ts";
 import {
   baseDeTraduction,
   contientFrancaisResiduel,
@@ -80,6 +80,12 @@ import {
   type PlacementSophia,
 } from "./pertinence_apps.ts";
 import { chargerBlocCorrectionsNatives, promptAvecRetoursApplication } from "./corrections_natives.ts";
+import {
+  deckTexteVideo,
+  estContenuVideo,
+  integrerApplicationTexte,
+  refusTexteVideo,
+} from "./placement_texte_video.ts";
 import { regleLocalisationScolaire } from "./localisation_scolaire.ts";
 import { lireParLots, lireTout } from "./lots.ts";
 import { ID_SOPHIA, SLUG_SOPHIA } from "./multi_app.ts";
@@ -2103,6 +2109,44 @@ async function placerSophiaSurDeck(
 }
 
 /**
+ * Vidéo « fond + texte » (0947) : une seule slide, donc pas de slide à
+ * remplacer. Sophia se glisse DANS le texte, l'accroche intacte
+ * (placement_texte_video.ts). Renvoie la raison d'un refus, ou `null` une fois
+ * le deck écrit. Jamais de texte de repli : il écraserait le texte de la vidéo.
+ */
+async function placerSophiaDansTexteVideo(
+  supabase: Supabase,
+  contenu: { id: string; titre?: string | null },
+  contenuLangueId: string,
+  deck: SlideLangue[],
+  langue: string,
+): Promise<string | null> {
+  const texte = (deck[0]?.texte_overlay ?? "").trim();
+  const refus = refusTexteVideo(texte, "Sophia", MOTIF_CONCURRENT);
+  if (refus) return refus;
+  const angle = await chargerAnglePlacement(supabase, contenu.id, ID_SOPHIA);
+  const placement = await integrerApplicationTexte({
+    masterPrompt: await promptAvecRetoursApplication(
+      supabase,
+      (await chargerPrompt(supabase, clePromptPlacement("sophia"))) ?? "",
+      langue,
+      ID_SOPHIA,
+    ),
+    texte,
+    caption: contenu.titre ?? "",
+    langue,
+    application: { slug: SLUG_SOPHIA, nom: "Sophia" },
+    ...(angle ? { angle } : {}),
+  });
+  if (!placement) return "placement dans le texte impossible";
+  const slides = deckTexteVideo(deck, placement.variants[placement.bestIndex]) as SlideLangue[];
+  const { error } = await supabase.from("contenu_langues").update({ slides }).eq("id", contenuLangueId);
+  if (error) return `deck non écrit : ${messageErreur(error)}`;
+  if (angle) await tracerAngleSophia(supabase, { id: contenuLangueId }, angle);
+  return null;
+}
+
+/**
  * Garde l'angle qui a servi au placement Sophia de ce deck
  * (`contenu_langues.angle_placement`, migration 0279), pour comparer plus tard
  * les posts avec et sans angle. Écriture à part, après celle du deck : une
@@ -2273,7 +2317,7 @@ export async function assurerDeckPourLangue(
 
   const { data: contenu } = await supabase
     .from("contenus")
-    .select("id, titre, langue_source, compte_reference_id, structure_slides, pod")
+    .select("id, titre, langue_source, compte_reference_id, structure_slides, pod, creation_mode")
     .eq("id", contenuId)
     .single();
   if (!contenu) throw new Error("Contenu introuvable");
@@ -2378,7 +2422,12 @@ export async function assurerDeckPourLangue(
     await supabase.from("contenu_langues").update({ slides: deck }).eq("id", cl.id);
   }
 
-  if (!deck.some((s) => s.position_sophia)) {
+  if (!deck.some((s) => s.position_sophia) && estContenuVideo(contenu)) {
+    // Vidéo : Sophia va dans le texte. Un refus lève (l'assignation prend un
+    // autre contenu) : la traduction reste écrite, le placement sera retenté.
+    const refus = await placerSophiaDansTexteVideo(supabase, contenu, cl.id, deck, langue);
+    if (refus) throw new Error(`Vidéo ${langue} : Sophia non placée (${refus})`);
+  } else if (!deck.some((s) => s.position_sophia)) {
     const r = await placerSophiaSurDeck(supabase, contenu, cl.id, deck, langue, cibleConcurrent);
     if (r === "retry") {
       const derniere = deck[deck.length - 1];

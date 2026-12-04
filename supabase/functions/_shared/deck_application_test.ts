@@ -141,8 +141,10 @@ function fauxClient(tables: Record<string, Ligne[]>, ecritures: Ecriture[], opts
     return maillon;
   };
 
+  // La traduction lit le bloc des corrections natives (0630) par une RPC : aucun ici.
+  const rpc = () => Promise.resolve({ data: null, error: null });
   // deno-lint-ignore no-explicit-any
-  return { from } as any;
+  return { from, rpc } as any;
 }
 
 /**
@@ -1261,4 +1263,134 @@ Deno.test("positionImageNeutre / refusImageConcurrente : autre slide la plus pro
   );
   assertEquals(imposeeEstConcurrente({}, BASE_OPAL, motifConcurrentApplication("unswipe")), false);
   assertEquals(imposeeEstConcurrente({ positionImposee: 3 }, null, motifConcurrentApplication("unswipe")), true);
+});
+
+// ---------------------------------------------------------------------------
+// Vidéo « fond + texte » (0947) : une seule slide, l'application va DANS le texte.
+// ---------------------------------------------------------------------------
+
+const ARTURA: ApplicationMoteur = {
+  id: "00000000-0000-4000-8000-000000000005",
+  slug: "artura",
+  nom: "Artura",
+  langues: null,
+  actif: true,
+};
+
+const TEXTE_VIDEO_FR = "mon rêve est un peu niche\n\nme lever tôt pour étudier dans une bibliothèque calme";
+const TEXTE_VIDEO_DE = "mein Traum ist ein bisschen nischig\n\nfrüh aufstehen, um in einer ruhigen Bibliothek zu lernen";
+const PLACE_DE =
+  "mein Traum ist ein bisschen nischig\n\nfrüh aufstehen, um in einer ruhigen Bibliothek zu lernen\n\nund abends ein Gemälde in der Artura-App";
+
+function mondeVideo(texte = TEXTE_VIDEO_FR): Record<string, Ligne[]> {
+  return monde({
+    contenus: [{
+      id: "c1",
+      titre: "#study",
+      langue_source: "fr",
+      compte_reference_id: null,
+      structure_slides: [{ position: 1, media_id: null }],
+      creation_mode: "video",
+    }],
+    contenu_langues: [{
+      id: "cl-fr",
+      contenu_id: "c1",
+      langue: "fr",
+      slides: [slide(1, texte)],
+      slides_base: null,
+      hashtags: "#fr1 #fr2 #fr3",
+    }],
+    prompts: [{ cle: "placement_artura", contenu: "Prompt maître Artura." }],
+    label_applications: [{ label_id: "l1", application_id: ARTURA.id }],
+  });
+}
+
+/** Fausse API Gemini pour une vidéo : traduction d'un seul texte, placement dans le texte. */
+async function avecGeminiVideo<T>(fn: () => Promise<T>): Promise<{ resultat: T; prompts: string[] }> {
+  const vraiFetch = globalThis.fetch;
+  const avaitCle = Deno.env.get("GEMINI_API_KEY");
+  const prompts: string[] = [];
+  Deno.env.set("GEMINI_API_KEY", avaitCle ?? "cle-de-test");
+  globalThis.fetch = ((_url: string, init?: RequestInit) => {
+    const prompt: string = JSON.parse(String(init?.body)).contents[0].parts[0].text;
+    prompts.push(prompt);
+    const texte = prompt.includes("UN SEUL TEXTE")
+      ? JSON.stringify({ variants: ["Artura partout", PLACE_DE], best: 1 })
+      : prompt.includes("Traduis chaque slide")
+      ? JSON.stringify({ slides: [{ position: 1, translated: TEXTE_VIDEO_DE }], hashtags: "#lernen #fyp" })
+      : JSON.stringify({ hashtags: "#a #b #c" });
+    return Promise.resolve(
+      new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: texte }] } }] }), { status: 200 }),
+    );
+  }) as typeof fetch;
+  try {
+    return { resultat: await fn(), prompts };
+  } finally {
+    globalThis.fetch = vraiFetch;
+    if (avaitCle === undefined) Deno.env.delete("GEMINI_API_KEY");
+  }
+}
+
+Deno.test("vidéo : traduite dans slides_base, Artura glissée dans le texte, accroche intacte", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = mondeVideo();
+  const { resultat, prompts } = await avecGeminiVideo(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures), "c1", "de", ARTURA)
+  );
+  assertEquals(resultat, {
+    statut: "pret",
+    slides: [slide(1, PLACE_DE, true)],
+    hashtags: "#lernen #fyp",
+    cuit: true,
+  });
+  // Jamais le placement des slideshows (aucune position permise sur une slide).
+  assert(prompts.every((p) => !p.includes("chosen_position")));
+  assert(prompts.some((p) => p.includes("UN SEUL TEXTE") && p.includes("Prompt maître Artura.")));
+  aucuneEcritureDeSlides(ecritures);
+  const ligneDe = tables.contenu_langues.find((l) => l.langue === "de");
+  assertEquals(ligneDe?.slides_base, [slide(1, TEXTE_VIDEO_DE)]);
+  const cache = tables.contenu_langue_decks[0];
+  assertEquals(cache.statut, "pret");
+  assertEquals((cache.placement as { mode: string }).mode, "texte_video");
+});
+
+Deno.test("vidéo : un texte qui cite Sophia n'est pas servi à Artura, sans payer le modèle", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = mondeVideo(`${TEXTE_VIDEO_FR}\n\navec l'appli Sophia`);
+  const { resultat, prompts } = await avecGeminiVideo(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures), "c1", "de", ARTURA)
+  );
+  assertEquals(resultat, { statut: "ineligible", raison: "le texte cite Sophia", cuit: true });
+  assertEquals(prompts.length, 0);
+  aucuneEcritureDeSlides(ecritures);
+});
+
+Deno.test("vidéo en cache : hashtags tirés de la base de la langue (la seule slide porte la pub)", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = mondeVideo();
+  tables.contenu_langues.push({
+    id: "cl-de",
+    contenu_id: "c1",
+    langue: "de",
+    slides: [],
+    slides_base: [slide(1, TEXTE_VIDEO_DE)],
+    hashtags: null,
+  });
+  tables.contenu_langue_decks.push({
+    contenu_langue_id: "cl-de",
+    variante: "artura",
+    statut: "pret",
+    slides: [slide(1, PLACE_DE, true)],
+    updated_at: new Date().toISOString(),
+  });
+  const { resultat, prompts } = await avecGeminiVideo(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures), "c1", "de", ARTURA)
+  );
+  assertEquals(resultat, { statut: "pret", slides: [slide(1, PLACE_DE, true)], hashtags: "#a #b #c" });
+  assertEquals(prompts.length, 1);
+  assertStringIncludes(prompts[0], "Bibliothek");
+  assert(!prompts[0].includes("Artura"));
 });

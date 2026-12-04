@@ -47,6 +47,12 @@ import { integrerApplication, MOT_SOPHIA } from "./placement_application.ts";
 import { promptAvecRetoursApplication } from "./corrections_natives.ts";
 import { deckLivreApplication, estContenuLivre } from "./pods.ts";
 import { chargerPrompt, messageErreur } from "./supabase.ts";
+import {
+  deckTexteVideo,
+  estContenuVideo,
+  integrerApplicationTexte,
+  refusTexteVideo,
+} from "./placement_texte_video.ts";
 
 /**
  * `cuit` : vrai quand ce résultat vient d'une cuisson (traduction / placement
@@ -456,20 +462,144 @@ async function hashtagsDe(
   return tags || null;
 }
 
+type ContenuACuire = {
+  id: string;
+  titre: string | null;
+  langue_source: string | null;
+  compte_reference_id: string | null;
+  structure_slides?: VisuelStructure[] | null;
+  creation_mode?: string | null;
+};
+
+/** Le texte d'un deck d'une seule slide (vidéo « fond + texte »). */
+const texteUnique = (deck: readonly SlideLangue[]) => (deck[0]?.texte_overlay ?? "").trim();
+
+/**
+ * Hashtags d'un deck en cache : depuis ses slides sans pub. Une vidéo n'a
+ * qu'une slide, marquée pub : on prend alors la base de la langue.
+ */
+function baseHashtags(slides: readonly SlideLangue[], ligne: LigneCible): SlideLangue[] {
+  const sansPub = slides.filter((s) => !s.position_sophia);
+  if (sansPub.length > 0) return sansPub;
+  return [...((ligne.slides_base ?? []) as SlideLangue[])];
+}
+
+/**
+ * Vidéo « fond + texte » (0947) : une seule slide, l'application se glisse
+ * DANS le texte, l'accroche intacte (placement_texte_video.ts). Même base
+ * source, même traduction (`slides_base` de la langue), même prompt maître et
+ * même angle que les slideshows ; seuls la consigne de sortie et les filtres
+ * changent. Jamais de texte de repli.
+ */
+async function cuireVideo(
+  supabase: Supabase,
+  contenu: ContenuACuire,
+  ligne: LigneCible,
+  langue: string,
+  app: ApplicationMoteur,
+  opts: OptionsDeckApplication,
+): Promise<Cuisson> {
+  const langueSource = contenu.langue_source ?? "fr";
+  const { data: clSource, error: errSource } = await supabase
+    .from("contenu_langues")
+    .select("id, slides, slides_base")
+    .eq("contenu_id", contenu.id)
+    .eq("langue", langueSource)
+    .maybeSingle();
+  if (errSource) throw new Error(`contenu_langues ${langueSource} : ${messageErreur(errSource)}`);
+  const ligneSource = (clSource ?? null) as LigneLangue | null;
+  if (!ligneSource) return { statut: "echec", raison: `ligne langue source ${langueSource} absente` };
+  await assurerSlidesBase(supabase, ligneSource);
+  const base = baseDeTraduction(ligneSource) as SlideLangue[];
+  if (!aDuTexte(base)) return { statut: "echec", raison: "base source sans texte" };
+  const motif = motifConcurrentApplication(app.slug);
+  const refusSource = refusTexteVideo(texteUnique(base), app.nom, motif);
+  if (refusSource) return { statut: "ineligible", raison: refusSource };
+
+  const cle = clePromptPlacement(app.slug);
+  const masterPrompt = ((await chargerPrompt(supabase, cle)) ?? "").trim();
+  if (!masterPrompt) {
+    return { statut: "echec", raison: `prompt ${cle} manquant`, placement: { prompt_cle: cle } };
+  }
+
+  let baseCible: SlideLangue[];
+  if (langue === langueSource) {
+    baseCible = base.map((s) => ({ ...s }));
+  } else if ((ligne.slides_base ?? []).length > 0) {
+    baseCible = [...(ligne.slides_base as SlideLangue[])];
+  } else {
+    if (horsDelai(opts)) return { statut: "echec", raison: RAISON_BUDGET };
+    let traduction: Awaited<ReturnType<typeof traduireBaseDeck>>;
+    try {
+      traduction = await traduireBaseDeck(supabase, contenu, base, langue);
+    } catch (error) {
+      return { statut: "echec", raison: `traduction ${langue} : ${messageErreur(error)}` };
+    }
+    if (traduction.traduits === 0) return { statut: "echec", raison: `traduction ${langue} vide` };
+    baseCible = traduction.slides;
+    const maj: Record<string, unknown> = { slides_base: baseCible };
+    if (!(ligne.hashtags ?? "").trim() && traduction.hashtags) maj.hashtags = traduction.hashtags;
+    const { error: errMaj } = await supabase.from("contenu_langues").update(maj).eq("id", ligne.id);
+    if (errMaj) {
+      console.warn(`[deck ${app.slug}] base vidéo ${langue} non sauvegardée : ${messageErreur(errMaj)}`);
+    } else {
+      ligne.slides_base = baseCible;
+      if (maj.hashtags) ligne.hashtags = traduction.hashtags;
+    }
+  }
+  // Une mention de concurrent hors de l'accroche part avant le placement (elle
+  // est vérifiée absente de l'accroche par `refusTexteVideo`).
+  baseCible = sansConcurrent(baseCible, motif).slides;
+  const texte = texteUnique(baseCible);
+  const refusCible = refusTexteVideo(texte, app.nom, motif);
+  if (refusCible) return { statut: "ineligible", raison: `base ${langue} : ${refusCible}` };
+
+  if (horsDelai(opts)) return { statut: "echec", raison: RAISON_BUDGET };
+  // Même règle que les slideshows : un angle en test n'atteint jamais un vrai placement.
+  const angle = opts.angleBrouillon !== undefined && opts.ignorerCache === true
+    ? normaliserAngle(opts.angleBrouillon)
+    : await chargerAnglePlacement(supabase, contenu.id, app.id);
+  const traceAngle = angle ? { angle } : {};
+  const placement = await integrerApplicationTexte({
+    masterPrompt: await promptAvecRetoursApplication(supabase, masterPrompt, langue, app.id),
+    texte,
+    caption: contenu.titre ?? "",
+    langue,
+    application: { slug: app.slug, nom: app.nom },
+    angle,
+  }, { echeance: opts.echeance });
+  if (!placement) {
+    return {
+      statut: "echec",
+      raison: angle ? "placement dans le texte impossible (avec angle)" : "placement dans le texte impossible",
+      placement: { prompt_cle: cle, ...traceAngle },
+    };
+  }
+  const slides = deckTexteVideo(baseCible, placement.variants[placement.bestIndex]) as SlideLangue[];
+  return {
+    statut: "pret",
+    slides,
+    baseCible,
+    placement: {
+      mode: placement.mode,
+      variants: placement.variants,
+      bestIndex: placement.bestIndex,
+      chosenPosition: slides[0].position,
+      prompt_cle: cle,
+      ...traceAngle,
+    },
+  };
+}
+
 async function cuire(
   supabase: Supabase,
-  contenu: {
-    id: string;
-    titre: string | null;
-    langue_source: string | null;
-    compte_reference_id: string | null;
-    structure_slides?: VisuelStructure[] | null;
-  },
+  contenu: ContenuACuire,
   ligne: LigneCible,
   langue: string,
   app: ApplicationMoteur,
   opts: OptionsDeckApplication = {},
 ): Promise<Cuisson> {
+  if (estContenuVideo(contenu)) return await cuireVideo(supabase, contenu, ligne, langue, app, opts);
   const langueSource = contenu.langue_source ?? "fr";
 
   // 1. Base source sans placement — sauvegardée au passage comme le fait Sophia.
@@ -662,7 +792,7 @@ export async function assurerDeckApplication(
 
   const { data: contenu, error: errContenu } = await supabase
     .from("contenus")
-    .select("id, titre, langue_source, compte_reference_id, structure_slides")
+    .select("id, titre, langue_source, compte_reference_id, structure_slides, creation_mode")
     .eq("id", contenuId)
     .maybeSingle();
   if (errContenu) throw new Error(`contenus : ${messageErreur(errContenu)}`);
@@ -703,13 +833,7 @@ export async function assurerDeckApplication(
         if (refusImage) return { statut: "ineligible", raison: refusImage };
         slides = marquerImageConcurrente(slides, position);
       }
-      const hashtags = await hashtagsDe(
-        supabase,
-        ligne,
-        slides.filter((s) => !s.position_sophia),
-        contenu.titre,
-        langue,
-      );
+      const hashtags = await hashtagsDe(supabase, ligne, baseHashtags(slides, ligne), contenu.titre, langue);
       return { statut: "pret", slides, hashtags };
     }
     if (cache.statut === "ineligible") {

@@ -6778,7 +6778,7 @@ export const fr = {
       voirSource: "Voir la source",
       source: "Vidéo source (jamais postée)",
       texte: "Texte (langue d'origine)",
-      texteAide: "Le poster le pose lui-même dans TikTok. Il devient la famille dans BLEO : il ne change plus après la validation.",
+      texteAide: "Le poster le pose lui-même dans TikTok. Il devient la famille dans BLEO : il ne change plus après la validation. N'écris pas l'appli : BLEO glisse Sophia ou Artura dans le texte, langue par langue, sans toucher au premier bloc (l'accroche).",
       texteEnregistrer: "Enregistrer le texte",
       lectureRatee: "Gemini n'a pas lu la vidéo ({{erreur}}) : tape le texte.",
       fond: "Fond",

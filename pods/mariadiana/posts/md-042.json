@@ -1,0 +1,350 @@
+{
+ "id": "md-042",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "57a1c80d-6f70-4ce2-a2ef-6830f00d02cf",
+ "titre": {
+  "en": "Masterpieces By Women Nobody Taught Us About",
+  "fr": "Œuvres de femmes qu'on ne nous apprend pas",
+  "es-419": "Obras de mujeres que nadie nos enseñó",
+  "it": "Capolavori di donne di cui nessuno ci ha parlato",
+  "el": "Έργα γυναικών που δεν μας δίδαξαν ποτέ",
+  "hu": "Nők remekművei, amikről nem tanultunk",
+  "sr": "Remek-dela žena o kojima nas niko nije učio",
+  "hr": "Remek-djela žena o kojima nas nitko nije učio",
+  "lv": "Sieviešu šedevri, par kuriem neviens nestāstīja",
+  "ro": "Capodopere de femei pe care nu le-am învățat",
+  "pt-BR": "Obras de mulheres que ninguém nos ensinou",
+  "cs": "Mistrovská díla žen, o kterých nás nikdo neučil",
+  "de": "Meisterwerke von Frauen, die uns keiner zeigte",
+  "tr": "Kimsenin öğretmediği kadın başyapıtları"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #womenartists #rosabonheur #museum",
+  "fr": "#histoiredelart #peinture #femmesartistes #rosabonheur #musée",
+  "es-419": "#historiadelarte #pintura #mujeresartistas #rosabonheur #museo",
+  "it": "#storiadellarte #pittura #donneartiste #rosabonheur #museo",
+  "el": "#ιστορίατέχνης #ζωγραφική #γυναίκεςκαλλιτέχνιδες #rosabonheur #μουσείο",
+  "hu": "#művészettörténet #festészet #nőiművészek #rosabonheur #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #umetnice #rosabonheur #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #umjetnice #rosabonheur #muzej",
+  "lv": "#mākslasvēsture #glezniecība #mākslinieces #rosabonheur #muzejs",
+  "ro": "#istoriaartei #pictură #femeiartiste #rosabonheur #muzeu",
+  "pt-BR": "#históriadaarte #pintura #mulheresartistas #rosabonheur #museu",
+  "cs": "#dějinyumění #malířství #umělkyně #rosabonheur #muzeum",
+  "de": "#kunstgeschichte #malerei #künstlerinnen #rosabonheur #museum",
+  "tr": "#sanattarihi #resim #kadınsanatçılar #rosabonheur #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/bonheur-sevrage.jpg": {
+   "musee": "The Met",
+   "id": "435703",
+   "titre": "Weaning the Calves",
+   "artiste": "Rosa Bonheur",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/435703"
+  },
+  "images/oeuvres/vigee-julie.jpg": {
+   "musee": "The Met",
+   "id": "438132",
+   "titre": "Julie Le Brun (1780–1819) Looking in a Mirror",
+   "artiste": "Elisabeth Louise Vigée Le Brun",
+   "date": "1787",
+   "url": "https://www.metmuseum.org/art/collection/search/438132"
+  },
+  "images/oeuvres/morisot-rose.jpg": {
+   "musee": "The Met",
+   "id": "438009",
+   "titre": "The Pink Dress (Albertie-Marguerite Carré, later Madame Ferdinand-Henri Himmes, 1854–1935)",
+   "artiste": "Berthe Morisot",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/438009"
+  }
+ },
+ "banque": {
+  "images/banque/c-main-sombre.jpg": "56b7cf29-b039-46fb-a2a5-7dfee48dcd6f"
+ },
+ "notes": "Déclinaison G2 de md-010 (« Paintings By Women History Tried To Forget », 0/3 dans la boîte du 4/12) : même promesse (des peintres femmes oubliées), autres mots. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Rosa Bonheur, Le Sevrage des veaux (1879) : « permission de travestissement » de la préfecture de police pour porter le pantalon (marchés aux chevaux) ; Légion d'honneur en 1865, première artiste femme décorée. Élisabeth Vigée Le Brun, Julie Le Brun au miroir (1787) : Julie née en 1780 ; départ de Paris en octobre 1789, retour en 1802. Berthe Morisot, La Robe rose (vers 1870) : seule femme de la première exposition impressionniste (1874) ; épouse Eugène Manet en décembre 1874. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de la banque de l'OS (id dans `banque`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/banque/c-main-sombre.jpg",
+   "en": {
+    "titre": "Masterpieces By Women Nobody Taught Us About"
+   },
+   "cadrage": {
+    "x": 1
+   },
+   "fr": {
+    "titre": "Œuvres de femmes qu'on ne nous apprend pas"
+   },
+   "es-419": {
+    "titre": "Obras de mujeres que nadie nos enseñó"
+   },
+   "it": {
+    "titre": "Capolavori di donne di cui nessuno ci ha parlato"
+   },
+   "el": {
+    "titre": "Έργα γυναικών που δεν μας δίδαξαν ποτέ"
+   },
+   "hu": {
+    "titre": "Nők remekművei, amikről nem tanultunk"
+   },
+   "sr": {
+    "titre": "Remek-dela žena o kojima nas niko nije učio"
+   },
+   "hr": {
+    "titre": "Remek-djela žena o kojima nas nitko nije učio"
+   },
+   "lv": {
+    "titre": "Sieviešu šedevri, par kuriem neviens nestāstīja"
+   },
+   "ro": {
+    "titre": "Capodopere de femei pe care nu le-am învățat"
+   },
+   "pt-BR": {
+    "titre": "Obras de mulheres que ninguém nos ensinou"
+   },
+   "cs": {
+    "titre": "Mistrovská díla žen, o kterých nás nikdo neučil"
+   },
+   "de": {
+    "titre": "Meisterwerke von Frauen, die uns keiner zeigte"
+   },
+   "tr": {
+    "titre": "Kimsenin öğretmediği kadın başyapıtları"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/bonheur-sevrage.jpg",
+   "en": {
+    "titre": "Weaning the Calves",
+    "texte": "was painted in 1879 by Rosa Bonheur. To sketch animals at the Paris markets, she needed a police permit to wear trousers. In 1865 she became the first woman artist to receive the Legion of Honour.",
+    "artiste": "Rosa Bonheur"
+   },
+   "fr": {
+    "titre": "Le Sevrage des veaux",
+    "texte": "a été peint en 1879 par Rosa Bonheur. Pour dessiner les animaux sur les marchés de Paris, elle avait besoin d'une permission de la police pour porter le pantalon. En 1865, elle devient la première artiste femme décorée de la Légion d'honneur.",
+    "artiste": "Rosa Bonheur"
+   },
+   "es-419": {
+    "titre": "El destete de los terneros",
+    "texte": "fue pintado en 1879 por Rosa Bonheur. Para dibujar animales en los mercados de París, necesitaba un permiso de la policía para usar pantalones. En 1865 se convirtió en la primera artista mujer en recibir la Legión de Honor.",
+    "artiste": "Rosa Bonheur"
+   },
+   "it": {
+    "titre": "Lo svezzamento dei vitelli",
+    "texte": "fu dipinto nel 1879 da Rosa Bonheur. Per disegnare gli animali nei mercati di Parigi, le serviva un permesso della polizia per indossare i pantaloni. Nel 1865 divenne la prima artista donna a ricevere la Legion d'onore.",
+    "artiste": "Rosa Bonheur"
+   },
+   "el": {
+    "titre": "Ο απογαλακτισμός των μοσχαριών",
+    "texte": "ζωγραφίστηκε το 1879 από τη Ροζά Μπονέρ. Για να σχεδιάζει ζώα στις αγορές του Παρισιού, χρειαζόταν άδεια της αστυνομίας για να φοράει παντελόνι. Το 1865 έγινε η πρώτη γυναίκα καλλιτέχνις που τιμήθηκε με τη Λεγεώνα της Τιμής.",
+    "artiste": "Ροζά Μπονέρ"
+   },
+   "hu": {
+    "titre": "A borjak elválasztása",
+    "texte": "Rosa Bonheur festette 1879-ben. Ahhoz, hogy a párizsi vásárokon állatokat rajzolhasson, rendőrségi engedély kellett, hogy nadrágot viselhessen. 1865-ben ő lett az első női művész, aki megkapta a Becsületrendet.",
+    "artiste": "Rosa Bonheur"
+   },
+   "sr": {
+    "titre": "Odbijanje teladi",
+    "texte": "naslikala je Roza Bonor 1879. Da bi crtala životinje na pariskim pijacama, bila joj je potrebna policijska dozvola da nosi pantalone. Godine 1865. postala je prva umetnica odlikovana Legijom časti.",
+    "artiste": "Roza Bonor"
+   },
+   "hr": {
+    "titre": "Odbijanje teladi",
+    "texte": "naslikala je Rosa Bonheur 1879. Da bi crtala životinje na pariškim tržnicama, trebala joj je policijska dozvola da nosi hlače. Godine 1865. postala je prva umjetnica odlikovana Legijom časti.",
+    "artiste": "Rosa Bonheur"
+   },
+   "lv": {
+    "titre": "Teļu atšķiršana",
+    "texte": "1879. gadā gleznoja Roza Bonēra. Lai zīmētu dzīvniekus Parīzes tirgos, viņai vajadzēja policijas atļauju valkāt bikses. 1865. gadā viņa kļuva par pirmo mākslinieci, kas saņēma Goda leģiona ordeni.",
+    "artiste": "Roza Bonēra"
+   },
+   "ro": {
+    "titre": "Înțărcarea vițeilor",
+    "texte": "a fost pictat în 1879 de Rosa Bonheur. Ca să deseneze animale în piețele Parisului, avea nevoie de o autorizație a poliției ca să poarte pantaloni. În 1865 a devenit prima femeie artistă decorată cu Legiunea de Onoare.",
+    "artiste": "Rosa Bonheur"
+   },
+   "pt-BR": {
+    "titre": "O desmame dos bezerros",
+    "texte": "foi pintado em 1879 por Rosa Bonheur. Para desenhar animais nos mercados de Paris, ela precisava de uma autorização da polícia para usar calças. Em 1865 tornou-se a primeira artista mulher a receber a Legião de Honra.",
+    "artiste": "Rosa Bonheur"
+   },
+   "cs": {
+    "titre": "Odstavování telat",
+    "texte": "namalovala Rosa Bonheur v roce 1879. Aby mohla kreslit zvířata na pařížských trzích, potřebovala policejní povolení k nošení kalhot. V roce 1865 se stala první umělkyní vyznamenanou Řádem čestné legie.",
+    "artiste": "Rosa Bonheur"
+   },
+   "de": {
+    "titre": "Das Entwöhnen der Kälber",
+    "texte": "wurde 1879 von Rosa Bonheur gemalt. Um auf den Pariser Märkten Tiere zu zeichnen, brauchte sie eine Erlaubnis der Polizei, Hosen zu tragen. 1865 erhielt sie als erste Künstlerin die Ehrenlegion.",
+    "artiste": "Rosa Bonheur"
+   },
+   "tr": {
+    "titre": "Buzağıların sütten kesilmesi",
+    "texte": "1879'da Rosa Bonheur tarafından yapıldı. Paris pazarlarında hayvanları çizebilmek için pantolon giymesine izin veren bir polis belgesine ihtiyacı vardı. 1865'te Onur Lejyonu nişanını alan ilk kadın sanatçı oldu.",
+    "artiste": "Rosa Bonheur"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vigee-julie.jpg",
+   "en": {
+    "titre": "Julie Le Brun Looking in a Mirror",
+    "texte": "shows the painter's daughter at seven. In 1789 Élisabeth Vigée Le Brun fled the Revolution with Julie and spent twelve years in exile. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "fr": {
+    "titre": "Julie Le Brun au miroir",
+    "texte": "montre la fille de la peintre à sept ans. En 1789, Élisabeth Vigée Le Brun fuit la Révolution avec Julie et passe douze ans en exil. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "es-419": {
+    "titre": "Julie Le Brun mirándose en un espejo",
+    "texte": "muestra a la hija de la pintora a los siete años. En 1789, Élisabeth Vigée Le Brun huyó de la Revolución con Julie y pasó doce años en el exilio. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "it": {
+    "titre": "Julie Le Brun allo specchio",
+    "texte": "ritrae la figlia della pittrice a sette anni. Nel 1789 Élisabeth Vigée Le Brun fuggì dalla Rivoluzione con Julie e passò dodici anni in esilio. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "el": {
+    "titre": "Η Ζιλί Λε Μπρεν στον καθρέφτη",
+    "texte": "δείχνει την κόρη της ζωγράφου στα επτά της. Το 1789 η Ελιζαμπέτ Βιζέ Λε Μπρεν έφυγε από την Επανάσταση με τη Ζιλί και έζησε δώδεκα χρόνια στην εξορία. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Ελιζαμπέτ Βιζέ Λε Μπρεν"
+   },
+   "hu": {
+    "titre": "Julie Le Brun a tükörben",
+    "texte": "a festőnő hétéves lányát mutatja. 1789-ben Élisabeth Vigée Le Brun Julie-val együtt elmenekült a forradalom elől, és tizenkét évet töltött száműzetésben. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "sr": {
+    "titre": "Žili Lebren gleda u ogledalo",
+    "texte": "prikazuje slikarkinu ćerku sa sedam godina. Godine 1789. Elizabet Viže Lebren pobegla je od revolucije sa Žili i provela dvanaest godina u izgnanstvu. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Elizabet Viže Lebren"
+   },
+   "hr": {
+    "titre": "Julie Le Brun gleda u zrcalo",
+    "texte": "prikazuje slikaričinu kćer sa sedam godina. Godine 1789. Élisabeth Vigée Le Brun pobjegla je od revolucije s Julie i provela dvanaest godina u izgnanstvu. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "lv": {
+    "titre": "Žilī Lebrēna skatās spogulī",
+    "texte": "attēlo gleznotājas meitu septiņu gadu vecumā. 1789. gadā Elizabete Viže-Lebrēna kopā ar Žilī bēga no revolūcijas un divpadsmit gadus pavadīja trimdā. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Elizabete Viže-Lebrēna"
+   },
+   "ro": {
+    "titre": "Julie Le Brun privindu-se în oglindă",
+    "texte": "o arată pe fiica pictoriței la șapte ani. În 1789, Élisabeth Vigée Le Brun a fugit de Revoluție împreună cu Julie și a petrecut doisprezece ani în exil. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "pt-BR": {
+    "titre": "Julie Le Brun olhando-se no espelho",
+    "texte": "mostra a filha da pintora aos sete anos. Em 1789, Élisabeth Vigée Le Brun fugiu da Revolução com Julie e passou doze anos no exílio. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "cs": {
+    "titre": "Julie Le Brun se dívá do zrcadla",
+    "texte": "zachycuje malířčinu dceru v sedmi letech. V roce 1789 Élisabeth Vigée Le Brun uprchla s Julií před revolucí a strávila dvanáct let v exilu. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "de": {
+    "titre": "Julie Le Brun mit Spiegel",
+    "texte": "zeigt die Tochter der Malerin mit sieben Jahren. 1789 floh Élisabeth Vigée Le Brun mit Julie vor der Revolution und verbrachte zwölf Jahre im Exil. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   },
+   "tr": {
+    "titre": "Aynaya bakan Julie Le Brun",
+    "texte": "ressamın kızını yedi yaşında gösteriyor. 1789'da Élisabeth Vigée Le Brun, Julie ile birlikte Devrim'den kaçtı ve on iki yılını sürgünde geçirdi. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/morisot-rose.jpg",
+   "en": {
+    "titre": "The Pink Dress",
+    "texte": "was painted around 1870 by Berthe Morisot. In 1874 she was the only woman in the first Impressionist exhibition, and that same year she married Manet's brother, Eugène.",
+    "artiste": "Berthe Morisot"
+   },
+   "fr": {
+    "titre": "La Robe rose",
+    "texte": "a été peinte vers 1870 par Berthe Morisot. En 1874, elle était la seule femme de la première exposition impressionniste, et la même année elle épousait le frère de Manet, Eugène.",
+    "artiste": "Berthe Morisot"
+   },
+   "es-419": {
+    "titre": "El vestido rosa",
+    "texte": "fue pintado hacia 1870 por Berthe Morisot. En 1874 fue la única mujer en la primera exposición impresionista, y ese mismo año se casó con el hermano de Manet, Eugène.",
+    "artiste": "Berthe Morisot"
+   },
+   "it": {
+    "titre": "L'abito rosa",
+    "texte": "fu dipinto intorno al 1870 da Berthe Morisot. Nel 1874 era l'unica donna alla prima mostra impressionista, e quello stesso anno sposò il fratello di Manet, Eugène.",
+    "artiste": "Berthe Morisot"
+   },
+   "el": {
+    "titre": "Το ροζ φόρεμα",
+    "texte": "ζωγραφίστηκε γύρω στο 1870 από την Μπερτ Μοριζό. Το 1874 ήταν η μόνη γυναίκα στην πρώτη έκθεση των ιμπρεσιονιστών, και την ίδια χρονιά παντρεύτηκε τον αδελφό του Μανέ, τον Εζέν.",
+    "artiste": "Μπερτ Μοριζό"
+   },
+   "hu": {
+    "titre": "A rózsaszín ruha",
+    "texte": "Berthe Morisot festette 1870 körül. 1874-ben ő volt az egyetlen nő az első impresszionista kiállításon, és ugyanabban az évben hozzáment Manet öccséhez, Eugène-hez.",
+    "artiste": "Berthe Morisot"
+   },
+   "sr": {
+    "titre": "Ružičasta haljina",
+    "texte": "naslikala je Berta Morizo oko 1870. Godine 1874. bila je jedina žena na prvoj impresionističkoj izložbi, a iste godine udala se za Maneovog brata Ežena.",
+    "artiste": "Berta Morizo"
+   },
+   "hr": {
+    "titre": "Ružičasta haljina",
+    "texte": "naslikala je Berthe Morisot oko 1870. Godine 1874. bila je jedina žena na prvoj impresionističkoj izložbi, a iste se godine udala za Manetova brata Eugènea.",
+    "artiste": "Berthe Morisot"
+   },
+   "lv": {
+    "titre": "Rozā kleita",
+    "texte": "ap 1870. gadu gleznoja Berta Morizo. 1874. gadā viņa bija vienīgā sieviete pirmajā impresionistu izstādē, un tajā pašā gadā viņa apprecējās ar Manē brāli Eženu.",
+    "artiste": "Berta Morizo"
+   },
+   "ro": {
+    "titre": "Rochia roz",
+    "texte": "a fost pictată în jurul anului 1870 de Berthe Morisot. În 1874 era singura femeie din prima expoziție impresionistă, iar în același an s-a căsătorit cu fratele lui Manet, Eugène.",
+    "artiste": "Berthe Morisot"
+   },
+   "pt-BR": {
+    "titre": "O vestido rosa",
+    "texte": "foi pintado por volta de 1870 por Berthe Morisot. Em 1874 ela era a única mulher na primeira exposição impressionista, e no mesmo ano se casou com o irmão de Manet, Eugène.",
+    "artiste": "Berthe Morisot"
+   },
+   "cs": {
+    "titre": "Růžové šaty",
+    "texte": "namalovala Berthe Morisot kolem roku 1870. V roce 1874 byla jedinou ženou na první výstavě impresionistů a téhož roku se provdala za Manetova bratra Eugèna.",
+    "artiste": "Berthe Morisot"
+   },
+   "de": {
+    "titre": "Das rosa Kleid",
+    "texte": "wurde um 1870 von Berthe Morisot gemalt. 1874 war sie die einzige Frau in der ersten Impressionisten-Ausstellung, und im selben Jahr heiratete sie Manets Bruder Eugène.",
+    "artiste": "Berthe Morisot"
+   },
+   "tr": {
+    "titre": "Pembe elbise",
+    "texte": "1870 civarında Berthe Morisot tarafından yapıldı. 1874'te ilk izlenimci sergisindeki tek kadındı ve aynı yıl Manet'nin kardeşi Eugène ile evlendi.",
+    "artiste": "Berthe Morisot"
+   }
+  }
+ ]
+}

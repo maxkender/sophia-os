@@ -7,8 +7,19 @@
  * cassé ou bloqué pour CE posteur (une action humaine ou automatique).
  */
 
-export type Plateforme = "ruul" | "upwork";
+/** 03/12 : « mellow » (Mellow remplace Ruul hors États-Unis ; les posteurs US restent sur Ruul). */
+export type Plateforme = "ruul" | "upwork" | "mellow";
 export type TypeDemande = "question" | "probleme";
+
+/** 03/12 : la plateforme de paie lue n'importe où (canal_paie, fiche) ; inconnue : Upwork, comme avant. */
+export function plateformeDe(v: unknown): Plateforme {
+  return v === "ruul" || v === "mellow" ? v : "upwork";
+}
+
+/** Le nom affiché de la plateforme. */
+export function nomPlateforme(p: Plateforme | string | null | undefined): string {
+  return p === "ruul" ? "Ruul" : p === "mellow" ? "Mellow" : "Upwork";
+}
 
 /** Les catégories (les mêmes pour les problèmes et les Official answers). */
 export const CATEGORIES = ["paiement", "connexion", "compte", "tiktok", "posting", "parrainage", "arret", "autre"] as const;
@@ -25,7 +36,7 @@ export function libelleCategorie(c: string | null | undefined, plateforme: Plate
     case "connexion":
       return "Login & account";
     case "compte":
-      return plateforme === "ruul" ? "Ruul account" : "Upwork contract";
+      return plateforme === "ruul" ? "Ruul account" : plateforme === "mellow" ? "Mellow account" : "Upwork contract";
     case "tiktok":
       return "TikTok account blocked";
     case "posting":
@@ -81,6 +92,21 @@ export interface Fiche {
   parrainages?: { declares?: number; invites?: number; recrues?: number } | null;
   derniere_paie?: { semaine?: string | null; statut?: string | null; montant?: number | null; paye_at?: string | null } | null;
   manque?: string[];
+  /** 0927 (03/12) : l'avancée dans Mellow (mellow_posteurs), pour un posteur Mellow. */
+  mellow?: {
+    invite_at?: string | null;
+    inscrit?: boolean | null;
+    profil_complet?: boolean | null;
+    verifie?: boolean | null;
+    contrat_signe?: boolean | null;
+    pret?: boolean | null;
+    pret_at?: string | null;
+    lu_at?: string | null;
+    erreur?: string | null;
+    email?: string | null;
+  } | null;
+  /** 0927 : le pays (code ISO), pour le numéro fiscal et la vérification Mellow. */
+  pays?: string | null;
 }
 
 /**
@@ -91,9 +117,12 @@ export interface Fiche {
 export function ficheTexte(f: Fiche | null): string {
   if (!f) return "Fiche du posteur : inconnue.";
   const ruul = f.plateforme === "ruul";
+  const mellow = f.plateforme === "mellow";
   const l: string[] = [
-    `Posteur : ${f.nom ?? "?"}. Plateforme de paie : ${ruul ? "Ruul" : "Upwork"}.`,
-    ruul
+    `Posteur : ${f.nom ?? "?"}. Plateforme de paie : ${nomPlateforme(f.plateforme ?? "upwork")}.`,
+    mellow
+      ? "RÈGLE : ce posteur est payé chaque lundi via Mellow. Ne parle JAMAIS d'Upwork ni de Ruul (le code ajoute lui-même, une seule fois, les excuses pour le passage à Mellow)."
+      : ruul
       ? "RÈGLE : ce posteur est payé par Ruul. Ne parle JAMAIS d'Upwork (ni contrat, ni milestone, ni message Upwork)."
       : "RÈGLE : ce posteur est payé par Upwork. Ne parle JAMAIS de Ruul.",
     `Date de début (premier lundi de posts) : ${f.debut ?? "pas encore fixée"}.`,
@@ -104,7 +133,8 @@ export function ficheTexte(f: Fiche | null): string {
   ];
   l.push(`Statut : ${f.statut ?? "?"}. Zone ${f.zone ?? "?"}, tarif ${f.tarif != null ? `${f.tarif} $ par semaine` : "?"}. HM : ${f.hm ?? "?"}. Prochain lundi : ${f.prochain_lundi ?? "?"}.`);
   if (ruul && f.ruul) l.push(ligneRuul(f.ruul));
-  if (!ruul && f.contrat_upwork) l.push(`Contrat Upwork : ${f.contrat_upwork}.`);
+  if (mellow) l.push(ligneMellow(f.mellow ?? null));
+  if (!ruul && !mellow && f.contrat_upwork) l.push(`Contrat Upwork : ${f.contrat_upwork}.`);
   const p = f.parrainages;
   if (p) l.push(`Parrainages : ${p.declares ?? 0} déclarés, ${p.invites ?? 0} invités, ${p.recrues ?? 0} recrutés.`);
   const d = f.derniere_paie;
@@ -132,8 +162,30 @@ export function ligneRuul(r: NonNullable<Fiche["ruul"]>, maintenant = new Date()
   ].filter(Boolean).join(" ; ") + ".";
 }
 
-/** Garde-fou : une réponse qui parle de l'autre plateforme ne part pas (elle va à l'équipe). */
+/** 0927 (03/12) : où en est la personne dans Mellow (mellow_posteurs, relu par la sync Mellow). */
+export function ligneMellow(m: NonNullable<Fiche["mellow"]> | null, maintenant = new Date()): string {
+  if (!m || !m.invite_at) return "Mellow : pas encore invité (l'invitation Mellow part de chez nous ; rien à faire pour lui en attendant).";
+  const jours = (iso: string | null | undefined) => (iso ? Math.floor((maintenant.getTime() - Date.parse(iso)) / 86_400_000) : null);
+  const lu = jours(m.lu_at);
+  const etape = m.pret
+    ? "compte prêt (payé chaque lundi)"
+    : !m.inscrit
+    ? "invité, compte Mellow pas encore créé (étape : ouvrir l'invitation Mellow et créer le compte avec le même email)"
+    : !m.profil_complet
+    ? "compte créé, profil pas complet (étape : « Complete Sign Up » : naissance, nationalité, téléphone + SMS, pays fiscal + numéro fiscal, adresse)"
+    : "profil complet, pas encore prêt (étape : ajouter sa carte Visa/Mastercard dans Finances ; vérification d'identité seulement si son pays l'exige)";
+  return [
+    `Mellow : ${etape}`,
+    `invité le ${m.invite_at.slice(0, 10)}${m.email ? ` à ${m.email}` : ""}`,
+    m.verifie ? "identité vérifiée" : "identité pas vérifiée (pas nécessaire pour la plupart)",
+    lu === null ? "statut Mellow pas encore relu" : `statut relu il y a ${lu} jour(s)${lu > 7 ? " — DONNÉE DE PLUS DE 7 JOURS : ne l'affirme pas, dis qu'on vérifie" : ""}`,
+    m.erreur ? `erreur à l'invitation : ${m.erreur}` : "",
+  ].filter(Boolean).join(" ; ") + ".";
+}
+
+/** Garde-fou : une réponse qui parle de l'autre plateforme ne part pas (elle va à l'équipe). Mellow : ni Upwork ni Ruul. */
 export function parleDeLAutrePlateforme(texte: string, plateforme: Plateforme): boolean {
+  if (plateforme === "mellow") return /\bup\s?work\b|\bruul\b/i.test(texte);
   return plateforme === "ruul" ? /\bup\s?work\b/i.test(texte) : /\bruul\b/i.test(texte);
 }
 
@@ -148,13 +200,13 @@ export function questionPersonnelle(texte: string): boolean {
   if (parleDeTikTokPostsOuApp(t) && !PAIE.test(t)) return false;
   // 12/11 : « my account » seul ne compte plus — dans les salons, c'est presque toujours le compte
   // TikTok (cas de Noemi : le champ « Links » à 1 000 abonnés). Seul un compte Upwork / Ruul / dashboard est personnel.
-  return /\b(my|i)\b[^.?!]{0,40}\b(pay|paid|payment|money|salary|milestone|contract|password|login|log in|ruul|invoice|bonus)\b/.test(t) ||
-    /\b(upwork|ruul|sophia|dashboard)\s+account\b/.test(t) ||
+  return /\b(my|i)\b[^.?!]{0,40}\b(pay|paid|payment|money|salary|milestone|contract|password|login|log in|ruul|mellow|invoice|bonus)\b/.test(t) ||
+    /\b(upwork|ruul|mellow|sophia|dashboard)\s+account\b/.test(t) ||
     /\b(not|never|haven'?t|didn'?t|wasn'?t)\b[^.?!]{0,20}\b(paid|received|got)\b/.test(t);
 }
 
 /** La paie : toujours une question perso. */
-const PAIE = /\b(pay|paid|payment|money|salary|milestone|invoice|bonus|fund(ed|s)?|ruul|upwork|contract)\b/;
+const PAIE = /\b(pay|paid|payment|money|salary|milestone|invoice|bonus|fund(ed|s)?|ruul|mellow|upwork|contract)\b/;
 
 /** TikTok, les posts, les photos, l'app, le dashboard des posts : des questions générales. */
 export function parleDeTikTokPostsOuApp(texte: string): boolean {
@@ -213,14 +265,14 @@ export function texteAlerteMax(
   const tete = d.raison === "paiement" ? "🔴 Support : paiement / urgent" : d.raison === "urgent" ? "🔴 Support : urgent" : "🟠 Support : compte bloqué depuis plus de 24 h";
   if (d.os || d.action) {
     return [
-      `${tete} — ${d.nom} (${d.plateforme === "ruul" ? "Ruul" : "Upwork"}, ${libelleCategorie(d.categorie, d.plateforme)})`,
+      `${tete} — ${d.nom} (${nomPlateforme(d.plateforme)}, ${libelleCategorie(d.categorie, d.plateforme)})`,
       `Le posteur : « ${d.texte.slice(0, 300)} »`,
       ...(d.os ? [`L'OS : ${d.os}`] : []),
       ...(d.action ? [`Action proposée : ${d.action}`] : []),
       `${osUrl.replace(/\/+$/, "")}/admin/auto/support`,
     ].join("\n");
   }
-  return `${tete} — ${d.nom} (${d.plateforme === "ruul" ? "Ruul" : "Upwork"}, ${libelleCategorie(d.categorie, d.plateforme)})\n« ${d.texte.slice(0, 300)} »\n${osUrl.replace(/\/+$/, "")}/admin/auto/support`;
+  return `${tete} — ${d.nom} (${nomPlateforme(d.plateforme)},${libelleCategorie(d.categorie, d.plateforme)})\n« ${d.texte.slice(0, 300)} »\n${osUrl.replace(/\/+$/, "")}/admin/auto/support`;
 }
 
 /** L'email au posteur quand l'équipe répond. */

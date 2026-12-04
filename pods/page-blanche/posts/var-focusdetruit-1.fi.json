@@ -1,0 +1,317 @@
+{
+ "post_id": "var-focusdetruit-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your focus"
+     ],
+     "texte": "10/10 tapaa, jotka salaa tuhoavat keskittymiskykysi"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "texte": "(neurotieteen tukema)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_02a00945.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching youtube while you eat"
+     ],
+     "texte": "puhelin [[käden ulottuvilla]]"
+    },
+    "T2": {
+     "en": [
+      "you can't even sit through a 10 minute meal",
+      "without a video on"
+     ],
+     "texte": "näyttö alaspäin, äänettömällä, heti läppärin vieressä kun teet töitä"
+    },
+    "T3": {
+     "en": [
+      "your brain learns that",
+      "every quiet moment",
+      "needs something to fill it"
+     ],
+     "texte": "ihmiset pärjäävät huonommin muisti- ja päättelytesteissä, kun se on [[pöydällä]]"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but eat",
+      "one meal a day with",
+      "nothing on"
+     ],
+     "texte": "vie se [[toiseen huoneeseen]], kun pitää oikeasti ajatella"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_30148fe8.jpg",
+      "boite": [
+       0,
+       1150,
+       1504,
+       1130
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping to the best part"
+     ],
+     "texte": "[[ilmoitukset]] päällä"
+    },
+    "T2": {
+     "en": [
+      "skipping intros, dragging to the drop, reading",
+      "the ending first, your brain gets the reward",
+      "without the wait"
+     ],
+     "texte": "värinä, banneri, punainen numero näytöllä. et edes avaa sitä, mutta osa sinusta [[miettii jo]]"
+    },
+    "T3": {
+     "en": [
+      "so anything that",
+      "builds slowly",
+      "starts feeling",
+      "unbearably",
+      "boring"
+     ],
+     "texte": "erään tutkimuksen mukaan pelkkä ilmoituksen saaminen [[katkaisee keskittymisen]]"
+    },
+    "T4": {
+     "en": [
+      "that's why a slow film or a good book now feels",
+      "impossible to get into"
+     ],
+     "texte": "laita ne pois töiden ajaksi ja katso kaikki [[kerralla]] myöhemmin"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_040f6f73.jpg",
+      "boite": [
+       0,
+       300,
+       1760,
+       1300
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching movie recaps"
+     ],
+     "texte": "töitä [[ilman taukoja]]"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour film explained in",
+      "10 minutes feels like you're",
+      "saving time"
+     ],
+     "texte": "kolme tuntia pöydän ääressä nousematta tuntuu [[huippukurilta]]"
+    },
+    "T3": {
+     "en": [
+      "but your brain never",
+      "practises sitting through",
+      "a slow story"
+     ],
+     "texte": "mutta tarkkaavaisuus hiipuu, kun jumitat yhdessä tehtävässä [[liian pitkään]]"
+    },
+    "T4": {
+     "en": [
+      "watch the whole thing",
+      "once and notice how",
+      "hard it is not to skip"
+     ],
+     "texte": "lyhyiden taukojen jälkeen palaat [[terävämpänä]]. nouse, kävele, jatka sitten"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_000eaa0e.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "texte": "skrollaat [[joka tauolla]]"
+    },
+    "T2": {
+     "en": [
+      "you go on tiktok without even",
+      "realising, then lose hours of",
+      "your day to it. that is",
+      "destroying your patience"
+     ],
+     "texte": "avaat puhelimen 2 minuutiksi ja palaat pää täynnä [[30 eri videota]]"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "texte": "ennen doomskrollasin. nyt kun otan puhelimen käteen, teen [[5 min oppitunnin Sophia-sovelluksessa]]. tänään: miksi renessanssi alkoi italiasta"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "texte": "[[suojele keskittymistäsi!!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "checking how long a video is before",
+      "you press play"
+     ],
+     "texte": "luet tai opiskelet [[sanoitetun musiikin]] soidessa"
+    },
+    "T2": {
+     "en": [
+      "if it's longer than 10",
+      "minutes you skip it, even",
+      "when it's about something",
+      "you actually care about"
+     ],
+     "texte": "lempisoittolista toistolla tuntuu auttavan [[pääsemään vauhtiin]]"
+    },
+    "T3": {
+     "en": [
+      "your brain has decided",
+      "everything has to be quick",
+      "to be worth it"
+     ],
+     "texte": "eräässä tutkimuksessa luetusta ymmärrettiin vähemmän, kun [[taustalla oli sanoja]]"
+    },
+    "T4": {
+     "en": [
+      "pick one long video or podcast this week and finish it without",
+      "skipping"
+     ],
+     "texte": "säästä sanoitukset myöhemmäksi ja kokeile [[instrumentaalimusiikkia tai hiljaisuutta]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_12be5ef2.jpg",
+      "boite": [
+       0,
+       0,
+       2656,
+       1600
+      ]
+     }
+    }
+   }
+  }
+ }
+}

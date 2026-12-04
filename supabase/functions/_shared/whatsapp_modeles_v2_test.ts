@@ -1,6 +1,14 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
-import { MODELES_V2, motsInterdits, problemesModele, problemesTraduction, requeteModele } from "./whatsapp_modeles_v2.ts";
+import { MODELE_MELLOW_SETUP, MODELES_V2, motsInterdits, problemesModele, problemesTraduction, requeteModele } from "./whatsapp_modeles_v2.ts";
+
+Deno.test("03/12 : le modèle Mellow respecte les règles, ne parle ni de Ruul ni d'Upwork, et n'est pas dans MODELES_V2", () => {
+  assertEquals(problemesModele(MODELE_MELLOW_SETUP), []);
+  assert(!/ruul|up\s?work/i.test(MODELE_MELLOW_SETUP.corps));
+  assert(/Mellow/.test(MODELE_MELLOW_SETUP.corps) && /every Monday/.test(MODELE_MELLOW_SETUP.corps));
+  assert(!MODELES_V2.some((m) => m.nom === MODELE_MELLOW_SETUP.nom));
+  assertEquals(MODELES_V2.length, 6);
+});
 
 Deno.test("les 6 modèles v2 (dont ruul_payment_schedule, 2/12) respectent les règles de Meta et les nôtres", () => {
   assertEquals(MODELES_V2.length, 6);

@@ -49,6 +49,14 @@ export interface Etape {
   valeur: Record<string, unknown> | null;
 }
 
+/** 03/12 (Max) : la paie passe de Ruul à Mellow, sauf aux États-Unis (Ruul). */
+export type Paie = "mellow" | "ruul";
+export const paieDuPays = (pays: string | null | undefined): Paie => (String(pays ?? "").trim().toUpperCase() === "US" ? "ruul" : "mellow");
+/** La plateforme de paie d'un candidat (une API plus ancienne ne la renvoie pas : le pays décide). */
+export const paieDe = (moi: Pick<Moi, "paie" | "candidature">): Paie => moi.paie ?? paieDuPays(moi.candidature.pays);
+/** Mellow refuse un email avec « + » ou « - » avant le @. */
+export const emailRefuseParMellow = (email: string): boolean => /[+-]/.test(email.split("@")[0] ?? "");
+
 export interface Moi {
   mode: string;
   candidature: {
@@ -63,6 +71,8 @@ export interface Moi {
     decision: "auto" | "a_traiter" | "refusee" | null;
     handle_tiktok: string | null;
     ferme?: boolean;
+    /** Le pays de la candidature (code ISO) : 03/12, Ruul aux États-Unis, Mellow ailleurs. */
+    pays?: string | null;
   };
   expiree?: boolean;
   /** 26/11 : l'OS a arrêté ce posteur (fiche désactivée ou arrêt) : la page affiche « inscription arrêtée ». */
@@ -79,7 +89,13 @@ export interface Moi {
   ruul_visible: boolean;
   /** 0858 : la checklist (cochée quand l'OS voit l'étape faite) et les liens de ses boutons. */
   checklist?: { etape: "contrat" | "dashboard" | "ruul" | "tiktok" | "warmup" | "slack" | "premier_post"; fait: boolean }[];
-  liens?: { dashboard: string; slack: string; tiktok: string; ruul: string; ruul_personnel: boolean };
+  /** 03/12 : `mellow` = le lien d'inscription Mellow (personnel quand l'OS le connaît), null pour un posteur Ruul. */
+  liens?: { dashboard: string; slack: string; tiktok: string; ruul: string; ruul_personnel: boolean; mellow?: string | null };
+  /** 03/12 : la plateforme de paie : Mellow partout, Ruul aux États-Unis. */
+  paie?: Paie;
+  /** 03/12 : l'email invité sur Mellow, et les étapes Mellow lues dans l'OS (mellow_posteurs). */
+  mellow_email?: string | null;
+  mellow_etapes?: { invite: boolean; inscrit: boolean; profil_complet: boolean; pret: boolean } | null;
   handle?: string | null;
   ruul_email?: string | null;
   compte_os?: boolean;

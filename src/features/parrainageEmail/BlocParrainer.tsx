@@ -60,10 +60,13 @@ export const BONUS_RUUL = "Your $10 bonus is added to your next Ruul payment onc
 
 export const AMI_RUUL = "Your friend doesn't need any freelancing account: they apply directly with the link we email them.";
 
-export function commentCaMarche(ruul: boolean): string[] {
-  if (!ruul) return COMMENT_CA_MARCHE;
+/** 03/12 (Max) : un parrain payé par Mellow (chaque lundi) : le bonus part avec son paiement Mellow. */
+export const BONUS_MELLOW = "Your $10 bonus is added to your Mellow payment the Monday after your friend completes their first full week of posts. Nothing to do.";
+
+export function commentCaMarche(ruul: boolean, mellow = false): string[] {
+  if (!ruul && !mellow) return COMMENT_CA_MARCHE;
   return COMMENT_CA_MARCHE.map((l) =>
-    l.startsWith("Your $10 bonus is paid on Upwork") ? BONUS_RUUL
+    l.startsWith("Your $10 bonus is paid on Upwork") ? (mellow ? BONUS_MELLOW : BONUS_RUUL)
     : l.startsWith("Your friend doesn't need Upwork") ? AMI_RUUL
     : l);
 }
@@ -79,6 +82,8 @@ export interface PropsBlocParrainer {
   envoyer: (f: { email: string; prenom: string; pays: string }) => Promise<{ attente: boolean }>;
   /** 0592 : le parrain est payé par Ruul (aucun texte Upwork). */
   ruul?: boolean;
+  /** 03/12 : le parrain est payé par Mellow (aucun texte Upwork ni Ruul). */
+  mellow?: boolean;
 }
 
 /**
@@ -86,7 +91,7 @@ export interface PropsBlocParrainer {
  * Sophia (site vik-studios-creators.com, expéditeur noreply@sophia-culture.com) dans la langue du pays de l'ami ; 10 amis par
  * mois au plus ; l'accord de l'ami est obligatoire.
  */
-export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false }: PropsBlocParrainer) {
+export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false, mellow = false }: PropsBlocParrainer) {
   const [email, setEmail] = React.useState("");
   const [prenom, setPrenom] = React.useState("");
   const [code, setCode] = React.useState("");
@@ -132,7 +137,7 @@ export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false }:
         <div className="rounded-lg border bg-muted/40 p-3 text-sm" data-testid="parrainer-comment">
           <h3 className="mb-1 font-semibold">How it works</h3>
           <ul className="list-disc space-y-1 pl-5">
-            {commentCaMarche(ruul).map((l) => <li key={l}>{l}</li>)}
+            {commentCaMarche(ruul, mellow).map((l) => <li key={l}>{l}</li>)}
           </ul>
         </div>
 

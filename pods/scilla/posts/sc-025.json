@@ -1,0 +1,374 @@
+{
+ "id": "sc-025",
+ "titre": {
+  "en": "How the portraits you stop at reveal what you notice in people",
+  "de": "Bei welchen Porträts du stehen bleibst, verrät, was dir an Menschen auffällt",
+  "fr": "Les portraits devant lesquels tu t'arrêtes révèlent ce que tu remarques chez les gens",
+  "it": "I ritratti davanti a cui ti fermi rivelano cosa noti nelle persone",
+  "es": "Los retratos en los que te paras revelan en qué te fijas de la gente",
+  "pt-BR": "Os retratos em que você para revelam o que você repara nas pessoas",
+  "nl": "Hoe de portretten waar je blijft hangen verraden wat jij opmerkt in mensen",
+  "pl": "Jak portrety, przy których się zatrzymujesz, zdradzają, co zauważasz w ludziach",
+  "tr": "Önünde durduğun portreler insanlarda neyi fark ettiğini nasıl ele verir",
+  "sr": "Kako portreti kod kojih zastaneš otkrivaju šta primećuješ kod ljudi",
+  "hu": "Amelyik portrénál megállsz, elárulja, mit veszel észre az emberekben",
+  "ro": "Portretele la care te oprești arată ce observi la oameni",
+  "lv": "Portreti, pie kuriem apstājies, atklāj, ko tu pamani cilvēkos",
+  "cs": "Portréty, u kterých se zastavíš, prozradí, čeho si všímáš na lidech"
+ },
+ "legendes": {
+  "en": "where did you stop first? 👀\n#art #portrait #arthistory #paintings #slowliving",
+  "de": "wo bist du zuerst hängen geblieben? 👀\n#kunst #porträt #kunstgeschichte #gemälde #slowliving",
+  "fr": "ton regard s'est posé où en premier ? 👀\n#art #portrait #histoiredelart #peinture #slowliving",
+  "it": "su cosa si è fermato prima il tuo sguardo? 👀\n#arte #ritratto #storiadellarte #pittura #slowliving",
+  "es": "¿dónde te paraste primero? 👀\n#arte #retrato #historiadelarte #pintura #slowliving",
+  "pt-BR": "onde você parou primeiro? 👀\n#arte #retrato #historiadaarte #pintura #slowliving",
+  "nl": "waar bleef jij als eerste hangen? 👀\n#kunst #portret #kunstgeschiedenis #schilderijen #slowliving",
+  "pl": "gdzie najpierw zatrzymał się twój wzrok? 👀\n#sztuka #portret #historiasztuki #obrazy #slowliving",
+  "tr": "ilk nerede durdun? 👀\n#sanat #portre #sanattarihi #tablo #slowliving",
+  "sr": "gde ti se prvo zaustavio pogled? 👀\n#umetnost #portret #istorijaumetnosti #slike #slowliving",
+  "hu": "te hol álltál meg először? 👀\n#művészet #portré #művészettörténet #festmények #slowliving",
+  "ro": "unde te-ai oprit prima dată? 👀\n#artă #portret #istoriaartei #pictură #slowliving",
+  "lv": "kur tu apstājies vispirms? 👀\n#māksla #portrets #mākslasvēsture #gleznas #slowliving",
+  "cs": "co tě zastavilo jako první? 👀\n#umění #portrét #dějinyumění #obrazy #slowliving"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/degas-repetition.jpg": {
+   "musee": "The Met",
+   "id": "436155",
+   "titre": "The Rehearsal of the Ballet Onstage",
+   "artiste": "Edgar Degas",
+   "date": "ca. 1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436155"
+  },
+  "images/oeuvres/lautrec-grenier.jpg": {
+   "musee": "The Met",
+   "id": "437836",
+   "titre": "Albert (René) Grenier (1858–1925)",
+   "artiste": "Henri de Toulouse-Lautrec",
+   "date": "1887",
+   "url": "https://www.metmuseum.org/art/collection/search/437836"
+  },
+  "images/oeuvres/hals-van-der-aar.jpg": {
+   "musee": "The Met",
+   "id": "436618",
+   "titre": "Anna van der Aar (born 1576/77, died after 1626)",
+   "artiste": "Frans Hals",
+   "date": "1626",
+   "url": "https://www.metmuseum.org/art/collection/search/436618"
+  },
+  "images/oeuvres/ingres-madame-cave.jpg": {
+   "musee": "The Met",
+   "id": "436707",
+   "titre": "Madame Edmond Cavé (Marie-Elisabeth Blavot, ca. 1806–1883)",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "ca. 1831–34",
+   "url": "https://www.metmuseum.org/art/collection/search/436707"
+  },
+  "images/oeuvres/ingres-cave.jpg": {
+   "musee": "The Met",
+   "id": "436704",
+   "titre": "Edmond Cavé (1794–1852)",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "1844",
+   "url": "https://www.metmuseum.org/art/collection/search/436704"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « How your … reveal … » au format de @scilla2047 : où l'on s'arrête dans un portrait, un jeu, jamais un diagnostic. Couverture : Degas, The Rehearsal of the Ballet Onstage (ca. 1874, Met 436155). Faits : Albert (René) Grenier (Toulouse-Lautrec, 1887, Met 437836), un ami ; Anna van der Aar (Frans Hals, 1626, Met 436618) : la grande fraise blanche, la main sur la poitrine (épouse de Petrus Scriverius) ; Madame Edmond Cavé (Ingres, ca. 1831–34, Met 436707) : de profil, le regard baissé ; Edmond Cavé (Ingres, 1844, Met 436704). Slide Artura (4) : Madame Cavé avec le logo ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/degas-repetition.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "How the portraits you stop at reveal {what you notice in people}"
+   },
+   "de": {
+    "titre": "Bei welchen Porträts du stehen bleibst, verrät, {was dir an Menschen auffällt}"
+   },
+   "fr": {
+    "titre": "Les portraits devant lesquels tu t'arrêtes révèlent {ce que tu remarques chez les gens}"
+   },
+   "it": {
+    "titre": "I ritratti davanti a cui ti fermi rivelano {cosa noti nelle persone}"
+   },
+   "es": {
+    "titre": "Los retratos en los que te paras revelan {en qué te fijas de la gente}"
+   },
+   "pt-BR": {
+    "titre": "Os retratos em que você para revelam {o que você repara nas pessoas}"
+   },
+   "nl": {
+    "titre": "Hoe de portretten waar je blijft hangen verraden {wat jij opmerkt in mensen}"
+   },
+   "pl": {
+    "titre": "Jak portrety, przy których się zatrzymujesz, zdradzają, {co zauważasz w ludziach}"
+   },
+   "tr": {
+    "titre": "Önünde durduğun portreler {insanlarda neyi fark ettiğini} nasıl ele verir"
+   },
+   "sr": {
+    "titre": "Kako portreti kod kojih zastaneš otkrivaju {šta primećuješ kod ljudi}"
+   },
+   "hu": {
+    "titre": "Amelyik portrénál megállsz, elárulja, {mit veszel észre az emberekben}"
+   },
+   "ro": {
+    "titre": "Portretele la care te oprești arată {ce observi la oameni}"
+   },
+   "lv": {
+    "titre": "Portreti, pie kuriem apstājies, atklāj, {ko tu pamani cilvēkos}"
+   },
+   "cs": {
+    "titre": "Portréty, u kterých se zastavíš, prozradí, {čeho si všímáš na lidech}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/lautrec-grenier.jpg",
+   "en": {
+    "titre": "If you stop at the eyes",
+    "texte": "You read people fast. Toulouse-Lautrec painted his friend Albert Grenier staring straight back, as if he were the one judging you."
+   },
+   "de": {
+    "titre": "Wenn du bei den Augen stehen bleibst",
+    "texte": "Du durchschaust Menschen schnell. Toulouse-Lautrec malte seinen Freund Albert Grenier wie er dich direkt anstarrt, als urteile er über dich."
+   },
+   "fr": {
+    "titre": "Si tu t'arrêtes sur les yeux",
+    "texte": "Tu cernes vite les gens. Toulouse-Lautrec a peint son ami Albert Grenier qui te fixe, comme si c'était lui qui te jugeait."
+   },
+   "it": {
+    "titre": "Se ti fermi sugli occhi",
+    "texte": "Inquadri le persone in fretta. Toulouse-Lautrec ha dipinto il suo amico Albert Grenier che ti fissa dritto, come se fosse lui a giudicare te."
+   },
+   "es": {
+    "titre": "Si te paras en los ojos",
+    "texte": "Calas rápido a la gente. Toulouse-Lautrec pintó a su amigo Albert Grenier mirándote de frente, como si fuera él quien te juzga a ti."
+   },
+   "pt-BR": {
+    "titre": "Se você para nos olhos",
+    "texte": "Você lê as pessoas rápido. Toulouse-Lautrec pintou o amigo Albert Grenier te encarando de volta, como se fosse ele quem estivesse te julgando."
+   },
+   "nl": {
+    "titre": "Als je bij de ogen blijft hangen",
+    "texte": "Je leest mensen snel. Toulouse-Lautrec schilderde zijn vriend Albert Grenier die je recht aankijkt, alsof hij jou beoordeelt."
+   },
+   "pl": {
+    "titre": "Jeśli zatrzymujesz się na oczach",
+    "texte": "Szybko czytasz ludzi. Toulouse-Lautrec namalował przyjaciela, Alberta Greniera, który patrzy prosto na ciebie, jakby to on cię oceniał."
+   },
+   "tr": {
+    "titre": "Gözlerde duruyorsan",
+    "texte": "İnsanları hızlı okursun. Toulouse-Lautrec, arkadaşı Albert Grenier'yi sana dosdoğru bakarken resmetti; sanki seni yargılayan oymuş gibi."
+   },
+   "sr": {
+    "titre": "Ako zastaneš kod očiju",
+    "texte": "Brzo čitaš ljude. Toulouse-Lautrec je naslikao svog prijatelja Alberta Greniera kako te gleda pravo u oči, kao da on sudi tebi."
+   },
+   "hu": {
+    "titre": "Ha a szemnél állsz meg",
+    "texte": "Gyorsan olvasol az emberekben. Toulouse-Lautrec úgy festette meg barátját, Albert Grenier-t, hogy egyenesen visszanéz, mintha ő ítélkezne feletted."
+   },
+   "ro": {
+    "titre": "Dacă te oprești la ochi",
+    "texte": "Citești oamenii repede. Toulouse-Lautrec și-a pictat prietenul, Albert Grenier, privind drept spre tine, de parcă el te-ar judeca."
+   },
+   "lv": {
+    "titre": "Ja apstājies pie acīm",
+    "texte": "Tu ātri izproti cilvēkus. Tulūzs-Lotreks uzgleznoja savu draugu Albēru Grenjē skatāmies tieši tev pretī, it kā tieši viņš vērtētu tevi."
+   },
+   "cs": {
+    "titre": "Když se zastavíš u očí",
+    "texte": "Čteš lidi rychle. Toulouse-Lautrec namaloval svého přítele Alberta Greniera, jak se dívá přímo na tebe, jako by soudil on tebe."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/hals-van-der-aar.jpg",
+   "en": {
+    "titre": "If you stop at the clothes",
+    "texte": "You notice effort. Hals painted every fold of Anna van der Aar's huge white ruff, and her hand resting on her chest."
+   },
+   "de": {
+    "titre": "Wenn du bei der Kleidung stehen bleibst",
+    "texte": "Dir fällt Mühe auf. Hals malte jede Falte der riesigen weißen Halskrause von Anna van der Aar und ihre Hand auf der Brust."
+   },
+   "fr": {
+    "titre": "Si tu t'arrêtes sur les vêtements",
+    "texte": "Tu remarques l'effort. Hals a peint chaque pli de l'immense fraise blanche d'Anna van der Aar, et sa main posée sur sa poitrine."
+   },
+   "it": {
+    "titre": "Se ti fermi sui vestiti",
+    "texte": "Noti l'impegno. Hals ha dipinto ogni piega dell'enorme gorgiera bianca di Anna van der Aar, e la sua mano posata sul petto."
+   },
+   "es": {
+    "titre": "Si te paras en la ropa",
+    "texte": "Te fijas en el esfuerzo. Hals pintó cada pliegue de la enorme gorguera blanca de Anna van der Aar, y su mano apoyada en el pecho."
+   },
+   "pt-BR": {
+    "titre": "Se você para nas roupas",
+    "texte": "Você repara no esforço. Hals pintou cada dobra da enorme gola branca de Anna van der Aar, e a mão dela pousada no peito."
+   },
+   "nl": {
+    "titre": "Als je bij de kleren blijft hangen",
+    "texte": "Jij ziet moeite. Hals schilderde elke plooi van de enorme witte kraag van Anna van der Aar, en haar hand op haar borst."
+   },
+   "pl": {
+    "titre": "Jeśli zatrzymujesz się na ubraniu",
+    "texte": "Zauważasz wysiłek. Hals namalował każdą fałdę ogromnej białej kryzy Anny van der Aar i jej dłoń opartą na piersi."
+   },
+   "tr": {
+    "titre": "Kıyafetlerde duruyorsan",
+    "texte": "Emeği fark edersin. Hals, Anna van der Aar'ın kocaman beyaz yakalığının her kıvrımını ve göğsüne dayadığı elini resmetti."
+   },
+   "sr": {
+    "titre": "Ako zastaneš kod odeće",
+    "texte": "Primećuješ trud. Hals je naslikao svaki nabor ogromne bele krage Anne van der Aar i njenu ruku na grudima."
+   },
+   "hu": {
+    "titre": "Ha a ruhánál állsz meg",
+    "texte": "Észreveszed az igyekezetet. Hals megfestette Anna van der Aar hatalmas fehér gallérjának minden redőjét, és a mellkasán nyugvó kezét."
+   },
+   "ro": {
+    "titre": "Dacă te oprești la haine",
+    "texte": "Observi efortul. Hals a pictat fiecare pliu al gulerului alb uriaș purtat de Anna van der Aar și mâna ei sprijinită pe piept."
+   },
+   "lv": {
+    "titre": "Ja apstājies pie apģērba",
+    "texte": "Tu pamani pūles. Halss uzgleznoja katru ieloci Annas van der Āras milzīgajā baltajā apkaklē un viņas roku, kas balstās uz krūtīm."
+   },
+   "cs": {
+    "titre": "Když se zastavíš u oblečení",
+    "texte": "Všímáš si snahy. Hals namaloval každý záhyb obrovského bílého okruží Anny van der Aar i její ruku položenou na hrudi."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/ingres-madame-cave.jpg",
+   "en": {
+    "titre": "If you stop at the profile",
+    "texte": "You notice what people don't show. Ingres painted Madame Cavé in profile, looking down, lost in her own thoughts. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Wenn du beim Profil stehen bleibst",
+    "texte": "Dir fällt auf, was Menschen nicht zeigen. Ingres malte Madame Cavé im Profil, den Blick gesenkt, in Gedanken versunken. Ich sehe mir täglich ein Gemälde auf Artura an, und jetzt entdecke ich überall Details."
+   },
+   "fr": {
+    "titre": "Si tu t'arrêtes sur le profil",
+    "texte": "Tu remarques ce que les gens ne montrent pas. Ingres a peint Madame Cavé de profil, les yeux baissés, perdue dans ses pensées. Je regarde un tableau par jour sur Artura, et je repère des détails partout."
+   },
+   "it": {
+    "titre": "Se ti fermi sul profilo",
+    "texte": "Noti ciò che le persone non mostrano. Ingres ha dipinto Madame Cavé di profilo, lo sguardo basso, persa nei suoi pensieri. Guardo un quadro al giorno su Artura, e ora colgo dettagli ovunque."
+   },
+   "es": {
+    "titre": "Si te paras en el perfil",
+    "texte": "Te fijas en lo que la gente no enseña. Ingres pintó a Madame Cavé de perfil, con la mirada baja, perdida en sus pensamientos. Miro un cuadro al día en Artura, y ahora pillo detalles por todas partes."
+   },
+   "pt-BR": {
+    "titre": "Se você para no perfil",
+    "texte": "Você repara no que as pessoas não mostram. Ingres pintou Madame Cavé de perfil, olhando para baixo, perdida nos próprios pensamentos. Vejo um quadro por dia com Artura, e agora pego detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Als je bij het profiel blijft hangen",
+    "texte": "Jij ziet wat mensen niet laten zien. Ingres schilderde Madame Cavé en profil, met neergeslagen blik, verzonken in haar eigen gedachten. Ik bekijk elke dag één schilderij in Artura, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Jeśli zatrzymujesz się na profilu",
+    "texte": "Zauważasz to, czego ludzie nie pokazują. Ingres namalował Madame Cavé z profilu, ze spuszczonym wzrokiem, zatopioną w myślach. Codziennie oglądam jeden obraz w aplikacji Artura i teraz wszędzie wyłapuję szczegóły."
+   },
+   "tr": {
+    "titre": "Profilde duruyorsan",
+    "texte": "İnsanların göstermediğini fark edersin. Ingres, Madame Cavé'yi profilden, gözleri aşağıda, kendi düşüncelerine dalmış hâlde resmetti. Artura'da her gün bir tabloya bakıyorum ve artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Ako zastaneš kod profila",
+    "texte": "Primećuješ ono što ljudi ne pokazuju. Ingres je naslikao Madame Cavé iz profila, oborenog pogleda, zadubljenu u svoje misli. Svaki dan gledam jednu sliku u aplikaciji Artura i sada svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Ha a profilnál állsz meg",
+    "texte": "Észreveszed, amit mások nem mutatnak. Ingres profilból festette meg Madame Cavé-t, lesütött szemmel, gondolataiba merülve. Az Artura alkalmazásban naponta nézek meg egy festményt, és most mindenhol látom a részleteket."
+   },
+   "ro": {
+    "titre": "Dacă te oprești la profil",
+    "texte": "Observi ce nu arată oamenii. Ingres a pictat-o pe Madame Cavé din profil, cu privirea în jos, pierdută în gândurile ei. Mă uit la un tablou pe zi pe Artura și acum prind detalii peste tot."
+   },
+   "lv": {
+    "titre": "Ja apstājies pie profila",
+    "texte": "Tu pamani to, ko cilvēki neparāda. Engrs uzgleznoja madāmu Kavē profilā, ar nolaistu skatienu, iegrimušu savās domās. Lietotnē Artura es katru dienu aplūkoju vienu gleznu, un tagad pamanu detaļas visur."
+   },
+   "cs": {
+    "titre": "Když se zastavíš u profilu",
+    "texte": "Všímáš si toho, co lidé neukazují. Ingres namaloval madame Cavé z profilu, s pohledem dolů, ponořenou do vlastních myšlenek. V aplikaci Artura se každý den dívám na jeden obraz a teď si všímám detailů všude."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/ingres-cave.jpg",
+   "en": {
+    "titre": "If you stop at the smile",
+    "texte": "You look for warmth. Ingres gave Edmond Cavé the smallest smile, the kind you only see if you stay a second longer."
+   },
+   "de": {
+    "titre": "Wenn du beim Lächeln stehen bleibst",
+    "texte": "Du suchst Wärme. Ingres gab Edmond Cavé das kleinste Lächeln, das man nur sieht, wenn man eine Sekunde länger bleibt."
+   },
+   "fr": {
+    "titre": "Si tu t'arrêtes sur le sourire",
+    "texte": "Tu cherches la chaleur. Ingres a donné à Edmond Cavé le plus petit des sourires, celui qu'on ne voit que si on reste une seconde de plus."
+   },
+   "it": {
+    "titre": "Se ti fermi sul sorriso",
+    "texte": "Cerchi il calore. Ingres ha dato a Edmond Cavé il più piccolo dei sorrisi, quello che vedi solo se resti un secondo in più."
+   },
+   "es": {
+    "titre": "Si te paras en la sonrisa",
+    "texte": "Buscas calidez. Ingres le dio a Edmond Cavé la sonrisa más pequeña, de esas que solo ves si te quedas un segundo más."
+   },
+   "pt-BR": {
+    "titre": "Se você para no sorriso",
+    "texte": "Você busca calor humano. Ingres deu a Edmond Cavé o menor dos sorrisos, daqueles que você só vê se ficar um segundo a mais."
+   },
+   "nl": {
+    "titre": "Als je bij de glimlach blijft hangen",
+    "texte": "Jij zoekt warmte. Ingres gaf Edmond Cavé de kleinste glimlach, het soort dat je pas ziet als je een seconde langer kijkt."
+   },
+   "pl": {
+    "titre": "Jeśli zatrzymujesz się na uśmiechu",
+    "texte": "Szukasz ciepła. Ingres dał Edmondowi Cavé najmniejszy uśmiech, taki, który widać dopiero, gdy patrzysz sekundę dłużej."
+   },
+   "tr": {
+    "titre": "Gülümsemede duruyorsan",
+    "texte": "Sıcaklık ararsın. Ingres, Edmond Cavé'ye en küçük gülümsemeyi verdi; ancak bir saniye daha uzun bakarsan göreceğin türden."
+   },
+   "sr": {
+    "titre": "Ako zastaneš kod osmeha",
+    "texte": "Tražiš toplinu. Ingres je Edmondu Cavéu dao najmanji osmeh, onaj koji vidiš tek ako ostaneš sekund duže."
+   },
+   "hu": {
+    "titre": "Ha a mosolynál állsz meg",
+    "texte": "A melegséget keresed. Ingres a legapróbb mosolyt adta Edmond Cavé-nak, olyat, amit csak akkor látsz, ha egy másodperccel tovább maradsz."
+   },
+   "ro": {
+    "titre": "Dacă te oprești la zâmbet",
+    "texte": "Cauți căldura. Ingres i-a dat lui Edmond Cavé cel mai discret zâmbet, genul pe care îl vezi doar dacă mai rămâi o secundă."
+   },
+   "lv": {
+    "titre": "Ja apstājies pie smaida",
+    "texte": "Tu meklē siltumu. Engrs Edmonam Kavē uzgleznoja pavisam mazu smaidu, tādu, ko redzi tikai tad, ja paliec sekundi ilgāk."
+   },
+   "cs": {
+    "titre": "Když se zastavíš u úsměvu",
+    "texte": "Hledáš vřelost. Ingres dal Edmondu Cavému ten nejmenší úsměv, takový, který uvidíš, jen když zůstaneš o vteřinu déle."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

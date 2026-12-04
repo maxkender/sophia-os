@@ -6,6 +6,10 @@ Deno.test("routage : chaque famille de catégories a son bot", () => {
   assertEquals(botResponsable({ categorie: "connexion" }), "new_cohort_bot");
   assertEquals(botResponsable({ categorie: "compte" }), "new_cohort_bot");
   assertEquals(botResponsable({ categorie: "compte", ruul: true }), "ruul_bot");
+  // 03/12 : Mellow (le bot de la paie, comme Ruul).
+  assertEquals(botResponsable({ categorie: "compte", mellow: true }), "ruul_bot");
+  assertEquals(botResponsable({ categorie: "mellow_carte" }), "ruul_bot");
+  assertEquals(botResponsable({ categorie: "mellow" }), "ruul_bot");
   assertEquals(botResponsable({ categorie: "posting" }), "control_bot");
   assertEquals(botResponsable({ categorie: "posts" }), "control_bot");
   assertEquals(botResponsable({ categorie: "warmup" }), "control_bot");

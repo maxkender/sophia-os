@@ -43,7 +43,7 @@ import {
 } from "./dimancheContexte";
 import { marquerRituelFait } from "./rituelsFaits";
 import { TD } from "./TableauComptes";
-import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
+import { plateformeDe, useIdsMellow, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
 
 const P = "autoOnglets.decisions.dimanche";
 
@@ -55,7 +55,7 @@ const jour = (iso: string | null | undefined) =>
   iso ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
 
 const CHOIX: readonly ChoixDimanche[] = ["keep", "mardi", "reporter", "kill"];
-// Parcours Ruul (point 8) : « Start Tuesday » et « Postpone » sont pour Upwork seulement ; un posteur Ruul
+// Parcours Ruul (point 8) : « Start Tuesday » et « Postpone » sont pour Upwork seulement ; un posteur Ruul (ou Mellow, 03/12)
 // pas prêt passe tout seul au lundi suivant (moteur du parcours Ruul).
 const CHOIX_RUUL: readonly ChoixDimanche[] = ["keep", "kill"];
 const CODES: readonly CodeKill[] = ["stop", "retrait", "rien_fait", "autre"];
@@ -318,10 +318,12 @@ export function CheckWarmup() {
   const [brouillons, setBrouillons] = React.useState<Record<string, Brouillon>>({});
   const [bilan, setBilan] = React.useState<string | null>(null);
   const idsRuul = useIdsRuul();
+  // 03/12 (Max) : un posteur Mellow (hors US) suit le même circuit qu'un posteur Ruul (Keep ou Kill).
+  const idsMellow = useIdsMellow();
   const plateforme = usePlateformeDecisions();
   const liste = React.useMemo(
-    () => (lu.data ?? []).filter((l) => !plateforme || plateformeDe(idsRuul, l.poster_id) === plateforme),
-    [lu.data, plateforme, idsRuul],
+    () => (lu.data ?? []).filter((l) => !plateforme || plateformeDe(idsRuul, l.poster_id, idsMellow) === plateforme),
+    [lu.data, plateforme, idsRuul, idsMellow],
   );
   const conv = useConversations(liste.map((l) => l.poster_id), liste.map((l) => l.contrat_id));
   const ctx = (id: string) => contexte.data?.get(id);
@@ -433,7 +435,7 @@ export function CheckWarmup() {
                   b={brouillonDe(l)}
                   onChoix={(b) => setBrouillons((v) => ({ ...v, [l.poster_id]: b }))}
                   r={resumes.data?.get(l.poster_id)}
-                  ruul={idsRuul.has(l.poster_id)}
+                  ruul={idsRuul.has(l.poster_id) || idsMellow.has(l.poster_id)}
                 />
               ))}
             </TBody>

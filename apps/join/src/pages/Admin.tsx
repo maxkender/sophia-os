@@ -53,7 +53,7 @@ const NOM_ETAPE = Object.fromEntries(ETAPES.map((e) => [e.cle, e.nom])) as Recor
 const STATUT: Record<string, string> = { envoye: "envoyé", bloque: "bloqué (test : pas un testeur)", simule: "simulé" };
 
 /** 0858 : les drapeaux de join_reel, dans l'ordre de l'enchaînement. */
-const NOM_REEL: Record<string, string> = { compte_os: "compte OS", acces: "bienvenue", ruul: "invitation Ruul", rappels: "rappels", whatsapp: "WhatsApp" };
+const NOM_REEL: Record<string, string> = { compte_os: "compte OS", acces: "bienvenue", ruul: "invitation Ruul (US ; Mellow : fonction mellow)", rappels: "rappels", whatsapp: "WhatsApp" };
 
 const dateHeure = (iso: string) =>
   new Date(iso).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" });
@@ -169,7 +169,7 @@ function FicheCandidat({ id, onFermer, onDecide }: { id: string; onFermer: () =>
       {f.signature && (
         <>
           <h3 className="legal__st">Signature</h3>
-          <p>{dateHeure(f.signature.signe_at)} · {f.signature.version} · « {f.signature.nom_legal} » · Ruul : {f.signature.ruul_email}</p>
+          <p>{dateHeure(f.signature.signe_at)} · {f.signature.version} · « {f.signature.nom_legal} » · {String(c.pays).toUpperCase() === "US" ? "Ruul" : "Mellow"} : {f.signature.ruul_email}</p>
         </>
       )}
       {f.etapes.length > 0 && (

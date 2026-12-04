@@ -1,0 +1,709 @@
+{
+ "id": "pt-045",
+ "source": null,
+ "titre": {
+  "en": "museum habits that make you sound like an art historian",
+  "fr": "des habitudes au musée qui te font parler comme une historienne de l'art",
+  "es": "hábitos en el museo que te hacen hablar como una historiadora del arte",
+  "es-419": "hábitos en el museo que te hacen hablar como historiadora del arte",
+  "it": "abitudini al museo che ti fanno parlare come una storica dell'arte",
+  "tr": "seni bir sanat tarihçisi gibi konuşturan müze alışkanlıkları",
+  "pt-BR": "hábitos no museu que te fazem falar como uma historiadora da arte",
+  "sl": "muzejske navade, zaradi katerih zveniš kot umetnostna zgodovinarka",
+  "de": "gewohnheiten im museum, mit denen du wie eine kunsthistorikerin klingst",
+  "sk": "návyky v múzeu, vďaka ktorým znieš ako historička umenia",
+  "sv": "museivanor som får dig att låta som en konsthistoriker",
+  "hu": "múzeumi szokások, amiktől úgy beszélsz, mint egy művészettörténész",
+  "sr": "navike u muzeju zbog kojih zvučiš kao istoričarka umetnosti"
+ },
+ "legendes": {
+  "en": "museums stopped being boring the day I changed how I look. save it for your next visit <3 #girlblogger #arthistory #museum #learning #thatgirl",
+  "fr": "les musées ont arrêté d'être ennuyeux le jour où j'ai changé ma façon de regarder. enregistre pour ta prochaine visite <3 #girlblogger #histoiredelart #musee #apprendre #thatgirl",
+  "es": "los museos dejaron de ser aburridos el día que cambié mi forma de mirar. guárdalo para tu próxima visita <3 #girlblogger #historiadelarte #museo #aprender #thatgirl",
+  "es-419": "los museos dejaron de ser aburridos el día que cambié mi forma de mirar. guárdalo para tu próxima visita <3 #girlblogger #historiadelarte #museo #aprender #thatgirl",
+  "it": "i musei hanno smesso di essere noiosi il giorno in cui ho cambiato modo di guardare. salvalo per la prossima visita <3 #girlblogger #storiadellarte #museo #imparare #thatgirl",
+  "tr": "bakış şeklimi değiştirdiğim gün müzeler sıkıcı olmaktan çıktı. bir sonraki ziyaretin için kaydet <3 #girlblogger #sanattarihi #müze #öğrenmek #thatgirl",
+  "pt-BR": "os museus deixaram de ser chatos no dia em que mudei meu jeito de olhar. salva pra sua próxima visita <3 #girlblogger #historiadaarte #museu #aprender #thatgirl",
+  "sl": "muzeji so nehali biti dolgočasni tisti dan, ko sem spremenila, kako gledam. shrani za naslednji obisk <3 #girlblogger #umetnostnazgodovina #muzej #učenje #thatgirl",
+  "de": "museen waren nicht mehr langweilig, als ich anders hingeschaut habe. speicher es für deinen nächsten besuch <3 #girlblogger #kunstgeschichte #museum #lernen #thatgirl",
+  "sk": "múzeá prestali byť nudné v deň, keď som zmenila, ako sa pozerám. ulož si to na ďalšiu návštevu <3 #girlblogger #dejinyumenia #muzeum #ucenie #thatgirl",
+  "sv": "museer slutade vara tråkiga den dagen jag ändrade hur jag tittar. spara till ditt nästa besök <3 #girlblogger #konsthistoria #museum #lärande #thatgirl",
+  "hu": "a múzeumok akkor szűntek meg unalmasak lenni, amikor másképp kezdtem nézni. mentsd el a következő látogatásra <3 #girlblogger #művészettörténet #múzeum #tanulás #thatgirl",
+  "sr": "muzeji su prestali da budu dosadni onog dana kad sam promenila način gledanja. sačuvaj za sledeću posetu <3 #girlblogger #istorijaumetnosti #muzej #ucenje #thatgirl"
+ },
+ "musique": {
+  "titre": "Float in a Waking Dream",
+  "url": "https://www.tiktok.com/music/Float-in-a-Waking-Dream-7699850974151755812"
+ },
+ "notes": "Full test (BLEO, 03/12) : accroche neuve chez nous (« museum habits… sound like an art historian »), au gabarit des listes d'habitudes de @polytay (famille « things that made me smarter »). Faits : une étude au Met (Smith & Smith, 2001) a mesuré moins de 30 secondes en moyenne devant chaque œuvre (27 s, vrai) ; dans le portrait de l'Armada (vers 1588), Élisabeth Ire pose la main sur un globe (vrai). Photos neuves (tableaux du domaine public, salles de musée sans visage), cta B.",
+ "banque": {
+  "images/banque/couv-galerie-trois-tableaux.jpg": "4c646c6b-8ef9-4d59-af2b-92d01c5144de",
+  "images/banque/couv-manet-oranges-detail.jpg": "36385b40-bbd9-4144-922e-0a76d5099734",
+  "images/banque/musee-grand-tableau-visiteurs.jpg": "081464e0-826e-4ea9-b9e4-dd0a2e366d6d",
+  "images/banque/galerie-photos-sombre.jpg": "5c31a209-0de6-4e33-aa1e-0bb3c64f5c3d",
+  "images/banque/grimshaw-tamise-nuit.jpg": "9b447d6a-32ec-49df-8696-56b9678381b4",
+  "images/banque/tableau-riviere-soleil.jpg": "09180745-9f10-42a7-b420-fc6a7294aefc",
+  "images/banque/statues-salle-sombre.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30",
+  "images/banque/tombeau-marbre-eglise.jpg": "027656c7-9439-4542-83a1-b3a5d4c3cecc",
+  "images/banque/portrait-armada-main-globe.jpg": "67c65287-781e-4234-8729-b719ffc8bb10",
+  "images/banque/tableau-fontaine-colonne.jpg": "52d715e8-28cd-4c68-94eb-4e3ec8939a50",
+  "images/banque/tableau-chapelle-lampe.jpg": "0c34c758-791a-4bd4-95df-7f0f5ec40be2"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-galerie-trois-tableaux.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-manet-oranges-detail.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 530
+   },
+   "en": {
+    "titre": "museum habits that\nmake you sound like\nan art historian"
+   },
+   "fr": {
+    "titre": "des habitudes au\nmusée qui te font\nparler comme une\nhistorienne de l'art"
+   },
+   "es": {
+    "titre": "hábitos en el\nmuseo que te hacen\nhablar como una\nhistoriadora del arte"
+   },
+   "es-419": {
+    "titre": "hábitos en el\nmuseo que te hacen\nhablar como\nhistoriadora del arte"
+   },
+   "it": {
+    "titre": "abitudini al museo\nche ti fanno parlare\ncome una storica\ndell'arte"
+   },
+   "tr": {
+    "titre": "seni bir sanat\ntarihçisi gibi\nkonuşturan müze\nalışkanlıkları"
+   },
+   "pt-BR": {
+    "titre": "hábitos no museu\nque te fazem falar\ncomo uma\nhistoriadora da arte"
+   },
+   "sl": {
+    "titre": "muzejske navade,\nzaradi katerih zveniš\nkot umetnostna\nzgodovinarka"
+   },
+   "de": {
+    "titre": "gewohnheiten im\nmuseum, mit denen\ndu wie eine\nkunsthistorikerin\nklingst"
+   },
+   "sk": {
+    "titre": "návyky v múzeu,\nvďaka ktorým znieš\nako historička\numenia"
+   },
+   "sv": {
+    "titre": "museivanor som\nfår dig att låta\nsom en\nkonsthistoriker"
+   },
+   "hu": {
+    "titre": "múzeumi szokások,\namiktől úgy\nbeszélsz, mint egy\nművészettörténész"
+   },
+   "sr": {
+    "titre": "navike u muzeju\nzbog kojih zvučiš\nkao istoričarka\numetnosti"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/musee-grand-tableau-visiteurs.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/galerie-photos-sombre.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. one painting, not fifty",
+    "paragraphes": [
+     "Walk past everything and stop at one painting for ten minutes. a study at the met found people spend under 30 seconds on each artwork.",
+     "You leave with one painting you really know, instead of fifty you forgot"
+    ]
+   },
+   "fr": {
+    "titre": "1. un tableau, pas cinquante",
+    "paragraphes": [
+     "Passe devant tout et arrête-toi dix minutes devant un seul tableau. une étude au met a montré qu'on passe moins de 30 secondes devant chaque œuvre.",
+     "Tu repars avec un tableau que tu connais vraiment, au lieu de cinquante oubliés"
+    ]
+   },
+   "es": {
+    "titre": "1. un cuadro, no cincuenta",
+    "paragraphes": [
+     "Pasa de largo todo y detente diez minutos frente a un solo cuadro. un estudio en el met vio que pasamos menos de 30 segundos frente a cada obra.",
+     "Te vas con un cuadro que de verdad conoces, en vez de cincuenta que olvidaste"
+    ]
+   },
+   "es-419": {
+    "titre": "1. un cuadro, no cincuenta",
+    "paragraphes": [
+     "Pasa de largo todo y quédate diez minutos frente a un solo cuadro. un estudio en el met encontró que pasamos menos de 30 segundos frente a cada obra.",
+     "Te vas con un cuadro que de verdad conoces, en vez de cincuenta que olvidaste"
+    ]
+   },
+   "it": {
+    "titre": "1. un quadro, non cinquanta",
+    "paragraphes": [
+     "Passa oltre tutto e fermati dieci minuti davanti a un solo quadro. uno studio al met ha scoperto che restiamo meno di 30 secondi davanti a ogni opera.",
+     "Esci con un quadro che conosci davvero, invece di cinquanta dimenticati"
+    ]
+   },
+   "tr": {
+    "titre": "1. elli değil, tek bir tablo",
+    "paragraphes": [
+     "Her şeyin önünden geç ve tek bir tablonun önünde on dakika dur. met'te yapılan bir çalışma, her eserin önünde 30 saniyeden az durduğumuzu buldu.",
+     "Unuttuğun elli tablo yerine, gerçekten tanıdığın bir tabloyla çıkarsın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. um quadro, não cinquenta",
+    "paragraphes": [
+     "Passe direto por tudo e pare dez minutos diante de um só quadro. um estudo no met descobriu que a gente fica menos de 30 segundos diante de cada obra.",
+     "Você sai com um quadro que conhece de verdade, em vez de cinquenta que esqueceu"
+    ]
+   },
+   "sl": {
+    "titre": "1. ena slika, ne petdeset",
+    "paragraphes": [
+     "Pojdi mimo vsega in se ustavi deset minut pred eno samo sliko. raziskava v muzeju met je pokazala, da pred vsako umetnino stojimo manj kot 30 sekund.",
+     "Odideš z eno sliko, ki jo res poznaš, namesto petdesetih pozabljenih"
+    ]
+   },
+   "de": {
+    "titre": "1. ein bild, nicht fünfzig",
+    "paragraphes": [
+     "Geh an allem vorbei und bleib zehn minuten vor einem einzigen bild stehen. eine studie im met ergab, dass wir vor jedem werk weniger als 30 sekunden verbringen.",
+     "Du gehst mit einem bild, das du wirklich kennst, statt mit fünfzig vergessenen"
+    ]
+   },
+   "sk": {
+    "titre": "1. jeden obraz, nie päťdesiat",
+    "paragraphes": [
+     "Prejdi okolo všetkého a zastav sa na desať minút pri jednom obraze. štúdia v múzeu met zistila, že pri každom diele strávime menej ako 30 sekúnd.",
+     "Odídeš s jedným obrazom, ktorý naozaj poznáš, namiesto päťdesiatich zabudnutých"
+    ]
+   },
+   "sv": {
+    "titre": "1. en målning, inte femtio",
+    "paragraphes": [
+     "Gå förbi allt och stanna tio minuter framför en enda målning. en studie på met visade att vi stannar under 30 sekunder vid varje verk.",
+     "Du går därifrån med en målning du verkligen känner, i stället för femtio du glömt"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy festmény, nem ötven",
+    "paragraphes": [
+     "Menj el minden mellett, és állj meg tíz percre egyetlen festmény előtt. egy met-beli kutatás szerint egy mű előtt átlagosan kevesebb mint 30 másodpercet töltünk.",
+     "Egy festménnyel távozol, amit tényleg ismersz, ötven elfelejtett helyett"
+    ]
+   },
+   "sr": {
+    "titre": "1. jedna slika, ne pedeset",
+    "paragraphes": [
+     "Prođi pored svega i zastani deset minuta ispred jedne slike. istraživanje u muzeju met pokazalo je da ispred svakog dela provedemo manje od 30 sekundi.",
+     "Odeš sa jednom slikom koju stvarno poznaješ, umesto pedeset zaboravljenih"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/grimshaw-tamise-nuit.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/tableau-riviere-soleil.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. look before you read",
+    "paragraphes": [
+     "Look first and guess the story: the time of day, the season, who's waiting for whom. then read the label.",
+     "You remember the painting, not just its name"
+    ]
+   },
+   "fr": {
+    "titre": "2. regarde avant de lire",
+    "paragraphes": [
+     "Regarde d'abord et devine l'histoire : l'heure, la saison, qui attend qui. ensuite seulement, lis le cartel.",
+     "Tu te souviens du tableau, pas seulement de son nom"
+    ]
+   },
+   "es": {
+    "titre": "2. mira antes de leer",
+    "paragraphes": [
+     "Mira primero y adivina la historia: la hora, la estación, quién espera a quién. luego lee la cartela.",
+     "Te acuerdas del cuadro, no solo de su nombre"
+    ]
+   },
+   "es-419": {
+    "titre": "2. mira antes de leer",
+    "paragraphes": [
+     "Mira primero y adivina la historia: la hora, la estación, quién espera a quién. después lee la ficha.",
+     "Te acuerdas del cuadro, no solo de su nombre"
+    ]
+   },
+   "it": {
+    "titre": "2. guarda prima di leggere",
+    "paragraphes": [
+     "Guarda prima e indovina la storia: l'ora, la stagione, chi aspetta chi. poi leggi la didascalia.",
+     "Ti ricordi il quadro, non solo il suo nome"
+    ]
+   },
+   "tr": {
+    "titre": "2. okumadan önce bak",
+    "paragraphes": [
+     "Önce bak ve hikâyeyi tahmin et: günün saati, mevsim, kim kimi bekliyor. sonra etiketi oku.",
+     "Tablonun sadece adını değil, kendisini hatırlarsın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. olhe antes de ler",
+    "paragraphes": [
+     "Olhe primeiro e adivinhe a história: a hora do dia, a estação, quem espera quem. depois leia a legenda.",
+     "Você lembra do quadro, não só do nome dele"
+    ]
+   },
+   "sl": {
+    "titre": "2. glej, preden bereš",
+    "paragraphes": [
+     "Najprej glej in ugani zgodbo: uro, letni čas, kdo koga čaka. šele nato preberi napis.",
+     "Zapomniš si sliko, ne samo njenega imena"
+    ]
+   },
+   "de": {
+    "titre": "2. erst schauen, dann lesen",
+    "paragraphes": [
+     "Schau zuerst und rate die geschichte: die tageszeit, die jahreszeit, wer auf wen wartet. erst dann liest du das schild.",
+     "Du erinnerst dich an das bild, nicht nur an seinen namen"
+    ]
+   },
+   "sk": {
+    "titre": "2. najprv sa pozri, potom čítaj",
+    "paragraphes": [
+     "Najprv sa pozri a hádaj príbeh: denná doba, ročné obdobie, kto na koho čaká. potom si prečítaj popis.",
+     "Zapamätáš si obraz, nie len jeho názov"
+    ]
+   },
+   "sv": {
+    "titre": "2. titta innan du läser",
+    "paragraphes": [
+     "Titta först och gissa historien: tid på dagen, årstid, vem som väntar på vem. läs skylten sen.",
+     "Du minns målningen, inte bara dess namn"
+    ]
+   },
+   "hu": {
+    "titre": "2. előbb nézd, aztán olvasd",
+    "paragraphes": [
+     "Először nézd meg, és találd ki a történetet: napszak, évszak, ki vár kire. csak utána olvasd el a táblát.",
+     "A festményre emlékszel, nem csak a címére"
+    ]
+   },
+   "sr": {
+    "titre": "2. gledaj pre nego što čitaš",
+    "paragraphes": [
+     "Prvo gledaj i pogodi priču: doba dana, godišnje doba, ko koga čeka. tek onda pročitaj natpis.",
+     "Pamtiš sliku, a ne samo njen naziv"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/statues-salle-sombre.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson before I go",
+    "paragraphes": [
+     "Sophia gives me one lesson a day, written by actual professors. the art history ones are why I know what I'm looking at.",
+     "Ten minutes the night before, and the museum suddenly makes sense"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon avant d'y aller",
+    "paragraphes": [
+     "Sophia me donne une leçon par jour, écrite par de vrais profs. celles d'histoire de l'art, c'est grâce à elles que je sais ce que je regarde.",
+     "Dix minutes la veille, et le musée prend tout son sens"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección antes de ir",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. gracias a las de historia del arte sé lo que estoy mirando.",
+     "Diez minutos la noche antes, y de repente el museo tiene sentido"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección antes de ir",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. gracias a las de historia del arte sé lo que estoy viendo.",
+     "Diez minutos la noche anterior, y de pronto el museo tiene sentido"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione prima di andare",
+    "paragraphes": [
+     "Sophia mi dà una lezione al giorno, scritta da veri professori. è grazie a quelle di storia dell'arte che so cosa sto guardando.",
+     "Dieci minuti la sera prima, e il museo all'improvviso ha senso"
+    ]
+   },
+   "tr": {
+    "titre": "3. gitmeden önce bir ders",
+    "paragraphes": [
+     "Sophia bana her gün gerçek profesörlerin yazdığı bir ders veriyor. neye baktığımı sanat tarihi dersleri sayesinde biliyorum.",
+     "Bir gece önce on dakika, ve müze birden anlam kazanıyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula antes de ir",
+    "paragraphes": [
+     "O Sophia me dá uma aula por dia, escrita por professores de verdade. é graças às de história da arte que eu sei o que estou olhando.",
+     "Dez minutos na noite anterior, e o museu de repente faz sentido"
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija pred obiskom",
+    "paragraphes": [
+     "Sophia mi da eno lekcijo na dan, ki jo napišejo pravi profesorji. zaradi tistih iz umetnostne zgodovine vem, kaj gledam.",
+     "Deset minut večer prej, in muzej naenkrat dobi smisel"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion vorher",
+    "paragraphes": [
+     "Sophia gibt mir eine lektion am tag, geschrieben von echten professoren. dank der kunstgeschichte-lektionen weiß ich, was ich sehe.",
+     "Zehn minuten am abend davor, und das museum ergibt plötzlich sinn"
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia pred návštevou",
+    "paragraphes": [
+     "Sophia mi dáva jednu lekciu denne od skutočných profesorov. vďaka lekciám dejín umenia viem, na čo sa pozerám.",
+     "Desať minút večer predtým, a múzeum zrazu dáva zmysel"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion innan jag går",
+    "paragraphes": [
+     "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. tack vare konsthistorielektionerna vet jag vad jag tittar på.",
+     "Tio minuter kvällen innan, och museet blir plötsligt begripligt"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke indulás előtt",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. a művészettörténeti leckéknek köszönhetem, hogy tudom, mit nézek.",
+     "Tíz perc előző este, és a múzeumnak hirtelen értelme lesz"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija pre odlaska",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. zahvaljujući lekcijama iz istorije umetnosti znam šta gledam.",
+     "Deset minuta veče pre, i muzej odjednom ima smisla"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/tombeau-marbre-eglise.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/portrait-armada-main-globe.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. look at the hands",
+    "paragraphes": [
+     "Look at the hands first. in the armada portrait, elizabeth I rests hers on a globe: a queen with the world under her fingers.",
+     "Hands tell you what the artist wanted you to feel, and almost nobody looks at them"
+    ]
+   },
+   "fr": {
+    "titre": "4. regarde les mains",
+    "paragraphes": [
+     "Regarde d'abord les mains. dans le portrait de l'armada, élisabeth ire pose la sienne sur un globe : une reine avec le monde sous les doigts.",
+     "Les mains disent ce que l'artiste voulait te faire ressentir, et presque personne ne les regarde"
+    ]
+   },
+   "es": {
+    "titre": "4. mira las manos",
+    "paragraphes": [
+     "Mira primero las manos. en el retrato de la armada, isabel i apoya la suya sobre un globo: una reina con el mundo bajo los dedos.",
+     "Las manos te dicen lo que el artista quería que sintieras, y casi nadie las mira"
+    ]
+   },
+   "es-419": {
+    "titre": "4. mira las manos",
+    "paragraphes": [
+     "Mira primero las manos. en el retrato de la armada, isabel i apoya la suya sobre un globo: una reina con el mundo bajo los dedos.",
+     "Las manos te dicen lo que el artista quería que sintieras, y casi nadie las ve"
+    ]
+   },
+   "it": {
+    "titre": "4. guarda le mani",
+    "paragraphes": [
+     "Guarda prima le mani. nel ritratto dell'armada, elisabetta i appoggia la sua su un globo: una regina con il mondo sotto le dita.",
+     "Le mani dicono cosa l'artista voleva farti sentire, e quasi nessuno le guarda"
+    ]
+   },
+   "tr": {
+    "titre": "4. ellere bak",
+    "paragraphes": [
+     "Önce ellere bak. armada portresi'nde kraliçe elizabeth elini bir kürenin üstüne koyar: dünya parmaklarının altında bir kraliçe.",
+     "Eller, sanatçının sana ne hissettirmek istediğini söyler, ve neredeyse kimse onlara bakmaz"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. olhe as mãos",
+    "paragraphes": [
+     "Olhe primeiro as mãos. no retrato da armada, elizabeth i apoia a dela sobre um globo: uma rainha com o mundo sob os dedos.",
+     "As mãos dizem o que o artista queria que você sentisse, e quase ninguém olha pra elas"
+    ]
+   },
+   "sl": {
+    "titre": "4. poglej roke",
+    "paragraphes": [
+     "Najprej poglej roke. na portretu armade elizabeta i. položi svojo na globus: kraljica s svetom pod prsti.",
+     "Roke povedo, kaj je umetnik hotel, da čutiš, in skoraj nihče jih ne pogleda"
+    ]
+   },
+   "de": {
+    "titre": "4. schau auf die hände",
+    "paragraphes": [
+     "Schau zuerst auf die hände. im armada-porträt legt elisabeth i. ihre auf einen globus: eine königin mit der welt unter den fingern.",
+     "Hände verraten, was der künstler dich fühlen lassen wollte, und fast niemand schaut hin"
+    ]
+   },
+   "sk": {
+    "titre": "4. pozri sa na ruky",
+    "paragraphes": [
+     "Najprv sa pozri na ruky. na portréte armady alžbeta i. kladie svoju na glóbus: kráľovná so svetom pod prstami.",
+     "Ruky prezradia, čo chcel umelec, aby si cítila, a takmer nikto sa na ne nepozerá"
+    ]
+   },
+   "sv": {
+    "titre": "4. titta på händerna",
+    "paragraphes": [
+     "Titta på händerna först. i armadaporträttet vilar elisabet i sin hand på en jordglob: en drottning med världen under fingrarna.",
+     "Händerna visar vad konstnären ville att du skulle känna, och nästan ingen tittar på dem"
+    ]
+   },
+   "hu": {
+    "titre": "4. nézd a kezeket",
+    "paragraphes": [
+     "Először a kezeket nézd. az armada-portrén i. erzsébet egy földgömbön nyugtatja a kezét: királynő, ujjai alatt a világ.",
+     "A kezek elárulják, mit akart érezni a művész, és szinte senki sem nézi őket"
+    ]
+   },
+   "sr": {
+    "titre": "4. pogledaj ruke",
+    "paragraphes": [
+     "Prvo pogledaj ruke. na portretu armade elizabeta i drži svoju na globusu: kraljica sa svetom pod prstima.",
+     "Ruke otkrivaju šta je umetnik želeo da osetiš, a skoro niko ih ne gleda"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/tableau-fontaine-colonne.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/tableau-chapelle-lampe.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. go back to the same one",
+    "paragraphes": [
+     "Visit the same painting every season. the light, your mood and what you notice all change.",
+     "It becomes your painting, and you'll talk about it like an old friend"
+    ]
+   },
+   "fr": {
+    "titre": "5. reviens voir le même",
+    "paragraphes": [
+     "Va voir le même tableau à chaque saison. la lumière, ton humeur et ce que tu remarques, tout change.",
+     "Il devient ton tableau, et tu en parles comme d'une vieille amie"
+    ]
+   },
+   "es": {
+    "titre": "5. vuelve al mismo",
+    "paragraphes": [
+     "Visita el mismo cuadro cada estación. la luz, tu humor y lo que notas, todo cambia.",
+     "Se convierte en tu cuadro, y hablas de él como de una vieja amiga"
+    ]
+   },
+   "es-419": {
+    "titre": "5. regresa al mismo",
+    "paragraphes": [
+     "Visita el mismo cuadro cada temporada. la luz, tu ánimo y lo que notas, todo cambia.",
+     "Se vuelve tu cuadro, y hablas de él como de una vieja amiga"
+    ]
+   },
+   "it": {
+    "titre": "5. torna dallo stesso",
+    "paragraphes": [
+     "Visita lo stesso quadro ogni stagione. la luce, il tuo umore e ciò che noti, tutto cambia.",
+     "Diventa il tuo quadro, e ne parli come di una vecchia amica"
+    ]
+   },
+   "tr": {
+    "titre": "5. aynı tabloya geri dön",
+    "paragraphes": [
+     "Aynı tabloyu her mevsim ziyaret et. ışık, ruh hâlin ve fark ettiklerin, hepsi değişir.",
+     "O senin tablon olur, ve ondan eski bir dost gibi bahsedersin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. volte ao mesmo quadro",
+    "paragraphes": [
+     "Visite o mesmo quadro a cada estação. a luz, o seu humor e o que você nota, tudo muda.",
+     "Ele vira o seu quadro, e você fala dele como de uma velha amiga"
+    ]
+   },
+   "sl": {
+    "titre": "5. vrni se k isti sliki",
+    "paragraphes": [
+     "Isto sliko obišči vsak letni čas. svetloba, tvoje razpoloženje in to, kar opaziš, vse se spremeni.",
+     "Postane tvoja slika, in o njej govoriš kot o stari prijateljici"
+    ]
+   },
+   "de": {
+    "titre": "5. geh zum selben bild zurück",
+    "paragraphes": [
+     "Besuch dasselbe bild in jeder jahreszeit. das licht, deine laune und was dir auffällt, alles ändert sich.",
+     "Es wird dein bild, und du sprichst darüber wie über eine alte freundin"
+    ]
+   },
+   "sk": {
+    "titre": "5. vráť sa k tomu istému",
+    "paragraphes": [
+     "Navštív ten istý obraz každé ročné obdobie. svetlo, tvoja nálada a to, čo si všimneš, všetko sa mení.",
+     "Stane sa tvojím obrazom, a hovoríš o ňom ako o starej priateľke"
+    ]
+   },
+   "sv": {
+    "titre": "5. gå tillbaka till samma",
+    "paragraphes": [
+     "Besök samma målning varje årstid. ljuset, ditt humör och det du lägger märke till, allt förändras.",
+     "Den blir din målning, och du pratar om den som om en gammal vän"
+    ]
+   },
+   "hu": {
+    "titre": "5. térj vissza ugyanahhoz",
+    "paragraphes": [
+     "Látogasd meg ugyanazt a festményt minden évszakban. a fény, a hangulatod és amit észreveszel, minden változik.",
+     "A te festményed lesz, és úgy beszélsz róla, mint egy régi barátnőről"
+    ]
+   },
+   "sr": {
+    "titre": "5. vrati se istoj slici",
+    "paragraphes": [
+     "Posećuj istu sliku svakog godišnjeg doba. svetlo, tvoje raspoloženje i ono što primetiš, sve se menja.",
+     "Postane tvoja slika, i pričaš o njoj kao o staroj prijateljici"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

@@ -341,6 +341,39 @@ async function relances(corps: Record<string, unknown>) {
  * langue. { cle, objet, corps ({prenom}), poster_ids?, limite? (120), executer? }. Sans executer : l'aperçu (combien,
  * le texte anglais). Chaque envoi est noté dans mellow_evenements (empreinte « annonce:cle:poster ») : jamais deux fois.
  */
+/**
+ * 04/12 : nouvelle invitation Mellow à une autre adresse (Mellow refuse les adresses Outlook / Hotmail à l'inscription).
+ * Corps : { poster_id, email, executer? }. Sans executer : aperçu seulement. L'ancienne adresse est gardée dans
+ * mellow_evenements (nom « reinvitation »).
+ */
+async function reinviter(corps: Record<string, unknown>) {
+  const posterId = String(corps.poster_id ?? "").trim();
+  const email = String(corps.email ?? "").trim().toLowerCase();
+  if (!/^[0-9a-f-]{36}$/.test(posterId)) return { ok: false, error: "poster_id invalide" };
+  if (!/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(email)) return { ok: false, error: "email invalide" };
+  const { data: avant, error } = await supabase.from("mellow_posteurs").select("email, freelancer_uuid, inscrit").eq("poster_id", posterId).maybeSingle();
+  if (error) throw new Error(error.message);
+  if (avant?.inscrit) return { ok: false, error: "déjà inscrit chez Mellow : rien à réinviter" };
+  if (avant?.email === email) return { ok: false, error: "même adresse que l'invitation actuelle" };
+  if (corps.executer !== true) return { ok: true, apercu: true, ancienne: avant?.email ?? null, nouvelle: email };
+  let f: { uuid?: string; freelancerId?: number; id?: number };
+  try {
+    f = await appelBrut("POST", "/customer/freelancers", { email, sendEmail: true, inEnglish: true }, coffre);
+  } catch (e) {
+    return { ok: false, error: messageErreur(e) };
+  }
+  await supabase.from("mellow_evenements").insert({
+    empreinte: `reinvitation:${posterId}:${email}`, nom: "reinvitation", poster_id: posterId,
+    corps: { ancienne: avant?.email ?? null, ancien_uuid: avant?.freelancer_uuid ?? null, nouvelle: email }, resultat: "envoye",
+  });
+  const { error: e2 } = await supabase.from("mellow_posteurs").upsert({
+    poster_id: posterId, email, invite_at: new Date().toISOString(), freelancer_uuid: f.uuid ?? null,
+    freelancer_id: f.freelancerId ?? f.id ?? null, erreur: null,
+  }, { onConflict: "poster_id" });
+  if (e2) throw new Error(e2.message);
+  return { ok: true, nouvelle: email, freelancer_uuid: f.uuid ?? null };
+}
+
 async function annonce(corps: Record<string, unknown>) {
   const cle = String(corps.cle ?? "").trim();
   const objet = String(corps.objet ?? "").trim();
@@ -464,6 +497,8 @@ Deno.serve(async (request) => {
           : null;
         return json({ ok: true, freelancer_id: f.freelancerId ?? f.id ?? null, freelancer_uuid: f.uuid ?? null, lien });
       }
+      case "reinviter":
+        return json(await reinviter(corps));
       case "annonce":
         return json(await annonce(corps));
       case "inviter":

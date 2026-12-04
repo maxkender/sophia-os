@@ -1,0 +1,109 @@
+{
+ "id": "fa-078",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Ways To Fall Asleep Faster"
+ },
+ "legendes": {
+  "en": "3 Ways To Fall Asleep Faster #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
+ },
+ "notes": "cta C, Sophia en 3e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : the military method, 4-7-8 breathing, fix your sleep schedule. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 WAYS",
+       "bronze": true
+      }
+     ],
+     "TO FALL ASLEEP",
+     [
+      {
+       "t": "FASTER",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE MILITARY",
+     "METHOD"
+    ],
+    "video": {
+     "id": "zpBj5Z1TbyU",
+     "titre": "How to Fall Asleep in 2 Minutes (Military Technique)",
+     "chaine": "Justin Agustin",
+     "vues": "12M views",
+     "date": "4 years ago",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZkWJ4PkB_nOGESU9M6CM-XZUW_V7aRr0AT534gukhYCw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "4-7-8",
+     "BREATHING"
+    ],
+    "video": {
+     "id": "qV3hccsqqKM",
+     "titre": "Fall Asleep Faster with the 4-7-8 Breathing Technique",
+     "chaine": "AskDoctorJo",
+     "vues": "647K views",
+     "date": "6 years ago",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhLXGaBbpSXiPTbIh7ymQ1cPm1P8Bq_Way7frUkULVag=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "SWAP SCROLLING",
+     "FOR LEARNING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FIX YOUR",
+     "SLEEP SCHEDULE"
+    ],
+    "video": {
+     "id": "BZQmtSmYjaM",
+     "titre": "How to Fix Your Sleep Schedule Fast | Tips for Back to School, Insomnia, and Children",
+     "chaine": "Nordic Naturals",
+     "vues": "446K views",
+     "date": "6 years ago",
+     "duree": "7:40",
+     "avatar": "https://yt3.ggpht.com/sI0S2RyUy2Jb-V-KT7NGm66PyLln7dhtXeQ9AFtb7db_1kBtx672DtWjmAu58FaP9jj3KJwiJQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

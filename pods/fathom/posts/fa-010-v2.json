@@ -7,17 +7,19 @@
  },
  "titre": {
   "en": "5 Ways to Build Peak Intelligence",
-  "de": "5 Wege zu maximaler Intelligenz"
+  "de": "5 Wege zu maximaler Intelligenz",
+  "pt-BR": "5 maneiras de turbinar sua inteligência"
  },
  "legendes": {
   "en": "5 Ways to Build Peak Intelligence #intelligence #learnontiktok #selfimprovement",
-  "de": "5 Wege zu maximaler Intelligenz #intelligenz #lernenmittiktok #selbstverbesserung"
+  "de": "5 Wege zu maximaler Intelligenz #intelligenz #lernenmittiktok #selbstverbesserung",
+  "pt-BR": "5 maneiras de turbinar sua inteligência #inteligencia #aprendanotiktok #autodesenvolvimento"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "remplace fa-010 (carte UnSwipe retirée). L'étape 2 « PROTECT YOUR ATTENTION » redevient une étape normale avec sa vraie vidéo YouTube native (TED-Ed en anglais, Quarks en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier.",
+ "notes": "remplace fa-010 (carte UnSwipe retirée). L'étape 2 « PROTECT YOUR ATTENTION » redevient une étape normale avec sa vraie vidéo YouTube native (TED-Ed en anglais, Quarks en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
  "slides": [
   {
    "type": "couverture",
@@ -44,6 +46,26 @@
      ],
      "ZU MAXIMALER",
      "INTELLIGENZ"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "MANEIRAS DE"
+      }
+     ],
+     "TURBINAR SUA",
+     [
+      {
+       "t": "INTELIGÊNCIA",
+       "bronze": true
+      }
+     ]
     ]
    }
   },
@@ -79,6 +101,21 @@
      "duree": "5:35",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mXwzCF70YX7CnGDjnK18lZ52cgti7IKnKC0Y4qojKKQg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDA ALGO",
+     "DIFÍCIL"
+    ],
+    "video": {
+     "id": "TVHUs67kwRk",
+     "titre": "Como Aprender TUDO Que Quiser: Técnica Feynman (5 Passos)",
+     "chaine": "Eureka!",
+     "vues": "5,1 mi visualizações",
+     "date": "há 7 anos",
+     "duree": "7:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lEiX15MGmvyp5vev7AAtB2CxEN4iwJySocJ0zuJ48RWUQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -111,6 +148,21 @@
      "date": "vor 3 Jahren",
      "duree": "13:40",
      "avatar": "https://yt3.ggpht.com/TWwkTB8iRu6fJXo0cHUkHMVghpV1j3jCIdyRaAaQMhywwWKcNr-R-Fqc9Uxrhxy8HzYZt0Wjxg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "PROTEJA SUA",
+     "ATENÇÃO"
+    ],
+    "video": {
+     "id": "gHXDnm6dnJc",
+     "titre": "COMO MELHORAR O FOCO E A CONCENTRAÇÃO?",
+     "chaine": "DOUTOR AJUDA",
+     "vues": "318 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "5:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVg8GVA7dOXyB8g285Sj7lG9mOpjnmrOj2dsU_Wv9NBg=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -145,6 +197,21 @@
      "duree": "9:11",
      "avatar": "https://yt3.ggpht.com/VxDvZppAf1oq-LhGfyaTSL2_mGksOgZae7QVSrBjLk6GVI8Yt-acFjFfzLmYdc74vbRkk2ruVw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "LEIA LIVROS",
+     "DIFÍCEIS"
+    ],
+    "video": {
+     "id": "3JOqa3ZXsL0",
+     "titre": "Como Ler Livros Difíceis (e não desistir)",
+     "chaine": "Corre de PhD",
+     "vues": "74 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "22:27",
+     "avatar": "https://yt3.ggpht.com/tWWhDWilU1B5nONPfpoVwZVTLvT_zNbAGagzPmt0Xakyoop-2NlCCTMH5y40q35oaKLg5KKdO5Q=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -173,6 +240,19 @@
      "texte": [
       "lerne jeden Tag etwas Neues,",
       "in 5 Minuten."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "ALIMENTE SUA",
+     "CURIOSIDADE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo todo dia,",
+      "em 5 minutos."
      ]
     }
    }
@@ -207,6 +287,21 @@
      "date": "vor 1 Jahr",
      "duree": "11:37",
      "avatar": "https://yt3.ggpht.com/TWwkTB8iRu6fJXo0cHUkHMVghpV1j3jCIdyRaAaQMhywwWKcNr-R-Fqc9Uxrhxy8HzYZt0Wjxg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "PRIORIZE O",
+     "SONO PROFUNDO"
+    ],
+    "video": {
+     "id": "xSYkc9J8UjU",
+     "titre": "Como dormir melhor... de acordo com a ciência",
+     "chaine": "Ciência Todo Dia",
+     "vues": "2,3 mi visualizações",
+     "date": "há 2 anos",
+     "duree": "12:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

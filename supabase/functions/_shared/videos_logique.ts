@@ -1,5 +1,5 @@
 /**
- * Vidéos « fond + texte » (0947) : les règles pures, testées à part.
+ * Vidéos « fond + texte » (0951) : les règles pures, testées à part.
  *
  * Une vidéo de ce format = un slideshow d'une slide : un fond (MP4 sans texte
  * ni son) et un texte que le poster pose dans TikTok. Le texte vient d'une

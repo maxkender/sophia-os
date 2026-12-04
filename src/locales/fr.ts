@@ -6744,7 +6744,7 @@ export const fr = {
       usage_other: "utilisée {{count}} fois",
       scene: "photo {{id}}",
     },
-    // 4/12 : vidéos « fond + texte » (/admin/videos, migration 0947).
+    // 4/12 : vidéos « fond + texte » (/admin/videos, migration 0951).
     videos: {
       titre: "Vidéos",
       description:

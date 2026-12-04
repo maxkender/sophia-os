@@ -2109,7 +2109,7 @@ async function placerSophiaSurDeck(
 }
 
 /**
- * Vidéo « fond + texte » (0947) : une seule slide, donc pas de slide à
+ * Vidéo « fond + texte » (0951) : une seule slide, donc pas de slide à
  * remplacer. Sophia se glisse DANS le texte, l'accroche intacte
  * (placement_texte_video.ts). Renvoie la raison d'un refus, ou `null` une fois
  * le deck écrit. Jamais de texte de repli : il écraserait le texte de la vidéo.

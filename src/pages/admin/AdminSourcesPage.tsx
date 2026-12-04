@@ -1218,7 +1218,7 @@ function FormAjoutSource({ niches, onFermer, initial }: { niches: NicheLabel[]; 
   const { t } = useTranslation();
   const queryClient = useQueryClient();
   const [mode, setMode] = React.useState<"compte" | "lien" | "video">("compte");
-  // 0947 : un label vidéo ne reçoit ni compte ni slideshow, seulement des vidéos (mode « Vidéo »).
+  // 0951 : un label vidéo ne reçoit ni compte ni slideshow, seulement des vidéos (mode « Vidéo »).
   const nichesSlideshow = niches.filter((n) => n.format !== "video");
   const nichesVideo = niches.filter((n) => n.format === "video");
   const [handle, setHandle] = React.useState(initial?.handle ?? "");

@@ -1,4 +1,4 @@
-// Vidéos « fond + texte » (migration 0947, fonction `contenus-video`) : les
+// Vidéos « fond + texte » (migration 0951, fonction `contenus-video`) : les
 // règles pures de la page /admin/videos et de l'import de la page Sources.
 
 export type StatutFond = "en_cours" | "pret" | "echec";

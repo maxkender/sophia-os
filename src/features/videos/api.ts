@@ -1,4 +1,4 @@
-// Vidéos « fond + texte » (migration 0947) : tout passe par la fonction
+// Vidéos « fond + texte » (migration 0951) : tout passe par la fonction
 // `contenus-video`, sauf le dépôt d'un MP4 fourni, que la page pose elle-même
 // dans `medias/fonds-video/bruts/` (l'admin y écrit, politique 0102) avant que
 // la fonction ne le nettoie.

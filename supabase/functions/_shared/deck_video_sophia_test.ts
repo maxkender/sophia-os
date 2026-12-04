@@ -1,5 +1,5 @@
 /**
- * Deck SOPHIA d'une vidéo « fond + texte » (0947) : une seule slide.
+ * Deck SOPHIA d'une vidéo « fond + texte » (0951) : une seule slide.
  *
  * Le placement des slideshows n'a aucune position permise sur un deck d'une
  * slide (jamais la slide 1) ; il retombait sur `placementParDefaut`, qui

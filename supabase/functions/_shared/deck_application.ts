@@ -485,7 +485,7 @@ function baseHashtags(slides: readonly SlideLangue[], ligne: LigneCible): SlideL
 }
 
 /**
- * Vidéo « fond + texte » (0947) : une seule slide, l'application se glisse
+ * Vidéo « fond + texte » (0951) : une seule slide, l'application se glisse
  * DANS le texte, l'accroche intacte (placement_texte_video.ts). Même base
  * source, même traduction (`slides_base` de la langue), même prompt maître et
  * même angle que les slideshows ; seuls la consigne de sortie et les filtres

@@ -1,5 +1,5 @@
 /**
- * Vidéos « fond + texte » (0947), page /admin/videos et import ciblé de la
+ * Vidéos « fond + texte » (0951), page /admin/videos et import ciblé de la
  * page Sources. Admin seulement (JWT revérifié par `assertAuthorised`).
  *
  *   { action: "etat" }                                          → labels vidéo, contenus, fonds

@@ -15,7 +15,7 @@ import {
   variantesTexteValides,
 } from "./placement_texte_video.ts";
 
-// Le texte de la vidéo d'exemple (lu par Gemini, 0947).
+// Le texte de la vidéo d'exemple (lu par Gemini, 0951).
 const TEXTE = "my dream is a little niche\n\nwaking up early to study in a quiet library\n\nwith a coffee and a good book";
 const ACCROCHE = "my dream is a little niche";
 

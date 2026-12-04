@@ -80,7 +80,7 @@ verify_jwt = false
 [functions.creation-manuelle]
 verify_jwt = false
 
-# 0947 : vidéos « fond + texte » (page /admin/videos, import ciblé de la page Sources). JWT admin revérifié par la fonction.
+# 0951 : vidéos « fond + texte » (page /admin/videos, import ciblé de la page Sources). JWT admin revérifié par la fonction.
 [functions.contenus-video]
 verify_jwt = false
 

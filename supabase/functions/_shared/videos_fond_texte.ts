@@ -1,5 +1,5 @@
 /**
- * Vidéos « fond + texte » (0947) : import d'une vidéo TikTok (on n'en garde que
+ * Vidéos « fond + texte » (0951) : import d'une vidéo TikTok (on n'en garde que
  * le texte), fond monté depuis la banque d'ambiance (Fal) ou fourni, puis
  * validation en contenu d'une slide, sur un label vidéo. Ensuite, c'est le
  * BLEO des slideshows. Les règles pures sont dans `videos_logique.ts`.

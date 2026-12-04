@@ -49,7 +49,7 @@ function contenu(p: Partial<ContenuVideo>): ContenuVideo {
   };
 }
 
-describe("vidéos fond + texte (0947)", () => {
+describe("vidéos fond + texte (0951)", () => {
   it("étape : texte, puis fond prêt et choisi, puis prête", () => {
     expect(etapeContenu(contenu({ texte: "  " }))).toBe("texte");
     expect(etapeContenu(contenu({}))).toBe("fond");

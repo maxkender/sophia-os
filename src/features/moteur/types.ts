@@ -573,7 +573,7 @@ export interface Label {
   application_id: string;
   /** Label manuel (UGCV…) : jamais tiré par l'OS, posé à la main par l'admin (0661). */
   manuel: boolean;
-  /** 0947 : `video` = ne porte que des vidéos « fond + texte » ; absent avant la migration = slideshow. */
+  /** 0951 : `video` = ne porte que des vidéos « fond + texte » ; absent avant la migration = slideshow. */
   format?: "slideshow" | "video";
   /** Genre imposé pour les prénoms TikTok des créateurs de ce label. */
   genre: LabelGenre | null;

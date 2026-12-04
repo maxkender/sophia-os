@@ -1,5 +1,5 @@
 /**
- * Placement d'une application DANS le texte d'une vidéo « fond + texte » (0947).
+ * Placement d'une application DANS le texte d'une vidéo « fond + texte » (0951).
  *
  * Une vidéo est un slideshow d'une seule slide : il n'y a pas de slide à
  * remplacer, et les placements de slideshow (`integrateSophia`,

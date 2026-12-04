@@ -45,7 +45,7 @@ import { cn, messageErreur } from "@/lib/utils";
 const INTERVALLE_SUIVI_MS = 4000;
 
 /**
- * Vidéos « fond + texte » (0947) : une vidéo TikTok importée dont on ne garde
+ * Vidéos « fond + texte » (0951) : une vidéo TikTok importée dont on ne garde
  * que le texte, un fond monté depuis la banque d'ambiance (Fal) ou fourni, puis
  * la validation qui fait entrer le contenu dans BLEO, sur un label vidéo.
  */

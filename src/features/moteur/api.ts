@@ -6833,7 +6833,7 @@ export async function creerLabel(
     genre?: "homme" | "femme";
     /** @deprecated Ignoré : les applications d'un label vivent dans `label_applications`. */
     application_id?: string | null;
-    /** 0947 : un label vidéo (« fond + texte »). Envoyé seulement s'il vaut `video`. */
+    /** 0951 : un label vidéo (« fond + texte »). Envoyé seulement s'il vaut `video`. */
     format?: "slideshow" | "video";
   },
 ): Promise<Label> {

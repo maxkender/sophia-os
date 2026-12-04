@@ -1,4 +1,4 @@
--- 0947 : les vidéos « fond + texte » (demande de Max du 04/12).
+-- 0951 : les vidéos « fond + texte » (demande de Max du 04/12).
 --
 -- Une vidéo de ce format, c'est un slideshow d'UNE slide : un fond (un MP4 sans
 -- texte ni son) et un texte, que le poster pose lui-même dans TikTok, comme il
@@ -27,7 +27,7 @@
 -- ⚠️ Tant que l'assignation et la page du poster ne savent pas servir une slide
 -- vidéo (étape suivante), ne mettre AUCUN compte sur un label `format = video`.
 --
--- Additive. ❌ Pas encore appliquée.
+-- Additive. ✅ Appliquée le 04/12 (MCP).
 -- Retour arrière : drop trigger contenu_labels_meme_format on contenu_labels ;
 -- drop function contenu_labels_meme_format ; alter table contenus drop column
 -- fond_video_id, drop column video_source, drop column format ; drop table
@@ -43,7 +43,7 @@ alter table public.labels drop constraint if exists labels_format_check;
 alter table public.labels
   add constraint labels_format_check check (format in ('slideshow', 'video'));
 comment on column public.labels.format is
-  'slideshow (défaut) ou video (0947) : un label vidéo ne porte que des contenus vidéo (un fond MP4 + un texte).';
+  'slideshow (défaut) ou video (0951) : un label vidéo ne porte que des contenus vidéo (un fond MP4 + un texte).';
 
 alter table public.contenus
   add column if not exists format text not null default 'slideshow';
@@ -51,7 +51,7 @@ alter table public.contenus drop constraint if exists contenus_format_check;
 alter table public.contenus
   add constraint contenus_format_check check (format in ('slideshow', 'video'));
 comment on column public.contenus.format is
-  'slideshow (défaut) ou video (0947) : une seule slide, son fond est `fond_video_id`, son texte est la slide 1 du deck.';
+  'slideshow (défaut) ou video (0951) : une seule slide, son fond est `fond_video_id`, son texte est la slide 1 du deck.';
 
 -- Un contenu vidéo naît de la page Vidéos, pas de l'import ni de la création manuelle.
 alter table public.contenus drop constraint if exists contenus_creation_mode_check;
@@ -61,7 +61,7 @@ alter table public.contenus
 alter table public.contenus
   add column if not exists video_source jsonb;
 comment on column public.contenus.video_source is
-  'Contenu vidéo (0947) : ce que Gemini a lu de la vidéo source (textes et leurs moments, nombre de plans, durée d''un plan, ambiance, mots-clés), plus la taille et la durée données par Apify.';
+  'Contenu vidéo (0951) : ce que Gemini a lu de la vidéo source (textes et leurs moments, nombre de plans, durée d''un plan, ambiance, mots-clés), plus la taille et la durée données par Apify.';
 
 -- 2. Les fonds.
 create table if not exists public.fonds_video (
@@ -91,7 +91,7 @@ create table if not exists public.fonds_video (
 );
 
 comment on table public.fonds_video is
-  'Fonds des contenus vidéo (0947) : un MP4 sans texte ni son, monté depuis la banque (Fal) ou fourni, nettoyé de ses traces.';
+  'Fonds des contenus vidéo (0951) : un MP4 sans texte ni son, monté depuis la banque (Fal) ou fourni, nettoyé de ses traces.';
 
 create index if not exists fonds_video_contenu_idx on public.fonds_video (contenu_id);
 
@@ -103,7 +103,7 @@ create policy fonds_video_admin on public.fonds_video
 alter table public.contenus
   add column if not exists fond_video_id uuid references public.fonds_video (id) on delete set null;
 comment on column public.contenus.fond_video_id is
-  'Contenu vidéo (0947) : le fond retenu (un MP4 prêt de fonds_video).';
+  'Contenu vidéo (0951) : le fond retenu (un MP4 prêt de fonds_video).';
 
 -- 3. Garde : un contenu ne va que sur un label de son format.
 create or replace function public.contenu_labels_meme_format()
@@ -117,7 +117,7 @@ begin
   select format into f_contenu from public.contenus where id = new.contenu_id;
   select format into f_label from public.labels where id = new.label_id;
   if f_contenu is distinct from f_label then
-    raise exception 'Un contenu % ne va pas sur un label % (0947)', f_contenu, f_label
+    raise exception 'Un contenu % ne va pas sur un label % (0951)', f_contenu, f_label
       using errcode = 'check_violation';
   end if;
   return new;

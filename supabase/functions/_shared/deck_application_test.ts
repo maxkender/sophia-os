@@ -1266,7 +1266,7 @@ Deno.test("positionImageNeutre / refusImageConcurrente : autre slide la plus pro
 });
 
 // ---------------------------------------------------------------------------
-// Vidéo « fond + texte » (0947) : une seule slide, l'application va DANS le texte.
+// Vidéo « fond + texte » (0951) : une seule slide, l'application va DANS le texte.
 // ---------------------------------------------------------------------------
 
 const ARTURA: ApplicationMoteur = {

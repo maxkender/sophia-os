@@ -101,6 +101,15 @@ Chaque décision de Max sur un cas qui peut revenir devient une règle, dans la 
 Une PR par lot de règles, tests Deno verts, merge = déploiement. Le lundi, dans le récap : les règles ajoutées la semaine
 passée et combien de demandes le bot a réglées seul.
 
+## WhatsApp avec Max (04/12, migration 0959, réglage `support_whatsapp_max`, éteint par défaut)
+
+Quand le réglage est allumé, l'OS envoie aussi les points `propose` de `audit_problemes` à Max sur WhatsApp (un message
+par point, code « P12 », table `whatsapp_max_problemes`). Ses réponses sont dans `whatsapp_max_reponses` : un « ok » /
+« non » met `decision` (et `statut` valide / refuse) sur la ligne d'audit, comme une réponse dans le fil Slack.
+Quand Max écrit « grok ? » ou « creuse », une ligne d'audit `whatsapp_max:<code>:…` est créée : l'analyser comme un point
+normal, puis renvoyer la réponse dans son fil WhatsApp avec la fonction `whatsapp`, action
+`max_analyse_repondre { code, texte }` (en français, cause + solution), et passer la ligne d'audit à `fait`.
+
 ## Ne jamais
 
 Toucher au système d'onboarding et de tickets d'Adrien (Join) ; envoyer un message à quelqu'un qui n'a pas donné son accord

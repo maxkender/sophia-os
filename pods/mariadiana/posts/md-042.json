@@ -1,0 +1,90 @@
+{
+ "id": "md-042",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "57a1c80d-6f70-4ce2-a2ef-6830f00d02cf",
+ "titre": {
+  "en": "Masterpieces By Women Nobody Taught Us About"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #womenartists #rosabonheur #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/bonheur-sevrage.jpg": {
+   "musee": "The Met",
+   "id": "435703",
+   "titre": "Weaning the Calves",
+   "artiste": "Rosa Bonheur",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/435703"
+  },
+  "images/oeuvres/vigee-julie.jpg": {
+   "musee": "The Met",
+   "id": "438132",
+   "titre": "Julie Le Brun (1780–1819) Looking in a Mirror",
+   "artiste": "Elisabeth Louise Vigée Le Brun",
+   "date": "1787",
+   "url": "https://www.metmuseum.org/art/collection/search/438132"
+  },
+  "images/oeuvres/morisot-rose.jpg": {
+   "musee": "The Met",
+   "id": "438009",
+   "titre": "The Pink Dress (Albertie-Marguerite Carré, later Madame Ferdinand-Henri Himmes, 1854–1935)",
+   "artiste": "Berthe Morisot",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/438009"
+  }
+ },
+ "banque": {
+  "images/banque/c-main-sombre.jpg": "56b7cf29-b039-46fb-a2a5-7dfee48dcd6f"
+ },
+ "notes": "Déclinaison G2 de md-010 (« Paintings By Women History Tried To Forget », 0/3 dans la boîte du 4/12) : même promesse (des peintres femmes oubliées), autres mots. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Rosa Bonheur, Le Sevrage des veaux (1879) : « permission de travestissement » de la préfecture de police pour porter le pantalon (marchés aux chevaux) ; Légion d'honneur en 1865, première artiste femme décorée. Élisabeth Vigée Le Brun, Julie Le Brun au miroir (1787) : Julie née en 1780 ; départ de Paris en octobre 1789, retour en 1802. Berthe Morisot, La Robe rose (vers 1870) : seule femme de la première exposition impressionniste (1874) ; épouse Eugène Manet en décembre 1874. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de la banque de l'OS (id dans `banque`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/banque/c-main-sombre.jpg",
+   "en": {
+    "titre": "Masterpieces By Women Nobody Taught Us About"
+   },
+   "cadrage": {
+    "x": 1
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/bonheur-sevrage.jpg",
+   "en": {
+    "titre": "Weaning the Calves",
+    "texte": "was painted in 1879 by Rosa Bonheur. To sketch animals at the Paris markets, she needed a police permit to wear trousers. In 1865 she became the first woman artist to receive the Legion of Honour.",
+    "artiste": "Rosa Bonheur"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vigee-julie.jpg",
+   "en": {
+    "titre": "Julie Le Brun Looking in a Mirror",
+    "texte": "shows the painter's daughter at seven. In 1789 Élisabeth Vigée Le Brun fled the Revolution with Julie and spent twelve years in exile. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Élisabeth Vigée Le Brun"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/morisot-rose.jpg",
+   "en": {
+    "titre": "The Pink Dress",
+    "texte": "was painted around 1870 by Berthe Morisot. In 1874 she was the only woman in the first Impressionist exhibition, and that same year she married Manet's brother, Eugène.",
+    "artiste": "Berthe Morisot"
+   }
+  }
+ ]
+}

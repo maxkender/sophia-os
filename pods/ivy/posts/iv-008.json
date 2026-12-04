@@ -1,0 +1,366 @@
+{
+ "id": "iv-008",
+ "theme": "cuaderno",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7674683022356040967",
+  "vues": 33000,
+  "publie_le": "2026-08-16",
+  "accroche": "¿Cansado de estudiar y no aprender nada?"
+ },
+ "titre": {
+  "es": "¿Lees un libro y a la semana no recuerdas nada?",
+  "en": "Read a book and remember nothing a week later?",
+  "sr": "Pročitaš knjigu, a za nedelju dana ništa ne pamtiš?",
+  "hu": "Elolvasol egy könyvet, és egy hét múlva semmire sem emlékszel?",
+  "it": "Leggi un libro e dopo una settimana non ricordi niente?",
+  "ro": "Citești o carte și după o săptămână nu-ți mai amintești nimic?",
+  "de": "Du liest ein Buch und weißt nach einer Woche nichts mehr?"
+ },
+ "legendes": {
+  "es": "Guárdalo para tu próximo libro 📚✨ #lectura #libros #estudiar #memoria #fyp",
+  "en": "Save this for your next book 📚✨ #reading #books #study #memory #fyp",
+  "sr": "Sačuvaj za sledeću knjigu 📚✨ #čitanje #knjige #učenje #pamćenje #fyp",
+  "hu": "Mentsd el a következő könyvedhez 📚✨ #olvasás #könyvek #tanulás #memória #fyp",
+  "it": "Salvalo per il tuo prossimo libro 📚✨ #lettura #libri #studio #memoria #fyp",
+  "ro": "Salvează pentru următoarea carte 📚✨ #lectura #carti #invatare #memorie #fyp",
+  "de": "Speicher dir das für dein nächstes Buch 📚✨ #lesen #bücher #lernen #gedächtnis #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7627692912205187861"
+ },
+ "notes": "Full test : accroche neuve « ¿Lees un libro y a la semana no recuerdas nada? », au format cuaderno de sa famille « técnicas de estudio » (33 k). Trois conseils de lecture à nous (lire avec une question, chercher le contexte, résumer en trois phrases), sans chiffre ni étude cités. Artura au point 2 (« Busca el contexto »), logo au rendu, avec le Juan de Pareja de Velázquez (1650, Met 437869). Objets du Met détourés sans IA, repris de nos posts. 7 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/objets/oiseau-paradis.png": {
+   "musee": "The Met",
+   "id": "206504",
+   "titre": "Bird of paradise (quetzal) (one of a pair)",
+   "artiste": "Meissen Manufactory",
+   "date": "1733",
+   "url": "https://www.metmuseum.org/art/collection/search/206504"
+  },
+  "images/objets/dame-echecs.png": {
+   "musee": "The Met",
+   "id": "201581",
+   "titre": "Chessman (Queen)",
+   "artiste": "Elkington & Co.",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/201581"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/oeuvres/juan-pareja.jpg": {
+   "musee": "The Met",
+   "id": "437869",
+   "titre": "Juan de Pareja (ca. 1608–1670)",
+   "artiste": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "1650",
+   "url": "https://www.metmuseum.org/art/collection/search/437869"
+  },
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/athena-chouette.png": {
+   "musee": "The Met",
+   "id": "254648",
+   "titre": "Bronze statuette of Athena flying her owl",
+   "artiste": "",
+   "date": "ca. 460 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/254648"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/oiseau-paradis.png",
+     "x": 820,
+     "y": 70,
+     "l": 200,
+     "rot": 8
+    },
+    {
+     "image": "images/objets/dame-echecs.png",
+     "x": 800,
+     "y": 960,
+     "l": 200,
+     "rot": -6
+    },
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 40,
+     "y": 1000,
+     "l": 240,
+     "rot": -8
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Lees un libro y",
+     "a la semana no",
+     "recuerdas nada?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Read a book and",
+     "remember nothing",
+     "a week later?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Pročitaš knjigu,",
+     "a za nedelju dana",
+     "ništa ne pamtiš?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Elolvasol egy",
+     "könyvet, és egy hét",
+     "múlva semmire",
+     "sem emlékszel?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Leggi un libro e",
+     "dopo una settimana",
+     "non ricordi niente?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Citești o carte și",
+     "după o săptămână",
+     "nu-ți mai amintești",
+     "nimic?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Du liest ein Buch",
+     "und weißt nach einer",
+     "Woche nichts mehr?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 40,
+     "y": 930,
+     "l": 380,
+     "rot": -12
+    }
+   ],
+   "es": {
+    "titre": "Lee con una pregunta",
+    "texte": "Antes de empezar, escribe qué quieres descubrir en el libro",
+    "encadre": "Leer buscando una respuesta mantiene tu atención activa y te ayuda a quedarte con lo **importante**"
+   },
+   "en": {
+    "titre": "Read with a question",
+    "texte": "Before you start, write down what you want to find out from the book",
+    "encadre": "Reading to find an answer keeps your attention active and helps you keep what **matters**"
+   },
+   "sr": {
+    "titre": "Čitaj sa pitanjem",
+    "texte": "Pre nego što počneš, zapiši šta želiš da saznaš iz knjige",
+    "encadre": "Kad čitaš tražeći odgovor, pažnja ti ostaje budna i lakše zadržiš ono **važno**"
+   },
+   "hu": {
+    "titre": "Olvass egy kérdéssel",
+    "texte": "Mielőtt elkezded, írd le, mit szeretnél megtudni a könyvből",
+    "encadre": "Ha választ keresel olvasás közben, a figyelmed ébren marad, és megjegyzed a **lényeget**"
+   },
+   "it": {
+    "titre": "Leggi con una domanda",
+    "texte": "Prima di iniziare, scrivi cosa vuoi scoprire nel libro",
+    "encadre": "Leggere cercando una risposta tiene viva l'attenzione e ti aiuta a ricordare ciò che è **importante**"
+   },
+   "ro": {
+    "titre": "Citește cu o întrebare",
+    "texte": "Înainte să începi, scrie ce vrei să afli din carte",
+    "encadre": "Când citești căutând un răspuns, atenția rămâne trează și reții ce e **important**"
+   },
+   "de": {
+    "titre": "Lies mit einer Frage",
+    "texte": "Schreib vor dem Lesen auf, was du in dem Buch herausfinden willst",
+    "encadre": "Wer beim Lesen eine Antwort sucht, bleibt aufmerksam und behält das **Wichtige**"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/juan-pareja.jpg",
+     "x": 60,
+     "y": 820,
+     "l": 330,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 310,
+     "y": 1160,
+     "l": 140
+    }
+   ],
+   "es": {
+    "titre": "Busca el contexto",
+    "texte": "Sitúa lo que lees en su época: quién vivía, qué se pintaba",
+    "encadre": "Con **Artura** ves cada día una obra y su época: así la historia que lees tiene imagen"
+   },
+   "en": {
+    "titre": "Look for the context",
+    "texte": "Place what you read in its time: who lived then, what was painted",
+    "encadre": "With **Artura** you see one artwork a day and its era: the history you read gets a picture"
+   },
+   "sr": {
+    "titre": "Traži kontekst",
+    "texte": "Smesti ono što čitaš u njegovo doba: ko je tada živeo, šta se slikalo",
+    "encadre": "U aplikaciji **Artura** svaki dan vidiš jedno delo i njegovo doba: istorija o kojoj čitaš dobija sliku"
+   },
+   "hu": {
+    "titre": "Keresd a kontextust",
+    "texte": "Helyezd el, amit olvasol, a korában: kik éltek, mit festettek akkor",
+    "encadre": "Az **Artura** appban naponta látsz egy művet és a korát: így amit olvasol, képet kap"
+   },
+   "it": {
+    "titre": "Cerca il contesto",
+    "texte": "Colloca ciò che leggi nella sua epoca: chi viveva, cosa si dipingeva",
+    "encadre": "Con **Artura** vedi ogni giorno un'opera e la sua epoca: così la storia che leggi prende forma"
+   },
+   "ro": {
+    "titre": "Caută contextul",
+    "texte": "Așază ce citești în epoca lui: cine trăia, ce se picta",
+    "encadre": "Cu **Artura** vezi în fiecare zi o operă și epoca ei: așa istoria pe care o citești capătă imagine"
+   },
+   "de": {
+    "titre": "Such den Kontext",
+    "texte": "Ordne das Gelesene in seine Zeit ein: Wer lebte damals, was wurde gemalt?",
+    "encadre": "Mit **Artura** siehst du jeden Tag ein Kunstwerk und seine Zeit: So bekommt das Gelesene ein Bild"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/sablier.png",
+     "x": 110,
+     "y": 840,
+     "l": 250,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Resúmelo en 3 frases",
+    "texte": "Al terminar un capítulo, cierra el libro y escribe tres frases",
+    "encadre": "Explicarlo **con tus palabras** te obliga a ordenar las ideas, y así se quedan contigo"
+   },
+   "en": {
+    "titre": "Sum it up in 3 sentences",
+    "texte": "When you finish a chapter, close the book and write three sentences",
+    "encadre": "Putting it **in your own words** forces you to organise the ideas, so they stay with you"
+   },
+   "sr": {
+    "titre": "Sažmi u 3 rečenice",
+    "texte": "Kad završiš poglavlje, zatvori knjigu i napiši tri rečenice",
+    "encadre": "Kad to kažeš **svojim rečima**, moraš da središ misli, pa ti ostanu u glavi"
+   },
+   "hu": {
+    "titre": "Foglald össze 3 mondatban",
+    "texte": "Egy fejezet végén csukd be a könyvet, és írj le három mondatot",
+    "encadre": "Ha **a saját szavaiddal** mondod el, rendezned kell a gondolatokat, és így megmaradnak"
+   },
+   "it": {
+    "titre": "Riassumi in 3 frasi",
+    "texte": "Finito un capitolo, chiudi il libro e scrivi tre frasi",
+    "encadre": "Dirlo **con parole tue** ti obbliga a mettere in ordine le idee, e così restano con te"
+   },
+   "ro": {
+    "titre": "Rezumă în 3 propoziții",
+    "texte": "Când termini un capitol, închide cartea și scrie trei propoziții",
+    "encadre": "Când spui **cu propriile cuvinte**, trebuie să-ți ordonezi ideile, și așa rămân cu tine"
+   },
+   "de": {
+    "titre": "In 3 Sätzen sagen",
+    "texte": "Klapp nach jedem Kapitel das Buch zu und schreib drei Sätze auf",
+    "encadre": "Wer es **in eigenen Worten** sagt, muss die Gedanken ordnen, und so bleiben sie hängen"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/athena-chouette.png",
+     "x": 720,
+     "y": 700,
+     "l": 260,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Leer está bien; recordar lo que lees, mejor"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Reading is good; remembering what you read is better"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Čitati je lepo, a zapamtiti pročitano još bolje"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Olvasni jó, de emlékezni arra, amit olvastál, még jobb"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Leggere è bello, ricordare ciò che leggi ancora di più"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "E bine să citești, dar e și mai bine să ții minte"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lesen ist gut, sich an das Gelesene zu erinnern noch besser"
+    ]
+   }
+  }
+ ]
+}

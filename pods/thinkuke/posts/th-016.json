@@ -1,0 +1,463 @@
+{
+ "id": "th-016",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people with a sharp mind)"
+ },
+ "titre": {
+  "en": "5 niche habits of people with a sharp mind",
+  "sr": "5 neobičnih navika ljudi oštrog uma",
+  "hu": "az éles eszű emberek 5 különös szokása",
+  "it": "5 abitudini di nicchia di chi ha una mente acuta",
+  "ro": "5 obiceiuri de nișă ale oamenilor cu mintea ascuțită",
+  "de": "5 ungewöhnliche Gewohnheiten scharfsinniger Menschen",
+  "tr": "keskin zekâlı insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem ar asu prātu",
+  "pt-BR": "5 hábitos de nicho de pessoas com mente afiada",
+  "sk": "5 netypických zvykov ľudí s bystrou mysľou",
+  "cs": "5 netypických zvyků lidí s bystrou myslí",
+  "hr": "5 neobičnih navika ljudi oštrog uma",
+  "lt": "5 neįprasti aštraus proto žmonių įpročiai",
+  "pl": "5 niszowych nawyków ludzi o bystrym umyśle"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (4/12) dans sa famille prouvée « N niche habits of … », variante neuve « people with a sharp mind ». Habitudes à nous. Source : la règle des deux minutes, David Allen, « Getting Things Done », 2001. Artura en dernière habitude (« spot the strange detail »). 14 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/oeuvres/sebastian-martinez.jpg": {
+   "musee": "The Met",
+   "id": "436541",
+   "titre": "Sebastián Martínez y Pérez (1747–1800)",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1792",
+   "url": "https://www.metmuseum.org/art/collection/search/436541"
+  },
+  "images/oeuvres/bulles-savon.jpg": {
+   "musee": "The Met",
+   "id": "435888",
+   "titre": "Soap Bubbles",
+   "artiste": "Jean Siméon Chardin",
+   "date": "ca. 1733–34",
+   "url": "https://www.metmuseum.org/art/collection/search/435888"
+  },
+  "images/oeuvres/cote-grouettes.jpg": {
+   "musee": "The Met",
+   "id": "437316",
+   "titre": "Côte des Grouettes, near Pontoise",
+   "artiste": "Camille Pissarro",
+   "date": "probably 1878",
+   "url": "https://www.metmuseum.org/art/collection/search/437316"
+  },
+  "images/oeuvres/aristote-homere.jpg": {
+   "musee": "The Met",
+   "id": "437394",
+   "titre": "Aristotle with a Bust of Homer",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1653",
+   "url": "https://www.metmuseum.org/art/collection/search/437394"
+  },
+  "images/oeuvres/madame-cezanne-serre.jpg": {
+   "musee": "The Met",
+   "id": "435875",
+   "titre": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory",
+   "artiste": "Paul Cézanne",
+   "date": "1891",
+   "url": "https://www.metmuseum.org/art/collection/search/435875"
+  },
+  "images/oeuvres/autoportrait-rembrandt.jpg": {
+   "musee": "The Met",
+   "id": "437397",
+   "titre": "Self-Portrait",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1660",
+   "url": "https://www.metmuseum.org/art/collection/search/437397"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/sebastian-martinez.jpg",
+   "en": {
+    "titre": "5 niche habits of\npeople with a sharp mind",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika\nljudi oštrog uma",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "az éles eszű emberek\n5 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndi chi ha una mente acuta",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă\nale oamenilor cu mintea ascuțită",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\nscharfsinniger Menschen",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "keskin zekâlı insanların\n5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi\ncilvēkiem ar asu prātu",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde pessoas com mente afiada",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov\nľudí s bystrou mysľou",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků\nlidí s bystrou myslí",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika\nljudi oštrog uma",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti aštraus proto\nžmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków\nludzi o bystrym umyśle",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/bulles-savon.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "doing the math in their head",
+    "texte": "the tip, the split bill, the discount: they work it out in their head before reaching for the calculator. it keeps numbers feeling like a language, not a wall."
+   },
+   "sr": {
+    "titre": "računanje napamet",
+    "texte": "bakšiš, podeljen račun, popust: izračunaju to u glavi pre nego što uzmu kalkulator. tako brojevi ostaju jezik, a ne zid."
+   },
+   "hu": {
+    "titre": "fejben számolni",
+    "texte": "a borravaló, a felezett számla, a kedvezmény: fejben kiszámolják, mielőtt a számológépért nyúlnának. így a számok nyelvként hatnak, nem falként."
+   },
+   "it": {
+    "titre": "fare i conti a mente",
+    "texte": "la mancia, il conto diviso, lo sconto: lo calcolano a mente prima di prendere la calcolatrice. così i numeri restano una lingua, non un muro."
+   },
+   "ro": {
+    "titre": "calculul în minte",
+    "texte": "bacșișul, nota împărțită, reducerea: le calculează în minte înainte să ia calculatorul. așa cifrele rămân o limbă, nu un zid."
+   },
+   "de": {
+    "titre": "im Kopf rechnen",
+    "texte": "Trinkgeld, geteilte Rechnung, Rabatt: sie rechnen es im Kopf aus, bevor sie zum Taschenrechner greifen. so bleiben Zahlen eine Sprache und keine Wand."
+   },
+   "tr": {
+    "titre": "kafadan hesap yapmak",
+    "texte": "bahşiş, bölünen hesap, indirim: hesap makinesine uzanmadan önce kafadan hesaplarlar. böylece sayılar bir duvar değil, bir dil gibi kalır."
+   },
+   "lv": {
+    "titre": "rēķināt galvā",
+    "texte": "dzeramnaudu, dalītu rēķinu, atlaidi viņi izrēķina galvā, pirms ķerties pie kalkulatora. tā skaitļi paliek valoda, nevis siena."
+   },
+   "pt-BR": {
+    "titre": "fazer a conta de cabeça",
+    "texte": "a gorjeta, a conta dividida, o desconto: eles calculam de cabeça antes de pegar a calculadora. assim os números continuam sendo uma língua, e não um muro."
+   },
+   "sk": {
+    "titre": "počítať v hlave",
+    "texte": "prepitné, rozdelený účet, zľavu si vyrátajú v hlave, skôr než siahnu po kalkulačke. čísla tak zostávajú jazykom, nie stenou."
+   },
+   "cs": {
+    "titre": "počítat z hlavy",
+    "texte": "dýško, rozdělený účet, slevu si spočítají z hlavy, než sáhnou po kalkulačce. čísla tak zůstávají jazykem, ne zdí."
+   },
+   "hr": {
+    "titre": "računanje napamet",
+    "texte": "napojnicu, podijeljeni račun, popust izračunaju u glavi prije nego što uzmu kalkulator. tako brojevi ostaju jezik, a ne zid."
+   },
+   "lt": {
+    "titre": "skaičiuoti mintinai",
+    "texte": "arbatpinigius, padalytą sąskaitą, nuolaidą jie apskaičiuoja mintyse prieš imdami skaičiuotuvą. taip skaičiai išlieka kalba, o ne siena."
+   },
+   "pl": {
+    "titre": "liczenie w pamięci",
+    "texte": "napiwek, podzielony rachunek, rabat: liczą to w głowie, zanim sięgną po kalkulator. dzięki temu liczby zostają językiem, a nie murem."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/cote-grouettes.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "getting there without gps",
+    "texte": "sometimes they look at the map once and find the way on their own. it's slower, and afterwards they actually know the city instead of just following a blue dot."
+   },
+   "sr": {
+    "titre": "bez navigacije",
+    "texte": "ponekad pogledaju mapu jednom i sami nađu put. sporije je, ali posle zaista poznaju grad, umesto da samo prate plavu tačku."
+   },
+   "hu": {
+    "titre": "odatalálni gps nélkül",
+    "texte": "néha csak egyszer néznek rá a térképre, és maguk találják meg az utat. lassabb, de utána tényleg ismerik a várost, és nem csak egy kék pöttyöt követnek."
+   },
+   "it": {
+    "titre": "arrivarci senza navigatore",
+    "texte": "a volte guardano la mappa una volta sola e trovano la strada da soli. è più lento, ma poi la città la conoscono davvero, invece di seguire un puntino blu."
+   },
+   "ro": {
+    "titre": "fără gps",
+    "texte": "uneori se uită o dată pe hartă și găsesc singuri drumul. durează mai mult, dar după aceea chiar cunosc orașul, în loc să urmeze un punct albastru."
+   },
+   "de": {
+    "titre": "ohne Navi ankommen",
+    "texte": "manchmal schauen sie einmal auf die Karte und finden den Weg allein. das dauert länger, aber danach kennen sie die Stadt wirklich, statt nur einem blauen Punkt zu folgen."
+   },
+   "tr": {
+    "titre": "navigasyonsuz varmak",
+    "texte": "bazen haritaya bir kez bakar, yolu kendileri bulurlar. daha yavaştır ama sonra mavi bir noktayı takip etmek yerine şehri gerçekten tanırlar."
+   },
+   "lv": {
+    "titre": "nokļūt bez navigācijas",
+    "texte": "dažreiz viņi vienreiz paskatās kartē un atrod ceļu paši. tas ir lēnāk, bet pēc tam viņi tiešām pazīst pilsētu, nevis tikai seko zilam punktam."
+   },
+   "pt-BR": {
+    "titre": "chegar sem gps",
+    "texte": "às vezes eles olham o mapa uma vez e acham o caminho sozinhos. é mais lento, mas depois eles conhecem a cidade de verdade, em vez de só seguir um pontinho azul."
+   },
+   "sk": {
+    "titre": "bez navigácie",
+    "texte": "niekedy sa raz pozrú do mapy a cestu nájdu sami. je to pomalšie, ale potom mesto naozaj poznajú, namiesto toho, aby len sledovali modrú bodku."
+   },
+   "cs": {
+    "titre": "bez navigace",
+    "texte": "někdy se jednou podívají do mapy a cestu najdou sami. je to pomalejší, ale pak město opravdu znají, místo aby jen sledovali modrou tečku."
+   },
+   "hr": {
+    "titre": "bez navigacije",
+    "texte": "ponekad jednom pogledaju kartu i sami nađu put. sporije je, ali poslije zaista poznaju grad, umjesto da samo prate plavu točku."
+   },
+   "lt": {
+    "titre": "nuvykti be navigacijos",
+    "texte": "kartais jie vieną kartą pažiūri į žemėlapį ir kelią randa patys. tai lėčiau, bet paskui jie iš tikrųjų pažįsta miestą, o ne tik seka mėlyną tašką."
+   },
+   "pl": {
+    "titre": "bez nawigacji",
+    "texte": "czasem raz patrzą na mapę i sami znajdują drogę. to wolniejsze, ale potem naprawdę znają miasto, zamiast tylko podążać za niebieską kropką."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/aristote-homere.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one new word a day",
+    "texte": "every time they meet a word they don't know, they look it up and use it once that day. a year later, they have the words for things they used to just feel."
+   },
+   "sr": {
+    "titre": "jedna nova reč dnevno",
+    "texte": "svaki put kad naiđu na reč koju ne znaju, potraže je i upotrebe je jednom tog dana. godinu dana kasnije imaju reči za stvari koje su ranije samo osećali."
+   },
+   "hu": {
+    "titre": "napi egy új szó",
+    "texte": "valahányszor ismeretlen szóval találkoznak, utánanéznek, és aznap egyszer használják is. egy év múlva szavaik vannak olyan dolgokra, amiket korábban csak éreztek."
+   },
+   "it": {
+    "titre": "una parola nuova al giorno",
+    "texte": "ogni volta che incontrano una parola che non conoscono, la cercano e la usano una volta quel giorno. un anno dopo hanno le parole per cose che prima sentivano soltanto."
+   },
+   "ro": {
+    "titre": "un cuvânt nou pe zi",
+    "texte": "de fiecare dată când dau de un cuvânt necunoscut, îl caută și îl folosesc o dată în ziua aceea. după un an au cuvinte pentru lucruri pe care înainte doar le simțeau."
+   },
+   "de": {
+    "titre": "ein neues Wort am Tag",
+    "texte": "jedes Mal, wenn sie auf ein unbekanntes Wort stoßen, schlagen sie es nach und benutzen es an diesem Tag einmal. ein Jahr später haben sie Worte für Dinge, die sie früher nur gefühlt haben."
+   },
+   "tr": {
+    "titre": "günde bir yeni kelime",
+    "texte": "bilmedikleri bir kelimeyle her karşılaştıklarında anlamına bakar ve o gün bir kez kullanırlar. bir yıl sonra, eskiden sadece hissettikleri şeyler için kelimeleri olur."
+   },
+   "lv": {
+    "titre": "viens jauns vārds dienā",
+    "texte": "katru reizi, kad viņi sastop nezināmu vārdu, viņi to sameklē un tajā dienā vienreiz izmanto. pēc gada viņiem ir vārdi lietām, ko agrāk viņi tikai juta."
+   },
+   "pt-BR": {
+    "titre": "uma palavra nova por dia",
+    "texte": "toda vez que encontram uma palavra que não conhecem, eles pesquisam e usam uma vez naquele dia. um ano depois, têm palavras para coisas que antes só sentiam."
+   },
+   "sk": {
+    "titre": "jedno nové slovo denne",
+    "texte": "zakaždým, keď narazia na neznáme slovo, vyhľadajú si ho a v ten deň ho raz použijú. o rok majú slová pre veci, ktoré predtým len cítili."
+   },
+   "cs": {
+    "titre": "jedno nové slovo denně",
+    "texte": "pokaždé, když narazí na neznámé slovo, vyhledají si ho a ten den ho jednou použijí. za rok mají slova pro věci, které dřív jen cítili."
+   },
+   "hr": {
+    "titre": "jedna nova riječ dnevno",
+    "texte": "svaki put kad naiđu na riječ koju ne znaju, potraže je i upotrijebe jednom tog dana. godinu dana kasnije imaju riječi za stvari koje su prije samo osjećali."
+   },
+   "lt": {
+    "titre": "vienas naujas žodis per dieną",
+    "texte": "kaskart sutikę nežinomą žodį, jie jo pasiieško ir tą dieną vieną kartą pavartoja. po metų jie turi žodžių dalykams, kuriuos anksčiau tik jautė."
+   },
+   "pl": {
+    "titre": "jedno nowe słowo dziennie",
+    "texte": "za każdym razem, gdy trafią na nieznane słowo, sprawdzają je i używają raz tego dnia. po roku mają słowa na rzeczy, które wcześniej tylko czuli."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/madame-cezanne-serre.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the two-minute rule",
+    "texte": "if something takes less than two minutes, they do it now: the reply, the dish, the form. david allen made it famous in 2001, and it keeps their head clear for the hard stuff."
+   },
+   "sr": {
+    "titre": "pravilo dva minuta",
+    "texte": "ako nešto traje manje od dva minuta, urade to odmah: odgovor, sudove, formular. dejvid alen ga je proslavio 2001, a njima čuva glavu čistom za teške stvari."
+   },
+   "hu": {
+    "titre": "a kétperces szabály",
+    "texte": "ha valami két percnél rövidebb, azonnal megcsinálják: a választ, a mosogatást, az űrlapot. david allen tette híressé 2001-ben, és tisztán tartja a fejüket a nehéz dolgokhoz."
+   },
+   "it": {
+    "titre": "la regola dei due minuti",
+    "texte": "se una cosa richiede meno di due minuti, la fanno subito: la risposta, i piatti, il modulo. l'ha resa famosa david allen nel 2001, e tiene la testa libera per le cose difficili."
+   },
+   "ro": {
+    "titre": "regula celor două minute",
+    "texte": "dacă ceva durează mai puțin de două minute, o fac acum: răspunsul, vasele, formularul. david allen a făcut-o celebră în 2001, iar ea le ține mintea liberă pentru lucrurile grele."
+   },
+   "de": {
+    "titre": "die Zwei-Minuten-Regel",
+    "texte": "wenn etwas weniger als zwei Minuten dauert, erledigen sie es sofort: die Antwort, den Abwasch, das Formular. David Allen hat sie 2001 bekannt gemacht, und sie hält den Kopf frei für das Schwere."
+   },
+   "tr": {
+    "titre": "iki dakika kuralı",
+    "texte": "bir şey iki dakikadan az sürüyorsa hemen yaparlar: cevap, bulaşık, form. david allen 2001'de bunu ünlü yaptı ve kafalarını zor işler için boş tutar."
+   },
+   "lv": {
+    "titre": "divu minūšu noteikums",
+    "texte": "ja kaut kas aizņem mazāk par divām minūtēm, viņi to izdara uzreiz: atbildi, traukus, veidlapu. deivids alens to padarīja slavenu 2001. gadā, un tas atstāj galvu brīvu grūtajām lietām."
+   },
+   "pt-BR": {
+    "titre": "a regra dos dois minutos",
+    "texte": "se algo leva menos de dois minutos, eles fazem na hora: a resposta, a louça, o formulário. david allen deixou a regra famosa em 2001, e ela deixa a cabeça livre para as coisas difíceis."
+   },
+   "sk": {
+    "titre": "pravidlo dvoch minút",
+    "texte": "ak niečo trvá menej než dve minúty, urobia to hneď: odpoveď, riad, formulár. david allen ho preslávil v roku 2001 a ich hlava tak zostane voľná pre ťažké veci."
+   },
+   "cs": {
+    "titre": "pravidlo dvou minut",
+    "texte": "když něco trvá méně než dvě minuty, udělají to hned: odpověď, nádobí, formulář. david allen ho proslavil v roce 2001 a jejich hlava tak zůstane volná pro těžké věci."
+   },
+   "hr": {
+    "titre": "pravilo dviju minuta",
+    "texte": "ako nešto traje manje od dvije minute, naprave to odmah: odgovor, suđe, obrazac. david allen ga je proslavio 2001., a njima čuva glavu čistom za teške stvari."
+   },
+   "lt": {
+    "titre": "dviejų minučių taisyklė",
+    "texte": "jei kažkas užtrunka mažiau nei dvi minutes, jie tai padaro iškart: atsakymą, indus, formą. davidas allenas ją išgarsino 2001 m., o jiems ji palieka galvą laisvą sunkiems dalykams."
+   },
+   "pl": {
+    "titre": "zasada dwóch minut",
+    "texte": "jeśli coś zajmuje mniej niż dwie minuty, robią to od razu: odpowiedź, naczynia, formularz. david allen spopularyzował ją w 2001 roku, a im zostawia głowę wolną na trudne rzeczy."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/autoportrait-rembrandt.jpg",
+   "en": {
+    "titre": "spot the strange detail",
+    "texte": "they play a game with paintings: find the one strange detail, then read why it's there. one masterpiece and its story every morning keeps the eye sharp."
+   },
+   "sr": {
+    "titre": "pronađi čudan detalj",
+    "texte": "sa slikama igraju igru: nađu jedan čudan detalj, pa pročitaju zašto je tu. jedno remek-delo i njegova priča svakog jutra drže oko oštrim."
+   },
+   "hu": {
+    "titre": "keresd a furcsa részletet",
+    "texte": "játszanak a festményekkel: megkeresik az egy furcsa részletet, aztán elolvassák, miért van ott. minden reggel egy mestermű és a története élesen tartja a szemet."
+   },
+   "it": {
+    "titre": "trova il dettaglio strano",
+    "texte": "con i quadri fanno un gioco: trovano l'unico dettaglio strano, poi leggono perché è lì. un capolavoro e la sua storia ogni mattina tengono l'occhio allenato."
+   },
+   "ro": {
+    "titre": "găsește detaliul ciudat",
+    "texte": "se joacă un joc cu tablourile: găsesc singurul detaliu ciudat, apoi citesc de ce e acolo. o capodoperă și povestea ei în fiecare dimineață țin ochiul ascuțit."
+   },
+   "de": {
+    "titre": "finde das seltsame Detail",
+    "texte": "sie machen aus Gemälden ein Rätsel: das eine seltsame Detail finden und dann lesen, warum es da ist. jeden Morgen ein Meisterwerk und seine Geschichte halten den Blick scharf."
+   },
+   "tr": {
+    "titre": "tuhaf ayrıntıyı bul",
+    "texte": "tablolarla bir oyun oynarlar: o tek tuhaf ayrıntıyı bulur, sonra neden orada olduğunu okurlar. her sabah bir şaheser ve hikâyesi gözü keskin tutar."
+   },
+   "lv": {
+    "titre": "atrodi dīvaino detaļu",
+    "texte": "ar gleznām viņi spēlē spēli: atrod vienu dīvainu detaļu un tad izlasa, kāpēc tā tur ir. katru rītu viens šedevrs un tā stāsts tur aci asu."
+   },
+   "pt-BR": {
+    "titre": "ache o detalhe estranho",
+    "texte": "eles fazem um jogo com pinturas: achar o único detalhe estranho e depois ler por que ele está ali. uma obra-prima e a sua história toda manhã mantêm o olho afiado."
+   },
+   "sk": {
+    "titre": "nájdi zvláštny detail",
+    "texte": "s obrazmi hrajú hru: nájdu ten jeden zvláštny detail a potom si prečítajú, prečo tam je. každé ráno jedno majstrovské dielo a jeho príbeh udržia oko bystré."
+   },
+   "cs": {
+    "titre": "najdi zvláštní detail",
+    "texte": "s obrazy hrají hru: najdou ten jeden zvláštní detail a pak si přečtou, proč tam je. každé ráno jedno mistrovské dílo a jeho příběh udrží oko bystré."
+   },
+   "hr": {
+    "titre": "pronađi čudan detalj",
+    "texte": "sa slikama igraju igru: nađu jedan čudan detalj, pa pročitaju zašto je tu. jedno remek-djelo i njegova priča svako jutro drže oko oštrim."
+   },
+   "lt": {
+    "titre": "rask keistą detalę",
+    "texte": "su paveikslais jie žaidžia žaidimą: suranda vieną keistą detalę, o tada perskaito, kodėl ji ten. kiekvieną rytą vienas šedevras ir jo istorija išlaiko akį aštrią."
+   },
+   "pl": {
+    "titre": "znajdź dziwny szczegół",
+    "texte": "grają z obrazami w grę: szukają jednego dziwnego szczegółu, a potem czytają, dlaczego tam jest. co rano jedno arcydzieło i jego historia trzymają oko w formie."
+   }
+  }
+ ]
+}

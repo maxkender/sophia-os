@@ -1,0 +1,551 @@
+{
+  "id": "hl-036",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "b3a60186-1cfa-412a-b7f8-1b2dbacb16d7",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G2 de hl-024 (« What to say when she tests you. » ; accroche reformulée, même promesse : « HOW TO PASS HER TESTS. » ; passages hu 16,8 k, es 5,9 k). Gabarit « She says: / You say: ». Carte Artura (3) : Sargent, Madame X (The Met 12127), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Sargent a gardé le portrait dans son atelier une trentaine d'années avant de le vendre au Met en 1916. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/sargent-madame-x.jpg": {
+      "musee": "The Met",
+      "id": "12127",
+      "titre": "Madame X (Virginie Amélie Avegno Gautreau)",
+      "artiste": "John Singer Sargent",
+      "date": "1883–84",
+      "url": "https://www.metmuseum.org/art/collection/search/12127"
+    }
+  },
+  "titre": {
+    "en": "How to pass her tests.",
+    "el": "Πώς να περάσεις τα τεστ της.",
+    "es-419": "Cómo pasar sus pruebas.",
+    "it": "Come superare i suoi test.",
+    "hu": "Hogyan menj át a tesztjein.",
+    "sr": "Kako da prođeš njene testove.",
+    "pt-BR": "Como passar nos testes dela.",
+    "sk": "Ako prejsť jej testami.",
+    "es": "Cómo pasar sus pruebas."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #confidence ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO PASS\nHER TESTS."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΠΕΡΑΣΕΙΣ\nΤΑ ΤΕΣΤ ΤΗΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO PASAR\nSUS PRUEBAS."
+      },
+      "it": {
+        "titre": "COME SUPERARE\nI SUOI TEST."
+      },
+      "hu": {
+        "titre": "HOGYAN MENJ ÁT\nA TESZTJEIN."
+      },
+      "sr": {
+        "titre": "KAKO DA PROĐEŠ\nNJENE TESTOVE."
+      },
+      "pt-BR": {
+        "titre": "COMO PASSAR\nNOS TESTES DELA."
+      },
+      "sk": {
+        "titre": "AKO PREJSŤ\nJEJ TESTAMI."
+      },
+      "es": {
+        "titre": "CÓMO PASAR\nSUS PRUEBAS."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says you're too confident.",
+        "paragraphes": [
+          "**She says:**\n“You're so full of yourself.”",
+          "**You say:**\n“Only on Tuesdays.\nYou got lucky.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι το έχεις πολύ ψηλά.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Το έχεις πολύ ψηλά.»",
+          "**Εσύ λες:**\n«Μόνο τις Τρίτες. Είσαι τυχερή.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que te lo crees mucho.",
+        "paragraphes": [
+          "**Ella dice:**\n“Te lo crees mucho.”",
+          "**Tú dices:**\n“Solo los martes. Tuviste suerte.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che te la tiri.",
+        "paragraphes": [
+          "**Lei dice:**\n“Te la tiri parecchio.”",
+          "**Tu dici:**\n“Solo il martedì. Ti è andata bene.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, beképzelt vagy.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Elég beképzelt vagy.”",
+          "**Te mondod:**\n„Csak keddenként. Szerencséd van.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da si uobražen.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Baš si uobražen.”",
+          "**Ti kažeš:**\n„Samo utorkom. Imaš sreće.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que você se acha.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você se acha, hein.”",
+          "**Você diz:**\n“Só às terças. Você deu sorte.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že si nafúkaný.",
+        "paragraphes": [
+          "**Ona povie:**\n„Si dosť nafúkaný.“",
+          "**Ty povieš:**\n„Len v utorok. Máš šťastie.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que te lo crees mucho.",
+        "paragraphes": [
+          "**Ella dice:**\n“Te lo crees mucho.”",
+          "**Tú dices:**\n“Solo los martes. Has tenido suerte.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she pretends to leave.",
+        "paragraphes": [
+          "**She says:**\n“Okay, I'm going home.”",
+          "**You say:**\n“Text me when you're there.\nI had a good time.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν κάνει πως φεύγει.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Οκ, πάω σπίτι.»",
+          "**Εσύ λες:**\n«Στείλε μου όταν φτάσεις. Πέρασα ωραία.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando hace como que se va.",
+        "paragraphes": [
+          "**Ella dice:**\n“Bueno, me voy a casa.”",
+          "**Tú dices:**\n“Avísame cuando llegues. La pasé muy bien.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando fa finta di andarsene.",
+        "paragraphes": [
+          "**Lei dice:**\n“Ok, io vado a casa.”",
+          "**Tu dici:**\n“Scrivimi quando arrivi. Sono stato bene.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha úgy tesz, mintha elmenne.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Oké, én megyek haza.”",
+          "**Te mondod:**\n„Írj, ha hazaértél. Jól éreztem magam.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad se pravi da odlazi.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Ok, idem kući.”",
+          "**Ti kažeš:**\n„Javi kad stigneš. Bilo mi je lepo.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela finge que vai embora.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tá, vou pra casa.”",
+          "**Você diz:**\n“Me avisa quando chegar. Foi muito bom.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa tvári, že odchádza.",
+        "paragraphes": [
+          "**Ona povie:**\n„Dobre, idem domov.“",
+          "**Ty povieš:**\n„Napíš, keď budeš doma. Bolo mi fajn.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando hace como que se va.",
+        "paragraphes": [
+          "**Ella dice:**\n“Bueno, me voy a casa.”",
+          "**Tú dices:**\n“Avísame cuando llegues. Me lo he pasado muy bien.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/sargent-madame-x.jpg",
+      "en": {
+        "titre": "When she asks if you have depth.",
+        "avant": [
+          "**She says:** “Do you ever read anything?”",
+          "**You say:** “Sargent kept this portrait\nfor thirty years.\nWant the story?”"
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά αν έχεις βάθος.",
+        "avant": [
+          "**Εκείνη λέει:** «Διαβάζεις ποτέ τίποτα;»",
+          "**Εσύ λες:** «Ο Σάρτζεντ το κράτησε τριάντα χρόνια. Θες την ιστορία;»"
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta si tienes profundidad.",
+        "avant": [
+          "**Ella dice:** “¿Alguna vez lees algo?”",
+          "**Tú dices:** “Sargent lo guardó treinta años. ¿Quieres la historia?”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede se hai profondità.",
+        "avant": [
+          "**Lei dice:** “Ma leggi mai qualcosa?”",
+          "**Tu dici:** “Sargent lo tenne trent'anni. Vuoi la storia?”"
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi, van-e mélységed.",
+        "avant": [
+          "**Ő mondja:** „Olvasol te valaha bármit?”",
+          "**Te mondod:** „Sargent harminc évig megtartotta. Kéred a sztorit?”"
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita imaš li dubinu.",
+        "avant": [
+          "**Ona kaže:** „Čitaš li ti išta?”",
+          "**Ti kažeš:** „Sardžent ga je čuvao trideset godina. Hoćeš priču?”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela duvida do seu conteúdo.",
+        "avant": [
+          "**Ela diz:** “Você lê alguma coisa?”",
+          "**Você diz:** “Sargent guardou ele trinta anos. Quer a história?”"
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, či máš hĺbku.",
+        "avant": [
+          "**Ona povie:** „Čítaš vôbec niečo?“",
+          "**Ty povieš:** „Sargent si ho nechal tridsať rokov. Chceš príbeh?“"
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta si tienes profundidad.",
+        "avant": [
+          "**Ella dice:** “¿Alguna vez lees algo?”",
+          "**Tú dices:** “Sargent lo guardó treinta años. ¿Quieres la historia?”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says she's busy.",
+        "paragraphes": [
+          "**She says:**\n“I'm really busy this week.”",
+          "**You say:**\n“No rush. Tell me\nwhen you're free.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι είναι πνιγμένη.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Είμαι πολύ πνιγμένη αυτή την εβδομάδα.»",
+          "**Εσύ λες:**\n«Κανένα άγχος. Πες μου όταν είσαι ελεύθερη.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que está ocupada.",
+        "paragraphes": [
+          "**Ella dice:**\n“Estoy muy ocupada esta semana.”",
+          "**Tú dices:**\n“Sin prisa. Avísame cuando estés libre.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che è impegnata.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sono pienissima questa settimana.”",
+          "**Tu dici:**\n“Nessuna fretta. Dimmi tu quando sei libera.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, nincs ideje.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Nagyon sűrű a hetem.”",
+          "**Te mondod:**\n„Semmi sietség. Szólj, ha ráérsz.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da je zauzeta.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Baš sam zauzeta ove nedelje.”",
+          "**Ti kažeš:**\n„Bez žurbe. Javi kad budeš slobodna.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que está ocupada.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tô muito ocupada essa semana.”",
+          "**Você diz:**\n“Sem pressa. Me fala quando estiver livre.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že nemá čas.",
+        "paragraphes": [
+          "**Ona povie:**\n„Tento týždeň mám veľa práce.“",
+          "**Ty povieš:**\n„Žiadny zhon. Daj vedieť, keď budeš mať čas.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que está ocupada.",
+        "paragraphes": [
+          "**Ella dice:**\n“Estoy muy ocupada esta semana.”",
+          "**Tú dices:**\n“Sin prisa. Avísame cuando estés libre.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she teases your shoes.",
+        "paragraphes": [
+          "**She says:**\n“Nice shoes. Very... brave.”",
+          "**You say:**\n“Thanks. They were waiting\nfor your approval.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν πειράζει τα παπούτσια σου.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Ωραία παπούτσια. Πολύ... τολμηρά.»",
+          "**Εσύ λες:**\n«Ευχαριστώ. Περίμεναν την έγκρισή σου.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando se burla de tus zapatos.",
+        "paragraphes": [
+          "**Ella dice:**\n“Lindos zapatos. Muy... valientes.”",
+          "**Tú dices:**\n“Gracias. Estaban esperando tu aprobación.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando prende in giro le tue scarpe.",
+        "paragraphes": [
+          "**Lei dice:**\n“Belle scarpe. Molto... coraggiose.”",
+          "**Tu dici:**\n“Grazie. Aspettavano la tua approvazione.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha a cipődet ugratja.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Szép cipő. Nagyon... bátor.”",
+          "**Te mondod:**\n„Köszi. A jóváhagyásodra vártak.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad zadirkuje tvoje cipele.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Lepe cipele. Baš... hrabre.”",
+          "**Ti kažeš:**\n„Hvala. Čekale su tvoje odobrenje.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela zoa seu tênis.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tênis legal. Bem... corajoso.”",
+          "**Você diz:**\n“Valeu. Ele tava esperando sua aprovação.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď si doberá tvoje topánky.",
+        "paragraphes": [
+          "**Ona povie:**\n„Pekné topánky. Veľmi... odvážne.“",
+          "**Ty povieš:**\n„Vďaka. Čakali na tvoje schválenie.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando se burla de tus zapatos.",
+        "paragraphes": [
+          "**Ella dice:**\n“Bonitos zapatos. Muy... valientes.”",
+          "**Tú dices:**\n“Gracias. Estaban esperando tu aprobación.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "A test is a question:\ncan you stay calm and kind?",
+          "**A boy takes the bait.**\n**A man smiles and stays.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Ένα τεστ είναι μια ερώτηση: μπορείς να μείνεις ήρεμος και ευγενικός;",
+          "**Το αγόρι τσιμπάει.**\n**Ο άντρας χαμογελά και μένει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una prueba es una pregunta: ¿puedes seguir tranquilo y amable?",
+          "**Un niño muerde el anzuelo.**\n**Un hombre sonríe y se queda.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Un test è una domanda: riesci a restare calmo e gentile?",
+          "**Un ragazzino abbocca.**\n**Un uomo sorride e resta.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A teszt egy kérdés: nyugodt és kedves tudsz maradni?",
+          "**A kisfiú bekapja a csalit.**\n**A férfi mosolyog és marad.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Test je pitanje: možeš li ostati miran i ljubazan?",
+          "**Dečak zagrize.**\n**Muškarac se nasmeši i ostane.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Um teste é uma pergunta: você consegue continuar calmo e gentil?",
+          "**O garoto morde a isca.**\n**O homem sorri e fica.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Test je otázka: zostaneš pokojný a milý?",
+          "**Chlapec skočí na návnadu.**\n**Muž sa usmeje a zostane.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una prueba es una pregunta: ¿puedes seguir tranquilo y amable?",
+          "**Un niño muerde el anzuelo.**\n**Un hombre sonríe y se queda.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

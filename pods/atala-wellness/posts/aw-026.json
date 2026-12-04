@@ -1,0 +1,132 @@
+{
+ "id": "aw-026",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7687141407273798944",
+  "vues": 5076,
+  "accroche": "Mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment)"
+ },
+ "titre": {
+  "en": "my weird little habits that keep me off my phone"
+ },
+ "legendes": {
+  "en": "less scrolling, more living 🤍 #wellness #healthyhabits #thatgirl #digitaldetox #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2, jauge à 1 full test, puis boîte vide : ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 04/12). Famille « mes petites habitudes bizarres (qui marchent vraiment) » de @healthy_with_emma6, sujet : lâcher son téléphone. 7 slides, Calyra en 5e (variante V12 : une photo puis le téléphone retourné, photo repas-26.jpg, la vraie carte calories et macros de l'appli, sans logo). Aucune promesse. Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque.",
+ "banque": {
+  "images/banque/pf-couv-a.jpg": "39ba8b51-8e07-4488-bf20-da743a3e120a",
+  "images/banque/pf-couv-b.jpg": "116a2024-e454-47df-9601-ed902cba1756",
+  "images/banque/pf-puzzle.jpg": "44fd86c5-081b-4034-8bcd-1adad924d18d",
+  "images/banque/pf-plantes.jpg": "02213e75-48d7-4ceb-b0b3-05742073d149",
+  "images/banque/pf-cafe.jpg": "39b44bbe-cd31-4092-a755-12359dc8c347",
+  "images/banque/repas-26.jpg": "2de1dd83-a35d-4503-a2f9-4430a46f8992",
+  "images/banque/pf-vinyle.jpg": "7f59fbad-ffa5-42f5-bff5-f461449de0c8",
+  "images/banque/pf-soir.jpg": "66ff6708-df69-484b-89c5-23dfb54953ff"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/pf-couv-a.jpg",
+    "images/banque/pf-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "my weird little habits that keep me off my phone",
+    "note": "(and they actually work)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pf-puzzle.jpg",
+   "en": {
+    "titre": "a puzzle _on the coffee table_",
+    "intro": "always open, _never finished_",
+    "paragraphes": [
+     "when i reach for my phone, i grab _three pieces_ instead",
+     "1000 pieces = _weeks of evenings_"
+    ],
+    "chute": "busy hands, _quiet mind_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pf-plantes.jpg",
+   "en": {
+    "titre": "i repot a plant _when i'm restless_",
+    "intro": "soil on my hands, _phone out of reach_",
+    "paragraphes": [
+     "10 minutes with my plants calms me _more than any app_",
+     "new pot, _new leaf_"
+    ],
+    "chute": "grow something, _not your screen time_"
+   },
+   "cadrage": {
+    "x": 0
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pf-cafe.jpg",
+   "en": {
+    "titre": "coffee _with my plants_",
+    "intro": "not with _my notifications_",
+    "paragraphes": [
+     "the first sip of the day happens _before i unlock anything_",
+     "a little ritual _that feels like mine_"
+    ],
+    "chute": "slow morning, _no feed_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-26.jpg",
+   "en": {
+    "titre": "one photo, _then phone away_",
+    "intro": "lunch used to mean _scrolling with a fork_",
+    "paragraphes": [
+     "now my phone only comes out for _one quick snap_",
+     "my tip: i snap my plate with the Calyra app, see _its calories and macros_, then it goes face down"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pf-vinyle.jpg",
+   "en": {
+    "titre": "a record, _not a playlist_",
+    "intro": "one side, _then flip it_",
+    "paragraphes": [
+     "no skipping, no scrolling, _just listening_",
+     "the ritual _is half the fun_"
+    ],
+    "chute": "press play, _put it down_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pf-soir.jpg",
+   "en": {
+    "titre": "my phone sleeps _in the kitchen_",
+    "intro": "from 9pm, _it's off duty_",
+    "paragraphes": [
+     "no blue glow in bed, just _a lamp and my plants_",
+     "a real alarm clock, _no excuses_"
+    ],
+    "chute": "phone out, _peace in_"
+   }
+  }
+ ]
+}

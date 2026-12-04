@@ -1,0 +1,130 @@
+{
+ "id": "aw-027",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7698680855316745505",
+  "vues": 12300,
+  "publie_le": "2026-10-20",
+  "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
+ },
+ "titre": {
+  "en": "6 wellness habits that help you drink more water in a week"
+ },
+ "legendes": {
+  "en": "hydration, the easy way 🤍 #wellness #healthyhabits #thatgirl #hydration #selfcare"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2 : 2e livraison du jour en full test, ROUTINE §5.2). Pas d'angle de placement (04/12). Famille « 6 habitudes wellness qui font leur effet au bout d'une semaine » de @healthy_with_emma6, sujet : boire plus d'eau. 7 slides, Calyra en 5e (variante V13 : les légumes sont surtout de l'eau, photo repas-27.jpg, la vraie carte calories et macros de l'appli, sans logo). Fait vérifié : concombre ~95 % d'eau, courgette ~94 %, laitue ~95 % (USDA FoodData Central). Aucune promesse santé. Photos : banque de l'OS, sans célébrité, ni visage, ni marque (baskets à bandes écartées).",
+ "banque": {
+  "images/banque/ea-couv-a.jpg": "10bd6a8c-2df5-4596-a7fe-147d2a4a235e",
+  "images/banque/ea-couv-b.jpg": "0305f6ee-8b5e-4cb2-8837-7d893cec83c9",
+  "images/banque/ea-matin.jpg": "0695934b-f162-4333-a9a9-b6ebbd5163f0",
+  "images/banque/ea-cafe.jpg": "4ad629ce-513b-4276-b043-afc028c9ec74",
+  "images/banque/repas-27.jpg": "17f6993c-5b67-4c2b-8f42-43fc43d30c24",
+  "images/banque/ea-citron.jpg": "2fb5a33c-760a-4a00-b9c2-0497a58d7f5f",
+  "images/banque/ea-diner.jpg": "18e6352b-ae5d-4689-bb17-55489e1c62c0",
+  "images/banque/ea-lit.jpg": "28c94801-20dd-4c88-8667-85705bcda0bb"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/ea-couv-a.jpg",
+    "images/banque/ea-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that help you drink more water in a week",
+    "note": "(that actually work)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ea-matin.jpg",
+   "en": {
+    "titre": "a glass _before coffee_",
+    "intro": "the very first thing, _before anything else_",
+    "paragraphes": [
+     "after a whole night without drinking, _it just feels right_",
+     "lemon if you like, _plain works too_"
+    ],
+    "chute": "water first, _coffee second_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ea-lit.jpg",
+   "en": {
+    "titre": "a glass _on my nightstand_",
+    "intro": "filled before bed, _there when i wake up_",
+    "paragraphes": [
+     "the first sip happens _before i even get up_",
+     "plain, with lemon or _a spoon of chia_"
+    ],
+    "chute": "in reach, _in routine_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ea-cafe.jpg",
+   "en": {
+    "titre": "a glass of water _with every coffee_",
+    "intro": "the café rule, _at home too_",
+    "paragraphes": [
+     "one coffee, one glass: _an easy pairing_ to remember",
+     "the glass comes first, _always_"
+    ],
+    "chute": "sip, _then sip_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-27.jpg",
+   "en": {
+    "titre": "_eat your water_ too",
+    "intro": "cucumber, zucchini, salad: _veggies are mostly water_",
+    "paragraphes": [
+     "a plate full of veggies helps you _stay hydrated and full_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ea-citron.jpg",
+   "en": {
+    "titre": "lemons _sliced on sunday_",
+    "intro": "a little box _in the fridge_",
+    "paragraphes": [
+     "a slice in your glass makes plain water _feel like a treat_",
+     "cucumber or mint _work too_"
+    ],
+    "chute": "make it pretty, _you'll drink it_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ea-diner.jpg",
+   "en": {
+    "titre": "a glass _at every meal_",
+    "intro": "on the table _before the plate_",
+    "paragraphes": [
+     "water with every meal is the easiest habit _to never forget_",
+     "refill it _once before dessert_"
+    ],
+    "chute": "every meal, _every glass_"
+   }
+  }
+ ]
+}

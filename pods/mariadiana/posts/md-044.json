@@ -1,0 +1,103 @@
+{
+ "id": "md-044",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Feel Like A Memory"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #millet #vangogh #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/lawrence-calmady.jpg": {
+   "musee": "The Met",
+   "id": "436850",
+   "titre": "The Calmady Children (Emily, 1818–?1906, and Laura Anne, 1820–1894)",
+   "artiste": "Sir Thomas Lawrence",
+   "date": "1823",
+   "url": "https://www.metmuseum.org/art/collection/search/436850"
+  },
+  "images/oeuvres/carracci-chat.jpg": {
+   "musee": "The Met",
+   "id": "435852",
+   "titre": "Two Children Teasing a Cat",
+   "artiste": "Annibale Carracci",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/435852"
+  },
+  "images/oeuvres/millet-meules.jpg": {
+   "musee": "The Met",
+   "id": "437097",
+   "titre": "Haystacks: Autumn",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1874",
+   "url": "https://www.metmuseum.org/art/collection/search/437097"
+  },
+  "images/oeuvres/vangogh-premiers-pas.jpg": {
+   "musee": "The Met",
+   "id": "436526",
+   "titre": "First Steps, after Millet",
+   "artiste": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436526"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin5-01.jpg": "https://www.pinterest.com/pin/766386061622240452/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Lawrence, Les Enfants Calmady (1823) : Lawrence le comptait parmi ses œuvres préférées ; gravé et diffusé sous le titre « Nature » (fiche du Met). Annibale Carracci, Deux enfants taquinant un chat (vers 1587-88) : scène de genre rare à l'époque, l'écrevisse tendue vers le chat (fiche du Met). Millet, Meules : automne (vers 1874) : série des Quatre Saisons pour Frédéric Hartmann, inachevée à sa mort (20 janvier 1875). Van Gogh, Premiers pas, d'après Millet (1890) : peint à Saint-Rémy d'après une photographie d'un dessin de Millet envoyée par Theo ; Vincent Willem, fils de Theo, né le 31 janvier 1890. Slide Artura : version `cta B` (l'écrevisse), son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, résultat d'une recherche Apify déjà payée le 1/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin5-01.jpg",
+   "en": {
+    "titre": "Paintings That Feel Like A Memory"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/lawrence-calmady.jpg",
+   "en": {
+    "titre": "The Calmady Children",
+    "texte": "was painted in 1823 by Thomas Lawrence, who said it was one of the few works he was truly proud of. Prints of it sold all over Britain under a simple title: Nature.",
+    "artiste": "Thomas Lawrence"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/carracci-chat.jpg",
+   "en": {
+    "titre": "Two Children Teasing a Cat",
+    "texte": "was painted in Bologna in the late 1580s, a rare painting, for its time, of ordinary children at play. I only noticed the crayfish about to pinch the cat because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Annibale Carracci"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/millet-meules.jpg",
+   "en": {
+    "titre": "Haystacks: Autumn",
+    "texte": "was part of the four seasons Millet painted for a collector in the 1870s. He died in 1875, before he could finish the series.",
+    "artiste": "Jean-François Millet"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-premiers-pas.jpg",
+   "en": {
+    "titre": "First Steps, after Millet",
+    "texte": "was painted in 1890 at the asylum in Saint-Rémy, from a photo of a Millet drawing sent by Theo. Theo's son had just been born, and Vincent was his namesake.",
+    "artiste": "Vincent van Gogh"
+   }
+  }
+ ]
+}

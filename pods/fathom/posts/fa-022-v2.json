@@ -7,17 +7,19 @@
  },
  "titre": {
   "en": "How To Step Outside Of Your Comfort Zone",
-  "de": "Wie du deine Komfortzone verlässt"
+  "de": "Wie du deine Komfortzone verlässt",
+  "pt-BR": "Como sair da sua zona de conforto"
  },
  "legendes": {
   "en": "How To Step Outside Of Your Comfort Zone #comfortzone #selfimprovement #learnontiktok",
-  "de": "Wie du deine Komfortzone verlässt #komfortzone #selbstverbesserung #lernenmittiktok"
+  "de": "Wie du deine Komfortzone verlässt #komfortzone #selbstverbesserung #lernenmittiktok",
+  "pt-BR": "Como sair da sua zona de conforto #zonadeconforto #autodesenvolvimento #aprendanotiktok"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7435207007541480224"
  },
- "notes": "remplace fa-022 (carte UnSwipe retirée). L'étape 2 « GO A WEEK WITHOUT REELS » redevient une étape normale avec sa vraie vidéo YouTube native (ripthatpageout en anglais, Inken Rott en allemand) ; le reste du deck est inchangé (accroche, vidéos, son, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier.",
+ "notes": "remplace fa-022 (carte UnSwipe retirée). L'étape 2 « GO A WEEK WITHOUT REELS » redevient une étape normale avec sa vraie vidéo YouTube native (ripthatpageout en anglais, Inken Rott en allemand) ; le reste du deck est inchangé (accroche, vidéos, son, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
  "slides": [
   {
    "type": "couverture",
@@ -44,6 +46,23 @@
      ],
      "KOMFORTZONE",
      "VERLÄSST"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "COMO SAIR",
+       "bronze": true
+      }
+     ],
+     "DA SUA",
+     [
+      {
+       "t": "ZONA DE CONFORTO",
+       "bronze": true
+      }
+     ]
     ]
    }
   },
@@ -75,6 +94,20 @@
      "date": "vor 1 Jahr",
      "duree": "4:44",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwxrV798aao3tuBc6IacdtmU72JpOV895tjHv6EVUdEYE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "TOME BANHO GELADO"
+    ],
+    "video": {
+     "id": "d1PFcjJi41Y",
+     "titre": "Wim Hof e os 10 Benefícios do Banho Gelado | Exposição ao frio | Imersão no Gelo",
+     "chaine": "SejaUmaPessoaMelhor",
+     "vues": "33 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBEKiwRwi0Fnd_43I8K9BP7JDviZrrCnjPcF2077o1K5M=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -109,6 +142,21 @@
      "duree": "12:36",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_m4dJZtWiM9fpuaG52F0r3O92PZZCdmkNBUheJSifMs1UE=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "FIQUE UMA SEMANA",
+     "SEM REELS"
+    ],
+    "video": {
+     "id": "kIp9NXE1HQk",
+     "titre": "Basta apagar as redes sociais e ver o que acontece",
+     "chaine": "Eslen Delanogare",
+     "vues": "1 mi visualizações",
+     "date": "há 6 meses",
+     "duree": "12:02",
+     "avatar": "https://yt3.ggpht.com/OTYFvyU919jH9jY4pdu5OJsqzEnxtCIie48q6M85JhHoVngTN4q6PoWWJ1F7ia73rqSOZUF5mw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -140,6 +188,20 @@
      "duree": "3:21",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0Ye_f_3OOmtxN06aqrK-8ikGorqlmsUVmPkfDit_u1f4=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDA A DANÇAR"
+    ],
+    "video": {
+     "id": "Fr-BObxEuUE",
+     "titre": "Aula de Dança - O básico para quem não dança começar a dançar!",
+     "chaine": "Dance Tudo - Rodrigo Scherer",
+     "vues": "818 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "25:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l__mQwM1JikEklXVBxvgWgsfUVNujkTgovZACahgxff3k=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -168,6 +230,19 @@
      "texte": [
       "lerne jeden Tag etwas Neues,",
       "in 5 Minuten."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "ESCOLHA UM TEMA QUE",
+     "VOCÊ NÃO CONHECE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo todo dia,",
+      "em 5 minutos."
      ]
     }
    }
@@ -202,6 +277,21 @@
      "date": "vor 5 Jahren",
      "duree": "5:16",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mjNelunVNQSeJp4pu_3zim5YOqIeFP_mPX7Tf-Ple2bg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDA A NADAR",
+     "DEPOIS DE ADULTO"
+    ],
+    "video": {
+     "id": "gFmvq44tHUc",
+     "titre": "[PASSO A PASSO] APRENDA A NADAR DO ZERO-  AULA 1| NATAÇÃO PARA INICIANTES DE FORMA PRÁTICA E SIMPLES",
+     "chaine": "Nade com Bia e Edu",
+     "vues": "511 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "4:14",
+     "avatar": "https://yt3.ggpht.com/B4--cpJcIO2FHLq1hmzOdtK1ybe2bQ7D2l_2P5LOE74iOtlpk0Q-dIReUhsFqH3WJkuO3tXUHQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

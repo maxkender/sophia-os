@@ -1,0 +1,432 @@
+{
+ "id": "sm-048",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "doodle - Slowed",
+  "url": "https://www.tiktok.com/music/doodle-slowed-7397023128725833744"
+ },
+ "notes": "Full test du 04/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps for a cozy rainy day ». Sophia en 3e carte (cta C), ni première ni dernière. Angle de placement du label (sinon : une vie douce, lente et curieuse) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Tide (minuteur de concentration, sons de nature), Tiimo (planning visuel), Finch (soin de soi). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de son post à 678 k.",
+ "titre": {
+  "en": "apps for a cozy rainy day",
+  "fr": "les applis de mes journées de pluie cosy",
+  "es": "apps para un día de lluvia cozy",
+  "es-419": "apps para un día de lluvia cozy",
+  "it": "app per una giornata di pioggia cozy",
+  "tr": "cozy yağmurlu bir gün için uygulamalar",
+  "pt-BR": "apps pra um dia chuvoso aconchegante",
+  "de": "apps für einen gemütlichen regentag",
+  "sl": "aplikacije za prijeten deževen dan",
+  "hu": "appok egy cozy esős naphoz"
+ },
+ "legendes": {
+  "en": "rain on the window, nowhere to be 🌧️🍵 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "la pluie à la fenêtre, nulle part où aller 🌧️🍵 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "lluvia en la ventana y ningún sitio al que ir 🌧️🍵 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "lluvia en la ventana y ningún lugar a donde ir 🌧️🍵 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "pioggia sulla finestra e nessun posto dove andare 🌧️🍵 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "camda yağmur, gidecek bir yer yok 🌧️🍵 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "chuva na janela e nenhum lugar pra ir 🌧️🍵 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "regen am fenster und nirgends hinmüssen 🌧️🍵 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "dež na oknu in nikamor mi ni treba 🌧️🍵 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "eső az ablakon, és sehova sem kell mennem 🌧️🍵 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 40,
+     "y": 150,
+     "l": 220,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 790,
+     "y": 130,
+     "l": 260,
+     "rotation": 6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 30,
+     "y": 730,
+     "l": 260,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 230,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for a\ncozy rainy\nday",
+    "sous": "stay-in\nedition"
+   },
+   "fr": {
+    "titre": "les applis de\nmes journées\nde pluie",
+    "sous": "spécial\nà la maison"
+   },
+   "es": {
+    "titre": "apps para un\ndía de lluvia\ncozy",
+    "sous": "edición\nen casa"
+   },
+   "es-419": {
+    "titre": "apps para un\ndía de lluvia\ncozy",
+    "sous": "edición\nen casa"
+   },
+   "it": {
+    "titre": "app per una\ngiornata di\npioggia",
+    "sous": "edizione\na casa"
+   },
+   "tr": {
+    "titre": "yağmurlu\nbir gün için\nuygulamalar",
+    "sous": "evde\nversiyonu"
+   },
+   "pt-BR": {
+    "titre": "apps pra um\ndia chuvoso\ncozy",
+    "sous": "edição\nem casa"
+   },
+   "de": {
+    "titre": "apps für einen\ngemütlichen\nregentag",
+    "sous": "zuhause-\nedition"
+   },
+   "sl": {
+    "titre": "aplikacije za\nprijeten\ndeževen dan",
+    "sous": "izdaja\nza doma"
+   },
+   "hu": {
+    "titre": "appok egy\ncozy esős\nnaphoz",
+    "sous": "otthoni\nkiadás"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/tide/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/ecouteurs.png",
+     "x": 50,
+     "y": 740,
+     "l": 270,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "rain and ocean sounds with a soft focus timer. the rain outside and in my earphones, perfect."
+   },
+   "fr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "des bruits de pluie et d'océan avec un minuteur doux. la pluie dehors et dans mes écouteurs, parfait."
+   },
+   "es": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "sonidos de lluvia y de mar con un temporizador suave. la lluvia fuera y en mis cascos, perfecto."
+   },
+   "es-419": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "sonidos de lluvia y de mar con un temporizador suave. la lluvia afuera y en mis audífonos, perfecto."
+   },
+   "it": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "suoni di pioggia e di mare con un timer morbido. la pioggia fuori e nelle cuffiette, perfetto."
+   },
+   "tr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "yumuşak bir odak zamanlayıcısıyla yağmur ve okyanus sesleri. yağmur hem dışarıda hem kulaklığımda, mükemmel."
+   },
+   "pt-BR": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "sons de chuva e de mar com um timer suave. a chuva lá fora e no meu fone, perfeito."
+   },
+   "de": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "regen- und meeresgeräusche mit einem sanften fokus-timer. der regen draußen und in meinen kopfhörern, perfekt."
+   },
+   "sl": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "zvoki dežja in morja z nežnim časovnikom. dež zunaj in v mojih slušalkah, popolno."
+   },
+   "hu": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "eső- és tengerhangok egy lágy fókuszidőzítővel. eső kint és a fülhallgatómban is, tökéletes."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/tiimo/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 820,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "my slow day as little colored blocks: tea, reading, a nap. no rush, just one cozy thing at a time."
+   },
+   "fr": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "ma journée lente en petits blocs de couleur : thé, lecture, sieste. pas de course, une chose cosy à la fois."
+   },
+   "es": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mi día lento en bloquecitos de colores: té, lectura, siesta. sin prisas, una cosa cozy cada vez."
+   },
+   "es-419": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mi día lento en bloquecitos de colores: té, lectura, siesta. sin prisas, una cosa cozy a la vez."
+   },
+   "it": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "la mia giornata lenta in blocchetti colorati: tè, lettura, pisolino. niente fretta, una cosa cozy alla volta."
+   },
+   "tr": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "yavaş günüm küçük renkli bloklarda: çay, kitap, şekerleme. acele yok, her seferinde cozy bir şey."
+   },
+   "pt-BR": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "meu dia lento em bloquinhos coloridos: chá, leitura, cochilo. sem pressa, uma coisa cozy de cada vez."
+   },
+   "de": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mein langsamer tag in kleinen farbblöcken: tee, lesen, nickerchen. keine eile, eine gemütliche sache nach der anderen."
+   },
+   "sl": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "moj počasen dan v majhnih barvnih blokih: čaj, branje, dremež. brez naglice, ena prijetna stvar naenkrat."
+   },
+   "hu": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "a lassú napom kis színes blokkokban: tea, olvasás, szunyókálás. semmi sietség, egyszerre egy cozy dolog."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "you learn one new thing a day, like why we dream, with a little quiz after so it sticks!",
+    "bulle": "rain outside, a new story inside!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "tu apprends un truc nouveau par jour, comme pourquoi on rêve, avec un petit quiz après pour le retenir !",
+    "bulle": "la pluie dehors, une histoire en plus !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "lluvia fuera, una historia nueva dentro!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "lluvia afuera, una historia nueva adentro!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "impari una cosa nuova al giorno, tipo perché sogniamo, con un piccolo quiz dopo così ti resta!",
+    "bulle": "pioggia fuori, una storia nuova dentro!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün yeni bir şey öğrenirsin, mesela neden rüya gördüğümüzü, sonra aklında kalsın diye küçük bir test!",
+    "bulle": "dışarıda yağmur, içeride yeni bir hikaye!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "você aprende uma coisa nova por dia, tipo por que a gente sonha, com um quiz rapidinho depois pra fixar!",
+    "bulle": "chuva lá fora, uma história nova aqui dentro!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "du lernst jeden tag etwas neues, zum beispiel warum wir träumen, mit einem kleinen quiz danach, damit es hängen bleibt!",
+    "bulle": "draußen regen, drinnen eine neue geschichte!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan se naučiš nekaj novega, na primer zakaj sanjamo, potem pa kratek kviz, da ti ostane v glavi!",
+    "bulle": "zunaj dež, notri nova zgodba!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "minden nap tanulsz valami újat, például hogy miért álmodunk, utána egy kis kvíz, hogy megmaradjon!",
+    "bulle": "kint eső, bent egy új történet!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/finch/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "a little bird that grows when i take care of myself. on rainy days we just do the gentle goals."
+   },
+   "fr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un petit oiseau qui grandit quand je prends soin de moi. les jours de pluie, on fait juste les objectifs tout doux."
+   },
+   "es": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que crece cuando me cuido. los días de lluvia solo hacemos los objetivos más suaves."
+   },
+   "es-419": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que crece cuando me cuido. los días de lluvia solo hacemos los objetivos más suaves."
+   },
+   "it": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un uccellino che cresce quando mi prendo cura di me. nei giorni di pioggia facciamo solo gli obiettivi più dolci."
+   },
+   "tr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "kendime iyi baktıkça büyüyen minik bir kuş. yağmurlu günlerde sadece en yumuşak hedefleri yapıyoruz."
+   },
+   "pt-BR": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "um passarinho que cresce quando eu cuido de mim. nos dias de chuva a gente só faz as metas mais leves."
+   },
+   "de": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleiner vogel, der wächst, wenn ich mich um mich kümmere. an regentagen machen wir nur die sanften ziele."
+   },
+   "sl": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "majhna ptička, ki raste, ko skrbim zase. ob deževnih dnevih delava samo nežne cilje."
+   },
+   "hu": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "egy kis madár, ami nő, amikor gondoskodom magamról. esős napokon csak a gyengéd célokat csináljuk."
+   }
+  }
+ ]
+}

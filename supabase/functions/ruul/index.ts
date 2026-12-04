@@ -114,6 +114,7 @@ import {
   typeWhatsAppRelance,
 } from "../_shared/relance_cohorte.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { nePlusContacter } from "../_shared/stop.ts";
 
 const URL_FONCTION = "https://mbikecieskoobeizixig.supabase.co/functions/v1/ruul";
 
@@ -1573,6 +1574,12 @@ async function parcours(supabase: Supabase, forcer: boolean, simuler = false, pl
     // 13/11 : hors de 9 h–20 h (Paris), l'email attend le prochain passage dans la fenêtre.
     if (!dansFenetre(maintenant, d.type)) {
       if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: true, simulation: true, attend: "fenêtre 9 h–20 h" });
+      continue;
+    }
+    // 04/12 : Mellow (relance aussi pour les posteurs de Join) : jamais un email à un posteur « ne plus contacter »
+    // (lu par le posteur, en plus du refus par adresse à l'envoi). La carte n'est pas un email.
+    if (mellowP && d.type !== "carte_mellow" && await nePlusContacter(supabase, e.poster_id)) {
+      if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: false, simulation: true, bloque: "ne plus contacter" });
       continue;
     }
     if (simuler) { bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: true, simulation: true }); continue; }

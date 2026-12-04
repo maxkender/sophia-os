@@ -11,7 +11,9 @@
  *      semaine). Des posts sur TikTok sans lien collé : il a posté (jamais don't pay). Apify en échec : « pas sûr ».
  *   d. Pas sûr (ventre mou) : globalement faible (médiane 28 jours sous une part de la médiane de référence), même avec
  *      quelques posts au-dessus de 400 : signalé à Max ; sans décision de Max, le posteur reste.
- *   e. Les Kills du moteur du samedi (anciens, absent, première semaine) sont repris tels quels (kill & pay).
+ *   e. Les Kills du moteur du samedi (anciens, absent, première semaine) sont repris (kill & pay). La règle « absent »
+ *      ne compte que les liens : le profil TikTok est relevé d'abord ; des posts sans lien collé ou un relevé en échec
+ *      → « pas sûr » (jamais un Kill sur la seule absence de liens).
  *   f. Jamais « kill & don't pay » avec une demande support ouverte ou une absence excusée ; jamais de Kill pour un
  *      posteur Upwork sans contrat relié.
  */
@@ -141,6 +143,12 @@ export function estZeroPost(e: Pick<EntreeVendredi, "echus_semaine" | "faits_sem
   return e.echus_semaine >= 1 && e.faits_semaine === 0 && !!e.j0 && e.j0 <= lundi;
 }
 
+/** Faut-il relever le profil TikTok (Apify) ? Zéro post, ou règle « absent » (jours sans lien), sans excuse. */
+export function besoinApify(e: Pick<EntreeVendredi, "echus_semaine" | "faits_semaine" | "j0" | "regle_ckd" | "jours_excuses" | "pause_en_cours">, lundi: string): boolean {
+  if (estExcuse(e)) return false;
+  return estZeroPost(e, lundi) || e.regle_ckd?.regle === "absent";
+}
+
 /** Excusé toute la semaine (absence déclarée, pause, jours de panne) : jamais de Kill pour absence. */
 export function estExcuse(e: Pick<EntreeVendredi, "jours_excuses" | "pause_en_cours" | "echus_semaine">): boolean {
   return e.pause_en_cours || (e.jours_excuses > 0 && e.jours_excuses >= e.echus_semaine);
@@ -229,8 +237,9 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
       return { categorie: "pas_sur", decision: "keep", raison: `Aucun lien cette semaine ; profil TikTok non vérifié (${apify?.erreur ?? "relevé Apify pas encore fait"})`, drapeaux: [...drapeaux, "apify_echec"] };
     }
     if (apify.statut === "poste") {
-      // Il a posté sur TikTok sans coller ses liens : jamais « don't pay » ; les autres règles décident.
-      if (e.regle_ckd) {
+      // Il a posté sur TikTok sans coller ses liens : jamais « don't pay » ; jamais un Kill « absent » (les jours ne sont
+      // pas manqués) ; les règles de performance (anciens, première semaine) restent en kill & pay.
+      if (e.regle_ckd && e.regle_ckd.regle !== "absent") {
         return { categorie: "regle_ckd", decision: "kill_pay", raison: `Règle « ${e.regle_ckd.regle} » ; ${apify.posts_semaine} post(s) sur TikTok sans lien collé`, drapeaux: [...drapeaux, "poste_sans_lien"] };
       }
       return { categorie: "poste_sans_lien", decision: "keep", raison: `Aucun lien collé, mais ${apify.posts_semaine} post(s) sur TikTok cette semaine`, drapeaux };
@@ -248,6 +257,24 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
 
   // e. Les Kills du moteur du samedi (anciens, absent, première semaine) : kill & pay (il a posté).
   if (e.regle_ckd && e.regle_ckd.action === "ne_pas_renouveler") {
+    // Règle « absent » (jours manqués, comptés sur les seuls liens) : jamais un Kill sur la seule absence de liens.
+    // Le profil TikTok est relevé : des posts sans lien collé → pas sûr ; relevé en échec → pas sûr.
+    if (e.regle_ckd.regle === "absent") {
+      if (estExcuse(e)) {
+        return { categorie: "absence", decision: "keep", raison: "Jours manqués, mais absence excusée (absence déclarée, pause ou panne)", drapeaux };
+      }
+      if (!apify || apify.statut === "echec") {
+        return { categorie: "pas_sur", decision: "keep", raison: `Règle « absent » (jours sans lien) ; profil TikTok non vérifié (${apify?.erreur ?? "relevé Apify pas encore fait"})`, drapeaux: [...drapeaux, "apify_echec"] };
+      }
+      if (apify.posts_semaine > e.faits_semaine) {
+        return {
+          categorie: "pas_sur",
+          decision: "keep",
+          raison: `Règle « absent » : ${e.faits_semaine} lien(s) collé(s) mais ${apify.posts_semaine} post(s) sur TikTok cette semaine (liens non collés)`,
+          drapeaux: [...drapeaux, "liens_non_colles"],
+        };
+      }
+    }
     if (e.support_ouvert) {
       return { categorie: "pas_sur", decision: "keep", raison: `Règle « ${e.regle_ckd.regle} », mais une demande support est ouverte`, drapeaux };
     }

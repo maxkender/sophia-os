@@ -35,6 +35,7 @@ export const LIBELLE_DRAPEAU: Record<string, string> = {
   sans_contrat: "contrat non relié",
   ventre_mou: "ventre mou",
   poste_sans_lien: "posté sans lien",
+  liens_non_colles: "liens non collés",
 };
 
 /** Le choix de la page samedi qui correspond à la décision du moteur (les deux pages montrent la même chose). */

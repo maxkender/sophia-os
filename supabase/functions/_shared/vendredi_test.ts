@@ -1,6 +1,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
+  besoinApify,
   chuteRecente,
   classerCompte,
   classerReponse,
@@ -91,9 +92,11 @@ Deno.test("zéro post : posté sur TikTok sans lien collé → jamais don't pay"
   assertEquals([p.statut, p.posts_semaine, p.definitive], ["poste", 1, true]);
   const r = classerCompte(entree(zero), p, { lundi: LUNDI });
   assertEquals([r.categorie, r.decision], ["poste_sans_lien", "keep"]);
-  // Avec une règle du samedi : kill & pay, jamais don't pay.
-  const k = classerCompte(entree({ ...zero, regle_ckd: { regle: "absent", action: "ne_pas_renouveler" } }), p, { lundi: LUNDI });
+  // Avec une règle de performance du samedi (anciens) : kill & pay, jamais don't pay.
+  const k = classerCompte(entree({ ...zero, regle_ckd: { regle: "anciens", action: "ne_pas_renouveler" } }), p, { lundi: LUNDI });
   assertEquals(k.decision, "kill_pay");
+  // Règle « absent » (jours sans lien) : pas de Kill, il a posté.
+  assertEquals(classerCompte(entree({ ...zero, regle_ckd: { regle: "absent", action: "ne_pas_renouveler" } }), p, { lundi: LUNDI }).decision, "keep");
   // Shadowban + posté sur TikTok : kill & pay.
   const sb = entree({ ...zero, derniers: posts(["2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21"], [1, 2, 3, 4]), semaines_postees: 0 });
   assertEquals(classerCompte(sb, p, { lundi: LUNDI }).decision, "kill_pay");
@@ -135,6 +138,31 @@ Deno.test("règle du samedi (anciens, absent) : kill & pay ; support ouvert → 
   const e = entree({ regle_ckd: { regle: "anciens", action: "ne_pas_renouveler" } });
   assertEquals(classerCompte(e, null, { lundi: LUNDI }).decision, "kill_pay");
   assertEquals(classerCompte({ ...e, support_ouvert: true }, null, { lundi: LUNDI }).decision, "keep");
+});
+
+Deno.test("règle « absent » : relevé TikTok d'abord ; posts sans lien collé ou échec → pas sûr, jamais Kill sur les seuls liens", () => {
+  const absent = entree({ faits_semaine: 1, echus_semaine: 4, regle_ckd: { regle: "absent", action: "ne_pas_renouveler" } });
+  assert(besoinApify(absent, LUNDI));
+  assert(!besoinApify({ ...absent, pause_en_cours: true }, LUNDI));
+  assert(!besoinApify(entree({ regle_ckd: { regle: "anciens", action: "ne_pas_renouveler" } }), LUNDI));
+  const mardi = Date.parse("2026-12-01T10:00:00Z") / 1000;
+  const maintenant = new Date("2026-12-05T14:00:00Z");
+  // Pas encore relevé, ou en échec : pas sûr.
+  assertEquals(classerCompte(absent, null, { lundi: LUNDI }).categorie, "pas_sur");
+  assertEquals(classerCompte(absent, preuveDepuisApify({ ok: false, erreur: "x" }, LUNDI, maintenant), { lundi: LUNDI }).decision, "keep");
+  // 4 posts sur TikTok pour 1 lien : liens non collés → pas sûr.
+  const quatre = preuveDepuisApify({ ok: true, createTimes: [mardi, mardi + 86400, mardi + 2 * 86400, mardi + 3 * 86400] }, LUNDI, maintenant);
+  const r = classerCompte(absent, quatre, { lundi: LUNDI });
+  assertEquals([r.categorie, r.decision], ["pas_sur", "keep"]);
+  assert(r.drapeaux.includes("liens_non_colles"));
+  // Autant de posts TikTok que de liens : les jours sont bien manqués → kill & pay.
+  const un = preuveDepuisApify({ ok: true, createTimes: [mardi, mardi - 20 * 86400] }, LUNDI, maintenant);
+  assertEquals(classerCompte(absent, un, { lundi: LUNDI }).decision, "kill_pay");
+  // Zéro lien, posts sur TikTok, règle « absent » : pas sûr (jamais Kill).
+  const zeroAbsent = entree({ faits_semaine: 0, echus_semaine: 4, regle_ckd: { regle: "absent", action: "ne_pas_renouveler" } });
+  assertEquals(classerCompte(zeroAbsent, quatre, { lundi: LUNDI }).decision, "keep");
+  // Excusé : gardé.
+  assertEquals(classerCompte({ ...absent, jours_excuses: 4 }, un, { lundi: LUNDI }).categorie, "absence");
 });
 
 Deno.test("posts Apify dans la semaine : heure de Paris (dimanche 23:30 Paris ≠ semaine)", () => {

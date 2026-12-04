@@ -123,7 +123,9 @@ function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () =>
   });
   const preuve = resumePreuve(l.preuve);
   const derniers = (l.donnees.derniers ?? []).slice(0, 4).map((p) => p.vues).join(", ");
-  const bloque = !l.executable || l.execution_statut !== null;
+  const bloque = l.execution_statut !== null;
+  // Un inactif : seulement « Garder » (0949 : il n'est alors pas arrêté à 19:07).
+  const choix = l.executable ? DECISIONS : (["keep"] as DecisionVendredi[]);
   return (
     <div className="rounded-lg border p-3 text-sm" data-testid="ligne-vendredi" data-decision={l.decision_finale}>
       <div className="flex flex-wrap items-start justify-between gap-2">
@@ -158,20 +160,20 @@ function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () =>
         </div>
         {!bloque && (
           <div className="flex flex-wrap gap-1" role="group" aria-label="Décision">
-            {DECISIONS.map((d) => (
+            {choix.map((d) => (
               <Button
                 key={d}
                 size="sm"
                 variant={l.decision_finale === d ? "default" : "outline"}
                 disabled={decider.isPending}
-                onClick={() => decider.mutate(d === l.decision_proposee ? null : d)}
+                onClick={() => decider.mutate(d === l.decision_proposee || (!l.executable && l.decision_max === d) ? null : d)}
               >
                 {LIBELLE_DECISION[d]}
               </Button>
             ))}
           </div>
         )}
-        {!l.executable && <p className="text-xs text-muted-foreground">Géré par les inactifs automatiques.</p>}
+        {!l.executable && <p className="text-xs text-muted-foreground">Arrêté par les inactifs automatiques (19:07), sauf si gardé.</p>}
       </div>
     </div>
   );

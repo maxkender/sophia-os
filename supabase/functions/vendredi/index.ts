@@ -4,6 +4,7 @@ import { generateTextFast } from "../_shared/gemini.ts";
 import { normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
 import { assertRole, corsHeaders, json, messageErreur, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import {
+  besoinApify,
   classerCompte,
   classerReponse,
   type Decision,
@@ -111,7 +112,7 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
   const preuves = new Map<string, PreuveApify | null>();
   for (const e of entrees) preuves.set(e.compte_id, existantes.get(e.compte_id)?.preuve ?? null);
   const file = entrees.filter((e) =>
-    !inactifs.has(e.poster_id) && estZeroPost(e, o.lundi) && !estExcuse(e) &&
+    !inactifs.has(e.poster_id) && besoinApify(e, o.lundi) &&
     !existantes.get(e.compte_id)?.execution_statut && aRelever(preuves.get(e.compte_id) ?? null, definitiveMaintenant));
   let i = 0;
   const travailleur = async () => {
@@ -299,6 +300,18 @@ async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean
   }
   // Comme Validate : les arrêts de contrat (lundi après la paie, si arret_auto est sur « on »).
   if (bilan.faits > 0) await appelerFonction("upwork", { action: "arrets" }, 60_000).catch(() => undefined);
+  // Comme Validate (0540) : le samedi est marqué fait, une fois par semaine (le passage de 18 h 30 ne le refait pas).
+  const traites = bilan.faits + bilan.bloques + bilan.sans_objet + bilan.erreurs;
+  if (traites > 0) {
+    const { data: deja } = await supabase.from("rituels_faits").select("id").eq("rituel", "samedi").eq("lundi", o.lundi).limit(1);
+    if (!deja?.length) {
+      const { error } = await supabase.from("rituels_faits").insert({
+        rituel: "samedi", lundi: o.lundi, fait_par: null,
+        resume: { decides: bilan.faits, kills: 0, erreurs: bilan.erreurs, auto: true, bloques: bilan.bloques },
+      });
+      if (error) bilan.details.push(`Samedi non enregistré (rituels_faits) : ${error.message}`);
+    }
+  }
   return bilan;
 }
 

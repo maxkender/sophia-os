@@ -465,9 +465,9 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
 **H. Précisions sur le plan (5/12, suite).**
 
 *Nettoyage plus large (labels anciens).*
-- Full tests des 7 pods anciens encore à juger : 541. Dont 120 jamais publiés et 156 dont le 1er r est sous 1 : **276 à archiver**. Les 36 au-dessus de r 1 et les 229 dont le r arrive finissent leur test.
+- Full tests des 7 pods anciens encore à juger : 541. *Décision de Max (5/12) :* **archiver tous sauf les 36 qui ont déjà un r ≥ 1**, soit 505 (120 jamais publiés, 156 à 1er r sous 1, 229 dont le r n'est pas encore là). Liste : `analyse/requetes/20_archives_proposees.sql`.
 - Déclinaisons des 7 pods anciens sans verdict : 1 068. Dont 349 jamais publiées et issues d'un parent qui n'a jamais fait 10 k : **à archiver**. Les 227 jamais publiées d'un parent à 10 k restent, et passeront par la file à juger.
-- Total : environ 625 contenus archivés, sans perdre de gagnant connu.
+- Total : environ 850 contenus archivés, sans perdre de gagnant connu.
 
 *Le score du gagnant compte énormément.* Récolte (langue neuve) selon le meilleur passage déjà fait par le contenu, du 20/10 au 2/12 :
 
@@ -483,6 +483,23 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
 - BLEO tient déjà compte du score par la forme (r moyen), mais chaque r est plafonné à 20 et la valeur de départ des nouveautés écrase l'écart.
 - « Le gagnant avant ses déclinaisons dans une langue » ne vaut que pour une même famille : c'est la fatigue (§D), pas un ordre entre familles.
 
+*La récolte ne produit pas de gagnants : elle produit des vues.* Nouveaux gagnants à 10 k (contenus qui font leur premier 10 k) pour 100 créneaux, contenus lancés du 20/10 au 25/11 :
+
+| Usage du créneau | Créneaux | Nouveaux gagnants | Pour 100 créneaux |
+| --- | --- | --- | --- |
+| Test d'un original de pod avec preuve (avant BLEO) | 410 | 47 | 11,5 |
+| Test d'un import | 2 220 | 162 | 7,3 |
+| Resservir un r ≥ 2 deux fois | 401 | 22 | 5,5 |
+| Test d'un remake | 298 | 12 | 4,0 |
+| Test d'une déclinaison | 1 619 | 57 | 3,5 |
+| Resservir un r ≥ 2 une fois | 2 098 | 59 | 2,8 |
+| Test d'un full test | 1 637 | 32 | 2,0 |
+| Récolte d'un gagnant | — | 0 (c'est déjà un gagnant) | 0 |
+
+- Deux métiers : la **récolte** fait les vues d'aujourd'hui (22 % de posts à 10 k), l'**exploration** fait les gagnants de demain.
+- Pour l'exploration, l'ordre est clair : test d'import et original avec preuve d'abord, puis r ≥ 2 deux fois, remakes, déclinaisons, r ≥ 2 une fois ; le full test sans preuve en dernier.
+- Un r ≥ 2 une fois produit un peu plus de gagnants qu'un full test (2,8 contre 2,0) : il reste dans l'exploration (un test de plus), pas dans la récolte.
+
 *Le rythme des pods = tout ce qu'ils livrent* (full tests + déclinaisons), pas seulement les full tests. Dans le plan : full tests ≈ 3 par jour avec preuve ; déclinaisons selon la boîte de vrais gagnants ; le total plafonné à 10 par jour.
 
 *G2 : déjà en partie.* Aujourd'hui, une G2 part d'une G1 « gagnante » (`docs/bleo.md` A9) : 10 k **ou r ≥ 2 une fois**. Le plan resserre seulement la définition du gagnant.
@@ -497,7 +514,7 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
 Rien n'est écrit en production par l'analyste : chaque étape est à décider par Max, puis à faire par le moteur (BLEO) ou le chef des podz.
 
 **Étape 0. Nettoyer la file (aujourd'hui, Max décide).**
-- Labels anciens : archiver 276 full tests (jamais publiés, ou 1er r sous 1) et 349 déclinaisons jamais publiées d'un parent jamais à 10 k (§H).
+- Labels anciens : archiver 505 full tests (tous sauf les 36 qui ont déjà un r ≥ 1) et 349 déclinaisons jamais publiées d'un parent jamais à 10 k (§H).
 - Ailleurs : juger non gagnant, sans attendre, un contenu dont le 1er r mûr est sous 0,5.
 - Ne pas toucher aux imports en attente (2 205 récents + 1 000 d'avant le 25/10) : ce sont les meilleurs tests (11,8 % à 10 k).
 

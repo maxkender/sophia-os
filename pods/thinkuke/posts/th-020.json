@@ -1,0 +1,463 @@
+{
+ "id": "th-020",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who notice everything)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who notice everything",
+  "sr": "5 neobičnih navika ljudi koji primećuju sve",
+  "hu": "azok 5 különös szokása, akik mindent észrevesznek",
+  "it": "5 abitudini di nicchia di chi nota tutto",
+  "ro": "5 obiceiuri de nișă ale celor care observă tot",
+  "de": "5 ungewöhnliche Gewohnheiten aufmerksamer Menschen",
+  "tr": "her şeyi fark eden insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kas pamana visu",
+  "pt-BR": "5 hábitos de nicho de quem repara em tudo",
+  "sk": "5 netypických zvykov ľudí, ktorí si všimnú všetko",
+  "cs": "5 netypických zvyků lidí, kteří si všimnou všeho",
+  "hr": "5 neobičnih navika ljudi koji primjećuju sve",
+  "lt": "5 neįprasti žmonių, kurie pastebi viską, įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy zauważają wszystko"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (4/12, demande du chef des podz : stock sous 7 jours) dans la famille prouvée « N niche habits of … », variante neuve « people who notice everything ». Habitudes à nous, sans fait chiffré à sourcer. Artura en dernière habitude (« a minute before the label »). 14 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/oeuvres/visite-hooch.jpg": {
+   "musee": "The Met",
+   "id": "436678",
+   "titre": "The Visit",
+   "artiste": "Pieter de Hooch",
+   "date": "ca. 1657",
+   "url": "https://www.metmuseum.org/art/collection/search/436678"
+  },
+  "images/oeuvres/honfleur-calvaire.jpg": {
+   "musee": "The Met",
+   "id": "435972",
+   "titre": "Honfleur: Calvary",
+   "artiste": "Camille Corot",
+   "date": "ca. 1830",
+   "url": "https://www.metmuseum.org/art/collection/search/435972"
+  },
+  "images/oeuvres/classe-danse.jpg": {
+   "musee": "The Met",
+   "id": "438817",
+   "titre": "The Dance Class",
+   "artiste": "Edgar Degas",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/438817"
+  },
+  "images/oeuvres/peches-renoir.jpg": {
+   "musee": "The Met",
+   "id": "437429",
+   "titre": "Still Life with Peaches",
+   "artiste": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://www.metmuseum.org/art/collection/search/437429"
+  },
+  "images/oeuvres/pensees-fantin.jpg": {
+   "musee": "The Met",
+   "id": "436294",
+   "titre": "Still Life with Pansies",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436294"
+  },
+  "images/oeuvres/jeune-femme-flamande.jpg": {
+   "musee": "The Met",
+   "id": "437205",
+   "titre": "Portrait of a Young Woman",
+   "artiste": "Netherlandish Painter",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437205"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/visite-hooch.jpg",
+   "en": {
+    "titre": "5 niche habits of\npeople who notice everything",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika\nljudi koji primećuju sve",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "azok 5 különös szokása,\nakik mindent észrevesznek",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndi chi nota tutto",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă\nale celor care observă tot",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\naufmerksamer Menschen",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "her şeyi fark eden\ninsanların 5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi\ncilvēkiem, kas pamana visu",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde quem repara em tudo",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov\nľudí, ktorí si všimnú všetko",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků\nlidí, kteří si všimnou všeho",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika\nljudi koji primjećuju sve",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti žmonių,\nkurie pastebi viską, įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków\nludzi, którzy zauważają wszystko",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/honfleur-calvaire.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one new thing on the same street",
+    "texte": "on the walk they take every day, they look for one thing they've never noticed before: a date above a door, a carved face, a window that doesn't match."
+   },
+   "sr": {
+    "titre": "jedna nova stvar u istoj ulici",
+    "texte": "na putu kojim idu svaki dan traže jednu stvar koju nikad ranije nisu primetili: godinu iznad vrata, isklesano lice, prozor koji se ne uklapa."
+   },
+   "hu": {
+    "titre": "egy új dolog ugyanabban az utcában",
+    "texte": "a mindennapi útjukon keresnek egy dolgot, amit még sosem vettek észre: egy évszámot az ajtó fölött, egy faragott arcot, egy ablakot, ami kilóg a sorból."
+   },
+   "it": {
+    "titre": "una cosa nuova nella stessa strada",
+    "texte": "sul percorso che fanno ogni giorno cercano una cosa che non avevano mai notato: una data sopra una porta, un volto scolpito, una finestra diversa dalle altre."
+   },
+   "ro": {
+    "titre": "un lucru nou pe aceeași stradă",
+    "texte": "pe drumul pe care îl fac zilnic caută un lucru pe care nu l-au observat niciodată: un an deasupra unei uși, un chip sculptat, o fereastră care nu se potrivește."
+   },
+   "de": {
+    "titre": "etwas Neues in derselben Straße",
+    "texte": "auf dem Weg, den sie jeden Tag gehen, suchen sie eine Sache, die ihnen nie aufgefallen ist: eine Jahreszahl über einer Tür, ein geschnitztes Gesicht, ein Fenster, das nicht passt."
+   },
+   "tr": {
+    "titre": "aynı sokakta yeni bir şey",
+    "texte": "her gün yürüdükleri yolda daha önce hiç fark etmedikleri bir şey ararlar: bir kapının üstündeki tarih, oyulmuş bir yüz, diğerlerine benzemeyen bir pencere."
+   },
+   "lv": {
+    "titre": "kaut kas jauns tajā pašā ielā",
+    "texte": "ceļā, ko viņi iet katru dienu, viņi meklē vienu lietu, ko nekad nav pamanījuši: gadskaitli virs durvīm, izgrebtu seju, logu, kas neiederas."
+   },
+   "pt-BR": {
+    "titre": "uma coisa nova na mesma rua",
+    "texte": "no caminho que fazem todo dia, eles procuram uma coisa que nunca tinham notado: uma data em cima de uma porta, um rosto esculpido, uma janela diferente das outras."
+   },
+   "sk": {
+    "titre": "niečo nové v tej istej ulici",
+    "texte": "na ceste, ktorou chodia každý deň, hľadajú jednu vec, ktorú si nikdy nevšimli: letopočet nad dverami, vytesanú tvár, okno, ktoré nepasuje."
+   },
+   "cs": {
+    "titre": "něco nového ve stejné ulici",
+    "texte": "na cestě, kterou chodí každý den, hledají jednu věc, které si nikdy nevšimli: letopočet nad dveřmi, vytesanou tvář, okno, které nesedí."
+   },
+   "hr": {
+    "titre": "jedna nova stvar u istoj ulici",
+    "texte": "na putu kojim idu svaki dan traže jednu stvar koju nikad prije nisu primijetili: godinu iznad vrata, isklesano lice, prozor koji se ne uklapa."
+   },
+   "lt": {
+    "titre": "kažkas naujo toje pačioje gatvėje",
+    "texte": "kelyje, kuriuo eina kasdien, jie ieško vieno dalyko, kurio niekada nepastebėjo: metų virš durų, iškalto veido, lango, kuris nedera prie kitų."
+   },
+   "pl": {
+    "titre": "coś nowego na tej samej ulicy",
+    "texte": "na drodze, którą chodzą codziennie, szukają jednej rzeczy, której nigdy nie zauważyli: daty nad drzwiami, wyrzeźbionej twarzy, okna, które nie pasuje."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/classe-danse.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "five things in the room",
+    "texte": "after leaving a room, they try to name five things that were in it. the first days it's hard. after a month, they walk into rooms differently."
+   },
+   "sr": {
+    "titre": "pet stvari u sobi",
+    "texte": "kad izađu iz prostorije, pokušaju da nabroje pet stvari koje su bile u njoj. prvih dana je teško. posle mesec dana u prostorije ulaze drugačije."
+   },
+   "hu": {
+    "titre": "öt dolog a szobában",
+    "texte": "amikor kilépnek egy szobából, megpróbálnak felsorolni öt dolgot, ami benne volt. az első napokban nehéz. egy hónap után másképp lépnek be a szobákba."
+   },
+   "it": {
+    "titre": "cinque cose nella stanza",
+    "texte": "quando escono da una stanza, provano a nominare cinque cose che c'erano dentro. i primi giorni è difficile. dopo un mese entrano nelle stanze in un altro modo."
+   },
+   "ro": {
+    "titre": "cinci lucruri din cameră",
+    "texte": "după ce ies dintr-o cameră, încearcă să numească cinci lucruri care erau în ea. în primele zile e greu. după o lună, intră altfel în camere."
+   },
+   "de": {
+    "titre": "fünf Dinge im Raum",
+    "texte": "wenn sie einen Raum verlassen, versuchen sie, fünf Dinge zu nennen, die darin waren. die ersten Tage ist das schwer. nach einem Monat betreten sie Räume anders."
+   },
+   "tr": {
+    "titre": "odadaki beş şey",
+    "texte": "bir odadan çıktıktan sonra içinde olan beş şeyi saymaya çalışırlar. ilk günler zordur. bir ay sonra odalara farklı girerler."
+   },
+   "lv": {
+    "titre": "pieci priekšmeti istabā",
+    "texte": "izejot no telpas, viņi mēģina nosaukt piecas lietas, kas tajā bija. pirmajās dienās tas ir grūti. pēc mēneša viņi telpās ienāk citādi."
+   },
+   "pt-BR": {
+    "titre": "cinco coisas na sala",
+    "texte": "depois de sair de um cômodo, eles tentam dizer cinco coisas que havia nele. nos primeiros dias é difícil. depois de um mês, eles entram nos lugares de outro jeito."
+   },
+   "sk": {
+    "titre": "päť vecí v miestnosti",
+    "texte": "keď odídu z miestnosti, skúsia vymenovať päť vecí, ktoré v nej boli. prvé dni je to ťažké. po mesiaci vchádzajú do miestností inak."
+   },
+   "cs": {
+    "titre": "pět věcí v místnosti",
+    "texte": "když odejdou z místnosti, zkusí vyjmenovat pět věcí, které v ní byly. první dny je to těžké. po měsíci vcházejí do místností jinak."
+   },
+   "hr": {
+    "titre": "pet stvari u sobi",
+    "texte": "kad izađu iz prostorije, pokušaju nabrojiti pet stvari koje su bile u njoj. prvih je dana teško. nakon mjesec dana u prostorije ulaze drukčije."
+   },
+   "lt": {
+    "titre": "penki daiktai kambaryje",
+    "texte": "išėję iš kambario, jie bando išvardyti penkis daiktus, kurie jame buvo. pirmomis dienomis sunku. po mėnesio jie į kambarius įeina kitaip."
+   },
+   "pl": {
+    "titre": "pięć rzeczy w pokoju",
+    "texte": "po wyjściu z pokoju próbują wymienić pięć rzeczy, które w nim były. pierwsze dni są trudne. po miesiącu wchodzą do pomieszczeń inaczej."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/peches-renoir.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the colour of the day",
+    "texte": "in the morning they pick one colour, and all day they notice where it shows up. a red scarf, a red door, a red stamp. the city suddenly looks planned."
+   },
+   "sr": {
+    "titre": "boja dana",
+    "texte": "ujutru izaberu jednu boju i ceo dan primećuju gde se pojavljuje. crveni šal, crvena vrata, crvena marka. grad odjednom izgleda kao da je neko sve isplanirao."
+   },
+   "hu": {
+    "titre": "a nap színe",
+    "texte": "reggel kiválasztanak egy színt, és egész nap figyelik, hol bukkan fel. egy piros sál, egy piros ajtó, egy piros bélyeg. a város hirtelen megtervezettnek tűnik."
+   },
+   "it": {
+    "titre": "il colore del giorno",
+    "texte": "la mattina scelgono un colore e per tutto il giorno notano dove compare. una sciarpa rossa, una porta rossa, un francobollo rosso. la città all'improvviso sembra progettata."
+   },
+   "ro": {
+    "titre": "culoarea zilei",
+    "texte": "dimineața aleg o culoare și toată ziua observă unde apare. un fular roșu, o ușă roșie, un timbru roșu. orașul pare deodată plănuit."
+   },
+   "de": {
+    "titre": "die Farbe des Tages",
+    "texte": "morgens wählen sie eine Farbe und bemerken den ganzen Tag, wo sie auftaucht. ein roter Schal, eine rote Tür, eine rote Briefmarke. plötzlich wirkt die Stadt wie geplant."
+   },
+   "tr": {
+    "titre": "günün rengi",
+    "texte": "sabah bir renk seçerler ve gün boyu onun nerede karşılarına çıktığını fark ederler. kırmızı bir atkı, kırmızı bir kapı, kırmızı bir pul. şehir birden planlanmış gibi görünür."
+   },
+   "lv": {
+    "titre": "dienas krāsa",
+    "texte": "no rīta viņi izvēlas vienu krāsu un visu dienu pamana, kur tā parādās. sarkana šalle, sarkanas durvis, sarkana pastmarka. pilsēta pēkšņi šķiet izplānota."
+   },
+   "pt-BR": {
+    "titre": "a cor do dia",
+    "texte": "de manhã eles escolhem uma cor e passam o dia reparando onde ela aparece. um cachecol vermelho, uma porta vermelha, um selo vermelho. a cidade de repente parece planejada."
+   },
+   "sk": {
+    "titre": "farba dňa",
+    "texte": "ráno si vyberú jednu farbu a celý deň si všímajú, kde sa objaví. červený šál, červené dvere, červená známka. mesto zrazu vyzerá ako naplánované."
+   },
+   "cs": {
+    "titre": "barva dne",
+    "texte": "ráno si vyberou jednu barvu a celý den si všímají, kde se objeví. červená šála, červené dveře, červená známka. město najednou vypadá jako naplánované."
+   },
+   "hr": {
+    "titre": "boja dana",
+    "texte": "ujutro izaberu jednu boju i cijeli dan primjećuju gdje se pojavljuje. crveni šal, crvena vrata, crvena marka. grad odjednom izgleda kao da ga je netko isplanirao."
+   },
+   "lt": {
+    "titre": "dienos spalva",
+    "texte": "ryte jie išsirenka vieną spalvą ir visą dieną pastebi, kur ji pasirodo. raudonas šalikas, raudonos durys, raudonas pašto ženklas. miestas staiga atrodo suplanuotas."
+   },
+   "pl": {
+    "titre": "kolor dnia",
+    "texte": "rano wybierają jeden kolor i przez cały dzień zauważają, gdzie się pojawia. czerwony szalik, czerwone drzwi, czerwony znaczek. miasto nagle wygląda na zaplanowane."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/pensees-fantin.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the sound map",
+    "texte": "once a day they sit still for one minute and count every sound they can hear. usually it's more than ten. most people would have said it was quiet."
+   },
+   "sr": {
+    "titre": "mapa zvukova",
+    "texte": "jednom dnevno sede mirno jedan minut i broje svaki zvuk koji čuju. obično ih je više od deset. većina ljudi bi rekla da je bilo tiho."
+   },
+   "hu": {
+    "titre": "hangtérkép",
+    "texte": "naponta egyszer egy percig csendben ülnek, és megszámolnak minden hangot, amit hallanak. általában több mint tíz. a legtöbben azt mondanák, hogy csend volt."
+   },
+   "it": {
+    "titre": "la mappa dei suoni",
+    "texte": "una volta al giorno restano fermi un minuto e contano ogni suono che sentono. di solito sono più di dieci. quasi tutti avrebbero detto che c'era silenzio."
+   },
+   "ro": {
+    "titre": "harta sunetelor",
+    "texte": "o dată pe zi stau nemișcați un minut și numără fiecare sunet pe care îl aud. de obicei sunt peste zece. cei mai mulți ar fi spus că era liniște."
+   },
+   "de": {
+    "titre": "die Geräuschkarte",
+    "texte": "einmal am Tag sitzen sie eine Minute still und zählen jedes Geräusch, das sie hören. meistens sind es mehr als zehn. die meisten hätten gesagt, es sei still gewesen."
+   },
+   "tr": {
+    "titre": "ses haritası",
+    "texte": "günde bir kez bir dakika hareketsiz oturur ve duydukları her sesi sayarlar. genellikle ondan fazladır. çoğu insan sessiz olduğunu söylerdi."
+   },
+   "lv": {
+    "titre": "skaņu karte",
+    "texte": "reizi dienā viņi vienu minūti sēž mierīgi un skaita katru skaņu, ko dzird. parasti to ir vairāk nekā desmit. vairums cilvēku teiktu, ka bija klusums."
+   },
+   "pt-BR": {
+    "titre": "o mapa dos sons",
+    "texte": "uma vez por dia eles ficam parados por um minuto e contam cada som que conseguem ouvir. quase sempre são mais de dez. a maioria diria que estava silencioso."
+   },
+   "sk": {
+    "titre": "mapa zvukov",
+    "texte": "raz denne minútu ticho sedia a počítajú každý zvuk, ktorý počujú. zvyčajne ich je viac ako desať. väčšina ľudí by povedala, že bolo ticho."
+   },
+   "cs": {
+    "titre": "mapa zvuků",
+    "texte": "jednou denně minutu tiše sedí a počítají každý zvuk, který slyší. obvykle jich je víc než deset. většina lidí by řekla, že bylo ticho."
+   },
+   "hr": {
+    "titre": "karta zvukova",
+    "texte": "jednom dnevno sjede mirno jednu minutu i broje svaki zvuk koji čuju. obično ih je više od deset. većina bi ljudi rekla da je bilo tiho."
+   },
+   "lt": {
+    "titre": "garsų žemėlapis",
+    "texte": "kartą per dieną jie minutę sėdi ramiai ir skaičiuoja kiekvieną girdimą garsą. paprastai jų būna daugiau nei dešimt. dauguma žmonių būtų pasakę, kad buvo tylu."
+   },
+   "pl": {
+    "titre": "mapa dźwięków",
+    "texte": "raz dziennie siedzą minutę w bezruchu i liczą każdy dźwięk, który słyszą. zwykle jest ich ponad dziesięć. większość ludzi powiedziałaby, że było cicho."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/jeune-femme-flamande.jpg",
+   "en": {
+    "titre": "a minute before the label",
+    "texte": "they look at a painting for a full minute before reading its title. then the story behind it lands differently. one masterpiece every morning trains the eye for everything else."
+   },
+   "sr": {
+    "titre": "minut pre natpisa",
+    "texte": "gledaju sliku ceo minut pre nego što pročitaju njen naziv. onda priča iza nje deluje drugačije. jedno remek-delo svakog jutra trenira oko za sve ostalo."
+   },
+   "hu": {
+    "titre": "egy perc a felirat előtt",
+    "texte": "egy teljes percig nézik a festményt, mielőtt elolvasnák a címét. utána a mögötte álló történet másképp hat. minden reggel egy mestermű mindenre kiélesíti a szemet."
+   },
+   "it": {
+    "titre": "un minuto prima della didascalia",
+    "texte": "guardano un quadro per un minuto intero prima di leggerne il titolo. poi la storia dietro arriva in modo diverso. un capolavoro ogni mattina allena l'occhio per tutto il resto."
+   },
+   "ro": {
+    "titre": "un minut înainte de etichetă",
+    "texte": "se uită la un tablou un minut întreg înainte să-i citească titlul. apoi povestea din spatele lui se simte altfel. o capodoperă în fiecare dimineață antrenează ochiul pentru tot restul."
+   },
+   "de": {
+    "titre": "eine Minute vor dem Schild",
+    "texte": "sie betrachten ein Gemälde eine ganze Minute, bevor sie den Titel lesen. dann wirkt die Geschichte dahinter anders. jeden Morgen ein Meisterwerk schult den Blick für alles andere."
+   },
+   "tr": {
+    "titre": "etiketten önce bir dakika",
+    "texte": "bir tablonun adını okumadan önce ona tam bir dakika bakarlar. sonra arkasındaki hikâye bambaşka etki eder. her sabah bir şaheser, gözü geri kalan her şey için çalıştırır."
+   },
+   "lv": {
+    "titre": "minūte pirms uzraksta",
+    "texte": "viņi skatās uz gleznu veselu minūti, pirms izlasa tās nosaukumu. tad stāsts aiz tās iedarbojas citādi. katru rītu viens šedevrs trenē aci visam pārējam."
+   },
+   "pt-BR": {
+    "titre": "um minuto antes da legenda",
+    "texte": "eles olham uma pintura por um minuto inteiro antes de ler o título. aí a história por trás dela bate diferente. uma obra-prima toda manhã treina o olho para todo o resto."
+   },
+   "sk": {
+    "titre": "minúta pred popiskou",
+    "texte": "na obraz sa pozerajú celú minútu, kým si prečítajú jeho názov. potom príbeh za ním pôsobí inak. každé ráno jedno majstrovské dielo trénuje oko na všetko ostatné."
+   },
+   "cs": {
+    "titre": "minuta před popiskem",
+    "texte": "na obraz se dívají celou minutu, než si přečtou jeho název. pak příběh za ním působí jinak. každé ráno jedno mistrovské dílo trénuje oko na všechno ostatní."
+   },
+   "hr": {
+    "titre": "minuta prije natpisa",
+    "texte": "gledaju sliku cijelu minutu prije nego što pročitaju njezin naziv. onda priča iza nje djeluje drukčije. jedno remek-djelo svako jutro trenira oko za sve ostalo."
+   },
+   "lt": {
+    "titre": "minutė prieš etiketę",
+    "texte": "į paveikslą jie žiūri visą minutę, prieš perskaitydami jo pavadinimą. tada istorija už jo paveikia kitaip. kiekvieną rytą vienas šedevras treniruoja akį viskam kitam."
+   },
+   "pl": {
+    "titre": "minuta przed podpisem",
+    "texte": "patrzą na obraz przez pełną minutę, zanim przeczytają jego tytuł. wtedy historia za nim działa inaczej. jedno arcydzieło każdego ranka ćwiczy oko do wszystkiego innego."
+   }
+  }
+ ]
+}

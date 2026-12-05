@@ -1,0 +1,815 @@
+{
+ "id": "mm-o111",
+ "titre": "Things that make you mentally strong",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that make you mentally strong, ranked #mentalstrength #mentalmaxxing #tierlist #discipline",
+  "de": "Dinge, die dich mental stark machen, gerankt #mentalestärke #mentalmaxxing #tierlist #disziplin",
+  "it": "cose che ti rendono forte mentalmente, in classifica #forzamentale #mentalmaxxing #tierlist #disciplina",
+  "pl": "rzeczy, które hartują psychikę, w rankingu #siłapsychiczna #mentalmaxxing #tierlist #dyscyplina",
+  "es": "cosas que te hacen fuerte mentalmente, en ranking #fuerzamental #mentalmaxxing #tierlist #disciplina",
+  "fr": "les trucs qui te rendent mentalement fort, classés #forcementale #mentalmaxxing #tierlist #discipline",
+  "hu": "dolgok, amiktől mentálisan erős leszel, rangsorolva #mentaliserő #mentalmaxxing #tierlist #fegyelem",
+  "pt-BR": "coisas que te deixam mentalmente forte, ranqueadas #forcamental #mentalmaxxing #tierlist #disciplina",
+  "ro": "lucruri care te fac puternic mental, în clasament #fortamentala #mentalmaxxing #tierlist #disciplina",
+  "tr": "seni mental olarak güçlü yapan şeyler, sıralı #mentalgüç #mentalmaxxing #tierlist #disiplin"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7687663666392583432/2",
+   "boite": [
+    55,
+    590,
+    380,
+    430
+   ]
+  },
+  "haut": {
+   "en": "things that make you",
+   "de": "Dinge, die dich",
+   "it": "cose che ti rendono",
+   "pl": "rzeczy, które",
+   "es": "cosas que te hacen",
+   "fr": "les trucs qui te rendent",
+   "hu": "amiktől",
+   "pt-BR": "coisas que te deixam",
+   "ro": "lucruri care te fac",
+   "tr": "seni"
+  },
+  "gros": {
+   "en": "mentally",
+   "de": "mental",
+   "it": "forte",
+   "pl": "hartują",
+   "es": "mentalmente",
+   "fr": "mentalement",
+   "hu": "mentálisan",
+   "pt-BR": "mentalmente",
+   "ro": "puternic",
+   "tr": "mental olarak"
+  },
+  "bas": {
+   "en": "strong",
+   "de": "stark machen",
+   "it": "mentalmente",
+   "pl": "psychikę",
+   "es": "fuerte",
+   "fr": "fort",
+   "hu": "erős leszel",
+   "pt-BR": "forte",
+   "ro": "mental",
+   "tr": "güçlü yapanlar"
+  },
+  "edition": {
+   "en": "no excuses edition",
+   "de": "ohne Ausreden",
+   "it": "senza scuse",
+   "pl": "bez wymówek",
+   "es": "edición sin excusas",
+   "fr": "édition zéro excuse",
+   "hu": "kifogások nélkül",
+   "pt-BR": "edição sem desculpas",
+   "ro": "ediția fără scuze",
+   "tr": "bahanesiz edisyon"
+  },
+  "par_langue": {
+   "de": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7687663666392583432/1",
+     "boite": [
+      128,
+      498,
+      824,
+      450
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7686526569703017735/2",
+     "boite": [
+      30,
+      792,
+      362,
+      380
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "collage"
+   },
+   "ro": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7697820355800370448/1",
+     "boite": [
+      222,
+      402,
+      636,
+      756
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "de": "beweis mir das Gegenteil",
+  "it": "dimostrami il contrario",
+  "pl": "udowodnij, że się mylę",
+  "es": "demuéstrame lo contrario",
+  "fr": "prouve-moi le contraire",
+  "hu": "bizonyítsd be, hogy nem",
+  "pt-BR": "me prova o contrário",
+  "ro": "demonstrează-mi contrariul",
+  "tr": "aksini kanıtla"
+ },
+ "pied": {
+  "en": "what made you mentally stronger?",
+  "de": "was hat dich mental stärker gemacht?",
+  "it": "cosa ti ha reso più forte?",
+  "pl": "co cię zahartowało?",
+  "es": "¿qué te hizo más fuerte?",
+  "fr": "qu’est-ce qui t’a rendu plus fort ?",
+  "hu": "mitől lettél erősebb?",
+  "pt-BR": "o que te deixou mais forte?",
+  "ro": "ce te-a făcut mai puternic?",
+  "tr": "seni ne güçlendirdi?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "unbreakable",
+    "de": "unzerbrechlich",
+    "it": "indistruttibile",
+    "pl": "nie do złamania",
+    "es": "irrompible",
+    "fr": "incassable",
+    "hu": "megtörhetetlen",
+    "pt-BR": "inquebrável",
+    "ro": "de neclintit",
+    "tr": "kırılmaz"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "de": "kalte Dusche",
+      "it": "doccia fredda",
+      "pl": "zimny prysznic",
+      "es": "ducha fría",
+      "fr": "douche froide",
+      "hu": "hideg zuhany",
+      "pt-BR": "banho gelado",
+      "ro": "duș rece",
+      "tr": "soğuk duş"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "keeping|your word",
+      "de": "Wort|halten",
+      "it": "mantenere|la parola",
+      "pl": "dotrzymywanie|słowa",
+      "es": "cumplir|tu palabra",
+      "fr": "tenir|parole",
+      "hu": "betartani|a szavad",
+      "pt-BR": "cumprir|sua palavra",
+      "ro": "să-ți ții|cuvântul",
+      "tr": "sözünü|tutmak"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "de": "ein hartes|Workout",
+      "it": "un allenamento|duro",
+      "pl": "ciężki|trening",
+      "es": "un entreno|duro",
+      "fr": "une séance|dure",
+      "hu": "kemény|edzés",
+      "pt-BR": "um treino|pesado",
+      "ro": "un antrenament|greu",
+      "tr": "zorlu bir|antrenman"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "de": "stark",
+    "it": "forte",
+    "pl": "mocne",
+    "es": "fuerte",
+    "fr": "fort",
+    "hu": "erős",
+    "pt-BR": "forte",
+    "ro": "puternic",
+    "tr": "güçlü"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "de": "Meditation",
+      "it": "meditazione",
+      "pl": "medytacja",
+      "es": "meditación",
+      "fr": "méditation",
+      "hu": "meditáció",
+      "pt-BR": "meditação",
+      "ro": "meditație",
+      "tr": "meditasyon"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      805,
+      241,
+      99,
+      94
+     ],
+     "t": {
+      "en": "learning|hard things",
+      "de": "Schweres|lernen",
+      "it": "imparare|cose difficili",
+      "pl": "nauka|trudnych rzeczy",
+      "es": "aprender|cosas difíciles",
+      "fr": "apprendre|des trucs durs",
+      "hu": "nehéz dolgokat|tanulni",
+      "pt-BR": "aprender|coisas difíceis",
+      "ro": "să înveți|lucruri grele",
+      "tr": "zor şeyler|öğrenmek"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "de": "ein langer|Spaziergang",
+      "it": "una lunga|passeggiata",
+      "pl": "długi spacer|na dworze",
+      "es": "un paseo largo|al aire libre",
+      "fr": "une longue|marche dehors",
+      "hu": "hosszú séta|a szabadban",
+      "pt-BR": "uma caminhada|longa lá fora",
+      "ro": "o plimbare|lungă afară",
+      "tr": "dışarıda|uzun yürüyüş"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "gardening",
+      "de": "Gärtnern",
+      "it": "giardinaggio",
+      "pl": "ogrodnictwo",
+      "es": "jardinería",
+      "fr": "jardinage",
+      "hu": "kertészkedés",
+      "pt-BR": "jardinagem",
+      "ro": "grădinărit",
+      "tr": "bahçecilik"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "de": "solide",
+    "it": "solido",
+    "pl": "solidne",
+    "es": "sólido",
+    "fr": "solide",
+    "hu": "stabil",
+    "pt-BR": "sólido",
+    "ro": "solid",
+    "tr": "sağlam"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "de": "lesen",
+      "it": "leggere",
+      "pl": "czytanie",
+      "es": "leer",
+      "fr": "lire",
+      "hu": "olvasás",
+      "pt-BR": "ler",
+      "ro": "cititul",
+      "tr": "kitap okumak"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      910,
+      895,
+      86,
+      132
+     ],
+     "t": {
+      "en": "chess",
+      "de": "Schach",
+      "it": "scacchi",
+      "pl": "szachy",
+      "es": "ajedrez",
+      "fr": "échecs",
+      "hu": "sakk",
+      "pt-BR": "xadrez",
+      "ro": "șah",
+      "tr": "satranç"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "de": "8h Schlaf",
+      "it": "8 ore di sonno",
+      "pl": "8h snu",
+      "es": "8h de sueño",
+      "fr": "8h de sommeil",
+      "hu": "8 óra alvás",
+      "pt-BR": "8h de sono",
+      "ro": "8h de somn",
+      "tr": "8 saat uyku"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "de": "Kochen",
+      "it": "cucinare",
+      "pl": "gotowanie",
+      "es": "cocinar",
+      "fr": "cuisiner",
+      "hu": "főzés",
+      "pt-BR": "cozinhar",
+      "ro": "gătitul",
+      "tr": "yemek yapmak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "soft",
+    "de": "weich",
+    "it": "morbido",
+    "pl": "miękkie",
+    "es": "blando",
+    "fr": "mou",
+    "hu": "puhány",
+    "pt-BR": "fraco",
+    "ro": "moale",
+    "tr": "yumuşak"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "de": "Motivations-|videos",
+      "it": "video|motivazionali",
+      "pl": "filmiki|motywacyjne",
+      "es": "videos de|motivación",
+      "fr": "vidéos de|motivation",
+      "hu": "motivációs|videók",
+      "pt-BR": "vídeos de|motivação",
+      "ro": "clipuri|motivaționale",
+      "tr": "motivasyon|videoları"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "hype playlist",
+      "de": "Hype-Playlist",
+      "it": "playlist carica",
+      "pl": "playlista|na hype",
+      "es": "playlist épica",
+      "fr": "playlist hype",
+      "hu": "pörgős playlist",
+      "pt-BR": "playlist de hype",
+      "ro": "playlist de hype",
+      "tr": "gaz playlist"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "de": "Kaffee",
+      "it": "caffè",
+      "pl": "kawa",
+      "es": "café",
+      "fr": "café",
+      "hu": "kávé",
+      "pt-BR": "café",
+      "ro": "cafea",
+      "tr": "kahve"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "de": "Supplements",
+      "it": "integratori",
+      "pl": "suplementy",
+      "es": "suplementos",
+      "fr": "compléments",
+      "hu": "étrendkiegészítők",
+      "pt-BR": "suplementos",
+      "ro": "suplimente",
+      "tr": "takviyeler"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes you weak",
+    "de": "macht dich schwach",
+    "it": "ti indebolisce",
+    "pl": "osłabia",
+    "es": "te hace débil",
+    "fr": "te rend faible",
+    "hu": "gyengít",
+    "pt-BR": "te enfraquece",
+    "ro": "te slăbește",
+    "tr": "seni zayıflatır"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "de": "Likes|checken",
+      "it": "controllare|i like",
+      "pl": "sprawdzanie|lajków",
+      "es": "mirar likes",
+      "fr": "checker les likes",
+      "hu": "lájkokat nézni",
+      "pt-BR": "checar curtidas",
+      "ro": "verifici like-uri",
+      "tr": "beğeni kontrolü"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "de": "Gaming|den ganzen Tag",
+      "it": "gaming|tutto il giorno",
+      "pl": "granie|cały dzień",
+      "es": "gaming|todo el día",
+      "fr": "gaming|toute la journée",
+      "hu": "egész nap|gamelés",
+      "pt-BR": "jogar|o dia todo",
+      "ro": "gaming|toată ziua",
+      "tr": "bütün gün|oyun"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "junk food",
+      "de": "Junkfood",
+      "it": "cibo spazzatura",
+      "pl": "śmieciowe żarcie",
+      "es": "comida basura",
+      "fr": "malbouffe",
+      "hu": "junk food",
+      "pt-BR": "junk food",
+      "ro": "junk food",
+      "tr": "abur cubur"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "de": "ausschlafen",
+      "it": "dormire tanto",
+      "pl": "odsypianie",
+      "es": "dormir hasta tarde",
+      "fr": "grasse mat’",
+      "hu": "délig alvás",
+      "pt-BR": "dormir até tarde",
+      "ro": "dormit până târziu",
+      "tr": "geç kalkmak"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "fragile",
+   "de": "zerbrechlich",
+   "it": "fragile",
+   "pl": "krucha psychika",
+   "es": "frágil",
+   "fr": "fragile",
+   "hu": "törékeny",
+   "pt-BR": "frágil",
+   "ro": "fragil",
+   "tr": "kırılgan"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "de": "Doomscrolling",
+     "it": "doomscrolling",
+     "pl": "doomscrolling",
+     "es": "doomscrolling",
+     "fr": "doomscrolling",
+     "hu": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "de": "endlose Reels",
+     "it": "reel infiniti",
+     "pl": "reels bez końca",
+     "es": "reels infinitos",
+     "fr": "reels sans fin",
+     "hu": "végtelen reelsek",
+     "pt-BR": "reels sem fim",
+     "ro": "reels la infinit",
+     "tr": "bitmeyen reelsler"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "de": "Wett-Apps",
+     "it": "app di scommesse",
+     "pl": "bukmacherka",
+     "es": "apps de apuestas",
+     "fr": "applis de paris",
+     "hu": "fogadós appok",
+     "pt-BR": "apps de aposta",
+     "ro": "aplicații de pariuri",
+     "tr": "bahis uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "de": "deine Wahl|(kommentiere)",
+     "it": "la tua scelta|(commenta)",
+     "pl": "twój typ|(skomentuj)",
+     "es": "tu opción|(comenta)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te opciód|(kommentelj)",
+     "pt-BR": "sua opção|(comenta)",
+     "ro": "varianta ta|(comentează)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 28/11 : full test, accroche « things that X », thème force mentale. Langues en, de, it, pl ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

@@ -1,0 +1,50 @@
+{
+  "source_id": "ad-056",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f71eb981-4984-421a-98a5-7fe6b2982bc9",
+  "titre": "it's a reset, not a quit #adhd #adhdtiktok #neurodivergent #adhdcheck #fyp",
+  "musique_titre": "Hollow Ridge",
+  "musique_url": "https://www.tiktok.com/music/hollow-ridge-7676977254018304046",
+  "inspirations": [
+    "9399b7b2"
+  ],
+  "notes": "Parent f71eb981 = notre ad-009 (« ADHD habits that look lazy (but aren't) », r 41,7). Déclinaison G1 : slide 1 = accroche du parent mot pour mot. Items neufs, aucune appli, aucun diagnostic. Items distincts d'ad-009 et ad-045.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3a3846b8",
+      "texte_overlay": "ADHD habits\nthat look lazy\n(but aren't)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ef2c4427",
+      "texte_overlay": "1. lying on the floor\nfor 10 minutes\n\nit's not lazy.\nit's a reset",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "055af416",
+      "texte_overlay": "2. forgetting to water the plants\n\nremembering is the hard part,\nnot caring",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "8af24704",
+      "texte_overlay": "3. packing at the last minute\n\npressure is often the only thing\nthat gets the brain moving",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f8a5d079",
+      "texte_overlay": "4. skipping plans after work\n\nthe battery\nran out at 5pm",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "42a60954",
+      "texte_overlay": "it's not laziness.\nit's how this brain works",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/6.jpg"
+    }
+  ]
+}

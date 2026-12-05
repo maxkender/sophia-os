@@ -177,6 +177,12 @@ export function AdminLayout() {
               icon: Film,
               description: t("navDesc.motion"),
             },
+            {
+              to: "/admin/videos",
+              label: t("nav.videos"),
+              icon: Film,
+              description: t("navDesc.videos"),
+            },
           ],
         },
         // BLEO (docs/bleo.md) : la nouvelle distribution, à blanc. Admin seulement.

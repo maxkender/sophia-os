@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o778",
+ "type_bleo": "full_test",
+ "titre": "the snow globe was invented by accident #snowglobe #winter #history #smartgirl #cozy",
+ "musique_titre": "Swan Lake 01 (Full Oke Normal Edition)(982830)",
+ "musique_url": "https://www.tiktok.com/music/swan-lake-01-full-oke-normal-edition-982-6940662992498919425",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta A. Full test 14/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« snow globe » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the snow globe was invented by accident » (retenue : de saison + surprise), « christmas decorations history » (écartée : proche des traditions de Noël), « winter facts » (écartée : vague). Faits vérifiés : des boules à neige présentées à l'Exposition universelle de Paris en 1878, Erwin Perzy à Vienne vers 1900 qui cherche à rendre une lampe de chirurgien plus lumineuse et invente la boule à neige moderne, l'entreprise toujours tenue par la famille, la recette de la « neige » restée secrète. Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "6281a8dc",
+   "texte_overlay": "the snow globe was invented\nby accident",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "73ae3bbc",
+   "texte_overlay": "paris, 1878\n\nthe first ones appear at the\nworld's fair.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "1aa4f215",
+   "texte_overlay": "vienna, around 1900\n\nerwin perzy was trying to improve\na surgeon's lamp.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "94eecef4",
+   "texte_overlay": "the flakes he tried looked like snow",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "14f9ce06",
+   "texte_overlay": "his family still makes them",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "aba09903",
+   "texte_overlay": "the \"snow\" recipe is still a secret\n\ni read it this morning.",
+   "texte_sophia": "the \"snow\" recipe is still a secret. i read it\non an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "4dcd4a95",
+   "texte_overlay": "save this",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

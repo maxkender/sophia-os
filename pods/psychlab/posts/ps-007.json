@@ -1,0 +1,460 @@
+{
+ "id": "ps-007",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology terms everyone should know",
+  "hu": "pszichológiai fogalmak, amiket mindenkinek ismernie kellene",
+  "sr": "psihološki pojmovi koje bi svako trebalo da zna",
+  "it": "termini di psicologia che tutti dovrebbero conoscere",
+  "ro": "termeni de psihologie pe care ar trebui să-i știe oricine",
+  "pt-BR": "termos de psicologia que todo mundo deveria conhecer",
+  "tr": "herkesin bilmesi gereken psikoloji terimleri"
+ },
+ "legendes": {
+  "en": "which term did you already know?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik fogalmat ismerted már?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "koji pojam si već znao/la?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale termine conoscevi già?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "ce termen știai deja?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual desses termos você já conhecia?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "hangi terimi zaten biliyordun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "son original (sa musique du 14/10/2025)",
+  "url": "https://www.tiktok.com/music/son-original-7327325418330442529"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Full test : « psychology terms everyone should know », une accroche jamais faite chez nous, à son format (un terme par slide, sa définition). SANS IA : ses slides de vieux livres du 2/10 sur son fond propre `livres`, sa couverture du 13/10 (fond propre couverture-psych, l'enseigne floutée). Slide Sophia en 4e sur 6 (cta A, le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology terms\neveryone should know"
+   },
+   "hu": {
+    "c": "pszichológiai fogalmak, amiket\nmindenkinek ismernie kellene"
+   },
+   "sr": {
+    "c": "psihološki pojmovi koje\nbi svako trebalo da zna"
+   },
+   "it": {
+    "c": "termini di psicologia che\ntutti dovrebbero conoscere"
+   },
+   "ro": {
+    "c": "termeni de psihologie pe care\nar trebui să-i știe oricine"
+   },
+   "pt-BR": {
+    "c": "termos de psicologia que\ntodo mundo deveria conhecer"
+   },
+   "tr": {
+    "c": "herkesin bilmesi gereken\npsikoloji terimleri"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Cognitive Dissonance:",
+    "d": "The discomfort we feel when our actions don't match our beliefs, which often pushes us to change one of them."
+   },
+   "hu": {
+    "t": "Kognitív disszonancia:",
+    "d": "Az a kellemetlen érzés, amikor a tetteink nem egyeznek a meggyőződéseinkkel, és ami gyakran arra késztet, hogy az egyiken változtassunk."
+   },
+   "sr": {
+    "t": "Kognitivna disonanca:",
+    "d": "Nelagodnost koju osećamo kada se naši postupci ne slažu s našim uverenjima, zbog čega često promenimo jedno od to dvoje."
+   },
+   "it": {
+    "t": "La dissonanza cognitiva:",
+    "d": "Il disagio che proviamo quando le nostre azioni non corrispondono alle nostre convinzioni, e che spesso ci spinge a cambiare una delle due."
+   },
+   "ro": {
+    "t": "Disonanța cognitivă:",
+    "d": "Disconfortul pe care îl simțim când faptele nu se potrivesc cu convingerile noastre și care ne împinge adesea să schimbăm una dintre ele."
+   },
+   "pt-BR": {
+    "t": "A dissonância cognitiva:",
+    "d": "O desconforto que sentimos quando nossas ações não combinam com nossas crenças, e que muitas vezes nos leva a mudar uma delas."
+   },
+   "tr": {
+    "t": "Bilişsel Çelişki:",
+    "d": "Davranışlarımız inançlarımızla uyuşmadığında hissettiğimiz rahatsızlık; çoğu zaman bizi bunlardan birini değiştirmeye iter."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Mere Exposure Effect:",
+    "d": "We tend to like things more simply because they are familiar, like a song that grows on you after a few listens."
+   },
+   "hu": {
+    "t": "A puszta kitettség hatása:",
+    "d": "Hajlamosak vagyunk jobban kedvelni dolgokat pusztán azért, mert ismerősek, mint egy dalt, ami pár hallgatás után megtetszik."
+   },
+   "sr": {
+    "t": "Efekat puke izloženosti:",
+    "d": "Skloni smo da nam se nešto više dopada samo zato što nam je poznato, kao pesma koja ti se svidi tek posle nekoliko slušanja."
+   },
+   "it": {
+    "t": "L'effetto di mera esposizione:",
+    "d": "Tendiamo ad apprezzare di più le cose solo perché ci sono familiari, come una canzone che ti conquista dopo qualche ascolto."
+   },
+   "ro": {
+    "t": "Efectul simplei expuneri:",
+    "d": "Tindem să ne placă mai mult lucrurile doar pentru că ne sunt familiare, ca o melodie care începe să-ți placă după câteva ascultări."
+   },
+   "pt-BR": {
+    "t": "O efeito de mera exposição:",
+    "d": "Tendemos a gostar mais das coisas só porque são familiares, como uma música que vai conquistando você depois de algumas vezes."
+   },
+   "tr": {
+    "t": "Salt Maruz Kalma Etkisi:",
+    "d": "Bir şeyi sırf tanıdık geldiği için daha çok sevme eğilimindeyiz; birkaç dinleyişten sonra sevdiğin bir şarkı gibi."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Where I find more topics:",
+    "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Ahol még több témát találok:",
+    "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, irodalom), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Gde nalazim još tema:",
+    "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, književnost), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Dove trovo altri argomenti:",
+    "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, letteratura), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Unde găsesc și alte subiecte:",
+    "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, literatură), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Onde eu encontro mais temas:",
+    "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, literatura), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Daha fazla konu bulduğum yer:",
+    "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, edebiyat) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Halo Effect:",
+    "d": "One positive trait, like attractiveness or confidence, makes us assume a person has other good qualities too."
+   },
+   "hu": {
+    "t": "A glóriahatás:",
+    "d": "Egyetlen pozitív tulajdonság, például a vonzó külső vagy a magabiztosság miatt azt feltételezzük, hogy az illetőnek más jó tulajdonságai is vannak."
+   },
+   "sr": {
+    "t": "Haloefekat:",
+    "d": "Jedna pozitivna osobina, poput privlačnosti ili samopouzdanja, navodi nas da pretpostavimo da osoba ima i druge dobre osobine."
+   },
+   "it": {
+    "t": "L'effetto alone:",
+    "d": "Un solo tratto positivo, come la bellezza o la sicurezza, ci fa pensare che una persona abbia anche altre buone qualità."
+   },
+   "ro": {
+    "t": "Efectul de halo:",
+    "d": "O singură trăsătură pozitivă, cum ar fi frumusețea sau încrederea, ne face să presupunem că persoana are și alte calități."
+   },
+   "pt-BR": {
+    "t": "O efeito halo:",
+    "d": "Uma única característica positiva, como beleza ou confiança, faz a gente supor que a pessoa também tem outras boas qualidades."
+   },
+   "tr": {
+    "t": "Hale Etkisi:",
+    "d": "Çekicilik ya da özgüven gibi tek bir olumlu özellik, o kişinin başka iyi niteliklere de sahip olduğunu varsaymamıza yol açar."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Learned Helplessness:",
+    "d": "After repeatedly facing situations we can't control, we may stop trying, even when change becomes possible."
+   },
+   "hu": {
+    "t": "Tanult tehetetlenség:",
+    "d": "Ha újra és újra olyan helyzetekkel találkozunk, amelyeket nem tudunk irányítani, felhagyhatunk a próbálkozással, még akkor is, amikor a változás már lehetséges."
+   },
+   "sr": {
+    "t": "Naučena bespomoćnost:",
+    "d": "Kada se iznova suočavamo sa situacijama koje ne možemo da kontrolišemo, možemo da prestanemo da pokušavamo, čak i kada promena postane moguća."
+   },
+   "it": {
+    "t": "L'impotenza appresa:",
+    "d": "Dopo aver affrontato più volte situazioni che non possiamo controllare, potremmo smettere di provarci, anche quando cambiare diventa possibile."
+   },
+   "ro": {
+    "t": "Neajutorarea învățată:",
+    "d": "După ce ne confruntăm iar și iar cu situații pe care nu le putem controla, putem renunța să mai încercăm, chiar și când schimbarea devine posibilă."
+   },
+   "pt-BR": {
+    "t": "O desamparo aprendido:",
+    "d": "Depois de enfrentar várias vezes situações que não conseguimos controlar, podemos parar de tentar, mesmo quando a mudança se torna possível."
+   },
+   "tr": {
+    "t": "Öğrenilmiş Çaresizlik:",
+    "d": "Kontrol edemediğimiz durumlarla tekrar tekrar karşılaştıktan sonra, değişim mümkün hâle geldiğinde bile denemeyi bırakabiliriz."
+   }
+  }
+ ]
+}

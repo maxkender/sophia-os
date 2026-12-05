@@ -1,0 +1,346 @@
+{
+ "id": "md-048",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Of Women Lost In Their Own World",
+  "el": "Πίνακες με γυναίκες χαμένες στον κόσμο τους",
+  "es-419": "Mujeres perdidas en su propio mundo",
+  "it": "Donne perse nel loro mondo",
+  "fr": "Des femmes perdues dans leur propre monde",
+  "hu": "Nők, akik a saját világukba merültek",
+  "sr": "Žene izgubljene u svom svetu",
+  "hr": "Žene izgubljene u svom svijetu",
+  "lv": "Sievietes, kas iegrimušas savā pasaulē",
+  "ro": "Femei pierdute în lumea lor",
+  "pt-BR": "Mulheres perdidas no próprio mundo",
+  "cs": "Ženy ztracené ve vlastním světě",
+  "de": "Frauen, versunken in ihrer eigenen Welt",
+  "tr": "Kendi dünyasında kaybolmuş kadınlar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #degas #vouet #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #ντεγκά #βουέ #μουσείο",
+  "es-419": "#historiadelarte #pintura #degas #vouet #museo",
+  "it": "#storiadellarte #pittura #degas #vouet #museo",
+  "fr": "#histoiredelart #peinture #degas #vouet #musée",
+  "hu": "#művészettörténet #festészet #degas #vouet #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #dega #vue #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #degas #vouet #muzej",
+  "lv": "#mākslasvēsture #glezniecība #dega #vuē #muzejs",
+  "ro": "#istoriaartei #pictură #degas #vouet #muzeu",
+  "pt-BR": "#históriadaarte #pintura #degas #vouet #museu",
+  "cs": "#dějinyumění #malířství #degas #vouet #muzeum",
+  "de": "#kunstgeschichte #malerei #degas #vouet #museum",
+  "tr": "#sanattarihi #resim #degas #vouet #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/vouet-guitare.jpg": {
+   "musee": "The Met",
+   "id": "747607",
+   "titre": "Woman Playing a Guitar",
+   "artiste": "Simon Vouet",
+   "date": "ca. 1618",
+   "url": "https://www.metmuseum.org/art/collection/search/747607"
+  },
+  "images/oeuvres/degas-dihau.jpg": {
+   "musee": "The Met",
+   "id": "436150",
+   "titre": "Marie Dihau (1843–1935)",
+   "artiste": "Edgar Degas",
+   "date": "1867–68",
+   "url": "https://www.metmuseum.org/art/collection/search/436150"
+  },
+  "images/oeuvres/breton-tricot.jpg": {
+   "musee": "The Met",
+   "id": "435774",
+   "titre": "A Peasant Girl Knitting",
+   "artiste": "Jules Breton",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/435774"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin6-03.jpg": "https://www.pinterest.com/pin/663014376441873919/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Simon Vouet, Femme jouant de la guitare (vers 1618) : à Rome de 1613 à 1627, rappelé par Louis XIII et nommé premier peintre du roi (1627). Degas, Marie Dihau (1867-68) : chanteuse et pianiste lilloise, sac de voyage à côté d'elle (fiche du Met) ; Toulouse-Lautrec, Mademoiselle Dihau au piano (1890, Albi). Jules Breton, Jeune paysanne tricotant (vers 1870) : poète publié (Les Champs et la Mer, 1875) ; Le Chant de l'alouette (Art Institute of Chicago) élu tableau préféré des Américains en 1934 (concours de l'exposition Century of Progress). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin6-03.jpg",
+   "en": {
+    "titre": "Paintings Of Women Lost In Their Own World"
+   },
+   "el": {
+    "titre": "Πίνακες με γυναίκες χαμένες στον κόσμο τους"
+   },
+   "es-419": {
+    "titre": "Mujeres perdidas en su propio mundo"
+   },
+   "it": {
+    "titre": "Donne perse nel loro mondo"
+   },
+   "fr": {
+    "titre": "Des femmes perdues dans leur propre monde"
+   },
+   "hu": {
+    "titre": "Nők, akik a saját világukba merültek"
+   },
+   "sr": {
+    "titre": "Žene izgubljene u svom svetu"
+   },
+   "hr": {
+    "titre": "Žene izgubljene u svom svijetu"
+   },
+   "lv": {
+    "titre": "Sievietes, kas iegrimušas savā pasaulē"
+   },
+   "ro": {
+    "titre": "Femei pierdute în lumea lor"
+   },
+   "pt-BR": {
+    "titre": "Mulheres perdidas no próprio mundo"
+   },
+   "cs": {
+    "titre": "Ženy ztracené ve vlastním světě"
+   },
+   "de": {
+    "titre": "Frauen, versunken in ihrer eigenen Welt"
+   },
+   "tr": {
+    "titre": "Kendi dünyasında kaybolmuş kadınlar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vouet-guitare.jpg",
+   "en": {
+    "titre": "Woman Playing a Guitar",
+    "texte": "was painted in Rome around 1618 by Simon Vouet. About ten years later, the king of France called him back to Paris to become his first painter.",
+    "artiste": "Simon Vouet"
+   },
+   "el": {
+    "titre": "Γυναίκα που παίζει κιθάρα",
+    "texte": "ζωγραφίστηκε στη Ρώμη γύρω στο 1618 από τον Σιμόν Βουέ. Περίπου δέκα χρόνια αργότερα, ο βασιλιάς της Γαλλίας τον κάλεσε πίσω στο Παρίσι για να γίνει ο πρώτος ζωγράφος του.",
+    "artiste": "Σιμόν Βουέ"
+   },
+   "es-419": {
+    "titre": "Mujer tocando la guitarra",
+    "texte": "fue pintada en Roma hacia 1618 por Simon Vouet. Unos diez años después, el rey de Francia lo llamó de vuelta a París para nombrarlo su primer pintor.",
+    "artiste": "Simon Vouet"
+   },
+   "it": {
+    "titre": "Donna che suona la chitarra",
+    "texte": "fu dipinta a Roma intorno al 1618 da Simon Vouet. Una decina d'anni dopo, il re di Francia lo richiamò a Parigi per farne il suo primo pittore.",
+    "artiste": "Simon Vouet"
+   },
+   "fr": {
+    "titre": "Femme jouant de la guitare",
+    "texte": "a été peinte à Rome vers 1618 par Simon Vouet. Une dizaine d'années plus tard, le roi de France l'a rappelé à Paris pour en faire son premier peintre.",
+    "artiste": "Simon Vouet"
+   },
+   "hu": {
+    "titre": "Gitározó nő",
+    "texte": "Simon Vouet festette Rómában 1618 körül. Nagyjából tíz évvel később a francia király visszahívta Párizsba, hogy az első udvari festője legyen.",
+    "artiste": "Simon Vouet"
+   },
+   "sr": {
+    "titre": "Žena koja svira gitaru",
+    "texte": "naslikao je Simon Vue u Rimu oko 1618. Desetak godina kasnije, francuski kralj ga je pozvao nazad u Pariz da postane njegov prvi slikar.",
+    "artiste": "Simon Vue"
+   },
+   "hr": {
+    "titre": "Žena koja svira gitaru",
+    "texte": "naslikao je Simon Vouet u Rimu oko 1618. Desetak godina poslije francuski ga je kralj pozvao natrag u Pariz da postane njegov prvi slikar.",
+    "artiste": "Simon Vouet"
+   },
+   "lv": {
+    "titre": "Sieviete, kas spēlē ģitāru",
+    "texte": "Simons Vuē uzgleznoja Romā ap 1618. gadu. Apmēram desmit gadus vēlāk Francijas karalis viņu atsauca uz Parīzi, lai viņš kļūtu par karaļa pirmo gleznotāju.",
+    "artiste": "Simons Vuē"
+   },
+   "ro": {
+    "titre": "Femeie cântând la chitară",
+    "texte": "a fost pictată la Roma în jurul anului 1618 de Simon Vouet. Cam zece ani mai târziu, regele Franței l-a chemat înapoi la Paris ca să devină primul său pictor.",
+    "artiste": "Simon Vouet"
+   },
+   "pt-BR": {
+    "titre": "Mulher tocando violão",
+    "texte": "foi pintada em Roma por volta de 1618 por Simon Vouet. Uns dez anos depois, o rei da França o chamou de volta a Paris para ser seu primeiro pintor.",
+    "artiste": "Simon Vouet"
+   },
+   "cs": {
+    "titre": "Žena hrající na kytaru",
+    "texte": "namaloval Simon Vouet v Římě kolem roku 1618. Asi o deset let později si ho francouzský král povolal zpět do Paříže, aby se stal jeho prvním malířem.",
+    "artiste": "Simon Vouet"
+   },
+   "de": {
+    "titre": "Frau mit Gitarre",
+    "texte": "wurde um 1618 in Rom von Simon Vouet gemalt. Etwa zehn Jahre später rief ihn der König von Frankreich zurück nach Paris und machte ihn zu seinem ersten Maler.",
+    "artiste": "Simon Vouet"
+   },
+   "tr": {
+    "titre": "Gitar Çalan Kadın",
+    "texte": "1618 civarında Roma'da Simon Vouet tarafından yapıldı. Yaklaşık on yıl sonra Fransa kralı onu Paris'e geri çağırıp baş ressamı yaptı.",
+    "artiste": "Simon Vouet"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/degas-dihau.jpg",
+   "en": {
+    "titre": "Marie Dihau",
+    "texte": "was a singer and pianist from Lille. Degas painted her around 1868, pausing at a table with her travel bag beside her. Years later, Toulouse-Lautrec painted her too, at the piano.",
+    "artiste": "Edgar Degas"
+   },
+   "el": {
+    "titre": "Μαρί Ντιό",
+    "texte": "ήταν τραγουδίστρια και πιανίστρια από τη Λιλ. Ο Ντεγκά τη ζωγράφισε γύρω στο 1868, να κάνει μια στάση σε ένα τραπέζι με τον ταξιδιωτικό της σάκο δίπλα της. Χρόνια αργότερα, τη ζωγράφισε και ο Τουλούζ-Λοτρέκ, στο πιάνο.",
+    "artiste": "Έντγκαρ Ντεγκά"
+   },
+   "es-419": {
+    "titre": "Marie Dihau",
+    "texte": "era cantante y pianista de Lille. Degas la pintó hacia 1868, haciendo una pausa en una mesa con su bolsa de viaje al lado. Años después, Toulouse-Lautrec también la pintó, al piano.",
+    "artiste": "Edgar Degas"
+   },
+   "it": {
+    "titre": "Marie Dihau",
+    "texte": "era una cantante e pianista di Lille. Degas la dipinse intorno al 1868, ferma a un tavolino con la borsa da viaggio accanto. Anni dopo la dipinse anche Toulouse-Lautrec, al pianoforte.",
+    "artiste": "Edgar Degas"
+   },
+   "fr": {
+    "titre": "Marie Dihau",
+    "texte": "était chanteuse et pianiste, originaire de Lille. Degas l'a peinte vers 1868, en pause à une table, son sac de voyage à côté d'elle. Des années plus tard, Toulouse-Lautrec l'a peinte lui aussi, au piano.",
+    "artiste": "Edgar Degas"
+   },
+   "hu": {
+    "titre": "Marie Dihau",
+    "texte": "lille-i énekesnő és zongoraművész volt. Degas 1868 körül festette meg, amint egy asztalnál pihen, mellette az úti táskájával. Évekkel később Toulouse-Lautrec is megfestette, a zongoránál.",
+    "artiste": "Edgar Degas"
+   },
+   "sr": {
+    "titre": "Mari Dio",
+    "texte": "bila je pevačica i pijanistkinja iz Lila. Dega ju je naslikao oko 1868, dok predahne za stolom s putnom torbom pored sebe. Godinama kasnije naslikao ju je i Tuluz-Lotrek, za klavirom.",
+    "artiste": "Edgar Dega"
+   },
+   "hr": {
+    "titre": "Marie Dihau",
+    "texte": "bila je pjevačica i pijanistica iz Lillea. Degas ju je naslikao oko 1868., dok predahne za stolom s putnom torbom pokraj sebe. Godinama poslije naslikao ju je i Toulouse-Lautrec, za klavirom.",
+    "artiste": "Edgar Degas"
+   },
+   "lv": {
+    "titre": "Marī Dio",
+    "texte": "bija dziedātāja un pianiste no Lilles. Dega viņu uzgleznoja ap 1868. gadu, atpūšamies pie galdiņa ar ceļasomu blakus. Gadiem vēlāk viņu uzgleznoja arī Tulūzs-Lotreks, pie klavierēm.",
+    "artiste": "Edgars Dega"
+   },
+   "ro": {
+    "titre": "Marie Dihau",
+    "texte": "era cântăreață și pianistă din Lille. Degas a pictat-o în jurul anului 1868, făcând o pauză la o masă, cu geanta de voiaj lângă ea. Ani mai târziu, a pictat-o și Toulouse-Lautrec, la pian.",
+    "artiste": "Edgar Degas"
+   },
+   "pt-BR": {
+    "titre": "Marie Dihau",
+    "texte": "era cantora e pianista de Lille. Degas a pintou por volta de 1868, fazendo uma pausa numa mesa com a bolsa de viagem ao lado. Anos depois, Toulouse-Lautrec também a pintou, ao piano.",
+    "artiste": "Edgar Degas"
+   },
+   "cs": {
+    "titre": "Marie Dihau",
+    "texte": "byla zpěvačka a klavíristka z Lille. Degas ji namaloval kolem roku 1868, jak se zastavila u stolku s cestovní taškou vedle sebe. O léta později ji namaloval i Toulouse-Lautrec, u klavíru.",
+    "artiste": "Edgar Degas"
+   },
+   "de": {
+    "titre": "Marie Dihau",
+    "texte": "war Sängerin und Pianistin aus Lille. Degas malte sie um 1868, wie sie an einem Tisch Pause macht, die Reisetasche neben sich. Jahre später malte auch Toulouse-Lautrec sie, am Klavier.",
+    "artiste": "Edgar Degas"
+   },
+   "tr": {
+    "titre": "Marie Dihau",
+    "texte": "Lilleli bir şarkıcı ve piyanistti. Degas onu 1868 civarında, yanında seyahat çantasıyla bir masada mola verirken resmetti. Yıllar sonra Toulouse-Lautrec de onu piyano başında resmetti.",
+    "artiste": "Edgar Degas"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/breton-tricot.jpg",
+   "en": {
+    "titre": "A Peasant Girl Knitting",
+    "texte": "was painted by Jules Breton, who was also a published poet. In 1934, Americans voted his Song of the Lark their favourite painting. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Jules Breton"
+   },
+   "el": {
+    "titre": "Χωριατοπούλα που πλέκει",
+    "texte": "ζωγραφίστηκε από τον Ζιλ Μπρετόν, που ήταν και ποιητής με εκδομένα βιβλία. Το 1934, οι Αμερικανοί ψήφισαν το «Τραγούδι του κορυδαλλού» του ως τον αγαπημένο τους πίνακα. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Ζιλ Μπρετόν"
+   },
+   "es-419": {
+    "titre": "Joven campesina tejiendo",
+    "texte": "fue pintada por Jules Breton, que además publicó libros de poesía. En 1934, los estadounidenses votaron su Canto de la alondra como su pintura favorita. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Jules Breton"
+   },
+   "it": {
+    "titre": "Giovane contadina che lavora a maglia",
+    "texte": "fu dipinta da Jules Breton, che era anche un poeta con libri pubblicati. Nel 1934 gli americani votarono il suo Canto dell'allodola come il loro quadro preferito. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Jules Breton"
+   },
+   "fr": {
+    "titre": "Jeune paysanne tricotant",
+    "texte": "a été peinte par Jules Breton, qui publiait aussi des poèmes. En 1934, les Américains ont élu son Chant de l'alouette tableau préféré du pays. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Jules Breton"
+   },
+   "hu": {
+    "titre": "Kötögető parasztlány",
+    "texte": "Jules Breton festette, aki verseskötetet is kiadott. 1934-ben az amerikaiak az ő Pacsirtadal című képét választották kedvenc festményüknek. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Jules Breton"
+   },
+   "sr": {
+    "titre": "Seljančica koja plete",
+    "texte": "naslikao je Žil Breton, koji je bio i pesnik s objavljenim knjigama. Godine 1934. Amerikanci su njegovu Pesmu ševe izabrali za svoju omiljenu sliku. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Žil Breton"
+   },
+   "hr": {
+    "titre": "Seljančica koja plete",
+    "texte": "naslikao je Jules Breton, koji je bio i pjesnik s objavljenim knjigama. Godine 1934. Amerikanci su njegovu Pjesmu ševe izabrali za svoju omiljenu sliku. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Jules Breton"
+   },
+   "lv": {
+    "titre": "Zemniece, kas ada",
+    "texte": "uzgleznoja Žils Bretons, kurš bija arī dzejnieks ar izdotām grāmatām. 1934. gadā amerikāņi viņa “Cīruļa dziesmu” nobalsoja par savu mīļāko gleznu. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Žils Bretons"
+   },
+   "ro": {
+    "titre": "Țărancă tricotând",
+    "texte": "a fost pictată de Jules Breton, care a publicat și volume de poezie. În 1934, americanii i-au votat Cântecul ciocârliei drept tabloul lor preferat. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Jules Breton"
+   },
+   "pt-BR": {
+    "titre": "Jovem camponesa tricotando",
+    "texte": "foi pintada por Jules Breton, que também publicava poesia. Em 1934, os americanos elegeram seu Canto da cotovia como a pintura favorita do país. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Jules Breton"
+   },
+   "cs": {
+    "titre": "Pletoucí venkovská dívka",
+    "texte": "namaloval Jules Breton, který také vydával básně. V roce 1934 Američané zvolili jeho Píseň skřivana za svůj nejoblíbenější obraz. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Jules Breton"
+   },
+   "de": {
+    "titre": "Strickendes Bauernmädchen",
+    "texte": "wurde von Jules Breton gemalt, der auch Gedichtbände veröffentlichte. 1934 wählten die Amerikaner sein Lied der Lerche zu ihrem Lieblingsgemälde. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Jules Breton"
+   },
+   "tr": {
+    "titre": "Örgü Ören Köylü Kız",
+    "texte": "Jules Breton tarafından yapıldı; Breton aynı zamanda şiir kitapları yayımlamış bir şairdi. 1934'te Amerikalılar onun Tarlakuşunun Şarkısı tablosunu en sevdikleri resim seçti. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
+    "artiste": "Jules Breton"
+   }
+  }
+ ]
+}

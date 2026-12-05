@@ -11,7 +11,8 @@
   "sl": "zmenki s sabo za punce, ki se rade učijo",
   "de": "solo-dates für mädchen, die gern lernen",
   "sk": "rande so sebou pre dievčatá, ktoré sa rady učia",
-  "sv": "dejter med dig själv för tjejer som älskar att lära sig"
+  "sv": "dejter med dig själv för tjejer som älskar att lära sig",
+  "hu": "egyedüli randik lányoknak, akik szeretnek tanulni"
  },
  "legendes": {
   "en": "take yourself out, and come home a little smarter <3 #girlblogger #solodate #learning #selflove #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "povabi se ven in pridi domov malo pametnejša <3 #girlblogger #zmenekssabo #učenje #selflove #thatgirl",
   "de": "führ dich selbst aus und komm ein bisschen klüger nach hause <3 #girlblogger #solodate #lernen #selflove #thatgirl",
   "sk": "vezmi sa von a vráť sa domov o niečo múdrejšia <3 #girlblogger #randesosebou #ucenie #selflove #thatgirl",
-  "sv": "ta ut dig själv och kom hem lite klokare <3 #girlblogger #solodejt #lärande #selflove #thatgirl"
+  "sv": "ta ut dig själv och kom hem lite klokare <3 #girlblogger #solodejt #lärande #selflove #thatgirl",
+  "hu": "vidd el magad valahová, és gyere haza egy kicsit okosabban <3 #girlblogger #solodate #tanulás #önszeretet #thatgirl"
  },
  "musique": {
   "titre": "original sound",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "dejter med dig\nsjälv för tjejer\nsom älskar att\nlära sig"
+   },
+   "hu": {
+    "titre": "egyedüli randik\nlányoknak, akik\nszeretnek tanulni"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Ta boken du har sparat och tillbringa en hel morgon vid vattnet med den. ingen telefon, bara vågorna.",
      "Du kommer hem med en utläst bok och ett lugnt huvud"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy délelőtt a víz mellett",
+    "paragraphes": [
+     "Vidd magaddal a könyvet, amit tartogatsz, és tölts vele egy egész délelőttöt a víz mellett. telefon nélkül, csak a hullámok.",
+     "Egy kiolvasott könyvvel és nyugodt fejjel térsz haza"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Ta en kamera, inte telefonen, och fotografera tio detaljer i din stad: dörrar, fönster, gamla balkonger. ta sedan reda på mer om en av dem.",
      "Du börjar se din stad som en arkitekt, och varje gata har en historia"
     ]
+   },
+   "hu": {
+    "titre": "2. egy fotós séta",
+    "paragraphes": [
+     "Vigyél fényképezőgépet, ne a telefonodat, és fotózd le a városod tíz részletét: ajtókat, ablakokat, régi erkélyeket. aztán nézz utána az egyiknek.",
+     "Úgy kezded látni a városodat, mint egy építész, és minden utcának története lesz"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "Jag gör en kort lektion på Sophia varje kväll i stället för att scrolla. historia, filosofi eller vetenskap, skrivna av riktiga professorer.",
      "Min favoritdejt slutar med något nytt i huvudet"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke az ágyban",
+    "paragraphes": [
+     "Minden este görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól.",
+     "A kedvenc randim úgy ér véget, hogy valami új van a fejemben"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Sätt dig på ett kafé med en fråga du alltid undrat över, som varför vi har skottår, och hitta svaret innan kaffet är slut.",
      "Det är stadens billigaste lektion, och kaffet gör den bättre"
     ]
+   },
+   "hu": {
+    "titre": "4. egy kávézó és egy nagy kérdés",
+    "paragraphes": [
+     "Ülj be egy kávézóba egy kérdéssel, amin mindig is gondolkodtál, például hogy miért van szökőév, és találd meg a választ, mielőtt elfogy a kávéd.",
+     "Ez a város legolcsóbb leckéje, és a kávé csak jobbá teszi"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Besök ett slott eller ett gammalt hus nära dig och läs dess historia medan du går i trädgårdarna. vem bodde där, och vad hände med dem?",
      "Historien känns verklig när du står där den hände"
     ]
+   },
+   "hu": {
+    "titre": "5. egy délután egy régi házban",
+    "paragraphes": [
+     "Látogass el egy közeli kastélyba vagy régi házba, és olvasd el a történetét, miközben a kertjében sétálsz. ki élt ott, és mi lett vele?",
+     "A történelem valóságos lesz, ha ott állsz, ahol megtörtént"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

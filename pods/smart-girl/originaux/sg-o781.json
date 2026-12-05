@@ -1,0 +1,57 @@
+{
+  "source_id": "sg-o781",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "83b99ffc-a08a-40a4-bbea-5219c65499de",
+  "titre": "5 beautiful words that make you sound well read #vocabulary #words #wellread #smartgirl #wordoftheday",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7242352903993985818",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta B. Déclinaison G2 de la ligne 2 de la boîte (parent 83b99ffc, langue source en) : accroche reformulée (« 5 beautiful words that make you sound well read »), différente de sg-o708 et sg-o745 ; mots neufs (halcyon, sonorous, resplendent, lucid, quixotic). Sophia au milieu (cta B). Angle de placement appliqué. CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "4155cb64",
+      "texte_overlay": "5 beautiful words that make you\nsound well read",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f3464913",
+      "texte_overlay": "halcyon\n\ncalm and happy, like the past\nyou miss.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ad523d44",
+      "texte_overlay": "sonorous\n\ndeep and full, like a voice.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "9a840f9f",
+      "texte_overlay": "quixotic\n\nidealistic, a little unrealistic.",
+      "texte_sophia": "quixotic: idealistic, a little unrealistic. i\ncollect words on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "5becee6d",
+      "texte_overlay": "resplendent\n\nshining, splendid.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c6b7360c",
+      "texte_overlay": "lucid\n\nclear and easy to understand.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "29b3b1f0",
+      "texte_overlay": "which one will you use?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

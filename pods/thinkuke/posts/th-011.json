@@ -1,0 +1,532 @@
+{
+ "id": "th-011",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : quietly intelligent people)"
+ },
+ "titre": {
+  "en": "6 niche habits of quietly intelligent people",
+  "sr": "6 neobičnih navika tiho inteligentnih ljudi",
+  "hu": "a csendesen intelligens emberek 6 különös szokása",
+  "it": "6 abitudini di nicchia delle persone silenziosamente intelligenti",
+  "ro": "6 obiceiuri de nișă ale oamenilor discret inteligenți",
+  "de": "6 ungewöhnliche Gewohnheiten leise intelligenter Menschen",
+  "tr": "sessizce zeki insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi klusi gudriem cilvēkiem",
+  "pt-BR": "6 hábitos de nicho de pessoas discretamente inteligentes",
+  "sk": "6 netypických zvykov ticho inteligentných ľudí",
+  "cs": "6 netypických zvyků tiše inteligentních lidí",
+  "hr": "6 neobičnih navika tiho inteligentnih ljudi",
+  "lt": "6 neįprasti tyliai protingų žmonių įpročiai",
+  "pl": "6 niszowych nawyków cicho inteligentnych ludzi"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #habits #selfimprovement #brainreset #learning",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 2/12) dans sa famille prouvée « N niche habits of … », variante neuve « quietly intelligent people » (les variantes de l'AGENT.md sont toutes faites à 5, 6 et 7). Habitudes à nous, sans chiffre ni étude cités. Artura en dernière habitude (« a painting on the commute »). 14 langues traduites à la main (2/12).",
+ "oeuvres": {
+  "images/oeuvres/margot-berard.jpg": {
+   "musee": "The Met",
+   "id": "437425",
+   "titre": "Marguerite-Thérèse (Margot) Berard (1874–1956)",
+   "artiste": "Auguste Renoir",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/437425"
+  },
+  "images/oeuvres/premiers-pas.jpg": {
+   "musee": "The Met",
+   "id": "436526",
+   "titre": "First Steps, after Millet",
+   "artiste": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436526"
+  },
+  "images/oeuvres/la-servante.jpg": {
+   "musee": "The Met",
+   "id": "437437",
+   "titre": "Young Woman (La Servante)",
+   "artiste": "Auguste Renoir",
+   "date": "ca. 1875",
+   "url": "https://www.metmuseum.org/art/collection/search/437437"
+  },
+  "images/oeuvres/lauriers-roses.jpg": {
+   "musee": "The Met",
+   "id": "436530",
+   "titre": "Oleanders",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436530"
+  },
+  "images/oeuvres/rappel-vaches.jpg": {
+   "musee": "The Met",
+   "id": "437095",
+   "titre": "Calling the Cows Home",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1872",
+   "url": "https://www.metmuseum.org/art/collection/search/437095"
+  },
+  "images/oeuvres/souliers-van-gogh.jpg": {
+   "musee": "The Met",
+   "id": "436533",
+   "titre": "Shoes",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436533"
+  },
+  "images/oeuvres/jeunes-filles-piano.jpg": {
+   "musee": "The Met",
+   "id": "459112",
+   "titre": "Two Young Girls at the Piano",
+   "artiste": "Auguste Renoir",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/459112"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/margot-berard.jpg",
+   "en": {
+    "titre": "6 niche habits of\nquietly intelligent people",
+    "legende": "(try them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\ntiho inteligentnih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "hu": {
+    "titre": "a csendesen intelligens emberek\n6 különös szokása",
+    "legende": "(próbáld ki őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndelle persone silenziosamente intelligenti",
+    "legende": "(provale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale oamenilor discret inteligenți",
+    "legende": "(încearcă-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\nleise intelligenter Menschen",
+    "legende": "(probier sie aus)"
+   },
+   "tr": {
+    "titre": "sessizce zeki insanların\n6 niş alışkanlığı",
+    "legende": "(dene)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\nklusi gudriem cilvēkiem",
+    "legende": "(izmēģini tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde pessoas discretamente inteligentes",
+    "legende": "(teste)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nticho inteligentných ľudí",
+    "legende": "(vyskúšaj ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\ntiše inteligentních lidí",
+    "legende": "(vyzkoušej je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\ntiho inteligentnih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti tyliai protingų\nžmonių įpročiai",
+    "legende": "(išbandyk)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\ncicho inteligentnych ludzi",
+    "legende": "(wypróbuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/premiers-pas.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "speaking last",
+    "texte": "in a meeting they let everyone else talk first. by the time they speak, they've heard every idea in the room and can add the one that's missing."
+   },
+   "sr": {
+    "titre": "govoriti poslednji",
+    "texte": "na sastanku puste sve ostale da pričaju prvi. kad oni progovore, već su čuli svaku ideju u prostoriji i mogu da dodaju onu koja nedostaje."
+   },
+   "hu": {
+    "titre": "utolsóként szólni",
+    "texte": "egy megbeszélésen mindenkit előbb engednek beszélni. mire ők megszólalnak, a teremben minden ötletet hallottak, és hozzá tudják tenni azt, ami hiányzik."
+   },
+   "it": {
+    "titre": "parlare per ultimi",
+    "texte": "in riunione lasciano parlare tutti gli altri prima. quando tocca a loro, hanno sentito ogni idea nella stanza e possono aggiungere quella che manca."
+   },
+   "ro": {
+    "titre": "vorbesc ultimii",
+    "texte": "într-o ședință îi lasă pe toți ceilalți să vorbească primii. când ajung ei să vorbească, au auzit fiecare idee din cameră și o pot adăuga pe cea care lipsește."
+   },
+   "de": {
+    "titre": "als Letzte sprechen",
+    "texte": "im Meeting lassen sie alle anderen zuerst reden. wenn sie dann sprechen, haben sie jede Idee im Raum gehört und können die eine ergänzen, die noch fehlt."
+   },
+   "tr": {
+    "titre": "en son konuşmak",
+    "texte": "toplantıda önce herkesin konuşmasına izin verirler. sıra onlara geldiğinde odadaki her fikri duymuşlardır ve eksik olanı ekleyebilirler."
+   },
+   "lv": {
+    "titre": "runāt pēdējiem",
+    "texte": "sapulcē viņi ļauj visiem pārējiem runāt pirmajiem. kad viņi runā, viņi jau ir dzirdējuši katru ideju telpā un var pievienot to, kas trūkst."
+   },
+   "pt-BR": {
+    "titre": "falar por último",
+    "texte": "numa reunião, eles deixam todo mundo falar primeiro. quando chega a vez deles, já ouviram todas as ideias da sala e podem acrescentar a que está faltando."
+   },
+   "sk": {
+    "titre": "hovoriť posledný",
+    "texte": "na porade nechajú všetkých ostatných hovoriť ako prvých. keď prehovoria oni, už počuli každý nápad v miestnosti a môžu pridať ten, ktorý chýba."
+   },
+   "cs": {
+    "titre": "mluvit poslední",
+    "texte": "na poradě nechají všechny ostatní mluvit jako první. když promluví oni, už slyšeli každý nápad v místnosti a můžou přidat ten, který chybí."
+   },
+   "hr": {
+    "titre": "govoriti posljednji",
+    "texte": "na sastanku puste sve ostale da govore prvi. kad oni progovore, već su čuli svaku ideju u prostoriji i mogu dodati onu koja nedostaje."
+   },
+   "lt": {
+    "titre": "kalbėti paskutiniam",
+    "texte": "susitikime jie leidžia visiems kitiems kalbėti pirmiems. kai prabyla jie, jau būna išgirdę kiekvieną idėją kambaryje ir gali pridėti tą, kurios trūksta."
+   },
+   "pl": {
+    "titre": "mówienie na końcu",
+    "texte": "na spotkaniu pozwalają wszystkim innym mówić pierwszym. kiedy zabierają głos, znają już każdy pomysł w pokoju i mogą dodać ten, którego brakuje."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/la-servante.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the second question",
+    "texte": "they never stop at the first answer. \"how did you get into that?\" is followed by \"what surprised you most?\". the second question is where people really open up."
+   },
+   "sr": {
+    "titre": "drugo pitanje",
+    "texte": "nikad ne stanu na prvom odgovoru. posle „kako si počeo time da se baviš?“ dođe „šta te je najviše iznenadilo?“. na drugo pitanje ljudi se zaista otvore."
+   },
+   "hu": {
+    "titre": "a második kérdés",
+    "texte": "sosem állnak meg az első válasznál. a „hogy kerültél ebbe?“ után jön a „mi lepett meg a legjobban?“. a második kérdésnél nyílnak meg igazán az emberek."
+   },
+   "it": {
+    "titre": "la seconda domanda",
+    "texte": "non si fermano mai alla prima risposta. dopo \"come hai iniziato?\" arriva \"cosa ti ha sorpreso di più?\". è alla seconda domanda che le persone si aprono davvero."
+   },
+   "ro": {
+    "titre": "a doua întrebare",
+    "texte": "nu se opresc niciodată la primul răspuns. după „cum ai ajuns să faci asta?“ vine „ce te-a surprins cel mai mult?“. la a doua întrebare oamenii se deschid cu adevărat."
+   },
+   "de": {
+    "titre": "die zweite Frage",
+    "texte": "sie bleiben nie bei der ersten Antwort stehen. auf „wie bist du dazu gekommen?“ folgt „was hat dich am meisten überrascht?“. bei der zweiten Frage öffnen sich Menschen wirklich."
+   },
+   "tr": {
+    "titre": "ikinci soru",
+    "texte": "asla ilk cevapta durmazlar. „bu işe nasıl başladın?“ sorusunun ardından „seni en çok ne şaşırttı?“ gelir. insanlar asıl ikinci soruda açılır."
+   },
+   "lv": {
+    "titre": "otrais jautājums",
+    "texte": "viņi nekad neapstājas pie pirmās atbildes. pēc „kā tu to sāki darīt?“ seko „kas tevi visvairāk pārsteidza?“. tieši pie otrā jautājuma cilvēki patiešām atveras."
+   },
+   "pt-BR": {
+    "titre": "a segunda pergunta",
+    "texte": "eles nunca param na primeira resposta. depois de \"como você começou nisso?\" vem \"o que mais te surpreendeu?\". é na segunda pergunta que as pessoas se abrem de verdade."
+   },
+   "sk": {
+    "titre": "druhá otázka",
+    "texte": "nikdy neskončia pri prvej odpovedi. po „ako si sa k tomu dostal?“ príde „čo ťa najviac prekvapilo?“. pri druhej otázke sa ľudia naozaj otvoria."
+   },
+   "cs": {
+    "titre": "druhá otázka",
+    "texte": "nikdy neskončí u první odpovědi. po „jak ses k tomu dostal?“ přijde „co tě nejvíc překvapilo?“. u druhé otázky se lidé opravdu otevřou."
+   },
+   "hr": {
+    "titre": "drugo pitanje",
+    "texte": "nikad ne stanu na prvom odgovoru. nakon „kako si počeo time se baviti?“ dođe „što te najviše iznenadilo?“. na drugo pitanje ljudi se zaista otvore."
+   },
+   "lt": {
+    "titre": "antras klausimas",
+    "texte": "jie niekada nesustoja ties pirmu atsakymu. po „kaip tu tuo susidomėjai?“ eina „kas tave labiausiai nustebino?“. būtent per antrą klausimą žmonės tikrai atsiveria."
+   },
+   "pl": {
+    "titre": "drugie pytanie",
+    "texte": "nigdy nie kończą na pierwszej odpowiedzi. po „jak do tego trafiłeś?“ pada „co cię najbardziej zaskoczyło?“. dopiero przy drugim pytaniu ludzie naprawdę się otwierają."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/lauriers-roses.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "remembering the details",
+    "texte": "they remember the name of your dog and the exam you were worried about. it costs them a note on their phone and earns more trust than any clever remark."
+   },
+   "sr": {
+    "titre": "pamćenje detalja",
+    "texte": "pamte ime tvog psa i ispit zbog kog si bio zabrinut. to ih košta jednu belešku u telefonu, a donosi više poverenja od bilo kog pametnog komentara."
+   },
+   "hu": {
+    "titre": "emlékezni a részletekre",
+    "texte": "emlékeznek a kutyád nevére és a vizsgára, ami miatt aggódtál. ez nekik egy jegyzetbe kerül a telefonjukban, és több bizalmat hoz, mint bármilyen okos megjegyzés."
+   },
+   "it": {
+    "titre": "ricordare i dettagli",
+    "texte": "ricordano il nome del tuo cane e l'esame che ti preoccupava. gli costa una nota sul telefono e vale più fiducia di qualsiasi battuta brillante."
+   },
+   "ro": {
+    "titre": "să ții minte detaliile",
+    "texte": "țin minte numele câinelui tău și examenul care te îngrijora. îi costă o notiță în telefon și le aduce mai multă încredere decât orice remarcă isteață."
+   },
+   "de": {
+    "titre": "sich an Details erinnern",
+    "texte": "sie erinnern sich an den Namen deines Hundes und an die Prüfung, wegen der du nervös warst. das kostet sie eine Notiz im Handy und bringt mehr Vertrauen als jeder clevere Spruch."
+   },
+   "tr": {
+    "titre": "ayrıntıları hatırlamak",
+    "texte": "köpeğinin adını ve endişelendiğin sınavı hatırlarlar. bu onlara telefonda bir nota mal olur ve her zekice yorumdan daha çok güven kazandırır."
+   },
+   "lv": {
+    "titre": "atcerēties detaļas",
+    "texte": "viņi atceras tava suņa vārdu un eksāmenu, par kuru tu uztraucies. tas viņiem maksā vienu piezīmi telefonā un iegūst vairāk uzticības nekā jebkura asprātīga piezīme."
+   },
+   "pt-BR": {
+    "titre": "lembrar dos detalhes",
+    "texte": "eles lembram o nome do seu cachorro e da prova que te preocupava. isso custa uma anotação no celular e rende mais confiança do que qualquer comentário esperto."
+   },
+   "sk": {
+    "titre": "pamätať si detaily",
+    "texte": "pamätajú si meno tvojho psa aj skúšku, ktorej si sa bál. stojí ich to poznámku v mobile a získajú tým viac dôvery než akoukoľvek múdrou poznámkou."
+   },
+   "cs": {
+    "titre": "pamatovat si detaily",
+    "texte": "pamatují si jméno tvého psa i zkoušku, které ses bál. stojí je to poznámku v mobilu a získají tím víc důvěry než jakoukoli chytrou poznámkou."
+   },
+   "hr": {
+    "titre": "pamćenje detalja",
+    "texte": "pamte ime tvog psa i ispit zbog kojeg si se brinuo. to ih košta jednu bilješku u mobitelu, a donosi više povjerenja od bilo kojeg pametnog komentara."
+   },
+   "lt": {
+    "titre": "prisiminti detales",
+    "texte": "jie prisimena tavo šuns vardą ir egzaminą, dėl kurio jaudinaisi. tai jiems kainuoja vieną užrašą telefone, o pelno daugiau pasitikėjimo nei bet kokia sąmojinga pastaba."
+   },
+   "pl": {
+    "titre": "pamiętanie szczegółów",
+    "texte": "pamiętają imię twojego psa i egzamin, którym się stresowałeś. kosztuje ich to jedną notatkę w telefonie, a daje więcej zaufania niż jakakolwiek błyskotliwa uwaga."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/rappel-vaches.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "answering tomorrow",
+    "texte": "when a message makes them angry, they write the reply and send it the next day. most of the time, by then, they've deleted half of it."
+   },
+   "sr": {
+    "titre": "odgovor sutradan",
+    "texte": "kad ih neka poruka naljuti, napišu odgovor i pošalju ga sutradan. uglavnom do tada već obrišu pola."
+   },
+   "hu": {
+    "titre": "válasz holnap",
+    "texte": "ha egy üzenet feldühíti őket, megírják a választ, és csak másnap küldik el. addigra többnyire a felét már kitörölték."
+   },
+   "it": {
+    "titre": "rispondere domani",
+    "texte": "quando un messaggio li fa arrabbiare, scrivono la risposta e la mandano il giorno dopo. quasi sempre, a quel punto, ne hanno cancellata metà."
+   },
+   "ro": {
+    "titre": "răspunsul de mâine",
+    "texte": "când un mesaj îi enervează, scriu răspunsul și îl trimit a doua zi. de cele mai multe ori, până atunci au șters jumătate din el."
+   },
+   "de": {
+    "titre": "morgen antworten",
+    "texte": "wenn eine Nachricht sie wütend macht, schreiben sie die Antwort und schicken sie am nächsten Tag ab. bis dahin haben sie meistens die Hälfte gelöscht."
+   },
+   "tr": {
+    "titre": "yarın cevap vermek",
+    "texte": "bir mesaj onları kızdırdığında cevabı yazar, ertesi gün gönderirler. çoğu zaman o zamana kadar yarısını silmiş olurlar."
+   },
+   "lv": {
+    "titre": "atbildēt rīt",
+    "texte": "kad ziņa viņus sadusmo, viņi uzraksta atbildi un nosūta to nākamajā dienā. parasti līdz tam viņi jau ir izdzēsuši pusi."
+   },
+   "pt-BR": {
+    "titre": "responder amanhã",
+    "texte": "quando uma mensagem os deixa com raiva, eles escrevem a resposta e só mandam no dia seguinte. quase sempre, até lá, já apagaram metade."
+   },
+   "sk": {
+    "titre": "odpovedať zajtra",
+    "texte": "keď ich nejaká správa nahnevá, napíšu odpoveď a pošlú ju až na druhý deň. väčšinou dovtedy polovicu vymažú."
+   },
+   "cs": {
+    "titre": "odpovědět zítra",
+    "texte": "když je nějaká zpráva naštve, napíšou odpověď a pošlou ji až druhý den. většinou do té doby polovinu smažou."
+   },
+   "hr": {
+    "titre": "odgovor sutradan",
+    "texte": "kad ih neka poruka naljuti, napišu odgovor i pošalju ga sutradan. uglavnom do tada već obrišu pola."
+   },
+   "lt": {
+    "titre": "atsakyti rytoj",
+    "texte": "kai žinutė juos supykdo, jie parašo atsakymą ir išsiunčia jį kitą dieną. dažniausiai iki tol pusę jau būna ištrynę."
+   },
+   "pl": {
+    "titre": "odpowiedź jutro",
+    "texte": "kiedy jakaś wiadomość ich zdenerwuje, piszą odpowiedź i wysyłają ją dopiero następnego dnia. zwykle do tego czasu kasują połowę."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/souliers-van-gogh.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "quitting bad books",
+    "texte": "if a book hasn't earned their attention by page 50, they put it down without guilt. life is too short for books you're only finishing out of duty."
+   },
+   "sr": {
+    "titre": "ostavljanje loših knjiga",
+    "texte": "ako ih knjiga ne zainteresuje do pedesete strane, ostave je bez griže savesti. život je prekratak za knjige koje završavaš samo iz obaveze."
+   },
+   "hu": {
+    "titre": "félbehagyni a rossz könyveket",
+    "texte": "ha egy könyv az ötvenedik oldalig nem nyerte el a figyelmüket, bűntudat nélkül leteszik. az élet túl rövid azokhoz a könyvekhez, amelyeket csak kötelességből fejezel be."
+   },
+   "it": {
+    "titre": "mollare i libri brutti",
+    "texte": "se un libro non li ha conquistati entro pagina 50, lo mettono giù senza sensi di colpa. la vita è troppo breve per i libri che finisci solo per dovere."
+   },
+   "ro": {
+    "titre": "renunță la cărțile proaste",
+    "texte": "dacă o carte nu le-a câștigat atenția până la pagina 50, o lasă deoparte fără vinovăție. viața e prea scurtă pentru cărțile pe care le termini doar din obligație."
+   },
+   "de": {
+    "titre": "schlechte Bücher abbrechen",
+    "texte": "wenn ein Buch sie bis Seite 50 nicht gepackt hat, legen sie es ohne schlechtes Gewissen weg. das Leben ist zu kurz für Bücher, die du nur aus Pflicht zu Ende liest."
+   },
+   "tr": {
+    "titre": "kötü kitapları bırakmak",
+    "texte": "bir kitap 50. sayfaya kadar dikkatlerini kazanmadıysa, suçluluk duymadan bırakırlar. hayat, sadece görev duygusuyla bitirdiğin kitaplar için fazla kısa."
+   },
+   "lv": {
+    "titre": "pamest sliktas grāmatas",
+    "texte": "ja grāmata līdz 50. lappusei nav nopelnījusi viņu uzmanību, viņi to noliek malā bez vainas apziņas. dzīve ir par īsu grāmatām, ko pabeidz tikai pienākuma dēļ."
+   },
+   "pt-BR": {
+    "titre": "largar livros ruins",
+    "texte": "se um livro não conquistou a atenção deles até a página 50, eles largam sem culpa. a vida é curta demais para livros que você termina só por obrigação."
+   },
+   "sk": {
+    "titre": "odkladať zlé knihy",
+    "texte": "ak ich kniha do päťdesiatej strany nezaujme, odložia ju bez výčitiek. život je príliš krátky na knihy, ktoré dočítaš len z povinnosti."
+   },
+   "cs": {
+    "titre": "odkládat špatné knihy",
+    "texte": "pokud je kniha do padesáté stránky nezaujme, odloží ji bez výčitek. život je příliš krátký na knihy, které dočteš jen z povinnosti."
+   },
+   "hr": {
+    "titre": "ostavljanje loših knjiga",
+    "texte": "ako ih knjiga ne zainteresira do pedesete stranice, ostave je bez grižnje savjesti. život je prekratak za knjige koje završavaš samo iz obveze."
+   },
+   "lt": {
+    "titre": "mesti prastas knygas",
+    "texte": "jei knyga iki 50 puslapio nepelnė jų dėmesio, jie ją padeda be kaltės jausmo. gyvenimas per trumpas knygoms, kurias baigi tik iš pareigos."
+   },
+   "pl": {
+    "titre": "porzucanie słabych książek",
+    "texte": "jeśli książka nie przyciągnie ich uwagi do pięćdziesiątej strony, odkładają ją bez wyrzutów sumienia. życie jest za krótkie na książki kończone tylko z obowiązku."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/jeunes-filles-piano.jpg",
+   "en": {
+    "titre": "a painting on the commute",
+    "texte": "on the bus, they read the story of one painting instead of scrolling. ten stops later they know why it was painted, and who was furious about it."
+   },
+   "sr": {
+    "titre": "slika usput",
+    "texte": "u autobusu, umesto skrolovanja, pročitaju priču jedne slike. deset stanica kasnije znaju zašto je naslikana i ko je zbog nje bio besan."
+   },
+   "hu": {
+    "titre": "egy festmény útközben",
+    "texte": "a buszon görgetés helyett elolvassák egy festmény történetét. tíz megállóval később tudják, miért festették, és ki dühöngött miatta."
+   },
+   "it": {
+    "titre": "un quadro nel tragitto",
+    "texte": "sull'autobus, invece di scrollare, leggono la storia di un quadro. dieci fermate dopo sanno perché è stato dipinto e chi ne era furioso."
+   },
+   "ro": {
+    "titre": "un tablou pe drum",
+    "texte": "în autobuz, în loc să dea scroll, citesc povestea unui tablou. zece stații mai târziu știu de ce a fost pictat și cine a fost furios din cauza lui."
+   },
+   "de": {
+    "titre": "ein Gemälde auf dem Weg",
+    "texte": "im Bus lesen sie die Geschichte eines Gemäldes, statt zu scrollen. zehn Haltestellen später wissen sie, warum es gemalt wurde und wer sich darüber aufgeregt hat."
+   },
+   "tr": {
+    "titre": "yolda bir tablo",
+    "texte": "otobüste kaydırmak yerine bir tablonun hikâyesini okurlar. on durak sonra neden yapıldığını ve kimin buna çok kızdığını bilirler."
+   },
+   "lv": {
+    "titre": "glezna ceļā",
+    "texte": "autobusā tā vietā, lai ritinātu, viņi izlasa vienas gleznas stāstu. desmit pieturas vēlāk viņi zina, kāpēc tā tika uzgleznota un kurš par to bija nikns."
+   },
+   "pt-BR": {
+    "titre": "uma pintura no caminho",
+    "texte": "no ônibus, em vez de rolar o feed, eles leem a história de uma pintura. dez paradas depois sabem por que ela foi pintada e quem ficou furioso com ela."
+   },
+   "sk": {
+    "titre": "obraz cestou",
+    "texte": "v autobuse si namiesto scrollovania prečítajú príbeh jedného obrazu. o desať zastávok neskôr vedia, prečo ho namaľovali a kto z neho zúril."
+   },
+   "cs": {
+    "titre": "obraz cestou",
+    "texte": "v autobuse si místo scrollování přečtou příběh jednoho obrazu. o deset zastávek později vědí, proč ho namalovali a kdo z něj zuřil."
+   },
+   "hr": {
+    "titre": "slika usput",
+    "texte": "u autobusu, umjesto skrolanja, pročitaju priču jedne slike. deset stanica kasnije znaju zašto je naslikana i tko je zbog nje bio bijesan."
+   },
+   "lt": {
+    "titre": "paveikslas kelyje",
+    "texte": "autobuse, užuot slinkę naujienų srautą, jie perskaito vieno paveikslo istoriją. po dešimties stotelių jie žino, kodėl jis buvo nutapytas ir kas dėl jo įsiuto."
+   },
+   "pl": {
+    "titre": "obraz w drodze",
+    "texte": "w autobusie zamiast scrollować czytają historię jednego obrazu. dziesięć przystanków później wiedzą, dlaczego powstał i kto był o niego wściekły."
+   }
+  }
+ ]
+}

@@ -13,7 +13,8 @@
   "tr": "hafta sonu alışkanlıkları, pazartesi nasıl hissettirdiğine göre #haftasonu #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "hábitos de fim de semana, classificados por como você fica na segunda #fimdesemana #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "weekendowe nawyki według tego, jak czujesz się w poniedziałek #weekend #mentalmaxxing #tierlist #rozwojosobisty",
-  "hu": "hétvégi szokások, aszerint rangsorolva, milyen a hétfőd #hétvége #mentalmaxxing #tierlist #önfejlesztés"
+  "hu": "hétvégi szokások, aszerint rangsorolva, milyen a hétfőd #hétvége #mentalmaxxing #tierlist #önfejlesztés",
+  "ro": "obiceiuri de weekend, clasate după cum te simți luni #weekend #mentalmaxxing #tierlist #dezvoltarepersonala"
  },
  "couverture": {
   "image": {
@@ -34,7 +35,8 @@
    "tr": "tier list:",
    "pt-BR": "tier list de",
    "pl": "tier list:",
-   "hu": "tier list:"
+   "hu": "tier list:",
+   "ro": "tier list cu"
   },
   "gros": {
    "en": "Weekend",
@@ -45,7 +47,8 @@
    "tr": "hafta sonu",
    "pt-BR": "hábitos",
    "pl": "weekendowe",
-   "hu": "hétvégi"
+   "hu": "hétvégi",
+   "ro": "obiceiuri"
   },
   "bas": {
    "en": "habits",
@@ -56,7 +59,22 @@
    "tr": "alışkanlıkları",
    "pt-BR": "de fim de semana",
    "pl": "nawyki",
-   "hu": "szokások"
+   "hu": "szokások",
+   "ro": "de weekend"
+  },
+  "par_langue": {
+   "ro": {
+    "image": {
+     "src": "7697820355800370448/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
   }
  },
  "titre_tableau": {
@@ -68,7 +86,8 @@
   "tr": "aksini kanıtla",
   "pt-BR": "me prova o contrário",
   "pl": "udowodnij, że się mylę",
-  "hu": "cáfolj meg"
+  "hu": "cáfolj meg",
+  "ro": "dovedește-mi că greșesc"
  },
  "pied": {
   "en": "how was your sunday?",
@@ -79,7 +98,8 @@
   "tr": "pazarın nasıl geçti?",
   "pt-BR": "como foi seu domingo?",
   "pl": "jak tam twoja niedziela?",
-  "hu": "milyen volt a vasárnapod?"
+  "hu": "milyen volt a vasárnapod?",
+  "ro": "cum a fost duminica ta?"
  },
  "rangs": [
   {
@@ -95,7 +115,8 @@
     "tr": "pazartesin teşekkür eder",
     "pt-BR": "sua segunda agradece",
     "pl": "lepszy poniedziałek",
-    "hu": "a hétfőd hálás lesz"
+    "hu": "a hétfőd hálás lesz",
+    "ro": "lunea te iubește"
    },
    "cases": [
     {
@@ -118,7 +139,8 @@
       "tr": "doğa yürüyüşü",
       "pt-BR": "trilha",
       "pl": "wędrówka",
-      "hu": "túrázás"
+      "hu": "túrázás",
+      "ro": "drumeție"
      }
     },
     {
@@ -138,7 +160,8 @@
       "tr": "uzun|antrenman",
       "pt-BR": "treino longo",
       "pl": "długi trening",
-      "hu": "hosszú edzés"
+      "hu": "hosszú edzés",
+      "ro": "antrenament|lung"
      }
     },
     {
@@ -158,7 +181,8 @@
       "tr": "haftayı|planlamak",
       "pt-BR": "planejar|a semana",
       "pl": "planowanie|tygodnia",
-      "hu": "a hét|megtervezése"
+      "hu": "a hét|megtervezése",
+      "ro": "planificat|săptămâna"
      }
     }
    ]
@@ -176,7 +200,8 @@
     "tr": "harika",
     "pt-BR": "top",
     "pl": "super",
-    "hu": "szuper"
+    "hu": "szuper",
+    "ro": "super"
    },
    "cases": [
     {
@@ -196,7 +221,8 @@
       "tr": "evde brunch",
       "pt-BR": "brunch|em casa",
       "pl": "brunch|w domu",
-      "hu": "brunch|otthon"
+      "hu": "brunch|otthon",
+      "ro": "brunch|acasă"
      }
     },
     {
@@ -216,7 +242,8 @@
       "tr": "kafede|kitap okumak",
       "pt-BR": "ler num|café",
       "pl": "czytanie|w kawiarni",
-      "hu": "olvasás|egy kávézóban"
+      "hu": "olvasás|egy kávézóban",
+      "ro": "citit|la cafenea"
      }
     },
     {
@@ -236,7 +263,8 @@
       "tr": "köpek|gezdirmek",
       "pt-BR": "passear|com o cachorro",
       "pl": "spacer|z psem",
-      "hu": "séta|a kutyával"
+      "hu": "séta|a kutyával",
+      "ro": "plimbare|cu câinele"
      }
     },
     {
@@ -256,7 +284,8 @@
       "tr": "dışarıda|güneş",
       "pt-BR": "sol lá fora",
       "pl": "słońce|na dworze",
-      "hu": "kint a napon"
+      "hu": "kint a napon",
+      "ro": "soare afară"
      }
     }
    ]
@@ -274,7 +303,8 @@
     "tr": "iyi",
     "pt-BR": "bom",
     "pl": "dobre",
-    "hu": "jó"
+    "hu": "jó",
+    "ro": "bine"
    },
    "cases": [
     {
@@ -294,7 +324,8 @@
       "tr": "kutu oyunları",
       "pt-BR": "jogos|de tabuleiro",
       "pl": "planszówki",
-      "hu": "társas-|játékok"
+      "hu": "társas-|játékok",
+      "ro": "jocuri|de societate"
      }
     },
     {
@@ -314,7 +345,8 @@
       "tr": "plakçı",
       "pt-BR": "loja|de discos",
       "pl": "sklep|z płytami",
-      "hu": "lemezbolt"
+      "hu": "lemezbolt",
+      "ro": "magazin|de viniluri"
      }
     },
     {
@@ -334,7 +366,8 @@
       "tr": "büyük|temizlik",
       "pt-BR": "faxina|geral",
       "pl": "wielkie|sprzątanie",
-      "hu": "nagytakarítás"
+      "hu": "nagytakarítás",
+      "ro": "curățenie|generală"
      }
     },
     {
@@ -354,7 +387,8 @@
       "tr": "yoga",
       "pt-BR": "yoga",
       "pl": "joga",
-      "hu": "jóga"
+      "hu": "jóga",
+      "ro": "yoga"
      }
     }
    ]
@@ -372,7 +406,8 @@
     "tr": "duruma göre",
     "pt-BR": "depende",
     "pl": "zależy",
-    "hu": "attól függ"
+    "hu": "attól függ",
+    "ro": "depinde"
    },
    "cases": [
     {
@@ -392,7 +427,8 @@
       "tr": "sinema",
       "pt-BR": "cinema",
       "pl": "kino",
-      "hu": "mozi"
+      "hu": "mozi",
+      "ro": "cinema"
      }
     },
     {
@@ -412,7 +448,8 @@
       "tr": "11’e kadar|uyumak",
       "pt-BR": "dormir|até 11h",
       "pl": "spanie|do 11",
-      "hu": "alvás|11-ig"
+      "hu": "alvás|11-ig",
+      "ro": "somn|până la 11"
      }
     },
     {
@@ -432,7 +469,8 @@
       "tr": "alışveriş",
       "pt-BR": "compras",
       "pl": "zakupy",
-      "hu": "vásárlás"
+      "hu": "vásárlás",
+      "ro": "shopping"
      }
     },
     {
@@ -452,7 +490,8 @@
       "tr": "kafe kafe|gezmek",
       "pt-BR": "rolê|de cafés",
       "pl": "rundka|po kawiarniach",
-      "hu": "kávézó-|túra"
+      "hu": "kávézó-|túra",
+      "ro": "turul|cafenelelor"
      }
     }
    ]
@@ -470,7 +509,8 @@
     "tr": "bedeli var",
     "pt-BR": "te custa caro",
     "pl": "kosztuje cię",
-    "hu": "megfizetsz érte"
+    "hu": "megfizetsz érte",
+    "ro": "te costă"
    },
    "cases": [
     {
@@ -490,7 +530,8 @@
       "tr": "bütün gün|gaming",
       "pt-BR": "gaming|o dia todo",
       "pl": "gaming|cały dzień",
-      "hu": "gaming|egész nap"
+      "hu": "gaming|egész nap",
+      "ro": "gaming|toată ziua"
      }
     },
     {
@@ -510,7 +551,8 @@
       "tr": "yine|paket servis",
       "pt-BR": "delivery|de novo",
       "pl": "znowu|na wynos",
-      "hu": "megint|rendelős kaja"
+      "hu": "megint|rendelős kaja",
+      "ro": "takeaway|din nou"
      }
     },
     {
@@ -530,7 +572,8 @@
       "tr": "youtube|maratonu",
       "pt-BR": "maratona|de youtube",
       "pl": "maraton|youtube",
-      "hu": "youtube-|maraton"
+      "hu": "youtube-|maraton",
+      "ro": "maraton|youtube"
      }
     },
     {
@@ -550,7 +593,8 @@
       "tr": "her şeyi|paylaşmak",
       "pt-BR": "postar|tudo",
       "pl": "wrzucanie|wszystkiego",
-      "hu": "mindent|posztolni"
+      "hu": "mindent|posztolni",
+      "ro": "postezi|tot"
      }
     }
    ]
@@ -569,7 +613,8 @@
    "tr": "boşa gitti",
    "pt-BR": "fds perdido",
    "pl": "weekend w plecy",
-   "hu": "oda a hétvége"
+   "hu": "oda a hétvége",
+   "ro": "weekend pierdut"
   },
   "cases": [
    {
@@ -589,7 +634,8 @@
      "tr": "bitmeyen reels",
      "pt-BR": "reels sem fim",
      "pl": "nieskończone|reelsy",
-     "hu": "végtelen reels"
+     "hu": "végtelen reels",
+     "ro": "reels|la nesfârșit"
     }
    },
    {
@@ -609,7 +655,8 @@
      "tr": "doomscrolling",
      "pt-BR": "doomscrolling",
      "pl": "doomscrolling",
-     "hu": "doomscrolling"
+     "hu": "doomscrolling",
+     "ro": "doomscrolling"
     }
    },
    {
@@ -629,7 +676,8 @@
      "tr": "bahis|uygulamaları",
      "pt-BR": "apps de|aposta",
      "pl": "apki|bukmacherskie",
-     "hu": "fogadós|appok"
+     "hu": "fogadós|appok",
+     "ro": "aplicații|de pariuri"
     }
    },
    {
@@ -649,10 +697,11 @@
      "tr": "senin seçimin|(yorum yap)",
      "pt-BR": "sua opção|(comenta)",
      "pl": "twoja opcja|(komentuj)",
-     "hu": "a te opciód|(kommentelj)"
+     "hu": "a te opciód|(kommentelj)",
+     "ro": "opțiunea ta|(comentează)"
     }
    }
   ]
  },
- "notes": "routine du 17/11 : déclinaison G1 de mm-o013 (« tier list of Weekend habits », fr 2,3 k, r 2,71), titre mot pour mot, autres items, autre couverture (le cerveau scotché). Parent déclaré : la version Sophia (4e01dfc7). cta A. 9 langues."
+ "notes": "routine du 17/11 : déclinaison G1 de mm-o013 (« tier list of Weekend habits », fr 2,3 k, r 2,71), titre mot pour mot, autres items, autre couverture (le cerveau scotché). Parent déclaré : la version Sophia (4e01dfc7). cta A. 9 langues. Rattrapage du 26/11 : ro (textes traduits par un sous-agent, relus sur la planche)."
 }

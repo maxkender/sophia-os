@@ -1,0 +1,741 @@
+{
+ "id": "mi-053",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7704963048049495326",
+  "vues": 38000,
+  "publie_le": "2026-11-10",
+  "accroche": "How to / overcome / a Dopamine / Crash"
+ },
+ "fond": "orange",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "66d8f1c1-f310-42d2-b141-9fdbef0a7659",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Déclinaison G2 de mi-036 « How to overcome a Dopamine Crash » (ligne 1 de la boîte du 05/12, 1/3 ; passages it 2,9 k vues r 5,6 et tr 2,6 k r 2,9) : même promesse, autres mots (« How to get your Motivation back »), autres conseils que mi-020 et mi-036, autres images, autre fond, autre CTA. Rien de médical ; pas de « dopamine detox ». Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : une semaine avec les notifications du téléphone désactivées a réduit l'inattention et l'hyperactivité déclarées (Kushlev, Proulx et Dunn, CHI 2016) ; après une nuit blanche, l'envie d'aliments très caloriques augmente et l'activité de l'amygdale face à eux monte, celle du cortex frontal baisse (Greer, Goldstein et Walker, Nature Communications 2013) ; on accorde plus de valeur à ce qu'on a construit soi-même, « effet IKEA » (Norton, Mochon et Ariely, Journal of Consumer Psychology 2012). 11 langues. Images : banque (golgi, irm-activite, hippocampe), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to get your Motivation back",
+  "fr": "Comment retrouver ta motivation",
+  "es": "Cómo recuperar tu motivación",
+  "es-419": "Cómo recuperar tu motivación",
+  "it": "Come ritrovare la motivazione",
+  "tr": "Motivasyonunu nasıl geri kazanırsın",
+  "pt-BR": "Como recuperar sua motivação",
+  "sl": "Kako si povrniti motivacijo",
+  "hr": "Kako vratiti motivaciju",
+  "de": "Wie du deine Motivation zurückholst",
+  "hu": "Hogyan szerezd vissza a motivációdat"
+ },
+ "legendes": {
+  "en": "motivation comes back when the noise goes down #motivation #dopamine #brain #focus #habits",
+  "fr": "la motivation revient quand le bruit baisse #motivation #dopamine #cerveau #concentration #habitudes",
+  "es": "la motivación vuelve cuando baja el ruido #motivación #dopamina #cerebro #concentración #hábitos",
+  "es-419": "la motivación regresa cuando baja el ruido #motivación #dopamina #cerebro #concentración #hábitos",
+  "it": "la motivazione torna quando il rumore cala #motivazione #dopamina #cervello #concentrazione #abitudini",
+  "tr": "gürültü azalınca motivasyon geri gelir #motivasyon #dopamin #beyin #odaklanma #alışkanlıklar",
+  "pt-BR": "a motivação volta quando o barulho diminui #motivacao #dopamina #cerebro #foco #habitos",
+  "sl": "motivacija se vrne, ko se hrup poleže #motivacija #dopamin #možgani #zbranost #navade",
+  "hr": "motivacija se vraća kad buka utihne #motivacija #dopamin #mozak #koncentracija #navike",
+  "de": "motivation kommt zurück, wenn der lärm leiser wird #motivation #dopamin #gehirn #fokus #gewohnheiten",
+  "hu": "a motiváció visszatér, ha csökken a zaj #motiváció #dopamin #agy #fókusz #szokások"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/golgi.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to get your",
+      "taille": "petit"
+     },
+     {
+      "t": "Motivation",
+      "taille": "grand"
+     },
+     {
+      "t": "Back",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Retrouver",
+      "taille": "grand"
+     },
+     {
+      "t": "ta Motivation",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Recuperar",
+      "taille": "grand"
+     },
+     {
+      "t": "tu Motivación",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Recuperar",
+      "taille": "grand"
+     },
+     {
+      "t": "tu Motivación",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Ritrovare",
+      "taille": "grand"
+     },
+     {
+      "t": "la Motivazione",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Motivasyonunu",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl geri",
+      "taille": "petit"
+     },
+     {
+      "t": "Kazanırsın",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Recuperar",
+      "taille": "grand"
+     },
+     {
+      "t": "sua Motivação",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako si",
+      "taille": "petit"
+     },
+     {
+      "t": "Povrniti",
+      "taille": "grand"
+     },
+     {
+      "t": "Motivacijo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Vratiti",
+      "taille": "grand"
+     },
+     {
+      "t": "Motivaciju",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du deine",
+      "taille": "petit"
+     },
+     {
+      "t": "Motivation",
+      "taille": "grand"
+     },
+     {
+      "t": "Zurückholst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "szerezd vissza",
+      "taille": "petit"
+     },
+     {
+      "t": "a Motivációdat",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Turn Off Your Notifications",
+    "blocs": [
+     {
+      "p": "Constant pings keep your attention jumping. In one study, people who switched off their phone notifications for a week reported less inattention and restlessness than when the alerts were on."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Keep only calls and messages from real people. Everything else can wait until you decide to look."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Coupe tes notifications",
+    "blocs": [
+     {
+      "p": "Les alertes en continu font sauter ton attention d'une chose à l'autre. Dans une étude, des personnes qui avaient coupé les notifications de leur téléphone pendant une semaine se disaient moins inattentives et moins agitées qu'avec les alertes."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Garde seulement les appels et les messages de vraies personnes. Le reste peut attendre que tu décides de regarder."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Apaga las notificaciones",
+    "blocs": [
+     {
+      "p": "Los avisos constantes hacen saltar tu atención de un lado a otro. En un estudio, quienes desactivaron las notificaciones del móvil durante una semana dijeron sentirse menos distraídos e inquietos que con los avisos activados."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Deja solo las llamadas y los mensajes de personas reales. Lo demás puede esperar a que tú decidas mirar."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Apaga las notificaciones",
+    "blocs": [
+     {
+      "p": "Los avisos constantes hacen brincar tu atención de un lado a otro. En un estudio, quienes desactivaron las notificaciones del celular durante una semana reportaron sentirse menos distraídos e inquietos que con los avisos activados."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Deja solo las llamadas y los mensajes de personas reales. Lo demás puede esperar a que tú decidas revisar."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Spegni le notifiche",
+    "blocs": [
+     {
+      "p": "Gli avvisi continui fanno saltare l'attenzione da una cosa all'altra. In uno studio, chi aveva disattivato le notifiche del telefono per una settimana si sentiva meno distratto e irrequieto rispetto a quando erano attive."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Tieni solo chiamate e messaggi di persone vere. Tutto il resto può aspettare che sia tu a decidere di guardare."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Bildirimlerini kapat",
+    "blocs": [
+     {
+      "p": "Sürekli gelen uyarılar dikkatini bir şeyden ötekine zıplatır. Bir çalışmada telefon bildirimlerini bir hafta boyunca kapatan kişiler, uyarılar açıkken olduğundan daha az dikkatsiz ve huzursuz hissettiklerini bildirdi."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Yalnızca gerçek insanlardan gelen aramaları ve mesajları açık bırak. Gerisi senin bakmaya karar vermeni bekleyebilir."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Desligue as notificações",
+    "blocs": [
+     {
+      "p": "Alertas o tempo todo fazem sua atenção pular de uma coisa para outra. Num estudo, quem desligou as notificações do celular por uma semana relatou menos desatenção e inquietação do que com os alertas ligados."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Deixe só ligações e mensagens de pessoas reais. O resto pode esperar você decidir olhar."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Izklopi obvestila",
+    "blocs": [
+     {
+      "p": "Nenehna opozorila tvojo pozornost premetavajo sem in tja. V eni raziskavi so ljudje, ki so za en teden izklopili obvestila na telefonu, poročali o manj nepozornosti in nemiru kot takrat, ko so bila vklopljena."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Pusti samo klice in sporočila resničnih ljudi. Vse drugo lahko počaka, dokler se sam ne odločiš pogledati."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Isključi obavijesti",
+    "blocs": [
+     {
+      "p": "Stalna upozorenja tjeraju pažnju da skače s jednog na drugo. U jednom istraživanju ljudi koji su na tjedan dana isključili obavijesti na mobitelu prijavili su manje nepažnje i nemira nego kad su bile uključene."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Ostavi samo pozive i poruke stvarnih ljudi. Sve ostalo može pričekati dok sam ne odlučiš pogledati."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Schalte Benachrichtigungen aus",
+    "blocs": [
+     {
+      "p": "Ständige Pings lassen deine Aufmerksamkeit hin und her springen. In einer Studie berichteten Menschen, die eine Woche lang die Benachrichtigungen ihres Handys ausschalteten, von weniger Unaufmerksamkeit und Unruhe als mit eingeschalteten Hinweisen."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Lass nur Anrufe und Nachrichten von echten Menschen an. Alles andere kann warten, bis du selbst nachsehen willst."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Kapcsold ki az értesítéseket",
+    "blocs": [
+     {
+      "p": "A folyamatos jelzések ide-oda ugráltatják a figyelmedet. Egy vizsgálatban azok, akik egy hétre kikapcsolták a telefonjuk értesítéseit, kevesebb figyelmetlenségről és nyugtalanságról számoltak be, mint amikor a jelzések be voltak kapcsolva."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Csak a valódi emberektől érkező hívásokat és üzeneteket hagyd meg. Minden más várhat, amíg te nem döntesz úgy, hogy megnézed."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Choose Rewards You Build",
+    "blocs": [
+     {
+      "p": "We value what we make ourselves. In experiments, people valued things they had assembled with their own hands more than identical ones made for them, an effect researchers called the IKEA effect."
+     },
+     {
+      "p": "Effort makes satisfaction last. End the day with something you build slowly, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Choisis des récompenses que tu construis",
+    "blocs": [
+     {
+      "p": "On tient davantage à ce qu'on fabrique soi-même. Dans des expériences, les gens accordaient plus de valeur à des objets qu'ils avaient montés de leurs mains qu'aux mêmes objets faits pour eux, un effet que les chercheurs ont appelé l'effet IKEA."
+     },
+     {
+      "p": "L'effort fait durer la satisfaction. Termine la journée par quelque chose que tu construis lentement, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Elige recompensas que construyes",
+    "blocs": [
+     {
+      "p": "Valoramos más lo que hacemos nosotros mismos. En varios experimentos, la gente valoraba más los objetos que había montado con sus manos que otros idénticos hechos por otros, un efecto que los investigadores llamaron efecto IKEA."
+     },
+     {
+      "p": "El esfuerzo hace que la satisfacción dure. Termina el día con algo que construyes despacio, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Elige recompensas que construyes",
+    "blocs": [
+     {
+      "p": "Valoramos más lo que hacemos nosotros mismos. En varios experimentos, las personas valoraban más los objetos que habían armado con sus manos que otros idénticos hechos por alguien más, un efecto que los investigadores llamaron efecto IKEA."
+     },
+     {
+      "p": "El esfuerzo hace que la satisfacción dure. Cierra el día con algo que construyes despacio, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Scegli ricompense che costruisci",
+    "blocs": [
+     {
+      "p": "Diamo più valore a ciò che facciamo da soli. In alcuni esperimenti, le persone valutavano di più gli oggetti montati con le proprie mani rispetto a oggetti identici fatti da altri, un effetto che i ricercatori hanno chiamato effetto IKEA."
+     },
+     {
+      "p": "La fatica fa durare la soddisfazione. Chiudi la giornata con qualcosa che costruisci piano piano, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Kendi inşa ettiğin ödülleri seç",
+    "blocs": [
+     {
+      "p": "Kendi yaptığımız şeylere daha çok değer veririz. Deneylerde insanlar kendi elleriyle kurdukları eşyalara, başkasının yaptığı aynı eşyalardan daha fazla değer biçti; araştırmacılar buna IKEA etkisi dedi."
+     },
+     {
+      "p": "Emek, tatmini kalıcı kılar. Günü yavaş yavaş inşa ettiğin bir şeyle bitir, bir antrenman gibi: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Escolha recompensas que você constrói",
+    "blocs": [
+     {
+      "p": "Damos mais valor ao que fazemos com as próprias mãos. Em experimentos, as pessoas valorizavam mais objetos que tinham montado sozinhas do que objetos idênticos feitos por outros, efeito que os pesquisadores chamaram de efeito IKEA."
+     },
+     {
+      "p": "O esforço faz a satisfação durar. Termine o dia com algo que você constrói devagar, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Izberi nagrade, ki jih gradiš",
+    "blocs": [
+     {
+      "p": "Bolj cenimo, kar naredimo sami. V poskusih so ljudje bolj cenili predmete, ki so jih sestavili z lastnimi rokami, kot enake predmete, ki jih je naredil nekdo drug; raziskovalci so to poimenovali učinek IKEA."
+     },
+     {
+      "p": "Trud podaljša zadovoljstvo. Dan končaj z nečim, kar gradiš počasi, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Biraj nagrade koje gradiš",
+    "blocs": [
+     {
+      "p": "Više cijenimo ono što sami napravimo. U pokusima su ljudi više cijenili predmete koje su sastavili vlastitim rukama nego iste predmete koje je napravio netko drugi; istraživači su to nazvali IKEA učinkom."
+     },
+     {
+      "p": "Trud produljuje zadovoljstvo. Završi dan nečim što gradiš polako, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Wähle Belohnungen, die du aufbaust",
+    "blocs": [
+     {
+      "p": "Wir schätzen, was wir selbst machen. In Experimenten bewerteten Menschen Dinge, die sie mit eigenen Händen zusammengebaut hatten, höher als identische, die andere gemacht hatten; Forschende nannten das den IKEA-Effekt."
+     },
+     {
+      "p": "Mühe lässt Zufriedenheit länger halten. Beende den Tag mit etwas, das du langsam aufbaust, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Válassz olyan jutalmat, amit te építesz",
+    "blocs": [
+     {
+      "p": "Többre értékeljük, amit magunk készítünk. Kísérletekben az emberek többre értékelték a saját kezükkel összeszerelt tárgyakat, mint az ugyanilyen, mások által készítetteket; a kutatók ezt IKEA-hatásnak nevezték."
+     },
+     {
+      "p": "Az erőfeszítés tartóssá teszi az elégedettséget. Zárd a napot valamivel, amit lassan építesz, mint egy edzés: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Protect Your Sleep",
+    "blocs": [
+     {
+      "p": "A tired brain chases quick rewards. After a night without sleep, people wanted high-calorie food more, and brain scans showed stronger activity in reward-related regions and weaker activity in areas that help us weigh choices."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "If everything feels flat and you crave cheap thrills, check your sleep before blaming your willpower."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Protège ton sommeil",
+    "blocs": [
+     {
+      "p": "Un cerveau fatigué court après les récompenses rapides. Après une nuit blanche, des personnes avaient plus envie d'aliments très caloriques, et l'IRM montrait plus d'activité dans des zones liées à la récompense et moins dans celles qui aident à peser nos choix."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Si tout te paraît fade et que tu cherches des sensations faciles, regarde ton sommeil avant d'accuser ta volonté."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Protege tu sueño",
+    "blocs": [
+     {
+      "p": "Un cerebro cansado persigue recompensas rápidas. Tras una noche sin dormir, la gente deseaba más comida muy calórica, y los escáneres mostraban más actividad en zonas ligadas a la recompensa y menos en las que ayudan a sopesar decisiones."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Si todo te parece soso y buscas emociones fáciles, revisa tu sueño antes de culpar a tu fuerza de voluntad."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Cuida tu sueño",
+    "blocs": [
+     {
+      "p": "Un cerebro cansado persigue recompensas rápidas. Después de una noche sin dormir, las personas se antojaban más de comida muy calórica, y los escáneres mostraban más actividad en zonas ligadas a la recompensa y menos en las que ayudan a sopesar decisiones."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Si todo se siente plano y buscas emociones fáciles, revisa tu sueño antes de culpar a tu fuerza de voluntad."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Proteggi il sonno",
+    "blocs": [
+     {
+      "p": "Un cervello stanco insegue ricompense rapide. Dopo una notte in bianco, le persone desideravano di più cibi molto calorici, e le scansioni mostravano più attività nelle aree legate alla ricompensa e meno in quelle che aiutano a valutare le scelte."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Se tutto ti sembra piatto e cerchi emozioni facili, controlla il tuo sonno prima di dare la colpa alla forza di volontà."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Uykunu koru",
+    "blocs": [
+     {
+      "p": "Yorgun bir beyin hızlı ödüllerin peşine düşer. Uykusuz bir geceden sonra insanlar yüksek kalorili yiyecekleri daha çok istedi; beyin taramaları ödülle ilgili bölgelerde daha güçlü, seçimleri tartmaya yardım eden bölgelerde daha zayıf etkinlik gösterdi."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Her şey sana yavan geliyor ve kolay heyecanlar arıyorsan, iradeni suçlamadan önce uykuna bak."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Proteja seu sono",
+    "blocs": [
+     {
+      "p": "Um cérebro cansado corre atrás de recompensas rápidas. Depois de uma noite sem dormir, as pessoas tinham mais vontade de comida muito calórica, e os exames mostravam mais atividade em áreas ligadas à recompensa e menos nas que ajudam a pesar escolhas."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Se tudo parece sem graça e você busca emoções fáceis, olhe para o seu sono antes de culpar sua força de vontade."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Zaščiti spanec",
+    "blocs": [
+     {
+      "p": "Utrujeni možgani lovijo hitre nagrade. Po neprespani noči so si ljudje bolj želeli zelo kalorične hrane, slikanja možganov pa so pokazala več dejavnosti v predelih, povezanih z nagrado, in manj v tistih, ki pomagajo pretehtati odločitve."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Če se ti vse zdi plehko in iščeš poceni vznemirjenje, preveri spanec, preden okriviš voljo."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Čuvaj san",
+    "blocs": [
+     {
+      "p": "Umoran mozak juri brze nagrade. Nakon neprospavane noći ljudi su više željeli vrlo kaloričnu hranu, a snimke mozga pokazale su jaču aktivnost u područjima povezanima s nagradom i slabiju u onima koja pomažu odvagnuti odluke."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Ako ti je sve bezvoljno i tražiš jeftina uzbuđenja, provjeri san prije nego što okriviš volju."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Schütze deinen Schlaf",
+    "blocs": [
+     {
+      "p": "Ein müdes Gehirn jagt schnellen Belohnungen nach. Nach einer durchwachten Nacht wollten Menschen mehr kalorienreiches Essen, und Hirnscans zeigten mehr Aktivität in belohnungsbezogenen Regionen und weniger in Bereichen, die beim Abwägen helfen."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Wenn sich alles fade anfühlt und du nach billigen Kicks suchst, prüf deinen Schlaf, bevor du deiner Willenskraft die Schuld gibst."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Védd az alvásodat",
+    "blocs": [
+     {
+      "p": "A fáradt agy a gyors jutalmakat hajszolja. Egy átvirrasztott éjszaka után az emberek jobban vágytak a nagyon kalóriadús ételekre, az agyi felvételeken pedig erősebb volt a jutalomhoz kötődő, gyengébb a döntések mérlegelését segítő területek aktivitása."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Ha minden laposnak tűnik, és olcsó izgalmakat keresel, előbb az alvásodat nézd meg, mielőtt az akaraterődet hibáztatnád."
+     }
+    ]
+   }
+  }
+ ]
+}

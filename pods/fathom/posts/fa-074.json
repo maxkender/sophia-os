@@ -1,0 +1,109 @@
+{
+ "id": "fa-074",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Survival Skills Worth Knowing"
+ },
+ "legendes": {
+  "en": "3 Survival Skills Worth Knowing #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta B, Sophia en 3e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : start a fire without matches, make water safe to drink, tie a bowline knot. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 SURVIVAL SKILLS",
+       "bronze": true
+      }
+     ],
+     "WORTH",
+     [
+      {
+       "t": "KNOWING",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "START A FIRE",
+     "WITHOUT MATCHES"
+    ],
+    "video": {
+     "id": "X3-Tpf1KPSs",
+     "titre": "13 Ways to Start a Fire (No Matches or Lighter) - Fire Starting Techniques.",
+     "chaine": "Outdoor Boys",
+     "vues": "5.7M views",
+     "date": "7 years ago",
+     "duree": "20:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMwdFZd-Nl1trq6PgKkkqH58o9Lj0phbNoTaFTtNeoNg4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MAKE WATER",
+     "SAFE TO DRINK"
+    ],
+    "video": {
+     "id": "nSBwJNDDUfc",
+     "titre": "Newly Discovered PRIMITIVE WATER FILTER! 100% Effective",
+     "chaine": "Clay Hayes",
+     "vues": "7.3M views",
+     "date": "2 years ago",
+     "duree": "14:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nclvC0n14LZyqyYbadFwJqRtp7fchZ7yiwtkBBPJ_uXj4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A LITTLE",
+     "ABOUT EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TIE A",
+     "BOWLINE KNOT"
+    ],
+    "video": {
+     "id": "Q9NqGd7464U",
+     "titre": "How to Tie the Most Useful Knot in the World (Bowline)",
+     "chaine": "NightHawkInLight",
+     "vues": "15M views",
+     "date": "15 years ago",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mJJTd8ITBZQ85rW2L-JIU_QXPiCNeprU_Z6cslfWGom0o=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

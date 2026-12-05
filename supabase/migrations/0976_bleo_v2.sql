@@ -1,4 +1,4 @@
--- 0971 : BLEO V2 (décidé par Max le 5/12). Spec : analyse/rapports/2026-12-05-bleo-v2.md.
+-- 0976 : BLEO V2 (décidé par Max le 5/12). Spec : analyse/rapports/2026-12-05-bleo-v2.md.
 --
 -- Ce qui change (tout se règle dans reglages.bleo ; chaque clé retirée rend l'ancien comportement) :
 --
@@ -70,10 +70,10 @@ update public.reglages
          '{podz,quota_ft}',
          '{"plafond": 2, "plafond_bas": 1, "plafond_haut": 3, "taux_haut": 0.03, "fenetre_jours": 21,
            "passages_min": 20, "etalement_jours": 5, "plancher_si_10k": 1, "part_cent_max": 0.34,
-           "par_jour_reference": {"originaux_smart_girl": 37, "originaux_alpha_male": 37, "originaux_rh": 11,
-                                  "originaux_clean_study": 13, "originaux_beau_smart_girl": 9,
-                                  "originaux_alpha_yellow": 9, "originaux_weird_alpha": 7,
-                                  "originaux_adhd": 10, "originaux_art_histoire": 5}}'::jsonb),
+           "par_jour_reference": {"originaux_smart_girl": 20, "originaux_alpha_male": 18, "originaux_rh": 6,
+                                  "originaux_clean_study": 4, "originaux_beau_smart_girl": 9,
+                                  "originaux_alpha_yellow": 9, "originaux_weird_alpha": 5,
+                                  "originaux_adhd": 3, "originaux_art_histoire": 5}}'::jsonb),
          '{podz,rythme_resultats,hausse_gelee}', 'true'::jsonb)
  where cle = 'bleo';
 
@@ -90,7 +90,7 @@ begin
   for i in 1 .. array_length(p_paires, 1) / 2 loop
     n := (length(d) - length(replace(d, p_paires[2 * i - 1], ''))) / length(p_paires[2 * i - 1]);
     if n <> 1 then
-      raise exception '0971 : % : bloc % trouvé % fois (attendu 1), rien n''est changé', p_fn, i, n;
+      raise exception '0976 : % : bloc % trouvé % fois (attendu 1), rien n''est changé', p_fn, i, n;
     end if;
     d := replace(d, p_paires[2 * i - 1], p_paires[2 * i]);
   end loop;
@@ -111,7 +111,7 @@ $b$,
 $a$  v_min_non_gagnant := (reg->'verdict'->>'passages_min_non_gagnant')::int;
 $a$,
 $b$  v_min_non_gagnant := (reg->'verdict'->>'passages_min_non_gagnant')::int;
-  -- 0971 : r >= seuil compte s'il est confirmé sur r_passages_min passages (10 k suffit
+  -- 0976 : r >= seuil compte s'il est confirmé sur r_passages_min passages (10 k suffit
   -- toujours) ; les labels 100 % podz gardent un seul passage.
   v_r_passages := coalesce((reg->'verdict'->>'r_passages_min')::int, 1);
   v_fatigue_10k := (reg->'valeur'->>'fatigue_post_10k')::numeric;
@@ -160,7 +160,7 @@ $b$    select p.contenu_id,
 $a$  cand as (
     select c.id as contenu_id, l.langue, c.created_at, public.bleo_theme_famille(c.famille_id) as famille_id,
 $a$,
-$b$  -- 0971 : les contenus qui ont fait 10 k, et ceux des labels 100 % podz (pas de fatigue 10 k).
+$b$  -- 0976 : les contenus qui ont fait 10 k, et ceux des labels 100 % podz (pas de fatigue 10 k).
   dixk as (
     select distinct p.contenu_id
       from passages p
@@ -182,7 +182,7 @@ $b$,
 $a$         forme * power(coalesce(case when gagnant then (reg->'valeur'->'fatigue_post_gagnant_langues'->>langue)::numeric end,
                                 v_fatigue_post), n_post)$a$,
 $b$         forme * power(coalesce(case when gagnant then (reg->'valeur'->'fatigue_post_gagnant_langues'->>langue)::numeric end,
-                                -- 0971 : un gagnant qui a fait 10 k se fatigue moins (hors labels 100 % podz).
+                                -- 0976 : un gagnant qui a fait 10 k se fatigue moins (hors labels 100 % podz).
                                 case when gagnant and dix_k then v_fatigue_10k end,
                                 v_fatigue_post), n_post)$b$
 ]);
@@ -205,7 +205,7 @@ $b$,
 $a$  v_sans_test := coalesce(array(select lower(x) from jsonb_array_elements_text(reg->'file_juger'->'langues_sans_test') x), '{}');
 $a$,
 $b$  v_sans_test := coalesce(array(select lower(x) from jsonb_array_elements_text(reg->'file_juger'->'langues_sans_test') x), '{}');
-  -- 0971 (V2) : imports frais d'abord, part à tester sur les langues de test, langues de test
+  -- 0976 (V2) : imports frais d'abord, part à tester sur les langues de test, langues de test
   -- d'après le stock de récolte, fatigue des 10 k. Clé absente : comportement d'avant.
   v_age_frais := case when reg->'file_juger' ? 'import_frais_jours'
                       then make_interval(days => (reg->'file_juger'->>'import_frais_jours')::int) end;
@@ -221,7 +221,7 @@ $a$  create temp table bt_val on commit drop as
   -- 0642 : `famille_id` porte le THÈME (garde-fous, budget et fatigue au thème).
   select v.contenu_id, v.langue, v.valeur, v.n_post, coalesce(f.theme_id, c.famille_id) as famille_id, c.etat_bleo as etat,
 $a$,
-$b$  -- 0971 : les contenus qui ont fait 10 k (fatigue_post_10k), hors labels 100 % podz.
+$b$  -- 0976 : les contenus qui ont fait 10 k (fatigue_post_10k), hors labels 100 % podz.
   create temp table bt_dixk on commit drop as
   select distinct p.contenu_id
     from passages p
@@ -240,12 +240,12 @@ $a$  create temp table bt_cap on commit drop as
          floor(v_part_max * sum(bl.poids * coalesce(lb.n, 0)))::int as capacite,$a$,
 $b$  create temp table bt_cap on commit drop as
   with libres as (select sc.compte_id, count(*) as n,
-                         -- 0971 : un compte d'une langue de test (pas dans langues_sans_test).
+                         -- 0976 : un compte d'une langue de test (pas dans langues_sans_test).
                          bool_and(lower(k.langue) <> all(v_sans_test)) as langue_test
                     from bt_creneaux sc join bt_comptes k on k.compte_id = sc.compte_id
                    where sc.file is null group by sc.compte_id)
   select bl.label_id,
-         -- 0971 : la part à tester se compte sur les créneaux des langues de test (sinon,
+         -- 0976 : la part à tester se compte sur les créneaux des langues de test (sinon,
          -- label sans langue de test, sur tous ses créneaux, comme avant).
          floor(v_part_max * case when v_part_langues_test
                                  then coalesce(nullif(sum(bl.poids * coalesce(lb.n, 0)) filter (where lb.langue_test), 0),
@@ -255,7 +255,7 @@ $a$  alter table bt_cap add primary key (label_id);
 $a$,
 $b$  alter table bt_cap add primary key (label_id);
 
-  -- 0971 : stock de récolte par label et langue de test (gagnants jugés jamais postés dans la
+  -- 0976 : stock de récolte par label et langue de test (gagnants jugés jamais postés dans la
   -- langue depuis fatigue_jours, en jours de créneaux libres du label dans la langue). Pas de
   -- test dans une langue à stock_max_jours ou plus, sauf pour garder langues_min langues ; les
   -- tests d'abord où le stock est court, les langues `dernieres` après ; au plus
@@ -309,7 +309,7 @@ $b$  create temp table bt_tests on commit drop as
 $b$,
 $a$  for rt in select * from bt_tests where besoin > 0
             order by (created_at >= now() - v_age_prio) desc, created_at desc, contenu_id loop$a$,
-$b$  -- 0971 : imports frais, puis podz, puis imports plus anciens (sans import_frais_jours : comme avant).
+$b$  -- 0976 : imports frais, puis podz, puis imports plus anciens (sans import_frais_jours : comme avant).
   for rt in select * from bt_tests where besoin > 0
             order by case when v_age_frais is null then case when created_at >= now() - v_age_prio then 0 else 1 end
                           when not est_podz and created_at >= now() - v_age_frais then 0
@@ -322,7 +322,7 @@ $a$         and not exists (select 1 from bt_creneaux s2 join bt_comptes k2 on k
 $a$,
 $b$         and not exists (select 1 from bt_creneaux s2 join bt_comptes k2 on k2.compte_id = s2.compte_id
                           where s2.contenu_id = rt.contenu_id and s2.file = 'juger' and k2.langue = kk.langue)
-         -- 0971 : une langue de test d'après le stock de récolte, dans la part de la langue.
+         -- 0976 : une langue de test d'après le stock de récolte, dans la part de la langue.
          and (v_stock_max is null or lower(kk.langue) = any(v_sans_test) or exists (
                select 1 from bt_stock st
                 where st.label_id = rt.label_id and st.langue = lower(kk.langue)
@@ -344,7 +344,7 @@ $b$      update bt_cap set utilise = utilise + 1 where label_id = rt.label_id;
 $b$,
 $a$                                           v_fatigue_post),
              n_post = bv.n_post + 1$a$,
-$b$                                           -- 0971 : un gagnant qui a fait 10 k se fatigue moins.
+$b$                                           -- 0976 : un gagnant qui a fait 10 k se fatigue moins.
                                            case when bv.verdict = 'gagnant' and bv.dix_k then v_fatigue_10k end,
                                            v_fatigue_post),
              n_post = bv.n_post + 1$b$,
@@ -353,7 +353,7 @@ $a$    'labels_file_juger', (select jsonb_object_agg(l.nom, jsonb_build_object('
 $a$,
 $b$    'labels_file_juger', (select jsonb_object_agg(l.nom, jsonb_build_object('capacite', c.capacite, 'utilise', c.utilise))
                             from bt_cap c join labels l on l.id = c.label_id),
-    -- 0971 : par label, les langues de test (stock de récolte en jours, test permis, tests placés).
+    -- 0976 : par label, les langues de test (stock de récolte en jours, test permis, tests placés).
     'langues_test', (select jsonb_object_agg(l.nom, z.j)
                        from (select st.label_id,
                                     jsonb_object_agg(st.langue, jsonb_build_object('jours', st.jours, 'ok', st.test_ok,
@@ -760,7 +760,7 @@ $b$  v_theme record;
 $b$,
 $a$    return jsonb_build_object('ok', true, 'type_bleo', 'full_test', 'generation', 0);
 $a$,
-$b$    -- 0971 : full tests du jour plafonnés pour les podz des labels mixtes (bleo_quota_full_tests).
+$b$    -- 0976 : full tests du jour plafonnés pour les podz des labels mixtes (bleo_quota_full_tests).
     select coalesce(sum(q.quota), 0)::int, count(*) into v_q_quota, v_q_n
       from public.bleo_quota_full_tests() q
      where q.label_id = p_label_id and q.quota is not null;
@@ -782,7 +782,7 @@ $b$    -- 0971 : full tests du jour plafonnés pour les podz des labels mixtes (
 $b$,
 $a$  if v_fam.close then
 $a$,
-$b$  -- 0971 : dans un label mixte, on ne décline que les familles qui ont fait 10 k (boite.dix_k_seulement).
+$b$  -- 0976 : dans un label mixte, on ne décline que les familles qui ont fait 10 k (boite.dix_k_seulement).
   v_cent := exists (select 1 from labels_100_podz z where z.label_id = p_label_id);
   if coalesce((reg->'boite'->>'dix_k_seulement')::boolean, false) and not v_cent then
     v_dixk := exists (select 1 from passages p join contenus c on c.id = p.contenu_id
@@ -815,7 +815,7 @@ select pg_temp.bleo_patcher('public.bleo_rythme_resultats()'::regprocedure, arra
 $a$           coalesce((r.valeur->'podz'->'rythme_resultats'->>'file_pleine')::numeric, 0.9) as file_pleine
 $a$,
 $b$           coalesce((r.valeur->'podz'->'rythme_resultats'->>'file_pleine')::numeric, 0.9) as file_pleine,
-           -- 0971 : hausse gelée (BLEO V2 : peu de full tests, mieux faits).
+           -- 0976 : hausse gelée (BLEO V2 : peu de full tests, mieux faits).
            coalesce((r.valeur->'podz'->'rythme_resultats'->>'hausse_gelee')::boolean, false) as hausse_gelee
 $b$,
 $a$           when remplissage >= file_pleine then 0
@@ -933,7 +933,7 @@ update contenus c set verdict = j.nouveau
 --   * réglages : retirer valeur.fatigue_post_10k, verdict.r_passages_min, file_juger.import_frais_jours,
 --     file_juger.part_sur_langues_test, file_juger.langues_test, boite.dix_k_seulement, podz.quota_ft,
 --     podz.rythme_resultats.hausse_gelee, et remettre classes.depart (podz 2.7, livre 4.0, import 2.0,
---     accroche_gagnante 2.0) : le code retombe sur le comportement d'avant 0971.
+--     accroche_gagnante 2.0) : le code retombe sur le comportement d'avant 0976.
 --   * archives : update contenus c set etat_bleo = j.avant->>'etat_bleo' from bleo_v2_journal j
 --     where j.objet = 'archive' and j.cible = c.id;
 --   * verdicts : update bleo_familles f set verdict = j.avant->>'verdict' from bleo_v2_journal j

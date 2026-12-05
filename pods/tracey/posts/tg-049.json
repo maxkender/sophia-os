@@ -1,0 +1,107 @@
+{
+ "id": "tg-049",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "56ee00eb-83cf-4b3b-9c7e-d3a47263a1f9",
+ "titre": {
+  "en": "5 tiny things that quietly help an adhd brain focus"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-037 (famille gagnante de la boîte du 05/12 : es-419 3,6 k, bg 857, hu 737), titre du parent mot pour mot, autres choses, autres images. Couverture : une IRM neuve (irm-049). Slide Calyra (« a snack before deep work », angle « manger plus sain », photo de repas de la banque 04a84ffc, sans logo ni « pro tip »), slide Artura sur un détail des Amandiers en fleurs de Van Gogh (90467941, domaine public), cta Artura A. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-049.jpg": "04a84ffc-b66b-4c70-a99b-5349d3734c2b",
+  "images/banque/a-amandier.jpg": "90467941-6bd4-41d7-b083-83bf1520f5ef"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-049.jpg",
+   "en": {
+    "titre": "5 tiny things that quietly help\nan adhd brain focus",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ventilateur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a soft background hum",
+    "accroche": "noise your brain _can ignore_",
+    "colonne": [
+     "a steady hum covers the small sounds that pull a busy brain away, without giving it anything to follow"
+    ],
+    "chute": "a fan or rain sounds, low volume"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-049.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "a snack before deep work",
+    "accroche": "_fuel_ before the _hard part_",
+    "colonne": [
+     "fruit and a handful of nuts give your brain steady energy, so you don't stop after ten minutes to look for food",
+     "i snap my snack with the calyra app to see the protein, carbs and fat in it"
+    ],
+    "chute": "berries, kiwi and almonds in one bowl"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carafe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "water within reach",
+    "accroche": "one less _reason to get up_",
+    "colonne": [
+     "a full glass on your desk keeps you from wandering to the kitchen and losing the thread"
+    ],
+    "chute": "fill it before you sit down"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-amandier.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "a calm painting in view",
+    "accroche": "_branches_ instead of _tabs_",
+    "colonne": [
+     "a soft painting where your eyes land between tasks gives them a pause that doesn't pull you into a feed",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "put one painting where your eyes rest"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fiche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "write the next step",
+    "accroche": "_one_ card, _one_ step",
+    "colonne": [
+     "when you know the very next action, your brain stops circling and just does it"
+    ],
+    "chute": "one card, one step, flip it when done"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "tg-050",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 ways to make your weekend feel longer with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #weekend #brain #selfcare #slowliving"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 ways to make your weekend feel longer with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-050). Slide Calyra (« cook one new meal », angle « manger plus sain », photo de repas de la banque 1ca00ec8, sans logo ni « pro tip »), slide Artura sur une salle de musée de la banque (c016f9f7), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-050.jpg": "1ca00ec8-84b9-4d32-bbb8-a8f1e484915d",
+  "images/banque/a-ange-salle.jpg": "c016f9f7-515e-40ba-b89c-415be28d9683"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-050.jpg",
+   "en": {
+    "titre": "5 ways to make your weekend\nfeel longer with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/train.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a day trip by train",
+    "accroche": "_new_ places, _longer_ days",
+    "colonne": [
+     "new places make your brain store more memories, so the day feels longer when you look back"
+    ],
+    "chute": "pick a town one hour away"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-050.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "nom": "cook one new meal",
+    "accroche": "a _recipe_ is a _small adventure_",
+    "colonne": [
+     "trying one new dish gives your weekend a project, and you learn what's actually in a balanced plate",
+     "i snap the finished plate with the calyra app and look at the protein and carbs"
+    ],
+    "chute": "chicken, rice and one sauce you've never tried"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/banc-livre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a phone-free afternoon",
+    "accroche": "time _slows down_ offline",
+    "colonne": [
+     "hours without a feed stop melting into each other, and the afternoon finally feels like an afternoon"
+    ],
+    "chute": "leave the phone at home for three hours"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-ange-salle.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "nom": "a museum visit",
+    "accroche": "one _room_, all _afternoon_",
+    "colonne": [
+     "walking slowly through a museum gives your brain something new in every frame, and the visit stretches the day",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "choose one room and stay there"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "plan one small adventure",
+    "accroche": "something to _look forward to_",
+    "colonne": [
+     "a plan you're excited about on friday makes the whole weekend feel bigger before it even starts"
+    ],
+    "chute": "one idea, one map, one friend"
+   }
+  }
+ ]
+}

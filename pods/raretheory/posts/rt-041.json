@@ -1,0 +1,153 @@
+{
+  "id": "rt-041",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "geology topics that make rocks exciting"
+  },
+  "legendes": {
+    "en": "the ground under ur feet is the most underrated story on earth.\n\nrocks and minerals, volcanoes, moving continents, fossils and deep time, and the wonders hiding underground.\n\npick one and look at the next rock u see a little differently.\n\nsave this for ur next hike.\n\n#geology #earthscience #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/volcan-peint.jpg": "c3df8f48-fa5b-41dd-9ebe-ef0ab2b80132",
+    "images/banque/cote-rocheuse.jpg": "3389a136-104a-40ad-837d-c723630827f6"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions et sites géologiques réels, vérifiés ; aucune catastrophe mise en avant. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : volcan en éruption, peinture (c3df8f48), côte rocheuse au coucher du soleil (3389a136, cadrée en haut, loin de la petite plaque du muret), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/volcan-peint.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/cote-rocheuse.jpg",
+          "cadrage": {
+            "x": 0.45,
+            "y": 0.35
+          }
+        }
+      ],
+      "en": {
+        "titre": "geology topics that\nmake rocks exciting",
+        "sous_titre": "the planet is wild"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Rocks and Minerals",
+        "sujets": [
+          "Igneous Rocks",
+          "Sedimentary Rocks",
+          "Metamorphic Rocks",
+          "The Rock Cycle",
+          "Obsidian",
+          "Pumice",
+          "Geodes",
+          "Quartz",
+          "The Mohs Scale",
+          "Meteorites",
+          "Fulgurites"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Volcanoes",
+        "sujets": [
+          "Supervolcanoes",
+          "The Yellowstone Caldera",
+          "Mount Etna",
+          "Kīlauea",
+          "Shield Volcanoes",
+          "Stratovolcanoes",
+          "Pillow Lava",
+          "Lava Tubes",
+          "Geysers",
+          "Hot Springs",
+          "Volcanic Islands"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Moving Continents",
+        "sujets": [
+          "Pangaea",
+          "Continental Drift",
+          "Alfred Wegener",
+          "The Mid-Atlantic Ridge",
+          "The Ring of Fire",
+          "Subduction Zones",
+          "How the Himalayas Formed",
+          "The Great Rift Valley",
+          "Hotspots",
+          "Iceland's Plate Boundary"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and now every hike feels like a history lesson."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Fossils and Deep Time",
+        "sujets": [
+          "The Geologic Time Scale",
+          "Ammonites",
+          "Trilobites",
+          "Stromatolites",
+          "The Burgess Shale",
+          "The Cambrian Explosion",
+          "Amber",
+          "Petrified Wood",
+          "Mary Anning",
+          "The Layers of the Grand Canyon"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Wonders Underground",
+        "sujets": [
+          "Stalactites and Stalagmites",
+          "The Cave of the Crystals",
+          "Sơn Đoòng Cave",
+          "Mammoth Cave",
+          "The Waitomo Glowworm Caves",
+          "Karst Landscapes",
+          "Cenotes",
+          "The Wieliczka Salt Mine",
+          "Ice Caves",
+          "Underground Rivers"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. read about it tonight and try to spot it on ur next walk outside.",
+        "gras": "OR.. keep thinking rocks are just rocks."
+      }
+    }
+  ]
+}

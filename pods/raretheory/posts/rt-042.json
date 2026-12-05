@@ -1,0 +1,152 @@
+{
+  "id": "rt-042",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "classics to read at least once in ur life"
+  },
+  "legendes": {
+    "en": "some books are famous for a reason. these are the ones people still quote, argue about and reread.\n\nrussian, english, french and american classics, plus books from everywhere else.\n\npick one and read the first chapter tonight.\n\nsave this for ur next reading slump.\n\n#books #classics #booktok #reading #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/bibliotheque-sombre.jpg": "08417aeb-ed9c-4701-b52e-9ce880628a38",
+    "images/banque/main-livre-ancien.jpg": "ba756c08-5640-4598-8182-acf6bf74b815"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Vrais romans classiques, titres sous leur forme anglaise usuelle ; aucun résumé ni scène violente mise en avant. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : bibliothèque sombre à fauteuils de cuir (08417aeb, dos illisibles), main qui tire un livre ancien (ba756c08), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/bibliotheque-sombre.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/main-livre-ancien.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.4
+          }
+        }
+      ],
+      "en": {
+        "titre": "classics to read at\nleast once in ur life",
+        "sous_titre": "start with the short ones"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Russian Classics",
+        "sujets": [
+          "Anna Karenina",
+          "War and Peace",
+          "Crime and Punishment",
+          "The Brothers Karamazov",
+          "The Master and Margarita",
+          "Dead Souls",
+          "Fathers and Sons",
+          "Eugene Onegin",
+          "The Death of Ivan Ilyich",
+          "A Hero of Our Time"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "English Classics",
+        "sujets": [
+          "Pride and Prejudice",
+          "Emma",
+          "Persuasion",
+          "Jane Eyre",
+          "Wuthering Heights",
+          "Great Expectations",
+          "Middlemarch",
+          "Frankenstein",
+          "The Picture of Dorian Gray",
+          "Mrs Dalloway"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i didn't get into classics on my own. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. the literature ones made me want to read the real books."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "French Classics",
+        "sujets": [
+          "Les Misérables",
+          "The Count of Monte Cristo",
+          "The Three Musketeers",
+          "Madame Bovary",
+          "The Red and the Black",
+          "Père Goriot",
+          "Candide",
+          "The Little Prince",
+          "The Stranger",
+          "Around the World in Eighty Days"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "American Classics",
+        "sujets": [
+          "The Great Gatsby",
+          "To Kill a Mockingbird",
+          "Moby-Dick",
+          "Little Women",
+          "The Catcher in the Rye",
+          "Of Mice and Men",
+          "The Grapes of Wrath",
+          "Walden",
+          "Their Eyes Were Watching God",
+          "The Old Man and the Sea"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "From Everywhere Else",
+        "sujets": [
+          "Don Quixote",
+          "The Divine Comedy",
+          "The Tale of Genji",
+          "Dream of the Red Chamber",
+          "One Hundred Years of Solitude",
+          "Pedro Páramo",
+          "Things Fall Apart",
+          "The Metamorphosis",
+          "Siddhartha",
+          "Kokoro",
+          "The Leopard"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. read just the first chapter tonight and see if it pulls u in.",
+        "gras": "OR.. keep saying u'll read more someday."
+      }
+    }
+  ]
+}

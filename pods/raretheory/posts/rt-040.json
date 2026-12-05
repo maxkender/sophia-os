@@ -1,0 +1,156 @@
+{
+  "id": "rt-040",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "b0d65a18-fd0b-4dce-90ad-d1e04d34e357",
+  "titre": {
+    "en": "wikipedia pages to read at 2am"
+  },
+  "legendes": {
+    "en": "if u're up at 2am anyway, make it count.\n\nspace that feels fake, history nobody believes, lists u'll scroll till sunrise, glitches in ur own brain, and nature doing impossible things.\n\nevery single one is a real page.\n\nsave this for ur next sleepless night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/etoiles-filantes.jpg": "267eed96-615d-49fc-a968-7ffb59598b53",
+    "images/banque/lune-arche.jpg": "0dda41f9-08cd-4f4d-b5c8-b242dfcff834"
+  },
+  "notes": "Déclinaison G1 de rt-010 (famille gagnante de la boîte du 05/12 : 28,5 k vues en italien chez viola.crescita560). Titre du parent MOT POUR MOT. Autres catégories, autres pages (toutes de vrais articles de Wikipédia, aucune reprise du parent), autres photos, autre cta (B, le parent avait A). Rien de violent ni de médical. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture. Photos : pluie d'étoiles filantes (267eed96), pleine lune sous une arche la nuit (0dda41f9), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/etoiles-filantes.jpg",
+          "cadrage": {
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/lune-arche.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.35
+          }
+        }
+      ],
+      "en": {
+        "titre": "wikipedia pages to\nread at 2am",
+        "sous_titre": "just one more page"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Space That Feels Fake",
+        "sujets": [
+          "The Wow! Signal",
+          "Tabby's Star",
+          "The Fermi Paradox",
+          "Sagittarius B2",
+          "Magnetars",
+          "Planet Nine",
+          "The Pale Blue Dot",
+          "The Hubble Deep Field",
+          "Quasars",
+          "The Kardashev Scale",
+          "Fast Radio Bursts",
+          "The Cosmic Microwave Background"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "History Nobody Believes",
+        "sujets": [
+          "The Dancing Plague of 1518",
+          "The Voynich Manuscript",
+          "The Codex Seraphinianus",
+          "The Theft of the Mona Lisa",
+          "The Phantom Time Hypothesis",
+          "The Taos Hum",
+          "The Great Exhibition",
+          "The Stone of Scone",
+          "Timothy Dexter",
+          "The Pig War",
+          "The Shakespeare Authorship Question"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it's usually what starts my 2am tabs."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Lists Worth Scrolling",
+        "sujets": [
+          "List of Lost Films",
+          "List of Animals with Fraudulent Diplomas",
+          "List of Longest-Living Organisms",
+          "List of Gestures",
+          "List of Oldest Universities in Continuous Operation",
+          "List of Islands by Area",
+          "List of Cities by Elevation",
+          "List of Largest Optical Telescopes",
+          "List of Natural Phenomena",
+          "List of Eponyms"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Glitches in Ur Brain",
+        "sujets": [
+          "Jamais Vu",
+          "The Frequency Illusion",
+          "The Ganzfeld Effect",
+          "Hypnagogia",
+          "The Doorway Effect",
+          "Apophenia",
+          "The Mandela Effect",
+          "Chromesthesia",
+          "The Spotlight Effect",
+          "The Cheerleader Effect"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Nature Doing the Impossible",
+        "sujets": [
+          "The Immortal Jellyfish",
+          "Tardigrades",
+          "Axolotls",
+          "The Pistol Shrimp",
+          "Bioluminescent Bays",
+          "Mammatus Clouds",
+          "The Sailing Stones",
+          "Ball Lightning",
+          "Blood Falls",
+          "Rainbow Eucalyptus",
+          "Fairy Circles",
+          "Moonbows"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this for ur next sleepless night. open one page, click every link that looks interesting and see where u end up.",
+        "gras": "OR.. stay on the same feed till 4am."
+      }
+    }
+  ]
+}

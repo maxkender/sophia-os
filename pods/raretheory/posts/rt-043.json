@@ -1,0 +1,148 @@
+{
+  "id": "rt-043",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "festivals around the world worth seeing"
+  },
+  "legendes": {
+    "en": "every culture has a night when the whole town comes outside. these are some of the most beautiful.\n\nfestivals of light, spring and color, harvest and autumn, winter festivals and the wonderfully strange ones.\n\npick one and look up what it actually looks like.\n\nsave this for ur bucket list.\n\n#festivals #travel #culture #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/lanternes-nombreuses.jpg": "221a71b2-9336-4569-a27c-5f4de471e2d9",
+    "images/banque/bougies-table.jpg": "0d6e12d8-a533-4f34-b025-522d7dc69450"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Fêtes réelles des grandes cultures, présentées sans prise de parti religieuse ni politique, rien sur l'alcool. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : dizaines de lanternes dans une salle sombre (221a71b2, silhouettes sans visage), bougies sur une table (0d6e12d8), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/lanternes-nombreuses.jpg",
+          "cadrage": {
+            "y": 0.3
+          }
+        },
+        {
+          "image": "images/banque/bougies-table.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "festivals around the\nworld worth seeing",
+        "sous_titre": "add these to ur list"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Festivals of Light",
+        "sujets": [
+          "Diwali",
+          "Loy Krathong",
+          "Yi Peng",
+          "The Lantern Festival",
+          "Hanukkah",
+          "Saint Lucy's Day",
+          "The Fête des Lumières",
+          "Up Helly Aa",
+          "Vesak"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Spring and Color",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Nowruz",
+          "Las Fallas",
+          "Qingming",
+          "May Day",
+          "Beltane",
+          "Vappu",
+          "Tulip Season in the Netherlands"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it's how i found half of these."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Harvest and Autumn",
+        "sujets": [
+          "The Mid-Autumn Festival",
+          "Chuseok",
+          "Thanksgiving",
+          "Sukkot",
+          "Pongal",
+          "Onam",
+          "Día de los Muertos",
+          "Obon",
+          "Homowo",
+          "The New Yam Festival"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Winter Festivals",
+        "sujets": [
+          "The Harbin Ice Festival",
+          "The Sapporo Snow Festival",
+          "Christmas Markets",
+          "Hogmanay",
+          "Lunar New Year",
+          "The Carnival of Venice",
+          "Carnival in Rio",
+          "Inti Raymi",
+          "Yule",
+          "Kwanzaa"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Wonderfully Strange",
+        "sujets": [
+          "La Tomatina",
+          "Cheese Rolling at Cooper's Hill",
+          "The Monkey Buffet Festival",
+          "The Night of the Radishes",
+          "The Cheung Chau Bun Festival",
+          "The Boryeong Mud Festival",
+          "The Wife Carrying Championship",
+          "The Air Guitar World Championships",
+          "The Underwater Music Festival"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. look up photos of it tonight and add it to ur bucket list.",
+        "gras": "OR.. keep spending every holiday the same way."
+      }
+    }
+  ]
+}

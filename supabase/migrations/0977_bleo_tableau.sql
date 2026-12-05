@@ -1,17 +1,22 @@
 -- 0977 : le tableau de bord BLEO V2 (page /admin/bleo/tableau), en lecture seule.
 --
--- Une fonction, un JSON :
---   * labels : tous les labels du dernier plan officiel. Leur file à juger (contenus à juger qui
---     n'ont pas encore leurs passages de test, puis ceux en mesure) et sa force : vues de la source
---     (10 k, 100 k, 1 M et plus) pour les imports, les full tests des podz à part. Leurs 10 k par
---     semaine (8 semaines), en test et en récolte.
---   * langues : par label et par langue, la récolte encore à prendre (gagnants jugés jamais postés
---     dans la langue, dont ceux qui ont fait 10 k), en contenus et en jours de créneaux du label
---     dans la langue au dernier plan ; et si la langue teste (langues_test du plan, 0976).
+-- Une fonction, un JSON. Les règles sont celles du tirage (bleo_tirage après 0976), pour que les
+-- chiffres de la page soient ceux du plan :
+--   * un contenu compte pour UN label, le plus petit de ses labels (comme bt_tests et bt_val) ;
+--   * « testable » : famille connue, racine de sa famille ou accroche différente, import fini, et
+--     pour un import, pas plus vieux que file_juger.age_max_import_jours (ou celui de son label) ;
+--   * récolte à prendre : gagnant (ou famille gagnante), jugé, valeur > 0, jamais posté dans la
+--     langue (bleo_valeurs.n_post = 0), dans les langues où le label a des créneaux au plan.
+-- Contenu :
+--   * labels : la file à juger (en attente de leurs passages de test, puis en mesure) et sa force
+--     (vues de la source des imports : 1 M, 100 k, 10 k, moins, inconnues) ; les imports trop vieux
+--     pour être testés à part ; la récolte à prendre ; les passages et les 10 k par semaine
+--     (8 semaines), en test et en récolte.
+--   * langues : par label et langue, créneaux et tests du plan, récolte à prendre (dont 10 k) et
+--     en jours de créneaux ; la décision « langue de test » du plan (resume.langues_test, 0976).
 --   * podz : les podz de la voie 1 (quota de full tests du jour et sa raison, boîte, livraisons
---     par jour sur p_jours jours avec le quota du jour, rythme de référence).
---   * plan : le dernier plan officiel (tests placés, catégories, file à juger par label).
---   * v2 : ce que 0976 a archivé et recalculé (bleo_v2_journal).
+--     par jour sur p_jours jours avec le quota photographié ce jour-là, rythme de référence).
+--   * plan : le dernier plan officiel ; v2 : ce que 0976 a archivé et recalculé.
 -- Admins seulement (comme pods_tableau) ; les agents (sans auth.uid) la lisent aussi.
 
 create or replace function public.bleo_tableau(p_jours integer default 21)
@@ -29,6 +34,7 @@ declare
   reg jsonb;
   v_seuil numeric;
   v_frais integer;
+  v_age_max integer;
   v_passages_test integer;
   v_par_parent integer;
   v_sans_test text[];
@@ -45,6 +51,7 @@ begin
   select valeur into reg from reglages where cle = 'bleo';
   v_seuil := coalesce((reg->'verdict'->>'vues')::numeric, 10000);
   v_frais := coalesce((reg->'file_juger'->>'import_frais_jours')::int, 10);
+  v_age_max := (reg->'file_juger'->>'age_max_import_jours')::int;
   v_passages_test := coalesce((reg->'file_juger'->>'passages_test')::int, 2);
   v_par_parent := coalesce((reg->'boite'->>'declinaisons_par_parent')::int, 3);
   v_sans_test := coalesce(array(select lower(x) from jsonb_array_elements_text(reg->'file_juger'->'langues_sans_test') x), '{}');
@@ -58,6 +65,12 @@ begin
    order by r.jour_vise desc, r.demarre_le desc limit 1;
 
   with
+  -- Le label d'un contenu : le plus petit de ses labels (comme le tirage).
+  cl1 as (
+    select cl.contenu_id, min(cl.label_id::text)::uuid as label_id
+      from contenu_labels cl
+     group by cl.contenu_id
+  ),
   -- Créneaux du dernier plan, par label et par langue (un jour de posts).
   creneaux as (
     select o.label_id, lower(o.langue) as langue, count(*) as n,
@@ -73,73 +86,91 @@ begin
     union
     select label_id from q
   ),
-  -- La file à juger : contenus à juger ; « en attente » = pas encore leurs passages de test.
-  ajuger as (
-    select cl.label_id, c.id, c.pod, c.type_bleo, c.created_at, c.vues_source,
-           (select count(*) from passages p
-             where p.contenu_id = c.id and not coalesce(p.est_rappel, false)
-               and p.statut in ('assigne', 'valide_par_poster', 'publie')) as n_tests
-      from contenus c
-      join contenu_labels cl on cl.contenu_id = c.id
-     where c.etat_bleo = 'a_juger' and c.statut = 'valide'
-       and (c.pod is not null or c.import_statut = 'done')
-       and cl.label_id in (select label_id from labels_v)
-  ),
-  file as (
-    select a.label_id,
-           count(*) filter (where a.n_tests < v_passages_test) as en_attente,
-           count(*) filter (where a.n_tests >= v_passages_test) as en_mesure,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is null
-                              and a.created_at >= now() - make_interval(days => v_frais)) as imports_frais,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is null
-                              and a.created_at < now() - make_interval(days => v_frais)
-                              and a.created_at >= now() - interval '30 days') as imports_10_30,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is null
-                              and a.created_at < now() - interval '30 days') as imports_vieux,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is not null and a.type_bleo = 'full_test') as full_tests,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is not null
-                              and a.type_bleo is distinct from 'full_test') as autres_podz,
-           -- Force des imports en attente : les vues de leur source.
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is null and a.vues_source >= 1000000) as source_1m,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is null
-                              and a.vues_source >= 100000 and a.vues_source < 1000000) as source_100k,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is null
-                              and a.vues_source >= 10000 and a.vues_source < 100000) as source_10k,
-           count(*) filter (where a.n_tests < v_passages_test and a.pod is null
-                              and coalesce(a.vues_source, 0) < 10000) as source_moins_10k
-      from ajuger a
-     group by a.label_id
-  ),
-  -- Récolte encore à prendre : gagnants jugés jamais postés dans la langue, dont ceux qui ont fait 10 k.
+  -- Les contenus qui ont fait 10 k (un passage, hors rappels).
   dixk as (
     select distinct p.contenu_id
       from passages p
      where p.vues >= v_seuil and not coalesce(p.est_rappel, false)
   ),
+  -- La file à juger ; « en attente » = pas encore leurs passages de test.
+  ajuger as (
+    select x.label_id, c.id, c.pod, c.type_bleo, c.created_at, c.vues_source,
+           (select count(*) from passages p
+             where p.contenu_id = c.id and not coalesce(p.est_rappel, false)
+               and p.statut in ('assigne', 'valide_par_poster', 'publie')) as n_tests,
+           exists (select 1 from dixk d where d.contenu_id = c.id) as dix_k,
+           (f.id is not null and c.import_statut = 'done'
+            and (f.racine_contenu_id = c.id or c.accroche_norm is distinct from f.accroche_norm)
+            and (c.pod is not null or v_age_max is null
+                 or c.created_at >= now() - make_interval(days => coalesce(
+                      (select max((reg->'file_juger'->'age_max_import_jours_labels'->>l2.slug)::int)
+                         from contenu_labels cl2 join labels l2 on l2.id = cl2.label_id
+                        where cl2.contenu_id = c.id), v_age_max)))) as testable
+      from contenus c
+      join cl1 x on x.contenu_id = c.id
+      left join bleo_familles f on f.id = c.famille_id
+     where c.etat_bleo = 'a_juger' and c.statut = 'valide'
+       and (c.pod is not null or c.import_statut = 'done')
+       and x.label_id in (select label_id from labels_v)
+  ),
+  file as (
+    select a.label_id,
+           count(*) filter (where a.n_tests < v_passages_test) as en_attente,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable) as testables,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is null
+                              and a.created_at >= now() - make_interval(days => v_frais)) as imports_frais,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is null
+                              and a.created_at < now() - make_interval(days => v_frais)) as imports_plus_vieux,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is not null
+                              and a.type_bleo = 'full_test') as full_tests,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is not null
+                              and a.type_bleo is distinct from 'full_test') as autres_podz,
+           count(*) filter (where a.n_tests < v_passages_test and not a.testable and a.pod is null) as imports_trop_vieux,
+           count(*) filter (where a.n_tests < v_passages_test and not a.testable and a.pod is not null) as podz_non_testables,
+           count(*) filter (where a.n_tests >= v_passages_test) as en_mesure,
+           count(*) filter (where a.n_tests >= v_passages_test and a.dix_k) as en_mesure_10k,
+           -- Force des imports testables en attente : les vues de leur source.
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is null
+                              and a.vues_source >= 1000000) as source_1m,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is null
+                              and a.vues_source >= 100000 and a.vues_source < 1000000) as source_100k,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is null
+                              and a.vues_source >= 10000 and a.vues_source < 100000) as source_10k,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is null
+                              and a.vues_source < 10000) as source_moins_10k,
+           count(*) filter (where a.n_tests < v_passages_test and a.testable and a.pod is null
+                              and a.vues_source is null) as source_inconnue
+      from ajuger a
+     group by a.label_id
+  ),
+  -- Récolte encore à prendre (règle du tirage, bt_stock de 0976), dont ceux qui ont fait 10 k.
   recolte as (
-    select xl.label_id, lower(v.langue) as langue,
+    select x.label_id, lower(v.langue) as langue,
            count(*) as gagnants,
            count(*) filter (where v.n_post = 0) as a_prendre,
            count(*) filter (where v.n_post = 0 and d.contenu_id is not null) as a_prendre_10k
       from bleo_valeurs v
       join contenus c on c.id = v.contenu_id
-      join contenu_labels xl on xl.contenu_id = v.contenu_id
+      join cl1 x on x.contenu_id = v.contenu_id
+      left join bleo_familles f on f.id = c.famille_id
       left join dixk d on d.contenu_id = v.contenu_id
-     where c.verdict = 'gagnant' and c.etat_bleo = 'juge' and c.statut = 'valide' and v.valeur > 0
-       and xl.label_id in (select label_id from labels_v)
+     where c.statut = 'valide' and c.etat_bleo = 'juge' and v.valeur > 0
+       and (case when coalesce(c.verdict, 'en_attente') = 'en_attente' and f.verdict = 'gagnante' then 'gagnant'
+                 else coalesce(c.verdict, 'en_attente') end) = 'gagnant'
+       and x.label_id in (select label_id from labels_v)
      group by 1, 2
   ),
+  -- Les langues où le label a des créneaux au plan.
   langues as (
-    select coalesce(cr.label_id, r.label_id) as label_id, coalesce(cr.langue, r.langue) as langue,
-           coalesce(cr.n, 0) as creneaux, coalesce(cr.tests, 0) as tests, coalesce(cr.recolte, 0) as recolte_jour,
+    select cr.label_id, cr.langue, cr.n as creneaux, cr.tests, cr.recolte as recolte_jour,
            coalesce(r.gagnants, 0) as gagnants, coalesce(r.a_prendre, 0) as a_prendre,
            coalesce(r.a_prendre_10k, 0) as a_prendre_10k
       from creneaux cr
-      full join recolte r on r.label_id = cr.label_id and r.langue = cr.langue
+      left join recolte r on r.label_id = cr.label_id and r.langue = cr.langue
   ),
-  -- 10 k par semaine et par label, en test et en récolte (passages publiés et mesurés).
+  -- Passages et 10 k par semaine et par label, en test et en récolte (publiés et mesurés).
   sem as (
-    select cl.label_id, date_trunc('week', p.publie_at at time zone 'Europe/Paris')::date as semaine,
+    select x.label_id, date_trunc('week', p.publie_at at time zone 'Europe/Paris')::date as semaine,
            count(*) as passages,
            count(*) filter (where p.vues >= v_seuil) as dix_k,
            count(*) filter (where p.file_bleo = 'juger') as tests,
@@ -147,10 +178,10 @@ begin
            count(*) filter (where p.file_bleo = 'valeur') as recolte,
            count(*) filter (where p.file_bleo = 'valeur' and p.vues >= v_seuil) as recolte_10k
       from passages p
-      join contenu_labels cl on cl.contenu_id = p.contenu_id
+      join cl1 x on x.contenu_id = p.contenu_id
      where p.statut = 'publie' and not coalesce(p.est_rappel, false) and p.vues is not null
        and p.publie_at >= v_sem
-       and cl.label_id in (select label_id from labels_v)
+       and x.label_id in (select label_id from labels_v)
      group by 1, 2
   ),
   -- Les podz de la voie 1 : quota, boîte, livraisons par jour.
@@ -163,7 +194,7 @@ begin
     select pl.pod, (coalesce(pl.depose_le, pl.created_at) at time zone 'Europe/Paris')::date as jour,
            count(*) filter (where pl.type_bleo = 'full_test') as ft,
            count(*) filter (where pl.type_bleo = 'declinaison') as decl,
-           count(*) filter (where pl.type_bleo is null) as autres
+           count(*) filter (where pl.type_bleo is null or pl.type_bleo not in ('full_test', 'declinaison')) as autres
       from pod_livraisons pl
      where coalesce(pl.depose_le, pl.created_at) >= v_debut
        and pl.pod in (select pod from q)
@@ -188,7 +219,9 @@ begin
     'genere_le', now(),
     'jour', v_auj,
     'seuil_10k', v_seuil,
+    'passages_test', v_passages_test,
     'import_frais_jours', v_frais,
+    'age_max_import_jours', v_age_max,
     'stock_max_jours', (reg->'file_juger'->'langues_test'->>'stock_max_jours')::numeric,
     'langues_sans_test', to_jsonb(v_sans_test),
     'v2', jsonb_build_object(
@@ -198,7 +231,7 @@ begin
     'plan', case when v_run_id is null then null else jsonb_build_object(
       'run_id', v_run_id, 'jour_vise', v_run_jour, 'fini_le', v_run_fini,
       'tests_places', v_resume->'tests_places', 'par_categorie', v_resume->'par_categorie',
-      'creneaux', v_resume->'creneaux') end,
+      'par_file', v_resume->'par_file', 'creneaux', v_resume->'creneaux') end,
     'labels', (
       select coalesce(jsonb_agg(jsonb_build_object(
                'label_id', l.id, 'label', l.nom, 'slug', l.slug,
@@ -206,6 +239,7 @@ begin
                'creneaux', coalesce((select sum(cr.n) from creneaux cr where cr.label_id = l.id), 0),
                'tests_plan', coalesce((select sum(cr.tests) from creneaux cr where cr.label_id = l.id), 0),
                'file_juger', v_resume->'labels_file_juger'->l.nom,
+               'age_max_import_jours', coalesce((reg->'file_juger'->'age_max_import_jours_labels'->>l.slug)::int, v_age_max),
                'a_juger', coalesce(to_jsonb(f) - 'label_id', '{}'::jsonb),
                'recolte_a_prendre', coalesce((select sum(lg.a_prendre) from langues lg where lg.label_id = l.id), 0),
                'recolte_a_prendre_10k', coalesce((select sum(lg.a_prendre_10k) from langues lg where lg.label_id = l.id), 0),

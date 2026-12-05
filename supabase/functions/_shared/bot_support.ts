@@ -68,6 +68,8 @@ export interface EntreeBot {
   historique: { cree_at: string; categorie: string | null; texte: string; bot_reponse?: string | null }[];
   /** Personne introuvable dans l'OS (Slack). */
   inconnu?: boolean;
+  /** 05/12 : un candidat Join (pas encore posteur) retrouvé par son numéro WhatsApp ou l'email cité : fiche = sa candidature. */
+  candidat?: boolean;
   /** 0677 : les consignes de Max (page Support › Consignes), à respecter avant tout le reste. */
   consignes?: string[];
   /** 0680 : les documents de Support › Documents (Comment fonctionne Vik Studios, Poster Guide…). */
@@ -92,7 +94,7 @@ export function promptBot(e: EntreeBot): string {
     : "(aucune)";
   return `Tu réponds aux posteurs (créateurs TikTok payés selon un tarif par semaine) au nom de « the Vik Studios team ».
 Canal : ${e.source === "slack_salon" ? "un salon Slack public (tout le monde lit)" : "la page Help du dashboard (privée)"}.
-Plateforme de paie du posteur : ${plateforme}.${e.inconnu ? "\nCette personne est INTROUVABLE dans l'OS : demande-lui l'email utilisé pour s'inscrire." : ""}
+Plateforme de paie du posteur : ${plateforme}.${e.candidat ? `\nCette personne est un CANDIDAT, pas encore posteur (sa fiche ci-dessous vient de sa candidature) : on l'a déjà retrouvée, ne lui demande JAMAIS son email. Réponds seulement avec ce que disent le catalogue, les infos et les documents. Un tarif, un montant, son contrat ou sa signature en particulier, ou ce qu'ils ne couvrent pas : reponse = "${TEXTE_ON_VERIFIE}", niveau "max". N'invente rien sur sa candidature.` : e.inconnu ? "\nCette personne est INTROUVABLE dans l'OS : demande-lui l'email utilisé pour s'inscrire." : ""}
 
 PROCÉDURE
 1. Lis sa fiche, ses données et ses demandes passées (ci-dessous).

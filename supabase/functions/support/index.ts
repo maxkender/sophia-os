@@ -13,6 +13,8 @@ import { dmSlackEnPause, ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { type Aujourdhui, type LigneAujourdhui, type QualiteSemaine, texteAlertesUrgentes, texteQualite, texteResumeJour } from "../_shared/aujourdhui.ts";
 import { type CleSituation, estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "../_shared/support_situations.ts";
 import { contactWhatsApp, envoyerWhatsApp } from "../_shared/whatsapp_envoi.ts";
+import { type CandidatJoin, candidatTexte, type DemandeNumero, extraireEmails, motifExact, suiteSansPosteur } from "../_shared/whatsapp_inconnu.ts";
+import { detecterLangue } from "../_shared/support_v2_regles.ts";
 import {
   cequeVoitOS, type DonneesPaie, estPaieNonReglee, lireReglageGrokPaie, lireSolutions, nomCourt, promptSolutions, seuilGrok, semaineAttendue,
   solutionsParDefaut, texteGrokPaie,
@@ -902,9 +904,12 @@ async function deciderBot(
     canal?: CanalControle;
     /** Simulation (/admin/bot, tests) : la page Contrôle ne s'applique pas. */
     simulation?: boolean;
+    /** 05/12 : un candidat Join (WhatsApp, pas encore posteur) : sa candidature sert de fiche, on ne redemande pas l'email. */
+    candidat?: CandidatJoin | null;
   },
 ) {
   const fictif = !o.poster && o.profil;
+  const candidat = !o.poster && !fictif ? (o.candidat ?? null) : null;
   const ctlReglage = o.simulation ? null : await lireControle(db);
   // 13/11 (Contrôle) : STOP général ou cerveau éteint : pas de modèle, tout va à Max.
   const eteint = ctlReglage ? modeAgent(ctlReglage, "cerveau_support") === "eteint" : false;
@@ -929,12 +934,13 @@ async function deciderBot(
     message: o.message,
     source: o.source,
     plateforme,
-    fiche: f ? ficheTexte(f) : fictif ? ficheFictive(o.profil!) : "Fiche : personne introuvable dans l'OS.",
+    fiche: f ? ficheTexte(f) : fictif ? ficheFictive(o.profil!) : candidat ? candidatTexte(candidat) : "Fiche : personne introuvable dans l'OS.",
     contexte: ctx,
     infos: (infos.data ?? []) as { titre: string; valeur: string }[],
     catalogue: sources.catalogue,
     historique: ((histo.data ?? []) as { cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[]),
-    inconnu: !f && !fictif,
+    inconnu: !f && !fictif && !candidat,
+    candidat: !!candidat,
     consignes: sources.consignes,
     documents: sources.documents,
     etat: o.poster ? etatDashboardTexte(etat) : "",
@@ -3080,7 +3086,11 @@ async function decrireImagesBrevo(
 async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: string; poster: string | null; apresFin: boolean }) {
   const texte = o.texte.trim().slice(0, 3900);
   if (!o.e164 || texte.length < 2) return { ok: false, error: "e164 et texte requis" };
-  const poster = o.poster;
+  // 05/12 (Max) : un numéro sans posteur : candidat Join ou posteur retrouvé (son numéro, une demande récente, l'email
+  // cité). Lecture seule : rien n'est écrit dans les candidatures ni les profils.
+  const qui = o.poster ? null : await identifierNumero(db, o.e164, o.wamid, texte);
+  const poster = o.poster ?? qui?.poster ?? null;
+  const candidat = poster ? null : (qui?.candidat ?? null);
   const { data: prof } = poster ? await db.from("profiles").select("prenom, nom, canal_paie").eq("id", poster).maybeSingle() : { data: null };
   const plateforme = poster ? plateformeDe(prof?.canal_paie) : null;
   const nom = prof ? [prof.prenom, prof.nom].filter(Boolean).join(" ") : o.e164;
@@ -3113,16 +3123,31 @@ async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: 
     }
     if (modeV2 === "simulation") enArrierePlan(simulerV2(db, messageV2, depsSimulationV2(db)));
   }
+  // 05/12 (Max) : toujours sans posteur : plus de boucle « send us your email ». Un « ok » ne reçoit rien, l'email n'est
+  // demandé qu'une fois, puis « on vérifie » une fois et Max ; ensuite les messages entrent dans la demande remontée.
+  let escaladee: string | null = null;
+  if (!poster && qui) {
+    const suite = suiteSansPosteur({ texte, candidat: !!candidat, emailsCites: qui.emails.length, recentes: qui.recentes });
+    if (suite.suite === "rien") return { ok: true, vu: true, niveau: "vu", envoi: "rien" };
+    if (suite.suite === "rattacher") return await rattacherWhatsApp(db, { demande: suite.demande, texte, rouvrir: suite.rouvrir });
+    if (suite.suite === "on_verifie") return await onVerifieNumero(db, { e164: o.e164, wamid: o.wamid, texte, raison: suite.raison, emails: qui.emails, textes: qui.textes, langue: candidat?.langue ?? null });
+    escaladee = suite.escaladee;
+  }
   if (poster && accuseReception(texte)) {
     await noterVu(db, poster, "whatsapp", texte, `whatsapp:${o.wamid}`);
     return { ok: true, vu: true, niveau: "vu", envoi: "rien" };
   }
-  const r = await deciderBot(db, { message: texte, source: "help", poster, profil: null, canal: "help" });
+  const r = await deciderBot(db, {
+    message: texte, source: "help", poster, profil: null, canal: "help", candidat,
+    historique: !poster && qui?.historique.length ? qui.historique : null,
+  });
   const d = r.decision;
   if (d.categorie === "salutation" && poster) {
     await noterVu(db, poster, "whatsapp", texte, `whatsapp:${o.wamid}`);
   }
   const parBot = d.niveau === "bot" && d.reponse !== TEXTE_ON_VERIFIE;
+  // 05/12 : un candidat déjà remonté (« We're checking » déjà envoyé) : une nouvelle remontée entre dans la même demande.
+  if (escaladee && !parBot) return await rattacherWhatsApp(db, { demande: escaladee, texte, rouvrir: true });
   let action: string | null = null;
   if (parBot && poster && d.action) action = await executerAction(db, poster, d, texte);
   let envoi = "rien";
@@ -3153,6 +3178,114 @@ async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: 
     }
   }
   return { ok: true, id, niveau: parBot ? "bot" : d.niveau, envoi };
+}
+
+/** 05/12 : ce qu'on sait d'un numéro WhatsApp sans posteur (lecture seule). */
+interface NumeroWhatsApp {
+  poster: string | null;
+  candidat: CandidatJoin | null;
+  emails: string[];
+  /** Ses demandes des dernières 24 h, la plus récente d'abord. */
+  recentes: DemandeNumero[];
+  /** Ses demandes récentes pour le bot (« DÉJÀ RÉPONDU »). */
+  historique: { cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[];
+  /** Ses messages des dernières 24 h (pour la langue). */
+  textes: string[];
+}
+
+const CHAMPS_CANDIDAT = "id, prenom, pays, langue, decision, cree_at, profile_id, whatsapp_e164";
+
+/**
+ * 05/12 (Max) : un numéro sans posteur_contacts. Dans l'ordre : sa candidature Join (même numéro) reliée à un profil ;
+ * le posteur d'une de ses demandes des 30 derniers jours ; l'email cité dans ce message ou ses messages des 30 derniers
+ * jours (profils, puis candidatures), seulement si ce posteur n'a pas déjà un autre numéro WhatsApp. Sinon sa
+ * candidature (sans profil) s'il en a une. `emails` : ceux de ce message seulement.
+ */
+async function identifierNumero(db: Db, e164: string, wamid: string, texte: string): Promise<NumeroWhatsApp> {
+  const emails = extraireEmails(texte);
+  const vide: NumeroWhatsApp = { poster: null, candidat: null, emails, recentes: [], historique: [], textes: [] };
+  try {
+    const depuis30 = new Date(Date.now() - 30 * 86_400_000).toISOString();
+    const depuis24 = Date.now() - 86_400_000;
+    const [{ data: cand }, { data: recus }] = await Promise.all([
+      db.from("join_candidatures").select(CHAMPS_CANDIDAT).eq("whatsapp_e164", e164).not("test", "is", true)
+        .order("cree_at", { ascending: false }).limit(1).maybeSingle(),
+      db.from("whatsapp_recus").select("demande_id, texte, recu_at").eq("de", e164).neq("wamid", wamid).gte("recu_at", depuis30)
+        .order("recu_at", { ascending: false }).limit(60),
+    ]);
+    const lus = (recus ?? []) as { demande_id: string | null; texte: string | null; recu_at: string }[];
+    const ids = [...new Set(lus.map((x) => x.demande_id).filter((x): x is string => !!x))];
+    const { data: dems } = ids.length
+      ? await db.from("support_demandes").select("id, poster_id, niveau, statut, cree_at, categorie, texte, bot_reponse").in("id", ids)
+        .order("cree_at", { ascending: false })
+      : { data: [] };
+    const demandes = (dems ?? []) as { id: string; poster_id: string | null; niveau: string | null; statut: string | null; cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[];
+    const info: NumeroWhatsApp = {
+      ...vide,
+      recentes: demandes.filter((d) => new Date(d.cree_at).getTime() >= depuis24)
+        .map((d) => ({ id: d.id, niveau: d.niveau, statut: d.statut, cree_at: d.cree_at })),
+      historique: demandes.slice(0, 10).map((d) => ({ cree_at: d.cree_at, categorie: d.categorie, texte: d.texte ?? "", bot_reponse: d.bot_reponse })),
+      textes: lus.filter((x) => new Date(x.recu_at).getTime() >= depuis24).map((x) => x.texte ?? "").filter(Boolean).slice(0, 10),
+    };
+    let candidat = (cand as CandidatJoin | null) ?? null;
+    if (candidat?.profile_id) return { ...info, poster: candidat.profile_id };
+    const dejaRelie = demandes.find((d) => d.poster_id)?.poster_id ?? null;
+    if (dejaRelie) return { ...info, poster: dejaRelie };
+    // L'email cité dans ce message, puis ceux de ses messages des 30 derniers jours (rien n'est enregistré : on relit).
+    const aChercher = [...new Set([...emails, ...lus.flatMap((x) => extraireEmails(x.texte ?? ""))])].slice(0, 3);
+    for (const email of aChercher) {
+      const motif = motifExact(email);
+      for (const colonne of ["email", "email_perso"]) {
+        const { data: profs } = await db.from("profiles").select("id").ilike(colonne, motif).limit(2);
+        if (profs?.length === 1 && await numeroLibre(db, profs[0].id as string, e164)) return { ...info, poster: profs[0].id as string };
+      }
+      const { data: c } = await db.from("join_candidatures").select(CHAMPS_CANDIDAT).ilike("email", motif).not("test", "is", true)
+        .order("cree_at", { ascending: false }).limit(1).maybeSingle();
+      const parEmail = (c as CandidatJoin | null) ?? null;
+      if (!parEmail || (parEmail.whatsapp_e164 && parEmail.whatsapp_e164 !== e164)) continue;
+      if (parEmail.profile_id && await numeroLibre(db, parEmail.profile_id, e164)) return { ...info, poster: parEmail.profile_id };
+      if (!parEmail.profile_id && !candidat) candidat = parEmail;
+    }
+    return { ...info, candidat };
+  } catch (e) {
+    console.warn(`[support] numéro WhatsApp sans posteur : ${messageErreur(e)}`);
+    return vide;
+  }
+}
+
+/** Le posteur n'a pas déjà un autre numéro WhatsApp (sinon l'email cité ne suffit pas à le relier à ce numéro). */
+async function numeroLibre(db: Db, poster: string, e164: string): Promise<boolean> {
+  const { data } = await db.from("posteur_contacts").select("whatsapp_e164").eq("poster_id", poster).not("whatsapp_e164", "is", null).limit(5);
+  return !(data ?? []).some((c) => c.whatsapp_e164 && c.whatsapp_e164 !== e164);
+}
+
+/** 05/12 : le message entre dans le fil d'une demande déjà ouverte ; rien n'est envoyé. */
+async function rattacherWhatsApp(db: Db, o: { demande: string; texte: string; rouvrir: boolean }) {
+  const maintenant = new Date().toISOString();
+  const { error } = await db.from("support_messages").insert({ demande_id: o.demande, auteur: "posteur", auteur_id: null, texte: o.texte.slice(0, 4000) });
+  if (error) return { ok: false, error: `support_messages : ${error.message}` };
+  await db.from("support_demandes").update(o.rouvrir ? { posteur_at: maintenant, maj_at: maintenant } : { maj_at: maintenant }).eq("id", o.demande);
+  return { ok: true, id: o.demande, niveau: "rattache", envoi: "rien (déjà dans la demande)" };
+}
+
+/** 05/12 : numéro inconnu, email déjà demandé (ou cité mais introuvable) : « We're checking » une fois, la demande à Max. */
+async function onVerifieNumero(db: Db, o: { e164: string; wamid: string; texte: string; raison: string; emails: string[]; textes: string[]; langue: string | null }) {
+  const langue = detecterLangue([o.texte, ...o.textes].join("\n"), { prefere: o.langue }) ?? o.langue ?? "en";
+  const corps = signer(await traduire(TEXTE_ON_VERIFIE, langue), langue);
+  const w = await envoyerWhatsApp(db, { e164: o.e164, posterId: null, motif: "reponse_bot", cle: `bot:${o.wamid}`, texte: corps });
+  const envoi = w.ok ? "whatsapp" : `whatsapp : ${w.erreur ?? w.statut}`;
+  const { data: aj, error } = await db.rpc("support_ajouter", {
+    p: { poster_id: null, type: "question", categorie: "autre", texte: o.texte, source: "whatsapp", escalader: true, bot_decision: "max" },
+  });
+  if (error) return { ok: false, error: `support_ajouter : ${error.message}` };
+  const id = (aj as { id?: string } | null)?.id ?? null;
+  if (id) {
+    const raison = `${o.raison}${o.emails.length ? ` (${o.emails.join(", ")})` : ""}. À l'équipe de répondre : le bot ne redemande plus l'email.`;
+    await db.from("support_demandes").update({ niveau: "max", raison: `${raison} (WhatsApp ; réponse : ${envoi})`, langue }).eq("id", id);
+    await db.from("whatsapp_envois").update({ demande_id: id }).eq("cle", `bot:${o.wamid}`);
+    await alerterMax(db, id, { nom: o.e164, plateforme: "upwork", categorie: "autre", texte: o.texte, raison: "urgent", os: raison, action: null });
+  }
+  return { ok: true, id, niveau: "max", envoi };
 }
 
 // ---------------------------------------------------------------------------

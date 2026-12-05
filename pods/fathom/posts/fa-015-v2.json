@@ -8,18 +8,22 @@
  "titre": {
   "en": "10/10 Skills You Can Learn Based On Your ScreenTime",
   "de": "10/10 Skills, die du mit deiner Bildschirmzeit lernen kannst",
-  "pt-BR": "10/10 habilidades para aprender de acordo com seu tempo de tela"
+  "pt-BR": "10/10 habilidades para aprender de acordo com seu tempo de tela",
+  "es": "10/10 habilidades para aprender según tu tiempo de pantalla",
+  "es-419": "10/10 habilidades para aprender según tu tiempo de pantalla"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn Based On Your ScreenTime #screentime #skills #learnontiktok",
   "de": "10/10 Skills, die du mit deiner Bildschirmzeit lernen kannst #bildschirmzeit #skills #lernenmittiktok",
-  "pt-BR": "10/10 habilidades para aprender de acordo com seu tempo de tela #tempodetela #habilidades #aprendanotiktok"
+  "pt-BR": "10/10 habilidades para aprender de acordo com seu tempo de tela #tempodetela #habilidades #aprendanotiktok",
+  "es": "10/10 habilidades para aprender según tu tiempo de pantalla #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "10/10 habilidades para aprender según tu tiempo de pantalla #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7471146905687395114"
  },
- "notes": "remplace fa-015 (carte UnSwipe retirée). L'étape 1 « FIRST, CUT THE REELS » redevient une étape normale avec sa vraie vidéo YouTube native (xiya chang en anglais, EINFACH LEICHTER en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 3). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
+ "notes": "remplace fa-015 (carte UnSwipe retirée). L'étape 1 « FIRST, CUT THE REELS » redevient une étape normale avec sa vraie vidéo YouTube native (xiya chang en anglais, EINFACH LEICHTER en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 3). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -76,6 +80,42 @@
       }
      ]
     ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES PARA APRENDER",
+     "SEGÚN TU",
+     [
+      {
+       "t": "TIEMPO DE PANTALLA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES PARA APRENDER",
+     "SEGÚN TU",
+     [
+      {
+       "t": "TIEMPO DE PANTALLA",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -123,6 +163,36 @@
      "date": "há 6 meses",
      "duree": "12:02",
      "avatar": "https://yt3.ggpht.com/OTYFvyU919jH9jY4pdu5OJsqzEnxtCIie48q6M85JhHoVngTN4q6PoWWJ1F7ia73rqSOZUF5mw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "PRIMERO,",
+     "CORTA LOS REELS"
+    ],
+    "video": {
+     "id": "0veiG0Ht-qU",
+     "titre": "Eliminé las Redes Sociales 90 Días y Cambió mi Cerebro",
+     "chaine": "Sergio Begueria",
+     "vues": "360 K visualizaciones",
+     "date": "hace 2 meses",
+     "duree": "23:23",
+     "avatar": "https://yt3.ggpht.com/WcnVDyTGcckOkSI0_X1ZllXnqBAxjMXrvW-dHfnfC-625bfQv05V6xtKm59FSv4eTzN8vMZxAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "PRIMERO,",
+     "CORTA LOS REELS"
+    ],
+    "video": {
+     "id": "0veiG0Ht-qU",
+     "titre": "Eliminé las Redes Sociales 90 Días y Cambió mi Cerebro",
+     "chaine": "Sergio Begueria",
+     "vues": "360 k vistas",
+     "date": "hace 2 meses",
+     "duree": "23:23",
+     "avatar": "https://yt3.ggpht.com/WcnVDyTGcckOkSI0_X1ZllXnqBAxjMXrvW-dHfnfC-625bfQv05V6xtKm59FSv4eTzN8vMZxAw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -172,6 +242,36 @@
      "duree": "2:48",
      "avatar": "https://yt3.ggpht.com/r0kzB1Zg3SXUXnUolWQSRCbR0Y6QeI0RKnULEwZtzAhMktmHn3iccsLJ6PtGAZknts0AatVc8w=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "30 MIN AL DÍA:",
+     "MECANOGRAFÍA"
+    ],
+    "video": {
+     "id": "tz0MvAiej0A",
+     "titre": "Cómo Escribir SÚPER Rápido en el Teclado (116 Palabras Por Minuto)",
+     "chaine": "Miguel Meza",
+     "vues": "882 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "15:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4CBJT1nfJ5HAfnDsi3-DUKZF8q49kdSuKISt0yDYxbw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "30 MIN AL DÍA:",
+     "MECANOGRAFÍA"
+    ],
+    "video": {
+     "id": "tz0MvAiej0A",
+     "titre": "Cómo Escribir SÚPER Rápido en el Teclado (116 Palabras Por Minuto)",
+     "chaine": "Miguel Meza",
+     "vues": "882 k vistas",
+     "date": "hace 5 años",
+     "duree": "15:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4CBJT1nfJ5HAfnDsi3-DUKZF8q49kdSuKISt0yDYxbw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -213,6 +313,32 @@
      "texte": [
       "o que eu abro",
       "em vez de rolar o feed."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "5 MIN AL DÍA:",
+     "UN TEMA NUEVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "5 MIN AL DÍA:",
+     "UN TEMA NUEVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de scrollear."
      ]
     }
    }
@@ -263,6 +389,36 @@
      "duree": "12:24",
      "avatar": "https://yt3.ggpht.com/pkyiqtNoUeQSTHFXIAIk-IIZ4VTPp18Zc6NIZgE4FB3dku3uoGiCw7rcbjh5xKX8oxM_yCak=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "1 HORA AL DÍA:",
+     "UN IDIOMA NUEVO"
+    ],
+    "video": {
+     "id": "sQAArz4H6Bc",
+     "titre": "Cómo aprender un idioma por tu cuenta (la guía definitiva) 📖 🍵",
+     "chaine": "Marina Redondo",
+     "vues": "1 M de visualizaciones",
+     "date": "hace 5 años",
+     "duree": "12:26",
+     "avatar": "https://yt3.ggpht.com/eOlQvMcPtT9YkEhGRe6RfxEfJGCzFJJnmgceMzsvrdCKlAjT8c4XVcaSZEP2fZx1zG-TNH6ZTA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "1 HORA AL DÍA:",
+     "UN IDIOMA NUEVO"
+    ],
+    "video": {
+     "id": "sQAArz4H6Bc",
+     "titre": "Cómo aprender un idioma por tu cuenta (la guía definitiva) 📖 🍵",
+     "chaine": "Marina Redondo",
+     "vues": "1 M de vistas",
+     "date": "hace 5 años",
+     "duree": "12:26",
+     "avatar": "https://yt3.ggpht.com/eOlQvMcPtT9YkEhGRe6RfxEfJGCzFJJnmgceMzsvrdCKlAjT8c4XVcaSZEP2fZx1zG-TNH6ZTA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -310,6 +466,36 @@
      "date": "há 2 anos",
      "duree": "7:16",
      "avatar": "https://yt3.ggpht.com/G8BFeDJpuGWTUs1gO4HE67g6oroFJom_EtQDB__afj-yZQrtg3dnh3luNaUPz9vx0PM0pyIB=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "2 HORAS AL DÍA:",
+     "PROGRAMACIÓN"
+    ],
+    "video": {
+     "id": "VxrIZGQfxmE",
+     "titre": "Aprende a programar ahora! - curso de introducción a la programación desde CERO",
+     "chaine": "HolaMundo",
+     "vues": "2,6 M de visualizaciones",
+     "date": "hace 4 años",
+     "duree": "26:40",
+     "avatar": "https://yt3.ggpht.com/mNbmN9qWmMpQ-XN37IejdhwF5rn2-WD6fjRY8ZKcYUFer6F5Y-2vQTCDs3HpCHmOBtpeeWgu6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "2 HORAS AL DÍA:",
+     "PROGRAMACIÓN"
+    ],
+    "video": {
+     "id": "VxrIZGQfxmE",
+     "titre": "Aprende a programar ahora! - curso de introducción a la programación desde CERO",
+     "chaine": "HolaMundo",
+     "vues": "2.6 M de vistas",
+     "date": "hace 4 años",
+     "duree": "26:40",
+     "avatar": "https://yt3.ggpht.com/mNbmN9qWmMpQ-XN37IejdhwF5rn2-WD6fjRY8ZKcYUFer6F5Y-2vQTCDs3HpCHmOBtpeeWgu6g=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

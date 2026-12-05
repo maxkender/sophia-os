@@ -13,6 +13,10 @@ import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { type Aujourdhui, type LigneAujourdhui, type QualiteSemaine, texteAlertesUrgentes, texteQualite, texteResumeJour } from "../_shared/aujourdhui.ts";
 import { type CleSituation, estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "../_shared/support_situations.ts";
 import { contactWhatsApp, envoyerWhatsApp } from "../_shared/whatsapp_envoi.ts";
+import {
+  cequeVoitOS, type DonneesPaie, estPaieNonReglee, lireReglageGrokPaie, lireSolutions, nomCourt, promptSolutions, seuilGrok, semaineAttendue,
+  solutionsParDefaut, texteGrokPaie,
+} from "../_shared/grok_paie.ts";
 import { lundiEnClair, reponseDouble, TEXTE_REFUS_DOUBLE, texteAccordDouble, texteDemarrageDouble, texteOffreDouble } from "../_shared/doublement.ts";
 import {
   type CasRuul,
@@ -330,6 +334,11 @@ Deno.serve(async (request) => {
         if (acces.role !== "admin") return json({ ok: false, error: "forbidden" }, 403);
         if (!body.forcer && heureParis() !== 18) return json({ ok: true, ignore: "pas 18 h à Paris" });
         return json(await aujourdhuiResume(db, body.envoyer !== false));
+      case "grok_paie":
+        // 05/12 (Max, 0970) : demandes paiement pas réglées par le bot → #grok-paie (une fois par demande), cron */15.
+        // Derrière support_grok_paie (éteint par défaut) ; { simuler: true } : les textes seulement, rien n'est écrit ni posté.
+        if (!admin) return json({ ok: false, error: "forbidden" }, 403);
+        return json(await grokPaie(db, body.simuler === true));
       case "qualite_semaine":
         // 21/11 (Max, point 10) : le rapport qualité du lundi 9 h (Paris), semaine qui vient de finir.
         if (acces.role !== "admin") return json({ ok: false, error: "forbidden" }, 403);
@@ -3177,4 +3186,91 @@ async function qualiteSemaine(db: Db, lundi: string | null, envoyer: boolean) {
   if (!jeton) return { ok: false, error: "jeton Slack absent" };
   const r = await posterSlack(jeton, MAX_SLACK, texte);
   return r.ok ? { ok: true } : { ok: false, error: r.error ?? "Slack" };
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// 05/12 (Max, 0970) : l'escalade paie vers Grok (#grok-paie), derrière support_grok_paie (éteint par défaut)
+// ---------------------------------------------------------------------------------------------------------------
+
+const ESSAIS_GROK = 3;
+
+/** Le message #grok-paie d'une demande : posteur (prénom + initiale, id), semaine, montant, ce que l'OS voit, solutions. */
+async function texteGrokDemande(db: Db, d: Record<string, unknown>): Promise<string> {
+  const poster = (d.poster_id as string | null) ?? null;
+  const [{ data: p }, base, paie, { data: wa }] = await Promise.all([
+    poster ? db.from("profiles").select("prenom, nom, canal_paie, upwork_contract_id").eq("id", poster).maybeSingle() : Promise.resolve({ data: null }),
+    poster ? db.rpc("support_contexte", { p_poster: poster }) : Promise.resolve({ data: null, error: null }),
+    poster ? db.rpc("support_contexte_paie", { p_poster: poster }) : Promise.resolve({ data: null, error: null }),
+    db.from("whatsapp_max_problemes").select("code").eq("demande_id", d.id as string).order("cree_at", { ascending: false }).limit(1).maybeSingle(),
+  ]);
+  const donnees: DonneesPaie = {
+    canal_paie: (p?.canal_paie as string | null) ?? (d.plateforme as string | null) ?? null,
+    contrat_upwork: (p?.upwork_contract_id as string | null) ?? null,
+    contexte: { ...((paie.data ?? {}) as Record<string, unknown>), ...((base.data ?? {}) as Record<string, unknown>) },
+  };
+  const s = semaineAttendue(donnees);
+  const voit = cequeVoitOS(donnees);
+  const demande = String(d.resume ?? d.texte ?? "");
+  let solutions: string[] | null = null;
+  try {
+    solutions = lireSolutions(await generateTextFast(promptSolutions({ demande: String(d.texte ?? demande), semaine: s.semaine, montant: s.montant, voit, canal: donnees.canal_paie })));
+  } catch (erreur) {
+    console.warn(`[support] grok paie, solutions : ${messageErreur(erreur)}`);
+  }
+  return texteGrokPaie({
+    nom: nomCourt(p?.prenom as string | null, p?.nom as string | null), posteur: poster, demande: String(d.texte ?? demande),
+    code: (wa?.code as string | undefined) ?? null, canal: donnees.canal_paie, niveau: (d.niveau as string | null) ?? null,
+    semaine: s.semaine, montant: s.montant, payee: s.payee, voit, solutions: solutions ?? solutionsParDefaut(donnees, s), lien: `${OS_URL}/admin/auto/support`,
+  });
+}
+
+async function grokPaie(db: Db, simuler: boolean) {
+  const { data: rv } = await db.from("reglages").select("valeur").eq("cle", "support_grok_paie").maybeSingle();
+  const r = lireReglageGrokPaie(rv?.valeur);
+  if (!r.actif && !simuler) return { ok: true, ignore: "réglage support_grok_paie éteint" };
+  const { data, error } = await db.from("support_demandes")
+    .select("id, poster_id, categorie, risque, niveau, statut, texte, resume, plateforme")
+    .eq("statut", "ouvert").in("niveau", ["adrien", "max"]).is("doublon_de", null).gte("cree_at", seuilGrok(r))
+    .order("cree_at").limit(100);
+  if (error) throw new Error(`support_demandes : ${error.message}`);
+  const paie = ((data ?? []) as Record<string, unknown>[]).filter((d) => estPaieNonReglee(d as Parameters<typeof estPaieNonReglee>[0]));
+  if (!paie.length) return { ok: true, candidats: 0 };
+  const { data: deja } = await db.from("support_grok_paie").select("demande_id, statut, essais").in("demande_id", paie.map((d) => d.id as string));
+  const etat = new Map(((deja ?? []) as { demande_id: string; statut: string; essais: number }[]).map((x) => [x.demande_id, x]));
+  const aFaire = paie.filter((d) => {
+    const e = etat.get(d.id as string);
+    return !e || (e.statut === "erreur" && e.essais < ESSAIS_GROK);
+  }).slice(0, r.maxParPassage);
+  if (simuler) {
+    const textes: string[] = [];
+    for (const d of aFaire) textes.push(await texteGrokDemande(db, d));
+    return { ok: true, simulation: true, actif: r.actif, candidats: paie.length, textes };
+  }
+  const jeton = jetonSlackFaq();
+  if (!jeton) return { ok: false, error: "pas de jeton Slack" };
+  const bilan = { envoyes: 0, erreurs: [] as string[] };
+  for (const d of aFaire) {
+    const id = d.id as string;
+    // Pris d'abord (statut « envoi ») : deux passages ne postent jamais deux fois la même demande.
+    const e = etat.get(id);
+    const { data: pris } = e
+      ? await db.from("support_grok_paie").update({ statut: "envoi" }).eq("demande_id", id).eq("statut", "erreur").select("id")
+      : await db.from("support_grok_paie").upsert({ demande_id: id, poster_id: d.poster_id ?? null, statut: "envoi" }, { onConflict: "demande_id", ignoreDuplicates: true }).select("id");
+    if (!pris?.length) continue;
+    let texte = "";
+    let res: { ok: boolean; ts?: string; error?: string };
+    try {
+      texte = await texteGrokDemande(db, d);
+      res = await posterSlack(jeton, r.canal, texte);
+    } catch (erreur) {
+      res = { ok: false, error: messageErreur(erreur) };
+    }
+    await db.from("support_grok_paie").update({
+      statut: res.ok ? "envoye" : "erreur", canal: r.canal, slack_ts: res.ts ?? null, texte: texte || null, erreur: res.ok ? null : res.error ?? "?",
+      essais: (e?.essais ?? 0) + 1, envoye_at: res.ok ? new Date().toISOString() : null,
+    }).eq("demande_id", id);
+    if (res.ok) bilan.envoyes++;
+    else bilan.erreurs.push(`${id} : ${res.error}`);
+  }
+  return { ok: true, candidats: paie.length, ...bilan };
 }

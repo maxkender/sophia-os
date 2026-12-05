@@ -1,0 +1,527 @@
+{
+ "id": "mm-o109",
+ "titre": "Solo date ideas ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "solo date ideas, ranked #solodate #mentalmaxxing #tierlist #selflove",
+  "hu": "egyedüli randi ötletek, rangsorolva #egyedülirandi #mentalmaxxing #tierlist #önszeretet",
+  "fr": "idées de date solo, classées #datesolo #mentalmaxxing #tierlist #selflove",
+  "pt-BR": "ideias de date solo, ranqueadas #datesolo #mentalmaxxing #tierlist #amorproprio"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7691710452002327826/1",
+   "boite": [
+    210,
+    400,
+    660,
+    690
+   ]
+  },
+  "haut": {
+   "en": "solo date",
+   "hu": "egyedüli",
+   "fr": "idées de",
+   "pt-BR": "ideias de"
+  },
+  "gros": {
+   "en": "ideas",
+   "hu": "randi",
+   "fr": "date solo",
+   "pt-BR": "date solo"
+  },
+  "bas": {
+   "en": "ranked",
+   "hu": "ötletek (rangsor)",
+   "fr": "classées",
+   "pt-BR": "ranqueadas"
+  },
+  "edition": {
+   "en": "self-love edition",
+   "hu": "önszeretet kiadás",
+   "fr": "édition self-love",
+   "pt-BR": "edição amor-próprio"
+  },
+  "par_langue": {
+   "hu": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my solo date",
+  "hu": "értékeld a randim",
+  "fr": "note mon date solo",
+  "pt-BR": "avalia meu date solo"
+ },
+ "pied": {
+  "en": "where do you take yourself out?",
+  "hu": "hova viszed el magad?",
+  "fr": "tu t’emmènes où ?",
+  "pt-BR": "pra onde você se leva?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "perfect date",
+    "hu": "tökéletes randi",
+    "fr": "date parfait",
+    "pt-BR": "date perfeito"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "hu": "túrázás",
+      "fr": "randonnée",
+      "pt-BR": "trilha"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|in a café",
+      "hu": "olvasás|egy kávézóban",
+      "fr": "lire|dans un café",
+      "pt-BR": "ler num|café"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "road trip",
+      "hu": "road trip",
+      "fr": "road trip",
+      "pt-BR": "viagem|de carro"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "hu": "szuper",
+    "fr": "top",
+    "pt-BR": "ótimo"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "cinema",
+      "hu": "mozi",
+      "fr": "ciné",
+      "pt-BR": "cinema"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "record shop",
+      "hu": "lemezbolt",
+      "fr": "disquaire",
+      "pt-BR": "loja|de discos"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café hopping",
+      "hu": "kávézó-|túra",
+      "fr": "tournée|des cafés",
+      "pt-BR": "rolê|de cafés"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "hu": "főzés",
+      "fr": "cuisiner",
+      "pt-BR": "cozinhar"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "cute",
+    "hu": "cuki",
+    "fr": "mignon",
+    "pt-BR": "fofo"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "walking alone",
+      "hu": "egyedül sétálni",
+      "fr": "marcher seul",
+      "pt-BR": "andar sozinho"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet time",
+      "hu": "macskás|ölelgetés",
+      "fr": "câlins|au chat",
+      "pt-BR": "carinho|no gato"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "hu": "egy teljes album",
+      "fr": "un album entier",
+      "pt-BR": "um álbum inteiro"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "hu": "jóga",
+      "fr": "yoga",
+      "pt-BR": "yoga"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "hu": "meh",
+    "fr": "bof",
+    "pt-BR": "meh"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "hu": "online|vásárlás",
+      "fr": "shopping|en ligne",
+      "pt-BR": "compras|online"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "board games",
+      "hu": "társasjátékok",
+      "fr": "jeux de société",
+      "pt-BR": "jogos de|tabuleiro"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "fast food",
+      "hu": "gyorskaja",
+      "fr": "fast-food",
+      "pt-BR": "fast food"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sun outside",
+      "hu": "kint a napon",
+      "fr": "soleil dehors",
+      "pt-BR": "sol lá fora"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "lonely",
+    "hu": "magányos",
+    "fr": "triste",
+    "pt-BR": "solitário"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "hu": "gaming|egész nap",
+      "fr": "gaming|toute la journée",
+      "pt-BR": "games|o dia todo"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "hu": "youtube-|maraton",
+      "fr": "marathon|youtube",
+      "pt-BR": "maratona|de youtube"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "hu": "nasik",
+      "fr": "grignoter",
+      "pt-BR": "beliscar"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "hu": "sokáig alvás",
+      "fr": "grasse mat’",
+      "pt-BR": "dormir|até tarde"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "not a date",
+   "hu": "nem randi",
+   "fr": "pas un date",
+   "pt-BR": "não é date"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "hu": "doomscrolling",
+     "fr": "scroller sans fin",
+     "pt-BR": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "hu": "reels az ágyban",
+     "fr": "reels au lit",
+     "pt-BR": "reels na cama"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "hu": "fogadási appok",
+     "fr": "applis de paris",
+     "pt-BR": "apps de aposta"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "hu": "a te tipped|(kommenteld)",
+     "fr": "ton choix|(commente)",
+     "pt-BR": "sua opção|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 27/11 : full test, accroche « X ranked », thème sorties en solo. Langues en, hu, fr, pt-BR ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

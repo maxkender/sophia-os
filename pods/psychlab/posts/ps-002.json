@@ -1,0 +1,350 @@
+{
+ "id": "ps-002",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7562870516273483030",
+  "vues": 511600,
+  "publie_le": "2025-10-19",
+  "accroche": "Psychology cases you should explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology cases you should explore when you're bored",
+  "hu": "pszichológiai esetek, amiket felfedezhetsz, ha unatkozol",
+  "sr": "psihološki slučajevi koje treba da istražiš kad ti je dosadno",
+  "it": "casi di psicologia da scoprire quando ti annoi",
+  "ro": "cazuri de psihologie de explorat când te plictisești",
+  "pt-BR": "casos de psicologia para explorar quando bater o tédio",
+  "tr": "canın sıkıldığında keşfetmen gereken psikoloji vakaları"
+ },
+ "legendes": {
+  "en": "which case would you read about first?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik esetről olvasnál először?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "o kom slučaju bi prvo čitao/la?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale caso leggeresti per primo?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "despre ce caz ai citi primul?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "sobre qual caso você leria primeiro?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "ilk hangi vakayı okurdun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "CHIHIRO (sa musique du 19/10/2025)",
+  "url": "https://www.tiktok.com/music/CHIHIRO-7427521091959212805"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  }
+ },
+ "notes": "Full test : son 2e post le plus vu, « Psychology cases you should explore when you're bored » (511,6 k vues, 40,6 k enregistrements, 19/10/2025), une accroche jamais faite chez nous (ses posts « effets » portent tous celle de ps-001). Remake SANS IA. Ses points : ses quatre slides baroques du 6/10 (même format « sujets à explorer », images/source/7558113111946038551) au pixel près, son fond propre refait de ces quatre slides (npm run fond -- baroque, aucune lettre restante) ; l'étagère du 19/10 ne se nettoie pas proprement (ses trois textes se recouvrent : traînées de retouche visibles). Couverture : sa couverture du 19/10 ne se nettoie pas (son titre chevauche celui de sa seule autre couverture au même collage, et elle porte une enseigne de soda et une scène d'élèves) : on prend sa couverture du 13/10 (même style, son fond propre déjà fait pour ps-001, l'enseigne floutée). Ses cas : Phineas Gage et Henry Molaison gardés (ses textes, un peu resserrés) ; le cas Genie (une enfant maltraitée) remplacé par le cas Tan (Louis Leborgne, Broca, 1861 ; sans les années : les chiffres de Cormorant sont elzéviriens). La slide Sophia en 4e sur 5 (cta B : « Where I keep learning: »), son LOGO, la phrase vraie (leçons courtes écrites par des profs, un quiz après chaque leçon, dix minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology cases you should\nexplore when you’re bored"
+   },
+   "hu": {
+    "c": "pszichológiai esetek, amiket\nfelfedezhetsz, ha unatkozol"
+   },
+   "sr": {
+    "c": "psihološki slučajevi koje treba\nda istražiš kad ti je dosadno"
+   },
+   "it": {
+    "c": "casi di psicologia da\nscoprire quando ti annoi"
+   },
+   "ro": {
+    "c": "cazuri de psihologie de\nexplorat când te plictisești"
+   },
+   "pt-BR": {
+    "c": "casos de psicologia para\nexplorar quando bater o tédio"
+   },
+   "tr": {
+    "c": "canın sıkıldığında keşfetmen\ngereken psikoloji vakaları"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Case of Phineas Gage:",
+    "d": "Often called “the man who began neuroscience.” In a railway accident, an iron rod went through his skull, destroying much of his frontal lobe. He survived, but his personality changed."
+   },
+   "hu": {
+    "t": "Phineas Gage esete:",
+    "d": "Gyakran „az idegtudományt elindító emberként” emlegetik. Egy vasúti balesetben egy vasrúd fúródott át a koponyáján, és homloklebenye nagy részét elpusztította. Túlélte, de a személyisége megváltozott."
+   },
+   "sr": {
+    "t": "Slučaj Fineasa Gejdža:",
+    "d": "Često ga zovu „čovekom koji je pokrenuo neuronauku”. U nesreći na železnici gvozdena šipka mu je prošla kroz lobanju i uništila veliki deo čeonog režnja. Preživeo je, ali mu se ličnost promenila."
+   },
+   "it": {
+    "t": "Il caso di Phineas Gage:",
+    "d": "Spesso chiamato “l'uomo che ha dato inizio alle neuroscienze”. In un incidente ferroviario una sbarra di ferro gli attraversò il cranio, distruggendo gran parte del lobo frontale. Sopravvisse, ma la sua personalità cambiò."
+   },
+   "ro": {
+    "t": "Cazul Phineas Gage:",
+    "d": "Este numit adesea „omul care a pus bazele neuroștiinței”. Într-un accident feroviar, o bară de fier i-a străpuns craniul, distrugând o mare parte din lobul frontal. A supraviețuit, dar personalitatea i s-a schimbat."
+   },
+   "pt-BR": {
+    "t": "O caso de Phineas Gage:",
+    "d": "Muitas vezes chamado de “o homem que deu início à neurociência”. Em um acidente na ferrovia, uma barra de ferro atravessou seu crânio e destruiu boa parte do lobo frontal. Ele sobreviveu, mas sua personalidade mudou."
+   },
+   "tr": {
+    "t": "Phineas Gage Vakası:",
+    "d": "Sık sık “sinirbilimi başlatan adam” diye anılır. Bir demiryolu kazasında bir demir çubuk kafatasını delip geçti ve ön lobunun büyük kısmını tahrip etti. Hayatta kaldı ama kişiliği değişti."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Case of Tan:",
+    "d": "Louis Leborgne could say only one syllable: “tan.” After his death, Paul Broca found damage to part of his left frontal lobe, now called Broca's area, which is linked to speech."
+   },
+   "hu": {
+    "t": "Tan esete:",
+    "d": "Louis Leborgne csak egyetlen szótagot tudott kimondani: „tan”. Halála után Paul Broca sérülést talált a bal homloklebenye egy részén, amelyet ma Broca-területnek hívunk, és a beszédhez kötődik."
+   },
+   "sr": {
+    "t": "Slučaj Tan:",
+    "d": "Luj Leborn je mogao da izgovori samo jedan slog: „tan”. Posle njegove smrti, Pol Broka je pronašao oštećenje na delu njegovog levog čeonog režnja, koji se danas zove Brokin centar i povezan je sa govorom."
+   },
+   "it": {
+    "t": "Il caso Tan:",
+    "d": "Louis Leborgne riusciva a dire una sola sillaba: “tan”. Dopo la sua morte, Paul Broca trovò una lesione in una parte del suo lobo frontale sinistro, oggi chiamata area di Broca, legata al linguaggio."
+   },
+   "ro": {
+    "t": "Cazul Tan:",
+    "d": "Louis Leborgne putea rosti o singură silabă: „tan”. După moartea lui, Paul Broca a găsit o leziune într-o parte a lobului său frontal stâng, numită azi aria Broca, legată de vorbire."
+   },
+   "pt-BR": {
+    "t": "O caso Tan:",
+    "d": "Louis Leborgne só conseguia dizer uma sílaba: “tan”. Depois da morte dele, Paul Broca encontrou uma lesão em parte do seu lobo frontal esquerdo, hoje chamada de área de Broca, ligada à fala."
+   },
+   "tr": {
+    "t": "Tan Vakası:",
+    "d": "Louis Leborgne yalnızca tek bir hece söyleyebiliyordu: “tan”. Ölümünden sonra Paul Broca, sol ön lobunun bir bölümünde hasar buldu; bugün Broca alanı denen bu bölge konuşmayla ilişkilidir."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Where I keep learning:",
+    "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, literature, economics), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Ahol tovább tanulok:",
+    "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, irodalom, közgazdaságtan), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Gde nastavljam da učim:",
+    "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, književnost, ekonomija), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Dove continuo a imparare:",
+    "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, letteratura, economia), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Unde continui să învăț:",
+    "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, literatură, economie), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Onde eu continuo aprendendo:",
+    "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, literatura, economia), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Öğrenmeye devam ettiğim yer:",
+    "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, edebiyat, ekonomi) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Case of Henry Molaison:",
+    "d": "Henry Molaison (H.M.) lost the ability to form new memories after surgery removed parts of his hippocampus. His case transformed our understanding of memory."
+   },
+   "hu": {
+    "t": "Henry Molaison esete:",
+    "d": "Henry Molaison (H.M.) elvesztette az új emlékek kialakításának képességét, miután egy műtét során hippokampuszának egyes részeit eltávolították. Esete átformálta, amit az emlékezetről tudunk."
+   },
+   "sr": {
+    "t": "Slučaj Henrija Molejsona:",
+    "d": "Henri Molejson (H.M.) izgubio je sposobnost da stvara nova sećanja nakon operacije u kojoj su mu uklonjeni delovi hipokampusa. Njegov slučaj je promenio naše razumevanje pamćenja."
+   },
+   "it": {
+    "t": "Il caso di Henry Molaison:",
+    "d": "Henry Molaison (H.M.) perse la capacità di formare nuovi ricordi dopo un intervento che gli rimosse parti dell'ippocampo. Il suo caso ha trasformato ciò che sappiamo della memoria."
+   },
+   "ro": {
+    "t": "Cazul Henry Molaison:",
+    "d": "Henry Molaison (H.M.) și-a pierdut capacitatea de a forma amintiri noi după o operație care i-a îndepărtat părți din hipocamp. Cazul lui a schimbat felul în care înțelegem memoria."
+   },
+   "pt-BR": {
+    "t": "O caso de Henry Molaison:",
+    "d": "Henry Molaison (H.M.) perdeu a capacidade de formar novas memórias depois que uma cirurgia removeu partes do seu hipocampo. O caso dele transformou o que sabemos sobre a memória."
+   },
+   "tr": {
+    "t": "Henry Molaison Vakası:",
+    "d": "Henry Molaison (H.M.), bir ameliyatta hipokampusunun bazı bölümleri alındıktan sonra yeni anılar oluşturma yetisini kaybetti. Vakası, belleği anlama biçimimizi değiştirdi."
+   }
+  }
+ ]
+}

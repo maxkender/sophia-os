@@ -1,6 +1,21 @@
 import { dansFenetre, type Delais, instantLocal, lireMode, lundiParis, partiesLocales, rappelsEnPause } from "../_shared/relances.ts";
 import { type MalgreStop, relancesBloquees } from "../_shared/stop.ts";
 import { type EnvoiGarde, familleGarde, plusRecente, refusGarde } from "../_shared/garde_relances.ts";
+import {
+  calendrierDu,
+  CATEGORIE_V2,
+  type FaitsV2,
+  fuseauV2,
+  ligneEtape,
+  MODELE_V2,
+  type PostV2,
+  refusPrioriteSetup,
+  type ReglageV2,
+  texteV2,
+  variablesV2,
+  v2Actif,
+} from "../_shared/relances_v2.ts";
+import { compagnonsV2, contexteV2, gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { automationEnPause, noterBloquee, PAUSE } from "../_shared/pause.ts";
 import { passageDu } from "../_shared/frequences.ts";
 import { decouperEnLots, LOT_IDS, lireParLots } from "../_shared/lots.ts";
@@ -16,7 +31,6 @@ import {
   killEnCours,
   killEtape,
   lireDelaisAccueil,
-  nuitDuRouge,
   type RecrueAccueil,
 } from "../_shared/etapes.ts";
 import { lireModeAuto, messageAccueil, type ModeAuto } from "../_shared/accueil.ts";
@@ -35,7 +49,7 @@ import {
   trierFile,
   upworkAccorde,
 } from "../_shared/garde_fous.ts";
-import { type ChoixDebut, momentChoixAuto, momentReportLundi, texteDebutMardi } from "../_shared/debut_mardi.ts";
+import { type ChoixDebut, momentReportLundi, texteDebutMardi } from "../_shared/debut_mardi.ts";
 import {
   avecLigneStop,
   messageDeRetrait,
@@ -416,6 +430,10 @@ interface Bilan {
   releveTropVieux?: number;
   /** Prompt 25 MAJ : la recherche des @ proches à ce passage (1 compte au plus). */
   variantes?: { compte: string; essais: number; trouve: string | null } | null;
+  /** Interne (04/12) : le réglage relances_v2 (off par défaut : rien ne change). */
+  v2?: ReglageV2;
+  /** 04/12 : les relances v2 de ce passage (calendrier). */
+  relancesV2?: { mode: string; dues: number; envoyees: number; prevues: number; refusees: number; erreurs: number };
 }
 
 async function lireRecrues(supabase: Supabase): Promise<RecrueAccueil[]> {
@@ -646,6 +664,8 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
     aApprouver: 0, needsYou: 0, file: { envoyes: 0, perimes: 0, doublons: 0, upwork_bloque: 0 },
   };
   bilan.servis = await lireServis(supabase, maintenant);
+  // 04/12 : les relances v2 (réglage relances_v2, off par défaut : sur off, rien de ce qui suit ne change).
+  bilan.v2 = await lireRelancesV2(supabase);
   // Partie E : en pause (malade, absent), aucun message ; décisions finales : une demande d'arrêt aussi.
   bilan.pauses = await lirePauses(supabase, maintenant);
   await ajouterPreparees(supabase, bilan);
@@ -673,13 +693,15 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
         });
       }
     }
-    // Prompt 13 : pas prête dimanche 23 h 59 (Paris) → reportée à la cohorte suivante, même sur Off
-    // (aucun message ; jamais d'arrêt automatique).
+    // Tout fait : le rouge pas décidé de la cohorte s'efface, même sur Off (04/12 : plus de Start Tuesday ni de report
+    // le dimanche ; aucun message, jamais d'arrêt automatique).
     for (const x of await lireRecrues(supabase)) {
       if (x.deuxieme) continue;
-      await rougeDimanche(supabase, r, maintenant >= debutCohorte(x) ? { ...x, videos: null } : x, maintenant, bilan);
+      await rougeDimanche(supabase, r, maintenant >= debutCohorte(x) ? { ...x, videos: null } : x);
     }
     await reportsDuLundi(supabase, maintenant, bilan);
+    // 04/12 : le calendrier des relances v2 (réglage à part, relances_v2).
+    await calendrierV2(supabase, r, null, maintenant, bilan).catch((e) => bilan.erreurs.push(`relances v2 : ${messageErreur(e)}`));
     // Les messages validés à la main (Thursday, To approve) partent quand même, peu à peu.
     await envoyerFile(supabase, r, null, maintenant, bilan);
     await prevenirHms(supabase, maintenant).catch((e) => bilan.erreurs.push(`HM : ${messageErreur(e)}`));
@@ -779,7 +801,7 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
     // 0444 : @ introuvable après Start warmup : « we can't find your TikTok account », jamais « create ».
     if (releveOk) await handleDuJour(supabase, r, x, maintenant, bilan);
     // Le 2e compte d'un Double ne reporte jamais la cohorte du posteur.
-    if (!x.deuxieme) await rougeDimanche(supabase, r, x, maintenant, bilan);
+    if (!x.deuxieme) await rougeDimanche(supabase, r, x);
   }
   // 1/11 : lundi 23:59 : les « Start Tuesday » sans Start warmup avant midi passent au lundi suivant.
   await reportsDuLundi(supabase, maintenant, bilan);
@@ -808,6 +830,9 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
     if (errInactifs) bilan.erreurs.push(`inactifs : ${errInactifs.message}`);
   }
 
+  // 04/12 : le calendrier des relances v2 (dimanche soir, lundi matin, lundi soir, rappel du jour), chaque passage :
+  // avant la file, pour que le rendez-vous du calendrier passe devant une relance d'installation du même jour.
+  await calendrierV2(supabase, r, recrues, maintenant, bilan).catch((e) => bilan.erreurs.push(`relances v2 : ${messageErreur(e)}`));
   // Prompt 25 : ce qui est validé (On, To approve, Thursday) part, peu à peu.
   await envoyerFile(supabase, r, recrues, maintenant, bilan);
   await controleApresCoup(supabase, r, bilan).catch((e) => bilan.erreurs.push(`contrôle après coup : ${messageErreur(e)}`));
@@ -817,7 +842,7 @@ async function verifier(supabase: Supabase, maintenant: Date): Promise<Bilan & {
 
 /** Le bilan rendu, sans les champs internes. */
 function nettoyer(bilan: Bilan): Bilan {
-  const { prevuesConnues: _p, valides: _v, servis: _s, onDepuis: _o, relancesFaites: _r, relanceEnFile: _f, pauses: _z, preparees: _q, upworkPlein: _u, relancesUpwork: _w, contratsTest: _t, handles: _h, textesHandle: _x, slackSansReaction: _ss, historique: _hi, choixDebut: _cd, frais: _fr, ...reste } = bilan;
+  const { prevuesConnues: _p, valides: _v, servis: _s, onDepuis: _o, relancesFaites: _r, relanceEnFile: _f, pauses: _z, preparees: _q, upworkPlein: _u, relancesUpwork: _w, contratsTest: _t, handles: _h, textesHandle: _x, slackSansReaction: _ss, historique: _hi, choixDebut: _cd, frais: _fr, v2: _v2, ...reste } = bilan;
   return reste;
 }
 
@@ -1199,6 +1224,9 @@ async function relanceDuJour(
   // 2/12 (0913) : posteur qui ne doit plus être relancé, une relance d'installation dans les 48 h, la bienvenue de
   // moins de 48 h, 3 relances sans réaction : rien n'est préparé (revérifié aussi à l'envoi).
   if (await gardeSetup(supabase, x, maintenant, r.mode === "on")) return;
+  // 04/12 (relances v2 sur on) : le calendrier passe d'abord (dimanche avant le démarrage, lundi du démarrage), puis la
+  // règle commune à toutes les familles (une relance par jour tous canaux, heures locales, 3 sans réaction).
+  if (bilan.v2 && v2Actif(bilan.v2) && await refusSetupV2(supabase, x, maintenant, bilan)) return;
   // 10/11 (Upwork saturé) : pas relié à Slack : l'email d'abord (via le site) ; Upwork seulement en dernier recours.
   if (choisie.choix.canal === "upwork" && choisie.texte && await relanceEmailRuul(supabase, r, x, plan, jour, choisie.texte, bilan)) {
     bilan.relancesFaites?.add(`${x.poster_id}|${jour}`);
@@ -1659,6 +1687,28 @@ async function envoyerFile(supabase: Supabase, r: Reglages, recrues: RecrueAccue
         continue;
       }
     }
+    // 04/12 (relances v2 sur on) : plus de nudge du jeudi ; le message du lundi et le rappel du lundi soir partent du
+    // calendrier v2 ; une relance d'installation suit la règle commune (une par jour tous canaux, heures locales,
+    // 3 sans réaction). Hors des heures du posteur, elle attend.
+    if (bilan.v2 && v2Actif(bilan.v2)) {
+      if (l.type === "jeudi" || l.type === "lundi" || l.type === "lundi_soir") {
+        await marquer(l, "ecarte", l.type === "jeudi" ? "relances v2 : plus de nudge du jeudi" : "relances v2 : remplacé par le calendrier");
+        bilan.file.perimes++;
+        sortir();
+        continue;
+      }
+      if (l.type === "relance" || l.type === "handle" || l.type === "handle_upwork") {
+        const refus = await gardeGlobaleV2(supabase, { posterId: l.poster_id, categorie: "relance", maintenant, reglage: bilan.v2, signaler: true });
+        if (refus) {
+          if (!refus.startsWith("hors des heures")) {
+            await marquer(l, "ecarte", `relances v2 : ${refus}`);
+            bilan.file.perimes++;
+          }
+          sortir();
+          continue;
+        }
+      }
+    }
     // 2/12 : un message de démarrage (lundi, lundi 20 h) attendu dans la file : jamais avant le début du posteur
     // (cohorte dans le futur, reporté, Start Tuesday), relu en base au moment de l'envoi.
     if (l.type === "lundi_soir" || l.type === "lundi") {
@@ -1909,6 +1959,13 @@ async function envoyerFile(supabase: Supabase, r: Reglages, recrues: RecrueAccue
       aujourdhui.set(l.poster_id, f);
     }
     if (l.type === "accueil") await noterAccueil(supabase, l, partis.length > 0, erreurs.join(" · "));
+    // 04/12 (relances v2 sur on) : la même relance d'installation sur WhatsApp et par email, en plus de Slack / Upwork.
+    if (partis.length && l.type === "relance" && bilan.v2 && v2Actif(bilan.v2)) {
+      await doublerRelanceV2(supabase, bilan.v2, ligne.id as string, {
+        poster_id: l.poster_id, prenom: p?.prenom ?? null, periode: l.periode, texte: l.texte,
+        element: (l.donnees?.element as string | undefined) ?? null,
+      }, partis);
+    }
     if (partis.length) {
       for (const k of clesPersonne(personne, l.type, l.periode)) bilan.servis?.add(k);
       bilan.file.envoyes++;
@@ -1954,48 +2011,31 @@ async function upworkPossible(supabase: Supabase, contratId: string): Promise<bo
 }
 
 /**
- * Dimanche minuit (heure du pays), une étape pas faite : rouge, pas de posts
- * lundi. Tout fait : le rouge pas encore décidé de cette cohorte s'efface.
+ * Tout fait : le rouge pas encore décidé de cette cohorte s'efface.
+ *
+ * 04/12 (Max) : plus de « Start Tuesday » (ni à dimanche 22:45, ni à minuit) :
+ * tout le monde de la cohorte commence lundi. Pas prête dimanche : rien ici ;
+ * le 1er post lui dit ce qui manque (follows, 5 minutes de warm-up), et
+ * connectée lundi sans compte TikTok installé, elle passe au lundi suivant par
+ * le chemin Postpone (debut_lundi_sans_tiktok, 0950). Les Start Tuesday déjà
+ * notés suivent leur cours (report de lundi 23:59, reportsDuLundi).
  */
-async function rougeDimanche(supabase: Supabase, r: Reglages, x: RecrueAccueil, maintenant: Date, bilan: Bilan) {
-  // Parcours Ruul (points 5 et 8) : pas de « Start Tuesday » pour un posteur Ruul ; pas prêt, il passe au lundi suivant (moteur ruul).
+async function rougeDimanche(supabase: Supabase, r: Reglages, x: RecrueAccueil) {
+  // Parcours Ruul (points 5 et 8) : pas prêt, il passe au lundi suivant (moteur ruul).
   if (x.ruul && (x.canal_paie === "mellow" || await parcoursRuulActif(supabase))) return;
-  const etape = etapeRouge(x, r.etapes);
-  // 1/11 : pas prête dimanche 22:45 (Paris), aucun choix : « Start Tuesday » (avant l'assignation de lundi, 23:00).
-  if (etape !== null && momentChoixAuto(maintenant, x.cohorte_lundi)) {
-    bilan.choixDebut ??= await lireChoixDebut(supabase);
-    if (!bilan.choixDebut.has(`${x.poster_id}|${x.cohorte_lundi}`)) {
-      const res = await choisirDebut(supabase, r, x, "mardi", "auto_dimanche", null);
-      if (res.erreur) bilan.erreurs.push(`start tuesday ${x.poster_id} : ${res.erreur}`);
-      else bilan.choixDebut.set(`${x.poster_id}|${x.cohorte_lundi}`, "mardi");
-    }
-    return;
-  }
-  if (etape === null) {
-    await supabase.from("recrues_rouges").delete()
-      .eq("poster_id", x.poster_id)
-      .eq("periode", x.cohorte_lundi)
-      .is("decision", null)
-      .in("etape", ["acces", "tiktok", "warmup"]);
-    return;
-  }
-  if (!nuitDuRouge(x, maintenant)) return;
-  // 1/11 : le report automatique de dimanche minuit devient « Start Tuesday » (s'il n'y a aucun choix :
-  // le passage de 22:45 a été manqué). Keep, Start Tuesday ou Postpone déjà choisis : rien.
-  bilan.choixDebut ??= await lireChoixDebut(supabase);
-  if (bilan.choixDebut.has(`${x.poster_id}|${x.cohorte_lundi}`)) return;
-  const res = await choisirDebut(supabase, r, x, "mardi", "auto_dimanche", null);
-  if (res.erreur) bilan.erreurs.push(`start tuesday ${x.poster_id} : ${res.erreur}`);
-  else {
-    bilan.choixDebut.set(`${x.poster_id}|${x.cohorte_lundi}`, "mardi");
-    bilan.rouges++;
-  }
+  if (etapeRouge(x, r.etapes) !== null) return;
+  await supabase.from("recrues_rouges").delete()
+    .eq("poster_id", x.poster_id)
+    .eq("periode", x.cohorte_lundi)
+    .is("decision", null)
+    .in("etape", ["acces", "tiktok", "warmup"]);
 }
 
 /** 1/11 : le choix de l'admin pour une recrue de la cohorte (Sunday: warm-up). */
 async function choisirDebutAdmin(supabase: Supabase, posterId: string, lundi: string, choix: string, par: string | null) {
-  if (!posterId || !/^\d{4}-\d{2}-\d{2}$/.test(lundi) || !["keep", "mardi", "reporter"].includes(choix)) {
-    return { ok: false, error: "poster_id, lundi et choix (keep, mardi, reporter) requis" };
+  if (!posterId || !/^\d{4}-\d{2}-\d{2}$/.test(lundi) || !["keep", "reporter"].includes(choix)) {
+    // 04/12 (Max) : plus de Start Tuesday (« mardi ») : tout le monde commence lundi.
+    return { ok: false, error: "poster_id, lundi et choix (keep, reporter) requis ; Start Tuesday n'existe plus" };
   }
   const r = await reglages(supabase);
   const x = (await lireRecrues(supabase)).find((y) => y.poster_id === posterId && !y.deuxieme);
@@ -2300,6 +2340,8 @@ async function envoyerUpwork(
  */
 async function semaine(supabase: Supabase, r: Reglages, recrues: RecrueAccueil[], maintenant: Date, bilan: Bilan) {
   if (bilan.rappelsEnPause || r.lundi === "off") return;
+  // 04/12 : relances v2 sur on : « you start today » part du calendrier v2 (heure du pays, avec le lien du 1er post).
+  if (bilan.v2 && v2Actif(bilan.v2)) return;
   if (bilan.automationPause) {
     await noterBloquee(supabase, { fonction: "recrues-check", action: "semaine" });
     return;
@@ -2721,6 +2763,9 @@ async function repondreUpwork(supabase: Supabase, posterId: string, texte: strin
  */
 async function lundiSoir(supabase: Supabase, r: Reglages, maintenant: Date, bilan: Bilan) {
   if (r.lundiSoir === "off" || bilan.rappelsEnPause) return;
+  // 04/12 : relances v2 sur on : le rappel du premier soir part du calendrier v2 (21 h chez le posteur, Upwork, Ruul
+  // et Mellow, sur tous les canaux).
+  if (bilan.v2 && v2Actif(bilan.v2)) return;
   if (bilan.automationPause) {
     await noterBloquee(supabase, { fonction: "recrues-check", action: "lundi_soir" });
     return;
@@ -3374,5 +3419,207 @@ async function relanceEmailRuul(
   }
   const erreur = await emailRelanceRuul(contact, (p.ruul_jeton as string | null) ?? null, lien.texte, String(plan.element));
   await noterEnvoi(supabase, n.id as string, { partis: erreur ? [] : ["email"], erreurs: erreur ? [erreur] : [] }, `relance email ${x.poster_id}`, bilan);
+  // 04/12 (relances v2 sur on) : la même relance sur WhatsApp (l'email est déjà parti : pas de second email).
+  if (!erreur && bilan.v2 && v2Actif(bilan.v2)) {
+    await doublerRelanceV2(supabase, bilan.v2, n.id as string, {
+      poster_id: x.poster_id, prenom: x.prenom, periode: jour, texte: lien.texte, element: plan.element,
+    }, ["email"]);
+  }
   return true;
+}
+
+// ---------------------------------------------------------------------------
+// 04/12 (Max, « relances cohérentes ») : les relances v2, derrière le réglage relances_v2 (off par défaut)
+// ---------------------------------------------------------------------------
+
+/**
+ * Une relance d'installation qui voudrait partir, relances v2 sur on : la raison du refus, ou null.
+ *   - le calendrier passe d'abord : pas de relance d'installation le dimanche avant le démarrage (l'annonce du soir
+ *     dit ce qui manque) ni le lundi du démarrage ;
+ *   - la règle commune : une relance par jour tous canaux, heures du posteur, plus rien après 3 sans réaction.
+ */
+async function refusSetupV2(supabase: Supabase, x: RecrueAccueil, maintenant: Date, bilan: Bilan): Promise<string | null> {
+  const v2 = bilan.v2!;
+  const ctx = await contexteV2(supabase, x.poster_id).catch(() => null);
+  const choix = x.cohorte_lundi ? bilan.choixDebut?.get(`${x.poster_id}|${x.cohorte_lundi}`) ?? null : null;
+  const priorite = refusPrioriteSetup(
+    { cohorte_lundi: x.cohorte_lundi, choix_debut: choix, rouge: false, fuseau: ctx?.fuseau ?? x.fuseau }, maintenant,
+  );
+  if (priorite) return priorite;
+  return await gardeGlobaleV2(supabase, {
+    posterId: x.poster_id, categorie: "relance", maintenant, reglage: v2, signaler: true, ...(ctx ? { contexte: ctx } : {}),
+  });
+}
+
+/**
+ * Une relance d'installation partie (Slack, Upwork ou email) : la même sur WhatsApp (modèle next_step_reminder, avec
+ * l'étape) et par email (le texte de la relance, traduit), sauf sur les canaux déjà utilisés. Les canaux en plus sont
+ * ajoutés sur la ligne du message (nudges.canaux).
+ */
+async function doublerRelanceV2(
+  supabase: Supabase,
+  v2: ReglageV2,
+  nudgeId: string,
+  l: { poster_id: string; prenom: string | null; periode: string; texte: string | null; element: string | null },
+  deja: readonly string[],
+) {
+  if (!l.texte?.trim()) return;
+  const c = await compagnonsV2(supabase, {
+    posterId: l.poster_id, prenom: l.prenom, type: "relance", periode: l.periode,
+    objet: "Your next step to start posting", corps: l.texte,
+    modele: MODELE_V2.setup, variables: variablesV2(l.prenom, ligneEtape(l.element)), dejaCanaux: deja, reglage: v2,
+  }).catch((e) => ({ partis: [] as string[], erreurs: [messageErreur(e)] }));
+  await supabase.from("nudges").update({
+    canaux: [...deja, ...c.partis], ...(c.erreurs.length ? { erreur_canal: c.erreurs.join(" · ").slice(0, 900) } : {}),
+  }).eq("id", nudgeId);
+}
+
+/** Une ligne de relances_v2_posteurs (0953). */
+interface PosteurV2 {
+  poster_id: string;
+  prenom: string | null;
+  pays: string | null;
+  canal_paie: string;
+  slack_user_id: string | null;
+  contrat_id: string | null;
+  cohorte_lundi: string | null;
+  choix_debut: string | null;
+  rouge: boolean;
+  posts: PostV2[] | null;
+}
+
+/** Les posteurs du calendrier v2 (par pages de 500, poster_id croissant). */
+async function lirePosteursV2(supabase: Supabase, jour: string): Promise<PosteurV2[]> {
+  const tous: PosteurV2[] = [];
+  let apres: string | null = null;
+  for (let page = 0; page < 40; page++) {
+    const { data, error } = await supabase.rpc("relances_v2_posteurs", { p_jour: jour, p_apres: apres, p_limite: 500 }).limit(999);
+    if (error) throw new Error(`relances_v2_posteurs : ${error.message}`);
+    const lot = (data ?? []) as PosteurV2[];
+    tous.push(...lot);
+    if (lot.length < 500) break;
+    apres = lot[lot.length - 1].poster_id;
+  }
+  return tous;
+}
+
+/**
+ * Le calendrier des relances v2 (chaque passage, toutes les 15 min), réglage relances_v2 :
+ *   off  : rien (le reste de recrues-check est inchangé) ;
+ *   test : ce qui partirait est noté dans relances_prevues (« ✉ prévu », raison simulation), rien ne part ;
+ *   on   : la ligne nudges d'abord (index unique : une seule fois par type et par jour du posteur), puis le canal
+ *          habituel (Slack si relié, sinon Upwork pour un posteur payé sur Upwork), puis WhatsApp et email.
+ * Garde-fous : pause générale, rappels en pause, posteur en pause, relances_bloquees, règle commune.
+ */
+async function calendrierV2(supabase: Supabase, r: Reglages, recrues: RecrueAccueil[] | null, maintenant: Date, bilan: Bilan) {
+  const v2 = bilan.v2;
+  if (!v2 || v2.mode === "off" || bilan.rappelsEnPause) return;
+  if (bilan.automationPause) {
+    if (v2Actif(v2)) await noterBloquee(supabase, { fonction: "recrues-check", action: "relances_v2" });
+    return;
+  }
+  const s = (bilan.relancesV2 = { mode: v2.mode, dues: 0, envoyees: 0, prevues: 0, refusees: 0, erreurs: 0 });
+  const jourParis = partiesLocales(maintenant, "Europe/Paris").date;
+  const posteurs = await lirePosteursV2(supabase, jourParis);
+  if (!posteurs.length) return;
+  // Ce qui est déjà parti (on) ou déjà noté (test, refus) : pas relu à chaque passage.
+  const deja = new Set<string>();
+  const depuis = ajouterJoursIso(jourParis, -2);
+  const typesV2 = ["v2_veille", "v2_jour_j", "v2_soir_lundi", "v2_quotidien"];
+  for (const table of ["nudges", "relances_prevues"] as const) {
+    // Par pages de 999 (garde de lecture de _shared/supabase.ts).
+    for (let debut = 0; debut < 50 * 999; debut += 999) {
+      const { data, error } = await supabase.from(table).select("poster_id, type, periode")
+        .in("type", typesV2).gte("periode", depuis)
+        .order("poster_id").order("type").order("periode").range(debut, debut + 998);
+      if (error) throw new Error(`${table} v2 : ${error.message}`);
+      for (const x of data ?? []) deja.add(`${x.poster_id}|${x.type}|${x.periode}`);
+      if ((data ?? []).length < 999) break;
+    }
+  }
+  const recrueDe = new Map((recrues ?? []).filter((x) => !x.deuxieme).map((x) => [x.poster_id, x]));
+
+  for (const p of posteurs) {
+    if (bilan.pauses?.has(p.poster_id)) continue;
+    const f: FaitsV2 = {
+      poster_id: p.poster_id, prenom: p.prenom, fuseau: fuseauV2(p.pays), cohorte_lundi: p.cohorte_lundi,
+      choix_debut: p.choix_debut, rouge: p.rouge, posts: p.posts ?? [],
+    };
+    const cand = calendrierDu(f, maintenant, v2);
+    if (!cand) continue;
+    const type = `v2_${cand.type}`;
+    const k = `${p.poster_id}|${type}|${cand.periode}`;
+    if (deja.has(k)) continue;
+    s.dues++;
+    const cle = { poster_id: p.poster_id, type, periode: cand.periode };
+    // Ce qui manque encore (dimanche soir) : l'état de l'accueil de la recrue, s'il est connu.
+    const x = recrueDe.get(p.poster_id);
+    const manque = cand.type === "veille" && x
+      ? ceQuiManqueRecrue(etatsAccueil(x, r.etapes), { url: OS_URL, handle: x.handle, warmupClique: Boolean(x.warmup_started_at), tiktokExiste: x.tiktok_existe })
+      : null;
+    const t = texteV2(cand.type, { prenom: p.prenom, post_id: cand.post_id, manque, restants: cand.restants });
+    const canal: "slack" | "upwork" | null = p.slack_user_id ? "slack" : p.canal_paie === "upwork" && p.contrat_id ? "upwork" : null;
+    const donnees = {
+      v2: cand.type, fuseau: f.fuseau, pays: p.pays, canal_paie: p.canal_paie, post_id: cand.post_id, restants: cand.restants,
+      cohorte: p.cohorte_lundi, manque,
+    };
+    const ctx = await contexteV2(supabase, p.poster_id).catch(() => null);
+    const refus = await gardeGlobaleV2(supabase, {
+      posterId: p.poster_id, categorie: CATEGORIE_V2[cand.type], maintenant, reglage: v2, signaler: v2Actif(v2),
+      ...(ctx ? { contexte: { ...ctx, fuseau: f.fuseau } } : {}),
+    });
+    if (refus) {
+      s.refusees++;
+      // Hors des heures : il sera revu au prochain passage ; un autre refus est noté une fois.
+      if (!refus.startsWith("hors des heures")) {
+        deja.add(k);
+        await supabase.from("relances_prevues").upsert({
+          ...cle, statut: "bloque", canal: canal ?? "email", texte: t.corps, raison: `relances v2 : ${refus}`, donnees, maj_at: new Date().toISOString(),
+        });
+      }
+      continue;
+    }
+    deja.add(k);
+    const canaux = [canal, v2.canaux.whatsapp ? "whatsapp" : null, v2.canaux.email ? "email" : null].filter(Boolean).join(" + ");
+    if (v2.mode === "test") {
+      await supabase.from("relances_prevues").upsert({
+        ...cle, statut: "prevu", canal: canaux, texte: t.corps, raison: "simulation", donnees, maj_at: new Date().toISOString(),
+      });
+      s.prevues++;
+      bilan.prevus++;
+      continue;
+    }
+    const { data: ligne, error: errIns } = await supabase.from("nudges").insert({
+      ...cle, compte_id: null, cible: "recrues-check", canal: canal ?? "os", texte: t.corps, donnees,
+      raison: `relances v2 (${cand.type}) : ${cand.periode}, heure du posteur (${f.fuseau})`,
+    }).select("id").single();
+    if (errIns) {
+      if (errIns.code !== "23505") {
+        s.erreurs++;
+        bilan.erreurs.push(`relances v2 ${p.poster_id} : ${errIns.message}`);
+      }
+      continue;
+    }
+    const partis: string[] = [];
+    const erreurs: string[] = [];
+    if (canal === "slack") {
+      const e = await envoyerSlack(supabase, p.poster_id, t.corps);
+      if (e) erreurs.push(`slack : ${e}`);
+      else partis.push("slack");
+    } else if (canal === "upwork") {
+      const u = await envoyerUpwork(p.contrat_id!, t.corps, { prioritaire: false });
+      if (u.budget || u.reporter) erreurs.push("upwork : plein aujourd'hui (WhatsApp et email partent quand même)");
+      else if (u.erreur) erreurs.push(u.erreur);
+      else partis.push("upwork");
+    }
+    const c = await compagnonsV2(supabase, {
+      posterId: p.poster_id, prenom: p.prenom, type, periode: cand.periode, objet: t.objet, corps: t.corps, lien: t.lien,
+      modele: MODELE_V2[cand.type], variables: variablesV2(p.prenom, t.ligne), dejaCanaux: partis, reglage: v2,
+    });
+    partis.push(...c.partis);
+    erreurs.push(...c.erreurs);
+    await noterEnvoi(supabase, ligne.id as string, { partis, erreurs }, `relances v2 ${cand.type} ${p.poster_id}`, bilan);
+    if (partis.length) s.envoyees++;
+    else s.erreurs++;
+  }
 }

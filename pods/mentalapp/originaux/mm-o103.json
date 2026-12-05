@@ -1,0 +1,815 @@
+{
+ "id": "mm-o103",
+ "titre": "Study break ideas ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "study break ideas, ranked by how fresh you come back #studytips #mentalmaxxing #tierlist #study",
+  "fr": "idées de pauses de révision, classées #revisions #mentalmaxxing #tierlist #etudes",
+  "hu": "tanulási szünetek, rangsorolva #tanulás #mentalmaxxing #tierlist #vizsga",
+  "pl": "przerwy w nauce w rankingu #nauka #mentalmaxxing #tierlist #sesja",
+  "de": "lernpausen-ideen, gerankt danach, wie frisch du zurückkommst #lerntipps #mentalmaxxing #tierlist #lernen",
+  "es": "ideas para tus descansos de estudio, según lo fresco que vuelves #tipsdeestudio #mentalmaxxing #tierlist #estudiar",
+  "it": "idee per le pause studio, in base a quanto torni fresco #consiglistudio #mentalmaxxing #tierlist #studio",
+  "pt-BR": "ideias de pausa nos estudos, ranqueadas por como você volta #dicasdeestudo #mentalmaxxing #tierlist #estudos",
+  "ro": "idei de pauze de la învățat, clasate după cât de fresh te întorci #invatat #mentalmaxxing #tierlist #studiu",
+  "tr": "ders arası fikirleri, ne kadar zinde döndüğüne göre sıraladım #dersçalışma #mentalmaxxing #tierlist #motivasyon"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/6",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "study break",
+   "fr": "idées de",
+   "hu": "tanulási",
+   "pl": "przerwy",
+   "de": "lernpausen",
+   "es": "tier list:",
+   "it": "idee per le",
+   "pt-BR": "tier list:",
+   "ro": "tier list:",
+   "tr": "ders arası"
+  },
+  "gros": {
+   "en": "ideas",
+   "fr": "pauses",
+   "hu": "szünetek",
+   "pl": "w nauce",
+   "de": "ideen",
+   "es": "descansos",
+   "it": "pause",
+   "pt-BR": "pausas",
+   "ro": "pauze",
+   "tr": "fikirleri"
+  },
+  "bas": {
+   "en": "ranked",
+   "fr": "de révision",
+   "hu": "rangsorolva",
+   "pl": "ranking",
+   "de": "im ranking",
+   "es": "de estudio",
+   "it": "studio: classifica",
+   "pt-BR": "de estudo",
+   "ro": "de la învățat",
+   "tr": "sıralandı"
+  },
+  "edition": {
+   "en": "exam season edition",
+   "fr": "édition partiels",
+   "hu": "vizsgaidőszak",
+   "pl": "edycja sesja",
+   "de": "klausurenphase edition",
+   "es": "edición exámenes",
+   "it": "edizione sessione esami",
+   "pt-BR": "edição semana de provas",
+   "ro": "ediția sesiune",
+   "tr": "sınav dönemi baskısı"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7695071104116870407/1",
+     "boite": [
+      260,
+      320,
+      560,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7697820355800370448/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7691308606603447559/1",
+     "boite": [
+      250,
+      300,
+      630,
+      516
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my breaks",
+  "fr": "note mes pauses",
+  "hu": "értékeld a szüneteim",
+  "pl": "oceń moje przerwy",
+  "de": "bewerte meine pausen",
+  "es": "califica mis descansos",
+  "it": "vota le mie pause",
+  "pt-BR": "avalia minhas pausas",
+  "ro": "notează-mi pauzele",
+  "tr": "molalarımı puanla"
+ },
+ "pied": {
+  "en": "what do you do on study breaks?",
+  "fr": "tu fais quoi pendant tes pauses ?",
+  "hu": "mit csinálsz a szünetekben?",
+  "pl": "co robisz na przerwach?",
+  "de": "was machst du in deinen lernpausen?",
+  "es": "¿qué haces en tus descansos?",
+  "it": "cosa fai nelle pause studio?",
+  "pt-BR": "o que você faz nas pausas?",
+  "ro": "ce faci în pauzele de învățat?",
+  "tr": "ders arasında ne yapıyorsun?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "resets your brain",
+    "fr": "reset le cerveau",
+    "hu": "agy reset",
+    "pl": "resetuje mózg",
+    "de": "resettet dein hirn",
+    "es": "resetea tu cerebro",
+    "it": "resetta la testa",
+    "pt-BR": "reseta o cérebro",
+    "ro": "resetează mintea",
+    "tr": "beynini sıfırlar"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "fr": "une petite|marche",
+      "hu": "rövid séta",
+      "pl": "krótki spacer",
+      "de": "kurzer|spaziergang",
+      "es": "un paseo|corto",
+      "it": "due passi",
+      "pt-BR": "uma|caminhadinha",
+      "ro": "o plimbare|scurtă",
+      "tr": "kısa bir|yürüyüş"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "fr": "boire de l’eau",
+      "hu": "vízivás",
+      "pl": "picie wody",
+      "de": "wasser",
+      "es": "agua",
+      "it": "bere acqua",
+      "pt-BR": "água",
+      "ro": "apă",
+      "tr": "su"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "fr": "méditation",
+      "hu": "meditáció",
+      "pl": "medytacja",
+      "de": "meditation",
+      "es": "meditar",
+      "it": "meditazione",
+      "pt-BR": "meditação",
+      "ro": "meditație",
+      "tr": "meditasyon"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "fr": "top",
+    "hu": "szuper",
+    "pl": "super",
+    "de": "super",
+    "es": "genial",
+    "it": "top",
+    "pt-BR": "ótimo",
+    "ro": "super",
+    "tr": "harika"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      360,
+      185,
+      155
+     ],
+     "t": {
+      "en": "fresh air",
+      "fr": "air frais",
+      "hu": "friss levegő",
+      "pl": "świeże|powietrze",
+      "de": "frische luft",
+      "es": "aire fresco",
+      "it": "aria fresca",
+      "pt-BR": "ar fresco",
+      "ro": "aer curat",
+      "tr": "temiz hava"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold water|on your face",
+      "fr": "eau froide|sur le visage",
+      "hu": "hideg víz|az arcodra",
+      "pl": "zimna woda|na twarz",
+      "de": "kaltes wasser|ins gesicht",
+      "es": "agua fría|en la cara",
+      "it": "acqua fredda|in faccia",
+      "pt-BR": "água gelada|no rosto",
+      "ro": "apă rece|pe față",
+      "tr": "yüzüne|soğuk su"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "a few|push-ups",
+      "fr": "quelques|pompes",
+      "hu": "pár fekvő-|támasz",
+      "pl": "kilka pompek",
+      "de": "ein paar|liegestütze",
+      "es": "unas|flexiones",
+      "it": "qualche|flessione",
+      "pt-BR": "umas|flexões",
+      "ro": "câteva|flotări",
+      "tr": "birkaç|şınav"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "fr": "un thé",
+      "hu": "tea",
+      "pl": "herbata",
+      "de": "tee",
+      "es": "té",
+      "it": "tè",
+      "pt-BR": "chá",
+      "ro": "ceai",
+      "tr": "çay"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "fr": "bien",
+    "hu": "jó",
+    "pl": "dobre",
+    "de": "gut",
+    "es": "bien",
+    "it": "bene",
+    "pt-BR": "bom",
+    "ro": "bine",
+    "tr": "iyi"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "fr": "sieste de|20 min",
+      "hu": "20 perc|alvás",
+      "pl": "drzemka|20 min",
+      "de": "20 min|powernap",
+      "es": "siesta|de 20 min",
+      "it": "pisolino|di 20 min",
+      "pt-BR": "cochilo|de 20 min",
+      "ro": "somn|de 20 min",
+      "tr": "20 dk|şekerleme"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "fr": "musique",
+      "hu": "zene",
+      "pl": "muzyka",
+      "de": "musik",
+      "es": "música",
+      "it": "musica",
+      "pt-BR": "música",
+      "ro": "muzică",
+      "tr": "müzik"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidying up",
+      "fr": "ranger",
+      "hu": "rendrakás",
+      "pl": "sprzątanie",
+      "de": "aufräumen",
+      "es": "ordenar",
+      "it": "riordinare",
+      "pt-BR": "arrumar|as coisas",
+      "ro": "făcut|curățenie",
+      "tr": "ortalığı|toplamak"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      5,
+      185,
+      195
+     ],
+     "t": {
+      "en": "a light snack",
+      "fr": "un petit|en-cas",
+      "hu": "könnyű nasi",
+      "pl": "lekka|przekąska",
+      "de": "kleiner|snack",
+      "es": "un snack|ligero",
+      "it": "uno snack|leggero",
+      "pt-BR": "um lanchinho",
+      "ro": "o gustare|ușoară",
+      "tr": "hafif|atıştırmalık"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "too long",
+    "fr": "trop long",
+    "hu": "túl hosszú",
+    "pl": "za długie",
+    "de": "zu lang",
+    "es": "muy largo",
+    "it": "troppo lunga",
+    "pt-BR": "longo demais",
+    "ro": "prea lungă",
+    "tr": "fazla uzun"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "fr": "une série",
+      "hu": "egy sorozat",
+      "pl": "serial",
+      "de": "eine serie",
+      "es": "una serie",
+      "it": "una serie",
+      "pt-BR": "uma série",
+      "ro": "un serial",
+      "tr": "bir dizi"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess",
+      "fr": "échecs",
+      "hu": "sakk",
+      "pl": "szachy",
+      "de": "schach",
+      "es": "ajedrez",
+      "it": "scacchi",
+      "pt-BR": "xadrez",
+      "ro": "șah",
+      "tr": "satranç"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "fr": "cuisiner",
+      "hu": "főzés",
+      "pl": "gotowanie",
+      "de": "kochen",
+      "es": "cocinar",
+      "it": "cucinare",
+      "pt-BR": "cozinhar",
+      "ro": "gătit",
+      "tr": "yemek yapmak"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "fr": "un podcast",
+      "hu": "podcast",
+      "pl": "podcast",
+      "de": "ein podcast",
+      "es": "un podcast",
+      "it": "un podcast",
+      "pt-BR": "um podcast",
+      "ro": "un podcast",
+      "tr": "bir podcast"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "kills focus",
+    "fr": "tue le focus",
+    "hu": "megöli a fókuszt",
+    "pl": "zabija skupienie",
+    "de": "killt den fokus",
+    "es": "mata el foco",
+    "it": "uccide il focus",
+    "pt-BR": "mata o foco",
+    "ro": "omoară focusul",
+    "tr": "odağı öldürür"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "fr": "gaming|toute la journée",
+      "hu": "gaming|egész nap",
+      "pl": "granie|cały dzień",
+      "de": "gaming|den ganzen tag",
+      "es": "gaming|todo el día",
+      "it": "gaming|h24",
+      "pt-BR": "gaming|o dia todo",
+      "ro": "gaming|toată ziua",
+      "tr": "bütün gün|oyun"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "fr": "checker|les likes",
+      "hu": "lájkok|nézése",
+      "pl": "sprawdzanie|lajków",
+      "de": "likes|checken",
+      "es": "mirar|los likes",
+      "it": "controllare|i like",
+      "pt-BR": "olhar|as curtidas",
+      "ro": "verificat|like-urile",
+      "tr": "beğenilere|bakmak"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube",
+      "fr": "youtube",
+      "hu": "youtube",
+      "pl": "youtube",
+      "de": "youtube",
+      "es": "youtube",
+      "it": "youtube",
+      "pt-BR": "youtube",
+      "ro": "youtube",
+      "tr": "youtube"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "fr": "sucre",
+      "hu": "cukor",
+      "pl": "cukier",
+      "de": "zucker",
+      "es": "azúcar",
+      "it": "zuccheri",
+      "pt-BR": "açúcar",
+      "ro": "zahăr",
+      "tr": "şeker"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "never-ending break",
+   "fr": "pause sans fin",
+   "hu": "végtelen szünet",
+   "pl": "wieczna przerwa",
+   "de": "endlose pause",
+   "es": "descanso eterno",
+   "it": "pausa infinita",
+   "pt-BR": "pausa sem fim",
+   "ro": "pauză infinită",
+   "tr": "bitmeyen mola"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "fr": "scroller sans fin",
+     "hu": "doomscrolling",
+     "pl": "doomscrolling",
+     "de": "doomscrolling",
+     "es": "doomscrolling",
+     "it": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "“just one reel”",
+     "fr": "« juste un reel »",
+     "hu": "„csak egy reel”",
+     "pl": "„tylko jeden reel”",
+     "de": "„nur ein reel“",
+     "es": "“solo un reel”",
+     "it": "“solo un reel”",
+     "pt-BR": "“só um reel”",
+     "ro": "„doar un reel”",
+     "tr": "“tek bir reel”"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "fr": "applis de paris",
+     "hu": "fogadási appok",
+     "pl": "bukmacherka",
+     "de": "wett-apps",
+     "es": "apps|de apuestas",
+     "it": "app di|scommesse",
+     "pt-BR": "apps|de aposta",
+     "ro": "aplicații|de pariuri",
+     "tr": "bahis|uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te tipped|(kommenteld)",
+     "pl": "twój typ|(skomentuj)",
+     "de": "deine wahl|(kommentiere)",
+     "es": "tu opción|(comenta)",
+     "it": "la tua scelta|(commenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "ro": "varianta ta|(comentează)",
+     "tr": "senin seçimin|(yorum yaz)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 25/11 : full test, accroche « X ranked », thème pauses de révision. Langues en, fr, hu, pl ; couverture propre à chaque langue. cta A bis (2e case du S+). Rattrapage du 01/12 : de, es, it, pt-BR, ro, tr (textes traduits par un sous-agent, relus sur la planche)."
+}

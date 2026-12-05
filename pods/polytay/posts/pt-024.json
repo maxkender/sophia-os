@@ -11,7 +11,8 @@
   "sl": "kaj dodati v teden, da imaš vedno kaj novega za povedati",
   "de": "was in deine woche gehört, damit du immer etwas neues zu erzählen hast",
   "sk": "čo pridať do týždňa, aby si mala vždy o čom rozprávať",
-  "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om"
+  "sv": "saker att lägga in i veckan så att du alltid har något nytt att prata om",
+  "hu": "dolgok, amiket a hetedbe tehetsz, hogy mindig legyen miről beszélned"
  },
  "legendes": {
   "en": "one tiny thing a day and the week fills itself. save it <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "ena majhna stvar na dan in teden se napolni sam. shrani si ga <3 #girlblogger #osebnirazvoj #učenje #studytok #thatgirl",
   "de": "eine kleine sache am tag und die woche füllt sich von allein. speicher sie dir <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
   "sk": "jedna malá vec denne a týždeň sa naplní sám. ulož si ho <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
-  "sv": "en liten sak om dagen och veckan fyller sig själv. spara den <3 #girlblogger #självutveckling #lärande #studytok #thatgirl"
+  "sv": "en liten sak om dagen och veckan fyller sig själv. spara den <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
+  "hu": "naponta egy apró dolog, és a hét magától megtelik. mentsd el <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl"
  },
  "musique": {
   "titre": "bleu de nuit",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "saker att lägga in i\nveckan så att du\nalltid har något nytt\natt prata om"
+   },
+   "hu": {
+    "titre": "dolgok, amiket a\nhetedbe tehetsz,\nhogy mindig legyen\nmiről beszélned"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Med måndagskaffet, kolla vad som hände på exakt det här datumet för hundra eller tusen år sedan.",
      "Det finns alltid något överraskande, och det är det lättaste sättet att starta ett samtal"
+    ]
+   },
+   "hu": {
+    "titre": "1. hétfő: ez a nap a történelemben",
+    "paragraphes": [
+     "A hétfői kávéd mellett nézz utána, mi történt pontosan ezen a napon száz vagy ezer évvel ezelőtt.",
+     "Mindig van valami meglepő, és ez a legkönnyebb módja egy beszélgetés elindításának"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Öppna en berömd målning i full storlek och zooma in på en pytteliten detalj: en hand, en spegling, en hund i ett hörn.",
      "Du ser det nästan ingen märker, och du vill berätta det för någon"
     ]
+   },
+   "hu": {
+    "titre": "2. kedd: egy részlet",
+    "paragraphes": [
+     "Nyiss meg egy híres festményt teljes méretben, és nagyíts rá egy apró részletre: egy kézre, egy tükröződésre, egy kutyára a sarokban.",
+     "Meglátod, amit a legtöbben sosem vesznek észre, és el akarod majd mesélni valakinek"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "På onsdagskvällen gör jag en kort lektion på Sophia i stället för att scrolla. historia, filosofi eller vetenskap, skrivna av riktiga professorer, med ett litet quiz efteråt.",
      "Mitt i veckan, och jag har alltid något nytt att ta upp"
+    ]
+   },
+   "hu": {
+    "titre": "3. szerda: egy lecke",
+    "paragraphes": [
+     "Szerda este görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól, a végén egy kis kvízzel.",
+     "A hét felénél mindig van valami új, amit szóba hozhatok"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Läs en gammal myt. grekerna sa att vintern kommer för att persefone återvänder till underjorden varje år.",
      "Myter är de äldsta berättelser vi har, och de förklarar fortfarande så mycket"
     ]
+   },
+   "hu": {
+    "titre": "4. csütörtök: egy mítosz",
+    "paragraphes": [
+     "Olvass el egy régi mítoszt. a görögök szerint azért jön a tél, mert perszephoné minden évben visszatér az alvilágba.",
+     "A mítoszok a legrégebbi történeteink, és még mindig rengeteget megmagyaráznak"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Hitta ett ställe nära dig som du aldrig besökt, en trädgård, ett kapell, en bokaffär, och gå dit efter jobbet.",
      "Helgen börjar med en upptäckt, och du har en historia till lördagen"
     ]
+   },
+   "hu": {
+    "titre": "5. péntek: egy új hely",
+    "paragraphes": [
+     "Keress egy helyet a közeledben, ahol még sosem jártál, egy kertet, egy kápolnát, egy könyvesboltot, és menj el munka után.",
+     "A hétvégéd egy felfedezéssel kezdődik, és szombatra van egy történeted"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

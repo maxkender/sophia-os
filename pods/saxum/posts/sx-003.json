@@ -1,0 +1,440 @@
+{
+  "id": "sx-003",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7712928988062043431",
+    "vues": 117800,
+    "publie_le": "2026-11-27",
+    "accroche": "Glow up tips for black guys (best tips of all time)"
+  },
+  "titre": "Glow up tips for black guys, those are the best 🌟 #selfimprovement #glowup #routine #fyp #glowuptips",
+  "musique": {
+    "titre": "оригинальный звук - dynamic.fx",
+    "url": "https://www.tiktok.com/music/original-sound-7712276390024055554"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Son post « Glow up tips for black guys » (117,8 k vues au relevé du 02/12, 27/11) : 5 de ses 6 slides (sans « Invest in skincare » : six marques sur deux cases, Dove, Protex, Cetaphil, CeraVe, The Ordinary, pas d'effacement propre sans IA) et, en 5e, la slide de l'appli : sa grille de repas (son post « 24H debloating guide », slide 5), le téléphone de Calyra sur sa case du haut à droite (en double avec le bas à gauche ; sx-002 l'avait en bas à gauche), le texte sans appli. Ses cases sont quatre photos différentes : ses légendes retirées en recadrant les cases du haut sur leur partie propre (la couverture : les cases du bas aussi, sa petite ligne). Ses marques effacées (Earth's Finest, betterbody, Vaseline ×2, logos de vêtements). « Moisturize lips with pink vaseline » devient « Moisturize lips with a pink lip balm ».",
+  "images": {
+    "images/source/7712928988062043431/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712928988062043431",
+      "slide": 1
+    },
+    "images/source/7712928988062043431/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712928988062043431",
+      "slide": 2
+    },
+    "images/source/7712928988062043431/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712928988062043431",
+      "slide": 3
+    },
+    "images/source/7712928988062043431/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712928988062043431",
+      "slide": 5
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7712928988062043431/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712928988062043431",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7712928988062043431/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            35.26,
+            0
+          ],
+          "echelle": 0.8694
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            575.26,
+            0
+          ],
+          "echelle": 0.8694
+        },
+        {
+          "id": "bl-capuche",
+          "type": "image",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-capuche.jpg"
+        },
+        {
+          "id": "br-casquette",
+          "type": "image",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-casquette.jpg"
+        },
+        {
+          "id": "marque-casquette",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            815,
+            855,
+            80,
+            60
+          ]
+        }
+      ],
+      "texte": "Glow up tips for black guys\n(best tips of all time)",
+      "reference": "images/source/7712928988062043431/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young black men: curly hair selfie outdoors, grey zip hoodie mirror selfie, white track jacket with crossed arms, braids and white t-shirt",
+        "media_id": "bac015cf-c193-446e-8529-f65cde2c669b"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-003/1.jpg"
+    },
+    {
+      "image": "images/source/7712928988062043431/2.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            27,
+            0
+          ],
+          "echelle": 0.9
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            567,
+            0
+          ],
+          "echelle": 0.9
+        },
+        {
+          "id": "marque-tshirt",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            715,
+            1315,
+            90,
+            60
+          ]
+        }
+      ],
+      "texte": "Get a haircut bro",
+      "reference": "images/source/7712928988062043431/2.jpg",
+      "banque": {
+        "legende": "four photo grid of young black men with fresh haircuts: shirtless under a red umbrella, black hoodie, locs and white t-shirt, curly hair and pearl necklace",
+        "media_id": "bc3825a8-c0fa-47a0-8f72-c6be40b1fa72"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-003/2.jpg"
+    },
+    {
+      "image": "images/source/7712928988062043431/3.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            27,
+            0
+          ],
+          "echelle": 0.9
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            567,
+            0
+          ],
+          "echelle": 0.9
+        },
+        {
+          "id": "tl-coco",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-coco.jpg"
+        },
+        {
+          "id": "marque-pot-br",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            734,
+            1078,
+            152,
+            52
+          ]
+        }
+      ],
+      "texte": "Coconut oil for white teeth",
+      "reference": "images/source/7712928988062043431/3.jpg",
+      "banque": {
+        "legende": "four photo grid: a jar of raw coconut oil on a bed, a smiling young man with white teeth, a smiling man with a headband in a car, a tub of organic coconut oil",
+        "media_id": "cd0c6858-0f9c-49e1-a2ae-4988327ef5c2"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-003/3.jpg"
+    },
+    {
+      "image": "images/source/7712928988062043431/5.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            28.51,
+            0
+          ],
+          "echelle": 0.8944
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            568.51,
+            0
+          ],
+          "echelle": 0.8944
+        },
+        {
+          "id": "tl-baume",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-baume.jpg"
+        },
+        {
+          "id": "br-mini-baume",
+          "type": "image",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-mini-baume.jpg"
+        }
+      ],
+      "texte": "Moisturize lips with a pink lip balm",
+      "reference": "images/source/7712928988062043431/5.jpg",
+      "banque": {
+        "legende": "four photo grid: a pink lip balm jar on a white blanket, a young man lying on a pillow, a young man with locs in a kitchen, a small pink lip balm on a striped cloth",
+        "media_id": "a6f25813-7a26-4872-9078-cce708e964d2"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-003/4.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          600,
+          300,
+          400,
+          650
+        ],
+        "rotation": 3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "9ca240c2-7199-4dc1-b251-c8a46062ea27"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-003/5.jpg"
+    },
+    {
+      "image": "images/source/7712928988062043431/6.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            26.24,
+            0
+          ],
+          "echelle": 0.9028
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            566.24,
+            0
+          ],
+          "echelle": 0.9028
+        },
+        {
+          "id": "marque-bonnet",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            377,
+            152,
+            23,
+            58
+          ]
+        },
+        {
+          "id": "marque-tshirt",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            362,
+            632,
+            50,
+            50
+          ]
+        }
+      ],
+      "texte": "Lemon balm for face debloat",
+      "reference": "images/source/7712928988062043431/6.jpg",
+      "banque": {
+        "legende": "four photo grid: a young man in a black beanie, a glass bottle of lemon and mint water, a bottle of lemon water, a young man in a black hoodie",
+        "media_id": "095fbe79-75ed-4f44-aff4-2c2db06430f8"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-003/6.jpg"
+    }
+  ]
+}

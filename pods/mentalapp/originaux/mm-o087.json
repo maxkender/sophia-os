@@ -1,0 +1,527 @@
+{
+ "id": "mm-o087",
+ "titre": "Productivity hacks ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "productivity hacks, ranked by real output #productivity #mentalmaxxing #tierlist #deepwork",
+  "de": "Produktivitäts-Hacks, nach echtem Output gerankt #produktivität #mentalmaxxing #tierlist #deepwork",
+  "fr": "hacks de productivité, classés selon le vrai rendement #productivite #mentalmaxxing #tierlist #focus",
+  "tr": "verimlilik taktikleri, gerçek verime göre #verimlilik #mentalmaxxing #tierlist #odak"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/4",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "productivity",
+   "de": "Produktivitäts-",
+   "fr": "hacks de",
+   "tr": "verimlilik"
+  },
+  "gros": {
+   "en": "hacks",
+   "de": "Hacks",
+   "fr": "productivité",
+   "tr": "taktikleri"
+  },
+  "bas": {
+   "en": "ranked",
+   "de": "gerankt",
+   "fr": "classés",
+   "tr": "sıralandı"
+  },
+  "edition": {
+   "en": "deep work edition",
+   "de": "Deep-Work-Edition",
+   "fr": "édition deep work",
+   "tr": "derin çalışma sürümü"
+  },
+  "par_langue": {
+   "de": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7697820355800370448/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my workflow",
+  "de": "bewerte meinen Workflow",
+  "fr": "note ma méthode",
+  "tr": "düzenimi puanla"
+ },
+ "pied": {
+  "en": "what’s your #1 hack?",
+  "de": "was ist dein bester Hack?",
+  "fr": "c’est quoi ton meilleur hack ?",
+  "tr": "senin bir numaralı taktiğin ne?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "10x output",
+    "de": "10x Output",
+    "fr": "rendement x10",
+    "tr": "10 kat verim"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep work|blocks",
+      "de": "Deep-Work-|Blöcke",
+      "fr": "blocs de|travail profond",
+      "tr": "derin çalışma|blokları"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone out of|the bedroom",
+      "de": "Handy raus aus|dem Schlafzimmer",
+      "fr": "pas de tél|dans la chambre",
+      "tr": "telefon|yatak odası dışında"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "one goal|a day",
+      "de": "ein Ziel|pro Tag",
+      "fr": "un objectif|par jour",
+      "tr": "günde|bir hedef"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "de": "super",
+    "fr": "top",
+    "tr": "harika"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "pomodoro",
+      "de": "Pomodoro",
+      "fr": "pomodoro",
+      "tr": "pomodoro"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      742,
+      739,
+      230,
+      94
+     ],
+     "t": {
+      "en": "focus mode",
+      "de": "Fokus-Modus",
+      "fr": "mode focus",
+      "tr": "odak modu"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "active recall",
+      "de": "aktives Abrufen",
+      "fr": "se tester",
+      "tr": "aktif hatırlama"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "noise-cancelling|headphones",
+      "de": "Noise-Cancelling-|Kopfhörer",
+      "fr": "casque|antibruit",
+      "tr": "gürültü önleyici|kulaklık"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "de": "gut",
+    "fr": "bien",
+    "tr": "iyi"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      246,
+      1044,
+      186,
+      184
+     ],
+     "t": {
+      "en": "music, no lyrics",
+      "de": "Musik ohne Text",
+      "fr": "musique sans paroles",
+      "tr": "sözsüz müzik"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "walking breaks",
+      "de": "Gehpausen",
+      "fr": "pauses marche",
+      "tr": "yürüyüş molası"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "de": "tee",
+      "fr": "un thé",
+      "tr": "çay"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "de": "ein Kaffee",
+      "fr": "un café",
+      "tr": "bir kahve"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "overrated",
+    "de": "überbewertet",
+    "fr": "surcoté",
+    "tr": "abartılı"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      658,
+      1086,
+      76,
+      94
+     ],
+     "t": {
+      "en": "buying a planner",
+      "de": "Planer kaufen",
+      "fr": "acheter un agenda",
+      "tr": "ajanda almak"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "productivity|youtube",
+      "de": "Produktivitäts-|YouTube",
+      "fr": "youtube|productivité",
+      "tr": "verimlilik|youtube’u"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "lofi",
+      "de": "Lofi",
+      "fr": "lofi",
+      "tr": "lofi"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "five coffees",
+      "de": "fünf Kaffees",
+      "fr": "cinq cafés",
+      "tr": "beş kahve"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "useless",
+    "de": "nutzlos",
+    "fr": "inutile",
+    "tr": "işe yaramaz"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "notifications",
+      "de": "Benachrichti-|gungen",
+      "fr": "notifications",
+      "tr": "bildirimler"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "de": "gruppenchats",
+      "fr": "groupes|de discussion",
+      "tr": "grup|sohbetleri"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "late snacks",
+      "de": "später Snack",
+      "fr": "grignoter tard",
+      "tr": "gece atıştırma"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "de": "eine Folge",
+      "fr": "un épisode",
+      "tr": "tek bölüm"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "kills output",
+   "de": "killt alles",
+   "fr": "tue le rendement",
+   "tr": "verimi öldürür"
+  },
+  "cases": [
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     272,
+     848,
+     91,
+     97
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "de": "Doomscrolling",
+     "fr": "scroller sans fin",
+     "tr": "sonsuz scroll"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "“5 min”|of reels",
+     "de": "„5 Min.“|Reels",
+     "fr": "« 5 min »|de reels",
+     "tr": "“5 dk”|reels"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "de": "Scrollen um 3",
+     "fr": "scroller à 3h",
+     "tr": "gece 3’te scroll"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "de": "deine Wahl|(kommentiere)",
+     "fr": "ton choix|(commente)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 21/11 : full test, accroche « X ranked », thème productivité. Langues en, de, fr, tr ; couverture propre à chaque langue. cta B (dernière case du S+)."
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o322",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0ed9ab5f-cbc7-4064-8f24-d8427938925c",
+  "titre": "things the BEST student in class never says #studytok #studytips #school",
+  "musique_titre": "Lemon Glow",
+  "musique_url": "https://www.tiktok.com/music/lemon-glow-5000000001353635772",
+  "inspirations": [
+    "0ed9ab5f-cbc7-4064-8f24-d8427938925c"
+  ],
+  "notes": "Déclinaison G1 de 0ed9ab5f (notre cs-o126), ligne 9 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Phrases neuves, aucune du parent, de cs-o021 ni de cs-o126. Jamais de mépris des autres. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "955bc16b",
+      "texte_overlay": "things the BEST student in class\nnever says",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "45d3c4a9",
+      "texte_overlay": "\"this will never be useful\"\nshe asks where it's used instead.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "fb4843d9",
+      "texte_overlay": "\"i'll copy it from someone later\"\nshe writes her own notes, even messy ones.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "1904d696",
+      "texte_overlay": "\"i already know this\"\nshe proves it with an exercise.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "cbe340d9",
+      "texte_overlay": "\"i'm too tired to start\"\nshe starts with 10 minutes. tired still counts.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "b3ebe78b",
+      "texte_overlay": "\"i'm bored\"\nshe learns one new thing instead of scrolling.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "\"i'm bored\"\nshe opens a micro-learning app like the Sophia app\nand learns one new thing instead of scrolling."
+    },
+    {
+      "position": 7,
+      "media_id": "86571c4a",
+      "texte_overlay": "\"that's not fair\"\nshe asks what she can do better next time.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

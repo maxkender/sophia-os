@@ -1,0 +1,164 @@
+{
+ "id": "dr-093",
+ "format": "liste",
+ "titre": {
+  "en": "5 philosophy ideas you can't unthink once you hear them",
+  "pt-BR": "5 ideias filosóficas que você não esquece depois de ouvir",
+  "tr": "duyduktan sonra aklından çıkmayan 5 felsefi fikir",
+  "nl": "5 filosofische ideeën die je nooit meer vergeet"
+ },
+ "legendes": {
+  "en": "#philosophy #thoughtexperiment #mindblown #smarttok",
+  "pt-BR": "#filosofia #curiosidades #reflexão #aprender",
+  "tr": "#felsefe #düşünce #bilgi #ilginç",
+  "nl": "#filosofie #denkexperiment #weetjes #kennis"
+ },
+ "musique": {
+  "titre": "original sound - ale",
+  "url": "https://www.tiktok.com/music/original-sound-7644418890860202765"
+ },
+ "notes": "Déclinaison G2 de dr-065 (2/3 ; passage de 14 k) : accroche reformulée (« you can't unthink once you hear them »), quatre idées jamais utilisées. Faits : paradoxe d'Achille et la tortue (Zénon d'Élée, résolu par les séries convergentes au XVIIe-XIXe s.) ; Mary's room (Frank Jackson, « Epiphenomenal Qualia », 1982) ; pari de Pascal (Pensées, 1670) ; cerveau dans une cuve (Putnam, Reason, Truth and History, 1981). Angle de placement « OTHERWISE » dans l'item Sophia (3e sur 5). Images Seedream. En (source), pt-BR, tr, nl ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 philosophy ideas you can't unthink once you hear them",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(sorry in advance)"
+   },
+   "pt-BR": {
+    "titre": "5 ideias filosóficas que você não esquece depois de ouvir",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(desculpa desde já)"
+   },
+   "tr": {
+    "titre": "duyduktan sonra aklından çıkmayan 5 felsefi fikir",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(şimdiden özür)"
+   },
+   "nl": {
+    "titre": "5 filosofische ideeën die je nooit meer vergeet",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(sorry alvast)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Achilles and the tortoise",
+    "texte": "zeno said the fastest runner can never catch a tortoise with a head start: each time he reaches where it was, it has moved a bit further. it took maths 2,000 years to really answer him",
+    "image": "images/tortue-course.jpg"
+   },
+   "pt-BR": {
+    "titre": "Aquiles e a tartaruga",
+    "texte": "zenão dizia que o corredor mais rápido nunca alcança uma tartaruga que saiu na frente: cada vez que ele chega onde ela estava, ela já andou mais um pouco. a matemática levou 2.000 anos pra responder de verdade",
+    "image": "images/tortue-course.jpg"
+   },
+   "tr": {
+    "titre": "Aşil ile kaplumbağa",
+    "texte": "zenon'a göre en hızlı koşucu, önden başlayan bir kaplumbağayı asla yakalayamaz: onun olduğu yere her vardığında, kaplumbağa biraz daha ilerlemiştir. matematiğin buna gerçekten cevap vermesi 2.000 yıl sürdü",
+    "image": "images/tortue-course.jpg"
+   },
+   "nl": {
+    "titre": "Achilles en de schildpad",
+    "texte": "zeno zei dat de snelste loper een schildpad met voorsprong nooit inhaalt: telkens als hij komt waar zij was, is ze alweer iets verder. de wiskunde had 2.000 jaar nodig om hem echt te antwoorden",
+    "image": "images/tortue-course.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Mary's room",
+    "texte": "frank jackson, 1982: mary knows every physical fact about colour but has only ever lived in a black and white room. the day she sees a red apple, does she learn something new?",
+    "image": "images/pomme-gris.jpg"
+   },
+   "pt-BR": {
+    "titre": "O quarto de Mary",
+    "texte": "frank jackson, 1982: mary sabe todos os fatos físicos sobre as cores, mas sempre viveu num quarto preto e branco. no dia em que vê uma maçã vermelha, ela aprende algo novo?",
+    "image": "images/pomme-gris.jpg"
+   },
+   "tr": {
+    "titre": "Mary'nin odası",
+    "texte": "frank jackson, 1982: mary renk hakkındaki tüm fiziksel gerçekleri biliyor ama hep siyah beyaz bir odada yaşamış. kırmızı bir elmayı gördüğü gün yeni bir şey öğrenir mi?",
+    "image": "images/pomme-gris.jpg"
+   },
+   "nl": {
+    "titre": "De kamer van Mary",
+    "texte": "frank jackson, 1982: mary kent elk natuurkundig feit over kleur, maar heeft altijd in een zwart-witte kamer gewoond. de dag dat ze een rode appel ziet, leert ze dan iets nieuws?",
+    "image": "images/pomme-gris.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "if you want to know more things like this, i recommend the sophia app: short courses written by real university professors",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "se você quer saber mais coisas assim, eu recomendo o app sophia: cursos curtos escritos por professores universitários de verdade",
+    "telephone": "accueil"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "böyle daha çok şey öğrenmek istersen sophia uygulamasını öneririm: gerçek üniversite profesörlerinin yazdığı kısa dersler",
+    "telephone": "accueil"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "als je meer van dit soort dingen wilt weten, raad ik de app sophia aan: korte cursussen, geschreven door echte universiteitsprofessoren",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Pascal's wager",
+    "texte": "blaise pascal treated belief in god as a bet: if you believe and you're wrong, you lose little. if you don't and you're wrong, you lose everything. people have argued about it since the 1600s",
+    "image": "images/piece-air.jpg"
+   },
+   "pt-BR": {
+    "titre": "A aposta de Pascal",
+    "texte": "blaise pascal tratou a crença em deus como uma aposta: se você acredita e está errado, perde pouco. se não acredita e está errado, perde tudo. discutem isso desde o século 17",
+    "image": "images/piece-air.jpg"
+   },
+   "tr": {
+    "titre": "Pascal'ın bahsi",
+    "texte": "blaise pascal tanrıya inanmayı bir bahis gibi ele aldı: inanırsan ve yanılırsan az kaybedersin. inanmazsan ve yanılırsan her şeyi kaybedersin. 1600'lerden beri tartışılıyor",
+    "image": "images/piece-air.jpg"
+   },
+   "nl": {
+    "titre": "De gok van Pascal",
+    "texte": "blaise pascal zag geloof in god als een gok: geloof je en heb je ongelijk, dan verlies je weinig. geloof je niet en heb je ongelijk, dan verlies je alles. er wordt al sinds de 17e eeuw over gediscussieerd",
+    "image": "images/piece-air.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The brain in a vat",
+    "texte": "what if you're just a brain in a jar, wired to a computer that feeds you this whole life? hilary putnam made the idea famous in 1981. try proving you're not",
+    "image": "images/cerveau-bocal.jpg"
+   },
+   "pt-BR": {
+    "titre": "O cérebro numa cuba",
+    "texte": "e se você for só um cérebro num pote, ligado a um computador que te dá essa vida inteira? hilary putnam deixou a ideia famosa em 1981. tenta provar que não é",
+    "image": "images/cerveau-bocal.jpg"
+   },
+   "tr": {
+    "titre": "Fıçıdaki beyin",
+    "texte": "ya sadece bir kavanozdaki beyinsen ve bütün bu hayatı sana bir bilgisayar veriyorsa? hilary putnam bu fikri 1981'de ünlü yaptı. öyle olmadığını kanıtlamayı dene",
+    "image": "images/cerveau-bocal.jpg"
+   },
+   "nl": {
+    "titre": "Het brein in een vat",
+    "texte": "wat als je gewoon een brein in een pot bent, aangesloten op een computer die je dit hele leven voorspiegelt? hilary putnam maakte het idee in 1981 beroemd. probeer maar eens te bewijzen dat het niet zo is",
+    "image": "images/cerveau-bocal.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "52cfad26-30ba-4655-ae00-cc6e3bd58943"
+}

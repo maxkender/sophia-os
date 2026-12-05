@@ -1,0 +1,527 @@
+{
+ "id": "mm-o120",
+ "titre": "How to be productive when tired",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to be productive when tired, ranked #productivity #mentalmaxxing #tierlist #energy",
+  "it": "come essere produttivo quando sei stanco, in classifica #produttività #mentalmaxxing #tierlist #energia",
+  "de": "produktiv trotz Müdigkeit, gerankt #produktivität #mentalmaxxing #tierlist #energie",
+  "pl": "jak być produktywnym na zmęczeniu, w rankingu #produktywność #mentalmaxxing #tierlist #energia"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7692474077684059400/1",
+   "boite": [
+    290,
+    430,
+    520,
+    500
+   ]
+  },
+  "haut": {
+   "en": "how to be productive",
+   "it": "come essere",
+   "de": "produktiv",
+   "pl": "jak być"
+  },
+  "gros": {
+   "en": "when tired",
+   "it": "produttivo",
+   "de": "trotz",
+   "pl": "produktywny"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "it": "quando sei stanco",
+   "de": "Müdigkeit",
+   "pl": "na zmęczeniu"
+  },
+  "edition": {
+   "en": "low battery edition",
+   "it": "edizione batteria scarica",
+   "de": "Akku-leer-Edition",
+   "pl": "edycja niska bateria"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7690401294120389889/1",
+     "boite": [
+      280,
+      50,
+      520,
+      430
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my tricks",
+  "it": "vota i miei trucchi",
+  "de": "bewerte meine Tricks",
+  "pl": "oceń moje triki"
+ },
+ "pied": {
+  "en": "what do you do when you’re exhausted?",
+  "it": "cosa fai quando sei distrutto?",
+  "de": "was machst du, wenn du fertig bist?",
+  "pl": "co robisz, gdy padasz z nóg?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "wakes your brain",
+    "it": "sveglia il cervello",
+    "de": "weckt dein Hirn",
+    "pl": "budzi mózg"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "it": "pisolino|di 20 min",
+      "de": "20 Min.|Powernap",
+      "pl": "drzemka|20 min"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold water|on your face",
+      "it": "acqua fredda|in faccia",
+      "de": "kaltes Wasser|ins Gesicht",
+      "pl": "zimna woda|na twarz"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "it": "una breve|camminata",
+      "de": "kurz gehen",
+      "pl": "krótki spacer"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "it": "funziona",
+    "de": "wirkt",
+    "pl": "działa"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "it": "bere acqua",
+      "de": "Wasser trinken",
+      "pl": "picie wody"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sunlight",
+      "it": "sole",
+      "de": "Sonne",
+      "pl": "słońce"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "it": "un caffè",
+      "de": "ein Kaffee",
+      "pl": "jedna kawa"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      742,
+      739,
+      230,
+      94
+     ],
+     "t": {
+      "en": "focus mode",
+      "it": "modalità|focus",
+      "de": "Fokus-|Modus",
+      "pl": "tryb|skupienia"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "it": "aiuta",
+    "de": "hilft",
+    "pl": "pomaga"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      246,
+      1044,
+      186,
+      184
+     ],
+     "t": {
+      "en": "music, no lyrics",
+      "it": "musica|senza testo",
+      "de": "Musik|ohne Text",
+      "pl": "muzyka|bez słów"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "it": "stretching",
+      "de": "dehnen",
+      "pl": "rozciąganie"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      5,
+      185,
+      195
+     ],
+     "t": {
+      "en": "a light snack",
+      "it": "uno spuntino|leggero",
+      "de": "ein kleiner|Snack",
+      "pl": "lekka|przekąska"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidy desk",
+      "it": "scrivania|in ordine",
+      "de": "aufgeräumter|tisch",
+      "pl": "czyste biurko"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "it": "poco",
+    "de": "kaum",
+    "pl": "ledwo"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "five coffees",
+      "it": "cinque caffè",
+      "de": "fünf Kaffees",
+      "pl": "pięć kaw"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "it": "un podcast",
+      "de": "ein Podcast",
+      "pl": "podcast"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "it": "integratori",
+      "de": "Supplements",
+      "pl": "suplementy"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "it": "video|motivazionali",
+      "de": "Motivations-|videos",
+      "pl": "filmiki|motywacyjne"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes it worse",
+    "it": "peggiora",
+    "de": "macht’s schlimmer",
+    "pl": "pogarsza"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "it": "zucchero",
+      "de": "Zucker",
+      "pl": "cukier"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "a 2h nap",
+      "it": "pisolino|di 2 ore",
+      "de": "2 Std.|Schlaf",
+      "pl": "drzemka 2h"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "it": "controllare|i like",
+      "de": "Likes|checken",
+      "pl": "sprawdzanie|lajków"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "it": "chat|di gruppo",
+      "de": "gruppenchats",
+      "pl": "czaty|grupowe"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "nap forever",
+   "it": "pisolino infinito",
+   "de": "Dauerschlaf",
+   "pl": "wieczna drzemka"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "it": "doomscrolling",
+     "de": "Doomscrolling",
+     "pl": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "it": "reel a letto",
+     "de": "Reels im Bett",
+     "pl": "reels w łóżku"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "it": "app di scommesse",
+     "de": "Wett-Apps",
+     "pl": "bukmacherka"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "de": "deine Wahl|(kommentiere)",
+     "pl": "twój typ|(skomentuj)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 01/12 : full test, accroche « how to X », thème productivité fatigué. Langues en, it, de, pl ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

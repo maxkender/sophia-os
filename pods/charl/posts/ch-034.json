@@ -1,0 +1,479 @@
+{
+  "id": "ch-034",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706258701463653664",
+    "vues": 254300,
+    "publie_le": "2026-11-09",
+    "accroche": "cómo dejar de PROCRASTINAR (de verdad)"
+  },
+  "titre": {
+    "es": "cómo tomar mejores decisiones (sin darle mil vueltas)",
+    "fr": "comment mieux prendre tes décisions (sans tourner en rond)",
+    "it": "come prendere decisioni migliori (senza pensarci troppo)",
+    "pt-BR": "como tomar decisões melhores (sem ficar remoendo)",
+    "de": "so entscheidest du besser (ohne endloses grübeln)",
+    "ro": "cum să iei decizii mai bune (fără să te tot frămânți)",
+    "hu": "hogyan dönts jobban (rágódás nélkül)",
+    "es-419": "cómo tomar mejores decisiones (sin darle mil vueltas)"
+  },
+  "legendes": {
+    "es": "#decisiones #mentalidad #productividad #habitos #exito",
+    "fr": "#decisions #mental #productivite #habitudes #reussite",
+    "it": "#decisioni #mentalita #produttivita #abitudini #successo",
+    "pt-BR": "#decisoes #mentalidade #produtividade #habitos #sucesso",
+    "de": "#entscheidungen #mindset #produktivitaet #gewohnheiten #erfolg",
+    "ro": "#decizii #mentalitate #productivitate #obiceiuri #succes",
+    "hu": "#dontesek #mentalitas #produktivitas #szokasok #siker",
+    "es-419": "#decisiones #mentalidad #productividad #habitos #exito"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7334779717684185861"
+  },
+  "notes": "Full test (jauge du 05/12 : 1 full test sur 3, et plus aucun post neuf du compte modèle avant la veille du lundi) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ » (son « cómo dejar de PROCRASTINAR », 254,3 k vues). Faits vérifiés : Iyengar, Wells et Schwartz (2006, Psychological Science, Columbia et Swarthmore) : les jeunes diplômés « maximiseurs » trouvent un emploi payé environ 20 % de plus mais en sont moins satisfaits et plus anxieux pendant la recherche ; Gilbert et Ebert (2002, Journal of Personality and Social Psychology, Harvard) : des étudiants qui peuvent changer la photo choisie en sont moins satisfaits que ceux dont le choix est définitif ; Grossmann et Kross (2014, Psychological Science, universités de Waterloo et du Michigan) : on raisonne plus sagement sur les problèmes d'un ami que sur les siens, et l'écart disparaît quand on prend de la distance avec son propre problème. Rien de médical. Slide Sophia (4) : LOGO, cta A. Images : 13 Seedream (IRM, objets, silhouettes) et 1 IRM de la banque ; la slide Sophia sans visage (une carte sans écriture, une silhouette dans l'ombre).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s34-irm.jpg"
+        },
+        {
+          "image": "images/photos/s34-cruce.jpg"
+        },
+        {
+          "image": "images/photos/s34-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s34-puertas.jpg"
+        },
+        {
+          "image": "images/photos/s34-cerebro.jpg"
+        },
+        {
+          "image": "images/photos/s19-coupes.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo tomar mejores",
+        "mot": "DECISIONES",
+        "note": "(sin darle mil vueltas)"
+      },
+      "fr": {
+        "haut": "comment mieux prendre tes",
+        "mot": "DÉCISIONS",
+        "note": "(sans tourner en rond)"
+      },
+      "it": {
+        "haut": "come prendere decisioni",
+        "mot": "MIGLIORI",
+        "note": "(senza pensarci troppo)"
+      },
+      "pt-BR": {
+        "haut": "como tomar decisões",
+        "mot": "MELHORES",
+        "note": "(sem ficar remoendo)"
+      },
+      "de": {
+        "haut": "so entscheidest du",
+        "mot": "BESSER",
+        "note": "(ohne endloses grübeln)"
+      },
+      "ro": {
+        "haut": "cum să iei decizii",
+        "mot": "MAI BUNE",
+        "note": "(fără să te tot frămânți)"
+      },
+      "hu": {
+        "haut": "hogyan dönts",
+        "mot": "JOBBAN",
+        "note": "(rágódás nélkül)"
+      },
+      "es-419": {
+        "haut": "cómo tomar mejores",
+        "mot": "DECISIONES",
+        "note": "(sin darle mil vueltas)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s34-estante.jpg"
+        },
+        {
+          "image": "images/photos/s34-hoja.jpg"
+        }
+      ],
+      "es": {
+        "titre": "basta con bueno.",
+        "paragraphes": [
+          "en un estudio de 2006, unos universitarios buscaban su primer trabajo. los que **querían la mejor opción posible** consiguieron **sueldos un 20 % más altos**.",
+          "pero estaban **menos satisfechos** con su elección.",
+          "a veces, **«suficientemente bueno» es mejor**."
+        ]
+      },
+      "fr": {
+        "titre": "assez bien suffit.",
+        "paragraphes": [
+          "dans une étude de 2006, des jeunes diplômés cherchaient leur premier emploi. ceux qui **voulaient la meilleure option possible** ont eu **des salaires 20 % plus élevés**.",
+          "mais ils étaient **moins satisfaits** de leur choix.",
+          "parfois, **«assez bien», c'est mieux**."
+        ]
+      },
+      "it": {
+        "titre": "basta il buono.",
+        "paragraphes": [
+          "in uno studio del 2006, alcuni neolaureati cercavano il primo lavoro. chi **voleva l'opzione migliore possibile** ottenne **stipendi più alti del 20 %**.",
+          "ma erano **meno soddisfatti** della loro scelta.",
+          "a volte **«abbastanza buono» è meglio**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não busca o perfeito.",
+        "paragraphes": [
+          "num estudo de 2006, recém-formados procuravam o primeiro emprego. quem **queria a melhor opção possível** conseguiu **salários 20 % maiores**.",
+          "mas ficou **menos satisfeito** com a escolha.",
+          "às vezes, **«bom o bastante» é melhor**."
+        ]
+      },
+      "de": {
+        "titre": "gut genügt.",
+        "paragraphes": [
+          "in einer studie von 2006 suchten hochschulabsolventen ihren ersten job. wer **die bestmögliche option wollte**, bekam **etwa 20 % mehr gehalt**.",
+          "war aber **weniger zufrieden** mit der wahl.",
+          "manchmal ist **«gut genug» besser**."
+        ]
+      },
+      "ro": {
+        "titre": "nu căuta perfectul.",
+        "paragraphes": [
+          "într-un studiu din 2006, niște absolvenți își căutau primul job. cei care **voiau cea mai bună opțiune posibilă** au obținut **salarii cu 20 % mai mari**.",
+          "dar erau **mai puțin mulțumiți** de alegere.",
+          "uneori, **«destul de bine» e mai bine**."
+        ]
+      },
+      "hu": {
+        "titre": "elég a jó.",
+        "paragraphes": [
+          "egy 2006-os kutatásban friss diplomások az első munkájukat keresték. akik **a lehető legjobbat akarták**, **kb. 20 %-kal magasabb fizetést** kaptak.",
+          "de **kevésbé voltak elégedettek** a döntésükkel.",
+          "néha **a «elég jó» a jobb**."
+        ]
+      },
+      "es-419": {
+        "titre": "basta con bueno.",
+        "paragraphes": [
+          "en un estudio de 2006, unos universitarios buscaban su primer trabajo. los que **querían la mejor opción posible** consiguieron **sueldos un 20 % más altos**.",
+          "pero estaban **menos satisfechos** con su elección.",
+          "a veces, **«suficientemente bueno» es mejor**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s34-moneda.jpg"
+        },
+        {
+          "image": "images/photos/s34-balanza.jpg"
+        }
+      ],
+      "es": {
+        "titre": "decide y cierra",
+        "paragraphes": [
+          "en harvard, unos estudiantes eligieron una foto para quedársela: a unos les dejaron **cambiarla después**, a otros no.",
+          "los que podían cambiar **quedaron menos contentos** con su foto.",
+          "una vez decidido, **no lo reabras**."
+        ]
+      },
+      "fr": {
+        "titre": "décide et ferme",
+        "paragraphes": [
+          "à harvard, des étudiants ont choisi une photo à garder: certains pouvaient **la changer ensuite**, d'autres non.",
+          "ceux qui pouvaient changer **en étaient moins contents**.",
+          "une fois décidé, **ne rouvre pas le dossier**."
+        ]
+      },
+      "it": {
+        "titre": "decidi e chiudi",
+        "paragraphes": [
+          "ad harvard, alcuni studenti scelsero una foto da tenere: ad alcuni fu permesso di **cambiarla dopo**, ad altri no.",
+          "chi poteva cambiare **ne fu meno contento**.",
+          "una volta deciso, **non riaprire la questione**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "decide e fecha",
+        "paragraphes": [
+          "em harvard, estudantes escolheram uma foto pra ficar: uns podiam **trocar depois**, outros não.",
+          "quem podia trocar **ficou menos contente** com a foto.",
+          "depois de decidir, **não reabre**."
+        ]
+      },
+      "de": {
+        "titre": "schließ ab",
+        "paragraphes": [
+          "in harvard wählten studierende ein foto aus: manche durften es **später umtauschen**, andere nicht.",
+          "wer tauschen konnte, **war weniger zufrieden** mit seinem foto.",
+          "ist es entschieden, **mach es nicht wieder auf**."
+        ]
+      },
+      "ro": {
+        "titre": "decide și închide",
+        "paragraphes": [
+          "la harvard, niște studenți au ales o fotografie de păstrat: unii **o puteau schimba apoi**, alții nu.",
+          "cei care puteau schimba **au fost mai puțin mulțumiți**.",
+          "odată decis, **nu mai redeschide subiectul**."
+        ]
+      },
+      "hu": {
+        "titre": "dönts és zárd le",
+        "paragraphes": [
+          "a harvardon diákok kiválasztottak egy fotót: egyesek **később kicserélhették**, mások nem.",
+          "akik cserélhettek, **kevésbé örültek** a fotójuknak.",
+          "ha döntöttél, **ne nyisd újra**."
+        ]
+      },
+      "es-419": {
+        "titre": "decide y cierra",
+        "paragraphes": [
+          "en harvard, unos estudiantes eligieron una foto para quedársela: a unos les dejaron **cambiarla después**, a otros no.",
+          "los que podían cambiar **quedaron menos contentos** con su foto.",
+          "una vez decidido, **no lo reabras**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s34-mapa.jpg"
+        }
+      ],
+      "es": {
+        "titre": "llénate de ideas",
+        "paragraphes": [
+          "decides mejor cuando **sabes de más cosas**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "historia, filosofía, economía: **otras formas de pensar** un problema."
+        ]
+      },
+      "fr": {
+        "titre": "remplis-toi d'idées",
+        "paragraphes": [
+          "tu décides mieux quand **tu t'y connais en plus de choses**.",
+          "j'ai remplacé le premier scroll de la journée par **une courte leçon sur Sophia**: 10 minutes et un quiz à la fin.",
+          "histoire, philosophie, économie: **d'autres façons de voir** un problème."
+        ]
+      },
+      "it": {
+        "titre": "riempiti di idee",
+        "paragraphes": [
+          "decidi meglio quando **sai più cose**.",
+          "ho cambiato il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "storia, filosofia, economia: **altri modi di pensare** un problema."
+        ]
+      },
+      "pt-BR": {
+        "titre": "se enche de ideias",
+        "paragraphes": [
+          "você decide melhor quando **sabe de mais coisas**.",
+          "troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "história, filosofia, economia: **outros jeitos de pensar** um problema."
+        ]
+      },
+      "de": {
+        "titre": "sammle ideen",
+        "paragraphes": [
+          "du entscheidest besser, wenn **du mehr weißt**.",
+          "ich habe das erste scrollen am tag durch **eine kurze lektion in Sophia** ersetzt: 10 minuten und ein quiz am ende.",
+          "geschichte, philosophie, wirtschaft: **andere arten, ein problem zu sehen**."
+        ]
+      },
+      "ro": {
+        "titre": "umple-te de idei",
+        "paragraphes": [
+          "decizi mai bine când **știi mai multe lucruri**.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "istorie, filozofie, economie: **alte feluri de a gândi** o problemă."
+        ]
+      },
+      "hu": {
+        "titre": "gyűjts ötleteket",
+        "paragraphes": [
+          "jobban döntesz, ha **több mindenhez értesz**.",
+          "a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "történelem, filozófia, közgazdaságtan: **más módok egy probléma átgondolására**."
+        ]
+      },
+      "es-419": {
+        "titre": "llénate de ideas",
+        "paragraphes": [
+          "decides mejor cuando **sabes de más cosas**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "historia, filosofía, economía: **otras formas de pensar** un problema."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s34-ajedrez.jpg"
+        },
+        {
+          "image": "images/photos/s34-escalera.jpg"
+        }
+      ],
+      "es": {
+        "titre": "míralo desde fuera.",
+        "paragraphes": [
+          "ante sus propios problemas, la gente razona **peor** que ante los de un amigo.",
+          "en un estudio de 2014, cuando miraban su problema **como si le pasara a otro**, esa diferencia **desaparecía**.",
+          "pregúntate: **¿qué le aconsejaría a un amigo?**"
+        ]
+      },
+      "fr": {
+        "titre": "prends du recul.",
+        "paragraphes": [
+          "face à leurs propres problèmes, les gens raisonnent **moins bien** que face à ceux d'un ami.",
+          "dans une étude de 2014, quand ils voyaient leur problème **comme celui de quelqu'un d'autre**, l'écart **disparaissait**.",
+          "demande-toi: **qu'est-ce que je conseillerais à un ami?**"
+        ]
+      },
+      "it": {
+        "titre": "guardalo da fuori.",
+        "paragraphes": [
+          "davanti ai propri problemi, la gente ragiona **peggio** che davanti a quelli di un amico.",
+          "in uno studio del 2014, quando guardavano il problema **come se capitasse a un altro**, la differenza **spariva**.",
+          "chiediti: **cosa consiglierei a un amico?**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "olha de fora.",
+        "paragraphes": [
+          "diante dos próprios problemas, as pessoas raciocinam **pior** do que diante dos de um amigo.",
+          "num estudo de 2014, quando olhavam o problema **como se fosse de outra pessoa**, essa diferença **sumia**.",
+          "pergunta: **o que eu aconselharia a um amigo?**"
+        ]
+      },
+      "de": {
+        "titre": "schau von außen.",
+        "paragraphes": [
+          "bei eigenen problemen denken menschen **weniger klug** als bei denen eines freundes.",
+          "in einer studie von 2014 **verschwand der unterschied**, wenn sie ihr problem **wie das eines anderen** betrachteten.",
+          "frag dich: **was würde ich einem freund raten?**"
+        ]
+      },
+      "ro": {
+        "titre": "privește din afară.",
+        "paragraphes": [
+          "în fața propriilor probleme, oamenii judecă **mai prost** decât în fața celor ale unui prieten.",
+          "într-un studiu din 2014, când își priveau problema **ca și cum ar fi a altcuiva**, diferența **dispărea**.",
+          "întreabă-te: **ce i-aș sfătui pe un prieten?**"
+        ]
+      },
+      "hu": {
+        "titre": "nézd kívülről.",
+        "paragraphes": [
+          "a saját problémáikról az emberek **kevésbé bölcsen** gondolkodnak, mint egy barátjukéról.",
+          "egy 2014-es kutatásban, amikor **úgy nézték a problémát, mintha másé lenne**, a különbség **eltűnt**.",
+          "kérdezd meg: **mit tanácsolnék egy barátomnak?**"
+        ]
+      },
+      "es-419": {
+        "titre": "míralo desde fuera.",
+        "paragraphes": [
+          "ante sus propios problemas, la gente razona **peor** que ante los de un amigo.",
+          "en un estudio de 2014, cuando miraban su problema **como si le pasara a otro**, esa diferencia **desaparecía**.",
+          "pregúntate: **¿qué le aconsejaría a un amigo?**"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s34-ciudad.jpg"
+        }
+      ],
+      "es": {
+        "titre": "decidir se aprende.",
+        "paragraphes": [
+          "no esperes la opción perfecta: **elige una buena**.",
+          "no busques lo perfecto, **cierra la puerta** y mira tu problema desde fuera.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **tu próxima decisión difícil**."
+        ]
+      },
+      "fr": {
+        "titre": "décider, ça s'apprend.",
+        "paragraphes": [
+          "n'attends pas l'option parfaite: **choisis-en une bonne**.",
+          "ne cherche pas le parfait, **ferme la porte** et regarde ton problème de l'extérieur.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour **ta prochaine décision difficile**."
+        ]
+      },
+      "it": {
+        "titre": "decidere si impara.",
+        "paragraphes": [
+          "non aspettare l'opzione perfetta: **scegline una buona**.",
+          "non cercare il perfetto, **chiudi la porta** e guarda il problema da fuori.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per **la tua prossima decisione difficile**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "decidir se aprende.",
+        "paragraphes": [
+          "não espera a opção perfeita: **escolhe uma boa**.",
+          "não busca o perfeito, **fecha a porta** e olha seu problema de fora.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pra **sua próxima decisão difícil**."
+        ]
+      },
+      "de": {
+        "titre": "entscheiden ist lernbar.",
+        "paragraphes": [
+          "warte nicht auf die perfekte option: **wähl eine gute**.",
+          "such nicht das perfekte, **schließ ab** und sieh dein problem von außen.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für **deine nächste schwere entscheidung**."
+        ]
+      },
+      "ro": {
+        "titre": "deciziile se învață.",
+        "paragraphes": [
+          "nu aștepta opțiunea perfectă: **alege una bună**.",
+          "nu căuta perfectul, **închide ușa** și privește-ți problema din afară.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru **următoarea decizie grea**."
+        ]
+      },
+      "hu": {
+        "titre": "a döntés tanulható.",
+        "paragraphes": [
+          "ne várd a tökéletes lehetőséget: **válassz egy jót**.",
+          "ne a tökéleteset keresd, **zárd le**, és nézd kívülről a problémát.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el **a következő nehéz döntésedhez**."
+        ]
+      },
+      "es-419": {
+        "titre": "decidir se aprende.",
+        "paragraphes": [
+          "no esperes la opción perfecta: **elige una buena**.",
+          "no busques lo perfecto, **cierra la puerta** y mira tu problema desde fuera.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **tu próxima decisión difícil**."
+        ]
+      }
+    }
+  ]
+}

@@ -19,6 +19,7 @@ import { PageBonus } from "@/features/bonus/PageBonus";
 import { DernierImportRuul } from "@/features/ruul/AgentRuul";
 import { SectionAjoutRuul } from "@/features/ruul/SectionAjoutRuul";
 import { PageRapportKills } from "@/features/ckd/rapportKills/PageRapportKills";
+import { PageVendredi } from "@/features/ckd/vendredi/PageVendredi";
 import { InjoignablesRuul } from "@/features/ruul/InjoignablesRuul";
 import { SuiviRuul } from "@/features/ruul/SuiviRuul";
 import { PlateformesPosteurs } from "@/features/ruul/PlateformesPosteurs";
@@ -101,6 +102,10 @@ export function DecisionsPage() {
         <Link to="/admin/auto/bonus" className="inline-block text-sm font-medium underline" data-testid="lien-bonus-semaine">
           {t("auto.decisions.lienBonus")}
         </Link>
+        {/* 04/12 (Max) : le kill du vendredi, exécuté samedi 18 h : la liste du moteur, décision par décision. */}
+        <SectionSure nom="Vendredi : ce qui part samedi">
+          <PageVendredi />
+        </SectionSure>
         <SectionSure nom={t("auto.pages.decisions.titre")}>
           <AdminCheckKillDoublePage />
         </SectionSure>

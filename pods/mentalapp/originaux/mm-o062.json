@@ -13,7 +13,9 @@
   "tr": "dopamin vuruşları, gerçekten ucuza #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "doses de dopamina, da real à barata #dopamina #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "strzały dopaminy, od prawdziwych po tanie #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
-  "hu": "dopamin löketek, a valóditól az olcsóig #dopamin #mentalmaxxing #tierlist #önfejlesztés"
+  "hu": "dopamin löketek, a valóditól az olcsóig #dopamin #mentalmaxxing #tierlist #önfejlesztés",
+  "ro": "shot-uri de dopamină, de la cele reale la cele ieftine #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "image": {
@@ -34,7 +36,9 @@
    "tr": "tier list:",
    "pt-BR": "tier list de",
    "pl": "tier list:",
-   "hu": "tier list:"
+   "hu": "tier list:",
+   "ro": "tier list cu",
+   "sr": "tier lista:"
   },
   "gros": {
    "en": "Dopamine",
@@ -45,7 +49,9 @@
    "tr": "dopamin",
    "pt-BR": "doses de",
    "pl": "strzały",
-   "hu": "dopamin"
+   "hu": "dopamin",
+   "ro": "shot-uri de",
+   "sr": "Dopamin"
   },
   "bas": {
    "en": "hits",
@@ -56,7 +62,35 @@
    "tr": "vuruşları",
    "pt-BR": "dopamina",
    "pl": "dopaminy",
-   "hu": "löketek"
+   "hu": "löketek",
+   "ro": "dopamină",
+   "sr": "udari"
+  },
+  "par_langue": {
+   "ro": {
+    "image": {
+     "src": "7699644186470976786/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "classique"
+   }
   }
  },
  "titre_tableau": {
@@ -68,7 +102,9 @@
   "tr": "aksini kanıtla",
   "pt-BR": "me prova o contrário",
   "pl": "udowodnij, że się mylę",
-  "hu": "győzz meg az ellenkezőjéről"
+  "hu": "győzz meg az ellenkezőjéről",
+  "ro": "dovedește-mi că greșesc",
+  "sr": "dokaži da grešim"
  },
  "pied": {
   "en": "which one is your daily hit?",
@@ -79,7 +115,9 @@
   "tr": "senin günlük vuruşun ne?",
   "pt-BR": "qual é a sua dose diária?",
   "pl": "jaki jest twój codzienny strzał?",
-  "hu": "mi a napi löketed?"
+  "hu": "mi a napi löketed?",
+  "ro": "care e shot-ul tău zilnic?",
+  "sr": "koji je tvoj dnevni udar?"
  },
  "rangs": [
   {
@@ -95,7 +133,9 @@
     "tr": "hak edilmiş, kalıcı",
     "pt-BR": "merecida, dura",
     "pl": "zasłużony, trwały",
-    "hu": "megérdemelt, tartós"
+    "hu": "megérdemelt, tartós",
+    "ro": "meritat, durează",
+    "sr": "zarađeno, traje"
    },
    "cases": [
     {
@@ -118,7 +158,9 @@
       "tr": "zorlu bir|antrenman",
       "pt-BR": "um treino|pesado",
       "pl": "ciężki|trening",
-      "hu": "kemény|edzés"
+      "hu": "kemény|edzés",
+      "ro": "antrenament|greu",
+      "sr": "težak|trening"
      }
     },
     {
@@ -138,7 +180,9 @@
       "tr": "ulaşılan|hedef",
       "pt-BR": "uma meta|batida",
       "pl": "osiągnięty|cel",
-      "hu": "elért|cél"
+      "hu": "elért|cél",
+      "ro": "un obiectiv|atins",
+      "sr": "ostvaren|cilj"
      }
     },
     {
@@ -158,7 +202,9 @@
       "tr": "yeni bir şey|öğrenmek",
       "pt-BR": "aprender|algo novo",
       "pl": "nauka|czegoś nowego",
-      "hu": "tanulni|valami újat"
+      "hu": "tanulni|valami újat",
+      "ro": "să înveți|ceva nou",
+      "sr": "učenje|veštine"
      }
     }
    ]
@@ -176,7 +222,9 @@
     "tr": "güçlü",
     "pt-BR": "forte",
     "pl": "mocny",
-    "hu": "erős"
+    "hu": "erős",
+    "ro": "puternic",
+    "sr": "jako"
    },
    "cases": [
     {
@@ -196,7 +244,9 @@
       "tr": "güneş ışığı",
       "pt-BR": "sol",
       "pl": "słońce",
-      "hu": "napfény"
+      "hu": "napfény",
+      "ro": "soare",
+      "sr": "sunce"
      }
     },
     {
@@ -216,7 +266,9 @@
       "tr": "uzun|yürüyüş",
       "pt-BR": "uma longa|caminhada",
       "pl": "długi|spacer",
-      "hu": "hosszú|séta"
+      "hu": "hosszú|séta",
+      "ro": "o plimbare|lungă",
+      "sr": "duga šetnja"
      }
     },
     {
@@ -236,7 +288,9 @@
       "tr": "meditasyon",
       "pt-BR": "meditação",
       "pl": "medytacja",
-      "hu": "meditáció"
+      "hu": "meditáció",
+      "ro": "meditație",
+      "sr": "meditacija"
      }
     },
     {
@@ -256,7 +310,9 @@
       "tr": "iyi bir kitap",
       "pt-BR": "um bom livro",
       "pl": "dobra książka",
-      "hu": "egy jó könyv"
+      "hu": "egy jó könyv",
+      "ro": "o carte bună",
+      "sr": "dobra knjiga"
      }
     }
    ]
@@ -274,7 +330,9 @@
     "tr": "sağlam",
     "pt-BR": "sólida",
     "pl": "solidny",
-    "hu": "stabil"
+    "hu": "stabil",
+    "ro": "solid",
+    "sr": "solidno"
    },
    "cases": [
     {
@@ -294,7 +352,9 @@
       "tr": "müzik",
       "pt-BR": "música",
       "pl": "muzyka",
-      "hu": "zene"
+      "hu": "zene",
+      "ro": "muzică",
+      "sr": "muzika"
      }
     },
     {
@@ -314,7 +374,9 @@
       "tr": "iyi bir|kahvaltı",
       "pt-BR": "um bom|café da manhã",
       "pl": "dobre|śniadanie",
-      "hu": "jó|reggeli"
+      "hu": "jó|reggeli",
+      "ro": "un mic dejun|bun",
+      "sr": "dobar|doručak"
      }
     },
     {
@@ -334,7 +396,9 @@
       "tr": "satranç",
       "pt-BR": "xadrez",
       "pl": "szachy",
-      "hu": "sakk"
+      "hu": "sakk",
+      "ro": "șah",
+      "sr": "šah"
      }
     },
     {
@@ -354,7 +418,9 @@
       "tr": "şekerleme",
       "pt-BR": "um cochilo",
       "pl": "drzemka",
-      "hu": "szunyókálás"
+      "hu": "szunyókálás",
+      "ro": "un pui|de somn",
+      "sr": "dremka"
      }
     }
    ]
@@ -372,7 +438,9 @@
     "tr": "ödünç",
     "pt-BR": "emprestada",
     "pl": "pożyczony",
-    "hu": "kölcsönzött"
+    "hu": "kölcsönzött",
+    "ro": "împrumutat",
+    "sr": "na pozajmicu"
    },
    "cases": [
     {
@@ -392,7 +460,9 @@
       "tr": "espresso",
       "pt-BR": "espresso",
       "pl": "espresso",
-      "hu": "espresso"
+      "hu": "espresso",
+      "ro": "espresso",
+      "sr": "espreso"
      }
     },
     {
@@ -412,7 +482,9 @@
       "tr": "bir dizi",
       "pt-BR": "uma série",
       "pl": "serial",
-      "hu": "egy sorozat"
+      "hu": "egy sorozat",
+      "ro": "un serial",
+      "sr": "serija"
      }
     },
     {
@@ -432,7 +504,9 @@
       "tr": "alışveriş",
       "pt-BR": "compras",
       "pl": "zakupy",
-      "hu": "vásárlás"
+      "hu": "vásárlás",
+      "ro": "shopping",
+      "sr": "šoping"
      }
     },
     {
@@ -452,7 +526,9 @@
       "tr": "eski|playlistler",
       "pt-BR": "playlists|antigas",
       "pl": "stare|playlisty",
-      "hu": "régi|playlistek"
+      "hu": "régi|playlistek",
+      "ro": "playlisturi|vechi",
+      "sr": "stare plejliste"
      }
     }
    ]
@@ -470,7 +546,9 @@
     "tr": "ucuz",
     "pt-BR": "barata",
     "pl": "tani",
-    "hu": "olcsó"
+    "hu": "olcsó",
+    "ro": "ieftin",
+    "sr": "jeftino"
    },
    "cases": [
     {
@@ -490,7 +568,9 @@
       "tr": "fast food",
       "pt-BR": "fast food",
       "pl": "fast food",
-      "hu": "fast food"
+      "hu": "fast food",
+      "ro": "fast food",
+      "sr": "brza hrana"
      }
     },
     {
@@ -510,7 +590,9 @@
       "tr": "gaming|maratonu",
       "pt-BR": "maratonas|de games",
       "pl": "gamingowe|maratony",
-      "hu": "gaming|maratonok"
+      "hu": "gaming|maratonok",
+      "ro": "maratoane|de gaming",
+      "sr": "gejming|maratoni"
      }
     },
     {
@@ -530,7 +612,9 @@
       "tr": "beğenilere|bakmak",
       "pt-BR": "checar|curtidas",
       "pl": "sprawdzanie|lajków",
-      "hu": "lájkok|nézegetése"
+      "hu": "lájkok|nézegetése",
+      "ro": "să verifici|like-urile",
+      "sr": "provera|lajkova"
      }
     },
     {
@@ -550,7 +634,9 @@
       "tr": "autoplay",
       "pt-BR": "autoplay",
       "pl": "autoplay",
-      "hu": "autoplay"
+      "hu": "autoplay",
+      "ro": "autoplay",
+      "sr": "autoplay"
      }
     }
    ]
@@ -569,7 +655,9 @@
    "tr": "seni tüketir",
    "pt-BR": "te esgota",
    "pl": "wysysa cię",
-   "hu": "lemerít"
+   "hu": "lemerít",
+   "ro": "te golește",
+   "sr": "crpi te"
   },
   "cases": [
    {
@@ -589,7 +677,9 @@
      "tr": "bitmeyen reels",
      "pt-BR": "reels sem fim",
      "pl": "reels|bez końca",
-     "hu": "végtelen reels"
+     "hu": "végtelen reels",
+     "ro": "reels|la nesfârșit",
+     "sr": "beskrajni rilsi"
     }
    },
    {
@@ -609,7 +699,9 @@
      "tr": "bahis|uygulamaları",
      "pt-BR": "apps de|aposta",
      "pl": "zakłady|online",
-     "hu": "fogadási|appok"
+     "hu": "fogadási|appok",
+     "ro": "aplicații|de pariuri",
+     "sr": "aplikacije za klađenje"
     }
    },
    {
@@ -629,7 +721,9 @@
      "tr": "gece 3’te|scroll",
      "pt-BR": "scroll|às 3h",
      "pl": "scroll|o 3 w nocy",
-     "hu": "scroll|hajnali 3-kor"
+     "hu": "scroll|hajnali 3-kor",
+     "ro": "scroll|la 3 noaptea",
+     "sr": "skrolovanje u 3h"
     }
    },
    {
@@ -649,10 +743,12 @@
      "tr": "senin seçimin|(yorum yaz)",
      "pt-BR": "sua opção|(comenta)",
      "pl": "twój wybór|(komentuj)",
-     "hu": "a te ötleted|(kommenteld)"
+     "hu": "a te ötleted|(kommenteld)",
+     "ro": "opțiunea ta|(comentează)",
+     "sr": "tvoj izbor|(komentar)"
     }
    }
   ]
  },
- "notes": "routine du 16/11 : déclinaison G1 de mm-o021 (« tier list of Dopamine hits », de 5,6 k, r 5,91), titre mot pour mot, autres items, autre couverture (le moine), cta A (le parent est en cta B). 9 langues. Parent déclaré : la version Sophia du parent (9f779280), la boîte donnant le contenu UnSwipe rejeté (parent_introuvable)."
+ "notes": "routine du 16/11 : déclinaison G1 de mm-o021 (« tier list of Dopamine hits », de 5,6 k, r 5,91), titre mot pour mot, autres items, autre couverture (le moine), cta A (le parent est en cta B). 9 langues. Parent déclaré : la version Sophia du parent (9f779280), la boîte donnant le contenu UnSwipe rejeté (parent_introuvable). Rattrapage du 25/11 : ro (textes traduits par un sous-agent, relus sur la planche)."
 }

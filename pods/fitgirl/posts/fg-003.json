@@ -1,0 +1,2171 @@
+{
+ "id": "fg-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+  "vues": 187400,
+  "publie_le": "2026-10-25",
+  "accroche": "Want a rounder booty?"
+ },
+ "titre": {
+  "en": "want a rounder booty? 5 exercises for home or the gym",
+  "hu": "kerekebb feneket szeretnél? 5 gyakorlat otthonra vagy edzőterembe",
+  "sr": "želiš okruglije dupe? 5 vežbi za kuću ili teretanu",
+  "it": "vuoi un lato B più rotondo? 5 esercizi per casa o palestra",
+  "ro": "vrei un fund mai rotund? 5 exerciții pentru acasă sau sală",
+  "pt-BR": "quer um bumbum mais redondo? 5 exercícios para casa ou academia",
+  "tr": "daha yuvarlak bir kalça mı? ev ya da salon için 5 egzersiz"
+ },
+ "legendes": {
+  "en": "home or gym, same 5 moves 🍑 save it for your next glute day\n\n#glutes #gluteworkout #fitgirl #gymtok #homeworkout",
+  "hu": "otthon vagy teremben, ugyanaz az 5 mozdulat 🍑 mentsd el a következő farizomnapra\n\n#farizom #edzés #fitness #otthoniedzés #edzőterem",
+  "sr": "kod kuće ili u teretani, istih 5 pokreta 🍑 sačuvaj za sledeći trening gluteusa\n\n#gluteus #trening #teretana #fitness #treningkodkuce",
+  "it": "a casa o in palestra, le stesse 5 mosse 🍑 salvalo per il prossimo giorno glutei\n\n#glutei #allenamento #palestra #fitness #allenamentoacasa",
+  "ro": "acasă sau la sală, aceleași 5 mișcări 🍑 salvează pentru următoarea zi de fesieri\n\n#fesieri #antrenament #sala #fitness #antrenamentacasa",
+  "pt-BR": "em casa ou na academia, os mesmos 5 movimentos 🍑 salva pro próximo treino de glúteo\n\n#gluteo #treinofeminino #academia #treinoemcasa #fitness",
+  "tr": "evde ya da salonda, aynı 5 hareket 🍑 bir sonraki kalça günü için kaydet\n\n#kalça #antrenman #spor #fitness #evdeantrenman"
+ },
+ "musique": {
+  "titre": "TOP FLOOR CALLIN'",
+  "url": "https://www.tiktok.com/music/top-floor-callin-7605179137151076358"
+ },
+ "notes": "Son 3e post (187,4 k vues, 25/10) : « Want a rounder booty? », 6 slides en serif sur papier crème. Ses slides au pixel près (ses dessins au crayon, ses cartes, ses icônes, ses séries), ses textes effacés et réécrits dans les 7 langues en Source Serif 4 (ses titres, ses italiques) et Inter (ses étiquettes, ses noms d'exercices). Sa feuille orange, le logo de son appli (Gymeo), est effacée partout ; ses « GYMEO TIP » deviennent des conseils sans appli ; son bloc « Log your lifts in Gymeo » devient « Your glutes also grow in the kitchen ». Sa dernière slide (Gymeo) devient la slide Calyra et passe en 4 (après les exercices 3 et 4) : « ROUNDER GLUTES START ON YOUR PLATE », la vraie capture de l'appli calée sur son téléphone, et le témoignage « tracking my plates with the Calyra app ». Sa mention « Illustration only. Results vary and take time. » est gardée et traduite.",
+ "images": {
+  "images/siennes/7700664665277304095/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+   "slide": 1
+  },
+  "images/siennes/7700664665277304095/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+   "slide": 2
+  },
+  "images/siennes/7700664665277304095/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+   "slide": 3
+  },
+  "images/siennes/7700664665277304095/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+   "slide": 6
+  },
+  "images/siennes/7700664665277304095/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+   "slide": 4
+  },
+  "images/siennes/7700664665277304095/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7700664665277304095/1.jpg",
+   "zones": [
+    {
+     "id": "logo",
+     "type": "efface",
+     "box": [
+      470,
+      186,
+      140,
+      92
+     ],
+     "lisse": true
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      60,
+      296,
+      960,
+      262
+     ],
+     "lignes": 2,
+     "vertical": "haut",
+     "taille": 149.8,
+     "pas": 0.96,
+     "masque": "#1A0B07",
+     "efface": [
+      56,
+      286,
+      968,
+      282
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      80,
+      556,
+      920,
+      72
+     ],
+     "lignes": 1,
+     "taille": 60.5,
+     "pas": 1.15,
+     "masque": "#1A0B07",
+     "efface": [
+      120,
+      548,
+      840,
+      84
+     ]
+    },
+    {
+     "id": "mention",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      120,
+      1656,
+      840,
+      44
+     ],
+     "lignes": 1,
+     "taille": 27.9,
+     "pas": 1.15,
+     "masque": "#1A0B07",
+     "efface": [
+      250,
+      1652,
+      580,
+      50
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Want a rounder\nbooty?",
+    "sous": "5 exercises for home or the gym",
+    "mention": "Illustration only. Results vary and take time."
+   },
+   "hu": {
+    "titre": "Kerekebb\nfeneket szeretnél?",
+    "sous": "5 gyakorlat otthonra vagy edzőterembe",
+    "mention": "Csak illusztráció. Az eredmény egyéni, és időbe telik."
+   },
+   "sr": {
+    "titre": "Želiš okruglije\ndupe?",
+    "sous": "5 vežbi za kuću ili teretanu",
+    "mention": "Samo ilustracija. Rezultati se razlikuju i traže vreme."
+   },
+   "it": {
+    "titre": "Vuoi un lato B\npiù rotondo?",
+    "sous": "5 esercizi per casa o palestra",
+    "mention": "Solo un'illustrazione. I risultati variano e richiedono tempo."
+   },
+   "ro": {
+    "titre": "Vrei un fund\nmai rotund?",
+    "sous": "5 exerciții pentru acasă sau sală",
+    "mention": "Doar o ilustrație. Rezultatele variază și cer timp."
+   },
+   "pt-BR": {
+    "titre": "Quer um bumbum\nmais redondo?",
+    "sous": "5 exercícios para casa ou academia",
+    "mention": "Apenas ilustração. Os resultados variam e levam tempo."
+   },
+   "tr": {
+    "titre": "Daha yuvarlak\nbir kalça mı?",
+    "sous": "Ev ya da salon için 5 egzersiz",
+    "mention": "Sadece bir çizim. Sonuçlar kişiye göre değişir ve zaman alır."
+   }
+  },
+  {
+   "image": "images/siennes/7700664665277304095/2.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      186,
+      200,
+      708,
+      96
+     ],
+     "lignes": 1,
+     "taille": 106,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      186,
+      192,
+      712,
+      106
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      70,
+      310,
+      940,
+      64
+     ],
+     "lignes": 1,
+     "taille": 45.8,
+     "pas": 1.15,
+     "masque": "#1A0B07",
+     "efface": [
+      96,
+      306,
+      888,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      190,
+      428,
+      790,
+      98
+     ],
+     "lignes": 1,
+     "taille": 91.8,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      182,
+      420,
+      420,
+      112
+     ],
+     "align": "gauche"
+    },
+    {
+     "id": "e1a",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      176,
+      535,
+      252,
+      55
+     ],
+     "lignes": 1,
+     "taille": 27.5,
+     "masque": "#2A1A10",
+     "efface": [
+      182,
+      542,
+      240,
+      41
+     ]
+    },
+    {
+     "id": "e1b",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      651,
+      535,
+      292,
+      55
+     ],
+     "lignes": 1,
+     "taille": 27.5,
+     "masque": "#2A1A10",
+     "efface": [
+      657,
+      542,
+      280,
+      41
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      193,
+      1092,
+      790,
+      98
+     ],
+     "lignes": 1,
+     "taille": 92.2,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      186,
+      1084,
+      260,
+      108
+     ],
+     "align": "gauche"
+    },
+    {
+     "id": "e2a",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      177,
+      1198,
+      247,
+      55
+     ],
+     "lignes": 1,
+     "taille": 27.5,
+     "masque": "#2A1A10",
+     "efface": [
+      183,
+      1205,
+      235,
+      41
+     ]
+    },
+    {
+     "id": "e2b",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      656,
+      1198,
+      282,
+      55
+     ],
+     "lignes": 1,
+     "taille": 27.5,
+     "masque": "#2A1A10",
+     "efface": [
+      662,
+      1205,
+      270,
+      41
+     ]
+    },
+    {
+     "id": "astuce_fond",
+     "type": "efface",
+     "box": [
+      180,
+      1742,
+      722,
+      50
+     ],
+     "lisse": true
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "italique",
+     "policeAccent": "sansDemi",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "accent": "#E86A22",
+     "box": [
+      186,
+      1746,
+      710,
+      42
+     ],
+     "lignes": 1,
+     "taille": 27.6
+    }
+   ],
+   "en": {
+    "titre": "Exercises 1 and 2",
+    "sous": "Pick the version that fits where you train today.",
+    "e1": "Hip bridge",
+    "e1a": "AT HOME",
+    "e1b": "AT THE GYM",
+    "e2a": "AT HOME",
+    "e2b": "AT THE GYM",
+    "e2": "Squat",
+    "astuce": "*TIP:*  drive through your heels and squeeze at the top."
+   },
+   "hu": {
+    "titre": "1. és 2. gyakorlat",
+    "sous": "Válaszd azt, ami illik ahhoz, ahol ma edzel.",
+    "e1": "Csípőemelés",
+    "e1a": "OTTHON",
+    "e1b": "EDZŐTEREMBEN",
+    "e2a": "OTTHON",
+    "e2b": "EDZŐTEREMBEN",
+    "e2": "Guggolás",
+    "astuce": "*TIPP:*  told a sarkadon át, és fent szorítsd meg."
+   },
+   "sr": {
+    "titre": "Vežbe 1 i 2",
+    "sous": "Izaberi verziju koja odgovara mestu gde danas treniraš.",
+    "e1": "Podizanje kukova",
+    "e1a": "KOD KUĆE",
+    "e1b": "U TERETANI",
+    "e2a": "KOD KUĆE",
+    "e2b": "U TERETANI",
+    "e2": "Čučanj",
+    "astuce": "*SAVET:*  guraj kroz pete i stegni na vrhu."
+   },
+   "it": {
+    "titre": "Esercizi 1 e 2",
+    "sous": "Scegli la versione adatta a dove ti alleni oggi.",
+    "e1": "Ponte glutei",
+    "e1a": "A CASA",
+    "e1b": "IN PALESTRA",
+    "e2a": "A CASA",
+    "e2b": "IN PALESTRA",
+    "e2": "Squat",
+    "astuce": "*CONSIGLIO:*  spingi sui talloni e stringi in alto."
+   },
+   "ro": {
+    "titre": "Exercițiile 1 și 2",
+    "sous": "Alege varianta potrivită locului unde te antrenezi azi.",
+    "e1": "Pod pentru fesieri",
+    "e1a": "ACASĂ",
+    "e1b": "LA SALĂ",
+    "e2a": "ACASĂ",
+    "e2b": "LA SALĂ",
+    "e2": "Genuflexiuni",
+    "astuce": "*SFAT:*  împinge prin călcâie și strânge sus."
+   },
+   "pt-BR": {
+    "titre": "Exercícios 1 e 2",
+    "sous": "Escolha a versão que combina com onde você treina hoje.",
+    "e1": "Elevação pélvica",
+    "e1a": "EM CASA",
+    "e1b": "NA ACADEMIA",
+    "e2a": "EM CASA",
+    "e2b": "NA ACADEMIA",
+    "e2": "Agachamento",
+    "astuce": "*DICA:*  empurre pelos calcanhares e contraia no alto."
+   },
+   "tr": {
+    "titre": "1. ve 2. egzersiz",
+    "sous": "Bugün nerede çalışıyorsan ona uygun olanı seç.",
+    "e1": "Kalça köprüsü",
+    "e1a": "EVDE",
+    "e1b": "SALONDA",
+    "e2a": "EVDE",
+    "e2b": "SALONDA",
+    "e2": "Squat",
+    "astuce": "*İPUCU:*  topuklarından it ve en üstte sık."
+   }
+  },
+  {
+   "image": "images/siennes/7700664665277304095/3.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      110,
+      194,
+      860,
+      96
+     ],
+     "lignes": 1,
+     "taille": 130.2,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      112,
+      188,
+      858,
+      104
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      100,
+      300,
+      880,
+      64
+     ],
+     "lignes": 1,
+     "taille": 55.4,
+     "pas": 1.15,
+     "masque": "#1A0B07",
+     "efface": [
+      200,
+      296,
+      680,
+      72
+     ]
+    },
+    {
+     "id": "logo1",
+     "type": "efface",
+     "box": [
+      495,
+      356,
+      92,
+      64
+     ],
+     "lisse": "sans-bas"
+    },
+    {
+     "id": "logo1_tige",
+     "type": "efface",
+     "box": [
+      505,
+      412,
+      70,
+      13
+     ],
+     "masque": "#E86A22"
+    },
+    {
+     "id": "logo2",
+     "type": "efface",
+     "box": [
+      70,
+      446,
+      76,
+      64
+     ],
+     "lisse": true
+    },
+    {
+     "id": "logo3",
+     "type": "efface",
+     "box": [
+      70,
+      1082,
+      76,
+      64
+     ],
+     "lisse": true
+    },
+    {
+     "id": "e3",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      150,
+      442,
+      380,
+      80
+     ],
+     "lignes": 1,
+     "taille": 84.2,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      140,
+      436,
+      300,
+      90
+     ],
+     "align": "gauche"
+    },
+    {
+     "id": "e4",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      148,
+      1077,
+      270,
+      80
+     ],
+     "lignes": 1,
+     "taille": 83.8,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      140,
+      1072,
+      290,
+      90
+     ],
+     "align": "gauche"
+    },
+    {
+     "id": "e3a",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      211,
+      874,
+      174,
+      42
+     ],
+     "lignes": 1,
+     "taille": 23.4,
+     "masque": "#2A1A10",
+     "efface": [
+      217,
+      881,
+      162,
+      28
+     ]
+    },
+    {
+     "id": "e3b",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      695,
+      874,
+      185,
+      42
+     ],
+     "lignes": 1,
+     "taille": 23.4,
+     "masque": "#2A1A10",
+     "efface": [
+      701,
+      881,
+      173,
+      28
+     ]
+    },
+    {
+     "id": "e4a",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      210,
+      1467,
+      178,
+      42
+     ],
+     "lignes": 1,
+     "taille": 23.4,
+     "masque": "#2A1A10",
+     "efface": [
+      216,
+      1474,
+      166,
+      28
+     ]
+    },
+    {
+     "id": "e4b",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      699,
+      1467,
+      185,
+      42
+     ],
+     "lignes": 1,
+     "taille": 23.4,
+     "masque": "#2A1A10",
+     "efface": [
+      705,
+      1474,
+      173,
+      28
+     ]
+    },
+    {
+     "id": "e3n1",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#14100C",
+     "box": [
+      60,
+      928,
+      470,
+      44
+     ],
+     "lignes": 1,
+     "taille": 35.7,
+     "masque": "#14100C",
+     "efface": [
+      150,
+      924,
+      300,
+      48
+     ],
+     "tailles": {
+      "en": 31.9,
+      "hu": 31.9,
+      "sr": 30.7,
+      "it": 30.7,
+      "ro": 29.5,
+      "pt-BR": 31.9,
+      "tr": 31.9
+     }
+    },
+    {
+     "id": "e3s1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      60,
+      975,
+      470,
+      40
+     ],
+     "lignes": 1,
+     "taille": 30.5,
+     "masque": "#14100C",
+     "efface": [
+      190,
+      972,
+      220,
+      44
+     ],
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     }
+    },
+    {
+     "id": "e3n2",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#14100C",
+     "box": [
+      556,
+      928,
+      470,
+      44
+     ],
+     "lignes": 1,
+     "taille": 31.9,
+     "masque": "#14100C",
+     "efface": [
+      580,
+      924,
+      420,
+      48
+     ],
+     "tailles": {
+      "en": 31.9,
+      "hu": 31.9,
+      "sr": 30.7,
+      "it": 30.7,
+      "ro": 29.5,
+      "pt-BR": 31.9,
+      "tr": 31.9
+     }
+    },
+    {
+     "id": "e3s2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      556,
+      975,
+      470,
+      40
+     ],
+     "lignes": 1,
+     "taille": 30.5,
+     "masque": "#14100C",
+     "efface": [
+      680,
+      972,
+      220,
+      44
+     ],
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     }
+    },
+    {
+     "id": "e4n1",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#14100C",
+     "box": [
+      60,
+      1518,
+      470,
+      44
+     ],
+     "lignes": 1,
+     "taille": 35.6,
+     "masque": "#14100C",
+     "efface": [
+      150,
+      1514,
+      300,
+      50
+     ],
+     "tailles": {
+      "en": 31.9,
+      "hu": 31.9,
+      "sr": 30.7,
+      "it": 30.7,
+      "ro": 29.5,
+      "pt-BR": 31.9,
+      "tr": 31.9
+     }
+    },
+    {
+     "id": "e4s1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      60,
+      1563,
+      470,
+      40
+     ],
+     "lignes": 1,
+     "taille": 30.1,
+     "masque": "#14100C",
+     "efface": [
+      190,
+      1560,
+      230,
+      44
+     ],
+     "tailles": {
+      "en": 30.1,
+      "hu": 30.1,
+      "sr": 30.1,
+      "it": 30.1,
+      "ro": 30.1,
+      "pt-BR": 30.1,
+      "tr": 30.1
+     }
+    },
+    {
+     "id": "e4n2",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#14100C",
+     "box": [
+      556,
+      1518,
+      470,
+      44
+     ],
+     "lignes": 1,
+     "taille": 34.5,
+     "masque": "#14100C",
+     "efface": [
+      660,
+      1514,
+      270,
+      44
+     ],
+     "tailles": {
+      "en": 31.9,
+      "hu": 31.9,
+      "sr": 30.7,
+      "it": 30.7,
+      "ro": 29.5,
+      "pt-BR": 31.9,
+      "tr": 31.9
+     }
+    },
+    {
+     "id": "astuce_fond",
+     "type": "efface",
+     "box": [
+      92,
+      1628,
+      896,
+      32
+     ],
+     "lisse": true
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "sansDemi",
+     "espacement": 0.16,
+     "couleur": "#3A2A20",
+     "accent": "#E86A22",
+     "policeAccent": "sansGras",
+     "box": [
+      96,
+      1630,
+      888,
+      28
+     ],
+     "lignes": 1,
+     "taille": 17.8
+    },
+    {
+     "id": "bloc",
+     "type": "efface",
+     "box": [
+      20,
+      1664,
+      1040,
+      169
+     ],
+     "lisse": "sans-bas"
+    },
+    {
+     "id": "bloc1",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "accent": "#E86A22",
+     "box": [
+      40,
+      1690,
+      1000,
+      72
+     ],
+     "lignes": 1,
+     "taille": 73
+    },
+    {
+     "id": "bloc2",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      40,
+      1764,
+      1000,
+      46
+     ],
+     "lignes": 1,
+     "taille": 40.3
+    }
+   ],
+   "en": {
+    "titre": "Exercises 3 and 4",
+    "sous": "Same pattern, different tools.",
+    "e3": "3. Lunge",
+    "e4": "4. Hinge",
+    "e3a": "AT HOME",
+    "e3b": "AT THE GYM",
+    "e4a": "AT HOME",
+    "e4b": "AT THE GYM",
+    "e3n1": "Reverse lunge",
+    "e3s1": "3x10 per leg",
+    "e3s2": "3x10 per leg",
+    "e4s1": "3x10 per leg",
+    "e3n2": "Dumbbell walking lunge",
+    "e4n1": "Single-leg RDL",
+    "e4n2": "Dumbbell RDL",
+    "astuce": "*TIP:* KEEP THE SAME TEMPO AT HOME OR AT THE GYM.",
+    "bloc1": "Your glutes also grow *in the kitchen.*",
+    "bloc2": "Here's what I do ↓"
+   },
+   "hu": {
+    "titre": "3. és 4. gyakorlat",
+    "sous": "Ugyanaz a mozgás, más eszközzel.",
+    "e3": "3. Kitörés",
+    "e4": "4. Hajlítás",
+    "e3a": "OTTHON",
+    "e3b": "EDZŐTEREMBEN",
+    "e4a": "OTTHON",
+    "e4b": "EDZŐTEREMBEN",
+    "e3n1": "Hátrafelé kitörés",
+    "e3s1": "3x10 lábanként",
+    "e3s2": "3x10 lábanként",
+    "e4s1": "3x10 lábanként",
+    "e3n2": "Sétáló kitörés kézisúlyzóval",
+    "e4n1": "Egylábas román felhúzás",
+    "e4n2": "Román felhúzás kézisúlyzóval",
+    "astuce": "*TIPP:* UGYANAZ A TEMPÓ OTTHON ÉS AZ EDZŐTEREMBEN.",
+    "bloc1": "A farizmod *a konyhában* is épül.",
+    "bloc2": "Megmutatom, én mit csinálok ↓"
+   },
+   "sr": {
+    "titre": "Vežbe 3 i 4",
+    "sous": "Isti pokret, drugi rekviziti.",
+    "e3": "3. Iskorak",
+    "e4": "4. Pregib",
+    "e3a": "KOD KUĆE",
+    "e3b": "U TERETANI",
+    "e4a": "KOD KUĆE",
+    "e4b": "U TERETANI",
+    "e3n1": "Iskorak unazad",
+    "e3s1": "3x10 po nozi",
+    "e3s2": "3x10 po nozi",
+    "e4s1": "3x10 po nozi",
+    "e3n2": "Hodajući iskoraci s bučicama",
+    "e4n1": "Rumunsko mrtvo na jednoj nozi",
+    "e4n2": "Rumunsko mrtvo s bučicama",
+    "astuce": "*SAVET:* ISTI TEMPO KOD KUĆE I U TERETANI.",
+    "bloc1": "Gluteus raste i *u kuhinji.*",
+    "bloc2": "Evo šta ja radim ↓"
+   },
+   "it": {
+    "titre": "Esercizi 3 e 4",
+    "sous": "Stesso movimento, attrezzi diversi.",
+    "e3": "3. Affondo",
+    "e4": "4. Hinge",
+    "e3a": "A CASA",
+    "e3b": "IN PALESTRA",
+    "e4a": "A CASA",
+    "e4b": "IN PALESTRA",
+    "e3n1": "Affondo indietro",
+    "e3s1": "3x10 per gamba",
+    "e3s2": "3x10 per gamba",
+    "e4s1": "3x10 per gamba",
+    "e3n2": "Affondi camminati con manubri",
+    "e4n1": "Stacco rumeno a una gamba",
+    "e4n2": "Stacco rumeno con manubri",
+    "astuce": "*CONSIGLIO:* STESSO RITMO A CASA E IN PALESTRA.",
+    "bloc1": "I glutei crescono anche *in cucina.*",
+    "bloc2": "Ecco cosa faccio io ↓"
+   },
+   "ro": {
+    "titre": "Exercițiile 3 și 4",
+    "sous": "Aceeași mișcare, alte unelte.",
+    "e3": "3. Fandare",
+    "e4": "4. Hinge",
+    "e3a": "ACASĂ",
+    "e3b": "LA SALĂ",
+    "e4a": "ACASĂ",
+    "e4b": "LA SALĂ",
+    "e3n1": "Fandare înapoi",
+    "e3s1": "3x10 pe picior",
+    "e3s2": "3x10 pe picior",
+    "e4s1": "3x10 pe picior",
+    "e3n2": "Fandări din mers cu gantere",
+    "e4n1": "Îndreptări românești pe un picior",
+    "e4n2": "Îndreptări românești cu gantere",
+    "astuce": "*SFAT:* ACELAȘI RITM ACASĂ ȘI LA SALĂ.",
+    "bloc1": "Fesierii cresc și *în bucătărie.*",
+    "bloc2": "Uite ce fac eu ↓"
+   },
+   "pt-BR": {
+    "titre": "Exercícios 3 e 4",
+    "sous": "Mesmo movimento, outros equipamentos.",
+    "e3": "3. Afundo",
+    "e4": "4. Quadril",
+    "e3a": "EM CASA",
+    "e3b": "NA ACADEMIA",
+    "e4a": "EM CASA",
+    "e4b": "NA ACADEMIA",
+    "e3n1": "Afundo reverso",
+    "e3s1": "3x10 cada perna",
+    "e3s2": "3x10 cada perna",
+    "e4s1": "3x10 cada perna",
+    "e3n2": "Afundo andando com halteres",
+    "e4n1": "Stiff unilateral",
+    "e4n2": "Stiff com halteres",
+    "astuce": "*DICA:* MESMO RITMO EM CASA E NA ACADEMIA.",
+    "bloc1": "O glúteo também cresce *na cozinha.*",
+    "bloc2": "Olha o que eu faço ↓"
+   },
+   "tr": {
+    "titre": "3. ve 4. egzersiz",
+    "sous": "Aynı hareket, farklı ekipman.",
+    "e3": "3. Lunge",
+    "e4": "4. Hinge",
+    "e3a": "EVDE",
+    "e3b": "SALONDA",
+    "e4a": "EVDE",
+    "e4b": "SALONDA",
+    "e3n1": "Geriye lunge",
+    "e3s1": "3x10 her bacak",
+    "e3s2": "3x10 her bacak",
+    "e4s1": "3x10 her bacak",
+    "e3n2": "Dambılla yürüyen lunge",
+    "e4n1": "Tek bacak RDL",
+    "e4n2": "Dambıl RDL",
+    "astuce": "*İPUCU:* EVDE DE SALONDA DA AYNI TEMPO.",
+    "bloc1": "Kalçan *mutfakta* da gelişir.",
+    "bloc2": "Ben ne yapıyorum, bak ↓"
+   }
+  },
+  {
+   "image": "images/siennes/7700664665277304095/6.jpg",
+   "zones": [
+    {
+     "id": "logo",
+     "type": "efface",
+     "box": [
+      470,
+      176,
+      140,
+      98
+     ],
+     "lisse": true
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      50,
+      292,
+      980,
+      206
+     ],
+     "lignes": 2,
+     "vertical": "haut",
+     "taille": 129.2,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      46,
+      284,
+      990,
+      216
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      70,
+      530,
+      940,
+      172
+     ],
+     "lignes": 3,
+     "taille": 44.7,
+     "pas": 1.18,
+     "masque": "#1A0B07",
+     "efface": [
+      70,
+      526,
+      940,
+      180
+     ]
+    },
+    {
+     "id": "telephone",
+     "type": "efface",
+     "box": [
+      180,
+      768,
+      290,
+      604
+     ],
+     "fond": "#FAF4E6"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      172,
+      774,
+      301,
+      590
+     ]
+    },
+    {
+     "id": "bas_fond",
+     "type": "efface",
+     "box": [
+      40,
+      1646,
+      1000,
+      120
+     ],
+     "lisse": "sans-bas"
+    },
+    {
+     "id": "bas",
+     "type": "texte",
+     "police": "sans",
+     "policeAccent": "sansGras",
+     "couleur": "#14100C",
+     "accent": "#E86A22",
+     "box": [
+      60,
+      1652,
+      960,
+      104
+     ],
+     "lignes": 2,
+     "pas": 1.25,
+     "taille": 33.5
+    }
+   ],
+   "en": {
+    "titre": "ROUNDER GLUTES\nSTART ON YOUR PLATE",
+    "sous": "Five exercises are the easy part. If you don't eat enough protein, your glutes have nothing to build with and stop changing.",
+    "bas": "What actually changed things for me: tracking my plates with the *Calyra app.*",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "titre": "A KEREKEBB FARIZOM\nA TÁNYÉRODON KEZDŐDIK",
+    "sous": "Az öt gyakorlat a könnyebb rész. Ha nem eszel elég fehérjét, a farizmodnak nincs miből épülnie, és nem változik.",
+    "bas": "Ami nálam tényleg mindent megváltoztatott: a *Calyra alkalmazással* követem a tányéromat.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "titre": "OBLIJI GLUTEUS\nPOČINJE NA TANJIRU",
+    "sous": "Pet vežbi je lakši deo. Ako ne jedeš dovoljno proteina, gluteus nema od čega da raste i prestaje da se menja.",
+    "bas": "Ono što je meni zaista sve promenilo: pratim svoje obroke u *aplikaciji Calyra.*",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "titre": "GLUTEI PIÙ TONDI\nINIZIANO NEL PIATTO",
+    "sous": "Cinque esercizi sono la parte facile. Se non mangi abbastanza proteine, i glutei non hanno con cosa crescere e smettono di cambiare.",
+    "bas": "Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con *l’app Calyra.*",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "titre": "FESIERII ROTUNZI\nÎNCEP DIN FARFURIE",
+    "sous": "Cele cinci exerciții sunt partea ușoară. Dacă nu mănânci destule proteine, fesierii n-au din ce să crească și nu se mai schimbă.",
+    "bas": "Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în *aplicația Calyra.*",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "titre": "O GLÚTEO REDONDO\nCOMEÇA NO PRATO",
+    "sous": "Cinco exercícios são a parte fácil. Se você não come proteína suficiente, o glúteo não tem com o que crescer e para de mudar.",
+    "bas": "O que realmente mudou tudo pra mim: registrar meus pratos no *app Calyra.*",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "titre": "YUVARLAK KALÇA\nTABAKTA BAŞLAR",
+    "sous": "Beş egzersiz işin kolay kısmı. Yeterince protein yemezsen kalçanın gelişecek malzemesi olmaz ve değişmeyi bırakır.",
+    "bas": "Benim için her şeyi gerçekten değiştiren şey: tabaklarımı *Calyra uygulamasıyla* takip etmek.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7700664665277304095/4.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      56,
+      206,
+      840,
+      142
+     ],
+     "lignes": 1,
+     "taille": 200.7,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      52,
+      198,
+      772,
+      156
+     ],
+     "align": "gauche"
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      50,
+      378,
+      980,
+      98
+     ],
+     "lignes": 1,
+     "taille": 103,
+     "pas": 1.15,
+     "masque": "#1A0B07",
+     "efface": [
+      46,
+      372,
+      990,
+      108
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      180,
+      560,
+      800,
+      96
+     ],
+     "lignes": 1,
+     "taille": 114.5,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      172,
+      554,
+      440,
+      106
+     ],
+     "align": "gauche"
+    },
+    {
+     "id": "e5a",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#E86A22",
+     "box": [
+      101,
+      697,
+      232,
+      53
+     ],
+     "lignes": 1,
+     "taille": 35.8,
+     "masque": "#E86A22",
+     "efface": [
+      107,
+      704,
+      220,
+      39
+     ]
+    },
+    {
+     "id": "e5b",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#E86A22",
+     "box": [
+      597,
+      697,
+      274,
+      53
+     ],
+     "lignes": 1,
+     "taille": 35.8,
+     "masque": "#E86A22",
+     "efface": [
+      603,
+      704,
+      262,
+      39
+     ]
+    },
+    {
+     "id": "e5n1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      86,
+      768,
+      430,
+      40
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 35.5,
+     "masque": "#14100C",
+     "efface": [
+      80,
+      764,
+      360,
+      48
+     ],
+     "tailles": {
+      "en": 35.5,
+      "hu": 34.8,
+      "sr": 35.5,
+      "it": 35.5,
+      "ro": 35.5,
+      "pt-BR": 35.5,
+      "tr": 35.5
+     }
+    },
+    {
+     "id": "e5s1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      86,
+      816,
+      440,
+      40
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 35.5,
+     "masque": "#14100C",
+     "efface": [
+      80,
+      812,
+      220,
+      48
+     ],
+     "tailles": {
+      "en": 34.3,
+      "hu": 29,
+      "sr": 33.5,
+      "it": 27.5,
+      "ro": 30.8,
+      "pt-BR": 26.8,
+      "tr": 28.7
+     }
+    },
+    {
+     "id": "e5n2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      586,
+      768,
+      414,
+      40
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 35.5,
+     "masque": "#14100C",
+     "efface": [
+      580,
+      764,
+      264,
+      48
+     ],
+     "tailles": {
+      "en": 35.5,
+      "hu": 34.8,
+      "sr": 35.5,
+      "it": 35.5,
+      "ro": 35.5,
+      "pt-BR": 35.5,
+      "tr": 35.5
+     }
+    },
+    {
+     "id": "e5s2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      586,
+      816,
+      254,
+      40
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 35.5,
+     "masque": "#14100C",
+     "efface": [
+      580,
+      812,
+      262,
+      48
+     ],
+     "tailles": {
+      "en": 34.3,
+      "hu": 29,
+      "sr": 33.5,
+      "it": 27.5,
+      "ro": 30.8,
+      "pt-BR": 26.8,
+      "tr": 28.7
+     }
+    },
+    {
+     "id": "astuce_fond",
+     "type": "efface",
+     "box": [
+      104,
+      1342,
+      390,
+      60
+     ],
+     "lisse": true
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "sansDemi",
+     "espacement": 0.15,
+     "couleur": "#E86A22",
+     "box": [
+      112,
+      1346,
+      420,
+      52
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "pas": 1.25,
+     "taille": 21.6
+    },
+    {
+     "id": "souvent",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      312,
+      1510,
+      690,
+      90
+     ],
+     "lignes": 1,
+     "taille": 112.8,
+     "pas": 1,
+     "masque": "#1A0B07",
+     "efface": [
+      306,
+      1506,
+      566,
+      96
+     ],
+     "align": "gauche"
+    },
+    {
+     "id": "souvent2",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      314,
+      1618,
+      700,
+      70
+     ],
+     "lignes": 1,
+     "taille": 52.9,
+     "pas": 1.15,
+     "masque": "#1A0B07",
+     "efface": [
+      306,
+      1612,
+      700,
+      78
+     ],
+     "align": "gauche"
+    }
+   ],
+   "en": {
+    "titre": "Exercise 5",
+    "sous": "Finish with a kickback.",
+    "e5": "Kickback",
+    "e5a": "AT HOME",
+    "e5b": "AT THE GYM",
+    "e5n1": "banded donkey kick",
+    "e5s1": "3x15 per leg",
+    "e5n2": "cable kickback",
+    "e5s2": "3x12-15 per leg",
+    "astuce": "TIP: PAUSE A BEAT\nAT THE TOP OF EACH KICK.",
+    "souvent": "HOW OFTEN",
+    "souvent2": "Train glutes 2 to 3 times a week."
+   },
+   "hu": {
+    "titre": "5. gyakorlat",
+    "sous": "Zárj egy hátrarúgással.",
+    "e5": "Hátrarúgás",
+    "e5a": "OTTHON",
+    "e5b": "EDZŐTEREMBEN",
+    "e5n1": "hátrarúgás gumiszalaggal",
+    "e5s1": "3x15 lábanként",
+    "e5n2": "kábeles hátrarúgás",
+    "e5s2": "3x12-15 lábanként",
+    "astuce": "TIPP: TARTSD EGY PILLANATIG\nMINDEN RÚGÁS TETEJÉN.",
+    "souvent": "MILYEN GYAKRAN",
+    "souvent2": "Edzd a farizmod hetente 2-3 alkalommal."
+   },
+   "sr": {
+    "titre": "Vežba 5",
+    "sous": "Završi zamahom unazad.",
+    "e5": "Zamah unazad",
+    "e5a": "KOD KUĆE",
+    "e5b": "U TERETANI",
+    "e5n1": "zamah unazad s gumom",
+    "e5s1": "3x15 po nozi",
+    "e5n2": "zamah unazad na sajli",
+    "e5s2": "3x12-15 po nozi",
+    "astuce": "SAVET: ZASTANI NA TRENUTAK\nNA VRHU SVAKOG ZAMAHA.",
+    "souvent": "KOLIKO ČESTO",
+    "souvent2": "Treniraj gluteus 2 do 3 puta nedeljno."
+   },
+   "it": {
+    "titre": "Esercizio 5",
+    "sous": "Chiudi con un kickback.",
+    "e5": "Kickback",
+    "e5a": "A CASA",
+    "e5b": "IN PALESTRA",
+    "e5n1": "donkey kick con elastico",
+    "e5s1": "3x15 per gamba",
+    "e5n2": "kickback al cavo",
+    "e5s2": "3x12-15 per gamba",
+    "astuce": "CONSIGLIO: FERMATI UN ATTIMO\nIN CIMA A OGNI CALCIO.",
+    "souvent": "QUANTO SPESSO",
+    "souvent2": "Allena i glutei 2 o 3 volte a settimana."
+   },
+   "ro": {
+    "titre": "Exercițiul 5",
+    "sous": "Încheie cu un kickback.",
+    "e5": "Kickback",
+    "e5a": "ACASĂ",
+    "e5b": "LA SALĂ",
+    "e5n1": "donkey kick cu bandă",
+    "e5s1": "3x15 pe picior",
+    "e5n2": "kickback la cablu",
+    "e5s2": "3x12-15 pe picior",
+    "astuce": "SFAT: OPREȘTE-TE O CLIPĂ\nSUS, LA FIECARE LOVITURĂ.",
+    "souvent": "CÂT DE DES",
+    "souvent2": "Antrenează fesierii de 2-3 ori pe săptămână."
+   },
+   "pt-BR": {
+    "titre": "Exercício 5",
+    "sous": "Termine com um coice.",
+    "e5": "Coice",
+    "e5a": "EM CASA",
+    "e5b": "NA ACADEMIA",
+    "e5n1": "coice com elástico",
+    "e5s1": "3x15 cada perna",
+    "e5n2": "coice na polia",
+    "e5s2": "3x12-15 cada perna",
+    "astuce": "DICA: SEGURE UM INSTANTE\nNO ALTO DE CADA COICE.",
+    "souvent": "COM QUE FREQUÊNCIA",
+    "souvent2": "Treine glúteos 2 a 3 vezes por semana."
+   },
+   "tr": {
+    "titre": "5. egzersiz",
+    "sous": "Bir kickback ile bitir.",
+    "e5": "Kickback",
+    "e5a": "EVDE",
+    "e5b": "SALONDA",
+    "e5n1": "bantlı donkey kick",
+    "e5s1": "3x15 her bacak",
+    "e5n2": "kablolu kickback",
+    "e5s2": "3x12-15 her bacak",
+    "astuce": "İPUCU: HER TEKMENİN TEPESİNDE\nBİR AN BEKLE.",
+    "souvent": "NE SIKLIKLA",
+    "souvent2": "Kalçanı haftada 2-3 kez çalıştır."
+   }
+  },
+  {
+   "image": "images/siennes/7700664665277304095/5.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "serif",
+     "espacement": -0.05,
+     "couleur": "#1A0B07",
+     "box": [
+      58,
+      232,
+      560,
+      296
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 194.7,
+     "pas": 1.02,
+     "masque": "#1A0B07",
+     "efface": [
+      52,
+      222,
+      560,
+      312
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      60,
+      560,
+      560,
+      116
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "taille": 50.6,
+     "pas": 1.12,
+     "masque": "#1A0B07",
+     "efface": [
+      54,
+      552,
+      546,
+      122
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      362,
+      776,
+      419,
+      58
+     ],
+     "lignes": 1,
+     "taille": 33,
+     "masque": "#2A1A10",
+     "efface": [
+      368,
+      783,
+      407,
+      44
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      358,
+      864,
+      640,
+      96
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.28,
+     "taille": 38.7,
+     "masque": "#14100C",
+     "efface": [
+      350,
+      858,
+      520,
+      102
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      362,
+      1072,
+      499,
+      58
+     ],
+     "lignes": 1,
+     "taille": 33,
+     "masque": "#2A1A10",
+     "efface": [
+      368,
+      1079,
+      487,
+      44
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      358,
+      1162,
+      640,
+      96
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.28,
+     "taille": 38.7,
+     "masque": "#14100C",
+     "efface": [
+      350,
+      1156,
+      520,
+      102
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#2A1A10",
+     "box": [
+      362,
+      1372,
+      369,
+      58
+     ],
+     "lignes": 1,
+     "taille": 33,
+     "masque": "#2A1A10",
+     "efface": [
+      368,
+      1379,
+      357,
+      44
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#14100C",
+     "box": [
+      358,
+      1464,
+      640,
+      96
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.28,
+     "taille": 38.7,
+     "masque": "#14100C",
+     "efface": [
+      350,
+      1458,
+      520,
+      102
+     ]
+    },
+    {
+     "id": "astuce_fond",
+     "type": "efface",
+     "box": [
+      140,
+      1618,
+      800,
+      64
+     ],
+     "lisse": true
+    },
+    {
+     "id": "logo",
+     "type": "efface",
+     "box": [
+      500,
+      1684,
+      80,
+      55
+     ],
+     "lisse": "sans-bas"
+    },
+    {
+     "id": "astuce",
+     "type": "texte",
+     "police": "sansDemi",
+     "espacement": 0.15,
+     "couleur": "#E86A22",
+     "box": [
+      120,
+      1622,
+      840,
+      56
+     ],
+     "lignes": 2,
+     "pas": 1.3,
+     "taille": 20.8
+    },
+    {
+     "id": "fin",
+     "type": "texte",
+     "police": "italique",
+     "espacement": -0.02,
+     "couleur": "#1A0B07",
+     "box": [
+      80,
+      1744,
+      920,
+      56
+     ],
+     "lignes": 1,
+     "taille": 41.8,
+     "pas": 1.15,
+     "masque": "#1A0B07",
+     "efface": [
+      140,
+      1740,
+      800,
+      60
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Make it\nwork",
+    "sous": "Three habits that matter\nmore than the exercise list.",
+    "t1": "ADD A REP FIRST",
+    "p1": "Then add weight when the\nreps feel clean.",
+    "t2": "REST 60-90 SECONDS",
+    "p2": "Enough to go again with\ngood form.",
+    "t3": "WRITE IT DOWN",
+    "p3": "If you can't see progress,\nyou can't build on it.",
+    "astuce": "TIP: A NOTEBOOK WORKS: DATE, WEIGHT AND REPS\nAFTER EVERY SESSION.",
+    "fin": "Rounder takes time. Consistency does the work."
+   },
+   "hu": {
+    "titre": "Hogy\nműködjön",
+    "sous": "Három szokás, ami többet számít\na gyakorlatok listájánál.",
+    "t1": "ELŐBB EGY ISMÉTLÉS",
+    "p1": "Súlyt akkor tegyél rá,\nha az ismétlések tiszták.",
+    "t2": "PIHENJ 60-90 MÁSODPERCET",
+    "p2": "Épp elég, hogy jó\ntechnikával folytasd.",
+    "t3": "ÍRD LE",
+    "p3": "Ha nem látod a fejlődést,\nnem tudsz rá építeni.",
+    "astuce": "TIPP: EGY FÜZET IS JÓ: DÁTUM, SÚLY, ISMÉTLÉS\nMINDEN EDZÉS UTÁN.",
+    "fin": "A kerekebb forma időbe telik. A kitartás dolgozik."
+   },
+   "sr": {
+    "titre": "Neka\nproradi",
+    "sous": "Tri navike koje znače više\nod spiska vežbi.",
+    "t1": "PRVO JEDNO PONAVLJANJE",
+    "p1": "Teg dodaj kad ponavljanja\nbudu čista.",
+    "t2": "ODMOR 60-90 SEKUNDI",
+    "p2": "Dovoljno da nastaviš\ns dobrom tehnikom.",
+    "t3": "ZAPIŠI",
+    "p3": "Ako ne vidiš napredak,\nne možeš da gradiš na njemu.",
+    "astuce": "SAVET: DOVOLJNA JE SVESKA: DATUM, TEG I PONAVLJANJA\nPOSLE SVAKOG TRENINGA.",
+    "fin": "Za obline treba vremena. Doslednost radi posao."
+   },
+   "it": {
+    "titre": "Fallo\nfunzionare",
+    "sous": "Tre abitudini che contano più\ndella lista di esercizi.",
+    "t1": "PRIMA UNA RIPETIZIONE",
+    "p1": "Aggiungi peso quando le\nripetizioni sono pulite.",
+    "t2": "RECUPERO 60-90 SECONDI",
+    "p2": "Abbastanza per ripartire\ncon una buona tecnica.",
+    "t3": "SCRIVILO",
+    "p3": "Se non vedi i progressi,\nnon puoi costruirci sopra.",
+    "astuce": "CONSIGLIO: BASTA UN QUADERNO: DATA, PESO E RIPETIZIONI\nDOPO OGNI ALLENAMENTO.",
+    "fin": "Ci vuole tempo. È la costanza a fare il lavoro."
+   },
+   "ro": {
+    "titre": "Ca să\nmeargă",
+    "sous": "Trei obiceiuri care contează\nmai mult decât lista de exerciții.",
+    "t1": "ÎNTÂI O REPETARE",
+    "p1": "Adaugă greutate când\nrepetările ies curat.",
+    "t2": "PAUZĂ 60-90 SECUNDE",
+    "p2": "Destul cât să reiei\ncu tehnică bună.",
+    "t3": "NOTEAZĂ",
+    "p3": "Dacă nu vezi progresul,\nnu poți construi pe el.",
+    "astuce": "SFAT: E DESTUL UN CAIET: DATA, GREUTATEA ȘI REPETĂRILE\nDUPĂ FIECARE ANTRENAMENT.",
+    "fin": "Forma rotundă cere timp. Constanța face treaba."
+   },
+   "pt-BR": {
+    "titre": "Faça\nfuncionar",
+    "sous": "Três hábitos que importam mais\nque a lista de exercícios.",
+    "t1": "PRIMEIRO UMA REPETIÇÃO",
+    "p1": "Aumente a carga quando as\nrepetições saírem limpas.",
+    "t2": "DESCANSE 60-90 SEGUNDOS",
+    "p2": "O suficiente para repetir\ncom boa técnica.",
+    "t3": "ANOTE",
+    "p3": "Se você não vê o progresso,\nnão consegue evoluir.",
+    "astuce": "DICA: UM CADERNO RESOLVE: DATA, CARGA E REPETIÇÕES\nDEPOIS DE CADA TREINO.",
+    "fin": "Arredondar leva tempo. A constância faz o trabalho."
+   },
+   "tr": {
+    "titre": "İşe\nyarasın",
+    "sous": "Egzersiz listesinden daha\nönemli üç alışkanlık.",
+    "t1": "ÖNCE BİR TEKRAR",
+    "p1": "Tekrarlar temiz olunca\nağırlık ekle.",
+    "t2": "60-90 SANİYE DİNLEN",
+    "p2": "İyi formla yeniden\nbaşlamaya yeter.",
+    "t3": "NOT AL",
+    "p3": "İlerlemeyi göremezsen\nüzerine koyamazsın.",
+    "astuce": "İPUCU: BİR DEFTER YETER: TARİH, AĞIRLIK VE TEKRAR\nHER ANTRENMANDAN SONRA.",
+    "fin": "Yuvarlak kalça zaman ister. İşi düzen yapar."
+   }
+  }
+ ]
+}

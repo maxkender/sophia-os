@@ -1,0 +1,469 @@
+{
+ "id": "cg-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+  "vues": 3800000,
+  "publie_le": "2026-06-03",
+  "accroche": "topics to research when you're bored"
+ },
+ "titre": {
+  "en": "topics to research when you’re bored",
+  "hu": "témák, amiknek utánanézhetsz, ha unatkozol",
+  "sr": "teme za istraživanje kad ti je dosadno",
+  "it": "argomenti da approfondire quando ti annoi",
+  "ro": "subiecte de explorat când te plictisești",
+  "pt-BR": "temas pra pesquisar quando bater o tédio",
+  "tr": "canın sıkıldığında araştırabileceğin konular"
+ },
+ "legendes": {
+  "en": "research these when you’re bored 📚\n\n#itgirl #neuroscience #culture #richgirl #glowup",
+  "hu": "nézz utána ezeknek, ha unatkozol 📚\n\n#itgirl #tanulás #önfejlesztés #pszichológia #glowup",
+  "sr": "istraži ovo kad ti je dosadno 📚\n\n#itgirl #učenje #samorazvoj #psihologija #glowup",
+  "it": "approfondisci questi quando ti annoi 📚\n\n#itgirl #darkacademia #imparare #psicologia #glowup",
+  "ro": "caută astea când te plictisești 📚\n\n#itgirl #invatare #dezvoltarepersonala #psihologie #glowup",
+  "pt-BR": "pesquisa isso quando bater o tédio 📚\n\n#itgirl #darkacademia #aprender #psicologia #glowup",
+  "tr": "canın sıkıldığında bunları araştır 📚\n\n#itgirl #öğrenmek #kişiselgelişim #psikoloji #glowup"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7593689759672339218"
+ },
+ "notes": "Son post le plus vu (« topics to research when you're bored », 3/06, 3,8 M vues, 10 slides), le premier de la liste de l'AGENT.md. Remake SANS IA : ses photos au pixel près (images/source/7647219714837450006), son titre de couverture effacé par retouche et réécrit en Playfair Display, ses neuf cartes blanches redessinées par-dessus les siennes (Inter, ses tailles mesurées) dans les 7 langues du palier 1. Slide 6 : sa carte « Culture » (la fille au sac dans la bibliothèque) devient la carte « Art » (six notions vraies, autres que celles de cg-001 : ténébrisme, trompe-l'œil, préraphaélites, pointillisme, Art nouveau, Bauhaus) avec le conseil Artura en gras et le LOGO d'Artura à droite du titre ; jamais une capture de l'appli. Slide 4 : le nom de l'hôtel sur le parapluie (« CLARIDGE'S », une marque) pixellisé (zone flou). Ses autres cartes : ses sujets, traduits à la main. Visages : des passantes et des filles de dos ou de profil, aucune célébrité reconnue au zoom.",
+ "images": {
+  "images/source/7647219714837450006/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 1
+  },
+  "images/source/7647219714837450006/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 2
+  },
+  "images/source/7647219714837450006/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 3
+  },
+  "images/source/7647219714837450006/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 4
+  },
+  "images/source/7647219714837450006/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 5
+  },
+  "images/source/7647219714837450006/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 6
+  },
+  "images/source/7647219714837450006/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 7
+  },
+  "images/source/7647219714837450006/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 8
+  },
+  "images/source/7647219714837450006/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 9
+  },
+  "images/source/7647219714837450006/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7647219714837450006",
+   "slide": 10
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7647219714837450006/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      115,
+      770,
+      900,
+      240
+     ],
+     "taille": 104
+    }
+   ],
+   "en": {
+    "t": "topics to research\nwhen you’re bored"
+   },
+   "hu": {
+    "t": "témák, amiknek\nutánanézhetsz,\nha unatkozol"
+   },
+   "sr": {
+    "t": "teme za istraživanje\nkad ti je dosadno"
+   },
+   "it": {
+    "t": "argomenti da\napprofondire\nquando ti annoi"
+   },
+   "ro": {
+    "t": "subiecte de explorat\ncând te plictisești"
+   },
+   "pt-BR": {
+    "t": "temas pra pesquisar\nquando bater o tédio"
+   },
+   "tr": {
+    "t": "canın sıkıldığında\naraştırabileceğin\nkonular"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/2.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      90,
+      76,
+      556,
+      485
+     ],
+     "taille": 28
+    }
+   ],
+   "en": {
+    "c": "Psychology\n- The bystander effect\n- Love bombing\n- Emotional permanence\n- Trauma bonding\n- Decision fatigue\n- The Barnum effect\n- Repression\n- Identity formation\n- The mere exposure effect"
+   },
+   "hu": {
+    "c": "Pszichológia\n- A bámészkodóhatás\n- Love bombing\n- Érzelmi állandóság\n- Traumakötődés\n- Döntési fáradtság\n- A Barnum-hatás\n- Elfojtás\n- Identitásformálódás\n- Az ismertségi hatás"
+   },
+   "sr": {
+    "c": "Psihologija\n- Efekat posmatrača\n- Love bombing\n- Emocionalna postojanost\n- Traumatska vezanost\n- Zamor od odlučivanja\n- Barnumov efekat\n- Potiskivanje\n- Formiranje identiteta\n- Efekat puke izloženosti"
+   },
+   "it": {
+    "c": "Psicologia\n- L’effetto spettatore\n- Love bombing\n- Permanenza emotiva\n- Legame traumatico\n- Affaticamento decisionale\n- L’effetto Barnum\n- Rimozione\n- Formazione dell’identità\n- L’effetto di mera esposizione"
+   },
+   "ro": {
+    "c": "Psihologie\n- Efectul spectatorului\n- Love bombing\n- Permanența emoțională\n- Atașamentul traumatic\n- Oboseala decizională\n- Efectul Barnum\n- Refularea\n- Formarea identității\n- Efectul expunerii repetate"
+   },
+   "pt-BR": {
+    "c": "Psicologia\n- O efeito espectador\n- Love bombing\n- Permanência emocional\n- Vínculo traumático\n- Fadiga de decisão\n- O efeito Barnum\n- Repressão\n- Formação da identidade\n- O efeito de mera exposição"
+   },
+   "tr": {
+    "c": "Psikoloji\n- Seyirci etkisi\n- Love bombing\n- Duygusal süreklilik\n- Travma bağı\n- Karar yorgunluğu\n- Barnum etkisi\n- Bastırma\n- Kimlik oluşumu\n- Salt maruz kalma etkisi"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/3.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      528,
+      822,
+      480,
+      427
+     ],
+     "taille": 24
+    }
+   ],
+   "en": {
+    "c": "Philosophy\n- Panpsychism\n- The Ship of Theseus\n- Pascal’s wager\n- Ethical egoism\n- Postmodernism\n- Solipsism\n- The veil of ignorance\n- Virtue ethics\n- Infinite regress\n- Simulation theory"
+   },
+   "hu": {
+    "c": "Filozófia\n- Pánpszichizmus\n- Thészeusz hajója\n- Pascal fogadása\n- Etikai egoizmus\n- Posztmodernizmus\n- Szolipszizmus\n- A tudatlanság fátyla\n- Erényetika\n- Végtelen regresszus\n- Szimulációs elmélet"
+   },
+   "sr": {
+    "c": "Filozofija\n- Panpsihizam\n- Tezejev brod\n- Paskalova opklada\n- Etički egoizam\n- Postmodernizam\n- Solipsizam\n- Veo neznanja\n- Etika vrline\n- Beskonačni regres\n- Teorija simulacije"
+   },
+   "it": {
+    "c": "Filosofia\n- Panpsichismo\n- La nave di Teseo\n- La scommessa di Pascal\n- Egoismo etico\n- Postmodernismo\n- Solipsismo\n- Il velo d’ignoranza\n- Etica delle virtù\n- Regresso all’infinito\n- Teoria della simulazione"
+   },
+   "ro": {
+    "c": "Filozofie\n- Panpsihismul\n- Corabia lui Tezeu\n- Pariul lui Pascal\n- Egoismul etic\n- Postmodernismul\n- Solipsismul\n- Vălul ignoranței\n- Etica virtuții\n- Regresul la infinit\n- Teoria simulării"
+   },
+   "pt-BR": {
+    "c": "Filosofia\n- Pampsiquismo\n- O navio de Teseu\n- A aposta de Pascal\n- Egoísmo ético\n- Pós-modernismo\n- Solipsismo\n- O véu da ignorância\n- Ética das virtudes\n- Regressão infinita\n- Teoria da simulação"
+   },
+   "tr": {
+    "c": "Felsefe\n- Panpsişizm\n- Theseus’un gemisi\n- Pascal’ın bahsi\n- Etik egoizm\n- Postmodernizm\n- Solipsizm\n- Cehalet peçesi\n- Erdem etiği\n- Sonsuz geriye gidiş\n- Simülasyon teorisi"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/4.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      195,
+      95,
+      230,
+      95
+     ]
+    },
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      79,
+      846,
+      538,
+      363
+     ],
+     "taille": 26
+    }
+   ],
+   "en": {
+    "c": "International Relations\n- Neocolonialism\n- Populism\n- Nationalism\n- Soft authoritarianism\n- The military-industrial complex\n- Geopolitical strategy\n- Proxy wars"
+   },
+   "hu": {
+    "c": "Nemzetközi kapcsolatok\n- Neokolonializmus\n- Populizmus\n- Nacionalizmus\n- Puha autoritarizmus\n- A katonai-ipari komplexum\n- Geopolitikai stratégia\n- Proxyháborúk"
+   },
+   "sr": {
+    "c": "Međunarodni odnosi\n- Neokolonijalizam\n- Populizam\n- Nacionalizam\n- Meki autoritarizam\n- Vojno-industrijski kompleks\n- Geopolitička strategija\n- Ratovi preko posrednika"
+   },
+   "it": {
+    "c": "Relazioni internazionali\n- Neocolonialismo\n- Populismo\n- Nazionalismo\n- Autoritarismo morbido\n- Il complesso militare-industriale\n- Strategia geopolitica\n- Guerre per procura"
+   },
+   "ro": {
+    "c": "Relații internaționale\n- Neocolonialismul\n- Populismul\n- Naționalismul\n- Autoritarismul blând\n- Complexul militar-industrial\n- Strategia geopolitică\n- Războaiele prin intermediari"
+   },
+   "pt-BR": {
+    "c": "Relações internacionais\n- Neocolonialismo\n- Populismo\n- Nacionalismo\n- Autoritarismo brando\n- O complexo militar-industrial\n- Estratégia geopolítica\n- Guerras por procuração"
+   },
+   "tr": {
+    "c": "Uluslararası İlişkiler\n- Yeni sömürgecilik\n- Popülizm\n- Milliyetçilik\n- Yumuşak otoriterlik\n- Askerî-sınai kompleks\n- Jeopolitik strateji\n- Vekâlet savaşları"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/5.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      88,
+      823,
+      532,
+      451
+     ],
+     "taille": 26.5
+    }
+   ],
+   "en": {
+    "c": "Finance\n- Hyperinflation\n- Venture debt\n- Short selling\n- Monopoly power\n- Recession indicators\n- Leveraged buyouts\n- Speculative markets\n- Wealth inequality\n- Venture scaling"
+   },
+   "hu": {
+    "c": "Pénzügyek\n- Hiperinfláció\n- Kockázati hitel\n- Short ügyletek\n- Monopolhelyzet\n- Recessziós jelek\n- Tőkeáttételes kivásárlás\n- Spekulatív piacok\n- Vagyoni egyenlőtlenség\n- Startupok skálázása"
+   },
+   "sr": {
+    "c": "Finansije\n- Hiperinflacija\n- Rizični dug\n- Kratka prodaja\n- Monopolska moć\n- Pokazatelji recesije\n- Otkupi uz zaduženje\n- Špekulativna tržišta\n- Nejednakost bogatstva\n- Skaliranje startapa"
+   },
+   "it": {
+    "c": "Finanza\n- Iperinflazione\n- Venture debt\n- Vendite allo scoperto\n- Potere di monopolio\n- Indicatori di recessione\n- Leveraged buyout\n- Mercati speculativi\n- Disuguaglianza della ricchezza\n- Crescita delle startup"
+   },
+   "ro": {
+    "c": "Finanțe\n- Hiperinflația\n- Datoria de tip venture\n- Vânzarea în lipsă\n- Puterea de monopol\n- Indicatorii de recesiune\n- Achizițiile prin îndatorare\n- Piețele speculative\n- Inegalitatea averii\n- Scalarea startup-urilor"
+   },
+   "pt-BR": {
+    "c": "Finanças\n- Hiperinflação\n- Venture debt\n- Venda a descoberto\n- Poder de monopólio\n- Indicadores de recessão\n- Aquisições alavancadas\n- Mercados especulativos\n- Desigualdade de riqueza\n- Escala de startups"
+   },
+   "tr": {
+    "c": "Finans\n- Hiperenflasyon\n- Girişim borcu\n- Açığa satış\n- Tekel gücü\n- Resesyon göstergeleri\n- Kaldıraçlı satın almalar\n- Spekülatif piyasalar\n- Servet eşitsizliği\n- Girişimlerin ölçeklenmesi"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/6.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      63,
+      844,
+      490,
+      438
+     ],
+     "taille": 26,
+     "artura": true,
+     "largeur": 600
+    }
+   ],
+   "en": {
+    "c": "Art\n- Tenebrism\n- Trompe-l’œil\n- The Pre-Raphaelites\n- Pointillism\n- Art Nouveau\n- The Bauhaus\n> Tip: to learn art fast, use an app like Artura: one great painting a day and the story behind it, in a few minutes."
+   },
+   "hu": {
+    "c": "Művészet\n- Tenebrizmus\n- Trompe-l’œil\n- A preraffaeliták\n- Pointillizmus\n- Szecesszió\n- A Bauhaus\n> Tipp: ha gyorsan akarsz tanulni a művészetről, használj egy olyan appot, mint az Artura: naponta egy nagy festmény és a története, pár perc alatt."
+   },
+   "sr": {
+    "c": "Umetnost\n- Tenebrizam\n- Trompe-l’œil\n- Prerafaeliti\n- Poentilizam\n- Secesija\n- Bauhaus\n> Savet: da brzo učiš o umetnosti, koristi aplikaciju kao što je Artura: svaki dan jedna velika slika i priča iza nje, za par minuta."
+   },
+   "it": {
+    "c": "Arte\n- Tenebrismo\n- Trompe-l’œil\n- I preraffaelliti\n- Puntinismo\n- Art Nouveau\n- Il Bauhaus\n> Consiglio: per imparare l’arte in fretta, usa un’app come Artura: ogni giorno un grande dipinto e la sua storia, in pochi minuti."
+   },
+   "ro": {
+    "c": "Artă\n- Tenebrismul\n- Trompe-l’œil\n- Prerafaeliții\n- Pointilismul\n- Art Nouveau\n- Bauhausul\n> Sfat: ca să înveți artă repede, folosește o aplicație ca Artura: în fiecare zi un tablou celebru și povestea lui, în câteva minute."
+   },
+   "pt-BR": {
+    "c": "Arte\n- Tenebrismo\n- Trompe-l’œil\n- Os pré-rafaelitas\n- Pontilhismo\n- Art Nouveau\n- A Bauhaus\n> Dica: pra aprender arte rápido, use um app como o Artura: todo dia uma grande pintura e a história por trás dela, em poucos minutos."
+   },
+   "tr": {
+    "c": "Sanat\n- Tenebrizm\n- Trompe-l’œil\n- Prerafaelitler\n- Puantilizm\n- Art Nouveau\n- Bauhaus\n> İpucu: sanatı hızlıca öğrenmek için Artura gibi bir uygulama kullan: her gün büyük bir tablo ve arkasındaki hikâye, birkaç dakikada."
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/7.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      495,
+      783,
+      476,
+      421
+     ],
+     "taille": 28
+    }
+   ],
+   "en": {
+    "c": "Neuroscience\n- Dopamine detoxing\n- Neurodivergence\n- Phantom limb syndrome\n- The placebo effect\n- Brain mapping\n- Cognitive overload\n- Oxytocin and bonding\n- Neural pathways"
+   },
+   "hu": {
+    "c": "Idegtudomány\n- Dopaminböjt\n- Neurodivergencia\n- Fantomvégtag-szindróma\n- A placebohatás\n- Agytérképezés\n- Kognitív túlterhelés\n- Az oxitocin és a kötődés\n- Idegpályák"
+   },
+   "sr": {
+    "c": "Neuronauka\n- Dopaminski detoks\n- Neurodivergentnost\n- Sindrom fantomskog uda\n- Placebo efekat\n- Mapiranje mozga\n- Kognitivno preopterećenje\n- Oksitocin i vezivanje\n- Neuronski putevi"
+   },
+   "it": {
+    "c": "Neuroscienze\n- Detox da dopamina\n- Neurodivergenza\n- Sindrome dell’arto fantasma\n- L’effetto placebo\n- Mappatura cerebrale\n- Sovraccarico cognitivo\n- Ossitocina e legame\n- Percorsi neurali"
+   },
+   "ro": {
+    "c": "Neuroștiință\n- Detoxul de dopamină\n- Neurodivergența\n- Sindromul membrului fantomă\n- Efectul placebo\n- Cartografierea creierului\n- Supraîncărcarea cognitivă\n- Oxitocina și atașamentul\n- Căile neuronale"
+   },
+   "pt-BR": {
+    "c": "Neurociência\n- Detox de dopamina\n- Neurodivergência\n- Síndrome do membro fantasma\n- O efeito placebo\n- Mapeamento cerebral\n- Sobrecarga cognitiva\n- Ocitocina e vínculo\n- Vias neurais"
+   },
+   "tr": {
+    "c": "Sinirbilim\n- Dopamin detoksu\n- Nöroçeşitlilik\n- Hayalet uzuv sendromu\n- Plasebo etkisi\n- Beyin haritalama\n- Bilişsel aşırı yük\n- Oksitosin ve bağ kurma\n- Sinir yolları"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      60,
+      761,
+      519,
+      418
+     ],
+     "taille": 26
+    }
+   ],
+   "en": {
+    "c": "Technology\n- Deepfakes\n- Generative AI\n- Data monopolies\n- Facial recognition systems\n- Neural interfaces\n- Digital immortality\n- Autonomous vehicles\n- Virtual reality ecosystems"
+   },
+   "hu": {
+    "c": "Technológia\n- Deepfake-ek\n- Generatív MI\n- Adatmonopóliumok\n- Arcfelismerő rendszerek\n- Agy-gép interfészek\n- Digitális halhatatlanság\n- Önvezető járművek\n- Virtuálisvalóság-ökoszisztémák"
+   },
+   "sr": {
+    "c": "Tehnologija\n- Dipfejkovi\n- Generativna veštačka inteligencija\n- Monopoli nad podacima\n- Sistemi za prepoznavanje lica\n- Neuronski interfejsi\n- Digitalna besmrtnost\n- Autonomna vozila\n- Ekosistemi virtuelne stvarnosti"
+   },
+   "it": {
+    "c": "Tecnologia\n- Deepfake\n- IA generativa\n- Monopoli dei dati\n- Sistemi di riconoscimento facciale\n- Interfacce neurali\n- Immortalità digitale\n- Veicoli autonomi\n- Ecosistemi di realtà virtuale"
+   },
+   "ro": {
+    "c": "Tehnologie\n- Deepfake-urile\n- IA generativă\n- Monopolurile de date\n- Sistemele de recunoaștere facială\n- Interfețele neuronale\n- Nemurirea digitală\n- Vehiculele autonome\n- Ecosistemele de realitate virtuală"
+   },
+   "pt-BR": {
+    "c": "Tecnologia\n- Deepfakes\n- IA generativa\n- Monopólios de dados\n- Sistemas de reconhecimento facial\n- Interfaces neurais\n- Imortalidade digital\n- Veículos autônomos\n- Ecossistemas de realidade virtual"
+   },
+   "tr": {
+    "c": "Teknoloji\n- Deepfake’ler\n- Üretken yapay zekâ\n- Veri tekelleri\n- Yüz tanıma sistemleri\n- Sinirsel arayüzler\n- Dijital ölümsüzlük\n- Otonom araçlar\n- Sanal gerçeklik ekosistemleri"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/9.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      533,
+      788,
+      498,
+      416
+     ],
+     "taille": 27
+    }
+   ],
+   "en": {
+    "c": "Fashion & Beauty\n- Color theory\n- Beauty standards\n- Quiet luxury\n- Facial harmony\n- Trend forecasting\n- The lipstick effect\n- Personal branding\n- Pretty privilege"
+   },
+   "hu": {
+    "c": "Divat és szépség\n- Színelmélet\n- Szépségideálok\n- Quiet luxury\n- Archarmónia\n- Trendelőrejelzés\n- A rúzshatás\n- Személyes márkaépítés\n- A szépség előnyei"
+   },
+   "sr": {
+    "c": "Moda i lepota\n- Teorija boja\n- Standardi lepote\n- Tihi luksuz\n- Harmonija lica\n- Predviđanje trendova\n- Efekat karmina\n- Lični brend\n- Privilegija lepote"
+   },
+   "it": {
+    "c": "Moda e bellezza\n- Teoria del colore\n- Standard di bellezza\n- Quiet luxury\n- Armonia del viso\n- Previsione delle tendenze\n- L’effetto rossetto\n- Personal branding\n- Il privilegio della bellezza"
+   },
+   "ro": {
+    "c": "Modă și frumusețe\n- Teoria culorilor\n- Standardele de frumusețe\n- Luxul discret\n- Armonia facială\n- Prognoza tendințelor\n- Efectul rujului\n- Brandingul personal\n- Privilegiul frumuseții"
+   },
+   "pt-BR": {
+    "c": "Moda e beleza\n- Teoria das cores\n- Padrões de beleza\n- Luxo silencioso\n- Harmonia facial\n- Previsão de tendências\n- O efeito batom\n- Marca pessoal\n- Privilégio da beleza"
+   },
+   "tr": {
+    "c": "Moda ve Güzellik\n- Renk teorisi\n- Güzellik standartları\n- Sessiz lüks\n- Yüz uyumu\n- Trend öngörüsü\n- Ruj etkisi\n- Kişisel marka\n- Güzellik ayrıcalığı"
+   }
+  },
+  {
+   "image": "images/source/7647219714837450006/10.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carte",
+     "box": [
+      594,
+      49,
+      463,
+      416
+     ],
+     "taille": 28
+    }
+   ],
+   "en": {
+    "c": "Pop Culture\n- Parasocial relationships\n- Stan culture\n- Rebrand culture\n- Internet fame cycles\n- Cancel culture\n- Reality TV psychology\n- Influencer commodification"
+   },
+   "hu": {
+    "c": "Popkultúra\n- Paraszociális kapcsolatok\n- Rajongói kultúra\n- Rebrand-kultúra\n- Internetes hírnévciklusok\n- Cancel culture\n- A valóságshow-k pszichológiája\n- Az influenszerek árucikké válása"
+   },
+   "sr": {
+    "c": "Pop kultura\n- Parasocijalni odnosi\n- Stan kultura\n- Kultura rebrendiranja\n- Ciklusi internet slave\n- Kultura otkazivanja\n- Psihologija rijalitija\n- Komercijalizacija influensera"
+   },
+   "it": {
+    "c": "Cultura pop\n- Relazioni parasociali\n- La cultura degli stan\n- La cultura del rebranding\n- I cicli della fama online\n- Cancel culture\n- Psicologia dei reality\n- La mercificazione degli influencer"
+   },
+   "ro": {
+    "c": "Cultură pop\n- Relațiile parasociale\n- Cultura fanilor\n- Cultura rebrandingului\n- Ciclurile faimei online\n- Cancel culture\n- Psihologia reality show-urilor\n- Comercializarea influencerilor"
+   },
+   "pt-BR": {
+    "c": "Cultura pop\n- Relações parassociais\n- Cultura stan\n- Cultura do rebranding\n- Ciclos de fama na internet\n- Cultura do cancelamento\n- Psicologia dos reality shows\n- A mercantilização dos influenciadores"
+   },
+   "tr": {
+    "c": "Pop Kültür\n- Parasosyal ilişkiler\n- Stan kültürü\n- Yeniden markalaşma kültürü\n- İnternet şöhreti döngüleri\n- Linç kültürü\n- Realite şov psikolojisi\n- Influencer’ların metalaşması"
+   }
+  }
+ ]
+}

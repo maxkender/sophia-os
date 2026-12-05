@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o457",
+  "type_bleo": "full_test",
+  "titre": "les choses à savoir sur la grèce antique avant de visiter athènes #athenes #histoire #pourtoi",
+  "musique_titre": "son original - martin",
+  "musique_url": "https://www.tiktok.com/music/son-original-martin-7513636940659559170",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Faits généraux et connus (Acropole et Parthénon dédié à Athéna, l'agora, la démocratie athénienne, le théâtre), sans date précise. Routine du 4/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées à partir de la 6 : « backed by science », accroches de plus de 120 caractères, accroche exigée bancale, « tinas ai », « neurosciences », « je notes », « ge things », « enterimarnt », « other then ».",
+  "slides": [
+    {
+      "position": 1,
+      "texte_overlay": "les choses à savoir sur la grèce antique\navant de visiter athènes",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "f5444d26"
+    },
+    {
+      "position": 2,
+      "media_id": "920197f2",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "texte_overlay": "1. l'acropole\n\nle parthénon,\ndédié à athéna.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "e00b25d4"
+    },
+    {
+      "position": 4,
+      "texte_overlay": "2. l'agora\n\nla place où l'on parlait\npolitique et philosophie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "e37488d8"
+    },
+    {
+      "position": 5,
+      "texte_overlay": "3. la démocratie\n\nles citoyens votaient,\nmais pas les femmes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "e9a3ff8d"
+    },
+    {
+      "position": 6,
+      "texte_overlay": "4. le théâtre\n\ntragédies et comédies\njouées en plein air.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "fa435c87"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "5. y aller tôt le matin\n\navant la chaleur\net la foule.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "ea58f7f4"
+    },
+    {
+      "position": 8,
+      "texte_overlay": "tu rêves d'aller à athènes ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "eb1e6236"
+    }
+  ]
+}

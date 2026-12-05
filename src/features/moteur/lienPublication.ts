@@ -9,6 +9,7 @@
  * et mia.thrives282 le 15/10).
  */
 import { estLienCourtTiktok, idTiktokDepuisUrl } from "@/features/reviews/tiktokEmbed";
+import { estLienCourt, type RefusLien, validerLienTiktok } from "@/features/guidePremierPost/logique";
 
 import { messageDErreur } from "./delaiPublication";
 
@@ -53,4 +54,28 @@ export function handleAutreCompte(lien: string | null | undefined, handleCompte:
   const attendu = String(handleCompte ?? "").replace(/^@/, "").trim().toLowerCase();
   if (!duLien || !attendu) return null;
   return duLien === attendu ? null : duLien;
+}
+
+/**
+ * 04/12 : le lien collé sur la page du post, vérifié sur place avec les règles
+ * du guide premier post (`validerLienTiktok`, les mêmes que le serveur) : le
+ * bon @, /photo/ et pas /video/, pas un lien de profil. null : rien à redire.
+ * Un lien court (vm/vt/t) n'est pas jugé ici : il est résolu côté serveur à
+ * l'envoi (`lienPourEnregistrement`), puis revérifié. Un post vidéo (UGCV)
+ * accepte /video/. @ du compte inconnu : seul le @ n'est pas vérifié.
+ */
+export type RefusLienPost = Exclude<RefusLien, "vide" | "court">;
+
+export function refusLienPost(
+  saisi: string | null | undefined,
+  handleCompte: string | null | undefined,
+  o: { video?: boolean } = {},
+): RefusLienPost | null {
+  const brut = String(saisi ?? "").trim();
+  if (!brut || estLienCourt(brut)) return null;
+  const handle = String(handleCompte ?? "").trim() || /tiktok\.com\/@([^/?#\s]+)/i.exec(brut)?.[1] || "";
+  const v = validerLienTiktok(brut, handle);
+  if (v.ok || v.raison === "vide" || v.raison === "court") return null;
+  if (v.raison === "video" && o.video) return null;
+  return v.raison;
 }

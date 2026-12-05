@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-030",
+  "type_bleo": "full_test",
+  "titre": "Une mère, ses deux enfants en robe bleue et le chien de la famille. Sauf que l'un des deux enfants est un garçon. 🐕 #art #histoire #peinture #renoir",
+  "musique_titre": "Golden Brown (Slowed Down Version)",
+  "musique_url": "https://www.tiktok.com/music/golden-brown-slowed-down-version-7528025040475179025",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Madame Georges Charpentier and Her Children, Renoir, 1878, The Met 07.122, objet 438815, domaine public. Faits (Wikipédia en « Madame Georges Charpentier and Her Children », lu le 4/12) : Marguerite Charpentier et ses enfants Georgette et Paul ; les deux enfants portent les mêmes robes bleues, comme c'était l'usage, garçons et filles habillés pareil jusqu'à 4 ou 5 ans ; Paul est assis près de sa mère sur le canapé, Georgette sur Porthos, leur terre-neuve ; elle tient un salon le vendredi qui attire les écrivains, artistes et musiciens les plus célèbres de Paris ; Georges Charpentier, éditeur de Zola ; de 1876 à 1879, les Charpentier sont les principaux mécènes de Renoir ; exposé au Salon de 1879 ; acheté pour le Met (numéro d'inventaire 07.122 : 1907) sur le conseil de Roger Fry. Accroches écartées : « REGARDE BIEN LES ENFANTS », « CE PETIT GARÇON EN ROBE ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "aa6f854a",
+      "texte_overlay": "CE N'EST PAS\nUNE PETITE FILLE",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "0d7c3107",
+      "texte_overlay": "C'est Paul, le fils.\nÀ l'époque, garçons et filles\nsont habillés pareil jusqu'à 4 ou 5 ans.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "3efbad91",
+      "texte_overlay": "Sa sœur Georgette\nest assise sur Porthos…",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "3c62c940",
+      "texte_overlay": "… le terre-neuve de la famille.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "898393f9",
+      "texte_overlay": "Leur mère, Marguerite Charpentier,\nreçoit chaque vendredi\nles plus grands artistes de Paris.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "76f6c264",
+      "texte_overlay": "Son mari, éditeur de Zola,\nest le principal mécène de Renoir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "1582b5df",
+      "texte_overlay": "Le tableau est exposé\nau Salon de 1879.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "fd0b31d7",
+      "texte_overlay": "Madame Charpentier et ses enfants\nPierre-Auguste Renoir\n1878",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

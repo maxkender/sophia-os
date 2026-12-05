@@ -1,0 +1,601 @@
+{
+ "id": "th-014",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : people who read a lot)"
+ },
+ "titre": {
+  "en": "7 niche habits of people who read a lot",
+  "sr": "7 neobičnih navika ljudi koji mnogo čitaju",
+  "hu": "a sokat olvasó emberek 7 különös szokása",
+  "it": "7 abitudini di nicchia di chi legge tanto",
+  "ro": "7 obiceiuri de nișă ale celor care citesc mult",
+  "de": "7 ungewöhnliche Gewohnheiten von Leseratten",
+  "tr": "çok okuyan insanların 7 niş alışkanlığı",
+  "lv": "7 nišas ieradumi cilvēkiem, kas daudz lasa",
+  "pt-BR": "7 hábitos de nicho de quem lê muito",
+  "sk": "7 netypických zvykov ľudí, ktorí veľa čítajú",
+  "cs": "7 netypických zvyků lidí, kteří hodně čtou",
+  "hr": "7 neobičnih navika ljudi koji puno čitaju",
+  "lt": "7 neįprasti daug skaitančių žmonių įpročiai",
+  "pl": "7 niszowych nawyków ludzi, którzy dużo czytają"
+ },
+ "legendes": {
+  "en": "#learning #studytips #brainreset #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 3/12) dans sa famille prouvée « 7 niche habits of … » (292,7 k le 19/10), variante neuve « people who read a lot ». Habitudes à nous. Source : C. S. Lewis, « On the Reading of Old Books », préface de 1944 à la traduction de saint Athanase : « after reading a new book, never to allow yourself another new one till you have read an old one in between ». Artura en dernière habitude (« reading paintings too »). 14 langues traduites à la main (3/12).",
+ "oeuvres": {
+  "images/oeuvres/riviere-tour.jpg": {
+   "musee": "The Met",
+   "id": "435983",
+   "titre": "River with a Distant Tower",
+   "artiste": "Camille Corot",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435983"
+  },
+  "images/oeuvres/la-peche-manet.jpg": {
+   "musee": "The Met",
+   "id": "436951",
+   "titre": "Fishing",
+   "artiste": "Edouard Manet",
+   "date": "ca. 1862–63",
+   "url": "https://www.metmuseum.org/art/collection/search/436951"
+  },
+  "images/oeuvres/homme-beret.jpg": {
+   "musee": "The Met",
+   "id": "437408",
+   "titre": "Man in a Beret",
+   "artiste": "Rembrandt",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437408"
+  },
+  "images/oeuvres/mer-calme.jpg": {
+   "musee": "The Met",
+   "id": "436005",
+   "titre": "The Calm Sea",
+   "artiste": "Gustave Courbet",
+   "date": "1869",
+   "url": "https://www.metmuseum.org/art/collection/search/436005"
+  },
+  "images/oeuvres/philippe-iv.jpg": {
+   "musee": "The Met",
+   "id": "437873",
+   "titre": "Philip IV (1605–1665), King of Spain",
+   "artiste": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "probably 1624",
+   "url": "https://www.metmuseum.org/art/collection/search/437873"
+  },
+  "images/oeuvres/prairie-arbres.jpg": {
+   "musee": "The Met",
+   "id": "437515",
+   "titre": "A Meadow Bordered by Trees",
+   "artiste": "Théodore Rousseau",
+   "date": "ca. 1845–60",
+   "url": "https://www.metmuseum.org/art/collection/search/437515"
+  },
+  "images/oeuvres/narcisa-goya.jpg": {
+   "musee": "The Met",
+   "id": "436547",
+   "titre": "Narcisa Barañano Gayoso de Goicoechea",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "ca. 1805",
+   "url": "https://www.metmuseum.org/art/collection/search/436547"
+  },
+  "images/oeuvres/tete-garcon-greuze.jpg": {
+   "musee": "The Met",
+   "id": "436588",
+   "titre": "Head of a Young Boy",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "1763",
+   "url": "https://www.metmuseum.org/art/collection/search/436588"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/riviere-tour.jpg",
+   "en": {
+    "titre": "7 niche habits of\npeople who read a lot",
+    "legende": "(steal them)"
+   },
+   "sr": {
+    "titre": "7 neobičnih navika\nljudi koji mnogo čitaju",
+    "legende": "(ukradi ih)"
+   },
+   "hu": {
+    "titre": "a sokat olvasó emberek\n7 különös szokása",
+    "legende": "(lopd el őket)"
+   },
+   "it": {
+    "titre": "7 abitudini di nicchia\ndi chi legge tanto",
+    "legende": "(rubale)"
+   },
+   "ro": {
+    "titre": "7 obiceiuri de nișă\nale celor care citesc mult",
+    "legende": "(fură-le)"
+   },
+   "de": {
+    "titre": "7 ungewöhnliche Gewohnheiten\nvon Leseratten",
+    "legende": "(klau sie)"
+   },
+   "tr": {
+    "titre": "çok okuyan insanların\n7 niş alışkanlığı",
+    "legende": "(çal bunları)"
+   },
+   "lv": {
+    "titre": "7 nišas ieradumi\ncilvēkiem, kas daudz lasa",
+    "legende": "(nozodz tos)"
+   },
+   "pt-BR": {
+    "titre": "7 hábitos de nicho\nde quem lê muito",
+    "legende": "(roube)"
+   },
+   "sk": {
+    "titre": "7 netypických zvykov\nľudí, ktorí veľa čítajú",
+    "legende": "(ukradni ich)"
+   },
+   "cs": {
+    "titre": "7 netypických zvyků\nlidí, kteří hodně čtou",
+    "legende": "(ukradni je)"
+   },
+   "hr": {
+    "titre": "7 neobičnih navika\nljudi koji puno čitaju",
+    "legende": "(ukradi ih)"
+   },
+   "lt": {
+    "titre": "7 neįprasti daug\nskaitančių žmonių įpročiai",
+    "legende": "(pasivok)"
+   },
+   "pl": {
+    "titre": "7 niszowych nawyków\nludzi, którzy dużo czytają",
+    "legende": "(ukradnij je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/la-peche-manet.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a book in every bag",
+    "texte": "there's always a book within reach: in the bag, by the bed, in the car. the queue, the waiting room and the late train all turn into ten pages."
+   },
+   "sr": {
+    "titre": "knjiga u svakoj torbi",
+    "texte": "knjiga im je uvek nadohvat ruke: u torbi, pored kreveta, u kolima. red, čekaonica i voz koji kasni postanu deset strana."
+   },
+   "hu": {
+    "titre": "könyv minden táskában",
+    "texte": "mindig van kéznél egy könyv: a táskában, az ágy mellett, az autóban. a sor, a váróterem és a késő vonat mind tíz oldallá válik."
+   },
+   "it": {
+    "titre": "un libro in ogni borsa",
+    "texte": "c'è sempre un libro a portata di mano: in borsa, sul comodino, in macchina. la fila, la sala d'attesa e il treno in ritardo diventano dieci pagine."
+   },
+   "ro": {
+    "titre": "o carte în fiecare geantă",
+    "texte": "au mereu o carte la îndemână: în geantă, lângă pat, în mașină. coada, sala de așteptare și trenul întârziat devin zece pagini."
+   },
+   "de": {
+    "titre": "ein Buch in jeder Tasche",
+    "texte": "es ist immer ein Buch in Reichweite: in der Tasche, am Bett, im Auto. die Schlange, das Wartezimmer und der verspätete Zug werden zu zehn Seiten."
+   },
+   "tr": {
+    "titre": "her çantada bir kitap",
+    "texte": "ellerinin altında hep bir kitap olur: çantada, yatağın yanında, arabada. kuyruk, bekleme salonu ve geciken tren on sayfaya dönüşür."
+   },
+   "lv": {
+    "titre": "grāmata katrā somā",
+    "texte": "vienmēr ir kāda grāmata pa rokai: somā, pie gultas, mašīnā. rinda, uzgaidāmā telpa un nokavējies vilciens kļūst par desmit lappusēm."
+   },
+   "pt-BR": {
+    "titre": "um livro em cada bolsa",
+    "texte": "sempre tem um livro por perto: na bolsa, ao lado da cama, no carro. a fila, a sala de espera e o trem atrasado viram dez páginas."
+   },
+   "sk": {
+    "titre": "kniha v každej taške",
+    "texte": "vždy majú poruke knihu: v taške, pri posteli, v aute. rad, čakáreň aj meškajúci vlak sa zmenia na desať strán."
+   },
+   "cs": {
+    "titre": "kniha v každé tašce",
+    "texte": "vždycky mají po ruce knihu: v tašce, u postele, v autě. fronta, čekárna i zpožděný vlak se změní v deset stránek."
+   },
+   "hr": {
+    "titre": "knjiga u svakoj torbi",
+    "texte": "knjiga im je uvijek nadohvat ruke: u torbi, pokraj kreveta, u autu. red, čekaonica i vlak koji kasni postanu deset stranica."
+   },
+   "lt": {
+    "titre": "knyga kiekviename krepšyje",
+    "texte": "knyga visada po ranka: krepšyje, prie lovos, automobilyje. eilė, laukiamasis ir vėluojantis traukinys virsta dešimčia puslapių."
+   },
+   "pl": {
+    "titre": "książka w każdej torbie",
+    "texte": "zawsze mają pod ręką książkę: w torbie, przy łóżku, w samochodzie. kolejka, poczekalnia i spóźniony pociąg zamieniają się w dziesięć stron."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/homme-beret.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "ten pages in the shop",
+    "texte": "before buying a book, they read its first ten pages standing in the shop. the back cover sells the book. the first page tells you if you'll finish it."
+   },
+   "sr": {
+    "titre": "deset strana u knjižari",
+    "texte": "pre nego što kupe knjigu, prvih deset strana pročitaju stojeći u knjižari. korica prodaje knjigu. prva strana ti kaže da li ćeš je završiti."
+   },
+   "hu": {
+    "titre": "tíz oldal a boltban",
+    "texte": "mielőtt megvennének egy könyvet, a boltban állva elolvassák az első tíz oldalát. a hátsó borító eladja a könyvet. az első oldal megmondja, végig fogod-e olvasni."
+   },
+   "it": {
+    "titre": "dieci pagine in libreria",
+    "texte": "prima di comprare un libro, ne leggono le prime dieci pagine in piedi in libreria. la quarta di copertina vende il libro. la prima pagina ti dice se lo finirai."
+   },
+   "ro": {
+    "titre": "zece pagini în librărie",
+    "texte": "înainte să cumpere o carte, citesc primele zece pagini în picioare, în librărie. coperta din spate vinde cartea. prima pagină îți spune dacă o vei termina."
+   },
+   "de": {
+    "titre": "zehn Seiten im Laden",
+    "texte": "bevor sie ein Buch kaufen, lesen sie die ersten zehn Seiten im Stehen im Laden. der Klappentext verkauft das Buch. die erste Seite sagt dir, ob du es zu Ende liest."
+   },
+   "tr": {
+    "titre": "kitapçıda on sayfa",
+    "texte": "bir kitabı almadan önce ilk on sayfasını kitapçıda ayakta okurlar. arka kapak kitabı satar. ilk sayfa ise onu bitirip bitirmeyeceğini söyler."
+   },
+   "lv": {
+    "titre": "desmit lappuses veikalā",
+    "texte": "pirms nopirkt grāmatu, viņi veikalā stāvus izlasa tās pirmās desmit lappuses. aizmugurējais vāks grāmatu pārdod. pirmā lappuse pasaka, vai tu to izlasīsi līdz galam."
+   },
+   "pt-BR": {
+    "titre": "dez páginas na livraria",
+    "texte": "antes de comprar um livro, eles leem as dez primeiras páginas em pé na livraria. a contracapa vende o livro. a primeira página diz se você vai terminar."
+   },
+   "sk": {
+    "titre": "desať strán v kníhkupectve",
+    "texte": "skôr než si kúpia knihu, prečítajú si jej prvých desať strán postojačky v kníhkupectve. zadná obálka knihu predáva. prvá strana ti povie, či ju dočítaš."
+   },
+   "cs": {
+    "titre": "deset stránek v knihkupectví",
+    "texte": "než si koupí knihu, přečtou si jejích prvních deset stránek vestoje v knihkupectví. zadní obálka knihu prodává. první stránka ti řekne, jestli ji dočteš."
+   },
+   "hr": {
+    "titre": "deset stranica u knjižari",
+    "texte": "prije nego što kupe knjigu, prvih deset stranica pročitaju stojeći u knjižari. korice prodaju knjigu. prva stranica kaže ti hoćeš li je završiti."
+   },
+   "lt": {
+    "titre": "dešimt puslapių knygyne",
+    "texte": "prieš pirkdami knygą, jie stovėdami knygyne perskaito pirmus dešimt puslapių. galinis viršelis knygą parduoda. pirmas puslapis pasako, ar ją baigsi."
+   },
+   "pl": {
+    "titre": "dziesięć stron w księgarni",
+    "texte": "zanim kupią książkę, czytają pierwsze dziesięć stron na stojąco w księgarni. tylna okładka sprzedaje książkę. pierwsza strona mówi ci, czy ją skończysz."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/mer-calme.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "talking back in the margins",
+    "texte": "they write in their books: a question, an objection, a \"yes!\". a book with notes in it is a conversation. a clean one is a lecture you forgot."
+   },
+   "sr": {
+    "titre": "dopisivanje na marginama",
+    "texte": "pišu po svojim knjigama: pitanje, prigovor, jedno „da!“. knjiga sa beleškama je razgovor. čista knjiga je predavanje koje si zaboravio."
+   },
+   "hu": {
+    "titre": "visszaszólni a margón",
+    "texte": "beleírnak a könyveikbe: egy kérdést, egy ellenvetést, egy „igen!“-t. egy jegyzetelt könyv beszélgetés. egy tiszta könyv elfelejtett előadás."
+   },
+   "it": {
+    "titre": "rispondere a margine",
+    "texte": "scrivono nei loro libri: una domanda, un'obiezione, un \"sì!\". un libro con le note è una conversazione. uno pulito è una lezione che hai dimenticato."
+   },
+   "ro": {
+    "titre": "să-i răspunzi pe margine",
+    "texte": "scriu în cărțile lor: o întrebare, o obiecție, un „da!“. o carte cu notițe e o conversație. una curată e o prelegere pe care ai uitat-o."
+   },
+   "de": {
+    "titre": "am Rand widersprechen",
+    "texte": "sie schreiben in ihre Bücher: eine Frage, einen Einwand, ein „ja!“. ein Buch mit Notizen ist ein Gespräch. ein sauberes ist eine Vorlesung, die du vergessen hast."
+   },
+   "tr": {
+    "titre": "kenar boşluklarında cevap vermek",
+    "texte": "kitaplarına yazarlar: bir soru, bir itiraz, bir „evet!“. notlu bir kitap bir sohbettir. tertemiz bir kitap ise unuttuğun bir derstir."
+   },
+   "lv": {
+    "titre": "atbildēt malās",
+    "texte": "viņi raksta savās grāmatās: jautājumu, iebildumu, „jā!“. grāmata ar piezīmēm ir saruna. tīra grāmata ir lekcija, ko tu aizmirsi."
+   },
+   "pt-BR": {
+    "titre": "responder nas margens",
+    "texte": "eles escrevem nos livros: uma pergunta, uma objeção, um \"sim!\". um livro com anotações é uma conversa. um livro limpo é uma aula que você esqueceu."
+   },
+   "sk": {
+    "titre": "odpovedať na okrajoch",
+    "texte": "píšu do svojich kníh: otázku, námietku, jedno „áno!“. kniha s poznámkami je rozhovor. čistá kniha je prednáška, na ktorú si zabudol."
+   },
+   "cs": {
+    "titre": "odpovídat na okrajích",
+    "texte": "píšou do svých knih: otázku, námitku, jedno „ano!“. kniha s poznámkami je rozhovor. čistá kniha je přednáška, na kterou jsi zapomněl."
+   },
+   "hr": {
+    "titre": "odgovaranje na marginama",
+    "texte": "pišu po svojim knjigama: pitanje, prigovor, jedno „da!“. knjiga s bilješkama je razgovor. čista knjiga je predavanje koje si zaboravio."
+   },
+   "lt": {
+    "titre": "atsakyti paraštėse",
+    "texte": "jie rašo savo knygose: klausimą, prieštaravimą, „taip!“. knyga su užrašais yra pokalbis. švari knyga yra paskaita, kurią pamiršai."
+   },
+   "pl": {
+    "titre": "odpowiadanie na marginesach",
+    "texte": "piszą w swoich książkach: pytanie, sprzeciw, jedno „tak!“. książka z notatkami to rozmowa. czysta książka to wykład, o którym zapomniałeś."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/philippe-iv.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "one old book for every new one",
+    "texte": "they follow advice c. s. lewis gave in 1944: after a new book, read an old one before the next new one. old books show you what your own time can't see."
+   },
+   "sr": {
+    "titre": "jedna stara knjiga za svaku novu",
+    "texte": "slede savet koji je k. s. luis dao 1944: posle nove knjige pročitaj jednu staru pre sledeće nove. stare knjige ti pokazuju ono što tvoje vreme ne vidi."
+   },
+   "hu": {
+    "titre": "minden új könyvre egy régi",
+    "texte": "c. s. lewis 1944-es tanácsát követik: egy új könyv után olvass el egy régit, mielőtt jön a következő új. a régi könyvek megmutatják, amit a saját korod nem lát."
+   },
+   "it": {
+    "titre": "un libro vecchio per ogni nuovo",
+    "texte": "seguono il consiglio che c. s. lewis diede nel 1944: dopo un libro nuovo, leggine uno vecchio prima del prossimo nuovo. i libri vecchi mostrano ciò che il tuo tempo non vede."
+   },
+   "ro": {
+    "titre": "o carte veche pentru fiecare nouă",
+    "texte": "urmează sfatul dat de c. s. lewis în 1944: după o carte nouă, citește una veche înainte de următoarea nouă. cărțile vechi îți arată ce nu vede epoca ta."
+   },
+   "de": {
+    "titre": "ein altes Buch für jedes neue",
+    "texte": "sie folgen einem Rat von C. S. Lewis aus dem Jahr 1944: nach einem neuen Buch ein altes lesen, bevor das nächste neue kommt. alte Bücher zeigen, was die eigene Zeit nicht sieht."
+   },
+   "tr": {
+    "titre": "her yeni kitaba bir eski kitap",
+    "texte": "c. s. lewis'in 1944'te verdiği öneriye uyarlar: yeni bir kitaptan sonra, bir sonraki yeniden önce eski bir kitap oku. eski kitaplar kendi çağının göremediğini gösterir."
+   },
+   "lv": {
+    "titre": "viena veca grāmata uz katru jaunu",
+    "texte": "viņi seko padomam, ko k. s. lūiss deva 1944. gadā: pēc jaunas grāmatas izlasi vecu, pirms ķeries pie nākamās jaunās. vecas grāmatas rāda to, ko tavs laiks neredz."
+   },
+   "pt-BR": {
+    "titre": "um livro antigo para cada novo",
+    "texte": "eles seguem um conselho que c. s. lewis deu em 1944: depois de um livro novo, leia um antigo antes do próximo novo. livros antigos mostram o que a sua época não enxerga."
+   },
+   "sk": {
+    "titre": "jedna stará kniha na každú novú",
+    "texte": "riadia sa radou, ktorú dal c. s. lewis v roku 1944: po novej knihe si prečítaj starú, než siahneš po ďalšej novej. staré knihy ukazujú, čo tvoja doba nevidí."
+   },
+   "cs": {
+    "titre": "jedna stará kniha na každou novou",
+    "texte": "řídí se radou, kterou dal c. s. lewis v roce 1944: po nové knize si přečti starou, než sáhneš po další nové. staré knihy ukazují, co tvoje doba nevidí."
+   },
+   "hr": {
+    "titre": "jedna stara knjiga za svaku novu",
+    "texte": "slijede savjet koji je c. s. lewis dao 1944.: nakon nove knjige pročitaj staru prije sljedeće nove. stare knjige pokazuju ono što tvoje vrijeme ne vidi."
+   },
+   "lt": {
+    "titre": "viena sena knyga kiekvienai naujai",
+    "texte": "jie laikosi c. s. lewiso 1944 m. patarimo: po naujos knygos perskaityk seną, prieš imdamasis kitos naujos. senos knygos parodo tai, ko tavo laikai nemato."
+   },
+   "pl": {
+    "titre": "jedna stara książka na każdą nową",
+    "texte": "trzymają się rady, którą c. s. lewis dał w 1944 roku: po nowej książce przeczytaj starą, zanim sięgniesz po kolejną nową. stare książki pokazują to, czego twoje czasy nie widzą."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/prairie-arbres.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one book every year, again",
+    "texte": "they reread the same favourite book every year. the book doesn't change. they do, and each time it shows them exactly how much."
+   },
+   "sr": {
+    "titre": "ista knjiga svake godine",
+    "texte": "svake godine ponovo pročitaju istu omiljenu knjigu. knjiga se ne menja. oni se menjaju, i svaki put im ona pokaže koliko tačno."
+   },
+   "hu": {
+    "titre": "ugyanaz a könyv minden évben",
+    "texte": "minden évben újraolvassák ugyanazt a kedvenc könyvet. a könyv nem változik. ők igen, és a könyv minden alkalommal megmutatja, mennyire."
+   },
+   "it": {
+    "titre": "lo stesso libro ogni anno",
+    "texte": "ogni anno rileggono lo stesso libro preferito. il libro non cambia. loro sì, e ogni volta il libro mostra esattamente quanto."
+   },
+   "ro": {
+    "titre": "aceeași carte în fiecare an",
+    "texte": "în fiecare an recitesc aceeași carte preferată. cartea nu se schimbă. ei da, și de fiecare dată cartea le arată exact cât de mult."
+   },
+   "de": {
+    "titre": "jedes Jahr dasselbe Buch",
+    "texte": "jedes Jahr lesen sie dasselbe Lieblingsbuch noch einmal. das Buch ändert sich nicht. sie schon, und jedes Mal zeigt es ihnen, wie sehr."
+   },
+   "tr": {
+    "titre": "her yıl aynı kitap",
+    "texte": "her yıl aynı sevdikleri kitabı yeniden okurlar. kitap değişmez. onlar değişir ve kitap her seferinde ne kadar değiştiklerini gösterir."
+   },
+   "lv": {
+    "titre": "katru gadu tā pati grāmata",
+    "texte": "katru gadu viņi pārlasa to pašu mīļāko grāmatu. grāmata nemainās. viņi mainās, un katru reizi grāmata parāda, cik ļoti."
+   },
+   "pt-BR": {
+    "titre": "o mesmo livro todo ano",
+    "texte": "todo ano eles releem o mesmo livro favorito. o livro não muda. eles mudam, e a cada vez o livro mostra exatamente o quanto."
+   },
+   "sk": {
+    "titre": "každý rok tá istá kniha",
+    "texte": "každý rok si znova prečítajú tú istú obľúbenú knihu. kniha sa nemení. oni áno, a zakaždým im ukáže, ako veľmi."
+   },
+   "cs": {
+    "titre": "každý rok stejná kniha",
+    "texte": "každý rok si znovu přečtou stejnou oblíbenou knihu. kniha se nemění. oni ano, a pokaždé jim ukáže, jak moc."
+   },
+   "hr": {
+    "titre": "ista knjiga svake godine",
+    "texte": "svake godine ponovno pročitaju istu najdražu knjigu. knjiga se ne mijenja. oni se mijenjaju, i svaki put im ona pokaže koliko točno."
+   },
+   "lt": {
+    "titre": "ta pati knyga kasmet",
+    "texte": "kasmet jie perskaito tą pačią mėgstamą knygą. knyga nesikeičia. keičiasi jie, ir kaskart ji tiksliai parodo, kiek."
+   },
+   "pl": {
+    "titre": "ta sama książka co roku",
+    "texte": "co roku czytają na nowo tę samą ulubioną książkę. książka się nie zmienia. oni tak, i za każdym razem pokazuje im dokładnie, jak bardzo."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/narcisa-goya.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "asking what you're reading",
+    "texte": "it's their favourite question. a person's current book tells you more about them than their job, and their answer is the best recommendation you'll get all month."
+   },
+   "sr": {
+    "titre": "pitanje šta čitaš",
+    "texte": "to im je omiljeno pitanje. knjiga koju neko trenutno čita govori o njemu više od njegovog posla, a njegov odgovor je najbolja preporuka koju ćeš dobiti tog meseca."
+   },
+   "hu": {
+    "titre": "„mit olvasol most?“",
+    "texte": "ez a kedvenc kérdésük. hogy ki mit olvas épp, többet elárul róla, mint a munkája, és a válasza a hónap legjobb ajánlása lesz."
+   },
+   "it": {
+    "titre": "chiedere cosa stai leggendo",
+    "texte": "è la loro domanda preferita. il libro che una persona sta leggendo dice di lei più del suo lavoro, e la sua risposta è il miglior consiglio che riceverai in tutto il mese."
+   },
+   "ro": {
+    "titre": "ce citești acum?",
+    "texte": "e întrebarea lor preferată. cartea pe care o citește cineva acum spune mai mult despre el decât meseria lui, iar răspunsul e cea mai bună recomandare pe care o primești toată luna."
+   },
+   "de": {
+    "titre": "fragen, was du gerade liest",
+    "texte": "das ist ihre Lieblingsfrage. das aktuelle Buch eines Menschen verrät mehr über ihn als sein Job, und seine Antwort ist die beste Empfehlung, die du diesen Monat bekommst."
+   },
+   "tr": {
+    "titre": "ne okuduğunu sormak",
+    "texte": "en sevdikleri soru budur. birinin şu an okuduğu kitap, onun hakkında işinden daha çok şey söyler ve cevabı ay boyunca alacağın en iyi öneridir."
+   },
+   "lv": {
+    "titre": "jautāt, ko tu lasi",
+    "texte": "tas ir viņu mīļākais jautājums. grāmata, ko cilvēks lasa, par viņu pasaka vairāk nekā viņa darbs, un viņa atbilde ir labākais ieteikums, ko saņemsi visā mēnesī."
+   },
+   "pt-BR": {
+    "titre": "perguntar o que você está lendo",
+    "texte": "é a pergunta favorita deles. o livro que alguém está lendo diz mais sobre a pessoa do que o trabalho dela, e a resposta é a melhor recomendação que você vai receber no mês."
+   },
+   "sk": {
+    "titre": "pýtať sa, čo práve čítaš",
+    "texte": "je to ich obľúbená otázka. kniha, ktorú niekto práve číta, o ňom prezradí viac než jeho práca, a jeho odpoveď je najlepšie odporúčanie, aké dostaneš za celý mesiac."
+   },
+   "cs": {
+    "titre": "ptát se, co právě čteš",
+    "texte": "je to jejich oblíbená otázka. kniha, kterou někdo právě čte, o něm prozradí víc než jeho práce, a jeho odpověď je nejlepší doporučení, jaké dostaneš za celý měsíc."
+   },
+   "hr": {
+    "titre": "pitanje što čitaš",
+    "texte": "to im je najdraže pitanje. knjiga koju netko trenutno čita govori o njemu više od njegova posla, a njegov odgovor najbolja je preporuka koju ćeš dobiti cijeli mjesec."
+   },
+   "lt": {
+    "titre": "klausti, ką dabar skaitai",
+    "texte": "tai jų mėgstamiausias klausimas. knyga, kurią žmogus dabar skaito, apie jį pasako daugiau nei jo darbas, o jo atsakymas yra geriausia rekomendacija, kurią gausi per visą mėnesį."
+   },
+   "pl": {
+    "titre": "pytanie, co teraz czytasz",
+    "texte": "to ich ulubione pytanie. książka, którą ktoś teraz czyta, mówi o nim więcej niż jego praca, a jego odpowiedź to najlepsza rekomendacja, jaką dostaniesz w tym miesiącu."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/tete-garcon-greuze.jpg",
+   "en": {
+    "titre": "reading paintings too",
+    "texte": "they read paintings like short stories: who is this, where are we, what happens next. one painting and its story every morning, the same way they read a chapter."
+   },
+   "sr": {
+    "titre": "čitanje slika",
+    "texte": "slike čitaju kao kratke priče: ko je ovo, gde smo, šta će se desiti. svakog jutra jedna slika i njena priča, kao što čitaju poglavlje."
+   },
+   "hu": {
+    "titre": "festményeket is olvasnak",
+    "texte": "úgy olvassák a festményeket, mint a novellákat: ki ez, hol vagyunk, mi történik ezután. minden reggel egy festmény és a története, ahogy egy fejezetet is elolvasnak."
+   },
+   "it": {
+    "titre": "leggere anche i quadri",
+    "texte": "leggono i quadri come racconti: chi è, dove siamo, cosa succede dopo. ogni mattina un quadro e la sua storia, come leggerebbero un capitolo."
+   },
+   "ro": {
+    "titre": "citesc și tablouri",
+    "texte": "citesc tablourile ca pe niște povestiri: cine e, unde suntem, ce urmează. în fiecare dimineață un tablou și povestea lui, la fel cum citesc un capitol."
+   },
+   "de": {
+    "titre": "auch Gemälde lesen",
+    "texte": "sie lesen Gemälde wie Kurzgeschichten: wer ist das, wo sind wir, was passiert als Nächstes. jeden Morgen ein Gemälde und seine Geschichte, so wie sie ein Kapitel lesen."
+   },
+   "tr": {
+    "titre": "tabloları da okumak",
+    "texte": "tabloları kısa öyküler gibi okurlar: bu kim, neredeyiz, sonra ne olacak. her sabah bir tablo ve hikâyesi, tıpkı bir bölüm okur gibi."
+   },
+   "lv": {
+    "titre": "lasīt arī gleznas",
+    "texte": "viņi lasa gleznas kā īsus stāstus: kas tas ir, kur mēs esam, kas notiks tālāk. katru rītu viena glezna un tās stāsts, tāpat kā viņi lasa nodaļu."
+   },
+   "pt-BR": {
+    "titre": "ler pinturas também",
+    "texte": "eles leem pinturas como contos: quem é, onde estamos, o que acontece depois. toda manhã uma pintura e a sua história, do mesmo jeito que leem um capítulo."
+   },
+   "sk": {
+    "titre": "čítať aj obrazy",
+    "texte": "obrazy čítajú ako poviedky: kto je to, kde sme, čo sa stane ďalej. každé ráno jeden obraz a jeho príbeh, tak ako čítajú kapitolu."
+   },
+   "cs": {
+    "titre": "číst i obrazy",
+    "texte": "obrazy čtou jako povídky: kdo to je, kde jsme, co se stane dál. každé ráno jeden obraz a jeho příběh, stejně jako čtou kapitolu."
+   },
+   "hr": {
+    "titre": "čitanje slika",
+    "texte": "slike čitaju kao kratke priče: tko je ovo, gdje smo, što će se dogoditi. svako jutro jedna slika i njezina priča, kao što čitaju poglavlje."
+   },
+   "lt": {
+    "titre": "skaityti ir paveikslus",
+    "texte": "jie skaito paveikslus kaip apsakymus: kas čia, kur mes, kas bus toliau. kiekvieną rytą vienas paveikslas ir jo istorija, taip pat kaip jie skaito skyrių."
+   },
+   "pl": {
+    "titre": "czytanie także obrazów",
+    "texte": "czytają obrazy jak opowiadania: kto to jest, gdzie jesteśmy, co będzie dalej. co rano jeden obraz i jego historia, tak jak czytają rozdział."
+   }
+  }
+ ]
+}

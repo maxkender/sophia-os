@@ -1,0 +1,952 @@
+{
+ "id": "my-012",
+ "format": "programme",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7706951681539378464",
+  "vues": 548900,
+  "publie_le": "2026-11-11",
+  "accroche": "Tes fessiers ne grossiront pas tant que tu n’auras pas compris ça :"
+ },
+ "titre": {
+  "fr": "Tes bras NE SERONT PAS plus toniques tant que tu oublieras tes triceps",
+  "en": "Your arms WON'T look toned as long as you forget your triceps",
+  "sr": "Ruke ti NEĆE biti zategnutije dok god zaboravljaš tricepse",
+  "hu": "A karod NEM lesz feszesebb, amíg megfeledkezel a tricepszedről",
+  "it": "Le tue braccia NON saranno più toniche finché dimenticherai i tricipiti",
+  "ro": "Brațele tale NU vor fi mai tonifiate cât timp uiți de triceps",
+  "de": "Deine Arme werden NICHT straffer, solange du deinen Trizeps vergisst"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance bras 💗 #seancebras #brastoniques #gymgirls #conseilsmuscu",
+  "en": "save it for your next arm day 💗 #armworkout #tonedarms #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening ruku 💗 #treningruku #gymgirls #teretana",
+  "hu": "mentsd el a következő karedzésedre 💗 #karedzes #gymgirls #edzestippek",
+  "it": "salvalo per il prossimo allenamento braccia 💗 #allenamentobraccia #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul antrenament de brațe 💗 #antrenamentbrate #gymgirls #salasport",
+  "de": "speicher es dir für deinen nächsten Armtag 💗 #armtraining #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "son original - Miss Grand International",
+  "url": "https://www.tiktok.com/music/original-sound-7285951632413362950"
+ },
+ "notes": "Full test (04/12) au format de son tube (le programme : les 3 muscles puis une grille de 4 exercices par muscle), sur les bras : « Tes bras ne seront pas plus toniques tant que tu oublieras tes triceps ». Triceps, biceps, deltoïdes ; slide Calyra au milieu (03), une phrase neuve (l’appli donne une estimation, pods/CALYRA.md). Planche des bras faite de trois rendus Seedream assemblés ; rendus 3D neufs (Seedream) et de la banque (épaules, my-003) ; couverture Seedream, logo du téléphone effacé, visage caché. 7 langues traduites à la main.",
+ "images": {
+  "images/exercices/anatomie-3-bras.jpg": {
+   "source": "généré (fal), trois images assemblées",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seen exactly from BEHIND, standing, arms relaxed slightly away from the body, cropped from the head to the hips, anatomy chart view. ONLY the triceps on the back of both upper arms are red. Everything else grey. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin. ||| Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seen exactly from the FRONT, standing, arms relaxed slightly away from the body, cropped from the head to the hips, anatomy chart view. ONLY the biceps on the front of both upper arms are red. Everything else grey. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin. ||| Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seen exactly from the FRONT, standing, arms relaxed slightly away from the body, cropped from the head to the hips, anatomy chart view. ONLY the deltoids, the round cap muscles of both shoulders, are red. Everything else grey. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "assemblage": "trois rendus d'un mannequin (triceps de dos, biceps et deltoïdes de face) mis à la même échelle et posés côte à côte, fond éclairci en blanc (04/12)"
+  },
+  "images/exercices/extension-nuque-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a seated overhead triceps extension, both hands holding one dumbbell behind the head, elbows pointing up, side view, the triceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/barre-front-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying on her back on a flat bench doing a skull crusher: holding an EZ bar with straight arms above her chest, then bending only the elbows to lower the bar toward her forehead, side view, ONLY the triceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/kickback-triceps-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a dumbbell triceps kickback: left knee and left hand on a flat bench, back flat, right upper arm held parallel to the floor along her side, right forearm extended straight BACKWARD holding a dumbbell behind her hip, side view, ONLY the triceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/curl-halteres-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing side view doing an alternating dumbbell biceps curl: her upper arms hang straight DOWN along her body, one forearm curled up so the dumbbell is in front of her shoulder, the other arm hanging straight down holding a dumbbell at her thigh, ONLY the biceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/curl-barre-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing upright doing a barbell curl: holding a straight barbell with an underhand grip, upper arms vertical and pinned to her sides, the bar curled up to chest height, elbows next to her ribs, side view, ONLY the biceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/curl-marteau-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a standing hammer curl, palms facing each other, one dumbbell curled up, elbows at her sides, side view, the biceps and forearms in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/exercices/curl-incline-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing an incline dumbbell curl, sitting back on an incline bench, arms hanging straight down then curling the dumbbells up, side view, the biceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)"
+  },
+  "images/photos/couverture-bras-f.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic phone photo, mirror selfie in a softly lit gym with dark matte black walls and plain black equipment with no labels, nothing written anywhere, lots of dark empty space above her head, a young woman with long wavy dark blonde hair, toned arms, wearing a plain solid white sports bra and plain black leggings, the back of her phone is completely plain matte black with no logo: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "logo au dos du téléphone effacé au pinceau (04/12)"
+  },
+  "images/exercices/developpe-halteres-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a seated dumbbell shoulder press on an upright bench, dumbbells pressed overhead, front view. The front and side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4ef3519d-edef-44dc-ba48-89dfba614278"
+  },
+  "images/exercices/elevations-laterales-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell lateral raise, standing, arms raised out to the sides to shoulder height, front view. The side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "ba04ed60-0c77-43c0-9b4d-cf0e717bc856"
+  },
+  "images/exercices/elevation-laterale-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a single-arm cable lateral raise, standing sideways next to a cable machine, the arm raised out to the side, front view. The side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "272ef9f3-1e82-4cbd-9306-50a4b7ef112f"
+  },
+  "images/exercices/developpe-arnold.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing an Arnold press seated on an upright bench, dumbbells rotating as they are pressed overhead, front view. The front deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "3421995a-dd19-4777-9cc1-ddfd21525208"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  },
+  "images/exercices/pompes-inclinees-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing bench dips: sitting on the edge of a flat bench with her BACK to the bench, hands gripping the bench edge behind her hips, hips lowered in front of the bench, elbows bent pointing backward, legs extended forward with heels on the floor, side view, ONLY the triceps in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (04/12)",
+   "note": "demandé en « bench dips », sorti en pompes inclinées face au banc : gardé et nommé pour ce qu’il montre"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-bras-f.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Tes bras NE SERONT PAS plus toniques tant que tu oublieras tes triceps, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your arms WON'T look toned as long as you forget your triceps, do this instead:"
+   },
+   "sr": {
+    "texte": "Ruke ti NEĆE biti zategnutije dok god zaboravljaš tricepse, radije uradi ovo:"
+   },
+   "hu": {
+    "texte": "A karod NEM lesz feszesebb, amíg megfeledkezel a tricepszedről, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "Le tue braccia NON saranno più toniche finché dimenticherai i tricipiti, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Brațele tale NU vor fi mai tonifiate cât timp uiți de triceps, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Deine Arme werden NICHT straffer, solange du deinen Trizeps vergisst, mach lieber das:"
+   }
+  },
+  {
+   "type": "muscles",
+   "numero": "01",
+   "image": "images/exercices/anatomie-3-bras.jpg",
+   "fr": {
+    "titre": [
+     "pour des bras",
+     "bien toniques"
+    ],
+    "sous_titre": "le bras, ce sont 3 muscles",
+    "muscles": [
+     {
+      "nom": "triceps",
+      "role": "l’arrière du bras, les 2/3 de son volume"
+     },
+     {
+      "nom": "biceps",
+      "role": "l’avant, le galbe"
+     },
+     {
+      "nom": "deltoïdes",
+      "role": "l’épaule, la ligne du bras"
+     }
+    ],
+    "pied": "travaille les trois, et tes bras se dessinent de l’épaule au coude"
+   },
+   "en": {
+    "titre": [
+     "for arms",
+     "that look toned"
+    ],
+    "sous_titre": "your arm is 3 muscles",
+    "muscles": [
+     {
+      "nom": "triceps",
+      "role": "the back of the arm, 2/3 of its size"
+     },
+     {
+      "nom": "biceps",
+      "role": "the front, the shape"
+     },
+     {
+      "nom": "delts",
+      "role": "the shoulder, the arm’s line"
+     }
+    ],
+    "pied": "train all three, and your arms get defined from shoulder to elbow"
+   },
+   "sr": {
+    "titre": [
+     "za zategnute",
+     "ruke"
+    ],
+    "sous_titre": "ruku čine 3 mišića",
+    "muscles": [
+     {
+      "nom": "triceps",
+      "role": "zadnji deo ruke, 2/3 njenog obima"
+     },
+     {
+      "nom": "biceps",
+      "role": "prednji deo, oblik"
+     },
+     {
+      "nom": "deltoidi",
+      "role": "rame, linija ruke"
+     }
+    ],
+    "pied": "treniraj sva tri, i ruke se oblikuju od ramena do lakta"
+   },
+   "hu": {
+    "titre": [
+     "a feszes",
+     "karokért"
+    ],
+    "sous_titre": "a kar 3 izomból áll",
+    "muscles": [
+     {
+      "nom": "tricepsz",
+      "role": "a kar hátulja, a térfogata 2/3-a"
+     },
+     {
+      "nom": "bicepsz",
+      "role": "az eleje, a forma"
+     },
+     {
+      "nom": "deltaizom",
+      "role": "a váll, a kar vonala"
+     }
+    ],
+    "pied": "edzd mindhármat, és a karod a vállától a könyékig formás lesz"
+   },
+   "it": {
+    "titre": [
+     "per braccia",
+     "toniche"
+    ],
+    "sous_titre": "il braccio sono 3 muscoli",
+    "muscles": [
+     {
+      "nom": "tricipite",
+      "role": "il retro del braccio, 2/3 del suo volume"
+     },
+     {
+      "nom": "bicipite",
+      "role": "il davanti, la forma"
+     },
+     {
+      "nom": "deltoidi",
+      "role": "la spalla, la linea del braccio"
+     }
+    ],
+    "pied": "allenali tutti e tre e le braccia si definiscono dalla spalla al gomito"
+   },
+   "ro": {
+    "titre": [
+     "pentru brațe",
+     "tonifiate"
+    ],
+    "sous_titre": "brațul are 3 mușchi",
+    "muscles": [
+     {
+      "nom": "tricepsul",
+      "role": "spatele brațului, 2/3 din volum"
+     },
+     {
+      "nom": "bicepsul",
+      "role": "partea din față, forma"
+     },
+     {
+      "nom": "deltoizii",
+      "role": "umărul, linia brațului"
+     }
+    ],
+    "pied": "lucrează-i pe toți trei și brațele se conturează de la umăr la cot"
+   },
+   "de": {
+    "titre": [
+     "für straffe",
+     "Arme"
+    ],
+    "sous_titre": "dein Arm besteht aus 3 Muskeln",
+    "muscles": [
+     {
+      "nom": "Trizeps",
+      "role": "die Rückseite, 2/3 des Volumens"
+     },
+     {
+      "nom": "Bizeps",
+      "role": "die Vorderseite, die Form"
+     },
+     {
+      "nom": "Deltamuskel",
+      "role": "die Schulter, die Linie des Arms"
+     }
+    ],
+    "pied": "trainiere alle drei, und deine Arme werden von der Schulter bis zum Ellbogen definiert"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "02",
+   "cartes": [
+    {
+     "image": "images/exercices/extension-nuque-3d.jpg"
+    },
+    {
+     "image": "images/exercices/pompes-inclinees-3d.jpg"
+    },
+    {
+     "image": "images/exercices/barre-front-3d.jpg"
+    },
+    {
+     "image": "images/exercices/kickback-triceps-3d.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "triceps",
+    "sous_titre": "l’arrière du bras",
+    "cartes": [
+     {
+      "nom": "Extension au-dessus de la tête",
+      "detail": "un haltère, assise · 3×12"
+     },
+     {
+      "nom": "Pompes inclinées serrées",
+      "detail": "mains sur le banc, coudes au corps · 3×10-12"
+     },
+     {
+      "nom": "Barre au front",
+      "detail": "barre EZ, allongée · 3×10"
+     },
+     {
+      "nom": "Kickback triceps",
+      "detail": "un bras, le coude fixe · 3×12"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "triceps",
+    "sous_titre": "the back of the arm",
+    "cartes": [
+     {
+      "nom": "Overhead triceps extension",
+      "detail": "one dumbbell, seated · 3×12"
+     },
+     {
+      "nom": "Close-grip incline push-up",
+      "detail": "hands on the bench, elbows in · 3×10-12"
+     },
+     {
+      "nom": "Skull crusher",
+      "detail": "EZ bar, lying down · 3×10"
+     },
+     {
+      "nom": "Triceps kickback",
+      "detail": "one arm, elbow still · 3×12"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "triceps",
+    "sous_titre": "zadnji deo ruke",
+    "cartes": [
+     {
+      "nom": "Ekstenzija iznad glave",
+      "detail": "jedna bučica, sedeći · 3×12"
+     },
+     {
+      "nom": "Sklekovi na klupi uskim hvatom",
+      "detail": "ruke na klupi, laktovi uz telo · 3×10-12"
+     },
+     {
+      "nom": "Francuski potisak",
+      "detail": "EZ šipka, ležeći · 3×10"
+     },
+     {
+      "nom": "Kickback za triceps",
+      "detail": "jedna ruka, lakat miruje · 3×12"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "tricepsz",
+    "sous_titre": "a kar hátulja",
+    "cartes": [
+     {
+      "nom": "Fej feletti tricepsznyújtás",
+      "detail": "egy kézisúlyzó, ülve · 3×12"
+     },
+     {
+      "nom": "Szűk fekvőtámasz padon",
+      "detail": "kéz a padon, könyök a testnél · 3×10-12"
+     },
+     {
+      "nom": "Homlokra engedés",
+      "detail": "EZ-rúd, fekve · 3×10"
+     },
+     {
+      "nom": "Tricepsz kickback",
+      "detail": "egy kar, a könyök rögzítve · 3×12"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "tricipiti",
+    "sous_titre": "il retro del braccio",
+    "cartes": [
+     {
+      "nom": "Estensioni sopra la testa",
+      "detail": "un manubrio, da seduta · 3×12"
+     },
+     {
+      "nom": "Piegamenti inclinati stretti",
+      "detail": "mani sulla panca, gomiti stretti · 3×10-12"
+     },
+     {
+      "nom": "French press",
+      "detail": "bilanciere EZ, sdraiata · 3×10"
+     },
+     {
+      "nom": "Kickback per tricipiti",
+      "detail": "un braccio, gomito fermo · 3×12"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "tricepsul",
+    "sous_titre": "spatele brațului",
+    "cartes": [
+     {
+      "nom": "Extensii deasupra capului",
+      "detail": "o ganteră, șezând · 3×12"
+     },
+     {
+      "nom": "Flotări înclinate cu priză îngustă",
+      "detail": "mâinile pe bancă, coatele lipite · 3×10-12"
+     },
+     {
+      "nom": "Extensii la frunte",
+      "detail": "bară EZ, culcat · 3×10"
+     },
+     {
+      "nom": "Kickback pentru triceps",
+      "detail": "un braț, cotul fix · 3×12"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "trizeps",
+    "sous_titre": "die Rückseite des Arms",
+    "cartes": [
+     {
+      "nom": "Trizepsdrücken über Kopf",
+      "detail": "eine Kurzhantel, sitzend · 3×12"
+     },
+     {
+      "nom": "Enge Schrägliegestütze",
+      "detail": "Hände auf der Bank, Ellbogen eng · 3×10-12"
+     },
+     {
+      "nom": "French Press",
+      "detail": "SZ-Stange, liegend · 3×10"
+     },
+     {
+      "nom": "Trizeps-Kickback",
+      "detail": "ein Arm, Ellbogen fixiert · 3×12"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Des bras toniques, c’est du muscle, pas des heures de cardio : il lui faut des protéines à chaque repas. Je photographie mes assiettes avec **l’appli Calyra** : elle me donne une estimation de mes protéines et de mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Toned arms are muscle, not hours of cardio: they need protein at every meal. I snap my plates with **the Calyra app**: it gives me an estimate of my protein and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Zategnute ruke su mišić, ne sati kardija: treba im protein u svakom obroku. Slikam tanjire u **aplikaciji Calyra**: daje mi procenu proteina i makroa.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A feszes kar izom, nem órákig tartó kardió: fehérje kell neki minden étkezésnél. A **Calyra alkalmazásban** fotózom le a tányérjaimat, és becslést ad a fehérjéről és a makrókról.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Braccia toniche vuol dire muscolo, non ore di cardio: serve proteina a ogni pasto. Fotografo i miei piatti con **l’app Calyra**: mi dà una stima di proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Brațele tonifiate înseamnă mușchi, nu ore de cardio: au nevoie de proteine la fiecare masă. Îmi fotografiez farfuriile în **aplicația Calyra**: îmi dă o estimare a proteinelor și a macronutrienților.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Straffe Arme sind Muskeln, keine stundenlangen Cardio-Einheiten: Sie brauchen Protein zu jeder Mahlzeit. Ich fotografiere meine Teller mit der **Calyra-App**: Sie gibt mir eine Schätzung von Protein und Makros.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "04",
+   "cartes": [
+    {
+     "image": "images/exercices/curl-halteres-3d.jpg"
+    },
+    {
+     "image": "images/exercices/curl-barre-3d.jpg"
+    },
+    {
+     "image": "images/exercices/curl-marteau-3d.jpg"
+    },
+    {
+     "image": "images/exercices/curl-incline-3d.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "biceps",
+    "sous_titre": "l’avant · le galbe",
+    "cartes": [
+     {
+      "nom": "Curl haltères alterné",
+      "detail": "debout, coudes au corps · 3×10 par bras"
+     },
+     {
+      "nom": "Curl à la barre",
+      "detail": "prise en supination · 3×10"
+     },
+     {
+      "nom": "Curl marteau",
+      "detail": "paumes face à face · 3×12"
+     },
+     {
+      "nom": "Curl incliné",
+      "detail": "banc incliné · 3×10"
+     }
+    ],
+    "pied": "garde **1 à 2 exercices** par séance"
+   },
+   "en": {
+    "titre": "biceps",
+    "sous_titre": "the front · the shape",
+    "cartes": [
+     {
+      "nom": "Alternating dumbbell curl",
+      "detail": "standing, elbows tucked · 3×10 per arm"
+     },
+     {
+      "nom": "Barbell curl",
+      "detail": "underhand grip · 3×10"
+     },
+     {
+      "nom": "Hammer curl",
+      "detail": "palms facing in · 3×12"
+     },
+     {
+      "nom": "Incline dumbbell curl",
+      "detail": "incline bench · 3×10"
+     }
+    ],
+    "pied": "keep **1 to 2 exercises** per session"
+   },
+   "sr": {
+    "titre": "biceps",
+    "sous_titre": "prednji deo · oblik",
+    "cartes": [
+     {
+      "nom": "Naizmenični pregib bučicama",
+      "detail": "stojeći, laktovi uz telo · 3×10 po ruci"
+     },
+     {
+      "nom": "Pregib sa šipkom",
+      "detail": "podhvat · 3×10"
+     },
+     {
+      "nom": "Čekić pregib",
+      "detail": "dlanovi okrenuti jedan ka drugom · 3×12"
+     },
+     {
+      "nom": "Pregib na kosoj klupi",
+      "detail": "kosa klupa · 3×10"
+     }
+    ],
+    "pied": "zadrži **1 do 2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "bicepsz",
+    "sous_titre": "az eleje · a forma",
+    "cartes": [
+     {
+      "nom": "Váltott karú bicepszhajlítás",
+      "detail": "állva, könyök a testnél · 3×10 karonként"
+     },
+     {
+      "nom": "Bicepszhajlítás rúddal",
+      "detail": "alsó fogás · 3×10"
+     },
+     {
+      "nom": "Kalapácsfogású hajlítás",
+      "detail": "tenyerek egymás felé · 3×12"
+     },
+     {
+      "nom": "Ferde padon hajlítás",
+      "detail": "ferde pad · 3×10"
+     }
+    ],
+    "pied": "edzésenként **1-2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "bicipiti",
+    "sous_titre": "il davanti · la forma",
+    "cartes": [
+     {
+      "nom": "Curl alternato con manubri",
+      "detail": "in piedi, gomiti stretti · 3×10 per braccio"
+     },
+     {
+      "nom": "Curl con bilanciere",
+      "detail": "presa supina · 3×10"
+     },
+     {
+      "nom": "Curl a martello",
+      "detail": "palmi uno di fronte all’altro · 3×12"
+     },
+     {
+      "nom": "Curl su panca inclinata",
+      "detail": "panca inclinata · 3×10"
+     }
+    ],
+    "pied": "tieni **1 o 2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "bicepsul",
+    "sous_titre": "partea din față · forma",
+    "cartes": [
+     {
+      "nom": "Flexii alternative cu gantere",
+      "detail": "în picioare, coatele lipite · 3×10 pe braț"
+     },
+     {
+      "nom": "Flexii cu bara",
+      "detail": "priză supinată · 3×10"
+     },
+     {
+      "nom": "Flexii ciocan",
+      "detail": "palmele față în față · 3×12"
+     },
+     {
+      "nom": "Flexii pe bancă înclinată",
+      "detail": "bancă înclinată · 3×10"
+     }
+    ],
+    "pied": "păstrează **1-2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "bizeps",
+    "sous_titre": "die Vorderseite · die Form",
+    "cartes": [
+     {
+      "nom": "Alternierende Kurzhantelcurls",
+      "detail": "stehend, Ellbogen am Körper · 3×10 pro Arm"
+     },
+     {
+      "nom": "Langhantelcurls",
+      "detail": "Untergriff · 3×10"
+     },
+     {
+      "nom": "Hammercurls",
+      "detail": "Handflächen zueinander · 3×12"
+     },
+     {
+      "nom": "Schrägbankcurls",
+      "detail": "Schrägbank · 3×10"
+     }
+    ],
+    "pied": "behalte **1 bis 2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "05",
+   "cartes": [
+    {
+     "image": "images/exercices/developpe-halteres-assis.jpg"
+    },
+    {
+     "image": "images/exercices/elevations-laterales-3d.jpg"
+    },
+    {
+     "image": "images/exercices/elevation-laterale-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/developpe-arnold.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "deltoïdes",
+    "sous_titre": "l’épaule · la ligne",
+    "cartes": [
+     {
+      "nom": "Développé haltères assis",
+      "detail": "le classique · 3×10"
+     },
+     {
+      "nom": "Élévations latérales",
+      "detail": "haltères légers · 3×15"
+     },
+     {
+      "nom": "Élévation latérale à la poulie",
+      "detail": "un bras à la fois · 3×12"
+     },
+     {
+      "nom": "Développé Arnold",
+      "detail": "avec rotation · 3×10"
+     }
+    ],
+    "pied": "garde **1 exercice** par séance"
+   },
+   "en": {
+    "titre": "delts",
+    "sous_titre": "the shoulder · the line",
+    "cartes": [
+     {
+      "nom": "Seated dumbbell press",
+      "detail": "the classic · 3×10"
+     },
+     {
+      "nom": "Lateral raises",
+      "detail": "light dumbbells · 3×15"
+     },
+     {
+      "nom": "Cable lateral raise",
+      "detail": "one arm at a time · 3×12"
+     },
+     {
+      "nom": "Arnold press",
+      "detail": "with a twist · 3×10"
+     }
+    ],
+    "pied": "keep **1 exercise** per session"
+   },
+   "sr": {
+    "titre": "deltoidi",
+    "sous_titre": "rame · linija",
+    "cartes": [
+     {
+      "nom": "Potisak bučicama sedeći",
+      "detail": "klasika · 3×10"
+     },
+     {
+      "nom": "Bočna odručenja",
+      "detail": "lagane bučice · 3×15"
+     },
+     {
+      "nom": "Bočno odručenje na sajli",
+      "detail": "jedna ruka · 3×12"
+     },
+     {
+      "nom": "Arnold potisak",
+      "detail": "sa rotacijom · 3×10"
+     }
+    ],
+    "pied": "zadrži **1 vežbu** po treningu"
+   },
+   "hu": {
+    "titre": "deltaizom",
+    "sous_titre": "váll · vonal",
+    "cartes": [
+     {
+      "nom": "Ülő vállból nyomás",
+      "detail": "a klasszikus · 3×10"
+     },
+     {
+      "nom": "Oldalemelés",
+      "detail": "könnyű súlyzók · 3×15"
+     },
+     {
+      "nom": "Oldalemelés csigán",
+      "detail": "egyszerre egy kar · 3×12"
+     },
+     {
+      "nom": "Arnold-nyomás",
+      "detail": "csavarással · 3×10"
+     }
+    ],
+    "pied": "edzésenként **1 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "deltoidi",
+    "sous_titre": "la spalla · la linea",
+    "cartes": [
+     {
+      "nom": "Lento con manubri da seduta",
+      "detail": "il classico · 3×10"
+     },
+     {
+      "nom": "Alzate laterali",
+      "detail": "manubri leggeri · 3×15"
+     },
+     {
+      "nom": "Alzata laterale al cavo",
+      "detail": "un braccio alla volta · 3×12"
+     },
+     {
+      "nom": "Arnold press",
+      "detail": "con rotazione · 3×10"
+     }
+    ],
+    "pied": "tieni **1 esercizio** per allenamento"
+   },
+   "ro": {
+    "titre": "deltoizii",
+    "sous_titre": "umărul · linia",
+    "cartes": [
+     {
+      "nom": "Presă cu gantere șezând",
+      "detail": "clasicul · 3×10"
+     },
+     {
+      "nom": "Ridicări laterale",
+      "detail": "gantere ușoare · 3×15"
+     },
+     {
+      "nom": "Ridicare laterală la scripete",
+      "detail": "un braț pe rând · 3×12"
+     },
+     {
+      "nom": "Presă Arnold",
+      "detail": "cu rotație · 3×10"
+     }
+    ],
+    "pied": "păstrează **1 exercițiu** pe antrenament"
+   },
+   "de": {
+    "titre": "deltamuskel",
+    "sous_titre": "die Schulter · die Linie",
+    "cartes": [
+     {
+      "nom": "Schulterdrücken sitzend",
+      "detail": "Kurzhanteln, der Klassiker · 3×10"
+     },
+     {
+      "nom": "Seitheben",
+      "detail": "leichte Kurzhanteln · 3×15"
+     },
+     {
+      "nom": "Seitheben am Kabelzug",
+      "detail": "ein Arm nach dem anderen · 3×12"
+     },
+     {
+      "nom": "Arnold Press",
+      "detail": "mit Drehung · 3×10"
+     }
+    ],
+    "pied": "behalte **1 Übung** pro Training"
+   }
+  }
+ ]
+}

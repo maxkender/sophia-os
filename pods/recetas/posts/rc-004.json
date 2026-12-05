@@ -29,7 +29,7 @@
   "titre": "Küçük bir yol Motive Hadise",
   "url": "https://www.tiktok.com/music/Küçük-bir-yol-7617433783540763410"
  },
- "notes": "Son post le plus vu (@diyetteyz, 1,3 M vues, 7/04, 7 slides). Remake SANS IA : ses slides au pixel près, sa phrase de couverture et ses 4 légendes (« Sabah kahvaltı önerisi »…) effacées par retouche et réécrites dans les 7 langues. Marques : la moitié basse de sa couverture (shaker BlenderBottle en gros) remplacée par une photo de la banque (10a001f6), sans floutage ; sa slide 6 (pot Activia et paquet Karabuğday en gros) laissée de côté. Slide Calyra AJOUTÉE à la fin : un collage de 4 repas de la banque (autres photos que rc-003), la vraie capture, libellés traduits. ÉTAT 02/12 : PAS LIVRÉ. Couverture prête (sa phrase effacée sur le papier et la photo de la banque en bas). Slides 2 à 5 : sa petite légende chevauche la jointure des photos à y 960 ; la diffusion laisse des taches sur les fonds clairs, et la recopie verticale (r_haut, r_bas, 56 px) ramène des morceaux d'objets (bol slide 3, bord d'assiette slide 4, miettes slide 5). À régler slide par slide (décalages horizontaux, ou contours) avant de livrer.",
+ "notes": "Son post le plus vu (@diyetteyz, 1,3 M vues, 7/04, 7 slides). Remake SANS IA : ses slides au pixel près, sa phrase de couverture et ses 4 légendes (« Sabah kahvaltı önerisi »…) effacées par retouche et réécrites dans les 7 langues. Marques : la moitié basse de sa couverture (shaker BlenderBottle en gros) remplacée par une photo de la banque (10a001f6), sans floutage ; sa slide 6 (pot Activia et paquet Karabuğday en gros) laissée de côté. Slide Calyra AJOUTÉE à la fin : un collage de 4 repas de la banque (autres photos que rc-003), la vraie capture, libellés traduits. Ses légendes (slides 1 à 5) effacées par la retouche « lettres » (02/12-03/12) : seulement le blanc pur qui touche un cerne noir, jamais un fond clair. Le petit logo ThinkPad de l'ordinateur (slide 2) effacé par retouche.",
  "images": {
   "images/source/7626005465129831701/1.jpg": {
    "source": "sa slide",
@@ -111,7 +111,8 @@
       1080,
       960
      ],
-     "efface": "masque"
+     "efface": "masque",
+     "couleur": "lettres"
     }
    ],
    "es": {
@@ -140,51 +141,17 @@
    "image": "images/source/7626005465129831701/2.jpg",
    "zones": [
     {
-     "id": "r_haut",
-     "type": "masque",
+     "id": "thinkpad",
+     "type": "efface",
      "box": [
-      190,
-      914,
-      700,
+      262,
+      214,
+      30,
       46
      ],
      "efface": [
-      0,
-      -56
-     ],
-     "contour": [
-      0,
-      0,
-      1080,
-      0,
-      1080,
-      960,
-      0,
-      960
-     ]
-    },
-    {
-     "id": "r_bas",
-     "type": "masque",
-     "box": [
-      190,
-      960,
-      700,
-      46
-     ],
-     "efface": [
-      0,
-      56
-     ],
-     "contour": [
-      0,
-      960,
-      1080,
-      960,
-      1080,
-      1920,
-      0,
-      1920
+      -42,
+      14
      ]
     },
     {
@@ -201,7 +168,8 @@
       540,
       960
      ],
-     "efface": "aucun"
+     "efface": "masque",
+     "couleur": "lettres"
     }
    ],
    "es": {
@@ -230,54 +198,6 @@
    "image": "images/source/7626005465129831701/3.jpg",
    "zones": [
     {
-     "id": "r_haut",
-     "type": "masque",
-     "box": [
-      190,
-      914,
-      700,
-      46
-     ],
-     "efface": [
-      0,
-      -56
-     ],
-     "contour": [
-      0,
-      0,
-      1080,
-      0,
-      1080,
-      960,
-      0,
-      960
-     ]
-    },
-    {
-     "id": "r_bas",
-     "type": "masque",
-     "box": [
-      190,
-      960,
-      700,
-      46
-     ],
-     "efface": [
-      0,
-      56
-     ],
-     "contour": [
-      0,
-      960,
-      1080,
-      960,
-      1080,
-      1920,
-      0,
-      1920
-     ]
-    },
-    {
      "id": "c",
      "type": "tiktok",
      "box": [
@@ -291,7 +211,8 @@
       540,
       960
      ],
-     "efface": "aucun"
+     "efface": "masque",
+     "couleur": "lettres"
     }
    ],
    "es": {
@@ -320,54 +241,6 @@
    "image": "images/source/7626005465129831701/4.jpg",
    "zones": [
     {
-     "id": "r_haut",
-     "type": "masque",
-     "box": [
-      190,
-      914,
-      700,
-      46
-     ],
-     "efface": [
-      0,
-      -56
-     ],
-     "contour": [
-      0,
-      0,
-      1080,
-      0,
-      1080,
-      960,
-      0,
-      960
-     ]
-    },
-    {
-     "id": "r_bas",
-     "type": "masque",
-     "box": [
-      190,
-      960,
-      700,
-      46
-     ],
-     "efface": [
-      0,
-      56
-     ],
-     "contour": [
-      0,
-      960,
-      1080,
-      960,
-      1080,
-      1920,
-      0,
-      1920
-     ]
-    },
-    {
      "id": "c",
      "type": "tiktok",
      "box": [
@@ -381,7 +254,8 @@
       540,
       960
      ],
-     "efface": "aucun"
+     "efface": "masque",
+     "couleur": "lettres"
     }
    ],
    "es": {
@@ -410,54 +284,6 @@
    "image": "images/source/7626005465129831701/5.jpg",
    "zones": [
     {
-     "id": "r_haut",
-     "type": "masque",
-     "box": [
-      190,
-      914,
-      700,
-      46
-     ],
-     "efface": [
-      0,
-      -56
-     ],
-     "contour": [
-      0,
-      0,
-      1080,
-      0,
-      1080,
-      960,
-      0,
-      960
-     ]
-    },
-    {
-     "id": "r_bas",
-     "type": "masque",
-     "box": [
-      190,
-      960,
-      700,
-      46
-     ],
-     "efface": [
-      0,
-      56
-     ],
-     "contour": [
-      0,
-      960,
-      1080,
-      960,
-      1080,
-      1920,
-      0,
-      1920
-     ]
-    },
-    {
      "id": "c",
      "type": "tiktok",
      "box": [
@@ -471,7 +297,8 @@
       540,
       960
      ],
-     "efface": "aucun"
+     "efface": "masque",
+     "couleur": "lettres"
     }
    ],
    "es": {

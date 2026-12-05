@@ -101,13 +101,17 @@ describe("0474 : le check du warm-up du dimanche soir", () => {
     // Un clic ne fait rien avant Validate.
     fireEvent.click(within(ligneAna).getByRole("button", { name: "Postpone" }));
     expect(api.choisirDebut).not.toHaveBeenCalled();
-    expect(screen.getByTestId("recap-debut").textContent).toBe("Keep 1 · Start Tuesday 1 · Postpone 1 · Kill 1");
+    expect(screen.getByTestId("recap-debut").textContent).toBe("Keep 2 · Postpone 1 · Kill 1");
+    // 04/12 (Max) : plus de bouton Start Tuesday ; une recrue pas prête : Keep prévu (elle commence lundi).
+    expect(screen.queryByRole("button", { name: "Start Tuesday" })).toBeNull();
+    const ligneCarla = screen.getByText("Carla Dias").closest("tr") as HTMLElement;
+    expect(within(ligneCarla).getByTestId("choix-etat").textContent).toBe("Not ready: starts Monday anyway (the first post shows what is missing)");
     fireEvent.click(screen.getByRole("button", { name: /^Validate/ }));
     expect(confirmer).toHaveBeenCalled();
     await vi.waitFor(() => expect(ctxApi.tuerRecrue).toHaveBeenCalledWith("p4", expect.any(String), "stop", "STOP"));
     expect(api.choisirDebut).toHaveBeenCalledWith("p1", expect.any(String), "reporter");
     expect(ctxApi.lancerArrets).toHaveBeenCalled();
-    // Les choix prévus non touchés ne sont pas appliqués (Bruno : Keep prévu ; Carla : Start Tuesday prévu).
+    // Les choix prévus non touchés ne sont pas appliqués (Bruno et Carla : Keep prévu ; 04/12 : plus de Start Tuesday).
     expect(api.choisirDebut).not.toHaveBeenCalledWith("p2", expect.any(String), expect.any(String));
     expect(api.choisirDebut).not.toHaveBeenCalledWith("p3", expect.any(String), expect.any(String));
   });

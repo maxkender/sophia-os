@@ -1,0 +1,422 @@
+{
+ "id": "kx-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7695890602889628948",
+  "vues": 84800,
+  "publie_le": "2026-10-12",
+  "accroche": "HOW TO BECOME A 10/10 GUY"
+ },
+ "titre": {
+  "en": "How to become a 10/10 guy",
+  "sr": "Kako da postaneš momak za 10/10",
+  "hu": "Hogyan legyél 10/10-es pasi",
+  "it": "Come diventare un ragazzo da 10/10",
+  "ro": "Cum să devii un băiat de 10/10",
+  "de": "So wirst du ein 10/10-Typ",
+  "tr": "Nasıl 10/10 bir erkek olunur"
+ },
+ "legendes": {
+  "en": "Your glow-up starts now 🔥 #glowup #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Tvoj glow up počinje sada 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "A glow upod most kezdődik 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Il tuo glow up inizia adesso 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Glow up-ul tău începe acum 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Dein Glow-up beginnt jetzt 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Glow up'ın şimdi başlıyor 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "original sound - ★",
+  "url": "https://www.tiktok.com/music/original-sound-7450237613130271493"
+ },
+ "notes": "Remake de son post « HOW TO BECOME A 10/10 GUY » (12/10, 84,8 k vues, rang 7 du manifeste ; le rang 6 est sauté : même accroche que kx-005, et ses slides « nose taping » et « mewing »), même musique. SES slides 1, 3, 4, 5 et 6 au pixel près, son personnage compris, dans son gabarit « astuces numérotées » (zones de kx-002). Retirée : sa slide 2 (« Nose Taping », conseil douteux) ; astuces renumérotées 1 à 4. « Coconut Oil Pulling » : après le brossage, jamais à la place (comme kx-002). « Shapes your brows… more masculine look » → « Keeps your brows neat for a cleaner, sharper look ». Marques floutées : NOW (huile de coco) et BASED (trois produits coiffants). Sa case Skinmaxx (captures, logo, « Download on App Store ») devient la case Calyra, comme kx-002 : la peau commence dans l'assiette, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (3/12).",
+ "images": {
+  "images/source/7695890602889628948/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7695890602889628948",
+   "slide": 1
+  },
+  "images/source/7695890602889628948/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7695890602889628948",
+   "slide": 3
+  },
+  "images/source/7695890602889628948/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7695890602889628948",
+   "slide": 4
+  },
+  "images/source/7695890602889628948/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7695890602889628948",
+   "slide": 5
+  },
+  "images/source/7695890602889628948/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7695890602889628948",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7695890602889628948/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      120,
+      205,
+      1200,
+      585
+     ],
+     "taille": 207
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nBECOME A\n{10/10 GUY}"
+   },
+   "sr": {
+    "t": "KAKO DA\nPOSTANEŠ\n{MOMAK ZA 10/10}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\n{10/10-ES}\nPASI"
+   },
+   "it": {
+    "t": "COME DIVENTARE\nUN RAGAZZO\n{DA 10/10}"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\nUN BĂIAT\n{DE 10/10}"
+   },
+   "de": {
+    "t": "SO WIRST DU\nEIN\n{10/10-TYP}"
+   },
+   "tr": {
+    "t": "NASIL\n{10/10 BİR ERKEK}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7695890602889628948/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      596,
+      466,
+      94,
+      58
+     ]
+    }
+   ],
+   "en": {
+    "t": "1 . Coconut Oil Pulling",
+    "c": "Swish it after brushing, never instead, for fresher breath"
+   },
+   "sr": {
+    "t": "1 . Ispiranje kokosovim uljem",
+    "c": "Isperi usta posle pranja zuba, nikad umesto njega, za svež dah"
+   },
+   "hu": {
+    "t": "1 . Kókuszolajos szájöblítés",
+    "c": "Fogmosás után öblíts vele, sose helyette, a friss leheletért"
+   },
+   "it": {
+    "t": "1 . Sciacqui all'olio di cocco",
+    "c": "Usalo dopo lo spazzolino, mai al suo posto, per un alito più fresco"
+   },
+   "ro": {
+    "t": "1 . Clătire cu ulei de cocos",
+    "c": "Clătește după periaj, niciodată în locul lui, pentru o respirație proaspătă"
+   },
+   "de": {
+    "t": "1 . Ölziehen mit Kokosöl",
+    "c": "Spül damit nach dem Zähneputzen, nie stattdessen, für frischen Atem"
+   },
+   "tr": {
+    "t": "1 . Hindistan Cevizi Yağı Çekme",
+    "c": "Diş fırçaladıktan sonra çalkala, asla yerine değil; nefesin ferahlar"
+   }
+  },
+  {
+   "image": "images/source/7695890602889628948/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      130,
+      380,
+      550,
+      500
+     ],
+     "taille": 47,
+     "lignes": 7
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      690,
+      365,
+      620,
+      470
+     ]
+    },
+    {
+     "id": "dl",
+     "type": "efface",
+     "box": [
+      765,
+      838,
+      595,
+      68
+     ]
+    }
+   ],
+   "en": {
+    "t": "2 . Skin Care",
+    "c": "Skin care starts on your plate. The Calyra app shows what's in your meal from one photo.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "2 . Nega kože",
+    "c": "Nega kože počinje u tanjiru. Aplikacija Calyra ti sa jedne slike pokaže šta jedeš.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "2 . Bőrápolás",
+    "c": "A bőrápolás a tányéron kezdődik. A Calyra alkalmazás egy fotóból megmutatja, mit eszel.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "2 . Cura della pelle",
+    "c": "La cura della pelle inizia nel piatto. L'app Calyra ti mostra cosa mangi da una foto.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "2 . Îngrijirea pielii",
+    "c": "Îngrijirea pielii începe în farfurie. Aplicația Calyra îți arată ce mănânci dintr-o poză.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "2 . Hautpflege",
+    "c": "Hautpflege beginnt auf dem Teller. Die Calyra-App zeigt dir per Foto, was du isst.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "2 . Cilt Bakımı",
+    "c": "Cilt bakımı tabakta başlar. Calyra uygulaması tek fotoğrafla ne yediğini gösterir.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7695890602889628948/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      122
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    }
+   ],
+   "en": {
+    "t": "3 . Eyebrow Grooming",
+    "c": "Keeps your brows neat for a cleaner, sharper look"
+   },
+   "sr": {
+    "t": "3 . Sređivanje obrva",
+    "c": "Uredne obrve daju čistiji, oštriji izgled"
+   },
+   "hu": {
+    "t": "3 . Szemöldökápolás",
+    "c": "A rendezett szemöldök tisztább, élesebb összhatást ad"
+   },
+   "it": {
+    "t": "3 . Cura delle sopracciglia",
+    "c": "Sopracciglia in ordine per uno sguardo più pulito e deciso"
+   },
+   "ro": {
+    "t": "3 . Îngrijirea sprâncenelor",
+    "c": "Sprâncenele aranjate îți dau un aer mai curat și mai hotărât"
+   },
+   "de": {
+    "t": "3 . Augenbrauenpflege",
+    "c": "Gepflegte Brauen sorgen für einen klareren, schärferen Look"
+   },
+   "tr": {
+    "t": "3 . Kaş Bakımı",
+    "c": "Düzenli kaşlar daha temiz ve keskin bir görünüm verir"
+   }
+  },
+  {
+   "image": "images/source/7695890602889628948/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    },
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      494,
+      644,
+      98,
+      36
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      690,
+      458,
+      106,
+      46
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "flou",
+     "box": [
+      882,
+      548,
+      96,
+      42
+     ]
+    }
+   ],
+   "en": {
+    "t": "4 . Hair Styling",
+    "c": "Adds texture, tames frizz and holds your hairstyle"
+   },
+   "sr": {
+    "t": "4 . Stilizovanje kose",
+    "c": "Daje teksturu, smiruje neposlušnu kosu i drži frizuru"
+   },
+   "hu": {
+    "t": "4 . Hajformázás",
+    "c": "Textúrát ad, és egész nap tartja a frizurát"
+   },
+   "it": {
+    "t": "4 . Styling dei capelli",
+    "c": "Dà texture, doma il crespo e tiene la piega"
+   },
+   "ro": {
+    "t": "4 . Coafarea părului",
+    "c": "Dă textură, îmblânzește părul rebel și ține coafura"
+   },
+   "de": {
+    "t": "4 . Haarstyling",
+    "c": "Gibt Textur, bändigt Frizz und hält deine Frisur"
+   },
+   "tr": {
+    "t": "4 . Saç Şekillendirme",
+    "c": "Doku katar, kabarmayı azaltır ve saçını yerinde tutar"
+   }
+  }
+ ]
+}

@@ -71,6 +71,20 @@ export function texteDebut(e: EtatDebut, maintenant: Date = new Date()): string 
   return conseil ? `${texte}\n\n${conseil}` : texte;
 }
 
+/**
+ * 04/12 : un autre pop-up vient de dire la même chose (lundi sans TikTok) : celui de DebutPopup attend demain
+ * (mêmes clés de session que DebutPopup : `debut-popup:<cas>:<jour Paris>` et `…:posts`).
+ */
+export function marquerDebutPopupVu(cas: "mardi" | "reporter", jourParis: string) {
+  const cle = `debut-popup:${cas}:${jourParis}`;
+  try {
+    sessionStorage.setItem(cle, "1");
+    sessionStorage.setItem(`${cle}:posts`, "1");
+  } catch {
+    /* navigation privée : le pop-up reviendra, sans gravité */
+  }
+}
+
 export async function lireMonDebut(): Promise<EtatDebut | null> {
   const { data, error } = await supabase.rpc("mon_debut");
   if (error) throw error;

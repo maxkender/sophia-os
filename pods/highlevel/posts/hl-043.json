@@ -1,0 +1,514 @@
+{
+  "id": "hl-043",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), conseils titrés. Accroche neuve « SMALL THINGS THAT MAKE HER FEEL CHOSEN. ». Carte Artura (3) : Van Gogh, Sunflowers (The Met 436524), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : peints à Paris en 1887, avant les célèbres tournesols en vase d'Arles. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-tournesols.jpg": {
+      "musee": "The Met",
+      "id": "436524",
+      "titre": "Sunflowers",
+      "artiste": "Vincent van Gogh",
+      "date": "1887",
+      "url": "https://www.metmuseum.org/art/collection/search/436524"
+    }
+  },
+  "titre": {
+    "en": "Small things that make her feel chosen.",
+    "el": "Μικρά πράγματα που την κάνουν να νιώθει εκλεκτή.",
+    "es-419": "Pequeñas cosas que la hacen sentir elegida.",
+    "it": "Piccole cose che la fanno sentire scelta.",
+    "hu": "Apróságok, amiktől kiválasztottnak érzi magát.",
+    "sr": "Sitnice zbog kojih se oseća izabranom.",
+    "pt-BR": "Pequenas coisas que fazem ela se sentir escolhida.",
+    "sk": "Drobnosti, vďaka ktorým sa cíti vyvolená.",
+    "es": "Pequeñas cosas que la hacen sentir elegida."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #relationships ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "SMALL THINGS\nTHAT MAKE HER\nFEEL CHOSEN."
+      },
+      "el": {
+        "titre": "ΜΙΚΡΑ ΠΡΑΓΜΑΤΑ\nΠΟΥ ΤΗΝ ΚΑΝΟΥΝ\nΝΑ ΝΙΩΘΕΙ\nΕΚΛΕΚΤΗ."
+      },
+      "es-419": {
+        "titre": "PEQUEÑAS COSAS\nQUE LA HACEN\nSENTIR ELEGIDA."
+      },
+      "it": {
+        "titre": "PICCOLE COSE\nCHE LA FANNO\nSENTIRE SCELTA."
+      },
+      "hu": {
+        "titre": "APRÓSÁGOK,\nAMIKTŐL\nKIVÁLASZTOTTNAK\nÉRZI MAGÁT."
+      },
+      "sr": {
+        "titre": "SITNICE\nZBOG KOJIH SE\nOSEĆA IZABRANOM."
+      },
+      "pt-BR": {
+        "titre": "PEQUENAS COISAS\nQUE FAZEM ELA\nSE SENTIR\nESCOLHIDA."
+      },
+      "sk": {
+        "titre": "DROBNOSTI,\nVĎAKA KTORÝM SA\nCÍTI VYVOLENÁ."
+      },
+      "es": {
+        "titre": "PEQUEÑAS COSAS\nQUE LA HACEN\nSENTIR ELEGIDA."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Remember the little details.",
+        "paragraphes": [
+          "Her coffee order.\nHer sister's name."
+        ]
+      },
+      "el": {
+        "titre": "Θυμήσου τις μικρές λεπτομέρειες.",
+        "paragraphes": [
+          "Πώς πίνει τον καφέ της. Το όνομα της αδερφής της."
+        ]
+      },
+      "es-419": {
+        "titre": "Recuerda los detalles.",
+        "paragraphes": [
+          "Cómo toma el café. El nombre de su hermana."
+        ]
+      },
+      "it": {
+        "titre": "Ricorda i piccoli dettagli.",
+        "paragraphes": [
+          "Come prende il caffè. Il nome di sua sorella."
+        ]
+      },
+      "hu": {
+        "titre": "Emlékezz az apróságokra.",
+        "paragraphes": [
+          "Hogyan issza a kávét. A húga nevére."
+        ]
+      },
+      "sr": {
+        "titre": "Pamti sitne detalje.",
+        "paragraphes": [
+          "Kakvu kafu pije. Ime njene sestre."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Lembre dos pequenos detalhes.",
+        "paragraphes": [
+          "Como ela toma o café. O nome da irmã dela."
+        ]
+      },
+      "sk": {
+        "titre": "Pamätaj si drobnosti.",
+        "paragraphes": [
+          "Akú kávu pije. Meno jej sestry."
+        ]
+      },
+      "es": {
+        "titre": "Recuerda los detalles.",
+        "paragraphes": [
+          "Cómo toma el café. El nombre de su hermana."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Make plans, not maybes.",
+        "paragraphes": [
+          "“Saturday at 7” beats\n“we'll see.”"
+        ]
+      },
+      "el": {
+        "titre": "Κάνε σχέδια, όχι «ίσως».",
+        "paragraphes": [
+          "Το «Σάββατο στις 7» κερδίζει το «θα δούμε»."
+        ]
+      },
+      "es-419": {
+        "titre": "Haz planes, no “quizás”.",
+        "paragraphes": [
+          "“El sábado a las 7” gana a “ya veremos”."
+        ]
+      },
+      "it": {
+        "titre": "Fai piani, non “forse”.",
+        "paragraphes": [
+          "“Sabato alle 7” batte “vediamo”."
+        ]
+      },
+      "hu": {
+        "titre": "Tervezz, ne „talán”-t mondj.",
+        "paragraphes": [
+          "A „szombaton hétkor” jobb, mint a „majd meglátjuk”."
+        ]
+      },
+      "sr": {
+        "titre": "Pravi planove, ne „možda”.",
+        "paragraphes": [
+          "„Subota u 7” je bolje od „videćemo”."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Faça planos, não “talvez”.",
+        "paragraphes": [
+          "“Sábado às 7” ganha de “vamos ver”."
+        ]
+      },
+      "sk": {
+        "titre": "Plánuj, nehovor „možno“.",
+        "paragraphes": [
+          "„Sobota o 7“ je lepšie ako „uvidíme“."
+        ]
+      },
+      "es": {
+        "titre": "Haz planes, no “quizás”.",
+        "paragraphes": [
+          "“El sábado a las 7” gana a “ya veremos”."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-tournesols.jpg",
+      "en": {
+        "titre": "Bring her a story.",
+        "avant": [
+          "Van Gogh painted these sunflowers\nin Paris, before the famous\nones in a vase."
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Φέρε της μια ιστορία.",
+        "avant": [
+          "Ο Βαν Γκογκ ζωγράφισε αυτά τα ηλιοτρόπια στο Παρίσι, πριν από τα διάσημα στο βάζο."
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Llévale una historia.",
+        "avant": [
+          "Van Gogh pintó estos girasoles en París, antes de los famosos del jarrón."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Portale una storia.",
+        "avant": [
+          "Van Gogh dipinse questi girasoli a Parigi, prima dei famosi nel vaso."
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Vigyél neki egy történetet.",
+        "avant": [
+          "Van Gogh ezeket a napraforgókat Párizsban festette, a híres vázásak előtt."
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Donesi joj priču.",
+        "avant": [
+          "Van Gog je ove suncokrete naslikao u Parizu, pre onih čuvenih u vazi."
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Leve uma história pra ela.",
+        "avant": [
+          "Van Gogh pintou estes girassóis em Paris, antes dos famosos no vaso."
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Prines jej príbeh.",
+        "avant": [
+          "Van Gogh namaľoval tieto slnečnice v Paríži, pred tými slávnymi vo váze."
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Llévale una historia.",
+        "avant": [
+          "Van Gogh pintó estos girasoles en París, antes de los famosos del jarrón."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Introduce her to your friends.",
+        "paragraphes": [
+          "It says: you're part of my life."
+        ]
+      },
+      "el": {
+        "titre": "Γνώρισέ τη στους φίλους σου.",
+        "paragraphes": [
+          "Λέει: είσαι μέρος της ζωής μου."
+        ]
+      },
+      "es-419": {
+        "titre": "Preséntale a tus amigos.",
+        "paragraphes": [
+          "Dice: eres parte de mi vida."
+        ]
+      },
+      "it": {
+        "titre": "Presentala ai tuoi amici.",
+        "paragraphes": [
+          "Dice: fai parte della mia vita."
+        ]
+      },
+      "hu": {
+        "titre": "Mutasd be a barátaidnak.",
+        "paragraphes": [
+          "Azt üzeni: az életem része vagy."
+        ]
+      },
+      "sr": {
+        "titre": "Upoznaj je sa prijateljima.",
+        "paragraphes": [
+          "Poručuje: deo si mog života."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Apresente ela aos seus amigos.",
+        "paragraphes": [
+          "Diz: você faz parte da minha vida."
+        ]
+      },
+      "sk": {
+        "titre": "Predstav ju kamarátom.",
+        "paragraphes": [
+          "Hovorí to: si súčasťou môjho života."
+        ]
+      },
+      "es": {
+        "titre": "Preséntale a tus amigos.",
+        "paragraphes": [
+          "Dice: eres parte de mi vida."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Choose her in public.",
+        "paragraphes": [
+          "Hold her hand.\nStand by her side.",
+          "Small. Clear. Every day."
+        ]
+      },
+      "el": {
+        "titre": "Διάλεξέ τη μπροστά σε όλους.",
+        "paragraphes": [
+          "Κράτα της το χέρι. Στάσου δίπλα της.",
+          "Μικρό. Ξεκάθαρο. Κάθε μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Elígela en público.",
+        "paragraphes": [
+          "Tómala de la mano. Ponte a su lado.",
+          "Pequeño. Claro. Cada día."
+        ]
+      },
+      "it": {
+        "titre": "Sceglila davanti a tutti.",
+        "paragraphes": [
+          "Prendile la mano. Stalle accanto.",
+          "Piccolo. Chiaro. Ogni giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Mások előtt is őt válaszd.",
+        "paragraphes": [
+          "Fogd a kezét. Állj mellé.",
+          "Apró. Egyértelmű. Minden nap."
+        ]
+      },
+      "sr": {
+        "titre": "Biraj je pred svima.",
+        "paragraphes": [
+          "Drži je za ruku. Stani uz nju.",
+          "Malo. Jasno. Svaki dan."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Escolha ela em público.",
+        "paragraphes": [
+          "Segure a mão dela. Fique do lado dela.",
+          "Pequeno. Claro. Todo dia."
+        ]
+      },
+      "sk": {
+        "titre": "Vyber si ju pred všetkými.",
+        "paragraphes": [
+          "Drž ju za ruku. Stoj pri nej.",
+          "Malé. Jasné. Každý deň."
+        ]
+      },
+      "es": {
+        "titre": "Elígela en público.",
+        "paragraphes": [
+          "Cógela de la mano. Ponte a su lado.",
+          "Pequeño. Claro. Cada día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Feeling chosen isn't about\nbig gestures. It's being picked\nagain and again.",
+          "**A boy keeps his options.**\n**A man makes a choice.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το να νιώθει εκλεκτή δεν θέλει μεγάλες χειρονομίες. Θέλει να τη διαλέγεις ξανά και ξανά.",
+          "**Το αγόρι κρατά επιλογές.**\n**Ο άντρας επιλέγει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sentirse elegida no es de grandes gestos. Es ser elegida una y otra vez.",
+          "**Un niño guarda opciones.**\n**Un hombre elige.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Sentirsi scelta non è una questione di grandi gesti. È essere scelta ancora e ancora.",
+          "**Un ragazzino tiene aperte le opzioni.**\n**Un uomo sceglie.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A kiválasztottság nem nagy gesztusokon múlik. Azon, hogy újra és újra őt választod.",
+          "**A kisfiú nyitva hagyja a lehetőségeit.**\n**A férfi dönt.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Osećaj da je izabrana ne dolazi od velikih gestova. Dolazi kad je biraš iznova.",
+          "**Dečak čuva opcije.**\n**Muškarac bira.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Se sentir escolhida não é sobre grandes gestos. É ser escolhida de novo e de novo.",
+          "**O garoto guarda opções.**\n**O homem escolhe.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Cítiť sa vyvolená nie je o veľkých gestách. Je o tom, že ju vyberáš znova a znova.",
+          "**Chlapec si necháva možnosti.**\n**Muž si vyberie.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sentirse elegida no es de grandes gestos. Es ser elegida una y otra vez.",
+          "**Un niño guarda opciones.**\n**Un hombre elige.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

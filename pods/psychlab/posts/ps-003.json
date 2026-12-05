@@ -1,0 +1,479 @@
+{
+ "id": "ps-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+  "vues": 329300,
+  "publie_le": "2025-10-02",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology topics to explore when you're bored",
+  "hu": "pszichológiai témák, amiket felfedezhetsz, ha unatkozol",
+  "sr": "psihološke teme za istraživanje kad ti je dosadno",
+  "it": "argomenti di psicologia da esplorare quando ti annoi",
+  "ro": "subiecte de psihologie de explorat când te plictisești",
+  "pt-BR": "temas de psicologia para explorar quando bater o tédio",
+  "tr": "canın sıkıldığında keşfedecek psikoloji konuları"
+ },
+ "legendes": {
+  "en": "which one have you noticed in yourself?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyiket vetted már észre magadon?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "koji si već primetio/la kod sebe?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale hai già notato in te stesso?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "pe care l-ai observat deja la tine?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual deles você já percebeu em si mesmo?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "hangisini kendinde fark ettin?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "Golden Brown (sa musique du 2/10/2025)",
+  "url": "https://www.tiktok.com/music/Golden-brown-7412332770956249889"
+ },
+ "images": {
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  },
+  "images/source/7556716656752397590/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 7
+  },
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  }
+ },
+ "notes": "Remake de son post du 2/10/2025 (329,3 k vues, 27,8 k enregistrements), même format que son tube du 13/10 : un remake du compte modèle (manifeste, rang 6), sans type_bleo. SANS IA : ses six slides de vieux livres au pixel près (images/source/7556716656752397590), ses textes réécrits sur son fond propre `livres` (le même que ps-001). Sa couverture du 2/10 porte une affiche de film et un visage : on prend sa couverture du 8/11/2025 (même collage que son tube, titre italique), son fond refait de ses couvertures du 13/10 et du 19/10 (npm run fond -- couverture-oct8) ; l'enseigne de soda, une enseigne rouge et la petite scène d'élèves en bas (une image de film possible) floutées. Ses points gardés : Baader-Meinhof, Zeigarnik, Spotlight, Dunning-Kruger (Ben Franklin laissé : 7 slides × 7 langues, la fonction pods refuse le dépôt, HTTP 546) (sa coquille « fself-focused » corrigée) ; son Pygmalion, déjà paru dans ps-001, laissé : sa slide porte la slide Sophia (4e sur 6, cta C : « What I do instead of scrolling: », à la 1re personne, le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology topics to explore\nwhen you’re bored"
+   },
+   "hu": {
+    "c": "pszichológiai témák, amiket\nfelfedezhetsz, ha unatkozol"
+   },
+   "sr": {
+    "c": "psihološke teme za istraživanje\nkad ti je dosadno"
+   },
+   "it": {
+    "c": "argomenti di psicologia da\nesplorare quando ti annoi"
+   },
+   "ro": {
+    "c": "subiecte de psihologie de\nexplorat când te plictisești"
+   },
+   "pt-BR": {
+    "c": "temas de psicologia para\nexplorar quando bater o tédio"
+   },
+   "tr": {
+    "c": "canın sıkıldığında keşfedecek\npsikoloji konuları"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      560
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      330
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Baader-Meinhof Phenomenon:",
+    "d": "Why do you start noticing something everywhere once you learn about it?"
+   },
+   "hu": {
+    "t": "A Baader–Meinhof-jelenség:",
+    "d": "Miért kezdesz el mindenhol észrevenni valamit, miután megismerted?"
+   },
+   "sr": {
+    "t": "Baader-Majnhof fenomen:",
+    "d": "Zašto nešto počneš da primećuješ svuda čim saznaš za to?"
+   },
+   "it": {
+    "t": "Il fenomeno Baader-Meinhof:",
+    "d": "Perché inizi a notare una cosa ovunque appena la scopri?"
+   },
+   "ro": {
+    "t": "Fenomenul Baader-Meinhof:",
+    "d": "De ce începi să observi ceva peste tot imediat ce afli de el?"
+   },
+   "pt-BR": {
+    "t": "O fenômeno Baader-Meinhof:",
+    "d": "Por que você começa a notar algo em todo lugar assim que fica sabendo dele?"
+   },
+   "tr": {
+    "t": "Baader-Meinhof Fenomeni:",
+    "d": "Bir şeyi öğrendiğin anda neden onu her yerde fark etmeye başlarsın?"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      560
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      330
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Zeigarnik Effect:",
+    "d": "Unfinished tasks stay stuck in our minds more than completed ones, which is why starting something, even briefly, can make your brain want to finish it."
+   },
+   "hu": {
+    "t": "A Zeigarnik-hatás:",
+    "d": "A befejezetlen feladatok jobban megragadnak a fejünkben, mint a befejezettek, ezért ha csak rövid időre is belekezdesz valamibe, az agyad be akarja majd fejezni."
+   },
+   "sr": {
+    "t": "Zejgarnik efekat:",
+    "d": "Nedovršeni zadaci nam duže ostaju u mislima od završenih, zato i kratko započinjanje nečega može da natera mozak da poželi da to završi."
+   },
+   "it": {
+    "t": "L'effetto Zeigarnik:",
+    "d": "I compiti lasciati a metà restano in mente più di quelli finiti: per questo iniziare qualcosa, anche per poco, può spingere il cervello a volerlo finire."
+   },
+   "ro": {
+    "t": "Efectul Zeigarnik:",
+    "d": "Sarcinile neterminate ne rămân în minte mai mult decât cele terminate, de aceea să începi ceva, chiar și pentru puțin timp, îți poate face creierul să vrea să-l termine."
+   },
+   "pt-BR": {
+    "t": "O efeito Zeigarnik:",
+    "d": "Tarefas inacabadas ficam presas na mente mais do que as concluídas, por isso começar algo, mesmo que por pouco tempo, pode fazer o cérebro querer terminar."
+   },
+   "tr": {
+    "t": "Zeigarnik Etkisi:",
+    "d": "Yarım kalan işler, bitenlerden daha çok aklımızda kalır; bu yüzden bir şeye kısa süreliğine bile başlamak, beynini onu bitirmeye yöneltebilir."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/7.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      560
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      330
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "What I do instead of scrolling:",
+    "d": "I open the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Amit görgetés helyett csinálok:",
+    "d": "Megnyitom a Sophia alkalmazást: tanárok által írt rövid leckék (történelem, filozófia, tudomány), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Šta radim umesto skrolovanja:",
+    "d": "Otvorim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Cosa faccio invece di scrollare:",
+    "d": "Apro l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Ce fac în loc să dau scroll:",
+    "d": "Deschid aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "O que eu faço em vez de rolar o feed:",
+    "d": "Eu abro o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Kaydırmak yerine yaptığım şey:",
+    "d": "Sophia uygulamasını açıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      560
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      330
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Spotlight Effect:",
+    "d": "We overestimate how much others notice us, whether it's a mistake, an outfit or a small comment. In reality, most people are too self-focused to care."
+   },
+   "hu": {
+    "t": "A reflektorfény-hatás:",
+    "d": "Túlbecsüljük, mennyire figyelnek ránk mások, legyen szó egy hibáról, egy ruháról vagy egy apró megjegyzésről. Valójában a legtöbb ember túlságosan magával van elfoglalva."
+   },
+   "sr": {
+    "t": "Efekat reflektora:",
+    "d": "Precenjujemo koliko nas drugi primećuju, bilo da je reč o grešci, odeći ili sitnom komentaru. U stvarnosti, većina ljudi je previše zaokupljena sobom."
+   },
+   "it": {
+    "t": "L'effetto riflettore:",
+    "d": "Sopravvalutiamo quanto gli altri ci notino, che sia un errore, un outfit o un piccolo commento. In realtà, quasi tutti sono troppo concentrati su se stessi per farci caso."
+   },
+   "ro": {
+    "t": "Efectul reflectorului:",
+    "d": "Supraestimăm cât de mult ne observă ceilalți, fie că e o greșeală, o ținută sau un mic comentariu. În realitate, majoritatea oamenilor sunt prea preocupați de ei înșiși."
+   },
+   "pt-BR": {
+    "t": "O efeito holofote:",
+    "d": "A gente superestima o quanto os outros reparam na gente, seja um erro, uma roupa ou um comentário. Na verdade, a maioria das pessoas está focada demais em si mesma."
+   },
+   "tr": {
+    "t": "Spot Işığı Etkisi:",
+    "d": "Bir hata, bir kıyafet ya da küçük bir yorum olsun, başkalarının bizi ne kadar fark ettiğini abartırız. Gerçekte çoğu insan kendisiyle fazlasıyla meşguldür."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      560
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      330
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Dunning-Kruger Effect:",
+    "d": "Why do unskilled people overestimate their abilities, and experts underestimate theirs?"
+   },
+   "hu": {
+    "t": "A Dunning–Kruger-hatás:",
+    "d": "Miért becsülik túl a képességeiket a kevésbé hozzáértők, és miért becsülik alá a sajátjukat a szakértők?"
+   },
+   "sr": {
+    "t": "Daning-Krugerov efekat:",
+    "d": "Zašto neiskusni ljudi precenjuju svoje sposobnosti, a stručnjaci potcenjuju svoje?"
+   },
+   "it": {
+    "t": "L'effetto Dunning-Kruger:",
+    "d": "Perché chi è poco competente sopravvaluta le proprie capacità, e gli esperti sottovalutano le loro?"
+   },
+   "ro": {
+    "t": "Efectul Dunning-Kruger:",
+    "d": "De ce oamenii nepricepuți își supraestimează abilitățile, iar experții și le subestimează pe ale lor?"
+   },
+   "pt-BR": {
+    "t": "O efeito Dunning-Kruger:",
+    "d": "Por que quem tem pouca habilidade superestima as próprias capacidades, e os especialistas subestimam as suas?"
+   },
+   "tr": {
+    "t": "Dunning-Kruger Etkisi:",
+    "d": "Neden becerisi az olanlar yeteneklerini abartır, uzmanlar ise kendi yeteneklerini küçümser?"
+   }
+  }
+ ]
+}

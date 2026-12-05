@@ -65,6 +65,16 @@ export async function patchSlideMediaId(
   if (error) throw error;
 }
 
+/** Le deck d'un passage marque-t-il `image_concurrente` à `position` ? */
+export function imageConcurrenteA(slides: unknown, position: number): boolean {
+  if (!Array.isArray(slides)) return false;
+  return slides.some((s) =>
+    Boolean(s) && typeof s === "object" &&
+    Number((s as { position?: unknown }).position) === position &&
+    (s as { image_concurrente?: unknown }).image_concurrente === true
+  );
+}
+
 /**
  * Propager un nouveau propre vers les `post_slides` des posts déjà matérialisés
  * pour ce contenu (passages.post_id). Texte overlay inchangé — media_id seul.
@@ -78,7 +88,7 @@ export async function propagerMediaAuxPostsAssignes(
 ): Promise<number> {
   const { data: passages, error } = await supabase
     .from("passages")
-    .select("post_id")
+    .select("post_id, slides")
     .eq("contenu_id", contenuId)
     .not("post_id", "is", null);
   if (error) throw error;
@@ -86,6 +96,10 @@ export async function propagerMediaAuxPostsAssignes(
   const postIds = [
     ...new Set(
       (passages ?? [])
+        // Slide d'une autre application dont l'image source montre un
+        // concurrent (deck_application.ts) : le post a reçu une autre image,
+        // le nouveau propre de CETTE position ne la remplace pas.
+        .filter((p) => !imageConcurrenteA(p.slides, position))
         .map((p) => p.post_id as string | null)
         .filter((id): id is string => Boolean(id)),
     ),

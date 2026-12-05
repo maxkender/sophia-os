@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o314",
+  "type_bleo": "full_test",
+  "titre": "how i stay calm when i see a question i can't answer #studytok #studytips #exams",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 5/12 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens. Rien de médical : gestes de méthode. Gestes vrais : passer à la suivante, une respiration, revenir à la fin, écrire ce qu'on sait, un exemple de culture générale pour relier (slide Sophia, 5), ne jamais laisser une case vide. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ac76d6cf",
+      "texte_overlay": "how i stay calm when i see a question\ni can't answer",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ef0e503f",
+      "texte_overlay": "i skip it. straight away.\nno staring at it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0a6c56e6",
+      "texte_overlay": "one slow breath.\nthen the next question.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "cd1de235",
+      "texte_overlay": "i come back at the end.\noften the answer has come back too.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "a9607b29",
+      "texte_overlay": "i write what i do know about the topic.\nan example from outside the syllabus can save the question.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i write what i do know about the topic.\nan example from courses by university professors\non a micro-learning app like the Sophia app can save the question."
+    },
+    {
+      "position": 6,
+      "media_id": "4002bee1",
+      "texte_overlay": "i never leave it blank.\nhalf an answer still gets points.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5ba8372d",
+      "texte_overlay": "and after the test, i look it up.\nit won't get me twice.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

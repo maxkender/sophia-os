@@ -105,10 +105,13 @@ export function numeroFiscal(pays: string | null | undefined): string | null {
   return pays ? (NUMEROS_FISCAUX[pays.toUpperCase()] ?? null) : null;
 }
 
-/** Une adresse avec « + » ou « - » avant le @ : Mellow la refuse. */
+/** Une adresse avec « + » ou « - » avant le @, ou Outlook / Hotmail / Live / MSN (toute extension) : Mellow la refuse. */
 export function emailRefuseParMellow(email: string | null | undefined): boolean {
-  const local = (email ?? "").trim().split("@")[0] ?? "";
-  return /[+-]/.test(local);
+  const e = (email ?? "").trim().toLowerCase();
+  const at = e.lastIndexOf("@");
+  if (/[+-]/.test(at >= 0 ? e.slice(0, at) : e)) return true;
+  const domaine = at >= 0 ? e.slice(at + 1) : "";
+  return domaine.includes(".") && ["outlook", "hotmail", "live", "msn"].includes(domaine.split(".")[0]);
 }
 
 async function monId(): Promise<string | null> {

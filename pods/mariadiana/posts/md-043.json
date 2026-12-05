@@ -1,0 +1,428 @@
+{
+ "id": "md-043",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings I Can't Stop Thinking About",
+  "fr": "Des tableaux auxquels je pense sans arrêt",
+  "es-419": "Pinturas en las que no dejo de pensar",
+  "it": "Quadri a cui non smetto di pensare",
+  "el": "Πίνακες που σκέφτομαι συνέχεια",
+  "hu": "Festmények, amelyekre folyton gondolok",
+  "sr": "Slike na koje stalno mislim",
+  "hr": "Slike na koje stalno mislim",
+  "lv": "Gleznas, par kurām domāju visu laiku",
+  "ro": "Tablouri la care mă gândesc mereu",
+  "pt-BR": "Pinturas em que não paro de pensar",
+  "cs": "Obrazy, na které pořád myslím",
+  "de": "Gemälde, die mir nicht aus dem Kopf gehen",
+  "tr": "Aklımdan çıkmayan tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #constable #museum",
+  "fr": "#histoiredelart #peinture #vangogh #constable #musee",
+  "es-419": "#historiadelarte #pintura #vangogh #constable #museo",
+  "it": "#storiadellarte #pittura #vangogh #constable #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #βανγκογκ #κόνσταμπλ #μουσείο",
+  "hu": "#művészettörténet #festészet #vangogh #constable #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #vangog #konstabl #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #vangogh #constable #muzej",
+  "lv": "#mākslasvēsture #glezniecība #vangogh #constable #muzejs",
+  "ro": "#istoriaartei #pictura #vangogh #constable #muzeu",
+  "pt-BR": "#historiadaarte #pintura #vangogh #constable #museu",
+  "cs": "#dejinyumeni #malirstvi #vangogh #constable #muzeum",
+  "de": "#kunstgeschichte #malerei #vangogh #constable #museum",
+  "tr": "#sanattarihi #resim #vangogh #constable #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/vangogh-tournesols.jpg": {
+   "musee": "The Met",
+   "id": "436524",
+   "titre": "Sunflowers",
+   "artiste": "Vincent van Gogh",
+   "date": "1887",
+   "url": "https://www.metmuseum.org/art/collection/search/436524"
+  },
+  "images/oeuvres/manet-1866.jpg": {
+   "musee": "The Met",
+   "id": "436964",
+   "titre": "Young Lady in 1866",
+   "artiste": "Edouard Manet",
+   "date": "1866",
+   "url": "https://www.metmuseum.org/art/collection/search/436964"
+  },
+  "images/oeuvres/constable-salisbury.jpg": {
+   "musee": "The Met",
+   "id": "435922",
+   "titre": "Salisbury Cathedral from the Bishop's Grounds",
+   "artiste": "John Constable",
+   "date": "ca. 1825",
+   "url": "https://www.metmuseum.org/art/collection/search/435922"
+  },
+  "images/oeuvres/velazquez-emmaus.jpg": {
+   "musee": "The Met",
+   "id": "437871",
+   "titre": "The Supper at Emmaus",
+   "artiste": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "1622–23",
+   "url": "https://www.metmuseum.org/art/collection/search/437871"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin5-02.jpg": "https://www.pinterest.com/pin/781937554130107818/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Van Gogh, Tournesols (1887) : série parisienne de tournesols coupés (été 1887), avant ceux d'Arles (1888) ; Gauguin échange deux de ses œuvres contre deux de ces tableaux (Met, Kunstmuseum Berne). Manet, Jeune dame en 1866 : Victorine Meurent ; réponse à la Femme au perroquet de Courbet (Salon de 1866), fiche du Met. Constable, La Cathédrale de Salisbury vue des jardins de l'évêque (vers 1825) : commande de l'évêque John Fisher, qui voulait « un ciel plus clair » que dans la version de 1823. Velázquez, Le Souper à Emmaüs (1622-23) : né en 1599, nommé peintre du roi en 1623, au service de Philippe IV jusqu'à sa mort (1660). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, résultat d'une recherche Apify déjà payée le 1/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin5-02.jpg",
+   "en": {
+    "titre": "Paintings I Can't Stop Thinking About"
+   },
+   "fr": {
+    "titre": "Des tableaux auxquels je pense sans arrêt"
+   },
+   "es-419": {
+    "titre": "Pinturas en las que no dejo de pensar"
+   },
+   "it": {
+    "titre": "Quadri a cui non smetto di pensare"
+   },
+   "el": {
+    "titre": "Πίνακες που σκέφτομαι συνέχεια"
+   },
+   "hu": {
+    "titre": "Festmények, amelyekre folyton gondolok"
+   },
+   "sr": {
+    "titre": "Slike na koje stalno mislim"
+   },
+   "hr": {
+    "titre": "Slike na koje stalno mislim"
+   },
+   "lv": {
+    "titre": "Gleznas, par kurām domāju visu laiku"
+   },
+   "ro": {
+    "titre": "Tablouri la care mă gândesc mereu"
+   },
+   "pt-BR": {
+    "titre": "Pinturas em que não paro de pensar"
+   },
+   "cs": {
+    "titre": "Obrazy, na které pořád myslím"
+   },
+   "de": {
+    "titre": "Gemälde, die mir nicht aus dem Kopf gehen"
+   },
+   "tr": {
+    "titre": "Aklımdan çıkmayan tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-tournesols.jpg",
+   "en": {
+    "titre": "Sunflowers",
+    "texte": "was painted in Paris in 1887, a year before Van Gogh's famous vases in Arles. Gauguin loved these cut flowers so much that he traded two of his own works for two of them.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "Tournesols",
+    "texte": "ont été peints à Paris en 1887, un an avant les célèbres vases de Van Gogh à Arles. Gauguin aimait tant ces fleurs coupées qu'il a échangé deux de ses propres œuvres contre deux d'entre eux.",
+    "artiste": "Vincent van Gogh"
+   },
+   "es-419": {
+    "titre": "Girasoles",
+    "texte": "fue pintado en París en 1887, un año antes de los famosos jarrones de Van Gogh en Arlés. A Gauguin le gustaban tanto estas flores cortadas que cambió dos obras suyas por dos de ellas.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "Girasoli",
+    "texte": "fu dipinto a Parigi nel 1887, un anno prima dei celebri vasi di Van Gogh ad Arles. Gauguin amava così tanto questi fiori recisi che scambiò due delle sue opere con due di questi quadri.",
+    "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Ηλιοτρόπια",
+    "texte": "ζωγραφίστηκαν στο Παρίσι το 1887, έναν χρόνο πριν από τα διάσημα βάζα του Βαν Γκογκ στην Αρλ. Ο Γκογκέν αγάπησε τόσο αυτά τα κομμένα λουλούδια, που αντάλλαξε δύο δικά του έργα με δύο από αυτά.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "hu": {
+    "titre": "Napraforgók",
+    "texte": "1887-ben készült Párizsban, egy évvel Van Gogh híres arles-i vázái előtt. Gauguinnak annyira tetszettek ezek a levágott virágok, hogy két saját művét cserélte el kettőért közülük.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "Suncokreti",
+    "texte": "naslikani su u Parizu 1887, godinu dana pre čuvenih Van Gogovih vaza u Arlu. Gogenu su se ovi odsečeni cvetovi toliko dopali da je dva svoja dela zamenio za dva od njih.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "Suncokreti",
+    "texte": "naslikani su u Parizu 1887., godinu dana prije slavnih Van Goghovih vaza u Arlesu. Gauguinu su se ti odrezani cvjetovi toliko svidjeli da je dva svoja djela zamijenio za dva od njih.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "Saulespuķes",
+    "texte": "gleznotas Parīzē 1887. gadā, gadu pirms slavenajām Van Goga vāzēm Arlā. Gogēnam šie nogrieztie ziedi tik ļoti patika, ka viņš apmainīja divus savus darbus pret diviem no tiem.",
+    "artiste": "Vincents van Gogs"
+   },
+   "ro": {
+    "titre": "Floarea-soarelui",
+    "texte": "a fost pictat la Paris în 1887, cu un an înaintea celebrelor vaze ale lui Van Gogh de la Arles. Lui Gauguin i-au plăcut atât de mult aceste flori tăiate, încât a dat două dintre lucrările sale pe două dintre ele.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "Girassóis",
+    "texte": "foi pintado em Paris em 1887, um ano antes dos famosos vasos de Van Gogh em Arles. Gauguin amou tanto essas flores cortadas que trocou duas obras suas por duas delas.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Slunečnice",
+    "texte": "vznikly v Paříži v roce 1887, rok před slavnými vázami, které Van Gogh namaloval v Arles. Gauguinovi se tyto uříznuté květy tak líbily, že za dva z těchto obrazů vyměnil dvě svá díla.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "Sonnenblumen",
+    "texte": "entstand 1887 in Paris, ein Jahr vor Van Goghs berühmten Vasen in Arles. Gauguin liebte diese abgeschnittenen Blumen so sehr, dass er zwei eigene Werke gegen zwei davon tauschte.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "Ayçiçekleri",
+    "texte": "1887'de Paris'te, Van Gogh'un Arles'daki ünlü vazolarından bir yıl önce yapıldı. Gauguin bu kesik çiçekleri o kadar sevdi ki iki eserini bunlardan ikisiyle takas etti.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/manet-1866.jpg",
+   "en": {
+    "titre": "Young Lady in 1866",
+    "texte": "is Victorine Meurent, Manet's favourite model, in a pink dressing gown beside a parrot. Manet painted it as an answer to Courbet, who had shown a woman with a parrot that same year.",
+    "artiste": "Édouard Manet"
+   },
+   "fr": {
+    "titre": "Jeune dame en 1866",
+    "texte": "c'est Victorine Meurent, le modèle préféré de Manet, en peignoir rose à côté d'un perroquet. Manet l'a peinte pour répondre à Courbet, qui avait exposé une femme au perroquet la même année.",
+    "artiste": "Édouard Manet"
+   },
+   "es-419": {
+    "titre": "Joven dama en 1866",
+    "texte": "es Victorine Meurent, la modelo favorita de Manet, con una bata rosa junto a un loro. Manet la pintó como respuesta a Courbet, que había expuesto una mujer con un loro ese mismo año.",
+    "artiste": "Édouard Manet"
+   },
+   "it": {
+    "titre": "Giovane donna nel 1866",
+    "texte": "è Victorine Meurent, la modella preferita di Manet, in vestaglia rosa accanto a un pappagallo. Manet la dipinse come risposta a Courbet, che quello stesso anno aveva esposto una donna con un pappagallo.",
+    "artiste": "Édouard Manet"
+   },
+   "el": {
+    "titre": "Νεαρή κυρία το 1866",
+    "texte": "είναι η Βικτορίν Μεράν, το αγαπημένο μοντέλο του Μανέ, με ροζ ρόμπα δίπλα σε έναν παπαγάλο. Ο Μανέ τη ζωγράφισε ως απάντηση στον Κουρμπέ, που είχε εκθέσει μια γυναίκα με παπαγάλο την ίδια χρονιά.",
+    "artiste": "Εντουάρ Μανέ"
+   },
+   "hu": {
+    "titre": "Fiatal hölgy 1866-ban",
+    "texte": "Victorine Meurent, Manet kedvenc modellje, rózsaszín pongyolában egy papagáj mellett. Manet válasznak festette Courbet-nak, aki ugyanabban az évben egy papagájos nőt állított ki.",
+    "artiste": "Édouard Manet"
+   },
+   "sr": {
+    "titre": "Mlada dama 1866.",
+    "texte": "je Viktorin Meran, Maneov omiljeni model, u ružičastom kućnom ogrtaču pored papagaja. Mane ju je naslikao kao odgovor Kurbeu, koji je iste godine izložio ženu sa papagajem.",
+    "artiste": "Edvar Mane"
+   },
+   "hr": {
+    "titre": "Mlada dama 1866.",
+    "texte": "je Victorine Meurent, Manetov omiljeni model, u ružičastom kućnom ogrtaču pokraj papige. Manet ju je naslikao kao odgovor Courbetu, koji je iste godine izložio ženu s papigom.",
+    "artiste": "Édouard Manet"
+   },
+   "lv": {
+    "titre": "Jauna dāma 1866. gadā",
+    "texte": "ir Viktorīna Merāna, Manē mīļākā modele, rozā rītasvārkos blakus papagailim. Manē to gleznoja kā atbildi Kurbē, kurš tajā pašā gadā bija izstādījis sievieti ar papagaili.",
+    "artiste": "Eduārs Manē"
+   },
+   "ro": {
+    "titre": "Tânără doamnă în 1866",
+    "texte": "este Victorine Meurent, modelul preferat al lui Manet, într-un capot roz lângă un papagal. Manet a pictat-o ca răspuns pentru Courbet, care expusese o femeie cu papagal în același an.",
+    "artiste": "Édouard Manet"
+   },
+   "pt-BR": {
+    "titre": "Jovem dama em 1866",
+    "texte": "é Victorine Meurent, a modelo favorita de Manet, de robe rosa ao lado de um papagaio. Manet a pintou como resposta a Courbet, que tinha exposto uma mulher com papagaio naquele mesmo ano.",
+    "artiste": "Édouard Manet"
+   },
+   "cs": {
+    "titre": "Mladá dáma v roce 1866",
+    "texte": "je Victorine Meurentová, Manetova oblíbená modelka, v růžovém županu vedle papouška. Manet ji namaloval jako odpověď Courbetovi, který téhož roku vystavil ženu s papouškem.",
+    "artiste": "Édouard Manet"
+   },
+   "de": {
+    "titre": "Junge Dame im Jahr 1866",
+    "texte": "ist Victorine Meurent, Manets Lieblingsmodell, im rosa Morgenmantel neben einem Papagei. Manet malte sie als Antwort auf Courbet, der im selben Jahr eine Frau mit Papagei ausgestellt hatte.",
+    "artiste": "Édouard Manet"
+   },
+   "tr": {
+    "titre": "1866'da Genç Bir Hanım",
+    "texte": "Manet'nin en sevdiği model Victorine Meurent'dir; pembe sabahlığıyla bir papağanın yanında duruyor. Manet bu tabloyu, aynı yıl papağanlı bir kadın sergileyen Courbet'ye cevap olarak yaptı.",
+    "artiste": "Édouard Manet"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/constable-salisbury.jpg",
+   "en": {
+    "titre": "Salisbury Cathedral from the Bishop's Grounds",
+    "texte": "was painted for the Bishop of Salisbury, who complained about the dark clouds and asked for a clearer sky. I learned to see how Constable frames the spire with the trees on Artura, one artwork a day with its story.",
+    "artiste": "John Constable"
+   },
+   "fr": {
+    "titre": "La Cathédrale de Salisbury vue des jardins de l'évêque",
+    "texte": "a été peinte pour l'évêque de Salisbury, qui s'est plaint des nuages sombres et a demandé un ciel plus clair. J'ai appris à voir comment Constable encadre la flèche avec les arbres dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "John Constable"
+   },
+   "es-419": {
+    "titre": "La catedral de Salisbury desde los jardines del obispo",
+    "texte": "fue pintada para el obispo de Salisbury, que se quejó de las nubes oscuras y pidió un cielo más claro. Aprendí a ver cómo Constable enmarca la aguja con los árboles en la app Artura, una obra al día con su historia.",
+    "artiste": "John Constable"
+   },
+   "it": {
+    "titre": "La cattedrale di Salisbury vista dai giardini del vescovo",
+    "texte": "fu dipinta per il vescovo di Salisbury, che si lamentò delle nuvole scure e chiese un cielo più limpido. Ho imparato a vedere come Constable incornicia la guglia con gli alberi sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "John Constable"
+   },
+   "el": {
+    "titre": "Ο καθεδρικός του Σάλσμπερι από τους κήπους του επισκόπου",
+    "texte": "ζωγραφίστηκε για τον επίσκοπο του Σάλσμπερι, που παραπονέθηκε για τα σκοτεινά σύννεφα και ζήτησε πιο καθαρό ουρανό. Έμαθα να βλέπω πώς ο Κόνσταμπλ πλαισιώνει το καμπαναριό με τα δέντρα στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Τζον Κόνσταμπλ"
+   },
+   "hu": {
+    "titre": "A salisburyi katedrális a püspöki kertből",
+    "texte": "Salisbury püspökének készült, aki panaszkodott a sötét felhők miatt, és tisztább eget kért. Az Artura appban tanultam meg látni, hogyan keretezi Constable a tornyot a fákkal, napi egy műalkotás a történetével.",
+    "artiste": "John Constable"
+   },
+   "sr": {
+    "titre": "Katedrala u Solsberiju iz biskupovog vrta",
+    "texte": "naslikana je za biskupa Solsberija, koji se žalio na tamne oblake i tražio vedrije nebo. U aplikaciji Artura naučila sam da vidim kako Konstabl uokviruje toranj drvećem, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Džon Konstabl"
+   },
+   "hr": {
+    "titre": "Katedrala u Salisburyju iz biskupova vrta",
+    "texte": "naslikana je za biskupa Salisburyja, koji se žalio na tamne oblake i tražio vedrije nebo. U aplikaciji Artura naučila sam vidjeti kako Constable uokviruje toranj drvećem, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "John Constable"
+   },
+   "lv": {
+    "titre": "Solsberijas katedrāle no bīskapa dārza",
+    "texte": "gleznota Solsberijas bīskapam, kurš sūdzējās par tumšajiem mākoņiem un lūdza skaidrākas debesis. Lietotnē Artura iemācījos redzēt, kā Konstebls ierāmē torni ar kokiem, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Džons Konstebls"
+   },
+   "ro": {
+    "titre": "Catedrala din Salisbury văzută din grădinile episcopului",
+    "texte": "a fost pictată pentru episcopul de Salisbury, care s-a plâns de norii întunecați și a cerut un cer mai senin. Am învățat să văd cum încadrează Constable turla cu copacii în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "John Constable"
+   },
+   "pt-BR": {
+    "titre": "A catedral de Salisbury vista dos jardins do bispo",
+    "texte": "foi pintada para o bispo de Salisbury, que reclamou das nuvens escuras e pediu um céu mais claro. Aprendi a ver como Constable emoldura a torre com as árvores no app Artura, uma obra por dia com a sua história.",
+    "artiste": "John Constable"
+   },
+   "cs": {
+    "titre": "Katedrála v Salisbury ze zahrad biskupa",
+    "texte": "vznikla pro biskupa ze Salisbury, kterému vadily tmavé mraky a chtěl jasnější nebe. V aplikaci Artura jsem se naučila vidět, jak Constable rámuje věž stromy, jedno dílo denně s jeho příběhem.",
+    "artiste": "John Constable"
+   },
+   "de": {
+    "titre": "Die Kathedrale von Salisbury vom Garten des Bischofs",
+    "texte": "entstand für den Bischof von Salisbury, der sich über die dunklen Wolken beschwerte und einen klareren Himmel wollte. In der App Artura habe ich gelernt zu sehen, wie Constable die Turmspitze mit den Bäumen rahmt, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "John Constable"
+   },
+   "tr": {
+    "titre": "Piskoposun Bahçesinden Salisbury Katedrali",
+    "texte": "Salisbury piskoposu için yapıldı; piskopos koyu bulutlardan şikâyet edip daha açık bir gökyüzü istedi. Constable'ın kuleyi ağaçlarla nasıl çerçevelediğini görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "John Constable"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/velazquez-emmaus.jpg",
+   "en": {
+    "titre": "The Supper at Emmaus",
+    "texte": "was painted in 1622–23, when Velázquez was about 23. A few months later he became the painter of King Philip IV, and he stayed at the court for the rest of his life.",
+    "artiste": "Diego Velázquez"
+   },
+   "fr": {
+    "titre": "Le Souper à Emmaüs",
+    "texte": "a été peint en 1622-1623, quand Velázquez avait environ 23 ans. Quelques mois plus tard, il devenait le peintre du roi Philippe IV, et il est resté à la cour toute sa vie.",
+    "artiste": "Diego Velázquez"
+   },
+   "es-419": {
+    "titre": "La cena de Emaús",
+    "texte": "fue pintada en 1622-23, cuando Velázquez tenía unos 23 años. Pocos meses después se convirtió en el pintor del rey Felipe IV, y se quedó en la corte el resto de su vida.",
+    "artiste": "Diego Velázquez"
+   },
+   "it": {
+    "titre": "La cena in Emmaus",
+    "texte": "fu dipinta nel 1622-23, quando Velázquez aveva circa 23 anni. Pochi mesi dopo divenne il pittore del re Filippo IV, e restò a corte per tutto il resto della sua vita.",
+    "artiste": "Diego Velázquez"
+   },
+   "el": {
+    "titre": "Το δείπνο στους Εμμαούς",
+    "texte": "ζωγραφίστηκε το 1622-23, όταν ο Βελάσκεθ ήταν περίπου 23 ετών. Λίγους μήνες αργότερα έγινε ο ζωγράφος του βασιλιά Φιλίππου Δ΄ και έμεινε στην αυλή για την υπόλοιπη ζωή του.",
+    "artiste": "Ντιέγκο Βελάσκεθ"
+   },
+   "hu": {
+    "titre": "Vacsora Emmausban",
+    "texte": "1622–23-ban készült, amikor Velázquez körülbelül 23 éves volt. Néhány hónappal később IV. Fülöp király festője lett, és élete végéig az udvarban maradt.",
+    "artiste": "Diego Velázquez"
+   },
+   "sr": {
+    "titre": "Večera u Emausu",
+    "texte": "naslikana je 1622–23, kada je Velaskez imao oko 23 godine. Nekoliko meseci kasnije postao je slikar kralja Filipa IV i ostao na dvoru do kraja života.",
+    "artiste": "Dijego Velaskez"
+   },
+   "hr": {
+    "titre": "Večera u Emausu",
+    "texte": "naslikana je 1622. – 1623., kad je Velázquez imao oko 23 godine. Nekoliko mjeseci poslije postao je slikar kralja Filipa IV. i ostao na dvoru do kraja života.",
+    "artiste": "Diego Velázquez"
+   },
+   "lv": {
+    "titre": "Vakariņas Emausā",
+    "texte": "gleznotas 1622.–1623. gadā, kad Velaskesam bija ap 23 gadiem. Dažus mēnešus vēlāk viņš kļuva par karaļa Filipa IV gleznotāju un palika galmā līdz mūža beigām.",
+    "artiste": "Djego Velaskess"
+   },
+   "ro": {
+    "titre": "Cina din Emaus",
+    "texte": "a fost pictată în 1622-1623, când Velázquez avea cam 23 de ani. Câteva luni mai târziu a devenit pictorul regelui Filip al IV-lea și a rămas la curte tot restul vieții.",
+    "artiste": "Diego Velázquez"
+   },
+   "pt-BR": {
+    "titre": "A ceia em Emaús",
+    "texte": "foi pintada em 1622-23, quando Velázquez tinha uns 23 anos. Poucos meses depois, ele se tornou o pintor do rei Filipe IV e ficou na corte pelo resto da vida.",
+    "artiste": "Diego Velázquez"
+   },
+   "cs": {
+    "titre": "Večeře v Emauzích",
+    "texte": "vznikla v letech 1622–23, kdy bylo Velázquezovi asi 23 let. O pár měsíců později se stal malířem krále Filipa IV. a zůstal u dvora po zbytek života.",
+    "artiste": "Diego Velázquez"
+   },
+   "de": {
+    "titre": "Das Abendmahl in Emmaus",
+    "texte": "entstand 1622–23, als Velázquez etwa 23 Jahre alt war. Wenige Monate später wurde er Maler von König Philipp IV. und blieb sein Leben lang am Hof.",
+    "artiste": "Diego Velázquez"
+   },
+   "tr": {
+    "titre": "Emmaus'ta Akşam Yemeği",
+    "texte": "1622-23'te, Velázquez yaklaşık 23 yaşındayken yapıldı. Birkaç ay sonra Kral IV. Felipe'nin ressamı oldu ve hayatının geri kalanını sarayda geçirdi.",
+    "artiste": "Diego Velázquez"
+   }
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 # Analyse du 2026-12-05 (n°3) : comment BLEO sert les podz, et pourquoi les vrais gagnants dorment
 
+> **Remplacé le 05/12 au soir** par `2026-12-05-plan-bleo-podz.md` (plan consolidé). Plusieurs chiffres et propositions ci-dessous sont corrigés là-bas, au §1 : l'archivage des déclinaisons est retiré, les valeurs par défaut sont recalculées, la comparaison « preuve 20 % contre 3,6 % » est confondue avec la date.
+
 Suite des audits n°1 et n°2. Ici, on démonte la mécanique :
 - qui va dans le test ;
 - pourquoi des perdants sont resservis ;

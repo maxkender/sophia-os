@@ -11,6 +11,9 @@
  *   analyseRepondre la réponse d'une analyse (« grok ? » / « creuse ») renvoyée dans le même fil.
  *   maxRecap       (cron 9 h et 18 h Paris, 0967) le récap support : demandes « pas réglé » et réponses où le bot n'était
  *                  pas sûr, une ligne par demande avec son code ; derrière support_recap_max (éteint par défaut).
+ *   maxMetriques   (cron 9 h Paris, 0975) les chiffres du support de la veille (support_metriques_jour : résolution sans
+ *                  humain, escalades, rouvertes, réponses répétées, captures illisibles) comparés à l'avant-veille, un
+ *                  message par jour ; derrière support_metriques_max (éteint par défaut).
  *
  * Rien ne touche au système de tickets d'Adrien (niveau « adrien » jamais lu). Aucun secret n'est journalisé.
  */
@@ -19,6 +22,7 @@ import { generateTextFast } from "../_shared/gemini.ts";
 import { maintenantParis } from "../_shared/ckd.ts";
 import { fenetreOuverte, type MessageRecu } from "../_shared/whatsapp.ts";
 import { envoyerWhatsApp, lireModeWhatsApp } from "../_shared/whatsapp_envoi.ts";
+import { estJour, lireMetriques, lireReglageMetriques, signatureMetriques, texteMetriques, veille } from "../_shared/support_metriques.ts";
 import {
   associerReponse, estMax, estVendrediDix, type GenreLigneRecap, lireCode, lireIntention, lireReglageMax, lireReglageRecap, nouveauxProblemes,
   numerosMax, type ReglageMax, reglageAllume, refusTextePosteur, seuilDepuis, sensDecision, signatureLigneRecap, signatureProbleme,
@@ -561,6 +565,47 @@ export async function maxRecap(db: Db, o: { simuler: boolean; forcer: boolean })
       : { statut: "envoye", envoye_at: new Date().toISOString() }).in("id", lignes.map((l) => l.id));
   }
   return { ok: true, code: t.code, lignes: lignes.length, autres, statut };
+}
+
+// ------------------------------------------------------------------------------------------------------------------
+// Les métriques du support (05/12, 0975)
+// ------------------------------------------------------------------------------------------------------------------
+
+/**
+ * Les chiffres du support de la veille (jour de Paris) sur la conversation de Max, à l'heure du réglage (9 h par défaut),
+ * une fois par jour (signature metriques:<jour>). « simuler » renvoie le texte sans rien écrire ni envoyer ; « jour »
+ * (AAAA-MM-JJ) mesure un autre jour que la veille.
+ */
+export async function maxMetriques(db: Db, o: { simuler: boolean; forcer: boolean; jour?: unknown }) {
+  const { data: rv } = await db.from("reglages").select("valeur").eq("cle", "support_metriques_max").maybeSingle();
+  const rm = lireReglageMetriques(rv?.valeur);
+  if (!rm.actif && !o.simuler) return { ok: true, ignore: "réglage support_metriques_max éteint" };
+  const p = maintenantParis();
+  if (!o.forcer && p.heure !== rm.heure) return { ok: true, ignore: `pas l'heure des métriques (${rm.heure} h Paris)` };
+  const jour = estJour(o.jour) ? o.jour : veille(p.jour);
+  const [a, b] = await Promise.all([
+    db.rpc("support_metriques_jour", { jour }),
+    db.rpc("support_metriques_jour", { jour: veille(jour) }),
+  ]);
+  if (a.error) return { ok: false, error: `support_metriques_jour : ${a.error.message}` };
+  const m = lireMetriques(a.data);
+  if (!m) return { ok: false, error: "support_metriques_jour : réponse illisible" };
+  const avant = b.error ? null : lireMetriques(b.data);
+  if (o.simuler) return { ok: true, simulation: true, actif: rm.actif, jour, metriques: m, texte: texteMetriques("P?", m, avant, LIEN_SUPPORT) };
+
+  const { r, numeros } = await lireReglages(db);
+  if (!numeros.length) return { ok: false, error: "aucun numéro pour Max (support_whatsapp_max.numeros ou whatsapp_mode.numeros_autorises)" };
+  // Pris d'abord (statut « envoi ») le temps d'écrire son texte : jamais envoyé deux fois pour le même jour.
+  const { data: ligne, error } = await db.from("whatsapp_max_problemes").upsert({
+    signature: signatureMetriques(jour), source: "metriques", source_id: jour, statut: "envoi",
+    resume: `Métriques du support du ${jour}`, e164: numeros[0],
+  }, { onConflict: "signature", ignoreDuplicates: true }).select(COLONNES);
+  if (error) throw new Error(`whatsapp_max_problemes : ${error.message}`);
+  const t = ligne?.[0] as Probleme | undefined;
+  if (!t) return { ok: true, deja: true, jour };
+  t.texte = texteMetriques(t.code, m, avant, LIEN_SUPPORT);
+  await db.from("whatsapp_max_problemes").update({ texte: t.texte, statut: "a_envoyer" }).eq("id", t.id);
+  return { ok: true, jour, code: t.code, statut: await envoyerUn(db, r, numeros[0], t) };
 }
 
 // ------------------------------------------------------------------------------------------------------------------

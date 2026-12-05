@@ -36,6 +36,9 @@
  *        max_analyse_repondre { code, texte } : la réponse d'une analyse (« grok ? » / « creuse ») dans le fil de Max.
  *        max_recap         (cron 9 h et 18 h Paris, 0967) le récap support (« pas réglé », « bot pas sûr ») ; réglage
  *                          support_recap_max éteint par défaut ; { simuler: true } : la liste seulement ; { forcer: true } : hors de l'heure.
+ *        max_metriques     (cron 9 h Paris, 0975) les chiffres du support de la veille (support_metriques_jour) ; réglage
+ *                          support_metriques_max éteint par défaut ; { simuler: true } : le texte seulement ; { forcer: true } :
+ *                          hors de l'heure ; { jour: "AAAA-MM-JJ" } : un autre jour que la veille.
  *        soumettre_modele_max soumet à Meta le modèle os_new_issue (hors fenêtre de 24 h) ; ne change rien aux envois.
  *        Webhook : une réponse de Max (son numéro seulement) qui cite un problème ou commence par son code est traitée
  *        là (réponse au posteur, « règle: », analyse) ; tout autre message suit son chemin habituel.
@@ -53,7 +56,7 @@ import {
 } from "../_shared/whatsapp_envoi.ts";
 import { relancesBloquees } from "../_shared/stop.ts";
 import { ligneCaptureWhatsApp } from "../_shared/support_captures.ts";
-import { analyseRepondre, maxProblemes, maxRecap, maxVendredi, reponseMax } from "./max.ts";
+import { analyseRepondre, maxMetriques, maxProblemes, maxRecap, maxVendredi, reponseMax } from "./max.ts";
 import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
@@ -96,6 +99,8 @@ Deno.serve(async (request) => {
       case "max_analyse_repondre": return json(await analyseRepondre(db, String(body.code ?? ""), String(body.texte ?? "")));
       // 05/12 (Max, 0967) : le récap support de 9 h et 18 h (Paris), derrière support_recap_max (éteint par défaut).
       case "max_recap": return json(await maxRecap(db, { simuler: body.simuler === true, forcer: body.forcer === true }));
+      // 05/12 (Max, 0975) : les métriques du support de la veille, derrière support_metriques_max (éteint par défaut).
+      case "max_metriques": return json(await maxMetriques(db, { simuler: body.simuler === true, forcer: body.forcer === true, jour: body.jour }));
       case "soumettre_modele_max": return json(await soumettreModelesV2(db, [MODELE_MAX_PROBLEME]));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));

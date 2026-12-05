@@ -209,3 +209,15 @@ Deno.test("05/12 : bot pas sûr → Max seulement avec le réglage support_incer
   assertEquals(modeAllume(null), false);
   assertEquals(modeAllume("on"), false);
 });
+
+Deno.test("05/12 (0969) : les réponses de Max à des questions proches entrent dans le prompt, sinon rien", () => {
+  const sans = promptBot({ message: "hi", source: "help", plateforme: "mellow", fiche: "F", contexte: "", infos: [], catalogue: [], historique: [] });
+  assert(!sans.includes("QUESTIONS PROCHES"));
+  const avec = promptBot({
+    message: "my payment", source: "help", plateforme: "mellow", fiche: "F", contexte: "", infos: [], catalogue: [], historique: [],
+    exemples: [{ question: "My Mellow payment did not arrive", reponse: "It was sent on Monday, it can take 2 days." }],
+  });
+  assertStringIncludes(avec, "QUESTIONS PROCHES");
+  assertStringIncludes(avec, "It was sent on Monday, it can take 2 days.");
+  assert(avec.indexOf("QUESTIONS PROCHES") < avec.lastIndexOf("SA FICHE"));
+});

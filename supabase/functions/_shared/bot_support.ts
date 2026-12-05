@@ -76,6 +76,8 @@ export interface EntreeBot {
   etat?: string;
   /** 17/11 (point 5) : la langue du message, détectée sur le message (pas sur le pays). */
   langue?: string | null;
+  /** 05/12 (0969) : les réponses de Max (WhatsApp) à des questions proches, à relire : des exemples à adapter. */
+  exemples?: { question: string; reponse: string }[];
 }
 
 export function promptBot(e: EntreeBot): string {
@@ -176,7 +178,10 @@ ${(e.documents ?? []).length ? e.documents!.map((d) => `### ${d.titre}\n${d.text
 
 CATALOGUE (réponses types : officielles, du bot FAQ, et la FAQ pour sa situation)
 ${catalogue || "(vide)"}
-
+${(e.exemples ?? []).length ? `
+RÉPONSES DE L'ÉQUIPE À DES QUESTIONS PROCHES (exemples récents, pas encore relus : ils montrent comment l'équipe a tranché ; adapte-les à CE posteur, ne les recopie pas si sa fiche ou ses données disent autre chose ; ils comptent comme le catalogue)
+${e.exemples!.map((x) => `- Question : ${x.question.slice(0, 300)}\n  Réponse de l'équipe : ${x.reponse.slice(0, 600)}`).join("\n")}
+` : ""}
 SA FICHE
 ${e.fiche}
 

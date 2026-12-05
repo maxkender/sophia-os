@@ -372,10 +372,36 @@ async function repondrePosteur(db: Db, p: Probleme, texteMax: string) {
   }
   if (!envoi.ok) return { resultat: `erreur d'envoi : ${envoi.erreur}`, maj: { texte_envoye: final, erreur: envoi.erreur }, pourMax: `⚠️ ${p.code} : pas envoyé (${court(envoi.erreur, 200)}).` };
   const canaux = envoi.data?.envois ? Object.entries(envoi.data.envois as Record<string, string>).map(([k, v]) => `${k} ${v}`).join(", ") : String(envoi.data?.envoi ?? "ok");
+  // 05/12 (Max, 0969) : la question et la réponse partie, gardées comme exemple (« à relire ») pour les questions proches.
+  if (p.demande_id) await garderExemple(db, p, anglais, final).catch((e) => console.warn(`[whatsapp max] exemple : ${messageErreur(e)}`));
   return {
     resultat: `envoyé au posteur (${canaux})`, maj: { texte_envoye: final },
     pourMax: `✅ ${p.code} : envoyé au posteur (${court(canaux, 200)})${langue && !langue.startsWith("en") ? ` en ${langue}` : ""} :\n« ${court(final, 1200)} »`,
   };
+}
+
+/**
+ * 05/12 (Max, 0969) : une réponse de Max partie au posteur devient un exemple réutilisable (support_exemples_max, statut
+ * « a_relire ») : la question du posteur (son dernier message sur la demande, sinon la demande) et la réponse en anglais.
+ * Le bot du support la lit pour les questions proches. Une fois par demande et par réponse.
+ */
+async function garderExemple(db: Db, p: Probleme, anglais: string, envoyee: string) {
+  const [{ data: d }, { data: dernier }] = await Promise.all([
+    db.from("support_demandes").select("texte, resume, categorie, plateforme").eq("id", p.demande_id!).maybeSingle(),
+    db.from("support_messages").select("texte").eq("demande_id", p.demande_id!).eq("auteur", "posteur")
+      .order("cree_at", { ascending: false }).limit(1).maybeSingle(),
+  ]);
+  const question = court((dernier?.texte as string | undefined) ?? (d?.texte as string | undefined) ?? p.resume, 1500);
+  if (!question || !anglais.trim()) return;
+  const reponse = court(anglais, 2000);
+  const empreinte = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(reponse))))
+    .map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+  const { error } = await db.from("support_exemples_max").upsert({
+    cle: `${p.demande_id}:${empreinte}`, probleme_id: p.id, demande_id: p.demande_id, poster_id: p.poster_id, code: p.code,
+    categorie: (d?.categorie as string | null) ?? p.type, plateforme: (d?.plateforme as string | null) ?? null,
+    question, resume: (d?.resume as string | null) ?? null, reponse, reponse_envoyee: court(envoyee, 2000),
+  }, { onConflict: "cle", ignoreDuplicates: true });
+  if (error) throw new Error(error.message);
 }
 
 /** « grok ? » / « creuse » : une entrée d'audit pour l'analyse approfondie, et une première lecture rapide. */

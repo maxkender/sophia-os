@@ -1,6 +1,6 @@
 import { chargerBase, demanderAuCerveau, jetonSlackFaq, posterSlack } from "../_shared/faq_moteur.ts";
 import { brevoGet } from "../_shared/emails.ts";
-import { chargerSourcesSupport } from "../_shared/support_sources.ts";
+import { chargerSourcesSupport, type ExempleMax, exemplesProches } from "../_shared/support_sources.ts";
 import { CANAL_TICKETS, erreurTicket, promptContexte, texteTicket } from "../_shared/support_ticket.ts";
 import { emailReel, jetonValide, lireEmailsBrevo, texteReponseEmail } from "../_shared/email_entrant.ts";
 import { lienMotDePasse, refusMotDePasseUpwork } from "../_shared/lien_mot_de_passe.ts";
@@ -822,6 +822,14 @@ function ficheFictive(p: ProfilFictif): string {
   ].join("\n");
 }
 
+/** 05/12 (Max, 0969) : les réponses de Max sur WhatsApp gardées comme exemples (à relire ou validées). Ne lève pas. */
+async function exemplesMax(db: Db): Promise<ExempleMax[]> {
+  const { data, error } = await db.from("support_exemples_max").select("question, reponse, categorie, plateforme, statut")
+    .neq("statut", "refuse").order("cree_at", { ascending: false }).limit(300);
+  if (error) console.warn(`[support] exemples de Max : ${error.message}`);
+  return (data ?? []) as ExempleMax[];
+}
+
 async function deciderBot(
   db: Db,
   o: {
@@ -857,7 +865,7 @@ async function deciderBot(
   const plateforme: Plateforme | null = etat?.canal_paie === "mellow" ? "mellow"
     : f?.plateforme ? plateformeDe(f.plateforme) : (fictif ? plateformeDe(o.profil!.plateforme) : null);
   // 0680 : consignes, catalogue et documents lus exactement là où Support les montre.
-  const sources = await chargerSourcesSupport(db, { plateforme, poster: o.poster });
+  const [sources, exemples] = await Promise.all([chargerSourcesSupport(db, { plateforme, poster: o.poster }), exemplesMax(db)]);
   const entree = {
     message: o.message,
     source: o.source,
@@ -871,6 +879,8 @@ async function deciderBot(
     consignes: sources.consignes,
     documents: sources.documents,
     etat: o.poster ? etatDashboardTexte(etat) : "",
+    // 05/12 (Max, 0969) : ses réponses WhatsApp à des questions proches (à relire), comme exemples.
+    exemples: exemplesProches(o.message, exemples, { plateforme }).map((x) => ({ question: x.question, reponse: x.reponse })),
   };
   let decision: DecisionBot | null = null;
   if (eteint) {
@@ -945,6 +955,7 @@ async function deciderBot(
       documents: (entree.documents ?? []).map((d) => d.titre),
       catalogue: entree.catalogue.length,
       demandes_passees: entree.historique.length,
+      exemples_max: entree.exemples.length,
       meme_sujet: nbMemeSujet,
     },
   };

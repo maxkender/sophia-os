@@ -1,0 +1,3313 @@
+{
+ "id": "sg-070",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 contre le stress",
+  "en": "10/10 skills to beat stress",
+  "de": "10/10 Skills gegen Stress",
+  "it": "Competenze 10/10 contro lo stress",
+  "pt-BR": "Habilidades 10/10 contra o estresse",
+  "tr": "Strese karşı 10/10 beceriler",
+  "ro": "Abilități 10/10 împotriva stresului",
+  "cs": "Dovednosti 10/10 proti stresu",
+  "hu": "10/10 készségek a stressz ellen",
+  "el": "Δεξιότητες 10/10 κατά του άγχους",
+  "sr": "Veštine 10/10 protiv stresa",
+  "es": "Habilidades 10/10 contra el estrés",
+  "es-419": "Habilidades 10/10 contra el estrés",
+  "pl": "Umiejętności 10/10 na stres",
+  "sk": "Zručnosti 10/10 proti stresu",
+  "hr": "Vještine 10/10 protiv stresa",
+  "sv": "10/10 färdigheter mot stress",
+  "lv": "10/10 prasmes pret stresu",
+  "bg": "Умения 10/10 срещу стреса",
+  "fi": "10/10 taidot stressiä vastaan",
+  "lt": "10/10 įgūdžiai prieš stresą"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 contre le stress #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to beat stress #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills gegen Stress #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 contro lo stress #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 contra o estresse #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Strese karşı 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 împotriva stresului #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10 proti stresu #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek a stressz ellen #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 κατά του άγχους #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 protiv stresa #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 contra el estrés #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 contra el estrés #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10 na stres #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10 proti stresu #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 protiv stresa #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter mot stress #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes pret stresu #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10 срещу стреса #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot stressiä vastaan #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai prieš stresą #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Full test du 05/12 : « Compétences 10/10 contre le stress », une promesse jamais testée chez nous (le calme et le stress). Couverture COMPÉTENCES / CONTRE / LE STRESS (brun, noir, brun), musique de sg-054. Étapes : respirer pour se calmer (5 min), méditer 10 minutes (15 min), débuter le yoga (1 heure), Sophia en étape 4 (cta A, « APPRENDRE / AU CALME », titre neuf dans chaque langue), mieux dormir (30 min), calmer une crise d'angoisse (15 min). Une vraie vidéo native par langue et par étape. Écarts : sk, la crise d'angoisse devient « zvládnuť úzkosť » (Zaspávanie s Martinom) et la méditation « meditovať ráno » ; es-419, la méditation dure 12 min (CuriosaMente) ; lv et lt, la méditation est « pour débutants ».",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CONTRE",
+      "cap": 160
+     },
+     {
+      "t": "LE STRESS",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "TO BEAT",
+      "cap": 160
+     },
+     {
+      "t": "STRESS",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "GEGEN",
+      "cap": 160
+     },
+     {
+      "t": "STRESS",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CONTRO",
+      "cap": 160
+     },
+     {
+      "t": "LO STRESS",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CONTRA O",
+      "cap": 160
+     },
+     {
+      "t": "ESTRESSE",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "STRESE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KARŞI",
+      "cap": 160
+     },
+     {
+      "t": "BECERİLER",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ÎMPOTRIVA",
+      "cap": 160
+     },
+     {
+      "t": "STRESULUI",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PROTI",
+      "cap": 160
+     },
+     {
+      "t": "STRESU",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "A STRESSZ",
+      "cap": 160
+     },
+     {
+      "t": "ELLEN",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΚΑΤΑ ΤΟΥ",
+      "cap": 160
+     },
+     {
+      "t": "ΑΓΧΟΥΣ",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PROTIV",
+      "cap": 160
+     },
+     {
+      "t": "STRESA",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CONTRA EL",
+      "cap": 160
+     },
+     {
+      "t": "ESTRÉS",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CONTRA EL",
+      "cap": 160
+     },
+     {
+      "t": "ESTRÉS",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "NA",
+      "cap": 160
+     },
+     {
+      "t": "STRES",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PROTI",
+      "cap": 160
+     },
+     {
+      "t": "STRESU",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PROTIV",
+      "cap": 160
+     },
+     {
+      "t": "STRESA",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "MOT",
+      "cap": 160
+     },
+     {
+      "t": "STRESS",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRET",
+      "cap": 160
+     },
+     {
+      "t": "STRESU",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "СРЕЩУ",
+      "cap": 160
+     },
+     {
+      "t": "СТРЕСА",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "STRESSIÄ",
+      "cap": 160
+     },
+     {
+      "t": "VASTAAN",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRIEŠ",
+      "cap": 160
+     },
+     {
+      "t": "STRESĄ",
+      "couleur": "brun",
+      "cap": 230
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RESPIRER",
+     [
+      {
+       "t": "POUR SE CALMER",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cHuUs483S4Q",
+     "titre": "Cohérence cardiaque : exercice de respiration anti-stress (5 min)",
+     "chaine": "Denis Fortier",
+     "vues": "2 M de vues",
+     "date": "il y a 2 ans",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lPbABFrxXs4q3hv8bbvM_r4gLSm0rmFyj283ZgZR-6xy0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BREATHE",
+     [
+      {
+       "t": "TO CALM DOWN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7Ep5mKuRmAA",
+     "titre": "Belly breathing exercise: Calming the body and mind",
+     "chaine": "Indiana University School of Medicine",
+     "vues": "2.1M views",
+     "date": "3 years ago",
+     "duree": "8:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ni7Kbh445GRp49WNNxSGbnV5QUxwIazKduk0kaU2rJmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "RUHIG",
+     [
+      {
+       "t": "ATMEN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QT8I4BoiL74",
+     "titre": "5-Finger-Atmung: 2 Minuten Atemübung zur Entspannung und gegen Stress",
+     "chaine": "Die Techniker",
+     "vues": "1,1 Mio. Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwxrV798aao3tuBc6IacdtmU72JpOV895tjHv6EVUdEYE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RESPIRARE",
+     [
+      {
+       "t": "PER CALMARSI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E4m2fn6AF30",
+     "titre": "Un ESERCIZIO di RESPIRAZIONE EFFICACE per gestire l'ANSIA",
+     "chaine": "Med4Care IT",
+     "vues": "52K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/2lQ_TIDgrCwHY_EPpBzZajgoagOmrc4ou09-ddlout_CnFyrwxQWKczvmed9F96VCDio-oMdrQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "RESPIRAR",
+     [
+      {
+       "t": "PARA SE ACALMAR",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ghbhtri8em4",
+     "titre": "EXERCÍCIO DE RESPIRAÇÃO PARA DIMINUIR A ANSIEDADE | Dra Anna Luyza Aguiar",
+     "chaine": "Dra Anna Luyza Aguiar",
+     "vues": "192 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "6:54",
+     "avatar": "https://yt3.ggpht.com/tLo1ws5inNgIOsRtgmAM4sE3QtDwEL2WWtsnZvKaaKj3TTjk3k35yZ-urWKHzlf6Defqb81UPA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SAKİNLEŞMEK İÇİN",
+     [
+      {
+       "t": "NEFES AL",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7QpELPKKfpI",
+     "titre": "Kutu Nefes Egzersizi - Zihni temizlemek, Hızlı sakinleşmek, Konsantrasyon",
+     "chaine": "Farkında Nefes",
+     "vues": "42 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "10:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ngge3qIW_Jf0uiuLiSMee0e9G1fJvoediJoLxT3k1feQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ RESPIRI",
+     [
+      {
+       "t": "CA SĂ TE CALMEZI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ArhuiK-LBLc",
+     "titre": "Tehnica de respirație pentru calmarea anxietății cu psiholog Irina Săcuiu",
+     "chaine": "Asociatia SAMAS",
+     "vues": "20 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "1:58",
+     "avatar": "https://yt3.ggpht.com/tFllJt5ZVa3Yj3oi2wKH7gBAGVGZyYjH8C7-FWLZglQHDTyUjWCLefsVc_lQqAFdiC5EZHXllQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "DÝCHAT",
+     [
+      {
+       "t": "PRO KLID",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZD6BZt_TqmU",
+     "titre": "Vedená dechová cvičení | RELAXACE, UVOLNĚNÍ STRESU, KLID",
+     "chaine": "Eva Pilchová - Female Sports Coach",
+     "vues": "64 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "6:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgB51DuMaLShBbM7e0PcDigIPkyDunyCARPwodn9eB8zM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "LÉLEGEZZ",
+     [
+      {
+       "t": "A NYUGALOMÉRT",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yvC7tKCY-ZU",
+     "titre": "Hogyan győzd le az izgulást légzéssel? | Szabó Atis - AddEloMagad.hu",
+     "chaine": "AddEloMagad - Szabó Atis",
+     "vues": "156 megtekintés",
+     "date": "3 héttel ezelőtt",
+     "duree": "4:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_li83yS27jNuqfIG_zKX8pixre8H_5whRgzC9YLB8Ilh4s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΑΝΑΠΝΟΕΣ",
+     [
+      {
+       "t": "ΓΙΑ ΗΡΕΜΙΑ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q2gh8Z_tpMw",
+     "titre": "3 Λεπτά Ηρεμίας | Άσκηση Αναπνοής για Διαχείριση Άγχους",
+     "chaine": "Ψυχολογία για Όλους",
+     "vues": "76 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_krCE5iVKgAq64fcIrNG_YEl6EYYQ8jO1Ivvygt6sWNWQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "DISATI",
+     [
+      {
+       "t": "ZA SMIRENJE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ynCn6IE2y8M",
+     "titre": "Korisna vežba za nervus vagus-opuštanje",
+     "chaine": "Andjelija Simic",
+     "vues": "22 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "3:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mktMREhTN8jZnCnWLyRLEu_H8AlovYeDbIyzstAlwZpFoj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "RESPIRAR",
+     [
+      {
+       "t": "PARA CALMARTE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B4Sui9TYzEA",
+     "titre": "Calmar y Eliminar la Ansiedad con Ejercicio de Respiración para la Ansiedad (Respiración 4-7-8)",
+     "chaine": "Jordi Wu",
+     "vues": "4,9 M de visualizaciones",
+     "date": "hace 7 años",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/XqRuahV6lJjUsNFTB7JSpNdMfNfc8lQ26mmyrQmFB1jbru3fdZTZ0oJhh_Sa_UlColtKMgJpk3I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "RESPIRAR",
+     [
+      {
+       "t": "PARA CALMARTE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vr7oKogGLeM",
+     "titre": "Meditación guiada para calmar la ANSIEDAD - 5 minutos Minfulness",
+     "chaine": "Encontrando el balance en mi vida",
+     "vues": "1.2 M de vistas",
+     "date": "hace 3 años",
+     "duree": "5:20",
+     "avatar": "https://yt3.ggpht.com/1BPP4BxC8Aa2bGQeIIHfh305AhLqVsXlOFHxHemUbf2Py6gEOeJd4z1rtjsbD7hGSZXyr4Q6TdA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ODDYCHAĆ",
+     [
+      {
+       "t": "NA SPOKOJNIE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L36Zfk1TNSg",
+     "titre": "Ćwiczenie oddechowe na stres uspokajające układ nerwowy (głęboki relaks i wyciszenie umysłu)",
+     "chaine": "Neurofitness",
+     "vues": "92 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "5:06",
+     "avatar": "https://yt3.ggpht.com/qcdFtILs2yqFTaK056-5NtXPjcXGmPPy_ygevGWPo8uEyY3Ns1UDk_4ZN7BW_sEi78Mg-0An=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "DÝCHAŤ",
+     [
+      {
+       "t": "PRE POKOJ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xq09gzVL4zs",
+     "titre": "Okamžité upokojenie stresu | Dychové cvičenie",
+     "chaine": "Julmia",
+     "vues": "8 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "6:20",
+     "avatar": "https://yt3.ggpht.com/aZADhKzw_vnOctNwHmgltt44SO22uc-II4u9BCg6cNegEarRs8-Vw6d9cOubqNqx9DX-ODMX=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "DISATI",
+     [
+      {
+       "t": "ZA SMIRENJE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BOeMmV7iS44",
+     "titre": "Disanje 4x4 | Vježba disanja protiv anksioznosti | Aktivirajte vagus",
+     "chaine": "Danijel Dubičanac",
+     "vues": "4,9 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "8:14",
+     "avatar": "https://yt3.ggpht.com/6OIhGd7y1NpdMmBbCaXApghI08m2oAXRwlot8wMgqF1NfIyEnanXefENrwVuEzSJPHMpFB6SHvg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "ANDAS",
+     [
+      {
+       "t": "LUGNT",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cE1Pat_LmvQ",
+     "titre": "Djupandning för minskad stress, oro & utmattning",
+     "chaine": "Yoga med Helen",
+     "vues": "60 tn visningar",
+     "date": "för 1 år sedan",
+     "duree": "12:31",
+     "avatar": "https://yt3.ggpht.com/1NhmwLWsMtKQB23Dgs1IgGTCNKMCObtGfG6AymIdsrU9xmSeXgc81cui3oFAwLihVnALEL2wHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ELPOT",
+     [
+      {
+       "t": "MIERĪGI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "geKROzdUvj0",
+     "titre": "Elpošanas tehnika mieram | Jānis Brūns",
+     "chaine": "Dzīves Virsotne",
+     "vues": "7,7 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "4:22",
+     "avatar": "https://yt3.ggpht.com/ZDfVfleiUL6I2GK76jyc2BDSJSURSqMZDx7hBBPHJYgYZ4-bqWGVCIi6rriWnN3kv8QUEqAavQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДИШАЙ",
+     [
+      {
+       "t": "СПОКОЙНО",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0v47zVUBMnw",
+     "titre": "Дихателни Упражнения - №1 КОРЕМНО ДИШАНЕ",
+     "chaine": "Милен Петров",
+     "vues": "16 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "13:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA44kMrnzMLH7HhV-q18ouCkv6oft5IMNvDDX2JLfexZ8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HENGITÄ",
+     [
+      {
+       "t": "RAUHALLISESTI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WbyEjqVTpmQ",
+     "titre": "Hengitysharjoitus",
+     "chaine": "MIELI Suomen Mielenterveys ry",
+     "vues": "91 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/mI2TB7gAcw7CDCZ7CvuPY4fYxWTd5e6WkpCkb7ez_D8uUck2A5DUCjI3EUB5-Qf9azMexegeEFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "KVĖPUOK",
+     [
+      {
+       "t": "RAMIAI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "m6U5TBkmNGY",
+     "titre": "Kvėpavimas naudojant iškvėpimą nusiraminimui",
+     "chaine": "Žmogaus institutas",
+     "vues": "18 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "4:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m7lbwqerNDYLkUY3CboqP0nT5PvgtsGZ_rgijzNF_neg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "MÉDITER",
+     [
+      {
+       "t": "10 MINUTES",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "okpH7omiSMA",
+     "titre": "Méditation guidée : 10 minutes chaque jour 🎧🎙 Cédric Michel",
+     "chaine": "Cédric Michel",
+     "vues": "901 k vues",
+     "date": "il y a 9 ans",
+     "duree": "10:06",
+     "avatar": "https://yt3.ggpht.com/WBbkoKoF6j8wZXtYK992PBhWxyTM8SvsmIgsHYka9THeHDb9j66KEldT8rwKY7yk6D5OSiqNIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MEDITATE",
+     [
+      {
+       "t": "FOR 10 MINUTES",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "S-W1GFBJbt0",
+     "titre": "10-Minute Guided Meditation For Complete Beginners | Mindful Breath & Body Awareness",
+     "chaine": "Jess Yoga",
+     "vues": "262K views",
+     "date": "5 years ago",
+     "duree": "10:54",
+     "avatar": "https://yt3.ggpht.com/aG-Z_Hu-F6_1LKYUuBfR8wRSYAUBAJaY2_tpeGNDykiEbuSft3sz6r2Q9RWfup6ugVpplNdIKA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "10 MINUTEN",
+     [
+      {
+       "t": "MEDITIEREN",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YE4Edez-d9Y",
+     "titre": "Geführte Meditation 10 Min | Entspannung, innere Ruhe & neuer Fokus",
+     "chaine": "Verena Leuze",
+     "vues": "467.379 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "11:03",
+     "avatar": "https://yt3.ggpht.com/kRR6NVnjeUTXz6NM9mbvI2CSHN4faGncXW_-G0HhacsqQIRoGtrxe9RpZFfHDvwieFOzYka70wo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "MEDITARE",
+     [
+      {
+       "t": "10 MINUTI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qrktxU1WZEg",
+     "titre": "10 min | Meditazione per la tua PACE INTERIORE",
+     "chaine": "Giusi Valentini - Crescita personale femminile",
+     "vues": "217K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "11:04",
+     "avatar": "https://yt3.ggpht.com/bl7PgDPuz0wVe-fAIwo7T96_uc6L3jptHPokyCD_S_RWPQCrutLGssTePdRmL-9fIUESRAl019I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MEDITAR",
+     [
+      {
+       "t": "10 MINUTOS",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LEpFS8KdVQ8",
+     "titre": "Meditação Guiada Clássica - 10 MINUTOS | Mindfulness, paz, conexão!",
+     "chaine": "Yoga para Você",
+     "vues": "350 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "10:36",
+     "avatar": "https://yt3.ggpht.com/DlnMDdOiUDtqRzFbBQiTdeVBYHUfvzgTZtES5P-s6WuiukfXa_DMwO8ET0lE0wtB_Y3su0dOrlY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "10 DAKİKA",
+     [
+      {
+       "t": "MEDİTASYON",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KNM6sFzdLW0",
+     "titre": "Yeni Başlayanlar İçin Meditasyon 🙏 21 Gün Dene | Elvin ile Yoga",
+     "chaine": "Elvin ile Yoga",
+     "vues": "984 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "15:06",
+     "avatar": "https://yt3.ggpht.com/Jrhobk4UnRpwJxpkX9qWUZuI8ujUYAwtgiAq0DRQ4T8SP65accux_u8lmjO-jzDfz25rnijFqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ MEDITEZI",
+     [
+      {
+       "t": "10 MINUTE",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vhHRo_y0YJw",
+     "titre": "10 MINUTE DE MEDITATIE GHIDATA - MEDITATIE PENTRU INCEPATORI (Ziua 1)",
+     "chaine": "GRATITUDINE",
+     "vues": "22 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "12:31",
+     "avatar": "https://yt3.ggpht.com/dnvy8J0-WcHlk-flsYzGra94Pr2dvvbbA4hHDBgcCtTrsdVxgm1qD3113IewILa9WHHN3dak=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "MEDITOVAT",
+     [
+      {
+       "t": "10 MINUT",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-zx9ds32I8s",
+     "titre": "Řízená meditace pro začátečníky - Nalezení vnitřního klidu",
+     "chaine": "Irena Houdková Profikouč PCC",
+     "vues": "20 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "7:44",
+     "avatar": "https://yt3.ggpht.com/enSkO7bmbxB5uFaDK-LzSkzTs6uHSXDD8JHWQv1fxtFGcI4PNMNZK4kjthNq0ZtG_KScXXSqirY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MEDITÁLJ",
+     [
+      {
+       "t": "10 PERCET",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2q6fZ4a1hyU",
+     "titre": "Vezetett meditáció kezdőknek - zenével, de sallang nélkül 🌱",
+     "chaine": "Kapcsoló",
+     "vues": "351 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "8:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nXzsbP9go7OKHnQ3rM4-Z5FY5Y7TeVBwIE42gmbvh4mA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΔΙΑΛΟΓΙΣΜΟΣ",
+     [
+      {
+       "t": "10 ΛΕΠΤΩΝ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ocnT9NB_I7o",
+     "titre": "Διαλογισμός για Αρχάριους «Συναντώ την Ανάσα» | Tearex Yoga",
+     "chaine": "Maria Stratakou",
+     "vues": "8,2 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "14:09",
+     "avatar": "https://yt3.ggpht.com/0bUZLaR5etmyxXJh9f1XhCjIv9g1BaQS-_byvqMUaSMQ1O2dVI1KTqSywUKtUqNgXeJ7z_W7uA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "MEDITIRATI",
+     [
+      {
+       "t": "10 MINUTA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4O5GFbTPUpw",
+     "titre": "10-minutna vođena meditacija - Za potpuno opuštanje i spokoj",
+     "chaine": "New Reality",
+     "vues": "263 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "10:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lsA6h8i7PxL2RfPeV6YEg3HYbhUeoninckydLruDpsUQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "MEDITAR",
+     [
+      {
+       "t": "10 MINUTOS",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9-IOMXpv7Ys",
+     "titre": "🧘‍♂🧘‍♀ Meditación guiada MINDFULNESS de 10 minutos [⭐2022⭐] - Reduce tu Estrés y Ansiedad",
+     "chaine": "Psicología en Serio con Guillermo Orozco",
+     "vues": "4,2 M de visualizaciones",
+     "date": "hace 4 años",
+     "duree": "10:01",
+     "avatar": "https://yt3.ggpht.com/QNHDdb9nVu_lJq8OxzJ2gPivaHxaLy8G4RY2v9O21nyveAuWuy1JJoyCXj_3k0xe1T33bkXqbQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "MEDITAR",
+     [
+      {
+       "t": "12 MINUTOS",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3oCC4NDgYrY",
+     "titre": "Meditación para principiantes (12 minutos)",
+     "chaine": "CuriosaMente",
+     "vues": "4.3 M de vistas",
+     "date": "hace 5 años",
+     "duree": "12:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MEDYTOWAĆ",
+     [
+      {
+       "t": "10 MINUT",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "83mhYBiio6A",
+     "titre": "Wycisz Umysł, BĄDŹ TU I TERAZ (MEDYTACJA PROWADZONA)",
+     "chaine": "Chodź na słówko",
+     "vues": "75 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/c2dAJ47BCWRVP3qo2NdrhZi2odfw_6uK9Rd4RdyOr2PMiLaZivmRGC3JPLsolSnSiGJuPilZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "MEDITOVAŤ",
+     [
+      {
+       "t": "RÁNO",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ECI_gcFWq1Y",
+     "titre": "Ranná vedená meditácia pre čistú myseľ - Jednoduchá, krátka, účinná",
+     "chaine": "Michal Drienik | Manifestor",
+     "vues": "78 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "8:14",
+     "avatar": "https://yt3.ggpht.com/X1DqgSW1VPrV9pOE8O_TPcJA7YK5J1mYTvkhGgOOQ8oJ7o43WKzB-tJfYgXbuMcwmnW2KkTPGw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "MEDITIRATI",
+     [
+      {
+       "t": "10 MINUTA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aY5CGQ6ip5I",
+     "titre": "Vođena meditacija za opuštanje tijela i uma",
+     "chaine": "Spojeni na ljubav",
+     "vues": "703 tis. pregleda",
+     "date": "prije 10 godina",
+     "duree": "10:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3nWNI8wg9iwVTvtWLlvpA5-wRpJUrRxQ8jo5bmZCQyQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "MEDITERA",
+     [
+      {
+       "t": "I 10 MINUTER",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ELWm8E7ZIKk",
+     "titre": "Guidad meditation för nybörjare",
+     "chaine": "Guidade Godnattsagor med Kia Temmes",
+     "vues": "17 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "12:31",
+     "avatar": "https://yt3.ggpht.com/XQcnXTpyYxkDSnt2NRNyHQweBGzyeQs3nM8-QAAlma3NidCq8ppwTtWsz2KKPPtGDeiH7rDZOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MEDITĒT",
+     [
+      {
+       "t": "IESĀCĒJIEM",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s_gLu1Uj-yc",
+     "titre": "Meditācija iesācējiem",
+     "chaine": "KATRĪNA RUNE",
+     "vues": "1,5 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "8:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJ9oWooVZltPU103w-cVHfPvCfczJ5yMIxnTPINWJ6Og0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "МЕДИТИРАЙ",
+     [
+      {
+       "t": "10 МИНУТИ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "c7OcxdWGC1Y",
+     "titre": "Кратка 5 минутна  водена МЕДИТАЦИЯ за начинаещи",
+     "chaine": "Мисли без Лимит",
+     "vues": "13 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/4crDPyG33RiFJWFhT6dcIs2-LFizz2Je6aAQg4F1t8aRg_4fpzilBvaUCGDMmzRMsA8rWtgPYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "MEDITOI",
+     [
+      {
+       "t": "10 MINUUTTIA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tHM4ghS9THw",
+     "titre": "10min ohjattu meditaatio | pysähdy, hengitä ja kuule itsesi | sopii myös aloittelijoille",
+     "chaine": "Jenny Jakkila",
+     "vues": "675 katselukertaa",
+     "date": "2 kuukautta sitten",
+     "duree": "10:02",
+     "avatar": "https://yt3.ggpht.com/XyJx3vri9y9x74Y7T1G_CtNsxLa8ofJjMbqae8Xl3_NGpGLIY4GN6MpUA4Difdpo1Tq7ve6JVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MEDITUOK",
+     [
+      {
+       "t": "PRADEDANČIAJAM",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "T1u9L-EA9b8",
+     "titre": "Meditacija Pradedantiesiems | 5 pagrindiniai žingsniai, kaip medituoti",
+     "chaine": "Indrė Marija",
+     "vues": "38 tūkst. peržiūrų",
+     "date": "prieš 8 metus",
+     "duree": "18:20",
+     "avatar": "https://yt3.ggpht.com/L5WO5C9jpMv6Iful0mH4IWhuRGVlkqNyL9ToWaqykk5BhIHSBw4QD10-epgSDCEOTZ5-ZRK0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "DÉBUTER",
+     [
+      {
+       "t": "LE YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PNhFdp9lQmg",
+     "titre": "Yoga débutant - séance complète pour tous les jours",
+     "chaine": "Philippine Yoga",
+     "vues": "348 k vues",
+     "date": "il y a 2 ans",
+     "duree": "18:25",
+     "avatar": "https://yt3.ggpht.com/KybQsrW0cwE_17yu9XGUVw2huwAuBMz7wURDN5-8ySzYoFIxw-gUwXKcDF2ITBR82sucFWsm1yQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "START",
+     [
+      {
+       "t": "YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "v7AYKMP6rOE",
+     "titre": "Yoga For Complete Beginners - 20 Minute Home Yoga Workout!",
+     "chaine": "Yoga With Adriene",
+     "vues": "56M views",
+     "date": "13 years ago",
+     "duree": "23:45",
+     "avatar": "https://yt3.ggpht.com/qm6um_oBgmmXadNn1CbzvnatZC5uA9mbhhIb_fYx2qOdz16pXmVD8ZoQMoO-LQU98S6PXwJaSA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "MIT YOGA",
+     [
+      {
+       "t": "ANFANGEN",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UErN1VLCXC0",
+     "titre": "YOGA für Anfänger | 20 Minuten Home Workout",
+     "chaine": "Mady Morrison",
+     "vues": "11 Mio. Aufrufe",
+     "date": "vor 11 Jahren",
+     "duree": "23:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_myyDZtX1Ueod8MSB3WcWMNOF1Kv9v7c9W6wgY6M7PN6AQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "INIZIARE",
+     [
+      {
+       "t": "LO YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "i-8xgSOoLxY",
+     "titre": "Yoga Lezione completa per Principianti",
+     "chaine": "La Scimmia Yoga",
+     "vues": "4 Mln visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "37:05",
+     "avatar": "https://yt3.ggpht.com/Sxw1iDWMuL6OIJia4qEebgytqVZKjAbpV26Bvop_ctdWFPDsvjmbBI44MP12sGncWNBkqlSn4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "COMEÇAR",
+     [
+      {
+       "t": "NO YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OuCvUDVoX3M",
+     "titre": "Yoga para Quem Nunca Praticou | 10Min - Pri Leite",
+     "chaine": "Pri Leite Yoga",
+     "vues": "10 mi visualizações",
+     "date": "há 7 anos",
+     "duree": "12:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lnviTpw5dFww3CNTFPeocgmIw4HdoVVuFv1YXit799jVE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "YOGAYA",
+     [
+      {
+       "t": "BAŞLA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jpDadpG1FW8",
+     "titre": "Yogaya İlk Adım Ders 01 | Yoga Kursu",
+     "chaine": "Cetin Cetintas",
+     "vues": "1,7 Mn görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "24:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kM4tumMCtDAQ5VzHgMPzNnvhUVyqgrLa6s74awq-u5yvI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNCEPI",
+     [
+      {
+       "t": "YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mjbHbQfw-Jo",
+     "titre": "Yoga pentru incepatori | Yoga cu Denis",
+     "chaine": "Denis Dochioiu",
+     "vues": "619 K vizionări",
+     "date": "acum 8 ani",
+     "duree": "24:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_meroT7ec-MBwLxf3y1ZH5xMs2tVtR5SiqClBPJWvy28DU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZAČÍT",
+     [
+      {
+       "t": "S JÓGOU",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0hXvoEGRIdQ",
+     "titre": "20 minut JÓGY PRO ZAČÁTEČNÍKY",
+     "chaine": "StillOnTheWay",
+     "vues": "1 mil. zhlédnutí",
+     "date": "před 9 lety",
+     "duree": "20:11",
+     "avatar": "https://yt3.ggpht.com/6_qftxPK_D0vCRUMtEK0Gqk9BUdGJaZsk3ETCNwTqPErdo-VhGccZdv5t96i-L5WNSKkbU_-qw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "KEZDJ BELE",
+     [
+      {
+       "t": "A JÓGÁBA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pRrYdAYzUR8",
+     "titre": "10 perces otthoni jóga teljesen kezdőknek | Jóga Életmód",
+     "chaine": "Jóga Életmód",
+     "vues": "1 M megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "11:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lYdl4dsUO6Ru6Iw1RnftCXxDflYomB0-Z6f1IM5s8X3A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΞΕΚΙΝΑ",
+     [
+      {
+       "t": "ΓΙΟΓΚΑ",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IKbr6efRUh8",
+     "titre": "Γιόγκα για αρχάριους- 20 λεπτά",
+     "chaine": "Slow Down Lefkada",
+     "vues": "38 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "20:59",
+     "avatar": "https://yt3.ggpht.com/mOEkQt00OkvtuqaE6hQVjrfSuGdOHJlJoo4IF5q-Et8isGjnMj-JdhDqnlUm6DJk8CDvd3LTyJk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POČETI",
+     [
+      {
+       "t": "SA JOGOM",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x_zqCOCZFAA",
+     "titre": "Joga Za Početnike - Joga vežbe kod kuće",
+     "chaine": "Samo Joga",
+     "vues": "247 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "14:53",
+     "avatar": "https://yt3.ggpht.com/pzYAY78HpRiguyFFrToJy1n4ZBEHT1hxwWS3wAsRZKuGiQ-ZCCVsKNC95wHzOnZ7U1vGG6j1nAw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "EMPEZAR",
+     [
+      {
+       "t": "CON EL YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qMzk83G5JgY",
+     "titre": "10 min de Yoga Suave para Principiantes - Elimina Tensión y Mejora la Flexibilidad",
+     "chaine": "Anabel Otero",
+     "vues": "1,5 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "13:29",
+     "avatar": "https://yt3.ggpht.com/zkO-32K0z_w1wmprB042X4GGauQ_aMx4rf4iQey9HDemlmLiBHRqUqVrHRatBn5sQ9vrDokYd6s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "EMPEZAR",
+     [
+      {
+       "t": "CON YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1J8CRcoFekE",
+     "titre": "Yoga para principiantes.",
+     "chaine": "CanalBienestar",
+     "vues": "29 M de vistas",
+     "date": "hace 11 años",
+     "duree": "17:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kviM-UJts4wSEZvpDz8nqJRMIKK7Cxu7cMubiY1gI4lQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZACZĄĆ",
+     [
+      {
+       "t": "JOGĘ",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kF9Qdx2MP5o",
+     "titre": "Joga dla Początkujących  - Zdrowy Kręgosłup",
+     "chaine": "Małgorzata Mostowska",
+     "vues": "4,8 mln wyświetleń",
+     "date": "10 lat temu",
+     "duree": "15:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nR2AL_525oTEMYSKCFJGkm0dkXkJ9uj9orqmfHguTE_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZAČAŤ",
+     [
+      {
+       "t": "S JÓGOU",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IURScSCAkCQ",
+     "titre": "JOGA pre začiatočníkov 20 min. #joga #jogaprezaciatocnikov #cvikynadoma",
+     "chaine": "BeYou-tiful",
+     "vues": "9,5 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "21:31",
+     "avatar": "https://yt3.ggpht.com/OjWrTxCrBkEmn8Fw54xH0_s1ydGqHm2GsPsWeFseCLQIURd-FHMbP3zg-SQaLCVQdSrCVKf0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POČETI",
+     [
+      {
+       "t": "S JOGOM",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7emSResB_gU",
+     "titre": "Online yoga: 1. Osnove yoge za potpune početnike - Uvod u yogu",
+     "chaine": "Tena Yoga online",
+     "vues": "5,3 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "7:26",
+     "avatar": "https://yt3.ggpht.com/Nfu8pAczX2HN2sVgReTFsbqNLnLw-C49nNX46-bxWXJ1gaCFRCgqslvhja0kY7Zs8cyRbqJ7=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BÖRJA",
+     [
+      {
+       "t": "MED YOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zd7TpPVBN0Y",
+     "titre": "15 min yoga för nybörjare  - Annas yoga studio",
+     "chaine": "Annas yoga studio",
+     "vues": "679 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "15:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFaxpDvg5I0uLoGS6_yXTNl0Q7YiRuBK6KOW_cmYBLug=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SĀKT",
+     [
+      {
+       "t": "AR JOGU",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mTgkK09Cbs0",
+     "titre": "RĪTA JOGA 15 min.  Muguras lejasdaļai -  stiprināsim, pastiepsim savērpēs un atslābināsim.",
+     "chaine": "Praktizē Laimi",
+     "vues": "1,2 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "15:22",
+     "avatar": "https://yt3.ggpht.com/EdA2COIddTajtsNqt-p58lWM1OLASs9MyMmmMn1fYI4V7UkE3-8eCDman1SapotiaTR_yLwk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЗАПОЧНИ",
+     [
+      {
+       "t": "ЙОГА",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LHK4GWDMDZs",
+     "titre": "20 мин. йога за напълно начинаещи | Йога с Таня",
+     "chaine": "Йога с Таня",
+     "vues": "283 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "21:31",
+     "avatar": "https://yt3.ggpht.com/nzFDKfPw5EziUTI2ReakpnklJzH71D8Itz8YTgp3TgkUKFKFPhe3hA7MtQ-beuFaKlAJ1GnIiw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ALOITA",
+     [
+      {
+       "t": "JOOGA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DQm4iIy0yOU",
+     "titre": "Jooga Aloittelijoille: Helppo Joogaharjoitus | #JOOGAKICKSTART Päivä 8",
+     "chaine": "Salli Maria Yoga",
+     "vues": "47 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "13:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mKUXhGYppsqZ5JbNQ6Wi4irh4LdFk9w93z6VbJY0oUIH8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PRADĖK",
+     [
+      {
+       "t": "JOGĄ",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "r2fO5hBPo30",
+     "titre": "Joga Nelankstiems • Pradedantiesiems•",
+     "chaine": "Ilona Yoga",
+     "vues": "38 tūkst. peržiūrų",
+     "date": "prieš 8 metus",
+     "duree": "15:25",
+     "avatar": "https://yt3.ggpht.com/GVVnNF8syT7u1HGyC4L4U6Km8bLqjrpQKlWCRVeyNmtYNEveTdy8nl7mHI3YkgqGbKlKgJPPzw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "APPRENDRE",
+     [
+      {
+       "t": "AU CALME",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "IN PEACE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "IN RUHE",
+     [
+      {
+       "t": "LERNEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kurze Kurse, geschrieben",
+      "von echten Lehrern."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "IMPARARE",
+     [
+      {
+       "t": "CON CALMA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "corsi brevi scritti",
+      "da veri professori."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "COM CALMA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aulas curtas escritas",
+      "por professores de verdade."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SAKİNCE",
+     [
+      {
+       "t": "ÖĞREN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "gerçek öğretmenlerin",
+      "yazdığı kısa dersler."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNVEȚI",
+     [
+      {
+       "t": "ÎN LINIȘTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lecții scurte scrise",
+      "de profesori adevărați."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UČIT SE",
+     [
+      {
+       "t": "V KLIDU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátké lekce od",
+      "skutečných učitelů."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TANULJ",
+     [
+      {
+       "t": "NYUGODTAN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΘΑΙΝΕ",
+     [
+      {
+       "t": "ΜΕ ΗΡΕΜΙΑ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "σύντομα μαθήματα",
+      "από αληθινούς καθηγητές."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "U MIRU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "CON CALMA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "CON CALMA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "clases cortas escritas",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UCZYĆ SIĘ",
+     [
+      {
+       "t": "W SPOKOJU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UČIŤ SA",
+     [
+      {
+       "t": "V POKOJI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátke lekcie od",
+      "skutočných učiteľov."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "U MIRU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄRA SIG",
+     [
+      {
+       "t": "I LUGN OCH RO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "BEZ STRESA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "īsas nodarbības, ko raksta",
+      "īsti skolotāji."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "УЧИ",
+     [
+      {
+       "t": "СПОКОЙНО",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "RAUHASSA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MOKYKIS",
+     [
+      {
+       "t": "RAMIAI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "trumpos pamokos, kurias",
+      "rašo tikri mokytojai."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "MIEUX",
+     [
+      {
+       "t": "DORMIR",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hq2zp_YrkcI",
+     "titre": "7 astuces pour mieux dormir",
+     "chaine": "Emilio",
+     "vues": "129 k vues",
+     "date": "il y a 5 ans",
+     "duree": "6:15",
+     "avatar": "https://yt3.ggpht.com/NKv2f_MdR9cZPEeTwmr9M7kCB-w6SN4Zq9ENKN0yPk-AisjMvMkuhBG2kr7ZQ3Vng5Oil3A-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SLEEP",
+     [
+      {
+       "t": "BETTER",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t0kACis_dJE",
+     "titre": "6 tips for better sleep | Sleeping with Science, a TED series",
+     "chaine": "TED",
+     "vues": "2.9M views",
+     "date": "6 years ago",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "BESSER",
+     [
+      {
+       "t": "SCHLAFEN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ofTDSvd9G78",
+     "titre": "Mit diesen 10 Tipps haben Sie endlich einen besseren Schlaf!",
+     "chaine": "Dr. med. Ulrich Bauhofer | ganzheitlich gesund",
+     "vues": "232.237 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "11:02",
+     "avatar": "https://yt3.ggpht.com/GV0w5o8ryfzzzH0gjsVx_21PJBQMQpCuhw27Wmp3xOZrN51MQ6I_9nSoj4FqAy95ajdcId2TLX8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "DORMIRE",
+     [
+      {
+       "t": "MEGLIO",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3qFPKaddRNM",
+     "titre": "I 5 consigli per avere un sonno profondo | Filippo Ongaro",
+     "chaine": "Dr. Filippo Ongaro",
+     "vues": "125K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "6:38",
+     "avatar": "https://yt3.ggpht.com/h6rUuIJy2Gq35UIFROwcxOtvJOCfAz8aCu2NCOgBpXes4U8lY1NHWYQGshWQtMBFisMSNKkP=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DORMIR",
+     [
+      {
+       "t": "MELHOR",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xSYkc9J8UjU",
+     "titre": "Como dormir melhor... de acordo com a ciência",
+     "chaine": "Ciência Todo Dia",
+     "vues": "2,3 mi visualizações",
+     "date": "há 2 anos",
+     "duree": "12:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DAHA İYİ",
+     [
+      {
+       "t": "UYU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3fNkaQBszYE",
+     "titre": "Neden Uyuyamıyoruz? Daha İyi Uyku İçin 6 Bilimsel Yöntem!",
+     "chaine": "Barış Özcan",
+     "vues": "1 Mn görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "11:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdtLLPQnErbtjn6tO4tKFLvOEE-jYjYRbhNvzrcFJZh8xd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ DORMI",
+     [
+      {
+       "t": "MAI BINE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9Oc2DXAebuQ",
+     "titre": "Reguli de bază pentru SOMN DE CALITATE",
+     "chaine": "Doctor Mihail",
+     "vues": "139 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/qr39hN1rt730-nEAreSHLVEFa6HBlysRhG8wrat7cjVqURRfYnnI3A0gSTy02jkRbIIIyjSPN5Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SPÁT",
+     [
+      {
+       "t": "LÉPE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Lpe2JZ8Ey1I",
+     "titre": "10 věcí, které ti každý den ničí spánek",
+     "chaine": "Miloslav Šindelář",
+     "vues": "3,9 tis. zhlédnutí",
+     "date": "před 4 měsíci",
+     "duree": "26:25",
+     "avatar": "https://yt3.ggpht.com/5yA70VyHEiQGLiq3gOJ-8RgGkQfjhWZmOA64nqKjRnp8Q1qwe3L8LuxV1-BP0pluSZYMazyb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ALUDJ",
+     [
+      {
+       "t": "JOBBAN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6SxgUrIAXqE",
+     "titre": "😴 10 TIPP és ötlet a jobb és mélyebb alváshoz",
+     "chaine": "Open I - Magyar",
+     "vues": "2,4 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "7:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_le9LKnMo2cHy06DTUTkok0blb9zW0ft-bPCmzFo1Sh-w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΟΙΜΗΣΟΥ",
+     [
+      {
+       "t": "ΚΑΛΥΤΕΡΑ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lKAjLYmJSyM",
+     "titre": "😴 Πως Να Κοιμάστε Σαν ΠΟΥΛΑΚΙ;  ΑΥΤΑ 👉 Βλάπτουν & Ωφελούν Τον Ύπνο | Ακαδημία Υγείας",
+     "chaine": "Ακαδημία Υγείας",
+     "vues": "55 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "10:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kLa01dkQUqdwIwDUZTrfdzEFs84eNlJ1XR722DabTybcI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SPAVATI",
+     [
+      {
+       "t": "BOLJE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YJZbbTXp7tg",
+     "titre": "Kako bolje spavati i probuditi se odmoran?! Melatonin i njegova uloga za bolji san #NigiVlogs",
+     "chaine": "NigiVlogs",
+     "vues": "3 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "10:39",
+     "avatar": "https://yt3.ggpht.com/jnpYWm8jxp-OYLZRsnq4wxAWRw3xOupx4_KH7qYrNc8My-MesPZTEqBEc5bQ3GbfMc4UxlOC=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DORMIR",
+     [
+      {
+       "t": "MEJOR",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "c4gE5gBEleE",
+     "titre": "Tips Para Mejorar tu Sueño Basados en Evidencia",
+     "chaine": "DR LA ROSA",
+     "vues": "354 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "14:01",
+     "avatar": "https://yt3.ggpht.com/4XzGgPmez1JUP6EhJPtAYim9gQ6UdFEnbTmV0OOXdEDqi0IERRz1MDyefq9A-CLz7g0NFnrN=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "DORMIR",
+     [
+      {
+       "t": "MEJOR",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rNo7q99Faio",
+     "titre": "¡LA RUTINA PERFECTA para DORMIR BIEN!",
+     "chaine": "Dr. Carlos Jaramillo",
+     "vues": "575 k vistas",
+     "date": "hace 2 años",
+     "duree": "20:39",
+     "avatar": "https://yt3.ggpht.com/zBbVPuW13dwwpD2rbnoCTchvXKMyhs1kk5hL8zi9FZTWYW3oKdbNTWWAIbpu6xsBCDNhuCZYXg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SPAĆ",
+     [
+      {
+       "t": "LEPIEJ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "M-2hsNp9PPU",
+     "titre": "Jak spać, żeby się wyspać? – 5 skutecznych wskazówek",
+     "chaine": "Pankracy",
+     "vues": "19 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "10:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l0CNe8ojTJN-WyItzzCHw3MXhBGgebTjbczKTLJt_2eg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SPAŤ",
+     [
+      {
+       "t": "LEPŠIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aDcffCQgMzU",
+     "titre": "5 trikov pre lepší spánok",
+     "chaine": "Martin Prodaj",
+     "vues": "1,8 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "10:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldtq93adKoETncy1Hm4_c_94tXlkfHwbsqoOdd-U1wiJmc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SPAVATI",
+     [
+      {
+       "t": "BOLJE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Dtu6mJdKWMo",
+     "titre": "Koji je najbolji, a koji najgori položaj za spavanje? Savjeti i preporuke",
+     "chaine": "Dostupna fizioterapija",
+     "vues": "20 tis. pregleda",
+     "date": "prije 5 mjeseci",
+     "duree": "8:33",
+     "avatar": "https://yt3.ggpht.com/o3L513OQ6ykDS_FB8VWtc8LruGSGN9yMjou4Yg4JIGV8EK5mhchoDi1MCT7WwQSz9g66IvbY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SOVA",
+     [
+      {
+       "t": "BÄTTRE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FniCfTI6wk4",
+     "titre": "Sömnproblem? Det här kan hjälpa dig att sova bättre!",
+     "chaine": "Mindler Sverige",
+     "vues": "119 visningar",
+     "date": "för 11 månader sedan",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/kbuEu4jgZ0vGS_SFCVojHdk_nOJqtOXG6x3tMhnPm-wyQ_7i8Zca4WQqyCyQiLbFGl0Hv4HH=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "GULĒT",
+     [
+      {
+       "t": "LABĀK",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fnsLxEqKbtI",
+     "titre": "Jautā ārstam - miega speciālistam",
+     "chaine": "Lotos Pharma",
+     "vues": "706 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nJsN31UkP-eoZPLwP4yUM4YV6qFUvukEoWB3ZHjK8QMl0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СПИ",
+     [
+      {
+       "t": "ПО-ДОБРЕ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ozemz4BSdiQ",
+     "titre": "Как да спим по-добре и да вдигнем продуктивността си? | Изпробвам ново смарт устройство за сън",
+     "chaine": "Alex Kovatchev IDEA",
+     "vues": "9,3 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "10:28",
+     "avatar": "https://yt3.ggpht.com/xH66HEk9__2nHwhevWX0R_Ri0PaEj7Ngu3_iGYOi6FSkfthNvn4blgTNH1pc2cckqVQBQhhZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "NUKU",
+     [
+      {
+       "t": "PAREMMIN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZHJ4MpEzxAo",
+     "titre": "Miten nukkua paremmin: uniergonomia ja muotoutuva tyyny",
+     "chaine": "Aaro Huttunen",
+     "vues": "7 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "23:44",
+     "avatar": "https://yt3.ggpht.com/4kG5isKrYVW7TYFKVB7RXkTwooxt00B3AuYI1whai4rkUxUpr-QtRY-Ax16uh401fD2EWETM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MIEGOK",
+     [
+      {
+       "t": "GERIAU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RexuphoS4qo",
+     "titre": "Kaip saulė padeda geriau išsimiegoti? PATARIMAS | Dr. Šaulytė",
+     "chaine": "Jurgita Saulyte",
+     "vues": "98 peržiūros",
+     "date": "prieš 5 metus",
+     "duree": "1:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3tOjgeGp3Ivj38C5XggsKZ5VGhItHYd8wBiwvyckMHxUE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "CALMER",
+     [
+      {
+       "t": "UNE CRISE D'ANGOISSE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ouWW-C6niOc",
+     "titre": "COMMENT FAIRE PASSER UNE CRISE D'ANGOISSE",
+     "chaine": "Dans Ton Corps",
+     "vues": "206 k vues",
+     "date": "il y a 7 ans",
+     "duree": "10:43",
+     "avatar": "https://yt3.ggpht.com/F0_TFlKO0GIhjG0wa5XmVZVlw4iZwHJfDT-30uepJQQcx6nk4QdYka-fUsFCYIKBwf-FV1e9zAw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "STOP",
+     [
+      {
+       "t": "A PANIC ATTACK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2CQpyA485wc",
+     "titre": "Having a Panic Attack? The Anti-Struggle Technique -A Guided Walkthrough to Stop a Panic Attack",
+     "chaine": "Therapy in a Nutshell",
+     "vues": "1.1M views",
+     "date": "3 years ago",
+     "duree": "8:16",
+     "avatar": "https://yt3.ggpht.com/AoSSzU4FYJnd23xQSz7UCnkh_px-lHVv2PdX-yRLXWnhf4XoZkXDLjWkj6wMzcM__C3uhzTHed8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "PANIKATTACKEN",
+     [
+      {
+       "t": "STOPPEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XG_Xx9FigCQ",
+     "titre": "Angst und Panik? DAS hilft dir SOFORT!",
+     "chaine": "Peter Beer",
+     "vues": "124.821 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "8:34",
+     "avatar": "https://yt3.ggpht.com/E83aNObX-bYOWtf7oh3vH-hqvmWHbxVgRdm5kc_-x5C1fHnXR4Zs2BZkLzHryKGy7sXOqADcDw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FERMARE",
+     [
+      {
+       "t": "UN ATTACCO DI PANICO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qABSHGYMnPI",
+     "titre": "Attacchi di panico, ecco che cosa fare",
+     "chaine": "Santagostino",
+     "vues": "122K visualizzazioni",
+     "date": "10 anni fa",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n7OF2ilU4_vFsnosIBxt_7Ju9wVgO74Xs_PYiY_4Trm2w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CONTROLAR",
+     [
+      {
+       "t": "UMA CRISE DE ANSIEDADE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8YG8HABY25w",
+     "titre": "Como controlar uma crise de ansiedade",
+     "chaine": "Drauzio Varella",
+     "vues": "2,7 mi visualizações",
+     "date": "há 5 anos",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/eKO6HupEds-Nnin2SJBUqojJww8qz6k76qWrKVZGJ3wYxBvRmtmjtfhd8UfFTyoYFgL99xr8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PANİK ATAĞI",
+     [
+      {
+       "t": "DURDUR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DF5S1ZaLF6g",
+     "titre": "ANKSİYETE KRİZİ - PANİK ATAK ANINDA NELER YAPABİLİRİZ?",
+     "chaine": "Psikolog - Aile Danışmanı Ayhan ALTAŞ",
+     "vues": "77 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "9:41",
+     "avatar": "https://yt3.ggpht.com/HC_EcDXmY8ha0bQVPMEToIJpbI10WQVkH9p55k_VBfDPz-zc8sLrFgQEMPZLj_rwvSkitvfY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ OPREȘTI",
+     [
+      {
+       "t": "UN ATAC DE PANICĂ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VnGdI01ICbI",
+     "titre": "Atacurile de panica se pot vindeca [Afla cauze si remedii!]",
+     "chaine": "Doctor Cezar",
+     "vues": "179 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "9:10",
+     "avatar": "https://yt3.ggpht.com/dQMuqlmGqUqxtHwPPOZe0GheYUAn_1uSPD7qjIhzMUQGKkgNW24RnafUY4UR9GzaCwvR8QlkcFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZVLÁDNOUT",
+     [
+      {
+       "t": "PANICKOU ATAKU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hc_9c0reRT0",
+     "titre": "PRVNÍ POMOC 🚑 | 9 kroků ke zvládnutí panické ataky (panický záchvat)",
+     "chaine": "Tereza Čechová",
+     "vues": "5,3 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "10:05",
+     "avatar": "https://yt3.ggpht.com/2wRc_3N-IoNAiIyY3HgYIDaKImarMLDKV0AIv4BiU6AHSyIkuqjEO2RSiEZWaX1SnVIWrddN=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ÁLLÍTSD MEG",
+     [
+      {
+       "t": "A PÁNIKROHAMOT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bX0Ye0lQft4",
+     "titre": "Pánikroham enyhítő praktikák",
+     "chaine": "Pánik Nélkül",
+     "vues": "15 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "14:08",
+     "avatar": "https://yt3.ggpht.com/EUBuejfrXplxHoL8GOZUL0uxPemVma8sc0wLqasPoOe2MNVkyrB3TWFYVrrur43kENWA67VTvw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΣΤΑΜΑΤΑ",
+     [
+      {
+       "t": "ΜΙΑ ΚΡΙΣΗ ΠΑΝΙΚΟΥ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mCUlY-vq_6s",
+     "titre": "Κρίση Πανικού | Αντιμετώπιση, Συμβουλές & Τι να Αποφεύγεις - Θεμιστοκλής Τσίτσος | Φαρμακοποιός",
+     "chaine": "Themistoklis Tsitsos",
+     "vues": "57 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "10:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koJP072nrVXSr8UgttYUJ92sm-Bhh7lrph-gmue0bXUDw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SAVLADATI",
+     [
+      {
+       "t": "NAPAD PANIKE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W2GzeSGYghc",
+     "titre": "Tehnike prevazilaženja panike i anksioznosti",
+     "chaine": "Zarko Petrovic",
+     "vues": "43 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "3:43",
+     "avatar": "https://yt3.ggpht.com/6uldUm-hFg7Q2K53X1nAMSnX4mKt9TzzFbbjG5E9e2sGDP1vAjY1N677-0PzVHZFLSfCa9jofw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "FRENAR",
+     [
+      {
+       "t": "UN ATAQUE DE ANSIEDAD",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1dzZ32UB_yk",
+     "titre": "Cómo CALMAR un ATAQUE DE ANSIEDAD",
+     "chaine": "HERMANOS LACASA",
+     "vues": "453 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "16:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nTE1L4U_Q4EjCc_wogR516cub2OUXOa5fwZ2lkVO7Z8FU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CONTROLAR",
+     [
+      {
+       "t": "UN ATAQUE DE PÁNICO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4CjNB2zmYVY",
+     "titre": "¿Qué hacer durante un ataque de pánico o crisis de ansiedad? 🆘",
+     "chaine": "Desansiedad",
+     "vues": "629 k vistas",
+     "date": "hace 11 años",
+     "duree": "6:23",
+     "avatar": "https://yt3.ggpht.com/bosH-soL-woj-dX-AdLHWuSGh5QVrVAqZahgcoFfinOq9BtHJ4E7ozRnMMEL0fwYzPJ6LC_epcA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OPANOWAĆ",
+     [
+      {
+       "t": "ATAK PANIKI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FiJXsHNZMPY",
+     "titre": "Atak paniki. Czym jest? Jak sobie z nim poradzić?",
+     "chaine": "Hey Doc",
+     "vues": "25 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "3:08",
+     "avatar": "https://yt3.ggpht.com/oEJM4eheuck2XwKYJdywCq38kKnEaCiu_SEeKDfQtywaWbrM528F73a8eJdZGeB-T8Xp2FVI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZVLÁDNUŤ",
+     [
+      {
+       "t": "ÚZKOSŤ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XJJZHQzLm-I",
+     "titre": "ÚZKOSŤ: Ako vzniká a ako ju prekonať (3 AKČNÉ KROKY)",
+     "chaine": "Zaspávanie s Martinom Lajpríkom",
+     "vues": "213 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "9:45",
+     "avatar": "https://yt3.ggpht.com/4pO0oY-X-kj1x5b9ItCtcthKgw-GB2sr3GIKKuB1b_FX_bKU6pjULr8bh5GvpCvcaUoX3itPlao=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SMIRITI",
+     [
+      {
+       "t": "NAPADAJ PANIKE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z1qaHPsWQTo",
+     "titre": "Priče iz psihoterapijske ordinacije Panični napadaj",
+     "chaine": "Iva Stasiow dr.med., mag.univ.psihoterapije",
+     "vues": "29 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "19:35",
+     "avatar": "https://yt3.ggpht.com/xnvSQ-trkwi-zP9UhcS6PIGPxCRX-HQtsYxvgy8cjtATq2O43POwW5WuNxic6m54FSudWZvf=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "HANTERA",
+     [
+      {
+       "t": "EN PANIKATTACK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ALQlzgzcnvQ",
+     "titre": "Strategier att hantera en panikångestattack",
+     "chaine": "Erika Landin",
+     "vues": "5 tn visningar",
+     "date": "för 5 år sedan",
+     "duree": "7:40",
+     "avatar": "https://yt3.ggpht.com/04UUS9t9jh4S87n7TXZv_Trya3da_W5B5x40F64SEgq0VeR9YcCYxZk64ZIynEuV5ApNcEreFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "APTURĒT",
+     [
+      {
+       "t": "PANIKAS LĒKMI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CugPlA-chNY",
+     "titre": "KĀ RĪKOTIES PANIKAS LĒKMES LAIKĀ",
+     "chaine": "infitsu",
+     "vues": "118 skatījumu",
+     "date": "pirms 2 gadiem",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/8erOnxRe2dylDK3X3Oe4LniC4s9_0Y2iejl4N5Mm0clLN0VlX4Egd1Wh1WQ-RPpYtzJimrxd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СПРИ",
+     [
+      {
+       "t": "ПАНИЧЕСКАТА АТАКА",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_ROfU5g44Ys",
+     "titre": "Бърза техника за справяне с паник атака",
+     "chaine": "Feelgood.bg",
+     "vues": "26 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "6:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mjswAjk6WpTBPQSR5-eX2Nc8B62dXkZJJrXslCvup4lfI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PYSÄYTÄ",
+     [
+      {
+       "t": "PANIIKKIKOHTAUS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KtM-pKxBbiA",
+     "titre": "Paniikkihäiriö ja paniikkikohtaukset - Mikä auttaa paniikkikohtaukseen",
+     "chaine": "Clearmind",
+     "vues": "6 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kgPLiMGnWQVUaGU-FGn71QxGJGjebqmd5Ldx1gKE5ZyA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUSTABDYK",
+     [
+      {
+       "t": "PANIKOS PRIEPUOLĮ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eiqJqeevuys",
+     "titre": "Kaip atpažinti panikos priepuolį ir kaip sau padėti? #gydytojulupomis",
+     "chaine": "Kauno klinikos",
+     "vues": "5 tūkst. peržiūrų",
+     "date": "prieš 7 metus",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/1a3H_mPdwmQj2M6kTcTpa2L__PppRXwpf1jWjX_bq37q0oZ26MnQayHkDIZ63jSwhnvtjB7smFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  }
+ ]
+}

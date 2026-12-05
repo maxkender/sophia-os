@@ -9840,6 +9840,33 @@
    },
    "notes": "full test BLEO, cta A",
    "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-mots-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#motsintraduisibles #languesetrangeres #culturegenerale",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "levxpiano",
+    "original": true,
+    "id": "7636068211729599264",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7691007701127564576_1",
+    "2": "7699939278847085857_4",
+    "3": "7699523873712164128_4",
+    "4": "7703982934369324320_2",
+    "5": "7707332670765813025_5",
+    "6": "7707332670765813025_3"
+   },
+   "notes": "declinaison G1 de original-103, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "83b54241-1fe7-4cfa-8cc1-3c0e92e03d43"
   }
  ]
 }

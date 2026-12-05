@@ -1,0 +1,710 @@
+{
+ "id": "pt-046",
+ "source": null,
+ "titre": {
+  "en": "weekly rituals so you always have something interesting to say",
+  "fr": "des rituels de la semaine pour toujours avoir quelque chose d'intéressant à dire",
+  "es": "rituales semanales para tener siempre algo interesante que decir",
+  "es-419": "rituales de la semana para tener siempre algo interesante que decir",
+  "it": "rituali settimanali per avere sempre qualcosa di interessante da dire",
+  "tr": "her zaman söyleyecek ilginç bir şeyin olsun diye haftalık ritüeller",
+  "pt-BR": "rituais da semana pra sempre ter algo interessante pra dizer",
+  "sl": "tedenski rituali, da imaš vedno kaj zanimivega povedati",
+  "de": "wochenrituale, damit du immer etwas spannendes zu erzählen hast",
+  "sk": "týždenné rituály, aby si mala vždy čo zaujímavé povedať",
+  "sv": "veckoritualer så att du alltid har något intressant att säga",
+  "hu": "heti rituálék, hogy mindig legyen valami érdekes mondanivalód",
+  "sr": "nedeljni rituali da uvek imaš nešto zanimljivo da kažeš"
+ },
+ "legendes": {
+  "en": "one small ritual a day, and something interesting to say all week. save it <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
+  "fr": "un petit rituel par jour, et quelque chose d'intéressant à dire toute la semaine. enregistre <3 #girlblogger #developpementpersonnel #apprendre #studytok #thatgirl",
+  "es": "un pequeño ritual al día, y algo interesante que decir toda la semana. guárdalo <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "es-419": "un pequeño ritual al día, y algo interesante que decir toda la semana. guárdalo <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "it": "un piccolo rituale al giorno, e qualcosa di interessante da dire tutta la settimana. salvalo <3 #girlblogger #crescitapersonale #imparare #studytok #thatgirl",
+  "tr": "günde küçük bir ritüel, ve bütün hafta söyleyecek ilginç bir şey. kaydet <3 #girlblogger #kişiselgelişim #öğrenmek #studytok #thatgirl",
+  "pt-BR": "um pequeno ritual por dia, e algo interessante pra dizer a semana toda. salva <3 #girlblogger #autodesenvolvimento #aprender #studytok #thatgirl",
+  "sl": "en majhen ritual na dan, in ves teden imaš kaj zanimivega povedati. shrani <3 #girlblogger #osebnirazvoj #učenje #studytok #thatgirl",
+  "de": "ein kleines ritual pro tag, und die ganze woche etwas spannendes zu erzählen. speicher es <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
+  "sk": "jeden malý rituál denne, a celý týždeň máš čo zaujímavé povedať. ulož si to <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
+  "sv": "en liten ritual om dagen, och något intressant att säga hela veckan. spara <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
+  "hu": "napi egy apró rituálé, és egész héten van valami érdekes mondanivalód. mentsd el <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl",
+  "sr": "jedan mali ritual dnevno, i cele nedelje imaš nešto zanimljivo da kažeš. sačuvaj <3 #girlblogger #licnirazvoj #ucenje #studytok #thatgirl"
+ },
+ "musique": {
+  "titre": "bleu de nuit",
+  "url": "https://www.tiktok.com/music/bleu-de-nuit-7617883902271457297"
+ },
+ "notes": "Déclinaison G2 (BLEO, 04/12) de pt-026 « things to put in your week so you always have something new to talk about » (G1 gagnante : es-419 3,9 k r 8,76) : même promesse, autres mots, un jour par élément. Faits : le pont de Brooklyn, ouvert en 1883, était le plus long pont suspendu du monde (vrai) ; Big Ben est le nom de la cloche, pas de la tour (vrai) ; la Lune tire les océans, d'où deux marées hautes par jour sur la plupart des côtes (vrai) ; les remparts médiévaux d'Ávila font environ 2,5 km (vrai). Slide Sophia selon l'angle de placement du label (« know more things », phrase « I read 10 minutes a day on the Sophia app… ») : cta angle. Photos neuves.",
+ "banque": {
+  "images/banque/couv-arbre-automne-couchant.jpg": "0678ee5b-00fc-480a-8be9-be532e6f9e4b",
+  "images/banque/couv-feuilles-baskets.jpg": "23c4ea2d-e63e-4203-9019-48f85bbf0f97",
+  "images/banque/pont-pierre-nuit.jpg": "956ef62d-b0b0-4540-a9db-64cd7b4a16f0",
+  "images/banque/pont-brooklyn-passerelle.jpg": "b8aed3d2-4f01-48ba-bcb7-9889ca5c6ecb",
+  "images/banque/parlement-londres-tamise.jpg": "8461d59c-6e92-461c-8a53-7be76fe5adbf",
+  "images/banque/big-ben-crepuscule.jpg": "18b67c2d-f592-45a2-9d89-1c96a414ba56",
+  "images/banque/echiquier-paravent-laque.jpg": "379b1e4d-8fea-4806-ad33-4b6da77c48d0",
+  "images/banque/mer-couchant-vagues.jpg": "07546478-1c31-4b9d-b528-b0ec707881ee",
+  "images/banque/mer-vague-bleue.jpg": "00909276-6d0f-40f9-85d6-ac2ce83250f3",
+  "images/banque/avila-remparts-cathedrale.jpg": "6f535a4e-1b5e-49af-b419-56fc552e19a1",
+  "images/banque/rue-eglise-gothique-sombre.jpg": "810a60a9-bdf6-4aba-9df7-637f6d017ff3"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-arbre-automne-couchant.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-feuilles-baskets.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 530
+   },
+   "en": {
+    "titre": "weekly rituals\nso you always have\nsomething\ninteresting to say"
+   },
+   "fr": {
+    "titre": "des rituels de la\nsemaine pour\ntoujours avoir\nquelque chose\nd'intéressant à dire"
+   },
+   "es": {
+    "titre": "rituales semanales\npara tener siempre\nalgo interesante\nque decir"
+   },
+   "es-419": {
+    "titre": "rituales de la\nsemana para tener\nsiempre algo\ninteresante\nque decir"
+   },
+   "it": {
+    "titre": "rituali settimanali\nper avere sempre\nqualcosa di\ninteressante da dire"
+   },
+   "tr": {
+    "titre": "her zaman\nsöyleyecek ilginç\nbir şeyin olsun\ndiye haftalık\nritüeller"
+   },
+   "pt-BR": {
+    "titre": "rituais da semana\npra sempre ter algo\ninteressante\npra dizer"
+   },
+   "sl": {
+    "titre": "tedenski rituali,\nda imaš vedno\nkaj zanimivega\npovedati"
+   },
+   "de": {
+    "titre": "wochenrituale,\ndamit du immer\netwas spannendes\nzu erzählen hast"
+   },
+   "sk": {
+    "titre": "týždenné rituály,\naby si mala vždy\nčo zaujímavé\npovedať"
+   },
+   "sv": {
+    "titre": "veckoritualer så\natt du alltid har\nnågot intressant\natt säga"
+   },
+   "hu": {
+    "titre": "heti rituálék, hogy\nmindig legyen\nvalami érdekes\nmondanivalód"
+   },
+   "sr": {
+    "titre": "nedeljni rituali da\nuvek imaš nešto\nzanimljivo\nda kažeš"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/pont-pierre-nuit.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/pont-brooklyn-passerelle.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. monday: one bridge",
+    "paragraphes": [
+     "Read the story of one famous bridge. when the brooklyn bridge opened in 1883, it was the longest suspension bridge in the world.",
+     "Every time you cross a bridge after that, you'll look at the cables"
+    ]
+   },
+   "fr": {
+    "titre": "1. lundi : un pont",
+    "paragraphes": [
+     "Lis l'histoire d'un pont célèbre. à son ouverture en 1883, le pont de brooklyn était le plus long pont suspendu du monde.",
+     "Chaque fois que tu traverses un pont après ça, tu regardes les câbles"
+    ]
+   },
+   "es": {
+    "titre": "1. lunes: un puente",
+    "paragraphes": [
+     "Lee la historia de un puente famoso. cuando el puente de brooklyn se inauguró en 1883, era el puente colgante más largo del mundo.",
+     "Cada vez que cruces un puente después, mirarás los cables"
+    ]
+   },
+   "es-419": {
+    "titre": "1. lunes: un puente",
+    "paragraphes": [
+     "Lee la historia de un puente famoso. cuando el puente de brooklyn se inauguró en 1883, era el puente colgante más largo del mundo.",
+     "Cada vez que cruces un puente después, vas a mirar los cables"
+    ]
+   },
+   "it": {
+    "titre": "1. lunedì: un ponte",
+    "paragraphes": [
+     "Leggi la storia di un ponte famoso. quando il ponte di brooklyn aprì nel 1883, era il ponte sospeso più lungo del mondo.",
+     "Ogni volta che attraversi un ponte, guarderai i cavi"
+    ]
+   },
+   "tr": {
+    "titre": "1. pazartesi: bir köprü",
+    "paragraphes": [
+     "Ünlü bir köprünün hikâyesini oku. brooklyn köprüsü 1883'te açıldığında dünyanın en uzun asma köprüsüydü.",
+     "Bundan sonra her köprüden geçerken kablolara bakacaksın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. segunda: uma ponte",
+    "paragraphes": [
+     "Leia a história de uma ponte famosa. quando a ponte do brooklyn abriu em 1883, era a ponte pênsil mais longa do mundo.",
+     "Toda vez que atravessar uma ponte depois disso, você vai olhar os cabos"
+    ]
+   },
+   "sl": {
+    "titre": "1. ponedeljek: en most",
+    "paragraphes": [
+     "Preberi zgodbo slavnega mostu. ko so leta 1883 odprli brooklynski most, je bil najdaljši viseči most na svetu.",
+     "Vsakič, ko boš potem prečkala most, boš pogledala jeklenice"
+    ]
+   },
+   "de": {
+    "titre": "1. montag: eine brücke",
+    "paragraphes": [
+     "Lies die geschichte einer berühmten brücke. als die brooklyn bridge 1883 eröffnet wurde, war sie die längste hängebrücke der welt.",
+     "Bei jeder brücke danach schaust du auf die seile"
+    ]
+   },
+   "sk": {
+    "titre": "1. pondelok: jeden most",
+    "paragraphes": [
+     "Prečítaj si príbeh slávneho mosta. keď v roku 1883 otvorili brooklynský most, bol to najdlhší visutý most na svete.",
+     "Odteraz sa pri každom moste pozrieš na laná"
+    ]
+   },
+   "sv": {
+    "titre": "1. måndag: en bro",
+    "paragraphes": [
+     "Läs historien om en berömd bro. när brooklyn bridge öppnade 1883 var den världens längsta hängbro.",
+     "Varje gång du går över en bro efter det kommer du titta på kablarna"
+    ]
+   },
+   "hu": {
+    "titre": "1. hétfő: egy híd",
+    "paragraphes": [
+     "Olvasd el egy híres híd történetét. amikor 1883-ban megnyílt, a brooklyn híd volt a világ leghosszabb függőhídja.",
+     "Ezután minden hídon átkelve a kábeleket fogod nézni"
+    ]
+   },
+   "sr": {
+    "titre": "1. ponedeljak: jedan most",
+    "paragraphes": [
+     "Pročitaj priču o jednom slavnom mostu. kad je otvoren 1883, bruklinski most je bio najduži viseći most na svetu.",
+     "Svaki put kad posle pređeš most, gledaćeš u sajle"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/parlement-londres-tamise.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/big-ben-crepuscule.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. tuesday: one landmark",
+    "paragraphes": [
+     "Look up one famous landmark. big ben isn't the tower at all: it's the name of the great bell inside.",
+     "The kind of fact people repeat the same evening"
+    ]
+   },
+   "fr": {
+    "titre": "2. mardi : un monument",
+    "paragraphes": [
+     "Renseigne-toi sur un monument célèbre. big ben, ce n'est pas la tour : c'est le nom de la grande cloche à l'intérieur.",
+     "Le genre d'anecdote qu'on répète le soir même"
+    ]
+   },
+   "es": {
+    "titre": "2. martes: un monumento",
+    "paragraphes": [
+     "Busca un monumento famoso. el big ben no es la torre: es el nombre de la gran campana de dentro.",
+     "El tipo de dato que la gente repite esa misma noche"
+    ]
+   },
+   "es-419": {
+    "titre": "2. martes: un monumento",
+    "paragraphes": [
+     "Investiga un monumento famoso. el big ben no es la torre: es el nombre de la gran campana que está adentro.",
+     "El tipo de dato que la gente repite esa misma noche"
+    ]
+   },
+   "it": {
+    "titre": "2. martedì: un monumento",
+    "paragraphes": [
+     "Cerca un monumento famoso. il big ben non è la torre: è il nome della grande campana all'interno.",
+     "Il tipo di curiosità che si ripete la sera stessa"
+    ]
+   },
+   "tr": {
+    "titre": "2. salı: bir simge yapı",
+    "paragraphes": [
+     "Ünlü bir yapıyı araştır. big ben aslında kule değil: içindeki büyük çanın adı.",
+     "İnsanların aynı akşam tekrarladığı türden bir bilgi"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. terça: um monumento",
+    "paragraphes": [
+     "Pesquise um monumento famoso. o big ben não é a torre: é o nome do grande sino lá dentro.",
+     "O tipo de curiosidade que as pessoas repetem na mesma noite"
+    ]
+   },
+   "sl": {
+    "titre": "2. torek: ena znamenitost",
+    "paragraphes": [
+     "Poišči slavno znamenitost. big ben sploh ni stolp: tako se imenuje veliki zvon v njem.",
+     "Zanimivost, ki jo ljudje ponovijo še isti večer"
+    ]
+   },
+   "de": {
+    "titre": "2. dienstag: ein wahrzeichen",
+    "paragraphes": [
+     "Schau dir ein berühmtes wahrzeichen an. big ben ist gar nicht der turm: so heißt die große glocke darin.",
+     "Die art fun fact, die man noch am selben abend weitererzählt"
+    ]
+   },
+   "sk": {
+    "titre": "2. utorok: jedna pamiatka",
+    "paragraphes": [
+     "Pozri si slávnu pamiatku. big ben vôbec nie je veža: tak sa volá veľký zvon vo vnútri.",
+     "Zaujímavosť, ktorú ľudia zopakujú ešte v ten večer"
+    ]
+   },
+   "sv": {
+    "titre": "2. tisdag: ett landmärke",
+    "paragraphes": [
+     "Läs om ett berömt landmärke. big ben är inte tornet: det är namnet på den stora klockan där inne.",
+     "Den sortens fakta folk upprepar samma kväll"
+    ]
+   },
+   "hu": {
+    "titre": "2. kedd: egy nevezetesség",
+    "paragraphes": [
+     "Nézz utána egy híres nevezetességnek. a big ben valójában nem a torony: a benne lévő nagy harang neve.",
+     "Az a fajta érdekesség, amit még aznap este továbbmondanak"
+    ]
+   },
+   "sr": {
+    "titre": "2. utorak: jedna znamenitost",
+    "paragraphes": [
+     "Istraži jednu poznatu znamenitost. big ben uopšte nije kula: to je ime velikog zvona unutra.",
+     "Zanimljivost koju ljudi ponove još iste večeri"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/echiquier-paravent-laque.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. wednesday: know more things",
+    "paragraphes": [
+     "People love talking to someone who always has a weird fact or a story.",
+     "I read 10 minutes a day on the Sophia app, short courses by real university professors, and I never run out of things to talk about."
+    ]
+   },
+   "fr": {
+    "titre": "3. mercredi : en savoir plus",
+    "paragraphes": [
+     "On adore parler avec quelqu'un qui a toujours une anecdote bizarre ou une histoire.",
+     "Je lis 10 minutes par jour sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, et je ne suis jamais à court de sujets."
+    ]
+   },
+   "es": {
+    "titre": "3. miércoles: saber más cosas",
+    "paragraphes": [
+     "A todos les encanta hablar con alguien que siempre tiene un dato raro o una historia.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin temas de conversación."
+    ]
+   },
+   "es-419": {
+    "titre": "3. miércoles: saber más cosas",
+    "paragraphes": [
+     "A todos les encanta platicar con alguien que siempre tiene un dato raro o una historia.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin de qué hablar."
+    ]
+   },
+   "it": {
+    "titre": "3. mercoledì: sapere più cose",
+    "paragraphes": [
+     "Tutti amano parlare con chi ha sempre una curiosità strana o una storia.",
+     "Leggo 10 minuti al giorno sull'app Sophia, brevi corsi di veri professori universitari, e non resto mai senza argomenti."
+    ]
+   },
+   "tr": {
+    "titre": "3. çarşamba: daha çok şey bil",
+    "paragraphes": [
+     "Herkes her zaman tuhaf bir bilgisi ya da hikâyesi olan biriyle konuşmayı sever.",
+     "Her gün Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, ve konuşacak konum hiç bitmiyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. quarta: saber mais coisas",
+    "paragraphes": [
+     "Todo mundo ama conversar com alguém que sempre tem uma curiosidade estranha ou uma história.",
+     "Eu leio 10 minutos por dia no app Sophia, cursos curtinhos de professores universitários de verdade, e nunca fico sem assunto."
+    ]
+   },
+   "sl": {
+    "titre": "3. sreda: vedi več",
+    "paragraphes": [
+     "Ljudje se radi pogovarjajo z nekom, ki ima vedno kakšno čudno zanimivost ali zgodbo.",
+     "Vsak dan 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, in nikoli mi ne zmanjka tem za pogovor."
+    ]
+   },
+   "de": {
+    "titre": "3. mittwoch: mehr wissen",
+    "paragraphes": [
+     "Alle reden gern mit jemandem, der immer einen seltsamen fakt oder eine geschichte hat.",
+     "Ich lese jeden tag 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, und mir gehen nie die themen aus."
+    ]
+   },
+   "sk": {
+    "titre": "3. streda: vedieť viac",
+    "paragraphes": [
+     "Ľudia sa radi rozprávajú s niekým, kto má vždy nejakú zvláštnu zaujímavosť alebo príbeh.",
+     "Každý deň čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, a nikdy mi nedôjdu témy na rozhovor."
+    ]
+   },
+   "sv": {
+    "titre": "3. onsdag: kunna mer",
+    "paragraphes": [
+     "Alla gillar att prata med någon som alltid har en konstig fakta eller en historia.",
+     "Jag läser 10 minuter om dagen i Sophia-appen, korta kurser av riktiga universitetsprofessorer, och jag får aldrig slut på saker att prata om."
+    ]
+   },
+   "hu": {
+    "titre": "3. szerda: tudj többet",
+    "paragraphes": [
+     "Mindenki szeret olyasvalakivel beszélgetni, akinek mindig van egy furcsa érdekessége vagy története.",
+     "Naponta 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, és sosem fogyok ki a témákból."
+    ]
+   },
+   "sr": {
+    "titre": "3. sreda: znaj više",
+    "paragraphes": [
+     "Ljudi vole da pričaju sa nekim ko uvek ima neku čudnu zanimljivost ili priču.",
+     "Svaki dan čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, i nikad mi ne ponestane tema za razgovor."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/mer-couchant-vagues.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/mer-vague-bleue.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. thursday: the tides",
+    "paragraphes": [
+     "Next time you're by the sea, look up why it moves. the moon pulls on the oceans, which is why most coasts get two high tides a day.",
+     "The beach turns into a little lesson, and you'll never see the waves the same way"
+    ]
+   },
+   "fr": {
+    "titre": "4. jeudi : les marées",
+    "paragraphes": [
+     "La prochaine fois que tu es à la mer, cherche pourquoi elle bouge. la lune attire les océans, d'où deux marées hautes par jour sur la plupart des côtes.",
+     "La plage devient une petite leçon, et tu ne verras plus jamais les vagues pareil"
+    ]
+   },
+   "es": {
+    "titre": "4. jueves: las mareas",
+    "paragraphes": [
+     "La próxima vez que estés en el mar, busca por qué se mueve. la luna atrae los océanos, por eso casi todas las costas tienen dos mareas altas al día.",
+     "La playa se vuelve una pequeña lección, y nunca verás las olas igual"
+    ]
+   },
+   "es-419": {
+    "titre": "4. jueves: las mareas",
+    "paragraphes": [
+     "La próxima vez que estés en el mar, investiga por qué se mueve. la luna jala los océanos, por eso casi todas las costas tienen dos mareas altas al día.",
+     "La playa se vuelve una pequeña lección, y nunca vas a ver las olas igual"
+    ]
+   },
+   "it": {
+    "titre": "4. giovedì: le maree",
+    "paragraphes": [
+     "La prossima volta che sei al mare, cerca perché si muove. la luna attira gli oceani, per questo quasi tutte le coste hanno due alte maree al giorno.",
+     "La spiaggia diventa una piccola lezione, e non guarderai più le onde allo stesso modo"
+    ]
+   },
+   "tr": {
+    "titre": "4. perşembe: gelgitler",
+    "paragraphes": [
+     "Bir dahaki sefere denizdeyken neden hareket ettiğine bak. ay okyanusları çeker, bu yüzden çoğu kıyıda günde iki kez yüksek gelgit olur.",
+     "Plaj küçük bir derse dönüşür, ve dalgalara bir daha aynı gözle bakmazsın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. quinta: as marés",
+    "paragraphes": [
+     "Da próxima vez que estiver na praia, pesquise por que o mar se mexe. a lua puxa os oceanos, por isso a maioria das costas tem duas marés altas por dia.",
+     "A praia vira uma pequena aula, e você nunca mais vai ver as ondas do mesmo jeito"
+    ]
+   },
+   "sl": {
+    "titre": "4. četrtek: plimovanje",
+    "paragraphes": [
+     "Ko boš naslednjič ob morju, poišči, zakaj se premika. luna privlači oceane, zato ima večina obal dve plimi na dan.",
+     "Plaža postane majhna lekcija, in valov ne boš nikoli več gledala enako"
+    ]
+   },
+   "de": {
+    "titre": "4. donnerstag: die gezeiten",
+    "paragraphes": [
+     "Wenn du das nächste mal am meer bist, schau nach, warum es sich bewegt. der mond zieht an den ozeanen, deshalb gibt es an den meisten küsten zweimal am tag flut.",
+     "Der strand wird zur kleinen lektion, und du siehst wellen nie wieder gleich"
+    ]
+   },
+   "sk": {
+    "titre": "4. štvrtok: príliv",
+    "paragraphes": [
+     "Keď budeš nabudúce pri mori, zisti, prečo sa hýbe. mesiac priťahuje oceány, preto má väčšina pobreží dva prílivy denne.",
+     "Pláž sa zmení na malú lekciu, a vlny už nikdy neuvidíš rovnako"
+    ]
+   },
+   "sv": {
+    "titre": "4. torsdag: tidvattnet",
+    "paragraphes": [
+     "Nästa gång du är vid havet, ta reda på varför det rör sig. månen drar i haven, därför har de flesta kuster två högvatten om dagen.",
+     "Stranden blir en liten lektion, och du ser aldrig vågorna på samma sätt igen"
+    ]
+   },
+   "hu": {
+    "titre": "4. csütörtök: az árapály",
+    "paragraphes": [
+     "Ha legközelebb a tengernél vagy, nézz utána, miért mozog. a hold vonzza az óceánokat, ezért a legtöbb partnál naponta kétszer van dagály.",
+     "A strand kis leckévé válik, és soha többé nem látod ugyanúgy a hullámokat"
+    ]
+   },
+   "sr": {
+    "titre": "4. četvrtak: plima",
+    "paragraphes": [
+     "Kad sledeći put budeš na moru, istraži zašto se pomera. mesec privlači okeane, zato većina obala ima dve plime dnevno.",
+     "Plaža postane mala lekcija, i nikad više nećeš isto gledati talase"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/avila-remparts-cathedrale.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/rue-eglise-gothique-sombre.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. friday: one old town",
+    "paragraphes": [
+     "Pick one old town and read about its walls. the medieval walls of ávila in spain still run for about 2.5 km around it.",
+     "You end the week somewhere far away, with a story for the weekend"
+    ]
+   },
+   "fr": {
+    "titre": "5. vendredi : une vieille ville",
+    "paragraphes": [
+     "Choisis une vieille ville et lis l'histoire de ses remparts. ceux d'ávila, en espagne, font encore environ 2,5 km autour de la ville.",
+     "Tu finis la semaine très loin, avec une histoire pour le week-end"
+    ]
+   },
+   "es": {
+    "titre": "5. viernes: un casco antiguo",
+    "paragraphes": [
+     "Elige una ciudad antigua y lee sobre sus murallas. las murallas medievales de ávila siguen rodeándola durante unos 2,5 km.",
+     "Terminas la semana muy lejos, con una historia para el finde"
+    ]
+   },
+   "es-419": {
+    "titre": "5. viernes: una ciudad antigua",
+    "paragraphes": [
+     "Elige una ciudad antigua y lee sobre sus murallas. las murallas medievales de ávila todavía la rodean por unos 2.5 km.",
+     "Terminas la semana muy lejos, con una historia para el fin de semana"
+    ]
+   },
+   "it": {
+    "titre": "5. venerdì: una città antica",
+    "paragraphes": [
+     "Scegli una città antica e leggi delle sue mura. le mura medievali di ávila, in spagna, corrono ancora per circa 2,5 km.",
+     "Chiudi la settimana lontanissima, con una storia per il weekend"
+    ]
+   },
+   "tr": {
+    "titre": "5. cuma: eski bir şehir",
+    "paragraphes": [
+     "Eski bir şehir seç ve surlarını oku. ispanya'daki ávila'nın ortaçağ surları hâlâ yaklaşık 2,5 km boyunca uzanıyor.",
+     "Haftayı çok uzaklarda, hafta sonu için bir hikâyeyle bitirirsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. sexta: uma cidade antiga",
+    "paragraphes": [
+     "Escolha uma cidade antiga e leia sobre as muralhas dela. as muralhas medievais de ávila, na espanha, ainda se estendem por uns 2,5 km.",
+     "Você termina a semana bem longe, com uma história pro fim de semana"
+    ]
+   },
+   "sl": {
+    "titre": "5. petek: eno staro mesto",
+    "paragraphes": [
+     "Izberi staro mesto in preberi o njegovem obzidju. srednjeveško obzidje ávile v španiji še vedno meri okoli 2,5 km.",
+     "Teden končaš daleč stran, z zgodbo za vikend"
+    ]
+   },
+   "de": {
+    "titre": "5. freitag: eine altstadt",
+    "paragraphes": [
+     "Such dir eine altstadt aus und lies über ihre mauern. die mittelalterliche stadtmauer von ávila in spanien ist noch rund 2,5 km lang.",
+     "Du beendest die woche ganz weit weg, mit einer geschichte fürs wochenende"
+    ]
+   },
+   "sk": {
+    "titre": "5. piatok: jedno staré mesto",
+    "paragraphes": [
+     "Vyber si staré mesto a prečítaj si o jeho hradbách. stredoveké hradby ávily v španielsku stále merajú asi 2,5 km.",
+     "Týždeň končíš ďaleko, s príbehom na víkend"
+    ]
+   },
+   "sv": {
+    "titre": "5. fredag: en gammal stad",
+    "paragraphes": [
+     "Välj en gammal stad och läs om dess murar. de medeltida murarna i ávila i spanien sträcker sig fortfarande cirka 2,5 km.",
+     "Du avslutar veckan långt bort, med en historia till helgen"
+    ]
+   },
+   "hu": {
+    "titre": "5. péntek: egy óváros",
+    "paragraphes": [
+     "Válassz egy óvárost, és olvass a falairól. a spanyolországi ávila középkori városfala ma is nagyjából 2,5 km hosszú.",
+     "Messze zárod a hetet, egy történettel a hétvégére"
+    ]
+   },
+   "sr": {
+    "titre": "5. petak: jedan stari grad",
+    "paragraphes": [
+     "Izaberi stari grad i čitaj o njegovim zidinama. srednjovekovne zidine avile u španiji i danas su dugačke oko 2,5 km.",
+     "Nedelju završiš daleko, sa pričom za vikend"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "16eae06f-743a-4391-a314-43901c187ea3"
+}

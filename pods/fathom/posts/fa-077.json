@@ -1,0 +1,109 @@
+{
+ "id": "fa-077",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Cozy Hobbies For Cold Nights"
+ },
+ "legendes": {
+  "en": "3 Cozy Hobbies For Cold Nights #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta C, Sophia en 3e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : learn to knit, bake your own bread, try watercolor. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 COZY HOBBIES",
+       "bronze": true
+      }
+     ],
+     "FOR",
+     [
+      {
+       "t": "COLD NIGHTS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "TO KNIT"
+    ],
+    "video": {
+     "id": "p_R1UDsNOMk",
+     "titre": "How to Knit: Easy for Beginners",
+     "chaine": "RJ Knits",
+     "vues": "15M views",
+     "date": "8 years ago",
+     "duree": "21:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVA5BHLRcC_N2a1_e9sAHeT2wACDKoXF74o70koaZkQU0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BAKE YOUR",
+     "OWN BREAD"
+    ],
+    "video": {
+     "id": "nEEd8RsjujA",
+     "titre": "Homemade Bread for Beginners - Easy",
+     "chaine": "Deep South Texas",
+     "vues": "10M views",
+     "date": "6 years ago",
+     "duree": "18:47",
+     "avatar": "https://yt3.ggpht.com/-IrtBV26V0Z7DmWHztsfxzFTLFQuwvNQhO8Xuknonmf2Uyl8Rl3WhQuj81KGasywSqbiwHkM9Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "NEW EACH NIGHT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TRY",
+     "WATERCOLOR"
+    ],
+    "video": {
+     "id": "XeFaqls1xtk",
+     "titre": "Watercolor for beginners!",
+     "chaine": "Andrea Nelson Art",
+     "vues": "467K views",
+     "date": "2 years ago",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/pkpfgXWy6oyyWdVfta6AvFvqMmSnejWAbu6UjXyW31-ktpOM32cPnbhhUVQGhZ08WBgpUfprUg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

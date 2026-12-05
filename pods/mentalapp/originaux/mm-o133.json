@@ -1,0 +1,575 @@
+{
+ "id": "mm-o133",
+ "titre": "How to romanticize your life",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to romanticize your life, ranked #romanticizeyourlife #mentalmaxxing #tierlist #selfimprovement",
+  "pl": "jak romantyzować swoje życie, ranking #romantyzujżycie #mentalmaxxing #tierlist #rozwojosobisty",
+  "it": "come romanticizzare la tua vita, in classifica #romanticizzalavita #mentalmaxxing #tierlist #crescitapersonale",
+  "es": "cómo romantizar tu vida, en ranking #romantizatuvida #mentalmaxxing #tierlist #superacionpersonal",
+  "fr": "comment romantiser ta vie, classé #romantisetavie #mentalmaxxing #tierlist #developpementpersonnel"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7689862426627525906/1",
+   "boite": [
+    330,
+    300,
+    420,
+    460
+   ]
+  },
+  "haut": {
+   "en": "how to",
+   "pl": "jak",
+   "it": "come",
+   "es": "cómo",
+   "fr": "comment"
+  },
+  "gros": {
+   "en": "romanticize",
+   "pl": "romantyzować",
+   "it": "romanticizzare",
+   "es": "romantizar",
+   "fr": "romantiser"
+  },
+  "bas": {
+   "en": "your life",
+   "pl": "swoje życie",
+   "it": "la tua vita",
+   "es": "tu vida",
+   "fr": "ta vie"
+  },
+  "edition": {
+   "en": "main character edition",
+   "pl": "edycja głównej postaci",
+   "it": "edizione protagonista",
+   "es": "edición protagonista",
+   "fr": "édition perso principal"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7699644186470976786/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7707297266737958151/1",
+     "boite": [
+      450,
+      370,
+      360,
+      350
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my era",
+  "pl": "oceń moją erę",
+  "it": "vota la mia era",
+  "es": "califica mi era",
+  "fr": "note mon ère"
+ },
+ "pied": {
+  "en": "how do you romanticize your life?",
+  "pl": "jak romantyzujesz życie?",
+  "it": "come romanticizzi la vita?",
+  "es": "¿cómo romantizas tu vida?",
+  "fr": "tu romantises ta vie comment ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "main character",
+    "pl": "główna postać",
+    "it": "protagonista",
+    "es": "protagonista",
+    "fr": "perso principal"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café hopping",
+      "pl": "rundka|po kawiarniach",
+      "it": "giro|dei caffè",
+      "es": "ruta de|cafeterías",
+      "fr": "tournée|des cafés"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "a day|in nature",
+      "pl": "dzień|w naturze",
+      "it": "una giornata|nella natura",
+      "es": "un día en|la naturaleza",
+      "fr": "une journée|dans la nature"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|for friends",
+      "pl": "gotowanie|dla znajomych",
+      "it": "cucinare|per gli amici",
+      "es": "cocinar|para amigos",
+      "fr": "cuisiner|pour des potes"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "cinematic",
+    "pl": "filmowo",
+    "it": "cinematico",
+    "es": "de película",
+    "fr": "cinéma"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|in a café",
+      "pl": "czytanie|w kawiarni",
+      "it": "leggere|al bar",
+      "es": "leer en|un café",
+      "fr": "lire|dans un café"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "vinyl",
+      "pl": "winyle",
+      "it": "vinili",
+      "es": "vinilos",
+      "fr": "vinyle"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "film nights",
+      "pl": "wieczory|filmowe",
+      "it": "serate|film",
+      "es": "noches|de pelis",
+      "fr": "soirées|ciné"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "board games",
+      "pl": "planszówki",
+      "it": "giochi da tavolo",
+      "es": "juegos de mesa",
+      "fr": "jeux de société"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "cute",
+    "pl": "uroczo",
+    "it": "carino",
+    "es": "cuqui",
+    "fr": "mignon"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      265,
+      692,
+      112,
+      108
+     ],
+     "t": {
+      "en": "new album",
+      "pl": "nowy album",
+      "it": "album nuovo",
+      "es": "álbum nuevo",
+      "fr": "nouvel album"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "solo drive",
+      "pl": "jazda solo",
+      "it": "guidare da solo",
+      "es": "conducir solo",
+      "fr": "rouler seul"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a long walk",
+      "pl": "długi|spacer",
+      "it": "una lunga|camminata",
+      "es": "un paseo|largo",
+      "fr": "une longue|marche"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      360,
+      185,
+      155
+     ],
+     "t": {
+      "en": "fresh air",
+      "pl": "świeże|powietrze",
+      "it": "aria fresca",
+      "es": "aire fresco",
+      "fr": "air frais"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "pl": "meh",
+    "it": "mah",
+    "es": "meh",
+    "fr": "bof"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "pl": "nowy outfit",
+      "it": "outfit nuovo",
+      "es": "outfit nuevo",
+      "fr": "nouvelle tenue"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "pl": "sprawdzanie|lajków",
+      "it": "controllare|i like",
+      "es": "mirar likes",
+      "fr": "checker|les likes"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "pl": "przekąski",
+      "it": "snack",
+      "es": "picar algo",
+      "fr": "grignoter"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "watching|vlogs",
+      "pl": "oglądanie|vlogów",
+      "it": "guardare|vlog",
+      "es": "ver vlogs",
+      "fr": "regarder|des vlogs"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "NPC behavior",
+    "pl": "tryb NPC",
+    "it": "da NPC",
+    "es": "modo NPC",
+    "fr": "mode PNJ"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      597,
+      861,
+      86,
+      84
+     ],
+     "t": {
+      "en": "comparing|on reels",
+      "pl": "porównywanie się|na reelsach",
+      "it": "confrontarsi|sui reel",
+      "es": "compararte|en reels",
+      "fr": "se comparer|sur les reels"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "pl": "granie|cały dzień",
+      "it": "gaming|tutto il giorno",
+      "es": "gaming|todo el día",
+      "fr": "gaming|toute la journée"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping|till 11",
+      "pl": "spanie|do 11",
+      "it": "dormire|fino alle 11",
+      "es": "dormir|hasta las 11",
+      "fr": "dormir|jusqu’à 11h"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "takeout|again",
+      "pl": "znowu|na wynos",
+      "it": "ancora|delivery",
+      "es": "pedir comida|otra vez",
+      "fr": "encore|à emporter"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "NPC forever",
+   "pl": "wieczny NPC",
+   "it": "NPC a vita",
+   "es": "NPC para siempre",
+   "fr": "PNJ à vie"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "it": "doomscrolling",
+     "es": "scroll infinito",
+     "fr": "scroller sans fin"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "it": "reel a letto",
+     "es": "reels en la cama",
+     "fr": "reels au lit"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     596,
+     860,
+     88,
+     86
+    ],
+    "t": {
+     "en": "endless reels",
+     "pl": "reels bez końca",
+     "it": "reel infiniti",
+     "es": "reels sin fin",
+     "fr": "reels à l’infini"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 05/12 : full test, accroche « how to X », thème romantiser sa vie. Langues en, pl, it, es, fr ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

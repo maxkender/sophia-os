@@ -1,0 +1,414 @@
+{
+  "id": "sx-005",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7706991330148240673",
+    "vues": 23200,
+    "publie_le": "2026-11-11",
+    "accroche": "How to glow up (morning routine edition)"
+  },
+  "titre": "best morning routine to glow up 🌟 #selfimprovement #glowup #morningroutine #routine #fyp",
+  "musique": {
+    "titre": "original sound - 911M3LLR",
+    "url": "https://www.tiktok.com/music/original-sound-7701797526281685782"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Son « best morning routine to glow up » (23,2 k vues, 11/11) : 5 de ses 6 slides. Sans « Lymphatic drainage massage » : son schéma médical est couvert de texte. Sa photo de massage passe sur la couverture, à la place de la case au t-shirt imprimé. La slide de l'appli est en 4e : sa grille de repas (son « 24H debloating guide », slide 5), avec le téléphone de Calyra sur la case du haut à gauche, et le texte sans appli. Ses légendes sont effacées en recopiant la case propre de la diagonale (sur la couverture, la case du haut à gauche est recadrée), et les marques de la crème solaire aussi. « 5. Sunscreen » devient « 4. Sunscreen ».",
+  "images": {
+    "images/source/7706991330148240673/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7706991330148240673",
+      "slide": 1
+    },
+    "images/source/7706991330148240673/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7706991330148240673",
+      "slide": 2
+    },
+    "images/source/7706991330148240673/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7706991330148240673",
+      "slide": 3
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7706991330148240673/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7706991330148240673",
+      "slide": 5
+    },
+    "images/source/7706991330148240673/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7706991330148240673",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7706991330148240673/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            63.75,
+            0
+          ],
+          "echelle": 0.7639
+        },
+        {
+          "id": "tr",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7706991330148240673/cellule-massage.jpg"
+        }
+      ],
+      "texte": "How to glow up\n(morning routine edition)",
+      "reference": "images/source/7706991330148240673/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men with wavy brown hair: white tank top and necklace, shirtless face massage, white shirt mirror selfie, black hoodie and clear glasses",
+        "media_id": "869accbe-982b-4cb8-b441-567265cb18fd"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-005/1.jpg"
+    },
+    {
+      "image": "images/source/7706991330148240673/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "1. Black coffee",
+      "reference": "images/source/7706991330148240673/2.jpg",
+      "banque": {
+        "legende": "four photo grid: a white cup and a black mug of black coffee on a wooden table and a metal counter",
+        "media_id": "86f5e50c-54d9-476e-83cd-9bfba681f49e"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-005/2.jpg"
+    },
+    {
+      "image": "images/source/7706991330148240673/3.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "2. Facial icing",
+      "reference": "images/source/7706991330148240673/3.jpg",
+      "banque": {
+        "legende": "four photo grid: a steel bowl full of ice cubes and a bowl of ice water from above",
+        "media_id": "d901ef62-cd30-4713-867c-93150b0c13e2"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-005/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          70,
+          300,
+          400,
+          650
+        ],
+        "rotation": -4,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "1fd8c56d-813b-41b9-8ab4-015abfad6bff"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-005/4.jpg"
+    },
+    {
+      "image": "images/source/7706991330148240673/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "3. Gua sha",
+      "reference": "images/source/7706991330148240673/5.jpg",
+      "banque": {
+        "legende": "four photo grid: a stainless steel gua sha tool on a quilted grey blanket",
+        "media_id": "015f6d4c-6eb4-45b2-8e36-824f487a2e33"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-005/5.jpg"
+    },
+    {
+      "image": "images/source/7706991330148240673/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "marque-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            140,
+            266,
+            84,
+            76
+          ]
+        },
+        {
+          "id": "texte-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            194,
+            186,
+            154,
+            134
+          ]
+        },
+        {
+          "id": "marque-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            298,
+            418,
+            94,
+            96
+          ]
+        },
+        {
+          "id": "texte-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            326,
+            318,
+            106,
+            124
+          ]
+        },
+        {
+          "id": "marque-boite-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            684,
+            276,
+            76,
+            190
+          ]
+        },
+        {
+          "id": "marque-tube-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            848,
+            250,
+            70,
+            172
+          ]
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "4. Sunscreen",
+      "reference": "images/source/7706991330148240673/6.jpg",
+      "banque": {
+        "legende": "four photo grid: a white sunscreen tube and its box on grey bed sheets",
+        "media_id": "7912a5b5-c26e-4cb1-8523-f9a330cfac2a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-005/6.jpg"
+    }
+  ]
+}

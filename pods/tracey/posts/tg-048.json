@@ -1,0 +1,730 @@
+{
+ "id": "tg-048",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 small ways to feel less overwhelmed with adhd",
+  "bg": "5 малки начина да се чувстваш по-малко претоварен с адхд",
+  "cs": "5 drobností, jak se s adhd cítit míň zahlcený",
+  "de": "5 kleine wege, dich mit adhs weniger überfordert zu fühlen",
+  "el": "5 μικροί τρόποι να νιώθεις λιγότερο πνιγμένος με ΔΕΠΥ",
+  "es-419": "5 formas pequeñas de sentirte menos abrumado con tdah",
+  "fr": "5 petits trucs pour être moins débordé avec un tdah",
+  "hu": "5 apró módszer, hogy kevésbé légy túlterhelt adhd-val",
+  "it": "5 piccoli modi per sentirti meno sopraffatto con l'adhd",
+  "lv": "5 mazi veidi, kā justies mazāk pārslogotam ar adhd",
+  "pt-BR": "5 jeitos de se sentir menos sobrecarregado com tdah",
+  "ro": "5 moduri mici să te simți mai puțin copleșit cu adhd",
+  "sr": "5 malih načina da budeš manje preopterećen sa adhd",
+  "tr": "dehb ile daha az bunalmanın 5 küçük yolu"
+ },
+ "legendes": {
+  "en": "#adhd #overwhelm #brain #selfcare #focus",
+  "bg": "#адхд #претоварване #мозък #грижазасебе #фокус",
+  "cs": "#adhd #zahlceni #mozek #peceosebe #fokus",
+  "de": "#adhs #überforderung #gehirn #selbstfürsorge #fokus",
+  "el": "#δεπυ #υπερφόρτωση #εγκέφαλος #αυτοφροντίδα #συγκέντρωση",
+  "es-419": "#tdah #agobio #cerebro #autocuidado #enfoque",
+  "fr": "#tdah #surcharge #cerveau #prendresoindesoi #concentration",
+  "hu": "#adhd #túlterheltség #agy #öngondoskodás #fókusz",
+  "it": "#adhd #sovraccarico #cervello #curadisé #concentrazione",
+  "lv": "#adhd #pārslodze #smadzenes #rūpesparsevi #fokuss",
+  "pt-BR": "#tdah #sobrecarga #cerebro #autocuidado #foco",
+  "ro": "#adhd #coplesire #creier #grijadesine #focus",
+  "sr": "#adhd #preopterecenje #mozak #brigaosebi #fokus",
+  "tr": "#dehb #bunalma #beyin #özbakım #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 small ways to feel less overwhelmed with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-048). Slide Calyra (« a simple warm dinner », angle « manger plus sain », photo de repas de la banque c54d775b, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0b1a0ef4), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-048.jpg": "c54d775b-2c13-4076-9552-2231ff816415",
+  "images/banque/a-sommeil.jpg": "0b1a0ef4-90c4-4148-8f70-066e6ef7e34d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-048.jpg",
+   "en": {
+    "titre": "5 small ways to feel less\noverwhelmed with adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки начина да се чувстваш\nпо-малко претоварен с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 drobností, jak se s adhd\ncítit míň zahlcený",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleine wege, dich mit adhs\nweniger überfordert zu fühlen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικροί τρόποι να νιώθεις\nλιγότερο πνιγμένος με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 formas pequeñas de sentirte\nmenos abrumado con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petits trucs pour être\nmoins débordé avec un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apró módszer, hogy kevésbé\nlégy túlterhelt adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccoli modi per sentirti\nmeno sopraffatto con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 mazi veidi, kā justies\nmazāk pārslogotam ar adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 jeitos de se sentir menos\nsobrecarregado com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 moduri mici să te simți\nmai puțin copleșit cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 malih načina da budeš\nmanje preopterećen sa adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile daha az\nbunalmanın 5 küçük yolu",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bureau-range.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "clear one surface",
+    "accroche": "less _to look at_",
+    "colonne": [
+     "visual clutter keeps pulling at a busy brain, and one clear surface gives your eyes somewhere to rest"
+    ],
+    "chute": "just the desk, five minutes, then stop"
+   },
+   "bg": {
+    "nom": "разчисти една повърхност",
+    "accroche": "по-малко _за гледане_",
+    "colonne": [
+     "визуалният хаос дърпа зает мозък, а една чиста повърхност дава на очите място да починат"
+    ],
+    "chute": "само бюрото, пет минути, после спри"
+   },
+   "cs": {
+    "nom": "vykliď jednu plochu",
+    "accroche": "míň _na koukání_",
+    "colonne": [
+     "vizuální nepořádek pořád tahá za zaneprázdněný mozek a jedna volná plocha dá očím kde si odpočinout"
+    ],
+    "chute": "jen stůl, pět minut, pak stop"
+   },
+   "de": {
+    "nom": "räum eine fläche frei",
+    "accroche": "weniger _zum anschauen_",
+    "colonne": [
+     "visuelles chaos zieht an einem vollen kopf, und eine freie fläche gibt deinen augen einen ruheplatz"
+    ],
+    "chute": "nur der schreibtisch, fünf minuten, dann stopp"
+   },
+   "el": {
+    "nom": "καθάρισε μία επιφάνεια",
+    "accroche": "λιγότερα _να κοιτάς_",
+    "colonne": [
+     "η οπτική ακαταστασία τραβάει συνέχεια έναν γεμάτο εγκέφαλο, μια άδεια επιφάνεια δίνει στα μάτια σου πού να ξεκουραστούν"
+    ],
+    "chute": "μόνο το γραφείο, πέντε λεπτά, και τέλος"
+   },
+   "es-419": {
+    "nom": "despeja una sola superficie",
+    "accroche": "menos _cosas que ver_",
+    "colonne": [
+     "el desorden visual jala todo el tiempo a un cerebro ocupado, una superficie libre le da a tus ojos dónde descansar"
+    ],
+    "chute": "solo el escritorio, cinco minutos y ya"
+   },
+   "fr": {
+    "nom": "libère une seule surface",
+    "accroche": "moins de _choses à voir_",
+    "colonne": [
+     "le désordre visuel tire sans arrêt sur un cerveau occupé, une surface dégagée donne à tes yeux un endroit où se reposer"
+    ],
+    "chute": "juste le bureau, cinq minutes, puis stop"
+   },
+   "hu": {
+    "nom": "ürítsd ki egyetlen felületet",
+    "accroche": "kevesebb _látnivaló_",
+    "colonne": [
+     "a vizuális rendetlenség folyton húzza a túlpörgött agyat, egy üres felület pihenőt ad a szemednek"
+    ],
+    "chute": "csak az asztal, öt perc, aztán állj"
+   },
+   "it": {
+    "nom": "libera una sola superficie",
+    "accroche": "meno _cose da guardare_",
+    "colonne": [
+     "il disordine visivo tira continuamente un cervello già pieno, una superficie libera dà agli occhi un posto dove riposare"
+    ],
+    "chute": "solo la scrivania, cinque minuti, poi basta"
+   },
+   "lv": {
+    "nom": "atbrīvo vienu virsmu",
+    "accroche": "mazāk _ko skatīties_",
+    "colonne": [
+     "vizuāla nekārtība nemitīgi rauj aizņemtas smadzenes, bet tukša virsma ļauj acīm atpūsties"
+    ],
+    "chute": "tikai galds, piecas minūtes, tad stop"
+   },
+   "pt-BR": {
+    "nom": "libere uma superfície",
+    "accroche": "menos _para olhar_",
+    "colonne": [
+     "a bagunça visual fica puxando um cérebro agitado, e uma superfície livre dá aos olhos onde descansar"
+    ],
+    "chute": "só a mesa, cinco minutos, e pronto"
+   },
+   "ro": {
+    "nom": "eliberează o suprafață",
+    "accroche": "mai puțin _de privit_",
+    "colonne": [
+     "dezordinea vizuală trage de un creier aglomerat, iar o suprafață liberă le dă ochilor unde să se odihnească"
+    ],
+    "chute": "doar biroul, cinci minute, apoi stop"
+   },
+   "sr": {
+    "nom": "raščisti jednu površinu",
+    "accroche": "manje _za gledanje_",
+    "colonne": [
+     "vizuelni nered stalno vuče zauzet mozak, a jedna čista površina daje očima mesto za odmor"
+    ],
+    "chute": "samo sto, pet minuta, i stop"
+   },
+   "tr": {
+    "nom": "bir yüzeyi boşalt",
+    "accroche": "_bakacak_ daha az şey",
+    "colonne": [
+     "görsel dağınıklık yoğun bir beyni sürekli çeker, boş bir yüzey gözlerine dinlenecek bir yer verir"
+    ],
+    "chute": "sadece masa, beş dakika, sonra dur"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-048.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "nom": "a simple warm dinner",
+    "accroche": "one pan, _no decisions_",
+    "colonne": [
+     "skipping dinner when you're overwhelmed makes everything feel heavier, and a simple plate with protein helps you reset",
+     "i snap my dinner with the calyra app and it shows me the protein, carbs and fat"
+    ],
+    "chute": "salmon, rice and greens in twenty minutes"
+   },
+   "bg": {
+    "nom": "проста топла вечеря",
+    "accroche": "един тиган, _без решения_",
+    "colonne": [
+     "да пропуснеш вечерята, когато си претоварен, прави всичко по-тежко, а проста чиния с протеин помага да започнеш отново",
+     "снимам вечерята си с приложението calyra и то ми показва протеина, въглехидратите и мазнините"
+    ],
+    "chute": "сьомга, ориз и зеленчуци за двайсет минути"
+   },
+   "cs": {
+    "nom": "jednoduchá teplá večeře",
+    "accroche": "jedna pánev, _žádná rozhodnutí_",
+    "colonne": [
+     "vynechat večeři, když je toho moc, dělá všechno těžší, a jednoduchý talíř s bílkovinami pomůže začít znovu",
+     "fotím si večeři v aplikaci calyra a ukáže mi bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "losos, rýže a zelenina za dvacet minut"
+   },
+   "de": {
+    "nom": "ein einfaches warmes abendessen",
+    "accroche": "eine pfanne, _keine entscheidungen_",
+    "colonne": [
+     "das abendessen auszulassen, wenn alles zu viel ist, macht es schwerer, ein einfacher teller mit protein hilft beim neustart",
+     "ich fotografiere mein abendessen mit der calyra-app, sie zeigt mir protein, kohlenhydrate und fett"
+    ],
+    "chute": "lachs, reis und grünzeug in zwanzig minuten"
+   },
+   "el": {
+    "nom": "ένα απλό ζεστό δείπνο",
+    "accroche": "ένα τηγάνι, _καμία απόφαση_",
+    "colonne": [
+     "όταν παραλείπεις το δείπνο, όλα βαραίνουν, ένα απλό πιάτο με πρωτεΐνη σε βοηθά να ξαναρχίσεις",
+     "φωτογραφίζω το δείπνο με την εφαρμογή calyra και μου δείχνει πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "σολομός, ρύζι και πράσινα σε είκοσι λεπτά"
+   },
+   "es-419": {
+    "nom": "una cena caliente y simple",
+    "accroche": "un sartén, _cero decisiones_",
+    "colonne": [
+     "saltarte la cena cuando estás abrumado hace todo más pesado, un plato simple con proteína te ayuda a reiniciar",
+     "le tomo foto a mi cena con la app calyra y me muestra la proteína, los carbohidratos y la grasa"
+    ],
+    "chute": "salmón, arroz y verduras en veinte minutos"
+   },
+   "fr": {
+    "nom": "un dîner chaud tout simple",
+    "accroche": "une poêle, _zéro décision_",
+    "colonne": [
+     "sauter le dîner quand tu es débordé rend tout plus lourd, une assiette simple avec des protéines t'aide à repartir",
+     "je prends mon dîner en photo avec l'appli calyra et elle me montre les protéines, glucides et lipides"
+    ],
+    "chute": "saumon, riz et légumes verts en vingt minutes"
+   },
+   "hu": {
+    "nom": "egy egyszerű meleg vacsora",
+    "accroche": "egy serpenyő, _nulla döntés_",
+    "colonne": [
+     "ha túlterheltként kihagyod a vacsorát, minden nehezebb, egy egyszerű fehérjés tányér segít újraindulni",
+     "a calyra alkalmazással lefotózom a vacsorám, és megmutatja a fehérjét, szénhidrátot és zsírt"
+    ],
+    "chute": "lazac, rizs és zöldek húsz perc alatt"
+   },
+   "it": {
+    "nom": "una cena calda e semplice",
+    "accroche": "una padella, _zero decisioni_",
+    "colonne": [
+     "saltare la cena quando sei sopraffatto rende tutto più pesante, un piatto semplice con proteine ti aiuta a ripartire",
+     "fotografo la cena con l'app calyra e mi mostra proteine, carboidrati e grassi"
+    ],
+    "chute": "salmone, riso e verdure in venti minuti"
+   },
+   "lv": {
+    "nom": "vienkāršas siltas vakariņas",
+    "accroche": "viena panna, _nekādu lēmumu_",
+    "colonne": [
+     "izlaist vakariņas, kad viss ir par daudz, padara visu smagāku, bet vienkāršs šķīvis ar olbaltumvielām palīdz atsākt",
+     "es fotografēju vakariņas ar lietotni calyra, un tā man parāda olbaltumvielas, ogļhidrātus un taukus"
+    ],
+    "chute": "lasis, rīsi un zaļumi divdesmit minūtēs"
+   },
+   "pt-BR": {
+    "nom": "um jantar quente e simples",
+    "accroche": "uma panela, _zero decisões_",
+    "colonne": [
+     "pular o jantar quando tudo pesa deixa tudo mais pesado, e um prato simples com proteína ajuda a recomeçar",
+     "fotografo meu jantar com o app calyra e ele me mostra a proteína, os carboidratos e a gordura"
+    ],
+    "chute": "salmão, arroz e folhas em vinte minutos"
+   },
+   "ro": {
+    "nom": "o cină caldă și simplă",
+    "accroche": "o tigaie, _zero decizii_",
+    "colonne": [
+     "să sari peste cină când ești copleșit face totul mai greu, iar o farfurie simplă cu proteine te ajută să o iei de la capăt",
+     "îmi fotografiez cina cu aplicația calyra și îmi arată proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "somon, orez și verdețuri în douăzeci de minute"
+   },
+   "sr": {
+    "nom": "jednostavna topla večera",
+    "accroche": "jedan tiganj, _nula odluka_",
+    "colonne": [
+     "kad preskočiš večeru dok si preopterećen, sve je teže, a jednostavan tanjir sa proteinima pomaže da kreneš ispočetka",
+     "slikam večeru aplikacijom calyra i ona mi pokaže proteine, ugljene hidrate i masti"
+    ],
+    "chute": "losos, pirinač i zelenje za dvadeset minuta"
+   },
+   "tr": {
+    "nom": "basit, sıcak bir akşam yemeği",
+    "accroche": "tek tava, _sıfır karar_",
+    "colonne": [
+     "bunaldığında akşam yemeğini atlamak her şeyi ağırlaştırır, proteinli basit bir tabak toparlanmana yardım eder",
+     "akşam yemeğimi calyra uygulamasıyla fotoğraflıyorum, bana proteini, karbonhidratı ve yağı gösteriyor"
+    ],
+    "chute": "somon, pirinç ve yeşillik yirmi dakikada"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/douche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a warm shower",
+    "accroche": "a _pause button_ with water",
+    "colonne": [
+     "warm water and steam give your senses one calm thing to focus on, and the noise in your head gets quieter"
+    ],
+    "chute": "ten minutes, no podcast, just the water"
+   },
+   "bg": {
+    "nom": "топъл душ",
+    "accroche": "_бутон за пауза_ с вода",
+    "colonne": [
+     "топлата вода и парата дават на сетивата едно спокойно нещо, и шумът в главата утихва"
+    ],
+    "chute": "десет минути, без подкаст, само водата"
+   },
+   "cs": {
+    "nom": "teplá sprcha",
+    "accroche": "_tlačítko pauzy_ z vody",
+    "colonne": [
+     "teplá voda a pára dají smyslům jednu klidnou věc a hluk v hlavě se ztiší"
+    ],
+    "chute": "deset minut, bez podcastu, jen voda"
+   },
+   "de": {
+    "nom": "eine warme dusche",
+    "accroche": "ein _pausenknopf_ aus wasser",
+    "colonne": [
+     "warmes wasser und dampf geben deinen sinnen etwas ruhiges, und der lärm im kopf wird leiser"
+    ],
+    "chute": "zehn minuten, kein podcast, nur das wasser"
+   },
+   "el": {
+    "nom": "ένα ζεστό ντους",
+    "accroche": "ένα _κουμπί παύσης_ με νερό",
+    "colonne": [
+     "το ζεστό νερό και ο ατμός δίνουν στις αισθήσεις ένα ήρεμο πράγμα, και ο θόρυβος στο κεφάλι χαμηλώνει"
+    ],
+    "chute": "δέκα λεπτά, χωρίς podcast, μόνο το νερό"
+   },
+   "es-419": {
+    "nom": "una ducha caliente",
+    "accroche": "un _botón de pausa_ con agua",
+    "colonne": [
+     "el agua caliente y el vapor le dan a tus sentidos una sola cosa tranquila, y el ruido en tu cabeza baja"
+    ],
+    "chute": "diez minutos, sin podcast, solo el agua"
+   },
+   "fr": {
+    "nom": "une douche chaude",
+    "accroche": "un _bouton pause_ avec de l'eau",
+    "colonne": [
+     "l'eau chaude et la vapeur donnent à tes sens une seule chose calme à suivre, et le bruit dans ta tête baisse"
+    ],
+    "chute": "dix minutes, sans podcast, juste l'eau"
+   },
+   "hu": {
+    "nom": "egy meleg zuhany",
+    "accroche": "egy _szünet gomb_ vízből",
+    "colonne": [
+     "a meleg víz és a gőz egyetlen nyugodt dolgot ad az érzékeidnek, és a zaj a fejedben halkul"
+    ],
+    "chute": "tíz perc, podcast nélkül, csak a víz"
+   },
+   "it": {
+    "nom": "una doccia calda",
+    "accroche": "un _tasto pausa_ con l'acqua",
+    "colonne": [
+     "acqua calda e vapore danno ai sensi una sola cosa calma da seguire, e il rumore in testa si abbassa"
+    ],
+    "chute": "dieci minuti, niente podcast, solo l'acqua"
+   },
+   "lv": {
+    "nom": "silta duša",
+    "accroche": "_pauzes poga_ no ūdens",
+    "colonne": [
+     "silts ūdens un tvaiks dod sajūtām vienu mierīgu lietu, un troksnis galvā kļūst klusāks"
+    ],
+    "chute": "desmit minūtes, bez podkāsta, tikai ūdens"
+   },
+   "pt-BR": {
+    "nom": "um banho quente",
+    "accroche": "um _botão de pausa_ com água",
+    "colonne": [
+     "a água quente e o vapor dão aos sentidos uma coisa calma, e o barulho na cabeça diminui"
+    ],
+    "chute": "dez minutos, sem podcast, só a água"
+   },
+   "ro": {
+    "nom": "un duș cald",
+    "accroche": "un _buton de pauză_ cu apă",
+    "colonne": [
+     "apa caldă și aburul le dau simțurilor un singur lucru calm, iar zgomotul din cap se domolește"
+    ],
+    "chute": "zece minute, fără podcast, doar apa"
+   },
+   "sr": {
+    "nom": "topao tuš",
+    "accroche": "_dugme za pauzu_ od vode",
+    "colonne": [
+     "topla voda i para daju čulima jednu mirnu stvar, a buka u glavi se stišava"
+    ],
+    "chute": "deset minuta, bez podkasta, samo voda"
+   },
+   "tr": {
+    "nom": "sıcak bir duş",
+    "accroche": "sudan bir _duraklatma tuşu_",
+    "colonne": [
+     "sıcak su ve buhar duyularına tek bir sakin şey verir, kafandaki gürültü azalır"
+    ],
+    "chute": "on dakika, podcast yok, sadece su"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-sommeil.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "one calm painting",
+    "accroche": "a _quiet room_ in a frame",
+    "colonne": [
+     "a soft, quiet painting slows your breathing down for a minute, no feed, no noise",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at it for two minutes before the next task"
+   },
+   "bg": {
+    "nom": "една спокойна картина",
+    "accroche": "_тиха стая_ в рамка",
+    "colonne": [
+     "мека, тиха картина забавя дишането ти за минута, без фийд, без шум",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "гледай я две минути преди следващата задача"
+   },
+   "cs": {
+    "nom": "jeden klidný obraz",
+    "accroche": "_tichý pokoj_ v rámu",
+    "colonne": [
+     "jemný, tichý obraz na minutu zpomalí tvůj dech, žádný feed, žádný hluk",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "dívej se na něj dvě minuty před dalším úkolem"
+   },
+   "de": {
+    "nom": "ein ruhiges gemälde",
+    "accroche": "ein _stiller raum_ im rahmen",
+    "colonne": [
+     "ein sanftes, stilles gemälde verlangsamt deinen atem für eine minute, kein feed, kein lärm",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "schau es zwei minuten an, vor der nächsten aufgabe"
+   },
+   "el": {
+    "nom": "ένας ήρεμος πίνακας",
+    "accroche": "ένα _ήσυχο δωμάτιο_ σε κάδρο",
+    "colonne": [
+     "ένας απαλός, ήσυχος πίνακας χαλαρώνει την ανάσα σου για ένα λεπτό, χωρίς feed, χωρίς θόρυβο",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κοίτα τον δύο λεπτά πριν την επόμενη δουλειά"
+   },
+   "es-419": {
+    "nom": "una pintura tranquila",
+    "accroche": "un _cuarto en calma_ en un marco",
+    "colonne": [
+     "una pintura suave y tranquila baja tu respiración un minuto, sin feed, sin ruido",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "mírala dos minutos antes de la siguiente tarea"
+   },
+   "fr": {
+    "nom": "un tableau apaisant",
+    "accroche": "une _pièce calme_ dans un cadre",
+    "colonne": [
+     "un tableau doux et calme ralentit ta respiration une minute, sans fil d'actu, sans bruit",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "regarde-le deux minutes avant la tâche suivante"
+   },
+   "hu": {
+    "nom": "egy nyugodt festmény",
+    "accroche": "egy _csendes szoba_ keretben",
+    "colonne": [
+     "egy lágy, csendes festmény egy percre lelassítja a légzésed, feed és zaj nélkül",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "nézd két percig a következő feladat előtt"
+   },
+   "it": {
+    "nom": "un dipinto calmo",
+    "accroche": "una _stanza quieta_ in una cornice",
+    "colonne": [
+     "un dipinto morbido e quieto rallenta il respiro per un minuto, senza feed, senza rumore",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "guardalo due minuti prima del prossimo compito"
+   },
+   "lv": {
+    "nom": "viena mierīga glezna",
+    "accroche": "_klusa istaba_ rāmī",
+    "colonne": [
+     "maiga, klusa glezna uz minūti palēnina tavu elpošanu, bez plūsmas, bez trokšņa",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "skaties uz to divas minūtes pirms nākamā uzdevuma"
+   },
+   "pt-BR": {
+    "nom": "uma pintura calma",
+    "accroche": "uma _sala silenciosa_ numa moldura",
+    "colonne": [
+     "uma pintura suave e quieta desacelera sua respiração por um minuto, sem feed, sem barulho",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "olhe para ela por dois minutos antes da próxima tarefa"
+   },
+   "ro": {
+    "nom": "un tablou liniștit",
+    "accroche": "o _cameră liniștită_ într-o ramă",
+    "colonne": [
+     "un tablou blând și liniștit îți încetinește respirația pentru un minut, fără feed, fără zgomot",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "privește-l două minute înainte de următoarea sarcină"
+   },
+   "sr": {
+    "nom": "jedna mirna slika",
+    "accroche": "_tiha soba_ u ramu",
+    "colonne": [
+     "meka, tiha slika na minut uspori disanje, bez fida, bez buke",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "gledaj je dva minuta pre sledećeg zadatka"
+   },
+   "tr": {
+    "nom": "sakin bir tablo",
+    "accroche": "çerçevede _sessiz bir oda_",
+    "colonne": [
+     "yumuşak, sessiz bir tablo bir dakikalığına nefesini yavaşlatır, akış yok, gürültü yok",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir sonraki işten önce iki dakika ona bak"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/post-it.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "pick just one task",
+    "accroche": "_one_ note, _one_ thing",
+    "colonne": [
+     "a long list freezes an adhd brain, one task on one note gives it a clear place to start"
+    ],
+    "chute": "write one task, do it, then pick the next"
+   },
+   "bg": {
+    "nom": "избери само една задача",
+    "accroche": "_едно_ листче, _едно_ нещо",
+    "colonne": [
+     "дългият списък блокира мозък с адхд, една задача на едно листче му дава ясно начало"
+    ],
+    "chute": "напиши една задача, свърши я, после избери следващата"
+   },
+   "cs": {
+    "nom": "vyber jen jeden úkol",
+    "accroche": "_jeden_ papírek, _jedna_ věc",
+    "colonne": [
+     "dlouhý seznam zmrazí mozek s adhd, jeden úkol na jednom papírku mu dá jasný začátek"
+    ],
+    "chute": "napiš jeden úkol, udělej ho, pak vyber další"
+   },
+   "de": {
+    "nom": "nimm nur eine aufgabe",
+    "accroche": "_ein_ zettel, _eine_ sache",
+    "colonne": [
+     "eine lange liste lähmt ein adhs-gehirn, eine aufgabe auf einem zettel gibt ihm einen klaren start"
+    ],
+    "chute": "schreib eine aufgabe auf, erledige sie, dann die nächste"
+   },
+   "el": {
+    "nom": "διάλεξε μία μόνο δουλειά",
+    "accroche": "_ένα_ χαρτάκι, _ένα_ πράγμα",
+    "colonne": [
+     "μια μεγάλη λίστα παγώνει έναν εγκέφαλο με ΔΕΠΥ, μία δουλειά σε ένα χαρτάκι του δίνει καθαρή αρχή"
+    ],
+    "chute": "γράψε μία δουλειά, κάν' την, μετά την επόμενη"
+   },
+   "es-419": {
+    "nom": "elige una sola tarea",
+    "accroche": "_una_ nota, _una_ cosa",
+    "colonne": [
+     "una lista larga congela a un cerebro con tdah, una tarea en una nota le da un punto claro para empezar"
+    ],
+    "chute": "escribe una tarea, hazla y luego elige la siguiente"
+   },
+   "fr": {
+    "nom": "choisis une seule tâche",
+    "accroche": "_un_ papier, _une_ chose",
+    "colonne": [
+     "une longue liste paralyse un cerveau tdah, une tâche sur un papier lui donne un point de départ clair"
+    ],
+    "chute": "écris une tâche, fais-la, puis choisis la suivante"
+   },
+   "hu": {
+    "nom": "válassz egyetlen feladatot",
+    "accroche": "_egy_ cetli, _egy_ dolog",
+    "colonne": [
+     "egy hosszú lista lefagyasztja az adhd-s agyat, egy feladat egy cetlin tiszta kezdőpontot ad"
+    ],
+    "chute": "írj fel egy feladatot, csináld meg, aztán a következőt"
+   },
+   "it": {
+    "nom": "scegli un solo compito",
+    "accroche": "_un_ foglietto, _una_ cosa",
+    "colonne": [
+     "una lista lunga blocca un cervello adhd, un compito su un foglietto gli dà un punto di partenza chiaro"
+    ],
+    "chute": "scrivi un compito, fallo, poi scegli il prossimo"
+   },
+   "lv": {
+    "nom": "izvēlies tikai vienu uzdevumu",
+    "accroche": "_viena_ lapiņa, _viena_ lieta",
+    "colonne": [
+     "garš saraksts sastindzina smadzenes ar adhd, viens uzdevums uz vienas lapiņas dod skaidru sākumu"
+    ],
+    "chute": "uzraksti vienu uzdevumu, izdari to, tad nākamo"
+   },
+   "pt-BR": {
+    "nom": "escolha uma só tarefa",
+    "accroche": "_um_ papel, _uma_ coisa",
+    "colonne": [
+     "uma lista longa trava um cérebro com tdah, uma tarefa num papel dá um ponto claro para começar"
+    ],
+    "chute": "escreva uma tarefa, faça, depois escolha a próxima"
+   },
+   "ro": {
+    "nom": "alege o singură sarcină",
+    "accroche": "_un_ bilețel, _un_ lucru",
+    "colonne": [
+     "o listă lungă blochează un creier cu adhd, o singură sarcină pe un bilețel îi dă un start clar"
+    ],
+    "chute": "scrie o sarcină, fă-o, apoi alege următoarea"
+   },
+   "sr": {
+    "nom": "izaberi samo jedan zadatak",
+    "accroche": "_jedan_ papirić, _jedna_ stvar",
+    "colonne": [
+     "dugačka lista zamrzne adhd mozak, a jedan zadatak na papiriću daje mu jasan početak"
+    ],
+    "chute": "napiši jedan zadatak, uradi ga, pa sledeći"
+   },
+   "tr": {
+    "nom": "sadece bir iş seç",
+    "accroche": "_bir_ not, _bir_ iş",
+    "colonne": [
+     "uzun bir liste dehb'li bir beyni dondurur, tek bir notta tek iş ona net bir başlangıç verir"
+    ],
+    "chute": "bir iş yaz, yap, sonra sıradakini seç"
+   }
+  }
+ ]
+}

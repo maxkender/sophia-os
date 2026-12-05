@@ -198,7 +198,7 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
     etapes.push({
       quand: "Before your first pay",
       titre: "Prepare your Mellow account",
-      texte: "The **invitation email from Mellow** → create your account with that same email → complete your profile → add your Visa or Mastercard. You can do it later: it's not required to start.",
+      texte: "The **invitation email from Mellow** → create your account from its link, with that same email (don't sign up on my.mellow.io on your own) → complete your profile and confirm the SMS code (ID check only if your country requires it) → add your Visa or Mastercard. Mellow often refuses Outlook / Hotmail addresses: if your invitation went to one, send us another address in Help. You can do it later: it's not required to start.",
     });
   } else if (o.ruul) {
     // 26/11 (Max) : textes seulement. Ruul n'envoie plus d'invitation (lien personnel par email et sur le dashboard),
@@ -656,10 +656,11 @@ function ecransCohorteMellow(email: string | null): Record<string, Ecran> {
         {
           type: "etapes",
           items: [
-            `Open the **invitation email from Mellow**, sent to **${email ?? "the email address you applied with"}**. No email? Check your spam folder; still nothing, tell us in Help.`,
-            "Create your account with **that same email**: don't change it.",
-            "Complete your **profile**: in most countries, your **tax number** is simply your national ID number.",
-            "Add your **Visa or Mastercard** debit card (a card in your local currency works too, your bank converts; not Maestro, UnionPay, Payoneer or US cards).",
+            `Open the **invitation email from Mellow**, sent to **${email ?? "the email address you applied with"}**. No email? Check your spam folder; still nothing, tell us in Help. **Mellow often refuses Outlook / Hotmail addresses**: if your invitation went to one, send us another address in Help.`,
+            "Create your account **from the link in that email**, with **that same email**: don't change it. Don't sign up on my.mellow.io on your own.",
+            "Complete your **profile** and confirm the **SMS code** sent to your phone. In most countries, your **tax number** is simply your national ID number.",
+            "**Identity check**: only if your country requires it (Mellow asks you in the app).",
+            "Add your **Visa or Mastercard** debit card (a card in your local currency works too, your bank converts; not Maestro, UnionPay, Payoneer, Swedbank or US cards).",
           ],
         },
         { type: "p", texte: "That's it: we see on our side when your Mellow account is ready, nothing else to click." },

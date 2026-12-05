@@ -12,6 +12,7 @@ import {
   etatMellow,
   type LigneParcoursMellow,
   prochainEnvoi,
+  rappelJoinAujourdhui,
   type TypeEmailParcours,
 } from "./parcours_ruul.ts";
 import { MAX_RELANCES_MELLOW } from "./parcours_mellow.ts";
@@ -120,8 +121,50 @@ Deno.test("Mellow : « you start tomorrow », report au lundi suivant, désactiv
   assertEquals(prochainEnvoi(recrue({ cree_at: "2026-11-10T08:00:00Z" }), new Date("2026-11-25T10:00:00Z"), o)?.type, "desactivation");
 });
 
-Deno.test("Mellow : quand Join parle pour le posteur, l'étape Mellow est sautée ici", () => {
-  assertEquals(prochainEnvoi(recrue(pretSaufMellow), JEUDI, { bienvenue: false, voixJoin: true }), null);
+Deno.test("04/12 Mellow : quand Join parle pour le posteur, la relance Mellow part quand même d'ici", () => {
+  const voix = { bienvenue: false, voixJoin: true };
+  assertEquals(prochainEnvoi(recrue(pretSaufMellow), JEUDI, voix)?.cle, "mellow_1");
+  // Tous les 2 jours, 7 au plus (comme sans Join).
+  const un = recrue({ ...pretSaufMellow, envois: [envoi("mellow_1", "mellow", "2026-12-02T10:00:00Z")] });
+  assertEquals(prochainEnvoi(un, JEUDI, voix), null);
+  assertEquals(prochainEnvoi(un, new Date("2026-12-04T10:00:00Z"), voix)?.cle, "mellow_2");
+  const sept = Array.from({ length: MAX_RELANCES_MELLOW }, (_, i) => envoi(`mellow_${i + 1}`, "mellow", `2026-12-0${i + 1}T10:00:00Z`));
+  assertEquals(prochainEnvoi(recrue({ ...pretSaufMellow, envois: sept }), new Date("2026-12-08T09:00:00Z"), voix), null);
+});
+
+Deno.test("04/12 Mellow : jamais le même jour qu'un rappel de Join (join_rappel), le lendemain oui", () => {
+  const voix = { bienvenue: false, voixJoin: true };
+  const rappel = recrue({ ...pretSaufMellow, envois: [envoi("join:rappel:mellow", "join_rappel", "2026-12-03T08:30:00Z")] });
+  assertEquals(rappelJoinAujourdhui(rappel, JEUDI), true);
+  assertEquals(prochainEnvoi(rappel, JEUDI, voix), null);
+  assertEquals(prochainEnvoi(rappel, JEUDI, { bienvenue: false }), null);
+  // Le rappel de Join ne compte pas comme une relance Mellow : la 1re part le lendemain.
+  const lendemain = new Date("2026-12-04T10:00:00Z");
+  assertEquals(rappelJoinAujourdhui(rappel, lendemain), false);
+  assertEquals(prochainEnvoi(rappel, lendemain, voix)?.cle, "mellow_1");
+  // Un rappel de Join raté (ok = false) ne bloque pas.
+  const rate = recrue({ ...pretSaufMellow, envois: [envoi("join:rappel:mellow", "join_rappel", "2026-12-03T08:30:00Z", false)] });
+  assertEquals(prochainEnvoi(rate, JEUDI, voix)?.cle, "mellow_1");
+  // Le jour compte à Paris : 23 h 30 UTC le 02/12 = 00 h 30 le 03/12 à Paris (aujourd'hui) ; 22 h 30 UTC = la veille.
+  assertEquals(rappelJoinAujourdhui(recrue({ envois: [envoi("x", "join_rappel", "2026-12-02T23:30:00Z")] }), JEUDI), true);
+  const hier = recrue({ ...pretSaufMellow, envois: [envoi("x", "join_rappel", "2026-12-02T22:30:00Z")] });
+  assertEquals(rappelJoinAujourdhui(hier, JEUDI), false);
+  assertEquals(prochainEnvoi(hier, JEUDI, voix)?.cle, "mellow_1");
+});
+
+Deno.test("04/12 Mellow, posteur de Join : STOP respecté, fenêtre 9 h – 20 h, samedi Mellow toujours à Join", () => {
+  const voix = { bienvenue: false, voixJoin: true, v2: true };
+  assertEquals(prochainEnvoi(recrue({ ...pretSaufMellow, relances_stop_at: "2026-12-02T00:00:00Z" }), JEUDI, voix), null);
+  assertEquals(prochainEnvoi(recrue({ ...pretSaufMellow, email: null }), JEUDI, voix), null);
+  assert(!dansFenetre(new Date("2026-12-03T20:00:00Z"), "mellow"));
+  assert(dansFenetre(JEUDI, "mellow"));
+  // Le samedi, déjà posté : sans Join, « samedi_mellow » ; avec Join, ce samedi-là reste à Join (la relance tous les
+  // 2 jours suit son cours ici).
+  const samedi = new Date("2026-12-05T10:00:00Z");
+  const poste = recrue({ ...pretSaufMellow, posts: 3, envois: [envoi("mellow_1", "mellow", "2026-12-04T10:00:00Z")] });
+  assertEquals(prochainEnvoi(poste, samedi, { bienvenue: false, v2: true })?.type, "samedi_mellow");
+  assertEquals(prochainEnvoi(poste, samedi, voix), null);
+  assertEquals(prochainEnvoi(poste, new Date("2026-12-06T10:00:00Z"), voix)?.cle, "mellow_2");
 });
 
 Deno.test("Mellow : STOP respecté", () => {

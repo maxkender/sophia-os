@@ -1,0 +1,527 @@
+{
+ "id": "mm-o107",
+ "titre": "Things that make you more interesting",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that make you more interesting, ranked #selfimprovement #mentalmaxxing #tierlist #hobbies",
+  "fr": "ce qui te rend plus intéressant, classé #developpementpersonnel #mentalmaxxing #tierlist #hobbies",
+  "de": "Dinge, die dich interessanter machen, gerankt #selbstverbesserung #mentalmaxxing #tierlist #hobbys",
+  "es": "cosas que te hacen más interesante, en ranking #superacionpersonal #mentalmaxxing #tierlist #hobbies"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/1",
+   "boite": [
+    222,
+    402,
+    636,
+    756
+   ]
+  },
+  "haut": {
+   "en": "things that make you",
+   "fr": "ce qui te rend",
+   "de": "Dinge, die dich",
+   "es": "cosas que te hacen"
+  },
+  "gros": {
+   "en": "interesting",
+   "fr": "intéressant",
+   "de": "interessant",
+   "es": "interesante"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "fr": "(classé)",
+   "de": "machen",
+   "es": "(ranking)"
+  },
+  "edition": {
+   "en": "main character edition",
+   "fr": "édition perso principal",
+   "de": "Hauptfigur-Edition",
+   "es": "edición protagonista"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7707297266737958151/1",
+     "boite": [
+      450,
+      370,
+      360,
+      350
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "fr": "prouve-moi le contraire",
+  "de": "beweis mir das Gegenteil",
+  "es": "demuéstrame lo contrario"
+ },
+ "pied": {
+  "en": "what makes you interesting?",
+  "fr": "qu’est-ce qui te rend intéressant ?",
+  "de": "was macht dich interessant?",
+  "es": "¿qué te hace interesante?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "main character",
+    "fr": "perso principal",
+    "de": "Hauptfigur",
+    "es": "protagonista"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "fr": "lire",
+      "de": "lesen",
+      "es": "leer"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "fr": "apprendre un skill",
+      "de": "etwas Neues lernen",
+      "es": "aprender algo"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "road trip",
+      "fr": "road trip",
+      "de": "Roadtrip",
+      "es": "road trip"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "interesting",
+    "fr": "intéressant",
+    "de": "spannend",
+    "es": "interesante"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "archery",
+      "fr": "tir à l’arc",
+      "de": "bogenschießen",
+      "es": "tiro con arco"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "vinyl|collecting",
+      "fr": "collection|de vinyles",
+      "de": "vinyl|sammeln",
+      "es": "coleccionar|vinilos"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "fr": "cuisiner",
+      "de": "Kochen",
+      "es": "cocinar"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "fr": "randonnée",
+      "de": "wandern",
+      "es": "senderismo"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "nice",
+    "fr": "sympa",
+    "de": "nett",
+    "es": "majo"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      910,
+      895,
+      86,
+      132
+     ],
+     "t": {
+      "en": "chess",
+      "fr": "échecs",
+      "de": "Schach",
+      "es": "ajedrez"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "fr": "un podcast",
+      "de": "ein Podcast",
+      "es": "un pódcast"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "fr": "écrire",
+      "de": "Journaling",
+      "es": "escribir|un diario"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "fr": "yoga",
+      "de": "yoga",
+      "es": "yoga"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "basic",
+    "fr": "basique",
+    "de": "basic",
+    "es": "básico"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "fr": "un film",
+      "de": "ein Film",
+      "es": "una peli"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "fr": "nouvelle tenue",
+      "de": "neues Outfit",
+      "es": "outfit nuevo"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "coffee",
+      "fr": "café",
+      "de": "Kaffee",
+      "es": "café"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "fr": "grasse mat’",
+      "de": "ausschlafen",
+      "es": "dormir de más"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "boring",
+    "fr": "ennuyeux",
+    "de": "langweilig",
+    "es": "aburrido"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "fr": "gaming|toute la journée",
+      "de": "Gaming|den ganzen Tag",
+      "es": "gaming|todo el día"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "fr": "checker|les likes",
+      "de": "Likes|checken",
+      "es": "mirar likes"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube",
+      "fr": "youtube",
+      "de": "YouTube",
+      "es": "youtube"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "fr": "grignoter",
+      "de": "snacks",
+      "es": "picar algo"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "NPC",
+   "fr": "PNJ",
+   "de": "NPC",
+   "es": "NPC"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "fr": "scroller sans fin",
+     "de": "Doomscrolling",
+     "es": "scroll infinito"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "fr": "reels à l’infini",
+     "de": "endlose Reels",
+     "es": "reels sin fin"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "fr": "applis de paris",
+     "de": "Wett-Apps",
+     "es": "apps de apuestas"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "de": "deine Wahl|(kommentiere)",
+     "es": "tu opción|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 27/11 : full test, accroche « things that X », thème être intéressant. Langues en, fr, de, es ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

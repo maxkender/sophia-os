@@ -1,0 +1,731 @@
+{
+ "id": "kx-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7702569683131747602",
+  "vues": 61500,
+  "publie_le": "2026-10-30",
+  "accroche": "HOW TO BECOME MORE ATTRACTIVE"
+ },
+ "titre": {
+  "en": "How to become more attractive",
+  "sr": "Kako da postaneš privlačniji",
+  "hu": "Hogyan legyél vonzóbb",
+  "it": "Come diventare più attraente",
+  "ro": "Cum să devii mai atrăgător",
+  "de": "Wie du attraktiver wirst",
+  "tr": "Nasıl daha çekici olunur"
+ },
+ "legendes": {
+  "en": "Small habits can improve your overall appearance 🔥 #GlowUp #glowuptips #SelfImprovement #groomingtips #attractiveness",
+  "sr": "Male navike mogu da poboljšaju tvoj izgled 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Apró szokások is javíthatnak a kinézeteden 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Piccole abitudini possono migliorare il tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Obiceiurile mici îți pot îmbunătăți aspectul 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Kleine Gewohnheiten können dein Aussehen verbessern 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Küçük alışkanlıklar görünümünü güzelleştirebilir 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "original sound - ✩°｡⋆⸜ 🎧",
+  "url": "https://www.tiktok.com/music/original-sound-7266917829617273643"
+ },
+ "notes": "Remake de son post « HOW TO BECOME MORE ATTRACTIVE » (30/10, 61,5 k vues, rang 8 du manifeste), même musique. SES slides 1, 3, 4 et 5 au pixel près, son personnage compris ; son gabarit à quatre points numérotés par slide (titre en Oswald, `titre` avec `police: \"oswald\"` et sans ombre ; points en Poppins 400, `texte` avec `police: \"fin\"` ; son trait rouge sous le titre gardé tel quel), ajoutés à l'atelier le 3/12. Retirées : sa slide 2 (« JAWLINE » : « tongue posture », du mewing) et sa slide 6 (« Eyebrows » : minoxidil, un médicament, et Vaseline). « Lemon balm: relieve intestinal spasms » (médical) → « A calming herbal tea. » ; « Derma roller: stimulate the scalp » → « Use gently, keep it clean. » ; « No shampoo » → « Less shampoo ». Sa case LooksLab (« Hair analysis », captures, logo, « LINK IN MY BIO ») devient la case Calyra : « Eat enough protein », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (3/12).",
+ "images": {
+  "images/source/7702569683131747602/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7702569683131747602",
+   "slide": 1
+  },
+  "images/source/7702569683131747602/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7702569683131747602",
+   "slide": 3
+  },
+  "images/source/7702569683131747602/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7702569683131747602",
+   "slide": 4
+  },
+  "images/source/7702569683131747602/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7702569683131747602",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702569683131747602/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      120,
+      175,
+      1200,
+      580
+     ],
+     "taille": 205
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nBECOME MORE\n{ATTRACTIVE}"
+   },
+   "sr": {
+    "t": "KAKO DA\nPOSTANEŠ\n{PRIVLAČNIJI}"
+   },
+   "hu": {
+    "t": "HOGYAN\nLEGYÉL\n{VONZÓBB}"
+   },
+   "it": {
+    "t": "COME\nDIVENTARE\n{PIÙ ATTRAENTE}"
+   },
+   "ro": {
+    "t": "CUM SĂ\nDEVII\n{MAI ATRĂGĂTOR}"
+   },
+   "de": {
+    "t": "WIE DU\n{ATTRAKTIVER}\nWIRST"
+   },
+   "tr": {
+    "t": "NASIL\n{DAHA ÇEKİCİ}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7702569683131747602/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      134,
+      1240,
+      162
+     ],
+     "taille": 140,
+     "police": "oswald",
+     "ombre": false
+    },
+    {
+     "id": "a1",
+     "type": "texte",
+     "box": [
+      236,
+      398,
+      480,
+      90
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a2",
+     "type": "texte",
+     "box": [
+      902,
+      398,
+      530,
+      90
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a3",
+     "type": "texte",
+     "box": [
+      256,
+      1088,
+      460,
+      92
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a4",
+     "type": "texte",
+     "box": [
+      921,
+      1088,
+      512,
+      95
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "c1",
+     "type": "legende",
+     "box": [
+      87,
+      985,
+      700,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c2",
+     "type": "legende",
+     "box": [
+      740,
+      985,
+      690,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c3",
+     "type": "legende",
+     "box": [
+      87,
+      1680,
+      700,
+      75
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c4",
+     "type": "legende",
+     "box": [
+      740,
+      1680,
+      690,
+      75
+     ],
+     "taille": 36
+    }
+   ],
+   "en": {
+    "t": "Debloat / lean face",
+    "a1": "Lemon balm",
+    "c1": "A calming herbal tea.",
+    "a2": "Eat bananas",
+    "c2": "Rich in potassium.",
+    "a3": "Cardio",
+    "c3": "Supports a leaner look.",
+    "a4": "Cut junk food",
+    "c4": "Fewer empty calories."
+   },
+   "sr": {
+    "t": "Bez nadutosti / uže lice",
+    "a1": "Matičnjak",
+    "c1": "Umirujući biljni čaj.",
+    "a2": "Jedi banane",
+    "c2": "Bogate kalijumom.",
+    "a3": "Kardio",
+    "c3": "Za zategnutiji izgled.",
+    "a4": "Manje brze hrane",
+    "c4": "Manje praznih kalorija."
+   },
+   "hu": {
+    "t": "Puffadás ellen",
+    "a1": "Citromfű",
+    "c1": "Nyugtató gyógytea.",
+    "a2": "Egyél banánt",
+    "c2": "Sok benne a kálium.",
+    "a3": "Kardió",
+    "c3": "A szálkásabb külsőért.",
+    "a4": "Kevesebb gyorskaja",
+    "c4": "Kevesebb üres kalória."
+   },
+   "it": {
+    "t": "Viso asciutto",
+    "a1": "Melissa",
+    "c1": "Una tisana rilassante.",
+    "a2": "Mangia banane",
+    "c2": "Ricche di potassio.",
+    "a3": "Cardio",
+    "c3": "Per un aspetto più asciutto.",
+    "a4": "Meno junk food",
+    "c4": "Meno calorie vuote."
+   },
+   "ro": {
+    "t": "Fără balonare",
+    "a1": "Roiniță",
+    "c1": "Un ceai de plante liniștitor.",
+    "a2": "Mănâncă banane",
+    "c2": "Bogate în potasiu.",
+    "a3": "Cardio",
+    "c3": "Pentru un aspect mai suplu.",
+    "a4": "Mai puțin fast-food",
+    "c4": "Mai puține calorii goale."
+   },
+   "de": {
+    "t": "Abschwellen",
+    "a1": "Zitronenmelisse",
+    "c1": "Ein beruhigender Kräutertee.",
+    "a2": "Iss Bananen",
+    "c2": "Reich an Kalium.",
+    "a3": "Cardio",
+    "c3": "Für einen schlankeren Look.",
+    "a4": "Weniger Junkfood",
+    "c4": "Weniger leere Kalorien."
+   },
+   "tr": {
+    "t": "Daha ince hatlar",
+    "a1": "Melisa",
+    "c1": "Rahatlatıcı bir bitki çayı.",
+    "a2": "Muz ye",
+    "c2": "Potasyum açısından zengin.",
+    "a3": "Kardiyo",
+    "c3": "Daha fit bir görünüm için.",
+    "a4": "Daha az abur cubur",
+    "c4": "Daha az boş kalori."
+   }
+  },
+  {
+   "image": "images/source/7702569683131747602/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      134,
+      1240,
+      166
+     ],
+     "taille": 150,
+     "police": "oswald",
+     "ombre": false
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      40,
+      1188,
+      680,
+      458
+     ]
+    },
+    {
+     "id": "a1",
+     "type": "texte",
+     "box": [
+      236,
+      398,
+      480,
+      90
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a2",
+     "type": "texte",
+     "box": [
+      902,
+      398,
+      530,
+      90
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a3",
+     "type": "texte",
+     "box": [
+      256,
+      1088,
+      460,
+      92
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a4",
+     "type": "texte",
+     "box": [
+      921,
+      1088,
+      512,
+      95
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "c1",
+     "type": "legende",
+     "box": [
+      87,
+      985,
+      700,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c2",
+     "type": "legende",
+     "box": [
+      740,
+      985,
+      690,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c3",
+     "type": "legende",
+     "box": [
+      20,
+      1648,
+      700,
+      110
+     ],
+     "taille": 34
+    },
+    {
+     "id": "c4",
+     "type": "legende",
+     "box": [
+      740,
+      1655,
+      690,
+      100
+     ],
+     "taille": 36
+    }
+   ],
+   "en": {
+    "t": "Healthy hair",
+    "a1": "Egg mask",
+    "c1": "Deep conditions dry hair.",
+    "a2": "Derma roller",
+    "c2": "Use gently, keep it clean.",
+    "a3": "Eat enough protein",
+    "c3": "Hair is made of keratin, a protein. The Calyra app shows your protein from one photo.",
+    "a4": "Less shampoo",
+    "c4": "Wash according to your scalp's needs.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "Zdrava kosa",
+    "a1": "Maska od jaja",
+    "c1": "Neguje suvu kosu.",
+    "a2": "Derma roler",
+    "c2": "Nežno, i uvek čist.",
+    "a3": "Dovoljno proteina",
+    "c3": "Kosa je građena od keratina, proteina. Aplikacija Calyra ti sa jedne slike pokaže proteine.",
+    "a4": "Manje šampona",
+    "c4": "Peri kosu prema potrebama kože glave.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "Egészséges haj",
+    "a1": "Tojásos pakolás",
+    "c1": "Ápolja a száraz hajat.",
+    "a2": "Dermaroller",
+    "c2": "Óvatosan, mindig tisztán.",
+    "a3": "Elég fehérje",
+    "c3": "A haj keratinból, egy fehérjéből áll. A Calyra alkalmazás egy fotóból mutatja a fehérjét.",
+    "a4": "Kevesebb sampon",
+    "c4": "Annyit moss, amennyit a fejbőröd kíván.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "Capelli sani",
+    "a1": "Maschera all'uovo",
+    "c1": "Nutre i capelli secchi.",
+    "a2": "Derma roller",
+    "c2": "Con delicatezza, sempre pulito.",
+    "a3": "Più proteine",
+    "c3": "I capelli sono cheratina, una proteina. L'app Calyra ti mostra le proteine da una foto.",
+    "a4": "Meno shampoo",
+    "c4": "Lavali secondo le esigenze della cute.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Păr sănătos",
+    "a1": "Mască cu ou",
+    "c1": "Hrănește părul uscat.",
+    "a2": "Derma roller",
+    "c2": "Cu grijă, mereu curat.",
+    "a3": "Destule proteine",
+    "c3": "Părul e făcut din keratină, o proteină. Aplicația Calyra îți arată proteinele dintr-o poză.",
+    "a4": "Mai puțin șampon",
+    "c4": "Spală-te după nevoile scalpului.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "Gesunde Haare",
+    "a1": "Ei-Maske",
+    "c1": "Pflegt trockenes Haar.",
+    "a2": "Dermaroller",
+    "c2": "Sanft und immer sauber.",
+    "a3": "Genug Protein",
+    "c3": "Haare sind aus Keratin, einem Protein. Die Calyra-App zeigt dein Protein per Foto.",
+    "a4": "Weniger Shampoo",
+    "c4": "Wasch sie, wie deine Kopfhaut es braucht.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "Sağlıklı saç",
+    "a1": "Yumurta maskesi",
+    "c1": "Kuru saçı besler.",
+    "a2": "Derma roller",
+    "c2": "Nazikçe, hep temiz tut.",
+    "a3": "Yeterli protein",
+    "c3": "Saç, bir protein olan keratinden oluşur. Calyra uygulaması proteini fotoğraftan gösterir.",
+    "a4": "Daha az şampuan",
+    "c4": "Saçını derinin ihtiyacına göre yıka.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7702569683131747602/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      134,
+      1240,
+      166
+     ],
+     "taille": 150,
+     "police": "oswald",
+     "ombre": false
+    },
+    {
+     "id": "a1",
+     "type": "texte",
+     "box": [
+      236,
+      398,
+      480,
+      90
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a2",
+     "type": "texte",
+     "box": [
+      902,
+      398,
+      530,
+      90
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a3",
+     "type": "texte",
+     "box": [
+      256,
+      1088,
+      460,
+      92
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "a4",
+     "type": "texte",
+     "box": [
+      921,
+      1088,
+      512,
+      95
+     ],
+     "taille": 58,
+     "align": "gauche",
+     "police": "fin",
+     "lignes": 1
+    },
+    {
+     "id": "c1",
+     "type": "legende",
+     "box": [
+      87,
+      985,
+      700,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c2",
+     "type": "legende",
+     "box": [
+      740,
+      985,
+      690,
+      62
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c3",
+     "type": "legende",
+     "box": [
+      87,
+      1680,
+      700,
+      75
+     ],
+     "taille": 36
+    },
+    {
+     "id": "c4",
+     "type": "legende",
+     "box": [
+      740,
+      1680,
+      690,
+      75
+     ],
+     "taille": 36
+    }
+   ],
+   "en": {
+    "t": "Healthy skin",
+    "a1": "Face cream",
+    "c1": "Moisturizes and calms skin.",
+    "a2": "Eat carrots",
+    "c2": "Rich in beta-carotene.",
+    "a3": "Fewer sweets",
+    "c3": "Limit excess sugar.",
+    "a4": "Ginger tea",
+    "c4": "Contains natural antioxidants."
+   },
+   "sr": {
+    "t": "Zdrava koža",
+    "a1": "Krema za lice",
+    "c1": "Hidrira i smiruje kožu.",
+    "a2": "Jedi šargarepu",
+    "c2": "Bogata beta-karotenom.",
+    "a3": "Manje slatkiša",
+    "c3": "Ograniči višak šećera.",
+    "a4": "Čaj od đumbira",
+    "c4": "Sadrži prirodne antioksidante."
+   },
+   "hu": {
+    "t": "Egészséges bőr",
+    "a1": "Arckrém",
+    "c1": "Hidratál és nyugtat.",
+    "a2": "Egyél répát",
+    "c2": "Sok benne a béta-karotin.",
+    "a3": "Kevesebb édesség",
+    "c3": "Kevesebb hozzáadott cukor.",
+    "a4": "Gyömbértea",
+    "c4": "Természetes antioxidánsokat tartalmaz."
+   },
+   "it": {
+    "t": "Pelle sana",
+    "a1": "Crema viso",
+    "c1": "Idrata e lenisce la pelle.",
+    "a2": "Mangia carote",
+    "c2": "Ricche di betacarotene.",
+    "a3": "Meno dolci",
+    "c3": "Limita lo zucchero in eccesso.",
+    "a4": "Tè allo zenzero",
+    "c4": "Contiene antiossidanti naturali."
+   },
+   "ro": {
+    "t": "Piele sănătoasă",
+    "a1": "Cremă de față",
+    "c1": "Hidratează și calmează pielea.",
+    "a2": "Mănâncă morcovi",
+    "c2": "Bogați în beta-caroten.",
+    "a3": "Mai puține dulciuri",
+    "c3": "Limitează zahărul în exces.",
+    "a4": "Ceai de ghimbir",
+    "c4": "Conține antioxidanți naturali."
+   },
+   "de": {
+    "t": "Gesunde Haut",
+    "a1": "Gesichtscreme",
+    "c1": "Spendet Feuchtigkeit, beruhigt.",
+    "a2": "Iss Karotten",
+    "c2": "Reich an Beta-Carotin.",
+    "a3": "Weniger Süßes",
+    "c3": "Weniger Zucker im Alltag.",
+    "a4": "Ingwertee",
+    "c4": "Enthält natürliche Antioxidantien."
+   },
+   "tr": {
+    "t": "Sağlıklı cilt",
+    "a1": "Yüz kremi",
+    "c1": "Cildi nemlendirir, yatıştırır.",
+    "a2": "Havuç ye",
+    "c2": "Beta karoten açısından zengin.",
+    "a3": "Daha az tatlı",
+    "c3": "Fazla şekeri sınırla.",
+    "a4": "Zencefil çayı",
+    "c4": "Doğal antioksidanlar içerir."
+   }
+  }
+ ]
+}

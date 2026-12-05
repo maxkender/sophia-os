@@ -1,0 +1,527 @@
+{
+ "id": "mm-o114",
+ "titre": "Cheap hobbies ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "cheap hobbies, ranked by how much they give back #hobbies #mentalmaxxing #tierlist #cheaphobbies",
+  "es": "hobbies baratos, según lo que te dan #hobbies #mentalmaxxing #tierlist #ahorro",
+  "pt-BR": "hobbies baratos, pelo que te devolvem #hobbies #mentalmaxxing #tierlist #economia",
+  "fr": "hobbies pas chers, classés selon ce qu’ils t’apportent #hobbies #mentalmaxxing #tierlist #petitbudget"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7698939556371975431/4",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "cheap hobbies",
+   "es": "hobbies baratos",
+   "pt-BR": "hobbies baratos",
+   "fr": "hobbies pas chers"
+  },
+  "gros": {
+   "en": "ranked",
+   "es": "rankeados",
+   "pt-BR": "ranqueados",
+   "fr": "classés"
+  },
+  "bas": {
+   "en": "(under $10)",
+   "es": "(casi gratis)",
+   "pt-BR": "(quase de graça)",
+   "fr": "(presque gratuits)"
+  },
+  "edition": {
+   "en": "broke edition",
+   "es": "edición sin dinero",
+   "pt-BR": "edição sem grana",
+   "fr": "édition fauché"
+  },
+  "par_langue": {
+   "es": {
+    "image": {
+     "src": "7697820355800370448/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my hobbies",
+  "es": "califica mis hobbies",
+  "pt-BR": "avalia meus hobbies",
+  "fr": "note mes hobbies"
+ },
+ "pied": {
+  "en": "what’s your cheapest hobby?",
+  "es": "¿cuál es tu hobby más barato?",
+  "pt-BR": "qual seu hobby mais barato?",
+  "fr": "c’est quoi ton hobby le moins cher ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "life-changing",
+    "es": "te cambia la vida",
+    "pt-BR": "muda sua vida",
+    "fr": "change ta vie"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "es": "leer",
+      "pt-BR": "ler",
+      "fr": "lire"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a long walk",
+      "es": "un paseo|largo",
+      "pt-BR": "uma longa|caminhada",
+      "fr": "une longue|marche"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "es": "escribir|un diario",
+      "pt-BR": "diário",
+      "fr": "écrire"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "es": "genial",
+    "pt-BR": "ótimo",
+    "fr": "top"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      910,
+      895,
+      86,
+      132
+     ],
+     "t": {
+      "en": "chess",
+      "es": "ajedrez",
+      "pt-BR": "xadrez",
+      "fr": "échecs"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "es": "cocinar",
+      "pt-BR": "cozinhar",
+      "fr": "cuisiner"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "gardening",
+      "es": "jardinería",
+      "pt-BR": "jardinagem",
+      "fr": "jardinage"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "es": "pesas",
+      "pt-BR": "musculação",
+      "fr": "muscu"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "es": "bien",
+    "pt-BR": "bom",
+    "fr": "bien"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "es": "yoga",
+      "pt-BR": "yoga",
+      "fr": "yoga"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "es": "un pódcast",
+      "pt-BR": "um podcast",
+      "fr": "un podcast"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "es": "un álbum entero",
+      "pt-BR": "um álbum inteiro",
+      "fr": "un album entier"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "walking alone",
+      "es": "caminar solo",
+      "pt-BR": "andar sozinho",
+      "fr": "marcher seul"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "es": "meh",
+    "pt-BR": "meh",
+    "fr": "bof"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "vinyl|collecting",
+      "es": "coleccionar|vinilos",
+      "pt-BR": "colecionar|vinil",
+      "fr": "collection|de vinyles"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "archery",
+      "es": "tiro con arco",
+      "pt-BR": "tiro com arco",
+      "fr": "tir à l’arc"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "pc building",
+      "es": "montar un pc",
+      "pt-BR": "montar um pc",
+      "fr": "monter un pc"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café hopping",
+      "es": "ruta de|cafeterías",
+      "pt-BR": "rolê|de cafés",
+      "fr": "tournée|des cafés"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "secretly expensive",
+    "es": "caro en secreto",
+    "pt-BR": "caro escondido",
+    "fr": "cher en vrai"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "es": "compras|online",
+      "pt-BR": "compras|online",
+      "fr": "shopping|en ligne"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming",
+      "es": "gaming",
+      "pt-BR": "games",
+      "fr": "gaming"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "takeout|again",
+      "es": "pedir comida|otra vez",
+      "pt-BR": "delivery|de novo",
+      "fr": "encore|à emporter"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "cheat meals",
+      "es": "cheat meals",
+      "pt-BR": "cheat meal",
+      "fr": "cheat meals"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "money pit",
+   "es": "pozo sin fondo",
+   "pt-BR": "poço sem fundo",
+   "fr": "gouffre à fric"
+  },
+  "cases": [
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "es": "apps de apuestas",
+     "pt-BR": "apps de aposta",
+     "fr": "applis de paris"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "es": "scroll infinito",
+     "pt-BR": "doomscrolling",
+     "fr": "scroller sans fin"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "es": "reels sin fin",
+     "pt-BR": "reels infinitos",
+     "fr": "reels à l’infini"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 29/11 : full test, accroche « X ranked », thème hobbies pas chers. Langues en, es, pt-BR, fr ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

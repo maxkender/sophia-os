@@ -1,0 +1,264 @@
+{
+ "post_id": "var-dopamine-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to reset your",
+      "dopamine"
+     ],
+     "texte": "10/10 Gewohnheiten, um dein Dopamin auf null zu setzen"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "texte": "(die Wissenschaft stimmt zu)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09b9c364.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       1110
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "take cold showers"
+     ],
+     "texte": "Langeweile [[aushalten]]"
+    },
+    "T2": {
+     "en": [
+      "I KNOW everyone says this, but cold water raises",
+      "your dopamine for hours after you get out"
+     ],
+     "texte": "in einer Studie gaben sich viele lieber [[einen Stromschlag]], als 15 Min nur nachzudenken"
+    },
+    "T3": {
+     "en": [
+      "it's the opposite of",
+      "scrolling, the",
+      "discomfort comes",
+      "first and the reward",
+      "comes after"
+     ],
+     "texte": "wir können [[nichts tun]] nicht mehr, das Handy füllt jede Lücke"
+    },
+    "T4": {
+     "en": [
+      "that's how you reset your dopamine, your brain gets",
+      "used to doing the hard thing first"
+     ],
+     "texte": "10 Min ohne Bildschirm, einfach aus dem Fenster schauen. erst komisch, [[dann erholsam]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0d1c3c38.jpg",
+      "boite": [
+       0,
+       900,
+       1760,
+       1530
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop stacking your dopamine"
+     ],
+     "texte": "Handy [[in ein anderes Zimmer]]"
+    },
+    "T2": {
+     "en": [
+      "music at the gym, a snack while you study, a show",
+      "while you eat, your phone during everything"
+     ],
+     "texte": "in einer Studie schnitten Leute mit dem Handy im Nebenraum [[besser bei den Tests ab]]"
+    },
+    "T3": {
+     "en": [
+      "when every activity",
+      "comes with a bonus",
+      "hit, the activity itself",
+      "starts feeling boring"
+     ],
+     "texte": "selbst aus und umgedreht auf dem Tisch [[frisst es Aufmerksamkeit]]"
+    },
+    "T4": {
+     "en": [
+      "do one thing on its own",
+      "and let it be enough,",
+      "that's how normal",
+      "things start feeling",
+      "good again"
+     ],
+     "texte": "wenn du lernst oder liest, lass es woanders, dann [[wartet dein Kopf nicht mehr drauf]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_16767d8f.jpg",
+      "boite": [
+       500,
+       0,
+       1760,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "start lifting weights"
+     ],
+     "texte": "[[Benachrichtigungen]] aus"
+    },
+    "T2": {
+     "en": [
+      "you can actually see yourself getting better, a little",
+      "more weight every week"
+     ],
+     "texte": "eine Studie testete eine Woche mit und eine Woche [[ohne Benachrichtigungen]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets",
+      "dopamine from real",
+      "progress"
+     ],
+     "texte": "mit ihnen: [[mehr Unaufmerksamkeit]]"
+    },
+    "T4": {
+     "en": [
+      "instead of from likes",
+      "and views that",
+      "disappear in a second"
+     ],
+     "texte": "lass nur Nachrichten von [[echten Menschen]] an"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_05a7020e.jpg",
+      "boite": [
+       0,
+       450,
+       1664,
+       1800
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read a book everyday"
+     ],
+     "texte": "deine [[Neugier]] füttern"
+    },
+    "T2": {
+     "en": [
+      "scrolling gives you a tiny hit",
+      "of dopamine every few",
+      "seconds, so anything slower",
+      "feels boring"
+     ],
+     "texte": "wenn dich etwas neugierig macht, springt dein [[Belohnungssystem]] an und du merkst es dir besser"
+    },
+    "T3": {
+     "en": [
+      "i used to scroll all day until i",
+      "found this which blocks my",
+      "apps until i read for 20",
+      "minutes"
+     ],
+     "texte": "was mein Scrollen ersetzt hat: ein Buch, Podcasts und [[die Sophia-App]], wenn ich doch zum Handy greife"
+    },
+    "T4": {
+     "en": [
+      "books do the opposite, they",
+      "train your brain to focus and",
+      "wait for the payoff"
+     ],
+     "texte": "heute: [[der Urknall]]. ich denk heute Abend noch drüber nach"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "get sunlight first thing in the",
+      "morning"
+     ],
+     "texte": "Musik hören, die dir [[Gänsehaut]] macht"
+    },
+    "T2": {
+     "en": [
+      "your brain is made to wake up with daylight, not",
+      "with a screen"
+     ],
+     "texte": "bei Gänsehaut [[schüttet dein Gehirn Dopamin aus]], im Scan gemessen"
+    },
+    "T3": {
+     "en": [
+      "go outside for 10",
+      "minutes before you",
+      "check your phone,",
+      "even if it's cloudy"
+     ],
+     "texte": "hör ein ganzes Album, [[ohne nebenbei was zu machen]], auch ohne Handy"
+    },
+    "T4": {
+     "en": [
+      "you start the day with natural dopamine instead of",
+      "getting it from your feed"
+     ],
+     "texte": "das ist Freude an [[etwas Echtem]], nicht an einem Feed, der nie aufhört"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_01ab08c9.jpg",
+      "boite": [
+       0,
+       1150,
+       1504,
+       1150
+      ]
+     }
+    }
+   }
+  }
+ }
+}

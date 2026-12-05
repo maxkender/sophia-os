@@ -1,0 +1,527 @@
+{
+ "id": "mm-o077",
+ "titre": "how to fix your attention span",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "attention span fixes, ranked by how fast they work #focus #mentalmaxxing #tierlist #attentionspan",
+  "fr": "comment réparer ta capacité d’attention, classé par efficacité #concentration #mentalmaxxing #tierlist #focus",
+  "de": "so bekommst du deinen Fokus zurück, nach Wirkung gerankt #fokus #mentalmaxxing #tierlist #konzentration",
+  "tr": "dikkat süreni düzeltmenin yolları, işe yarayana göre #odak #mentalmaxxing #tierlist #dikkat"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7693499744651414836/1",
+   "boite": [
+    230,
+    370,
+    640,
+    420
+   ]
+  },
+  "haut": {
+   "en": "how to fix your",
+   "fr": "comment réparer ta",
+   "de": "so bekommst du",
+   "tr": "dikkat süreni"
+  },
+  "gros": {
+   "en": "attention",
+   "fr": "capacité",
+   "de": "deinen Fokus",
+   "tr": "nasıl"
+  },
+  "bas": {
+   "en": "span",
+   "fr": "d’attention",
+   "de": "zurück",
+   "tr": "düzeltirsin"
+  },
+  "edition": {
+   "en": "ranked by what works",
+   "fr": "classé par efficacité",
+   "de": "nach Wirkung gerankt",
+   "tr": "işe yarayana göre"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/6",
+     "boite": [
+      160,
+      400,
+      780,
+      500
+     ]
+    },
+    "mise": "collage"
+   },
+   "de": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my fixes",
+  "fr": "note mes astuces",
+  "de": "bewerte meine Tipps",
+  "tr": "yöntemlerimi puanla"
+ },
+ "pied": {
+  "en": "how long can you focus?",
+  "fr": "tu tiens combien de temps ?",
+  "de": "wie lange kannst du dich konzentrieren?",
+  "tr": "kaç dakika odaklanabiliyorsun?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "fixes it fast",
+    "fr": "répare vite",
+    "de": "hilft sofort",
+    "tr": "hemen düzeltir"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep work|blocks",
+      "fr": "blocs de|travail profond",
+      "de": "Deep-Work-|Blöcke",
+      "tr": "derin çalışma|blokları"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|long books",
+      "fr": "lire des|pavés",
+      "de": "lange Bücher|lesen",
+      "tr": "uzun kitap|okumak"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a 10 min walk",
+      "fr": "10 min de marche",
+      "de": "10 Min. gehen",
+      "tr": "10 dk yürüyüş"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "fr": "marche",
+    "de": "wirkt",
+    "tr": "işe yarar"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "pomodoro",
+      "fr": "pomodoro",
+      "de": "Pomodoro",
+      "tr": "pomodoro"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "10 min|of silence",
+      "fr": "10 min|de silence",
+      "de": "10 Min.|Stille",
+      "tr": "10 dk|sessizlik"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "writing the task|by hand",
+      "fr": "écrire la tâche|à la main",
+      "de": "die Aufgabe|von Hand schreiben",
+      "tr": "görevi elle|yazmak"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "fr": "téléphone dans|une autre pièce",
+      "de": "Handy in einem|anderen Raum",
+      "tr": "telefon|başka odada"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "fr": "aide",
+    "de": "hilft",
+    "tr": "yardım eder"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      246,
+      1044,
+      186,
+      184
+     ],
+     "t": {
+      "en": "music, no lyrics",
+      "fr": "musique sans paroles",
+      "de": "Musik ohne Text",
+      "tr": "sözsüz müzik"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      742,
+      739,
+      230,
+      94
+     ],
+     "t": {
+      "en": "focus mode on",
+      "fr": "mode focus",
+      "de": "Fokus-Modus an",
+      "tr": "odak modu açık"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      630,
+      35,
+      145,
+      175
+     ],
+     "t": {
+      "en": "zero noise",
+      "fr": "zéro bruit",
+      "de": "null Lärm",
+      "tr": "sıfır gürültü"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "box breathing",
+      "fr": "respiration carrée",
+      "de": "Box Breathing",
+      "tr": "kutu nefesi"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "fr": "à peine",
+    "de": "kaum",
+    "tr": "pek değil"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "lofi all day",
+      "fr": "lofi toute|la journée",
+      "de": "lofi den|ganzen tag",
+      "tr": "bütün gün|lofi"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "fr": "café",
+      "de": "kaffee",
+      "tr": "kahve"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "“study with me”|lives",
+      "fr": "lives|« study with me »",
+      "de": "„Study with me“-|Lives",
+      "tr": "“study with me”|yayınları"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "active recall",
+      "fr": "se tester",
+      "de": "aktives Abrufen",
+      "tr": "aktif hatırlama"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes it worse",
+    "fr": "empire",
+    "de": "macht’s schlimmer",
+    "tr": "kötüleştirir"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "five coffees",
+      "fr": "cinq cafés",
+      "de": "fünf Kaffees",
+      "tr": "beş kahve"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music|with lyrics",
+      "fr": "musique|avec paroles",
+      "de": "Musik|mit Text",
+      "tr": "sözlü|müzik"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "videos in|the background",
+      "fr": "vidéos en|fond",
+      "de": "Videos im|Hintergrund",
+      "tr": "arka planda|video"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|“breaks”",
+      "fr": "« pauses »|gaming",
+      "de": "Gaming-|„Pausen“",
+      "tr": "oyun|“molası”"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "destroys it",
+   "fr": "la détruit",
+   "de": "zerstört ihn",
+   "tr": "yok eder"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "“just one reel”",
+     "fr": "« juste un reel »",
+     "de": "„nur ein Reel“",
+     "tr": "“sadece bir reel”"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     273,
+     848,
+     94,
+     94
+    ],
+    "t": {
+     "en": "doomscrolling|in bed",
+     "fr": "scroller|au lit",
+     "de": "Doomscrolling|im Bett",
+     "tr": "yatakta|scroll"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "comparing|on reels",
+     "fr": "se comparer|sur les reels",
+     "de": "Vergleichen|auf Reels",
+     "tr": "reels’te|kıyaslamak"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "de": "deine Wahl|(kommentiere)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 19/11 : full test, accroche « how to fix your X » (forme de @mentalapp), thème focus. Langues en, fr, de, tr ; couverture propre à chaque langue (en titre_haut cerveau gris, fr collage homme multitâche, de classique aura rouge, tr classique homme au casque). cta A (1re case du S+)."
+}

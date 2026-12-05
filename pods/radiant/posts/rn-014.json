@@ -1,0 +1,1194 @@
+{
+ "id": "rn-014",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7707087315465751840",
+  "vues": 11200,
+  "publie_le": "2026-11-12",
+  "accroche": "healthy meals inspo"
+ },
+ "titre": {
+  "en": "simple meals i actually look forward to",
+  "hu": "egyszerű ételek, amiket tényleg várok",
+  "sr": "jednostavni obroci kojima se zaista radujem",
+  "it": "pasti semplici che aspetto davvero",
+  "ro": "mese simple pe care chiar le aștept",
+  "pt-BR": "refeições simples que eu amo comer",
+  "tr": "gerçekten sabırsızlandığım basit yemekler"
+ },
+ "legendes": {
+  "en": "#healthyfoodinspo #healthymealprep #cleanfood",
+  "hu": "#ételinspiráció #mealprep #tisztaétkezés",
+  "sr": "#inspiracijazahranu #mealprep #čistaishrana",
+  "it": "#ispirazionecibo #mealprep #cibopulito",
+  "ro": "#inspiratiemancare #mealprep #mancarecurata",
+  "pt-BR": "#inspiracaodecomida #marmitasaudavel #comidadeverdade",
+  "tr": "#yemekilhamı #mealprep #temizbeslenme"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7443310964546112311"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, « simple meals i actually look forward to », sur SES slides de son post « healthy meals inspo » (11,2 k vues, 12/11 : Breakfast, Lunch, Snack, Dessert, une phrase en lettres fines et un rang de petites étiquettes). SANS IA : ses 5 slides au pixel près, ses textes effacés par retouche et réécrits en Figtree / TikTok Sans dans les 7 langues ; la petite marque verticale du tapis de course du milieu effacée ; le nouveau titre posé sur les lignes du sien. Slide 6 AJOUTÉE : la page Calyra de rn-001.",
+ "images": {
+  "images/source/7707087315465751840/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707087315465751840",
+   "slide": 1
+  },
+  "images/source/7707087315465751840/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707087315465751840",
+   "slide": 2
+  },
+  "images/source/7707087315465751840/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707087315465751840",
+   "slide": 3
+  },
+  "images/source/7707087315465751840/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707087315465751840",
+   "slide": 4
+  },
+  "images/source/7707087315465751840/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707087315465751840",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7707087315465751840/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      453,
+      873,
+      187,
+      172
+     ],
+     "ecrire": [
+      465,
+      885,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 43.5,
+     "pas": 1.24
+    }
+   ],
+   "en": {
+    "couv": "simple meals\ni actually\nlook forward to"
+   },
+   "hu": {
+    "couv": "egyszerű\nételek, amiket\ntényleg várok"
+   },
+   "sr": {
+    "couv": "jednostavni\nobroci kojima\nse zaista radujem"
+   },
+   "it": {
+    "couv": "pasti\nsemplici che\naspetto davvero"
+   },
+   "ro": {
+    "couv": "mese simple\npe care chiar\nle aștept"
+   },
+   "pt-BR": {
+    "couv": "refeições\nsimples que\neu amo comer"
+   },
+   "tr": {
+    "couv": "gerçekten\nsabırsızlandığım\nbasit yemekler"
+   }
+  },
+  {
+   "image": "images/source/7707087315465751840/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      270,
+      1263,
+      568,
+      110
+     ],
+     "ecrire": [
+      64,
+      1274,
+      980,
+      148
+     ],
+     "taille": 122
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      78,
+      1393,
+      936,
+      126
+     ],
+     "ecrire": [
+      46,
+      1404,
+      1000,
+      132
+     ],
+     "taille": 54,
+     "pas": 1.15
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      99,
+      1755,
+      82,
+      31
+     ],
+     "ecrire": [
+      40,
+      1766,
+      200,
+      26
+     ],
+     "taille": 16.5,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      324,
+      1755,
+      50,
+      35
+     ],
+     "ecrire": [
+      249,
+      1766,
+      200,
+      26
+     ],
+     "taille": 16.5,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      521,
+      1755,
+      60,
+      31
+     ],
+     "ecrire": [
+      451,
+      1766,
+      200,
+      26
+     ],
+     "taille": 16.5,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "phrase",
+     "box": [
+      725,
+      1755,
+      70,
+      31
+     ],
+     "ecrire": [
+      660,
+      1766,
+      200,
+      26
+     ],
+     "taille": 16.5,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "phrase",
+     "box": [
+      931,
+      1756,
+      70,
+      30
+     ],
+     "ecrire": [
+      871,
+      1766,
+      190,
+      26
+     ],
+     "taille": 16.5,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Breakfast:",
+    "s": "Croissant sandwich with scrambled eggs,\nbacon, cheese, and lettuce.",
+    "e1": "Croissant",
+    "e2": "Eggs",
+    "e3": "Bacon",
+    "e4": "Cheese",
+    "e5": "Lettuce"
+   },
+   "hu": {
+    "t": "Reggeli:",
+    "s": "Croissant-szendvics rántottával, baconnel, sajttal és salátával.",
+    "e1": "Croissant",
+    "e2": "Tojás",
+    "e3": "Bacon",
+    "e4": "Sajt",
+    "e5": "Saláta"
+   },
+   "sr": {
+    "t": "Doručak:",
+    "s": "Kroasan sendvič sa kajganom, slaninom, sirom i zelenom salatom.",
+    "e1": "Kroasan",
+    "e2": "Jaja",
+    "e3": "Slanina",
+    "e4": "Sir",
+    "e5": "Salata"
+   },
+   "it": {
+    "t": "Colazione:",
+    "s": "Croissant farcito con uova strapazzate, bacon, formaggio e lattuga.",
+    "e1": "Croissant",
+    "e2": "Uova",
+    "e3": "Bacon",
+    "e4": "Formaggio",
+    "e5": "Lattuga"
+   },
+   "ro": {
+    "t": "Mic dejun:",
+    "s": "Croissant cu omletă, bacon, brânză și salată.",
+    "e1": "Croissant",
+    "e2": "Ouă",
+    "e3": "Bacon",
+    "e4": "Brânză",
+    "e5": "Salată"
+   },
+   "pt-BR": {
+    "t": "Café da manhã:",
+    "s": "Sanduíche de croissant com ovos mexidos, bacon, queijo e alface.",
+    "e1": "Croissant",
+    "e2": "Ovos",
+    "e3": "Bacon",
+    "e4": "Queijo",
+    "e5": "Alface"
+   },
+   "tr": {
+    "t": "Kahvaltı:",
+    "s": "Çırpılmış yumurtalı, pastırmalı, peynirli ve marullu kruvasan sandviç.",
+    "e1": "Kruvasan",
+    "e2": "Yumurta",
+    "e3": "Pastırma",
+    "e4": "Peynir",
+    "e5": "Marul"
+   }
+  },
+  {
+   "image": "images/source/7707087315465751840/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      341,
+      1266,
+      400,
+      111
+     ],
+     "ecrire": [
+      51,
+      1277,
+      980,
+      148
+     ],
+     "taille": 122
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      129,
+      1396,
+      821,
+      186
+     ],
+     "ecrire": [
+      59,
+      1407,
+      960,
+      191
+     ],
+     "taille": 56,
+     "pas": 1.06
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      89,
+      1802,
+      79,
+      33
+     ],
+     "ecrire": [
+      46,
+      1813,
+      165,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      258,
+      1802,
+      106,
+      33
+     ],
+     "ecrire": [
+      228,
+      1813,
+      165,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      425,
+      1802,
+      106,
+      37
+     ],
+     "ecrire": [
+      395,
+      1813,
+      165,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "phrase",
+     "box": [
+      605,
+      1802,
+      87,
+      33
+     ],
+     "ecrire": [
+      566,
+      1813,
+      165,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "phrase",
+     "box": [
+      778,
+      1802,
+      82,
+      37
+     ],
+     "ecrire": [
+      736,
+      1813,
+      165,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e6",
+     "type": "phrase",
+     "box": [
+      916,
+      1802,
+      137,
+      33
+     ],
+     "ecrire": [
+      904,
+      1813,
+      160,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Lunch:",
+    "s": "Sesame-crusted salmon bowl with\nbrown rice, asparagus, zucchini,\nand arugula.",
+    "e1": "Salmon",
+    "e2": "Brown rice",
+    "e3": "Asparagus",
+    "e4": "Zucchini",
+    "e5": "Arugula",
+    "e6": "Sesame seeds"
+   },
+   "hu": {
+    "t": "Ebéd:",
+    "s": "Szezámos lazactál barna rizzsel, spárgával, cukkinivel és rukkolával.",
+    "e1": "Lazac",
+    "e2": "Barna rizs",
+    "e3": "Spárga",
+    "e4": "Cukkini",
+    "e5": "Rukkola",
+    "e6": "Szezámmag"
+   },
+   "sr": {
+    "t": "Ručak:",
+    "s": "Činija sa lososom u susamu, smeđim pirinčem, šparglama, tikvicama i rukolom.",
+    "e1": "Losos",
+    "e2": "Smeđi pirinač",
+    "e3": "Špargle",
+    "e4": "Tikvice",
+    "e5": "Rukola",
+    "e6": "Susam"
+   },
+   "it": {
+    "t": "Pranzo:",
+    "s": "Bowl di salmone in crosta di sesamo con riso integrale, asparagi, zucchine e rucola.",
+    "e1": "Salmone",
+    "e2": "Riso integrale",
+    "e3": "Asparagi",
+    "e4": "Zucchine",
+    "e5": "Rucola",
+    "e6": "Semi di sesamo"
+   },
+   "ro": {
+    "t": "Prânz:",
+    "s": "Bol cu somon în crustă de susan, orez brun, sparanghel, dovlecel și rucola.",
+    "e1": "Somon",
+    "e2": "Orez brun",
+    "e3": "Sparanghel",
+    "e4": "Dovlecel",
+    "e5": "Rucola",
+    "e6": "Susan"
+   },
+   "pt-BR": {
+    "t": "Almoço:",
+    "s": "Bowl de salmão com crosta de gergelim, arroz integral, aspargos, abobrinha e rúcula.",
+    "e1": "Salmão",
+    "e2": "Arroz integral",
+    "e3": "Aspargos",
+    "e4": "Abobrinha",
+    "e5": "Rúcula",
+    "e6": "Gergelim"
+   },
+   "tr": {
+    "t": "Öğle yemeği:",
+    "s": "Esmer pirinç, kuşkonmaz, kabak ve rokalı susamlı somon kâsesi.",
+    "e1": "Somon",
+    "e2": "Esmer pirinç",
+    "e3": "Kuşkonmaz",
+    "e4": "Kabak",
+    "e5": "Roka",
+    "e6": "Susam"
+   }
+  },
+  {
+   "image": "images/source/7707087315465751840/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      332,
+      1236,
+      406,
+      114
+     ],
+     "ecrire": [
+      45,
+      1247,
+      980,
+      152
+     ],
+     "taille": 126
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      86,
+      1367,
+      909,
+      189
+     ],
+     "ecrire": [
+      50,
+      1378,
+      980,
+      190
+     ],
+     "taille": 55,
+     "pas": 1.08
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      41,
+      1758,
+      105,
+      34
+     ],
+     "ecrire": [
+      21,
+      1769,
+      145,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      180,
+      1758,
+      125,
+      37
+     ],
+     "ecrire": [
+      170,
+      1769,
+      145,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      335,
+      1758,
+      111,
+      34
+     ],
+     "ecrire": [
+      318,
+      1769,
+      145,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "phrase",
+     "box": [
+      488,
+      1758,
+      104,
+      37
+     ],
+     "ecrire": [
+      467,
+      1769,
+      145,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "phrase",
+     "box": [
+      624,
+      1758,
+      137,
+      34
+     ],
+     "ecrire": [
+      620,
+      1769,
+      145,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e6",
+     "type": "phrase",
+     "box": [
+      793,
+      1758,
+      102,
+      34
+     ],
+     "ecrire": [
+      771,
+      1769,
+      145,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    },
+    {
+     "id": "e7",
+     "type": "phrase",
+     "box": [
+      954,
+      1758,
+      83,
+      34
+     ],
+     "ecrire": [
+      925,
+      1769,
+      140,
+      29
+     ],
+     "taille": 19,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Snack:",
+    "s": "Rice cakes with Greek yogurt,\nblueberries, bee pollen, almond butter,\nnut butter, and granola.",
+    "e1": "Rice cakes",
+    "e2": "Greek yogurt",
+    "e3": "Blueberries",
+    "e4": "Bee pollen",
+    "e5": "Almond butter",
+    "e6": "Nut butter",
+    "e7": "Granola"
+   },
+   "hu": {
+    "t": "Nasi:",
+    "s": "Puffasztott rizs görög joghurttal, áfonyával, virágporral, mandulavajjal, mogyoróvajjal és granolával.",
+    "e1": "Puffasztott rizs",
+    "e2": "Görög joghurt",
+    "e3": "Áfonya",
+    "e4": "Virágpor",
+    "e5": "Mandulavaj",
+    "e6": "Mogyoróvaj",
+    "e7": "Granola"
+   },
+   "sr": {
+    "t": "Užina:",
+    "s": "Galete od pirinča sa grčkim jogurtom, borovnicama, polenom, puterom od badema, puterom od orašastih plodova i granolom.",
+    "e1": "Galete",
+    "e2": "Grčki jogurt",
+    "e3": "Borovnice",
+    "e4": "Polen",
+    "e5": "Puter od badema",
+    "e6": "Puter od oraha",
+    "e7": "Granola"
+   },
+   "it": {
+    "t": "Spuntino:",
+    "s": "Gallette di riso con yogurt greco, mirtilli, polline, burro di mandorle, burro di frutta secca e granola.",
+    "e1": "Gallette di riso",
+    "e2": "Yogurt greco",
+    "e3": "Mirtilli",
+    "e4": "Polline",
+    "e5": "Burro di mandorle",
+    "e6": "Burro di noci",
+    "e7": "Granola"
+   },
+   "ro": {
+    "t": "Gustare:",
+    "s": "Rondele de orez cu iaurt grecesc, afine, polen, unt de migdale, unt de nuci și granola.",
+    "e1": "Rondele de orez",
+    "e2": "Iaurt grecesc",
+    "e3": "Afine",
+    "e4": "Polen",
+    "e5": "Unt de migdale",
+    "e6": "Unt de nuci",
+    "e7": "Granola"
+   },
+   "pt-BR": {
+    "t": "Lanche:",
+    "s": "Biscoitos de arroz com iogurte grego, mirtilos, pólen, pasta de amêndoas, pasta de castanhas e granola.",
+    "e1": "Biscoito de arroz",
+    "e2": "Iogurte grego",
+    "e3": "Mirtilos",
+    "e4": "Pólen",
+    "e5": "Pasta de amêndoas",
+    "e6": "Pasta de castanhas",
+    "e7": "Granola"
+   },
+   "tr": {
+    "t": "Ara öğün:",
+    "s": "Süzme yoğurtlu, yaban mersinli, polenli, badem ezmeli, fındık ezmeli ve granolalı pirinç patlağı.",
+    "e1": "Pirinç patlağı",
+    "e2": "Süzme yoğurt",
+    "e3": "Yaban mersini",
+    "e4": "Polen",
+    "e5": "Badem ezmesi",
+    "e6": "Fındık ezmesi",
+    "e7": "Granola"
+   }
+  },
+  {
+   "image": "images/source/7707087315465751840/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      295,
+      1266,
+      502,
+      110
+     ],
+     "ecrire": [
+      56,
+      1277,
+      980,
+      148
+     ],
+     "taille": 122
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      137,
+      1394,
+      812,
+      125
+     ],
+     "ecrire": [
+      63,
+      1405,
+      960,
+      137
+     ],
+     "taille": 57,
+     "pas": 1.12
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      52,
+      1773,
+      137,
+      42
+     ],
+     "ecrire": [
+      15,
+      1784,
+      210,
+      34
+     ],
+     "taille": 23,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      282,
+      1773,
+      115,
+      37
+     ],
+     "ecrire": [
+      234,
+      1784,
+      210,
+      34
+     ],
+     "taille": 23,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      506,
+      1774,
+      81,
+      36
+     ],
+     "ecrire": [
+      441,
+      1784,
+      210,
+      34
+     ],
+     "taille": 23,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "phrase",
+     "box": [
+      703,
+      1773,
+      99,
+      37
+     ],
+     "ecrire": [
+      647,
+      1784,
+      210,
+      34
+     ],
+     "taille": 23,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "phrase",
+     "box": [
+      919,
+      1773,
+      93,
+      37
+     ],
+     "ecrire": [
+      865,
+      1784,
+      200,
+      34
+     ],
+     "taille": 23,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Dessert:",
+    "s": "Greek yogurt with chia seeds and\na mix of nuts.",
+    "e1": "Greek yogurt",
+    "e2": "Chia seeds",
+    "e3": "Pecans",
+    "e4": "Cashews",
+    "e5": "Walnuts"
+   },
+   "hu": {
+    "t": "Desszert:",
+    "s": "Görög joghurt chiamaggal és vegyes dióval.",
+    "e1": "Görög joghurt",
+    "e2": "Chiamag",
+    "e3": "Pekándió",
+    "e4": "Kesudió",
+    "e5": "Dió"
+   },
+   "sr": {
+    "t": "Desert:",
+    "s": "Grčki jogurt sa čija semenkama i mešavinom orašastih plodova.",
+    "e1": "Grčki jogurt",
+    "e2": "Čija semenke",
+    "e3": "Pekan orasi",
+    "e4": "Indijski orah",
+    "e5": "Orasi"
+   },
+   "it": {
+    "t": "Dessert:",
+    "s": "Yogurt greco con semi di chia e frutta secca mista.",
+    "e1": "Yogurt greco",
+    "e2": "Semi di chia",
+    "e3": "Noci pecan",
+    "e4": "Anacardi",
+    "e5": "Noci"
+   },
+   "ro": {
+    "t": "Desert:",
+    "s": "Iaurt grecesc cu semințe de chia și un mix de nuci.",
+    "e1": "Iaurt grecesc",
+    "e2": "Semințe de chia",
+    "e3": "Nuci pecan",
+    "e4": "Caju",
+    "e5": "Nuci"
+   },
+   "pt-BR": {
+    "t": "Sobremesa:",
+    "s": "Iogurte grego com chia e mix de castanhas.",
+    "e1": "Iogurte grego",
+    "e2": "Chia",
+    "e3": "Pecãs",
+    "e4": "Castanha-de-caju",
+    "e5": "Nozes"
+   },
+   "tr": {
+    "t": "Tatlı:",
+    "s": "Chia tohumlu ve karışık kuruyemişli süzme yoğurt.",
+    "e1": "Süzme yoğurt",
+    "e2": "Chia tohumu",
+    "e3": "Pekan cevizi",
+    "e4": "Kaju",
+    "e5": "Ceviz"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

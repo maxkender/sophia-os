@@ -1,0 +1,527 @@
+{
+ "id": "mm-o099",
+ "titre": "Main character habits tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "main character habits, ranked #maincharacter #mentalmaxxing #tierlist #selfimprovement",
+  "pt-BR": "hábitos de protagonista, ranqueados #protagonista #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "hu": "főszereplő szokások, rangsorolva #főszereplő #mentalmaxxing #tierlist #önfejlesztés",
+  "es": "hábitos de protagonista, en ranking #protagonista #mentalmaxxing #tierlist #superacionpersonal"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/1",
+   "boite": [
+    222,
+    402,
+    636,
+    756
+   ]
+  },
+  "haut": {
+   "en": "main character",
+   "pt-BR": "hábitos de",
+   "hu": "főszereplő",
+   "es": "hábitos de"
+  },
+  "gros": {
+   "en": "habits",
+   "pt-BR": "protagonista",
+   "hu": "szokások",
+   "es": "protagonista"
+  },
+  "bas": {
+   "en": "tier list",
+   "pt-BR": "tier list",
+   "hu": "tier list",
+   "es": "tier list"
+  },
+  "edition": {
+   "en": "main character edition",
+   "pt-BR": "edição protagonista",
+   "hu": "főszereplő kiadás",
+   "es": "edición protagonista"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7697820355800370448/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my main character era",
+  "pt-BR": "avalia minha fase protagonista",
+  "hu": "értékeld a főszereplő korszakom",
+  "es": "califica mi era de protagonista"
+ },
+ "pied": {
+  "en": "are you the main character or an NPC?",
+  "pt-BR": "você é protagonista ou NPC?",
+  "hu": "főszereplő vagy vagy NPC?",
+  "es": "¿eres protagonista o NPC?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "main character",
+    "pt-BR": "protagonista",
+    "hu": "főszereplő",
+    "es": "protagonista"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "pt-BR": "caminhada longa|lá fora",
+      "hu": "hosszú séta|a szabadban",
+      "es": "un paseo|largo"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "keeping|your word",
+      "pt-BR": "cumprir|sua palavra",
+      "hu": "betartani|a szavad",
+      "es": "cumplir|tu palabra"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "pt-BR": "musculação",
+      "hu": "súlyzózás",
+      "es": "pesas"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "lead role",
+    "pt-BR": "papel principal",
+    "hu": "főszerep",
+    "es": "papel principal"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "pt-BR": "ler",
+      "hu": "olvasás",
+      "es": "leer"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "pt-BR": "banho gelado",
+      "hu": "hideg zuhany",
+      "es": "ducha fría"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pt-BR": "cozinhar",
+      "hu": "főzés",
+      "es": "cocinar"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "pt-BR": "um álbum inteiro",
+      "hu": "egy teljes album",
+      "es": "un álbum entero"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "supporting role",
+    "pt-BR": "coadjuvante",
+    "hu": "mellékszereplő",
+    "es": "secundario"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "pt-BR": "diário",
+      "hu": "naplóírás",
+      "es": "escribir|un diario"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "pt-BR": "roupa nova",
+      "hu": "új szett",
+      "es": "outfit nuevo"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café hopping",
+      "pt-BR": "rolê|de cafés",
+      "hu": "kávézó-|túra",
+      "es": "ruta de|cafeterías"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "pt-BR": "trilha",
+      "hu": "túrázás",
+      "es": "senderismo"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "background",
+    "pt-BR": "figurante",
+    "hu": "statiszta",
+    "es": "extra"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "pt-BR": "um filme",
+      "hu": "egy film",
+      "es": "una peli"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "coffee",
+      "pt-BR": "café",
+      "hu": "kávé",
+      "es": "café"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "hype playlist",
+      "pt-BR": "playlist|pra animar",
+      "hu": "pörgős playlist",
+      "es": "playlist motivadora"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "pt-BR": "dormir|até tarde",
+      "hu": "sokáig alvás",
+      "es": "dormir de más"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "NPC",
+    "pt-BR": "NPC",
+    "hu": "NPC",
+    "es": "NPC"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "pt-BR": "ver curtidas",
+      "hu": "lájkok|nézése",
+      "es": "mirar likes"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      597,
+      861,
+      86,
+      84
+     ],
+     "t": {
+      "en": "comparing|on reels",
+      "pt-BR": "se comparar|nos reels",
+      "hu": "méricskélés|a reelseken",
+      "es": "compararte|en reels"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "pt-BR": "games|o dia todo",
+      "hu": "gaming|egész nap",
+      "es": "gaming|todo el día"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "pt-BR": "beliscar",
+      "hu": "nasik",
+      "es": "picar algo"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "NPC mode",
+   "pt-BR": "modo NPC",
+   "hu": "NPC mód",
+   "es": "modo NPC"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "hu": "doomscrolling",
+     "es": "scroll infinito"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pt-BR": "reels na cama",
+     "hu": "reels az ágyban",
+     "es": "reels en la cama"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pt-BR": "apps de aposta",
+     "hu": "fogadási appok",
+     "es": "apps de apuestas"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "hu": "a te tipped|(kommenteld)",
+     "es": "tu opción|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 24/11 : full test, accroche « X tier list », thème main character. Langues en, pt-BR, hu, es ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

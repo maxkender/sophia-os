@@ -1,0 +1,340 @@
+{
+ "id": "bn-035",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7706497431722151175",
+  "vues": 129200,
+  "publie_le": "2026-11-10",
+  "accroche": "How To Become Extremely Attractive."
+ },
+ "titre": {
+  "en": "how to become extremely attractive at 30",
+  "de": "wie du mit 30 extrem attraktiv wirst",
+  "es-419": "cómo volverte extremadamente atractivo a los 30",
+  "it": "come diventare estremamente attraente a 30 anni",
+  "pl": "jak stać się ekstremalnie atrakcyjnym po 30",
+  "tr": "30 yaşında nasıl aşırı çekici olunur",
+  "hu": "hogyan legyél rendkívül vonzó 30 évesen",
+  "el": "πώς να γίνεις αφάνταστα ελκυστικός στα 30",
+  "ro": "cum să devii extrem de atrăgător la 30 de ani",
+  "sr": "kako da postaneš izuzetno privlačan u 30-im"
+ },
+ "legendes": {
+  "en": "aging like wine #glowup #glowupformen #attractive #tipsformen #30s",
+  "de": "reifen wie guter wein #glowup #glowupformen #attractive #tipsformen #30s",
+  "es-419": "como el buen vino #glowup #glowupformen #attractive #tipsformen #30s",
+  "it": "come il buon vino #glowup #glowupformen #attractive #tipsformen #30s",
+  "pl": "jak dobre wino #glowup #glowupformen #attractive #tipsformen #30s",
+  "tr": "şarap gibi yaşlan #glowup #glowupformen #attractive #tipsformen #30s",
+  "hu": "érj, mint a bor #glowup #glowupformen #attractive #tipsformen #30s",
+  "el": "σαν το καλό κρασί #glowup #glowupformen #attractive #tipsformen #30s",
+  "ro": "ca vinul bun #glowup #glowupformen #attractive #tipsformen #30s",
+  "sr": "kao dobro vino #glowup #glowupformen #attractive #tipsformen #30s"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7204936507338001158"
+ },
+ "notes": "Full test (boîte vide). Famille « How To Become Extremely Attractive. » de @built.not.born61 (129.2 k vues, 2026-11-10), même gabarit. Pas d'angle de placement (05/12). Slide Calyra (conseil 3, pods/CALYRA.md) : saumon et riz détourés et logo de Calyra ; argument : le gras du ventre, un petit déficit. En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-35.png",
+   "en": {
+    "titre": "HOW TO BECOME\nEXTREMELY\nATTRACTIVE AT 30."
+   },
+   "de": {
+    "titre": "WIE DU MIT 30\nEXTREM ATTRAKTIV\nWIRST."
+   },
+   "es-419": {
+    "titre": "CÓMO VOLVERTE\nEXTREMADAMENTE\nATRACTIVO A LOS 30."
+   },
+   "it": {
+    "titre": "COME DIVENTARE\nESTREMAMENTE\nATTRAENTE A 30 ANNI."
+   },
+   "pl": {
+    "titre": "JAK STAĆ SIĘ\nEKSTREMALNIE\nATRAKCYJNYM PO 30."
+   },
+   "tr": {
+    "titre": "30 YAŞINDA NASIL\nAŞIRI ÇEKİCİ\nOLUNUR."
+   },
+   "hu": {
+    "titre": "HOGYAN LEGYÉL\nRENDKÍVÜL VONZÓ\n30 ÉVESEN."
+   },
+   "el": {
+    "titre": "ΠΩΣ ΝΑ ΓΙΝΕΙΣ\nΑΦΑΝΤΑΣΤΑ ΕΛΚΥΣΤΙΚΟΣ\nΣΤΑ 30."
+   },
+   "ro": {
+    "titre": "CUM SĂ DEVII\nEXTREM DE ATRĂGĂTOR\nLA 30 DE ANI."
+   },
+   "sr": {
+    "titre": "KAKO DA POSTANEŠ\nIZUZETNO PRIVLAČAN\nU 30-IM."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/rasoir.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "1. Shave with the grain",
+    "texte": "It cuts down on razor bumps and redness, so your skin looks calm."
+   },
+   "de": {
+    "titre": "1. Rasier mit dem Strich",
+    "texte": "Das verringert Rasierpickel und Rötungen, deine Haut wirkt ruhiger."
+   },
+   "es-419": {
+    "titre": "1. Rasúrate a favor del vello",
+    "texte": "Reduce los granitos y el enrojecimiento, y tu piel se ve tranquila."
+   },
+   "it": {
+    "titre": "1. Rasati nel verso del pelo",
+    "texte": "Riduce brufoletti e rossori, e la pelle sembra più calma."
+   },
+   "pl": {
+    "titre": "1. Gol się z włosem",
+    "texte": "Mniej podrażnień i zaczerwienień, skóra wygląda spokojniej."
+   },
+   "tr": {
+    "titre": "1. Kıl yönünde tıraş ol",
+    "texte": "Tıraş sivilcesini ve kızarıklığı azaltır, cildin sakin görünür."
+   },
+   "hu": {
+    "titre": "1. Szőrirányban borotválkozz",
+    "texte": "Kevesebb borotvapattanás és pirosság, nyugodtabb bőr."
+   },
+   "el": {
+    "titre": "1. Ξυρίσου με τη φορά",
+    "texte": "Λιγότερα σπυράκια και κοκκινίλες, το δέρμα δείχνει ήρεμο."
+   },
+   "ro": {
+    "titre": "1. Rade-te în sensul firului",
+    "texte": "Mai puține coșuri și roșeață, pielea arată mai calmă."
+   },
+   "sr": {
+    "titre": "1. Brij se niz dlaku",
+    "texte": "Manje bubuljica i crvenila, koža izgleda mirnije."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/jean.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "2. Wear dark, slim jeans",
+    "texte": "Dark denim with no rips looks sharp with almost everything."
+   },
+   "de": {
+    "titre": "2. Dunkle, schmale Jeans",
+    "texte": "Dunkler Denim ohne Risse sieht zu fast allem scharf aus."
+   },
+   "es-419": {
+    "titre": "2. Jeans oscuros y ajustados",
+    "texte": "La mezclilla oscura sin rotos se ve bien con casi todo."
+   },
+   "it": {
+    "titre": "2. Jeans scuri e slim",
+    "texte": "Il denim scuro senza strappi sta bene con quasi tutto."
+   },
+   "pl": {
+    "titre": "2. Ciemne, wąskie jeansy",
+    "texte": "Ciemny denim bez dziur wygląda dobrze prawie ze wszystkim."
+   },
+   "tr": {
+    "titre": "2. Koyu, dar kot giy",
+    "texte": "Yırtıksız koyu denim neredeyse her şeyle şık durur."
+   },
+   "hu": {
+    "titre": "2. Sötét, slim farmer",
+    "texte": "A szakadás nélküli sötét farmer szinte mindenhez jól áll."
+   },
+   "el": {
+    "titre": "2. Σκούρο, στενό τζιν",
+    "texte": "Το σκούρο τζιν χωρίς σκισίματα ταιριάζει σχεδόν με όλα."
+   },
+   "ro": {
+    "titre": "2. Blugi închiși, slim",
+    "texte": "Denimul închis fără rupturi merge cu aproape orice."
+   },
+   "sr": {
+    "titre": "2. Tamne, uske farmerke",
+    "texte": "Tamni džins bez cepanja izgleda dobro uz skoro sve."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/saumon.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "3. Watch your waistline",
+    "texte": "Fat around the waist hides your shape. The Calyra app estimates a meal's calories from a photo, so a small deficit gets easier."
+   },
+   "de": {
+    "titre": "3. Achte auf deine Taille",
+    "texte": "Fett am Bauch versteckt deine Form. Die Calyra-App schätzt die Kalorien einer Mahlzeit per Foto, so wird ein kleines Defizit leichter."
+   },
+   "es-419": {
+    "titre": "3. Cuida tu cintura",
+    "texte": "La grasa en la cintura esconde tu forma. La app Calyra estima las calorías de una comida con una foto, así un déficit pequeño es más fácil."
+   },
+   "it": {
+    "titre": "3. Occhio al girovita",
+    "texte": "Il grasso sulla pancia nasconde la tua forma. L'app Calyra stima le calorie di un pasto da una foto, così un piccolo deficit è più facile."
+   },
+   "pl": {
+    "titre": "3. Pilnuj talii",
+    "texte": "Tłuszcz na brzuchu ukrywa sylwetkę. Aplikacja Calyra szacuje kalorie posiłku ze zdjęcia, więc mały deficyt jest łatwiejszy."
+   },
+   "tr": {
+    "titre": "3. Belini kontrol et",
+    "texte": "Bel çevresindeki yağ formunu gizler. Calyra uygulaması bir öğünün kalorisini fotoğraftan tahmin eder, küçük bir açık daha kolay olur."
+   },
+   "hu": {
+    "titre": "3. Figyelj a derekadra",
+    "texte": "A has körüli zsír elrejti a formád. A Calyra alkalmazás fotóról becsüli meg egy étkezés kalóriáját, így könnyebb egy kis deficit."
+   },
+   "el": {
+    "titre": "3. Πρόσεχε τη μέση σου",
+    "texte": "Το λίπος στη μέση κρύβει το σχήμα σου. Η εφαρμογή Calyra εκτιμά τις θερμίδες ενός γεύματος από μια φωτογραφία."
+   },
+   "ro": {
+    "titre": "3. Ai grijă de talie",
+    "texte": "Grăsimea de pe burtă îți ascunde forma. Aplicația Calyra estimează caloriile unei mese dintr-o poză, așa că un mic deficit e mai ușor."
+   },
+   "sr": {
+    "titre": "3. Pazi na struk",
+    "texte": "Salo oko struka krije tvoj oblik. Aplikacija Calyra procenjuje kalorije obroka sa fotografije, pa je mali deficit lakši."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/posture.png",
+   "mode": "bas",
+   "taille": 440,
+   "en": {
+    "titre": "4. Stand tall",
+    "texte": "Shoulders back, chin level. Good posture adds presence at any age."
+   },
+   "de": {
+    "titre": "4. Steh aufrecht",
+    "texte": "Schultern zurück, Kinn gerade. Gute Haltung gibt Präsenz, in jedem Alter."
+   },
+   "es-419": {
+    "titre": "4. Párate derecho",
+    "texte": "Hombros atrás, barbilla recta. Una buena postura da presencia a cualquier edad."
+   },
+   "it": {
+    "titre": "4. Stai dritto",
+    "texte": "Spalle indietro, mento dritto. Una buona postura dà presenza a qualsiasi età."
+   },
+   "pl": {
+    "titre": "4. Stój prosto",
+    "texte": "Barki do tyłu, broda prosto. Dobra postawa dodaje obecności w każdym wieku."
+   },
+   "tr": {
+    "titre": "4. Dik dur",
+    "texte": "Omuzlar geride, çene düz. İyi duruş her yaşta varlık katar."
+   },
+   "hu": {
+    "titre": "4. Állj egyenesen",
+    "texte": "Váll hátra, áll egyenesen. A jó tartás bármely korban kisugárzást ad."
+   },
+   "el": {
+    "titre": "4. Στάσου ίσια",
+    "texte": "Ώμοι πίσω, πηγούνι ίσιο. Η καλή στάση δίνει παρουσία σε κάθε ηλικία."
+   },
+   "ro": {
+    "titre": "4. Stai drept",
+    "texte": "Umerii pe spate, bărbia dreaptă. O postură bună îți dă prezență la orice vârstă."
+   },
+   "sr": {
+    "titre": "4. Stoj uspravno",
+    "texte": "Ramena nazad, brada pravo. Dobro držanje daje prisustvo u svim godinama."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/parfum.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "5. Wear one signature scent",
+    "texte": "Two sprays of the same scent every day. People start to link it to you."
+   },
+   "de": {
+    "titre": "5. Ein Signatur-Duft",
+    "texte": "Jeden Tag zwei Sprühstöße desselben Dufts. Die Leute verbinden ihn mit dir."
+   },
+   "es-419": {
+    "titre": "5. Un perfume que sea tuyo",
+    "texte": "Dos atomizaciones del mismo perfume cada día. La gente empieza a relacionarlo contigo."
+   },
+   "it": {
+    "titre": "5. Un profumo tuo",
+    "texte": "Due spruzzi dello stesso profumo ogni giorno. La gente comincia ad associarlo a te."
+   },
+   "pl": {
+    "titre": "5. Jeden charakterystyczny zapach",
+    "texte": "Dwa psiknięcia tego samego zapachu codziennie. Ludzie zaczną go z tobą kojarzyć."
+   },
+   "tr": {
+    "titre": "5. Tek bir imza koku",
+    "texte": "Her gün aynı kokudan iki fıs. İnsanlar onu seninle ilişkilendirmeye başlar."
+   },
+   "hu": {
+    "titre": "5. Egy saját illat",
+    "texte": "Minden nap két fújás ugyanabból. Az emberek elkezdik hozzád kötni."
+   },
+   "el": {
+    "titre": "5. Ένα δικό σου άρωμα",
+    "texte": "Δύο ψεκασμοί από το ίδιο άρωμα κάθε μέρα. Οι άλλοι αρχίζουν να το συνδέουν μαζί σου."
+   },
+   "ro": {
+    "titre": "5. Un parfum al tău",
+    "texte": "Două pufuri din același parfum în fiecare zi. Oamenii încep să-l asocieze cu tine."
+   },
+   "sr": {
+    "titre": "5. Jedan tvoj miris",
+    "texte": "Dva pšika istog mirisa svaki dan. Ljudi počnu da ga vezuju za tebe."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

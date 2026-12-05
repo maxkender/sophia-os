@@ -1,0 +1,109 @@
+{
+ "id": "fa-081",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Productivity Methods That Actually Work"
+ },
+ "legendes": {
+  "en": "3 Productivity Methods That Actually Work #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7513258213266279199"
+ },
+ "notes": "cta C, Sophia en 3e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : the pomodoro technique, eat the frog, time blocking. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 PRODUCTIVITY",
+       "bronze": true
+      }
+     ],
+     "METHODS THAT",
+     [
+      {
+       "t": "ACTUALLY WORK",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE POMODORO",
+     "TECHNIQUE"
+    ],
+    "video": {
+     "id": "mNBmG24djoY",
+     "titre": "POMODORO TECHNIQUE - My Favorite Tool to Improve Studying and Productivity",
+     "chaine": "Med School Insiders",
+     "vues": "2.7M views",
+     "date": "9 years ago",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/u-HzltuKtE_y3KqRS_ea2ThRDENTgFzDuRFQHPBVoZcmnriMBWc5u-1xHLh1QA9peeMs8HIS=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "EAT THE",
+     "FROG"
+    ],
+    "video": {
+     "id": "ntSraUH4Rlo",
+     "titre": "Beginner’s Guide to the Eat the Frog Method",
+     "chaine": "Todoist",
+     "vues": "77K views",
+     "date": "3 years ago",
+     "duree": "6:33",
+     "avatar": "https://yt3.ggpht.com/MU2r2zsbJ44es_lkP2VFteyDcee5_FqXpyWpSJtvK2IQ788gtewQDiykemdK6lr_yqacwLWF=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "REPLACE",
+     "DOOMSCROLLING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TIME",
+     "BLOCKING"
+    ],
+    "video": {
+     "id": "x9K80nyTltU",
+     "titre": "How To Do Time Blocking The Right Way.",
+     "chaine": "Carl Pullein",
+     "vues": "204K views",
+     "date": "2 years ago",
+     "duree": "9:40",
+     "avatar": "https://yt3.ggpht.com/2VBOUXd8cnvCicwlLnt5uuTW_sf-HfzeimKCmq__dF70cAI62qg2hVL54hJ5itCsrFLOvxjfqw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

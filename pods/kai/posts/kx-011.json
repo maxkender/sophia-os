@@ -1,0 +1,593 @@
+{
+ "id": "kx-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7710738952000507154",
+  "vues": 31800,
+  "publie_le": "2026-11-21",
+  "accroche": "HOW TO GET RIDICULOUSLY ATTRACTIVE"
+ },
+ "titre": {
+  "en": "How to get ridiculously attractive",
+  "sr": "Kako da postaneš neverovatno privlačan",
+  "hu": "Hogyan legyél nevetségesen vonzó",
+  "it": "Come diventare assurdamente attraente",
+  "ro": "Cum să devii incredibil de atrăgător",
+  "de": "Wie du unfassbar attraktiv wirst",
+  "tr": "Nasıl inanılmaz çekici olunur"
+ },
+ "legendes": {
+  "en": "Start putting real effort into how you look 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Počni stvarno da se trudiš oko svog izgleda 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Kezdj el tényleg foglalkozni a kinézeteddel 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Inizia a impegnarti davvero per il tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Începe să te străduiești cu adevărat pentru cum arăți 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Fang an, wirklich etwas für dein Aussehen zu tun 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Görünüşün için gerçekten çaba göstermeye başla 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "what is love haddaway",
+  "url": "https://www.tiktok.com/music/original-sound-7187854063660894981"
+ },
+ "notes": "Remake de son post « HOW TO GET RIDICULOUSLY ATTRACTIVE » (21/11, 31,8 k vues, rang 14 du manifeste), même musique. SES slides 1, 2, 3, 4 et 6 au pixel près, son personnage compris, dans son gabarit « FINE » (zones de kx-003). Retirée : sa slide 5 (« JAWLINE » : « mouth breathing » ✗, « chin tucks (Sharper Jawline) » ✓, l'idée du mewing). « ICE SPOON (Depuffs Eyes) » → « (Cools Puffy Eyes) » ; « 10K STEPS DAILY (Reduces Bloat) » → « (Keeps You Moving) ». Sa case LooksLab (« Hair Analysis », « LINK IN MY BIO ») devient la case Calyra, comme kx-003 : « EAT ENOUGH PROTEIN », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (5/12).",
+ "images": {
+  "images/source/7710738952000507154/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710738952000507154",
+   "slide": 1
+  },
+  "images/source/7710738952000507154/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710738952000507154",
+   "slide": 2
+  },
+  "images/source/7710738952000507154/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710738952000507154",
+   "slide": 3
+  },
+  "images/source/7710738952000507154/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710738952000507154",
+   "slide": 4
+  },
+  "images/source/7710738952000507154/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710738952000507154",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7710738952000507154/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      150,
+      182,
+      1140,
+      570
+     ],
+     "taille": 205
+    }
+   ],
+   "en": {
+    "t": "HOW TO GET\nRIDICULOUSLY\n{ATTRACTIVE}"
+   },
+   "sr": {
+    "t": "KAKO DA POSTANEŠ\nNEVEROVATNO\n{PRIVLAČAN}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nNEVETSÉGESEN\n{VONZÓ}"
+   },
+   "it": {
+    "t": "COME DIVENTARE\nASSURDAMENTE\n{ATTRAENTE}"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\nINCREDIBIL DE\n{ATRĂGĂTOR}"
+   },
+   "de": {
+    "t": "WIE DU\nUNFASSBAR\n{ATTRAKTIV} WIRST"
+   },
+   "tr": {
+    "t": "NASIL\nİNANILMAZ\n{ÇEKİCİ} OLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7710738952000507154/2.jpg",
+   "zones": [
+    {
+     "id": "u",
+     "type": "efface",
+     "box": [
+      150,
+      298,
+      1140,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      150,
+      120,
+      1140,
+      177
+     ],
+     "taille": 183,
+     "ecart": 39
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      163,
+      824,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      163,
+      1523,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "l",
+     "type": "legende",
+     "box": [
+      60,
+      1598,
+      640,
+      150
+     ],
+     "taille": 50
+    }
+   ],
+   "en": {
+    "t": "EYE BAGS",
+    "p1": "DOOMSCROLLING",
+    "p2": "ICE SPOON",
+    "l": "(Cools Puffy Eyes)"
+   },
+   "sr": {
+    "t": "PODOČNJACI",
+    "p1": "SKROLOVANJE NOĆU",
+    "p2": "LEDENA KAŠIKA",
+    "l": "(Hladi natečene oči)"
+   },
+   "hu": {
+    "t": "TÁSKÁS SZEM",
+    "p1": "ÉJSZAKAI GÖRGETÉS",
+    "p2": "JEGES KANÁL",
+    "l": "(Hűsíti a duzzadt szemet)"
+   },
+   "it": {
+    "t": "BORSE SOTTO GLI OCCHI",
+    "p1": "SCROLL NOTTURNO",
+    "p2": "CUCCHIAIO GHIACCIATO",
+    "l": "(Rinfresca gli occhi gonfi)"
+   },
+   "ro": {
+    "t": "PUNGI SUB OCHI",
+    "p1": "SCROLL NOAPTEA",
+    "p2": "LINGURĂ RECE",
+    "l": "(Răcorește ochii umflați)"
+   },
+   "de": {
+    "t": "AUGENRINGE",
+    "p1": "NÄCHTLICHES SCROLLEN",
+    "p2": "EISKALTER LÖFFEL",
+    "l": "(Kühlt geschwollene Augen)"
+   },
+   "tr": {
+    "t": "GÖZ ALTI TORBALARI",
+    "p1": "GECE EKRAN BAŞINDA",
+    "p2": "BUZLU KAŞIK",
+    "l": "(Şiş gözleri serinletir)"
+   }
+  },
+  {
+   "image": "images/source/7710738952000507154/3.jpg",
+   "zones": [
+    {
+     "id": "u",
+     "type": "efface",
+     "box": [
+      150,
+      298,
+      1140,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      150,
+      120,
+      1140,
+      177
+     ],
+     "taille": 183,
+     "ecart": 39
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      163,
+      824,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      163,
+      1523,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "l",
+     "type": "legende",
+     "box": [
+      60,
+      1598,
+      640,
+      150
+     ],
+     "taille": 50
+    }
+   ],
+   "en": {
+    "t": "DEBLOAT",
+    "p1": "HIGH-SALT FOODS",
+    "p2": "10K STEPS DAILY",
+    "l": "(Keeps You Moving)"
+   },
+   "sr": {
+    "t": "BEZ NADUTOSTI",
+    "p1": "SLANA HRANA",
+    "p2": "10K KORAKA DNEVNO",
+    "l": "(Drži te u pokretu)"
+   },
+   "hu": {
+    "t": "PUFFADÁS ELLEN",
+    "p1": "SÓS ÉTELEK",
+    "p2": "NAPI 10 EZER LÉPÉS",
+    "l": "(Mozgásban tart)"
+   },
+   "it": {
+    "t": "SGONFIATI",
+    "p1": "CIBI SALATI",
+    "p2": "10K PASSI AL GIORNO",
+    "l": "(Ti tiene in movimento)"
+   },
+   "ro": {
+    "t": "FĂRĂ BALONARE",
+    "p1": "MÂNCARE SĂRATĂ",
+    "p2": "10K PAȘI PE ZI",
+    "l": "(Te ține în mișcare)"
+   },
+   "de": {
+    "t": "ABSCHWELLEN",
+    "p1": "SALZIGES ESSEN",
+    "p2": "10K SCHRITTE AM TAG",
+    "l": "(Hält dich in Bewegung)"
+   },
+   "tr": {
+    "t": "ŞİŞKİNLİĞİ AT",
+    "p1": "TUZLU YİYECEKLER",
+    "p2": "GÜNDE 10 BİN ADIM",
+    "l": "(Seni hareketli tutar)"
+   }
+  },
+  {
+   "image": "images/source/7710738952000507154/4.jpg",
+   "zones": [
+    {
+     "id": "u",
+     "type": "efface",
+     "box": [
+      150,
+      298,
+      1140,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      150,
+      120,
+      1140,
+      177
+     ],
+     "taille": 183,
+     "ecart": 39
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      163,
+      824,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      20,
+      1042,
+      700,
+      60
+     ],
+     "taille": 38
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      10,
+      1110,
+      630,
+      402
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      163,
+      1523,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "l",
+     "type": "legende",
+     "box": [
+      50,
+      1598,
+      660,
+      150
+     ],
+     "taille": 46
+    }
+   ],
+   "en": {
+    "t": "HEALTHY HAIR",
+    "p1": "DAILY SHAMPOOING",
+    "x": "Hair is made of keratin, a protein.",
+    "p2": "EAT ENOUGH PROTEIN",
+    "l": "(The Calyra app shows your protein from a photo)",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "ZDRAVA KOSA",
+    "p1": "ŠAMPON SVAKI DAN",
+    "x": "Kosa je građena od keratina, proteina.",
+    "p2": "DOVOLJNO PROTEINA",
+    "l": "(Aplikacija Calyra ti sa slike pokaže proteine)",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "EGÉSZSÉGES HAJ",
+    "p1": "NAPI SAMPONOZÁS",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "p2": "ELÉG FEHÉRJE",
+    "l": "(A Calyra alkalmazás egy fotóból mutatja a fehérjét)",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "CAPELLI SANI",
+    "p1": "SHAMPOO OGNI GIORNO",
+    "x": "I capelli sono cheratina, una proteina.",
+    "p2": "ABBASTANZA PROTEINE",
+    "l": "(L'app Calyra ti mostra le proteine da una foto)",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "PĂR SĂNĂTOS",
+    "p1": "ȘAMPON ZILNIC",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "p2": "DESTULE PROTEINE",
+    "l": "(Aplicația Calyra îți arată proteinele dintr-o poză)",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "GESUNDE HAARE",
+    "p1": "TÄGLICH SHAMPOO",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "p2": "GENUG PROTEIN",
+    "l": "(Die Calyra-App zeigt dein Protein per Foto)",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "SAĞLIKLI SAÇ",
+    "p1": "HER GÜN ŞAMPUAN",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "p2": "YETERLİ PROTEİN",
+    "l": "(Calyra uygulaması proteini fotoğraftan gösterir)",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7710738952000507154/6.jpg",
+   "zones": [
+    {
+     "id": "u",
+     "type": "efface",
+     "box": [
+      150,
+      298,
+      1140,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      150,
+      120,
+      1140,
+      177
+     ],
+     "taille": 183,
+     "ecart": 39
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      163,
+      824,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      163,
+      1523,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "l",
+     "type": "legende",
+     "box": [
+      60,
+      1598,
+      640,
+      150
+     ],
+     "taille": 50
+    }
+   ],
+   "en": {
+    "t": "CLEAR SKIN",
+    "p1": "DIRTY PILLOWCASES",
+    "p2": "SILK PILLOWCASE",
+    "l": "(Less Friction)"
+   },
+   "sr": {
+    "t": "ČISTA KOŽA",
+    "p1": "PRLJAVE JASTUČNICE",
+    "p2": "SVILENA JASTUČNICA",
+    "l": "(Manje trenja)"
+   },
+   "hu": {
+    "t": "TISZTA BŐR",
+    "p1": "KOSZOS PÁRNAHUZAT",
+    "p2": "SELYEM PÁRNAHUZAT",
+    "l": "(Kevesebb súrlódás)"
+   },
+   "it": {
+    "t": "PELLE PULITA",
+    "p1": "FEDERE SPORCHE",
+    "p2": "FEDERA DI SETA",
+    "l": "(Meno attrito)"
+   },
+   "ro": {
+    "t": "PIELE CURATĂ",
+    "p1": "FEȚE DE PERNĂ MURDARE",
+    "p2": "FAȚĂ DE PERNĂ DE MĂTASE",
+    "l": "(Mai puțină frecare)"
+   },
+   "de": {
+    "t": "REINE HAUT",
+    "p1": "DRECKIGE BEZÜGE",
+    "p2": "SEIDENKISSENBEZUG",
+    "l": "(Weniger Reibung)"
+   },
+   "tr": {
+    "t": "TEMİZ CİLT",
+    "p1": "KİRLİ YASTIK KILIFI",
+    "p2": "İPEK YASTIK KILIFI",
+    "l": "(Daha az sürtünme)"
+   }
+  }
+ ]
+}

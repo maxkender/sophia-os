@@ -1,0 +1,479 @@
+{
+  "id": "ch-033",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706621727106682144",
+    "vues": 403900,
+    "publie_le": "2026-11-10",
+    "accroche": "cómo arreglar tu DOPAMINA"
+  },
+  "titre": {
+    "es": "cómo volverte más agradecido (y por qué funciona)",
+    "fr": "comment avoir plus de gratitude (et pourquoi ça marche)",
+    "it": "come provare più gratitudine (e perché funziona)",
+    "pt-BR": "como ser mais grato (e por que funciona)",
+    "de": "so wirst du dankbarer (und warum es wirkt)",
+    "ro": "cum să fii mai recunoscător (și de ce funcționează)",
+    "hu": "hogyan légy hálásabb (és miért működik)",
+    "es-419": "cómo volverte más agradecido (y por qué funciona)"
+  },
+  "legendes": {
+    "es": "#gratitud #felicidad #habitos #mentalidad #bienestar",
+    "fr": "#gratitude #bonheur #habitudes #mental #bienetre",
+    "it": "#gratitudine #felicita #abitudini #mentalita #benessere",
+    "pt-BR": "#gratidao #felicidade #habitos #mentalidade #bemestar",
+    "de": "#dankbarkeit #glueck #gewohnheiten #mindset #wohlbefinden",
+    "ro": "#recunostinta #fericire #obiceiuri #mentalitate #bunastare",
+    "hu": "#halassag #boldogsag #szokasok #mentalitas #jollet",
+    "es-419": "#gratitud #felicidad #habitos #mentalidad #bienestar"
+  },
+  "musique": {
+    "titre": "zzz",
+    "url": "https://www.tiktok.com/music/zzz-7263493377499678721"
+  },
+  "notes": "Full test (jauge du 05/12 : 1 full test sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ » (son « cómo arreglar tu DOPAMINA », 403,9 k vues). Faits vérifiés : Emmons et McCullough (2003, Journal of Personality and Social Psychology, UC Davis) : noter chaque semaine pendant dix semaines des choses dont on est reconnaissant rend plus optimiste sur sa semaine et va avec plus d'exercice physique que noter ses tracas ; Toepfer, Cichy et Peters (2012, Journal of Happiness Studies, Kent State University) : une lettre de gratitude par semaine pendant trois semaines augmente le bonheur et la satisfaction de vie ; Kumar et Epley (2018, Psychological Science, université de Chicago) : on sous-estime nettement combien un message de gratitude fait plaisir et surestime la gêne de celui qui le reçoit. Rien de médical. Slide Sophia (4) : LOGO, cta B. Images : 9 Seedream (objets, silhouettes), 4 de la banque (3 IRM, une forêt) et 1 de @charl.focus ; la slide Sophia sans visage (une pièce au soleil, une silhouette à la fenêtre).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s15-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/s33-flores.jpg"
+        },
+        {
+          "image": "images/photos/s16-irm.jpg"
+        },
+        {
+          "image": "images/photos/s33-abrazo.jpg"
+        },
+        {
+          "image": "images/photos/s18-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/c-7708438221717294358-2-p1.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo volverte más",
+        "mot": "AGRADECIDO",
+        "note": "(y por qué funciona)"
+      },
+      "fr": {
+        "haut": "comment avoir plus de",
+        "mot": "GRATITUDE",
+        "note": "(et pourquoi ça marche)"
+      },
+      "it": {
+        "haut": "come provare più",
+        "mot": "GRATITUDINE",
+        "note": "(e perché funziona)"
+      },
+      "pt-BR": {
+        "haut": "como ser mais",
+        "mot": "GRATO",
+        "note": "(e por que funciona)"
+      },
+      "de": {
+        "haut": "so wirst du",
+        "mot": "DANKBARER",
+        "note": "(und warum es wirkt)"
+      },
+      "ro": {
+        "haut": "cum să fii mai",
+        "mot": "RECUNOSCĂTOR",
+        "note": "(și de ce funcționează)"
+      },
+      "hu": {
+        "haut": "hogyan légy",
+        "mot": "HÁLÁSABB",
+        "note": "(és miért működik)"
+      },
+      "es-419": {
+        "haut": "cómo volverte más",
+        "mot": "AGRADECIDO",
+        "note": "(y por qué funciona)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s33-diario.jpg"
+        },
+        {
+          "image": "images/photos/s33-taza.jpg"
+        }
+      ],
+      "es": {
+        "titre": "apúntalo.",
+        "paragraphes": [
+          "en un estudio de 2003, unas personas escribieron **cada semana**, durante diez semanas, **cosas por las que daban las gracias**.",
+          "acabaron **más optimistas** sobre su semana y **hacían más ejercicio** que las que apuntaban sus problemas.",
+          "no es cursi: **es entrenar dónde miras**."
+        ]
+      },
+      "fr": {
+        "titre": "note-le.",
+        "paragraphes": [
+          "dans une étude de 2003, des gens ont écrit **chaque semaine**, pendant dix semaines, **des choses pour lesquelles ils disaient merci**.",
+          "ils ont fini **plus optimistes** sur leur semaine et **faisaient plus de sport** que ceux qui notaient leurs soucis.",
+          "ce n'est pas niais: **c'est entraîner ton regard**."
+        ]
+      },
+      "it": {
+        "titre": "scrivilo.",
+        "paragraphes": [
+          "in uno studio del 2003, alcune persone scrissero **ogni settimana**, per dieci settimane, **cose per cui erano grate**.",
+          "finirono **più ottimiste** sulla loro settimana e **facevano più attività fisica** di chi annotava i propri problemi.",
+          "non è sdolcinato: **è allenare dove guardi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "anota.",
+        "paragraphes": [
+          "num estudo de 2003, pessoas escreveram **toda semana**, durante dez semanas, **coisas pelas quais eram gratas**.",
+          "terminaram **mais otimistas** com a semana e **faziam mais exercício** do que quem anotava os problemas.",
+          "não é brega: **é treinar pra onde você olha**."
+        ]
+      },
+      "de": {
+        "titre": "schreib es auf.",
+        "paragraphes": [
+          "in einer studie von 2003 schrieben menschen zehn wochen lang **jede woche** auf, **wofür sie dankbar waren**.",
+          "sie wurden **optimistischer** über ihre woche und **trieben mehr sport** als die, die ihren ärger notierten.",
+          "das ist nicht kitschig: **du trainierst, wohin du schaust**."
+        ]
+      },
+      "ro": {
+        "titre": "notează-l.",
+        "paragraphes": [
+          "într-un studiu din 2003, niște oameni au scris **în fiecare săptămână**, timp de zece săptămâni, **lucruri pentru care erau recunoscători**.",
+          "au ajuns **mai optimiști** în privința săptămânii și **făceau mai multă mișcare** decât cei care își notau problemele.",
+          "nu e siropos: **îți antrenezi privirea**."
+        ]
+      },
+      "hu": {
+        "titre": "írd fel.",
+        "paragraphes": [
+          "egy 2003-as kutatásban emberek tíz héten át **minden héten** felírták, **miért hálásak**.",
+          "**optimistábbak** lettek a hetükkel kapcsolatban, és **többet mozogtak**, mint akik a gondjaikat írták fel.",
+          "nem giccses: **azt edzed, hová nézel**."
+        ]
+      },
+      "es-419": {
+        "titre": "apúntalo.",
+        "paragraphes": [
+          "en un estudio de 2003, unas personas escribieron **cada semana**, durante diez semanas, **cosas por las que daban las gracias**.",
+          "acabaron **más optimistas** sobre su semana y **hacían más ejercicio** que las que apuntaban sus problemas.",
+          "no es cursi: **es entrenar dónde miras**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s33-carta.jpg"
+        },
+        {
+          "image": "images/photos/s33-buzon.jpg"
+        }
+      ],
+      "es": {
+        "titre": "escribe una carta",
+        "paragraphes": [
+          "en ohio, unos estudiantes escribieron **una carta de agradecimiento** cada semana, durante tres semanas.",
+          "con cada carta estaban **más felices** y **más satisfechos con su vida**.",
+          "piensa en alguien que te ayudó y **díselo por escrito**."
+        ]
+      },
+      "fr": {
+        "titre": "écris une lettre",
+        "paragraphes": [
+          "dans l'ohio, des étudiants ont écrit **une lettre de remerciement** chaque semaine, pendant trois semaines.",
+          "à chaque lettre, ils étaient **plus heureux** et **plus satisfaits de leur vie**.",
+          "pense à quelqu'un qui t'a aidé et **dis-le-lui par écrit**."
+        ]
+      },
+      "it": {
+        "titre": "scrivi una lettera",
+        "paragraphes": [
+          "in ohio, alcuni studenti scrissero **una lettera di ringraziamento** ogni settimana, per tre settimane.",
+          "con ogni lettera erano **più felici** e **più soddisfatti della loro vita**.",
+          "pensa a qualcuno che ti ha aiutato e **diglielo per iscritto**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "escreve uma carta",
+        "paragraphes": [
+          "em ohio, estudantes escreveram **uma carta de agradecimento** por semana, durante três semanas.",
+          "a cada carta ficavam **mais felizes** e **mais satisfeitos com a vida**.",
+          "pensa em alguém que te ajudou e **diz isso por escrito**."
+        ]
+      },
+      "de": {
+        "titre": "schreib einen brief",
+        "paragraphes": [
+          "in ohio schrieben studierende drei wochen lang jede woche **einen dankesbrief**.",
+          "mit jedem brief waren sie **glücklicher** und **zufriedener mit ihrem leben**.",
+          "denk an jemanden, der dir geholfen hat, und **sag es ihm schriftlich**."
+        ]
+      },
+      "ro": {
+        "titre": "scrie o scrisoare",
+        "paragraphes": [
+          "în ohio, niște studenți au scris **o scrisoare de mulțumire** în fiecare săptămână, timp de trei săptămâni.",
+          "cu fiecare scrisoare erau **mai fericiți** și **mai mulțumiți de viața lor**.",
+          "gândește-te la cineva care te-a ajutat și **spune-i-o în scris**."
+        ]
+      },
+      "hu": {
+        "titre": "írj egy levelet",
+        "paragraphes": [
+          "ohióban diákok három héten át hetente írtak **egy köszönőlevelet**.",
+          "minden levéllel **boldogabbak** és **elégedettebbek** lettek az életükkel.",
+          "gondolj valakire, aki segített, és **írd meg neki**."
+        ]
+      },
+      "es-419": {
+        "titre": "escribe una carta",
+        "paragraphes": [
+          "en ohio, unos estudiantes escribieron **una carta de agradecimiento** cada semana, durante tres semanas.",
+          "con cada carta estaban **más felices** y **más satisfechos con su vida**.",
+          "piensa en alguien que te ayudó y **díselo por escrito**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s33-ventana.jpg"
+        }
+      ],
+      "es": {
+        "titre": "fíjate en lo bueno",
+        "paragraphes": [
+          "dar las gracias también es **fijarte en lo que tienes cerca**.",
+          "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: historia, filosofía, ciencia, economía.",
+          "**10 minutos y un quiz**, y me acuesto **pensando en algo que me ha gustado**."
+        ]
+      },
+      "fr": {
+        "titre": "vois le positif",
+        "paragraphes": [
+          "dire merci, c'est aussi **voir ce que tu as près de toi**.",
+          "le soir, au lieu d'ouvrir tiktok, je fais **la leçon du jour sur Sophia**: histoire, philosophie, sciences, économie.",
+          "**10 minutes et un quiz**, et je me couche **en pensant à un truc qui m'a plu**."
+        ]
+      },
+      "it": {
+        "titre": "guarda il bello",
+        "paragraphes": [
+          "ringraziare è anche **notare ciò che hai vicino**.",
+          "la sera, invece di aprire tiktok, faccio **la lezione del giorno su Sophia**: storia, filosofia, scienza, economia.",
+          "**10 minuti e un quiz**, e vado a letto **pensando a qualcosa che mi è piaciuto**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "repara no que é bom",
+        "paragraphes": [
+          "agradecer também é **reparar no que você tem perto**.",
+          "à noite, em vez de abrir o tiktok, faço **a lição do dia no Sophia**: história, filosofia, ciência, economia.",
+          "**10 minutos e um quiz**, e vou dormir **pensando em algo que eu curti**."
+        ]
+      },
+      "de": {
+        "titre": "sieh das gute",
+        "paragraphes": [
+          "danke sagen heißt auch, **zu sehen, was du um dich hast**.",
+          "abends mache ich statt tiktok **die lektion des tages in Sophia**: geschichte, philosophie, wissenschaft, wirtschaft.",
+          "**10 minuten und ein quiz**, und ich schlafe ein **mit etwas, das mir gefallen hat**."
+        ]
+      },
+      "ro": {
+        "titre": "vezi ce e bun",
+        "paragraphes": [
+          "să mulțumești înseamnă și **să vezi ce ai aproape**.",
+          "seara, în loc să deschid tiktok, fac **lecția zilei în Sophia**: istorie, filozofie, știință, economie.",
+          "**10 minute și un quiz**, și adorm **gândindu-mă la ceva ce mi-a plăcut**."
+        ]
+      },
+      "hu": {
+        "titre": "vedd észre a jót",
+        "paragraphes": [
+          "megköszönni azt is jelenti, hogy **észreveszed, mi van körülötted**.",
+          "este a tiktok helyett **megcsinálom a napi leckét a Sophia appban**: történelem, filozófia, tudomány, közgazdaságtan.",
+          "**10 perc és egy kvíz**, és **valami jóra gondolva** alszom el."
+        ]
+      },
+      "es-419": {
+        "titre": "fíjate en lo bueno",
+        "paragraphes": [
+          "dar las gracias también es **fijarte en lo que tienes cerca**.",
+          "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: historia, filosofía, ciencia, economía.",
+          "**10 minutos y un quiz**, y me acuesto **pensando en algo que me ha gustado**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s33-familia.jpg"
+        },
+        {
+          "image": "images/photos/s33-regalo.jpg"
+        }
+      ],
+      "es": {
+        "titre": "vale más.",
+        "paragraphes": [
+          "en chicago, unas personas escribieron mensajes de agradecimiento y adivinaron cómo se sentiría quien los recibía.",
+          "se quedaron **muy cortas**: el otro se sintió **mucho mejor** y menos incómodo de lo que creían.",
+          "ese mensaje que no mandas **vale más de lo que piensas**."
+        ]
+      },
+      "fr": {
+        "titre": "ça compte.",
+        "paragraphes": [
+          "à chicago, des gens ont écrit des messages de remerciement et deviné ce que ressentirait celui qui les recevait.",
+          "ils étaient **très loin du compte**: l'autre s'est senti **bien mieux** et moins gêné qu'ils ne le pensaient.",
+          "ce message que tu n'envoies pas **vaut plus que tu crois**."
+        ]
+      },
+      "it": {
+        "titre": "vale di più.",
+        "paragraphes": [
+          "a chicago, alcune persone scrissero messaggi di ringraziamento e indovinarono come si sarebbe sentito chi li riceveva.",
+          "**sbagliarono di molto**: l'altro si sentì **molto meglio** e meno a disagio di quanto pensassero.",
+          "quel messaggio che non mandi **vale più di quanto credi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "vale mais.",
+        "paragraphes": [
+          "em chicago, pessoas escreveram mensagens de agradecimento e tentaram adivinhar como o outro ia se sentir.",
+          "**erraram feio**: o outro se sentiu **muito melhor** e menos sem graça do que achavam.",
+          "aquela mensagem que você não manda **vale mais do que você pensa**."
+        ]
+      },
+      "de": {
+        "titre": "es zählt.",
+        "paragraphes": [
+          "in chicago schrieben menschen dankesnachrichten und schätzten, wie sich der empfänger fühlen würde.",
+          "sie **lagen weit daneben**: der andere fühlte sich **viel besser** und weniger verlegen, als sie dachten.",
+          "die nachricht, die du nicht schickst, **ist mehr wert, als du denkst**."
+        ]
+      },
+      "ro": {
+        "titre": "contează.",
+        "paragraphes": [
+          "la chicago, niște oameni au scris mesaje de mulțumire și au ghicit cum s-ar simți cel care le primește.",
+          "**au greșit mult**: celălalt s-a simțit **mult mai bine** și mai puțin stânjenit decât credeau.",
+          "mesajul pe care nu-l trimiți **valorează mai mult decât crezi**."
+        ]
+      },
+      "hu": {
+        "titre": "többet ér.",
+        "paragraphes": [
+          "chicagóban emberek köszönőüzeneteket írtak, és megtippelték, hogyan érzi majd magát a címzett.",
+          "**nagyon alábecsülték**: a másik **sokkal jobban** és kevésbé zavartan érezte magát, mint gondolták.",
+          "az az üzenet, amit nem küldesz el, **többet ér, mint hiszed**."
+        ]
+      },
+      "es-419": {
+        "titre": "vale más.",
+        "paragraphes": [
+          "en chicago, unas personas escribieron mensajes de agradecimiento y adivinaron cómo se sentiría quien los recibía.",
+          "se quedaron **muy cortas**: el otro se sintió **mucho mejor** y menos incómodo de lo que creían.",
+          "ese mensaje que no mandas **vale más de lo que piensas**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s25-sol.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la gratitud se entrena.",
+        "paragraphes": [
+          "no es un sentimiento: **es una costumbre**.",
+          "apúntalo, **escribe la carta** y manda el mensaje.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **da las gracias a alguien hoy**."
+        ]
+      },
+      "fr": {
+        "titre": "la gratitude s'entraîne.",
+        "paragraphes": [
+          "ce n'est pas un sentiment: **c'est une habitude**.",
+          "note-le, **écris la lettre** et envoie le message.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **dis merci à quelqu'un aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "la gratitudine si allena.",
+        "paragraphes": [
+          "non è un sentimento: **è un'abitudine**.",
+          "scrivilo, **scrivi la lettera** e manda il messaggio.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **ringrazia qualcuno oggi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "gratidão se treina.",
+        "paragraphes": [
+          "não é um sentimento: **é um costume**.",
+          "anota, **escreve a carta** e manda a mensagem.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **agradece alguém hoje**."
+        ]
+      },
+      "de": {
+        "titre": "dankbarkeit ist übung.",
+        "paragraphes": [
+          "sie ist kein gefühl: **sie ist eine gewohnheit**.",
+          "schreib es auf, **schreib den brief** und schick die nachricht.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **bedank dich heute bei jemandem**."
+        ]
+      },
+      "ro": {
+        "titre": "recunoștința se antrenează.",
+        "paragraphes": [
+          "nu e un sentiment: **e un obicei**.",
+          "noteaz-o, **scrie scrisoarea** și trimite mesajul.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **mulțumește azi cuiva**."
+        ]
+      },
+      "hu": {
+        "titre": "a hála edzhető.",
+        "paragraphes": [
+          "nem érzés: **szokás**.",
+          "írd fel, **írd meg a levelet**, és küldd el az üzenetet.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **köszönj meg ma valamit valakinek**."
+        ]
+      },
+      "es-419": {
+        "titre": "la gratitud se entrena.",
+        "paragraphes": [
+          "no es un sentimiento: **es una costumbre**.",
+          "apúntalo, **escribe la carta** y manda el mensaje.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **da las gracias a alguien hoy**."
+        ]
+      }
+    }
+  ]
+}

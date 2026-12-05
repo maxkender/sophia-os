@@ -21,7 +21,7 @@ import { appelPod, declarationBleo, LANGUE_SOURCE, lireOriginal, POD } from "./a
 
 // Les applis : la nôtre (l'OS place Calyra), celles de la niche (Ora, la sienne chez louaannee) et les mots d'appli.
 const APPLI = /\b(calyra|ora|sophia|artura|atala|yazio|myfitnesspal|lifesum|cal\s?ai|fastic|foodvisor|app|apps|application|appli|download|t[ée]l[ée]charge|link in bio|lien en bio)\b/i;
-const LUI = /louaannee|thatgirlvault|@/i;
+const LUI = /louaannee|thatgirlvault|visionboards|@/i;
 const PUB = /\b(ad|ads|sponsored|sponsoris[ée]e?|code promo|promo code|discount|r[ée]duction|partenariat|collab)\b/i;
 const MEDICAL = /\b(m[ée]dicament|medication|meds|pill|pilule|ozempic|wegovy|semaglutide|mg)\b/i;
 const REFERENCE = new RegExp(

@@ -1,0 +1,550 @@
+{
+  "id": "hl-049",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « DESTROY HER EGO WITH THESE WORDS. » (2,1 M), « She says: / You say: ». Accroche neuve « HOW TO TALK ABOUT YOUR FEELINGS LIKE A MAN. ». Carte Artura (3) : Degas, A Woman Seated beside a Vase of Flowers (The Met 436121), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : le bouquet occupe le centre, la femme est poussée au bord du tableau. Routine du 05/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/degas-bouquet.jpg": {
+      "musee": "The Met",
+      "id": "436121",
+      "titre": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+      "artiste": "Edgar Degas",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/436121"
+    }
+  },
+  "titre": {
+    "en": "How to talk about your feelings like a man.",
+    "el": "Πώς να μιλάς για όσα νιώθεις σαν άντρας.",
+    "es-419": "Cómo hablar de lo que sientes como un hombre.",
+    "it": "Come parlare di ciò che provi da uomo.",
+    "hu": "Hogyan beszélj az érzéseidről férfi módjára.",
+    "sr": "Kako da pričaš o osećanjima kao muškarac.",
+    "pt-BR": "Como falar do que você sente como um homem.",
+    "sk": "Ako hovoriť o pocitoch ako chlap.",
+    "es": "Cómo hablar de lo que sientes como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #emotions ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO TALK\nABOUT YOUR\nFEELINGS\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΜΙΛΑΣ\nΓΙΑ ΟΣΑ ΝΙΩΘΕΙΣ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO HABLAR\nDE LO QUE SIENTES\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME PARLARE\nDI CIÒ CHE PROVI\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN BESZÉLJ\nAZ ÉRZÉSEIDRŐL\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA PRIČAŠ\nO OSEĆANJIMA\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO FALAR\nDO QUE VOCÊ SENTE\nCOMO UM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO HOVORIŤ\nO POCITOCH\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO HABLAR\nDE LO QUE SIENTES\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks if you're okay.",
+        "paragraphes": [
+          "**She says:**\n“Are you okay?”",
+          "**You say:**\n“Not really. Rough day.\nCan I tell you about it?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά αν είσαι καλά.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Είσαι καλά;»",
+          "**Εσύ λες:**\n«Όχι πολύ. Δύσκολη μέρα. Να σου πω;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta si estás bien.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Estás bien?”",
+          "**Tú dices:**\n“No mucho. Día difícil. ¿Te cuento?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede se stai bene.",
+        "paragraphes": [
+          "**Lei dice:**\n“Stai bene?”",
+          "**Tu dici:**\n“Non tanto. Giornata pesante. Te la racconto?”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha megkérdezi, jól vagy-e.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Jól vagy?”",
+          "**Te mondod:**\n„Nem igazán. Nehéz nap. Elmesélhetem?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita da li si dobro.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Jesi li dobro?”",
+          "**Ti kažeš:**\n„Ne baš. Težak dan. Mogu da ti ispričam?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta se você tá bem.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você tá bem?”",
+          "**Você diz:**\n“Não muito. Dia pesado. Posso te contar?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, či si v poriadku.",
+        "paragraphes": [
+          "**Ona povie:**\n„Si v poriadku?“",
+          "**Ty povieš:**\n„Nie celkom. Ťažký deň. Môžem ti povedať?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta si estás bien.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Estás bien?”",
+          "**Tú dices:**\n“No mucho. Día difícil. ¿Te cuento?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks if you missed her.",
+        "paragraphes": [
+          "**She says:**\n“Did you miss me?”",
+          "**You say:**\n“I did.\nThe week felt long.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά αν σου έλειψε.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Σου έλειψα;»",
+          "**Εσύ λες:**\n«Ναι. Η εβδομάδα μου φάνηκε μεγάλη.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta si la extrañaste.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Me extrañaste?”",
+          "**Tú dices:**\n“Sí. La semana se me hizo larga.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede se ti è mancata.",
+        "paragraphes": [
+          "**Lei dice:**\n“Ti sono mancata?”",
+          "**Tu dici:**\n“Sì. La settimana è stata lunga.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi, hiányzott-e.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Hiányoztam?”",
+          "**Te mondod:**\n„Igen. Hosszú volt a hét.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita da li ti je nedostajala.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Jesam li ti nedostajala?”",
+          "**Ti kažeš:**\n„Jesi. Nedelja mi je bila duga.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta se você sentiu falta.",
+        "paragraphes": [
+          "**Ela diz:**\n“Sentiu minha falta?”",
+          "**Você diz:**\n“Senti. A semana pareceu longa.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, či ti chýbala.",
+        "paragraphes": [
+          "**Ona povie:**\n„Chýbala som ti?“",
+          "**Ty povieš:**\n„Áno. Týždeň mi pripadal dlhý.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta si la echas de menos.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Me has echado de menos?”",
+          "**Tú dices:**\n“Sí. La semana se me ha hecho larga.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/degas-bouquet.jpg",
+      "en": {
+        "titre": "When she asks what you see.",
+        "avant": [
+          "**She says:** “What do you see here?”",
+          "**You say:** “Degas put the flowers in the\ncenter and the woman at the edge.\nI'd never do that to you.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά τι βλέπεις.",
+        "avant": [
+          "**Εκείνη λέει:** «Τι βλέπεις σε αυτόν;»",
+          "**Εσύ λες:** «Ο Ντεγκά έβαλε τα λουλούδια στο κέντρο και τη γυναίκα στην άκρη. Εγώ δεν θα σου το έκανα ποτέ.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta qué ves.",
+        "avant": [
+          "**Ella dice:** “¿Qué ves en este?”",
+          "**Tú dices:** “Degas puso las flores en el centro y a la mujer en el borde. Yo nunca te haría eso.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede cosa vedi.",
+        "avant": [
+          "**Lei dice:** “Cosa vedi in questo?”",
+          "**Tu dici:** “Degas mise i fiori al centro e la donna sul bordo. Io non te lo farei mai.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Ha megkérdezi, mit látsz.",
+        "avant": [
+          "**Ő mondja:** „Mit látsz ebben?”",
+          "**Te mondod:** „Degas középre tette a virágokat, a nőt a szélére. Én ezt sosem tenném veled.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita šta vidiš.",
+        "avant": [
+          "**Ona kaže:** „Šta vidiš na ovoj?”",
+          "**Ti kažeš:** „Dega je stavio cveće u centar, a ženu na ivicu. Ja to tebi nikad ne bih uradio.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta o que você vê.",
+        "avant": [
+          "**Ela diz:** “O que você vê neste?”",
+          "**Você diz:** “Degas pôs as flores no centro e a mulher na beirada. Eu nunca faria isso com você.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, čo vidíš.",
+        "avant": [
+          "**Ona povie:** „Čo vidíš na tomto?“",
+          "**Ty povieš:** „Degas dal kvety do stredu a ženu na okraj. Ja by som ti to nikdy neurobil.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta qué ves.",
+        "avant": [
+          "**Ella dice:** “¿Qué ves en este?”",
+          "**Tú dices:** “Degas puso las flores en el centro y a la mujer en el borde. Yo nunca te haría eso.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks if you're jealous.",
+        "paragraphes": [
+          "**She says:**\n“Are you jealous?”",
+          "**You say:**\n“A little. I trust you.\nI just like you a lot.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά αν ζηλεύεις.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Ζηλεύεις;»",
+          "**Εσύ λες:**\n«Λίγο. Σε εμπιστεύομαι. Απλώς μου αρέσεις πολύ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta si estás celoso.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Estás celoso?”",
+          "**Tú dices:**\n“Un poco. Confío en ti. Es que me gustas mucho.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede se sei geloso.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sei geloso?”",
+          "**Tu dici:**\n“Un po'. Mi fido di te. È che mi piaci tanto.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi, féltékeny vagy-e.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Féltékeny vagy?”",
+          "**Te mondod:**\n„Egy kicsit. Bízom benned. Csak nagyon tetszel.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita da li si ljubomoran.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Jesi li ljubomoran?”",
+          "**Ti kažeš:**\n„Malo. Verujem ti. Samo mi se mnogo sviđaš.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta se você tá com ciúme.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tá com ciúme?”",
+          "**Você diz:**\n“Um pouco. Confio em você. É que gosto muito de você.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, či žiarliš.",
+        "paragraphes": [
+          "**Ona povie:**\n„Žiarliš?“",
+          "**Ty povieš:**\n„Trochu. Verím ti. Len sa mi veľmi páčiš.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta si estás celoso.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Estás celoso?”",
+          "**Tú dices:**\n“Un poco. Confío en ti. Es que me gustas mucho.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks what you want.",
+        "paragraphes": [
+          "**She says:**\n“What do you want from this?”",
+          "**You say:**\n“Something real. With you.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά τι θέλεις.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Τι θέλεις από αυτό;»",
+          "**Εσύ λες:**\n«Κάτι αληθινό. Μαζί σου.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta qué quieres.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Qué quieres de esto?”",
+          "**Tú dices:**\n“Algo real. Contigo.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede cosa vuoi.",
+        "paragraphes": [
+          "**Lei dice:**\n“Cosa vuoi da questa storia?”",
+          "**Tu dici:**\n“Qualcosa di vero. Con te.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha megkérdezi, mit akarsz.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Mit akarsz ettől?”",
+          "**Te mondod:**\n„Valami igazit. Veled.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita šta želiš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Šta želiš od ovoga?”",
+          "**Ti kažeš:**\n„Nešto pravo. Sa tobom.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta o que você quer.",
+        "paragraphes": [
+          "**Ela diz:**\n“O que você quer com isso?”",
+          "**Você diz:**\n“Algo de verdade. Com você.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, čo chceš.",
+        "paragraphes": [
+          "**Ona povie:**\n„Čo od toho chceš?“",
+          "**Ty povieš:**\n„Niečo skutočné. S tebou.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta qué quieres.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Qué quieres de esto?”",
+          "**Tú dices:**\n“Algo real. Contigo.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Saying what you feel isn't weak.\nHiding it is just easier.",
+          "**A boy hides it.**\n**A man says it calmly.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το να λες τι νιώθεις δεν είναι αδυναμία. Το να το κρύβεις είναι απλώς πιο εύκολο.",
+          "**Το αγόρι το κρύβει.**\n**Ο άντρας το λέει ήρεμα.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Decir lo que sientes no es debilidad. Esconderlo solo es más fácil.",
+          "**Un niño lo esconde.**\n**Un hombre lo dice con calma.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Dire ciò che provi non è debolezza. Nasconderlo è solo più facile.",
+          "**Un ragazzino lo nasconde.**\n**Un uomo lo dice con calma.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Kimondani, amit érzel, nem gyengeség. Eltitkolni csak könnyebb.",
+          "**A kisfiú eltitkolja.**\n**A férfi nyugodtan kimondja.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Reći šta osećaš nije slabost. Sakriti je samo lakše.",
+          "**Dečak krije.**\n**Muškarac kaže mirno.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Falar o que sente não é fraqueza. Esconder só é mais fácil.",
+          "**O garoto esconde.**\n**O homem fala com calma.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Povedať, čo cítiš, nie je slabosť. Skryť to je len ľahšie.",
+          "**Chlapec to skrýva.**\n**Muž to povie pokojne.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Decir lo que sientes no es debilidad. Esconderlo solo es más fácil.",
+          "**Un niño lo esconde.**\n**Un hombre lo dice con calma.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+ "id": "mm-o086",
+ "titre": "Everything you need to stop procrastinating",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "everything you need to stop procrastinating, ranked #procrastination #mentalmaxxing #tierlist #productivity",
+  "it": "tutto ciò che serve per smettere di rimandare, in classifica #procrastinazione #mentalmaxxing #tierlist #produttività",
+  "tr": "ertelemeyi bırakmak için her şey, sıralı #erteleme #mentalmaxxing #tierlist #verimlilik",
+  "pt-BR": "tudo pra parar de procrastinar, ranqueado #procrastinacao #mentalmaxxing #tierlist #produtividade"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/6",
+   "boite": [
+    160,
+    400,
+    780,
+    500
+   ]
+  },
+  "haut": {
+   "en": "everything you need to",
+   "it": "tutto ciò che serve per",
+   "tr": "ertelemeyi",
+   "pt-BR": "tudo pra"
+  },
+  "gros": {
+   "en": "stop",
+   "it": "smettere",
+   "tr": "bırakmak",
+   "pt-BR": "parar de"
+  },
+  "bas": {
+   "en": "procrastinating",
+   "it": "di rimandare",
+   "tr": "için her şey",
+   "pt-BR": "procrastinar"
+  },
+  "edition": {
+   "en": "start now edition",
+   "it": "edizione inizia ora",
+   "tr": "şimdi başla sürümü",
+   "pt-BR": "edição comece agora"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7697820355800370448/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7699644186470976786/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my system",
+  "it": "vota il mio sistema",
+  "tr": "sistemimi puanla",
+  "pt-BR": "avalia meu sistema"
+ },
+ "pied": {
+  "en": "what are you avoiding right now?",
+  "it": "cosa stai rimandando adesso?",
+  "tr": "şu an neyi erteliyorsun?",
+  "pt-BR": "o que você tá adiando agora?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "starts you now",
+    "it": "ti fa partire",
+    "tr": "hemen başlatır",
+    "pt-BR": "te faz começar"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "phone in|a drawer",
+      "it": "telefono in|un cassetto",
+      "tr": "telefon|çekmecede",
+      "pt-BR": "celular|na gaveta"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "making a plan",
+      "it": "fare un piano",
+      "tr": "plan yapmak",
+      "pt-BR": "fazer um plano"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep work",
+      "it": "deep work",
+      "tr": "derin çalışma",
+      "pt-BR": "trabalho|focado"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "it": "funziona",
+    "tr": "işe yarar",
+    "pt-BR": "funciona"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "quiet room",
+      "it": "stanza|silenziosa",
+      "tr": "sessiz oda",
+      "pt-BR": "quarto|silencioso"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "it": "una breve|camminata",
+      "tr": "kısa yürüyüş",
+      "pt-BR": "uma caminhada|curta"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "it": "un caffè",
+      "tr": "bir kahve",
+      "pt-BR": "um café"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "it": "doccia fredda",
+      "tr": "soğuk duş",
+      "pt-BR": "banho gelado"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "it": "aiuta",
+    "tr": "yardım eder",
+    "pt-BR": "ajuda"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "music|while working",
+      "it": "musica|lavorando",
+      "tr": "çalışırken|müzik",
+      "pt-BR": "música|trabalhando"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "it": "un tè",
+      "tr": "çay",
+      "pt-BR": "um chá"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "it": "pisolino|di 20 min",
+      "tr": "20 dk|şekerleme",
+      "pt-BR": "cochilo de|20 min"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "it": "meditazione",
+      "tr": "meditasyon",
+      "pt-BR": "meditação"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "fake productive",
+    "it": "finto produttivo",
+    "tr": "sahte verim",
+    "pt-BR": "falsa produtividade"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "“useful”|youtube",
+      "it": "youtube|“utile”",
+      "tr": "“faydalı”|youtube",
+      "pt-BR": "youtube|“útil”"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "lofi playlists",
+      "it": "playlist lofi",
+      "tr": "lofi listeler",
+      "pt-BR": "playlists lofi"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "it": "un episodio",
+      "tr": "tek bölüm",
+      "pt-BR": "um episódio"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "it": "shopping|online",
+      "tr": "online|alışveriş",
+      "pt-BR": "compras|online"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "feeds it",
+    "it": "lo alimenta",
+    "tr": "besler",
+    "pt-BR": "alimenta"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "it": "chat|di gruppo",
+      "tr": "grup|sohbetleri",
+      "pt-BR": "grupos|de conversa"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "it": "snack",
+      "tr": "atıştırmalık",
+      "pt-BR": "beliscar"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "it": "gaming|tutto il giorno",
+      "tr": "bütün gün|oyun",
+      "pt-BR": "games|o dia todo"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      258,
+      1067,
+      100,
+      109
+     ],
+     "t": {
+      "en": "betting apps",
+      "it": "app di scommesse",
+      "tr": "bahis uygulamaları",
+      "pt-BR": "apps de aposta"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "deadline panic",
+   "it": "panico da scadenza",
+   "tr": "son gün paniği",
+   "pt-BR": "pânico do prazo"
+  },
+  "cases": [
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     272,
+     848,
+     91,
+     97
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "it": "doomscrolling",
+     "tr": "sonsuz scroll",
+     "pt-BR": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "“just one reel”",
+     "it": "“solo un reel”",
+     "tr": "“sadece bir reel”",
+     "pt-BR": "“só um reel”"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     272,
+     853,
+     90,
+     94
+    ],
+    "t": {
+     "en": "notifications",
+     "it": "notifiche",
+     "tr": "bildirimler",
+     "pt-BR": "notificações"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "tr": "senin seçimin|(yorum yap)",
+     "pt-BR": "sua opção|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 21/11 : full test, accroche « everything you need to X », thème procrastination. Langues en, it, tr, pt-BR ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

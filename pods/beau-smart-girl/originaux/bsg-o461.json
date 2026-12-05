@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o461",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "81f78550-708e-42d4-b952-dc6240210131",
+  "titre": "ce que je fais pour avoir une vie sociale qui me ressemble #amitie #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [
+    "81f78550-708e-42d4-b952-dc6240210131"
+  ],
+  "notes": "G2, déclinaison de 81f78550 (« how to improve your social life », G1 gagnante, génération 1 en français ; meilleur passage tr 5,2 k vues, r 3,88), en français, 3e et dernière déclinaison (après bsg-o426 et o443). Accroche reformulée : « ce que je fais pour avoir une vie sociale qui me ressemble ». cta A. Idées neuves. Routine du 5/12 sur BLEO (par_jour passé de 18 à 9 le 4/12, décision d'Adrien : 30 % de full tests au plus ; angle de placement appliqué à la slide Sophia ; slide Sophia jamais sur une personne reconnaissable ; validation automatique à 1 h, aperçus relus avant dépôt). Jauge : 3 full tests et 6 déclinaisons ; seules 5 lignes de la boîte sont déclinables (1 à 4, et 5 avec de vraies sources vérifiées), donc 8 posts : 5 déclinaisons et 3 full tests, plutôt que dépasser 30 % de full tests. Lignes sautées : 6 et 8 (accroches de plus de 120 caractères), 7 (accroche exigée bancale), 9 (« tinas ai ») et suivantes.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "40e7ada5",
+      "texte_overlay": "ce que je fais pour avoir\nune vie sociale qui me ressemble",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "499dcc6e",
+      "texte_overlay": "1. des sorties qui me plaisent vraiment\n\nune expo, un concert, une librairie.\nplus seulement des bars.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f0a107a0",
+      "texte_overlay": "2. des petits groupes\n\nquatre amies autour d'une table\nplutôt qu'une foule.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "510b7362",
+      "texte_overlay": "3. des rituels\n\nle brunch du premier dimanche,\nle ciné du jeudi.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "8388a532",
+      "texte_overlay": "4. des amitiés de tous les âges\n\nune voisine, une collègue,\nune ancienne prof.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1b6fb1e8",
+      "texte_overlay": "5. des choses à partager\n\navant, je ne savais jamais de quoi parler.\nmaintenant, j'apprends un truc sur le monde chaque matin. et chaque rencontre devient une vraie conversation.",
+      "texte_sophia": "5. des choses à partager\n\navant, je ne savais jamais de quoi parler.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et chaque rencontre devient une vraie conversation.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "9cd41a3e",
+      "texte_overlay": "garde-la pour la nouvelle année.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

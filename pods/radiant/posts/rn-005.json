@@ -1,0 +1,1148 @@
+{
+ "id": "rn-005",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7712286537668365601",
+  "vues": 68400,
+  "publie_le": "2026-11-26",
+  "accroche": "healthy meals ideas"
+ },
+ "titre": {
+  "en": "easy meals for busy days",
+  "hu": "egyszerű ételek rohanós napokra",
+  "sr": "laki obroci za užurbane dane",
+  "it": "pasti facili per giornate piene",
+  "ro": "mese simple pentru zile pline",
+  "pt-BR": "refeições fáceis para dias corridos",
+  "tr": "yoğun günler için kolay yemekler"
+ },
+ "legendes": {
+  "en": "#healthymeals #healthyrecipeideas #healthylife #foodtok",
+  "hu": "#egészségesétkezés #egészségesreceptek #életmód #receptek",
+  "sr": "#zdravaishrana #zdravirecepti #zdravzivot #hrana",
+  "it": "#pastisani #ricettesane #mangiaresano #foodtok",
+  "ro": "#mancaresanatoasa #retetesanatoase #viatasanatoasa #foodtok",
+  "pt-BR": "#refeicoessaudaveis #receitassaudaveis #vidasaudavel #foodtok",
+  "tr": "#sağlıklıbeslenme #sağlıklıtarifler #sağlıklıyaşam #yemek"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7270233427155421984"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, « easy meals for busy days », sur SES slides de son post « healthy meals ideas » (68,4 k vues, 26/11 : quatre plats, une phrase en gras et ses ingrédients). SANS IA : ses 5 slides au pixel près, ses textes effacés par retouche et réécrits en Figtree ExtraBold / TikTok Sans dans les 7 langues ; la petite marque verticale du tapis de course du milieu effacée. Seule la couverture change de titre. Slide 6 AJOUTÉE : la page Calyra de rn-001 (vraie capture, libellés traduits, le logo en vignette).",
+ "images": {
+  "images/source/7712286537668365601/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712286537668365601",
+   "slide": 1
+  },
+  "images/source/7712286537668365601/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712286537668365601",
+   "slide": 2
+  },
+  "images/source/7712286537668365601/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712286537668365601",
+   "slide": 3
+  },
+  "images/source/7712286537668365601/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712286537668365601",
+   "slide": 4
+  },
+  "images/source/7712286537668365601/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712286537668365601",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712286537668365601/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      448,
+      863,
+      186,
+      179
+     ],
+     "ecrire": [
+      460,
+      875,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 46,
+     "pas": 1.24
+    }
+   ],
+   "en": {
+    "couv": "easy\nmeals for\nbusy days"
+   },
+   "hu": {
+    "couv": "egyszerű\nételek\nrohanós\nnapokra"
+   },
+   "sr": {
+    "couv": "laki\nobroci za\nužurbane\ndane"
+   },
+   "it": {
+    "couv": "pasti\nfacili per\ngiornate\npiene"
+   },
+   "ro": {
+    "couv": "mese\nsimple\npentru\nzile pline"
+   },
+   "pt-BR": {
+    "couv": "refeições\nfáceis\npara dias\ncorridos"
+   },
+   "tr": {
+    "couv": "yoğun\ngünler\niçin kolay\nyemekler"
+   }
+  },
+  {
+   "image": "images/source/7712286537668365601/2.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      119,
+      1148,
+      843,
+      170
+     ],
+     "ecrire": [
+      50,
+      1159,
+      980,
+      173
+     ],
+     "taille": 75,
+     "pas": 1.05
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      118,
+      1560,
+      185,
+      86
+     ],
+     "ecrire": [
+      50,
+      1571,
+      320,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.03
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      477,
+      1567,
+      139,
+      56
+     ],
+     "ecrire": [
+      386,
+      1578,
+      320,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.03
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      819,
+      1567,
+      152,
+      56
+     ],
+     "ecrire": [
+      735,
+      1578,
+      320,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.03
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      134,
+      1826,
+      117,
+      57
+     ],
+     "ecrire": [
+      32,
+      1837,
+      320,
+      81
+     ],
+     "taille": 37,
+     "pas": 1.03
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      469,
+      1826,
+      149,
+      57
+     ],
+     "ecrire": [
+      383,
+      1837,
+      320,
+      81
+     ],
+     "taille": 37,
+     "pas": 1.03
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      818,
+      1826,
+      154,
+      49
+     ],
+     "ecrire": [
+      735,
+      1837,
+      320,
+      81
+     ],
+     "taille": 37,
+     "pas": 1.03
+    }
+   ],
+   "en": {
+    "s": "Grilled fish with quinoa\nand sautéed spinach.",
+    "e1": "white fish\nfillet",
+    "e2": "quinoa",
+    "e3": "spinach",
+    "e4": "garlic",
+    "e5": "parsley",
+    "e6": "olive oil"
+   },
+   "hu": {
+    "s": "Grillezett hal quinoával és párolt spenóttal.",
+    "e1": "fehér\nhalfilé",
+    "e2": "quinoa",
+    "e3": "spenót",
+    "e4": "fokhagyma",
+    "e5": "petrezselyem",
+    "e6": "olívaolaj"
+   },
+   "sr": {
+    "s": "Grilovana riba sa kinoom i sotiranim spanaćem.",
+    "e1": "file bele\nribe",
+    "e2": "kinoa",
+    "e3": "spanać",
+    "e4": "beli luk",
+    "e5": "peršun",
+    "e6": "maslinovo\nulje"
+   },
+   "it": {
+    "s": "Pesce alla griglia con quinoa e spinaci saltati.",
+    "e1": "filetto di\npesce bianco",
+    "e2": "quinoa",
+    "e3": "spinaci",
+    "e4": "aglio",
+    "e5": "prezzemolo",
+    "e6": "olio d’oliva"
+   },
+   "ro": {
+    "s": "Pește la grătar cu quinoa și spanac sotat.",
+    "e1": "file de\npește alb",
+    "e2": "quinoa",
+    "e3": "spanac",
+    "e4": "usturoi",
+    "e5": "pătrunjel",
+    "e6": "ulei de\nmăsline"
+   },
+   "pt-BR": {
+    "s": "Peixe grelhado com quinoa e espinafre refogado.",
+    "e1": "filé de\npeixe branco",
+    "e2": "quinoa",
+    "e3": "espinafre",
+    "e4": "alho",
+    "e5": "salsinha",
+    "e6": "azeite"
+   },
+   "tr": {
+    "s": "Kinoa ve sote ıspanaklı ızgara balık.",
+    "e1": "beyaz balık\nfileto",
+    "e2": "kinoa",
+    "e3": "ıspanak",
+    "e4": "sarımsak",
+    "e5": "maydanoz",
+    "e6": "zeytinyağı"
+   }
+  },
+  {
+   "image": "images/source/7712286537668365601/3.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      165,
+      1133,
+      763,
+      156
+     ],
+     "ecrire": [
+      56,
+      1144,
+      980,
+      174
+     ],
+     "taille": 78,
+     "pas": 0.99
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      119,
+      1522,
+      160,
+      50
+     ],
+     "ecrire": [
+      39,
+      1533,
+      320,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.1
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      493,
+      1522,
+      93,
+      50
+     ],
+     "ecrire": [
+      379,
+      1533,
+      320,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.1
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      813,
+      1522,
+      141,
+      50
+     ],
+     "ecrire": [
+      723,
+      1533,
+      320,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.1
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      147,
+      1817,
+      103,
+      50
+     ],
+     "ecrire": [
+      38,
+      1819,
+      320,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.1
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      487,
+      1808,
+      104,
+      51
+     ],
+     "ecrire": [
+      379,
+      1819,
+      320,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.1
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      811,
+      1795,
+      147,
+      93
+     ],
+     "ecrire": [
+      724,
+      1806,
+      320,
+      95
+     ],
+     "taille": 39,
+     "pas": 1.1
+    }
+   ],
+   "en": {
+    "s": "Zucchini omelettes\nwith ham and cheese.",
+    "e1": "zucchini",
+    "e2": "ham",
+    "e3": "cheese",
+    "e4": "eggs",
+    "e5": "flour",
+    "e6": "salt &\npepper"
+   },
+   "hu": {
+    "s": "Cukkinis omlett sonkával és sajttal.",
+    "e1": "cukkini",
+    "e2": "sonka",
+    "e3": "sajt",
+    "e4": "tojás",
+    "e5": "liszt",
+    "e6": "só és\nbors"
+   },
+   "sr": {
+    "s": "Omleti od tikvica sa šunkom i sirom.",
+    "e1": "tikvice",
+    "e2": "šunka",
+    "e3": "sir",
+    "e4": "jaja",
+    "e5": "brašno",
+    "e6": "so i\nbiber"
+   },
+   "it": {
+    "s": "Frittatine di zucchine con prosciutto e formaggio.",
+    "e1": "zucchine",
+    "e2": "prosciutto\ncotto",
+    "e3": "formaggio",
+    "e4": "uova",
+    "e5": "farina",
+    "e6": "sale e\npepe"
+   },
+   "ro": {
+    "s": "Omlete cu dovlecei, șuncă și brânză.",
+    "e1": "dovlecei",
+    "e2": "șuncă",
+    "e3": "brânză",
+    "e4": "ouă",
+    "e5": "făină",
+    "e6": "sare și\npiper"
+   },
+   "pt-BR": {
+    "s": "Omeletes de abobrinha com presunto e queijo.",
+    "e1": "abobrinha",
+    "e2": "presunto",
+    "e3": "queijo",
+    "e4": "ovos",
+    "e5": "farinha",
+    "e6": "sal e\npimenta"
+   },
+   "tr": {
+    "s": "Jambonlu ve peynirli kabak omleti.",
+    "e1": "kabak",
+    "e2": "jambon",
+    "e3": "peynir",
+    "e4": "yumurta",
+    "e5": "un",
+    "e6": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "images/source/7712286537668365601/4.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      88,
+      1142,
+      921,
+      156
+     ],
+     "ecrire": [
+      48,
+      1153,
+      1000,
+      158
+     ],
+     "taille": 68,
+     "pas": 1.07
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      146,
+      1529,
+      135,
+      53
+     ],
+     "ecrire": [
+      53,
+      1540,
+      320,
+      84
+     ],
+     "taille": 34,
+     "pas": 1.1
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      463,
+      1511,
+      147,
+      93
+     ],
+     "ecrire": [
+      376,
+      1530,
+      320,
+      84
+     ],
+     "taille": 34,
+     "pas": 1.1
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      779,
+      1519,
+      181,
+      84
+     ],
+     "ecrire": [
+      709,
+      1530,
+      320,
+      84
+     ],
+     "taille": 34,
+     "pas": 1.1
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      159,
+      1786,
+      113,
+      54
+     ],
+     "ecrire": [
+      55,
+      1797,
+      320,
+      84
+     ],
+     "taille": 34,
+     "pas": 1.1
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      454,
+      1786,
+      149,
+      47
+     ],
+     "ecrire": [
+      368,
+      1797,
+      320,
+      84
+     ],
+     "taille": 34,
+     "pas": 1.1
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      786,
+      1778,
+      139,
+      88
+     ],
+     "ecrire": [
+      695,
+      1789,
+      320,
+      84
+     ],
+     "taille": 34,
+     "pas": 1.1
+    }
+   ],
+   "en": {
+    "s": "Shrimp sauté with green\nbeans and cherry tomatoes.",
+    "e1": "shrimp",
+    "e2": "green\nbeans",
+    "e3": "cherry\ntomatoes",
+    "e4": "garlic",
+    "e5": "olive oil",
+    "e6": "salt &\npepper"
+   },
+   "hu": {
+    "s": "Pirított garnélarák zöldbabbal és koktélparadicsommal.",
+    "e1": "garnélarák",
+    "e2": "zöldbab",
+    "e3": "koktél-\nparadicsom",
+    "e4": "fokhagyma",
+    "e5": "olívaolaj",
+    "e6": "só és\nbors"
+   },
+   "sr": {
+    "s": "Sotirani škampi sa boranijom i čeri paradajzom.",
+    "e1": "škampi",
+    "e2": "boranija",
+    "e3": "čeri\nparadajz",
+    "e4": "beli luk",
+    "e5": "maslinovo\nulje",
+    "e6": "so i\nbiber"
+   },
+   "it": {
+    "s": "Gamberi saltati con fagiolini e pomodorini.",
+    "e1": "gamberi",
+    "e2": "fagiolini",
+    "e3": "pomodorini",
+    "e4": "aglio",
+    "e5": "olio d’oliva",
+    "e6": "sale e\npepe"
+   },
+   "ro": {
+    "s": "Creveți sotați cu fasole verde și roșii cherry.",
+    "e1": "creveți",
+    "e2": "fasole\nverde",
+    "e3": "roșii\ncherry",
+    "e4": "usturoi",
+    "e5": "ulei de\nmăsline",
+    "e6": "sare și\npiper"
+   },
+   "pt-BR": {
+    "s": "Camarão salteado com vagem e tomate-cereja.",
+    "e1": "camarão",
+    "e2": "vagem",
+    "e3": "tomate-\ncereja",
+    "e4": "alho",
+    "e5": "azeite",
+    "e6": "sal e\npimenta"
+   },
+   "tr": {
+    "s": "Taze fasulyeli ve çeri domatesli karides sote.",
+    "e1": "karides",
+    "e2": "taze\nfasulye",
+    "e3": "çeri\ndomates",
+    "e4": "sarımsak",
+    "e5": "zeytinyağı",
+    "e6": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "images/source/7712286537668365601/5.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      53,
+      1185,
+      978,
+      161
+     ],
+     "ecrire": [
+      37,
+      1196,
+      1010,
+      164
+     ],
+     "taille": 70,
+     "pas": 1.08
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      81,
+      1548,
+      157,
+      48
+     ],
+     "ecrire": [
+      37,
+      1559,
+      245,
+      87
+     ],
+     "taille": 36,
+     "pas": 1.05
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      358,
+      1549,
+      140,
+      47
+     ],
+     "ecrire": [
+      305,
+      1559,
+      245,
+      87
+     ],
+     "taille": 36,
+     "pas": 1.05
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      615,
+      1548,
+      136,
+      48
+     ],
+     "ecrire": [
+      560,
+      1559,
+      245,
+      87
+     ],
+     "taille": 36,
+     "pas": 1.05
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      809,
+      1551,
+      239,
+      52
+     ],
+     "ecrire": [
+      806,
+      1559,
+      245,
+      87
+     ],
+     "taille": 36,
+     "pas": 1.05
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      140,
+      1807,
+      164,
+      48
+     ],
+     "ecrire": [
+      72,
+      1817,
+      300,
+      87
+     ],
+     "taille": 36,
+     "pas": 1.05
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      457,
+      1807,
+      147,
+      55
+     ],
+     "ecrire": [
+      380,
+      1817,
+      300,
+      87
+     ],
+     "taille": 36,
+     "pas": 1.05
+    },
+    {
+     "id": "e7",
+     "type": "etiquette",
+     "box": [
+      796,
+      1806,
+      126,
+      49
+     ],
+     "ecrire": [
+      709,
+      1817,
+      300,
+      87
+     ],
+     "taille": 36,
+     "pas": 1.05
+    }
+   ],
+   "en": {
+    "s": "Zucchini sandwiches with\nsalmon, avocado, and arugula.",
+    "e1": "zucchini",
+    "e2": "salmon",
+    "e3": "cheese",
+    "e4": "yogurt sauce",
+    "e5": "avocado",
+    "e6": "arugula",
+    "e7": "chives"
+   },
+   "hu": {
+    "s": "Cukkinis szendvics lazaccal, avokádóval és rukkolával.",
+    "e1": "cukkini",
+    "e2": "lazac",
+    "e3": "sajt",
+    "e4": "joghurtszósz",
+    "e5": "avokádó",
+    "e6": "rukkola",
+    "e7": "metélőhagyma"
+   },
+   "sr": {
+    "s": "Sendviči od tikvica sa lososom, avokadom i rukolom.",
+    "e1": "tikvice",
+    "e2": "losos",
+    "e3": "sir",
+    "e4": "jogurt sos",
+    "e5": "avokado",
+    "e6": "rukola",
+    "e7": "vlasac"
+   },
+   "it": {
+    "s": "Sandwich di zucchine con salmone, avocado e rucola.",
+    "e1": "zucchine",
+    "e2": "salmone",
+    "e3": "formaggio",
+    "e4": "salsa allo\nyogurt",
+    "e5": "avocado",
+    "e6": "rucola",
+    "e7": "erba\ncipollina"
+   },
+   "ro": {
+    "s": "Sandvișuri din dovlecei cu somon, avocado și rucola.",
+    "e1": "dovlecei",
+    "e2": "somon",
+    "e3": "brânză",
+    "e4": "sos de\niaurt",
+    "e5": "avocado",
+    "e6": "rucola",
+    "e7": "arpagic"
+   },
+   "pt-BR": {
+    "s": "Sanduíche de abobrinha com salmão, abacate e rúcula.",
+    "e1": "abobrinha",
+    "e2": "salmão",
+    "e3": "queijo",
+    "e4": "molho de\niogurte",
+    "e5": "abacate",
+    "e6": "rúcula",
+    "e7": "cebolinha"
+   },
+   "tr": {
+    "s": "Somonlu, avokadolu ve rokalı kabak sandviç.",
+    "e1": "kabak",
+    "e2": "somon",
+    "e3": "peynir",
+    "e4": "yoğurt\nsos",
+    "e5": "avokado",
+    "e6": "roka",
+    "e7": "frenk\nsoğanı"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

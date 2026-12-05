@@ -15,7 +15,8 @@
   "hu": "10/10 készség görgetés helyett",
   "nl": "10/10 skills om te leren in plaats van doomscrollen",
   "pt-BR": "habilidades 10/10 pra aprender em vez de rolar o feed",
-  "tr": "sonsuz kaydırma yerine öğrenilecek 10/10 beceriler"
+  "tr": "sonsuz kaydırma yerine öğrenilecek 10/10 beceriler",
+  "sr": "10/10 veštine umesto beskrajnog skrolovanja"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -25,7 +26,8 @@
   "hu": "#készségek #önfejlesztés #tanulás #hobbi",
   "nl": "#skills #zelfontwikkeling #leren #hobbys",
   "pt-BR": "#habilidades #autodesenvolvimento #aprender #hobbies",
-  "tr": "#beceri #kişiselgelişim #öğrenmek #hobi"
+  "tr": "#beceri #kişiselgelişim #öğrenmek #hobi",
+  "sr": "#veštine #samorazvoj #učenje #hobi"
  },
  "musique": {
   "titre": "QUANTUM - PHNKR & dnvn & Phonk King",
@@ -74,6 +76,11 @@
     "titre": "sonsuz kaydırma yerine öğrenilecek 10/10 beceriler",
     "image": "images/cerveau-04.jpg",
     "legende": "(her biri bir akşam)"
+   },
+   "sr": {
+    "titre": "10/10 veštine umesto beskrajnog skrolovanja",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(po jedno veče)"
    }
   },
   {
@@ -117,6 +124,11 @@
     "titre": "NATO alfabesi",
     "texte": "alfa, bravo, charlie, delta… 26 kelime, bir akşam. telefonda adını kodlamak bir daha asla eziyet olmaz",
     "image": "images/objets/micro.png"
+   },
+   "sr": {
+    "titre": "NATO abeceda",
+    "texte": "alfa, bravo, charlie, delta… 26 reči, jedno veče. sricanje imena preko telefona više nikad neće biti muka",
+    "image": "images/objets/micro.png"
    }
   },
   {
@@ -159,6 +171,11 @@
    "tr": {
     "titre": "Kâğıt uçaklar",
     "texte": "iyi bir ok uçak katlamak beş dakika sürer. fırlatma dünya rekoru 88 metreyi geçiyor",
+    "image": "images/avion-papier.jpg"
+   },
+   "sr": {
+    "titre": "Papirni avioni",
+    "texte": "dobar avion se presavije za pet minuta. svetski rekord u bacanju je preko 88 metara",
     "image": "images/avion-papier.jpg"
    }
   },
@@ -204,6 +221,11 @@
     "titre": "Sophia'da günde bir ders",
     "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. sonsuz kaydırmaktan daha iyi bir alışkanlık",
     "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. bolja navika od beskrajnog skrolovanja",
+    "telephone": "cours"
    }
   },
   {
@@ -247,6 +269,11 @@
     "titre": "Bıçak tekniği",
     "texte": "pençe tutuşunu öğren: parmak uçları içeride, boğumlar bıçağa yol gösterir. bir akşamda daha hızlı ve daha güvenli doğrarsın",
     "image": "images/planche-oignon.jpg"
+   },
+   "sr": {
+    "titre": "Rad s nožem",
+    "texte": "nauči hvat kandžom: vrhovi prstiju uvučeni, zglobovi vode sečivo. jedno veče i sečeš brže i sigurnije",
+    "image": "images/planche-oignon.jpg"
    }
   },
   {
@@ -289,6 +316,11 @@
    "tr": {
     "titre": "Nota okumak",
     "texte": "sol anahtarındaki çizgiler mi, sol, si, re, fa. bir akşamda basit bir melodiyi okuyabilirsin",
+    "image": "images/objets/piano.png"
+   },
+   "sr": {
+    "titre": "Čitanje nota",
+    "texte": "linije violinskog ključa su mi, sol, si, re, fa. jedno veče i možeš da pročitaš jednostavnu melodiju",
     "image": "images/objets/piano.png"
    }
   }

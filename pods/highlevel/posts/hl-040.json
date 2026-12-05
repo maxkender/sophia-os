@@ -1,0 +1,514 @@
+{
+  "id": "hl-040",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), conseils titrés. Accroche neuve « HOW TO MAKE A GREAT FIRST IMPRESSION. ». Carte Artura (3) : Caravaggio, The Musicians (The Met 435844), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : le jeune homme au cornet, derrière, est sans doute un autoportrait du Caravage. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/caravage-musiciens.jpg": {
+      "musee": "The Met",
+      "id": "435844",
+      "titre": "The Musicians",
+      "artiste": "Caravaggio (Michelangelo Merisi)",
+      "date": "1597",
+      "url": "https://www.metmuseum.org/art/collection/search/435844"
+    }
+  },
+  "titre": {
+    "en": "How to make a great first impression.",
+    "el": "Πώς να κάνεις τέλεια πρώτη εντύπωση.",
+    "es-419": "Cómo causar una gran primera impresión.",
+    "it": "Come fare un'ottima prima impressione.",
+    "hu": "Hogyan tegyél jó első benyomást.",
+    "sr": "Kako da ostaviš sjajan prvi utisak.",
+    "pt-BR": "Como causar uma ótima primeira impressão.",
+    "sk": "Ako urobiť skvelý prvý dojem.",
+    "es": "Cómo causar una gran primera impresión."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #firstdate ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO MAKE\nA GREAT FIRST\nIMPRESSION."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΚΑΝΕΙΣ\nΤΕΛΕΙΑ ΠΡΩΤΗ\nΕΝΤΥΠΩΣΗ."
+      },
+      "es-419": {
+        "titre": "CÓMO CAUSAR\nUNA GRAN PRIMERA\nIMPRESIÓN."
+      },
+      "it": {
+        "titre": "COME FARE\nUN'OTTIMA PRIMA\nIMPRESSIONE."
+      },
+      "hu": {
+        "titre": "HOGYAN TEGYÉL\nJÓ ELSŐ\nBENYOMÁST."
+      },
+      "sr": {
+        "titre": "KAKO DA\nOSTAVIŠ SJAJAN\nPRVI UTISAK."
+      },
+      "pt-BR": {
+        "titre": "COMO CAUSAR\nUMA ÓTIMA\nPRIMEIRA\nIMPRESSÃO."
+      },
+      "sk": {
+        "titre": "AKO UROBIŤ\nSKVELÝ PRVÝ\nDOJEM."
+      },
+      "es": {
+        "titre": "CÓMO CAUSAR\nUNA GRAN PRIMERA\nIMPRESIÓN."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Arrive with a smile.",
+        "paragraphes": [
+          "Not a performance.\nJust glad to be there."
+        ]
+      },
+      "el": {
+        "titre": "Φτάσε χαμογελαστός.",
+        "paragraphes": [
+          "Όχι παράσταση. Απλώς χαρούμενος που είσαι εκεί."
+        ]
+      },
+      "es-419": {
+        "titre": "Llega sonriendo.",
+        "paragraphes": [
+          "No es una actuación. Solo contento de estar ahí."
+        ]
+      },
+      "it": {
+        "titre": "Arriva sorridendo.",
+        "paragraphes": [
+          "Non una recita. Solo contento di essere lì."
+        ]
+      },
+      "hu": {
+        "titre": "Mosolyogva érkezz.",
+        "paragraphes": [
+          "Nem színjáték. Csak örülsz, hogy ott vagy."
+        ]
+      },
+      "sr": {
+        "titre": "Dođi nasmejan.",
+        "paragraphes": [
+          "Ne predstava. Samo drago ti je što si tu."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Chegue sorrindo.",
+        "paragraphes": [
+          "Não é atuação. Só feliz de estar ali."
+        ]
+      },
+      "sk": {
+        "titre": "Príď s úsmevom.",
+        "paragraphes": [
+          "Nie divadlo. Len rád, že si tam."
+        ]
+      },
+      "es": {
+        "titre": "Llega sonriendo.",
+        "paragraphes": [
+          "No es una actuación. Solo contento de estar ahí."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Say her name.",
+        "paragraphes": [
+          "Once, early, naturally.",
+          "People remember who\nremembers them."
+        ]
+      },
+      "el": {
+        "titre": "Πες το όνομά της.",
+        "paragraphes": [
+          "Μία φορά, νωρίς, φυσικά.",
+          "Θυμόμαστε όσους μας θυμούνται."
+        ]
+      },
+      "es-419": {
+        "titre": "Di su nombre.",
+        "paragraphes": [
+          "Una vez, al principio, con naturalidad.",
+          "Recordamos a quien nos recuerda."
+        ]
+      },
+      "it": {
+        "titre": "Di' il suo nome.",
+        "paragraphes": [
+          "Una volta, presto, con naturalezza.",
+          "Ricordiamo chi si ricorda di noi."
+        ]
+      },
+      "hu": {
+        "titre": "Mondd ki a nevét.",
+        "paragraphes": [
+          "Egyszer, az elején, természetesen.",
+          "Arra emlékszünk, aki emlékszik ránk."
+        ]
+      },
+      "sr": {
+        "titre": "Izgovori njeno ime.",
+        "paragraphes": [
+          "Jednom, rano, prirodno.",
+          "Pamtimo one koji pamte nas."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Diga o nome dela.",
+        "paragraphes": [
+          "Uma vez, no começo, com naturalidade.",
+          "A gente lembra de quem lembra da gente."
+        ]
+      },
+      "sk": {
+        "titre": "Povedz jej meno.",
+        "paragraphes": [
+          "Raz, hneď na začiatku, prirodzene.",
+          "Pamätáme si tých, čo si pamätajú nás."
+        ]
+      },
+      "es": {
+        "titre": "Di su nombre.",
+        "paragraphes": [
+          "Una vez, al principio, con naturalidad.",
+          "Recordamos a quien nos recuerda."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/caravage-musiciens.jpg",
+      "en": {
+        "titre": "Have one thing you love.",
+        "avant": [
+          "Caravaggio probably painted\nhimself in this one:\nthe boy with the horn."
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Να έχεις κάτι που αγαπάς.",
+        "avant": [
+          "Ο Καραβάτζο μάλλον ζωγράφισε τον εαυτό του εδώ: το αγόρι με το κέρας."
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Ten algo que te apasione.",
+        "avant": [
+          "Caravaggio probablemente se pintó a sí mismo aquí: el chico de la corneta."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Abbi una cosa che ami.",
+        "avant": [
+          "Caravaggio probabilmente si è ritratto qui: il ragazzo con il cornetto."
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Legyen valami, amit szeretsz.",
+        "avant": [
+          "Caravaggio valószínűleg magát festette ide: a kürtös fiú az."
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Imaj nešto što voliš.",
+        "avant": [
+          "Karavađo je verovatno naslikao sebe ovde: mladić s rogom."
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Tenha algo que você ame.",
+        "avant": [
+          "Caravaggio provavelmente se pintou aqui: o rapaz com a corneta."
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Maj niečo, čo miluješ.",
+        "avant": [
+          "Caravaggio sa tu asi namaľoval sám: chlapec s rohom."
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Ten algo que te apasione.",
+        "avant": [
+          "Caravaggio probablemente se pintó a sí mismo aquí: el chico de la corneta."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Ask, then really listen.",
+        "paragraphes": [
+          "Her answer is more interesting\nthan your next line."
+        ]
+      },
+      "el": {
+        "titre": "Ρώτα και άκου αληθινά.",
+        "paragraphes": [
+          "Η απάντησή της είναι πιο ενδιαφέρουσα από την επόμενη ατάκα σου."
+        ]
+      },
+      "es-419": {
+        "titre": "Pregunta y escucha de verdad.",
+        "paragraphes": [
+          "Su respuesta es más interesante que tu próxima frase."
+        ]
+      },
+      "it": {
+        "titre": "Chiedi e ascolta davvero.",
+        "paragraphes": [
+          "La sua risposta è più interessante della tua prossima battuta."
+        ]
+      },
+      "hu": {
+        "titre": "Kérdezz, és tényleg figyelj.",
+        "paragraphes": [
+          "A válasza érdekesebb, mint a következő mondatod."
+        ]
+      },
+      "sr": {
+        "titre": "Pitaj, pa stvarno slušaj.",
+        "paragraphes": [
+          "Njen odgovor je zanimljiviji od tvoje sledeće rečenice."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Pergunte e escute de verdade.",
+        "paragraphes": [
+          "A resposta dela é mais interessante que a sua próxima frase."
+        ]
+      },
+      "sk": {
+        "titre": "Opýtaj sa a naozaj počúvaj.",
+        "paragraphes": [
+          "Jej odpoveď je zaujímavejšia než tvoja ďalšia veta."
+        ]
+      },
+      "es": {
+        "titre": "Pregunta y escucha de verdad.",
+        "paragraphes": [
+          "Su respuesta es más interesante que tu próxima frase."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "End on a high note.",
+        "paragraphes": [
+          "Leave while you're both\nstill laughing."
+        ]
+      },
+      "el": {
+        "titre": "Τελείωσε στο καλύτερο.",
+        "paragraphes": [
+          "Φύγε όσο γελάτε ακόμα και οι δύο."
+        ]
+      },
+      "es-419": {
+        "titre": "Termina en lo más alto.",
+        "paragraphes": [
+          "Despídete mientras los dos siguen riendo."
+        ]
+      },
+      "it": {
+        "titre": "Chiudi sul più bello.",
+        "paragraphes": [
+          "Saluta mentre state ancora ridendo."
+        ]
+      },
+      "hu": {
+        "titre": "A csúcson fejezd be.",
+        "paragraphes": [
+          "Menj el, amíg még mindketten nevettek."
+        ]
+      },
+      "sr": {
+        "titre": "Završi na vrhuncu.",
+        "paragraphes": [
+          "Idi dok se oboje još smejete."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Termine no auge.",
+        "paragraphes": [
+          "Vá embora enquanto os dois ainda estão rindo."
+        ]
+      },
+      "sk": {
+        "titre": "Skonči na vrchole.",
+        "paragraphes": [
+          "Odíď, kým sa ešte obaja smejete."
+        ]
+      },
+      "es": {
+        "titre": "Termina en lo más alto.",
+        "paragraphes": [
+          "Despídete mientras los dos seguís riendo."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "A first impression isn't about\nbeing impressive.\nIt's about being present.",
+          "**A boy tries to impress.**\n**A man shows up.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η πρώτη εντύπωση δεν είναι να εντυπωσιάσεις. Είναι να είσαι παρών.",
+          "**Το αγόρι θέλει να εντυπωσιάσει.**\n**Ο άντρας είναι εκεί.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una primera impresión no es impresionar. Es estar presente.",
+          "**Un niño quiere impresionar.**\n**Un hombre está presente.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Una prima impressione non è stupire. È esserci davvero.",
+          "**Un ragazzino vuole stupire.**\n**Un uomo c'è.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Az első benyomás nem a lenyűgözésről szól. Hanem a jelenlétről.",
+          "**A kisfiú lenyűgözni akar.**\n**A férfi jelen van.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Prvi utisak nije impresioniranje. To je prisutnost.",
+          "**Dečak želi da impresionira.**\n**Muškarac je prisutan.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Primeira impressão não é impressionar. É estar presente.",
+          "**O garoto quer impressionar.**\n**O homem está presente.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Prvý dojem nie je o ohúrení. Je o tom, byť naozaj prítomný.",
+          "**Chlapec chce ohúriť.**\n**Muž je prítomný.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una primera impresión no es impresionar. Es estar presente.",
+          "**Un niño quiere impresionar.**\n**Un hombre está presente.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

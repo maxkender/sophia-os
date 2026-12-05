@@ -52,6 +52,8 @@ import {
   semaineCommencee,
 } from "./statutCompte";
 import { choixRuulImpose, lireCartesRuul } from "./ruulDecisions";
+import { lireVendredi } from "../vendredi/api";
+import { choixSamediDuMoteur } from "../vendredi/logique";
 import { choixPropose, type FiltreDecision, type RaisonSaisie } from "./samediChoix";
 
 /**
@@ -77,6 +79,12 @@ export function useSamedi(maintenant: Date) {
   // 0513 : les recrues à voir en premier (décision de Max), sans décision proposée d'office.
   const priorites = useQuery({ queryKey: ["samedi-priorites", lundi], queryFn: () => lirePriorites(lundi) });
   const modeArret = useQuery({ queryKey: ["reglage-arret-auto"], queryFn: lireModeArret });
+  // 04/12 (Max) : un seul moteur. La liste du vendredi (0947), quand elle existe, donne la proposition de chaque compte.
+  const vendredi = useQuery({ queryKey: ["vendredi", lundi], queryFn: () => lireVendredi(lundi), retry: false });
+  const moteur = React.useMemo(
+    () => new Map((vendredi.data ?? []).filter((l) => l.executable && l.compte_id).map((l) => [l.compte_id as string, l])),
+    [vendredi.data],
+  );
   const [simulation, setSimulation] = React.useState<{ lignes: LigneSimulation[]; autres: string[] } | null>(null);
   // Prompt 27 : le contexte de chaque posteur (messages, connexion, dernier post, absence déclarée).
   const posteursListe = React.useMemo(() => [...new Set((lu.data ?? []).map((c) => c.poster_id))].sort(), [lu.data]);
@@ -123,12 +131,16 @@ export function useSamedi(maintenant: Date) {
       const r = reports.data?.get(c.poster_id);
       if (r?.regle) m[c.compte_id] = { code: "zero_post", detail: raisonJamaisDemarre(r) };
     }
+    // 04/12 : Kill & don't pay du moteur (zéro post vérifié sur TikTok) : la raison pré-remplie.
+    for (const [id, l] of moteur) {
+      if (l.decision_finale === "kill_np" && !m[id]) m[id] = { code: "zero_post", detail: l.raison ?? "" };
+    }
     for (const [id, b] of brouillons.data ?? []) {
       if (b.raison?.code) m[id] = { code: b.raison.code as RaisonSansPaie | "", detail: b.raison.detail ?? "" };
       else if (b.raison && !m[id]) m[id] = { code: "", detail: b.raison.detail ?? "" };
     }
     return { ...m, ...raisonsLocales };
-  }, [brouillons.data, raisonsLocales, lu.data, reports.data]);
+  }, [brouillons.data, raisonsLocales, lu.data, reports.data, moteur]);
   const enregistrer = (compteId: string, k: ChoixSamedi, r: RaisonSaisie | null = null) => {
     if (!admin) return;
     noterBrouillonSamedi(lundi, compteId, k, r ? { code: r.code, detail: r.detail } : null)
@@ -197,6 +209,9 @@ export function useSamedi(maintenant: Date) {
     if (impose) return impose;
     if (jamais(c)) return "kill_np";
     if (demandeCompte(c)) return "kill";
+    // 04/12 (Max) : la décision du moteur du vendredi (celle de Max sur la page du vendredi, sinon la proposition).
+    const m = moteur.get(c.compte_id);
+    if (m) return choixSamediDuMoteur(m.decision_finale);
     // « Kill Saturday » choisi jeudi : Kill & pay pré-sélectionné (Max valide toujours samedi).
     if (etats.data?.get(c.compte_id)?.kill_jeudi_at) return "kill";
     // 0464 : reporté 2 fois, No channel (et les autres raisons) : Kill & pay proposé.

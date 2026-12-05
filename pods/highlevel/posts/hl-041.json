@@ -1,0 +1,559 @@
+{
+  "id": "hl-041",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO TEXT LIKE A MAN NOT A BOY. » (3,8 M), « Instead of: / Say: ». Accroche neuve « HOW TO END A DATE LIKE A MAN. ». Carte Artura (3) : Thomas Cole, The Oxbow (The Met 10497), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : Cole s'est peint lui-même, tout petit, à son chevalet, en bas du tableau. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/cole-oxbow.jpg": {
+      "musee": "The Met",
+      "id": "10497",
+      "titre": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+      "artiste": "Thomas Cole",
+      "date": "1836",
+      "url": "https://www.metmuseum.org/art/collection/search/10497"
+    }
+  },
+  "titre": {
+    "en": "How to end a date like a man.",
+    "el": "Πώς να κλείσεις ένα ραντεβού σαν άντρας.",
+    "es-419": "Cómo terminar una cita como un hombre.",
+    "it": "Come chiudere un appuntamento da uomo.",
+    "hu": "Hogyan zárj le egy randit férfi módjára.",
+    "sr": "Kako da završiš sastanak kao muškarac.",
+    "pt-BR": "Como terminar um encontro como um homem.",
+    "sk": "Ako ukončiť rande ako chlap.",
+    "es": "Cómo terminar una cita como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #dating ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO END\nA DATE\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΚΛΕΙΣΕΙΣ\nΕΝΑ ΡΑΝΤΕΒΟΥ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO TERMINAR\nUNA CITA\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME CHIUDERE\nUN APPUNTAMENTO\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN ZÁRJ LE\nEGY RANDIT\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA\nZAVRŠIŠ SASTANAK\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO TERMINAR\nUM ENCONTRO\nCOMO UM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO UKONČIŤ\nRANDE\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO TERMINAR\nUNA CITA\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Wrapping up.",
+        "paragraphes": [
+          "**Instead of:**\n“So... yeah.\nI guess we should go?”",
+          "**Say:**\n“I had a great time.\nLet me walk you out.”"
+        ]
+      },
+      "el": {
+        "titre": "Στο κλείσιμο.",
+        "paragraphes": [
+          "**Αντί για:**\n«Λοιπόν... ναι. Μάλλον να φεύγουμε;»",
+          "**Πες:**\n«Πέρασα τέλεια. Έλα να σε συνοδεύσω.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Al cerrar.",
+        "paragraphes": [
+          "**En vez de:**\n“Bueno... sí. ¿Supongo que ya nos vamos?”",
+          "**Dile:**\n“La pasé genial. Te acompaño.”"
+        ]
+      },
+      "it": {
+        "titre": "Alla fine.",
+        "paragraphes": [
+          "**Invece di:**\n“Allora... sì. Direi che andiamo?”",
+          "**Dille:**\n“Sono stato benissimo. Ti accompagno.”"
+        ]
+      },
+      "hu": {
+        "titre": "A végén.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Szóval... ja. Gondolom, mennünk kéne?”",
+          "**Hanem ezt:**\n„Nagyon jól éreztem magam. Elkísérlek.”"
+        ]
+      },
+      "sr": {
+        "titre": "Na kraju.",
+        "paragraphes": [
+          "**Umesto:**\n„Pa... da. Valjda treba da idemo?”",
+          "**Reci:**\n„Bilo mi je sjajno. Da te ispratim.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Na hora de ir.",
+        "paragraphes": [
+          "**Em vez de:**\n“Então... é. Acho que a gente devia ir?”",
+          "**Diga:**\n“Foi ótimo. Deixa eu te acompanhar.”"
+        ]
+      },
+      "sk": {
+        "titre": "Na záver.",
+        "paragraphes": [
+          "**Namiesto:**\n„Takže... hej. Asi by sme mali ísť?“",
+          "**Povedz:**\n„Bolo mi skvele. Odprevadím ťa.“"
+        ]
+      },
+      "es": {
+        "titre": "Al cerrar.",
+        "paragraphes": [
+          "**En vez de:**\n“Bueno... sí. ¿Supongo que ya nos vamos?”",
+          "**Dile:**\n“Me lo he pasado genial. Te acompaño.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Asking for the next one.",
+        "paragraphes": [
+          "**Instead of:**\n“We should do this again\nsometime maybe?”",
+          "**Say:**\n“Let's do this again.\nThursday?”"
+        ]
+      },
+      "el": {
+        "titre": "Για το επόμενο.",
+        "paragraphes": [
+          "**Αντί για:**\n«Θα μπορούσαμε να το ξανακάνουμε κάποια στιγμή ίσως;»",
+          "**Πες:**\n«Ας το ξανακάνουμε. Πέμπτη;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Para la próxima.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Deberíamos repetirlo algún día, tal vez?”",
+          "**Dile:**\n“Repitámoslo. ¿El jueves?”"
+        ]
+      },
+      "it": {
+        "titre": "Per la prossima.",
+        "paragraphes": [
+          "**Invece di:**\n“Potremmo rifarlo, magari, prima o poi?”",
+          "**Dille:**\n“Rifacciamolo. Giovedì?”"
+        ]
+      },
+      "hu": {
+        "titre": "A következőhöz.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Esetleg megismételhetnénk valamikor?”",
+          "**Hanem ezt:**\n„Csináljuk meg újra. Csütörtök?”"
+        ]
+      },
+      "sr": {
+        "titre": "Za sledeći put.",
+        "paragraphes": [
+          "**Umesto:**\n„Mogli bismo nekad opet, možda?”",
+          "**Reci:**\n„Hajde opet. Četvrtak?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Pro próximo.",
+        "paragraphes": [
+          "**Em vez de:**\n“A gente podia repetir qualquer dia, talvez?”",
+          "**Diga:**\n“Vamos repetir. Quinta?”"
+        ]
+      },
+      "sk": {
+        "titre": "Na ďalšie.",
+        "paragraphes": [
+          "**Namiesto:**\n„Mohli by sme to niekedy zopakovať, možno?“",
+          "**Povedz:**\n„Zopakujme si to. Štvrtok?“"
+        ]
+      },
+      "es": {
+        "titre": "Para la próxima.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Deberíamos repetirlo algún día, tal vez?”",
+          "**Dile:**\n“Repitámoslo. ¿El jueves?”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/cole-oxbow.jpg",
+      "en": {
+        "titre": "Leave her with a story.",
+        "avant": [
+          "**Instead of:** “Anyway. Bye.”",
+          "**Say:** “Next time I'll show you\nthe painting where Cole\nhid himself.”"
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Άφησέ της μια ιστορία.",
+        "avant": [
+          "**Αντί για:** «Τέλος πάντων. Γεια.»",
+          "**Πες:** «Την επόμενη φορά θα σου δείξω τον πίνακα όπου ο Κόουλ έκρυψε τον εαυτό του.»"
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Déjale una historia.",
+        "avant": [
+          "**En vez de:** “En fin. Chao.”",
+          "**Dile:** “La próxima vez te muestro el cuadro donde Cole se escondió a sí mismo.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Lasciale una storia.",
+        "avant": [
+          "**Invece di:** “Comunque. Ciao.”",
+          "**Dille:** “La prossima volta ti mostro il quadro in cui Cole si è nascosto.”"
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Hagyj nála egy történetet.",
+        "avant": [
+          "**Ne ezt:** „Na mindegy. Szia.”",
+          "**Hanem ezt:** „Legközelebb megmutatom a képet, ahová Cole elrejtette magát.”"
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Ostavi joj priču.",
+        "avant": [
+          "**Umesto:** „Uglavnom. Ćao.”",
+          "**Reci:** „Sledeći put ću ti pokazati sliku na kojoj se Koul sakrio.”"
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Deixe uma história com ela.",
+        "avant": [
+          "**Em vez de:** “Enfim. Tchau.”",
+          "**Diga:** “Da próxima vez te mostro o quadro onde Cole se escondeu.”"
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "sk": {
+        "titre": "Nechaj jej príbeh.",
+        "avant": [
+          "**Namiesto:** „No nič. Čau.“",
+          "**Povedz:** „Nabudúce ti ukážem obraz, kde sa Cole sám skryl.“"
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Déjale una historia.",
+        "avant": [
+          "**En vez de:** “En fin. Adiós.”",
+          "**Dile:** “La próxima vez te enseño el cuadro donde Cole se escondió a sí mismo.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "If she isn't sure.",
+        "paragraphes": [
+          "**Instead of:**\n“Come on, why not?”",
+          "**Say:**\n“No pressure.\nI'm glad we met.”"
+        ]
+      },
+      "el": {
+        "titre": "Αν δεν είναι σίγουρη.",
+        "paragraphes": [
+          "**Αντί για:**\n«Έλα, γιατί όχι;»",
+          "**Πες:**\n«Καμία πίεση. Χαίρομαι που γνωριστήκαμε.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Si no está segura.",
+        "paragraphes": [
+          "**En vez de:**\n“Anda, ¿por qué no?”",
+          "**Dile:**\n“Sin presión. Me alegra haberte conocido.”"
+        ]
+      },
+      "it": {
+        "titre": "Se non è sicura.",
+        "paragraphes": [
+          "**Invece di:**\n“Dai, perché no?”",
+          "**Dille:**\n“Nessuna pressione. Sono contento di averti conosciuta.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha nem biztos benne.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Ugyan, miért ne?”",
+          "**Hanem ezt:**\n„Semmi nyomás. Örülök, hogy megismertelek.”"
+        ]
+      },
+      "sr": {
+        "titre": "Ako nije sigurna.",
+        "paragraphes": [
+          "**Umesto:**\n„Ajde, zašto ne?”",
+          "**Reci:**\n„Bez pritiska. Drago mi je što smo se upoznali.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela não tiver certeza.",
+        "paragraphes": [
+          "**Em vez de:**\n“Ah, vai, por que não?”",
+          "**Diga:**\n“Sem pressão. Que bom que a gente se conheceu.”"
+        ]
+      },
+      "sk": {
+        "titre": "Ak si nie je istá.",
+        "paragraphes": [
+          "**Namiesto:**\n„No tak, prečo nie?“",
+          "**Povedz:**\n„Žiadny tlak. Som rád, že sme sa spoznali.“"
+        ]
+      },
+      "es": {
+        "titre": "Si no está segura.",
+        "paragraphes": [
+          "**En vez de:**\n“Anda, ¿por qué no?”",
+          "**Dile:**\n“Sin presión. Me alegra haberte conocido.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The text after.",
+        "paragraphes": [
+          "**Instead of:**\n“Did you get home?\nDid you like it? Be honest.”",
+          "**Say:**\n“Home safe? Tonight was fun.”"
+        ]
+      },
+      "el": {
+        "titre": "Το μήνυμα μετά.",
+        "paragraphes": [
+          "**Αντί για:**\n«Έφτασες; Σου άρεσε; Πες ειλικρινά.»",
+          "**Πες:**\n«Έφτασες καλά; Απόψε ήταν ωραία.»"
+        ]
+      },
+      "es-419": {
+        "titre": "El mensaje después.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Llegaste? ¿Te gustó? Sé honesta.”",
+          "**Dile:**\n“¿Llegaste bien? Hoy fue divertido.”"
+        ]
+      },
+      "it": {
+        "titre": "Il messaggio dopo.",
+        "paragraphes": [
+          "**Invece di:**\n“Sei arrivata? Ti è piaciuto? Sii sincera.”",
+          "**Dille:**\n“Arrivata a casa? Stasera è stato bello.”"
+        ]
+      },
+      "hu": {
+        "titre": "Az üzenet utána.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Hazaértél? Tetszett? Légy őszinte.”",
+          "**Hanem ezt:**\n„Hazaértél? Jó volt ma este.”"
+        ]
+      },
+      "sr": {
+        "titre": "Poruka posle.",
+        "paragraphes": [
+          "**Umesto:**\n„Jesi stigla? Da li ti se svidelo? Budi iskrena.”",
+          "**Reci:**\n„Stigla si? Večeras je bilo zabavno.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A mensagem depois.",
+        "paragraphes": [
+          "**Em vez de:**\n“Chegou? Gostou? Seja sincera.”",
+          "**Diga:**\n“Chegou bem? Hoje foi divertido.”"
+        ]
+      },
+      "sk": {
+        "titre": "Správa potom.",
+        "paragraphes": [
+          "**Namiesto:**\n„Si doma? Páčilo sa ti? Buď úprimná.“",
+          "**Povedz:**\n„Si v poriadku doma? Dnes to bolo fajn.“"
+        ]
+      },
+      "es": {
+        "titre": "El mensaje después.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Has llegado? ¿Te ha gustado? Sé honesta.”",
+          "**Dile:**\n“¿Has llegado bien? Hoy ha sido divertido.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "The end of a date is what\nshe remembers on the way home.",
+          "**A boy fades out.**\n**A man closes well.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το τέλος του ραντεβού είναι αυτό που θυμάται στον δρόμο για το σπίτι.",
+          "**Το αγόρι εξαφανίζεται.**\n**Ο άντρας κλείνει όμορφα.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "El final de la cita es lo que recuerda camino a casa.",
+          "**Un niño se esfuma.**\n**Un hombre cierra bien.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "La fine dell'appuntamento è ciò che ricorda tornando a casa.",
+          "**Un ragazzino sparisce.**\n**Un uomo chiude bene.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A randi vége az, amire hazafelé emlékszik.",
+          "**A kisfiú elhalványul.**\n**A férfi szépen zár.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Kraj sastanka je ono čega se seća na putu kući.",
+          "**Dečak nestane.**\n**Muškarac lepo završi.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "O fim do encontro é o que ela lembra no caminho pra casa.",
+          "**O garoto some.**\n**O homem fecha bem.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Koniec rande je to, na čo myslí cestou domov.",
+          "**Chlapec sa vytratí.**\n**Muž to pekne uzavrie.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "El final de la cita es lo que recuerda camino a casa.",
+          "**Un niño se esfuma.**\n**Un hombre cierra bien.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

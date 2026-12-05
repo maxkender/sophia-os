@@ -8,18 +8,22 @@
  "titre": {
   "en": "10/10 Topics You Should Educate Yourself On",
   "de": "10/10 Themen zum Selbststudium",
-  "pt": "10/10 temas para te instruíres"
+  "pt": "10/10 temas para te instruíres",
+  "es": "10/10 temas sobre los que deberías informarte",
+  "es-419": "10/10 temas sobre los que deberías informarte"
  },
  "legendes": {
   "en": "10/10 Topics You Should Educate Yourself On #skills #learnontiktok #selfmastery",
   "de": "10/10 Themen zum Selbststudium #skills #lernenmittiktok #selbstverbesserung",
-  "pt": "10/10 temas para te instruíres #habilidades #aprendernotiktok #desenvolvimentopessoal"
+  "pt": "10/10 temas para te instruíres #habilidades #aprendernotiktok #desenvolvimentopessoal",
+  "es": "10/10 temas sobre los que deberías informarte #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "10/10 temas sobre los que deberías informarte #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7446895419589348118"
  },
- "notes": "cta B. Ses slides n'étaient pas en cache : son format de thèmes, nos thèmes (aucun commun avec fa-028). Sophia à l'étape 3. en, de et pt (Portugal), vidéos natives par langue, miniatures vérifiées (pas de visage tiers).",
+ "notes": "cta B. Ses slides n'étaient pas en cache : son format de thèmes, nos thèmes (aucun commun avec fa-028). Sophia à l'étape 3. en, de et pt (Portugal), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -74,6 +78,40 @@
       }
      ]
     ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "TEMAS SOBRE LOS QUE",
+     [
+      {
+       "t": "DEBERÍAS INFORMARTE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "TEMAS SOBRE LOS QUE",
+     [
+      {
+       "t": "DEBERÍAS INFORMARTE",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -121,6 +159,36 @@
      "date": "há 7 anos",
      "duree": "8:28",
      "avatar": "https://yt3.ggpht.com/0X8NCoeV_pj6HdZP5SaYVrjVSVEp7MACEyH5dCQHIvoAdUaSfHC8cj03ksnbSpc_muXfu5lIRzk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LA ANTIGUA",
+     "ROMA"
+    ],
+    "video": {
+     "id": "4TopChjtmvM",
+     "titre": "Ascenso del Imperio Romano | Drenar los Océanos | Nat Geo en Español",
+     "chaine": "Nat Geo en Español",
+     "vues": "3,2 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "47:23",
+     "avatar": "https://yt3.ggpht.com/KN4pLsXQGXi6I45Y1DEUGEiiU17Mb-LS0RE5-zjYFqcW6z4g1ANpdBtN_rpWOus7YXJDkTMeOQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LA ANTIGUA",
+     "ROMA"
+    ],
+    "video": {
+     "id": "4TopChjtmvM",
+     "titre": "Ascenso del Imperio Romano | Drenar los Océanos | Nat Geo en Español",
+     "chaine": "Nat Geo en Español",
+     "vues": "3.2 M de vistas",
+     "date": "hace 1 año",
+     "duree": "47:23",
+     "avatar": "https://yt3.ggpht.com/KN4pLsXQGXi6I45Y1DEUGEiiU17Mb-LS0RE5-zjYFqcW6z4g1ANpdBtN_rpWOus7YXJDkTMeOQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -170,6 +238,36 @@
      "duree": "5:44",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lifM4RosvjyzcFmTSZ5yWbr7qijZygxwqODVjJPKm0UZw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "CÓMO FUNCIONA",
+     "INTERNET"
+    ],
+    "video": {
+     "id": "rw41W8crZ_Y",
+     "titre": "¿Cómo funciona Internet?",
+     "chaine": "Sabin Ingeniería Civil",
+     "vues": "3,5 M de visualizaciones",
+     "date": "hace 7 años",
+     "duree": "10:19",
+     "avatar": "https://yt3.ggpht.com/4d7aSrmvF-AQ6ObXR2CmPKD6Qy61_eiaaKm4C2pJvhNPrrVbJ0bRBE68uOfgcXcdOwt77meC_w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "CÓMO FUNCIONA",
+     "INTERNET"
+    ],
+    "video": {
+     "id": "rw41W8crZ_Y",
+     "titre": "¿Cómo funciona Internet?",
+     "chaine": "Sabin Ingeniería Civil",
+     "vues": "3.5 M de vistas",
+     "date": "hace 7 años",
+     "duree": "10:19",
+     "avatar": "https://yt3.ggpht.com/4d7aSrmvF-AQ6ObXR2CmPKD6Qy61_eiaaKm4C2pJvhNPrrVbJ0bRBE68uOfgcXcdOwt77meC_w=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -211,6 +309,32 @@
      "texte": [
       "5 minutos por dia",
       "para saber um pouco de tudo."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "UN TEMA",
+     "AL DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "UN TEMA",
+     "AL DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
      ]
     }
    }
@@ -261,6 +385,36 @@
      "duree": "10:10",
      "avatar": "https://yt3.ggpht.com/hasznWvl5jlIRO9EMpuWMadRMPKCoC2gdL7Qf67WTLwZd4maJVfgYRzISQggarHbQmqs7xmHU4s=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "TU",
+     "CEREBRO"
+    ],
+    "video": {
+     "id": "UOusAbYrRL8",
+     "titre": "¿Cómo funciona el cerebro? (Animación)",
+     "chaine": "Thomas Schwenke ES",
+     "vues": "2,9 M de visualizaciones",
+     "date": "hace 2 años",
+     "duree": "10:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mj45t4WyViVA1YIspzwzi-tWCHQVQgIvfWjzg6EpuESw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "TU",
+     "CEREBRO"
+    ],
+    "video": {
+     "id": "UOusAbYrRL8",
+     "titre": "¿Cómo funciona el cerebro? (Animación)",
+     "chaine": "Thomas Schwenke ES",
+     "vues": "2.9 M de vistas",
+     "date": "hace 2 años",
+     "duree": "10:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mj45t4WyViVA1YIspzwzi-tWCHQVQgIvfWjzg6EpuESw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -308,6 +462,36 @@
      "date": "há 6 anos",
      "duree": "10:04",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LOS AGUJEROS",
+     "NEGROS"
+    ],
+    "video": {
+     "id": "TFhRXnE2xck",
+     "titre": "¿Qué pasa si nos caemos en un agujero negro?",
+     "chaine": "En Pocas Palabras – Kurzgesagt",
+     "vues": "7,1 M de visualizaciones",
+     "date": "hace 3 años",
+     "duree": "11:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LOS AGUJEROS",
+     "NEGROS"
+    ],
+    "video": {
+     "id": "TFhRXnE2xck",
+     "titre": "¿Qué pasa si nos caemos en un agujero negro?",
+     "chaine": "En Pocas Palabras – Kurzgesagt",
+     "vues": "7.1 M de vistas",
+     "date": "hace 3 años",
+     "duree": "11:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

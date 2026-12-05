@@ -11,6 +11,7 @@ import { NudgePopup } from "@/features/moteur/NudgePopup";
 import { PopupMessagesPosteur } from "@/features/messagesPosteurs/PopupMessagesPosteur";
 import { AnnoncesPopup } from "@/features/annonces/AnnoncesPopup";
 import { DebutPopup } from "@/features/annonces/DebutPopup";
+import { LundiSansTiktokPopup } from "@/features/annonces/LundiSansTiktokPopup";
 import { ReviewPopup } from "@/features/reviews/ReviewPopup";
 import { OnboardingPopup } from "@/features/onboarding/OnboardingPopup";
 import { useEspaceRelecteur } from "@/features/relectureNative/useEspaceRelecteur";
@@ -91,6 +92,8 @@ export function PosterLayout() {
         <AnnoncesPopup />
       </SectionSure>
       <SectionSure nom="Getting started">
+        {/* 04/12 (Max) : lundi sans compte TikTok installé : départ au lundi suivant. */}
+        <LundiSansTiktokPopup />
         <DebutPopup />
       </SectionSure>
       {/* 15/11 : seulement pour les posteurs choisis par Max (page Questionnaires). */}

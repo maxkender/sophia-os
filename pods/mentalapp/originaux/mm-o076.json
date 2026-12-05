@@ -1,0 +1,816 @@
+{
+ "id": "mm-o076",
+ "titre": "tier list of Weekend habits",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "4e01dfc7-58bf-48e1-a8ba-1fd81c85e880",
+ "legendes": {
+  "en": "weekend habits, ranked by how rested you really are #weekend #mentalmaxxing #tierlist #selfimprovement",
+  "es": "hábitos de finde, según lo descansado que quedas de verdad #finde #mentalmaxxing #tierlist #superacionpersonal",
+  "de": "wochenendgewohnheiten, danach gerankt, wie erholt du wirklich bist #wochenende #mentalmaxxing #tierlist #selbstverbesserung",
+  "pt-BR": "hábitos de fim de semana, por quanto você descansa de verdade #fimdesemana #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "fr": "habitudes du week-end, classées selon ton vrai repos #weekend #mentalmaxxing #tierlist #developpementpersonnel",
+  "hu": "hétvégi szokások, aszerint, mennyire pihensz ki igazán #hétvége #mentalmaxxing #tierlist #önfejlesztés",
+  "it": "abitudini del weekend, in base a quanto riposi davvero #weekend #mentalmaxxing #tierlist #crescitapersonale",
+  "pl": "weekendowe nawyki według tego, jak naprawdę odpoczywasz #weekend #mentalmaxxing #tierlist #rozwojosobisty",
+  "tr": "hafta sonu alışkanlıkları, gerçekten ne kadar dinlendiğine göre #haftasonu #mentalmaxxing #tierlist #kişiselgelişim",
+  "ro": "obiceiuri de weekend, în funcție de cât te odihnești de fapt #weekend #mentalmaxxing #tierlist #dezvoltarepersonala"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7707297266737958151/1",
+   "boite": [
+    450,
+    370,
+    360,
+    350
+   ]
+  },
+  "haut": {
+   "en": "tier list of",
+   "es": "tier list de",
+   "de": "Tierlist der",
+   "pt-BR": "tier list dos",
+   "fr": "tier list des",
+   "hu": "tier list:",
+   "it": "tier list delle",
+   "pl": "tier list:",
+   "tr": "tier list:",
+   "ro": "tier list:"
+  },
+  "gros": {
+   "en": "Weekend",
+   "es": "hábitos",
+   "de": "Wochenend-",
+   "pt-BR": "hábitos",
+   "fr": "habitudes",
+   "hu": "hétvégi",
+   "it": "abitudini",
+   "pl": "nawyki",
+   "tr": "hafta sonu",
+   "ro": "obiceiuri"
+  },
+  "bas": {
+   "en": "habits",
+   "es": "de fin de semana",
+   "de": "gewohnheiten",
+   "pt-BR": "de fim de semana",
+   "fr": "du week-end",
+   "hu": "szokások",
+   "it": "del weekend",
+   "pl": "na weekend",
+   "tr": "alışkanlıkları",
+   "ro": "de weekend"
+  },
+  "edition": {
+   "en": "sunday reset edition",
+   "es": "edición reset de domingo",
+   "de": "Sonntags-Reset-Edition",
+   "pt-BR": "edição reset de domingo",
+   "fr": "édition reset du dimanche",
+   "hu": "vasárnapi reset kiadás",
+   "it": "edizione reset della domenica",
+   "pl": "edycja niedzielny reset",
+   "tr": "pazar reset sürümü",
+   "ro": "ediția reset de duminică"
+  },
+  "par_langue": {
+   "es": {
+    "image": {
+     "src": "7686696234672852232/1",
+     "boite": [
+      290,
+      310,
+      500,
+      520
+     ]
+    },
+    "mise": "collage"
+   },
+   "de": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7687663666392583432/1",
+     "boite": [
+      128,
+      498,
+      824,
+      450
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7690401294120389889/1",
+     "boite": [
+      280,
+      50,
+      520,
+      430
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7691308606603447559/1",
+     "boite": [
+      250,
+      300,
+      630,
+      516
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7699644186470976786/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "honest ranking",
+  "es": "ranking sincero",
+  "de": "ehrliches Ranking",
+  "pt-BR": "ranking sincero",
+  "fr": "classement honnête",
+  "hu": "őszinte rangsor",
+  "it": "classifica sincera",
+  "pl": "szczery ranking",
+  "tr": "dürüst sıralama",
+  "ro": "clasament sincer"
+ },
+ "pied": {
+  "en": "what did you do this weekend?",
+  "es": "¿qué hiciste este finde?",
+  "de": "was hast du am Wochenende gemacht?",
+  "pt-BR": "o que você fez no fim de semana?",
+  "fr": "t’as fait quoi ce week-end ?",
+  "hu": "mit csináltál a hétvégén?",
+  "it": "cosa hai fatto nel weekend?",
+  "pl": "co robiłeś w weekend?",
+  "tr": "hafta sonu ne yaptın?",
+  "ro": "ce ai făcut weekendul ăsta?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "recharges you",
+    "es": "te recarga",
+    "de": "lädt dich auf",
+    "pt-BR": "te recarrega",
+    "fr": "te recharge",
+    "hu": "feltölt",
+    "it": "ti ricarica",
+    "pl": "ładuje cię",
+    "tr": "şarj eder",
+    "ro": "te reîncarcă"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "a day|without phone",
+      "es": "un día|sin móvil",
+      "de": "ein Tag|ohne Handy",
+      "pt-BR": "um dia|sem celular",
+      "fr": "une journée|sans téléphone",
+      "hu": "egy nap|telefon nélkül",
+      "it": "un giorno|senza telefono",
+      "pl": "dzień|bez telefonu",
+      "tr": "telefonsuz|bir gün",
+      "ro": "o zi|fără telefon"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "es": "senderismo",
+      "de": "wandern",
+      "pt-BR": "trilha",
+      "fr": "randonnée",
+      "hu": "túrázás",
+      "it": "trekking",
+      "pl": "wędrówka",
+      "tr": "doğa yürüyüşü",
+      "ro": "drumeții"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "es": "aprender|algo nuevo",
+      "de": "was neues|lernen",
+      "pt-BR": "aprender|algo novo",
+      "fr": "apprendre un skill",
+      "hu": "tanulni|valami újat",
+      "it": "imparare qualcosa",
+      "pl": "nauka|czegoś nowego",
+      "tr": "yeni beceri",
+      "ro": "să înveți|ceva nou"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "es": "fuerte",
+    "de": "stark",
+    "pt-BR": "forte",
+    "fr": "fort",
+    "hu": "erős",
+    "it": "forte",
+    "pl": "mocne",
+    "tr": "güçlü",
+    "ro": "puternic"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|for friends",
+      "es": "cocinar|para amigos",
+      "de": "für Freunde|kochen",
+      "pt-BR": "cozinhar|pros amigos",
+      "fr": "cuisiner|pour des potes",
+      "hu": "főzni|a haveroknak",
+      "it": "cucinare|per gli amici",
+      "pl": "gotowanie|dla znajomych",
+      "tr": "arkadaşlara|yemek",
+      "ro": "gătit pentru|prieteni"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "long walks",
+      "es": "paseos|largos",
+      "de": "lange|spaziergänge",
+      "pt-BR": "caminhadas|longas",
+      "fr": "longues marches",
+      "hu": "hosszú|séták",
+      "it": "lunghe passeggiate",
+      "pl": "długie|spacery",
+      "tr": "uzun yürüyüşler",
+      "ro": "plimbări|lungi"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|in a café",
+      "es": "leer en|un café",
+      "de": "lesen|im café",
+      "pt-BR": "ler num|café",
+      "fr": "lire|dans un café",
+      "hu": "olvasás|egy kávézóban",
+      "it": "leggere|al bar",
+      "pl": "czytanie|w kawiarni",
+      "tr": "kafede|kitap okumak",
+      "ro": "citit|la cafenea"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "es": "un entreno|duro",
+      "de": "hartes|training",
+      "pt-BR": "um treino|pesado",
+      "fr": "une séance|dure",
+      "hu": "kemény|edzés",
+      "it": "un allenamento|duro",
+      "pl": "ciężki|trening",
+      "tr": "zor bir|antrenman",
+      "ro": "antrenament|intens"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "es": "sólido",
+    "de": "solide",
+    "pt-BR": "sólido",
+    "fr": "solide",
+    "hu": "stabil",
+    "it": "solido",
+    "pl": "solidne",
+    "tr": "sağlam",
+    "ro": "solid"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "board games",
+      "es": "juegos|de mesa",
+      "de": "brettspiele",
+      "pt-BR": "jogos|de tabuleiro",
+      "fr": "jeux de société",
+      "hu": "társasjátékok",
+      "it": "giochi da tavolo",
+      "pl": "planszówki",
+      "tr": "kutu oyunları",
+      "ro": "jocuri|de societate"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "vinyl",
+      "es": "vinilos",
+      "de": "vinyl",
+      "pt-BR": "vinil",
+      "fr": "vinyle",
+      "hu": "bakelit",
+      "it": "vinili",
+      "pl": "winyle",
+      "tr": "plak",
+      "ro": "viniluri"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "es": "yoga",
+      "de": "yoga",
+      "pt-BR": "yoga",
+      "fr": "yoga",
+      "hu": "jóga",
+      "it": "yoga",
+      "pl": "joga",
+      "tr": "yoga",
+      "ro": "yoga"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidying up",
+      "es": "ordenar",
+      "de": "aufräumen",
+      "pt-BR": "arrumar",
+      "fr": "ranger",
+      "hu": "rendrakás",
+      "it": "riordinare",
+      "pl": "sprzątanie",
+      "tr": "toparlanmak",
+      "ro": "curățenie"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "helps a bit",
+    "es": "ayuda un poco",
+    "de": "hilft etwas",
+    "pt-BR": "ajuda um pouco",
+    "fr": "aide un peu",
+    "hu": "segít egy kicsit",
+    "it": "aiuta un po’",
+    "pl": "trochę pomaga",
+    "tr": "biraz yardımcı",
+    "ro": "ajută puțin"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café hopping",
+      "es": "ruta de|cafeterías",
+      "de": "café-hopping",
+      "pt-BR": "rolê|de cafés",
+      "fr": "tournée|des cafés",
+      "hu": "kávézó-|túra",
+      "it": "giro|dei caffè",
+      "pl": "rundka|po kawiarniach",
+      "tr": "kafe kafe|gezmek",
+      "ro": "turul|cafenelelor"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "movie night",
+      "es": "noche de peli",
+      "de": "Filmabend",
+      "pt-BR": "noite de filme",
+      "fr": "soirée film",
+      "hu": "filmest",
+      "it": "serata film",
+      "pl": "wieczór filmowy",
+      "tr": "film gecesi",
+      "ro": "seară|de film"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "es": "dormir|hasta tarde",
+      "de": "ausschlafen",
+      "pt-BR": "dormir|até tarde",
+      "fr": "grasse mat’",
+      "hu": "sokáig alvás",
+      "it": "dormire tanto",
+      "pl": "odsypianie",
+      "tr": "geç kalkmak",
+      "ro": "somn până|târziu"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "road trip",
+      "es": "road trip",
+      "de": "Roadtrip",
+      "pt-BR": "viagem|de carro",
+      "fr": "road trip",
+      "hu": "road trip",
+      "it": "road trip",
+      "pl": "road trip",
+      "tr": "yolculuk",
+      "ro": "road trip"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "fake rest",
+    "es": "falso descanso",
+    "de": "Fake-Erholung",
+    "pt-BR": "descanso fake",
+    "fr": "faux repos",
+    "hu": "kamu pihenés",
+    "it": "finto riposo",
+    "pl": "fake odpoczynek",
+    "tr": "sahte dinlenme",
+    "ro": "odihnă falsă"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "takeout|again",
+      "es": "pedir comida|otra vez",
+      "de": "schon wieder|takeaway",
+      "pt-BR": "delivery|de novo",
+      "fr": "encore|à emporter",
+      "hu": "megint|rendelős kaja",
+      "it": "ancora|delivery",
+      "pl": "znowu|na wynos",
+      "tr": "yine|paket servis",
+      "ro": "iar mâncare|comandată"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "es": "gaming|todo el día",
+      "de": "gaming den|ganzen tag",
+      "pt-BR": "gaming|o dia todo",
+      "fr": "gaming|toute la journée",
+      "hu": "gaming|egész nap",
+      "it": "gaming|tutto il giorno",
+      "pl": "granie|cały dzień",
+      "tr": "bütün gün|oyun",
+      "ro": "gaming|toată ziua"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "es": "maratón|de youtube",
+      "de": "youtube-|marathon",
+      "pt-BR": "maratona|de youtube",
+      "fr": "marathon|youtube",
+      "hu": "youtube-|maraton",
+      "it": "maratona|youtube",
+      "pl": "maraton|youtube",
+      "tr": "youtube|maratonu",
+      "ro": "maraton|de youtube"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "stress|shopping",
+      "es": "compras|antiestrés",
+      "de": "frust-|shopping",
+      "pt-BR": "compras|anti-estresse",
+      "fr": "shopping|anti-stress",
+      "hu": "stressz-|vásárlás",
+      "it": "shopping|anti-stress",
+      "pl": "zakupy|na stres",
+      "tr": "stres|alışverişi",
+      "ro": "shopping|anti-stres"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "wastes it",
+   "es": "lo desperdicia",
+   "de": "verschwendet es",
+   "pt-BR": "desperdiça",
+   "fr": "le gâche",
+   "hu": "elpazarolja",
+   "it": "lo spreca",
+   "pl": "marnuje go",
+   "tr": "boşa harcar",
+   "ro": "îl irosește"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "es": "reels sin fin",
+     "de": "endlose reels",
+     "pt-BR": "reels sem fim",
+     "fr": "reels à l’infini",
+     "hu": "végtelen reels",
+     "it": "reel infiniti",
+     "pl": "reels bez końca",
+     "tr": "bitmeyen reels",
+     "ro": "reels la|nesfârșit"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "es": "doomscrolling",
+     "de": "Doomscrolling",
+     "pt-BR": "doomscrolling",
+     "fr": "scroller sans fin",
+     "hu": "doomscrolling",
+     "it": "doomscrolling",
+     "pl": "doomscrolling",
+     "tr": "sonsuz scroll",
+     "ro": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "es": "apps de apuestas",
+     "de": "Wett-Apps",
+     "pt-BR": "apps de aposta",
+     "fr": "applis de paris",
+     "hu": "fogadási appok",
+     "it": "app di scommesse",
+     "pl": "bukmacherka",
+     "tr": "bahis uygulamaları",
+     "ro": "aplicații|de pariuri"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "es": "tu opción|(comenta)",
+     "de": "deine Wahl|(kommentiere)",
+     "pt-BR": "sua opção|(comenta)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te tipped|(kommenteld)",
+     "it": "la tua scelta|(commenta)",
+     "pl": "twój typ|(skomentuj)",
+     "tr": "senin seçimin|(yorum yap)",
+     "ro": "alegerea ta|(comentează)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 19/11 : déclinaison G1 #5 de la boîte (parent mm-o013-s), titre mot pour mot, cases neuves, cta B (dernière case du S+). Langues en, es, de, pt-BR ; couverture propre à chaque langue (en classique homme allongé, es collage silhouette cosmique, de titre_haut lecture, pt-BR classique chat au téléphone). Refusé le 19/11 (accroche_voisine avec les rattrapages du jour) : déposé le 20/11. Rattrapage du 21/11 : fr, hu, it, pl, tr. Rattrapage du 29/11 : ro (textes traduits par un sous-agent, relus sur la planche)."
+}

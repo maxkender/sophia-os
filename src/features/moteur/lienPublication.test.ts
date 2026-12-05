@@ -1,6 +1,32 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { dateDepuisErreurLienDejaUtilise, handleAutreCompte, lienPourEnregistrement } from "./lienPublication";
+import { dateDepuisErreurLienDejaUtilise, handleAutreCompte, lienPourEnregistrement, refusLienPost } from "./lienPublication";
+
+describe("04/12 : le lien vérifié sur place (règles du guide premier post)", () => {
+  const ID = "7441234567890123456";
+  it("bon lien photo du compte : rien à redire (casse et paramètres de partage compris)", () => {
+    expect(refusLienPost(`https://www.tiktok.com/@ana.studies/photo/${ID}`, "ana.studies")).toBeNull();
+    expect(refusLienPost(`https://www.tiktok.com/@Ana.Studies/photo/${ID}?_r=1&_t=x`, "@ana.studies")).toBeNull();
+  });
+  it("vidéo, profil, autre @, pas TikTok, pas un lien, format", () => {
+    expect(refusLienPost(`https://www.tiktok.com/@ana.studies/video/${ID}`, "ana.studies")).toBe("video");
+    expect(refusLienPost("https://www.tiktok.com/@ana.studies", "ana.studies")).toBe("profil");
+    expect(refusLienPost(`https://www.tiktok.com/@ana.other/photo/${ID}`, "ana.studies")).toBe("autre_handle");
+    expect(refusLienPost(`https://www.instagram.com/p/${ID}`, "ana.studies")).toBe("pas_tiktok");
+    expect(refusLienPost("my post", "ana.studies")).toBe("pas_un_lien");
+    expect(refusLienPost("https://www.tiktok.com/foryou", "ana.studies")).toBe("format");
+  });
+  it("vide ou lien court : rien ici (le court est résolu côté serveur à l'envoi)", () => {
+    expect(refusLienPost("  ", "ana.studies")).toBeNull();
+    expect(refusLienPost("https://vm.tiktok.com/ZMabc123/", "ana.studies")).toBeNull();
+    expect(refusLienPost("https://www.tiktok.com/t/ZTabc123/", "ana.studies")).toBeNull();
+  });
+  it("post vidéo (UGCV) : /video/ accepté ; @ du compte inconnu : le @ n'est pas vérifié", () => {
+    expect(refusLienPost(`https://www.tiktok.com/@ana.studies/video/${ID}`, "ana.studies", { video: true })).toBeNull();
+    expect(refusLienPost(`https://www.tiktok.com/@qui.que.ce.soit/photo/${ID}`, null)).toBeNull();
+    expect(refusLienPost(`https://www.tiktok.com/@qui.que.ce.soit/video/${ID}`, undefined)).toBe("video");
+  });
+});
 
 describe("lienPublication", () => {
   it("remplace un lien court par le lien complet du post, sans les paramètres de partage", async () => {

@@ -1,0 +1,741 @@
+{
+ "id": "mi-054",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7683191907333180702",
+  "vues": 142100,
+  "publie_le": "2026-09-08",
+  "accroche": "Habits / that increase / Intelligence"
+ },
+ "fond": "vert",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ff1be626-18a1-4f9e-a917-cc839fefbd32",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Déclinaison G2 de mi-029 « Habits that grow your Brain » (ligne 2 de la boîte du 05/12, 1/3 ; passages es-419 4,2 k vues r 4,4 et de 1,6 k r 1,65) : même promesse, autres mots (« Habits that build a Bigger Brain »), autres conseils que mi-008, mi-029 et mi-044, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : 18 mois de danse ont augmenté le volume de l'hippocampe de seniors davantage qu'un programme d'exercices classiques (Rehfeld et al., Frontiers in Human Neuroscience 2017) ; 15 mois de cours de clavier chez des enfants de 6 ans ont modifié des zones motrices et auditives du cerveau, avec de meilleurs résultats aux tests de motricité fine et d'audition (Hyde et al., Journal of Neuroscience 2009) ; les enfants de 9 et 10 ans en meilleure forme physique avaient un hippocampe plus gros et une meilleure mémoire relationnelle (Chaddock et al., Brain Research 2010). 11 langues. Images : banque (cerveau-3d, dti, irm-sagittale), sans texte, aucune du parent.",
+ "titre": {
+  "en": "Habits that build a Bigger Brain",
+  "fr": "Habitudes qui font grandir le cerveau",
+  "es": "Hábitos que hacen crecer el cerebro",
+  "es-419": "Hábitos que hacen crecer el cerebro",
+  "it": "Abitudini che fanno crescere il cervello",
+  "tr": "Beyni büyüten alışkanlıklar",
+  "pt-BR": "Hábitos que fazem o cérebro crescer",
+  "sl": "Navade, ob katerih možgani rastejo",
+  "hr": "Navike koje čine mozak većim",
+  "de": "Gewohnheiten, die dein Gehirn wachsen lassen",
+  "hu": "Szokások, amelyektől nő az agyad"
+ },
+ "legendes": {
+  "en": "your brain changes with what you practise #brain #neuroplasticity #habits #learning #neuroscience",
+  "fr": "ton cerveau change avec ce que tu pratiques #cerveau #neuroplasticité #habitudes #apprendre #neurosciences",
+  "es": "tu cerebro cambia con lo que practicas #cerebro #neuroplasticidad #hábitos #aprender #neurociencia",
+  "es-419": "tu cerebro cambia con lo que practicas #cerebro #neuroplasticidad #hábitos #aprender #neurociencia",
+  "it": "il cervello cambia con ciò che pratichi #cervello #neuroplasticità #abitudini #imparare #neuroscienze",
+  "tr": "beynin çalıştığın şeyle değişir #beyin #nöroplastisite #alışkanlıklar #öğrenme #nörobilim",
+  "pt-BR": "seu cérebro muda com o que você pratica #cerebro #neuroplasticidade #habitos #aprender #neurociencia",
+  "sl": "možgani se spreminjajo s tem, kar vadiš #možgani #nevroplastičnost #navade #učenje #nevroznanost",
+  "hr": "mozak se mijenja s onim što vježbaš #mozak #neuroplastičnost #navike #učenje #neuroznanost",
+  "de": "dein gehirn verändert sich mit dem, was du übst #gehirn #neuroplastizität #gewohnheiten #lernen #neurowissenschaft",
+  "hu": "az agyad azzal változik, amit gyakorolsz #agy #neuroplaszticitás #szokások #tanulás #idegtudomány"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/cerveau-3d.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "Habits that build",
+      "taille": "petit"
+     },
+     {
+      "t": "a Bigger",
+      "taille": "grand"
+     },
+     {
+      "t": "Brain",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Habitudes",
+      "taille": "grand"
+     },
+     {
+      "t": "qui font grandir",
+      "taille": "petit"
+     },
+     {
+      "t": "le Cerveau",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "que hacen crecer",
+      "taille": "petit"
+     },
+     {
+      "t": "el Cerebro",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "que hacen crecer",
+      "taille": "petit"
+     },
+     {
+      "t": "el Cerebro",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Abitudini",
+      "taille": "grand"
+     },
+     {
+      "t": "che fanno crescere",
+      "taille": "petit"
+     },
+     {
+      "t": "il Cervello",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Beyni",
+      "taille": "grand"
+     },
+     {
+      "t": "büyüten",
+      "taille": "petit"
+     },
+     {
+      "t": "Alışkanlıklar",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "que fazem",
+      "taille": "petit"
+     },
+     {
+      "t": "o Cérebro Crescer",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Navade,",
+      "taille": "grand"
+     },
+     {
+      "t": "ob katerih",
+      "taille": "petit"
+     },
+     {
+      "t": "Možgani Rastejo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Navike",
+      "taille": "grand"
+     },
+     {
+      "t": "koje čine",
+      "taille": "petit"
+     },
+     {
+      "t": "Mozak Većim",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Gewohnheiten,",
+      "taille": "grand"
+     },
+     {
+      "t": "die dein Gehirn",
+      "taille": "petit"
+     },
+     {
+      "t": "Wachsen Lassen",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Szokások,",
+      "taille": "grand"
+     },
+     {
+      "t": "amelyektől",
+      "taille": "petit"
+     },
+     {
+      "t": "Nő az Agyad",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Learn To Dance",
+    "blocs": [
+     {
+      "p": "Dancing trains movement, memory and coordination at the same time. In an 18-month study of older adults, those who took dance classes showed more growth in the hippocampus than those who followed a standard fitness programme."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Any style works, as long as you keep learning new steps instead of repeating the same routine."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Apprends à danser",
+    "blocs": [
+     {
+      "p": "La danse entraîne à la fois le mouvement, la mémoire et la coordination. Dans une étude de 18 mois sur des seniors, ceux qui prenaient des cours de danse ont vu leur hippocampe grossir davantage que ceux qui suivaient un programme de sport classique."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Tous les styles marchent, tant que tu continues d'apprendre de nouveaux pas au lieu de répéter la même routine."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Aprende a bailar",
+    "blocs": [
+     {
+      "p": "Bailar entrena a la vez el movimiento, la memoria y la coordinación. En un estudio de 18 meses con personas mayores, quienes tomaban clases de baile mostraron más crecimiento del hipocampo que quienes seguían un programa de ejercicio convencional."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Cualquier estilo sirve, siempre que sigas aprendiendo pasos nuevos en lugar de repetir la misma rutina."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Aprende a bailar",
+    "blocs": [
+     {
+      "p": "Bailar entrena al mismo tiempo el movimiento, la memoria y la coordinación. En un estudio de 18 meses con adultos mayores, quienes tomaban clases de baile mostraron más crecimiento del hipocampo que quienes seguían un programa de ejercicio tradicional."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Cualquier estilo funciona, siempre que sigas aprendiendo pasos nuevos en lugar de repetir la misma rutina."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Impara a ballare",
+    "blocs": [
+     {
+      "p": "Ballare allena insieme movimento, memoria e coordinazione. In uno studio di 18 mesi su anziani, chi seguiva corsi di ballo ha mostrato una crescita dell'ippocampo maggiore di chi seguiva un programma di fitness tradizionale."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Va bene qualsiasi stile, purché continui a imparare passi nuovi invece di ripetere sempre la stessa routine."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Dans etmeyi öğren",
+    "blocs": [
+     {
+      "p": "Dans, hareketi, hafızayı ve koordinasyonu aynı anda çalıştırır. Yaşlı yetişkinlerle yapılan 18 aylık bir çalışmada dans dersi alanların hipokampusu, klasik bir egzersiz programı izleyenlerinkinden daha çok büyüdü."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Hangi tarz olursa olsun işe yarar; yeter ki aynı rutini tekrarlamak yerine yeni adımlar öğrenmeye devam et."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Aprenda a dançar",
+    "blocs": [
+     {
+      "p": "Dançar treina ao mesmo tempo movimento, memória e coordenação. Num estudo de 18 meses com idosos, quem fazia aulas de dança teve mais crescimento do hipocampo do que quem seguia um programa de exercícios tradicional."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Qualquer estilo funciona, desde que você continue aprendendo passos novos em vez de repetir a mesma rotina."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Nauči se plesati",
+    "blocs": [
+     {
+      "p": "Ples hkrati trenira gibanje, spomin in koordinacijo. V 18-mesečni raziskavi s starejšimi odraslimi se je hipokampus bolj povečal tistim, ki so obiskovali plesne ure, kot tistim, ki so sledili običajnemu programu vadbe."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Vsak slog je dober, če se le učiš novih korakov, namesto da ponavljaš isto rutino."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Nauči plesati",
+    "blocs": [
+     {
+      "p": "Ples istodobno trenira pokret, pamćenje i koordinaciju. U 18-mjesečnom istraživanju sa starijim osobama oni koji su išli na satove plesa imali su veći rast hipokampusa od onih koji su slijedili uobičajeni program vježbanja."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Svaki stil vrijedi, samo da i dalje učiš nove korake umjesto da ponavljaš istu rutinu."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lerne tanzen",
+    "blocs": [
+     {
+      "p": "Tanzen trainiert Bewegung, Gedächtnis und Koordination zugleich. In einer 18-monatigen Studie mit älteren Erwachsenen wuchs der Hippocampus bei Teilnehmenden am Tanzkurs stärker als bei jenen mit klassischem Fitnessprogramm."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Jeder Stil funktioniert, solange du neue Schritte lernst, statt dieselbe Routine zu wiederholen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tanulj meg táncolni",
+    "blocs": [
+     {
+      "p": "A tánc egyszerre edzi a mozgást, az emlékezetet és a koordinációt. Egy 18 hónapos vizsgálatban az idősebb felnőttek közül a táncórára járóknál jobban nőtt a hippokampusz, mint a hagyományos edzésprogramot követőknél."
+     },
+     {
+      "image": "images/dti.jpg"
+     },
+     {
+      "p": "Bármilyen stílus jó, amíg új lépéseket tanulsz, ahelyett hogy ugyanazt a rutint ismételnéd."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Practise Something New Every Night",
+    "blocs": [
+     {
+      "p": "Practice reshapes the brain, even in children. After 15 months of keyboard lessons, six-year-olds showed changes in brain areas for movement and hearing, and did better on finger dexterity and listening tests."
+     },
+     {
+      "p": "Give your brain a new challenge every evening, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Pratique du neuf chaque soir",
+    "blocs": [
+     {
+      "p": "La pratique remodèle le cerveau, même chez l'enfant. Après 15 mois de cours de clavier, des enfants de six ans montraient des changements dans des zones du mouvement et de l'audition, et réussissaient mieux des tests de dextérité et d'écoute."
+     },
+     {
+      "p": "Donne à ton cerveau un défi nouveau chaque soir, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Practica algo nuevo cada noche",
+    "blocs": [
+     {
+      "p": "La práctica remodela el cerebro, incluso en los niños. Tras 15 meses de clases de teclado, niños de seis años mostraron cambios en zonas del movimiento y la audición, y sacaron mejores resultados en pruebas de destreza y de escucha."
+     },
+     {
+      "p": "Dale a tu cerebro un reto nuevo cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Practica algo nuevo cada noche",
+    "blocs": [
+     {
+      "p": "La práctica remodela el cerebro, incluso en los niños. Después de 15 meses de clases de teclado, niños de seis años mostraron cambios en zonas del movimiento y la audición, y les fue mejor en pruebas de destreza y de escucha."
+     },
+     {
+      "p": "Dale a tu cerebro un reto nuevo cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Pratica qualcosa di nuovo ogni sera",
+    "blocs": [
+     {
+      "p": "La pratica rimodella il cervello, anche nei bambini. Dopo 15 mesi di lezioni di tastiera, bambini di sei anni mostravano cambiamenti in aree del movimento e dell'udito e andavano meglio in test di destrezza e di ascolto."
+     },
+     {
+      "p": "Dai al cervello una sfida nuova ogni sera, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Her akşam yeni bir şey çalış",
+    "blocs": [
+     {
+      "p": "Pratik beyni yeniden şekillendirir, çocuklarda bile. 15 aylık klavye derslerinden sonra altı yaşındaki çocukların hareket ve işitme bölgelerinde değişiklikler görüldü ve el becerisi ile dinleme testlerinde daha iyi sonuç aldılar."
+     },
+     {
+      "p": "Beynine her akşam yeni bir meydan okuma ver, bir antrenman gibi: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Pratique algo novo toda noite",
+    "blocs": [
+     {
+      "p": "A prática remodela o cérebro, até nas crianças. Depois de 15 meses de aulas de teclado, crianças de seis anos mostraram mudanças em áreas do movimento e da audição, e foram melhor em testes de destreza e de escuta."
+     },
+     {
+      "p": "Dê ao seu cérebro um desafio novo toda noite, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Vsak večer vadi nekaj novega",
+    "blocs": [
+     {
+      "p": "Vaja preoblikuje možgane, celo pri otrocih. Po 15 mesecih ur klaviatur so se pri šestletnikih pokazale spremembe v predelih za gibanje in sluh, bolje pa so opravili tudi teste spretnosti prstov in poslušanja."
+     },
+     {
+      "p": "Možganom vsak večer daj nov izziv, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Svake večeri vježbaj nešto novo",
+    "blocs": [
+     {
+      "p": "Vježba preoblikuje mozak, čak i kod djece. Nakon 15 mjeseci satova klavijatura kod šestogodišnjaka su se pokazale promjene u područjima za pokret i sluh, a bolje su prošli i na testovima spretnosti prstiju i slušanja."
+     },
+     {
+      "p": "Svake večeri daj mozgu novi izazov, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Übe jeden Abend etwas Neues",
+    "blocs": [
+     {
+      "p": "Übung formt das Gehirn um, sogar bei Kindern. Nach 15 Monaten Keyboardunterricht zeigten Sechsjährige Veränderungen in Hirnbereichen für Bewegung und Hören und schnitten bei Fingerfertigkeits- und Hörtests besser ab."
+     },
+     {
+      "p": "Gib deinem Gehirn jeden Abend eine neue Herausforderung, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Gyakorolj valami újat minden este",
+    "blocs": [
+     {
+      "p": "A gyakorlás átformálja az agyat, még gyerekeknél is. 15 hónap szintetizátoróra után a hatéveseknél változások jelentek meg a mozgásért és a hallásért felelős területeken, és jobban teljesítettek az ujjügyességi és hallási teszteken."
+     },
+     {
+      "p": "Adj az agyadnak minden este egy új kihívást, mint egy edzés: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Stay Fit",
+    "blocs": [
+     {
+      "p": "Body and brain grow together. Fitter nine- and ten-year-olds had larger hippocampal volumes and better relational memory than less fit children of the same age."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Regular cardio, the kind that leaves you a little out of breath, is a habit that pays off for your brain at every age."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Garde la forme",
+    "blocs": [
+     {
+      "p": "Le corps et le cerveau grandissent ensemble. Des enfants de neuf et dix ans en meilleure forme avaient un hippocampe plus gros et une meilleure mémoire relationnelle que des enfants du même âge moins en forme."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Un cardio régulier, de ceux qui essoufflent un peu, est une habitude qui profite à ton cerveau à tout âge."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Mantente en forma",
+    "blocs": [
+     {
+      "p": "Cuerpo y cerebro crecen juntos. Los niños de nueve y diez años en mejor forma física tenían un hipocampo más grande y mejor memoria relacional que niños de su misma edad menos en forma."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "El cardio regular, del que te deja un poco sin aliento, es un hábito que beneficia a tu cerebro a cualquier edad."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Mantente en forma",
+    "blocs": [
+     {
+      "p": "Cuerpo y cerebro crecen juntos. Los niños de nueve y diez años con mejor condición física tenían un hipocampo más grande y mejor memoria relacional que niños de su edad con menos condición."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "El cardio constante, del que te deja un poco sin aire, es un hábito que beneficia a tu cerebro a cualquier edad."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Resta in forma",
+    "blocs": [
+     {
+      "p": "Corpo e cervello crescono insieme. I bambini di nove e dieci anni più in forma avevano un ippocampo più grande e una migliore memoria relazionale dei coetanei meno in forma."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Un cardio regolare, di quelli che lasciano un po' senza fiato, è un'abitudine che fa bene al cervello a ogni età."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Formda kal",
+    "blocs": [
+     {
+      "p": "Beden ve beyin birlikte büyür. Daha formda olan dokuz ve on yaşındaki çocukların hipokampusu, aynı yaştaki daha az formda çocuklardan daha büyüktü ve ilişkisel hafızaları daha iyiydi."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Seni biraz nefes nefese bırakan düzenli kardiyo, her yaşta beynine fayda sağlayan bir alışkanlıktır."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Mantenha a forma",
+    "blocs": [
+     {
+      "p": "Corpo e cérebro crescem juntos. Crianças de nove e dez anos com melhor condicionamento físico tinham um hipocampo maior e melhor memória relacional do que crianças da mesma idade menos condicionadas."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Cardio regular, daquele que deixa você um pouco sem fôlego, é um hábito que faz bem ao cérebro em qualquer idade."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Ostani v formi",
+    "blocs": [
+     {
+      "p": "Telo in možgani rastejo skupaj. Bolj telesno pripravljeni devet- in desetletniki so imeli večji hipokampus in boljši relacijski spomin kot manj pripravljeni vrstniki."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Redna aerobna vadba, ob kateri se malo zadihaš, je navada, ki koristi možganom v vsaki starosti."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Ostani u formi",
+    "blocs": [
+     {
+      "p": "Tijelo i mozak rastu zajedno. Fizički spremnija djeca od devet i deset godina imala su veći hipokampus i bolje relacijsko pamćenje od manje spremnih vršnjaka."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Redoviti kardio, od kojeg se malo zadišeš, navika je koja koristi mozgu u svakoj dobi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Bleib fit",
+    "blocs": [
+     {
+      "p": "Körper und Gehirn wachsen zusammen. Fittere Neun- und Zehnjährige hatten einen größeren Hippocampus und ein besseres relationales Gedächtnis als weniger fitte Gleichaltrige."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Regelmäßiges Ausdauertraining, das dich ein bisschen außer Atem bringt, ist eine Gewohnheit, die deinem Gehirn in jedem Alter nützt."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Maradj formában",
+    "blocs": [
+     {
+      "p": "A test és az agy együtt fejlődik. A jobb erőnlétű kilenc- és tízéves gyerekeknek nagyobb volt a hippokampuszuk és jobb a relációs memóriájuk, mint a kevésbé fitt kortársaiknak."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "A rendszeres, kicsit kifulladást okozó kardió olyan szokás, amely minden életkorban jót tesz az agynak."
+     }
+    ]
+   }
+  }
+ ]
+}

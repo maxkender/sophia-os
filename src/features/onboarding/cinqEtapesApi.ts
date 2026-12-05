@@ -8,13 +8,15 @@ export interface MaPremiereSemaine {
   premierPostLienAt?: string | null;
   /** 13/11 : le montant de SA semaine (Ruul : ruul_tarif_semaine), affiché seulement sur son dashboard. */
   montantSemaine?: number | null;
+  /** 04/12 : le canal de paie (upwork | ruul | mellow). */
+  canalPaie?: string | null;
 }
 
 export async function lireMaPremiereSemaine(): Promise<MaPremiereSemaine> {
   const { data: auth } = await supabase.auth.getUser();
   const id = auth.user?.id;
   if (!id) return { cohorteLundi: null, slackLie: false };
-  const { data, error } = await supabase.from("profiles").select("cohorte_lundi, slack_user_id, ruul_tarif_semaine").eq("id", id).maybeSingle();
+  const { data, error } = await supabase.from("profiles").select("cohorte_lundi, slack_user_id, ruul_tarif_semaine, canal_paie").eq("id", id).maybeSingle();
   if (error) throw error;
   const premier = await supabase.rpc("mon_premier_post_lien");
   return {
@@ -22,6 +24,7 @@ export async function lireMaPremiereSemaine(): Promise<MaPremiereSemaine> {
     slackLie: Boolean(data?.slack_user_id),
     premierPostLienAt: premier.error ? null : ((premier.data as string | null) ?? null),
     montantSemaine: data?.ruul_tarif_semaine == null ? null : Number(data.ruul_tarif_semaine),
+    canalPaie: (data?.canal_paie as string | null | undefined) ?? null,
   };
 }
 

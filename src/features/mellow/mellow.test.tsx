@@ -84,6 +84,13 @@ describe("03/12 : Mellow, données", () => {
     expect(emailRefuseParMellow("alex+tiktok@example.com")).toBe(true);
     expect(emailRefuseParMellow("alex-b@example.com")).toBe(true);
     expect(emailRefuseParMellow("alex.b@my-domain.com")).toBe(false);
+    // 04/12 : Outlook / Hotmail / Live / MSN, toute extension ; jamais un domaine qui contient seulement le mot.
+    for (const e of ["alex@outlook.com", "alex@hotmail.fr", "alex@live.co.uk", "alex@msn.com", "Alex@Outlook.com.br"]) {
+      expect(emailRefuseParMellow(e)).toBe(true);
+    }
+    for (const e of ["alex@olive.com", "alex@delivery.com", "alex@gmail.com", "outlook@gmail.com"]) {
+      expect(emailRefuseParMellow(e)).toBe(false);
+    }
   });
 });
 

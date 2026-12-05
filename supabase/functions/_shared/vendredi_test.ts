@@ -1,7 +1,9 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
+  attendMax,
   besoinApify,
+  estAmericain,
   chuteRecente,
   classerCompte,
   classerReponse,
@@ -199,4 +201,22 @@ Deno.test("résumé, samedi 18 h, lundi de la semaine", () => {
   assertEquals(lundiDe("2026-12-05"), LUNDI);
   assertEquals(lundiDe("2026-12-06"), LUNDI);
   assertEquals(lundiDe(LUNDI), LUNDI);
+});
+
+Deno.test("américains : drapeau us, jamais exécutés sans la décision de Max (05/12)", () => {
+  assert(estAmericain({ pays: "US" }) && estAmericain({ pays: " us " }) && !estAmericain({ pays: "FR" }) && !estAmericain({ pays: null }));
+  const fr = classerCompte(entree(), null, { lundi: LUNDI });
+  assert(!fr.drapeaux.includes("us"));
+  const us = classerCompte(entree({ pays: "US" }), null, { lundi: LUNDI });
+  assert(us.drapeaux.includes("us"));
+  assertEquals(us.decision, fr.decision); // la proposition reste la même, seule l'exécution attend Max
+  assert(attendMax({ drapeaux: ["us"], decision_max: null }));
+  assert(!attendMax({ drapeaux: ["us"], decision_max: "kill_pay" }));
+  assert(!attendMax({ drapeaux: [], decision_max: null }));
+  const t = texteResume([
+    { handle: "us.one", categorie: "shadowban", decision_finale: "kill_pay", executable: true, drapeaux: ["us"], decision_max: null },
+    { handle: "us.two", categorie: "ok", decision_finale: "keep", executable: true, drapeaux: ["us"], decision_max: null },
+    { handle: "fr.one", categorie: "ok", decision_finale: "keep", executable: true, drapeaux: [] },
+  ], LUNDI);
+  assert(t.includes("Américains : 2 comptes, 2 sans ta décision (dont 1 proposés au kill ou à recréer : @us.one kill_pay)"), t);
 });

@@ -28,6 +28,7 @@ const FILTRES: { f: FiltreVendredi; libelle: string }[] = [
   { f: "a_voir", libelle: "À voir" },
   { f: "kills", libelle: "Kills" },
   { f: "pas_sur", libelle: "Pas sûr" },
+  { f: "us", libelle: "🇺🇸 Américains" },
   { f: "tout", libelle: "Tout" },
 ];
 
@@ -83,7 +84,7 @@ export function PageVendredi({ maintenant }: { maintenant?: Date }) {
         <div>
           <h2 className="text-lg font-semibold">Vendredi : ce qui part samedi (semaine du {lundi})</h2>
           <p className="text-sm text-muted-foreground">
-            Kill & pay {n.kill_pay} · Kill & don't pay {n.kill_np} · Recréer {n.recreate} · Pas sûr {n.pas_sur} (gardés sans décision)
+            Kill & pay {n.kill_pay} · Kill & don't pay {n.kill_np} · Recréer {n.recreate} · Pas sûr {n.pas_sur} (gardés sans décision) · 🇺🇸 Américains {n.us}, {n.us_sans_decision} sans ta décision (jamais exécutés sans toi)
             {n.inactifs ? ` · Inactifs ${n.inactifs}` : ""}{n.executes ? ` · Exécutés ${n.executes}` : ""}
           </p>
         </div>

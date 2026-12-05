@@ -1,0 +1,385 @@
+# Analyse du 2026-12-05 (n°3) : comment BLEO sert les podz, et pourquoi les vrais gagnants dorment
+
+Suite des audits n°1 et n°2. Ici, on démonte la mécanique :
+- qui va dans le test ;
+- pourquoi des perdants sont resservis ;
+- pourquoi 652 contenus par semaine ;
+- quand part un full test ;
+- pourquoi les imports gagnants dorment.
+
+**Données.**
+- Sophia seule, labels anciens : smart_girl, beau_smart_girl, weird_alpha, alpha_male, alpha_male_yellow, RH, white_bg, clean_study.
+- Posts publiés du 16/11 au 2/12, sans rappels.
+- Sources :
+  - les passages (`file_bleo`, `valeur_tirage`, `r_calcule_le`) ;
+  - les valeurs du tirage (`bleo_valeurs`) ;
+  - le rapport quotidien de BLEO (`bleo_runs`) ;
+  - la jauge (`bleo_jauge`) et `bleo_rythme_resultats()` ;
+  - les réglages (`reglages.bleo`) et la règle écrite (`docs/bleo.md`, A3 à A10) ;
+  - le code du tirage (`bleo_tirage`).
+- « Gagnant 10 k » : un contenu qui a déjà fait un passage à 10 000 vues ou plus.
+- « Gagnant BLEO » : 10 000 vues **ou** r ≥ 2 ; une déclinaison pas encore jugée hérite du verdict « gagnant » de sa famille.
+
+## En bref
+
+1. **Oui, ce sont des podz, et oui, ils sont dans le test.** Il y a deux portes d'entrée.
+   - Les **full tests** passent par la file à juger : 2 passages de test, puis verdict. Depuis le 16/11 : 1 319 posts de test de podz, contre 706 de tests d'imports.
+   - Les **déclinaisons ne passent pas par le test.** Validées, elles sont tout de suite « jugées » et héritent du verdict gagnant de leur famille. BLEO les sert comme des gagnantes, avec une valeur de départ de 2,0, jusqu'à ce que leurs 2 premiers passages soient mûrs (72 h).
+   - En moyenne, une déclinaison reçoit 2,5 passages avant son verdict, soit un test qui ne dit pas son nom.
+2. **Les 64 % « qui n'ont rien prouvé », ce sont les podz qui se testent eux-mêmes.** Sur 6 011 posts de podz :
+
+   | Ce qui est servi | Part |
+   | --- | --- |
+   | Full tests (file à juger) | 22 % |
+   | Déclinaisons et originaux avant leur verdict | 36 % |
+   | Perdants déjà connus | 7 % |
+   | Gagnants faibles (r ≥ 2, jamais 10 k) | 18 % |
+   | Vrais gagnants à 10 k | 18 % |
+
+   - Environ 900 nouveaux contenus par semaine × environ 3 passages chacun font environ 2 700 posts : c'est exactement le volume des podz.
+   - **Le volume des podz n'est pas un choix de diffusion : c'est le coût de tester ce qu'ils produisent.**
+3. **Les « déjà jugés non gagnants » (18 %) sont pour les deux tiers un effet de retard.**
+   - 683 posts sur 1 093 sont partis **avant** que BLEO connaisse le verdict : les r des 2 premiers passages n'étaient pas mûrs au tirage de 14 h.
+   - Les 410 autres (7 % des posts de podz) sont partis en connaissance de cause. Un perdant garde une valeur au tirage de **1,57** en médiane alors qu'il fait r 0,65. La raison : sa valeur de départ (2,7 pour un full test, 2,0 pour une déclinaison) pèse autant que ses 2 vrais passages.
+   - Le facteur 0,35 des non gagnants ne suffit pas : ils sont des centaines dans le pool.
+   - **Ce n'est pas le repli de BLEO** (j'avais tort dans l'audit n°2). Les garde-fous ne bloquent presque rien : chaque fois qu'un perdant de smart_girl a été tiré, environ 94 gagnants à 10 k jamais servis dans cette langue restaient disponibles pour ce compte.
+4. **Pourquoi 652 contenus par semaine : le rythme ne regarde que les podz entre eux.**
+   - `bleo_rythme_resultats()` monte un pod de +1 ou +2 par jour quand son taux de « gagnants BLEO » dépasse celui de la flotte des podz.
+   - Or ce taux compte r ≥ 2, et la flotte des podz est elle-même faible.
+   - Aujourd'hui, il propose **+2 par jour pour weird_alpha** (24,8 % de « gagnants » contre 19,5 %), alors que son pod est à r 0,63 et sous 1 % à 10 k.
+   - Rien ne baisse un pod sous r 1 ; le seul frein est « file à juger pleine ».
+   - Résultat :
+     - smart_girl et alpha_male à 37 contenus par jour ;
+     - 5 000 passages de test en attente sur la flotte le 5/12 (500 à la mi-novembre).
+5. **Quand part un full test : c'est un quota, pas une idée.**
+   - La jauge impose 30 à 40 % de full tests dans le rythme du jour : 30 % au minimum, quelle que soit la boîte, contre 10 % dans la règle écrite.
+   - smart_girl doit déposer environ 15 full tests par jour.
+   - Plus le rythme monte, plus la boîte se vide vite, plus la part de full tests monte. Un cercle vicieux.
+   - Oui : quand on demande beaucoup, la qualité baisse. Chaque vague est plus faible que la précédente (audit n°2, A1).
+6. **Les gagnants faibles :**
+   - Un contenu qui fait r ≥ 2 une fois (800 vues sur un compte à 400) devient « gagnant » pour toujours.
+   - BLEO le sert alors à plein poids (2,8 % à 10 k ensuite) et ouvre sa famille aux déclinaisons.
+   - **51 % des déclinaisons depuis le 16/11 déclinent une famille qui n'a jamais fait 10 k.**
+   - Elles font 2,7 % à 10 k, contre 4,2 % pour les déclinaisons d'une famille à 10 k.
+7. **Pourquoi les vrais gagnants dorment : BLEO leur donne moins de poids qu'à une déclinaison pas testée.** Le tirage se fait au prorata de valeur³.
+
+   | Candidat (labels anciens) | Valeur médiane | Poids au tirage | % à 10 k mesuré |
+   | --- | --- | --- | --- |
+   | Déclinaison pas encore jugée (pod) | 2,0 | **8,0** | 2,2 % |
+   | Gagnant faible r ≥ 2 (pod) | 1,97 | **7,6** | 2,8 % |
+   | Gagnant 10 k d'un pod, langue neuve | 1,60 | 4,1 | 15-27 % |
+   | **Gagnant 10 k d'un import, langue neuve** | **1,43** | **2,9** | **20-27 %** |
+   | Perdant connu (pod), après le facteur 0,35 | 1,57 × 0,35 | 0,17 | 0,8 % |
+
+   L'ordre de BLEO est **l'inverse** de la réalité. Trois raisons :
+   - **Valeurs de départ jamais recalculées.** La règle dit de les recalculer chaque lundi (moyenne du r au 1er passage sur 60 jours). La table `bleo_classes` est vide et le réglage n'a pas bougé :
+
+     | Classe | Réglage | Mesuré (60 jours) |
+     | --- | --- | --- |
+     | Full test (podz) | 2,7 | 0,99 |
+     | Déclinaison | 2,0 | 1,42 |
+     | Import | 2,0 | 2,79 |
+
+   - **Âge :** un import de plus de 45 jours vaut ×0,7, soit un poids ×0,34. C'est le cas de 45 à 82 % des imports gagnants à récolter. Les contenus des podz sont tous récents.
+   - **Fatigue de thème : les déclinaisons cannibalisent l'original.**
+     - Chaque déclinaison servie dans une langue multiplie la valeur de l'import gagnant du même thème, dans cette langue, par 0,75.
+     - Un tiers des couples de récolte d'imports ont déjà pris cette fatigue.
+     - 15 % ont une valeur proche de 0 : 1 317 couples sur 13 240.
+   - **Le rapport de BLEO masque le problème.** Il compte en « récolte » tout « gagnant BLEO » en langue neuve, déclinaisons pas jugées et r ≥ 2 compris : 50 à 57 % de récolte chaque jour. La vraie récolte de gagnants à 10 k, c'est 31 % des créneaux de valeur des labels anciens.
+
+8. **Pourquoi les full tests et les déclinaisons ne marchent pas (§7).** Ce n'est pas le format, c'est le sujet et le parent.
+   - Avant BLEO, chaque original devait prouver son accroche (un post de la niche à 200 k vues, ou r ≥ 2 chez nous) : **20 % à 10 k**. Depuis la suppression de cette preuve le 1/11, et l'interdiction de reprendre un thème gagnant : **3,6 % pour les full tests**.
+   - Les full tests ont glissé hors de la niche : la part « culture et lifestyle » (trains, plantes, voyages, mariages) passe de 10 % à **44 %**, et celle « statut et astuce cachée » (ce qui marche) de 38 % à **11 %**.
+   - Les 2/3 des déclinaisons ont un parent sous 10 k : on décline des contenus qui n'ont rien prouvé.
+   - Les podz restent utiles, à condition de leur redonner une preuve (propositions 9 à 12).
+
+## Chiffres clés
+
+### 1. Deux portes d'entrée pour les podz
+
+| Étape | Full test | Déclinaison |
+| --- | --- | --- |
+| Qui décide d'en faire | La jauge : 30-40 % du rythme du jour | La boîte : familles « gagnantes BLEO » (10 k ou r ≥ 2) |
+| Combien par jour (smart_girl) | ~15 | ~22 |
+| Valeur de départ (réglage) | 2,7 | 2,0 |
+| r mesuré au 1er passage (60 j) | médiane 0,70, moyenne 0,99 | médiane 0,83, moyenne 1,42 |
+| % à 10 k aux 2 premiers passages (16-23/11) | 0-0,2 % | 2,0-2,7 % |
+| Passe par la file à juger ? | Oui (2 tests) | **Non** : servie comme gagnante dès la validation |
+| Passages avant verdict (médiane) | 2 | 2 (moyenne 2,5, jusqu'à 18) |
+
+### 2. Ce que BLEO sert pour les podz (16/11 → 2/12, 6 011 posts)
+
+| Catégorie | Posts | Part | r médian | % à 10 k |
+| --- | --- | --- | --- | --- |
+| Full test (file à juger) | 1 319 | 22 % | 0,59 | 0,3 % |
+| Avant verdict (déclinaisons surtout) | 2 157 | 36 % | 0,72-0,79 | 1,6-2,5 % |
+| Perdant connu au tirage | 410 | 7 % | 0,64-0,67 | 0,5-1 % |
+| Gagnant faible (r ≥ 2, jamais 10 k) | 1 079 | 18 % | 0,87 | 2,8 % |
+| Gagnant 10 k (récolte ou langue servie) | 1 068 | 18 % | 1,01-1,05 | 5,5-10,4 % |
+
+### 3. Le rythme des pods (au 5/12)
+
+| Pod | Contenus par jour | « Gagnants BLEO » (21 j) | Flotte des podz | Proposition du jour | Vrais r et % à 10 k (sem. du 23/11) |
+| --- | --- | --- | --- | --- | --- |
+| smart_girl | 37 | 22,1 % | 19,5 % | 0 (file pleine) | 0,72 · 4,3 % |
+| alpha_male | 37 → 32 | 23,9 % | 19,5 % | **+1** | 0,81 · 3,0 % |
+| weird_alpha | ~11 | 24,8 % | 19,5 % | **+2** | 0,71 · 0,5 % |
+| alpha_male_yellow | 18 → 9 (4/12) | 15,5 % | 19,5 % | 0 | 0,76 · 0,5 % |
+| beau_smart_girl | 18 → 9 (4/12) | 15,3 % | 19,5 % | 0 (file pleine) | 0,79 · 1,5 % |
+| RH | 11 | 13,5 % | 19,5 % | 0 | 0,73 · 3,7 % |
+| clean_study | 13 | 14,8 % | 19,5 % | 0 (file pleine) | 0,76 · 1,9 % |
+
+- Les règles : +2 au-dessus de 1,25 × la flotte, +1 au-dessus de la flotte, -1 seulement sous 0,5 × la flotte.
+- **Aucune règle ne regarde r ni le % à 10 k.**
+- **Passages de test en attente sur la flotte** (rapport BLEO) :
+
+  | Date | En attente |
+  | --- | --- |
+  | 10/11 | 532 |
+  | 20/11 | 1 685 |
+  | 26/11 | 2 838 |
+  | 1/12 | 4 860 |
+  | 5/12 | 5 002 |
+
+  On en place environ 250 par jour : **20 jours de retard**.
+
+### 4. La jauge des full tests (au 5/12)
+
+| Pod | Familles en boîte | Semaines de boîte | Part de full tests imposée |
+| --- | --- | --- | --- |
+| alpha_male | 307 | 4,1 | 30 % |
+| beau_smart_girl | 162 | 4,2 | 30 % |
+| alpha_male_yellow | 116 | 3,0 | 30 % |
+| smart_girl | 188 | 2,2 | 40 % |
+| RH | 39 | 1,5 | 40 % |
+| weird_alpha | 32 | 1,3 | 40 % |
+| clean_study | 34 | 1,1 | 40 % |
+
+- Le réglage `jauge.parts` vaut [0,3 ; 0,3 ; 0,4 ; 0,5]. La règle écrite disait 10 % au-dessus de 6 semaines : **on ne descend jamais sous 30 %.**
+
+### 5. Les déclinaisons : sur quelles familles ?
+
+| Label | Déclinaisons depuis le 16/11 | Sur une famille jamais à 10 k |
+| --- | --- | --- |
+| smart_girl | 379 | 39 % |
+| alpha_male | 356 | 53 % |
+| alpha_male_yellow | 202 | 47 % |
+| weird_alpha | 115 | 60 % |
+| clean_study | 107 | 82 % |
+| RH | 104 | 29 % |
+| beau_smart_girl | 75 | 76 % |
+
+| Déclinaison (créées du 2 au 27/11) | Contenus | r médian | % à 10 k |
+| --- | --- | --- | --- |
+| d'une famille à 10 k | 517 | 0,83 | 4,2 % |
+| d'une famille gagnante seulement à r ≥ 2 | 584 | 0,78 | 2,7 % |
+| *pour comparer : le gagnant 10 k lui-même, en langue neuve* | — | 1,26-1,39 | 20-27 % |
+
+**Une déclinaison vaut 5 fois moins que de resservir l'original gagnant dans une langue neuve.**
+
+### 6. Pourquoi les imports gagnants dorment
+
+**6a. Valeur au moment du tirage** (passages servis du 16/11 au 2/12, `valeur_tirage`)
+
+| Origine | Catégorie | Posts | Valeur médiane (quartiles) |
+| --- | --- | --- | --- |
+| Import | Gagnant 10 k, langue neuve | 1 483 | 3,18 (1,99 - 5,61) |
+| Pod | Gagnant 10 k, langue neuve | 892 | 2,84 (1,90 - 4,28) |
+| Pod | Gagnant faible | 1 105 | 1,97 (1,46 - 2,33) |
+| Pod | Pas encore jugé | 1 474 | 1,74 (1,50 - 2,00) |
+| Pod | Perdant (avant le facteur 0,35) | 1 092 | 1,57 (1,35 - 1,97) |
+| Import | Perdant | 167 | 1,00 (0,84 - 1,37) |
+
+Ceux qui sont tirés sont les meilleurs de leur catégorie. Le stock non tiré se lit dans `bleo_valeurs` (6b).
+
+**6b. Le stock de récolte des imports gagnants à 10 k, selon la fatigue de thème déjà prise** (`bleo_valeurs`, au 5/12)
+
+| Passages du même thème déjà servis dans la langue | Couples | Forme | Valeur | Facteur d'âge moyen |
+| --- | --- | --- | --- | --- |
+| 0 | 7 816 | 2,19 | 1,43 | 0,77 |
+| 1-2 | 2 982 | 2,27 | 1,11 | 0,74 |
+| 3-5 | 1 125 | 2,21 | 0,53 | 0,73 |
+| 6-10 | 519 | 2,33 | 0,18 | 0,74 |
+| 11+ | 798 | 2,15 | 0,01 | 0,71 |
+
+La forme (ce que le contenu vaut vraiment) reste à 2,2 partout. C'est la fatigue apportée par les autres contenus du thème, surtout les déclinaisons, et l'âge qui tuent sa valeur.
+
+**6c. Les garde-fous ne sont pas en cause.**
+- Vérification sur les 132 perdants de podz tirés dans smart_girl du 20 au 26/11.
+- Pour chaque tirage, il y avait 110 gagnants à 10 k du label jamais servis dans la langue du compte.
+- Après les règles « même contenu 60 j », « même thème 10 j » et « même couverture 10 j » sur ce compte, il en restait **94**.
+
+### 7. Pourquoi les full tests et les déclinaisons des podz ne marchent pas
+
+Contenus des 8 pods d'originaux créés du 19/10 au 26/11, mesurés sur leurs 2 premiers passages Sophia (hors rappels). « % à 10 k » : part des contenus dont un des 2 premiers passages atteint 10 000 vues. Les « historiques » sont les originaux d'avant BLEO, écrits avec une preuve.
+
+**7a. Les trois types côte à côte.**
+
+| Type | Contenus | r médian | % à 10 k |
+| --- | --- | --- | --- |
+| Historique (avant BLEO, avec preuve) | 159 | 1,28 | 20,1 % |
+| Déclinaison, 1re génération | 701 | 0,81 | 6,1 % |
+| Déclinaison, 2e génération | 376 | 0,79 | 5,9 % |
+| Full test | 890 | 0,67 | 3,6 % |
+
+- Ce n'est pas la langue : full tests en 0,67 · 3,9 % (anglais) et 0,67 · 3,1 % (français). Les historiques font 1,62 · 19,9 % et 1,05 · 24,7 %.
+- Ce n'est pas le pod : aucun pod ne dépasse 7 % à 10 k sur ses full tests, alors que les historiques de chaque pod font 17 à 29 %.
+
+| Pod | Full tests | Déclinaisons | Historiques |
+| --- | --- | --- | --- |
+| smart_girl | 0,61 · 4,1 % | 0,82 · 9,5 % | 1,73 · 16,7 % |
+| alpha_male | 0,65 · 5,1 % | 0,86 · 10 % | 2,16 · 22,7 % |
+| alpha_male_yellow | 0,72 · 4,7 % | 0,82 · 4,3 % | 2,25 · 29,3 % |
+| beau_smart_girl | 0,74 · 2,2 % | 0,68 · 0 % | 1,45 · 17,9 % |
+| rh | 0,54 · 5,5 % | 0,76 · 6,5 % | — |
+| weird_alpha | 0,62 · 0,9 % | 0,77 · 3,4 % | — |
+| clean_study | 0,80 · 7 % | 0,78 · 1,6 % | — |
+| page_blanche | 0,82 · 0 % | 1,58 · 3,9 % | — |
+
+- Ce n'est pas la forme : la longueur de l'accroche et le nombre de slides ne changent rien.
+
+**7b. La vraie cause : la preuve a disparu, et les sujets ont dérivé.**
+- Jusqu'au 1/11, la règle de chaque pod (`pods/<pod>/AGENT.md`) exigeait une preuve pour chaque schéma d'accroche : un post de la niche à 200 k vues de moins de 30 jours, ou r ≥ 2 chez nous. Elle a été retirée avec BLEO (« ni schema_id ni preuve »).
+- En plus, la règle du full test (`pods/ROUTINE.md` §4.4) impose une accroche jamais faite chez nous, et le guichet refuse `theme_gagnant`. Résultat : le pod n'a **plus le droit** de repartir de ce qui marche. Il invente, et plus il produit, plus il s'éloigne de la niche.
+- Classement des 1 079 accroches par Gemini en 6 familles de sujets :
+
+| Période | Contenus | Statut (paraître intelligent, attirant, respecté) | Astuce cachée (« secret », « weird trick ») | Pratique | Dév. perso abstrait | Culture et lifestyle |
+| --- | --- | --- | --- | --- | --- | --- |
+| Historiques | 225 | 44 % | 19 % | 10 % | 20 % | 7 % |
+| Full tests 26/10-8/11 | 263 | 24 % | 14 % | 29 % | 22 % | 10 % |
+| Full tests 9-15/11 | 158 | 16 % | 5 % | 25 % | 27 % | 27 % |
+| Full tests 16-26/11 | 433 | **9 %** | **2 %** | 21 % | 22 % | **44 %** |
+
+- Rendement des full tests par famille de sujets (toute la période) :
+
+| Sujet | Full tests | r médian | % à 10 k |
+| --- | --- | --- | --- |
+| Astuce cachée | 52 | 0,88 | 9,6 % |
+| Statut | 130 | 0,81 | 9,2 % |
+| Pratique | 207 | 0,62 | 3,9 % |
+| Culture et lifestyle | 258 | 0,63 | 1,6 % |
+| Dév. perso abstrait | 197 | 0,66 | 1,5 % |
+
+- Les sujets de la niche (statut, astuce cachée) rendent **6 fois plus** que la culture et le lifestyle. Ce sont justement eux qui ont disparu.
+- Par pod, la part « culture et lifestyle » des full tests avant et après le 9/11 : smart_girl 50 % → **93 %**, beau_smart_girl 32 % → **74 %**, alpha_male 8 % → 37 %.
+- Autres signes : les accroches « secret / weird / psychology / trick / hack » font 25 % des historiques et 6 % des full tests. Les accroches qui commencent par un chiffre (« 6 protector habits… ») font 32 % des historiques gagnants et 4 à 6 % des full tests.
+
+**Exemples.**
+- Full tests qui ont marché (presque tous du 29/10 au 9/11, encore dans la niche) : « les phrases latines à glisser dans une conversation » (101 k), « les phrases que les filles sûres d'elles ne disent jamais » (79,7 k), « les trucs sur lesquels tu DOIS MENTIR en entretien » (67 k), « weird psychology tricks… » (38 k), « How to become the calmest guy in any room ».
+- Full tests flops après le 16/11 (hors niche, sans gain social promis) : « scandinavian winter traditions », « how to keep a houseplant alive », « the most beautiful train journeys », « Wedding guest rules », « Rules for surviving a long flight », « How to travel cheap », « les mots désuets ».
+- Historiques (avec preuve) : « habits i stole from the most attractive women i know » (212 k), « Rare skills that will make you unforgettable » (130 k), « 6 protector habits every man should have » (105 k), « 6 fois où j'ai MENTI en entretien » (72 k).
+
+**7c. Le volume du jour use le pod.**
+
+| Contenus du pod ce jour-là | Full tests | Déclinaisons |
+| --- | --- | --- |
+| Moins de 10 | 0,78 · 3,7 % | 0,81 · 6,3 % |
+| 10 à 19 | 0,67 · 4,4 % | 0,80 · 6,6 % |
+| 20 à 34 | **0,49 · 0 %** | 0,74 · 3,8 % |
+
+- Au-delà de 20 contenus par jour, le full test ne fait plus rien. Les historiques, faits à moins de 10 par jour, faisaient 1,47 · 22 %.
+- Réponse à « si on lui demande beaucoup, il fait n'importe quoi ? » : **oui**, mesurablement.
+
+**7d. Les déclinaisons valent ce que vaut leur parent.** Déclinaisons créées du 26/10 au 26/11, selon le meilleur passage du parent :
+
+| Parent | Parent sous 10 k | Parent 10-50 k | Parent 50 k et plus |
+| --- | --- | --- | --- |
+| Import | 253 · r 0,71 · 4,0 % | 135 · 0,81 · 6,7 % | 37 · 0,95 · 10,8 % |
+| Original de pod | 458 · 0,83 · 5,2 % | 166 · 0,80 · 9,6 % | 28 · 0,81 · 7,1 % |
+
+- **66 % des déclinaisons viennent d'un parent sous 10 k** (un parent « gagnant » par r ≥ 2 seulement, ou par héritage).
+- Décliner un import à 50 k et plus double le rendement (10,8 % contre 4,0 %). On en fait très peu (37).
+
+**7e. Est-ce qu'on a encore besoin des podz ?** Oui, mais pas comme aujourd'hui.
+- La récolte s'use : un gagnant fait le tour des langues, puis il faut du neuf. Le stock de récolte tient environ 7 semaines (audit n°2).
+- Les podz savent faire du neuf qui marche : les historiques (20 %) font mieux que les imports testés (11,8 %). Il faut leur rendre ce qui marchait : une preuve, peu de volume, la niche.
+
+## Ce qui marche
+
+- **Resservir un gagnant à 10 k dans une langue neuve** : 20-27 % à 10 k (imports), 15-27 % (originaux).
+- **La file à juger pour les imports** : r 0,85, 11,8 % à 10 k.
+- **Les originaux avec preuve** (historiques) : r 1,28, 20 % à 10 k. **Les full tests sur les sujets de la niche** (statut, astuce cachée) : 9-10 % à 10 k.
+
+## Ce qui ne marche pas
+
+- **Les déclinaisons servies comme des gagnantes avant tout test** : 36 % des posts des podz, 1,6-2,5 % à 10 k.
+- **Les full tests imposés par quota** : 22 % des posts des podz, 0,3 % à 10 k.
+- **Le rythme relatif** : il monte des pods sous r 1.
+- **Les full tests sans preuve, hors niche** : 44 % de culture et lifestyle depuis le 16/11, 1,6 % à 10 k. Au-delà de 20 contenus par jour, 0 %.
+- **Les déclinaisons de parents faibles** : 2/3 des déclinaisons, 4-5 % à 10 k.
+
+## Alertes
+
+1. **Les valeurs de départ ne sont pas recalculées** (`bleo_classes` vide) : full test 2,7 au lieu de 0,99, import 2,0 au lieu de 2,79.
+2. **`bleo_rythme_resultats()` propose +2 par jour pour weird_alpha** aujourd'hui.
+3. **5 000 passages de test en attente.**
+4. **Le rapport de BLEO compte comme « récolte » des contenus jamais gagnants à 10 k**, ce qui cache le problème au pilotage.
+
+## Propositions simples
+
+Chaque proposition dit : ce qu'on change, pourquoi, ce qu'on attend, comment on le voit.
+
+1. **Recalculer les valeurs de départ, comme la règle le prévoit.** (moteur, réglage)
+   - Réglage : full test 1,0, déclinaison 1,4, import 2,8. Puis le calcul automatique du lundi, à remettre en marche.
+   - Pourquoi : aujourd'hui, un original pas testé pèse 6 fois plus qu'un import neuf, alors qu'il fait moins bien.
+   - Attendu : les tests d'imports et la récolte passent devant les nouveautés des podz.
+   - On le voit : la valeur médiane au tirage des « pas encore jugés » des podz passe sous 1,4.
+2. **Gagnant = 10 000 vues.** Plus de r ≥ 2 seul. (moteur, `verdict.r`)
+   - Pourquoi : un gagnant faible resservi fait 2,8 % à 10 k, et ses déclinaisons 2,7 %.
+   - Attendu : 1 079 posts en 2 semaines passent des gagnants faibles à la récolte. La boîte ne propose que des familles à 10 k.
+   - On le voit : la part de gagnants faibles dans les posts des podz tombe vers 0.
+3. **Une déclinaison passe par la file à juger, comme un full test.** Elle n'hérite plus du verdict de sa famille. (moteur)
+   - Pourquoi : aujourd'hui, elle est servie comme gagnante (poids 8) pendant 2 à 3 passages, sans contrôle de volume.
+   - Attendu : le volume des podz est limité par la capacité de test du label, et non plus par ce qu'ils produisent.
+   - On le voit : la catégorie « avant verdict » des podz hors file à juger tombe vers 0.
+4. **Ne pas faire payer à un gagnant la fatigue de ses déclinaisons, ni son âge.** (moteur)
+   - La fatigue de thème ne compte que les passages des gagnants à 10 k du thème. Pas de facteur d'âge pour un gagnant à 10 k.
+   - Pourquoi : un tiers du stock de récolte des imports est étouffé par les déclinaisons, et 45 à 82 % par l'âge.
+   - On le voit : la part de vraie récolte à 10 k dans les créneaux de valeur des labels anciens passe de 31 % à plus de 50 %.
+5. **Un perdant connu ne revient pas tant que la récolte a du stock** (facteur 0 au lieu de 0,35), et le verdict attend les r mûrs avant de resservir une nouveauté. (moteur)
+   - Attendu : 1 093 posts en 2 semaines rendus à la récolte.
+6. **Un rythme qui regarde les vraies vues.** (moteur, chef des podz)
+   - Aucune hausse si le pod est sous r 1 ou sous le % à 10 k des imports de son label.
+   - -50 % si c'est le cas 2 semaines de suite.
+   - Jamais plus de contenus que la file à juger ne peut tester en 3 jours.
+   - Pourquoi : aujourd'hui, weird_alpha reçoit +2 à r 0,63.
+   - On le voit : les passages de test en attente retombent sous 1 000.
+7. **Full tests : un petit quota fixe**, par exemple 3 par jour et par pod, au lieu de 30-40 % du rythme. (moteur, `jauge.parts`)
+   - Pourquoi : à 15 par jour, les accroches inventées font 0 à 0,2 % à 10 k.
+   - On le voit : le % à 10 k des full tests remonte vers 5 % (niveau du 26/10).
+8. **Corriger le rapport de BLEO** : séparer « récolte d'un gagnant à 10 k » de « gagnant hérité ou r ≥ 2 ». (moteur)
+
+**Pour les podz eux-mêmes (§7) :**
+
+9. **Remettre la preuve pour chaque full test.** (chef des podz, `pods/ROUTINE.md` §4.4, guichet)
+   - L'accroche doit venir d'un post de la niche à 200 k vues ou plus de moins de 30 jours, ou d'un gagnant à 10 k chez nous (import ou original). La preuve est jointe au dépôt.
+   - Autoriser les variantes d'un thème gagnant (lever le refus `theme_gagnant` pour un full test), en gardant le refus `accroche_existante`.
+   - Pourquoi : avec preuve, 20 % à 10 k ; sans, 3,6 %.
+   - On le voit : le % à 10 k des full tests remonte au-dessus de 10 %.
+10. **Rester dans la niche.** (chef des podz, `AGENT.md` de chaque pod)
+   - Chaque accroche promet un gain social : paraître intelligent, attirant, respecté, ou un secret que les autres ignorent. Plus de culture générale, de voyage, de déco ou de recettes sans ce gain.
+   - Pourquoi : statut et astuce cachée 9-10 % à 10 k ; culture et lifestyle 1,6 %.
+   - On le voit : la part « culture et lifestyle » des full tests repasse sous 10 %.
+11. **Ne décliner que des parents à 10 k, de préférence à 50 k.** (moteur, guichet)
+   - Pourquoi : 66 % des déclinaisons partent d'un parent sous 10 k, à 4-5 % ; un import à 50 k décliné fait 10,8 %.
+   - On le voit : la part de déclinaisons à parent sous 10 k tombe vers 0.
+12. **Au plus 10 contenus par jour et par pod** (full tests et déclinaisons ensemble). (chef des podz, `pods/rythme.json`)
+   - Pourquoi : au-delà de 20 par jour, les full tests font 0 % à 10 k.
+   - Avec la proposition 7 (3 full tests par jour), le reste en déclinaisons de vrais gagnants.
+
+**Ordre conseillé :**
+- d'abord 1, 2 et 6 (de simples réglages) ;
+- puis 3, 4 et 5 (le code du tirage) ;
+- enfin 7 et 8.
+- Côté podz, 9 à 12 en même temps que 1 : ce sont des règles d'écriture, sans code.
+
+**Gain attendu au total.** La catégorie « vraie récolte » des labels anciens passe d'environ 2 400 posts toutes les 2 semaines à environ 5 000. Les labels anciens remontent vers 10-12 % de posts à 10 k, contre 4,4 % aujourd'hui.
+
+## Suivi des pistes précédentes
+
+- **Audit n°2, sur le repli de BLEO** : corrigé. Ce n'est pas le repli. 62 % des « perdants resservis » sont un retard de verdict ; le reste vient de valeurs de départ trop hautes.
+- **P60** (priorité à la récolte) : précisée par les propositions 1, 3 et 4.
+- **P61** (couper le repli) : remplacée par la proposition 5.
+- **P62** (seuil r ≥ 2, valeurs de départ) : confirmée. Les valeurs ne sont pas recalculées (`bleo_classes` vide).
+- **P63** (moins de full tests) : chiffrée. Quota de la jauge à 30 % au minimum.
+- **Nouvelles pistes :** P64 à P68 dans `SUIVI.md`.

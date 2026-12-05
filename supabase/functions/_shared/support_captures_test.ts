@@ -158,6 +158,18 @@ Deno.test("support captures : Slack essaie chaque jeton, garde le premier qui li
   assertEquals(appels, ["get Bearer xoxb-b"]);
 });
 
+Deno.test("support captures : Slack limite le débit (429) → on attend et on réessaie une fois", async () => {
+  let n = 0;
+  const f = (() => {
+    n++;
+    if (n === 1) return Promise.resolve(new Response("", { status: 429, headers: { "retry-after": "0" } }));
+    return Promise.resolve(new Response(PNG, { status: 200, headers: { "content-type": "image/png" } }));
+  }) as typeof fetch;
+  const t = await telechargerSlack({ id: "F9", url: "https://files.slack.com/files-pri/T1-F9/download/a.png", taille: 100 }, [{ nom: "C", jeton: "xoxb-c" }], f);
+  assertEquals(t.octets?.length, PNG.length);
+  assertEquals(n, 2);
+});
+
 Deno.test("support captures : Slack sans files:read → raison précise (http_403 et missing_scope de files.info)", async () => {
   const f = ((url: string) => {
     if (url.includes("files.info")) {
@@ -254,4 +266,13 @@ Deno.test("support captures : la capture lue est sérialisable", () => {
     url: null, permalien: null, ligne: "[Screenshot: x]", marque: "[Screenshot: x]", etapes: [],
   };
   assertEquals(JSON.parse(JSON.stringify(c)).source, "email");
+});
+
+Deno.test("support captures : un long texte visible est raccourci, le résumé et l'erreur restent entiers", () => {
+  const l = { lisible: true, appli: "Mellow", ecran: "Onboarding", texte_visible: "x ".repeat(600), erreur: "We couldn't find an invitation", resume: "No invitation found for this email." };
+  const t = texteLecture(l);
+  assert(t.length <= 700);
+  assertStringIncludes(t, "Summary: No invitation found for this email.");
+  assertStringIncludes(t, 'Error shown: "We couldn\'t find an invitation".');
+  assert(t.endsWith('…".'));
 });

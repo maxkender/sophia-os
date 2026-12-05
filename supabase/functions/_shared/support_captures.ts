@@ -171,7 +171,7 @@ Reply with ONLY one JSON object, no markdown:
  "texte_visible": "the important visible text, word for word, in its original language (titles, labels, buttons, numbers, amounts, dates, statuses), at most 400 characters",
  "erreur": "the exact error, warning or refusal message shown, word for word, or null if there is none",
  "resume": "1 or 2 short sentences in English: what the image shows and what the poster is probably stuck on"}
-Rules: never invent text that is not visible. Mask personal identifiers: keep only the domain of an email address (j***@gmail.com), and hide phone numbers, IBANs, card and ID numbers (keep the last 2 characters). If the image is blank, black, cropped to nothing or too blurry to read, set "lisible" to false and say why in "resume".`;
+Rules: never invent text that is not visible. Mask personal identifiers: keep only the domain of an email address (j***@gmail.com), and hide phone numbers, IBANs, card and ID-document numbers (keep the last 2 characters). Keep TikTok handles, first names, amounts and technical IDs inside error messages as they are. If the image is blank, black, cropped to nothing or too blurry to read, set "lisible" to false and say why in "resume".`;
 
 function nettoyer(v: unknown, max: number): string | null {
   if (typeof v !== "string") return null;
@@ -206,16 +206,23 @@ export function lireReponseLecture(brut: string): LectureCapture | null {
   return libre ? { lisible: true, appli: null, ecran: null, texte_visible: null, erreur: null, resume: libre } : null;
 }
 
-/** La lecture en une phrase pour le bot (anglais, sans crochets : la ligne « [Screenshot: …] » doit rester entière). */
+/**
+ * La lecture en une phrase pour le bot (anglais, sans crochets : la ligne « [Screenshot: …] » doit rester entière).
+ * L'appli, l'erreur et le résumé d'abord ; le texte visible, le plus long, est raccourci s'il faut.
+ */
 export function texteLecture(l: LectureCapture): string {
+  const propre = (t: string) => t.replace(/\s+/g, " ").replace(/[[\]]/g, "").trim();
   const tete = [l.appli, l.ecran].filter(Boolean).join(", ");
-  const morceaux = [
-    tete ? `${tete}.` : null,
-    l.erreur ? `Error shown: "${l.erreur}".` : null,
-    l.texte_visible ? `Visible text: "${l.texte_visible}".` : null,
-    l.resume ? `Summary: ${l.resume}` : null,
-  ].filter(Boolean) as string[];
-  return morceaux.join(" ").replace(/\s+/g, " ").replace(/[[\]]/g, "").trim().slice(0, LIGNE_MAX);
+  const avant = propre([
+    tete ? `${tete}.` : "",
+    l.erreur ? `Error shown: "${l.erreur}".` : "",
+    l.resume ? `Summary: ${l.resume}` : "",
+  ].filter(Boolean).join(" ")).slice(0, LIGNE_MAX);
+  if (!l.texte_visible) return avant;
+  const place = LIGNE_MAX - avant.length - 20;
+  if (place < 40) return avant;
+  const visible = propre(l.texte_visible);
+  return `${avant} Visible text: "${visible.length > place ? `${visible.slice(0, place - 1)}…` : visible}".`.trim();
 }
 
 export function ligneCapture(c: { statut: "lu" | "illisible"; lecture: LectureCapture | null; permalien: string | null }): string {
@@ -400,7 +407,14 @@ export async function telechargerSlack(
   const refus: string[] = [];
   for (const { nom, jeton } of ordre) {
     try {
-      const r = await fetchFn(im.url, { headers: { authorization: `Bearer ${jeton}` } });
+      let r = await fetchFn(im.url, { headers: { authorization: `Bearer ${jeton}` } });
+      if (r.status === 429) {
+        // Limite de débit Slack : on attend ce qu'il demande (3 s au plus) et on réessaie une fois.
+        await r.body?.cancel().catch(() => {});
+        const attente = Number(r.headers.get("retry-after") ?? "1");
+        await new Promise((ok) => setTimeout(ok, Math.min(Number.isFinite(attente) && attente >= 0 ? attente : 1, 3) * 1000));
+        r = await fetchFn(im.url, { headers: { authorization: `Bearer ${jeton}` } });
+      }
       const type = (r.headers.get("content-type") ?? "").toLowerCase();
       if (!r.ok) {
         await r.body?.cancel().catch(() => {});

@@ -28,6 +28,15 @@
  *                          part ; { simuler: true, comme_live: true } : comme si le mode était live. Mode test : numéros autorisés seuls ; live : seulement si whatsapp_relances.live est vrai.
  *                          25/11 : modèles v2 (repli sur l'ancien tant que le v2 n'est pas APPROVED), dans la langue
  *                          du posteur (celle de ses emails) si le modèle y est APPROVED, sinon en anglais.
+ *        04/12 (Max) : la conversation WhatsApp directe Max ↔ OS (max.ts), réglage support_whatsapp_max éteint par défaut :
+ *        max_problemes     (cron toutes les 15 min, 0960) les vrais problèmes (audit, support niveau max), un message par
+ *                          problème avec un code court (P12), dédoublonnés ; { simuler: true } : la liste seulement.
+ *        max_vendredi      (cron vendredi, 10 h Paris) le résumé du kill (réglage support_whatsapp_max_vendredi) ;
+ *                          { simuler: true } : le texte seulement ; { forcer: true } : hors de 10 h.
+ *        max_analyse_repondre { code, texte } : la réponse d'une analyse (« grok ? » / « creuse ») dans le fil de Max.
+ *        soumettre_modele_max soumet à Meta le modèle os_new_issue (hors fenêtre de 24 h) ; ne change rien aux envois.
+ *        Webhook : une réponse de Max (son numéro seulement) qui cite un problème ou commence par son code est traitée
+ *        là (réponse au posteur, « règle: », analyse) ; tout autre message suit son chemin habituel.
  *
  * Les secrets ne sont jamais écrits dans la base ni dans les journaux.
  */
@@ -41,6 +50,8 @@ import {
   envoyerWhatsApp, graph, injoignablesWhatsApp, lireModeWhatsApp, modelesApprouves, modelesApprouvesLangues, secretsWhatsApp, wabaId,
 } from "../_shared/whatsapp_envoi.ts";
 import { relancesBloquees } from "../_shared/stop.ts";
+import { analyseRepondre, maxProblemes, maxVendredi, reponseMax } from "./max.ts";
+import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
 import { gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
@@ -76,6 +87,11 @@ Deno.serve(async (request) => {
       // 04/12 (relances v2) : soumet à Meta les 4 modèles des relances v2, sur l'OK de Max. Rien n'est envoyé à personne.
       case "soumettre_modeles_relances_v2": return json(await soumettreModelesV2(db, MODELES_RELANCES_V2));
       case "soumettre_traductions": return json(await soumettreTraductions(db, body));
+      // 04/12 (Max) : la conversation WhatsApp directe avec Max (max.ts), derrière ses réglages éteints par défaut.
+      case "max_problemes": return json(await maxProblemes(db, body.simuler === true));
+      case "max_vendredi": return json(await maxVendredi(db, { simuler: body.simuler === true, forcer: body.forcer === true }));
+      case "max_analyse_repondre": return json(await analyseRepondre(db, String(body.code ?? ""), String(body.texte ?? "")));
+      case "soumettre_modele_max": return json(await soumettreModelesV2(db, [MODELE_MAX_PROBLEME]));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));
       case "test_modeles": return json(await testModeles(db));
@@ -173,6 +189,15 @@ async function recevoir(db: Db, m: MessageRecu) {
     delete (med as { base64?: string }).base64;
   }
   const texte = [m.texte, transcription ? `[voice] ${transcription}` : null].filter(Boolean).join("\n").trim();
+
+  // 04/12 (Max) : une réponse de Max à un problème (réglage support_whatsapp_max allumé, son numéro seulement) est
+  // traitée à part ; tout le reste (autres numéros, messages sans problème cité ni code) suit le chemin habituel.
+  const max = await reponseMax(db, m, texte).catch((e) => ({ traite: false, resultat: undefined as string | undefined, erreur: messageErreur(e) }));
+  if (max.traite) {
+    await db.from("whatsapp_recus").update({ ...maj, resultat: max.resultat ?? "réponse de Max", traite_at: new Date().toISOString() }).eq("wamid", m.wamid);
+    return;
+  }
+  if ("erreur" in max) console.warn(`[whatsapp] réponse de Max : ${max.erreur}`);
 
   const mode = await lireModeWhatsApp(db);
   const autorise = numeroAutorise(mode, m.de);

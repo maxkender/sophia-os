@@ -26,6 +26,10 @@ Deno.test("type de message : accusés, média seul, réponse courte, question", 
   for (const t of ["ok", "Ok thanks xxx", "bye", "no, thank you bye", "merci", "Köszönöm", "teşekkürler", "👍", "nice thank you :)", "[reaction]", "Thank you."]) {
     assertEquals(typeMessage(t), "accuse", t);
   }
+  for (const t of ["Bonjour", "Hello.", "hi there", "Szép napot", "Dobrý den", "Merhaba"]) {
+    if (t !== "Szép napot") assertEquals(typeMessage(t), "salutation", t);
+  }
+  assertEquals(typeMessage("Hello, my warm-up shows 0"), "question");
   assertEquals(typeMessage("[image]"), "media_seul");
   assertEquals(typeMessage("", { media: true }), "media_seul");
   assertEquals(typeMessage("Nincsen"), "reponse_courte");
@@ -85,8 +89,12 @@ Deno.test("langue : mots outils et lettres", () => {
   assertEquals(detecterLangue("bulamazsınız çünkü geri iptal ettirmiştim"), "tr");
   assertEquals(detecterLangue("Kad kliknem na otvori mellow ovo mi izbaci"), "hr");
   assertEquals(detecterLangue("Is Mellow safe? I have not received the invitation"), "en");
-  // Trop court pour trancher (« is » existe en anglais et en néerlandais) : on garde la langue de la fiche.
-  assertEquals(detecterLangue("Is Mellow safe?"), null);
+  // Égalité (« is » existe en anglais et en néerlandais) : l'anglais.
+  assertEquals(detecterLangue("Is Mellow safe?"), "en");
+  assertEquals(detecterLangue("Čo tu mám dat"), "sk");
+  // Sans accents, tchèque ou polonais : la langue de sa fiche tranche.
+  assertEquals(detecterLangue("Dobry den nevim jak mam otevrit muj dashboard?", { prefere: "cs" }), "cs");
+  assertEquals(detecterLangue("Nincsen", { prefere: "it" }), "hu");
 });
 
 Deno.test("contrôles : mots interdits, annonce Mellow, renvoi Slack ↔ dashboard", () => {

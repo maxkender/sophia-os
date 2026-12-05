@@ -91,7 +91,21 @@ export function dejaDit(reponse: string, precedentes: readonly string[], seuil =
 // Type d'un message et rattachement à une conversation
 // ---------------------------------------------------------------------------------------------------------------
 
-export type TypeMessage = "vide" | "accuse" | "media_seul" | "reponse_courte" | "question";
+export type TypeMessage = "vide" | "accuse" | "salutation" | "media_seul" | "reponse_courte" | "question";
+
+/** Un bonjour seul (sans question) : on attend la question qui suit, on n'y répond pas. */
+const SALUTATION = new RegExp(
+  "^(" + [
+    "h(i|ello|ey|ola|allo|ej)+( there)?", "hiya", "good (morning|afternoon|evening|day)", "greetings", "yo",
+    "bonjour", "bonsoir", "salut", "coucou", "buenos d[ií]as", "buenas( tardes| noches)?", "ol[aá]", "oi", "bom dia", "boa (tarde|noite)",
+    "buongiorno", "buonasera", "salve", "guten (tag|morgen|abend)", "servus", "moin", "hoi", "goedemorgen", "goedemiddag",
+    "szia(sztok)?", "sziasztok", "hell[oó]", "j[óo] napot( kívánok| kivanok)?", "j[óo] reggelt", "cze[śs][ćc]", "dzie[ńn] dobry", "witam",
+    "merhaba", "selam", "iyi g[üu]nler", "g[üu]nayd[ıi]n", "bun[ăa] ziua", "bun[ăa]", "salutare", "dobr[ýy] den", "dobr[ée] r[áa]no", "ahoj", "čau", "cau",
+    "zdravo", "dobar dan", "pozdrav", "bok", "dober dan", "γεια( σας| σου)?", "καλημέρα", "здравствуйте", "привет", "добрый день", "добрий день", "вітаю",
+    "مرحبا", "السلام عليكم", "hej", "hallo", "god morgen", "labdien", "laba diena", "tere",
+  ].join("|") + ")(\\s+(team|everyone|all|guys|again|sir|madam|ladies|there|tout le monde|à tous|a todos|a tutti|everybody))?$",
+  "iu",
+);
 
 const ACCUSE = new RegExp(
   "^(" + [
@@ -127,6 +141,7 @@ export function typeMessage(texte: string | null | undefined, o: { media?: boole
   const n = t.toLowerCase().replace(/[!.,;:\s]+$/u, "").replace(/^[!.,;:\s]+/u, "").replace(/\s+/g, " ");
   if (n.length < 2 && !/\?/.test(t)) return "accuse";
   if (ACCUSE.test(n)) return "accuse";
+  if (SALUTATION.test(n)) return "salutation";
   const mots = n.split(" ").filter(Boolean);
   if (EMAIL.test(t) && mots.length <= 4) return "reponse_courte";
   if (mots.length <= 3 && !/\?/.test(t)) return "reponse_courte";
@@ -376,8 +391,8 @@ const MOTS_OUTILS: Record<string, string[]> = {
   hu: ["a", "az", "és", "nem", "hogy", "van", "én", "nekem", "meg", "még", "már", "de", "ez", "mi", "miért", "hogyan", "köszönöm", "szia", "igen", "kell", "nincs", "nincsen", "tudom", "fiók", "fiókom", "sajnos", "kérem", "lehet", "mert", "csak"],
   pl: ["nie", "jest", "i", "w", "na", "się", "że", "to", "mam", "jak", "dlaczego", "dzień", "dobry", "dziękuję", "mój", "moje", "konto", "ale", "czy", "już", "jeszcze", "proszę", "z", "do", "tak", "co", "mogę", "być", "można", "potwierdzić"],
   ro: ["și", "nu", "este", "eu", "am", "pe", "în", "cu", "la", "de", "ce", "cum", "de ce", "bună", "mulțumesc", "dar", "pot", "contul", "meu", "mea", "sunt", "că", "mai", "o", "un", "vă", "rog", "încă", "deja", "nici"],
-  cs: ["je", "a", "ne", "se", "na", "to", "že", "mám", "jak", "proč", "dobrý", "den", "děkuji", "můj", "moje", "ale", "jsem", "už", "ještě", "prosím", "v", "do", "nevím", "kde", "tam", "není", "co", "mi", "jsou", "nic"],
-  sk: ["je", "a", "nie", "sa", "na", "to", "že", "mám", "ako", "prečo", "dobrý", "deň", "ďakujem", "môj", "moje", "ale", "som", "už", "ešte", "prosím", "v", "do", "neviem", "kde", "tam", "nič", "čo", "mi", "sú", "účet"],
+  cs: ["je", "a", "ne", "se", "na", "to", "že", "mám", "jak", "proč", "dobrý", "den", "děkuji", "můj", "moje", "ale", "jsem", "už", "ještě", "prosím", "v", "do", "nevím", "kde", "tam", "není", "co", "mi", "jsou", "nic", "dobry", "nevim", "muj", "jsem", "neni", "proc", "dekuji", "jeste", "tohle", "tady", "porad", "stale", "ukazuje", "kliknu", "nedostanu", "nemuzu", "nemůžu", "otevrit", "otevřít", "jen", "jsme", "vám", "vam"],
+  sk: ["je", "a", "nie", "sa", "na", "to", "že", "mám", "ako", "prečo", "dobrý", "deň", "ďakujem", "môj", "moje", "ale", "som", "už", "ešte", "prosím", "v", "do", "neviem", "kde", "tam", "nič", "čo", "mi", "sú", "účet", "co", "dat", "dať", "chcem", "bohužiaľ", "bohuzial", "nebudem", "zrušiť", "zrusit", "veľmi", "velmi", "tu", "mam", "robiť", "robit", "tento", "toto"],
   tr: ["ve", "bir", "bu", "ben", "değil", "için", "ile", "ne", "nasıl", "neden", "merhaba", "teşekkürler", "ama", "var", "yok", "hesabım", "hesap", "mı", "mi", "çok", "da", "de", "olarak", "oldu", "olmadı", "istiyorum", "şey", "beni", "bana", "lütfen"],
   hr: ["je", "i", "ne", "se", "na", "to", "da", "imam", "kako", "zašto", "dobar", "dan", "hvala", "moj", "moja", "ali", "sam", "već", "još", "molim", "u", "za", "nije", "što", "šta", "gdje", "gde", "račun", "mi", "su", "kad", "kada", "ovo", "ovaj", "ova", "izbaci", "kliknem", "nalog", "trebam", "treba", "može", "mogu", "li", "ništa", "jer", "ili", "sve", "kod", "sajtu", "stranici"],
   sl: ["je", "in", "ne", "se", "na", "to", "da", "imam", "kako", "zakaj", "dober", "dan", "hvala", "moj", "moja", "ampak", "sem", "že", "še", "prosim", "v", "za", "ni", "kaj", "kje", "račun", "mi", "so", "lahko", "kdaj"],
@@ -390,14 +405,14 @@ const MOTS_OUTILS_SETS = Object.fromEntries(Object.entries(MOTS_OUTILS).map(([l,
 /** Les lettres propres à une langue (un indice fort). */
 const LETTRES: [string, RegExp][] = [
   ["hu", /[őű]/i], ["pl", /[łąęźżśćń]/i], ["ro", /[șțăî]/i], ["tr", /[ğışİ]/], ["cs", /[ěřů]/i], ["sk", /[ľĺŕô]/i], ["de", /ß/], ["pt", /[ãõ]/i], ["es", /[ñ¿¡]/i],
-  ["lv", /[āēīūģķļņ]/i], ["lt", /[ąčęėįšųūž]/i],
+  ["lv", /[āēīūģķļņ]/i], ["lt", /[ėįų]/i],
 ];
 
 /**
  * La langue d'un texte : écriture (grec, cyrillique, arabe…), puis lettres propres, puis mots outils. null si on ne peut pas
  * trancher (texte trop court, « Nincsen » seul compte pour le hongrois grâce aux mots outils).
  */
-export function detecterLangue(texte: string): string | null {
+export function detecterLangue(texte: string, o: { prefere?: string | null } = {}): string | null {
   const t = texte.replace(EMAIL, " ").replace(/https?:\/\/\S+/g, " ").replace(/@\w+/g, " ");
   if (/[Ͱ-Ͽ]/.test(t)) return "el";
   if (/[؀-ۿ]/.test(t)) return "ar";
@@ -421,7 +436,15 @@ export function detecterLangue(texte: string): string | null {
   const classement = Object.entries(scores).sort((a, b) => b[1] - a[1]);
   const [premier, second] = classement;
   if (!premier || premier[1] <= 0) return null;
-  if (second && premier[1] === second[1] && premier[1] < 2) return null;
+  // La langue connue de la personne (sa fiche) l'emporte quand le texte la rend plausible (« Dobry den nevim… » sans
+  // accents : tchèque ou polonais ? sa fiche dit tchèque).
+  const pref = String(o.prefere ?? "").toLowerCase().slice(0, 2);
+  if (pref && (scores[pref] ?? 0) > 0 && (scores[pref] ?? 0) >= premier[1] - 1.5) return pref;
+  if (second && premier[1] === second[1]) {
+    // Égalité : l'anglais d'abord (« Is Mellow safe? » : « is » existe aussi en néerlandais).
+    if (classement.filter((x) => x[1] === premier[1]).some((x) => x[0] === "en")) return "en";
+    if (premier[1] < 2) return null;
+  }
   return premier[0];
 }
 

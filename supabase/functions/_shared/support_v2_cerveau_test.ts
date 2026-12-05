@@ -12,7 +12,9 @@ import {
   type MessageConv,
   messageIncomplet,
   passationDejaEnvoyee,
+  promptReparation,
   promptV2,
+  reponseReparable,
   separerCaptures,
   textePassation,
   texteSecurite,
@@ -191,4 +193,39 @@ Deno.test("prompt : faits à valider seulement en évaluation, langue demandée"
   assert(p.includes("Fait validé."));
   assert(!p.includes("Fait en attente."));
   assert(promptV2({ ...e, faitsAValiderPermis: true }).includes("Fait en attente."));
+});
+
+Deno.test("avant le modèle : un bonjour seul attend la question ; une capture avec bonjour aussi", () => {
+  assertEquals(avantModele([m("posteur", "1", "Bonjour")]).suite, "rien");
+  assertEquals(avantModele([m("posteur", "1", "Hello", ["TikTok profile"])]).suite, "attendre");
+  assert(messageIncomplet("Dobrý den"));
+});
+
+Deno.test("finaliser : même question deux fois après une passation → rien de plus", () => {
+  const conv = [
+    m("posteur", "2026-12-05T09:00:00Z", "Mennyi a bónusz?"),
+    m("bot", "2026-12-05T09:01:00Z", textePassation("hu")),
+    m("posteur", "2026-12-05T11:00:00Z", "Szia, írtam hogy mennyi a bónusz?"),
+    m("bot", "2026-12-05T11:01:00Z", "Megnéztük."),
+    m("posteur", "2026-12-05T12:00:00Z", "Mennyi a bónusz??"),
+  ];
+  const r = finaliserV2(entree(conv, { langue: "hu" }), avantModele(conv), decision({ reponse: "", decision: "escalader", question_repetee: true }), { actionsPermises: true });
+  assert(r.escalade);
+  assertEquals(r.envoyer, false);
+});
+
+Deno.test("réparation : une réponse bloquée pour la forme se réécrit une fois ; pas un chiffre faux sur l'argent", () => {
+  const conv = [m("posteur", "2026-12-05T09:00:00Z", "Where is the invitation?")];
+  const longue = decision({ reponse: "One. Two. Three. Four. Five. Six." });
+  const r = finaliserV2(entree(conv), avantModele(conv), longue, { actionsPermises: true });
+  assert(r.escalade);
+  assert(reponseReparable(r, longue), r.raisons.join(" ; "));
+  const p = promptReparation({ langue: "en", reponse: longue.reponse, bloquants: r.controle?.bloquants ?? [], canal: "slack" });
+  assert(p.includes("Help du dashboard"));
+  // Une escalade voulue par le modèle ne se répare pas.
+  assert(!reponseReparable(finaliserV2(entree(conv), avantModele(conv), decision({ decision: "escalader" }), { actionsPermises: true }), decision({ decision: "escalader" })));
+  // Une donnée sensible : jamais de réécriture.
+  const carte = [m("posteur", "2026-12-05T09:00:00Z", "card 4539 1488 0343 6467")];
+  const rc = finaliserV2(entree(carte), avantModele(carte), decision({ reponse: "Your card 4539 1488 0343 6467 is fine." }), { actionsPermises: true });
+  assert(!reponseReparable(rc, decision({ reponse: "Your card 4539 1488 0343 6467 is fine." })));
 });

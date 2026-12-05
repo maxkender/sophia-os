@@ -351,3 +351,66 @@ export async function ficheDepuisTables(db: Db, poster: string, maintenant = new
     })),
   };
 }
+
+// ---------------------------------------------------------------------------------------------------------------
+// Candidat (Join) : sa candidature, en lecture seule (le système de tickets d'Adrien n'est pas touché)
+// ---------------------------------------------------------------------------------------------------------------
+
+export interface CandidatV2 {
+  pays: string | null;
+  zone: string | null;
+  decision: string | null;
+  decision_at: string | null;
+  cohorte: string | null;
+  email_donne: boolean;
+  candidature_at: string | null;
+  compte_cree: boolean;
+}
+
+const EMAIL_TEXTE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
+
+/** Les adresses email écrites dans des messages. */
+export function emailsDans(textes: readonly string[]): string[] {
+  return [...new Set(textes.flatMap((t) => [...String(t).matchAll(EMAIL_TEXTE)].map((m) => m[0].toLowerCase())))].slice(0, 5);
+}
+
+/** La candidature Join d'une personne inconnue (par son numéro WhatsApp ou une adresse qu'elle a écrite). Ne lève pas. */
+export async function ficheCandidat(db: Db, o: { e164?: string | null; emails?: readonly string[] }): Promise<CandidatV2 | null> {
+  try {
+    const colonnes = "pays, decision, decision_at, cohorte, email, cree_at, profile_id, test";
+    let ligne: Record<string, unknown> | null = null;
+    if (o.e164) {
+      const { data } = await db.from("join_candidatures").select(colonnes).eq("whatsapp_e164", o.e164).order("cree_at", { ascending: false }).limit(1);
+      ligne = ((data ?? []) as Record<string, unknown>[])[0] ?? null;
+    }
+    if (!ligne && o.emails?.length) {
+      const { data } = await db.from("join_candidatures").select(colonnes).in("email", [...o.emails]).order("cree_at", { ascending: false }).limit(1);
+      ligne = ((data ?? []) as Record<string, unknown>[])[0] ?? null;
+    }
+    if (!ligne || ligne.test === true) return null;
+    const pays = (ligne.pays as string | null) ?? null;
+    const { data: z } = pays
+      ? await db.from("zones_paie_pays").select("zone").eq("pays", pays).is("retire_at", null).limit(1)
+      : { data: [] };
+    return {
+      pays,
+      zone: (((z ?? []) as { zone: string }[])[0]?.zone) ?? null,
+      decision: (ligne.decision as string | null) ?? null,
+      decision_at: (ligne.decision_at as string | null) ?? null,
+      cohorte: (ligne.cohorte as string | null) ?? null,
+      email_donne: !!ligne.email,
+      candidature_at: (ligne.cree_at as string | null) ?? null,
+      compte_cree: !!ligne.profile_id,
+    };
+  } catch (e) {
+    console.warn(`[support v2] candidature : ${e instanceof Error ? e.message : e}`);
+    return null;
+  }
+}
+
+export function candidatTexte(c: CandidatV2): string {
+  return `FICHE : pas de compte posteur ; c'est un CANDIDAT (candidature Join du ${jour(c.candidature_at)}) : pays déclaré ${c.pays ?? "?"}, ` +
+    `${c.zone ? `zone de paie ${c.zone}` : "pays absent des zones de paie (aucun tarif : l'équipe confirme avant toute signature)"} ; décision ${c.decision ?? "en attente"}` +
+    `${c.decision_at ? ` le ${jour(c.decision_at)}` : ""} ; cohorte ${jour(c.cohorte)} ; email déjà donné : ${c.email_donne ? "oui (ne pas le redemander)" : "non"} ; ` +
+    `compte posteur créé : ${c.compte_cree ? "oui" : "non (contrat pas encore signé)"}.`;
+}

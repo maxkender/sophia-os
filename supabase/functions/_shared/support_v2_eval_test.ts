@@ -1,7 +1,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 import { appliquerControles, type CasEval, controlesAuto, lireNotes, lireQuand, messagesCas, scoreCas, toursCas } from "./support_v2_eval.ts";
 import { textePassation } from "./support_v2_cerveau.ts";
-import { etapeMellowV2, ficheV2Texte, jourEtLundiParis, langueFiche, reponsesDejaDonnees } from "./support_v2_fiche.ts";
+import { candidatTexte, emailsDans, etapeMellowV2, ficheV2Texte, jourEtLundiParis, langueFiche, reponsesDejaDonnees } from "./support_v2_fiche.ts";
 import { lireFait, lireMode } from "./support_v2.ts";
 
 // Un cas pseudonymisé au format de eval_support/cas.json.
@@ -103,4 +103,14 @@ Deno.test("réglage et faits : mode éteint par défaut, faits validés seulemen
   assertEquals(f?.statut, "valide");
   assertEquals(lireFait({ cle: "x", fait_en: "Refusé.", statut: "refuse" }), null);
   assertEquals(lireFait({ cle: "y", fait_en: "", statut: "valide" }), null);
+});
+
+Deno.test("candidat : adresses écrites, fiche de candidature (pays hors zone)", () => {
+  assertEquals(emailsDans(["my mail is Candidat.Exemple@Gmail.com", "again candidat.exemple@gmail.com"]), ["candidat.exemple@gmail.com"]);
+  assertEquals(emailsDans(["no address"]), []);
+  const t = candidatTexte({ pays: "EG", zone: null, decision: null, decision_at: null, cohorte: null, email_donne: true, candidature_at: "2026-12-01T10:00:00Z", compte_cree: false });
+  assert(t.includes("CANDIDAT"));
+  assert(t.includes("pays absent des zones de paie"));
+  assert(t.includes("ne pas le redemander"));
+  assert(candidatTexte({ pays: "HU", zone: "B", decision: "accepte", decision_at: "2026-12-02T10:00:00Z", cohorte: "2026-12-07", email_donne: false, candidature_at: null, compte_cree: true }).includes("zone de paie B"));
 });

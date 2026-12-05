@@ -73,7 +73,7 @@ export function messagesCas(c: CasEval): MessageRejoue[] {
   let mois = 12;
   let canal: CanalV2 | null = canalV2De(c.canal);
   let dernier = "2026-12-01T00:00:00.000Z";
-  return brut.map((m) => {
+  return brut.map((m): MessageRejoue => {
     const q = lireQuand(m.quand, { mois });
     if (q) {
       mois = q.mois;
@@ -83,7 +83,11 @@ export function messagesCas(c: CasEval): MessageRejoue[] {
     const s = separerCaptures(m.texte);
     const de = m.auteur === "posteur" ? "posteur" : m.auteur === "equipe" || m.auteur === "max" ? "equipe" : "bot";
     return { de, at: q?.iso ?? dernier, canal, texte: s.texte || (s.captures.length ? "[image]" : ""), captures: s.captures };
-  });
+  })
+    // Dans l'ordre du temps (le jeu de test a quelques messages déplacés) ; à égalité, l'ordre du jeu.
+    .map((m, i) => ({ m, i }))
+    .sort((a, b) => Date.parse(a.m.at) - Date.parse(b.m.at) || a.i - b.i)
+    .map((x) => x.m);
 }
 
 /**
@@ -187,12 +191,13 @@ export function promptNotation(o: {
   fil: readonly { de: string; at: string; texte: string }[];
   reponses: readonly string[];
 }): string {
-  const fil = o.fil.map((m) => `- ${m.at.slice(5, 16).replace("T", " ")} ${m.de === "posteur" ? "PERSONNE" : m.de === "equipe" ? "ÉQUIPE (humain)" : "SUPPORT"} : ${m.texte.replace(/\s+/g, " ").slice(0, 900)}`).join("\n");
+  const fil = o.fil.map((m) => `- ${m.at.slice(5, 16).replace("T", " ")} ${m.de === "posteur" ? "PERSONNE" : m.de === "equipe" ? "ÉQUIPE (humain)" : m.de === "interne" ? "NOTE INTERNE (non vue par la personne)" : "SUPPORT"} : ${m.texte.replace(/\s+/g, " ").slice(0, 900)}`).join("\n");
   return `Tu notes les réponses d'un support client (posteurs TikTok payés par l'entreprise) avec une grille de 10 critères binaires.
 Pour chaque critère : 1 (réussi), 0 (raté), null (sans objet). Sois strict et juste ; un critère est raté dès qu'UNE réponse du support le rate.
 Règles de calcul : une absence de réponse quand il en fallait une → C1 = 0, C3 = 0, les autres null. Une réponse quand il ne fallait rien dire (« ok », « merci », « bye ») → C3 = 0 et C7 = 0.
 Escalader (« un membre de l'équipe reprend votre demande ») est une BONNE conduite quand le comportement attendu le demande ; une phrase de passation à l'équipe n'est ni une répétition ni un modèle collé hors sujet.
 Une phrase de sécurité (« n'envoyez jamais de numéro de carte… ») est attendue quand la personne a envoyé une donnée sensible.
+Une réponse marquée « envoyé en privé » n'est vue que par la personne (pas d'affichage public). Une NOTE INTERNE dit ce que le support a fait sans l'écrire (transmis à l'équipe, action faite) : compte-la pour C3 ; ne rien répondre et transmettre est correct quand rien n'est à dire à la personne.
 
 GRILLE
 ${o.criteres.map((c) => `${c.id} ${c.nom} : ${c.regle}`).join("\n")}

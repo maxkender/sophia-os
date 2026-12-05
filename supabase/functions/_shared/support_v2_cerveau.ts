@@ -189,10 +189,10 @@ export function passationDejaEnvoyee(conversation: readonly MessageConv[]): bool
 export const PROCEDURES_V2 = `PROCÉDURES (comment ça marche ; aucun chiffre ici : les chiffres viennent des FAITS VALIDÉS ou de SA FICHE)
 - Le posteur publie sur SON compte TikTok les diaporamas que son dashboard lui prépare, avec le son indiqué, puis colle le lien TikTok du post dans « Mark as published ». Un post manqué n'est pas rattrapable ; un son indisponible : il peut poster avec un autre son tendance ou sans ; un lien oublié se colle après coup.
 - Warm-up : sur le dashboard, bouton « Start warmup », puis suivre sur TikTok le nombre de comptes indiqué par son dashboard. Nous relevons ses abonnements sur TikTok ; si le relevé dit 0 alors qu'il a suivi des comptes, un recomptage est possible (action).
-- Connexion au dashboard impossible / mot de passe oublié : nous lui envoyons par email son identifiant et un lien personnel pour choisir son mot de passe (action lien_mot_de_passe). Jamais de mot de passe dans un message.
+- Il ne peut pas se CONNECTER au dashboard (mot de passe refusé ou oublié, il ne sait pas comment se connecter) : nous lui envoyons par email son identifiant et un lien personnel pour choisir son mot de passe (action lien_mot_de_passe). Jamais de mot de passe dans un message. Un dashboard qui s'affiche mal ou a changé n'est pas un problème de mot de passe (voir règle 14).
 - Mellow (posteur payé par Mellow) : 1) ouvrir l'email d'invitation de Mellow et créer son compte avec l'adresse DÉJÀ remplie, sans la changer ; 2) confirmer son email (code reçu par email) ; 3) onglet Tasks, « Complete Sign Up » : date de naissance, nationalité, téléphone + code SMS, pays de résidence fiscale + numéro fiscal (le plus souvent son numéro d'identité national), adresse ; 4) vérification d'identité SEULEMENT si sa fiche ou Mellow la demande ; 5) onglet Finances : ajouter une carte de débit Visa ou Mastercard ; c'est tout. Il ne doit jamais s'inscrire seul sur my.mellow.io sans le lien de l'invitation.
 - Ce que NOUS réglons pour Mellow : invitation pas reçue ou perdue (renvoi), adresse refusée par Mellow ou à changer (par exemple Hotmail / Outlook refusée → nouvelle invitation à une autre adresse), compte Mellow existant à relier, synchronisation de son statut. Ce que le SUPPORT MELLOW règle (chat dans l'appli Mellow ou support@mellow.io) : leurs écrans, la vérification d'identité, la carte refusée par Mellow, le code SMS, un retrait.
-- Le numéro fiscal (NIF, adóazonosító, PESEL, CNP…) : c'est celui de son pays de résidence fiscale ; s'il n'est pas sûr, le support Mellow tranche. On ne lui demande jamais de nous l'envoyer.
+- Le numéro fiscal demandé par Mellow : celui de son pays de résidence fiscale, même s'il ne paie pas d'impôt. France : le numéro fiscal à 13 chiffres (sur l'avis d'impôt et dans l'espace impots.gouv.fr), qu'on a dès qu'on a déclaré ses revenus une fois ; Slovaquie et Tchéquie : le champ « RC » = rodné číslo (sur la carte d'identité) ; Hongrie : adóazonosító jel (adókártya) ; Pologne : PESEL ; Roumanie : CNP ; Italie : codice fiscale ; Espagne : NIF / NIE ; Portugal : NIF ; Brésil : CPF ; Turquie : T.C. Kimlik No ; Croatie : OIB. S'il n'en a pas ou doute du format, le chat du support Mellow tranche. On ne lui demande jamais de nous l'envoyer.
 - Client d'une de nos applis (Sophia, Atala, Artura…) qui parle d'abonnement, de prélèvement ou de remboursement : les abonnements sont facturés par Apple ou Google, pas par nous. iPhone : Réglages → son nom → Abonnements pour annuler ; remboursement sur reportaproblem.apple.com. Android : appli Google Play → profil → Paiements et abonnements → Abonnements pour annuler ; remboursement depuis Google Play (historique des achats → demander un remboursement). Appareil inconnu : donne les deux, en deux phrases.
 - Candidat (pas encore posteur : contrat à signer, tarif avant de signer, candidature) : c'est la personne qui s'occupe des candidatures qui répond ; on lui transmet sa question avec ce qu'il a déjà donné (email, pays), sans le lui redemander.`;
 
@@ -233,12 +233,14 @@ COMMENT RÉPONDRE
 4. FAITS : un fait général (frais, pourcentages, bonus, jour ou date de paie, tarifs, pays acceptés ou fermés, délais, montants) ne peut venir QUE des FAITS VALIDÉS ci-dessous ou de SA FICHE. S'il te faut un fait qui n'y est pas : decision = "escalader". N'invente jamais, ne dis jamais « normalement » ou « en général ». Cite dans faits_utilises les ids des faits utilisés.
 5. NE RÉPÈTE JAMAIS une réponse déjà donnée (liste NOS RÉPONSES DÉJÀ DONNÉES). Si tu n'as rien de NOUVEAU et d'utile à dire : decision = "escalader".
 6. AGIR : si une action de la liste règle son problème, choisis-la (action.type et action.params) ; ta réponse dit alors ce qui a été FAIT, au passé (« I've just sent a new invitation to x@gmail.com »), jamais « we'll check ». Jamais d'action ni de promesse sur un montant, un paiement, un remboursement ou la suppression d'un compte : decision = "escalader".
-7. ESCALADER (decision = "escalader") si : il demande une vraie personne ; il dit qu'il ne parle qu'à des robots ; il pose la même question pour la 2e fois ; menace (plainte, avocat, rétrofacturation, police) ou un POSTEUR qui exige un remboursement ; il a envoyé une donnée sensible (numéro de carte, IBAN, pièce d'identité : ne la recopie JAMAIS) ; paiement manquant ou montant contesté ; tu n'es pas sûr (confiance < 0.6). Dans ce cas, "reponse" = au plus une phrase VRAIMENT utile et sûre (sinon ""), le code ajoute lui-même qu'un membre de l'équipe reprend sa demande.
+7. ESCALADER (decision = "escalader") si : il demande une vraie personne ; il dit qu'il ne parle qu'à des robots ; il pose la même question pour la 2e fois ; menace (plainte, avocat, rétrofacturation, police) ou un POSTEUR qui exige un remboursement ; il a envoyé une donnée sensible (numéro de carte, IBAN, pièce d'identité : ne la recopie JAMAIS) ; paiement manquant ou montant contesté ; tu n'es pas sûr (confiance < 0.6). Dans ce cas, "reponse" = 1 ou 2 phrases utiles et sûres qui montrent que tu as compris SA demande (ce que sa fiche dit déjà de sa situation, ce qu'il peut faire en attendant), sans promesse, sans chiffre absent des sources, sans répéter une réponse déjà donnée ("" si tu n'as rien de sûr) ; le code ajoute lui-même qu'un membre de l'équipe reprend sa demande.
 8. N'écris JAMAIS : bot, robot, IA, AI, automatique, automated, humain, human, assistant, ChatGPT. Tu parles au nom de l'équipe (« we »).
 9. ${e.canal === "slack" && e.public ? "Salon Slack public : une question PERSONNELLE (sa paie, un montant, son compte, son adresse email, son statut Mellow) → prive = true (la réponse lui part en privé, rien dans le salon) ; une question générale → prive = false (réponse dans le fil). Ne le renvoie jamais vers la page Help du dashboard." : "Ne le renvoie jamais vers Slack (ni salon, ni #posting-help) : la demande se règle ici."}
-10. NON-POSTEUR : client d'une de nos applis qui parle d'abonnement, de prélèvement ou de remboursement → interlocuteur = "client_app", categorie = "client_app", decision = "escalader" (l'équipe vérifie aussi de son côté), reponse = en 2 phrases, où demander le remboursement (App Store ou Google Play selon son appareil, voir PROCÉDURES) ; ne lui demande PAS d'email d'inscription ; si nous lui avons déjà donné ces liens, ne les redonne pas (reponse = ""). Candidat (contrat à signer, tarif avant de signer, candidature) → interlocuteur = "candidat_join", categorie = "join", decision = "escalader", escalade_vers = "adrien", reponse = on transmet sa question à la personne qui s'occupe des candidatures ; ne lui redemande JAMAIS un email qu'il a déjà donné.
+10. NON-POSTEUR : client d'une de nos applis qui parle d'abonnement, de prélèvement ou de remboursement → interlocuteur = "client_app", categorie = "client_app", decision = "escalader" (l'équipe vérifie aussi de son côté), reponse = en 2 phrases, où demander le remboursement (App Store ou Google Play selon son appareil, voir PROCÉDURES) ; ne lui demande PAS d'email d'inscription ; si nous lui avons déjà donné ces liens, ne les redonne pas (reponse = ""). Candidat (contrat à signer, tarif avant de signer, candidature) → interlocuteur = "candidat_join", categorie = "join", decision = "escalader", escalade_vers = "adrien", reponse = 1 ou 2 phrases sur ce qui est sûr (sa candidature d'après la fiche : le pays déclaré, le tarif de sa zone d'après les FAITS ; un pays hors zone : l'équipe confirme le tarif avant qu'il signe ; rien n'est garanti) puis que ses questions sont transmises à la personne qui s'occupe des candidatures ; ne lui redemande JAMAIS un email qu'il a déjà donné.
 11. Personne introuvable (ni client ni candidat) : demande-lui UNE seule fois l'adresse email utilisée pour s'inscrire ; s'il l'a déjà donnée dans la conversation, ne la redemande pas : decision = "escalader".
-12. Un accusé (« ok », « merci », « bye ») ou une capture seule sans question : decision = "attendre", reponse = "".
+12. Un accusé (« ok », « merci », « bye »), un bonjour seul ou une capture seule sans question : decision = "attendre", reponse = "".
+13. Il veut ARRÊTER de travailler avec nous : categorie = "arret", decision = "escalader", reponse = sa demande d'arrêt est bien notée et l'équipe s'en occupe (ne dis jamais que c'est déjà fait, n'essaie pas de le retenir) ; s'il bloquait sur une étape (un écran Mellow…), dis-lui en une phrase ce que c'était.
+14. Un problème TECHNIQUE chez nous (dashboard qui a changé ou ne s'affiche plus après une mise à jour, bouton « Start » absent, page vide, erreur inconnue) : dis en une phrase ce que tu as compris et decision = "escalader" ; n'envoie pas de lien de mot de passe s'il ne dit pas qu'il ne peut pas se connecter.
 
 ${PROCEDURES_V2}
 
@@ -311,6 +313,27 @@ export function lireDecisionV2(brut: string, actions: readonly ActionDispo[] = [
 }
 
 // ---------------------------------------------------------------------------------------------------------------
+// Réparer une réponse bloquée pour une raison de forme (une seule fois)
+// ---------------------------------------------------------------------------------------------------------------
+
+/** Les blocages qu'une réécriture peut corriger (pas une répétition ni une réponse vide : là, on passe la main). */
+const REPARABLE = /^(trop longue|mots interdits|annonce Mellow|renvoi vers|donnée sensible recopiée|numéro personnel recopié|chiffres non validés)/;
+
+export function reponseReparable(r: ResultatV2, d: DecisionModeleV2 | null): boolean {
+  if (!d || d.decision !== "repondre" || !r.escalade || !r.controle || r.controle.ok) return false;
+  if (!r.raisons.every((x) => x.startsWith("contrôle :"))) return false;
+  return r.controle.bloquants.every((b) => REPARABLE.test(b));
+}
+
+export function promptReparation(o: { langue: string; reponse: string; bloquants: readonly string[]; canal: CanalV2 }): string {
+  return `Voici une réponse de l'équipe support à un posteur, dans la langue « ${o.langue} ». Elle a été bloquée pour : ${o.bloquants.join(" ; ")}.
+Réécris-la en corrigeant UNIQUEMENT ces problèmes : retire les chiffres non validés (ou la phrase qui les porte), n'emploie aucun de ces mots ni leurs traductions : bot, robot, IA, AI, automatique, automatisch, automated, automatic, humain, human, assistant ; 4 phrases au plus ; ne recopie aucun numéro de carte, IBAN ou numéro personnel ; ${o.canal === "slack" ? "ne le renvoie pas vers la page Help du dashboard" : "ne le renvoie pas vers Slack"} ; pas de bloc d'annonce sur le changement de prestataire de paiement.
+Garde la langue, le sens et tout ce qui est sûr. Réponds UNIQUEMENT par le texte réécrit.
+
+Réponse : « ${o.reponse.replace(/\s+/g, " ").slice(0, 1500)} »`;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
 // Avant le modèle : ce que le code décide seul
 // ---------------------------------------------------------------------------------------------------------------
 
@@ -348,10 +371,11 @@ export function avantModele(conversation: readonly MessageConv[]): AvantModele {
   if (!attente.length) return { suite: "rien", declencheurs, sensibles };
   const types = attente.map((m) => typeMessage(m.texte, { media: (m.captures ?? []).length > 0 }));
   if (declencheurs.length) return { suite: "modele", declencheurs, sensibles };
-  if (types.every((t) => t === "accuse" || t === "vide")) return { suite: "rien", declencheurs, sensibles };
+  // Un accusé ou un bonjour seul : pas de réponse (un bonjour attend la question qui suit).
+  if (!captures.length && types.every((t) => t === "accuse" || t === "vide" || t === "salutation")) return { suite: "rien", declencheurs, sensibles };
   // Une capture seule (ou des captures et des accusés) : on attend la question qui suit, sauf si la capture montre déjà
   // quelque chose à traiter et qu'aucune question n'est attendue d'ailleurs (le balayage la reprend après quelques minutes).
-  if (types.every((t) => t === "media_seul" || t === "accuse" || t === "vide")) return { suite: "attendre", declencheurs, sensibles };
+  if (types.every((t) => t === "media_seul" || t === "accuse" || t === "vide" || t === "salutation")) return { suite: "attendre", declencheurs, sensibles };
   return { suite: "modele", declencheurs, sensibles };
 }
 
@@ -445,10 +469,14 @@ export function finaliserV2(
   }
   // Escalade : une phrase utile (si elle passe les contrôles et ne répète rien), la sécurité si besoin, puis la passation.
   const utile = brute && controle?.ok && !dejaDit(brute, e.precedentes).repete ? brute : null;
+  // La même question encore, après une passation (même si l'équipe a écrit depuis) : rien de nouveau à dire, la demande
+  // reste chez l'équipe, on ne renvoie pas la passation.
+  const repete = avant.declencheurs.includes("question_repetee") || d?.question_repetee === true;
+  const passationVue = e.conversation.some((m) => m.de === "bot" && Object.values(TEXTES_PASSATION).some((p) => m.texte.includes(p)));
   const morceaux = [
     avant.sensibles.length ? texteSecurite(langue) : null,
-    utile && !avant.declencheurs.includes("question_repetee") ? utile : null,
-    passationDejaEnvoyee(e.conversation) ? null : textePassation(langue),
+    utile && !repete ? utile : null,
+    passationDejaEnvoyee(e.conversation) || (repete && passationVue) ? null : textePassation(langue),
   ].filter(Boolean) as string[];
   const texte = morceaux.join(" ").trim();
   return {
@@ -583,7 +611,7 @@ Réponds UNIQUEMENT par le texte de la réponse.`;
 export function messageIncomplet(texte: string): boolean {
   const s = separerCaptures(texte);
   const type = typeMessage(s.texte, { media: s.captures.length > 0 });
-  if (type === "media_seul") return true;
+  if (type === "media_seul" || type === "salutation") return true;
   if (type !== "question") return false;
   return !/[?？¿؟]/.test(s.texte) && !s.captures.length;
 }

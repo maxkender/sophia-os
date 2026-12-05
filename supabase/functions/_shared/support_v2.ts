@@ -50,13 +50,15 @@ import {
   messagesEnAttente,
   PROCEDURES_V2,
   promptApresAction,
+  promptReparation,
   promptV2,
+  reponseReparable,
   type ResultatV2,
   separerCaptures,
   textePassation,
   texteFait,
 } from "./support_v2_cerveau.ts";
-import { type FicheV2, fichePosteurSupport, ficheV2Texte, langueFiche, reponsesDejaDonnees } from "./support_v2_fiche.ts";
+import { candidatTexte, emailsDans, type FicheV2, ficheCandidat, fichePosteurSupport, ficheV2Texte, langueFiche, reponsesDejaDonnees } from "./support_v2_fiche.ts";
 
 // deno-lint-ignore no-explicit-any
 type Db = any;
@@ -365,6 +367,8 @@ export interface OptionsPenser {
   maintenant?: Date;
   /** Une capture seule à qui personne n'a ajouté de question (l'attente est passée) : on y répond. */
   repondreCaptureSeule?: boolean;
+  /** WhatsApp : le numéro (pour retrouver la candidature d'une personne sans compte). */
+  e164?: string | null;
 }
 
 export interface PenseeV2 {
@@ -381,7 +385,8 @@ export interface PenseeV2 {
 export function langueConversation(conversation: readonly ElementConv[], fiche: FicheV2 | null): string {
   const lui = conversation.filter((m) => m.de === "posteur").map((m) => m.texte).filter((t) => !/^\[[a-z_]+\]$/i.test(t.trim()));
   const recents = lui.slice(-4).join("\n");
-  return detecterLangue(recents) ?? detecterLangue(lui.join("\n")) ?? langueFiche(fiche) ?? "en";
+  const prefere = langueFiche(fiche);
+  return detecterLangue(recents, { prefere }) ?? detecterLangue(lui.join("\n"), { prefere }) ?? prefere ?? "en";
 }
 
 export async function penserV2(db: Db, o: OptionsPenser): Promise<PenseeV2> {
@@ -404,13 +409,18 @@ export async function penserV2(db: Db, o: OptionsPenser): Promise<PenseeV2> {
   const exclus = o.exclureExemples ?? [];
   const proches = exemplesProches(attente || lui, exemples.filter((x) => !exclus.some((t) => similarite(x.question, t) >= 0.5)), { plateforme: fiche?.profil?.canal_paie ?? null, n: 4 });
   const precedentes = [...new Set([...reponsesDejaDonnees(fiche), ...conversation.filter((m) => m.de !== "posteur").map((m) => m.texte)])].filter(Boolean);
+  // Pas de compte : peut-être un candidat (Join) ; sa candidature est lue, rien n'est écrit.
+  const candidat = fiche ? null : await ficheCandidat(db, { e164: o.e164 ?? null, emails: emailsDans(o.conversation.filter((m) => m.de === "posteur").map((m) => m.texte)) });
+  const interlocuteur = candidat && !/abonnement|subscription|refund|rembours|iade|abonelik|prelev|charged/i.test(lui) ? "candidat_join" : interlocuteurProbable(lui, { connu: !!fiche });
   const entree: EntreeV2 = {
     canal: o.canal,
     public: !!o.public,
     langue: langueConversation(conversation, fiche),
     connu: !!fiche,
-    interlocuteur: interlocuteurProbable(lui, { connu: !!fiche }),
-    fiche: fiche ? ficheV2Texte(fiche, { maintenant: o.maintenant }) : "FICHE DU POSTEUR : introuvable dans l'OS (pas de compte relié à ce canal).",
+    interlocuteur,
+    fiche: fiche ? ficheV2Texte(fiche, { maintenant: o.maintenant })
+      : candidat ? candidatTexte(candidat)
+      : "FICHE DU POSTEUR : introuvable dans l'OS (pas de compte relié à ce canal).",
     conversation,
     faits,
     faitsAValiderPermis: !!o.faitsAValider,
@@ -439,7 +449,21 @@ export async function penserV2(db: Db, o: OptionsPenser): Promise<PenseeV2> {
     }
     if (!decision && !erreur) erreur = "réponse du modèle illisible";
   }
-  const resultat = finaliserV2(entree, avant, decision, { actionsPermises: o.actionsPermises, annonces: ANNONCES_MELLOW });
+  let resultat = finaliserV2(entree, avant, decision, { actionsPermises: o.actionsPermises, annonces: ANNONCES_MELLOW });
+  // Bloquée pour une raison de forme (mot interdit, trop longue, chiffre non validé…) : une réécriture, contrôlée à nouveau.
+  if (decision && reponseReparable(resultat, decision)) {
+    try {
+      const texte = (await generer(promptReparation({ langue: resultat.langue, reponse: decision.reponse, bloquants: resultat.controle?.bloquants ?? [], canal: o.canal }))).trim().replace(/^[«"]\s*|\s*[»"]$/g, "");
+      const corrigee = { ...decision, reponse: texte };
+      const r2 = finaliserV2(entree, avant, corrigee, { actionsPermises: o.actionsPermises, annonces: ANNONCES_MELLOW });
+      if (!r2.escalade) {
+        resultat = { ...r2, raisons: [`réécrite : ${(resultat.controle?.bloquants ?? []).join(" ; ")}`] };
+        decision = corrigee;
+      }
+    } catch (e) {
+      console.warn(`[support v2] réécriture : ${e instanceof Error ? e.message : e}`);
+    }
+  }
   return { entree, avant, decision, resultat, brut, erreur, duree_ms: Date.now() - t0 };
 }
 
@@ -631,7 +655,7 @@ export async function simulerV2(db: Db, m: MessageV2, deps: DepsV2 = {}): Promis
     const conv = await lireConversation(db, m);
     // La conversation finit sur le message courant (la réponse de l'ancien bot n'en fait pas partie).
     const pensee = await penserV2(db, {
-      canal: m.canal, public: m.slack?.public ?? false, poster: m.poster, conversation: conv.conversation,
+      canal: m.canal, public: m.slack?.public ?? false, poster: m.poster, conversation: conv.conversation, e164: m.e164 ?? null,
       actions: deps.actions, actionsPermises: true, jusqua: m.at, generer: deps.generer, repondreCaptureSeule: true,
     });
     const { resultat, issue } = await agirV2(pensee, { poster: m.poster, demande: conv.demande ?? m.demande ?? null, executer: deps.executer, simulation: true, generer: deps.generer });
@@ -727,7 +751,7 @@ export async function repondreV2(db: Db, m: MessageV2, deps: DepsOn = {}): Promi
     // conversation en cours, ou il est noté « vu ».
     const seul = separerCaptures(m.texte);
     const type = typeMessage(seul.texte, { media: seul.captures.length > 0 });
-    if (type === "accuse" || type === "vide") {
+    if (type === "accuse" || type === "vide" || type === "salutation") {
       if (avantConv.demande) await enregistrerMessage(db, m, avantConv.demande, deps);
       else if (m.poster) {
         await db.from("support_vus").upsert({ poster_id: m.poster, canal: m.canal, texte: m.texte.slice(0, 2000), ref: refMessage(m) }, { onConflict: "ref", ignoreDuplicates: true });
@@ -739,7 +763,7 @@ export async function repondreV2(db: Db, m: MessageV2, deps: DepsOn = {}): Promi
     const conv = await lireConversation(db, { ...m, demande });
     const permises = await actionsV2Permises(db);
     const pensee = await penserV2(db, {
-      canal: m.canal, public: m.slack?.public ?? false, poster: m.poster, conversation: conv.conversation,
+      canal: m.canal, public: m.slack?.public ?? false, poster: m.poster, conversation: conv.conversation, e164: m.e164 ?? null,
       actions: deps.actions, actionsPermises: permises, generer: deps.generer, repondreCaptureSeule: m.canal === "whatsapp" || m.canal === "slack",
     });
     const { resultat: r, issue } = await agirV2(pensee, { poster: m.poster, demande, executer: deps.executer, simulation: false, generer: deps.generer });

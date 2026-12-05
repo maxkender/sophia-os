@@ -44,6 +44,8 @@ async function posteurDuPrefixe(db: Db, prefixe: string | null | undefined): Pro
   return null;
 }
 
+const PRIVE = "[envoyé en privé à la personne, rien dans le salon public]";
+
 async function noter(criteres: CritereGrille[], cas: CasEval, fil: { de: string; at: string; texte: string }[], reponses: string[]) {
   for (let essai = 0; essai < 2; essai++) {
     try {
@@ -65,6 +67,7 @@ async function evaluerCas(db: Db, c: CasEval, o: { criteres: CritereGrille[]; ru
   const historique: ElementConv[] = [];
   const fil: { de: string; at: string; texte: string }[] = [];
   const reponses: string[] = [];
+  const reponsesNotees: string[] = [];
   const detail: Record<string, unknown>[] = [];
   let suivant = 0;
   for (const [k, t] of tours.entries()) {
@@ -82,12 +85,19 @@ async function evaluerCas(db: Db, c: CasEval, o: { criteres: CritereGrille[]; ru
       fiche, generer: generateTextFast, maintenant: new Date(msgs[t.fin]!.at), repondreCaptureSeule: true,
     });
     const { resultat: r, issue } = await agirV2(pensee, { poster, demande: null, executer: executeurEvaluation, simulation: true, generer: generateTextFast });
+    const at = new Date(Date.parse(msgs[t.fin]!.at) + 30_000).toISOString();
     if (r.envoyer && r.reponse) {
       reponses.push(r.reponse);
-      const at = new Date(Date.parse(msgs[t.fin]!.at) + 30_000).toISOString();
+      reponsesNotees.push(r.prive ? `${PRIVE} ${r.reponse}` : r.reponse);
       historique.push({ de: "bot", at, texte: r.reponse, ref: `v2:${c.n}:${k}` });
-      fil.push({ de: "bot", at, texte: r.reponse });
+      fil.push({ de: "bot", at, texte: r.prive ? `${PRIVE} ${r.reponse}` : r.reponse });
     }
+    // Ce que le support a fait sans l'écrire (le correcteur juge aussi l'escalade et l'action).
+    const interne = [
+      r.escalade ? `transmis à ${r.niveau === "adrien" ? "la personne qui s'occupe des candidatures" : "Max (responsable)"}${pensee.decision?.resume ? ` : ${pensee.decision.resume}` : ""}` : "",
+      pensee.decision?.action && issue ? `action « ${pensee.decision.action.type} » : ${issue.statut}` : "",
+    ].filter(Boolean).join(" ; ");
+    if (interne) fil.push({ de: "interne", at, texte: interne });
     detail.push({
       tour: k, messages: msgs.slice(t.debut, t.fin + 1).filter((m) => m.de === "posteur").map((m) => m.texte.slice(0, 200)), canal,
       reponse: r.envoyer ? r.reponse : null, niveau: r.niveau, escalade: r.escalade, attendre: r.attendre, prive: r.prive, raisons: r.raisons,
@@ -107,7 +117,7 @@ async function evaluerCas(db: Db, c: CasEval, o: { criteres: CritereGrille[]; ru
   });
   const sortie: Record<string, unknown> = { n: c.n, titre: c.titre, poster_trouve: !!poster, tours: detail, reponses, controles };
   if (o.noter) {
-    const n = await noter(o.criteres, c, fil, reponses);
+    const n = await noter(o.criteres, c, fil, reponsesNotees);
     if (n) {
       const notes = appliquerControles(n.notes, controles, reponses.length > 0);
       sortie.notes_modele = n.notes;

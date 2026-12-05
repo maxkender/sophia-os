@@ -52,6 +52,7 @@ import {
   envoyerWhatsApp, graph, injoignablesWhatsApp, lireModeWhatsApp, modelesApprouves, modelesApprouvesLangues, secretsWhatsApp, wabaId,
 } from "../_shared/whatsapp_envoi.ts";
 import { relancesBloquees } from "../_shared/stop.ts";
+import { ligneCaptureWhatsApp } from "../_shared/support_captures.ts";
 import { analyseRepondre, maxProblemes, maxRecap, maxVendredi, reponseMax } from "./max.ts";
 import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
@@ -183,6 +184,8 @@ async function recevoir(db: Db, m: MessageRecu) {
 
   // Médias : téléchargés et gardés dans l'espace privé « support » ; un vocal est transcrit si possible.
   let transcription: string | null = null;
+  // 05/12 : l'image reçue, gardée pour la lecture de capture juste avant le support (_shared/support_captures.ts).
+  let imageB64: string | null = null;
   if (m.media) {
     const med = await telechargerMedia(db, m.wamid, m.media);
     maj.media = med;
@@ -190,6 +193,7 @@ async function recevoir(db: Db, m: MessageRecu) {
       transcription = await transcrire(med.base64, m.media.mime ?? "audio/ogg");
       maj.transcription = transcription;
     }
+    imageB64 = med.base64;
     delete (med as { base64?: string }).base64;
   }
   const texte = [m.texte, transcription ? `[voice] ${transcription}` : null].filter(Boolean).join("\n").trim();
@@ -225,7 +229,13 @@ async function recevoir(db: Db, m: MessageRecu) {
   const apresFin = envoiPrecedent?.motif === "fin_stop" && envoiPrecedent.envoye_at &&
     Date.now() - new Date(envoiPrecedent.envoye_at as string).getTime() < 24 * 3600_000;
 
-  const r = await versSupport({ de: m.de, wamid: m.wamid, texte: texte || `[${m.type}]`, poster, media: maj.media ?? null, apresFin: !!apresFin, autorise });
+  // 05/12 (Max) : une image est lue EN IMAGE par le modèle ; sa lecture entre dans le message passé au support.
+  const med = maj.media as { type: string; mime: string | null; chemin: string | null; erreur: string | null } | undefined;
+  const ligneImage = med
+    ? await ligneCaptureWhatsApp(db, { wamid: m.wamid, type: med.type, mime: med.mime, chemin: med.chemin, base64: imageB64, erreur: med.erreur, poster, texte: m.texte })
+    : null;
+  const texteSupport = [texte, ligneImage].filter(Boolean).join("\n\n");
+  const r = await versSupport({ de: m.de, wamid: m.wamid, texte: texteSupport || `[${m.type}]`, poster, media: maj.media ?? null, apresFin: !!apresFin, autorise });
   await db.from("whatsapp_recus").update({ ...maj, demande_id: r.id ?? null, resultat: r.resultat, erreur: r.erreur ?? null, traite_at: new Date().toISOString() }).eq("wamid", m.wamid);
 }
 

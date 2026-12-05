@@ -462,13 +462,43 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
 - Un **full test avec preuve** part d'un post de la niche qui n'est pas à nous (200 k vues et plus, moins de 30 jours) : c'est une famille neuve, avec 30 langues neuves à récolter. Il renouvelle le stock.
 - Quand nos familles sont épuisées, seules des familles neuves relancent la récolte : on a besoin des deux, mais pas pour la même chose.
 
+**H. Précisions sur le plan (5/12, suite).**
+
+*Nettoyage plus large (labels anciens).*
+- Full tests des 7 pods anciens encore à juger : 541. Dont 120 jamais publiés et 156 dont le 1er r est sous 1 : **276 à archiver**. Les 36 au-dessus de r 1 et les 229 dont le r arrive finissent leur test.
+- Déclinaisons des 7 pods anciens sans verdict : 1 068. Dont 349 jamais publiées et issues d'un parent qui n'a jamais fait 10 k : **à archiver**. Les 227 jamais publiées d'un parent à 10 k restent, et passeront par la file à juger.
+- Total : environ 625 contenus archivés, sans perdre de gagnant connu.
+
+*Le score du gagnant compte énormément.* Récolte (langue neuve) selon le meilleur passage déjà fait par le contenu, du 20/10 au 2/12 :
+
+| Meilleur passage déjà fait | Imports : posts | r | % à 10 k | % à 100 k | Originaux : % à 10 k |
+| --- | --- | --- | --- | --- | --- |
+| 10-30 k | 1 504 | 1,08 | 14,1 % | 0,6 % | 12,5 % |
+| 30-100 k | 1 489 | 1,28 | 23,1 % | 1,7 % | 17,1 % |
+| 100-300 k | 678 | 1,84 | 40,4 % | 10,3 % | 37,6 % |
+| 300 k-1 M | 261 | 1,94 | 51,0 % | 17,6 % | 28,2 % (39 posts) |
+| 1 M et plus | 31 | 2,16 | 71,0 % | 29,0 % | — |
+
+- Donc pas d'ordre fixe : **on sert ce qui a la meilleure chance mesurée**. Un import à 1 M passe devant tout ; un petit gagnant à 10-30 k (14 %) passe encore devant une déclinaison pas testée (2,2 %), un test d'import (11,8 %) ou un full test (3,6 %).
+- BLEO tient déjà compte du score par la forme (r moyen), mais chaque r est plafonné à 20 et la valeur de départ des nouveautés écrase l'écart.
+- « Le gagnant avant ses déclinaisons dans une langue » ne vaut que pour une même famille : c'est la fatigue (§D), pas un ordre entre familles.
+
+*Le rythme des pods = tout ce qu'ils livrent* (full tests + déclinaisons), pas seulement les full tests. Dans le plan : full tests ≈ 3 par jour avec preuve ; déclinaisons selon la boîte de vrais gagnants ; le total plafonné à 10 par jour.
+
+*G2 : déjà en partie.* Aujourd'hui, une G2 part d'une G1 « gagnante » (`docs/bleo.md` A9) : 10 k **ou r ≥ 2 une fois**. Le plan resserre seulement la définition du gagnant.
+
+*Aura-t-on assez de gagnants avec la définition stricte ?*
+- Les contenus « r ≥ 2 une fois » (822 en 9 semaines) ont reçu 4 197 passages ensuite, avec 5 à 6,5 % à 10 k : environ 250 posts à 10 k. Les mêmes créneaux en récolte (22 % à 10 k) en auraient donné environ 900.
+- Ils gardent un passage de test de plus : ceux qui confirment (r ≥ 2 deux fois, 10,7 %) restent gagnants.
+- Pour produire des gagnants, le meilleur créneau est le test d'import (11,8 %), puis la déclinaison d'un parent à 50 k et plus (10,8 %) et le full test avec preuve dans la niche (9-10 %). Le full test actuel (3,6 %) est le pire. Le plan déplace l'exploration vers les premiers : on produit **plus** de gagnants par créneau, pas moins.
+
 ## Plan d'action
 
 Rien n'est écrit en production par l'analyste : chaque étape est à décider par Max, puis à faire par le moteur (BLEO) ou le chef des podz.
 
 **Étape 0. Nettoyer la file (aujourd'hui, Max décide).**
-- Archiver les full tests des podz jamais publiés depuis plus de 14 jours.
-- Juger non gagnant, sans attendre, un contenu dont le 1er r mûr est sous 0,5 (≈ 215).
+- Labels anciens : archiver 276 full tests (jamais publiés, ou 1er r sous 1) et 349 déclinaisons jamais publiées d'un parent jamais à 10 k (§H).
+- Ailleurs : juger non gagnant, sans attendre, un contenu dont le 1er r mûr est sous 0,5.
 - Ne pas toucher aux imports en attente (2 205 récents + 1 000 d'avant le 25/10) : ce sont les meilleurs tests (11,8 % à 10 k).
 
 **Étape 1. Trois réglages (cette semaine, sans code).**
@@ -477,7 +507,7 @@ Rien n'est écrit en production par l'analyste : chaque étape est à décider p
 3. Rythme : aucune hausse pour un pod sous r 1 ; smart-girl et alpha-male repassent de 37 à 10 contenus par jour.
 
 **Étape 2. Le tirage (1 à 2 semaines, code BLEO).**
-4. Récolte d'abord, dans la limite du stock. Dans une langue, le gagnant passe avant ses déclinaisons.
+4. On sert ce qui a la meilleure chance mesurée de faire 10 k (le score du gagnant compte : 14 % à 10-30 k, 71 % à 1 M et plus), dans la limite du stock. Dans une langue, un gagnant passe avant ses propres déclinaisons.
 5. La jauge compte le stock en vrais gagnants (couples gagnant × langue jamais servis). Elle ouvre l'exploration de 30 à 50 % quand le stock baisse, et la répartit selon le rendement mesuré entre tests d'imports, déclinaisons et full tests.
 6. Les déclinaisons passent par la file à juger. Une G2 ne part que si sa G1 a fait 10 k.
 7. Un perdant connu ne revient pas tant qu'il reste de la récolte.

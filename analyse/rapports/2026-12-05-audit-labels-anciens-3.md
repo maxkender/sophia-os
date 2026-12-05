@@ -324,7 +324,7 @@ Chaque proposition dit : ce qu'on change, pourquoi, ce qu'on attend, comment on 
    - Pourquoi : aujourd'hui, un original pas testé pèse 6 fois plus qu'un import neuf, alors qu'il fait moins bien.
    - Attendu : les tests d'imports et la récolte passent devant les nouveautés des podz.
    - On le voit : la valeur médiane au tirage des « pas encore jugés » des podz passe sous 1,4.
-2. **Gagnant = 10 000 vues.** Plus de r ≥ 2 seul. (moteur, `verdict.r`)
+2. **Gagnant = 10 000 vues, ou r ≥ 2 sur ses 2 premiers passages.** Plus de r ≥ 2 une seule fois. (moteur, `verdict.r`) *Corrigée après relecture, voir « Compléments ».*
    - Pourquoi : un gagnant faible resservi fait 2,8 % à 10 k, et ses déclinaisons 2,7 %.
    - Attendu : 1 079 posts en 2 semaines passent des gagnants faibles à la récolte. La boîte ne propose que des familles à 10 k.
    - On le voit : la part de gagnants faibles dans les posts des podz tombe vers 0.
@@ -332,7 +332,7 @@ Chaque proposition dit : ce qu'on change, pourquoi, ce qu'on attend, comment on 
    - Pourquoi : aujourd'hui, elle est servie comme gagnante (poids 8) pendant 2 à 3 passages, sans contrôle de volume.
    - Attendu : le volume des podz est limité par la capacité de test du label, et non plus par ce qu'ils produisent.
    - On le voit : la catégorie « avant verdict » des podz hors file à juger tombe vers 0.
-4. **Ne pas faire payer à un gagnant la fatigue de ses déclinaisons, ni son âge.** (moteur)
+4. **~~Ne pas faire payer à un gagnant la fatigue de ses déclinaisons, ni son âge.~~ Abandonnée après calcul (voir « Compléments ») : la fatigue et l'âge sont réels. À la place : une déclinaison n'est servie dans une langue qu'après son gagnant.** (moteur)
    - La fatigue de thème ne compte que les passages des gagnants à 10 k du thème. Pas de facteur d'âge pour un gagnant à 10 k.
    - Pourquoi : un tiers du stock de récolte des imports est étouffé par les déclinaisons, et 45 à 82 % par l'âge.
    - On le voit : la part de vraie récolte à 10 k dans les créneaux de valeur des labels anciens passe de 31 % à plus de 50 %.
@@ -374,6 +374,67 @@ Chaque proposition dit : ce qu'on change, pourquoi, ce qu'on attend, comment on 
 - Côté podz, 9 à 12 en même temps que 1 : ce sont des règles d'écriture, sans code.
 
 **Gain attendu au total.** La catégorie « vraie récolte » des labels anciens passe d'environ 2 400 posts toutes les 2 semaines à environ 5 000. Les labels anciens remontent vers 10-12 % de posts à 10 k, contre 4,4 % aujourd'hui.
+
+## Compléments après relecture (5/12, questions de Max)
+
+Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 330 passages, 7 357 contenus.
+
+**A. « Déjà jugés non gagnants » : ce qu'est le retard.**
+- Le r d'un post n'est calculé qu'à 72 h (maturité). Le verdict attend les r de ses 2 premiers passages.
+- Un contenu publié lundi et mardi n'a donc son verdict que jeudi ou vendredi. Entre-temps, il garde sa valeur de départ (2,7 pour un full test) et BLEO le tire encore : 3e, 4e passage.
+- C'est le cas de 683 des 1 093 posts « perdants resservis » : au moment du tirage, ils n'étaient pas encore perdants.
+
+**B. Les tests en attente : ce n'est pas que les podz.** 5 002 passages à placer au 5/12 (toute la flotte). Contenus « à juger » sans verdict :
+
+| Type | Contenus | Jamais publiés | Jamais publiés depuis plus de 14 jours | Déjà un r mûr sous 0,5 |
+| --- | --- | --- | --- | --- |
+| Import | 2 205 | 1 798 | 624 | 35 |
+| Full test (podz) | 1 195 | 543 | 83 | 96 |
+| Historique (originaux d'avant BLEO) | 1 028 | 754 | 754 | 77 |
+| Reprise | 549 | 500 | 158 | 0 |
+| Remake | 217 | 144 | 20 | 7 |
+
+- Nettoyage proposé (à décider, rien n'est écrit en prod) : archiver les 754 historiques jamais publiés (plus de 14 jours, écrits avant BLEO) et les full tests des podz anciens jamais publiés depuis plus de 14 jours ; juger tout de suite non gagnant un contenu dont le 1er r mûr est sous 0,5 (≈ 215).
+- **Ne pas supprimer les imports en attente** : un test d'import fait 11,8 % à 10 k, trois fois un full test. Il faut au contraire les faire passer avant les full tests.
+
+**C. Gagnant r ≥ 2 : tout dépend s'il le fait une fois ou deux.** Rendement des passages suivants, selon les 2 premiers passages du contenu :
+
+| Les 2 premiers passages | Contenus | r ensuite | % à 10 k ensuite |
+| --- | --- | --- | --- |
+| Un passage à 10 k | 628 | 1,27 | 20,2 % |
+| r ≥ 2 sur **les deux** | 150 | 1,13 | **10,7 %** |
+| r ≥ 3 une seule fois | 442 | 1,00 | 6,5 % |
+| r ≥ 2 une seule fois | 380 | 0,93 | 5,0 % |
+| Meilleur r entre 1 et 2 | 1 344 | 0,89 | 3,9 % |
+| Meilleur r sous 1 | 2 002 | 0,72 | 2,1 % |
+
+- r ≥ 2 deux fois vaut un test d'import (11,8 %) : c'est un vrai gagnant, à garder. r ≥ 2 une seule fois, c'est à peine mieux qu'un r entre 1 et 2 : du bruit.
+- Volume : 35 à 55 nouveaux gagnants à 10 k par semaine (114 la semaine du 16/11), plus 6 à 20 « r ≥ 2 deux fois ». Les « r ≥ 2 une fois » qui sortiraient des gagnants : 20 à 60 par semaine.
+- **Proposition 2 corrigée** : gagnant = 10 k, ou r ≥ 2 sur les 2 premiers passages. Un r ≥ 2 isolé donne droit à un passage de test de plus, pas au statut de gagnant.
+
+**D. Âge et fatigue : la proposition 4 était fausse.** Récolte = un contenu déjà à 10 k servi dans une langue neuve (5 465 posts du 20/10 au 2/12, 22,4 % à 10 k).
+
+| Âge du contenu (imports) | Posts | r | % à 10 k |
+| --- | --- | --- | --- |
+| Moins de 30 jours | 1 460 | 1,24 | 28,7 % |
+| 30-45 jours | 821 | 1,40 | 27,0 % |
+| 45-60 jours | 422 | 1,34 | 25,1 % |
+| 60-90 jours | 856 | 1,16 | 16,6 % |
+| Plus de 90 jours | 387 | 1,04 | 13,2 % |
+
+- À rang de langue égal (6e à 15e langue), moins de 45 jours : 22,4 % ; plus de 45 jours : 15,8 %. L'âge coûte bien environ 30 %. Le facteur ×0,7 est juste.
+
+| Posts de la même famille déjà servis dans cette langue (60 jours) | Posts | % à 10 k |
+| --- | --- | --- |
+| 0 | 4 657 | 24,2 % |
+| 1-2 | 592 | 12,7 % |
+| 3-5 | 91 | 14,3 % |
+| 6 et plus | 125 | 6,4 % |
+
+- La fatigue est réelle : une déclinaison servie dans une langue divise par deux ce que le gagnant y fera ensuite.
+- Donc on garde l'âge et la fatigue. **Le vrai problème, c'est l'ordre** : les déclinaisons passent avant le gagnant et lui « mangent » ses langues.
+- **Proposition 4 remplacée** : dans une langue, on sert d'abord le gagnant ; une déclinaison n'y va qu'après.
+- Même vieux et fatigué, un gagnant (13-17 % à 10 k) reste loin devant une déclinaison pas testée (2,2 %) : l'écart de poids (8,0 contre 2,9) reste le cœur du problème (proposition 1).
 
 ## Suivi des pistes précédentes
 

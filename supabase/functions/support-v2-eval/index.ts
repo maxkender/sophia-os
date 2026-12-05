@@ -88,14 +88,16 @@ async function evaluerCas(db: Db, c: CasEval, o: { criteres: CritereGrille[]; ru
     const at = new Date(Date.parse(msgs[t.fin]!.at) + 30_000).toISOString();
     if (r.envoyer && r.reponse) {
       reponses.push(r.reponse);
-      reponsesNotees.push(r.prive ? `${PRIVE} ${r.reponse}` : r.reponse);
+      // Où la réponse part : en privé (DM / email) pour une question personnelle d'un salon public ; Help et WhatsApp sont privés.
+      const ou = r.prive ? PRIVE : canal === "help" ? "[réponse dans l'espace Help privé de son dashboard]" : canal === "whatsapp" ? "[réponse WhatsApp privée]" : "";
+      reponsesNotees.push(ou ? `${ou} ${r.reponse}` : r.reponse);
       historique.push({ de: "bot", at, texte: r.reponse, ref: `v2:${c.n}:${k}` });
-      fil.push({ de: "bot", at, texte: r.prive ? `${PRIVE} ${r.reponse}` : r.reponse });
+      fil.push({ de: "bot", at, texte: ou ? `${ou} ${r.reponse}` : r.reponse });
     }
     // Ce que le support a fait sans l'écrire (le correcteur juge aussi l'escalade et l'action).
     const interne = [
       r.escalade ? `transmis à ${r.niveau === "adrien" ? "la personne qui s'occupe des candidatures" : "Max (responsable)"}${pensee.decision?.resume ? ` : ${pensee.decision.resume}` : ""}` : "",
-      pensee.decision?.action && issue ? `action « ${pensee.decision.action.type} » : ${issue.statut}` : "",
+      pensee.decision?.action && issue ? `action « ${pensee.decision.action.type} » : ${issue.statut === "simule" ? "faite (en évaluation, supposée réussie)" : issue.statut}` : "",
     ].filter(Boolean).join(" ; ");
     if (interne) fil.push({ de: "interne", at, texte: interne });
     detail.push({

@@ -15,6 +15,7 @@ import {
   menace,
   motsInterditsDans,
   parleAUnBot,
+  promesseArgent,
   questionRepetee,
   rattacherConversation,
   recopieNumeroLong,
@@ -139,4 +140,15 @@ Deno.test("controlerReponse : bloque ce qui ne doit pas partir", () => {
   });
   assert(!ko.ok);
   assert(ko.bloquants.length >= 2);
+});
+
+Deno.test("mots interdits dans toutes les langues ; promesse d'argent ; donnée déjà masquée", () => {
+  assertEquals(motsInterditsDans("Račun je automatski povezan."), ["automatski"]);
+  assertEquals(motsInterditsDans("Se conecta de forma automática"), ["automática"]);
+  assertEquals(motsInterditsDans("Hesabınız otomatik olarak bağlandı"), ["otomatik"]);
+  assertEquals(motsInterditsDans("Your Mellow account is linked."), []);
+  assert(promesseArgent("Yes, your Week 49 will be paid in full ($14)."));
+  assert(promesseArgent("A fizetésed garantált."));
+  assert(!promesseArgent("The team will confirm the amount of your week 49 here before Monday."));
+  assertEquals(donneesSensibles("my card [card number hidden]"), ["carte"]);
 });

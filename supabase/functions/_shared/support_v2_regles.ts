@@ -321,9 +321,9 @@ const CAPTURE_IDENTITE = /\b(passport|identity\s+(card|document)|id\s+card|natio
 /** Les données sensibles d'un message (et des descriptions de ses captures). */
 export function donneesSensibles(t: string, captures: readonly string[] = []): DonneeSensible[] {
   const s = new Set<DonneeSensible>();
-  if (cartesDans(t).length) s.add("carte");
-  if (ibansDans(t).length) s.add("iban");
-  if (IDENTITE.test(t)) s.add("identite");
+  if (cartesDans(t).length || t.includes("[card number hidden]")) s.add("carte");
+  if (ibansDans(t).length || t.includes("[IBAN hidden]")) s.add("iban");
+  if (IDENTITE.test(t) || t.includes("[ID number hidden]")) s.add("identite");
   for (const c of captures) {
     if (cartesDans(c).length) s.add("carte");
     if (ibansDans(c).length) s.add("iban");
@@ -466,7 +466,7 @@ export function memeLangue(a: string | null | undefined, b: string | null | unde
 // ---------------------------------------------------------------------------------------------------------------
 
 /** Jamais « bot », « IA », « AI », « automatique », « automated », « robot », ni « human » face à « bot ». */
-const MOTS_INTERDITS = reU(/\b(bots?|chat\s?bots?|robots?|artificial\s+intelligence|intelligence\s+artificielle|inteligencia\s+artificial|intelligenza\s+artificiale|k[üu]nstliche\s+intelligenz|mesters[ée]ges\s+intelligencia|sztuczn\w+\s+inteligencj\w+|yapay\s+zek[aâ]|automat(ic|ically|ed|ion|ique|iquement|isé|isée|isch|ico|ica|icamente|ikus)|language\s+model|chatgpt|gpt|human(s)?|humain(e|s)?|humano|umano|menschlich)\b|(?<![\p{L}])(AI|IA|KI)(?![\p{L}])/iu.source);
+const MOTS_INTERDITS = reU(/\b(bots?|chat\s?bots?|robots?|artificial\s+intelligence|intelligence\s+artificielle|inteligencia\s+artificial|intelligenza\s+artificiale|k[üu]nstliche\s+intelligenz|mesters[ée]ges\s+intelligencia|sztuczn\w+\s+inteligencj\w+|yapay\s+zek[aâ]|autom[aáà]t[\p{L}]+|otomati[\p{L}]*|автомат[\p{L}]*|language\s+model|chatgpt|gpt|human(s)?|humain(e|s)?|humano|umano|menschlich)\b|(?<![\p{L}])(AI|IA|KI)(?![\p{L}])/iu.source);
 
 export function motsInterditsDans(t: string): string[] {
   const g = new RegExp(MOTS_INTERDITS.source, "giu");
@@ -678,6 +678,7 @@ export function controlerReponse(reponse: string, o: {
   if (estAnnonceMellow(corps, o.annonces ?? [])) bloquants.push("annonce Mellow collée");
   const renvoi = renvoiInterdit(corps, o.canal, o.message ?? "");
   if (renvoi) bloquants.push(renvoi === "vers_slack" ? "renvoi vers Slack" : "renvoi vers le dashboard");
+  if (promesseArgent(corps)) bloquants.push("promesse d'argent (montant ou paiement garanti)");
   const sensibles = donneesSensibles(corps);
   if (sensibles.includes("carte") || sensibles.includes("iban")) bloquants.push("donnée sensible recopiée");
   else if (recopieNumeroLong(corps, o.message ?? "")) bloquants.push("numéro personnel recopié");
@@ -688,6 +689,13 @@ export function controlerReponse(reponse: string, o: {
   const langue = detecterLangue(corps);
   if (o.langue && langue && !memeLangue(langue, o.langue) && n >= 2) remarques.push(`langue ${langue} au lieu de ${o.langue}`);
   return { ok: bloquants.length === 0, bloquants, remarques, phrases: n, langue_detectee: langue, non_sourcees: non, repetition: rep };
+}
+
+/** Une promesse d'argent : un paiement « garanti » ou « payé en entier » (le support ne promet jamais un montant ni une date). */
+const PROMESSE_ARGENT = reU(/\b(guarantee[\p{L}]*|garant[\p{L}]*|gwarant[\p{L}]*|zaru[čc][\p{L}]*|zajam[čc][\p{L}]*|(will\s+(definitely\s+|surely\s+|still\s+)?be\s+)?paid\s+in\s+full|pay[ée]e?s?\s+en\s+entier|pagat[oa]\s+per\s+intero)\b/iu.source);
+
+export function promesseArgent(t: string): boolean {
+  return new RegExp(PROMESSE_ARGENT.source, "iu").test(t);
 }
 
 /** La réponse recopie-t-elle un long numéro (9 chiffres ou plus : identité, téléphone, compte) que le posteur a envoyé ? */

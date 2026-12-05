@@ -386,7 +386,11 @@ export function langueConversation(conversation: readonly ElementConv[], fiche: 
   const lui = conversation.filter((m) => m.de === "posteur").map((m) => m.texte).filter((t) => !/^\[[a-z_]+\]$/i.test(t.trim()));
   const recents = lui.slice(-4).join("\n");
   const prefere = langueFiche(fiche);
-  return detecterLangue(recents, { prefere }) ?? detecterLangue(lui.join("\n"), { prefere }) ?? prefere ?? "en";
+  const detectee = detecterLangue(recents, { prefere }) ?? detecterLangue(lui.join("\n"), { prefere }) ?? prefere ?? "en";
+  // Il écrit en anglais mais a écrit au moins un message dans la langue de sa fiche (« Deutschsprachig auch anwesend? ») :
+  // sa langue.
+  if (detectee === "en" && prefere && prefere !== "en" && lui.some((t) => detecterLangue(t, { prefere }) === prefere)) return prefere;
+  return detectee;
 }
 
 export async function penserV2(db: Db, o: OptionsPenser): Promise<PenseeV2> {

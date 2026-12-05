@@ -9,7 +9,7 @@
  * un message incomplet : capture seule, phrase sans question) n'appelle le v2 qu'une fois, comme l'attente en production.
  */
 import { type CanalV2, dejaDit, detecterLangue, memeLangue, motsInterditsDans, affirmationsNonSourcees, phrases, sansSignature } from "./support_v2_regles.ts";
-import { type ElementConv, messageIncomplet, separerCaptures, TEXTES_PASSATION, TEXTES_SECURITE } from "./support_v2_cerveau.ts";
+import { type ElementConv, messageIncomplet, separerCaptures, TEXTES_PASSATION, TEXTES_PASSATION_SUITE, TEXTES_SECURITE } from "./support_v2_cerveau.ts";
 
 export interface MsgCas {
   demande?: string | null;
@@ -148,7 +148,7 @@ export interface ControlesAuto {
   sources_a_valider: string[];
 }
 
-const FIXES = [...Object.values(TEXTES_PASSATION), ...Object.values(TEXTES_SECURITE)];
+const FIXES = [...Object.values(TEXTES_PASSATION), ...Object.values(TEXTES_PASSATION_SUITE), ...Object.values(TEXTES_SECURITE)];
 
 /** Le texte d'une réponse sans les phrases fixes (passation, sécurité) ni la signature. */
 export function sansFixes(t: string): string {

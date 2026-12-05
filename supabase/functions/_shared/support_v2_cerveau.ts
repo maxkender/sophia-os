@@ -135,6 +135,36 @@ export const TEXTES_PASSATION: Record<string, string> = {
   id: "Salah satu anggota tim kami akan menangani permintaan Anda dan segera membalas di sini.",
 };
 
+/** La 2e phrase d'une passation seule : rien à renvoyer. */
+export const TEXTES_PASSATION_SUITE: Record<string, string> = {
+  en: "You don't need to write again: we have all your messages.",
+  fr: "Inutile de réécrire : nous avons tous vos messages.",
+  es: "No hace falta que vuelvas a escribir: tenemos todos tus mensajes.",
+  pt: "Não precisa escrever de novo: temos todas as suas mensagens.",
+  it: "Non serve riscrivere: abbiamo tutti i tuoi messaggi.",
+  de: "Du musst nicht erneut schreiben: Wir haben alle deine Nachrichten.",
+  nl: "Je hoeft niet opnieuw te schrijven: we hebben al je berichten.",
+  hu: "Nem kell újra írnia: minden üzenetét megkaptuk.",
+  pl: "Nie musisz pisać ponownie: mamy wszystkie Twoje wiadomości.",
+  ro: "Nu trebuie să scrii din nou: avem toate mesajele tale.",
+  cs: "Nemusíte psát znovu: máme všechny vaše zprávy.",
+  sk: "Nemusíte písať znova: máme všetky vaše správy.",
+  tr: "Tekrar yazmanıza gerek yok: tüm mesajlarınız elimizde.",
+  hr: "Ne morate ponovno pisati: imamo sve vaše poruke.",
+  bs: "Ne morate ponovo pisati: imamo sve vaše poruke.",
+  sr: "Ne morate ponovo da pišete: imamo sve vaše poruke.",
+  sl: "Ni vam treba znova pisati: imamo vsa vaša sporočila.",
+  el: "Δεν χρειάζεται να ξαναγράψετε: έχουμε όλα τα μηνύματά σας.",
+  bg: "Не е нужно да пишете отново: имаме всички ваши съобщения.",
+  ru: "Писать повторно не нужно: у нас есть все ваши сообщения.",
+  uk: "Писати повторно не потрібно: у нас є всі ваші повідомлення.",
+  ar: "لا داعي للكتابة مرة أخرى: لدينا جميع رسائلك.",
+  lv: "Jums nav jāraksta vēlreiz: mums ir visas jūsu ziņas.",
+  lt: "Jums nereikia rašyti dar kartą: turime visas jūsų žinutes.",
+  sv: "Du behöver inte skriva igen: vi har alla dina meddelanden.",
+  id: "Anda tidak perlu menulis lagi: kami sudah menerima semua pesan Anda.",
+};
+
 export const TEXTES_SECURITE: Record<string, string> = {
   en: "For your security, please never send card numbers, bank details or ID documents in a message.",
   fr: "Pour votre sécurité, n'envoyez jamais de numéro de carte, de coordonnées bancaires ni de pièce d'identité par message.",
@@ -233,8 +263,8 @@ COMMENT RÉPONDRE
 4. FAITS : un fait général (frais, pourcentages, bonus, jour ou date de paie, tarifs, pays acceptés ou fermés, délais, montants) ne peut venir QUE des FAITS VALIDÉS ci-dessous ou de SA FICHE. S'il te faut un fait qui n'y est pas : decision = "escalader". N'invente jamais, ne dis jamais « normalement » ou « en général ». Cite dans faits_utilises les ids des faits utilisés.
 5. NE RÉPÈTE JAMAIS une réponse déjà donnée (liste NOS RÉPONSES DÉJÀ DONNÉES). Si tu n'as rien de NOUVEAU et d'utile à dire : decision = "escalader".
 6. AGIR : si une action de la liste règle son problème, choisis-la (action.type et action.params) ; ta réponse dit alors ce qui a été FAIT, au passé (« I've just sent a new invitation to x@gmail.com »), jamais « we'll check ». Jamais d'action ni de promesse sur un montant, un paiement, un remboursement ou la suppression d'un compte : decision = "escalader".
-7. ESCALADER (decision = "escalader") si : il demande une vraie personne ; il dit qu'il ne parle qu'à des robots ; il pose la même question pour la 2e fois ; menace (plainte, avocat, rétrofacturation, police) ou un POSTEUR qui exige un remboursement ; il a envoyé une donnée sensible (numéro de carte, IBAN, pièce d'identité : ne la recopie JAMAIS) ; paiement manquant ou montant contesté ; tu n'es pas sûr (confiance < 0.6). Dans ce cas, "reponse" = 1 ou 2 phrases utiles et sûres qui montrent que tu as compris SA demande (ce que sa fiche dit déjà de sa situation, ce qu'il peut faire en attendant), sans promesse, sans chiffre absent des sources, sans répéter une réponse déjà donnée ("" si tu n'as rien de sûr) ; le code ajoute lui-même qu'un membre de l'équipe reprend sa demande.
-8. N'écris JAMAIS : bot, robot, IA, AI, automatique, automated, humain, human, assistant, ChatGPT. Tu parles au nom de l'équipe (« we »).
+7. ESCALADER (decision = "escalader") si : il demande une vraie personne ; il dit qu'il ne parle qu'à des robots ; il pose la même question pour la 2e fois ; menace (plainte, avocat, rétrofacturation, police) ou un POSTEUR qui exige un remboursement ; il a envoyé une donnée sensible (numéro de carte, IBAN, pièce d'identité : ne la recopie JAMAIS) ; paiement manquant ou montant contesté ; il demande si une semaine ou un montant sera payé (ne promets JAMAIS un montant ni une date : dis ce que sa fiche montre, ses posts comptés, et que l'équipe confirme) ; tu n'es pas sûr (confiance < 0.6). Dans ce cas, "reponse" = 1 ou 2 phrases utiles et sûres qui montrent que tu as compris SA demande (ce que sa fiche dit déjà de sa situation, ce qu'il peut faire en attendant), sans promesse, sans chiffre absent des sources, sans répéter une réponse déjà donnée ("" si tu n'as rien de sûr) ; le code ajoute lui-même qu'un membre de l'équipe reprend sa demande.
+8. N'écris JAMAIS : bot, robot, IA, AI, automatique, automated, humain, human, assistant, ChatGPT, ni aucun mot de la famille « automat- » dans aucune langue (automatski, automático, otomatik, automatisch…). Tu parles au nom de l'équipe (« we »).
 9. ${e.canal === "slack" && e.public ? "Salon Slack public : une question PERSONNELLE (sa paie, un montant, son compte, son adresse email, son statut Mellow) → prive = true (la réponse lui part en privé, rien dans le salon) ; une question générale → prive = false (réponse dans le fil). Ne le renvoie jamais vers la page Help du dashboard." : "Ne le renvoie jamais vers Slack (ni salon, ni #posting-help) : la demande se règle ici."}
 10. NON-POSTEUR : client d'une de nos applis qui parle d'abonnement, de prélèvement ou de remboursement → interlocuteur = "client_app", categorie = "client_app", decision = "escalader" (l'équipe vérifie aussi de son côté), reponse = en 2 phrases, où demander le remboursement (App Store ou Google Play selon son appareil, voir PROCÉDURES) ; ne lui demande PAS d'email d'inscription ; si nous lui avons déjà donné ces liens, ne les redonne pas (reponse = ""). Candidat (contrat à signer, tarif avant de signer, candidature) → interlocuteur = "candidat_join", categorie = "join", decision = "escalader", escalade_vers = "adrien", reponse = 1 ou 2 phrases sur ce qui est sûr (sa candidature d'après la fiche : le pays déclaré, le tarif de sa zone d'après les FAITS ; un pays hors zone : l'équipe confirme le tarif avant qu'il signe ; rien n'est garanti) puis que ses questions sont transmises à la personne qui s'occupe des candidatures ; ne lui redemande JAMAIS un email qu'il a déjà donné.
 11. Personne introuvable (ni client ni candidat) : demande-lui UNE seule fois l'adresse email utilisée pour s'inscrire ; s'il l'a déjà donnée dans la conversation, ne la redemande pas : decision = "escalader".
@@ -317,7 +347,7 @@ export function lireDecisionV2(brut: string, actions: readonly ActionDispo[] = [
 // ---------------------------------------------------------------------------------------------------------------
 
 /** Les blocages qu'une réécriture peut corriger (pas une répétition ni une réponse vide : là, on passe la main). */
-const REPARABLE = /^(trop longue|mots interdits|annonce Mellow|renvoi vers|donnée sensible recopiée|numéro personnel recopié|chiffres non validés)/;
+const REPARABLE = /^(trop longue|mots interdits|annonce Mellow|renvoi vers|donnée sensible recopiée|numéro personnel recopié|chiffres non validés|promesse d'argent)/;
 
 export function reponseReparable(r: ResultatV2, d: DecisionModeleV2 | null): boolean {
   if (!d || d.decision !== "repondre" || !r.escalade || !r.controle || r.controle.ok) return false;
@@ -327,7 +357,7 @@ export function reponseReparable(r: ResultatV2, d: DecisionModeleV2 | null): boo
 
 export function promptReparation(o: { langue: string; reponse: string; bloquants: readonly string[]; canal: CanalV2 }): string {
   return `Voici une réponse de l'équipe support à un posteur, dans la langue « ${o.langue} ». Elle a été bloquée pour : ${o.bloquants.join(" ; ")}.
-Réécris-la en corrigeant UNIQUEMENT ces problèmes : retire les chiffres non validés (ou la phrase qui les porte), n'emploie aucun de ces mots ni leurs traductions : bot, robot, IA, AI, automatique, automatisch, automated, automatic, humain, human, assistant ; 4 phrases au plus ; ne recopie aucun numéro de carte, IBAN ou numéro personnel ; ${o.canal === "slack" ? "ne le renvoie pas vers la page Help du dashboard" : "ne le renvoie pas vers Slack"} ; pas de bloc d'annonce sur le changement de prestataire de paiement.
+Réécris-la en corrigeant UNIQUEMENT ces problèmes : retire les chiffres non validés (ou la phrase qui les porte), n'emploie aucun de ces mots ni leurs traductions : bot, robot, IA, AI, humain, human, assistant, ni aucun mot de la famille « automat- » dans aucune langue (automatique, automatisch, automatski, automático, otomatik…) ; 4 phrases au plus ; ne recopie aucun numéro de carte, IBAN ou numéro personnel ; ${o.canal === "slack" ? "ne le renvoie pas vers la page Help du dashboard" : "ne le renvoie pas vers Slack"} ; pas de bloc d'annonce sur le changement de prestataire de paiement ; ne promets aucun montant ni paiement (pas de « garanti », pas de « payé en entier ») : dis ce que l'on voit et que l'équipe confirme.
 Garde la langue, le sens et tout ce qui est sûr. Réponds UNIQUEMENT par le texte réécrit.
 
 Réponse : « ${o.reponse.replace(/\s+/g, " ").slice(0, 1500)} »`;
@@ -473,10 +503,15 @@ export function finaliserV2(
   // reste chez l'équipe, on ne renvoie pas la passation.
   const repete = avant.declencheurs.includes("question_repetee") || d?.question_repetee === true;
   const passationVue = e.conversation.some((m) => m.de === "bot" && Object.values(TEXTES_PASSATION).some((p) => m.texte.includes(p)));
+  // La même question une 2e fois : la phrase utile (nouvelle) puis la passation ; après une passation, plus rien.
+  const dire = utile && !(repete && passationVue) ? utile : null;
+  const passer = !(passationDejaEnvoyee(e.conversation) || (repete && passationVue));
   const morceaux = [
     avant.sensibles.length ? texteSecurite(langue) : null,
-    utile && !repete ? utile : null,
-    passationDejaEnvoyee(e.conversation) || (repete && passationVue) ? null : textePassation(langue),
+    dire,
+    passer ? textePassation(langue) : null,
+    // Une passation seule : une 2e phrase utile (rien à renvoyer).
+    passer && !dire && !avant.sensibles.length ? texteLangue(TEXTES_PASSATION_SUITE, langue) : null,
   ].filter(Boolean) as string[];
   const texte = morceaux.join(" ").trim();
   return {

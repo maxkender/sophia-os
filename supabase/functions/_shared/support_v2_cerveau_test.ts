@@ -16,10 +16,11 @@ import {
   promptV2,
   reponseReparable,
   separerCaptures,
+  TEXTES_PASSATION_SUITE,
   textePassation,
   texteSecurite,
 } from "./support_v2_cerveau.ts";
-import { motsInterditsDans } from "./support_v2_regles.ts";
+import { masquerSensible, motsInterditsDans } from "./support_v2_regles.ts";
 
 const m = (de: MessageConv["de"], at: string, texte: string, captures?: string[]): MessageConv => ({ de, at, texte, captures });
 
@@ -141,7 +142,8 @@ Deno.test("finaliser : jamais d'action sur l'argent ; passation dans la langue, 
   const r = finaliserV2(entree(conv, { langue: "hu", actions: [{ type: "paiement_corriger_montant", description: "" }] }), avantModele(conv), decision({ reponse: "", decision: "escalader", action: { type: "paiement_corriger_montant", params: {} } }), { actionsPermises: true });
   assert(r.escalade);
   assertEquals(r.action, null);
-  assertEquals(r.reponse, textePassation("hu"));
+  // Une passation seule : deux phrases (la passation, rien à renvoyer).
+  assertEquals(r.reponse, `${textePassation("hu")} ${TEXTES_PASSATION_SUITE.hu}`);
   const deja = [...conv, m("bot", "2026-12-05T09:01:00Z", textePassation("hu")), m("posteur", "2026-12-05T09:05:00Z", "???")];
   const r2 = finaliserV2(entree(deja, { langue: "hu" }), avantModele(deja), decision({ reponse: "", decision: "escalader" }), { actionsPermises: true });
   assertEquals(r2.envoyer, false);
@@ -228,4 +230,30 @@ Deno.test("réparation : une réponse bloquée pour la forme se réécrit une fo
   const carte = [m("posteur", "2026-12-05T09:00:00Z", "card 4539 1488 0343 6467")];
   const rc = finaliserV2(entree(carte), avantModele(carte), decision({ reponse: "Your card 4539 1488 0343 6467 is fine." }), { actionsPermises: true });
   assert(!reponseReparable(rc, decision({ reponse: "Your card 4539 1488 0343 6467 is fine." })));
+});
+
+Deno.test("même question une 2e fois : la phrase utile puis la passation ; texte déjà masqué : la sécurité quand même", () => {
+  const conv = [
+    m("posteur", "2026-12-05T09:00:00Z", "Where is my Mellow invitation?"),
+    m("bot", "2026-12-05T09:01:00Z", "We have just sent a new Mellow invitation to your Gmail address."),
+    m("posteur", "2026-12-05T10:00:00Z", "Where is my Mellow invitation??"),
+  ];
+  const r = finaliserV2(entree(conv), avantModele(conv), decision({ decision: "escalader", question_repetee: true, reponse: "It went to posteur.exemple@gmail.com on 3 December; it can take a few minutes to arrive." }), { actionsPermises: true });
+  assert(r.escalade);
+  assert(r.reponse!.startsWith("It went to"), r.reponse ?? "");
+  assert(r.reponse!.endsWith(textePassation("en")));
+  const masquee = [m("posteur", "2026-12-05T09:00:00Z", masquerSensible("6500 8312 3456 5519 my card"))];
+  const av = avantModele(masquee);
+  assert(av.declencheurs.includes("donnees_sensibles"));
+  const rc = finaliserV2(entree(masquee), av, decision({ reponse: "" }), { actionsPermises: true });
+  assert(rc.reponse!.startsWith(texteSecurite("en")));
+});
+
+Deno.test("promesse d'argent : bloquée puis réécrite", () => {
+  const conv = [m("posteur", "2026-12-05T09:00:00Z", "Will week 49 still be paid in full ($14)?")];
+  const d = decision({ reponse: "Yes, your Week 49 will be paid in full. Your 6 posts are counted." });
+  const r = finaliserV2(entree(conv), avantModele(conv), d, { actionsPermises: true });
+  assert(r.escalade);
+  assert(r.controle!.bloquants.some((b) => b.startsWith("promesse d'argent")));
+  assert(reponseReparable(r, d));
 });

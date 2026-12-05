@@ -9921,6 +9921,60 @@
    },
    "notes": "full test BLEO, cta A",
    "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-dopamine-1",
+   "url": "https://www.tiktok.com/@amayareading/video/7711812169930657046?variante=var-dopamine-1",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#dopamine #habitudes #concentration",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "levxpiano",
+    "original": true,
+    "id": "7636068211729599264",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7711812169930657046_1",
+    "2": "7711812169930657046_2",
+    "3": "7711812169930657046_3",
+    "4": "7711812169930657046_5",
+    "5": "7711812169930657046_4",
+    "6": "7711812169930657046_6"
+   },
+   "notes": "declinaison G1 de 7711812169930657046, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "1b9e7f35-029c-4a5b-a05d-b12f4b908afd"
+  },
+  {
+   "post_id": "var-ennuient-4",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#curiosite #habitudes #ennui",
+   "musique": {
+    "titre": "original sound - Sean | Bangkok Photographer",
+    "auteur": "Sean | Bangkok Photographer",
+    "original": true,
+    "id": "7670141900171217672",
+    "url_tiktok": "https://www.tiktok.com/music/x-7670141900171217672"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7694778035337235744_1",
+    "2": "7694778035337235744_2",
+    "3": "7683630825610513686_4",
+    "4": "7694778035337235744_5",
+    "5": "7694340359056313632_6",
+    "6": "7694340359056313632_4"
+   },
+   "notes": "declinaison G2 de var-ennuient-1, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "cd2672a1-0d90-43b4-a5b8-0e11457304de"
   }
  ]
 }

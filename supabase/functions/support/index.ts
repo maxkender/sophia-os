@@ -71,6 +71,8 @@ import {
   accuseReception, incertainVersMax, modeAllume, raisonIncertain, sansRenvoiSlack, texteBugMax, texteListeAdrien, texteTop10,
 } from "../_shared/bot_support.ts";
 import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
+import { executerActionSupport } from "../_shared/support_actions.ts";
+import { portSupabase } from "../_shared/support_actions_port.ts";
 import {
   casDeCategorie, type CasFixe, detecterCas, estDemandeArret, estPasRegle, estProfilUpwork, estQuestionStatut, type EtatReel, etatDashboardTexte,
   ligneStatut, type Situation, situation, TEXTES, texteStatut,
@@ -95,6 +97,10 @@ import {
  *       Le bot sur un vrai posteur, sans rien écrire ni envoyer (réponse, brouillon, verdict).
  *   { action: "alertes" }                                 cron support-alertes (toutes les heures)
  *       Paiement pas encore signalé, compte Ruul / Upwork bloqué depuis 24 h : alerte à Max.
+ *   { action: "action_executer", nom, poster_id, demande_id?, parametres?, simulation?, par? }   admin, Head of Ops, cron
+ *       05/12 : une action du support (_shared/support_actions.ts : Mellow, post, warm-up, lien, statut de paie), simulée
+ *       par défaut ; exécutée (simulation: false) seulement si reglages.support_actions est allumé. Rien n'est envoyé
+ *       au posteur : le texte_posteur rendu part ensuite par « repondre ». par : « admin:<id> » (JWT), bot ou max (cron).
  */
 
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
@@ -340,6 +346,19 @@ Deno.serve(async (request) => {
         // Derrière support_grok_paie (éteint par défaut) ; { simuler: true } : les textes seulement, rien n'est écrit ni posté.
         if (!admin) return json({ ok: false, error: "forbidden" }, 403);
         return json(await grokPaie(db, body.simuler === true));
+      case "action_executer": {
+        // 05/12 (Max) : le bot doit faire au lieu de promettre. Montant, paiement, jalon, suppression de compte : refusés
+        // par le code (support_actions.ts) ; une ligne de support_actions_journal par appel.
+        if (!admin) return json({ ok: false, error: "forbidden" }, 403);
+        const par = acces.userId === "cron" ? (body.par === "bot" || body.par === "max" ? body.par : null) : `admin:${acces.userId}`;
+        if (!par) return json({ ok: false, error: "par requis : bot ou max" }, 400);
+        return json(await executerActionSupport(portSupabase(db), {
+          action: String(body.nom ?? ""), poster_id: String(body.poster_id ?? ""),
+          demande_id: typeof body.demande_id === "string" ? body.demande_id : null,
+          parametres: body.parametres && typeof body.parametres === "object" ? body.parametres as Record<string, unknown> : {},
+          simulation: body.simulation !== false, par,
+        }));
+      }
       case "qualite_semaine":
         // 21/11 (Max, point 10) : le rapport qualité du lundi 9 h (Paris), semaine qui vient de finir.
         if (acces.role !== "admin") return json({ ok: false, error: "forbidden" }, 403);

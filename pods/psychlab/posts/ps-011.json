@@ -1,0 +1,480 @@
+{
+ "id": "ps-011",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "the psychology behind your habits",
+  "hu": "a szokásaid mögötti pszichológia",
+  "sr": "psihologija iza tvojih navika",
+  "it": "la psicologia dietro le tue abitudini",
+  "ro": "psihologia din spatele obiceiurilor tale",
+  "pt-BR": "a psicologia por trás dos seus hábitos",
+  "tr": "alışkanlıklarının ardındaki psikoloji"
+ },
+ "legendes": {
+  "en": "which one will you try first?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyiket próbálod ki először?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "šta ćeš prvo isprobati?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale proverai per prima?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "pe care îl încerci primul?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual você vai testar primeiro?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "ilk hangisini deneyeceksin?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "original sound (sa musique du 30/09/2025)",
+  "url": "https://www.tiktok.com/music/original-sound-7334779717684185861"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Full test : « the psychology behind your habits », une accroche jamais faite chez nous, à son format (un point par slide, son titre suivi de deux-points, sa définition en serif blanc). SANS IA : ses slides de vieux livres du 2/10 sur son fond propre `livres`, sa couverture du 8/11 (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés). Slide Sophia en 4e (cta E, le LOGO, la phrase vraie). Faits vérifiés, sans chiffres ni années (chiffres elzéviriens).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "the psychology behind\nyour habits"
+   },
+   "hu": {
+    "c": "a szokásaid mögötti\npszichológia"
+   },
+   "sr": {
+    "c": "psihologija iza\ntvojih navika"
+   },
+   "it": {
+    "c": "la psicologia dietro\nle tue abitudini"
+   },
+   "ro": {
+    "c": "psihologia din spatele\nobiceiurilor tale"
+   },
+   "pt-BR": {
+    "c": "a psicologia por trás\ndos seus hábitos"
+   },
+   "tr": {
+    "c": "alışkanlıklarının\nardındaki psikoloji"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Habit Loop:",
+    "d": "Many habits follow the same pattern: a cue triggers a routine, and a reward makes you want to repeat it."
+   },
+   "hu": {
+    "t": "A szokáshurok:",
+    "d": "Sok szokás ugyanazt a mintát követi: egy jel elindít egy rutint, a jutalom pedig arra késztet, hogy megismételd."
+   },
+   "sr": {
+    "t": "Petlja navike:",
+    "d": "Mnoge navike prate isti obrazac: okidač pokreće rutinu, a nagrada te tera da je ponoviš."
+   },
+   "it": {
+    "t": "Il ciclo dell'abitudine:",
+    "d": "Molte abitudini seguono lo stesso schema: un segnale fa partire una routine, e una ricompensa ti fa venire voglia di ripeterla."
+   },
+   "ro": {
+    "t": "Bucla obiceiului:",
+    "d": "Multe obiceiuri urmează același tipar: un semnal declanșează o rutină, iar o recompensă te face să vrei s-o repeți."
+   },
+   "pt-BR": {
+    "t": "O ciclo do hábito:",
+    "d": "Muitos hábitos seguem o mesmo padrão: um gatilho inicia uma rotina, e uma recompensa faz você querer repeti-la."
+   },
+   "tr": {
+    "t": "Alışkanlık Döngüsü:",
+    "d": "Pek çok alışkanlık aynı kalıbı izler: bir işaret bir rutini başlatır, bir ödül de onu tekrarlama isteği uyandırır."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Implementation Intentions:",
+    "d": "Plans written as “if this happens, then I'll do that” make people more likely to follow through."
+   },
+   "hu": {
+    "t": "Ha-akkor tervek:",
+    "d": "A „ha ez történik, akkor ezt csinálom” formában megfogalmazott tervek növelik az esélyét, hogy végig is csináljuk."
+   },
+   "sr": {
+    "t": "Planovi „ako… onda”:",
+    "d": "Planovi napisani u obliku „ako se ovo desi, onda ću uraditi to” povećavaju šansu da ih zaista ispunimo."
+   },
+   "it": {
+    "t": "I piani “se… allora”:",
+    "d": "I piani scritti nella forma “se succede questo, allora farò quello” aumentano le probabilità di portarli a termine."
+   },
+   "ro": {
+    "t": "Planurile „dacă… atunci”:",
+    "d": "Planurile scrise sub forma „dacă se întâmplă asta, atunci fac aia” îi fac pe oameni mai predispuși să le ducă la capăt."
+   },
+   "pt-BR": {
+    "t": "Os planos “se… então”:",
+    "d": "Planos escritos no formato “se isso acontecer, então eu faço aquilo” aumentam as chances de a gente cumprir o que planejou."
+   },
+   "tr": {
+    "t": "“Eğer… o zaman” Planları:",
+    "d": "“Şu olursa, şunu yapacağım” şeklinde yazılan planlar, insanların bunları gerçekten uygulama olasılığını artırır."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "My ten-minute habit:",
+    "d": "Short lessons in the Sophia app, written by teachers (history, philosophy, science), with a quiz after each one."
+   },
+   "hu": {
+    "t": "A napi tízperces szokásom:",
+    "d": "Rövid leckék a Sophia alkalmazásban, amelyeket tanárok írtak (történelem, filozófia, tudomány), minden lecke után egy kvízzel."
+   },
+   "sr": {
+    "t": "Moja navika od deset minuta:",
+    "d": "Kratke lekcije u aplikaciji Sophia koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+   },
+   "it": {
+    "t": "La mia abitudine da dieci minuti:",
+    "d": "Brevi lezioni nell'app Sophia, scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+   },
+   "ro": {
+    "t": "Obiceiul meu de zece minute:",
+    "d": "Lecții scurte în aplicația Sophia, scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+   },
+   "pt-BR": {
+    "t": "Meu hábito de dez minutos:",
+    "d": "Aulas curtas no app Sophia, escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+   },
+   "tr": {
+    "t": "On dakikalık alışkanlığım:",
+    "d": "Sophia uygulamasında öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Fresh Start Effect:",
+    "d": "People are more likely to start new goals after landmarks like a new year, a birthday or even a Monday."
+   },
+   "hu": {
+    "t": "Az újrakezdés-hatás:",
+    "d": "Nagyobb eséllyel kezdünk bele új célokba olyan fordulópontok után, mint az új év, egy születésnap vagy akár egy hétfő."
+   },
+   "sr": {
+    "t": "Efekat novog početka:",
+    "d": "Ljudi češće započinju nove ciljeve posle prekretnica kao što su nova godina, rođendan ili čak ponedeljak."
+   },
+   "it": {
+    "t": "L'effetto nuovo inizio:",
+    "d": "È più facile iniziare nuovi obiettivi dopo un momento di svolta, come un nuovo anno, un compleanno o perfino un lunedì."
+   },
+   "ro": {
+    "t": "Efectul noului început:",
+    "d": "Oamenii încep mai des obiective noi după momente de reper, ca un an nou, o zi de naștere sau chiar o zi de luni."
+   },
+   "pt-BR": {
+    "t": "O efeito recomeço:",
+    "d": "As pessoas tendem a começar novas metas depois de marcos como um ano novo, um aniversário ou até uma segunda-feira."
+   },
+   "tr": {
+    "t": "Yeni Başlangıç Etkisi:",
+    "d": "İnsanlar yeni bir yıl, bir doğum günü, hatta bir pazartesi gibi dönüm noktalarından sonra yeni hedeflere başlamaya daha yatkındır."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Temptation Bundling:",
+    "d": "Pairing something you enjoy with something you should do, like a favourite podcast only during workouts."
+   },
+   "hu": {
+    "t": "Kísértéscsomagolás:",
+    "d": "Összekötöd azt, amit szeretsz, azzal, amit meg kellene tenned, például a kedvenc podcastodat csak edzés közben hallgatod."
+   },
+   "sr": {
+    "t": "Spajanje iskušenja:",
+    "d": "Spajanje nečega što voliš sa nečim što bi trebalo da uradiš, na primer omiljeni podkast slušaš samo dok vežbaš."
+   },
+   "it": {
+    "t": "Il temptation bundling:",
+    "d": "Abbinare qualcosa che ti piace a qualcosa che dovresti fare, come ascoltare il tuo podcast preferito solo mentre ti alleni."
+   },
+   "ro": {
+    "t": "Gruparea tentațiilor:",
+    "d": "Combini ceva ce îți place cu ceva ce ar trebui să faci, de exemplu îți asculți podcastul preferat doar când faci sport."
+   },
+   "pt-BR": {
+    "t": "O pacote de tentações:",
+    "d": "Juntar algo de que você gosta com algo que precisa fazer, como ouvir seu podcast favorito só durante o treino."
+   },
+   "tr": {
+    "t": "Cazibe Eşleştirme:",
+    "d": "Sevdiğin bir şeyi yapman gereken bir şeyle eşleştirmek; örneğin en sevdiğin podcast'i yalnızca spor yaparken dinlemek."
+   }
+  }
+ ]
+}

@@ -8,18 +8,22 @@
  "titre": {
   "en": "5 Ways To Become Extremely Capable",
   "de": "5 Wege, extrem fähig zu werden",
-  "pt-BR": "5 maneiras de se tornar extremamente capaz"
+  "pt-BR": "5 maneiras de se tornar extremamente capaz",
+  "es": "5 formas de volverte extremadamente capaz",
+  "es-419": "5 formas de volverte extremadamente capaz"
  },
  "legendes": {
   "en": "5 Ways To Become Extremely Capable #skills #learnontiktok #selfimprovement",
   "de": "5 Wege, extrem fähig zu werden #skills #lernenmittiktok #selbstverbesserung",
-  "pt-BR": "5 maneiras de se tornar extremamente capaz #habilidades #aprendanotiktok #autodesenvolvimento"
+  "pt-BR": "5 maneiras de se tornar extremamente capaz #habilidades #aprendanotiktok #autodesenvolvimento",
+  "es": "5 formas de volverte extremadamente capaz #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "5 formas de volverte extremadamente capaz #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7363016351713872646"
  },
- "notes": "remplace fa-026 (carte UnSwipe retirée). L'étape 3 « GET YOUR TIME BACK » redevient une étape normale avec sa vraie vidéo YouTube native (Makari Espe en anglais, Felix en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Son changé (règle 0671). Livré en en et de. Étape 5 en anglais : vidéo changée (miniature TEDx avec un intervenant tiers). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
+ "notes": "remplace fa-026 (carte UnSwipe retirée). L'étape 3 « GET YOUR TIME BACK » redevient une étape normale avec sa vraie vidéo YouTube native (Makari Espe en anglais, Felix en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Son changé (règle 0671). Livré en en et de. Étape 5 en anglais : vidéo changée (miniature TEDx avec un intervenant tiers). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -76,6 +80,44 @@
       }
      ]
     ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "FORMAS DE VOLVERTE"
+      }
+     ],
+     [
+      {
+       "t": "EXTREMADAMENTE CAPAZ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "FORMAS DE VOLVERTE"
+      }
+     ],
+     [
+      {
+       "t": "EXTREMADAMENTE CAPAZ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -124,6 +166,36 @@
      "duree": "4:09",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGC-0I9WnIvaR2kscCMbhOJ3wFG-hOQaXNdInGvdr8TQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "ARREGLA LAS COSAS",
+     "TÚ MISMO"
+    ],
+    "video": {
+     "id": "g6GWG9n6MJ0",
+     "titre": "Arreglar grifo que gotea cambio de cartucho ceramico",
+     "chaine": "Tecnico Junkers",
+     "vues": "193 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "10:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3ilWPCAitKoHC2g7Eur0dZDonTiowSvZWRBNJeyN_2A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "ARREGLA LAS COSAS",
+     "TÚ MISMO"
+    ],
+    "video": {
+     "id": "g6GWG9n6MJ0",
+     "titre": "Arreglar grifo que gotea cambio de cartucho ceramico",
+     "chaine": "Tecnico Junkers",
+     "vues": "193 k vistas",
+     "date": "hace 5 años",
+     "duree": "10:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3ilWPCAitKoHC2g7Eur0dZDonTiowSvZWRBNJeyN_2A=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -168,6 +240,34 @@
      "date": "há 4 anos",
      "duree": "9:51",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcJZnDpPpRmbcBHm8FQzEWMIrhTjJK5WR3HuL7PCU8bMAW=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LEE MÁS RÁPIDO"
+    ],
+    "video": {
+     "id": "J6ZhleRD_IE",
+     "titre": "Cómo triplicar tu velocidad lectora y potenciar tu retención?",
+     "chaine": "Adrià Solà Pastor",
+     "vues": "654 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "11:51",
+     "avatar": "https://yt3.ggpht.com/teuevM7HuT6ap1FW50v80NmmwmuNJhyKiWhznSEmFleIqPES39v7MksSKi4sLDPTn2C0u87D_g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LEE MÁS RÁPIDO"
+    ],
+    "video": {
+     "id": "J6ZhleRD_IE",
+     "titre": "Cómo triplicar tu velocidad lectora y potenciar tu retención?",
+     "chaine": "Adrià Solà Pastor",
+     "vues": "654 k vistas",
+     "date": "hace 4 años",
+     "duree": "11:51",
+     "avatar": "https://yt3.ggpht.com/teuevM7HuT6ap1FW50v80NmmwmuNJhyKiWhznSEmFleIqPES39v7MksSKi4sLDPTn2C0u87D_g=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -217,6 +317,36 @@
      "duree": "8:48",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBEKiwRwi0Fnd_43I8K9BP7JDviZrrCnjPcF2077o1K5M=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "RECUPERA",
+     "TU TIEMPO"
+    ],
+    "video": {
+     "id": "edOF63_QaiQ",
+     "titre": "Cómo reduje mi TIEMPO EN EL CELULAR un 80% 📱",
+     "chaine": "Psic. Hannah Anda",
+     "vues": "752 K visualizaciones",
+     "date": "hace 9 meses",
+     "duree": "23:11",
+     "avatar": "https://yt3.ggpht.com/yPBInZo-qK8MwVncf_ftnqhryikZ38IBavuu2TnQMLpT_jMFseujqWZTBIqdLx-5S2XEaeJyPg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "RECUPERA",
+     "TU TIEMPO"
+    ],
+    "video": {
+     "id": "edOF63_QaiQ",
+     "titre": "Cómo reduje mi TIEMPO EN EL CELULAR un 80% 📱",
+     "chaine": "Psic. Hannah Anda",
+     "vues": "752 k vistas",
+     "date": "hace 9 meses",
+     "duree": "23:11",
+     "avatar": "https://yt3.ggpht.com/yPBInZo-qK8MwVncf_ftnqhryikZ38IBavuu2TnQMLpT_jMFseujqWZTBIqdLx-5S2XEaeJyPg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -258,6 +388,32 @@
      "texte": [
       "5 minutos por dia",
       "para saber um pouco de tudo."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "SABE UN POCO",
+     "DE TODO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "SABE UN POCO",
+     "DE TODO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
      ]
     }
    }
@@ -307,6 +463,36 @@
      "date": "há 2 anos",
      "duree": "38:42",
      "avatar": "https://yt3.ggpht.com/_viLx0gDJKGq9Ed_RBTuucYEbD5VrB4IUxlvWCqh7G-OWtJd0DNlplfNPf8crI3qDbqMUOodMw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE A",
+     "DECIR QUE NO"
+    ],
+    "video": {
+     "id": "o4whiuG-Pjw",
+     "titre": "Aprende a decir \"no\" sin culpa. Walter Riso, psicólogo",
+     "chaine": "Aprendemos juntos Mex",
+     "vues": "1,8 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "6:01",
+     "avatar": "https://yt3.ggpht.com/8Q7_WN2fNYcTqXNePAnNGz57bSf-rWXHAEFNzZUTLjqJz8u7qMDWDmUaxsL-2yNqQXuvEa6y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE A",
+     "DECIR QUE NO"
+    ],
+    "video": {
+     "id": "o4whiuG-Pjw",
+     "titre": "Aprende a decir \"no\" sin culpa. Walter Riso, psicólogo",
+     "chaine": "Aprendemos juntos Mex",
+     "vues": "1.8 M de vistas",
+     "date": "hace 1 año",
+     "duree": "6:01",
+     "avatar": "https://yt3.ggpht.com/8Q7_WN2fNYcTqXNePAnNGz57bSf-rWXHAEFNzZUTLjqJz8u7qMDWDmUaxsL-2yNqQXuvEa6y=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

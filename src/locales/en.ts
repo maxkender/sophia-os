@@ -4783,10 +4783,28 @@ export const en = {
       departCompte: "started {{date}}",
       tri: "Sort by",
       tris: {
+        vues_desc: "Best to worst (28-day views)",
+        vues_asc: "Worst to best (28-day views)",
         phase: "Phase",
         cohorte_recente: "Cohort, newest first",
         cohorte_ancienne: "Cohort, oldest first",
         nom: "Name",
+      },
+      zonesPaie: {
+        filtre: "Pay zone",
+        filtreTag: "Tag",
+        zone: "Zone {{zone}}",
+        zoneTarif: "Zone {{zone}} · ${{tarif}}",
+        resume: "{{n}} poster(s) · {{actifs}} posted (7 d) · {{vues}} views (28 d) · median {{mediane}} / poster",
+        resumeSansVues: "{{n}} poster(s)",
+        perf: "{{vues}} views (28 d) · median {{mediane}} / post · {{posts}} post(s) in 7 d",
+        rang: "Rank in the country (views over the last 28 days)",
+        sansPays: "Country to set",
+        sansZoneAide: "Countries outside the pay zones (Payroll → Zones), or posters with no country on their personal account.",
+        seulementPays: "Only this country",
+        recruteurs: "Recruiters (HM, DM) · {{n}}",
+        erreur: "Pay zones unreadable ({{msg}}): everyone is under « No zone ».",
+        sansActivite: "Views over the last 28 days unavailable: ranking falls back to name.",
       },
       filtreRuul: "Site cohort only (creators from the site, paid by Mellow outside the US, by Ruul in the US) · {{n}}",
       filtreInactifs: "Inactive only (Wednesday message, nothing since)",
@@ -4813,7 +4831,7 @@ export const en = {
         erreur: "Map unavailable: {{message}}",
       },
       aideZones:
-        "The page is grouped by zone: the recruiter’s zone (countries covered), which their creators inherit. Change it from the recruiter’s profile.",
+        "The page is grouped by pay zone (A, B, C, US), then by country: the poster’s pay country (their oldest personal account). Within each country, best to worst (views over the last 28 days) by default.",
       langueRecruteur: "Language",
       languesRecruteur: "Managed languages",
       languesRecruteurAide:
@@ -10051,7 +10069,7 @@ export const en = {
     },
     // 03/12 (Max) : Mellow remplace Ruul pour la paie (sauf les posteurs US, qui restent sur Ruul).
     mellow: {
-      excuse: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid (from this Monday), set up your Mellow account below (about 10 minutes). The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
+      excuse: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid (from this Monday), set up your Mellow account below (about 10 minutes). The weeks you've already done are kept and paid on Mellow.",
       bloc: {
         titre: "To get paid every Monday, set up Mellow (once, about 10 minutes):",
         invitation: "Open the invitation email from Mellow (sent to {{email}}) and create your account from its link, with that same email. Don't change it, and don't sign up on my.mellow.io on your own.",

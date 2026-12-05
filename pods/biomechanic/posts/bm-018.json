@@ -28,7 +28,7 @@
   "titre": "Becha (Sped Up)",
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
- "notes": "Full test du 02/12 (boîte vide, rythme 2) : nouvelle accroche « Snack Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis encas (Seedream), jauge CORTISOL ; 8 éléments de F à S (le muffin et le bol de fruits de la banque écartés : photos trop faibles). Élément Calyra (slide 8, second A tier) « A Snack You Actually Logged » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : un œuf entier ≈ 6 g de protéines et ≈ 70 à 78 kcal (USDA) ; le pop-corn à l'air est une céréale complète (≈ 30 kcal la tasse, USDA) ; les baies (fraises, framboises, myrtilles) ont moins de sucre que la plupart des fruits et beaucoup de fibres (USDA) ; les fruits à coque apportent graisses insaturées, protéines et fibres, denses en calories ; le pois chiche apporte fibres et protéines végétales. Rien de médical, aucun chiffre promis.",
+ "notes": "Full test du 02/12 (boîte vide, rythme 2) : nouvelle accroche « Snack Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis encas (Seedream), jauge CORTISOL ; 8 éléments de F à S (le muffin et le bol de fruits de la banque écartés : photos trop faibles). Élément Calyra (slide 8, second A tier) « A Snack You Actually Logged » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : un œuf entier ≈ 6 g de protéines et ≈ 70 à 78 kcal (USDA) ; le pop-corn à l'air est une céréale complète (≈ 30 kcal la tasse, USDA) ; les baies (fraises, framboises, myrtilles) ont moins de sucre que la plupart des fruits et beaucoup de fibres (USDA) ; les fruits à coque apportent graisses insaturées, protéines et fibres, denses en calories ; le pois chiche apporte fibres et protéines végétales. Rien de médical, aucun chiffre promis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url.",
  "banque": {
   "images/banque/sn-chocolat.jpg": "7a43fe53-9d76-4a8f-9692-af30ccdd438c",
   "images/banque/sn-cookies.jpg": "1400edc0-55d2-4462-8e4b-1e9b294e88c5",
@@ -599,5 +599,6 @@
     ]
    }
   }
- ]
+ ],
+ "type_bleo": "full_test"
 }

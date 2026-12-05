@@ -1,0 +1,527 @@
+{
+ "id": "mm-o079",
+ "titre": "Study methods tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "study methods, ranked by what actually gets you the grade #study #mentalmaxxing #tierlist #studytips",
+  "fr": "méthodes de révision, classées selon ce qui fait vraiment la note #revisions #mentalmaxxing #tierlist #etudes",
+  "de": "Lernmethoden, danach gerankt, was wirklich die Note bringt #lernen #mentalmaxxing #tierlist #studium",
+  "tr": "ders çalışma yöntemleri, gerçekten not getirene göre #dersçalışma #mentalmaxxing #tierlist #sınav"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/6",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "study methods",
+   "fr": "méthodes",
+   "de": "Lernmethoden",
+   "tr": "ders çalışma"
+  },
+  "gros": {
+   "en": "tier list",
+   "fr": "de révision",
+   "de": "Tierlist",
+   "tr": "yöntemleri"
+  },
+  "bas": {
+   "en": "(exam season)",
+   "fr": "tier list",
+   "de": "(Prüfungsphase)",
+   "tr": "tier list"
+  },
+  "edition": {
+   "en": "exam season edition",
+   "fr": "édition partiels",
+   "de": "Prüfungsphase-Edition",
+   "tr": "sınav dönemi sürümü"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "de": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7699644186470976786/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my study system",
+  "fr": "note ma méthode",
+  "de": "bewerte meine Methode",
+  "tr": "yöntemimi puanla"
+ },
+ "pied": {
+  "en": "what’s your exam method?",
+  "fr": "c’est quoi ta méthode ?",
+  "de": "was ist deine Lernmethode?",
+  "tr": "senin yöntemin ne?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "A+ guaranteed",
+    "fr": "20/20 assuré",
+    "de": "Note 1 sicher",
+    "tr": "garanti AA"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "active recall",
+      "fr": "se tester",
+      "de": "aktives Abrufen",
+      "tr": "aktif hatırlama"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      805,
+      241,
+      99,
+      94
+     ],
+     "t": {
+      "en": "teaching|it back",
+      "fr": "réexpliquer|le cours",
+      "de": "es jemandem|erklären",
+      "tr": "birine|anlatmak"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|real books",
+      "fr": "lire de|vrais livres",
+      "de": "echte Bücher|lesen",
+      "tr": "gerçek kitap|okumak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "fr": "marche",
+    "de": "wirkt",
+    "tr": "işe yarar"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "pomodoro",
+      "fr": "pomodoro",
+      "de": "Pomodoro",
+      "tr": "pomodoro"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      742,
+      739,
+      230,
+      94
+     ],
+     "t": {
+      "en": "focus mode on",
+      "fr": "mode focus",
+      "de": "Fokus-Modus an",
+      "tr": "odak modu açık"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "fr": "téléphone dans|une autre pièce",
+      "de": "Handy in einem|anderen Raum",
+      "tr": "telefon|başka odada"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "sleep before|the exam",
+      "fr": "dormir avant|l’exam",
+      "de": "vor der Prüfung|schlafen",
+      "tr": "sınavdan önce|uyumak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "okay",
+    "fr": "correct",
+    "de": "okay",
+    "tr": "idare eder"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "10 min|of silence",
+      "fr": "10 min|de silence",
+      "de": "10 Min.|Stille",
+      "tr": "10 dk|sessizlik"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "writing the task|by hand",
+      "fr": "écrire la tâche|à la main",
+      "de": "die Aufgabe|von Hand schreiben",
+      "tr": "görevi elle|yazmak"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "studying|standing up",
+      "fr": "bosser debout",
+      "de": "im Stehen|lernen",
+      "tr": "ayakta|çalışmak"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      267,
+      239,
+      120,
+      114
+     ],
+     "t": {
+      "en": "a goal|reached",
+      "fr": "un objectif|atteint",
+      "de": "ein ziel|erreicht",
+      "tr": "ulaşılan|hedef"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "placebo",
+    "fr": "placebo",
+    "de": "Placebo",
+    "tr": "plasebo"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "rewatching|lectures",
+      "fr": "revoir|les cours",
+      "de": "Vorlesungen|nochmal schauen",
+      "tr": "dersleri|tekrar izlemek"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "buying|new pens",
+      "fr": "acheter|des stylos",
+      "de": "neue Stifte|kaufen",
+      "tr": "yeni kalem|almak"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "lofi playlists",
+      "fr": "playlists lofi",
+      "de": "Lofi-Playlists",
+      "tr": "lofi listeler"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "a coffee",
+      "fr": "un café",
+      "de": "ein Kaffee",
+      "tr": "bir kahve"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "waste of time",
+    "fr": "perte de temps",
+    "de": "Zeitverschwendung",
+    "tr": "zaman kaybı"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "pretty notes|for insta",
+      "fr": "jolies fiches|pour insta",
+      "de": "schöne Notizen|für Insta",
+      "tr": "insta için|süslü notlar"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "study-with-me|videos",
+      "fr": "vidéos|study with me",
+      "de": "Study-with-me-|Videos",
+      "tr": "study with me|videoları"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "online chess",
+      "fr": "échecs|en ligne",
+      "de": "online-|schach",
+      "tr": "online|satranç"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "vinyl|collecting",
+      "fr": "collection|de vinyles",
+      "de": "vinyl|sammeln",
+      "tr": "plak|biriktirmek"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "fail",
+   "fr": "échec assuré",
+   "de": "durchgefallen",
+   "tr": "kesin kalırsın"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "all-nighter|scrolling",
+     "fr": "nuit blanche|à scroller",
+     "de": "Durchmachen|mit Scrollen",
+     "tr": "sabaha kadar|scroll"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "“just one”|reel",
+     "fr": "« juste un »|reel",
+     "de": "„nur ein“|Reel",
+     "tr": "“sadece bir”|reels"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     764,
+     860,
+     124,
+     92
+    ],
+    "t": {
+     "en": "gaming|“breaks”",
+     "fr": "« pauses »|gaming",
+     "de": "Gaming-|„Pausen“",
+     "tr": "oyun|“molası”"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "de": "deine Wahl|(kommentiere)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 19/11 : full test (les lignes G1 de la boîte étaient refusées en accroche_voisine), accroche « X tier list », thème révisions. Langues en, fr, de, tr ; couverture propre à chaque langue (en classique to-do, fr collage single tasking, de classique disque, tr collage icône bloquer). cta A bis (2e case du S+)."
+}

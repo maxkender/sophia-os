@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o320",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "25ff4493-1351-41fb-9261-3790ace00126",
+  "titre": "how i use the first 5 minutes of every class #studytok #studytips #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [
+    "25ff4493-1351-41fb-9261-3790ace00126"
+  ],
+  "notes": "Déclinaison G1 de 25ff4493 (notre full test cs-o247, devenu gagnant), ligne 3 de la boîte, 1re déclinaison de la famille. Accroche du parent mot pour mot. Gestes neufs, aucun de cs-o247. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "e9bcdd4b",
+      "texte_overlay": "how i use the first 5 minutes\nof every class",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "eeef01da",
+      "texte_overlay": "phone in my bag before i sit down.\nnot on the desk.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f0ffdeac",
+      "texte_overlay": "i check the board for the lesson title.\nand write it before the teacher says it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "e4e77aab",
+      "texte_overlay": "i ask my neighbour what they understood last time.\n30 seconds, both of us remember.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "47dc6811",
+      "texte_overlay": "i drink some water.\nawake brain, ready brain.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "35081a10",
+      "texte_overlay": "i think of something i know about today's topic.\nthat's how i'm the one who gets the references.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "i think of something i know about today's topic,\noften from a micro-learning app like the Sophia app.\nthat's how i'm the one who gets the references."
+    },
+    {
+      "position": 7,
+      "media_id": "0fcc5975",
+      "texte_overlay": "and i sit up.\nthe lesson starts now, not in 10 minutes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+ "id": "pa-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7467103607469493526",
+  "vues": 103300,
+  "publie_le": "2025-02-03",
+  "accroche": "Tu veux un dos large ? Alors essaye cette séance >>>>"
+ },
+ "titre": {
+  "fr": "Tu veux un dos large ?",
+  "en": "Want a wider back?",
+  "hu": "Szélesebb hátat szeretnél?",
+  "sr": "Želiš šira leđa?",
+  "it": "Vuoi una schiena più ampia?",
+  "ro": "Vrei un spate mai lat?",
+  "pt-BR": "Quer costas mais largas?"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance dos 💪\n\n#dos #muscu #dosworkout #salledesport #pourtoi",
+  "en": "save it for your next back day 💪\n\n#backworkout #gymgirl #back #gym #fyp",
+  "hu": "mentsd el a következő hátedzésedre 💪\n\n#hátedzés #edzőterem #edzés #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening leđa 💪\n\n#leđa #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento schiena 💪\n\n#schiena #palestra #allenamento #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de spate 💪\n\n#spate #sala #antrenament #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de costas 💪\n\n#costas #academia #treino #fitness #fyp"
+ },
+ "musique": {
+  "titre": "GLORY - Slowed",
+  "url": "https://www.tiktok.com/music/GLORY-Slowed-7371369629954721808"
+ },
+ "notes": "Preuve : « Tu veux un dos large ? Alors essaye cette séance >>>> » (103,3 k vues, 03/02/2025). Remake SANS IA : sa couverture et 3 de ses 5 exercices au pixel près (images/source/7467103607469493526) ; sa slide 4 est laissée (son titre mord la poulie), sa slide 5 aussi (ses répétitions touchent la tête du dessin). Ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée. Page Calyra ajoutée en 3e, au milieu (« Le dos se construit aussi à table ») : un dos plus large, c’est du muscle, qui a besoin de protéines ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7467103607469493526/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7467103607469493526",
+   "slide": 1
+  },
+  "images/source/7467103607469493526/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7467103607469493526",
+   "slide": 2
+  },
+  "images/source/7467103607469493526/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7467103607469493526",
+   "slide": 3
+  },
+  "images/source/7467103607469493526/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7467103607469493526",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7467103607469493526/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      60,
+      1058,
+      960,
+      92
+     ],
+     "taille": 66
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      200,
+      1205,
+      680,
+      106
+     ],
+     "taille": 40
+    }
+   ],
+   "fr": {
+    "q": "Tu veux un dos large ?",
+    "a": "Alors essaye cette séance\n>>>>"
+   },
+   "en": {
+    "q": "Want a wider back?",
+    "a": "Then try this workout\n>>>>"
+   },
+   "hu": {
+    "q": "Szélesebb hátat szeretnél?",
+    "a": "Akkor próbáld ki ezt az edzést\n>>>>"
+   },
+   "sr": {
+    "q": "Želiš šira leđa?",
+    "a": "Onda probaj ovaj trening\n>>>>"
+   },
+   "it": {
+    "q": "Vuoi una schiena più ampia?",
+    "a": "Allora prova questo allenamento\n>>>>"
+   },
+   "ro": {
+    "q": "Vrei un spate mai lat?",
+    "a": "Atunci încearcă acest antrenament\n>>>>"
+   },
+   "pt-BR": {
+    "q": "Quer costas mais largas?",
+    "a": "Então tenta esse treino\n>>>>"
+   }
+  },
+  {
+   "image": "images/source/7467103607469493526/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      437,
+      960,
+      74
+     ],
+     "taille": 55
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      380,
+      506,
+      320,
+      56
+     ],
+     "taille": 47
+    }
+   ],
+   "fr": {
+    "t": "Tirage vertical prise large",
+    "r": "4x10reps"
+   },
+   "en": {
+    "t": "Wide-grip lat pulldown",
+    "r": "4x10 reps"
+   },
+   "hu": {
+    "t": "Széles fogású lehúzás",
+    "r": "4x10 ism."
+   },
+   "sr": {
+    "t": "Povlačenje širokim hvatom",
+    "r": "4x10 pon."
+   },
+   "it": {
+    "t": "Lat machine presa larga",
+    "r": "4x10 rip."
+   },
+   "ro": {
+    "t": "Tracțiuni la helcometru, priză largă",
+    "r": "4x10 rep."
+   },
+   "pt-BR": {
+    "t": "Puxada alta pegada aberta",
+    "r": "4x10 rep."
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Le dos se construit aussi à table",
+    "c": "un dos plus large, c’est du muscle, et le muscle a besoin de protéines : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Your back is built at the table too",
+    "c": "a wider back is muscle, and muscle needs protein: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A hátad az asztalnál is épül",
+    "c": "a szélesebb hát izom, az izomnak pedig fehérje kell: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Leđa se grade i za stolom",
+    "c": "šira leđa su mišići, a mišićima trebaju proteini: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "La schiena si costruisce anche a tavola",
+    "c": "una schiena più ampia è muscolo, e il muscolo ha bisogno di proteine: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Spatele se construiește și la masă",
+    "c": "un spate mai lat înseamnă mușchi, iar mușchii au nevoie de proteine: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "As costas também se constroem à mesa",
+    "c": "costas mais largas são músculo, e músculo precisa de proteína: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7467103607469493526/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      425,
+      960,
+      74
+     ],
+     "taille": 55
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      380,
+      494,
+      320,
+      56
+     ],
+     "taille": 46
+    }
+   ],
+   "fr": {
+    "t": "Rowing assis à la machine",
+    "r": "4x10reps"
+   },
+   "en": {
+    "t": "Seated machine row",
+    "r": "4x10 reps"
+   },
+   "hu": {
+    "t": "Ülő evezés gépen",
+    "r": "4x10 ism."
+   },
+   "sr": {
+    "t": "Veslanje na mašini sedeći",
+    "r": "4x10 pon."
+   },
+   "it": {
+    "t": "Rematore alla macchina",
+    "r": "4x10 rip."
+   },
+   "ro": {
+    "t": "Ramat la aparat, așezat",
+    "r": "4x10 rep."
+   },
+   "pt-BR": {
+    "t": "Remada sentada na máquina",
+    "r": "4x10 rep."
+   }
+  },
+  {
+   "image": "images/source/7467103607469493526/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      438,
+      960,
+      66
+     ],
+     "taille": 55
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      460,
+      512,
+      215,
+      58
+     ],
+     "taille": 48
+    }
+   ],
+   "fr": {
+    "t": "Pull over à la poulie haute",
+    "r": "4x15reps"
+   },
+   "en": {
+    "t": "Cable pullover",
+    "r": "4x15 reps"
+   },
+   "hu": {
+    "t": "Csigás pullover",
+    "r": "4x15 ism."
+   },
+   "sr": {
+    "t": "Pulover na gornjoj sajli",
+    "r": "4x15 pon."
+   },
+   "it": {
+    "t": "Pullover al cavo alto",
+    "r": "4x15 rip."
+   },
+   "ro": {
+    "t": "Pullover la helcometru",
+    "r": "4x15 rep."
+   },
+   "pt-BR": {
+    "t": "Pullover na polia alta",
+    "r": "4x15 rep."
+   }
+  }
+ ]
+}

@@ -4795,10 +4795,28 @@ export const fr = {
       departCompte: "départ {{date}}",
       tri: "Trier par",
       tris: {
+        vues_desc: "Du meilleur au pire (vues 28 j)",
+        vues_asc: "Du pire au meilleur (vues 28 j)",
         phase: "Phase",
         cohorte_recente: "Cohorte, la plus récente d'abord",
         cohorte_ancienne: "Cohorte, la plus ancienne d'abord",
         nom: "Nom",
+      },
+      zonesPaie: {
+        filtre: "Zone de paie",
+        filtreTag: "Tag",
+        zone: "Zone {{zone}}",
+        zoneTarif: "Zone {{zone}} · {{tarif}} $",
+        resume: "{{n}} posteur(s) · {{actifs}} ont posté (7 j) · {{vues}} vues (28 j) · médiane {{mediane}} / posteur",
+        resumeSansVues: "{{n}} posteur(s)",
+        perf: "{{vues}} vues (28 j) · médiane {{mediane}} / post · {{posts}} post(s) en 7 j",
+        rang: "Rang dans le pays (vues des 28 derniers jours)",
+        sansPays: "Pays à renseigner",
+        sansZoneAide: "Pays hors des zones de paie (Payroll → Zones), ou posteur sans pays sur son compte perso.",
+        seulementPays: "Seulement ce pays",
+        recruteurs: "Recruteurs (HM, DM) · {{n}}",
+        erreur: "Zones de paie illisibles ({{msg}}) : tout le monde est rangé en « Sans zone ».",
+        sansActivite: "Vues des 28 derniers jours indisponibles : le classement retombe sur le nom.",
       },
       filtreRuul: "Seulement la cohorte du site (créateurs venus du site, payés par Mellow hors US, par Ruul aux US) · {{n}}",
       filtreInactifs: "Seulement les inactifs (message du mercredi, rien depuis)",
@@ -4825,7 +4843,7 @@ export const fr = {
         erreur: "Carte indisponible : {{message}}",
       },
       aideZones:
-        "La page est rangée par zone : celle du recruteur (pays gérés), dont ses créateurs héritent. La zone se change depuis la fiche du recruteur.",
+        "La page est rangée par zone de paie (A, B, C, US), puis par pays : le pays de paie du posteur (son plus ancien compte perso). Dans chaque pays, du meilleur au pire (vues des 28 derniers jours) par défaut.",
       langueRecruteur: "Langue",
       languesRecruteur: "Langues gérées",
       languesRecruteurAide:
@@ -10063,7 +10081,7 @@ export const fr = {
     },
     // 03/12 (Max) : Mellow remplace Ruul pour la paie (sauf les posteurs US, qui restent sur Ruul).
     mellow: {
-      excuse: "Nous sommes désolés : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow. Pour continuer d'être payé·e (dès ce lundi), configure ton compte Mellow ci-dessous (environ 10 minutes). Les semaines déjà faites sont gardées et payées sur Mellow, et les bonus de performance (si tu y as droit) vont à ceux qui passent sur Mellow et continuent avec nous.",
+      excuse: "Nous sommes désolés : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow. Pour continuer d'être payé·e (dès ce lundi), configure ton compte Mellow ci-dessous (environ 10 minutes). Les semaines déjà faites sont gardées et payées sur Mellow.",
       bloc: {
         titre: "Pour être payé·e chaque lundi, configure Mellow (une fois, environ 10 minutes) :",
         invitation: "Ouvre l'email d'invitation de Mellow (envoyé à {{email}}) et crée ton compte depuis son lien, avec ce même email. Ne le change pas, et ne t'inscris pas seul·e sur my.mellow.io.",

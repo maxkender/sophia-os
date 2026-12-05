@@ -194,7 +194,22 @@ function killSelonSemaine(e: EntreeVendredi, apify: PreuveApify | null, lundi: s
   return { decision: "kill_pay", drapeaux: [] };
 }
 
+/** 05/12 (Max) : les comptes américains coûtent cher, Max décide lui-même de chacun, chaque semaine. */
+export function estAmericain(e: Pick<EntreeVendredi, "pays">): boolean {
+  return (e.pays ?? "").trim().toUpperCase() === "US";
+}
+
 export function classerCompte(e: EntreeVendredi, apify: PreuveApify | null, o: { lundi: string; seuils?: Seuils }): Classement {
+  const r = classerSansPays(e, apify, o);
+  return estAmericain(e) ? { ...r, drapeaux: [...r.drapeaux, "us"] } : r;
+}
+
+/** Une ligne américaine sans décision de Max n'est jamais exécutée (le compte reste). */
+export function attendMax(l: { drapeaux?: string[] | null; decision_max?: string | null }): boolean {
+  return (l.drapeaux ?? []).includes("us") && !l.decision_max;
+}
+
+function classerSansPays(e: EntreeVendredi, apify: PreuveApify | null, o: { lundi: string; seuils?: Seuils }): Classement {
   const s = o.seuils ?? SEUILS_DEFAUT;
   const r = classerBrut(e, apify, o.lundi, s);
   // Upwork sans contrat relié : jamais de Kill (Max décide).
@@ -374,6 +389,7 @@ export interface LigneResume {
   decision_finale: Decision;
   executable: boolean;
   drapeaux?: string[] | null;
+  decision_max?: string | null;
 }
 
 export const LIEN_PAGE = "https://sophia-marketing-orga.vercel.app/admin/auto/decisions?vue=vendredi";
@@ -394,6 +410,16 @@ export function texteResume(lignes: readonly LigneResume[], lundi: string, lien 
     `Pas sûr (gardés si tu ne décides rien) : ${pasSur}`,
   ];
   if (inactifs) morceaux.push(`Inactifs (arrêtés par les inactifs automatiques) : ${inactifs}`);
+  const us = ex.filter((l) => (l.drapeaux ?? []).includes("us"));
+  if (us.length) {
+    const aTrancher = us.filter((l) => attendMax(l));
+    const proposes = aTrancher.filter((l) => l.decision_finale !== "keep");
+    morceaux.push(
+      `🇺🇸 Américains : ${us.length} comptes, ${aTrancher.length} sans ta décision` +
+        (proposes.length ? ` (dont ${proposes.length} proposés au kill ou à recréer : ${proposes.map((l) => `@${l.handle ?? "?"} ${l.decision_finale}`).slice(0, 15).join(", ")})` : "") +
+        ". Sans décision de ta part, rien n'est exécuté pour eux.",
+    );
+  }
   morceaux.push("Exécution samedi 18 h (Paris). Pour changer une décision : " + lien);
   return morceaux.join("\n");
 }

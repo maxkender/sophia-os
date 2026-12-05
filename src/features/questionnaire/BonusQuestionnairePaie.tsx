@@ -8,6 +8,7 @@ import { lireBonusQuestionnaire } from "./api";
 
 const jjmm = (iso: string) => `${iso.slice(8, 10)}/${iso.slice(5, 7)}`;
 // 20/11 (Max) : validé d'avance (5 $ par questionnaire terminé, un par posteur, 150 $ au plus).
+// 05/12 (Max) : 2e vague à 3 $ (30 posteurs, 90 $ au plus), le montant est celui du pop-up.
 const STATUT: Record<string, string> = { a_valider: "validé, part lundi", a_payer: "à payer", paye: "payé", retire: "retiré" };
 
 /**
@@ -25,10 +26,10 @@ export function BonusQuestionnairePaie() {
     <Card data-testid="bonus-questionnaire">
       <CardHeader className="pb-2">
         <CardTitle className="flex items-center gap-2 text-base">
-          Bonus questionnaire <Badge variant="secondary">{ouverts.length} à payer · {total} $ / 150 $</Badge>
+          Bonus questionnaire <Badge variant="secondary">{ouverts.length} à payer · {total} $</Badge>
         </CardTitle>
         <CardDescription>
-          5 $ par questionnaire « top posters » terminé, un par posteur, validé d'avance (150 $ au plus), ajouté à la paie du lundi suivant.
+          5 $ par questionnaire « top posters » terminé (2e vague : 3 $), un par posteur, validé d'avance (plafonds : 150 $ vague 1, 90 $ vague 2), ajouté à la paie du lundi suivant.
           Upwork : il part avec les bonus du lundi (« Tout envoyer »). Mellow (hors US) : dans le lot Mellow du lundi. Ruul (US) : dans le lot Ruul du lundi.
         </CardDescription>
       </CardHeader>

@@ -4,7 +4,7 @@ import { DecisionPreparee } from "@/features/ckd/decisions/DecisionPreparee";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { Link, useSearchParams } from "react-router-dom";
-import { HelpCircle, MapPin, Plus, Search, UserPlus, X } from "lucide-react";
+import { ChevronRight, HelpCircle, MapPin, Plus, Search, UserPlus, X } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -22,18 +22,12 @@ import { cn, messageErreur } from "@/lib/utils";
 import { badgeManager, estRoleManager, useAuth } from "@/features/auth/AuthContext";
 import { CompteursPhases, ListeCreateursSuivi } from "@/features/hiring/SuiviCreateurs";
 import { AvatarProfil } from "@/features/hiring/AvatarProfil";
-import type { ZoneCarte } from "@/features/hiring/carteZones";
 import { equipesParDm, hmsDuDm, nomProfil, resumeHm, type EquipeDm } from "@/features/hiring/suiviEquipe";
 import {
-  CLE_SANS_ZONE,
   ZONE_LONGUEUR_MAX,
-  cleZone,
   normaliserZone,
-  regrouperParZone,
   zoneDuCreateur,
   zonesConnues,
-  type BlocRecruteur,
-  type GroupeZone,
 } from "@/features/hiring/zones";
 import { CompteEditor, PostsParJourCompte } from "@/features/moteur/CompteEditor";
 import { ChampsContactPoster } from "@/features/moteur/ChampsContactPoster";
@@ -112,7 +106,7 @@ import { drapeauLangue, langueInitiale, nomLangue } from "@/features/moteur/lang
 import { drapeauPays, estCodePays, nomPaysIso, paysTries } from "@/features/moteur/pays";
 import { WarmupBadge } from "@/features/moteur/WarmupBadge";
 import { EtapeBadge, QualiteBadge } from "@/features/moteur/EtapeBadge";
-import { compterEtapes, ETAPES, etapeCompte, qualiteAffichee, type Etape, type EtatEtape } from "@/features/moteur/etapes";
+import { ETAPES, etapeCompte, qualiteAffichee, type Etape, type EtatEtape } from "@/features/moteur/etapes";
 import { lireEtapesComptes, lirePosteursAyantPublie } from "@/features/moteur/etapesApi";
 import { compteActif, repartirArchive } from "@/features/archive/archive";
 import { SectionArchive, type LigneArchive } from "@/features/archive/SectionArchive";
@@ -127,9 +121,31 @@ import type {
 import { localeDate } from "@/locales/localeDate";
 import { BoutonDelierSlack } from "@/features/slack/BoutonDelierSlack";
 import { VueTableauPosteurs } from "@/features/posteurs/VueTableauPosteurs";
+import { VueAnalysePosteurs, type LigneBase } from "@/features/posteurs/VueAnalysePosteurs";
+import type { Libelles } from "@/features/posteurs/analyse";
+import { plateformeDe, useIdsMellow, useIdsRuul } from "@/features/ruul/canal";
+import { nomApplication } from "@/features/moteur/applications";
+import { Replie } from "@/components/ui/replie";
+import { lireActivitePosteurs } from "@/features/posteurs/analyseApi";
+import {
+  comparerPerf,
+  ORDRE_ZONES,
+  paysPaie,
+  regrouperParZonePaie,
+  resumer,
+  SANS_PAYS,
+  SANS_ZONE,
+  tagsPresents,
+  vuesCourtes,
+  zoneDuPays,
+  type GroupePays,
+  type GroupeZonePaie,
+  type PerfPosteur,
+  type ResumeGroupe,
+  type ZonesPaieLues,
+} from "@/features/posteurs/zonesPaie";
+import { lireTagsPosteurs, lireZonesPaiePosteurs } from "@/features/posteurs/zonesPaieApi";
 
-// Carte des zones : d3-geo et le fond de carte dans un morceau à part.
-const CarteZones = React.lazy(() => import("@/features/hiring/CarteZones"));
 
 const selectClass =
   "h-9 w-full rounded-md border border-input bg-background px-3 text-sm shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring";
@@ -790,25 +806,28 @@ export function AdminPostersPage() {
   // les recrues sont sur Recruitment Automation → Onboarding posters.
   const ayantPoste = useQuery({ queryKey: ["posters", "ayant-publie"], queryFn: lirePosteursAyantPublie });
   const idsInactifs = React.useMemo(() => new Set((inactifs.data ?? []).map((i) => i.poster_id)), [inactifs.data]);
-  // Zone de recrutement (clé `cleZone`, ou CLE_SANS_ZONE) ; "" = toutes.
-  const [filtreZone, setFiltreZone] = React.useState("");
-  // Zone survolée sur la carte ou sur sa puce : les deux se répondent.
-  const [zoneSurvolee, setZoneSurvolee] = React.useState<string | null>(null);
-  // Une zone renommée, vidée ou sans plus aucun recruteur ne doit pas laisser
-  // la page vide derrière un filtre qui s'affiche « Toutes » : un filtre qui
-  // ne désigne plus aucune zone connue ne filtre plus rien.
-  const filtreZoneEffectif =
-    filtreZone === CLE_SANS_ZONE || zonesExistantes.some((z) => cleZone(z) === filtreZone)
-      ? filtreZone
-      : "";
+  // 05/12 (Max) : plus de rangement par HM. La liste se range par zone de paie (A, B, C, US), puis par pays ;
+  // le pays est celui de la paie (plus ancien compte perso), la zone celle de zones_paie_pays.
+  const zonesPaie = useQuery({ queryKey: ["zones-paie-posteurs"], queryFn: lireZonesPaiePosteurs, retry: false, staleTime: 300_000 });
+  // « Du meilleur au pire » : les vues des 28 derniers jours (posteurs_analyse, 0962), la mesure de la vue Analyse.
+  const activite = useQuery({ queryKey: ["posteurs-analyse"], queryFn: lireActivitePosteurs, retry: false, staleTime: 60_000 });
+  // Tags des profils (colonne profiles.tags, peut-être pas encore en base : carte vide, filtre caché).
+  const tagsProfils = useQuery({ queryKey: ["posteurs-tags"], queryFn: lireTagsPosteurs, retry: false, staleTime: 300_000 });
+  const [filtreTag, setFiltreTag] = React.useState("");
   const [recherche, setRecherche] = React.useState("");
   // Cohorte et tri dans l'adresse : un lien partagé ouvre la même cohorte.
   const [params, setParams] = useSearchParams();
   const filtreCohorte = params.get("cohorte") ?? "";
+  // Zone de paie (« A », « B »…, ou SANS_ZONE) ; "" = toutes. Dans l'adresse, comme la cohorte.
+  const filtreZonePaie = params.get("zone") ?? "";
   // 17/11 (Max) : la vue tableau (labels × pays), dans l'adresse comme les autres filtres.
   const vueTableau = params.get("vue") === "tableau";
+  // 04/12 (Max) : la vue « Analyse » (une ligne par posteur, filtres combinables, totaux), dans l'adresse aussi.
+  const vueAnalyse = params.get("vue") === "analyse";
+  const idsRuul = useIdsRuul();
+  const idsMellow = useIdsMellow();
   const triParam = params.get("tri") as TriPosters | null;
-  const tri: TriPosters = triParam && TRIS_POSTERS.includes(triParam) ? triParam : "phase";
+  const tri: TriPosters = triParam && TRIS_POSTERS.includes(triParam) ? triParam : "vues_desc";
   const majParam = (cle: string, valeur: string) =>
     setParams(
       (avant) => {
@@ -887,8 +906,6 @@ export function AdminPostersPage() {
     },
     [comptesParPoster, etatCompte],
   );
-  /** Filtre d'étape choisi en cliquant un compteur, par recruteur. */
-  const [etapeParHm, setEtapeParHm] = React.useState<Record<string, readonly Etape[] | undefined>>({});
   const lundiParCompte = React.useMemo(() => {
     const m = new Map<string, string | null>();
     for (const c of comptes.data ?? []) {
@@ -1397,8 +1414,19 @@ export function AdminPostersPage() {
     actif: 2,
   };
 
+  const zonesLues: ZonesPaieLues = zonesPaie.data ?? { tarifs: new Map(), zoneDuPays: new Map() };
+  /** Le pays de paie d'un posteur : son plus ancien compte perso (paie_pays_posteur, 0361). */
+  const paysPaieDe = (posterId: string) => paysPaie(comptesParPoster.get(posterId) ?? []);
+  const perfDe = (posterId: string): PerfPosteur | null => {
+    const a = activite.data?.get(posterId);
+    return a ? { vues28: a.vues28, mediane28: a.vuesMediane28, posts7: a.posts7 } : null;
+  };
+
   const rechercheNormalisee = sansAccents(recherche.trim());
-  const matchCreateur = (p: PosterProfil) => {
+  const dansZonePaie = (p: PosterProfil) => !filtreZonePaie || zoneDuPays(paysPaieDe(p.id), zonesLues) === filtreZonePaie;
+  /** Tous les filtres sauf la zone de paie (les puces de zone comptent avec). */
+  const matchHorsZone = (p: PosterProfil) => {
+    if (filtreTag && !(tagsProfils.data?.get(p.id) ?? []).includes(filtreTag)) return false;
     if (filtreEtapes.size > 0 && !filtreEtapes.has(etatCreateur(p).etape)) return false;
     if (filtreRuul && !zonesCohorteRuul?.has(p.id)) return false;
     if (filtreInactifs && !idsInactifs.has(p.id)) return false;
@@ -1454,6 +1482,13 @@ export function AdminPostersPage() {
     [...liste].sort((a, b) => {
       const parNom = () => nomAffiche(a).localeCompare(nomAffiche(b), "fr");
       if (tri === "nom") return parNom();
+      if (tri === "vues_desc" || tri === "vues_asc") {
+        // Sans mesure (pas encore publié, ou 0962 absente) : toujours en dernier.
+        const pa = perfDe(a.id);
+        const pb = perfDe(b.id);
+        if (!pa !== !pb) return pa ? -1 : 1;
+        return (tri === "vues_desc" ? comparerPerf(pa, pb) : comparerPerf(pb, pa)) || parNom();
+      }
       if (tri === "cohorte_recente" || tri === "cohorte_ancienne") {
         return comparerCohortes(cohorteDe(a.id), cohorteDe(b.id), tri === "cohorte_recente") || parNom();
       }
@@ -1485,6 +1520,8 @@ export function AdminPostersPage() {
     filtreRuul ||
     filtreInactifs ||
     Boolean(filtreCohorte) ||
+    Boolean(filtreZonePaie) ||
+    Boolean(filtreTag) ||
     Boolean(rechercheNormalisee);
   const recruteurCherche = (r: PosterProfil) =>
     Boolean(rechercheNormalisee) &&
@@ -1503,6 +1540,23 @@ export function AdminPostersPage() {
     if (siens.some((c) => !c.pays)) nbSansPays += 1;
   }
   const nbRuulEnPlace = zonesCohorteRuul ? posteursEnPlace.filter((p) => zonesCohorteRuul.has(p.id)).length : 0;
+  // Zones de paie proposées : A, B, C, US (et toute autre zone en base), puis « Sans zone ».
+  const zonesOptions = [
+    ...[...zonesLues.tarifs.keys()].sort((a, b) => {
+      const ra = ORDRE_ZONES.indexOf(a);
+      const rb = ORDRE_ZONES.indexOf(b);
+      return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb) || a.localeCompare(b);
+    }),
+    SANS_ZONE,
+  ];
+  const libelleZonePaie = (z: string) =>
+    z === SANS_ZONE
+      ? t("posters.sansZone")
+      : zonesLues.tarifs.has(z)
+        ? t("posters.zonesPaie.zoneTarif", { zone: z, tarif: zonesLues.tarifs.get(z) })
+        : t("posters.zonesPaie.zone", { zone: z });
+  // Le filtre de tags n'apparaît que si un posteur au moins en a un.
+  const tagsOptions = tagsPresents(tagsProfils.data ?? new Map<string, string[]>(), posteursEnPlace.map((p) => p.id));
 
   const barreFiltres = (
     <div className="grid gap-3 rounded-lg border bg-muted/20 p-3 sm:grid-cols-2 lg:grid-cols-6">
@@ -1521,22 +1575,34 @@ export function AdminPostersPage() {
         </div>
       </div>
       <div className="space-y-1">
-        <Label htmlFor="filtreZone">{t("posters.filtreZone")}</Label>
+        <Label htmlFor="filtreZonePaie">{t("posters.zonesPaie.filtre")}</Label>
         <select
-          id="filtreZone"
+          id="filtreZonePaie"
           className={selectClass}
-          value={filtreZoneEffectif}
-          onChange={(e) => setFiltreZone(e.target.value)}
+          value={filtreZonePaie}
+          onChange={(e) => majParam("zone", e.target.value)}
         >
           <option value="">{t("posters.toutesZones")}</option>
-          {zonesExistantes.map((z) => (
-            <option key={z} value={cleZone(z)}>
-              {z}
+          {zonesOptions.map((z) => (
+            <option key={z} value={z}>
+              {libelleZonePaie(z)}
             </option>
           ))}
-          <option value={CLE_SANS_ZONE}>{t("posters.sansZone")}</option>
         </select>
       </div>
+      {tagsOptions.length > 0 && (
+        <div className="space-y-1">
+          <Label htmlFor="filtreTag">{t("posters.zonesPaie.filtreTag")}</Label>
+          <select id="filtreTag" className={selectClass} value={filtreTag} onChange={(e) => setFiltreTag(e.target.value)}>
+            <option value="">{t("posters.filtreTous")}</option>
+            {tagsOptions.map((tag) => (
+              <option key={tag} value={tag}>
+                {tag}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
       <div className="space-y-1.5 sm:col-span-2 lg:col-span-6">
         <span className="flex flex-wrap items-baseline gap-2">
           <Label>{t("etapes.filtre")}</Label>
@@ -1681,7 +1747,7 @@ export function AdminPostersPage() {
           id="triPosters"
           className={selectClass}
           value={tri}
-          onChange={(e) => majParam("tri", e.target.value === "phase" ? "" : e.target.value)}
+          onChange={(e) => majParam("tri", e.target.value === "vues_desc" ? "" : e.target.value)}
         >
           {TRIS_POSTERS.map((x) => (
             <option key={x} value={x}>
@@ -1759,37 +1825,18 @@ export function AdminPostersPage() {
       return { hmId, titre: hm ? nomAffiche(hm) : t("posters.sansRecruteur"), lignes };
     })
     .sort((a, b) => a.titre.localeCompare(b.titre, "fr"));
-  // Zone → recruteur → créateurs. La zone est celle du RECRUTEUR (master list
-  // Notion), dont ses créateurs héritent — pas la langue des comptes.
-  const parZone = regrouperParZone(avecArchive ? tous : tousHorsArchive, {
-    garderCreateur: matchCreateur,
-    filtreActif: filtreListe,
-    garderRecruteur: recruteurCherche,
+  // 05/12 (Max) : zone de paie → pays → créateurs, du meilleur au pire par défaut. Plus de bloc par HM : le HM
+  // reste sur la fiche, la recherche le trouve toujours (son nom, son email).
+  const baseListe = avecArchive ? tousCreateurs : createursActifs;
+  const candidatsHorsZone = baseListe.filter(matchHorsZone);
+  const groupesPaie = regrouperParZonePaie(
+    candidatsHorsZone.filter(dansZonePaie),
+    (p) => paysPaieDe(p.id),
+    zonesLues,
     trierCreateurs,
-    zonesCohorteRuul,
-  });
-  // Carte : toutes les zones, filtres ignorés — un filtre ne repeint pas la
-  // carte, il ne fait que mettre sa zone en avant.
-  const zonesCarte: ZoneCarte[] = regrouperParZone(tousHorsArchive, { zonesCohorteRuul }).zones.map((g) => ({
-    cle: g.cle,
-    zone: g.zone ?? "",
-    compteurs: g.compteurs,
-    recruteurs: g.recruteurs.map((b) => ({
-      id: b.recruteur.id,
-      nom: nomAffiche(b.recruteur),
-      role: b.recruteur.role,
-      photoUrl: b.recruteur.photo_url ?? null,
-      actif: b.recruteur.is_active,
-      createurs: b.compteursEquipe.total,
-    })),
-  }));
-  // Équipe d'un DM (ses créateurs + ceux de ses HM), filtres ignorés : le
-  // résumé que l'ancien arbre DM → HM donnait en tête de chaque DM.
+  );
+  // Équipe d'un DM (ses créateurs + ceux de ses HM), filtres ignorés : le résumé de sa fiche.
   const equipeDm = new Map<string, EquipeDm>(equipesParDm(tousHorsArchive).map((e) => [e.dm.id, e]));
-  const groupesZone: GroupeZone[] = [
-    ...parZone.zones,
-    ...(parZone.sansZone ? [parZone.sansZone] : []),
-  ];
 
   /** Part des créateurs du recruteur en BIEN ou STAR (null s'il n'en a aucun). */
   const partBienRecruteur = (recId: string): number | null => {
@@ -1844,7 +1891,8 @@ export function AdminPostersPage() {
     );
   };
 
-  const carteCreateur = (poster: PosterProfil) => {
+  const carteCreateur = (poster: PosterProfil, rang?: number) => {
+    const perf = perfDe(poster.id);
     // Les comptes dormants sont dans l'Archive, pas sur la carte (sauf un
     // posteur de l'Archive, montré par le filtre Dormant / Stopped).
     const siens = comptesParPoster.get(poster.id) ?? [];
@@ -1868,6 +1916,11 @@ export function AdminPostersPage() {
         <div className="flex items-start justify-between gap-2">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
+              {rang !== undefined && (
+                <span className="text-xs font-semibold tabular-nums text-muted-foreground" title={t("posters.zonesPaie.rang")}>
+                  #{rang}
+                </span>
+              )}
               <span className="text-sm font-semibold tracking-tight">{nomAffiche(poster)}</span> <BadgePosteur posterId={poster.id} />
               {!poster.is_active && <Badge variant="secondary">{t("posters.disabled")}</Badge>}
               {cohorte && semaine !== null && (
@@ -1879,6 +1932,24 @@ export function AdminPostersPage() {
               )}
             </div>
             <p className="truncate text-[11px] text-muted-foreground">{poster.email}</p>
+            {perf && (
+              <p className="text-[11px] tabular-nums text-muted-foreground" data-testid="perf-posteur">
+                {t("posters.zonesPaie.perf", {
+                  vues: vuesCourtes(perf.vues28),
+                  mediane: vuesCourtes(perf.mediane28),
+                  posts: perf.posts7,
+                })}
+              </p>
+            )}
+            {(tagsProfils.data?.get(poster.id) ?? []).length > 0 && (
+              <div className="mt-1 flex flex-wrap gap-1">
+                {tagsProfils.data!.get(poster.id)!.map((tag) => (
+                  <Badge key={tag} variant="outline" className="text-[10px]">
+                    {tag}
+                  </Badge>
+                ))}
+              </div>
+            )}
           </div>
           <span className="shrink-0 text-[11px] text-muted-foreground">
             {t("posters.nbComptes", { n: liste.length })}
@@ -1931,12 +2002,16 @@ export function AdminPostersPage() {
     );
   };
 
-  const grille = (membres: PosterProfil[], type: "recruteur" | "createur") =>
+  const grille = (membres: PosterProfil[], type: "recruteur" | "createur", avecRang = false) =>
     membres.length === 0 ? (
       <p className="text-xs text-muted-foreground">{t("posters.aucunCreateur")}</p>
     ) : (
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-        {membres.map((p) => (type === "recruteur" ? carteRecruteur(p) : carteCreateur(p)))}
+        {membres.map((p, i) =>
+          type === "recruteur"
+            ? carteRecruteur(p)
+            : carteCreateur(p, avecRang && (tri === "vues_desc" || tri === "vues_asc") ? i + 1 : undefined),
+        )}
       </div>
     );
 
@@ -1962,118 +2037,71 @@ export function AdminPostersPage() {
     </section>
   );
 
-  /** Un recruteur et ses créateurs, dans sa zone. */
-  const blocRecruteur = (bloc: BlocRecruteur) => {
-    const r = bloc.recruteur;
-    const badge = badgeManager(r.role);
-    const equipe = r.role === "directing_manager" ? equipeDm.get(r.id) : undefined;
-    // Un filtre de créateurs réduit la liste : dire combien sont affichés,
-    // les compteurs restant ceux de toute l'équipe.
-    const etapesChoisies = etapeParHm[r.id] ?? [];
-    const compteursEtapes = compterEtapes(bloc.equipe.map(etatCreateur));
-    const createursAffiches = etapesChoisies.length > 0
-      ? bloc.createurs.filter((p) => etapesChoisies.includes(etatCreateur(p).etape))
-      : bloc.createurs;
-    const filtre = createursAffiches.length !== bloc.compteursEquipe.total;
-    const puces = (
-      <span className="flex flex-wrap items-center gap-1" title={t("etapes.filtreAide")}>
-        {ETAPES.filter((e) => compteursEtapes[e] > 0).map((e) => (
-          <button
-            key={e}
-            type="button"
-            aria-pressed={etapesChoisies.includes(e)}
-            onClick={() =>
-              setEtapeParHm((m) => {
-                const avant = m[r.id] ?? [];
-                return { ...m, [r.id]: avant.includes(e) ? avant.filter((x) => x !== e) : [...avant, e] };
-              })
-            }
-            className={cn(
-              "rounded-full border px-2 py-0.5 text-[11px] tabular-nums transition-colors",
-              etapesChoisies.includes(e)
-                ? "border-primary bg-primary text-primary-foreground"
-                : "text-muted-foreground hover:bg-muted hover:text-foreground",
-            )}
-          >
-            {t(`etapes.compteurs.${e}`, { n: compteursEtapes[e] })}
-          </button>
-        ))}
-      </span>
-    );
-    return (
-      <div key={r.id} className="space-y-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <AvatarProfil nom={nomAffiche(r)} photoUrl={r.photo_url} />
-          <button
-            type="button"
-            className="text-sm font-semibold tracking-tight underline-offset-2 hover:underline"
-            onClick={() => ouvrirFiche(r.id)}
-          >
-            {nomAffiche(r)}
-          </button>
-          {badge && (
-            <Badge variant="outline">
-              {r.role === "head_of_ops" ? t("headOfOps.badge") : badge}
-            </Badge>
-          )}
-          {!r.is_active && <Badge variant="secondary">{t("posters.disabled")}</Badge>}
-          {drapeauxRecruteur(r)}
-          <div className="w-48">
-            <LangueRecruteurDropdown recruteur={r} />
-          </div>
-          <span className="flex flex-col text-[11px] tabular-nums text-muted-foreground sm:ml-auto sm:items-end">
-            {equipe && (
-              <span>
-                {t("posters.equipeDmResume", {
-                  hms: equipe.hms.length,
-                  total: equipe.compteurs.total,
-                  pasCree: equipe.compteurs.pasCree,
-                  warmup: equipe.compteurs.warmup,
-                  actif: equipe.compteurs.actif,
-                })}
-              </span>
-            )}
-            <span className="flex flex-wrap items-center gap-1 sm:justify-end">
-              {equipe && `${t("posters.createursDuDm")} · `}
-              {puces}
-            </span>
-            {filtre && (
-              <span>{t("posters.nbAffiches", { n: createursAffiches.length })}</span>
-            )}
-          </span>
-        </div>
-        {createursAffiches.length === 0 && bloc.compteursEquipe.total > 0 ? (
-          <p className="text-xs text-muted-foreground">
-            {t("posters.aucunCreateurFiltre", { n: bloc.compteursEquipe.total })}
-          </p>
-        ) : (
-          grille(createursAffiches, "createur")
-        )}
-      </div>
-    );
-  };
+  const resumeTexte = (r: ResumeGroupe) =>
+    activite.data
+      ? t("posters.zonesPaie.resume", {
+          n: r.n,
+          actifs: r.actifs,
+          vues: vuesCourtes(r.vues28),
+          mediane: vuesCourtes(r.medianeVues28),
+        })
+      : t("posters.zonesPaie.resumeSansVues", { n: r.n });
 
-  /** Une zone : ses recruteurs, chacun avec ses créateurs. */
-  const sectionZone = (groupe: GroupeZone) => (
-    <section key={groupe.cle} className="space-y-4 rounded-xl border bg-card/40 p-4">
-      <div className="flex flex-wrap items-baseline gap-2 border-b pb-2">
-        <MapPin className="size-4 shrink-0 self-center text-primary" />
-        <h2 className="text-base font-semibold">{groupe.zone ?? t("posters.sansZone")}</h2>
+  const nomPaysGroupe = (code: string) =>
+    code === SANS_PAYS
+      ? t("posters.zonesPaie.sansPays")
+      : estCodePays(code)
+        ? `${drapeauPays(code)} ${nomPaysIso(code)}`
+        : code;
+
+  /** Un pays d'une zone : son résumé, puis ses créateurs (du meilleur au pire par défaut), repliable. */
+  const blocPays = (zone: string, gp: GroupePays<PosterProfil>) => (
+    <details key={`${zone}|${gp.pays}`} open className="group/pays rounded-lg border bg-background/60" data-pays={gp.pays}>
+      <summary className="flex cursor-pointer list-none flex-wrap items-center gap-2 px-3 py-2 select-none [&::-webkit-details-marker]:hidden">
+        <ChevronRight
+          className="size-4 shrink-0 text-muted-foreground transition-transform group-open/pays:rotate-90"
+          aria-hidden
+        />
+        <h3 className="text-sm font-semibold">{nomPaysGroupe(gp.pays)}</h3>
         <span className="text-xs tabular-nums text-muted-foreground">
-          {t("posters.zoneResume", {
-            recruteurs: groupe.recruteurs.length,
-            total: groupe.compteurs.total,
-            pasCree: groupe.compteurs.pasCree,
-            warmup: groupe.compteurs.warmup,
-            actif: groupe.compteurs.actif,
-          })}
+          {resumeTexte(resumer(gp.membres, (p) => perfDe(p.id)))}
         </span>
-      </div>
-      {groupe.zone === null && (
-        <p className="text-xs text-muted-foreground">{t("posters.sansZoneAide")}</p>
-      )}
-      <div className="space-y-6">{groupe.recruteurs.map(blocRecruteur)}</div>
-    </section>
+        {gp.pays !== SANS_PAYS && filtrePays !== gp.pays && (
+          <button
+            type="button"
+            className="ml-auto text-[11px] text-primary underline-offset-2 hover:underline"
+            onClick={(e) => {
+              e.preventDefault();
+              setFiltrePays(gp.pays);
+            }}
+          >
+            {t("posters.zonesPaie.seulementPays")}
+          </button>
+        )}
+      </summary>
+      <div className="border-t p-3">{grille(gp.membres, "createur", true)}</div>
+    </details>
+  );
+
+  /** Une zone de paie : son résumé, puis ses pays. */
+  const sectionZonePaie = (g: GroupeZonePaie<PosterProfil>) => (
+    <Replie
+      key={g.zone}
+      ouvert
+      className="bg-card/40"
+      testId={`zone-paie-${g.zone}`}
+      titre={
+        <span className="flex flex-wrap items-baseline gap-2">
+          <h2 className="text-base font-semibold">{libelleZonePaie(g.zone)}</h2>
+          <span className="text-xs font-normal tabular-nums text-muted-foreground">
+            {resumeTexte(resumer(g.membres, (p) => perfDe(p.id)))}
+          </span>
+        </span>
+      }
+      aide={g.zone === SANS_ZONE ? t("posters.zonesPaie.sansZoneAide") : undefined}
+    >
+      {g.pays.map((gp) => blocPays(g.zone, gp))}
+    </Replie>
   );
 
   const liste = (() => {
@@ -2082,110 +2110,84 @@ export function AdminPostersPage() {
     }
     if (tous.length === 0) return <EmptyState title={t("posters.empty")} />;
 
-    const zonesVisibles = groupesZone.filter(
-      (g) => !filtreZoneEffectif || g.cle === filtreZoneEffectif,
-    );
-    // Les créateurs sans recruteur n'ont pas de zone : rangés avec « Sans zone ».
-    const sansRecruteurVisible =
-      parZone.sansRecruteur.length > 0 &&
-      (!filtreZoneEffectif || filtreZoneEffectif === CLE_SANS_ZONE);
-    // Recruteurs désactivés sans créateur : repliés à part, mais jamais hors
-    // d'atteinte — filtrés par zone comme les autres (leur zone, ou « Sans zone »).
-    const inactifsVisibles = filtreListe
-      ? []
-      : parZone.recruteursInactifs.filter(
-          (r) => !filtreZoneEffectif || cleZone(r.zone_recrutement) === filtreZoneEffectif,
-        );
-    // Admins : mêmes règles qu'avant les zones (masqués par un filtre de phase,
-    // de langue ou de label), et hors de toute zone.
-    const adminsVisibles =
-      filtreEtapes.size === 0 && !filtreListe && !filtreZoneEffectif && admins.length > 0;
-
-    // Puces : une par zone, plus « Sans zone » qui compte aussi les créateurs
-    // sans recruteur (le clic les montre). La zone filtrée garde sa puce même
-    // vide, pour pouvoir la désélectionner.
-    const puces: { cle: string; libelle: string; n: number }[] = parZone.zones.map((g) => ({
-      cle: g.cle,
-      libelle: g.zone ?? "",
-      n: g.compteurs.total,
-    }));
-    const nSansZone = (parZone.sansZone?.compteurs.total ?? 0) + parZone.sansRecruteur.length;
-    if (parZone.sansZone || parZone.sansRecruteur.length > 0) {
-      puces.push({ cle: CLE_SANS_ZONE, libelle: t("posters.sansZone"), n: nSansZone });
+    // Puces : toutes les zones de paie, comptées avec les autres filtres (pas celui de zone).
+    const nParZone = new Map<string, number>();
+    for (const p of candidatsHorsZone) {
+      const z = zoneDuPays(paysPaieDe(p.id), zonesLues);
+      nParZone.set(z, (nParZone.get(z) ?? 0) + 1);
     }
-    if (filtreZoneEffectif && !puces.some((p) => p.cle === filtreZoneEffectif)) {
-      puces.push({
-        cle: filtreZoneEffectif,
-        libelle:
-          filtreZoneEffectif === CLE_SANS_ZONE
-            ? t("posters.sansZone")
-            : (zonesExistantes.find((z) => cleZone(z) === filtreZoneEffectif) ?? filtreZoneEffectif),
-        n: 0,
-      });
-    }
+    const puces = zonesOptions
+      .filter((z) => z !== SANS_ZONE || (nParZone.get(SANS_ZONE) ?? 0) > 0 || filtreZonePaie === SANS_ZONE)
+      .map((z) => ({ cle: z, libelle: libelleZonePaie(z), n: nParZone.get(z) ?? 0 }));
 
-    const rien =
-      zonesVisibles.length === 0 && !sansRecruteurVisible && inactifsVisibles.length === 0;
+    // Recruteurs (HM, DM, Head of Ops) : plus des titres de groupe, mais leur fiche reste à un clic. Une recherche
+    // les montre (par nom ou email) ; un autre filtre, qui ne porte que sur les créateurs, les replie.
+    const recruteurs = tous
+      .filter((p) => estRoleManager(p.role))
+      .filter((r) => (rechercheNormalisee ? recruteurCherche(r) : !filtreListe))
+      .sort((a, b) => Number(b.is_active) - Number(a.is_active) || nomAffiche(a).localeCompare(nomAffiche(b), "fr"));
+    const adminsVisibles = filtreEtapes.size === 0 && !filtreListe && admins.length > 0;
+    const rien = groupesPaie.length === 0 && recruteurs.length === 0;
 
     return (
       <div className="space-y-6">
-        {zonesCarte.length > 0 && (
-          <React.Suspense
-            fallback={<div className="aspect-[2/1] w-full animate-pulse rounded-xl bg-muted/50" />}
+        <div role="group" aria-label={t("posters.zonesPaie.filtre")} className="flex flex-wrap gap-1.5">
+          <button
+            type="button"
+            aria-pressed={!filtreZonePaie}
+            onClick={() => majParam("zone", "")}
+            className={
+              !filtreZonePaie
+                ? "rounded-full bg-primary px-2.5 py-1 text-xs font-medium text-primary-foreground"
+                : "rounded-full border px-2.5 py-1 text-xs hover:bg-muted"
+            }
           >
-            <CarteZones
-              zones={zonesCarte}
-              selection={filtreZoneEffectif}
-              survol={zoneSurvolee}
-              onSurvol={setZoneSurvolee}
-              onSelection={(cle) => setFiltreZone(filtreZoneEffectif === cle ? "" : cle)}
-            />
-          </React.Suspense>
-        )}
-        {(puces.length > 1 || filtreZoneEffectif) && (
-          <div role="group" aria-label={t("posters.filtreZone")} className="flex flex-wrap gap-1.5">
-            {puces.map((puce) => {
-              const actif = filtreZoneEffectif === puce.cle;
-              return (
-                <button
-                  key={puce.cle}
-                  type="button"
-                  aria-pressed={actif}
-                  onClick={() => setFiltreZone(actif ? "" : puce.cle)}
-                  onMouseEnter={() => setZoneSurvolee(puce.cle)}
-                  onMouseLeave={() => setZoneSurvolee(null)}
-                  onFocus={() => setZoneSurvolee(puce.cle)}
-                  onBlur={() => setZoneSurvolee(null)}
-                  className={
-                    actif
-                      ? "rounded-full bg-primary px-2.5 py-1 text-xs font-medium text-primary-foreground"
-                      : "rounded-full border px-2.5 py-1 text-xs hover:bg-muted"
-                  }
-                >
-                  {puce.libelle}{" "}
-                  <span className="ml-1 tabular-nums opacity-70">{puce.n}</span>
-                </button>
-              );
-            })}
-          </div>
-        )}
-        {rien && <EmptyState title={t("posters.aucunResultat")} />}
-        {zonesVisibles.map(sectionZone)}
-        {sansRecruteurVisible &&
-          section(
-            t("posters.sansRecruteur"),
-            parZone.sansRecruteur.length,
-            parZone.sansRecruteur,
-            "createur",
-            { cle: "sans-recruteur" },
+            {t("posters.toutesZones")} <span className="ml-1 tabular-nums opacity-70">{candidatsHorsZone.length}</span>
+          </button>
+          {puces.map((puce) => {
+            const actif = filtreZonePaie === puce.cle;
+            return (
+              <button
+                key={puce.cle}
+                type="button"
+                aria-pressed={actif}
+                onClick={() => majParam("zone", actif ? "" : puce.cle)}
+                className={
+                  actif
+                    ? "rounded-full bg-primary px-2.5 py-1 text-xs font-medium text-primary-foreground"
+                    : "rounded-full border px-2.5 py-1 text-xs hover:bg-muted"
+                }
+              >
+                {puce.libelle} <span className="ml-1 tabular-nums opacity-70">{puce.n}</span>
+              </button>
+            );
+          })}
+          {filtrePays && (
+            <button
+              type="button"
+              className="rounded-full border border-dashed px-2.5 py-1 text-xs hover:bg-muted"
+              onClick={() => setFiltrePays("")}
+            >
+              {filtrePays === CLE_SANS_PAYS ? t("posters.paysARenseigner") : nomPaysGroupe(filtrePays)} ✕
+            </button>
           )}
-        {inactifsVisibles.length > 0 && (
-          <details className="space-y-3" open={Boolean(filtreZoneEffectif) || undefined}>
-            <summary className="cursor-pointer text-sm font-semibold">
-              {t("posters.recruteursDesactives", { n: inactifsVisibles.length })}
-            </summary>
-            <div className="pt-3">{grille(inactifsVisibles, "recruteur")}</div>
-          </details>
+        </div>
+        {zonesPaie.error && (
+          <p className="text-xs text-destructive">
+            {t("posters.zonesPaie.erreur", { msg: messageErreur(zonesPaie.error) })}
+          </p>
+        )}
+        {activite.error && <p className="text-xs text-muted-foreground">{t("posters.zonesPaie.sansActivite")}</p>}
+        {rien && <EmptyState title={t("posters.aucunResultat")} />}
+        {groupesPaie.map(sectionZonePaie)}
+        {recruteurs.length > 0 && (
+          <Replie
+            ouvert={Boolean(rechercheNormalisee)}
+            titre={t("posters.zonesPaie.recruteurs", { n: recruteurs.length })}
+            testId="recruteurs"
+          >
+            {grille(recruteurs, "recruteur")}
+          </Replie>
         )}
         {adminsVisibles && section(t("nav.admin"), admins.length, admins, "createur")}
         {blocsArchive.length > 0 && (
@@ -2239,6 +2241,57 @@ export function AdminPostersPage() {
   // compte » : sans ce bandeau, un 300/400 sur `comptes` affichait 0 compte
   // partout et ressemblait à une perte de données.
   const erreurChargement = comptes.error ?? posters.error;
+
+  // 04/12 (Max) : les lignes de la vue Analyse, avec les mêmes règles que la liste (étape du compte principal,
+  // cohorte du profil, applications promues, labels). Les comptes actifs d'abord ; un posteur de l'Archive garde
+  // ceux qu'il avait, pour que les filtres le retrouvent. Les comptes CM n'en font pas partie.
+  const lignesAnalyse: LigneBase[] = React.useMemo(() => {
+    if (!vueAnalyse) return [];
+    const parId = new Map((posters.data ?? []).map((p) => [p.id, p]));
+    return (posters.data ?? [])
+      .filter((p) => p.role === "poster")
+      .map((p) => {
+        const siens = (comptesParPoster.get(p.id) ?? []).filter((c) => !estCompteCm(c));
+        const actifs = siens.filter(compteActif);
+        const retenus = actifs.length > 0 ? actifs : siens;
+        const labelsVus = new Map<string, string>();
+        for (const c of retenus) for (const l of labelsComptes.data?.get(c.id) ?? []) labelsVus.set(l.id, l.nom);
+        const manager = p.manager_id ? parId.get(p.manager_id) : undefined;
+        return {
+          id: p.id,
+          nom: nomAffiche(p),
+          email: p.email,
+          handles: [...new Set(retenus.map((c) => (c.handle_tiktok ?? "").replace(/^@+/, "")).filter(Boolean))],
+          hmId: p.manager_id,
+          hmNom: manager ? nomAffiche(manager) : (p.manager_nom ?? null),
+          cohorte: cohorteDe(p.id),
+          etape: etatCreateur(p).etape,
+          labels: [...labelsVus.entries()].map(([id, nom]) => ({ id, nom })),
+          langues: [...new Set(retenus.map((c) => c.langue).filter(Boolean))],
+          pays: [...new Set(retenus.map((c) => (c.pays ?? "").toUpperCase()).filter(Boolean))],
+          applications: [...new Set(retenus.flatMap((c) => applicationsCompte(c).map((a) => a.slug)))],
+          canal: plateformeDe(idsRuul, p.id, idsMellow),
+          nbComptesActifs: actifs.length,
+        };
+      });
+    // applicationsCompte suit labelsComptes, liensLabels et applications (listés ici).
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [vueAnalyse, posters.data, comptesParPoster, labelsComptes.data, liensLabels.data, applications.data, cohorteDe, etatCreateur, idsRuul, idsMellow]);
+  const libellesAnalyse: Libelles = React.useMemo(
+    () => ({
+      etape: (e) => t(`etapes.${e}`),
+      langue: (code) => nomLangue(code),
+      pays: (code) => (estCodePays(code) ? `${drapeauPays(code)} ${nomPaysIso(code)}` : code),
+      application: (slug) => {
+        const app = (applications.data ?? []).find((a) => a.slug === slug);
+        return app ? nomApplication(app) : nomApplication({ slug });
+      },
+      cohorte: (lundi) => `Lun ${dateCourte(lundi)} · S${semaineIso(lundi)}`,
+    }),
+    // dateCourte suit la langue de l'interface.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [t, applications.data, i18n.language],
+  );
 
   return (
     <div className="space-y-6">
@@ -2307,11 +2360,20 @@ export function AdminPostersPage() {
       {ajout === "recruteur" && formulaireRecruteur}
 
       <div className="flex gap-2" data-testid="bascule-vue-posteurs">
-        <Button size="sm" variant={vueTableau ? "outline" : "default"} onClick={() => majParam("vue", "")}>Liste</Button>
+        <Button size="sm" variant={vueTableau || vueAnalyse ? "outline" : "default"} onClick={() => majParam("vue", "")}>Liste</Button>
         <Button size="sm" variant={vueTableau ? "default" : "outline"} onClick={() => majParam("vue", "tableau")}>Vue tableau</Button>
+        <Button size="sm" variant={vueAnalyse ? "default" : "outline"} onClick={() => majParam("vue", "analyse")}>Analyse</Button>
       </div>
 
-      {vueTableau ? <VueTableauPosteurs onFermer={() => majParam("vue", "")} /> : (
+      {vueTableau ? <VueTableauPosteurs onFermer={() => majParam("vue", "")} /> : vueAnalyse ? (
+        <VueAnalysePosteurs
+          base={lignesAnalyse}
+          chargement={posters.isLoading || comptes.isLoading}
+          erreur={erreurChargement ? messageErreur(erreurChargement) : null}
+          libelles={libellesAnalyse}
+          onOuvrirFiche={(id) => ouvrirFiche(id)}
+        />
+      ) : (
         <>
           {barreFiltres}
           {liste}

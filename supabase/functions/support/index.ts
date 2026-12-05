@@ -69,7 +69,7 @@ import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceCl
 import {
   casDeCategorie, type CasFixe, detecterCas, estDemandeArret, estPasRegle, estProfilUpwork, estQuestionStatut, type EtatReel, etatDashboardTexte,
   ligneStatut, type Situation, situation, TEXTES, texteStatut,
-  aDemandeArret, ditPasRecu, estArretDouteux, estCodeRuul, estQuestionPaie, paieRuulEnRoute, QUESTION_ARRET, texteArret, texteCodeRuul, textePaieRuul,
+  aDemandeArret, ditPasRecu, estArretDouteux, estAutrePosteurDuFil, estCodeRuul, estQuestionPaie, paieRuulEnRoute, QUESTION_ARRET, texteArret, texteCodeRuul, textePaieRuul,
 } from "../_shared/support_regles.ts";
 
 /**
@@ -290,9 +290,17 @@ Deno.serve(async (request) => {
         const texteSuite = String(body.texte ?? "").trim();
         const { data: dem } = await db.from("support_demandes").select("id, poster_id")
           .eq("slack_canal", canal).eq("slack_ts", parent).limit(1).maybeSingle();
-        if (!dem?.id) {
-          // Un fil qui n'est pas une demande suivie (la réponse d'un autre posteur, un message de l'équipe) : un message
-          // à part entière, la réponse va dans ce fil.
+        // 05/12 : un AUTRE posteur qui écrit dans le fil d'une demande (« I have the same question ») n'est pas la suite
+        // de cette demande : sans ce contrôle, son message entrait sous le poster_id du demandeur (support_messages,
+        // contexte du bot, résumé) et le résumé mélangeait les deux posteurs.
+        let autrePosteur = false;
+        if (dem?.id && dem.poster_id && body.auteur) {
+          const { data: pa } = await db.from("profiles").select("id").eq("slack_user_id", String(body.auteur)).limit(1).maybeSingle();
+          autrePosteur = estAutrePosteurDuFil((pa?.id as string | undefined) ?? null, dem.poster_id as string);
+        }
+        if (!dem?.id || autrePosteur) {
+          // Un fil qui n'est pas une demande suivie (la réponse d'un autre posteur, un message de l'équipe), ou un autre
+          // posteur dans le fil d'une demande : un message à part entière (sa propre demande), la réponse va dans ce fil.
           if (!body.auteur || !body.ts) return json({ ok: true, ignore: "pas une demande suivie" });
           return json(await messageSlack(db, {
             canal, ts: String(body.ts), fil: parent, auteur: String(body.auteur), texte: texteSuite,

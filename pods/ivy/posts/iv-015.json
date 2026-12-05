@@ -1,0 +1,576 @@
+{
+ "id": "iv-015",
+ "theme": "amarillo",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7677786681818369288",
+  "vues": 439900,
+  "publie_le": "2026-08-25",
+  "accroche": "3 Hobbies que puedes aprender si estás aburrida"
+ },
+ "titre": {
+  "es": "3 Cosas que aprender este invierno",
+  "en": "3 Things to learn this winter",
+  "sr": "3 stvari koje možeš da naučiš ove zime",
+  "hu": "3 dolog, amit megtanulhatsz ezen a télen",
+  "it": "3 cose da imparare questo inverno",
+  "ro": "3 lucruri de învățat iarna asta",
+  "de": "3 Dinge, die du diesen Winter lernen kannst"
+ },
+ "legendes": {
+  "es": "Ideas para que el invierno no se te vaya en el móvil ❄️✨ #hobbies #invierno #aprender #creatividad #fyp",
+  "en": "Ideas so winter doesn't disappear into your phone ❄️✨ #hobbies #winter #learning #creativity #fyp",
+  "sr": "Ideje da ti zima ne prođe u telefonu ❄️✨ #hobiji #zima #učenje #kreativnost #fyp",
+  "hu": "Ötletek, hogy a tél ne a telefonon teljen ❄️✨ #hobbi #tél #tanulás #kreativitás #fyp",
+  "it": "Idee perché l'inverno non passi sul telefono ❄️✨ #hobby #inverno #imparare #creatività #fyp",
+  "ro": "Idei ca iarna să nu treacă pe telefon ❄️✨ #hobby #iarna #invatare #creativitate #fyp",
+  "de": "Ideen, damit der Winter nicht am Handy vergeht ❄️✨ #hobbys #winter #lernen #kreativität #fyp"
+ },
+ "musique": {
+  "titre": "swing lynn",
+  "url": "https://www.tiktok.com/music/swing-lynn-6805307191386557190"
+ },
+ "notes": "Full test : accroche neuve « 3 Cosas que aprender este invierno », au format amarillo de sa famille « 3 Hobbies… ». Activités à nous (céramique, l’art et le ballet, tenir un journal), jamais les siennes. Artura au point 2, logo au rendu. Fait : Edgar Degas a consacré plusieurs centaines d’œuvres (peintures, pastels, dessins, sculptures) aux danseuses de l’Opéra de Paris (Met, The Dance Class, 1874, 438817 ; essai Heilbrunn « Edgar Degas: Dancers »). 7 langues traduites à la main (5/12).",
+ "oeuvres": {
+  "images/objets/eventail-plie.png": {
+   "musee": "The Met",
+   "id": "209729",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1775",
+   "url": "https://www.metmuseum.org/art/collection/search/209729"
+  },
+  "images/objets/flacon-parfum.png": {
+   "musee": "The Met",
+   "id": "204953",
+   "titre": "Perfume bottle",
+   "artiste": "Jasper Fysher",
+   "date": "foot 1577/78, body ca. 1585",
+   "url": "https://www.metmuseum.org/art/collection/search/204953"
+  },
+  "images/objets/theiere.png": {
+   "musee": "The Met",
+   "id": "687439",
+   "titre": "Teapot",
+   "artiste": "Saint-Cloud factory",
+   "date": "ca. 1720–30",
+   "url": "https://www.metmuseum.org/art/collection/search/687439"
+  },
+  "images/objets/vase-tulipes.png": {
+   "musee": "The Met",
+   "id": "201790",
+   "titre": "Tulip vase from a garniture",
+   "artiste": "Vienna",
+   "date": "ca. 1725",
+   "url": "https://www.metmuseum.org/art/collection/search/201790"
+  },
+  "images/oeuvres/classe-danse.jpg": {
+   "musee": "The Met",
+   "id": "438817",
+   "titre": "The Dance Class",
+   "artiste": "Edgar Degas",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/438817"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/encrier-plumier.png": {
+   "musee": "The Met",
+   "id": "443578",
+   "titre": "Pen Case and Inkwell",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/443578"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/eventail-plie.png",
+     "x": -20,
+     "y": 10,
+     "l": 360,
+     "rot": -14
+    },
+    {
+     "image": "images/objets/flacon-parfum.png",
+     "x": 790,
+     "y": 960,
+     "l": 230,
+     "rot": 4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Cosas que",
+     "{aprender}",
+     "este",
+     "{invierno}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Things",
+     "to {learn}",
+     "this",
+     "{winter}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Stvari koje",
+     "možeš da {naučiš}",
+     "ove {zime}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Dolog, amit",
+     "{megtanulhatsz}",
+     "ezen a {télen}"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Cose da",
+     "{imparare}",
+     "questo",
+     "{inverno}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Lucruri de",
+     "{învățat}",
+     "iarna",
+     "{asta}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Dinge, die du",
+     "diesen {Winter}",
+     "{lernen}",
+     "kannst"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/theiere.png",
+     "x": 760,
+     "y": 380,
+     "l": 280,
+     "rot": 6
+    },
+    {
+     "image": "images/objets/vase-tulipes.png",
+     "x": 720,
+     "y": 950,
+     "l": 330,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 900,
+     "y": 120,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Cerámica",
+    "texte": "¿Te imaginas hacer tu propia **taza** con tus manos?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Amasar el barro",
+     "El torno",
+     "Esmaltes y colores",
+     "Tu primera taza"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Pottery",
+    "texte": "Can you imagine making your own **mug** with your hands?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Working the clay",
+     "The wheel",
+     "Glazes and colours",
+     "Your first mug"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Grnčarstvo",
+    "texte": "Možeš li da zamisliš da sama napraviš svoju **šolju**?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Mešenje gline",
+     "Grnčarski točak",
+     "Glazure i boje",
+     "Tvoju prvu šolju"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Kerámiázni",
+    "texte": "El tudod képzelni, hogy saját kezűleg készítesz egy **bögrét**?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Az agyag gyúrása",
+     "A korong",
+     "Mázak és színek",
+     "Az első bögréd"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Ceramica",
+    "texte": "Ti immagini di fare la tua **tazza** con le tue mani?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Lavorare l'argilla",
+     "Il tornio",
+     "Smalti e colori",
+     "La tua prima tazza"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Ceramică",
+    "texte": "Îți imaginezi să-ți faci singură o **cană**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Frământarea lutului",
+     "Roata olarului",
+     "Glazuri și culori",
+     "Prima ta cană"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Töpfern",
+    "texte": "Kannst du dir vorstellen, deine eigene **Tasse** zu töpfern?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ton kneten",
+     "Die Töpferscheibe",
+     "Glasuren und Farben",
+     "Deine erste Tasse"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/classe-danse.jpg",
+     "x": 730,
+     "y": 900,
+     "l": 320,
+     "rot": 3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Descubre",
+    "titre": "Arte y ballet",
+    "texte": "¿Sabías que **Degas** dedicó cientos de obras a las **bailarinas** de la Ópera de París?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Las bailarinas de Degas",
+     "Su historia"
+    ]
+   },
+   "en": {
+    "surtitre": "Discover",
+    "titre": "Art and ballet",
+    "texte": "Did you know **Degas** devoted hundreds of works to the **dancers** of the Paris Opera?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "Degas's dancers",
+     "Their story"
+    ]
+   },
+   "sr": {
+    "surtitre": "Otkrij",
+    "titre": "Umetnost i balet",
+    "texte": "Da li si znala da je **Dega** posvetio stotine dela **balerinama** pariske Opere?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Degaove balerine",
+     "Njihovu priču"
+    ]
+   },
+   "hu": {
+    "surtitre": "Fedezd fel",
+    "titre": "Művészet és balett",
+    "texte": "Tudtad, hogy **Degas** több száz művet szentelt a párizsi Opera **táncosnőinek**?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "Degas táncosnői",
+     "A történetük"
+    ]
+   },
+   "it": {
+    "surtitre": "Scopri",
+    "titre": "Arte e danza",
+    "texte": "Sapevi che **Degas** dedicò centinaia di opere alle **ballerine** dell'Opéra di Parigi?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Le ballerine di Degas",
+     "La loro storia"
+    ]
+   },
+   "ro": {
+    "surtitre": "Descoperă",
+    "titre": "Artă și balet",
+    "texte": "Știai că **Degas** a dedicat sute de lucrări **balerinelor** de la Opera din Paris?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Balerinele lui Degas",
+     "Povestea lor"
+    ]
+   },
+   "de": {
+    "surtitre": "Entdecke",
+    "titre": "Kunst und Ballett",
+    "texte": "Wusstest du, dass **Degas** den **Tänzerinnen** der Pariser Oper Hunderte Werke widmete?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Degas' Tänzerinnen",
+     "Ihre Geschichte"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/reliure.png",
+     "x": 780,
+     "y": 420,
+     "l": 250,
+     "rot": 6
+    },
+    {
+     "image": "images/objets/encrier-plumier.png",
+     "x": 820,
+     "y": 760,
+     "l": 420,
+     "rot": -72
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende a",
+    "titre": "Escribir un diario",
+    "texte": "¿Y si este invierno escribieras **una página al día**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Tu día en 5 líneas",
+     "Lo que aprendiste",
+     "Tus ideas",
+     "Frases que te gustaron"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn to",
+    "titre": "Keep a journal",
+    "texte": "What if you wrote **one page a day** this winter?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Your day in 5 lines",
+     "What you learned",
+     "Your ideas",
+     "Quotes you loved"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči da",
+    "titre": "Pišeš dnevnik",
+    "texte": "Šta ako bi ove zime pisala **jednu stranu dnevno**?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Tvoj dan u 5 redova",
+     "Šta si naučila",
+     "Tvoje ideje",
+     "Rečenice koje voliš"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj meg",
+    "titre": "Naplót írni",
+    "texte": "Mi lenne, ha ezen a télen **napi egy oldalt** írnál?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "A napod 5 sorban",
+     "Amit tanultál",
+     "Az ötleteid",
+     "Kedvenc idézeteid"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara a",
+    "titre": "Tenere un diario",
+    "texte": "E se quest'inverno scrivessi **una pagina al giorno**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "La giornata in 5 righe",
+     "Cosa hai imparato",
+     "Le tue idee",
+     "Frasi che ami"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață să",
+    "titre": "Ții un jurnal",
+    "texte": "Ce-ar fi ca iarna asta să scrii **o pagină pe zi**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Ziua ta în 5 rânduri",
+     "Ce ai învățat",
+     "Ideile tale",
+     "Citate preferate"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne,",
+    "titre": "Tagebuch zu schreiben",
+    "texte": "Wie wäre es, diesen Winter **eine Seite pro Tag** zu schreiben?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Dein Tag in 5 Zeilen",
+     "Was du gelernt hast",
+     "Deine Ideen",
+     "Lieblingszitate"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Que este invierno te deje algo {nuevo}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Let this winter leave you something {new}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Neka ti ova zima donese nešto {novo}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Hozzon ez a tél valami {újat}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Che quest'inverno ti lasci qualcosa di {nuovo}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Lasă iarna asta să-ți aducă ceva {nou}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lass dir diesen Winter etwas {Neues} schenken"
+    ]
+   }
+  }
+ ]
+}

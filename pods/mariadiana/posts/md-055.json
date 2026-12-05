@@ -1,0 +1,428 @@
+{
+ "id": "md-055",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Portraits That Look Right Through Me",
+  "fr": "Des portraits qui me transpercent du regard",
+  "es-419": "Retratos que me miran por dentro",
+  "it": "Ritratti che mi guardano dentro",
+  "el": "Πορτρέτα που με κοιτάζουν κατάματα",
+  "hu": "Portrék, amelyek átnéznek rajtam",
+  "sr": "Portreti koji me gledaju pravo u dušu",
+  "hr": "Portreti koji me gledaju ravno u dušu",
+  "lv": "Portreti, kas skatās tieši man cauri",
+  "ro": "Portrete care mă privesc drept în suflet",
+  "pt-BR": "Retratos que me olham por dentro",
+  "cs": "Portréty, které se mi dívají do duše",
+  "de": "Porträts, die durch mich hindurchsehen",
+  "tr": "İçimi gören portreler"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #elgreco #franshals #museum",
+  "fr": "#histoiredelart #peinture #legreco #franshals #musee",
+  "es-419": "#historiadelarte #pintura #elgreco #franshals #museo",
+  "it": "#storiadellarte #pittura #elgreco #franshals #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #γκρέκο #χαλς #μουσείο",
+  "hu": "#művészettörténet #festészet #elgreco #franshals #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #elgreko #franshals #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #elgreco #franshals #muzej",
+  "lv": "#mākslasvēsture #glezniecība #elgreco #franshals #muzejs",
+  "ro": "#istoriaartei #pictura #elgreco #franshals #muzeu",
+  "pt-BR": "#historiadaarte #pintura #elgreco #franshals #museu",
+  "cs": "#dejinyumeni #malirstvi #elgreco #franshals #muzeum",
+  "de": "#kunstgeschichte #malerei #elgreco #franshals #museum",
+  "tr": "#sanattarihi #resim #elgreco #franshals #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/cranach-chapelet.jpg": {
+   "musee": "The Met",
+   "id": "436040",
+   "titre": "Portrait of a Man with a Rosary",
+   "artiste": "Lucas Cranach the Elder",
+   "date": "ca. 1508",
+   "url": "https://www.metmuseum.org/art/collection/search/436040"
+  },
+  "images/oeuvres/greco-vieillard.jpg": {
+   "musee": "The Met",
+   "id": "436574",
+   "titre": "Portrait of an Old Man",
+   "artiste": "El Greco (Domenikos Theotokopoulos)",
+   "date": "ca. 1595–1600",
+   "url": "https://www.metmuseum.org/art/collection/search/436574"
+  },
+  "images/oeuvres/hals-vanderaar.jpg": {
+   "musee": "The Met",
+   "id": "436618",
+   "titre": "Anna van der Aar (born 1576/77, died after 1626)",
+   "artiste": "Frans Hals",
+   "date": "1626",
+   "url": "https://www.metmuseum.org/art/collection/search/436618"
+  },
+  "images/oeuvres/murillo-andrade.jpg": {
+   "musee": "The Met",
+   "id": "437173",
+   "titre": "Don Andrés de Andrade y la Cal",
+   "artiste": "Bartolomé Estebán Murillo",
+   "date": "ca. 1665–72",
+   "url": "https://www.metmuseum.org/art/collection/search/437173"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-05.jpg": "https://www.pinterest.com/pin/640496378302080266/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Cranach l'Ancien, Portrait d'homme au chapelet (vers 1508) : ami et portraitiste de Luther (dès 1520). El Greco, Portrait d'un vieil homme (vers 1595-1600) : souvent considéré comme un autoportrait (fiche du Met) ; né en Crète, Venise, Rome, Tolède dès 1577. Hals, Anna van der Aar (1626) : pendant du portrait de Petrus Scriverius (Met, même année ; déjà posté dans md-034, autre œuvre). Murillo, Don Andrés de Andrade y la Cal (vers 1665-72) : chute d'un échafaudage aux Capucins de Cadix, mort à Séville en 1682. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-05.jpg",
+   "en": {
+    "titre": "Portraits That Look Right Through Me"
+   },
+   "fr": {
+    "titre": "Des portraits qui me transpercent du regard"
+   },
+   "es-419": {
+    "titre": "Retratos que me miran por dentro"
+   },
+   "it": {
+    "titre": "Ritratti che mi guardano dentro"
+   },
+   "el": {
+    "titre": "Πορτρέτα που με κοιτάζουν κατάματα"
+   },
+   "hu": {
+    "titre": "Portrék, amelyek átnéznek rajtam"
+   },
+   "sr": {
+    "titre": "Portreti koji me gledaju pravo u dušu"
+   },
+   "hr": {
+    "titre": "Portreti koji me gledaju ravno u dušu"
+   },
+   "lv": {
+    "titre": "Portreti, kas skatās tieši man cauri"
+   },
+   "ro": {
+    "titre": "Portrete care mă privesc drept în suflet"
+   },
+   "pt-BR": {
+    "titre": "Retratos que me olham por dentro"
+   },
+   "cs": {
+    "titre": "Portréty, které se mi dívají do duše"
+   },
+   "de": {
+    "titre": "Porträts, die durch mich hindurchsehen"
+   },
+   "tr": {
+    "titre": "İçimi gören portreler"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/cranach-chapelet.jpg",
+   "en": {
+    "titre": "Portrait of a Man with a Rosary",
+    "texte": "was painted around 1508 by Lucas Cranach, the friend who would later paint Martin Luther again and again.",
+    "artiste": "Lucas Cranach the Elder"
+   },
+   "fr": {
+    "titre": "Portrait d'homme au chapelet",
+    "texte": "a été peint vers 1508 par Lucas Cranach, l'ami qui allait plus tard peindre Martin Luther encore et encore.",
+    "artiste": "Lucas Cranach l'Ancien"
+   },
+   "es-419": {
+    "titre": "Retrato de un hombre con rosario",
+    "texte": "fue pintado hacia 1508 por Lucas Cranach, el amigo que más tarde pintaría a Martín Lutero una y otra vez.",
+    "artiste": "Lucas Cranach el Viejo"
+   },
+   "it": {
+    "titre": "Ritratto di uomo con rosario",
+    "texte": "fu dipinto intorno al 1508 da Lucas Cranach, l'amico che più tardi avrebbe ritratto Martin Lutero ancora e ancora.",
+    "artiste": "Lucas Cranach il Vecchio"
+   },
+   "el": {
+    "titre": "Πορτρέτο ανδρός με κομποσκοίνι",
+    "texte": "ζωγραφίστηκε γύρω στο 1508 από τον Λούκας Κράναχ, τον φίλο που αργότερα θα ζωγράφιζε τον Μαρτίνο Λούθηρο ξανά και ξανά.",
+    "artiste": "Λούκας Κράναχ"
+   },
+   "hu": {
+    "titre": "Rózsafüzéres férfi portréja",
+    "texte": "Lucas Cranach festette 1508 körül, az a barát, aki később újra és újra megfestette Luther Mártont.",
+    "artiste": "idősebb Lucas Cranach"
+   },
+   "sr": {
+    "titre": "Portret čoveka sa brojanicom",
+    "texte": "naslikao je oko 1508. Lukas Kranah, prijatelj koji će kasnije iznova i iznova slikati Martina Lutera.",
+    "artiste": "Lukas Kranah Stariji"
+   },
+   "hr": {
+    "titre": "Portret muškarca s krunicom",
+    "texte": "naslikao je oko 1508. Lucas Cranach, prijatelj koji će poslije iznova i iznova slikati Martina Luthera.",
+    "artiste": "Lucas Cranach Stariji"
+   },
+   "lv": {
+    "titre": "Vīrieša ar rožukroni portrets",
+    "texte": "ap 1508. gadu gleznoja Lūkass Kranahs, draugs, kurš vēlāk atkal un atkal gleznoja Mārtiņu Luteru.",
+    "artiste": "Lūkass Kranahs Vecākais"
+   },
+   "ro": {
+    "titre": "Portretul unui bărbat cu mătănii",
+    "texte": "a fost pictat în jurul lui 1508 de Lucas Cranach, prietenul care avea să-l picteze mai târziu pe Martin Luther iar și iar.",
+    "artiste": "Lucas Cranach cel Bătrân"
+   },
+   "pt-BR": {
+    "titre": "Retrato de homem com rosário",
+    "texte": "foi pintado por volta de 1508 por Lucas Cranach, o amigo que mais tarde pintaria Martinho Lutero de novo e de novo.",
+    "artiste": "Lucas Cranach, o Velho"
+   },
+   "cs": {
+    "titre": "Portrét muže s růžencem",
+    "texte": "namaloval kolem roku 1508 Lucas Cranach, přítel, který později znovu a znovu maloval Martina Luthera.",
+    "artiste": "Lucas Cranach starší"
+   },
+   "de": {
+    "titre": "Bildnis eines Mannes mit Rosenkranz",
+    "texte": "malte Lucas Cranach um 1508, der Freund, der später Martin Luther immer wieder malen sollte.",
+    "artiste": "Lucas Cranach d. Ä."
+   },
+   "tr": {
+    "titre": "Tespihli Bir Adamın Portresi",
+    "texte": "1508 civarında, ileride Martin Luther'i tekrar tekrar resmedecek olan dostu Lucas Cranach tarafından yapıldı.",
+    "artiste": "Yaşlı Lucas Cranach"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/greco-vieillard.jpg",
+   "en": {
+    "titre": "Portrait of an Old Man",
+    "texte": "may be El Greco himself. Born on Crete, he worked in Venice and Rome before settling in Toledo for the rest of his life.",
+    "artiste": "El Greco"
+   },
+   "fr": {
+    "titre": "Portrait d'un vieil homme",
+    "texte": "est peut-être le Greco lui-même. Né en Crète, il a travaillé à Venise et à Rome avant de s'installer à Tolède pour le reste de sa vie.",
+    "artiste": "Le Greco"
+   },
+   "es-419": {
+    "titre": "Retrato de un anciano",
+    "texte": "quizá sea el propio El Greco. Nacido en Creta, trabajó en Venecia y Roma antes de instalarse en Toledo para el resto de su vida.",
+    "artiste": "El Greco"
+   },
+   "it": {
+    "titre": "Ritratto di un vecchio",
+    "texte": "forse è El Greco stesso. Nato a Creta, lavorò a Venezia e a Roma prima di stabilirsi a Toledo per il resto della vita.",
+    "artiste": "El Greco"
+   },
+   "el": {
+    "titre": "Πορτρέτο ηλικιωμένου",
+    "texte": "ίσως είναι ο ίδιος ο Γκρέκο. Γεννημένος στην Κρήτη, δούλεψε στη Βενετία και στη Ρώμη πριν εγκατασταθεί στο Τολέδο για την υπόλοιπη ζωή του.",
+    "artiste": "Γκρέκο"
+   },
+   "hu": {
+    "titre": "Idős férfi portréja",
+    "texte": "talán maga El Greco. Krétán született, Velencében és Rómában dolgozott, majd élete hátralévő részére Toledóban telepedett le.",
+    "artiste": "El Greco"
+   },
+   "sr": {
+    "titre": "Portret starca",
+    "texte": "možda je sam El Greko. Rođen na Kritu, radio je u Veneciji i Rimu pre nego što se do kraja života nastanio u Toledu.",
+    "artiste": "El Greko"
+   },
+   "hr": {
+    "titre": "Portret starca",
+    "texte": "možda je sam El Greco. Rođen na Kreti, radio je u Veneciji i Rimu prije nego što se do kraja života nastanio u Toledu.",
+    "artiste": "El Greco"
+   },
+   "lv": {
+    "titre": "Veca vīra portrets",
+    "texte": "varbūt ir pats El Greko. Dzimis Krētā, viņš strādāja Venēcijā un Romā, līdz uz mūžu apmetās Toledo.",
+    "artiste": "El Greko"
+   },
+   "ro": {
+    "titre": "Portretul unui bătrân",
+    "texte": "poate fi chiar El Greco. Născut în Creta, a lucrat la Veneția și la Roma înainte să se stabilească la Toledo pentru tot restul vieții.",
+    "artiste": "El Greco"
+   },
+   "pt-BR": {
+    "titre": "Retrato de um velho",
+    "texte": "talvez seja o próprio El Greco. Nascido em Creta, trabalhou em Veneza e Roma antes de se fixar em Toledo pelo resto da vida.",
+    "artiste": "El Greco"
+   },
+   "cs": {
+    "titre": "Portrét starého muže",
+    "texte": "je možná sám El Greco. Narodil se na Krétě, pracoval v Benátkách a v Římě a pak se natrvalo usadil v Toledu.",
+    "artiste": "El Greco"
+   },
+   "de": {
+    "titre": "Bildnis eines alten Mannes",
+    "texte": "ist vielleicht El Greco selbst. Auf Kreta geboren, arbeitete er in Venedig und Rom, bevor er sich für den Rest seines Lebens in Toledo niederließ.",
+    "artiste": "El Greco"
+   },
+   "tr": {
+    "titre": "Yaşlı Bir Adamın Portresi",
+    "texte": "belki El Greco'nun kendisi. Girit'te doğdu, Venedik ve Roma'da çalıştıktan sonra ömrünün geri kalanı için Toledo'ya yerleşti.",
+    "artiste": "El Greco"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/hals-vanderaar.jpg",
+   "en": {
+    "titre": "Anna van der Aar",
+    "texte": "was painted by Hals in 1626. Her husband, the scholar Petrus Scriverius, was painted the same year, and the two small portraits are meant to hang side by side.",
+    "artiste": "Frans Hals"
+   },
+   "fr": {
+    "titre": "Anna van der Aar",
+    "texte": "a été peinte par Hals en 1626. Son mari, le savant Petrus Scriverius, a été peint la même année, et les deux petits portraits sont faits pour être accrochés côte à côte.",
+    "artiste": "Frans Hals"
+   },
+   "es-419": {
+    "titre": "Anna van der Aar",
+    "texte": "fue pintada por Hals en 1626. Su esposo, el erudito Petrus Scriverius, fue pintado el mismo año, y los dos pequeños retratos están hechos para colgarse uno al lado del otro.",
+    "artiste": "Frans Hals"
+   },
+   "it": {
+    "titre": "Anna van der Aar",
+    "texte": "fu dipinta da Hals nel 1626. Il marito, lo studioso Petrus Scriverius, fu ritratto lo stesso anno, e i due piccoli ritratti sono fatti per stare appesi uno accanto all'altro.",
+    "artiste": "Frans Hals"
+   },
+   "el": {
+    "titre": "Άννα φαν ντερ Ααρ",
+    "texte": "ζωγραφίστηκε από τον Χαλς το 1626. Ο σύζυγός της, ο λόγιος Πέτρους Σκριβέριους, ζωγραφίστηκε την ίδια χρονιά, και τα δύο μικρά πορτρέτα είναι φτιαγμένα για να κρέμονται δίπλα δίπλα.",
+    "artiste": "Φρανς Χαλς"
+   },
+   "hu": {
+    "titre": "Anna van der Aar",
+    "texte": "portréját Hals 1626-ban festette meg. Férjét, a tudós Petrus Scriveriust ugyanabban az évben festette meg, és a két kis portré egymás mellé akasztva teljes.",
+    "artiste": "Frans Hals"
+   },
+   "sr": {
+    "titre": "Ana van der Ar",
+    "texte": "naslikao je Hals 1626. Njenog muža, učenjaka Petrusa Skriverijusa, naslikao je iste godine, a dva mala portreta treba da vise jedan pored drugog.",
+    "artiste": "Frans Hals"
+   },
+   "hr": {
+    "titre": "Anna van der Aar",
+    "texte": "naslikao je Hals 1626. Njezina muža, učenjaka Petrusa Scriveriusa, naslikao je iste godine, a dva mala portreta trebaju visjeti jedan pokraj drugoga.",
+    "artiste": "Frans Hals"
+   },
+   "lv": {
+    "titre": "Anna van der Āra",
+    "texte": "Halss gleznoja 1626. gadā. Viņas vīru, zinātnieku Petrusu Skriveriju, viņš gleznoja tajā pašā gadā, un abi mazie portreti domāti, lai karātos blakus.",
+    "artiste": "Franss Halss"
+   },
+   "ro": {
+    "titre": "Anna van der Aar",
+    "texte": "a fost pictată de Hals în 1626. Soțul ei, învățatul Petrus Scriverius, a fost pictat în același an, iar cele două portrete mici sunt făcute să stea unul lângă altul.",
+    "artiste": "Frans Hals"
+   },
+   "pt-BR": {
+    "titre": "Anna van der Aar",
+    "texte": "foi pintada por Hals em 1626. O marido, o erudito Petrus Scriverius, foi pintado no mesmo ano, e os dois pequenos retratos foram feitos para ficar lado a lado.",
+    "artiste": "Frans Hals"
+   },
+   "cs": {
+    "titre": "Anna van der Aar",
+    "texte": "namaloval Hals v roce 1626. Jejího manžela, učence Petra Scriveria, namaloval téhož roku a oba malé portréty mají viset vedle sebe.",
+    "artiste": "Frans Hals"
+   },
+   "de": {
+    "titre": "Anna van der Aar",
+    "texte": "malte Hals 1626. Ihren Mann, den Gelehrten Petrus Scriverius, malte er im selben Jahr, und die beiden kleinen Bildnisse sollen nebeneinander hängen.",
+    "artiste": "Frans Hals"
+   },
+   "tr": {
+    "titre": "Anna van der Aar",
+    "texte": "1626'da Hals tarafından resmedildi. Kocası, âlim Petrus Scriverius aynı yıl resmedildi ve iki küçük portre yan yana asılmak için yapıldı.",
+    "artiste": "Frans Hals"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/murillo-andrade.jpg",
+   "en": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "poses with his huge dog. Murillo was the star painter of Seville; he died in 1682 after a fall from scaffolding while painting an altarpiece. I learned to see how his hand rests right on the dog's head on Artura, one artwork a day with its story.",
+    "artiste": "Bartolomé Esteban Murillo"
+   },
+   "fr": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "pose avec son énorme chien. Murillo était le grand peintre de Séville ; il est mort en 1682 après une chute d'un échafaudage en peignant un retable. J'ai appris à voir comment sa main se pose juste sur la tête du chien dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Murillo"
+   },
+   "es-419": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "posa con su enorme perro. Murillo era el gran pintor de Sevilla; murió en 1682 tras caer de un andamio mientras pintaba un retablo. Aprendí a ver cómo su mano descansa justo sobre la cabeza del perro en la app Artura, una obra al día con su historia.",
+    "artiste": "Murillo"
+   },
+   "it": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "posa con il suo enorme cane. Murillo era il grande pittore di Siviglia; morì nel 1682 dopo una caduta da un'impalcatura mentre dipingeva una pala d'altare. Ho imparato a vedere come la sua mano si posa proprio sulla testa del cane sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Murillo"
+   },
+   "el": {
+    "titre": "Δον Αντρές ντε Αντράδε ι λα Καλ",
+    "texte": "ποζάρει με τον τεράστιο σκύλο του. Ο Μουρίγιο ήταν ο μεγάλος ζωγράφος της Σεβίλλης· πέθανε το 1682 μετά από πτώση από σκαλωσιά ενώ ζωγράφιζε ένα τέμπλο. Έμαθα να βλέπω πώς το χέρι του ακουμπά ακριβώς στο κεφάλι του σκύλου στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Μουρίγιο"
+   },
+   "hu": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "hatalmas kutyájával pózol. Murillo volt Sevilla nagy festője; 1682-ben halt meg, miután leesett egy állványról egy oltárkép festése közben. Az Artura appban tanultam meg látni, hogyan nyugszik a keze épp a kutya fején, napi egy műalkotás a történetével.",
+    "artiste": "Murillo"
+   },
+   "sr": {
+    "titre": "Don Andres de Andrade i la Kal",
+    "texte": "pozira sa svojim ogromnim psom. Muriljo je bio najveći slikar Sevilje; umro je 1682. nakon pada sa skele dok je slikao oltarsku sliku. U aplikaciji Artura naučila sam da vidim kako mu ruka počiva tačno na psećoj glavi, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Muriljo"
+   },
+   "hr": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "pozira sa svojim golemim psom. Murillo je bio najveći slikar Seville; umro je 1682. nakon pada sa skele dok je slikao oltarnu sliku. U aplikaciji Artura naučila sam vidjeti kako mu ruka počiva točno na psećoj glavi, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Murillo"
+   },
+   "lv": {
+    "titre": "Dons Andress de Andrade i la Kals",
+    "texte": "pozē ar savu milzīgo suni. Muriljo bija Seviļas izcilākais gleznotājs; viņš nomira 1682. gadā pēc kritiena no sastatnēm, gleznojot altārgleznu. Lietotnē Artura iemācījos redzēt, kā viņa roka gulst tieši uz suņa galvas, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Muriljo"
+   },
+   "ro": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "pozează cu câinele lui uriaș. Murillo era marele pictor al Sevillei; a murit în 1682 după ce a căzut de pe o schelă în timp ce picta un altar. Am învățat să văd cum mâna lui se sprijină chiar pe capul câinelui în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Murillo"
+   },
+   "pt-BR": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "posa com seu cachorro enorme. Murillo era o grande pintor de Sevilha; morreu em 1682 depois de cair de um andaime enquanto pintava um retábulo. Aprendi a ver como a mão dele repousa bem na cabeça do cachorro no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Murillo"
+   },
+   "cs": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "pózuje se svým obrovským psem. Murillo byl největší malíř Sevilly; zemřel roku 1682 po pádu z lešení při malování oltářního obrazu. V aplikaci Artura jsem se naučila vidět, jak jeho ruka spočívá přímo na psí hlavě, jedno dílo denně s jeho příběhem.",
+    "artiste": "Murillo"
+   },
+   "de": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "posiert mit seinem riesigen Hund. Murillo war der große Maler Sevillas; er starb 1682 nach einem Sturz vom Gerüst beim Malen eines Altarbilds. In der App Artura habe ich gelernt zu sehen, wie seine Hand genau auf dem Kopf des Hundes ruht, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Murillo"
+   },
+   "tr": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "kocaman köpeğiyle poz veriyor. Murillo Sevilla'nın en büyük ressamıydı; 1682'de bir sunak resmi yaparken iskeleden düştükten sonra öldü. Elinin tam köpeğin başına nasıl dayandığını görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "Murillo"
+   }
+  }
+ ]
+}

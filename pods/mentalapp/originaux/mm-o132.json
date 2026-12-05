@@ -1,0 +1,576 @@
+{
+ "id": "mm-o132",
+ "titre": "Rating your before-bed habits",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "85649363-d618-46af-80ce-e6a59ef49bf2",
+ "legendes": {
+  "en": "rating your before-bed habits, from best to worst #nightroutine #mentalmaxxing #tierlist #sleep",
+  "pl": "oceniam twoje nawyki przed snem, od najlepszych #wieczornarutyna #mentalmaxxing #tierlist #sen",
+  "es": "califico tus hábitos antes de dormir, de mejor a peor #rutinadenoche #mentalmaxxing #tierlist #sueño",
+  "pt-BR": "avaliando seus hábitos antes de dormir, do melhor ao pior #rotinadanoite #mentalmaxxing #tierlist #sono",
+  "tr": "yatmadan önceki alışkanlıklarını puanladım #gecerutini #mentalmaxxing #tierlist #uyku"
+ },
+ "couverture": {
+  "mise": "collage",
+  "image": {
+   "src": "7699644186470976786/2",
+   "boite": [
+    320,
+    480,
+    440,
+    410
+   ]
+  },
+  "haut": {
+   "en": "rating your",
+   "pl": "oceniam twoje",
+   "es": "califico tus",
+   "pt-BR": "avaliando seus",
+   "tr": "yatmadan önceki"
+  },
+  "gros": {
+   "en": "before-bed",
+   "pl": "nawyki",
+   "es": "hábitos",
+   "pt-BR": "hábitos",
+   "tr": "alışkanlıkların"
+  },
+  "bas": {
+   "en": "habits",
+   "pl": "przed snem",
+   "es": "antes de dormir",
+   "pt-BR": "antes de dormir",
+   "tr": "(puanlı)"
+  },
+  "edition": {
+   "en": "pillow edition",
+   "pl": "edycja poduszki",
+   "es": "edición almohada",
+   "pt-BR": "edição travesseiro",
+   "tr": "yastık özel"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "be honest",
+  "pl": "bądź szczery",
+  "es": "sé honesto",
+  "pt-BR": "seja sincero",
+  "tr": "dürüst ol"
+ },
+ "pied": {
+  "en": "what did you do before bed?",
+  "pl": "co robiłeś przed snem?",
+  "es": "¿qué hiciste antes de dormir?",
+  "pt-BR": "o que você fez antes de dormir?",
+  "tr": "yatmadan önce ne yaptın?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "tomorrow thanks you",
+    "pl": "jutro ci podziękuje",
+    "es": "mañana te lo agradece",
+    "pt-BR": "o amanhã agradece",
+    "tr": "yarın sana teşekkür eder"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone|outside the room",
+      "pl": "telefon|poza pokojem",
+      "es": "móvil fuera|del cuarto",
+      "pt-BR": "celular|fora do quarto",
+      "tr": "telefon|odanın dışında"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a walk|after dinner",
+      "pl": "spacer|po kolacji",
+      "es": "caminar|tras cenar",
+      "pt-BR": "caminhar|pós-janta",
+      "tr": "yemekten|sonra yürüyüş"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "10 pages",
+      "pl": "10 stron",
+      "es": "10 páginas",
+      "pt-BR": "10 páginas",
+      "tr": "10 sayfa"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pl": "mocny",
+    "es": "fuerte",
+    "pt-BR": "forte",
+    "tr": "güçlü"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pl": "herbatka|ziołowa",
+      "es": "infusión",
+      "pt-BR": "chazinho",
+      "tr": "bitki çayı"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "warm shower",
+      "pl": "ciepły|prysznic",
+      "es": "ducha|caliente",
+      "pt-BR": "banho quente",
+      "tr": "sıcak duş"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "planning|tomorrow",
+      "pl": "plan|na jutro",
+      "es": "planear|mañana",
+      "pt-BR": "planejar|amanhã",
+      "tr": "yarını|planlamak"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidy desk",
+      "pl": "czyste biurko",
+      "es": "escritorio|ordenado",
+      "pt-BR": "mesa|arrumada",
+      "tr": "toplu masa"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "pl": "dobry",
+    "es": "bien",
+    "pt-BR": "bom",
+    "tr": "iyi"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "vinyl|or album",
+      "pl": "winyl|lub album",
+      "es": "vinilo|o álbum",
+      "pt-BR": "vinil|ou álbum",
+      "tr": "plak|ya da albüm"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet time",
+      "pl": "przytulanie|kota",
+      "es": "mimos|al gato",
+      "pt-BR": "carinho|no gato",
+      "tr": "kediyle|sarılmak"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pl": "gotowanie",
+      "es": "cocinar",
+      "pt-BR": "cozinhar",
+      "tr": "yemek yapmak"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "pl": "rozciąganie",
+      "es": "estiramientos",
+      "pt-BR": "alongamento",
+      "tr": "esneme"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "depends",
+    "pl": "zależy",
+    "es": "depende",
+    "pt-BR": "depende",
+    "tr": "duruma göre"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "pl": "podjadanie|w nocy",
+      "es": "picar|tarde",
+      "pt-BR": "beliscar|tarde",
+      "tr": "gece|atıştırması"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "pl": "jeden odcinek",
+      "es": "un episodio",
+      "pt-BR": "um episódio",
+      "tr": "tek bölüm"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "online chess",
+      "pl": "szachy|online",
+      "es": "ajedrez|online",
+      "pt-BR": "xadrez|online",
+      "tr": "online|satranç"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "7pm nap",
+      "pl": "drzemka|o 19",
+      "es": "siesta|a las 19h",
+      "pt-BR": "cochilo|às 19h",
+      "tr": "19’da|şekerleme"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "costs you",
+    "pl": "kosztuje cię",
+    "es": "te pasa factura",
+    "pt-BR": "cobra caro",
+    "tr": "bedeli var"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late coffee",
+      "pl": "późna kawa",
+      "es": "café tarde",
+      "pt-BR": "café tarde",
+      "tr": "geç kahve"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "midnight|fast food",
+      "pl": "fast food|o północy",
+      "es": "fast food|a medianoche",
+      "pt-BR": "fast food|à meia-noite",
+      "tr": "gece yarısı|fast food"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "ranked games",
+      "pl": "gry|rankingowe",
+      "es": "partidas|ranked",
+      "pt-BR": "partidas|ranqueadas",
+      "tr": "dereceli|maçlar"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "pl": "youtube|w łóżku",
+      "es": "youtube|en la cama",
+      "pt-BR": "youtube|na cama",
+      "tr": "yatakta|youtube"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "ruins tomorrow",
+   "pl": "rujnuje jutro",
+   "es": "arruina mañana",
+   "pt-BR": "arruína amanhã",
+   "tr": "yarını mahveder"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "es": "reels|en la cama",
+     "pt-BR": "reels na cama",
+     "tr": "yatakta reels"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "es": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "zakłady|online",
+     "es": "apps de|apuestas",
+     "pt-BR": "apps de|aposta",
+     "tr": "bahis|uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój wybór|(komentuj)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "tr": "senin seçimin|(yorum yaz)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 05/12 : déclinaison G2 #4 de la boîte (parent mm-o063-s, 5,2 k vues en en), accroche reformulée « Rating your before-bed habits ». Cases du parent remélangées, Sophia en 2e case du S+. Langues en, pl, es, pt-BR, tr ; couverture propre à chaque langue."
+}

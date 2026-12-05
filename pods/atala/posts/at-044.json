@@ -1,0 +1,430 @@
+{
+ "id": "at-044",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7701469373592079647",
+  "vues": 191300,
+  "publie_le": "2026-10-27",
+  "accroche": "first 5k / do and don’ts"
+ },
+ "titre": {
+  "en": "first 5k do and don’ts",
+  "fr": "premier 5 km : les do & don’ts",
+  "de": "erste 5 km: die do & don’ts",
+  "it": "primi 5 km: i do & don’ts",
+  "es-419": "primeros 5 km: los do & don’ts",
+  "hu": "első 5 km: a do & don’ts",
+  "ro": "primii 5 km: do & don’ts",
+  "tr": "ilk 5 km: do & don’ts",
+  "el": "πρώτα 5 χλμ: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #first5k #beginnerrunner #girlswhorun #runningtips",
+  "fr": "#courseapied #5km #running #debutante #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Original tiré de leur tube « first 5k / do and don'ts » (@katrina.run, 191 k), même accroche, nos conseils, style `objets`. Aucun objet neuf ; couverture : coureuse-neige. Carte Calyra au milieu des « Do » de la slide 3 (la cuisine). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-neige.png",
+   "en": {
+    "titre": "first 5k\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "premier 5 km :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "erste 5 km:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "primi 5 km:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "primeros 5 km:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "első 5 km:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "primii 5 km:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "ilk 5 km:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "πρώτα 5 χλμ:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/chaussures.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "the weeks before",
+    "do": [
+     "an 8-week\nplan",
+     "run-walk\nintervals",
+     "a rest day\nbetween runs"
+    ],
+    "dont": [
+     "timing\nevery run",
+     "running\nevery day"
+    ]
+   },
+   "fr": {
+    "titre": "les semaines avant",
+    "do": [
+     "un plan\nsur 8 semaines",
+     "courir-marcher\nen alternance",
+     "repos entre\ndeux sorties"
+    ],
+    "dont": [
+     "chronométrer\nchaque sortie",
+     "courir\ntous les jours"
+    ]
+   },
+   "de": {
+    "titre": "die wochen davor",
+    "do": [
+     "plan über\n8 wochen",
+     "lauf-geh-\nintervalle",
+     "ruhetage\neinplanen"
+    ],
+    "dont": [
+     "jeden lauf\nstoppen",
+     "jeden tag\nlaufen"
+    ]
+   },
+   "it": {
+    "titre": "le settimane prima",
+    "do": [
+     "un piano\ndi 8 settimane",
+     "corsa e\ncamminata",
+     "riposo tra\nle uscite"
+    ],
+    "dont": [
+     "cronometrare\nogni corsa",
+     "correre\nogni giorno"
+    ]
+   },
+   "es-419": {
+    "titre": "las semanas antes",
+    "do": [
+     "un plan\nde 8 semanas",
+     "correr y\ncaminar",
+     "descanso\nentre salidas"
+    ],
+    "dont": [
+     "cronometrar\ncada salida",
+     "correr\ntodos los días"
+    ]
+   },
+   "hu": {
+    "titre": "a hetek előtte",
+    "do": [
+     "8 hetes terv",
+     "futás-séta\nváltva",
+     "pihenő\nfutások között"
+    ],
+    "dont": [
+     "minden futás\nstopperrel",
+     "futás\nminden nap"
+    ]
+   },
+   "ro": {
+    "titre": "săptămânile dinainte",
+    "do": [
+     "un plan\nde 8 săptămâni",
+     "alergi\nși mergi",
+     "o zi de pauză\nîntre ieșiri"
+    ],
+    "dont": [
+     "cronometru\nmereu",
+     "alergat\nîn fiecare zi"
+    ]
+   },
+   "tr": {
+    "titre": "önceki haftalar",
+    "do": [
+     "8 haftalık\nplan",
+     "koş-yürü\naralıkları",
+     "koşular arası\ndinlenme"
+    ],
+    "dont": [
+     "her koşuda\nkronometre",
+     "her gün\nkoşmak"
+    ]
+   },
+   "el": {
+    "titre": "οι εβδομάδες πριν",
+    "do": [
+     "πλάνο\n8 εβδομάδων",
+     "τρέξιμο και\nπερπάτημα",
+     "ξεκούραση\nανάμεσα"
+    ],
+    "dont": [
+     "χρονόμετρο\nσε κάθε έξοδο",
+     "τρέξιμο\nκάθε μέρα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "calyra",
+    "images/objets/gourde.png"
+   ],
+   "dont": [
+    "images/objets/burger.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "the kitchen",
+    "do": [
+     "a normal\ndinner before",
+     "your macros in\nthe calyra app",
+     "water\nall week"
+    ],
+    "dont": [
+     "a huge dinner",
+     "energy drinks"
+    ]
+   },
+   "fr": {
+    "titre": "la cuisine",
+    "do": [
+     "un dîner\ncomme d’hab",
+     "tes macros via\nl’appli calyra",
+     "de l’eau\nchaque jour"
+    ],
+    "dont": [
+     "un repas géant",
+     "les boissons\nénergisantes"
+    ]
+   },
+   "de": {
+    "titre": "die küche",
+    "do": [
+     "normales\nabendessen",
+     "makros in der\ncalyra-app",
+     "wasser\njeden tag"
+    ],
+    "dont": [
+     "riesiges\nabendessen",
+     "energydrinks"
+    ]
+   },
+   "it": {
+    "titre": "la cucina",
+    "do": [
+     "una cena\nnormale",
+     "i tuoi macro\nnell’app calyra",
+     "acqua\nogni giorno"
+    ],
+    "dont": [
+     "una cena\nenorme",
+     "energy drink"
+    ]
+   },
+   "es-419": {
+    "titre": "la cocina",
+    "do": [
+     "una cena\nnormal",
+     "tus macros en\nla app calyra",
+     "agua\ncada día"
+    ],
+    "dont": [
+     "una cena\nenorme",
+     "bebidas\nenergéticas"
+    ]
+   },
+   "hu": {
+    "titre": "a konyha",
+    "do": [
+     "szokásos\nvacsora",
+     "makrók a\ncalyra\nalkalmazásban",
+     "víz\nminden nap"
+    ],
+    "dont": [
+     "óriási\nvacsora",
+     "energiaital"
+    ]
+   },
+   "ro": {
+    "titre": "bucătăria",
+    "do": [
+     "cină\nobișnuită",
+     "macro-urile în\naplicația\ncalyra",
+     "apă\nzilnic"
+    ],
+    "dont": [
+     "o cină\nuriașă",
+     "energizante"
+    ]
+   },
+   "tr": {
+    "titre": "mutfak",
+    "do": [
+     "her zamanki\nakşam yemeği",
+     "makrolar\ncalyra\nuygulamasında",
+     "her gün su"
+    ],
+    "dont": [
+     "dev bir\nakşam yemeği",
+     "enerji içeceği"
+    ]
+   },
+   "el": {
+    "titre": "η κουζίνα",
+    "do": [
+     "κανονικό\nδείπνο",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "νερό\nκάθε μέρα"
+    ],
+    "dont": [
+     "τεράστιο\nδείπνο",
+     "ενεργειακά\nποτά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "images/objets/cone.png",
+    "images/objets/medaille.png"
+   ],
+   "dont": [
+    "images/objets/boite-chaussures.png",
+    "images/objets/gel.png"
+   ],
+   "en": {
+    "titre": "race day",
+    "do": [
+     "a light\nbreakfast",
+     "a gentle\nwarm-up",
+     "a photo with\nyour medal"
+    ],
+    "dont": [
+     "new shoes",
+     "a gel you’ve\nnever tried"
+    ]
+   },
+   "fr": {
+    "titre": "le jour j",
+    "do": [
+     "un petit-déj\nléger",
+     "s’échauffer\nen douceur",
+     "ta médaille\nen photo"
+    ],
+    "dont": [
+     "des baskets\nneuves",
+     "un gel\njamais testé"
+    ]
+   },
+   "de": {
+    "titre": "renntag",
+    "do": [
+     "leichtes\nfrühstück",
+     "sanft\naufwärmen",
+     "foto mit\nder medaille"
+    ],
+    "dont": [
+     "neue schuhe",
+     "ein neues gel"
+    ]
+   },
+   "it": {
+    "titre": "il giorno della gara",
+    "do": [
+     "colazione\nleggera",
+     "riscaldamento\ndolce",
+     "foto con\nla medaglia"
+    ],
+    "dont": [
+     "scarpe nuove",
+     "un gel\nmai provato"
+    ]
+   },
+   "es-419": {
+    "titre": "el día de la carrera",
+    "do": [
+     "desayuno\nligero",
+     "calentar\nsuave",
+     "foto con\ntu medalla"
+    ],
+    "dont": [
+     "tenis nuevos",
+     "un gel\nnunca probado"
+    ]
+   },
+   "hu": {
+    "titre": "a verseny napja",
+    "do": [
+     "könnyű\nreggeli",
+     "lassú\nbemelegítés",
+     "fotó\naz éremmel"
+    ],
+    "dont": [
+     "új cipő",
+     "új, sosem\npróbált gél"
+    ]
+   },
+   "ro": {
+    "titre": "ziua cursei",
+    "do": [
+     "mic dejun\nușor",
+     "încălzire\nblândă",
+     "poză\ncu medalia"
+    ],
+    "dont": [
+     "pantofi noi",
+     "gel\nnetestat"
+    ]
+   },
+   "tr": {
+    "titre": "yarış günü",
+    "do": [
+     "hafif\nkahvaltı",
+     "yavaş ısınma",
+     "madalyayla\nfotoğraf"
+    ],
+    "dont": [
+     "yeni ayakkabı",
+     "denenmemiş\njel"
+    ]
+   },
+   "el": {
+    "titre": "η μέρα του αγώνα",
+    "do": [
+     "ελαφρύ\nπρωινό",
+     "ήπιο\nζέσταμα",
+     "φωτογραφία\nμε το μετάλλιο"
+    ],
+    "dont": [
+     "καινούργια\nπαπούτσια",
+     "αδοκίμαστο\ngel"
+    ]
+   }
+  }
+ ]
+}

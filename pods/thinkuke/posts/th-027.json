@@ -1,0 +1,463 @@
+{
+ "id": "th-027",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who focus deeply)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who focus deeply",
+  "sr": "5 neobičnih navika ljudi koji se duboko koncentrišu",
+  "hu": "azok 5 különös szokása, akik mélyen tudnak fókuszálni",
+  "it": "5 abitudini di nicchia di chi sa concentrarsi davvero",
+  "ro": "5 obiceiuri de nișă ale celor care se concentrează profund",
+  "de": "5 Gewohnheiten von Menschen, die sich tief konzentrieren",
+  "tr": "derin odaklanabilen insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kas spēj dziļi koncentrēties",
+  "pt-BR": "5 hábitos de nicho de quem tem foco de verdade",
+  "sk": "5 netypických zvykov ľudí, ktorí sa vedia hlboko sústrediť",
+  "cs": "5 netypických zvyků lidí, kteří se umí hluboce soustředit",
+  "hr": "5 neobičnih navika ljudi koji se duboko koncentriraju",
+  "lt": "5 neįprasti giliai susikaupiančių žmonių įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy potrafią się głęboko skupić"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (5/12) dans la famille prouvée « N niche habits of … », variante neuve « people who focus deeply ». Habitudes à nous, sans fait chiffré à sourcer ; aucun conseil de santé. Artura en dernière habitude (« five minutes, one painting »). 14 langues traduites à la main (5/12).",
+ "oeuvres": {
+  "images/oeuvres/autoportrait-hammershoi.jpg": {
+   "musee": "The Met",
+   "id": "698749",
+   "titre": "Self-Portrait at Spurveskjul",
+   "artiste": "Vilhelm Hammershøi",
+   "date": "1911",
+   "url": "https://www.metmuseum.org/art/collection/search/698749"
+  },
+  "images/oeuvres/fleurs-ete-fantin.jpg": {
+   "musee": "The Met",
+   "id": "438031",
+   "titre": "Summer Flowers",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1880",
+   "url": "https://www.metmuseum.org/art/collection/search/438031"
+  },
+  "images/oeuvres/lavandiere-pissarro.jpg": {
+   "musee": "The Met",
+   "id": "437303",
+   "titre": "Washerwoman, Study",
+   "artiste": "Camille Pissarro",
+   "date": "1880",
+   "url": "https://www.metmuseum.org/art/collection/search/437303"
+  },
+  "images/oeuvres/ruisseau-clairiere.jpg": {
+   "musee": "The Met",
+   "id": "436009",
+   "titre": "A Brook in a Clearing (possibly \"Brook, Valley of Fontcouverte; Study\")",
+   "artiste": "Gustave Courbet",
+   "date": "probably 1862",
+   "url": "https://www.metmuseum.org/art/collection/search/436009"
+  },
+  "images/oeuvres/homme-barbu-hals.jpg": {
+   "musee": "The Met",
+   "id": "436617",
+   "titre": "Portrait of a Bearded Man with a Ruff",
+   "artiste": "Frans Hals",
+   "date": "1625",
+   "url": "https://www.metmuseum.org/art/collection/search/436617"
+  },
+  "images/oeuvres/verschuur-hals.jpg": {
+   "musee": "The Met",
+   "id": "436620",
+   "titre": "Paulus Verschuur (1606–1667)",
+   "artiste": "Frans Hals",
+   "date": "1643",
+   "url": "https://www.metmuseum.org/art/collection/search/436620"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/autoportrait-hammershoi.jpg",
+   "en": {
+    "titre": "5 niche habits of\npeople who focus deeply",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika ljudi\nkoji se duboko koncentrišu",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "azok 5 különös szokása,\nakik mélyen tudnak fókuszálni",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndi chi sa concentrarsi davvero",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă ale celor\ncare se concentrează profund",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 Gewohnheiten von Menschen,\ndie sich tief konzentrieren",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "derin odaklanabilen\ninsanların 5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi cilvēkiem,\nkas spēj dziļi koncentrēties",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde quem tem foco de verdade",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov ľudí,\nktorí sa vedia hlboko sústrediť",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků lidí,\nkteří se umí hluboce soustředit",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika ljudi\nkoji se duboko koncentriraju",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti giliai\nsusikaupiančių žmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków ludzi,\nktórzy potrafią się głęboko skupić",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/fleurs-ete-fantin.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the later list",
+    "texte": "when a random thought pops up mid-task, they write it on a list for later instead of acting on it. the thought is safe, and the focus stays."
+   },
+   "sr": {
+    "titre": "spisak za kasnije",
+    "texte": "kad im usred posla padne na pamet nešto nevezano, zapišu to na spisak za kasnije umesto da odmah reaguju. misao je sačuvana, a fokus ostaje."
+   },
+   "hu": {
+    "titre": "a későbbi lista",
+    "texte": "ha munka közben eszükbe jut valami, nem foglalkoznak vele azonnal, hanem felírják egy listára későbbre. a gondolat megmarad, és a fókusz is."
+   },
+   "it": {
+    "titre": "la lista del dopo",
+    "texte": "quando a metà lavoro spunta un pensiero a caso, lo scrivono su una lista per dopo invece di seguirlo. il pensiero è al sicuro e la concentrazione resta."
+   },
+   "ro": {
+    "titre": "lista de mai târziu",
+    "texte": "când le vine un gând oarecare în mijlocul unei sarcini, îl notează pe o listă pentru mai târziu în loc să acționeze. gândul e în siguranță, iar concentrarea rămâne."
+   },
+   "de": {
+    "titre": "die Später-Liste",
+    "texte": "wenn mitten in der Arbeit ein zufälliger Gedanke auftaucht, schreiben sie ihn auf eine Liste für später, statt ihm nachzugehen. der Gedanke ist sicher, und der Fokus bleibt."
+   },
+   "tr": {
+    "titre": "sonra listesi",
+    "texte": "iş ortasında aklına rastgele bir düşünce gelince, peşine düşmek yerine sonra için bir listeye yazarlar. düşünce güvende kalır, odak da."
+   },
+   "lv": {
+    "titre": "vēlāk saraksts",
+    "texte": "ja darba vidū ienāk prātā nejauša doma, viņi to pieraksta sarakstā vēlākam, nevis uzreiz rīkojas. doma ir drošībā, un koncentrēšanās paliek."
+   },
+   "pt-BR": {
+    "titre": "a lista do depois",
+    "texte": "quando surge um pensamento aleatório no meio da tarefa, eles anotam numa lista para depois em vez de agir na hora. o pensamento fica guardado, e o foco continua."
+   },
+   "sk": {
+    "titre": "zoznam na neskôr",
+    "texte": "keď im uprostred práce príde na myseľ niečo náhodné, zapíšu to na zoznam na neskôr namiesto toho, aby to hneď riešili. myšlienka je v bezpečí a sústredenie zostáva."
+   },
+   "cs": {
+    "titre": "seznam na později",
+    "texte": "když je uprostřed práce napadne něco náhodného, zapíšou to na seznam na později, místo aby to hned řešili. myšlenka je v bezpečí a soustředění zůstává."
+   },
+   "hr": {
+    "titre": "popis za kasnije",
+    "texte": "kad im usred posla padne na pamet nešto nevezano, zapišu to na popis za kasnije umjesto da odmah reagiraju. misao je sačuvana, a fokus ostaje."
+   },
+   "lt": {
+    "titre": "vėlesnis sąrašas",
+    "texte": "kai darbo viduryje šauna atsitiktinė mintis, jie užsirašo ją į sąrašą vėlesniam laikui, užuot iškart ėmęsi veiksmų. mintis saugi, o dėmesys išlieka."
+   },
+   "pl": {
+    "titre": "lista na później",
+    "texte": "kiedy w trakcie pracy wpadnie im do głowy przypadkowa myśl, zapisują ją na listę na później, zamiast od razu działać. myśl jest bezpieczna, a skupienie zostaje."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/lavandiere-pissarro.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "one place for hard work",
+    "texte": "they keep one desk, one corner or one café only for the difficult stuff. after a few weeks, just sitting there switches the brain on."
+   },
+   "sr": {
+    "titre": "jedno mesto za težak rad",
+    "texte": "imaju jedan sto, jedan ugao ili jedan kafić samo za teške stvari. posle nekoliko nedelja, samo sedanje tamo uključuje mozak."
+   },
+   "hu": {
+    "titre": "egy hely a nehéz munkához",
+    "texte": "egy asztalt, egy sarkot vagy egy kávézót csak a nehéz dolgoknak tartanak fenn. néhány hét után már attól bekapcsol az agy, hogy odaülnek."
+   },
+   "it": {
+    "titre": "un posto per il lavoro difficile",
+    "texte": "tengono una scrivania, un angolo o un bar solo per le cose difficili. dopo qualche settimana, basta sedersi lì per accendere il cervello."
+   },
+   "ro": {
+    "titre": "un loc pentru munca grea",
+    "texte": "păstrează un birou, un colț sau o cafenea doar pentru lucrurile dificile. după câteva săptămâni, doar așezatul acolo pornește creierul."
+   },
+   "de": {
+    "titre": "ein Ort für schwere Arbeit",
+    "texte": "sie haben einen Tisch, eine Ecke oder ein Café nur für das Schwierige. nach ein paar Wochen reicht es, sich dort hinzusetzen, und der Kopf ist da."
+   },
+   "tr": {
+    "titre": "zor iş için tek bir yer",
+    "texte": "zor işler için ayrılmış tek bir masaları, köşeleri ya da kafeleri vardır. birkaç hafta sonra sadece oraya oturmak beyni çalıştırır."
+   },
+   "lv": {
+    "titre": "viena vieta grūtam darbam",
+    "texte": "viņiem ir viens galds, viens stūris vai viena kafejnīca tikai grūtajām lietām. pēc dažām nedēļām pietiek tur apsēsties, lai smadzenes ieslēgtos."
+   },
+   "pt-BR": {
+    "titre": "um lugar para o trabalho difícil",
+    "texte": "eles têm uma mesa, um canto ou um café só para as coisas difíceis. depois de algumas semanas, só sentar ali já liga o cérebro."
+   },
+   "sk": {
+    "titre": "jedno miesto na ťažkú prácu",
+    "texte": "majú jeden stôl, jeden kút alebo jednu kaviareň len na ťažké veci. po pár týždňoch stačí si tam sadnúť a mozog sa zapne."
+   },
+   "cs": {
+    "titre": "jedno místo na těžkou práci",
+    "texte": "mají jeden stůl, jeden kout nebo jednu kavárnu jen na těžké věci. po pár týdnech stačí si tam sednout a mozek se zapne."
+   },
+   "hr": {
+    "titre": "jedno mjesto za težak rad",
+    "texte": "imaju jedan stol, jedan kut ili jedan kafić samo za teške stvari. nakon nekoliko tjedana, samo sjedanje tamo uključuje mozak."
+   },
+   "lt": {
+    "titre": "viena vieta sunkiam darbui",
+    "texte": "jie turi vieną stalą, kampą ar kavinę tik sunkiems dalykams. po kelių savaičių užtenka ten atsisėsti, ir smegenys įsijungia."
+   },
+   "pl": {
+    "titre": "jedno miejsce do trudnej pracy",
+    "texte": "mają jedno biurko, jeden kąt albo jedną kawiarnię tylko na trudne rzeczy. po kilku tygodniach wystarczy tam usiąść, by mózg się włączył."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/ruisseau-clairiere.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "music without words",
+    "texte": "when they need to think, they play music with no lyrics. words in a song compete with the words in their head."
+   },
+   "sr": {
+    "titre": "muzika bez reči",
+    "texte": "kad treba da razmišljaju, puštaju muziku bez teksta. reči u pesmi se takmiče s rečima u glavi."
+   },
+   "hu": {
+    "titre": "zene szöveg nélkül",
+    "texte": "amikor gondolkodniuk kell, szöveg nélküli zenét hallgatnak. a dal szavai versenyeznek a fejükben lévő szavakkal."
+   },
+   "it": {
+    "titre": "musica senza parole",
+    "texte": "quando devono pensare, ascoltano musica senza testo. le parole di una canzone fanno concorrenza a quelle nella loro testa."
+   },
+   "ro": {
+    "titre": "muzică fără versuri",
+    "texte": "când au nevoie să gândească, ascultă muzică fără versuri. cuvintele dintr-un cântec concurează cu cele din mintea lor."
+   },
+   "de": {
+    "titre": "Musik ohne Worte",
+    "texte": "wenn sie nachdenken müssen, hören sie Musik ohne Text. die Worte im Lied konkurrieren mit den Worten im Kopf."
+   },
+   "tr": {
+    "titre": "sözsüz müzik",
+    "texte": "düşünmeleri gerektiğinde sözsüz müzik dinlerler. şarkıdaki kelimeler kafalarındaki kelimelerle yarışır."
+   },
+   "lv": {
+    "titre": "mūzika bez vārdiem",
+    "texte": "kad jādomā, viņi klausās mūziku bez vārdiem. dziesmas vārdi sacenšas ar vārdiem viņu galvā."
+   },
+   "pt-BR": {
+    "titre": "música sem letra",
+    "texte": "quando precisam pensar, eles ouvem música sem letra. as palavras de uma música competem com as palavras na cabeça."
+   },
+   "sk": {
+    "titre": "hudba bez slov",
+    "texte": "keď potrebujú premýšľať, púšťajú si hudbu bez textu. slová v pesničke súperia so slovami v hlave."
+   },
+   "cs": {
+    "titre": "hudba beze slov",
+    "texte": "když potřebují přemýšlet, pouštějí si hudbu bez textu. slova v písničce soupeří se slovy v hlavě."
+   },
+   "hr": {
+    "titre": "glazba bez riječi",
+    "texte": "kad trebaju razmišljati, slušaju glazbu bez teksta. riječi u pjesmi natječu se s riječima u glavi."
+   },
+   "lt": {
+    "titre": "muzika be žodžių",
+    "texte": "kai reikia galvoti, jie klausosi muzikos be žodžių. dainos žodžiai varžosi su žodžiais galvoje."
+   },
+   "pl": {
+    "titre": "muzyka bez słów",
+    "texte": "kiedy muszą pomyśleć, słuchają muzyki bez tekstu. słowa w piosence konkurują ze słowami w głowie."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/homme-barbu-hals.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "messages at set times",
+    "texte": "they check messages at a few fixed times, like eleven and four, instead of all day. almost nothing is so urgent it can't wait two hours."
+   },
+   "sr": {
+    "titre": "poruke u tačno vreme",
+    "texte": "poruke proveravaju u nekoliko tačno određenih termina, recimo u jedanaest i u četiri, a ne ceo dan. skoro ništa nije toliko hitno da ne može da sačeka dva sata."
+   },
+   "hu": {
+    "titre": "üzenetek fix időpontban",
+    "texte": "néhány fix időpontban nézik meg az üzeneteiket, például tizenegykor és négykor, nem egész nap. szinte semmi sem olyan sürgős, hogy ne várhatna két órát."
+   },
+   "it": {
+    "titre": "messaggi a orari fissi",
+    "texte": "controllano i messaggi a pochi orari fissi, tipo alle undici e alle quattro, invece che tutto il giorno. quasi niente è così urgente da non poter aspettare due ore."
+   },
+   "ro": {
+    "titre": "mesaje la ore fixe",
+    "texte": "își verifică mesajele la câteva ore fixe, de pildă la unsprezece și la patru, nu toată ziua. aproape nimic nu e atât de urgent încât să nu poată aștepta două ore."
+   },
+   "de": {
+    "titre": "Nachrichten zu festen Zeiten",
+    "texte": "sie schauen zu ein paar festen Zeiten in ihre Nachrichten, etwa um elf und um vier, statt den ganzen Tag. fast nichts ist so dringend, dass es nicht zwei Stunden warten kann."
+   },
+   "tr": {
+    "titre": "belirli saatlerde mesajlar",
+    "texte": "mesajlarına bütün gün değil, on bir ve dört gibi birkaç sabit saatte bakarlar. neredeyse hiçbir şey iki saat bekleyemeyecek kadar acil değildir."
+   },
+   "lv": {
+    "titre": "ziņas noteiktos laikos",
+    "texte": "viņi pārbauda ziņas dažos noteiktos laikos, piemēram, vienpadsmitos un četros, nevis visu dienu. gandrīz nekas nav tik steidzams, lai nevarētu pagaidīt divas stundas."
+   },
+   "pt-BR": {
+    "titre": "mensagens em horários fixos",
+    "texte": "eles olham as mensagens em alguns horários fixos, tipo onze e quatro, em vez do dia todo. quase nada é tão urgente que não possa esperar duas horas."
+   },
+   "sk": {
+    "titre": "správy v pevnom čase",
+    "texte": "správy kontrolujú v niekoľkých pevných časoch, napríklad o jedenástej a o štvrtej, nie celý deň. takmer nič nie je také súrne, aby to nepočkalo dve hodiny."
+   },
+   "cs": {
+    "titre": "zprávy v pevný čas",
+    "texte": "zprávy kontrolují v několika pevných časech, třeba v jedenáct a ve čtyři, ne celý den. skoro nic není tak naléhavé, aby to nepočkalo dvě hodiny."
+   },
+   "hr": {
+    "titre": "poruke u točno vrijeme",
+    "texte": "poruke provjeravaju u nekoliko točno određenih termina, recimo u jedanaest i u četiri, a ne cijeli dan. gotovo ništa nije toliko hitno da ne može pričekati dva sata."
+   },
+   "lt": {
+    "titre": "žinutės nustatytu laiku",
+    "texte": "žinutes jie tikrina keliais nustatytais laikais, pavyzdžiui, vienuoliktą ir ketvirtą, o ne visą dieną. beveik niekas nėra taip skubu, kad negalėtų palaukti dviejų valandų."
+   },
+   "pl": {
+    "titre": "wiadomości o stałych porach",
+    "texte": "sprawdzają wiadomości o kilku stałych porach, na przykład o jedenastej i o czwartej, a nie przez cały dzień. prawie nic nie jest tak pilne, żeby nie mogło poczekać dwóch godzin."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/verschuur-hals.jpg",
+   "en": {
+    "titre": "five minutes, one painting",
+    "texte": "attention is something they train gently: five minutes with one masterpiece and its story every morning, nothing else on the screen. then the day's work feels easier to stay with."
+   },
+   "sr": {
+    "titre": "pet minuta, jedna slika",
+    "texte": "pažnju treniraju nežno: pet minuta s jednim remek-delom i njegovom pričom svakog jutra, ništa drugo na ekranu. posle je lakše ostati uz posao tog dana."
+   },
+   "hu": {
+    "titre": "öt perc, egy festmény",
+    "texte": "a figyelmüket finoman edzik: minden reggel öt perc egy mesterművel és a történetével, semmi más a képernyőn. utána könnyebb a napi munkánál maradni."
+   },
+   "it": {
+    "titre": "cinque minuti, un quadro",
+    "texte": "l'attenzione la allenano con dolcezza: cinque minuti con un capolavoro e la sua storia ogni mattina, nient'altro sullo schermo. poi restare sul lavoro della giornata è più facile."
+   },
+   "ro": {
+    "titre": "cinci minute, un tablou",
+    "texte": "atenția și-o antrenează blând: cinci minute cu o capodoperă și povestea ei în fiecare dimineață, nimic altceva pe ecran. apoi e mai ușor să rămână la munca zilei."
+   },
+   "de": {
+    "titre": "fünf Minuten, ein Gemälde",
+    "texte": "Aufmerksamkeit trainieren sie sanft: jeden Morgen fünf Minuten mit einem Meisterwerk und seiner Geschichte, sonst nichts auf dem Bildschirm. danach fällt es leichter, bei der Arbeit zu bleiben."
+   },
+   "tr": {
+    "titre": "beş dakika, bir tablo",
+    "texte": "dikkatlerini nazikçe çalıştırırlar: her sabah bir şaheser ve hikâyesiyle beş dakika, ekranda başka hiçbir şey yok. sonra günün işinde kalmak daha kolay olur."
+   },
+   "lv": {
+    "titre": "piecas minūtes, viena glezna",
+    "texte": "uzmanību viņi trenē maigi: katru rītu piecas minūtes ar vienu šedevru un tā stāstu, nekā cita uz ekrāna. pēc tam ir vieglāk palikt pie dienas darba."
+   },
+   "pt-BR": {
+    "titre": "cinco minutos, um quadro",
+    "texte": "eles treinam a atenção com calma: cinco minutos com uma obra-prima e a sua história toda manhã, nada mais na tela. depois fica mais fácil continuar no trabalho do dia."
+   },
+   "sk": {
+    "titre": "päť minút, jeden obraz",
+    "texte": "pozornosť trénujú jemne: každé ráno päť minút s jedným majstrovským dielom a jeho príbehom, nič iné na obrazovke. potom je ľahšie vydržať pri práci."
+   },
+   "cs": {
+    "titre": "pět minut, jeden obraz",
+    "texte": "pozornost trénují jemně: každé ráno pět minut s jedním mistrovským dílem a jeho příběhem, nic jiného na obrazovce. pak je snazší vydržet u práce."
+   },
+   "hr": {
+    "titre": "pet minuta, jedna slika",
+    "texte": "pažnju treniraju nježno: pet minuta s jednim remek-djelom i njegovom pričom svako jutro, ništa drugo na ekranu. poslije je lakše ostati uz posao tog dana."
+   },
+   "lt": {
+    "titre": "penkios minutės, vienas paveikslas",
+    "texte": "dėmesį jie treniruoja švelniai: kiekvieną rytą penkios minutės su vienu šedevru ir jo istorija, nieko daugiau ekrane. paskui lengviau išlikti prie dienos darbų."
+   },
+   "pl": {
+    "titre": "pięć minut, jeden obraz",
+    "texte": "uwagę trenują łagodnie: co rano pięć minut z jednym arcydziełem i jego historią, nic więcej na ekranie. potem łatwiej zostać przy pracy."
+   }
+  }
+ ]
+}

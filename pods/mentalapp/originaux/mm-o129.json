@@ -1,0 +1,576 @@
+{
+ "id": "mm-o129",
+ "titre": "Every evening habit, ranked",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0b81fe1d-1f43-43c7-9df8-e8163e334cc5",
+ "legendes": {
+  "en": "every evening habit, ranked by how you sleep #eveningroutine #mentalmaxxing #tierlist #sleep",
+  "pt-BR": "todo hábito da noite, por como você dorme #rotinadanoite #mentalmaxxing #tierlist #sono",
+  "it": "ogni abitudine serale, in base a come dormi #routineserale #mentalmaxxing #tierlist #sonno",
+  "hu": "minden esti szokás, aszerint, hogyan alszol #estirutin #mentalmaxxing #tierlist #alvás",
+  "fr": "chaque habitude du soir, classée selon ton sommeil #routinedusoir #mentalmaxxing #tierlist #sommeil"
+ },
+ "couverture": {
+  "mise": "collage",
+  "image": {
+   "src": "7686696234672852232/1",
+   "boite": [
+    290,
+    310,
+    500,
+    520
+   ]
+  },
+  "haut": {
+   "en": "every evening",
+   "pt-BR": "todo hábito",
+   "it": "ogni abitudine",
+   "hu": "minden esti",
+   "fr": "chaque habitude"
+  },
+  "gros": {
+   "en": "habit",
+   "pt-BR": "da noite",
+   "it": "serale",
+   "hu": "szokás",
+   "fr": "du soir"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pt-BR": "(ranking)",
+   "it": "(classifica)",
+   "hu": "(rangsor)",
+   "fr": "(classée)"
+  },
+  "edition": {
+   "en": "night owl edition",
+   "pt-BR": "edição coruja",
+   "it": "edizione nottambuli",
+   "hu": "éjjeli bagoly kiadás",
+   "fr": "édition oiseau de nuit"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7699644186470976786/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7699644186470976786/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7690401294120389889/1",
+     "boite": [
+      280,
+      50,
+      520,
+      430
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "what’s your evening?",
+  "pt-BR": "como é sua noite?",
+  "it": "com’è la tua sera?",
+  "hu": "milyen az estéd?",
+  "fr": "c’est quoi ta soirée ?"
+ },
+ "pied": {
+  "en": "what helps you fall asleep?",
+  "pt-BR": "o que te ajuda a dormir?",
+  "it": "cosa ti aiuta a dormire?",
+  "hu": "mi segít elaludni?",
+  "fr": "qu’est-ce qui t’aide à dormir ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "sleep comes easy",
+    "pt-BR": "sono vem fácil",
+    "it": "dormi subito",
+    "hu": "könnyű alvás",
+    "fr": "sommeil facile"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone|in the kitchen",
+      "pt-BR": "celular|na cozinha",
+      "it": "telefono|in cucina",
+      "hu": "telefon|a konyhában",
+      "fr": "téléphone|à la cuisine"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "a novel",
+      "pt-BR": "um romance",
+      "it": "un romanzo",
+      "hu": "egy regény",
+      "fr": "un roman"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pt-BR": "chá",
+      "it": "tisana",
+      "hu": "gyógytea",
+      "fr": "tisane"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pt-BR": "forte",
+    "it": "forte",
+    "hu": "erős",
+    "fr": "fort"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "hot shower",
+      "pt-BR": "banho quente",
+      "it": "doccia calda",
+      "hu": "meleg zuhany",
+      "fr": "douche chaude"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "pt-BR": "alongamento",
+      "it": "stretching",
+      "hu": "nyújtás",
+      "fr": "étirements"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "3 goals|for tomorrow",
+      "pt-BR": "3 metas|pra amanhã",
+      "it": "3 obiettivi|per domani",
+      "hu": "3 cél|holnapra",
+      "fr": "3 objectifs|pour demain"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "short walk",
+      "pt-BR": "caminhada",
+      "it": "passeggiata",
+      "hu": "rövid séta",
+      "fr": "petite marche"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "pt-BR": "bom",
+    "it": "bene",
+    "hu": "jó",
+    "fr": "bien"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "slow music",
+      "pt-BR": "música calma",
+      "it": "musica lenta",
+      "hu": "lassú zene",
+      "fr": "musique calme"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "light dinner",
+      "pt-BR": "jantar leve",
+      "it": "cena leggera",
+      "hu": "könnyű vacsora",
+      "fr": "dîner léger"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "a chess|puzzle",
+      "pt-BR": "um desafio|de xadrez",
+      "it": "un puzzle|di scacchi",
+      "hu": "sakk-|feladvány",
+      "fr": "un problème|d’échecs"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "pt-BR": "carinho|no pet",
+      "it": "coccole|al gatto",
+      "hu": "kisállat|simogatás",
+      "fr": "câlins|à l’animal"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "depends",
+    "pt-BR": "depende",
+    "it": "dipende",
+    "hu": "attól függ",
+    "fr": "ça dépend"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "pt-BR": "um episódio",
+      "it": "un episodio",
+      "hu": "egy rész",
+      "fr": "un épisode"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "pt-BR": "lanche tarde",
+      "it": "spuntino|tardivo",
+      "hu": "késői nasi",
+      "fr": "grignotage tard"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "podcast|in bed",
+      "pt-BR": "podcast|na cama",
+      "it": "podcast|a letto",
+      "hu": "podcast|az ágyban",
+      "fr": "podcast|au lit"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "8pm nap",
+      "pt-BR": "cochilo|às 20h",
+      "it": "pisolino|alle 20",
+      "hu": "szundi|este 8-kor",
+      "fr": "sieste à 20h"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "costs you",
+    "pt-BR": "te custa caro",
+    "it": "ti costa",
+    "hu": "megfizetsz érte",
+    "fr": "te coûte"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "midnight|takeout",
+      "pt-BR": "delivery|à meia-noite",
+      "it": "delivery|a mezzanotte",
+      "hu": "éjféli|rendelés",
+      "fr": "livraison|à minuit"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "pt-BR": "youtube|na cama",
+      "it": "youtube|a letto",
+      "hu": "youtube|az ágyban",
+      "fr": "youtube|au lit"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "one more|match",
+      "pt-BR": "mais uma|partida",
+      "it": "un’altra|partita",
+      "hu": "még egy|meccs",
+      "fr": "encore|une partie"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "evening coffee",
+      "pt-BR": "café à noite",
+      "it": "caffè serale",
+      "hu": "esti kávé",
+      "fr": "café du soir"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "ruins tomorrow",
+   "pt-BR": "estraga amanhã",
+   "it": "rovina domani",
+   "hu": "tönkreteszi a holnapot",
+   "fr": "ruine demain"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pt-BR": "reels na cama",
+     "it": "reel a letto",
+     "hu": "reels az ágyban",
+     "fr": "reels au lit"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "it": "doomscrolling",
+     "hu": "doomscrolling",
+     "fr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pt-BR": "apps de aposta",
+     "it": "app di scommesse",
+     "hu": "fogadós appok",
+     "fr": "applis de paris"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "it": "la tua scelta|(commenta)",
+     "hu": "a te tipped|(kommenteld)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 04/12 : déclinaison G2 #4 de la boîte (parent mm-o070-s), accroche reformulée « Every evening habit, ranked ». Cases du parent remélangées, Sophia en 1re case du S+. Langues en, pt-BR, it, hu, fr ; couverture propre à chaque langue."
+}

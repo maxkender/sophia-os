@@ -1,0 +1,816 @@
+{
+ "id": "mm-o119",
+ "titre": "What you do after 8pm, ranked",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "85649363-d618-46af-80ce-e6a59ef49bf2",
+ "legendes": {
+  "en": "what you do after 8pm, ranked by how you wake up #eveningroutine #mentalmaxxing #tierlist #selfimprovement",
+  "pl": "co robisz po 20:00, według tego, jak wstajesz #wieczornarutyna #mentalmaxxing #tierlist #rozwojosobisty",
+  "es": "lo que haces tras las 8, según cómo te despiertas #rutinadenoche #mentalmaxxing #tierlist #superacionpersonal",
+  "pt-BR": "o que você faz após as 20h, por como você acorda #rotinadanoite #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "fr": "ce que tu fais après 20h, classé selon ton réveil #routinedusoir #mentalmaxxing #tierlist #developpementpersonnel",
+  "de": "was du nach 20 uhr machst, gerankt danach, wie du aufwachst #abendroutine #mentalmaxxing #tierlist #selbstverbesserung",
+  "hu": "amit 20 óra után csinálsz, rangsorolva az alapján, hogy ébredsz #esti_rutin #mentalmaxxing #tierlist #önfejlesztés",
+  "it": "cosa fai dopo le 20, in base a come ti svegli #routineserale #mentalmaxxing #tierlist #crescitapersonale",
+  "ro": "ce faci după ora 20, în funcție de cum te trezești #rutinadeseara #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "tr": "akşam 8'den sonra yaptıkların, nasıl uyandığına göre sıralandı #akşamrutini #mentalmaxxing #tierlist #kişiselgelişim"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/3",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "what you do",
+   "pl": "co robisz",
+   "es": "lo que haces",
+   "pt-BR": "o que você faz",
+   "fr": "ce que tu fais",
+   "de": "was du machst",
+   "hu": "amit csinálsz",
+   "it": "cosa fai",
+   "ro": "ce faci",
+   "tr": "akşam 8'den"
+  },
+  "gros": {
+   "en": "after 8pm",
+   "pl": "po 20:00",
+   "es": "tras las 8",
+   "pt-BR": "após 20h",
+   "fr": "après 20h",
+   "de": "nach 20 uhr",
+   "hu": "20 óra után",
+   "it": "dopo le 20",
+   "ro": "după ora 20",
+   "tr": "sonra"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pl": "(ranking)",
+   "es": "(ranking)",
+   "pt-BR": "(ranking)",
+   "fr": "(classé)",
+   "de": "(gerankt)",
+   "hu": "(rangsorolva)",
+   "it": "(classifica)",
+   "ro": "(clasament)",
+   "tr": "(sıralı)"
+  },
+  "edition": {
+   "en": "after dark edition",
+   "pl": "edycja po zmroku",
+   "es": "edición nocturna",
+   "pt-BR": "edição noturna",
+   "fr": "édition nocturne",
+   "de": "after dark edition",
+   "hu": "éjszakai kiadás",
+   "it": "edizione notturna",
+   "ro": "ediția de noapte",
+   "tr": "gece edisyonu"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7686696234672852232/1",
+     "boite": [
+      290,
+      310,
+      500,
+      520
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7698939556371975431/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7695071104116870407/1",
+     "boite": [
+      260,
+      320,
+      560,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    },
+    "mise": "collage"
+   },
+   "ro": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "be honest",
+  "pl": "bądź szczery",
+  "es": "sé honesto",
+  "pt-BR": "seja sincero",
+  "fr": "sois honnête",
+  "de": "sei ehrlich",
+  "hu": "légy őszinte",
+  "it": "sii onesto",
+  "ro": "fii sincer",
+  "tr": "dürüst ol"
+ },
+ "pied": {
+  "en": "what did you do last night?",
+  "pl": "co robiłeś wczoraj wieczorem?",
+  "es": "¿qué hiciste anoche?",
+  "pt-BR": "o que você fez ontem à noite?",
+  "fr": "t’as fait quoi hier soir ?",
+  "de": "was hast du gestern abend gemacht?",
+  "hu": "te mit csináltál tegnap este?",
+  "it": "tu cosa hai fatto ieri sera?",
+  "ro": "tu ce-ai făcut aseară?",
+  "tr": "dün akşam ne yaptın?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "tomorrow thanks you",
+    "pl": "jutro ci podziękuje",
+    "es": "mañana te lo agradece",
+    "pt-BR": "o amanhã agradece",
+    "fr": "demain te dit merci",
+    "de": "morgen dankt dir",
+    "hu": "a holnap hálás",
+    "it": "il domani ti ringrazia",
+    "ro": "mâine îți mulțumește",
+    "tr": "yarın sana teşekkür eder"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone|outside the room",
+      "pl": "telefon|poza pokojem",
+      "es": "móvil fuera|del cuarto",
+      "pt-BR": "celular|fora do quarto",
+      "fr": "téléphone|hors chambre",
+      "de": "handy|raus aus dem zimmer",
+      "hu": "telefon|a szobán kívül",
+      "it": "telefono|fuori dalla stanza",
+      "ro": "telefonul|afară din cameră",
+      "tr": "telefon|odanın dışında"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "10 pages",
+      "pl": "10 stron",
+      "es": "10 páginas",
+      "pt-BR": "10 páginas",
+      "fr": "10 pages",
+      "de": "10 seiten",
+      "hu": "10 oldal",
+      "it": "10 pagine",
+      "ro": "10 pagini",
+      "tr": "10 sayfa"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a walk|after dinner",
+      "pl": "spacer|po kolacji",
+      "es": "caminar|tras cenar",
+      "pt-BR": "caminhar|pós-janta",
+      "fr": "marcher|après manger",
+      "de": "spaziergang|nach dem essen",
+      "hu": "séta|vacsora után",
+      "it": "passeggiata|dopo cena",
+      "ro": "o plimbare|după cină",
+      "tr": "yemekten sonra|yürüyüş"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pl": "mocny",
+    "es": "fuerte",
+    "pt-BR": "forte",
+    "fr": "fort",
+    "de": "stark",
+    "hu": "erős",
+    "it": "forte",
+    "ro": "puternic",
+    "tr": "güçlü"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "planning|tomorrow",
+      "pl": "plan|na jutro",
+      "es": "planear|mañana",
+      "pt-BR": "planejar|amanhã",
+      "fr": "préparer|demain",
+      "de": "morgen|planen",
+      "hu": "holnap|tervezése",
+      "it": "pianificare|domani",
+      "ro": "plănuiești|ziua de mâine",
+      "tr": "yarını|planlamak"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pl": "herbatka|ziołowa",
+      "es": "infusión",
+      "pt-BR": "chazinho",
+      "fr": "tisane",
+      "de": "kräutertee",
+      "hu": "gyógytea",
+      "it": "tisana",
+      "ro": "ceai de plante",
+      "tr": "bitki çayı"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidy desk",
+      "pl": "czyste biurko",
+      "es": "escritorio|ordenado",
+      "pt-BR": "mesa|arrumada",
+      "fr": "bureau rangé",
+      "de": "aufgeräumter tisch",
+      "hu": "rendes asztal",
+      "it": "scrivania in ordine",
+      "ro": "birou ordonat",
+      "tr": "toplu masa"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "warm shower",
+      "pl": "ciepły|prysznic",
+      "es": "ducha|caliente",
+      "pt-BR": "banho quente",
+      "fr": "douche chaude",
+      "de": "warme dusche",
+      "hu": "meleg zuhany",
+      "it": "doccia calda",
+      "ro": "duș cald",
+      "tr": "ılık duş"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "pl": "dobry",
+    "es": "bien",
+    "pt-BR": "bom",
+    "fr": "bien",
+    "de": "gut",
+    "hu": "jó",
+    "it": "bene",
+    "ro": "bine",
+    "tr": "iyi"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "pl": "rozciąganie",
+      "es": "estiramientos",
+      "pt-BR": "alongamento",
+      "fr": "étirements",
+      "de": "dehnen",
+      "hu": "nyújtás",
+      "it": "stretching",
+      "ro": "stretching",
+      "tr": "esneme"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet time",
+      "pl": "przytulanie|kota",
+      "es": "mimos|al gato",
+      "pt-BR": "carinho|no gato",
+      "fr": "câlins|au chat",
+      "de": "zeit mit dem haustier",
+      "hu": "kisállat-idő",
+      "it": "coccole al gatto",
+      "ro": "timp cu animalul",
+      "tr": "evcil hayvanla vakit"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pl": "gotowanie",
+      "es": "cocinar",
+      "pt-BR": "cozinhar",
+      "fr": "cuisiner",
+      "de": "kochen",
+      "hu": "főzés",
+      "it": "cucinare",
+      "ro": "gătit",
+      "tr": "yemek yapmak"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "vinyl|or album",
+      "pl": "winyl|lub album",
+      "es": "vinilo|o álbum",
+      "pt-BR": "vinil|ou álbum",
+      "fr": "vinyle|ou album",
+      "de": "vinyl|oder album",
+      "hu": "bakelit|vagy album",
+      "it": "vinile|o album",
+      "ro": "vinil|sau album",
+      "tr": "plak|ya da albüm"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "depends",
+    "pl": "zależy",
+    "es": "depende",
+    "pt-BR": "depende",
+    "fr": "ça dépend",
+    "de": "kommt drauf an",
+    "hu": "attól függ",
+    "it": "dipende",
+    "ro": "depinde",
+    "tr": "duruma göre"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "online chess",
+      "pl": "szachy|online",
+      "es": "ajedrez|online",
+      "pt-BR": "xadrez|online",
+      "fr": "échecs|en ligne",
+      "de": "online-schach",
+      "hu": "online sakk",
+      "it": "scacchi online",
+      "ro": "șah online",
+      "tr": "online satranç"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "pl": "podjadanie|w nocy",
+      "es": "picar|tarde",
+      "pt-BR": "beliscar|tarde",
+      "fr": "grignoter|tard",
+      "de": "später snack",
+      "hu": "késői nasi",
+      "it": "spuntino tardivo",
+      "ro": "gustare târzie",
+      "tr": "gece atıştırması"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "pl": "jeden odcinek",
+      "es": "un episodio",
+      "pt-BR": "um episódio",
+      "fr": "un épisode",
+      "de": "eine folge",
+      "hu": "egy rész",
+      "it": "un episodio",
+      "ro": "un episod",
+      "tr": "tek bölüm"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "7pm nap",
+      "pl": "drzemka|o 19",
+      "es": "siesta|a las 19h",
+      "pt-BR": "cochilo|às 19h",
+      "fr": "sieste à 19h",
+      "de": "nap um 19 uhr",
+      "hu": "alvás 19-kor",
+      "it": "pisolino alle 19",
+      "ro": "somn la 19",
+      "tr": "19'da şekerleme"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "costs you",
+    "pl": "kosztuje cię",
+    "es": "te pasa factura",
+    "pt-BR": "cobra caro",
+    "fr": "te coûte",
+    "de": "kostet dich",
+    "hu": "megfizetsz érte",
+    "it": "ti costa",
+    "ro": "te costă",
+    "tr": "sana pahalıya patlar"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "midnight|fast food",
+      "pl": "fast food|o północy",
+      "es": "fast food|a medianoche",
+      "pt-BR": "fast food|à meia-noite",
+      "fr": "fast-food|à minuit",
+      "de": "fast food|um mitternacht",
+      "hu": "éjféli|gyorskaja",
+      "it": "fast food|a mezzanotte",
+      "ro": "fast food|la miezul nopții",
+      "tr": "gece yarısı|fast food"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "ranked games",
+      "pl": "gry|rankingowe",
+      "es": "partidas|ranked",
+      "pt-BR": "partidas|ranqueadas",
+      "fr": "parties|classées",
+      "de": "ranked games",
+      "hu": "rangsorolt meccsek",
+      "it": "partite classificate",
+      "ro": "meciuri ranked",
+      "tr": "dereceli maçlar"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late coffee",
+      "pl": "późna kawa",
+      "es": "café tarde",
+      "pt-BR": "café tarde",
+      "fr": "café tardif",
+      "de": "später kaffee",
+      "hu": "késői kávé",
+      "it": "caffè tardivo",
+      "ro": "cafea târzie",
+      "tr": "geç kahve"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "pl": "youtube|w łóżku",
+      "es": "youtube|en la cama",
+      "pt-BR": "youtube|na cama",
+      "fr": "youtube|au lit",
+      "de": "youtube|im bett",
+      "hu": "youtube|az ágyban",
+      "it": "youtube|a letto",
+      "ro": "youtube|în pat",
+      "tr": "yatakta|youtube"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "ruins tomorrow",
+   "pl": "rujnuje jutro",
+   "es": "arruina mañana",
+   "pt-BR": "arruína amanhã",
+   "fr": "ruine demain",
+   "de": "ruiniert morgen",
+   "hu": "tönkreteszi a holnapot",
+   "it": "rovina il domani",
+   "ro": "strică ziua de mâine",
+   "tr": "yarını mahveder"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "es": "reels|en la cama",
+     "pt-BR": "reels na cama",
+     "fr": "reels au lit",
+     "de": "reels im bett",
+     "hu": "reels az ágyban",
+     "it": "reel a letto",
+     "ro": "reels în pat",
+     "tr": "yatakta reels"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "es": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "fr": "doomscrolling",
+     "de": "doomscrolling",
+     "hu": "doomscrolling",
+     "it": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "zakłady|online",
+     "es": "apps de|apuestas",
+     "pt-BR": "apps de|aposta",
+     "fr": "applis de paris",
+     "de": "wett-apps",
+     "hu": "fogadási appok",
+     "it": "app di scommesse",
+     "ro": "aplicații de pariuri",
+     "tr": "bahis uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój wybór|(komentuj)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "fr": "ton choix|(commente)",
+     "de": "deine option|(kommentier)",
+     "hu": "a te opciód|(kommenteld)",
+     "it": "la tua opzione|(commenta)",
+     "ro": "opțiunea ta|(comentează)",
+     "tr": "senin seçeneğin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 01/12 : déclinaison G2 #3 de la boîte (parent mm-o063-s, 5,2 k vues en en, 4,4 k en pl), accroche reformulée « What you do after 8pm, ranked ». Cases du parent remélangées, Sophia en 1re case du S+. Langues en, pl, es, pt-BR, fr ; couverture propre à chaque langue."
+}

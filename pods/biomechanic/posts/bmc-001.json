@@ -7,7 +7,7 @@
   "accroche": "Sports Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "running tierlist for optimal health",
+  "en": "running habits ranked for optimal health",
   "it": "tierlist della corsa per una salute ottimale",
   "hu": "futó tierlist az optimális egészségért",
   "sr": "tierlista trčanja za optimalno zdravlje",
@@ -28,7 +28,7 @@
   "titre": "Becha (Sped Up)",
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
- "notes": "Preuve : « Sports Tierlist For Optimal Health (Science based) » de @thebiomechanic (397,5 k vues, 10/10), même famille d'accroche que son tube « Morning Tierlist » (717,6 k) ; même gabarit (couverture : tête au cerveau, titre Playfair, croquis, jauge CORTISOL ; un élément par slide de F à S, nom, deux paragraphes, photo). Slide Atala (11) : le S tier « Easy Zone 2 Runs », une coureuse de la banque (label de course) et le logo d'Atala à côté ; texte réécrit le 20/11 selon le prompt placement_atala (voix TU, forme « a running coach app like Atala », un argument : l'allure, quand ralentir), à la place du cta A. Toutes les photos viennent des banques de course de l'OS (male_run, clean_girl_run, classic_girl_run), demande d'Adrien du 20/11 ; aucune marque lisible. Faits : ~80 % d'entraînement à allure facile chez les athlètes d'endurance (Seiler, polarisé) ; un effort intense dans l'heure avant le coucher peut retarder l'endormissement (Stutz et al., Sports Med 2019), un effort modéré non ; les intervalles améliorent la VO2 max (méta-analyses HIIT) ; la lumière du matin cale l'horloge interne. Rien de médical (pas de complément, pas de produit). Images de couverture : Seedream (images/dessins). | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-001 (le bm-001 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Eating Enough Around Runs » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis.",
+ "notes": "Preuve : « Sports Tierlist For Optimal Health (Science based) » de @thebiomechanic (397,5 k vues, 10/10), même famille d'accroche que son tube « Morning Tierlist » (717,6 k) ; même gabarit (couverture : tête au cerveau, titre Playfair, croquis, jauge CORTISOL ; un élément par slide de F à S, nom, deux paragraphes, photo). Slide Atala (11) : le S tier « Easy Zone 2 Runs », une coureuse de la banque (label de course) et le logo d'Atala à côté ; texte réécrit le 20/11 selon le prompt placement_atala (voix TU, forme « a running coach app like Atala », un argument : l'allure, quand ralentir), à la place du cta A. Toutes les photos viennent des banques de course de l'OS (male_run, clean_girl_run, classic_girl_run), demande d'Adrien du 20/11 ; aucune marque lisible. Faits : ~80 % d'entraînement à allure facile chez les athlètes d'endurance (Seiler, polarisé) ; un effort intense dans l'heure avant le coucher peut retarder l'endormissement (Stutz et al., Sports Med 2019), un effort modéré non ; les intervalles améliorent la VO2 max (méta-analyses HIIT) ; la lumière du matin cale l'horloge interne. Rien de médical (pas de complément, pas de produit). Images de couverture : Seedream (images/dessins). | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-001 (le bm-001 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Eating Enough Around Runs » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url. Titre anglais changé de « running tierlist for optimal health » en « running habits ranked for optimal health » (BLEO : accroche déjà dans le label).",
  "banque": {
   "images/banque/effort-max.jpg": "22c9b504-90cd-429d-ad86-3cec30b6e3c1",
   "images/banque/genou.jpg": "aa8cde8e-3d5f-45f4-a305-62dfa711b638",
@@ -791,5 +791,6 @@
     ]
    }
   }
- ]
+ ],
+ "type_bleo": "full_test"
 }

@@ -85,3 +85,44 @@ Deno.test("aucun texte Mellow ne parle de bot, d'IA ni d'automatique, ni d'Upwor
     assert(!/up\s?work/i.test(texte), cle);
   }
 });
+
+Deno.test("04/12 : Mellow refuse les adresses Outlook / Hotmail / Live / MSN (toute extension), pas les domaines qui les contiennent", () => {
+  for (const e of ["ana@outlook.com", "ana@hotmail.fr", "ana@live.co.uk", "ana@msn.com", "Ana@Outlook.com.br", "ana@hotmail.it"]) assert(emailRefuseParMellow(e), e);
+  for (const e of ["ana@olive.com", "ana@delivery.com", "ana@gmail.com", "ana@outlookmail.com", "ana@mail.live", null, ""]) assert(!emailRefuseParMellow(e), String(e));
+  const r = reponseCasMellow("invitation", { message: "no invite", suivi: suivi({ email: "ana@hotmail.com" }), pays: "FR", demandesAvant: 0 });
+  assertEquals(r.texte, TEXTES_MELLOW.email_signe);
+  assert(!/spam/i.test(r.texte));
+  assertEquals(detecterCasMellow("Mellow doesn't accept my hotmail address"), "email_signe");
+  // Une nouvelle adresse Outlook n'est pas notée.
+  const autre = reponseCasMellow("email_signe", { message: "use ana@outlook.fr", suivi: suivi({ email: "ana+x@example.com" }), pays: "FR", demandesAvant: 0 });
+  assertEquals(autre.nouvelle_adresse, null);
+});
+
+Deno.test("04/12 : pas encore invité : l'invitation arrive dans les 24 heures, jamais « regarde tes spams »", () => {
+  for (const s of [suivi({ invite_at: null }), null]) {
+    const r = reponseCasMellow("invitation", { message: "I didn't receive the Mellow invitation", suivi: s, pays: "FR", demandesAvant: 0 });
+    assertEquals(r.texte, TEXTES_MELLOW.invitation_en_route);
+    assert(/24 hours/.test(r.texte) && !/spam/i.test(r.texte));
+  }
+  const invite = reponseCasMellow("invitation", { message: "", suivi: suivi(), pays: "FR", demandesAvant: 0 });
+  assert(/spam/i.test(invite.texte));
+});
+
+Deno.test("04/12 : pays absent de la liste des comptes bancaires de Mellow : une carte, pas le support Mellow", () => {
+  assertEquals(detecterCasMellow("Turkey is not in the bank account list on Mellow"), "pays_banque");
+  assertEquals(detecterCasMellow("my country isn't in the list for bank accounts in Mellow"), "pays_banque");
+  assertEquals(detecterCasMellow("hi", { categorie: "mellow_pays_banque" }), "pays_banque");
+  const r = reponseCasMellow("pays_banque", { message: "", suivi: suivi(), pays: "TR", demandesAvant: 0 });
+  assert(/Visa or Mastercard debit card/.test(r.texte) && /local currency/.test(r.texte));
+  assert(!/support@mellow/.test(r.texte) && !r.support_mellow);
+});
+
+Deno.test("04/12 : « User … was not found » en ouvrant Mellow : le compte va bien, se connecter sur my.mellow.io", () => {
+  assertEquals(detecterCasMellow("When I click Open Mellow it says User 1234-abcd was not found"), "utilisateur_introuvable");
+  const r = reponseCasMellow("utilisateur_introuvable", { message: "", suivi: suivi(), pays: "FR", demandesAvant: 0 });
+  assert(/my\.mellow\.io/.test(r.texte) && /fine/.test(r.texte));
+});
+
+Deno.test("04/12 : Swedbank dans les cartes refusées", () => {
+  assert(/Swedbank/.test(TEXTES_MELLOW.carte) && /Swedbank/.test(TEXTES_MELLOW.etape_carte));
+});

@@ -1,0 +1,576 @@
+{
+ "id": "mm-o126",
+ "titre": "Weekend habits that actually recharge you",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "00c04306-d53f-4d67-b722-c8f1bd186776",
+ "legendes": {
+  "en": "weekend habits that actually recharge you, ranked #weekend #mentalmaxxing #tierlist #selfimprovement",
+  "pl": "weekendowe nawyki, które naprawdę ładują baterie, ranking #weekend #mentalmaxxing #tierlist #rozwojosobisty",
+  "hu": "hétvégi szokások, amik tényleg feltöltenek, rangsorolva #hétvége #mentalmaxxing #tierlist #önfejlesztés",
+  "it": "abitudini del weekend che ti ricaricano davvero, in classifica #weekend #mentalmaxxing #tierlist #crescitapersonale",
+  "es": "hábitos de finde que de verdad te recargan, en ranking #finde #mentalmaxxing #tierlist #superacionpersonal"
+ },
+ "couverture": {
+  "mise": "collage",
+  "image": {
+   "src": "7689862426627525906/1",
+   "boite": [
+    330,
+    300,
+    420,
+    460
+   ]
+  },
+  "haut": {
+   "en": "weekend habits that",
+   "pl": "weekendowe nawyki,",
+   "hu": "hétvégi szokások,",
+   "it": "abitudini del weekend",
+   "es": "hábitos de finde"
+  },
+  "gros": {
+   "en": "recharge you",
+   "pl": "które ładują",
+   "hu": "amik feltöltenek",
+   "it": "che ricaricano",
+   "es": "que recargan"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pl": "baterie",
+   "hu": "(rangsor)",
+   "it": "(classifica)",
+   "es": "(ranking)"
+  },
+  "edition": {
+   "en": "battery edition",
+   "pl": "edycja baterii",
+   "hu": "akku kiadás",
+   "it": "edizione batteria",
+   "es": "edición batería"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my weekend",
+  "pl": "oceń mój weekend",
+  "hu": "értékeld a hétvégém",
+  "it": "vota il mio weekend",
+  "es": "califica mi finde"
+ },
+ "pied": {
+  "en": "how was your weekend?",
+  "pl": "jak minął ci weekend?",
+  "hu": "milyen volt a hétvégéd?",
+  "it": "com’è andato il weekend?",
+  "es": "¿qué tal tu finde?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "recharges you",
+    "pl": "ładuje cię",
+    "hu": "feltölt",
+    "it": "ti ricarica",
+    "es": "te recarga"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "a day|without phone",
+      "pl": "dzień|bez telefonu",
+      "hu": "egy nap|telefon nélkül",
+      "it": "un giorno|senza telefono",
+      "es": "un día|sin móvil"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "pl": "nauka|czegoś nowego",
+      "hu": "tanulni|valami újat",
+      "it": "imparare qualcosa",
+      "es": "aprender|algo nuevo"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "pl": "wędrówka",
+      "hu": "túrázás",
+      "it": "trekking",
+      "es": "senderismo"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pl": "mocne",
+    "hu": "erős",
+    "it": "forte",
+    "es": "fuerte"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|in a café",
+      "pl": "czytanie|w kawiarni",
+      "hu": "olvasás|egy kávézóban",
+      "it": "leggere|al bar",
+      "es": "leer en|un café"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "pl": "ciężki|trening",
+      "hu": "kemény|edzés",
+      "it": "un allenamento|duro",
+      "es": "un entreno|duro"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|for friends",
+      "pl": "gotowanie|dla znajomych",
+      "hu": "főzni|a haveroknak",
+      "it": "cucinare|per gli amici",
+      "es": "cocinar|para amigos"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "long walks",
+      "pl": "długie|spacery",
+      "hu": "hosszú|séták",
+      "it": "lunghe passeggiate",
+      "es": "paseos|largos"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "pl": "solidne",
+    "hu": "stabil",
+    "it": "solido",
+    "es": "sólido"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "board games",
+      "pl": "planszówki",
+      "hu": "társasjátékok",
+      "it": "giochi da tavolo",
+      "es": "juegos|de mesa"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "vinyl",
+      "pl": "winyle",
+      "hu": "bakelit",
+      "it": "vinili",
+      "es": "vinilos"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidying up",
+      "pl": "sprzątanie",
+      "hu": "rendrakás",
+      "it": "riordinare",
+      "es": "ordenar"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "pl": "joga",
+      "hu": "jóga",
+      "it": "yoga",
+      "es": "yoga"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "helps a bit",
+    "pl": "trochę pomaga",
+    "hu": "segít egy kicsit",
+    "it": "aiuta un po’",
+    "es": "ayuda un poco"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "movie night",
+      "pl": "wieczór filmowy",
+      "hu": "filmest",
+      "it": "serata film",
+      "es": "noche de peli"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café hopping",
+      "pl": "rundka|po kawiarniach",
+      "hu": "kávézó-|túra",
+      "it": "giro|dei caffè",
+      "es": "ruta de|cafeterías"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "pl": "odsypianie",
+      "hu": "sokáig alvás",
+      "it": "dormire tanto",
+      "es": "dormir|hasta tarde"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "road trip",
+      "pl": "road trip",
+      "hu": "road trip",
+      "it": "road trip",
+      "es": "road trip"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "fake rest",
+    "pl": "fake odpoczynek",
+    "hu": "kamu pihenés",
+    "it": "finto riposo",
+    "es": "falso descanso"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "stress|shopping",
+      "pl": "zakupy|na stres",
+      "hu": "stressz-|vásárlás",
+      "it": "shopping|anti-stress",
+      "es": "compras|antiestrés"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "takeout|again",
+      "pl": "znowu|na wynos",
+      "hu": "megint|rendelős kaja",
+      "it": "ancora|delivery",
+      "es": "pedir comida|otra vez"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "pl": "maraton|youtube",
+      "hu": "youtube-|maraton",
+      "it": "maratona|youtube",
+      "es": "maratón|de youtube"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "pl": "granie|cały dzień",
+      "hu": "gaming|egész nap",
+      "it": "gaming|tutto il giorno",
+      "es": "gaming|todo el día"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "wastes it",
+   "pl": "marnuje go",
+   "hu": "elpazarolja",
+   "it": "lo spreca",
+   "es": "lo desperdicia"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pl": "reels bez końca",
+     "hu": "végtelen reels",
+     "it": "reel infiniti",
+     "es": "reels sin fin"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "hu": "doomscrolling",
+     "it": "doomscrolling",
+     "es": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "bukmacherka",
+     "hu": "fogadási appok",
+     "it": "app di scommesse",
+     "es": "apps de apuestas"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "hu": "a te tipped|(kommenteld)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 03/12 : déclinaison G2 #4 de la boîte (parent mm-o076-s, 4,3 k vues en hu), accroche reformulée « Weekend habits that actually recharge you ». Cases du parent remélangées, Sophia en 4e case du S+. Langues en, pl, hu, it, es ; couverture propre à chaque langue."
+}

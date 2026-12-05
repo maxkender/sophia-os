@@ -1,0 +1,163 @@
+{
+ "id": "dr-094",
+ "format": "liste",
+ "titre": {
+  "en": "5 colors with genuinely dark histories",
+  "de": "5 farben mit einer echt düsteren geschichte",
+  "it": "5 colori con una storia davvero oscura",
+  "hu": "5 szín, aminek tényleg sötét a múltja"
+ },
+ "legendes": {
+  "en": "#arthistory #colors #history #smarttok",
+  "de": "#kunstgeschichte #farben #geschichte #wissen",
+  "it": "#storiadellarte #colori #storia #curiosità",
+  "hu": "#művészettörténet #színek #történelem #érdekességek"
+ },
+ "musique": {
+  "titre": "original sound - 432pa.hp",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "notes": "Full test (thème neuf : l'histoire des couleurs) au format de ses listes à cerveau en IRM. Faits : vert de Scheele (arséniate de cuivre, 1775, papiers peints et toxicité) ; brun momie (XVIe-XXe s., Burne-Jones enterre son tube, récit de Georgiana Burne-Jones) ; pourpre de Tyr (murex, des milliers par teinture, réservé à l'empereur sous l'Empire) ; outremer (lapis-lazuli du Badakhshan, contrats de la Renaissance qui fixent son usage). Angle de placement « OTHERWISE » dans l'item Sophia (3e sur 5). Images Seedream. En (source), de, it, hu ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 colors with genuinely dark histories",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(painters knew)"
+   },
+   "de": {
+    "titre": "5 farben mit einer echt düsteren geschichte",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(maler wussten es)"
+   },
+   "it": {
+    "titre": "5 colori con una storia davvero oscura",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(i pittori lo sapevano)"
+   },
+   "hu": {
+    "titre": "5 szín, aminek tényleg sötét a múltja",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(a festők tudták)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Scheele's green",
+    "texte": "the most fashionable green of the 1800s was made with arsenic. it covered wallpapers, dresses and even sweets, and in damp rooms it could make people sick",
+    "image": "images/papier-vert.jpg"
+   },
+   "de": {
+    "titre": "Scheeles Grün",
+    "texte": "das modischste grün des 19. jahrhunderts wurde mit arsen hergestellt. es war auf tapeten, kleidern und sogar süßigkeiten, und in feuchten räumen konnte es menschen krank machen",
+    "image": "images/papier-vert.jpg"
+   },
+   "it": {
+    "titre": "Il verde di Scheele",
+    "texte": "il verde più di moda dell'ottocento era fatto con l'arsenico. finiva su carte da parati, vestiti e perfino dolci, e nelle stanze umide poteva far ammalare le persone",
+    "image": "images/papier-vert.jpg"
+   },
+   "hu": {
+    "titre": "Scheele-zöld",
+    "texte": "az 1800-as évek legdivatosabb zöldjét arzénnel készítették. tapétákon, ruhákon, sőt édességeken is volt, és nyirkos szobákban megbetegíthette az embereket",
+    "image": "images/papier-vert.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Mummy brown",
+    "texte": "for about 300 years this paint was made from ground-up egyptian mummies. when the painter burne-jones found out, he buried his tube in the garden",
+    "image": "images/momie-pigment.jpg"
+   },
+   "de": {
+    "titre": "Mumienbraun",
+    "texte": "rund 300 jahre lang wurde diese farbe aus gemahlenen ägyptischen mumien gemacht. als der maler burne-jones das erfuhr, begrub er seine tube im garten",
+    "image": "images/momie-pigment.jpg"
+   },
+   "it": {
+    "titre": "Il bruno mummia",
+    "texte": "per circa 300 anni questo colore è stato fatto con mummie egizie macinate. quando il pittore burne-jones lo scoprì, seppellì il suo tubetto in giardino",
+    "image": "images/momie-pigment.jpg"
+   },
+   "hu": {
+    "titre": "Múmiabarna",
+    "texte": "nagyjából 300 évig ezt a festéket őrölt egyiptomi múmiákból készítették. amikor burne-jones festő rájött, elásta a tubusát a kertben",
+    "image": "images/momie-pigment.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "if you want to know more things like this, i recommend the sophia app: short courses written by real university professors",
+    "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "wenn du mehr solche dinge wissen willst, empfehle ich die app sophia: kurze kurse, geschrieben von echten uniprofessoren",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "se vuoi sapere altre cose così, ti consiglio l'app sophia: corsi brevi scritti da veri professori universitari",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "ha több ilyen dolgot szeretnél tudni, a sophia appot ajánlom: rövid kurzusok, amiket igazi egyetemi tanárok írtak",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Tyrian purple",
+    "texte": "it took thousands of sea snails to dye a single piece of cloth. so it cost more than gold, and in rome only the emperor was allowed to wear it",
+    "image": "images/murex-pourpre.jpg"
+   },
+   "de": {
+    "titre": "Tyrischer Purpur",
+    "texte": "man brauchte tausende meeresschnecken, um ein einziges stück stoff zu färben. deshalb war es teurer als gold, und in rom durfte nur der kaiser es tragen",
+    "image": "images/murex-pourpre.jpg"
+   },
+   "it": {
+    "titre": "La porpora di Tiro",
+    "texte": "servivano migliaia di molluschi marini per tingere un solo pezzo di stoffa. per questo costava più dell'oro, e a roma solo l'imperatore poteva indossarla",
+    "image": "images/murex-pourpre.jpg"
+   },
+   "hu": {
+    "titre": "Türoszi bíbor",
+    "texte": "több ezer tengeri csiga kellett egyetlen darab szövet megfestéséhez. ezért drágább volt az aranynál, és rómában csak a császár viselhette",
+    "image": "images/murex-pourpre.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Ultramarine",
+    "texte": "ground from a stone mined in afghanistan, it was so expensive that painters' contracts said exactly where it had to go, usually the virgin mary's robe",
+    "image": "images/lapis-bleu.jpg"
+   },
+   "de": {
+    "titre": "Ultramarin",
+    "texte": "aus einem stein gemahlen, der in afghanistan abgebaut wurde, und so teuer, dass in malerverträgen genau stand, wohin er durfte, meist auf den mantel der jungfrau maria",
+    "image": "images/lapis-bleu.jpg"
+   },
+   "it": {
+    "titre": "Il blu oltremare",
+    "texte": "macinato da una pietra estratta in afghanistan, era così caro che i contratti dei pittori dicevano esattamente dove usarlo, di solito il manto della vergine maria",
+    "image": "images/lapis-bleu.jpg"
+   },
+   "hu": {
+    "titre": "Ultramarin",
+    "texte": "egy afganisztánban bányászott kőből őrölték, és olyan drága volt, hogy a festők szerződése pontosan előírta, hova kerülhet, általában szűz mária köpenyére",
+    "image": "images/lapis-bleu.jpg"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

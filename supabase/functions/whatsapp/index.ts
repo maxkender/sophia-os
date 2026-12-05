@@ -11,6 +11,8 @@
  *        modeles_sync      les modèles et leur statut d'approbation chez Meta → whatsapp_modeles
  *        modele_ruul_setup soumet le modèle ruul_setup (Utility, anglais) s'il n'existe pas
  *        soumettre_modele_mellow (03/12, Max) soumet à Meta le seul modèle mellow_payment_setup ;
+ *        soumettre_modeles_relances_v2 (04/12) soumet à Meta les 4 modèles des relances v2 (start_tomorrow,
+ *                          start_today_first_post, post_not_done_today, next_step_reminder) ; ne change rien aux envois
  *        soumettre_modeles_v2  (23/11, Max) soumet à Meta les 5 modèles v2 (anglais) qui n'existent pas encore ;
  *                          ne change rien aux envois
  *        soumettre_traductions (25/11, Max) traduit les modèles anglais APPROVED (sauf hello_world) en es, pt_BR, it,
@@ -40,8 +42,10 @@ import {
 } from "../_shared/whatsapp_envoi.ts";
 import { relancesBloquees } from "../_shared/stop.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
+import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
+import { gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
-import { MODELE_MELLOW_SETUP, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
+import { MODELE_MELLOW_SETUP, MODELES_RELANCES_V2, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
 import {
   aSoumettre, categorieImposeeParMeta, choisirLangueEnvoi, cleModeleLangue, LANGUES_MODELES, langueMeta, limiteMeta, modeleDepuisComposants,
   traduireModele,
@@ -69,6 +73,8 @@ Deno.serve(async (request) => {
       case "soumettre_modeles_v2": return json(await soumettreModelesV2(db));
       // 03/12 (Max : « Ok ») : soumet à Meta le modèle Mellow seul. Rien n'est envoyé à personne.
       case "soumettre_modele_mellow": return json(await soumettreModelesV2(db, [MODELE_MELLOW_SETUP]));
+      // 04/12 (relances v2) : soumet à Meta les 4 modèles des relances v2, sur l'OK de Max. Rien n'est envoyé à personne.
+      case "soumettre_modeles_relances_v2": return json(await soumettreModelesV2(db, MODELES_RELANCES_V2));
       case "soumettre_traductions": return json(await soumettreTraductions(db, body));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));
@@ -661,6 +667,9 @@ async function relances(db: Db, simuler: boolean, commeLive = false) {
   const approuvesLangues = await modelesApprouvesLangues(db);
   const langueDe = langueDuPosteur(db);
   // 0913 (2/12) : un numéro déjà refusé pour de bon par Meta (131026, 130497) n'est plus essayé (l'email part toujours).
+  // 04/12 : le réglage relances_v2 (absent ou off : rien ne change).
+  const v2 = await lireRelancesV2(db);
+  const v2On = v2Actif(v2);
   const injoignables = await injoignablesWhatsApp(db, {
     e164s: faits.map((f) => f.e164), posterIds: faits.map((f) => f.poster_id).filter((x): x is string => !!x),
   });
@@ -675,6 +684,14 @@ async function relances(db: Db, simuler: boolean, commeLive = false) {
     if (!d.refus && f.poster_id) {
       f.bloque = await relancesBloquees(db, f.poster_id);
       if (f.bloque) d = deciderRelance(f, { modeAutorise, maintenant, approuves }) ?? d;
+    }
+    // 04/12 (relances v2 sur on) : certaines relances partent du calendrier v2 (ou de la relance du jour doublée sur
+    // WhatsApp) ; les autres suivent la règle commune (une relance par jour tous canaux, heures du posteur, 3 sans
+    // réaction). La bienvenue (welcome_start) ne change pas. Réglage relances_v2 éteint : rien ne change.
+    if (!d.refus && f.poster_id && v2On && d.type !== "welcome_start") {
+      const refusV2 = refusWhatsAppV2(d.type) ??
+        await gardeGlobaleV2(db, { posterId: f.poster_id, categorie: "relance", maintenant, reglage: v2 });
+      if (refusV2) d = { ...d, refus: refusV2.startsWith("relances v2") ? refusV2 : `relances v2 : ${refusV2}` };
     }
     if (d.type === "warmup_start" && !d.refus && d.modele?.nom === "warmup_start" && f.poster_id) {
       // La niche du compte (null : texte générique « your topic »), lue seulement quand elle sert.

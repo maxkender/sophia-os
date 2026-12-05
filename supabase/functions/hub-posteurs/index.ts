@@ -37,6 +37,8 @@
  *       Idempotent sur `hub_id` : un rejeu renvoie `existed: true` et, si le
  *       poster ne s'est jamais connecté, un mot de passe neuf remis et renvoyé (sinon
  *       `password: null`, `deja_connecte: true`).
+ *       04/12 : une recrue Mellow (hors US) est invitée sur Mellow juste après,
+ *       en arrière-plan (fonction mellow, « inviter_recrue » ; jamais bloquant).
  *   { action: "posts_semaine", profile_ids, lundi }
  *       Prévus / publiés / manqués de la semaine par poster (paie du site).
  *   { action: "stats_pays" }
@@ -99,6 +101,7 @@ import {
 import { actionPourJournal, appelReussi, erreurPourJournal } from "../_shared/hub_pont.ts";
 import { lireParLots, lireTout } from "../_shared/lots.ts";
 import { motDePasseRecrue } from "../_shared/mot_de_passe.ts";
+import { inviterSurMellow, lancerInvitationMellow } from "../_shared/mellow_invitation.ts";
 import { aujourdhuiParis, corsHeaders, estSecretCron, json, messageErreur, secretCron, serviceClient } from "../_shared/supabase.ts";
 
 const VERSION = "2026-11-10-ruul-p1";
@@ -537,6 +540,16 @@ async function creerPosteur(supabase: Supabase, body: any): Promise<Response> {
     p_email: String(body.email_perso ?? ""), p_ref: body.ref ? String(body.ref) : null, p_recrue: cree.userId,
   });
   if (errParrain) console.error("parrainage_rapprocher", errParrain.message);
+
+  // 04/12 (Max) : une recrue Mellow est invitée sur Mellow tout de suite (fonction mellow, « inviter_recrue »), sans
+  // attendre le passage quotidien. En arrière-plan : jamais bloquant, une erreur est seulement notée dans les journaux.
+  if (inviterSurMellow(canal)) {
+    const invitation = secretCron()
+      .then((secret) => lancerInvitationMellow(cree.userId, { url: Deno.env.get("SUPABASE_URL"), secret }))
+      .catch((e) => console.error("[hub-posteurs] invitation Mellow", messageErreur(e)));
+    // deno-lint-ignore no-explicit-any
+    (globalThis as any).EdgeRuntime?.waitUntil?.(invitation);
+  }
 
   return json({
     ok: true,

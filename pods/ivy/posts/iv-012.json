@@ -1,0 +1,364 @@
+{
+ "id": "iv-012",
+ "theme": "cuaderno",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7674683022356040967",
+  "vues": 33000,
+  "publie_le": "2026-08-16",
+  "accroche": "¿Cansado de estudiar y no aprender nada?"
+ },
+ "titre": {
+  "es": "¿Te distraes cada 5 minutos cuando estudias?",
+  "en": "Do you get distracted every 5 minutes when you study?",
+  "sr": "Gubiš fokus na svakih 5 minuta dok učiš?",
+  "hu": "5 percenként elkalandozol tanulás közben?",
+  "it": "Ti distrai ogni 5 minuti mentre studi?",
+  "ro": "Te distragi la fiecare 5 minute când înveți?",
+  "de": "Lässt du dich beim Lernen alle 5 Minuten ablenken?"
+ },
+ "legendes": {
+  "es": "Guárdalo para tu próxima sesión de estudio 📚✨ #estudiar #concentracion #tecnicasdeestudio #estudiante #fyp",
+  "en": "Save this for your next study session 📚✨ #study #focus #studytips #student #fyp",
+  "sr": "Sačuvaj za sledeće učenje 📚✨ #učenje #fokus #savetizaučenje #student #fyp",
+  "hu": "Mentsd el a következő tanuláshoz 📚✨ #tanulás #fókusz #tanulásitippek #diák #fyp",
+  "it": "Salvalo per la prossima sessione di studio 📚✨ #studio #concentrazione #metodidistudio #studente #fyp",
+  "ro": "Salvează pentru următoarea sesiune de învățat 📚✨ #invatare #concentrare #sfaturidestudiu #student #fyp",
+  "de": "Speicher dir das für deine nächste Lernsession 📚✨ #lernen #fokus #lerntipps #studium #fyp"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7243646148347054854"
+ },
+ "notes": "Full test : accroche neuve « ¿Te distraes cada 5 minutos cuando estudias? », au format cuaderno de sa famille « técnicas de estudio » (33 k). Conseils à nous (téléphone dans une autre pièce, pauses avec une œuvre, une seule tâche), sans chiffre ni étude cités, aucun conseil de santé. Artura au point 2 (« Pausas con arte »), logo au rendu, avec The Fortune-Teller de Georges de La Tour (Met 436838 : un jeune homme se fait voler pendant qu’on lui lit l’avenir, un tableau sur la distraction). 7 langues traduites à la main (5/12).",
+ "oeuvres": {
+  "images/objets/horloge-astronomique.png": {
+   "musee": "The Met",
+   "id": "209211",
+   "titre": "Astronomical table clock",
+   "artiste": "Jeremias Metzger",
+   "date": "1568",
+   "url": "https://www.metmuseum.org/art/collection/search/209211"
+  },
+  "images/objets/cage-oiseau.png": {
+   "musee": "The Met",
+   "id": "41997",
+   "titre": "Bird cage with hook",
+   "artiste": "",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/41997"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/miroir-egyptien.png": {
+   "musee": "The Met",
+   "id": "545128",
+   "titre": "Mirror",
+   "artiste": "",
+   "date": "ca. 1491–1473 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/545128"
+  },
+  "images/oeuvres/diseuse.jpg": {
+   "musee": "The Met",
+   "id": "436838",
+   "titre": "The Fortune-Teller",
+   "artiste": "Georges de La Tour",
+   "date": "probably 1630s",
+   "url": "https://www.metmuseum.org/art/collection/search/436838"
+  },
+  "images/objets/encrier-plumier.png": {
+   "musee": "The Met",
+   "id": "443578",
+   "titre": "Pen Case and Inkwell",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/443578"
+  },
+  "images/objets/dame-echecs.png": {
+   "musee": "The Met",
+   "id": "201581",
+   "titre": "Chessman (Queen)",
+   "artiste": "Elkington & Co.",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/201581"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/horloge-astronomique.png",
+     "x": 790,
+     "y": 60,
+     "l": 220,
+     "rot": 6
+    },
+    {
+     "image": "images/objets/cage-oiseau.png",
+     "x": 640,
+     "y": 980,
+     "l": 340,
+     "rot": -4
+    },
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 40,
+     "y": 1020,
+     "l": 300,
+     "rot": -10
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Te distraes cada",
+     "5 minutos cuando",
+     "estudias?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Do you get distracted",
+     "every 5 minutes",
+     "when you study?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Gubiš fokus na",
+     "svakih 5 minuta",
+     "dok učiš?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "5 percenként",
+     "elkalandozol",
+     "tanulás közben?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Ti distrai ogni",
+     "5 minuti mentre",
+     "studi?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Te distragi la",
+     "fiecare 5 minute",
+     "când înveți?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lässt du dich beim",
+     "Lernen alle",
+     "5 Minuten ablenken?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/miroir-egyptien.png",
+     "x": 110,
+     "y": 840,
+     "l": 200,
+     "rot": -12
+    }
+   ],
+   "es": {
+    "titre": "El móvil, en otra habitación",
+    "texte": "Antes de empezar, déjalo lejos y en silencio",
+    "encadre": "Si no lo ves, no lo tocas: así cada notificación deja de cortar tu **concentración**"
+   },
+   "en": {
+    "titre": "Phone in another room",
+    "texte": "Before you start, leave it far away and on silent",
+    "encadre": "Out of sight, out of hand: notifications stop breaking your **focus**"
+   },
+   "sr": {
+    "titre": "Telefon u drugu sobu",
+    "texte": "Pre nego što počneš, ostavi ga daleko i utišan",
+    "encadre": "Ako ga ne vidiš, ne diraš ga: obaveštenja ti više ne prekidaju **koncentraciju**"
+   },
+   "hu": {
+    "titre": "A telefon a másik szobába",
+    "texte": "Mielőtt nekikezdesz, tedd messzire, lenémítva",
+    "encadre": "Amit nem látsz, azt nem veszed kézbe: az értesítések nem törik meg a **figyelmedet**"
+   },
+   "it": {
+    "titre": "Il telefono in un'altra stanza",
+    "texte": "Prima di iniziare, lascialo lontano e in silenzioso",
+    "encadre": "Se non lo vedi, non lo tocchi: le notifiche smettono di spezzare la tua **concentrazione**"
+   },
+   "ro": {
+    "titre": "Telefonul, în altă cameră",
+    "texte": "Înainte să începi, lasă-l departe și pe silențios",
+    "encadre": "Dacă nu-l vezi, nu-l atingi: notificările nu-ți mai rup **concentrarea**"
+   },
+   "de": {
+    "titre": "Handy ins andere Zimmer",
+    "texte": "Leg es vor dem Lernen weit weg und stumm",
+    "encadre": "Was du nicht siehst, nimmst du nicht in die Hand: Keine Nachricht reißt dich mehr aus der **Konzentration**"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/diseuse.jpg",
+     "x": 40,
+     "y": 850,
+     "l": 400,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 310,
+     "y": 1160,
+     "l": 140
+    }
+   ],
+   "es": {
+    "titre": "Pausas con arte",
+    "texte": "En tu pausa, mira una sola obra en lugar de abrir el scroll",
+    "encadre": "Con **Artura** tu pausa es una obra y su historia: cinco minutos y vuelves a estudiar"
+   },
+   "en": {
+    "titre": "Breaks with art",
+    "texte": "On your break, look at one artwork instead of scrolling",
+    "encadre": "With **Artura** your break is one artwork and its story: five minutes and you're back to studying"
+   },
+   "sr": {
+    "titre": "Pauze uz umetnost",
+    "texte": "Na pauzi pogledaj jedno delo umesto da skroluješ",
+    "encadre": "U aplikaciji **Artura** pauza je jedno delo i njegova priča: pet minuta i vraćaš se učenju"
+   },
+   "hu": {
+    "titre": "Szünet művészettel",
+    "texte": "A szünetben nézz meg egy műalkotást görgetés helyett",
+    "encadre": "Az **Artura** appban a szüneted egy mű és a története: öt perc, és már tanulsz is tovább"
+   },
+   "it": {
+    "titre": "Pause con l'arte",
+    "texte": "Nella pausa, guarda un'opera invece di scrollare",
+    "encadre": "Con **Artura** la tua pausa è un'opera e la sua storia: cinque minuti e torni a studiare"
+   },
+   "ro": {
+    "titre": "Pauze cu artă",
+    "texte": "În pauză, privește o operă în loc să dai scroll",
+    "encadre": "Cu **Artura** pauza ta e o operă și povestea ei: cinci minute și te întorci la învățat"
+   },
+   "de": {
+    "titre": "Pausen mit Kunst",
+    "texte": "Schau dir in der Pause ein Kunstwerk an, statt zu scrollen",
+    "encadre": "Mit **Artura** ist deine Pause ein Kunstwerk und seine Geschichte: fünf Minuten, dann lernst du weiter"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/encrier-plumier.png",
+     "x": 20,
+     "y": 1000,
+     "l": 420,
+     "rot": -10
+    }
+   ],
+   "es": {
+    "titre": "Una sola tarea",
+    "texte": "Escribe en un papel lo único que harás en esta sesión",
+    "encadre": "Saltar de una cosa a otra cansa: con **una sola meta** a la vista es más fácil no distraerse"
+   },
+   "en": {
+    "titre": "One single task",
+    "texte": "Write down on paper the one thing you'll do this session",
+    "encadre": "Jumping between tasks is tiring: with **one goal** in sight it's easier not to drift"
+   },
+   "sr": {
+    "titre": "Samo jedan zadatak",
+    "texte": "Zapiši na papir jedinu stvar koju ćeš raditi u ovoj sesiji",
+    "encadre": "Skakanje s jedne stvari na drugu umara: s **jednim ciljem** pred očima lakše ostaješ fokusirana"
+   },
+   "hu": {
+    "titre": "Csak egy feladat",
+    "texte": "Írd fel egy papírra az egyetlen dolgot, amit most megcsinálsz",
+    "encadre": "Ugrálni a feladatok között fárasztó: ha **egy cél** van előtted, könnyebb nem elkalandozni"
+   },
+   "it": {
+    "titre": "Un solo compito",
+    "texte": "Scrivi su un foglio l'unica cosa che farai in questa sessione",
+    "encadre": "Saltare da una cosa all'altra stanca: con **un solo obiettivo** davanti è più facile non distrarsi"
+   },
+   "ro": {
+    "titre": "O singură sarcină",
+    "texte": "Scrie pe o foaie singurul lucru pe care îl faci acum",
+    "encadre": "Să sari de la una la alta obosește: cu **un singur scop** în față e mai ușor să nu te distragi"
+   },
+   "de": {
+    "titre": "Nur eine Aufgabe",
+    "texte": "Schreib auf einen Zettel die eine Sache für diese Lerneinheit",
+    "encadre": "Zwischen Aufgaben zu springen ermüdet: Mit **einem Ziel** vor Augen lässt man sich weniger ablenken"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/dame-echecs.png",
+     "x": 730,
+     "y": 730,
+     "l": 220,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Tu atención vale más que cualquier notificación"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Your attention is worth more than any notification"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Tvoja pažnja vredi više od svakog obaveštenja"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A figyelmed többet ér bármelyik értesítésnél"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "La tua attenzione vale più di qualsiasi notifica"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Atenția ta valorează mai mult decât orice notificare"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Deine Aufmerksamkeit ist mehr wert als jede Benachrichtigung"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,710 @@
+{
+ "id": "pt-050",
+ "source": null,
+ "titre": {
+  "en": "one small curiosity a day so you always have a story to share",
+  "fr": "une petite curiosité par jour pour toujours avoir une histoire à partager",
+  "es": "una pequeña curiosidad al día para tener siempre una historia que compartir",
+  "es-419": "una pequeña curiosidad al día para tener siempre una historia que compartir",
+  "it": "una piccola curiosità al giorno per avere sempre una storia da condividere",
+  "tr": "her zaman paylaşacak bir hikâyen olsun diye günde küçük bir merak",
+  "pt-BR": "uma curiosidade por dia pra sempre ter uma história pra contar",
+  "sl": "ena drobna zanimivost na dan, da imaš vedno zgodbo za deliti",
+  "de": "jeden tag eine kleine kuriosität, damit du immer eine geschichte hast",
+  "sk": "jedna malá zaujímavosť denne, aby si mala vždy príbeh na rozprávanie",
+  "sv": "en liten kuriositet om dagen så att du alltid har en historia att dela",
+  "hu": "napi egy apró érdekesség, hogy mindig legyen egy megosztható történeted",
+  "sr": "jedna mala zanimljivost dnevno da uvek imaš priču za podeliti"
+ },
+ "legendes": {
+  "en": "one small curiosity a day, and a story ready for every conversation. save the week <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
+  "fr": "une petite curiosité par jour, et une histoire prête pour chaque conversation. enregistre la semaine <3 #girlblogger #developpementpersonnel #apprendre #studytok #thatgirl",
+  "es": "una pequeña curiosidad al día, y una historia lista para cada conversación. guarda la semana <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "es-419": "una pequeña curiosidad al día, y una historia lista para cada plática. guarda la semana <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "it": "una piccola curiosità al giorno, e una storia pronta per ogni conversazione. salva la settimana <3 #girlblogger #crescitapersonale #imparare #studytok #thatgirl",
+  "tr": "günde küçük bir merak, ve her sohbet için hazır bir hikâye. haftayı kaydet <3 #girlblogger #kişiselgelişim #öğrenmek #studytok #thatgirl",
+  "pt-BR": "uma pequena curiosidade por dia, e uma história pronta pra toda conversa. salva a semana <3 #girlblogger #autodesenvolvimento #aprender #studytok #thatgirl",
+  "sl": "ena drobna zanimivost na dan, in zgodba za vsak pogovor. shrani teden <3 #girlblogger #osebnirazvoj #učenje #studytok #thatgirl",
+  "de": "jeden tag eine kleine kuriosität, und für jedes gespräch eine geschichte parat. speicher die woche <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
+  "sk": "jedna malá zaujímavosť denne, a príbeh pripravený na každý rozhovor. ulož si týždeň <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
+  "sv": "en liten kuriositet om dagen, och en historia redo för varje samtal. spara veckan <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
+  "hu": "napi egy apró érdekesség, és minden beszélgetéshez van egy kész történet. mentsd el a hetet <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl",
+  "sr": "jedna mala zanimljivost dnevno, i priča spremna za svaki razgovor. sačuvaj nedelju <3 #girlblogger #licnirazvoj #ucenje #studytok #thatgirl"
+ },
+ "musique": {
+  "titre": "Contemplation",
+  "url": "https://www.tiktok.com/music/Contemplation-6834268077673154561"
+ },
+ "notes": "Déclinaison G2 (BLEO, 05/12) de pt-026 « things to put in your week so you always have something new to talk about » (G1 gagnante : es-419 3,9 k r 8,76) : même promesse, autres mots, un jour par élément. Faits : la rose nord de Notre-Dame date d'environ 1250 (vrai) ; en Turquie, le thé noir se boit dans de petits verres en forme de tulipe (vrai) ; « Matin dans une forêt de pins » (1889) de Chichkine, les ours peints par Savitsky (vrai) ; la mer est salée parce que les rivières y portent les minéraux des roches (vrai). Slide Sophia selon l'angle de placement du label. Photos neuves.",
+ "banque": {
+  "images/banque/couv-chambre-stores.jpg": "0370f8ba-1507-453b-86fb-019516adaa3d",
+  "images/banque/couv-roses-blanches-roses.jpg": "a798d722-f2ce-4f22-86b8-fd58fb0644a6",
+  "images/banque/cathedrale-rosace.jpg": "45bce017-4853-40d3-8817-b0dab686fbc5",
+  "images/banque/peinture-main-rose.jpg": "08b0c175-da78-4977-a454-f4e0cc20b6b5",
+  "images/banque/the-turc-verres-mer.jpg": "1a5102be-199e-4b38-81d7-312d51580dbd",
+  "images/banque/theiere-fonte-bleue.jpg": "6c5cc97e-4ecc-410b-8a53-af4b99f238e3",
+  "images/banque/bougies-pots.jpg": "0d6e12d8-a533-4f34-b025-522d7dc69450",
+  "images/banque/chichkine-ours-foret.jpg": "3c7341dc-b850-4b88-8dc7-07bb6f9d3797",
+  "images/banque/riviere-foret-sapins.jpg": "143293b6-ef18-4cfd-8d35-99efadcbf5a7",
+  "images/banque/mer-doree-barque.jpg": "1d463725-4776-4987-9ac1-89834fc59e7e",
+  "images/banque/peinture-mer-barque.jpg": "3c35c764-f935-4aa0-9237-7c092e4f855f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-chambre-stores.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-roses-blanches-roses.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 530
+   },
+   "en": {
+    "titre": "one small curiosity\na day so you always\nhave a story\nto share"
+   },
+   "fr": {
+    "titre": "une petite curiosité\npar jour pour\ntoujours avoir\nune histoire\nà partager"
+   },
+   "es": {
+    "titre": "una pequeña\ncuriosidad al día\npara tener siempre\nuna historia"
+   },
+   "es-419": {
+    "titre": "una pequeña\ncuriosidad al día\npara tener siempre\nuna historia"
+   },
+   "it": {
+    "titre": "una piccola\ncuriosità al giorno\nper avere sempre\nuna storia"
+   },
+   "tr": {
+    "titre": "her zaman\npaylaşacak bir\nhikâyen olsun diye\ngünde küçük\nbir merak"
+   },
+   "pt-BR": {
+    "titre": "uma curiosidade\npor dia pra sempre\nter uma história\npra contar"
+   },
+   "sl": {
+    "titre": "ena drobna\nzanimivost na dan,\nda imaš vedno\nzgodbo za deliti"
+   },
+   "de": {
+    "titre": "jeden tag eine\nkleine kuriosität,\ndamit du immer eine\ngeschichte hast"
+   },
+   "sk": {
+    "titre": "jedna malá\nzaujímavosť denne,\naby si mala vždy\npríbeh"
+   },
+   "sv": {
+    "titre": "en liten kuriositet\nom dagen så att du\nalltid har en\nhistoria att dela"
+   },
+   "hu": {
+    "titre": "napi egy apró\nérdekesség, hogy\nmindig legyen egy\ntörténeted"
+   },
+   "sr": {
+    "titre": "jedna mala\nzanimljivost dnevno\nda uvek imaš priču\nza podeliti"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/cathedrale-rosace.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/peinture-main-rose.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. monday: one rose window",
+    "paragraphes": [
+     "Look up one gothic rose window. the north rose of notre-dame in paris has been there since around 1250.",
+     "Every church you walk into after that, you'll look up first"
+    ]
+   },
+   "fr": {
+    "titre": "1. lundi : une rosace",
+    "paragraphes": [
+     "Renseigne-toi sur une rosace gothique. la rose nord de notre-dame de paris est là depuis environ 1250.",
+     "Dans chaque église, après ça, tu lèveras d'abord les yeux"
+    ]
+   },
+   "es": {
+    "titre": "1. lunes: un rosetón",
+    "paragraphes": [
+     "Busca un rosetón gótico. el rosetón norte de notre-dame de parís está ahí desde alrededor de 1250.",
+     "En cada iglesia a la que entres después, mirarás hacia arriba primero"
+    ]
+   },
+   "es-419": {
+    "titre": "1. lunes: un rosetón",
+    "paragraphes": [
+     "Investiga un rosetón gótico. el rosetón norte de notre-dame de parís está ahí desde alrededor de 1250.",
+     "En cada iglesia a la que entres después, vas a mirar hacia arriba primero"
+    ]
+   },
+   "it": {
+    "titre": "1. lunedì: un rosone",
+    "paragraphes": [
+     "Cerca un rosone gotico. il rosone nord di notre-dame a parigi è lì dal 1250 circa.",
+     "In ogni chiesa in cui entrerai dopo, guarderai prima in alto"
+    ]
+   },
+   "tr": {
+    "titre": "1. pazartesi: bir gül pencere",
+    "paragraphes": [
+     "Bir gotik gül pencereyi araştır. paris'teki notre-dame'ın kuzey gül penceresi yaklaşık 1250'den beri orada.",
+     "Bundan sonra girdiğin her kilisede önce yukarı bakacaksın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. segunda: uma rosácea",
+    "paragraphes": [
+     "Pesquise uma rosácea gótica. a rosácea norte de notre-dame de paris está lá desde por volta de 1250.",
+     "Em toda igreja que você entrar depois disso, vai olhar pra cima primeiro"
+    ]
+   },
+   "sl": {
+    "titre": "1. ponedeljek: ena rozeta",
+    "paragraphes": [
+     "Poišči eno gotsko rozeto. severna rozeta katedrale notre-dame v parizu je tam od okoli leta 1250.",
+     "V vsaki cerkvi boš potem najprej pogledala navzgor"
+    ]
+   },
+   "de": {
+    "titre": "1. montag: eine fensterrose",
+    "paragraphes": [
+     "Lies über eine gotische fensterrose. die nordrose von notre-dame in paris gibt es seit etwa 1250.",
+     "In jeder kirche danach schaust du zuerst nach oben"
+    ]
+   },
+   "sk": {
+    "titre": "1. pondelok: jedna rozeta",
+    "paragraphes": [
+     "Pozri si jednu gotickú rozetu. severná rozeta katedrály notre-dame v paríži je tam približne od roku 1250.",
+     "V každom kostole sa odteraz najprv pozrieš hore"
+    ]
+   },
+   "sv": {
+    "titre": "1. måndag: ett rosfönster",
+    "paragraphes": [
+     "Läs om ett gotiskt rosfönster. norra rosfönstret i notre-dame i paris har funnits sedan omkring 1250.",
+     "I varje kyrka efter det tittar du upp först"
+    ]
+   },
+   "hu": {
+    "titre": "1. hétfő: egy rózsaablak",
+    "paragraphes": [
+     "Nézz utána egy gótikus rózsaablaknak. a párizsi notre-dame északi rózsaablaka nagyjából 1250 óta áll.",
+     "Ezután minden templomban először felfelé nézel"
+    ]
+   },
+   "sr": {
+    "titre": "1. ponedeljak: jedna rozeta",
+    "paragraphes": [
+     "Istraži jednu gotičku rozetu. severna rozeta katedrale notr dam u parizu stoji tu od oko 1250.",
+     "U svakoj crkvi posle toga prvo ćeš pogledati gore"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/the-turc-verres-mer.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/theiere-fonte-bleue.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. tuesday: one tea ritual",
+    "paragraphes": [
+     "Read how another country drinks tea. in turkey, black tea comes in small tulip-shaped glasses, all day long.",
+     "Your tea break turns into a little trip abroad"
+    ]
+   },
+   "fr": {
+    "titre": "2. mardi : un rituel du thé",
+    "paragraphes": [
+     "Lis comment un autre pays boit son thé. en turquie, le thé noir se sert dans de petits verres en forme de tulipe, toute la journée.",
+     "Ta pause thé devient un petit voyage"
+    ]
+   },
+   "es": {
+    "titre": "2. martes: un ritual de té",
+    "paragraphes": [
+     "Lee cómo toma el té otro país. en turquía, el té negro se sirve en vasitos con forma de tulipán, todo el día.",
+     "Tu pausa del té se vuelve un pequeño viaje"
+    ]
+   },
+   "es-419": {
+    "titre": "2. martes: un ritual de té",
+    "paragraphes": [
+     "Lee cómo toman el té en otro país. en turquía, el té negro se sirve en vasitos con forma de tulipán, todo el día.",
+     "Tu pausa del té se vuelve un pequeño viaje"
+    ]
+   },
+   "it": {
+    "titre": "2. martedì: un rito del tè",
+    "paragraphes": [
+     "Leggi come beve il tè un altro paese. in turchia il tè nero si serve in bicchierini a forma di tulipano, tutto il giorno.",
+     "La tua pausa tè diventa un piccolo viaggio"
+    ]
+   },
+   "tr": {
+    "titre": "2. salı: bir çay ritüeli",
+    "paragraphes": [
+     "Başka bir ülkenin çayı nasıl içtiğini oku. türkiye'de siyah çay bütün gün ince belli bardaklarda içilir.",
+     "Çay molan küçük bir yolculuğa dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. terça: um ritual de chá",
+    "paragraphes": [
+     "Leia como outro país toma chá. na turquia, o chá preto é servido em copinhos em forma de tulipa, o dia inteiro.",
+     "Sua pausa pro chá vira uma pequena viagem"
+    ]
+   },
+   "sl": {
+    "titre": "2. torek: en čajni obred",
+    "paragraphes": [
+     "Preberi, kako čaj pijejo v drugi državi. v turčiji črni čaj ves dan strežejo v kozarčkih v obliki tulipana.",
+     "Odmor za čaj postane majhno potovanje"
+    ]
+   },
+   "de": {
+    "titre": "2. dienstag: ein teeritual",
+    "paragraphes": [
+     "Lies, wie ein anderes land tee trinkt. in der türkei gibt es schwarztee den ganzen tag in kleinen tulpenförmigen gläsern.",
+     "Deine teepause wird zur kleinen reise"
+    ]
+   },
+   "sk": {
+    "titre": "2. utorok: jeden čajový rituál",
+    "paragraphes": [
+     "Prečítaj si, ako pijú čaj v inej krajine. v turecku sa čierny čaj podáva celý deň v pohárikoch v tvare tulipánu.",
+     "Prestávka na čaj sa zmení na malý výlet"
+    ]
+   },
+   "sv": {
+    "titre": "2. tisdag: en te-ritual",
+    "paragraphes": [
+     "Läs hur ett annat land dricker te. i turkiet serveras svart te hela dagen i små tulpanformade glas.",
+     "Din tepaus blir en liten resa"
+    ]
+   },
+   "hu": {
+    "titre": "2. kedd: egy teaszertartás",
+    "paragraphes": [
+     "Olvass arról, hogyan isznak teát egy másik országban. törökországban a fekete teát egész nap kis tulipán alakú poharakban szolgálják fel.",
+     "A teaszünet egy kis utazássá válik"
+    ]
+   },
+   "sr": {
+    "titre": "2. utorak: jedan ritual čaja",
+    "paragraphes": [
+     "Pročitaj kako se čaj pije u drugoj zemlji. u turskoj se crni čaj ceo dan služi u malim čašama u obliku lale.",
+     "Pauza za čaj postane malo putovanje"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/bougies-pots.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. wednesday: easy topics",
+    "paragraphes": [
+     "People relax around someone curious who always has something light to bring up.",
+     "I read 10 minutes a day on the Sophia app, short courses by real university professors, so I always have an easy topic ready."
+    ]
+   },
+   "fr": {
+    "titre": "3. mercredi : des sujets faciles",
+    "paragraphes": [
+     "Les gens se détendent avec quelqu'un de curieux qui a toujours un sujet léger à lancer.",
+     "Je lis 10 minutes par jour sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, alors j'ai toujours un sujet facile sous la main."
+    ]
+   },
+   "es": {
+    "titre": "3. miércoles: temas fáciles",
+    "paragraphes": [
+     "La gente se relaja con alguien curioso que siempre tiene algo ligero de lo que hablar.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, así que siempre tengo un tema fácil a mano."
+    ]
+   },
+   "es-419": {
+    "titre": "3. miércoles: temas fáciles",
+    "paragraphes": [
+     "La gente se relaja con alguien curioso que siempre tiene algo ligero para platicar.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, así que siempre tengo un tema fácil a la mano."
+    ]
+   },
+   "it": {
+    "titre": "3. mercoledì: argomenti facili",
+    "paragraphes": [
+     "Le persone si rilassano con chi è curioso e ha sempre qualcosa di leggero da tirare fuori.",
+     "Leggo 10 minuti al giorno sull'app Sophia, brevi corsi di veri professori universitari, così ho sempre un argomento facile pronto."
+    ]
+   },
+   "tr": {
+    "titre": "3. çarşamba: kolay konular",
+    "paragraphes": [
+     "İnsanlar, her zaman açacak hafif bir konusu olan meraklı biriyle rahatlar.",
+     "Her gün Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, böylece hep hazırda kolay bir konum oluyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. quarta: assuntos fáceis",
+    "paragraphes": [
+     "As pessoas relaxam perto de alguém curioso que sempre tem um assunto leve pra puxar.",
+     "Eu leio 10 minutos por dia no app Sophia, cursos curtinhos de professores universitários de verdade, então sempre tenho um assunto fácil na manga."
+    ]
+   },
+   "sl": {
+    "titre": "3. sreda: lahke teme",
+    "paragraphes": [
+     "Ljudje se sprostijo ob nekom radovednem, ki ima vedno pri roki kakšno lahkotno temo.",
+     "Vsak dan 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, zato imam vedno pripravljeno lahko temo."
+    ]
+   },
+   "de": {
+    "titre": "3. mittwoch: leichte themen",
+    "paragraphes": [
+     "Menschen entspannen sich bei jemandem, der neugierig ist und immer ein leichtes thema parat hat.",
+     "Ich lese jeden tag 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, also habe ich immer ein leichtes thema parat."
+    ]
+   },
+   "sk": {
+    "titre": "3. streda: ľahké témy",
+    "paragraphes": [
+     "Ľudia sa uvoľnia pri niekom zvedavom, kto má vždy poruke nejakú ľahkú tému.",
+     "Každý deň čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, takže mám vždy pripravenú ľahkú tému."
+    ]
+   },
+   "sv": {
+    "titre": "3. onsdag: lätta samtalsämnen",
+    "paragraphes": [
+     "Folk slappnar av med någon nyfiken som alltid har något lätt att ta upp.",
+     "Jag läser 10 minuter om dagen i Sophia-appen, korta kurser av riktiga universitetsprofessorer, så jag har alltid ett lätt ämne redo."
+    ]
+   },
+   "hu": {
+    "titre": "3. szerda: könnyű témák",
+    "paragraphes": [
+     "Az emberek megnyugszanak egy kíváncsi ember mellett, akinek mindig van egy könnyed témája.",
+     "Naponta 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, így mindig van egy könnyű témám."
+    ]
+   },
+   "sr": {
+    "titre": "3. sreda: lake teme",
+    "paragraphes": [
+     "Ljudi se opuste pored nekog radoznalog ko uvek ima neku laganu temu.",
+     "Svaki dan čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, pa uvek imam spremnu laku temu."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/chichkine-ours-foret.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/riviere-foret-sapins.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. thursday: one painting",
+    "paragraphes": [
+     "Look up morning in a pine wood by ivan shishkin, 1889. the bears were painted by another artist, konstantin savitsky.",
+     "A painting with a secret is the best thing to bring up at dinner"
+    ]
+   },
+   "fr": {
+    "titre": "4. jeudi : un tableau",
+    "paragraphes": [
+     "Regarde matin dans une forêt de pins d'ivan chichkine, 1889. les ours ont été peints par un autre artiste, constantin savitski.",
+     "Un tableau avec un secret, c'est le meilleur sujet au dîner"
+    ]
+   },
+   "es": {
+    "titre": "4. jueves: un cuadro",
+    "paragraphes": [
+     "Mira mañana en un bosque de pinos de iván shishkin, 1889. los osos los pintó otro artista, konstantín savitski.",
+     "Un cuadro con un secreto es lo mejor para sacar en una cena"
+    ]
+   },
+   "es-419": {
+    "titre": "4. jueves: un cuadro",
+    "paragraphes": [
+     "Mira mañana en un bosque de pinos de iván shishkin, 1889. los osos los pintó otro artista, konstantín savitski.",
+     "Un cuadro con un secreto es lo mejor para sacar en una cena"
+    ]
+   },
+   "it": {
+    "titre": "4. giovedì: un quadro",
+    "paragraphes": [
+     "Guarda mattino in una pineta di ivan šiškin, 1889. gli orsi li ha dipinti un altro artista, konstantin savickij.",
+     "Un quadro con un segreto è la cosa migliore da raccontare a cena"
+    ]
+   },
+   "tr": {
+    "titre": "4. perşembe: bir tablo",
+    "paragraphes": [
+     "İvan şişkin'in çam ormanında sabah tablosuna bak, 1889. ayıları başka bir ressam, konstantin savitski çizdi.",
+     "Sırrı olan bir tablo, akşam yemeğinde açılacak en iyi konudur"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. quinta: um quadro",
+    "paragraphes": [
+     "Olhe manhã numa floresta de pinheiros, de ivan shishkin, 1889. os ursos foram pintados por outro artista, konstantin savitsky.",
+     "Um quadro com um segredo é o melhor assunto pro jantar"
+    ]
+   },
+   "sl": {
+    "titre": "4. četrtek: ena slika",
+    "paragraphes": [
+     "Poglej jutro v borovem gozdu ivana šiškina, 1889. medvede je naslikal drug umetnik, konstantin savicki.",
+     "Slika s skrivnostjo je najboljša tema za večerjo"
+    ]
+   },
+   "de": {
+    "titre": "4. donnerstag: ein gemälde",
+    "paragraphes": [
+     "Schau dir morgen im kiefernwald von iwan schischkin an, 1889. die bären malte ein anderer künstler, konstantin sawizki.",
+     "Ein bild mit geheimnis ist das beste thema beim abendessen"
+    ]
+   },
+   "sk": {
+    "titre": "4. štvrtok: jeden obraz",
+    "paragraphes": [
+     "Pozri si ráno v borovom lese od ivana šiškina, 1889. medvede namaľoval iný umelec, konstantin savickij.",
+     "Obraz s tajomstvom je najlepšia téma pri večeri"
+    ]
+   },
+   "sv": {
+    "titre": "4. torsdag: en målning",
+    "paragraphes": [
+     "Titta på morgon i en tallskog av ivan sjisjkin, 1889. björnarna målades av en annan konstnär, konstantin savitskij.",
+     "En målning med en hemlighet är det bästa att ta upp vid middagen"
+    ]
+   },
+   "hu": {
+    "titre": "4. csütörtök: egy festmény",
+    "paragraphes": [
+     "Nézd meg ivan siskin reggel a fenyőerdőben című képét, 1889. a medvéket egy másik festő, konsztantyin szavickij festette.",
+     "Egy titkos festmény a legjobb téma egy vacsoránál"
+    ]
+   },
+   "sr": {
+    "titre": "4. četvrtak: jedna slika",
+    "paragraphes": [
+     "Pogledaj jutro u borovoj šumi ivana šiškina, 1889. medvede je naslikao drugi umetnik, konstantin savicki.",
+     "Slika sa tajnom je najbolja tema za večeru"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/mer-doree-barque.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/peinture-mer-barque.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. friday: one question",
+    "paragraphes": [
+     "Pick one simple question, like why the sea is salty. rivers wash minerals out of rocks and carry them to the ocean, where the salt stays.",
+     "The simplest questions make the best conversations"
+    ]
+   },
+   "fr": {
+    "titre": "5. vendredi : une question",
+    "paragraphes": [
+     "Choisis une question simple, comme pourquoi la mer est salée. les rivières arrachent des minéraux aux roches et les portent jusqu'à l'océan, où le sel reste.",
+     "Les questions les plus simples font les meilleures conversations"
+    ]
+   },
+   "es": {
+    "titre": "5. viernes: una pregunta",
+    "paragraphes": [
+     "Elige una pregunta sencilla, como por qué el mar es salado. los ríos arrastran minerales de las rocas hasta el océano, donde la sal se queda.",
+     "Las preguntas más simples dan las mejores conversaciones"
+    ]
+   },
+   "es-419": {
+    "titre": "5. viernes: una pregunta",
+    "paragraphes": [
+     "Elige una pregunta sencilla, como por qué el mar es salado. los ríos arrastran minerales de las rocas hasta el océano, donde la sal se queda.",
+     "Las preguntas más simples dan las mejores pláticas"
+    ]
+   },
+   "it": {
+    "titre": "5. venerdì: una domanda",
+    "paragraphes": [
+     "Scegli una domanda semplice, tipo perché il mare è salato. i fiumi portano i minerali delle rocce fino all'oceano, dove il sale resta.",
+     "Le domande più semplici fanno le conversazioni migliori"
+    ]
+   },
+   "tr": {
+    "titre": "5. cuma: bir soru",
+    "paragraphes": [
+     "Basit bir soru seç, mesela deniz neden tuzlu. nehirler kayalardaki mineralleri okyanusa taşır, tuz orada kalır.",
+     "En basit sorular en güzel sohbetleri doğurur"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. sexta: uma pergunta",
+    "paragraphes": [
+     "Escolha uma pergunta simples, tipo por que o mar é salgado. os rios levam os minerais das rochas até o oceano, onde o sal fica.",
+     "As perguntas mais simples rendem as melhores conversas"
+    ]
+   },
+   "sl": {
+    "titre": "5. petek: eno vprašanje",
+    "paragraphes": [
+     "Izberi preprosto vprašanje, na primer zakaj je morje slano. reke odnašajo minerale iz kamnin v ocean, kjer sol ostane.",
+     "Najpreprostejša vprašanja dajo najboljše pogovore"
+    ]
+   },
+   "de": {
+    "titre": "5. freitag: eine frage",
+    "paragraphes": [
+     "Such dir eine einfache frage aus, zum beispiel warum das meer salzig ist. flüsse tragen mineralien aus gestein ins meer, wo das salz bleibt.",
+     "Die einfachsten fragen ergeben die besten gespräche"
+    ]
+   },
+   "sk": {
+    "titre": "5. piatok: jedna otázka",
+    "paragraphes": [
+     "Vyber si jednoduchú otázku, napríklad prečo je more slané. rieky odnášajú minerály z hornín do oceánu, kde soľ zostane.",
+     "Najjednoduchšie otázky prinášajú najlepšie rozhovory"
+    ]
+   },
+   "sv": {
+    "titre": "5. fredag: en fråga",
+    "paragraphes": [
+     "Välj en enkel fråga, som varför havet är salt. floder för med sig mineraler från berget ut i havet, där saltet stannar.",
+     "De enklaste frågorna ger de bästa samtalen"
+    ]
+   },
+   "hu": {
+    "titre": "5. péntek: egy kérdés",
+    "paragraphes": [
+     "Válassz egy egyszerű kérdést, például miért sós a tenger. a folyók ásványokat visznek a kőzetekből az óceánba, ahol a só megmarad.",
+     "A legegyszerűbb kérdésekből lesznek a legjobb beszélgetések"
+    ]
+   },
+   "sr": {
+    "titre": "5. petak: jedno pitanje",
+    "paragraphes": [
+     "Izaberi jednostavno pitanje, na primer zašto je more slano. reke nose minerale iz stena do okeana, gde so ostaje.",
+     "Najjednostavnija pitanja daju najbolje razgovore"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "16eae06f-743a-4391-a314-43901c187ea3"
+}

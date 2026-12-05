@@ -11,7 +11,8 @@
   "tr": "hafta sonu alışkanlıkları #haftasonu #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "hábitos de fim de semana, classificados #fimdesemana #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "weekendowe nawyki, ranking #weekend #mentalmaxxing #tierlist #rozwojosobisty",
-  "hu": "hétvégi szokások, rangsorolva #hétvége #mentalmaxxing #tierlist #önfejlesztés"
+  "hu": "hétvégi szokások, rangsorolva #hétvége #mentalmaxxing #tierlist #önfejlesztés",
+  "ro": "obiceiuri de weekend, în clasament #weekend #mentalmaxxing #tierlist #dezvoltarepersonala"
  },
  "couverture": {
   "image": {
@@ -32,7 +33,8 @@
    "tr": "tier list:",
    "pt-BR": "tier list dos",
    "pl": "tier list:",
-   "hu": "tier list:"
+   "hu": "tier list:",
+   "ro": "tier list cu"
   },
   "gros": {
    "en": "Weekend",
@@ -43,7 +45,8 @@
    "tr": "hafta sonu",
    "pt-BR": "hábitos",
    "pl": "nawyki",
-   "hu": "hétvégi"
+   "hu": "hétvégi",
+   "ro": "obiceiuri"
   },
   "bas": {
    "en": "habits",
@@ -54,7 +57,22 @@
    "tr": "alışkanlıkları",
    "pt-BR": "de fim de semana",
    "pl": "na weekend",
-   "hu": "szokások"
+   "hu": "szokások",
+   "ro": "de weekend"
+  },
+  "par_langue": {
+   "ro": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    },
+    "mise": "classique"
+   }
   }
  },
  "titre_tableau": {
@@ -66,7 +84,8 @@
   "tr": "hafta sonumu puanla",
   "pt-BR": "avalia meu fim de semana",
   "pl": "oceń mój weekend",
-  "hu": "értékeld a hétvégém"
+  "hu": "értékeld a hétvégém",
+  "ro": "notează-mi weekendul"
  },
  "pied": {
   "en": "how do you spend sunday?",
@@ -77,7 +96,8 @@
   "tr": "pazar günü ne yaparsın?",
   "pt-BR": "o que você faz no domingo?",
   "pl": "co robisz w niedzielę?",
-  "hu": "mit csinálsz vasárnap?"
+  "hu": "mit csinálsz vasárnap?",
+  "ro": "tu ce faci duminica?"
  },
  "rangs": [
   {
@@ -93,7 +113,8 @@
     "tr": "şarj eder",
     "pt-BR": "te recarrega",
     "pl": "ładuje cię",
-    "hu": "feltölt"
+    "hu": "feltölt",
+    "ro": "te reîncarcă"
    },
    "cases": [
     {
@@ -116,7 +137,8 @@
       "tr": "doğada bir gün",
       "pt-BR": "dia na natureza",
       "pl": "dzień w naturze",
-      "hu": "egy nap|a természetben"
+      "hu": "egy nap|a természetben",
+      "ro": "o zi|în natură"
      }
     },
     {
@@ -136,7 +158,8 @@
       "tr": "uzun antrenman",
       "pt-BR": "treino longo",
       "pl": "długi trening",
-      "hu": "hosszú edzés"
+      "hu": "hosszú edzés",
+      "ro": "antrenament|lung"
      }
     },
     {
@@ -156,7 +179,8 @@
       "tr": "kitap|bitirmek",
       "pt-BR": "terminar|um livro",
       "pl": "skończona|książka",
-      "hu": "kiolvasni|egy könyvet"
+      "hu": "kiolvasni|egy könyvet",
+      "ro": "să termini|o carte"
      }
     }
    ]
@@ -174,7 +198,8 @@
     "tr": "güçlü",
     "pt-BR": "forte",
     "pl": "mocne",
-    "hu": "erős"
+    "hu": "erős",
+    "ro": "puternic"
    },
    "cases": [
     {
@@ -194,7 +219,8 @@
       "tr": "arkadaşlara|yemek",
       "pt-BR": "cozinhar|pros amigos",
       "pl": "gotowanie|dla znajomych",
-      "hu": "főzni|a haveroknak"
+      "hu": "főzni|a haveroknak",
+      "ro": "gătit|cu prietenii"
      }
     },
     {
@@ -214,7 +240,8 @@
       "tr": "uzun yürüyüş",
       "pt-BR": "caminhada|longa",
       "pl": "długi spacer",
-      "hu": "hosszú séta"
+      "hu": "hosszú séta",
+      "ro": "plimbare|lungă"
      }
     },
     {
@@ -234,7 +261,8 @@
       "tr": "kutu oyunları",
       "pt-BR": "jogos de|tabuleiro",
       "pl": "planszówki",
-      "hu": "társasjátékok"
+      "hu": "társasjátékok",
+      "ro": "jocuri|de societate"
      }
     },
     {
@@ -254,7 +282,8 @@
       "tr": "evcil hayvanla|vakit",
       "pt-BR": "tempo com|um pet",
       "pl": "czas|ze zwierzakiem",
-      "hu": "idő a|háziállattal"
+      "hu": "idő a|háziállattal",
+      "ro": "timp cu|un animal"
      }
     }
    ]
@@ -272,7 +301,8 @@
     "tr": "sağlam",
     "pt-BR": "sólido",
     "pl": "solidne",
-    "hu": "stabil"
+    "hu": "stabil",
+    "ro": "solid"
    },
    "cases": [
     {
@@ -292,7 +322,8 @@
       "tr": "haftayı|planlamak",
       "pt-BR": "planejar|a semana",
       "pl": "planowanie|tygodnia",
-      "hu": "a hét|megtervezése"
+      "hu": "a hét|megtervezése",
+      "ro": "planifici|săptămâna"
      }
     },
     {
@@ -312,7 +343,8 @@
       "tr": "geç kalkmak",
       "pt-BR": "dormir|até tarde",
       "pl": "odsypianie",
-      "hu": "sokáig alvás"
+      "hu": "sokáig alvás",
+      "ro": "dormit|până târziu"
      }
     },
     {
@@ -332,7 +364,8 @@
       "tr": "meditasyon",
       "pt-BR": "meditação",
       "pl": "medytacja",
-      "hu": "meditáció"
+      "hu": "meditáció",
+      "ro": "meditație"
      }
     },
     {
@@ -352,7 +385,8 @@
       "tr": "yolculuk",
       "pt-BR": "viagem|de carro",
       "pl": "road trip",
-      "hu": "road trip"
+      "hu": "road trip",
+      "ro": "road trip"
      }
     }
    ]
@@ -370,7 +404,8 @@
     "tr": "biraz yardımcı",
     "pt-BR": "ajuda um pouco",
     "pl": "trochę pomaga",
-    "hu": "segít egy kicsit"
+    "hu": "segít egy kicsit",
+    "ro": "ajută puțin"
    },
    "cases": [
     {
@@ -390,7 +425,8 @@
       "tr": "film gecesi",
       "pt-BR": "noite de filme",
       "pl": "wieczór filmowy",
-      "hu": "filmest"
+      "hu": "filmest",
+      "ro": "seară|de film"
      }
     },
     {
@@ -410,7 +446,8 @@
       "tr": "kafede brunch",
       "pt-BR": "brunch|no café",
       "pl": "brunch w kawiarni",
-      "hu": "brunch|egy kávézóban"
+      "hu": "brunch|egy kávézóban",
+      "ro": "brunch|la cafenea"
      }
     },
     {
@@ -430,7 +467,8 @@
       "tr": "yeni albüm",
       "pt-BR": "álbum novo",
       "pl": "nowy album",
-      "hu": "új album"
+      "hu": "új album",
+      "ro": "album nou"
      }
     },
     {
@@ -450,7 +488,8 @@
       "tr": "öğle uykusu",
       "pt-BR": "cochilo|à tarde",
       "pl": "drzemka",
-      "hu": "délutáni alvás"
+      "hu": "délutáni alvás",
+      "ro": "un pui|de somn"
      }
     }
    ]
@@ -468,7 +507,8 @@
     "tr": "sahte dinlenme",
     "pt-BR": "descanso fake",
     "pl": "fake odpoczynek",
-    "hu": "kamu pihenés"
+    "hu": "kamu pihenés",
+    "ro": "odihnă falsă"
    },
    "cases": [
     {
@@ -488,7 +528,8 @@
       "tr": "bütün öğleden sonra|youtube",
       "pt-BR": "youtube|a tarde toda",
       "pl": "youtube|całe popołudnie",
-      "hu": "youtube|egész délután"
+      "hu": "youtube|egész délután",
+      "ro": "youtube toată|după-amiaza"
      }
     },
     {
@@ -508,7 +549,8 @@
       "tr": "abur cubur",
       "pt-BR": "junk food",
       "pl": "śmieciowe żarcie",
-      "hu": "szemétkaja"
+      "hu": "szemétkaja",
+      "ro": "junk food"
      }
     },
     {
@@ -528,7 +570,8 @@
       "tr": "moral için|alışveriş",
       "pt-BR": "compras|pra se animar",
       "pl": "zakupy|na poprawę humoru",
-      "hu": "vásárlás|vigasztalásra"
+      "hu": "vásárlás|vigasztalásra",
+      "ro": "shopping|pentru moral"
      }
     },
     {
@@ -548,7 +591,8 @@
       "tr": "bütün gün|oyun",
       "pt-BR": "games|o dia todo",
       "pl": "granie|cały dzień",
-      "hu": "gaming|egész nap"
+      "hu": "gaming|egész nap",
+      "ro": "gaming|toată ziua"
      }
     }
    ]
@@ -567,7 +611,8 @@
    "tr": "boşa harcar",
    "pt-BR": "desperdiça",
    "pl": "marnuje go",
-   "hu": "elpazarolja"
+   "hu": "elpazarolja",
+   "ro": "o irosește"
   },
   "cases": [
    {
@@ -587,7 +632,8 @@
      "tr": "gece 3’e kadar|scroll",
      "pt-BR": "scroll|até as 3h",
      "pl": "scroll|do 3 w nocy",
-     "hu": "scrollozás|hajnali 3-ig"
+     "hu": "scrollozás|hajnali 3-ig",
+     "ro": "scrolling|până la 3"
     }
    },
    {
@@ -607,7 +653,8 @@
      "tr": "bitmeyen reels",
      "pt-BR": "reels infinitos",
      "pl": "reels bez końca",
-     "hu": "végtelen reels"
+     "hu": "végtelen reels",
+     "ro": "reels|la nesfârșit"
     }
    },
    {
@@ -627,7 +674,8 @@
      "tr": "bahis uygulamaları",
      "pt-BR": "apps de aposta",
      "pl": "bukmacherka",
-     "hu": "fogadási appok"
+     "hu": "fogadási appok",
+     "ro": "aplicații|de pariuri"
     }
    },
    {
@@ -647,10 +695,11 @@
      "tr": "senin seçimin|(yorum yap)",
      "pt-BR": "sua opção|(comenta)",
      "pl": "twój typ|(skomentuj)",
-     "hu": "a te tipped|(kommenteld)"
+     "hu": "a te tipped|(kommenteld)",
+     "ro": "varianta ta|(comentează)"
     }
    }
   ]
  },
- "notes": "routine du 26/10 : la seule livraison du jour sur la famille tier list (point 6 de ROUTINE.md), sujet week-end. cta A : élément UnSwipe en première case du S+. Couverture : l’homme au téléphone de la banque."
+ "notes": "routine du 26/10 : la seule livraison du jour sur la famille tier list (point 6 de ROUTINE.md), sujet week-end. cta A : élément UnSwipe en première case du S+. Couverture : l’homme au téléphone de la banque. Rattrapage du 30/11 : ro (textes traduits par un sous-agent, relus sur la planche)."
 }

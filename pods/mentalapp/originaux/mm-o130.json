@@ -1,0 +1,575 @@
+{
+ "id": "mm-o130",
+ "titre": "How to learn anything faster",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to learn anything faster, ranked #learning #mentalmaxxing #tierlist #studytips",
+  "pl": "jak uczyć się wszystkiego szybciej, ranking #nauka #mentalmaxxing #tierlist #rozwojosobisty",
+  "fr": "comment apprendre n’importe quoi plus vite, classé #apprendre #mentalmaxxing #tierlist #developpementpersonnel",
+  "ro": "cum să înveți orice mai repede, clasament #invatare #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "hu": "hogyan tanulj bármit gyorsabban, rangsorolva #tanulás #mentalmaxxing #tierlist #önfejlesztés"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7688926567183027474/1",
+   "boite": [
+    328,
+    300,
+    424,
+    490
+   ]
+  },
+  "haut": {
+   "en": "how to learn",
+   "pl": "jak uczyć się",
+   "fr": "comment apprendre",
+   "ro": "cum să înveți",
+   "hu": "hogyan tanulj"
+  },
+  "gros": {
+   "en": "anything",
+   "pl": "wszystkiego",
+   "fr": "n’importe quoi",
+   "ro": "orice",
+   "hu": "bármit"
+  },
+  "bas": {
+   "en": "faster",
+   "pl": "szybciej",
+   "fr": "plus vite",
+   "ro": "mai repede",
+   "hu": "gyorsabban"
+  },
+  "edition": {
+   "en": "speedrun edition",
+   "pl": "edycja speedrun",
+   "fr": "édition speedrun",
+   "ro": "ediția speedrun",
+   "hu": "speedrun kiadás"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7697820355800370448/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my learning hacks",
+  "pl": "oceń moje triki",
+  "fr": "note mes astuces",
+  "ro": "notează-mi trucurile",
+  "hu": "értékeld a trükkjeim"
+ },
+ "pied": {
+  "en": "what are you learning right now?",
+  "pl": "czego teraz się uczysz?",
+  "fr": "tu apprends quoi en ce moment ?",
+  "ro": "ce înveți acum?",
+  "hu": "mit tanulsz most?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "learn 2x faster",
+    "pl": "2x szybciej",
+    "fr": "2x plus vite",
+    "ro": "de 2x mai repede",
+    "hu": "2x gyorsabban"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      805,
+      241,
+      99,
+      94
+     ],
+     "t": {
+      "en": "learning|hard things",
+      "pl": "nauka|trudnych rzeczy",
+      "fr": "apprendre|des trucs durs",
+      "ro": "să înveți|lucruri grele",
+      "hu": "nehéz dolgok|tanulása"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "pl": "8h snu",
+      "fr": "8h de sommeil",
+      "ro": "8h de somn",
+      "hu": "8 óra alvás"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "pl": "telefon|w innym pokoju",
+      "fr": "téléphone dans|une autre pièce",
+      "ro": "telefonul|în altă cameră",
+      "hu": "telefon|másik szobában"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "pl": "działa",
+    "fr": "marche",
+    "ro": "merge",
+    "hu": "működik"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "pomodoro",
+      "pl": "pomodoro",
+      "fr": "pomodoro",
+      "ro": "pomodoro",
+      "hu": "pomodoro"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep work",
+      "pl": "deep work",
+      "fr": "travail concentré",
+      "ro": "muncă|profundă",
+      "hu": "fókuszmunka"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "pl": "krótki spacer",
+      "fr": "une petite|marche",
+      "ro": "o plimbare|scurtă",
+      "hu": "rövid séta"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pl": "medytacja",
+      "fr": "méditation",
+      "ro": "meditație",
+      "hu": "meditáció"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "pl": "pomaga",
+    "fr": "aide",
+    "ro": "ajută",
+    "hu": "segít"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "pl": "picie wody",
+      "fr": "boire de l’eau",
+      "ro": "apă",
+      "hu": "vízivás"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "pl": "herbata",
+      "fr": "un thé",
+      "ro": "ceai",
+      "hu": "tea"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "quiet room",
+      "pl": "cichy pokój",
+      "fr": "pièce calme",
+      "ro": "cameră liniștită",
+      "hu": "csendes szoba"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "one clear|goal",
+      "pl": "jeden jasny|cel",
+      "fr": "un objectif|clair",
+      "ro": "un obiectiv|clar",
+      "hu": "egy világos|cél"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "pl": "meh",
+    "fr": "bof",
+    "ro": "meh",
+    "hu": "meh"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music|with lyrics",
+      "pl": "muzyka|ze słowami",
+      "fr": "musique|avec paroles",
+      "ro": "muzică|cu versuri",
+      "hu": "zene|szöveggel"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "study-with-me|videos",
+      "pl": "filmiki|study with me",
+      "fr": "vidéos|study with me",
+      "ro": "clipuri|study with me",
+      "hu": "study with me|videók"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "pretty notes|for insta",
+      "pl": "ładne notatki|na insta",
+      "fr": "jolies notes|pour insta",
+      "ro": "notițe drăguțe|pentru insta",
+      "hu": "szép jegyzetek|instára"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "third coffee",
+      "pl": "trzecia kawa",
+      "fr": "troisième café",
+      "ro": "a treia|cafea",
+      "hu": "harmadik|kávé"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "slows you",
+    "pl": "spowalnia",
+    "fr": "te freine",
+    "ro": "te încetinește",
+    "hu": "lelassít"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "sugar rush",
+      "pl": "cukrowy|haj",
+      "fr": "shoot de sucre",
+      "ro": "val de zahăr",
+      "hu": "cukorlöket"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all night",
+      "pl": "granie|całą noc",
+      "fr": "gaming|toute la nuit",
+      "ro": "gaming|toată noaptea",
+      "hu": "egész éjjeli|gaming"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late nights",
+      "pl": "późne noce",
+      "fr": "nuits courtes",
+      "ro": "nopți|târzii",
+      "hu": "késői|lefekvés"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "pl": "czaty|grupowe",
+      "fr": "groupes|de discussion",
+      "ro": "chaturi|de grup",
+      "hu": "csoportos|chatek"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "learn nothing",
+   "pl": "zero nauki",
+   "fr": "t’apprends rien",
+   "ro": "nu înveți nimic",
+   "hu": "semmit se tanulsz"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "fr": "scroller sans fin",
+     "ro": "doomscrolling",
+     "hu": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "fr": "reels au lit",
+     "ro": "reels în pat",
+     "hu": "reels az ágyban"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pl": "reels bez końca",
+     "fr": "reels à l’infini",
+     "ro": "reels|la nesfârșit",
+     "hu": "végtelen reels"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "fr": "ton choix|(commente)",
+     "ro": "opțiunea ta|(comentează)",
+     "hu": "a te tipped|(kommenteld)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 04/12 : full test, accroche « how to X », thème apprendre plus vite. Langues en, pl, fr, ro, hu ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

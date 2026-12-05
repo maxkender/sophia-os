@@ -59,7 +59,8 @@ for (const langue of langues) {
   }
   decks[langue] = { hashtags: t.legendes[langue]!, slides };
 }
-if (!decks[LANGUE_SOURCE]) throw new Error(`pas de deck en ${LANGUE_SOURCE} (langue source) : rien déposé`);
+// Rattrapage (npm run boite) : des langues en plus d'un post déjà validé, sans la langue source.
+if (!Object.keys(decks).length || (!decks[LANGUE_SOURCE] && !opt("--langues"))) throw new Error(`pas de deck en ${LANGUE_SOURCE} (langue source) : rien déposé`);
 
 const corps = {
   action: "deposer",

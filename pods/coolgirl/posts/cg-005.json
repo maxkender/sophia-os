@@ -1,0 +1,428 @@
+{
+ "id": "cg-005",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625744649692400918",
+  "vues": 9476,
+  "publie_le": "2026-04-06",
+  "accroche": "5 ways to become incredibly well spoken"
+ },
+ "titre": {
+  "en": "5 ways to become incredibly well spoken",
+  "hu": "5 módszer, hogy igazán választékosan beszélj",
+  "sr": "5 načina da postaneš neverovatno elokventna",
+  "it": "5 modi per parlare in modo incredibilmente elegante",
+  "ro": "5 moduri să vorbești incredibil de frumos",
+  "pt-BR": "5 jeitos de falar incrivelmente bem",
+  "tr": "inanılmaz güzel konuşmanın 5 yolu"
+ },
+ "legendes": {
+  "en": "how to sound more articulate, one habit at a time 🤍\n\n#wellspoken #itgirl #selfimprovement #communication #richgirl",
+  "hu": "hogyan beszélj választékosabban, szokásról szokásra 🤍\n\n#itgirl #önfejlesztés #kommunikáció #beszéd #tanulás",
+  "sr": "kako da zvučiš elokventnije, navika po navika 🤍\n\n#itgirl #samorazvoj #komunikacija #govor #učenje",
+  "it": "come parlare meglio, un’abitudine alla volta 🤍\n\n#itgirl #crescitapersonale #comunicazione #parlarebene #richgirl",
+  "ro": "cum să vorbești mai frumos, un obicei pe rând 🤍\n\n#itgirl #dezvoltarepersonala #comunicare #vorbire #invatare",
+  "pt-BR": "como falar melhor, um hábito de cada vez 🤍\n\n#itgirl #autoconhecimento #comunicacao #oratoria #richgirl",
+  "tr": "daha güzel konuşmanın yolu, her seferinde bir alışkanlık 🤍\n\n#itgirl #kişiselgelişim #iletişim #konuşma #öğrenmek"
+ },
+ "musique": {
+  "titre": "I'm always with you",
+  "url": "https://www.tiktok.com/music/Im-always-with-you-7600883091808438289"
+ },
+ "notes": "Full test du 04/12 (accroche jamais faite chez nous). Son post « 5 ways to become incredibly well spoken » (6/04, 9,5 k vues, 6 slides) refait SANS IA : ses photos au pixel près (images/source/7625744649692400918), ses titres (Playfair Display) et ses paragraphes (Open Sans, interlettrage -0,03 mesuré) effacés par retouche et réécrits dans les 7 langues. Slide 5 : son point « listen to people who speak well » devient le conseil Artura (« learn to talk about art » : décrire un tableau par jour, an app like Artura), le LOGO d'Artura posé sous le paragraphe ; jamais une capture. Slide 4 : la couverture du roman (titre et nom de l'autrice) pixellisée.",
+ "images": {
+  "images/source/7625744649692400918/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625744649692400918",
+   "slide": 1
+  },
+  "images/source/7625744649692400918/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625744649692400918",
+   "slide": 2
+  },
+  "images/source/7625744649692400918/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625744649692400918",
+   "slide": 3
+  },
+  "images/source/7625744649692400918/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625744649692400918",
+   "slide": 4
+  },
+  "images/source/7625744649692400918/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625744649692400918",
+   "slide": 5
+  },
+  "images/source/7625744649692400918/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625744649692400918",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7625744649692400918/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      590,
+      940,
+      210
+     ],
+     "taille": 90,
+     "pas": 0.78,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "5 ways to become\nincredibly well spoken"
+   },
+   "hu": {
+    "t": "5 módszer, hogy\nigazán választékosan beszélj"
+   },
+   "sr": {
+    "t": "5 načina da postaneš\nneverovatno elokventna"
+   },
+   "it": {
+    "t": "5 modi per parlare\nin modo incredibilmente elegante"
+   },
+   "ro": {
+    "t": "5 moduri să vorbești\nincredibil de frumos"
+   },
+   "pt-BR": {
+    "t": "5 jeitos de falar\nincrivelmente bem"
+   },
+   "tr": {
+    "t": "inanılmaz güzel\nkonuşmanın 5 yolu"
+   }
+  },
+  {
+   "image": "images/source/7625744649692400918/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      260,
+      450,
+      560,
+      120
+     ],
+     "taille": 89,
+     "pas": 0.87,
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      100,
+      560,
+      880,
+      240
+     ],
+     "taille": 35,
+     "pas": 1.63,
+     "largeur": 900,
+     "espace": -0.03
+    }
+   ],
+   "en": {
+    "t": "read daily",
+    "p": "Reading exposes you to better sentence structure, vocabulary and ways of expressing ideas. This can be books, articles or essays. The goal is consistent exposure to clear thinking and language."
+   },
+   "hu": {
+    "t": "olvass naponta",
+    "p": "Az olvasás jobb mondatszerkezetekkel, szókinccsel és kifejezésmódokkal ismertet meg. Lehet könyv, cikk vagy esszé. A cél, hogy rendszeresen találkozz a világos gondolkodással és nyelvvel."
+   },
+   "sr": {
+    "t": "čitaj svaki dan",
+    "p": "Čitanje te upoznaje sa boljom strukturom rečenica, rečnikom i načinima izražavanja. To mogu biti knjige, članci ili eseji. Cilj je da redovno budeš u dodiru sa jasnim mišljenjem i jezikom."
+   },
+   "it": {
+    "t": "leggi ogni giorno",
+    "p": "Leggere ti espone a frasi meglio costruite, a un lessico più ricco e a nuovi modi di esprimere le idee. Libri, articoli o saggi: l’obiettivo è un contatto costante con un pensiero e un linguaggio chiari."
+   },
+   "ro": {
+    "t": "citește zilnic",
+    "p": "Cititul te expune la fraze mai bine construite, la vocabular și la moduri de a-ți exprima ideile. Pot fi cărți, articole sau eseuri. Scopul este contactul constant cu o gândire și un limbaj clare."
+   },
+   "pt-BR": {
+    "t": "leia todos os dias",
+    "p": "Ler te expõe a frases mais bem construídas, a um vocabulário mais rico e a novas formas de expressar ideias. Podem ser livros, artigos ou ensaios. O objetivo é ter contato constante com pensamento e linguagem claros."
+   },
+   "tr": {
+    "t": "her gün oku",
+    "p": "Okumak seni daha iyi cümle yapılarıyla, kelimelerle ve fikirleri ifade etme yollarıyla tanıştırır. Kitap, makale ya da deneme olabilir. Amaç, net düşünceyle ve dille düzenli temas kurmak."
+   }
+  },
+  {
+   "image": "images/source/7625744649692400918/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      170,
+      474,
+      740,
+      180
+     ],
+     "taille": 72,
+     "pas": 0.87,
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      190,
+      655,
+      590,
+      240
+     ],
+     "taille": 31.5,
+     "pas": 1.68,
+     "largeur": 570,
+     "espace": -0.03,
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "t": "practice speaking\nwithout filler words",
+    "p": "Filler words usually come from thinking while talking. Practising pauses instead of saying “um,” “like,” or “you know” makes your speech clearer and more confident."
+   },
+   "hu": {
+    "t": "gyakorold a beszédet\ntöltelékszavak nélkül",
+    "p": "A töltelékszavak általában abból jönnek, hogy beszéd közben gondolkodunk. Ha az „öö”, a „hát” vagy a „tudod” helyett szünetet tartasz, a beszéded tisztább és magabiztosabb lesz."
+   },
+   "sr": {
+    "t": "vežbaj govor bez\npoštapalica",
+    "p": "Poštapalice obično nastaju kada razmišljamo dok pričamo. Kada umesto „ovaj”, „kao” ili „znaš” napraviš pauzu, tvoj govor postaje jasniji i samouvereniji."
+   },
+   "it": {
+    "t": "parla senza\nintercalari",
+    "p": "Gli intercalari nascono di solito dal pensare mentre si parla. Fare una pausa invece di dire “ehm”, “tipo” o “cioè” rende il tuo modo di parlare più chiaro e sicuro."
+   },
+   "ro": {
+    "t": "vorbește fără\ncuvinte de umplutură",
+    "p": "Cuvintele de umplutură apar de obicei când gândim în timp ce vorbim. Dacă faci o pauză în loc să spui „ăăă”, „gen” sau „știi”, vorbirea ta devine mai clară și mai sigură."
+   },
+   "pt-BR": {
+    "t": "fale sem\nvícios de linguagem",
+    "p": "Os vícios de linguagem costumam vir de pensar enquanto falamos. Fazer uma pausa em vez de dizer “é…”, “tipo” ou “sabe” deixa sua fala mais clara e confiante."
+   },
+   "tr": {
+    "t": "dolgu kelimeleri\nolmadan konuşmayı dene",
+    "p": "Dolgu kelimeleri genelde konuşurken düşünmekten gelir. “ııı”, “yani” ya da “işte” demek yerine durup nefes almak, konuşmanı daha net ve kendinden emin yapar."
+   }
+  },
+  {
+   "image": "images/source/7625744649692400918/4.jpg",
+   "zones": [
+    {
+     "id": "livre",
+     "type": "flou",
+     "box": [
+      512,
+      250,
+      248,
+      285
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      130,
+      490,
+      820,
+      110
+     ],
+     "taille": 70,
+     "pas": 0.87,
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      110,
+      585,
+      860,
+      200
+     ],
+     "taille": 35,
+     "pas": 1.63,
+     "largeur": 860,
+     "espace": -0.03
+    }
+   ],
+   "en": {
+    "t": "record yourself speaking",
+    "p": "Recording yourself helps you notice habits you’re unaware of. Awareness is the fastest way to improve how you communicate."
+   },
+   "hu": {
+    "t": "vedd fel magad, ahogy beszélsz",
+    "p": "Ha felveszed magad, észreveszed azokat a szokásaidat, amelyekről nem is tudtál. A tudatosság a leggyorsabb út ahhoz, hogy jobban kommunikálj."
+   },
+   "sr": {
+    "t": "snimaj sebe dok pričaš",
+    "p": "Kada snimiš sebe, primetiš navike kojih nisi svesna. Svesnost je najbrži put da poboljšaš način na koji komuniciraš."
+   },
+   "it": {
+    "t": "registrati mentre parli",
+    "p": "Registrarti ti aiuta a notare abitudini di cui non ti rendi conto. La consapevolezza è il modo più rapido per migliorare il tuo modo di comunicare."
+   },
+   "ro": {
+    "t": "înregistrează-te când vorbești",
+    "p": "Când te înregistrezi, observi obiceiuri de care nu erai conștientă. Conștientizarea este cel mai rapid mod de a-ți îmbunătăți comunicarea."
+   },
+   "pt-BR": {
+    "t": "grave a si mesma falando",
+    "p": "Gravar a si mesma ajuda a perceber hábitos que você nem nota. A consciência é o caminho mais rápido para melhorar a forma como você se comunica."
+   },
+   "tr": {
+    "t": "konuşurken kendini kaydet",
+    "p": "Kendini kaydetmek, farkında olmadığın alışkanlıkları görmeni sağlar. Farkındalık, iletişimini geliştirmenin en hızlı yoludur."
+   }
+  },
+  {
+   "image": "images/source/7625744649692400918/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      480,
+      960,
+      120
+     ],
+     "taille": 70,
+     "pas": 0.87,
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      110,
+      580,
+      860,
+      200
+     ],
+     "taille": 33,
+     "pas": 1.67,
+     "largeur": 860,
+     "espace": 0
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      475,
+      820,
+      130,
+      130
+     ]
+    }
+   ],
+   "en": {
+    "t": "learn to talk about art",
+    "p": "Describe one painting a day in a few sentences: what you see, its story, why it matters. An app like Artura gives you one masterpiece and the story behind it, in a few minutes."
+   },
+   "hu": {
+    "t": "tanulj meg művészetről beszélni",
+    "p": "Írj le naponta egy festményt néhány mondatban: mit látsz, mi a története, miért fontos. Egy olyan app, mint az Artura, minden nap ad egy remekművet és a mögötte álló történetet, pár perc alatt."
+   },
+   "sr": {
+    "t": "nauči da pričaš o umetnosti",
+    "p": "Opiši jednu sliku dnevno u nekoliko rečenica: šta vidiš, koja je njena priča, zašto je važna. Aplikacija kao što je Artura daje ti jedno remek-delo i priču iza njega, za nekoliko minuta."
+   },
+   "it": {
+    "t": "impara a parlare d’arte",
+    "p": "Descrivi un dipinto al giorno in poche frasi: cosa vedi, la sua storia, perché conta. Un’app come Artura ti dà un capolavoro e la storia che c’è dietro, in pochi minuti."
+   },
+   "ro": {
+    "t": "învață să vorbești despre artă",
+    "p": "Descrie câte un tablou pe zi în câteva fraze: ce vezi, povestea lui, de ce contează. O aplicație ca Artura îți oferă o capodoperă și povestea din spatele ei, în câteva minute."
+   },
+   "pt-BR": {
+    "t": "aprenda a falar sobre arte",
+    "p": "Descreva uma pintura por dia em poucas frases: o que você vê, a história dela, por que importa. Um app como o Artura te mostra uma obra-prima e a história por trás dela, em poucos minutos."
+   },
+   "tr": {
+    "t": "sanat hakkında konuşmayı öğren",
+    "p": "Her gün bir tabloyu birkaç cümleyle anlat: ne görüyorsun, hikâyesi ne, neden önemli. Artura gibi bir uygulama sana her gün bir başyapıtı ve ardındaki hikâyeyi birkaç dakikada sunar."
+   }
+  },
+  {
+   "image": "images/source/7625744649692400918/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      160,
+      490,
+      700,
+      180
+     ],
+     "taille": 77,
+     "pas": 0.87,
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      100,
+      655,
+      900,
+      260
+     ],
+     "taille": 35,
+     "pas": 1.63,
+     "largeur": 860,
+     "espace": -0.03
+    }
+   ],
+   "en": {
+    "t": "slow down when\nyou speak",
+    "p": "Speaking more slowly gives you time to think and choose your words deliberately. It instantly improves clarity and makes what you say sound more intentional and composed."
+   },
+   "hu": {
+    "t": "beszélj lassabban",
+    "p": "Ha lassabban beszélsz, időd marad gondolkodni és tudatosan megválogatni a szavaidat. Azonnal érthetőbb leszel, és amit mondasz, megfontoltabbnak és nyugodtabbnak hat."
+   },
+   "sr": {
+    "t": "uspori kada pričaš",
+    "p": "Kada govoriš sporije, imaš vremena da razmisliš i pažljivo biraš reči. Odmah postaješ jasnija, a ono što kažeš zvuči promišljenije i smirenije."
+   },
+   "it": {
+    "t": "parla più lentamente",
+    "p": "Parlare più lentamente ti dà il tempo di pensare e scegliere le parole con cura. Diventi subito più chiara e ciò che dici suona più intenzionale e composto."
+   },
+   "ro": {
+    "t": "vorbește mai rar",
+    "p": "Când vorbești mai rar, ai timp să gândești și să-ți alegi cuvintele cu grijă. Devii imediat mai clară, iar ce spui sună mai intenționat și mai calm."
+   },
+   "pt-BR": {
+    "t": "fale mais devagar",
+    "p": "Falar mais devagar te dá tempo para pensar e escolher bem as palavras. Sua fala fica mais clara na hora, e o que você diz soa mais intencional e sereno."
+   },
+   "tr": {
+    "t": "konuşurken yavaşla",
+    "p": "Daha yavaş konuşmak, düşünmeye ve kelimelerini özenle seçmeye zaman tanır. Hemen daha anlaşılır olursun ve söylediklerin daha bilinçli ve sakin duyulur."
+   }
+  }
+ ]
+}

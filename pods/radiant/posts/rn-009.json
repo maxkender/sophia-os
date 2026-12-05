@@ -1,0 +1,1273 @@
+{
+ "id": "rn-009",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7713348430684343591",
+  "vues": 46200,
+  "publie_le": "2026-11-28",
+  "accroche": "healthy meals inspo"
+ },
+ "titre": {
+  "en": "the meals i make every single week",
+  "hu": "ételek, amiket minden héten megfőzök",
+  "sr": "obroci koje spremam svake nedelje",
+  "it": "pasti che preparo ogni settimana",
+  "ro": "mese pe care le gătesc săptămânal",
+  "pt-BR": "refeições que faço toda semana",
+  "tr": "her hafta yaptığım yemekler"
+ },
+ "legendes": {
+  "en": "#healthymeals #healthyfoodinspo #foodie #healthylife",
+  "hu": "#egészségesétkezés #ételinspiráció #gasztro #életmód",
+  "sr": "#zdravaishrana #inspiracijazahranu #hrana #zdravživot",
+  "it": "#pastisani #ispirazionecibo #foodie #vitasana",
+  "ro": "#mancaresanatoasa #inspiratiemancare #foodie #viatasanatoasa",
+  "pt-BR": "#refeicoessaudaveis #inspiracaodecomida #comida #vidasaudavel",
+  "tr": "#sağlıklıbeslenme #yemekilhamı #yemek #sağlıklıyaşam"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7532214341086890758"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, « meals i make every week », sur SES slides de son post « healthy meals inspo » (46,2 k vues, 28/11 : Breakfast, Lunch, Snack, Dinner). SANS IA : ses 5 slides au pixel près, ses textes effacés par retouche (le bord de l'assiette au-dessus de « Lunch » laissé intact) et réécrits en Figtree / TikTok Sans dans les 7 langues ; la petite marque verticale du tapis de course du milieu effacée. Son « herbs (e.g., oregano, thyme) » en 3 lignes passe en 2. Seule la couverture change de titre. Slide 6 AJOUTÉE : la page Calyra de rn-001.",
+ "images": {
+  "images/source/7713348430684343591/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713348430684343591",
+   "slide": 1
+  },
+  "images/source/7713348430684343591/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713348430684343591",
+   "slide": 2
+  },
+  "images/source/7713348430684343591/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713348430684343591",
+   "slide": 3
+  },
+  "images/source/7713348430684343591/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713348430684343591",
+   "slide": 4
+  },
+  "images/source/7713348430684343591/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713348430684343591",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7713348430684343591/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      428,
+      850,
+      222,
+      212
+     ],
+     "ecrire": [
+      440,
+      862,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 56,
+     "pas": 1.24
+    }
+   ],
+   "en": {
+    "couv": "the meals\ni make every\nsingle week"
+   },
+   "hu": {
+    "couv": "ételek, amiket\nminden héten\nmegfőzök"
+   },
+   "sr": {
+    "couv": "obroci koje\nspremam svake\nnedelje"
+   },
+   "it": {
+    "couv": "pasti che\npreparo ogni\nsettimana"
+   },
+   "ro": {
+    "couv": "mese pe care\nle gătesc\nsăptămânal"
+   },
+   "pt-BR": {
+    "couv": "refeições que\nfaço toda\nsemana"
+   },
+   "tr": {
+    "couv": "her hafta\nyaptığım\nyemekler"
+   }
+  },
+  {
+   "image": "images/source/7713348430684343591/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      273,
+      1051,
+      542,
+      108
+     ],
+     "ecrire": [
+      64,
+      1062,
+      960,
+      142
+     ],
+     "taille": 117
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      198,
+      1175,
+      698,
+      133
+     ],
+     "ecrire": [
+      97,
+      1186,
+      900,
+      145
+     ],
+     "taille": 64,
+     "pas": 1.0,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      57,
+      1607,
+      201,
+      56
+     ],
+     "ecrire": [
+      32,
+      1618,
+      250,
+      109
+     ],
+     "taille": 47,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      363,
+      1607,
+      143,
+      104
+     ],
+     "ecrire": [
+      309,
+      1618,
+      250,
+      109
+     ],
+     "taille": 47,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      623,
+      1617,
+      170,
+      94
+     ],
+     "ecrire": [
+      583,
+      1618,
+      250,
+      109
+     ],
+     "taille": 47,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      898,
+      1607,
+      108,
+      56
+     ],
+     "ecrire": [
+      827,
+      1618,
+      243,
+      109
+     ],
+     "taille": 47,
+     "pas": 1.02,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Breakfast",
+    "s": "Avocado with seed bread,\ncream cheese, and lime.",
+    "e1": "avocado",
+    "e2": "seed\nbread",
+    "e3": "cream\ncheese",
+    "e4": "lime"
+   },
+   "hu": {
+    "t": "Reggeli",
+    "s": "Avokádó magvas kenyérrel, krémsajttal és limeval.",
+    "e1": "avokádó",
+    "e2": "magvas\nkenyér",
+    "e3": "krémsajt",
+    "e4": "lime"
+   },
+   "sr": {
+    "t": "Doručak",
+    "s": "Avokado sa hlebom sa semenkama, krem sirom i limetom.",
+    "e1": "avokado",
+    "e2": "hleb sa\nsemenkama",
+    "e3": "krem\nsir",
+    "e4": "limeta"
+   },
+   "it": {
+    "t": "Colazione",
+    "s": "Avocado con pane ai semi, formaggio spalmabile e lime.",
+    "e1": "avocado",
+    "e2": "pane\nai semi",
+    "e3": "formaggio\nspalmabile",
+    "e4": "lime"
+   },
+   "ro": {
+    "t": "Mic dejun",
+    "s": "Avocado cu pâine cu semințe, cremă de brânză și lime.",
+    "e1": "avocado",
+    "e2": "pâine cu\nsemințe",
+    "e3": "cremă de\nbrânză",
+    "e4": "lime"
+   },
+   "pt-BR": {
+    "t": "Café da manhã",
+    "s": "Abacate com pão de sementes, cream cheese e limão.",
+    "e1": "abacate",
+    "e2": "pão de\nsementes",
+    "e3": "cream\ncheese",
+    "e4": "limão"
+   },
+   "tr": {
+    "t": "Kahvaltı",
+    "s": "Tohumlu ekmek, krem peynir ve misket limonlu avokado.",
+    "e1": "avokado",
+    "e2": "tohumlu\nekmek",
+    "e3": "krem\npeynir",
+    "e4": "misket\nlimonu"
+   }
+  },
+  {
+   "image": "images/source/7713348430684343591/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      373,
+      1003,
+      335,
+      106
+     ],
+     "ecrire": [
+      60,
+      1008,
+      960,
+      148
+     ],
+     "taille": 122
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      201,
+      1122,
+      684,
+      125
+     ],
+     "ecrire": [
+      93,
+      1133,
+      900,
+      136
+     ],
+     "taille": 58,
+     "pas": 1.07,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      88,
+      1457,
+      138,
+      89
+     ],
+     "ecrire": [
+      32,
+      1468,
+      250,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.03,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      334,
+      1461,
+      172,
+      55
+     ],
+     "ecrire": [
+      295,
+      1468,
+      250,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.03,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      578,
+      1461,
+      185,
+      48
+     ],
+     "ecrire": [
+      545,
+      1468,
+      250,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.03,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      855,
+      1458,
+      140,
+      51
+     ],
+     "ecrire": [
+      800,
+      1468,
+      250,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.03,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      74,
+      1743,
+      115,
+      50
+     ],
+     "ecrire": [
+      31,
+      1746,
+      200,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      282,
+      1742,
+      110,
+      58
+     ],
+     "ecrire": [
+      237,
+      1746,
+      200,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e7",
+     "type": "etiquette",
+     "box": [
+      496,
+      1742,
+      98,
+      88
+     ],
+     "ecrire": [
+      445,
+      1746,
+      200,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e8",
+     "type": "etiquette",
+     "box": [
+      657,
+      1735,
+      185,
+      113
+     ],
+     "ecrire": [
+      634,
+      1746,
+      230,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e9",
+     "type": "etiquette",
+     "box": [
+      884,
+      1735,
+      140,
+      96
+     ],
+     "ecrire": [
+      859,
+      1746,
+      190,
+      88
+     ],
+     "taille": 37,
+     "pas": 1.02,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Lunch",
+    "s": "Beef meatballs with fries\nand fresh salad.",
+    "e1": "ground\nbeef",
+    "e2": "potatoes",
+    "e3": "tomatoes",
+    "e4": "lettuce",
+    "e5": "onion",
+    "e6": "garlic",
+    "e7": "olive\noil",
+    "e8": "herbs\n(oregano, thyme)",
+    "e9": "salt &\npepper"
+   },
+   "hu": {
+    "t": "Ebéd",
+    "s": "Marhahúsgolyók hasábburgonyával és friss salátával.",
+    "e1": "darált\nmarhahús",
+    "e2": "burgonya",
+    "e3": "paradicsom",
+    "e4": "saláta",
+    "e5": "hagyma",
+    "e6": "fokhagyma",
+    "e7": "olíva-\nolaj",
+    "e8": "fűszerek\n(oregánó)",
+    "e9": "só és\nbors"
+   },
+   "sr": {
+    "t": "Ručak",
+    "s": "Ćufte od junetine sa pomfritom i svežom salatom.",
+    "e1": "mlevena\njunetina",
+    "e2": "krompir",
+    "e3": "paradajz",
+    "e4": "zelena\nsalata",
+    "e5": "crni luk",
+    "e6": "beli luk",
+    "e7": "maslinovo\nulje",
+    "e8": "začini\n(origano)",
+    "e9": "so i\nbiber"
+   },
+   "it": {
+    "t": "Pranzo",
+    "s": "Polpette di manzo con patatine e insalata fresca.",
+    "e1": "macinato\ndi manzo",
+    "e2": "patate",
+    "e3": "pomodori",
+    "e4": "lattuga",
+    "e5": "cipolla",
+    "e6": "aglio",
+    "e7": "olio\nd’oliva",
+    "e8": "erbe\n(origano, timo)",
+    "e9": "sale e\npepe"
+   },
+   "ro": {
+    "t": "Prânz",
+    "s": "Chiftele de vită cu cartofi prăjiți și salată proaspătă.",
+    "e1": "carne\ntocată",
+    "e2": "cartofi",
+    "e3": "roșii",
+    "e4": "salată",
+    "e5": "ceapă",
+    "e6": "usturoi",
+    "e7": "ulei de\nmăsline",
+    "e8": "ierburi\n(oregano)",
+    "e9": "sare și\npiper"
+   },
+   "pt-BR": {
+    "t": "Almoço",
+    "s": "Almôndegas de carne com fritas e salada fresca.",
+    "e1": "carne\nmoída",
+    "e2": "batatas",
+    "e3": "tomates",
+    "e4": "alface",
+    "e5": "cebola",
+    "e6": "alho",
+    "e7": "azeite",
+    "e8": "ervas\n(orégano)",
+    "e9": "sal e\npimenta"
+   },
+   "tr": {
+    "t": "Öğle yemeği",
+    "s": "Patates kızartması ve taze salatayla dana köfte.",
+    "e1": "dana\nkıyma",
+    "e2": "patates",
+    "e3": "domates",
+    "e4": "marul",
+    "e5": "soğan",
+    "e6": "sarımsak",
+    "e7": "zeytin-\nyağı",
+    "e8": "otlar\n(kekik)",
+    "e9": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "images/source/7713348430684343591/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      354,
+      1147,
+      373,
+      116
+     ],
+     "ecrire": [
+      60,
+      1158,
+      960,
+      155
+     ],
+     "taille": 128
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      184,
+      1279,
+      726,
+      129
+     ],
+     "ecrire": [
+      97,
+      1290,
+      900,
+      137
+     ],
+     "taille": 55,
+     "pas": 1.2,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      71,
+      1674,
+      184,
+      57
+     ],
+     "ecrire": [
+      33,
+      1680,
+      260,
+      108
+     ],
+     "taille": 48,
+     "pas": 0.94,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      318,
+      1674,
+      205,
+      57
+     ],
+     "ecrire": [
+      290,
+      1680,
+      260,
+      108
+     ],
+     "taille": 48,
+     "pas": 0.94,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      590,
+      1669,
+      181,
+      102
+     ],
+     "ecrire": [
+      550,
+      1680,
+      260,
+      108
+     ],
+     "taille": 48,
+     "pas": 0.94,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      853,
+      1669,
+      164,
+      102
+     ],
+     "ecrire": [
+      810,
+      1680,
+      250,
+      108
+     ],
+     "taille": 48,
+     "pas": 0.94,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Snack",
+    "s": "Mixed nuts, pumpkin seeds,\nand dried berries.",
+    "e1": "almonds",
+    "e2": "hazelnuts",
+    "e3": "pumpkin\nseeds",
+    "e4": "dried\nberries"
+   },
+   "hu": {
+    "t": "Nasi",
+    "s": "Vegyes dió, tökmag és aszalt bogyós gyümölcs.",
+    "e1": "mandula",
+    "e2": "mogyoró",
+    "e3": "tökmag",
+    "e4": "aszalt\nbogyók"
+   },
+   "sr": {
+    "t": "Užina",
+    "s": "Mešani orašasti plodovi, semenke bundeve i sušene bobice.",
+    "e1": "bademi",
+    "e2": "lešnici",
+    "e3": "semenke\nbundeve",
+    "e4": "sušene\nbobice"
+   },
+   "it": {
+    "t": "Spuntino",
+    "s": "Frutta secca mista, semi di zucca e bacche essiccate.",
+    "e1": "mandorle",
+    "e2": "nocciole",
+    "e3": "semi di\nzucca",
+    "e4": "bacche\nessiccate"
+   },
+   "ro": {
+    "t": "Gustare",
+    "s": "Nuci amestecate, semințe de dovleac și fructe uscate.",
+    "e1": "migdale",
+    "e2": "alune de\npădure",
+    "e3": "semințe\nde dovleac",
+    "e4": "fructe\nuscate"
+   },
+   "pt-BR": {
+    "t": "Lanche",
+    "s": "Mix de castanhas, sementes de abóbora e frutas secas.",
+    "e1": "amêndoas",
+    "e2": "avelãs",
+    "e3": "sementes\nde abóbora",
+    "e4": "frutas\nsecas"
+   },
+   "tr": {
+    "t": "Ara öğün",
+    "s": "Karışık kuruyemiş, kabak çekirdeği ve kuru meyve.",
+    "e1": "badem",
+    "e2": "fındık",
+    "e3": "kabak\nçekirdeği",
+    "e4": "kuru\nmeyve"
+   }
+  },
+  {
+   "image": "images/source/7713348430684343591/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      351,
+      1007,
+      376,
+      108
+     ],
+     "ecrire": [
+      59,
+      1018,
+      960,
+      146
+     ],
+     "taille": 120
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      233,
+      1120,
+      620,
+      126
+     ],
+     "ecrire": [
+      93,
+      1131,
+      900,
+      135
+     ],
+     "taille": 58,
+     "pas": 1.05,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      88,
+      1454,
+      151,
+      90
+     ],
+     "ecrire": [
+      38,
+      1465,
+      250,
+      93
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      361,
+      1464,
+      126,
+      87
+     ],
+     "ecrire": [
+      299,
+      1465,
+      250,
+      93
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      600,
+      1454,
+      156,
+      51
+     ],
+     "ecrire": [
+      553,
+      1465,
+      250,
+      93
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      860,
+      1454,
+      129,
+      90
+     ],
+     "ecrire": [
+      799,
+      1465,
+      250,
+      93
+     ],
+     "taille": 40,
+     "pas": 0.98,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      70,
+      1745,
+      191,
+      91
+     ],
+     "ecrire": [
+      40,
+      1754,
+      250,
+      94
+     ],
+     "taille": 40,
+     "pas": 1.0,
+     "graisse": 700
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      359,
+      1743,
+      121,
+      60
+     ],
+     "ecrire": [
+      294,
+      1754,
+      250,
+      94
+     ],
+     "taille": 40,
+     "pas": 1.0,
+     "graisse": 700
+    },
+    {
+     "id": "e7",
+     "type": "etiquette",
+     "box": [
+      619,
+      1743,
+      106,
+      93
+     ],
+     "ecrire": [
+      547,
+      1754,
+      250,
+      94
+     ],
+     "taille": 40,
+     "pas": 1.0,
+     "graisse": 700
+    },
+    {
+     "id": "e8",
+     "type": "etiquette",
+     "box": [
+      851,
+      1743,
+      155,
+      101
+     ],
+     "ecrire": [
+      803,
+      1754,
+      250,
+      94
+     ],
+     "taille": 40,
+     "pas": 1.0,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Dinner",
+    "s": "Creamy chicken penne\nwith broccoli.",
+    "e1": "chicken\nbreast",
+    "e2": "penne\npasta",
+    "e3": "broccoli",
+    "e4": "heavy\ncream",
+    "e5": "Parmesan\ncheese",
+    "e6": "garlic",
+    "e7": "olive\noil",
+    "e8": "salt &\npepper"
+   },
+   "hu": {
+    "t": "Vacsora",
+    "s": "Krémes csirkés penne brokkolival.",
+    "e1": "csirke-\nmell",
+    "e2": "penne\ntészta",
+    "e3": "brokkoli",
+    "e4": "habtejszín",
+    "e5": "parmezán",
+    "e6": "fokhagyma",
+    "e7": "olíva-\nolaj",
+    "e8": "só és\nbors"
+   },
+   "sr": {
+    "t": "Večera",
+    "s": "Kremasta pileća pene pasta sa brokolijem.",
+    "e1": "pileći\nfile",
+    "e2": "pene\npasta",
+    "e3": "brokoli",
+    "e4": "slatka\npavlaka",
+    "e5": "parmezan",
+    "e6": "beli luk",
+    "e7": "maslinovo\nulje",
+    "e8": "so i\nbiber"
+   },
+   "it": {
+    "t": "Cena",
+    "s": "Penne cremose al pollo con broccoli.",
+    "e1": "petto di\npollo",
+    "e2": "penne",
+    "e3": "broccoli",
+    "e4": "panna\nda cucina",
+    "e5": "parmigiano",
+    "e6": "aglio",
+    "e7": "olio\nd’oliva",
+    "e8": "sale e\npepe"
+   },
+   "ro": {
+    "t": "Cină",
+    "s": "Penne cremoase cu pui și broccoli.",
+    "e1": "piept\nde pui",
+    "e2": "paste\npenne",
+    "e3": "broccoli",
+    "e4": "smântână\nlichidă",
+    "e5": "parmezan",
+    "e6": "usturoi",
+    "e7": "ulei de\nmăsline",
+    "e8": "sare și\npiper"
+   },
+   "pt-BR": {
+    "t": "Jantar",
+    "s": "Penne cremoso com frango e brócolis.",
+    "e1": "peito de\nfrango",
+    "e2": "macarrão\npenne",
+    "e3": "brócolis",
+    "e4": "creme de\nleite",
+    "e5": "queijo\nparmesão",
+    "e6": "alho",
+    "e7": "azeite",
+    "e8": "sal e\npimenta"
+   },
+   "tr": {
+    "t": "Akşam yemeği",
+    "s": "Brokolili kremalı tavuklu penne.",
+    "e1": "tavuk\ngöğsü",
+    "e2": "penne\nmakarna",
+    "e3": "brokoli",
+    "e4": "krema",
+    "e5": "parmesan\npeyniri",
+    "e6": "sarımsak",
+    "e7": "zeytin-\nyağı",
+    "e8": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

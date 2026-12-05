@@ -1,0 +1,57 @@
+{
+  "source_id": "sg-o791",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "7667f9ff-c47e-42b2-80f6-b0dac2272439",
+  "titre": "why is kate middleton so elegant? #katemiddleton #elegance #royal #smartgirl #classy",
+  "musique_titre": "salvatore",
+  "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+  "inspirations": [
+    "7667f9ff-c47e-42b2-80f6-b0dac2272439"
+  ],
+  "notes": "cta C. Déclinaison G1 de la ligne 31 de la boîte (parent 7667f9ff, langue source en) : accroche du parent mot pour mot ; raisons neuves face à sg-o638 et sg-o682 (elle reporte ses tenues, elle écoute, elle connaît les dossiers, elle garde son calme, elle choisit des couleurs simples). Sophia comme rituel ; la slide Sophia n'est pas sur une personne reconnaissable (cta C). Angle de placement appliqué. CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "5cadf944",
+      "texte_overlay": "why is kate middleton so elegant?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624119370209299728/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "651c193d",
+      "texte_overlay": "1. she rewears her outfits",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624119370209299728/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ee10c6ac",
+      "texte_overlay": "2. she listens",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624119370209299728/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "2363e66e",
+      "texte_overlay": "3. she knows her subjects",
+      "texte_sophia": "3. she knows her subjects: five minutes a day on\nan app like Sophia",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624119370209299728/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "d51a211b",
+      "texte_overlay": "4. she stays calm",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624119370209299728/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "558daa61",
+      "texte_overlay": "5. simple colours",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624119370209299728/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5a5ff552",
+      "texte_overlay": "save this",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624119370209299728/7.jpg"
+    }
+  ]
+}

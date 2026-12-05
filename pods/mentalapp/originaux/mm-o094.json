@@ -1,0 +1,863 @@
+{
+ "id": "mm-o094",
+ "titre": "Things that feel like rest but aren’t",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that feel like rest but aren’t, ranked #rest #mentalmaxxing #tierlist #burnout",
+  "pl": "rzeczy, które udają odpoczynek, w rankingu #odpoczynek #mentalmaxxing #tierlist #wypalenie",
+  "pt-BR": "coisas que parecem descanso mas não são, ranqueadas #descanso #mentalmaxxing #tierlist #burnout",
+  "fr": "ce qui ressemble à du repos mais n’en est pas, classé #repos #mentalmaxxing #tierlist #burnout",
+  "de": "dinge, die sich wie erholung anfühlen, es aber nicht sind, gerankt #erholung #mentalmaxxing #tierlist #burnout",
+  "es": "cosas que parecen descanso pero no lo son, ranking #descanso #mentalmaxxing #tierlist #burnout",
+  "hu": "dolgok, amik pihenésnek tűnnek, de nem azok, rangsorolva #pihenés #mentalmaxxing #tierlist #kiégés",
+  "it": "cose che sembrano riposo ma non lo sono, in classifica #riposo #mentalmaxxing #tierlist #burnout",
+  "ro": "lucruri care par odihnă, dar nu sunt, în clasament #odihnă #mentalmaxxing #tierlist #burnout",
+  "tr": "dinlenme gibi gelen ama olmayan şeyler, sıralandı #dinlenme #mentalmaxxing #tierlist #tükenmişlik",
+  "sr": "stvari koje deluju kao odmor, a nisu, rangirano #odmor #mentalmaxxing #tierlist #burnout"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7687663666392583432/2",
+   "boite": [
+    55,
+    590,
+    380,
+    430
+   ]
+  },
+  "haut": {
+   "en": "things that feel like",
+   "pl": "rzeczy, które",
+   "pt-BR": "coisas que parecem",
+   "fr": "ce qui ressemble",
+   "de": "fühlt sich an wie",
+   "es": "cosas que parecen",
+   "hu": "csak látszólag",
+   "it": "cose che sembrano",
+   "ro": "lucruri care par",
+   "tr": "tier list:",
+   "sr": "stvari koje deluju kao"
+  },
+  "gros": {
+   "en": "rest",
+   "pl": "udają",
+   "pt-BR": "descanso",
+   "fr": "à du repos",
+   "de": "erholung",
+   "es": "descanso",
+   "hu": "pihenés",
+   "it": "riposo",
+   "ro": "odihnă",
+   "tr": "dinlenme",
+   "sr": "odmor"
+  },
+  "bas": {
+   "en": "but aren’t",
+   "pl": "odpoczynek",
+   "pt-BR": "mas não são",
+   "fr": "mais n’en est pas",
+   "de": "ist es aber nicht",
+   "es": "pero no lo son",
+   "hu": "(valójában nem)",
+   "it": "ma non lo sono",
+   "ro": "dar nu sunt",
+   "tr": "sanılan şeyler",
+   "sr": "a nisu"
+  },
+  "edition": {
+   "en": "burnout edition",
+   "pl": "edycja wypalenie",
+   "pt-BR": "edição burnout",
+   "fr": "édition burnout",
+   "de": "burnout-edition",
+   "es": "edición burnout",
+   "hu": "kiégés kiadás",
+   "it": "edizione burnout",
+   "ro": "ediția burnout",
+   "tr": "burnout versiyonu",
+   "sr": "burnout izdanje"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7698939556371975431/1",
+     "boite": [
+      252,
+      402,
+      606,
+      726
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7686526569703017735/2",
+     "boite": [
+      30,
+      792,
+      362,
+      380
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7697820355800370448/1",
+     "boite": [
+      222,
+      402,
+      636,
+      756
+     ]
+    },
+    "mise": "collage"
+   },
+   "de": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7699644186470976786/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7697820355800370448/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7688926567183027474/1",
+     "boite": [
+      328,
+      300,
+      424,
+      490
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my rest",
+  "pl": "oceń mój odpoczynek",
+  "pt-BR": "avalia meu descanso",
+  "fr": "note mon repos",
+  "de": "bewerte meine erholung",
+  "es": "califica mi descanso",
+  "hu": "értékeld a pihenésem",
+  "it": "vota il mio riposo",
+  "ro": "notează-mi odihna",
+  "tr": "dinlenmemi puanla",
+  "sr": "oceni moj odmor"
+ },
+ "pied": {
+  "en": "how do you actually rest?",
+  "pl": "jak naprawdę odpoczywasz?",
+  "pt-BR": "como você descansa de verdade?",
+  "fr": "tu te reposes comment, vraiment ?",
+  "de": "wie erholst du dich wirklich?",
+  "es": "¿cómo descansas de verdad?",
+  "hu": "te hogy pihensz igazán?",
+  "it": "come ti riposi davvero?",
+  "ro": "tu cum te odihnești de fapt?",
+  "tr": "sen gerçekten nasıl dinleniyorsun?",
+  "sr": "kako se ti stvarno odmaraš?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "real rest",
+    "pl": "prawdziwy odpoczynek",
+    "pt-BR": "descanso real",
+    "fr": "vrai repos",
+    "de": "echte erholung",
+    "es": "descanso real",
+    "hu": "igazi pihenés",
+    "it": "riposo vero",
+    "ro": "odihnă reală",
+    "tr": "gerçek dinlenme",
+    "sr": "pravi odmor"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "pl": "długi spacer|na dworze",
+      "pt-BR": "caminhada longa|lá fora",
+      "fr": "une longue|marche dehors",
+      "de": "langer|spaziergang",
+      "es": "paseo largo|al aire libre",
+      "hu": "hosszú séta|a szabadban",
+      "it": "una lunga|passeggiata",
+      "ro": "o plimbare|lungă afară",
+      "tr": "dışarıda|uzun yürüyüş",
+      "sr": "duga šetnja|napolju"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "an early night",
+      "pl": "wcześnie spać",
+      "pt-BR": "dormir cedo",
+      "fr": "se coucher tôt",
+      "de": "früh|schlafen gehen",
+      "es": "acostarse|temprano",
+      "hu": "korai|lefekvés",
+      "it": "a letto|presto",
+      "ro": "culcat|devreme",
+      "tr": "erken yatmak",
+      "sr": "rano u krevet"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "time in nature",
+      "pl": "czas w naturze",
+      "pt-BR": "natureza",
+      "fr": "la nature",
+      "de": "zeit in|der natur",
+      "es": "tiempo en|la naturaleza",
+      "hu": "idő a|természetben",
+      "it": "tempo nella|natura",
+      "ro": "timp în|natură",
+      "tr": "doğada|vakit",
+      "sr": "vreme u prirodi"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "recharges",
+    "pl": "ładuje",
+    "pt-BR": "recarrega",
+    "fr": "recharge",
+    "de": "lädt dich auf",
+    "es": "te recarga",
+    "hu": "feltölt",
+    "it": "ricarica",
+    "ro": "te reîncarcă",
+    "tr": "şarj eder",
+    "sr": "puni baterije"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "pl": "drzemka|20 min",
+      "pt-BR": "cochilo de|20 min",
+      "fr": "sieste de|20 min",
+      "de": "20 min|powernap",
+      "es": "siesta de|20 min",
+      "hu": "20 perces|szundi",
+      "it": "pisolino|di 20 min",
+      "ro": "pui de somn|de 20 min",
+      "tr": "20 dakikalık|şekerleme",
+      "sr": "dremka od 20 min"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pl": "ziołowa herbata",
+      "pt-BR": "chá de ervas",
+      "fr": "tisane",
+      "de": "kräutertee",
+      "es": "infusión",
+      "hu": "gyógytea",
+      "it": "tisana",
+      "ro": "ceai|de plante",
+      "tr": "bitki çayı",
+      "sr": "biljni čaj"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "pl": "joga",
+      "pt-BR": "yoga",
+      "fr": "yoga",
+      "de": "yoga",
+      "es": "yoga",
+      "hu": "jóga",
+      "it": "yoga",
+      "ro": "yoga",
+      "tr": "yoga",
+      "sr": "joga"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "sitting|in silence",
+      "pl": "siedzieć|w ciszy",
+      "pt-BR": "ficar|em silêncio",
+      "fr": "rester|en silence",
+      "de": "in stille|sitzen",
+      "es": "estar|en silencio",
+      "hu": "csendben|ülni",
+      "it": "stare|in silenzio",
+      "ro": "stat|în liniște",
+      "tr": "sessizce|oturmak",
+      "sr": "sedeti|u tišini"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "okay",
+    "pl": "w porządku",
+    "pt-BR": "ok",
+    "fr": "correct",
+    "de": "okay",
+    "es": "está bien",
+    "hu": "oké",
+    "it": "ok",
+    "ro": "ok",
+    "tr": "idare eder",
+    "sr": "okej"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pl": "gotowanie",
+      "pt-BR": "cozinhar",
+      "fr": "cuisiner",
+      "de": "kochen",
+      "es": "cocinar",
+      "hu": "főzés",
+      "it": "cucinare",
+      "ro": "gătit",
+      "tr": "yemek yapmak",
+      "sr": "kuvanje"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "a good book",
+      "pl": "dobra książka",
+      "pt-BR": "um bom livro",
+      "fr": "un bon livre",
+      "de": "ein gutes|buch",
+      "es": "un buen|libro",
+      "hu": "egy jó könyv",
+      "it": "un buon|libro",
+      "ro": "o carte bună",
+      "tr": "iyi bir|kitap",
+      "sr": "dobra knjiga"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "warm shower",
+      "pl": "ciepły|prysznic",
+      "pt-BR": "banho quente",
+      "fr": "douche chaude",
+      "de": "warme dusche",
+      "es": "ducha|caliente",
+      "hu": "meleg zuhany",
+      "it": "doccia calda",
+      "ro": "duș cald",
+      "tr": "ılık duş",
+      "sr": "topao tuš"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "pl": "przytulanie|zwierzaka",
+      "pt-BR": "carinho|no pet",
+      "fr": "câlins|à l’animal",
+      "de": "haustier|kuscheln",
+      "es": "mimos a|tu mascota",
+      "hu": "kisállat|ölelgetés",
+      "it": "coccole|al gatto",
+      "ro": "mângâieri|cu animalul",
+      "tr": "evcil hayvan|sevmek",
+      "sr": "maženje ljubimca"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "half rest",
+    "pl": "pół odpoczynku",
+    "pt-BR": "meio descanso",
+    "fr": "demi-repos",
+    "de": "halbe erholung",
+    "es": "medio descanso",
+    "hu": "félig pihenés",
+    "it": "mezzo riposo",
+    "ro": "pe jumătate",
+    "tr": "yarım dinlenme",
+    "sr": "pola odmora"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "pl": "film",
+      "pt-BR": "um filme",
+      "fr": "un film",
+      "de": "ein film",
+      "es": "una peli",
+      "hu": "egy film",
+      "it": "un film",
+      "ro": "un film",
+      "tr": "bir film",
+      "sr": "film"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "pl": "muzyka",
+      "pt-BR": "música",
+      "fr": "musique",
+      "de": "musik",
+      "es": "música",
+      "hu": "zene",
+      "it": "musica",
+      "ro": "muzică",
+      "tr": "müzik",
+      "sr": "muzika"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café brunch",
+      "pl": "brunch w kawiarni",
+      "pt-BR": "brunch|no café",
+      "fr": "brunch au café",
+      "de": "brunch|im café",
+      "es": "brunch|en un café",
+      "hu": "kávézós|brunch",
+      "it": "brunch al bar",
+      "ro": "brunch|la cafenea",
+      "tr": "kafede|brunch",
+      "sr": "branč u kafiću"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "pl": "podcast",
+      "pt-BR": "um podcast",
+      "fr": "un podcast",
+      "de": "ein podcast",
+      "es": "un podcast",
+      "hu": "egy podcast",
+      "it": "un podcast",
+      "ro": "un podcast",
+      "tr": "bir podcast",
+      "sr": "podcast"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "fake rest",
+    "pl": "fałszywy odpoczynek",
+    "pt-BR": "descanso fake",
+    "fr": "faux repos",
+    "de": "fake-erholung",
+    "es": "descanso falso",
+    "hu": "álpihenés",
+    "it": "finto riposo",
+    "ro": "odihnă falsă",
+    "tr": "sahte dinlenme",
+    "sr": "lažni odmor"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|“to relax”",
+      "pl": "granie|„na relaks”",
+      "pt-BR": "games|“pra relaxar”",
+      "fr": "gaming « pour|se détendre »",
+      "de": "zocken|„zum chillen“",
+      "es": "gaming|“de relax”",
+      "hu": "gaming|„lazításként”",
+      "it": "gaming|“per relax”",
+      "ro": "gaming|„de relaxare”",
+      "tr": "gaming|“rahatlama”",
+      "sr": "gejming|“da se opustim”"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "pl": "youtube|w łóżku",
+      "pt-BR": "youtube|na cama",
+      "fr": "youtube|au lit",
+      "de": "youtube|im bett",
+      "es": "youtube|en la cama",
+      "hu": "youtube|az ágyban",
+      "it": "youtube|a letto",
+      "ro": "youtube|în pat",
+      "tr": "yatakta|youtube",
+      "sr": "youtube|u krevetu"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "comfort food",
+      "pl": "comfort food",
+      "pt-BR": "comida|afetiva",
+      "fr": "nourriture|réconfort",
+      "de": "frustessen",
+      "es": "comfort food",
+      "hu": "stresszevés",
+      "it": "comfort food",
+      "ro": "mâncare|de confort",
+      "tr": "duygusal|yeme",
+      "sr": "hrana za utehu"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "pl": "zakupy|online",
+      "pt-BR": "compras|online",
+      "fr": "shopping|en ligne",
+      "de": "online-|shopping",
+      "es": "compras|online",
+      "hu": "online|vásárlás",
+      "it": "shopping|online",
+      "ro": "cumpărături|online",
+      "tr": "online|alışveriş",
+      "sr": "onlajn|šoping"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "drains you",
+   "pl": "drenuje cię",
+   "pt-BR": "te esgota",
+   "fr": "te vide",
+   "de": "saugt dich aus",
+   "es": "te agota",
+   "hu": "lemerít",
+   "it": "ti svuota",
+   "ro": "te stoarce",
+   "tr": "seni tüketir",
+   "sr": "iscrpljuje te"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "fr": "scroller sans fin",
+     "de": "doomscrolling",
+     "es": "doomscrolling",
+     "hu": "végtelen|görgetés",
+     "it": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "sonsuz|kaydırma",
+     "sr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "pt-BR": "reels na cama",
+     "fr": "reels au lit",
+     "de": "reels im bett",
+     "es": "reels en|la cama",
+     "hu": "reels|az ágyban",
+     "it": "reel a letto",
+     "ro": "reels în pat",
+     "tr": "yatakta|reels",
+     "sr": "rilsovi u krevetu"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     272,
+     853,
+     90,
+     94
+    ],
+    "t": {
+     "en": "checking|the news",
+     "pl": "czytanie|newsów",
+     "pt-BR": "checar|notícias",
+     "fr": "checker|les infos",
+     "de": "nachrichten|checken",
+     "es": "mirar|las noticias",
+     "hu": "hírek|nézegetése",
+     "it": "controllare|le notizie",
+     "ro": "verificat|știrile",
+     "tr": "haberlere|bakmak",
+     "sr": "čitanje|vesti"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "pt-BR": "sua opção|(comenta)",
+     "fr": "ton choix|(commente)",
+     "de": "deine wahl|(kommentiere)",
+     "es": "tu opción|(comenta)",
+     "hu": "a te tipped|(kommentben)",
+     "it": "la tua scelta|(commenta)",
+     "ro": "varianta ta|(comentează)",
+     "tr": "senin seçimin|(yorumla)",
+     "sr": "tvoj izbor|(komentariši)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 22/11 : full test, accroche « things that X », thème faux repos. Langues en, pl, pt-BR, fr ; couverture propre à chaque langue. cta A bis (2e case du S+). Rattrapage du 30/11 : de, es, hu, it, ro, tr (textes traduits par un sous-agent, relus sur la planche)."
+}

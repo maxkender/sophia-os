@@ -1,0 +1,346 @@
+{
+ "id": "md-047",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings With Stories That Sound Made Up",
+  "el": "Πίνακες με ιστορίες που μοιάζουν επινοημένες",
+  "es-419": "Pinturas con historias que parecen inventadas",
+  "it": "Quadri con storie che sembrano inventate",
+  "fr": "Des tableaux aux histoires incroyables",
+  "hu": "Festmények hihetetlen történettel",
+  "sr": "Slike s pričama koje zvuče izmišljeno",
+  "hr": "Slike s pričama koje zvuče izmišljeno",
+  "lv": "Gleznas ar stāstiem, kas izklausās izdomāti",
+  "ro": "Tablouri cu povești care par inventate",
+  "pt-BR": "Pinturas com histórias que parecem inventadas",
+  "cs": "Obrazy s příběhy, které zní jako vymyšlené",
+  "de": "Gemälde mit irren Geschichten",
+  "tr": "Uydurma gibi görünen hikâyeleri olan tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #goya #cezanne #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #goya #cezanne #μουσείο",
+  "es-419": "#historiadelarte #pintura #goya #cezanne #museo",
+  "it": "#storiadellarte #pittura #goya #cezanne #museo",
+  "fr": "#histoiredelart #peinture #goya #cezanne #musée",
+  "hu": "#művészettörténet #festészet #goya #cezanne #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #goya #cezanne #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #goya #cezanne #muzej",
+  "lv": "#mākslasvēsture #glezniecība #goya #cezanne #muzejs",
+  "ro": "#istoriaartei #pictură #goya #cezanne #muzeu",
+  "pt-BR": "#históriadaarte #pintura #goya #cezanne #museu",
+  "cs": "#dějinyumění #malířství #goya #cezanne #muzeum",
+  "de": "#kunstgeschichte #malerei #goya #cezanne #museum",
+  "tr": "#sanattarihi #resim #goya #cezanne #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/valentin-luth.jpg": {
+   "musee": "The Met",
+   "id": "439933",
+   "titre": "Lute Player",
+   "artiste": "Valentin de Boulogne",
+   "date": "ca. 1625–26",
+   "url": "https://www.metmuseum.org/art/collection/search/439933"
+  },
+  "images/oeuvres/goya-martinez.jpg": {
+   "musee": "The Met",
+   "id": "436541",
+   "titre": "Sebastián Martínez y Pérez (1747–1800)",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1792",
+   "url": "https://www.metmuseum.org/art/collection/search/436541"
+  },
+  "images/oeuvres/cezanne-joueurs.jpg": {
+   "musee": "The Met",
+   "id": "435868",
+   "titre": "The Card Players",
+   "artiste": "Paul Cézanne",
+   "date": "1890–92",
+   "url": "https://www.metmuseum.org/art/collection/search/435868"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin6-05.jpg": "https://www.pinterest.com/pin/785807835030527741/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Valentin de Boulogne, Le Joueur de luth (vers 1625-26) : mort à Rome en août 1632, de fièvre après s'être plongé dans une fontaine au retour d'une beuverie (récit de Baglione, 1642). Goya, Sebastián Martínez y Pérez (1792) : négociant et collectionneur de Cadix ; Goya tombe gravement malade chez lui fin 1792-début 1793 et reste sourd. Cézanne, Les Joueurs de cartes (1890-92) : cinq versions, ouvriers du Jas de Bouffan ; une version vendue au Qatar en 2011 (environ 250 millions de dollars, chiffre rapporté par la presse). Slide Artura : version `cta B` (l'homme à la pipe), son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin6-05.jpg",
+   "en": {
+    "titre": "Paintings With Stories That Sound Made Up"
+   },
+   "el": {
+    "titre": "Πίνακες με ιστορίες που μοιάζουν επινοημένες"
+   },
+   "es-419": {
+    "titre": "Pinturas con historias que parecen inventadas"
+   },
+   "it": {
+    "titre": "Quadri con storie che sembrano inventate"
+   },
+   "fr": {
+    "titre": "Des tableaux aux histoires incroyables"
+   },
+   "hu": {
+    "titre": "Festmények hihetetlen történettel"
+   },
+   "sr": {
+    "titre": "Slike s pričama koje zvuče izmišljeno"
+   },
+   "hr": {
+    "titre": "Slike s pričama koje zvuče izmišljeno"
+   },
+   "lv": {
+    "titre": "Gleznas ar stāstiem, kas izklausās izdomāti"
+   },
+   "ro": {
+    "titre": "Tablouri cu povești care par inventate"
+   },
+   "pt-BR": {
+    "titre": "Pinturas com histórias que parecem inventadas"
+   },
+   "cs": {
+    "titre": "Obrazy s příběhy, které zní jako vymyšlené"
+   },
+   "de": {
+    "titre": "Gemälde mit irren Geschichten"
+   },
+   "tr": {
+    "titre": "Uydurma gibi görünen hikâyeleri olan tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/valentin-luth.jpg",
+   "en": {
+    "titre": "Lute Player",
+    "texte": "was painted in Rome around 1625 by Valentin de Boulogne. In 1632, after a night of drinking, he jumped into a cold fountain to cool off. He caught a fever and died days later.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "el": {
+    "titre": "Ο Λαουτιέρης",
+    "texte": "ζωγραφίστηκε στη Ρώμη γύρω στο 1625 από τον Βαλεντέν ντε Μπουλόν. Το 1632, μετά από μια νύχτα με ποτό, πήδηξε σε μια κρύα κρήνη για να δροσιστεί. Έπαθε πυρετό και πέθανε λίγες μέρες αργότερα.",
+    "artiste": "Βαλεντέν ντε Μπουλόν"
+   },
+   "es-419": {
+    "titre": "El tocador de laúd",
+    "texte": "fue pintado en Roma hacia 1625 por Valentin de Boulogne. En 1632, tras una noche de copas, se lanzó a una fuente helada para refrescarse. Le dio fiebre y murió días después.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "it": {
+    "titre": "Suonatore di liuto",
+    "texte": "fu dipinto a Roma verso il 1625 da Valentin de Boulogne. Nel 1632, dopo una notte di bevute, si tuffò in una fontana gelida per rinfrescarsi. Prese la febbre e morì pochi giorni dopo.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "fr": {
+    "titre": "Le Joueur de luth",
+    "texte": "a été peint à Rome vers 1625 par Valentin de Boulogne. En 1632, après une nuit de beuverie, il a sauté dans une fontaine glacée pour se rafraîchir. Il a pris froid et il est mort quelques jours plus tard.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "hu": {
+    "titre": "Lantos",
+    "texte": "Valentin de Boulogne festette Rómában 1625 körül. 1632-ben egy átmulatott éjszaka után egy hideg szökőkútba ugrott, hogy lehűtse magát. Belázasodott, és néhány nappal később meghalt.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "sr": {
+    "titre": "Svirač lauta",
+    "texte": "naslikao je Valentin de Bulonj u Rimu oko 1625. Godine 1632, posle noći pijančenja, skočio je u hladnu fontanu da se rashladi. Dobio je groznicu i umro nekoliko dana kasnije.",
+    "artiste": "Valentin de Bulonj"
+   },
+   "hr": {
+    "titre": "Svirač lutnje",
+    "texte": "naslikao je Valentin de Boulogne u Rimu oko 1625. Godine 1632., nakon noći opijanja, skočio je u hladnu fontanu da se rashladi. Dobio je groznicu i umro nekoliko dana poslije.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "lv": {
+    "titre": "Lutas spēlētājs",
+    "texte": "gleznojis Valantēns de Buloņs Romā ap 1625. gadu. 1632. gadā pēc dzīrēm pavadītas nakts viņš ielēca aukstā strūklakā, lai atvēsinātos. Viņš saķēra drudzi un pēc dažām dienām nomira.",
+    "artiste": "Valantēns de Buloņs"
+   },
+   "ro": {
+    "titre": "Cântărețul la lăută",
+    "texte": "a fost pictat la Roma pe la 1625 de Valentin de Boulogne. În 1632, după o noapte de chef, a sărit într-o fântână rece ca să se răcorească. A făcut febră și a murit câteva zile mai târziu.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "pt-BR": {
+    "titre": "O tocador de alaúde",
+    "texte": "foi pintado em Roma por volta de 1625 por Valentin de Boulogne. Em 1632, depois de uma noite de bebedeira, ele pulou numa fonte gelada para se refrescar. Pegou uma febre e morreu dias depois.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "cs": {
+    "titre": "Hráč na loutnu",
+    "texte": "namaloval Valentin de Boulogne v Římě kolem roku 1625. Roku 1632 po probděné noci s pitím skočil do studené fontány, aby se zchladil. Dostal horečku a o několik dní později zemřel.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "de": {
+    "titre": "Der Lautenspieler",
+    "texte": "wurde um 1625 in Rom von Valentin de Boulogne gemalt. 1632 sprang er nach einer durchzechten Nacht in einen kalten Brunnen, um sich abzukühlen. Er bekam Fieber und starb wenige Tage später.",
+    "artiste": "Valentin de Boulogne"
+   },
+   "tr": {
+    "titre": "Ud Çalan Adam",
+    "texte": "1625 civarında Roma'da Valentin de Boulogne tarafından yapıldı. 1632'de içkili bir gecenin ardından serinlemek için buz gibi bir çeşmeye atladı. Ateşlendi ve birkaç gün sonra öldü.",
+    "artiste": "Valentin de Boulogne"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/goya-martinez.jpg",
+   "en": {
+    "titre": "Sebastián Martínez",
+    "texte": "was a rich merchant from Cádiz with a huge art collection. Goya was staying at his house in 1793 when he fell gravely ill. He survived, but he never heard again.",
+    "artiste": "Francisco de Goya"
+   },
+   "el": {
+    "titre": "Σεμπαστιάν Μαρτίνεθ",
+    "texte": "ήταν πλούσιος έμπορος από το Κάδιθ με τεράστια συλλογή έργων τέχνης. Ο Γκόγια έμενε στο σπίτι του το 1793 όταν αρρώστησε βαριά. Επέζησε, αλλά δεν ξανάκουσε ποτέ.",
+    "artiste": "Φρανσίσκο ντε Γκόγια"
+   },
+   "es-419": {
+    "titre": "Sebastián Martínez",
+    "texte": "era un rico comerciante de Cádiz con una enorme colección de arte. Goya se alojaba en su casa en 1793 cuando cayó gravemente enfermo. Sobrevivió, pero nunca volvió a oír.",
+    "artiste": "Francisco de Goya"
+   },
+   "it": {
+    "titre": "Sebastián Martínez",
+    "texte": "era un ricco mercante di Cadice con un'enorme collezione d'arte. Goya era ospite a casa sua nel 1793 quando si ammalò gravemente. Sopravvisse, ma non sentì mai più.",
+    "artiste": "Francisco Goya"
+   },
+   "fr": {
+    "titre": "Sebastián Martínez",
+    "texte": "était un riche négociant de Cadix, à la tête d'une immense collection d'art. Goya logeait chez lui en 1793 quand il est tombé gravement malade. Il a survécu, mais il n'a plus jamais entendu.",
+    "artiste": "Francisco de Goya"
+   },
+   "hu": {
+    "titre": "Sebastián Martínez",
+    "texte": "gazdag cádizi kereskedő volt, hatalmas műgyűjteménnyel. Goya 1793-ban nála lakott, amikor súlyosan megbetegedett. Túlélte, de soha többé nem hallott.",
+    "artiste": "Francisco de Goya"
+   },
+   "sr": {
+    "titre": "Sebastijan Martines",
+    "texte": "bio je bogat trgovac iz Kadiksa s ogromnom zbirkom umetnina. Goja je 1793. boravio u njegovoj kući kad se teško razboleo. Preživeo je, ali više nikada nije čuo.",
+    "artiste": "Francisko de Goja"
+   },
+   "hr": {
+    "titre": "Sebastián Martínez",
+    "texte": "bio je bogat trgovac iz Cádiza s golemom zbirkom umjetnina. Goya je 1793. boravio u njegovoj kući kad se teško razbolio. Preživio je, ali više nikada nije čuo.",
+    "artiste": "Francisco de Goya"
+   },
+   "lv": {
+    "titre": "Sebastjans Martiness",
+    "texte": "bija bagāts tirgotājs no Kadisas ar milzīgu mākslas kolekciju. Goija 1793. gadā dzīvoja viņa mājā, kad smagi saslima. Viņš izdzīvoja, bet vairs nekad nedzirdēja.",
+    "artiste": "Fransisko de Goija"
+   },
+   "ro": {
+    "titre": "Sebastián Martínez",
+    "texte": "era un negustor bogat din Cádiz, cu o colecție uriașă de artă. Goya stătea în casa lui în 1793, când s-a îmbolnăvit grav. A supraviețuit, dar n-a mai auzit niciodată.",
+    "artiste": "Francisco de Goya"
+   },
+   "pt-BR": {
+    "titre": "Sebastián Martínez",
+    "texte": "era um rico comerciante de Cádiz com uma enorme coleção de arte. Goya estava hospedado na casa dele em 1793 quando ficou gravemente doente. Sobreviveu, mas nunca mais voltou a ouvir.",
+    "artiste": "Francisco de Goya"
+   },
+   "cs": {
+    "titre": "Sebastián Martínez",
+    "texte": "byl bohatý obchodník z Cádizu s obrovskou sbírkou umění. Goya u něj v roce 1793 pobýval, když vážně onemocněl. Přežil, ale už nikdy neslyšel.",
+    "artiste": "Francisco de Goya"
+   },
+   "de": {
+    "titre": "Sebastián Martínez",
+    "texte": "war ein reicher Kaufmann aus Cádiz mit einer riesigen Kunstsammlung. Goya wohnte 1793 bei ihm, als er schwer erkrankte. Er überlebte, aber er hörte nie wieder etwas.",
+    "artiste": "Francisco de Goya"
+   },
+   "tr": {
+    "titre": "Sebastián Martínez",
+    "texte": "büyük bir sanat koleksiyonu olan zengin bir Cádizli tüccardı. Goya 1793'te onun evinde kalırken ağır hastalandı. Hayatta kaldı ama bir daha hiç duyamadı.",
+    "artiste": "Francisco de Goya"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/cezanne-joueurs.jpg",
+   "en": {
+    "titre": "The Card Players",
+    "texte": "is one of five versions Cézanne painted of local farmhands playing cards. In 2011, another version sold for about 250 million dollars. I only noticed the man with the pipe watching the game because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Paul Cézanne"
+   },
+   "el": {
+    "titre": "Οι χαρτοπαίκτες",
+    "texte": "είναι μία από τις πέντε εκδοχές που ζωγράφισε ο Σεζάν με εργάτες της περιοχής να παίζουν χαρτιά. Το 2011 μια άλλη εκδοχή πουλήθηκε για περίπου 250 εκατομμύρια δολάρια. Πρόσεξα τον άντρα με την πίπα που παρακολουθεί το παιχνίδι μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Πολ Σεζάν"
+   },
+   "es-419": {
+    "titre": "Los jugadores de cartas",
+    "texte": "es una de las cinco versiones que Cézanne pintó de campesinos del lugar jugando a las cartas. En 2011, otra versión se vendió por unos 250 millones de dólares. Solo noté al hombre de la pipa que mira la partida gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Paul Cézanne"
+   },
+   "it": {
+    "titre": "I giocatori di carte",
+    "texte": "è una delle cinque versioni in cui Cézanne dipinse contadini del posto che giocano a carte. Nel 2011 un'altra versione è stata venduta per circa 250 milioni di dollari. Ho notato l'uomo con la pipa che guarda la partita solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Paul Cézanne"
+   },
+   "fr": {
+    "titre": "Les Joueurs de cartes",
+    "texte": "est l'une des cinq versions où Cézanne a peint des ouvriers agricoles du coin en train de jouer aux cartes. En 2011, une autre version s'est vendue environ 250 millions de dollars. Je n'ai remarqué l'homme à la pipe qui regarde la partie que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Paul Cézanne"
+   },
+   "hu": {
+    "titre": "A kártyázók",
+    "texte": "egyike annak az öt változatnak, amelyen Cézanne helybéli parasztokat festett kártyázás közben. 2011-ben egy másik változat nagyjából 250 millió dollárért kelt el. A játékot figyelő pipás férfit csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Paul Cézanne"
+   },
+   "sr": {
+    "titre": "Kartaši",
+    "texte": "jedna je od pet verzija na kojima je Sezan naslikao seljake iz kraja kako igraju karte. Godine 2011. jedna druga verzija prodata je za oko 250 miliona dolara. Čoveka s lulom koji posmatra partiju primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Pol Sezan"
+   },
+   "hr": {
+    "titre": "Kartaši",
+    "texte": "jedna je od pet verzija na kojima je Cézanne naslikao seljake iz kraja kako kartaju. Godine 2011. jedna druga verzija prodana je za oko 250 milijuna dolara. Čovjeka s lulom koji promatra partiju primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Paul Cézanne"
+   },
+   "lv": {
+    "titre": "Kāršu spēlētāji",
+    "texte": "ir viena no piecām versijām, kurās Sezāns gleznoja vietējos laukstrādniekus kāršu spēlē. 2011. gadā cita versija tika pārdota par aptuveni 250 miljoniem dolāru. Vīru ar pīpi, kurš vēro spēli, pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Pols Sezāns"
+   },
+   "ro": {
+    "titre": "Jucătorii de cărți",
+    "texte": "este una dintre cele cinci versiuni în care Cézanne a pictat țărani din zonă jucând cărți. În 2011, o altă versiune s-a vândut cu aproximativ 250 de milioane de dolari. Am observat bărbatul cu pipă care privește jocul doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Paul Cézanne"
+   },
+   "pt-BR": {
+    "titre": "Os jogadores de cartas",
+    "texte": "é uma das cinco versões em que Cézanne pintou trabalhadores rurais da região jogando cartas. Em 2011, outra versão foi vendida por cerca de 250 milhões de dólares. Só notei o homem de cachimbo assistindo ao jogo graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Paul Cézanne"
+   },
+   "cs": {
+    "titre": "Hráči karet",
+    "texte": "jsou jednou z pěti verzí, na nichž Cézanne namaloval místní čeledíny při kartách. V roce 2011 se jiná verze prodala zhruba za 250 milionů dolarů. Muže s dýmkou, který hru sleduje, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Paul Cézanne"
+   },
+   "de": {
+    "titre": "Die Kartenspieler",
+    "texte": "ist eine von fünf Fassungen, in denen Cézanne Landarbeiter aus der Gegend beim Kartenspiel malte. 2011 wurde eine andere Fassung für rund 250 Millionen Dollar verkauft. Den Mann mit der Pfeife, der dem Spiel zusieht, habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Paul Cézanne"
+   },
+   "tr": {
+    "titre": "İskambil Oynayanlar",
+    "texte": "Cézanne'ın kart oynayan yerel tarım işçilerini resmettiği beş versiyondan biri. 2011'de başka bir versiyon yaklaşık 250 milyon dolara satıldı. Oyunu izleyen pipolu adamı ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Paul Cézanne"
+   }
+  }
+ ]
+}

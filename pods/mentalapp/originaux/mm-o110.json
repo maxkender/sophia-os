@@ -1,0 +1,864 @@
+{
+ "id": "mm-o110",
+ "titre": "Where your dopamine really comes from (final)",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e1ff4c98-7232-4930-9fd7-5336bb482031",
+ "legendes": {
+  "en": "where your dopamine really comes from, ranked. final part #dopamine #mentalmaxxing #tierlist #selfimprovement",
+  "pt-BR": "de onde vem sua dopamina, ranqueado. parte final #dopamina #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "es": "de dónde sale tu dopamina, en ranking. parte final #dopamina #mentalmaxxing #tierlist #superacionpersonal",
+  "fr": "d’où vient vraiment ta dopamine, classé. dernière partie #dopamine #mentalmaxxing #tierlist #developpementpersonnel",
+  "hu": "honnan jön igazán a dopaminod, rangsorolva. utolsó rész #dopamin #mentalmaxxing #tierlist #önfejlesztés",
+  "de": "woher dein dopamin wirklich kommt, gerankt. letzter teil #dopamin #mentalmaxxing #tierlist #selbstverbesserung",
+  "it": "da dove arriva davvero la tua dopamina, in classifica. ultima parte #dopamina #mentalmaxxing #tierlist #crescitapersonale",
+  "pl": "skąd naprawdę bierze się twoja dopamina, ranking. ostatnia część #dopamina #mentalmaxxing #tierlist #samorozwój",
+  "ro": "de unde vine de fapt dopamina ta, în clasament. ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "tr": "dopaminin aslında nereden geliyor, sıralı. son bölüm #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
+  "sr": "odakle ti zaista dolazi dopamin, rangirano. poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7688926567183027474/1",
+   "boite": [
+    328,
+    300,
+    424,
+    490
+   ]
+  },
+  "haut": {
+   "en": "where your",
+   "pt-BR": "de onde vem",
+   "es": "de dónde sale",
+   "fr": "d’où vient",
+   "hu": "honnan jön",
+   "de": "woher dein",
+   "it": "da dove arriva",
+   "pl": "skąd bierze się",
+   "ro": "de unde vine",
+   "tr": "senin",
+   "sr": "odakle ti"
+  },
+  "gros": {
+   "en": "dopamine",
+   "pt-BR": "sua dopamina",
+   "es": "tu dopamina",
+   "fr": "ta dopamine",
+   "hu": "a dopaminod",
+   "de": "dopamin",
+   "it": "la dopamina",
+   "pl": "dopamina",
+   "ro": "dopamina",
+   "tr": "dopaminin",
+   "sr": "dopamin"
+  },
+  "bas": {
+   "en": "comes from (final)",
+   "pt-BR": "(final)",
+   "es": "(final)",
+   "fr": "(final)",
+   "hu": "(utolsó rész)",
+   "de": "kommt (finale)",
+   "it": "(finale)",
+   "pl": "(finał)",
+   "ro": "ta (finalul)",
+   "tr": "kaynağı (final)",
+   "sr": "dolazi (finale)"
+  },
+  "edition": {
+   "en": "final part",
+   "pt-BR": "parte final",
+   "es": "parte final",
+   "fr": "dernière partie",
+   "hu": "utolsó rész",
+   "de": "letzter teil",
+   "it": "ultima parte",
+   "pl": "ostatnia część",
+   "ro": "ultima parte",
+   "tr": "son bölüm",
+   "sr": "poslednji deo"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7695071104116870407/1",
+     "boite": [
+      260,
+      320,
+      560,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7692474077684059400/1",
+     "boite": [
+      290,
+      430,
+      520,
+      500
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7690401294120389889/2",
+     "boite": [
+      216,
+      6,
+      648,
+      498
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7699644186470976786/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "the final ranking",
+  "pt-BR": "o ranking final",
+  "es": "el ranking final",
+  "fr": "le classement final",
+  "hu": "a végső rangsor",
+  "de": "das finale ranking",
+  "it": "la classifica finale",
+  "pl": "ostateczny ranking",
+  "ro": "clasamentul final",
+  "tr": "final sıralaması",
+  "sr": "konačni poredak"
+ },
+ "pied": {
+  "en": "what did all 3 parts miss?",
+  "pt-BR": "o que faltou nas 3 partes?",
+  "es": "¿qué faltó en las 3 partes?",
+  "fr": "qu’est-ce qui manquait aux 3 parties ?",
+  "hu": "mi hiányzott mind a 3 részből?",
+  "de": "was haben alle 3 teile vergessen?",
+  "it": "cosa è mancato in tutte e 3 le parti?",
+  "pl": "czego zabrakło we wszystkich 3 częściach?",
+  "ro": "ce le-a scăpat tuturor celor 3 părți?",
+  "tr": "3 bölümün hepsinde ne eksikti?",
+  "sr": "šta su sva 3 dela propustila?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "real, earned",
+    "pt-BR": "real, merecida",
+    "es": "real, ganada",
+    "fr": "vrai, mérité",
+    "hu": "valódi, kiérdemelt",
+    "de": "echt, verdient",
+    "it": "vera, meritata",
+    "pl": "realne, zasłużone",
+    "ro": "reală, meritată",
+    "tr": "gerçek, emekle",
+    "sr": "pravo, zarađeno"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "mastering|a skill",
+      "pt-BR": "dominar uma|habilidade",
+      "es": "dominar|una habilidad",
+      "fr": "maîtriser|un truc",
+      "hu": "profi lenni|valamiben",
+      "de": "einen skill|meistern",
+      "it": "padroneggiare|una skill",
+      "pl": "opanować|umiejętność",
+      "ro": "să stăpânești|un skill",
+      "tr": "bir beceride|ustalaşmak",
+      "sr": "savladana|veština"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      662,
+      239,
+      102,
+      99
+     ],
+     "t": {
+      "en": "a new PR",
+      "pt-BR": "um novo|recorde",
+      "es": "un nuevo|récord",
+      "fr": "un nouveau|record",
+      "hu": "új egyéni|csúcs",
+      "de": "neuer PR",
+      "it": "un nuovo|record",
+      "pl": "nowy rekord",
+      "ro": "un nou|record",
+      "tr": "yeni rekor",
+      "sr": "novi PR"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "a day|in nature",
+      "pt-BR": "um dia na|natureza",
+      "es": "un día en|la naturaleza",
+      "fr": "une journée|dans la nature",
+      "hu": "egy nap|a szabadban",
+      "de": "ein tag|in der natur",
+      "it": "una giornata|nella natura",
+      "pl": "dzień|w naturze",
+      "ro": "o zi|în natură",
+      "tr": "doğada|bir gün",
+      "sr": "dan|u prirodi"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pt-BR": "forte",
+    "es": "fuerte",
+    "fr": "fort",
+    "hu": "erős",
+    "de": "stark",
+    "it": "forte",
+    "pl": "mocne",
+    "ro": "puternică",
+    "tr": "güçlü",
+    "sr": "jako"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      878,
+      905,
+      135,
+      95
+     ],
+     "t": {
+      "en": "deep sleep",
+      "pt-BR": "sono|profundo",
+      "es": "sueño|profundo",
+      "fr": "sommeil|profond",
+      "hu": "mély alvás",
+      "de": "tiefschlaf",
+      "it": "sonno|profondo",
+      "pl": "głęboki sen",
+      "ro": "somn profund",
+      "tr": "derin uyku",
+      "sr": "dubok san"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "walking",
+      "pt-BR": "caminhar",
+      "es": "caminar",
+      "fr": "marcher",
+      "hu": "séta",
+      "de": "spazieren",
+      "it": "camminare",
+      "pl": "spacery",
+      "ro": "plimbări",
+      "tr": "yürüyüş",
+      "sr": "šetnja"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pt-BR": "meditação",
+      "es": "meditación",
+      "fr": "méditation",
+      "hu": "meditáció",
+      "de": "meditation",
+      "it": "meditazione",
+      "pl": "medytacja",
+      "ro": "meditație",
+      "tr": "meditasyon",
+      "sr": "meditacija"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "pt-BR": "banho gelado",
+      "es": "ducha fría",
+      "fr": "douche froide",
+      "hu": "hideg zuhany",
+      "de": "kalte dusche",
+      "it": "doccia fredda",
+      "pl": "zimny|prysznic",
+      "ro": "duș rece",
+      "tr": "soğuk duş",
+      "sr": "hladan tuš"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "pt-BR": "sólido",
+    "es": "sólido",
+    "fr": "solide",
+    "hu": "stabil",
+    "de": "solide",
+    "it": "solida",
+    "pl": "solidne",
+    "ro": "solidă",
+    "tr": "sağlam",
+    "sr": "solidno"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      5,
+      185,
+      195
+     ],
+     "t": {
+      "en": "good food",
+      "pt-BR": "comida boa",
+      "es": "buena comida",
+      "fr": "bonne bouffe",
+      "hu": "jó kaja",
+      "de": "gutes essen",
+      "it": "buon cibo",
+      "pl": "dobre|jedzenie",
+      "ro": "mâncare bună",
+      "tr": "iyi yemek",
+      "sr": "dobra hrana"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "vinyl",
+      "pt-BR": "vinil",
+      "es": "vinilos",
+      "fr": "vinyle",
+      "hu": "bakelit",
+      "de": "vinyl",
+      "it": "vinili",
+      "pl": "winyle",
+      "ro": "viniluri",
+      "tr": "plak",
+      "sr": "vinil"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pt-BR": "cozinhar",
+      "es": "cocinar",
+      "fr": "cuisiner",
+      "hu": "főzés",
+      "de": "kochen",
+      "it": "cucinare",
+      "pl": "gotowanie",
+      "ro": "gătit",
+      "tr": "yemek yapmak",
+      "sr": "kuvanje"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet time",
+      "pt-BR": "tempo com|o pet",
+      "es": "tiempo con|tu mascota",
+      "fr": "temps avec|l’animal",
+      "hu": "idő|a kedvenceddel",
+      "de": "zeit mit|dem haustier",
+      "it": "tempo con|l’animale",
+      "pl": "czas|ze zwierzakiem",
+      "ro": "timp cu|animalul",
+      "tr": "evcil hayvanla|vakit",
+      "sr": "vreme s ljubimcem"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "neutral",
+    "pt-BR": "neutro",
+    "es": "neutral",
+    "fr": "neutre",
+    "hu": "semleges",
+    "de": "neutral",
+    "it": "neutra",
+    "pl": "neutralne",
+    "ro": "neutră",
+    "tr": "nötr",
+    "sr": "neutralno"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "movies",
+      "pt-BR": "filmes",
+      "es": "pelis",
+      "fr": "films",
+      "hu": "filmek",
+      "de": "filme",
+      "it": "film",
+      "pl": "filmy",
+      "ro": "filme",
+      "tr": "filmler",
+      "sr": "filmovi"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "pt-BR": "café",
+      "es": "café",
+      "fr": "café",
+      "hu": "kávé",
+      "de": "kaffee",
+      "it": "caffè",
+      "pl": "kawa",
+      "ro": "cafea",
+      "tr": "kahve",
+      "sr": "kafa"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "shopping",
+      "pt-BR": "compras",
+      "es": "compras",
+      "fr": "shopping",
+      "hu": "vásárlás",
+      "de": "shopping",
+      "it": "shopping",
+      "pl": "zakupy",
+      "ro": "shopping",
+      "tr": "alışveriş",
+      "sr": "šoping"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "espresso",
+      "pt-BR": "espresso",
+      "es": "espresso",
+      "fr": "espresso",
+      "hu": "eszpresszó",
+      "de": "espresso",
+      "it": "espresso",
+      "pl": "espresso",
+      "ro": "espresso",
+      "tr": "espresso",
+      "sr": "espreso"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "cheap",
+    "pt-BR": "barata",
+    "es": "barata",
+    "fr": "toc",
+    "hu": "olcsó",
+    "de": "billig",
+    "it": "scadente",
+    "pl": "tanie",
+    "ro": "ieftină",
+    "tr": "ucuz",
+    "sr": "jeftino"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube",
+      "pt-BR": "youtube",
+      "es": "youtube",
+      "fr": "youtube",
+      "hu": "youtube",
+      "de": "youtube",
+      "it": "youtube",
+      "pl": "youtube",
+      "ro": "youtube",
+      "tr": "youtube",
+      "sr": "youtube"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "likes",
+      "pt-BR": "likes",
+      "es": "likes",
+      "fr": "les likes",
+      "hu": "lájkok",
+      "de": "likes",
+      "it": "i like",
+      "pl": "lajki",
+      "ro": "like-uri",
+      "tr": "beğeniler",
+      "sr": "lajkovi"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "junk food",
+      "pt-BR": "junk food",
+      "es": "comida basura",
+      "fr": "malbouffe",
+      "hu": "gyorskaja",
+      "de": "junkfood",
+      "it": "cibo|spazzatura",
+      "pl": "śmieciowe|jedzenie",
+      "ro": "mâncare|nesănătoasă",
+      "tr": "abur cubur",
+      "sr": "brza hrana"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming",
+      "pt-BR": "gaming",
+      "es": "gaming",
+      "fr": "gaming",
+      "hu": "gaming",
+      "de": "gaming",
+      "it": "gaming",
+      "pl": "granie",
+      "ro": "gaming",
+      "tr": "oyun",
+      "sr": "gejming"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "useless",
+   "pt-BR": "inútil",
+   "es": "inútil",
+   "fr": "inutile",
+   "hu": "haszontalan",
+   "de": "nutzlos",
+   "it": "inutile",
+   "pl": "bezużyteczne",
+   "ro": "inutilă",
+   "tr": "işe yaramaz",
+   "sr": "beskorisno"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pt-BR": "reels sem fim",
+     "es": "reels sin fin",
+     "fr": "reels sans fin",
+     "hu": "végtelen reels",
+     "de": "endlose reels",
+     "it": "reel infiniti",
+     "pl": "reelsy|bez końca",
+     "ro": "reels la|nesfârșit",
+     "tr": "sonsuz reels",
+     "sr": "beskrajni rilsi"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pt-BR": "apps de|aposta",
+     "es": "apps de|apuestas",
+     "fr": "applis de paris",
+     "hu": "fogadós|appok",
+     "de": "wett-apps",
+     "it": "app di|scommesse",
+     "pl": "aplikacje|bukmacherskie",
+     "ro": "aplicații|de pariuri",
+     "tr": "bahis|uygulamaları",
+     "sr": "aplikacije za klađenje"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "pt-BR": "scroll|às 3h",
+     "es": "scroll|a las 3am",
+     "fr": "scroller à 3h",
+     "hu": "hajnali 3-as|görgetés",
+     "de": "scrollen|um 3 uhr",
+     "it": "scrollare|alle 3",
+     "pl": "scrollowanie|o 3 w nocy",
+     "ro": "scroll|la 3 noaptea",
+     "tr": "gece 3’te|scroll",
+     "sr": "skrolovanje u 3h"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "es": "tu opción|(comenta)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te opciód|(kommentelj)",
+     "de": "deine wahl|(kommentier)",
+     "it": "la tua scelta|(commenta)",
+     "pl": "twój wybór|(skomentuj)",
+     "ro": "alegerea ta|(comentează)",
+     "tr": "senin seçimin|(yorum yap)",
+     "sr": "tvoj izbor|(komentar)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 28/11 : déclinaison G2 #5 de la boîte (parent mm-o067-s, 20,5 k vues en pt-BR, 10,6 k en en), accroche reformulée « Where your dopamine really comes from (final) ». Cases du parent remélangées, Sophia en 2e case du S+. Langues en, pt-BR, es, fr, hu ; couverture propre à chaque langue. Rattrapage du 29/11 : de, it, pl, ro, tr (textes traduits par un sous-agent, relus sur la planche)."
+}

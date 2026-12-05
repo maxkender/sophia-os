@@ -1,0 +1,50 @@
+{
+ "source_id": "wa-o419",
+ "type_bleo": "full_test",
+ "titre": "habits of people who read a lot #reading #books #habits #booktok #selfimprovement",
+ "musique_titre": "win again - slowed",
+ "musique_url": "https://www.tiktok.com/music/win-again-slowed-7601410032115681297",
+ "inspirations": [
+  "f1ca8c39-c23a-4176-bf4b-0b30ccd958fd"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mentoridaily, f1ca8c39). full test BLEO : accroche jamais faite (format « habits of people who X a lot »). cta B. Slide Sophia en position 5.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "a04801c8-3677-419f-a5ee-7875310c7402",
+   "texte_overlay": "habits of people\nwho read a lot",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656932724082576662/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "851a7b08-82e8-4cb8-8437-d79e63ab1fe4",
+   "texte_overlay": "they always carry a book\n\nthere is always a book in their bag or on their phone. a few pages on the bus or in a queue add up to dozens of books by the end of every single year.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656932724082576662/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "223258ae-d893-415a-abe5-7bd1aea966a5",
+   "texte_overlay": "they read before bed\n\nthey swap the last scroll of the day for twenty minutes of reading. it calms the mind, helps them sleep better and turns every evening into a small ritual.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656932724082576662/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "7a459bbb-9a6f-4e77-94b8-aec829abfadd",
+   "texte_overlay": "they quit bad books\n\nthey stop reading a book they don't enjoy without any guilt. life is too short for boring books, and quitting one makes room for something they will love.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656932724082576662/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "6bf0dece-5114-4c8b-a0cc-d567713763e9",
+   "texte_overlay": "they read beyond novels\n\nthey also read short lessons about history, art and science, a little every day, which makes them interesting to talk to. knowing a little about everything turns every chat into a real conversation.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656932724082576662/5.jpg",
+   "texte_sophia": "they read beyond novels\n\ni read more than novels now. i spend 5 minutes a day on one lesson in the Sophia app, a myth or a painting, and i always have something new to share with people."
+  },
+  {
+   "position": 6,
+   "media_id": "201eb7e0-e00d-4fd2-b86a-e814e6a5a4d2",
+   "texte_overlay": "they talk about books\n\nthey share what they read with friends and recommend their favourites. talking about a book helps you remember it and often starts the best conversations.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656932724082576662/6.jpg"
+  }
+ ]
+}

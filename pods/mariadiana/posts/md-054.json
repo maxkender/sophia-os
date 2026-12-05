@@ -1,0 +1,346 @@
+{
+ "id": "md-054",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Made When Time Was Running Out",
+  "el": "Πίνακες όταν ο χρόνος τελείωνε",
+  "es-419": "Pinturas hechas cuando el tiempo se acababa",
+  "it": "Quadri dipinti quando il tempo stava finendo",
+  "fr": "Des tableaux peints quand le temps manquait",
+  "hu": "Festmények, amikor fogyott az idő",
+  "sr": "Slike nastale kad je vremena nestajalo",
+  "hr": "Slike nastale kad je vremena nestajalo",
+  "lv": "Gleznas, kad laiks gāja uz beigām",
+  "ro": "Tablouri pictate când timpul se scurgea",
+  "pt-BR": "Pinturas feitas quando o tempo acabava",
+  "cs": "Obrazy, kdy docházel čas",
+  "de": "Gemälde, als die Zeit knapp wurde",
+  "tr": "Zaman tükenirken yapılan tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #renoir #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #βανγκογκ #ρενουάρ #μουσείο",
+  "es-419": "#historiadelarte #pintura #vangogh #renoir #museo",
+  "it": "#storiadellarte #pittura #vangogh #renoir #museo",
+  "fr": "#histoiredelart #peinture #vangogh #renoir #musée",
+  "hu": "#művészettörténet #festészet #vangogh #renoir #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #vangog #renoar #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #vangogh #renoir #muzej",
+  "lv": "#mākslasvēsture #glezniecība #vangogs #renuārs #muzejs",
+  "ro": "#istoriaartei #pictură #vangogh #renoir #muzeu",
+  "pt-BR": "#históriadaarte #pintura #vangogh #renoir #museu",
+  "cs": "#dějinyumění #malířství #vangogh #renoir #muzeum",
+  "de": "#kunstgeschichte #malerei #vangogh #renoir #museum",
+  "tr": "#sanattarihi #resim #vangogh #renoir #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/poussin-orion.jpg": {
+   "musee": "The Met",
+   "id": "437326",
+   "titre": "Blind Orion Searching for the Rising Sun",
+   "artiste": "Nicolas Poussin",
+   "date": "1658",
+   "url": "https://www.metmuseum.org/art/collection/search/437326"
+  },
+  "images/oeuvres/vangogh-olives.jpg": {
+   "musee": "The Met",
+   "id": "436536",
+   "titre": "Women Picking Olives",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436536"
+  },
+  "images/oeuvres/renoir-durieux.jpg": {
+   "musee": "The Met",
+   "id": "437432",
+   "titre": "Tilla Durieux (Ottilie Godeffroy, 1880–1971)",
+   "artiste": "Auguste Renoir",
+   "date": "1914",
+   "url": "https://www.metmuseum.org/art/collection/search/437432"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-04.jpg": "https://www.pinterest.com/pin/620933867427126193/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Poussin (1594-1665), Orion aveugle cherchant le soleil levant (1658) : tremblement des mains dans ses dernières années (lettres de Poussin). Van Gogh, Les Cueilleuses d'olives (décembre 1889, Saint-Rémy) : mort le 29 juillet 1890. Renoir, Tilla Durieux (1914) : polyarthrite rhumatoïde, pinceau glissé entre les doigts (témoignages de son fils Jean). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-04.jpg",
+   "en": {
+    "titre": "Paintings Made When Time Was Running Out"
+   },
+   "el": {
+    "titre": "Πίνακες όταν ο χρόνος τελείωνε"
+   },
+   "es-419": {
+    "titre": "Pinturas hechas cuando el tiempo se acababa"
+   },
+   "it": {
+    "titre": "Quadri dipinti quando il tempo stava finendo"
+   },
+   "fr": {
+    "titre": "Des tableaux peints quand le temps manquait"
+   },
+   "hu": {
+    "titre": "Festmények, amikor fogyott az idő"
+   },
+   "sr": {
+    "titre": "Slike nastale kad je vremena nestajalo"
+   },
+   "hr": {
+    "titre": "Slike nastale kad je vremena nestajalo"
+   },
+   "lv": {
+    "titre": "Gleznas, kad laiks gāja uz beigām"
+   },
+   "ro": {
+    "titre": "Tablouri pictate când timpul se scurgea"
+   },
+   "pt-BR": {
+    "titre": "Pinturas feitas quando o tempo acabava"
+   },
+   "cs": {
+    "titre": "Obrazy, kdy docházel čas"
+   },
+   "de": {
+    "titre": "Gemälde, als die Zeit knapp wurde"
+   },
+   "tr": {
+    "titre": "Zaman tükenirken yapılan tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/poussin-orion.jpg",
+   "en": {
+    "titre": "Blind Orion Searching for the Rising Sun",
+    "texte": "was painted in 1658, when Poussin was 64 and his hand had begun to tremble. The blind giant walks toward the sunrise, a guide on his shoulder.",
+    "artiste": "Nicolas Poussin"
+   },
+   "el": {
+    "titre": "Ο τυφλός Ωρίωνας αναζητά τον ήλιο",
+    "texte": "ζωγραφίστηκε το 1658, όταν ο Πουσέν ήταν 64 χρονών και το χέρι του είχε αρχίσει να τρέμει. Ο τυφλός γίγαντας περπατά προς την ανατολή, με έναν οδηγό στον ώμο του.",
+    "artiste": "Νικολά Πουσέν"
+   },
+   "es-419": {
+    "titre": "Orión ciego buscando el sol naciente",
+    "texte": "fue pintado en 1658, cuando Poussin tenía 64 años y su mano había empezado a temblar. El gigante ciego camina hacia el amanecer, con un guía sobre el hombro.",
+    "artiste": "Nicolas Poussin"
+   },
+   "it": {
+    "titre": "Orione cieco cerca il sole nascente",
+    "texte": "fu dipinto nel 1658, quando Poussin aveva 64 anni e la sua mano aveva cominciato a tremare. Il gigante cieco cammina verso l'alba, con una guida sulla spalla.",
+    "artiste": "Nicolas Poussin"
+   },
+   "fr": {
+    "titre": "Orion aveugle cherchant le soleil levant",
+    "texte": "a été peint en 1658, quand Poussin avait 64 ans et que sa main commençait à trembler. Le géant aveugle marche vers le lever du soleil, un guide sur l'épaule.",
+    "artiste": "Nicolas Poussin"
+   },
+   "hu": {
+    "titre": "A vak Orion a felkelő napot keresi",
+    "texte": "1658-ban készült, amikor Poussin 64 éves volt, és a keze már remegni kezdett. A vak óriás a napkelte felé lépdel, vállán egy vezetővel.",
+    "artiste": "Nicolas Poussin"
+   },
+   "sr": {
+    "titre": "Slepi Orion traži izlazeće sunce",
+    "texte": "naslikan je 1658, kada je Pusen imao 64 godine i ruka je počela da mu drhti. Slepi div korača ka izlasku sunca, s vodičem na ramenu.",
+    "artiste": "Nikola Pusen"
+   },
+   "hr": {
+    "titre": "Slijepi Orion traži izlazeće sunce",
+    "texte": "naslikan je 1658., kad je Poussin imao 64 godine i ruka mu je počela drhtati. Slijepi div korača prema izlasku sunca, s vodičem na ramenu.",
+    "artiste": "Nicolas Poussin"
+   },
+   "lv": {
+    "titre": "Aklais Orions meklē lecošo sauli",
+    "texte": "tika gleznota 1658. gadā, kad Pusēnam bija 64 gadi un viņa roka bija sākusi trīcēt. Aklais milzis iet pretī saullēktam ar ceļvedi uz pleca.",
+    "artiste": "Nikolā Pusēns"
+   },
+   "ro": {
+    "titre": "Orion orb căutând soarele răsare",
+    "texte": "a fost pictat în 1658, când Poussin avea 64 de ani și mâna începuse să-i tremure. Uriașul orb merge spre răsărit, cu o călăuză pe umăr.",
+    "artiste": "Nicolas Poussin"
+   },
+   "pt-BR": {
+    "titre": "Órion cego em busca do sol nascente",
+    "texte": "foi pintado em 1658, quando Poussin tinha 64 anos e a mão já começava a tremer. O gigante cego caminha rumo ao nascer do sol, com um guia no ombro.",
+    "artiste": "Nicolas Poussin"
+   },
+   "cs": {
+    "titre": "Slepý Orión hledá vycházející slunce",
+    "texte": "vznikl roku 1658, kdy bylo Poussinovi 64 let a ruka se mu začala třást. Slepý obr kráčí vstříc východu slunce s průvodcem na rameni.",
+    "artiste": "Nicolas Poussin"
+   },
+   "de": {
+    "titre": "Der blinde Orion sucht die aufgehende Sonne",
+    "texte": "wurde 1658 gemalt, als Poussin 64 war und seine Hand zu zittern begonnen hatte. Der blinde Riese geht dem Sonnenaufgang entgegen, einen Führer auf der Schulter.",
+    "artiste": "Nicolas Poussin"
+   },
+   "tr": {
+    "titre": "Doğan Güneşi Arayan Kör Orion",
+    "texte": "1658'de, Poussin 64 yaşındayken ve eli titremeye başlamışken yapıldı. Kör dev, omzunda bir rehberle gün doğumuna doğru yürüyor.",
+    "artiste": "Nicolas Poussin"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-olives.jpg",
+   "en": {
+    "titre": "Women Picking Olives",
+    "texte": "was painted at the asylum in Saint-Rémy in December 1889. Van Gogh had seven months left to live.",
+    "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Γυναίκες που μαζεύουν ελιές",
+    "texte": "ζωγραφίστηκε στο άσυλο του Σεν-Ρεμί τον Δεκέμβριο του 1889. Στον Βαν Γκογκ έμεναν επτά μήνες ζωής.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "es-419": {
+    "titre": "Mujeres recogiendo aceitunas",
+    "texte": "fue pintado en el asilo de Saint-Rémy en diciembre de 1889. A Van Gogh le quedaban siete meses de vida.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "Donne che raccolgono le olive",
+    "texte": "fu dipinto nel manicomio di Saint-Rémy nel dicembre 1889. A Van Gogh restavano sette mesi di vita.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "Les Cueilleuses d'olives",
+    "texte": "ont été peintes à l'asile de Saint-Rémy en décembre 1889. Il restait sept mois à vivre à Van Gogh.",
+    "artiste": "Vincent van Gogh"
+   },
+   "hu": {
+    "titre": "Olajbogyót szedő nők",
+    "texte": "1889 decemberében készült a saint-rémyi elmegyógyintézetben. Van Goghnak hét hónapja maradt hátra.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "Žene beru masline",
+    "texte": "naslikana je u ludnici u Sen Remiju u decembru 1889. Van Gogu je ostalo sedam meseci života.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "Žene beru masline",
+    "texte": "naslikana je u ludnici u Saint-Rémyju u prosincu 1889. Van Goghu je ostalo sedam mjeseci života.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "Sievietes lasa olīvas",
+    "texte": "tika gleznota Senremī slimnīcā 1889. gada decembrī. Van Gogam bija atlikuši septiņi dzīves mēneši.",
+    "artiste": "Vinsents van Gogs"
+   },
+   "ro": {
+    "titre": "Femei culegând măsline",
+    "texte": "a fost pictat la azilul din Saint-Rémy în decembrie 1889. Lui Van Gogh îi mai rămăseseră șapte luni de trăit.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "Mulheres colhendo azeitonas",
+    "texte": "foi pintado no asilo de Saint-Rémy em dezembro de 1889. Restavam a Van Gogh sete meses de vida.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Ženy sbírající olivy",
+    "texte": "vznikl v ústavu v Saint-Rémy v prosinci 1889. Van Goghovi zbývalo sedm měsíců života.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "Olivenpflückerinnen",
+    "texte": "wurde im Dezember 1889 in der Anstalt von Saint-Rémy gemalt. Van Gogh blieben noch sieben Monate zu leben.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "Zeytin Toplayan Kadınlar",
+    "texte": "Aralık 1889'da Saint-Rémy'deki akıl hastanesinde yapıldı. Van Gogh'un yaşamak için yedi ayı kalmıştı.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/renoir-durieux.jpg",
+   "en": {
+    "titre": "Tilla Durieux",
+    "texte": "was painted in 1914, when arthritis had twisted Renoir's hands and the brush had to be slipped between his fingers. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Auguste Renoir"
+   },
+   "el": {
+    "titre": "Τίλα Ντιριέ",
+    "texte": "ζωγραφίστηκε το 1914, όταν η αρθρίτιδα είχε στραβώσει τα χέρια του Ρενουάρ και του έβαζαν το πινέλο ανάμεσα στα δάχτυλα. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Ογκίστ Ρενουάρ"
+   },
+   "es-419": {
+    "titre": "Tilla Durieux",
+    "texte": "fue pintado en 1914, cuando la artritis había deformado las manos de Renoir y había que deslizarle el pincel entre los dedos. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Auguste Renoir"
+   },
+   "it": {
+    "titre": "Tilla Durieux",
+    "texte": "fu dipinto nel 1914, quando l'artrite aveva deformato le mani di Renoir e il pennello doveva essergli infilato tra le dita. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Auguste Renoir"
+   },
+   "fr": {
+    "titre": "Tilla Durieux",
+    "texte": "a été peinte en 1914, quand l'arthrite avait déformé les mains de Renoir et qu'il fallait lui glisser le pinceau entre les doigts. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Auguste Renoir"
+   },
+   "hu": {
+    "titre": "Tilla Durieux",
+    "texte": "1914-ben készült, amikor az ízületi gyulladás már eltorzította Renoir kezét, és az ecsetet az ujjai közé kellett csúsztatni. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Auguste Renoir"
+   },
+   "sr": {
+    "titre": "Tila Direr",
+    "texte": "naslikana je 1914, kada je artritis iskrivio Renoarove šake i četkicu su morali da mu uvuku među prste. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Ogist Renoar"
+   },
+   "hr": {
+    "titre": "Tilla Durieux",
+    "texte": "naslikana je 1914., kad je artritis iskrivio Renoirove šake pa su mu kist morali umetati među prste. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Auguste Renoir"
+   },
+   "lv": {
+    "titre": "Tilla Dirjē",
+    "texte": "tika gleznota 1914. gadā, kad artrīts bija sakropļojis Renuāra rokas un otu viņam nācās iebāzt starp pirkstiem. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Ogists Renuārs"
+   },
+   "ro": {
+    "titre": "Tilla Durieux",
+    "texte": "a fost pictat în 1914, când artrita îi deformase mâinile lui Renoir și pensula trebuia să i se strecoare printre degete. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Auguste Renoir"
+   },
+   "pt-BR": {
+    "titre": "Tilla Durieux",
+    "texte": "foi pintado em 1914, quando a artrite tinha deformado as mãos de Renoir e o pincel precisava ser encaixado entre os dedos dele. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Auguste Renoir"
+   },
+   "cs": {
+    "titre": "Tilla Durieux",
+    "texte": "vznikl roku 1914, kdy artritida pokřivila Renoirovy ruce a štětec mu museli vkládat mezi prsty. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Auguste Renoir"
+   },
+   "de": {
+    "titre": "Tilla Durieux",
+    "texte": "wurde 1914 gemalt, als die Arthritis Renoirs Hände verkrümmt hatte und man ihm den Pinsel zwischen die Finger schieben musste. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Auguste Renoir"
+   },
+   "tr": {
+    "titre": "Tilla Durieux",
+    "texte": "1914'te, artrit Renoir'ın ellerini çarpıtmışken ve fırçanın parmaklarının arasına sıkıştırılması gerekirken yapıldı. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
+    "artiste": "Auguste Renoir"
+   }
+  }
+ ]
+}

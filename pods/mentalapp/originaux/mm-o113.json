@@ -1,0 +1,527 @@
+{
+ "id": "mm-o113",
+ "titre": "How to actually study for hours",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to actually study for hours, ranked #studytips #mentalmaxxing #tierlist #study",
+  "es": "cómo estudiar horas de verdad, en ranking #estudiar #mentalmaxxing #tierlist #tipsdeestudio",
+  "pt-BR": "como estudar por horas de verdade, ranqueado #estudos #mentalmaxxing #tierlist #dicasdeestudo",
+  "it": "come studiare per ore davvero, in classifica #studio #mentalmaxxing #tierlist #consiglistudio"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/6",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "how to study",
+   "es": "cómo estudiar",
+   "pt-BR": "como estudar",
+   "it": "come studiare"
+  },
+  "gros": {
+   "en": "for hours",
+   "es": "horas",
+   "pt-BR": "por horas",
+   "it": "per ore"
+  },
+  "bas": {
+   "en": "(no burnout)",
+   "es": "(sin quemarte)",
+   "pt-BR": "(sem burnout)",
+   "it": "(senza bruciarti)"
+  },
+  "edition": {
+   "en": "exam season edition",
+   "es": "edición exámenes",
+   "pt-BR": "edição provas",
+   "it": "edizione esami"
+  },
+  "par_langue": {
+   "es": {
+    "image": {
+     "src": "7699644186470976786/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7699644186470976786/6",
+     "boite": [
+      160,
+      400,
+      780,
+      500
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my study system",
+  "es": "califica mi sistema",
+  "pt-BR": "avalia meu sistema",
+  "it": "vota il mio sistema"
+ },
+ "pied": {
+  "en": "how long can you study?",
+  "es": "¿cuánto aguantas estudiando?",
+  "pt-BR": "quanto tempo você aguenta estudar?",
+  "it": "quanto riesci a studiare?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "locks you in",
+    "es": "te concentra",
+    "pt-BR": "te foca",
+    "it": "ti concentra"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "active recall",
+      "es": "recuerdo activo",
+      "pt-BR": "recordação ativa",
+      "it": "richiamo attivo"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "es": "móvil en|otra habitación",
+      "pt-BR": "celular|em outro cômodo",
+      "it": "telefono in|un’altra stanza"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "pomodoro",
+      "es": "pomodoro",
+      "pt-BR": "pomodoro",
+      "it": "pomodoro"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "es": "funciona",
+    "pt-BR": "funciona",
+    "it": "funziona"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep work",
+      "es": "trabajo profundo",
+      "pt-BR": "trabalho|focado",
+      "it": "deep work"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "es": "beber agua",
+      "pt-BR": "água",
+      "it": "bere acqua"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "es": "un paseo|corto",
+      "pt-BR": "uma caminhada|curta",
+      "it": "una breve|camminata"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "es": "8h de sueño",
+      "pt-BR": "8h de sono",
+      "it": "8 ore di sonno"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "es": "ayuda",
+    "pt-BR": "ajuda",
+    "it": "aiuta"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "es": "un café",
+      "pt-BR": "um café",
+      "it": "un caffè"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "lofi",
+      "es": "lofi",
+      "pt-BR": "lofi",
+      "it": "lofi"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "es": "un té",
+      "pt-BR": "um chá",
+      "it": "tè"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "quiet room",
+      "es": "cuarto|tranquilo",
+      "pt-BR": "quarto|silencioso",
+      "it": "stanza|silenziosa"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "placebo",
+    "es": "placebo",
+    "pt-BR": "placebo",
+    "it": "placebo"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      658,
+      1086,
+      76,
+      94
+     ],
+     "t": {
+      "en": "buying a planner",
+      "es": "comprar una agenda",
+      "pt-BR": "comprar|uma agenda",
+      "it": "comprare un’agenda"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "pretty notes|for insta",
+      "es": "apuntes bonitos|para insta",
+      "pt-BR": "resumos bonitos|pro insta",
+      "it": "appunti carini|per insta"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "study-with-me|videos",
+      "es": "vídeos|study with me",
+      "pt-BR": "vídeos|study with me",
+      "it": "video|study with me"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "es": "una serie",
+      "pt-BR": "uma série",
+      "it": "una serie"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "kills it",
+    "es": "lo arruina",
+    "pt-BR": "destrói",
+    "it": "rovina tutto"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "es": "dormir de más",
+      "pt-BR": "dormir|até tarde",
+      "it": "dormire tanto"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "es": "chats|de grupo",
+      "pt-BR": "grupos|de conversa",
+      "it": "chat|di gruppo"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "es": "picar algo",
+      "pt-BR": "beliscar",
+      "it": "snack"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "es": "gaming|todo el día",
+      "pt-BR": "games|o dia todo",
+      "it": "gaming|tutto il giorno"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "zero hours",
+   "es": "cero horas",
+   "pt-BR": "zero horas",
+   "it": "zero ore"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "es": "scroll infinito",
+     "pt-BR": "doomscrolling",
+     "it": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "“just one reel”",
+     "es": "“solo un reel”",
+     "pt-BR": "“só um reel”",
+     "it": "“solo un reel”"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "es": "apps de apuestas",
+     "pt-BR": "apps de aposta",
+     "it": "app di scommesse"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "it": "la tua scelta|(commenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 29/11 : full test, accroche « how to X », thème étudier longtemps. Langues en, es, pt-BR, it ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

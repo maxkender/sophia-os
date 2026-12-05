@@ -81,6 +81,8 @@ export type Zone = {
   box: Boite;
   /** La zone d'écriture (voir plus haut) ; sinon `box`. */
   ecrire?: Boite;
+  /** Graisse : 700 = Figtree Bold (ses plats sous « Breakfast: », ses étiquettes plus fines) ; sinon celle du type. */
+  graisse?: 700;
   /** Taille de départ ; sinon celle du type. */
   taille?: number;
   /** Pas entre deux lignes (× la taille) ; sinon celui du type. */
@@ -642,7 +644,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     if (z.type === "masque" || z.type === "efface" || (effaceSeul && s.image !== PAGE)) continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = STYLE[z.type];
+    const st = z.graisse === 700 ? { ...STYLE[z.type], police: POLICE.bold } : STYLE[z.type];
     const [ex, ey, el, eh] = z.ecrire ?? z.box;
     if (ex < 0 || ey < 0 || ex + el > L || ey + eh > H) throw new Error(`${ou} : la zone d'écriture ${z.id} sort de la slide`);
     const pas = z.pas ?? st.pas;

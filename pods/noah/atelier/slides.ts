@@ -36,7 +36,7 @@ export const ICONE_SOPHIA = "assets/sophia/icone.jpg";
 /** Ses réglages, mesurés sur ses slides (01/12). */
 const STYLE = {
   titre: { taille: 86, espace: -0.03, pas: 1.12, min: 0.7, lignes: 4 },
-  texte: { taille: 35.5, espace: 0, pas: 1.16, min: 0.78, lignes: 14 },
+  texte: { taille: 35.5, espace: 0, pas: 1.16, min: 0.78, lignes: 20 },
   petit: { taille: 38, espace: 0, pas: 1.15, min: 0.75, lignes: 2 },
 } as const;
 

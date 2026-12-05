@@ -1,0 +1,56 @@
+{
+  "source_id": "ad-054",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "5e05908a-e5a3-422a-b522-7942a5a74c03",
+  "titre": "small wins are still wins 🏆 #adhd #adhdtiktok #neurodivergent #adhdcheck #fyp",
+  "musique_titre": "Try",
+  "musique_url": "https://www.tiktok.com/music/try-7533289206400027394",
+  "inspirations": [
+    "cf4cb881"
+  ],
+  "notes": "Parent 5e05908a = notre ad-010 (« tiny ADHD wins nobody claps for », r 62,8). Déclinaison G1 : slide 1 = accroche du parent mot pour mot. Items neufs, aucune appli, aucun diagnostic. Items distincts d'ad-010 et ad-042.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "46a168e2",
+      "texte_overlay": "tiny ADHD wins\nnobody claps for",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7690287004223065347/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "495aa337",
+      "texte_overlay": "remembering to drink water\nbefore 3pm",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7690287004223065347/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "51fd220c",
+      "texte_overlay": "going to bed\nbefore midnight",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7690287004223065347/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "97dcd93d",
+      "texte_overlay": "keeping a plant alive\nfor a whole month",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7690287004223065347/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "428883e0",
+      "texte_overlay": "returning a library book\non time",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7690287004223065347/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "2a3603d1",
+      "texte_overlay": "listening to a whole album\nwithout skipping",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7690287004223065347/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "62b83288",
+      "texte_overlay": "if you did one,\nthat's a win",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7690287004223065347/7.jpg"
+    }
+  ]
+}

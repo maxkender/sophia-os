@@ -1,0 +1,532 @@
+{
+ "id": "th-013",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : naturally smart people)"
+ },
+ "titre": {
+  "en": "6 niche habits of naturally smart people",
+  "sr": "6 neobičnih navika prirodno pametnih ljudi",
+  "hu": "a természetesen okos emberek 6 különös szokása",
+  "it": "6 abitudini di nicchia delle persone intelligenti per natura",
+  "ro": "6 obiceiuri de nișă ale oamenilor deștepți din fire",
+  "de": "6 ungewöhnliche Gewohnheiten geborener Schlauköpfe",
+  "tr": "doğuştan zeki insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi dabiski gudriem cilvēkiem",
+  "pt-BR": "6 hábitos de nicho de pessoas naturalmente inteligentes",
+  "sk": "6 netypických zvykov prirodzene múdrych ľudí",
+  "cs": "6 netypických zvyků přirozeně chytrých lidí",
+  "hr": "6 neobičnih navika prirodno pametnih ljudi",
+  "lt": "6 neįprasti prigimtinai protingų žmonių įpročiai",
+  "pl": "6 niszowych nawyków ludzi z natury bystrych"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 3/12) dans sa famille prouvée « N niche habits of … », variante neuve « naturally smart people » (les variantes de l'AGENT.md sont toutes faites à 5, 6 et 7). Habitudes à nous, sans chiffre ni étude cités. Artura en dernière habitude (« seeing the light »). 14 langues traduites à la main (3/12).",
+ "oeuvres": {
+  "images/oeuvres/campo-santangelo.jpg": {
+   "musee": "The Met",
+   "id": "438103",
+   "titre": "Campo Sant'Angelo, Venice",
+   "artiste": "Canaletto (Giovanni Antonio Canal)",
+   "date": "1730s",
+   "url": "https://www.metmuseum.org/art/collection/search/438103"
+  },
+  "images/oeuvres/la-brioche.jpg": {
+   "musee": "The Met",
+   "id": "436946",
+   "titre": "The Brioche",
+   "artiste": "Edouard Manet",
+   "date": "1870",
+   "url": "https://www.metmuseum.org/art/collection/search/436946"
+  },
+  "images/oeuvres/majas-balcon.jpg": {
+   "musee": "The Met",
+   "id": "436548",
+   "titre": "Majas on a Balcony",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "ca. 1800–1810",
+   "url": "https://www.metmuseum.org/art/collection/search/436548"
+  },
+  "images/oeuvres/peniches-pontoise.jpg": {
+   "musee": "The Met",
+   "id": "437302",
+   "titre": "Barges at Pontoise",
+   "artiste": "Camille Pissarro",
+   "date": "1876",
+   "url": "https://www.metmuseum.org/art/collection/search/437302"
+  },
+  "images/oeuvres/oncle-moine.jpg": {
+   "musee": "The Met",
+   "id": "435869",
+   "titre": "Antoine Dominique Sauveur Aubert (born 1817), the Artist's Uncle, as a Monk",
+   "artiste": "Paul Cézanne",
+   "date": "1866",
+   "url": "https://www.metmuseum.org/art/collection/search/435869"
+  },
+  "images/oeuvres/matin-ete-fontainebleau.jpg": {
+   "musee": "The Met",
+   "id": "437517",
+   "titre": "An Early Summer Morning in the Forest of Fontainebleau",
+   "artiste": "Théodore Rousseau",
+   "date": "probably 1861",
+   "url": "https://www.metmuseum.org/art/collection/search/437517"
+  },
+  "images/oeuvres/garcon-rouge-goya.jpg": {
+   "musee": "The Met",
+   "id": "436545",
+   "titre": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1787–88",
+   "url": "https://www.metmuseum.org/art/collection/search/436545"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/campo-santangelo.jpg",
+   "en": {
+    "titre": "6 niche habits of\nnaturally smart people",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\nprirodno pametnih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "a természetesen okos emberek\n6 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndelle persone intelligenti per natura",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale oamenilor deștepți din fire",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\ngeborener Schlauköpfe",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "doğuştan zeki insanların\n6 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\ndabiski gudriem cilvēkiem",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde pessoas naturalmente inteligentes",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nprirodzene múdrych ľudí",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\npřirozeně chytrých lidí",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\nprirodno pametnih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti prigimtinai\nprotingų žmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\nludzi z natury bystrych",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/la-brioche.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "asking for an example",
+    "texte": "when an explanation feels vague, they ask: \"can you give me an example?\" one real example does more than ten minutes of theory."
+   },
+   "sr": {
+    "titre": "traženje primera",
+    "texte": "kad im objašnjenje deluje nejasno, pitaju: „možeš li da mi daš primer?“ jedan pravi primer vredi više od deset minuta teorije."
+   },
+   "hu": {
+    "titre": "példát kérni",
+    "texte": "ha egy magyarázat homályos, megkérdezik: „tudnál mondani egy példát?“ egyetlen valódi példa többet ér tíz perc elméletnél."
+   },
+   "it": {
+    "titre": "chiedere un esempio",
+    "texte": "quando una spiegazione sembra vaga, chiedono: \"mi fai un esempio?\" un esempio vero vale più di dieci minuti di teoria."
+   },
+   "ro": {
+    "titre": "să ceri un exemplu",
+    "texte": "când o explicație pare vagă, întreabă: „îmi dai un exemplu?“ un singur exemplu real face mai mult decât zece minute de teorie."
+   },
+   "de": {
+    "titre": "nach einem Beispiel fragen",
+    "texte": "wenn eine Erklärung schwammig wirkt, fragen sie: „kannst du mir ein Beispiel geben?“ ein echtes Beispiel bringt mehr als zehn Minuten Theorie."
+   },
+   "tr": {
+    "titre": "örnek istemek",
+    "texte": "bir açıklama belirsiz geldiğinde sorarlar: „bana bir örnek verebilir misin?“ tek bir gerçek örnek, on dakikalık teoriden daha çok işe yarar."
+   },
+   "lv": {
+    "titre": "lūgt piemēru",
+    "texte": "kad skaidrojums šķiet miglains, viņi jautā: „vai vari dot piemēru?“ viens īsts piemērs dod vairāk nekā desmit minūtes teorijas."
+   },
+   "pt-BR": {
+    "titre": "pedir um exemplo",
+    "texte": "quando uma explicação parece vaga, eles perguntam: \"você me dá um exemplo?\" um exemplo real vale mais que dez minutos de teoria."
+   },
+   "sk": {
+    "titre": "pýtať si príklad",
+    "texte": "keď im vysvetlenie znie hmlisto, opýtajú sa: „môžeš mi dať príklad?“ jeden skutočný príklad urobí viac než desať minút teórie."
+   },
+   "cs": {
+    "titre": "chtít příklad",
+    "texte": "když jim vysvětlení zní mlhavě, zeptají se: „můžeš mi dát příklad?“ jeden skutečný příklad udělá víc než deset minut teorie."
+   },
+   "hr": {
+    "titre": "traženje primjera",
+    "texte": "kad im objašnjenje djeluje nejasno, pitaju: „možeš li mi dati primjer?“ jedan pravi primjer vrijedi više od deset minuta teorije."
+   },
+   "lt": {
+    "titre": "paprašyti pavyzdžio",
+    "texte": "kai paaiškinimas atrodo miglotas, jie klausia: „gal gali duoti pavyzdį?“ vienas tikras pavyzdys duoda daugiau nei dešimt minučių teorijos."
+   },
+   "pl": {
+    "titre": "proszenie o przykład",
+    "texte": "kiedy wyjaśnienie brzmi mgliście, pytają: „możesz podać przykład?“ jeden prawdziwy przykład daje więcej niż dziesięć minut teorii."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/majas-balcon.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "saying it back",
+    "texte": "before they answer, they repeat what the other person said in their own words. half of all arguments end right there, because nobody actually disagreed."
+   },
+   "sr": {
+    "titre": "ponoviti svojim rečima",
+    "texte": "pre nego što odgovore, ponove svojim rečima ono što je druga osoba rekla. pola svađa se tu i završi, jer se zapravo niko nije ni razilazio."
+   },
+   "hu": {
+    "titre": "visszamondani",
+    "texte": "mielőtt válaszolnának, a saját szavaikkal elismétlik, amit a másik mondott. a viták fele ott véget is ér, mert valójában senki sem értett egyet."
+   },
+   "it": {
+    "titre": "ripeterlo con parole proprie",
+    "texte": "prima di rispondere, ripetono con parole loro quello che ha detto l'altro. metà delle discussioni finisce lì, perché in realtà nessuno era in disaccordo."
+   },
+   "ro": {
+    "titre": "să repeți cu vorbele tale",
+    "texte": "înainte să răspundă, repetă cu vorbele lor ce a spus celălalt. jumătate din certuri se termină chiar acolo, pentru că de fapt nimeni nu era în dezacord."
+   },
+   "de": {
+    "titre": "es zurückspiegeln",
+    "texte": "bevor sie antworten, sagen sie in eigenen Worten, was der andere gesagt hat. die Hälfte aller Streits endet genau da, weil eigentlich niemand anderer Meinung war."
+   },
+   "tr": {
+    "titre": "kendi cümleleriyle tekrar etmek",
+    "texte": "cevap vermeden önce karşı tarafın söylediğini kendi cümleleriyle tekrar ederler. tartışmaların yarısı orada biter, çünkü aslında kimse farklı düşünmüyordur."
+   },
+   "lv": {
+    "titre": "pateikt atpakaļ",
+    "texte": "pirms atbildēt, viņi saviem vārdiem atkārto, ko teica otrs. puse strīdu beidzas tieši tur, jo patiesībā neviens nemaz nebija pretējās domās."
+   },
+   "pt-BR": {
+    "titre": "repetir com as próprias palavras",
+    "texte": "antes de responder, eles repetem com as próprias palavras o que o outro disse. metade das discussões acaba ali, porque na verdade ninguém discordava."
+   },
+   "sk": {
+    "titre": "zopakovať to vlastnými slovami",
+    "texte": "skôr než odpovedia, zopakujú vlastnými slovami, čo povedal ten druhý. polovica hádok skončí práve tam, lebo v skutočnosti nikto nemal iný názor."
+   },
+   "cs": {
+    "titre": "zopakovat to vlastními slovy",
+    "texte": "než odpovědí, zopakují vlastními slovy, co řekl ten druhý. polovina hádek skončí právě tam, protože ve skutečnosti nikdo neměl jiný názor."
+   },
+   "hr": {
+    "titre": "ponoviti svojim riječima",
+    "texte": "prije nego što odgovore, ponove svojim riječima ono što je druga osoba rekla. pola svađa tu i završi, jer se zapravo nitko nije ni razilazio."
+   },
+   "lt": {
+    "titre": "pakartoti savais žodžiais",
+    "texte": "prieš atsakydami jie savais žodžiais pakartoja, ką pasakė kitas. pusė ginčų ten ir baigiasi, nes iš tikrųjų niekas ir nebuvo kitos nuomonės."
+   },
+   "pl": {
+    "titre": "powtarzanie własnymi słowami",
+    "texte": "zanim odpowiedzą, powtarzają własnymi słowami to, co powiedziała druga osoba. połowa kłótni kończy się w tym miejscu, bo tak naprawdę nikt się nie różnił."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/peniches-pontoise.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "changing the format",
+    "texte": "when they're stuck on a screen, they switch to paper. stuck on paper, they say it out loud to a wall. a new format often shows the gap they couldn't see."
+   },
+   "sr": {
+    "titre": "promena formata",
+    "texte": "kad zapnu za ekranom, pređu na papir. kad zapnu na papiru, kažu to naglas zidu. novi format često pokaže rupu koju nisu mogli da vide."
+   },
+   "hu": {
+    "titre": "formátumot váltani",
+    "texte": "ha elakadnak a képernyő előtt, papírra váltanak. ha papíron akadnak el, hangosan elmondják a falnak. az új formátum gyakran megmutatja a rést, amit nem láttak."
+   },
+   "it": {
+    "titre": "cambiare formato",
+    "texte": "quando si bloccano davanti allo schermo, passano alla carta. bloccati sulla carta, lo dicono ad alta voce al muro. un formato nuovo spesso mostra il buco che non vedevano."
+   },
+   "ro": {
+    "titre": "să schimbi formatul",
+    "texte": "când se blochează la ecran, trec pe hârtie. blocați pe hârtie, o spun cu voce tare unui perete. un format nou arată adesea golul pe care nu-l vedeau."
+   },
+   "de": {
+    "titre": "das Format wechseln",
+    "texte": "wenn sie am Bildschirm feststecken, wechseln sie aufs Papier. hängen sie auf dem Papier fest, sagen sie es laut einer Wand. ein neues Format zeigt oft die Lücke, die sie nicht sehen konnten."
+   },
+   "tr": {
+    "titre": "formatı değiştirmek",
+    "texte": "ekran başında takıldıklarında kâğıda geçerler. kâğıtta takılınca bir duvara yüksek sesle anlatırlar. yeni bir format, göremedikleri boşluğu çoğu zaman gösterir."
+   },
+   "lv": {
+    "titre": "mainīt formātu",
+    "texte": "kad viņi iestrēgst pie ekrāna, pāriet uz papīru. iestrēguši uz papīra, viņi to skaļi izstāsta sienai. jauns formāts bieži parāda robu, ko viņi neredzēja."
+   },
+   "pt-BR": {
+    "titre": "mudar o formato",
+    "texte": "quando travam na tela, passam para o papel. travados no papel, falam em voz alta para uma parede. um formato novo muitas vezes mostra o buraco que eles não viam."
+   },
+   "sk": {
+    "titre": "zmeniť formát",
+    "texte": "keď sa zaseknú pri obrazovke, prejdú na papier. keď sa zaseknú na papieri, povedia to nahlas stene. nový formát často ukáže dieru, ktorú nevideli."
+   },
+   "cs": {
+    "titre": "změnit formát",
+    "texte": "když se zaseknou u obrazovky, přejdou na papír. když se zaseknou na papíře, řeknou to nahlas zdi. nový formát často ukáže díru, kterou neviděli."
+   },
+   "hr": {
+    "titre": "promjena formata",
+    "texte": "kad zapnu pred ekranom, prijeđu na papir. kad zapnu na papiru, kažu to naglas zidu. novi format često pokaže rupu koju nisu mogli vidjeti."
+   },
+   "lt": {
+    "titre": "keisti formatą",
+    "texte": "kai užstringa prie ekrano, jie pereina prie popieriaus. užstrigę ant popieriaus, garsiai papasakoja sienai. naujas formatas dažnai parodo spragą, kurios jie nematė."
+   },
+   "pl": {
+    "titre": "zmiana formatu",
+    "texte": "kiedy utkną przy ekranie, przechodzą na papier. kiedy utkną na papierze, mówią to na głos do ściany. nowy format często pokazuje lukę, której nie widzieli."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/oncle-moine.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the words first",
+    "texte": "before learning a new field, they learn its twenty key words. half of what makes a subject feel hard is vocabulary nobody bothered to explain."
+   },
+   "sr": {
+    "titre": "prvo reči",
+    "texte": "pre nego što počnu da uče novu oblast, nauče njenih dvadeset ključnih reči. pola onoga zbog čega neka tema deluje teško su reči koje niko nije objasnio."
+   },
+   "hu": {
+    "titre": "először a szavak",
+    "texte": "mielőtt belekezdenének egy új területbe, megtanulják a húsz kulcsszavát. ami egy témát nehéznek mutat, annak a fele olyan szókincs, amit senki sem magyarázott el."
+   },
+   "it": {
+    "titre": "prima le parole",
+    "texte": "prima di studiare un campo nuovo, imparano le sue venti parole chiave. metà di ciò che fa sembrare difficile una materia è un vocabolario che nessuno si è preso la briga di spiegare."
+   },
+   "ro": {
+    "titre": "întâi cuvintele",
+    "texte": "înainte să învețe un domeniu nou, învață cele douăzeci de cuvinte-cheie ale lui. jumătate din ce face o materie să pară grea e vocabularul pe care nu l-a explicat nimeni."
+   },
+   "de": {
+    "titre": "erst die Wörter",
+    "texte": "bevor sie ein neues Gebiet lernen, lernen sie seine zwanzig Schlüsselwörter. die Hälfte dessen, was ein Fach schwer wirken lässt, ist Vokabular, das nie jemand erklärt hat."
+   },
+   "tr": {
+    "titre": "önce kelimeler",
+    "texte": "yeni bir alanı öğrenmeden önce onun yirmi anahtar kelimesini öğrenirler. bir konuyu zor gösterenin yarısı, kimsenin açıklama zahmetine girmediği kelimelerdir."
+   },
+   "lv": {
+    "titre": "vispirms vārdi",
+    "texte": "pirms apgūt jaunu jomu, viņi iemācās tās divdesmit atslēgvārdus. puse no tā, kas liek priekšmetam šķist grūtam, ir vārdi, kurus neviens nav paskaidrojis."
+   },
+   "pt-BR": {
+    "titre": "primeiro as palavras",
+    "texte": "antes de aprender uma área nova, eles aprendem as vinte palavras-chave dela. metade do que faz uma matéria parecer difícil é vocabulário que ninguém se deu ao trabalho de explicar."
+   },
+   "sk": {
+    "titre": "najprv slová",
+    "texte": "skôr než sa pustia do novej oblasti, naučia sa jej dvadsať kľúčových slov. polovica toho, prečo sa predmet zdá ťažký, je slovník, ktorý nikto nevysvetlil."
+   },
+   "cs": {
+    "titre": "nejdřív slova",
+    "texte": "než se pustí do nového oboru, naučí se jeho dvacet klíčových slov. polovina toho, proč se předmět zdá těžký, je slovník, který nikdo nevysvětlil."
+   },
+   "hr": {
+    "titre": "prvo riječi",
+    "texte": "prije nego što počnu učiti novo područje, nauče njegovih dvadeset ključnih riječi. pola onoga zbog čega tema djeluje teško su riječi koje nitko nije objasnio."
+   },
+   "lt": {
+    "titre": "pirmiausia žodžiai",
+    "texte": "prieš mokydamiesi naujos srities, jie išmoksta dvidešimt jos raktinių žodžių. pusė to, kas daro dalyką sunkiu, yra žodynas, kurio niekas nepasivargino paaiškinti."
+   },
+   "pl": {
+    "titre": "najpierw słowa",
+    "texte": "zanim zaczną uczyć się nowej dziedziny, poznają jej dwadzieścia kluczowych słów. połowa tego, co sprawia, że temat wydaje się trudny, to słownictwo, którego nikt nie wyjaśnił."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/matin-ete-fontainebleau.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the smallest next step",
+    "texte": "a big goal makes them freeze, so they shrink it until the next step is almost silly: open the file, write one line. momentum does the rest."
+   },
+   "sr": {
+    "titre": "najmanji sledeći korak",
+    "texte": "veliki cilj ih ukoči, pa ga smanjuju dok sledeći korak ne postane skoro smešan: otvori fajl, napiši jedan red. zalet uradi ostalo."
+   },
+   "hu": {
+    "titre": "a legkisebb következő lépés",
+    "texte": "egy nagy cél megbénítja őket, ezért addig kicsinyítik, amíg a következő lépés szinte nevetséges: nyisd meg a fájlt, írj egy sort. a lendület elvégzi a többit."
+   },
+   "it": {
+    "titre": "il passo più piccolo",
+    "texte": "un grande obiettivo li blocca, quindi lo rimpiccioliscono finché il passo successivo è quasi ridicolo: apri il file, scrivi una riga. lo slancio fa il resto."
+   },
+   "ro": {
+    "titre": "cel mai mic pas următor",
+    "texte": "un obiectiv mare îi blochează, așa că îl micșorează până când pasul următor e aproape caraghios: deschide fișierul, scrie un rând. avântul face restul."
+   },
+   "de": {
+    "titre": "der kleinste nächste Schritt",
+    "texte": "ein großes Ziel lässt sie erstarren, also schrumpfen sie es, bis der nächste Schritt fast albern ist: Datei öffnen, eine Zeile schreiben. der Schwung erledigt den Rest."
+   },
+   "tr": {
+    "titre": "en küçük sonraki adım",
+    "texte": "büyük bir hedef onları dondurur, bu yüzden bir sonraki adım neredeyse komik olana kadar küçültürler: dosyayı aç, bir satır yaz. gerisini ivme halleder."
+   },
+   "lv": {
+    "titre": "mazākais nākamais solis",
+    "texte": "liels mērķis viņus sastindzina, tāpēc viņi to samazina, līdz nākamais solis ir gandrīz smieklīgs: atver failu, uzraksti vienu rindu. pārējo izdara ieskrējiens."
+   },
+   "pt-BR": {
+    "titre": "o menor próximo passo",
+    "texte": "um objetivo grande trava eles, então eles diminuem até o próximo passo ficar quase bobo: abrir o arquivo, escrever uma linha. o embalo faz o resto."
+   },
+   "sk": {
+    "titre": "najmenší ďalší krok",
+    "texte": "veľký cieľ ich zablokuje, tak ho zmenšujú, kým ďalší krok nie je skoro smiešny: otvor súbor, napíš jeden riadok. zvyšok urobí rozbeh."
+   },
+   "cs": {
+    "titre": "nejmenší další krok",
+    "texte": "velký cíl je zablokuje, tak ho zmenšují, dokud další krok není skoro směšný: otevři soubor, napiš jeden řádek. zbytek udělá rozjezd."
+   },
+   "hr": {
+    "titre": "najmanji sljedeći korak",
+    "texte": "veliki cilj ih ukoči, pa ga smanjuju dok sljedeći korak ne postane gotovo smiješan: otvori datoteku, napiši jedan red. zalet napravi ostalo."
+   },
+   "lt": {
+    "titre": "mažiausias kitas žingsnis",
+    "texte": "didelis tikslas juos sustingdo, todėl jie jį mažina, kol kitas žingsnis tampa beveik juokingas: atsidaryk failą, parašyk vieną eilutę. likusį darbą atlieka įsibėgėjimas."
+   },
+   "pl": {
+    "titre": "najmniejszy następny krok",
+    "texte": "duży cel ich paraliżuje, więc zmniejszają go, aż następny krok jest prawie śmieszny: otwórz plik, napisz jedną linijkę. resztę robi rozpęd."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/garcon-rouge-goya.jpg",
+   "en": {
+    "titre": "seeing the light",
+    "texte": "they notice how the light falls in a room, on a face, on a glass. it's what happens when you look at one painting and its story every day for a while."
+   },
+   "sr": {
+    "titre": "videti svetlo",
+    "texte": "primećuju kako svetlo pada u sobi, na lice, na čašu. to se desi kad neko vreme svakog dana gledaš jednu sliku i čitaš njenu priču."
+   },
+   "hu": {
+    "titre": "meglátni a fényt",
+    "texte": "észreveszik, hogyan esik a fény egy szobában, egy arcon, egy poháron. ez történik, ha egy ideig minden nap megnézel egy festményt és elolvasod a történetét."
+   },
+   "it": {
+    "titre": "vedere la luce",
+    "texte": "notano come cade la luce in una stanza, su un viso, su un bicchiere. succede quando per un po' guardi ogni giorno un quadro e la sua storia."
+   },
+   "ro": {
+    "titre": "să vezi lumina",
+    "texte": "observă cum cade lumina într-o cameră, pe un chip, pe un pahar. asta se întâmplă când o vreme te uiți în fiecare zi la un tablou și îi citești povestea."
+   },
+   "de": {
+    "titre": "das Licht sehen",
+    "texte": "sie bemerken, wie das Licht in einen Raum fällt, auf ein Gesicht, auf ein Glas. das passiert, wenn man eine Zeit lang jeden Tag ein Gemälde und seine Geschichte anschaut."
+   },
+   "tr": {
+    "titre": "ışığı görmek",
+    "texte": "ışığın bir odaya, bir yüze, bir bardağa nasıl düştüğünü fark ederler. bir süre her gün bir tabloya bakıp hikâyesini okuyunca olan budur."
+   },
+   "lv": {
+    "titre": "redzēt gaismu",
+    "texte": "viņi pamana, kā gaisma krīt istabā, uz sejas, uz glāzes. tā notiek, ja kādu laiku katru dienu skaties uz vienu gleznu un izlasi tās stāstu."
+   },
+   "pt-BR": {
+    "titre": "enxergar a luz",
+    "texte": "eles percebem como a luz cai num cômodo, num rosto, num copo. é o que acontece quando você olha uma pintura e lê a história dela todo dia por um tempo."
+   },
+   "sk": {
+    "titre": "vidieť svetlo",
+    "texte": "všímajú si, ako dopadá svetlo do izby, na tvár, na pohár. to sa stane, keď sa nejaký čas každý deň pozrieš na jeden obraz a prečítaš si jeho príbeh."
+   },
+   "cs": {
+    "titre": "vidět světlo",
+    "texte": "všímají si, jak dopadá světlo do pokoje, na tvář, na sklenici. to se stane, když se nějakou dobu každý den podíváš na jeden obraz a přečteš si jeho příběh."
+   },
+   "hr": {
+    "titre": "vidjeti svjetlo",
+    "texte": "primjećuju kako svjetlo pada u sobi, na lice, na čašu. to se dogodi kad neko vrijeme svaki dan gledaš jednu sliku i čitaš njezinu priču."
+   },
+   "lt": {
+    "titre": "matyti šviesą",
+    "texte": "jie pastebi, kaip šviesa krinta kambaryje, ant veido, ant stiklinės. taip nutinka, kai kurį laiką kasdien pažiūri į vieną paveikslą ir perskaitai jo istoriją."
+   },
+   "pl": {
+    "titre": "widzieć światło",
+    "texte": "zauważają, jak światło pada w pokoju, na twarz, na szklankę. tak się dzieje, kiedy przez jakiś czas codziennie patrzysz na jeden obraz i czytasz jego historię."
+   }
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "id": "mm-o078",
+ "titre": "Morning routine ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "morning routine habits, ranked by how your day goes after #morningroutine #mentalmaxxing #tierlist #selfimprovement",
+  "it": "abitudini del mattino, in base a come va la giornata dopo #routinemattutina #mentalmaxxing #tierlist #crescitapersonale",
+  "es": "hábitos de mañana, según cómo te va el día después #rutinademañana #mentalmaxxing #tierlist #superacionpersonal",
+  "pt-BR": "hábitos da manhã, por como seu dia vai depois #rotinadamanha #mentalmaxxing #tierlist #desenvolvimentopessoal"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/5",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "morning routine",
+   "it": "routine",
+   "es": "",
+   "pt-BR": "rotina"
+  },
+  "gros": {
+   "en": "ranked",
+   "it": "mattutina",
+   "es": "rutina",
+   "pt-BR": "da manhã"
+  },
+  "bas": {
+   "en": "(be honest)",
+   "it": "classificata",
+   "es": "de mañana, rankeada",
+   "pt-BR": "ranqueada"
+  },
+  "edition": {
+   "en": "5am club edition",
+   "it": "edizione 5am club",
+   "es": "edición 5am club",
+   "pt-BR": "edição 5am club"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "titre_haut"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my morning",
+  "it": "vota la mia mattina",
+  "es": "califica mi mañana",
+  "pt-BR": "avalia minha manhã"
+ },
+ "pied": {
+  "en": "what’s the first thing you do?",
+  "it": "qual è la prima cosa che fai?",
+  "es": "¿qué es lo primero que haces?",
+  "pt-BR": "qual é a primeira coisa que você faz?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "god tier",
+    "it": "livello dio",
+    "es": "nivel dios",
+    "pt-BR": "nível deus"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "a phone-free|morning",
+      "it": "una mattina|senza telefono",
+      "es": "una mañana|sin móvil",
+      "pt-BR": "uma manhã|sem celular"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      452,
+      245,
+      154,
+      154
+     ],
+     "t": {
+      "en": "morning|sunlight",
+      "it": "sole del|mattino",
+      "es": "sol de|la mañana",
+      "pt-BR": "sol|da manhã"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "drinking|water",
+      "it": "bere|acqua",
+      "es": "beber|agua",
+      "pt-BR": "beber|água"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "it": "ottimo",
+    "es": "genial",
+    "pt-BR": "ótimo"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "a few|push-ups",
+      "it": "qualche|flessione",
+      "es": "unas|flexiones",
+      "pt-BR": "umas|flexões"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "it": "doccia fredda",
+      "es": "ducha fría",
+      "pt-BR": "banho gelado"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      5,
+      185,
+      195
+     ],
+     "t": {
+      "en": "a good|breakfast",
+      "it": "una buona|colazione",
+      "es": "un buen|desayuno",
+      "pt-BR": "um bom|café da manhã"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "it": "stretching",
+      "es": "estirar",
+      "pt-BR": "alongamento"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "it": "buono",
+    "es": "bien",
+    "pt-BR": "bom"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "it": "una breve|camminata",
+      "es": "un paseo|corto",
+      "pt-BR": "uma caminhada|curta"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "making a plan",
+      "it": "fare un piano",
+      "es": "hacer un plan",
+      "pt-BR": "fazer um plano"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "it": "un solo caffè",
+      "es": "un solo café",
+      "pt-BR": "um café só"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "10 pages",
+      "it": "10 pagine",
+      "es": "10 páginas",
+      "pt-BR": "10 páginas"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "it": "mah",
+    "es": "meh",
+    "pt-BR": "meh"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "espresso",
+      "it": "espresso",
+      "es": "espresso",
+      "pt-BR": "espresso"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "it": "un podcast",
+      "es": "un podcast",
+      "pt-BR": "um podcast"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "long shower",
+      "it": "doccia lunga",
+      "es": "ducha larga",
+      "pt-BR": "banho longo"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "it": "video|motivazionali",
+      "es": "vídeos de|motivación",
+      "pt-BR": "vídeos de|motivação"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "bad",
+    "it": "male",
+    "es": "mal",
+    "pt-BR": "ruim"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping|till 11",
+      "it": "dormire|fino alle 11",
+      "es": "dormir|hasta las 11",
+      "pt-BR": "dormir|até 11h"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "loud music",
+      "it": "musica|a palla",
+      "es": "música|a tope",
+      "pt-BR": "música alta"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking|the news",
+      "it": "leggere|le news",
+      "es": "mirar|las noticias",
+      "pt-BR": "checar|notícias"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "it": "zucchero",
+      "es": "azúcar",
+      "pt-BR": "açúcar"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "ruins the day",
+   "it": "rovina la giornata",
+   "es": "arruina el día",
+   "pt-BR": "estraga o dia"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "it": "reel a letto",
+     "es": "reels en la cama",
+     "pt-BR": "reels na cama"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "it": "doomscrolling",
+     "es": "doomscrolling",
+     "pt-BR": "doomscrolling"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "“just one”|reel",
+     "it": "“solo un”|reel",
+     "es": "“solo un”|reel",
+     "pt-BR": "“só um”|reel"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 19/11 : full test, accroche « X ranked » (forme de @mentalapp), thème matin. Langues en, it, es, pt-BR ; couverture propre à chaque langue (en classique lever de soleil, it collage café, es titre_haut sommeil, pt-BR classique haltères). cta B (dernière case du S+)."
+}

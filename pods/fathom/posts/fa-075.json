@@ -1,0 +1,109 @@
+{
+ "id": "fa-075",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Money Rules Worth Knowing Early"
+ },
+ "legendes": {
+  "en": "3 Money Rules Worth Knowing Early #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7541284794651527966"
+ },
+ "notes": "cta C, Sophia en 3e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : the 50/30/20 rule, how compound interest works, build an emergency fund. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 MONEY RULES",
+       "bronze": true
+      }
+     ],
+     "WORTH KNOWING",
+     [
+      {
+       "t": "EARLY",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE 50/30/20",
+     "RULE"
+    ],
+    "video": {
+     "id": "HQzoZfc3GwQ",
+     "titre": "How To Manage Your Money (50/30/20 Rule)",
+     "chaine": "Marko - WhiteBoard Finance",
+     "vues": "4.1M views",
+     "date": "7 years ago",
+     "duree": "7:08",
+     "avatar": "https://yt3.ggpht.com/h2F7mSJ7h7OyuL0ptZncQmEOwkNfFHAuVbhA7XhyTf7sukW7e_M9uZTGPlSMR6vNfYrvrF7H6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW COMPOUND",
+     "INTEREST WORKS"
+    ],
+    "video": {
+     "id": "wf91rEGw88Q",
+     "titre": "What Is Compound Interest? | Investopedia",
+     "chaine": "Investopedia",
+     "vues": "2.1M views",
+     "date": "13 years ago",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCZDgY285VwOSZiiFRNPUqcFAtA7qXu7QXHvD1YSnzoOU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN ONE NEW",
+     "THING A DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BUILD AN",
+     "EMERGENCY FUND"
+    ],
+    "video": {
+     "id": "tVGJqaOkqac",
+     "titre": "Emergency Funds 101: You’re Screwed If You Don’t Have One",
+     "chaine": "George Kamel",
+     "vues": "183K views",
+     "date": "3 years ago",
+     "duree": "10:16",
+     "avatar": "https://yt3.ggpht.com/OO7y6SPAmgnh6b58IBe8dybH3pYoSknF7VRc8I3ZMaQeFwYYXXY6gInHsHR3SCVBO3yhPJamyg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

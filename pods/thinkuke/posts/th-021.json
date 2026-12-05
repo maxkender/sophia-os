@@ -1,0 +1,532 @@
+{
+ "id": "th-021",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "6 niche habits of highly intelligent people (variante : people with a great memory)"
+ },
+ "titre": {
+  "en": "6 niche habits of people with a great memory",
+  "sr": "6 neobičnih navika ljudi sa odličnim pamćenjem",
+  "hu": "a kiváló memóriájú emberek 6 különös szokása",
+  "it": "6 abitudini di nicchia di chi ha un'ottima memoria",
+  "ro": "6 obiceiuri de nișă ale oamenilor cu memorie bună",
+  "de": "6 ungewöhnliche Gewohnheiten von Gedächtniskünstlern",
+  "tr": "hafızası güçlü insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi cilvēkiem ar lielisku atmiņu",
+  "pt-BR": "6 hábitos de nicho de quem tem ótima memória",
+  "sk": "6 netypických zvykov ľudí s výbornou pamäťou",
+  "cs": "6 netypických zvyků lidí s výbornou pamětí",
+  "hr": "6 neobičnih navika ljudi s odličnim pamćenjem",
+  "lt": "6 neįprasti puikios atminties žmonių įpročiai",
+  "pl": "6 niszowych nawyków ludzi ze świetną pamięcią"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (4/12, demande du chef des podz : stock sous 7 jours) dans la famille prouvée « N niche habits of … », variante neuve « people with a great memory ». Habitudes à nous. Source : la méthode des lieux (palais de mémoire), Cicéron, De oratore II, 351-354, qui l'attribue à Simonide de Céos. Artura en dernière habitude (« a story for every painting »). Aucun conseil de santé. 14 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/oeuvres/nature-morte-jambon.jpg": {
+   "musee": "The Met",
+   "id": "437513",
+   "titre": "Still Life with Ham",
+   "artiste": "Philippe Rousseau",
+   "date": "1870s",
+   "url": "https://www.metmuseum.org/art/collection/search/437513"
+  },
+  "images/oeuvres/allee-arbres.jpg": {
+   "musee": "The Met",
+   "id": "435975",
+   "titre": "A Lane through the Trees",
+   "artiste": "Camille Corot",
+   "date": "ca. 1870–73",
+   "url": "https://www.metmuseum.org/art/collection/search/435975"
+  },
+  "images/oeuvres/jeune-femme-de-vos.jpg": {
+   "musee": "The Met",
+   "id": "437918",
+   "titre": "Portrait of a Young Woman",
+   "artiste": "Cornelis de Vos",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437918"
+  },
+  "images/oeuvres/portejoie-seine.jpg": {
+   "musee": "The Met",
+   "id": "436088",
+   "titre": "Portejoie on the Seine",
+   "artiste": "Charles-François Daubigny",
+   "date": "1858 or 1868",
+   "url": "https://www.metmuseum.org/art/collection/search/436088"
+  },
+  "images/oeuvres/fleurs-fruits-fantin.jpg": {
+   "musee": "The Met",
+   "id": "436293",
+   "titre": "Still Life with Flowers and Fruit",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1866",
+   "url": "https://www.metmuseum.org/art/collection/search/436293"
+  },
+  "images/oeuvres/bords-oise.jpg": {
+   "musee": "The Met",
+   "id": "436080",
+   "titre": "The Banks of the Oise",
+   "artiste": "Charles-François Daubigny",
+   "date": "1863",
+   "url": "https://www.metmuseum.org/art/collection/search/436080"
+  },
+  "images/oeuvres/jeune-femme-holbein.jpg": {
+   "musee": "The Met",
+   "id": "436667",
+   "titre": "Portrait of a Young Woman",
+   "artiste": "Hans Holbein the Younger",
+   "date": "ca. 1540–45",
+   "url": "https://www.metmuseum.org/art/collection/search/436667"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/nature-morte-jambon.jpg",
+   "en": {
+    "titre": "6 niche habits of\npeople with a great memory",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\nljudi sa odličnim pamćenjem",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "a kiváló memóriájú emberek\n6 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndi chi ha un'ottima memoria",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale oamenilor cu memorie bună",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\nvon Gedächtniskünstlern",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "hafızası güçlü\ninsanların 6 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\ncilvēkiem ar lielisku atmiņu",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde quem tem ótima memória",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nľudí s výbornou pamäťou",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\nlidí s výbornou pamětí",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\nljudi s odličnim pamćenjem",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti puikios atminties\nžmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\nludzi ze świetną pamięcią",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/allee-arbres.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the memory palace",
+    "texte": "to remember a list, they place each item somewhere along a route they know by heart, like their own home. the trick is ancient: cicero credits it to the greek poet simonides."
+   },
+   "sr": {
+    "titre": "palata pamćenja",
+    "texte": "da bi zapamtili spisak, svaku stavku smeste negde duž puta koji znaju napamet, recimo po svom stanu. trik je star: ciceron ga pripisuje grčkom pesniku simonidu."
+   },
+   "hu": {
+    "titre": "az emlékpalota",
+    "texte": "hogy megjegyezzenek egy listát, minden elemét elhelyezik egy jól ismert útvonal mentén, például a lakásukban. a trükk ősi: cicero a görög költőnek, szimónidésznek tulajdonítja."
+   },
+   "it": {
+    "titre": "il palazzo della memoria",
+    "texte": "per ricordare una lista, mettono ogni voce in un punto di un percorso che conoscono a memoria, come casa loro. il trucco è antico: cicerone lo attribuisce al poeta greco simonide."
+   },
+   "ro": {
+    "titre": "palatul memoriei",
+    "texte": "ca să rețină o listă, așază fiecare element undeva pe un traseu pe care îl știu pe de rost, cum ar fi propria casă. trucul e antic: cicero îl atribuie poetului grec simonide."
+   },
+   "de": {
+    "titre": "der Gedächtnispalast",
+    "texte": "um sich eine Liste zu merken, legen sie jeden Punkt an eine Stelle auf einem Weg, den sie auswendig kennen, etwa ihre Wohnung. der Trick ist uralt: Cicero schreibt ihn dem griechischen Dichter Simonides zu."
+   },
+   "tr": {
+    "titre": "hafıza sarayı",
+    "texte": "bir listeyi hatırlamak için her maddeyi ezbere bildikleri bir yol boyunca, mesela kendi evlerinde bir yere yerleştirirler. bu hile çok eskidir: cicero onu yunan şair simonides'e atfeder."
+   },
+   "lv": {
+    "titre": "atmiņas pils",
+    "texte": "lai atcerētos sarakstu, viņi katru punktu novieto kādā vietā maršrutā, ko zina no galvas, piemēram, savās mājās. triks ir sens: cicerons to piedēvē grieķu dzejniekam simonīdam."
+   },
+   "pt-BR": {
+    "titre": "o palácio da memória",
+    "texte": "para lembrar uma lista, eles colocam cada item em algum ponto de um caminho que conhecem de cor, como a própria casa. o truque é antigo: cícero o atribui ao poeta grego simônides."
+   },
+   "sk": {
+    "titre": "palác pamäti",
+    "texte": "aby si zapamätali zoznam, každú položku umiestnia niekam na trase, ktorú poznajú naspamäť, napríklad vo svojom byte. trik je prastarý: cicero ho pripisuje gréckemu básnikovi simonidovi."
+   },
+   "cs": {
+    "titre": "palác paměti",
+    "texte": "aby si zapamatovali seznam, každou položku umístí někam na trase, kterou znají nazpaměť, třeba ve svém bytě. trik je prastarý: cicero ho připisuje řeckému básníkovi simónidovi."
+   },
+   "hr": {
+    "titre": "palača pamćenja",
+    "texte": "da bi zapamtili popis, svaku stavku smjeste negdje duž puta koji znaju napamet, recimo po svom stanu. trik je star: ciceron ga pripisuje grčkom pjesniku simonidu."
+   },
+   "lt": {
+    "titre": "atminties rūmai",
+    "texte": "norėdami įsiminti sąrašą, kiekvieną punktą jie padeda kur nors maršrute, kurį žino mintinai, pavyzdžiui, savo namuose. gudrybė sena: ciceronas ją priskiria graikų poetui simonidui."
+   },
+   "pl": {
+    "titre": "pałac pamięci",
+    "texte": "żeby zapamiętać listę, każdą rzecz umieszczają gdzieś na trasie, którą znają na pamięć, na przykład w swoim mieszkaniu. sztuczka jest starożytna: cyceron przypisuje ją greckiemu poecie symonidesowi."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/jeune-femme-de-vos.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "a name, three times",
+    "texte": "when they meet someone, they say the name back right away, use it once in the conversation and once to say goodbye. a week later they still remember it."
+   },
+   "sr": {
+    "titre": "ime, tri puta",
+    "texte": "kad upoznaju nekoga, odmah ponove ime, upotrebe ga jednom u razgovoru i jednom na rastanku. nedelju dana kasnije ga još pamte."
+   },
+   "hu": {
+    "titre": "egy név háromszor",
+    "texte": "amikor megismernek valakit, rögtön visszamondják a nevét, egyszer használják a beszélgetésben, és egyszer búcsúzáskor. egy hét múlva is emlékeznek rá."
+   },
+   "it": {
+    "titre": "un nome, tre volte",
+    "texte": "quando conoscono qualcuno, ripetono subito il nome, lo usano una volta nella conversazione e una volta per salutare. una settimana dopo se lo ricordano ancora."
+   },
+   "ro": {
+    "titre": "un nume, de trei ori",
+    "texte": "când cunosc pe cineva, repetă numele imediat, îl folosesc o dată în conversație și o dată la despărțire. după o săptămână încă și-l amintesc."
+   },
+   "de": {
+    "titre": "ein Name, dreimal",
+    "texte": "wenn sie jemanden kennenlernen, wiederholen sie den Namen sofort, benutzen ihn einmal im Gespräch und einmal zum Abschied. eine Woche später wissen sie ihn noch."
+   },
+   "tr": {
+    "titre": "bir isim, üç kez",
+    "texte": "biriyle tanıştıklarında ismini hemen tekrar eder, sohbette bir kez ve vedalaşırken bir kez kullanırlar. bir hafta sonra hâlâ hatırlarlar."
+   },
+   "lv": {
+    "titre": "vārds trīs reizes",
+    "texte": "iepazīstoties ar kādu, viņi uzreiz atkārto vārdu, vienreiz to izmanto sarunā un vienreiz atvadoties. pēc nedēļas viņi to joprojām atceras."
+   },
+   "pt-BR": {
+    "titre": "um nome, três vezes",
+    "texte": "quando conhecem alguém, repetem o nome na hora, usam uma vez na conversa e outra na despedida. uma semana depois ainda lembram."
+   },
+   "sk": {
+    "titre": "meno trikrát",
+    "texte": "keď niekoho spoznajú, hneď meno zopakujú, raz ho použijú v rozhovore a raz pri lúčení. o týždeň si ho stále pamätajú."
+   },
+   "cs": {
+    "titre": "jméno třikrát",
+    "texte": "když někoho poznají, hned jméno zopakují, jednou ho použijí v rozhovoru a jednou při loučení. za týden si ho pořád pamatují."
+   },
+   "hr": {
+    "titre": "ime, tri puta",
+    "texte": "kad upoznaju nekoga, odmah ponove ime, upotrijebe ga jednom u razgovoru i jednom na rastanku. tjedan dana poslije još ga pamte."
+   },
+   "lt": {
+    "titre": "vardas tris kartus",
+    "texte": "susipažinę su kuo nors, jie iškart pakartoja vardą, vieną kartą pavartoja jį pokalbyje ir dar kartą atsisveikindami. po savaitės vis dar prisimena."
+   },
+   "pl": {
+    "titre": "imię trzy razy",
+    "texte": "kiedy kogoś poznają, od razu powtarzają imię, używają go raz w rozmowie i raz na pożegnanie. tydzień później wciąż je pamiętają."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/portejoie-seine.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the evening replay",
+    "texte": "before falling asleep, they replay the day in order, from breakfast to now, in two minutes. the details they can't find are the ones they weren't paying attention to."
+   },
+   "sr": {
+    "titre": "večernje premotavanje",
+    "texte": "pre spavanja premotaju dan redom, od doručka do sada, za dva minuta. detalji koje ne mogu da nađu su oni na koje nisu obraćali pažnju."
+   },
+   "hu": {
+    "titre": "esti visszajátszás",
+    "texte": "elalvás előtt két perc alatt sorban visszajátsszák a napot, a reggelitől mostanáig. azok a részletek hiányoznak, amikre nem figyeltek."
+   },
+   "it": {
+    "titre": "il replay della sera",
+    "texte": "prima di dormire ripercorrono la giornata in ordine, dalla colazione a ora, in due minuti. i dettagli che non ritrovano sono quelli a cui non facevano attenzione."
+   },
+   "ro": {
+    "titre": "reluarea de seară",
+    "texte": "înainte să adoarmă, derulează ziua în ordine, de la micul dejun până acum, în două minute. detaliile pe care nu le găsesc sunt cele la care nu au fost atenți."
+   },
+   "de": {
+    "titre": "der Tag im Zeitraffer",
+    "texte": "vor dem Einschlafen spielen sie den Tag in zwei Minuten der Reihe nach ab, vom Frühstück bis jetzt. die Details, die fehlen, sind die, auf die sie nicht geachtet haben."
+   },
+   "tr": {
+    "titre": "akşam tekrarı",
+    "texte": "uyumadan önce günü sırayla, kahvaltıdan şu ana kadar iki dakikada yeniden oynatırlar. bulamadıkları ayrıntılar, dikkat etmedikleri ayrıntılardır."
+   },
+   "lv": {
+    "titre": "vakara atkārtojums",
+    "texte": "pirms aizmigšanas viņi divās minūtēs pēc kārtas atkārto dienu, no brokastīm līdz šim brīdim. detaļas, ko viņi neatrod, ir tās, kurām viņi nepievērsa uzmanību."
+   },
+   "pt-BR": {
+    "titre": "o replay da noite",
+    "texte": "antes de dormir, eles repassam o dia em ordem, do café da manhã até agora, em dois minutos. os detalhes que faltam são justamente aqueles em que não prestaram atenção."
+   },
+   "sk": {
+    "titre": "večerné pretáčanie",
+    "texte": "pred spaním si za dve minúty po poradí pretočia deň, od raňajok až doteraz. detaily, ktoré nevedia nájsť, sú tie, ktorým nevenovali pozornosť."
+   },
+   "cs": {
+    "titre": "večerní přetáčení",
+    "texte": "před spaním si za dvě minuty popořadě přetočí den, od snídaně až do teď. detaily, které nemůžou najít, jsou ty, kterým nevěnovali pozornost."
+   },
+   "hr": {
+    "titre": "večernje premotavanje",
+    "texte": "prije spavanja za dvije minute redom premotaju dan, od doručka do sada. detalji koje ne mogu pronaći oni su na koje nisu obraćali pažnju."
+   },
+   "lt": {
+    "titre": "vakaro peržiūra",
+    "texte": "prieš užmigdami jie per dvi minutes iš eilės peržiūri dieną, nuo pusryčių iki dabar. detalės, kurių neranda, yra tos, į kurias nekreipė dėmesio."
+   },
+   "pl": {
+    "titre": "wieczorna powtórka",
+    "texte": "przed snem w dwie minuty odtwarzają dzień po kolei, od śniadania do teraz. szczegóły, których nie mogą znaleźć, to te, na które nie zwracali uwagi."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/fleurs-fruits-fantin.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "a hook for every new fact",
+    "texte": "they never store a fact alone. they tie it to something they already know: a date to a birthday, a name to a song. new things stick to old things."
+   },
+   "sr": {
+    "titre": "kuka za svaku novu činjenicu",
+    "texte": "nikad ne pamte činjenicu samu. vežu je za nešto što već znaju: datum za rođendan, ime za pesmu. novo se lepi za staro."
+   },
+   "hu": {
+    "titre": "egy kapocs minden új tényhez",
+    "texte": "sosem jegyeznek meg egy tényt magában. hozzákötik valamihez, amit már tudnak: egy dátumot egy születésnaphoz, egy nevet egy dalhoz. az új a régihez tapad."
+   },
+   "it": {
+    "titre": "un gancio per ogni fatto nuovo",
+    "texte": "non memorizzano mai un fatto da solo. lo legano a qualcosa che sanno già: una data a un compleanno, un nome a una canzone. il nuovo si attacca al vecchio."
+   },
+   "ro": {
+    "titre": "un cârlig pentru fiecare fapt nou",
+    "texte": "nu rețin niciodată un fapt izolat. îl leagă de ceva ce știu deja: o dată de o zi de naștere, un nume de un cântec. noul se lipește de vechi."
+   },
+   "de": {
+    "titre": "ein Haken für jede neue Info",
+    "texte": "sie merken sich nie eine Tatsache allein. sie knüpfen sie an etwas, das sie schon wissen: ein Datum an einen Geburtstag, einen Namen an ein Lied. Neues haftet an Altem."
+   },
+   "tr": {
+    "titre": "her yeni bilgiye bir kanca",
+    "texte": "bir bilgiyi asla tek başına akılda tutmazlar. onu zaten bildikleri bir şeye bağlarlar: bir tarihi bir doğum gününe, bir ismi bir şarkıya. yeni olan eskiye yapışır."
+   },
+   "lv": {
+    "titre": "āķis katram jaunam faktam",
+    "texte": "viņi nekad neiegaumē faktu atsevišķi. viņi to piesaista kaut kam, ko jau zina: datumu dzimšanas dienai, vārdu dziesmai. jaunais pielīp vecajam."
+   },
+   "pt-BR": {
+    "titre": "um gancho para cada fato novo",
+    "texte": "eles nunca guardam um fato sozinho. ligam a algo que já sabem: uma data a um aniversário, um nome a uma música. o novo gruda no antigo."
+   },
+   "sk": {
+    "titre": "háčik pre každý nový fakt",
+    "texte": "nikdy si nepamätajú fakt osamote. naviažu ho na niečo, čo už vedia: dátum na narodeniny, meno na pesničku. nové sa lepí na staré."
+   },
+   "cs": {
+    "titre": "háček pro každý nový fakt",
+    "texte": "nikdy si nepamatují fakt osamoceně. navážou ho na něco, co už znají: datum na narozeniny, jméno na písničku. nové se lepí na staré."
+   },
+   "hr": {
+    "titre": "kuka za svaku novu činjenicu",
+    "texte": "nikad ne pamte činjenicu samu. vežu je za nešto što već znaju: datum za rođendan, ime za pjesmu. novo se lijepi za staro."
+   },
+   "lt": {
+    "titre": "kabliukas kiekvienam naujam faktui",
+    "texte": "jie niekada neįsimena fakto atskirai. jie jį pririša prie to, ką jau žino: datą prie gimtadienio, vardą prie dainos. nauja prilimpa prie seno."
+   },
+   "pl": {
+    "titre": "haczyk dla każdego faktu",
+    "texte": "nigdy nie zapamiętują faktu w pojedynkę. wiążą go z czymś, co już znają: datę z urodzinami, imię z piosenką. nowe przykleja się do starego."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/bords-oise.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a picture for every number",
+    "texte": "numbers don't stick, pictures do. so 2 becomes a swan, 8 a snowman, and a pin code turns into a tiny scene they can see with their eyes closed."
+   },
+   "sr": {
+    "titre": "slika za svaki broj",
+    "texte": "brojevi se ne pamte, slike da. zato 2 postaje labud, 8 sneško, a pin kod mala scena koju vide zatvorenih očiju."
+   },
+   "hu": {
+    "titre": "minden számhoz egy kép",
+    "texte": "a számok nem ragadnak meg, a képek igen. így a 2 hattyú lesz, a 8 hóember, a pinkód pedig egy kis jelenet, amit csukott szemmel is látnak."
+   },
+   "it": {
+    "titre": "un'immagine per ogni numero",
+    "texte": "i numeri non restano, le immagini sì. così il 2 diventa un cigno, l'8 un pupazzo di neve e un pin una piccola scena che vedono a occhi chiusi."
+   },
+   "ro": {
+    "titre": "o imagine pentru fiecare număr",
+    "texte": "cifrele nu se rețin, imaginile da. așa că 2 devine o lebădă, 8 un om de zăpadă, iar un pin o mică scenă pe care o văd cu ochii închiși."
+   },
+   "de": {
+    "titre": "ein Bild für jede Zahl",
+    "texte": "Zahlen bleiben nicht hängen, Bilder schon. also wird die 2 zum Schwan, die 8 zum Schneemann und eine PIN zu einer kleinen Szene, die sie mit geschlossenen Augen sehen."
+   },
+   "tr": {
+    "titre": "her sayıya bir resim",
+    "texte": "sayılar akılda kalmaz, resimler kalır. bu yüzden 2 bir kuğu, 8 bir kardan adam olur, bir şifre de gözleri kapalı görebildikleri küçük bir sahneye dönüşür."
+   },
+   "lv": {
+    "titre": "attēls katram skaitlim",
+    "texte": "skaitļi nepaliek prātā, attēli paliek. tāpēc 2 kļūst par gulbi, 8 par sniegavīru, un pin kods par mazu ainu, ko viņi redz ar aizvērtām acīm."
+   },
+   "pt-BR": {
+    "titre": "uma imagem para cada número",
+    "texte": "números não grudam, imagens sim. então o 2 vira um cisne, o 8 um boneco de neve, e uma senha vira uma pequena cena que eles veem de olhos fechados."
+   },
+   "sk": {
+    "titre": "obrázok pre každé číslo",
+    "texte": "čísla sa nezapamätajú, obrázky áno. a tak je 2 labuť, 8 snehuliak a pin malá scéna, ktorú vidia so zatvorenými očami."
+   },
+   "cs": {
+    "titre": "obrázek pro každé číslo",
+    "texte": "čísla se nezapamatují, obrázky ano. a tak je 2 labuť, 8 sněhulák a pin malá scéna, kterou vidí se zavřenýma očima."
+   },
+   "hr": {
+    "titre": "slika za svaki broj",
+    "texte": "brojevi se ne pamte, slike da. zato 2 postaje labud, 8 snjegović, a pin mala scena koju vide zatvorenih očiju."
+   },
+   "lt": {
+    "titre": "vaizdas kiekvienam skaičiui",
+    "texte": "skaičiai neįstringa, vaizdai įstringa. todėl 2 tampa gulbe, 8 – sniego seniu, o pin kodas – maža scena, kurią jie mato užsimerkę."
+   },
+   "pl": {
+    "titre": "obrazek dla każdej liczby",
+    "texte": "liczby nie zostają w głowie, obrazy tak. dlatego 2 staje się łabędziem, 8 bałwanem, a pin małą sceną, którą widzą z zamkniętymi oczami."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/jeune-femme-holbein.jpg",
+   "en": {
+    "titre": "a story for every painting",
+    "texte": "a painting alone is easy to forget. a painting with its story stays for years. one masterpiece and its story every morning, and by the end of the year there's a whole museum in their head."
+   },
+   "sr": {
+    "titre": "priča za svaku sliku",
+    "texte": "sliku samu lako je zaboraviti. sliku sa njenom pričom pamtiš godinama. jedno remek-delo i njegova priča svakog jutra, i do kraja godine u glavi imaju ceo muzej."
+   },
+   "hu": {
+    "titre": "minden festményhez egy történet",
+    "texte": "egy festményt önmagában könnyű elfelejteni. a történetével együtt évekig megmarad. minden reggel egy mestermű és a története, és az év végére egy egész múzeum van a fejükben."
+   },
+   "it": {
+    "titre": "una storia per ogni quadro",
+    "texte": "un quadro da solo si dimentica facilmente. un quadro con la sua storia resta per anni. un capolavoro e la sua storia ogni mattina, e a fine anno hanno un intero museo in testa."
+   },
+   "ro": {
+    "titre": "o poveste pentru fiecare tablou",
+    "texte": "un tablou singur se uită ușor. un tablou cu povestea lui rămâne ani de zile. o capodoperă și povestea ei în fiecare dimineață, iar la sfârșitul anului au un muzeu întreg în minte."
+   },
+   "de": {
+    "titre": "eine Geschichte zu jedem Bild",
+    "texte": "ein Gemälde allein vergisst man schnell. ein Gemälde mit seiner Geschichte bleibt jahrelang. jeden Morgen ein Meisterwerk und seine Geschichte, und am Jahresende haben sie ein ganzes Museum im Kopf."
+   },
+   "tr": {
+    "titre": "her tabloya bir hikâye",
+    "texte": "tek başına bir tablo kolayca unutulur. hikâyesiyle birlikte yıllarca akılda kalır. her sabah bir şaheser ve hikâyesi, yıl sonunda kafalarında koca bir müze olur."
+   },
+   "lv": {
+    "titre": "stāsts katrai gleznai",
+    "texte": "gleznu vienu pašu ir viegli aizmirst. gleznu ar tās stāstu atceras gadiem. katru rītu viens šedevrs un tā stāsts, un gada beigās viņiem galvā ir vesels muzejs."
+   },
+   "pt-BR": {
+    "titre": "uma história para cada quadro",
+    "texte": "um quadro sozinho é fácil de esquecer. um quadro com a sua história fica por anos. uma obra-prima e a sua história toda manhã, e no fim do ano eles têm um museu inteiro na cabeça."
+   },
+   "sk": {
+    "titre": "príbeh ku každému obrazu",
+    "texte": "samotný obraz sa ľahko zabudne. obraz s jeho príbehom zostane roky. každé ráno jedno majstrovské dielo a jeho príbeh a na konci roka majú v hlave celé múzeum."
+   },
+   "cs": {
+    "titre": "příběh ke každému obrazu",
+    "texte": "samotný obraz se snadno zapomene. obraz s jeho příběhem zůstane roky. každé ráno jedno mistrovské dílo a jeho příběh a na konci roku mají v hlavě celé muzeum."
+   },
+   "hr": {
+    "titre": "priča za svaku sliku",
+    "texte": "samu sliku lako je zaboraviti. sliku s njezinom pričom pamtiš godinama. jedno remek-djelo i njegova priča svako jutro, i do kraja godine u glavi imaju cijeli muzej."
+   },
+   "lt": {
+    "titre": "istorija kiekvienam paveikslui",
+    "texte": "vien paveikslą lengva pamiršti. paveikslas su savo istorija išlieka metų metus. kiekvieną rytą vienas šedevras ir jo istorija, o metų pabaigoje galvoje – visas muziejus."
+   },
+   "pl": {
+    "titre": "historia do każdego obrazu",
+    "texte": "sam obraz łatwo zapomnieć. obraz z jego historią zostaje na lata. co rano jedno arcydzieło i jego historia, a pod koniec roku mają w głowie całe muzeum."
+   }
+  }
+ ]
+}

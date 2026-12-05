@@ -1,0 +1,19 @@
+{
+ "nom": "baroque",
+ "slides": [
+  "images/source/7558113111946038551/2.jpg",
+  "images/source/7558113111946038551/3.jpg",
+  "images/source/7558113111946038551/4.jpg",
+  "images/source/7558113111946038551/5.jpg"
+ ],
+ "secours": [],
+ "zone": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "pixels_secours": 0,
+ "pixels_refaits": 13205,
+ "le": "2026-12-02"
+}

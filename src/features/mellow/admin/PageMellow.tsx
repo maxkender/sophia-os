@@ -293,6 +293,7 @@ function ResultatPaiement({ r, lignes, titre }: { r: ResultatPayer; lignes: Lign
     <div className="space-y-2 text-sm">
       <p className="font-medium">
         {titre} : {montant(r.total)} · {r.payees} payée{r.payees > 1 ? "s" : ""} · {r.en_attente} en attente · {r.erreurs} erreur{r.erreurs > 1 ? "s" : ""}
+        {r.pas_prets ? ` · ${r.pas_prets} pas prêt${r.pas_prets > 1 ? "s" : ""} (${montant(r.montant_pas_prets ?? 0)}, lundi suivant)` : ""}
       </p>
       {r.details.length > 0 && (
         <ul className="divide-y rounded-lg border text-xs">
@@ -303,11 +304,14 @@ function ResultatPaiement({ r, lignes, titre }: { r: ResultatPayer; lignes: Lign
                 {{
                   apercu: "partirait",
                   pas_sur_mellow: "pas sur Mellow : sautée",
+                  pas_pret: "pas prêt chez Mellow : gardée pour plus tard",
+                  solde_insuffisant: "solde insuffisant : gardée pour plus tard",
                   bloque: "bloquée chez Mellow",
                   erreur: "erreur",
                   source_deja_payee: "source déjà payée ailleurs : sautée",
                 }[d.etat] ?? d.etat}
                 {d.raison ? ` (${d.raison})` : ""}
+                {d.etat === "pas_pret" && d.manque?.length ? ` (${d.manque.join(", ")})` : ""}
                 {d.montant != null ? ` · ${montant(d.montant)}` : ""}
                 {d.erreur ? ` · ${d.erreur}` : ""}
               </span>

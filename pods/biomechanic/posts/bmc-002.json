@@ -7,7 +7,7 @@
   "accroche": "Morning Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "morning tierlist for optimal health",
+  "en": "morning habits ranked for optimal health",
   "it": "tierlist del mattino per una salute ottimale",
   "hu": "reggeli tierlist az optimális egészségért",
   "sr": "jutarnja tierlista za optimalno zdravlje",
@@ -41,7 +41,7 @@
   "images/banque/lever-mer.jpg": "55e0e3a5-7fa1-4718-ad08-5a0a86dcbcfb",
   "images/banque/cy-002.jpg": "0583a995-6532-4734-93d3-29a54a3a9859"
  },
- "notes": "Preuve : son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10). Même gabarit que bm-001 (couverture : tête, croquis du réveil, jauge CORTISOL ; un élément par slide de F à S). Même famille d'accroche (« Morning Tierlist ») ; tous les éléments et les textes sont à nous. Slide Atala (11) : le premier S tier « An Easy Morning Run », une coureuse de la banque au soleil du matin et le logo d'Atala. Texte selon le prompt placement_atala du 20/11 : titre de 7 mots → voix TU, forme « a running coach app like Atala », un seul argument : la séance du jour déjà prévue (bm-001 : l'allure) ; version notée « cta B' ». Faits : le snooze fragmente le dernier sommeil et accroît l'inertie du réveil (Tassi & Muzet 2000, inertie du sommeil) ; la caféine bloque les récepteurs de l'adénosine (Fredholm 1999) ; une déshydratation légère baisse humeur et concentration (Armstrong et al., J Nutr 2012 ; Ganio et al., Br J Nutr 2011) ; douche froide : éveil ressenti, preuves limitées au-delà (Buijze et al., PLoS One 2016) ; la lumière est le premier synchroniseur de l'horloge circadienne, la lumière du jour dehors (milliers à dizaines de milliers de lux) dépasse de loin l'intérieur (quelques centaines) ; horaires de lever réguliers et sommeil (régularité du sommeil, Phillips et al. 2017). Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-002 (le bm-002 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « A Breakfast You Tracked » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis.",
+ "notes": "Preuve : son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10). Même gabarit que bm-001 (couverture : tête, croquis du réveil, jauge CORTISOL ; un élément par slide de F à S). Même famille d'accroche (« Morning Tierlist ») ; tous les éléments et les textes sont à nous. Slide Atala (11) : le premier S tier « An Easy Morning Run », une coureuse de la banque au soleil du matin et le logo d'Atala. Texte selon le prompt placement_atala du 20/11 : titre de 7 mots → voix TU, forme « a running coach app like Atala », un seul argument : la séance du jour déjà prévue (bm-001 : l'allure) ; version notée « cta B' ». Faits : le snooze fragmente le dernier sommeil et accroît l'inertie du réveil (Tassi & Muzet 2000, inertie du sommeil) ; la caféine bloque les récepteurs de l'adénosine (Fredholm 1999) ; une déshydratation légère baisse humeur et concentration (Armstrong et al., J Nutr 2012 ; Ganio et al., Br J Nutr 2011) ; douche froide : éveil ressenti, preuves limitées au-delà (Buijze et al., PLoS One 2016) ; la lumière est le premier synchroniseur de l'horloge circadienne, la lumière du jour dehors (milliers à dizaines de milliers de lux) dépasse de loin l'intérieur (quelques centaines) ; horaires de lever réguliers et sommeil (régularité du sommeil, Phillips et al. 2017). Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-002 (le bm-002 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « A Breakfast You Tracked » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url. Titre anglais changé de « morning tierlist for optimal health » en « morning habits ranked for optimal health » (BLEO : accroche déjà dans le label).",
  "slides": [
   {
    "type": "couverture",
@@ -791,5 +791,6 @@
     ]
    }
   }
- ]
+ ],
+ "type_bleo": "full_test"
 }

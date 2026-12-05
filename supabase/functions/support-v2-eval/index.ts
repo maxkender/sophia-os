@@ -5,6 +5,7 @@
  * (« avant ») peuvent être notées par le même correcteur. Les faits « à valider » sont lus (option d'évaluation, signalée).
  * Chaque tour rejoué est gardé dans support_v2_simulations (mode « eval »). Admin (assertRole) ou x-cron-secret.
  *
+ * POST { action: "televersement" }  un lien signé (2 h) pour déposer eval_v2/cas.json ({ cas, criteres }) dans le bucket.
  * POST { action: "charger", gz }   le jeu de test (JSON { cas, criteres } compressé zlib, en base64) gardé dans le bucket
  *                                  privé « support » (eval_v2/cas.json) : il n'est envoyé qu'une fois.
  * POST { action: "cas", ns?: number[], cas?: CasEval[], criteres?: CritereGrille[], run: "r1", noter?: true, avant?: false,
@@ -160,6 +161,12 @@ Deno.serve(async (request) => {
       const jeu = JSON.parse(await decompresser(String(body.gz ?? ""))) as { cas: CasEval[]; criteres: CritereGrille[] };
       await ecrireJson(db, CHEMIN_CAS, jeu);
       return json({ ok: true, cas: jeu.cas.length, criteres: jeu.criteres.length });
+    }
+    if (body.action === "televersement") {
+      // Un lien d'envoi signé (2 h, ce seul fichier) pour déposer le jeu de test sans le faire passer par une requête SQL.
+      const { data, error } = await db.storage.from(BUCKET).createSignedUploadUrl(CHEMIN_CAS, { upsert: true });
+      if (error || !data) return json({ ok: false, error: error?.message ?? "lien non créé" }, 500);
+      return json({ ok: true, url: data.signedUrl });
     }
     if (body.action === "resultats") {
       const { data, error } = await db.storage.from(BUCKET).list(`eval_v2/resultats/${run}`, { limit: 200 });

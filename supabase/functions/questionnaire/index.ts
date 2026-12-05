@@ -19,7 +19,7 @@
  * Rien n'est envoyé à personne. Jamais de données d'un posteur rendues au navigateur.
  */
 import { corsHeaders, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
-import { capturesValides, idCaptureValide, nettoyerReponses, texteCourt } from "../_shared/questionnaire.ts";
+import { capturesValides, idCaptureValide, nettoyerReponses, phraseBonusMax, texteCourt } from "../_shared/questionnaire.ts";
 import { complet, dictionnaireAnglais, idsTextesLibres } from "../_shared/questionnaire_questions.ts";
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
 import { generateTextFast } from "../_shared/gemini.ts";
@@ -145,28 +145,32 @@ async function sauver(db: Db, slug: string, jeton: string, c: Record<string, unk
   }
   // Le bonus (posteur ciblé, une seule fois) : la date du lundi où il est ajouté à sa paie.
   const { data: bonus } = await db.rpc("questionnaire_bonus_creer", { p_reponse: sauve.id });
-  const b = (bonus ?? {}) as { ok?: boolean; lundi?: string | null; raison?: string };
+  const b = (bonus ?? {}) as BonusCree;
   if (premiereFois) {
     const fr = await enFrancais(reponses, langue);
     if (fr) await db.from("questionnaire_reponses").update({ reponses_fr: fr }).eq("id", sauve.id);
     await prevenirMax(db, l.poster_id ?? null, nom, langue, b);
   }
-  return { ok: true, bonus_lundi: b.ok ? b.lundi ?? null : null };
+  // 05/12 : le montant du bonus (celui du pop-up : 3 $ pour la 2e vague), pour le merci.
+  return { ok: true, bonus_lundi: b.ok ? b.lundi ?? null : null, bonus_montant: b.ok ? b.montant ?? null : null };
 }
 
+/** Ce que rend questionnaire_bonus_creer (0964 : avec le montant et le canal). */
+type BonusCree = { ok?: boolean; lundi?: string | null; raison?: string; montant?: number | null; canal?: string | null };
+
 /** 20/11 (Max) : un message privé Slack à chaque questionnaire terminé (ne fait jamais échouer l'envoi). */
-async function prevenirMax(db: Db, posterId: string | null, nom: string | null, langue: string, b: { ok?: boolean; lundi?: string | null; raison?: string }) {
+async function prevenirMax(db: Db, posterId: string | null, nom: string | null, langue: string, b: BonusCree) {
   const jeton = Deno.env.get("SLACK_HM_BOT_TOKEN");
   if (!jeton) return;
   let qui = nom ?? "Quelqu'un";
-  let paie = "";
+  let canal: string | null = null;
   if (posterId) {
     const { data: p } = await db.from("profiles").select("prenom, nom, canal_paie").eq("id", posterId).maybeSingle();
     qui = [p?.prenom, p?.nom].filter(Boolean).join(" ") || qui;
-    paie = p?.canal_paie === "ruul" ? "Ruul" : "Upwork";
+    canal = p?.canal_paie ?? null;
   }
-  const jj = b.lundi ? `${b.lundi.slice(8, 10)}/${b.lundi.slice(5, 7)}` : "";
-  const bonus = b.ok ? `Bonus 5 $ ajouté à sa paie du lundi ${jj} (${paie}).` : posterId ? `Pas de bonus (${b.raison ?? "?"}).` : "Réponse non reliée à un posteur : pas de bonus.";
+  // 05/12 : le vrai montant (5 $ ou 3 $ selon la vague) et la vraie plateforme (Mellow, Ruul, Upwork).
+  const bonus = phraseBonusMax(b, posterId, canal);
   const texte = `📝 Questionnaire top posters : *${qui}* a terminé (${langue}). ${bonus}\n${PAGE_ADMIN}`;
   try {
     await fetch("https://slack.com/api/chat.postMessage", {

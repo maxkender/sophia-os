@@ -54,6 +54,7 @@ import {
   type ResultatV2,
   separerCaptures,
   textePassation,
+  texteFait,
 } from "./support_v2_cerveau.ts";
 import { type FicheV2, fichePosteurSupport, ficheV2Texte, langueFiche, reponsesDejaDonnees } from "./support_v2_fiche.ts";
 
@@ -115,7 +116,14 @@ export function lireFait(r: Record<string, unknown>, plateforme: string | null =
   const portee = texteDe(r.portee, r.plateforme)?.toLowerCase();
   if (plateforme && portee && !["tous", "all", "toutes"].includes(portee) && portee !== plateforme) return null;
   const id = String(texteDe(r.cle, r.code) ?? String(r.id ?? "").slice(0, 8));
-  return { id, texte: texte.trim(), statut, sujet: texteDe(r.sujet, r.theme, r.categorie, r.titre) ?? null };
+  const detail = texteDe(r.fait_fr, r.detail)?.replace(/\s*\[à confirmer\]\s*/giu, " ").trim() || null;
+  return { id, texte: texte.trim(), statut, sujet: texteDe(r.sujet, r.theme, r.categorie, r.titre) ?? null, detail: detail && detail !== texte.trim() ? detail : null, ouvert: pointsOuverts(detail) };
+}
+
+/** Les phrases d'un détail qui laissent un point ouvert (« à décider par Max », « à confirmer par Max », « se contredisent »). */
+export function pointsOuverts(detail: string | null | undefined): string | null {
+  const phrases = String(detail ?? "").split(/(?<=[.;!?])\s+/u).filter((p) => /à décider|à confirmer par|à trancher|se contredisent|\?\s*\(|ou non \?/iu.test(p));
+  return phrases.length ? phrases.join(" ").slice(0, 300) : null;
 }
 
 /** Les faits (validés ; « à valider » en plus seulement pour l'évaluation). Ne lève pas : [] si la table manque. */
@@ -472,7 +480,7 @@ export async function agirV2(p: PenseeV2, o: { poster: string | null; demande: s
       const c = controlerReponse(texte, {
         canal: p.entree.canal,
         langue: r.langue,
-        sources: [p.entree.fiche, issue.texte_posteur ?? "", ...p.entree.faits.filter((f) => f.statut === "valide" || p.entree.faitsAValiderPermis).map((f) => f.texte)],
+        sources: [p.entree.fiche, issue.texte_posteur ?? "", ...p.entree.faits.filter((f) => f.statut === "valide" || p.entree.faitsAValiderPermis).map(texteFait)],
         precedentes: p.entree.precedentes,
         message: question,
         annonces: ANNONCES_MELLOW,

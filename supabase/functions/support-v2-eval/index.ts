@@ -10,14 +10,14 @@
  *                                  privé « support » (eval_v2/cas.json) : il n'est envoyé qu'une fois.
  * POST { action: "cas", ns?: number[], cas?: CasEval[], criteres?: CritereGrille[], run: "r1", noter?: true, avant?: false,
  *        fond?: false }            rejoue et note (au plus 6 cas) ; fond : en arrière-plan, résultats gardés dans le bucket.
- * POST { action: "resultats", run }  les résultats gardés d'un passage.
+ * POST { action: "resultats", run, lien? }  les résultats gardés d'un passage (lien : un fichier et un lien signé d'1 h).
  */
 import { generateTextFast } from "../_shared/gemini.ts";
 import { assertRole, corsHeaders, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 import { agirV2, chargerConsignes, chargerExemples, chargerFaits, journaliserV2, penserV2 } from "../_shared/support_v2.ts";
 import { fichePosteurSupport, ficheV2Texte } from "../_shared/support_v2_fiche.ts";
 import { ACTIONS_V2, executeurEvaluation } from "../_shared/support_v2_actions.ts";
-import type { ElementConv, FaitV2 } from "../_shared/support_v2_cerveau.ts";
+import { type ElementConv, type FaitV2, texteFait } from "../_shared/support_v2_cerveau.ts";
 import {
   appliquerControles,
   type CasEval,
@@ -102,8 +102,8 @@ async function evaluerCas(db: Db, c: CasEval, o: { criteres: CritereGrille[]; ru
   const ficheTexte = fiche ? ficheV2Texte(fiche) : "";
   const controles = controlesAuto(reponses, {
     langue: c.langue,
-    sourcesValides: [ficheTexte, ...o.faits.filter((f) => f.statut === "valide").map((f) => f.texte)],
-    sourcesAValider: o.faits.filter((f) => f.statut === "a_valider").map((f) => f.texte),
+    sourcesValides: [ficheTexte, ...o.faits.filter((f) => f.statut === "valide").map(texteFait)],
+    sourcesAValider: o.faits.filter((f) => f.statut === "a_valider").map(texteFait),
   });
   const sortie: Record<string, unknown> = { n: c.n, titre: c.titre, poster_trouve: !!poster, tours: detail, reponses, controles };
   if (o.noter) {
@@ -172,6 +172,14 @@ Deno.serve(async (request) => {
       const { data, error } = await db.storage.from(BUCKET).list(`eval_v2/resultats/${run}`, { limit: 200 });
       if (error) return json({ ok: false, error: error.message }, 500);
       const resultats = await Promise.all(((data ?? []) as { name: string }[]).map((f) => lireJson(db, `eval_v2/resultats/${run}/${f.name}`)));
+      if (body.lien === true) {
+        // Un seul fichier et un lien de lecture signé (1 h) : les résultats se relisent hors SQL.
+        const chemin = `eval_v2/resultats_${run}.json`;
+        await ecrireJson(db, chemin, resultats);
+        const { data: l, error: e2 } = await db.storage.from(BUCKET).createSignedUrl(chemin, 3600);
+        if (e2 || !l) return json({ ok: false, error: e2?.message ?? "lien non créé" }, 500);
+        return json({ ok: true, n: resultats.length, url: l.signedUrl });
+      }
       return json({ ok: true, resultats });
     }
     if (body.action !== "cas") return json({ ok: false, error: "action : charger | cas | resultats" }, 400);

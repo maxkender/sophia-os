@@ -41,7 +41,14 @@ export interface FaitV2 {
   texte: string;
   statut: "valide" | "a_valider";
   sujet?: string | null;
+  /** Le détail interne du fait (fait_fr : précisions pour l'équipe, à ne pas recopier tel quel). */
+  detail?: string | null;
+  /** Ce que le fait laisse ouvert (« à décider par Max », « se contredisent ») : une question là-dessus va à l'équipe. */
+  ouvert?: string | null;
 }
+
+/** Le texte d'un fait pour vérifier les chiffres d'une réponse (le fait et son détail). */
+export const texteFait = (f: FaitV2) => [f.texte, f.detail ?? ""].join("\n");
 
 export interface ActionDispo {
   type: string;
@@ -205,7 +212,11 @@ export function promptV2(e: EntreeV2): string {
     : e.canal === "email" ? "email (privé)" : "la page Help de son dashboard (privée)";
   const valides = e.faits.filter((f) => f.statut === "valide");
   const aValider = e.faitsAValiderPermis ? e.faits.filter((f) => f.statut === "a_valider") : [];
-  const faits = [...valides.map((f) => `- [${f.id}] ${f.sujet ? `(${f.sujet}) ` : ""}${f.texte}`), ...aValider.map((f) => `- [${f.id}] (À VALIDER, évaluation) ${f.sujet ? `(${f.sujet}) ` : ""}${f.texte}`)];
+  const ligneFait = (f: FaitV2, marque: string) =>
+    `- [${f.id}] ${marque}${f.sujet ? `(${f.sujet}) ` : ""}${f.texte}` +
+    (f.detail ? `\n    détail interne (pour toi, ne pas recopier tel quel) : ${f.detail.replace(/\s+/g, " ").slice(0, 500)}` : "") +
+    (f.ouvert ? `\n    POINT OUVERT (une question là-dessus → dis ce qui est sûr, puis decision = "escalader") : ${f.ouvert}` : "");
+  const faits = [...valides.map((f) => ligneFait(f, "")), ...aValider.map((f) => ligneFait(f, "(À VALIDER, évaluation) "))];
   const actions = e.actions.length
     ? e.actions.map((a) => `- ${a.type} : ${a.description}${a.params ? ` ; params : ${a.params}` : ""}`).join("\n")
     : "(aucune action disponible)";
@@ -225,7 +236,7 @@ COMMENT RÉPONDRE
 7. ESCALADER (decision = "escalader") si : il demande une vraie personne ; il dit qu'il ne parle qu'à des robots ; il pose la même question pour la 2e fois ; menace (plainte, avocat, rétrofacturation, police) ou un POSTEUR qui exige un remboursement ; il a envoyé une donnée sensible (numéro de carte, IBAN, pièce d'identité : ne la recopie JAMAIS) ; paiement manquant ou montant contesté ; tu n'es pas sûr (confiance < 0.6). Dans ce cas, "reponse" = au plus une phrase VRAIMENT utile et sûre (sinon ""), le code ajoute lui-même qu'un membre de l'équipe reprend sa demande.
 8. N'écris JAMAIS : bot, robot, IA, AI, automatique, automated, humain, human, assistant, ChatGPT. Tu parles au nom de l'équipe (« we »).
 9. ${e.canal === "slack" && e.public ? "Salon Slack public : une question PERSONNELLE (sa paie, un montant, son compte, son adresse email, son statut Mellow) → prive = true (la réponse lui part en privé, rien dans le salon) ; une question générale → prive = false (réponse dans le fil). Ne le renvoie jamais vers la page Help du dashboard." : "Ne le renvoie jamais vers Slack (ni salon, ni #posting-help) : la demande se règle ici."}
-10. NON-POSTEUR : client d'une de nos applis qui parle d'abonnement, de prélèvement ou de remboursement → interlocuteur = "client_app", categorie = "client_app" : explique où annuler / demander le remboursement (App Store ou Google Play selon son appareil, voir PROCÉDURES), ne lui demande PAS d'email d'inscription. Candidat (contrat à signer, tarif avant de signer, candidature) → interlocuteur = "candidat_join", categorie = "join", decision = "escalader", escalade_vers = "adrien", reponse = on transmet sa question à la personne qui s'occupe des candidatures ; ne lui redemande JAMAIS un email qu'il a déjà donné.
+10. NON-POSTEUR : client d'une de nos applis qui parle d'abonnement, de prélèvement ou de remboursement → interlocuteur = "client_app", categorie = "client_app", decision = "escalader" (l'équipe vérifie aussi de son côté), reponse = en 2 phrases, où demander le remboursement (App Store ou Google Play selon son appareil, voir PROCÉDURES) ; ne lui demande PAS d'email d'inscription ; si nous lui avons déjà donné ces liens, ne les redonne pas (reponse = ""). Candidat (contrat à signer, tarif avant de signer, candidature) → interlocuteur = "candidat_join", categorie = "join", decision = "escalader", escalade_vers = "adrien", reponse = on transmet sa question à la personne qui s'occupe des candidatures ; ne lui redemande JAMAIS un email qu'il a déjà donné.
 11. Personne introuvable (ni client ni candidat) : demande-lui UNE seule fois l'adresse email utilisée pour s'inscrire ; s'il l'a déjà donnée dans la conversation, ne la redemande pas : decision = "escalader".
 12. Un accusé (« ok », « merci », « bye ») ou une capture seule sans question : decision = "attendre", reponse = "".
 
@@ -417,7 +428,7 @@ export function finaliserV2(
     ? controlerReponse(brute, {
       canal: e.canal,
       langue,
-      sources: o.sourcesChiffres ?? [e.fiche, ...e.faits.filter((f) => f.statut === "valide" || e.faitsAValiderPermis).map((f) => f.texte)],
+      sources: o.sourcesChiffres ?? [e.fiche, ...e.faits.filter((f) => f.statut === "valide" || e.faitsAValiderPermis).map(texteFait)],
       precedentes: [...e.precedentes, ...e.conversation.filter((m) => m.de !== "posteur").map((m) => m.texte)],
       message: posteur,
       annonces: o.annonces,

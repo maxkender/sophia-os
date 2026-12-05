@@ -3407,6 +3407,7 @@ export const fr = {
       relaches: {
         tout: "tout relâché",
         hors_file: "hors file",
+        perdant: "perdant, après les contenus à juger",
         budget: "budget relâché",
         "budget+couverture": "budget et couverture relâchés",
         "budget+couverture+famille": "budget, couverture et famille relâchés",

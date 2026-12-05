@@ -3400,6 +3400,7 @@ export const en = {
       relaches: {
         tout: "all relaxed",
         hors_file: "outside the queue",
+        perdant: "loser, after content to judge",
         budget: "budget relaxed",
         "budget+couverture": "budget and cover relaxed",
         "budget+couverture+famille": "budget, cover and family relaxed",

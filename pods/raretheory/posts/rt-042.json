@@ -2,10 +2,16 @@
   "id": "rt-042",
   "type_bleo": "full_test",
   "titre": {
-    "en": "classics to read at least once in ur life"
+    "en": "classics to read at least once in ur life",
+    "de": "klassiker, die man einmal im leben lesen sollte",
+    "it": "classici da leggere almeno una volta nella vita",
+    "ro": "clasici de citit măcar o dată în viață"
   },
   "legendes": {
-    "en": "some books are famous for a reason. these are the ones people still quote, argue about and reread.\n\nrussian, english, french and american classics, plus books from everywhere else.\n\npick one and read the first chapter tonight.\n\nsave this for ur next reading slump.\n\n#books #classics #booktok #reading #studytok"
+    "en": "some books are famous for a reason. these are the ones people still quote, argue about and reread.\n\nrussian, english, french and american classics, plus books from everywhere else.\n\npick one and read the first chapter tonight.\n\nsave this for ur next reading slump.\n\n#books #classics #booktok #reading #studytok",
+    "de": "manche bücher sind nicht ohne grund berühmt. das sind die, die man immer noch zitiert, über die man streitet und die man wieder liest.\n\nrussische, englische, französische und amerikanische klassiker, plus bücher aus dem rest der welt.\n\nsuch dir eins aus und lies heute abend das erste kapitel.\n\nspeicher dir das für dein nächstes lesetief.\n\n#studytok #learning #booktok #klassiker #lesen",
+    "it": "certi libri sono famosi per un motivo. sono quelli che la gente cita, discute e rilegge ancora.\n\nclassici russi, inglesi, francesi e americani, più libri dal resto del mondo.\n\nscegline uno e leggi il primo capitolo stasera.\n\nsalvalo per il tuo prossimo blocco del lettore.\n\n#books #classics #booktok #reading #studytok #libri #classici #perte",
+    "ro": "unele cărți sunt celebre pe bună dreptate. astea sunt cele pe care oamenii încă le citează, le dezbat și le recitesc.\n\nclasici ruși, englezi, francezi și americani, plus cărți din restul lumii.\n\nalege una și citește diseară primul capitol.\n\nsalvează asta pt următoarea pauză de la citit.\n\n#studytok #booktok #carti #clasici #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -38,6 +44,18 @@
       "en": {
         "titre": "classics to read at\nleast once in ur life",
         "sous_titre": "start with the short ones"
+      },
+      "de": {
+        "titre": "klassiker, die man\neinmal lesen sollte",
+        "sous_titre": "fang mit den kurzen an"
+      },
+      "it": {
+        "titre": "classici da leggere\nuna volta nella vita",
+        "sous_titre": "inizia da quelli brevi"
+      },
+      "ro": {
+        "titre": "clasici de citit măcar\no dată în viață",
+        "sous_titre": "începe cu cele scurte"
       }
     },
     {
@@ -55,6 +73,51 @@
           "Eugene Onegin",
           "The Death of Ivan Ilyich",
           "A Hero of Our Time"
+        ]
+      },
+      "de": {
+        "titre": "Russische Klassiker",
+        "sujets": [
+          "Anna Karenina",
+          "Krieg und Frieden",
+          "Schuld und Sühne",
+          "Die Brüder Karamasow",
+          "Der Meister und Margarita",
+          "Die toten Seelen",
+          "Väter und Söhne",
+          "Eugen Onegin",
+          "Der Tod des Iwan Iljitsch",
+          "Ein Held unserer Zeit"
+        ]
+      },
+      "it": {
+        "titre": "Classici russi",
+        "sujets": [
+          "Anna Karenina",
+          "Guerra e pace",
+          "Delitto e castigo",
+          "I fratelli Karamazov",
+          "Il Maestro e Margherita",
+          "Le anime morte",
+          "Padri e figli",
+          "Evgenij Onegin",
+          "La morte di Ivan Il'ič",
+          "Un eroe del nostro tempo"
+        ]
+      },
+      "ro": {
+        "titre": "Clasici ruși",
+        "sujets": [
+          "Anna Karenina",
+          "Război și pace",
+          "Crimă și pedeapsă",
+          "Frații Karamazov",
+          "Maestrul și Margareta",
+          "Suflete moarte",
+          "Părinți și copii",
+          "Evgheni Oneghin",
+          "Moartea lui Ivan Ilici",
+          "Un erou al timpului nostru"
         ]
       }
     },
@@ -74,6 +137,51 @@
           "The Picture of Dorian Gray",
           "Mrs Dalloway"
         ]
+      },
+      "de": {
+        "titre": "Englische Klassiker",
+        "sujets": [
+          "Stolz und Vorurteil",
+          "Emma",
+          "Überredung",
+          "Jane Eyre",
+          "Sturmhöhe",
+          "Große Erwartungen",
+          "Middlemarch",
+          "Frankenstein",
+          "Das Bildnis des Dorian Gray",
+          "Mrs Dalloway"
+        ]
+      },
+      "it": {
+        "titre": "Classici inglesi",
+        "sujets": [
+          "Orgoglio e pregiudizio",
+          "Emma",
+          "Persuasione",
+          "Jane Eyre",
+          "Cime tempestose",
+          "Grandi speranze",
+          "Middlemarch",
+          "Frankenstein",
+          "Il ritratto di Dorian Gray",
+          "La signora Dalloway"
+        ]
+      },
+      "ro": {
+        "titre": "Clasici englezi",
+        "sujets": [
+          "Mândrie și prejudecată",
+          "Emma",
+          "Persuasiune",
+          "Jane Eyre",
+          "La răscruce de vânturi",
+          "Marile speranțe",
+          "Middlemarch",
+          "Frankenstein",
+          "Portretul lui Dorian Gray",
+          "Doamna Dalloway"
+        ]
       }
     },
     {
@@ -83,6 +191,27 @@
         "paragraphes": [
           "i didn't get into classics on my own. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
           "they're written by actual professors, with a little quiz after. the literature ones made me want to read the real books."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "zu den klassikern bin ich nicht allein gekommen. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. die literatur-lektionen haben mir lust auf die echten bücher gemacht."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "non mi sono appassionata ai classici da sola. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. quelle di letteratura mi hanno fatto venire voglia di leggere i libri veri."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "n-am ajuns singură la clasici. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. cele de literatură m-au făcut să vreau să citesc cărțile adevărate."
         ]
       }
     },
@@ -102,6 +231,51 @@
           "The Stranger",
           "Around the World in Eighty Days"
         ]
+      },
+      "de": {
+        "titre": "Französische Klassiker",
+        "sujets": [
+          "Die Elenden",
+          "Der Graf von Monte Christo",
+          "Die drei Musketiere",
+          "Madame Bovary",
+          "Rot und Schwarz",
+          "Vater Goriot",
+          "Candide",
+          "Der kleine Prinz",
+          "Der Fremde",
+          "In achtzig Tagen um die Welt"
+        ]
+      },
+      "it": {
+        "titre": "Classici francesi",
+        "sujets": [
+          "I miserabili",
+          "Il conte di Montecristo",
+          "I tre moschettieri",
+          "Madame Bovary",
+          "Il rosso e il nero",
+          "Papà Goriot",
+          "Candido",
+          "Il piccolo principe",
+          "Lo straniero",
+          "Il giro del mondo in 80 giorni"
+        ]
+      },
+      "ro": {
+        "titre": "Clasici francezi",
+        "sujets": [
+          "Mizerabilii",
+          "Contele de Monte-Cristo",
+          "Cei trei mușchetari",
+          "Doamna Bovary",
+          "Roșu și negru",
+          "Moș Goriot",
+          "Candid",
+          "Micul Prinț",
+          "Străinul",
+          "Ocolul pământului în optzeci de zile"
+        ]
       }
     },
     {
@@ -119,6 +293,51 @@
           "Walden",
           "Their Eyes Were Watching God",
           "The Old Man and the Sea"
+        ]
+      },
+      "de": {
+        "titre": "Amerikanische Klassiker",
+        "sujets": [
+          "Der große Gatsby",
+          "Wer die Nachtigall stört",
+          "Moby-Dick",
+          "Little Women",
+          "Der Fänger im Roggen",
+          "Von Mäusen und Menschen",
+          "Früchte des Zorns",
+          "Walden",
+          "Und ihre Augen schauten Gott",
+          "Der alte Mann und das Meer"
+        ]
+      },
+      "it": {
+        "titre": "Classici americani",
+        "sujets": [
+          "Il grande Gatsby",
+          "Il buio oltre la siepe",
+          "Moby Dick",
+          "Piccole donne",
+          "Il giovane Holden",
+          "Uomini e topi",
+          "Furore",
+          "Walden",
+          "I loro occhi guardavano Dio",
+          "Il vecchio e il mare"
+        ]
+      },
+      "ro": {
+        "titre": "Clasici americani",
+        "sujets": [
+          "Marele Gatsby",
+          "Să ucizi o pasăre cântătoare",
+          "Moby Dick",
+          "Micile doamne",
+          "De veghe în lanul de secară",
+          "Șoareci și oameni",
+          "Fructele mâniei",
+          "Walden",
+          "Ochii lor îl priveau pe Dumnezeu",
+          "Bătrânul și marea"
         ]
       }
     },
@@ -139,6 +358,54 @@
           "Kokoro",
           "The Leopard"
         ]
+      },
+      "de": {
+        "titre": "Aus aller Welt",
+        "sujets": [
+          "Don Quijote",
+          "Die Göttliche Komödie",
+          "Die Geschichte vom Prinzen Genji",
+          "Der Traum der roten Kammer",
+          "Hundert Jahre Einsamkeit",
+          "Pedro Páramo",
+          "Alles zerfällt",
+          "Die Verwandlung",
+          "Siddhartha",
+          "Kokoro",
+          "Der Leopard"
+        ]
+      },
+      "it": {
+        "titre": "Dal resto del mondo",
+        "sujets": [
+          "Don Chisciotte",
+          "La Divina Commedia",
+          "La storia di Genji",
+          "Il sogno della camera rossa",
+          "Cent'anni di solitudine",
+          "Pedro Páramo",
+          "Il crollo",
+          "La metamorfosi",
+          "Siddharta",
+          "Kokoro",
+          "Il Gattopardo"
+        ]
+      },
+      "ro": {
+        "titre": "Din restul lumii",
+        "sujets": [
+          "Don Quijote",
+          "Divina Comedie",
+          "Povestea lui Genji",
+          "Visul din pavilionul roșu",
+          "Un veac de singurătate",
+          "Pedro Páramo",
+          "O lume se destramă",
+          "Metamorfoza",
+          "Siddhartha",
+          "Kokoro",
+          "Ghepardul"
+        ]
       }
     },
     {
@@ -146,6 +413,18 @@
       "en": {
         "texte": "save this and pick one to start with. read just the first chapter tonight and see if it pulls u in.",
         "gras": "OR.. keep saying u'll read more someday."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. lies heute abend nur das erste kapitel und schau, ob es dich packt.",
+        "gras": "ODER.. sag weiter, dass du irgendwann mehr liest."
+      },
+      "it": {
+        "texte": "salvalo e scegli il libro da cui partire. leggi solo il primo capitolo stasera e vedi se ti prende.",
+        "gras": "O.. continua a dire che un giorno leggerai di più."
+      },
+      "ro": {
+        "texte": "salvează asta și alege una ca să începi. citește doar primul capitol diseară și vezi dacă te prinde.",
+        "gras": "SAU.. zi în continuare că o să citești mai mult cândva."
       }
     }
   ]

@@ -3,10 +3,16 @@
   "type_bleo": "declinaison",
   "parent_contenu_id": "b0d65a18-fd0b-4dce-90ad-d1e04d34e357",
   "titre": {
-    "en": "wikipedia pages to read at 2am"
+    "en": "wikipedia pages to read at 2am",
+    "de": "wikipedia-artikel für 2 uhr nachts",
+    "it": "pagine di wikipedia da leggere alle 2 di notte",
+    "ro": "pagini de wikipedia de citit la 2 noaptea"
   },
   "legendes": {
-    "en": "if u're up at 2am anyway, make it count.\n\nspace that feels fake, history nobody believes, lists u'll scroll till sunrise, glitches in ur own brain, and nature doing impossible things.\n\nevery single one is a real page.\n\nsave this for ur next sleepless night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok"
+    "en": "if u're up at 2am anyway, make it count.\n\nspace that feels fake, history nobody believes, lists u'll scroll till sunrise, glitches in ur own brain, and nature doing impossible things.\n\nevery single one is a real page.\n\nsave this for ur next sleepless night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
+    "de": "wenn du um 2 uhr nachts eh wach bist, dann mach was draus.\n\nweltall, das erfunden wirkt, geschichte, die keiner glaubt, listen, durch die du bis zum sonnenaufgang scrollst, glitches in deinem eigenen hirn und eine natur, die unmögliches schafft.\n\njede einzelne davon ist eine echte seite.\n\nspeicher dir das für deine nächste schlaflose nacht.\n\n#studytok #learning #wikipedia #allgemeinwissen #wissen",
+    "it": "se tanto alle 2 di notte non dormi, almeno fallo valere.\n\nspazio che sembra finto, storia a cui nessuno crede, liste da scorrere fino all'alba, glitch del tuo cervello e la natura che fa cose impossibili.\n\nogni singola voce è una pagina vera.\n\nsalvalo per la tua prossima notte insonne.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #imparaconte #cultura #perte",
+    "ro": "dacă tot nu dormi la 2 noaptea, măcar să merite.\n\nspațiu care pare inventat, istorie pe care n-o crede nimeni, liste pe care le scrollezi până răsare soarele, erori ale propriului creier și natura care face lucruri imposibile.\n\nfiecare e o pagină reală.\n\nsalvează asta pt următoarea noapte nedormită.\n\n#studytok #learning #invatare #curiozitati #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -38,6 +44,18 @@
       "en": {
         "titre": "wikipedia pages to\nread at 2am",
         "sous_titre": "just one more page"
+      },
+      "de": {
+        "titre": "wikipedia-artikel für\n2 uhr nachts",
+        "sous_titre": "nur noch eine seite"
+      },
+      "it": {
+        "titre": "pagine di wikipedia\nper le 2 di notte",
+        "sous_titre": "ancora una pagina e basta"
+      },
+      "ro": {
+        "titre": "pagini de wikipedia\nde citit la 2 noaptea",
+        "sous_titre": "doar încă o pagină"
       }
     },
     {
@@ -58,6 +76,57 @@
           "Fast Radio Bursts",
           "The Cosmic Microwave Background"
         ]
+      },
+      "de": {
+        "titre": "Weltall, das erfunden wirkt",
+        "sujets": [
+          "Das Wow!-Signal",
+          "Tabbys Stern",
+          "Das Fermi-Paradoxon",
+          "Sagittarius B2",
+          "Magnetare",
+          "Planet Neun",
+          "Pale Blue Dot",
+          "Das Hubble Deep Field",
+          "Quasare",
+          "Die Kardaschow-Skala",
+          "Fast Radio Bursts",
+          "Die kosmische Hintergrundstrahlung"
+        ]
+      },
+      "it": {
+        "titre": "Spazio che sembra finto",
+        "sujets": [
+          "Il segnale Wow!",
+          "La stella di Tabby",
+          "Il paradosso di Fermi",
+          "Sagittarius B2",
+          "Le magnetar",
+          "Il Pianeta Nove",
+          "Il pallido puntino azzurro",
+          "L'Hubble Deep Field",
+          "I quasar",
+          "La scala di Kardashev",
+          "I lampi radio veloci",
+          "La radiazione cosmica di fondo"
+        ]
+      },
+      "ro": {
+        "titre": "Spațiu care pare inventat",
+        "sujets": [
+          "Semnalul Wow!",
+          "Steaua lui Tabby",
+          "Paradoxul lui Fermi",
+          "Sagittarius B2",
+          "Magnetarii",
+          "Planeta Nouă",
+          "Punctul albastru pal",
+          "Hubble Deep Field",
+          "Quasarii",
+          "Scara Kardașev",
+          "Exploziile radio rapide",
+          "Radiația cosmică de fond"
+        ]
       }
     },
     {
@@ -77,6 +146,54 @@
           "The Pig War",
           "The Shakespeare Authorship Question"
         ]
+      },
+      "de": {
+        "titre": "Geschichte, die keiner glaubt",
+        "sujets": [
+          "Die Tanzwut von 1518",
+          "Das Voynich-Manuskript",
+          "Der Codex Seraphinianus",
+          "Der Diebstahl der Mona Lisa",
+          "Die Phantomzeit-Theorie",
+          "Das Brummen von Taos",
+          "Die Weltausstellung von 1851",
+          "Der Stein von Scone",
+          "Timothy Dexter",
+          "Der Schweinekrieg",
+          "Die Shakespeare-Urheberschaft"
+        ]
+      },
+      "it": {
+        "titre": "Storia a cui nessuno crede",
+        "sujets": [
+          "L'epidemia di ballo del 1518",
+          "Il manoscritto Voynich",
+          "Il Codex Seraphinianus",
+          "Il furto della Gioconda",
+          "L'ipotesi del tempo fantasma",
+          "Il ronzio di Taos",
+          "La Grande Esposizione",
+          "La pietra di Scone",
+          "Timothy Dexter",
+          "La guerra del maiale",
+          "La questione dell'autore di Shakespeare"
+        ]
+      },
+      "ro": {
+        "titre": "Istorie pe care n-o crede nimeni",
+        "sujets": [
+          "Epidemia de dans din 1518",
+          "Manuscrisul Voynich",
+          "Codex Seraphinianus",
+          "Furtul Giocondei",
+          "Ipoteza timpului fantomă",
+          "Zumzetul din Taos",
+          "Marea Expoziție",
+          "Piatra de la Scone",
+          "Timothy Dexter",
+          "Războiul porcului",
+          "Cine a scris de fapt operele lui Shakespeare"
+        ]
       }
     },
     {
@@ -86,6 +203,27 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. it's usually what starts my 2am tabs."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. meistens fangen damit meine tabs um 2 uhr an."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. di solito è da lì che partono le mie schede delle 2."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. de obicei de acolo încep taburile mele de la 2 noaptea."
         ]
       }
     },
@@ -105,6 +243,51 @@
           "List of Natural Phenomena",
           "List of Eponyms"
         ]
+      },
+      "de": {
+        "titre": "Listen zum Durchscrollen",
+        "sujets": [
+          "Liste verschollener Filme",
+          "Liste von Tieren mit gefälschten Diplomen",
+          "Liste der langlebigsten Organismen",
+          "Liste von Gesten",
+          "Liste der ältesten Universitäten",
+          "Liste der Inseln nach Fläche",
+          "Liste der höchstgelegenen Städte",
+          "Liste der größten optischen Teleskope",
+          "Liste von Naturphänomenen",
+          "Liste von Eponymen"
+        ]
+      },
+      "it": {
+        "titre": "Liste da scorrere",
+        "sujets": [
+          "Lista di film perduti",
+          "Lista di animali con lauree false",
+          "Lista degli organismi più longevi",
+          "Lista di gesti",
+          "Lista delle università più antiche ancora attive",
+          "Lista di isole per superficie",
+          "Lista di città per altitudine",
+          "Lista dei più grandi telescopi ottici",
+          "Lista di fenomeni naturali",
+          "Lista di eponimi"
+        ]
+      },
+      "ro": {
+        "titre": "Liste care merită scrollate",
+        "sujets": [
+          "Lista filmelor pierdute",
+          "Lista animalelor cu diplome false",
+          "Lista organismelor cu cea mai lungă viață",
+          "Lista gesturilor",
+          "Lista celor mai vechi universități încă active",
+          "Lista insulelor după suprafață",
+          "Lista orașelor după altitudine",
+          "Lista celor mai mari telescoape optice",
+          "Lista fenomenelor naturale",
+          "Lista eponimelor"
+        ]
       }
     },
     {
@@ -122,6 +305,51 @@
           "Chromesthesia",
           "The Spotlight Effect",
           "The Cheerleader Effect"
+        ]
+      },
+      "de": {
+        "titre": "Glitches im Gehirn",
+        "sujets": [
+          "Jamais-vu",
+          "Die Frequenzillusion",
+          "Der Ganzfeld-Effekt",
+          "Hypnagogie",
+          "Der Türschwellen-Effekt",
+          "Apophänie",
+          "Der Mandela-Effekt",
+          "Chromästhesie",
+          "Der Spotlight-Effekt",
+          "Der Cheerleader-Effekt"
+        ]
+      },
+      "it": {
+        "titre": "Glitch del tuo cervello",
+        "sujets": [
+          "Il jamais vu",
+          "L'illusione di frequenza",
+          "L'effetto Ganzfeld",
+          "L'ipnagogia",
+          "L'effetto porta",
+          "L'apofenia",
+          "L'effetto Mandela",
+          "La cromestesia",
+          "L'effetto riflettore",
+          "L'effetto cheerleader"
+        ]
+      },
+      "ro": {
+        "titre": "Erori ale creierului tău",
+        "sujets": [
+          "Jamais vu",
+          "Iluzia frecvenței",
+          "Efectul Ganzfeld",
+          "Starea hipnagogică",
+          "Efectul ușii",
+          "Apofenia",
+          "Efectul Mandela",
+          "Cromestezia",
+          "Efectul reflectorului",
+          "Efectul majoretei"
         ]
       }
     },
@@ -143,6 +371,57 @@
           "Fairy Circles",
           "Moonbows"
         ]
+      },
+      "de": {
+        "titre": "Natur, die Unmögliches schafft",
+        "sujets": [
+          "Die unsterbliche Qualle",
+          "Bärtierchen",
+          "Axolotl",
+          "Der Knallkrebs",
+          "Biolumineszierende Buchten",
+          "Mammatuswolken",
+          "Die wandernden Steine",
+          "Kugelblitze",
+          "Die Blood Falls",
+          "Regenbogen-Eukalyptus",
+          "Feenkreise",
+          "Mondregenbögen"
+        ]
+      },
+      "it": {
+        "titre": "La natura che fa l'impossibile",
+        "sujets": [
+          "La medusa immortale",
+          "I tardigradi",
+          "Gli axolotl",
+          "Il gambero pistola",
+          "Le baie bioluminescenti",
+          "Le nubi mammatus",
+          "Le pietre mobili",
+          "Il fulmine globulare",
+          "Le Blood Falls",
+          "L'eucalipto arcobaleno",
+          "I cerchi delle fate",
+          "Gli arcobaleni lunari"
+        ]
+      },
+      "ro": {
+        "titre": "Natura care face imposibilul",
+        "sujets": [
+          "Meduza nemuritoare",
+          "Tardigradele",
+          "Axolotlii",
+          "Crevetele-pistol",
+          "Golfurile bioluminescente",
+          "Norii mammatus",
+          "Pietrele călătoare",
+          "Fulgerul globular",
+          "Cascada de Sânge",
+          "Eucaliptul curcubeu",
+          "Cercurile zânelor",
+          "Curcubeele lunare"
+        ]
       }
     },
     {
@@ -150,6 +429,18 @@
       "en": {
         "texte": "save this for ur next sleepless night. open one page, click every link that looks interesting and see where u end up.",
         "gras": "OR.. stay on the same feed till 4am."
+      },
+      "de": {
+        "texte": "speicher dir das für die nächste schlaflose nacht. mach eine seite auf, klick auf jeden link, der spannend aussieht, und schau, wo du landest.",
+        "gras": "ODER.. häng bis 4 uhr im selben feed."
+      },
+      "it": {
+        "texte": "salvalo per la tua prossima notte insonne. apri una pagina, clicca ogni link che ti sembra interessante e vedi dove finisci.",
+        "gras": "O.. resta sullo stesso feed fino alle 4."
+      },
+      "ro": {
+        "texte": "salvează asta pt următoarea noapte nedormită. deschide o pagină, intră pe fiecare link care pare interesant și vezi unde ajungi.",
+        "gras": "SAU.. stai pe același feed până la 4."
       }
     }
   ]

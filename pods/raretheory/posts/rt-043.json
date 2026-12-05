@@ -2,10 +2,16 @@
   "id": "rt-043",
   "type_bleo": "full_test",
   "titre": {
-    "en": "festivals around the world worth seeing"
+    "en": "festivals around the world worth seeing",
+    "de": "feste auf der welt, die sich lohnen",
+    "it": "feste nel mondo che vale la pena vedere",
+    "ro": "festivaluri din lume care merită văzute"
   },
   "legendes": {
-    "en": "every culture has a night when the whole town comes outside. these are some of the most beautiful.\n\nfestivals of light, spring and color, harvest and autumn, winter festivals and the wonderfully strange ones.\n\npick one and look up what it actually looks like.\n\nsave this for ur bucket list.\n\n#festivals #travel #culture #curiosity #studytok"
+    "en": "every culture has a night when the whole town comes outside. these are some of the most beautiful.\n\nfestivals of light, spring and color, harvest and autumn, winter festivals and the wonderfully strange ones.\n\npick one and look up what it actually looks like.\n\nsave this for ur bucket list.\n\n#festivals #travel #culture #curiosity #studytok",
+    "de": "jede kultur hat eine nacht, in der die ganze stadt nach draußen kommt. das hier sind einige der schönsten.\n\nlichterfeste, feste für frühling und farben, ernte und herbst, winterfeste und die herrlich seltsamen.\n\nsuch dir eins aus und schau nach, wie es wirklich aussieht.\n\nspeicher dir das für deine bucket list.\n\n#studytok #learning #reisen #kultur #allgemeinwissen",
+    "it": "ogni cultura ha una notte in cui tutta la città esce in strada. queste sono tra le più belle.\n\nfeste della luce, della primavera e dei colori, del raccolto e dell'autunno, feste d'inverno e quelle meravigliosamente strane.\n\nscegline una e guarda com'è davvero.\n\nsalvalo per la tua lista dei desideri.\n\n#festivals #travel #culture #curiosity #studytok #viaggi #cultura #perte",
+    "ro": "fiecare cultură are o noapte în care tot orașul iese afară. astea sunt câteva dintre cele mai frumoase.\n\nfestivaluri ale luminii, ale primăverii și culorii, ale recoltei și toamnei, festivaluri de iarnă și unele minunat de ciudate.\n\nalege unul și caută cum arată de fapt.\n\nsalvează asta pt lista ta de visuri.\n\n#studytok #learning #festivaluri #calatorii #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +43,18 @@
       "en": {
         "titre": "festivals around the\nworld worth seeing",
         "sous_titre": "add these to ur list"
+      },
+      "de": {
+        "titre": "feste auf der welt,\ndie sich lohnen",
+        "sous_titre": "setz sie auf deine liste"
+      },
+      "it": {
+        "titre": "feste nel mondo che\nvale la pena vedere",
+        "sous_titre": "aggiungile alla tua lista"
+      },
+      "ro": {
+        "titre": "festivaluri din lume\ncare merită văzute",
+        "sous_titre": "pune-le pe lista ta"
       }
     },
     {
@@ -51,6 +69,48 @@
           "Hanukkah",
           "Saint Lucy's Day",
           "The Fête des Lumières",
+          "Up Helly Aa",
+          "Vesak"
+        ]
+      },
+      "de": {
+        "titre": "Lichterfeste",
+        "sujets": [
+          "Diwali",
+          "Loy Krathong",
+          "Yi Peng",
+          "Das Laternenfest",
+          "Chanukka",
+          "Das Luciafest",
+          "Die Fête des Lumières",
+          "Up Helly Aa",
+          "Vesakh"
+        ]
+      },
+      "it": {
+        "titre": "Feste della luce",
+        "sujets": [
+          "Diwali",
+          "Loy Krathong",
+          "Yi Peng",
+          "La Festa delle lanterne",
+          "Hanukkah",
+          "Santa Lucia",
+          "La Fête des Lumières",
+          "Up Helly Aa",
+          "Vesak"
+        ]
+      },
+      "ro": {
+        "titre": "Festivaluri ale luminii",
+        "sujets": [
+          "Diwali",
+          "Loy Krathong",
+          "Yi Peng",
+          "Festivalul Felinarelor",
+          "Hanuka",
+          "Ziua Sfintei Lucia",
+          "Fête des Lumières",
           "Up Helly Aa",
           "Vesak"
         ]
@@ -72,6 +132,51 @@
           "Vappu",
           "Tulip Season in the Netherlands"
         ]
+      },
+      "de": {
+        "titre": "Frühling und Farben",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Nouruz",
+          "Las Fallas",
+          "Qingming",
+          "Der 1. Mai",
+          "Beltane",
+          "Vappu",
+          "Die Tulpenblüte in den Niederlanden"
+        ]
+      },
+      "it": {
+        "titre": "Primavera e colori",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Nowruz",
+          "Las Fallas",
+          "Qingming",
+          "Il Calendimaggio",
+          "Beltane",
+          "Vappu",
+          "La stagione dei tulipani in Olanda"
+        ]
+      },
+      "ro": {
+        "titre": "Primăvară și culoare",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Nowruz",
+          "Las Fallas",
+          "Qingming",
+          "1 Mai",
+          "Beltane",
+          "Vappu",
+          "Sezonul lalelelor din Țările de Jos"
+        ]
       }
     },
     {
@@ -81,6 +186,27 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. it's how i found half of these."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. so hab ich die hälfte davon entdeckt."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. è così che ho scoperto metà di queste."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. așa am descoperit jumătate din ele."
         ]
       }
     },
@@ -100,6 +226,51 @@
           "Homowo",
           "The New Yam Festival"
         ]
+      },
+      "de": {
+        "titre": "Ernte und Herbst",
+        "sujets": [
+          "Das Mondfest",
+          "Chuseok",
+          "Thanksgiving",
+          "Sukkot",
+          "Pongal",
+          "Onam",
+          "Día de los Muertos",
+          "Obon",
+          "Homowo",
+          "Das Fest der neuen Yamswurzel"
+        ]
+      },
+      "it": {
+        "titre": "Raccolto e autunno",
+        "sujets": [
+          "La Festa di metà autunno",
+          "Chuseok",
+          "Il Ringraziamento",
+          "Sukkot",
+          "Pongal",
+          "Onam",
+          "Il Día de los Muertos",
+          "Obon",
+          "Homowo",
+          "La Festa dell'igname nuovo"
+        ]
+      },
+      "ro": {
+        "titre": "Recoltă și toamnă",
+        "sujets": [
+          "Festivalul de la mijlocul toamnei",
+          "Chuseok",
+          "Ziua Recunoștinței",
+          "Sukkot",
+          "Pongal",
+          "Onam",
+          "Ziua Morților",
+          "Obon",
+          "Homowo",
+          "Festivalul noului ignam"
+        ]
       }
     },
     {
@@ -114,6 +285,51 @@
           "Lunar New Year",
           "The Carnival of Venice",
           "Carnival in Rio",
+          "Inti Raymi",
+          "Yule",
+          "Kwanzaa"
+        ]
+      },
+      "de": {
+        "titre": "Winterfeste",
+        "sujets": [
+          "Das Eisfest von Harbin",
+          "Das Schneefest von Sapporo",
+          "Weihnachtsmärkte",
+          "Hogmanay",
+          "Das Mondneujahr",
+          "Der Karneval in Venedig",
+          "Der Karneval in Rio",
+          "Inti Raymi",
+          "Das Julfest",
+          "Kwanzaa"
+        ]
+      },
+      "it": {
+        "titre": "Feste d'inverno",
+        "sujets": [
+          "Il Festival del ghiaccio di Harbin",
+          "Il Festival della neve di Sapporo",
+          "I mercatini di Natale",
+          "Hogmanay",
+          "Il Capodanno lunare",
+          "Il Carnevale di Venezia",
+          "Il Carnevale di Rio",
+          "Inti Raymi",
+          "Yule",
+          "Kwanzaa"
+        ]
+      },
+      "ro": {
+        "titre": "Festivaluri de iarnă",
+        "sujets": [
+          "Festivalul de gheață de la Harbin",
+          "Festivalul zăpezii de la Sapporo",
+          "Târgurile de Crăciun",
+          "Hogmanay",
+          "Anul Nou Lunar",
+          "Carnavalul de la Veneția",
+          "Carnavalul de la Rio",
           "Inti Raymi",
           "Yule",
           "Kwanzaa"
@@ -135,6 +351,48 @@
           "The Air Guitar World Championships",
           "The Underwater Music Festival"
         ]
+      },
+      "de": {
+        "titre": "Herrlich seltsam",
+        "sujets": [
+          "La Tomatina",
+          "Das Käserennen am Cooper's Hill",
+          "Das Affenbuffet-Festival",
+          "Die Nacht der Radieschen",
+          "Das Bun Festival von Cheung Chau",
+          "Das Schlammfestival von Boryeong",
+          "Die WM im Frauentragen",
+          "Die Luftgitarren-WM",
+          "Das Unterwassermusikfestival"
+        ]
+      },
+      "it": {
+        "titre": "Meravigliosamente strane",
+        "sujets": [
+          "La Tomatina",
+          "La corsa del formaggio di Cooper's Hill",
+          "Il buffet delle scimmie",
+          "La Notte dei ravanelli",
+          "Il Festival dei panini di Cheung Chau",
+          "Il Festival del fango di Boryeong",
+          "Il campionato di trasporto della moglie",
+          "I mondiali di air guitar",
+          "Il festival di musica subacquea"
+        ]
+      },
+      "ro": {
+        "titre": "Minunat de ciudate",
+        "sujets": [
+          "La Tomatina",
+          "Cursa cu brânză de la Cooper's Hill",
+          "Bufetul pentru maimuțe",
+          "Noaptea ridichilor",
+          "Festivalul chiflelor de la Cheung Chau",
+          "Festivalul noroiului de la Boryeong",
+          "Campionatul de cărat soția",
+          "Campionatul mondial de air guitar",
+          "Festivalul de muzică subacvatică"
+        ]
       }
     },
     {
@@ -142,6 +400,18 @@
       "en": {
         "texte": "save this and pick one to start with. look up photos of it tonight and add it to ur bucket list.",
         "gras": "OR.. keep spending every holiday the same way."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. schau dir heute abend fotos davon an und setz es auf deine bucket list.",
+        "gras": "ODER.. verbring weiter jeden urlaub gleich."
+      },
+      "it": {
+        "texte": "salvalo e scegli la festa da cui partire. guarda le foto stasera e aggiungila alla tua lista dei desideri.",
+        "gras": "O.. passa ogni festa come hai sempre fatto."
+      },
+      "ro": {
+        "texte": "salvează asta și alege unul ca să începi. caută poze cu el diseară și pune-l pe lista ta de visuri.",
+        "gras": "SAU.. petrece fiecare vacanță la fel ca până acum."
       }
     }
   ]

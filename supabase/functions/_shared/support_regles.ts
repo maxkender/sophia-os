@@ -401,3 +401,12 @@ export function etatDashboardTexte(e: EtatReel | null): string {
     `- arrêt : ${e.arret ? `${e.arret.source ?? ""} ${e.arret.statut ?? ""} le ${(e.arret.le ?? "").slice(0, 10)} (${e.arret.motif ?? "sans motif"})` : "aucun"}`,
   ].join("\n");
 }
+
+/**
+ * 05/12 (Max) : un AUTRE posteur qui écrit dans le fil Slack d'une demande (« I have the same question ») n'est pas la
+ * suite de cette demande : son message devient sa propre demande (même fil pour la réponse), jamais rattaché au
+ * demandeur. Seul un auteur relié à un posteur différent compte : un auteur inconnu (pas relié) reste la suite du fil.
+ */
+export function estAutrePosteurDuFil(auteurPoster: string | null | undefined, demandePoster: string | null | undefined): boolean {
+  return !!auteurPoster && !!demandePoster && auteurPoster !== demandePoster;
+}

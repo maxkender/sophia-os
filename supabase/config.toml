@@ -326,3 +326,8 @@ verify_jwt = false
 # interne : admin (assertRole) ou x-cron-secret.
 [functions.support-captures]
 verify_jwt = false
+
+# 05/12 : l'évaluation du bot support v2 sur le jeu de test (rejoue les cas, rien n'est envoyé). Contrôle d'accès
+# interne : admin (assertRole) ou x-cron-secret.
+[functions.support-v2-eval]
+verify_jwt = false

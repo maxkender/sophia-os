@@ -9,7 +9,7 @@ import { v2Actif } from "../_shared/relances_v2.ts";
 import { lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { type CasFin, estDemandePosteur, OBJET_FIN, raisonFixe, texteCompteArrete, texteFin } from "../_shared/fin_collaboration.ts";
 import { type RapportSamedi, samediDe, texteRapportSamedi } from "../_shared/rapport_samedi.ts";
-import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
+import { dmSlackEnPause, ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { type Aujourdhui, type LigneAujourdhui, type QualiteSemaine, texteAlertesUrgentes, texteQualite, texteResumeJour } from "../_shared/aujourdhui.ts";
 import { type CleSituation, estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "../_shared/support_situations.ts";
 import { contactWhatsApp, envoyerWhatsApp } from "../_shared/whatsapp_envoi.ts";
@@ -72,6 +72,8 @@ import {
 } from "../_shared/bot_support.ts";
 import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import { executerActionSupport } from "../_shared/support_actions.ts";
+import { type DepsOn, type DepsV2, lireModeV2, type MessageV2, repondreV2, simulerV2 } from "../_shared/support_v2.ts";
+import { ACTIONS_V2, executeurV2 } from "../_shared/support_v2_actions.ts";
 import { portSupabase } from "../_shared/support_actions_port.ts";
 import {
   casDeCategorie, type CasFixe, detecterCas, estDemandeArret, estPasRegle, estProfilUpwork, estQuestionStatut, type EtatReel, etatDashboardTexte,
@@ -318,7 +320,9 @@ Deno.serve(async (request) => {
             nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" || body.plateforme === "mellow" ? body.plateforme : null,
           }));
         }
-        return json(await suiteFilSlack(db, { canal, parent_ts: parent, texte: texteSuite, demande: dem.id as string, poster: (dem.poster_id as string | null) ?? null }));
+        return json(await suiteFilSlack(db, {
+          canal, parent_ts: parent, ts: typeof body.ts === "string" ? body.ts : null, texte: texteSuite, demande: dem.id as string, poster: (dem.poster_id as string | null) ?? null,
+        }));
       }
       case "lien_mot_de_passe":
         // 13/11 (Max) : envoyer (ou renvoyer, avec excuse) le login + lien « choisir mon mot de passe » par email.
@@ -420,6 +424,14 @@ async function cerveau(db: Db, f: Fiche | null, texte: string, ctx = "") {
 async function poserQuestion(db: Db, poster: string, texte: string, categorie: string | null, source: "help" | "email" = "help") {
   texte = texte.trim();
   if (texte.length < 3) return { ok: false, error: "Please write your question." };
+  const debut = new Date().toISOString();
+  // 05/12 (Max, refonte du support) : le bot v2 répond à la place de l'ancien (réglage support_bot_v2 = on) ; une demande
+  // d'arrêt garde sa procédure habituelle.
+  const modeV2 = await lireModeV2(db);
+  if (modeV2 === "on" && !estDemandeArret(texte)) {
+    const s = await repondreV2(db, { canal: source, poster, texte, at: debut }, depsV2(db));
+    return { ok: true, id: s.id, reponse: s.reponse ?? "", envoye_equipe: !s.ok || s.niveau === "max" || s.niveau === "adrien", muet: !s.reponse };
+  }
   // 13/11 (refonte, Phase 3) : un simple accusé (« thanks », « ok », « will do ») : pas de réponse, sur tous les canaux, Help compris.
   if (accuseReception(texte)) {
     await noterVu(db, poster, source, texte, `${source}:${crypto.randomUUID()}`);
@@ -445,6 +457,8 @@ async function poserQuestion(db: Db, poster: string, texte: string, categorie: s
   if (id) await apresDemande(db, { poster, demande: id, plan: r.plan, decision: d, source, texte });
   await noterControle(db, poster, id, source, regle ? r.texte : null, r.controle);
   if (id && d.niveau === "max") await alerterMax(db, id, { nom: (await fiche(db, poster))?.nom ?? "?", plateforme: r.plateforme ?? "upwork", categorie: d.categorie, texte, raison: "urgent", os: d.raison, action: d.reponse });
+  // Simulation : le v2 calcule ce qu'il aurait fait, à côté (support_v2_simulations), sans rien envoyer.
+  if (modeV2 === "simulation" && id) enArrierePlan(simulerV2(db, { canal: source, poster, texte, at: debut, demande: id }, depsSimulationV2(db)));
   return { ok: true, id, reponse: r.texte, envoye_equipe: !regle, muet: r.controle.muet };
 }
 
@@ -2897,6 +2911,14 @@ async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string
   if ((deja ?? []).length) return { ok: true, deja: true };
   const { data: p } = await db.from("profiles").select("id").eq("slack_user_id", o.auteur).limit(1).maybeSingle();
   const poster = (p?.id as string | undefined) ?? null;
+  // 05/12 (refonte du support) : le bot v2 (réglage support_bot_v2 : on = il répond, simulation = il calcule à côté).
+  const modeV2 = await lireModeV2(db);
+  const messageV2: MessageV2 = { canal: "slack", poster, texte, at: heureSlack(o.ts), slack: { canal: o.canal, ts: o.ts, fil: o.fil ?? null, public: true } };
+  if (modeV2 === "on" && !estDemandeArret(texte)) {
+    const s = await repondreV2(db, messageV2, depsV2(db, { plateforme: o.plateforme, nom: o.nom ?? o.auteur }));
+    return { ok: s.ok, id: s.id, niveau: s.niveau, envoi: s.envoi, ...(s.error ? { error: s.error } : {}) };
+  }
+  if (modeV2 === "simulation") enArrierePlan(simulerV2(db, messageV2, depsSimulationV2(db)));
   if (poster && accuseReception(texte)) {
     await noterVu(db, poster, "slack", texte, `slack:${o.canal}:${o.ts}`);
     return { ok: true, vu: true };
@@ -2956,9 +2978,20 @@ async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string
  * 21/11 (Max) : la suite d'un fil Slack suivi (le posteur répond au bot) : le bot lit le message, vérifie et répond dans
  * le même fil. Un simple « thanks » / « ok » : noté vu, pas de réponse.
  */
-async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; texte: string; demande: string; poster: string | null }) {
+async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; ts?: string | null; texte: string; demande: string; poster: string | null }) {
   const maintenant = new Date().toISOString();
   if (o.texte.length < 1) return { ok: true, ignore: "vide" };
+  // 05/12 (refonte du support) : le bot v2 lit tout le fil (réglage support_bot_v2 : on = il répond, simulation = à côté).
+  const modeV2 = await lireModeV2(db);
+  const messageV2: MessageV2 = {
+    canal: "slack", poster: o.poster, texte: o.texte, at: o.ts ? heureSlack(o.ts) : maintenant, demande: o.demande,
+    slack: { canal: o.canal, ts: o.ts || `${o.parent_ts}:${Date.now()}`, fil: o.parent_ts, public: true },
+  };
+  if (modeV2 === "on" && !estDemandeArret(o.texte)) {
+    const s = await repondreV2(db, messageV2, depsV2(db));
+    return { ok: s.ok, id: s.id ?? o.demande, niveau: s.niveau, envoi: s.envoi, ...(s.error ? { error: s.error } : {}) };
+  }
+  if (modeV2 === "simulation") enArrierePlan(simulerV2(db, messageV2, depsSimulationV2(db)));
   await db.from("support_messages").insert({ demande_id: o.demande, auteur: "posteur", auteur_id: o.poster, texte: o.texte.slice(0, 4000) });
   if (accuseReception(o.texte)) {
     await db.from("support_demandes").update({ posteur_at: maintenant, maj_at: maintenant }).eq("id", o.demande);
@@ -3034,6 +3067,18 @@ async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: 
     return { ok: true, id, niveau: "max", envoi: "rien (remonté à Max)" };
   }
 
+  // 05/12 (refonte du support) : le bot v2 lit toute la conversation WhatsApp (réglage support_bot_v2 : on = il répond,
+  // simulation = il calcule à côté). Une demande d'arrêt garde sa procédure habituelle.
+  const modeV2 = await lireModeV2(db);
+  if (modeV2 !== "off") {
+    const { data: recu } = await db.from("whatsapp_recus").select("recu_at").eq("wamid", o.wamid).limit(1).maybeSingle();
+    const messageV2: MessageV2 = { canal: "whatsapp", poster, texte, at: (recu?.recu_at as string | null) ?? new Date().toISOString(), e164: o.e164, wamid: o.wamid };
+    if (modeV2 === "on" && !estDemandeArret(texte)) {
+      const s = await repondreV2(db, messageV2, depsV2(db, { plateforme: prof?.canal_paie ?? null, nom }));
+      return { ok: s.ok, id: s.id, niveau: s.niveau, envoi: s.envoi, ...(s.error ? { error: s.error } : {}) };
+    }
+    if (modeV2 === "simulation") enArrierePlan(simulerV2(db, messageV2, depsSimulationV2(db)));
+  }
   if (poster && accuseReception(texte)) {
     await noterVu(db, poster, "whatsapp", texte, `whatsapp:${o.wamid}`);
     return { ok: true, vu: true, niveau: "vu", envoi: "rien" };
@@ -3074,6 +3119,59 @@ async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: 
     }
   }
   return { ok: true, id, niveau: parBot ? "bot" : d.niveau, envoi };
+}
+
+// ---------------------------------------------------------------------------
+// 05/12 (Max : « le support est trop bête… ») : le bot support v2 (_shared/support_v2.ts), derrière reglages.support_bot_v2
+// ({"mode": "off" | "simulation" | "on"}, éteint par défaut). Ses actions passent par le module des actions du support,
+// derrière support_bot_v2_actions (éteint par défaut).
+// ---------------------------------------------------------------------------
+
+/** Une tâche après la réponse (EdgeRuntime.waitUntil) ; hors Edge, elle tourne simplement. */
+function enArrierePlan(p: Promise<unknown>) {
+  const edge = (globalThis as { EdgeRuntime?: { waitUntil: (p: Promise<unknown>) => void } }).EdgeRuntime;
+  const sur = p.catch((e) => console.warn(`[support v2] arrière-plan : ${messageErreur(e)}`));
+  if (edge) edge.waitUntil(sur);
+}
+
+/** L'heure d'un message Slack (son ts) en ISO. */
+function heureSlack(ts: string): string {
+  const n = Number(String(ts).split(":")[0]);
+  return Number.isFinite(n) && n > 0 ? new Date(n * 1000).toISOString() : new Date().toISOString();
+}
+
+/** Simulation : les mêmes actions proposées, exécutées en simulation seulement (rien n'est fait ni envoyé). */
+function depsSimulationV2(db: Db): DepsV2 {
+  return { actions: ACTIONS_V2, executer: executeurV2(db) };
+}
+
+function depsV2(db: Db, o: { plateforme?: string | null; nom?: string | null } = {}): DepsOn {
+  return {
+    actions: ACTIONS_V2,
+    executer: executeurV2(db, { motDePasse: (poster) => envoyerLienMotDePasse(db, poster, null) }),
+    envoyerPrive: (poster, texte) => envoyerPriveV2(db, poster, texte),
+    alerter: (demande, a) =>
+      alerterMax(db, demande, { nom: o.nom ?? "?", plateforme: plateformeDe(o.plateforme ?? null), categorie: a.categorie, texte: a.texte, raison: "urgent", os: `v2 : ${a.raison}`, action: null }),
+    plateforme: o.plateforme ?? null,
+    nom: o.nom ?? null,
+  };
+}
+
+/**
+ * Une réponse personnelle à un message d'un salon Slack public : en message privé Slack (si les messages privés aux
+ * posteurs ne sont pas en pause), sinon par email. Rien n'est écrit dans le salon.
+ */
+async function envoyerPriveV2(db: Db, poster: string, texte: string): Promise<{ ok: boolean; canal: string; erreur?: string }> {
+  if (!(await dmSlackEnPause(db, poster))) {
+    const dm = await ecrireAuPosteur(db, poster, texte, fetch, undefined, { malgreStop: "reponse" });
+    if (dm.statut === "envoye") return { ok: true, canal: "slack_prive" };
+  }
+  const c = await contactPosteur(db, poster);
+  if (!c.email) return { ok: false, canal: "email", erreur: "pas d'email" };
+  const objet = "Your question on Slack";
+  const e = rendreEmailRuul({ objet, corps: `Hi ${c.prenom || "there"},\n\n${texte}`, lienStop: OS_URL, sansPied: true });
+  const r = await envoyerEmailSite(c.email, objet, e.html, e.texte, OS_URL, ["support", "reponse_privee_v2"]);
+  return r.ok ? { ok: true, canal: "email" } : { ok: false, canal: "email", erreur: r.erreur ?? "échec" };
 }
 
 async function noterVu(db: Db, poster: string, canal: string, texte: string, ref: string) {

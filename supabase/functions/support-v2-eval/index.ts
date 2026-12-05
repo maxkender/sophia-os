@@ -1,0 +1,148 @@
+/**
+ * 05/12 (Max) : l'évaluation du bot support v2 avant la production. Rejoue les cas du jeu de test (vraies demandes,
+ * envoyées dans le corps de la requête : rien n'est commité) avec le v2, SANS RIEN ENVOYER ni exécuter (les actions sont
+ * supposées réussies), puis note chaque cas avec la grille (modèle + contrôles automatiques). Les réponses actuelles
+ * (« avant ») peuvent être notées par le même correcteur. Les faits « à valider » sont lus (option d'évaluation, signalée).
+ * Chaque tour rejoué est gardé dans support_v2_simulations (mode « eval »). Admin (assertRole) ou x-cron-secret.
+ *
+ * POST { action: "cas", cas: CasEval[], criteres: CritereGrille[], run: "r1", noter?: true, avant?: false }
+ */
+import { generateTextFast } from "../_shared/gemini.ts";
+import { assertRole, corsHeaders, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { agirV2, chargerConsignes, chargerExemples, chargerFaits, journaliserV2, penserV2 } from "../_shared/support_v2.ts";
+import { fichePosteurSupport, ficheV2Texte } from "../_shared/support_v2_fiche.ts";
+import { ACTIONS_V2, executeurEvaluation } from "../_shared/support_v2_actions.ts";
+import type { ElementConv, FaitV2 } from "../_shared/support_v2_cerveau.ts";
+import {
+  appliquerControles,
+  type CasEval,
+  controlesAuto,
+  type CritereGrille,
+  lireNotes,
+  messagesCas,
+  promptNotation,
+  scoreCas,
+  toursCas,
+  versElement,
+} from "../_shared/support_v2_eval.ts";
+
+// deno-lint-ignore no-explicit-any
+type Db = any;
+
+/** Le posteur d'un préfixe d'id (« 1a2b3c4d », ou « 1a2b3c4d / 5e6f7a8b » : le premier trouvé). */
+async function posteurDuPrefixe(db: Db, prefixe: string | null | undefined): Promise<string | null> {
+  for (const p of String(prefixe ?? "").split(/[\/,\s]+/).map((x) => x.trim().toLowerCase()).filter((x) => /^[0-9a-f]{8}$/.test(x))) {
+    const { data } = await db.from("profiles").select("id").gte("id", `${p}-0000-0000-0000-000000000000`).lte("id", `${p}-ffff-ffff-ffff-ffffffffffff`).limit(2);
+    const ids = ((data ?? []) as { id: string }[]).map((x) => x.id);
+    if (ids.length === 1) return ids[0]!;
+  }
+  return null;
+}
+
+async function noter(criteres: CritereGrille[], cas: CasEval, fil: { de: string; at: string; texte: string }[], reponses: string[]) {
+  for (let essai = 0; essai < 2; essai++) {
+    try {
+      const n = lireNotes(await generateTextFast(promptNotation({ criteres, cas, fil, reponses })), criteres);
+      if (n) return n;
+    } catch (e) {
+      console.warn(`[support-v2-eval] notation : ${messageErreur(e)}`);
+    }
+  }
+  return null;
+}
+
+async function evaluerCas(db: Db, c: CasEval, o: { criteres: CritereGrille[]; run: string; noter: boolean; avant: boolean; faits: FaitV2[]; consignes: string[]; exemples: Awaited<ReturnType<typeof chargerExemples>> }) {
+  const msgs = messagesCas(c);
+  const tours = toursCas(msgs);
+  const poster = await posteurDuPrefixe(db, c.poster_id_prefixe);
+  const fiche = poster ? await fichePosteurSupport(db, poster) : null;
+  const jusqua = msgs[0]?.at ?? null;
+  const historique: ElementConv[] = [];
+  const fil: { de: string; at: string; texte: string }[] = [];
+  const reponses: string[] = [];
+  const detail: Record<string, unknown>[] = [];
+  let suivant = 0;
+  for (const [k, t] of tours.entries()) {
+    for (let i = suivant; i <= t.fin; i++) {
+      const m = msgs[i]!;
+      if (m.de === "bot") continue;
+      historique.push(versElement(m, `cas${c.n}:${i}`));
+      fil.push({ de: m.de, at: m.at, texte: [m.texte, ...m.captures.map((x) => `[capture : ${x}]`)].join(" ") });
+    }
+    suivant = t.fin + 1;
+    const canal = msgs[t.fin]!.canal ?? "help";
+    const pensee = await penserV2(db, {
+      canal, public: canal === "slack", poster, conversation: [...historique], actions: ACTIONS_V2, actionsPermises: true, faitsAValider: true,
+      jusqua, exclureExemples: historique.filter((m) => m.de === "posteur").map((m) => m.texte), sources: { faits: o.faits, consignes: o.consignes, exemples: o.exemples },
+      fiche, generer: generateTextFast, maintenant: new Date(msgs[t.fin]!.at), repondreCaptureSeule: true,
+    });
+    const { resultat: r, issue } = await agirV2(pensee, { poster, demande: null, executer: executeurEvaluation, simulation: true, generer: generateTextFast });
+    if (r.envoyer && r.reponse) {
+      reponses.push(r.reponse);
+      const at = new Date(Date.parse(msgs[t.fin]!.at) + 30_000).toISOString();
+      historique.push({ de: "bot", at, texte: r.reponse, ref: `v2:${c.n}:${k}` });
+      fil.push({ de: "bot", at, texte: r.reponse });
+    }
+    detail.push({
+      tour: k, messages: msgs.slice(t.debut, t.fin + 1).filter((m) => m.de === "posteur").map((m) => m.texte.slice(0, 200)), canal,
+      reponse: r.envoyer ? r.reponse : null, niveau: r.niveau, escalade: r.escalade, attendre: r.attendre, prive: r.prive, raisons: r.raisons,
+      action: pensee.decision?.action ?? null, issue, langue: r.langue, interlocuteur: r.interlocuteur, categorie: r.categorie,
+      faits_utilises: r.faits_utilises, controle: r.controle ? { ok: r.controle.ok, bloquants: r.controle.bloquants, remarques: r.controle.remarques } : null,
+      comprend: pensee.decision?.comprend ?? null, confiance: pensee.decision?.confiance ?? null, erreur: pensee.erreur, duree_ms: pensee.duree_ms,
+    });
+    await journaliserV2(db, { mode: "eval", canal, poster, demande: null, ref: `eval:${o.run}:${c.n}:${k}`, evalCas: String(c.n), pensee, resultat: r, issue });
+  }
+  // L'équipe a pu écrire après le dernier tour : gardée dans le fil (contexte du correcteur).
+  for (let i = suivant; i < msgs.length; i++) if (msgs[i]!.de === "equipe") fil.push({ de: "equipe", at: msgs[i]!.at, texte: msgs[i]!.texte });
+  const ficheTexte = fiche ? ficheV2Texte(fiche) : "";
+  const controles = controlesAuto(reponses, {
+    langue: c.langue,
+    sourcesValides: [ficheTexte, ...o.faits.filter((f) => f.statut === "valide").map((f) => f.texte)],
+    sourcesAValider: o.faits.filter((f) => f.statut === "a_valider").map((f) => f.texte),
+  });
+  const sortie: Record<string, unknown> = { n: c.n, titre: c.titre, poster_trouve: !!poster, tours: detail, reponses, controles };
+  if (o.noter) {
+    const n = await noter(o.criteres, c, fil, reponses);
+    if (n) {
+      const notes = appliquerControles(n.notes, controles, reponses.length > 0);
+      sortie.notes_modele = n.notes;
+      sortie.notes = notes;
+      sortie.score = scoreCas(notes);
+      sortie.remarque = n.remarque;
+    }
+  }
+  if (o.avant) {
+    const avant = msgs.map((m) => ({ de: m.de, at: m.at, texte: [m.texte, ...m.captures.map((x) => `[capture : ${x}]`)].join(" ") }));
+    const anciennes = msgs.filter((m) => m.de === "bot").map((m) => m.texte);
+    const n = await noter(o.criteres, c, avant, anciennes);
+    if (n) {
+      const ca = controlesAuto(anciennes, { langue: c.langue, sourcesValides: [ficheTexte], sourcesAValider: [] });
+      const notes = appliquerControles(n.notes, ca, anciennes.length > 0);
+      sortie.avant = { notes, score: scoreCas(notes), remarque: n.remarque };
+    }
+  }
+  return sortie;
+}
+
+Deno.serve(async (request) => {
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders });
+  try {
+    const acces = await assertRole(request, ["admin"]);
+    if (acces instanceof Response) return acces;
+    // deno-lint-ignore no-explicit-any
+    const body: any = await request.json().catch(() => ({}));
+    const db = serviceClient();
+    if (body.action !== "cas") return json({ ok: false, error: "action : cas" }, 400);
+    const cas = (Array.isArray(body.cas) ? body.cas : []).slice(0, 6) as CasEval[];
+    const criteres = (Array.isArray(body.criteres) ? body.criteres : []) as CritereGrille[];
+    const [faits, consignes, exemples] = await Promise.all([chargerFaits(db, { aValider: true }), chargerConsignes(db), chargerExemples(db)]);
+    const run = String(body.run ?? "r").slice(0, 20);
+    const resultats = await Promise.all(cas.map((c) =>
+      evaluerCas(db, c, { criteres, run, noter: body.noter !== false && criteres.length > 0, avant: body.avant === true, faits, consignes, exemples })
+        .catch((e) => ({ n: c.n, titre: c.titre, erreur: messageErreur(e) }))
+    ));
+    return json({ ok: true, faits: { valides: faits.filter((f) => f.statut === "valide").length, a_valider: faits.filter((f) => f.statut === "a_valider").length }, resultats });
+  } catch (e) {
+    return json({ ok: false, error: messageErreur(e) }, 500);
+  }
+});

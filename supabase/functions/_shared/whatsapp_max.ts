@@ -9,7 +9,7 @@
 import { e164 } from "./whatsapp.ts";
 import { type ModeleV2, motsInterdits } from "./whatsapp_modeles_v2.ts";
 
-export type SourceProbleme = "audit" | "support" | "vendredi" | "recap";
+export type SourceProbleme = "audit" | "support" | "vendredi" | "recap" | "metriques";
 
 export interface ReglageMax {
   actif: boolean;
@@ -184,6 +184,7 @@ export function emojiProbleme(source: SourceProbleme, type?: string | null): str
   if (source === "vendredi") return "📅";
   if (source === "support") return "🆘";
   if (source === "recap") return "🧾";
+  if (source === "metriques") return "📊";
   return EMOJI_TYPE[String(type ?? "autre")] ?? "📌";
 }
 

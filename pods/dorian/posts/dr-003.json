@@ -15,7 +15,8 @@
   "tr": "gerçekten aşırı zor 5 kitap",
   "sv": "5 böcker som är sjukt jävla svåra",
   "nl": "5 boeken die echt verdomd moeilijk zijn",
-  "hu": "5 könyv, ami tényleg k*rva nehéz"
+  "hu": "5 könyv, ami tényleg k*rva nehéz",
+  "sr": "5 knjiga koje su stvarno j*beno teške"
  },
  "legendes": {
   "en": "#niche #booktok #books #lockedin #selfimprovement",
@@ -25,7 +26,8 @@
   "tr": "#booktok #kitap #klasikler #okuma",
   "sv": "#booktok #böcker #klassiker #läsning",
   "nl": "#booktok #boeken #klassiekers #lezen",
-  "hu": "#booktok #könyvek #klasszikusok #olvasás"
+  "hu": "#booktok #könyvek #klasszikusok #olvasás",
+  "sr": "#knjige #klasici #čitanje #znanje"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -74,6 +76,11 @@
     "titre": "5 könyv, ami tényleg k*rva nehéz",
     "image": "images/bibliotheque-chaude.jpg",
     "legende": "(sok sikert)"
+   },
+   "sr": {
+    "titre": "5 knjiga koje su stvarno j*beno teške",
+    "image": "images/bibliotheque.jpg",
+    "legende": "(srećno)"
    }
   },
   {
@@ -133,6 +140,13 @@
     "citation": "több mint 500 szereplő. a legtöbbnek három neve van.",
     "texte": "tolsztoj öt családot követ napóleon oroszországi hadjárata alatt. több mint 1200 oldal, és minden szereplőnek van keresztneve, apai neve és beceneve. vezess listát",
     "image": "images/champ-bataille.jpg"
+   },
+   "sr": {
+    "titre": "Rat i mir",
+    "difficulte": "22/50",
+    "citation": "preko 500 likova. većina ima po tri imena.",
+    "texte": "tolstoj prati pet porodica kroz napoleonovu invaziju na rusiju. više od 1.200 strana, a svaki lik ima ime, ime po ocu i nadimak. vodi spisak",
+    "image": "images/champ-bataille.jpg"
    }
   },
   {
@@ -191,6 +205,13 @@
     "difficulte": "27/50",
     "citation": "egy hétig vitatkozol majd egy kitalált szerzetessel.",
     "texte": "dosztojevszkij utolsó regénye: egy gyilkosság, három fivér és a kérdés, hogy létezik-e isten. már \"a nagy inkvizítor\" fejezet maga egy filozófiaóra",
+    "image": "images/deux-moines.jpg"
+   },
+   "sr": {
+    "titre": "Braća Karamazovi",
+    "difficulte": "27/50",
+    "citation": "nedelju dana ćeš se svađati s izmišljenim monahom.",
+    "texte": "poslednji dostojevskijev roman: ubistvo, tri brata i pitanje da li bog postoji. samo poglavlje \"veliki inkvizitor\" je ceo kurs filozofije",
     "image": "images/deux-moines.jpg"
    }
   },
@@ -252,6 +273,13 @@
     "citation": "a bemelegítésem ezek előtt.",
     "texte": "napi 10 perc. mint egy kis előadás minden reggel: történelem, filozófia, tudomány, közgazdaság, utána egy kvíz",
     "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "citation": "moje zagrevanje pre svake od ovih.",
+    "texte": "10 minuta dnevno. kao malo predavanje svako jutro: istorija, filozofija, nauka, ekonomija, pa kviz",
+    "telephone": "cours"
    }
   },
   {
@@ -310,6 +338,13 @@
     "difficulte": "38/50",
     "citation": "ugyanazt a mondatot ötször fogod elolvasni.",
     "texte": "kant, 1781. azt kérdezi, mit tudhatunk bármilyen tapasztalat előtt. hatalmas mondatok, saját szókincs. előbb olvass egy összefoglalót, aztán a könyvet",
+    "image": "images/philosophe-manet.jpg"
+   },
+   "sr": {
+    "titre": "Kritika čistog uma",
+    "difficulte": "38/50",
+    "citation": "istu rečenicu čitaćeš pet puta.",
+    "texte": "kant, 1781. pita šta možemo da znamo pre bilo kakvog iskustva. ogromne rečenice, rečnik samo njegov. prvo pročitaj sažetak, pa knjigu",
     "image": "images/philosophe-manet.jpg"
    }
   },
@@ -370,6 +405,13 @@
     "citation": "pulitzer-díjat nyert. a rekurzióról szól.",
     "texte": "hofstadter a matematikát, a művészetet és a zenét egyetlen kérdésbe szövi: hogyan születik jelentés értelmetlen jelekből? több mint 700 oldal rejtvény, párbeszéd és egy beszélő teknős",
     "image": "images/escalier-infini.jpg"
+   },
+   "sr": {
+    "titre": "Gedel, Ešer, Bah",
+    "difficulte": "41/50",
+    "citation": "dobila je pulicera. tema: rekurzija.",
+    "texte": "hofštater spaja matematiku, umetnost i muziku u jedno pitanje: kako značenje nastaje iz besmislenih simbola? više od 700 strana zagonetki, dijaloga i kornjače koja priča",
+    "image": "images/escalier-infini.jpg"
    }
   },
   {
@@ -428,6 +470,13 @@
     "difficulte": "48/50",
     "citation": "az utolsó fejezet gyakorlatilag nyolc mondat.",
     "texte": "joyce, 1922. egy hétköznapi nap dublinban, 1904. június 16., minden fejezet új stílusban. azt a napot minden évben megünneplik. kalauz kell majd hozzá",
+    "image": "images/vague-renoir.jpg"
+   },
+   "sr": {
+    "titre": "Uliks",
+    "difficulte": "48/50",
+    "citation": "poslednje poglavlje je praktično osam rečenica.",
+    "texte": "džojs, 1922. jedan običan dan u dablinu, 16. jun 1904, svako poglavlje u novom stilu. ljudi taj datum slave svake godine. trebaće ti vodič",
     "image": "images/vague-renoir.jpg"
    }
   }

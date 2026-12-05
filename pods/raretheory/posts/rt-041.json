@@ -5,13 +5,21 @@
     "en": "geology topics that make rocks exciting",
     "de": "geologie, die steine spannend macht",
     "it": "argomenti di geologia che ti fanno amare le rocce",
-    "ro": "teme de geologie ce dau viață pietrelor"
+    "ro": "teme de geologie ce dau viață pietrelor",
+    "hu": "a geológia témái, amiktől izgalmasak lesznek a kövek",
+    "tr": "kayaları ilginç yapan jeoloji konuları",
+    "sv": "ämnen inom geologi som gör stenar kul",
+    "fr": "géologie : sujets qui font kiffer les roches"
   },
   "legendes": {
     "en": "the ground under ur feet is the most underrated story on earth.\n\nrocks and minerals, volcanoes, moving continents, fossils and deep time, and the wonders hiding underground.\n\npick one and look at the next rock u see a little differently.\n\nsave this for ur next hike.\n\n#geology #earthscience #learning #curiosity #studytok",
     "de": "der boden unter deinen füßen ist die unterschätzteste geschichte der welt.\n\ngesteine und minerale, vulkane, wandernde kontinente, fossilien und tiefenzeit und die wunder, die sich unter der erde verstecken.\n\nsuch dir eins aus und schau den nächsten stein ein bisschen anders an.\n\nspeicher dir das für deine nächste wanderung.\n\n#studytok #learning #geologie #natur #allgemeinwissen",
     "it": "il terreno sotto i tuoi piedi è la storia più sottovalutata del pianeta.\n\nrocce e minerali, vulcani, continenti che si muovono, fossili e tempo profondo e le meraviglie nascoste sottoterra.\n\nscegline uno e guarda il prossimo sasso che vedi in modo un po' diverso.\n\nsalvalo per la tua prossima escursione.\n\n#geology #earthscience #learning #curiosity #studytok #geologia #scienza #perte",
-    "ro": "pământul de sub picioarele tale e cea mai subestimată poveste de pe planetă.\n\nroci și minerale, vulcani, continente în mișcare, fosile și timpul geologic și minunile ascunse sub pământ.\n\nalege unul și uită-te puțin altfel la următoarea piatră pe care o vezi.\n\nsalvează asta pt următoarea drumeție.\n\n#studytok #learning #geologie #curiozitati #romania"
+    "ro": "pământul de sub picioarele tale e cea mai subestimată poveste de pe planetă.\n\nroci și minerale, vulcani, continente în mișcare, fosile și timpul geologic și minunile ascunse sub pământ.\n\nalege unul și uită-te puțin altfel la următoarea piatră pe care o vezi.\n\nsalvează asta pt următoarea drumeție.\n\n#studytok #learning #geologie #curiozitati #romania",
+    "hu": "a lábad alatti föld a világ legalulértékeltebb története.\n\nkőzetek és ásványok, vulkánok, vándorló kontinensek, fosszíliák és földtörténet, és a föld alatt rejtőző csodák.\n\nválassz egyet, és nézd egy kicsit máshogy a következő követ, amit látsz.\n\nmentsd el a következő túrádra.\n\n#geológia #földtudomány #magyartiktok #studytok #learning",
+    "tr": "ayağının altındaki toprak, dünyanın en hafife alınan hikâyesi.\n\nkayaçlar ve mineraller, yanardağlar, hareket eden kıtalar, fosiller ve derin zaman ve yer altında saklanan harikalar.\n\nbirini seç ve gördüğün bir sonraki taşa biraz farklı bak.\n\nbir sonraki doğa yürüyüşün için kaydet.\n\n#studytok #learning #jeoloji #yerbilimleri #keşfet",
+    "sv": "marken under dina fötter är den mest underskattade historien på jorden.\n\nbergarter och mineraler, vulkaner, kontinenter som rör sig, fossil och djup tid och underverken som gömmer sig under jord.\n\nvälj ett och titta lite annorlunda på nästa sten du ser.\n\nspara det här till nästa vandring.\n\n#geologi #geovetenskap #learning #studytok #fördig",
+    "fr": "le sol sous tes pieds, c'est l'histoire la plus sous-cotée sur terre.\n\nles roches et les minéraux, les volcans, les continents qui bougent, les fossiles et le temps profond, et les merveilles cachées sous terre.\n\nchoisis-en un et regarde le prochain caillou que tu croises un peu autrement.\n\nenregistre ça pour ta prochaine rando.\n\n#geologie #sciences #apprendresurtiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -56,6 +64,22 @@
       "ro": {
         "titre": "teme de geologie ce\ndau viață pietrelor",
         "sous_titre": "planeta e nebună"
+      },
+      "hu": {
+        "titre": "a geológia témái:\nizgalmasak a kövek",
+        "sous_titre": "a bolygó elképesztő"
+      },
+      "tr": {
+        "titre": "kayaları ilginç yapan\njeoloji konuları",
+        "sous_titre": "bu gezegen çılgın"
+      },
+      "sv": {
+        "titre": "ämnen inom geologi\nsom gör stenar kul",
+        "sous_titre": "planeten är helt galen"
+      },
+      "fr": {
+        "titre": "géologie : sujets qui\nfont kiffer les roches",
+        "sous_titre": "la planète est dingue"
       }
     },
     {
@@ -122,6 +146,70 @@
           "Scara Mohs",
           "Meteoriții",
           "Fulguritele"
+        ]
+      },
+      "hu": {
+        "titre": "Kőzetek és ásványok",
+        "sujets": [
+          "Magmás kőzetek",
+          "Üledékes kőzetek",
+          "Metamorf kőzetek",
+          "A kőzetkörforgás",
+          "Obszidián",
+          "Horzsakő",
+          "Geódák",
+          "Kvarc",
+          "A Mohs-skála",
+          "Meteoritok",
+          "Fulguritok"
+        ]
+      },
+      "tr": {
+        "titre": "Kayaçlar ve mineraller",
+        "sujets": [
+          "Magmatik kayaçlar",
+          "Tortul kayaçlar",
+          "Metamorfik kayaçlar",
+          "Kayaç döngüsü",
+          "Obsidyen",
+          "Sünger taşı",
+          "Jeodlar",
+          "Kuvars",
+          "Mohs sertlik ölçeği",
+          "Göktaşları",
+          "Fulguritler"
+        ]
+      },
+      "sv": {
+        "titre": "Bergarter och mineraler",
+        "sujets": [
+          "Magmatiska bergarter",
+          "Sedimentära bergarter",
+          "Metamorfa bergarter",
+          "Bergartscykeln",
+          "Obsidian",
+          "Pimpsten",
+          "Geoder",
+          "Kvarts",
+          "Mohs hårdhetsskala",
+          "Meteoriter",
+          "Fulguriter"
+        ]
+      },
+      "fr": {
+        "titre": "Roches et minéraux",
+        "sujets": [
+          "Roches magmatiques",
+          "Roches sédimentaires",
+          "Roches métamorphiques",
+          "Cycle des roches",
+          "Obsidienne",
+          "Pierre ponce",
+          "Géodes",
+          "Quartz",
+          "Échelle de Mohs",
+          "Météorites",
+          "Fulgurites"
         ]
       }
     },
@@ -190,6 +278,70 @@
           "Izvoarele termale",
           "Insulele vulcanice"
         ]
+      },
+      "hu": {
+        "titre": "Vulkánok",
+        "sujets": [
+          "Szupervulkánok",
+          "A Yellowstone-kaldera",
+          "Az Etna",
+          "A Kīlauea",
+          "Pajzsvulkánok",
+          "Rétegvulkánok",
+          "Párnaláva",
+          "Lávacsatornák",
+          "Gejzírek",
+          "Hőforrások",
+          "Vulkáni szigetek"
+        ]
+      },
+      "tr": {
+        "titre": "Yanardağlar",
+        "sujets": [
+          "Süpervolkanlar",
+          "Yellowstone Kalderası",
+          "Etna Yanardağı",
+          "Kīlauea",
+          "Kalkan volkanlar",
+          "Tabakalı volkanlar",
+          "Yastık lav",
+          "Lav tüpleri",
+          "Gayzerler",
+          "Kaplıcalar",
+          "Volkanik adalar"
+        ]
+      },
+      "sv": {
+        "titre": "Vulkaner",
+        "sujets": [
+          "Supervulkaner",
+          "Yellowstonekalderan",
+          "Etna",
+          "Kīlauea",
+          "Sköldvulkaner",
+          "Stratovulkaner",
+          "Kuddlava",
+          "Lavatunnlar",
+          "Gejsrar",
+          "Varma källor",
+          "Vulkaniska öar"
+        ]
+      },
+      "fr": {
+        "titre": "Volcans",
+        "sujets": [
+          "Supervolcans",
+          "Caldeira de Yellowstone",
+          "Etna",
+          "Kīlauea",
+          "Volcans boucliers",
+          "Stratovolcans",
+          "Laves en coussins",
+          "Tunnels de lave",
+          "Geysers",
+          "Sources chaudes",
+          "Îles volcaniques"
+        ]
       }
     },
     {
@@ -253,6 +405,66 @@
           "Punctele fierbinți",
           "Granița plăcilor din Islanda"
         ]
+      },
+      "hu": {
+        "titre": "Vándorló kontinensek",
+        "sujets": [
+          "Pangea",
+          "A kontinensvándorlás",
+          "Alfred Wegener",
+          "A Közép-atlanti-hátság",
+          "A Csendes-óceáni tűzgyűrű",
+          "Szubdukciós zónák",
+          "Hogyan keletkezett a Himalája",
+          "A Nagy-hasadékvölgy",
+          "Forró pontok",
+          "Izland lemezhatára"
+        ]
+      },
+      "tr": {
+        "titre": "Hareket eden kıtalar",
+        "sujets": [
+          "Pangea",
+          "Kıtaların kayması",
+          "Alfred Wegener",
+          "Orta Atlantik Sırtı",
+          "Ateş Çemberi",
+          "Dalma-batma zonları",
+          "Himalayalar nasıl oluştu",
+          "Büyük Rift Vadisi",
+          "Sıcak noktalar",
+          "İzlanda'nın levha sınırı"
+        ]
+      },
+      "sv": {
+        "titre": "Kontinenter som rör sig",
+        "sujets": [
+          "Pangea",
+          "Kontinentaldriften",
+          "Alfred Wegener",
+          "Mittatlantiska ryggen",
+          "Eldringen",
+          "Subduktionszoner",
+          "Hur Himalaya bildades",
+          "Östafrikanska gravsänkan",
+          "Hetfläckar",
+          "Islands plattgräns"
+        ]
+      },
+      "fr": {
+        "titre": "Les continents qui bougent",
+        "sujets": [
+          "Pangée",
+          "Dérive des continents",
+          "Alfred Wegener",
+          "Dorsale médio-atlantique",
+          "Ceinture de feu du Pacifique",
+          "Zones de subduction",
+          "Formation de l'Himalaya",
+          "Grand Rift",
+          "Points chauds",
+          "Les plaques en Islande"
+        ]
       }
     },
     {
@@ -283,6 +495,34 @@
         "paragraphes": [
           "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
           "10 minute pe zi, și acum fiecare drumeție pare o lecție de istorie."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és most minden túra olyan, mint egy törióra."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve artık her doğa yürüyüşü bir tarih dersi gibi."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och nu känns varje vandring som en historielektion."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et maintenant chaque rando ressemble à un cours d'histoire."
         ]
       }
     },
@@ -325,7 +565,7 @@
           "Le ammoniti",
           "I trilobiti",
           "Le stromatoliti",
-          "Le argilliti di Burgess",
+          "Il Burgess Shale",
           "L'esplosione cambriana",
           "L'ambra",
           "Il legno pietrificato",
@@ -346,6 +586,66 @@
           "Lemnul pietrificat",
           "Mary Anning",
           "Straturile Marelui Canion"
+        ]
+      },
+      "hu": {
+        "titre": "Fosszíliák és földtörténet",
+        "sujets": [
+          "A földtörténeti időskála",
+          "Ammoniteszek",
+          "Trilobiták",
+          "Sztromatolitok",
+          "A Burgess-pala",
+          "A kambriumi robbanás",
+          "Borostyán",
+          "Megkövesedett fa",
+          "Mary Anning",
+          "A Grand Canyon rétegei"
+        ]
+      },
+      "tr": {
+        "titre": "Fosiller ve derin zaman",
+        "sujets": [
+          "Jeolojik zaman ölçeği",
+          "Ammonitler",
+          "Trilobitler",
+          "Stromatolitler",
+          "Burgess Şeyli",
+          "Kambriyen patlaması",
+          "Kehribar",
+          "Taşlaşmış ağaç",
+          "Mary Anning",
+          "Büyük Kanyon'un katmanları"
+        ]
+      },
+      "sv": {
+        "titre": "Fossil och djup tid",
+        "sujets": [
+          "Den geologiska tidsskalan",
+          "Ammoniter",
+          "Trilobiter",
+          "Stromatoliter",
+          "Burgess Shale",
+          "Kambriska explosionen",
+          "Bärnsten",
+          "Förstenat trä",
+          "Mary Anning",
+          "Grand Canyons lager"
+        ]
+      },
+      "fr": {
+        "titre": "Fossiles et temps profond",
+        "sujets": [
+          "Échelle des temps géologiques",
+          "Ammonites",
+          "Trilobites",
+          "Stromatolithes",
+          "Schistes de Burgess",
+          "Explosion cambrienne",
+          "Ambre",
+          "Bois pétrifié",
+          "Mary Anning",
+          "Les couches du Grand Canyon"
         ]
       }
     },
@@ -410,6 +710,66 @@
           "Peșterile de gheață",
           "Râurile subterane"
         ]
+      },
+      "hu": {
+        "titre": "Csodák a föld alatt",
+        "sujets": [
+          "Cseppkövek",
+          "A naicai kristálybarlang",
+          "A Sơn Đoòng-barlang",
+          "A Mamut-barlang",
+          "A waitomói világító barlangok",
+          "Karsztvidékek",
+          "Cenoték",
+          "A wieliczkai sóbánya",
+          "Jégbarlangok",
+          "Föld alatti folyók"
+        ]
+      },
+      "tr": {
+        "titre": "Yer altı harikaları",
+        "sujets": [
+          "Sarkıt ve dikitler",
+          "Kristal Mağarası",
+          "Sơn Đoòng Mağarası",
+          "Mamut Mağarası",
+          "Waitomo ışıltılı mağaraları",
+          "Karst arazileri",
+          "Senotlar",
+          "Wieliczka Tuz Madeni",
+          "Buz mağaraları",
+          "Yer altı nehirleri"
+        ]
+      },
+      "sv": {
+        "titre": "Underverk under jord",
+        "sujets": [
+          "Stalaktiter och stalagmiter",
+          "Kristallgrottan i Naica",
+          "Sơn Đoòng-grottan",
+          "Mammoth Cave",
+          "Waitomos lysmaskgrottor",
+          "Karstlandskap",
+          "Cenoter",
+          "Saltgruvan i Wieliczka",
+          "Isgrottor",
+          "Underjordiska floder"
+        ]
+      },
+      "fr": {
+        "titre": "Merveilles souterraines",
+        "sujets": [
+          "Stalactites et stalagmites",
+          "Grotte des cristaux de Naica",
+          "Grotte de Sơn Đoòng",
+          "Mammoth Cave",
+          "Grottes de Waitomo",
+          "Paysages karstiques",
+          "Cénotes",
+          "Mine de sel de Wieliczka",
+          "Grottes de glace",
+          "Rivières souterraines"
+        ]
       }
     },
     {
@@ -429,6 +789,22 @@
       "ro": {
         "texte": "salvează asta și alege unul ca să începi. citește despre el diseară și caută-l la următoarea plimbare pe afară.",
         "gras": "SAU.. crede în continuare că pietrele sunt doar pietre."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. olvass róla ma este, és próbáld kiszúrni a következő sétádon.",
+        "gras": "VAGY.. hidd tovább, hogy a kő csak kő."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. bu gece hakkında oku ve bir sonraki yürüyüşünde onu bulmaya çalış.",
+        "gras": "YA DA.. taşların sadece taş olduğunu sanmaya devam et."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett att börja med. läs om det i kväll och försök hitta det när du är ute och går.",
+        "gras": "ELLER.. fortsätt tro att stenar bara är stenar."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. lis dessus ce soir, puis essaie de le repérer à ta prochaine balade dehors.",
+        "gras": "OU.. continue de croire que les cailloux, c'est juste des cailloux."
       }
     }
   ]

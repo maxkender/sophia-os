@@ -6,13 +6,21 @@
     "en": "wikipedia pages to read at 2am",
     "de": "wikipedia-artikel für 2 uhr nachts",
     "it": "pagine di wikipedia da leggere alle 2 di notte",
-    "ro": "pagini de wikipedia de citit la 2 noaptea"
+    "ro": "pagini de wikipedia de citit la 2 noaptea",
+    "hu": "wikipédia-oldalak hajnali 2-re",
+    "tr": "gece 2'de okunacak wikipedia sayfaları",
+    "sv": "wikipediaartiklar att läsa kl. 2 på natten",
+    "fr": "des pages wikipédia à lire à 2h du mat"
   },
   "legendes": {
     "en": "if u're up at 2am anyway, make it count.\n\nspace that feels fake, history nobody believes, lists u'll scroll till sunrise, glitches in ur own brain, and nature doing impossible things.\n\nevery single one is a real page.\n\nsave this for ur next sleepless night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
     "de": "wenn du um 2 uhr nachts eh wach bist, dann mach was draus.\n\nweltall, das erfunden wirkt, geschichte, die keiner glaubt, listen, durch die du bis zum sonnenaufgang scrollst, glitches in deinem eigenen hirn und eine natur, die unmögliches schafft.\n\njede einzelne davon ist eine echte seite.\n\nspeicher dir das für deine nächste schlaflose nacht.\n\n#studytok #learning #wikipedia #allgemeinwissen #wissen",
     "it": "se tanto alle 2 di notte non dormi, almeno fallo valere.\n\nspazio che sembra finto, storia a cui nessuno crede, liste da scorrere fino all'alba, glitch del tuo cervello e la natura che fa cose impossibili.\n\nogni singola voce è una pagina vera.\n\nsalvalo per la tua prossima notte insonne.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #imparaconte #cultura #perte",
-    "ro": "dacă tot nu dormi la 2 noaptea, măcar să merite.\n\nspațiu care pare inventat, istorie pe care n-o crede nimeni, liste pe care le scrollezi până răsare soarele, erori ale propriului creier și natura care face lucruri imposibile.\n\nfiecare e o pagină reală.\n\nsalvează asta pt următoarea noapte nedormită.\n\n#studytok #learning #invatare #curiozitati #romania"
+    "ro": "dacă tot nu dormi la 2 noaptea, măcar să merite.\n\nspațiu care pare inventat, istorie pe care n-o crede nimeni, liste pe care le scrollezi până răsare soarele, erori ale propriului creier și natura care face lucruri imposibile.\n\nfiecare e o pagină reală.\n\nsalvează asta pt următoarea noapte nedormită.\n\n#studytok #learning #invatare #curiozitati #romania",
+    "hu": "ha már úgyis fent vagy hajnali 2-kor, legyen értelme.\n\nűr, ami kamunak tűnik, történelem, amit senki nem hisz el, listák, amiket napfelkeltéig görgethetsz, hibák a saját agyadban, és a természet, ahogy lehetetlen dolgokat csinál.\n\nmindegyik valódi oldal.\n\nmentsd el a következő álmatlan éjszakára.\n\n#tanulás #önfejlesztés #magyartiktok #studytok #learning",
+    "tr": "nasılsa gece 2'de uyanıksan, bari değsin.\n\nuydurma gibi duran uzay, kimsenin inanmadığı tarih, sabaha kadar kaydıracağın listeler, kendi beynindeki hatalar ve imkânsızı yapan doğa.\n\nher biri gerçek bir sayfa.\n\nbir sonraki uykusuz gecen için kaydet.\n\n#studytok #learning #keşfet #bilgi #merak",
+    "sv": "om du ändå är vaken kl. 2 på natten kan du lika gärna få ut något av det.\n\nrymden som känns fejk, historia som ingen tror på, listor du scrollar till soluppgången, buggar i din egen hjärna och naturen som gör det omöjliga.\n\nvarenda en är en riktig sida.\n\nspara det här till nästa sömnlösa natt.\n\n#learning #studytok #plugga #allmänbildning #fördig",
+    "fr": "quitte à être debout à 2h du mat, autant que ça serve.\n\nde l'espace qui a l'air faux, de l'histoire que personne croit, des listes que tu vas scroller jusqu'au lever du soleil, des bugs dans ton propre cerveau, et la nature qui fait l'impossible.\n\nchaque page existe vraiment.\n\nenregistre ça pour ta prochaine nuit blanche.\n\n#culturegenerale #apprendresurtiktok #curiosite #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -56,6 +64,22 @@
       "ro": {
         "titre": "pagini de wikipedia\nde citit la 2 noaptea",
         "sous_titre": "doar încă o pagină"
+      },
+      "hu": {
+        "titre": "wikipédia-oldalak\nhajnali 2-re",
+        "sous_titre": "csak még egy oldal"
+      },
+      "tr": {
+        "titre": "gece 2'de okunacak\nwikipedia sayfaları",
+        "sous_titre": "bir sayfa daha, o kadar"
+      },
+      "sv": {
+        "titre": "wikipediaartiklar att\nläsa kl. 2 på natten",
+        "sous_titre": "bara en sida till"
+      },
+      "fr": {
+        "titre": "des pages wikipédia\nà lire à 2h du mat",
+        "sous_titre": "juste une page de plus"
       }
     },
     {
@@ -127,6 +151,74 @@
           "Exploziile radio rapide",
           "Radiația cosmică de fond"
         ]
+      },
+      "hu": {
+        "titre": "Űr, ami kamunak tűnik",
+        "sujets": [
+          "A Wow!-jel",
+          "Tabby csillaga",
+          "A Fermi-paradoxon",
+          "Sagittarius B2",
+          "Magnetárok",
+          "A kilencedik bolygó",
+          "A halványkék pont",
+          "A Hubble Mély Mező",
+          "Kvazárok",
+          "A Kardasev-skála",
+          "Gyors rádiókitörések",
+          "A kozmikus mikrohullámú háttérsugárzás"
+        ]
+      },
+      "tr": {
+        "titre": "Uydurma gibi duran uzay",
+        "sujets": [
+          "Wow! sinyali",
+          "Tabby'nin yıldızı",
+          "Fermi paradoksu",
+          "Yay B2",
+          "Magnetarlar",
+          "Dokuzuncu Gezegen",
+          "Soluk Mavi Nokta",
+          "Hubble Derin Alanı",
+          "Kuasarlar",
+          "Kardaşev ölçeği",
+          "Hızlı radyo patlamaları",
+          "Kozmik mikrodalga arka plan"
+        ]
+      },
+      "sv": {
+        "titre": "Rymden som känns fejk",
+        "sujets": [
+          "Wow!-signalen",
+          "Tabbys stjärna",
+          "Fermis paradox",
+          "Sagittarius B2",
+          "Magnetarer",
+          "Planet nio",
+          "Den blekblå pricken",
+          "Hubble Deep Field",
+          "Kvasarer",
+          "Kardasjovskalan",
+          "Snabba radioblixtar",
+          "Kosmiska bakgrundsstrålningen"
+        ]
+      },
+      "fr": {
+        "titre": "L'espace qui a l'air faux",
+        "sujets": [
+          "Signal Wow!",
+          "Étoile de Tabby",
+          "Paradoxe de Fermi",
+          "Sagittarius B2",
+          "Magnétars",
+          "Planète Neuf",
+          "Un point bleu pâle",
+          "Champ profond de Hubble",
+          "Quasars",
+          "Échelle de Kardachev",
+          "Sursauts radio rapides",
+          "Fond diffus cosmologique"
+        ]
       }
     },
     {
@@ -194,6 +286,70 @@
           "Războiul porcului",
           "Cine a scris de fapt operele lui Shakespeare"
         ]
+      },
+      "hu": {
+        "titre": "Történelem, amit senki nem hisz el",
+        "sujets": [
+          "Az 1518-as táncjárvány",
+          "A Voynich-kézirat",
+          "A Codex Seraphinianus",
+          "A Mona Lisa ellopása",
+          "A fantomidő-elmélet",
+          "A taosi zúgás",
+          "Az 1851-es londoni világkiállítás",
+          "A sconei kő",
+          "Timothy Dexter",
+          "A disznóháború",
+          "A Shakespeare-szerzőség kérdése"
+        ]
+      },
+      "tr": {
+        "titre": "Kimsenin inanmadığı tarih",
+        "sujets": [
+          "1518 dans salgını",
+          "Voynich el yazması",
+          "Codex Seraphinianus",
+          "Mona Lisa'nın çalınması",
+          "Hayalet zaman hipotezi",
+          "Taos uğultusu",
+          "1851 Büyük Sergisi",
+          "Scone Taşı",
+          "Timothy Dexter",
+          "Domuz Savaşı",
+          "Shakespeare yazarlık tartışması"
+        ]
+      },
+      "sv": {
+        "titre": "Historia som ingen tror på",
+        "sujets": [
+          "Dansepidemin 1518",
+          "Voynichmanuskriptet",
+          "Codex Seraphinianus",
+          "Stölden av Mona Lisa",
+          "Fantomtidshypotesen",
+          "Taosbrummet",
+          "Världsutställningen 1851",
+          "Sconestenen",
+          "Timothy Dexter",
+          "Griskriget",
+          "Shakespearefrågan"
+        ]
+      },
+      "fr": {
+        "titre": "L'histoire que personne croit",
+        "sujets": [
+          "Épidémie de danse de 1518",
+          "Manuscrit de Voynich",
+          "Codex Seraphinianus",
+          "Vol de la Joconde",
+          "Hypothèse du temps fantôme",
+          "Bourdonnement de Taos",
+          "Exposition universelle de 1851",
+          "Pierre de Scone",
+          "Timothy Dexter",
+          "Guerre du cochon",
+          "Paternité des œuvres de Shakespeare"
+        ]
       }
     },
     {
@@ -224,6 +380,34 @@
         "paragraphes": [
           "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
           "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. de obicei de acolo încep taburile mele de la 2 noaptea."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. általában ez indítja el a hajnali lapjaimat."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. gece 2'deki sekmelerimi genelde o başlatıyor."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. det är oftast det som startar mina flikar kl. 2."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. c'est souvent ce qui lance mes onglets de 2h du mat."
         ]
       }
     },
@@ -288,6 +472,66 @@
           "Lista fenomenelor naturale",
           "Lista eponimelor"
         ]
+      },
+      "hu": {
+        "titre": "Listák, amiket megéri görgetni",
+        "sujets": [
+          "Elveszett filmek listája",
+          "Hamis diplomás állatok listája",
+          "A leghosszabb életű élőlények listája",
+          "Gesztusok listája",
+          "A legrégebbi, ma is működő egyetemek listája",
+          "Szigetek listája terület szerint",
+          "Városok listája tengerszint feletti magasság szerint",
+          "A legnagyobb optikai távcsövek listája",
+          "Természeti jelenségek listája",
+          "Eponimák listája"
+        ]
+      },
+      "tr": {
+        "titre": "Kaydırmaya değer listeler",
+        "sujets": [
+          "Kayıp filmler listesi",
+          "Sahte diplomalı hayvanlar listesi",
+          "En uzun yaşayan canlılar listesi",
+          "Jestler listesi",
+          "Hâlâ açık en eski üniversiteler",
+          "Yüzölçümüne göre adalar",
+          "Rakıma göre şehirler",
+          "En büyük optik teleskoplar",
+          "Doğa olayları listesi",
+          "Eponimler listesi"
+        ]
+      },
+      "sv": {
+        "titre": "Listor värda att scrolla",
+        "sujets": [
+          "Lista över försvunna filmer",
+          "Djur med falska examensbevis",
+          "Längst levande organismer",
+          "Lista över gester",
+          "Äldsta universitet som fortfarande är i drift",
+          "Öar efter yta",
+          "Städer efter höjd över havet",
+          "Största optiska teleskop",
+          "Lista över naturfenomen",
+          "Lista över eponymer"
+        ]
+      },
+      "fr": {
+        "titre": "Listes à scroller",
+        "sujets": [
+          "Liste de films perdus",
+          "Liste d'animaux avec de faux diplômes",
+          "Liste des organismes les plus longévifs",
+          "Liste de gestes",
+          "Liste des plus vieilles universités",
+          "Liste d'îles par superficie",
+          "Liste de villes par altitude",
+          "Liste des plus grands télescopes",
+          "Liste de phénomènes naturels",
+          "Liste d'éponymes"
+        ]
       }
     },
     {
@@ -350,6 +594,66 @@
           "Cromestezia",
           "Efectul reflectorului",
           "Efectul majoretei"
+        ]
+      },
+      "hu": {
+        "titre": "Hibák az agyadban",
+        "sujets": [
+          "Jamais vu",
+          "A gyakorisági illúzió",
+          "A Ganzfeld-hatás",
+          "Hipnagóg állapot",
+          "Az ajtóküszöb-hatás",
+          "Apofénia",
+          "A Mandela-hatás",
+          "Kromesztézia",
+          "A reflektorfény-hatás",
+          "A pomponlány-hatás"
+        ]
+      },
+      "tr": {
+        "titre": "Beynindeki hatalar",
+        "sujets": [
+          "Jamais vu",
+          "Sıklık yanılsaması",
+          "Ganzfeld etkisi",
+          "Hipnagoji",
+          "Kapı etkisi",
+          "Apofeni",
+          "Mandela etkisi",
+          "Kromestezi",
+          "Spot ışığı etkisi",
+          "Ponpon kız etkisi"
+        ]
+      },
+      "sv": {
+        "titre": "Buggar i din hjärna",
+        "sujets": [
+          "Jamais vu",
+          "Frekvensillusionen",
+          "Ganzfeldeffekten",
+          "Hypnagogi",
+          "Dörröppningseffekten",
+          "Apofeni",
+          "Mandelaeffekten",
+          "Kromestesi",
+          "Spotlighteffekten",
+          "Cheerleadereffekten"
+        ]
+      },
+      "fr": {
+        "titre": "Les bugs de ton cerveau",
+        "sujets": [
+          "Jamais-vu",
+          "Illusion de fréquence",
+          "Effet Ganzfeld",
+          "Hypnagogie",
+          "Effet de la porte",
+          "Apophénie",
+          "Effet Mandela",
+          "Chromesthésie",
+          "Effet projecteur",
+          "Effet cheerleader"
         ]
       }
     },
@@ -422,6 +726,74 @@
           "Cercurile zânelor",
           "Curcubeele lunare"
         ]
+      },
+      "hu": {
+        "titre": "Természet, ami a lehetetlent csinálja",
+        "sujets": [
+          "A halhatatlan medúza",
+          "Medveállatkák",
+          "Axolotlok",
+          "A pisztolyrák",
+          "Biolumineszcens öblök",
+          "Mammatus felhők",
+          "A vándorló kövek",
+          "Gömbvillám",
+          "A Véres-vízesés",
+          "Szivárványos eukaliptusz",
+          "Tündérkörök",
+          "Holdszivárvány"
+        ]
+      },
+      "tr": {
+        "titre": "İmkânsızı yapan doğa",
+        "sujets": [
+          "Ölümsüz denizanası",
+          "Tardigradlar",
+          "Aksolotl",
+          "Tabanca karidesi",
+          "Biyolüminesan koylar",
+          "Mammatus bulutları",
+          "Kayan taşlar",
+          "Yumak yıldırım",
+          "Kan Şelalesi",
+          "Gökkuşağı okaliptüsü",
+          "Peri çemberleri",
+          "Ay gökkuşağı"
+        ]
+      },
+      "sv": {
+        "titre": "Naturen gör det omöjliga",
+        "sujets": [
+          "Den odödliga maneten",
+          "Björndjur",
+          "Axolotler",
+          "Pistolräkan",
+          "Självlysande vikar",
+          "Mammatusmoln",
+          "De vandrande stenarna",
+          "Klotblixtar",
+          "Blood Falls",
+          "Regnbågseukalyptus",
+          "Älvcirklarna i Namibia",
+          "Månregnbågar"
+        ]
+      },
+      "fr": {
+        "titre": "La nature qui fait l'impossible",
+        "sujets": [
+          "Méduse immortelle",
+          "Tardigrades",
+          "Axolotls",
+          "Crevette-pistolet",
+          "Baies bioluminescentes",
+          "Mammatus",
+          "Pierres mouvantes",
+          "Foudre en boule",
+          "Blood Falls",
+          "Eucalyptus arc-en-ciel",
+          "Cercles de fées",
+          "Arcs-en-ciel lunaires"
+        ]
       }
     },
     {
@@ -441,6 +813,22 @@
       "ro": {
         "texte": "salvează asta pt următoarea noapte nedormită. deschide o pagină, intră pe fiecare link care pare interesant și vezi unde ajungi.",
         "gras": "SAU.. stai pe același feed până la 4."
+      },
+      "hu": {
+        "texte": "mentsd el a következő álmatlan éjszakára. nyiss meg egy oldalt, kattints minden linkre, ami érdekesnek tűnik, és nézd meg, hova jutsz.",
+        "gras": "VAGY.. maradj ugyanazon a feeden hajnali 4-ig."
+      },
+      "tr": {
+        "texte": "bir sonraki uykusuz gecen için bunu kaydet. bir sayfa aç, ilginç görünen her bağlantıya tıkla ve nereye vardığına bak.",
+        "gras": "YA DA.. sabah 4'e kadar aynı akışı kaydır dur."
+      },
+      "sv": {
+        "texte": "spara det här till nästa natt du inte kan sova. öppna en sida, klicka på varje länk som ser intressant ut och se var du hamnar.",
+        "gras": "ELLER.. sitt kvar i samma flöde till kl. 4."
+      },
+      "fr": {
+        "texte": "enregistre ça pour ta prochaine nuit blanche. ouvre une page, clique sur chaque lien qui a l'air intéressant et regarde où tu finis.",
+        "gras": "OU.. reste sur le même feed jusqu'à 4h."
       }
     }
   ]

@@ -5,13 +5,21 @@
     "en": "festivals around the world worth seeing",
     "de": "feste auf der welt, die sich lohnen",
     "it": "feste nel mondo che vale la pena vedere",
-    "ro": "festivaluri din lume care merită văzute"
+    "ro": "festivaluri de pe glob care merită văzute",
+    "hu": "a világ fesztiváljai, amiket látni kell",
+    "tr": "bir gün gidip görmen gereken festivaller",
+    "sv": "festivaler runt om i världen värda att se",
+    "fr": "festivals du monde qui valent le détour"
   },
   "legendes": {
     "en": "every culture has a night when the whole town comes outside. these are some of the most beautiful.\n\nfestivals of light, spring and color, harvest and autumn, winter festivals and the wonderfully strange ones.\n\npick one and look up what it actually looks like.\n\nsave this for ur bucket list.\n\n#festivals #travel #culture #curiosity #studytok",
     "de": "jede kultur hat eine nacht, in der die ganze stadt nach draußen kommt. das hier sind einige der schönsten.\n\nlichterfeste, feste für frühling und farben, ernte und herbst, winterfeste und die herrlich seltsamen.\n\nsuch dir eins aus und schau nach, wie es wirklich aussieht.\n\nspeicher dir das für deine bucket list.\n\n#studytok #learning #reisen #kultur #allgemeinwissen",
     "it": "ogni cultura ha una notte in cui tutta la città esce in strada. queste sono tra le più belle.\n\nfeste della luce, della primavera e dei colori, del raccolto e dell'autunno, feste d'inverno e quelle meravigliosamente strane.\n\nscegline una e guarda com'è davvero.\n\nsalvalo per la tua lista dei desideri.\n\n#festivals #travel #culture #curiosity #studytok #viaggi #cultura #perte",
-    "ro": "fiecare cultură are o noapte în care tot orașul iese afară. astea sunt câteva dintre cele mai frumoase.\n\nfestivaluri ale luminii, ale primăverii și culorii, ale recoltei și toamnei, festivaluri de iarnă și unele minunat de ciudate.\n\nalege unul și caută cum arată de fapt.\n\nsalvează asta pt lista ta de visuri.\n\n#studytok #learning #festivaluri #calatorii #romania"
+    "ro": "fiecare cultură are o noapte în care tot orașul iese afară. astea sunt câteva dintre cele mai frumoase.\n\nfestivaluri ale luminii, ale primăverii și culorii, ale recoltei și toamnei, festivaluri de iarnă și unele minunat de ciudate.\n\nalege unul și caută cum arată de fapt.\n\nsalvează asta pt lista ta de visuri.\n\n#studytok #learning #festivaluri #calatorii #romania",
+    "hu": "minden kultúrának van egy éjszakája, amikor az egész város kimegy az utcára. ezek a legszebbek közül valók.\n\na fény ünnepei, tavasz és színek, aratás és ősz, téli fesztiválok és a csodásan fura ünnepek.\n\nválassz egyet, és nézd meg, hogy néz ki valójában.\n\nmentsd el a bakancslistádra.\n\n#fesztiválok #utazás #magyartiktok #studytok #learning",
+    "tr": "her kültürün bütün kasabanın sokağa döküldüğü bir gecesi var. bunlar en güzellerinden bazıları.\n\nışık festivalleri, bahar ve renkler, hasat ve sonbahar, kış festivalleri ve harika derecede tuhaf olanlar.\n\nbirini seç ve gerçekte nasıl göründüğüne bak.\n\nyapılacaklar listen için kaydet.\n\n#studytok #learning #festival #kültür #keşfet",
+    "sv": "varje kultur har en kväll när hela stan går ut. det här är några av de vackraste.\n\nljusfester, vår och färg, skörd och höst, vinterfester och de underbart konstiga.\n\nvälj en och kolla upp hur den faktiskt ser ut.\n\nspara det här till din bucket list.\n\n#festivaler #resor #kultur #learning #studytok",
+    "fr": "chaque culture a une nuit où toute la ville sort dehors. voici certaines des plus belles.\n\nles fêtes des lumières, du printemps et des couleurs, des récoltes et de l'automne, les fêtes d'hiver et les plus délicieusement bizarres.\n\nchoisis-en une et regarde à quoi ça ressemble vraiment.\n\nenregistre ça pour ta bucket list.\n\n#festivals #voyage #culture #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -53,8 +61,24 @@
         "sous_titre": "aggiungile alla tua lista"
       },
       "ro": {
-        "titre": "festivaluri din lume\ncare merită văzute",
+        "titre": "festivaluri de pe glob\ncare merită văzute",
         "sous_titre": "pune-le pe lista ta"
+      },
+      "hu": {
+        "titre": "a világ fesztiváljai,\namiket látni kell",
+        "sous_titre": "tedd fel őket a listádra"
+      },
+      "tr": {
+        "titre": "bir gün gidip görmen\ngereken festivaller",
+        "sous_titre": "bunları listene ekle"
+      },
+      "sv": {
+        "titre": "festivaler runt om i\nvärlden värda att se",
+        "sous_titre": "lägg till dem på din lista"
+      },
+      "fr": {
+        "titre": "festivals du monde\nqui valent le détour",
+        "sous_titre": "ajoute-les à ta liste"
       }
     },
     {
@@ -114,6 +138,62 @@
           "Up Helly Aa",
           "Vesak"
         ]
+      },
+      "hu": {
+        "titre": "A fény ünnepei",
+        "sujets": [
+          "Diwali",
+          "Loy Krathong",
+          "Yi Peng",
+          "A lampionfesztivál",
+          "Hanuka",
+          "Luca-nap",
+          "A lyoni fényfesztivál",
+          "Up Helly Aa",
+          "Vesak"
+        ]
+      },
+      "tr": {
+        "titre": "Işık festivalleri",
+        "sujets": [
+          "Divali",
+          "Loy Krathong",
+          "Yi Peng",
+          "Fener Festivali",
+          "Hanuka",
+          "Azize Lucia Günü",
+          "Lyon Işık Festivali",
+          "Up Helly Aa",
+          "Vesak"
+        ]
+      },
+      "sv": {
+        "titre": "Ljusfester",
+        "sujets": [
+          "Diwali",
+          "Loy Krathong",
+          "Yi Peng",
+          "Lyktfestivalen",
+          "Chanukka",
+          "Lucia",
+          "Fête des Lumières",
+          "Up Helly Aa",
+          "Vesak"
+        ]
+      },
+      "fr": {
+        "titre": "Fêtes des lumières",
+        "sujets": [
+          "Diwali",
+          "Loy Krathong",
+          "Yi Peng",
+          "Fête des lanternes",
+          "Hanoucca",
+          "Sainte-Lucie",
+          "Fête des Lumières de Lyon",
+          "Up Helly Aa",
+          "Vesak"
+        ]
       }
     },
     {
@@ -157,7 +237,7 @@
           "Nowruz",
           "Las Fallas",
           "Qingming",
-          "Il Calendimaggio",
+          "Il Primo maggio",
           "Beltane",
           "Vappu",
           "La stagione dei tulipani in Olanda"
@@ -176,6 +256,66 @@
           "Beltane",
           "Vappu",
           "Sezonul lalelelor din Țările de Jos"
+        ]
+      },
+      "hu": {
+        "titre": "Tavasz és színek",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Naurúz",
+          "Las Fallas",
+          "Csingming",
+          "Május elseje",
+          "Beltane",
+          "Vappu",
+          "Tulipánszezon Hollandiában"
+        ]
+      },
+      "tr": {
+        "titre": "Bahar ve renkler",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Nevruz",
+          "Las Fallas",
+          "Qingming",
+          "Mayıs Günü",
+          "Beltane",
+          "Vappu",
+          "Hollanda'da lale mevsimi"
+        ]
+      },
+      "sv": {
+        "titre": "Vår och färg",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Nowruz",
+          "Las Fallas",
+          "Qingming",
+          "Första maj",
+          "Beltane",
+          "Vappu",
+          "Tulpansäsongen i Nederländerna"
+        ]
+      },
+      "fr": {
+        "titre": "Printemps et couleurs",
+        "sujets": [
+          "Holi",
+          "Hanami",
+          "Songkran",
+          "Norouz",
+          "Fallas de Valence",
+          "Qingming",
+          "Premier Mai",
+          "Beltaine",
+          "Vappu",
+          "Saison des tulipes aux Pays-Bas"
         ]
       }
     },
@@ -207,6 +347,34 @@
         "paragraphes": [
           "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
           "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. așa am descoperit jumătate din ele."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. így találtam rá ezek felére."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. bunların yarısını öyle buldum."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. det var så jag hittade hälften av de här."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. c'est comme ça que j'ai trouvé la moitié de cette liste."
         ]
       }
     },
@@ -271,6 +439,66 @@
           "Homowo",
           "Festivalul noului ignam"
         ]
+      },
+      "hu": {
+        "titre": "Aratás és ősz",
+        "sujets": [
+          "Az őszközépi fesztivál",
+          "Csuszok",
+          "Hálaadás",
+          "Szukkot",
+          "Pongal",
+          "Onam",
+          "A halottak napja Mexikóban",
+          "Obon",
+          "Homowo",
+          "Az új jamgyökér ünnepe"
+        ]
+      },
+      "tr": {
+        "titre": "Hasat ve sonbahar",
+        "sujets": [
+          "Ay Festivali",
+          "Chuseok",
+          "Şükran Günü",
+          "Sukot",
+          "Pongal",
+          "Onam",
+          "Ölüler Günü",
+          "Obon",
+          "Homowo",
+          "Yeni Yam Festivali"
+        ]
+      },
+      "sv": {
+        "titre": "Skörd och höst",
+        "sujets": [
+          "Midhöstfestivalen",
+          "Chuseok",
+          "Thanksgiving",
+          "Sukkot",
+          "Pongal",
+          "Onam",
+          "Día de los Muertos",
+          "Obon",
+          "Homowo",
+          "Jamsfestivalen"
+        ]
+      },
+      "fr": {
+        "titre": "Récoltes et automne",
+        "sujets": [
+          "Fête de la mi-automne",
+          "Chuseok",
+          "Thanksgiving",
+          "Souccot",
+          "Pongal",
+          "Onam",
+          "Jour des morts",
+          "Obon",
+          "Homowo",
+          "Fête de l'igname"
+        ]
       }
     },
     {
@@ -334,6 +562,66 @@
           "Yule",
           "Kwanzaa"
         ]
+      },
+      "hu": {
+        "titre": "Téli fesztiválok",
+        "sujets": [
+          "A harbini jégfesztivál",
+          "A szapporói hófesztivál",
+          "Karácsonyi vásárok",
+          "Hogmanay",
+          "A holdújév",
+          "A velencei karnevál",
+          "A riói karnevál",
+          "Inti Raymi",
+          "Yule",
+          "Kwanzaa"
+        ]
+      },
+      "tr": {
+        "titre": "Kış festivalleri",
+        "sujets": [
+          "Harbin Buz Festivali",
+          "Sapporo Kar Festivali",
+          "Noel pazarları",
+          "Hogmanay",
+          "Ay Yeni Yılı",
+          "Venedik Karnavalı",
+          "Rio Karnavalı",
+          "Inti Raymi",
+          "Yule",
+          "Kwanzaa"
+        ]
+      },
+      "sv": {
+        "titre": "Vinterfester",
+        "sujets": [
+          "Isfestivalen i Harbin",
+          "Snöfestivalen i Sapporo",
+          "Julmarknader",
+          "Hogmanay",
+          "Kinesiskt nyår",
+          "Karnevalen i Venedig",
+          "Karnevalen i Rio",
+          "Inti Raymi",
+          "Fornnordisk jul",
+          "Kwanzaa"
+        ]
+      },
+      "fr": {
+        "titre": "Fêtes d'hiver",
+        "sujets": [
+          "Festival de glace de Harbin",
+          "Festival de la neige de Sapporo",
+          "Marchés de Noël",
+          "Hogmanay",
+          "Nouvel An lunaire",
+          "Carnaval de Venise",
+          "Carnaval de Rio",
+          "Inti Raymi",
+          "Yule",
+          "Kwanzaa"
+        ]
       }
     },
     {
@@ -393,6 +681,62 @@
           "Campionatul mondial de air guitar",
           "Festivalul de muzică subacvatică"
         ]
+      },
+      "hu": {
+        "titre": "Csodásan fura",
+        "sujets": [
+          "La Tomatina",
+          "Sajtgurítás a Cooper's Hillen",
+          "A majombüfé-fesztivál",
+          "A retkek éjszakája",
+          "A Cheung Chau-i zsemlefesztivál",
+          "A boryeongi iszapfesztivál",
+          "A feleségcipelő-bajnokság",
+          "A léggitár-világbajnokság",
+          "A víz alatti zenei fesztivál"
+        ]
+      },
+      "tr": {
+        "titre": "Harika derecede tuhaf",
+        "sujets": [
+          "La Tomatina",
+          "Cooper's Hill peynir yuvarlama",
+          "Maymun Büfesi Festivali",
+          "Turp Gecesi",
+          "Cheung Chau Çörek Festivali",
+          "Boryeong Çamur Festivali",
+          "Eş Taşıma Şampiyonası",
+          "Hava Gitarı Dünya Şampiyonası",
+          "Su Altı Müzik Festivali"
+        ]
+      },
+      "sv": {
+        "titre": "Underbart konstiga",
+        "sujets": [
+          "La Tomatina",
+          "Ostrullning på Cooper's Hill",
+          "Apbuffén i Lopburi",
+          "Rädisornas natt",
+          "Bullfestivalen på Cheung Chau",
+          "Lerfestivalen i Boryeong",
+          "VM i kärringbärning",
+          "VM i luftgitarr",
+          "Undervattensmusikfestivalen"
+        ]
+      },
+      "fr": {
+        "titre": "Délicieusement bizarres",
+        "sujets": [
+          "La Tomatina",
+          "Course au fromage de Cooper's Hill",
+          "Buffet des singes de Lopburi",
+          "Nuit des radis",
+          "Fête des brioches de Cheung Chau",
+          "Festival de la boue de Boryeong",
+          "Championnat de porter d'épouse",
+          "Championnat du monde d'air guitar",
+          "Festival de musique sous-marine"
+        ]
       }
     },
     {
@@ -412,6 +756,22 @@
       "ro": {
         "texte": "salvează asta și alege unul ca să începi. caută poze cu el diseară și pune-l pe lista ta de visuri.",
         "gras": "SAU.. petrece fiecare vacanță la fel ca până acum."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. nézz meg róla ma este fotókat, és írd fel a bakancslistádra.",
+        "gras": "VAGY.. töltsd minden szünetet ugyanúgy."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. bu gece fotoğraflarını aç ve onu hayal listene ekle.",
+        "gras": "YA DA.. her tatili aynı şekilde geçirip dur."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att börja med. kolla upp bilder i kväll och lägg till den på din bucket list.",
+        "gras": "ELLER.. fortsätt fira varje ledighet på samma sätt."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. cherche des photos ce soir et ajoute-le à ta bucket list.",
+        "gras": "OU.. continue de passer toutes tes vacances pareil."
       }
     }
   ]

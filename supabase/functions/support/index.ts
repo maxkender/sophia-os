@@ -63,7 +63,7 @@ import {
 } from "../_shared/controle.ts";
 import {
   type ActionBot, appliquerGardeFous, type DecisionBot, lireDecision, lireTop10, plainteSansDonnees, promptBot, promptTop10, signer, type SourceBot, testOk, TEXTE_ON_VERIFIE, type Top10,
-  accuseReception, texteBugMax, texteListeAdrien, texteTop10,
+  accuseReception, sansRenvoiSlack, texteBugMax, texteListeAdrien, texteTop10,
 } from "../_shared/bot_support.ts";
 import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import {
@@ -866,7 +866,7 @@ async function deciderBot(
       niveau: "adrien", regle: null, risque: [], raison: "Le modèle n'a pas répondu : la demande va à Adrien." };
   }
   const nbMemeSujet = entree.historique.filter((h) => h.categorie && h.categorie === decision!.categorie).length;
-  const finale = appliquerGardeFous(decision, { source: o.source, plateforme, lienHelp: LIEN_HELP, nbMemeSujet, connu: !!f });
+  const finale = appliquerGardeFous(decision, { source: o.source, plateforme, lienHelp: LIEN_HELP, nbMemeSujet, connu: !!f, message: o.message });
   // 13/11 (Max) : jamais de mot de passe dans un message : le lien « choisir mon mot de passe » à la place.
   if (refusMotDePasseUpwork(finale.reponse)) {
     finale.raison = `${finale.raison} (mot de passe retiré de la réponse : lien « choisir mon mot de passe » à la place)`.trim();
@@ -899,7 +899,9 @@ async function deciderBot(
     finale.raison = `${finale.raison} (plainte de paie sans paie connue dans l'OS : à Max)`.trim();
   }
   // 17/11 (Max) : les cas à réponse fixe, la vraie situation (arrêt / kill), l'écart dashboard, l'escalade utile.
-  const plan = await appliquerRegles(db, { message: o.message, poster: o.poster, plateforme, etat, decision: finale, historique: entree.historique, simulation: !!o.simulation });
+  const plan = await appliquerRegles(db, { message: o.message, poster: o.poster, plateforme, etat, decision: finale, historique: entree.historique, simulation: !!o.simulation, source: o.source });
+  // 05/12 (boucle dashboard ↔ Slack) : une demande du dashboard se règle sur le dashboard, réponses fixes comprises.
+  if (o.source !== "slack_salon") finale.reponse = sansRenvoiSlack(finale.reponse, { message: o.message, categorie: finale.categorie, action: finale.action });
   const regle = finale.regle ? (entree.catalogue.find((c) => c.id === finale.regle)?.question ?? finale.regle) : null;
   return {
     plan,
@@ -1544,7 +1546,11 @@ async function setupRuul(db: Db, poster: string): Promise<{ etapes: { inscrit: b
 
 async function appliquerRegles(
   db: Db,
-  o: { message: string; poster: string | null; plateforme: Plateforme | null; etat: EtatReel | null; decision: DecisionBot; historique: { bot_reponse?: string | null }[]; simulation: boolean },
+  o: {
+    message: string; poster: string | null; plateforme: Plateforme | null; etat: EtatReel | null; decision: DecisionBot; historique: { bot_reponse?: string | null }[]; simulation: boolean;
+    /** 05/12 : d'où vient le message (dans un salon Slack, une question générale sur Mellow se répond dans le fil). */
+    source?: SourceBot;
+  },
 ): Promise<PlanRegles> {
   const d = o.decision;
   const plan: PlanRegles = {
@@ -1709,9 +1715,12 @@ async function appliquerRegles(
       const avant = o.poster ? await tentativesRuul(db, o.poster, cle) : 0;
       plan.cas = cle;
       plan.tentative_ruul = cle;
-      d.personnel = true;
       const nouveau = casM === "pourquoi" && o.poster ? !(await vientDeRuul(db, o.poster)) : false;
-      const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant, nouveau });
+      // 05/12 (Max) : dans un salon Slack, une question générale sur Mellow (inscription, carte, Turquie / IBAN, numéro
+      // fiscal, sécurité, bonus, Ruul) se répond dans le fil ; le message privé seulement pour son adresse ou son compte.
+      const enPublic = o.source === "slack_salon";
+      const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant, nouveau, enPublic });
+      d.personnel = r.personnel;
       if (escaladerMellow(avant)) {
         fixe(TEXTES_MELLOW.support_mellow, "mellow");
         d.niveau = "adrien";

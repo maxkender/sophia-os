@@ -126,3 +126,28 @@ Deno.test("04/12 : « User … was not found » en ouvrant Mellow : le compte va
 Deno.test("04/12 : Swedbank dans les cartes refusées", () => {
   assert(/Swedbank/.test(TEXTES_MELLOW.carte) && /Swedbank/.test(TEXTES_MELLOW.etape_carte));
 });
+
+Deno.test("05/12 : salon Slack : les questions générales sur Mellow sont publiques, sans son adresse ni son étape", () => {
+  const s = suivi({ email: "poster@example.com" });
+  for (const cas of ["pourquoi", "invitation", "numero_fiscal", "verification", "carte", "carte_refusee", "sms", "mot_de_passe", "frais", "deux_comptes", "pays_banque", "bug"] as const) {
+    const r = reponseCasMellow(cas, { message: "", suivi: s, pays: "TR", demandesAvant: 0, enPublic: true });
+    assertEquals(r.personnel, false, cas);
+    assertEquals(r.texte.includes("poster@example.com"), false, cas);
+  }
+  assertEquals(reponseCasMellow("pourquoi", { message: "", suivi: s, pays: "TR", demandesAvant: 0, enPublic: true }).texte.includes("Your next step"), false);
+  // Sur Help (privé) : son étape et son adresse restent.
+  const prive = reponseCasMellow("invitation", { message: "", suivi: s, pays: "FR", demandesAvant: 0 });
+  assert(prive.texte.includes("poster@example.com"));
+  assertEquals(prive.personnel, true);
+});
+
+Deno.test("05/12 : son adresse email ou son compte : message privé", () => {
+  const s = suivi();
+  for (const cas of ["email_signe", "email_existe", "fiscal_existe", "utilisateur_introuvable"] as const) {
+    assertEquals(reponseCasMellow(cas, { message: "", suivi: s, pays: "FR", demandesAvant: 0, enPublic: true }).personnel, true, cas);
+  }
+  // Son adresse refusée par Mellow : c'est la sienne.
+  assertEquals(reponseCasMellow("invitation", { message: "", suivi: suivi({ email: "ana@hotmail.com" }), pays: "FR", demandesAvant: 0, enPublic: true }).personnel, true);
+  // La ligne du support Mellow (support@mellow.io) n'est pas une adresse personnelle.
+  assertEquals(reponseCasMellow("carte", { message: "", suivi: s, pays: "FR", demandesAvant: 0, enPublic: true }).personnel, false);
+});

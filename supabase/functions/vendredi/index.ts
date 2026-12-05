@@ -87,15 +87,30 @@ interface LigneExistante {
   execution_statut: string | null;
 }
 
+/** Le cache de moins de 45 min (0963, rempli par pg_cron), sinon le calcul direct (qui peut dépasser les 8 s de l'API). */
+const CACHE_MAX_MS = 45 * 60_000;
+async function lireEntrees(supabase: Supabase, lundi: string):
+  Promise<{ entrees: EntreeVendredi[]; source: string; error: null } | { entrees: null; source: string; error: string }> {
+  const { data: c } = await supabase.from("vendredi_entrees_cache").select("data, calcule_at").eq("lundi", lundi).maybeSingle();
+  if (c && Date.now() - Date.parse(c.calcule_at as string) < CACHE_MAX_MS) {
+    return { entrees: (c.data ?? []) as EntreeVendredi[], source: `cache ${String(c.calcule_at).slice(11, 16)} UTC`, error: null };
+  }
+  const { data: brut, error } = await supabase.rpc("vendredi_entrees_tout", { p_lundi: lundi });
+  if (error) return { entrees: null, source: "direct", error: error.message };
+  return { entrees: (brut ?? []) as EntreeVendredi[], source: "direct", error: null };
+}
+
 async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean; budgetApify: number }) {
   const p = maintenantParis();
   const debut = Date.now();
-  const bilan = { ok: true, lundi: o.lundi, comptes: 0, ecrits: 0, apify: 0, apify_echecs: 0, apify_restants: 0, inactifs: 0, popups: 0, reponses_classees: 0, erreurs: [] as string[] };
+  const bilan = { ok: true, lundi: o.lundi, source_entrees: "", comptes: 0, ecrits: 0, apify: 0, apify_echecs: 0, apify_restants: 0, inactifs: 0, popups: 0, reponses_classees: 0, erreurs: [] as string[] };
 
   // 04/12 : un seul tableau jsonb (0952) : l'API coupait à 1000 lignes et la lecture par pages recalculait tout à chaque page.
-  const { data: brut, error } = await supabase.rpc("vendredi_entrees_tout", { p_lundi: o.lundi });
-  if (error) return { ...bilan, ok: false, error: error.message };
-  const entrees = ((brut ?? []) as EntreeVendredi[]);
+  // 05/12 (0963) : d'abord le cache rempli par pg_cron (le calcul direct dépassait les 8 s de l'API une fois sur deux).
+  const lu = await lireEntrees(supabase, o.lundi);
+  if (lu.error !== null) return { ...bilan, ok: false, error: lu.error };
+  bilan.source_entrees = lu.source;
+  const entrees = lu.entrees;
   bilan.comptes = entrees.length;
   const { data: sReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_seuils").maybeSingle();
   const seuils = lireSeuils(sReg?.valeur);

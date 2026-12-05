@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o770",
+  "type_bleo": "full_test",
+  "titre": "the surprising history of gift wrapping #giftwrapping #christmasgifts #history #smartgirl #cozy",
+  "musique_titre": "The Spins",
+  "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+  "inspirations": [
+    "577cae13-0359-486e-ac83-6c2d0d347df6"
+  ],
+  "notes": "cta C. Full test 6/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« gift wrapping » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the surprising history of gift wrapping » (retenue : de saison), « how to wrap gifts » (écartée : tutoriel), « gift ideas » (écartée : achat). Faits vérifiés : le furoshiki japonais (tissu noué), le papier de soie victorien, en 1917 les frères Hall (futur Hallmark) vendent des enveloppes décoratives faute de papier de soie, le ruban adhésif transparent breveté en 1930, le papier kraft revenu à la mode. Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c88e8690",
+      "texte_overlay": "the surprising history of\ngift wrapping",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "16c5d8fc",
+      "texte_overlay": "japan\n\nfuroshiki: a knotted cloth,\nused again and again.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "19d32812",
+      "texte_overlay": "victorian gifts\n\nwrapped in tissue paper.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "3fc1bb76",
+      "texte_overlay": "1917\n\na shop ran out of tissue paper and\nsold decorative envelopes instead.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "ac60ecc7",
+      "texte_overlay": "1930\n\nclear sticky tape is patented.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "5ff8d684",
+      "texte_overlay": "today\n\nkraft paper and ribbon are back.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "d28ff775",
+      "texte_overlay": "one cosy story a day instead of\nthe morning scroll.",
+      "texte_sophia": "one cosy story a day on an app like Sophia\ninstead of the morning scroll.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+    }
+  ]
+}

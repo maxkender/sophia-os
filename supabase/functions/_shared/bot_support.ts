@@ -133,7 +133,7 @@ CAS À RÉPONSE FIXE (17/11, Max) — classe-les avec ces catégories, le code m
 - "parrainage_cash" : son filleul veut être payé en cash ou par lui. Niveau "bot" (jamais de cash, jamais d'un posteur à un autre).
 - "flou" : message vide ou flou (« me too », « help me », « I have a problem », « hello ») : niveau "bot", on lui demande ce qui se passe. Jamais d'escalade.
 - Posteur Ruul qui n'arrive pas à activer Ruul (21/11, dans n'importe quelle langue) : "ruul_code" (code pas reçu, impossible de se connecter à Ruul), "ruul_autre_email" (il a déjà un compte Ruul avec un autre email), "ruul_nom" (son nom sur Ruul ne correspond pas), "ruul_identite" (identité refusée par Ruul), "ruul_pays" (son pays ou sa banque ne sont pas acceptés par Ruul), "ruul_bug" (il ne peut pas envoyer ses infos, bug, écran bloqué). Niveau "bot" : le code met la réponse exacte.
-- Posteur Mellow (03/12, dans n'importe quelle langue) : "mellow_pourquoi" (pourquoi Mellow, qu'est-ce que Mellow, c'est sûr ?), "mellow_invitation" (pas reçu l'invitation Mellow, comment s'inscrire), "mellow_email" (Mellow refuse son adresse, « + » ou « - »), "mellow_email_existe" (« email already exists »), "mellow_fiscal_existe" (numéro fiscal déjà utilisé), "mellow_numero_fiscal" (quel numéro fiscal, où le trouver), "mellow_verification" (vérification d'identité), "mellow_carte" (quelle carte), "mellow_carte_refusee" (carte refusée au retrait), "mellow_sms" (code SMS qui n'arrive pas), "mellow_mot_de_passe" (mot de passe refusé), "mellow_frais" (frais), "mellow_deux_comptes" (2 comptes TikTok, 2e compte Mellow ?), "mellow_bug" (bloqué, erreur dans Mellow) ; "mellow" pour une autre question sur Mellow. Niveau "bot" : le code met la réponse exacte.
+- Posteur Mellow (03/12, dans n'importe quelle langue) : "mellow_pourquoi" (pourquoi Mellow, qu'est-ce que Mellow, c'est sûr ?), "mellow_invitation" (pas reçu l'invitation Mellow, comment s'inscrire), "mellow_email" (Mellow refuse son adresse, « + » ou « - », ou une adresse Outlook / Hotmail), "mellow_email_existe" (« email already exists »), "mellow_fiscal_existe" (numéro fiscal déjà utilisé), "mellow_numero_fiscal" (quel numéro fiscal, où le trouver), "mellow_verification" (vérification d'identité), "mellow_carte" (quelle carte), "mellow_carte_refusee" (carte refusée au retrait), "mellow_sms" (code SMS qui n'arrive pas), "mellow_mot_de_passe" (mot de passe refusé), "mellow_frais" (frais), "mellow_deux_comptes" (2 comptes TikTok, 2e compte Mellow ?), "mellow_bug" (bloqué, erreur dans Mellow), "mellow_pays_banque" (son pays n'est pas dans la liste des comptes bancaires de Mellow), "mellow_utilisateur_introuvable" (« User … was not found » en ouvrant Mellow) ; "mellow" pour une autre question sur Mellow. Niveau "bot" : le code met la réponse exacte.
 
 DASHBOARD = HELP (une seule source de vérité)
 - L'ÉTAT DU DASHBOARD ci-dessous est exactement ce que le posteur voit. Ne dis jamais « tout est OK » si le dashboard montre un problème, ni l'inverse.
@@ -276,7 +276,9 @@ export function appliquerGardeFous(
   if (o.source === "slack_salon" && (r.personnel || MONTANT.test(r.reponse)) && o.connu) {
     r.personnel = true;
   } else if (o.source === "slack_salon" && (r.personnel || MONTANT.test(r.reponse))) {
-    r.reponse = `Please use Help on your dashboard: ${o.lienHelp}`;
+    // 04/12 : posteur pas encore relié à son compte Slack : Help, ou son email pour qu'on le relie (sinon le Help qui
+    // renvoie vers Slack et Slack qui renvoie vers le Help tournent en rond).
+    r.reponse = `Please use Help on your dashboard: ${o.lienHelp} (or, if you can't, reply here with the email you signed up with and we'll find you).`;
     if (r.action !== "lien_slack") r.action = null;
   }
   if (!r.reponse || (r.niveau !== "bot" && r.reponse.length < 3)) r.reponse = TEXTE_ON_VERIFIE;

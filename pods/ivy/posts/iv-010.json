@@ -1,0 +1,559 @@
+{
+ "id": "iv-010",
+ "theme": "elegante",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7689277465910545671",
+  "vues": 35100,
+  "publie_le": "2026-09-25",
+  "accroche": "5 Habilidades que pueden cambiar tus conversaciones"
+ },
+ "titre": {
+  "es": "5 Temas para no quedarte callada en una cena",
+  "en": "5 Topics so you're never quiet at a dinner",
+  "sr": "5 tema da nikad ne ćutiš na večeri",
+  "hu": "5 téma, hogy soha ne hallgass egy vacsorán",
+  "it": "5 argomenti per non restare in silenzio a cena",
+  "ro": "5 subiecte ca să nu taci niciodată la o cină",
+  "de": "5 Themen, damit du beim Abendessen nie schweigst"
+ },
+ "legendes": {
+  "es": "Nunca más silencios incómodos en una cena 🍽️✨ #conversacion #cultura #curiosidad #cena #fyp",
+  "en": "No more awkward silences at dinner 🍽️✨ #conversation #culture #curiosity #dinner #fyp",
+  "sr": "Nikad više neprijatne tišine na večeri 🍽️✨ #razgovor #kultura #radoznalost #večera #fyp",
+  "hu": "Soha többé kínos csend egy vacsorán 🍽️✨ #beszélgetés #kultúra #kíváncsiság #vacsora #fyp",
+  "it": "Mai più silenzi imbarazzanti a cena 🍽️✨ #conversazione #cultura #curiosità #cena #fyp",
+  "ro": "Gata cu tăcerile stânjenitoare la cină 🍽️✨ #conversatie #cultura #curiozitate #cina #fyp",
+  "de": "Nie wieder peinliche Stille beim Abendessen 🍽️✨ #gespräche #kultur #neugier #abendessen #fyp"
+ },
+ "musique": {
+  "titre": "GASLIGHT",
+  "url": "https://www.tiktok.com/music/GASLIGHT-7086563693013518338"
+ },
+ "notes": "Full test : accroche neuve « 5 Temas para no quedarte callada en una cena », au format elegante de sa famille « 5 Habilidades… » (35,1 k). Sujets à nous (histoire de sa ville, étymologie, un tableau célèbre, les règles d’un sport, un livre marquant). Artura au point 3 sur 5, logo au rendu. Faits : « musée » vient du grec Mouseion, le sanctuaire des Muses ; Aristotle with a Bust of Homer de Rembrandt (1653, Met 437394) montre Aristote la main posée sur un buste d’Homère (notice du Met). Objets du Met détourés sans IA, repris de nos posts. 7 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/objets/eventail.png": {
+   "musee": "The Met",
+   "id": "209504",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1774–93",
+   "url": "https://www.metmuseum.org/art/collection/search/209504"
+  },
+  "images/objets/marc-aurele.png": {
+   "musee": "The Met",
+   "id": "195735",
+   "titre": "Marcus Aurelius",
+   "artiste": "",
+   "date": "late 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/195735"
+  },
+  "images/objets/horloge-astronomique.png": {
+   "musee": "The Met",
+   "id": "209211",
+   "titre": "Astronomical table clock",
+   "artiste": "Jeremias Metzger",
+   "date": "1568",
+   "url": "https://www.metmuseum.org/art/collection/search/209211"
+  },
+  "images/objets/calendrier.png": {
+   "musee": "The Met",
+   "id": "188867",
+   "titre": "Perpetual calendar",
+   "artiste": "",
+   "date": "possibly 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/188867"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/oeuvres/aristote-homere.jpg": {
+   "musee": "The Met",
+   "id": "437394",
+   "titre": "Aristotle with a Bust of Homer",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1653",
+   "url": "https://www.metmuseum.org/art/collection/search/437394"
+  },
+  "images/objets/theiere.png": {
+   "musee": "The Met",
+   "id": "687439",
+   "titre": "Teapot",
+   "artiste": "Saint-Cloud factory",
+   "date": "ca. 1720–30",
+   "url": "https://www.metmuseum.org/art/collection/search/687439"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/eventail.png",
+     "x": -50,
+     "y": 50,
+     "l": 360,
+     "rot": -14
+    },
+    {
+     "image": "images/objets/marc-aurele.png",
+     "x": 40,
+     "y": 980,
+     "l": 260
+    },
+    {
+     "image": "images/objets/horloge-astronomique.png",
+     "x": 780,
+     "y": 930,
+     "l": 240,
+     "rot": 4
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    }
+   ],
+   "es": {
+    "numero": "5",
+    "lignes": [
+     "# Temas",
+     "para no quedarte",
+     "~ callada",
+     "en una",
+     "# Cena"
+    ]
+   },
+   "en": {
+    "numero": "5",
+    "lignes": [
+     "# Topics",
+     "so you're never",
+     "~ quiet",
+     "at a",
+     "# Dinner"
+    ]
+   },
+   "sr": {
+    "numero": "5",
+    "lignes": [
+     "# Tema",
+     "da nikad",
+     "~ ne ćutiš",
+     "na",
+     "# Večeri"
+    ]
+   },
+   "hu": {
+    "numero": "5",
+    "lignes": [
+     "# Téma,",
+     "hogy soha",
+     "~ ne hallgass",
+     "egy",
+     "# Vacsorán"
+    ]
+   },
+   "it": {
+    "numero": "5",
+    "lignes": [
+     "# Argomenti",
+     "per non restare",
+     "~ in silenzio",
+     "a",
+     "# Cena"
+    ]
+   },
+   "ro": {
+    "numero": "5",
+    "lignes": [
+     "# Subiecte",
+     "ca să nu",
+     "~ taci",
+     "niciodată la o",
+     "# Cină"
+    ]
+   },
+   "de": {
+    "numero": "5",
+    "lignes": [
+     "# Themen,",
+     "damit du beim",
+     "# Abendessen",
+     "~ nie",
+     "schweigst"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/calendrier.png",
+     "x": 760,
+     "y": 700,
+     "l": 280,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "La historia de\nTU CIUDAD",
+    "chapo": "Todos viven allí, pocos la conocen",
+    "texte": "Saber cuándo y por qué nació tu ciudad te da **tema con cualquiera**, del taxista a tu abuela."
+   },
+   "en": {
+    "titre": "The history of\nYOUR CITY",
+    "chapo": "Everyone lives there, few know it",
+    "texte": "Knowing when and why your city was born gives you **something to say to anyone**, from the taxi driver to your grandma."
+   },
+   "sr": {
+    "titre": "Istorija\nTVOG GRADA",
+    "chapo": "Svi tu žive, malo ko je zna",
+    "texte": "Kad znaš kada i zašto je nastao tvoj grad, imaš **temu sa svakim**, od taksiste do bake."
+   },
+   "hu": {
+    "titre": "A városod\nTÖRTÉNETE",
+    "chapo": "Mindenki ott él, kevesen ismerik",
+    "texte": "Ha tudod, mikor és miért jött létre a városod, **bárkivel van témád**, a taxisofőrtől a nagymamádig."
+   },
+   "it": {
+    "titre": "La storia della\nTUA CITTÀ",
+    "chapo": "Tutti ci vivono, pochi la conoscono",
+    "texte": "Sapere quando e perché è nata la tua città ti dà **un argomento con chiunque**, dal tassista alla nonna."
+   },
+   "ro": {
+    "titre": "Istoria\nORAȘULUI TĂU",
+    "chapo": "Toți locuiesc acolo, puțini îl cunosc",
+    "texte": "Să știi când și de ce s-a născut orașul tău îți dă **subiect cu oricine**, de la taximetrist la bunica."
+   },
+   "de": {
+    "titre": "Die Geschichte\nDEINER STADT",
+    "chapo": "Alle wohnen dort, kaum einer kennt sie",
+    "texte": "Wer weiß, wann und warum seine Stadt entstand, hat **mit jedem ein Thema**, vom Taxifahrer bis zur Oma."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 740,
+     "y": 640,
+     "l": 290,
+     "rot": 5
+    }
+   ],
+   "es": {
+    "titre": "El origen de las\nPALABRAS",
+    "chapo": "La etimología engancha",
+    "texte": "¿Sabías que «**museo**» viene de las **musas** griegas? Una curiosidad así abre conversación en cualquier mesa."
+   },
+   "en": {
+    "titre": "Where words\nCOME FROM",
+    "chapo": "Etymology hooks people",
+    "texte": "Did you know «**museum**» comes from the Greek **Muses**? A fact like that starts a conversation at any table."
+   },
+   "sr": {
+    "titre": "Poreklo\nREČI",
+    "chapo": "Etimologija privlači pažnju",
+    "texte": "Da li si znala da reč «**muzej**» dolazi od grčkih **muza**? Takva zanimljivost otvara razgovor za svakim stolom."
+   },
+   "hu": {
+    "titre": "A szavak\nEREDETE",
+    "chapo": "Az etimológia leköt",
+    "texte": "Tudtad, hogy a «**múzeum**» szó a görög **múzsákból** ered? Egy ilyen érdekesség bármelyik asztalnál beszélgetést indít."
+   },
+   "it": {
+    "titre": "L'origine delle\nPAROLE",
+    "chapo": "L'etimologia incuriosisce",
+    "texte": "Sapevi che «**museo**» viene dalle **Muse** greche? Una curiosità così apre la conversazione a qualsiasi tavola."
+   },
+   "ro": {
+    "titre": "Originea\nCUVINTELOR",
+    "chapo": "Etimologia captivează",
+    "texte": "Știai că «**muzeu**» vine de la **muzele** grecești? O asemenea curiozitate deschide conversația la orice masă."
+   },
+   "de": {
+    "titre": "Woher Wörter\nKOMMEN",
+    "chapo": "Etymologie fesselt",
+    "texte": "Wusstest du, dass «**Museum**» von den griechischen **Musen** kommt? So ein Detail bringt jedes Tischgespräch in Gang."
+   }
+  },
+  {
+   "type": "artura",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/oeuvres/aristote-homere.jpg",
+     "x": 560,
+     "y": 1000,
+     "l": 500,
+     "rot": -3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 790,
+     "y": 470,
+     "l": 180
+    }
+   ],
+   "largeur": {
+    "texte": 600
+   },
+   "es": {
+    "titre": "Un cuadro\nFAMOSO",
+    "chapo": "Y la historia detrás",
+    "texte": "Que **Rembrandt** pintara a **Aristóteles** con la mano sobre un busto de **Homero** es un dato que no se olvida. Con **Artura** descubres una obra al día y su historia."
+   },
+   "en": {
+    "titre": "A famous\nPAINTING",
+    "chapo": "And the story behind it",
+    "texte": "That **Rembrandt** painted **Aristotle** with his hand on a bust of **Homer** is a detail you don't forget. With **Artura** you discover one artwork a day and its story."
+   },
+   "sr": {
+    "titre": "Jedna čuvena\nSLIKA",
+    "chapo": "I priča iza nje",
+    "texte": "Da je **Rembrant** naslikao **Aristotela** s rukom na bisti **Homera**, detalj je koji se ne zaboravlja. U aplikaciji **Artura** otkrivaš jedno delo dnevno i njegovu priču."
+   },
+   "hu": {
+    "titre": "Egy híres\nFESTMÉNY",
+    "chapo": "És a története",
+    "texte": "Hogy **Rembrandt** **Arisztotelészt** **Homérosz** mellszobrára tett kézzel festette meg, nem felejted el. Az **Artura** appban naponta megismersz egy művet és a történetét."
+   },
+   "it": {
+    "titre": "Un quadro\nFAMOSO",
+    "chapo": "E la storia dietro",
+    "texte": "Che **Rembrandt** abbia dipinto **Aristotele** con la mano su un busto di **Omero** è un dettaglio che non si dimentica. Con **Artura** scopri un'opera al giorno e la sua storia."
+   },
+   "ro": {
+    "titre": "Un tablou\nCELEBRU",
+    "chapo": "Și povestea din spate",
+    "texte": "Faptul că **Rembrandt** l-a pictat pe **Aristotel** cu mâna pe un bust al lui **Homer** e un detaliu care nu se uită. Cu **Artura** descoperi o operă pe zi și povestea ei."
+   },
+   "de": {
+    "titre": "Ein berühmtes\nGEMÄLDE",
+    "chapo": "Und die Geschichte dahinter",
+    "texte": "Dass **Rembrandt** **Aristoteles** mit der Hand auf einer Büste von **Homer** malte, vergisst man nicht. Mit **Artura** entdeckst du jeden Tag ein Werk und seine Geschichte."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/theiere.png",
+     "x": 660,
+     "y": 900,
+     "l": 380,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "Las reglas de\nUN DEPORTE",
+    "chapo": "Aunque no lo practiques",
+    "texte": "Entender un partido de **tenis** o de **rugby** te deja entrar en la conversación de cualquiera."
+   },
+   "en": {
+    "titre": "The rules of\nA SPORT",
+    "chapo": "Even if you don't play it",
+    "texte": "Understanding a game of **tennis** or **rugby** lets you join anyone's conversation."
+   },
+   "sr": {
+    "titre": "Pravila\nSPORTA",
+    "chapo": "Čak i ako ga ne treniraš",
+    "texte": "Kad razumeš meč **tenisa** ili **ragbija**, možeš da se uključiš u bilo čiji razgovor."
+   },
+   "hu": {
+    "titre": "Egy sport\nSZABÁLYAI",
+    "chapo": "Akkor is, ha nem űzöd",
+    "texte": "Ha érted egy **tenisz**- vagy **rögbimeccs** menetét, bárki beszélgetésébe bekapcsolódhatsz."
+   },
+   "it": {
+    "titre": "Le regole di\nUNO SPORT",
+    "chapo": "Anche se non lo pratichi",
+    "texte": "Capire una partita di **tennis** o di **rugby** ti fa entrare nella conversazione di chiunque."
+   },
+   "ro": {
+    "titre": "Regulile\nUNUI SPORT",
+    "chapo": "Chiar dacă nu-l practici",
+    "texte": "Să înțelegi un meci de **tenis** sau de **rugby** te lasă să intri în discuția oricui."
+   },
+   "de": {
+    "titre": "Die Regeln\nEINES SPORTS",
+    "chapo": "Auch wenn du ihn nicht machst",
+    "texte": "Wer ein **Tennis**- oder **Rugby**-Match versteht, kann bei jedem Gespräch mitreden."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/reliure.png",
+     "x": 690,
+     "y": 880,
+     "l": 340,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "titre": "Un libro que\nTE MARCÓ",
+    "chapo": "Y saber decir por qué",
+    "texte": "Contar en dos frases un libro que te cambió algo dice mucho de ti y casi siempre da para una **buena charla**."
+   },
+   "en": {
+    "titre": "A book that\nSHAPED YOU",
+    "chapo": "And being able to say why",
+    "texte": "Summing up in two sentences a book that changed you says a lot about you and almost always leads to a **good chat**."
+   },
+   "sr": {
+    "titre": "Knjiga koja te je\nPROMENILA",
+    "chapo": "I da znaš da kažeš zašto",
+    "texte": "Kad u dve rečenice ispričaš knjigu koja te je promenila, mnogo kažeš o sebi, a to skoro uvek vodi u **dobar razgovor**."
+   },
+   "hu": {
+    "titre": "Egy könyv, ami\nFORMÁLT",
+    "chapo": "És el tudod mondani, miért",
+    "texte": "Ha két mondatban elmeséled, melyik könyv változtatott meg, sokat elárulsz magadról, és ebből szinte mindig **jó beszélgetés** lesz."
+   },
+   "it": {
+    "titre": "Un libro che\nTI HA SEGNATO",
+    "chapo": "E saper dire perché",
+    "texte": "Raccontare in due frasi un libro che ti ha cambiato dice molto di te e porta quasi sempre a una **bella chiacchierata**."
+   },
+   "ro": {
+    "titre": "O carte care\nTE-A MARCAT",
+    "chapo": "Și să știi să spui de ce",
+    "texte": "Să povestești în două fraze o carte care te-a schimbat spune mult despre tine și duce aproape mereu la o **discuție bună**."
+   },
+   "de": {
+    "titre": "Ein Buch, das\nDICH PRÄGTE",
+    "chapo": "Und sagen können, warum",
+    "texte": "Wer in zwei Sätzen von einem Buch erzählt, das ihn verändert hat, verrät viel über sich und landet fast immer in einem **guten Gespräch**."
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/sablier.png",
+     "x": 760,
+     "y": 760,
+     "l": 230,
+     "rot": 5
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    },
+    {
+     "type": "etincelles",
+     "x": 150,
+     "y": 1080,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Una buena conversación empieza por saber {UN POCO} de todo"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "A good conversation starts with knowing {A LITTLE} about everything"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Dobar razgovor počinje kad znaš {POMALO} o svemu"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A jó beszélgetés ott kezdődik, hogy {MINDENRŐL} tudsz egy kicsit"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Una bella conversazione inizia sapendo {UN PO'} di tutto"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "O conversație bună începe când știi {CÂTE PUȚIN} din toate"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Ein gutes Gespräch beginnt damit, {EIN BISSCHEN} über alles zu wissen"
+    ]
+   }
+  }
+ ]
+}

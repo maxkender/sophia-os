@@ -1,0 +1,62 @@
+{
+  "source_id": "ah-031",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "13cc0fd8-67d8-4abb-b24b-f2100e7aa48a",
+  "titre": "Il a quitté les chemins de fer pour peindre la lune. Même Whistler l'enviait. 🌙 #art #histoire #peinture #grimshaw",
+  "musique_titre": "je te laisserai des mots",
+  "musique_url": "https://www.tiktok.com/music/je-te-laisserai-des-mots-6980515376958425861",
+  "inspirations": [
+    "13cc0fd8-67d8-4abb-b24b-f2100e7aa48a"
+  ],
+  "notes": "Déclinaison G1 de « personne ne peint la nuit comme lui » (parent 13cc0fd8, @glacis1, fr ; 176,8 k vues en it), accroche mot pour mot, format « le peintre ». Images : celles du parent (seules images de Grimshaw dans la banque), sans l'image au logo (d1fec512) ; titres des tableaux non affichés (non vérifiés). Faits (Wikipédia en « John Atkinson Grimshaw », lu le 4/12) : né le 6 septembre 1836 à Leeds ; en 1861, à 24 ans, il quitte son emploi de commis au Great Northern Railway pour devenir peintre ; entièrement autodidacte ; connu pour ses scènes nocturnes urbaines, rues au clair de lune, quais et docks de Londres, Hull, Liverpool et Glasgow ; Whistler : « I considered myself the inventor of nocturnes until I saw Grimmy's moonlit pictures » ; mort en 1893 à Knostrop Old Hall (le 13 octobre selon l'en-tête de l'article, le 31 octobre selon le corps : on n'écrit que l'année).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "80190b7a",
+      "texte_overlay": "Personne ne peint\nla nuit comme lui",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "61398d79",
+      "texte_overlay": "John Atkinson Grimshaw.\nNé à Leeds en 1836.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "8794cf79",
+      "texte_overlay": "Il est employé des chemins de fer.\nÀ 24 ans, il quitte tout pour peindre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "10fb1a9b",
+      "texte_overlay": "Il n'a jamais pris un seul cours.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "96ffa5e4",
+      "texte_overlay": "Les rues sous la lune,\nles quais, les docks de Londres.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c86dd18a",
+      "texte_overlay": "Whistler lui-même dira :\n« Je me croyais l'inventeur des nocturnes,\njusqu'à ce que je voie ses clairs de lune. »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "b1cd5985",
+      "texte_overlay": "Il meurt en 1893,\ndans sa maison de Knostrop.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "e565a8c1",
+      "texte_overlay": "John Atkinson Grimshaw\n1836-1893",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7680654006472985888/8.jpg"
+    }
+  ]
+}

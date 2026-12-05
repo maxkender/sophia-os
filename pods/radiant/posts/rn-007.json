@@ -1,0 +1,797 @@
+{
+ "id": "rn-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7707880274645814561",
+  "vues": 68500,
+  "publie_le": "2026-11-14",
+  "accroche": "healthy meals inspo"
+ },
+ "titre": {
+  "en": "healthy meals inspo",
+  "hu": "fitt ételek inspiráció",
+  "sr": "zdravi obroci za inspiraciju",
+  "it": "pasti sani: ispirazione",
+  "ro": "idei de mese sănătoase",
+  "pt-BR": "ideias de pratos saudáveis",
+  "tr": "sağlıklı yemek ilhamı"
+ },
+ "legendes": {
+  "en": "#healthylife #healthyfoodinspo #healthycooking",
+  "hu": "#egészségeséletmód #ételinspiráció #egészségesfőzés",
+  "sr": "#zdravživot #inspiracijazahranu #zdravokuvanje",
+  "it": "#vitasana #ispirazionecibo #cucinasana",
+  "ro": "#viatasanatoasa #inspiratiemancare #gatitsanatos",
+  "pt-BR": "#vidasaudavel #inspiracaodecomida #cozinhasaudavel",
+  "tr": "#sağlıklıyaşam #yemekilhamı #sağlıklıyemek"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7574577803409623863"
+ },
+ "notes": "Remake de son post « healthy meals inspo » (68,5 k vues, 14/11) : la couverture en trois photos (tapis de course, ventre et tissu gris, bol et matcha) puis quatre plats, une phrase en lettres fines et leurs ingrédients en vignettes. SANS IA : ses 5 slides au pixel près, ses textes effacés par retouche et réécrits en Figtree Medium (ses lettres fines) / TikTok Sans dans les 7 langues, le titre de couverture coupé court pour rester sur la peau ; la petite marque verticale du tapis de course du milieu effacée. Slide 6 AJOUTÉE : la page Calyra de rn-001 (vraie capture, libellés traduits, « How I track it », le logo en vignette).",
+ "images": {
+  "images/source/7707880274645814561/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707880274645814561",
+   "slide": 1
+  },
+  "images/source/7707880274645814561/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707880274645814561",
+   "slide": 2
+  },
+  "images/source/7707880274645814561/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707880274645814561",
+   "slide": 3
+  },
+  "images/source/7707880274645814561/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707880274645814561",
+   "slide": 4
+  },
+  "images/source/7707880274645814561/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707880274645814561",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7707880274645814561/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      445,
+      862,
+      195,
+      190
+     ],
+     "ecrire": [
+      457,
+      875,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 46,
+     "pas": 1.24
+    }
+   ],
+   "en": {
+    "couv": "healthy\nmeals\ninspo"
+   },
+   "hu": {
+    "couv": "fitt\nételek\ninspiráció"
+   },
+   "sr": {
+    "couv": "zdravi\nobroci za\ninspiraciju"
+   },
+   "it": {
+    "couv": "pasti\nsani:\nispirazione"
+   },
+   "ro": {
+    "couv": "idei\nde mese\nsănătoase"
+   },
+   "pt-BR": {
+    "couv": "ideias\nde pratos\nsaudáveis"
+   },
+   "tr": {
+    "couv": "sağlıklı\nyemek\nilhamı"
+   }
+  },
+  {
+   "image": "images/source/7707880274645814561/2.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      155,
+      1210,
+      769,
+      158
+     ],
+     "ecrire": [
+      89,
+      1221,
+      900,
+      154
+     ],
+     "taille": 63,
+     "pas": 1.17
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      77,
+      1710,
+      291,
+      59
+     ],
+     "ecrire": [
+      62,
+      1717,
+      320,
+      107
+     ],
+     "taille": 44,
+     "pas": 1.1
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      512,
+      1706,
+      98,
+      55
+     ],
+     "ecrire": [
+      401,
+      1717,
+      320,
+      107
+     ],
+     "taille": 44,
+     "pas": 1.1
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      787,
+      1707,
+      196,
+      54
+     ],
+     "ecrire": [
+      725,
+      1717,
+      320,
+      107
+     ],
+     "taille": 44,
+     "pas": 1.1
+    }
+   ],
+   "en": {
+    "s": "Baked sweet potato\nwith feta and guacamole",
+    "e1": "sweet potato",
+    "e2": "feta",
+    "e3": "avocado"
+   },
+   "hu": {
+    "s": "Sült édesburgonya fetával és guacamoléval",
+    "e1": "édesburgonya",
+    "e2": "feta",
+    "e3": "avokádó"
+   },
+   "sr": {
+    "s": "Pečeni batat sa fetom i gvakamoleom",
+    "e1": "batat",
+    "e2": "feta sir",
+    "e3": "avokado"
+   },
+   "it": {
+    "s": "Patata dolce al forno con feta e guacamole",
+    "e1": "patata dolce",
+    "e2": "feta",
+    "e3": "avocado"
+   },
+   "ro": {
+    "s": "Cartof dulce copt cu feta și guacamole",
+    "e1": "cartof dulce",
+    "e2": "feta",
+    "e3": "avocado"
+   },
+   "pt-BR": {
+    "s": "Batata-doce assada com feta e guacamole",
+    "e1": "batata-doce",
+    "e2": "queijo feta",
+    "e3": "abacate"
+   },
+   "tr": {
+    "s": "Fetalı ve guakamoleli fırın tatlı patates",
+    "e1": "tatlı patates",
+    "e2": "feta peyniri",
+    "e3": "avokado"
+   }
+  },
+  {
+   "image": "images/source/7707880274645814561/3.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      130,
+      1234,
+      826,
+      160
+     ],
+     "ecrire": [
+      83,
+      1245,
+      920,
+      159
+     ],
+     "taille": 67,
+     "pas": 1.11
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      130,
+      1701,
+      153,
+      52
+     ],
+     "ecrire": [
+      46,
+      1711,
+      320,
+      107
+     ],
+     "taille": 44,
+     "pas": 1.1
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      451,
+      1705,
+      185,
+      57
+     ],
+     "ecrire": [
+      383,
+      1711,
+      320,
+      107
+     ],
+     "taille": 44,
+     "pas": 1.1
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      796,
+      1700,
+      159,
+      62
+     ],
+     "ecrire": [
+      715,
+      1711,
+      320,
+      107
+     ],
+     "taille": 44,
+     "pas": 1.1
+    }
+   ],
+   "en": {
+    "s": "Salmon, mashed potatoes\nand spinach",
+    "e1": "salmon",
+    "e2": "potatoes",
+    "e3": "spinach"
+   },
+   "hu": {
+    "s": "Lazac burgonyapürével és spenóttal",
+    "e1": "lazac",
+    "e2": "burgonya",
+    "e3": "spenót"
+   },
+   "sr": {
+    "s": "Losos, pire krompir i spanać",
+    "e1": "losos",
+    "e2": "krompir",
+    "e3": "spanać"
+   },
+   "it": {
+    "s": "Salmone, purè di patate e spinaci",
+    "e1": "salmone",
+    "e2": "patate",
+    "e3": "spinaci"
+   },
+   "ro": {
+    "s": "Somon, piure de cartofi și spanac",
+    "e1": "somon",
+    "e2": "cartofi",
+    "e3": "spanac"
+   },
+   "pt-BR": {
+    "s": "Salmão, purê de batata e espinafre",
+    "e1": "salmão",
+    "e2": "batatas",
+    "e3": "espinafre"
+   },
+   "tr": {
+    "s": "Somon, patates püresi ve ıspanak",
+    "e1": "somon",
+    "e2": "patates",
+    "e3": "ıspanak"
+   }
+  },
+  {
+   "image": "images/source/7707880274645814561/4.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      233,
+      1210,
+      617,
+      148
+     ],
+     "ecrire": [
+      91,
+      1221,
+      900,
+      161
+     ],
+     "taille": 69,
+     "pas": 1.07
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      73,
+      1684,
+      254,
+      56
+     ],
+     "ecrire": [
+      35,
+      1693,
+      330,
+      104
+     ],
+     "taille": 44,
+     "pas": 1.05
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      410,
+      1682,
+      268,
+      51
+     ],
+     "ecrire": [
+      379,
+      1693,
+      330,
+      104
+     ],
+     "taille": 44,
+     "pas": 1.05
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      752,
+      1683,
+      273,
+      50
+     ],
+     "ecrire": [
+      723,
+      1693,
+      330,
+      104
+     ],
+     "taille": 44,
+     "pas": 1.05
+    }
+   ],
+   "en": {
+    "s": "Mini peppers with\ncream cheese",
+    "e1": "mini peppers",
+    "e2": "cream cheese",
+    "e3": "sesame seeds"
+   },
+   "hu": {
+    "s": "Mini paprika krémsajttal",
+    "e1": "mini paprika",
+    "e2": "krémsajt",
+    "e3": "szezámmag"
+   },
+   "sr": {
+    "s": "Mini paprike sa krem sirom",
+    "e1": "mini paprike",
+    "e2": "krem sir",
+    "e3": "susam"
+   },
+   "it": {
+    "s": "Peperoni mini con formaggio spalmabile",
+    "e1": "peperoni mini",
+    "e2": "formaggio\nspalmabile",
+    "e3": "semi di sesamo"
+   },
+   "ro": {
+    "s": "Ardei mini cu cremă de brânză",
+    "e1": "ardei mini",
+    "e2": "cremă de brânză",
+    "e3": "semințe de susan"
+   },
+   "pt-BR": {
+    "s": "Minipimentões com cream cheese",
+    "e1": "minipimentões",
+    "e2": "cream cheese",
+    "e3": "gergelim"
+   },
+   "tr": {
+    "s": "Krem peynirli mini biber",
+    "e1": "mini biber",
+    "e2": "krem peynir",
+    "e3": "susam"
+   }
+  },
+  {
+   "image": "images/source/7707880274645814561/5.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      271,
+      1188,
+      536,
+      160
+     ],
+     "ecrire": [
+      89,
+      1199,
+      900,
+      178
+     ],
+     "taille": 75,
+     "pas": 1.12
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      235,
+      1743,
+      147,
+      68
+     ],
+     "ecrire": [
+      108,
+      1754,
+      400,
+      113
+     ],
+     "taille": 48,
+     "pas": 1.05
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      630,
+      1743,
+      252,
+      58
+     ],
+     "ecrire": [
+      546,
+      1754,
+      420,
+      113
+     ],
+     "taille": 48,
+     "pas": 1.05
+    }
+   ],
+   "en": {
+    "s": "Apple slices\nwith nut butter",
+    "e1": "apple",
+    "e2": "nut butter"
+   },
+   "hu": {
+    "s": "Almaszeletek mogyoróvajjal",
+    "e1": "alma",
+    "e2": "mogyoróvaj"
+   },
+   "sr": {
+    "s": "Kriške jabuke sa puterom od orašastih plodova",
+    "e1": "jabuka",
+    "e2": "puter od\norašastih plodova"
+   },
+   "it": {
+    "s": "Fettine di mela con burro di frutta secca",
+    "e1": "mela",
+    "e2": "burro di\nfrutta secca"
+   },
+   "ro": {
+    "s": "Felii de măr cu unt de nuci",
+    "e1": "măr",
+    "e2": "unt de nuci"
+   },
+   "pt-BR": {
+    "s": "Fatias de maçã com pasta de amendoim",
+    "e1": "maçã",
+    "e2": "pasta de amendoim"
+   },
+   "tr": {
+    "s": "Fıstık ezmeli elma dilimleri",
+    "e1": "elma",
+    "e2": "fıstık ezmesi"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

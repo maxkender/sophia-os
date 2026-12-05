@@ -1,0 +1,463 @@
+{
+ "id": "th-022",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who seem effortlessly smart)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who seem effortlessly smart",
+  "sr": "5 neobičnih navika ljudi koji su pametni bez muke",
+  "hu": "azok 5 különös szokása, akik erőlködés nélkül okosak",
+  "it": "5 abitudini di nicchia di chi sembra intelligente senza sforzo",
+  "ro": "5 obiceiuri de nișă ale celor care par deștepți fără efort",
+  "de": "5 Gewohnheiten von Menschen, die mühelos klug wirken",
+  "tr": "zahmetsizce zeki görünen insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kas šķiet gudri bez piepūles",
+  "pt-BR": "5 hábitos de nicho de quem parece inteligente sem esforço",
+  "sk": "5 netypických zvykov ľudí, ktorí sú múdri bez námahy",
+  "cs": "5 netypických zvyků lidí, kteří jsou chytří bez námahy",
+  "hr": "5 neobičnih navika ljudi koji su pametni bez muke",
+  "lt": "5 neįprasti be pastangų protingų žmonių įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy są mądrzy bez wysiłku"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (4/12, demande du chef des podz : stock sous 7 jours) dans la famille prouvée « N niche habits of … », variante neuve « people who seem effortlessly smart ». Habitudes à nous. Source : les règles de Rapoport, que Daniel Dennett pose comme la première règle d'une bonne critique dans « Intuition Pumps and Other Tools for Thinking » (2013). Artura en dernière habitude (« something to say about any painting »). 14 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/oeuvres/madame-gobillard.jpg": {
+   "musee": "The Met",
+   "id": "436149",
+   "titre": "Madame Théodore Gobillard (Yves Morisot, 1838–1893)",
+   "artiste": "Edgar Degas",
+   "date": "1869",
+   "url": "https://www.metmuseum.org/art/collection/search/436149"
+  },
+  "images/oeuvres/jeune-garcon-bourdon.jpg": {
+   "musee": "The Met",
+   "id": "435757",
+   "titre": "Portrait of a Young Boy",
+   "artiste": "Sébastien Bourdon",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/435757"
+  },
+  "images/oeuvres/bohemiens-corot.jpg": {
+   "musee": "The Met",
+   "id": "435964",
+   "titre": "Landscape with Figures (Les Bohémiens)",
+   "artiste": "Camille Corot",
+   "date": "1872",
+   "url": "https://www.metmuseum.org/art/collection/search/435964"
+  },
+  "images/oeuvres/fleurs-renoir.jpg": {
+   "musee": "The Met",
+   "id": "441104",
+   "titre": "Still Life with Flowers and Prickly Pears",
+   "artiste": "Auguste Renoir",
+   "date": "ca. 1885",
+   "url": "https://www.metmuseum.org/art/collection/search/441104"
+  },
+  "images/oeuvres/diseuse-aventure.jpg": {
+   "musee": "The Met",
+   "id": "436838",
+   "titre": "The Fortune-Teller",
+   "artiste": "Georges de La Tour",
+   "date": "probably 1630s",
+   "url": "https://www.metmuseum.org/art/collection/search/436838"
+  },
+  "images/oeuvres/jeune-femme-pourbus.jpg": {
+   "musee": "The Met",
+   "id": "437324",
+   "titre": "Portrait of a Young Woman",
+   "artiste": "Pieter Jansz. Pourbus",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437324"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/madame-gobillard.jpg",
+   "en": {
+    "titre": "5 niche habits of people\nwho seem effortlessly smart",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika ljudi\nkoji su pametni bez muke",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "azok 5 különös szokása,\nakik erőlködés nélkül okosak",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia di chi\nsembra intelligente senza sforzo",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă ale celor\ncare par deștepți fără efort",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 Gewohnheiten von Menschen,\ndie mühelos klug wirken",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "zahmetsizce zeki görünen\ninsanların 5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi cilvēkiem,\nkas šķiet gudri bez piepūles",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho de quem\nparece inteligente sem esforço",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov ľudí,\nktorí sú múdri bez námahy",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků lidí,\nkteří jsou chytří bez námahy",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika ljudi\nkoji su pametni bez muke",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti be pastangų\nprotingų žmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków ludzi,\nktórzy są mądrzy bez wysiłku",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/jeune-garcon-bourdon.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "one question ready",
+    "texte": "before a meeting, a class or a dinner with someone new, they prepare one good question. it takes a minute, and it's the part everyone remembers."
+   },
+   "sr": {
+    "titre": "jedno pitanje spremno",
+    "texte": "pre sastanka, časa ili večere s nekim novim pripreme jedno dobro pitanje. traje minut, a to je deo koji svi zapamte."
+   },
+   "hu": {
+    "titre": "egy kérdés készenlétben",
+    "texte": "egy megbeszélés, óra vagy egy új emberrel közös vacsora előtt kitalálnak egy jó kérdést. egy percig tart, és mindenki erre emlékszik."
+   },
+   "it": {
+    "titre": "una domanda pronta",
+    "texte": "prima di una riunione, di una lezione o di una cena con qualcuno di nuovo, preparano una buona domanda. ci vuole un minuto, ed è la parte che tutti ricordano."
+   },
+   "ro": {
+    "titre": "o întrebare pregătită",
+    "texte": "înainte de o ședință, un curs sau o cină cu cineva nou, pregătesc o întrebare bună. durează un minut și e partea pe care o ține minte toată lumea."
+   },
+   "de": {
+    "titre": "eine Frage parat",
+    "texte": "vor einem Meeting, einer Vorlesung oder einem Essen mit jemand Neuem überlegen sie sich eine gute Frage. das dauert eine Minute, und genau daran erinnern sich alle."
+   },
+   "tr": {
+    "titre": "hazırda bir soru",
+    "texte": "bir toplantıdan, dersten ya da yeni biriyle yemekten önce iyi bir soru hazırlarlar. bir dakika sürer ve herkesin hatırladığı kısım odur."
+   },
+   "lv": {
+    "titre": "viens jautājums gatavībā",
+    "texte": "pirms sapulces, lekcijas vai vakariņām ar kādu jaunu viņi sagatavo vienu labu jautājumu. tas aizņem minūti, un tieši to visi atceras."
+   },
+   "pt-BR": {
+    "titre": "uma pergunta pronta",
+    "texte": "antes de uma reunião, uma aula ou um jantar com alguém novo, eles preparam uma boa pergunta. leva um minuto, e é a parte de que todo mundo se lembra."
+   },
+   "sk": {
+    "titre": "jedna otázka v zálohe",
+    "texte": "pred stretnutím, hodinou alebo večerou s niekým novým si pripravia jednu dobrú otázku. trvá to minútu a práve to si všetci zapamätajú."
+   },
+   "cs": {
+    "titre": "jedna otázka v záloze",
+    "texte": "před schůzkou, hodinou nebo večeří s někým novým si připraví jednu dobrou otázku. trvá to minutu a právě to si všichni zapamatují."
+   },
+   "hr": {
+    "titre": "jedno pitanje spremno",
+    "texte": "prije sastanka, sata ili večere s nekim novim pripreme jedno dobro pitanje. traje minutu, a to je dio koji svi zapamte."
+   },
+   "lt": {
+    "titre": "vienas klausimas paruoštas",
+    "texte": "prieš susitikimą, paskaitą ar vakarienę su nauju žmogumi jie pasiruošia vieną gerą klausimą. tai užtrunka minutę, ir būtent tai visi prisimena."
+   },
+   "pl": {
+    "titre": "jedno pytanie w zanadrzu",
+    "texte": "przed spotkaniem, zajęciami albo kolacją z kimś nowym przygotowują jedno dobre pytanie. zajmuje to minutę i to właśnie wszyscy zapamiętują."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/bohemiens-corot.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "ten minutes before",
+    "texte": "before a lecture, a film or a trip, they read about it for ten minutes. with a rough map already in their head, everything after has somewhere to land."
+   },
+   "sr": {
+    "titre": "deset minuta pre",
+    "texte": "pre predavanja, filma ili putovanja čitaju o tome deset minuta. kad već imaju grubu mapu u glavi, sve što dođe posle ima gde da se smesti."
+   },
+   "hu": {
+    "titre": "tíz perc előtte",
+    "texte": "egy előadás, egy film vagy egy utazás előtt tíz percig olvasnak róla. ha már van a fejükben egy vázlatos térkép, minden, ami utána jön, a helyére kerül."
+   },
+   "it": {
+    "titre": "dieci minuti prima",
+    "texte": "prima di una lezione, di un film o di un viaggio, ci leggono sopra per dieci minuti. con una mappa approssimativa già in testa, tutto quello che arriva dopo trova il suo posto."
+   },
+   "ro": {
+    "titre": "zece minute înainte",
+    "texte": "înainte de un curs, un film sau o călătorie, citesc despre ele zece minute. cu o hartă aproximativă deja în minte, tot ce urmează are unde să se așeze."
+   },
+   "de": {
+    "titre": "zehn Minuten vorher",
+    "texte": "vor einer Vorlesung, einem Film oder einer Reise lesen sie zehn Minuten darüber. mit einer groben Karte im Kopf findet alles Spätere seinen Platz."
+   },
+   "tr": {
+    "titre": "on dakika önce",
+    "texte": "bir dersten, filmden ya da yolculuktan önce on dakika onun hakkında okurlar. kafalarında kabaca bir harita olunca, sonra gelen her şey yerine oturur."
+   },
+   "lv": {
+    "titre": "desmit minūtes pirms",
+    "texte": "pirms lekcijas, filmas vai ceļojuma viņi desmit minūtes par to palasa. ar aptuvenu karti galvā viss, kas nāk pēc tam, atrod savu vietu."
+   },
+   "pt-BR": {
+    "titre": "dez minutos antes",
+    "texte": "antes de uma aula, um filme ou uma viagem, eles leem sobre o assunto por dez minutos. com um mapa aproximado na cabeça, tudo o que vem depois tem onde se encaixar."
+   },
+   "sk": {
+    "titre": "desať minút predtým",
+    "texte": "pred prednáškou, filmom alebo cestou si o tom desať minút čítajú. keď už majú v hlave hrubú mapu, všetko, čo príde potom, má kam zapadnúť."
+   },
+   "cs": {
+    "titre": "deset minut předem",
+    "texte": "před přednáškou, filmem nebo cestou si o tom deset minut čtou. když už mají v hlavě hrubou mapu, všechno, co přijde potom, má kam zapadnout."
+   },
+   "hr": {
+    "titre": "deset minuta prije",
+    "texte": "prije predavanja, filma ili putovanja čitaju o tome deset minuta. kad već imaju grubu kartu u glavi, sve što dođe poslije ima gdje sjesti."
+   },
+   "lt": {
+    "titre": "dešimt minučių prieš",
+    "texte": "prieš paskaitą, filmą ar kelionę jie dešimt minučių apie tai paskaito. turint galvoje apytikslį žemėlapį, viskas, kas ateina vėliau, randa savo vietą."
+   },
+   "pl": {
+    "titre": "dziesięć minut wcześniej",
+    "texte": "przed wykładem, filmem albo podróżą czytają o tym przez dziesięć minut. mając w głowie zgrubną mapę, wszystko, co przyjdzie potem, ma gdzie się zmieścić."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/fleurs-renoir.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "a list of good questions",
+    "texte": "whenever they hear a great question, in a podcast, a meeting or a book, they write it down. on a slow day, they pick one and try it on their own life."
+   },
+   "sr": {
+    "titre": "spisak dobrih pitanja",
+    "texte": "kad god čuju sjajno pitanje, u podkastu, na sastanku ili u knjizi, zapišu ga. kad imaju miran dan, izaberu jedno i postave ga sopstvenom životu."
+   },
+   "hu": {
+    "titre": "jó kérdések listája",
+    "texte": "valahányszor nagyszerű kérdést hallanak egy podcastban, megbeszélésen vagy könyvben, leírják. egy lassú napon kiválasztanak egyet, és felteszik a saját életüknek."
+   },
+   "it": {
+    "titre": "una lista di belle domande",
+    "texte": "ogni volta che sentono una bella domanda, in un podcast, in una riunione o in un libro, se la segnano. in una giornata tranquilla ne scelgono una e la fanno alla propria vita."
+   },
+   "ro": {
+    "titre": "o listă de întrebări bune",
+    "texte": "de câte ori aud o întrebare grozavă, într-un podcast, la o ședință sau într-o carte, o notează. într-o zi liniștită, aleg una și și-o pun despre propria viață."
+   },
+   "de": {
+    "titre": "eine Liste guter Fragen",
+    "texte": "immer wenn sie eine großartige Frage hören, in einem Podcast, einem Meeting oder einem Buch, schreiben sie sie auf. an ruhigen Tagen nehmen sie eine und stellen sie dem eigenen Leben."
+   },
+   "tr": {
+    "titre": "iyi sorular listesi",
+    "texte": "bir podcastte, toplantıda ya da kitapta harika bir soru duyduklarında not alırlar. sakin bir günde birini seçip kendi hayatlarına sorarlar."
+   },
+   "lv": {
+    "titre": "labu jautājumu saraksts",
+    "texte": "kad vien viņi dzird lielisku jautājumu podkāstā, sapulcē vai grāmatā, viņi to pieraksta. mierīgā dienā viņi izvēlas vienu un uzdod to savai dzīvei."
+   },
+   "pt-BR": {
+    "titre": "uma lista de boas perguntas",
+    "texte": "sempre que ouvem uma pergunta ótima, num podcast, numa reunião ou num livro, eles anotam. num dia tranquilo, escolhem uma e fazem para a própria vida."
+   },
+   "sk": {
+    "titre": "zoznam dobrých otázok",
+    "texte": "vždy, keď počujú skvelú otázku, v podcaste, na porade alebo v knihe, zapíšu si ju. v pokojný deň si jednu vyberú a položia ju vlastnému životu."
+   },
+   "cs": {
+    "titre": "seznam dobrých otázek",
+    "texte": "pokaždé, když uslyší skvělou otázku, v podcastu, na poradě nebo v knize, zapíšou si ji. v klidný den si jednu vyberou a položí ji vlastnímu životu."
+   },
+   "hr": {
+    "titre": "popis dobrih pitanja",
+    "texte": "kad god čuju sjajno pitanje, u podcastu, na sastanku ili u knjizi, zapišu ga. kad imaju miran dan, izaberu jedno i postave ga vlastitom životu."
+   },
+   "lt": {
+    "titre": "gerų klausimų sąrašas",
+    "texte": "kaskart išgirdę puikų klausimą tinklalaidėje, susirinkime ar knygoje, jie jį užsirašo. ramią dieną išsirenka vieną ir užduoda jį savo gyvenimui."
+   },
+   "pl": {
+    "titre": "lista dobrych pytań",
+    "texte": "za każdym razem, gdy usłyszą świetne pytanie, w podcaście, na spotkaniu albo w książce, zapisują je. w spokojny dzień wybierają jedno i zadają je własnemu życiu."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/diseuse-aventure.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the other side, first",
+    "texte": "before disagreeing, they explain the other view so well that its owner nods along. the philosopher daniel dennett made it the first rule of a good argument."
+   },
+   "sr": {
+    "titre": "prvo druga strana",
+    "texte": "pre nego što se ne slože, objasne tuđe mišljenje toliko dobro da njegov vlasnik klima glavom. filozof danijel denet to je nazvao prvim pravilom dobre rasprave."
+   },
+   "hu": {
+    "titre": "előbb a másik oldal",
+    "texte": "mielőtt vitatkoznának, olyan jól elmondják a másik nézőpontját, hogy az bólogat. daniel dennett filozófus ezt tette a jó vita első szabályává."
+   },
+   "it": {
+    "titre": "prima l'altra parte",
+    "texte": "prima di dissentire, spiegano l'altro punto di vista così bene che chi lo sostiene annuisce. il filosofo daniel dennett ne ha fatto la prima regola di una buona discussione."
+   },
+   "ro": {
+    "titre": "întâi cealaltă parte",
+    "texte": "înainte să contrazică, explică cealaltă părere atât de bine încât cel care o susține dă din cap. filozoful daniel dennett a făcut din asta prima regulă a unei dispute bune."
+   },
+   "de": {
+    "titre": "erst die andere Seite",
+    "texte": "bevor sie widersprechen, erklären sie die andere Sicht so gut, dass ihr Vertreter zustimmend nickt. der Philosoph Daniel Dennett machte daraus die erste Regel eines guten Streits."
+   },
+   "tr": {
+    "titre": "önce karşı taraf",
+    "texte": "itiraz etmeden önce karşı görüşü öyle iyi anlatırlar ki sahibi başını sallar. filozof daniel dennett bunu iyi bir tartışmanın ilk kuralı yaptı."
+   },
+   "lv": {
+    "titre": "vispirms otra puse",
+    "texte": "pirms iebilst, viņi izskaidro otru viedokli tik labi, ka tā paudējs piekrītoši māj. filozofs daniels denets to padarīja par labas diskusijas pirmo noteikumu."
+   },
+   "pt-BR": {
+    "titre": "primeiro, o outro lado",
+    "texte": "antes de discordar, eles explicam a outra opinião tão bem que quem a defende concorda com a cabeça. o filósofo daniel dennett fez disso a primeira regra de uma boa discussão."
+   },
+   "sk": {
+    "titre": "najprv druhá strana",
+    "texte": "skôr než nesúhlasia, vysvetlia opačný názor tak dobre, že jeho zástanca prikyvuje. filozof daniel dennett z toho urobil prvé pravidlo dobrej debaty."
+   },
+   "cs": {
+    "titre": "nejdřív druhá strana",
+    "texte": "než začnou nesouhlasit, vysvětlí opačný názor tak dobře, že jeho zastánce přikyvuje. filozof daniel dennett z toho udělal první pravidlo dobré debaty."
+   },
+   "hr": {
+    "titre": "prvo druga strana",
+    "texte": "prije nego što se ne slože, objasne tuđe mišljenje toliko dobro da njegov zastupnik kima glavom. filozof daniel dennett to je proglasio prvim pravilom dobre rasprave."
+   },
+   "lt": {
+    "titre": "pirma kita pusė",
+    "texte": "prieš nesutikdami, jie taip gerai paaiškina kitą požiūrį, kad jo šalininkas pritariamai linkčioja. filosofas danielis dennettas tai pavertė pirmąja geros diskusijos taisykle."
+   },
+   "pl": {
+    "titre": "najpierw druga strona",
+    "texte": "zanim się nie zgodzą, tłumaczą cudzy pogląd tak dobrze, że jego zwolennik przytakuje. filozof daniel dennett uczynił z tego pierwszą zasadę dobrej dyskusji."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/jeune-femme-pourbus.jpg",
+   "en": {
+    "titre": "something to say about any painting",
+    "texte": "they never studied art, yet at a museum they always have a story to tell. the secret: one masterpiece and its story every morning, five minutes with their coffee."
+   },
+   "sr": {
+    "titre": "nešto da kažu o svakoj slici",
+    "texte": "nikad nisu studirali umetnost, a u muzeju uvek imaju priču. tajna: jedno remek-delo i njegova priča svakog jutra, pet minuta uz kafu."
+   },
+   "hu": {
+    "titre": "minden képről van mit mondaniuk",
+    "texte": "sosem tanultak művészetet, mégis a múzeumban mindig van egy történetük. a titok: minden reggel egy mestermű és a története, öt perc a kávé mellett."
+   },
+   "it": {
+    "titre": "qualcosa da dire su ogni quadro",
+    "texte": "non hanno mai studiato arte, eppure al museo hanno sempre una storia da raccontare. il segreto: un capolavoro e la sua storia ogni mattina, cinque minuti col caffè."
+   },
+   "ro": {
+    "titre": "ceva de spus despre orice tablou",
+    "texte": "n-au studiat niciodată arta, dar la muzeu au mereu o poveste de spus. secretul: o capodoperă și povestea ei în fiecare dimineață, cinci minute la cafea."
+   },
+   "de": {
+    "titre": "zu jedem Bild etwas zu sagen",
+    "texte": "sie haben nie Kunst studiert, und doch haben sie im Museum immer eine Geschichte parat. das Geheimnis: jeden Morgen ein Meisterwerk und seine Geschichte, fünf Minuten zum Kaffee."
+   },
+   "tr": {
+    "titre": "her tablo hakkında söyleyecek bir şey",
+    "texte": "hiç sanat okumadılar ama müzede anlatacak bir hikâyeleri hep vardır. sırrı: her sabah bir şaheser ve hikâyesi, kahveyle beş dakika."
+   },
+   "lv": {
+    "titre": "ko pateikt par jebkuru gleznu",
+    "texte": "viņi nekad nav mācījušies mākslu, bet muzejā viņiem vienmēr ir stāsts. noslēpums: katru rītu viens šedevrs un tā stāsts, piecas minūtes pie kafijas."
+   },
+   "pt-BR": {
+    "titre": "algo a dizer sobre qualquer quadro",
+    "texte": "eles nunca estudaram arte, mas no museu sempre têm uma história para contar. o segredo: uma obra-prima e a sua história toda manhã, cinco minutos com o café."
+   },
+   "sk": {
+    "titre": "vždy čo povedať o obraze",
+    "texte": "nikdy neštudovali umenie, a predsa majú v múzeu vždy čo rozprávať. tajomstvo: každé ráno jedno majstrovské dielo a jeho príbeh, päť minút pri káve."
+   },
+   "cs": {
+    "titre": "vždycky co říct o obraze",
+    "texte": "nikdy nestudovali umění, a přesto mají v muzeu vždycky co vyprávět. tajemství: každé ráno jedno mistrovské dílo a jeho příběh, pět minut u kávy."
+   },
+   "hr": {
+    "titre": "nešto za reći o svakoj slici",
+    "texte": "nikad nisu studirali umjetnost, a u muzeju uvijek imaju priču. tajna: jedno remek-djelo i njegova priča svako jutro, pet minuta uz kavu."
+   },
+   "lt": {
+    "titre": "ką pasakyti apie bet kurį paveikslą",
+    "texte": "jie niekada nestudijavo meno, bet muziejuje visada turi ką papasakoti. paslaptis: kiekvieną rytą vienas šedevras ir jo istorija, penkios minutės prie kavos."
+   },
+   "pl": {
+    "titre": "coś do powiedzenia o każdym obrazie",
+    "texte": "nigdy nie studiowali sztuki, a w muzeum zawsze mają coś do opowiedzenia. sekret: co rano jedno arcydzieło i jego historia, pięć minut przy kawie."
+   }
+  }
+ ]
+}

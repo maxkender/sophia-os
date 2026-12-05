@@ -18,9 +18,11 @@ et un humain la valide.
 | **TikTok en direct** (Apify, acteur `clockworks~tiktok-scraper`) | vues d'aujourd'hui, profil vide ou bridé, posts d'un compte de référence | `python3 -I analyse/outils/apify_live.py <comptes…>` (jeton injecté par le proxy) |
 | **RevenueCat Micabo** | essais, revenus, par pays | `python3 -I analyse/outils/rc_micabo.py --chart trials_new` |
 | **RevenueCat Sophia** | essais par pays sur 13 jours (20 pays max) | table `rc_metrics_cache` (rafraîchie par `suivi-rc`), requête `10_rc_sophia.sql` |
+| **RevenueCat Sophia, revenus** | revenu net par pays et par semaine (ligne `pays_nom = 'Total'` à exclure des sommes) | table `rc_proceeds_pays_semaine` |
+| **Base de l'appli Sophia** (`afnmcoovdvbtkgohtdij`) | événements RevenueCat bruts (`subscription_events` : essais, conversions, prix, pays, depuis le 02/11) ; installations et parcours d'accueil (`onboarding_events` : pays, langue du téléphone, plateforme) ; stats du paywall et de l'usage par jour | API REST en lecture seule, `https://afnmcoovdvbtkgohtdij.supabase.co/rest/v1/<table>` (identifiants injectés par le proxy). GET seulement, en pages de 1 000 lignes. `onboarding_events` est très gros (5,7 M de lignes) : toujours filtrer (pays, étape, date). `app_user_id` de RevenueCat en minuscules = `onboarding_events.user_id` |
 
 À savoir :
-- La clé RevenueCat de la session ne voit **que Micabo**. Pour Sophia, passer par le cache en base.
+- La clé RevenueCat de la session ne voit **que Micabo** (et le 04/12 elle était refusée : « Invalid API key »). Pour Sophia, préférer `subscription_events` dans la base de l'appli. Pour Sophia, passer par le cache en base.
 - L'API de gestion Supabase (`api.supabase.com`) refuse la clé injectée (« JWT failed verification ») : passer par le connecteur MCP.
 - Le proxy coupe une requête après ~30 s : `apify_live.py` lance donc le run en asynchrone.
 

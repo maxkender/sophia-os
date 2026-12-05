@@ -1,0 +1,537 @@
+{
+ "id": "aw-028",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7694962320807709984",
+  "vues": 5714,
+  "accroche": "les habitudes que j'ai volées aux filles toujours parfaites"
+ },
+ "titre": {
+  "en": "habits i stole from girls who are always on time",
+  "fr": "les habitudes que j'ai piquées aux filles toujours à l'heure",
+  "de": "gewohnheiten, die ich mir von mädels abgeschaut hab, die immer pünktlich sind",
+  "it": "abitudini che ho rubato alle ragazze sempre puntuali",
+  "hu": "szokások, amiket azoktól a lányoktól loptam, akik sosem késnek",
+  "ro": "obiceiuri furate de la fetele care ajung mereu la timp",
+  "el": "συνήθειες που έκλεψα από κορίτσια που είναι πάντα στην ώρα τους"
+ },
+ "legendes": {
+  "en": "calm mornings start the night before 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized",
+  "fr": "les matins calmes commencent la veille 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized",
+  "de": "ruhige morgen beginnen am abend davor 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized",
+  "it": "le mattine tranquille iniziano la sera prima 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized",
+  "hu": "a nyugodt reggelek előző este kezdődnek 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized",
+  "ro": "diminețile calme încep de cu seară 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized",
+  "el": "τα ήρεμα πρωινά ξεκινάνε από το προηγούμενο βράδυ 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2, jauge à 1 full test, puis boîte vide : ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 05/12). Famille « les habitudes que j'ai volées aux filles toujours parfaites » (155.5k chez @healthy_with_emma6), sujet : toujours à l'heure. 7 slides, Calyra en 5e (variante V14 : le déjeuner préparé la veille, photo repas-28.jpg, la vraie carte calories et macros de l'appli, sans logo). Aucune promesse. Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque.",
+ "banque": {
+  "images/banque/ot-couv-a.jpg": "92401ba3-c939-403a-9c57-d373e50a8f53",
+  "images/banque/ot-couv-b.jpg": "58609411-dd5d-42f9-b7c4-0cf05a0b7f3a",
+  "images/banque/ot-tenue.jpg": "3b21e954-2839-4678-9295-a50ebfc5eb73",
+  "images/banque/repas-28.jpg": "4eb536a4-6993-4c36-8dba-d741112a99b1",
+  "images/banque/ot-tasse.jpg": "80303f15-edd0-4962-885c-9a5feafd3f2e",
+  "images/banque/ot-banc.jpg": "a680b573-3f02-4f6d-8917-91c80e9f6bd3",
+  "images/banque/ot-crochet.jpg": "92b9f308-3dd2-44c7-bb26-d56db23308a2",
+  "images/banque/ot-playlist.jpg": "a0aa3378-1690-4bfa-bbba-8be8fe3ca802"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/ot-couv-a.jpg",
+    "images/banque/ot-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who are always on time",
+    "note": "(and never look rushed)"
+   },
+   "fr": {
+    "titre": "les habitudes que j'ai piquées aux filles toujours à l'heure",
+    "note": "(et jamais à la bourre)"
+   },
+   "de": {
+    "titre": "gewohnheiten, die ich mir von mädels abgeschaut hab, die immer pünktlich sind",
+    "note": "(und nie gestresst aussehen)"
+   },
+   "it": {
+    "titre": "abitudini che ho rubato alle ragazze sempre puntuali",
+    "note": "(e mai di corsa)"
+   },
+   "hu": {
+    "titre": "szokások, amiket azoktól a lányoktól loptam, akik sosem késnek",
+    "note": "(és sosem tűnnek kapkodósnak)"
+   },
+   "ro": {
+    "titre": "obiceiuri furate de la fetele care ajung mereu la timp",
+    "note": "(și nu par niciodată pe fugă)"
+   },
+   "el": {
+    "titre": "συνήθειες που έκλεψα από κορίτσια που είναι πάντα στην ώρα τους",
+    "note": "(και ποτέ δεν φαίνονται βιαστικά)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-tenue.jpg",
+   "en": {
+    "titre": "outfit _laid out the night before_",
+    "intro": "zero decisions _at 7am_",
+    "paragraphes": [
+     "picking clothes half asleep is how mornings _go wrong_",
+     "shoes and socks _included_"
+    ],
+    "chute": "decide tonight, _glide tomorrow_"
+   },
+   "fr": {
+    "titre": "la tenue _prête dès la veille_",
+    "intro": "zéro décision _à 7h_",
+    "paragraphes": [
+     "choisir ses fringues à moitié endormie, c'est comme ça que le matin _part en vrille_",
+     "chaussures et chaussettes _comprises_"
+    ],
+    "chute": "décide ce soir, _glisse demain_"
+   },
+   "de": {
+    "titre": "outfit _schon am vorabend raus_",
+    "intro": "null entscheidungen _um 7 uhr_",
+    "paragraphes": [
+     "halb verschlafen klamotten aussuchen ist der grund, warum morgen _schiefgehen_",
+     "schuhe und socken _inklusive_"
+    ],
+    "chute": "heute abend entscheiden, _morgen entspannt_"
+   },
+   "it": {
+    "titre": "outfit _pronto dalla sera prima_",
+    "intro": "zero decisioni _alle 7_",
+    "paragraphes": [
+     "scegliere i vestiti mezza addormentata è il modo in cui la mattina _va storta_",
+     "scarpe e calzini _compresi_"
+    ],
+    "chute": "decidi stasera, _scivola domani_"
+   },
+   "hu": {
+    "titre": "a szett _előző este kikészítve_",
+    "intro": "nulla döntés _reggel 7-kor_",
+    "paragraphes": [
+     "félálomban ruhát választani: így _csúszik el_ a reggel",
+     "cipő és zokni _is_"
+    ],
+    "chute": "döntsd el ma este, _holnap csak suhanj_"
+   },
+   "ro": {
+    "titre": "ținuta _pregătită de cu seară_",
+    "intro": "zero decizii _la 7 dimineața_",
+    "paragraphes": [
+     "să-ți alegi hainele pe jumătate adormită e motivul pentru care diminețile _o iau razna_",
+     "pantofi și șosete _incluse_"
+    ],
+    "chute": "decizi diseară, _plutești mâine_"
+   },
+   "el": {
+    "titre": "το outfit _έτοιμο από το βράδυ_",
+    "intro": "μηδέν αποφάσεις _στις 7 το πρωί_",
+    "paragraphes": [
+     "να διαλέγεις ρούχα μισοκοιμισμένη είναι ο λόγος που τα πρωινά _στραβώνουν_",
+     "παπούτσια και κάλτσες _μέσα_"
+    ],
+    "chute": "αποφάσισε απόψε, _χαλάρωσε αύριο_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-crochet.jpg",
+   "en": {
+    "titre": "the bag lives _on a hook by the door_",
+    "intro": "packed, zipped, _ready to grab_",
+    "paragraphes": [
+     "keys, wallet, headphones: _always in the same place_",
+     "one hook per bag, _never on the floor_"
+    ],
+    "chute": "grab it, _go_"
+   },
+   "fr": {
+    "titre": "le sac _au crochet de l'entrée_",
+    "intro": "rempli, fermé, _prêt à attraper_",
+    "paragraphes": [
+     "clés, portefeuille, écouteurs : _toujours au même endroit_",
+     "un crochet par sac, _jamais par terre_"
+    ],
+    "chute": "tu l'attrapes, _tu pars_"
+   },
+   "de": {
+    "titre": "die tasche _am haken an der tür_",
+    "intro": "gepackt, zu, _bereit zum schnappen_",
+    "paragraphes": [
+     "schlüssel, geldbeutel, kopfhörer: _immer am selben platz_",
+     "ein haken pro tasche, _nie auf dem boden_"
+    ],
+    "chute": "schnappen, _los_"
+   },
+   "it": {
+    "titre": "la borsa _sul gancio all'ingresso_",
+    "intro": "pronta, chiusa, _da prendere al volo_",
+    "paragraphes": [
+     "chiavi, portafoglio, cuffie: _sempre nello stesso posto_",
+     "un gancio per borsa, _mai per terra_"
+    ],
+    "chute": "prendila, _vai_"
+   },
+   "hu": {
+    "titre": "a táska _egy fogason az ajtónál_",
+    "intro": "bepakolva, becipzározva, _csak felkapni_",
+    "paragraphes": [
+     "kulcs, pénztárca, fülhallgató: _mindig ugyanott_",
+     "egy fogas táskánként, _soha a földön_"
+    ],
+    "chute": "kapd fel, _indulj_"
+   },
+   "ro": {
+    "titre": "geanta _în cuierul de lângă ușă_",
+    "intro": "făcută, închisă, _gata de luat_",
+    "paragraphes": [
+     "chei, portofel, căști: _mereu în același loc_",
+     "un cârlig pentru fiecare geantă, _niciodată pe jos_"
+    ],
+    "chute": "o iei, _pleci_"
+   },
+   "el": {
+    "titre": "η τσάντα _στο γαντζάκι της πόρτας_",
+    "intro": "έτοιμη, κλεισμένη, _να την αρπάξεις_",
+    "paragraphes": [
+     "κλειδιά, πορτοφόλι, ακουστικά: _πάντα στο ίδιο σημείο_",
+     "ένα γαντζάκι για κάθε τσάντα, _ποτέ στο πάτωμα_"
+    ],
+    "chute": "άρπαξέ την, _φύγε_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-playlist.jpg",
+   "en": {
+    "titre": "a _getting-ready playlist_",
+    "intro": "same songs, _every morning_",
+    "paragraphes": [
+     "when the last song ends, you're _out the door_",
+     "no need to check the time _every two minutes_"
+    ],
+    "chute": "press play, _be on time_"
+   },
+   "fr": {
+    "titre": "une _playlist pour se préparer_",
+    "intro": "les mêmes sons, _chaque matin_",
+    "paragraphes": [
+     "quand la dernière chanson se termine, tu es _déjà dehors_",
+     "pas besoin de regarder l'heure _toutes les deux minutes_"
+    ],
+    "chute": "lance la musique, _sois à l'heure_"
+   },
+   "de": {
+    "titre": "eine _playlist fürs fertigmachen_",
+    "intro": "dieselben songs, _jeden morgen_",
+    "paragraphes": [
+     "wenn der letzte song endet, bist du _schon aus der tür_",
+     "kein blick auf die uhr _alle zwei minuten_"
+    ],
+    "chute": "play drücken, _pünktlich sein_"
+   },
+   "it": {
+    "titre": "una _playlist per prepararsi_",
+    "intro": "stesse canzoni, _ogni mattina_",
+    "paragraphes": [
+     "quando finisce l'ultima canzone, sei _già fuori dalla porta_",
+     "niente bisogno di guardare l'ora _ogni due minuti_"
+    ],
+    "chute": "premi play, _sii puntuale_"
+   },
+   "hu": {
+    "titre": "egy _készülődős playlist_",
+    "intro": "ugyanazok a számok, _minden reggel_",
+    "paragraphes": [
+     "mire véget ér az utolsó szám, _már kint vagy az ajtón_",
+     "nem kell _kétpercenként_ ránézni az órára"
+    ],
+    "chute": "nyomd meg a playt, _érj oda időben_"
+   },
+   "ro": {
+    "titre": "un _playlist de pregătit_",
+    "intro": "aceleași piese, _în fiecare dimineață_",
+    "paragraphes": [
+     "când se termină ultima piesă, _ești deja pe ușă_",
+     "nu mai verifici ora _la fiecare două minute_"
+    ],
+    "chute": "dă play, _ajungi la timp_"
+   },
+   "el": {
+    "titre": "ένα _playlist για το ετοίμασμα_",
+    "intro": "ίδια τραγούδια, _κάθε πρωί_",
+    "paragraphes": [
+     "όταν τελειώνει το τελευταίο τραγούδι, _είσαι ήδη έξω από την πόρτα_",
+     "δεν χρειάζεται να κοιτάς την ώρα _κάθε δύο λεπτά_"
+    ],
+    "chute": "πάτα play, _φτάσε στην ώρα σου_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-28.jpg",
+   "en": {
+    "titre": "lunch _packed the night before_",
+    "intro": "no packed lunch = _whatever's closest at noon_",
+    "paragraphes": [
+     "a box with protein, veggies and grains _keeps you going all afternoon_",
+     "my tip: i snap my box with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "le déj _préparé la veille_",
+    "intro": "pas de lunchbox = _ce qu'il y a de plus proche à midi_",
+    "paragraphes": [
+     "une boîte avec protéines, légumes et céréales _te porte tout l'après-midi_",
+     "mon tip : je prends ma boîte en photo avec l'appli Calyra et je vois _ses calories et macros_ en quelques secondes"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "mittagessen _am vorabend gepackt_",
+    "intro": "kein essen dabei = _das, was mittags am nächsten ist_",
+    "paragraphes": [
+     "eine box mit protein, gemüse und getreide _bringt dich durch den ganzen nachmittag_",
+     "mein tipp: ich fotografiere meine box mit der Calyra-App und sehe _ihre kalorien und makros_ in sekunden"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "pranzo _pronto dalla sera prima_",
+    "intro": "niente pranzo al sacco = _quello che trovi più vicino a mezzogiorno_",
+    "paragraphes": [
+     "un box con proteine, verdure e cereali _ti dà la carica per tutto il pomeriggio_",
+     "il mio tip: fotografo il box con l'app Calyra e vedo _calorie e macro_ in pochi secondi"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "az ebéd _előző este bepakolva_",
+    "intro": "nincs magaddal ebéd = _délben az, ami épp a legközelebb van_",
+    "paragraphes": [
+     "egy doboz fehérjével, zöldséggel és gabonával _végigvisz az egész délutánon_",
+     "a tippem: lefotózom a dobozomat a Calyra alkalmazással, és pár másodperc alatt látom _a kalóriáit és a makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "prânzul _pregătit de cu seară_",
+    "intro": "fără mâncare la pachet = _ce găsești mai aproape la 12_",
+    "paragraphes": [
+     "o caserolă cu proteine, legume și cereale _te ține toată după-amiaza_",
+     "sfatul meu: îmi fotografiez caserola cu aplicația Calyra și văd _caloriile și macro-urile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "φαγητό _έτοιμο από το βράδυ_",
+    "intro": "χωρίς φαγητό μαζί = _ό,τι είναι πιο κοντά το μεσημέρι_",
+    "paragraphes": [
+     "ένα δοχείο με πρωτεΐνη, λαχανικά και δημητριακά _σε κρατάει όλο το απόγευμα_",
+     "το tip μου: φωτογραφίζω το δοχείο μου με την εφαρμογή Calyra και βλέπω _θερμίδες και macros_ σε δευτερόλεπτα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-tasse.jpg",
+   "en": {
+    "titre": "coffee in _my own cup_",
+    "intro": "made at home, _sipped on the way_",
+    "paragraphes": [
+     "no queue at the café means _10 extra minutes_ every morning",
+     "a cup that _doesn't leak_"
+    ],
+    "chute": "your coffee, _your time_"
+   },
+   "fr": {
+    "titre": "le café dans _ma propre tasse_",
+    "intro": "fait maison, _bu en chemin_",
+    "paragraphes": [
+     "pas de queue au café = _10 minutes de plus_ chaque matin",
+     "une tasse _qui ne fuit pas_"
+    ],
+    "chute": "ton café, _ton temps_"
+   },
+   "de": {
+    "titre": "kaffee in _meinem eigenen becher_",
+    "intro": "zu hause gemacht, _unterwegs getrunken_",
+    "paragraphes": [
+     "keine schlange im café heißt _10 minuten mehr_ jeden morgen",
+     "ein becher, _der nicht ausläuft_"
+    ],
+    "chute": "dein kaffee, _deine zeit_"
+   },
+   "it": {
+    "titre": "il caffè nella _mia tazza_",
+    "intro": "fatto a casa, _bevuto per strada_",
+    "paragraphes": [
+     "niente fila al bar = _10 minuti in più_ ogni mattina",
+     "una tazza _che non perde_"
+    ],
+    "chute": "il tuo caffè, _il tuo tempo_"
+   },
+   "hu": {
+    "titre": "kávé a _saját bögrémben_",
+    "intro": "otthon főzve, _útközben kortyolva_",
+    "paragraphes": [
+     "nincs sorban állás a kávézóban = _plusz 10 perc_ minden reggel",
+     "egy bögre, _ami nem szivárog_"
+    ],
+    "chute": "a te kávéd, _a te időd_"
+   },
+   "ro": {
+    "titre": "cafeaua în _cana mea_",
+    "intro": "făcută acasă, _băută pe drum_",
+    "paragraphes": [
+     "fără coadă la cafenea = _10 minute în plus_ în fiecare dimineață",
+     "o cană _care nu curge_"
+    ],
+    "chute": "cafeaua ta, _timpul tău_"
+   },
+   "el": {
+    "titre": "καφές στη _δική μου κούπα_",
+    "intro": "φτιαγμένος στο σπίτι, _για τον δρόμο_",
+    "paragraphes": [
+     "χωρίς ουρά στο καφέ = _10 λεπτά παραπάνω_ κάθε πρωί",
+     "μια κούπα _που δεν στάζει_"
+    ],
+    "chute": "ο καφές σου, _ο χρόνος σου_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-banc.jpg",
+   "en": {
+    "titre": "leave _10 minutes early_",
+    "intro": "the secret of the _calm girls_",
+    "paragraphes": [
+     "arriving early means a minute _to breathe before it starts_",
+     "early is the new _on time_"
+    ],
+    "chute": "early, _never rushed_"
+   },
+   "fr": {
+    "titre": "partir _10 minutes plus tôt_",
+    "intro": "le secret des _filles zen_",
+    "paragraphes": [
+     "arriver en avance, c'est une minute _pour souffler avant que ça commence_",
+     "en avance, c'est le nouveau _à l'heure_"
+    ],
+    "chute": "en avance, _jamais pressée_"
+   },
+   "de": {
+    "titre": "_10 minuten früher_ los",
+    "intro": "das geheimnis der _entspannten mädels_",
+    "paragraphes": [
+     "früh ankommen heißt eine minute _zum durchatmen, bevor es losgeht_",
+     "früh ist das neue _pünktlich_"
+    ],
+    "chute": "früh dran, _nie gehetzt_"
+   },
+   "it": {
+    "titre": "esci _10 minuti prima_",
+    "intro": "il segreto delle _ragazze tranquille_",
+    "paragraphes": [
+     "arrivare prima vuol dire avere un minuto _per respirare prima di iniziare_",
+     "in anticipo è il nuovo _puntuale_"
+    ],
+    "chute": "in anticipo, _mai di corsa_"
+   },
+   "hu": {
+    "titre": "indulj _10 perccel korábban_",
+    "intro": "a _nyugodt lányok_ titka",
+    "paragraphes": [
+     "ha korábban érsz oda, van egy perced _levegőt venni, mielőtt elkezdődik_",
+     "a korán az új _időben_"
+    ],
+    "chute": "korán, _sosem kapkodva_"
+   },
+   "ro": {
+    "titre": "pleci _cu 10 minute mai devreme_",
+    "intro": "secretul _fetelor calme_",
+    "paragraphes": [
+     "când ajungi mai devreme ai un minut _să respiri înainte să înceapă_",
+     "devreme e noul _la timp_"
+    ],
+    "chute": "devreme, _niciodată pe fugă_"
+   },
+   "el": {
+    "titre": "φύγε _10 λεπτά νωρίτερα_",
+    "intro": "το μυστικό των _ήρεμων κοριτσιών_",
+    "paragraphes": [
+     "όταν φτάνεις νωρίς, έχεις ένα λεπτό _να ανασάνεις πριν ξεκινήσει_",
+     "το νωρίς είναι το νέο _στην ώρα σου_"
+    ],
+    "chute": "νωρίς, _ποτέ βιαστικά_"
+   }
+  }
+ ]
+}

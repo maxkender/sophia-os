@@ -1,0 +1,479 @@
+{
+  "id": "ch-031",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7710972158259858720",
+    "vues": 115900,
+    "publie_le": "2026-11-22",
+    "accroche": "cómo dejar de ser INSEGURO (según la neurociencia)"
+  },
+  "titre": {
+    "es": "cómo dejar de ser tan duro (contigo)",
+    "fr": "comment être moins dur (avec toi)",
+    "it": "come smettere di essere duro (con te stesso)",
+    "pt-BR": "como parar de ser tão duro (com você)",
+    "de": "so bist du nicht mehr so hart (zu dir)",
+    "ro": "cum să nu mai fii atât de dur (cu tine)",
+    "hu": "hogyan ne légy olyan szigorú (magaddal)",
+    "es-419": "cómo dejar de ser tan duro (contigo)"
+  },
+  "legendes": {
+    "es": "#mentalidad #autoestima #disciplina #habitos #crecimiento",
+    "fr": "#mental #estimedesoi #discipline #habitudes #progres",
+    "it": "#mentalita #autostima #disciplina #abitudini #crescita",
+    "pt-BR": "#mentalidade #autoestima #disciplina #habitos #crescimento",
+    "de": "#mindset #selbstwert #disziplin #gewohnheiten #wachstum",
+    "ro": "#mentalitate #stimadesine #disciplina #obiceiuri #crestere",
+    "hu": "#mentalitas #onertekeles #fegyelem #szokasok #fejlodes",
+    "es-419": "#mentalidad #autoestima #disciplina #habitos #crecimiento"
+  },
+  "musique": {
+    "titre": "zzz",
+    "url": "https://www.tiktok.com/music/zzz-7263493377499678721"
+  },
+  "notes": "Full test (jauge du 04/12 : 2 full tests sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ » (son « cómo dejar de ser INSEGURO », 166,5 k vues). Faits vérifiés : Breines et Chen (2012, Personality and Social Psychology Bulletin, université de Californie à Berkeley) : après l'échec à un test difficile, les étudiants invités à l'autocompassion révisent plus longtemps pour le test suivant ; Adams et Leary (2007, Journal of Social and Clinical Psychology, Wake Forest et Duke) : des participantes au régime qui ont mangé un donut et reçu un message de bienveillance envers elles-mêmes mangent ensuite moins de bonbons ; Zhang et Chen (2016, Personality and Social Psychology Bulletin, Berkeley) : se parler avec compassion d'un regret augmente la volonté de changer et de ne pas le refaire. Rien de médical (l'autocompassion, jamais un trouble). Slide Sophia (4) : LOGO, cta A. Images : 9 Seedream (IRM, objets, silhouettes) et 5 de @charl.focus ; la slide Sophia sans visage (une pièce au soleil, une silhouette dans l'ombre).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s31-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7707992236042079510-1-couv3.jpg"
+        },
+        {
+          "image": "images/photos/s31-lluvia.jpg"
+        },
+        {
+          "image": "images/photos/c-7707992236042079510-3-p1.jpg"
+        },
+        {
+          "image": "images/photos/s31-suelo.jpg"
+        },
+        {
+          "image": "images/photos/c-7707724200571604256-1-couv3.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo dejar de ser tan",
+        "mot": "DURO",
+        "note": "(contigo)"
+      },
+      "fr": {
+        "haut": "comment être moins",
+        "mot": "DUR",
+        "note": "(avec toi)"
+      },
+      "it": {
+        "haut": "come smettere di essere",
+        "mot": "DURO",
+        "note": "(con te stesso)"
+      },
+      "pt-BR": {
+        "haut": "como parar de ser tão",
+        "mot": "DURO",
+        "note": "(com você)"
+      },
+      "de": {
+        "haut": "so bist du nicht mehr so",
+        "mot": "HART",
+        "note": "(zu dir)"
+      },
+      "ro": {
+        "haut": "cum să nu mai fii atât de",
+        "mot": "DUR",
+        "note": "(cu tine)"
+      },
+      "hu": {
+        "haut": "hogyan ne légy olyan",
+        "mot": "SZIGORÚ",
+        "note": "(magaddal)"
+      },
+      "es-419": {
+        "haut": "cómo dejar de ser tan",
+        "mot": "DURO",
+        "note": "(contigo)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s31-examen.jpg"
+        },
+        {
+          "image": "images/photos/c-7709901828158229782-6-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la culpa no motiva.",
+        "paragraphes": [
+          "crees que si eres duro contigo **mejorarás más**.",
+          "en berkeley, unos estudiantes suspendieron un test difícil. a unos les animaron a **tratarse con comprensión**.",
+          "esos **estudiaron más tiempo** para la siguiente prueba que los demás."
+        ]
+      },
+      "fr": {
+        "titre": "culpabiliser bloque.",
+        "paragraphes": [
+          "tu crois que si tu es dur avec toi, **tu progresseras plus**.",
+          "à berkeley, des étudiants ont raté un test difficile. on a encouragé certains à **se traiter avec bienveillance**.",
+          "eux **ont révisé plus longtemps** pour le test suivant que les autres."
+        ]
+      },
+      "it": {
+        "titre": "la colpa non motiva.",
+        "paragraphes": [
+          "pensi che se sei duro con te **migliorerai di più**.",
+          "a berkeley, alcuni studenti fallirono un test difficile. alcuni furono invitati a **trattarsi con comprensione**.",
+          "loro **studiarono più a lungo** per la prova successiva degli altri."
+        ]
+      },
+      "pt-BR": {
+        "titre": "culpa não motiva.",
+        "paragraphes": [
+          "você acha que se for duro com você **vai melhorar mais**.",
+          "em berkeley, estudantes foram mal num teste difícil. alguns foram incentivados a **se tratar com compreensão**.",
+          "esses **estudaram por mais tempo** pra próxima prova do que os outros."
+        ]
+      },
+      "de": {
+        "titre": "schuld bremst.",
+        "paragraphes": [
+          "du glaubst, wenn du hart zu dir bist, **wirst du besser**.",
+          "in berkeley fielen studierende durch einen schweren test. manche ermutigte man, **verständnisvoll mit sich umzugehen**.",
+          "sie **lernten länger** für den nächsten test als die anderen."
+        ]
+      },
+      "ro": {
+        "titre": "vina nu motivează.",
+        "paragraphes": [
+          "crezi că dacă ești dur cu tine **o să progresezi mai mult**.",
+          "la berkeley, niște studenți au picat un test greu. unii au fost încurajați **să se trateze cu înțelegere**.",
+          "ei **au învățat mai mult timp** pentru testul următor decât ceilalți."
+        ]
+      },
+      "hu": {
+        "titre": "a bűntudat fékez.",
+        "paragraphes": [
+          "azt hiszed, ha szigorú vagy magaddal, **többet fejlődsz**.",
+          "a berkeley-n diákok megbuktak egy nehéz teszten. néhányukat arra biztatták, hogy **megértően bánjanak magukkal**.",
+          "ők **tovább tanultak** a következő tesztre, mint a többiek."
+        ]
+      },
+      "es-419": {
+        "titre": "la culpa no motiva.",
+        "paragraphes": [
+          "crees que si eres duro contigo **mejorarás más**.",
+          "en berkeley, unos estudiantes suspendieron un test difícil. a unos les animaron a **tratarse con comprensión**.",
+          "esos **estudiaron más tiempo** para la siguiente prueba que los demás."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s31-donut.jpg"
+        },
+        {
+          "image": "images/photos/s31-manos.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no tires la toalla",
+        "paragraphes": [
+          "en un estudio, unas personas a dieta comieron **un dónut**. a algunas les dijeron que **no se castigaran**, que a todos les pasa.",
+          "después **comieron menos dulces** que las que no oyeron nada.",
+          "un fallo no es el fin: **es solo un fallo**."
+        ]
+      },
+      "fr": {
+        "titre": "ne jette pas l'éponge",
+        "paragraphes": [
+          "dans une étude, des gens au régime ont mangé **un donut**. à certains, on a dit de **ne pas s'en vouloir**, que ça arrive à tout le monde.",
+          "ensuite, **ils ont mangé moins de bonbons** que ceux qui n'avaient rien entendu.",
+          "un raté n'est pas la fin: **c'est juste un raté**."
+        ]
+      },
+      "it": {
+        "titre": "non gettare la spugna",
+        "paragraphes": [
+          "in uno studio, alcune persone a dieta mangiarono **una ciambella**. ad alcune dissero di **non punirsi**, che succede a tutti.",
+          "dopo **mangiarono meno dolci** di chi non aveva sentito niente.",
+          "uno sbaglio non è la fine: **è solo uno sbaglio**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não joga a toalha",
+        "paragraphes": [
+          "num estudo, pessoas de dieta comeram **um donut**. pra algumas, disseram pra **não se punirem**, que acontece com todo mundo.",
+          "depois **comeram menos doces** do que quem não ouviu nada.",
+          "um erro não é o fim: **é só um erro**."
+        ]
+      },
+      "de": {
+        "titre": "wirf nicht hin",
+        "paragraphes": [
+          "in einer studie aßen menschen auf diät **einen donut**. manchen sagte man, sie sollen **sich nicht fertigmachen**, das passiert allen.",
+          "danach **aßen sie weniger süßes** als die, die nichts gehört hatten.",
+          "ein ausrutscher ist nicht das ende: **nur ein ausrutscher**."
+        ]
+      },
+      "ro": {
+        "titre": "nu arunca prosopul",
+        "paragraphes": [
+          "într-un studiu, niște oameni la dietă au mâncat **o gogoașă**. unora li s-a spus **să nu se pedepsească**, că li se întâmplă tuturor.",
+          "apoi **au mâncat mai puține dulciuri** decât cei care n-au auzit nimic.",
+          "o greșeală nu e sfârșitul: **e doar o greșeală**."
+        ]
+      },
+      "hu": {
+        "titre": "ne add fel",
+        "paragraphes": [
+          "egy kutatásban diétázók megettek **egy fánkot**. néhányuknak azt mondták, **ne büntessék magukat**, ez mindenkivel megesik.",
+          "utána **kevesebb édességet ettek**, mint akik nem hallottak semmit.",
+          "egy hiba nem a vég: **csak egy hiba**."
+        ]
+      },
+      "es-419": {
+        "titre": "no tires la toalla",
+        "paragraphes": [
+          "en un estudio, unas personas a dieta comieron **un dónut**. a algunas les dijeron que **no se castigaran**, que a todos les pasa.",
+          "después **comieron menos dulces** que las que no oyeron nada.",
+          "un fallo no es el fin: **es solo un fallo**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s31-luz.jpg"
+        }
+      ],
+      "es": {
+        "titre": "un hábito amable",
+        "paragraphes": [
+          "tratarte bien también es **darte algo bueno cada día**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "sin presión: **un tema, y a seguir con el día**."
+        ]
+      },
+      "fr": {
+        "titre": "une habitude douce",
+        "paragraphes": [
+          "bien te traiter, c'est aussi **t'offrir un truc bien chaque jour**.",
+          "j'ai remplacé le premier scroll de la journée par **une courte leçon sur Sophia**: 10 minutes et un quiz à la fin.",
+          "sans pression: **un sujet, et la journée continue**."
+        ]
+      },
+      "it": {
+        "titre": "un'abitudine gentile",
+        "paragraphes": [
+          "trattarti bene è anche **darti qualcosa di buono ogni giorno**.",
+          "ho cambiato il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "senza pressione: **un tema, e via con la giornata**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "um hábito gentil",
+        "paragraphes": [
+          "se tratar bem também é **se dar algo bom todo dia**.",
+          "troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "sem pressão: **um tema, e segue o dia**."
+        ]
+      },
+      "de": {
+        "titre": "eine sanfte gewohnheit",
+        "paragraphes": [
+          "gut zu dir sein heißt auch, **dir jeden tag etwas gutes zu gönnen**.",
+          "ich habe das erste scrollen am tag durch **eine kurze lektion in Sophia** ersetzt: 10 minuten und ein quiz am ende.",
+          "ohne druck: **ein thema, und weiter geht der tag**."
+        ]
+      },
+      "ro": {
+        "titre": "un obicei blând",
+        "paragraphes": [
+          "să te tratezi bine înseamnă și **să-ți dai ceva bun în fiecare zi**.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "fără presiune: **o temă, și ziua merge mai departe**."
+        ]
+      },
+      "hu": {
+        "titre": "egy kedves szokás",
+        "paragraphes": [
+          "jól bánni magaddal azt is jelenti, hogy **minden nap adsz magadnak valami jót**.",
+          "a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "nyomás nélkül: **egy téma, és megy tovább a nap**."
+        ]
+      },
+      "es-419": {
+        "titre": "un hábito amable",
+        "paragraphes": [
+          "tratarte bien también es **darte algo bueno cada día**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "sin presión: **un tema, y a seguir con el día**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s31-abrazo.jpg"
+        },
+        {
+          "image": "images/photos/c-7711690523773291798-3-p1.jpg"
+        }
+      ],
+      "es": {
+        "titre": "aprende del error.",
+        "paragraphes": [
+          "en berkeley, unas personas recordaron algo de lo que **se arrepentían**. a unas les pidieron que se hablaran **con comprensión**.",
+          "esas se mostraron **más decididas a cambiar** y a no repetirlo.",
+          "pregúntate **qué le dirías a un amigo**, y dítelo a ti."
+        ]
+      },
+      "fr": {
+        "titre": "apprends de l'erreur.",
+        "paragraphes": [
+          "à berkeley, des gens se sont rappelé quelque chose **qu'ils regrettaient**. on a demandé à certains de se parler **avec bienveillance**.",
+          "ceux-là étaient **plus décidés à changer** et à ne pas recommencer.",
+          "demande-toi **ce que tu dirais à un ami**, et dis-le-toi."
+        ]
+      },
+      "it": {
+        "titre": "impara dall'errore.",
+        "paragraphes": [
+          "a berkeley, alcune persone ricordarono qualcosa di cui **si pentivano**. ad alcune chiesero di parlarsi **con comprensione**.",
+          "quelle erano **più decise a cambiare** e a non ripeterlo.",
+          "chiediti **cosa diresti a un amico**, e dillo a te."
+        ]
+      },
+      "pt-BR": {
+        "titre": "aprende com o erro.",
+        "paragraphes": [
+          "em berkeley, pessoas lembraram de algo de que **se arrependiam**. pediram a algumas que falassem consigo **com compreensão**.",
+          "essas ficaram **mais decididas a mudar** e a não repetir.",
+          "pergunta **o que você diria a um amigo**, e diz pra você."
+        ]
+      },
+      "de": {
+        "titre": "lern aus dem fehler.",
+        "paragraphes": [
+          "in berkeley erinnerten sich menschen an etwas, **das sie bereuten**. manche bat man, **verständnisvoll** mit sich zu reden.",
+          "sie waren **entschlossener, sich zu ändern** und es nicht zu wiederholen.",
+          "frag dich, **was du einem freund sagen würdest**, und sag es dir."
+        ]
+      },
+      "ro": {
+        "titre": "învață din greșeală.",
+        "paragraphes": [
+          "la berkeley, niște oameni și-au amintit ceva **ce regretau**. unora li s-a cerut să-și vorbească **cu înțelegere**.",
+          "aceștia erau **mai hotărâți să se schimbe** și să nu repete.",
+          "întreabă-te **ce i-ai spune unui prieten**, și spune-ți ție."
+        ]
+      },
+      "hu": {
+        "titre": "tanulj a hibából.",
+        "paragraphes": [
+          "a berkeley-n emberek felidéztek valamit, **amit megbántak**. néhányukat arra kérték, hogy **megértően** beszéljenek magukhoz.",
+          "ők **elszántabbak voltak a változásra**, és arra, hogy ne ismételjék meg.",
+          "kérdezd meg, **mit mondanál egy barátnak**, és mondd el magadnak."
+        ]
+      },
+      "es-419": {
+        "titre": "aprende del error.",
+        "paragraphes": [
+          "en berkeley, unas personas recordaron algo de lo que **se arrepentían**. a unas les pidieron que se hablaran **con comprensión**.",
+          "esas se mostraron **más decididas a cambiar** y a no repetirlo.",
+          "pregúntate **qué le dirías a un amigo**, y dítelo a ti."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s31-camino.jpg"
+        }
+      ],
+      "es": {
+        "titre": "trátate como a un amigo.",
+        "paragraphes": [
+          "la dureza **no te hace mejor**: te hace rendirte.",
+          "perdónate un fallo, **sigue al día siguiente** y aprende del error.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **el próximo día que falles**."
+        ]
+      },
+      "fr": {
+        "titre": "traite-toi comme un ami.",
+        "paragraphes": [
+          "la dureté **ne te rend pas meilleur**: elle te fait abandonner.",
+          "pardonne-toi un raté, **continue le lendemain** et apprends de l'erreur.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour **le prochain jour où tu rates**."
+        ]
+      },
+      "it": {
+        "titre": "trattati come un amico.",
+        "paragraphes": [
+          "la durezza **non ti rende migliore**: ti fa mollare.",
+          "perdonati uno sbaglio, **riprendi il giorno dopo** e impara dall'errore.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per **il prossimo giorno in cui sbagli**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "se trata como um amigo.",
+        "paragraphes": [
+          "a dureza **não te faz melhor**: te faz desistir.",
+          "se perdoa por um erro, **continua no dia seguinte** e aprende com ele.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pro **próximo dia em que você errar**."
+        ]
+      },
+      "de": {
+        "titre": "sei dein eigener freund.",
+        "paragraphes": [
+          "härte **macht dich nicht besser**: sie lässt dich aufgeben.",
+          "verzeih dir einen fehler, **mach am nächsten tag weiter** und lern daraus.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für **den nächsten tag, an dem du scheiterst**."
+        ]
+      },
+      "ro": {
+        "titre": "tratează-te ca pe un prieten.",
+        "paragraphes": [
+          "duritatea **nu te face mai bun**: te face să renunți.",
+          "iartă-ți o greșeală, **continuă a doua zi** și învață din ea.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru **următoarea zi în care greșești**."
+        ]
+      },
+      "hu": {
+        "titre": "bánj magaddal barátként.",
+        "paragraphes": [
+          "a szigor **nem tesz jobbá**: feladod tőle.",
+          "bocsásd meg a hibát, **folytasd másnap**, és tanulj belőle.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el **arra a napra, amikor legközelebb hibázol**."
+        ]
+      },
+      "es-419": {
+        "titre": "trátate como a un amigo.",
+        "paragraphes": [
+          "la dureza **no te hace mejor**: te hace rendirte.",
+          "perdónate un fallo, **sigue al día siguiente** y aprende del error.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **el próximo día que falles**."
+        ]
+      }
+    }
+  ]
+}

@@ -89,7 +89,10 @@ export interface ResultatPayer {
   en_attente: number;
   erreurs: number;
   total: number;
-  details: { cle: string; poster_id: string; etat: string; montant?: number; erreur?: string; raison?: string; blocages?: unknown }[];
+  /** 04/12 : lignes de posteurs pas encore prêts chez Mellow, laissées telles quelles pour un passage suivant. */
+  pas_prets?: number;
+  montant_pas_prets?: number;
+  details: { cle: string; poster_id: string; etat: string; montant?: number; erreur?: string; raison?: string; blocages?: unknown; manque?: string[] }[];
 }
 
 /** Aperçu : l'action « payer » SANS executer (rien n'est créé ni payé chez Mellow). */

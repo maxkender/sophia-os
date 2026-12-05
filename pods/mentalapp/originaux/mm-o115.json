@@ -1,0 +1,527 @@
+{
+ "id": "mm-o115",
+ "titre": "Winter blues fixes tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "winter blues fixes, ranked #winterblues #mentalmaxxing #tierlist #mood",
+  "hu": "téli rosszkedv ellen, rangsorolva #tél #mentalmaxxing #tierlist #hangulat",
+  "it": "rimedi alla tristezza invernale, in classifica #inverno #mentalmaxxing #tierlist #umore",
+  "fr": "contre le blues de l’hiver, classé #hiver #mentalmaxxing #tierlist #moral"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/5",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "winter blues",
+   "hu": "téli rosszkedv",
+   "it": "rimedi alla",
+   "fr": "contre le"
+  },
+  "gros": {
+   "en": "fixes",
+   "hu": "ellen",
+   "it": "tristezza",
+   "fr": "blues"
+  },
+  "bas": {
+   "en": "tier list",
+   "hu": "(tier list)",
+   "it": "invernale",
+   "fr": "de l’hiver"
+  },
+  "edition": {
+   "en": "cozy edition",
+   "hu": "cozy kiadás",
+   "it": "edizione cozy",
+   "fr": "édition cocooning"
+  },
+  "par_langue": {
+   "hu": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7686696234672852232/1",
+     "boite": [
+      290,
+      310,
+      500,
+      520
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my fixes",
+  "hu": "értékeld a trükkjeim",
+  "it": "vota i miei rimedi",
+  "fr": "note mes astuces"
+ },
+ "pied": {
+  "en": "how do you survive winter?",
+  "hu": "hogy éled túl a telet?",
+  "it": "come sopravvivi all’inverno?",
+  "fr": "tu survis comment à l’hiver ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "instant mood",
+    "hu": "azonnal jobb",
+    "it": "umore subito",
+    "fr": "moral direct"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      452,
+      245,
+      154,
+      154
+     ],
+     "t": {
+      "en": "morning|sunlight",
+      "hu": "reggeli|napfény",
+      "it": "sole del|mattino",
+      "fr": "soleil|du matin"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "hu": "hosszú séta|a szabadban",
+      "it": "una lunga|passeggiata",
+      "fr": "une longue|marche dehors"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "hu": "súlyzózás",
+      "it": "pesi",
+      "fr": "muscu"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "hu": "működik",
+    "it": "funziona",
+    "fr": "marche"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "hu": "hideg zuhany",
+      "it": "doccia fredda",
+      "fr": "douche froide"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "hu": "kisállat|simogatás",
+      "it": "coccole|al gatto",
+      "fr": "câlins|à l’animal"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "hu": "főzés",
+      "it": "cucinare",
+      "fr": "cuisiner"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "hu": "egy teljes album",
+      "it": "un album intero",
+      "fr": "un album entier"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "hu": "segít",
+    "it": "aiuta",
+    "fr": "aide"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "hu": "gyógytea",
+      "it": "tisana",
+      "fr": "tisane"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "hu": "olvasás",
+      "it": "leggere",
+      "fr": "lire"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "hu": "jóga",
+      "it": "yoga",
+      "fr": "yoga"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "hu": "20 perc|alvás",
+      "it": "pisolino|di 20 min",
+      "fr": "sieste de|20 min"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "hu": "alig",
+    "it": "poco",
+    "fr": "à peine"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "hu": "kávé",
+      "it": "caffè",
+      "fr": "café"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "hu": "egy film",
+      "it": "un film",
+      "fr": "un film"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "hu": "étrend-|kiegészítők",
+      "it": "integratori",
+      "fr": "compléments"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "hu": "online|vásárlás",
+      "it": "shopping|online",
+      "fr": "shopping|en ligne"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes it worse",
+    "hu": "rontja",
+    "it": "peggiora",
+    "fr": "empire"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "hu": "sokáig alvás",
+      "it": "dormire tanto",
+      "fr": "grasse mat’"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "comfort food",
+      "hu": "vigasz-|kaja",
+      "it": "cibo|consolatorio",
+      "fr": "nourriture|réconfort"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "hu": "gaming|egész nap",
+      "it": "gaming|tutto il giorno",
+      "fr": "gaming|toute la journée"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "hu": "youtube-|maraton",
+      "it": "maratona|youtube",
+      "fr": "marathon|youtube"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "hibernation",
+   "hu": "hibernálás",
+   "it": "letargo",
+   "fr": "hibernation"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "hu": "doomscrolling",
+     "it": "doomscrolling",
+     "fr": "scroller sans fin"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "hu": "reels az ágyban",
+     "it": "reel a letto",
+     "fr": "reels au lit"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "hu": "fogadási appok",
+     "it": "app di scommesse",
+     "fr": "applis de paris"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "hu": "a te tipped|(kommenteld)",
+     "it": "la tua scelta|(commenta)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 29/11 : full test, accroche « X tier list », thème blues de l’hiver. Langues en, hu, it, fr ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

@@ -1,0 +1,527 @@
+{
+ "id": "mm-o082",
+ "titre": "Confidence boosters ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "confidence boosters, ranked by what actually lasts #confidence #mentalmaxxing #tierlist #selfimprovement",
+  "pl": "co daje pewność siebie, według tego, co naprawdę zostaje #pewnośćsiebie #mentalmaxxing #tierlist #rozwojosobisty",
+  "hu": "önbizalom-növelők, aszerint, mi marad meg igazán #önbizalom #mentalmaxxing #tierlist #önfejlesztés",
+  "de": "Selbstvertrauen-Booster, danach gerankt, was wirklich bleibt #selbstvertrauen #mentalmaxxing #tierlist #selbstverbesserung"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/1",
+   "boite": [
+    222,
+    402,
+    636,
+    756
+   ]
+  },
+  "haut": {
+   "en": "confidence",
+   "pl": "co daje",
+   "hu": "önbizalom-",
+   "de": "Selbstvertrauen"
+  },
+  "gros": {
+   "en": "boosters",
+   "pl": "pewność",
+   "hu": "növelők",
+   "de": "Booster"
+  },
+  "bas": {
+   "en": "ranked",
+   "pl": "siebie (ranking)",
+   "hu": "rangsorolva",
+   "de": "gerankt"
+  },
+  "edition": {
+   "en": "main character edition",
+   "pl": "edycja główna postać",
+   "hu": "főszereplő kiadás",
+   "de": "Hauptfigur-Edition"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7697820355800370448/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "collage"
+   },
+   "de": {
+    "image": {
+     "src": "7693198322500259090/1",
+     "boite": [
+      265,
+      425,
+      580,
+      815
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my confidence stack",
+  "pl": "oceń mój zestaw",
+  "hu": "értékeld a listám",
+  "de": "bewerte meine Liste"
+ },
+ "pied": {
+  "en": "what made you more confident?",
+  "pl": "co dało ci najwięcej pewności?",
+  "hu": "neked mi adott önbizalmat?",
+  "de": "was hat dir Selbstvertrauen gegeben?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "real confidence",
+    "pl": "prawdziwa pewność",
+    "hu": "igazi önbizalom",
+    "de": "echtes Selbstvertrauen"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "keeping|your word",
+      "pl": "dotrzymywanie|słowa",
+      "hu": "betartani|a szavad",
+      "de": "Wort|halten"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      662,
+      239,
+      102,
+      99
+     ],
+     "t": {
+      "en": "a new PR",
+      "pl": "nowa|życiówka",
+      "hu": "új egyéni|csúcs",
+      "de": "ein neuer|rekord"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "mastering|a skill",
+      "pl": "opanować|umiejętność",
+      "hu": "profi lenni|valamiben",
+      "de": "einen skill|meistern"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pl": "mocne",
+    "hu": "erős",
+    "de": "stark"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "lifting",
+      "pl": "siłownia",
+      "hu": "súlyzózás",
+      "de": "krafttraining"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "pl": "zimny prysznic",
+      "hu": "hideg zuhany",
+      "de": "kalt duschen"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "good sleep",
+      "pl": "dobry sen",
+      "hu": "jó alvás",
+      "de": "guter Schlaf"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      267,
+      239,
+      120,
+      114
+     ],
+     "t": {
+      "en": "a goal|reached",
+      "pl": "osiągnięty|cel",
+      "hu": "elért|cél",
+      "de": "ein ziel|erreicht"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "pl": "solidne",
+    "hu": "stabil",
+    "de": "solide"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "pl": "nowy outfit",
+      "hu": "új szett",
+      "de": "neues Outfit"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "pl": "wędrówka",
+      "hu": "túrázás",
+      "de": "wandern"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pl": "gotowanie",
+      "hu": "főzés",
+      "de": "kochen"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidy desk",
+      "pl": "czyste biurko",
+      "hu": "rendes|íróasztal",
+      "de": "aufgeräumter|tisch"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "fake it",
+    "pl": "udawane",
+    "hu": "kamu",
+    "de": "gespielt"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "ranked wins",
+      "pl": "wygrane|w rankedach",
+      "hu": "ranked győzelmek",
+      "de": "Ranked-Siege"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "pl": "filmiki|motywacyjne",
+      "hu": "motivációs|videók",
+      "de": "Motivations-|videos"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "hype playlist",
+      "pl": "playlista|na hype",
+      "hu": "pörgős playlist",
+      "de": "Motivations-Playlist"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "loud music",
+      "pl": "głośna muzyka",
+      "hu": "hangos zene",
+      "de": "laute musik"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "kills it",
+    "pl": "niszczy",
+    "hu": "rombolja",
+    "de": "zerstört es"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "pl": "sprawdzanie|lajków",
+      "hu": "lájkok|nézése",
+      "de": "Likes|checken"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all night",
+      "pl": "granie|całą noc",
+      "hu": "egész éjjeli|gaming",
+      "de": "nächtelang|zocken"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      597,
+      861,
+      86,
+      84
+     ],
+     "t": {
+      "en": "comparing|on reels",
+      "pl": "porównywanie się|na reelsach",
+      "hu": "méricskélés|a reelseken",
+      "de": "Vergleichen|auf Reels"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "cheat days",
+      "pl": "cheat days",
+      "hu": "cheat days",
+      "de": "cheat days"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "insecure",
+   "pl": "kompleksy",
+   "hu": "bizonytalanság",
+   "de": "Unsicherheit"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "pl": "scroll|o 3 w nocy",
+     "hu": "hajnali 3-as|görgetés",
+     "de": "scrollen|um 3 uhr"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     272,
+     848,
+     91,
+     97
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "hu": "doomscrolling",
+     "de": "Doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     601,
+     847,
+     99,
+     106
+    ],
+    "t": {
+     "en": "junk food",
+     "pl": "fast food",
+     "hu": "gyorskaja",
+     "de": "junkfood"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój wybór|(skomentuj)",
+     "hu": "a te tipped|(kommenteld)",
+     "de": "deine Wahl|(kommentiere)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 20/11 : full test, accroche « X ranked » (forme de @mentalapp), thème confiance (famille mm-o014). Langues en, pl, hu, de ; couverture propre à chaque langue. cta B (dernière case du S+)."
+}

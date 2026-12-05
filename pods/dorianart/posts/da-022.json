@@ -1,0 +1,1097 @@
+{
+ "id": "da-022",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (part 5)",
+  "es-419": "Iceberg de hobbies autistas (parte 5)",
+  "tr": "Otistik hobiler buzdağı (5. bölüm)",
+  "hu": "Autista hobbik jéghegye (5. rész)",
+  "ro": "Icebergul hobby-urilor autiste (partea a 5-a)",
+  "cs": "Ledovec autistických koníčků (5. část)",
+  "sr": "Santa leda autističnih hobija (5. deo)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (μέρος 5)",
+  "it": "Iceberg degli hobby autistici (parte 5)",
+  "de": "Eisberg der autistischen Hobbys (Teil 5)",
+  "lv": "Aisbergs: autistu hobiji (5. daļa)",
+  "pt-BR": "Iceberg de hobbies autistas (parte 5)",
+  "sk": "Ľadovec autistických koníčkov (5. časť)",
+  "hr": "Santa leda autističnih hobija (5. dio)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/perroquet.png": {
+   "musee": "The Met",
+   "id": "192836",
+   "titre": "Parrot",
+   "artiste": "Bow Porcelain Factory",
+   "date": "ca. 1760",
+   "url": "https://www.metmuseum.org/art/collection/search/192836"
+  },
+  "images/objets/lion-bronze.png": {
+   "musee": "The Met",
+   "id": "255397",
+   "titre": "Bronze lion",
+   "artiste": "",
+   "date": "last quarter of the 5th century BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/255397"
+  },
+  "images/objets/mortier-bronze.png": {
+   "musee": "The Met",
+   "id": "460435",
+   "titre": "Mortar",
+   "artiste": "",
+   "date": "18th or 19th century, after a 15th century model",
+   "url": "https://www.metmuseum.org/art/collection/search/460435"
+  },
+  "images/objets/chien-porcelaine.png": {
+   "musee": "The Met",
+   "id": "203393",
+   "titre": "Dog",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "late 19th–early 20th century",
+   "url": "https://www.metmuseum.org/art/collection/search/203393"
+  },
+  "images/objets/dragon-netsuke.png": {
+   "musee": "The Met",
+   "id": "59349",
+   "titre": "Netsuke of Coiled Dragon",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59349"
+  },
+  "images/objets/encrier-2.png": {
+   "musee": "The Met",
+   "id": "4433",
+   "titre": "Inkstand",
+   "artiste": "John Coney",
+   "date": "1710–20",
+   "url": "https://www.metmuseum.org/art/collection/search/4433"
+  },
+  "images/objets/stereoscope.png": {
+   "musee": "The Met",
+   "id": "7901",
+   "titre": "Stereoscope",
+   "artiste": "Alex Beckers",
+   "date": "1859",
+   "url": "https://www.metmuseum.org/art/collection/search/7901"
+  },
+  "images/objets/thermometre.png": {
+   "musee": "The Met",
+   "id": "238980",
+   "titre": "Wall thermometer",
+   "artiste": "",
+   "date": "ca. 1760–70",
+   "url": "https://www.metmuseum.org/art/collection/search/238980"
+  },
+  "images/objets/masque-noh.png": {
+   "musee": "The Met",
+   "id": "60222",
+   "titre": "Noh mask",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60222"
+  },
+  "images/objets/corbeau-okimono.png": {
+   "musee": "The Met",
+   "id": "22176",
+   "titre": "Okimono in the Form of a Raven",
+   "artiste": "Myōchin Munesuke",
+   "date": "early 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/22176"
+  },
+  "images/objets/scarabee-boite.png": {
+   "musee": "The Met",
+   "id": "545202",
+   "titre": "Rhinoceros beetle box",
+   "artiste": "",
+   "date": "332–30 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/545202"
+  }
+ },
+ "notes": "Full test : « Iceberg of Autistic hobbies (part 5) ». Nouveaux objets : perroquet en porcelaine (vers 1760), lion en bronze (Ve s. av. J.-C.), mortier, dragon netsuke. Artura au 3e étage : « art history on artura », cta A. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*part 5"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*parte 5"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*5. bölüm"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*5. rész"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*partea a 5-a"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*5. část"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*5. deo"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*μέρος 5"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*parte 5"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Teil 5"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*5. daļa"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*parte 5"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*5. časť"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*5. dio"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "parrot care",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "lion facts",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "herbalism",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "dogs",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "mythical creatures",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "fountain pens",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "victorian gadgets",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "weather records",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "art history on artura",
+       "image": "artura"
+      },
+      {
+       "t": "noh masks",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "corvid intelligence",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "egyptian amulets",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "cuidar loros",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "leones",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "herbolaria",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "perros",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "criaturas míticas",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "plumas fuente",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "inventos victorianos",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "registro del clima",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "historia del arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "máscaras noh",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencia de cuervos",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "amuletos egipcios",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "papağan bakımı",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "aslanlar",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "bitki bilimi",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "köpekler",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "mitolojik yaratıklar",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "dolma kalemler",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "viktorya icatları",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "hava kayıtları",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "artura'da sanat tarihi",
+       "image": "artura"
+      },
+      {
+       "t": "noh maskeleri",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "karga zekâsı",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "mısır muskaları",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "papagájtartás",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "oroszlánok",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "gyógyfüvek",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "kutyák",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "mitikus lények",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "töltőtollak",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "viktoriánus kütyük",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "időjárás figyelése",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "művészet (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "nó maszkok",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "varjúfélék esze",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "egyiptomi amulettek",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "îngrijit papagali",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "lei",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "plante medicinale",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "câini",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "creaturi mitice",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "stilouri",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "invenții victoriene",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "jurnal meteo",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "istoria artei pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "măști noh",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligența corvidelor",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "amulete egiptene",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "chov papoušků",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "lvi",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "bylinkářství",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "psi",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "bájná stvoření",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "plnicí pera",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "viktoriánské vynálezy",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "záznamy počasí",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "dějiny umění (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "masky nó",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligence krkavcovitých",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "egyptské amulety",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "briga o papagajima",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "lavovi",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "travarstvo",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "psi",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "mitska bića",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "nalivpera",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "viktorijanske sprave",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "praćenje vremena",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "umetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "noh maske",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencija vrana",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "egipatske amajlije",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "φροντίδα παπαγάλου",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "λιοντάρια",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "βοτανολογία",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "σκύλοι",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "μυθικά πλάσματα",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "πένες",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "βικτωριανές εφευρέσεις",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "καταγραφή καιρού",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "τέχνη στο artura",
+       "image": "artura"
+      },
+      {
+       "t": "μάσκες νο",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "νοημοσύνη κορακιών",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "αιγυπτιακά φυλαχτά",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "allevare pappagalli",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "leoni",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "erboristeria",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "cani",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "creature mitiche",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "penne stilografiche",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "invenzioni vittoriane",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "registro meteo",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "maschere nō",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "intelligenza dei corvi",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "amuleti egizi",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Papageien halten",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "Löwen",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "Kräuterkunde",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "Hunde",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "Fabelwesen",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "Füller",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "viktorianische Geräte",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "Wetterbuch",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Nō-Masken",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "Rabenvögel",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "ägyptische Amulette",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "papagaiļu kopšana",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "lauvas",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "augu zinības",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "suņi",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "mītiskas būtnes",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "pildspalvas",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "Viktorijas izgudrojumi",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "laika pieraksti",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "nō maskas",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "vārnu prāts",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "Ēģiptes amuleti",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "cuidar de papagaios",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "leões",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "herbalismo",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "cachorros",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "criaturas míticas",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "canetas tinteiro",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "invenções vitorianas",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "registro do clima",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "máscaras nô",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligência dos corvos",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "amuletos egípcios",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "chov papagájov",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "levy",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "bylinkárstvo",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "psy",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "bájne bytosti",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "plniace perá",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "viktoriánske vynálezy",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "záznamy počasia",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "masky nó",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencia krkavcovitých",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "egyptské amulety",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "briga o papigama",
+       "image": "images/objets/perroquet.png"
+      },
+      {
+       "t": "lavovi",
+       "image": "images/objets/lion-bronze.png"
+      },
+      {
+       "t": "travarstvo",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "psi",
+       "image": "images/objets/chien-porcelaine.png"
+      }
+     ],
+     [
+      {
+       "t": "mitska bića",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "nalivpera",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "viktorijanske naprave",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "bilježenje vremena",
+       "image": "images/objets/thermometre.png"
+      }
+     ],
+     [
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "noh maske",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencija vrana",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "egipatski amuleti",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

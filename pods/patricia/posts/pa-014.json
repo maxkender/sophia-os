@@ -1,0 +1,484 @@
+{
+ "id": "pa-014",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7457556883663047958",
+  "vues": 9986,
+  "publie_le": "2025-01-08",
+  "accroche": "Meilleurs exos quadriceps >>>>>"
+ },
+ "titre": {
+  "fr": "Tu veux des cuisses plus fortes ?",
+  "en": "Want stronger thighs?",
+  "hu": "Erősebb combokat szeretnél?",
+  "sr": "Želiš jače butine?",
+  "it": "Vuoi cosce più forti?",
+  "ro": "Vrei coapse mai puternice?",
+  "pt-BR": "Quer coxas mais fortes?"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance jambes 🦵\n\n#muscu #quadriceps #jambes #salledesport #pourtoi",
+  "en": "save it for your next leg day 🦵\n\n#legday #quads #gymgirl #gym #fyp",
+  "hu": "mentsd el a következő lábedzésedre 🦵\n\n#lábedzés #comb #edzőterem #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening nogu 🦵\n\n#noge #butine #teretana #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento gambe 🦵\n\n#gambe #quadricipiti #palestra #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de picioare 🦵\n\n#picioare #cvadriceps #sala #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de perna 🦵\n\n#pernas #quadriceps #academia #fitness #fyp"
+ },
+ "musique": {
+  "titre": "suono originale",
+  "url": "https://www.tiktok.com/music/original-sound-7417785163075078944"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, au format de sa couverture du 27/01 (« Tu veux… ? Alors essaye ça >>> »), « Tu veux des cuisses plus fortes ? », sur SA séance quadriceps (« Meilleurs exos quadriceps >>>>> », 10 k vues, 08/01/2025). SANS IA : ses 5 slides au pixel près (images/source/7457556883663047958), ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée. Page Calyra ajoutée en 4e, au milieu (« Des jambes qui se construisent ») : les cuisses se renforcent avec la séance et assez de protéines ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7457556883663047958/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7457556883663047958",
+   "slide": 1
+  },
+  "images/source/7457556883663047958/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7457556883663047958",
+   "slide": 2
+  },
+  "images/source/7457556883663047958/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7457556883663047958",
+   "slide": 3
+  },
+  "images/source/7457556883663047958/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7457556883663047958",
+   "slide": 4
+  },
+  "images/source/7457556883663047958/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7457556883663047958",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7457556883663047958/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      60,
+      1045,
+      960,
+      86
+     ],
+     "taille": 66
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      200,
+      1148,
+      680,
+      52
+     ],
+     "taille": 50
+    }
+   ],
+   "fr": {
+    "q": "Tu veux des cuisses plus fortes ?",
+    "a": "Alors essaye ça >>>"
+   },
+   "en": {
+    "q": "Want stronger thighs?",
+    "a": "Then try this >>>"
+   },
+   "hu": {
+    "q": "Erősebb combokat szeretnél?",
+    "a": "Akkor próbáld ki ezt >>>"
+   },
+   "sr": {
+    "q": "Želiš jače butine?",
+    "a": "Onda probaj ovo >>>"
+   },
+   "it": {
+    "q": "Vuoi cosce più forti?",
+    "a": "Allora prova questo >>>"
+   },
+   "ro": {
+    "q": "Vrei coapse mai puternice?",
+    "a": "Atunci încearcă asta >>>"
+   },
+   "pt-BR": {
+    "q": "Quer coxas mais fortes?",
+    "a": "Então tenta isso >>>"
+   }
+  },
+  {
+   "image": "images/source/7457556883663047958/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      503,
+      960,
+      86
+     ],
+     "taille": 74
+    }
+   ],
+   "fr": {
+    "t": "Squat"
+   },
+   "en": {
+    "t": "Squat"
+   },
+   "hu": {
+    "t": "Guggolás"
+   },
+   "sr": {
+    "t": "Čučanj"
+   },
+   "it": {
+    "t": "Squat"
+   },
+   "ro": {
+    "t": "Genuflexiuni"
+   },
+   "pt-BR": {
+    "t": "Agachamento"
+   }
+  },
+  {
+   "image": "images/source/7457556883663047958/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      20,
+      459,
+      960,
+      86
+     ],
+     "taille": 71
+    }
+   ],
+   "fr": {
+    "t": "Hack squat"
+   },
+   "en": {
+    "t": "Hack squat"
+   },
+   "hu": {
+    "t": "Hack guggolás"
+   },
+   "sr": {
+    "t": "Hack čučanj"
+   },
+   "it": {
+    "t": "Hack squat"
+   },
+   "ro": {
+    "t": "Hack squat"
+   },
+   "pt-BR": {
+    "t": "Agachamento hack"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Des jambes qui se construisent",
+    "c": "tes cuisses se renforcent avec la séance et assez de protéines dans tes repas : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Legs that get stronger",
+    "c": "your thighs get stronger with training and enough protein in your meals: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "Erősödő lábak",
+    "c": "a combod edzéssel és elég fehérjével erősödik: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Noge koje jačaju",
+    "c": "butine jačaju treningom i dovoljno proteina u obrocima: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Gambe che si rinforzano",
+    "c": "le cosce si rinforzano con l’allenamento e abbastanza proteine nei pasti: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Picioare care se întăresc",
+    "c": "coapsele se întăresc cu antrenament și destule proteine în mese: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "Pernas que ficam mais fortes",
+    "c": "suas coxas ficam mais fortes com treino e proteína suficiente nas refeições: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7457556883663047958/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      51,
+      453,
+      960,
+      86
+     ],
+     "taille": 73
+    }
+   ],
+   "fr": {
+    "t": "Leg extension"
+   },
+   "en": {
+    "t": "Leg extension"
+   },
+   "hu": {
+    "t": "Lábnyújtás gépen"
+   },
+   "sr": {
+    "t": "Ekstenzija nogu"
+   },
+   "it": {
+    "t": "Leg extension"
+   },
+   "ro": {
+    "t": "Extensii la aparat"
+   },
+   "pt-BR": {
+    "t": "Cadeira extensora"
+   }
+  },
+  {
+   "image": "images/source/7457556883663047958/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      51,
+      460,
+      960,
+      86
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Fentes bulgares"
+   },
+   "en": {
+    "t": "Bulgarian split squats"
+   },
+   "hu": {
+    "t": "Bolgár guggolás"
+   },
+   "sr": {
+    "t": "Bugarski čučanj"
+   },
+   "it": {
+    "t": "Affondi bulgari"
+   },
+   "ro": {
+    "t": "Fandări bulgărești"
+   },
+   "pt-BR": {
+    "t": "Agachamento búlgaro"
+   }
+  }
+ ]
+}

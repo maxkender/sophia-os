@@ -13,6 +13,7 @@ import {
 import {
   assurerDeckApplication,
   DELAI_REESSAI_ECHEC_MS,
+  positionImageNeutre,
   RAISON_BUDGET,
 } from "./deck_application.ts";
 import { ecartsDoublons, estEmpreinte, type PostRecent, type Signature } from "./doublons.ts";
@@ -2394,6 +2395,57 @@ interface SlideLangue {
   position_sophia: boolean;
   /** Contenu livré par un pod : l'image finie de CETTE langue (texte en dur). */
   media_id?: string | null;
+  /**
+   * Deck d'une autre application (deck_application.ts) : la slide source à
+   * cette position faisait la promo d'un concurrent, son image n'est jamais
+   * recopiée (`imageSlidePost`).
+   */
+  image_concurrente?: boolean;
+}
+
+/**
+ * Image et photo d'origine d'une slide du post matérialisé.
+ *
+ * Deck livré (pod) : l'image de la langue prime, et le poster n'a pas de
+ * « photo d'origine » à recopier — tout est déjà sur l'image. Sinon : l'image
+ * résolue de la position (stockée, ou tirée de la banque du label).
+ *
+ * Slide `image_concurrente` dont la position a une image STOCKÉE : cette image
+ * (capture de l'appli concurrente, logo…) n'est jamais reprise. On prend celle
+ * d'une autre slide du même contenu (`positionImageNeutre` : la plus proche,
+ * jamais la couverture), photo d'origine comprise ; aucune → pas d'image
+ * (deck_application.ts refuse déjà un tel contenu en amont). Sans image
+ * stockée, la position est tirée de la banque du label comme avant : rien du
+ * concurrent à fuiter.
+ */
+export function imageSlidePost(
+  s: SlideLangue,
+  structure: readonly SlideStructure[],
+  mediaResolus: ReadonlyMap<number, string | null>,
+  mediaOk: ReadonlySet<string>,
+  concurrentes: ReadonlySet<number> = new Set(),
+): { media_id: string | null; reference_url: string | null } {
+  const position = Number(s.position);
+  const parPos = new Map(structure.map((v) => [Number(v.position), v]));
+  const livree = s.media_id ?? null;
+  let source = parPos.get(position);
+  let mid = livree ?? mediaResolus.get(position) ?? source?.media_id ?? null;
+  if (!livree && s.image_concurrente && source?.media_id) {
+    const neutre = positionImageNeutre(
+      structure.map((v) => ({
+        position: Number(v.position),
+        media_id: mediaResolus.get(Number(v.position)) ?? v.media_id ?? null,
+      })),
+      position,
+      { exclues: concurrentes, utilisable: (id) => mediaOk.has(id) },
+    );
+    source = neutre === null ? undefined : parPos.get(neutre);
+    mid = neutre === null ? null : (mediaResolus.get(neutre) ?? source?.media_id ?? null);
+  }
+  return {
+    media_id: mid && mediaOk.has(mid) ? mid : null,
+    reference_url: livree ? null : (source?.reference_url ?? source?.raw_url ?? null),
+  };
 }
 
 /**
@@ -2437,9 +2489,9 @@ async function materialiserPostDepuisPassage(
     throw new Error("Deck vide — impossible de matérialiser le post");
   }
 
+  // Positions parfois number / parfois string selon JSONB : `imageSlidePost`
+  // normalise la clé.
   const structure = (contenu.structure_slides ?? []) as SlideStructure[];
-  // Positions parfois number / parfois string selon JSONB → clé normalisée.
-  const parPos = new Map(structure.map((s) => [Number(s.position), s]));
 
   const { parPos: mediaResolus, logs: visuelsLogs } = await resoudreVisuelsAssignation(
     supabase,
@@ -2505,19 +2557,20 @@ async function materialiserPostDepuisPassage(
     .single();
   if (errP || !post) throw errP ?? new Error("Création post pont échouée");
 
+  // Slides dont l'image source montre un concurrent : jamais données en
+  // remplacement à une autre.
+  const concurrentes = new Set(
+    args.slides.filter((s) => s.image_concurrente).map((s) => Number(s.position)),
+  );
   const rows = args.slides.map((s) => {
-    const visuel = parPos.get(Number(s.position));
-    // Deck livré (pod) : l'image de la langue prime, et le poster n'a pas de
-    // « photo d'origine » à recopier — tout est déjà sur l'image.
-    const livree = s.media_id ?? null;
-    const mid = livree ?? mediaResolus.get(Number(s.position)) ?? visuel?.media_id ?? null;
+    const image = imageSlidePost(s, structure, mediaResolus, mediaOk, concurrentes);
     return {
       post_id: post.id,
       position: Number(s.position),
-      media_id: mid && mediaOk.has(mid) ? mid : null,
+      media_id: image.media_id,
       texte_overlay: s.texte_overlay ?? "",
       position_sophia: Boolean(s.position_sophia),
-      reference_url: livree ? null : (visuel?.reference_url ?? visuel?.raw_url ?? null),
+      reference_url: image.reference_url,
     };
   });
 

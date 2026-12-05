@@ -78,6 +78,8 @@ import {
   type TypeEmailParcours,
   type TypeParcours,
 } from "../_shared/parcours_ruul.ts";
+import { ligneParcours, MODELE_V2, roleParcoursV2, v2Actif, variablesV2 } from "../_shared/relances_v2.ts";
+import { compagnonsV2, gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { partiesLocales as partiesParis } from "../_shared/relances.ts";
 import { motDePasseRecrue } from "../_shared/mot_de_passe.ts";
 import { emailRattrapage, estPret as estPretRattrapage, etapesFaites, type SituationRattrapage } from "../_shared/rattrapage_ruul.ts";
@@ -114,6 +116,7 @@ import {
   typeWhatsAppRelance,
 } from "../_shared/relance_cohorte.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { nePlusContacter } from "../_shared/stop.ts";
 
 const URL_FONCTION = "https://mbikecieskoobeizixig.supabase.co/functions/v1/ruul";
 
@@ -1560,6 +1563,9 @@ async function parcours(supabase: Supabase, forcer: boolean, simuler = false, pl
   // 25/11 : les posteurs de Join dont Join fait les rappels (ses étapes sont sautées ici).
   const join = await voixJoin(supabase);
   const maintenant = new Date();
+  // 04/12 : le réglage relances_v2 (absent ou off : rien ne change).
+  const reglageV2 = await lireRelancesV2(supabase);
+  const v2On = v2Actif(reglageV2);
   const bilan: Record<string, unknown>[] = [];
   for (const e of data) {
     if (deCote.has(e.poster_id)) continue;
@@ -1575,8 +1581,37 @@ async function parcours(supabase: Supabase, forcer: boolean, simuler = false, pl
       if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: true, simulation: true, attend: "fenêtre 9 h–20 h" });
       continue;
     }
+    // 04/12 : Mellow (relance aussi pour les posteurs de Join) : jamais un email à un posteur « ne plus contacter »
+    // (lu par le posteur, en plus du refus par adresse à l'envoi). La carte n'est pas un email.
+    if (mellowP && d.type !== "carte_mellow" && await nePlusContacter(supabase, e.poster_id)) {
+      if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: false, simulation: true, bloque: "ne plus contacter" });
+      continue;
+    }
+    // 04/12 (relances v2 sur on) : « you start tomorrow » part du calendrier v2 (toutes plateformes, tous canaux) ;
+    // une relance suit la règle commune (une par jour tous canaux, heures du posteur, 3 sans réaction) et part aussi
+    // sur WhatsApp. Réglage relances_v2 éteint : rien ne change.
+    const roleV2 = v2On ? roleParcoursV2(d.type) : "hors";
+    if (roleV2 === "remplace") {
+      if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: false, simulation: true, bloque: "relances v2 : remplacé par le calendrier" });
+      continue;
+    }
+    if (roleV2 === "relance") {
+      const refusV2 = await gardeGlobaleV2(supabase, { posterId: e.poster_id, categorie: "relance", maintenant, reglage: reglageV2, signaler: !simuler });
+      if (refusV2) {
+        if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: false, simulation: true, bloque: `relances v2 : ${refusV2}` });
+        continue;
+      }
+    }
     if (simuler) { bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: true, simulation: true }); continue; }
-    bilan.push(await executer(supabase, e, d, slack, v2));
+    const fait = await executer(supabase, e, d, slack, v2);
+    if (roleV2 === "relance" && fait.ok) {
+      const c = await compagnonsV2(supabase, {
+        posterId: e.poster_id, prenom: e.prenom, type: `parcours_${d.type}`, periode: d.cle, objet: "", corps: "",
+        modele: MODELE_V2.setup, variables: variablesV2(e.prenom, ligneParcours(d.type)), dejaCanaux: ["email"], reglage: reglageV2,
+      }).catch((err) => ({ partis: [] as string[], erreurs: [messageErreur(err)] }));
+      fait.compagnons = c;
+    }
+    bilan.push(fait);
   }
   return {
     ok: true, posteurs: (data ?? []).length, envoyes: bilan.filter((b) => b.ok).length, echecs: bilan.filter((b) => !b.ok).length,

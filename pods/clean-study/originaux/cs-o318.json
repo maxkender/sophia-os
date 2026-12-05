@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o318",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "58b3743e-abb6-45bc-ac94-b3c256eb0212",
+  "titre": "how i survived school with no friends (real advice, no bs) #studytok #school #highschool",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [
+    "58b3743e-abb6-45bc-ac94-b3c256eb0212"
+  ],
+  "notes": "Déclinaison G2 de 58b3743e (génération 1, issu de notre cs-o181), ligne 1 de la boîte, 3e et dernière déclinaison de la famille. Accroche reformulée, différente de cs-o294 et cs-o307. Conseils neufs. Fin rassurante gardée. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "69fa13a1",
+      "texte_overlay": "𐐪 𐑂 how i survived school with no friends\n(real advice, no bs) 𐐪 𐑂",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "9014bf9a",
+      "texte_overlay": "1) have a lunch routine\nlibrary on mondays, a walk on tuesdays. no awkward waiting.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f7963267",
+      "texte_overlay": "2) compliment something specific\n\"i love your notes\" opens doors.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "86f63c27",
+      "texte_overlay": "3) volunteer for small jobs\nhanding out sheets, helping set up. people notice.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "e34cf1d4",
+      "texte_overlay": "4) bring something interesting to say\nthe one who gets the references is easy to talk to.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "4) bring something interesting to say\na few minutes a day on a micro-learning app like the Sophia app.\nthe one who gets the references is easy to talk to."
+    },
+    {
+      "position": 6,
+      "media_id": "d7464d23",
+      "texte_overlay": "5) be patient\nfriendships often start in the second term.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "6dc78c03",
+      "texte_overlay": "and if it feels heavy, talk to an adult you trust.\nyou don't have to carry it alone.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

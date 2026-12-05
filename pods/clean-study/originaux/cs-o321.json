@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o321",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "cb94145d-b8cd-4ebd-b422-5ed4d2a4502b",
+  "titre": "how i study in a room i share with my sibling #studytok #studytips #school",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [
+    "cb94145d-b8cd-4ebd-b422-5ed4d2a4502b"
+  ],
+  "notes": "Déclinaison G1 de cb94145d (notre full test cs-o252, devenu gagnant), ligne 4 de la boîte, 1re déclinaison de la famille. Accroche du parent mot pour mot. Gestes neufs, aucun de cs-o252. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "896bd3c9",
+      "texte_overlay": "how i study in a room\ni share with my sibling",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "7d813f63",
+      "texte_overlay": "we share a calendar on the door.\nmy test days, their test days.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "3004ce25",
+      "texte_overlay": "the desk is mine from 5 to 6.\nthen it's theirs.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f9a9dcdc",
+      "texte_overlay": "my books live in one box.\nnothing gets mixed up.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f76eb4ce",
+      "texte_overlay": "when they need noise, i go to the kitchen table.\nno arguing.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1587c202",
+      "texte_overlay": "we end the day with one fun fact each.\nwe both get the references now.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "we end the day with one fun fact each,\nfrom a micro-learning app like the Sophia app.\nwe both get the references now."
+    },
+    {
+      "position": 7,
+      "media_id": "68523455",
+      "texte_overlay": "and we help each other.\nthey quiz me, i quiz them.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

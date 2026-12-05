@@ -17,7 +17,8 @@
   "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí",
   "lv": "10/10 prasmes, ko skola tev nemāca",
   "hr": "Vještine 10/10 koje te škola nikad neće naučiti",
-  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła"
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła",
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta"
  },
  "legendes": {
   "fr": "Compétences 10/10 que l'école ne t'apprend pas #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -35,13 +36,14 @@
   "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "lv": "10/10 prasmes, ko skola tev nemāca #mācītiestiktokā #pašattīstība #prasmes",
   "hr": "Vještine 10/10 koje te škola nikad neće naučiti #učinatiktoku #osobnirazvoj #vještine",
-  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła #uczsięnatiktoku #rozwójosobisty #umiejętności"
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr, sans post source) : « Compétences 10/10 que l'école ne t'apprend pas », couverture sur son décor (4 lignes noir/brun, 3 en turc). 5 compétences de vie universelles (changer une roue, réussir un entretien, gérer son stress, lire deux fois plus vite, apprendre à coder), vraies vidéos natives dans les 8 langues. Sophia en étape 4 sur 7 (cta B : « COMBLER / SES LACUNES »). Rattrapage es-419, sk, lv du 28/11 : vidéos natives, cta B. hr/pl (29/11) : vidéos natives (AutoMarket.hr, HZZ, Adela Franceković, srednjaHR, ItMentorstva ; ForumWiedzy, Alex Barszczewski, Joanna Dronka, Paweł Regiec, Kropka308), cta B.",
+ "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr, sans post source) : « Compétences 10/10 que l'école ne t'apprend pas », couverture sur son décor (4 lignes noir/brun, 3 en turc). 5 compétences de vie universelles (changer une roue, réussir un entretien, gérer son stress, lire deux fois plus vite, apprendre à coder), vraies vidéos natives dans les 8 langues. Sophia en étape 4 sur 7 (cta B : « COMBLER / SES LACUNES »). Rattrapage es-419, sk, lv du 28/11 : vidéos natives, cta B. hr/pl (29/11) : vidéos natives (AutoMarket.hr, HZZ, Adela Franceković, srednjaHR, ItMentorstva ; ForumWiedzy, Alex Barszczewski, Joanna Dronka, Paweł Regiec, Kropka308), cta B. Rattrapage fi 05/12 : cta B, vidéos finnoises natives.",
  "slides": [
   {
    "type": "couverture",
@@ -388,6 +390,28 @@
      {
       "t": "SZKOŁA",
       "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 111
+     },
+     {
+      "t": "JOITA KOULU",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "EI SINULLE",
+      "cap": 120
+     },
+     {
+      "t": "OPETA",
+      "cap": 283,
       "couleur": "brun"
      }
     ]
@@ -762,6 +786,29 @@
     "sous": [
      "30 min nauki"
     ]
+   },
+   "fi": {
+    "titre": [
+     "VAIHDA",
+     [
+      {
+       "t": "RENGAS",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CLhwPcy0OzA",
+     "titre": "Auton renkaiden vaihto – näin näppärästi teet sen itse",
+     "chaine": "MartatTV",
+     "vues": "34 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "1:56",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
    }
   },
   {
@@ -1133,6 +1180,29 @@
     "sous": [
      "2-3 godziny nauki"
     ]
+   },
+   "fi": {
+    "titre": [
+     "ONNISTU",
+     [
+      {
+       "t": "TYÖHAASTATTELUSSA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gvbkEx-z0Wg",
+     "titre": "Miten onnistua työhaastattelussa? 🏆 Katso vinkit, joilla teet vaikutuksen 💪 Duunivinkit",
+     "chaine": "Duunivinkit",
+     "vues": "40 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l_xtCzXSJBPGeZhiq8wX3IrjHglpzP_aO-kDBH4vynfg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1472,6 +1542,27 @@
     },
     "sous": [
      "5 min dziennie"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TÄYTÄ",
+     [
+      {
+       "t": "TIETOAUKKOSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -1844,6 +1935,29 @@
     "sous": [
      "Trening przez kilka dni"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "HALLITSE",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "STRESSIÄSI"
+    ],
+    "video": {
+     "id": "UUFHG2xuRw8",
+     "titre": "Stressin hallinta - Näin voit kehittää stressin sietokykyäsi | Duunitori",
+     "chaine": "Duunitori",
+     "vues": "5,5 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lvb9IzAoVVZRZdnuQwjEth4jSBla2ksh7YJhZitu9lvIo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "harjoittelua useana päivänä"
+    ]
    }
   },
   {
@@ -2215,6 +2329,29 @@
     "sous": [
      "≈ 10 godzin nauki"
     ]
+   },
+   "fi": {
+    "titre": [
+     "LUE",
+     [
+      {
+       "t": "KAKSI KERTAA NOPEAMMIN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CngLNwbKT1U",
+     "titre": "Pikalukeminen I, nopeustesti",
+     "chaine": "Ilkka Liukas",
+     "vues": "374 katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "1:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9eP2DubxGqWrnoBD9xLCpqSFq0S7tES0l_sdqEjFQAA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -2585,6 +2722,29 @@
     },
     "sous": [
      "≈ 100 godzin nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "KOODAAMAAN",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OfoMoRdVZRE",
+     "titre": "OPITAAN KOODAAMAAN! - Ohjelmointia aloittelijoille - osa 1",
+     "chaine": "Koodikööri",
+     "vues": "2,8 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "20:20",
+     "avatar": "https://yt3.ggpht.com/YIXilAUIhj132AWq273WGfNi5LrRZDFaJVWrtLgncycRfTImSGRSzndX5IHEQamJIGF6LoFzGcQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 tuntia opetteluun"
     ]
    }
   }

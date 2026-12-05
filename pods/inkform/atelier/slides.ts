@@ -54,16 +54,28 @@ export type Zone = {
   /** `texte` : en gras (Nunito Sans 700). */
   gras?: boolean;
   /** `texte` : "gris" (défaut) ou "bordeaux" ; `titre` : la couleur des mots hors `{…}` ("bordeaux" par défaut, ou "rose", "noir"). */
-  couleur?: "gris" | "bordeaux" | "rose" | "noir";
+  couleur?: "gris" | "bordeaux" | "rose" | "noir" | `#${string}`;
   /** `titre` / `item` : resserre la police à l'horizontale (0,8 : 80 % de sa largeur), pour son titre de couverture plus étroit qu'Abril Fatface. */
   etroit?: number;
   /** `titre` / `item` : garder la casse du texte (un nom d'appli : « Calyra »). */
   casse?: "libre";
   /** Une autre de ses polices : "serif" (le titre de sa couverture), "etiquette" (ses étiquettes noires), "titre" (une pastille en capitales condensées). */
-  police?: "serif" | "etiquette" | "titre";
+  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto" | "semi-800" | "semi-900" | "source" | "poppins";
+  /** L'espacement des lettres, en part de la taille (ses pastilles espacées : 0,12). */
+  espace?: number;
+  /** Aucun retour à la ligne automatique : seulement les `\n` (ses listes à puces, une ligne par puce). */
+  fixe?: boolean;
+  /** Où écrire, si ce n'est pas la zone effacée (`box`) : ses petites notes inclinées, une ligne sur une pastille. */
+  ecrit?: [number, number, number, number];
+  /** La plus petite taille permise, en part de la taille de départ (sinon celle du type). */
+  min?: number;
+  /** L'effacement en fondu d'un bord à l'autre (son fond en léger dégradé). */
+  lisse?: boolean;
+  /** Sa pastille redessinée sous le texte (la zone effacée la couvre en entier) : sa forme, sa couleur. */
+  pilule?: { box: [number, number, number, number]; couleur: string };
   /** `pastille` : la hauteur de la pastille (la sienne fait 54 px). */
   hauteur?: number;
-  /** `calyra` : inclinaison en degrés. */
+  /** `calyra`, et un texte (ses petites notes manuscrites) : inclinaison en degrés. */
   rotation?: number;
   /** `titre` / `item` : l'interligne, en part de la taille (0,9 par défaut pour un titre) ; à desserrer quand
    *  les accents d'une ligne (Á, Ö) touchent la ligne du dessus ou qu'un Ș, Ț ou Ç touche celle du dessous. */
@@ -94,6 +106,8 @@ export type Post = {
   /** D'où vient chaque slide : son post, sa slide. */
   images?: Record<string, Source>;
   slides: Slide[];
+  /** La qualité JPEG du rendu (88 par défaut) : à baisser pour un long post, que le dépôt tienne. */
+  qualite?: number;
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
 };
@@ -157,22 +171,49 @@ function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: nu
   ctx.closePath();
 }
 
-/** Chaque rangée de la zone reprend la couleur de ses bords (son fond crème). */
-function effacer(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+/** Chaque rangée de la zone reprend la couleur de ses bords (son fond crème) ; `lisse` : en fondu du bord gauche au bord droit (son fond en léger dégradé). */
+function effacer(ctx: Ctx, [x, y, l, h]: Zone["box"], lisse = false) {
   const img = ctx.getImageData(x, y, l, h);
   const d = img.data;
+  const lum = (p: number[]) => 0.3 * p[0] + 0.59 * p[1] + 0.11 * p[2];
+  // Pour chaque rangée : la couleur de chaque bord (médiane de 4 px), et la médiane des 8.
+  const rangs = [];
   for (let j = 0; j < h; j++) {
     const px: number[][] = [];
     for (const i of [0, 1, 2, 3, l - 4, l - 3, l - 2, l - 1]) {
       const k = (j * l + i) * 4;
       px.push([d[k], d[k + 1], d[k + 2]]);
     }
-    // La médiane des bords (un bord qui touche une illustration ne compte pas plus que les autres).
-    const m = (c: number) => px.map((p) => p[c]).sort((a, b) => a - b)[Math.floor(px.length / 2)];
-    const [r, g, b] = [m(0), m(1), m(2)];
+    const m = (ps: number[][], c: number) => ps.map((p) => p[c]).sort((a, b) => a - b)[Math.floor(ps.length / 2)];
+    const med8 = [0, 1, 2].map((c) => m(px, c));
+    const cg = [0, 1, 2].map((c) => m(px.slice(0, 4), c)), cd = [0, 1, 2].map((c) => m(px.slice(4), c));
+    // Un bord qui touche une illustration (bien plus sombre que l'autre) ne compte pas : le fond de l'autre bord.
+    const ecart = lum(cg) - lum(cd);
+    const [ga, da] = ecart > 12 ? [cg, cg] : ecart < -12 ? [cd, cd] : [cg, cd];
+    rangs.push({ med8, ga, da });
+  }
+  if (lisse) {
+    // Une rangée dont les deux bords touchent un dessin (plus sombre que le fond de la zone) prend la rangée valable la plus proche.
+    const fond = rangs.map((r) => Math.max(lum(r.ga), lum(r.da))).sort((a, b) => a - b)[Math.floor(h * 0.75)];
+    const ok = rangs.map((r) => Math.max(lum(r.ga), lum(r.da)) >= fond - 14);
+    for (let j = 0; j < h; j++) {
+      if (ok[j]) continue;
+      for (let e = 1; e < h; e++) {
+        if (j - e >= 0 && ok[j - e]) { rangs[j] = rangs[j - e]; break; }
+        if (j + e < h && ok[j + e]) { rangs[j] = rangs[j + e]; break; }
+      }
+    }
+  }
+  for (let j = 0; j < h; j++) {
+    const { med8, ga, da } = rangs[j];
     for (let i = 0; i < l; i++) {
       const k = (j * l + i) * 4;
-      d[k] = r; d[k + 1] = g; d[k + 2] = b;
+      if (lisse) {
+        const t = l > 1 ? i / (l - 1) : 0;
+        for (let c = 0; c < 3; c++) d[k + c] = Math.round(ga[c] * (1 - t) + da[c] * t);
+      } else {
+        d[k] = med8[0]; d[k + 1] = med8[1]; d[k + 2] = med8[2];
+      }
     }
   }
   ctx.putImageData(img, x, y);
@@ -234,12 +275,12 @@ function coupe(ctx: Ctx, texte: string, max: number): string[] {
   };
   return reporte(reporte(out, "{", "}"), "**", "**");
 }
-function ajuste(ctx: Ctx, st: Style, texte: string, depart: number, l: number, h: number, ou: string, police_ = st.police, etroit = 1): { taille: number; lignes: string[] } {
+function ajuste(ctx: Ctx, st: Style, texte: string, depart: number, l: number, h: number, ou: string, police_ = st.police, etroit = 1, fixe = false): { taille: number; lignes: string[] } {
   // Un texte resserré à l'horizontale (`etroit`) tient dans une ligne 1/etroit fois plus large.
   const lt = l / etroit;
   for (let t = depart; t >= depart * st.min; t -= Math.max(0.5, depart * 0.015)) {
     police(ctx, police_, t, st.espace);
-    const ls = coupe(ctx, texte, lt);
+    const ls = fixe ? texte.split("\n") : coupe(ctx, texte, lt);
     if (!ls.some((x) => ctx.measureText(nu(x)).width > lt) && ls.length <= st.lignes && (ls.length - 1) * t * st.pas + t * 0.95 <= h) return { taille: t, lignes: ls };
   }
   throw new Error(`${ou} : « ${texte.slice(0, 80)} » ne tient pas dans sa zone (${l} × ${h}), même réduit à ${Math.round(st.min * 100)} %`);
@@ -311,6 +352,25 @@ async function caseCalyra(ctx: Ctx, [x, y, l, h]: Zone["box"], t: TexteCalyra, r
   ctx.restore();
 }
 
+/** Son petit cœur au trait (« ♡ »), posé sur la ligne de base ; rend la place qu'il prend. */
+function coeur(ctx: Ctx, x: number, base: number, taille: number, couleur: string): number {
+  const w = taille * 0.72;
+  const cx = x + w / 2 + taille * 0.04;
+  const cy = base - taille * 0.3;
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(cx, cy + 0.42 * w);
+  ctx.bezierCurveTo(cx - 0.62 * w, cy, cx - 0.42 * w, cy - 0.58 * w, cx, cy - 0.22 * w);
+  ctx.bezierCurveTo(cx + 0.42 * w, cy - 0.58 * w, cx + 0.62 * w, cy, cx, cy + 0.42 * w);
+  ctx.closePath();
+  ctx.strokeStyle = couleur;
+  ctx.lineWidth = Math.max(1.5, taille * 0.065);
+  ctx.lineJoin = "round";
+  ctx.stroke();
+  ctx.restore();
+  return w + taille * 0.08;
+}
+
 /** Une zone pixellisée : une marque lisible. */
 function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   const pas = 14;
@@ -340,7 +400,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.drawImage(src, 0, 0);
   const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
-    const [x, y, l, h] = z.box;
+    let [x, y, l, h] = z.box;
     if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "flou") {
       flouter(ctx, z.box);
@@ -351,13 +411,25 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       await caseCalyra(ctx, z.box, t.carte!, z.rotation ?? 0);
       continue;
     }
-    effacer(ctx, z.box);
+    effacer(ctx, z.box, z.lisse);
     if (z.type === "efface") continue;
+    if (z.pilule) {
+      // Ses pastilles aux bords flous : le rose posé deux fois, la seconde adoucie.
+      const [px, py, pl, ph] = z.pilule.box;
+      ctx.save();
+      ctx.fillStyle = z.pilule.couleur;
+      ctx.shadowColor = z.pilule.couleur;
+      ctx.shadowBlur = 4;
+      rectArrondi(ctx, px, py, pl, ph, ph / 2);
+      ctx.fill();
+      ctx.restore();
+    }
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = z.pas ? { ...STYLE[z.type], pas: z.pas } : STYLE[z.type];
+    const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}), ...(z.fixe ? { lignes: 20 } : {}), ...(z.min ? { min: z.min } : {}) };
     if (st.majuscules && z.casse !== "libre") texte = texte.toLocaleUpperCase(langue);
-    const nomPolice = z.police === "serif" ? POLICE.serif : z.police === "etiquette" ? POLICE.etiquette : z.police === "titre" ? POLICE.titre : z.type === "texte" && z.gras ? POLICE.gras : st.police;
+    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, "semi-800": POLICE.semi800, "semi-900": POLICE.semi900, source: z.gras ? POLICE.sourceGras : POLICE.source, poppins: POLICE.poppins, nunito: z.gras ? POLICE.gras : POLICE.texte };
+    const nomPolice = z.police ? AUTRES[z.police] : z.type === "texte" && z.gras ? POLICE.gras : st.police;
     if (z.type === "pastille") {
       // Sa pastille rose, redessinée à la largeur du texte, calée à gauche.
       const ph = z.hauteur ?? 54;
@@ -377,7 +449,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       continue;
     }
     const k = z.etroit ?? 1;
-    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`, nomPolice, k);
+    [x, y, l, h] = z.ecrit ?? z.box;
+    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`, nomPolice, k, z.fixe);
+    if (z.rotation) {
+      ctx.save();
+      ctx.translate(x + l / 2, y + h / 2);
+      ctx.rotate((z.rotation * Math.PI) / 180);
+      ctx.translate(-(x + l / 2), -(y + h / 2));
+    }
     police(ctx, nomPolice, r.taille, st.espace);
     const pasL = r.taille * st.pas;
     const hautLettre = z.type === "texte" ? 0.74 : 0.7;
@@ -385,7 +464,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const vertical = z.vertical ?? (z.type === "texte" ? "haut" : "centre");
     const haut = vertical === "haut" ? y : vertical === "bas" ? y + h - bloc : y + (h - bloc) / 2;
     const base0 = haut + r.taille * hautLettre;
-    const base = z.couleur === "noir" ? C.noir : z.type === "titre" ? (z.couleur === "rose" ? C.rose : C.bordeaux) : z.type === "item" ? C.bordeaux : z.couleur === "bordeaux" ? C.bordeaux : C.gris;
+    const base = z.couleur?.startsWith("#") ? z.couleur : z.couleur === "noir" ? C.noir : z.type === "titre" ? (z.couleur === "rose" ? C.rose : C.bordeaux) : z.type === "item" ? C.bordeaux : z.couleur === "bordeaux" ? C.bordeaux : C.gris;
     for (const [i, ln] of r.lignes.entries()) {
       const largeur = ctx.measureText(nu(ln)).width * k;
       let lx = z.align === "centre" ? x + (l - largeur) / 2 : x;
@@ -393,20 +472,28 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       // `{…}` : l'autre couleur du titre ; `**…**` : en gras bordeaux dans un texte.
       const parts = z.type === "texte" ? morceaux(ln.replace(/[{}]/g, ""), "**", "**") : morceaux(ln.replace(/\*\*/g, ""), "{", "}");
       for (const p of parts) {
-        if (z.type === "texte") police(ctx, p.marque ? POLICE.gras : nomPolice, r.taille, st.espace);
+        if (z.type === "texte") police(ctx, p.marque ? (z.police === "source" ? POLICE.sourceGras : POLICE.gras) : nomPolice, r.taille, st.espace);
         else police(ctx, nomPolice, r.taille, st.espace);
         ctx.fillStyle = p.marque ? (z.type === "texte" ? C.bordeaux : base === C.rose ? C.bordeaux : C.rose) : base;
-        if (k !== 1) {
-          ctx.save();
-          ctx.translate(lx, ly);
-          ctx.scale(k, 1);
-          ctx.fillText(p.t, 0, 0);
-          ctx.restore();
-        } else ctx.fillText(p.t, lx, ly);
-        lx += ctx.measureText(p.t).width * k;
+        // « ♡ » : son petit cœur au trait, dessiné (aucune de ses polices ne l'a).
+        for (const [j, bout] of p.t.split("♡").entries()) {
+          if (j > 0) lx += coeur(ctx, lx, ly, r.taille, ctx.fillStyle as string);
+          if (!bout) continue;
+          if (k !== 1) {
+            ctx.save();
+            ctx.translate(lx, ly);
+            ctx.scale(k, 1);
+            ctx.fillText(bout, 0, 0);
+            ctx.restore();
+          } else ctx.fillText(bout, lx, ly);
+          lx += ctx.measureText(bout).width * k;
+        }
       }
     }
+    if (z.rotation) ctx.restore();
     ctx.letterSpacing = "0px";
   }
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 88));
+  // Qualité 88 ; un long post (14 slides × 7 langues) en demande moins (`qualite`) : la fonction `pods`
+  // refuse un corps trop lourd (HTTP 546, vers 30 Mo).
+  return retirerMetadonnees(c.toBuffer("image/jpeg", post.qualite ?? 88));
 }

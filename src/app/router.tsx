@@ -61,6 +61,7 @@ import { AdminPostersPage } from "@/pages/admin/AdminPostersPage";
 import { AdminBibliothequePage } from "@/pages/admin/AdminBibliothequePage";
 import { AdminUgcIaPage } from "@/pages/admin/AdminUgcIaPage";
 import { AdminMotionPage } from "@/pages/admin/AdminMotionPage";
+import { AdminVideosPage } from "@/pages/admin/AdminVideosPage";
 import { AdminReglagesPage } from "@/pages/admin/AdminReglagesPage";
 import { AdminRepartitionPage } from "@/pages/admin/AdminRepartitionPage";
 import { AdminChainePage } from "@/pages/admin/AdminChainePage";
@@ -211,6 +212,8 @@ export function AppRouter() {
               <Route path="/admin/ugc-ia" element={<AdminUgcIaPage />} />
               {/* 6/11 : Motion, vidéos explicatives en papier découpé dans chaque langue (moteur Claude Code), hors podz. */}
               <Route path="/admin/motion" element={<AdminMotionPage />} />
+              {/* 4/12 : vidéos « fond + texte » (0951), le texte d'une vidéo TikTok sur un fond monté ou fourni, même BLEO. */}
+              <Route path="/admin/videos" element={<AdminVideosPage />} />
               <Route path="/admin/tests" element={<AdminTestsPage />} />
               {/* 1/12 : le guide premier post en test, plein écran pour le téléphone (invisible aux posteurs). */}
               <Route path="/admin/tests/guide-premier-post" element={<GuidePremierPostTestPage />} />

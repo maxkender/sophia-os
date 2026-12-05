@@ -729,6 +729,9 @@ D'où viennent les valeurs qui ne sont pas des choix de conception (base de l'OS
 | Réglage | Valeur | Mesure qui la fonde |
 | --- | --- | --- |
 | `fatigue_post` | 0,6 | Percée de 8,3 % au 1er passage dans une langue, 5,0 % au 2e, 3,1 % au 3e |
+| `fatigue_post_gagnant_langues` | en : 0,85 (0945, 4/12) | En anglais, un gagnant resservi perce à 23,5 % contre 15,3 % pour la récolte ; 2e passage d'un gagnant 31,7 % contre 28,4 % au 1er (ailleurs 35,9 % → 27,2 %) |
+| `facteur_non_gagnant` | 0,35 (0945, 4/12 ; 0,5 depuis 0661) | « Non gagnant, langue neuve » : 7-11 % des posts, percée 7-8 %, sous un test (8-10 %) |
+| `file_juger.langues_sans_test` | ["en"] (0945, 4/12) | Tests en anglais : 27 % des posts anglais à 8,3 % de percée ; l'anglais est le marché qui rapporte le plus par vue |
 | `fatigue_accroche` | 0,75 | Un autre contenu de la même accroche déjà passé dans la langue : 10,5 % → 8,2 % et 10,3 % → 7,6 % |
 | `age_facteur` | 0,7 | Percée d'un gagnant : 33 % la première semaine, 9,7 % après 45 jours |
 | `forme.k` | 2 | Après 2 passages, la percée des suivants va de 0,9 % à 17,9 % selon leur r moyen |

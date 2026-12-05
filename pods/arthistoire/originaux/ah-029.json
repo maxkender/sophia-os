@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-029",
+  "type_bleo": "full_test",
+  "titre": "Quatre jeunes musiciens chantent l'amour. L'un d'eux a les larmes aux yeux, un autre est peut-être le Caravage. 🎻 #art #histoire #peinture #caravage",
+  "musique_titre": "Van Gogh",
+  "musique_url": "https://www.tiktok.com/music/van-gogh-6925913364229163009",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : The Musicians, Caravage, 1597 (Met ; Wikipédia : vers 1595), The Met 52.81, objet 435844, domaine public. Faits (Wikipédia en « The Musicians (Caravaggio) », lu le 4/12) : commandé par le cardinal Francesco Maria del Monte, passionné de musique ; sans doute son premier tableau pour lui ; quatre garçons, trois musiciens et un Cupidon qui cueille du raisin ; allégorie : la musique nourrit l'amour comme la nourriture la vie ; les partitions sont des madrigaux d'amour, et les yeux du luthiste sont humides de larmes, les chants décrivant sans doute la peine d'amour ; le luthiste serait son ami Mario Minniti, et le garçon qui nous regarde peut-être un autoportrait ; acheté par le Met en 1952. Accroches écartées : « ILS CHANTENT L'AMOUR ET POURTANT ... », « LE CARAVAGE EST DANS CE TABLEAU ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "528a23f1",
+      "texte_overlay": "IL A LES LARMES AUX YEUX\nET POURTANT IL JOUE",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8cb72164",
+      "texte_overlay": "Regarde ses yeux :\nils sont humides.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "d35f4443",
+      "texte_overlay": "Ils répètent des chants d'amour.\nSans doute sur la peine d'amour.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f706a2ec",
+      "texte_overlay": "Derrière eux, Cupidon\ncueille du raisin.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "28ea5bf4",
+      "texte_overlay": "La musique nourrit l'amour,\ncomme le raisin nourrit la vie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "8553b59d",
+      "texte_overlay": "Et celui qui nous regarde ?\nPeut-être le Caravage lui-même.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "0cb0bf62",
+      "texte_overlay": "Rome. Son premier tableau\npour le cardinal del Monte,\npassionné de musique.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "347396cb",
+      "texte_overlay": "Les Musiciens\nLe Caravage\n1597",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

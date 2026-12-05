@@ -30,7 +30,8 @@
     "hu": "Hogyan flörtölj anélkül, hogy kellemetlen lennél.",
     "sr": "Kako da flertuješ a da ne budeš napadan.",
     "pt-BR": "Como paquerar sem ser inconveniente.",
-    "es": "Cómo coquetear sin incomodar."
+    "es": "Cómo coquetear sin incomodar.",
+    "sk": "Ako flirtovať a nebyť dotierny."
   },
   "legendes": {
     "en": "#flirtingtips #datingadvice #tipsformen ",
@@ -40,7 +41,8 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "sk": "#vztahy #radyprechlapov #randenie "
   },
   "slides": [
     {
@@ -68,6 +70,9 @@
       },
       "es": {
         "titre": "CÓMO COQUETEAR\nSIN INCOMODAR."
+      },
+      "sk": {
+        "titre": "AKO FLIRTOVAŤ\nA NEBYŤ\nDOTIERNY."
       }
     },
     {
@@ -118,6 +123,12 @@
         "titre": "Elogia elecciones, no cuerpos.",
         "paragraphes": [
           "“Tienes muy buen gusto musical” gana a cualquier comentario sobre su físico."
+        ]
+      },
+      "sk": {
+        "titre": "Chváľ jej voľby, nie telo.",
+        "paragraphes": [
+          "„Máš skvelý vkus na hudbu“ prekoná akúkoľvek poznámku o jej výzore."
         ]
       }
     },
@@ -178,6 +189,13 @@
           "Respuestas cortas, móvil en la mano, cuerpo girado: no le interesa.",
           "Sonríe, despídete, sigue adelante."
         ]
+      },
+      "sk": {
+        "titre": "Čítaj situáciu.",
+        "paragraphes": [
+          "Krátke odpovede, mobil v ruke, telo otočené preč: nemá záujem.",
+          "Usmej sa, rozlúč sa, choď ďalej."
+        ]
       }
     },
     {
@@ -236,6 +254,13 @@
         "paragraphes": [
           "Coquetear es un juego, no una venta.",
           "Si se siente pesado, estás presionando."
+        ]
+      },
+      "sk": {
+        "titre": "Drž to v pohode.",
+        "paragraphes": [
+          "Flirt je hra, nie predajná prezentácia.",
+          "Ak to pôsobí ťažko, tlačíš."
         ]
       }
     },
@@ -313,6 +338,15 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "sk": {
+        "titre": "Hovor o umení, nie o nej.",
+        "avant": [
+          "Vermeerova lutnistka hľadí z okna. Opýtaj sa jej: „Na koho čaká?“"
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
       }
     },
     {
@@ -371,6 +405,13 @@
         "paragraphes": [
           "No acortes tú la distancia. Haz que ella quiera.",
           "El interés crece cuando hay espacio."
+        ]
+      },
+      "sk": {
+        "titre": "Nechaj ju priblížiť sa.",
+        "paragraphes": [
+          "Nezmenšuj vzdialenosť ty. Nech to chce ona.",
+          "Záujem rastie, keď je priestor."
         ]
       }
     },
@@ -431,6 +472,13 @@
           "Coquetear es hacerla sentir bien, no observada.",
           "**Un niño presiona.**\n**Un hombre invita.**"
         ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Flirt znamená, že sa cíti dobre, nie sledovaná.",
+          "**Chlapec tlačí.**\n**Muž pozýva.**"
+        ]
       }
     },
     {
@@ -473,6 +521,11 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
       }
     }
   ]

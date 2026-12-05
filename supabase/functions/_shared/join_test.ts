@@ -756,6 +756,15 @@ Deno.test("mellow : lien d'inscription personnel seulement avec l'identifiant de
   assert(!emailRefuseParMellow("alex.b@my-mail.com"));
 });
 
+Deno.test("mellow (04/12) : les adresses Outlook / Hotmail / Live / MSN sont refusées, toute extension, pas olive.com", () => {
+  for (const e of ["alex@outlook.com", "alex@hotmail.fr", "alex@live.co.uk", "alex@msn.com", "Alex@Outlook.com.br", " alex@hotmail.de "]) {
+    assert(emailRefuseParMellow(e), e);
+  }
+  for (const e of ["alex@olive.com", "alex@delivery.com", "alex@gmail.com", "alex@hotmailer.com", "alex@mail.outlook", "outlook@gmail.com", null, ""]) {
+    assert(!emailRefuseParMellow(e), String(e));
+  }
+});
+
 Deno.test("mellow : étapes (une étape passée coche les précédentes) et checklist cochée quand Mellow est prêt", () => {
   assertEquals(etapesMellow(null), { invite: false, inscrit: false, profil_complet: false, pret: false });
   assertEquals(etapesMellow({ invite_at: "2026-12-03T10:00:00Z", inscrit: false }), { invite: true, inscrit: false, profil_complet: false, pret: false });

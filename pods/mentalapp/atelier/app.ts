@@ -20,6 +20,9 @@ export const LEGENDE_APP: Record<Langue, { texte: string; appli: string }> = {
   "pt-BR": { texte: "aprenda, depois role", appli: "(apps como Sophia)" },
   pl: { texte: "ucz się, potem scrolluj", appli: "(apki jak Sophia)" },
   hu: { texte: "tanulj, aztán görgess", appli: "(Sophia-szerű appok)" },
+  hr: { texte: "uči, pa skrolaj", appli: "(appovi poput Sophie)" },
+  ro: { texte: "învață, apoi dă scroll", appli: "(aplicații ca Sophia)" },
+  sr: { texte: "uči, pa skroluj", appli: "(aplikacije poput Sophie)" },
 };
 
 /** Icône App Store de Sophia (1024 px), arrondie au rendu comme sur iOS. */

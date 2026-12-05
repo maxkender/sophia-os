@@ -1,0 +1,527 @@
+{
+ "id": "mm-o095",
+ "titre": "Self-care tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "self-care, ranked: real vs fake #selfcare #mentalmaxxing #tierlist #selfimprovement",
+  "es": "autocuidado en ranking: real vs falso #autocuidado #mentalmaxxing #tierlist #superacionpersonal",
+  "pt-BR": "autocuidado ranqueado: real vs fake #autocuidado #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "de": "Selfcare gerankt: echt vs fake #selfcare #mentalmaxxing #tierlist #selbstverbesserung"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7694665011779685650/1",
+   "boite": [
+    390,
+    270,
+    350,
+    560
+   ]
+  },
+  "haut": {
+   "en": "self-care",
+   "es": "autocuidado",
+   "pt-BR": "autocuidado",
+   "de": "Selfcare"
+  },
+  "gros": {
+   "en": "tier list",
+   "es": "tier list",
+   "pt-BR": "tier list",
+   "de": "Tierlist"
+  },
+  "bas": {
+   "en": "(real vs fake)",
+   "es": "(real vs falso)",
+   "pt-BR": "(real vs fake)",
+   "de": "(echt vs fake)"
+  },
+  "edition": {
+   "en": "real self-care edition",
+   "es": "edición autocuidado real",
+   "pt-BR": "edição autocuidado real",
+   "de": "echte Selfcare"
+  },
+  "par_langue": {
+   "es": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my self-care",
+  "es": "califica mi autocuidado",
+  "pt-BR": "avalia meu autocuidado",
+  "de": "bewerte meine Selfcare"
+ },
+ "pied": {
+  "en": "what’s your real self-care?",
+  "es": "¿cuál es tu autocuidado real?",
+  "pt-BR": "qual é seu autocuidado de verdade?",
+  "de": "was ist deine echte Selfcare?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "real self-care",
+    "es": "autocuidado real",
+    "pt-BR": "autocuidado real",
+    "de": "echte Selfcare"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "es": "8h de sueño",
+      "pt-BR": "8h de sono",
+      "de": "8h Schlaf"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "es": "un paseo|largo",
+      "pt-BR": "caminhada longa|lá fora",
+      "de": "ein langer|Spaziergang"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      60,
+      840,
+      170,
+      160
+     ],
+     "t": {
+      "en": "real food",
+      "es": "comida real",
+      "pt-BR": "comida|de verdade",
+      "de": "echtes Essen"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "es": "genial",
+    "pt-BR": "ótimo",
+    "de": "super"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "es": "infusión",
+      "pt-BR": "chá de ervas",
+      "de": "Kräutertee"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a walk|after dinner",
+      "es": "caminar|tras cenar",
+      "pt-BR": "caminhar|pós-janta",
+      "de": "spaziergang|nach dem essen"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "es": "yoga",
+      "pt-BR": "yoga",
+      "de": "yoga"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "es": "ducha fría",
+      "pt-BR": "banho gelado",
+      "de": "kalte Dusche"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "es": "bien",
+    "pt-BR": "bom",
+    "de": "gut"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "a good book",
+      "es": "un buen libro",
+      "pt-BR": "um bom livro",
+      "de": "ein gutes Buch"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "es": "cocinar",
+      "pt-BR": "cozinhar",
+      "de": "Kochen"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "es": "mimos|a tu mascota",
+      "pt-BR": "carinho|no pet",
+      "de": "Haustier|kuscheln"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidying up",
+      "es": "ordenar",
+      "pt-BR": "arrumar",
+      "de": "aufräumen"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "es": "meh",
+    "pt-BR": "meh",
+    "de": "meh"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "es": "una peli",
+      "pt-BR": "um filme",
+      "de": "ein Film"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "es": "outfit nuevo",
+      "pt-BR": "roupa nova",
+      "de": "neues Outfit"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "café brunch",
+      "es": "brunch",
+      "pt-BR": "brunch|no café",
+      "de": "Café-Brunch"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "old playlists",
+      "es": "playlists viejas",
+      "pt-BR": "playlists|antigas",
+      "de": "alte Playlists"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "fake self-care",
+    "es": "autocuidado falso",
+    "pt-BR": "autocuidado fake",
+    "de": "Fake-Selfcare"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "comfort food",
+      "es": "comida|reconfortante",
+      "pt-BR": "comida|afetiva",
+      "de": "comfort food"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|“to relax”",
+      "es": "gaming “para|relajarse”",
+      "pt-BR": "games|“pra relaxar”",
+      "de": "Gaming „zum|Entspannen“"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "es": "dormir de más",
+      "pt-BR": "dormir|até tarde",
+      "de": "ausschlafen"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "es": "youtube|en la cama",
+      "pt-BR": "youtube|na cama",
+      "de": "YouTube|im Bett"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "self-sabotage",
+   "es": "autosabotaje",
+   "pt-BR": "autossabotagem",
+   "de": "Selbstsabotage"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "es": "scroll infinito",
+     "pt-BR": "doomscrolling",
+     "de": "Doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "es": "reels en la cama",
+     "pt-BR": "reels na cama",
+     "de": "Reels im Bett"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     764,
+     860,
+     124,
+     92
+    ],
+    "t": {
+     "en": "gaming|all night",
+     "es": "gaming toda|la noche",
+     "pt-BR": "jogar|a noite toda",
+     "de": "Gaming die|ganze Nacht"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "de": "deine Wahl|(kommentiere)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 23/11 : full test, accroche « X tier list », thème self-care. Langues en, es, pt-BR, de ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

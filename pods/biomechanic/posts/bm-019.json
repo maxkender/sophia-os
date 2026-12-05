@@ -28,7 +28,7 @@
   "titre": "Becha (Sped Up)",
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
- "notes": "Full test du 03/12 (boîte vide, rythme 3) : nouvelle accroche « Lunch Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis dejeuner (Seedream), jauge CORTISOL ; 9 éléments de F à S. Élément Calyra (slide 9, second A tier) « A Lunch Plate You Checked » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : un menu burger, frites et soda dépasse couramment 1 000 kcal (tables nutritionnelles des chaînes) ; l'assiette idéale moitié légumes, quart protéines, quart féculents (Harvard Healthy Eating Plate) ; ≈ 30 g de protéines dans 100 g de blanc de poulet grillé (USDA) ; bœuf maigre source de protéines et de fer ; saumon riche en oméga-3 (EFSA). Rien de médical, aucun chiffre promis.",
+ "notes": "Full test du 03/12 (boîte vide, rythme 3) : nouvelle accroche « Lunch Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis dejeuner (Seedream), jauge CORTISOL ; 9 éléments de F à S. Élément Calyra (slide 9, second A tier) « A Lunch Plate You Checked » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : un menu burger, frites et soda dépasse couramment 1 000 kcal (tables nutritionnelles des chaînes) ; l'assiette idéale moitié légumes, quart protéines, quart féculents (Harvard Healthy Eating Plate) ; ≈ 30 g de protéines dans 100 g de blanc de poulet grillé (USDA) ; bœuf maigre source de protéines et de fer ; saumon riche en oméga-3 (EFSA). Rien de médical, aucun chiffre promis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url.",
  "banque": {
   "images/banque/lu-burger.jpg": "b30b2220-fc2a-4501-b183-85228ec17ae9",
   "images/banque/lu-croquemonsieur.jpg": "d41ff54e-2edd-478e-96b3-d340ab45dddd",
@@ -663,5 +663,6 @@
     ]
    }
   }
- ]
+ ],
+ "type_bleo": "full_test"
 }

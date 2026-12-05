@@ -1,4 +1,5 @@
-// Usage : npm run rendu -- <id> [--langues en]   (ou npm run apercu)
+// Usage : npm run rendu -- <id> [--langues en] [--efface]   (ou npm run apercu)
+// `--efface` : ses slides effacées seules, sans nos textes (sortie/<id>/efface/), pour y chercher un reste de ses lettres.
 //
 // Rend chaque slide de l'original posts/<id>.json dans chaque langue écrite :
 // sortie/<id>/<langue>/<n>.jpg (1080 × 1920, en 9:16 comme les siennes, JPEG sans métadonnées), puis la
@@ -16,7 +17,8 @@ if (!id) throw new Error("usage : npm run rendu -- <id> [--langues en]");
 const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 
 const post = lirePost(id);
-const langues = opt("--langues")?.split(",") ?? languesCompletes(post);
+const effaceSeul = args.includes("--efface");
+const langues = effaceSeul ? ["efface"] : opt("--langues")?.split(",") ?? languesCompletes(post);
 if (!langues.length) throw new Error(`${id} : aucune langue complète (titre, légende et chaque slide)`);
 
 for (const langue of langues) {
@@ -25,7 +27,7 @@ for (const langue of langues) {
   const fichiers: string[] = [];
   for (const [i, s] of post.slides.entries()) {
     const f = join(dossier, `${i + 1}.jpg`);
-    writeFileSync(f, await rendreSlide(post, s, langue));
+    writeFileSync(f, await rendreSlide(post, s, effaceSeul ? "en" : langue, effaceSeul));
     fichiers.push(f);
   }
   // La planche : toutes les slides, 5 par rangée, numérotées.

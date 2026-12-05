@@ -1,0 +1,816 @@
+{
+ "id": "mm-o098",
+ "titre": "Focus killers ranked",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "4b709f2d-8ad2-4e10-af2c-e6e45c9714a8",
+ "legendes": {
+  "en": "what really kills your focus, ranked #focus #mentalmaxxing #tierlist #selfimprovement",
+  "fr": "ce qui tue vraiment ton focus, classé #focus #mentalmaxxing #tierlist #concentration",
+  "de": "was deinen Fokus wirklich killt, gerankt #fokus #mentalmaxxing #tierlist #konzentration",
+  "pl": "co naprawdę zabija twoje skupienie, w rankingu #skupienie #mentalmaxxing #tierlist #koncentracja",
+  "es": "lo que de verdad mata tu foco, en ranking #foco #mentalmaxxing #tierlist #concentracion",
+  "it": "cosa uccide davvero la tua concentrazione, in classifica #focus #mentalmaxxing #tierlist #concentrazione",
+  "pt-BR": "o que realmente mata seu foco, ranqueado #foco #mentalmaxxing #tierlist #produtividade",
+  "hu": "ami tényleg kinyírja a fókuszodat, rangsorolva #fókusz #mentalmaxxing #tierlist #koncentráció",
+  "ro": "ce îți omoară de fapt focusul, în clasament #focus #mentalmaxxing #tierlist #concentrare",
+  "tr": "odağını gerçekten öldüren şeyler, sıralı #odak #mentalmaxxing #tierlist #verimlilik"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7686526569703017735/1",
+   "boite": [
+    300,
+    318,
+    610,
+    600
+   ]
+  },
+  "haut": {
+   "en": "focus",
+   "fr": "les tueurs",
+   "de": "Fokus-",
+   "pl": "zabójcy",
+   "es": "asesinos",
+   "it": "i killer",
+   "pt-BR": "os vilões",
+   "hu": "a fókusz",
+   "ro": "ucigașii",
+   "tr": "odak"
+  },
+  "gros": {
+   "en": "killers",
+   "fr": "de focus",
+   "de": "Killer",
+   "pl": "skupienia",
+   "es": "del foco",
+   "it": "del focus",
+   "pt-BR": "do foco",
+   "hu": "gyilkosai",
+   "ro": "focusului",
+   "tr": "katilleri"
+  },
+  "bas": {
+   "en": "ranked",
+   "fr": "classés",
+   "de": "gerankt",
+   "pl": "ranking",
+   "es": "rankeados",
+   "it": "in classifica",
+   "pt-BR": "ranqueados",
+   "hu": "rangsorolva",
+   "ro": "în clasament",
+   "tr": "sıralandı"
+  },
+  "edition": {
+   "en": "deep work edition",
+   "fr": "édition deep work",
+   "de": "Deep-Work-Edition",
+   "pl": "edycja deep work",
+   "es": "edición deep work",
+   "it": "edizione deep work",
+   "pt-BR": "edição deep work",
+   "hu": "deep work kiadás",
+   "ro": "ediția deep work",
+   "tr": "deep work baskısı"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7693198322500259090/1",
+     "boite": [
+      265,
+      425,
+      580,
+      815
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7698939556371975431/1",
+     "boite": [
+      252,
+      402,
+      606,
+      726
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7686526569703017735/2",
+     "boite": [
+      30,
+      792,
+      362,
+      380
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "fr": "prouve-moi le contraire",
+  "de": "beweis mir das Gegenteil",
+  "pl": "udowodnij, że się mylę",
+  "es": "demuéstrame lo contrario",
+  "it": "dimostrami il contrario",
+  "pt-BR": "me prova o contrário",
+  "hu": "cáfolj meg",
+  "ro": "demonstrează-mi contrariul",
+  "tr": "aksini kanıtla"
+ },
+ "pied": {
+  "en": "which one gets you every time?",
+  "fr": "lequel t’a à chaque fois ?",
+  "de": "welcher erwischt dich jedes Mal?",
+  "pl": "który łapie cię za każdym razem?",
+  "es": "¿cuál te atrapa siempre?",
+  "it": "quale ti frega ogni volta?",
+  "pt-BR": "qual te pega toda vez?",
+  "hu": "melyik kap el mindig?",
+  "ro": "care te prinde de fiecare dată?",
+  "tr": "hangisi seni her seferinde yakalıyor?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "focus-proof",
+    "fr": "anti-distraction",
+    "de": "fokussicher",
+    "pl": "chroni skupienie",
+    "es": "a prueba de todo",
+    "it": "a prova di focus",
+    "pt-BR": "foco blindado",
+    "hu": "golyóálló fókusz",
+    "ro": "focus de fier",
+    "tr": "odak kalkanı"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "fr": "téléphone dans|une autre pièce",
+      "de": "Handy im|anderen Raum",
+      "pl": "telefon|w innym pokoju",
+      "es": "móvil en|otra habitación",
+      "it": "telefono|fuori stanza",
+      "pt-BR": "celular em|outro cômodo",
+      "hu": "telefon egy|másik szobában",
+      "ro": "telefonul în|altă cameră",
+      "tr": "telefon|başka odada"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "one clear|goal",
+      "fr": "un objectif|clair",
+      "de": "ein klares|Ziel",
+      "pl": "jeden jasny|cel",
+      "es": "una meta|clara",
+      "it": "un obiettivo|chiaro",
+      "pt-BR": "uma meta|clara",
+      "hu": "egy világos|cél",
+      "ro": "un scop|clar",
+      "tr": "tek net|hedef"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "fr": "8h de sommeil",
+      "de": "8h Schlaf",
+      "pl": "8h snu",
+      "es": "8h de sueño",
+      "it": "8h di sonno",
+      "pt-BR": "8h de sono",
+      "hu": "8 óra alvás",
+      "ro": "8h de somn",
+      "tr": "8 saat uyku"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "harmless",
+    "fr": "inoffensif",
+    "de": "harmlos",
+    "pl": "niegroźne",
+    "es": "inofensivo",
+    "it": "innocuo",
+    "pt-BR": "inofensivo",
+    "hu": "ártalmatlan",
+    "ro": "inofensiv",
+    "tr": "zararsız"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "silence",
+      "fr": "le silence",
+      "de": "Stille",
+      "pl": "cisza",
+      "es": "silencio",
+      "it": "silenzio",
+      "pt-BR": "silêncio",
+      "hu": "csend",
+      "ro": "liniște",
+      "tr": "sessizlik"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "daylight",
+      "fr": "lumière du jour",
+      "de": "Tageslicht",
+      "pl": "światło dzienne",
+      "es": "luz del día",
+      "it": "luce|naturale",
+      "pt-BR": "luz natural",
+      "hu": "napfény",
+      "ro": "lumina|zilei",
+      "tr": "gün ışığı"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "clean desk",
+      "fr": "bureau rangé",
+      "de": "aufgeräumter|schreibtisch",
+      "pl": "czyste biurko",
+      "es": "escritorio|ordenado",
+      "it": "scrivania|in ordine",
+      "pt-BR": "mesa|arrumada",
+      "hu": "tiszta|asztal",
+      "ro": "birou|curat",
+      "tr": "düzenli|masa"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "fr": "boire de l’eau",
+      "de": "Wasser trinken",
+      "pl": "picie wody",
+      "es": "beber agua",
+      "it": "bere acqua",
+      "pt-BR": "beber água",
+      "hu": "víz",
+      "ro": "apă",
+      "tr": "su"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "small leak",
+    "fr": "petite fuite",
+    "de": "kleines Leck",
+    "pl": "mały wyciek",
+    "es": "fuga pequeña",
+    "it": "piccola perdita",
+    "pt-BR": "vazamento leve",
+    "hu": "kis szivárgás",
+    "ro": "pierdere mică",
+    "tr": "küçük sızıntı"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music|with lyrics",
+      "fr": "musique|avec paroles",
+      "de": "Musik|mit Text",
+      "pl": "muzyka|ze słowami",
+      "es": "música|con letra",
+      "it": "musica|con testo",
+      "pt-BR": "música|com letra",
+      "hu": "szöveges|zene",
+      "ro": "muzică|cu versuri",
+      "tr": "sözlü|müzik"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "long naps",
+      "fr": "longues|siestes",
+      "de": "lange|nickerchen",
+      "pl": "długie|drzemki",
+      "es": "siestas|largas",
+      "it": "pisolini|lunghi",
+      "pt-BR": "cochilos|longos",
+      "hu": "hosszú|szundik",
+      "ro": "somnuri|lungi",
+      "tr": "uzun|şekerlemeler"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "third coffee",
+      "fr": "troisième café",
+      "de": "dritter Kaffee",
+      "pl": "trzecia kawa",
+      "es": "tercer café",
+      "it": "terzo caffè",
+      "pt-BR": "terceiro|café",
+      "hu": "harmadik|kávé",
+      "ro": "a treia|cafea",
+      "tr": "üçüncü kahve"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "snacking",
+      "fr": "grignoter",
+      "de": "Snacken",
+      "pl": "podjadanie",
+      "es": "picotear",
+      "it": "snack|continui",
+      "pt-BR": "beliscar",
+      "hu": "nassolás",
+      "ro": "ronțăit",
+      "tr": "atıştırmak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "big leak",
+    "fr": "grosse fuite",
+    "de": "großes Leck",
+    "pl": "duży wyciek",
+    "es": "fuga grande",
+    "it": "grande perdita",
+    "pt-BR": "vazamento forte",
+    "hu": "nagy szivárgás",
+    "ro": "pierdere mare",
+    "tr": "büyük sızıntı"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "sugar rush",
+      "fr": "shoot de sucre",
+      "de": "Zuckerkick",
+      "pl": "cukrowy|haj",
+      "es": "subidón de azúcar",
+      "it": "picco|di zuccheri",
+      "pt-BR": "pico|de açúcar",
+      "hu": "cukorlöket",
+      "ro": "val|de zahăr",
+      "tr": "şeker|patlaması"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "fr": "shopping|en ligne",
+      "de": "Online-|Shopping",
+      "pl": "zakupy|online",
+      "es": "compras|online",
+      "it": "shopping|online",
+      "pt-BR": "compras|online",
+      "hu": "online|vásárlás",
+      "ro": "shopping|online",
+      "tr": "online|alışveriş"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "notifications",
+      "fr": "notifications",
+      "de": "Benachrichti-|gungen",
+      "pl": "powiadomienia",
+      "es": "notificaciones",
+      "it": "notifiche",
+      "pt-BR": "notificações",
+      "hu": "értesítések",
+      "ro": "notificări",
+      "tr": "bildirimler"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in the background",
+      "fr": "youtube|en fond",
+      "de": "YouTube|im Hintergrund",
+      "pl": "youtube|w tle",
+      "es": "youtube|de fondo",
+      "it": "youtube|in sottofondo",
+      "pt-BR": "youtube|de fundo",
+      "hu": "youtube|a háttérben",
+      "ro": "youtube|pe fundal",
+      "tr": "arka planda|youtube"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "focus gone",
+    "fr": "focus perdu",
+    "de": "Fokus weg",
+    "pl": "skupienie znika",
+    "es": "foco perdido",
+    "it": "focus perso",
+    "pt-BR": "foco perdido",
+    "hu": "fókusz oda",
+    "ro": "focus pierdut",
+    "tr": "odak gitti"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "fr": "groupes|de discussion",
+      "de": "gruppenchats",
+      "pl": "czaty|grupowe",
+      "es": "chats|de grupo",
+      "it": "chat|di gruppo",
+      "pt-BR": "grupos|no whats",
+      "hu": "csoportos|chatek",
+      "ro": "grupuri|de chat",
+      "tr": "grup|sohbetleri"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late nights",
+      "fr": "nuits courtes",
+      "de": "lange Nächte",
+      "pl": "późne noce",
+      "es": "trasnochar",
+      "it": "fare tardi",
+      "pt-BR": "dormir|tarde",
+      "hu": "késői|lefekvés",
+      "ro": "nopți|pierdute",
+      "tr": "geç yatmak"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "“one” match",
+      "fr": "« une » partie",
+      "de": "„nur ein“ Match",
+      "pl": "„jeden” mecz",
+      "es": "“una” partida",
+      "it": "“una” partita",
+      "pt-BR": "“só uma”|partida",
+      "hu": "„egy” meccs",
+      "ro": "„un” meci",
+      "tr": "“tek” maç"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series|while working",
+      "fr": "une série|en bossant",
+      "de": "Serie|beim Arbeiten",
+      "pl": "serial|przy pracy",
+      "es": "una serie|mientras trabajas",
+      "it": "una serie|mentre lavori",
+      "pt-BR": "uma série|trabalhando",
+      "hu": "sorozat|munka közben",
+      "ro": "un serial|la muncă",
+      "tr": "çalışırken|dizi"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "focus killer",
+   "fr": "tueur de focus",
+   "de": "Fokus-Killer",
+   "pl": "zabójca skupienia",
+   "es": "asesino del foco",
+   "it": "killer del focus",
+   "pt-BR": "mata foco",
+   "hu": "fókuszgyilkos",
+   "ro": "ucigaș de focus",
+   "tr": "odak katili"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "fr": "reels à l’infini",
+     "de": "endlose Reels",
+     "pl": "reels bez końca",
+     "es": "reels sin fin",
+     "it": "reel infiniti",
+     "pt-BR": "reels|infinitos",
+     "hu": "végtelen|reels",
+     "ro": "reels|la nesfârșit",
+     "tr": "sonsuz reels"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "fr": "scroller sans fin",
+     "de": "Doomscrolling",
+     "pl": "doomscrolling",
+     "es": "scroll infinito",
+     "it": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "hu": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "fr": "applis de paris",
+     "de": "Wett-Apps",
+     "pl": "bukmacherka",
+     "es": "apps de apuestas",
+     "it": "app di|scommesse",
+     "pt-BR": "apps|de aposta",
+     "hu": "fogadós|appok",
+     "ro": "aplicații|de pariuri",
+     "tr": "bahis|uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "de": "deine Wahl|(kommentiere)",
+     "pl": "twój typ|(skomentuj)",
+     "es": "tu opción|(comenta)",
+     "it": "la tua scelta|(commenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "hu": "a te tipped|(kommenteld)",
+     "ro": "varianta ta|(comentează)",
+     "tr": "senin seçimin|(yorum yaz)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 24/11 : déclinaison G1 #4 de la boîte (parent mm-o073-s, 3,6 k vues en anglais), titre mot pour mot, cases du parent remélangées, Sophia en 2e case du S+. Langues en, fr, de, pl, es ; couverture propre à chaque langue. Rattrapage du 01/12 : hu, it, pt-BR, ro, tr (textes traduits par un sous-agent, relus sur la planche)."
+}

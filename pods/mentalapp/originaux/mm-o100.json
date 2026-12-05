@@ -1,0 +1,527 @@
+{
+ "id": "mm-o100",
+ "titre": "Brain food tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "brain food, ranked by how sharp it keeps you #brainfood #mentalmaxxing #tierlist #focus",
+  "it": "cibo per il cervello, in base a quanto ti tiene lucido #cibo #mentalmaxxing #tierlist #concentrazione",
+  "pl": "jedzenie dla mózgu, według tego, jak trzyma cię w formie #jedzenie #mentalmaxxing #tierlist #skupienie",
+  "hu": "agyétel, aszerint, mennyire tart éberen #agyétel #mentalmaxxing #tierlist #fókusz"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7698939556371975431/2",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "brain food",
+   "it": "cibo per",
+   "pl": "jedzenie",
+   "hu": "agyétel"
+  },
+  "gros": {
+   "en": "tier list",
+   "it": "il cervello",
+   "pl": "dla mózgu",
+   "hu": "tier list"
+  },
+  "bas": {
+   "en": "(eat smarter)",
+   "it": "tier list",
+   "pl": "tier list",
+   "hu": "(egyél okosabban)"
+  },
+  "edition": {
+   "en": "eat smarter edition",
+   "it": "edizione mangia meglio",
+   "pl": "edycja jedz mądrzej",
+   "hu": "egyél okosabban"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7697820355800370448/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7690401294120389889/2",
+     "boite": [
+      216,
+      6,
+      648,
+      498
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my brain diet",
+  "it": "vota la mia dieta",
+  "pl": "oceń moją dietę",
+  "hu": "értékeld az étrendem"
+ },
+ "pied": {
+  "en": "what did you eat today?",
+  "it": "cosa hai mangiato oggi?",
+  "pl": "co dziś jadłeś?",
+  "hu": "mit ettél ma?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "brain fuel",
+    "it": "carburante",
+    "pl": "paliwo dla mózgu",
+    "hu": "agyüzemanyag"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "it": "bere acqua",
+      "pl": "picie wody",
+      "hu": "vízivás"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      60,
+      840,
+      170,
+      160
+     ],
+     "t": {
+      "en": "real food",
+      "it": "cibo vero",
+      "pl": "prawdziwe jedzenie",
+      "hu": "igazi kaja"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "eating clean",
+      "it": "mangiare sano",
+      "pl": "czyste jedzenie",
+      "hu": "egészséges kaja"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "it": "ottimo",
+    "pl": "super",
+    "hu": "szuper"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "it": "tisana",
+      "pl": "ziołowa herbata",
+      "hu": "gyógytea"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      5,
+      185,
+      195
+     ],
+     "t": {
+      "en": "a good|breakfast",
+      "it": "una buona|colazione",
+      "pl": "dobre|śniadanie",
+      "hu": "jó|reggeli"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "it": "un caffè",
+      "pl": "jedna kawa",
+      "hu": "egy kávé"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|a real meal",
+      "it": "cucinare|davvero",
+      "pl": "gotowanie|prawdziwego obiadu",
+      "hu": "igazi kaját|főzni"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "it": "buono",
+    "pl": "dobre",
+    "hu": "jó"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "it": "meditazione",
+      "pl": "medytacja",
+      "hu": "meditáció"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "it": "doccia fredda",
+      "pl": "zimny prysznic",
+      "hu": "hideg zuhany"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "espresso",
+      "it": "espresso",
+      "pl": "espresso",
+      "hu": "espresso"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a walk|after dinner",
+      "it": "camminare|dopo cena",
+      "pl": "spacer|po kolacji",
+      "hu": "séta|vacsora után"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "it": "mah",
+    "pl": "meh",
+    "hu": "meh"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "cheat meals",
+      "it": "cheat meal",
+      "pl": "cheat meale",
+      "hu": "cheat mealek"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "a 2h nap",
+      "it": "pisolino|di 2 ore",
+      "pl": "drzemka 2h",
+      "hu": "2 órás alvás"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "it": "musica",
+      "pl": "muzyka",
+      "hu": "zene"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "evening coffee",
+      "it": "caffè serale",
+      "pl": "wieczorna kawa",
+      "hu": "esti kávé"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "brain fog",
+    "it": "nebbia mentale",
+    "pl": "mgła mózgowa",
+    "hu": "agyköd"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "fast food",
+      "it": "fast food",
+      "pl": "fast food",
+      "hu": "gyorskaja"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "it": "integratori",
+      "pl": "suplementy",
+      "hu": "étrend-|kiegészítők"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all night",
+      "it": "gaming tutta|la notte",
+      "pl": "granie|całą noc",
+      "hu": "egész éjjeli|gaming"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "it": "youtube|a letto",
+      "pl": "youtube|w łóżku",
+      "hu": "youtube|az ágyban"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "brain off",
+   "it": "cervello spento",
+   "pl": "mózg wyłączony",
+   "hu": "agy kikapcsolva"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "it": "scrollare alle 3",
+     "pl": "scroll|o 3 w nocy",
+     "hu": "scrollozás|hajnali 3-kor"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "it": "reel infiniti",
+     "pl": "reels bez końca",
+     "hu": "végtelen reels"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "it": "app di scommesse",
+     "pl": "bukmacherka",
+     "hu": "fogadási appok"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "pl": "twój typ|(skomentuj)",
+     "hu": "a te tipped|(kommenteld)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 24/11 : full test, accroche « X tier list », thème alimentation et cerveau. Langues en, it, pl, hu ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

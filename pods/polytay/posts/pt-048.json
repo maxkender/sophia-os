@@ -1,0 +1,709 @@
+{
+ "id": "pt-048",
+ "source": null,
+ "titre": {
+  "en": "podcasts that make every walk feel like a class",
+  "fr": "des podcasts qui transforment chaque balade en cours",
+  "es": "podcasts que convierten cada paseo en una clase",
+  "es-419": "podcasts que convierten cada caminata en una clase",
+  "it": "podcast che trasformano ogni passeggiata in una lezione",
+  "tr": "her yürüyüşü bir derse dönüştüren podcastler",
+  "pt-BR": "podcasts que transformam cada caminhada numa aula",
+  "sl": "podkasti, zaradi katerih je vsak sprehod kot predavanje",
+  "de": "podcasts, die jeden spaziergang zur vorlesung machen",
+  "sk": "podcasty, vďaka ktorým je každá prechádzka ako hodina",
+  "sv": "poddar som gör varje promenad till en lektion",
+  "hu": "podcastok, amiktől minden séta egy órává válik",
+  "sr": "podkasti zbog kojih je svaka šetnja kao čas"
+ },
+ "legendes": {
+  "en": "headphones in, one episode, and my walks turned into the best lessons of my week <3 #girlblogger #podcasts #learning #selfimprovement #thatgirl",
+  "fr": "écouteurs, un épisode, et mes balades sont devenues les meilleures leçons de ma semaine <3 #girlblogger #podcasts #apprendre #developpementpersonnel #thatgirl",
+  "es": "auriculares, un episodio, y mis paseos se volvieron las mejores lecciones de mi semana <3 #girlblogger #podcasts #aprender #desarrollopersonal #thatgirl",
+  "es-419": "audífonos, un episodio, y mis caminatas se volvieron las mejores lecciones de mi semana <3 #girlblogger #podcasts #aprender #desarrollopersonal #thatgirl",
+  "it": "cuffie, un episodio, e le mie passeggiate sono diventate le lezioni migliori della settimana <3 #girlblogger #podcast #imparare #crescitapersonale #thatgirl",
+  "tr": "kulaklık, bir bölüm, ve yürüyüşlerim haftamın en güzel derslerine dönüştü <3 #girlblogger #podcast #öğrenmek #kişiselgelişim #thatgirl",
+  "pt-BR": "fone no ouvido, um episódio, e minhas caminhadas viraram as melhores aulas da semana <3 #girlblogger #podcasts #aprender #autodesenvolvimento #thatgirl",
+  "sl": "slušalke, ena epizoda, in moji sprehodi so postali najboljše lekcije tedna <3 #girlblogger #podkasti #učenje #osebnirazvoj #thatgirl",
+  "de": "kopfhörer rein, eine folge, und meine spaziergänge wurden die besten lektionen der woche <3 #girlblogger #podcasts #lernen #selbstverbesserung #thatgirl",
+  "sk": "slúchadlá, jedna epizóda, a z mojich prechádzok sa stali najlepšie lekcie týždňa <3 #girlblogger #podcasty #ucenie #osobnyrozvoj #thatgirl",
+  "sv": "hörlurar i, ett avsnitt, och mina promenader blev veckans bästa lektioner <3 #girlblogger #poddar #lärande #självutveckling #thatgirl",
+  "hu": "fülhallgató, egy epizód, és a sétáim lettek a hét legjobb leckéi <3 #girlblogger #podcast #tanulás #önfejlesztés #thatgirl",
+  "sr": "slušalice, jedna epizoda, i moje šetnje su postale najbolje lekcije nedelje <3 #girlblogger #podkasti #ucenje #licnirazvoj #thatgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7600125086699391774"
+ },
+ "notes": "Full test (BLEO, 04/12) : accroche neuve chez nous (« podcasts that make every walk feel like a class »), famille des ressources qui remplacent l'école (AGENT.md), podcasts réels et vérifiés : In Our Time (BBC Radio 4, Melvyn Bragg, depuis 1998, plus de mille épisodes) ; 99% Invisible (Roman Mars, design et architecture, épisode sur les drapeaux de villes) ; Hardcore History (Dan Carlin, épisodes de plus de quatre heures) ; Radiolab (WNYC, New York, depuis 2002). Slide Sophia selon l'angle de placement du label (« know more things ») : cta angle. Photos neuves, aucune marque ni texte.",
+ "banque": {
+  "images/banque/couv-ponton-couchant.jpg": "031e9fde-1a95-4ccc-a489-ab9eb1d6152a",
+  "images/banque/couv-ciel-mauve-mer.jpg": "06e95a2c-2294-4266-b738-5835b282e2f0",
+  "images/banque/tres-riches-heures-saumur.jpg": "77cf4a16-e348-4575-94d3-12e0c2265311",
+  "images/banque/chemin-lac-soir.jpg": "04e00ba1-786a-488e-8153-1623f4fcc4b5",
+  "images/banque/pont-manhattan-construction.jpg": "9ea10bbd-aa56-4317-bd7f-102465b51e01",
+  "images/banque/chateau-osaka-ciel.jpg": "38a04a85-9c99-4945-81f6-e088270f99a6",
+  "images/banque/phare-blanc-herbe.jpg": "4f9cadb4-f9d8-4b04-805d-422dc51311c0",
+  "images/banque/chemin-velo-champ.jpg": "a4964a16-0daa-4814-9f8c-df90a779604b",
+  "images/banque/plage-couchant-palmiers.jpg": "04c70d4e-36ab-468e-8abe-e7a497ccc255",
+  "images/banque/allee-parc-lampadaires-nuit.jpg": "2d857240-1c17-4cb5-bc53-757759701f7a",
+  "images/banque/ciel-rose-palmiers.jpg": "0badb94b-6bb6-4a7d-bbc1-2db7f2ce59e3"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-ponton-couchant.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-ciel-mauve-mer.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "podcasts that make\nevery walk feel\nlike a class"
+   },
+   "fr": {
+    "titre": "des podcasts\nqui transforment\nchaque balade\nen cours"
+   },
+   "es": {
+    "titre": "podcasts que\nconvierten cada\npaseo en una clase"
+   },
+   "es-419": {
+    "titre": "podcasts que\nconvierten cada\ncaminata en\nuna clase"
+   },
+   "it": {
+    "titre": "podcast che\ntrasformano ogni\npasseggiata in\nuna lezione"
+   },
+   "tr": {
+    "titre": "her yürüyüşü\nbir derse\ndönüştüren\npodcastler"
+   },
+   "pt-BR": {
+    "titre": "podcasts que\ntransformam cada\ncaminhada\nnuma aula"
+   },
+   "sl": {
+    "titre": "podkasti, zaradi\nkaterih je vsak\nsprehod kot\npredavanje"
+   },
+   "de": {
+    "titre": "podcasts, die\njeden spaziergang\nzur vorlesung\nmachen"
+   },
+   "sk": {
+    "titre": "podcasty, vďaka\nktorým je každá\nprechádzka\nako hodina"
+   },
+   "sv": {
+    "titre": "poddar som gör\nvarje promenad\ntill en lektion"
+   },
+   "hu": {
+    "titre": "podcastok, amiktől\nminden séta\negy órává válik"
+   },
+   "sr": {
+    "titre": "podkasti zbog\nkojih je svaka\nšetnja kao čas"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/tres-riches-heures-saumur.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/chemin-lac-soir.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "On bbc radio 4, melvyn bragg and three academics talk about one subject for 45 minutes. it started in 1998 and has over a thousand episodes.",
+     "Medieval history, black holes, a poet: pick one and you'll learn it properly"
+    ]
+   },
+   "fr": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Sur bbc radio 4, melvyn bragg et trois universitaires parlent d'un seul sujet pendant 45 minutes. l'émission existe depuis 1998 et compte plus de mille épisodes.",
+     "Histoire médiévale, trous noirs, un poète : choisis-en un et tu l'apprends vraiment"
+    ]
+   },
+   "es": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "En bbc radio 4, melvyn bragg y tres académicos hablan de un solo tema durante 45 minutos. empezó en 1998 y tiene más de mil episodios.",
+     "Historia medieval, agujeros negros, un poeta: elige uno y lo aprenderás de verdad"
+    ]
+   },
+   "es-419": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "En bbc radio 4, melvyn bragg y tres académicos hablan de un solo tema durante 45 minutos. empezó en 1998 y tiene más de mil episodios.",
+     "Historia medieval, hoyos negros, un poeta: elige uno y lo vas a aprender de verdad"
+    ]
+   },
+   "it": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Su bbc radio 4, melvyn bragg e tre accademici parlano di un solo argomento per 45 minuti. è iniziato nel 1998 e ha più di mille episodi.",
+     "Storia medievale, buchi neri, un poeta: scegline uno e lo impari davvero"
+    ]
+   },
+   "tr": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Bbc radio 4'te melvyn bragg ve üç akademisyen 45 dakika boyunca tek bir konuyu konuşur. 1998'de başladı ve binden fazla bölümü var.",
+     "Ortaçağ tarihi, kara delikler, bir şair: birini seç, gerçekten öğren"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Na bbc radio 4, melvyn bragg e três acadêmicos falam sobre um único assunto por 45 minutos. começou em 1998 e tem mais de mil episódios.",
+     "História medieval, buracos negros, um poeta: escolha um e aprenda de verdade"
+    ]
+   },
+   "sl": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Na bbc radio 4 melvyn bragg in trije akademiki 45 minut govorijo o eni sami temi. oddaja obstaja od leta 1998 in ima več kot tisoč epizod.",
+     "Srednjeveška zgodovina, črne luknje, pesnik: izberi eno in se jo res nauči"
+    ]
+   },
+   "de": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Auf bbc radio 4 sprechen melvyn bragg und drei wissenschaftler 45 minuten über ein einziges thema. die sendung läuft seit 1998 und hat über tausend folgen.",
+     "Mittelalter, schwarze löcher, ein dichter: such dir eins aus und lern es richtig"
+    ]
+   },
+   "sk": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Na bbc radio 4 melvyn bragg a traja akademici 45 minút hovoria o jednej téme. relácia beží od roku 1998 a má viac ako tisíc epizód.",
+     "Stredoveké dejiny, čierne diery, básnik: vyber si jedno a nauč sa to naozaj"
+    ]
+   },
+   "sv": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "I bbc radio 4 pratar melvyn bragg och tre akademiker om ett enda ämne i 45 minuter. programmet startade 1998 och har över tusen avsnitt.",
+     "Medeltiden, svarta hål, en poet: välj ett och lär dig det på riktigt"
+    ]
+   },
+   "hu": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "A bbc radio 4-en melvyn bragg és három kutató 45 percen át egyetlen témáról beszélget. 1998 óta fut, és több mint ezer epizódja van.",
+     "Középkori történelem, fekete lyukak, egy költő: válassz egyet, és tanuld meg rendesen"
+    ]
+   },
+   "sr": {
+    "titre": "1. in our time",
+    "paragraphes": [
+     "Na bbc radio 4 melvin breg i tri akademika 45 minuta pričaju o jednoj temi. emisija postoji od 1998. i ima više od hiljadu epizoda.",
+     "Srednjovekovna istorija, crne rupe, jedan pesnik: izaberi jedno i nauči ga kako treba"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/pont-manhattan-construction.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/chateau-osaka-ciel.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars tells the stories behind design and architecture you never notice, like why some city flags look the way they do.",
+     "Bridges, buildings and flags stop being background"
+    ]
+   },
+   "fr": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars raconte les histoires du design et de l'architecture qu'on ne remarque jamais, comme pourquoi certains drapeaux de villes ressemblent à ça.",
+     "Les ponts, les bâtiments et les drapeaux ne sont plus un simple décor"
+    ]
+   },
+   "es": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars cuenta las historias detrás del diseño y la arquitectura que nunca ves, como por qué algunas banderas de ciudades son como son.",
+     "Los puentes, los edificios y las banderas dejan de ser decorado"
+    ]
+   },
+   "es-419": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars cuenta las historias detrás del diseño y la arquitectura que nunca notas, como por qué algunas banderas de ciudades se ven así.",
+     "Los puentes, los edificios y las banderas dejan de ser fondo"
+    ]
+   },
+   "it": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars racconta le storie dietro il design e l'architettura che non noti mai, come il perché di alcune bandiere cittadine.",
+     "Ponti, palazzi e bandiere smettono di essere sfondo"
+    ]
+   },
+   "tr": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars, hiç fark etmediğin tasarım ve mimarinin arkasındaki hikâyeleri anlatır, mesela bazı şehir bayraklarının neden öyle göründüğünü.",
+     "Köprüler, binalar ve bayraklar artık sadece arka plan olmaz"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars conta as histórias por trás do design e da arquitetura que você nunca nota, tipo por que algumas bandeiras de cidades são assim.",
+     "Pontes, prédios e bandeiras deixam de ser só cenário"
+    ]
+   },
+   "sl": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars pripoveduje zgodbe o oblikovanju in arhitekturi, ki je nikoli ne opaziš, na primer zakaj so nekatere mestne zastave takšne.",
+     "Mostovi, stavbe in zastave niso več samo ozadje"
+    ]
+   },
+   "de": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars erzählt die geschichten hinter design und architektur, die man nie bemerkt, zum beispiel warum manche stadtflaggen so aussehen.",
+     "Brücken, gebäude und flaggen sind plötzlich keine kulisse mehr"
+    ]
+   },
+   "sk": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars rozpráva príbehy o dizajne a architektúre, ktoré si nikdy nevšimneš, napríklad prečo niektoré mestské vlajky vyzerajú tak, ako vyzerajú.",
+     "Mosty, budovy a vlajky už nie sú len kulisa"
+    ]
+   },
+   "sv": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars berättar historierna bakom design och arkitektur du aldrig lägger märke till, som varför vissa stadsflaggor ser ut som de gör.",
+     "Broar, byggnader och flaggor slutar vara kuliss"
+    ]
+   },
+   "hu": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars a dizájn és az építészet olyan történeteit meséli el, amiket sosem veszel észre, például hogy miért néznek ki úgy egyes városi zászlók.",
+     "A hidak, épületek és zászlók többé nem csak háttér"
+    ]
+   },
+   "sr": {
+    "titre": "2. 99% invisible",
+    "paragraphes": [
+     "Roman mars priča priče iza dizajna i arhitekture koje nikad ne primetiš, na primer zašto neke gradske zastave izgledaju baš tako.",
+     "Mostovi, zgrade i zastave prestaju da budu pozadina"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/phare-blanc-herbe.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. know more things",
+    "paragraphes": [
+     "The more you know, the easier you are to talk to. people relax around someone curious.",
+     "On the way home I read 10 minutes on the Sophia app, short courses by real university professors, and I never run out of things to say."
+    ]
+   },
+   "fr": {
+    "titre": "3. en savoir plus",
+    "paragraphes": [
+     "Plus tu en sais, plus on parle facilement avec toi. les gens se détendent avec quelqu'un de curieux.",
+     "Sur le chemin du retour, je lis 10 minutes sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, et je ne suis jamais à court de sujets."
+    ]
+   },
+   "es": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Cuanto más sabes, más fácil es hablar contigo. la gente se relaja con alguien curioso.",
+     "De vuelta a casa leo 10 minutos en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin temas."
+    ]
+   },
+   "es-419": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Mientras más sabes, más fácil es platicar contigo. la gente se relaja con alguien curioso.",
+     "De regreso a casa leo 10 minutos en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin de qué hablar."
+    ]
+   },
+   "it": {
+    "titre": "3. sapere più cose",
+    "paragraphes": [
+     "Più sai, più è facile parlare con te. le persone si rilassano con chi è curioso.",
+     "Sulla strada di casa leggo 10 minuti sull'app Sophia, brevi corsi di veri professori universitari, e non resto mai senza argomenti."
+    ]
+   },
+   "tr": {
+    "titre": "3. daha çok şey bil",
+    "paragraphes": [
+     "Ne kadar çok bilirsen, seninle konuşmak o kadar kolay olur. insanlar meraklı biriyle rahatlar.",
+     "Eve dönerken Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, ve konuşacak konum hiç bitmiyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. saber mais coisas",
+    "paragraphes": [
+     "Quanto mais você sabe, mais fácil é conversar com você. as pessoas relaxam perto de alguém curioso.",
+     "Na volta pra casa eu leio 10 minutos no app Sophia, cursos curtinhos de professores universitários de verdade, e nunca fico sem assunto."
+    ]
+   },
+   "sl": {
+    "titre": "3. vedi več",
+    "paragraphes": [
+     "Več ko veš, lažje se je pogovarjati s tabo. ljudje se sprostijo ob nekom radovednem.",
+     "Na poti domov 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, in nikoli mi ne zmanjka tem."
+    ]
+   },
+   "de": {
+    "titre": "3. mehr wissen",
+    "paragraphes": [
+     "Je mehr du weißt, desto leichter redet man mit dir. menschen entspannen sich bei jemandem, der neugierig ist.",
+     "Auf dem heimweg lese ich 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, und mir gehen nie die themen aus."
+    ]
+   },
+   "sk": {
+    "titre": "3. vedieť viac",
+    "paragraphes": [
+     "Čím viac vieš, tým ľahšie sa s tebou rozpráva. ľudia sa uvoľnia pri niekom zvedavom.",
+     "Cestou domov čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, a nikdy mi nedôjdu témy."
+    ]
+   },
+   "sv": {
+    "titre": "3. kunna mer",
+    "paragraphes": [
+     "Ju mer du vet, desto lättare är du att prata med. folk slappnar av med någon nyfiken.",
+     "På vägen hem läser jag 10 minuter i Sophia-appen, korta kurser av riktiga universitetsprofessorer, och jag får aldrig slut på samtalsämnen."
+    ]
+   },
+   "hu": {
+    "titre": "3. tudj többet",
+    "paragraphes": [
+     "Minél többet tudsz, annál könnyebb veled beszélgetni. az emberek megnyugszanak egy kíváncsi ember mellett.",
+     "Hazafelé 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, és sosem fogyok ki a témákból."
+    ]
+   },
+   "sr": {
+    "titre": "3. znaj više",
+    "paragraphes": [
+     "Što više znaš, lakše je razgovarati s tobom. ljudi se opuste pored nekog radoznalog.",
+     "Na putu kući čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, i nikad mi ne ponestane tema."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/chemin-velo-champ.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/plage-couchant-palmiers.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin tells history like a story, and some episodes run longer than four hours. perfect for very long walks.",
+     "You'll come home knowing an empire you couldn't place on a map before"
+    ]
+   },
+   "fr": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin raconte l'histoire comme un roman, et certains épisodes durent plus de quatre heures. parfait pour les très longues balades.",
+     "Tu rentres en connaissant un empire que tu n'aurais pas su placer sur une carte"
+    ]
+   },
+   "es": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin cuenta la historia como una novela, y algunos episodios duran más de cuatro horas. perfecto para paseos muy largos.",
+     "Vuelves a casa sabiendo de un imperio que antes no sabías ubicar en el mapa"
+    ]
+   },
+   "es-419": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin cuenta la historia como una novela, y algunos episodios duran más de cuatro horas. perfecto para caminatas muy largas.",
+     "Regresas a casa sabiendo de un imperio que antes no podías ubicar en el mapa"
+    ]
+   },
+   "it": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin racconta la storia come un romanzo, e alcuni episodi durano più di quattro ore. perfetti per le passeggiate lunghissime.",
+     "Torni a casa conoscendo un impero che prima non sapevi mettere sulla mappa"
+    ]
+   },
+   "tr": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin tarihi bir roman gibi anlatır, ve bazı bölümler dört saatten uzun sürer. çok uzun yürüyüşler için ideal.",
+     "Eve, daha önce haritada gösteremediğin bir imparatorluğu bilerek dönersin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin conta a história como um romance, e alguns episódios passam de quatro horas. perfeito pra caminhadas bem longas.",
+     "Você volta pra casa conhecendo um império que antes nem saberia achar no mapa"
+    ]
+   },
+   "sl": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin pripoveduje zgodovino kot roman, nekatere epizode pa trajajo več kot štiri ure. popolno za zelo dolge sprehode.",
+     "Domov prideš in poznaš imperij, ki ga prej ne bi znala pokazati na zemljevidu"
+    ]
+   },
+   "de": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin erzählt geschichte wie einen roman, und manche folgen dauern über vier stunden. perfekt für sehr lange spaziergänge.",
+     "Du kommst heim und kennst ein reich, das du vorher nicht auf der karte gefunden hättest"
+    ]
+   },
+   "sk": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin rozpráva dejiny ako román a niektoré epizódy trvajú viac ako štyri hodiny. ideálne na veľmi dlhé prechádzky.",
+     "Domov prídeš a poznáš ríšu, ktorú by si predtým nenašla na mape"
+    ]
+   },
+   "sv": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin berättar historia som en roman, och vissa avsnitt är över fyra timmar långa. perfekt för väldigt långa promenader.",
+     "Du kommer hem och kan ett imperium du inte kunde hitta på kartan förut"
+    ]
+   },
+   "hu": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Dan carlin úgy meséli a történelmet, mint egy regényt, és egyes epizódok négy óránál is hosszabbak. tökéletes a nagyon hosszú sétákhoz.",
+     "Úgy érsz haza, hogy ismersz egy birodalmat, amit korábban a térképen sem találtál volna meg"
+    ]
+   },
+   "sr": {
+    "titre": "4. hardcore history",
+    "paragraphes": [
+     "Den karlin priča istoriju kao roman, a neke epizode traju duže od četiri sata. savršeno za baš duge šetnje.",
+     "Vratiš se kući znajući carstvo koje ranije ne bi našla na mapi"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/allee-parc-lampadaires-nuit.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/ciel-rose-palmiers.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Science stories told like mysteries, made in new york since 2002, about anything from colours to memory.",
+     "You come back with questions you didn't know you had"
+    ]
+   },
+   "fr": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Des histoires de science racontées comme des enquêtes, faites à new york depuis 2002, sur tout, des couleurs à la mémoire.",
+     "Tu reviens avec des questions que tu ne savais pas avoir"
+    ]
+   },
+   "es": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Historias de ciencia contadas como misterios, hechas en nueva york desde 2002, sobre todo, de los colores a la memoria.",
+     "Vuelves con preguntas que no sabías que tenías"
+    ]
+   },
+   "es-419": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Historias de ciencia contadas como misterios, hechas en nueva york desde 2002, sobre todo, de los colores a la memoria.",
+     "Regresas con preguntas que no sabías que tenías"
+    ]
+   },
+   "it": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Storie di scienza raccontate come misteri, fatte a new york dal 2002, su tutto, dai colori alla memoria.",
+     "Torni con domande che non sapevi di avere"
+    ]
+   },
+   "tr": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Gizem gibi anlatılan bilim hikâyeleri, 2002'den beri new york'ta yapılıyor, renklerden hafızaya her şey hakkında.",
+     "Sahip olduğunu bilmediğin sorularla dönersin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Histórias de ciência contadas como mistérios, feitas em nova york desde 2002, sobre tudo, das cores à memória.",
+     "Você volta com perguntas que nem sabia que tinha"
+    ]
+   },
+   "sl": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Znanstvene zgodbe, povedane kot skrivnosti, nastajajo v new yorku od leta 2002, o vsem, od barv do spomina.",
+     "Vrneš se z vprašanji, za katera nisi vedela, da jih imaš"
+    ]
+   },
+   "de": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Wissenschaftsgeschichten, erzählt wie krimis, seit 2002 aus new york, über alles von farben bis zum gedächtnis.",
+     "Du kommst mit fragen zurück, von denen du nicht wusstest, dass du sie hast"
+    ]
+   },
+   "sk": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Vedecké príbehy rozprávané ako záhady, vznikajú v new yorku od roku 2002, o všetkom, od farieb po pamäť.",
+     "Vrátiš sa s otázkami, o ktorých si nevedela, že ich máš"
+    ]
+   },
+   "sv": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Vetenskapshistorier berättade som mysterier, gjorda i new york sedan 2002, om allt från färger till minnet.",
+     "Du kommer tillbaka med frågor du inte visste att du hade"
+    ]
+   },
+   "hu": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Rejtélyként elmesélt tudományos történetek, 2002 óta new yorkból, mindenről a színektől az emlékezetig.",
+     "Olyan kérdésekkel térsz vissza, amikről nem is tudtad, hogy vannak"
+    ]
+   },
+   "sr": {
+    "titre": "5. radiolab",
+    "paragraphes": [
+     "Naučne priče ispričane kao misterije, prave se u njujorku od 2002, o svemu, od boja do pamćenja.",
+     "Vratiš se sa pitanjima za koja nisi znala da ih imaš"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

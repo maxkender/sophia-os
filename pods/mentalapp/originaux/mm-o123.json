@@ -1,0 +1,575 @@
+{
+ "id": "mm-o123",
+ "titre": "How to remember what you study",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to actually remember what you study, ranked #studytips #mentalmaxxing #tierlist #memory",
+  "pt-BR": "como lembrar de verdade o que você estuda, em ranking #dicasdeestudo #mentalmaxxing #tierlist #memoria",
+  "it": "come ricordare davvero ciò che studi, in classifica #studio #mentalmaxxing #tierlist #memoria",
+  "tr": "çalıştığını gerçekten nasıl unutmazsın, sıralı #dersçalışma #mentalmaxxing #tierlist #hafıza",
+  "es": "cómo recordar de verdad lo que estudias, en ranking #tipsdeestudio #mentalmaxxing #tierlist #memoria"
+ },
+ "couverture": {
+  "mise": "collage",
+  "image": {
+   "src": "7697820355800370448/7",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "how to remember",
+   "pt-BR": "como lembrar",
+   "it": "come ricordare",
+   "tr": "çalıştığını",
+   "es": "cómo recordar"
+  },
+  "gros": {
+   "en": "what you study",
+   "pt-BR": "o que estuda",
+   "it": "ciò che studi",
+   "tr": "nasıl",
+   "es": "lo que estudias"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pt-BR": "(ranking)",
+   "it": "(classifica)",
+   "tr": "unutmazsın",
+   "es": "(ranking)"
+  },
+  "edition": {
+   "en": "memory edition",
+   "pt-BR": "edição memória",
+   "it": "edizione memoria",
+   "tr": "hafıza özel",
+   "es": "edición memoria"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7690401294120389889/2",
+     "boite": [
+      216,
+      6,
+      648,
+      498
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7688926567183027474/1",
+     "boite": [
+      328,
+      300,
+      424,
+      490
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my memory tricks",
+  "pt-BR": "avalie meus truques",
+  "it": "vota i miei trucchi",
+  "tr": "taktiklerimi puanla",
+  "es": "califica mis trucos"
+ },
+ "pied": {
+  "en": "what helps you remember?",
+  "pt-BR": "o que te ajuda a lembrar?",
+  "it": "cosa ti aiuta a ricordare?",
+  "tr": "sana ne yardım ediyor?",
+  "es": "¿qué te ayuda a recordar?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "sticks forever",
+    "pt-BR": "fica pra sempre",
+    "it": "resta per sempre",
+    "tr": "kalıcı",
+    "es": "se queda"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "active recall",
+      "pt-BR": "recordação ativa",
+      "it": "richiamo attivo",
+      "tr": "aktif hatırlama",
+      "es": "recuerdo activo"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "pt-BR": "8h de sono",
+      "it": "8 ore di sonno",
+      "tr": "8 saat uyku",
+      "es": "8h de sueño"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "pt-BR": "diário",
+      "it": "scrivere",
+      "tr": "günlük yazmak",
+      "es": "escribir|un diario"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "sticks",
+    "pt-BR": "fixa",
+    "it": "resta",
+    "tr": "akılda kalır",
+    "es": "se fija"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "pomodoro",
+      "pt-BR": "pomodoro",
+      "it": "pomodoro",
+      "tr": "pomodoro",
+      "es": "pomodoro"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "pt-BR": "cochilo de|20 min",
+      "it": "pisolino|di 20 min",
+      "tr": "20 dk|şekerleme",
+      "es": "siesta de|20 min"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "pt-BR": "um treino|pesado",
+      "it": "un allenamento|duro",
+      "tr": "zor bir|antrenman",
+      "es": "un entreno|duro"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "pt-BR": "água",
+      "it": "bere acqua",
+      "tr": "su içmek",
+      "es": "beber agua"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "pt-BR": "ajuda",
+    "it": "aiuta",
+    "tr": "yardımcı",
+    "es": "ayuda"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "pt-BR": "um chá",
+      "it": "tè",
+      "tr": "çay",
+      "es": "un té"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "quiet room",
+      "pt-BR": "quarto|silencioso",
+      "it": "stanza|silenziosa",
+      "tr": "sessiz oda",
+      "es": "cuarto|tranquilo"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "lofi",
+      "pt-BR": "lofi",
+      "it": "lofi",
+      "tr": "lofi",
+      "es": "lofi"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "pt-BR": "uma caminhada|curta",
+      "it": "una breve|camminata",
+      "tr": "kısa yürüyüş",
+      "es": "un paseo|corto"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "fades fast",
+    "pt-BR": "some rápido",
+    "it": "svanisce",
+    "tr": "çabuk uçar",
+    "es": "se borra"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "pretty notes|for insta",
+      "pt-BR": "resumos bonitos|pro insta",
+      "it": "appunti carini|per insta",
+      "tr": "insta için|süslü notlar",
+      "es": "apuntes bonitos|para insta"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "study-with-me|videos",
+      "pt-BR": "vídeos|study with me",
+      "it": "video|study with me",
+      "tr": "study with me|videoları",
+      "es": "vídeos|study with me"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "pt-BR": "um episódio",
+      "it": "un episodio",
+      "tr": "tek bölüm",
+      "es": "un episodio"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late nights",
+      "pt-BR": "dormir tarde",
+      "it": "notti tarde",
+      "tr": "geç saatler",
+      "es": "trasnochar"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "wipes it",
+    "pt-BR": "apaga tudo",
+    "it": "cancella tutto",
+    "tr": "siler",
+    "es": "lo borra todo"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all night",
+      "pt-BR": "jogar|a noite toda",
+      "it": "gaming tutta|la notte",
+      "tr": "sabaha kadar|oyun",
+      "es": "gaming toda|la noche"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      585,
+      1077,
+      98,
+      91
+     ],
+     "t": {
+      "en": "3am scrolling",
+      "pt-BR": "scroll às 3h",
+      "it": "scrollare alle 3",
+      "tr": "gece 3’te scroll",
+      "es": "scroll a las 3"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "pt-BR": "grupos|de conversa",
+      "it": "chat|di gruppo",
+      "tr": "grup|sohbetleri",
+      "es": "chats|de grupo"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "sugar rush",
+      "pt-BR": "pico de|açúcar",
+      "it": "picco di zuccheri",
+      "tr": "şeker patlaması",
+      "es": "subidón de azúcar"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "what exam?",
+   "pt-BR": "que prova?",
+   "it": "quale esame?",
+   "tr": "hangi sınav?",
+   "es": "¿qué examen?"
+  },
+  "cases": [
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     272,
+     848,
+     91,
+     97
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "it": "doomscrolling",
+     "tr": "sonsuz scroll",
+     "es": "scroll infinito"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pt-BR": "reels na cama",
+     "it": "reel a letto",
+     "tr": "yatakta reels",
+     "es": "reels en la cama"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pt-BR": "reels infinitos",
+     "it": "reel infiniti",
+     "tr": "bitmeyen reels",
+     "es": "reels sin fin"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "it": "la tua scelta|(commenta)",
+     "tr": "senin seçimin|(yorum yap)",
+     "es": "tu opción|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 02/12 : full test, accroche « how to X », thème mémoire / révisions. Langues en, pt-BR, it, tr, es ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

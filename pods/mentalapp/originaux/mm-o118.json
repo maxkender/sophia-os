@@ -1,0 +1,815 @@
+{
+ "id": "mm-o118",
+ "titre": "Things that waste your 20s",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that waste your 20s, ranked #20s #mentalmaxxing #tierlist #selfimprovement",
+  "fr": "ce qui gâche tes 20 ans, classé #20ans #mentalmaxxing #tierlist #developpementpersonnel",
+  "pl": "co marnuje twoje najlepsze lata, w rankingu #dwudziestka #mentalmaxxing #tierlist #rozwojosobisty",
+  "it": "cose che sprecano i tuoi 20 anni, in classifica #20anni #mentalmaxxing #tierlist #crescitapersonale",
+  "es": "cosas que desperdician tus 20, ranking #20s #mentalmaxxing #tierlist #desarrollopersonal",
+  "hu": "ami elpazarolja a huszas éveid, rangsorolva #huszasevek #mentalmaxxing #tierlist #onfejlesztes",
+  "pt-BR": "coisas que desperdiçam seus 20 anos, ranqueadas #20anos #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "ro": "lucruri care îți irosesc anii 20, în top #anii20 #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "sr": "stvari koje traće tvoje 20-e, rangirano #dvadesete #mentalmaxxing #tierlist #samorazvoj",
+  "tr": "20'lerini harcayan şeyler, sıralı #20ler #mentalmaxxing #tierlist #kisiselgelisim"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7701153376846826760/1",
+   "boite": [
+    320,
+    345,
+    455,
+    545
+   ]
+  },
+  "haut": {
+   "en": "things that",
+   "fr": "ce qui gâche",
+   "pl": "co marnuje",
+   "it": "cose che",
+   "es": "cosas que",
+   "hu": "amik",
+   "pt-BR": "coisas que",
+   "ro": "lucruri care",
+   "sr": "stvari koje",
+   "tr": "20'lerini"
+  },
+  "gros": {
+   "en": "waste",
+   "fr": "tes 20 ans",
+   "pl": "twoje",
+   "it": "sprecano",
+   "es": "desperdician",
+   "hu": "elpazarolják",
+   "pt-BR": "desperdiçam",
+   "ro": "irosesc",
+   "sr": "traće",
+   "tr": "çöpe atan"
+  },
+  "bas": {
+   "en": "your 20s",
+   "fr": "(classé)",
+   "pl": "najlepsze lata",
+   "it": "i tuoi 20 anni",
+   "es": "tus 20",
+   "hu": "a 20-as éveid",
+   "pt-BR": "seus 20 anos",
+   "ro": "anii tăi 20",
+   "sr": "tvoje 20-e",
+   "tr": "şeyler"
+  },
+  "edition": {
+   "en": "no regrets edition",
+   "fr": "édition zéro regret",
+   "pl": "edycja bez żalu",
+   "it": "edizione zero rimpianti",
+   "es": "edición sin arrepentimientos",
+   "hu": "semmi megbánás kiadás",
+   "pt-BR": "edição zero arrependimento",
+   "ro": "ediția fără regrete",
+   "sr": "izdanje: bez kajanja",
+   "tr": "pişmanlık yok serisi"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7697820355800370448/1",
+     "boite": [
+      222,
+      402,
+      636,
+      756
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7699644186470976786/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7697820355800370448/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "fr": "prouve-moi le contraire",
+  "pl": "udowodnij, że się mylę",
+  "it": "dimostrami il contrario",
+  "es": "demuéstrame lo contrario",
+  "hu": "cáfolj meg",
+  "pt-BR": "me prova que tô errado",
+  "ro": "demonstrează-mi contrariul",
+  "sr": "dokaži da grešim",
+  "tr": "aksini kanıtla"
+ },
+ "pied": {
+  "en": "what are you doing with your 20s?",
+  "fr": "tu fais quoi de tes 20 ans ?",
+  "pl": "co robisz ze swoimi latami?",
+  "it": "cosa fai dei tuoi 20 anni?",
+  "es": "¿qué haces con tus 20?",
+  "hu": "mit kezdesz a 20-as éveiddel?",
+  "pt-BR": "o que você faz com seus 20?",
+  "ro": "ce faci cu anii tăi 20?",
+  "sr": "šta radiš sa svojim 20-im?",
+  "tr": "20'lerinle ne yapıyorsun?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "best investment",
+    "fr": "meilleur investissement",
+    "pl": "najlepsza inwestycja",
+    "it": "miglior investimento",
+    "es": "mejor inversión",
+    "hu": "legjobb befektetés",
+    "pt-BR": "melhor investimento",
+    "ro": "cea mai bună investiție",
+    "sr": "najbolja investicija",
+    "tr": "en iyi yatırım"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "fr": "apprendre un skill",
+      "pl": "nauka|czegoś nowego",
+      "it": "imparare qualcosa",
+      "es": "aprender|una skill",
+      "hu": "új skill|tanulása",
+      "pt-BR": "aprender|uma skill",
+      "ro": "să înveți|un skill",
+      "sr": "učenje|veštine",
+      "tr": "bir beceri|öğrenmek"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "road trip",
+      "fr": "road trip",
+      "pl": "road trip",
+      "it": "road trip",
+      "es": "road trip",
+      "hu": "road trip",
+      "pt-BR": "road trip",
+      "ro": "road trip",
+      "sr": "road trip",
+      "tr": "yol tripi"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "fr": "muscu",
+      "pl": "siłka",
+      "it": "pesi",
+      "es": "gym",
+      "hu": "edzőterem",
+      "pt-BR": "academia",
+      "ro": "sală",
+      "sr": "teretana",
+      "tr": "ağırlık"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "smart",
+    "fr": "malin",
+    "pl": "mądre",
+    "it": "intelligente",
+    "es": "inteligente",
+    "hu": "okos",
+    "pt-BR": "esperto",
+    "ro": "deștept",
+    "sr": "pametno",
+    "tr": "akıllıca"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "fr": "lire",
+      "pl": "czytanie",
+      "it": "leggere",
+      "es": "leer",
+      "hu": "olvasás",
+      "pt-BR": "ler",
+      "ro": "cititul",
+      "sr": "čitanje",
+      "tr": "okumak"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "fr": "cuisiner",
+      "pl": "gotowanie",
+      "it": "cucinare",
+      "es": "cocinar",
+      "hu": "főzés",
+      "pt-BR": "cozinhar",
+      "ro": "gătitul",
+      "sr": "kuvanje",
+      "tr": "yemek yapmak"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "fr": "randonnée",
+      "pl": "wędrówka",
+      "it": "trekking",
+      "es": "senderismo",
+      "hu": "túrázás",
+      "pt-BR": "trilha",
+      "ro": "drumeții",
+      "sr": "planinarenje",
+      "tr": "doğa yürüyüşü"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "keeping|your word",
+      "fr": "tenir|parole",
+      "pl": "dotrzymywanie|słowa",
+      "it": "mantenere|la parola",
+      "es": "cumplir|tu palabra",
+      "hu": "betartani|a szavad",
+      "pt-BR": "cumprir|a palavra",
+      "ro": "să-ți ții|cuvântul",
+      "sr": "držanje|reči",
+      "tr": "sözünü|tutmak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "fine",
+    "fr": "ok",
+    "pl": "ok",
+    "it": "ok",
+    "es": "bien",
+    "hu": "oké",
+    "pt-BR": "ok",
+    "ro": "ok",
+    "sr": "okej",
+    "tr": "idare eder"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      910,
+      895,
+      86,
+      132
+     ],
+     "t": {
+      "en": "chess",
+      "fr": "échecs",
+      "pl": "szachy",
+      "it": "scacchi",
+      "es": "ajedrez",
+      "hu": "sakk",
+      "pt-BR": "xadrez",
+      "ro": "șah",
+      "sr": "šah",
+      "tr": "satranç"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "pc building",
+      "fr": "monter un pc",
+      "pl": "składanie pc",
+      "it": "montare un pc",
+      "es": "armar un pc",
+      "hu": "pc-építés",
+      "pt-BR": "montar pc",
+      "ro": "să-ți faci pc",
+      "sr": "sklapanje pc-ja",
+      "tr": "pc toplamak"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "fr": "un podcast",
+      "pl": "podcast",
+      "it": "un podcast",
+      "es": "un podcast",
+      "hu": "egy podcast",
+      "pt-BR": "um podcast",
+      "ro": "un podcast",
+      "sr": "podkast",
+      "tr": "bir podcast"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "fr": "yoga",
+      "pl": "joga",
+      "it": "yoga",
+      "es": "yoga",
+      "hu": "jóga",
+      "pt-BR": "yoga",
+      "ro": "yoga",
+      "sr": "joga",
+      "tr": "yoga"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "fr": "bof",
+    "pl": "meh",
+    "it": "mah",
+    "es": "meh",
+    "hu": "meh",
+    "pt-BR": "meh",
+    "ro": "meh",
+    "sr": "meh",
+    "tr": "meh"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "fr": "une série",
+      "pl": "serial",
+      "it": "una serie",
+      "es": "una serie",
+      "hu": "egy sorozat",
+      "pt-BR": "uma série",
+      "ro": "un serial",
+      "sr": "serija",
+      "tr": "bir dizi"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "fr": "café",
+      "pl": "kawa",
+      "it": "caffè",
+      "es": "café",
+      "hu": "kávé",
+      "pt-BR": "café",
+      "ro": "cafea",
+      "sr": "kafa",
+      "tr": "kahve"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "fr": "nouvelle tenue",
+      "pl": "nowy outfit",
+      "it": "outfit nuovo",
+      "es": "outfit nuevo",
+      "hu": "új outfit",
+      "pt-BR": "look novo",
+      "ro": "outfit nou",
+      "sr": "nova garderoba",
+      "tr": "yeni kombin"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "record shop",
+      "fr": "disquaire",
+      "pl": "sklep|z płytami",
+      "it": "negozio|di dischi",
+      "es": "tienda de vinilos",
+      "hu": "lemezbolt",
+      "pt-BR": "loja de discos",
+      "ro": "magazin de viniluri",
+      "sr": "prodavnica ploča",
+      "tr": "plakçı"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "wasted time",
+    "fr": "temps perdu",
+    "pl": "stracony czas",
+    "it": "tempo perso",
+    "es": "tiempo perdido",
+    "hu": "elpazarolt idő",
+    "pt-BR": "tempo perdido",
+    "ro": "timp pierdut",
+    "sr": "bačeno vreme",
+    "tr": "boşa zaman"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "fr": "gaming|toute la journée",
+      "pl": "granie|cały dzień",
+      "it": "gaming|tutto il giorno",
+      "es": "gaming|todo el día",
+      "hu": "gaming|egész nap",
+      "pt-BR": "jogar|o dia todo",
+      "ro": "gaming|toată ziua",
+      "sr": "gejming|ceo dan",
+      "tr": "bütün gün|oyun"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "fr": "checker|les likes",
+      "pl": "sprawdzanie|lajków",
+      "it": "controllare|i like",
+      "es": "mirar likes",
+      "hu": "lájkok nézése",
+      "pt-BR": "checar likes",
+      "ro": "verifici like-uri",
+      "sr": "provera lajkova",
+      "tr": "beğeni kontrolü"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "fr": "grasse mat’",
+      "pl": "odsypianie",
+      "it": "dormire tanto",
+      "es": "dormir hasta tarde",
+      "hu": "délig alvás",
+      "pt-BR": "dormir até tarde",
+      "ro": "somn până la prânz",
+      "sr": "spavanje do podne",
+      "tr": "öğlene kadar uyku"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "fr": "marathon|youtube",
+      "pl": "maraton|youtube",
+      "it": "maratona|youtube",
+      "es": "maratón|de youtube",
+      "hu": "youtube|maraton",
+      "pt-BR": "maratona|de youtube",
+      "ro": "maraton|de youtube",
+      "sr": "youtube|maraton",
+      "tr": "youtube|maratonu"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "wasted decade",
+   "fr": "décennie perdue",
+   "pl": "stracona dekada",
+   "it": "decennio perso",
+   "es": "década perdida",
+   "hu": "elpazarolt évtized",
+   "pt-BR": "década perdida",
+   "ro": "deceniu pierdut",
+   "sr": "bačena decenija",
+   "tr": "kayıp on yıl"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "fr": "scroller sans fin",
+     "pl": "doomscrolling",
+     "it": "doomscrolling",
+     "es": "doomscrolling",
+     "hu": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "ro": "doomscrolling",
+     "sr": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "fr": "applis de paris",
+     "pl": "bukmacherka",
+     "it": "app di scommesse",
+     "es": "apps de apuestas",
+     "hu": "fogadós appok",
+     "pt-BR": "apps de aposta",
+     "ro": "aplicații de pariuri",
+     "sr": "aplikacije za klađenje",
+     "tr": "bahis uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "fr": "reels à l’infini",
+     "pl": "reels bez końca",
+     "it": "reel infiniti",
+     "es": "reels infinitos",
+     "hu": "végtelen reels",
+     "pt-BR": "reels infinitos",
+     "ro": "reels la infinit",
+     "sr": "beskrajni rilsi",
+     "tr": "bitmeyen reels"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "pl": "twój typ|(skomentuj)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "hu": "a te tipped|(kommentben)",
+     "pt-BR": "sua opção|(comenta)",
+     "ro": "opțiunea ta|(comentează)",
+     "sr": "tvoj izbor|(komentar)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 30/11 : full test, accroche « things that X », thème tes 20 ans. Langues en, fr, pl, it ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

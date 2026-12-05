@@ -1,0 +1,550 @@
+{
+  "id": "hl-045",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « DESTROY HER EGO WITH THESE WORDS. » (2,1 M), « She says: / You say: ». Accroche neuve « HOW TO COMFORT HER LIKE A MAN. ». Carte Artura (3) : Van Gogh, La Berceuse (The Met 437984), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met et lettres de Van Gogh) : il voulait que ce portrait d'une femme qui berce un berceau console comme une berceuse. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-berceuse.jpg": {
+      "musee": "The Met",
+      "id": "437984",
+      "titre": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+      "artiste": "Vincent van Gogh",
+      "date": "1889",
+      "url": "https://www.metmuseum.org/art/collection/search/437984"
+    }
+  },
+  "titre": {
+    "en": "How to comfort her like a man.",
+    "el": "Πώς να την παρηγορείς σαν άντρας.",
+    "es-419": "Cómo consolarla como un hombre.",
+    "it": "Come consolarla da uomo.",
+    "hu": "Hogyan vigasztald férfi módjára.",
+    "sr": "Kako da je utešiš kao muškarac.",
+    "pt-BR": "Como consolar ela como um homem.",
+    "sk": "Ako ju utešiť ako chlap.",
+    "es": "Cómo consolarla como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #relationships ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO\nCOMFORT HER\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΤΗΝ\nΠΑΡΗΓΟΡΕΙΣ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO\nCONSOLARLA\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME\nCONSOLARLA\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN\nVIGASZTALD\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA JE\nUTEŠIŠ\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO\nCONSOLAR ELA\nCOMO UM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO JU\nUTEŠIŤ\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO\nCONSOLARLA\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's overwhelmed.",
+        "paragraphes": [
+          "**She says:**\n“I have too much to do.”",
+          "**You say:**\n“Let's make a list together.\nI'll bring dinner.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν είναι πνιγμένη.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Έχω πάρα πολλά να κάνω.»",
+          "**Εσύ λες:**\n«Ας κάνουμε μαζί μια λίστα. Φέρνω εγώ φαγητό.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando está agobiada.",
+        "paragraphes": [
+          "**Ella dice:**\n“Tengo demasiado que hacer.”",
+          "**Tú dices:**\n“Hagamos una lista juntos. Yo llevo la cena.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando è sommersa.",
+        "paragraphes": [
+          "**Lei dice:**\n“Ho troppe cose da fare.”",
+          "**Tu dici:**\n“Facciamo una lista insieme. La cena la porto io.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha összecsapnak a feje felett.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Túl sok a dolgom.”",
+          "**Te mondod:**\n„Írjunk együtt egy listát. Én hozom a vacsorát.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad je preopterećena.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Imam previše posla.”",
+          "**Ti kažeš:**\n„Hajde da zajedno napravimo spisak. Ja donosim večeru.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela está sobrecarregada.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tenho coisa demais pra fazer.”",
+          "**Você diz:**\n“Vamos fazer uma lista juntos. Eu levo o jantar.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď je zavalená.",
+        "paragraphes": [
+          "**Ona povie:**\n„Mám toho priveľa.“",
+          "**Ty povieš:**\n„Spravme si spolu zoznam. Večeru prinesiem ja.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando está agobiada.",
+        "paragraphes": [
+          "**Ella dice:**\n“Tengo demasiado que hacer.”",
+          "**Tú dices:**\n“Hagamos una lista juntos. La cena la traigo yo.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she cries.",
+        "paragraphes": [
+          "**She says:**\n“Sorry, I'm a mess.”",
+          "**You say:**\n“You don't need to apologize.\nI'm right here.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν κλαίει.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Συγγνώμη, είμαι χάλια.»",
+          "**Εσύ λες:**\n«Δεν χρειάζεται να ζητάς συγγνώμη. Είμαι εδώ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando llora.",
+        "paragraphes": [
+          "**Ella dice:**\n“Perdón, estoy hecha un desastre.”",
+          "**Tú dices:**\n“No tienes que disculparte. Estoy aquí.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando piange.",
+        "paragraphes": [
+          "**Lei dice:**\n“Scusa, sono un disastro.”",
+          "**Tu dici:**\n“Non devi scusarti. Sono qui.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha sír.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Bocsánat, szét vagyok esve.”",
+          "**Te mondod:**\n„Nem kell bocsánatot kérned. Itt vagyok.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad plače.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Izvini, u haosu sam.”",
+          "**Ti kažeš:**\n„Ne moraš da se izvinjavaš. Tu sam.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela chora.",
+        "paragraphes": [
+          "**Ela diz:**\n“Desculpa, tô um caos.”",
+          "**Você diz:**\n“Não precisa pedir desculpa. Tô aqui.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď plače.",
+        "paragraphes": [
+          "**Ona povie:**\n„Prepáč, som troska.“",
+          "**Ty povieš:**\n„Nemusíš sa ospravedlňovať. Som tu.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando llora.",
+        "paragraphes": [
+          "**Ella dice:**\n“Perdona, estoy hecha un desastre.”",
+          "**Tú dices:**\n“No tienes que disculparte. Estoy aquí.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-berceuse.jpg",
+      "en": {
+        "titre": "When she can't sleep.",
+        "avant": [
+          "**She says:** “I can't sleep.”",
+          "**You say:** “Van Gogh wanted this\nto feel like a lullaby.\nLook at it with me.”"
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Όταν δεν μπορεί να κοιμηθεί.",
+        "avant": [
+          "**Εκείνη λέει:** «Δεν μπορώ να κοιμηθώ.»",
+          "**Εσύ λες:** «Ο Βαν Γκογκ ήθελε αυτός ο πίνακας να μοιάζει με νανούρισμα.»"
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando no puede dormir.",
+        "avant": [
+          "**Ella dice:** “No puedo dormir.”",
+          "**Tú dices:** “Van Gogh quería que este cuadro se sintiera como una canción de cuna.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Quando non riesce a dormire.",
+        "avant": [
+          "**Lei dice:** “Non riesco a dormire.”",
+          "**Tu dici:** “Van Gogh voleva che questo quadro fosse come una ninna nanna.”"
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Ha nem tud aludni.",
+        "avant": [
+          "**Ő mondja:** „Nem tudok aludni.”",
+          "**Te mondod:** „Van Gogh azt akarta, hogy ez a kép olyan legyen, mint egy altatódal.”"
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Kad ne može da spava.",
+        "avant": [
+          "**Ona kaže:** „Ne mogu da spavam.”",
+          "**Ti kažeš:** „Van Gog je želeo da ova slika bude kao uspavanka.”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela não consegue dormir.",
+        "avant": [
+          "**Ela diz:** “Não consigo dormir.”",
+          "**Você diz:** “Van Gogh queria que este quadro fosse como uma canção de ninar.”"
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Keď nemôže zaspať.",
+        "avant": [
+          "**Ona povie:** „Neviem zaspať.“",
+          "**Ty povieš:** „Van Gogh chcel, aby bol tento obraz ako uspávanka.“"
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Cuando no puede dormir.",
+        "avant": [
+          "**Ella dice:** “No puedo dormir.”",
+          "**Tú dices:** “Van Gogh quería que este cuadro se sintiera como una canción de cuna.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she doubts herself.",
+        "paragraphes": [
+          "**She says:**\n“What if I fail?”",
+          "**You say:**\n“Then we figure it out.\nBut I don't think you will.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν αμφιβάλλει για τον εαυτό της.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Κι αν αποτύχω;»",
+          "**Εσύ λες:**\n«Τότε θα το λύσουμε. Αλλά δεν νομίζω ότι θα αποτύχεις.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando duda de sí misma.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Y si fracaso?”",
+          "**Tú dices:**\n“Entonces lo resolvemos. Pero no creo que pase.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dubita di sé.",
+        "paragraphes": [
+          "**Lei dice:**\n“E se fallisco?”",
+          "**Tu dici:**\n“Allora troviamo una soluzione. Ma non credo che succederà.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha kételkedik magában.",
+        "paragraphes": [
+          "**Ő mondja:**\n„És ha nem sikerül?”",
+          "**Te mondod:**\n„Akkor megoldjuk. De szerintem sikerülni fog.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad sumnja u sebe.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Šta ako ne uspem?”",
+          "**Ti kažeš:**\n„Onda ćemo to rešiti. Ali mislim da hoćeš.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela duvida de si.",
+        "paragraphes": [
+          "**Ela diz:**\n“E se eu falhar?”",
+          "**Você diz:**\n“Aí a gente resolve. Mas acho que não vai.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď pochybuje o sebe.",
+        "paragraphes": [
+          "**Ona povie:**\n„Čo ak zlyhám?“",
+          "**Ty povieš:**\n„Tak to spolu vyriešime. Ale myslím, že to zvládneš.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando duda de sí misma.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Y si fracaso?”",
+          "**Tú dices:**\n“Entonces lo resolvemos. Pero no creo que pase.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she wants space.",
+        "paragraphes": [
+          "**She says:**\n“I need some time alone.”",
+          "**You say:**\n“Of course. I'm here\nwhen you're ready.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν θέλει χώρο.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Χρειάζομαι λίγο χρόνο μόνη.»",
+          "**Εσύ λες:**\n«Φυσικά. Είμαι εδώ όταν είσαι έτοιμη.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando necesita espacio.",
+        "paragraphes": [
+          "**Ella dice:**\n“Necesito un rato a solas.”",
+          "**Tú dices:**\n“Claro. Aquí estoy cuando quieras.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando vuole spazio.",
+        "paragraphes": [
+          "**Lei dice:**\n“Ho bisogno di stare un po' da sola.”",
+          "**Tu dici:**\n“Certo. Ci sono quando sei pronta.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha térre van szüksége.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Kell egy kis idő egyedül.”",
+          "**Te mondod:**\n„Persze. Itt vagyok, ha készen állsz.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad joj treba prostor.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Treba mi malo vremena nasamo.”",
+          "**Ti kažeš:**\n„Naravno. Tu sam kad budeš spremna.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela quer espaço.",
+        "paragraphes": [
+          "**Ela diz:**\n“Preciso de um tempo sozinha.”",
+          "**Você diz:**\n“Claro. Tô aqui quando você quiser.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď chce priestor.",
+        "paragraphes": [
+          "**Ona povie:**\n„Potrebujem chvíľu byť sama.“",
+          "**Ty povieš:**\n„Jasné. Som tu, keď budeš pripravená.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando necesita espacio.",
+        "paragraphes": [
+          "**Ella dice:**\n“Necesito un rato a solas.”",
+          "**Tú dices:**\n“Claro. Aquí estoy cuando quieras.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Comfort isn't fixing everything.\nIt's making her feel less alone.",
+          "**A boy gives advice.**\n**A man gives presence.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η παρηγοριά δεν είναι να λύνεις τα πάντα. Είναι να νιώθει λιγότερο μόνη.",
+          "**Το αγόρι δίνει συμβουλές.**\n**Ο άντρας δίνει παρουσία.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Consolar no es arreglarlo todo. Es que se sienta menos sola.",
+          "**Un niño da consejos.**\n**Un hombre está presente.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Consolare non è risolvere tutto. È farla sentire meno sola.",
+          "**Un ragazzino dà consigli.**\n**Un uomo c'è.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A vigasz nem az, hogy mindent megoldasz. Hanem hogy kevésbé érzi magát egyedül.",
+          "**A kisfiú tanácsot ad.**\n**A férfi jelen van.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Uteha nije da sve popraviš. Već da se oseća manje sama.",
+          "**Dečak deli savete.**\n**Muškarac je prisutan.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Consolar não é resolver tudo. É fazer ela se sentir menos sozinha.",
+          "**O garoto dá conselho.**\n**O homem dá presença.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Utešiť neznamená všetko vyriešiť. Znamená, že sa cíti menej sama.",
+          "**Chlapec dáva rady.**\n**Muž je pri nej.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Consolar no es arreglarlo todo. Es que se sienta menos sola.",
+          "**Un niño da consejos.**\n**Un hombre está presente.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

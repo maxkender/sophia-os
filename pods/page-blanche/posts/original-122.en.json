@@ -1,0 +1,318 @@
+{
+ "post_id": "original-122",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 hobbies to make you",
+      "dangerously disciplined"
+     ],
+     "texte": "your brain reacts to sound [[more than you think]]"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "alignement": "droite",
+     "texte": "(5 studies, all real)"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_33baed0f.jpg",
+      "boite": [
+       0,
+       1100,
+       1504,
+       1128
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "try body doubling"
+     ],
+     "texte": "[[out of ideas]]?"
+    },
+    "T2": {
+     "en": [
+      "work next to someone else, a friend on facetime,",
+      "a library, a café full of people"
+     ],
+     "texte": "go work in a café. you want medium background noise (~70 dB), not total silence"
+    },
+    "T3": {
+     "en": [
+      "just having another",
+      "person there makes it",
+      "way easier to start",
+      "and stay on task"
+     ],
+     "texte": "in a 2012 study, that level of noise [[boosted people's creativity]]"
+    },
+    "T4": {
+     "en": [
+      "it's one of the most",
+      "popular adhd tricks",
+      "for a reason,",
+      "especially when you",
+      "can't make yourself",
+      "start"
+     ],
+     "texte": "but crank it up to 85 dB and the effect [[flips]]. aim for café chatter, not a construction site"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_6ec96779.jpg",
+      "boite": [
+       0,
+       0,
+       1302,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop buying stuff for a new habit"
+     ],
+     "texte": "studying? [[turn off the lyrics]]"
+    },
+    "T2": {
+     "en": [
+      "new gym clothes, a planner, a nice notebook,",
+      "buying it feels like you've already started"
+     ],
+     "texte": "whether it's your favorite playlist or not, songs with lyrics hurt reading comprehension"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "from the idea of",
+      "changing"
+     ],
+     "texte": "your brain is reading words while hearing other ones"
+    },
+    "T4": {
+     "en": [
+      "without doing any",
+      "of the work"
+     ],
+     "texte": "they [[trip over each other]]"
+    },
+    "T5": {
+     "en": [
+      "start with what you already have. the habit is the hard",
+      "part, not the equipment"
+     ],
+     "texte": "2014 study: people understood more [[in silence]] or with music without lyrics"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00f0a7a2.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1308
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write it down the second you think of it"
+     ],
+     "texte": "stress spike? [[put on nature sounds]]"
+    },
+    "T2": {
+     "en": [
+      "a task, an idea, something you need to buy. if you",
+      "don't write it down right away, it's gone in 30",
+      "seconds"
+     ],
+     "texte": "birds, a stream, wind in the leaves. not traffic, not the tv in the background, not a room full of chatter"
+    },
+    "T3": {
+     "en": [
+      "your brain can only hold",
+      "a few things at once."
+     ],
+     "texte": "2010 study, right after a stressful task:"
+    },
+    "T4": {
+     "en": [
+      "so give it a notebook and",
+      "stop trying to remember",
+      "everything."
+     ],
+     "texte": "bodies [[calmed down faster]] with nature sounds than with noise"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_143293b6.jpg",
+      "boite": [
+       0,
+       1700,
+       1504,
+       812
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop checking your phone first thing",
+      "in the morning"
+     ],
+     "texte": "ever get [[chills]] from your favorite song? that's normal"
+    },
+    "T2": {
+     "en": [
+      "the first thing you see sets the tone, and right",
+      "now it’s notifications and other people’s lives"
+     ],
+     "texte": "that exact part where the hair on your arms stands up. it's all in your head, and it's been measured"
+    },
+    "T3": {
+     "en": [
+      "give yourself the",
+      "first 30 minutes",
+      "without your phone"
+     ],
+     "texte": "your brain releases [[dopamine]] right at the chill"
+    },
+    "T4": {
+     "en": [
+      "you start the day doing what you chose, instead of",
+      "reacting to whatever your phone throws at you"
+     ],
+     "texte": "2011 study: it actually starts [[even before]], the moment it senses that part coming"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_18d50da0.jpg",
+      "boite": [
+       0,
+       1400,
+       1664,
+       1018
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "want to scroll? [[learn something]]"
+    },
+    "T2": {
+     "en": [
+      "short form content is",
+      "frying your attention span"
+     ],
+     "texte": "your brain soaks up whatever you keep feeding it"
+    },
+    "T3": {
+     "en": [
+      "books are proven to make",
+      "you smarter, more",
+      "empathetic and more",
+      "successful"
+     ],
+     "texte": "yesterday's lesson: why the renaissance [[started in italy]] of all places"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i",
+      "read for 20 minutes"
+     ],
+     "texte": "i used to doomscroll, now when i'm on my phone anyway i do [[a 5 min lesson on the Sophia app]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "[[the mozart effect]]?"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "1993: a study says mozart boosts spatial reasoning"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "the effect lasted about 15 min, in college students. too late, [[the myth took off]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "1998: georgia plans a classical cd for every newborn. 2010 meta-analysis: [[nothing special]] about mozart"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_20dc7598.jpg",
+      "boite": [
+       0,
+       0,
+       1664,
+       2496
+      ]
+     }
+    }
+   }
+  }
+ }
+}

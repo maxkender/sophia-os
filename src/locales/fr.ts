@@ -9938,7 +9938,7 @@ export const fr = {
     },
     // 03/12 (Max) : Mellow remplace Ruul pour la paie (sauf les posteurs US, qui restent sur Ruul).
     mellow: {
-      excuse: "Nous sommes désolés : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow. Pour continuer d'être payé·e (dès ce lundi), configure ton compte Mellow ci-dessous (environ 10 minutes). Les semaines déjà faites sont gardées et payées sur Mellow, et les bonus de performance (si tu y as droit) vont à ceux qui passent sur Mellow et continuent avec nous.",
+      excuse: "Nous sommes désolés : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow. Pour continuer d'être payé·e (dès ce lundi), configure ton compte Mellow ci-dessous (environ 10 minutes). Les semaines déjà faites sont gardées et payées sur Mellow.",
       bloc: {
         titre: "Pour être payé·e chaque lundi, configure Mellow (une fois, environ 10 minutes) :",
         invitation: "Ouvre l'email d'invitation de Mellow (envoyé à {{email}}) et crée ton compte depuis son lien, avec ce même email. Ne le change pas, et ne t'inscris pas seul·e sur my.mellow.io.",

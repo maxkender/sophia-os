@@ -6,6 +6,7 @@ import {
   emailRefuseParMellow,
   escaladerMellow,
   etapeMellow,
+  GUIDE_MELLOW,
   reponseCasMellow,
   type SuiviMellow,
   TEXTES_MELLOW,
@@ -150,4 +151,14 @@ Deno.test("05/12 : son adresse email ou son compte : message privé", () => {
   assertEquals(reponseCasMellow("invitation", { message: "", suivi: suivi({ email: "ana@hotmail.com" }), pays: "FR", demandesAvant: 0, enPublic: true }).personnel, true);
   // La ligne du support Mellow (support@mellow.io) n'est pas une adresse personnelle.
   assertEquals(reponseCasMellow("carte", { message: "", suivi: s, pays: "FR", demandesAvant: 0, enPublic: true }).personnel, false);
+});
+
+Deno.test("05/12 : plus de bonus de performance promis ; le seul bonus est le parrainage, pas de bonus sur les vues", () => {
+  for (const [cle, v] of Object.entries(TEXTES_MELLOW)) assert(!/performance|if you're eligible/i.test(v), cle);
+  assert(!/bonus de performance \(s'il y a droit\)/.test(GUIDE_MELLOW));
+  assertEquals(
+    TEXTES_MELLOW.bonus,
+    "For now, the only bonus is the referral bonus: $10 per friend you invite, paid once their first week has been paid. There's no bonus on views.",
+  );
+  assert(GUIDE_MELLOW.includes(TEXTES_MELLOW.bonus));
 });

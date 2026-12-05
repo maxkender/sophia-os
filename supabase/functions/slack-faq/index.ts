@@ -7,6 +7,7 @@ import {
   type EvenementSlack,
   type LigneSuivie,
   MESSAGE_ATTENTE_SLACK,
+  mentionneEquipe,
   propositionDe,
   reponseDansFil,
   type ReglagesFaq,
@@ -208,14 +209,16 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   if (!admins.has(tri.auteur) && !managers.has(tri.auteur)) {
     // 03/12 : dans le salon de paie (Mellow et Ruul US), la plateforme suit le canal de paie du posteur.
     const plateforme = await plateformeDuMessage(db, tri.canal, tri.auteur);
+    // 05/12 (Max) : un message qui tague l'équipe (« @Adrien … ») est pour elle : le support le garde, le bot se tait.
+    const equipe_taguee = mentionneEquipe(tri.texte, new Set([...admins, ...managers.keys()]));
     try {
       if (tri.cas === "suite") {
         // 21/11 (Max) : le bot répond aussi dans le fil ; l'auteur et le ts servent quand le fil n'est pas une demande suivie.
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme });
+        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme, equipe_taguee });
       } else {
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme });
+        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme, equipe_taguee });
       }
     } catch (e) {
       console.error("[slack-faq] support", messageErreur(e));

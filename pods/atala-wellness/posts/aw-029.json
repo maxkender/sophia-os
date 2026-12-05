@@ -8,10 +8,22 @@
   "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
  },
  "titre": {
-  "en": "6 wellness habits that make you move more in a week"
+  "en": "6 wellness habits that make you move more in a week",
+  "fr": "6 habitudes wellness qui te font bouger plus en une semaine",
+  "de": "6 wellness-gewohnheiten, mit denen du dich in einer woche mehr bewegst",
+  "it": "6 abitudini wellness che ti fanno muovere di più in una settimana",
+  "hu": "6 wellness szokás, amitől egy hét alatt többet mozogsz",
+  "ro": "6 obiceiuri wellness care te fac să te miști mai mult într-o săptămână",
+  "el": "6 wellness συνήθειες που σε κάνουν να κινείσαι περισσότερο σε μια βδομάδα"
  },
  "legendes": {
-  "en": "movement, the gentle way 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving"
+  "en": "movement, the gentle way 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving",
+  "fr": "bouger, en douceur 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving",
+  "de": "bewegung, ganz sanft 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving",
+  "it": "movimento, con dolcezza 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving",
+  "hu": "mozgás, a gyengéd úton 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving",
+  "ro": "mișcare, cu blândețe 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving",
+  "el": "κίνηση, με τον ήπιο τρόπο 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving"
  },
  "musique": {
   "titre": "save a prayer",
@@ -38,6 +50,30 @@
    "en": {
     "titre": "6 wellness habits that make you move more in a week",
     "note": "(no gym needed)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness qui te font bouger plus en une semaine",
+    "note": "(sans salle de sport)"
+   },
+   "de": {
+    "titre": "6 wellness-gewohnheiten, mit denen du dich in einer woche mehr bewegst",
+    "note": "(ganz ohne gym)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness che ti fanno muovere di più in una settimana",
+    "note": "(senza palestra)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, amitől egy hét alatt többet mozogsz",
+    "note": "(edzőterem nélkül)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness care te fac să te miști mai mult într-o săptămână",
+    "note": "(fără sală)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες που σε κάνουν να κινείσαι περισσότερο σε μια βδομάδα",
+    "note": "(χωρίς γυμναστήριο)"
    }
   },
   {
@@ -51,6 +87,60 @@
      "a basket for _the groceries_"
     ],
     "chute": "pedal, _don't wait_"
+   },
+   "fr": {
+    "titre": "le vélo _au lieu du bus_",
+    "intro": "pour tout ce qui fait _moins de 5 km_",
+    "paragraphes": [
+     "de l'air frais, pas d'attente, et tu arrives _vraiment réveillée_",
+     "un panier pour _les courses_"
+    ],
+    "chute": "pédale, _n'attends pas_"
+   },
+   "de": {
+    "titre": "das rad _statt des busses_",
+    "intro": "für alles _unter 5 km_",
+    "paragraphes": [
+     "frische luft, kein warten, und du kommst _richtig wach_ an",
+     "ein korb für _den einkauf_"
+    ],
+    "chute": "in die pedale, _statt zu warten_"
+   },
+   "it": {
+    "titre": "la bici _al posto del bus_",
+    "intro": "per tutto _sotto i 5 km_",
+    "paragraphes": [
+     "aria fresca, niente attese, e arrivi _sveglia davvero_",
+     "un cestino per _la spesa_"
+    ],
+    "chute": "pedala, _non aspettare_"
+   },
+   "hu": {
+    "titre": "bicikli _busz helyett_",
+    "intro": "mindenhez, ami _5 km alatt_ van",
+    "paragraphes": [
+     "friss levegő, semmi várakozás, és _tényleg ébren_ érkezel",
+     "egy kosár _a bevásárláshoz_"
+    ],
+    "chute": "tekerj, _ne várj_"
+   },
+   "ro": {
+    "titre": "bicicleta _în loc de autobuz_",
+    "intro": "pentru tot ce e _sub 5 km_",
+    "paragraphes": [
+     "aer curat, fără așteptat, și ajungi _chiar trează_",
+     "un coș pentru _cumpărături_"
+    ],
+    "chute": "pedalează, _nu aștepta_"
+   },
+   "el": {
+    "titre": "ποδήλατο _αντί για λεωφορείο_",
+    "intro": "για οτιδήποτε _κάτω από 5 χλμ_",
+    "paragraphes": [
+     "καθαρός αέρας, καθόλου αναμονή, και φτάνεις _όντως ξύπνια_",
+     "ένα καλάθι για _τα ψώνια_"
+    ],
+    "chute": "κάνε πετάλι, _μην περιμένεις_"
    }
   },
   {
@@ -64,6 +154,60 @@
      "catch up, _no phones_"
     ],
     "chute": "walk and talk, _every evening_"
+   },
+   "fr": {
+    "titre": "une balade _après le dîner_",
+    "intro": "10 minutes, _avec une amie_",
+    "paragraphes": [
+     "une marche lente après manger, c'est le moyen le plus simple de _bouger un peu plus_",
+     "on papote, _sans téléphone_"
+    ],
+    "chute": "marcher et papoter, _chaque soir_"
+   },
+   "de": {
+    "titre": "ein spaziergang _nach dem essen_",
+    "intro": "10 minuten, _mit einer freundin_",
+    "paragraphes": [
+     "ein langsamer spaziergang nach dem essen ist der einfachste weg, _dich ein bisschen mehr zu bewegen_",
+     "quatschen, _ohne handy_"
+    ],
+    "chute": "gehen und reden, _jeden abend_"
+   },
+   "it": {
+    "titre": "una passeggiata _dopo cena_",
+    "intro": "10 minuti, _con un'amica_",
+    "paragraphes": [
+     "una passeggiata lenta dopo mangiato è il modo più facile per _muoverti un po' di più_",
+     "due chiacchiere, _niente telefoni_"
+    ],
+    "chute": "cammina e chiacchiera, _ogni sera_"
+   },
+   "hu": {
+    "titre": "séta _vacsora után_",
+    "intro": "10 perc, _egy barátnővel_",
+    "paragraphes": [
+     "egy lassú séta evés után a legkönnyebb módja, hogy _egy kicsit többet mozogj_",
+     "dumcsi, _telefon nélkül_"
+    ],
+    "chute": "séta és beszélgetés, _minden este_"
+   },
+   "ro": {
+    "titre": "o plimbare _după cină_",
+    "intro": "10 minute, _cu o prietenă_",
+    "paragraphes": [
+     "o plimbare lentă după masă e cel mai ușor mod de _a te mișca puțin mai mult_",
+     "povești, _fără telefoane_"
+    ],
+    "chute": "mers și povești, _în fiecare seară_"
+   },
+   "el": {
+    "titre": "μια βόλτα _μετά το βραδινό_",
+    "intro": "10 λεπτά, _με μια φίλη_",
+    "paragraphes": [
+     "μια χαλαρή βόλτα μετά το φαγητό είναι ο πιο εύκολος τρόπος _να κινηθείς λίγο παραπάνω_",
+     "κουβεντούλα, _χωρίς κινητά_"
+    ],
+    "chute": "βόλτα και κουβέντα, _κάθε βράδυ_"
    }
   },
   {
@@ -77,6 +221,60 @@
      "reach high, _breathe slow_"
     ],
     "chute": "small stretch, _big relief_"
+   },
+   "fr": {
+    "titre": "s'étirer _où que tu sois_",
+    "intro": "plage, cuisine, _salon_",
+    "paragraphes": [
+     "deux minutes d'étirements réveillent _un corps tout raide_",
+     "bras en l'air, _souffle lent_"
+    ],
+    "chute": "petit étirement, _gros bien-être_"
+   },
+   "de": {
+    "titre": "dehnen, _egal wo du bist_",
+    "intro": "strand, küche, _wohnzimmer_",
+    "paragraphes": [
+     "zwei minuten dehnen wecken _einen steifen körper_ auf",
+     "hoch strecken, _langsam atmen_"
+    ],
+    "chute": "kleine dehnung, _großes wohlgefühl_"
+   },
+   "it": {
+    "titre": "stretching _ovunque tu sia_",
+    "intro": "spiaggia, cucina, _salotto_",
+    "paragraphes": [
+     "due minuti di stretching svegliano _un corpo rigido_",
+     "braccia in alto, _respiro lento_"
+    ],
+    "chute": "piccolo stretching, _grande sollievo_"
+   },
+   "hu": {
+    "titre": "nyújts, _bárhol is vagy_",
+    "intro": "strand, konyha, _nappali_",
+    "paragraphes": [
+     "két perc nyújtás felébreszti _a merev tested_",
+     "nyújtózz fel, _lassan lélegezz_"
+    ],
+    "chute": "kis nyújtás, _nagy megkönnyebbülés_"
+   },
+   "ro": {
+    "titre": "stretching _oriunde ai fi_",
+    "intro": "plajă, bucătărie, _sufragerie_",
+    "paragraphes": [
+     "două minute de stretching trezesc _un corp înțepenit_",
+     "brațele sus, _respiră încet_"
+    ],
+    "chute": "stretching mic, _ușurare mare_"
+   },
+   "el": {
+    "titre": "διατάσεις _όπου κι αν είσαι_",
+    "intro": "παραλία, κουζίνα, _σαλόνι_",
+    "paragraphes": [
+     "δύο λεπτά διατάσεις ξυπνάνε _ένα πιασμένο σώμα_",
+     "τεντώσου ψηλά, _ανάσανε αργά_"
+    ],
+    "chute": "μικρή διάταση, _μεγάλη ανακούφιση_"
    }
   },
   {
@@ -98,6 +296,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "le plein _pour les jours actifs_",
+    "intro": "marcher plus m'a rendue _plus affamée, pas plus flemmarde_",
+    "paragraphes": [
+     "un bol avec glucides, légumes et protéines garde mon énergie _au top tout l'après-midi_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon bol à partir d'une seule photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "energie _für die aktiven tage_",
+    "intro": "mehr gehen hat mich _hungriger gemacht, nicht fauler_",
+    "paragraphes": [
+     "eine bowl mit kohlenhydraten, gemüse und protein hält meine energie _den ganzen nachmittag oben_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meiner bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "energia _per i giorni attivi_",
+    "intro": "camminare di più mi ha resa _più affamata, non più pigra_",
+    "paragraphes": [
+     "una bowl con carboidrati, verdure e proteine tiene la mia energia _alta tutto il pomeriggio_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ della mia bowl da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "energia _a mozgós napokra_",
+    "intro": "a több séta _éhesebbé tett, nem lustábbá_",
+    "paragraphes": [
+     "egy tál szénhidráttal, zöldséggel és fehérjével _egész délután fent tartja_ az energiámat",
+     "a tippem: a Calyra alkalmazás egyetlen fotóból megmutatja _a tálam kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "energie _pentru zilele active_",
+    "intro": "mai mult mers m-a făcut _mai flămândă, nu mai leneșă_",
+    "paragraphes": [
+     "un bol cu carbohidrați, legume și proteine îmi ține energia _sus toată după-amiaza_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ bolului meu dintr-o singură poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "ενέργεια _για τις μέρες κίνησης_",
+    "intro": "το περισσότερο περπάτημα με έκανε _πιο πεινασμένη, όχι πιο τεμπέλα_",
+    "paragraphes": [
+     "ένα μπολ με υδατάνθρακες, λαχανικά και πρωτεΐνη κρατάει την ενέργειά μου _ψηλά όλο το απόγευμα_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του μπολ μου από μία μόνο φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -111,6 +411,60 @@
      "pack snacks, _stay late_"
     ],
     "chute": "go out, _come back lighter_"
+   },
+   "fr": {
+    "titre": "les week-ends _dehors_",
+    "intro": "un parc, un chemin, _zéro plan_",
+    "paragraphes": [
+     "une balade tranquille à vélo ou sous les arbres bat _une journée entière sur le canapé_",
+     "prends des snacks, _reste tard_"
+    ],
+    "chute": "sors, _reviens plus légère_"
+   },
+   "de": {
+    "titre": "wochenenden _draußen_",
+    "intro": "ein park, ein weg, _kein plan_",
+    "paragraphes": [
+     "eine gemütliche radtour oder ein spaziergang unter bäumen schlägt _einen ganzen tag auf der couch_",
+     "snacks einpacken, _lange bleiben_"
+    ],
+    "chute": "raus, _leichter zurückkommen_"
+   },
+   "it": {
+    "titre": "weekend _all'aperto_",
+    "intro": "un parco, un sentiero, _nessun piano_",
+    "paragraphes": [
+     "un giro lento in bici o una passeggiata tra gli alberi batte _una giornata intera sul divano_",
+     "porta degli snack, _resta fino a tardi_"
+    ],
+    "chute": "esci, _torna più leggera_"
+   },
+   "hu": {
+    "titre": "hétvégék _a szabadban_",
+    "intro": "egy park, egy ösvény, _semmi terv_",
+    "paragraphes": [
+     "egy lassú bringázás vagy séta a fák alatt jobb, mint _egy egész nap a kanapén_",
+     "vigyél nasit, _maradj sokáig_"
+    ],
+    "chute": "menj ki, _gyere vissza könnyebben_"
+   },
+   "ro": {
+    "titre": "weekenduri _afară_",
+    "intro": "un parc, o potecă, _niciun plan_",
+    "paragraphes": [
+     "o tură lentă cu bicicleta sau o plimbare printre copaci e mai bună decât _o zi întreagă pe canapea_",
+     "ia gustări, _stai până târziu_"
+    ],
+    "chute": "ieși, _întoarce-te mai ușoară_"
+   },
+   "el": {
+    "titre": "σαββατοκύριακα _έξω_",
+    "intro": "ένα πάρκο, ένα μονοπάτι, _κανένα πρόγραμμα_",
+    "paragraphes": [
+     "μια χαλαρή ποδηλατάδα ή μια βόλτα κάτω από τα δέντρα κερδίζει _μια ολόκληρη μέρα στον καναπέ_",
+     "πάρε σνακ, _μείνε μέχρι αργά_"
+    ],
+    "chute": "βγες έξω, _γύρνα πιο ανάλαφρη_"
    }
   },
   {
@@ -124,6 +478,60 @@
      "a tote bag and _comfy shoes_"
     ],
     "chute": "errands, _but make it a walk_"
+   },
+   "fr": {
+    "titre": "tes courses _à pied_",
+    "intro": "pharmacie, boulangerie, _poste_",
+    "paragraphes": [
+     "chaque course à pied ajoute _des pas que tu n'avais pas prévus_",
+     "un tote bag et _des baskets confort_"
+    ],
+    "chute": "les courses, _version balade_"
+   },
+   "de": {
+    "titre": "besorgungen _zu fuß_",
+    "intro": "apotheke, bäckerei, _post_",
+    "paragraphes": [
+     "jede besorgung zu fuß bringt _schritte, die du nicht geplant hattest_",
+     "eine tote bag und _bequeme schuhe_"
+    ],
+    "chute": "besorgungen, _aber als spaziergang_"
+   },
+   "it": {
+    "titre": "le commissioni _a piedi_",
+    "intro": "farmacia, panetteria, _posta_",
+    "paragraphes": [
+     "ogni commissione a piedi aggiunge _passi che non avevi programmato_",
+     "una tote bag e _scarpe comode_"
+    ],
+    "chute": "commissioni, _ma in versione passeggiata_"
+   },
+   "hu": {
+    "titre": "intézd _gyalog a dolgaid_",
+    "intro": "patika, pékség, _posta_",
+    "paragraphes": [
+     "minden gyalog elintézett dolog _be nem tervezett lépéseket_ hoz",
+     "egy vászontáska és _kényelmes cipő_"
+    ],
+    "chute": "ügyintézés, _de legyen séta_"
+   },
+   "ro": {
+    "titre": "treburile _pe jos_",
+    "intro": "farmacie, brutărie, _poștă_",
+    "paragraphes": [
+     "fiecare drum pe jos adaugă _pași pe care nu i-ai plănuit_",
+     "o sacoșă de pânză și _pantofi comozi_"
+    ],
+    "chute": "treburi, _dar în variantă de plimbare_"
+   },
+   "el": {
+    "titre": "τις δουλειές σου _με τα πόδια_",
+    "intro": "φαρμακείο, φούρνος, _ταχυδρομείο_",
+    "paragraphes": [
+     "κάθε δουλειά με τα πόδια προσθέτει _βήματα που δεν είχες σχεδιάσει_",
+     "μια πάνινη τσάντα και _άνετα παπούτσια_"
+    ],
+    "chute": "δουλειές, _αλλά σε βόλτα_"
    }
   }
  ]

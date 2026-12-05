@@ -1,0 +1,532 @@
+{
+ "id": "cg-006",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+  "vues": 4436,
+  "publie_le": "2026-04-18",
+  "accroche": "side quests to try with your friends"
+ },
+ "titre": {
+  "en": "side quests to try with your friends",
+  "hu": "mellékküldetések, amiket a barátaiddal kipróbálhatsz",
+  "sr": "sporedne misije koje možeš da probaš sa drugaricama",
+  "it": "side quest da provare con le tue amiche",
+  "ro": "side quests de încercat cu prietenele tale",
+  "pt-BR": "side quests pra fazer com as suas amigas",
+  "tr": "arkadaşlarınla deneyebileceğin yan görevler"
+ },
+ "legendes": {
+  "en": "side quests for you and your girls 🤍\n\n#sidequests #bestfriends #itgirl #friendship #richgirl",
+  "hu": "mellékküldetések neked és a barátnőidnek 🤍\n\n#barátság #itgirl #legjobbbarát #ötletek #élmények",
+  "sr": "sporedne misije za tebe i tvoje drugarice 🤍\n\n#drugarice #prijateljstvo #itgirl #ideje #uspomene",
+  "it": "side quest per te e le tue amiche 🤍\n\n#amiche #amicizia #itgirl #idee #bestfriends",
+  "ro": "side quests pentru tine și prietenele tale 🤍\n\n#prietene #prietenie #itgirl #idei #bestfriends",
+  "pt-BR": "side quests pra você e suas amigas 🤍\n\n#amigas #amizade #itgirl #ideias #bestfriends",
+  "tr": "sen ve kızlar için yan görevler 🤍\n\n#arkadaşlık #enyakınarkadaş #itgirl #fikirler #anılar"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7451427964678064939"
+ },
+ "notes": "Full test du 05/12 (accroche jamais faite chez nous). Son post « side quests to try with your friends » (18/04, 4,4 k vues, 11 slides) refait SANS IA : ses photos au pixel près (images/source/7630198606657621270), son titre (Playfair Display) et ses légendes (Open Sans, ses tailles mesurées slide par slide) effacés par retouche et réécrits dans les 7 langues. Slide 9 : sa quête « plan a day where each friend gets to choose one activity » devient le conseil Artura (aller au musée ensemble, chacune raconte l'histoire d'un tableau ; an app like Artura), le LOGO d’Artura posé au-dessus du texte, dans le ciel ; jamais une capture. Aucune marque lisible, aucune célébrité (vérifié au zoom).",
+ "images": {
+  "images/source/7630198606657621270/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 1
+  },
+  "images/source/7630198606657621270/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 2
+  },
+  "images/source/7630198606657621270/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 3
+  },
+  "images/source/7630198606657621270/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 4
+  },
+  "images/source/7630198606657621270/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 5
+  },
+  "images/source/7630198606657621270/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 6
+  },
+  "images/source/7630198606657621270/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 7
+  },
+  "images/source/7630198606657621270/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 8
+  },
+  "images/source/7630198606657621270/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 9
+  },
+  "images/source/7630198606657621270/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 10
+  },
+  "images/source/7630198606657621270/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7630198606657621270",
+   "slide": 11
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7630198606657621270/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      448,
+      1000,
+      300
+     ],
+     "taille": 100,
+     "pas": 1.35,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "side quests to try with\nyour friends"
+   },
+   "hu": {
+    "t": "mellékküldetések,\namiket a barátaiddal kipróbálhatsz"
+   },
+   "sr": {
+    "t": "sporedne misije koje možeš\nda probaš sa drugaricama"
+   },
+   "it": {
+    "t": "side quest da provare\ncon le tue amiche"
+   },
+   "ro": {
+    "t": "side quests de încercat\ncu prietenele tale"
+   },
+   "pt-BR": {
+    "t": "side quests pra fazer\ncom as suas amigas"
+   },
+   "tr": {
+    "t": "arkadaşlarınla deneyebileceğin\nyan görevler"
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      100,
+      935,
+      880,
+      160
+     ],
+     "taille": 49,
+     "pas": 1.37,
+     "largeur": 880
+    }
+   ],
+   "en": {
+    "t": "go to a book store and choose books for each other."
+   },
+   "hu": {
+    "t": "menjetek el egy könyvesboltba, és válasszatok könyvet egymásnak."
+   },
+   "sr": {
+    "t": "idite u knjižaru i izaberite knjige jedna drugoj."
+   },
+   "it": {
+    "t": "andate in libreria e scegliete un libro l’una per l’altra."
+   },
+   "ro": {
+    "t": "mergeți într-o librărie și alegeți cărți una pentru cealaltă."
+   },
+   "pt-BR": {
+    "t": "vão a uma livraria e escolham livros uma para a outra."
+   },
+   "tr": {
+    "t": "bir kitapçıya gidin ve birbirinize kitap seçin."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      130,
+      605,
+      830,
+      160
+     ],
+     "taille": 46,
+     "pas": 1.37,
+     "largeur": 820
+    }
+   ],
+   "en": {
+    "t": "dress up nicely and go for afternoon tea somewhere elegant."
+   },
+   "hu": {
+    "t": "öltözzetek ki szépen, és igyatok délutáni teát valahol elegánsan."
+   },
+   "sr": {
+    "t": "lepo se obucite i idite na popodnevni čaj negde elegantno."
+   },
+   "it": {
+    "t": "vestitevi bene e andate a prendere il tè del pomeriggio in un posto elegante."
+   },
+   "ro": {
+    "t": "îmbrăcați-vă frumos și mergeți la un ceai de după-amiază într-un loc elegant."
+   },
+   "pt-BR": {
+    "t": "se arrumem bem e vão tomar um chá da tarde em algum lugar elegante."
+   },
+   "tr": {
+    "t": "güzelce giyinin ve şık bir yerde ikindi çayına gidin."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      100,
+      628,
+      880,
+      240
+     ],
+     "taille": 38.3,
+     "pas": 1.37,
+     "largeur": 860
+    }
+   ],
+   "en": {
+    "t": "plan a sunset picnic and stay until it gets dark, bring a speaker, take blurry film-style photos, and have one of those unexpectedly deep conversations."
+   },
+   "hu": {
+    "t": "szervezzetek naplementés pikniket, és maradjatok sötétedésig: vigyetek hangszórót, készítsetek elmosódott, filmes hangulatú fotókat, és beszélgessetek egy váratlanul mélyet."
+   },
+   "sr": {
+    "t": "organizujte piknik u zalazak sunca i ostanite dok ne padne mrak, ponesite zvučnik, pravite mutne fotografije kao sa filma i vodite jedan od onih neočekivano dubokih razgovora."
+   },
+   "it": {
+    "t": "organizzate un picnic al tramonto e restate finché non fa buio: portate una cassa, scattate foto sfocate in stile pellicola e fate una di quelle conversazioni inaspettatamente profonde."
+   },
+   "ro": {
+    "t": "plănuiți un picnic la apus și rămâneți până se întunecă: luați o boxă, faceți poze neclare în stil film și aveți una dintre acele conversații neașteptat de profunde."
+   },
+   "pt-BR": {
+    "t": "planejem um piquenique no pôr do sol e fiquem até escurecer, levem uma caixinha de som, tirem fotos borradas com cara de filme e tenham uma daquelas conversas inesperadamente profundas."
+   },
+   "tr": {
+    "t": "gün batımında piknik yapın ve hava kararana kadar kalın: hoparlör getirin, film tadında bulanık fotoğraflar çekin ve o beklenmedik derin sohbetlerden birini yapın."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      110,
+      620,
+      860,
+      210
+     ],
+     "taille": 41,
+     "pas": 1.37,
+     "largeur": 840
+    }
+   ],
+   "en": {
+    "t": "wake up early and watch the sunrise together and talk about the lives you want and who you’re becoming."
+   },
+   "hu": {
+    "t": "keljetek korán, nézzétek meg együtt a napfelkeltét, és beszéljetek arról, milyen életet szeretnétek, és kivé váltok."
+   },
+   "sr": {
+    "t": "ustanite rano, gledajte zajedno izlazak sunca i pričajte o životima koje želite i o tome ko postajete."
+   },
+   "it": {
+    "t": "svegliatevi presto, guardate l’alba insieme e parlate della vita che volete e di chi state diventando."
+   },
+   "ro": {
+    "t": "treziți-vă devreme, priviți împreună răsăritul și vorbiți despre viața pe care v-o doriți și despre cine deveniți."
+   },
+   "pt-BR": {
+    "t": "acordem cedo, vejam o nascer do sol juntas e conversem sobre a vida que vocês querem e sobre quem vocês estão se tornando."
+   },
+   "tr": {
+    "t": "erkenden kalkın, gün doğumunu birlikte izleyin ve istediğiniz hayatları, kime dönüştüğünüzü konuşun."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      110,
+      205,
+      860,
+      240
+     ],
+     "taille": 37.6,
+     "pas": 1.37,
+     "largeur": 770
+    }
+   ],
+   "en": {
+    "t": "do a themed dinner night where everyone has a role - someone hosts, someone cooks, someone curates the playlist, someone sets the table."
+   },
+   "hu": {
+    "t": "tartsatok tematikus vacsoraestet, ahol mindenkinek szerepe van: valaki vendégül lát, valaki főz, valaki összeállítja a lejátszási listát, valaki megteríti az asztalt."
+   },
+   "sr": {
+    "t": "napravite tematsku večeru gde svaka ima svoju ulogu - jedna je domaćica, jedna kuva, jedna bira plejlistu, jedna postavlja sto."
+   },
+   "it": {
+    "t": "organizzate una cena a tema in cui ognuna ha un ruolo: chi ospita, chi cucina, chi sceglie la playlist, chi apparecchia."
+   },
+   "ro": {
+    "t": "organizați o cină tematică în care fiecare are un rol: una e gazda, una gătește, una face playlistul, una pune masa."
+   },
+   "pt-BR": {
+    "t": "façam um jantar temático em que cada uma tem um papel - uma recebe, uma cozinha, uma escolhe a playlist, uma arruma a mesa."
+   },
+   "tr": {
+    "t": "her birinizin bir rolü olduğu temalı bir akşam yemeği yapın: biri ev sahibi olsun, biri yemek yapsın, biri çalma listesini hazırlasın, biri sofrayı kursun."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      90,
+      325,
+      900,
+      160
+     ],
+     "taille": 45,
+     "pas": 1.37,
+     "largeur": 890
+    }
+   ],
+   "en": {
+    "t": "visit a flower market and make your own bouquets."
+   },
+   "hu": {
+    "t": "menjetek el egy virágpiacra, és kössétek meg a saját csokrotokat."
+   },
+   "sr": {
+    "t": "idite na pijacu cveća i napravite svoje bukete."
+   },
+   "it": {
+    "t": "andate a un mercato dei fiori e componete i vostri mazzi."
+   },
+   "ro": {
+    "t": "mergeți la o piață de flori și faceți-vă propriile buchete."
+   },
+   "pt-BR": {
+    "t": "visitem uma feira de flores e montem os próprios buquês."
+   },
+   "tr": {
+    "t": "bir çiçek pazarına gidin ve kendi buketlerinizi yapın."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      130,
+      180,
+      820,
+      160
+     ],
+     "taille": 46,
+     "pas": 1.37,
+     "largeur": 790
+    }
+   ],
+   "en": {
+    "t": "pick a random neighbourhood and spend the day exploring it."
+   },
+   "hu": {
+    "t": "válasszatok egy véletlenszerű városrészt, és fedezzétek fel egész nap."
+   },
+   "sr": {
+    "t": "izaberite nasumičan kraj grada i istražujte ga ceo dan."
+   },
+   "it": {
+    "t": "scegliete un quartiere a caso e passate la giornata a esplorarlo."
+   },
+   "ro": {
+    "t": "alegeți un cartier la întâmplare și petreceți ziua explorându-l."
+   },
+   "pt-BR": {
+    "t": "escolham um bairro aleatório e passem o dia explorando."
+   },
+   "tr": {
+    "t": "rastgele bir semt seçin ve günü orayı keşfederek geçirin."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/9.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      110,
+      250,
+      860,
+      230
+     ],
+     "taille": 39,
+     "pas": 1.37,
+     "largeur": 780
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      475,
+      95,
+      130,
+      130
+     ]
+    }
+   ],
+   "en": {
+    "t": "go to a museum together and each tell the others the story of one painting. an app like Artura shows you one masterpiece and its story every day."
+   },
+   "hu": {
+    "t": "menjetek el együtt egy múzeumba, és mindenki meséljen el a többieknek egy festmény történetét. egy olyan app, mint az Artura, minden nap mutat egy remekművet és a történetét."
+   },
+   "sr": {
+    "t": "idite zajedno u muzej i neka svaka ispriča ostalima priču jedne slike. aplikacija kao što je Artura svaki dan ti pokaže jedno remek-delo i njegovu priču."
+   },
+   "it": {
+    "t": "andate insieme in un museo e ognuna racconta alle altre la storia di un dipinto. un’app come Artura ti mostra ogni giorno un capolavoro e la sua storia."
+   },
+   "ro": {
+    "t": "mergeți împreună la un muzeu și fiecare le spune celorlalte povestea unui tablou. o aplicație ca Artura îți arată în fiecare zi o capodoperă și povestea ei."
+   },
+   "pt-BR": {
+    "t": "vão juntas a um museu e cada uma conta às outras a história de uma pintura. um app como o Artura te mostra todo dia uma obra-prima e a história dela."
+   },
+   "tr": {
+    "t": "birlikte bir müzeye gidin ve her biriniz diğerlerine bir tablonun hikâyesini anlatsın. Artura gibi bir uygulama sana her gün bir başyapıtı ve hikâyesini gösterir."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/10.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      130,
+      676,
+      820,
+      160
+     ],
+     "taille": 45,
+     "pas": 1.37,
+     "largeur": 790
+    }
+   ],
+   "en": {
+    "t": "take a train somewhere random for the day and pretend you live there."
+   },
+   "hu": {
+    "t": "üljetek fel egy vonatra, menjetek valahova találomra egy napra, és tegyetek úgy, mintha ott élnétek."
+   },
+   "sr": {
+    "t": "sedite u voz do nekog nasumičnog mesta na jedan dan i pravite se da tamo živite."
+   },
+   "it": {
+    "t": "prendete un treno verso un posto a caso per un giorno e fate finta di viverci."
+   },
+   "ro": {
+    "t": "luați un tren spre un loc la întâmplare pentru o zi și prefaceți-vă că locuiți acolo."
+   },
+   "pt-BR": {
+    "t": "peguem um trem para algum lugar aleatório por um dia e finjam que moram lá."
+   },
+   "tr": {
+    "t": "bir günlüğüne rastgele bir yere giden bir trene binin ve orada yaşıyormuş gibi yapın."
+   }
+  },
+  {
+   "image": "images/source/7630198606657621270/11.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      180,
+      790,
+      780,
+      160
+     ],
+     "taille": 47.3,
+     "pas": 1.37,
+     "largeur": 760
+    }
+   ],
+   "en": {
+    "t": "recreate a childhood activity you used to love."
+   },
+   "hu": {
+    "t": "elevenítsetek fel egy gyerekkori programot, amit nagyon szerettetek."
+   },
+   "sr": {
+    "t": "ponovite neku aktivnost iz detinjstva koju ste volele."
+   },
+   "it": {
+    "t": "rifate un’attività che amavate da bambine."
+   },
+   "ro": {
+    "t": "refaceți o activitate din copilărie pe care o iubeați."
+   },
+   "pt-BR": {
+    "t": "recriem uma atividade da infância que vocês amavam."
+   },
+   "tr": {
+    "t": "çocukken sevdiğiniz bir etkinliği yeniden yapın."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1097 @@
+{
+ "id": "da-024",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic special interests (part 3)",
+  "es-419": "Iceberg de intereses especiales autistas (parte 3)",
+  "tr": "Otistik özel ilgiler buzdağı (3. bölüm)",
+  "hu": "Autista különleges érdeklődések jéghegye (3. rész)",
+  "ro": "Icebergul pasiunilor autiste (partea a 3-a)",
+  "cs": "Ledovec autistických zálib (3. část)",
+  "sr": "Santa leda autističnih interesovanja (3. deo)",
+  "el": "Το παγόβουνο των αυτιστικών ενδιαφερόντων (μέρος 3)",
+  "it": "Iceberg degli interessi autistici (parte 3)",
+  "de": "Eisberg der autistischen Spezialinteressen (Teil 3)",
+  "lv": "Aisbergs: autistu īpašās intereses (3. daļa)",
+  "pt-BR": "Iceberg de hiperfocos autistas (parte 3)",
+  "sk": "Ľadovec autistických záľub (3. časť)",
+  "hr": "Santa leda autističnih interesa (3. dio)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/ecureuil.png": {
+   "musee": "The Met",
+   "id": "203408",
+   "titre": "Squirrel",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "ca. 1755",
+   "url": "https://www.metmuseum.org/art/collection/search/203408"
+  },
+  "images/objets/chien-bronze.png": {
+   "musee": "The Met",
+   "id": "255121",
+   "titre": "Bronze statuette of a dog",
+   "artiste": "",
+   "date": "2nd–3rd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/255121"
+  },
+  "images/objets/singe-porcelaine.png": {
+   "musee": "The Met",
+   "id": "203493",
+   "titre": "Monkey",
+   "artiste": "Derby Porcelain Manufactory",
+   "date": "ca. 1770",
+   "url": "https://www.metmuseum.org/art/collection/search/203493"
+  },
+  "images/objets/perroquet.png": {
+   "musee": "The Met",
+   "id": "192836",
+   "titre": "Parrot",
+   "artiste": "Bow Porcelain Factory",
+   "date": "ca. 1760",
+   "url": "https://www.metmuseum.org/art/collection/search/192836"
+  },
+  "images/objets/cheval-netsuke-2.png": {
+   "musee": "The Met",
+   "id": "59151",
+   "titre": "Netsuke of Horse",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59151"
+  },
+  "images/objets/dragon-netsuke.png": {
+   "musee": "The Met",
+   "id": "59349",
+   "titre": "Netsuke of Coiled Dragon",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59349"
+  },
+  "images/objets/nautile.png": {
+   "musee": "The Met",
+   "id": "186640",
+   "titre": "Nautilus shell cup with cover",
+   "artiste": "",
+   "date": "19th century, after 16th century original",
+   "url": "https://www.metmuseum.org/art/collection/search/186640"
+  },
+  "images/objets/grenouille.png": {
+   "musee": "The Met",
+   "id": "59229",
+   "titre": "Netsuke of Frog",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59229"
+  },
+  "images/objets/loup-netsuke.png": {
+   "musee": "The Met",
+   "id": "59741",
+   "titre": "Netsuke of Wolf",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59741"
+  },
+  "images/objets/canards-netsuke.png": {
+   "musee": "The Met",
+   "id": "59059",
+   "titre": "Netsuke of Two Ducks Swimming",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59059"
+  },
+  "images/objets/rat-netsuke.png": {
+   "musee": "The Met",
+   "id": "59160",
+   "titre": "Netsuke Rat with Small Acorn",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59160"
+  }
+ },
+ "notes": "Full test : « Iceberg of Autistic special interests (part 3) ». Nouveaux objets : écureuil et singe en porcelaine (vers 1755-70), chien en bronze (IIe-IIIe s.), cheval netsuke. Artura au 3e étage : « museum facts (artura) », cta C. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic special interests",
+    "note": "*part 3"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "intereses autistas",
+    "note": "*parte 3"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik özel ilgiler",
+    "note": "*3. bölüm"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista különleges érdeklődések",
+    "note": "*3. rész"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "pasiunilor autiste",
+    "note": "*partea a 3-a"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických zálib",
+    "note": "*3. část"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih interesovanja",
+    "note": "*3. deo"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά ενδιαφέροντα",
+    "note": "*μέρος 3"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "interessi autistici",
+    "note": "*parte 3"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Spezialinteressen",
+    "note": "*Teil 3"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu īpašās intereses",
+    "note": "*3. daļa"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hiperfocos autistas",
+    "note": "*parte 3"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických záľub",
+    "note": "*3. časť"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih interesa",
+    "note": "*3. dio"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "squirrels",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "dog breeds",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoology",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "parrots",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "horse riding",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "dragon myths",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "seashells",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "amphibians",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "museum facts (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "wolf packs",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "duck species",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "rat intelligence",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "ardillas",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "razas de perros",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoología",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "loros",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "equitación",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "mitos de dragones",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "conchas marinas",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "ranas",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "datos de museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "manadas de lobos",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "especies de patos",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencia de ratas",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "sincaplar",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "köpek ırkları",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zooloji",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papağanlar",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "binicilik",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "ejderha mitleri",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "deniz kabukları",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "kurbağalar",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "müze bilgileri (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kurt sürüleri",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "ördek türleri",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "sıçan zekâsı",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "mókusok",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "kutyafajták",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoológia",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papagájok",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "lovaglás",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "sárkány mítoszok",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "kagylók",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "békák",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "múzeumi tények (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "farkasfalkák",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "kacsafajok",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "patkányok esze",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "veverițe",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "rase de câini",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoologie",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papagali",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "călărie",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "mituri cu dragoni",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "scoici",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "broaște",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "fapte de muzeu (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "haite de lupi",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "specii de rațe",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligența șobolanilor",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "veverky",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "psí plemena",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoologie",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papoušci",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "jízda na koni",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "mýty o dracích",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "mušle",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "žáby",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "muzejní fakta (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vlčí smečky",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "druhy kachen",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligence potkanů",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "veverice",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "rase pasa",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoologija",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papagaji",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "jahanje",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "mitovi o zmajevima",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "školjke",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "žabe",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "čopori vukova",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "vrste pataka",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencija pacova",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "σκίουροι",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "ράτσες σκύλων",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "ζωολογία",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "παπαγάλοι",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "ιππασία",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "μύθοι δράκων",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "κοχύλια",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "βάτραχοι",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "μουσεία (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "αγέλες λύκων",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "είδη πάπιας",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "νοημοσύνη αρουραίων",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "scoiattoli",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "razze canine",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoologia",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "pappagalli",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "equitazione",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "miti dei draghi",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "conchiglie",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "anfibi",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "branchi di lupi",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "specie di anatre",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "intelligenza dei ratti",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Eichhörnchen",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "Hunderassen",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "Zoologie",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "Papageien",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "Reiten",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "Drachen",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "Muscheln",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "Amphibien",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Wolfsrudel",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Entenarten",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "kluge Ratten",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "vāveres",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "suņu šķirnes",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zooloģija",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papagaiļi",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "jāšana",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "pūķu mīti",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "gliemežvāki",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "abinieki",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vilku bari",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "pīļu sugas",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "žurku prāts",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "esquilos",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "raças de cães",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoologia",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papagaios",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "equitação",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "mitos de dragões",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "conchas",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "anfíbios",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "matilhas de lobos",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "espécies de patos",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligência dos ratos",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "veveričky",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "plemená psov",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoológia",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papagáje",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "jazda na koni",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "mýty o drakoch",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "mušle",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "obojživelníky",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vlčie svorky",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "druhy kačíc",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencia potkanov",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "vjeverice",
+       "image": "images/objets/ecureuil.png"
+      },
+      {
+       "t": "pasmine pasa",
+       "image": "images/objets/chien-bronze.png"
+      },
+      {
+       "t": "zoologija",
+       "image": "images/objets/singe-porcelaine.png"
+      },
+      {
+       "t": "papige",
+       "image": "images/objets/perroquet.png"
+      }
+     ],
+     [
+      {
+       "t": "jahanje",
+       "image": "images/objets/cheval-netsuke-2.png"
+      },
+      {
+       "t": "mitovi o zmajevima",
+       "image": "images/objets/dragon-netsuke.png"
+      },
+      {
+       "t": "školjke",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "vodozemci",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "čopori vukova",
+       "image": "images/objets/loup-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "vrste pataka",
+       "image": "images/objets/canards-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "inteligencija štakora",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

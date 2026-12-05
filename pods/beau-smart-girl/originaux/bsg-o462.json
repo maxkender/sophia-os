@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o462",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "37ca4bf2-f12f-49b3-9545-a732221562a6",
+  "titre": "l'art de faire la conversation à quelqu'un qu'on ne connaît pas #conversation #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [
+    "37ca4bf2-f12f-49b3-9545-a732221562a6"
+  ],
+  "notes": "G2, déclinaison de 37ca4bf2 (« ୨୧ how to master the art of small talk », G1 gagnante, génération 1 en français ; meilleur passage en 4 k vues, r 6,26), en français, 2e déclinaison (après bsg-o444). Accroche reformulée sans glyphe (non affiché par la police) : « l'art de faire la conversation à quelqu'un qu'on ne connaît pas ». cta B. Fait vérifié le 3/11 sur https://en.wikipedia.org/wiki/Venus. Routine du 5/12 sur BLEO (par_jour passé de 18 à 9 le 4/12, décision d'Adrien : 30 % de full tests au plus ; angle de placement appliqué à la slide Sophia ; slide Sophia jamais sur une personne reconnaissable ; validation automatique à 1 h, aperçus relus avant dépôt). Jauge : 3 full tests et 6 déclinaisons ; seules 5 lignes de la boîte sont déclinables (1 à 4, et 5 avec de vraies sources vérifiées), donc 8 posts : 5 déclinaisons et 3 full tests, plutôt que dépasser 30 % de full tests. Lignes sautées : 6 et 8 (accroches de plus de 120 caractères), 7 (accroche exigée bancale), 9 (« tinas ai ») et suivantes.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f96a01aa",
+      "texte_overlay": "l'art de faire la conversation\nà quelqu'un qu'on ne connaît pas",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a451f42c",
+      "texte_overlay": "1. un compliment sur un choix\n\nson livre, sa veste, son café.\npas son physique.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "3f76dbb0",
+      "texte_overlay": "2. une question sur sa journée\n\n« qu'est-ce qui t'a fait sourire aujourd'hui ? »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f6e54cdf",
+      "texte_overlay": "3. une anecdote légère\n\nce matin, j'ai appris que sur vénus, un jour dure plus longtemps qu'une année.\non a parlé d'espace pendant une heure.",
+      "texte_sophia": "3. une anecdote légère\n\nce matin, l'appli Sophia m'a appris que sur vénus, un jour dure plus longtemps qu'une année.\non a parlé d'espace pendant une heure.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "580d1a19",
+      "texte_overlay": "4. écouter pour rebondir\n\nun mot, un lieu, un métier.\nla suite vient toute seule.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "fbae34dd",
+      "texte_overlay": "5. partir sur une bonne note\n\navant que ça s'essouffle.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "a18813e2",
+      "texte_overlay": "garde-la pour ta prochaine soirée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

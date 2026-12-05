@@ -9975,6 +9975,60 @@
    "notes": "declinaison G2 de var-ennuient-1, cta A",
    "type_bleo": "declinaison",
    "parent_contenu_id": "cd2672a1-0d90-43b4-a5b8-0e11457304de"
+  },
+  {
+   "post_id": "var-flingue-1",
+   "url": "https://www.tiktok.com/@amayareading/video/7712084997800332567?variante=var-flingue-1",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#memoire #astucesdetudes #neurosciences",
+   "musique": {
+    "titre": "deftones",
+    "auteur": "shmeswon",
+    "original": true,
+    "id": "7373989994559556385",
+    "url_tiktok": "https://www.tiktok.com/music/x-7373989994559556385"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7712084997800332567_1",
+    "2": "7712084997800332567_2",
+    "3": "7712084997800332567_3",
+    "4": "7712084997800332567_4",
+    "5": "7712084997800332567_6",
+    "6": "7689509565536177441_6"
+   },
+   "notes": "declinaison G1 de 7712084997800332567, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "e7a4931a-bfe4-4347-8299-27a3f585e629"
+  },
+  {
+   "post_id": "original-123",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#weekend #ideessorties #potes",
+   "musique": {
+    "titre": "Bliss",
+    "auteur": "Klsr",
+    "original": false,
+    "id": "7346226879747917826",
+    "url_tiktok": "https://www.tiktok.com/music/x-7346226879747917826"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7691007701127564576_1",
+    "2": "7699939278847085857_4",
+    "3": "7688807102764092705_6",
+    "4": "7699523873712164128_4",
+    "5": "7702412215902571809_5",
+    "6": "7698667830635400470_5",
+    "7": "7697728269335924001_3"
+   },
+   "notes": "full test BLEO, cta B",
+   "type_bleo": "full_test"
   }
  ]
 }

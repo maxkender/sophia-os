@@ -1,0 +1,86 @@
+{
+ "id": "md-053",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Feel Like A Slow Afternoon"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #boudin #corot #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/boudin-beaulieu.jpg": {
+   "musee": "The Met",
+   "id": "435750",
+   "titre": "Beaulieu: The Bay of Fourmis",
+   "artiste": "Eugène Boudin",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/435750"
+  },
+  "images/oeuvres/corot-tour.jpg": {
+   "musee": "The Met",
+   "id": "435983",
+   "titre": "River with a Distant Tower",
+   "artiste": "Camille Corot",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435983"
+  },
+  "images/oeuvres/millet-vaches.jpg": {
+   "musee": "The Met",
+   "id": "437095",
+   "titre": "Calling the Cows Home",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1872",
+   "url": "https://www.metmuseum.org/art/collection/search/437095"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-03.jpg": "https://www.pinterest.com/pin/315955730130937612/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Boudin (1824-1898), Beaulieu, la baie des Fourmis (1892) : rencontre Monet au Havre vers 1856-58 et l'initie au plein air. Corot, Rivière avec une tour au loin (1865) : la boutade « Corot a peint 3 000 tableaux, dont 10 000 en Amérique » sur les faux. Millet, Le Rappel des vaches (vers 1872) : né à Gruchy (Manche) dans une famille de paysans ; à Barbizon de 1849 à sa mort (1875). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-03.jpg",
+   "en": {
+    "titre": "Paintings That Feel Like A Slow Afternoon"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/boudin-beaulieu.jpg",
+   "en": {
+    "titre": "Beaulieu: The Bay of Fourmis",
+    "texte": "was painted on the Riviera in 1892, when Boudin was 68. More than thirty years earlier, he had taught a teenage Claude Monet to paint outdoors.",
+    "artiste": "Eugène Boudin"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/corot-tour.jpg",
+   "en": {
+    "titre": "River with a Distant Tower",
+    "texte": "was painted by Corot in 1865. His misty landscapes were copied so often that people joked he painted 3,000 pictures, 10,000 of them in America. I only noticed the little boat on the river because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Camille Corot"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/millet-vaches.jpg",
+   "en": {
+    "titre": "Calling the Cows Home",
+    "texte": "was painted around 1872 by Millet, who grew up on a farm in Normandy and spent his last 26 years in the village of Barbizon.",
+    "artiste": "Jean-François Millet"
+   }
+  }
+ ]
+}

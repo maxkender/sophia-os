@@ -1,0 +1,103 @@
+{
+ "id": "md-052",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Landscapes I Could Walk Into"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #ruisdael #sisley #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/ruisdael-ruisseau.jpg": {
+   "musee": "The Met",
+   "id": "437546",
+   "titre": "The Forest Stream",
+   "artiste": "Jacob van Ruisdael",
+   "date": "ca. 1660",
+   "url": "https://www.metmuseum.org/art/collection/search/437546"
+  },
+  "images/oeuvres/hobbema-chemin.jpg": {
+   "musee": "The Met",
+   "id": "436653",
+   "titre": "Woodland Road",
+   "artiste": "Meyndert Hobbema",
+   "date": "ca. 1670",
+   "url": "https://www.metmuseum.org/art/collection/search/436653"
+  },
+  "images/oeuvres/daubigny-oise.jpg": {
+   "musee": "The Met",
+   "id": "436080",
+   "titre": "The Banks of the Oise",
+   "artiste": "Charles-François Daubigny",
+   "date": "1863",
+   "url": "https://www.metmuseum.org/art/collection/search/436080"
+  },
+  "images/oeuvres/sisley-louveciennes.jpg": {
+   "musee": "The Met",
+   "id": "437685",
+   "titre": "The Road from Versailles to Louveciennes",
+   "artiste": "Alfred Sisley",
+   "date": "probably 1879",
+   "url": "https://www.metmuseum.org/art/collection/search/437685"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-02.jpg": "https://www.pinterest.com/pin/1142999580464407685/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Ruisdael, Le Ruisseau dans la forêt (vers 1660) : Constable copie Ruisdael (ex. Paysage d'hiver, copie de 1832) et l'admire dans ses conférences. Hobbema, Chemin forestier (vers 1670) : élève de Ruisdael ; en 1668 épouse Eeltje Vinck et devient jaugeur de vins à Amsterdam ; production réduite ensuite. Daubigny, Les Bords de l'Oise (1863) : bateau-atelier « le Botin » dès 1857. Sisley, La Route de Versailles à Louveciennes (probablement 1879) : parents anglais ; demandes de naturalisation (1888, 1895) sans suite, mort en 1899. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-02.jpg",
+   "en": {
+    "titre": "Landscapes I Could Walk Into"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ruisdael-ruisseau.jpg",
+   "en": {
+    "titre": "The Forest Stream",
+    "texte": "was painted by Ruisdael around 1660. Two centuries later, John Constable copied Ruisdael's paintings to learn how to paint trees.",
+    "artiste": "Jacob van Ruisdael"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/hobbema-chemin.jpg",
+   "en": {
+    "titre": "Woodland Road",
+    "texte": "was painted by Hobbema, Ruisdael's pupil. In 1668 he married and took a job gauging wine barrels in Amsterdam, and he painted far less after that.",
+    "artiste": "Meindert Hobbema"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/daubigny-oise.jpg",
+   "en": {
+    "titre": "The Banks of the Oise",
+    "texte": "was painted in 1863 from Daubigny's floating studio, a little boat he called Le Botin. I learned to see how the trees break apart in the water on Artura, one artwork a day with its story.",
+    "artiste": "Charles-François Daubigny"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/sisley-louveciennes.jpg",
+   "en": {
+    "titre": "The Road from Versailles to Louveciennes",
+    "texte": "was painted by Sisley, born in Paris to English parents. He applied twice for French citizenship and died in 1899 without getting it.",
+    "artiste": "Alfred Sisley"
+   }
+  }
+ ]
+}

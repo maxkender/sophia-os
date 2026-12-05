@@ -1,0 +1,86 @@
+{
+ "id": "md-057",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Feel Like A Storm Is Coming"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #courbet #pissarro #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/courbet-trombe.jpg": {
+   "musee": "The Met",
+   "id": "436006",
+   "titre": "Marine: The Waterspout",
+   "artiste": "Gustave Courbet",
+   "date": "1870",
+   "url": "https://www.metmuseum.org/art/collection/search/436006"
+  },
+  "images/oeuvres/millet-orage.jpg": {
+   "musee": "The Met",
+   "id": "438616",
+   "titre": "Retreat from the Storm",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1846",
+   "url": "https://www.metmuseum.org/art/collection/search/438616"
+  },
+  "images/oeuvres/pissarro-rouen.jpg": {
+   "musee": "The Met",
+   "id": "437308",
+   "titre": "Morning, An Overcast Day, Rouen",
+   "artiste": "Camille Pissarro",
+   "date": "1896",
+   "url": "https://www.metmuseum.org/art/collection/search/437308"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-06.jpg": "https://www.pinterest.com/pin/676877019036525007/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Courbet, Marine : la trombe (1870) : Étretat ; Commune (1871), condamné pour la colonne Vendôme, exil en Suisse (1873). Millet, Fuite devant l'orage (vers 1846) : installation à Barbizon en juin 1849 (choléra à Paris). Pissarro, Matin, temps gris, Rouen (1896) : infection oculaire chronique, peint depuis les fenêtres d'hôtel (Hôtel d'Angleterre, Rouen). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-06.jpg",
+   "en": {
+    "titre": "Paintings That Feel Like A Storm Is Coming"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/courbet-trombe.jpg",
+   "en": {
+    "titre": "Marine: The Waterspout",
+    "texte": "was painted at Étretat in 1870. A year later Courbet joined the Paris Commune, was blamed for toppling the Vendôme Column, and fled to Switzerland.",
+    "artiste": "Gustave Courbet"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/millet-orage.jpg",
+   "en": {
+    "titre": "Retreat from the Storm",
+    "texte": "shows a mother and child running from the wind. Millet painted it around 1846; three years later, cholera in Paris pushed him to move to Barbizon.",
+    "artiste": "Jean-François Millet"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/pissarro-rouen.jpg",
+   "en": {
+    "titre": "Morning, An Overcast Day, Rouen",
+    "texte": "was painted from a hotel window in 1896. An eye infection kept Pissarro from working outdoors, so he painted cities from windows. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Camille Pissarro"
+   }
+  }
+ ]
+}

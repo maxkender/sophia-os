@@ -1,0 +1,87 @@
+{
+ "id": "md-051",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9e56eaf1-1564-44c8-ac16-1cf432e93ce8",
+ "titre": {
+  "en": "Paintings Critics Once Called A Joke"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #renoir #ingres #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/delacroix-ovide.jpg": {
+   "musee": "The Met",
+   "id": "439631",
+   "titre": "Ovid among the Scythians",
+   "artiste": "Eugène Delacroix",
+   "date": "1862",
+   "url": "https://www.metmuseum.org/art/collection/search/439631"
+  },
+  "images/oeuvres/ingres-aretin.jpg": {
+   "musee": "The Met",
+   "id": "459105",
+   "titre": "Aretino in the Studio of Tintoretto",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "1848",
+   "url": "https://www.metmuseum.org/art/collection/search/459105"
+  },
+  "images/oeuvres/renoir-piano.jpg": {
+   "musee": "The Met",
+   "id": "459112",
+   "titre": "Two Young Girls at the Piano",
+   "artiste": "Auguste Renoir",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/459112"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin8-03.jpg": "https://www.pinterest.com/pin/701294973260002045/"
+ },
+ "notes": "Déclinaison G2 de md-013 (« Paintings People Laughed At », 0/3 dans la boîte du 5/12) : même promesse (des peintres moqués), autres mots. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Delacroix, Ovide chez les Scythes (1862) : mort en août 1863 ; Scènes des massacres de Scio (1824), « le massacre de la peinture » (mot prêté à Gros). Ingres, L'Arétin dans l'atelier du Tintoret (1848) : La Grande Odalisque raillée au Salon de 1819 (« trois vertèbres de trop »). Renoir, Jeunes filles au piano (1892) : Albert Wolff (Le Figaro, 1876) sur l'Étude, torse : « un amas de chairs en décomposition » ; l'État achète une version en 1892 (musée du Luxembourg, auj. Orsay). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin8-03.jpg",
+   "en": {
+    "titre": "Paintings Critics Once Called A Joke"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/delacroix-ovide.jpg",
+   "en": {
+    "titre": "Ovid among the Scythians",
+    "texte": "was painted in 1862, a year before Delacroix died. Early in his career, his Massacre at Chios was mocked as the massacre of painting.",
+    "artiste": "Eugène Delacroix"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ingres-aretin.jpg",
+   "en": {
+    "titre": "Aretino in the Studio of Tintoretto",
+    "texte": "was painted by Ingres in 1848. Three decades earlier, critics had laughed at his Grande Odalisque, saying her back had too many vertebrae.",
+    "artiste": "Ingres"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/renoir-piano.jpg",
+   "en": {
+    "titre": "Two Young Girls at the Piano",
+    "texte": "was painted in 1892. In 1876 a critic had called one of Renoir's paintings a mass of rotting flesh. Now the French state bought a version of this one. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Auguste Renoir"
+   }
+  }
+ ]
+}

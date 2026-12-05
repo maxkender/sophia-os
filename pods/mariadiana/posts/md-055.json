@@ -1,0 +1,103 @@
+{
+ "id": "md-055",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Portraits That Look Right Through Me"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #elgreco #franshals #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/cranach-chapelet.jpg": {
+   "musee": "The Met",
+   "id": "436040",
+   "titre": "Portrait of a Man with a Rosary",
+   "artiste": "Lucas Cranach the Elder",
+   "date": "ca. 1508",
+   "url": "https://www.metmuseum.org/art/collection/search/436040"
+  },
+  "images/oeuvres/greco-vieillard.jpg": {
+   "musee": "The Met",
+   "id": "436574",
+   "titre": "Portrait of an Old Man",
+   "artiste": "El Greco (Domenikos Theotokopoulos)",
+   "date": "ca. 1595–1600",
+   "url": "https://www.metmuseum.org/art/collection/search/436574"
+  },
+  "images/oeuvres/hals-vanderaar.jpg": {
+   "musee": "The Met",
+   "id": "436618",
+   "titre": "Anna van der Aar (born 1576/77, died after 1626)",
+   "artiste": "Frans Hals",
+   "date": "1626",
+   "url": "https://www.metmuseum.org/art/collection/search/436618"
+  },
+  "images/oeuvres/murillo-andrade.jpg": {
+   "musee": "The Met",
+   "id": "437173",
+   "titre": "Don Andrés de Andrade y la Cal",
+   "artiste": "Bartolomé Estebán Murillo",
+   "date": "ca. 1665–72",
+   "url": "https://www.metmuseum.org/art/collection/search/437173"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-05.jpg": "https://www.pinterest.com/pin/640496378302080266/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Cranach l'Ancien, Portrait d'homme au chapelet (vers 1508) : ami et portraitiste de Luther (dès 1520). El Greco, Portrait d'un vieil homme (vers 1595-1600) : souvent considéré comme un autoportrait (fiche du Met) ; né en Crète, Venise, Rome, Tolède dès 1577. Hals, Anna van der Aar (1626) : pendant du portrait de Petrus Scriverius (Met, même année ; déjà posté dans md-034, autre œuvre). Murillo, Don Andrés de Andrade y la Cal (vers 1665-72) : chute d'un échafaudage aux Capucins de Cadix, mort à Séville en 1682. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-05.jpg",
+   "en": {
+    "titre": "Portraits That Look Right Through Me"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/cranach-chapelet.jpg",
+   "en": {
+    "titre": "Portrait of a Man with a Rosary",
+    "texte": "was painted around 1508 by Lucas Cranach, the friend who would later paint Martin Luther again and again.",
+    "artiste": "Lucas Cranach the Elder"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/greco-vieillard.jpg",
+   "en": {
+    "titre": "Portrait of an Old Man",
+    "texte": "may be El Greco himself. Born on Crete, he worked in Venice and Rome before settling in Toledo for the rest of his life.",
+    "artiste": "El Greco"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/hals-vanderaar.jpg",
+   "en": {
+    "titre": "Anna van der Aar",
+    "texte": "was painted by Hals in 1626. Her husband, the scholar Petrus Scriverius, was painted the same year, and the two small portraits are meant to hang side by side.",
+    "artiste": "Frans Hals"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/murillo-andrade.jpg",
+   "en": {
+    "titre": "Don Andrés de Andrade y la Cal",
+    "texte": "poses with his huge dog. Murillo was the star painter of Seville; he died in 1682 after a fall from scaffolding while painting an altarpiece. I learned to see how his hand rests right on the dog's head on Artura, one artwork a day with its story.",
+    "artiste": "Bartolomé Esteban Murillo"
+   }
+  }
+ ]
+}

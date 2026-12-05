@@ -1,0 +1,86 @@
+{
+ "id": "md-054",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Made When Time Was Running Out"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #renoir #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/poussin-orion.jpg": {
+   "musee": "The Met",
+   "id": "437326",
+   "titre": "Blind Orion Searching for the Rising Sun",
+   "artiste": "Nicolas Poussin",
+   "date": "1658",
+   "url": "https://www.metmuseum.org/art/collection/search/437326"
+  },
+  "images/oeuvres/vangogh-olives.jpg": {
+   "musee": "The Met",
+   "id": "436536",
+   "titre": "Women Picking Olives",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436536"
+  },
+  "images/oeuvres/renoir-durieux.jpg": {
+   "musee": "The Met",
+   "id": "437432",
+   "titre": "Tilla Durieux (Ottilie Godeffroy, 1880–1971)",
+   "artiste": "Auguste Renoir",
+   "date": "1914",
+   "url": "https://www.metmuseum.org/art/collection/search/437432"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-04.jpg": "https://www.pinterest.com/pin/620933867427126193/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Poussin (1594-1665), Orion aveugle cherchant le soleil levant (1658) : tremblement des mains dans ses dernières années (lettres de Poussin). Van Gogh, Les Cueilleuses d'olives (décembre 1889, Saint-Rémy) : mort le 29 juillet 1890. Renoir, Tilla Durieux (1914) : polyarthrite rhumatoïde, pinceau glissé entre les doigts (témoignages de son fils Jean). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-04.jpg",
+   "en": {
+    "titre": "Paintings Made When Time Was Running Out"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/poussin-orion.jpg",
+   "en": {
+    "titre": "Blind Orion Searching for the Rising Sun",
+    "texte": "was painted in 1658, when Poussin was 64 and his hand had begun to tremble. The blind giant walks toward the sunrise, a guide on his shoulder.",
+    "artiste": "Nicolas Poussin"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-olives.jpg",
+   "en": {
+    "titre": "Women Picking Olives",
+    "texte": "was painted at the asylum in Saint-Rémy in December 1889. Van Gogh had seven months left to live.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/renoir-durieux.jpg",
+   "en": {
+    "titre": "Tilla Durieux",
+    "texte": "was painted in 1914, when arthritis had twisted Renoir's hands and the brush had to be slipped between his fingers. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Auguste Renoir"
+   }
+  }
+ ]
+}

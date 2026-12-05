@@ -1,0 +1,103 @@
+{
+ "id": "md-056",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Feel Like A Warm Kitchen"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #chardin #vangogh #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/chardin-soupiere.jpg": {
+   "musee": "The Met",
+   "id": "435887",
+   "titre": "The Silver Tureen",
+   "artiste": "Jean Siméon Chardin",
+   "date": "ca. 1728–30",
+   "url": "https://www.metmuseum.org/art/collection/search/435887"
+  },
+  "images/oeuvres/fantin-pensees.jpg": {
+   "musee": "The Met",
+   "id": "436294",
+   "titre": "Still Life with Pansies",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436294"
+  },
+  "images/oeuvres/renoir-peches.jpg": {
+   "musee": "The Met",
+   "id": "437428",
+   "titre": "Still Life with Peaches and Grapes",
+   "artiste": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://www.metmuseum.org/art/collection/search/437428"
+  },
+  "images/oeuvres/vangogh-paysanne.jpg": {
+   "musee": "The Met",
+   "id": "436531",
+   "titre": "Peasant Woman Cooking by a Fireplace",
+   "artiste": "Vincent van Gogh",
+   "date": "1885",
+   "url": "https://www.metmuseum.org/art/collection/search/436531"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin8-02.jpg": "https://www.pinterest.com/pin/59391288833514006/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Chardin, La Soupière d'argent (vers 1728-30) : reçu à l'Académie royale en 1728 comme « peintre dans le talent des animaux et des fruits ». Fantin-Latour, Nature morte aux pensées (1874) : marché anglais via Whistler et Edwin Edwards (dès 1861). Renoir, Pêches et raisins (1881) : Algérie au printemps 1881, Italie à l'automne. Van Gogh, Paysanne cuisinant (1885, Nuenen) : année des Mangeurs de pommes de terre, nombreuses études de paysans. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin8-02.jpg",
+   "en": {
+    "titre": "Paintings That Feel Like A Warm Kitchen"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/chardin-soupiere.jpg",
+   "en": {
+    "titre": "The Silver Tureen",
+    "texte": "was painted around 1728, the year Chardin entered the Royal Academy as a painter of animals and fruit. Look at the cat eyeing the game.",
+    "artiste": "Jean-Siméon Chardin"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/fantin-pensees.jpg",
+   "en": {
+    "titre": "Still Life with Pansies",
+    "texte": "was painted in 1874. Fantin-Latour sold most of his flower paintings in England, after Whistler introduced him to English collectors.",
+    "artiste": "Henri Fantin-Latour"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/renoir-peches.jpg",
+   "en": {
+    "titre": "Still Life with Peaches and Grapes",
+    "texte": "was painted in 1881, the year Renoir travelled to Algeria and then to Italy. I only noticed the grapes spilling onto the tablecloth because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Auguste Renoir"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-paysanne.jpg",
+   "en": {
+    "titre": "Peasant Woman Cooking by a Fireplace",
+    "texte": "was painted in Nuenen in 1885, the year of The Potato Eaters, when Van Gogh painted dozens of peasant studies.",
+    "artiste": "Vincent van Gogh"
+   }
+  }
+ ]
+}

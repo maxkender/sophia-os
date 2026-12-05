@@ -390,11 +390,12 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
 | --- | --- | --- | --- | --- |
 | Import | 2 205 | 1 798 | 624 | 35 |
 | Full test (podz) | 1 195 | 543 | 83 | 96 |
-| Historique (originaux d'avant BLEO) | 1 028 | 754 | 754 | 77 |
+| Historique (contenus d'avant BLEO : 1 000 imports du 21/07 au 25/10, 28 originaux de pods) | 1 028 | 754 | 754 | 77 |
 | Reprise | 549 | 500 | 158 | 0 |
 | Remake | 217 | 144 | 20 | 7 |
 
-- Nettoyage proposé (à décider, rien n'est écrit en prod) : archiver les 754 historiques jamais publiés (plus de 14 jours, écrits avant BLEO) et les full tests des podz anciens jamais publiés depuis plus de 14 jours ; juger tout de suite non gagnant un contenu dont le 1er r mûr est sous 0,5 (≈ 215).
+- Nettoyage proposé (à décider, rien n'est écrit en prod) : archiver les full tests des podz anciens jamais publiés depuis plus de 14 jours ; juger tout de suite non gagnant un contenu dont le 1er r mûr est sous 0,5 (≈ 215).
+- *Correction du 5/12 :* les « historiques » en attente ne sont pas des originaux de pods mais, à 97 %, des **imports d'avant le 25/10 jamais testés** (1 000 sur 1 028). Ne pas les supprimer : les tester après la récolte et les imports récents (âge : ×0,7 dans la valeur).
 - **Ne pas supprimer les imports en attente** : un test d'import fait 11,8 % à 10 k, trois fois un full test. Il faut au contraire les faire passer avant les full tests.
 
 **C. Gagnant r ≥ 2 : tout dépend s'il le fait une fois ou deux.** Rendement des passages suivants, selon les 2 premiers passages du contenu :
@@ -435,6 +436,19 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
 - Donc on garde l'âge et la fatigue. **Le vrai problème, c'est l'ordre** : les déclinaisons passent avant le gagnant et lui « mangent » ses langues.
 - **Proposition 4 remplacée** : dans une langue, on sert d'abord le gagnant ; une déclinaison n'y va qu'après.
 - Même vieux et fatigué, un gagnant (13-17 % à 10 k) reste loin devant une déclinaison pas testée (2,2 %) : l'écart de poids (8,0 contre 2,9) reste le cœur du problème (proposition 1).
+
+**E. L'ordre de service voulu, et la séparation dans les podz.**
+- Aujourd'hui, **rien ne priorise la récolte** : le tirage se fait au prorata de valeur³, et une déclinaison pas testée (8,0) passe devant un gagnant récolté (2,9).
+- Ordre voulu dans un label :
+  1. la récolte (gagnant à 10 k ou r ≥ 2 deux fois, dans une langue neuve, avant ses déclinaisons) ;
+  2. les tests d'imports (11,8 % à 10 k) ;
+  3. les déclinaisons G1 d'un parent à 10 k, valeur de départ baissée à 1,4 (poids 2,7 au lieu de 8) ;
+  4. les full tests, en petit quota fixe.
+- Déclinaisons : **G1** = déclinaison directe d'un contenu (1 509 depuis le 29/10) ; **G2** = déclinaison d'une déclinaison (882 depuis le 2/11). Elles rendent pareil (6,1 % et 5,9 %). Une G2 ne devrait partir que si sa G1 a fait 10 k.
+- Dans les podz, deux livraisons séparées, avec chacune son volume et son suivi :
+  - **full tests** : quota fixe (≈ 3 par jour et par pod), avec preuve, jugés sur leur propre % à 10 k ;
+  - **déclinaisons** : leur nombre suit le stock de gagnants à 10 k du pod, pas un rythme ; jugées à part.
+  - Le rythme actuel (`pods/rythme.json`, jauge) mélange les deux et fixe les full tests à 30-40 % d'un total : à remplacer par ces deux compteurs.
 
 ## Suivi des pistes précédentes
 

@@ -1,0 +1,318 @@
+{
+ "post_id": "original-122",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 hobbies to make you",
+      "dangerously disciplined"
+     ],
+     "texte": "beynin seslere [[sandığından çok]] tepki veriyor"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "alignement": "droite",
+     "texte": "(5 çalışma, hepsi gerçek)"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_5b33862d.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1320
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "try body doubling"
+     ],
+     "texte": "[[fikir mi tükendi]]?"
+    },
+    "T2": {
+     "en": [
+      "work next to someone else, a friend on facetime,",
+      "a library, a café full of people"
+     ],
+     "texte": "bir kafede çalış: orta seviye arka plan gürültüsü (~70 dB), tam sessizlik değil"
+    },
+    "T3": {
+     "en": [
+      "just having another",
+      "person there makes it",
+      "way easier to start",
+      "and stay on task"
+     ],
+     "texte": "2012'deki bir çalışmada bu gürültü seviyesi [[yaratıcılığı artırdı]]"
+    },
+    "T4": {
+     "en": [
+      "it's one of the most",
+      "popular adhd tricks",
+      "for a reason,",
+      "especially when you",
+      "can't make yourself",
+      "start"
+     ],
+     "texte": "ama çok yüksekse (85 dB) etki [[tersine dönüyor]]. hedef kafe uğultusu, inşaat alanı değil"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_6ec96779.jpg",
+      "boite": [
+       0,
+       0,
+       1302,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop buying stuff for a new habit"
+     ],
+     "texte": "ders mi çalışıyorsun? [[sözsüz müzik]]"
+    },
+    "T2": {
+     "en": [
+      "new gym clothes, a planner, a nice notebook,",
+      "buying it feels like you've already started"
+     ],
+     "texte": "en sevdiğin playlist olsun ya da olmasın, sözlü şarkılar okuduğunu anlamayı düşürüyor"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "from the idea of",
+      "changing"
+     ],
+     "texte": "beynin bir yandan kelime okurken başka kelimeler duyuyor"
+    },
+    "T4": {
+     "en": [
+      "without doing any",
+      "of the work"
+     ],
+     "texte": "ve ikisi [[birbirine giriyor]]"
+    },
+    "T5": {
+     "en": [
+      "start with what you already have. the habit is the hard",
+      "part, not the equipment"
+     ],
+     "texte": "2014 çalışması: insanlar [[sessizlikte]] ya da sözsüz müzikle daha iyi anladı"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00f0a7a2.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1308
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write it down the second you think of it"
+     ],
+     "texte": "stres mi tavan yaptı? [[doğa sesleri aç]]"
+    },
+    "T2": {
+     "en": [
+      "a task, an idea, something you need to buy. if you",
+      "don't write it down right away, it's gone in 30",
+      "seconds"
+     ],
+     "texte": "kuş sesi, bir dere, yapraklarda rüzgâr. trafik değil, arkada açık kalan televizyon değil, kalabalık uğultusu değil"
+    },
+    "T3": {
+     "en": [
+      "your brain can only hold",
+      "a few things at once."
+     ],
+     "texte": "2010 çalışması, stresli bir görevden hemen sonra:"
+    },
+    "T4": {
+     "en": [
+      "so give it a notebook and",
+      "stop trying to remember",
+      "everything."
+     ],
+     "texte": "beden doğa sesleriyle gürültüye göre [[daha hızlı sakinleşti]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_143293b6.jpg",
+      "boite": [
+       0,
+       1700,
+       1504,
+       812
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop checking your phone first thing",
+      "in the morning"
+     ],
+     "texte": "en sevdiğin şarkıda [[ürperiyor]] musun? çok normal"
+    },
+    "T2": {
+     "en": [
+      "the first thing you see sets the tone, and right",
+      "now it’s notifications and other people’s lives"
+     ],
+     "texte": "tüylerinin diken diken olduğu o an. evet, hepsi kafanda oluyor ve bilim insanları bunu ölçtü"
+    },
+    "T3": {
+     "en": [
+      "give yourself the",
+      "first 30 minutes",
+      "without your phone"
+     ],
+     "texte": "beynin tam o ürperme anında [[dopamin]] salgılıyor"
+    },
+    "T4": {
+     "en": [
+      "you start the day doing what you chose, instead of",
+      "reacting to whatever your phone throws at you"
+     ],
+     "texte": "2011 çalışması: o kısmın geldiğini sezdiği an, [[daha öncesinden]] salgılamaya başlıyor"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_18d50da0.jpg",
+      "boite": [
+       0,
+       1400,
+       1664,
+       1018
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "scroll mu canın çekti? [[öğren]]"
+    },
+    "T2": {
+     "en": [
+      "short form content is",
+      "frying your attention span"
+     ],
+     "texte": "beynin ona ne verirsen onu sünger gibi emiyor"
+    },
+    "T3": {
+     "en": [
+      "books are proven to make",
+      "you smarter, more",
+      "empathetic and more",
+      "successful"
+     ],
+     "texte": "dünkü dersim: rönesans [[neden italya'da başladı]], hem de 5 dakikada"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i",
+      "read for 20 minutes"
+     ],
+     "texte": "eskiden durmadan scroll yapardım, şimdi [[Sophia uygulamasında]] 5 dakikada bir şey öğreniyorum"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "peki [[mozart etkisi]]?"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "1993: bir çalışmaya göre mozart uzamsal zekâyı artırıyor"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "etki üniversite öğrencilerinde 15 dk kadar sürdü. ama [[efsane çoktan başladı]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "1998: georgia eyaleti her bebeğe klasik cd planlıyor. 2010 meta-analizi: [[özel bir etki yok]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_20dc7598.jpg",
+      "boite": [
+       0,
+       0,
+       1664,
+       2496
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -28,7 +28,7 @@
   "titre": "Becha (Sped Up)",
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
- "notes": "Full test du 02/12 (boîte vide, rythme 2) : nouvelle accroche « Breakfast Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis petitdej (Seedream), jauge CORTISOL ; un élément par slide de F à S. Élément Calyra (slide 10, second A tier) « A Breakfast You Actually Checked » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : le sucre et la farine blanche font monter et redescendre vite la glycémie (index glycémique) ; le jus n'a pas les fibres du fruit entier (OMS, sucres libres) ; beaucoup de granolas du commerce ont autant de sucre que des céréales (étiquettes) ; l'avoine apporte des fibres solubles, bêta-glucanes (EFSA) ; le yaourt grec a environ deux fois plus de protéines que le yaourt nature (≈ 10 g contre 3,5 à 5 g pour 100 g, USDA) ; l'œuf est une protéine complète. Rien de médical, aucun chiffre promis.",
+ "notes": "Full test du 02/12 (boîte vide, rythme 2) : nouvelle accroche « Breakfast Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis petitdej (Seedream), jauge CORTISOL ; un élément par slide de F à S. Élément Calyra (slide 10, second A tier) « A Breakfast You Actually Checked » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : le sucre et la farine blanche font monter et redescendre vite la glycémie (index glycémique) ; le jus n'a pas les fibres du fruit entier (OMS, sucres libres) ; beaucoup de granolas du commerce ont autant de sucre que des céréales (étiquettes) ; l'avoine apporte des fibres solubles, bêta-glucanes (EFSA) ; le yaourt grec a environ deux fois plus de protéines que le yaourt nature (≈ 10 g contre 3,5 à 5 g pour 100 g, USDA) ; l'œuf est une protéine complète. Rien de médical, aucun chiffre promis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url.",
  "banque": {
   "images/banque/bf-donuts.jpg": "db761d08-b33c-4e7f-92e2-4c2f0859ece2",
   "images/banque/bf-croissant.jpg": "fcb92183-ea0d-4c3b-a6c2-9321bd1662fc",
@@ -727,5 +727,6 @@
     ]
    }
   }
- ]
+ ],
+ "type_bleo": "full_test"
 }

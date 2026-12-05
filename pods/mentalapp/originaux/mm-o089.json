@@ -1,0 +1,816 @@
+{
+ "id": "mm-o089",
+ "titre": "Ranking every dopamine boost",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "00dd7e81-efa5-4a80-ac4a-b5eec3f1fb54",
+ "legendes": {
+  "en": "every dopamine boost, ranked by what it costs you #dopamine #mentalmaxxing #tierlist #selfimprovement",
+  "pt-BR": "cada dose de dopamina, ranqueada pelo que te custa #dopamina #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "es": "cada chute de dopamina, según lo que te cuesta #dopamina #mentalmaxxing #tierlist #superacionpersonal",
+  "hu": "minden dopaminlöket, aszerint, mibe kerül neked #dopamin #mentalmaxxing #tierlist #önfejlesztés",
+  "de": "jeder Dopamin-Kick, danach gerankt, was er dich kostet #dopamin #mentalmaxxing #tierlist #selbstverbesserung",
+  "fr": "chaque shoot de dopamine, classé selon ce qu’il te coûte #dopamine #mentalmaxxing #tierlist #developpementpersonnel",
+  "it": "ogni scarica di dopamina, in base a quanto ti costa #dopamina #mentalmaxxing #tierlist #crescitapersonale",
+  "pl": "każda dawka dopaminy według tego, ile cię kosztuje #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
+  "ro": "fiecare boost de dopamină, clasat după cât te costă #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "tr": "her dopamin patlaması, sana neye mal olduğuna göre sıralandı #dopamin #mentalmaxxing #tierlist #kişiselgelişim"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7688926567183027474/1",
+   "boite": [
+    328,
+    300,
+    424,
+    490
+   ]
+  },
+  "haut": {
+   "en": "ranking every",
+   "pt-BR": "ranqueando cada",
+   "es": "rankeando cada",
+   "hu": "minden",
+   "de": "jeder",
+   "fr": "chaque shoot",
+   "it": "ogni scarica",
+   "pl": "ranking",
+   "ro": "fiecare boost de",
+   "tr": "sıralama: her"
+  },
+  "gros": {
+   "en": "dopamine",
+   "pt-BR": "dose de",
+   "es": "chute de",
+   "hu": "dopaminlöket",
+   "de": "Dopamin-Kick",
+   "fr": "de dopamine",
+   "it": "di dopamina",
+   "pl": "każdej",
+   "ro": "dopamină",
+   "tr": "dopamin"
+  },
+  "bas": {
+   "en": "boost",
+   "pt-BR": "dopamina",
+   "es": "dopamina",
+   "hu": "rangsorolva",
+   "de": "gerankt",
+   "fr": "classé",
+   "it": "in classifica",
+   "pl": "dawki dopaminy",
+   "ro": "în clasament",
+   "tr": "patlaması"
+  },
+  "edition": {
+   "en": "honest edition",
+   "pt-BR": "edição sincera",
+   "es": "edición sincera",
+   "hu": "őszinte kiadás",
+   "de": "ehrliche Edition",
+   "fr": "édition honnête",
+   "it": "edizione sincera",
+   "pl": "edycja szczera",
+   "ro": "ediția sinceră",
+   "tr": "dürüst versiyon"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7695071104116870407/1",
+     "boite": [
+      260,
+      320,
+      560,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7692474077684059400/1",
+     "boite": [
+      290,
+      430,
+      520,
+      500
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7697820355800370448/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7707297266737958151/1",
+     "boite": [
+      450,
+      370,
+      360,
+      350
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "agree or not?",
+  "pt-BR": "concorda ou não?",
+  "es": "¿de acuerdo o no?",
+  "hu": "egyetértesz?",
+  "de": "stimmst du zu?",
+  "fr": "d’accord ou pas ?",
+  "it": "d’accordo o no?",
+  "pl": "zgadzasz się?",
+  "ro": "de acord sau nu?",
+  "tr": "katılıyor musun?"
+ },
+ "pied": {
+  "en": "which one costs you the most?",
+  "pt-BR": "qual te custa mais caro?",
+  "es": "¿cuál te cuesta más?",
+  "hu": "melyik kerül neked a legtöbbe?",
+  "de": "welcher kostet dich am meisten?",
+  "fr": "lequel te coûte le plus ?",
+  "it": "quale ti costa di più?",
+  "pl": "który kosztuje cię najwięcej?",
+  "ro": "care te costă cel mai mult?",
+  "tr": "hangisi sana en pahalıya patlıyor?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "earned, lasts",
+    "pt-BR": "merecida, dura",
+    "es": "ganado, dura",
+    "hu": "megérdemelt, tartós",
+    "de": "verdient, hält",
+    "fr": "mérité, durable",
+    "it": "meritata, dura",
+    "pl": "zasłużony, trwały",
+    "ro": "meritat, durează",
+    "tr": "hak edilen, kalıcı"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      267,
+      239,
+      120,
+      114
+     ],
+     "t": {
+      "en": "a goal|reached",
+      "pt-BR": "uma meta|batida",
+      "es": "una meta|cumplida",
+      "hu": "elért|cél",
+      "de": "ein Ziel|erreicht",
+      "fr": "un objectif|atteint",
+      "it": "un obiettivo|raggiunto",
+      "pl": "osiągnięty|cel",
+      "ro": "un obiectiv|atins",
+      "tr": "hedefe|ulaşmak"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "pt-BR": "aprender|algo novo",
+      "es": "aprender|algo nuevo",
+      "hu": "tanulni|valami újat",
+      "de": "etwas Neues lernen",
+      "fr": "apprendre un skill",
+      "it": "imparare qualcosa",
+      "pl": "nauka|czegoś nowego",
+      "ro": "să înveți|un skill",
+      "tr": "bir beceri|öğrenmek"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "pt-BR": "um treino|pesado",
+      "es": "un entreno|duro",
+      "hu": "kemény|edzés",
+      "de": "ein hartes|Workout",
+      "fr": "une séance|dure",
+      "it": "un allenamento|duro",
+      "pl": "ciężki|trening",
+      "ro": "antrenament|greu",
+      "tr": "zorlu bir|antrenman"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pt-BR": "forte",
+    "es": "fuerte",
+    "hu": "erős",
+    "de": "stark",
+    "fr": "fort",
+    "it": "forte",
+    "pl": "mocny",
+    "ro": "puternic",
+    "tr": "güçlü"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "a good book",
+      "pt-BR": "um bom livro",
+      "es": "un buen libro",
+      "hu": "egy jó könyv",
+      "de": "ein gutes Buch",
+      "fr": "un bon livre",
+      "it": "un buon libro",
+      "pl": "dobra książka",
+      "ro": "o carte bună",
+      "tr": "iyi bir|kitap"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a long walk",
+      "pt-BR": "uma longa|caminhada",
+      "es": "un paseo|largo",
+      "hu": "hosszú|séta",
+      "de": "ein langer|Spaziergang",
+      "fr": "une longue|marche",
+      "it": "una lunga|camminata",
+      "pl": "długi|spacer",
+      "ro": "o plimbare|lungă",
+      "tr": "uzun bir|yürüyüş"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sunlight",
+      "pt-BR": "sol",
+      "es": "sol",
+      "hu": "napfény",
+      "de": "Sonne",
+      "fr": "soleil",
+      "it": "sole",
+      "pl": "słońce",
+      "ro": "soare",
+      "tr": "güneş ışığı"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pt-BR": "meditação",
+      "es": "meditación",
+      "hu": "meditáció",
+      "de": "Meditation",
+      "fr": "méditation",
+      "it": "meditazione",
+      "pl": "medytacja",
+      "ro": "meditație",
+      "tr": "meditasyon"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "pt-BR": "sólida",
+    "es": "sólido",
+    "hu": "stabil",
+    "de": "solide",
+    "fr": "solide",
+    "it": "solida",
+    "pl": "solidny",
+    "ro": "solid",
+    "tr": "sağlam"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "pt-BR": "música",
+      "es": "música",
+      "hu": "zene",
+      "de": "Musik",
+      "fr": "musique",
+      "it": "musica",
+      "pl": "muzyka",
+      "ro": "muzică",
+      "tr": "müzik"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess",
+      "pt-BR": "xadrez",
+      "es": "ajedrez",
+      "hu": "sakk",
+      "de": "Schach",
+      "fr": "échecs",
+      "it": "scacchi",
+      "pl": "szachy",
+      "ro": "șah",
+      "tr": "satranç"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      5,
+      185,
+      195
+     ],
+     "t": {
+      "en": "a good|breakfast",
+      "pt-BR": "um bom|café da manhã",
+      "es": "un buen|desayuno",
+      "hu": "jó|reggeli",
+      "de": "ein gutes|Frühstück",
+      "fr": "un bon|petit-déj",
+      "it": "una buona|colazione",
+      "pl": "dobre|śniadanie",
+      "ro": "un mic dejun|bun",
+      "tr": "güzel bir|kahvaltı"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      878,
+      905,
+      135,
+      95
+     ],
+     "t": {
+      "en": "a nap",
+      "pt-BR": "um cochilo",
+      "es": "una siesta",
+      "hu": "szunyókálás",
+      "de": "ein Nickerchen",
+      "fr": "une sieste",
+      "it": "un pisolino",
+      "pl": "drzemka",
+      "ro": "un pui|de somn",
+      "tr": "şekerleme"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "borrowed",
+    "pt-BR": "emprestada",
+    "es": "prestado",
+    "hu": "kölcsönzött",
+    "de": "geliehen",
+    "fr": "emprunté",
+    "it": "in prestito",
+    "pl": "pożyczony",
+    "ro": "împrumutat",
+    "tr": "ödünç"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "shopping",
+      "pt-BR": "compras",
+      "es": "compras",
+      "hu": "vásárlás",
+      "de": "Shopping",
+      "fr": "shopping",
+      "it": "shopping",
+      "pl": "zakupy",
+      "ro": "shopping",
+      "tr": "alışveriş"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "old playlists",
+      "pt-BR": "playlists|antigas",
+      "es": "playlists|viejas",
+      "hu": "régi|playlistek",
+      "de": "alte Playlists",
+      "fr": "vieilles playlists",
+      "it": "vecchie playlist",
+      "pl": "stare playlisty",
+      "ro": "playlisturi|vechi",
+      "tr": "eski|playlistler"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "espresso",
+      "pt-BR": "espresso",
+      "es": "espresso",
+      "hu": "espresso",
+      "de": "Espresso",
+      "fr": "espresso",
+      "it": "espresso",
+      "pl": "espresso",
+      "ro": "espresso",
+      "tr": "espresso"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "pt-BR": "uma série",
+      "es": "una serie",
+      "hu": "egy sorozat",
+      "de": "eine Serie",
+      "fr": "une série",
+      "it": "una serie",
+      "pl": "serial",
+      "ro": "un serial",
+      "tr": "bir dizi"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "cheap",
+    "pt-BR": "barata",
+    "es": "barato",
+    "hu": "olcsó",
+    "de": "billig",
+    "fr": "toc",
+    "it": "tarocca",
+    "pl": "tani",
+    "ro": "ieftin",
+    "tr": "ucuz"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "autoplay",
+      "pt-BR": "autoplay",
+      "es": "autoplay",
+      "hu": "autoplay",
+      "de": "Autoplay",
+      "fr": "autoplay",
+      "it": "autoplay",
+      "pl": "autoplay",
+      "ro": "autoplay",
+      "tr": "autoplay"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking|likes",
+      "pt-BR": "checar|curtidas",
+      "es": "mirar|los likes",
+      "hu": "lájkok|nézegetése",
+      "de": "Likes|checken",
+      "fr": "checker|les likes",
+      "it": "controllare|i like",
+      "pl": "sprawdzanie|lajków",
+      "ro": "verifici|like-urile",
+      "tr": "beğenilere|bakmak"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|marathons",
+      "pt-BR": "maratonas|de games",
+      "es": "maratones|de gaming",
+      "hu": "gaming|maratonok",
+      "de": "Gaming-|Marathons",
+      "fr": "marathons|de jeu",
+      "it": "maratone|di gioco",
+      "pl": "gamingowe|maratony",
+      "ro": "maratoane|de gaming",
+      "tr": "gaming|maratonu"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "fast food",
+      "pt-BR": "fast food",
+      "es": "fast food",
+      "hu": "fast food",
+      "de": "Fast Food",
+      "fr": "fast-food",
+      "it": "fast food",
+      "pl": "fast food",
+      "ro": "fast food",
+      "tr": "fast food"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "drains you",
+   "pt-BR": "te esgota",
+   "es": "te vacía",
+   "hu": "lemerít",
+   "de": "saugt dich aus",
+   "fr": "te vide",
+   "it": "ti svuota",
+   "pl": "wysysa cię",
+   "ro": "te golește",
+   "tr": "seni tüketir"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pt-BR": "reels sem fim",
+     "es": "reels sin fin",
+     "hu": "végtelen reels",
+     "de": "endlose Reels",
+     "fr": "reels à l’infini",
+     "it": "reel infiniti",
+     "pl": "reels bez końca",
+     "ro": "reels la|nesfârșit",
+     "tr": "bitmeyen|reels"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pt-BR": "apps de|aposta",
+     "es": "apps de|apuestas",
+     "hu": "fogadási|appok",
+     "de": "Wett-Apps",
+     "fr": "applis de paris",
+     "it": "app di scommesse",
+     "pl": "bukmacherka",
+     "ro": "aplicații|de pariuri",
+     "tr": "bahis|uygulamaları"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "pt-BR": "scroll|às 3h",
+     "es": "scroll|a las 3am",
+     "hu": "scroll|hajnali 3-kor",
+     "de": "Scrollen um 3",
+     "fr": "scroller à 3h",
+     "it": "scrollare alle 3",
+     "pl": "scroll|o 3 w nocy",
+     "ro": "scroll la 3|noaptea",
+     "tr": "gece 3'te|scroll"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "es": "tu opción|(comenta)",
+     "hu": "a te ötleted|(kommenteld)",
+     "de": "deine Wahl|(kommentiere)",
+     "fr": "ton choix|(commente)",
+     "it": "la tua scelta|(commenta)",
+     "pl": "twój typ|(skomentuj)",
+     "ro": "opțiunea ta|(comentează)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 22/11 : déclinaison G2 #1 de la boîte (parent mm-o062-s, 20,2 k vues en pt-BR), accroche reformulée « Ranking every dopamine boost ». Cases du parent remélangées, Sophia en 2e case du S+. Langues en, pt-BR, es, hu ; couverture propre à chaque langue. Rattrapage du 23/11 : de, fr, it, pl. Rattrapage du 27/11 : ro, tr (textes traduits par un sous-agent, relus sur la planche)."
+}

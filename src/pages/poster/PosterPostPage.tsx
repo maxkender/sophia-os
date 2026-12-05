@@ -27,7 +27,13 @@ import {
   minutesDepuisErreurPublication,
 } from "@/features/moteur/delaiPublication";
 import { echeanceLien, echeancePublication, lienOuvert, publicationOuverte } from "@/features/moteur/echeancePublication";
-import { dateDepuisErreurLienDejaUtilise, handleAutreCompte, lienPourEnregistrement } from "@/features/moteur/lienPublication";
+import {
+  dateDepuisErreurLienDejaUtilise,
+  handleAutreCompte,
+  lienPourEnregistrement,
+  type RefusLienPost,
+  refusLienPost,
+} from "@/features/moteur/lienPublication";
 import { NettoyageEtapes } from "@/components/moteur/NettoyageEtapes";
 import { UpscaleMediaControl } from "@/components/moteur/UpscaleMediaControl";
 import { Badge } from "@/components/ui/badge";
@@ -497,6 +503,18 @@ export function PosterPostPage() {
     enabled: Boolean(compteIdDuPost),
   });
   const peutForcer = role === "admin" || role === "head_of_ops";
+  // 04/12 : le lien collé vérifié sur place (règles du guide premier post) ; l'admin et le Head of Ops tranchent les litiges.
+  const handleAttendu = (handleCompte.data ?? "").replace(/^@+/, "") || null;
+  const refusLien = (lien: string): RefusLienPost | null =>
+    peutForcer ? null : refusLienPost(lien, handleAttendu, { video: post.data?.type === "video" });
+  const messageRefus = (r: RefusLienPost) => t(`posts.lienRefus.${r}`, { handle: handleAttendu ?? "your_account" });
+  /** Après la résolution d'un lien court : le même contrôle, sinon un refus lisible (rien n'est enregistré). */
+  const lienVerifie = async (saisi: string): Promise<string> => {
+    const lien = await lienPourEnregistrement(saisi, resoudreTiktok);
+    const refus = refusLien(lien);
+    if (refus) throw new Error(messageRefus(refus));
+    return lien;
+  };
   const datePost = post.data?.date_publication_prevue ?? null;
   // 0550 : « Missed » à l'échéance, mais le lien est encore accepté 48 h (compté pour le jour du post).
   const manqueEnGrace = !peutForcer && !publicationOuverte(datePost, paysCompte.data ?? null) && lienOuvert(datePost, paysCompte.data ?? null);
@@ -590,7 +608,7 @@ export function PosterPostPage() {
       if (!saisi) throw new Error(t("posts.lienObligatoire"));
       // Lien court « Partager » → lien complet du post, pour que le serveur
       // puisse reconnaître un post déjà déclaré pour un autre slideshow.
-      const lien = await lienPourEnregistrement(saisi, resoudreTiktok);
+      const lien = await lienVerifie(saisi);
       return enregistrerLien(lien, {
         statut: "publie",
         publie_at: new Date().toISOString(),
@@ -621,7 +639,7 @@ export function PosterPostPage() {
     mutationFn: async () => {
       const saisi = nouveauLien.trim();
       if (!saisi) throw new Error(t("posts.lienObligatoire"));
-      const lien = await lienPourEnregistrement(saisi, resoudreTiktok);
+      const lien = await lienVerifie(saisi);
       return enregistrerLien(lien, { publie_url: lien });
     },
     onSuccess: () => {
@@ -755,6 +773,10 @@ export function PosterPostPage() {
   // Post vidéo UGCV (0662) : ni slides ni recharge, ses vidéos à la place.
   const estVideo = donnees.type === "video";
   const peutRecharger = !estAdmin && !publie && !donnees.est_test && !estVideo;
+
+  // 04/12 : le lien collé, vérifié sur place (un lien court l'est à l'envoi, une fois résolu).
+  const refusSaisi = refusLien(lienPublie);
+  const refusEdition = editionLien ? refusLien(nouveauLien) : null;
 
   const nbPhotos = (fichiers.data ?? []).length;
   // Slides dont la photo n'est pas nettoyée : absente OU gardée avec son texte.
@@ -1083,6 +1105,9 @@ export function PosterPostPage() {
                     value={nouveauLien}
                     onChange={(e) => setNouveauLien(e.target.value)}
                   />
+                  {refusEdition && (
+                    <p className="text-sm font-medium text-destructive" role="alert" data-testid="lien-refus">{messageRefus(refusEdition)}</p>
+                  )}
                   {majLien.isError && (
                     <p className="text-sm text-destructive">{messageErreurPublication(majLien.error, t)}</p>
                   )}
@@ -1092,7 +1117,7 @@ export function PosterPostPage() {
                   <div className="flex gap-2">
                     <Button
                       size="sm"
-                      disabled={majLien.isPending || !nouveauLien.trim()}
+                      disabled={majLien.isPending || !nouveauLien.trim() || Boolean(refusEdition)}
                       onClick={() => majLien.mutate()}
                     >
                       {majLien.isPending ? t("common.saving") : t("common.save")}
@@ -1144,7 +1169,11 @@ export function PosterPostPage() {
                   onChange={(e) => setLienPublie(e.target.value)}
                   required
                 />
-                <p className="text-xs text-muted-foreground">{t("posts.lienObligatoireAide")}</p>
+                {refusSaisi ? (
+                  <p className="text-sm font-medium text-destructive" role="alert" data-testid="lien-refus">{messageRefus(refusSaisi)}</p>
+                ) : (
+                  <p className="text-xs text-muted-foreground">{t("posts.lienObligatoireAide")}</p>
+                )}
                 {!peutForcer && echeanceTexte && (
                   <p className="text-xs font-medium text-foreground">{t("posts.echeanceAvant", { date: echeanceTexte })}</p>
                 )}
@@ -1166,7 +1195,7 @@ export function PosterPostPage() {
 
               <Button
                 className="w-full"
-                disabled={publier.isPending || !lienPublie.trim() || minutesRestantes > 0}
+                disabled={publier.isPending || !lienPublie.trim() || Boolean(refusSaisi) || minutesRestantes > 0}
                 onClick={() => publier.mutate()}
               >
                 {publier.isPending

@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o323",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "bfb03716-373f-4d1c-b522-e262ee06655e",
+  "titre": "toxic academic habits i refuse to give up #studytok #studytips #school",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [
+    "bfb03716-373f-4d1c-b522-e262ee06655e"
+  ],
+  "notes": "Déclinaison G1 de bfb03716 (notre cs-o062), ligne 10 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. « Toxic » = exigence envers soi-même, jamais le mépris des autres. Habitudes neuves, aucune du parent, de cs-o023, cs-o062 ni cs-o178. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c3e0fae9",
+      "texte_overlay": "toxic academic habits\ni refuse to give up",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ccde5c1d",
+      "texte_overlay": "colour-coding everything.\neven my grocery list.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "38445129",
+      "texte_overlay": "reading the textbook chapter before the teacher does.\njust to be one step ahead.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "1ff6149a",
+      "texte_overlay": "keeping every graded test since september.\nin order. obviously.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "7dd0f1d2",
+      "texte_overlay": "explaining the lesson to my cat.\nshe's a great listener.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "51736f34",
+      "texte_overlay": "learning one random fact every single day.\ni will be the one who gets every reference.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "learning one random fact every single day\non a micro-learning app like the Sophia app.\ni will be the one who gets every reference."
+    },
+    {
+      "position": 7,
+      "media_id": "8eaf6dfe",
+      "texte_overlay": "leaving class with zero questions left.\nwhatever it takes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

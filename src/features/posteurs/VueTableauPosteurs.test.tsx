@@ -17,7 +17,8 @@ vi.mock("@/lib/supabase/client", () => {
   return { supabase: { from: chaine, rpc: () => Promise.resolve({ data: m.metriques, error: null }) } };
 });
 
-import { type CompteTableau, filtrer, grille, tranche, VueTableauPosteurs } from "./VueTableauPosteurs";
+import { type CompteTableau, filtrer, grille, VueTableauPosteurs } from "./VueTableauPosteurs";
+import { tranche } from "./tranchesVues";
 
 const C = (o: Partial<CompteTableau>): CompteTableau => ({
   compte_id: "c", poster_id: "p", nom: "Ana B", handle: "ana.b", pays: "FR", labels: [{ id: "l1", nom: "smart_girl" }],

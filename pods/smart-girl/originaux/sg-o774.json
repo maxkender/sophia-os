@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o774",
+ "type_bleo": "full_test",
+ "titre": "strange remedies people trusted in history #history #medicine #didyouknow #smartgirl #apothecary",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta B. Full test 10/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« remedies » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « strange remedies people trusted in history » (retenue : curiosité ; aucun conseil de santé, uniquement de l'histoire), « old wives' tales » (écartée : vague), « medieval medicine » (écartée : étroite). Faits vérifiés : le miel sur les plaies (antibactérien, utilisé depuis l'Égypte), l'écorce de saule (dont vient l'aspirine), les sangsues, le mercure (dangereux), la thériaque aux dizaines d'ingrédients, le « mummy powder » vendu en Europe. Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "5396c6f8",
+   "texte_overlay": "strange remedies people trusted\nin history",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "6a47ebcc",
+   "texte_overlay": "honey on wounds\n\nused since ancient egypt.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "99390f3f",
+   "texte_overlay": "willow bark\n\nwhere aspirin came from.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "cf77d38d",
+   "texte_overlay": "leeches",
+   "texte_sophia": "leeches, for almost everything. i read it on an\napp like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "cc726e9c",
+   "texte_overlay": "theriac\n\ndozens of ingredients in one jar.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "b1dff668",
+   "texte_overlay": "mercury\n\nvery dangerous.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "bbf20e91",
+   "texte_overlay": "history, not advice",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

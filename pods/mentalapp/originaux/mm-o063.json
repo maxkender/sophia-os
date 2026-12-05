@@ -13,7 +13,8 @@
   "tr": "akşam alışkanlıkları, yarına ne yaptıklarına göre sıralı #akşamrutini #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "hábitos da noite, pelo que eles fazem com o seu amanhã #rotinanoturna #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "wieczorne nawyki według tego, co robią z twoim jutrem #wieczornarutyna #mentalmaxxing #tierlist #rozwojosobisty",
-  "hu": "esti szokások aszerint, mit tesznek a holnapoddal #estirutin #mentalmaxxing #tierlist #önfejlesztés"
+  "hu": "esti szokások aszerint, mit tesznek a holnapoddal #estirutin #mentalmaxxing #tierlist #önfejlesztés",
+  "ro": "obiceiurile de seară, clasate după ce îi fac zilei de mâine #rutinadeseara #mentalmaxxing #tierlist #dezvoltarepersonala"
  },
  "couverture": {
   "image": {
@@ -34,7 +35,8 @@
    "tr": "tier list:",
    "pt-BR": "tier list de",
    "pl": "tier list:",
-   "hu": "tier list:"
+   "hu": "tier list:",
+   "ro": "tier list cu"
   },
   "gros": {
    "en": "Evening",
@@ -45,7 +47,8 @@
    "tr": "akşam",
    "pt-BR": "hábitos",
    "pl": "wieczorne",
-   "hu": "esti"
+   "hu": "esti",
+   "ro": "obiceiuri"
   },
   "bas": {
    "en": "habits",
@@ -56,7 +59,22 @@
    "tr": "alışkanlıkları",
    "pt-BR": "da noite",
    "pl": "nawyki",
-   "hu": "szokások"
+   "hu": "szokások",
+   "ro": "de seară"
+  },
+  "par_langue": {
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
   }
  },
  "titre_tableau": {
@@ -68,7 +86,8 @@
   "tr": "sıralamamı puanla",
   "pt-BR": "avalia meu ranking",
   "pl": "oceń mój ranking",
-  "hu": "értékeld a rangsorom"
+  "hu": "értékeld a rangsorom",
+  "ro": "evaluează-mi clasamentul"
  },
  "pied": {
   "en": "what do you do after 9pm?",
@@ -79,7 +98,8 @@
   "tr": "21’den sonra ne yapıyorsun?",
   "pt-BR": "o que você faz depois das 21h?",
   "pl": "co robisz po 21?",
-  "hu": "mit csinálsz este 9 után?"
+  "hu": "mit csinálsz este 9 után?",
+  "ro": "ce faci după ora 21?"
  },
  "rangs": [
   {
@@ -95,7 +115,8 @@
     "tr": "yarın sana teşekkür eder",
     "pt-BR": "o amanhã agradece",
     "pl": "jutro ci podziękuje",
-    "hu": "a holnap hálás lesz"
+    "hu": "a holnap hálás lesz",
+    "ro": "mâine zici mersi"
    },
    "cases": [
     {
@@ -115,7 +136,8 @@
       "tr": "telefon|odanın dışında",
       "pt-BR": "celular|fora do quarto",
       "pl": "telefon|poza pokojem",
-      "hu": "telefon|kint marad"
+      "hu": "telefon|kint marad",
+      "ro": "telefonul|în altă cameră"
      }
     },
     {
@@ -135,7 +157,8 @@
       "tr": "yemekten|sonra yürüyüş",
       "pt-BR": "caminhar|pós-janta",
       "pl": "spacer|po kolacji",
-      "hu": "séta|vacsora után"
+      "hu": "séta|vacsora után",
+      "ro": "o plimbare|după cină"
      }
     },
     {
@@ -155,7 +178,8 @@
       "tr": "10 sayfa",
       "pt-BR": "10 páginas",
       "pl": "10 stron",
-      "hu": "10 oldal"
+      "hu": "10 oldal",
+      "ro": "10 pagini"
      }
     },
     {
@@ -176,7 +200,8 @@
     "tr": "güçlü",
     "pt-BR": "forte",
     "pl": "mocny",
-    "hu": "erős"
+    "hu": "erős",
+    "ro": "puternic"
    },
    "cases": [
     {
@@ -196,7 +221,8 @@
       "tr": "bitki çayı",
       "pt-BR": "chazinho",
       "pl": "herbatka|ziołowa",
-      "hu": "gyógytea"
+      "hu": "gyógytea",
+      "ro": "ceai|de plante"
      }
     },
     {
@@ -216,7 +242,8 @@
       "tr": "sıcak duş",
       "pt-BR": "banho quente",
       "pl": "ciepły|prysznic",
-      "hu": "meleg zuhany"
+      "hu": "meleg zuhany",
+      "ro": "duș cald"
      }
     },
     {
@@ -236,7 +263,8 @@
       "tr": "toplu masa",
       "pt-BR": "mesa|arrumada",
       "pl": "czyste biurko",
-      "hu": "rendes|íróasztal"
+      "hu": "rendes|íróasztal",
+      "ro": "birou|aranjat"
      }
     },
     {
@@ -256,7 +284,8 @@
       "tr": "yarını|planlamak",
       "pt-BR": "planejar|amanhã",
       "pl": "plan|na jutro",
-      "hu": "holnap|megtervezése"
+      "hu": "holnap|megtervezése",
+      "ro": "planul|pe mâine"
      }
     }
    ]
@@ -274,7 +303,8 @@
     "tr": "iyi",
     "pt-BR": "bom",
     "pl": "dobry",
-    "hu": "jó"
+    "hu": "jó",
+    "ro": "bine"
    },
    "cases": [
     {
@@ -294,7 +324,8 @@
       "tr": "yemek yapmak",
       "pt-BR": "cozinhar",
       "pl": "gotowanie",
-      "hu": "főzés"
+      "hu": "főzés",
+      "ro": "gătit"
      }
     },
     {
@@ -314,7 +345,8 @@
       "tr": "plak|ya da albüm",
       "pt-BR": "vinil|ou álbum",
       "pl": "winyl|lub album",
-      "hu": "bakelit|vagy album"
+      "hu": "bakelit|vagy album",
+      "ro": "vinil|sau album"
      }
     },
     {
@@ -334,7 +366,8 @@
       "tr": "kediyle|sarılmak",
       "pt-BR": "carinho|no gato",
       "pl": "przytulanie|kota",
-      "hu": "macskás|ölelgetés"
+      "hu": "macskás|ölelgetés",
+      "ro": "alintat|pisica"
      }
     },
     {
@@ -354,7 +387,8 @@
       "tr": "esneme",
       "pt-BR": "alongamento",
       "pl": "rozciąganie",
-      "hu": "nyújtás"
+      "hu": "nyújtás",
+      "ro": "stretching"
      }
     }
    ]
@@ -372,7 +406,8 @@
     "tr": "duruma göre",
     "pt-BR": "depende",
     "pl": "zależy",
-    "hu": "attól függ"
+    "hu": "attól függ",
+    "ro": "depinde"
    },
    "cases": [
     {
@@ -392,7 +427,8 @@
       "tr": "tek bölüm",
       "pt-BR": "um episódio",
       "pl": "jeden odcinek",
-      "hu": "egy rész"
+      "hu": "egy rész",
+      "ro": "un episod"
      }
     },
     {
@@ -412,7 +448,8 @@
       "tr": "19’da|şekerleme",
       "pt-BR": "cochilo|às 19h",
       "pl": "drzemka|o 19",
-      "hu": "alvás|este 7-kor"
+      "hu": "alvás|este 7-kor",
+      "ro": "pui de somn|la 19"
      }
     },
     {
@@ -432,7 +469,8 @@
       "tr": "gece|atıştırması",
       "pt-BR": "beliscar|tarde",
       "pl": "podjadanie|w nocy",
-      "hu": "késői|nassolás"
+      "hu": "késői|nassolás",
+      "ro": "gustare|târzie"
      }
     },
     {
@@ -452,7 +490,8 @@
       "tr": "online|satranç",
       "pt-BR": "xadrez|online",
       "pl": "szachy|online",
-      "hu": "online|sakk"
+      "hu": "online|sakk",
+      "ro": "șah online"
      }
     }
    ]
@@ -470,7 +509,8 @@
     "tr": "bedeli var",
     "pt-BR": "cobra caro",
     "pl": "kosztuje cię",
-    "hu": "megfizeted"
+    "hu": "megfizeted",
+    "ro": "te costă"
    },
    "cases": [
     {
@@ -490,7 +530,8 @@
       "tr": "geç kahve",
       "pt-BR": "café tarde",
       "pl": "późna kawa",
-      "hu": "késői kávé"
+      "hu": "késői kávé",
+      "ro": "cafea|târzie"
      }
     },
     {
@@ -510,7 +551,8 @@
       "tr": "dereceli|maçlar",
       "pt-BR": "partidas|ranqueadas",
       "pl": "gry|rankingowe",
-      "hu": "rangsoros|meccsek"
+      "hu": "rangsoros|meccsek",
+      "ro": "meciuri|ranked"
      }
     },
     {
@@ -530,7 +572,8 @@
       "tr": "yatakta|youtube",
       "pt-BR": "youtube|na cama",
       "pl": "youtube|w łóżku",
-      "hu": "youtube|az ágyban"
+      "hu": "youtube|az ágyban",
+      "ro": "youtube|în pat"
      }
     },
     {
@@ -550,7 +593,8 @@
       "tr": "gece yarısı|fast food",
       "pt-BR": "fast food|à meia-noite",
       "pl": "fast food|o północy",
-      "hu": "éjféli|fast food"
+      "hu": "éjféli|fast food",
+      "ro": "fast food|la 00:00"
      }
     }
    ]
@@ -569,7 +613,8 @@
    "tr": "yarını mahveder",
    "pt-BR": "arruína amanhã",
    "pl": "rujnuje jutro",
-   "hu": "rontja a holnapot"
+   "hu": "rontja a holnapot",
+   "ro": "îți strică mâine"
   },
   "cases": [
    {
@@ -589,7 +634,8 @@
      "tr": "yatakta reels",
      "pt-BR": "reels na cama",
      "pl": "reels w łóżku",
-     "hu": "reels|az ágyban"
+     "hu": "reels|az ágyban",
+     "ro": "reels în pat"
     }
    },
    {
@@ -609,7 +655,8 @@
      "tr": "doomscrolling",
      "pt-BR": "doomscrolling",
      "pl": "doomscrolling",
-     "hu": "doomscrolling"
+     "hu": "doomscrolling",
+     "ro": "doomscrolling"
     }
    },
    {
@@ -629,7 +676,8 @@
      "tr": "bahis|uygulamaları",
      "pt-BR": "apps de|aposta",
      "pl": "zakłady|online",
-     "hu": "fogadási|appok"
+     "hu": "fogadási|appok",
+     "ro": "aplicații|de pariuri"
     }
    },
    {
@@ -649,10 +697,11 @@
      "tr": "senin seçimin|(yorum yaz)",
      "pt-BR": "sua opção|(comenta)",
      "pl": "twój wybór|(komentuj)",
-     "hu": "a te ötleted|(kommenteld)"
+     "hu": "a te ötleted|(kommenteld)",
+     "ro": "varianta ta|(comentează)"
     }
    }
   ]
  },
- "notes": "routine du 16/11 : déclinaison G1 de mm-o023 (« tier list of Evening habits », es 5,3 k, r 5,16), titre mot pour mot, autres items, autre couverture (Bale au casque), cta B (le parent est en cta A). 9 langues. Parent déclaré : la version Sophia du parent (39a0ed92), la boîte donnant le contenu UnSwipe rejeté (parent_introuvable)."
+ "notes": "routine du 16/11 : déclinaison G1 de mm-o023 (« tier list of Evening habits », es 5,3 k, r 5,16), titre mot pour mot, autres items, autre couverture (Bale au casque), cta B (le parent est en cta A). 9 langues. Parent déclaré : la version Sophia du parent (39a0ed92), la boîte donnant le contenu UnSwipe rejeté (parent_introuvable). Rattrapage du 28/11 : ro (textes traduits par un sous-agent, relus sur la planche)."
 }

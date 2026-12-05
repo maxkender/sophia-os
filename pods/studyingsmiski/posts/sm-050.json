@@ -1,0 +1,432 @@
+{
+ "id": "sm-050",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "Cute Circus",
+  "url": "https://www.tiktok.com/music/cute-circus-7015613917703440386"
+ },
+ "notes": "Full test du 05/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps for my first week of winter break ». Sophia en 3e carte (cta A), ni première ni dernière. Angle de placement du label (mode de vie : savoir plutôt que suivre les tendances) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Splitwise (dépenses partagées), Finch (soin de soi), Nonogram.com (jeu de logique). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de son post à 210 k.",
+ "titre": {
+  "en": "apps for my first week of winter break",
+  "fr": "les applis de ma première semaine de vacances d'hiver",
+  "es": "apps para mi primera semana de vacaciones de invierno",
+  "es-419": "apps para mi primera semana de vacaciones de invierno",
+  "it": "app per la mia prima settimana di vacanze invernali",
+  "tr": "kış tatilimin ilk haftası için uygulamalar",
+  "pt-BR": "apps pra minha primeira semana de férias de inverno",
+  "de": "apps für meine erste woche winterferien",
+  "sl": "aplikacije za moj prvi teden zimskih počitnic",
+  "hu": "appok a téli szünetem első hetére"
+ },
+ "legendes": {
+  "en": "exams done, cozy mode on ❄️🧸 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "partiels finis, mode cosy activé ❄️🧸 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "exámenes hechos, modo cozy activado ❄️🧸 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "exámenes listos, modo cozy activado ❄️🧸 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "esami finiti, modalità cozy attiva ❄️🧸 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "sınavlar bitti, cozy mod açık ❄️🧸 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "provas feitas, modo cozy ligado ❄️🧸 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "prüfungen geschafft, cozy-modus an ❄️🧸 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "izpiti mimo, cozy način vklopljen ❄️🧸 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "vizsgák kész, cozy mód bekapcsolva ❄️🧸 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 40,
+     "y": 140,
+     "l": 190,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/washi.png",
+     "x": 800,
+     "y": 130,
+     "l": 230,
+     "rotation": 12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 730,
+     "l": 280,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 830,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for my\nfirst week of\nwinter break",
+    "sous": "exams done,\ncozy mode on"
+   },
+   "fr": {
+    "titre": "les applis\nde mes\nvacances\nd'hiver",
+    "sous": "partiels finis,\nmode cosy"
+   },
+   "es": {
+    "titre": "apps de mis\nvacaciones\nde invierno",
+    "sous": "exámenes hechos,\nmodo cozy"
+   },
+   "es-419": {
+    "titre": "apps de mis\nvacaciones\nde invierno",
+    "sous": "exámenes listos,\nmodo cozy"
+   },
+   "it": {
+    "titre": "app per le\nmie vacanze\ninvernali",
+    "sous": "esami finiti,\nmodalità cozy"
+   },
+   "tr": {
+    "titre": "kış tatilimin\nilk haftası için\nuygulamalar",
+    "sous": "sınavlar bitti,\ncozy mod"
+   },
+   "pt-BR": {
+    "titre": "apps pras\nminhas\nférias de\ninverno",
+    "sous": "provas feitas,\nmodo cozy"
+   },
+   "de": {
+    "titre": "apps für meine\nerste woche\nwinterferien",
+    "sous": "prüfungen durch,\ncozy-modus an"
+   },
+   "sl": {
+    "titre": "aplikacije za\nmoj prvi teden\npočitnic",
+    "sous": "izpiti mimo,\ncozy način"
+   },
+   "hu": {
+    "titre": "appok a téli\nszünetem első\nhetére",
+    "sous": "vizsgák kész,\ncozy mód"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/splitwise/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tirelire.png",
+     "x": 60,
+     "y": 740,
+     "l": 250,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "holiday dinners and gifts with friends, and it keeps track of who paid what. no awkward money talk."
+   },
+   "fr": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "les dîners et les cadeaux de fêtes entre amies, et elle note qui a payé quoi. plus de discussions gênantes sur l'argent."
+   },
+   "es": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "cenas y regalos de fiestas con amigas, y apunta quién pagó qué. adiós a las charlas incómodas de dinero."
+   },
+   "es-419": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "cenas y regalos de fiestas con amigas, y anota quién pagó qué. adiós a las pláticas incómodas de dinero."
+   },
+   "it": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "cene e regali delle feste con le amiche, e tiene il conto di chi ha pagato cosa. niente discorsi imbarazzanti sui soldi."
+   },
+   "tr": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "arkadaşlarla bayram yemekleri ve hediyeler, kimin ne ödediğini takip ediyor. para konusunda garip konuşmalar yok."
+   },
+   "pt-BR": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "jantares e presentes de fim de ano com as amigas, e ele anota quem pagou o quê. nada de papo chato sobre dinheiro."
+   },
+   "de": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "festessen und geschenke mit freundinnen, und die app merkt sich, wer was bezahlt hat. keine peinlichen geldgespräche."
+   },
+   "sl": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "praznične večerje in darila s prijateljicami, aplikacija pa beleži, kdo je kaj plačal. brez nerodnih pogovorov o denarju."
+   },
+   "hu": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "ünnepi vacsorák és ajándékok a barátnőimmel, és számon tartja, ki mit fizetett. nincs kínos pénzes beszélgetés."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/finch/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 820,
+     "y": 740,
+     "l": 200,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "a little bird that grows when i take care of myself. this week the goals are sleep, walks and water."
+   },
+   "fr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un petit oiseau qui grandit quand je prends soin de moi. cette semaine, les objectifs : dormir, marcher et boire de l'eau."
+   },
+   "es": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que crece cuando me cuido. esta semana los objetivos son dormir, pasear y beber agua."
+   },
+   "es-419": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que crece cuando me cuido. esta semana los objetivos son dormir, caminar y tomar agua."
+   },
+   "it": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un uccellino che cresce quando mi prendo cura di me. questa settimana gli obiettivi sono dormire, camminare e bere acqua."
+   },
+   "tr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "kendime iyi baktıkça büyüyen minik bir kuş. bu haftanın hedefleri uyku, yürüyüş ve su."
+   },
+   "pt-BR": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "um passarinho que cresce quando eu cuido de mim. essa semana as metas são dormir, caminhar e beber água."
+   },
+   "de": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleiner vogel, der wächst, wenn ich mich um mich kümmere. diese woche: schlafen, spazieren, wasser trinken."
+   },
+   "sl": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "majhna ptička, ki raste, ko skrbim zase. ta teden so cilji spanje, sprehodi in voda."
+   },
+   "hu": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "egy kis madár, ami nő, amikor gondoskodom magamról. ezen a héten a cél: alvás, séta és víz."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "a 10-minute lesson every day on history, philosophy or science, then a quiz so it actually sticks!",
+    "bulle": "knowing things > scrolling trends!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "une leçon de 10 minutes par jour en histoire, philo ou sciences, puis un quiz pour que ça reste vraiment !",
+    "bulle": "savoir des choses > scroller les tendances !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y luego un quiz para que se te quede de verdad!",
+    "bulle": "saber cosas > scrollear tendencias!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y después un quiz para que de verdad se te quede!",
+    "bulle": "saber cosas > scrollear tendencias!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lezione di 10 minuti al giorno di storia, filosofia o scienze, poi un quiz così ti resta davvero!",
+    "bulle": "sapere le cose > scrollare i trend!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün tarih, felsefe ya da bilim üzerine 10 dakikalık bir ders, sonra aklında kalsın diye kısa bir test!",
+    "bulle": "bir şeyler bilmek > trendleri kaydırmak!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "uma aula de 10 minutos por dia de história, filosofia ou ciências, e depois um quiz pra fixar de verdade!",
+    "bulle": "saber coisas > rolar trends!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "jeden tag 10 minuten geschichte, philosophie oder wissenschaft, dann ein quiz, damit es wirklich hängen bleibt!",
+    "bulle": "dinge wissen > trends scrollen!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan 10-minutna lekcija iz zgodovine, filozofije ali znanosti, nato pa kviz, da ti res ostane v glavi!",
+    "bulle": "vedeti stvari > drsati po trendih!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "napi 10 perc történelem, filozófia vagy tudomány, utána egy kvíz, hogy tényleg megmaradjon!",
+    "bulle": "tudni dolgokat > trendeket görgetni!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/nonogram/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/puzzle.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "a little picture puzzle by the window. slow, quiet and so satisfying on a cold afternoon."
+   },
+   "fr": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un petit puzzle à dessin près de la fenêtre. lent, calme et tellement satisfaisant par un après-midi froid."
+   },
+   "es": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un puzle de dibujo junto a la ventana. lento, tranquilo y muy satisfactorio una tarde fría."
+   },
+   "es-419": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un rompecabezas de dibujo junto a la ventana. lento, tranquilo y muy satisfactorio una tarde fría."
+   },
+   "it": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un piccolo puzzle a disegno vicino alla finestra. lento, tranquillo e soddisfacente in un pomeriggio freddo."
+   },
+   "tr": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "pencerenin yanında küçük bir resim bulmacası. soğuk bir öğleden sonra yavaş, sakin ve çok tatmin edici."
+   },
+   "pt-BR": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "um quebra-cabeça de desenho perto da janela. lento, calmo e muito satisfatório numa tarde fria."
+   },
+   "de": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleines bilderrätsel am fenster. langsam, ruhig und so befriedigend an einem kalten nachmittag."
+   },
+   "sl": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "majhna slikovna uganka ob oknu. počasna, mirna in tako zadovoljujoča v mrzlem popoldnevu."
+   },
+   "hu": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "egy kis képrejtvény az ablak mellett. lassú, csendes és nagyon kielégítő egy hideg délutánon."
+   }
+  }
+ ]
+}

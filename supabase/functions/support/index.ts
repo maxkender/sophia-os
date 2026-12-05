@@ -402,7 +402,7 @@ async function contexte(db: Db, poster: string): Promise<string> {
     db.rpc("support_contexte_plus", { p_poster: poster }),
     db.rpc("support_contexte_paie", { p_poster: poster }),
     // 05/12 (Max) : les comptes coupés le samedi et pourquoi (le bot inventait « 6 posts par semaine » à un shadowban).
-    db.from("vendredi_decisions").select("handle, decision_max, decision_proposee, raison, execute_at")
+    db.from("vendredi_decisions").select("handle, compte_id, decision_max, decision_proposee, raison, execute_at")
       .eq("poster_id", poster).eq("execution_statut", "fait").gte("execute_at", new Date(Date.now() - 21 * 86_400_000).toISOString())
       .order("execute_at", { ascending: false }).limit(10),
   ]);
@@ -411,7 +411,14 @@ async function contexte(db: Db, poster: string): Promise<string> {
   if (plus.error) console.warn(`[support] contexte_plus : ${plus.error.message}`);
   if (paie.error) console.warn(`[support] contexte_paie : ${paie.error.message}`);
   if (base.error && plus.error && paie.error) return "";
-  const coupesTexte = comptesCoupes((coupes.data ?? []) as DecisionCompte[]);
+  // 05/12 (Max) : un compte réactivé depuis (is_active) n'est plus « coupé » : le bot ne le dit plus au posteur.
+  const lignesCoupes = (coupes.data ?? []) as (DecisionCompte & { compte_id: string | null })[];
+  const idsCoupes = lignesCoupes.map((l) => l.compte_id).filter((x): x is string => !!x);
+  const { data: actifs } = idsCoupes.length
+    ? await db.from("comptes").select("id").in("id", idsCoupes).eq("is_active", true)
+    : { data: [] as { id: string }[] };
+  const reactives = new Set((actifs ?? []).map((c) => c.id as string));
+  const coupesTexte = comptesCoupes(lignesCoupes.map((l) => ({ ...l, reactive: !!l.compte_id && reactives.has(l.compte_id) })));
   return contexteTexte({
     ...((plus.data ?? {}) as Record<string, unknown>),
     ...((paie.data ?? {}) as Record<string, unknown>),

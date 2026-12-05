@@ -292,6 +292,8 @@ export interface DecisionCompte {
   decision_proposee: string | null;
   raison: string | null;
   execute_at: string | null;
+  /** 05/12 : le compte est actif de nouveau (réactivé après la décision) : plus coupé. */
+  reactive?: boolean;
 }
 
 /**
@@ -306,7 +308,7 @@ export function comptesCoupes(lignes: DecisionCompte[] | null | undefined): { co
   };
   return (lignes ?? []).flatMap((l) => {
     const d = l.decision_max ?? l.decision_proposee ?? "";
-    if (!(d in libelle)) return [];
+    if (!(d in libelle) || l.reactive) return [];
     return [{ compte: l.handle ?? "?", le: (l.execute_at ?? "").slice(0, 10), decision: libelle[d], raison: (l.raison ?? "").slice(0, 300) }];
   });
 }

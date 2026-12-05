@@ -153,4 +153,6 @@ Deno.test("comptesCoupes : le shadowban du samedi arrive au bot avec sa raison, 
   assertEquals(c[1].decision, "compte arrêté, sans paie pour ce compte cette semaine");
   assertStringIncludes(contexteTexte({ comptes_coupes: c }), "Shadowban");
   assertEquals(comptesCoupes(null), []);
+  // Un compte réactivé depuis n'est plus coupé.
+  assertEquals(comptesCoupes([{ handle: "compte.test4", decision_max: null, decision_proposee: "kill_pay", raison: "Shadowban", execute_at: "2026-12-05T17:00:32Z", reactive: true }]), []);
 });

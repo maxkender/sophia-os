@@ -35,7 +35,7 @@ function entree(x: Partial<EntreeVendredi> = {}): EntreeVendredi {
 const posts = (jours: string[], vues: number[]) => jours.map((jour, i) => ({ jour, vues: vues[i]! }));
 
 Deno.test("shadowban : 4 derniers posts tous sous 100 vues → Kill & pay (il a posté)", () => {
-  const e = entree({ derniers: posts(["2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21"], [40, 99, 12, 60]), semaines_postees: 0, semaines_payees: 0 });
+  const e = entree({ derniers: posts(["2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21"], [40, 99, 12, 60]), semaines_postees: 0, semaines_payees: 0, med28: 50, max28: 120 });
   const r = classerCompte(e, null, { lundi: LUNDI });
   assertEquals([r.categorie, r.decision], ["shadowban", "kill_pay"]);
 });
@@ -50,28 +50,50 @@ Deno.test("shadowban : seuil 100 strict (un post à 100 vues : pas de shadowban)
 
 Deno.test("shadowban : fidèle avec une chute récente → Recréer ; déjà recréé → Kill", () => {
   const derniers = posts(
-    ["2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24"],
-    [20, 30, 15, 50, 900, 1200, 700, 2000],
+    ["2026-12-04", "2026-12-03", "2026-12-03", "2026-12-02", "2026-12-02", "2026-12-01", "2026-11-27", "2026-11-26"],
+    [20, 30, 15, 50, 40, 25, 400, 350],
   );
   assert(chuteRecente({ derniers }, 100, LUNDI));
-  const fidele = entree({ derniers, semaines_postees: 3 });
+  const fidele = entree({ derniers, semaines_postees: 3, med28: 200, max28: 600 });
   assertEquals(classerCompte(fidele, null, { lundi: LUNDI }).decision, "recreate");
   const recree = classerCompte({ ...fidele, recreations: 1 }, null, { lundi: LUNDI });
   assertEquals([recree.categorie, recree.decision], ["shadowban", "kill_pay"]);
   assert(recree.drapeaux.includes("deja_recree"));
   // Pas fidèle (1 semaine) : Kill, même récent.
-  assertEquals(classerCompte(entree({ derniers, semaines_postees: 1, semaines_payees: 1 }), null, { lundi: LUNDI }).decision, "kill_pay");
+  assertEquals(classerCompte({ ...fidele, semaines_postees: 1, semaines_payees: 1 }, null, { lundi: LUNDI }).decision, "kill_pay");
   // Payé 2 semaines compte comme fidèle.
-  assertEquals(classerCompte(entree({ derniers, semaines_postees: 0, semaines_payees: 2 }), null, { lundi: LUNDI }).decision, "recreate");
+  assertEquals(classerCompte({ ...fidele, semaines_postees: 0, semaines_payees: 2 }, null, { lundi: LUNDI }).decision, "recreate");
   // Chute ancienne (plus de 7 jours) : Kill.
   const ancienne = posts(
-    ["2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-14", "2026-11-13"],
-    [20, 30, 15, 50, 900, 1200],
+    ["2026-11-20", "2026-11-19", "2026-11-19", "2026-11-18", "2026-11-18", "2026-11-17", "2026-11-14", "2026-11-13"],
+    [20, 30, 15, 50, 40, 25, 400, 350],
   );
-  assertEquals(classerCompte(entree({ derniers: ancienne, semaines_postees: 5 }), null, { lundi: LUNDI }).decision, "kill_pay");
+  assertEquals(classerCompte(entree({ derniers: ancienne, semaines_postees: 5, med28: 60 }), null, { lundi: LUNDI }).decision, "kill_pay");
   // Toujours bas (jamais de vues normales) : Kill.
   const toujours = posts(["2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-27"], [20, 30, 15, 50, 40]);
-  assertEquals(classerCompte(entree({ derniers: toujours, semaines_postees: 5 }), null, { lundi: LUNDI }).decision, "kill_pay");
+  assertEquals(classerCompte(entree({ derniers: toujours, semaines_postees: 5, med28: 30 }), null, { lundi: LUNDI }).decision, "kill_pay");
+});
+
+Deno.test("shadowban ponctuel (05/12, Max) : moyenne haute, viral récent ou série courte → on garde", () => {
+  const jours = ["2026-12-02", "2026-12-02", "2026-12-01", "2026-12-01", "2026-11-30", "2026-11-30", "2026-11-29", "2026-11-29"];
+  // Le cas qui a lancé la règle : 7 posts bas, mais médiane 28 j de 824 et des virales jusqu'à 83 600.
+  const haute = classerCompte(entree({ derniers: posts(jours, [43, 24, 34, 60, 70, 53, 85, 3013]), med28: 824, max28: 83600 }), null, { lundi: LUNDI });
+  assertEquals([haute.categorie, haute.decision], ["shadowban", "keep"]);
+  assert(haute.drapeaux.includes("shadowban_ponctuel"));
+  assert(haute.raison.includes("médiane 28 j haute"));
+  // Médiane basse mais un viral parmi les derniers relevés.
+  const viral = classerCompte(entree({ derniers: posts(jours, [43, 24, 34, 60, 70, 53, 85, 3013]), med28: 120 }), null, { lundi: LUNDI });
+  assertEquals(viral.decision, "keep");
+  assert(viral.raison.includes("post viral récent (3013 vues"));
+  // Série courte (4 posts bas, puis des vues normales).
+  const courte = classerCompte(entree({ derniers: posts(jours, [43, 24, 34, 60, 400, 350, 300, 500]), med28: 120 }), null, { lundi: LUNDI });
+  assertEquals(courte.decision, "keep");
+  assert(courte.raison.includes("seulement 4 posts bas"));
+  // Vrai shadowban : 8 posts bas, médiane basse, pas de viral → Kill.
+  const vrai = classerCompte(entree({ derniers: posts(jours, [13, 31, 32, 15, 31, 50, 46, 60]), med28: 40, max28: 300, semaines_postees: 0, semaines_payees: 0 }), null, { lundi: LUNDI });
+  assertEquals(vrai.decision, "kill_pay");
+  // Seuils réglables.
+  assertEquals(lireSeuils({ moyenne_haute: 1000 }).moyenne_haute, 1000);
 });
 
 const zero = { echus_semaine: 4, faits_semaine: 0 };
@@ -100,7 +122,7 @@ Deno.test("zéro post : posté sur TikTok sans lien collé → jamais don't pay"
   // Règle « absent » (jours sans lien) : pas de Kill, il a posté.
   assertEquals(classerCompte(entree({ ...zero, regle_ckd: { regle: "absent", action: "ne_pas_renouveler" } }), p, { lundi: LUNDI }).decision, "keep");
   // Shadowban + posté sur TikTok : kill & pay.
-  const sb = entree({ ...zero, derniers: posts(["2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21"], [1, 2, 3, 4]), semaines_postees: 0 });
+  const sb = entree({ ...zero, derniers: posts(["2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21"], [1, 2, 3, 4]), semaines_postees: 0, med28: 5 });
   assertEquals(classerCompte(sb, p, { lundi: LUNDI }).decision, "kill_pay");
 });
 
@@ -123,7 +145,7 @@ Deno.test("zéro post prouvé → kill & don't pay ; provisoire le vendredi ; ja
   // Compte parti en cours de semaine : pas un zéro post.
   assertEquals(classerCompte(entree({ ...zero, j0: "2026-12-02" }), samedi, { lundi: LUNDI }).categorie, "ok");
   // Shadowban sans post de la semaine, preuve : don't pay.
-  const sb = entree({ ...zero, derniers: posts(["2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21"], [1, 2, 3, 4]), semaines_postees: 0 });
+  const sb = entree({ ...zero, derniers: posts(["2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21"], [1, 2, 3, 4]), semaines_postees: 0, med28: 5 });
   assertEquals(classerCompte(sb, samedi, { lundi: LUNDI }).decision, "kill_np");
   assertEquals(classerCompte(sb, null, { lundi: LUNDI }).decision, "kill_pay");
 });

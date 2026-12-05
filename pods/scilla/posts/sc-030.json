@@ -7,10 +7,28 @@
   "accroche": "(la fatigue, 4 slides ; légende #burnout)"
  },
  "titre": {
-  "en": "What to look at based on how tired you are"
+  "en": "What to look at based on how tired you are",
+  "de": "Welches Bild du anschauen solltest, je nachdem wie müde du bist",
+  "fr": "Quoi regarder selon ton niveau de fatigue",
+  "it": "Cosa guardare in base alla tua stanchezza",
+  "pt-BR": "O que olhar de acordo com o seu nível de cansaço",
+  "nl": "Waar je naar kijkt, afhankelijk van hoe moe je bent",
+  "pl": "Na co patrzeć, zależnie od tego, jak bardzo padasz",
+  "sr": "Šta da gledaš u zavisnosti od nivoa umora",
+  "hu": "Mit nézz aszerint, mennyire vagy fáradt",
+  "cs": "Na co se dívat podle tvojí únavy"
  },
  "legendes": {
-  "en": "how tired are you today, really? 😮‍💨\n#art #paintings #arthistory #tired #slowliving"
+  "en": "how tired are you today, really? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "de": "wie müde bist du heute, ganz ehrlich? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "fr": "t'es fatigué·e à quel point aujourd'hui, honnêtement ? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "it": "quanto sei stanco oggi, sul serio? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "pt-BR": "quão cansado você tá hoje, de verdade? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "nl": "hoe moe ben je vandaag, eerlijk? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "pl": "jak bardzo dziś padasz, tak szczerze? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "sr": "na koliko ti je baterija danas, iskreno? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "hu": "mennyire vagy fáradt ma, őszintén? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "cs": "kolik ti dneska zbývá energie, upřímně? 😮‍💨\n#art #paintings #arthistory #tired #slowliving"
  },
  "musique": {
   "titre": "Conception (Black Thought)",
@@ -60,6 +78,33 @@
    },
    "en": {
     "titre": "What to look at based on {how tired you are}"
+   },
+   "de": {
+    "titre": "Welches Bild du anschauen solltest, je nachdem {wie müde du bist}"
+   },
+   "fr": {
+    "titre": "Quoi regarder selon {ton niveau de fatigue}"
+   },
+   "it": {
+    "titre": "Cosa guardare in base alla {tua stanchezza}"
+   },
+   "pt-BR": {
+    "titre": "O que olhar de acordo com o {seu nível de cansaço}"
+   },
+   "nl": {
+    "titre": "Waar je naar kijkt, afhankelijk van {hoe moe je bent}"
+   },
+   "pl": {
+    "titre": "Na co patrzeć, zależnie od tego, {jak bardzo padasz}"
+   },
+   "sr": {
+    "titre": "Šta da gledaš u zavisnosti od {nivoa umora}"
+   },
+   "hu": {
+    "titre": "Mit nézz aszerint, {mennyire vagy fáradt}"
+   },
+   "cs": {
+    "titre": "Na co se dívat podle {tvojí únavy}"
    }
   },
   {
@@ -68,6 +113,42 @@
    "en": {
     "titre": "A little tired",
     "texte": "Look at still water. Daubigny painted a quiet river with storks along the bank, and nothing in a hurry."
+   },
+   "de": {
+    "titre": "Ein bisschen müde",
+    "texte": "Schau dir stilles Wasser an. Daubigny hat einen ruhigen Fluss gemalt, Störche am Ufer, und nichts hat es eilig."
+   },
+   "fr": {
+    "titre": "Un peu fatigué·e",
+    "texte": "Regarde de l'eau calme. Daubigny a peint une rivière tranquille, des cigognes sur la rive, et rien de pressé."
+   },
+   "it": {
+    "titre": "Un po' stanco",
+    "texte": "Guarda l'acqua ferma. Daubigny ha dipinto un fiume tranquillo con le cicogne sulla riva, e niente che abbia fretta."
+   },
+   "pt-BR": {
+    "titre": "Um pouco cansado",
+    "texte": "Olhe pra água parada. Daubigny pintou um rio tranquilo com cegonhas na margem, e nada com pressa."
+   },
+   "nl": {
+    "titre": "Een beetje moe",
+    "texte": "Kijk naar stil water. Daubigny schilderde een rustige rivier met ooievaars langs de oever. Niets heeft hier haast."
+   },
+   "pl": {
+    "titre": "Trochę zmęczenia",
+    "texte": "Patrz na spokojną wodę. Daubigny namalował cichą rzekę z bocianami na brzegu. Nic się tu nie spieszy."
+   },
+   "sr": {
+    "titre": "Malo umora",
+    "texte": "Gledaj mirnu vodu. Daubigny je naslikao tihu reku sa rodama na obali. Ovde ništa ne žuri."
+   },
+   "hu": {
+    "titre": "Kicsit fáradt",
+    "texte": "Nézz csendes vizet. Daubigny egy nyugodt folyót festett, a partján gólyákkal. Itt semmi sem siet."
+   },
+   "cs": {
+    "titre": "Trochu únavy",
+    "texte": "Dívej se na klidnou vodu. Daubigny namaloval tichou řeku s čápy na břehu. Nic tu nikam nespěchá."
    }
   },
   {
@@ -76,6 +157,42 @@
    "en": {
     "titre": "Really tired",
     "texte": "Look at a lot of sky. Molijn put a small cottage under huge clouds and let the sky do the rest. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Richtig müde",
+    "texte": "Schau dir viel Himmel an. Molijn hat ein kleines Häuschen unter riesige Wolken gesetzt und den Himmel den Rest machen lassen. Auf Artura habe ich wieder hinschauen gelernt, ein Gemälde nach dem anderen."
+   },
+   "fr": {
+    "titre": "Vraiment fatigué·e",
+    "texte": "Regarde beaucoup de ciel. Molijn a posé une petite chaumière sous d'immenses nuages et a laissé le ciel faire le reste. J'ai réappris à regarder, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Davvero stanco",
+    "texte": "Guarda tanto cielo. Molijn ha messo una casetta sotto nuvole enormi e ha lasciato fare il resto al cielo. Ho reimparato a guardare un quadro alla volta, su Artura."
+   },
+   "pt-BR": {
+    "titre": "Muito cansado",
+    "texte": "Olhe pra muito céu. Molijn colocou uma casinha debaixo de nuvens enormes e deixou o céu fazer o resto. Reaprendi a olhar um quadro de cada vez, no Artura."
+   },
+   "nl": {
+    "titre": "Echt moe",
+    "texte": "Kijk naar veel lucht. Molijn zette een klein huisje onder enorme wolken en liet de lucht de rest doen. In de app Artura leerde ik weer kijken, één schilderij tegelijk."
+   },
+   "pl": {
+    "titre": "Mocne zmęczenie",
+    "texte": "Patrz na dużo nieba. Molijn postawił małą chatkę pod ogromnymi chmurami i resztę zostawił niebu. W aplikacji Artura znów uczę się patrzeć, jeden obraz naraz."
+   },
+   "sr": {
+    "titre": "Jak umor",
+    "texte": "Gledaj mnogo neba. Molijn je stavio malu kućicu pod ogromne oblake i pustio nebo da uradi ostalo. U aplikaciji Artura ponovo učim da gledam, sliku po sliku."
+   },
+   "hu": {
+    "titre": "Nagyon fáradt",
+    "texte": "Nézz sok eget. Molijn egy kis házikót tett hatalmas felhők alá, a többit pedig az égre bízta. Az Artura alkalmazásban újra megtanultam nézni, festményről festményre."
+   },
+   "cs": {
+    "titre": "Hodně únavy",
+    "texte": "Dívej se na hodně nebe. Molijn dal malou chaloupku pod obrovské mraky a zbytek nechal na obloze. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
    }
   },
   {
@@ -84,6 +201,42 @@
    "en": {
     "titre": "Running on empty",
     "texte": "Look at something simple. Three children, a dog, a cow standing in the field. Cuyp painted an afternoon where nothing happens."
+   },
+   "de": {
+    "titre": "Komplett leer",
+    "texte": "Schau dir etwas Einfaches an. Drei Kinder, ein Hund, eine Kuh auf der Wiese. Cuyp hat einen Nachmittag gemalt, an dem nichts passiert."
+   },
+   "fr": {
+    "titre": "Plus de batterie",
+    "texte": "Regarde quelque chose de simple. Trois enfants, un chien, une vache dans le pré. Cuyp a peint un après-midi où il ne se passe rien."
+   },
+   "it": {
+    "titre": "Batteria a zero",
+    "texte": "Guarda qualcosa di semplice. Tre bambini, un cane, una mucca nel campo. Cuyp ha dipinto un pomeriggio in cui non succede niente."
+   },
+   "pt-BR": {
+    "titre": "Sem bateria",
+    "texte": "Olhe pra algo simples. Três crianças, um cachorro, uma vaca parada no campo. Cuyp pintou uma tarde em que nada acontece."
+   },
+   "nl": {
+    "titre": "Helemaal op",
+    "texte": "Kijk naar iets simpels. Drie kinderen, een hond, een koe in de wei. Cuyp schilderde een middag waarop niets gebeurt."
+   },
+   "pl": {
+    "titre": "Zero baterii",
+    "texte": "Patrz na coś prostego. Troje dzieci, pies, krowa na polu. Cuyp namalował popołudnie, w którym nic się nie dzieje."
+   },
+   "sr": {
+    "titre": "Prazna baterija",
+    "texte": "Gledaj nešto jednostavno. Troje dece, pas, krava na polju. Cuyp je naslikao popodne u kom se ništa ne dešava."
+   },
+   "hu": {
+    "titre": "Teljesen lemerülve",
+    "texte": "Nézz valami egyszerűt. Három gyerek, egy kutya, egy tehén a mezőn. Cuyp egy olyan délutánt festett, amikor semmi sem történik."
+   },
+   "cs": {
+    "titre": "Úplně na dně",
+    "texte": "Dívej se na něco jednoduchého. Tři děti, pes, kráva na poli. Cuyp namaloval odpoledne, kdy se nic neděje."
    }
   }
  ]

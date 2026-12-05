@@ -1,10 +1,28 @@
 {
  "id": "sc-031",
  "titre": {
-  "en": "5 paintings that will help you love the night"
+  "en": "5 paintings that will help you love the night",
+  "de": "5 Gemälde, durch die du die Nacht lieben wirst",
+  "fr": "5 tableaux qui vont te faire aimer la nuit",
+  "it": "5 quadri che ti faranno amare la notte",
+  "pt-BR": "5 quadros que vão te fazer amar a noite",
+  "nl": "5 schilderijen waardoor je van de nacht gaat houden",
+  "pl": "5 obrazów, dzięki którym pokochasz noc",
+  "sr": "5 slika zbog kojih ćeš zavoleti noć",
+  "hu": "5 festmény, amitől beleszeretsz az éjszakába",
+  "cs": "5 obrazů, díky kterým si zamiluješ noc"
  },
  "legendes": {
-  "en": "night people, this one's for you 🌙\n#art #paintings #night #moonlight #arthistory"
+  "en": "night people, this one's for you 🌙\n#art #paintings #night #moonlight #arthistory",
+  "de": "für alle nachtmenschen 🌙\n#art #paintings #night #moonlight #arthistory",
+  "fr": "les oiseaux de nuit, celui-là est pour vous 🌙\n#art #paintings #night #moonlight #arthistory",
+  "it": "nottambuli, questo è per voi 🌙\n#art #paintings #night #moonlight #arthistory",
+  "pt-BR": "pessoal da noite, esse é pra vocês 🌙\n#art #paintings #night #moonlight #arthistory",
+  "nl": "nachtmensen, deze is voor jullie 🌙\n#art #paintings #night #moonlight #arthistory",
+  "pl": "nocne marki, to dla was 🌙\n#art #paintings #night #moonlight #arthistory",
+  "sr": "noćne ptice, ovo je za vas 🌙\n#art #paintings #night #moonlight #arthistory",
+  "hu": "éjszakai emberek, ez nektek szól 🌙\n#art #paintings #night #moonlight #arthistory",
+  "cs": "noční sovy, tohle je pro vás 🌙\n#art #paintings #night #moonlight #arthistory"
  },
  "musique": {
   "titre": "Deep in a Wave",
@@ -70,6 +88,33 @@
    },
    "en": {
     "titre": "5 paintings that will help you {love the night}"
+   },
+   "de": {
+    "titre": "5 Gemälde, durch die du {die Nacht lieben wirst}"
+   },
+   "fr": {
+    "titre": "5 tableaux qui vont te faire {aimer la nuit}"
+   },
+   "it": {
+    "titre": "5 quadri che ti faranno {amare la notte}"
+   },
+   "pt-BR": {
+    "titre": "5 quadros que vão te fazer {amar a noite}"
+   },
+   "nl": {
+    "titre": "5 schilderijen waardoor je {van de nacht gaat houden}"
+   },
+   "pl": {
+    "titre": "5 obrazów, dzięki którym {pokochasz noc}"
+   },
+   "sr": {
+    "titre": "5 slika zbog kojih ćeš {zavoleti noć}"
+   },
+   "hu": {
+    "titre": "5 festmény, amitől {beleszeretsz az éjszakába}"
+   },
+   "cs": {
+    "titre": "5 obrazů, díky kterým si {zamiluješ noc}"
    }
   },
   {
@@ -78,6 +123,42 @@
    "en": {
     "titre": "Copenhagen Harbor",
     "texte": "The day's work is still lying on the dock, but the moon has taken over the harbor. Dahl painted the city going quiet."
+   },
+   "de": {
+    "titre": "Hafen von Kopenhagen",
+    "texte": "Die Arbeit des Tages liegt noch auf dem Kai, doch der Mond hat den Hafen übernommen. Dahl hat gemalt, wie die Stadt zur Ruhe kommt."
+   },
+   "fr": {
+    "titre": "Le port de Copenhague",
+    "texte": "Le travail de la journée traîne encore sur le quai, mais la lune a pris le port. Dahl a peint la ville qui s'endort."
+   },
+   "it": {
+    "titre": "Il porto di Copenaghen",
+    "texte": "Il lavoro della giornata è ancora sul molo, ma la luna si è presa il porto. Dahl ha dipinto la città che si addormenta."
+   },
+   "pt-BR": {
+    "titre": "O porto de Copenhague",
+    "texte": "O trabalho do dia ainda está no cais, mas a lua já tomou conta do porto. Dahl pintou a cidade ficando em silêncio."
+   },
+   "nl": {
+    "titre": "De haven van Kopenhagen",
+    "texte": "Het werk van de dag ligt nog op de kade, maar de maan heeft de haven overgenomen. Dahl schilderde de stad die stil wordt."
+   },
+   "pl": {
+    "titre": "Port w Kopenhadze",
+    "texte": "Praca z całego dnia wciąż leży na nabrzeżu, ale port przejął już księżyc. Dahl namalował miasto, które cichnie."
+   },
+   "sr": {
+    "titre": "Luka u Kopenhagenu",
+    "texte": "Dnevni posao još leži na doku, ali luku je preuzeo mesec. Dahl je naslikao grad koji se smiruje."
+   },
+   "hu": {
+    "titre": "A koppenhágai kikötő",
+    "texte": "A napi munka még a rakparton hever, de a kikötőt már a hold vette át. Dahl a lecsendesedő várost festette meg."
+   },
+   "cs": {
+    "titre": "Kodaňský přístav",
+    "texte": "Denní práce ještě leží na nábřeží, ale přístav už převzal měsíc. Dahl namaloval město, které utichá."
    }
   },
   {
@@ -86,6 +167,42 @@
    "en": {
     "titre": "The North Cape",
     "texte": "One small boat on black water, a cliff, and a moon breaking through the clouds. Balke painted the top of Norway at night."
+   },
+   "de": {
+    "titre": "Das Nordkap",
+    "texte": "Ein kleines Boot auf schwarzem Wasser, eine Klippe und ein Mond, der durch die Wolken bricht. Balke hat die Spitze Norwegens bei Nacht gemalt."
+   },
+   "fr": {
+    "titre": "Le cap Nord",
+    "texte": "Un petit bateau sur l'eau noire, une falaise et une lune qui perce les nuages. Balke a peint le bout de la Norvège en pleine nuit."
+   },
+   "it": {
+    "titre": "Capo Nord",
+    "texte": "Una barchetta sull'acqua nera, una scogliera e una luna che squarcia le nuvole. Balke ha dipinto la punta della Norvegia di notte."
+   },
+   "pt-BR": {
+    "titre": "O Cabo Norte",
+    "texte": "Um barquinho na água escura, um penhasco e uma lua rompendo as nuvens. Balke pintou o topo da Noruega à noite."
+   },
+   "nl": {
+    "titre": "De Noordkaap",
+    "texte": "Eén klein bootje op zwart water, een klif en een maan die door de wolken breekt. Balke schilderde de top van Noorwegen bij nacht."
+   },
+   "pl": {
+    "titre": "Przylądek Północny",
+    "texte": "Jedna mała łódka na czarnej wodzie, klif i księżyc przebijający się przez chmury. Balke namalował nocą sam szczyt Norwegii."
+   },
+   "sr": {
+    "titre": "Severni rt",
+    "texte": "Jedan mali čamac na crnoj vodi, litica i mesec koji se probija kroz oblake. Balke je naslikao sam vrh Norveške noću."
+   },
+   "hu": {
+    "titre": "Az Északi-fok",
+    "texte": "Egy kis csónak a fekete vízen, egy szikla, és a felhők közül előbukkanó hold. Balke Norvégia csúcsát festette meg éjjel."
+   },
+   "cs": {
+    "titre": "Severní mys",
+    "texte": "Jedna malá loďka na černé vodě, útes a měsíc, který se prodírá mraky. Balke namaloval v noci samý vrchol Norska."
    }
   },
   {
@@ -94,6 +211,42 @@
    "en": {
     "titre": "Ship by Moonlight",
     "texte": "A path of moonlight on the waves, and a few tiny figures on the beach watching it. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Schiff im Mondschein",
+    "texte": "Ein Pfad aus Mondlicht auf den Wellen, und ein paar winzige Gestalten am Strand, die zuschauen. Ich schaue mir auf Artura jeden Tag ein Gemälde an und entdecke jetzt überall Details."
+   },
+   "fr": {
+    "titre": "Navire au clair de lune",
+    "texte": "Un chemin de lune sur les vagues, et quelques minuscules silhouettes sur la plage qui le regardent. Je regarde un tableau par jour sur Artura, et maintenant je remarque des détails partout."
+   },
+   "it": {
+    "titre": "Nave al chiaro di luna",
+    "texte": "Una scia di luna sulle onde, e qualche minuscola figura sulla spiaggia che la guarda. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "pt-BR": {
+    "titre": "Navio ao luar",
+    "texte": "Um caminho de luar sobre as ondas, e algumas figuras minúsculas na praia olhando. Eu vejo um quadro por dia no Artura, e agora reparo em detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Schip bij maanlicht",
+    "texte": "Een pad van maanlicht op de golven, en een paar piepkleine figuurtjes op het strand die ernaar kijken. In de app Artura kijk ik elke dag naar één schilderij, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Statek w świetle księżyca",
+    "texte": "Księżycowa ścieżka na falach i kilka maleńkich postaci na plaży, które na nią patrzą. W aplikacji Artura oglądam jeden obraz dziennie i teraz wszędzie wyłapuję detale."
+   },
+   "sr": {
+    "titre": "Brod na mesečini",
+    "texte": "Staza mesečine na talasima i nekoliko sićušnih figura na plaži koje je posmatraju. U aplikaciji Artura gledam jednu sliku dnevno i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Hajó holdfényben",
+    "texte": "Holdfényösvény a hullámokon, és néhány apró alak a parton, akik nézik. Az Artura alkalmazásban minden nap megnézek egy festményt, és most már mindenhol észreveszem a részleteket."
+   },
+   "cs": {
+    "titre": "Loď v měsíčním světle",
+    "texte": "Měsíční cesta na vlnách a pár drobných postaviček na pláži, které ji pozorují. V aplikaci Artura se každý den dívám na jeden obraz a teď si všude všímám detailů."
    }
   },
   {
@@ -102,6 +255,42 @@
    "en": {
     "titre": "Schloss Milkel",
     "texte": "The moon behind the trees, and one warm window still lit. Carus painted the moment everyone else has gone to bed."
+   },
+   "de": {
+    "titre": "Schloss Milkel",
+    "texte": "Der Mond hinter den Bäumen, und ein warmes Fenster brennt noch. Carus hat den Moment gemalt, in dem alle anderen schon schlafen gegangen sind."
+   },
+   "fr": {
+    "titre": "Schloss Milkel",
+    "texte": "La lune derrière les arbres, et une fenêtre encore allumée. Carus a peint le moment où tout le monde est déjà couché."
+   },
+   "it": {
+    "titre": "Schloss Milkel",
+    "texte": "La luna dietro gli alberi, e una finestra calda ancora accesa. Carus ha dipinto il momento in cui tutti gli altri sono già a letto."
+   },
+   "pt-BR": {
+    "titre": "Schloss Milkel",
+    "texte": "A lua atrás das árvores, e uma janela quentinha ainda acesa. Carus pintou o momento em que todo mundo já foi dormir."
+   },
+   "nl": {
+    "titre": "Schloss Milkel",
+    "texte": "De maan achter de bomen, en één warm raam waar nog licht brandt. Carus schilderde het moment waarop iedereen al naar bed is."
+   },
+   "pl": {
+    "titre": "Schloss Milkel",
+    "texte": "Księżyc za drzewami i jedno ciepłe okno, w którym wciąż pali się światło. Carus namalował chwilę, kiedy wszyscy inni już poszli spać."
+   },
+   "sr": {
+    "titre": "Schloss Milkel",
+    "texte": "Mesec iza drveća i jedan topao prozor u kom još gori svetlo. Carus je naslikao trenutak kad su svi ostali već otišli na spavanje."
+   },
+   "hu": {
+    "titre": "Schloss Milkel",
+    "texte": "A hold a fák mögött, és egyetlen meleg ablak, amelyben még ég a fény. Carus azt a pillanatot festette meg, amikor már mindenki más lefeküdt."
+   },
+   "cs": {
+    "titre": "Schloss Milkel",
+    "texte": "Měsíc za stromy a jedno teplé okno, ve kterém se ještě svítí. Carus namaloval chvíli, kdy už všichni ostatní šli spát."
    }
   },
   {
@@ -110,6 +299,42 @@
    "en": {
     "titre": "Virgil's Tomb",
     "texte": "Wright painted the tomb of the poet Virgil, near Naples, under a moon wrapped in clouds. A small light glows inside."
+   },
+   "de": {
+    "titre": "Vergils Grab",
+    "texte": "Wright hat das Grab des Dichters Vergil bei Neapel gemalt, unter einem Mond voller Wolken. Drinnen glüht ein kleines Licht."
+   },
+   "fr": {
+    "titre": "Le tombeau de Virgile",
+    "texte": "Wright a peint le tombeau du poète Virgile, près de Naples, sous une lune enveloppée de nuages. Une petite lumière brille à l'intérieur."
+   },
+   "it": {
+    "titre": "La tomba di Virgilio",
+    "texte": "Wright ha dipinto la tomba del poeta Virgilio, vicino a Napoli, sotto una luna avvolta dalle nuvole. Dentro brilla una piccola luce."
+   },
+   "pt-BR": {
+    "titre": "O túmulo de Virgílio",
+    "texte": "Wright pintou o túmulo do poeta Virgílio, perto de Nápoles, sob uma lua envolta em nuvens. Uma pequena luz brilha lá dentro."
+   },
+   "nl": {
+    "titre": "Het graf van Vergilius",
+    "texte": "Wright schilderde het graf van de dichter Vergilius, bij Napels, onder een maan vol wolken. Binnen gloeit een klein lichtje."
+   },
+   "pl": {
+    "titre": "Grób Wergiliusza",
+    "texte": "Wright namalował grób poety Wergiliusza pod Neapolem, pod księżycem otulonym chmurami. W środku tli się małe światło."
+   },
+   "sr": {
+    "titre": "Vergilijev grob",
+    "texte": "Wright je naslikao grob pesnika Vergilija kod Napulja, pod mesecom obavijenim oblacima. Unutra svetluca malo svetlo."
+   },
+   "hu": {
+    "titre": "Vergilius sírja",
+    "texte": "Wright Vergilius költő sírját festette meg Nápoly közelében, felhőkbe burkolózó hold alatt. Bent egy kis fény pislákol."
+   },
+   "cs": {
+    "titre": "Vergiliův hrob",
+    "texte": "Wright namaloval hrob básníka Vergilia nedaleko Neapole, pod měsícem zahaleným v mracích. Uvnitř svítí malé světýlko."
    }
   }
  ],

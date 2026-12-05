@@ -28,6 +28,79 @@ const resumePlan = {
   labels_file_juger: { RH: { utilise: 7, capacite: 7 } },
 };
 
+// Le tableau de bord (0977) : deux labels mixtes, un label sans podz, deux podz.
+const LABEL_WA = "1abe1000-0000-4000-8000-000000000002";
+const LABEL_PF = "1abe1000-0000-4000-8000-000000000003";
+const LABEL_RH = "1abe1000-0000-4000-8000-000000000004";
+const vide = { en_attente: 0, testables: 0, imports_frais: 0, imports_plus_vieux: 0, full_tests: 0, autres_podz: 0, imports_trop_vieux: 0, podz_non_testables: 0, en_mesure: 0, en_mesure_10k: 0, source_1m: 0, source_100k: 0, source_10k: 0, source_moins_10k: 0, source_inconnue: 0 };
+const tableauTest = {
+  genere_le: "2026-12-05T16:20:00Z",
+  jour: "2026-12-05",
+  seuil_10k: 10000,
+  passages_test: 2,
+  import_frais_jours: 10,
+  age_max_import_jours: 30,
+  stock_max_jours: 21,
+  langues_sans_test: ["en"],
+  v2: { archives: 505, familles_recalculees: 483, contenus_recalcules: 822 },
+  plan: {
+    run_id: RUN,
+    jour_vise: "2026-12-06",
+    fini_le: "2026-12-05T15:53:59Z",
+    tests_places: 155,
+    creneaux: 1272,
+    par_file: { juger: 172, rappel: 28, valeur: 1072 },
+    par_categorie: { juger: 172, rappel: 28, recolte: 593, gagnant_servi: 288, non_gagnant_neuve: 190, non_gagnant_servie: 1 },
+  },
+  labels: [
+    {
+      label_id: LABEL, label: "smart_girl", slug: "smart-girl", cent_podz: false, creneaux: 141, tests_plan: 0,
+      file_juger: { utilise: 0, capacite: 39 }, age_max_import_jours: 30,
+      a_juger: { ...vide, en_attente: 81, imports_trop_vieux: 81, en_mesure: 85 },
+      recolte_a_prendre: 15225, recolte_a_prendre_10k: 4992,
+      semaines: [
+        { semaine: "2026-11-23", passages: 600, dix_k: 18, tests: 170, tests_10k: 2, recolte: 430, recolte_10k: 16 },
+        { semaine: "2026-11-30", passages: 606, dix_k: 21, tests: 175, tests_10k: 1, recolte: 424, recolte_10k: 20 },
+      ],
+    },
+    {
+      label_id: LABEL_WA, label: "weird_alpha", slug: "weird-alpha", cent_podz: false, creneaux: 40, tests_plan: 0,
+      file_juger: { utilise: 0, capacite: 8 }, age_max_import_jours: 30,
+      a_juger: { ...vide }, recolte_a_prendre: 90, recolte_a_prendre_10k: 10, semaines: [],
+    },
+    {
+      label_id: LABEL_PF, label: "psychologiefaits", slug: "psychologiefaits", cent_podz: false, creneaux: 60, tests_plan: 12,
+      file_juger: { utilise: 12, capacite: 12 }, age_max_import_jours: 60,
+      a_juger: { ...vide, en_attente: 300, testables: 250, imports_frais: 40, imports_plus_vieux: 210, imports_trop_vieux: 50, en_mesure: 20, en_mesure_10k: 3, source_1m: 10, source_100k: 60, source_10k: 100, source_moins_10k: 70, source_inconnue: 10 },
+      recolte_a_prendre: 40, recolte_a_prendre_10k: 12, semaines: [],
+    },
+  ],
+  langues: [
+    { label_id: LABEL, label: "smart_girl", langue: "de", creneaux: 11, tests: 0, recolte_jour: 11, gagnants: 654, a_prendre: 423, a_prendre_10k: 99, jours: 38.5, sans_test: false, test: { ok: true, max: 6, jours: 38.5, tests: 0 } },
+    { label_id: LABEL, label: "smart_girl", langue: "en", creneaux: 6, tests: 0, recolte_jour: 6, gagnants: 654, a_prendre: 505, a_prendre_10k: 149, jours: 84.2, sans_test: true, test: null },
+    { label_id: LABEL_WA, label: "weird_alpha", langue: "cs", creneaux: 4, tests: 0, recolte_jour: 4, gagnants: 60, a_prendre: 48, a_prendre_10k: 5, jours: 12, sans_test: false, test: { ok: true, max: 2, jours: 12, tests: 0 } },
+    { label_id: LABEL_PF, label: "psychologiefaits", langue: "it", creneaux: 5, tests: 2, recolte_jour: 3, gagnants: 30, a_prendre: 25, a_prendre_10k: 8, jours: 5, sans_test: false, test: { ok: true, max: 3, jours: 5, tests: 2 } },
+  ],
+  podz: [
+    {
+      pod: "originaux_smart_girl", label_id: LABEL, label: "smart_girl", mixte: true, quota: 2,
+      raison: "il manque des imports : full tests au plafond", plafond: 2, budget: 39, imports_passages: 0,
+      ft_attente: 0, ft_passages: 120, ft_10k: 0, familles_en_boite: 12, places_boite: 30,
+      par_jour_mesure: 37, part_full_test: 0.4, par_jour_reference: 20,
+      jours: [
+        { jour: "2026-12-04", ft: 14, decl: 20, autres: 0, quota: null },
+        { jour: "2026-12-05", ft: 15, decl: 22, autres: 0, quota: 2 },
+      ],
+    },
+    {
+      pod: "originaux_rh", label_id: LABEL_RH, label: "RH", mixte: true, quota: 1,
+      raison: "frein qualité : aucun passage de test à 10 k sur 146 en 21 jours", plafond: 1, budget: 6, imports_passages: 3,
+      ft_attente: 0, ft_passages: 40, ft_10k: 0, familles_en_boite: 0, places_boite: 0,
+      par_jour_mesure: 8, part_full_test: 0.5, par_jour_reference: 6, jours: [],
+    },
+  ],
+};
+
 // Un run plus récent, avec son rapport de 22 h (0646), pour le test du rapport ; vide sinon.
 let runsAvecRapport: unknown[] = [];
 
@@ -44,6 +117,7 @@ vi.mock("@/features/auth/AuthContext", async (original) => ({
 vi.mock("@/features/bleo/api", async (original) => ({
   ...(await original<typeof import("@/features/bleo/api")>()),
   changerModeBleo: (mode: string) => changerModeBleo(mode),
+  lireTableauBleo: () => Promise.resolve(tableauTest),
   listerSuivi: () =>
     Promise.resolve([
       { jour: "2026-11-04", assignes: 500, publies: 450, mesures: 10, r_median: null, part_10k: 0.03, vues_par_post: 2100, plan_bleo: 470, tierlist: 30 },
@@ -273,6 +347,7 @@ import { AdminBleoFamillesPage } from "./AdminBleoFamillesPage";
 import { AdminBleoPage } from "./AdminBleoPage";
 import { AdminBleoPlanPage } from "./AdminBleoPlanPage";
 import { AdminBleoReglagesPage } from "./AdminBleoReglagesPage";
+import { AdminBleoTableauPage } from "./AdminBleoTableauPage";
 import { SectionBoitePodz } from "@/features/bleo/SectionBoitePodz";
 
 function rendre(element: React.ReactElement, chemin = "/", motif = "/") {
@@ -412,6 +487,31 @@ describe("section BLEO de l'OS", () => {
     expect(screen.getByText("appli")).toBeInTheDocument();
   });
 
+  it("tableau de bord : plan, alertes, podz, force des imports, langues", async () => {
+    rendre(<AdminBleoTableauPage />);
+    expect(await screen.findByText("Tableau de bord BLEO")).toBeInTheDocument();
+    // Les chiffres du plan de demain : 172 posts de test sur 1 272, 881 gagnants.
+    expect(await screen.findByText("881")).toBeInTheDocument();
+    expect(screen.getByText(/14 % des 1\s272 posts de demain/)).toBeInTheDocument();
+    // Les alertes : récolte courte sans rien à tester, frein qualité, boîte vide, label sans test.
+    expect(screen.getByText(/weird_alpha : moins de 21 jours de récolte en cs, et plus rien à tester/)).toBeInTheDocument();
+    expect(screen.getByText(/Podz RH : frein qualité : aucun passage de test à 10 k sur 146/)).toBeInTheDocument();
+    expect(screen.getByText(/Podz RH : boîte vide/)).toBeInTheDocument();
+    expect(screen.getByText(/smart_girl : aucun test demain\. 81 imports ont plus de 30 jours/)).toBeInTheDocument();
+    // Les podz : quota du jour, boîte.
+    const podz = screen.getByTestId("podz-originaux_smart_girl");
+    expect(within(podz).getByText("Quota : 2 full test(s) par jour")).toBeInTheDocument();
+    expect(within(podz).getByText("12 familles, 30 places")).toBeInTheDocument();
+    // La force des imports testables : 10 + 60 + 100 à 10 k ou plus.
+    expect(screen.getByText("170 à 10 k ou plus")).toBeInTheDocument();
+    expect(screen.getByText("0 / 39")).toBeInTheDocument();
+    // Les langues d'un label : l'anglais ne teste jamais.
+    const langues = screen.getByText("Langues : la récolte encore à prendre").closest("[data-slot=card]") ?? document.body;
+    fireEvent.change(within(langues as HTMLElement).getByRole("combobox"), { target: { value: LABEL } });
+    expect(within(langues as HTMLElement).getByText("Jamais")).toBeInTheDocument();
+    expect(within(langues as HTMLElement).getAllByText("423").length).toBeGreaterThan(0);
+  });
+
   it("réglages : en lecture, section par section", async () => {
     rendre(<AdminBleoReglagesPage />);
     expect(await screen.findByText("Boîte des podz")).toBeInTheDocument();
@@ -424,7 +524,7 @@ describe("section BLEO de l'OS", () => {
     const menu = lire("src/components/layout/AdminLayout.tsx");
     // 21/11 : BLEO est dans le groupe « Contenu », entre /admin/bleo et ses réglages.
     const bleo = menu.slice(menu.indexOf('to: "/admin/bleo"'), menu.indexOf("paie: []"));
-    for (const r of ["/admin/bleo", "/admin/bleo/plan", "/admin/bleo/familles", "/admin/pods", "/admin/repartition", "/admin/bleo/reglages"]) {
+    for (const r of ["/admin/bleo", "/admin/bleo/tableau", "/admin/bleo/plan", "/admin/bleo/familles", "/admin/pods", "/admin/repartition", "/admin/bleo/reglages"]) {
       expect(bleo).toContain(`to: "${r}"`);
     }
     // Déplacées, pas copiées : une seule entrée chacune dans tout le menu.

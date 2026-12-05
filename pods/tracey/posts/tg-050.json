@@ -2,10 +2,36 @@
  "id": "tg-050",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 ways to make your weekend feel longer with adhd"
+  "en": "5 ways to make your weekend feel longer with adhd",
+  "bg": "5 начина уикендът да се усеща по-дълъг с адхд",
+  "cs": "5 způsobů, jak si s adhd prodloužit víkend",
+  "de": "5 wege, wie sich das wochenende mit adhs länger anfühlt",
+  "el": "5 τρόποι να μοιάζει πιο μεγάλο το σαββατοκύριακο με ΔΕΠΥ",
+  "es-419": "5 formas de hacer que tu fin de semana dure más con tdah",
+  "fr": "5 façons de rendre ton week-end plus long avec un tdah",
+  "hu": "5 módszer, hogy hosszabbnak tűnjön a hétvége adhd-val",
+  "it": "5 modi per far durare di più il weekend con l'adhd",
+  "lv": "5 veidi, kā nedēļas nogali padarīt garāku ar adhd",
+  "pt-BR": "5 jeitos de fazer o fim de semana durar mais com tdah",
+  "ro": "5 moduri ca weekendul să pară mai lung cu adhd",
+  "sr": "5 načina da ti vikend traje duže kad imaš adhd",
+  "tr": "dehb'de hafta sonunu daha uzun hissettirmenin 5 yolu"
  },
  "legendes": {
-  "en": "#adhd #weekend #brain #selfcare #slowliving"
+  "en": "#adhd #weekend #brain #selfcare #slowliving",
+  "bg": "#адхд #уикенд #мозък #грижазасебе #бавенживот",
+  "cs": "#adhd #vikend #mozek #pecoosebe #slowliving",
+  "de": "#adhs #wochenende #gehirn #selbstfürsorge #slowliving",
+  "el": "#δεπυ #σαββατοκυριακο #εγκεφαλος #αυτοφροντιδα #αργηζωη",
+  "es-419": "#tdah #findesemana #cerebro #autocuidado #vidalenta",
+  "fr": "#tdah #weekend #cerveau #prendresoindesoi #slowliving",
+  "hu": "#adhd #hétvége #agy #öngondoskodás #lassúélet",
+  "it": "#adhd #weekend #cervello #curadisé #slowliving",
+  "lv": "#adhd #nedēļasnogale #smadzenes #rūpesparsevi #lēnadzīve",
+  "pt-BR": "#tdah #fimdesemana #cerebro #autocuidado #vidasimples",
+  "ro": "#adhd #weekend #creier #grijadesine #slowliving",
+  "sr": "#adhd #vikend #mozak #brigaosebi #sporiživot",
+  "tr": "#dehb #haftasonu #beyin #özbakım #yavaşyaşam"
  },
  "musique": {
   "titre": "original sound",
@@ -23,6 +49,58 @@
    "en": {
     "titre": "5 ways to make your weekend\nfeel longer with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 начина уикендът да се\nусеща по-дълъг с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 způsobů, jak si s adhd\nprodloužit víkend",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 wege, wie sich das wochen-\nende mit adhs länger anfühlt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 τρόποι να κρατά περισσότερο\nτο σαββατοκύριακο με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 formas de que tu fin de\nsemana dure más con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 façons de rendre ton\nweek-end plus long (tdah)",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 módszer, hogy hosszabb\nlegyen a hétvége adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 modi per far durare\ndi più il weekend (adhd)",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 veidi, kā nedēļas nogali\npadarīt garāku ar adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 jeitos de fazer o fim de\nsemana durar mais com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 moduri ca weekendul să\npară mai lung cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 načina da ti vikend\ntraje duže kad imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb'de hafta sonunu uzun\nhissettirmenin 5 yolu",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -38,6 +116,110 @@
      "new places make your brain store more memories, so the day feels longer when you look back"
     ],
     "chute": "pick a town one hour away"
+   },
+   "bg": {
+    "nom": "еднодневна екскурзия с влак",
+    "accroche": "_нови_ места, _по-дълги_ дни",
+    "colonne": [
+     "новите места карат мозъка да пази повече спомени, затова денят изглежда по-дълъг след това"
+    ],
+    "chute": "избери град на час път"
+   },
+   "cs": {
+    "nom": "jednodenní výlet vlakem",
+    "accroche": "_nová_ místa, _delší_ dny",
+    "colonne": [
+     "nová místa nutí mozek ukládat víc vzpomínek, takže den zpětně působí delší"
+    ],
+    "chute": "vyber si město hodinu cesty"
+   },
+   "de": {
+    "nom": "ein tagesausflug mit dem zug",
+    "accroche": "_neue_ orte, _längere_ tage",
+    "colonne": [
+     "neue orte lassen dein gehirn mehr erinnerungen speichern, also wirkt der tag im rückblick länger"
+    ],
+    "chute": "such dir eine stadt eine stunde entfernt"
+   },
+   "el": {
+    "nom": "εκδρομή με τρένο",
+    "accroche": "_νέα_ μέρη, _μεγαλύτερες_ μέρες",
+    "colonne": [
+     "τα νέα μέρη κάνουν τον εγκέφαλο να κρατά περισσότερες αναμνήσεις, και η μέρα μοιάζει μεγαλύτερη όταν τη θυμάσαι"
+    ],
+    "chute": "διάλεξε μια πόλη μία ώρα μακριά"
+   },
+   "es-419": {
+    "nom": "un viaje en tren",
+    "accroche": "lugares _nuevos_, días _más largos_",
+    "colonne": [
+     "los lugares nuevos hacen que tu cerebro guarde más recuerdos, y el día se siente más largo al recordarlo"
+    ],
+    "chute": "elige un pueblo a una hora"
+   },
+   "fr": {
+    "nom": "une sortie en train",
+    "accroche": "des lieux _nouveaux_, des jours _plus longs_",
+    "colonne": [
+     "les lieux nouveaux font stocker plus de souvenirs à ton cerveau, alors la journée paraît plus longue après coup"
+    ],
+    "chute": "choisis une ville à une heure"
+   },
+   "hu": {
+    "nom": "egy vonatos kirándulás",
+    "accroche": "_új_ helyek, _hosszabb_ napok",
+    "colonne": [
+     "az új helyek miatt az agyad több emléket raktároz, így visszanézve hosszabbnak tűnik a nap"
+    ],
+    "chute": "válassz egy várost egy órányira"
+   },
+   "it": {
+    "nom": "una gita in treno",
+    "accroche": "posti _nuovi_, giorni _più lunghi_",
+    "colonne": [
+     "i posti nuovi fanno salvare più ricordi al cervello, così la giornata sembra più lunga quando ci ripensi"
+    ],
+    "chute": "scegli una città a un'ora da te"
+   },
+   "lv": {
+    "nom": "dienas brauciens ar vilcienu",
+    "accroche": "_jaunas_ vietas, _garākas_ dienas",
+    "colonne": [
+     "jaunas vietas liek smadzenēm saglabāt vairāk atmiņu, tāpēc diena atskatoties šķiet garāka"
+    ],
+    "chute": "izvēlies pilsētu stundas attālumā"
+   },
+   "pt-BR": {
+    "nom": "uma viagem de trem",
+    "accroche": "lugares _novos_, dias _mais longos_",
+    "colonne": [
+     "lugares novos fazem o cérebro guardar mais memórias, então o dia parece mais longo quando você lembra"
+    ],
+    "chute": "escolha uma cidade a uma hora daqui"
+   },
+   "ro": {
+    "nom": "o excursie cu trenul",
+    "accroche": "locuri _noi_, zile _mai lungi_",
+    "colonne": [
+     "locurile noi îl fac pe creier să păstreze mai multe amintiri, așa că ziua pare mai lungă privind înapoi"
+    ],
+    "chute": "alege un oraș la o oră distanță"
+   },
+   "sr": {
+    "nom": "izlet vozom",
+    "accroche": "_nova_ mesta, _duži_ dani",
+    "colonne": [
+     "nova mesta teraju mozak da čuva više uspomena, pa dan deluje duže kad se setiš"
+    ],
+    "chute": "izaberi grad udaljen sat vremena"
+   },
+   "tr": {
+    "nom": "trenle günübirlik gezi",
+    "accroche": "_yeni_ yerler, _uzun_ günler",
+    "colonne": [
+     "yeni yerler beynine daha çok anı kaydettirir, geriye bakınca gün daha uzun gelir"
+    ],
+    "chute": "bir saat uzaklıkta bir kasaba seç"
    }
   },
   {
@@ -54,6 +236,123 @@
      "i snap the finished plate with the calyra app and look at the protein and carbs"
     ],
     "chute": "chicken, rice and one sauce you've never tried"
+   },
+   "bg": {
+    "nom": "сготви едно ново ястие",
+    "accroche": "_рецептата_ е _малко приключение_",
+    "colonne": [
+     "новото ястие дава проект на уикенда ти и научаваш какво има в балансираната чиния",
+     "снимам готовата чиния с приложението calyra и гледам протеина и въглехидратите"
+    ],
+    "chute": "пиле, ориз и сос, който не си опитвал"
+   },
+   "cs": {
+    "nom": "uvař jedno nové jídlo",
+    "accroche": "_recept_ je _malé dobrodružství_",
+    "colonne": [
+     "nové jídlo dá víkendu projekt a naučíš se, co je ve vyváženém talíři",
+     "hotový talíř vyfotím v aplikaci calyra a dívám se na bílkoviny a sacharidy"
+    ],
+    "chute": "kuře, rýže a omáčka, kterou jsi nezkusil"
+   },
+   "de": {
+    "nom": "koch ein neues gericht",
+    "accroche": "ein _rezept_ ist ein _kleines abenteuer_",
+    "colonne": [
+     "ein neues gericht gibt deinem wochenende ein projekt, und du lernst, was in einem ausgewogenen teller steckt",
+     "ich fotografiere den fertigen teller mit der calyra-app und schaue auf protein und kohlenhydrate"
+    ],
+    "chute": "hähnchen, reis und eine neue soße"
+   },
+   "el": {
+    "nom": "μαγείρεψε κάτι νέο",
+    "accroche": "μια _συνταγή_ είναι _μικρή περιπέτεια_",
+    "colonne": [
+     "ένα νέο πιάτο δίνει στο σαββατοκύριακο ένα πρότζεκτ, και μαθαίνεις τι έχει ένα ισορροπημένο πιάτο",
+     "φωτογραφίζω το έτοιμο πιάτο με την εφαρμογή calyra και βλέπω πρωτεΐνη και υδατάνθρακες"
+    ],
+    "chute": "κοτόπουλο, ρύζι και μια σάλτσα που δεν έχεις δοκιμάσει"
+   },
+   "es-419": {
+    "nom": "cocina un plato nuevo",
+    "accroche": "una _receta_ es una _pequeña aventura_",
+    "colonne": [
+     "probar un plato nuevo le da un proyecto a tu fin de semana, y aprendes qué hay en un plato equilibrado",
+     "le tomo foto al plato terminado con la app calyra y veo la proteína y los carbohidratos"
+    ],
+    "chute": "pollo, arroz y una salsa que nunca probaste"
+   },
+   "fr": {
+    "nom": "cuisine un nouveau plat",
+    "accroche": "une _recette_, c'est une _petite aventure_",
+    "colonne": [
+     "tester un plat nouveau donne un projet à ton week-end, et tu apprends ce qu'il y a dans une assiette équilibrée",
+     "je prends l'assiette finie en photo avec l'appli calyra et je regarde les protéines et les glucides"
+    ],
+    "chute": "poulet, riz et une sauce jamais testée"
+   },
+   "hu": {
+    "nom": "főzz egy új ételt",
+    "accroche": "egy _recept_ egy _kis kaland_",
+    "colonne": [
+     "egy új étel projektet ad a hétvégének, és megtanulod, mi van egy kiegyensúlyozott tányéron",
+     "a calyra alkalmazással lefotózom a kész tányért, és megnézem a fehérjét és a szénhidrátot"
+    ],
+    "chute": "csirke, rizs és egy soha nem próbált szósz"
+   },
+   "it": {
+    "nom": "cucina un piatto nuovo",
+    "accroche": "una _ricetta_ è una _piccola avventura_",
+    "colonne": [
+     "provare un piatto nuovo dà un progetto al weekend, e scopri cosa c'è in un piatto equilibrato",
+     "fotografo il piatto finito con l'app calyra e guardo proteine e carboidrati"
+    ],
+    "chute": "pollo, riso e una salsa mai provata"
+   },
+   "lv": {
+    "nom": "pagatavo jaunu ēdienu",
+    "accroche": "_recepte_ ir _mazs piedzīvojums_",
+    "colonne": [
+     "jauns ēdiens dod nedēļas nogalei projektu, un tu uzzini, kas ir sabalansētā šķīvī",
+     "es nofotografēju gatavo šķīvi ar lietotni calyra un skatos olbaltumvielas un ogļhidrātus"
+    ],
+    "chute": "vista, rīsi un mērce, ko vēl neesi mēģinājis"
+   },
+   "pt-BR": {
+    "nom": "cozinhe uma receita nova",
+    "accroche": "uma _receita_ é uma _pequena aventura_",
+    "colonne": [
+     "testar um prato novo dá um projeto ao seu fim de semana, e você aprende o que tem num prato equilibrado",
+     "eu fotografo o prato pronto com o app calyra e vejo as proteínas e os carboidratos"
+    ],
+    "chute": "frango, arroz e um molho que você nunca provou"
+   },
+   "ro": {
+    "nom": "gătește o rețetă nouă",
+    "accroche": "o _rețetă_ e o _mică aventură_",
+    "colonne": [
+     "un fel nou de mâncare îți dă un proiect de weekend și afli ce e de fapt într-o farfurie echilibrată",
+     "fotografiez farfuria gata cu aplicația calyra și mă uit la proteine și carbohidrați"
+    ],
+    "chute": "pui, orez și un sos pe care nu l-ai încercat"
+   },
+   "sr": {
+    "nom": "skuvaj novo jelo",
+    "accroche": "_recept_ je _mala avantura_",
+    "colonne": [
+     "novo jelo daje vikendu projekat, a naučiš šta ima u izbalansiranom tanjiru",
+     "slikam gotov tanjir aplikacijom calyra i gledam proteine i ugljene hidrate"
+    ],
+    "chute": "piletina, pirinač i sos koji nikad nisi probao"
+   },
+   "tr": {
+    "nom": "yeni bir yemek pişir",
+    "accroche": "_tarif_ küçük bir _macera_",
+    "colonne": [
+     "yeni bir yemek hafta sonuna bir proje katar ve dengeli bir tabakta ne olduğunu öğrenirsin",
+     "bitmiş tabağı calyra uygulamasıyla fotoğraflayıp protein ve karbonhidrata bakıyorum"
+    ],
+    "chute": "tavuk, pilav ve hiç denemediğin bir sos"
    }
   },
   {
@@ -69,6 +368,110 @@
      "hours without a feed stop melting into each other, and the afternoon finally feels like an afternoon"
     ],
     "chute": "leave the phone at home for three hours"
+   },
+   "bg": {
+    "nom": "следобед без телефон",
+    "accroche": "времето _се забавя_ офлайн",
+    "colonne": [
+     "часовете без фийд спират да се сливат и следобедът най-сетне прилича на следобед"
+    ],
+    "chute": "остави телефона вкъщи за три часа"
+   },
+   "cs": {
+    "nom": "odpoledne bez telefonu",
+    "accroche": "čas _zpomalí_ offline",
+    "colonne": [
+     "hodiny bez feedu se přestanou slévat a odpoledne konečně působí jako odpoledne"
+    ],
+    "chute": "nech telefon tři hodiny doma"
+   },
+   "de": {
+    "nom": "ein nachmittag ohne handy",
+    "accroche": "die zeit _wird langsamer_ offline",
+    "colonne": [
+     "stunden ohne feed verschwimmen nicht mehr, und der nachmittag fühlt sich endlich wie ein nachmittag an"
+    ],
+    "chute": "lass das handy drei stunden zu hause"
+   },
+   "el": {
+    "nom": "απόγευμα χωρίς κινητό",
+    "accroche": "ο χρόνος _κυλά πιο αργά_ offline",
+    "colonne": [
+     "χωρίς feed οι ώρες σταματούν να λιώνουν η μία μέσα στην άλλη και το απόγευμα μοιάζει ξανά απόγευμα"
+    ],
+    "chute": "άφησε το κινητό σπίτι για τρεις ώρες"
+   },
+   "es-419": {
+    "nom": "una tarde sin celular",
+    "accroche": "el tiempo _va más lento_ sin conexión",
+    "colonne": [
+     "sin feed, las horas dejan de derretirse unas en otras y la tarde por fin se siente como tarde"
+    ],
+    "chute": "deja el celular en casa tres horas"
+   },
+   "fr": {
+    "nom": "un après-midi sans téléphone",
+    "accroche": "le temps _ralentit_ hors ligne",
+    "colonne": [
+     "sans fil d'actu, les heures arrêtent de fondre les unes dans les autres et l'après-midi redevient un après-midi"
+    ],
+    "chute": "laisse le téléphone chez toi trois heures"
+   },
+   "hu": {
+    "nom": "egy telefonmentes délután",
+    "accroche": "offline _lelassul_ az idő",
+    "colonne": [
+     "feed nélkül az órák nem folynak össze, és a délután végre délutánnak tűnik"
+    ],
+    "chute": "hagyd otthon a telefont három órára"
+   },
+   "it": {
+    "nom": "un pomeriggio senza telefono",
+    "accroche": "il tempo _rallenta_ offline",
+    "colonne": [
+     "senza feed le ore smettono di sciogliersi l'una nell'altra e il pomeriggio torna a sembrare un pomeriggio"
+    ],
+    "chute": "lascia il telefono a casa per tre ore"
+   },
+   "lv": {
+    "nom": "pēcpusdiena bez telefona",
+    "accroche": "laiks _palēninās_ bezsaistē",
+    "colonne": [
+     "stundas bez plūsmas vairs nesaplūst, un pēcpusdiena beidzot šķiet kā pēcpusdiena"
+    ],
+    "chute": "atstāj telefonu mājās uz trim stundām"
+   },
+   "pt-BR": {
+    "nom": "uma tarde sem celular",
+    "accroche": "o tempo _desacelera_ offline",
+    "colonne": [
+     "horas sem feed param de se misturar, e a tarde finalmente parece uma tarde"
+    ],
+    "chute": "deixe o celular em casa por três horas"
+   },
+   "ro": {
+    "nom": "o după-amiază fără telefon",
+    "accroche": "timpul _încetinește_ offline",
+    "colonne": [
+     "orele fără feed nu se mai topesc unele în altele, iar după-amiaza chiar pare o după-amiază"
+    ],
+    "chute": "lasă telefonul acasă trei ore"
+   },
+   "sr": {
+    "nom": "popodne bez telefona",
+    "accroche": "vreme _usporava_ oflajn",
+    "colonne": [
+     "bez feeda se sati više ne tope jedan u drugi, i popodne opet liči na popodne"
+    ],
+    "chute": "ostavi telefon kod kuće na tri sata"
+   },
+   "tr": {
+    "nom": "telefonsuz bir öğleden sonra",
+    "accroche": "çevrimdışı zaman _yavaşlar_",
+    "colonne": [
+     "akışsız saatler birbirine karışmayı bırakır ve öğleden sonra sonunda öğleden sonra gibi hissettirir"
+    ],
+    "chute": "telefonu üç saat evde bırak"
    }
   },
   {
@@ -85,6 +488,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "choose one room and stay there"
+   },
+   "bg": {
+    "nom": "посещение в музей",
+    "accroche": "една _зала_, целия _следобед_",
+    "colonne": [
+     "бавната разходка в музей дава на мозъка нещо ново във всяка рамка и посещението разтяга деня",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "избери една зала и остани там"
+   },
+   "cs": {
+    "nom": "návštěva muzea",
+    "accroche": "jeden _sál_, celé _odpoledne_",
+    "colonne": [
+     "pomalá procházka muzeem dá mozku v každém rámu něco nového a návštěva den natáhne",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "vyber jeden sál a zůstaň v něm"
+   },
+   "de": {
+    "nom": "ein museumsbesuch",
+    "accroche": "ein _raum_, der ganze _nachmittag_",
+    "colonne": [
+     "langsam durch ein museum gehen gibt deinem gehirn in jedem rahmen etwas neues, und der besuch dehnt den tag",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "wähl einen raum und bleib dort"
+   },
+   "el": {
+    "nom": "μια επίσκεψη σε μουσείο",
+    "accroche": "_μία_ αίθουσα, _όλο_ το απόγευμα",
+    "colonne": [
+     "ένας αργός περίπατος σε μουσείο δίνει στον εγκέφαλο κάτι νέο σε κάθε κάδρο, και η επίσκεψη τεντώνει τη μέρα",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "διάλεξε μία αίθουσα και μείνε εκεί"
+   },
+   "es-419": {
+    "nom": "una visita al museo",
+    "accroche": "_una_ sala, _toda_ la tarde",
+    "colonne": [
+     "caminar despacio por un museo le da algo nuevo a tu cerebro en cada cuadro, y la visita estira el día",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "elige una sala y quédate ahí"
+   },
+   "fr": {
+    "nom": "une visite au musée",
+    "accroche": "_une_ salle, _tout_ l'après-midi",
+    "colonne": [
+     "marcher lentement dans un musée donne du nouveau à ton cerveau à chaque cadre, et la visite étire la journée",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "choisis une salle et restes-y"
+   },
+   "hu": {
+    "nom": "egy múzeumlátogatás",
+    "accroche": "_egy_ terem, _egész_ délután",
+    "colonne": [
+     "egy lassú séta a múzeumban minden képkeretben újat ad az agyadnak, és a látogatás megnyújtja a napot",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "válassz egy termet, és maradj ott"
+   },
+   "it": {
+    "nom": "una visita al museo",
+    "accroche": "_una_ sala, _tutto_ il pomeriggio",
+    "colonne": [
+     "camminare piano in un museo dà al cervello qualcosa di nuovo in ogni cornice, e la visita allunga la giornata",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "scegli una sala e restaci"
+   },
+   "lv": {
+    "nom": "muzeja apmeklējums",
+    "accroche": "viena _zāle_, visa _pēcpusdiena_",
+    "colonne": [
+     "lēna pastaiga muzejā dod smadzenēm ko jaunu katrā rāmī, un apmeklējums izstiepj dienu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "izvēlies vienu zāli un paliec tur"
+   },
+   "pt-BR": {
+    "nom": "uma visita ao museu",
+    "accroche": "uma _sala_, a _tarde_ toda",
+    "colonne": [
+     "andar devagar por um museu dá ao cérebro algo novo em cada quadro, e a visita estica o dia",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "escolha uma sala e fique nela"
+   },
+   "ro": {
+    "nom": "o vizită la muzeu",
+    "accroche": "o _sală_, toată _după-amiaza_",
+    "colonne": [
+     "o plimbare lentă prin muzeu îi dă creierului ceva nou în fiecare ramă, iar vizita lungește ziua",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "alege o sală și rămâi acolo"
+   },
+   "sr": {
+    "nom": "odlazak u muzej",
+    "accroche": "_jedna_ sala, _celo_ popodne",
+    "colonne": [
+     "lagana šetnja muzejom daje mozgu nešto novo u svakom ramu, a poseta rasteže dan",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "izaberi jednu salu i ostani tu"
+   },
+   "tr": {
+    "nom": "bir müze ziyareti",
+    "accroche": "tek _salon_, bütün _öğleden sonra_",
+    "colonne": [
+     "bir müzede yavaşça dolaşmak beynine her çerçevede yeni bir şey verir ve ziyaret günü uzatır",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir salon seç ve orada kal"
    }
   },
   {
@@ -100,6 +620,110 @@
      "a plan you're excited about on friday makes the whole weekend feel bigger before it even starts"
     ],
     "chute": "one idea, one map, one friend"
+   },
+   "bg": {
+    "nom": "планирай малко приключение",
+    "accroche": "нещо, което да _очакваш_",
+    "colonne": [
+     "план, който те радва в петък, прави целия уикенд по-голям, преди да е започнал"
+    ],
+    "chute": "една идея, една карта, един приятел"
+   },
+   "cs": {
+    "nom": "naplánuj malé dobrodružství",
+    "accroche": "něco, na co se _těšit_",
+    "colonne": [
+     "plán, který tě v pátek nadchne, udělá celý víkend větší, ještě než začne"
+    ],
+    "chute": "jeden nápad, jedna mapa, jeden kamarád"
+   },
+   "de": {
+    "nom": "plan ein kleines abenteuer",
+    "accroche": "etwas, auf das du dich _freuen_ kannst",
+    "colonne": [
+     "ein plan, auf den du dich am freitag freust, macht das ganze wochenende größer, bevor es anfängt"
+    ],
+    "chute": "eine idee, eine karte, ein freund"
+   },
+   "el": {
+    "nom": "σχεδίασε μια μικρή περιπέτεια",
+    "accroche": "κάτι να _περιμένεις_",
+    "colonne": [
+     "ένα σχέδιο που σε ενθουσιάζει από την παρασκευή κάνει όλο το σαββατοκύριακο μεγαλύτερο πριν καν αρχίσει"
+    ],
+    "chute": "μία ιδέα, ένας χάρτης, ένας φίλος"
+   },
+   "es-419": {
+    "nom": "planea una pequeña aventura",
+    "accroche": "algo _que esperar_",
+    "colonne": [
+     "un plan que te emociona desde el viernes hace que todo el fin de semana se sienta más grande antes de empezar"
+    ],
+    "chute": "una idea, un mapa, un amigo"
+   },
+   "fr": {
+    "nom": "prévois une petite aventure",
+    "accroche": "quelque chose à _attendre avec impatience_",
+    "colonne": [
+     "un projet qui t'emballe dès le vendredi rend tout le week-end plus grand avant même qu'il commence"
+    ],
+    "chute": "une idée, une carte, un ami"
+   },
+   "hu": {
+    "nom": "tervezz egy kis kalandot",
+    "accroche": "valami, amit _várhatsz_",
+    "colonne": [
+     "egy terv, ami már pénteken lelkesít, nagyobbá teszi az egész hétvégét, mielőtt elkezdődne"
+    ],
+    "chute": "egy ötlet, egy térkép, egy barát"
+   },
+   "it": {
+    "nom": "pianifica una piccola avventura",
+    "accroche": "qualcosa da _aspettare_",
+    "colonne": [
+     "un piano che ti entusiasma già venerdì rende tutto il weekend più grande prima ancora che inizi"
+    ],
+    "chute": "un'idea, una mappa, un amico"
+   },
+   "lv": {
+    "nom": "plāno mazu piedzīvojumu",
+    "accroche": "kaut kas, ko _gaidīt_ ar _prieku_",
+    "colonne": [
+     "plāns, kas piektdien tevi iepriecina, padara visu nedēļas nogali lielāku, pirms tā sākusies"
+    ],
+    "chute": "viena ideja, viena karte, viens draugs"
+   },
+   "pt-BR": {
+    "nom": "planeje uma pequena aventura",
+    "accroche": "algo para _esperar_ com _vontade_",
+    "colonne": [
+     "um plano que te anima na sexta faz o fim de semana inteiro parecer maior antes mesmo de começar"
+    ],
+    "chute": "uma ideia, um mapa, um amigo"
+   },
+   "ro": {
+    "nom": "plănuiește o mică aventură",
+    "accroche": "ceva de _așteptat_ cu _drag_",
+    "colonne": [
+     "un plan care te bucură vineri face tot weekendul să pară mai mare înainte să înceapă"
+    ],
+    "chute": "o idee, o hartă, un prieten"
+   },
+   "sr": {
+    "nom": "isplaniraj malu avanturu",
+    "accroche": "nešto čemu se _raduješ_",
+    "colonne": [
+     "plan koji te uzbuđuje već u petak čini ceo vikend većim pre nego što počne"
+    ],
+    "chute": "jedna ideja, jedna mapa, jedan prijatelj"
+   },
+   "tr": {
+    "nom": "küçük bir macera planla",
+    "accroche": "_dört gözle_ beklenecek bir şey",
+    "colonne": [
+     "cuma günü seni heyecanlandıran bir plan, hafta sonu başlamadan onu büyütür"
+    ],
+    "chute": "bir fikir, bir harita, bir arkadaş"
    }
   }
  ]

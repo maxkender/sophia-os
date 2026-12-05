@@ -13,7 +13,7 @@ import { createCanvas, loadImage } from "@napi-rs/canvas";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { H, L, RACINE } from "./slides.ts";
+import { H, H_916, L, RACINE } from "./slides.ts";
 
 const id = process.argv[2];
 if (!id || !/^\d{15,22}$/.test(id)) throw new Error("usage : npm run source -- <id de son post> (les chiffres de https://www.tiktok.com/@inkform.fit/photo/<id>)");
@@ -26,15 +26,17 @@ const num = (f: string) => Number(f.match(/_(\d+)(\.\w+)?$/)?.[1]);
 for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const n = num(f);
   const img = await loadImage(readFileSync(join(cache, f)));
-  if (Math.abs(img.width / img.height - L / H) > 0.01) {
-    console.warn(`slide ${n} : ${img.width} × ${img.height}, pas en 3:4 : ignorée`);
+  // 3:4 → 1080 × 1440 ; 9:16 → 1080 × 1920 (ses posts du 19/09).
+  const HC = Math.abs(img.width / img.height - L / H) <= 0.01 ? H : Math.abs(img.width / img.height - L / H_916) <= 0.01 ? H_916 : 0;
+  if (!HC) {
+    console.warn(`slide ${n} : ${img.width} × ${img.height}, ni en 3:4 ni en 9:16 : ignorée`);
     continue;
   }
-  const c = createCanvas(L, H);
+  const c = createCanvas(L, HC);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  ctx.drawImage(img, 0, 0, L, H);
+  ctx.drawImage(img, 0, 0, L, HC);
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
-  console.log(`images/source/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ramenée à ${L} × ${H})` : ""}`);
+  console.log(`images/source/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ramenée à ${L} × ${HC})` : ""}`);
 }
 console.log(`\nPuis, pour chaque slide : npm run zones -- images/source/${id}/<n>.jpg (et regarde l'aperçu).`);

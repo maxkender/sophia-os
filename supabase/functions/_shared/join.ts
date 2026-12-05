@@ -54,10 +54,20 @@ export const LIEN_MELLOW = "https://my.mellow.io";
 export function lienInscriptionMellow(_companyId?: string | null, _freelancerUuid?: string | null): string {
   return LIEN_MELLOW;
 }
-/** Mellow refuse un email avec « + » ou « - » avant le @. */
+/** Les domaines Microsoft que Mellow refuse à l'inscription (outlook.*, hotmail.*, live.*, msn.*, toute extension). */
+export const DOMAINES_REFUSES_MELLOW = ["outlook", "hotmail", "live", "msn"] as const;
+/**
+ * Mellow refuse un email avec « + » ou « - » avant le @, et les adresses Outlook / Hotmail / Live / MSN (04/12) :
+ * le premier mot du domaine (« outlook » dans outlook.fr, hotmail.co.uk…), jamais un mot qui le contient (olive.com).
+ */
 export function emailRefuseParMellow(email: string | null | undefined): boolean {
-  const local = String(email ?? "").split("@")[0] ?? "";
-  return /[+-]/.test(local);
+  const e = String(email ?? "").trim().toLowerCase();
+  const at = e.lastIndexOf("@");
+  const local = at >= 0 ? e.slice(0, at) : e;
+  if (/[+-]/.test(local)) return true;
+  const domaine = at >= 0 ? e.slice(at + 1) : "";
+  const premier = domaine.includes(".") ? domaine.split(".")[0] : "";
+  return (DOMAINES_REFUSES_MELLOW as readonly string[]).includes(premier);
 }
 
 /** La création d'un compte TikTok (le bouton de l'étape TikTok). */

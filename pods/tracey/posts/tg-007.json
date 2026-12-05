@@ -11,7 +11,10 @@
   "hu": "10/10 ingyenes hobbi, ha adhd-s vagy",
   "it": "10/10 hobby che non costano nulla se hai l'adhd",
   "pt-BR": "10/10 hobbies que não custam nada se você tem tdah",
-  "sr": "10/10 besplatnih hobija ako imaš adhd"
+  "sr": "10/10 besplatnih hobija ako imaš adhd",
+  "cs": "10/10 koníčků zadarmo, co fakt fungují s adhd",
+  "lv": "10/10 hobiji, kas neko nemaksā, ja tev ir adhd",
+  "tr": "10/10 dehb'de hiç para gerektirmeyen hobiler"
  },
  "legendes": {
   "en": "#adhd #hobbies #focus #brain #budget",
@@ -23,7 +26,10 @@
   "hu": "#adhd #hobbi #fókusz #agy #ingyen",
   "it": "#adhd #hobby #concentrazione #cervello #gratis",
   "pt-BR": "#tdah #hobbies #foco #cerebro #economia",
-  "sr": "#adhd #hobi #fokus #mozak #besplatno"
+  "sr": "#adhd #hobi #fokus #mozak #besplatno",
+  "cs": "#adhd #konicky #fokus #mozek #rozpocet",
+  "lv": "#adhd #hobiji #fokuss #smadzenes #budžets",
+  "tr": "#dehb #hobiler #odak #beyin #bütçe"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +83,18 @@
    "sr": {
     "titre": "10/10 besplatnih hobija\nako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků zadarmo, co\nfakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas neko\nnemaksā, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de hiç para\ngerektirmeyen hobiler",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -164,6 +182,30 @@
      "uzmeš pet knjiga o pet tema, vratiš dosadne i zadržiš onu koju tvoj mozak _ne pušta_"
     ],
     "chute": "članska karta je besplatna, pitaj na šalteru"
+   },
+   "cs": {
+    "nom": "knihovna",
+    "accroche": "budova _zdarma_ plná _nových věcí_",
+    "colonne": [
+     "vezmeš si pět knih na pět témat, nudné vrátíš a necháš si tu, kterou mozek _nepustí_"
+    ],
+    "chute": "průkaz do knihovny je zadarmo, zeptej se u pultu"
+   },
+   "lv": {
+    "nom": "bibliotēka",
+    "accroche": "_bezmaksas_ ēka, pilna ar _jaunām lietām_",
+    "colonne": [
+     "vari paņemt piecas grāmatas par piecām tēmām, garlaicīgās atlikt un paturēt to, ko smadzenes _nelaiž vaļā_"
+    ],
+    "chute": "bibliotēkas karte neko nemaksā, pajautā pie letes"
+   },
+   "tr": {
+    "nom": "kütüphane",
+    "accroche": "_yeni şeylerle_ dolu _ücretsiz_ bir bina",
+    "colonne": [
+     "beş konuda beş kitap alıp sıkıcı olanları bırakabilir, beyninin _bırakmadığı_ tek kitabı tutabilirsin"
+    ],
+    "chute": "kütüphane kartı bedava, masaya sor"
    }
   },
   {
@@ -384,6 +426,30 @@
      "novi uglovi, nove radnje, novi zvuci: novost drži pažnju budnom i bez _ekrana_"
     ],
     "chute": "izaberi ulicu kojom nikad nisi prošao"
+   },
+   "cs": {
+    "nom": "procházka novou ulicí",
+    "accroche": "mozek miluje _trasu_, kterou _nikdy neviděl_",
+    "colonne": [
+     "nová nároží, nové obchody, nové zvuky: novost drží pozornost zapnutou bez _obrazovky_"
+    ],
+    "chute": "vyber ulici, kudy jsi nikdy nešel, a dvakrát zahni doleva"
+   },
+   "lv": {
+    "nom": "staigāt pa jaunu ielu",
+    "accroche": "smadzenes mīl _maršrutu_, ko _nav redzējušas_",
+    "colonne": [
+     "jauni stūri, jauni veikali, jaunas skaņas: jaunums notur uzmanību bez _ekrāna_"
+    ],
+    "chute": "izvēlies nezināmu ielu un divreiz pagriezies pa kreisi"
+   },
+   "tr": {
+    "nom": "yeni bir sokakta yürümek",
+    "accroche": "beynin _hiç görmediği_ bir _rotayı_ sever",
+    "colonne": [
+     "yeni köşeler, yeni dükkanlar, yeni sesler: yenilik dikkatini _ekran_ olmadan açık tutar"
+    ],
+    "chute": "hiç yürümediğin bir sokak seç ve iki kez sola dön"
    }
   },
   {
@@ -481,6 +547,33 @@
      "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
     ],
     "chute": "većina muzeja ima besplatan dan svakog meseca"
+   },
+   "cs": {
+    "nom": "naučit se dívat na umění",
+    "accroche": "jeden obraz je _zdarma_ a _nekonečný_",
+    "colonne": [
+     "čím déle se díváš, tím víc najdeš: světlo, ruce, drobnost v rohu, které si nikdo _nevšimne_",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "většina muzeí má každý měsíc den zdarma"
+   },
+   "lv": {
+    "nom": "mācīties skatīties mākslu",
+    "accroche": "viena glezna ir _bezmaksas_ un _bezgalīga_",
+    "colonne": [
+     "jo ilgāk skaties, jo vairāk atrodi: gaismu, rokas, sīkumu stūrī, ko neviens _nepamana_",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "daudziem muzejiem katru mēnesi ir bezmaksas diena"
+   },
+   "tr": {
+    "nom": "sanata bakmayı öğrenmek",
+    "accroche": "bir tablo _bedava_ ve _sonsuz_",
+    "colonne": [
+     "ne kadar uzun bakarsan o kadar çok şey bulursun: ışık, eller, köşede kimsenin _fark etmediği_ minik şey",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "çoğu müzenin her ay ücretsiz bir günü var"
    }
   },
   {
@@ -568,6 +661,30 @@
      "tabla se menja svakim potezom, pa mozak kom brzo dosadi uvek ima _novi problem_"
     ],
     "chute": "ponesi tablu, uvek se nađe neko za partiju"
+   },
+   "cs": {
+    "nom": "šachy v parku",
+    "accroche": "každý tah je _malá hádanka_, kterou _nepřeskočíš_",
+    "colonne": [
+     "šachovnice se mění každým tahem, takže mozek, co se rychle nudí, má vždy _nový problém_"
+    ],
+    "chute": "vezmi šachovnici, vždycky někdo chce hrát"
+   },
+   "lv": {
+    "nom": "šahs parkā",
+    "accroche": "katrs gājiens ir _maza mīkla_, ko _nevar izlaist_",
+    "colonne": [
+     "galdiņš mainās katrā gājienā, tāpēc smadzenēm, kam ātri apnīk, vienmēr ir _jauna problēma_"
+    ],
+    "chute": "paņem galdiņu, vienmēr kāds grib spēlēt"
+   },
+   "tr": {
+    "nom": "parkta satranç",
+    "accroche": "her hamle _atlayamayacağın_ _minik bir bulmaca_",
+    "colonne": [
+     "tahta her turda değişir, çabuk sıkılan bir beyin her zaman çözecek _yeni bir sorun_ bulur"
+    ],
+    "chute": "bir tahta götür, oynamak isteyen biri hep olur"
    }
   }
  ]

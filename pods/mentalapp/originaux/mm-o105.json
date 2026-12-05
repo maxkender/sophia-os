@@ -1,0 +1,527 @@
+{
+ "id": "mm-o105",
+ "titre": "Rainy day activities ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "rainy day activities, ranked #rainyday #mentalmaxxing #tierlist #cozy",
+  "it": "cose da fare quando piove, in classifica #pioggia #mentalmaxxing #tierlist #cozy",
+  "pt-BR": "o que fazer em dia de chuva, ranqueado #diadechuva #mentalmaxxing #tierlist #aconchego",
+  "es": "planes de día lluvioso, en ranking #lluvia #mentalmaxxing #tierlist #cozy"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/5",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "rainy day",
+   "it": "cose da fare",
+   "pt-BR": "o que fazer",
+   "es": "planes de"
+  },
+  "gros": {
+   "en": "activities",
+   "it": "quando piove",
+   "pt-BR": "dia de chuva",
+   "es": "día lluvioso"
+  },
+  "bas": {
+   "en": "ranked",
+   "it": "in classifica",
+   "pt-BR": "ranqueado",
+   "es": "rankeados"
+  },
+  "edition": {
+   "en": "cozy edition",
+   "it": "edizione cozy",
+   "pt-BR": "edição aconchego",
+   "es": "edición cozy"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7699644186470976786/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7697820355800370448/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7686696234672852232/1",
+     "boite": [
+      290,
+      310,
+      500,
+      520
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my rainy day",
+  "it": "vota la mia giornata",
+  "pt-BR": "avalia meu dia",
+  "es": "califica mi día"
+ },
+ "pied": {
+  "en": "what do you do when it rains?",
+  "it": "cosa fai quando piove?",
+  "pt-BR": "o que você faz quando chove?",
+  "es": "¿qué haces cuando llueve?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "perfect day",
+    "it": "giornata perfetta",
+    "pt-BR": "dia perfeito",
+    "es": "día perfecto"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "a good book",
+      "it": "un buon libro",
+      "pt-BR": "um bom livro",
+      "es": "un buen libro"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "it": "cucinare",
+      "pt-BR": "cozinhar",
+      "es": "cocinar"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "it": "scrivere",
+      "pt-BR": "diário",
+      "es": "escribir|un diario"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "cozy",
+    "it": "cozy",
+    "pt-BR": "aconchegante",
+    "es": "acogedor"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "it": "tisana",
+      "pt-BR": "chá de ervas",
+      "es": "infusión"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "board games",
+      "it": "giochi da tavolo",
+      "pt-BR": "jogos de|tabuleiro",
+      "es": "juegos de mesa"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "it": "un album intero",
+      "pt-BR": "um álbum inteiro",
+      "es": "un álbum entero"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "it": "yoga",
+      "pt-BR": "yoga",
+      "es": "yoga"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "it": "buono",
+    "pt-BR": "bom",
+    "es": "bien"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "it": "un film",
+      "pt-BR": "um filme",
+      "es": "una peli"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "it": "pisolino|di 20 min",
+      "pt-BR": "cochilo de|20 min",
+      "es": "siesta de|20 min"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "it": "coccole|al gatto",
+      "pt-BR": "carinho|no pet",
+      "es": "mimos|a tu mascota"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "it": "un podcast",
+      "pt-BR": "um podcast",
+      "es": "un pódcast"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "it": "mah",
+    "pt-BR": "meh",
+    "es": "meh"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "coffee",
+      "it": "caffè",
+      "pt-BR": "café",
+      "es": "café"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "it": "shopping|online",
+      "pt-BR": "compras|online",
+      "es": "compras|online"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      910,
+      895,
+      86,
+      132
+     ],
+     "t": {
+      "en": "chess",
+      "it": "scacchi",
+      "pt-BR": "xadrez",
+      "es": "ajedrez"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "warm shower",
+      "it": "doccia calda",
+      "pt-BR": "banho quente",
+      "es": "ducha|caliente"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "wasted day",
+    "it": "giornata persa",
+    "pt-BR": "dia perdido",
+    "es": "día perdido"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "it": "gaming|tutto il giorno",
+      "pt-BR": "games|o dia todo",
+      "es": "gaming|todo el día"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "it": "snack",
+      "pt-BR": "beliscar",
+      "es": "picar algo"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "it": "dormire tanto",
+      "pt-BR": "dormir|até tarde",
+      "es": "dormir de más"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "it": "maratona|youtube",
+      "pt-BR": "maratona|de youtube",
+      "es": "maratón|de youtube"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "rotting in bed",
+   "it": "marcire a letto",
+   "pt-BR": "apodrecer na cama",
+   "es": "pudrirse en la cama"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "it": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "es": "scroll infinito"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "it": "reel a letto",
+     "pt-BR": "reels na cama",
+     "es": "reels en la cama"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "it": "app di scommesse",
+     "pt-BR": "apps de aposta",
+     "es": "apps de apuestas"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "es": "tu opción|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 26/11 : full test, accroche « X ranked », thème jour de pluie. Langues en, it, pt-BR, es ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

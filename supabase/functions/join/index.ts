@@ -1525,7 +1525,7 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
       const champs: string[] = [];
       if (nomLegal.length < 3 || !/\s/.test(nomLegal)) champs.push("nom_legal");
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(ruulEmail)) champs.push("ruul_email");
-      // Mellow refuse un « + » ou un « - » avant le @.
+      // Mellow refuse un « + » ou un « - » avant le @, et les adresses Outlook / Hotmail / Live / MSN (pas Ruul, aux États-Unis).
       else if (contrat.paie === "mellow" && emailRefuseParMellow(ruulEmail)) champs.push("ruul_email");
       const { data: deja } = await db.from("join_signatures").select("id").eq("candidature_id", c.id).limit(1).maybeSingle();
       if (!deja && champs.length) return json({ ok: false, error: "invalid", fields: champs }, 400);

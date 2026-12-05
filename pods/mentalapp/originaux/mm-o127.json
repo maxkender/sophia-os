@@ -1,0 +1,575 @@
+{
+ "id": "mm-o127",
+ "titre": "How to reset a bad day",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to reset a bad day, ranked #badday #mentalmaxxing #tierlist #selfimprovement",
+  "pl": "jak zresetować zły dzień, ranking #złydzień #mentalmaxxing #tierlist #rozwojosobisty",
+  "de": "wie du einen miesen Tag resettest, gerankt #schlechtertag #mentalmaxxing #tierlist #selbstverbesserung",
+  "it": "come resettare una brutta giornata, in classifica #giornatastorta #mentalmaxxing #tierlist #crescitapersonale",
+  "es": "cómo resetear un mal día, en ranking #maldia #mentalmaxxing #tierlist #superacionpersonal"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/8",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "how to reset",
+   "pl": "jak zresetować",
+   "de": "wie du einen",
+   "it": "come resettare",
+   "es": "cómo resetear"
+  },
+  "gros": {
+   "en": "a bad day",
+   "pl": "zły dzień",
+   "de": "miesen Tag",
+   "it": "una brutta",
+   "es": "un mal día"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pl": "(ranking)",
+   "de": "resettest",
+   "it": "giornata",
+   "es": "(ranking)"
+  },
+  "edition": {
+   "en": "bad day edition",
+   "pl": "edycja złego dnia",
+   "de": "Mieser-Tag-Edition",
+   "it": "edizione giornata storta",
+   "es": "edición día malo"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7697820355800370448/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "de": {
+    "image": {
+     "src": "7686526569703017735/2",
+     "boite": [
+      30,
+      792,
+      362,
+      380
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7692811167261248775/1",
+     "boite": [
+      134,
+      280,
+      746,
+      588
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7699644186470976786/6",
+     "boite": [
+      160,
+      400,
+      780,
+      500
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my day savers",
+  "pl": "oceń moje ratunki",
+  "de": "bewerte meine Retter",
+  "it": "vota i miei salvagente",
+  "es": "califica mis salvavidas"
+ },
+ "pied": {
+  "en": "what saves your bad days?",
+  "pl": "co ratuje twoje złe dni?",
+  "de": "was rettet deine miesen Tage?",
+  "it": "cosa salva le tue giornate no?",
+  "es": "¿qué salva tus días malos?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "day saved",
+    "pl": "dzień uratowany",
+    "de": "Tag gerettet",
+    "it": "giornata salva",
+    "es": "día salvado"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "pl": "długi spacer|na dworze",
+      "de": "ein langer|Spaziergang",
+      "it": "una lunga|passeggiata",
+      "es": "un paseo|largo"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "pl": "zimny prysznic",
+      "de": "kalte Dusche",
+      "it": "doccia fredda",
+      "es": "ducha fría"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "an early night",
+      "pl": "wcześnie spać",
+      "de": "früh schlafen",
+      "it": "andare a letto presto",
+      "es": "acostarse pronto"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "pl": "działa",
+    "de": "wirkt",
+    "it": "funziona",
+    "es": "funciona"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pl": "medytacja",
+      "de": "Meditation",
+      "it": "meditazione",
+      "es": "meditación"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|a real meal",
+      "pl": "gotowanie|prawdziwego obiadu",
+      "de": "richtig|kochen",
+      "it": "cucinare|davvero",
+      "es": "cocinar|de verdad"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "pl": "siłka",
+      "de": "Krafttraining",
+      "it": "pesi",
+      "es": "pesas"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "time with|a pet",
+      "pl": "czas|ze zwierzakiem",
+      "de": "Zeit mit|einem Haustier",
+      "it": "tempo con|un animale",
+      "es": "tiempo con|tu mascota"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "pl": "pomaga",
+    "de": "hilft",
+    "it": "aiuta",
+    "es": "ayuda"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "pl": "krótki spacer",
+      "de": "kurz gehen",
+      "it": "una breve|camminata",
+      "es": "un paseo|corto"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pl": "ziołowa herbata",
+      "de": "Kräutertee",
+      "it": "tisana",
+      "es": "infusión"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "pl": "cały album",
+      "de": "ein ganzes Album",
+      "it": "un album intero",
+      "es": "un álbum entero"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidying up",
+      "pl": "sprzątanie",
+      "de": "aufräumen",
+      "it": "riordinare",
+      "es": "ordenar"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "pl": "meh",
+    "de": "naja",
+    "it": "mah",
+    "es": "meh"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "pl": "serial",
+      "de": "eine Serie",
+      "it": "una serie",
+      "es": "una serie"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "comfort food",
+      "pl": "comfort food",
+      "de": "comfort food",
+      "it": "cibo|consolatorio",
+      "es": "comida|reconfortante"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "pl": "zakupy|online",
+      "de": "Online-|Shopping",
+      "it": "shopping|online",
+      "es": "compras|online"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "a 2h nap",
+      "pl": "drzemka 2h",
+      "de": "2 Std.|Schlaf",
+      "it": "pisolino|di 2 ore",
+      "es": "siesta de 2h"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes it worse",
+    "pl": "pogarsza",
+    "de": "macht’s schlimmer",
+    "it": "peggiora",
+    "es": "lo empeora"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "junk food",
+      "pl": "śmieciowe żarcie",
+      "de": "Junkfood",
+      "it": "cibo spazzatura",
+      "es": "comida basura"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "third coffee",
+      "pl": "trzecia kawa",
+      "de": "dritter Kaffee",
+      "it": "terzo caffè",
+      "es": "tercer café"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "pl": "czaty|grupowe",
+      "de": "gruppenchats",
+      "it": "chat|di gruppo",
+      "es": "chats|de grupo"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "pl": "sprawdzanie|lajków",
+      "de": "Likes|checken",
+      "it": "controllare|i like",
+      "es": "mirar likes"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "day over",
+   "pl": "dzień stracony",
+   "de": "Tag gelaufen",
+   "it": "giornata finita",
+   "es": "día perdido"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "de": "Doomscrolling",
+     "it": "doomscrolling",
+     "es": "scroll infinito"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "de": "Reels im Bett",
+     "it": "reel a letto",
+     "es": "reels en la cama"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "bukmacherka",
+     "de": "Wett-Apps",
+     "it": "app di scommesse",
+     "es": "apps de apuestas"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "de": "deine Wahl|(kommentiere)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 03/12 : full test, accroche « how to X », thème journée ratée. Langues en, pl, de, it, es ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

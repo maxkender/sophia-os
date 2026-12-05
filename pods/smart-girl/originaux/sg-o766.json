@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o766",
+ "type_bleo": "full_test",
+ "titre": "the surprising history of the postcard #postcard #travel #history #smartgirl #vintage",
+ "musique_titre": "i love this song",
+ "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta A. Full test 2/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« postcard » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the surprising history of the postcard » (retenue : nostalgie + voyage), « send more letters » (écartée : proche de la lettre manuscrite), « vintage mail » (écartée : vague). Faits vérifiés : la première carte postale officielle en Autriche-Hongrie (1869), les cartes illustrées qui explosent avec les expositions universelles, l'âge d'or des années 1900 (des milliards envoyées), le côté adresse réservé au début : on écrivait sur l'image, le « divided back » qui sépare message et adresse (vers 1902-1907), la deltiologie, nom des collectionneurs. Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "28dc7e4d",
+   "texte_overlay": "the surprising history of\nthe postcard",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "c6cae359",
+   "texte_overlay": "1869\n\nthe first official postcard,\nin austria-hungary.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "fa5cb540",
+   "texte_overlay": "at first, one side was only\nfor the address\n\nso people wrote on the picture.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "92904419",
+   "texte_overlay": "the 1900s\n\nthe golden age: billions sent.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "211e65f4",
+   "texte_overlay": "the split back\n\nmessage on the left, address\non the right.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "1d8c78af",
+   "texte_overlay": "collecting them has a name\n\ndeltiology. i learned it this morning.",
+   "texte_sophia": "collecting them has a name: deltiology. i learned\nit on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "93a46630",
+   "texte_overlay": "send one this week",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

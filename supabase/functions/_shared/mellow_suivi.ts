@@ -99,3 +99,72 @@ export function dateMellow(v: string | null | undefined): string | null {
 export function detailsAFaire(inscrit: boolean, actuel: { profil_complet?: boolean | null; moyen_paiement?: boolean | null }) {
   return { fiscal: inscrit && actuel.profil_complet !== true, moyens: inscrit && actuel.moyen_paiement !== true };
 }
+
+/** 04/12 : les candidats éligibles qui ne sont pas dans la fenêtre récente (un compte, pour l'aperçu de l'invitation). */
+export function compterPlusAnciens(tous: { poster_id: string }[], recents: { poster_id: string }[]): number {
+  const r = new Set(recents.map((c) => c.poster_id));
+  return new Set(tous.map((c) => c.poster_id).filter((id) => !r.has(id))).size;
+}
+
+/** Des blocages connus (check-task-requirements) : une liste non vide. */
+export function aDesBlocages(b: unknown): boolean {
+  return Array.isArray(b) && b.length > 0;
+}
+
+/**
+ * 04/12 : un freelance tel que le rend GET /customer/freelancer-by-email/{email} (l'id y est parfois nommé
+ * freelancerId) ; null s'il manque l'id ou l'uuid.
+ */
+export function normaliserFreelance(x: unknown): FreelanceMellow | null {
+  if (!x || typeof x !== "object") return null;
+  const o = x as Record<string, unknown>;
+  const id = Number(o.id ?? o.freelancerId);
+  const uuid = typeof o.uuid === "string" && o.uuid ? o.uuid : null;
+  if (!Number.isInteger(id) || id <= 0 || !uuid) return null;
+  return { ...(o as unknown as FreelanceMellow), id, uuid, email: typeof o.email === "string" ? o.email : "" };
+}
+
+export interface ListeFreelances {
+  parEmail: Map<string, FreelanceMellow>;
+  parUuid: Map<string, FreelanceMellow>;
+  parId: Map<number, FreelanceMellow>;
+}
+
+export function indexerFreelances(tous: FreelanceMellow[]): ListeFreelances {
+  return {
+    parEmail: new Map(tous.map((f) => [String(f.email).toLowerCase(), f])),
+    parUuid: new Map(tous.filter((f) => f.uuid).map((f) => [String(f.uuid).toLowerCase(), f])),
+    parId: new Map(tous.filter((f) => f.id).map((f) => [Number(f.id), f])),
+  };
+}
+
+/**
+ * 04/12 : le freelance Mellow d'une ligne suivie, dans la liste lue : par email, sinon par uuid ou id déjà connus
+ * (l'email a pu changer chez Mellow) ; null s'il n'y est pas.
+ */
+export function trouverFreelance(
+  m: { email?: string | null; freelancer_uuid?: string | null; freelancer_id?: number | null },
+  liste: ListeFreelances,
+): FreelanceMellow | null {
+  return liste.parEmail.get(String(m.email ?? "").toLowerCase()) ??
+    (m.freelancer_uuid ? liste.parUuid.get(String(m.freelancer_uuid).toLowerCase()) : undefined) ??
+    (m.freelancer_id ? liste.parId.get(Number(m.freelancer_id)) : undefined) ?? null;
+}
+
+/** 04/12 : rattaché (uuid connu) mais jamais trouvé dans la liste (lu_at nul) : à chercher par email chez Mellow. */
+export function aChercherParEmail(m: { email?: string | null; freelancer_uuid?: string | null; lu_at?: string | null }): boolean {
+  return !!m.freelancer_uuid && !m.lu_at && !!String(m.email ?? "").trim();
+}
+
+/**
+ * 04/12 : l'ordre des lectures de détail de la sync (le plafond par passage laissait toujours les mêmes de côté) :
+ * jamais relus d'abord (moyens_lu_at nul), puis les plus anciennement relus. La sync pose moyens_lu_at à chaque passage
+ * de détail sur la ligne (moyens, infos fiscales ou blocages) : chacun passe à son tour. Tri stable.
+ */
+export function prioriserDetails<T extends { moyens_lu_at?: string | null }>(lignes: T[]): T[] {
+  const cle = (l: T) => {
+    const t = l.moyens_lu_at ? Date.parse(l.moyens_lu_at) : NaN;
+    return Number.isFinite(t) ? t : -Infinity;
+  };
+  return lignes.map((l, i) => ({ l, i })).sort((a, b) => (cle(a.l) - cle(b.l)) || (a.i - b.i)).map((x) => x.l);
+}

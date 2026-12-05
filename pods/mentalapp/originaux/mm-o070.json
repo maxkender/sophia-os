@@ -8,7 +8,13 @@
   "en": "evening habits that decide your tomorrow #eveningroutine #mentalmaxxing #tierlist #selfimprovement",
   "it": "abitudini serali che decidono il tuo domani #routineserale #mentalmaxxing #tierlist #crescitapersonale",
   "tr": "yarınını belirleyen akşam alışkanlıkları #akşamrutini #mentalmaxxing #tierlist #kişiselgelişim",
-  "pt-BR": "hábitos da noite que decidem seu amanhã #rotinanoturna #mentalmaxxing #tierlist #desenvolvimentopessoal"
+  "pt-BR": "hábitos da noite que decidem seu amanhã #rotinanoturna #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "de": "Abendgewohnheiten, die über dein Morgen entscheiden #abendroutine #mentalmaxxing #tierlist #selbstverbesserung",
+  "es": "hábitos de noche que deciden tu mañana #rutinadenoche #mentalmaxxing #tierlist #superacionpersonal",
+  "fr": "les habitudes du soir qui décident de ton lendemain #routinedusoir #mentalmaxxing #tierlist #developpementpersonnel",
+  "hu": "esti szokások, amik eldöntik a holnapod #estirutin #mentalmaxxing #tierlist #önfejlesztés",
+  "pl": "wieczorne nawyki, które decydują o jutrze #wieczornarutyna #mentalmaxxing #tierlist #rozwojosobisty",
+  "ro": "obiceiurile de seară care îți decid ziua de mâine #rutinadeseara #mentalmaxxing #tierlist #dezvoltarepersonala"
  },
  "couverture": {
   "mise": "classique",
@@ -25,19 +31,37 @@
    "en": "tier list of",
    "it": "tier list delle",
    "tr": "tier list:",
-   "pt-BR": "tier list de"
+   "pt-BR": "tier list de",
+   "de": "Tierlist der",
+   "es": "tier list de",
+   "fr": "tier list des",
+   "hu": "tier list:",
+   "pl": "tier list:",
+   "ro": "tier list:"
   },
   "gros": {
    "en": "Evening",
    "it": "abitudini",
    "tr": "akşam",
-   "pt-BR": "hábitos"
+   "pt-BR": "hábitos",
+   "de": "Abend-",
+   "es": "hábitos",
+   "fr": "habitudes",
+   "hu": "esti",
+   "pl": "wieczorne",
+   "ro": "obiceiuri"
   },
   "bas": {
    "en": "habits",
    "it": "serali",
    "tr": "alışkanlıkları",
-   "pt-BR": "da noite"
+   "pt-BR": "da noite",
+   "de": "gewohnheiten",
+   "es": "de noche",
+   "fr": "du soir",
+   "hu": "szokások",
+   "pl": "nawyki",
+   "ro": "de seară"
   },
   "par_langue": {
    "it": {
@@ -73,6 +97,75 @@
       588
      ]
     }
+   },
+   "de": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    }
+   },
+   "fr": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    }
+   },
+   "hu": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7693198322500259090/1",
+     "boite": [
+      265,
+      425,
+      580,
+      815
+     ]
+    }
+   },
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -80,13 +173,25 @@
   "en": "rate my ranking",
   "it": "vota la mia classifica",
   "tr": "sıralamamı puanla",
-  "pt-BR": "avalia meu ranking"
+  "pt-BR": "avalia meu ranking",
+  "de": "bewerte mein Ranking",
+  "es": "califica mi ranking",
+  "fr": "note mon classement",
+  "hu": "értékeld a rangsorom",
+  "pl": "oceń mój ranking",
+  "ro": "notează clasamentul meu"
  },
  "pied": {
   "en": "what’s your last hour like?",
   "it": "com’è la tua ultima ora?",
   "tr": "son saatin nasıl geçiyor?",
-  "pt-BR": "como é sua última hora?"
+  "pt-BR": "como é sua última hora?",
+  "de": "wie sieht deine letzte Stunde aus?",
+  "es": "¿cómo es tu última hora?",
+  "fr": "ta dernière heure, c’est quoi ?",
+  "hu": "milyen az utolsó órád?",
+  "pl": "jak wygląda twoja ostatnia godzina?",
+  "ro": "cum arată ultima ta oră?"
  },
  "rangs": [
   {
@@ -97,7 +202,13 @@
     "en": "sleep comes easy",
     "it": "dormi subito",
     "tr": "kolay uyutur",
-    "pt-BR": "sono vem fácil"
+    "pt-BR": "sono vem fácil",
+    "de": "schläfst sofort",
+    "es": "duermes fácil",
+    "fr": "sommeil facile",
+    "hu": "könnyű alvás",
+    "pl": "łatwy sen",
+    "ro": "adormi ușor"
    },
    "cases": [
     {
@@ -115,7 +226,13 @@
       "en": "a novel",
       "it": "un romanzo",
       "tr": "bir roman",
-      "pt-BR": "um romance"
+      "pt-BR": "um romance",
+      "de": "ein Roman",
+      "es": "una novela",
+      "fr": "un roman",
+      "hu": "egy regény",
+      "pl": "powieść",
+      "ro": "un roman"
      }
     },
     {
@@ -130,7 +247,13 @@
       "en": "herbal tea",
       "it": "tisana",
       "tr": "bitki çayı",
-      "pt-BR": "chá"
+      "pt-BR": "chá",
+      "de": "Kräutertee",
+      "es": "infusión",
+      "fr": "tisane",
+      "hu": "gyógytea",
+      "pl": "herbatka",
+      "ro": "ceai|de plante"
      }
     },
     {
@@ -145,7 +268,13 @@
       "en": "phone|in the kitchen",
       "it": "telefono|in cucina",
       "tr": "telefon|mutfakta",
-      "pt-BR": "celular|na cozinha"
+      "pt-BR": "celular|na cozinha",
+      "de": "Handy|in der Küche",
+      "es": "móvil|en la cocina",
+      "fr": "téléphone|à la cuisine",
+      "hu": "telefon|a konyhában",
+      "pl": "telefon|w kuchni",
+      "ro": "telefonul|în bucătărie"
      }
     }
    ]
@@ -158,7 +287,13 @@
     "en": "strong",
     "it": "forte",
     "tr": "güçlü",
-    "pt-BR": "forte"
+    "pt-BR": "forte",
+    "de": "stark",
+    "es": "fuerte",
+    "fr": "fort",
+    "hu": "erős",
+    "pl": "mocne",
+    "ro": "puternic"
    },
    "cases": [
     {
@@ -173,7 +308,13 @@
       "en": "hot shower",
       "it": "doccia calda",
       "tr": "sıcak duş",
-      "pt-BR": "banho quente"
+      "pt-BR": "banho quente",
+      "de": "warme Dusche",
+      "es": "ducha caliente",
+      "fr": "douche chaude",
+      "hu": "meleg zuhany",
+      "pl": "ciepły prysznic",
+      "ro": "duș cald"
      }
     },
     {
@@ -188,7 +329,13 @@
       "en": "short walk",
       "it": "passeggiata",
       "tr": "kısa yürüyüş",
-      "pt-BR": "caminhada"
+      "pt-BR": "caminhada",
+      "de": "kurzer Spaziergang",
+      "es": "paseo corto",
+      "fr": "petite marche",
+      "hu": "rövid séta",
+      "pl": "krótki spacer",
+      "ro": "o plimbare|scurtă"
      }
     },
     {
@@ -203,7 +350,13 @@
       "en": "stretching",
       "it": "stretching",
       "tr": "esneme",
-      "pt-BR": "alongamento"
+      "pt-BR": "alongamento",
+      "de": "Dehnen",
+      "es": "estirar",
+      "fr": "étirements",
+      "hu": "nyújtás",
+      "pl": "rozciąganie",
+      "ro": "stretching"
      }
     },
     {
@@ -218,7 +371,13 @@
       "en": "3 goals|for tomorrow",
       "it": "3 obiettivi|per domani",
       "tr": "yarın için|3 hedef",
-      "pt-BR": "3 metas|pra amanhã"
+      "pt-BR": "3 metas|pra amanhã",
+      "de": "3 Ziele|für morgen",
+      "es": "3 metas|para mañana",
+      "fr": "3 objectifs|pour demain",
+      "hu": "3 cél|holnapra",
+      "pl": "3 cele|na jutro",
+      "ro": "3 obiective|pentru mâine"
      }
     }
    ]
@@ -231,7 +390,13 @@
     "en": "good",
     "it": "bene",
     "tr": "iyi",
-    "pt-BR": "bom"
+    "pt-BR": "bom",
+    "de": "gut",
+    "es": "bien",
+    "fr": "bien",
+    "hu": "jó",
+    "pl": "dobre",
+    "ro": "bine"
    },
    "cases": [
     {
@@ -246,7 +411,13 @@
       "en": "light dinner",
       "it": "cena leggera",
       "tr": "hafif akşam|yemeği",
-      "pt-BR": "jantar leve"
+      "pt-BR": "jantar leve",
+      "de": "leichtes Abendessen",
+      "es": "cena ligera",
+      "fr": "dîner léger",
+      "hu": "könnyű vacsora",
+      "pl": "lekka kolacja",
+      "ro": "cină ușoară"
      }
     },
     {
@@ -261,7 +432,13 @@
       "en": "slow music",
       "it": "musica lenta",
       "tr": "yavaş müzik",
-      "pt-BR": "música calma"
+      "pt-BR": "música calma",
+      "de": "ruhige Musik",
+      "es": "música lenta",
+      "fr": "musique calme",
+      "hu": "lassú zene",
+      "pl": "spokojna muzyka",
+      "ro": "muzică|liniștită"
      }
     },
     {
@@ -276,7 +453,13 @@
       "en": "pet cuddles",
       "it": "coccole|al gatto",
       "tr": "kedi|sevmek",
-      "pt-BR": "carinho|no pet"
+      "pt-BR": "carinho|no pet",
+      "de": "Haustier|kuscheln",
+      "es": "mimos|a tu mascota",
+      "fr": "câlins|à l’animal",
+      "hu": "kisállat|simogatás",
+      "pl": "przytulanie|zwierzaka",
+      "ro": "îmbrățișări|cu animalul"
      }
     },
     {
@@ -291,7 +474,13 @@
       "en": "a chess|puzzle",
       "it": "un puzzle|di scacchi",
       "tr": "satranç|bulmacası",
-      "pt-BR": "um desafio|de xadrez"
+      "pt-BR": "um desafio|de xadrez",
+      "de": "ein Schach-|rätsel",
+      "es": "un problema|de ajedrez",
+      "fr": "un problème|d’échecs",
+      "hu": "sakk-|feladvány",
+      "pl": "zadanie|szachowe",
+      "ro": "un puzzle|de șah"
      }
     }
    ]
@@ -304,7 +493,13 @@
     "en": "depends",
     "it": "dipende",
     "tr": "duruma göre",
-    "pt-BR": "depende"
+    "pt-BR": "depende",
+    "de": "kommt drauf an",
+    "es": "depende",
+    "fr": "ça dépend",
+    "hu": "attól függ",
+    "pl": "zależy",
+    "ro": "depinde"
    },
    "cases": [
     {
@@ -319,7 +514,13 @@
       "en": "one episode",
       "it": "un episodio",
       "tr": "bir bölüm",
-      "pt-BR": "um episódio"
+      "pt-BR": "um episódio",
+      "de": "eine Folge",
+      "es": "un episodio",
+      "fr": "un épisode",
+      "hu": "egy rész",
+      "pl": "jeden odcinek",
+      "ro": "un episod"
      }
     },
     {
@@ -334,7 +535,13 @@
       "en": "podcast|in bed",
       "it": "podcast|a letto",
       "tr": "yatakta|podcast",
-      "pt-BR": "podcast|na cama"
+      "pt-BR": "podcast|na cama",
+      "de": "Podcast|im Bett",
+      "es": "pódcast|en la cama",
+      "fr": "podcast|au lit",
+      "hu": "podcast|az ágyban",
+      "pl": "podcast|w łóżku",
+      "ro": "podcast|în pat"
      }
     },
     {
@@ -349,7 +556,13 @@
       "en": "late snack",
       "it": "spuntino|tardivo",
       "tr": "gece|atıştırması",
-      "pt-BR": "lanche tarde"
+      "pt-BR": "lanche tarde",
+      "de": "später Snack",
+      "es": "picoteo tarde",
+      "fr": "grignotage tard",
+      "hu": "késői nasi",
+      "pl": "późna przekąska",
+      "ro": "gustare|târzie"
      }
     },
     {
@@ -364,7 +577,13 @@
       "en": "8pm nap",
       "it": "pisolino|alle 20",
       "tr": "20.00’de|şekerleme",
-      "pt-BR": "cochilo|às 20h"
+      "pt-BR": "cochilo|às 20h",
+      "de": "Nickerchen|um 20 Uhr",
+      "es": "siesta|a las 8",
+      "fr": "sieste à 20h",
+      "hu": "szundi|este 8-kor",
+      "pl": "drzemka|o 20",
+      "ro": "pui de somn|la 20:00"
      }
     }
    ]
@@ -377,7 +596,13 @@
     "en": "costs you",
     "it": "ti costa",
     "tr": "sana pahalıya",
-    "pt-BR": "te custa caro"
+    "pt-BR": "te custa caro",
+    "de": "kostet dich",
+    "es": "te cuesta",
+    "fr": "te coûte",
+    "hu": "megfizetsz érte",
+    "pl": "kosztuje cię",
+    "ro": "te costă"
    },
    "cases": [
     {
@@ -392,7 +617,13 @@
       "en": "evening coffee",
       "it": "caffè serale",
       "tr": "akşam kahvesi",
-      "pt-BR": "café à noite"
+      "pt-BR": "café à noite",
+      "de": "Kaffee am Abend",
+      "es": "café de noche",
+      "fr": "café du soir",
+      "hu": "esti kávé",
+      "pl": "wieczorna kawa",
+      "ro": "cafea|seara"
      }
     },
     {
@@ -407,7 +638,13 @@
       "en": "one more|match",
       "it": "un’altra|partita",
       "tr": "bir maç|daha",
-      "pt-BR": "mais uma|partida"
+      "pt-BR": "mais uma|partida",
+      "de": "noch eine|Runde",
+      "es": "una partida|más",
+      "fr": "encore|une partie",
+      "hu": "még egy|meccs",
+      "pl": "jeszcze|jeden mecz",
+      "ro": "încă|un meci"
      }
     },
     {
@@ -422,7 +659,13 @@
       "en": "youtube|in bed",
       "it": "youtube|a letto",
       "tr": "yatakta|youtube",
-      "pt-BR": "youtube|na cama"
+      "pt-BR": "youtube|na cama",
+      "de": "YouTube|im Bett",
+      "es": "youtube|en la cama",
+      "fr": "youtube|au lit",
+      "hu": "youtube|az ágyban",
+      "pl": "youtube|w łóżku",
+      "ro": "youtube|în pat"
      }
     },
     {
@@ -437,7 +680,13 @@
       "en": "midnight|takeout",
       "it": "delivery|a mezzanotte",
       "tr": "gece yarısı|sipariş",
-      "pt-BR": "delivery|à meia-noite"
+      "pt-BR": "delivery|à meia-noite",
+      "de": "Lieferdienst|um Mitternacht",
+      "es": "delivery|a medianoche",
+      "fr": "livraison|à minuit",
+      "hu": "éjféli|rendelés",
+      "pl": "jedzenie|o północy",
+      "ro": "mâncare la|miezul nopții"
      }
     }
    ]
@@ -451,7 +700,13 @@
    "en": "ruins tomorrow",
    "it": "rovina domani",
    "tr": "yarını mahveder",
-   "pt-BR": "estraga amanhã"
+   "pt-BR": "estraga amanhã",
+   "de": "ruiniert morgen",
+   "es": "arruina mañana",
+   "fr": "ruine demain",
+   "hu": "tönkreteszi a holnapot",
+   "pl": "rujnuje jutro",
+   "ro": "îți strică mâine"
   },
   "cases": [
    {
@@ -466,7 +721,13 @@
      "en": "reels in bed",
      "it": "reel a letto",
      "tr": "yatakta reels",
-     "pt-BR": "reels na cama"
+     "pt-BR": "reels na cama",
+     "de": "Reels im Bett",
+     "es": "reels en la cama",
+     "fr": "reels au lit",
+     "hu": "reels az ágyban",
+     "pl": "reelsy w łóżku",
+     "ro": "reels în pat"
     }
    },
    {
@@ -481,7 +742,13 @@
      "en": "doomscrolling",
      "it": "doomscrolling",
      "tr": "doomscrolling",
-     "pt-BR": "doomscrolling"
+     "pt-BR": "doomscrolling",
+     "de": "Doomscrolling",
+     "es": "doomscrolling",
+     "fr": "doomscrolling",
+     "hu": "doomscrolling",
+     "pl": "doomscrolling",
+     "ro": "doomscrolling"
     }
    },
    {
@@ -496,7 +763,13 @@
      "en": "betting apps",
      "it": "app di scommesse",
      "tr": "bahis|uygulamaları",
-     "pt-BR": "apps de aposta"
+     "pt-BR": "apps de aposta",
+     "de": "Wett-Apps",
+     "es": "apps de apuestas",
+     "fr": "applis de paris",
+     "hu": "fogadós appok",
+     "pl": "bukmacherka",
+     "ro": "aplicații|de pariuri"
     }
    },
    {
@@ -511,10 +784,16 @@
      "en": "your option|(comment)",
      "it": "la tua scelta|(commenta)",
      "tr": "senin seçimin|(yorum yap)",
-     "pt-BR": "sua opção|(comenta)"
+     "pt-BR": "sua opção|(comenta)",
+     "de": "deine Wahl|(kommentiere)",
+     "es": "tu opción|(comenta)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te tipped|(kommenteld)",
+     "pl": "twój wybór|(skomentuj)",
+     "ro": "alegerea ta|(comentează)"
     }
    }
   ]
  },
- "notes": "routine du 17/11 (règle « Variété et volume ») : déclinaison G1 de mm-o023 (« tier list of Evening habits »), parent Sophia 39a0ed92. Langues en, it, tr, pt-BR seulement, couverture propre à chaque langue (en : moine au skate, tr : moine sur la voiture, it : collage du pape DJ, pt-BR : silhouette aura). cta A. Refusé le 17/11 (accroche_voisine avec « tier list of Weekend habits ») : à déposer demain."
+ "notes": "routine du 17/11 (règle « Variété et volume ») : déclinaison G1 de mm-o023 (« tier list of Evening habits »), parent Sophia 39a0ed92. Langues en, it, tr, pt-BR seulement, couverture propre à chaque langue (en : moine au skate, tr : moine sur la voiture, it : collage du pape DJ, pt-BR : silhouette aura). cta A. Refusé le 17/11 (accroche_voisine avec « tier list of Weekend habits ») : à déposer demain. Rattrapage du 19/11 (de, es, fr, hu, pl), couverture propre à chaque langue. Rattrapage du 29/11 : ro (textes traduits par un sous-agent, relus sur la planche)."
 }

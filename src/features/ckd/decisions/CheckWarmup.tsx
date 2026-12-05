@@ -54,8 +54,9 @@ const jourHeure = (iso: string | null | undefined) =>
 const jour = (iso: string | null | undefined) =>
   iso ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
 
-const CHOIX: readonly ChoixDimanche[] = ["keep", "mardi", "reporter", "kill"];
-// Parcours Ruul (point 8) : « Start Tuesday » et « Postpone » sont pour Upwork seulement ; un posteur Ruul (ou Mellow, 03/12)
+// 04/12 (Max) : plus de « Start Tuesday » (tout le monde commence lundi). Un Start Tuesday déjà noté reste affiché.
+const CHOIX: readonly ChoixDimanche[] = ["keep", "reporter", "kill"];
+// Parcours Ruul (point 8) : « Postpone » est pour Upwork seulement ; un posteur Ruul (ou Mellow, 03/12)
 // pas prêt passe tout seul au lundi suivant (moteur du parcours Ruul).
 const CHOIX_RUUL: readonly ChoixDimanche[] = ["keep", "kill"];
 const CODES: readonly CodeKill[] = ["stop", "retrait", "rien_fait", "autre"];
@@ -259,6 +260,11 @@ function Ligne({
       </TCell>
       <TCell className={TD}>
         <div className="flex flex-wrap gap-1" data-choix={b.choix}>
+          {b.choix === "mardi" && (
+            <Button size="sm" variant="default" aria-pressed disabled data-testid="choix-mardi-historique">
+              {t(`${P}.v2.choix.mardi`)}
+            </Button>
+          )}
           {(ruul ? CHOIX_RUUL : CHOIX).map((k) => (
             <Button
               key={k}
@@ -294,7 +300,11 @@ function Ligne({
           </div>
         )}
         <p className="mt-1 text-muted-foreground" data-testid="choix-etat">
-          {change ? t(`${P}.v2.aValider`) : prevu ? t(`${P}.prevu.${enregistre}`) : t(`${P}.source.${c?.source ?? "manuel"}`, { date: jourHeure(c?.decide_at ?? l.decide_at) })}
+          {change
+            ? t(`${P}.v2.aValider`)
+            : prevu
+              ? t(`${P}.prevu.${enregistre === "keep" && l.groupe !== "ok" ? "keepPasPret" : enregistre}`)
+              : t(`${P}.source.${c?.source ?? "manuel"}`, { date: jourHeure(c?.decide_at ?? l.decide_at) })}
         </p>
       </TCell>
     </TRow>
@@ -334,7 +344,7 @@ export function CheckWarmup() {
     if (brouillons[l.poster_id]) return brouillons[l.poster_id]!;
     const r = ctx(l.poster_id)?.ctx.retrait ?? null;
     const enregistre = choisirLigne(l);
-    // STOP / retrait : Kill pré-coché (même avec le Keep « garde-fou » noté pour bloquer le Start Tuesday automatique).
+    // STOP / retrait : Kill pré-coché (même avec un Keep déjà noté).
     if (r) return { choix: "kill", code: codeRetrait(r) ?? "", detail: r.texte.slice(0, 120) };
     return { choix: enregistre.choix, code: "", detail: "" };
   };

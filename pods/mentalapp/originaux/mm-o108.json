@@ -1,0 +1,527 @@
+{
+ "id": "mm-o108",
+ "titre": "How to stop overthinking",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to stop overthinking, ranked by what actually works #overthinking #mentalmaxxing #tierlist #mentalhealth",
+  "it": "come smettere di pensare troppo, in base a cosa funziona #overthinking #mentalmaxxing #tierlist #mente",
+  "pt-BR": "como parar de pensar demais, pelo que funciona #ansiedade #mentalmaxxing #tierlist #mente",
+  "pl": "jak przestać myśleć za dużo, według tego, co działa #overthinking #mentalmaxxing #tierlist #głowa"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7692474077684059400/1",
+   "boite": [
+    290,
+    430,
+    520,
+    500
+   ]
+  },
+  "haut": {
+   "en": "how to stop",
+   "it": "come smettere",
+   "pt-BR": "como parar",
+   "pl": "jak przestać"
+  },
+  "gros": {
+   "en": "overthinking",
+   "it": "di pensare",
+   "pt-BR": "de pensar",
+   "pl": "myśleć"
+  },
+  "bas": {
+   "en": "(for real)",
+   "it": "troppo",
+   "pt-BR": "demais",
+   "pl": "za dużo"
+  },
+  "edition": {
+   "en": "quiet mind edition",
+   "it": "edizione mente calma",
+   "pt-BR": "edição mente calma",
+   "pl": "edycja spokojna głowa"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7690401294120389889/1",
+     "boite": [
+      280,
+      50,
+      520,
+      430
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my fixes",
+  "it": "vota i miei rimedi",
+  "pt-BR": "avalia meus truques",
+  "pl": "oceń moje sposoby"
+ },
+ "pied": {
+  "en": "what do you overthink the most?",
+  "it": "su cosa pensi troppo?",
+  "pt-BR": "no que você mais pensa demais?",
+  "pl": "nad czym myślisz za dużo?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "quiets your mind",
+    "it": "calma la mente",
+    "pt-BR": "acalma a mente",
+    "pl": "wycisza głowę"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "it": "una lunga|passeggiata",
+      "pt-BR": "caminhada longa|lá fora",
+      "pl": "długi spacer|na dworze"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "a day|without phone",
+      "it": "un giorno|senza telefono",
+      "pt-BR": "um dia|sem celular",
+      "pl": "dzień|bez telefonu"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "it": "pesi",
+      "pt-BR": "musculação",
+      "pl": "siłka"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "it": "funziona",
+    "pt-BR": "funciona",
+    "pl": "działa"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "it": "meditazione",
+      "pt-BR": "meditação",
+      "pl": "medytacja"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "it": "doccia fredda",
+      "pt-BR": "banho gelado",
+      "pl": "zimny prysznic"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "it": "cucinare",
+      "pt-BR": "cozinhar",
+      "pl": "gotowanie"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "it": "coccole|al gatto",
+      "pt-BR": "carinho|no pet",
+      "pl": "przytulanie|zwierzaka"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "it": "aiuta",
+    "pt-BR": "ajuda",
+    "pl": "pomaga"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "it": "musica",
+      "pt-BR": "música",
+      "pl": "muzyka"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "a good book",
+      "it": "un buon libro",
+      "pt-BR": "um bom livro",
+      "pl": "dobra książka"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "it": "pisolino|di 20 min",
+      "pt-BR": "cochilo de|20 min",
+      "pl": "drzemka|20 min"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      910,
+      895,
+      86,
+      132
+     ],
+     "t": {
+      "en": "chess",
+      "it": "scacchi",
+      "pt-BR": "xadrez",
+      "pl": "szachy"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "it": "poco",
+    "pt-BR": "pouco",
+    "pl": "ledwo"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "lofi playlists",
+      "it": "playlist lofi",
+      "pt-BR": "playlists lofi",
+      "pl": "playlisty lofi"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "it": "tè",
+      "pt-BR": "um chá",
+      "pl": "herbata"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "it": "un film",
+      "pt-BR": "um filme",
+      "pl": "film"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "it": "dormire tanto",
+      "pt-BR": "dormir|até tarde",
+      "pl": "odsypianie"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes it worse",
+    "it": "peggiora",
+    "pt-BR": "piora",
+    "pl": "pogarsza"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "coffee",
+      "it": "caffè",
+      "pt-BR": "café",
+      "pl": "kawa"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "it": "chat|di gruppo",
+      "pt-BR": "grupos|de conversa",
+      "pl": "czaty|grupowe"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking|the news",
+      "it": "leggere|le news",
+      "pt-BR": "checar|notícias",
+      "pl": "czytanie|newsów"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "it": "spuntino|tardivo",
+      "pt-BR": "lanche|de madrugada",
+      "pl": "nocna|przekąska"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "spiral",
+   "it": "spirale",
+   "pt-BR": "espiral",
+   "pl": "spirala"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "it": "scrollare alle 3",
+     "pt-BR": "scroll às 3h",
+     "pl": "scroll|o 3 w nocy"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "it": "reel a letto",
+     "pt-BR": "reels na cama",
+     "pl": "reels w łóżku"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "it": "app di scommesse",
+     "pt-BR": "apps de aposta",
+     "pl": "bukmacherka"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "pl": "twój typ|(skomentuj)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 27/11 : full test, accroche « how to X », thème overthinking. Langues en, it, pt-BR, pl ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

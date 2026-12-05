@@ -1,5 +1,6 @@
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
+import { useTranslation } from "react-i18next";
 import { Ban, ShieldAlert } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -8,6 +9,8 @@ import { useAuth } from "@/features/auth/AuthContext";
 import { aDejaPublie, etatOnboarding, mesNudges, mesReviewsNonVues } from "@/features/moteur/api";
 import { cn } from "@/lib/utils";
 
+import { type ManqueSetup, manqueSetup, texteAvantPremierPost } from "./avantPremierPost";
+import { lireMonWarmup } from "./cinqEtapesApi";
 import {
   checklistFaite,
   manquants,
@@ -37,12 +40,17 @@ export function ChecklistPremierPost() {
 
 function ChecklistSiNouveau({ uid }: { uid: string }) {
   const [faite, setFaite] = React.useState(() => checklistFaite(uid));
-  const publie = useQuery({ queryKey: ["a-deja-publie"], queryFn: aDejaPublie, enabled: !faite });
-  const onboarding = useQuery({ queryKey: ["onboarding-etat"], queryFn: etatOnboarding, enabled: !faite });
-  const reviews = useQuery({ queryKey: ["mes-reviews"], queryFn: mesReviewsNonVues, enabled: !faite });
-  const nudges = useQuery({ queryKey: ["mes-nudges"], queryFn: mesNudges, enabled: !faite });
+  // 04/12 : l'avertissement « Before starting » (installation pas finie) passe avant la checklist, une fois par ouverture,
+  // même si la checklist a déjà été remplie sur ce navigateur (les follows réels comptent, pas les réponses).
+  const [averti, setAverti] = React.useState(false);
+  const publie = useQuery({ queryKey: ["a-deja-publie"], queryFn: aDejaPublie });
+  const nouveau = publie.data === false;
+  const onboarding = useQuery({ queryKey: ["onboarding-etat"], queryFn: etatOnboarding, enabled: nouveau });
+  const reviews = useQuery({ queryKey: ["mes-reviews"], queryFn: mesReviewsNonVues, enabled: nouveau });
+  const nudges = useQuery({ queryKey: ["mes-nudges"], queryFn: mesNudges, enabled: nouveau });
+  const warmup = useQuery({ queryKey: ["mon-warmup"], queryFn: lireMonWarmup, enabled: nouveau });
 
-  if (faite || publie.data !== false) return null;
+  if (!nouveau) return null;
   const apres =
     onboarding.isPending ||
     onboarding.data?.vu === false ||
@@ -52,6 +60,14 @@ function ChecklistSiNouveau({ uid }: { uid: string }) {
     (nudges.data?.length ?? 0) > 0;
   if (apres) return null;
 
+  if (!averti) {
+    // Une lecture ratée n'avertit pas : c'est un garde-fou, pas un contrôle.
+    if (warmup.isPending) return null;
+    const manque = manqueSetup(warmup.data);
+    if (manque) return <AvertissementPremierPost manque={manque} onVu={() => setAverti(true)} />;
+  }
+  if (faite) return null;
+
   return (
     <ChecklistPremierPostDialog
       onTermine={() => {
@@ -59,6 +75,27 @@ function ChecklistSiNouveau({ uid }: { uid: string }) {
         setFaite(true);
       }}
     />
+  );
+}
+
+/** 04/12 (Max) : « Before starting » : ce qui manque encore, puis « Got it, continue ». Ni minuteur ni blocage. */
+export function AvertissementPremierPost({ manque, onVu }: { manque: ManqueSetup; onVu: () => void }) {
+  const { t } = useTranslation();
+  return (
+    <Dialog open onOpenChange={(o) => !o && onVu()}>
+      <DialogPopup className="max-w-lg" data-testid="avant-premier-post">
+        <DialogPanel className="space-y-4 p-6">
+          <div className="flex items-start gap-3">
+            <ShieldAlert className="size-7 shrink-0 text-warning" />
+            <DialogTitle className="font-extrabold text-xl leading-tight">{t("posts.avantPremierPost.titre")}</DialogTitle>
+          </div>
+          <p className="font-semibold text-base leading-relaxed">{texteAvantPremierPost(manque, t)}</p>
+          <Button size="lg" className="w-full" onClick={onVu}>
+            {t("posts.avantPremierPost.bouton")}
+          </Button>
+        </DialogPanel>
+      </DialogPopup>
+    </Dialog>
   );
 }
 

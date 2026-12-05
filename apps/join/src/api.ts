@@ -54,8 +54,17 @@ export type Paie = "mellow" | "ruul";
 export const paieDuPays = (pays: string | null | undefined): Paie => (String(pays ?? "").trim().toUpperCase() === "US" ? "ruul" : "mellow");
 /** La plateforme de paie d'un candidat (une API plus ancienne ne la renvoie pas : le pays décide). */
 export const paieDe = (moi: Pick<Moi, "paie" | "candidature">): Paie => moi.paie ?? paieDuPays(moi.candidature.pays);
-/** Mellow refuse un email avec « + » ou « - » avant le @. */
-export const emailRefuseParMellow = (email: string): boolean => /[+-]/.test(email.split("@")[0] ?? "");
+/**
+ * Mellow refuse un email avec « + » ou « - » avant le @, et les adresses Outlook / Hotmail / Live / MSN (04/12 :
+ * le premier mot du domaine, toute extension : outlook.fr, hotmail.co.uk… ; jamais olive.com).
+ */
+export const emailRefuseParMellow = (email: string): boolean => {
+  const e = email.trim().toLowerCase();
+  const at = e.lastIndexOf("@");
+  if (/[+-]/.test(at >= 0 ? e.slice(0, at) : e)) return true;
+  const domaine = at >= 0 ? e.slice(at + 1) : "";
+  return domaine.includes(".") && ["outlook", "hotmail", "live", "msn"].includes(domaine.split(".")[0]);
+};
 
 export interface Moi {
   mode: string;

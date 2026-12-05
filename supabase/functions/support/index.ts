@@ -5,6 +5,8 @@ import { CANAL_TICKETS, erreurTicket, promptContexte, texteTicket } from "../_sh
 import { emailReel, jetonValide, lireEmailsBrevo, texteReponseEmail } from "../_shared/email_entrant.ts";
 import { lienMotDePasse, refusMotDePasseUpwork } from "../_shared/lien_mot_de_passe.ts";
 import { envoyerEmailSite, rendreEmailRuul } from "../_shared/ruul.ts";
+import { v2Actif } from "../_shared/relances_v2.ts";
+import { lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { type CasFin, estDemandePosteur, OBJET_FIN, raisonFixe, texteCompteArrete, texteFin } from "../_shared/fin_collaboration.ts";
 import { type RapportSamedi, samediDe, texteRapportSamedi } from "../_shared/rapport_samedi.ts";
 import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
@@ -1211,6 +1213,8 @@ async function nudgeJeudiRuul(db: Db, lundi: string, comptes: string[], simuler:
   if (!ids.length) return { ok: true, envoyes: 0, deja: 0, erreurs: [] };
   const { data: pause } = await db.rpc("automation_en_pause");
   if (pause === true && !simuler) return { ok: false, error: "automatisation en pause : rien n'est parti" };
+  // 04/12 (Max) : relances v2 sur on : plus de nudge « performance » du jeudi (le rappel du jour à 18 h le remplace).
+  if (!simuler && v2Actif(await lireRelancesV2(db))) return { ok: false, error: "relances v2 : plus de nudge du jeudi (réglage relances_v2)" };
   const { data, error } = await db.rpc("jeudi_nudges_ruul", { p_lundi: lundi, p_comptes: ids });
   if (error) throw new Error(error.message);
   const bilan = { envoyes: 0, deja: 0, email: 0, slack: 0, bandeau: 0, sans_canal: 0, erreurs: [] as string[], exemples: [] as { langue: string | null; texte: string }[] };

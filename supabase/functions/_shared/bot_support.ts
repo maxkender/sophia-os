@@ -482,3 +482,18 @@ export function raisonIncertain(d: Pick<DecisionBot, "niveau" | "reponse" | "ris
   if (d.reponse !== TEXTE_ON_VERIFIE && !ON_VERIFIE.test(d.reponse)) return null;
   return `le bot n'avait pas de réponse sûre${d.raison ? ` (${d.raison.slice(0, 200)})` : ""}`;
 }
+
+/** Un réglage { mode: "on" } (ou true) : allumé ; tout le reste (absent, { mode: "off" }…) : éteint. */
+export const modeAllume = (v: unknown) => v === true || (!!v && typeof v === "object" && (v as { mode?: unknown }).mode === "on");
+
+/**
+ * 05/12 (Max, réglage support_incertain_max, éteint par défaut) : le bot n'est pas sûr (raisonIncertain) et la demande
+ * irait à Adrien : elle va à Max (niveau « max » : le cron WhatsApp de Max la lui envoie, il répond en citant le code).
+ * Le posteur garde seulement « We're checking » (jamais de réponse inventée). Modifie `d` ; rend true s'il l'a passée.
+ */
+export function incertainVersMax(d: DecisionBot, allume: boolean): boolean {
+  if (!allume || d.niveau !== "adrien" || !raisonIncertain(d)) return false;
+  d.niveau = "max";
+  d.raison = `${d.raison} (pas sûr : à Max, réglage support_incertain_max)`.trim();
+  return true;
+}

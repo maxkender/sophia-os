@@ -63,7 +63,7 @@ import {
 } from "../_shared/controle.ts";
 import {
   type ActionBot, appliquerGardeFous, type DecisionBot, lireDecision, lireTop10, plainteSansDonnees, promptBot, promptTop10, signer, type SourceBot, testOk, TEXTE_ON_VERIFIE, type Top10,
-  accuseReception, raisonIncertain, sansRenvoiSlack, texteBugMax, texteListeAdrien, texteTop10,
+  accuseReception, incertainVersMax, modeAllume, raisonIncertain, sansRenvoiSlack, texteBugMax, texteListeAdrien, texteTop10,
 } from "../_shared/bot_support.ts";
 import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import {
@@ -592,6 +592,8 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
     const b = await cerveau(db, f, questionProbleme(categorie, texte, v), ctx);
     brouillon = b.brouillon;
     niveau = v?.verdict === "probleme_confirme" ? "max" : v?.verdict === "pas_de_probleme" && b.sur ? "bot" : "adrien";
+    // 05/12 (Max, réglage support_incertain_max éteint par défaut) : paiement sans verdict clair : à Max, pas à Adrien.
+    if (niveau === "adrien" && await reglageMode(db, "support_incertain_max")) niveau = "max";
     if (niveau === "bot") reponseBot = signer(b.reponse, (b as { langue?: string | null }).langue ?? null);
   } else {
     const r = await deciderBot(db, { message: `[${categorie}] ${texte}`, source: "help", poster, profil: null, canal: "help" });
@@ -627,7 +629,7 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
       niveau, risque: d?.risque ?? [], action_faite: action, raison: d?.raison ?? v?.phrase ?? null, langue: d?.langue ?? null,
       ...(niveau === "bot" ? { statut: "bot" } : {}),
       // 05/12 (Max, 0967) : paiement sans verdict clair : le bot n'était pas sûr (récap support de Max).
-      ...(categorie === "paiement" && niveau === "adrien"
+      ...(categorie === "paiement" && niveau !== "bot" && v?.verdict !== "probleme_confirme"
         ? { incertain_at: new Date().toISOString(), incertain_pourquoi: `verdict de paie : ${v ? `${v.verdict} (${v.phrase.slice(0, 200)})` : "aucun"}` }
         : {}),
     }).eq("id", res.id);
@@ -920,6 +922,9 @@ async function deciderBot(
   }
   // 17/11 (Max) : les cas à réponse fixe, la vraie situation (arrêt / kill), l'écart dashboard, l'escalade utile.
   const plan = await appliquerRegles(db, { message: o.message, poster: o.poster, plateforme, etat, decision: finale, historique: entree.historique, simulation: !!o.simulation, source: o.source });
+  // 05/12 (Max) : le bot n'est pas sûr : au lieu d'Adrien, la demande va à Max (WhatsApp, cron max_problemes).
+  // Derrière le réglage support_incertain_max (éteint par défaut) ; le posteur garde « We're checking ».
+  if (finale.niveau === "adrien" && raisonIncertain(finale)) incertainVersMax(finale, await reglageMode(db, "support_incertain_max"));
   // 05/12 (boucle dashboard ↔ Slack) : une demande du dashboard se règle sur le dashboard, réponses fixes comprises.
   if (o.source !== "slack_salon") finale.reponse = sansRenvoiSlack(finale.reponse, { message: o.message, categorie: finale.categorie, action: finale.action });
   const regle = finale.regle ? (entree.catalogue.find((c) => c.id === finale.regle)?.question ?? finale.regle) : null;
@@ -1390,6 +1395,12 @@ async function doublesDemarrages(db: Db, simuler: boolean) {
 }
 
 const TEXTE_FIN_IMMEDIAT = "We're ending our collaboration today, thank you for your understanding.";
+
+/** 05/12 : un réglage { mode: "on" } ; tout le reste (absent, { mode: "off" }) : éteint. Ne lève pas. */
+async function reglageMode(db: Db, cle: string): Promise<boolean> {
+  const { data } = await db.from("reglages").select("valeur").eq("cle", cle).maybeSingle();
+  return modeAllume(data?.valeur);
+}
 
 async function reglageVrai(db: Db, cle: string): Promise<boolean> {
   const { data } = await db.from("reglages").select("valeur").eq("cle", cle).maybeSingle();

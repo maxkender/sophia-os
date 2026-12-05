@@ -187,3 +187,25 @@ Deno.test("05/12 : le bot pas sûr (« We're checking » sans risque d'argent, d
   assertEquals(raisonIncertain({ ...base, ecart_dashboard: true }), null);
   assertEquals(raisonIncertain({ ...base, bug_cle: "mark_as_published_erreur" }), null);
 });
+
+Deno.test("05/12 : bot pas sûr → Max seulement avec le réglage support_incertain_max allumé", async () => {
+  const { incertainVersMax, modeAllume, TEXTE_ON_VERIFIE } = await import("./bot_support.ts");
+  const d = () => ({ langue: "en", categorie: "autre", personnel: false, reponse: TEXTE_ON_VERIFIE, action: null, action_valeur: null,
+    niveau: "adrien" as const, regle: null, risque: [], raison: "aucune règle" });
+  const eteint = d();
+  assertEquals(incertainVersMax(eteint, false), false);
+  assertEquals(eteint.niveau, "adrien");
+  const allume = d();
+  assertEquals(incertainVersMax(allume, true), true);
+  assertEquals(allume.niveau, "max");
+  assertEquals(allume.reponse, TEXTE_ON_VERIFIE);
+  assertStringIncludes(allume.raison, "support_incertain_max");
+  const sure = { ...d(), reponse: "Your payment was sent on Monday." };
+  assertEquals(incertainVersMax(sure, true), false);
+  const bot = { ...d(), niveau: "bot" as const };
+  assertEquals(incertainVersMax(bot, true), false);
+  assertEquals(modeAllume({ mode: "on" }), true);
+  assertEquals(modeAllume({ mode: "off" }), false);
+  assertEquals(modeAllume(null), false);
+  assertEquals(modeAllume("on"), false);
+});

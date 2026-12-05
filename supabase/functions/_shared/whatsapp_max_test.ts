@@ -144,3 +144,29 @@ Deno.test("vendredi : 10 h à Paris seulement", () => {
   assert(!estVendrediDix({ isoJour: 5, heure: 9 }));
   assert(!estVendrediDix({ isoJour: 4, heure: 10 }));
 });
+
+Deno.test("05/12 récap : réglage éteint par défaut, heures 9 h et 18 h, signatures stables", async () => {
+  const { lireReglageRecap, signatureLigneRecap, signatureRecap, texteRecap, emojiProbleme } = await import("./whatsapp_max.ts");
+  assertEquals(lireReglageRecap(null).actif, false);
+  assertEquals(lireReglageRecap({ mode: "off" }).actif, false);
+  assertEquals(lireReglageRecap({ mode: "on" }), { actif: true, heures: [9, 18], maxLignes: 20 });
+  assertEquals(lireReglageRecap({ mode: "on", heures: [8, "x", 25], max_lignes: 99 }), { actif: true, heures: [8], maxLignes: 30 });
+  assertEquals(signatureRecap("2026-12-05", 9), "recap:2026-12-05:9");
+  assertEquals(signatureLigneRecap("d1", "pas_regle", "2026-12-05T08:00:00Z"), "recap:pas_regle:d1:2026-12-05T08:00:00Z");
+  assert(signatureLigneRecap("d1", "pas_regle", "a") !== signatureLigneRecap("d1", "incertain", "a"));
+  assertEquals(emojiProbleme("recap"), "🧾");
+  const t = texteRecap("P40", {
+    heure: 18, autres: 2, lien: "https://os.example/admin/auto/support",
+    lignes: [
+      { code: "P41", genre: "pas_regle", resume: "paiement · mellow · help : still not paid" },
+      { code: "P42", genre: "incertain", resume: "autre · upwork · slack_salon : question sans règle" },
+    ],
+  });
+  assert(t.startsWith("🧾 P40 · Récap support de 18 h : 4 demande(s)"));
+  assert(t.indexOf("Pas réglé selon le posteur") < t.indexOf("• P41"));
+  assert(t.indexOf("Le bot n'était pas sûr") < t.indexOf("• P42"));
+  assert(t.includes("+ 2 autre(s)"));
+  assert(t.length <= 3900);
+  // Une réponse « P41 … » se lit comme pour les autres problèmes (code en tête).
+  assertEquals(lireCode("P41 he was paid on Monday, check Mellow"), { code: "P41", reste: "he was paid on Monday, check Mellow" });
+});

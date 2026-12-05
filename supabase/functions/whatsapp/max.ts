@@ -9,6 +9,8 @@
  *   reponseMax     (webhook) une réponse de Max qui cite un problème ou commence par son code ; sinon rien (le
  *                  message suit son chemin habituel). Un autre expéditeur n'est jamais lu comme une commande.
  *   analyseRepondre la réponse d'une analyse (« grok ? » / « creuse ») renvoyée dans le même fil.
+ *   maxRecap       (cron 9 h et 18 h Paris, 0967) le récap support : demandes « pas réglé » et réponses où le bot n'était
+ *                  pas sûr, une ligne par demande avec son code ; derrière support_recap_max (éteint par défaut).
  *
  * Rien ne touche au système de tickets d'Adrien (niveau « adrien » jamais lu). Aucun secret n'est journalisé.
  */
@@ -18,9 +20,9 @@ import { maintenantParis } from "../_shared/ckd.ts";
 import { fenetreOuverte, type MessageRecu } from "../_shared/whatsapp.ts";
 import { envoyerWhatsApp, lireModeWhatsApp } from "../_shared/whatsapp_envoi.ts";
 import {
-  associerReponse, estMax, estVendrediDix, lireCode, lireIntention, lireReglageMax, nouveauxProblemes, numerosMax, type ReglageMax,
-  reglageAllume, refusTextePosteur, seuilDepuis, sensDecision, signatureProbleme, type SourceProbleme, texteProbleme, texteRegle,
-  texteVendredi, variablesModeleMax,
+  associerReponse, estMax, estVendrediDix, type GenreLigneRecap, lireCode, lireIntention, lireReglageMax, lireReglageRecap, nouveauxProblemes,
+  numerosMax, type ReglageMax, reglageAllume, refusTextePosteur, seuilDepuis, sensDecision, signatureLigneRecap, signatureProbleme,
+  signatureRecap, type SourceProbleme, texteProbleme, texteRecap, texteRegle, texteVendredi, variablesModeleMax,
 } from "../_shared/whatsapp_max.ts";
 
 type Db = ReturnType<typeof serviceClient>;
@@ -248,7 +250,9 @@ export async function maxVendredi(db: Db, o: { simuler: boolean; forcer: boolean
  */
 export async function reponseMax(db: Db, m: MessageRecu, texte: string): Promise<{ traite: boolean; resultat?: string }> {
   const { r, numeros } = await lireReglages(db);
-  if (!r.actif || !estMax(m.de, numeros)) return { traite: false };
+  // 05/12 (0967) : les réponses au récap support sont lues aussi quand seul support_recap_max est allumé.
+  const ecoute = r.actif || await recapAllume(db);
+  if (!ecoute || !estMax(m.de, numeros)) return { traite: false };
 
   const code = lireCode(texte);
   const [parWamid, parCode] = await Promise.all([
@@ -307,7 +311,10 @@ async function traiterIntention(
         if (versPosteur && p.poster_id) return await repondrePosteur(db, p, versPosteur[1].trim());
         return await noterDecision(db, p, i.texte);
       }
-      if (p.source === "support" && p.demande_id) return await repondrePosteur(db, p, i.texte);
+      if ((p.source === "support" || p.source === "recap") && p.demande_id) return await repondrePosteur(db, p, i.texte);
+      if (p.source === "recap") {
+        return { resultat: "récap : pas de ligne citée", pourMax: `📝 ${p.code} : rien envoyé. Commence ta réponse par le code de la ligne (« P41 … ») pour qu'elle parte à ce posteur.` };
+      }
       return { resultat: "noté (pas de posteur)", pourMax: `📝 ${p.code} : noté. Pas de posteur à qui répondre (« grok ? » ou « règle: … » possibles).` };
     }
   }
@@ -339,7 +346,7 @@ async function noterDecision(db: Db, p: Probleme, texte: string) {
       pourMax: `✅ ${p.code} : décision notée${sens === "valide" ? " (validé : l'audit l'exécute à son prochain passage)" : sens === "refuse" ? " (refusé)" : ""}. Pour écrire au posteur : « posteur: … ».`,
     };
   }
-  if (p.source === "support") return { resultat: "réponse trop courte, rien envoyé", pourMax: `📝 ${p.code} : noté. Rien n'est parti au posteur : écris la réponse elle-même pour qu'elle parte.` };
+  if (p.source === "support" || p.source === "recap") return { resultat: "réponse trop courte, rien envoyé", pourMax: `📝 ${p.code} : noté. Rien n'est parti au posteur : écris la réponse elle-même pour qu'elle parte.` };
   return { resultat: "noté", pourMax: `📝 ${p.code} : noté.` };
 }
 
@@ -357,7 +364,7 @@ async function repondrePosteur(db: Db, p: Probleme, texteMax: string) {
     return { resultat: `pas envoyé : mot interdit (${interdits.join(", ")})`, pourMax: `⚠️ ${p.code} : pas envoyé, le texte dit « ${interdits.join(", ")} » (jamais bot / IA / automatique au posteur). Reformule.` };
   }
   let envoi: Awaited<ReturnType<typeof appeler>>;
-  if (p.source === "support" && p.demande_id) {
+  if ((p.source === "support" || p.source === "recap") && p.demande_id) {
     envoi = await appeler("support", { action: "repondre", id: p.demande_id, texte: final });
   } else {
     const { data: a } = p.audit_id ? await db.from("audit_problemes").select("contrat_id").eq("id", p.audit_id).maybeSingle() : { data: null };
@@ -416,6 +423,118 @@ export async function analyseRepondre(db: Db, code: string, texte: string) {
     probleme_id: (p as Probleme).id, wamid: r.wamid ?? `os:${r.id}`, texte: court(t, 4000), genre: "reponse_analyse", resultat: "envoyé à Max",
   });
   return { ok: true, wamid: r.wamid };
+}
+
+// ------------------------------------------------------------------------------------------------------------------
+// 05/12 (Max, 0967) : le récap support (9 h et 18 h, Paris)
+// ------------------------------------------------------------------------------------------------------------------
+
+async function recapAllume(db: Db): Promise<boolean> {
+  const { data } = await db.from("reglages").select("valeur").eq("cle", "support_recap_max").maybeSingle();
+  return lireReglageRecap(data?.valeur).actif;
+}
+
+interface LigneRecap {
+  signature: string;
+  genre: GenreLigneRecap;
+  demande_id: string;
+  poster_id: string | null;
+  type: string | null;
+  resume: string;
+}
+
+/** Les demandes du récap : rouvertes (« pas réglé ») et « bot pas sûr », encore ouvertes, depuis 48 h, jamais deux fois. */
+async function lignesRecap(db: Db, numeros: string[], seuil: string): Promise<LigneRecap[]> {
+  const colonnes = "id, poster_id, categorie, plateforme, source, texte, resume, rouverte_at, remonte_pourquoi, incertain_at, incertain_pourquoi";
+  const [rouvertes, incertaines, siennes] = await Promise.all([
+    db.from("support_demandes").select(colonnes).eq("statut", "ouvert").is("doublon_de", null).gte("rouverte_at", seuil)
+      .order("rouverte_at").limit(60),
+    db.from("support_demandes").select(colonnes).eq("statut", "ouvert").is("doublon_de", null).gte("incertain_at", seuil)
+      .order("incertain_at").limit(60),
+    db.from("whatsapp_recus").select("demande_id").in("de", numeros).not("demande_id", "is", null).gte("recu_at", seuil).limit(300),
+  ]);
+  if (rouvertes.error) throw new Error(`support_demandes (rouvertes) : ${rouvertes.error.message}`);
+  if (incertaines.error) throw new Error(`support_demandes (pas sûr) : ${incertaines.error.message}`);
+  const exclues = new Set((siennes.data ?? []).map((x: { demande_id: string }) => x.demande_id));
+  type D = Record<string, string | null>;
+  const resume = (d: D, pourquoi: string | null) =>
+    `${d.categorie ?? "?"} · ${d.plateforme ?? "?"} · ${d.source ?? "?"} : ${court(d.resume ?? d.texte, 160)}${pourquoi ? ` — ${court(pourquoi, 120)}` : ""}`;
+  const sortie: LigneRecap[] = [];
+  const vues = new Set<string>();
+  for (const d of (rouvertes.data ?? []) as D[]) {
+    if (!d.id || exclues.has(d.id) || vues.has(d.id)) continue;
+    vues.add(d.id);
+    sortie.push({ signature: signatureLigneRecap(d.id, "pas_regle", String(d.rouverte_at)), genre: "pas_regle", demande_id: d.id,
+      poster_id: d.poster_id, type: d.categorie, resume: resume(d, d.remonte_pourquoi) });
+  }
+  // « Pas sûr » : sans celles déjà envoyées une par une à Max (niveau max, source support).
+  const ids = ((incertaines.data ?? []) as D[]).map((d) => d.id).filter((x): x is string => !!x);
+  const { data: deja } = ids.length
+    ? await db.from("whatsapp_max_problemes").select("demande_id").eq("source", "support").in("demande_id", ids).limit(200)
+    : { data: [] };
+  const envoyees = new Set((deja ?? []).map((x: { demande_id: string }) => x.demande_id));
+  for (const d of (incertaines.data ?? []) as D[]) {
+    if (!d.id || exclues.has(d.id) || vues.has(d.id) || envoyees.has(d.id)) continue;
+    vues.add(d.id);
+    sortie.push({ signature: signatureLigneRecap(d.id, "incertain", String(d.incertain_at)), genre: "incertain", demande_id: d.id,
+      poster_id: d.poster_id, type: d.categorie, resume: resume(d, d.incertain_pourquoi) });
+  }
+  return sortie;
+}
+
+/**
+ * Le récap support sur la conversation de Max (9 h et 18 h, Paris) : un message, une ligne par demande avec son propre
+ * code (« P41 ») ; Max répond « P41 … » et sa réponse part au posteur (repondre du support). Une fois par créneau.
+ */
+export async function maxRecap(db: Db, o: { simuler: boolean; forcer: boolean }) {
+  const { data: rv } = await db.from("reglages").select("valeur").eq("cle", "support_recap_max").maybeSingle();
+  const rr = lireReglageRecap(rv?.valeur);
+  if (!rr.actif && !o.simuler) return { ok: true, ignore: "réglage support_recap_max éteint" };
+  const p = maintenantParis();
+  if (!o.forcer && !rr.heures.includes(p.heure)) return { ok: true, ignore: `pas l'heure du récap (${rr.heures.join(" h, ")} h Paris)` };
+  const { r, numeros } = await lireReglages(db);
+  if (!numeros.length) return { ok: false, error: "aucun numéro pour Max (support_whatsapp_max.numeros ou whatsapp_mode.numeros_autorises)" };
+  const toutes = await lignesRecap(db, numeros, new Date(Date.now() - 48 * 3600_000).toISOString());
+  const { data: vues, error: ev } = toutes.length
+    ? await db.from("whatsapp_max_problemes").select("signature").in("signature", toutes.map((c) => c.signature)).limit(300)
+    : { data: [], error: null };
+  if (ev) throw new Error(`whatsapp_max_problemes : ${ev.message}`);
+  const nouvelles = nouveauxProblemes(toutes, new Set((vues ?? []).map((v: { signature: string }) => v.signature)), 500);
+  const gardees = nouvelles.slice(0, rr.maxLignes);
+  const autres = nouvelles.length - gardees.length;
+  if (o.simuler) {
+    return { ok: true, simulation: true, actif: rr.actif, lignes: gardees.map((l) => ({ genre: l.genre, resume: l.resume })), autres };
+  }
+  if (!gardees.length) return { ok: true, rien: true };
+
+  // Le message du récap d'abord, pris (statut « envoi ») le temps d'écrire son texte : jamais envoyé deux fois.
+  const { data: tete, error: e1 } = await db.from("whatsapp_max_problemes").upsert({
+    signature: signatureRecap(p.jour, p.heure), source: "recap", source_id: `${p.jour} ${p.heure} h`, statut: "envoi",
+    resume: `Récap support du ${p.jour} (${p.heure} h)`, e164: numeros[0],
+  }, { onConflict: "signature", ignoreDuplicates: true }).select(COLONNES);
+  if (e1) throw new Error(`whatsapp_max_problemes : ${e1.message}`);
+  const t = tete?.[0] as Probleme | undefined;
+  if (!t) return { ok: true, deja: true };
+  const lignes: { id: string; code: string; genre: GenreLigneRecap; resume: string }[] = [];
+  for (const l of gardees) {
+    const { data, error } = await db.from("whatsapp_max_problemes").upsert({
+      signature: l.signature, source: "recap", source_id: t.code, demande_id: l.demande_id, poster_id: l.poster_id, type: l.type,
+      resume: court(l.resume, 1500), e164: numeros[0], statut: "envoi",
+    }, { onConflict: "signature", ignoreDuplicates: true }).select("id, code");
+    if (error) throw new Error(`whatsapp_max_problemes : ${error.message}`);
+    const x = data?.[0] as { id: string; code: string } | undefined;
+    if (x) lignes.push({ ...x, genre: l.genre, resume: l.resume });
+  }
+  t.texte = texteRecap(t.code, { heure: p.heure, lignes, autres, lien: LIEN_SUPPORT });
+  await db.from("whatsapp_max_problemes").update({ texte: t.texte, statut: "a_envoyer" }).eq("id", t.id);
+  const statut = await envoyerUn(db, r, numeros[0], t);
+  // Les lignes ne partent jamais seules : elles sont les codes auxquels Max répond (« envoye » : hors de la file).
+  if (lignes.length) {
+    await db.from("whatsapp_max_problemes").update(statut === "erreur"
+      ? { statut: "erreur", erreur: `récap ${t.code} pas envoyé` }
+      : { statut: "envoye", envoye_at: new Date().toISOString() }).in("id", lignes.map((l) => l.id));
+  }
+  return { ok: true, code: t.code, lignes: lignes.length, autres, statut };
 }
 
 // ------------------------------------------------------------------------------------------------------------------

@@ -63,7 +63,7 @@ import {
 } from "../_shared/controle.ts";
 import {
   type ActionBot, appliquerGardeFous, type DecisionBot, lireDecision, lireTop10, plainteSansDonnees, promptBot, promptTop10, signer, type SourceBot, testOk, TEXTE_ON_VERIFIE, type Top10,
-  accuseReception, sansRenvoiSlack, texteBugMax, texteListeAdrien, texteTop10,
+  accuseReception, raisonIncertain, sansRenvoiSlack, texteBugMax, texteListeAdrien, texteTop10,
 } from "../_shared/bot_support.ts";
 import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import {
@@ -626,6 +626,10 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
     await db.from("support_demandes").update({
       niveau, risque: d?.risque ?? [], action_faite: action, raison: d?.raison ?? v?.phrase ?? null, langue: d?.langue ?? null,
       ...(niveau === "bot" ? { statut: "bot" } : {}),
+      // 05/12 (Max, 0967) : paiement sans verdict clair : le bot n'était pas sûr (récap support de Max).
+      ...(categorie === "paiement" && niveau === "adrien"
+        ? { incertain_at: new Date().toISOString(), incertain_pourquoi: `verdict de paie : ${v ? `${v.verdict} (${v.phrase.slice(0, 200)})` : "aucun"}` }
+        : {}),
     }).eq("id", res.id);
   }
   if (res?.id && ctlRes) await noterControle(db, poster, res.id, "help", reponseBot, ctlRes);
@@ -1938,6 +1942,9 @@ async function apresDemande(
     await db.from("support_demandes").update({
       resume: plan.resume, action_proposee: plan.action_proposee, statut_posteur: plan.statut_posteur,
     }).eq("id", o.demande);
+    // 05/12 (Max, 0967) : le bot n'était pas sûr : noté (récap support de Max, réglage support_recap_max).
+    const incertain = raisonIncertain(d);
+    if (incertain) await db.from("support_demandes").update({ incertain_at: new Date().toISOString(), incertain_pourquoi: incertain }).eq("id", o.demande);
     const source = o.source === "slack_salon" || o.source === "slack_aide" ? "slack" : o.source;
     if (o.poster && plan.tentative_ruul) {
       const { error } = await db.rpc("support_ruul_tentative_noter", { p_poster: o.poster, p_cle: plan.tentative_ruul });

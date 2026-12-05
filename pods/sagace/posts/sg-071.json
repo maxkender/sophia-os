@@ -1,0 +1,3314 @@
+{
+ "id": "sg-071",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "1f54d720-7099-40fe-ae26-2bc69fbee635",
+ "titre": {
+  "fr": "Compétences 10/10 qui allègent ton quotidien",
+  "en": "10/10 skills that lighten your everyday life",
+  "de": "10/10-Skills, die deinen Alltag leichter machen",
+  "it": "Competenze 10/10 che alleggeriscono le tue giornate",
+  "pt-BR": "Habilidades 10/10 que deixam seu dia a dia mais leve",
+  "tr": "Gündelik hayatını hafifleten 10/10 beceriler",
+  "ro": "Abilități 10/10 care îți ușurează viața de zi cu zi",
+  "cs": "Dovednosti 10/10, které ti ulehčí každý den",
+  "hu": "10/10 készségek, amik megkönnyítik a hétköznapjaidat",
+  "el": "Δεξιότητες 10/10 που αλαφρώνουν την καθημερινότητά σου",
+  "sr": "Veštine 10/10 koje ti olakšavaju svakodnevicu",
+  "es": "Habilidades 10/10 que te aligeran el día a día",
+  "es-419": "Habilidades 10/10 que te aligeran el día a día",
+  "pl": "Umiejętności 10/10, które ułatwiają codzienność",
+  "sk": "Zručnosti 10/10, ktoré ti uľahčia každý deň",
+  "hr": "Vještine 10/10 koje ti olakšavaju svakodnevicu",
+  "sv": "10/10 färdigheter som gör vardagen lättare",
+  "lv": "10/10 prasmes, kas atvieglo ikdienu",
+  "bg": "Умения 10/10, които улесняват ежедневието ти",
+  "fi": "10/10 taidot, jotka keventävät arkeasi",
+  "lt": "10/10 įgūdžiai, kurie palengvina kasdienybę"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 qui allègent ton quotidien #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills that lighten your everyday life #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, die deinen Alltag leichter machen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 che alleggeriscono le tue giornate #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 que deixam seu dia a dia mais leve #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Gündelik hayatını hafifleten 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 care îți ușurează viața de zi cu zi #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které ti ulehčí každý den #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek, amik megkönnyítik a hétköznapjaidat #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 που αλαφρώνουν την καθημερινότητά σου #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 koje ti olakšavaju svakodnevicu #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 que te aligeran el día a día #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 que te aligeran el día a día #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, które ułatwiają codzienność #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré ti uľahčia každý deň #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje ti olakšavaju svakodnevicu #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter som gör vardagen lättare #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, kas atvieglo ikdienu #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, които улесняват ежедневието ти #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, jotka keventävät arkeasi #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kurie palengvina kasdienybę #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - rithu",
+  "url": "https://www.tiktok.com/music/original-sound-7514851905760512799"
+ },
+ "notes": "Déclinaison G2 de sg-049 (05/12) : même promesse (« Compétences 10/10 qui allègent ton quotidien »), couverture neuve dans son style, musique de sg-049 ; 5 gestes du quotidien jamais faits chez nous : housse de couette, purger un radiateur, réparer une crevaison, booster son wi-fi, dégivrer le congélateur ; Sophia en étape 4 (slide 5), cta C « APPRENDRE / SANS PRESSION ». Écarts faute de vidéo native : housse de couette → plier ses vêtements (cs, hu, bg), ranger son linge (sr), plier ses t-shirts (hr), repasser et plier ses t-shirts (lt) ; radiateur → nettoyer le filtre de la clim (pt-BR, es-419, peu de chauffage central), vérifier la vanne d'un radiateur froid (lt) ; congélateur → changer une roue (sk, hr, bg, lt), dégivrer le frigo (sr, lv).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUI ALLÈGENT",
+      "cap": 150
+     },
+     {
+      "t": "TON QUOTIDIEN",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "THAT LIGHTEN",
+      "cap": 150
+     },
+     {
+      "t": "YOUR EVERYDAY",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "DIE DEINEN ALLTAG",
+      "cap": 150
+     },
+     {
+      "t": "LEICHTER MACHEN",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "CHE ALLEGGERISCONO",
+      "cap": 150
+     },
+     {
+      "t": "LE TUE GIORNATE",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE DEIXAM SEU",
+      "cap": 150
+     },
+     {
+      "t": "DIA A DIA MAIS LEVE",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "GÜNDELİK HAYATINI",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "HAFİFLETEN",
+      "cap": 150
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "CARE ÎȚI UȘUREAZĂ",
+      "cap": 150
+     },
+     {
+      "t": "VIAȚA DE ZI CU ZI",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTERÉ TI ULEHČÍ",
+      "cap": 150
+     },
+     {
+      "t": "KAŽDÝ DEN",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "AMIK MEGKÖNNYÍTIK",
+      "cap": 150
+     },
+     {
+      "t": "A HÉTKÖZNAPJAIDAT",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΠΟΥ ΑΛΑΦΡΩΝΟΥΝ",
+      "cap": 150
+     },
+     {
+      "t": "ΤΗΝ ΚΑΘΗΜΕΡΙΝΟΤΗΤΑ",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KOJE TI OLAKŠAVAJU",
+      "cap": 150
+     },
+     {
+      "t": "SVAKODNEVICU",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE TE ALIGERAN",
+      "cap": 150
+     },
+     {
+      "t": "EL DÍA A DÍA",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE TE ALIGERAN",
+      "cap": 150
+     },
+     {
+      "t": "EL DÍA A DÍA",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTÓRE UŁATWIAJĄ",
+      "cap": 150
+     },
+     {
+      "t": "CODZIENNOŚĆ",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTORÉ TI UĽAHČIA",
+      "cap": 150
+     },
+     {
+      "t": "KAŽDÝ DEŇ",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KOJE TI OLAKŠAVAJU",
+      "cap": 150
+     },
+     {
+      "t": "SVAKODNEVICU",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "SOM GÖR",
+      "cap": 150
+     },
+     {
+      "t": "VARDAGEN LÄTTARE",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KAS ATVIEGLO",
+      "cap": 150
+     },
+     {
+      "t": "IKDIENU",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "КОИТО УЛЕСНЯВАТ",
+      "cap": 150
+     },
+     {
+      "t": "ЕЖЕДНЕВИЕТО ТИ",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "JOTKA KEVENTÄVÄT",
+      "cap": 150
+     },
+     {
+      "t": "ARKEASI",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KURIE PALENGVINA",
+      "cap": 150
+     },
+     {
+      "t": "KASDIENYBĘ",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "METTRE",
+     [
+      {
+       "t": "UNE HOUSSE DE COUETTE",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6vNEI1Rdbqk",
+     "titre": "Comment mettre une housse de couette seul: les 3 astuces à connaître !",
+     "chaine": "Panda Productif",
+     "vues": "208 k vues",
+     "date": "il y a 6 ans",
+     "duree": "3:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_liXQiKFpfjmCIC87lFbrBOFJ4xWmMAB0f9FrgsOgpCKA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "PUT ON",
+     [
+      {
+       "t": "A DUVET COVER",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FzbpdAawx4Y",
+     "titre": "The best way to put on a duvet cover - Which?",
+     "chaine": "Which?",
+     "vues": "1.4M views",
+     "date": "4 years ago",
+     "duree": "4:17",
+     "avatar": "https://yt3.ggpht.com/4Bp_9g_X_-F_lXdXEzBvEt4zXY-7ensUogftuGhH5mJCVsrH9OamROD_gPEof0tGzS_X8T5Rng=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "BETTDECKE",
+     [
+      {
+       "t": "BEZIEHEN",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ThacaI38PRU",
+     "titre": "Bettdecke einfach beziehen mit Trick",
+     "chaine": "die schlafzimmerei",
+     "vues": "289.544 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/BiJFgkQb7LqCcVLW33mtSjFTAGJWE28pWWCStWKOdz92UtZOhMPyh4udUMfzqEtEknW24qwCGf4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "INFILARE",
+     [
+      {
+       "t": "IL COPRIPIUMINO",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vvuS1e-Hc-0",
+     "titre": "Come inserire il Piumino nel Copripiumino in 4 semplici mosse",
+     "chaine": "Il Lenzuolo",
+     "vues": "384K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "2:10",
+     "avatar": "https://yt3.ggpht.com/L2MIMvIDmfHT7Wk--sWqwE-9dQ5wx_ghA3dv5n7koWZT9gjWc1Icp25h3iZZLuPkut3-crIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "COLOCAR",
+     [
+      {
+       "t": "A CAPA DO EDREDOM",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wFJF_dKYKKo",
+     "titre": "Técnica súper fácil para colocar capa de edredom",
+     "chaine": "Flávia Sibinelli - Travel Planner",
+     "vues": "97 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "1:49",
+     "avatar": "https://yt3.ggpht.com/bn9lY3ITiTV-oJEq9HJ3G4zgfVafXi1Php9B6v9e3r32uuTeI3u5qFoPRyolGJ4n4-_VbOq9Tg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "NEVRESİM",
+     [
+      {
+       "t": "GEÇİRMEK",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TpzrD5UJ9CM",
+     "titre": "En Kolay Şekilde Nevresim Geçirme Yöntemi",
+     "chaine": "MARİFETLİ ANNE",
+     "vues": "170 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/A1IOHogbAqEsew0S4803aaxA6XlRdsXXgaWm0xi5o73DMPy_7-v5cG79ijS6cnpqrwA60kOYwA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎMBRACI",
+     [
+      {
+       "t": "PILOTA RAPID",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZR2DAMbJ5Lw",
+     "titre": "Cum imbraci pilota in mai putin de un minut - Sfaturi de la 4interior.ro",
+     "chaine": "4interior",
+     "vues": "47 K vizionări",
+     "date": "acum 13 ani",
+     "duree": "2:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrTCHhE7VWODfBOcyp-Iu4NFsRTucMhLz32aZS2xglZg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SKLÁDAT",
+     [
+      {
+       "t": "OBLEČENÍ",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FcZdKe1QGM4",
+     "titre": "Jak skládat oblečení podle Marie Kondo | KonMari metoda| Tričko a džíny #uklid #jaknato",
+     "chaine": "Léčivý úklid",
+     "vues": "115 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/Ffm2Lv-445jQMgx_fJcNn_wNuYmhrw0ol9_tA8tw5okpLONvzOp_8BCVNRUHk6HEWGylj7LeMzM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "HAJTOGATNI",
+     [
+      {
+       "t": "A RUHÁKAT",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6Nds7TDKNCM",
+     "titre": "Ruha hajtogatás | póló, nadrág, zakó, dzseki és gumis lepedő összehajtása",
+     "chaine": "Kívül Belül Boldogság",
+     "vues": "92 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "10:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k08srqVyXDRNsWCykvpwfXZbYVE7jwESK2qlHw71c4Dw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΒΑΛΕ",
+     [
+      {
+       "t": "ΠΑΠΛΩΜΑΤΟΘΗΚΗ",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gIATFKvkmmM",
+     "titre": "Πως να αλλάξεις παπλωματοθήκη σε 1 λεπτό (2ος τρόπος)",
+     "chaine": "Tospitakimou.gr",
+     "vues": "79 χιλ. προβολές",
+     "date": "πριν από 12 έτη",
+     "duree": "2:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYB-GZRiRD2XIwJRNc04V-UVmQQfvtj0LBQO3b-oWfuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SLOŽITI",
+     [
+      {
+       "t": "VEŠ U ORMAR",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "v3DEIMKgT6o",
+     "titre": "Složite ovako veš ako imate malo prostora u ormaru",
+     "chaine": "Uradi Sama- Ideje za kreativce",
+     "vues": "71 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "3:39",
+     "avatar": "https://yt3.ggpht.com/Elrl7_yFdGLgE1FROiPS0Q3s818ibiSfrSaUhbBEirHJwkOL8nsCYw38DssF1_nVM-wtAjLCQA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PONER",
+     [
+      {
+       "t": "LA FUNDA NÓRDICA",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H5hdyJv94tc",
+     "titre": "🛏️TRUCO para poner FUNDA NÓRDICA fácilmente (Gran descubrimiento)",
+     "chaine": "Nere Nerea",
+     "vues": "490 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "4:13",
+     "avatar": "https://yt3.ggpht.com/qdfe_Ty85DDYddunZAeiwvBHgq6R3JvjqDdQ1NRl9wPxuxlFqRlZ040rNsScDVD2hKR-DcNzew=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PONER",
+     [
+      {
+       "t": "LA FUNDA DEL EDREDÓN",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ps2uJx24KME",
+     "titre": "TRUCO FACIL COLOCAR FUNDA DEL EDREDON. Refit the sleeve of the EDREDON EASY",
+     "chaine": "Andrea Cordonbleu",
+     "vues": "493 k vistas",
+     "date": "hace 10 años",
+     "duree": "2:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l-2tPZACrQIdxaya07nSfWEUpV5FaDXVHvrc2hgdgVHnDb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZAŁOŻYĆ",
+     [
+      {
+       "t": "POSZWĘ NA KOŁDRĘ",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NWAmhqnlp-Y",
+     "titre": "Szybkie zakładanie poszwy na kołdrę",
+     "chaine": "Niezły Patent",
+     "vues": "220 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "2:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m-4LWKXRTLGEd0HVljLSNmvxh9W1WhuHQLvfH5uY1jquA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OBLIECŤ",
+     [
+      {
+       "t": "PERINU",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x4bw7ZD6WTk",
+     "titre": "Ako rýchlo obliecť perinu",
+     "chaine": "NaKonciDuhy",
+     "vues": "22 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "0:54",
+     "avatar": "https://yt3.ggpht.com/xKk6K3TVP4_IHod8iGGHWeeLKkwNEdvw01Uj3sMxu8YxNNuahS7zvyVIQkbyjHKeGlHnS-8BRA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SLOŽITI",
+     [
+      {
+       "t": "MAJICE",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dqi_OWZiNzU",
+     "titre": "KAKO SLOŽITI MAJICE NA JEDNAKU ŠIRINU",
+     "chaine": "SLAGALICA organiziranje Tamara Kajari (SLAGALICA organiziranje)",
+     "vues": "11 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "1:12",
+     "avatar": "https://yt3.ggpht.com/erRY92z6a5jsPA5uWgr0-sNUpQ7ubG_VZ1mgcYswcHAc0S-zCSSYX9z4wZ1bO8MWH-v3B9vP=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BYTA",
+     [
+      {
+       "t": "PÅSLAKAN",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_-I4_hvjQko",
+     "titre": "Nina byter påslakan",
+     "chaine": "Ninjas Hemkunskap",
+     "vues": "12 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "1:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m109T5iqeMD-xRszb3fAG2FRFpvZTahR6p-R4Oj1zq2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEVILKT",
+     [
+      {
+       "t": "SEGU PĀRVALKĀ",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V61Xv05Y6Hs",
+     "titre": "Dari gudri - kā ātri ielocīt segu pārvalkā",
+     "chaine": "NordeaLatvija",
+     "vues": "689 skatījumi",
+     "date": "pirms 14 gadiem",
+     "duree": "0:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kqxXOaemkrWrpsqldHCjrZOst34HnoC21ZYZCM47C2tw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СГЪВАЙ",
+     [
+      {
+       "t": "ДРЕХИТЕ",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Krx6Hh8-QBY",
+     "titre": "Как да сгъваме дрехи, за да пестим място",
+     "chaine": "Antoaneta Vasileva",
+     "vues": "45 хил. показвания",
+     "date": "преди 8 години",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mFTBAO39eNnWifPYfZ1Ak1Rf2Ee2sCJFozQWAkgY8QLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LAITTAA",
+     [
+      {
+       "t": "PUSSILAKANA",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-buDT9g0VxM",
+     "titre": "Kuinka pussilakanan saa helposti peiton päälle?",
+     "chaine": "Stella",
+     "vues": "204 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "0:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kYs_iy431MhBdjqSSQWsJHydqxl-RqUKLdybveYWRGkXU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠLYGINTI",
+     [
+      {
+       "t": "MARŠKINĖLIUS",
+       "couleur": "#3b8ec2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5UWY0I2rruI",
+     "titre": "Kaip greitai išlyginti ir sulankstyti marškinėlius? I Garų generatorius Braun CareStyle Compact",
+     "chaine": "Braun Household",
+     "vues": "845 peržiūros",
+     "date": "prieš 4 metus",
+     "duree": "1:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nlaDy90O9fZAKyp_TesZmAEENo9UCdhUvh078sKmLCLJY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "PURGER",
+     [
+      {
+       "t": "UN RADIATEUR",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SPKt_ORprrQ",
+     "titre": "Comment purger un radiateur ? Leroy Merlin",
+     "chaine": "Leroy Merlin",
+     "vues": "1,4 M de vues",
+     "date": "il y a 8 ans",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdjlRQIG3NXfQOsS2vWP4eVJ-p1hkSowSU57I7mf1lTg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BLEED",
+     [
+      {
+       "t": "A RADIATOR",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IG5CvZRDQ_Q",
+     "titre": "How to Bleed Radiators 'Properly'",
+     "chaine": "Proper DIY",
+     "vues": "1M views",
+     "date": "3 years ago",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMsqurLKMIcliltSmdjjrc30g48BG_auNop9E8tfW8Rw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "HEIZUNG",
+     [
+      {
+       "t": "ENTLÜFTEN",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NLUiwOBhQ6o",
+     "titre": "Heizung entlüften - so funktioniert es! | heizung.de",
+     "chaine": "heizung.de",
+     "vues": "395.337 Aufrufe",
+     "date": "vor 7 Jahren",
+     "duree": "1:56",
+     "avatar": "https://yt3.ggpht.com/AdNS3uPsmLF0TLTxma6lYbPalfpFnZ6h9gdPXzkjy8Wya0Bd9jC5o5Y-sy6Lh_B9nqReqESSEaI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SFIATARE",
+     [
+      {
+       "t": "UN TERMOSIFONE",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wtSgDj0so2c",
+     "titre": "TERMOSIFONE NON SCALDA? Come SFIATARE un TERMOSIFONE",
+     "chaine": "FaiDaTeCasa",
+     "vues": "193K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "4:29",
+     "avatar": "https://yt3.ggpht.com/xlPUlHTqpv9FRmjHo-UADFJEIDO5BnB5hpR-Un_3jmk61Slc2AWk38-3Adr73FmVlVus3X05ww=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "LIMPAR",
+     [
+      {
+       "t": "O FILTRO DO AR",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mGFRLWmBbgo",
+     "titre": "Como limpar o filtro do seu Ar Condicionado LG",
+     "chaine": "LG Brasil",
+     "vues": "178 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "3:57",
+     "avatar": "https://yt3.ggpht.com/UiOJUurk5N07uO0PLa_0PvO83KpfvCzQsfQ5Q0-Pk3mfLfqddzWbfDtXSSylUZVoMl5gtQ-X0Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PETEK HAVASINI",
+     [
+      {
+       "t": "ALMAK",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7ZSoFh60b2M",
+     "titre": "Kalorifer Peteğinin Havası Nasıl Alınır | Isıtmayan Petek Havası Nasıl Alınır | Yanmayan Petek",
+     "chaine": "Tesisatçı Genç",
+     "vues": "180 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/RPlfZ4MmZVKOixOVyoLWQyGQSnb8IzSh4lBvzD6Vln_OAmKCmc5sySLT5g0FkELOtPxkOoeeyA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ AERISEȘTI",
+     [
+      {
+       "t": "CALORIFERUL",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0whC32NNgJQ",
+     "titre": "CUM SE AERISESTE CORECT UN CALORIFER - SIMPLU SI RAPID",
+     "chaine": "Sandu Gospodarul",
+     "vues": "633 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "3:53",
+     "avatar": "https://yt3.ggpht.com/S80pai1FH3s_LFgQITcnp68Ch9Hr_Xq0HqweJ8yyStWwm37g7St43Uess0VGxTwyt3p1q2kIXjo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ODVZDUŠNIT",
+     [
+      {
+       "t": "TOPENÍ",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iC9xExmSaJg",
+     "titre": "Jak odvzdušnit topení",
+     "chaine": "Vidlák",
+     "vues": "273 tis. zhlédnutí",
+     "date": "před 9 lety",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mV5t6qU04Wa7F6EuLGLthaWjHX1L1wKE86NuitYNNO=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "LÉGTELENÍTENI",
+     [
+      {
+       "t": "A RADIÁTORT",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VkYbTE3QtqI",
+     "titre": "A fűtőtest légtelenítése és tisztítása - Ötlettől a megoldásig - OBI",
+     "chaine": "OBI Magyarország",
+     "vues": "58 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "4:37",
+     "avatar": "https://yt3.ggpht.com/dHf-Cz3nTbQz-Z4oUuYjgnTXemYbvGp_oFe9He41TdumMOdqZ-0xQ92t3LDX1xTjsHTDpPEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΑΝΕ",
+     [
+      {
+       "t": "ΕΞΑΕΡΩΣΗ ΚΑΛΟΡΙΦΕΡ",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1Deu5DDoA1w",
+     "titre": "Νέο: Kάνε Εξαέρωση στο Καλοριφέρ σου σε 3 Απλά Βήματα! | Οδηγίες για Οικονομία στη Θέρμανση",
+     "chaine": "Douleutaras",
+     "vues": "97 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "1:25",
+     "avatar": "https://yt3.ggpht.com/zL0SDk-o_EGT_eNJREY175s6TyiapKDsr-B3altOc5pVRjBBb8mmZEbcXcxQG_wGovzmJ4O2Ew=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ODZRAČITI",
+     [
+      {
+       "t": "RADIJATOR",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7Aglqq3viAE",
+     "titre": "Odzračivanje radijatora, ispuštanje vazduha iz radijatora",
+     "chaine": "Hotel Apartman",
+     "vues": "53 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/cZtxmcHHigd6cwEk6eJU_oUjj2Ofr_ylL1wkHLV84NVPoLMcvSjqRtb_WvGSr1ZPtbqFJkG1Bg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PURGAR",
+     [
+      {
+       "t": "UN RADIADOR",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s5O1-0XTzfs",
+     "titre": "¿Cómo se purga un radiador?",
+     "chaine": "Bricomania",
+     "vues": "298 K visualizaciones",
+     "date": "hace 7 años",
+     "duree": "0:51",
+     "avatar": "https://yt3.ggpht.com/R1UsGadaPlQmgrLAsMn-Ci_6FofRMxe2Yc1iq3huocKIMc3vN2hhx9j4_N6HkTqNvwY39Bm7TA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LIMPIAR",
+     [
+      {
+       "t": "EL FILTRO DEL AIRE",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3vYaDnDOc1o",
+     "titre": "¿Cómo limpiar el filtro de un minisplit? 3 simples pasos",
+     "chaine": "The Home Depot México",
+     "vues": "462 k vistas",
+     "date": "hace 6 años",
+     "duree": "1:01",
+     "avatar": "https://yt3.ggpht.com/KUjoxZQHtFJTbYlCsmb1a5BX2HnktlPWxtYHSH-jNfECe1Z9l93InFMLlL5Wnqm3Y0SgXTFqeA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ODPOWIETRZYĆ",
+     [
+      {
+       "t": "KALORYFER",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qytmZ2cBjiM",
+     "titre": "Odpowietrzanie grzejnika - jak odpowietrzyć kaloryfer?",
+     "chaine": "Drewno Zamiast Benzyny",
+     "vues": "1,4 mln wyświetleń",
+     "date": "12 lat temu",
+     "duree": "1:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHOGhuP7G9CiLH_6s9cFTt5KZ0LTyIMOki2cllZhG5dg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ODVZDUŠNIŤ",
+     [
+      {
+       "t": "RADIÁTOR",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FH46cn94hXE",
+     "titre": "Ako odvzdušniť radiátory?",
+     "chaine": "FiiFree",
+     "vues": "90 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "0:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1RWXtiuU0_eD13m4vER9jmC1Ay4KOkAdE3lJMkZ7n2w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ODZRAČITI",
+     [
+      {
+       "t": "RADIJATOR",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ryk1BJzulh8",
+     "titre": "KAKO ozraciti radijator [IZLAZI VODA, ne zrak]",
+     "chaine": "DraKo",
+     "vues": "75 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "1:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKkuM55BxFygNXtFIW4qr0dQk1Lksd7Y2lPPICwkunbw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LUFTA",
+     [
+      {
+       "t": "ELEMENTEN",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W9OnFXKkME8",
+     "titre": "Element - så luftar du radiatorerna (på bara 1 minut)",
+     "chaine": "Polarpumpen",
+     "vues": "117 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "2:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nXuLVIq4fFbiHOwQQdolqEEWZy-qHbUwFoNDE40mUCjFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ATGAISOT",
+     [
+      {
+       "t": "RADIATORU",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iC1-Wle5SiU",
+     "titre": "Kā atgaisot radiatorus - How to bleed radiator",
+     "chaine": "EpicLib",
+     "vues": "52 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "1:02",
+     "avatar": "https://yt3.ggpht.com/9oXX3_kffGDFDqIvmPhyI-zmww8zJnw3Dz9OUhSDbtSkBqGugMScwM5dCtFWA_MMOjG0n3EJ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ОБЕЗВЪЗДУШИ",
+     [
+      {
+       "t": "РАДИАТОРА",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "69PNaFwWEIA",
+     "titre": "Обезвъздушаване на радиоатор. Как и кога да го прави?",
+     "chaine": "MANA BULGARIA",
+     "vues": "37 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/nOrRsPBBk3RT6KTFcBPijvRDTa_Qkk3jCrf75eZKAaUypr5TI98pQGKmY91vaqJjiwHidpoXYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ILMATA",
+     [
+      {
+       "t": "PATTERIT",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dnx7BkE82Yc",
+     "titre": "Ohjeita patteriverkoston ilmaukseen - Varkauden Aluelämpö",
+     "chaine": "Varkauden Aluelämpö",
+     "vues": "76 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "1:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwsW_OtNlkMK0fKp6apa8FeXNg4E3vEx0UgH6iod7ciQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PATIKRINTI",
+     [
+      {
+       "t": "RADIATORIAUS VENTILĮ",
+       "couleur": "#d0453a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N8A6yB-z-Jc",
+     "titre": "Radiatorius nešyla? Patikrinkite termostatinį ventilį!",
+     "chaine": "Šildymo sprendimai",
+     "vues": "1,4 tūkst. peržiūrų",
+     "date": "prieš 2 mėnesius",
+     "duree": "4:04",
+     "avatar": "https://yt3.ggpht.com/UVWPyRytoMQv3oMKmlsdBkuexW8jYcC1vdQj7lDRQUxH640RPAGmV4xUUOY4mjJtRLwuVTF4Gw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉPARER",
+     [
+      {
+       "t": "UNE CREVAISON",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AkE5LAt-6wE",
+     "titre": "TUTO - Comment réparer une crevaison à vélo sans stress ? 🚴🏻 | Decathlon",
+     "chaine": "Decathlon FR",
+     "vues": "97 k vues",
+     "date": "il y a 2 ans",
+     "duree": "6:54",
+     "avatar": "https://yt3.ggpht.com/KZONpC3r-b0Rch3My_wqCKW7whfUomxLKstX7X5uNRezojb38nPItHd-7c-IbTF-75OUQ3Cc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FIX",
+     [
+      {
+       "t": "A FLAT TYRE",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qLO_HO0kEjs",
+     "titre": "How To Fix A Flat Tyre - Fix A Road Bike Puncture",
+     "chaine": "Global Cycling Network",
+     "vues": "1.1M views",
+     "date": "12 years ago",
+     "duree": "5:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m6Gu1EsNl3jLk5aVcpS8u0fBMfElFz-Rback2e3Y2RLDM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "FAHRRADSCHLAUCH",
+     [
+      {
+       "t": "FLICKEN",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8ULZd-hXYbw",
+     "titre": "Fahrradschlauch flicken",
+     "chaine": "Bikebuilds .de",
+     "vues": "812.613 Aufrufe",
+     "date": "vor 13 Jahren",
+     "duree": "9:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mn8R1Q-U8HRaIGcy2rZ7TrVlThaQbq5HoUfS5HWr8tSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RIPARARE",
+     [
+      {
+       "t": "UNA CAMERA D'ARIA",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IH52AQK6VeE",
+     "titre": "Come riparare una camera d'aria bucata?",
+     "chaine": "Ciclofficina Oink",
+     "vues": "50K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "7:29",
+     "avatar": "https://yt3.ggpht.com/Vq-Y-nyJ1u0GHpW4WwJI0X2TUrijDrn1Tx6-2Mapeh9lP2Gc8Rm5Ak6SwiQZ3HL0m5e1gra4mA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "REMENDAR",
+     [
+      {
+       "t": "A CÂMARA DA BIKE",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hgL5Z1tvYvA",
+     "titre": "Como remendar a câmara da bicicleta. Pedaleria",
+     "chaine": "Pedaleria",
+     "vues": "812 mil visualizações",
+     "date": "há 11 anos",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/rogxFKRqSHnjkE6olsyDrTtggqPm211XihOm-AwoLzgwRjUBfn2NSDrDI47MKkZyNyYpRsoHiA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PATLAK LASTİĞİ",
+     [
+      {
+       "t": "ONARMAK",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GBp2i2kt3Gw",
+     "titre": "PATLAK BİSİKLET LASTİĞİ NASIL ONARILIR - YAMA YAPIMI",
+     "chaine": "Şimdi Başla",
+     "vues": "313 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "6:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mjdOGTr8aeaWB5pDF11_bSjJKrNasCOYO5Dw0xnW95qoo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ LIPEȘTI",
+     [
+      {
+       "t": "CAMERA BICICLETEI",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HbujEhcDv6o",
+     "titre": "Cum lipesti un petic pe o camera de bicicleta? | Ghid pas cu pas",
+     "chaine": "Bike Geek",
+     "vues": "23 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n-NtGi6-OZa7nM-4LIKPO44GOVt5JEhiE7vctY0GocvA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZALEPIT",
+     [
+      {
+       "t": "DUŠI NA KOLE",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "u8tPQ3v9G2A",
+     "titre": "Bike servis manuál - Jak zalepit píchlou duši na kole nebo koloběžce",
+     "chaine": "Bike hub",
+     "vues": "8,6 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "3:31",
+     "avatar": "https://yt3.ggpht.com/s6wGwLT25D_trTRUys_Oml8vNuhsdJiuxUmV078ILNS12SQzavZa6VITMq3veoMpOB484mCOXZc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MEGJAVÍTANI",
+     [
+      {
+       "t": "A DEFEKTET",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p8TMUFBaPTw",
+     "titre": "Kerékpár defekt javítás - Fránya tüske! De itt a defektjavító készlet. GoPro 720p",
+     "chaine": "KerékpárGuru",
+     "vues": "111 E megtekintés",
+     "date": "12 évvel ezelőtt",
+     "duree": "4:27",
+     "avatar": "https://yt3.ggpht.com/dh4-JhvQZsho1ESSTu_Ry2D7ggWywBym5-PbtHw4qSrWjGKAaNjuU_DbPEIP-5QhTUZBJMoe-Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΠΑΛΩΣΕ",
+     [
+      {
+       "t": "ΤΗ ΣΑΜΠΡΕΛΑ",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "G11Wr_gpsTM",
+     "titre": "μπάλωμα σαμπρέλας ποδηλάτου",
+     "chaine": "Drifter mike",
+     "vues": "45 χιλ. προβολές",
+     "date": "πριν από 10 έτη",
+     "duree": "8:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lzM2WBwNTXuogNKNbRGKp4jBpmpNixpgng5FI1O6KZ3g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZAKRPITI",
+     [
+      {
+       "t": "GUMU BICIKLA",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FTOX8N1_Sxw",
+     "titre": "Krpljenje bušne unutrašnje gume bicikla, zamena [0032]",
+     "chaine": "BikeGremlin RS",
+     "vues": "66 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "15:28",
+     "avatar": "https://yt3.ggpht.com/P-AQ5boNqXefLB98jyoS1j05UHD7lAxeDw_XVMrZSNt95ng7Vl3XJ23KGzUX1hcu23T_DBofW-Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ARREGLAR",
+     [
+      {
+       "t": "UN PINCHAZO",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DW1UXD_2vrA",
+     "titre": "Cómo arreglar un pinchazo de bicicleta",
+     "chaine": "Mammoth Bikes",
+     "vues": "1,6 M de visualizaciones",
+     "date": "hace 14 años",
+     "duree": "8:59",
+     "avatar": "https://yt3.ggpht.com/7c_1yhJlGNSkV1uDp57jxGK7r6Ww6l1m1r4rnQQHXFVvvy2lO7nTZzMAG8Y0YGxhAFQiI5djqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PARCHAR",
+     [
+      {
+       "t": "LA CÁMARA DE LA BICI",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5u9Iz5Qf0VA",
+     "titre": "CÓMO PARCHAR CÁMARA DE BICICLETA? | DE MANERA FÁCIL Y RÁPIDA 🚲 🔧 🧰 | 4K",
+     "chaine": "Go Velo",
+     "vues": "16 k vistas",
+     "date": "hace 5 años",
+     "duree": "2:08",
+     "avatar": "https://yt3.ggpht.com/C3kHVlQqABKM-tNafPdzxQRRiafr4G2ll1BdFLJcW0_zUGd4nEkRkSvjjxItktZmwN-wE5JILw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZAŁATAĆ",
+     [
+      {
+       "t": "DĘTKĘ ROWEROWĄ",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9H4ddDzF4mY",
+     "titre": "Poradnik - łatanie dętki rowerowej. Raz a dobrze!",
+     "chaine": "Na Rower! Blog (narower.com)",
+     "vues": "385 tys. wyświetleń",
+     "date": "11 lat temu",
+     "duree": "2:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kRLr0AABpZo-J8GhYYzVFA0J5hnX__Ag4wsbB4ZNcB4Jk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OPRAVIŤ",
+     [
+      {
+       "t": "DEFEKT NA BICYKLI",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "06Nom_j9oyA",
+     "titre": "Ako opraviť defekt na bicykli | SERVIS - MTBIKER.SK",
+     "chaine": "MTBIKER",
+     "vues": "113 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "6:52",
+     "avatar": "https://yt3.ggpht.com/iUozdr_zLE_7KSTxjuLkYYOpe1p37mQmLffeqfFmJDVIoQMX3dtxjurvSTe9lIOnn5OEujXygg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZAKRPATI",
+     [
+      {
+       "t": "GUMU BICIKLA",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H2iNjWQgtrQ",
+     "titre": "Kako jednostavno zakrpati gumu na biciklu?",
+     "chaine": "Usluga Pazin",
+     "vues": "17 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "3:06",
+     "avatar": "https://yt3.ggpht.com/nztkml-OdmAb-ERbVRXUF5EtfryQwuxHudNNOJCfzi3h9xIed0hRFMIaCVXIZKUeHEJTJU32xw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LAGA",
+     [
+      {
+       "t": "CYKELPUNKAN",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3IWthtCq-eE",
+     "titre": "Clas-TV: Laga din cykelpunka - Clas Ohlson",
+     "chaine": "Clas Ohlson Sverige",
+     "vues": "162 tn visningar",
+     "date": "för 14 år sedan",
+     "duree": "2:22",
+     "avatar": "https://yt3.ggpht.com/rFa3uRYTdh4jvhoDTkz5x7YVDkXQoIx8_bkWM1P30NaQLBZEwbuWIBPpq9bcpSLQXHvmvzKNtnE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SALĪMĒT",
+     [
+      {
+       "t": "VELO KAMERU",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3A0DoMyU8iA",
+     "titre": "Video: Kā pašam salimēt cauru velo kameru",
+     "chaine": "OpenBikesTeam",
+     "vues": "4,5 tūkst. skatījumu",
+     "date": "pirms 13 gadiem",
+     "duree": "12:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kfFeNTK3F8giYNdE5r-H-MwAXU7wdb_EpiKwU6RGAt-w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЗАЛЕПИ",
+     [
+      {
+       "t": "СПУКАНА ГУМА",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KRmLwTV3EfE",
+     "titre": "Как да залепим спукана гума на велосипед?",
+     "chaine": "DragZone",
+     "vues": "10 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/lWNk4oep5LJWQAxFwlr30A8T2NYgtJ5j_NnH1mfD4aYCOZlgDw7HMrLofGJ-xyII8aSW__hh8A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PAIKATA",
+     [
+      {
+       "t": "PYÖRÄN RENGAS",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Pgxlmsn_H0s",
+     "titre": "Pyöränrenkaan paikkaus",
+     "chaine": "Velogi",
+     "vues": "78 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "4:45",
+     "avatar": "https://yt3.ggpht.com/aS7juRRH8t0QJMArPDdKglxlTU7BSzaNxaOjVe-o8gr8pCt6uPDDep_M-VRG7RBNM445yUQMuws=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUTAISYTI",
+     [
+      {
+       "t": "DVIRAČIO KAMERĄ",
+       "couleur": "#5f7f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zjpflfb8Qdk",
+     "titre": "15min.lt - Prakiurusios dviračio padangos kameros keitimas, tvarkymas",
+     "chaine": "15min",
+     "vues": "36 tūkst. peržiūrų",
+     "date": "prieš 15 metų",
+     "duree": "8:12",
+     "avatar": "https://yt3.ggpht.com/oL35OP9o6_CkGAOtBQ4xtvwgYldMBOlpgJFOCxgEcnujx-7AivdfedmPVn8yi1UgIZ7ZZDc4ww=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "APPRENDRE",
+     [
+      {
+       "t": "SANS PRESSION",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "WITHOUT PRESSURE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "LERNEN",
+     [
+      {
+       "t": "OHNE DRUCK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "IMPARARE",
+     [
+      {
+       "t": "SENZA PRESSIONE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "SEM PRESSÃO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BASKI OLMADAN",
+     [
+      {
+       "t": "ÖĞRENMEK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNVEȚI",
+     [
+      {
+       "t": "FĂRĂ PRESIUNE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UČIT SE",
+     [
+      {
+       "t": "BEZ TLAKU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "NYOMÁS NÉLKÜL",
+     [
+      {
+       "t": "TANULNI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΘΑΙΝΕ",
+     [
+      {
+       "t": "ΧΩΡΙΣ ΠΙΕΣΗ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "BEZ PRITISKA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umesto skrolovanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "SIN PRESIÓN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "SIN PRESIÓN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UCZYĆ SIĘ",
+     [
+      {
+       "t": "BEZ PRESJI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UČIŤ SA",
+     [
+      {
+       "t": "BEZ TLAKU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "BEZ PRITISKA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄRA SIG",
+     [
+      {
+       "t": "UTAN PRESS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "BEZ SPIEDIENA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "УЧИ",
+     [
+      {
+       "t": "БЕЗ НАПРЕЖЕНИЕ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това отварям",
+      "вместо да скролвам."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPPIA",
+     [
+      {
+       "t": "ILMAN PAINEITA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MOKYTIS",
+     [
+      {
+       "t": "BE SPAUDIMO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tai atidarau",
+      "vietoj begalinio naršymo."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "BOOSTER",
+     [
+      {
+       "t": "SON WI-FI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6Oio9joBW9s",
+     "titre": "Le GUIDE ULTIME pour améliorer la vitesse de ton WIFI gratuitement - ON N’EST PAS DES IENCLI",
+     "chaine": "RTBF iXPé",
+     "vues": "430 k vues",
+     "date": "il y a 4 ans",
+     "duree": "12:25",
+     "avatar": "https://yt3.ggpht.com/Q1LM6q3MawVnoLHbDx834_BBdG9uV6gkXl9PX6Bj8G7dXsqj_yEVNatHwGH4FUjPxPX1VoTZTA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BOOST",
+     [
+      {
+       "t": "YOUR WI-FI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UygPcBCFRrA",
+     "titre": "Want faster wifi? Here are 5 weirdly easy tips.",
+     "chaine": "Vox",
+     "vues": "10M views",
+     "date": "11 years ago",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/iak9xjDjDoQHn9UNWSvkobPuxAzK1ApefjPH7HGObwo71AbaiEqdafMjmUJCgOoBFWNKPS2t2eI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "WLAN",
+     [
+      {
+       "t": "VERBESSERN",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "luhPl0K6fgw",
+     "titre": "3 Tipps für besseres WLAN-Signal",
+     "chaine": "EWE SMARTGEBER",
+     "vues": "57.960 Aufrufe",
+     "date": "vor 7 Jahren",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/ctQrc2PEIXlG9YhiXlFUs66Pksz0IndWCmML3CBpQM0cn_QncRmXrzkVy9gLINDiogR7Quq8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "MIGLIORARE",
+     [
+      {
+       "t": "IL WI-FI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RGZliaxCmo8",
+     "titre": "WiFi debole o lento? Ecco come controllare la potenza (e la qualità) della tua rete WiFi",
+     "chaine": "Fanpage.it",
+     "vues": "131K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nxkSuUQL3eb8dkJ55qyLjzTnsot6lsHU742V1E0rUvA6Ss=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MELHORAR",
+     [
+      {
+       "t": "O WI-FI DE CASA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BU1Yii0oWgM",
+     "titre": "3 dicas infalíveis para melhorar o WiFi da sua casa",
+     "chaine": "TecMundo",
+     "vues": "342 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "4:40",
+     "avatar": "https://yt3.ggpht.com/GY55GvqMDcpzjncQSpvURR6_KbEJLhgCxXuy1ag5WluwNGSjRu3f8kH6XvqVq0hE4BhnExwz16o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "WI-FI HIZINI",
+     [
+      {
+       "t": "ARTIRMAK",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QGfKP3P1Uh4",
+     "titre": "5 Kuruş Harcamadan Wi-Fi Hızını Artırma",
+     "chaine": "Teknoman",
+     "vues": "45 B görüntüleme",
+     "date": "10 ay önce",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/pjMBcyx4zm3zsyGDsH0YU63oTlaK0sq7i-s4ArUr6ZAg8nQ-wWZDeuS5cMGuXA3_nvl4Nbw2yVg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ OPTIMIZEZI",
+     [
+      {
+       "t": "ROUTERUL WI-FI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1bkQ9v9XlQg",
+     "titre": "Cum îți optimizezi routerul Wi-Fi pentru viteză maximă 🤯",
+     "chaine": "Cristian Florea",
+     "vues": "42 K vizionări",
+     "date": "acum 10 luni",
+     "duree": "12:58",
+     "avatar": "https://yt3.ggpht.com/cvjBQ4CJ_RDxwenu6Z7LMy1fF_j1IE3TwcERBGnZlnJMeqEqB56rmwQpsTCxe7qO8guIcysj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZESÍLIT",
+     [
+      {
+       "t": "SIGNÁL WI-FI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RRKvmS6p8z0",
+     "titre": "Rada za všechny prachy - Jak zvýšit signál u wi-fi",
+     "chaine": "Adam Novotný",
+     "vues": "51 tis. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "1:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbtfugaZUKm-BgBgiZ9hVp_VOTcOTjvB--IiF1DoAATgah=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FELERŐSÍTENI",
+     [
+      {
+       "t": "A WI-FIT",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kDijPNrbjRw",
+     "titre": "Gyenge Wi-Fi otthon? – A leggyakoribb hibák és megoldások – Tech Percek #23",
+     "chaine": "PROHARDVERhu",
+     "vues": "12 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/My0y3E_TNoZ6i6gtL38GnP0l85ZdjD_dmOYKoohLHV5YOcjS3E0LPigECox13tvcQcuMM97JNg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΒΕΛΤΙΩΣΕ",
+     [
+      {
+       "t": "ΤΟ WI-FI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6DsVtkwaBMw",
+     "titre": "Το ΜΥΣΤΙΚΟ για ΤΕΛΕΙΟ Σήμα Wi-Fi σε ΟΛΟ το Σπίτι!",
+     "chaine": "Angelos Kyritsis",
+     "vues": "174 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/oj_8FcjhEUTy9oYBbXHv3YpzVBgfLBYilJdJpCrXJlgBzJx2vr6kou-0BGkOSGO6Bcf49zJFVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POJAČATI",
+     [
+      {
+       "t": "WI-FI SIGNAL",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Uafc24zppx4",
+     "titre": "Kako zaista pojacati Wi-Fi signal?",
+     "chaine": "Cile ST",
+     "vues": "359 hilj. pregleda",
+     "date": "pre 10 godina",
+     "duree": "3:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMj-nvEkG_Q3pGKWxuYOWz-4MCifWtKpgr7hQMx32YYxI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "MEJORAR",
+     [
+      {
+       "t": "EL WIFI DE CASA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HGq21nX6MoU",
+     "titre": "Cómo arreglar el WiFi de tu casa (y que funcione de verdad)",
+     "chaine": "Me llaman Geek",
+     "vues": "186 K visualizaciones",
+     "date": "hace 8 meses",
+     "duree": "15:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nAUImTdu6mv1A3UhFQkTrTDKGEBZvkA05pplvZPYGbnk25=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "MEJORAR",
+     [
+      {
+       "t": "LA SEÑAL WIFI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pnqaS68JggY",
+     "titre": "Cómo mejorar la señal wifi en tu casa",
+     "chaine": "Hágalo Usted Mismo con Sodimac",
+     "vues": "159 k vistas",
+     "date": "hace 6 años",
+     "duree": "7:43",
+     "avatar": "https://yt3.ggpht.com/uaZgosdNrWj9rHiVkUv2-kYWSyFE07KZu7tj-3ICpy4_sG3CBUtSMs-tCeJMufTVCY7ytsxdMQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POPRAWIĆ",
+     [
+      {
+       "t": "WI-FI W DOMU",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z-JZN68jyjQ",
+     "titre": "Jak TANIO poprawić Wi-Fi w domu?",
+     "chaine": "Kanał o domu",
+     "vues": "83 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "11:26",
+     "avatar": "https://yt3.ggpht.com/j56Zn_8TxUXEeeLQ4QfSl6h-5Y6TeXD0Y9uwLUVP7-KH_acKAKAbMlhL0UVRx78A-V_x1vNiTg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZVÝŠIŤ",
+     [
+      {
+       "t": "POKRYTIE WI-FI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YjXaTxsLeN0",
+     "titre": "Ako zvýšiť pokrytie Wi-Fi signálu?",
+     "chaine": "Telekom SK",
+     "vues": "145 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/BWje4dTP0brZBtZUs0oMkpc9oYKJqAQsfHKN0Jj31KMgqW-W28-YbbFCiUhXBTiONTsi23QW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POJAČATI",
+     [
+      {
+       "t": "WI-FI SIGNAL",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Gj45qmH7zFM",
+     "titre": "Kako podesiti wifi pojačivač signala - repeater extender - kako pojačati wifi signal",
+     "chaine": "PC tutorijali",
+     "vues": "105 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "5:46",
+     "avatar": "https://yt3.ggpht.com/oyqIsShaxrNfN20HnM9dAYl7UbjudkvO9Zwd04o_Ldq6_v3Yy-WSC6L8QjgBhKJl-bFwoy_-1bk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÅ BÄTTRE",
+     [
+      {
+       "t": "WIFI HEMMA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uK7yfylv_yE",
+     "titre": "Så får du bättre wifi hemma",
+     "chaine": "Telia Sverige",
+     "vues": "64 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/8_Cr-K91kGTxVkJAGtgJg8TYGsI2P0jvDakYe_XZCyZVMEfrrMFKHNRdC5Ke14pJa9hFYLqD94M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "UZLABOT",
+     [
+      {
+       "t": "WI-FI ĀTRUMU",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FlH_xqEv3Q8",
+     "titre": "Kā uzlabot WiFi ātrumus? | Konsumer",
+     "chaine": "Konsumer",
+     "vues": "4,2 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "15:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_khGnOJdQB2EKSrj7vTkU0cegq6Fc0w8tTGPGlfxqq67GU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЗАСИЛИ",
+     [
+      {
+       "t": "WI-FI СИГНАЛА",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xGKqVP6kMd8",
+     "titre": "Как да ЗАСИЛИМ сигнала на Wi-Fi връзката",
+     "chaine": "7Talents SMART",
+     "vues": "154 хил. показвания",
+     "date": "преди 9 години",
+     "duree": "5:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kH1Pqv2X05C1X4m0Ma0SudcCe84utWhaeXrXuqr6cWfA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PARANTAA",
+     [
+      {
+       "t": "WIFI-YHTEYTTÄ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8UqD0sB_ecY",
+     "titre": "Wifi pätkii? Näin parannat lähiverkkoa useammalla tukiasemalla",
+     "chaine": "Opettajan mies",
+     "vues": "16 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "13:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mR96ZXo7aL86Vje7lTrtZrm9Fq79fwPmghV0oC8StCsQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUSTIPRINTI",
+     [
+      {
+       "t": "WI-FI RYŠĮ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YA3690jKQJ0",
+     "titre": "Kaip sustiprinti WiFi ryšį?",
+     "chaine": "TELE2 Lietuva",
+     "vues": "17 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "3:45",
+     "avatar": "https://yt3.ggpht.com/mYjUG4998AF6d65P8KgM02jurql-iSto39Zf-YGWhmN8J6s8q9Vtn5bEVDwNqalw-ditYfVIYA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "DÉGIVRER",
+     [
+      {
+       "t": "LE CONGÉLATEUR",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dx34SYE8xUM",
+     "titre": "Mon astuce pour dégivrer un congélateur très rapidement",
+     "chaine": "Electro & Cuisine DEFITEC",
+     "vues": "274 k vues",
+     "date": "il y a 6 ans",
+     "duree": "3:09",
+     "avatar": "https://yt3.ggpht.com/Db3HSvpASljXu6LHLfI5redus7UBPuW31snNE5j7_yezMJ0cUXaYest-OTCS70zQvosVp96Clg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "DEFROST",
+     [
+      {
+       "t": "THE FREEZER",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qCsRzjuZWw4",
+     "titre": "How to defrost a Freezer easily in under 15 minutes - Remove ice from Freezer to keep it efficient",
+     "chaine": "Lurgs How To Guides",
+     "vues": "947K views",
+     "date": "5 years ago",
+     "duree": "5:30",
+     "avatar": "https://yt3.ggpht.com/U0jDxtByN-eaF6RNp5BHEbGnPKTxRGbktC1RNYKeneyO5nebR7pysvllK1dyaha-UyGdpr0jCg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "GEFRIERSCHRANK",
+     [
+      {
+       "t": "ABTAUEN",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gNc3UAmB6Tc",
+     "titre": "Gefrierschrank RICHTIG abtauen | schnell und einfach",
+     "chaine": "Krix - Der Hausgeräteprofi",
+     "vues": "231.084 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "6:29",
+     "avatar": "https://yt3.ggpht.com/nIA7EzzVQo_jPk9qr1S0F_Ur2yO1JP65fHlqZ51nNi6mHlJOADjGNZoFctN1jkupgYIhkLnIFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SBRINARE",
+     [
+      {
+       "t": "IL CONGELATORE",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GGGV6IP4UKY",
+     "titre": "Come sbrinare il congelatore velocemente - tutorial per scongelare il freezer alla perfezione.",
+     "chaine": "Ricambi per elettrodomestici Online - Spare Party",
+     "vues": "122K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2Ric29bd-Tn68Z63aolp7Vhtfvc_KEhVB6YoyoVKv4Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DESCONGELAR",
+     [
+      {
+       "t": "O FREEZER",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "piophyRduQ8",
+     "titre": "DESCONGELAR O FREEZER/CONGELADOR : ORGANIZAÇÃO E LIMPEZA| A DICA DO DIA COM FLÁVIA FERRARI",
+     "chaine": "FLÁVIA FERRARI",
+     "vues": "97 mil visualizações",
+     "date": "há 9 anos",
+     "duree": "3:09",
+     "avatar": "https://yt3.ggpht.com/lFV-fZQ16bUlt0xz2UpACWo8hsEUcUh5257fyFuTdjrG7GnaU-RsrN1ttGSmo2JZRo45Asfo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DONDURUCUNUN",
+     [
+      {
+       "t": "BUZUNU ÇÖZMEK",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7LuYdLYR46I",
+     "titre": "DERİN DONDURUCU BUZ TEMİZLİĞİ NASIL YAPILIR?",
+     "chaine": "Teknoozel",
+     "vues": "234 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "5:43",
+     "avatar": "https://yt3.ggpht.com/oabmedKaw3UX8K4VpwB9lNrYKneF-Yy4qpuHMOxZ86bULYuvVdJMG8TBjCUIcprheJc7Iizv7w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ DEZGHEȚI",
+     [
+      {
+       "t": "CONGELATORUL",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "A4oAzN8S2iA",
+     "titre": "Cum dezghetam rapid congelatorul",
+     "chaine": "Voro Mix",
+     "vues": "22 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "2:54",
+     "avatar": "https://yt3.ggpht.com/Cojj03VCPE4uV_dfHUlE2t_nnjXcvn0Or2shOuX1xAOtuQh_QG4tUkp0RaaMQZojNQu4HkbJEQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ODMRAZIT",
+     [
+      {
+       "t": "MRAZÁK",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ljnd7PNZ6Sg",
+     "titre": "RADY, TIPY A TRIKY | Odmrazování mrazáku",
+     "chaine": "OKAY",
+     "vues": "7,2 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "3:03",
+     "avatar": "https://yt3.ggpht.com/49-enbbpnx9MuGx5AWHzA7NBtGDuCVOgzB2ccEc9A4s0xrsiM4NVView8mx3NxQiMbqLQ8tpHW0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "LEOLVASZTANI",
+     [
+      {
+       "t": "A FAGYASZTÓT",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FgBKVHinR_c",
+     "titre": "Fagyasztó leolvasztás 2. rész - Olvasztás",
+     "chaine": "Lukács László - Az élet iskolája",
+     "vues": "27 E megtekintés",
+     "date": "10 évvel ezelőtt",
+     "duree": "4:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOV3azcvK54Nuh5CP8thsh0arUTzgv8NLYfBBIqqyB3A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΑΝΕ",
+     [
+      {
+       "t": "ΑΠΟΨΥΞΗ ΣΤΟ ΨΥΓΕΙΟ",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UoLbcrucyn0",
+     "titre": "Γρήγορη απόψυξη ψυγείου",
+     "chaine": "Fixerman",
+     "vues": "45 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWVz_2sj2Sevf2-8SEr_gAGZe0_HiKR9LH_48nU2QBH1qC=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ODMRZNUTI",
+     [
+      {
+       "t": "FRIŽIDER",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "q3vNpHHFNHE",
+     "titre": "Kako otopiti frizider na najbrzi nacin.",
+     "chaine": "zokina kuhinja 👨‍🍳",
+     "vues": "3,8 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "1:01",
+     "avatar": "https://yt3.ggpht.com/A69enx8ad7QxtDub8Jr_ezJbmMo9_YvZmpq5eY69ml9w42fL3VJadn0GJW37KA7UuowGaowOiA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "QUITAR",
+     [
+      {
+       "t": "EL HIELO DEL CONGELADOR",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fAvYfjoB65U",
+     "titre": "COMO QUITAR HIELO DEL CONGELADOR EN MINUTOS | FRIGORIFICO|",
+     "chaine": "Alfredo Hazlo tú mismo",
+     "vues": "288 K visualizaciones",
+     "date": "hace 7 años",
+     "duree": "1:44",
+     "avatar": "https://yt3.ggpht.com/4NOWDlWo1JMQDeVuYzapVi8DQdt6bPx07w_Sa2-y00jsowXPXjDGAIpBoTgaNNcqv7e_tCgRC_g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "DESCONGELAR",
+     [
+      {
+       "t": "EL FREEZER",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "b4H-sL7qmgU",
+     "titre": "DESCONGELAR FREEZER EN 10 MINUTOS/ CONGELADOR (penny pop)",
+     "chaine": "PENNY POP",
+     "vues": "158 k vistas",
+     "date": "hace 4 años",
+     "duree": "1:46",
+     "avatar": "https://yt3.ggpht.com/Xc6X_vO7n0aB-1JBygqWLpWu4zKOj3H07ZWd2N6KCdIioYgklJI_LnTzceZpXYEFwG-dkc0flRM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROZMROZIĆ",
+     [
+      {
+       "t": "ZAMRAŻARKĘ",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bJJz9-URx0g",
+     "titre": "Rozmrażanie zamrażarki, lodówki",
+     "chaine": "Pani Złota Rączka",
+     "vues": "58 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "3:27",
+     "avatar": "https://yt3.ggpht.com/CjLSVGODDt9gCnDSeMd_zzSo9292tUfU0HbKJlLSjFmjjuIMVivvIy90F29dG0bQo9taLGWUvw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYMENIŤ",
+     [
+      {
+       "t": "KOLESO PRI DEFEKTE",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FC-ZVkH4MXk",
+     "titre": "Výmena kolesa pri defekte",
+     "chaine": "Autoškola FUN",
+     "vues": "3,3 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "10:11",
+     "avatar": "https://yt3.ggpht.com/e_YtQAKlKb42SRevhiBLhq3Sy8zjdD3fHr00D55crPHw2RMgc7kqy8vA3oJrASWjEkMQcH_PmVQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZAMIJENITI",
+     [
+      {
+       "t": "GUMU NA AUTU",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vFDlxqCZqPM",
+     "titre": "Kako zamjeniti gumu na autu u 5 jednostavnih koraka",
+     "chaine": "Auto SOS",
+     "vues": "4,6 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "5:09",
+     "avatar": "https://yt3.ggpht.com/bon-08i3XaU8K02hUHoduAVu52aAaiJ5q6bn5fydjr5epb_EA8G3Kw2O7tCGVxMYh2r2iTXgqQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FROSTA AV",
+     [
+      {
+       "t": "FRYSEN",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SXKPeAykxq8",
+     "titre": "Så här frostar du av frysen",
+     "chaine": "AB Eidar, Trollhättans Bostadsbolag",
+     "vues": "12 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "0:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kp3P6lhgWWxbm9z2YifigGe8rKioG0zjMErHbZadqFNw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ATKAUSĒT",
+     [
+      {
+       "t": "LEDUSSKAPI",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dzlNCG4muSA",
+     "titre": "Kā atlaidināt ledusskapi. How to defrost the fridge",
+     "chaine": "Vizdaris",
+     "vues": "1,1 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyiPVpD9e_GkNb64b09qx4i3HHtqiVch03YCKXbLym=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СМЕНИ",
+     [
+      {
+       "t": "ГУМАТА НА КОЛАТА",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Opf0JlmGxDc",
+     "titre": "Как да сменим гума сами!",
+     "chaine": "ЕДНО НАУМ",
+     "vues": "1,8 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "9:55",
+     "avatar": "https://yt3.ggpht.com/iQy-2Mh7mRUZsVlhgp5XmXBa_qaLdvnE1wN-ou0INibNrvsZRLbzzrxEU6FwZNd3HGtPyVgb0Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SULATTAA",
+     [
+      {
+       "t": "PAKASTIN",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tD_UWpsbRTE",
+     "titre": "Näin sulatat pakastimen ja säästät sähköä",
+     "chaine": "Asuntosäätiö",
+     "vues": "4,6 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/flN87qb5DVDAbf7zE_hdW0sVP7DVFg0OnU7P7zbGyaXe1P7EtdI2dP68n7iOSW09Aurnjyy9YaM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAKEISTI",
+     [
+      {
+       "t": "AUTOMOBILIO RATĄ",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iI9Q_fzdH_Q",
+     "titre": "MOKSLO ŽIRNIAI - Kaip pakeisti lengvojo automobilio ratą?",
+     "chaine": "VTDKtv",
+     "vues": "9,7 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "2:26",
+     "avatar": "https://yt3.ggpht.com/RrRQ185xG1Soge1n3-Oo30KU7_R_NMty7HYWomcUWWGPcw3YeusvAUnkn7fQFeDzBlPoEe69toA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  }
+ ]
+}

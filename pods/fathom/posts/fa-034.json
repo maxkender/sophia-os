@@ -8,18 +8,22 @@
  "titre": {
   "en": "10/10 Skills To Learn Before 2027",
   "de": "10/10 Skills zum Lernen vor 2027",
-  "pt": "10/10 habilidades para aprender antes de 2027"
+  "pt": "10/10 habilidades para aprender antes de 2027",
+  "es": "10/10 habilidades para aprender antes de 2027",
+  "es-419": "10/10 habilidades para aprender antes de 2027"
  },
  "legendes": {
   "en": "10/10 Skills To Learn Before 2027 #skills #learnontiktok #selfmastery",
   "de": "10/10 Skills zum Lernen vor 2027 #skills #lernenmittiktok #selbstverbesserung",
-  "pt": "10/10 habilidades para aprender antes de 2027 #habilidades #aprendernotiktok #desenvolvimentopessoal"
+  "pt": "10/10 habilidades para aprender antes de 2027 #habilidades #aprendernotiktok #desenvolvimentopessoal",
+  "es": "10/10 habilidades para aprender antes de 2027 #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "10/10 habilidades para aprender antes de 2027 #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta A. Ses étapes cuisine et croquis, puis guitare et natation à la place des échecs et de la voiture (déjà faits ailleurs). Sophia à l'étape 3 « GET SMARTER EVERY DAY ». en, de et pt (Portugal), vidéos natives par langue, miniatures vérifiées (pas de visage tiers).",
+ "notes": "cta A. Ses étapes cuisine et croquis, puis guitare et natation à la place des échecs et de la voiture (déjà faits ailleurs). Sophia à l'étape 3 « GET SMARTER EVERY DAY ». en, de et pt (Portugal), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -67,6 +71,40 @@
       }
      ],
      "HABILIDADES PARA",
+     [
+      {
+       "t": "ANTES DE 2027",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES PARA APRENDER",
+     [
+      {
+       "t": "ANTES DE 2027",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES PARA APRENDER",
      [
       {
        "t": "ANTES DE 2027",
@@ -122,6 +160,36 @@
      "duree": "41:20",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjf86gk7mnUBFuyHRocbhWSW0tnhNnuwYPGwoZPgcpxIk=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "COCINA COMO",
+     "UN CHEF"
+    ],
+    "video": {
+     "id": "FXZkvjSf05Y",
+     "titre": "TE VOY A ENSEÑAR 7 TÉCNICAS CULINARIAS QUE TODO COCINERO DEBE SABER | GIACOMO BOCCHIO",
+     "chaine": "Giacomo Bocchio",
+     "vues": "1 M de visualizaciones",
+     "date": "hace 3 años",
+     "duree": "19:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOlzK8_ggl74eBiJL_ZZUxczkHM0FgGaxCh0ZpQFSshg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "COCINA COMO",
+     "UN CHEF"
+    ],
+    "video": {
+     "id": "FXZkvjSf05Y",
+     "titre": "TE VOY A ENSEÑAR 7 TÉCNICAS CULINARIAS QUE TODO COCINERO DEBE SABER | GIACOMO BOCCHIO",
+     "chaine": "Giacomo Bocchio",
+     "vues": "1 M de vistas",
+     "date": "hace 3 años",
+     "duree": "19:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOlzK8_ggl74eBiJL_ZZUxczkHM0FgGaxCh0ZpQFSshg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -170,6 +238,36 @@
      "duree": "8:26",
      "avatar": "https://yt3.ggpht.com/4jDnBBRZLoPCW4D2dg4aau1D8sASjYbEMJV9Octxn7PXp9HJ1QtA-y3dyQCODAuRHxRrLQ1jyf8=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "DIBUJA",
+     "LO QUE SEA"
+    ],
+    "video": {
+     "id": "tqbZTi9i2ls",
+     "titre": "Las mejores TÉCNICAS Para hacer BOCETOS",
+     "chaine": "Abranchoart",
+     "vues": "1,3 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "11:07",
+     "avatar": "https://yt3.ggpht.com/4GQ355b_Ep38VOtvmPPJhgoEeoceZG48jkZ-5o55VIA2zCelqBowDWOrMe3umCBQnwQSq1KI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "DIBUJA",
+     "LO QUE SEA"
+    ],
+    "video": {
+     "id": "tqbZTi9i2ls",
+     "titre": "Las mejores TÉCNICAS Para hacer BOCETOS",
+     "chaine": "Abranchoart",
+     "vues": "1.3 M de vistas",
+     "date": "hace 1 año",
+     "duree": "11:07",
+     "avatar": "https://yt3.ggpht.com/4GQ355b_Ep38VOtvmPPJhgoEeoceZG48jkZ-5o55VIA2zCelqBowDWOrMe3umCBQnwQSq1KI=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -211,6 +309,32 @@
      "texte": [
       "aprende algo novo todos os dias,",
       "em 5 minutos."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "MÁS LISTO",
+     "CADA DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "MÁS LISTO",
+     "CADA DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
      ]
     }
    }
@@ -261,6 +385,36 @@
      "duree": "17:42",
      "avatar": "https://yt3.ggpht.com/hXgl0yTWda_MErjhr1vEoIwldCV-RMZTPrJ15qM-QZxi230Mwu9tC3-qsYY6VVYOtLC1upjJIlg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "TOCA LA",
+     "GUITARRA"
+    ],
+    "video": {
+     "id": "g6h2ztdqCc8",
+     "titre": "Leccion #1 - Aprende Guitarra DESDE CERO",
+     "chaine": "Marco Antonio Guitarra",
+     "vues": "8,9 M de visualizaciones",
+     "date": "hace 10 años",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/LdoLINLVqjaGFpowb3GYeucC_HXNZFhKe5isncQppSgqYxkQB4zaRstA1X2bNsDluSYT0I8xclY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "TOCA LA",
+     "GUITARRA"
+    ],
+    "video": {
+     "id": "g6h2ztdqCc8",
+     "titre": "Leccion #1 - Aprende Guitarra DESDE CERO",
+     "chaine": "Marco Antonio Guitarra",
+     "vues": "8.9 M de vistas",
+     "date": "hace 10 años",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/LdoLINLVqjaGFpowb3GYeucC_HXNZFhKe5isncQppSgqYxkQB4zaRstA1X2bNsDluSYT0I8xclY=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -308,6 +462,36 @@
      "date": "há 3 anos",
      "duree": "4:14",
      "avatar": "https://yt3.ggpht.com/B4--cpJcIO2FHLq1hmzOdtK1ybe2bQ7D2l_2P5LOE74iOtlpk0Q-dIReUhsFqH3WJkuO3tXUHQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE",
+     "A NADAR"
+    ],
+    "video": {
+     "id": "euQ7VNaPVH4",
+     "titre": "👉 Aprende a Nadar desde Cero!✅ Guía Completa para Principiantes | PARTE 1",
+     "chaine": "AprendeNadando",
+     "vues": "908 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "13:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l68hdZRgSwCtd0M0iifWo5z4tEWC7uhk0KOtCOVuuOLA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE",
+     "A NADAR"
+    ],
+    "video": {
+     "id": "euQ7VNaPVH4",
+     "titre": "👉 Aprende a Nadar desde Cero!✅ Guía Completa para Principiantes | PARTE 1",
+     "chaine": "AprendeNadando",
+     "vues": "908 k vistas",
+     "date": "hace 3 años",
+     "duree": "13:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l68hdZRgSwCtd0M0iifWo5z4tEWC7uhk0KOtCOVuuOLA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

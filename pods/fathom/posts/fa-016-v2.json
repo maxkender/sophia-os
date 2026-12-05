@@ -8,18 +8,22 @@
  "titre": {
   "en": "5 Skills You Can Learn Instead Of Scrolling",
   "de": "5 Skills, die du statt Scrollen lernen kannst",
-  "pt-BR": "5 habilidades para aprender em vez de rolar o feed"
+  "pt-BR": "5 habilidades para aprender em vez de rolar o feed",
+  "es": "5 habilidades para aprender en vez de hacer scroll",
+  "es-419": "5 habilidades para aprender en vez de hacer scroll"
  },
  "legendes": {
   "en": "5 Skills You Can Learn Instead Of Scrolling #skills #learnontiktok #selfimprovement",
   "de": "5 Skills, die du statt Scrollen lernen kannst #skills #lernenmittiktok #selbstverbesserung",
-  "pt-BR": "5 habilidades para aprender em vez de rolar o feed #habilidades #aprendanotiktok #autodesenvolvimento"
+  "pt-BR": "5 habilidades para aprender em vez de rolar o feed #habilidades #aprendanotiktok #autodesenvolvimento",
+  "es": "5 habilidades para aprender en vez de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "5 habilidades para aprender en vez de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
  },
- "notes": "remplace fa-016 (carte UnSwipe retirée). L'étape 2 « STOP THE SCROLL » redevient une étape normale avec sa vraie vidéo YouTube native (Lavendaire en anglais, Jani Jäckel en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
+ "notes": "remplace fa-016 (carte UnSwipe retirée). L'étape 2 « STOP THE SCROLL » redevient une étape normale avec sa vraie vidéo YouTube native (Lavendaire en anglais, Jani Jäckel en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -74,6 +78,40 @@
       }
      ]
     ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "5 HABILIDADES",
+       "bronze": true
+      }
+     ],
+     "PARA APRENDER EN VEZ",
+     [
+      {
+       "t": "DE HACER SCROLL",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "5 HABILIDADES",
+       "bronze": true
+      }
+     ],
+     "PARA APRENDER EN VEZ",
+     [
+      {
+       "t": "DE HACER SCROLL",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -118,6 +156,34 @@
      "date": "há 8 anos",
      "duree": "13:25",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_moyLRg4mLejXMsF2FPiI_dpzjG5v2Evy5mw_f8VLES9pc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE AJEDREZ"
+    ],
+    "video": {
+     "id": "x4R2EPkYzZk",
+     "titre": "Cómo jugar al Ajedrez. Tutorial de Ajedrez para principiantes por Pepe Cuenca",
+     "chaine": "Chesscom Eventos en Español",
+     "vues": "2,6 M de visualizaciones",
+     "date": "hace 6 años",
+     "duree": "13:45",
+     "avatar": "https://yt3.ggpht.com/vwSpinNZav9_3YWZKs7NEhc5CkoP_4uQkwwnJD2ATLxMovDBfZuF0O7h7dPbDaVIw_3UF5I6=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE AJEDREZ"
+    ],
+    "video": {
+     "id": "x4R2EPkYzZk",
+     "titre": "Cómo jugar al Ajedrez. Tutorial de Ajedrez para principiantes por Pepe Cuenca",
+     "chaine": "Chesscom Eventos en Español",
+     "vues": "2.6 M de vistas",
+     "date": "hace 6 años",
+     "duree": "13:45",
+     "avatar": "https://yt3.ggpht.com/vwSpinNZav9_3YWZKs7NEhc5CkoP_4uQkwwnJD2ATLxMovDBfZuF0O7h7dPbDaVIw_3UF5I6=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -164,6 +230,36 @@
      "date": "há 10 meses",
      "duree": "8:34",
      "avatar": "https://yt3.ggpht.com/70ZPupeNBy6oFWokZPzOhL5IZQ3xLaSt6pudXwkRsW9Ovel2JSDN0zeji0FII0fVYALjz3OKQbI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "DEJA DE",
+     "HACER SCROLL"
+    ],
+    "video": {
+     "id": "McfYGVLsPDo",
+     "titre": "Cómo Vencer la Adicción al Scroll Infinito (Sin Fuerza de Voluntad)",
+     "chaine": "Monoverso Mental",
+     "vues": "552 K visualizaciones",
+     "date": "hace 9 meses",
+     "duree": "8:41",
+     "avatar": "https://yt3.ggpht.com/nwoaGoao5s7xkjr5xDqyxNK110HijNnzMmg96xmU1MWbfRu1B9yG6Y9CS3W_r78c00-Xz_RBnDk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "DEJA DE",
+     "HACER SCROLL"
+    ],
+    "video": {
+     "id": "McfYGVLsPDo",
+     "titre": "Cómo Vencer la Adicción al Scroll Infinito (Sin Fuerza de Voluntad)",
+     "chaine": "Monoverso Mental",
+     "vues": "552 k vistas",
+     "date": "hace 9 meses",
+     "duree": "8:41",
+     "avatar": "https://yt3.ggpht.com/nwoaGoao5s7xkjr5xDqyxNK110HijNnzMmg96xmU1MWbfRu1B9yG6Y9CS3W_r78c00-Xz_RBnDk=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -213,6 +309,36 @@
      "duree": "15:22",
      "avatar": "https://yt3.ggpht.com/7ExhjNSSZa9NIe2UYOGtpyHeYRxaNU2ipf7Q4tD-qoM1wJDsIxM6d6iMr3YZuXdcvBoZjbT2LA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "RESUELVE EL",
+     "CUBO DE RUBIK"
+    ],
+    "video": {
+     "id": "GyY0OxDk5lI",
+     "titre": "Resolver cubo de Rubik 3x3 (Principiantes) | Rápido y Fácil | EL MEJOR TUTORIAL | Español",
+     "chaine": "Cuby",
+     "vues": "86 M de visualizaciones",
+     "date": "hace 11 años",
+     "duree": "38:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ki1hWmCujGbk4_8wNHIVdZOe9p81HW8rK5uiib7ecptlU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "RESUELVE EL",
+     "CUBO DE RUBIK"
+    ],
+    "video": {
+     "id": "GyY0OxDk5lI",
+     "titre": "Resolver cubo de Rubik 3x3 (Principiantes) | Rápido y Fácil | EL MEJOR TUTORIAL | Español",
+     "chaine": "Cuby",
+     "vues": "86 M de vistas",
+     "date": "hace 11 años",
+     "duree": "38:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ki1hWmCujGbk4_8wNHIVdZOe9p81HW8rK5uiib7ecptlU=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -254,6 +380,32 @@
      "texte": [
       "aprenda algo novo todo dia,",
       "em 5 minutos."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE UN",
+     "TEMA NUEVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE UN",
+     "TEMA NUEVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
      ]
     }
    }
@@ -301,6 +453,34 @@
      "date": "há 1 ano",
      "duree": "10:51",
      "avatar": "https://yt3.ggpht.com/LoIN77vSH_dLOIRRZbHC2kkCsWbXrndkTvNEx6gkI3cjPEyjSChGUc4p0glJk1Tt_jx47is_Pp0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "EMPIEZA A DIBUJAR"
+    ],
+    "video": {
+     "id": "P2tuozd5DvA",
+     "titre": "Si empezara a Dibujar en 2026, Haria ESTO 🚀 | Cómo Aprender a Dibujar",
+     "chaine": "Ruiveran",
+     "vues": "699 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "13:12",
+     "avatar": "https://yt3.ggpht.com/g6yvmEBZ_S0HAvfKhjIseSau0XRKXG_bLyVCQ8OyYeOmjtfrFUPhyzx4qaWqycinWYXm1G1s=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "EMPIEZA A DIBUJAR"
+    ],
+    "video": {
+     "id": "P2tuozd5DvA",
+     "titre": "Si empezara a Dibujar en 2026, Haria ESTO 🚀 | Cómo Aprender a Dibujar",
+     "chaine": "Ruiveran",
+     "vues": "699 k vistas",
+     "date": "hace 1 año",
+     "duree": "13:12",
+     "avatar": "https://yt3.ggpht.com/g6yvmEBZ_S0HAvfKhjIseSau0XRKXG_bLyVCQ8OyYeOmjtfrFUPhyzx4qaWqycinWYXm1G1s=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -1,0 +1,527 @@
+{
+ "id": "mm-o081",
+ "titre": "Things that rewire your brain",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that rewire your brain, ranked by how fast they work #brain #mentalmaxxing #tierlist #neuroplasticity",
+  "pl": "rzeczy, które zmieniają twój mózg, według tego, jak szybko działają #mózg #mentalmaxxing #tierlist #rozwojosobisty",
+  "hu": "dolgok, amik átírják az agyad, aszerint, milyen gyorsan hatnak #agy #mentalmaxxing #tierlist #önfejlesztés",
+  "fr": "ce qui recâble ton cerveau, classé selon la vitesse #cerveau #mentalmaxxing #tierlist #developpementpersonnel"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7690401294120389889/2",
+   "boite": [
+    216,
+    6,
+    648,
+    498
+   ]
+  },
+  "haut": {
+   "en": "things that",
+   "pl": "rzeczy, które",
+   "hu": "dolgok, amik",
+   "fr": "ce qui"
+  },
+  "gros": {
+   "en": "rewire",
+   "pl": "zmieniają",
+   "hu": "átírják",
+   "fr": "recâble"
+  },
+  "bas": {
+   "en": "your brain",
+   "pl": "twój mózg",
+   "hu": "az agyad",
+   "fr": "ton cerveau"
+  },
+  "edition": {
+   "en": "neuroplasticity edition",
+   "pl": "edycja neuroplastyczność",
+   "hu": "neuroplaszticitás",
+   "fr": "édition neuroplasticité"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7686526569703017735/2",
+     "boite": [
+      30,
+      792,
+      362,
+      380
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my rewiring",
+  "pl": "oceń mój ranking",
+  "hu": "értékeld a rangsorom",
+  "fr": "note mon classement"
+ },
+ "pied": {
+  "en": "what are you rewiring right now?",
+  "pl": "co teraz zmieniasz?",
+  "hu": "te most min dolgozol?",
+  "fr": "tu changes quoi en ce moment ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "rewires fast",
+    "pl": "działa szybko",
+    "hu": "gyorsan hat",
+    "fr": "recâble vite"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "mastering|a skill",
+      "pl": "opanować|umiejętność",
+      "hu": "profi lenni|valamiben",
+      "fr": "maîtriser|un truc"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "a day|without phone",
+      "pl": "dzień|bez telefonu",
+      "hu": "egy nap|telefon nélkül",
+      "fr": "une journée|sans téléphone"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "keeping|your word",
+      "pl": "dotrzymywanie|słowa",
+      "hu": "betartani|a szavad",
+      "fr": "tenir|parole"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pl": "mocne",
+    "hu": "erős",
+    "fr": "fort"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "pl": "zimny prysznic",
+      "hu": "hideg zuhany",
+      "fr": "douche froide"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pl": "medytacja",
+      "hu": "meditáció",
+      "fr": "méditation"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep work",
+      "pl": "deep work",
+      "hu": "fókuszmunka",
+      "fr": "travail profond"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a long walk",
+      "pl": "długi|spacer",
+      "hu": "hosszú|séta",
+      "fr": "une longue|marche"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "pl": "solidne",
+    "hu": "stabil",
+    "fr": "solide"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess",
+      "pl": "szachy",
+      "hu": "sakk",
+      "fr": "échecs"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "pl": "czytanie",
+      "hu": "olvasás",
+      "fr": "lire"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "pl": "8h snu",
+      "hu": "8 óra alvás",
+      "fr": "8h de sommeil"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "pl": "ciężki|trening",
+      "hu": "kemény|edzés",
+      "fr": "une séance|dure"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "slow",
+    "pl": "powoli",
+    "hu": "lassan",
+    "fr": "lent"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "pl": "muzyka",
+      "hu": "zene",
+      "fr": "musique"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "pl": "podcast",
+      "hu": "egy podcast",
+      "fr": "un podcast"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "pl": "serial",
+      "hu": "egy sorozat",
+      "fr": "une série"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "pl": "filmiki|motywacyjne",
+      "hu": "motivációs|videók",
+      "fr": "vidéos|motivation"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "rewires it wrong",
+    "pl": "psuje",
+    "hu": "rontja",
+    "fr": "dérègle"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "pl": "cukier",
+      "hu": "cukor",
+      "fr": "sucre"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "likes",
+      "pl": "lajki",
+      "hu": "lájkok",
+      "fr": "les likes"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "pl": "gaming|cały dzień",
+      "hu": "gaming|egész nap",
+      "fr": "gaming|toute la journée"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "pl": "przekąski",
+      "hu": "nassolás",
+      "fr": "grignoter"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "fries it",
+   "pl": "smaży mózg",
+   "hu": "kisüti",
+   "fr": "le grille"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pl": "nieskończone|reelsy",
+     "hu": "végtelen reels",
+     "fr": "reels sans fin"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "pl": "scroll|o 3 w nocy",
+     "hu": "hajnali 3-as|görgetés",
+     "fr": "scroller à 3h"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "bukmacherka",
+     "hu": "fogadós appok",
+     "fr": "applis de paris"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój wybór|(skomentuj)",
+     "hu": "a te tipped|(kommenteld)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 20/11 : full test, accroche « things that X » (forme de @mentalapp), thème cerveau. Langues en, pl, hu, fr ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

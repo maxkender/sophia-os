@@ -1,0 +1,527 @@
+{
+ "id": "mm-o080",
+ "titre": "Sleepmaxxing things",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "sleepmaxxing, ranked by how deep you actually sleep #sleepmaxxing #mentalmaxxing #tierlist #sleep",
+  "it": "sleepmaxxing, in base a quanto dormi davvero bene #sleepmaxxing #mentalmaxxing #tierlist #sonno",
+  "es": "sleepmaxxing, según lo profundo que duermes de verdad #sleepmaxxing #mentalmaxxing #tierlist #dormir",
+  "pt-BR": "sleepmaxxing, por quão profundo você dorme de verdade #sleepmaxxing #mentalmaxxing #tierlist #sono"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7698939556371975431/6",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "sleepmaxxing",
+   "it": "cose da",
+   "es": "cosas de",
+   "pt-BR": "coisas de"
+  },
+  "gros": {
+   "en": "things",
+   "it": "sleepmaxxing",
+   "es": "sleepmaxxing",
+   "pt-BR": "sleepmaxxing"
+  },
+  "bas": {
+   "en": "that actually work",
+   "it": "che funzionano",
+   "es": "que funcionan",
+   "pt-BR": "que funcionam"
+  },
+  "edition": {
+   "en": "deep sleep edition",
+   "it": "edizione sonno profondo",
+   "es": "edición sueño profundo",
+   "pt-BR": "edição sono profundo"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7697820355800370448/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my sleep routine",
+  "it": "vota la mia routine del sonno",
+  "es": "califica mi rutina de sueño",
+  "pt-BR": "avalia minha rotina de sono"
+ },
+ "pied": {
+  "en": "what time did you sleep last night?",
+  "it": "a che ora hai dormito ieri?",
+  "es": "¿a qué hora te dormiste anoche?",
+  "pt-BR": "que horas você dormiu ontem?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "deep sleep",
+    "it": "sonno profondo",
+    "es": "sueño profundo",
+    "pt-BR": "sono profundo"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "an early night",
+      "it": "andare a letto presto",
+      "es": "acostarse pronto",
+      "pt-BR": "dormir cedo"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sunlight",
+      "it": "luce del sole",
+      "es": "luz del sol",
+      "pt-BR": "luz do sol"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone out|of the room",
+      "it": "telefono fuori|dalla stanza",
+      "es": "móvil fuera|del cuarto",
+      "pt-BR": "celular fora|do quarto"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "it": "ottimo",
+    "es": "genial",
+    "pt-BR": "ótimo"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a walk|after dinner",
+      "it": "camminare|dopo cena",
+      "es": "caminar|tras cenar",
+      "pt-BR": "caminhar|pós-janta"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "it": "tisana",
+      "es": "infusión",
+      "pt-BR": "chá"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "quiet room",
+      "it": "stanza|silenziosa",
+      "es": "cuarto|tranquilo",
+      "pt-BR": "quarto|silencioso"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|before bed",
+      "it": "leggere prima|di dormire",
+      "es": "leer antes|de dormir",
+      "pt-BR": "ler antes|de dormir"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "it": "aiuta",
+    "es": "ayuda",
+    "pt-BR": "ajuda"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "warm shower",
+      "it": "doccia calda",
+      "es": "ducha|caliente",
+      "pt-BR": "banho quente"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "light dinner",
+      "it": "cena leggera",
+      "es": "cena ligera",
+      "pt-BR": "jantar leve"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "slow music",
+      "it": "musica lenta",
+      "es": "música lenta",
+      "pt-BR": "música calma"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "breathing",
+      "it": "respirazione",
+      "es": "respirar",
+      "pt-BR": "respiração"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "it": "mah",
+    "es": "meh",
+    "pt-BR": "meh"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "it": "pisolino|di 20 min",
+      "es": "siesta de|20 min",
+      "pt-BR": "cochilo de|20 min"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "a 2h nap",
+      "it": "pisolino|di 2 ore",
+      "es": "siesta de 2h",
+      "pt-BR": "cochilo de 2h"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "podcast|in bed",
+      "it": "podcast|a letto",
+      "es": "pódcast|en la cama",
+      "pt-BR": "podcast|na cama"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one movie",
+      "it": "un film",
+      "es": "una peli",
+      "pt-BR": "um filme"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "keeps you up",
+    "it": "ti tiene sveglio",
+    "es": "te desvela",
+    "pt-BR": "te deixa acordado"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "evening coffee",
+      "it": "caffè serale",
+      "es": "café de noche",
+      "pt-BR": "café à noite"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "it": "spuntino|tardivo",
+      "es": "picoteo tarde",
+      "pt-BR": "lanche tarde"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all night",
+      "it": "giocare|tutta notte",
+      "es": "jugar|toda la noche",
+      "pt-BR": "jogar|a noite toda"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "it": "youtube|a letto",
+      "es": "youtube|en la cama",
+      "pt-BR": "youtube|na cama"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "insomnia",
+   "it": "insonnia",
+   "es": "insomnio",
+   "pt-BR": "insônia"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "it": "reel a letto",
+     "es": "reels en la cama",
+     "pt-BR": "reels na cama"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "scrolling|till 3am",
+     "it": "scrollare|fino alle 3",
+     "es": "scroll hasta|las 3",
+     "pt-BR": "scroll|até as 3h"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     601,
+     847,
+     99,
+     106
+    ],
+    "t": {
+     "en": "midnight|fast food",
+     "it": "fast food|a mezzanotte",
+     "es": "fast food|a medianoche",
+     "pt-BR": "fast food|à meia-noite"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 19/11 : full test (les lignes G1 de la boîte étaient refusées en accroche_voisine), accroche « X things », thème sommeil. Langues en, it, es, pt-BR ; couverture propre à chaque langue (en classique téléphone la nuit, it collage doomscroll, es classique sans téléphone, pt-BR classique douche froide). cta B (dernière case du S+)."
+}

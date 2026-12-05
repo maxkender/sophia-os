@@ -786,3 +786,18 @@ recalculée à la main, rejouabilité, derniers plans).
   semaine. 0721 : Plony (voie 1) s'étale dans toutes les langues où l'on
   recrute. Changements de labels (doublons white_bg/Fathomly, daniela,
   comptes en warmup vers Fathomly) : le 15/11 avec Adrien.
+- **4/12, l'anglais récolte (0945, décision de Max)** : spec et chiffres dans
+  `analyse/rapports/2026-12-04-spec-bleo-anglais.md` (phase 1).
+  - (E) `valeur.facteur_non_gagnant` 0,5 → 0,35 ;
+  - (C) aucun passage de test sur un compte anglais (`file_juger.langues_sans_test`),
+    sauf label sans compte avec une médiane dans une autre langue ; le repli
+    `hors_file` reste ;
+  - (D) fatigue 0,85 par post au lieu de 0,6 pour un gagnant en anglais
+    (`valeur.fatigue_post_gagnant_langues`), à la nuit et pendant le tirage.
+  - Essai avant application (tirage du 6/12 sur les comptes en, hu, pl et tr,
+    annulé) : sur les comptes anglais, tests 31 → 12 (le reste : repli
+    `hors_file`), récolte 39 → 53, gagnants resservis 10 → 15, 0 créneau vide ;
+    nuit : facteur 0,850 pour les gagnants anglais, 0,600 ailleurs.
+  - Premier plan concerné : celui du 6/12 (tirage du 5/12, 14 h). Mesure 14 jours
+    après (cibles : tests et non-gagnants sous 15 % des posts anglais, percée
+    anglaise ≥ 16 %).

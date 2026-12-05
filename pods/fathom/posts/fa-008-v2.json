@@ -8,18 +8,22 @@
  "titre": {
   "en": "How To Step Outside Of Your Comfort Zone",
   "de": "Wie du deine Komfortzone verlässt",
-  "pt-BR": "Como sair da sua zona de conforto"
+  "pt-BR": "Como sair da sua zona de conforto",
+  "es": "Cómo salir de tu zona de confort",
+  "es-419": "Cómo salir de tu zona de confort"
  },
  "legendes": {
   "en": "How To Step Outside Of Your Comfort Zone #comfortzone #selfimprovement #learnontiktok",
   "de": "Wie du deine Komfortzone verlässt #komfortzone #selbstverbesserung #lernenmittiktok",
-  "pt-BR": "Como sair da sua zona de conforto #zonadeconforto #autodesenvolvimento #aprendanotiktok"
+  "pt-BR": "Como sair da sua zona de conforto #zonadeconforto #autodesenvolvimento #aprendanotiktok",
+  "es": "Cómo salir de tu zona de confort #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Cómo salir de tu zona de confort #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7435207007541480224"
  },
- "notes": "remplace fa-008 (carte UnSwipe retirée). L'étape 2 « STOP DOOMSCROLLING » redevient une étape normale avec sa vraie vidéo YouTube native ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré dans les langues où le label a un compte (en, de). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
+ "notes": "remplace fa-008 (carte UnSwipe retirée). L'étape 2 « STOP DOOMSCROLLING » redevient une étape normale avec sa vraie vidéo YouTube native ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré dans les langues où le label a un compte (en, de). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -60,6 +64,40 @@
      [
       {
        "t": "ZONA DE CONFORTO",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "CÓMO SALIR",
+       "bronze": true
+      }
+     ],
+     "DE TU",
+     [
+      {
+       "t": "ZONA DE CONFORT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "CÓMO SALIR",
+       "bronze": true
+      }
+     ],
+     "DE TU",
+     [
+      {
+       "t": "ZONA DE CONFORT",
        "bronze": true
       }
      ]
@@ -110,6 +148,36 @@
      "duree": "30:18",
      "avatar": "https://yt3.ggpht.com/dt69n0mG9uvraal_jn52X0uCNcQST3Udkbfth3QyNSkPC75NTOtNxFIPIdwR4ZrtLBeKfpYaQA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "HABLA CON",
+     "DESCONOCIDOS"
+    ],
+    "video": {
+     "id": "NNsZH59kP3k",
+     "titre": "Cómo Iniciar una Conversación con Cualquier Persona",
+     "chaine": "La Píldora Mágica",
+     "vues": "627 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/mbvY1PpASlEGdtBb6rCSXf5WnBQ4DOUG-vdyEKKVvB6zyNbvY0Br9NNpcdbTe0Z9aS0Rx9hg1Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "HABLA CON",
+     "DESCONOCIDOS"
+    ],
+    "video": {
+     "id": "NNsZH59kP3k",
+     "titre": "Cómo Iniciar una Conversación con Cualquier Persona",
+     "chaine": "La Píldora Mágica",
+     "vues": "627 k vistas",
+     "date": "hace 2 años",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/mbvY1PpASlEGdtBb6rCSXf5WnBQ4DOUG-vdyEKKVvB6zyNbvY0Br9NNpcdbTe0Z9aS0Rx9hg1Q=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -157,6 +225,36 @@
      "duree": "8:34",
      "avatar": "https://yt3.ggpht.com/70ZPupeNBy6oFWokZPzOhL5IZQ3xLaSt6pudXwkRsW9Ovel2JSDN0zeji0FII0fVYALjz3OKQbI=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "DEJA DE",
+     "HACER SCROLL"
+    ],
+    "video": {
+     "id": "McfYGVLsPDo",
+     "titre": "Cómo Vencer la Adicción al Scroll Infinito (Sin Fuerza de Voluntad)",
+     "chaine": "Monoverso Mental",
+     "vues": "552 K visualizaciones",
+     "date": "hace 9 meses",
+     "duree": "8:41",
+     "avatar": "https://yt3.ggpht.com/nwoaGoao5s7xkjr5xDqyxNK110HijNnzMmg96xmU1MWbfRu1B9yG6Y9CS3W_r78c00-Xz_RBnDk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "DEJA DE",
+     "HACER SCROLL"
+    ],
+    "video": {
+     "id": "McfYGVLsPDo",
+     "titre": "Cómo Vencer la Adicción al Scroll Infinito (Sin Fuerza de Voluntad)",
+     "chaine": "Monoverso Mental",
+     "vues": "552 k vistas",
+     "date": "hace 9 meses",
+     "duree": "8:41",
+     "avatar": "https://yt3.ggpht.com/nwoaGoao5s7xkjr5xDqyxNK110HijNnzMmg96xmU1MWbfRu1B9yG6Y9CS3W_r78c00-Xz_RBnDk=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -202,6 +300,34 @@
      "duree": "28:03",
      "avatar": "https://yt3.ggpht.com/kaaafOyPViY7fESHMAn9_fEiSzCMBbaLZXyk3D6gQVIiJa0E3S_NXwls-S6Cafljnj9aNOLO=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "VIAJA SOLO"
+    ],
+    "video": {
+     "id": "zXJBGR8eZ1w",
+     "titre": "VIAJAR SOLO | Consejos para empezar y porqué hacerlo",
+     "chaine": "Ser Nómada",
+     "vues": "38 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "11:06",
+     "avatar": "https://yt3.ggpht.com/iENX_SuG16oXppXHfkTTS0zo1vzP8v9l1tRzi6vEOdfy14WQe71qD-93J0a_oioMpFa_jjnN=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "VIAJA SOLO"
+    ],
+    "video": {
+     "id": "zXJBGR8eZ1w",
+     "titre": "VIAJAR SOLO | Consejos para empezar y porqué hacerlo",
+     "chaine": "Ser Nómada",
+     "vues": "38 k vistas",
+     "date": "hace 2 años",
+     "duree": "11:06",
+     "avatar": "https://yt3.ggpht.com/iENX_SuG16oXppXHfkTTS0zo1vzP8v9l1tRzi6vEOdfy14WQe71qD-93J0a_oioMpFa_jjnN=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -241,6 +367,32 @@
      "texte": [
       "5 minutos por dia",
       "para saber um pouco de tudo."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "EXPLORA",
+     "TEMAS NUEVOS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "EXPLORA",
+     "TEMAS NUEVOS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
      ]
     }
    }
@@ -287,6 +439,34 @@
      "date": "há 4 anos",
      "duree": "7:59",
      "avatar": "https://yt3.ggpht.com/OTYFvyU919jH9jY4pdu5OJsqzEnxtCIie48q6M85JhHoVngTN4q6PoWWJ1F7ia73rqSOZUF5mw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LEVÁNTATE TEMPRANO"
+    ],
+    "video": {
+     "id": "ZgcZXQmjkrY",
+     "titre": "Cómo Despertarte Temprano más Fácilmente sin Ponerte 6 Alarmas",
+     "chaine": "Iosu Gamboa",
+     "vues": "398 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "8:05",
+     "avatar": "https://yt3.ggpht.com/nJp6lEmpWtorNm6GqUVDjVbKY_EFq_wPgfBaNC6Ea068eNHmweA2JsrJjPC52NPV5loC-MrI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LEVÁNTATE TEMPRANO"
+    ],
+    "video": {
+     "id": "ZgcZXQmjkrY",
+     "titre": "Cómo Despertarte Temprano más Fácilmente sin Ponerte 6 Alarmas",
+     "chaine": "Iosu Gamboa",
+     "vues": "398 k vistas",
+     "date": "hace 5 años",
+     "duree": "8:05",
+     "avatar": "https://yt3.ggpht.com/nJp6lEmpWtorNm6GqUVDjVbKY_EFq_wPgfBaNC6Ea068eNHmweA2JsrJjPC52NPV5loC-MrI=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

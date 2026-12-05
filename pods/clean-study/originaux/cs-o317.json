@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o317",
+  "type_bleo": "full_test",
+  "titre": "how i learn science vocabulary without mixing up the words #studytok #studytips #science",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 5/12 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre / se souvenir. Gestes vrais : la racine des mots, un dessin par mot, des paires de mots qui se ressemblent, l'histoire du mot raconté comme une histoire (slide Sophia, 5), un glossaire par chapitre, se tester dans les deux sens. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f314360a",
+      "texte_overlay": "how i learn science vocabulary\nwithout mixing up the words",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "4a0e6477",
+      "texte_overlay": "i look at the roots.\n\"photo\" = light, \"synthesis\" = making.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a72bdf6e",
+      "texte_overlay": "one tiny drawing per word.\nugly is fine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f06cf274",
+      "texte_overlay": "words that look alike go side by side.\nmitosis and meiosis, on the same line.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "d11ea87b",
+      "texte_overlay": "i read where the word comes from, told as a story.\nthat's how i finally remember it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i read where the word comes from, told as a story\non a micro-learning app like the Sophia app.\nthat's how i finally remember it."
+    },
+    {
+      "position": 6,
+      "media_id": "432735c5",
+      "texte_overlay": "a glossary at the end of each chapter.\nmy own words.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "239e2cdf",
+      "texte_overlay": "i test myself both ways.\nword to meaning, meaning to word.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

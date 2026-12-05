@@ -1,0 +1,1097 @@
+{
+ "id": "da-025",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of ADHD hobbies (part 8)",
+  "es-419": "Iceberg de hobbies TDAH (parte 8)",
+  "tr": "DEHB hobileri buzdağı (8. bölüm)",
+  "hu": "ADHD-s hobbik jéghegye (8. rész)",
+  "ro": "Icebergul hobby-urilor ADHD (partea a 8-a)",
+  "cs": "Ledovec ADHD koníčků (8. část)",
+  "sr": "Santa leda ADHD hobija (8. deo)",
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (μέρος 8)",
+  "it": "Iceberg degli hobby ADHD (parte 8)",
+  "de": "Eisberg der ADHS-Hobbys (Teil 8)",
+  "lv": "Aisbergs: ADHD hobiji (8. daļa)",
+  "pt-BR": "Iceberg de hobbies TDAH (parte 8)",
+  "sk": "Ľadovec ADHD koníčkov (8. časť)",
+  "hr": "Santa leda ADHD hobija (8. dio)"
+ },
+ "legendes": {
+  "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
+  "es-419": "#tdah #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#dehb #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#adhd #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#adhd #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "oeuvres": {
+  "images/objets/tambourin.png": {
+   "musee": "The Met",
+   "id": "501170",
+   "titre": "Tambourine",
+   "artiste": "",
+   "date": "mid 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/501170"
+  },
+  "images/objets/panier.png": {
+   "musee": "The Met",
+   "id": "319012",
+   "titre": "Basket",
+   "artiste": "",
+   "date": "ca. 1850",
+   "url": "https://www.metmuseum.org/art/collection/search/319012"
+  },
+  "images/objets/clarinette.png": {
+   "musee": "The Met",
+   "id": "505208",
+   "titre": "Clarinet",
+   "artiste": "Valentine Metzler",
+   "date": "ca. 1830",
+   "url": "https://www.metmuseum.org/art/collection/search/505208"
+  },
+  "images/objets/tambour-militaire.png": {
+   "musee": "The Met",
+   "id": "503818",
+   "titre": "Side Drum",
+   "artiste": "",
+   "date": "1694–1733",
+   "url": "https://www.metmuseum.org/art/collection/search/503818"
+  },
+  "images/objets/mortier-bronze.png": {
+   "musee": "The Met",
+   "id": "460435",
+   "titre": "Mortar",
+   "artiste": "",
+   "date": "18th or 19th century, after a 15th century model",
+   "url": "https://www.metmuseum.org/art/collection/search/460435"
+  },
+  "images/objets/bonbonniere.png": {
+   "musee": "The Met",
+   "id": "193798",
+   "titre": "Bonbonnière",
+   "artiste": "Jacques Philippe Le Bas",
+   "date": "ca. 1765–1770",
+   "url": "https://www.metmuseum.org/art/collection/search/193798"
+  },
+  "images/objets/tabatiere-or.png": {
+   "musee": "The Met",
+   "id": "205213",
+   "titre": "Snuffbox",
+   "artiste": "",
+   "date": "1710–20",
+   "url": "https://www.metmuseum.org/art/collection/search/205213"
+  },
+  "images/objets/encrier-2.png": {
+   "musee": "The Met",
+   "id": "4433",
+   "titre": "Inkstand",
+   "artiste": "John Coney",
+   "date": "1710–20",
+   "url": "https://www.metmuseum.org/art/collection/search/4433"
+  },
+  "images/objets/cloche.png": {
+   "musee": "The Met",
+   "id": "505062",
+   "titre": "Bell",
+   "artiste": "",
+   "date": "ca. 1875–89",
+   "url": "https://www.metmuseum.org/art/collection/search/505062"
+  },
+  "images/objets/metronome.png": {
+   "musee": "The Met",
+   "id": "503169",
+   "titre": "Metronome",
+   "artiste": "Johann Nepomuk Maelzel",
+   "date": "ca. 1821",
+   "url": "https://www.metmuseum.org/art/collection/search/503169"
+  },
+  "images/objets/harpe-pedale.png": {
+   "musee": "The Met",
+   "id": "503991",
+   "titre": "Pedal Harp",
+   "artiste": "Lyon & Healy",
+   "date": "1891–95",
+   "url": "https://www.metmuseum.org/art/collection/search/503991"
+  }
+ },
+ "notes": "Full test : « Iceberg of ADHD hobbies (part 8) », avec les objets les moins utilisés. Artura au 3e étage : « art history on artura », cta A. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "ADHD hobbies",
+    "note": "*part 8"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*parte 8"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "DEHB hobileri",
+    "note": "*8. bölüm"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "ADHD-s hobbik",
+    "note": "*8. rész"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor ADHD",
+    "note": "*partea a 8-a"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "ADHD koníčků",
+    "note": "*8. část"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*8. deo"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "χόμπι ΔΕΠΥ",
+    "note": "*μέρος 8"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD",
+    "note": "*parte 8"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "ADHS-Hobbys",
+    "note": "*Teil 8"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "ADHD hobiji",
+    "note": "*8. daļa"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*parte 8"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "ADHD koníčkov",
+    "note": "*8. časť"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*8. dio"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "tambourine",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "basket weaving",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "clarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "drumming",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "cooking from scratch",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "miniature painting",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "jewelry making",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "calligraphy",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "art history on artura",
+       "image": "artura"
+      },
+      {
+       "t": "bell collecting",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "music theory",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "harp",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "pandereta",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "cestería",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "clarinete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "tocar batería",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "cocinar desde cero",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "pintura en miniatura",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "hacer joyas",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "caligrafía",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "historia del arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "coleccionar campanas",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "teoría musical",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "arpa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "tef",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "sepet örme",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "klarnet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "davul çalmak",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "sıfırdan yemek",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "minyatür resim",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "takı yapımı",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "hat sanatı",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "artura'da sanat tarihi",
+       "image": "artura"
+      },
+      {
+       "t": "çan koleksiyonu",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "müzik teorisi",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "arp",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "csörgődob",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "kosárfonás",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "klarinét",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "dobolás",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "főzés alapoktól",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "miniatúrák",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "ékszerek",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "kalligráfia",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "művészet (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "harangok gyűjtése",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "zeneelmélet",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "hárfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "tamburină",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "împletit coșuri",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "clarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "cântat la tobă",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "gătit de la zero",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "pictură în miniatură",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "bijuterii handmade",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "caligrafie",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "istoria artei pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "colecționat clopote",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "teorie muzicală",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "harpă",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "tamburína",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "pletení košíků",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "bubnování",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "vaření od nuly",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "miniaturní malba",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "výroba šperků",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "kaligrafie",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "dějiny umění (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "sbírání zvonů",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "hudební teorie",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "harfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "pletenje korpi",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "bubnjanje",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "kuvanje od nule",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "minijaturno slikarstvo",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "izrada nakita",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "kaligrafija",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "umetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "skupljanje zvona",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "teorija muzike",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "harfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "ντέφι",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "πλέξιμο καλαθιών",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "κλαρίνο",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "ντραμς",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "σπιτικό φαγητό",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "μινιατούρες",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "κατασκευή κοσμημάτων",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "καλλιγραφία",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "τέχνη στο artura",
+       "image": "artura"
+      },
+      {
+       "t": "συλλογή καμπάνων",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "θεωρία μουσικής",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "άρπα",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "tamburello",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "intrecciare cesti",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "clarinetto",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "suonare la batteria",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "cucinare da zero",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "pittura in miniatura",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "creare gioielli",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "calligrafia",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "collezionare campane",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "teoria musicale",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "arpa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "Korbflechten",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "Klarinette",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "Trommeln",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "Kochen von Grund auf",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "Miniaturen",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "Schmuck machen",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "Kalligrafie",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Glocken sammeln",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "Musiktheorie",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "Harfe",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "tamburīns",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "grozu pīšana",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "klarnete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "bungošana",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "ēst gatavošana",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "miniatūru glezniecība",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "rotaslietu darīšana",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "kaligrāfija",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zvanu vākšana",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "mūzikas teorija",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "arfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "pandeiro",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "cestaria",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "clarinete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "tocar bateria",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "cozinhar do zero",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "pintura em miniatura",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "fazer bijuterias",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "caligrafia",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "colecionar sinos",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "teoria musical",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "harpa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "tamburína",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "pletenie košíkov",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "bubnovanie",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "varenie od nuly",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "miniatúrna maľba",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "výroba šperkov",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "kaligrafia",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zbieranie zvonov",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "hudobná teória",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "harfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "pletenje košara",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "bubnjanje",
+       "image": "images/objets/tambour-militaire.png"
+      }
+     ],
+     [
+      {
+       "t": "kuhanje od nule",
+       "image": "images/objets/mortier-bronze.png"
+      },
+      {
+       "t": "minijaturno slikarstvo",
+       "image": "images/objets/bonbonniere.png"
+      },
+      {
+       "t": "izrada nakita",
+       "image": "images/objets/tabatiere-or.png"
+      },
+      {
+       "t": "kaligrafija",
+       "image": "images/objets/encrier-2.png"
+      }
+     ],
+     [
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "skupljanje zvona",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "glazbena teorija",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "harfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

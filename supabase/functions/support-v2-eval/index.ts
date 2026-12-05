@@ -5,7 +5,11 @@
  * (« avant ») peuvent être notées par le même correcteur. Les faits « à valider » sont lus (option d'évaluation, signalée).
  * Chaque tour rejoué est gardé dans support_v2_simulations (mode « eval »). Admin (assertRole) ou x-cron-secret.
  *
- * POST { action: "cas", cas: CasEval[], criteres: CritereGrille[], run: "r1", noter?: true, avant?: false }
+ * POST { action: "charger", gz }   le jeu de test (JSON { cas, criteres } compressé zlib, en base64) gardé dans le bucket
+ *                                  privé « support » (eval_v2/cas.json) : il n'est envoyé qu'une fois.
+ * POST { action: "cas", ns?: number[], cas?: CasEval[], criteres?: CritereGrille[], run: "r1", noter?: true, avant?: false,
+ *        fond?: false }            rejoue et note (au plus 6 cas) ; fond : en arrière-plan, résultats gardés dans le bucket.
+ * POST { action: "resultats", run }  les résultats gardés d'un passage.
  */
 import { generateTextFast } from "../_shared/gemini.ts";
 import { assertRole, corsHeaders, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
@@ -124,6 +128,25 @@ async function evaluerCas(db: Db, c: CasEval, o: { criteres: CritereGrille[]; ru
   return sortie;
 }
 
+const BUCKET = "support";
+const CHEMIN_CAS = "eval_v2/cas.json";
+
+async function decompresser(b64: string): Promise<string> {
+  const octets = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  return await new Response(new Blob([octets]).stream().pipeThrough(new DecompressionStream("deflate"))).text();
+}
+
+async function ecrireJson(db: Db, chemin: string, valeur: unknown) {
+  const { error } = await db.storage.from(BUCKET).upload(chemin, new Blob([JSON.stringify(valeur)], { type: "application/json" }), { upsert: true, contentType: "application/json" });
+  if (error) throw new Error(`stockage ${chemin} : ${error.message}`);
+}
+
+async function lireJson<T>(db: Db, chemin: string): Promise<T | null> {
+  const { data, error } = await db.storage.from(BUCKET).download(chemin);
+  if (error || !data) return null;
+  return JSON.parse(await data.text()) as T;
+}
+
 Deno.serve(async (request) => {
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders });
   try {
@@ -132,16 +155,45 @@ Deno.serve(async (request) => {
     // deno-lint-ignore no-explicit-any
     const body: any = await request.json().catch(() => ({}));
     const db = serviceClient();
-    if (body.action !== "cas") return json({ ok: false, error: "action : cas" }, 400);
-    const cas = (Array.isArray(body.cas) ? body.cas : []).slice(0, 6) as CasEval[];
-    const criteres = (Array.isArray(body.criteres) ? body.criteres : []) as CritereGrille[];
+    const run = String(body.run ?? "r").replace(/[^\w-]/g, "").slice(0, 20) || "r";
+    if (body.action === "charger") {
+      const jeu = JSON.parse(await decompresser(String(body.gz ?? ""))) as { cas: CasEval[]; criteres: CritereGrille[] };
+      await ecrireJson(db, CHEMIN_CAS, jeu);
+      return json({ ok: true, cas: jeu.cas.length, criteres: jeu.criteres.length });
+    }
+    if (body.action === "resultats") {
+      const { data, error } = await db.storage.from(BUCKET).list(`eval_v2/resultats/${run}`, { limit: 200 });
+      if (error) return json({ ok: false, error: error.message }, 500);
+      const resultats = await Promise.all(((data ?? []) as { name: string }[]).map((f) => lireJson(db, `eval_v2/resultats/${run}/${f.name}`)));
+      return json({ ok: true, resultats });
+    }
+    if (body.action !== "cas") return json({ ok: false, error: "action : charger | cas | resultats" }, 400);
+    let cas = (Array.isArray(body.cas) ? body.cas : []) as CasEval[];
+    let criteres = (Array.isArray(body.criteres) ? body.criteres : []) as CritereGrille[];
+    if (!cas.length) {
+      const jeu = await lireJson<{ cas: CasEval[]; criteres: CritereGrille[] }>(db, CHEMIN_CAS);
+      if (!jeu) return json({ ok: false, error: "jeu de test absent : action « charger » d'abord" }, 400);
+      const ns = new Set((Array.isArray(body.ns) ? body.ns : []).map(Number));
+      cas = jeu.cas.filter((c) => !ns.size || ns.has(c.n));
+      if (!criteres.length) criteres = jeu.criteres;
+    }
+    cas = cas.slice(0, 6);
     const [faits, consignes, exemples] = await Promise.all([chargerFaits(db, { aValider: true }), chargerConsignes(db), chargerExemples(db)]);
-    const run = String(body.run ?? "r").slice(0, 20);
-    const resultats = await Promise.all(cas.map((c) =>
-      evaluerCas(db, c, { criteres, run, noter: body.noter !== false && criteres.length > 0, avant: body.avant === true, faits, consignes, exemples })
-        .catch((e) => ({ n: c.n, titre: c.titre, erreur: messageErreur(e) }))
-    ));
-    return json({ ok: true, faits: { valides: faits.filter((f) => f.statut === "valide").length, a_valider: faits.filter((f) => f.statut === "a_valider").length }, resultats });
+    const travail = Promise.all(cas.map(async (c) => {
+      const r = await evaluerCas(db, c, { criteres, run, noter: body.noter !== false && criteres.length > 0, avant: body.avant === true, faits, consignes, exemples })
+        .catch((e) => ({ n: c.n, titre: c.titre, erreur: messageErreur(e) }));
+      await ecrireJson(db, `eval_v2/resultats/${run}/${String(c.n).padStart(2, "0")}.json`, r).catch((e) => console.warn(`[support-v2-eval] ${messageErreur(e)}`));
+      return r;
+    }));
+    const faitsCompte = { valides: faits.filter((f) => f.statut === "valide").length, a_valider: faits.filter((f) => f.statut === "a_valider").length };
+    if (body.fond === true) {
+      const edge = (globalThis as { EdgeRuntime?: { waitUntil: (p: Promise<unknown>) => void } }).EdgeRuntime;
+      if (edge) {
+        edge.waitUntil(travail);
+        return json({ ok: true, lance: cas.map((c) => c.n), faits: faitsCompte });
+      }
+    }
+    return json({ ok: true, faits: faitsCompte, resultats: await travail });
   } catch (e) {
     return json({ ok: false, error: messageErreur(e) }, 500);
   }

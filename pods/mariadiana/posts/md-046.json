@@ -1,0 +1,346 @@
+{
+ "id": "md-046",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings With The Strangest Backstories",
+  "fr": "Des tableaux aux histoires étranges",
+  "es-419": "Pinturas con las historias más extrañas",
+  "it": "Quadri con le storie più strane",
+  "el": "Πίνακες με τις πιο παράξενες ιστορίες",
+  "hu": "A legfurcsább sorsú festmények",
+  "sr": "Slike sa najčudnijim pričama",
+  "hr": "Slike s najčudnijim pričama",
+  "lv": "Gleznas ar visdīvainākajiem stāstiem",
+  "ro": "Tablouri cu cele mai ciudate povești",
+  "pt-BR": "Pinturas com as histórias mais estranhas",
+  "cs": "Obrazy s nejpodivnějšími příběhy",
+  "de": "Gemälde mit den seltsamsten Geschichten",
+  "tr": "En tuhaf hikâyeleri olan tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #degas #rubens #museum",
+  "fr": "#histoiredelart #peinture #degas #rubens #musee",
+  "es-419": "#historiadelarte #pintura #degas #rubens #museo",
+  "it": "#storiadellarte #pittura #degas #rubens #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #ντεγκά #ρούμπενς #μουσείο",
+  "hu": "#művészettörténet #festészet #degas #rubens #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #dega #rubens #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #degas #rubens #muzej",
+  "lv": "#mākslasvēsture #glezniecība #degas #rubens #muzejs",
+  "ro": "#istoriaartei #pictura #degas #rubens #muzeu",
+  "pt-BR": "#historiadaarte #pintura #degas #rubens #museu",
+  "cs": "#dejinyumeni #malirstvi #degas #rubens #muzeum",
+  "de": "#kunstgeschichte #malerei #degas #rubens #museum",
+  "tr": "#sanattarihi #resim #degas #rubens #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/cappelle-hiver.jpg": {
+   "musee": "The Met",
+   "id": "435843",
+   "titre": "Winter Scene",
+   "artiste": "Jan van de Cappelle",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/435843"
+  },
+  "images/oeuvres/degas-robert-diable.jpg": {
+   "musee": "The Met",
+   "id": "436123",
+   "titre": "The Ballet from \"Robert le Diable\"",
+   "artiste": "Edgar Degas",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/436123"
+  },
+  "images/oeuvres/rubens-famille.jpg": {
+   "musee": "The Met",
+   "id": "437532",
+   "titre": "Rubens, Helena Fourment (1614–1673), and Their Son Frans (1633–1678)",
+   "artiste": "Peter Paul Rubens",
+   "date": "ca. 1635",
+   "url": "https://www.metmuseum.org/art/collection/search/437532"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin6-02.jpg": "https://www.pinterest.com/pin/531213718567690693/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Jan van de Cappelle (1626-1679), Scène d'hiver : teinturier fortuné d'Amsterdam, peintre autodidacte ; son inventaire après décès compte environ 500 dessins de Rembrandt. Degas, Le Ballet de Robert le Diable (1871) : ballet des nonnes de l'acte III (Meyerbeer) ; au premier rang Albert Hecht, jumelles tournées vers la salle (fiche du Met). Rubens, Rubens, Hélène Fourment et leur fils Frans (vers 1635) : mariage en décembre 1630, Rubens 53 ans, Hélène 16 ans ; Frans né en 1633 ; le perroquet en haut à droite. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, résultat d'une recherche Apify Apify du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin6-02.jpg",
+   "en": {
+    "titre": "Paintings With The Strangest Backstories"
+   },
+   "fr": {
+    "titre": "Des tableaux aux histoires étranges"
+   },
+   "es-419": {
+    "titre": "Pinturas con las historias más extrañas"
+   },
+   "it": {
+    "titre": "Quadri con le storie più strane"
+   },
+   "el": {
+    "titre": "Πίνακες με τις πιο παράξενες ιστορίες"
+   },
+   "hu": {
+    "titre": "A legfurcsább sorsú festmények"
+   },
+   "sr": {
+    "titre": "Slike sa najčudnijim pričama"
+   },
+   "hr": {
+    "titre": "Slike s najčudnijim pričama"
+   },
+   "lv": {
+    "titre": "Gleznas ar visdīvainākajiem stāstiem"
+   },
+   "ro": {
+    "titre": "Tablouri cu cele mai ciudate povești"
+   },
+   "pt-BR": {
+    "titre": "Pinturas com as histórias mais estranhas"
+   },
+   "cs": {
+    "titre": "Obrazy s nejpodivnějšími příběhy"
+   },
+   "de": {
+    "titre": "Gemälde mit den seltsamsten Geschichten"
+   },
+   "tr": {
+    "titre": "En tuhaf hikâyeleri olan tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/cappelle-hiver.jpg",
+   "en": {
+    "titre": "Winter Scene",
+    "texte": "was painted by Jan van de Cappelle, a rich Amsterdam dye-works owner who taught himself to paint. He was also a huge collector: when he died, he owned about 500 drawings by Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "fr": {
+    "titre": "Scène d'hiver",
+    "texte": "a été peinte par Jan van de Cappelle, un riche teinturier d'Amsterdam qui avait appris à peindre seul. C'était aussi un immense collectionneur : à sa mort, il possédait environ 500 dessins de Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "es-419": {
+    "titre": "Escena de invierno",
+    "texte": "fue pintada por Jan van de Cappelle, un rico dueño de una tintorería de Ámsterdam que aprendió a pintar solo. También fue un gran coleccionista: al morir, tenía unos 500 dibujos de Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "it": {
+    "titre": "Scena invernale",
+    "texte": "fu dipinta da Jan van de Cappelle, un ricco tintore di Amsterdam che aveva imparato a dipingere da solo. Era anche un grande collezionista: alla sua morte possedeva circa 500 disegni di Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "el": {
+    "titre": "Χειμερινή σκηνή",
+    "texte": "ζωγραφίστηκε από τον Γιαν βαν ντε Καπέλε, έναν πλούσιο βαφέα του Άμστερνταμ που έμαθε μόνος του ζωγραφική. Ήταν και μεγάλος συλλέκτης: όταν πέθανε, είχε περίπου 500 σχέδια του Ρέμπραντ.",
+    "artiste": "Γιαν βαν ντε Καπέλε"
+   },
+   "hu": {
+    "titre": "Téli jelenet",
+    "texte": "Jan van de Cappelle festette, egy gazdag amszterdami festőüzem-tulajdonos, aki magától tanult meg festeni. Nagy gyűjtő is volt: halálakor mintegy 500 Rembrandt-rajz volt a birtokában.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "sr": {
+    "titre": "Zimski prizor",
+    "texte": "naslikao je Jan van de Kapele, bogati vlasnik farbare iz Amsterdama koji je sam naučio da slika. Bio je i veliki kolekcionar: kad je umro, imao je oko 500 Rembrantovih crteža.",
+    "artiste": "Jan van de Kapele"
+   },
+   "hr": {
+    "titre": "Zimski prizor",
+    "texte": "naslikao je Jan van de Cappelle, bogati vlasnik bojadisaonice iz Amsterdama koji je sam naučio slikati. Bio je i velik kolekcionar: kad je umro, imao je oko 500 Rembrandtovih crteža.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "lv": {
+    "titre": "Ziemas aina",
+    "texte": "gleznoja Jans van de Kapelle, bagāts Amsterdamas krāsotavas īpašnieks, kurš gleznot iemācījās pats. Viņš bija arī liels kolekcionārs: mirstot viņam piederēja ap 500 Rembranta zīmējumu.",
+    "artiste": "Jans van de Kapelle"
+   },
+   "ro": {
+    "titre": "Scenă de iarnă",
+    "texte": "a fost pictată de Jan van de Cappelle, un bogat proprietar de vopsitorie din Amsterdam care a învățat singur să picteze. A fost și un mare colecționar: la moartea lui avea în jur de 500 de desene de Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "pt-BR": {
+    "titre": "Cena de inverno",
+    "texte": "foi pintada por Jan van de Cappelle, um rico dono de tinturaria de Amsterdã que aprendeu a pintar sozinho. Ele também era um grande colecionador: quando morreu, tinha cerca de 500 desenhos de Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "cs": {
+    "titre": "Zimní výjev",
+    "texte": "namaloval Jan van de Cappelle, bohatý majitel amsterdamské barvírny, který se malovat naučil sám. Byl také velký sběratel: když zemřel, vlastnil asi 500 Rembrandtových kreseb.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "de": {
+    "titre": "Winterszene",
+    "texte": "wurde von Jan van de Cappelle gemalt, einem reichen Amsterdamer Färbereibesitzer, der sich das Malen selbst beibrachte. Er war auch ein großer Sammler: Bei seinem Tod besaß er rund 500 Zeichnungen von Rembrandt.",
+    "artiste": "Jan van de Cappelle"
+   },
+   "tr": {
+    "titre": "Kış Sahnesi",
+    "texte": "Jan van de Cappelle tarafından yapıldı; resim yapmayı kendi kendine öğrenmiş, zengin bir Amsterdamlı boyahane sahibiydi. Büyük bir koleksiyoncuydu da: öldüğünde yaklaşık 500 Rembrandt çizimine sahipti.",
+    "artiste": "Jan van de Cappelle"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/degas-robert-diable.jpg",
+   "en": {
+    "titre": "The Ballet from Robert le Diable",
+    "texte": "shows a ballet of ghost nuns rising from their tombs at the Paris Opera. In the front rows Degas painted his friends, one of them turning his opera glasses on the audience instead of the stage.",
+    "artiste": "Edgar Degas"
+   },
+   "fr": {
+    "titre": "Le Ballet de Robert le Diable",
+    "texte": "montre un ballet de nonnes fantômes qui sortent de leurs tombeaux à l'Opéra de Paris. Aux premiers rangs, Degas a peint ses amis, dont l'un braque ses jumelles sur la salle au lieu de la scène.",
+    "artiste": "Edgar Degas"
+   },
+   "es-419": {
+    "titre": "El ballet de Robert le Diable",
+    "texte": "muestra un ballet de monjas fantasma que salen de sus tumbas en la Ópera de París. En las primeras filas, Degas pintó a sus amigos, y uno de ellos apunta sus binoculares al público en vez de al escenario.",
+    "artiste": "Edgar Degas"
+   },
+   "it": {
+    "titre": "Il balletto di Robert le Diable",
+    "texte": "mostra un balletto di suore fantasma che escono dalle tombe all'Opéra di Parigi. Nelle prime file Degas dipinse i suoi amici, e uno di loro punta il binocolo sul pubblico invece che sul palco.",
+    "artiste": "Edgar Degas"
+   },
+   "el": {
+    "titre": "Το μπαλέτο του Ροβέρτου του Διαβόλου",
+    "texte": "δείχνει ένα μπαλέτο από φαντάσματα καλογριών που βγαίνουν από τους τάφους τους στην Όπερα του Παρισιού. Στις πρώτες σειρές ο Ντεγκά ζωγράφισε τους φίλους του, κι ένας στρέφει τα κιάλια του στο κοινό αντί για τη σκηνή.",
+    "artiste": "Έντγκαρ Ντεγκά"
+   },
+   "hu": {
+    "titre": "Balett az Ördög Róbertből",
+    "texte": "a párizsi Opera szellemapácáinak balettjét mutatja, akik kikelnek a sírjukból. Az első sorokba Degas a barátait festette, egyikük a színpad helyett a közönségre irányítja a látcsövét.",
+    "artiste": "Edgar Degas"
+   },
+   "sr": {
+    "titre": "Balet iz opere Robert Đavo",
+    "texte": "prikazuje balet duhova kaluđerica koje ustaju iz grobova u Pariskoj operi. U prve redove Dega je naslikao svoje prijatelje, a jedan od njih gleda dvogledom publiku umesto scene.",
+    "artiste": "Edgar Dega"
+   },
+   "hr": {
+    "titre": "Balet iz opere Robert Vrag",
+    "texte": "prikazuje balet duhova redovnica koje ustaju iz grobova u Pariškoj operi. U prve redove Degas je naslikao svoje prijatelje, a jedan od njih dalekozorom gleda publiku umjesto pozornice.",
+    "artiste": "Edgar Degas"
+   },
+   "lv": {
+    "titre": "Balets no operas “Roberts Velns”",
+    "texte": "rāda spoku mūķeņu baletu, kas Parīzes operā ceļas no kapiem. Pirmajās rindās Degā uzgleznoja savus draugus, un viens no viņiem binokli vērš uz publiku, nevis uz skatuvi.",
+    "artiste": "Edgārs Degā"
+   },
+   "ro": {
+    "titre": "Baletul din Robert Diavolul",
+    "texte": "arată un balet al unor călugărițe-fantomă care se ridică din morminte la Opera din Paris. În primele rânduri Degas și-a pictat prietenii, iar unul își îndreaptă binoclul spre public în loc de scenă.",
+    "artiste": "Edgar Degas"
+   },
+   "pt-BR": {
+    "titre": "O balé de Robert le Diable",
+    "texte": "mostra um balé de freiras fantasmas saindo dos túmulos na Ópera de Paris. Nas primeiras fileiras, Degas pintou seus amigos, e um deles aponta o binóculo para a plateia em vez do palco.",
+    "artiste": "Edgar Degas"
+   },
+   "cs": {
+    "titre": "Balet z opery Robert ďábel",
+    "texte": "ukazuje balet duchů jeptišek, které vstávají z hrobů v pařížské Opeře. Do prvních řad Degas namaloval své přátele a jeden z nich míří kukátkem na publikum místo na jeviště.",
+    "artiste": "Edgar Degas"
+   },
+   "de": {
+    "titre": "Das Ballett aus Robert der Teufel",
+    "texte": "zeigt ein Ballett von Geisternonnen, die in der Pariser Oper aus ihren Gräbern steigen. In die ersten Reihen malte Degas seine Freunde, und einer richtet sein Opernglas aufs Publikum statt auf die Bühne.",
+    "artiste": "Edgar Degas"
+   },
+   "tr": {
+    "titre": "Şeytan Robert'ten Bale",
+    "texte": "Paris Operası'nda mezarlarından kalkan hayalet rahibelerin balesini gösteriyor. Ön sıralara Degas arkadaşlarını yerleştirdi; biri dürbününü sahne yerine seyircilere çeviriyor.",
+    "artiste": "Edgar Degas"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/rubens-famille.jpg",
+   "en": {
+    "titre": "Rubens, Helena Fourment, and Their Son Frans",
+    "texte": "shows the painter at about 58 with his young wife, whom he married when she was 16 and he was 53. I learned to see the parrot watching them from the corner on Artura, one artwork a day with its story.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "fr": {
+    "titre": "Rubens, Hélène Fourment et leur fils Frans",
+    "texte": "montre le peintre vers 58 ans avec sa jeune épouse, qu'il avait épousée quand elle avait 16 ans et lui 53. J'ai appris à voir le perroquet qui les observe depuis le coin dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Pierre Paul Rubens"
+   },
+   "es-419": {
+    "titre": "Rubens, Helena Fourment y su hijo Frans",
+    "texte": "muestra al pintor a los 58 años, más o menos, con su joven esposa, con quien se casó cuando ella tenía 16 y él 53. Aprendí a ver el loro que los observa desde la esquina en la app Artura, una obra al día con su historia.",
+    "artiste": "Pedro Pablo Rubens"
+   },
+   "it": {
+    "titre": "Rubens, Helena Fourment e il figlio Frans",
+    "texte": "mostra il pittore a circa 58 anni con la giovane moglie, sposata quando lei aveva 16 anni e lui 53. Ho imparato a vedere il pappagallo che li osserva dall'angolo sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Pieter Paul Rubens"
+   },
+   "el": {
+    "titre": "Ο Ρούμπενς, η Έλενα Φουρμάν και ο γιος τους Φρανς",
+    "texte": "δείχνει τον ζωγράφο γύρω στα 58 με τη νεαρή γυναίκα του, που την παντρεύτηκε όταν εκείνη ήταν 16 κι εκείνος 53. Έμαθα να βλέπω τον παπαγάλο που τους κοιτάζει από τη γωνία στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Πέτερ Πάουλ Ρούμπενς"
+   },
+   "hu": {
+    "titre": "Rubens, Helena Fourment és fiuk, Frans",
+    "texte": "a festőt mutatja nagyjából 58 évesen fiatal feleségével, akit akkor vett el, amikor a lány 16, ő pedig 53 éves volt. Az Artura appban tanultam meg látni a sarokból őket figyelő papagájt, napi egy műalkotás a történetével.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "sr": {
+    "titre": "Rubens, Helena Furman i njihov sin Frans",
+    "texte": "prikazuje slikara sa oko 58 godina sa mladom ženom, koju je oženio kad je ona imala 16, a on 53 godine. U aplikaciji Artura naučila sam da vidim papagaja koji ih posmatra iz ugla, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "hr": {
+    "titre": "Rubens, Helena Fourment i njihov sin Frans",
+    "texte": "prikazuje slikara s otprilike 58 godina i njegovu mladu ženu, kojom se oženio kad je ona imala 16, a on 53 godine. U aplikaciji Artura naučila sam vidjeti papigu koja ih promatra iz kuta, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "lv": {
+    "titre": "Rubenss, Helēna Furmana un viņu dēls Franss",
+    "texte": "rāda gleznotāju ap 58 gadu vecumā ar jauno sievu, kuru viņš apprecēja, kad viņai bija 16, bet viņam 53. Lietotnē Artura iemācījos redzēt papagaili, kas viņus vēro no stūra, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Pēters Pauls Rubenss"
+   },
+   "ro": {
+    "titre": "Rubens, Helena Fourment și fiul lor Frans",
+    "texte": "îl arată pe pictor pe la 58 de ani cu tânăra lui soție, cu care s-a căsătorit când ea avea 16 ani, iar el 53. Am învățat să văd papagalul care îi privește din colț în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "pt-BR": {
+    "titre": "Rubens, Helena Fourment e o filho Frans",
+    "texte": "mostra o pintor com uns 58 anos ao lado da jovem esposa, com quem se casou quando ela tinha 16 e ele 53. Aprendi a ver o papagaio que os observa do canto no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "cs": {
+    "titre": "Rubens, Helena Fourmentová a jejich syn Frans",
+    "texte": "ukazuje malíře asi v 58 letech s mladou ženou, kterou si vzal, když jí bylo 16 a jemu 53. V aplikaci Artura jsem se naučila vidět papouška, který je pozoruje z rohu, jedno dílo denně s jeho příběhem.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "de": {
+    "titre": "Rubens, Helena Fourment und ihr Sohn Frans",
+    "texte": "zeigt den Maler mit etwa 58 Jahren und seine junge Frau, die er heiratete, als sie 16 und er 53 war. In der App Artura habe ich gelernt, den Papagei zu sehen, der sie aus der Ecke beobachtet, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Peter Paul Rubens"
+   },
+   "tr": {
+    "titre": "Rubens, Helena Fourment ve Oğulları Frans",
+    "texte": "ressamı 58 yaşlarında, genç karısıyla gösteriyor; onunla evlendiğinde kız 16, Rubens 53 yaşındaydı. Onları köşeden izleyen papağanı görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "Peter Paul Rubens"
+   }
+  }
+ ]
+}

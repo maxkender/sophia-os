@@ -1,0 +1,527 @@
+{
+ "id": "mm-o085",
+ "titre": "Self-discipline tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "self-discipline, ranked by what actually builds it #discipline #mentalmaxxing #tierlist #selfimprovement",
+  "de": "Selbstdisziplin, danach gerankt, was sie wirklich aufbaut #disziplin #mentalmaxxing #tierlist #selbstverbesserung",
+  "es": "autodisciplina, según lo que de verdad la construye #disciplina #mentalmaxxing #tierlist #superacionpersonal",
+  "fr": "la discipline, classée selon ce qui la construit vraiment #discipline #mentalmaxxing #tierlist #developpementpersonnel"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7689862426627525906/1",
+   "boite": [
+    330,
+    300,
+    420,
+    460
+   ]
+  },
+  "haut": {
+   "en": "tier list of",
+   "de": "Tierlist:",
+   "es": "tier list de",
+   "fr": "tier list de la"
+  },
+  "gros": {
+   "en": "discipline",
+   "de": "Disziplin",
+   "es": "disciplina",
+   "fr": "discipline"
+  },
+  "bas": {
+   "en": "(no excuses)",
+   "de": "(ohne Ausreden)",
+   "es": "(sin excusas)",
+   "fr": "(sans excuses)"
+  },
+  "edition": {
+   "en": "no excuses edition",
+   "de": "ohne Ausreden",
+   "es": "sin excusas",
+   "fr": "sans excuses"
+  },
+  "par_langue": {
+   "de": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "de": "beweis mir das Gegenteil",
+  "es": "demuéstrame lo contrario",
+  "fr": "prouve-moi le contraire"
+ },
+ "pied": {
+  "en": "what’s your hardest daily rule?",
+  "de": "was ist deine härteste Regel?",
+  "es": "¿cuál es tu regla más dura?",
+  "fr": "c’est quoi ta règle la plus dure ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "builds it",
+    "de": "baut sie auf",
+    "es": "la construye",
+    "fr": "la construit"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "keeping|your word",
+      "de": "Wort|halten",
+      "es": "cumplir|tu palabra",
+      "fr": "tenir|parole"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "no snooze",
+      "de": "kein Snooze",
+      "es": "sin posponer",
+      "fr": "zéro snooze"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "training|at 6am",
+      "de": "Training um 6",
+      "es": "entrenar|a las 6",
+      "fr": "muscu à 6h"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "de": "stark",
+    "es": "fuerte",
+    "fr": "fort"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "de": "kalte Dusche",
+      "es": "ducha fría",
+      "fr": "douche froide"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      241,
+      864,
+      179,
+      116
+     ],
+     "t": {
+      "en": "making|your bed",
+      "de": "Bett machen",
+      "es": "hacer la cama",
+      "fr": "faire son lit"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "eating clean",
+      "de": "sauber essen",
+      "es": "comer limpio",
+      "fr": "manger sain"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water first",
+      "de": "zuerst Wasser",
+      "es": "agua primero",
+      "fr": "de l’eau d’abord"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "de": "solide",
+    "es": "sólido",
+    "fr": "solide"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a 10 min walk",
+      "de": "10 Min. gehen",
+      "es": "caminar 10 min",
+      "fr": "10 min de marche"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "de": "Journaling",
+      "es": "escribir",
+      "fr": "écrire"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "no phone|first hour",
+      "de": "1. Stunde|ohne Handy",
+      "es": "sin móvil|la 1ª hora",
+      "fr": "pas de tél|la 1re heure"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      267,
+      239,
+      120,
+      114
+     ],
+     "t": {
+      "en": "morning|workout",
+      "de": "Training|am Morgen",
+      "es": "entreno|de mañana",
+      "fr": "séance|du matin"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "fake discipline",
+    "de": "Fake-Disziplin",
+    "es": "disciplina falsa",
+    "fr": "fausse discipline"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "de": "Motivations-|videos",
+      "es": "vídeos de|motivación",
+      "fr": "vidéos|motivation"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "buying|a planner",
+      "de": "Planer|kaufen",
+      "es": "comprar|una agenda",
+      "fr": "acheter|un agenda"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "de": "Nahrungs-|ergänzung",
+      "es": "suplementos",
+      "fr": "compléments"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "hype playlist",
+      "de": "Motivations-Playlist",
+      "es": "playlist motivadora",
+      "fr": "playlist qui motive"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "breaks it",
+    "de": "macht sie kaputt",
+    "es": "la rompe",
+    "fr": "la casse"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "cheat days",
+      "de": "cheat days",
+      "es": "cheat days",
+      "fr": "cheat days"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "de": "ausschlafen",
+      "es": "dormir de más",
+      "fr": "grasse mat’"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "snacking",
+      "de": "Snacken",
+      "es": "picotear",
+      "fr": "grignoter"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "one more|match",
+      "de": "noch eine|Runde",
+      "es": "una partida|más",
+      "fr": "encore|une partie"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "zero discipline",
+   "de": "null Disziplin",
+   "es": "cero disciplina",
+   "fr": "zéro discipline"
+  },
+  "cases": [
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     273,
+     848,
+     94,
+     94
+    ],
+    "t": {
+     "en": "doomscrolling|in bed",
+     "de": "Doomscrolling|im Bett",
+     "es": "scroll|en la cama",
+     "fr": "scroller|au lit"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     764,
+     860,
+     124,
+     92
+    ],
+    "t": {
+     "en": "“just one hour”|of gaming",
+     "de": "„nur eine Stunde“|zocken",
+     "es": "“solo una hora”|de juego",
+     "fr": "« juste une heure »|de jeu"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     769,
+     401,
+     111,
+     102
+    ],
+    "t": {
+     "en": "“one”|episode",
+     "de": "„nur eine“|Folge",
+     "es": "“solo un”|episodio",
+     "fr": "« un seul »|épisode"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "de": "deine Wahl|(kommentiere)",
+     "es": "tu opción|(comenta)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 21/11 : full test, accroche « X tier list », thème discipline. Langues en, de, es, fr ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

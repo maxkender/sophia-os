@@ -1,0 +1,480 @@
+{
+  "id": "ch-032",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8fbb3bdf-88d0-4f8b-8a6c-ee83da6a3f32",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7713224660661407009",
+    "vues": 203500,
+    "publie_le": "2026-11-28",
+    "accroche": "cómo dejar de ser TÍMIDO (según la ciencia)"
+  },
+  "titre": {
+    "es": "cómo dejar de ser tímido (según la ciencia)",
+    "fr": "comment ne plus être timide (selon la science)",
+    "it": "come smettere di essere timido (secondo la scienza)",
+    "pt-BR": "como deixar de ser tímido (segundo a ciência)",
+    "de": "so bist du nicht mehr schüchtern (laut wissenschaft)",
+    "ro": "cum să nu mai fii timid (după știință)",
+    "hu": "hogyan ne légy többé félénk (a tudomány szerint)",
+    "es-419": "cómo dejar de ser tímido (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#timido #timidez #confianza #conversacion #habitos",
+    "fr": "#timide #timidite #confiance #conversation #habitudes",
+    "it": "#timido #timidezza #fiducia #conversazione #abitudini",
+    "pt-BR": "#timido #timidez #confianca #conversa #habitos",
+    "de": "#schuechtern #schuechternheit #selbstvertrauen #gespraech #gewohnheiten",
+    "ro": "#timid #timiditate #incredere #conversatie #obiceiuri",
+    "hu": "#felenk #felenkseg #onbizalom #beszelgetes #szokasok",
+    "es-419": "#timido #timidez #confianza #conversacion #habitos"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7598651552588466967"
+  },
+  "notes": "Déclinaison G1 de ch-017 (boîte du 05/12 : famille gagnante, 12,1 k vues en pt-BR chez @nicole.aprende860) : le titre du parent mot pour mot, « cómo dejar de ser tímido (según la ciencia) », les mêmes titres traduits que ch-017 ; tout le reste change (autres points, faits, images, musique, cta). Faits vérifiés : Savitsky et Gilovich (2003, Journal of Experimental Social Psychology, Cornell) : illusion de transparence, les orateurs surestiment combien leur nervosité se voit ; ceux à qui on l'explique avant font un meilleur discours ; Kardas, Kumar et Epley (2022, Journal of Personality and Social Psychology, université de Chicago) : des conversations profondes entre inconnus sont moins gênantes et rapprochent plus que prévu ; Sandstrom, Boothby et Cooney (2022, Journal of Experimental Social Psychology) : une semaine à parler à des inconnus, comme une chasse au trésor, réduit la peur du rejet et les conversations se passent mieux que prévu. Rien de médical (« timidez », jamais un trouble). Slide Sophia (4) : LOGO, cta C (le parent était en cta B). Images : 10 Seedream (silhouettes, objets), 2 IRM de la banque et 2 de @charl.focus ; la slide Sophia sans visage (une silhouette à contre-jour).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s13-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7710354288307883297-2-p0.jpg"
+        },
+        {
+          "image": "images/photos/s14-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s32-fiesta.jpg"
+        },
+        {
+          "image": "images/photos/s32-calle.jpg"
+        },
+        {
+          "image": "images/photos/c-7710354288307883297-2-p1.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo dejar de ser",
+        "mot": "TÍMIDO",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment ne plus être",
+        "mot": "TIMIDE",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come smettere di essere",
+        "mot": "TIMIDO",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como deixar de ser",
+        "mot": "TÍMIDO",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so bist du nicht mehr",
+        "mot": "SCHÜCHTERN",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să nu mai fii",
+        "mot": "TIMID",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "hogyan ne légy többé",
+        "mot": "FÉLÉNK",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo dejar de ser",
+        "mot": "TÍMIDO",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s32-atril.jpg"
+        },
+        {
+          "image": "images/photos/s32-manos.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no se te nota.",
+        "paragraphes": [
+          "crees que todos **ven lo nervioso que estás**.",
+          "en cornell, unas personas dieron un discurso improvisado. creían que se les notaban mucho los nervios, pero **el público apenas lo vio**.",
+          "a los que se lo explicaron antes **les salió mejor el discurso**."
+        ]
+      },
+      "fr": {
+        "titre": "ça ne se voit pas.",
+        "paragraphes": [
+          "tu crois que tout le monde **voit à quel point tu es stressé**.",
+          "à cornell, des gens ont fait un discours improvisé. ils pensaient que leur stress se voyait beaucoup, mais **le public l'a à peine remarqué**.",
+          "ceux à qui on l'avait expliqué avant **ont fait un meilleur discours**."
+        ]
+      },
+      "it": {
+        "titre": "non si vede.",
+        "paragraphes": [
+          "pensi che tutti **vedano quanto sei nervoso**.",
+          "alla cornell, alcune persone fecero un discorso improvvisato. pensavano che il nervosismo si vedesse tanto, ma **il pubblico lo notò appena**.",
+          "a chi era stato spiegato prima **il discorso venne meglio**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "ninguém percebe.",
+        "paragraphes": [
+          "você acha que todo mundo **vê o quanto você está nervoso**.",
+          "em cornell, pessoas fizeram um discurso improvisado. achavam que o nervosismo aparecia muito, mas **a plateia quase não percebeu**.",
+          "quem ouviu isso antes **fez um discurso melhor**."
+        ]
+      },
+      "de": {
+        "titre": "man sieht es nicht.",
+        "paragraphes": [
+          "du glaubst, alle **sehen, wie nervös du bist**.",
+          "an der cornell hielten menschen eine spontane rede. sie dachten, ihre nervosität falle stark auf, aber **das publikum bemerkte sie kaum**.",
+          "wer das vorher erklärt bekam, **hielt eine bessere rede**."
+        ]
+      },
+      "ro": {
+        "titre": "nu se vede.",
+        "paragraphes": [
+          "crezi că toți **văd cât de emoționat ești**.",
+          "la cornell, niște oameni au ținut un discurs improvizat. credeau că emoțiile li se văd mult, dar **publicul abia le-a observat**.",
+          "cei cărora li s-a explicat asta înainte **au ținut un discurs mai bun**."
+        ]
+      },
+      "hu": {
+        "titre": "nem látszik.",
+        "paragraphes": [
+          "azt hiszed, mindenki **látja, mennyire izgulsz**.",
+          "a cornellen emberek rögtönzött beszédet tartottak. azt hitték, nagyon látszik rajtuk az izgalom, de **a közönség alig vette észre**.",
+          "akiknek ezt előtte elmagyarázták, **jobb beszédet tartottak**."
+        ]
+      },
+      "es-419": {
+        "titre": "no se te nota.",
+        "paragraphes": [
+          "crees que todos **ven lo nervioso que estás**.",
+          "en cornell, unas personas dieron un discurso improvisado. creían que se les notaban mucho los nervios, pero **el público apenas lo vio**.",
+          "a los que se lo explicaron antes **les salió mejor el discurso**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s32-barra.jpg"
+        },
+        {
+          "image": "images/photos/s32-mesa.jpg"
+        }
+      ],
+      "es": {
+        "titre": "habla de verdad",
+        "paragraphes": [
+          "evitamos las conversaciones profundas con desconocidos porque creemos que **serán incómodas**.",
+          "en chicago, unos investigadores pusieron a desconocidos a hablar de **temas personales**: fue **menos incómodo** y **los unió más** de lo que esperaban.",
+          "atrévete con **una pregunta de verdad**."
+        ]
+      },
+      "fr": {
+        "titre": "parle pour de vrai",
+        "paragraphes": [
+          "on évite les conversations profondes avec des inconnus parce qu'on pense **que ce sera gênant**.",
+          "à chicago, des chercheurs ont fait parler des inconnus de **sujets personnels**: c'était **moins gênant** et **ça les a plus rapprochés** que prévu.",
+          "ose **une vraie question**."
+        ]
+      },
+      "it": {
+        "titre": "parla davvero",
+        "paragraphes": [
+          "evitiamo le conversazioni profonde con gli sconosciuti perché pensiamo **che saranno imbarazzanti**.",
+          "a chicago, alcuni ricercatori fecero parlare degli sconosciuti di **temi personali**: fu **meno imbarazzante** e **li unì di più** del previsto.",
+          "osa **una domanda vera**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "fala de verdade",
+        "paragraphes": [
+          "a gente evita conversas profundas com desconhecidos porque acha que **vai ser constrangedor**.",
+          "em chicago, pesquisadores puseram desconhecidos pra falar de **assuntos pessoais**: foi **menos constrangedor** e **aproximou mais** do que esperavam.",
+          "arrisca **uma pergunta de verdade**."
+        ]
+      },
+      "de": {
+        "titre": "red echt",
+        "paragraphes": [
+          "wir meiden tiefe gespräche mit fremden, weil wir glauben, **es wird peinlich**.",
+          "in chicago ließen forschende fremde über **persönliche themen** reden: es war **weniger peinlich** und **verband mehr** als erwartet.",
+          "trau dich an **eine echte frage**."
+        ]
+      },
+      "ro": {
+        "titre": "vorbește pe bune",
+        "paragraphes": [
+          "evităm conversațiile profunde cu necunoscuți pentru că credem **că vor fi jenante**.",
+          "la chicago, niște cercetători au pus necunoscuți să vorbească despre **teme personale**: a fost **mai puțin jenant** și **i-a apropiat mai mult** decât se așteptau.",
+          "îndrăznește **o întrebare adevărată**."
+        ]
+      },
+      "hu": {
+        "titre": "beszélj igazán",
+        "paragraphes": [
+          "kerüljük a mély beszélgetéseket idegenekkel, mert azt hisszük, **kínos lesz**.",
+          "chicagóban kutatók idegeneket **személyes témákról** beszéltettek: **kevésbé volt kínos**, és **jobban összehozta őket**, mint várták.",
+          "merj feltenni **egy igazi kérdést**."
+        ]
+      },
+      "es-419": {
+        "titre": "habla de verdad",
+        "paragraphes": [
+          "evitamos las conversaciones profundas con desconocidos porque creemos que **serán incómodas**.",
+          "en chicago, unos investigadores pusieron a desconocidos a hablar de **temas personales**: fue **menos incómodo** y **los unió más** de lo que esperaban.",
+          "atrévete con **una pregunta de verdad**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s32-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "ten algo que contar",
+        "paragraphes": [
+          "cuando no sabes qué decir, **el silencio pesa más**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "y en la siguiente charla tengo **algo de qué hablar**."
+        ]
+      },
+      "fr": {
+        "titre": "aie de quoi parler",
+        "paragraphes": [
+          "quand tu ne sais pas quoi dire, **le silence pèse plus**.",
+          "dans le métro, je fais **une leçon de 10 minutes sur Sophia**, avec un quiz à la fin: histoire, philosophie, sciences ou économie.",
+          "et à la conversation suivante, j'ai **de quoi parler**."
+        ]
+      },
+      "it": {
+        "titre": "abbi qualcosa da dire",
+        "paragraphes": [
+          "quando non sai cosa dire, **il silenzio pesa di più**.",
+          "in metro faccio **una lezione di 10 minuti su Sophia**, con un quiz alla fine: storia, filosofia, scienza o economia.",
+          "e alla chiacchierata dopo ho **qualcosa di cui parlare**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "tenha o que contar",
+        "paragraphes": [
+          "quando você não sabe o que dizer, **o silêncio pesa mais**.",
+          "no metrô faço **uma lição de 10 minutos no Sophia**, com um quiz no final: história, filosofia, ciência ou economia.",
+          "e na próxima conversa tenho **assunto pra puxar**."
+        ]
+      },
+      "de": {
+        "titre": "hab was zu erzählen",
+        "paragraphes": [
+          "wenn du nicht weißt, was du sagen sollst, **wiegt die stille schwerer**.",
+          "in der u-bahn mache ich **eine 10-minuten-lektion in Sophia**, mit einem quiz am ende: geschichte, philosophie, wissenschaft oder wirtschaft.",
+          "und beim nächsten gespräch habe ich **ein thema**."
+        ]
+      },
+      "ro": {
+        "titre": "ai ce povesti",
+        "paragraphes": [
+          "când nu știi ce să spui, **tăcerea apasă mai tare**.",
+          "în metrou fac **o lecție de 10 minute în Sophia**, cu un quiz la final: istorie, filozofie, știință sau economie.",
+          "iar la următoarea discuție am **despre ce vorbi**."
+        ]
+      },
+      "hu": {
+        "titre": "legyen mit mesélned",
+        "paragraphes": [
+          "ha nem tudod, mit mondj, **nehezebb a csend**.",
+          "a metrón **csinálok egy 10 perces leckét a Sophia appban**, a végén egy kvízzel: történelem, filozófia, tudomány vagy közgazdaságtan.",
+          "és a következő beszélgetésnél **van miről beszélnem**."
+        ]
+      },
+      "es-419": {
+        "titre": "ten algo que contar",
+        "paragraphes": [
+          "cuando no sabes qué decir, **el silencio pesa más**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "y en la siguiente charla tengo **algo de qué hablar**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s32-banco.jpg"
+        },
+        {
+          "image": "images/photos/s32-tren.jpg"
+        }
+      ],
+      "es": {
+        "titre": "practica una semana.",
+        "paragraphes": [
+          "en un estudio de 2022, unas personas pasaron **una semana hablando con desconocidos**, como un juego de misiones.",
+          "al final tenían **menos miedo al rechazo** y las charlas les salían **mejor de lo que esperaban**.",
+          "ponte el reto: **un desconocido al día**, siete días."
+        ]
+      },
+      "fr": {
+        "titre": "entraîne-toi 7 jours.",
+        "paragraphes": [
+          "dans une étude de 2022, des gens ont passé **une semaine à parler à des inconnus**, comme un jeu de missions.",
+          "à la fin, ils avaient **moins peur du rejet** et les discussions se passaient **mieux que prévu**.",
+          "lance-toi le défi: **un inconnu par jour**, sept jours."
+        ]
+      },
+      "it": {
+        "titre": "allenati 7 giorni.",
+        "paragraphes": [
+          "in uno studio del 2022, alcune persone passarono **una settimana a parlare con sconosciuti**, come un gioco a missioni.",
+          "alla fine avevano **meno paura del rifiuto** e le chiacchierate andavano **meglio del previsto**.",
+          "datti la sfida: **uno sconosciuto al giorno**, sette giorni."
+        ]
+      },
+      "pt-BR": {
+        "titre": "pratica uma semana.",
+        "paragraphes": [
+          "num estudo de 2022, pessoas passaram **uma semana conversando com desconhecidos**, como um jogo de missões.",
+          "no fim, tinham **menos medo de rejeição** e as conversas saíam **melhores do que esperavam**.",
+          "faz o desafio: **um desconhecido por dia**, sete dias."
+        ]
+      },
+      "de": {
+        "titre": "üb eine woche.",
+        "paragraphes": [
+          "in einer studie von 2022 verbrachten menschen **eine woche damit, fremde anzusprechen**, wie ein missionsspiel.",
+          "am ende hatten sie **weniger angst vor ablehnung**, und die gespräche liefen **besser als erwartet**.",
+          "stell dir die aufgabe: **ein fremder pro tag**, sieben tage."
+        ]
+      },
+      "ro": {
+        "titre": "exersează 7 zile.",
+        "paragraphes": [
+          "într-un studiu din 2022, niște oameni au petrecut **o săptămână vorbind cu necunoscuți**, ca într-un joc cu misiuni.",
+          "la final aveau **mai puțină frică de respingere**, iar discuțiile ieșeau **mai bine decât se așteptau**.",
+          "dă-ți provocarea: **un necunoscut pe zi**, șapte zile."
+        ]
+      },
+      "hu": {
+        "titre": "gyakorolj egy hétig.",
+        "paragraphes": [
+          "egy 2022-es kutatásban emberek **egy hétig idegenekkel beszélgettek**, mint egy küldetéses játékban.",
+          "a végén **kevésbé féltek az elutasítástól**, és a beszélgetések **jobban sikerültek, mint várták**.",
+          "tűzd ki a kihívást: **napi egy idegen**, hét napig."
+        ]
+      },
+      "es-419": {
+        "titre": "practica una semana.",
+        "paragraphes": [
+          "en un estudio de 2022, unas personas pasaron **una semana hablando con desconocidos**, como un juego de misiones.",
+          "al final tenían **menos miedo al rechazo** y las charlas les salían **mejor de lo que esperaban**.",
+          "ponte el reto: **un desconocido al día**, siete días."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s32-cola.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la timidez se va.",
+        "paragraphes": [
+          "se va **cada vez que hablas**.",
+          "recuerda que no se te nota, **pregunta de verdad** y practica una semana.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **empieza hoy el reto**."
+        ]
+      },
+      "fr": {
+        "titre": "la timidité, ça passe.",
+        "paragraphes": [
+          "elle recule **chaque fois que tu parles**.",
+          "rappelle-toi que ça ne se voit pas, **pose une vraie question** et entraîne-toi une semaine.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **commence le défi aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "la timidezza passa.",
+        "paragraphes": [
+          "se ne va **ogni volta che parli**.",
+          "ricorda che non si vede, **fai una domanda vera** e allenati una settimana.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **inizia la sfida oggi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "timidez não é pra sempre.",
+        "paragraphes": [
+          "ela diminui **cada vez que você fala**.",
+          "lembra que ninguém percebe, **pergunta de verdade** e pratica uma semana.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **começa o desafio hoje**."
+        ]
+      },
+      "de": {
+        "titre": "schüchternheit vergeht.",
+        "paragraphes": [
+          "sie wird **mit jedem gespräch** kleiner.",
+          "denk dran, dass man es nicht sieht, **stell eine echte frage** und üb eine woche.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **starte heute die aufgabe**."
+        ]
+      },
+      "ro": {
+        "titre": "timiditatea trece.",
+        "paragraphes": [
+          "scade **de fiecare dată când vorbești**.",
+          "amintește-ți că nu se vede, **pune o întrebare adevărată** și exersează o săptămână.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **începe azi provocarea**."
+        ]
+      },
+      "hu": {
+        "titre": "a félénkség elmúlik.",
+        "paragraphes": [
+          "**minden beszélgetéssel** csökken.",
+          "emlékezz, hogy nem látszik, **kérdezz igazán**, és gyakorolj egy hétig.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **kezdd el ma a kihívást**."
+        ]
+      },
+      "es-419": {
+        "titre": "la timidez se va.",
+        "paragraphes": [
+          "se va **cada vez que hablas**.",
+          "recuerda que no se te nota, **pregunta de verdad** y practica una semana.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **empieza hoy el reto**."
+        ]
+      }
+    }
+  ]
+}

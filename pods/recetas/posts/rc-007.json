@@ -1,0 +1,583 @@
+{
+ "id": "rc-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7568807058519215368",
+  "vues": 515100,
+  "publie_le": "2025-11-04",
+  "accroche": "bu kilodan bu kiloya gelirken tercih ettiklerim"
+ },
+ "titre": {
+  "es": "mis cambios mientras bajaba de peso",
+  "en": "the swaps i made while losing weight",
+  "hu": "ezeket cseréltem le fogyás közben",
+  "sr": "zamene koje sam pravila dok sam mršala",
+  "it": "i cambi che ho fatto mentre dimagrivo",
+  "ro": "înlocuirile pe care le-am făcut când slăbeam",
+  "pt-BR": "as trocas que eu fiz enquanto emagrecia"
+ },
+ "legendes": {
+  "es": "lo que cambié, plato a plato 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "what i swapped, plate by plate 🤍\n\n#healthyswaps #healthyeating #weightloss #mealideas #healthyrecipes",
+  "hu": "amit lecseréltem, tányérról tányérra 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #receptek",
+  "sr": "šta sam menjala, tanjir po tanjir 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #recepti",
+  "it": "cosa ho cambiato, piatto dopo piatto 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #ricettesane",
+  "ro": "ce am schimbat, farfurie cu farfurie 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #retete",
+  "pt-BR": "o que eu troquei, prato a prato 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #receitas"
+ },
+ "musique": {
+  "titre": "Yaralandım",
+  "url": "https://www.tiktok.com/music/Yaralandım-6836424885317666818"
+ },
+ "notes": "Remake de son post « bu kilodan bu kiloya gelirken tercih ettiklerim » (@diyetteyz, 515,1 k vues, 4/11/2025, 6 slides), SANS IA. Sa couverture (sa balance 90,4 → 50,5 kg, ALTUS) n'est pas reprise ; sa phrase passe sur sa slide 2 (le muffin), qui devient la couverture (ses deux lignes et son « + » effacés). Sa slide 6 (pots de yaourt et paquet de marque) laissée de côté. Slides 3 à 5 : ses deux lignes (le plat calorique, l'alternative) effacées par la retouche « lettres » et réécrites dans les 7 langues, son « + » gardé. Slide Calyra AJOUTÉE à la fin (deux photos neuves de la banque). ÉTAT 04/12 : PAS LIVRÉ. Ses textes blancs posés sur du blanc (le yaourt de sa slide 4, l'assiette sous le gâteau de sa slide 2) : la retouche « lettres » y laisse des taches grises (son cerne gris clair), et un seuil plus large abîme le plat. À refaire autrement (recopie du yaourt, ou un autre post).",
+ "images": {
+  "images/source/7568807058519215368/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7568807058519215368",
+   "slide": 2
+  },
+  "images/source/7568807058519215368/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7568807058519215368",
+   "slide": 3
+  },
+  "images/source/7568807058519215368/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7568807058519215368",
+   "slide": 4
+  },
+  "images/source/7568807058519215368/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7568807058519215368",
+   "slide": 5
+  },
+  "images/banque/salade-poulet-lit.jpg": {
+   "source": "banque",
+   "banque": "15836936-c620-43c3-ace4-1c89de48ca70"
+  },
+  "images/banque/myrtilles-banane.jpg": {
+   "source": "banque",
+   "banque": "1bd70561-8ac8-48bd-8721-661600e3ea8b"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7568807058519215368/2.jpg",
+   "zones": [
+    {
+     "id": "x1",
+     "type": "masque",
+     "box": [
+      100,
+      844,
+      880,
+      96
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "x2",
+     "type": "masque",
+     "box": [
+      100,
+      988,
+      880,
+      96
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "plus",
+     "type": "masque",
+     "box": [
+      490,
+      930,
+      100,
+      62
+     ],
+     "couleur": "lettres",
+     "coupes": [
+      1080,
+      960
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      80,
+      880,
+      920,
+      150
+     ],
+     "taille": 46,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "aucun",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "t": "mis cambios mientras\nbajaba de peso"
+   },
+   "en": {
+    "t": "the swaps i made\nwhile losing weight"
+   },
+   "hu": {
+    "t": "ezeket cseréltem le\nfogyás közben"
+   },
+   "sr": {
+    "t": "zamene koje sam pravila\ndok sam mršala"
+   },
+   "it": {
+    "t": "i cambi che ho fatto\nmentre dimagrivo"
+   },
+   "ro": {
+    "t": "înlocuirile pe care le-am făcut\ncând slăbeam"
+   },
+   "pt-BR": {
+    "t": "as trocas que eu fiz\nenquanto emagrecia"
+   }
+  },
+  {
+   "image": "images/source/7568807058519215368/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      836,
+      880,
+      104
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      988,
+      880,
+      104
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "en lugar de pizza muy calórica",
+    "b": "una pizza fit más ligera"
+   },
+   "en": {
+    "a": "instead of high-calorie pizza",
+    "b": "a lighter homemade pizza"
+   },
+   "hu": {
+    "a": "kalóriadús pizza helyett",
+    "b": "könnyebb, házi fit pizza"
+   },
+   "sr": {
+    "a": "umesto kalorične pice",
+    "b": "lakša domaća fit pica"
+   },
+   "it": {
+    "a": "invece della pizza ipercalorica",
+    "b": "una pizza fit più leggera"
+   },
+   "ro": {
+    "a": "în loc de pizza plină de calorii",
+    "b": "o pizza fit mai ușoară"
+   },
+   "pt-BR": {
+    "a": "em vez de pizza calórica",
+    "b": "uma pizza fit mais leve"
+   }
+  },
+  {
+   "image": "images/source/7568807058519215368/4.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      764,
+      880,
+      176
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      988,
+      880,
+      176
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "en lugar de pasta rellena\ncon mucha grasa",
+    "b": "versión de calabacín,\nrica y sana"
+   },
+   "en": {
+    "a": "instead of greasy\nstuffed dumplings",
+    "b": "a zucchini version,\ntasty and healthy"
+   },
+   "hu": {
+    "a": "zsíros töltött\ntészta helyett",
+    "b": "cukkinis változat,\nfinom és egészséges"
+   },
+   "sr": {
+    "a": "umesto masnih\nmantija",
+    "b": "mantije od tikvica,\nukusne i zdrave"
+   },
+   "it": {
+    "a": "invece dei ravioli\npieni di grassi",
+    "b": "una versione con zucchine,\nbuona e sana"
+   },
+   "ro": {
+    "a": "în loc de colțunași\nplini de grăsime",
+    "b": "o variantă cu dovlecei,\ngustoasă și sănătoasă"
+   },
+   "pt-BR": {
+    "a": "em vez de massa recheada\ngordurosa",
+    "b": "uma versão de abobrinha,\ngostosa e saudável"
+   }
+  },
+  {
+   "image": "images/source/7568807058519215368/5.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      836,
+      880,
+      104
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      980,
+      880,
+      176
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "en lugar de pasta con nata",
+    "b": "ensalada de pasta integral\nque te sacia por horas"
+   },
+   "en": {
+    "a": "instead of creamy pasta",
+    "b": "a whole-wheat pasta salad\nthat keeps you full for hours"
+   },
+   "hu": {
+    "a": "tejszínes tészta helyett",
+    "b": "teljes kiőrlésű tésztasaláta,\nami órákig eltelít"
+   },
+   "sr": {
+    "a": "umesto testenine u pavlaci",
+    "b": "salata od integralne\ntestenine koja drži satima"
+   },
+   "it": {
+    "a": "invece della pasta alla panna",
+    "b": "un'insalata di pasta integrale\nche sazia per ore"
+   },
+   "ro": {
+    "a": "în loc de paste cu smântână",
+    "b": "o salată de paste integrale\ncare te ține sătulă ore întregi"
+   },
+   "pt-BR": {
+    "a": "em vez de macarrão cremoso",
+    "b": "uma salada de macarrão integral\nque sustenta por horas"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      960
+     ],
+     "src": "images/banque/salade-poulet-lit.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      1080,
+      960
+     ],
+     "src": "images/banque/myrtilles-banane.jpg"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      80,
+      240,
+      920,
+      220
+     ],
+     "taille": 52
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      520,
+      480,
+      960
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      60,
+      1530,
+      960,
+      270
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "h": "antes adivinaba, ahora lo sé",
+    "b": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "h": "i used to guess, now i know",
+    "b": "i snap my plate and the Calyra app estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "régen csak tippeltem, most tudom",
+    "b": "lefotózom a tányért, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "ranije sam nagađala, sad znam",
+    "b": "slikam tanjir i aplikacija Calyra mi proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "prima tiravo a indovinare, ora lo so",
+    "b": "fotografo il piatto e l’app Calyra mi stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "înainte ghiceam, acum știu",
+    "b": "fac o poză farfuriei și aplicația Calyra îmi estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "antes eu chutava, agora eu sei",
+    "b": "tiro uma foto do prato e o app Calyra estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

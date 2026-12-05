@@ -16,7 +16,10 @@
   "el": "10/10 συνήθειες για να ξεκινήσεις αν έχεις ΔΕΠΥ",
   "bg": "10/10 навика, които да започнеш, ако имаш адхд",
   "de": "10/10 gewohnheiten, die du mit adhs anfangen solltest",
-  "pt-BR": "10/10 hábitos para começar se você tem tdah"
+  "pt-BR": "10/10 hábitos para começar se você tem tdah",
+  "cs": "10/10 návyků, se kterými začít, když máš adhd",
+  "lv": "10/10 ieradumi, ko sākt, ja tev ir adhd",
+  "tr": "10/10 dehb'de başlanacak alışkanlıklar"
  },
  "legendes": {
   "en": "#adhd #focus #brain #selfimprovement #lockedin",
@@ -28,7 +31,10 @@
   "el": "#δεπυ #συγκέντρωση #εγκέφαλος #αυτοβελτίωση #lockedin",
   "bg": "#адхд #фокус #мозък #навици #самоусъвършенстване",
   "de": "#adhs #fokus #gehirn #gewohnheiten #selbstverbesserung",
-  "pt-BR": "#tdah #foco #cerebro #habitos #autodesenvolvimento"
+  "pt-BR": "#tdah #foco #cerebro #habitos #autodesenvolvimento",
+  "cs": "#adhd #fokus #mozek #seberozvoj #lockedin",
+  "lv": "#adhd #fokuss #smadzenes #pašattīstība #lockedin",
+  "tr": "#dehb #odak #beyin #kişiselgelişim #lockedin"
  },
  "musique": {
   "titre": "original sound",
@@ -82,6 +88,18 @@
    "pt-BR": {
     "titre": "10/10 hábitos para começar\nse você tem tdah",
     "note": "(baseado em neurociência)"
+   },
+   "cs": {
+    "titre": "10/10 návyků, se kterými\nzačít, když máš adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 ieradumi, ko sākt,\nja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de başlanacak\nalışkanlıklar",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -169,6 +187,30 @@
      "seu cérebro pega a recompensa mais fácil à vista, então guardar o celular faz da _tarefa real_ a mais fácil"
     ],
     "chute": "comece com uma hora, toda noite"
+   },
+   "cs": {
+    "nom": "telefon v jiné místnosti",
+    "accroche": "nemůžeš scrollovat, na co _nedosáhneš_",
+    "colonne": [
+     "mozek sáhne po nejsnazší odměně v dohledu, takže odložený telefon udělá ze _skutečného úkolu_ ten nejsnazší"
+    ],
+    "chute": "začni hodinou každý večer"
+   },
+   "lv": {
+    "nom": "telefons citā istabā",
+    "accroche": "nevar ritināt to, ko _nevar_ _aizsniegt_",
+    "colonne": [
+     "smadzenes ķer vieglāko atlīdzību redzeslokā, tāpēc, noliekot telefonu, _īstais darbs_ kļūst par vieglāko"
+    ],
+    "chute": "sāc ar vienu stundu katru vakaru"
+   },
+   "tr": {
+    "nom": "telefon başka odada",
+    "accroche": "_ulaşamadığını_ _kaydıramazsın_",
+    "colonne": [
+     "beynin gözünün önündeki en kolay ödülü kapar, telefonu kaldırmak _asıl işi_ en kolay olan yapar"
+    ],
+    "chute": "her akşam bir saatle başla"
    }
   },
   {
@@ -389,6 +431,30 @@
      "dez minutos parece curto o bastante pra começar, e uma mesa limpa significa menos coisas _puxando_ sua atenção"
     ],
     "chute": "ligue o timer, pare quando tocar"
+   },
+   "cs": {
+    "nom": "10minutový úklid",
+    "accroche": "časovač udělá z _nepořádku_ _hru_",
+    "colonne": [
+     "deset minut zní dost krátce na začátek a čistý stůl znamená méně věcí, které ti _kradou_ pozornost"
+    ],
+    "chute": "nastav časovač, skonči, až zazvoní"
+   },
+   "lv": {
+    "nom": "10 minūšu kārtošana",
+    "accroche": "taimeris pārvērš _nekārtību_ par _spēli_",
+    "colonne": [
+     "desmit minūtes šķiet pietiekami īsas, lai sāktu, un tīrs galds nozīmē mazāk lietu, kas _rauj_ uzmanību"
+    ],
+    "chute": "uzliec taimeri, beidz, kad tas zvana"
+   },
+   "tr": {
+    "nom": "10 dakikalık toparlama",
+    "accroche": "zamanlayıcı _dağınıklığı_ _oyuna_ çevirir",
+    "colonne": [
+     "on dakika başlamak için yeterince kısa gelir, düzenli bir masa da dikkatini _çeken_ şeyleri azaltır"
+    ],
+    "chute": "zamanlayıcıyı kur, çalınca dur"
    }
   },
   {
@@ -486,6 +552,33 @@
      "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
     ],
     "chute": "depois largue o celular e durma"
+   },
+   "cs": {
+    "nom": "jeden obraz před spaním",
+    "accroche": "vyměň _jedno video_ za _jeden příběh_",
+    "colonne": [
+     "jeden obraz s příběhem je každý večer nový, klidný a za pár minut hotový",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "pak odlož telefon a spi"
+   },
+   "lv": {
+    "nom": "viena glezna pirms miega",
+    "accroche": "nomaini _vienu video_ pret _vienu stāstu_",
+    "colonne": [
+     "viena glezna ar savu stāstu ir jauna katru vakaru, mierīga un beidzas dažās minūtēs",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "tad noliec telefonu un guli"
+   },
+   "tr": {
+    "nom": "yatmadan önce bir tablo",
+    "accroche": "_bir videoyu_ _bir hikayeyle_ değiştir",
+    "colonne": [
+     "hikayesiyle tek bir tablo her gece yeni, sakin ve birkaç dakikada biter",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "sonra telefonu bırak ve uyu"
    }
   },
   {
@@ -573,6 +666,30 @@
      "escrever tira da sua cabeça, e riscar uma linha dá ao seu cérebro uma pequena _recompensa_"
     ],
     "chute": "deixe o caderno aberto na mesa"
+   },
+   "cs": {
+    "nom": "papírový seznam úkolů",
+    "accroche": "tři věci, _na papíře_, _odškrtnuté_",
+    "colonne": [
+     "napsáním je dostaneš z hlavy a odškrtnutí řádku dá mozku malou _odměnu_"
+    ],
+    "chute": "nech sešit otevřený na stole"
+   },
+   "lv": {
+    "nom": "papīra uzdevumu saraksts",
+    "accroche": "trīs lietas, _uz papīra_, _nosvītrotas_",
+    "colonne": [
+     "pierakstot tu to izņem no galvas, un rindas nosvītrošana dod smadzenēm mazu _atlīdzību_"
+    ],
+    "chute": "turi kladi atvērtu uz galda"
+   },
+   "tr": {
+    "nom": "kâğıt yapılacaklar listesi",
+    "accroche": "üç şey, _kâğıtta_, _üstü çizili_",
+    "colonne": [
+     "yazmak onu kafandan çıkarır, bir satırı çizmek de beynine küçük bir _ödül_ verir"
+    ],
+    "chute": "defteri masada açık tut"
    }
   }
  ]

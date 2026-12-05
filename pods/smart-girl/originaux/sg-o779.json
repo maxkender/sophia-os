@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o779",
+ "type_bleo": "full_test",
+ "titre": "the croissant isn't actually french #croissant #paris #food #smartgirl #didyouknow",
+ "musique_titre": "The Spins",
+ "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta C. Full test 15/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« croissant » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the croissant isn't actually french » (retenue : surprise + Paris), « french pastries » (écartée : guide), « bakery facts » (écartée : vague). Faits vérifiés : le kipferl autrichien, ancêtre en forme de croissant, la boulangerie viennoise d'August Zang à Paris (1838-1839), la pâte feuilletée au beurre qui arrive plus tard (début du XXe siècle), la tradition : un croissant droit est au beurre, un croissant courbé à la margarine (usage, pas une loi), la légende du siège de Vienne (1683, probablement inventée). Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "2c16565d",
+   "texte_overlay": "the croissant isn't actually french",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "03e49e07",
+   "texte_overlay": "it started as the austrian kipferl",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "b9338b0e",
+   "texte_overlay": "paris, 1838\n\nan austrian opened a viennese\nbakery.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "1d4d3d7a",
+   "texte_overlay": "the flaky butter version\n\ncame later, in the 1900s.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "9ce4c770",
+   "texte_overlay": "straight means butter\n\na bakery habit, not a law.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "3778abf7",
+   "texte_overlay": "the siege of vienna story\n\nprobably a legend.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "8b1f6c86",
+   "texte_overlay": "one story with breakfast, every day.",
+   "texte_sophia": "one story with breakfast every day, on an app\nlike Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

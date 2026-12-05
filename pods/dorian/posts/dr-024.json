@@ -15,7 +15,8 @@
   "hu": "A polihisztor-hobbik jéghegye",
   "pt-BR": "Iceberg de hobbies de polímata",
   "sv": "Isberget av polymatens hobbyer",
-  "tr": "Polimat hobileri buzdağı"
+  "tr": "Polimat hobileri buzdağı",
+  "sr": "Ledeni breg hobija polimate"
  },
  "legendes": {
   "en": "#iceberg #hobbies #polymath #lockedin #selfimprovement",
@@ -25,7 +26,8 @@
   "hu": "#jéghegy #hobbi #polihisztor #önfejlesztés",
   "pt-BR": "#iceberg #hobbies #polímata #autodesenvolvimento",
   "sv": "#isberg #hobbyer #polymat #självutveckling",
-  "tr": "#buzdağı #hobi #polimat #kişiselgelişim"
+  "tr": "#buzdağı #hobi #polimat #kişiselgelişim",
+  "sr": "#hobi #polimata #znanje #samorazvoj"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -74,6 +76,11 @@
     "haut": "Polimat hobileri",
     "bas": "buzdağı",
     "variante": 1
+   },
+   "sr": {
+    "haut": "Ledeni breg",
+    "bas": "hobija polimate",
+    "variante": 4
    }
   },
   {
@@ -710,6 +717,85 @@
      ]
     ],
     "question": "katılmıyor musun?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "čitanje knjiga",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "klavir",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programiranje",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "kartice za učenje",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "skiciranje",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "hemija",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morzeova azbuka",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrafija",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "traženje fosila",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "učenje latinskog",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologija",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "učiti sve",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ]

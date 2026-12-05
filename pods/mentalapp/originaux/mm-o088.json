@@ -1,0 +1,527 @@
+{
+ "id": "mm-o088",
+ "titre": "Things that make you smarter",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that make you smarter, ranked #smarter #mentalmaxxing #tierlist #learning",
+  "es": "cosas que te hacen más listo, en ranking #inteligencia #mentalmaxxing #tierlist #aprender",
+  "it": "cose che ti rendono più sveglio, in classifica #intelligenza #mentalmaxxing #tierlist #imparare",
+  "fr": "ce qui te rend plus malin, classé #intelligence #mentalmaxxing #tierlist #apprendre"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/5",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "things that make you",
+   "es": "cosas que te hacen",
+   "it": "cose che ti rendono",
+   "fr": "ce qui te rend"
+  },
+  "gros": {
+   "en": "smarter",
+   "es": "más listo",
+   "it": "più sveglio",
+   "fr": "plus malin"
+  },
+  "bas": {
+   "en": "(proven)",
+   "es": "(de verdad)",
+   "it": "(davvero)",
+   "fr": "(vraiment)"
+  },
+  "edition": {
+   "en": "big brain edition",
+   "es": "edición cerebro",
+   "it": "edizione cervello",
+   "fr": "édition gros cerveau"
+  },
+  "par_langue": {
+   "es": {
+    "image": {
+     "src": "7698939556371975431/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my brain diet",
+  "es": "califica mi dieta mental",
+  "it": "vota la mia dieta mentale",
+  "fr": "note mon régime mental"
+ },
+ "pied": {
+  "en": "what made you smarter this year?",
+  "es": "¿qué te hizo más listo este año?",
+  "it": "cosa ti ha reso più sveglio quest’anno?",
+  "fr": "qu’est-ce qui t’a rendu plus malin cette année ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "big brain",
+    "es": "cerebro galáctico",
+    "it": "cervello enorme",
+    "fr": "gros cerveau"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "es": "leer",
+      "it": "leggere",
+      "fr": "lire"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "es": "aprender algo",
+      "it": "imparare qualcosa",
+      "fr": "apprendre un skill"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "a chess|puzzle",
+      "es": "un problema|de ajedrez",
+      "it": "un puzzle|di scacchi",
+      "fr": "un problème|d’échecs"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "es": "fuerte",
+    "it": "forte",
+    "fr": "fort"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a long walk",
+      "es": "un paseo|largo",
+      "it": "una lunga|camminata",
+      "fr": "une longue|marche"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "es": "8h de sueño",
+      "it": "8 ore di sonno",
+      "fr": "8h de sommeil"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "es": "un pódcast",
+      "it": "un podcast",
+      "fr": "un podcast"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "es": "escribir",
+      "it": "scrivere",
+      "fr": "écrire"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "es": "sólido",
+    "it": "solido",
+    "fr": "solide"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "es": "una peli",
+      "it": "un film",
+      "fr": "un film"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      360,
+      185,
+      155
+     ],
+     "t": {
+      "en": "fresh air",
+      "es": "aire fresco",
+      "it": "aria fresca",
+      "fr": "air frais"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "es": "cocinar",
+      "it": "cucinare",
+      "fr": "cuisiner"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "a full album",
+      "es": "un álbum entero",
+      "it": "un album intero",
+      "fr": "un album entier"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "a little",
+    "es": "un poco",
+    "it": "un po’",
+    "fr": "un peu"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "es": "compras|online",
+      "it": "shopping|online",
+      "fr": "shopping|en ligne"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "es": "café",
+      "it": "caffè",
+      "fr": "café"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "es": "vídeos de|motivación",
+      "it": "video|motivazionali",
+      "fr": "vidéos|motivation"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "es": "dormir de más",
+      "it": "dormire tanto",
+      "fr": "grasse mat’"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes you dumber",
+    "es": "te atonta",
+    "it": "ti instupidisce",
+    "fr": "t’abrutit"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "es": "picar algo",
+      "it": "snack",
+      "fr": "grignoter"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "likes",
+      "es": "likes",
+      "it": "like",
+      "fr": "les likes"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "es": "gaming|todo el día",
+      "it": "gaming|tutto il giorno",
+      "fr": "gaming|toute la journée"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      421,
+      863,
+      91,
+      84
+     ],
+     "t": {
+      "en": "reels in bed",
+      "es": "reels en la cama",
+      "it": "reel a letto",
+      "fr": "reels au lit"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "brainrot",
+   "es": "brainrot",
+   "it": "brainrot",
+   "fr": "brainrot"
+  },
+  "cases": [
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     272,
+     848,
+     91,
+     97
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "es": "scroll infinito",
+     "it": "doomscrolling",
+     "fr": "scroller sans fin"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "es": "apps de apuestas",
+     "it": "app di scommesse",
+     "fr": "applis de paris"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     264,
+     845,
+     104,
+     110
+    ],
+    "t": {
+     "en": "junk food",
+     "es": "comida basura",
+     "it": "cibo spazzatura",
+     "fr": "malbouffe"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "es": "tu opción|(comenta)",
+     "it": "la tua scelta|(commenta)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 21/11 : full test, accroche « things that X », thème intelligence. Langues en, es, it, fr ; couverture propre à chaque langue. cta A bis (3e case du S+)."
+}

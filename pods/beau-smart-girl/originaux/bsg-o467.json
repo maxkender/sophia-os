@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o467",
+  "type_bleo": "full_test",
+  "titre": "pourquoi je lis mes romans préférés dans leur langue d'origine #langues #livres #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [],
+  "notes": "Accroche réécrite après refus du guichet (theme_gagnant). full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Récit « je », aucun fait daté. Angle : livres et classiques. Routine du 5/12 sur BLEO (par_jour passé de 18 à 9 le 4/12, décision d'Adrien : 30 % de full tests au plus ; angle de placement appliqué à la slide Sophia ; slide Sophia jamais sur une personne reconnaissable ; validation automatique à 1 h, aperçus relus avant dépôt). Jauge : 3 full tests et 6 déclinaisons ; seules 5 lignes de la boîte sont déclinables (1 à 4, et 5 avec de vraies sources vérifiées), donc 8 posts : 5 déclinaisons et 3 full tests, plutôt que dépasser 30 % de full tests. Lignes sautées : 6 et 8 (accroches de plus de 120 caractères), 7 (accroche exigée bancale), 9 (« tinas ai ») et suivantes.",
+  "slides": [
+    {
+      "position": 1,
+      "texte_overlay": "pourquoi je lis mes romans préférés\ndans leur langue d'origine",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "d3a5edd1"
+    },
+    {
+      "position": 2,
+      "texte_overlay": "1. la musique de la langue\n\nla traduction est belle,\nl'original chante.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "bf767f17"
+    },
+    {
+      "position": 3,
+      "texte_overlay": "2. on lit plus lentement\n\net on savoure chaque phrase.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "ad54880a"
+    },
+    {
+      "position": 4,
+      "texte_overlay": "3. on progresse sans s'en rendre compte\n\nle vocabulaire entre tout seul.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "bd435616"
+    },
+    {
+      "position": 5,
+      "texte_overlay": "4. une édition bilingue aide\n\nl'original à gauche,\nle français à droite.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "d0efcc76"
+    },
+    {
+      "position": 6,
+      "media_id": "a141d497",
+      "texte_overlay": "5. le contexte fait tout\n\navant, je butais sur chaque référence.\nmaintenant, j'apprends un truc sur le monde chaque matin. et les classiques prennent tout leur sens.",
+      "texte_sophia": "5. le contexte fait tout\n\navant, je butais sur chaque référence.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et les classiques prennent tout leur sens.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "tu lis en anglais ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "c5a801f1"
+    }
+  ]
+}

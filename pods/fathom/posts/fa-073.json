@@ -1,0 +1,109 @@
+{
+ "id": "fa-073",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Kitchen Skills Everyone Should Learn"
+ },
+ "legendes": {
+  "en": "3 Kitchen Skills Everyone Should Learn #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
+ },
+ "notes": "cta A, Sophia en 2e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : dice an onion like a chef, make a french omelette, make pasta from scratch. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 KITCHEN SKILLS",
+       "bronze": true
+      }
+     ],
+     "EVERYONE SHOULD",
+     [
+      {
+       "t": "LEARN",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DICE AN ONION",
+     "LIKE A CHEF"
+    ],
+    "video": {
+     "id": "dCGS067s0zo",
+     "titre": "Dicing An Onion | Gordon Ramsay",
+     "chaine": "Gordon Ramsay",
+     "vues": "29M views",
+     "date": "13 years ago",
+     "duree": "1:16",
+     "avatar": "https://yt3.ggpht.com/iu8M-gugkNvz-lHxC1sMEfAlL7ONWbP91c5SM9bb98oCJAcYUl0HIAMZFFR2Dd-soGag1Y1y8A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "NEW EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MAKE A",
+     "FRENCH OMELETTE"
+    ],
+    "video": {
+     "id": "_Wb5Crj917I",
+     "titre": "French Omelette",
+     "chaine": "Home Cooking with Jacques Pépin",
+     "vues": "2.1M views",
+     "date": "6 years ago",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/9wtBFyrajkq9fKw1EksFSvyOejfcMaqg5YjI0RJuI43_LFKlwYa6JFhDnFkPPzpuFcozfj1GJio=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MAKE PASTA",
+     "FROM SCRATCH"
+    ],
+    "video": {
+     "id": "UfvrcHzv4TQ",
+     "titre": "How to Make Pasta - Without a Machine",
+     "chaine": "Chef Studio",
+     "vues": "2.8M views",
+     "date": "6 years ago",
+     "duree": "5:28",
+     "avatar": "https://yt3.ggpht.com/2PN9BT020VAXUVFgJcL1nf-eRAEBAitKJoqzlAgFhVanQkDF_6Qe1rW2NZOr2RfZY3v1yP4q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

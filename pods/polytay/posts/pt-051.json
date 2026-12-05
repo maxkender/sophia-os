@@ -1,0 +1,709 @@
+{
+ "id": "pt-051",
+ "source": null,
+ "titre": {
+  "en": "books that feel like a whole education",
+  "fr": "des livres qui valent une vraie éducation",
+  "es": "libros que valen toda una educación",
+  "es-419": "libros que valen toda una educación",
+  "it": "libri che valgono un'intera istruzione",
+  "tr": "koca bir eğitime bedel kitaplar",
+  "pt-BR": "livros que valem uma educação inteira",
+  "sl": "knjige, ki so vredne cele izobrazbe",
+  "de": "bücher, die eine ganze bildung wert sind",
+  "sk": "knihy, ktoré majú cenu celého vzdelania",
+  "sv": "böcker som är värda en hel utbildning",
+  "hu": "könyvek, amik egy egész oktatást érnek",
+  "sr": "knjige koje vrede celo obrazovanje"
+ },
+ "legendes": {
+  "en": "four books, one whole education, and they're all on my shelf for good <3 #girlblogger #booktok #learning #selfimprovement #thatgirl",
+  "fr": "quatre livres, toute une éducation, et ils restent sur mon étagère pour toujours <3 #girlblogger #booktok #apprendre #developpementpersonnel #thatgirl",
+  "es": "cuatro libros, toda una educación, y se quedan en mi estantería para siempre <3 #girlblogger #booktok #aprender #desarrollopersonal #thatgirl",
+  "es-419": "cuatro libros, toda una educación, y se quedan en mi librero para siempre <3 #girlblogger #booktok #aprender #desarrollopersonal #thatgirl",
+  "it": "quattro libri, un'intera istruzione, e restano sulla mia mensola per sempre <3 #girlblogger #booktok #imparare #crescitapersonale #thatgirl",
+  "tr": "dört kitap, koca bir eğitim, ve hepsi sonsuza dek rafımda <3 #girlblogger #booktok #öğrenmek #kişiselgelişim #thatgirl",
+  "pt-BR": "quatro livros, uma educação inteira, e eles ficam na minha estante pra sempre <3 #girlblogger #booktok #aprender #autodesenvolvimento #thatgirl",
+  "sl": "štiri knjige, cela izobrazba, in za vedno ostanejo na moji polici <3 #girlblogger #booktok #učenje #osebnirazvoj #thatgirl",
+  "de": "vier bücher, eine ganze bildung, und sie bleiben für immer in meinem regal <3 #girlblogger #booktok #lernen #selbstverbesserung #thatgirl",
+  "sk": "štyri knihy, celé vzdelanie, a navždy zostávajú v mojej knižnici <3 #girlblogger #booktok #ucenie #osobnyrozvoj #thatgirl",
+  "sv": "fyra böcker, en hel utbildning, och de står kvar i min bokhylla för alltid <3 #girlblogger #booktok #lärande #självutveckling #thatgirl",
+  "hu": "négy könyv, egy egész oktatás, és örökre a polcomon maradnak <3 #girlblogger #booktok #tanulás #önfejlesztés #thatgirl",
+  "sr": "četiri knjige, celo obrazovanje, i zauvek ostaju na mojoj polici <3 #girlblogger #booktok #ucenje #licnirazvoj #thatgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7409401948849457953"
+ },
+ "notes": "Full test (BLEO, 05/12) : accroche neuve chez nous (« books that feel like a whole education »), famille des ressources qui remplacent l'école (AGENT.md), livres réels et vérifiés : A Short History of Nearly Everything (Bill Bryson, 2003) ; The Story of Art (E. H. Gombrich, 1950, parmi les livres d'art les plus vendus) ; Cosmos (Carl Sagan, 1980, écrit avec sa série télé) ; Mythology (Edith Hamilton, 1942, mythes grecs, romains et nordiques). Photos neuves, tableaux du domaine public (Thomas Cole). Slide Sophia selon l'angle de placement du label.",
+ "banque": {
+  "images/banque/couv-lac-couchant-orange.jpg": "21ebb1e3-733b-481b-a929-ddc876006fd0",
+  "images/banque/couv-jonquilles-vase.jpg": "2c82a02b-bec7-486b-9e02-afec726c4ea4",
+  "images/banque/fenetre-dolomites-lac.jpg": "02e09376-fd95-4619-91de-d26de8b55b22",
+  "images/banque/lac-pins-soleil.jpg": "46555e05-9843-4917-9ff2-760b153a259a",
+  "images/banque/cole-destruction-empire.jpg": "432c28f2-3ae5-46f3-942f-e2034c0cfe7a",
+  "images/banque/roses-blanches-main.jpg": "32b78da9-63c7-45f2-ad92-5dc52e7d2ac6",
+  "images/banque/carnet-bougies-livre.jpg": "24e66db8-a5f4-438e-b871-8bc412753561",
+  "images/banque/fenetres-arches-mer.jpg": "008333b8-d2da-46ed-9d01-e22c73dfe9dd",
+  "images/banque/lune-nuages-roses.jpg": "242f0cbf-41db-41d1-8113-96b0f654fe55",
+  "images/banque/couverture-fruits-coeur.jpg": "23298434-99aa-461a-bdf7-be5742597790",
+  "images/banque/bouquet-dahlias-sac.jpg": "a7e2ce92-c6fd-4406-8f2f-f29d088c9aa7"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-lac-couchant-orange.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-jonquilles-vase.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "books that feel\nlike a whole\neducation"
+   },
+   "fr": {
+    "titre": "des livres qui\nvalent une vraie\néducation"
+   },
+   "es": {
+    "titre": "libros que valen\ntoda una\neducación"
+   },
+   "es-419": {
+    "titre": "libros que valen\ntoda una\neducación"
+   },
+   "it": {
+    "titre": "libri che valgono\nun'intera\nistruzione"
+   },
+   "tr": {
+    "titre": "koca bir eğitime\nbedel\nkitaplar"
+   },
+   "pt-BR": {
+    "titre": "livros que valem\numa educação\ninteira"
+   },
+   "sl": {
+    "titre": "knjige, ki so\nvredne cele\nizobrazbe"
+   },
+   "de": {
+    "titre": "bücher, die eine\nganze bildung\nwert sind"
+   },
+   "sk": {
+    "titre": "knihy, ktoré majú\ncenu celého\nvzdelania"
+   },
+   "sv": {
+    "titre": "böcker som är\nvärda en hel\nutbildning"
+   },
+   "hu": {
+    "titre": "könyvek, amik\negy egész\noktatást érnek"
+   },
+   "sr": {
+    "titre": "knjige koje vrede\ncelo\nobrazovanje"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/fenetre-dolomites-lac.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/lac-pins-soleil.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. from the big bang to us, written for people who found science boring at school.",
+     "You finish it knowing how the world works, and you laugh the whole way"
+    ]
+   },
+   "fr": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. du big bang jusqu'à nous, écrit pour ceux qui trouvaient les sciences ennuyeuses à l'école.",
+     "Tu le finis en sachant comment marche le monde, et tu ris tout du long"
+    ]
+   },
+   "es": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. del big bang hasta nosotros, escrito para quien odiaba las ciencias en el colegio.",
+     "Lo terminas sabiendo cómo funciona el mundo, y te ríes todo el rato"
+    ]
+   },
+   "es-419": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. del big bang hasta nosotros, escrito para quien odiaba ciencias en la escuela.",
+     "Lo terminas sabiendo cómo funciona el mundo, y te ríes todo el tiempo"
+    ]
+   },
+   "it": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. dal big bang fino a noi, scritto per chi a scuola trovava noiose le scienze.",
+     "Lo finisci sapendo come funziona il mondo, e ridi per tutto il tempo"
+    ]
+   },
+   "tr": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. büyük patlamadan bize kadar, okulda fen derslerinden sıkılanlar için yazılmış.",
+     "Dünyanın nasıl işlediğini bilerek bitirirsin, ve baştan sona gülersin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. do big bang até nós, escrito pra quem achava ciências chato na escola.",
+     "Você termina sabendo como o mundo funciona, e ri o tempo todo"
+    ]
+   },
+   "sl": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. od velikega poka do nas, napisana za tiste, ki se jim je v šoli zdela znanost dolgočasna.",
+     "Prebereš jo in veš, kako deluje svet, ves čas pa se smeješ"
+    ]
+   },
+   "de": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. vom urknall bis zu uns, geschrieben für alle, die naturwissenschaften in der schule langweilig fanden.",
+     "Du weißt danach, wie die welt funktioniert, und lachst die ganze zeit"
+    ]
+   },
+   "sk": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. od veľkého tresku až po nás, napísaná pre tých, ktorých veda v škole nudila.",
+     "Dočítaš ju a vieš, ako funguje svet, a celý čas sa smeješ"
+    ]
+   },
+   "sv": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. från big bang till oss, skriven för dem som tyckte naturvetenskap var tråkigt i skolan.",
+     "Du läser ut den och vet hur världen fungerar, och skrattar hela vägen"
+    ]
+   },
+   "hu": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bill bryson, 2003. az ősrobbanástól hozzánk, azoknak írva, akik az iskolában unták a természettudományokat.",
+     "Úgy teszed le, hogy érted, hogyan működik a világ, és végig nevetsz"
+    ]
+   },
+   "sr": {
+    "titre": "1. a short history of nearly everything",
+    "paragraphes": [
+     "Bil brajson, 2003. od velikog praska do nas, napisana za one kojima je nauka u školi bila dosadna.",
+     "Završiš je znajući kako svet funkcioniše, i smeješ se sve vreme"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/cole-destruction-empire.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/roses-blanches-main.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. art from cave paintings to the modern age, so clear it's still one of the best-selling art books ever.",
+     "Museums stop being rooms of names and start being one long story"
+    ]
+   },
+   "fr": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. l'art des grottes jusqu'à l'époque moderne, si clair qu'il reste l'un des livres d'art les plus vendus.",
+     "Les musées ne sont plus des salles de noms, mais une seule longue histoire"
+    ]
+   },
+   "es": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. el arte desde las cuevas hasta la época moderna, tan claro que sigue siendo uno de los libros de arte más vendidos.",
+     "Los museos dejan de ser salas de nombres y se vuelven una sola historia"
+    ]
+   },
+   "es-419": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. el arte desde las cuevas hasta la época moderna, tan claro que sigue siendo uno de los libros de arte más vendidos.",
+     "Los museos dejan de ser salas de nombres y se vuelven una sola historia"
+    ]
+   },
+   "it": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. l'arte dalle caverne all'età moderna, così chiaro che è ancora uno dei libri d'arte più venduti.",
+     "I musei smettono di essere sale di nomi e diventano un'unica lunga storia"
+    ]
+   },
+   "tr": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. mağara resimlerinden modern çağa sanat, o kadar açık ki hâlâ en çok satan sanat kitaplarından biri.",
+     "Müzeler isim dolu salonlar olmaktan çıkar, tek bir uzun hikâyeye dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. a arte das cavernas até a era moderna, tão claro que ainda é um dos livros de arte mais vendidos.",
+     "Os museus deixam de ser salas de nomes e viram uma única longa história"
+    ]
+   },
+   "sl": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. umetnost od jamskih poslikav do moderne dobe, tako jasno, da je še vedno med najbolj prodajanimi knjigami o umetnosti.",
+     "Muzeji niso več sobe imen, ampak ena dolga zgodba"
+    ]
+   },
+   "de": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. kunst von den höhlenmalereien bis zur moderne, so klar, dass es bis heute eines der meistverkauften kunstbücher ist.",
+     "Museen sind keine räume voller namen mehr, sondern eine lange geschichte"
+    ]
+   },
+   "sk": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. umenie od jaskynných malieb po modernú dobu, tak jasne, že je stále jednou z najpredávanejších kníh o umení.",
+     "Múzeá už nie sú sály plné mien, ale jeden dlhý príbeh"
+    ]
+   },
+   "sv": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. konsten från grottmålningar till modern tid, så tydlig att den fortfarande är en av de mest sålda konstböckerna.",
+     "Museer slutar vara rum fulla av namn och blir en enda lång historia"
+    ]
+   },
+   "hu": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrich, 1950. a művészet a barlangrajzoktól a modern korig, olyan világosan, hogy ma is az egyik legkelendőbb művészeti könyv.",
+     "A múzeumok nem nevekkel teli termek többé, hanem egyetlen hosszú történet"
+    ]
+   },
+   "sr": {
+    "titre": "2. the story of art",
+    "paragraphes": [
+     "E. h. gombrih, 1950. umetnost od pećinskih crteža do modernog doba, toliko jasno da je i danas jedna od najprodavanijih knjiga o umetnosti.",
+     "Muzeji prestaju da budu sale imena i postanu jedna duga priča"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/carnet-bougies-livre.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. know more things",
+    "paragraphes": [
+     "Knowing a bit about everything makes you easy to talk to. people love a weird fact.",
+     "I read 10 minutes a day on the Sophia app, short courses by real university professors, and I never run out of things to say."
+    ]
+   },
+   "fr": {
+    "titre": "3. en savoir plus",
+    "paragraphes": [
+     "Savoir un peu de tout rend facile à aborder. on adore une anecdote bizarre.",
+     "Je lis 10 minutes par jour sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, et je ne suis jamais à court de sujets."
+    ]
+   },
+   "es": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Saber un poco de todo te hace fácil de hablar. a todos les encanta un dato raro.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin temas de conversación."
+    ]
+   },
+   "es-419": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Saber un poco de todo te hace fácil de platicar. a todos les encanta un dato raro.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin de qué platicar."
+    ]
+   },
+   "it": {
+    "titre": "3. sapere più cose",
+    "paragraphes": [
+     "Sapere un po' di tutto ti rende facile da avvicinare. tutti amano una curiosità strana.",
+     "Leggo 10 minuti al giorno sull'app Sophia, brevi corsi di veri professori universitari, e non resto mai senza argomenti."
+    ]
+   },
+   "tr": {
+    "titre": "3. daha çok şey bil",
+    "paragraphes": [
+     "Her şeyden biraz bilmek seni kolay sohbet edilen biri yapar. herkes tuhaf bir bilgiyi sever.",
+     "Her gün Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, ve konuşacak konum hiç bitmiyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. saber mais coisas",
+    "paragraphes": [
+     "Saber um pouco de tudo te deixa fácil de conversar. todo mundo ama uma curiosidade estranha.",
+     "Eu leio 10 minutos por dia no app Sophia, cursos curtinhos de professores universitários de verdade, e nunca fico sem assunto."
+    ]
+   },
+   "sl": {
+    "titre": "3. vedi več",
+    "paragraphes": [
+     "Če veš malo o vsem, se je s tabo lahko pogovarjati. vsi imajo radi čudno zanimivost.",
+     "Vsak dan 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, in nikoli mi ne zmanjka tem."
+    ]
+   },
+   "de": {
+    "titre": "3. mehr wissen",
+    "paragraphes": [
+     "Wer ein bisschen von allem weiß, mit dem redet man leicht. alle lieben einen seltsamen fakt.",
+     "Ich lese jeden tag 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, und mir gehen nie die themen aus."
+    ]
+   },
+   "sk": {
+    "titre": "3. vedieť viac",
+    "paragraphes": [
+     "Keď vieš trochu o všetkom, ľahko sa s tebou rozpráva. každý miluje zvláštnu zaujímavosť.",
+     "Každý deň čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, a nikdy mi nedôjdu témy."
+    ]
+   },
+   "sv": {
+    "titre": "3. kunna mer",
+    "paragraphes": [
+     "Att kunna lite om allt gör dig lätt att prata med. alla älskar en konstig fakta.",
+     "Jag läser 10 minuter om dagen i Sophia-appen, korta kurser av riktiga universitetsprofessorer, och jag får aldrig slut på samtalsämnen."
+    ]
+   },
+   "hu": {
+    "titre": "3. tudj többet",
+    "paragraphes": [
+     "Ha mindenről tudsz egy kicsit, könnyű veled beszélgetni. mindenki szeret egy furcsa érdekességet.",
+     "Naponta 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, és sosem fogyok ki a témákból."
+    ]
+   },
+   "sr": {
+    "titre": "3. znaj više",
+    "paragraphes": [
+     "Kad znaš pomalo o svemu, lako je pričati s tobom. svi vole čudnu zanimljivost.",
+     "Svaki dan čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, i nikad mi ne ponestane tema."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/fenetres-arches-mer.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/lune-nuages-roses.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, written alongside his tv series. the universe explained by someone who clearly loved it.",
+     "You'll look at the night sky differently for the rest of your life"
+    ]
+   },
+   "fr": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, écrit en même temps que sa série télé. l'univers expliqué par quelqu'un qui l'aimait vraiment.",
+     "Tu regarderas le ciel de nuit autrement toute ta vie"
+    ]
+   },
+   "es": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, escrito junto a su serie de televisión. el universo explicado por alguien que lo amaba de verdad.",
+     "Mirarás el cielo de noche de otra forma toda tu vida"
+    ]
+   },
+   "es-419": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, escrito junto con su serie de televisión. el universo explicado por alguien que de verdad lo amaba.",
+     "Vas a ver el cielo de noche distinto toda tu vida"
+    ]
+   },
+   "it": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, scritto insieme alla sua serie tv. l'universo spiegato da qualcuno che lo amava davvero.",
+     "Guarderai il cielo notturno in modo diverso per tutta la vita"
+    ]
+   },
+   "tr": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, televizyon dizisiyle birlikte yazıldı. evren, onu gerçekten seven biri tarafından anlatılıyor.",
+     "Gece gökyüzüne hayatın boyunca başka türlü bakacaksın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, escrito junto com a série de tv dele. o universo explicado por alguém que claramente o amava.",
+     "Você vai olhar o céu à noite de outro jeito pro resto da vida"
+    ]
+   },
+   "sl": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, napisana skupaj z njegovo tv serijo. vesolje, ki ga razlaga nekdo, ki ga je res imel rad.",
+     "Nočno nebo boš vse življenje gledala drugače"
+    ]
+   },
+   "de": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, parallel zu seiner fernsehserie geschrieben. das universum, erklärt von jemandem, der es wirklich liebte.",
+     "Du siehst den nachthimmel dein leben lang anders"
+    ]
+   },
+   "sk": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, napísaná spolu s jeho televíznym seriálom. vesmír vysvetlený niekým, kto ho naozaj miloval.",
+     "Na nočnú oblohu sa budeš celý život pozerať inak"
+    ]
+   },
+   "sv": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, skriven tillsammans med hans tv-serie. universum förklarat av någon som verkligen älskade det.",
+     "Du kommer se natthimlen annorlunda resten av livet"
+    ]
+   },
+   "hu": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Carl sagan, 1980, a tévésorozatával együtt íródott. az univerzum, ahogy valaki elmagyarázza, aki igazán szerette.",
+     "Egész életedben másképp nézed majd az éjszakai eget"
+    ]
+   },
+   "sr": {
+    "titre": "4. cosmos",
+    "paragraphes": [
+     "Karl segan, 1980, napisana uz njegovu tv seriju. svemir objašnjen od nekog ko ga je stvarno voleo.",
+     "Noćno nebo ćeš ceo život gledati drugačije"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/couverture-fruits-coeur.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/bouquet-dahlias-sac.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. the greek, roman and norse myths, retold in one book.",
+     "Half of art, films and books suddenly make more sense"
+    ]
+   },
+   "fr": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. les mythes grecs, romains et nordiques, racontés dans un seul livre.",
+     "La moitié de l'art, des films et des livres prend soudain plus de sens"
+    ]
+   },
+   "es": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. los mitos griegos, romanos y nórdicos, contados en un solo libro.",
+     "La mitad del arte, el cine y los libros de repente tiene más sentido"
+    ]
+   },
+   "es-419": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. los mitos griegos, romanos y nórdicos, contados en un solo libro.",
+     "La mitad del arte, el cine y los libros de pronto tiene más sentido"
+    ]
+   },
+   "it": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. i miti greci, romani e norreni, raccontati in un solo libro.",
+     "Metà dell'arte, dei film e dei libri all'improvviso ha più senso"
+    ]
+   },
+   "tr": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. yunan, roma ve iskandinav mitleri tek bir kitapta.",
+     "Sanatın, filmlerin ve kitapların yarısı birden daha anlamlı gelir"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. os mitos gregos, romanos e nórdicos, recontados num só livro.",
+     "Metade da arte, dos filmes e dos livros de repente faz mais sentido"
+    ]
+   },
+   "sl": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. grški, rimski in nordijski miti v eni knjigi.",
+     "Polovica umetnosti, filmov in knjig naenkrat dobi več smisla"
+    ]
+   },
+   "de": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. griechische, römische und nordische mythen in einem buch.",
+     "Die hälfte von kunst, filmen und büchern ergibt plötzlich mehr sinn"
+    ]
+   },
+   "sk": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. grécke, rímske a severské mýty v jednej knihe.",
+     "Polovica umenia, filmov a kníh zrazu dáva väčší zmysel"
+    ]
+   },
+   "sv": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. grekiska, romerska och nordiska myter i en enda bok.",
+     "Halva konsten, filmerna och böckerna blir plötsligt mer begripliga"
+    ]
+   },
+   "hu": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edith hamilton, 1942. a görög, római és északi mítoszok egyetlen könyvben.",
+     "A művészet, a filmek és a könyvek fele hirtelen érthetőbb lesz"
+    ]
+   },
+   "sr": {
+    "titre": "5. mythology",
+    "paragraphes": [
+     "Edit hamilton, 1942. grčki, rimski i nordijski mitovi u jednoj knjizi.",
+     "Polovina umetnosti, filmova i knjiga odjednom ima više smisla"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

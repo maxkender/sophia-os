@@ -20,6 +20,7 @@ import {
   contenuIdsDesLabels,
   creerMemoAssignation,
   decksAssignation,
+  imageSlidePost,
   lireFenetreRepartition,
   lireHistoriquePassages,
   listerComptesSousQuota,
@@ -3723,4 +3724,56 @@ Deno.test("BLEO ombre + suivrePlanBleo (répétition à blanc) : le plan est sui
     assertEquals(passage.contenu_id, idContenu(4));
     assertEquals(passage.bras, "bleo");
   });
+});
+
+// ---------------------------------------------------------------------------
+// Matérialisation : l'image source d'une slide concurrente n'est jamais reprise.
+// ---------------------------------------------------------------------------
+
+Deno.test("imageSlidePost : slide concurrente → image d'une autre slide du contenu, pas la sienne", () => {
+  const structure = [1, 2, 3, 4].map((p) => ({
+    position: p,
+    media_id: `m${p}`,
+    reference_url: `https://exemple.test/ref${p}.jpg`,
+  }));
+  const resolus = new Map(structure.map((s) => [s.position, s.media_id] as [number, string | null]));
+  const ok = new Set(["m1", "m2", "m3", "m4"]);
+  const pub = { position: 3, texte_overlay: "l'appli Calyra", position_sophia: true, image_concurrente: true };
+
+  const image = imageSlidePost(pub, structure, resolus, ok, new Set([3]));
+  assert(image.media_id !== "m3", "l'image du concurrent part");
+  assertEquals(image, { media_id: "m2", reference_url: "https://exemple.test/ref2.jpg" });
+
+  // Aucune autre image utilisable : pas d'image plutôt que celle du concurrent.
+  assertEquals(imageSlidePost(pub, structure, resolus, new Set(["m1", "m3"]), new Set([3])).media_id, null);
+
+  // Rien de stocké à cette position : tirage de la banque du label, comme avant.
+  const sansImage = structure.map((s) => (s.position === 3 ? { ...s, media_id: null } : s));
+  const tirees = new Map(resolus).set(3, "banque");
+  assertEquals(
+    imageSlidePost(pub, sansImage, tirees, new Set([...ok, "banque"]), new Set([3])).media_id,
+    "banque",
+  );
+
+  // Deck livré par un pod : l'image de la langue prime toujours.
+  assertEquals(imageSlidePost({ ...pub, media_id: "m4" }, structure, resolus, ok).media_id, "m4");
+});
+
+Deno.test("imageSlidePost : slide Sophia imposée (sans marque) → son image, comme avant", () => {
+  const structure = [1, 2, 3].map((p) => ({
+    position: p,
+    media_id: `m${p}`,
+    raw_url: `https://exemple.test/brut${p}.jpg`,
+  }));
+  const resolus = new Map(structure.map((s) => [s.position, s.media_id] as [number, string | null]));
+  const ok = new Set(["m1", "m2", "m3"]);
+  for (const s of [
+    { position: 3, texte_overlay: "l'appli Calyra", position_sophia: true },
+    { position: 2, texte_overlay: "1. dormir", position_sophia: false },
+  ]) {
+    assertEquals(imageSlidePost(s, structure, resolus, ok), {
+      media_id: `m${s.position}`,
+      reference_url: `https://exemple.test/brut${s.position}.jpg`,
+    });
+  }
 });

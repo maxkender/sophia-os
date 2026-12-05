@@ -1,4 +1,8 @@
-// Usage : npm run reprendre -- <id de son post>
+// Usage : npm run reprendre -- <id de son post> [--remplir 1]
+//
+// `--remplir 1,…` : ces slides-là (ses couvertures photo en 2:3, 828 × 1270), qui ne
+// sont pas en 9:16, sont mises à la hauteur de la slide et recadrées au centre
+// (sa photo, rognée sur les côtés ; son texte au centre reste entier).
 //
 // Reprend SES slides d'un post (sans IA, comme les podz 40 à 44 : « l'idée
 // est de scrape », Adrien, 30/11) : copie donnees/cache/tt_<post>_<n>.jpg
@@ -18,6 +22,8 @@ import { retirerMetadonnees } from "./metadonnees.ts";
 import { H, L, RACINE } from "./slides.ts";
 
 const id = process.argv[2];
+const iR = process.argv.indexOf("--remplir");
+const remplir = new Set(iR > 0 ? process.argv[iR + 1].split(",").map(Number) : []);
 if (!id || !/^\d{15,22}$/.test(id)) throw new Error("usage : npm run reprendre -- <id de son post> (les chiffres de https://www.tiktok.com/@fitgirlglowup/photo/<id>)");
 const cache = join(RACINE, "donnees", "cache");
 const fichiers = existsSync(cache) ? readdirSync(cache).filter((f) => f.startsWith(`tt_${id}_`)) : [];
@@ -28,15 +34,21 @@ const num = (f: string) => Number(f.match(/_(\d+)(\.\w+)?$/)?.[1]);
 for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const n = num(f);
   const img = await loadImage(readFileSync(join(cache, f)));
-  if (Math.abs(img.width / img.height - L / H) > 0.01) {
+  const recadre = remplir.has(n) && img.width / img.height > L / H;
+  if (Math.abs(img.width / img.height - L / H) > 0.01 && !recadre) {
     console.warn(`slide ${n} : ${img.width} × ${img.height}, pas en 9:16 : ignorée`);
     continue;
   }
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  ctx.drawImage(img, 0, 0, L, H);
+  if (recadre) {
+    // À la hauteur de la slide, rognée à gauche et à droite.
+    const k = H / img.height;
+    const l = img.width * k;
+    ctx.drawImage(img, (L - l) / 2, 0, l, H);
+  } else ctx.drawImage(img, 0, 0, L, H);
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
-  console.log(`images/siennes/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ramenée à ${L} × ${H})` : ""}`);
+  console.log(`images/siennes/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ${recadre ? "recadrée" : "ramenée"} à ${L} × ${H})` : ""}`);
 }
 console.log(`\nPuis, pour chaque slide : npm run zones -- images/siennes/${id}/<n>.jpg (et regarde l'aperçu).`);

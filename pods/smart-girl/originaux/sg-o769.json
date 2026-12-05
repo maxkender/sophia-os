@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o769",
+  "type_bleo": "full_test",
+  "titre": "the most unusual museums in the world #museum #travel #unusual #smartgirl #culture",
+  "musique_titre": "Swan Lake 01 (Full Oke Normal Edition)(982830)",
+  "musique_url": "https://www.tiktok.com/music/swan-lake-01-full-oke-normal-edition-982-6940662992498919425",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta A. Full test 5/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« unusual museums » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the most unusual museums in the world » (retenue : voyage + curiosité), « museums you must visit » (écartée : guide), « weird places » (écartée : vague). Faits vérifiés : le musée des Relations brisées (Zagreb), le musée des Égouts (Paris), le musée de l'Art raté (MOBA, près de Boston), le musée sous-marin MUSA (Cancún), Mmuseumm (dans un ancien monte-charge à New York). Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "0a1306ce",
+      "texte_overlay": "the most unusual museums\nin the world",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8af91437",
+      "texte_overlay": "the museum of broken relationships\n\nzagreb.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "d879f7a6",
+      "texte_overlay": "the sewer museum\n\nparis, underground.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "43d77174",
+      "texte_overlay": "the museum of bad art\n\nnear boston.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "057d6a43",
+      "texte_overlay": "an underwater museum\n\ncancún.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "e2cd9b0a",
+      "texte_overlay": "a museum in an old lift shaft\n\nnew york. i read about it\nthis morning.",
+      "texte_sophia": "a museum in an old lift shaft\n\nnew york. i read about it on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "6a6e1675",
+      "texte_overlay": "which one would you visit?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

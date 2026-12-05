@@ -1,0 +1,550 @@
+{
+  "id": "hl-046",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO TEXT LIKE A MAN NOT A BOY. » (3,8 M), « Instead of: / Say: ». Accroche neuve « HOW TO COMPLIMENT HER LIKE A MAN. ». Carte Artura (3) : Cézanne, Still Life with Apples and a Pot of Primroses (The Met 435882), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : le tableau a appartenu à Claude Monet. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/cezanne-primeveres.jpg": {
+      "musee": "The Met",
+      "id": "435882",
+      "titre": "Still Life with Apples and a Pot of Primroses",
+      "artiste": "Paul Cézanne",
+      "date": "ca. 1890",
+      "url": "https://www.metmuseum.org/art/collection/search/435882"
+    }
+  },
+  "titre": {
+    "en": "How to compliment her like a man.",
+    "el": "Πώς να της κάνεις κομπλιμέντο σαν άντρας.",
+    "es-419": "Cómo hacerle un cumplido como un hombre.",
+    "it": "Come farle un complimento da uomo.",
+    "hu": "Hogyan bókolj neki férfi módjára.",
+    "sr": "Kako da joj daš kompliment kao muškarac.",
+    "pt-BR": "Como elogiar ela como um homem.",
+    "sk": "Ako jej povedať kompliment ako chlap.",
+    "es": "Cómo hacerle un cumplido como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #compliments ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO\nCOMPLIMENT HER\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΤΗΣ\nΚΑΝΕΙΣ\nΚΟΜΠΛΙΜΕΝΤΟ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO HACERLE\nUN CUMPLIDO\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME FARLE\nUN COMPLIMENTO\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN BÓKOLJ\nNEKI FÉRFI\nMÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA JOJ\nDAŠ KOMPLIMENT\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO ELOGIAR\nELA COMO\nUM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO JEJ\nPOVEDAŤ\nKOMPLIMENT\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO HACERLE\nUN CUMPLIDO\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Her looks.",
+        "paragraphes": [
+          "**Instead of:**\n“You look good for once.”",
+          "**Say:**\n“You look beautiful tonight.”"
+        ]
+      },
+      "el": {
+        "titre": "Η εμφάνισή της.",
+        "paragraphes": [
+          "**Αντί για:**\n«Επιτέλους είσαι ωραία.»",
+          "**Πες:**\n«Είσαι πανέμορφη απόψε.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Su aspecto.",
+        "paragraphes": [
+          "**En vez de:**\n“Por fin te ves bien.”",
+          "**Dile:**\n“Te ves preciosa esta noche.”"
+        ]
+      },
+      "it": {
+        "titre": "Il suo aspetto.",
+        "paragraphes": [
+          "**Invece di:**\n“Per una volta stai bene.”",
+          "**Dille:**\n“Sei bellissima stasera.”"
+        ]
+      },
+      "hu": {
+        "titre": "A külseje.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Végre jól nézel ki.”",
+          "**Hanem ezt:**\n„Gyönyörű vagy ma este.”"
+        ]
+      },
+      "sr": {
+        "titre": "Njen izgled.",
+        "paragraphes": [
+          "**Umesto:**\n„Konačno lepo izgledaš.”",
+          "**Reci:**\n„Prelepa si večeras.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A aparência.",
+        "paragraphes": [
+          "**Em vez de:**\n“Até que enfim tá bonita.”",
+          "**Diga:**\n“Você está linda hoje.”"
+        ]
+      },
+      "sk": {
+        "titre": "Jej vzhľad.",
+        "paragraphes": [
+          "**Namiesto:**\n„Konečne vyzeráš dobre.“",
+          "**Povedz:**\n„Dnes večer vyzeráš nádherne.“"
+        ]
+      },
+      "es": {
+        "titre": "Su aspecto.",
+        "paragraphes": [
+          "**En vez de:**\n“Por fin estás guapa.”",
+          "**Dile:**\n“Estás preciosa esta noche.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Her mind.",
+        "paragraphes": [
+          "**Instead of:**\n“You're smart for a girl.”",
+          "**Say:**\n“I love the way you think.”"
+        ]
+      },
+      "el": {
+        "titre": "Το μυαλό της.",
+        "paragraphes": [
+          "**Αντί για:**\n«Είσαι έξυπνη για κορίτσι.»",
+          "**Πες:**\n«Μου αρέσει ο τρόπος που σκέφτεσαι.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Su mente.",
+        "paragraphes": [
+          "**En vez de:**\n“Eres lista para ser chica.”",
+          "**Dile:**\n“Me encanta cómo piensas.”"
+        ]
+      },
+      "it": {
+        "titre": "La sua mente.",
+        "paragraphes": [
+          "**Invece di:**\n“Sei sveglia, per essere una ragazza.”",
+          "**Dille:**\n“Adoro il tuo modo di pensare.”"
+        ]
+      },
+      "hu": {
+        "titre": "Az esze.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Okos vagy, ahhoz képest, hogy lány vagy.”",
+          "**Hanem ezt:**\n„Imádom, ahogy gondolkodsz.”"
+        ]
+      },
+      "sr": {
+        "titre": "Njen um.",
+        "paragraphes": [
+          "**Umesto:**\n„Pametna si za jednu devojku.”",
+          "**Reci:**\n„Obožavam kako razmišljaš.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A mente dela.",
+        "paragraphes": [
+          "**Em vez de:**\n“Você é inteligente pra uma menina.”",
+          "**Diga:**\n“Adoro o jeito que você pensa.”"
+        ]
+      },
+      "sk": {
+        "titre": "Jej myseľ.",
+        "paragraphes": [
+          "**Namiesto:**\n„Na dievča si šikovná.“",
+          "**Povedz:**\n„Zbožňujem, ako rozmýšľaš.“"
+        ]
+      },
+      "es": {
+        "titre": "Su mente.",
+        "paragraphes": [
+          "**En vez de:**\n“Eres lista para ser chica.”",
+          "**Dile:**\n“Me encanta cómo piensas.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/cezanne-primeveres.jpg",
+      "en": {
+        "titre": "Her taste.",
+        "avant": [
+          "**Instead of:** “Nice poster.”",
+          "**Say:** “You have great taste.\nThat Cézanne once\nbelonged to Monet.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Το γούστο της.",
+        "avant": [
+          "**Αντί για:** «Ωραία αφίσα.»",
+          "**Πες:** «Έχεις υπέροχο γούστο. Αυτός ο Σεζάν ανήκε κάποτε στον Μονέ.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Su gusto.",
+        "avant": [
+          "**En vez de:** “Lindo póster.”",
+          "**Dile:** “Tienes muy buen gusto. Ese Cézanne fue de Monet.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Il suo gusto.",
+        "avant": [
+          "**Invece di:** “Bel poster.”",
+          "**Dille:** “Hai un ottimo gusto. Quel Cézanne era di Monet.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Az ízlése.",
+        "avant": [
+          "**Ne ezt:** „Jó poszter.”",
+          "**Hanem ezt:** „Remek ízlésed van. Ez a Cézanne egykor Monet-é volt.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Njen ukus.",
+        "avant": [
+          "**Umesto:** „Lep poster.”",
+          "**Reci:** „Imaš sjajan ukus. Taj Sezan je nekad bio Moneov.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "O gosto dela.",
+        "avant": [
+          "**Em vez de:** “Pôster legal.”",
+          "**Diga:** “Você tem ótimo gosto. Esse Cézanne já foi do Monet.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Jej vkus.",
+        "avant": [
+          "**Namiesto:** „Pekný plagát.“",
+          "**Povedz:** „Máš skvelý vkus. Ten Cézanne kedysi patril Monetovi.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Su gusto.",
+        "avant": [
+          "**En vez de:** “Bonito póster.”",
+          "**Dile:** “Tienes muy buen gusto. Ese Cézanne fue de Monet.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Her effort.",
+        "paragraphes": [
+          "**Instead of:**\n“Cool.”",
+          "**Say:**\n“You worked so hard for this.\nI'm proud of you.”"
+        ]
+      },
+      "el": {
+        "titre": "Την προσπάθειά της.",
+        "paragraphes": [
+          "**Αντί για:**\n«Ωραίο.»",
+          "**Πες:**\n«Δούλεψες πολύ γι' αυτό. Είμαι περήφανος για σένα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Su esfuerzo.",
+        "paragraphes": [
+          "**En vez de:**\n“Genial.”",
+          "**Dile:**\n“Trabajaste mucho por esto. Estoy orgulloso de ti.”"
+        ]
+      },
+      "it": {
+        "titre": "Il suo impegno.",
+        "paragraphes": [
+          "**Invece di:**\n“Figo.”",
+          "**Dille:**\n“Ci hai lavorato tanto. Sono fiero di te.”"
+        ]
+      },
+      "hu": {
+        "titre": "Az erőfeszítése.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Király.”",
+          "**Hanem ezt:**\n„Nagyon keményen dolgoztál érte. Büszke vagyok rád.”"
+        ]
+      },
+      "sr": {
+        "titre": "Njen trud.",
+        "paragraphes": [
+          "**Umesto:**\n„Kul.”",
+          "**Reci:**\n„Mnogo si se trudila za ovo. Ponosan sam na tebe.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "O esforço dela.",
+        "paragraphes": [
+          "**Em vez de:**\n“Legal.”",
+          "**Diga:**\n“Você batalhou muito por isso. Tenho orgulho de você.”"
+        ]
+      },
+      "sk": {
+        "titre": "Jej snahu.",
+        "paragraphes": [
+          "**Namiesto:**\n„Fajn.“",
+          "**Povedz:**\n„Tvrdo si na tom pracovala. Som na teba hrdý.“"
+        ]
+      },
+      "es": {
+        "titre": "Su esfuerzo.",
+        "paragraphes": [
+          "**En vez de:**\n“Genial.”",
+          "**Dile:**\n“Has trabajado mucho por esto. Estoy orgulloso de ti.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Her laugh.",
+        "paragraphes": [
+          "**Instead of:**\n“lol”",
+          "**Say:**\n“Your laugh is my favorite\nsound today.”"
+        ]
+      },
+      "el": {
+        "titre": "Το γέλιο της.",
+        "paragraphes": [
+          "**Αντί για:**\n«χαχα»",
+          "**Πες:**\n«Το γέλιο σου είναι ο αγαπημένος μου ήχος σήμερα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Su risa.",
+        "paragraphes": [
+          "**En vez de:**\n“jaja”",
+          "**Dile:**\n“Tu risa es mi sonido favorito de hoy.”"
+        ]
+      },
+      "it": {
+        "titre": "La sua risata.",
+        "paragraphes": [
+          "**Invece di:**\n“ahah”",
+          "**Dille:**\n“La tua risata è il mio suono preferito di oggi.”"
+        ]
+      },
+      "hu": {
+        "titre": "A nevetése.",
+        "paragraphes": [
+          "**Ne ezt:**\n„haha”",
+          "**Hanem ezt:**\n„A nevetésed a mai kedvenc hangom.”"
+        ]
+      },
+      "sr": {
+        "titre": "Njen smeh.",
+        "paragraphes": [
+          "**Umesto:**\n„haha”",
+          "**Reci:**\n„Tvoj smeh je moj omiljeni zvuk danas.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A risada dela.",
+        "paragraphes": [
+          "**Em vez de:**\n“kkk”",
+          "**Diga:**\n“Sua risada é meu som favorito de hoje.”"
+        ]
+      },
+      "sk": {
+        "titre": "Jej smiech.",
+        "paragraphes": [
+          "**Namiesto:**\n„haha“",
+          "**Povedz:**\n„Tvoj smiech je dnes môj najobľúbenejší zvuk.“"
+        ]
+      },
+      "es": {
+        "titre": "Su risa.",
+        "paragraphes": [
+          "**En vez de:**\n“jaja”",
+          "**Dile:**\n“Tu risa es mi sonido favorito de hoy.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "The best compliment shows\nyou were paying attention.",
+          "**A boy rates her.**\n**A man notices her.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το καλύτερο κομπλιμέντο δείχνει ότι πρόσεχες.",
+          "**Το αγόρι τη βαθμολογεί.**\n**Ο άντρας την προσέχει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "El mejor cumplido demuestra que prestabas atención.",
+          "**Un niño la califica.**\n**Un hombre la ve de verdad.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Il complimento migliore dimostra che stavi attento.",
+          "**Un ragazzino le dà un voto.**\n**Un uomo la nota davvero.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A legjobb bók azt mutatja, hogy figyeltél.",
+          "**A kisfiú pontozza.**\n**A férfi észreveszi.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Najbolji kompliment pokazuje da si obraćao pažnju.",
+          "**Dečak je ocenjuje.**\n**Muškarac je primećuje.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "O melhor elogio mostra que você estava prestando atenção.",
+          "**O garoto dá nota.**\n**O homem repara nela.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Najlepší kompliment ukáže, že si dával pozor.",
+          "**Chlapec ju hodnotí.**\n**Muž si ju všíma.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "El mejor cumplido demuestra que prestabas atención.",
+          "**Un niño la califica.**\n**Un hombre la ve de verdad.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

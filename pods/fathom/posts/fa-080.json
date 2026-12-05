@@ -1,0 +1,109 @@
+{
+ "id": "fa-080",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Instruments You Can Learn In A Month"
+ },
+ "legendes": {
+  "en": "3 Instruments You Can Learn In A Month #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7541284794651527966"
+ },
+ "notes": "cta B, Sophia en 3e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : the ukulele, the harmonica, the kalimba. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 INSTRUMENTS",
+       "bronze": true
+      }
+     ],
+     "YOU CAN LEARN",
+     [
+      {
+       "t": "IN A MONTH",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE",
+     "UKULELE"
+    ],
+    "video": {
+     "id": "5bTE5fbxDsc",
+     "titre": "Ukulele Lesson 1 -  Absolute Beginner? Start Here! [Free 10 Day Course]",
+     "chaine": "Andy Guitar",
+     "vues": "14M views",
+     "date": "8 years ago",
+     "duree": "18:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nU3JrPpx35JfjrJ7I1Ta4Il7w7eLhwwIqpGFPKxz9jkrhy=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE",
+     "HARMONICA"
+    ],
+    "video": {
+     "id": "Zc-EcRFrxcA",
+     "titre": "Beginner Harmonica Lesson #1 (Your Very First Lesson)",
+     "chaine": "Harmonica com",
+     "vues": "4.4M views",
+     "date": "2 years ago",
+     "duree": "16:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCeD3QKI_YoZpEvdeGmz-zadqgOTy085440RtcrUVfvKA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "A NEW FACT",
+     "EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE",
+     "KALIMBA"
+    ],
+    "video": {
+     "id": "sSgH2pF-xLM",
+     "titre": "How To Play The Kalimba for Beginners | Easy Exercises & Lessons",
+     "chaine": "Sam Salvador",
+     "vues": "531K views",
+     "date": "4 years ago",
+     "duree": "12:57",
+     "avatar": "https://yt3.ggpht.com/kjr8xJyofg1b6jnSWou0c6viVzBSgVsQ3SyJ-PF07YxFEWRYHWwb7g3US-BAzRui0gepqnEJiSY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

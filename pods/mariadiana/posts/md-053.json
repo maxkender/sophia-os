@@ -1,0 +1,346 @@
+{
+ "id": "md-053",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Feel Like A Slow Afternoon",
+  "el": "Πίνακες σαν ένα αργό απόγευμα",
+  "es-419": "Pinturas como una tarde lenta",
+  "it": "Quadri come un pomeriggio lento",
+  "fr": "Des tableaux comme un après-midi qui s'étire",
+  "hu": "Festmények, mint egy lassú délután",
+  "sr": "Slike kao jedno sporo popodne",
+  "hr": "Slike kao jedno sporo poslijepodne",
+  "lv": "Gleznas kā lēna pēcpusdiena",
+  "ro": "Tablouri ca o după-amiază lentă",
+  "pt-BR": "Pinturas como uma tarde preguiçosa",
+  "cs": "Obrazy jako pomalé odpoledne",
+  "de": "Gemälde wie ein langsamer Nachmittag",
+  "tr": "Yavaş bir öğleden sonra gibi tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #boudin #corot #museum",
+  "el": "#arthistory #painting #boudin #corot #museum",
+  "es-419": "#arthistory #painting #boudin #corot #museum",
+  "it": "#arthistory #painting #boudin #corot #museum",
+  "fr": "#arthistory #painting #boudin #corot #museum",
+  "hu": "#arthistory #painting #boudin #corot #museum",
+  "sr": "#arthistory #painting #boudin #corot #museum",
+  "hr": "#arthistory #painting #boudin #corot #museum",
+  "lv": "#arthistory #painting #boudin #corot #museum",
+  "ro": "#arthistory #painting #boudin #corot #museum",
+  "pt-BR": "#arthistory #painting #boudin #corot #museum",
+  "cs": "#arthistory #painting #boudin #corot #museum",
+  "de": "#arthistory #painting #boudin #corot #museum",
+  "tr": "#arthistory #painting #boudin #corot #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/boudin-beaulieu.jpg": {
+   "musee": "The Met",
+   "id": "435750",
+   "titre": "Beaulieu: The Bay of Fourmis",
+   "artiste": "Eugène Boudin",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/435750"
+  },
+  "images/oeuvres/corot-tour.jpg": {
+   "musee": "The Met",
+   "id": "435983",
+   "titre": "River with a Distant Tower",
+   "artiste": "Camille Corot",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435983"
+  },
+  "images/oeuvres/millet-vaches.jpg": {
+   "musee": "The Met",
+   "id": "437095",
+   "titre": "Calling the Cows Home",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1872",
+   "url": "https://www.metmuseum.org/art/collection/search/437095"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin9-03.jpg": "https://www.pinterest.com/pin/315955730130937612/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Boudin (1824-1898), Beaulieu, la baie des Fourmis (1892) : rencontre Monet au Havre vers 1856-58 et l'initie au plein air. Corot, Rivière avec une tour au loin (1865) : la boutade « Corot a peint 3 000 tableaux, dont 10 000 en Amérique » sur les faux. Millet, Le Rappel des vaches (vers 1872) : né à Gruchy (Manche) dans une famille de paysans ; à Barbizon de 1849 à sa mort (1875). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 5/12 ou du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin9-03.jpg",
+   "en": {
+    "titre": "Paintings That Feel Like A Slow Afternoon"
+   },
+   "el": {
+    "titre": "Πίνακες σαν ένα αργό απόγευμα"
+   },
+   "es-419": {
+    "titre": "Pinturas como una tarde lenta"
+   },
+   "it": {
+    "titre": "Quadri come un pomeriggio lento"
+   },
+   "fr": {
+    "titre": "Des tableaux comme un après-midi qui s'étire"
+   },
+   "hu": {
+    "titre": "Festmények, mint egy lassú délután"
+   },
+   "sr": {
+    "titre": "Slike kao jedno sporo popodne"
+   },
+   "hr": {
+    "titre": "Slike kao jedno sporo poslijepodne"
+   },
+   "lv": {
+    "titre": "Gleznas kā lēna pēcpusdiena"
+   },
+   "ro": {
+    "titre": "Tablouri ca o după-amiază lentă"
+   },
+   "pt-BR": {
+    "titre": "Pinturas como uma tarde preguiçosa"
+   },
+   "cs": {
+    "titre": "Obrazy jako pomalé odpoledne"
+   },
+   "de": {
+    "titre": "Gemälde wie ein langsamer Nachmittag"
+   },
+   "tr": {
+    "titre": "Yavaş bir öğleden sonra gibi tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/boudin-beaulieu.jpg",
+   "en": {
+    "titre": "Beaulieu: The Bay of Fourmis",
+    "texte": "was painted on the Riviera in 1892, when Boudin was 68. More than thirty years earlier, he had taught a teenage Claude Monet to paint outdoors.",
+    "artiste": "Eugène Boudin"
+   },
+   "el": {
+    "titre": "Μπολιέ: ο κόλπος Φουρμί",
+    "texte": "ζωγραφίστηκε στη Ριβιέρα το 1892, όταν ο Μπουντέν ήταν 68 ετών. Πάνω από τριάντα χρόνια νωρίτερα, είχε μάθει σε έναν έφηβο Κλοντ Μονέ να ζωγραφίζει στο ύπαιθρο.",
+    "artiste": "Ευζέν Μπουντέν"
+   },
+   "es-419": {
+    "titre": "Beaulieu: la bahía de Fourmis",
+    "texte": "fue pintada en la Riviera en 1892, cuando Boudin tenía 68 años. Más de treinta años antes, le había enseñado a un adolescente Claude Monet a pintar al aire libre.",
+    "artiste": "Eugène Boudin"
+   },
+   "it": {
+    "titre": "Beaulieu: la baia di Fourmis",
+    "texte": "fu dipinto sulla Riviera nel 1892, quando Boudin aveva 68 anni. Più di trent'anni prima aveva insegnato a un Claude Monet adolescente a dipingere all'aperto.",
+    "artiste": "Eugène Boudin"
+   },
+   "fr": {
+    "titre": "Beaulieu, la baie des Fourmis",
+    "texte": "a été peint sur la Riviera en 1892, quand Boudin avait 68 ans. Plus de trente ans plus tôt, il avait appris à un Claude Monet adolescent à peindre en plein air.",
+    "artiste": "Eugène Boudin"
+   },
+   "hu": {
+    "titre": "Beaulieu: a Fourmis-öböl",
+    "texte": "1892-ben készült a Riviérán, amikor Boudin 68 éves volt. Több mint harminc évvel korábban ő tanította meg a kamasz Claude Monet-t a szabadban festeni.",
+    "artiste": "Eugène Boudin"
+   },
+   "sr": {
+    "titre": "Bolje: zaliv Furmi",
+    "texte": "naslikana je na Rivijeri 1892, kada je Buden imao 68 godina. Više od trideset godina ranije naučio je tinejdžera Kloda Monea da slika na otvorenom.",
+    "artiste": "Ežen Buden"
+   },
+   "hr": {
+    "titre": "Beaulieu: zaljev Fourmis",
+    "texte": "naslikan je na Rivijeri 1892., kada je Boudin imao 68 godina. Više od trideset godina ranije naučio je tinejdžera Claudea Moneta slikati na otvorenom.",
+    "artiste": "Eugène Boudin"
+   },
+   "lv": {
+    "titre": "Bolē: Furmī līcis",
+    "texte": "gleznota Rivjērā 1892. gadā, kad Budēnam bija 68 gadi. Vairāk nekā trīsdesmit gadus agrāk viņš bija iemācījis pusaudzim Klodam Monē gleznot brīvā dabā.",
+    "artiste": "Ežens Budēns"
+   },
+   "ro": {
+    "titre": "Beaulieu: golful Fourmis",
+    "texte": "a fost pictat pe Riviera în 1892, când Boudin avea 68 de ani. Cu peste treizeci de ani înainte, îl învățase pe un Claude Monet adolescent să picteze în aer liber.",
+    "artiste": "Eugène Boudin"
+   },
+   "pt-BR": {
+    "titre": "Beaulieu: a baía de Fourmis",
+    "texte": "foi pintada na Riviera em 1892, quando Boudin tinha 68 anos. Mais de trinta anos antes, ele tinha ensinado um Claude Monet adolescente a pintar ao ar livre.",
+    "artiste": "Eugène Boudin"
+   },
+   "cs": {
+    "titre": "Beaulieu: zátoka Fourmis",
+    "texte": "vznikl na Riviéře roku 1892, když bylo Boudinovi 68 let. O víc než třicet let dřív naučil dospívajícího Clauda Moneta malovat v plenéru.",
+    "artiste": "Eugène Boudin"
+   },
+   "de": {
+    "titre": "Beaulieu: Die Bucht von Fourmis",
+    "texte": "entstand 1892 an der Riviera, als Boudin 68 war. Über dreißig Jahre zuvor hatte er einem jugendlichen Claude Monet beigebracht, im Freien zu malen.",
+    "artiste": "Eugène Boudin"
+   },
+   "tr": {
+    "titre": "Beaulieu: Fourmis Koyu",
+    "texte": "1892'de Riviera'da, Boudin 68 yaşındayken yapıldı. Otuz yıldan uzun süre önce, genç bir Claude Monet'ye açık havada resim yapmayı öğretmişti.",
+    "artiste": "Eugène Boudin"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/corot-tour.jpg",
+   "en": {
+    "titre": "River with a Distant Tower",
+    "texte": "was painted by Corot in 1865. His misty landscapes were copied so often that people joked he painted 3,000 pictures, 10,000 of them in America. I only noticed the little boat on the river because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Camille Corot"
+   },
+   "el": {
+    "titre": "Ποτάμι με έναν μακρινό πύργο",
+    "texte": "ζωγραφίστηκε από τον Κορό το 1865. Τα ομιχλώδη τοπία του αντιγράφηκαν τόσο πολύ που έλεγαν αστειευόμενοι ότι ζωγράφισε 3.000 πίνακες, από τους οποίους 10.000 βρίσκονται στην Αμερική. Πρόσεξα τη βαρκούλα στο ποτάμι μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Καμίλ Κορό"
+   },
+   "es-419": {
+    "titre": "Río con una torre a lo lejos",
+    "texte": "fue pintado por Corot en 1865. Sus paisajes brumosos se copiaron tanto que se bromeaba con que pintó 3.000 cuadros, 10.000 de ellos en Estados Unidos. Solo noté el botecito en el río gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Camille Corot"
+   },
+   "it": {
+    "titre": "Fiume con una torre lontana",
+    "texte": "fu dipinto da Corot nel 1865. I suoi paesaggi nebbiosi furono copiati così tanto che si scherzava: aveva dipinto 3.000 quadri, di cui 10.000 in America. Ho notato la barchetta sul fiume solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Camille Corot"
+   },
+   "fr": {
+    "titre": "Rivière avec une tour au loin",
+    "texte": "a été peint par Corot en 1865. Ses paysages brumeux ont été tant copiés qu'on disait en riant qu'il avait peint 3 000 tableaux, dont 10 000 en Amérique. Je n'ai remarqué la petite barque sur la rivière que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Camille Corot"
+   },
+   "hu": {
+    "titre": "Folyó egy távoli toronnyal",
+    "texte": "Corot festette 1865-ben. Ködös tájképeit annyiszor lemásolták, hogy azt mondták rá tréfásan: 3000 képet festett, ebből 10 000 Amerikában van. A folyón ringó csónakot csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Camille Corot"
+   },
+   "sr": {
+    "titre": "Reka s dalekom kulom",
+    "texte": "naslikao je Koro 1865. Njegove maglovite pejzaže toliko su kopirali da se šalilo kako je naslikao 3.000 slika, od kojih je 10.000 u Americi. Čamčić na reci primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Kamij Koro"
+   },
+   "hr": {
+    "titre": "Rijeka s dalekom kulom",
+    "texte": "naslikao je Corot 1865. Njegove maglovite krajolike toliko su kopirali da se šalilo kako je naslikao 3000 slika, od kojih je 10 000 u Americi. Čamčić na rijeci primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Camille Corot"
+   },
+   "lv": {
+    "titre": "Upe ar tālu torni",
+    "texte": "Koro gleznoja 1865. gadā. Viņa miglainās ainavas tika kopētas tik bieži, ka jokoja: viņš uzgleznojis 3000 gleznu, no kurām 10 000 ir Amerikā. Laiviņu upē pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Kamils Koro"
+   },
+   "ro": {
+    "titre": "Râu cu un turn în depărtare",
+    "texte": "a fost pictat de Corot în 1865. Peisajele lui cețoase au fost copiate atât de mult încât se glumea că a pictat 3.000 de tablouri, dintre care 10.000 în America. Am observat bărcuța de pe râu doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Camille Corot"
+   },
+   "pt-BR": {
+    "titre": "Rio com uma torre ao longe",
+    "texte": "foi pintado por Corot em 1865. Suas paisagens enevoadas foram tão copiadas que se brincava que ele pintou 3.000 quadros, 10.000 deles nos Estados Unidos. Só notei o barquinho no rio graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Camille Corot"
+   },
+   "cs": {
+    "titre": "Řeka se vzdálenou věží",
+    "texte": "namaloval Corot roku 1865. Jeho mlhavé krajiny se kopírovaly tak často, že se vtipkovalo: namaloval 3 000 obrazů, z toho 10 000 v Americe. Loďky na řece jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Camille Corot"
+   },
+   "de": {
+    "titre": "Fluss mit fernem Turm",
+    "texte": "malte Corot 1865. Seine dunstigen Landschaften wurden so oft kopiert, dass man scherzte, er habe 3.000 Bilder gemalt, davon 10.000 in Amerika. Das kleine Boot auf dem Fluss habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Camille Corot"
+   },
+   "tr": {
+    "titre": "Uzakta Bir Kuleyle Nehir",
+    "texte": "Corot tarafından 1865'te yapıldı. Sisli manzaraları o kadar çok kopyalandı ki onun 3.000 tablo yaptığı, bunların 10.000'inin Amerika'da olduğu söylenip gülünürdü. Nehirdeki küçük kayığı ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Camille Corot"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/millet-vaches.jpg",
+   "en": {
+    "titre": "Calling the Cows Home",
+    "texte": "was painted around 1872 by Millet, who grew up on a farm in Normandy and spent his last 26 years in the village of Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "el": {
+    "titre": "Το κάλεσμα των αγελάδων",
+    "texte": "ζωγραφίστηκε γύρω στο 1872 από τον Μιγιέ, που μεγάλωσε σε ένα αγρόκτημα στη Νορμανδία και πέρασε τα τελευταία 26 χρόνια της ζωής του στο χωριό Μπαρμπιζόν.",
+    "artiste": "Ζαν-Φρανσουά Μιγιέ"
+   },
+   "es-419": {
+    "titre": "Llamando a las vacas",
+    "texte": "fue pintado hacia 1872 por Millet, que creció en una granja de Normandía y pasó sus últimos 26 años en el pueblo de Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "it": {
+    "titre": "Il richiamo delle mucche",
+    "texte": "fu dipinto verso il 1872 da Millet, cresciuto in una fattoria in Normandia, che passò i suoi ultimi 26 anni nel villaggio di Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "fr": {
+    "titre": "Le Rappel des vaches",
+    "texte": "a été peint vers 1872 par Millet, qui avait grandi dans une ferme normande et passa ses 26 dernières années au village de Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "hu": {
+    "titre": "A tehenek hazahívása",
+    "texte": "1872 körül festette Millet, aki egy normandiai tanyán nőtt fel, és élete utolsó 26 évét Barbizon faluban töltötte.",
+    "artiste": "Jean-François Millet"
+   },
+   "sr": {
+    "titre": "Dozivanje krava",
+    "texte": "naslikao je oko 1872. Mile, koji je odrastao na farmi u Normandiji i poslednjih 26 godina proveo u selu Barbizon.",
+    "artiste": "Žan-Fransoa Mile"
+   },
+   "hr": {
+    "titre": "Dozivanje krava",
+    "texte": "naslikao je oko 1872. Millet, koji je odrastao na farmi u Normandiji i posljednjih 26 godina proveo u selu Barbizonu.",
+    "artiste": "Jean-François Millet"
+   },
+   "lv": {
+    "titre": "Govju saukšana mājās",
+    "texte": "ap 1872. gadu gleznoja Millē, kurš uzauga fermā Normandijā un savus pēdējos 26 gadus pavadīja Barbizonas ciemā.",
+    "artiste": "Žans Fransuā Millē"
+   },
+   "ro": {
+    "titre": "Chemarea vacilor acasă",
+    "texte": "a fost pictat pe la 1872 de Millet, care a crescut la o fermă din Normandia și și-a petrecut ultimii 26 de ani în satul Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "pt-BR": {
+    "titre": "Chamando as vacas",
+    "texte": "foi pintado por volta de 1872 por Millet, que cresceu numa fazenda na Normandia e passou seus últimos 26 anos no vilarejo de Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "cs": {
+    "titre": "Volání krav domů",
+    "texte": "namaloval kolem roku 1872 Millet, který vyrůstal na statku v Normandii a posledních 26 let strávil ve vesnici Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "de": {
+    "titre": "Die Kühe heimrufen",
+    "texte": "malte Millet um 1872. Er wuchs auf einem Hof in der Normandie auf und verbrachte seine letzten 26 Jahre im Dorf Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "tr": {
+    "titre": "İnekleri Eve Çağırmak",
+    "texte": "1872 civarında Millet tarafından yapıldı; Normandiya'da bir çiftlikte büyüyen ressam, son 26 yılını Barbizon köyünde geçirdi.",
+    "artiste": "Jean-François Millet"
+   }
+  }
+ ]
+}

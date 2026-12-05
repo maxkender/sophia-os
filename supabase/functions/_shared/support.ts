@@ -289,7 +289,7 @@ export function texteEmailReponse(prenom: string | null, reponse: string, osUrl:
 export function contexteTexte(c: Record<string, unknown> | null, plafond = 20_000): string {
   if (!c) return "";
   // Les faits d'abord (paie, milestones, posts), puis les messages : une coupe ne perd que les plus vieux messages.
-  const ordre = ["paie_semaines", "paie_ruul", "paie_upwork", "milestones", "posts", "demandes_help", "decisions", "posts_recents", "ruul_dernier_import",
+  const ordre = ["paie_semaines", "paie_ruul", "paie_mellow", "mellow_taches", "ruul_lignes", "ruul_lot_envois", "paie_upwork", "milestones", "posts", "demandes_help", "decisions", "posts_recents", "ruul_dernier_import",
     "envoye_par_os", "messages_au_bot", "messages_slack", "messages_upwork"];
   const range = Object.fromEntries([...ordre.filter((k) => k in c).map((k) => [k, c[k]]), ...Object.entries(c).filter(([k]) => !ordre.includes(k))]);
   const t = `DONNÉES DE L'OS SUR CE POSTEUR (montants en dollars ; « de » : posteur, hm, max, os, nous) :\n${JSON.stringify(range)}`;

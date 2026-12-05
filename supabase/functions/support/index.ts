@@ -353,14 +353,22 @@ async function fiche(db: Db, poster: string): Promise<Fiche | null> {
 /** 0673 : tout ce que l'OS sait du posteur (messages Upwork et Slack, envois de l'OS, paie, milestones, posts). Ne lève pas. */
 async function contexte(db: Db, poster: string): Promise<string> {
   // 0682 : + ses demandes Help et nos réponses, les décisions, ses posts récents, le dernier import Ruul.
-  const [base, plus] = await Promise.all([
+  // 05/12 (Max, 0966) : + ses tâches Mellow et ses lignes / paquets Ruul, quel que soit son canal : à toute plainte de
+  // paiement, le bot vérifie tout (paie, Mellow, Ruul, Upwork).
+  const [base, plus, paie] = await Promise.all([
     db.rpc("support_contexte", { p_poster: poster }),
     db.rpc("support_contexte_plus", { p_poster: poster }),
+    db.rpc("support_contexte_paie", { p_poster: poster }),
   ]);
   if (base.error) console.warn(`[support] contexte : ${base.error.message}`);
   if (plus.error) console.warn(`[support] contexte_plus : ${plus.error.message}`);
-  if (base.error && plus.error) return "";
-  return contexteTexte({ ...((plus.data ?? {}) as Record<string, unknown>), ...((base.data ?? {}) as Record<string, unknown>) });
+  if (paie.error) console.warn(`[support] contexte_paie : ${paie.error.message}`);
+  if (base.error && plus.error && paie.error) return "";
+  return contexteTexte({
+    ...((plus.data ?? {}) as Record<string, unknown>),
+    ...((paie.data ?? {}) as Record<string, unknown>),
+    ...((base.data ?? {}) as Record<string, unknown>),
+  });
 }
 
 /** Le bot sur une question (ou un problème, pour le brouillon de l'équipe). Ne lève pas. */

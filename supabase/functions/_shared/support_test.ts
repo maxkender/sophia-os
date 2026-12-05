@@ -124,3 +124,18 @@ Deno.test("0673 : contexte coupé, verdict lu (et refusé s'il est invalide)", a
   assertEquals(lireVerdict('{"verdict":"incertain","phrase":""}'), null);
   assertStringIncludes(promptVerdict({ categorie: "paiement", texte: "not paid", fiche: "F", contexte: "C" }), "Jamais d'invention");
 });
+
+Deno.test("0966 : les tâches Mellow et les paquets Ruul passent avant les messages (une coupe ne les perd pas)", async () => {
+  const { contexteTexte } = await import("./support.ts");
+  const t = contexteTexte({
+    messages_upwork: [{ texte: "x".repeat(400) }],
+    ruul_lot_envois: [{ semaine: "2026-11-23", statut_ruul: "PARTIALLY_PAID" }],
+    mellow_taches: [{ semaine: "2026-11-30", statut: "payee", montant: 25 }],
+    paie_semaines: [{ semaine: "2026-11-30" }],
+  }, 380);
+  assertStringIncludes(t, "\"mellow_taches\"");
+  assertStringIncludes(t, "PARTIALLY_PAID");
+  assert(t.indexOf("mellow_taches") < t.indexOf("ruul_lot_envois"));
+  assert(t.indexOf("ruul_lot_envois") < t.indexOf("messages_upwork"));
+  assert(t.length <= 381);
+});

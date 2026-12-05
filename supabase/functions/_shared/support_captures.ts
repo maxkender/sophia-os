@@ -12,7 +12,7 @@
  * modèle) et une ligne « [Screenshot: <lecture>] 📎 <lien> » ajoutée au message passé au bot existant (même forme
  * qu'avant : la Boîte, faq.ts et contientCapture la reconnaissent). Une capture illisible garde exactement
  * « [Screenshot: (screenshot not readable)] », et sa raison est loggée et stockée. La table relie seule la capture à sa
- * demande et à son message (déclencheurs de la migration 0972, par la `marque` de la ligne dans le texte).
+ * demande et à son message (déclencheurs de la migration 0973, par la `marque` de la ligne dans le texte).
  *
  * ---------------------------------------------------------------------------------------------------------------
  * CONTRAT pour le cerveau du bot (et toute autre lecture) — ne lève jamais :

@@ -1,4 +1,4 @@
--- 0972 (05/12, Max) : la vision des captures du support. Chaque capture jointe par un posteur (Slack, Help, WhatsApp,
+-- 0973 (05/12, Max) : la vision des captures du support. Chaque capture jointe par un posteur (Slack, Help, WhatsApp,
 -- email) est lue EN IMAGE par le modèle (_shared/support_captures.ts) ; une ligne par capture : où elle est (copie dans
 -- le seau privé « support »), son statut (lu / illisible) avec la raison précise d'un échec, ce que le modèle y a lu
 -- (texte visible, erreur, écran, appli, résumé) et le modèle. La ligne « [Screenshot: …] » ajoutée au message porte

@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings That Feel Like A Warm Kitchen"
+  "en": "Paintings That Feel Like A Warm Kitchen",
+  "el": "Πίνακες σαν ζεστή κουζίνα",
+  "es-419": "Pinturas que se sienten como una cocina cálida",
+  "it": "Quadri che sanno di cucina calda",
+  "fr": "Des tableaux comme une cuisine chaleureuse",
+  "hu": "Festmények, mint egy meleg konyha",
+  "sr": "Slike kao topla kuhinja",
+  "hr": "Slike kao topla kuhinja",
+  "lv": "Gleznas kā silta virtuve",
+  "ro": "Tablouri ca o bucătărie caldă",
+  "pt-BR": "Pinturas com cheiro de cozinha quentinha",
+  "cs": "Obrazy jako teplá kuchyně",
+  "de": "Gemälde wie eine warme Küche",
+  "tr": "Sıcak bir mutfak gibi hissettiren tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #chardin #vangogh #museum"
+  "en": "#arthistory #painting #chardin #vangogh #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #chardin #vangogh #μουσείο",
+  "es-419": "#historiadelarte #pintura #chardin #vangogh #museo",
+  "it": "#storiadellarte #pittura #chardin #vangogh #museo",
+  "fr": "#histoiredelart #peinture #chardin #vangogh #musée",
+  "hu": "#művészettörténet #festészet #chardin #vangogh #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #chardin #vangogh #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #chardin #vangogh #muzej",
+  "lv": "#mākslasvēsture #glezniecība #chardin #vangogh #muzejs",
+  "ro": "#istoriaartei #pictură #chardin #vangogh #muzeu",
+  "pt-BR": "#históriadaarte #pintura #chardin #vangogh #museu",
+  "cs": "#dějinyumění #malířství #chardin #vangogh #muzeum",
+  "de": "#kunstgeschichte #malerei #chardin #vangogh #museum",
+  "tr": "#sanattarihi #resim #chardin #vangogh #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -61,6 +87,45 @@
    "image": "images/pinterest/pin8-02.jpg",
    "en": {
     "titre": "Paintings That Feel Like A Warm Kitchen"
+   },
+   "el": {
+    "titre": "Πίνακες σαν ζεστή κουζίνα"
+   },
+   "es-419": {
+    "titre": "Pinturas que se sienten como una cocina cálida"
+   },
+   "it": {
+    "titre": "Quadri che sanno di cucina calda"
+   },
+   "fr": {
+    "titre": "Des tableaux comme une cuisine chaleureuse"
+   },
+   "hu": {
+    "titre": "Festmények, mint egy meleg konyha"
+   },
+   "sr": {
+    "titre": "Slike kao topla kuhinja"
+   },
+   "hr": {
+    "titre": "Slike kao topla kuhinja"
+   },
+   "lv": {
+    "titre": "Gleznas kā silta virtuve"
+   },
+   "ro": {
+    "titre": "Tablouri ca o bucătărie caldă"
+   },
+   "pt-BR": {
+    "titre": "Pinturas com cheiro de cozinha quentinha"
+   },
+   "cs": {
+    "titre": "Obrazy jako teplá kuchyně"
+   },
+   "de": {
+    "titre": "Gemälde wie eine warme Küche"
+   },
+   "tr": {
+    "titre": "Sıcak bir mutfak gibi hissettiren tablolar"
    }
   },
   {
@@ -70,6 +135,71 @@
     "titre": "The Silver Tureen",
     "texte": "was painted around 1728, the year Chardin entered the Royal Academy as a painter of animals and fruit. Look at the cat eyeing the game.",
     "artiste": "Jean-Siméon Chardin"
+   },
+   "el": {
+    "titre": "Η ασημένια σουπιέρα",
+    "texte": "ζωγραφίστηκε γύρω στο 1728, τη χρονιά που ο Σαρντέν μπήκε στη Βασιλική Ακαδημία ως ζωγράφος ζώων και φρούτων. Κοίτα τη γάτα που κοιτάζει το κυνήγι.",
+    "artiste": "Σαρντέν"
+   },
+   "es-419": {
+    "titre": "La sopera de plata",
+    "texte": "fue pintada hacia 1728, el año en que Chardin entró en la Real Academia como pintor de animales y frutas. Mira al gato que observa la caza.",
+    "artiste": "Chardin"
+   },
+   "it": {
+    "titre": "La zuppiera d'argento",
+    "texte": "fu dipinta intorno al 1728, l'anno in cui Chardin entrò nell'Accademia reale come pittore di animali e frutta. Guarda il gatto che punta la selvaggina.",
+    "artiste": "Chardin"
+   },
+   "fr": {
+    "titre": "La Soupière d'argent",
+    "texte": "a été peinte vers 1728, l'année où Chardin est entré à l'Académie royale comme peintre d'animaux et de fruits. Regarde le chat qui guette le gibier.",
+    "artiste": "Chardin"
+   },
+   "hu": {
+    "titre": "Az ezüst levesestál",
+    "texte": "1728 körül készült, abban az évben, amikor Chardin állat- és gyümölcsfestőként bekerült a királyi akadémiára. Nézd a macskát, ahogy a vadat lesi.",
+    "artiste": "Chardin"
+   },
+   "sr": {
+    "titre": "Srebrna supijera",
+    "texte": "naslikana je oko 1728, godine kada je Šarden primljen u Kraljevsku akademiju kao slikar životinja i voća. Pogledaj mačku koja vreba divljač.",
+    "artiste": "Šarden"
+   },
+   "hr": {
+    "titre": "Srebrna zdjela za juhu",
+    "texte": "naslikana je oko 1728., godine kada je Chardin primljen u Kraljevsku akademiju kao slikar životinja i voća. Pogledaj mačku koja vreba divljač.",
+    "artiste": "Chardin"
+   },
+   "lv": {
+    "titre": "Sudraba zupas trauks",
+    "texte": "gleznots ap 1728. gadu, kad Šardēns tika uzņemts Karaliskajā akadēmijā kā dzīvnieku un augļu gleznotājs. Paskaties uz kaķi, kas lūko uz medījumu.",
+    "artiste": "Šardēns"
+   },
+   "ro": {
+    "titre": "Supiera de argint",
+    "texte": "a fost pictată în jurul anului 1728, anul în care Chardin a intrat în Academia Regală ca pictor de animale și fructe. Uită-te la pisica ce pândește vânatul.",
+    "artiste": "Chardin"
+   },
+   "pt-BR": {
+    "titre": "A terrina de prata",
+    "texte": "foi pintada por volta de 1728, o ano em que Chardin entrou na Academia Real como pintor de animais e frutas. Olhe o gato de olho na caça.",
+    "artiste": "Chardin"
+   },
+   "cs": {
+    "titre": "Stříbrná mísa na polévku",
+    "texte": "vznikla kolem roku 1728, kdy Chardin vstoupil do Královské akademie jako malíř zvířat a ovoce. Podívej se na kočku, která pokukuje po zvěřině.",
+    "artiste": "Chardin"
+   },
+   "de": {
+    "titre": "Die silberne Terrine",
+    "texte": "wurde um 1728 gemalt, im Jahr, in dem Chardin als Maler von Tieren und Früchten in die Königliche Akademie aufgenommen wurde. Sieh dir die Katze an, die auf das Wild schielt.",
+    "artiste": "Chardin"
+   },
+   "tr": {
+    "titre": "Gümüş Çorba Kâsesi",
+    "texte": "1728 civarında, Chardin'in hayvan ve meyve ressamı olarak Kraliyet Akademisi'ne girdiği yıl yapıldı. Av hayvanlarına göz diken kediye bak.",
+    "artiste": "Chardin"
    }
   },
   {
@@ -79,6 +209,71 @@
     "titre": "Still Life with Pansies",
     "texte": "was painted in 1874. Fantin-Latour sold most of his flower paintings in England, after Whistler introduced him to English collectors.",
     "artiste": "Henri Fantin-Latour"
+   },
+   "el": {
+    "titre": "Νεκρή φύση με πανσέδες",
+    "texte": "ζωγραφίστηκε το 1874. Ο Φαντέν-Λατούρ πούλησε τους περισσότερους πίνακες με λουλούδια στην Αγγλία, αφού ο Γουίσλερ τον γνώρισε σε Άγγλους συλλέκτες.",
+    "artiste": "Φαντέν-Λατούρ"
+   },
+   "es-419": {
+    "titre": "Naturaleza muerta con pensamientos",
+    "texte": "fue pintada en 1874. Fantin-Latour vendió la mayoría de sus cuadros de flores en Inglaterra, después de que Whistler lo presentara a coleccionistas ingleses.",
+    "artiste": "Fantin-Latour"
+   },
+   "it": {
+    "titre": "Natura morta con viole del pensiero",
+    "texte": "fu dipinta nel 1874. Fantin-Latour vendette la maggior parte dei suoi quadri di fiori in Inghilterra, dopo che Whistler lo presentò ai collezionisti inglesi.",
+    "artiste": "Fantin-Latour"
+   },
+   "fr": {
+    "titre": "Nature morte aux pensées",
+    "texte": "a été peinte en 1874. Fantin-Latour a vendu la plupart de ses tableaux de fleurs en Angleterre, après que Whistler l'a présenté à des collectionneurs anglais.",
+    "artiste": "Fantin-Latour"
+   },
+   "hu": {
+    "titre": "Csendélet árvácskákkal",
+    "texte": "1874-ben készült. Fantin-Latour virágképei nagy részét Angliában adta el, miután Whistler bemutatta angol gyűjtőknek.",
+    "artiste": "Fantin-Latour"
+   },
+   "sr": {
+    "titre": "Mrtva priroda s maćuhicama",
+    "texte": "naslikana je 1874. Fanten-Latur je većinu svojih slika cveća prodao u Engleskoj, pošto ga je Vistler upoznao s engleskim kolekcionarima.",
+    "artiste": "Fanten-Latur"
+   },
+   "hr": {
+    "titre": "Mrtva priroda s maćuhicama",
+    "texte": "naslikana je 1874. Fantin-Latour većinu je svojih slika cvijeća prodao u Engleskoj, nakon što ga je Whistler upoznao s engleskim kolekcionarima.",
+    "artiste": "Fantin-Latour"
+   },
+   "lv": {
+    "titre": "Klusā daba ar atraitnītēm",
+    "texte": "gleznota 1874. gadā. Fantēns-Latūrs lielāko daļu ziedu gleznu pārdeva Anglijā, kad Vistlers viņu iepazīstināja ar angļu kolekcionāriem.",
+    "artiste": "Fantēns-Latūrs"
+   },
+   "ro": {
+    "titre": "Natură statică cu panseluțe",
+    "texte": "a fost pictată în 1874. Fantin-Latour și-a vândut cele mai multe tablouri cu flori în Anglia, după ce Whistler l-a prezentat colecționarilor englezi.",
+    "artiste": "Fantin-Latour"
+   },
+   "pt-BR": {
+    "titre": "Natureza-morta com amores-perfeitos",
+    "texte": "foi pintada em 1874. Fantin-Latour vendeu a maioria de seus quadros de flores na Inglaterra, depois que Whistler o apresentou a colecionadores ingleses.",
+    "artiste": "Fantin-Latour"
+   },
+   "cs": {
+    "titre": "Zátiší s maceškami",
+    "texte": "vzniklo roku 1874. Fantin-Latour prodal většinu svých obrazů květin v Anglii, když ho Whistler seznámil s anglickými sběrateli.",
+    "artiste": "Fantin-Latour"
+   },
+   "de": {
+    "titre": "Stillleben mit Stiefmütterchen",
+    "texte": "wurde 1874 gemalt. Fantin-Latour verkaufte die meisten seiner Blumenbilder in England, nachdem Whistler ihn englischen Sammlern vorgestellt hatte.",
+    "artiste": "Fantin-Latour"
+   },
+   "tr": {
+    "titre": "Hercai Menekşeli Natürmort",
+    "texte": "1874'te yapıldı. Fantin-Latour çiçek tablolarının çoğunu, Whistler onu İngiliz koleksiyonculara tanıştırdıktan sonra İngiltere'de sattı.",
+    "artiste": "Fantin-Latour"
    }
   },
   {
@@ -88,6 +283,71 @@
     "titre": "Still Life with Peaches and Grapes",
     "texte": "was painted in 1881, the year Renoir travelled to Algeria and then to Italy. I only noticed the grapes spilling onto the tablecloth because of Artura, which zooms into the details you'd miss.",
     "artiste": "Auguste Renoir"
+   },
+   "el": {
+    "titre": "Νεκρή φύση με ροδάκινα και σταφύλια",
+    "texte": "ζωγραφίστηκε το 1881, τη χρονιά που ο Ρενουάρ ταξίδεψε στην Αλγερία και μετά στην Ιταλία. Πρόσεξα τα σταφύλια που γλιστρούν πάνω στο τραπεζομάντιλο μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Ωγκύστ Ρενουάρ"
+   },
+   "es-419": {
+    "titre": "Naturaleza muerta con duraznos y uvas",
+    "texte": "fue pintada en 1881, el año en que Renoir viajó a Argelia y luego a Italia. Solo noté las uvas que caen sobre el mantel gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Auguste Renoir"
+   },
+   "it": {
+    "titre": "Natura morta con pesche e uva",
+    "texte": "fu dipinta nel 1881, l'anno in cui Renoir viaggiò in Algeria e poi in Italia. Ho notato l'uva che scivola sulla tovaglia solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Auguste Renoir"
+   },
+   "fr": {
+    "titre": "Nature morte aux pêches et aux raisins",
+    "texte": "a été peinte en 1881, l'année où Renoir est parti en Algérie puis en Italie. Je n'ai remarqué les raisins qui débordent sur la nappe que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Auguste Renoir"
+   },
+   "hu": {
+    "titre": "Csendélet őszibarackkal és szőlővel",
+    "texte": "1881-ben készült, abban az évben, amikor Renoir Algériába, majd Itáliába utazott. A terítőre lecsúszó szőlőt csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Auguste Renoir"
+   },
+   "sr": {
+    "titre": "Mrtva priroda s breskvama i grožđem",
+    "texte": "naslikana je 1881, godine kada je Renoar putovao u Alžir, a zatim u Italiju. Grožđe koje klizi na stolnjak primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Ogist Renoar"
+   },
+   "hr": {
+    "titre": "Mrtva priroda s breskvama i grožđem",
+    "texte": "naslikana je 1881., godine kada je Renoir putovao u Alžir, a zatim u Italiju. Grožđe koje klizi na stolnjak primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Auguste Renoir"
+   },
+   "lv": {
+    "titre": "Klusā daba ar persikiem un vīnogām",
+    "texte": "gleznota 1881. gadā, kad Renuārs devās uz Alžīriju un tad uz Itāliju. Vīnogas, kas slīd uz galdauta, pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Ogists Renuārs"
+   },
+   "ro": {
+    "titre": "Natură statică cu piersici și struguri",
+    "texte": "a fost pictată în 1881, anul în care Renoir a călătorit în Algeria, apoi în Italia. Am observat strugurii care alunecă pe fața de masă doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Auguste Renoir"
+   },
+   "pt-BR": {
+    "titre": "Natureza-morta com pêssegos e uvas",
+    "texte": "foi pintada em 1881, o ano em que Renoir viajou para a Argélia e depois para a Itália. Só notei as uvas escorregando pela toalha graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Auguste Renoir"
+   },
+   "cs": {
+    "titre": "Zátiší s broskvemi a hrozny",
+    "texte": "vzniklo roku 1881, kdy Renoir cestoval do Alžírska a pak do Itálie. Hroznů, které sklouzávají na ubrus, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Auguste Renoir"
+   },
+   "de": {
+    "titre": "Stillleben mit Pfirsichen und Trauben",
+    "texte": "wurde 1881 gemalt, im Jahr, in dem Renoir nach Algerien und dann nach Italien reiste. Die Trauben, die auf die Tischdecke rutschen, habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Auguste Renoir"
+   },
+   "tr": {
+    "titre": "Şeftali ve Üzümlü Natürmort",
+    "texte": "1881'de, Renoir'ın önce Cezayir'e sonra İtalya'ya gittiği yıl yapıldı. Masa örtüsüne dökülen üzümleri ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Auguste Renoir"
    }
   },
   {
@@ -96,6 +356,71 @@
    "en": {
     "titre": "Peasant Woman Cooking by a Fireplace",
     "texte": "was painted in Nuenen in 1885, the year of The Potato Eaters, when Van Gogh painted dozens of peasant studies.",
+    "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Χωρική που μαγειρεύει στο τζάκι",
+    "texte": "ζωγραφίστηκε στο Νούενεν το 1885, τη χρονιά των «Πατατοφάγων», όταν ο Βαν Γκογκ ζωγράφισε δεκάδες σπουδές χωρικών.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "es-419": {
+    "titre": "Campesina cocinando junto a la chimenea",
+    "texte": "fue pintada en Nuenen en 1885, el año de Los comedores de papas, cuando Van Gogh pintó decenas de estudios de campesinos.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "Contadina che cucina davanti al camino",
+    "texte": "fu dipinta a Nuenen nel 1885, l'anno dei Mangiatori di patate, quando Van Gogh dipinse decine di studi di contadini.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "Paysanne cuisinant près de l'âtre",
+    "texte": "a été peinte à Nuenen en 1885, l'année des Mangeurs de pommes de terre, quand Van Gogh a peint des dizaines d'études de paysans.",
+    "artiste": "Vincent van Gogh"
+   },
+   "hu": {
+    "titre": "Tűzhely mellett főző parasztasszony",
+    "texte": "Nuenenben készült 1885-ben, a Krumplievők évében, amikor Van Gogh parasztok tucatjait tanulmányozta.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "Seljanka kuva kraj ognjišta",
+    "texte": "naslikana je u Nuenenu 1885, godine Izjelica krompira, kada je Van Gog naslikao desetine studija seljaka.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "Seljanka kuha kraj ognjišta",
+    "texte": "naslikana je u Nuenenu 1885., godine Jedača krumpira, kada je Van Gogh naslikao desetke studija seljaka.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "Zemniece gatavo ēst pie pavarda",
+    "texte": "gleznota Nīnenē 1885. gadā, „Kartupeļu ēdāju” gadā, kad Van Gogs uzgleznoja desmitiem zemnieku studiju.",
+    "artiste": "Vinsents van Gogs"
+   },
+   "ro": {
+    "titre": "Țărancă gătind lângă vatră",
+    "texte": "a fost pictată la Nuenen în 1885, anul „Mâncătorilor de cartofi”, când Van Gogh a pictat zeci de studii de țărani.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "Camponesa cozinhando junto à lareira",
+    "texte": "foi pintada em Nuenen em 1885, o ano de Os comedores de batata, quando Van Gogh pintou dezenas de estudos de camponeses.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Selka vařící u krbu",
+    "texte": "vznikla v Nuenenu roku 1885, v roce Jedlíků brambor, kdy Van Gogh namaloval desítky studií venkovanů.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "Bäuerin beim Kochen am Herd",
+    "texte": "wurde 1885 in Nuenen gemalt, im Jahr der Kartoffelesser, als Van Gogh Dutzende Studien von Bauern malte.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "Ocak Başında Yemek Pişiren Köylü Kadın",
+    "texte": "1885'te Nuenen'de, Patates Yiyenler'in yılında, Van Gogh'un düzinelerce köylü etüdü yaptığı dönemde yapıldı.",
     "artiste": "Vincent van Gogh"
    }
   }

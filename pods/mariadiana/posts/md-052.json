@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Landscapes I Could Walk Into"
+  "en": "Landscapes I Could Walk Into",
+  "fr": "Des paysages où j'aimerais entrer",
+  "es-419": "Paisajes en los que quisiera entrar",
+  "it": "Paesaggi in cui vorrei entrare",
+  "el": "Τοπία που θα ήθελα να μπω μέσα",
+  "hu": "Tájképek, amelyekbe belesétálnék",
+  "sr": "Pejzaži u koje bih ušetala",
+  "hr": "Krajolici u koje bih ušetala",
+  "lv": "Ainavas, kurās es gribētu ieiet",
+  "ro": "Peisaje în care aș vrea să intru",
+  "pt-BR": "Paisagens onde eu queria entrar",
+  "cs": "Krajiny, do kterých bych vešla",
+  "de": "Landschaften, in die ich hineingehen möchte",
+  "tr": "İçine yürümek istediğim manzaralar"
  },
  "legendes": {
-  "en": "#arthistory #painting #ruisdael #sisley #museum"
+  "en": "#arthistory #painting #ruisdael #sisley #museum",
+  "fr": "#histoiredelart #peinture #ruisdael #sisley #musee",
+  "es-419": "#historiadelarte #pintura #ruisdael #sisley #museo",
+  "it": "#storiadellarte #pittura #ruisdael #sisley #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #ρόισνταλ #σισλέ #μουσείο",
+  "hu": "#művészettörténet #festészet #ruisdael #sisley #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #ruisdael #sisley #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #ruisdael #sisley #muzej",
+  "lv": "#mākslasvēsture #glezniecība #ruisdael #sisley #muzejs",
+  "ro": "#istoriaartei #pictura #ruisdael #sisley #muzeu",
+  "pt-BR": "#historiadaarte #pintura #ruisdael #sisley #museu",
+  "cs": "#dějinyumění #malířství #ruisdael #sisley #muzeum",
+  "de": "#kunstgeschichte #malerei #ruisdael #sisley #museum",
+  "tr": "#sanattarihi #resim #ruisdael #sisley #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -61,6 +87,45 @@
    "image": "images/pinterest/pin9-02.jpg",
    "en": {
     "titre": "Landscapes I Could Walk Into"
+   },
+   "fr": {
+    "titre": "Des paysages où j'aimerais entrer"
+   },
+   "es-419": {
+    "titre": "Paisajes en los que quisiera entrar"
+   },
+   "it": {
+    "titre": "Paesaggi in cui vorrei entrare"
+   },
+   "el": {
+    "titre": "Τοπία που θα ήθελα να μπω μέσα"
+   },
+   "hu": {
+    "titre": "Tájképek, amelyekbe belesétálnék"
+   },
+   "sr": {
+    "titre": "Pejzaži u koje bih ušetala"
+   },
+   "hr": {
+    "titre": "Krajolici u koje bih ušetala"
+   },
+   "lv": {
+    "titre": "Ainavas, kurās es gribētu ieiet"
+   },
+   "ro": {
+    "titre": "Peisaje în care aș vrea să intru"
+   },
+   "pt-BR": {
+    "titre": "Paisagens onde eu queria entrar"
+   },
+   "cs": {
+    "titre": "Krajiny, do kterých bych vešla"
+   },
+   "de": {
+    "titre": "Landschaften, in die ich hineingehen möchte"
+   },
+   "tr": {
+    "titre": "İçine yürümek istediğim manzaralar"
    }
   },
   {
@@ -69,6 +134,71 @@
    "en": {
     "titre": "The Forest Stream",
     "texte": "was painted by Ruisdael around 1660. Two centuries later, John Constable copied Ruisdael's paintings to learn how to paint trees.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "fr": {
+    "titre": "Le Ruisseau dans la forêt",
+    "texte": "a été peint par Ruisdael vers 1660. Deux siècles plus tard, John Constable copiait ses tableaux pour apprendre à peindre les arbres.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "es-419": {
+    "titre": "El arroyo en el bosque",
+    "texte": "fue pintado por Ruisdael hacia 1660. Dos siglos después, John Constable copiaba sus cuadros para aprender a pintar árboles.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "it": {
+    "titre": "Il ruscello nel bosco",
+    "texte": "fu dipinto da Ruisdael intorno al 1660. Due secoli dopo, John Constable copiava i suoi quadri per imparare a dipingere gli alberi.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "el": {
+    "titre": "Το ρυάκι στο δάσος",
+    "texte": "ζωγραφίστηκε από τον Ρόισνταλ γύρω στο 1660. Δύο αιώνες αργότερα, ο Τζον Κόνσταμπλ αντέγραφε τους πίνακές του για να μάθει να ζωγραφίζει δέντρα.",
+    "artiste": "Γιάκομπ βαν Ρόισνταλ"
+   },
+   "hu": {
+    "titre": "Erdei patak",
+    "texte": "Ruisdael festette 1660 körül. Két évszázaddal később John Constable az ő képeit másolta, hogy megtanulja a fák festését.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "sr": {
+    "titre": "Šumski potok",
+    "texte": "naslikao je Rojsdal oko 1660. Dva veka kasnije, Džon Konstabl je kopirao njegove slike da bi naučio da slika drveće.",
+    "artiste": "Jakob van Rojsdal"
+   },
+   "hr": {
+    "titre": "Šumski potok",
+    "texte": "naslikao je Ruisdael oko 1660. Dva stoljeća poslije John Constable kopirao je njegove slike kako bi naučio slikati drveće.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "lv": {
+    "titre": "Meža strauts",
+    "texte": "Reisdāls uzgleznoja ap 1660. gadu. Divus gadsimtus vēlāk Džons Konstebls kopēja viņa gleznas, lai iemācītos gleznot kokus.",
+    "artiste": "Jākobs van Reisdāls"
+   },
+   "ro": {
+    "titre": "Pârâul din pădure",
+    "texte": "a fost pictat de Ruisdael în jurul anului 1660. Două secole mai târziu, John Constable îi copia tablourile ca să învețe să picteze copaci.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "pt-BR": {
+    "titre": "O riacho na floresta",
+    "texte": "foi pintado por Ruisdael por volta de 1660. Dois séculos depois, John Constable copiava os quadros dele para aprender a pintar árvores.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "cs": {
+    "titre": "Lesní potok",
+    "texte": "namaloval Ruisdael kolem roku 1660. O dvě století později John Constable kopíroval jeho obrazy, aby se naučil malovat stromy.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "de": {
+    "titre": "Der Waldbach",
+    "texte": "malte Ruisdael um 1660. Zwei Jahrhunderte später kopierte John Constable seine Bilder, um Bäume malen zu lernen.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "tr": {
+    "titre": "Ormandaki Dere",
+    "texte": "Ruisdael tarafından 1660 civarında yapıldı. İki yüzyıl sonra John Constable, ağaç çizmeyi öğrenmek için onun tablolarını kopyaladı.",
     "artiste": "Jacob van Ruisdael"
    }
   },
@@ -79,6 +209,71 @@
     "titre": "Woodland Road",
     "texte": "was painted by Hobbema, Ruisdael's pupil. In 1668 he married and took a job gauging wine barrels in Amsterdam, and he painted far less after that.",
     "artiste": "Meindert Hobbema"
+   },
+   "fr": {
+    "titre": "Chemin forestier",
+    "texte": "a été peint par Hobbema, l'élève de Ruisdael. En 1668, il s'est marié et a pris un emploi de jaugeur de vins à Amsterdam, puis il a beaucoup moins peint.",
+    "artiste": "Meindert Hobbema"
+   },
+   "es-419": {
+    "titre": "Camino en el bosque",
+    "texte": "fue pintado por Hobbema, alumno de Ruisdael. En 1668 se casó y tomó un empleo midiendo barriles de vino en Ámsterdam, y desde entonces pintó mucho menos.",
+    "artiste": "Meindert Hobbema"
+   },
+   "it": {
+    "titre": "Strada nel bosco",
+    "texte": "fu dipinto da Hobbema, allievo di Ruisdael. Nel 1668 si sposò e prese un impiego come misuratore di botti di vino ad Amsterdam, e da allora dipinse molto meno.",
+    "artiste": "Meindert Hobbema"
+   },
+   "el": {
+    "titre": "Δασικός δρόμος",
+    "texte": "ζωγραφίστηκε από τον Χόμπεμα, μαθητή του Ρόισνταλ. Το 1668 παντρεύτηκε και πήρε δουλειά μετρώντας βαρέλια κρασιού στο Άμστερνταμ, και από τότε ζωγράφιζε πολύ λιγότερο.",
+    "artiste": "Μέιντερτ Χόμπεμα"
+   },
+   "hu": {
+    "titre": "Erdei út",
+    "texte": "Hobbema, Ruisdael tanítványa festette. 1668-ban megnősült, borosmérő hivatalt vállalt Amszterdamban, és onnantól sokkal kevesebbet festett.",
+    "artiste": "Meindert Hobbema"
+   },
+   "sr": {
+    "titre": "Šumski put",
+    "texte": "naslikao je Hobema, Rojsdalov učenik. Godine 1668. oženio se i zaposlio kao merač vinskih buradi u Amsterdamu, i posle toga je mnogo manje slikao.",
+    "artiste": "Mejndert Hobema"
+   },
+   "hr": {
+    "titre": "Šumski put",
+    "texte": "naslikao je Hobbema, Ruisdaelov učenik. Godine 1668. oženio se i zaposlio kao mjeritelj vinskih bačava u Amsterdamu, a nakon toga je mnogo manje slikao.",
+    "artiste": "Meindert Hobbema"
+   },
+   "lv": {
+    "titre": "Meža ceļš",
+    "texte": "uzgleznoja Hobema, Reisdāla skolnieks. 1668. gadā viņš apprecējās un sāka strādāt par vīna mucu mērītāju Amsterdamā, un pēc tam gleznoja daudz mazāk.",
+    "artiste": "Meinderts Hobema"
+   },
+   "ro": {
+    "titre": "Drum prin pădure",
+    "texte": "a fost pictat de Hobbema, elevul lui Ruisdael. În 1668 s-a căsătorit și s-a angajat ca măsurător de butoaie de vin la Amsterdam, iar după aceea a pictat mult mai puțin.",
+    "artiste": "Meindert Hobbema"
+   },
+   "pt-BR": {
+    "titre": "Estrada no bosque",
+    "texte": "foi pintado por Hobbema, aluno de Ruisdael. Em 1668 ele se casou e arrumou um emprego medindo barris de vinho em Amsterdã, e depois disso pintou muito menos.",
+    "artiste": "Meindert Hobbema"
+   },
+   "cs": {
+    "titre": "Lesní cesta",
+    "texte": "namaloval Hobbema, Ruisdaelův žák. Roku 1668 se oženil a přijal místo měřiče vinných sudů v Amsterdamu, a pak maloval mnohem méně.",
+    "artiste": "Meindert Hobbema"
+   },
+   "de": {
+    "titre": "Waldweg",
+    "texte": "malte Hobbema, Ruisdaels Schüler. 1668 heiratete er, nahm eine Stelle als Weineichmeister in Amsterdam an und malte danach viel weniger.",
+    "artiste": "Meindert Hobbema"
+   },
+   "tr": {
+    "titre": "Orman Yolu",
+    "texte": "Ruisdael'in öğrencisi Hobbema tarafından yapıldı. 1668'de evlendi, Amsterdam'da şarap fıçılarını ölçen bir işe girdi ve sonrasında çok daha az resim yaptı.",
+    "artiste": "Meindert Hobbema"
    }
   },
   {
@@ -88,6 +283,71 @@
     "titre": "The Banks of the Oise",
     "texte": "was painted in 1863 from Daubigny's floating studio, a little boat he called Le Botin. I learned to see how the trees break apart in the water on Artura, one artwork a day with its story.",
     "artiste": "Charles-François Daubigny"
+   },
+   "fr": {
+    "titre": "Les Bords de l'Oise",
+    "texte": "ont été peints en 1863 depuis l'atelier flottant de Daubigny, un petit bateau qu'il appelait le Botin. J'ai appris à voir comment les arbres se brisent dans l'eau dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "es-419": {
+    "titre": "Las orillas del Oise",
+    "texte": "fueron pintadas en 1863 desde el estudio flotante de Daubigny, un barquito al que llamaba Le Botin. Aprendí a ver cómo los árboles se rompen en el agua en la app Artura, una obra al día con su historia.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "it": {
+    "titre": "Le rive dell'Oise",
+    "texte": "furono dipinte nel 1863 dallo studio galleggiante di Daubigny, una barchetta che chiamava Le Botin. Ho imparato a vedere come gli alberi si spezzano nell'acqua sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "el": {
+    "titre": "Οι όχθες του Ουάζ",
+    "texte": "ζωγραφίστηκαν το 1863 από το πλωτό εργαστήριο του Ντομπινιί, μια μικρή βάρκα που την έλεγε Le Botin. Έμαθα να βλέπω πώς τα δέντρα σπάνε μέσα στο νερό στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Σαρλ-Φρανσουά Ντομπινιί"
+   },
+   "hu": {
+    "titre": "Az Oise partja",
+    "texte": "1863-ban készült Daubigny úszó műterméből, egy kis csónakból, amelyet Le Botinnak hívott. Az Artura appban tanultam meg látni, hogyan törnek meg a fák a vízben, napi egy műalkotás a történetével.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "sr": {
+    "titre": "Obale Oaze",
+    "texte": "naslikane su 1863. iz Dobinjijevog plutajućeg ateljea, malog čamca koji je zvao Le Botin. U aplikaciji Artura naučila sam da vidim kako se drveće lomi u vodi, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Šarl-Fransoa Dobinji"
+   },
+   "hr": {
+    "titre": "Obale Oise",
+    "texte": "naslikane su 1863. iz Daubignyjeva plutajućeg ateljea, malog čamca koji je zvao Le Botin. U aplikaciji Artura naučila sam vidjeti kako se drveće lomi u vodi, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "lv": {
+    "titre": "Uāzas krasti",
+    "texte": "tika uzgleznoti 1863. gadā no Dobiņī peldošās darbnīcas, mazas laivas, ko viņš sauca par Le Botin. Lietotnē Artura iemācījos redzēt, kā koki ūdenī sadalās, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Šarls Fransuā Dobiņī"
+   },
+   "ro": {
+    "titre": "Malurile râului Oise",
+    "texte": "au fost pictate în 1863 din atelierul plutitor al lui Daubigny, o bărcuță pe care o numea Le Botin. Am învățat să văd cum se frâng copacii în apă în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "pt-BR": {
+    "titre": "As margens do Oise",
+    "texte": "foram pintadas em 1863 do ateliê flutuante de Daubigny, um barquinho que ele chamava de Le Botin. Aprendi a ver como as árvores se quebram na água no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "cs": {
+    "titre": "Břehy Oisy",
+    "texte": "vznikly roku 1863 v Daubignyho plovoucím ateliéru, malé lodi, které říkal Le Botin. V aplikaci Artura jsem se naučila vidět, jak se stromy lámou ve vodě, jedno dílo denně s jeho příběhem.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "de": {
+    "titre": "Die Ufer der Oise",
+    "texte": "entstanden 1863 in Daubignys schwimmendem Atelier, einem kleinen Boot, das er Le Botin nannte. In der App Artura habe ich gelernt zu sehen, wie die Bäume im Wasser zerbrechen, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "tr": {
+    "titre": "Oise Kıyıları",
+    "texte": "1863'te Daubigny'nin yüzen atölyesinde, Le Botin adını verdiği küçük bir teknede yapıldı. Ağaçların suda nasıl kırıldığını görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "Charles-François Daubigny"
    }
   },
   {
@@ -96,6 +356,71 @@
    "en": {
     "titre": "The Road from Versailles to Louveciennes",
     "texte": "was painted by Sisley, born in Paris to English parents. He applied twice for French citizenship and died in 1899 without getting it.",
+    "artiste": "Alfred Sisley"
+   },
+   "fr": {
+    "titre": "La Route de Versailles à Louveciennes",
+    "texte": "a été peinte par Sisley, né à Paris de parents anglais. Il a demandé deux fois la nationalité française et il est mort en 1899 sans l'avoir obtenue.",
+    "artiste": "Alfred Sisley"
+   },
+   "es-419": {
+    "titre": "El camino de Versalles a Louveciennes",
+    "texte": "fue pintado por Sisley, nacido en París de padres ingleses. Pidió dos veces la nacionalidad francesa y murió en 1899 sin obtenerla.",
+    "artiste": "Alfred Sisley"
+   },
+   "it": {
+    "titre": "La strada da Versailles a Louveciennes",
+    "texte": "fu dipinta da Sisley, nato a Parigi da genitori inglesi. Chiese due volte la cittadinanza francese e morì nel 1899 senza ottenerla.",
+    "artiste": "Alfred Sisley"
+   },
+   "el": {
+    "titre": "Ο δρόμος από τις Βερσαλλίες στο Λουβσιέν",
+    "texte": "ζωγραφίστηκε από τον Σισλέ, που γεννήθηκε στο Παρίσι από Άγγλους γονείς. Ζήτησε δύο φορές τη γαλλική υπηκοότητα και πέθανε το 1899 χωρίς να την πάρει.",
+    "artiste": "Αλφρέντ Σισλέ"
+   },
+   "hu": {
+    "titre": "A Versailles-ból Louveciennes-be vezető út",
+    "texte": "Sisley festette, aki Párizsban született angol szülőktől. Kétszer kérte a francia állampolgárságot, és 1899-ben úgy halt meg, hogy nem kapta meg.",
+    "artiste": "Alfred Sisley"
+   },
+   "sr": {
+    "titre": "Put od Versaja do Luvsijena",
+    "texte": "naslikao je Sisli, rođen u Parizu od roditelja Engleza. Dvaput je tražio francusko državljanstvo i umro je 1899. a da ga nije dobio.",
+    "artiste": "Alfred Sisli"
+   },
+   "hr": {
+    "titre": "Cesta od Versaillesa do Louveciennesa",
+    "texte": "naslikao je Sisley, rođen u Parizu od roditelja Engleza. Dvaput je tražio francusko državljanstvo i umro je 1899. a da ga nije dobio.",
+    "artiste": "Alfred Sisley"
+   },
+   "lv": {
+    "titre": "Ceļš no Versaļas uz Luvsjēnu",
+    "texte": "uzgleznoja Sislejs, dzimis Parīzē angļu vecākiem. Viņš divreiz lūdza Francijas pilsonību un nomira 1899. gadā, to nesaņēmis.",
+    "artiste": "Alfrēds Sislejs"
+   },
+   "ro": {
+    "titre": "Drumul de la Versailles la Louveciennes",
+    "texte": "a fost pictat de Sisley, născut la Paris din părinți englezi. A cerut de două ori cetățenia franceză și a murit în 1899 fără s-o primească.",
+    "artiste": "Alfred Sisley"
+   },
+   "pt-BR": {
+    "titre": "A estrada de Versalhes a Louveciennes",
+    "texte": "foi pintada por Sisley, nascido em Paris de pais ingleses. Ele pediu duas vezes a cidadania francesa e morreu em 1899 sem consegui-la.",
+    "artiste": "Alfred Sisley"
+   },
+   "cs": {
+    "titre": "Cesta z Versailles do Louveciennes",
+    "texte": "namaloval Sisley, narozený v Paříži anglickým rodičům. Dvakrát žádal o francouzské občanství a zemřel roku 1899, aniž ho dostal.",
+    "artiste": "Alfred Sisley"
+   },
+   "de": {
+    "titre": "Die Straße von Versailles nach Louveciennes",
+    "texte": "malte Sisley, in Paris als Sohn englischer Eltern geboren. Zweimal beantragte er die französische Staatsbürgerschaft und starb 1899, ohne sie zu bekommen.",
+    "artiste": "Alfred Sisley"
+   },
+   "tr": {
+    "titre": "Versailles'dan Louveciennes'e Giden Yol",
+    "texte": "Paris'te İngiliz bir ailenin çocuğu olarak doğan Sisley tarafından yapıldı. İki kez Fransız vatandaşlığına başvurdu ve 1899'da onu alamadan öldü.",
     "artiste": "Alfred Sisley"
    }
   }

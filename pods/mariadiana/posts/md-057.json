@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings That Feel Like A Storm Is Coming"
+  "en": "Paintings That Feel Like A Storm Is Coming",
+  "el": "Πίνακες σαν να έρχεται καταιγίδα",
+  "es-419": "Pinturas como una tormenta que llega",
+  "it": "Quadri che sembrano una tempesta in arrivo",
+  "fr": "Des tableaux comme un orage qui approche",
+  "hu": "Festmények, mintha vihar közeledne",
+  "sr": "Slike kao da se sprema oluja",
+  "hr": "Slike kao da se sprema oluja",
+  "lv": "Gleznas kā tuvojoša vētra",
+  "ro": "Tablouri ca o furtună care vine",
+  "pt-BR": "Pinturas como uma tempestade chegando",
+  "cs": "Obrazy, jako by se blížila bouře",
+  "de": "Gemälde wie ein aufziehender Sturm",
+  "tr": "Yaklaşan bir fırtına gibi tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #courbet #pissarro #museum"
+  "en": "#arthistory #painting #courbet #pissarro #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #κουρμπέ #πισαρό #μουσείο",
+  "es-419": "#historiadelarte #pintura #courbet #pissarro #museo",
+  "it": "#storiadellarte #pittura #courbet #pissarro #museo",
+  "fr": "#histoiredelart #peinture #courbet #pissarro #musée",
+  "hu": "#művészettörténet #festészet #courbet #pissarro #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #kurbe #pisaro #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #courbet #pissarro #muzej",
+  "lv": "#mākslasvēsture #glezniecība #kurbē #pisarro #muzejs",
+  "ro": "#istoriaartei #pictură #courbet #pissarro #muzeu",
+  "pt-BR": "#históriadaarte #pintura #courbet #pissarro #museu",
+  "cs": "#dějinyumění #malířství #courbet #pissarro #muzeum",
+  "de": "#kunstgeschichte #malerei #courbet #pissarro #museum",
+  "tr": "#sanattarihi #resim #courbet #pissarro #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
    "image": "images/pinterest/pin9-06.jpg",
    "en": {
     "titre": "Paintings That Feel Like A Storm Is Coming"
+   },
+   "el": {
+    "titre": "Πίνακες σαν να έρχεται καταιγίδα"
+   },
+   "es-419": {
+    "titre": "Pinturas como una tormenta que llega"
+   },
+   "it": {
+    "titre": "Quadri che sembrano una tempesta in arrivo"
+   },
+   "fr": {
+    "titre": "Des tableaux comme un orage qui approche"
+   },
+   "hu": {
+    "titre": "Festmények, mintha vihar közeledne"
+   },
+   "sr": {
+    "titre": "Slike kao da se sprema oluja"
+   },
+   "hr": {
+    "titre": "Slike kao da se sprema oluja"
+   },
+   "lv": {
+    "titre": "Gleznas kā tuvojoša vētra"
+   },
+   "ro": {
+    "titre": "Tablouri ca o furtună care vine"
+   },
+   "pt-BR": {
+    "titre": "Pinturas como uma tempestade chegando"
+   },
+   "cs": {
+    "titre": "Obrazy, jako by se blížila bouře"
+   },
+   "de": {
+    "titre": "Gemälde wie ein aufziehender Sturm"
+   },
+   "tr": {
+    "titre": "Yaklaşan bir fırtına gibi tablolar"
    }
   },
   {
@@ -61,6 +126,71 @@
    "en": {
     "titre": "Marine: The Waterspout",
     "texte": "was painted at Étretat in 1870. A year later Courbet joined the Paris Commune, was blamed for toppling the Vendôme Column, and fled to Switzerland.",
+    "artiste": "Gustave Courbet"
+   },
+   "el": {
+    "titre": "Θαλασσογραφία: ο υδροστρόβιλος",
+    "texte": "ζωγραφίστηκε στο Ετρετά το 1870. Έναν χρόνο αργότερα ο Κουρμπέ μπήκε στην Κομμούνα του Παρισιού, κατηγορήθηκε για την κατεδάφιση της στήλης της Βαντόμ και κατέφυγε στην Ελβετία.",
+    "artiste": "Γκυστάβ Κουρμπέ"
+   },
+   "es-419": {
+    "titre": "Marina: la tromba",
+    "texte": "fue pintada en Étretat en 1870. Un año después Courbet se unió a la Comuna de París, lo culparon de derribar la columna Vendôme y huyó a Suiza.",
+    "artiste": "Gustave Courbet"
+   },
+   "it": {
+    "titre": "Marina: la tromba d'acqua",
+    "texte": "fu dipinta a Étretat nel 1870. Un anno dopo Courbet aderì alla Comune di Parigi, fu accusato dell'abbattimento della colonna Vendôme e fuggì in Svizzera.",
+    "artiste": "Gustave Courbet"
+   },
+   "fr": {
+    "titre": "Marine : la trombe",
+    "texte": "a été peinte à Étretat en 1870. Un an plus tard, Courbet rejoignait la Commune de Paris ; accusé d'avoir fait abattre la colonne Vendôme, il s'est enfui en Suisse.",
+    "artiste": "Gustave Courbet"
+   },
+   "hu": {
+    "titre": "Tengerkép: a víztölcsér",
+    "texte": "1870-ben készült Étretat-ban. Egy évvel később Courbet csatlakozott a párizsi Kommünhöz, őt okolták a Vendôme-oszlop ledöntéséért, és Svájcba menekült.",
+    "artiste": "Gustave Courbet"
+   },
+   "sr": {
+    "titre": "Marina: vodena pijavica",
+    "texte": "naslikana je u Etretau 1870. Godinu dana kasnije Kurbe se pridružio Pariskoj komuni, okrivljen je za rušenje Vandomskog stuba i pobegao je u Švajcarsku.",
+    "artiste": "Gistav Kurbe"
+   },
+   "hr": {
+    "titre": "Marina: pijavica",
+    "texte": "naslikana je u Étretatu 1870. Godinu dana poslije Courbet se pridružio Pariškoj komuni, okrivljen je za rušenje stupa Vendôme i pobjegao je u Švicarsku.",
+    "artiste": "Gustave Courbet"
+   },
+   "lv": {
+    "titre": "Jūrasskats: ūdens virpulis",
+    "texte": "gleznots Etretā 1870. gadā. Gadu vēlāk Kurbē pievienojās Parīzes komūnai, viņu vainoja Vandomas kolonnas nogāšanā, un viņš aizbēga uz Šveici.",
+    "artiste": "Gistavs Kurbē"
+   },
+   "ro": {
+    "titre": "Marină: trombă de apă",
+    "texte": "a fost pictată la Étretat în 1870. Un an mai târziu, Courbet s-a alăturat Comunei din Paris, a fost învinuit pentru dărâmarea coloanei Vendôme și a fugit în Elveția.",
+    "artiste": "Gustave Courbet"
+   },
+   "pt-BR": {
+    "titre": "Marinha: a tromba-d'água",
+    "texte": "foi pintada em Étretat em 1870. Um ano depois, Courbet entrou para a Comuna de Paris, foi culpado pela derrubada da coluna Vendôme e fugiu para a Suíça.",
+    "artiste": "Gustave Courbet"
+   },
+   "cs": {
+    "titre": "Mořská krajina: vodní smršť",
+    "texte": "vznikla v Étretatu v roce 1870. O rok později se Courbet přidal k Pařížské komuně, byl obviněn ze stržení Vendômského sloupu a utekl do Švýcarska.",
+    "artiste": "Gustave Courbet"
+   },
+   "de": {
+    "titre": "Marine: Die Wasserhose",
+    "texte": "wurde 1870 in Étretat gemalt. Ein Jahr später schloss sich Courbet der Pariser Kommune an, wurde für den Sturz der Vendôme-Säule verantwortlich gemacht und floh in die Schweiz.",
+    "artiste": "Gustave Courbet"
+   },
+   "tr": {
+    "titre": "Deniz Manzarası: Hortum",
+    "texte": "1870'te Étretat'da yapıldı. Bir yıl sonra Courbet Paris Komünü'ne katıldı, Vendôme Sütunu'nun yıkılmasından sorumlu tutuldu ve İsviçre'ye kaçtı.",
     "artiste": "Gustave Courbet"
    }
   },
@@ -71,6 +201,71 @@
     "titre": "Retreat from the Storm",
     "texte": "shows a mother and child running from the wind. Millet painted it around 1846; three years later, cholera in Paris pushed him to move to Barbizon.",
     "artiste": "Jean-François Millet"
+   },
+   "el": {
+    "titre": "Φυγή από την καταιγίδα",
+    "texte": "δείχνει μια μητέρα και ένα παιδί να τρέχουν μέσα στον αέρα. Ο Μιγιέ τον ζωγράφισε γύρω στο 1846· τρία χρόνια αργότερα, η χολέρα στο Παρίσι τον έσπρωξε να μετακομίσει στη Μπαρμπιζόν.",
+    "artiste": "Ζαν-Φρανσουά Μιγιέ"
+   },
+   "es-419": {
+    "titre": "Huida de la tormenta",
+    "texte": "muestra a una madre y un niño corriendo contra el viento. Millet la pintó hacia 1846; tres años después, el cólera en París lo empujó a mudarse a Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "it": {
+    "titre": "Fuga dalla tempesta",
+    "texte": "mostra una madre e un bambino che corrono controvento. Millet lo dipinse intorno al 1846; tre anni dopo, il colera a Parigi lo spinse a trasferirsi a Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "fr": {
+    "titre": "Fuite devant l'orage",
+    "texte": "montre une mère et son enfant qui courent dans le vent. Millet l'a peint vers 1846 ; trois ans plus tard, le choléra à Paris l'a poussé à s'installer à Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "hu": {
+    "titre": "Menekülés a vihar elől",
+    "texte": "egy anyát és a gyermekét mutatja, akik a szélben futnak. Millet 1846 körül festette; három évvel később a párizsi kolera miatt Barbizonba költözött.",
+    "artiste": "Jean-François Millet"
+   },
+   "sr": {
+    "titre": "Bekstvo od oluje",
+    "texte": "prikazuje majku i dete kako beže od vetra. Mile ju je naslikao oko 1846; tri godine kasnije kolera u Parizu naterala ga je da se preseli u Barbizon.",
+    "artiste": "Žan-Fransoa Mile"
+   },
+   "hr": {
+    "titre": "Bijeg pred olujom",
+    "texte": "prikazuje majku i dijete kako trče kroz vjetar. Millet ju je naslikao oko 1846.; tri godine poslije kolera u Parizu natjerala ga je da se preseli u Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "lv": {
+    "titre": "Bēgšana no vētras",
+    "texte": "rāda māti un bērnu, kas skrien pret vēju. Millē to gleznoja ap 1846. gadu; trīs gadus vēlāk holēra Parīzē lika viņam pārcelties uz Barbizonu.",
+    "artiste": "Žans Fransuā Millē"
+   },
+   "ro": {
+    "titre": "Fuga din calea furtunii",
+    "texte": "arată o mamă și un copil care fug prin vânt. Millet l-a pictat pe la 1846; trei ani mai târziu, holera de la Paris l-a împins să se mute la Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "pt-BR": {
+    "titre": "Fuga da tempestade",
+    "texte": "mostra uma mãe e uma criança correndo contra o vento. Millet a pintou por volta de 1846; três anos depois, a cólera em Paris o levou a se mudar para Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "cs": {
+    "titre": "Útěk před bouří",
+    "texte": "ukazuje matku s dítětem, jak utíkají větrem. Millet ho namaloval kolem roku 1846; o tři roky později ho cholera v Paříži přiměla přestěhovat se do Barbizonu.",
+    "artiste": "Jean-François Millet"
+   },
+   "de": {
+    "titre": "Flucht vor dem Gewitter",
+    "texte": "zeigt eine Mutter mit ihrem Kind, die gegen den Wind rennen. Millet malte es um 1846; drei Jahre später trieb ihn die Cholera in Paris nach Barbizon.",
+    "artiste": "Jean-François Millet"
+   },
+   "tr": {
+    "titre": "Fırtınadan Kaçış",
+    "texte": "rüzgârda koşan bir anneyle çocuğunu gösteriyor. Millet onu 1846 civarında yaptı; üç yıl sonra Paris'teki kolera onu Barbizon'a taşınmaya itti.",
+    "artiste": "Jean-François Millet"
    }
   },
   {
@@ -79,6 +274,71 @@
    "en": {
     "titre": "Morning, An Overcast Day, Rouen",
     "texte": "was painted from a hotel window in 1896. An eye infection kept Pissarro from working outdoors, so he painted cities from windows. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Camille Pissarro"
+   },
+   "el": {
+    "titre": "Πρωί, συννεφιασμένη μέρα, Ρουέν",
+    "texte": "ζωγραφίστηκε από το παράθυρο ενός ξενοδοχείου το 1896. Μια μόλυνση στο μάτι δεν άφηνε τον Πισαρό να δουλεύει έξω, κι έτσι ζωγράφιζε πόλεις από παράθυρα. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Καμίλ Πισαρό"
+   },
+   "es-419": {
+    "titre": "Mañana, día nublado, Ruan",
+    "texte": "fue pintada desde la ventana de un hotel en 1896. Una infección en el ojo le impedía a Pissarro trabajar al aire libre, así que pintaba las ciudades desde las ventanas. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Camille Pissarro"
+   },
+   "it": {
+    "titre": "Mattina, giornata grigia, Rouen",
+    "texte": "fu dipinto dalla finestra di un albergo nel 1896. Un'infezione all'occhio impediva a Pissarro di lavorare all'aperto, così dipingeva le città dalle finestre. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Camille Pissarro"
+   },
+   "fr": {
+    "titre": "Matin, temps gris, Rouen",
+    "texte": "a été peint depuis la fenêtre d'un hôtel en 1896. Une infection à l'œil empêchait Pissarro de travailler dehors, alors il peignait les villes depuis ses fenêtres. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Camille Pissarro"
+   },
+   "hu": {
+    "titre": "Reggel, borús nap, Rouen",
+    "texte": "1896-ban készült egy szállodai ablakból. Egy szemfertőzés miatt Pissarro nem dolgozhatott a szabadban, ezért ablakokból festette a városokat. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Camille Pissarro"
+   },
+   "sr": {
+    "titre": "Jutro, oblačan dan, Ruan",
+    "texte": "naslikano je kroz prozor hotela 1896. Zbog infekcije oka Pisaro nije mogao da radi napolju, pa je gradove slikao kroz prozore. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Kamij Pisaro"
+   },
+   "hr": {
+    "titre": "Jutro, oblačan dan, Rouen",
+    "texte": "naslikano je kroz prozor hotela 1896. Zbog infekcije oka Pissarro nije mogao raditi vani, pa je gradove slikao kroz prozore. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Camille Pissarro"
+   },
+   "lv": {
+    "titre": "Rīts, mākoņaina diena, Ruāna",
+    "texte": "gleznots pa viesnīcas logu 1896. gadā. Acu infekcijas dēļ Pisarro nevarēja strādāt ārā, tāpēc pilsētas viņš gleznoja pa logiem. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Kamils Pisarro"
+   },
+   "ro": {
+    "titre": "Dimineață, zi înnorată, Rouen",
+    "texte": "a fost pictat de la fereastra unui hotel în 1896. O infecție la ochi îl împiedica pe Pissarro să lucreze afară, așa că picta orașele de la ferestre. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Camille Pissarro"
+   },
+   "pt-BR": {
+    "titre": "Manhã, dia nublado, Rouen",
+    "texte": "foi pintada da janela de um hotel em 1896. Uma infecção no olho impedia Pissarro de trabalhar ao ar livre, então ele pintava as cidades das janelas. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Camille Pissarro"
+   },
+   "cs": {
+    "titre": "Ráno, zamračený den, Rouen",
+    "texte": "vzniklo z okna hotelu v roce 1896. Kvůli infekci oka nemohl Pissarro malovat venku, a tak maloval města z oken. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Camille Pissarro"
+   },
+   "de": {
+    "titre": "Morgen, trüber Tag, Rouen",
+    "texte": "wurde 1896 aus einem Hotelfenster gemalt. Eine Augenentzündung hinderte Pissarro daran, draußen zu arbeiten, also malte er Städte aus Fenstern. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Camille Pissarro"
+   },
+   "tr": {
+    "titre": "Sabah, Kapalı Bir Gün, Rouen",
+    "texte": "1896'da bir otel penceresinden yapıldı. Bir göz enfeksiyonu Pissarro'nun dışarıda çalışmasını engelliyordu, bu yüzden şehirleri pencerelerden resmetti. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
     "artiste": "Camille Pissarro"
    }
   }

@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "9e56eaf1-1564-44c8-ac16-1cf432e93ce8",
  "titre": {
-  "en": "Paintings Critics Once Called A Joke"
+  "en": "Paintings Critics Once Called A Joke",
+  "el": "Πίνακες που κάποτε κορόιδευαν",
+  "es-419": "Pinturas de las que la crítica se burló",
+  "it": "Quadri che la critica derideva",
+  "fr": "Des tableaux dont la critique se moquait",
+  "hu": "Festmények, amelyeken a kritikusok nevettek",
+  "sr": "Slike kojima su se kritičari smejali",
+  "hr": "Slike kojima su se kritičari smijali",
+  "lv": "Gleznas, par kurām kritiķi smējās",
+  "ro": "Tablouri de care criticii râdeau",
+  "pt-BR": "Pinturas que a crítica já chamou de piada",
+  "cs": "Obrazy, kterým se kritici smáli",
+  "de": "Gemälde, über die Kritiker lachten",
+  "tr": "Eleştirmenlerin alay ettiği tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #renoir #ingres #museum"
+  "en": "#arthistory #painting #renoir #ingres #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #ρενουάρ #ενγκρ #μουσείο",
+  "es-419": "#historiadelarte #pintura #renoir #ingres #museo",
+  "it": "#storiadellarte #pittura #renoir #ingres #museo",
+  "fr": "#histoiredelart #peinture #renoir #ingres #musée",
+  "hu": "#művészettörténet #festészet #renoir #ingres #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #renoar #engr #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #renoir #ingres #muzej",
+  "lv": "#mākslasvēsture #glezniecība #renuārs #engrs #muzejs",
+  "ro": "#istoriaartei #pictură #renoir #ingres #muzeu",
+  "pt-BR": "#históriadaarte #pintura #renoir #ingres #museu",
+  "cs": "#dějinyumění #malířství #renoir #ingres #muzeum",
+  "de": "#kunstgeschichte #malerei #renoir #ingres #museum",
+  "tr": "#sanattarihi #resim #renoir #ingres #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -54,6 +80,45 @@
    "image": "images/pinterest/pin8-03.jpg",
    "en": {
     "titre": "Paintings Critics Once Called A Joke"
+   },
+   "el": {
+    "titre": "Πίνακες που κάποτε κορόιδευαν"
+   },
+   "es-419": {
+    "titre": "Pinturas de las que la crítica se burló"
+   },
+   "it": {
+    "titre": "Quadri che la critica derideva"
+   },
+   "fr": {
+    "titre": "Des tableaux dont la critique se moquait"
+   },
+   "hu": {
+    "titre": "Festmények, amelyeken a kritikusok nevettek"
+   },
+   "sr": {
+    "titre": "Slike kojima su se kritičari smejali"
+   },
+   "hr": {
+    "titre": "Slike kojima su se kritičari smijali"
+   },
+   "lv": {
+    "titre": "Gleznas, par kurām kritiķi smējās"
+   },
+   "ro": {
+    "titre": "Tablouri de care criticii râdeau"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que a crítica já chamou de piada"
+   },
+   "cs": {
+    "titre": "Obrazy, kterým se kritici smáli"
+   },
+   "de": {
+    "titre": "Gemälde, über die Kritiker lachten"
+   },
+   "tr": {
+    "titre": "Eleştirmenlerin alay ettiği tablolar"
    }
   },
   {
@@ -62,6 +127,71 @@
    "en": {
     "titre": "Ovid among the Scythians",
     "texte": "was painted in 1862, a year before Delacroix died. Early in his career, his Massacre at Chios was mocked as the massacre of painting.",
+    "artiste": "Eugène Delacroix"
+   },
+   "el": {
+    "titre": "Ο Οβίδιος στους Σκύθες",
+    "texte": "ζωγραφίστηκε το 1862, έναν χρόνο πριν πεθάνει ο Ντελακρουά. Στην αρχή της καριέρας του, τη «Σφαγή της Χίου» την κορόιδευαν ως «σφαγή της ζωγραφικής».",
+    "artiste": "Ευγένιος Ντελακρουά"
+   },
+   "es-419": {
+    "titre": "Ovidio entre los escitas",
+    "texte": "fue pintado en 1862, un año antes de la muerte de Delacroix. Al comienzo de su carrera, su Matanza de Quíos fue ridiculizada como «la matanza de la pintura».",
+    "artiste": "Eugène Delacroix"
+   },
+   "it": {
+    "titre": "Ovidio tra gli Sciti",
+    "texte": "fu dipinto nel 1862, un anno prima della morte di Delacroix. All'inizio della sua carriera, il suo Massacro di Scio fu deriso come «il massacro della pittura».",
+    "artiste": "Eugène Delacroix"
+   },
+   "fr": {
+    "titre": "Ovide chez les Scythes",
+    "texte": "a été peint en 1862, un an avant la mort de Delacroix. Au début de sa carrière, ses Massacres de Scio avaient été raillés comme « le massacre de la peinture ».",
+    "artiste": "Eugène Delacroix"
+   },
+   "hu": {
+    "titre": "Ovidius a szkíták között",
+    "texte": "1862-ben készült, egy évvel Delacroix halála előtt. Pályája elején a Khioszi mészárlást úgy gúnyolták: „a festészet mészárlása”.",
+    "artiste": "Eugène Delacroix"
+   },
+   "sr": {
+    "titre": "Ovidije među Skitima",
+    "texte": "naslikana je 1862, godinu dana pre Delakroaove smrti. Na početku karijere njegov Pokolj na Hiosu ismevali su kao „pokolj slikarstva”.",
+    "artiste": "Ežen Delakroa"
+   },
+   "hr": {
+    "titre": "Ovidije među Skitima",
+    "texte": "naslikana je 1862., godinu dana prije Delacroixove smrti. Na početku karijere njegov Pokolj na Hiosu ismijavali su kao „pokolj slikarstva”.",
+    "artiste": "Eugène Delacroix"
+   },
+   "lv": {
+    "titre": "Ovīdijs pie skitiem",
+    "texte": "gleznota 1862. gadā, gadu pirms Delakruā nāves. Karjeras sākumā viņa “Hiosas slaktiņu” izsmēja kā “glezniecības slaktiņu”.",
+    "artiste": "Ežens Delakruā"
+   },
+   "ro": {
+    "titre": "Ovidiu printre sciți",
+    "texte": "a fost pictat în 1862, cu un an înainte de moartea lui Delacroix. La începutul carierei, Masacrul de la Chios îi fusese batjocorit drept „masacrul picturii”.",
+    "artiste": "Eugène Delacroix"
+   },
+   "pt-BR": {
+    "titre": "Ovídio entre os citas",
+    "texte": "foi pintado em 1862, um ano antes da morte de Delacroix. No início da carreira, seu Massacre de Quios foi ridicularizado como “o massacre da pintura”.",
+    "artiste": "Eugène Delacroix"
+   },
+   "cs": {
+    "titre": "Ovidius mezi Skythy",
+    "texte": "vznikl v roce 1862, rok před Delacroixovou smrtí. Na začátku jeho kariéry se jeho Masakru na Chiu posmívali jako „masakru malířství“.",
+    "artiste": "Eugène Delacroix"
+   },
+   "de": {
+    "titre": "Ovid bei den Skythen",
+    "texte": "entstand 1862, ein Jahr vor Delacroix' Tod. Zu Beginn seiner Karriere wurde sein Massaker von Chios als „Massaker der Malerei“ verspottet.",
+    "artiste": "Eugène Delacroix"
+   },
+   "tr": {
+    "titre": "Ovidius İskitler Arasında",
+    "texte": "1862'de, Delacroix'nın ölümünden bir yıl önce yapıldı. Kariyerinin başında Sakız Katliamı tablosuyla “resim sanatının katliamı” diye alay edilmişti.",
     "artiste": "Eugène Delacroix"
    }
   },
@@ -72,6 +202,71 @@
     "titre": "Aretino in the Studio of Tintoretto",
     "texte": "was painted by Ingres in 1848. Three decades earlier, critics had laughed at his Grande Odalisque, saying her back had too many vertebrae.",
     "artiste": "Ingres"
+   },
+   "el": {
+    "titre": "Ο Αρετίνο στο εργαστήρι του Τιντορέτο",
+    "texte": "ζωγραφίστηκε από τον Ενγκρ το 1848. Τρεις δεκαετίες νωρίτερα, οι κριτικοί γελούσαν με τη «Μεγάλη Οδαλίσκη» του, λέγοντας ότι η πλάτη της είχε πολλούς σπονδύλους.",
+    "artiste": "Ενγκρ"
+   },
+   "es-419": {
+    "titre": "Aretino en el taller de Tintoretto",
+    "texte": "fue pintado por Ingres en 1848. Tres décadas antes, los críticos se habían reído de su Gran odalisca, diciendo que su espalda tenía demasiadas vértebras.",
+    "artiste": "Ingres"
+   },
+   "it": {
+    "titre": "L'Aretino nello studio del Tintoretto",
+    "texte": "fu dipinto da Ingres nel 1848. Trent'anni prima, i critici avevano riso della sua Grande odalisca, dicendo che la sua schiena aveva troppe vertebre.",
+    "artiste": "Ingres"
+   },
+   "fr": {
+    "titre": "L'Arétin dans l'atelier du Tintoret",
+    "texte": "a été peint par Ingres en 1848. Trente ans plus tôt, les critiques s'étaient moqués de sa Grande Odalisque, disant que son dos avait trop de vertèbres.",
+    "artiste": "Ingres"
+   },
+   "hu": {
+    "titre": "Aretino Tintoretto műtermében",
+    "texte": "Ingres festette 1848-ban. Harminc évvel korábban a kritikusok kinevették a Nagy odaliszkot, mondván, túl sok csigolya van a hátában.",
+    "artiste": "Ingres"
+   },
+   "sr": {
+    "titre": "Aretino u Tintoretovom ateljeu",
+    "texte": "naslikao je Engr 1848. Trideset godina ranije kritičari su se smejali njegovoj Velikoj odalisci, govoreći da joj leđa imaju previše pršljenova.",
+    "artiste": "Engr"
+   },
+   "hr": {
+    "titre": "Aretino u Tintorettovu atelijeru",
+    "texte": "naslikao je Ingres 1848. Trideset godina prije kritičari su se smijali njegovoj Velikoj odalisci, govoreći da joj leđa imaju previše kralježaka.",
+    "artiste": "Ingres"
+   },
+   "lv": {
+    "titre": "Aretīno Tintoreto darbnīcā",
+    "texte": "Engrs gleznoja 1848. gadā. Trīsdesmit gadus agrāk kritiķi smējās par viņa “Lielo odalisku”, sakot, ka viņas mugurā ir par daudz skriemeļu.",
+    "artiste": "Engrs"
+   },
+   "ro": {
+    "titre": "Aretino în atelierul lui Tintoretto",
+    "texte": "a fost pictat de Ingres în 1848. Cu trei decenii înainte, criticii râseseră de Marea odaliscă, spunând că spatele ei avea prea multe vertebre.",
+    "artiste": "Ingres"
+   },
+   "pt-BR": {
+    "titre": "Aretino no ateliê de Tintoretto",
+    "texte": "foi pintado por Ingres em 1848. Três décadas antes, os críticos tinham rido da sua Grande odalisca, dizendo que as costas dela tinham vértebras demais.",
+    "artiste": "Ingres"
+   },
+   "cs": {
+    "titre": "Aretino v Tintorettově ateliéru",
+    "texte": "namaloval Ingres v roce 1848. O třicet let dřív se kritici smáli jeho Velké odalisce a tvrdili, že má v zádech příliš mnoho obratlů.",
+    "artiste": "Ingres"
+   },
+   "de": {
+    "titre": "Aretino im Atelier Tintorettos",
+    "texte": "malte Ingres 1848. Dreißig Jahre zuvor hatten die Kritiker über seine Große Odaliske gelacht: Ihr Rücken habe zu viele Wirbel.",
+    "artiste": "Ingres"
+   },
+   "tr": {
+    "titre": "Aretino, Tintoretto'nun Atölyesinde",
+    "texte": "1848'de Ingres tarafından yapıldı. Otuz yıl önce eleştirmenler Büyük Odalık'a gülmüş, sırtında fazla omur olduğunu söylemişti.",
+    "artiste": "Ingres"
    }
   },
   {
@@ -80,6 +275,71 @@
    "en": {
     "titre": "Two Young Girls at the Piano",
     "texte": "was painted in 1892. In 1876 a critic had called one of Renoir's paintings a mass of rotting flesh. Now the French state bought a version of this one. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Auguste Renoir"
+   },
+   "el": {
+    "titre": "Δύο κορίτσια στο πιάνο",
+    "texte": "ζωγραφίστηκε το 1892. Το 1876 ένας κριτικός είχε πει έναν πίνακα του Ρενουάρ «μάζα από σάπια σάρκα». Τώρα το γαλλικό κράτος αγόρασε μια εκδοχή αυτού εδώ. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Ογκίστ Ρενουάρ"
+   },
+   "es-419": {
+    "titre": "Dos jóvenes al piano",
+    "texte": "fue pintado en 1892. En 1876 un crítico había llamado a una pintura de Renoir «una masa de carne en descomposición». Ahora el Estado francés compró una versión de esta. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Auguste Renoir"
+   },
+   "it": {
+    "titre": "Due fanciulle al pianoforte",
+    "texte": "fu dipinto nel 1892. Nel 1876 un critico aveva definito un quadro di Renoir «un ammasso di carne in decomposizione». Ora lo Stato francese ne comprò una versione. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Auguste Renoir"
+   },
+   "fr": {
+    "titre": "Jeunes filles au piano",
+    "texte": "a été peint en 1892. En 1876, un critique avait traité un tableau de Renoir d'« amas de chairs en décomposition ». Cette fois, l'État français en a acheté une version. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Auguste Renoir"
+   },
+   "hu": {
+    "titre": "Két lány a zongoránál",
+    "texte": "1892-ben készült. 1876-ban egy kritikus Renoir egyik képét „rothadó hús tömegének” nevezte. Most a francia állam megvett egy változatot ebből a képből. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Auguste Renoir"
+   },
+   "sr": {
+    "titre": "Dve devojke za klavirom",
+    "texte": "naslikana je 1892. Godine 1876. jedan kritičar nazvao je Renoarovu sliku „gomilom trulog mesa”. Sada je francuska država kupila jednu verziju ove slike. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Ogist Renoar"
+   },
+   "hr": {
+    "titre": "Dvije djevojke za klavirom",
+    "texte": "naslikana je 1892. Godine 1876. jedan je kritičar Renoirovu sliku nazvao „hrpom trulog mesa”. Sada je francuska država kupila jednu verziju ove slike. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Auguste Renoir"
+   },
+   "lv": {
+    "titre": "Divas meitenes pie klavierēm",
+    "texte": "gleznota 1892. gadā. 1876. gadā kāds kritiķis Renuāra gleznu nosauca par “pūstošas miesas kaudzi”. Tagad Francijas valsts nopirka vienu šīs gleznas versiju. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Ogists Renuārs"
+   },
+   "ro": {
+    "titre": "Două fete la pian",
+    "texte": "a fost pictat în 1892. În 1876, un critic numise un tablou de Renoir „o grămadă de carne în descompunere”. De data aceasta, statul francez a cumpărat o versiune a lui. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Auguste Renoir"
+   },
+   "pt-BR": {
+    "titre": "Duas meninas ao piano",
+    "texte": "foi pintado em 1892. Em 1876, um crítico tinha chamado uma pintura de Renoir de “um monte de carne em decomposição”. Agora o Estado francês comprou uma versão desta. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Auguste Renoir"
+   },
+   "cs": {
+    "titre": "Dvě dívky u klavíru",
+    "texte": "vznikl v roce 1892. V roce 1876 nazval jeden kritik Renoirův obraz „hromadou hnijícího masa“. Teď francouzský stát koupil jednu verzi tohoto obrazu. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Auguste Renoir"
+   },
+   "de": {
+    "titre": "Zwei Mädchen am Klavier",
+    "texte": "entstand 1892. 1876 hatte ein Kritiker ein Bild Renoirs einen „Haufen verwesendes Fleisch“ genannt. Nun kaufte der französische Staat eine Fassung dieses Bildes. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Auguste Renoir"
+   },
+   "tr": {
+    "titre": "Piyano Başında İki Kız",
+    "texte": "1892'de yapıldı. 1876'da bir eleştirmen Renoir'ın bir tablosuna “çürümüş et yığını” demişti. Şimdi Fransız devleti bu tablonun bir versiyonunu satın aldı. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
     "artiste": "Auguste Renoir"
    }
   }

@@ -16,7 +16,11 @@
   "pl": "5 obrazów, które pomogą ci puścić myśli wolno",
   "sr": "5 slika koje će ti pomoći da pustiš misli da lutaju",
   "hu": "5 festmény, ami segít, hogy elkalandozzanak a gondolataid",
-  "cs": "5 obrazů, které ti pomůžou nechat myšlenky bloudit"
+  "cs": "5 obrazů, které ti pomůžou nechat myšlenky bloudit",
+  "es": "5 cuadros que te ayudarán a dejar volar la mente",
+  "tr": "Zihnini serbest bırakacak 5 tablo",
+  "ro": "5 tablouri care te ajută să lași mintea să zboare",
+  "lv": "5 gleznas, kas ļaus tavām domām aizklīst"
  },
  "legendes": {
   "en": "where does your mind go? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
@@ -28,7 +32,11 @@
   "pl": "dokąd uciekają twoje myśli? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
   "sr": "gde ti odlutaju misli? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
   "hu": "hová kalandoznak a gondolataid? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
-  "cs": "kam ti utíkají myšlenky? 💭\n#art #paintings #daydreaming #arthistory #slowliving"
+  "cs": "kam ti utíkají myšlenky? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
+  "es": "¿a dónde se va tu mente? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
+  "tr": "senin aklın nereye gidiyor? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
+  "ro": "unde îți zboară mintea? 💭\n#art #paintings #daydreaming #arthistory #slowliving",
+  "lv": "kur aizklīst tavas domas? 💭\n#art #paintings #daydreaming #arthistory #slowliving"
  },
  "musique": {
   "titre": "original sound (post_chredits)",
@@ -121,6 +129,18 @@
    },
    "cs": {
     "titre": "5 obrazů, které ti pomůžou {nechat myšlenky bloudit}"
+   },
+   "es": {
+    "titre": "5 cuadros que te ayudarán a {dejar volar la mente}"
+   },
+   "tr": {
+    "titre": "Zihnini {serbest bırakacak} 5 tablo"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută să {lași mintea să zboare}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas ļaus {tavām domām aizklīst}"
    }
   },
   {
@@ -165,6 +185,22 @@
    "cs": {
     "titre": "Pohled dolů",
     "texte": "Degas zachytil mladou ženu, která se nedívá na nic konkrétního. Květiny na zdi za ní jsou jen pár volných tahů štětcem."
+   },
+   "es": {
+    "titre": "Mirada baja",
+    "texte": "Degas pintó a una joven que no mira nada en concreto. Las flores de la pared, detrás de ella, son apenas unas pinceladas sueltas."
+   },
+   "tr": {
+    "titre": "Gözler aşağıda",
+    "texte": "Degas, belli bir şeye bakmayan genç bir kadını yakalamış. Arkasındaki duvardaki çiçekler sadece birkaç serbest fırça darbesi."
+   },
+   "ro": {
+    "titre": "Privirea în jos",
+    "texte": "Degas a surprins o tânără care nu se uită la nimic anume. Florile de pe peretele din spatele ei sunt doar câteva tușe libere."
+   },
+   "lv": {
+    "titre": "Skatiens lejup",
+    "texte": "Degas notvēra jaunu sievieti, kas neskatās ne uz ko konkrētu. Ziedi uz sienas aiz viņas ir tikai daži brīvi otas triepieni."
    }
   },
   {
@@ -209,6 +245,22 @@
    "cs": {
     "titre": "Pohled nahoru",
     "texte": "Hlava otočená, oči někde nad námi. Greuze namaloval chlapce, který už v duchu odešel z pokoje."
+   },
+   "es": {
+    "titre": "Mirando arriba",
+    "texte": "La cabeza girada, los ojos en algún punto por encima de nosotros. Greuze pintó a un niño que ya se ha ido de la habitación con la cabeza."
+   },
+   "tr": {
+    "titre": "Yukarı bakış",
+    "texte": "Başı dönük, gözleri üstümüzde bir yerde. Greuze, aklı çoktan odadan çıkmış bir çocuğu resmetmiş."
+   },
+   "ro": {
+    "titre": "Privirea în sus",
+    "texte": "Capul întors, ochii undeva deasupra noastră. Greuze a pictat un băiat care a ieșit deja din cameră, cu mintea."
+   },
+   "lv": {
+    "titre": "Skatiens augšup",
+    "texte": "Galva pagriezta, acis kaut kur virs mums. Greuze uzgleznoja zēnu, kurš domās jau ir izgājis no istabas."
    }
   },
   {
@@ -253,6 +305,22 @@
    "cs": {
     "titre": "Někde jinde",
     "texte": "Courbet namaloval svého přítele. Alphonse Promayet má sklopené oči a myšlenkami je očividně někde jinde. V aplikaci Artura dostávám každý den jeden obraz a příběh za ním. Deset klidných minut."
+   },
+   "es": {
+    "titre": "En otra parte",
+    "texte": "Courbet pintó a su amigo Alphonse Promayet con la mirada baja y la mente claramente en otro sitio. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos de calma."
+   },
+   "tr": {
+    "titre": "Başka bir yerde",
+    "texte": "Courbet, arkadaşı Alphonse Promayet'yi gözleri aşağıda, aklı belli ki başka yerdeyken resmetmiş. Artura uygulaması bana her gün bir tablo ve arkasındaki hikâyeyi veriyor. On dakikalık sessizlik."
+   },
+   "ro": {
+    "titre": "În altă parte",
+    "texte": "Courbet l-a pictat pe prietenul său Alphonse Promayet cu privirea în jos și cu mintea clar în altă parte. Aplicația Artura îmi dă câte un tablou pe zi și povestea din spatele lui. Zece minute liniștite."
+   },
+   "lv": {
+    "titre": "Kaut kur citur",
+    "texte": "Courbet uzgleznoja savu draugu Alphonse Promayet ar nolaistām acīm un domām acīmredzami citur. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās. Desmit klusas minūtes."
    }
   },
   {
@@ -297,6 +365,22 @@
    "cs": {
     "titre": "Napůl tady",
     "texte": "Za ní projíždí jezdec a ona se neotočí. Lautrec nechal všechno kolem ní bledé a volné, takže i tvůj pohled může odplout."
+   },
+   "es": {
+    "titre": "Medio aquí",
+    "texte": "Un jinete pasa detrás de ella y ni se gira. Lautrec dejó todo a su alrededor pálido y suelto, para que tu mirada también se pierda."
+   },
+   "tr": {
+    "titre": "Yarı burada",
+    "texte": "Arkasından bir atlı geçiyor, dönüp bakmıyor bile. Lautrec etrafındaki her şeyi soluk ve serbest bırakmış, böylece senin gözlerin de dalıp gidiyor."
+   },
+   "ro": {
+    "titre": "Pe jumătate aici",
+    "texte": "Un călăreț trece prin spatele ei, iar ea nu se întoarce. Lautrec a lăsat totul în jurul ei palid și lejer, ca să-ți poată rătăci și ție privirea."
+   },
+   "lv": {
+    "titre": "Pa pusei šeit",
+    "texte": "Aiz viņas pajāj garām jātnieks, bet viņa neatskatās. Lautrec visu ap viņu atstāja bālu un brīvu, lai arī tavs skatiens var klīst."
    }
   },
   {
@@ -341,6 +425,22 @@
    "cs": {
     "titre": "Daleko",
     "texte": "Dům s prasklinou přes celou zeď, sám na skalách. Cézanne ti dává místo, kam se uchýlit, když potřebuješ chvilku."
+   },
+   "es": {
+    "titre": "Muy lejos",
+    "texte": "Una casa con una grieta que le recorre la pared, sola sobre las rocas. Cézanne te da un lugar al que ir cuando necesitas un minuto."
+   },
+   "tr": {
+    "titre": "Çok uzakta",
+    "texte": "Duvarı boydan boya çatlamış bir ev, kayaların üstünde yapayalnız. Cézanne, bir dakikaya ihtiyacın olduğunda gidebileceğin bir yer sunuyor."
+   },
+   "ro": {
+    "titre": "Departe",
+    "texte": "O casă cu o crăpătură pe tot peretele, singură pe stânci. Cézanne îți dă un loc unde să fugi când ai nevoie de un minut."
+   },
+   "lv": {
+    "titre": "Tālu prom",
+    "texte": "Māja ar plaisu pāri visai sienai, viena pati uz klintīm. Cézanne tev dod vietu, kurp doties, kad vajag minūti."
    }
   }
  ]

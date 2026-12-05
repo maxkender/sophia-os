@@ -16,7 +16,11 @@
   "pl": "Na co patrzeć, zależnie od tego, jak bardzo padasz",
   "sr": "Šta da gledaš u zavisnosti od nivoa umora",
   "hu": "Mit nézz aszerint, mennyire vagy fáradt",
-  "cs": "Na co se dívat podle tvojí únavy"
+  "cs": "Na co se dívat podle tvojí únavy",
+  "es": "Qué mirar según tu nivel de cansancio",
+  "tr": "Yorgunluk seviyene göre neye bakmalısın",
+  "ro": "Ce să privești în funcție de nivelul tău de oboseală",
+  "lv": "Uz ko skatīties atkarībā no tava noguruma"
  },
  "legendes": {
   "en": "how tired are you today, really? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
@@ -28,7 +32,11 @@
   "pl": "jak bardzo dziś padasz, tak szczerze? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
   "sr": "na koliko ti je baterija danas, iskreno? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
   "hu": "mennyire vagy fáradt ma, őszintén? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
-  "cs": "kolik ti dneska zbývá energie, upřímně? 😮‍💨\n#art #paintings #arthistory #tired #slowliving"
+  "cs": "kolik ti dneska zbývá energie, upřímně? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "es": "¿cuánto cansancio llevas hoy, en serio? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "tr": "bugün gerçekten ne kadar yorgunsun? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "ro": "cât de obosit(ă) ești azi, sincer? 😮‍💨\n#art #paintings #arthistory #tired #slowliving",
+  "lv": "cik liels šodien ir tavs nogurums, godīgi? 😮‍💨\n#art #paintings #arthistory #tired #slowliving"
  },
  "musique": {
   "titre": "Conception (Black Thought)",
@@ -105,6 +113,18 @@
    },
    "cs": {
     "titre": "Na co se dívat podle {tvojí únavy}"
+   },
+   "es": {
+    "titre": "Qué mirar según {tu nivel de cansancio}"
+   },
+   "tr": {
+    "titre": "{Yorgunluk seviyene} göre neye bakmalısın"
+   },
+   "ro": {
+    "titre": "Ce să privești în funcție de {nivelul tău de oboseală}"
+   },
+   "lv": {
+    "titre": "Uz ko skatīties atkarībā no {tava noguruma}"
    }
   },
   {
@@ -149,6 +169,22 @@
    "cs": {
     "titre": "Trochu únavy",
     "texte": "Dívej se na klidnou vodu. Daubigny namaloval tichou řeku s čápy na břehu. Nic tu nikam nespěchá."
+   },
+   "es": {
+    "titre": "Un poco de cansancio",
+    "texte": "Mira agua quieta. Daubigny pintó un río tranquilo con cigüeñas en la orilla, y nada tiene prisa."
+   },
+   "tr": {
+    "titre": "Biraz yorgun",
+    "texte": "Durgun suya bak. Daubigny, kıyısında leylekler olan sakin bir nehir resmetmiş. Hiçbir şeyin acelesi yok."
+   },
+   "ro": {
+    "titre": "Puțină oboseală",
+    "texte": "Privește apă liniștită. Daubigny a pictat un râu calm, cu berze pe mal, unde nimic nu se grăbește."
+   },
+   "lv": {
+    "titre": "Viegls nogurums",
+    "texte": "Skaties uz rāmu ūdeni. Daubigny uzgleznoja klusu upi ar stārķiem krastā, un nekas nesteidzas."
    }
   },
   {
@@ -193,6 +229,22 @@
    "cs": {
     "titre": "Hodně únavy",
     "texte": "Dívej se na hodně nebe. Molijn dal malou chaloupku pod obrovské mraky a zbytek nechal na obloze. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
+   },
+   "es": {
+    "titre": "Mucho cansancio",
+    "texte": "Mira mucho cielo. Molijn puso una casita bajo nubes enormes y dejó que el cielo hiciera el resto. Volví a aprender a mirar, un cuadro tras otro, en Artura."
+   },
+   "tr": {
+    "titre": "Çok yorgun",
+    "texte": "Bol bol gökyüzüne bak. Molijn, kocaman bulutların altına küçük bir kulübe koymuş ve gerisini gökyüzüne bırakmış. Artura uygulamasında, her seferinde tek bir tabloyla, yeniden bakmayı öğrendim."
+   },
+   "ro": {
+    "titre": "Multă oboseală",
+    "texte": "Privește mult cer. Molijn a pus o căsuță sub niște nori uriași și a lăsat cerul să facă restul. Am reînvățat să privesc, câte un tablou pe rând, în aplicația Artura."
+   },
+   "lv": {
+    "titre": "Liels nogurums",
+    "texte": "Skaties uz daudz debesu. Molijn nolika mazu mājiņu zem milzīgiem mākoņiem un ļāva debesīm paveikt pārējo. Lietotnē Artura es no jauna iemācījos skatīties, pa vienai gleznai."
    }
   },
   {
@@ -237,6 +289,22 @@
    "cs": {
     "titre": "Úplně na dně",
     "texte": "Dívej se na něco jednoduchého. Tři děti, pes, kráva na poli. Cuyp namaloval odpoledne, kdy se nic neděje."
+   },
+   "es": {
+    "titre": "Sin batería",
+    "texte": "Mira algo sencillo. Tres niños, un perro, una vaca en el campo. Cuyp pintó una tarde en la que no pasa nada."
+   },
+   "tr": {
+    "titre": "Pilin bitmiş",
+    "texte": "Basit bir şeye bak. Üç çocuk, bir köpek, tarlada duran bir inek. Cuyp, hiçbir şeyin olmadığı bir öğleden sonrayı resmetmiş."
+   },
+   "ro": {
+    "titre": "Fără baterie",
+    "texte": "Privește ceva simplu. Trei copii, un câine, o vacă în câmp. Cuyp a pictat o după-amiază în care nu se întâmplă nimic."
+   },
+   "lv": {
+    "titre": "Baterija tukša",
+    "texte": "Skaties uz kaut ko vienkāršu. Trīs bērni, suns, govs, kas stāv laukā. Cuyp uzgleznoja pēcpusdienu, kurā nekas nenotiek."
    }
   }
  ]

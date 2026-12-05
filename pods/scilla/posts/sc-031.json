@@ -10,7 +10,11 @@
   "pl": "5 obrazów, dzięki którym pokochasz noc",
   "sr": "5 slika zbog kojih ćeš zavoleti noć",
   "hu": "5 festmény, amitől beleszeretsz az éjszakába",
-  "cs": "5 obrazů, díky kterým si zamiluješ noc"
+  "cs": "5 obrazů, díky kterým si zamiluješ noc",
+  "es": "5 cuadros que te harán amar la noche",
+  "tr": "Sana geceyi sevdirecek 5 tablo",
+  "ro": "5 tablouri care te vor face să iubești noaptea",
+  "lv": "5 gleznas, kas liks tev iemīlēt nakti"
  },
  "legendes": {
   "en": "night people, this one's for you 🌙\n#art #paintings #night #moonlight #arthistory",
@@ -22,7 +26,11 @@
   "pl": "nocne marki, to dla was 🌙\n#art #paintings #night #moonlight #arthistory",
   "sr": "noćne ptice, ovo je za vas 🌙\n#art #paintings #night #moonlight #arthistory",
   "hu": "éjszakai emberek, ez nektek szól 🌙\n#art #paintings #night #moonlight #arthistory",
-  "cs": "noční sovy, tohle je pro vás 🌙\n#art #paintings #night #moonlight #arthistory"
+  "cs": "noční sovy, tohle je pro vás 🌙\n#art #paintings #night #moonlight #arthistory",
+  "es": "para los noctámbulos 🌙\n#art #paintings #night #moonlight #arthistory",
+  "tr": "gece insanları, bu sizin için 🌙\n#art #paintings #night #moonlight #arthistory",
+  "ro": "pentru cei care trăiesc noaptea 🌙\n#art #paintings #night #moonlight #arthistory",
+  "lv": "nakts cilvēki, šis ir jums 🌙\n#art #paintings #night #moonlight #arthistory"
  },
  "musique": {
   "titre": "Deep in a Wave",
@@ -115,6 +123,18 @@
    },
    "cs": {
     "titre": "5 obrazů, díky kterým si {zamiluješ noc}"
+   },
+   "es": {
+    "titre": "5 cuadros que te harán {amar la noche}"
+   },
+   "tr": {
+    "titre": "Sana {geceyi sevdirecek} 5 tablo"
+   },
+   "ro": {
+    "titre": "5 tablouri care te vor face să {iubești noaptea}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas liks tev {iemīlēt nakti}"
    }
   },
   {
@@ -159,6 +179,22 @@
    "cs": {
     "titre": "Kodaňský přístav",
     "texte": "Denní práce ještě leží na nábřeží, ale přístav už převzal měsíc. Dahl namaloval město, které utichá."
+   },
+   "es": {
+    "titre": "El puerto de Copenhague",
+    "texte": "El trabajo del día sigue tirado en el muelle, pero la luna ya se ha adueñado del puerto. Dahl pintó la ciudad quedándose en silencio."
+   },
+   "tr": {
+    "titre": "Kopenhag Limanı",
+    "texte": "Günün işi hâlâ rıhtımda duruyor ama limanı artık ay ele geçirmiş. Dahl, şehrin sessizliğe gömülüşünü resmetmiş."
+   },
+   "ro": {
+    "titre": "Portul Copenhaga",
+    "texte": "Munca zilei încă zace pe chei, dar luna a pus stăpânire pe port. Dahl a pictat orașul care se liniștește."
+   },
+   "lv": {
+    "titre": "Kopenhāgenas osta",
+    "texte": "Dienas darbs vēl guļ uz piestātnes, bet ostu jau pārņēmis mēness. Dahl uzgleznoja pilsētu, kas pamazām apklust."
    }
   },
   {
@@ -203,6 +239,22 @@
    "cs": {
     "titre": "Severní mys",
     "texte": "Jedna malá loďka na černé vodě, útes a měsíc, který se prodírá mraky. Balke namaloval v noci samý vrchol Norska."
+   },
+   "es": {
+    "titre": "El cabo Norte",
+    "texte": "Un barquito sobre el agua negra, un acantilado y una luna que se abre paso entre las nubes. Balke pintó el extremo norte de Noruega de noche."
+   },
+   "tr": {
+    "titre": "Kuzey Burnu",
+    "texte": "Kara suyun üstünde tek bir küçük tekne, bir uçurum ve bulutları yaran bir ay. Balke, Norveç'in en kuzey ucunu gece resmetmiş."
+   },
+   "ro": {
+    "titre": "Capul Nord",
+    "texte": "O singură bărcuță pe apa neagră, o stâncă și o lună care străpunge norii. Balke a pictat nordul Norvegiei noaptea."
+   },
+   "lv": {
+    "titre": "Ziemeļrags",
+    "texte": "Viena maza laiva melnā ūdenī, klints un mēness, kas izlaužas cauri mākoņiem. Balke uzgleznoja Norvēģijas pašus ziemeļus naktī."
    }
   },
   {
@@ -247,6 +299,22 @@
    "cs": {
     "titre": "Loď v měsíčním světle",
     "texte": "Měsíční cesta na vlnách a pár drobných postaviček na pláži, které ji pozorují. V aplikaci Artura se každý den dívám na jeden obraz a teď si všude všímám detailů."
+   },
+   "es": {
+    "titre": "Barco a la luz de la luna",
+    "texte": "Un camino de luz de luna sobre las olas y unas figuras diminutas en la playa mirándolo. Miro un cuadro al día en Artura, y ahora veo detalles en todas partes."
+   },
+   "tr": {
+    "titre": "Ay Işığında Gemi",
+    "texte": "Dalgaların üstünde ay ışığından bir yol ve kumsalda onu izleyen birkaç minik figür. Artura uygulamasında her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "ro": {
+    "titre": "Navă în lumina lunii",
+    "texte": "O cărare de lumină pe valuri și câteva siluete mici pe plajă care o privesc. Mă uit la un tablou pe zi în aplicația Artura, iar acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Kuģis mēnessgaismā",
+    "texte": "Mēnessgaismas taka uz viļņiem un dažas sīkas figūras pludmalē, kas to vēro. Lietotnē Artura es katru dienu aplūkoju vienu gleznu, un tagad pamanu detaļas visur."
    }
   },
   {
@@ -291,6 +359,22 @@
    "cs": {
     "titre": "Schloss Milkel",
     "texte": "Měsíc za stromy a jedno teplé okno, ve kterém se ještě svítí. Carus namaloval chvíli, kdy už všichni ostatní šli spát."
+   },
+   "es": {
+    "titre": "Schloss Milkel",
+    "texte": "La luna detrás de los árboles y una ventana cálida aún encendida. Carus pintó el momento en que todos los demás ya se han ido a dormir."
+   },
+   "tr": {
+    "titre": "Schloss Milkel",
+    "texte": "Ağaçların ardında ay ve hâlâ yanan sıcacık bir pencere. Carus, herkesin yattığı o anı resmetmiş."
+   },
+   "ro": {
+    "titre": "Schloss Milkel",
+    "texte": "Luna după copaci și o fereastră caldă încă aprinsă. Carus a pictat momentul în care toți ceilalți s-au dus deja la culcare."
+   },
+   "lv": {
+    "titre": "Schloss Milkel",
+    "texte": "Mēness aiz kokiem un viens silts logs, kurā vēl deg gaisma. Carus uzgleznoja brīdi, kad visi citi jau aizgājuši gulēt."
    }
   },
   {
@@ -335,6 +419,22 @@
    "cs": {
     "titre": "Vergiliův hrob",
     "texte": "Wright namaloval hrob básníka Vergilia nedaleko Neapole, pod měsícem zahaleným v mracích. Uvnitř svítí malé světýlko."
+   },
+   "es": {
+    "titre": "La tumba de Virgilio",
+    "texte": "Wright pintó la tumba del poeta Virgilio, cerca de Nápoles, bajo una luna envuelta en nubes. Dentro brilla una pequeña luz."
+   },
+   "tr": {
+    "titre": "Vergilius'un Mezarı",
+    "texte": "Wright, şair Vergilius'un Napoli yakınlarındaki mezarını bulutlara sarılı bir ayın altında resmetmiş. İçeride küçük bir ışık parlıyor."
+   },
+   "ro": {
+    "titre": "Mormântul lui Vergiliu",
+    "texte": "Wright a pictat mormântul poetului Vergiliu, lângă Napoli, sub o lună învăluită în nori. Înăuntru strălucește o lumină mică."
+   },
+   "lv": {
+    "titre": "Vergilija kaps",
+    "texte": "Wright uzgleznoja dzejnieka Vergilija kapu netālu no Neapoles, zem mākoņos ietīta mēness. Iekšā kvēlo maza gaisma."
    }
   }
  ],

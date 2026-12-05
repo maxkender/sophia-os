@@ -1,0 +1,527 @@
+{
+ "id": "mm-o112",
+ "titre": "Boredom tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "boredom tier list: what to actually do #boredom #mentalmaxxing #tierlist #selfimprovement",
+  "fr": "tier list de l’ennui : quoi faire vraiment #ennui #mentalmaxxing #tierlist #developpementpersonnel",
+  "pl": "tier list nudy: co naprawdę robić #nuda #mentalmaxxing #tierlist #rozwojosobisty",
+  "hu": "unalom tier list: mit csinálj tényleg #unalom #mentalmaxxing #tierlist #önfejlesztés"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/2",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "boredom",
+   "fr": "tier list",
+   "pl": "tier list:",
+   "hu": "unalom"
+  },
+  "gros": {
+   "en": "tier list",
+   "fr": "de l’ennui",
+   "pl": "nuda",
+   "hu": "tier list"
+  },
+  "bas": {
+   "en": "(what to do)",
+   "fr": "(quoi faire)",
+   "pl": "(co robić)",
+   "hu": "(mit csinálj)"
+  },
+  "edition": {
+   "en": "bored edition",
+   "fr": "édition ennui",
+   "pl": "edycja nuda",
+   "hu": "unalom kiadás"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7697820355800370448/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7698939556371975431/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my boredom fixes",
+  "fr": "note mes idées",
+  "pl": "oceń moje pomysły",
+  "hu": "értékeld az ötleteim"
+ },
+ "pied": {
+  "en": "what do you do when you’re bored?",
+  "fr": "tu fais quoi quand tu t’ennuies ?",
+  "pl": "co robisz, gdy się nudzisz?",
+  "hu": "mit csinálsz, ha unatkozol?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "best use",
+    "fr": "meilleur choix",
+    "pl": "najlepsze",
+    "hu": "a legjobb"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "fr": "apprendre un skill",
+      "pl": "nauka|czegoś nowego",
+      "hu": "tanulni|valami újat"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a long walk",
+      "fr": "une longue|marche",
+      "pl": "długi|spacer",
+      "hu": "hosszú|séta"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "fr": "lire",
+      "pl": "czytanie",
+      "hu": "olvasás"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "fr": "top",
+    "pl": "super",
+    "hu": "szuper"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "fr": "cuisiner",
+      "pl": "gotowanie",
+      "hu": "főzés"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      910,
+      895,
+      86,
+      132
+     ],
+     "t": {
+      "en": "chess",
+      "fr": "échecs",
+      "pl": "szachy",
+      "hu": "sakk"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "gardening",
+      "fr": "jardinage",
+      "pl": "ogrodnictwo",
+      "hu": "kertészkedés"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "fr": "muscu",
+      "pl": "siłka",
+      "hu": "súlyzózás"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "fr": "bien",
+    "pl": "dobre",
+    "hu": "jó"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "fr": "un album entier",
+      "pl": "cały album",
+      "hu": "egy teljes album"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "fr": "un podcast",
+      "pl": "podcast",
+      "hu": "podcast"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "fr": "câlins|à l’animal",
+      "pl": "przytulanie|zwierzaka",
+      "hu": "kisállat|simogatás"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "fr": "yoga",
+      "pl": "joga",
+      "hu": "jóga"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "fr": "bof",
+    "pl": "meh",
+    "hu": "meh"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "fr": "un film",
+      "pl": "film",
+      "hu": "egy film"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "fr": "shopping|en ligne",
+      "pl": "zakupy|online",
+      "hu": "online|vásárlás"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "fr": "grignoter",
+      "pl": "przekąski",
+      "hu": "nasik"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "fr": "grasse mat’",
+      "pl": "odsypianie",
+      "hu": "sokáig alvás"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "still bored",
+    "fr": "toujours l’ennui",
+    "pl": "dalej nuda",
+    "hu": "még mindig unalom"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "fr": "marathon|youtube",
+      "pl": "maraton|youtube",
+      "hu": "youtube-|maraton"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "fr": "gaming|toute la journée",
+      "pl": "granie|cały dzień",
+      "hu": "gaming|egész nap"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "fr": "groupes|de discussion",
+      "pl": "czaty|grupowe",
+      "hu": "csoportos|chatek"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "fr": "checker|les likes",
+      "pl": "sprawdzanie|lajków",
+      "hu": "lájkok|nézése"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "brainrot",
+   "fr": "brainrot",
+   "pl": "brainrot",
+   "hu": "brainrot"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "fr": "scroller sans fin",
+     "pl": "doomscrolling",
+     "hu": "doomscrolling"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "fr": "reels à l’infini",
+     "pl": "reels bez końca",
+     "hu": "végtelen reels"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "fr": "applis de paris",
+     "pl": "bukmacherka",
+     "hu": "fogadási appok"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "pl": "twój typ|(skomentuj)",
+     "hu": "a te tipped|(kommenteld)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 28/11 : full test, accroche « X tier list », thème ennui. Langues en, fr, pl, hu ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

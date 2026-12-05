@@ -1,0 +1,527 @@
+{
+ "id": "mm-o117",
+ "titre": "How to get your life together",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to get your life together, ranked by what actually works #lifereset #mentalmaxxing #tierlist #selfimprovement",
+  "pt-BR": "como colocar a vida em ordem, pelo que funciona #reset #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "es": "cómo poner tu vida en orden, según lo que funciona #reset #mentalmaxxing #tierlist #superacionpersonal",
+  "de": "so kriegst du dein Leben in den Griff, nach Wirkung gerankt #reset #mentalmaxxing #tierlist #selbstverbesserung"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/6",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "how to get your",
+   "pt-BR": "como colocar",
+   "es": "cómo poner",
+   "de": "so kriegst du"
+  },
+  "gros": {
+   "en": "life",
+   "pt-BR": "a vida",
+   "es": "tu vida",
+   "de": "dein Leben"
+  },
+  "bas": {
+   "en": "together",
+   "pt-BR": "em ordem",
+   "es": "en orden",
+   "de": "in den Griff"
+  },
+  "edition": {
+   "en": "reset edition",
+   "pt-BR": "edição reset",
+   "es": "edición reset",
+   "de": "Reset-Edition"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/6",
+     "boite": [
+      160,
+      400,
+      780,
+      500
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7698939556371975431/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7697820355800370448/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my reset",
+  "pt-BR": "avalia meu reset",
+  "es": "califica mi reset",
+  "de": "bewerte meinen Reset"
+ },
+ "pied": {
+  "en": "where do you start?",
+  "pt-BR": "por onde você começa?",
+  "es": "¿por dónde empiezas?",
+  "de": "wo fängst du an?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "fixes everything",
+    "pt-BR": "resolve tudo",
+    "es": "lo arregla todo",
+    "de": "regelt alles"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "making a plan",
+      "pt-BR": "fazer um plano",
+      "es": "hacer un plan",
+      "de": "einen Plan machen"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "pt-BR": "8h de sono",
+      "es": "8h de sueño",
+      "de": "8h Schlaf"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep clean",
+      "pt-BR": "faxina|geral",
+      "es": "limpieza|a fondo",
+      "de": "großputz"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "pt-BR": "funciona",
+    "es": "funciona",
+    "de": "wirkt"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "pt-BR": "banho gelado",
+      "es": "ducha fría",
+      "de": "kalte Dusche"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      60,
+      840,
+      170,
+      160
+     ],
+     "t": {
+      "en": "real food",
+      "pt-BR": "comida|de verdade",
+      "es": "comida real",
+      "de": "echtes Essen"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a long walk",
+      "pt-BR": "uma longa|caminhada",
+      "es": "un paseo|largo",
+      "de": "ein langer|Spaziergang"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pt-BR": "meditação",
+      "es": "meditación",
+      "de": "Meditation"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "pt-BR": "ajuda",
+    "es": "ayuda",
+    "de": "hilft"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "pt-BR": "musculação",
+      "es": "pesas",
+      "de": "Krafttraining"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "pt-BR": "ler",
+      "es": "leer",
+      "de": "lesen"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "pt-BR": "água",
+      "es": "beber agua",
+      "de": "Wasser trinken"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pt-BR": "cozinhar",
+      "es": "cocinar",
+      "de": "Kochen"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "pt-BR": "pouco",
+    "es": "apenas",
+    "de": "kaum"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "pt-BR": "vídeos de|motivação",
+      "es": "vídeos de|motivación",
+      "de": "Motivations-|videos"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      658,
+      1086,
+      76,
+      94
+     ],
+     "t": {
+      "en": "buying a planner",
+      "pt-BR": "comprar|uma agenda",
+      "es": "comprar una agenda",
+      "de": "Planer kaufen"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "pt-BR": "café",
+      "es": "café",
+      "de": "Kaffee"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "hype playlist",
+      "pt-BR": "playlist|pra animar",
+      "es": "playlist motivadora",
+      "de": "Hype-Playlist"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "chaos",
+    "pt-BR": "caos",
+    "es": "caos",
+    "de": "Chaos"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "pt-BR": "dormir|até tarde",
+      "es": "dormir de más",
+      "de": "ausschlafen"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "takeout|again",
+      "pt-BR": "delivery|de novo",
+      "es": "pedir comida|otra vez",
+      "de": "schon wieder|takeaway"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "pt-BR": "games|o dia todo",
+      "es": "gaming|todo el día",
+      "de": "Gaming|den ganzen Tag"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "pt-BR": "ver curtidas",
+      "es": "mirar likes",
+      "de": "Likes|checken"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "rock bottom",
+   "pt-BR": "fundo do poço",
+   "es": "tocar fondo",
+   "de": "Tiefpunkt"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "es": "scroll infinito",
+     "de": "Doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pt-BR": "reels na cama",
+     "es": "reels en la cama",
+     "de": "Reels im Bett"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pt-BR": "apps de aposta",
+     "es": "apps de apuestas",
+     "de": "Wett-Apps"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "es": "tu opción|(comenta)",
+     "de": "deine Wahl|(kommentiere)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 30/11 : full test, accroche « how to X », thème remettre sa vie en ordre. Langues en, pt-BR, es, de ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

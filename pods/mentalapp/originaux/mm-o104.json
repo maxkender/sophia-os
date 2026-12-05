@@ -1,0 +1,527 @@
+{
+ "id": "mm-o104",
+ "titre": "How to wake up early",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to wake up early, ranked by what actually works #wakeupearly #mentalmaxxing #tierlist #morningroutine",
+  "it": "come svegliarsi presto, in base a cosa funziona #svegliapresto #mentalmaxxing #tierlist #routinemattutina",
+  "pt-BR": "como acordar cedo, pelo que funciona de verdade #acordarcedo #mentalmaxxing #tierlist #rotinadamanha",
+  "de": "so stehst du früh auf, nach Wirkung gerankt #frühaufstehen #mentalmaxxing #tierlist #morgenroutine"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/5",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "how to wake up",
+   "it": "come svegliarsi",
+   "pt-BR": "como acordar",
+   "de": "so stehst du"
+  },
+  "gros": {
+   "en": "early",
+   "it": "presto",
+   "pt-BR": "cedo",
+   "de": "früh auf"
+  },
+  "bas": {
+   "en": "(for real)",
+   "it": "(davvero)",
+   "pt-BR": "(de verdade)",
+   "de": "(wirklich)"
+  },
+  "edition": {
+   "en": "5am edition",
+   "it": "edizione 5am",
+   "pt-BR": "edição 5am",
+   "de": "5-Uhr-Edition"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my method",
+  "it": "vota il mio metodo",
+  "pt-BR": "avalia meu método",
+  "de": "bewerte meine Methode"
+ },
+ "pied": {
+  "en": "what time did you wake up today?",
+  "it": "a che ora ti sei svegliato oggi?",
+  "pt-BR": "que horas você acordou hoje?",
+  "de": "wann bist du heute aufgestanden?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "wakes you up",
+    "it": "ti sveglia",
+    "pt-BR": "te acorda",
+    "de": "weckt dich"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "an early night",
+      "it": "andare a letto presto",
+      "pt-BR": "dormir cedo",
+      "de": "früh schlafen"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone out|of the room",
+      "it": "telefono fuori|dalla stanza",
+      "pt-BR": "celular fora|do quarto",
+      "de": "Handy raus|aus dem Zimmer"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "same bedtime",
+      "it": "stesso orario|a letto",
+      "pt-BR": "mesmo horário|de dormir",
+      "de": "gleiche|Schlafenszeit"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "it": "funziona",
+    "pt-BR": "funciona",
+    "de": "wirkt"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sunlight",
+      "it": "sole",
+      "pt-BR": "sol",
+      "de": "Sonne"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "it": "doccia fredda",
+      "pt-BR": "banho gelado",
+      "de": "kalte Dusche"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "fixed alarm",
+      "it": "sveglia fissa",
+      "pt-BR": "alarme fixo",
+      "de": "feste|Weckzeit"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water first",
+      "it": "prima l’acqua",
+      "pt-BR": "água primeiro",
+      "de": "zuerst Wasser"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "it": "aiuta",
+    "pt-BR": "ajuda",
+    "de": "hilft"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "it": "un caffè",
+      "pt-BR": "um café",
+      "de": "ein Kaffee"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "it": "stretching",
+      "pt-BR": "alongamento",
+      "de": "dehnen"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "it": "scrivere",
+      "pt-BR": "diário",
+      "de": "Journaling"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a short walk",
+      "it": "una breve|camminata",
+      "pt-BR": "uma caminhada|curta",
+      "de": "kurz gehen"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "it": "poco",
+    "pt-BR": "pouco",
+    "de": "kaum"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "it": "un podcast",
+      "pt-BR": "um podcast",
+      "de": "ein Podcast"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "it": "musica",
+      "pt-BR": "música",
+      "de": "Musik"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "it": "video|motivazionali",
+      "pt-BR": "vídeos de|motivação",
+      "de": "Motivations-|videos"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "it": "tè",
+      "pt-BR": "um chá",
+      "de": "tee"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "snooze trap",
+    "it": "trappola snooze",
+    "pt-BR": "armadilha soneca",
+    "de": "Snooze-Falle"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "it": "zucchero",
+      "pt-BR": "açúcar",
+      "de": "Zucker"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "it": "spuntino|tardivo",
+      "pt-BR": "lanche|de madrugada",
+      "de": "später Snack"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|till 2am",
+      "it": "gaming|fino alle 2",
+      "pt-BR": "games|até as 2h",
+      "de": "Gaming|bis 2 Uhr"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "it": "un episodio",
+      "pt-BR": "um episódio",
+      "de": "eine Folge"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "noon wake-up",
+   "it": "sveglia a mezzogiorno",
+   "pt-BR": "acordar meio-dia",
+   "de": "Aufstehen um 12"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "it": "scrollare alle 3",
+     "pt-BR": "scroll às 3h",
+     "de": "Scrollen um 3"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "it": "reel a letto",
+     "pt-BR": "reels na cama",
+     "de": "Reels im Bett"
+    }
+   },
+   {
+    "src": "7690401294120389889/2",
+    "boite": [
+     54,
+     866,
+     146,
+     106
+    ],
+    "t": {
+     "en": "late coffee",
+     "it": "caffè la sera",
+     "pt-BR": "café tarde",
+     "de": "Kaffee am Abend"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "de": "deine Wahl|(kommentiere)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 26/11 : full test, accroche « how to X », thème lever tôt. Langues en, it, pt-BR, de ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

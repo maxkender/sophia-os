@@ -11,7 +11,10 @@
   "tr": "dopamin vuruşları, gerçekten ucuza #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "doses de dopamina, da real à barata #dopamine #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "strzały dopaminy, od prawdziwych do tanich #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
-  "hu": "dopaminlöketek, a valóditól az olcsóig #mentalmaxxing #dopamin #tierlist #önfejlesztés"
+  "hu": "dopaminlöketek, a valóditól az olcsóig #mentalmaxxing #dopamin #tierlist #önfejlesztés",
+  "hr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "ro": "doze de dopamină, de la reale la ieftine #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "image": {
@@ -32,7 +35,10 @@
    "tr": "tier list:",
    "pt-BR": "tier list das",
    "pl": "tier list:",
-   "hu": "tier list:"
+   "hu": "tier list:",
+   "hr": "tier list:",
+   "ro": "tier list:",
+   "sr": "tier lista:"
   },
   "gros": {
    "en": "Dopamine",
@@ -43,7 +49,10 @@
    "tr": "dopamin",
    "pt-BR": "doses de",
    "pl": "strzały",
-   "hu": "dopamin"
+   "hu": "dopamin",
+   "hr": "Dopaminski",
+   "ro": "Doze",
+   "sr": "Dopaminski"
   },
   "bas": {
    "en": "hits",
@@ -54,7 +63,48 @@
    "tr": "vuruşları",
    "pt-BR": "dopamina",
    "pl": "dopaminy",
-   "hu": "löketek"
+   "hu": "löketek",
+   "hr": "udari",
+   "ro": "de dopamină",
+   "sr": "udari"
+  },
+  "par_langue": {
+   "hr": {
+    "image": {
+     "src": "7699644186470976786/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "sr": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
   }
  },
  "titre_tableau": {
@@ -66,7 +116,10 @@
   "tr": "aksini kanıtla",
   "pt-BR": "me prova o contrário",
   "pl": "udowodnij, że się mylę",
-  "hu": "cáfolj meg"
+  "hu": "cáfolj meg",
+  "hr": "dokaži da griješim",
+  "ro": "dovedește că greșesc",
+  "sr": "dokaži da grešim"
  },
  "pied": {
   "en": "what’s your cheapest hit?",
@@ -77,7 +130,10 @@
   "tr": "en ucuz vuruşun ne?",
   "pt-BR": "qual sua dose mais barata?",
   "pl": "twój najtańszy strzał?",
-  "hu": "mi a legolcsóbb löketed?"
+  "hu": "mi a legolcsóbb löketed?",
+  "hr": "koji je tvoj najjeftiniji udar?",
+  "ro": "care e doza ta cea mai ieftină?",
+  "sr": "koji ti je najjeftiniji udar?"
  },
  "rangs": [
   {
@@ -93,7 +149,10 @@
     "tr": "hak edilmiş, kalıcı",
     "pt-BR": "merecido, dura",
     "pl": "zasłużone, trwałe",
-    "hu": "kiérdemelt, tartós"
+    "hu": "kiérdemelt, tartós",
+    "hr": "zasluženo, traje",
+    "ro": "câștigat, durează",
+    "sr": "zasluženo, traje"
    },
    "cases": [
     {
@@ -113,7 +172,10 @@
       "tr": "rekorunu|kırmak",
       "pt-BR": "bater|seu recorde",
       "pl": "pobicie|rekordu",
-      "hu": "megdönteni|a rekordod"
+      "hu": "megdönteni|a rekordod",
+      "hr": "oboriti|svoj PR",
+      "ro": "să-ți bați|PR-ul",
+      "sr": "oboriti|svoj PR"
      }
     },
     {
@@ -133,7 +195,10 @@
       "tr": "kitap|bitirmek",
       "pt-BR": "terminar|um livro",
       "pl": "skończona|książka",
-      "hu": "kiolvasni|egy könyvet"
+      "hu": "kiolvasni|egy könyvet",
+      "hr": "dovršiti|knjigu",
+      "ro": "să termini|o carte",
+      "sr": "završiti|knjigu"
      }
     },
     {
@@ -153,7 +218,10 @@
       "tr": "dışarıda|bir gün",
       "pt-BR": "um dia|ao ar livre",
       "pl": "dzień|na dworze",
-      "hu": "egy nap|a szabadban"
+      "hu": "egy nap|a szabadban",
+      "hr": "dan|vani",
+      "ro": "o zi|afară",
+      "sr": "dan|napolju"
      }
     },
     {
@@ -174,7 +242,10 @@
     "tr": "güçlü",
     "pt-BR": "forte",
     "pl": "mocne",
-    "hu": "erős"
+    "hu": "erős",
+    "hr": "jako",
+    "ro": "puternic",
+    "sr": "jako"
    },
    "cases": [
     {
@@ -194,7 +265,10 @@
       "tr": "gerçek yemek|yapmak",
       "pt-BR": "cozinhar|de verdade",
       "pl": "gotowanie|prawdziwego obiadu",
-      "hu": "igazi kaját|főzni"
+      "hu": "igazi kaját|főzni",
+      "hr": "skuhati|pravi obrok",
+      "ro": "să gătești|o masă reală",
+      "sr": "skuvati|pravi obrok"
      }
     },
     {
@@ -214,7 +288,10 @@
       "tr": "soğuk duş",
       "pt-BR": "banho gelado",
       "pl": "zimny prysznic",
-      "hu": "hideg zuhany"
+      "hu": "hideg zuhany",
+      "hr": "hladni tuš",
+      "ro": "duș rece",
+      "sr": "hladan tuš"
      }
     },
     {
@@ -234,7 +311,10 @@
       "tr": "satrançta|kazanmak",
       "pt-BR": "ganhar|no xadrez",
       "pl": "wygrana|w szachy",
-      "hu": "nyerni|sakkban"
+      "hu": "nyerni|sakkban",
+      "hr": "pobjeda|u šahu",
+      "ro": "să câștigi|la șah",
+      "sr": "pobeda|u šahu"
      }
     },
     {
@@ -254,7 +334,10 @@
       "tr": "derin çalışma",
       "pt-BR": "trabalho|focado",
       "pl": "deep work",
-      "hu": "fókuszmunka"
+      "hu": "fókuszmunka",
+      "hr": "duboki rad",
+      "ro": "muncă|profundă",
+      "sr": "duboki rad"
      }
     }
    ]
@@ -272,7 +355,10 @@
     "tr": "sağlam",
     "pt-BR": "sólido",
     "pl": "solidne",
-    "hu": "stabil"
+    "hu": "stabil",
+    "hr": "solidno",
+    "ro": "solid",
+    "sr": "solidno"
    },
    "cases": [
     {
@@ -292,7 +378,10 @@
       "tr": "tam bir albüm",
       "pt-BR": "um álbum inteiro",
       "pl": "cały album",
-      "hu": "egy teljes album"
+      "hu": "egy teljes album",
+      "hr": "cijeli album",
+      "ro": "un album|întreg",
+      "sr": "ceo album"
      }
     },
     {
@@ -312,7 +401,10 @@
       "tr": "güneş",
       "pt-BR": "sol",
       "pl": "słońce",
-      "hu": "napfény"
+      "hu": "napfény",
+      "hr": "sunce",
+      "ro": "lumina|soarelui",
+      "sr": "sunce"
      }
     },
     {
@@ -332,7 +424,10 @@
       "tr": "evcil hayvanla|vakit",
       "pt-BR": "tempo com|um pet",
       "pl": "czas|ze zwierzakiem",
-      "hu": "idő a|háziállattal"
+      "hu": "idő a|háziállattal",
+      "hr": "vrijeme|s ljubimcem",
+      "ro": "timp cu|animalul tău",
+      "sr": "vreme|sa ljubimcem"
      }
     },
     {
@@ -352,7 +447,10 @@
       "tr": "iyi uyku",
       "pt-BR": "dormir bem",
       "pl": "dobry sen",
-      "hu": "jó alvás"
+      "hu": "jó alvás",
+      "hr": "dobar san",
+      "ro": "somn bun",
+      "sr": "dobar san"
      }
     }
    ]
@@ -370,7 +468,10 @@
     "tr": "ödünç",
     "pt-BR": "emprestado",
     "pl": "pożyczone",
-    "hu": "kölcsönvett"
+    "hu": "kölcsönvett",
+    "hr": "posuđeno",
+    "ro": "împrumutat",
+    "sr": "pozajmljeno"
    },
    "cases": [
     {
@@ -390,7 +491,10 @@
       "tr": "kahve",
       "pt-BR": "café",
       "pl": "kawa",
-      "hu": "kávé"
+      "hu": "kávé",
+      "hr": "kava",
+      "ro": "cafea",
+      "sr": "kafa"
      }
     },
     {
@@ -410,7 +514,10 @@
       "tr": "bir film",
       "pt-BR": "um filme",
       "pl": "film",
-      "hu": "egy film"
+      "hu": "egy film",
+      "hr": "film",
+      "ro": "un film",
+      "sr": "film"
      }
     },
     {
@@ -430,16 +537,19 @@
       "tr": "alışveriş",
       "pt-BR": "compras",
       "pl": "zakupy",
-      "hu": "vásárlás"
+      "hu": "vásárlás",
+      "hr": "šoping",
+      "ro": "shopping",
+      "sr": "šoping"
      }
     },
     {
-     "src": "7685931101587623186/2",
+     "src": "7701153376846826760/1",
      "boite": [
-      731,
-      873,
-      69,
-      117
+      885,
+      658,
+      115,
+      122
      ],
      "t": {
       "en": "pre-workout|pills",
@@ -450,7 +560,10 @@
       "tr": "antrenman öncesi|hap",
       "pt-BR": "pré-treino",
       "pl": "przedtreningówka",
-      "hu": "pre-workout|tabletták"
+      "hu": "pre-workout|tabletták",
+      "hr": "pre-workout|tablete",
+      "ro": "pastile|pre-workout",
+      "sr": "pre-workout|tablete"
      }
     }
    ]
@@ -468,7 +581,10 @@
     "tr": "ucuz",
     "pt-BR": "barato",
     "pl": "tanie",
-    "hu": "olcsó"
+    "hu": "olcsó",
+    "hr": "jeftino",
+    "ro": "ieftin",
+    "sr": "jeftino"
    },
    "cases": [
     {
@@ -488,7 +604,10 @@
       "tr": "abur cubur",
       "pt-BR": "junk food",
       "pl": "śmieciowe żarcie",
-      "hu": "szemétkaja"
+      "hu": "szemétkaja",
+      "hr": "brza hrana",
+      "ro": "junk food",
+      "sr": "brza hrana"
      }
     },
     {
@@ -508,7 +627,10 @@
       "tr": "beğeniler",
       "pt-BR": "likes",
       "pl": "lajki",
-      "hu": "lájkok"
+      "hu": "lájkok",
+      "hr": "lajkovi",
+      "ro": "like-uri",
+      "sr": "lajkovi"
      }
     },
     {
@@ -528,7 +650,10 @@
       "tr": "oyun",
       "pt-BR": "games",
       "pl": "granie",
-      "hu": "gaming"
+      "hu": "gaming",
+      "hr": "gaming",
+      "ro": "gaming",
+      "sr": "gejming"
      }
     },
     {
@@ -548,7 +673,10 @@
       "tr": "otomatik|oynatma",
       "pt-BR": "autoplay",
       "pl": "autoplay",
-      "hu": "autoplay"
+      "hu": "autoplay",
+      "hr": "autoplay",
+      "ro": "autoplay",
+      "sr": "autoplay"
      }
     }
    ]
@@ -567,7 +695,10 @@
    "tr": "seni tüketir",
    "pt-BR": "te esgota",
    "pl": "drenuje cię",
-   "hu": "lemerít"
+   "hu": "lemerít",
+   "hr": "iscrpljuje te",
+   "ro": "te stoarce",
+   "sr": "iscrpljuje te"
   },
   "cases": [
    {
@@ -587,7 +718,10 @@
      "tr": "bitmeyen reels",
      "pt-BR": "reels infinitos",
      "pl": "reels bez końca",
-     "hu": "végtelen reels"
+     "hu": "végtelen reels",
+     "hr": "beskonačni|reelsi",
+     "ro": "reels-uri|la nesfârșit",
+     "sr": "beskrajni rilsovi"
     }
    },
    {
@@ -607,7 +741,10 @@
      "tr": "bahis uygulamaları",
      "pt-BR": "apps de aposta",
      "pl": "bukmacherka",
-     "hu": "fogadási appok"
+     "hu": "fogadási appok",
+     "hr": "kladioničke|aplikacije",
+     "ro": "aplicații|de pariuri",
+     "sr": "kladioničke apke"
     }
    },
    {
@@ -627,7 +764,10 @@
      "tr": "gece 3’te scroll",
      "pt-BR": "scroll às 3h",
      "pl": "scroll|o 3 w nocy",
-     "hu": "scrollozás|hajnali 3-kor"
+     "hu": "scrollozás|hajnali 3-kor",
+     "hr": "skrolanje|u 3 ujutro",
+     "ro": "scroll|la 3 noaptea",
+     "sr": "skrolovanje u 3 ujutru"
     }
    },
    {
@@ -647,10 +787,13 @@
      "tr": "senin seçimin|(yorum yap)",
      "pt-BR": "sua opção|(comenta)",
      "pl": "twój typ|(skomentuj)",
-     "hu": "a te tipped|(kommenteld)"
+     "hu": "a te tipped|(kommenteld)",
+     "hr": "tvoj izbor|(komentiraj)",
+     "ro": "opțiunea ta|(comentează)",
+     "sr": "tvoj izbor|(komentariši)"
     }
    }
   ]
  },
- "notes": "routine du 29/10 : la seule livraison du jour sur la famille tier list (point 6), thème dopamine (le remake « Dopamine sources pt3 » est à 5 915 vues en es). cta B : élément UnSwipe en dernière case du S+. Couverture : le scanner de cerveau violet de la banque."
+ "notes": "routine du 29/10 : la seule livraison du jour sur la famille tier list (point 6), thème dopamine (le remake « Dopamine sources pt3 » est à 5 915 vues en es). cta B : élément UnSwipe en dernière case du S+. Couverture : le scanner de cerveau violet de la banque. Rattrapage du 24/11 : hr, ro (langues ouvertes le 24/11, textes traduits par un sous-agent puis relus sur la planche)."
 }

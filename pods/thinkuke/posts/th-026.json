@@ -1,0 +1,463 @@
+{
+ "id": "th-026",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who always have something to say)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who always have something to say",
+  "sr": "5 neobičnih navika ljudi koji uvek imaju šta da kažu",
+  "hu": "azok 5 különös szokása, akiknek mindig van mit mondaniuk",
+  "it": "5 abitudini di nicchia di chi ha sempre qualcosa da dire",
+  "ro": "5 obiceiuri de nișă ale celor care au mereu ceva de spus",
+  "de": "5 ungewöhnliche Gewohnheiten guter Erzähler",
+  "tr": "anlatacak hep bir şeyi olan insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kam vienmēr ir ko teikt",
+  "pt-BR": "5 hábitos de nicho de quem sempre tem algo a dizer",
+  "sk": "5 netypických zvykov ľudí, ktorí majú vždy čo povedať",
+  "cs": "5 netypických zvyků lidí, kteří mají vždycky co říct",
+  "hr": "5 neobičnih navika ljudi koji uvijek imaju što reći",
+  "lt": "5 neįprasti žmonių, kurie visada turi ką pasakyti, įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy zawsze mają coś do powiedzenia"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (5/12) dans la famille prouvée « N niche habits of … », variante neuve « people who always have something to say ». Habitudes à nous. Source : la Joconde volée au Louvre en août 1911 par Vincenzo Peruggia, retrouvée à Florence en 1913 ; le vol l'a rendue mondialement célèbre (musée du Louvre ; Encyclopaedia Britannica, « Mona Lisa »). Artura en dernière habitude (« the story behind a famous painting »). 14 langues traduites à la main (5/12).",
+ "oeuvres": {
+  "images/oeuvres/toilette-ter-borch.jpg": {
+   "musee": "The Met",
+   "id": "435718",
+   "titre": "A Young Woman at Her Toilet with a Maid",
+   "artiste": "Gerard ter Borch the Younger",
+   "date": "ca. 1650–51",
+   "url": "https://www.metmuseum.org/art/collection/search/435718"
+  },
+  "images/oeuvres/sevrage-veaux.jpg": {
+   "musee": "The Met",
+   "id": "435703",
+   "titre": "Weaning the Calves",
+   "artiste": "Rosa Bonheur",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/435703"
+  },
+  "images/oeuvres/vue-ornans.jpg": {
+   "musee": "The Met",
+   "id": "436025",
+   "titre": "View of Ornans",
+   "artiste": "Gustave Courbet",
+   "date": "probably mid-1850s",
+   "url": "https://www.metmuseum.org/art/collection/search/436025"
+  },
+  "images/oeuvres/portrait-femme-fantin.jpg": {
+   "musee": "The Met",
+   "id": "436295",
+   "titre": "Portrait of a Woman",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1885",
+   "url": "https://www.metmuseum.org/art/collection/search/436295"
+  },
+  "images/oeuvres/chemin-morvan.jpg": {
+   "musee": "The Met",
+   "id": "459103",
+   "titre": "The Rocky Path in the Morvan (Chemin des roches dans le Morvan)",
+   "artiste": "Henri-Joseph Harpignies",
+   "date": "1869",
+   "url": "https://www.metmuseum.org/art/collection/search/459103"
+  },
+  "images/oeuvres/autoportrait-hals.jpg": {
+   "musee": "The Met",
+   "id": "436627",
+   "titre": "Frans Hals (1582/83–1666)",
+   "artiste": "Frans Hals",
+   "date": "probably 1650s",
+   "url": "https://www.metmuseum.org/art/collection/search/436627"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/toilette-ter-borch.jpg",
+   "en": {
+    "titre": "5 niche habits of people who\nalways have something to say",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika ljudi\nkoji uvek imaju šta da kažu",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "azok 5 különös szokása,\nakiknek mindig van mit mondaniuk",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia di chi\nha sempre qualcosa da dire",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă ale celor\ncare au mereu ceva de spus",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\nguter Erzähler",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "anlatacak hep bir şeyi olan\ninsanların 5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi cilvēkiem,\nkam vienmēr ir ko teikt",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho de quem\nsempre tem algo a dizer",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov ľudí,\nktorí majú vždy čo povedať",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků lidí,\nkteří mají vždycky co říct",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika ljudi\nkoji uvijek imaju što reći",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti žmonių, kurie\nvisada turi ką pasakyti, įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków ludzi,\nktórzy zawsze mają coś do powiedzenia",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/sevrage-veaux.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one fact to retell",
+    "texte": "each morning they read one surprising fact and tell it to someone before the day ends. retelling it is what makes it theirs."
+   },
+   "sr": {
+    "titre": "jedna činjenica za prepričati",
+    "texte": "svakog jutra pročitaju jednu iznenađujuću činjenicu i ispričaju je nekome pre kraja dana. tek kad je prepričaju, postaje njihova."
+   },
+   "hu": {
+    "titre": "egy tény, amit továbbmesélnek",
+    "texte": "minden reggel elolvasnak egy meglepő tényt, és még aznap elmesélik valakinek. attól lesz az övék, hogy továbbadják."
+   },
+   "it": {
+    "titre": "un fatto da raccontare",
+    "texte": "ogni mattina leggono un fatto sorprendente e lo raccontano a qualcuno prima di sera. è raccontarlo che lo rende loro."
+   },
+   "ro": {
+    "titre": "un fapt de povestit",
+    "texte": "în fiecare dimineață citesc un fapt surprinzător și îl povestesc cuiva până la finalul zilei. povestindu-l, devine al lor."
+   },
+   "de": {
+    "titre": "ein Fakt zum Weitererzählen",
+    "texte": "jeden Morgen lesen sie einen überraschenden Fakt und erzählen ihn vor Tagesende jemandem. erst durchs Weitererzählen gehört er ihnen."
+   },
+   "tr": {
+    "titre": "anlatılacak bir bilgi",
+    "texte": "her sabah şaşırtıcı bir bilgi okur ve gün bitmeden birine anlatırlar. onu kendilerinin yapan, anlatmaktır."
+   },
+   "lv": {
+    "titre": "viens fakts, ko pārstāstīt",
+    "texte": "katru rītu viņi izlasa vienu pārsteidzošu faktu un līdz vakaram kādam to izstāsta. tieši pārstāstot tas kļūst par viņu pašu."
+   },
+   "pt-BR": {
+    "titre": "um fato para recontar",
+    "texte": "toda manhã eles leem um fato surpreendente e contam para alguém antes do fim do dia. é recontando que ele vira deles."
+   },
+   "sk": {
+    "titre": "jeden fakt na prerozprávanie",
+    "texte": "každé ráno si prečítajú jeden prekvapivý fakt a do večera ho niekomu povedia. až keď ho prerozprávajú, stane sa ich."
+   },
+   "cs": {
+    "titre": "jeden fakt k převyprávění",
+    "texte": "každé ráno si přečtou jeden překvapivý fakt a do večera ho někomu povědí. až když ho převyprávějí, stane se jejich."
+   },
+   "hr": {
+    "titre": "jedna činjenica za prepričati",
+    "texte": "svako jutro pročitaju jednu iznenađujuću činjenicu i ispričaju je nekome prije kraja dana. tek kad je prepričaju, postaje njihova."
+   },
+   "lt": {
+    "titre": "vienas faktas papasakoti",
+    "texte": "kiekvieną rytą jie perskaito vieną stebinantį faktą ir iki vakaro kam nors jį papasakoja. tik papasakotas jis tampa jų."
+   },
+   "pl": {
+    "titre": "jeden fakt do opowiedzenia",
+    "texte": "każdego ranka czytają jeden zaskakujący fakt i do wieczora opowiadają go komuś. dopiero opowiedziany staje się ich."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/vue-ornans.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one moment, not a list",
+    "texte": "asked about their weekend, they don't list what they did. they tell one small moment, with a detail. people remember moments."
+   },
+   "sr": {
+    "titre": "jedan trenutak, a ne spisak",
+    "texte": "kad ih pitaš za vikend, ne nabrajaju šta su radili. ispričaju jedan mali trenutak, s jednim detaljem. ljudi pamte trenutke."
+   },
+   "hu": {
+    "titre": "egy pillanat, nem lista",
+    "texte": "ha a hétvégéjükről kérdezed őket, nem sorolják fel, mit csináltak. elmesélnek egy apró pillanatot egy részlettel. az emberek pillanatokra emlékeznek."
+   },
+   "it": {
+    "titre": "un momento, non un elenco",
+    "texte": "se chiedi del loro weekend, non elencano cosa hanno fatto. raccontano un piccolo momento, con un dettaglio. la gente ricorda i momenti."
+   },
+   "ro": {
+    "titre": "un moment, nu o listă",
+    "texte": "întrebați despre weekend, nu înșiră ce au făcut. povestesc un singur moment mic, cu un detaliu. oamenii țin minte momentele."
+   },
+   "de": {
+    "titre": "ein Moment statt einer Liste",
+    "texte": "fragt man sie nach dem Wochenende, zählen sie nicht auf, was sie gemacht haben. sie erzählen einen kleinen Moment mit einem Detail. an Momente erinnert man sich."
+   },
+   "tr": {
+    "titre": "bir liste değil, bir an",
+    "texte": "hafta sonlarını sorduğunda ne yaptıklarını sıralamazlar. bir ayrıntıyla küçük bir anı anlatırlar. insanlar anları hatırlar."
+   },
+   "lv": {
+    "titre": "viens mirklis, nevis saraksts",
+    "texte": "jautāti par nedēļas nogali, viņi neuzskaita, ko darīja. viņi izstāsta vienu mazu mirkli ar kādu detaļu. cilvēki atceras mirkļus."
+   },
+   "pt-BR": {
+    "titre": "um momento, não uma lista",
+    "texte": "quando perguntam do fim de semana, eles não listam o que fizeram. contam um momento pequeno, com um detalhe. as pessoas lembram de momentos."
+   },
+   "sk": {
+    "titre": "jeden moment, nie zoznam",
+    "texte": "keď sa ich spýtaš na víkend, nevymenúvajú, čo robili. povedia jeden malý moment s detailom. ľudia si pamätajú momenty."
+   },
+   "cs": {
+    "titre": "jeden okamžik, ne seznam",
+    "texte": "když se jich zeptáš na víkend, nevyjmenovávají, co dělali. řeknou jeden malý okamžik s detailem. lidé si pamatují okamžiky."
+   },
+   "hr": {
+    "titre": "jedan trenutak, a ne popis",
+    "texte": "kad ih pitaš za vikend, ne nabrajaju što su radili. ispričaju jedan mali trenutak, s jednim detaljem. ljudi pamte trenutke."
+   },
+   "lt": {
+    "titre": "viena akimirka, ne sąrašas",
+    "texte": "paklausti apie savaitgalį, jie neišvardija, ką veikė. jie papasakoja vieną mažą akimirką su detale. žmonės prisimena akimirkas."
+   },
+   "pl": {
+    "titre": "jedna chwila, nie lista",
+    "texte": "zapytani o weekend, nie wyliczają, co robili. opowiadają jedną małą chwilę ze szczegółem. ludzie pamiętają chwile."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/portrait-femme-fantin.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the best-part question",
+    "texte": "instead of how was it, they ask what was the best part. people light up, and the conversation goes somewhere real."
+   },
+   "sr": {
+    "titre": "pitanje o najboljem delu",
+    "texte": "umesto kako je bilo, pitaju šta je bilo najbolje. ljudi se ozare, a razgovor ode negde stvarno."
+   },
+   "hu": {
+    "titre": "a legjobb rész kérdés",
+    "texte": "a milyen volt helyett azt kérdezik, mi volt a legjobb része. az emberek felragyognak, és a beszélgetés valódi irányt vesz."
+   },
+   "it": {
+    "titre": "la domanda sulla parte migliore",
+    "texte": "invece di com'è andata, chiedono qual è stata la parte migliore. la gente si illumina e la conversazione va da qualche parte di vero."
+   },
+   "ro": {
+    "titre": "întrebarea despre partea cea mai bună",
+    "texte": "în loc de cum a fost, întreabă care a fost partea cea mai bună. oamenii se luminează, iar conversația ajunge undeva cu adevărat."
+   },
+   "de": {
+    "titre": "die Frage nach dem Besten",
+    "texte": "statt wie war's fragen sie, was das Beste daran war. die Leute strahlen, und das Gespräch wird echt."
+   },
+   "tr": {
+    "titre": "en güzel kısım sorusu",
+    "texte": "nasıldı yerine, en güzel kısmı neydi diye sorarlar. insanların yüzü aydınlanır ve sohbet gerçek bir yere gider."
+   },
+   "lv": {
+    "titre": "jautājums par labāko daļu",
+    "texte": "kā gāja vietā viņi jautā, kas bija labākais. cilvēki iemirdzas, un saruna aiziet kaut kur pa īstam."
+   },
+   "pt-BR": {
+    "titre": "a pergunta da melhor parte",
+    "texte": "em vez de como foi, eles perguntam qual foi a melhor parte. as pessoas se iluminam, e a conversa vai para algum lugar de verdade."
+   },
+   "sk": {
+    "titre": "otázka na najlepšiu časť",
+    "texte": "namiesto aké to bolo sa pýtajú, čo bolo najlepšie. ľudia sa rozžiaria a rozhovor sa dostane niekam naozaj."
+   },
+   "cs": {
+    "titre": "otázka na nejlepší část",
+    "texte": "místo jaké to bylo se ptají, co bylo nejlepší. lidé se rozzáří a rozhovor se dostane někam doopravdy."
+   },
+   "hr": {
+    "titre": "pitanje o najboljem dijelu",
+    "texte": "umjesto kako je bilo, pitaju što je bilo najbolje. ljudi zablistaju, a razgovor ode negdje stvarno."
+   },
+   "lt": {
+    "titre": "klausimas apie geriausią dalį",
+    "texte": "vietoj kaip buvo jie klausia, kas buvo geriausia. žmonės nušvinta, ir pokalbis nueina kur nors tikro."
+   },
+   "pl": {
+    "titre": "pytanie o najlepszą część",
+    "texte": "zamiast jak było, pytają, co było najlepsze. ludzie się rozpromieniają, a rozmowa idzie gdzieś naprawdę."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/chemin-morvan.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "opinions on small things",
+    "texte": "a favourite bridge in their city, the best font, the right way to make toast, each with a reason. small opinions start the best conversations."
+   },
+   "sr": {
+    "titre": "mišljenje o sitnicama",
+    "texte": "omiljeni most u gradu, najbolji font, pravi način da se napravi tost, i za sve to razlog. mala mišljenja pokreću najbolje razgovore."
+   },
+   "hu": {
+    "titre": "véleménye apróságokról",
+    "texte": "kedvenc híd a városban, a legjobb betűtípus, a pirítós helyes elkészítése, mindegyikhez egy indoklás. a kis vélemények indítják a legjobb beszélgetéseket."
+   },
+   "it": {
+    "titre": "opinioni sulle piccole cose",
+    "texte": "il ponte preferito della loro città, il font migliore, il modo giusto di fare il toast, ognuno con un motivo. le piccole opinioni aprono le conversazioni migliori."
+   },
+   "ro": {
+    "titre": "păreri despre lucruri mici",
+    "texte": "podul preferat din oraș, cel mai bun font, felul corect de a face pâine prăjită, fiecare cu un motiv. părerile mici pornesc cele mai bune conversații."
+   },
+   "de": {
+    "titre": "Meinungen zu kleinen Dingen",
+    "texte": "die liebste Brücke der Stadt, die beste Schrift, der richtige Toast, jeweils mit Begründung. kleine Meinungen starten die besten Gespräche."
+   },
+   "tr": {
+    "titre": "küçük şeyler hakkında fikirler",
+    "texte": "şehirlerindeki en sevdikleri köprü, en iyi yazı tipi, tostun doğru yapılışı, her birinin bir nedeni var. küçük fikirler en iyi sohbetleri başlatır."
+   },
+   "lv": {
+    "titre": "viedoklis par sīkumiem",
+    "texte": "mīļākais tilts pilsētā, labākais fonts, pareizais grauzdiņu pagatavošanas veids, katram savs iemesls. mazi viedokļi aizsāk labākās sarunas."
+   },
+   "pt-BR": {
+    "titre": "opiniões sobre coisas pequenas",
+    "texte": "a ponte favorita da cidade, a melhor fonte, o jeito certo de fazer torrada, cada um com um motivo. opiniões pequenas puxam as melhores conversas."
+   },
+   "sk": {
+    "titre": "názory na maličkosti",
+    "texte": "obľúbený most v meste, najlepšie písmo, správny spôsob, ako urobiť toast, každý s dôvodom. malé názory štartujú najlepšie rozhovory."
+   },
+   "cs": {
+    "titre": "názory na maličkosti",
+    "texte": "oblíbený most ve městě, nejlepší písmo, správný způsob, jak udělat toust, každý s důvodem. malé názory startují nejlepší rozhovory."
+   },
+   "hr": {
+    "titre": "mišljenje o sitnicama",
+    "texte": "omiljeni most u gradu, najbolji font, pravi način da se napravi tost, i za sve razlog. mala mišljenja pokreću najbolje razgovore."
+   },
+   "lt": {
+    "titre": "nuomonė apie smulkmenas",
+    "texte": "mėgstamiausias tiltas mieste, geriausias šriftas, teisingas skrebučio gaminimo būdas, kiekvienas su priežastimi. mažos nuomonės pradeda geriausius pokalbius."
+   },
+   "pl": {
+    "titre": "zdanie o drobiazgach",
+    "texte": "ulubiony most w mieście, najlepsza czcionka, właściwy sposób na tosta, każde z uzasadnieniem. małe opinie zaczynają najlepsze rozmowy."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/autoportrait-hals.jpg",
+   "en": {
+    "titre": "the story behind a famous painting",
+    "texte": "the mona lisa became world-famous after it was stolen from the louvre in 1911. one masterpiece and its story every morning, and they always have one to tell."
+   },
+   "sr": {
+    "titre": "priča iza slavne slike",
+    "texte": "mona liza je postala svetski poznata tek kad je 1911. ukradena iz luvra. jedno remek-delo i njegova priča svakog jutra, i uvek imaju šta da ispričaju."
+   },
+   "hu": {
+    "titre": "egy híres festmény története",
+    "texte": "a mona lisa akkor lett világhírű, amikor 1911-ben ellopták a louvre-ból. minden reggel egy mestermű és a története, és mindig van mit elmesélniük."
+   },
+   "it": {
+    "titre": "la storia dietro un quadro famoso",
+    "texte": "la gioconda è diventata famosa in tutto il mondo dopo essere stata rubata al louvre nel 1911. un capolavoro e la sua storia ogni mattina, e hanno sempre qualcosa da raccontare."
+   },
+   "ro": {
+    "titre": "povestea unui tablou celebru",
+    "texte": "mona lisa a devenit celebră în toată lumea după ce a fost furată din luvru în 1911. o capodoperă și povestea ei în fiecare dimineață, și au mereu ceva de povestit."
+   },
+   "de": {
+    "titre": "die Geschichte hinter einem Bild",
+    "texte": "die Mona Lisa wurde weltberühmt, nachdem sie 1911 aus dem Louvre gestohlen wurde. jeden Morgen ein Meisterwerk und seine Geschichte, und sie haben immer etwas zu erzählen."
+   },
+   "tr": {
+    "titre": "ünlü bir tablonun hikâyesi",
+    "texte": "mona lisa, 1911'de louvre'dan çalındıktan sonra dünyaca ünlü oldu. her sabah bir şaheser ve hikâyesi, ve anlatacak bir şeyleri hep olur."
+   },
+   "lv": {
+    "titre": "stāsts aiz slavenas gleznas",
+    "texte": "mona liza kļuva pasaulslavena pēc tam, kad 1911. gadā to nozaga no luvras. katru rītu viens šedevrs un tā stāsts, un viņiem vienmēr ir ko pastāstīt."
+   },
+   "pt-BR": {
+    "titre": "a história por trás de um quadro famoso",
+    "texte": "a mona lisa ficou famosa no mundo todo depois de ser roubada do louvre em 1911. uma obra-prima e a sua história toda manhã, e eles sempre têm algo para contar."
+   },
+   "sk": {
+    "titre": "príbeh slávneho obrazu",
+    "texte": "mona lisa sa stala svetoznámou, až keď ju v roku 1911 ukradli z louvru. každé ráno jedno majstrovské dielo a jeho príbeh a vždy majú čo rozprávať."
+   },
+   "cs": {
+    "titre": "příběh slavného obrazu",
+    "texte": "mona lisa se stala světově slavnou, až když ji v roce 1911 ukradli z louvru. každé ráno jedno mistrovské dílo a jeho příběh a vždycky mají co vyprávět."
+   },
+   "hr": {
+    "titre": "priča iza slavne slike",
+    "texte": "mona lisa postala je svjetski poznata tek kad je 1911. ukradena iz louvrea. jedno remek-djelo i njegova priča svako jutro, i uvijek imaju što ispričati."
+   },
+   "lt": {
+    "titre": "garsaus paveikslo istorija",
+    "texte": "mona liza išgarsėjo visame pasaulyje po to, kai 1911 m. buvo pavogta iš luvro. kiekvieną rytą vienas šedevras ir jo istorija, ir jie visada turi ką papasakoti."
+   },
+   "pl": {
+    "titre": "historia słynnego obrazu",
+    "texte": "mona lisa stała się sławna na całym świecie, gdy w 1911 roku skradziono ją z luwru. co rano jedno arcydzieło i jego historia, i zawsze mają coś do opowiedzenia."
+   }
+  }
+ ]
+}

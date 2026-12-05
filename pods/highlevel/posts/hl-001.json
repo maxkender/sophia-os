@@ -14,7 +14,8 @@
     "hu": "Hogyan legyenek pillangók a hasában az első randin.",
     "sr": "Kako da oseti leptiriće na prvom sastanku.",
     "pt-BR": "Como dar frio na barriga no primeiro encontro.",
-    "es": "Cómo darle mariposas en la primera cita."
+    "es": "Cómo darle mariposas en la primera cita.",
+    "sk": "Ako jej na prvom rande prebudiť motýle."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #firstdate #attraction ",
@@ -24,7 +25,8 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "sk": "#vztahy #radyprechlapov #randenie "
   },
   "musique": {
     "titre": "M83 Solitude",
@@ -67,6 +69,9 @@
       },
       "es": {
         "titre": "CÓMO DARLE\nMARIPOSAS EN\nLA PRIMERA CITA."
+      },
+      "sk": {
+        "titre": "AKO JEJ\nNA PRVOM RANDE\nPREBUDIŤ\nMOTÝLE."
       }
     },
     {
@@ -134,6 +139,14 @@
           "Dile: “Conozco un lugar. Jueves, a las 7.”",
           "Un plan atrae. Una pregunta es tarea."
         ]
+      },
+      "sk": {
+        "titre": "Miesto vyber sám.",
+        "paragraphes": [
+          "Nepýtaj sa:\n„Kam chceš ísť?“",
+          "Povedz: „Viem o jednom mieste. Štvrtok o 19:00.“",
+          "Plán je príťažlivý. Otázka je domáca úloha."
+        ]
       }
     },
     {
@@ -200,6 +213,14 @@
           "No en su cuerpo. En algo que ella eligió.",
           "“Ese anillo parece tener una historia.”",
           "Y deja que te la cuente."
+        ]
+      },
+      "sk": {
+        "titre": "Všimni si jeden detail.",
+        "paragraphes": [
+          "Nie jej telo. Niečo, čo si vybrala.",
+          "„Ten prsteň vyzerá, že má svoj príbeh.“",
+          "A potom ju nechaj rozprávať."
         ]
       }
     },
@@ -277,6 +298,15 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "sk": {
+        "titre": "Vedz, ako hovoriť o umení.",
+        "avant": [
+          "Vezmi ju do múzea. Zastav sa pri jednom obraze a povedz jej jeho príbeh."
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
       }
     },
     {
@@ -335,6 +365,13 @@
         "paragraphes": [
           "Boca abajo no basta. Déjalo en el bolsillo toda la noche.",
           "Lo va a notar. Todas lo notan."
+        ]
+      },
+      "sk": {
+        "titre": "Odlož mobil.",
+        "paragraphes": [
+          "Displejom dole nestačí. Nechaj ho celý večer vo vrecku.",
+          "Všimne si to. Každá si to všimne."
         ]
       }
     },
@@ -395,6 +432,13 @@
           "Vete mientras todo va bien.",
           "Escríbele una hora después:\n“Sigo pensando en esa risa.”"
         ]
+      },
+      "sk": {
+        "titre": "Ukonči to prvý.",
+        "paragraphes": [
+          "Odíď, kým je to ešte fajn.",
+          "O hodinu jej napíš:\n„Stále myslím na ten tvoj smiech.“"
+        ]
       }
     },
     {
@@ -454,6 +498,13 @@
           "No intentes impresionarla. Haz que se sienta vista.",
           "**Un niño actúa.**\n**Un hombre presta atención.**"
         ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Nesnaž sa ju ohúriť. Nech sa cíti videná.",
+          "**Chlapec predvádza šou.**\n**Muž dáva pozor.**"
+        ]
       }
     },
     {
@@ -496,6 +547,11 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
       }
     }
   ]

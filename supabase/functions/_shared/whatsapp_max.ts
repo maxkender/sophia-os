@@ -9,7 +9,7 @@
 import { e164 } from "./whatsapp.ts";
 import { type ModeleV2, motsInterdits } from "./whatsapp_modeles_v2.ts";
 
-export type SourceProbleme = "audit" | "support" | "vendredi";
+export type SourceProbleme = "audit" | "support" | "vendredi" | "recap";
 
 export interface ReglageMax {
   actif: boolean;
@@ -183,6 +183,7 @@ const EMOJI_TYPE: Record<string, string> = { argent: "💸", attente: "⏳", sto
 export function emojiProbleme(source: SourceProbleme, type?: string | null): string {
   if (source === "vendredi") return "📅";
   if (source === "support") return "🆘";
+  if (source === "recap") return "🧾";
   return EMOJI_TYPE[String(type ?? "autre")] ?? "📌";
 }
 
@@ -224,3 +225,58 @@ export const MODELE_MAX_PROBLEME: ModeleV2 = {
   exemples: ["P12", "A poster has been waiting 30 hours for an answer about her payment."],
   boutons: [],
 };
+
+// ---------------------------------------------------------------------------------------------------------------
+// 05/12 (Max) : le récap support (9 h et 18 h, Paris), derrière le réglage support_recap_max (éteint par défaut)
+// ---------------------------------------------------------------------------------------------------------------
+
+export interface ReglageRecap {
+  actif: boolean;
+  /** Les heures de Paris du récap (défaut : 9 h et 18 h). */
+  heures: number[];
+  /** Au plus N lignes dans un récap (le reste : « + N autres »). */
+  maxLignes: number;
+}
+
+/** Le réglage support_recap_max lu prudemment : tout ce qui n'est pas { mode: "on" } est éteint. */
+export function lireReglageRecap(v: unknown): ReglageRecap {
+  const r = (v && typeof v === "object" ? v : {}) as Record<string, unknown>;
+  const heures = (Array.isArray(r.heures) ? r.heures : [9, 18]).map(Number).filter((h) => Number.isInteger(h) && h >= 0 && h <= 23);
+  const n = Number(r.max_lignes);
+  return {
+    actif: r.mode === "on",
+    heures: heures.length ? [...new Set(heures)] : [9, 18],
+    maxLignes: Number.isFinite(n) && n > 0 ? Math.min(Math.floor(n), 30) : 20,
+  };
+}
+
+export type GenreLigneRecap = "pas_regle" | "incertain";
+
+/** La signature d'une ligne du récap : une demande n'y revient que pour un nouvel événement (rouverte ou pas sûr à nouveau). */
+export function signatureLigneRecap(demande: string, genre: GenreLigneRecap, quand: string): string {
+  return `recap:${genre}:${demande}:${quand}`;
+}
+
+/** La signature du message de récap : un par jour et par créneau. */
+export function signatureRecap(jour: string, heure: number): string {
+  return `recap:${jour}:${heure}`;
+}
+
+/** Le texte du récap (français, pour Max) : une ligne par demande avec son code, groupées par genre. */
+export function texteRecap(
+  code: string,
+  o: { heure: number; lignes: { code: string; genre: GenreLigneRecap; resume: string }[]; autres: number; lien: string | null },
+): string {
+  const bloc = (genre: GenreLigneRecap, titre: string) => {
+    const l = o.lignes.filter((x) => x.genre === genre);
+    return l.length ? [titre, ...l.map((x) => `• ${x.code} · ${court(x.resume, 220)}`), ""] : [];
+  };
+  return [
+    `🧾 ${code} · Récap support de ${o.heure} h : ${o.lignes.length + o.autres} demande(s)`,
+    "",
+    ...bloc("pas_regle", "Pas réglé selon le posteur :"),
+    ...bloc("incertain", "Le bot n'était pas sûr :"),
+    ...(o.autres > 0 ? [`+ ${o.autres} autre(s) : ${o.lien ?? "page Support"}`, ""] : o.lien ? [o.lien, ""] : []),
+    "Réponds « P41 … » avec le code de la ligne : ta réponse part au posteur (dans sa langue). « règle: … » = règle du support ; « grok ? » = analyse.",
+  ].join("\n").slice(0, 3900);
+}

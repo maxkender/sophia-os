@@ -174,3 +174,16 @@ Deno.test("05/12 : une demande du dashboard (Help) n'est jamais renvoyée vers S
   // Le prompt du canal Help l'interdit aussi.
   assertStringIncludes(promptBot({ message: "hi", source: "help", plateforme: "mellow", fiche: "F", contexte: "", infos: [], catalogue: [], historique: [] }), "Ne le renvoie JAMAIS vers Slack");
 });
+
+Deno.test("05/12 : le bot pas sûr (« We're checking » sans risque d'argent, d'écart ni de bug)", async () => {
+  const { raisonIncertain, TEXTE_ON_VERIFIE } = await import("./bot_support.ts");
+  const base = { niveau: "adrien" as const, reponse: TEXTE_ON_VERIFIE, risque: [], ecart_dashboard: false, bug_cle: null, raison: "aucune règle" };
+  assert(raisonIncertain(base)?.includes("aucune règle"));
+  assert(raisonIncertain({ ...base, reponse: "Nous vérifions, vous aurez une réponse aujourd'hui." }));
+  assert(raisonIncertain({ ...base, niveau: "max" }));
+  assertEquals(raisonIncertain({ ...base, niveau: "bot" }), null);
+  assertEquals(raisonIncertain({ ...base, reponse: "Your payment was sent on Monday." }), null);
+  assertEquals(raisonIncertain({ ...base, risque: ["argent_tiers"] }), null);
+  assertEquals(raisonIncertain({ ...base, ecart_dashboard: true }), null);
+  assertEquals(raisonIncertain({ ...base, bug_cle: "mark_as_published_erreur" }), null);
+});

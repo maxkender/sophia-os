@@ -34,6 +34,8 @@
  *        max_vendredi      (cron vendredi, 10 h Paris) le résumé du kill (réglage support_whatsapp_max_vendredi) ;
  *                          { simuler: true } : le texte seulement ; { forcer: true } : hors de 10 h.
  *        max_analyse_repondre { code, texte } : la réponse d'une analyse (« grok ? » / « creuse ») dans le fil de Max.
+ *        max_recap         (cron 9 h et 18 h Paris, 0967) le récap support (« pas réglé », « bot pas sûr ») ; réglage
+ *                          support_recap_max éteint par défaut ; { simuler: true } : la liste seulement ; { forcer: true } : hors de l'heure.
  *        soumettre_modele_max soumet à Meta le modèle os_new_issue (hors fenêtre de 24 h) ; ne change rien aux envois.
  *        Webhook : une réponse de Max (son numéro seulement) qui cite un problème ou commence par son code est traitée
  *        là (réponse au posteur, « règle: », analyse) ; tout autre message suit son chemin habituel.
@@ -50,7 +52,7 @@ import {
   envoyerWhatsApp, graph, injoignablesWhatsApp, lireModeWhatsApp, modelesApprouves, modelesApprouvesLangues, secretsWhatsApp, wabaId,
 } from "../_shared/whatsapp_envoi.ts";
 import { relancesBloquees } from "../_shared/stop.ts";
-import { analyseRepondre, maxProblemes, maxVendredi, reponseMax } from "./max.ts";
+import { analyseRepondre, maxProblemes, maxRecap, maxVendredi, reponseMax } from "./max.ts";
 import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
@@ -91,6 +93,8 @@ Deno.serve(async (request) => {
       case "max_problemes": return json(await maxProblemes(db, body.simuler === true));
       case "max_vendredi": return json(await maxVendredi(db, { simuler: body.simuler === true, forcer: body.forcer === true }));
       case "max_analyse_repondre": return json(await analyseRepondre(db, String(body.code ?? ""), String(body.texte ?? "")));
+      // 05/12 (Max, 0967) : le récap support de 9 h et 18 h (Paris), derrière support_recap_max (éteint par défaut).
+      case "max_recap": return json(await maxRecap(db, { simuler: body.simuler === true, forcer: body.forcer === true }));
       case "soumettre_modele_max": return json(await soumettreModelesV2(db, [MODELE_MAX_PROBLEME]));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));

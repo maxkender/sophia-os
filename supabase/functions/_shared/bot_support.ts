@@ -466,3 +466,19 @@ export function texteBugMax(b: { nom: string; plateforme: "ruul" | "upwork" | "m
     `${osUrl.replace(/\/+$/, "")}/admin/bot`,
   ].join("\n");
 }
+
+/** « We're checking » dans la langue du posteur (le modèle la traduit parfois) : le bot n'a pas de réponse sûre. */
+const ON_VERIFIE = /we('|’| a)re checking|we('|’| a)re looking into|nous v[ée]rifions|on v[ée]rifie|estamos (verificando|revisando)|stiamo verificando|wir (pr[üu]fen|[üu]berpr[üu]fen)|sprawdzamy|kontrol ediyoruz|i'm not sure about this one/i;
+
+/**
+ * 05/12 (Max) : le bot n'était pas sûr. Il a répondu « We're checking » (aucune règle ne couvre le cas, donnée
+ * manquante, modèle muet) au lieu d'une vraie réponse, sans que ce soit un risque d'argent / fraude (déjà à Max),
+ * un écart du dashboard ou un bug nommé (déjà en ticket). Rend la raison en français, ou null s'il était sûr.
+ */
+export function raisonIncertain(d: Pick<DecisionBot, "niveau" | "reponse" | "risque" | "ecart_dashboard" | "bug_cle" | "raison">): string | null {
+  if (d.niveau === "bot") return null;
+  if (d.risque.some((x) => RISQUES_MAX.includes(x))) return null;
+  if (d.ecart_dashboard || d.bug_cle) return null;
+  if (d.reponse !== TEXTE_ON_VERIFIE && !ON_VERIFIE.test(d.reponse)) return null;
+  return `le bot n'avait pas de réponse sûre${d.raison ? ` (${d.raison.slice(0, 200)})` : ""}`;
+}

@@ -1,0 +1,551 @@
+{
+  "id": "hl-047",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "e599a12b-1f9d-4c81-8157-e6d578f835f7",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G1 de hl-007 (« Texts that make her smile. », titre mot pour mot ; passages pt-BR 7,8 k (r 44,27), es 1,7 k). Même gabarit « Instead of: / Say: », autres situations, autre tableau, autre cta. Carte Artura (3) : Van Gogh, Oleanders (The Met 436530), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : Van Gogh a posé à côté du bouquet un roman de Zola, La Joie de vivre. Routine du 05/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-lauriers.jpg": {
+      "musee": "The Met",
+      "id": "436530",
+      "titre": "Oleanders",
+      "artiste": "Vincent van Gogh",
+      "date": "1888",
+      "url": "https://www.metmuseum.org/art/collection/search/436530"
+    }
+  },
+  "titre": {
+    "en": "Texts that make her smile.",
+    "el": "Μηνύματα που θα την κάνουν να χαμογελάσει.",
+    "es-419": "Mensajes que la hacen sonreír.",
+    "it": "Messaggi che la fanno sorridere.",
+    "hu": "Üzenetek, amiktől mosolyogni fog.",
+    "sr": "Poruke zbog kojih će se nasmejati.",
+    "pt-BR": "Mensagens que fazem ela sorrir.",
+    "sk": "Správy, ktoré ju rozosmejú.",
+    "es": "Mensajes que la hacen sonreír."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #texting ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "TEXTS THAT\nMAKE HER SMILE."
+      },
+      "el": {
+        "titre": "ΜΗΝΥΜΑΤΑ ΠΟΥ\nΘΑ ΤΗΝ ΚΑΝΟΥΝ\nΝΑ ΧΑΜΟΓΕΛΑΣΕΙ."
+      },
+      "es-419": {
+        "titre": "MENSAJES QUE\nLA HACEN SONREÍR."
+      },
+      "it": {
+        "titre": "MESSAGGI CHE\nLA FANNO\nSORRIDERE."
+      },
+      "hu": {
+        "titre": "ÜZENETEK,\nAMIKTŐL\nMOSOLYOGNI FOG."
+      },
+      "sr": {
+        "titre": "PORUKE ZBOG\nKOJIH ĆE SE\nNASMEJATI."
+      },
+      "pt-BR": {
+        "titre": "MENSAGENS QUE\nFAZEM ELA SORRIR."
+      },
+      "sk": {
+        "titre": "SPRÁVY, KTORÉ\nJU ROZOSMEJÚ."
+      },
+      "es": {
+        "titre": "MENSAJES QUE\nLA HACEN SONREÍR."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she sends a photo.",
+        "paragraphes": [
+          "**Instead of:**\n“nice”",
+          "**Say:**\n“Where is that?\nIt looks unreal.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν σου στέλνει φωτογραφία.",
+        "paragraphes": [
+          "**Αντί για:**\n«ωραίο»",
+          "**Πες:**\n«Πού είναι αυτό; Μοιάζει απίστευτο.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando te manda una foto.",
+        "paragraphes": [
+          "**En vez de:**\n“lindo”",
+          "**Dile:**\n“¿Dónde es eso? Parece irreal.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando ti manda una foto.",
+        "paragraphes": [
+          "**Invece di:**\n“bella”",
+          "**Scrivi:**\n“Dov'è? Sembra irreale.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha küld egy fotót.",
+        "paragraphes": [
+          "**Ne ezt:**\n„szép”",
+          "**Hanem ezt:**\n„Ez hol van? Hihetetlenül néz ki.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad ti pošalje sliku.",
+        "paragraphes": [
+          "**Umesto:**\n„lepo”",
+          "**Napiši:**\n„Gde je to? Izgleda nestvarno.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela manda uma foto.",
+        "paragraphes": [
+          "**Em vez de:**\n“legal”",
+          "**Mande:**\n“Onde é isso? Parece irreal.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď ti pošle fotku.",
+        "paragraphes": [
+          "**Namiesto:**\n„pekné“",
+          "**Napíš:**\n„Kde je to? Vyzerá to neskutočne.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando te manda una foto.",
+        "paragraphes": [
+          "**En vez de:**\n“bonito”",
+          "**Dile:**\n“¿Dónde es eso? Parece irreal.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "On a slow afternoon.",
+        "paragraphes": [
+          "**Instead of:**\n“bored”",
+          "**Say:**\n“Quick question: pizza or tacos\nfor our next date?”"
+        ]
+      },
+      "el": {
+        "titre": "Ένα βαρετό απόγευμα.",
+        "paragraphes": [
+          "**Αντί για:**\n«βαριέμαι»",
+          "**Πες:**\n«Γρήγορη ερώτηση: πίτσα ή τάκος για το επόμενο ραντεβού;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Una tarde aburrida.",
+        "paragraphes": [
+          "**En vez de:**\n“aburrido”",
+          "**Dile:**\n“Pregunta rápida: ¿pizza o tacos para nuestra próxima cita?”"
+        ]
+      },
+      "it": {
+        "titre": "Un pomeriggio lento.",
+        "paragraphes": [
+          "**Invece di:**\n“che noia”",
+          "**Scrivi:**\n“Domanda veloce: pizza o tacos per il prossimo appuntamento?”"
+        ]
+      },
+      "hu": {
+        "titre": "Egy unalmas délutánon.",
+        "paragraphes": [
+          "**Ne ezt:**\n„unatkozom”",
+          "**Hanem ezt:**\n„Gyors kérdés: pizza vagy taco a következő randin?”"
+        ]
+      },
+      "sr": {
+        "titre": "Jednog dosadnog popodneva.",
+        "paragraphes": [
+          "**Umesto:**\n„dosadno mi je”",
+          "**Napiši:**\n„Brzo pitanje: pica ili takos za naš sledeći sastanak?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Numa tarde parada.",
+        "paragraphes": [
+          "**Em vez de:**\n“tédio”",
+          "**Mande:**\n“Pergunta rápida: pizza ou tacos no nosso próximo encontro?”"
+        ]
+      },
+      "sk": {
+        "titre": "Počas nudného popoludnia.",
+        "paragraphes": [
+          "**Namiesto:**\n„nudím sa“",
+          "**Napíš:**\n„Rýchla otázka: pizza alebo tacos na naše ďalšie rande?“"
+        ]
+      },
+      "es": {
+        "titre": "Una tarde aburrida.",
+        "paragraphes": [
+          "**En vez de:**\n“aburrido”",
+          "**Dile:**\n“Pregunta rápida: ¿pizza o tacos para nuestra próxima cita?”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-lauriers.jpg",
+      "en": {
+        "titre": "Send her a story.",
+        "avant": [
+          "**Instead of:** “wyd”",
+          "**Say:** “Van Gogh painted a Zola novel\nhere: The Joy of Living.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Στείλε της μια ιστορία.",
+        "avant": [
+          "**Αντί για:** «τι κάνεις»",
+          "**Πες:** «Ο Βαν Γκογκ ζωγράφισε εδώ ένα βιβλίο του Ζολά: Η χαρά της ζωής.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Mándale una historia.",
+        "avant": [
+          "**En vez de:** “qué haces”",
+          "**Dile:** “Van Gogh pintó aquí una novela de Zola: La alegría de vivir.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Mandale una storia.",
+        "avant": [
+          "**Invece di:** “che fai”",
+          "**Scrivi:** “Van Gogh dipinse qui un romanzo di Zola: La gioia di vivere.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Küldj neki egy történetet.",
+        "avant": [
+          "**Ne ezt:** „mit csinálsz”",
+          "**Hanem ezt:** „Van Gogh egy Zola-regényt is ide festett: Az élet öröme.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Pošalji joj priču.",
+        "avant": [
+          "**Umesto:** „šta radiš”",
+          "**Napiši:** „Van Gog je ovde naslikao Zolin roman: Radost življenja.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mande uma história.",
+        "avant": [
+          "**Em vez de:** “oq tá fazendo”",
+          "**Mande:** “Van Gogh pintou aqui um romance de Zola: A alegria de viver.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Pošli jej príbeh.",
+        "avant": [
+          "**Namiesto:** „čo robíš“",
+          "**Napíš:** „Van Gogh sem namaľoval Zolov román: Radosť zo života.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Mándale una historia.",
+        "avant": [
+          "**En vez de:** “qué haces”",
+          "**Dile:** “Van Gogh pintó aquí una novela de Zola: La alegría de vivir.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "After she shares good news.",
+        "paragraphes": [
+          "**Instead of:**\n“k”",
+          "**Say:**\n“That's huge.\nTell me everything tonight.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν σου λέει καλά νέα.",
+        "paragraphes": [
+          "**Αντί για:**\n«οκ»",
+          "**Πες:**\n«Τεράστιο αυτό. Πες μου τα όλα απόψε.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando te cuenta una buena noticia.",
+        "paragraphes": [
+          "**En vez de:**\n“ok”",
+          "**Dile:**\n“Eso es enorme. Cuéntamelo todo esta noche.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando ti dà una bella notizia.",
+        "paragraphes": [
+          "**Invece di:**\n“ok”",
+          "**Scrivi:**\n“È fantastico. Stasera raccontami tutto.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha jó hírt mond.",
+        "paragraphes": [
+          "**Ne ezt:**\n„ok”",
+          "**Hanem ezt:**\n„Ez óriási. Ma este mesélj el mindent.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad ti javi dobru vest.",
+        "paragraphes": [
+          "**Umesto:**\n„ok”",
+          "**Napiši:**\n„To je ogromno. Večeras mi ispričaj sve.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela conta uma boa notícia.",
+        "paragraphes": [
+          "**Em vez de:**\n“ok”",
+          "**Mande:**\n“Que demais. Me conta tudo hoje à noite.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď ti povie dobrú správu.",
+        "paragraphes": [
+          "**Namiesto:**\n„ok“",
+          "**Napíš:**\n„To je super. Večer mi povedz všetko.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando te cuenta una buena noticia.",
+        "paragraphes": [
+          "**En vez de:**\n“ok”",
+          "**Dile:**\n“Eso es enorme. Cuéntamelo todo esta noche.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Just because.",
+        "paragraphes": [
+          "**Instead of:**\nNothing.",
+          "**Say:**\n“Thought of you today.\nThat's it. That's the text.”"
+        ]
+      },
+      "el": {
+        "titre": "Έτσι, χωρίς λόγο.",
+        "paragraphes": [
+          "**Αντί για:**\nΤίποτα.",
+          "**Πες:**\n«Σε σκέφτηκα σήμερα. Αυτό. Αυτό είναι το μήνυμα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Porque sí.",
+        "paragraphes": [
+          "**En vez de:**\nNada.",
+          "**Dile:**\n“Hoy pensé en ti. Eso es todo. Ese es el mensaje.”"
+        ]
+      },
+      "it": {
+        "titre": "Così, senza motivo.",
+        "paragraphes": [
+          "**Invece di:**\nNiente.",
+          "**Scrivi:**\n“Oggi ti ho pensata. Tutto qui. È questo il messaggio.”"
+        ]
+      },
+      "hu": {
+        "titre": "Csak úgy.",
+        "paragraphes": [
+          "**Ne ezt:**\nSemmit.",
+          "**Hanem ezt:**\n„Ma rád gondoltam. Ennyi. Ez az üzenet.”"
+        ]
+      },
+      "sr": {
+        "titre": "Onako, bez razloga.",
+        "paragraphes": [
+          "**Umesto:**\nNišta.",
+          "**Napiši:**\n„Danas sam mislio na tebe. To je sve. To je poruka.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Só porque sim.",
+        "paragraphes": [
+          "**Em vez de:**\nNada.",
+          "**Mande:**\n“Pensei em você hoje. Só isso. Essa é a mensagem.”"
+        ]
+      },
+      "sk": {
+        "titre": "Len tak.",
+        "paragraphes": [
+          "**Namiesto:**\nNič.",
+          "**Napíš:**\n„Dnes som na teba myslel. To je všetko. To je tá správa.“"
+        ]
+      },
+      "es": {
+        "titre": "Porque sí.",
+        "paragraphes": [
+          "**En vez de:**\nNada.",
+          "**Dile:**\n“Hoy he pensado en ti. Eso es todo. Ese es el mensaje.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "The best texts aren't clever.\nThey show she's on your mind.",
+          "**A boy waits for her to text.**\n**A man makes her smile first.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Τα καλύτερα μηνύματα δεν είναι έξυπνα. Δείχνουν ότι τη σκέφτεσαι.",
+          "**Το αγόρι περιμένει να του γράψει.**\n**Ο άντρας τη κάνει πρώτος να χαμογελάσει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Los mejores mensajes no son ingeniosos. Muestran que piensas en ella.",
+          "**Un niño espera que ella escriba.**\n**Un hombre la hace sonreír primero.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "I messaggi migliori non sono brillanti. Mostrano che pensi a lei.",
+          "**Un ragazzino aspetta che scriva lei.**\n**Un uomo la fa sorridere per primo.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A legjobb üzenetek nem szellemesek. Azt mutatják, hogy rá gondolsz.",
+          "**A kisfiú várja, hogy írjon.**\n**A férfi először mosolyt csal az arcára.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Najbolje poruke nisu pametne. Pokazuju da misliš na nju.",
+          "**Dečak čeka da mu piše.**\n**Muškarac je prvi nasmeje.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "As melhores mensagens não são espertas. Mostram que você pensa nela.",
+          "**O garoto espera ela escrever.**\n**O homem faz ela sorrir primeiro.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Najlepšie správy nie sú vtipné. Ukazujú, že na ňu myslíš.",
+          "**Chlapec čaká, kým napíše ona.**\n**Muž ju prvý poteší.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Los mejores mensajes no son ingeniosos. Muestran que piensas en ella.",
+          "**Un niño espera que ella escriba.**\n**Un hombre la hace sonreír primero.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

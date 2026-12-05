@@ -412,6 +412,27 @@ const LETTRES: [string, RegExp][] = [
  * La langue d'un texte : écriture (grec, cyrillique, arabe…), puis lettres propres, puis mots outils. null si on ne peut pas
  * trancher (texte trop court, « Nincsen » seul compte pour le hongrois grâce aux mots outils).
  */
+/** Il demande une langue (« Deutschsprachig auch anwesend? », « en français ? ») : cette langue. */
+const LANGUES_DEMANDEES: [string, RegExp][] = ([
+  ["de", /\b(deutschsprachig\w*|auf deutsch|deutsch sprechen|spricht (hier )?jemand deutsch)\b/],
+  ["fr", /\b(en fran[çc]ais|francophones?|parle[sz]? fran[çc]ais)\b/],
+  ["it", /\b(in italiano|parl\w+ italiano)\b/],
+  ["es", /\b(en espa[ñn]ol|habla\w* espa[ñn]ol|en castellano)\b/],
+  ["pt", /\b(em portugu[êe]s|fala\w* portugu[êe]s)\b/],
+  ["hu", /\b(magyarul)\b/],
+  ["pl", /\b(po polsku)\b/],
+  ["tr", /\b(t[üu]rk[çc]e)\b/],
+  ["ro", /\b([îi]n rom[âa]n[ăa]|rom[âa]ne[șs]te)\b/],
+  ["cs", /\b([čc]esky|[čc]e[šs]tin\w*)\b/],
+  ["sk", /\b(po slovensky|sloven[čc]in\w*)\b/],
+  ["hr", /\b(na hrvatskom|hrvatski)\b/],
+  ["nl", /\b(in het nederlands|nederlandstalig\w*)\b/],
+] as [string, RegExp][]).map(([l, r]) => [l, reU(r.source)]);
+
+export function langueDemandee(t: string): string | null {
+  return LANGUES_DEMANDEES.find(([, r]) => r.test(t))?.[0] ?? null;
+}
+
 export function detecterLangue(texte: string, o: { prefere?: string | null } = {}): string | null {
   const t = texte.replace(EMAIL, " ").replace(/https?:\/\/\S+/g, " ").replace(/@\w+/g, " ");
   if (/[Ͱ-Ͽ]/.test(t)) return "el";

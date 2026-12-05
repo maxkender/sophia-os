@@ -11,6 +11,7 @@ import {
   donneesSensibles,
   estAnnonceMellow,
   interlocuteurProbable,
+  langueDemandee,
   masquerSensible,
   menace,
   motsInterditsDans,
@@ -151,4 +152,11 @@ Deno.test("mots interdits dans toutes les langues ; promesse d'argent ; donnée 
   assert(promesseArgent("A fizetésed garantált."));
   assert(!promesseArgent("The team will confirm the amount of your week 49 here before Monday."));
   assertEquals(donneesSensibles("my card [card number hidden]"), ["carte"]);
+});
+
+Deno.test("langue demandée : « Deutschsprachig auch anwesend? » → allemand", () => {
+  assertEquals(langueDemandee("Deutschsprachig auch anwesend ?"), "de");
+  assertEquals(langueDemandee("Quelqu'un parle français ?"), "fr");
+  assertEquals(langueDemandee("Can someone help me in English?"), null);
+  assertEquals(langueDemandee("WarmUp is lost"), null);
 });

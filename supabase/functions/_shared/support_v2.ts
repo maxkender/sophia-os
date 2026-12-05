@@ -25,6 +25,7 @@ import {
   controlerReponse,
   DEMANDE_OUVERTE_H,
   detecterLangue,
+  langueDemandee,
   FENETRE_WHATSAPP_MIN,
   interlocuteurProbable,
   masquerSensible,
@@ -386,6 +387,9 @@ export function langueConversation(conversation: readonly ElementConv[], fiche: 
   const lui = conversation.filter((m) => m.de === "posteur").map((m) => m.texte).filter((t) => !/^\[[a-z_]+\]$/i.test(t.trim()));
   const recents = lui.slice(-4).join("\n");
   const prefere = langueFiche(fiche);
+  // Il a demandé une langue (« Deutschsprachig auch anwesend? ») : celle-là.
+  const demandee = lui.map(langueDemandee).filter(Boolean).at(-1);
+  if (demandee) return demandee;
   const detectee = detecterLangue(recents, { prefere }) ?? detecterLangue(lui.join("\n"), { prefere }) ?? prefere ?? "en";
   // Il écrit en anglais mais a écrit au moins un message dans la langue de sa fiche (« Deutschsprachig auch anwesend? ») :
   // sa langue.

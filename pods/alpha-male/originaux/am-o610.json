@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o610",
+ "type_bleo": "full_test",
+ "titre": "How to dress for a winter wedding #men #style #wedding #winter #suit",
+ "musique_titre": "Expansion",
+ "musique_url": "https://www.tiktok.com/music/expansion-7383085187666184209",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Full test du jour (3 sur 11, jauge : 11 sur 37 ; thèmes de saison). Accroche jamais faite chez nous : aucun « winter wedding » dans donnees/label.json. reference_url : slides du deck de référence 7689579601852468487, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "f7ec9299",
+   "texte_overlay": "How to dress for a winter wedding",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "cab621cd",
+   "texte_overlay": "1. Wool suit, darker shades",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/3.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "408643fa",
+   "texte_overlay": "2. A real overcoat over it",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/4.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "9956b824",
+   "texte_overlay": "3. Leather soles with grip",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/5.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "477b5264",
+   "texte_overlay": "4. Richer tie: burgundy, green",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/6.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "a192c437",
+   "texte_overlay": "5. Know the dress codes\n\nThe man who knows them is taken seriously.",
+   "texte_sophia": "5. Know the dress codes.\nI learned them on the Sophia app.\nPeople take that seriously.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/7.jpg"
+  }
+ ]
+}

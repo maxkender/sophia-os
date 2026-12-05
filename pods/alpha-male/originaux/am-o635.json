@@ -1,0 +1,69 @@
+{
+ "source_id": "am-o635",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7aff5ffe-4250-4557-8368-fe385fe9827e",
+ "titre": "Life lesson for men pt 1 #men #lessons #life #advice #respect",
+ "musique_titre": "som original",
+ "musique_url": "https://www.tiktok.com/music/som-original-7433882494992599813",
+ "inspirations": [
+  "7aff5ffe-4250-4557-8368-fe385fe9827e"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Déclinaison G1 de la ligne 92 de la boîte (parent 7aff5ffe, @behimdaily8). Accroche du parent mot pour mot. Même format : une leçon par slide. Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 9) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "ecfaaaab",
+   "texte_overlay": "Life lesson for men pt 1",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "33f95b3f",
+   "texte_overlay": "1. Never lend your car to someone you can't replace it for.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "2b57cc2b",
+   "texte_overlay": "2. Remember the names of people who serve you.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "29af7197",
+   "texte_overlay": "3. Never mix money and friendship without paper.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "7d2ac454",
+   "texte_overlay": "4. Don't send it angry.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "dd309970",
+   "texte_overlay": "5. Your body keeps the score.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "b934a1ad",
+   "texte_overlay": "6. Know what you're talking about, or stay quiet.\n\nThat's how you're taken seriously.",
+   "texte_sophia": "6. Know what you're talking about, or stay quiet.\nI learn daily on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "432d6e5a",
+   "texte_overlay": "7. Call your grandparents.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/8.jpg"
+  },
+  {
+   "position": 9,
+   "media_id": "78fbdd11",
+   "texte_overlay": "8. Leave every place better than you found it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7537841174770470166/9.jpg"
+  }
+ ]
+}

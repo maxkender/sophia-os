@@ -1,0 +1,57 @@
+{
+ "source_id": "am-o638",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e12c2f4a-f8ab-42d0-87ed-ca6194f98689",
+ "titre": "5 psykologiske facts der giver dig en social fordel #psykologi #socialt #mænd #selvtillid #fakta",
+ "musique_titre": "alkuperäinen ääni",
+ "musique_url": "https://www.tiktok.com/music/alkuperainen-aani-7438536346848742177",
+ "inspirations": [
+  "e12c2f4a-f8ab-42d0-87ed-ca6194f98689"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Déclinaison G1 de la ligne 95 de la boîte (parent e12c2f4a, @fremrag). Accroche du parent mot pour mot. Même format qu'am-o366 : un fait par slide, en minuscules, en danois (langue_source du parent). Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 7) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — conversations : toujours avoir quelque chose d'intéressant à dire.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "ff725145",
+   "texte_overlay": "5 psykologiske facts der giver\ndig en social fordel",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7675786956877417750/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "4e074c22",
+   "texte_overlay": "1.\nfolk kan bedre lide dig,\nnår du spørger om råd.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7675786956877417750/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "2c7e6d31",
+   "texte_overlay": "2.\nden, der taler roligt,\nvirker mest sikker.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7675786956877417750/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "5ef18ecf",
+   "texte_overlay": "3.\nfolk spejler din energi.\nstart den selv.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7675786956877417750/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "be4e0d99",
+   "texte_overlay": "4.\nden, der altid har noget\ninteressant at sige, bliver husket.",
+   "texte_sophia": "4.\nden, der altid har noget at sige,\nbliver husket. jeg lærer lidt\nhver dag på Sophia-appen.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7675786956877417750/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "2d2c9c0e",
+   "texte_overlay": "5.\nfolk husker, hvordan du\nfik dem til at føle sig.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7675786956877417750/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "72399d9f",
+   "texte_overlay": "vi ses igen.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7675786956877417750/7.jpg"
+  }
+ ]
+}

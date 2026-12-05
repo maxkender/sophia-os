@@ -9867,6 +9867,60 @@
    "notes": "declinaison G1 de original-103, cta A",
    "type_bleo": "declinaison",
    "parent_contenu_id": "83b54241-1fe7-4cfa-8cc1-3c0e92e03d43"
+  },
+  {
+   "post_id": "original-121",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#espritcritique #sophismes #logique",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "Khuzaima",
+    "original": true,
+    "id": "7593973861847173905",
+    "url_tiktok": "https://www.tiktok.com/music/x-7593973861847173905"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7710658274160430358_1",
+    "2": "7712142199261154582_2",
+    "3": "7699939278847085857_4",
+    "4": "7699523873712164128_4",
+    "5": "7702412215902571809_5",
+    "6": "7712142199261154582_6",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta C",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "original-122",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#cerveau #neurosciences #culturegenerale",
+   "musique": {
+    "titre": "Solace",
+    "auteur": "Txmy",
+    "original": false,
+    "id": "7629352188019509265",
+    "url_tiktok": "https://www.tiktok.com/music/x-7629352188019509265"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7691007701127564576_1",
+    "2": "7712142199261154582_2",
+    "3": "7710658274160430358_2",
+    "4": "7712142199261154582_6",
+    "5": "7699939278847085857_4",
+    "6": "7699523873712164128_4",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
   }
  ]
 }

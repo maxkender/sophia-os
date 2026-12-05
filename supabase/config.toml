@@ -321,3 +321,8 @@ verify_jwt = false
 # 03/12 : Mellow nous appelle sans JWT ; signature X-Sign vérifiée dans la fonction (pas encore déclarée chez Mellow).
 [functions.mellow-webhook]
 verify_jwt = false
+
+# 05/12 : la vision des captures du support (diagnostic des jetons Slack, relecture sans envoi). Contrôle d'accès
+# interne : admin (assertRole) ou x-cron-secret.
+[functions.support-captures]
+verify_jwt = false

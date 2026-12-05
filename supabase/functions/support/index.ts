@@ -59,8 +59,9 @@ import {
   promptVerdict,
   texteProblemeRecu,
 } from "../_shared/support.ts";
-import { decrireCapture, generateTextFast } from "../_shared/gemini.ts";
-import { contientCapture } from "../_shared/slack_captures.ts";
+import { generateTextFast } from "../_shared/gemini.ts";
+import { CAPTURE_ILLISIBLE, contientCapture } from "../_shared/slack_captures.ts";
+import { lireCaptureEmail, texteHelpAvecCapture, texteLecture } from "../_shared/support_captures.ts";
 import { lireGroupes, promptRegroupement, type QuestionLue, resumerGroupe, TEXTE_ATTENTE } from "../_shared/entrainement.ts";
 import {
   appliquerControle, type CanalControle, journaliser, lireControle, modeAction, modeAgent, type ResultatControle,
@@ -564,6 +565,8 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
   texte = texte.trim();
   if (!(CATEGORIES_PROBLEME as readonly string[]).includes(categorie)) return { ok: false, error: "Please choose a category." };
   if (texte.length < 3) return { ok: false, error: "Please tell us what happens." };
+  // 05/12 (Max) : la capture jointe est lue EN IMAGE par le modèle ; sa lecture entre dans le texte (_shared/support_captures.ts).
+  texte = await texteHelpAvecCapture(db, { poster, chemin: capture, texte });
   const [f, ctx] = await Promise.all([fiche(db, poster), contexte(db, poster)]);
   const plateforme: Plateforme = plateformeDe(f?.plateforme);
 
@@ -2785,7 +2788,7 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
     if ((deja ?? []).length) { bilan.push({ de: e.de, ignore: "déjà reçu" }); continue; }
     let poster = await posteurParEmail(db, e.de);
     // 13/11 (Max) : une capture jointe est lue (décrite en une phrase) et ajoutée au message.
-    const captures = await decrireImagesBrevo(e.images ?? []);
+    const captures = await decrireImagesBrevo(db, e.images ?? [], { ref: e.messageId, poster, texte: e.texte });
     const corpsEmail = captures.length ? `${e.texte}\n\n${captures.map((c) => `[Screenshot: ${c}]`).join("\n")}` : e.texte;
     const texte = e.sujet && !/^re:/i.test(e.sujet) ? `${e.sujet}\n\n${corpsEmail}` : corpsEmail;
     // 13/11 (Max) : un simple accusé d'un posteur : pas de demande ni de réponse, « vu » dans son fil.
@@ -2963,23 +2966,20 @@ async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; text
   return { ok: true, id: o.demande, niveau: parBot ? "bot" : d.niveau, envoi };
 }
 
-/** Les images jointes d'un email Brevo, téléchargées (API Brevo) et décrites par le modèle. Ne lève pas. */
-async function decrireImagesBrevo(images: { nom: string; type: string; jeton: string }[]): Promise<string[]> {
-  const cle = Deno.env.get("BREVO_API_KEY");
-  if (!cle || !images.length) return [];
+/**
+ * Les images jointes d'un email Brevo, téléchargées (API Brevo) et lues EN IMAGE par le modèle ; chaque lecture est
+ * enregistrée dans support_captures (05/12, _shared/support_captures.ts). Ne lève pas.
+ */
+async function decrireImagesBrevo(
+  db: Db,
+  images: { nom: string; type: string; jeton: string }[],
+  o: { ref: string; poster: string | null; texte: string },
+): Promise<string[]> {
+  if (!Deno.env.get("BREVO_API_KEY") || !images.length) return [];
   const sortie: string[] = [];
   for (const im of images) {
-    try {
-      const r = await fetch(`https://api.brevo.com/v3/inbound/attachments/${encodeURIComponent(im.jeton)}`, { headers: { "api-key": cle } });
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      const octets = new Uint8Array(await r.arrayBuffer());
-      let binaire = "";
-      for (let i = 0; i < octets.length; i += 0x8000) binaire += String.fromCharCode(...octets.subarray(i, i + 0x8000));
-      sortie.push((await decrireCapture(btoa(binaire), im.type === "image/jpg" ? "image/jpeg" : im.type)).slice(0, 600));
-    } catch (erreur) {
-      console.warn(`[support] capture ${im.nom} : ${messageErreur(erreur)}`);
-      sortie.push(`${im.nom} (image not readable)`);
-    }
+    const c = await lireCaptureEmail(db, im, o);
+    sortie.push(c.statut === "lu" && c.lecture ? texteLecture(c.lecture) : CAPTURE_ILLISIBLE);
   }
   return sortie;
 }

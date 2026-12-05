@@ -257,3 +257,24 @@ Deno.test("promesse d'argent : bloquée puis réécrite", () => {
   assert(r.controle!.bloquants.some((b) => b.startsWith("promesse d'argent")));
   assert(reponseReparable(r, d));
 });
+
+Deno.test("action faite : la réponse dit le vrai résultat, pas celui deviné avant", async () => {
+  const { agirV2 } = await import("./support_v2.ts");
+  const conv = [m("posteur", "2026-12-05T09:00:00Z", "I followed 13 accounts but the dashboard says 0")];
+  const e = entree(conv, { actions: [{ type: "warmup_recompter", description: "" }] });
+  const d = decision({ categorie: "warmup", reponse: "We've just checked: your 13 follows are registered and your warm-up is validated.", action: { type: "warmup_recompter", params: {} } });
+  const avant = avantModele(conv);
+  const resultat = finaliserV2(e, avant, d, { actionsPermises: true });
+  const p = { entree: e, avant, decision: d, resultat, brut: null, erreur: null, duree_ms: 0 };
+  const vrai = "We've just checked on TikTok. TikTok shows 3 accounts followed on @compte_exemple (5 needed): follow a few more accounts in your niche, then tell us and we'll check again.";
+  const r = await agirV2(p, {
+    poster: "p1", demande: null, simulation: false,
+    executer: () => Promise.resolve({ statut: "fait", texte_posteur: vrai, escalade: false, raison: "relu" }),
+    generer: () => Promise.resolve("We've just checked on TikTok: it shows 3 accounts followed on @compte_exemple, and 5 are needed. Follow a few more accounts in your niche, then tell us."),
+  });
+  assert(r.resultat.reponse!.includes("3 accounts"), r.resultat.reponse ?? "");
+  assert(!r.resultat.escalade);
+  // Sans texte de résultat : la réponse écrite avant l'action.
+  const r2 = await agirV2(p, { poster: "p1", demande: null, simulation: false, executer: () => Promise.resolve({ statut: "fait", texte_posteur: null, escalade: false, raison: "" }) });
+  assertEquals(r2.resultat.reponse, resultat.reponse);
+});

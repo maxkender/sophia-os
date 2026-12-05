@@ -500,8 +500,11 @@ export async function agirV2(p: PenseeV2, o: { poster: string | null; demande: s
   } catch (e) {
     issue = { statut: "erreur", texte_posteur: null, escalade: true, raison: e instanceof Error ? e.message : String(e) };
   }
-  if (actionReussie(issue)) return { resultat: r, issue };
-  if (actionARedire(issue)) {
+  // Faite : la réponse dit le VRAI résultat (relevé TikTok, étape Mellow…) quand l'action en donne un, pas celui que le
+  // modèle avait deviné avant de la lancer. Sans texte de résultat : la réponse écrite avant l'action.
+  const faite = actionReussie(issue);
+  if (faite && !issue.texte_posteur) return { resultat: r, issue };
+  if (faite || actionARedire(issue)) {
     try {
       const question = messagesEnAttente(p.entree.conversation).map((m) => m.texte).join("\n");
       const texte = (await (o.generer ?? generateTextFast)(promptApresAction({ langue: r.langue, question, action: r.action.type, issue, precedentes: p.entree.precedentes }))).trim();
@@ -514,8 +517,10 @@ export async function agirV2(p: PenseeV2, o: { poster: string | null; demande: s
         annonces: ANNONCES_MELLOW,
       });
       if (c.ok) return { resultat: { ...r, reponse: texte, controle: c }, issue };
+      if (faite && r.langue === "en") return { resultat: { ...r, reponse: issue.texte_posteur }, issue };
       return { ...passation(`réponse après action bloquée : ${c.bloquants.join(" ; ")}`), issue };
     } catch (e) {
+      if (faite && r.langue === "en") return { resultat: { ...r, reponse: issue.texte_posteur }, issue };
       return { ...passation(`réponse après action : ${e instanceof Error ? e.message : e}`), issue };
     }
   }

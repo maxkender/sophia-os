@@ -35,12 +35,21 @@
  *       03/12 : quand le parcours Mellow est allumé (reglages.mellow_parcours = "on" ; fonction ruul, action « parcours »,
  *       0930), cette action ne fait plus rien : le parcours relance l'étape Mellow (une seule voix par posteur).
  *
+ *   POST { action: "reinviter", poster_id, email, executer? }   admin / support : une nouvelle invitation à une autre adresse
+ *       (Outlook / Hotmail refusées par Mellow). 05/12 : l'aperçu dit si l'adresse est déjà connue de Mellow dans notre
+ *       équipe (GET freelancer-by-email, lecture seule) et à quel profil elle est déjà liée ; une adresse que Mellow connaît
+ *       déjà dans l'équipe et que personne n'a est rattachée (pas de 2e invitation : Mellow répond 422).
+ *   POST { action: "poster_sync", poster_id, executer? }   admin / support (05/12) : la synchro d'UN posteur (inscrit, profil,
+ *       moyen de paiement, prêt), lue chez Mellow par son adresse invitée. Sans executer : ce qui serait écrit, rien n'est écrit.
+ *       Pas encore inscrit : lien_inscription, le lien de l'invitation (doc Mellow) à redonner au posteur.
+ *
  *   POST { action: "annonce", cle, objet, corps, poster_ids?, limite?, executer? }   admin : un email d'annonce, une fois,
  *       à chaque invité Mellow (hors US, actif, sans STOP), traduit dans sa langue. Sans executer : aperçu.
  *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
-import { ErreurMellow } from "../_shared/mellow_api.ts";
+import { ErreurMellow, peutEtreAdresseConnue } from "../_shared/mellow_api.ts";
+import { emailRefuseParMellow } from "../_shared/mellow_bot.ts";
 import { controleSolde, deviseSolde, deviseSoldeLue, type LigneTache, lirePosteurs, payerLignes, trierLignes } from "../_shared/mellow_paie.ts";
 import { appelMellow as appelBrut, type CoffreMellow, connecterMellow, testerRenouvellement } from "../_shared/mellow_api.ts";
 import {
@@ -201,12 +210,16 @@ async function inviterListe(candidats: Candidat[]) {
       }, coffre);
     } catch (e) {
       const m = messageErreur(e);
-      if (/already|exist/i.test(m)) {
-        try {
-          f = await appelBrut("GET", `/customer/freelancer-by-email/${encodeURIComponent(c.email)}`, undefined, coffre);
+      // 05/12 : aussi un 422 muet (le 03/12 : l'adresse du 2e profil du même posteur, invitée quelques secondes avant).
+      if (peutEtreAdresseConnue(m)) {
+        const trouve = await chercherParEmail(c.email);
+        // L'index unique sur freelancer_uuid : une adresse déjà liée à un autre profil n'est pas rattachée une 2e fois.
+        const lie = trouve.f ? await lieAutrePosteur(trouve.f.uuid, c.poster_id) : null;
+        if (trouve.f && !lie) {
+          f = trouve.f;
           rattache = true;
-        } catch (e2) {
-          res.erreurs.push({ poster_id: c.poster_id, erreur: messageErreur(e2) });
+        } else {
+          res.erreurs.push({ poster_id: c.poster_id, erreur: lie ? `${m} : adresse déjà liée au profil ${lie}` : m });
         }
       } else res.erreurs.push({ poster_id: c.poster_id, erreur: m });
     }
@@ -489,33 +502,129 @@ async function relances(corps: Record<string, unknown>) {
  * 04/12 : nouvelle invitation Mellow à une autre adresse (Mellow refuse les adresses Outlook / Hotmail à l'inscription).
  * Corps : { poster_id, email, executer? }. Sans executer : aperçu seulement. L'ancienne adresse est gardée dans
  * mellow_evenements (nom « reinvitation »).
+ * 05/12 : l'adresse est refusée d'avance si Mellow la refuse à l'inscription (« + » / « - » avant le @, Outlook / Hotmail /
+ * Live / MSN). L'aperçu cherche l'adresse chez Mellow (lecture seule) : existe_chez_mellow, deja_lie_a (autre profil).
+ * Une adresse déjà dans l'équipe Mellow et liée à personne est rattachée (nom « rattachement ») au lieu d'une invitation
+ * que Mellow refuserait (422) ; liée à un autre profil : refusée (index unique, décision humaine).
  */
 async function reinviter(corps: Record<string, unknown>) {
   const posterId = String(corps.poster_id ?? "").trim();
   const email = String(corps.email ?? "").trim().toLowerCase();
   if (!/^[0-9a-f-]{36}$/.test(posterId)) return { ok: false, error: "poster_id invalide" };
   if (!/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(email)) return { ok: false, error: "email invalide" };
+  if (emailRefuseParMellow(email)) return { ok: false, error: "adresse refusée par Mellow à l'inscription (« + » ou « - » avant le @, Outlook / Hotmail / Live / MSN)" };
   const { data: avant, error } = await supabase.from("mellow_posteurs").select("email, freelancer_uuid, inscrit").eq("poster_id", posterId).maybeSingle();
   if (error) throw new Error(error.message);
   if (avant?.inscrit) return { ok: false, error: "déjà inscrit chez Mellow : rien à réinviter" };
   if (avant?.email === email) return { ok: false, error: "même adresse que l'invitation actuelle" };
-  if (corps.executer !== true) return { ok: true, apercu: true, ancienne: avant?.email ?? null, nouvelle: email };
+  const trouve = await chercherParEmail(email);
+  const lie = trouve.f ? await lieAutrePosteur(trouve.f.uuid, posterId) : null;
+  const existe = trouve.f ? { freelancer_id: trouve.f.id, freelancer_uuid: trouve.f.uuid, ...champsListe(trouve.f) } : null;
+  if (corps.executer !== true) {
+    return { ok: true, apercu: true, ancienne: avant?.email ?? null, nouvelle: email, existe_chez_mellow: existe, deja_lie_a: lie, lecture: trouve.erreur ?? null };
+  }
+  if (lie) return { ok: false, error: `adresse déjà liée chez Mellow au profil ${lie} : décision humaine`, deja_lie_a: lie };
   let f: { uuid?: string; freelancerId?: number; id?: number };
-  try {
-    f = await appelBrut("POST", "/customer/freelancers", { email, sendEmail: true, inEnglish: true }, coffre);
-  } catch (e) {
-    return { ok: false, error: messageErreur(e) };
+  let rattache = false;
+  if (trouve.f) {
+    f = trouve.f;
+    rattache = true;
+  } else {
+    try {
+      f = await appelBrut("POST", "/customer/freelancers", { email, sendEmail: true, inEnglish: true }, coffre);
+    } catch (e) {
+      return { ok: false, error: messageErreur(e) };
+    }
   }
   await supabase.from("mellow_evenements").insert({
-    empreinte: `reinvitation:${posterId}:${email}`, nom: "reinvitation", poster_id: posterId,
-    corps: { ancienne: avant?.email ?? null, ancien_uuid: avant?.freelancer_uuid ?? null, nouvelle: email }, resultat: "envoye",
+    empreinte: `${rattache ? "rattachement" : "reinvitation"}:${posterId}:${email}`, nom: rattache ? "rattachement" : "reinvitation", poster_id: posterId,
+    corps: { ancienne: avant?.email ?? null, ancien_uuid: avant?.freelancer_uuid ?? null, nouvelle: email }, resultat: rattache ? "rattache" : "envoye",
   });
   const { error: e2 } = await supabase.from("mellow_posteurs").upsert({
     poster_id: posterId, email, invite_at: new Date().toISOString(), freelancer_uuid: f.uuid ?? null,
-    freelancer_id: f.freelancerId ?? f.id ?? null, erreur: null,
+    freelancer_id: f.freelancerId ?? f.id ?? null, erreur: null, ...(rattache && trouve.f ? champsListe(trouve.f) : {}),
   }, { onConflict: "poster_id" });
   if (e2) throw new Error(e2.message);
-  return { ok: true, nouvelle: email, freelancer_uuid: f.uuid ?? null };
+  const inscrit = rattache && trouve.f ? champsListe(trouve.f).inscrit === true : false;
+  return {
+    ok: true, nouvelle: email, freelancer_uuid: f.uuid ?? null, rattache, invitation_envoyee: !rattache, inscrit,
+    lien_inscription: inscrit ? null : await lienInscription(f.uuid),
+  };
+}
+
+/**
+ * 05/12 : le lien d'inscription de l'invitation (doc Mellow, « Building the registration link manually ») : le même que
+ * celui de l'email d'invitation, à redonner au posteur qui ne trouve pas l'email (Mellow refuse une 2e invitation à la
+ * même adresse). null sans l'identifiant de la société (reglages.mellow.company_id) ou sans uuid.
+ */
+async function lienInscription(uuid: string | null | undefined): Promise<string | null> {
+  if (!uuid) return null;
+  const { data: r } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
+  const company = (r?.valeur as Record<string, unknown> | null)?.company_id;
+  if (typeof company !== "number" && typeof company !== "string") return null;
+  return `https://my.mellow.io/registration/invite?utm_source=company_invite&utm_medium=invite&invite_from=${encodeURIComponent(String(company))}&hashtoken=${encodeURIComponent(uuid)}&type=freelancer-registration`;
+}
+
+/** 05/12 : un freelance de notre équipe Mellow par son adresse (lecture seule) ; null s'il n'y est pas (ou erreur, rendue). */
+async function chercherParEmail(email: string): Promise<{ f: FreelanceMellow | null; erreur?: string }> {
+  try {
+    return { f: normaliserFreelance(await appelBrut<unknown>("GET", `/customer/freelancer-by-email/${encodeURIComponent(email)}`, undefined, coffre)) };
+  } catch (e) {
+    const m = messageErreur(e);
+    // Pas dans l'équipe : Mellow répond 404 ou 422 (« not found »). Le reste est rendu tel quel.
+    return { f: null, ...(/HTTP 40[04]|HTTP 422|not found/i.test(m) ? {} : { erreur: m }) };
+  }
+}
+
+/** 05/12 : le profil (autre que posterId) déjà lié à ce freelance Mellow (index unique sur freelancer_uuid). */
+async function lieAutrePosteur(uuid: string, posterId: string): Promise<string | null> {
+  const { data } = await supabase.from("mellow_posteurs").select("poster_id").eq("freelancer_uuid", uuid).neq("poster_id", posterId).limit(1).maybeSingle();
+  return (data?.poster_id as string | undefined) ?? null;
+}
+
+/**
+ * 05/12 (support, actions) : la synchro d'UN posteur, comme « sync » le fait pour tous : le freelance lu chez Mellow par
+ * l'adresse invitée, puis (inscrit) ses infos fiscales et ses moyens de paiement, et « prêt ». Sans executer : ce qui
+ * serait écrit, rien n'est écrit. Un freelance déjà lié à un autre profil n'est jamais écrit sur celui-ci.
+ */
+async function posterSync(corps: Record<string, unknown>) {
+  const posterId = posterIdValide(corps.poster_id);
+  if (!posterId) return { ok: false, error: "poster_id invalide" };
+  const { data: m, error } = await supabase.from("mellow_posteurs")
+    .select("poster_id, email, freelancer_id, freelancer_uuid, inscrit, profil_complet, moyen_paiement, carte, blocages, pret, pret_at, lu_at, moyens_lu_at")
+    .eq("poster_id", posterId).maybeSingle();
+  if (error) throw new Error(error.message);
+  if (!m) return { ok: true, trouve: false, raison: "aucune ligne mellow_posteurs (jamais invité)" };
+  const suivi = m as Suivi;
+  if (!suivi.email) return { ok: true, trouve: false, raison: "aucune adresse invitée" };
+  const { f, erreur } = await chercherParEmail(suivi.email);
+  if (!f) return { ok: !erreur, trouve: false, email: suivi.email, ...(erreur ? { error: erreur } : { raison: "adresse absente de l'équipe Mellow" }) };
+  const lie = await lieAutrePosteur(f.uuid, posterId);
+  if (lie) return { ok: false, trouve: true, error: `freelance déjà lié au profil ${lie} : rien n'est écrit`, deja_lie_a: lie };
+  const maintenant = new Date().toISOString();
+  const ligne: Record<string, unknown> = { ...champsListe(f), lu_at: maintenant };
+  const etat: Suivi = { ...suivi, inscrit: ligne.inscrit === true };
+  if (etat.inscrit) {
+    try {
+      const t = await appelBrut<{ taxResidenceCountry?: string | null }>("GET", `/customer/freelancers/tax-info/${f.id}`, undefined, coffre);
+      ligne.profil_complet = etat.profil_complet = profilComplet(t);
+    } catch { /* relu au prochain passage */ }
+    try {
+      const mo = lireMoyens(await appelBrut<MoyensPaiement>("GET", `/customer/freelancers/payout-endpoints?freelancerId=${f.id}`, undefined, coffre));
+      Object.assign(ligne, mo);
+      etat.carte = mo.carte;
+      etat.moyen_paiement = mo.moyen_paiement;
+    } catch { /* relu au prochain passage */ }
+    ligne.moyens_lu_at = maintenant;
+  }
+  Object.assign(ligne, champsPret(etat));
+  const avant = { inscrit: suivi.inscrit, profil_complet: suivi.profil_complet, moyen_paiement: suivi.moyen_paiement, pret: suivi.pret };
+  // Pas encore inscrit : le lien de l'invitation, à redonner au posteur (lecture seule).
+  const lien_inscription = etat.inscrit ? null : await lienInscription(f.uuid);
+  if (corps.executer !== true) return { ok: true, trouve: true, simulation: true, email: suivi.email, avant, apres: ligne, lien_inscription };
+  const { error: e2 } = await supabase.from("mellow_posteurs").update(ligne).eq("poster_id", posterId);
+  if (e2) throw new Error(e2.message);
+  return { ok: true, trouve: true, simulation: false, email: suivi.email, avant, apres: ligne, lien_inscription };
 }
 
 async function annonce(corps: Record<string, unknown>) {
@@ -643,6 +752,8 @@ Deno.serve(async (request) => {
       }
       case "reinviter":
         return json(await reinviter(corps));
+      case "poster_sync":
+        return json(await posterSync(corps));
       case "annonce":
         return json(await annonce(corps));
       case "inviter":

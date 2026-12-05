@@ -1,0 +1,129 @@
+{
+ "id": "aw-028",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7694962320807709984",
+  "vues": 5714,
+  "accroche": "les habitudes que j'ai volées aux filles toujours parfaites"
+ },
+ "titre": {
+  "en": "habits i stole from girls who are always on time"
+ },
+ "legendes": {
+  "en": "calm mornings start the night before 🤍 #wellness #healthyhabits #thatgirl #morningroutine #organized"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2, jauge à 1 full test, puis boîte vide : ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 05/12). Famille « les habitudes que j'ai volées aux filles toujours parfaites » (155.5k chez @healthy_with_emma6), sujet : toujours à l'heure. 7 slides, Calyra en 5e (variante V14 : le déjeuner préparé la veille, photo repas-28.jpg, la vraie carte calories et macros de l'appli, sans logo). Aucune promesse. Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque.",
+ "banque": {
+  "images/banque/ot-couv-a.jpg": "92401ba3-c939-403a-9c57-d373e50a8f53",
+  "images/banque/ot-couv-b.jpg": "58609411-dd5d-42f9-b7c4-0cf05a0b7f3a",
+  "images/banque/ot-tenue.jpg": "3b21e954-2839-4678-9295-a50ebfc5eb73",
+  "images/banque/repas-28.jpg": "4eb536a4-6993-4c36-8dba-d741112a99b1",
+  "images/banque/ot-tasse.jpg": "80303f15-edd0-4962-885c-9a5feafd3f2e",
+  "images/banque/ot-banc.jpg": "a680b573-3f02-4f6d-8917-91c80e9f6bd3",
+  "images/banque/ot-crochet.jpg": "92b9f308-3dd2-44c7-bb26-d56db23308a2",
+  "images/banque/ot-playlist.jpg": "a0aa3378-1690-4bfa-bbba-8be8fe3ca802"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/ot-couv-a.jpg",
+    "images/banque/ot-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who are always on time",
+    "note": "(and never look rushed)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-tenue.jpg",
+   "en": {
+    "titre": "outfit _laid out the night before_",
+    "intro": "zero decisions _at 7am_",
+    "paragraphes": [
+     "picking clothes half asleep is how mornings _go wrong_",
+     "shoes and socks _included_"
+    ],
+    "chute": "decide tonight, _glide tomorrow_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-crochet.jpg",
+   "en": {
+    "titre": "the bag lives _on a hook by the door_",
+    "intro": "packed, zipped, _ready to grab_",
+    "paragraphes": [
+     "keys, wallet, headphones: _always in the same place_",
+     "one hook per bag, _never on the floor_"
+    ],
+    "chute": "grab it, _go_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-playlist.jpg",
+   "en": {
+    "titre": "a _getting-ready playlist_",
+    "intro": "same songs, _every morning_",
+    "paragraphes": [
+     "when the last song ends, you're _out the door_",
+     "no need to check the time _every two minutes_"
+    ],
+    "chute": "press play, _be on time_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-28.jpg",
+   "en": {
+    "titre": "lunch _packed the night before_",
+    "intro": "no packed lunch = _whatever's closest at noon_",
+    "paragraphes": [
+     "a box with protein, veggies and grains _keeps you going all afternoon_",
+     "my tip: i snap my box with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-tasse.jpg",
+   "en": {
+    "titre": "coffee in _my own cup_",
+    "intro": "made at home, _sipped on the way_",
+    "paragraphes": [
+     "no queue at the café means _10 extra minutes_ every morning",
+     "a cup that _doesn't leak_"
+    ],
+    "chute": "your coffee, _your time_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ot-banc.jpg",
+   "en": {
+    "titre": "leave _10 minutes early_",
+    "intro": "the secret of the _calm girls_",
+    "paragraphes": [
+     "arriving early means a minute _to breathe before it starts_",
+     "early is the new _on time_"
+    ],
+    "chute": "early, _never rushed_"
+   }
+  }
+ ]
+}

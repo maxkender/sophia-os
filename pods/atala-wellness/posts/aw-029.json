@@ -1,0 +1,130 @@
+{
+ "id": "aw-029",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7698680855316745505",
+  "vues": 12300,
+  "publie_le": "2026-10-20",
+  "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
+ },
+ "titre": {
+  "en": "6 wellness habits that make you move more in a week"
+ },
+ "legendes": {
+  "en": "movement, the gentle way 🤍 #wellness #healthyhabits #thatgirl #movemore #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2 : 2e livraison du jour en full test, ROUTINE §5.2). Pas d'angle de placement (05/12). Famille « 6 habitudes wellness qui font leur effet au bout d'une semaine » de @healthy_with_emma6, sujet : bouger plus sans salle. 7 slides, Calyra en 5e (variante V15 : le carburant des jours où l'on bouge, photo repas-29.jpg, la vraie carte calories et macros de l'appli, sans logo). Aucune promesse santé ni chiffre médical. Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque.",
+ "banque": {
+  "images/banque/mv-couv-a.jpg": "07ae90ac-8e20-42a8-b69e-f5e95cdf694f",
+  "images/banque/mv-couv-b.jpg": "a4964a16-0daa-4814-9f8c-df90a779604b",
+  "images/banque/mv-velo.jpg": "3e5b7d12-358f-44de-ba71-4eb88ddc37c3",
+  "images/banque/mv-soir.jpg": "507e3715-ce7f-4311-9a6c-59838cae1666",
+  "images/banque/mv-etirement.jpg": "a5ee0f29-f3e1-48ad-9a56-032d9bd67561",
+  "images/banque/repas-29.jpg": "b2c6f1b8-0d74-48ec-82d2-128e7fdff597",
+  "images/banque/mv-parc.jpg": "5726df8e-bcb5-483d-9dd2-8350e2c927a5",
+  "images/banque/mv-ville.jpg": "a7101ea3-d851-494a-a2b2-9a47df5f830e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/mv-couv-a.jpg",
+    "images/banque/mv-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that make you move more in a week",
+    "note": "(no gym needed)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/mv-velo.jpg",
+   "en": {
+    "titre": "the bike _instead of the bus_",
+    "intro": "for anything _under 5 km_",
+    "paragraphes": [
+     "fresh air, no waiting, and you arrive _actually awake_",
+     "a basket for _the groceries_"
+    ],
+    "chute": "pedal, _don't wait_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/mv-soir.jpg",
+   "en": {
+    "titre": "a walk _after dinner_",
+    "intro": "10 minutes, _with a friend_",
+    "paragraphes": [
+     "a slow walk after eating is the easiest way to _move a little more_",
+     "catch up, _no phones_"
+    ],
+    "chute": "walk and talk, _every evening_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/mv-etirement.jpg",
+   "en": {
+    "titre": "stretch _wherever you are_",
+    "intro": "beach, kitchen, _living room_",
+    "paragraphes": [
+     "two minutes of stretching wakes up _a stiff body_",
+     "reach high, _breathe slow_"
+    ],
+    "chute": "small stretch, _big relief_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-29.jpg",
+   "en": {
+    "titre": "fuel _for the moving days_",
+    "intro": "more walking made me _hungrier, not lazier_",
+    "paragraphes": [
+     "a bowl with carbs, veggies and protein keeps my energy _up all afternoon_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my bowl from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/mv-parc.jpg",
+   "en": {
+    "titre": "weekends _outside_",
+    "intro": "a park, a path, _no plan_",
+    "paragraphes": [
+     "a slow ride or a walk under the trees beats _a whole day on the couch_",
+     "pack snacks, _stay late_"
+    ],
+    "chute": "go out, _come back lighter_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/mv-ville.jpg",
+   "en": {
+    "titre": "walk _to your errands_",
+    "intro": "pharmacy, bakery, _post office_",
+    "paragraphes": [
+     "every errand on foot adds _steps you didn't plan_",
+     "a tote bag and _comfy shoes_"
+    ],
+    "chute": "errands, _but make it a walk_"
+   }
+  }
+ ]
+}

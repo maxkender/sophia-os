@@ -450,6 +450,18 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
   - **déclinaisons** : leur nombre suit le stock de gagnants à 10 k du pod, pas un rythme ; jugées à part.
   - Le rythme actuel (`pods/rythme.json`, jauge) mélange les deux et fixe les full tests à 30-40 % d'un total : à remplacer par ces deux compteurs.
 
+**F. Un ordre souple, piloté par le stock (et pas un ordre fixe).**
+- Il faut aussi produire des gagnants. Sophia publie environ 5 000 posts par semaine dans 30 langues et sort 60 à 160 nouveaux gagnants à 10 k par semaine. Un gagnant se récolte dans environ 20 langues. Pour tenir 2 500 posts de récolte par semaine, il faut environ 125 nouveaux gagnants par semaine : on est en dessous certaines semaines. La récolte seule s'épuise.
+- Le principe existe déjà : la jauge (`jauge.parts` 30 → 50 % selon les semaines de stock, seuils 6 / 3 / 1). Deux défauts :
+  1. elle compte le stock en « gagnants BLEO » (r ≥ 2 une fois, déclinaisons qui héritent du verdict) ; à compter en gagnants à 10 k ou r ≥ 2 deux fois, et en couples (gagnant, langue) jamais servis ;
+  2. elle verse tout le budget d'exploration aux full tests des podz ; à répartir selon le rendement mesuré (nouveaux gagnants par post, sur 3 semaines) entre tests d'imports, déclinaisons G1 de parents à 10 k et full tests avec preuve, avec un plancher pour chacun.
+- Résultat : récolte d'abord **dans la limite du stock** ; si le stock baisse, la part d'exploration monte (jusqu'à 50 %) ; dans l'exploration, la source qui produit le plus de gagnants reçoit le plus de créneaux.
+
+**G. Full test avec preuve et déclinaison : deux métiers différents.**
+- Une **déclinaison** part d'un de nos gagnants : même famille, mêmes langues. Elle exploite, mais elle use le gagnant (fatigue : 24 → 13 % à 10 k dans la langue, §D).
+- Un **full test avec preuve** part d'un post de la niche qui n'est pas à nous (200 k vues et plus, moins de 30 jours) : c'est une famille neuve, avec 30 langues neuves à récolter. Il renouvelle le stock.
+- Quand nos familles sont épuisées, seules des familles neuves relancent la récolte : on a besoin des deux, mais pas pour la même chose.
+
 ## Suivi des pistes précédentes
 
 - **Audit n°2, sur le repli de BLEO** : corrigé. Ce n'est pas le repli. 62 % des « perdants resservis » sont un retard de verdict ; le reste vient de valeurs de départ trop hautes.

@@ -1,0 +1,568 @@
+{
+ "post_id": "var-flingue-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "ruining your memory"
+     ],
+     "fr": "10/10 habitudes qui flinguent ta mémoire en douce",
+     "texte": "10/10 vaner, der i al hemmelighed ødelægger din hukommelse"
+    },
+    "T4": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(videnskaben er enig)",
+     "alignement": "droite"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_6c01a4b2.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    },
+    "I2": {
+     "remplacer": {
+      "source": "sources/os_25baaa23.jpg",
+      "boite": [
+       0,
+       0,
+       2784,
+       1504
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 84,
+      "y": 226,
+      "l": 783,
+      "h": 133
+     },
+     "lignes": [
+      {
+       "x": 84,
+       "y": 226,
+       "l": 783,
+       "h": 60,
+       "base": 272
+      },
+      {
+       "x": 85,
+       "y": 299,
+       "l": 557,
+       "h": 60,
+       "base": 345
+      }
+     ],
+     "pas": 73,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 90,
+      "y": 399,
+      "l": 366,
+      "h": 465
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 492,
+      "y": 399,
+      "l": 366,
+      "h": 465
+     }
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 464,
+      "y": 905,
+      "l": 408,
+      "h": 38
+     },
+     "lignes": [
+      {
+       "x": 464,
+       "y": 905,
+       "l": 408,
+       "h": 38,
+       "base": 936
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 1040,
+      "y": 1302,
+      "l": 40,
+      "h": 40
+     },
+     "lignes": [
+      {
+       "x": 1040,
+       "y": 1302,
+       "l": 40,
+       "h": 40,
+       "base": 1308
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "listening to music all the time"
+     ],
+     "fr": "écouter de la musique [[tout le temps]]",
+     "texte": "læse [[altid det samme sted]]"
+    },
+    "T2": {
+     "en": [
+      "on walks, in the shower, while you study, before",
+      "you sleep"
+     ],
+     "fr": "en marchant, sous la douche, en révisant, avant de dormir",
+     "texte": "dit værelse, dit skrivebord, din stol, hver aften, hele året"
+    },
+    "T5": {
+     "en": [
+      "your brain uses quiet",
+      "moments to replay and",
+      "store what happened in",
+      "your day"
+     ],
+     "fr": "ton cerveau profite des moments calmes pour [[rejouer et ranger]] ta journée",
+     "texte": "i et studie huskede folk, der læste i [[to forskellige rum]], flere ord"
+    },
+    "T6": {
+     "en": [
+      "give it 10 minutes of",
+      "silence and you'll",
+      "remember so much more"
+     ],
+     "fr": "offre-lui 10 minutes de silence et [[tu retiendras bien plus]]",
+     "texte": "skift sted: bibliotek, café, køkken, så [[sidder det bedre fast]]"
+    },
+    "T7": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_42a63988.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 216,
+      "l": 732,
+      "h": 58
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 216,
+       "l": 732,
+       "h": 58,
+       "base": 270
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 41,
+      "y": 411,
+      "l": 776,
+      "h": 80
+     },
+     "lignes": [
+      {
+       "x": 41,
+       "y": 411,
+       "l": 776,
+       "h": 37,
+       "base": 439
+      },
+      {
+       "x": 41,
+       "y": 456,
+       "l": 155,
+       "h": 35,
+       "base": 483
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 477,
+      "y": 496,
+      "l": 530,
+      "h": 398
+     }
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 39,
+      "y": 560,
+      "l": 385,
+      "h": 167
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 560,
+       "l": 340,
+       "h": 37,
+       "base": 588
+      },
+      {
+       "x": 41,
+       "y": 605,
+       "l": 375,
+       "h": 35,
+       "base": 638
+      },
+      {
+       "x": 39,
+       "y": 648,
+       "l": 385,
+       "h": 36,
+       "base": 681
+      },
+      {
+       "x": 40,
+       "y": 692,
+       "l": 140,
+       "h": 35,
+       "base": 719
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T6",
+     "type": "texte",
+     "boite": {
+      "x": 37,
+      "y": 806,
+      "l": 412,
+      "h": 123
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 806,
+       "l": 324,
+       "h": 37,
+       "base": 834
+      },
+      {
+       "x": 40,
+       "y": 848,
+       "l": 273,
+       "h": 38,
+       "base": 878
+      },
+      {
+       "x": 37,
+       "y": 894,
+       "l": 412,
+       "h": 35,
+       "base": 927
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T7",
+     "type": "texte",
+     "boite": {
+      "x": 1040,
+      "y": 1302,
+      "l": 40,
+      "h": 40
+     },
+     "lignes": [
+      {
+       "x": 1040,
+       "y": 1302,
+       "l": 40,
+       "h": 40,
+       "base": 1308
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching everything at 2x speed"
+     ],
+     "fr": "tout regarder [[en vitesse x2]]",
+     "texte": "læse dine noter [[i stilhed]]"
+    },
+    "T2": {
+     "en": [
+      "lectures, podcasts and",
+      "youtube videos go in so",
+      "fast that your brain never",
+      "gets time to store them"
+     ],
+     "fr": "cours, podcasts et vidéos défilent si vite que ton cerveau [[a jamais le temps de les ranger]]",
+     "texte": "noter, kapitler, resuméer, alt kører i hovedet i samme tone, og [[intet skiller sig ud]]"
+    },
+    "T3": {
+     "en": [
+      "it feels like learning, but",
+      "a week later it's gone"
+     ],
+     "fr": "tu crois apprendre, mais [[8 jours après, plus rien]]",
+     "texte": "at læse [[højt]] hjælper hukommelsen"
+    },
+    "T4": {
+     "en": [
+      "slow it down and",
+      "actually think about",
+      "what you hear"
+     ],
+     "fr": "ralentis et [[réfléchis vraiment]] à ce que t'entends",
+     "texte": "sig de vigtige ord [[højt]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_57336742.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "ingen [[rigtige samtaler]]"
+    },
+    "T2": {
+     "en": [
+      "you watch hundreds of videos",
+      "a day and can't remember a",
+      "single one by dinner. that is",
+      "frying your memory"
+     ],
+     "fr": "tu regardes des centaines de vidéos par jour et le soir [[t'en as plus une seule en tête]]. ça grille ta mémoire",
+     "texte": "i et studie forbedrede 10 min snak arbejdshukommelsen [[lige så meget som intellektuelle opgaver]]"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "fr": "ce qui a remplacé mon scroll, c'est un livre le soir, des balades sans musique et [[l'appli Sophia]], hier sur Camus",
+     "texte": "mine 5 min i dag på [[Sophia-appen]]: hvorfor renæssancen startede i italien. om aftenen havde jeg noget at fortælle"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "fr": "[[protège ta mémoire !!]]",
+     "texte": "[[ring til nogen!!]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "typing notes on your laptop"
+     ],
+     "fr": "prendre tes notes [[sur ton ordi]]",
+     "texte": "[[aldrig komme]] ud hjemmefra"
+    },
+    "T2": {
+     "en": [
+      "typing is so fast that you",
+      "copy everything word for",
+      "word without thinking",
+      "about it"
+     ],
+     "fr": "tu tapes si vite que tu recopies tout [[mot pour mot]] sans y réfléchir",
+     "texte": "online undervisning, takeaway, serier, og du har [[ikke set et eneste træ]] hele ugen"
+    },
+    "T3": {
+     "en": [
+      "writing by hand forces you",
+      "to put it in your own words,",
+      "so it actually sticks"
+     ],
+     "fr": "écrire à la main t'oblige à [[le dire avec tes mots]], du coup ça reste vraiment",
+     "texte": "i et studie forbedrede en gåtur i en park [[hukommelsen]] mere end en gåtur i byen"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_12aa2ce1.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "become dangerously good",
+      "at communication"
+     ],
+     "fr": "deviens [[une machine]] en communication",
+     "texte": "læse alt på skærm, [[aldrig på papir]]"
+    },
+    "T2": {
+     "en": [
+      "learn how to speak",
+      "clearly, ask better",
+      "questions, negotiate,",
+      "listen, and handle",
+      "uncomfortable",
+      "conversations"
+     ],
+     "fr": "apprends à parler clairement, à poser les bonnes questions, à négocier, à écouter et à gérer les discussions gênantes",
+     "texte": "pdf'er, slides, artikler, selv romaner, alt foregår på skærmen, og du læser [[den samme side]] tre gange"
+    },
+    "T3": {
+     "en": [
+      "a lot of “talent” gets ignored because the",
+      "person can't explain what they know or",
+      "get other people on board"
+     ],
+     "fr": "plein de « talents » passent à la trappe parce qu'ils savent pas expliquer ce qu'ils savent ni embarquer les autres",
+     "texte": "en metaanalyse fra 2018: man [[forstår bedre på papir]], især under tidspres. print det vigtige!!"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_040612f9.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

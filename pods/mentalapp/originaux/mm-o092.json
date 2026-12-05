@@ -1,0 +1,527 @@
+{
+ "id": "mm-o092",
+ "titre": "how to fix your screen time",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "screen time fixes, ranked by what actually cuts it #screentime #mentalmaxxing #tierlist #digitaldetox",
+  "hu": "képernyőidő-trükkök, aszerint, mi csökkenti tényleg #képernyőidő #mentalmaxxing #tierlist #digitálisdetox",
+  "pl": "sposoby na czas ekranowy, według tego, co naprawdę działa #czasekranowy #mentalmaxxing #tierlist #cyfrowydetoks",
+  "fr": "astuces contre le temps d’écran, classées selon ce qui marche #tempsdecran #mentalmaxxing #tierlist #detoxdigitale"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/2",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "how to fix your",
+   "hu": "így fogd vissza",
+   "pl": "jak naprawić",
+   "fr": "comment réduire"
+  },
+  "gros": {
+   "en": "screen time",
+   "hu": "a telód",
+   "pl": "czas ekranowy",
+   "fr": "ton temps"
+  },
+  "bas": {
+   "en": "(for real)",
+   "hu": "használatát",
+   "pl": "(naprawdę)",
+   "fr": "d’écran"
+  },
+  "edition": {
+   "en": "digital detox edition",
+   "hu": "digitális detox",
+   "pl": "edycja cyfrowy detoks",
+   "fr": "édition détox digitale"
+  },
+  "par_langue": {
+   "hu": {
+    "image": {
+     "src": "7690401294120389889/2",
+     "boite": [
+      216,
+      6,
+      648,
+      498
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7698939556371975431/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my fixes",
+  "hu": "értékeld a trükkjeim",
+  "pl": "oceń moje sposoby",
+  "fr": "note mes astuces"
+ },
+ "pied": {
+  "en": "what’s your screen time today?",
+  "hu": "mennyi ma a képernyőidőd?",
+  "pl": "ile dziś siedzisz w telefonie?",
+  "fr": "t’es à combien d’écran aujourd’hui ?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "cuts it fast",
+    "hu": "gyorsan csökkenti",
+    "pl": "tnie szybko",
+    "fr": "le coupe vite"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "hu": "telefon|másik szobában",
+      "pl": "telefon|w innym pokoju",
+      "fr": "téléphone dans|une autre pièce"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "screen time|limits",
+      "hu": "képernyőidő-|limit",
+      "pl": "limity|czasu ekranu",
+      "fr": "limites de|temps d’écran"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "hu": "hosszú séta|a szabadban",
+      "pl": "długi spacer|na dworze",
+      "fr": "une longue|marche dehors"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "hu": "működik",
+    "pl": "działa",
+    "fr": "marche"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "phone in|a drawer",
+      "hu": "telefon|a fiókban",
+      "pl": "telefon|w szufladzie",
+      "fr": "téléphone|dans un tiroir"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "hu": "olvasás",
+      "pl": "czytanie",
+      "fr": "lire"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "hu": "hideg zuhany",
+      "pl": "zimny prysznic",
+      "fr": "douche froide"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess",
+      "hu": "sakk",
+      "pl": "szachy",
+      "fr": "échecs"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "hu": "segít",
+    "pl": "pomaga",
+    "fr": "aide"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      742,
+      739,
+      230,
+      94
+     ],
+     "t": {
+      "en": "focus mode",
+      "hu": "fókusz mód",
+      "pl": "tryb skupienia",
+      "fr": "mode focus"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "sitting|in silence",
+      "hu": "csendben|ülni",
+      "pl": "siedzieć|w ciszy",
+      "fr": "rester|en silence"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "hu": "főzés",
+      "pl": "gotowanie",
+      "fr": "cuisiner"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "hu": "meditáció",
+      "pl": "medytacja",
+      "fr": "méditation"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "hu": "alig",
+    "pl": "ledwo",
+    "fr": "à peine"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "deleting insta|for a day",
+      "hu": "insta törlése|egy napra",
+      "pl": "insta usunięte|na dzień",
+      "fr": "virer insta|un jour"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "hu": "motivációs|videók",
+      "pl": "filmiki|motywacyjne",
+      "fr": "vidéos|motivation"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      658,
+      1086,
+      76,
+      94
+     ],
+     "t": {
+      "en": "buying a planner",
+      "hu": "új határidőnapló",
+      "pl": "nowy planer",
+      "fr": "acheter un agenda"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one episode",
+      "hu": "egy rész",
+      "pl": "jeden odcinek",
+      "fr": "un épisode"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "adds more",
+    "hu": "növeli",
+    "pl": "dokłada",
+    "fr": "en rajoute"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "hu": "cukor",
+      "pl": "cukier",
+      "fr": "sucre"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "hu": "csoportos|chatek",
+      "pl": "czaty|grupowe",
+      "fr": "groupes|de discussion"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "hu": "gaming|egész nap",
+      "pl": "granie|cały dzień",
+      "fr": "gaming|toute la journée"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "hu": "nassolás",
+      "pl": "przekąski",
+      "fr": "grignoter"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "screen addict",
+   "hu": "telefonfüggő",
+   "pl": "uzależnienie",
+   "fr": "accro à l’écran"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "hu": "doomscrolling",
+     "pl": "doomscrolling",
+     "fr": "scroller sans fin"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "“just one reel”",
+     "hu": "„csak egy reel”",
+     "pl": "„tylko jeden reel”",
+     "fr": "« juste un reel »"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "hu": "fogadási appok",
+     "pl": "bukmacherka",
+     "fr": "applis de paris"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "hu": "a te tipped|(kommenteld)",
+     "pl": "twój typ|(skomentuj)",
+     "fr": "ton choix|(commente)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 22/11 : full test, accroche « how to fix your X », thème temps d’écran. Langues en, hu, pl, fr ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

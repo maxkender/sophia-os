@@ -1,0 +1,576 @@
+{
+ "id": "mm-o131",
+ "titre": "Habits that steal your focus, ranked",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "84ce1277-05fc-4c30-a8c7-bf4861fa554e",
+ "legendes": {
+  "en": "habits that steal your focus, ranked #focus #mentalmaxxing #tierlist #productivity",
+  "pl": "nawyki, które kradną ci skupienie, ranking #skupienie #mentalmaxxing #tierlist #produktywność",
+  "fr": "les habitudes qui volent ton focus, classées #concentration #mentalmaxxing #tierlist #productivite",
+  "it": "le abitudini che ti rubano il focus, in classifica #concentrazione #mentalmaxxing #tierlist #produttività",
+  "hu": "szokások, amik ellopják a fókuszodat, rangsorolva #fókusz #mentalmaxxing #tierlist #hatékonyság"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7697820355800370448/6",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "habits that steal",
+   "pl": "nawyki, które",
+   "fr": "les habitudes qui",
+   "it": "abitudini che",
+   "hu": "szokások, amik"
+  },
+  "gros": {
+   "en": "your focus",
+   "pl": "kradną skupienie",
+   "fr": "volent ton focus",
+   "it": "rubano il focus",
+   "hu": "ellopják a fókuszt"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pl": "(ranking)",
+   "fr": "(classées)",
+   "it": "(classifica)",
+   "hu": "(rangsor)"
+  },
+  "edition": {
+   "en": "focus thieves edition",
+   "pl": "edycja złodziei skupienia",
+   "fr": "édition voleurs de focus",
+   "it": "edizione ladri di focus",
+   "hu": "fókusztolvaj kiadás"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7693198322500259090/1",
+     "boite": [
+      265,
+      425,
+      580,
+      815
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7698939556371975431/1",
+     "boite": [
+      252,
+      402,
+      606,
+      726
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7691308606603447559/1",
+     "boite": [
+      250,
+      300,
+      630,
+      516
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "thief or not?",
+  "pl": "złodziej czy nie?",
+  "fr": "voleur ou pas ?",
+  "it": "ladro o no?",
+  "hu": "tolvaj vagy sem?"
+ },
+ "pied": {
+  "en": "which one steals yours?",
+  "pl": "który kradnie twoje?",
+  "fr": "lequel vole le tien ?",
+  "it": "quale ruba il tuo?",
+  "hu": "melyik lopja a tiédet?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "focus-proof",
+    "pl": "chroni skupienie",
+    "fr": "anti-distraction",
+    "it": "a prova di focus",
+    "hu": "golyóálló fókusz"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "pl": "8h snu",
+      "fr": "8h de sommeil",
+      "it": "8h di sonno",
+      "hu": "8 óra alvás"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "pl": "telefon|w innym pokoju",
+      "fr": "téléphone dans|une autre pièce",
+      "it": "telefono|fuori stanza",
+      "hu": "telefon egy|másik szobában"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "one clear|goal",
+      "pl": "jeden jasny|cel",
+      "fr": "un objectif|clair",
+      "it": "un obiettivo|chiaro",
+      "hu": "egy világos|cél"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "harmless",
+    "pl": "niegroźne",
+    "fr": "inoffensif",
+    "it": "innocuo",
+    "hu": "ártalmatlan"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "daylight",
+      "pl": "światło dzienne",
+      "fr": "lumière du jour",
+      "it": "luce|naturale",
+      "hu": "napfény"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "pl": "picie wody",
+      "fr": "boire de l’eau",
+      "it": "bere acqua",
+      "hu": "víz"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "silence",
+      "pl": "cisza",
+      "fr": "le silence",
+      "it": "silenzio",
+      "hu": "csend"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "clean desk",
+      "pl": "czyste biurko",
+      "fr": "bureau rangé",
+      "it": "scrivania|in ordine",
+      "hu": "tiszta|asztal"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "small leak",
+    "pl": "mały wyciek",
+    "fr": "petite fuite",
+    "it": "piccola perdita",
+    "hu": "kis szivárgás"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "long naps",
+      "pl": "długie|drzemki",
+      "fr": "longues|siestes",
+      "it": "pisolini|lunghi",
+      "hu": "hosszú|szundik"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "snacking",
+      "pl": "podjadanie",
+      "fr": "grignoter",
+      "it": "snack|continui",
+      "hu": "nassolás"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music|with lyrics",
+      "pl": "muzyka|ze słowami",
+      "fr": "musique|avec paroles",
+      "it": "musica|con testo",
+      "hu": "szöveges|zene"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "third coffee",
+      "pl": "trzecia kawa",
+      "fr": "troisième café",
+      "it": "terzo caffè",
+      "hu": "harmadik|kávé"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "big leak",
+    "pl": "duży wyciek",
+    "fr": "grosse fuite",
+    "it": "grande perdita",
+    "hu": "nagy szivárgás"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "pl": "zakupy|online",
+      "fr": "shopping|en ligne",
+      "it": "shopping|online",
+      "hu": "online|vásárlás"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in the background",
+      "pl": "youtube|w tle",
+      "fr": "youtube|en fond",
+      "it": "youtube|in sottofondo",
+      "hu": "youtube|a háttérben"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "notifications",
+      "pl": "powiadomienia",
+      "fr": "notifications",
+      "it": "notifiche",
+      "hu": "értesítések"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "sugar rush",
+      "pl": "cukrowy|haj",
+      "fr": "shoot de sucre",
+      "it": "picco|di zuccheri",
+      "hu": "cukorlöket"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "focus gone",
+    "pl": "skupienie znika",
+    "fr": "focus perdu",
+    "it": "focus perso",
+    "hu": "fókusz oda"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series|while working",
+      "pl": "serial|przy pracy",
+      "fr": "une série|en bossant",
+      "it": "una serie|mentre lavori",
+      "hu": "sorozat|munka közben"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late nights",
+      "pl": "późne noce",
+      "fr": "nuits courtes",
+      "it": "fare tardi",
+      "hu": "késői|lefekvés"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "“one” match",
+      "pl": "„jeden” mecz",
+      "fr": "« une » partie",
+      "it": "“una” partita",
+      "hu": "„egy” meccs"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "pl": "czaty|grupowe",
+      "fr": "groupes|de discussion",
+      "it": "chat|di gruppo",
+      "hu": "csoportos|chatek"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "focus killer",
+   "pl": "zabójca skupienia",
+   "fr": "tueur de focus",
+   "it": "killer del focus",
+   "hu": "fókuszgyilkos"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pl": "reels bez końca",
+     "fr": "reels à l’infini",
+     "it": "reel infiniti",
+     "hu": "végtelen|reels"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "fr": "scroller sans fin",
+     "it": "doomscrolling",
+     "hu": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "bukmacherka",
+     "fr": "applis de paris",
+     "it": "app di|scommesse",
+     "hu": "fogadós|appok"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "fr": "ton choix|(commente)",
+     "it": "la tua scelta|(commenta)",
+     "hu": "a te tipped|(kommenteld)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 05/12 : déclinaison G2 #1 de la boîte (parent mm-o098-s, 4,8 k vues en en), accroche reformulée « Habits that steal your focus, ranked ». Cases du parent remélangées, Sophia en 4e case du S+. Langues en, pl, fr, it, hu ; couverture propre à chaque langue."
+}

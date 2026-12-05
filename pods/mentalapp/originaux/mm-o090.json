@@ -1,0 +1,816 @@
+{
+ "id": "mm-o090",
+ "titre": "tier list of Confidence boosters",
+ "position_app": 2,
+ "legendes": {
+  "en": "confidence boosters, ranked by what actually lasts #confidence #mentalmaxxing #tierlist #selfimprovement",
+  "fr": "ce qui booste la confiance, classé selon ce qui dure #confiance #mentalmaxxing #tierlist #developpementpersonnel",
+  "de": "Selbstvertrauen-Booster, danach gerankt, was wirklich bleibt #selbstvertrauen #mentalmaxxing #tierlist #selbstverbesserung",
+  "pl": "co daje pewność siebie, według tego, co naprawdę zostaje #pewnośćsiebie #mentalmaxxing #tierlist #rozwojosobisty",
+  "es": "lo que te da confianza, según lo que de verdad dura #confianza #mentalmaxxing #tierlist #superacionpersonal",
+  "hu": "önbizalom-növelők, aszerint, mi marad meg igazán #önbizalom #mentalmaxxing #tierlist #önfejlesztés",
+  "it": "cosa ti dà sicurezza, in base a cosa dura davvero #autostima #mentalmaxxing #tierlist #crescitapersonale",
+  "pt-BR": "o que te dá confiança, pelo que dura de verdade #confianca #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "ro": "ce îți crește încrederea, clasat după ce chiar durează #incredere #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "tr": "özgüveni artıran şeyler, gerçekten kalıcı olana göre sıralı #özgüven #mentalmaxxing #tierlist #kişiselgelişim"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7701153376846826760/1",
+   "boite": [
+    320,
+    345,
+    455,
+    545
+   ]
+  },
+  "edition": {
+   "en": "main character edition",
+   "fr": "édition perso principal",
+   "de": "Hauptfigur-Edition",
+   "pl": "edycja główna postać",
+   "es": "edición protagonista",
+   "hu": "főszereplő kiadás",
+   "it": "edizione protagonista",
+   "pt-BR": "edição protagonista",
+   "ro": "ediția personaj principal",
+   "tr": "ana karakter edisyonu"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7697820355800370448/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7707297266737958151/1",
+     "boite": [
+      450,
+      370,
+      360,
+      350
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7699644186470976786/1",
+     "boite": [
+      198,
+      378,
+      684,
+      738
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7699644186470976786/6",
+     "boite": [
+      160,
+      400,
+      780,
+      500
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7697820355800370448/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "classique"
+   }
+  },
+  "haut": {
+   "en": "tier list of",
+   "fr": "tier list de ce",
+   "de": "Tierlist der",
+   "pl": "tier list:",
+   "es": "tier list de lo",
+   "hu": "tier list:",
+   "it": "tier list di cosa",
+   "pt-BR": "tier list do que",
+   "ro": "tier list cu ce",
+   "tr": "tier list:"
+  },
+  "gros": {
+   "en": "Confidence",
+   "fr": "qui booste",
+   "de": "Selbstvertrauen-",
+   "pl": "pewność",
+   "es": "que sube",
+   "hu": "önbizalom",
+   "it": "aumenta",
+   "pt-BR": "turbina",
+   "ro": "îți crește",
+   "tr": "özgüven"
+  },
+  "bas": {
+   "en": "boosters",
+   "fr": "ta confiance",
+   "de": "Booster",
+   "pl": "siebie",
+   "es": "tu confianza",
+   "hu": "boosterek",
+   "it": "la fiducia",
+   "pt-BR": "sua confiança",
+   "ro": "încrederea",
+   "tr": "artıranlar"
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "fr": "prouve-moi le contraire",
+  "de": "beweis mir das Gegenteil",
+  "pl": "udowodnij, że się mylę",
+  "es": "demuéstrame lo contrario",
+  "hu": "cáfolj meg",
+  "it": "dimostrami il contrario",
+  "pt-BR": "me prova o contrário",
+  "ro": "dovedește-mi că greșesc",
+  "tr": "aksini kanıtla"
+ },
+ "pied": {
+  "en": "what gave you the most confidence?",
+  "fr": "qu’est-ce qui t’a le plus donné confiance ?",
+  "de": "was gibt dir Selbstvertrauen?",
+  "pl": "co dało ci najwięcej pewności?",
+  "es": "¿qué te dio más confianza?",
+  "hu": "neked mi adott önbizalmat?",
+  "it": "cosa ti ha dato più sicurezza?",
+  "pt-BR": "o que mais te deu confiança?",
+  "ro": "ce ți-a dat cea mai multă încredere?",
+  "tr": "sana en çok özgüveni ne verdi?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "real confidence",
+    "fr": "vraie confiance",
+    "de": "echtes Selbstvertrauen",
+    "pl": "prawdziwa pewność",
+    "es": "confianza real",
+    "hu": "valódi önbizalom",
+    "it": "fiducia vera",
+    "pt-BR": "confiança real",
+    "ro": "încredere reală",
+    "tr": "gerçek özgüven"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      805,
+      241,
+      99,
+      94
+     ],
+     "t": {
+      "en": "getting good|at a skill",
+      "fr": "devenir bon|à un truc",
+      "de": "in etwas|gut werden",
+      "pl": "bycie dobrym|w czymś",
+      "es": "ser bueno|en algo",
+      "hu": "jó lenni|valamiben",
+      "it": "diventare bravo|in qualcosa",
+      "pt-BR": "ficar bom|em algo",
+      "ro": "să devii bun|la ceva",
+      "tr": "bir işte|iyi olmak"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "keeping|your word",
+      "fr": "tenir|parole",
+      "de": "Wort|halten",
+      "pl": "dotrzymywanie|słowa",
+      "es": "cumplir|tu palabra",
+      "hu": "betartani|a szavad",
+      "it": "mantenere|la parola",
+      "pt-BR": "cumprir|sua palavra",
+      "ro": "să-ți ții|cuvântul",
+      "tr": "sözünü|tutmak"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "fr": "muscu",
+      "de": "Krafttraining",
+      "pl": "siłka",
+      "es": "pesas",
+      "hu": "súlyzózás",
+      "it": "pesi",
+      "pt-BR": "musculação",
+      "ro": "sala",
+      "tr": "ağırlık|kaldırmak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "fr": "fort",
+    "de": "stark",
+    "pl": "mocne",
+    "es": "fuerte",
+    "hu": "erős",
+    "it": "forte",
+    "pt-BR": "forte",
+    "ro": "puternic",
+    "tr": "güçlü"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "walking alone",
+      "fr": "marcher seul",
+      "de": "allein spazieren",
+      "pl": "samotne spacery",
+      "es": "caminar solo",
+      "hu": "egyedül sétálni",
+      "it": "camminare da solo",
+      "pt-BR": "andar sozinho",
+      "ro": "plimbări|singur",
+      "tr": "yalnız|yürümek"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "finishing|what you start",
+      "fr": "finir ce que|tu commences",
+      "de": "beenden, was|du anfängst",
+      "pl": "kończenie|tego, co zaczynasz",
+      "es": "terminar lo que|empiezas",
+      "hu": "befejezni,|amit elkezdesz",
+      "it": "finire quello|che inizi",
+      "pt-BR": "terminar o que|você começa",
+      "ro": "să termini|ce începi",
+      "tr": "başladığını|bitirmek"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      662,
+      239,
+      102,
+      99
+     ],
+     "t": {
+      "en": "beating|your PR",
+      "fr": "battre|ton record",
+      "de": "Rekord|brechen",
+      "pl": "pobicie|rekordu",
+      "es": "superar|tu récord",
+      "hu": "megdönteni|a rekordod",
+      "it": "battere il record",
+      "pt-BR": "bater|seu recorde",
+      "ro": "să-ți bați|recordul",
+      "tr": "rekorunu|kırmak"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "fr": "douche froide",
+      "de": "kalte Dusche",
+      "pl": "zimny prysznic",
+      "es": "ducha fría",
+      "hu": "hideg zuhany",
+      "it": "doccia fredda",
+      "pt-BR": "banho gelado",
+      "ro": "duș rece",
+      "tr": "soğuk duş"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "fr": "solide",
+    "de": "solide",
+    "pl": "solidne",
+    "es": "sólido",
+    "hu": "stabil",
+    "it": "solido",
+    "pt-BR": "sólido",
+    "ro": "solid",
+    "tr": "sağlam"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess",
+      "fr": "échecs",
+      "de": "Schach",
+      "pl": "szachy",
+      "es": "ajedrez",
+      "hu": "sakk",
+      "it": "scacchi",
+      "pt-BR": "xadrez",
+      "ro": "șah",
+      "tr": "satranç"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "fr": "8h de sommeil",
+      "de": "8h Schlaf",
+      "pl": "8h snu",
+      "es": "8h de sueño",
+      "hu": "8 óra alvás",
+      "it": "8 ore di sonno",
+      "pt-BR": "8h de sono",
+      "ro": "8h de somn",
+      "tr": "8 saat uyku"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "eating clean",
+      "fr": "manger sain",
+      "de": "sauber essen",
+      "pl": "czyste jedzenie",
+      "es": "comer limpio",
+      "hu": "egészséges kaja",
+      "it": "mangiare sano",
+      "pt-BR": "comer bem",
+      "ro": "mâncat|sănătos",
+      "tr": "temiz|beslenmek"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "fr": "méditation",
+      "de": "Meditation",
+      "pl": "medytacja",
+      "es": "meditación",
+      "hu": "meditáció",
+      "it": "meditazione",
+      "pt-BR": "meditação",
+      "ro": "meditație",
+      "tr": "meditasyon"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "helps a bit",
+    "fr": "aide un peu",
+    "de": "hilft etwas",
+    "pl": "trochę pomaga",
+    "es": "ayuda un poco",
+    "hu": "segít egy kicsit",
+    "it": "aiuta un po’",
+    "pt-BR": "ajuda um pouco",
+    "ro": "ajută puțin",
+    "tr": "biraz yardımcı"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee",
+      "fr": "café",
+      "de": "Kaffee",
+      "pl": "kawa",
+      "es": "café",
+      "hu": "kávé",
+      "it": "caffè",
+      "pt-BR": "café",
+      "ro": "cafea",
+      "tr": "kahve"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "fr": "boire de l’eau",
+      "de": "Wasser trinken",
+      "pl": "picie wody",
+      "es": "beber agua",
+      "hu": "vízivás",
+      "it": "bere acqua",
+      "pt-BR": "água",
+      "ro": "apă",
+      "tr": "su içmek"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "fr": "nouvelle tenue",
+      "de": "neues Outfit",
+      "pl": "nowy outfit",
+      "es": "outfit nuevo",
+      "hu": "új szett",
+      "it": "outfit nuovo",
+      "pt-BR": "roupa nova",
+      "ro": "outfit nou",
+      "tr": "yeni|kombin"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "hype playlist",
+      "fr": "playlist qui motive",
+      "de": "Motivations-Playlist",
+      "pl": "playlista|na hype",
+      "es": "playlist motivadora",
+      "hu": "pörgős playlist",
+      "it": "playlist carica",
+      "pt-BR": "playlist|pra animar",
+      "ro": "playlist|de hype",
+      "tr": "gaz veren|playlist"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "fake confidence",
+    "fr": "fausse confiance",
+    "de": "falsches Selbstvertrauen",
+    "pl": "fake pewność",
+    "es": "falsa confianza",
+    "hu": "kamu önbizalom",
+    "it": "finta fiducia",
+    "pt-BR": "confiança fake",
+    "ro": "încredere falsă",
+    "tr": "sahte özgüven"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "motivation|videos",
+      "fr": "vidéos|motivation",
+      "de": "Motivations-|videos",
+      "pl": "filmiki|motywacyjne",
+      "es": "vídeos de|motivación",
+      "hu": "motivációs|videók",
+      "it": "video|motivazionali",
+      "pt-BR": "vídeos de|motivação",
+      "ro": "video-uri|motivaționale",
+      "tr": "motivasyon|videoları"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "likes on|your posts",
+      "fr": "les likes|sur tes posts",
+      "de": "Likes auf|deine Posts",
+      "pl": "lajki|pod postami",
+      "es": "likes en|tus posts",
+      "hu": "lájkok|a posztjaidon",
+      "it": "like ai|tuoi post",
+      "pt-BR": "likes nos|seus posts",
+      "ro": "like-uri|la postări",
+      "tr": "postlarındaki|beğeniler"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "fr": "compléments",
+      "de": "Supplements",
+      "pl": "suplementy",
+      "es": "suplementos",
+      "hu": "étrend-|kiegészítők",
+      "it": "integratori",
+      "pt-BR": "suplementos",
+      "ro": "suplimente",
+      "tr": "takviyeler"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "ranked wins",
+      "fr": "victoires en ranked",
+      "de": "Ranked-Siege",
+      "pl": "wygrane|w rankedach",
+      "es": "victorias ranked",
+      "hu": "ranked győzelmek",
+      "it": "vittorie ranked",
+      "pt-BR": "vitórias|no ranked",
+      "ro": "victorii|în ranked",
+      "tr": "ranked|galibiyetleri"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "kills it",
+   "fr": "la tue",
+   "de": "zerstört es",
+   "pl": "zabija ją",
+   "es": "la mata",
+   "hu": "kinyírja",
+   "it": "la uccide",
+   "pt-BR": "acaba com ela",
+   "ro": "o distruge",
+   "tr": "öldürür"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "comparing|on reels",
+     "fr": "se comparer|sur les reels",
+     "de": "Vergleichen|auf Reels",
+     "pl": "porównywanie się|na reelsach",
+     "es": "compararte|en reels",
+     "hu": "méricskélés|a reelseken",
+     "it": "confrontarsi|sui reel",
+     "pt-BR": "se comparar|nos reels",
+     "ro": "să te compari|pe reels",
+     "tr": "reels'te|kıyaslanmak"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     272,
+     848,
+     91,
+     97
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "fr": "scroller sans fin",
+     "de": "Doomscrolling",
+     "pl": "doomscrolling",
+     "es": "scroll infinito",
+     "hu": "doomscrolling",
+     "it": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "fr": "scroller à 3h",
+     "de": "Scrollen um 3",
+     "pl": "scroll|o 3 w nocy",
+     "es": "scroll a las 3",
+     "hu": "scrollozás|hajnali 3-kor",
+     "it": "scrollare alle 3",
+     "pt-BR": "scroll às 3h",
+     "ro": "scroll|la 3 noaptea",
+     "tr": "gece 3'te|scroll"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "de": "deine Wahl|(kommentiere)",
+     "pl": "twój typ|(skomentuj)",
+     "es": "tu opción|(comenta)",
+     "hu": "a te tipped|(kommenteld)",
+     "it": "la tua scelta|(commenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "ro": "opțiunea ta|(comentează)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 22/11 : déclinaison G1 #2 de la boîte (parent mm-o014), titre mot pour mot, cases du parent remélangées, Sophia en 1re case du S+. Langues en, fr, de, pl ; couverture propre à chaque langue. Parent déclaré : version Sophia (la boîte donnait la version UnSwipe, parent_introuvable). Rattrapage du 23/11 : es, hu, it, pt-BR. Rattrapage du 25/11 : ro (textes traduits par un sous-agent, relus sur la planche). Rattrapage du 28/11 : tr (textes traduits par un sous-agent, relus sur la planche).",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "102b3a72-22b4-4878-8898-c2c930f40b0c"
+}

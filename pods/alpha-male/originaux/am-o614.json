@@ -1,0 +1,72 @@
+{
+ "source_id": "am-o614",
+ "type_bleo": "full_test",
+ "titre": "How to pick a Christmas gift that actually lands #men #christmas #gifts #holidays #giving",
+ "musique_titre": "Interstellar",
+ "musique_url": "https://www.tiktok.com/music/interstellar-7396002037526710273",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Full test du jour (7 sur 11, jauge : 11 sur 37 ; thèmes de saison). Accroche jamais faite chez nous : aucun « christmas gift » dans donnees/label.json. reference_url : slides du deck de référence 7595281061660085516, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "99bffd16",
+   "texte_overlay": "How to pick a Christmas gift that\nactually lands",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "204283b9",
+   "texte_overlay": "1. Note what they mention all year",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "24b39354",
+   "texte_overlay": "2. Upgrade something they use daily",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "a31c62ef",
+   "texte_overlay": "3. Experiences beat objects",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "2392c702",
+   "texte_overlay": "4. Add a handwritten note",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "2287732d",
+   "texte_overlay": "5. Wrap it properly",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "fc7c2714",
+   "texte_overlay": "6. Know the story behind the gift\n\nThe giver who knows is remembered.",
+   "texte_sophia": "6. Know the story behind the gift.\nI read up on the Sophia app.\nPeople remember that.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "4843d17b",
+   "texte_overlay": "7. Budget first, then shop",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/8.jpg"
+  },
+  {
+   "position": 9,
+   "media_id": "22357add",
+   "texte_overlay": "8. Buy early. Never Dec 24.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/9.jpg"
+  },
+  {
+   "position": 10,
+   "media_id": "42391d31",
+   "texte_overlay": "9. Watch them open it",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/10.jpg"
+  }
+ ]
+}

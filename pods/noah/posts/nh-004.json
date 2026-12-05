@@ -1,0 +1,484 @@
+{
+ "id": "nh-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+  "vues": 15000,
+  "publie_le": "2026-11-27",
+  "accroche": "How to get your sh*t together (20's edition)"
+ },
+ "titre": {
+  "en": "How to get your sh*t together (20's edition)",
+  "hu": "Hogyan szedd össze magad (huszonéves kiadás)",
+  "sr": "Kako da središ svoj život (izdanje za dvadesete)",
+  "it": "Come rimettersi in sesto (edizione ventenni)",
+  "ro": "Cum să-ți pui viața în ordine (ediția anilor 20)",
+  "pt-BR": "Como pôr ordem na vida (edição 20 e poucos)",
+  "tr": "Hayatını nasıl toparlarsın (20'ler versiyonu)"
+ },
+ "legendes": {
+  "en": "the 20's edition. save it for later.\n\n#selfimprovement #discipline #lockedin #mindset #20s",
+  "hu": "a huszonéves kiadás. mentsd el későbbre.\n\n#önfejlesztés #fegyelem #férfiak #mindset #fejlődés",
+  "sr": "izdanje za dvadesete. sačuvaj za kasnije.\n\n#samorazvoj #disciplina #muškarci #mindset #napredak",
+  "it": "l'edizione per ventenni. salvalo per dopo.\n\n#crescitapersonale #disciplina #uomini #mindset #miglioramento",
+  "ro": "ediția anilor 20. salvează-l pentru mai târziu.\n\n#dezvoltarepersonala #disciplina #barbati #mindset #progres",
+  "pt-BR": "a edição dos 20 e poucos. salva pra depois.\n\n#autodesenvolvimento #disciplina #masculinidade #mindset #foco",
+  "tr": "20'ler versiyonu. sonra bakmak için kaydet.\n\n#kişiselgelişim #disiplin #erkek #mindset #odak"
+ },
+ "musique": {
+  "titre": "still love you (2x slowed)",
+  "url": "https://www.tiktok.com/music/still-love-you-2x-slowed-7697162081816578054"
+ },
+ "images": {
+  "images/source/7712604020178717972/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+   "slide": 1
+  },
+  "images/source/7712604020178717972/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+   "slide": 2
+  },
+  "images/source/7712604020178717972/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+   "slide": 3
+  },
+  "images/source/7712604020178717972/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+   "slide": 4
+  },
+  "images/source/7712604020178717972/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+   "slide": 5
+  },
+  "images/source/7712604020178717972/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+   "slide": 6
+  },
+  "images/compte/orange-pomme.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712604020178717972",
+   "slide": 4
+  }
+ },
+ "notes": "Preuve : « How to get your sh*t together (20's edition) » (15 k vues), son 4e post le plus vu. Remake SANS IA : ses 6 slides au pixel près (images/source/7712604020178717972), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture : sa photo de David Goggins qui court (une célébrité) remplacée par sa photo d'une orange et d'une pomme (sa slide 4, images/compte) ; sa chambre, son homme de dos à la barre et son moine restent. Slide 6 (sa slide Wondering, la dernière) : sa capture effacée, le logo de Sophia à la place ; sa phrase sur Wondering (et Duolingo) devient une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7712604020178717972/1.jpg",
+   "zones": [
+    {
+     "id": "g",
+     "type": "image",
+     "src": "images/compte/orange-pomme.jpg",
+     "box": [
+      95,
+      131,
+      260,
+      254
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "vertical": "bas",
+     "box": [
+      40,
+      390,
+      1000,
+      148
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      540,
+      680,
+      60
+     ]
+    }
+   ],
+   "en": {
+    "t": "How to get your sh*t together",
+    "p": "(20's edition)"
+   },
+   "hu": {
+    "t": "Hogyan szedd össze magad",
+    "p": "(huszonéves kiadás)"
+   },
+   "sr": {
+    "t": "Kako da središ svoj život",
+    "p": "(izdanje za dvadesete)"
+   },
+   "it": {
+    "t": "Come rimettersi in sesto",
+    "p": "(edizione ventenni)"
+   },
+   "ro": {
+    "t": "Cum să-ți pui viața în ordine",
+    "p": "(ediția anilor 20)"
+   },
+   "pt-BR": {
+    "t": "Como pôr ordem na vida",
+    "p": "(edição 20 e poucos)"
+   },
+   "tr": {
+    "t": "Hayatını nasıl toparlarsın",
+    "p": "(20'ler versiyonu)"
+   }
+  },
+  {
+   "image": "images/source/7712604020178717972/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      250,
+      1000,
+      221
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      250,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      72,
+      469,
+      960,
+      390
+     ],
+     "largeur": 760
+    }
+   ],
+   "en": {
+    "t": "Keep your environment clean",
+    "c": "You don't need to live in a spotless house, but having clothes all over the floor and random cups on your desk gets old pretty quickly. It's also much easier to focus when your surroundings aren't a complete mess."
+   },
+   "hu": {
+    "t": "Tartsd tisztán a környezeted",
+    "c": "Nem kell makulátlan lakásban élned, de a padlón szétdobált ruhák és az asztalodon felejtett bögrék elég hamar az idegeidre mennek. Ráadásul sokkal könnyebb koncentrálni, ha nem teljes káosz vesz körül."
+   },
+   "sr": {
+    "t": "Održavaj svoj prostor čistim",
+    "c": "Ne moraš da živiš u besprekorno čistom stanu, ali odeća po podu i šolje razbacane po stolu brzo dosade. Uz to, mnogo je lakše da se skoncentrišeš kad oko tebe nije potpuni haos."
+   },
+   "it": {
+    "t": "Tieni pulito il tuo spazio",
+    "c": "Non devi vivere in una casa perfetta, ma i vestiti sparsi sul pavimento e le tazze dimenticate sulla scrivania stancano in fretta. E concentrarsi è molto più facile quando intorno a te non c'è il caos totale."
+   },
+   "ro": {
+    "t": "Păstrează-ți spațiul curat",
+    "c": "Nu trebuie să locuiești într-o casă impecabilă, dar hainele aruncate pe jos și cănile uitate pe birou devin obositoare destul de repede. Plus că e mult mai ușor să te concentrezi când nu ești înconjurat de haos total."
+   },
+   "pt-BR": {
+    "t": "Mantenha seu espaço limpo",
+    "c": "Você não precisa morar numa casa impecável, mas roupa espalhada pelo chão e copo esquecido na mesa cansam bem rápido. E é muito mais fácil se concentrar quando o lugar ao seu redor não é uma bagunça total."
+   },
+   "tr": {
+    "t": "Çevreni temiz tut",
+    "c": "Tertemiz bir evde yaşamak zorunda değilsin ama yere saçılmış kıyafetler ve masada unutulmuş bardaklar insanı çabuk bıktırır. Üstelik etrafın tam bir karmaşa değilken odaklanmak çok daha kolaydır."
+   }
+  },
+  {
+   "image": "images/source/7712604020178717972/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      250,
+      1000,
+      221
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      250,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      72,
+      469,
+      480,
+      720
+     ],
+     "largeur": 455
+    }
+   ],
+   "en": {
+    "t": "Keep your commitments",
+    "c": "If you say you're going to do something, do it. Show up when you say you will, finish the things you start and let people know when something changes. You don't have to be perfect, but you should be someone people can rely on. That includes being able to rely on yourself."
+   },
+   "hu": {
+    "t": "Tartsd be, amit vállalsz",
+    "c": "Ha azt mondod, megcsinálsz valamit, csináld meg. Légy ott, amikor mondtad, fejezd be, amit elkezdtél, és szólj, ha valami változik. Nem kell tökéletesnek lenned, de olyannak kell lenned, akire lehet számítani. Ebbe az is beletartozik, hogy magadra is számíthass."
+   },
+   "sr": {
+    "t": "Drži reč",
+    "c": "Ako kažeš da ćeš nešto uraditi, uradi to. Pojavi se kad si rekao da hoćeš, završi ono što započneš i javi ljudima kad se nešto promeni. Ne moraš biti savršen, ali treba da budeš neko na koga ljudi mogu da se oslone. To uključuje i to da možeš da se osloniš na sebe."
+   },
+   "it": {
+    "t": "Mantieni i tuoi impegni",
+    "c": "Se dici che farai una cosa, falla. Presentati quando dici che ci sarai, finisci quello che inizi e avvisa le persone quando qualcosa cambia. Non devi essere perfetto, ma dovresti essere qualcuno su cui gli altri possono contare. E questo vale anche per te stesso."
+   },
+   "ro": {
+    "t": "Respectă-ți angajamentele",
+    "c": "Dacă spui că faci ceva, fă-l. Apari când ai spus că vii, termină ce începi și anunță oamenii când se schimbă ceva. Nu trebuie să fii perfect, dar ar trebui să fii cineva pe care oamenii se pot baza. Inclusiv tu însuți."
+   },
+   "pt-BR": {
+    "t": "Cumpra seus compromissos",
+    "c": "Se você disse que vai fazer algo, faça. Apareça quando disse que ia aparecer, termine o que começou e avise as pessoas quando algo mudar. Você não precisa ser perfeito, mas precisa ser alguém com quem as pessoas podem contar. Inclusive você mesmo."
+   },
+   "tr": {
+    "t": "Sözlerini tut",
+    "c": "Bir şey yapacağını söylediysen yap. Geleceğini söylediğin zaman orada ol, başladığın işi bitir ve bir şey değişirse insanlara haber ver. Mükemmel olmak zorunda değilsin ama insanların güvenebileceği biri olmalısın. Buna kendine güvenebilmek de dahil."
+   }
+  },
+  {
+   "image": "images/source/7712604020178717972/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      250,
+      1000,
+      290
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      250,
+      1000,
+      270
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      65,
+      538,
+      960,
+      390
+     ],
+     "largeur": 740
+    }
+   ],
+   "en": {
+    "t": "Stop comparing your progress to others",
+    "c": "You don't know how long they've been working at something, what advantages they have or what they're struggling with behind the scenes. Take inspiration from people, sure, but don't turn their progress into a reason to feel bad about yours."
+   },
+   "hu": {
+    "t": "Ne hasonlítsd a fejlődésedet másokéhoz",
+    "c": "Nem tudod, mióta dolgoznak valamin, milyen előnyeik vannak, vagy mivel küzdenek a háttérben. Meríts belőlük inspirációt, persze, de ne hagyd, hogy az ő fejlődésük miatt rosszul érezd magad a sajátod miatt."
+   },
+   "sr": {
+    "t": "Prestani da porediš svoj napredak sa tuđim",
+    "c": "Ne znaš koliko dugo već rade na nečemu, koje prednosti imaju ni sa čim se bore iza scene. Inspiriši se ljudima, naravno, ali ne dozvoli da njihov napredak postane razlog da se osećaš loše zbog svog."
+   },
+   "it": {
+    "t": "Smetti di confrontare i tuoi progressi con quelli degli altri",
+    "c": "Non sai da quanto tempo ci lavorano, che vantaggi hanno o con cosa stanno lottando dietro le quinte. Prendi ispirazione dagli altri, certo, ma non trasformare i loro progressi in un motivo per sentirti male per i tuoi."
+   },
+   "ro": {
+    "t": "Nu-ți mai compara progresul cu al altora",
+    "c": "Nu știi de cât timp lucrează la ceva, ce avantaje au sau cu ce se luptă în culise. Inspiră-te de la oameni, sigur, dar nu transforma progresul lor într-un motiv să te simți prost pentru al tău."
+   },
+   "pt-BR": {
+    "t": "Pare de comparar seu progresso com o dos outros",
+    "c": "Você não sabe há quanto tempo eles trabalham naquilo, que vantagens têm ou com o que estão lutando por trás das câmeras. Se inspire nas pessoas, claro, mas não transforme o progresso delas num motivo pra se sentir mal com o seu."
+   },
+   "tr": {
+    "t": "İlerlemeni başkalarınınkiyle kıyaslamayı bırak",
+    "c": "Ne kadar zamandır bir şey üzerinde çalıştıklarını, hangi avantajlara sahip olduklarını ya da perde arkasında neyle uğraştıklarını bilmiyorsun. İnsanlardan ilham al tabii, ama onların ilerlemesini kendininki için kötü hissetmenin bir sebebine dönüştürme."
+   }
+  },
+  {
+   "image": "images/source/7712604020178717972/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      250,
+      1000,
+      227
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      250,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      58,
+      475,
+      490,
+      700
+     ],
+     "largeur": 460
+    }
+   ],
+   "en": {
+    "t": "Exercise consistently",
+    "c": "Find some form of exercise you enjoy and do it regularly. Could be a 20 minute stretching session everyday. Doesn't matter as long as you push your body. And it will thank you for not treating it like a decorative object."
+   },
+   "hu": {
+    "t": "Mozogj rendszeresen",
+    "c": "Találj valamilyen mozgást, amit szeretsz, és csináld rendszeresen. Lehet ez napi 20 perc nyújtás is. Mindegy, csak dolgoztasd meg a tested. És hálás lesz, amiért nem dísztárgyként kezeled."
+   },
+   "sr": {
+    "t": "Vežbaj redovno",
+    "c": "Pronađi neki oblik vežbanja koji voliš i radi ga redovno. Može to biti i 20 minuta istezanja svaki dan. Nije bitno, samo da pokrećeš telo. I biće ti zahvalno što ga ne tretiraš kao ukrasni predmet."
+   },
+   "it": {
+    "t": "Allenati con costanza",
+    "c": "Trova un tipo di attività fisica che ti piace e falla regolarmente. Possono essere anche 20 minuti di stretching al giorno. Non importa, basta che metti alla prova il tuo corpo. E ti ringrazierà per non averlo trattato come un soprammobile."
+   },
+   "ro": {
+    "t": "Fă mișcare constant",
+    "c": "Găsește o formă de mișcare care îți place și fă-o regulat. Pot fi și 20 de minute de stretching în fiecare zi. Nu contează, atâta timp cât îți pui corpul la treabă. Și o să-ți mulțumească că nu-l tratezi ca pe un obiect decorativ."
+   },
+   "pt-BR": {
+    "t": "Faça exercício com constância",
+    "c": "Encontre um tipo de exercício que você curta e faça com frequência. Pode ser uma sessão de 20 minutos de alongamento por dia. Não importa, desde que você mexa o corpo. E ele vai te agradecer por não tratá-lo como um objeto de decoração."
+   },
+   "tr": {
+    "t": "Düzenli egzersiz yap",
+    "c": "Sevdiğin bir egzersiz türü bul ve düzenli yap. Her gün 20 dakikalık esneme bile olabilir. Fark etmez, yeter ki bedenini zorla. Ve onu bir süs eşyası gibi görmediğin için sana teşekkür edecek."
+   }
+  },
+  {
+   "image": "images/source/7712604020178717972/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      110,
+      1000,
+      202
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      110,
+      1000,
+      180
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      55,
+      310,
+      500,
+      900
+     ],
+     "largeur": 470
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      570,
+      330,
+      470,
+      880
+     ]
+    }
+   ],
+   "en": {
+    "t": "Feed your brain every day",
+    "c": "This one is actually the most underrated because it gives you a better understanding of the world, helps you discover new interests and gives you more things to talk about.\n\nI use Sophia for this: short lessons written by teachers, with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Tápláld az agyad minden nap",
+    "c": "Ez a legalulértékeltebb, pedig jobban megérted tőle a világot, új érdeklődési köröket fedezel fel, és több dologról tudsz beszélgetni.\n\nÉn erre a Sophia alkalmazást használom: rövid leckék, tanárok írják őket, mindegyik után egy kvíz. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Hrani svoj mozak svaki dan",
+    "c": "Ovo je zapravo najpotcenjenije, jer ti daje bolje razumevanje sveta, pomaže ti da otkriješ nova interesovanja i daje ti više tema za razgovor.\n\nJa za ovo koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Nutri il cervello ogni giorno",
+    "c": "Questa è la più sottovalutata, perché ti dà una comprensione migliore del mondo, ti aiuta a scoprire nuovi interessi e ti dà più cose di cui parlare.\n\nIo per questo uso Sophia: lezioni brevi scritte da professori, con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Hrănește-ți creierul în fiecare zi",
+    "c": "Asta e de fapt cea mai subestimată, pentru că te ajută să înțelegi mai bine lumea, să descoperi interese noi și îți dă mai multe subiecte de discuție.\n\nEu folosesc Sophia pentru asta: lecții scurte scrise de profesori, cu un quiz după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Alimente seu cérebro todo dia",
+    "c": "Essa é, na verdade, a mais subestimada, porque te dá uma compreensão melhor do mundo, te ajuda a descobrir novos interesses e te dá mais assunto pra conversar.\n\nEu uso o Sophia pra isso: lições curtas escritas por professores, com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Beynini her gün besle",
+    "c": "Bu aslında en çok hafife alınanı, çünkü dünyayı daha iyi anlamanı sağlar, yeni ilgi alanları keşfetmene yardım eder ve konuşacak daha çok şeyin olur.\n\nBen bunun için Sophia'yı kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersin ardından kısa bir test. Günde on dakika."
+   }
+  }
+ ]
+}

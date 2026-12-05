@@ -1,0 +1,109 @@
+{
+ "id": "fa-076",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Party Tricks Anyone Can Learn"
+ },
+ "legendes": {
+  "en": "3 Party Tricks Anyone Can Learn #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7513258213266279199"
+ },
+ "notes": "cta A, Sophia en 2e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : make a coin vanish, do an easy card trick, whistle with your fingers. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 PARTY TRICKS",
+       "bronze": true
+      }
+     ],
+     "ANYONE",
+     [
+      {
+       "t": "CAN LEARN",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MAKE A COIN",
+     "VANISH"
+    ],
+    "video": {
+     "id": "1NhGljqvkbw",
+     "titre": "3 EASY SIMPLE Coin Vanish ANYONE Can Do | REVEALED",
+     "chaine": "Making Impossible",
+     "vues": "827K views",
+     "date": "6 years ago",
+     "duree": "5:49",
+     "avatar": "https://yt3.ggpht.com/i6F2WThcEBhaNGqlpkDgxV213FXt8oTO6s1J4ES9CpnIUygA3GG-PSQGls3K80yZ3Sp_klE04g8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "ALWAYS HAVE",
+     "A FUN FACT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DO AN EASY",
+     "CARD TRICK"
+    ],
+    "video": {
+     "id": "9Y33eeJhyRM",
+     "titre": "3 EASY Card Tricks YOU Can LEARN In 5 MINUTES! part 3 - day 111",
+     "chaine": "Jason Maher",
+     "vues": "3.3M views",
+     "date": "3 years ago",
+     "duree": "8:56",
+     "avatar": "https://yt3.ggpht.com/VOUeuKOzdy6oWnZ-4e9NwG5QrAVut3h3FfyZ_WgGshb6755VA185SpYlLP6mvVsX_yNwqQ4KwQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WHISTLE WITH",
+     "YOUR FINGERS"
+    ],
+    "video": {
+     "id": "G8Oz_ELAjNg",
+     "titre": "How to Whistle with Your Fingers",
+     "chaine": "Howcast",
+     "vues": "7.7M views",
+     "date": "17 years ago",
+     "duree": "1:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNH2pDkz9-fE3Xkix_Vcz_ijlYXBIy-y03Ei1yaHhTujA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

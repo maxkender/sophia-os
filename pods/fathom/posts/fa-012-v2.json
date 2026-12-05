@@ -9,19 +9,25 @@
   "en": "10/10 YouTube Videos To Watch Instead Of Scrolling",
   "de": "10/10 YouTube-Videos statt Scrollen",
   "fi": "10/10 YouTube-videota selaamisen sijaan",
-  "no": "10/10 YouTube-videoer i stedet for scrolling"
+  "no": "10/10 YouTube-videoer i stedet for scrolling",
+  "pt-BR": "10/10 vídeos do YouTube para ver em vez de rolar o feed",
+  "es": "10/10 videos de YouTube para ver en vez de hacer scroll",
+  "es-419": "10/10 videos de YouTube para ver en vez de hacer scroll"
  },
  "legendes": {
   "en": "10/10 YouTube Videos To Watch Instead Of Scrolling #youtube #learnontiktok #screentime",
   "de": "10/10 YouTube-Videos statt Scrollen #youtube #lernenmittiktok #bildschirmzeit",
   "fi": "10/10 YouTube-videota selaamisen sijaan #youtube #oppiminen #ruutuaika",
-  "no": "10/10 YouTube-videoer i stedet for scrolling #youtube #læring #skjermtid"
+  "no": "10/10 YouTube-videoer i stedet for scrolling #youtube #læring #skjermtid",
+  "pt-BR": "10/10 vídeos do YouTube para ver em vez de rolar o feed #youtube #aprendanotiktok #tempodetela",
+  "es": "10/10 videos de YouTube para ver en vez de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "10/10 videos de YouTube para ver en vez de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
  },
- "notes": "remplace fa-012 (carte UnSwipe retirée). L'étape 2 « BUT FIRST, KILL THE FEED » redevient une étape normale avec sa vraie vidéo YouTube native (Matt D'Avella en anglais, Robin Fübbeker en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 29/11 : ajouté en fi et no (rattrapage), cta C. fi : les étapes 1 et 5 deviennent les plus vieux royaumes du monde et toute l'histoire de la Finlande (vidéos finnoises natives). no : l'évolution, la Renaissance (à la place de « why we can't focus », faute de vidéo norvégienne native) et l'âge viking, toutes de NRK Skole ; « kill the feed » avec NRK Unormal.",
+ "notes": "remplace fa-012 (carte UnSwipe retirée). L'étape 2 « BUT FIRST, KILL THE FEED » redevient une étape normale avec sa vraie vidéo YouTube native (Matt D'Avella en anglais, Robin Fübbeker en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 29/11 : ajouté en fi et no (rattrapage), cta C. fi : les étapes 1 et 5 deviennent les plus vieux royaumes du monde et toute l'histoire de la Finlande (vidéos finnoises natives). no : l'évolution, la Renaissance (à la place de « why we can't focus », faute de vidéo norvégienne native) et l'âge viking, toutes de NRK Skole ; « kill the feed » avec NRK Unormal. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -73,6 +79,60 @@
      ],
      "YOUTUBE-VIDEOER",
      "I STEDET FOR SCROLLING"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VÍDEOS DO YOUTUBE",
+     "PARA VER EM VEZ DE",
+     [
+      {
+       "t": "ROLAR O FEED",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VIDEOS DE YOUTUBE",
+     "PARA VER EN VEZ",
+     [
+      {
+       "t": "DE HACER SCROLL",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VIDEOS DE YOUTUBE",
+     "PARA VER EN VEZ",
+     [
+      {
+       "t": "DE HACER SCROLL",
+       "bronze": true
+      }
+     ]
     ]
    }
   },
@@ -137,6 +197,51 @@
      "duree": "7:22",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIRnOXb8yGhybdJKqxhHMFnljRWTbQUs6uogI6PHWUTpY=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "O PARADOXO DE",
+     "BANACH–TARSKI"
+    ],
+    "video": {
+     "id": "6O357axfNjg",
+     "titre": "PARADOXO de Banach-Tarski: o mais ESTRANHO da Matemática!",
+     "chaine": "Tem Ciência",
+     "vues": "259 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "18:41",
+     "avatar": "https://yt3.ggpht.com/C_sleY51jnJ8gHyf_JH8l4jhkn-wnYkBaD9P1JSxJ5p_6F1AdLjIFixCNCvFHP415Pi3vhyNnJw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LA PARADOJA DE",
+     "BANACH–TARSKI"
+    ],
+    "video": {
+     "id": "HPLT25XPMc0",
+     "titre": "La Paradoja Más Absurda de las Matemáticas demostrada de manera sencilla. Banach-Tarski.",
+     "chaine": "GuzMat",
+     "vues": "25 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "17:47",
+     "avatar": "https://yt3.ggpht.com/UEq_bBVOV_xNB7KFh9PSnf-ty0e1hLRg76x2DeDwASqt6Vz0ohG_zEErLrLALhp51_7_m4GD=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LA PARADOJA DE",
+     "BANACH–TARSKI"
+    ],
+    "video": {
+     "id": "HPLT25XPMc0",
+     "titre": "La Paradoja Más Absurda de las Matemáticas demostrada de manera sencilla. Banach-Tarski.",
+     "chaine": "GuzMat",
+     "vues": "25 k vistas",
+     "date": "hace 2 años",
+     "duree": "17:47",
+     "avatar": "https://yt3.ggpht.com/UEq_bBVOV_xNB7KFh9PSnf-ty0e1hLRg76x2DeDwASqt6Vz0ohG_zEErLrLALhp51_7_m4GD=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -199,6 +304,51 @@
      "date": "for 6 år siden",
      "duree": "20:46",
      "avatar": "https://yt3.ggpht.com/PjPrS3zeHRasjR22NzHfHSPx-yskSXvPUhtDigO5hv_rH2gQdnkChyz2VVH-8AYsKiF2tccxJA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "MAS ANTES,",
+     "LARGUE O FEED"
+    ],
+    "video": {
+     "id": "BV4GBmIQlYA",
+     "titre": "Cansado de rolar o feed sem parar? Tente isso",
+     "chaine": "Matheus Menucci",
+     "vues": "103 mil visualizações",
+     "date": "há 10 meses",
+     "duree": "8:34",
+     "avatar": "https://yt3.ggpht.com/70ZPupeNBy6oFWokZPzOhL5IZQ3xLaSt6pudXwkRsW9Ovel2JSDN0zeji0FII0fVYALjz3OKQbI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "PERO ANTES,",
+     "DEJA EL FEED"
+    ],
+    "video": {
+     "id": "McfYGVLsPDo",
+     "titre": "Cómo Vencer la Adicción al Scroll Infinito (Sin Fuerza de Voluntad)",
+     "chaine": "Monoverso Mental",
+     "vues": "552 K visualizaciones",
+     "date": "hace 9 meses",
+     "duree": "8:41",
+     "avatar": "https://yt3.ggpht.com/nwoaGoao5s7xkjr5xDqyxNK110HijNnzMmg96xmU1MWbfRu1B9yG6Y9CS3W_r78c00-Xz_RBnDk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "PERO ANTES,",
+     "DEJA EL FEED"
+    ],
+    "video": {
+     "id": "McfYGVLsPDo",
+     "titre": "Cómo Vencer la Adicción al Scroll Infinito (Sin Fuerza de Voluntad)",
+     "chaine": "Monoverso Mental",
+     "vues": "552 k vistas",
+     "date": "hace 9 meses",
+     "duree": "8:41",
+     "avatar": "https://yt3.ggpht.com/nwoaGoao5s7xkjr5xDqyxNK110HijNnzMmg96xmU1MWbfRu1B9yG6Y9CS3W_r78c00-Xz_RBnDk=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -263,6 +413,51 @@
      "duree": "2:30",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIRnOXb8yGhybdJKqxhHMFnljRWTbQUs6uogI6PHWUTpY=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "POR QUE NÃO",
+     "CONSEGUIMOS FOCAR"
+    ],
+    "video": {
+     "id": "RO6hh2bJdG0",
+     "titre": "É POR ISSO QUE VOCÊ NÃO CONSEGUE SE CONCENTRAR (cientificamente)",
+     "chaine": "Henri Felix",
+     "vues": "558 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/k5wjbNPeeiqaFieepG10Q2vJlZ6jpMx0ehiOR0rZHWalIJYd3oGfRpMxdILuyF3x1L2RLoTq=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "POR QUÉ NO PODEMOS",
+     "CONCENTRARNOS"
+    ],
+    "video": {
+     "id": "kUUQwIS_NBM",
+     "titre": "Por qué no podemos concentrarnos.",
+     "chaine": "V de Livros",
+     "vues": "31 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "11:57",
+     "avatar": "https://yt3.ggpht.com/e5_aiyFJOrQM4jp3md1MPNcrXGDpKQ6X9FdwaQvZhOKRIzLuM3S1npHSSOCKBduT4yUxD-5y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "POR QUÉ NO PODEMOS",
+     "CONCENTRARNOS"
+    ],
+    "video": {
+     "id": "kUUQwIS_NBM",
+     "titre": "Por qué no podemos concentrarnos.",
+     "chaine": "V de Livros",
+     "vues": "31 k vistas",
+     "date": "hace 1 año",
+     "duree": "11:57",
+     "avatar": "https://yt3.ggpht.com/e5_aiyFJOrQM4jp3md1MPNcrXGDpKQ6X9FdwaQvZhOKRIzLuM3S1npHSSOCKBduT4yUxD-5y=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -317,6 +512,45 @@
      "texte": [
       "det jeg åpner",
       "i stedet for å scrolle."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "5 MINUTOS",
+     "TODO DIA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "5 MINUTOS",
+     "CADA DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "5 MINUTOS",
+     "CADA DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de scrollear."
      ]
     }
    }
@@ -381,6 +615,51 @@
      "date": "for 8 år siden",
      "duree": "2:52",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIRnOXb8yGhybdJKqxhHMFnljRWTbQUs6uogI6PHWUTpY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "A HISTÓRIA",
+     "DO MUNDO"
+    ],
+    "video": {
+     "id": "3bkzyOnRPM0",
+     "titre": "A HISTÓRIA DA HUMANIDADE em 15 MINUTOS",
+     "chaine": "Você Sabia?",
+     "vues": "3,2 mi visualizações",
+     "date": "há 1 ano",
+     "duree": "15:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdYOUtp16eJsT8yUlmbU2sDUP8ESohkDlSLW9KDUXwJQI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LA HISTORIA",
+     "DEL MUNDO"
+    ],
+    "video": {
+     "id": "yzjnJ_YQRQY",
+     "titre": "🌍La HISTORIA DEL MUNDO en 15 minutos🌍 | Resumen de la historia de la HUMANIDAD",
+     "chaine": "Memorias de Pez",
+     "vues": "5,2 M de visualizaciones",
+     "date": "hace 6 años",
+     "duree": "16:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM6wSYYyXw-uwi_URvB6vZr6rUr1uvtTghcmCnHyBa2kQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LA HISTORIA",
+     "DEL MUNDO"
+    ],
+    "video": {
+     "id": "yzjnJ_YQRQY",
+     "titre": "🌍La HISTORIA DEL MUNDO en 15 minutos🌍 | Resumen de la historia de la HUMANIDAD",
+     "chaine": "Memorias de Pez",
+     "vues": "5.2 M de vistas",
+     "date": "hace 6 años",
+     "duree": "16:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM6wSYYyXw-uwi_URvB6vZr6rUr1uvtTghcmCnHyBa2kQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -11,7 +11,9 @@
   "tr": "özgüven artırıcılar sıralaması #özgüven #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "o que turbina sua confiança, classificado #confianca #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "co buduje pewność siebie, ranking #pewnoscsiebie #mentalmaxxing #tierlist #rozwojosobisty",
-  "hu": "ami tényleg növeli az önbizalmad, rangsorolva #önbizalom #mentalmaxxing #tierlist #önfejlesztés"
+  "hu": "ami tényleg növeli az önbizalmad, rangsorolva #önbizalom #mentalmaxxing #tierlist #önfejlesztés",
+  "hr": "boostovi samopouzdanja, rangirani #samopouzdanje #mentalmaxxing #tierlist #samorazvoj",
+  "ro": "boost-uri pentru încredere, clasate #incredere #mentalmaxxing #tierlist #dezvoltarepersonala"
  },
  "couverture": {
   "image": {
@@ -32,7 +34,9 @@
    "tr": "tier list:",
    "pt-BR": "tier list do que",
    "pl": "tier list:",
-   "hu": "tier list:"
+   "hu": "tier list:",
+   "hr": "tier list:",
+   "ro": "tier list:"
   },
   "gros": {
    "en": "Confidence",
@@ -43,7 +47,9 @@
    "tr": "özgüven",
    "pt-BR": "turbina",
    "pl": "pewność",
-   "hu": "önbizalom"
+   "hu": "önbizalom",
+   "hr": "Boostovi",
+   "ro": "Boost-uri"
   },
   "bas": {
    "en": "boosters",
@@ -54,7 +60,35 @@
    "tr": "artırıcılar",
    "pt-BR": "sua confiança",
    "pl": "siebie",
-   "hu": "boosterek"
+   "hu": "boosterek",
+   "hr": "samopouzdanja",
+   "ro": "pentru încredere"
+  },
+  "par_langue": {
+   "hr": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "collage"
+   }
   }
  },
  "titre_tableau": {
@@ -66,7 +100,9 @@
   "tr": "aksini kanıtla",
   "pt-BR": "me prova o contrário",
   "pl": "udowodnij, że się mylę",
-  "hu": "cáfolj meg"
+  "hu": "cáfolj meg",
+  "hr": "dokaži da griješim",
+  "ro": "dovedește că greșesc"
  },
  "pied": {
   "en": "what made you confident?",
@@ -77,7 +113,9 @@
   "tr": "sana özgüveni ne verdi?",
   "pt-BR": "o que te deu confiança?",
   "pl": "co dało ci pewność siebie?",
-  "hu": "mitől lett önbizalmad?"
+  "hu": "mitől lett önbizalmad?",
+  "hr": "što ti je dalo samopouzdanje?",
+  "ro": "ce ți-a dat încredere?"
  },
  "rangs": [
   {
@@ -93,7 +131,9 @@
     "tr": "gerçek özgüven",
     "pt-BR": "confiança real",
     "pl": "prawdziwa pewność",
-    "hu": "valódi önbizalom"
+    "hu": "valódi önbizalom",
+    "hr": "prava sigurnost",
+    "ro": "încredere reală"
    },
    "cases": [
     {
@@ -113,7 +153,9 @@
       "tr": "ağırlık",
       "pt-BR": "musculação",
       "pl": "siłka",
-      "hu": "súlyzózás"
+      "hu": "súlyzózás",
+      "hr": "teretana",
+      "ro": "sală"
      }
     },
     {
@@ -133,7 +175,9 @@
       "tr": "bir şeyde|iyi olmak",
       "pt-BR": "ficar bom|em algo",
       "pl": "bycie dobrym|w czymś",
-      "hu": "jó lenni|valamiben"
+      "hu": "jó lenni|valamiben",
+      "hr": "postati dobar|u nečemu",
+      "ro": "să devii bun|la ceva"
      }
     },
     {
@@ -153,7 +197,9 @@
       "tr": "sözünü|tutmak",
       "pt-BR": "cumprir|sua palavra",
       "pl": "dotrzymywanie|słowa",
-      "hu": "betartani|a szavad"
+      "hu": "betartani|a szavad",
+      "hr": "držati|riječ",
+      "ro": "să te ții|de cuvânt"
      }
     },
     {
@@ -174,7 +220,9 @@
     "tr": "güçlü",
     "pt-BR": "forte",
     "pl": "mocne",
-    "hu": "erős"
+    "hu": "erős",
+    "hr": "jako",
+    "ro": "puternic"
    },
    "cases": [
     {
@@ -194,7 +242,9 @@
       "tr": "soğuk duş",
       "pt-BR": "banho gelado",
       "pl": "zimny prysznic",
-      "hu": "hideg zuhany"
+      "hu": "hideg zuhany",
+      "hr": "hladni tuš",
+      "ro": "duș rece"
      }
     },
     {
@@ -214,7 +264,9 @@
       "tr": "rekorunu|kırmak",
       "pt-BR": "bater|seu recorde",
       "pl": "pobicie|rekordu",
-      "hu": "megdönteni|a rekordod"
+      "hu": "megdönteni|a rekordod",
+      "hr": "oboriti|svoj PR",
+      "ro": "să-ți bați|PR-ul"
      }
     },
     {
@@ -234,7 +286,9 @@
       "tr": "yalnız yürümek",
       "pt-BR": "andar sozinho",
       "pl": "samotne spacery",
-      "hu": "egyedül sétálni"
+      "hu": "egyedül sétálni",
+      "hr": "šetnja|nasamo",
+      "ro": "plimbări|singur"
      }
     },
     {
@@ -254,7 +308,9 @@
       "tr": "başladığını|bitirmek",
       "pt-BR": "terminar o que|você começa",
       "pl": "kończenie|tego, co zaczynasz",
-      "hu": "befejezni,|amit elkezdesz"
+      "hu": "befejezni,|amit elkezdesz",
+      "hr": "završiti|što započneš",
+      "ro": "să termini|ce începi"
      }
     }
    ]
@@ -272,7 +328,9 @@
     "tr": "sağlam",
     "pt-BR": "sólido",
     "pl": "solidne",
-    "hu": "stabil"
+    "hu": "stabil",
+    "hr": "solidno",
+    "ro": "solid"
    },
    "cases": [
     {
@@ -292,7 +350,9 @@
       "tr": "8 saat uyku",
       "pt-BR": "8h de sono",
       "pl": "8h snu",
-      "hu": "8 óra alvás"
+      "hu": "8 óra alvás",
+      "hr": "8h sna",
+      "ro": "8h de somn"
      }
     },
     {
@@ -312,7 +372,9 @@
       "tr": "temiz beslenmek",
       "pt-BR": "comer bem",
       "pl": "czyste jedzenie",
-      "hu": "egészséges kaja"
+      "hu": "egészséges kaja",
+      "hr": "zdrava|prehrana",
+      "ro": "mâncat|sănătos"
      }
     },
     {
@@ -332,7 +394,9 @@
       "tr": "meditasyon",
       "pt-BR": "meditação",
       "pl": "medytacja",
-      "hu": "meditáció"
+      "hu": "meditáció",
+      "hr": "meditacija",
+      "ro": "meditație"
      }
     },
     {
@@ -352,7 +416,9 @@
       "tr": "satranç",
       "pt-BR": "xadrez",
       "pl": "szachy",
-      "hu": "sakk"
+      "hu": "sakk",
+      "hr": "šah",
+      "ro": "șah"
      }
     }
    ]
@@ -370,7 +436,9 @@
     "tr": "biraz yardımcı",
     "pt-BR": "ajuda um pouco",
     "pl": "trochę pomaga",
-    "hu": "segít egy kicsit"
+    "hu": "segít egy kicsit",
+    "hr": "malo pomaže",
+    "ro": "ajută puțin"
    },
    "cases": [
     {
@@ -390,7 +458,9 @@
       "tr": "gaz veren liste",
       "pt-BR": "playlist|pra animar",
       "pl": "playlista|na hype",
-      "hu": "pörgős playlist"
+      "hu": "pörgős playlist",
+      "hr": "hype|playlista",
+      "ro": "playlist|de hype"
      }
     },
     {
@@ -410,7 +480,9 @@
       "tr": "kahve",
       "pt-BR": "café",
       "pl": "kawa",
-      "hu": "kávé"
+      "hu": "kávé",
+      "hr": "kava",
+      "ro": "cafea"
      }
     },
     {
@@ -430,7 +502,9 @@
       "tr": "yeni kıyafet",
       "pt-BR": "roupa nova",
       "pl": "nowy outfit",
-      "hu": "új szett"
+      "hu": "új szett",
+      "hr": "novi outfit",
+      "ro": "outfit nou"
      }
     },
     {
@@ -450,7 +524,9 @@
       "tr": "su içmek",
       "pt-BR": "água",
       "pl": "picie wody",
-      "hu": "vízivás"
+      "hu": "vízivás",
+      "hr": "voda",
+      "ro": "apă"
      }
     }
    ]
@@ -468,7 +544,9 @@
     "tr": "sahte özgüven",
     "pt-BR": "confiança fake",
     "pl": "fake pewność",
-    "hu": "kamu önbizalom"
+    "hu": "kamu önbizalom",
+    "hr": "lažna sigurnost",
+    "ro": "încredere falsă"
    },
    "cases": [
     {
@@ -488,7 +566,9 @@
       "tr": "motivasyon|videoları",
       "pt-BR": "vídeos de|motivação",
       "pl": "filmiki|motywacyjne",
-      "hu": "motivációs|videók"
+      "hu": "motivációs|videók",
+      "hr": "motivacijski|videi",
+      "ro": "video-uri|motivaționale"
      }
     },
     {
@@ -508,16 +588,18 @@
       "tr": "paylaşımlarına|beğeni",
       "pt-BR": "likes nos|seus posts",
       "pl": "lajki|pod postami",
-      "hu": "lájkok|a posztjaidon"
+      "hu": "lájkok|a posztjaidon",
+      "hr": "lajkovi|na objavama",
+      "ro": "like-uri|la postări"
      }
     },
     {
-     "src": "7685931101587623186/2",
+     "src": "7701153376846826760/1",
      "boite": [
-      731,
-      873,
-      69,
-      117
+      885,
+      658,
+      115,
+      122
      ],
      "t": {
       "en": "supplements",
@@ -528,7 +610,9 @@
       "tr": "takviyeler",
       "pt-BR": "suplementos",
       "pl": "suplementy",
-      "hu": "étrend-|kiegészítők"
+      "hu": "étrend-|kiegészítők",
+      "hr": "suplementi",
+      "ro": "suplimente"
      }
     },
     {
@@ -548,7 +632,9 @@
       "tr": "dereceli galibiyetler",
       "pt-BR": "vitórias|no ranked",
       "pl": "wygrane|w rankedach",
-      "hu": "ranked győzelmek"
+      "hu": "ranked győzelmek",
+      "hr": "pobjede|u rankedu",
+      "ro": "win-uri|în ranked"
      }
     }
    ]
@@ -567,7 +653,9 @@
    "tr": "yok eder",
    "pt-BR": "acaba com ela",
    "pl": "zabija ją",
-   "hu": "kinyírja"
+   "hu": "kinyírja",
+   "hr": "ubija sve",
+   "ro": "o distruge"
   },
   "cases": [
    {
@@ -587,7 +675,9 @@
      "tr": "reels’te|kıyaslamak",
      "pt-BR": "se comparar|nos reels",
      "pl": "porównywanie się|na reelsach",
-     "hu": "méricskélés|a reelseken"
+     "hu": "méricskélés|a reelseken",
+     "hr": "uspoređivanje|na reelsima",
+     "ro": "comparații|pe reels"
     }
    },
    {
@@ -607,7 +697,9 @@
      "tr": "sonsuz scroll",
      "pt-BR": "doomscrolling",
      "pl": "doomscrolling",
-     "hu": "doomscrolling"
+     "hu": "doomscrolling",
+     "hr": "doomscrolling",
+     "ro": "doomscrolling"
     }
    },
    {
@@ -627,7 +719,9 @@
      "tr": "gece 3’te scroll",
      "pt-BR": "scroll às 3h",
      "pl": "scroll|o 3 w nocy",
-     "hu": "scrollozás|hajnali 3-kor"
+     "hu": "scrollozás|hajnali 3-kor",
+     "hr": "skrolanje|u 3 ujutro",
+     "ro": "scroll|la 3 noaptea"
     }
    },
    {
@@ -647,10 +741,12 @@
      "tr": "senin seçimin|(yorum yap)",
      "pt-BR": "sua opção|(comenta)",
      "pl": "twój typ|(skomentuj)",
-     "hu": "a te tipped|(kommenteld)"
+     "hu": "a te tipped|(kommenteld)",
+     "hr": "tvoj izbor|(komentiraj)",
+     "ro": "opțiunea ta|(comentează)"
     }
    }
   ]
  },
- "notes": "routine du 27/10 : la seule tier list du jour (point 6 de ROUTINE.md), sujet confiance. cta B : élément UnSwipe en dernière case du S+. Couverture : Tom Hardy au bouquet de la banque."
+ "notes": "routine du 27/10 : la seule tier list du jour (point 6 de ROUTINE.md), sujet confiance. cta B : élément UnSwipe en dernière case du S+. Couverture : Tom Hardy au bouquet de la banque. Rattrapage du 24/11 : hr, ro (langues ouvertes le 24/11, textes traduits par un sous-agent puis relus sur la planche)."
 }

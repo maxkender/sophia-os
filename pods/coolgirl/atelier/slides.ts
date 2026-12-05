@@ -59,6 +59,10 @@ export type Zone = {
   pas?: number;
   /** Retouche (`masque`) : luminance au-dessus de laquelle un pixel est du texte (sinon calculée sur la zone) ; plus haut sur un fond clair. */
   seuil?: number;
+  /** `titre`, `texte`, `legende` : interlettrage (en fois la taille), mesuré sur ses slides (« well spoken » : -0,03). */
+  espace?: number;
+  /** `texte`, `legende` : aligné à gauche dans sa largeur de mise en page (son paragraphe de « practice speaking without filler words »). */
+  aligne?: "gauche";
   /** `titre` : en Playfair Display Bold (ses titres en gras). */
   gras?: boolean;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -489,7 +493,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (z.type === "masque" || z.type === "efface") continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}) };
+    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}) };
     const lm = Math.min(L - 40, z.largeur ?? l);
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, lm, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
@@ -503,7 +507,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.shadowBlur = z.type === "titre" ? 10 : 6;
       ctx.shadowOffsetY = 1;
       ctx.fillStyle = "#FFFFFF";
-      ctx.fillText(ln, Math.max(20, Math.min(L - 20 - w, x + (l - w) / 2)), base0 + i * pasL);
+      const gauche = z.aligne === "gauche" ? x + (l - lm) / 2 : x + (l - w) / 2;
+      ctx.fillText(ln, Math.max(20, Math.min(L - 20 - w, gauche)), base0 + i * pasL);
       ctx.restore();
     }
     ctx.letterSpacing = "0px";

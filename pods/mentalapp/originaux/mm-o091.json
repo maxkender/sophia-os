@@ -1,0 +1,816 @@
+{
+ "id": "mm-o091",
+ "titre": "tier list of Evening habits",
+ "position_app": 2,
+ "legendes": {
+  "en": "evening habits, ranked by how you wake up tomorrow #eveningroutine #mentalmaxxing #tierlist #selfimprovement",
+  "it": "abitudini serali, in base a come ti svegli domani #routineserale #mentalmaxxing #tierlist #crescitapersonale",
+  "es": "hábitos de noche, según cómo te despiertas mañana #rutinadenoche #mentalmaxxing #tierlist #superacionpersonal",
+  "pt-BR": "hábitos da noite, por como você acorda amanhã #rotinadanoite #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "de": "Abendgewohnheiten, danach gerankt, wie du morgen aufwachst #abendroutine #mentalmaxxing #tierlist #selbstverbesserung",
+  "fr": "habitudes du soir, classées selon ton réveil demain #routinedusoir #mentalmaxxing #tierlist #developpementpersonnel",
+  "hu": "esti szokások, aszerint, hogyan ébredsz holnap #estirutin #mentalmaxxing #tierlist #önfejlesztés",
+  "pl": "wieczorne nawyki według tego, jak jutro wstaniesz #wieczornarutyna #mentalmaxxing #tierlist #rozwojosobisty",
+  "ro": "obiceiuri de seară, clasate după cum te trezești mâine #rutinadeseara #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "tr": "akşam alışkanlıkları, yarın nasıl uyanacağına göre sıralandı #akşamrutini #mentalmaxxing #tierlist #kişiselgelişim"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7686696234672852232/1",
+   "boite": [
+    290,
+    310,
+    500,
+    520
+   ]
+  },
+  "edition": {
+   "en": "slow evening edition",
+   "it": "edizione sera lenta",
+   "es": "edición noche tranquila",
+   "pt-BR": "edição noite tranquila",
+   "de": "ruhiger Abend",
+   "fr": "édition soirée calme",
+   "hu": "nyugodt este",
+   "pl": "edycja spokojny wieczór",
+   "ro": "ediția seară liniștită",
+   "tr": "sakin akşam versiyonu"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7699644186470976786/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7693198322500259090/1",
+     "boite": [
+      265,
+      425,
+      580,
+      815
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7698939556371975431/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7698939556371975431/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7695071104116870407/1",
+     "boite": [
+      260,
+      320,
+      560,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "ro": {
+    "image": {
+     "src": "7699644186470976786/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7697820355800370448/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   }
+  },
+  "haut": {
+   "en": "tier list of",
+   "it": "tier list delle",
+   "es": "tier list de",
+   "pt-BR": "tier list dos",
+   "de": "Tierlist der",
+   "fr": "tier list des",
+   "hu": "tier list:",
+   "pl": "tier list:",
+   "ro": "tier list:",
+   "tr": "tier list:"
+  },
+  "gros": {
+   "en": "Evening",
+   "it": "abitudini",
+   "es": "hábitos",
+   "pt-BR": "hábitos",
+   "de": "Abend-",
+   "fr": "habitudes",
+   "hu": "esti",
+   "pl": "wieczorne",
+   "ro": "obiceiuri",
+   "tr": "akşam"
+  },
+  "bas": {
+   "en": "habits",
+   "it": "serali",
+   "es": "de noche",
+   "pt-BR": "da noite",
+   "de": "gewohnheiten",
+   "fr": "du soir",
+   "hu": "szokások",
+   "pl": "nawyki",
+   "ro": "de seară",
+   "tr": "alışkanlıkları"
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my evening",
+  "it": "vota la mia serata",
+  "es": "califica mi noche",
+  "pt-BR": "avalia minha noite",
+  "de": "bewerte meinen Abend",
+  "fr": "note ma soirée",
+  "hu": "értékeld az estém",
+  "pl": "oceń mój wieczór",
+  "ro": "notează-mi seara",
+  "tr": "akşamımı puanla"
+ },
+ "pied": {
+  "en": "what did you do last night?",
+  "it": "cosa hai fatto ieri sera?",
+  "es": "¿qué hiciste anoche?",
+  "pt-BR": "o que você fez ontem à noite?",
+  "de": "was hast du gestern Abend gemacht?",
+  "fr": "t’as fait quoi hier soir ?",
+  "hu": "mit csináltál tegnap este?",
+  "pl": "co robiłeś wczoraj wieczorem?",
+  "ro": "tu ce-ai făcut aseară?",
+  "tr": "dün akşam ne yaptın?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "protects tomorrow",
+    "it": "protegge domani",
+    "es": "protege tu mañana",
+    "pt-BR": "protege o amanhã",
+    "de": "schützt morgen",
+    "fr": "protège demain",
+    "hu": "megvédi a holnapot",
+    "pl": "chroni jutro",
+    "ro": "protejează mâine",
+    "tr": "yarını korur"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone out|of the room",
+      "it": "telefono fuori|dalla stanza",
+      "es": "móvil fuera|del cuarto",
+      "pt-BR": "celular fora|do quarto",
+      "de": "Handy raus|aus dem Zimmer",
+      "fr": "téléphone|hors chambre",
+      "hu": "telefon|a szobán kívül",
+      "pl": "telefon|poza sypialnią",
+      "ro": "telefonul|în altă cameră",
+      "tr": "telefon|başka odada"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "setting|tomorrow’s goal",
+      "it": "fissare l’obiettivo|di domani",
+      "es": "fijar la meta|de mañana",
+      "pt-BR": "definir a meta|de amanhã",
+      "de": "Ziel für|morgen setzen",
+      "fr": "fixer l’objectif|de demain",
+      "hu": "holnapi cél|kitűzése",
+      "pl": "cel|na jutro",
+      "ro": "obiectivul|de mâine",
+      "tr": "yarın için|hedef koymak"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|before bed",
+      "it": "leggere prima|di dormire",
+      "es": "leer antes|de dormir",
+      "pt-BR": "ler antes|de dormir",
+      "de": "Lesen vor|dem Schlafen",
+      "fr": "lire avant|de dormir",
+      "hu": "olvasás|lefekvés előtt",
+      "pl": "czytanie|przed snem",
+      "ro": "citit seara|în pat",
+      "tr": "yatmadan|önce okumak"
+     }
+    },
+    {
+     "app": true
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "it": "forte",
+    "es": "fuerte",
+    "pt-BR": "forte",
+    "de": "stark",
+    "fr": "fort",
+    "hu": "erős",
+    "pl": "mocne",
+    "ro": "puternic",
+    "tr": "güçlü"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "evening walk",
+      "it": "passeggiata serale",
+      "es": "paseo nocturno",
+      "pt-BR": "caminhada|à noite",
+      "de": "Abendspaziergang",
+      "fr": "balade du soir",
+      "hu": "esti séta",
+      "pl": "wieczorny spacer",
+      "ro": "plimbare|de seară",
+      "tr": "akşam|yürüyüşü"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "hot shower",
+      "it": "doccia calda",
+      "es": "ducha caliente",
+      "pt-BR": "banho quente",
+      "de": "heiße Dusche",
+      "fr": "douche chaude",
+      "hu": "forró zuhany",
+      "pl": "gorący prysznic",
+      "ro": "duș|fierbinte",
+      "tr": "sıcak duş"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "it": "tisana",
+      "es": "infusión",
+      "pt-BR": "chá de ervas",
+      "de": "Kräutertee",
+      "fr": "tisane",
+      "hu": "gyógytea",
+      "pl": "ziołowa herbata",
+      "ro": "ceai|de plante",
+      "tr": "bitki çayı"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "it": "meditazione",
+      "es": "meditación",
+      "pt-BR": "meditação",
+      "de": "Meditation",
+      "fr": "méditation",
+      "hu": "meditáció",
+      "pl": "medytacja",
+      "ro": "meditație",
+      "tr": "meditasyon"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "it": "solido",
+    "es": "sólido",
+    "pt-BR": "sólido",
+    "de": "solide",
+    "fr": "solide",
+    "hu": "stabil",
+    "pl": "solidne",
+    "ro": "solid",
+    "tr": "sağlam"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "it": "un album intero",
+      "es": "un álbum entero",
+      "pt-BR": "um álbum inteiro",
+      "de": "ein ganzes Album",
+      "fr": "un album entier",
+      "hu": "egy teljes album",
+      "pl": "cały album",
+      "ro": "un album|întreg",
+      "tr": "bir albümün|tamamı"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "a game|of chess",
+      "it": "una partita|a scacchi",
+      "es": "una partida|de ajedrez",
+      "pt-BR": "uma partida|de xadrez",
+      "de": "eine Partie|Schach",
+      "fr": "une partie|d’échecs",
+      "hu": "egy parti|sakk",
+      "pl": "partia|szachów",
+      "ro": "o partidă|de șah",
+      "tr": "bir el|satranç"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "time with|a pet",
+      "it": "tempo con|un animale",
+      "es": "tiempo con|tu mascota",
+      "pt-BR": "tempo com|um pet",
+      "de": "Zeit mit|einem Haustier",
+      "fr": "temps avec|un animal",
+      "hu": "idő a|háziállattal",
+      "pl": "czas|ze zwierzakiem",
+      "ro": "timp cu|animăluțul",
+      "tr": "evcil hayvanla|vakit"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|dinner",
+      "it": "cucinare|la cena",
+      "es": "cocinar|la cena",
+      "pt-BR": "fazer|o jantar",
+      "de": "Abendessen|kochen",
+      "fr": "cuisiner|le dîner",
+      "hu": "vacsorát|főzni",
+      "pl": "gotowanie|kolacji",
+      "ro": "să gătești|cina",
+      "tr": "akşam yemeği|yapmak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "it depends",
+    "it": "dipende",
+    "es": "depende",
+    "pt-BR": "depende",
+    "de": "kommt drauf an",
+    "fr": "ça dépend",
+    "hu": "attól függ",
+    "pl": "zależy",
+    "ro": "depinde",
+    "tr": "duruma göre"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "it": "spuntino tardivo",
+      "es": "picoteo tardío",
+      "pt-BR": "lanche|de madrugada",
+      "de": "später Snack",
+      "fr": "grignotage tardif",
+      "hu": "késői nasi",
+      "pl": "nocna przekąska",
+      "ro": "gustare|târzie",
+      "tr": "gece|atıştırması"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one movie",
+      "it": "un film",
+      "es": "una peli",
+      "pt-BR": "um filme",
+      "de": "ein Film",
+      "fr": "un seul film",
+      "hu": "egy film",
+      "pl": "jeden film",
+      "ro": "un singur|film",
+      "tr": "tek bir film"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "evening nap",
+      "it": "pisolino serale",
+      "es": "siesta de tarde",
+      "pt-BR": "cochilo|à noite",
+      "de": "Abendnickerchen",
+      "fr": "sieste du soir",
+      "hu": "esti szundi",
+      "pl": "wieczorna drzemka",
+      "ro": "somn|de seară",
+      "tr": "akşam|şekerlemesi"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "old playlists",
+      "it": "vecchie playlist",
+      "es": "playlists viejas",
+      "pt-BR": "playlists|antigas",
+      "de": "alte Playlists",
+      "fr": "vieilles playlists",
+      "hu": "régi playlistek",
+      "pl": "stare playlisty",
+      "ro": "playlisturi|vechi",
+      "tr": "eski|playlistler"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "costs you",
+    "it": "ti costa",
+    "es": "te cuesta",
+    "pt-BR": "te custa caro",
+    "de": "kostet dich",
+    "fr": "te coûte",
+    "hu": "megfizetsz érte",
+    "pl": "kosztuje cię",
+    "ro": "te costă",
+    "tr": "bedelini ödersin"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "coffee|after 5pm",
+      "it": "caffè|dopo le 17",
+      "es": "café|después de las 5",
+      "pt-BR": "café|depois das 17h",
+      "de": "Kaffee|nach 17 Uhr",
+      "fr": "café|après 17h",
+      "hu": "kávé|17 óra után",
+      "pl": "kawa|po 17",
+      "ro": "cafea|după ora 17",
+      "tr": "17'den sonra|kahve"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "it": "youtube|a letto",
+      "es": "youtube|en la cama",
+      "pt-BR": "youtube|na cama",
+      "de": "YouTube|im Bett",
+      "fr": "youtube|au lit",
+      "hu": "youtube|az ágyban",
+      "pl": "youtube|w łóżku",
+      "ro": "youtube|în pat",
+      "tr": "yatakta|youtube"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|till 2am",
+      "it": "gaming|fino alle 2",
+      "es": "gaming|hasta las 2",
+      "pt-BR": "games|até as 2h",
+      "de": "Gaming|bis 2 Uhr",
+      "fr": "gaming|jusqu’à 2h",
+      "hu": "gaming|hajnali 2-ig",
+      "pl": "granie|do 2 w nocy",
+      "ro": "gaming|până la 2",
+      "tr": "2'ye kadar|gaming"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "junk food",
+      "it": "cibo spazzatura",
+      "es": "comida basura",
+      "pt-BR": "junk food",
+      "de": "Junkfood",
+      "fr": "malbouffe",
+      "hu": "szemétkaja",
+      "pl": "śmieciowe żarcie",
+      "ro": "junk food",
+      "tr": "abur cubur"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "ruins tomorrow",
+   "it": "rovina domani",
+   "es": "arruina tu mañana",
+   "pt-BR": "destrói o amanhã",
+   "de": "ruiniert morgen",
+   "fr": "ruine demain",
+   "hu": "tönkreteszi a holnapot",
+   "pl": "rujnuje jutro",
+   "ro": "îți strică mâine",
+   "tr": "yarını mahveder"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "it": "reel a letto",
+     "es": "reels en la cama",
+     "pt-BR": "reels na cama",
+     "de": "Reels im Bett",
+     "fr": "reels au lit",
+     "hu": "reels az ágyban",
+     "pl": "reels w łóżku",
+     "ro": "reels în pat",
+     "tr": "yatakta reels"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "it": "doomscrolling",
+     "es": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "de": "Doomscrolling",
+     "fr": "scroller sans fin",
+     "hu": "doomscrolling",
+     "pl": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "it": "app di scommesse",
+     "es": "apps de apuestas",
+     "pt-BR": "apps de aposta",
+     "de": "Wett-Apps",
+     "fr": "applis de paris",
+     "hu": "fogadási appok",
+     "pl": "bukmacherka",
+     "ro": "aplicații|de pariuri",
+     "tr": "bahis|uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "de": "deine Wahl|(kommentiere)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te tipped|(kommenteld)",
+     "pl": "twój typ|(skomentuj)",
+     "ro": "opțiunea ta|(comentează)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 22/11 : déclinaison G1 #4 de la boîte (parent mm-o023), titre mot pour mot, cases du parent remélangées, Sophia en dernière case du S+. Langues en, it, es, pt-BR ; couverture propre à chaque langue. Parent déclaré : version Sophia (la boîte donnait la version UnSwipe, parent_introuvable). Rattrapage du 23/11 : de, fr, hu, pl. Rattrapage du 27/11 : ro, tr (textes traduits par un sous-agent, relus sur la planche).",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "39a0ed92-e64f-4ef6-9882-c04cf5bda2e9"
+}

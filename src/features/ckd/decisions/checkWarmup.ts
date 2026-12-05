@@ -95,11 +95,13 @@ export async function choisirDebut(posterId: string, lundi: string, choix: Choix
 
 /**
  * Le choix d'une recrue : celui noté (clic ou auto), sinon l'ancienne décision
- * (Warm-up OK → Keep, Not warmed up → Start Tuesday), sinon ce que l'OS fera :
- * prête → Keep ; pas prête → Start Tuesday à 22:45.
+ * (Warm-up OK → Keep, Not warmed up → Start Tuesday, historique), sinon ce que
+ * l'OS fera. 04/12 (Max) : plus de Start Tuesday, tout le monde commence lundi
+ * (Keep prévu, prête ou pas : le 1er post dit ce qui manque ; lundi sans compte
+ * TikTok, lundi suivant).
  */
 export function choixDe(l: Pick<LigneWarmup, "groupe" | "decision">, c: ChoixDebutLigne | undefined): { choix: ChoixDebut; prevu: boolean } {
   if (c) return { choix: c.choix, prevu: false };
   if (l.decision) return { choix: l.decision === "ok" ? "keep" : "mardi", prevu: false };
-  return { choix: l.groupe === "ok" ? "keep" : "mardi", prevu: true };
+  return { choix: "keep", prevu: true };
 }

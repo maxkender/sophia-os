@@ -462,6 +462,62 @@ Calculs sur tous les posts Sophia (hors rappels) publiés du 1/08 au 2/12 : 37 3
 - Un **full test avec preuve** part d'un post de la niche qui n'est pas à nous (200 k vues et plus, moins de 30 jours) : c'est une famille neuve, avec 30 langues neuves à récolter. Il renouvelle le stock.
 - Quand nos familles sont épuisées, seules des familles neuves relancent la récolte : on a besoin des deux, mais pas pour la même chose.
 
+## Plan d'action
+
+Rien n'est écrit en production par l'analyste : chaque étape est à décider par Max, puis à faire par le moteur (BLEO) ou le chef des podz.
+
+**Étape 0. Nettoyer la file (aujourd'hui, Max décide).**
+- Archiver les full tests des podz jamais publiés depuis plus de 14 jours.
+- Juger non gagnant, sans attendre, un contenu dont le 1er r mûr est sous 0,5 (≈ 215).
+- Ne pas toucher aux imports en attente (2 205 récents + 1 000 d'avant le 25/10) : ce sont les meilleurs tests (11,8 % à 10 k).
+
+**Étape 1. Trois réglages (cette semaine, sans code).**
+1. Valeurs de départ : full test 1,0 ; déclinaison 1,4 ; import 2,8. Une déclinaison pas testée passe d'un poids de 8 à 2,7, sous la récolte. Remettre en marche le recalcul du lundi.
+2. Gagnant = 10 k, ou r ≥ 2 sur ses 2 premiers passages. Un r ≥ 2 isolé donne droit à un passage de test de plus.
+3. Rythme : aucune hausse pour un pod sous r 1 ; smart-girl et alpha-male repassent de 37 à 10 contenus par jour.
+
+**Étape 2. Le tirage (1 à 2 semaines, code BLEO).**
+4. Récolte d'abord, dans la limite du stock. Dans une langue, le gagnant passe avant ses déclinaisons.
+5. La jauge compte le stock en vrais gagnants (couples gagnant × langue jamais servis). Elle ouvre l'exploration de 30 à 50 % quand le stock baisse, et la répartit selon le rendement mesuré entre tests d'imports, déclinaisons et full tests.
+6. Les déclinaisons passent par la file à juger. Une G2 ne part que si sa G1 a fait 10 k.
+7. Un perdant connu ne revient pas tant qu'il reste de la récolte.
+8. Le rapport de BLEO sépare la vraie récolte (10 k) du reste.
+
+**Étape 3. Les podz (en même temps que l'étape 1, règles d'écriture).**
+9. Deux livraisons séparées, suivies chacune :
+   - full tests : environ 3 par jour et par pod, avec une preuve externe (post de la niche à 200 k vues et plus, moins de 30 jours), dans la niche (statut, astuce cachée) ;
+   - déclinaisons : seulement sur un gagnant à 10 k de la boîte, leur nombre suit le stock.
+10. Au plus 10 contenus par jour et par pod.
+
+**Comment on voit que ça marche (à 2 puis 4 semaines, labels anciens).**
+
+| Indicateur | Aujourd'hui | Cible |
+| --- | --- | --- |
+| Posts à 10 k | 4,4 % | 8 à 10 % |
+| Vraie récolte (10 k, langue neuve) dans les créneaux de valeur | 31 % | 50 % et plus |
+| Tests en attente (flotte) | 5 002 | moins de 1 000 |
+| Full tests à 10 k | 0-3,6 % | 8 % et plus |
+| Nouveaux gagnants à 10 k par semaine (Sophia) | 60 à 160 | pas moins qu'avant |
+
+Garde-fou : si les nouveaux gagnants baissent 2 semaines de suite, on monte la part d'exploration.
+
+**Impact sur les autres labels qui utilisent BLEO.**
+- Les créneaux sont ceux des comptes, et le pool d'un compte n'a que les contenus de ses labels (`docs/bleo.md`, pool et tirage). Changer les poids ne déplace donc aucun post d'un label à un autre : cela change seulement l'ordre à l'intérieur d'un label.
+- Posts publiés du 16/11 au 2/12, labels de plus de 150 posts :
+
+| Groupe | Labels (exemples) | Part des podz | % à 10 k | Effet du plan |
+| --- | --- | --- | --- | --- |
+| Labels d'imports | psychologiefaits (59,4 %), History (44,0 %), art_analyse (14,1 %), classic_study (1,3 %) | 0 à 19 % | 1-59 % | Positif ou neutre : leurs gagnants font déjà 10 k, leurs tests d'imports passent devant |
+| Labels mixtes (cible) | alpha_male (12,6 %), smart_girl (6,9 %), RH, alpha_male_yellow, beau_smart_girl, weird_alpha, clean_study | 37 à 81 % | 1,7-12,6 % | C'est le but : la récolte et les imports reprennent leur place |
+| Labels 100 % podz | Dorian (10,1 %), Sagace (5,5 %), mentalmaxxing, Fathomly, white_bg, polytay, Milly, cozy_girl, et les podz Calyra et Artura | 100 % | 0-10 % | **Risque**, voir ci-dessous |
+
+- Les risques pour les labels 100 % podz, et la parade :
+  - **Le quota fixe de full tests.** Ces labels n'ont rien d'autre à servir. Un quota de 3 par jour laisserait des créneaux vides, ou ferait revenir des perdants. Parade : le quota ne s'applique qu'aux labels qui ont de la récolte ou des imports. Un label sans stock garde toute son exploration (la jauge le fait si elle compte le vrai stock).
+  - **La file à juger plafonnée à 30 %.** Milly, polytay et cozy_girl y sont déjà à 48-66 %. Y ajouter leurs déclinaisons bloquerait. Parade : plafond à 100 % pour un label sans stock de récolte.
+  - **Gagnant = 10 k ou r ≥ 2 deux fois.** Ces labels font peu de 10 k : moins de gagnants, donc moins de déclinaisons et plus de full tests. C'est voulu, mais à suivre : appliquer d'abord aux labels mixtes, et aux labels 100 % podz après 2 semaines de mesure.
+  - **Le rythme sur les vraies vues.** Un pod sous r 1 ne monte plus. Mais on ne descend jamais sous ce qu'il faut pour remplir les créneaux du label sans resservir de perdants.
+- Les valeurs de départ et « le gagnant avant ses déclinaisons » ne jouent qu'à l'intérieur d'un label : sans risque pour les autres.
+
 ## Suivi des pistes précédentes
 
 - **Audit n°2, sur le repli de BLEO** : corrigé. Ce n'est pas le repli. 62 % des « perdants resservis » sont un retard de verdict ; le reste vient de valeurs de départ trop hautes.

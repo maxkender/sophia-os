@@ -7,7 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 import { type Brouillon, ecrireBrouillonLocal, envoyerCapture, jetonNavigateur, lireBrouillonLocal, sauverReponses } from "./api";
-import { assezLong, manquantes, NB_COMPTES, nbCaptures, paysOptions, type Question, type Reponses, SECTIONS, visible } from "./questions";
+import { assezLong, manquantes, montantDollars, NB_COMPTES, nbCaptures, paysOptions, type Question, type Reponses, SECTIONS, visible } from "./questions";
 import { dateLundi, type Traduire, useTextes } from "./textes";
 
 const VIDE: Brouillon = { identite: { nom: "", email: "", tiktok: "" }, reponses: {}, captures: {}, ecran: 0, termine: false };
@@ -38,6 +38,9 @@ export function PageQuestionnaire() {
   const { t, langue, dir } = useTextes(slug, enAnglais ? "en" : langueLien);
   // Le jeton du pop-up (relie la réponse au posteur) et son nombre de comptes (question « both accounts »).
   const jetonPopup = params.get("t");
+  // 05/12 : le bonus promis par le pop-up (?b=3, 2e vague) ; sans lui, le bonus par défaut (5 $). Le montant rendu
+  // par le serveur quand le bonus est créé prime pour le merci.
+  const [bonusMontant, setBonusMontant] = React.useState<string>(() => montantDollars(params.get("b")));
   const [bonusLundi, setBonusLundi] = React.useState<string | null>(null);
   const cle = test ? `${slug}-test` : slug;
   const jeton = React.useMemo(() => jetonNavigateur(cle), [cle]);
@@ -48,7 +51,7 @@ export function PageQuestionnaire() {
   });
   const sauver = React.useCallback(
     (x: Brouillon, termine: boolean) =>
-      test ? Promise.resolve({ ok: true as const, bonus_lundi: termine ? lundiSuivant() : null }) : sauverReponses(slug, jeton, x, termine, langue, jetonPopup),
+      test ? Promise.resolve({ ok: true as const, bonus_lundi: termine ? lundiSuivant() : null, bonus_montant: null }) : sauverReponses(slug, jeton, x, termine, langue, jetonPopup),
     [test, slug, jeton, langue, jetonPopup],
   );
   const [statut, setStatut] = React.useState<"" | "enregistrement" | "enregistre" | "erreur">("");
@@ -82,6 +85,7 @@ export function PageQuestionnaire() {
       setStatut("enregistrement");
       const r = await sauver(suivant, termine || b.termine);
       if (r.bonus_lundi) setBonusLundi(r.bonus_lundi);
+      if (r.bonus_montant) setBonusMontant(montantDollars(r.bonus_montant));
       sale.current = false;
       setStatut("enregistre");
     } catch (e) {
@@ -126,7 +130,7 @@ export function PageQuestionnaire() {
           {ecran === 0 && (
             <>
               <h1 className="font-semibold text-xl">{t("ui.titre")}</h1>
-              <p className="font-medium text-sm leading-relaxed" data-testid="accroche-bonus">{t("ui.popup_titre")}</p>
+              <p className="font-medium text-sm leading-relaxed" data-testid="accroche-bonus">{t("ui.accroche", { montant: bonusMontant })}</p>
               <p className="text-sm leading-relaxed">{t("ui.intro")}</p>
               <Champ libelle={t("ui.nom")}>
                 <Input value={b.identite.nom} autoComplete="name" onChange={(e) => changer((x) => ({ ...x, identite: { ...x.identite, nom: e.target.value } }))} />
@@ -187,7 +191,7 @@ export function PageQuestionnaire() {
               <p className="text-4xl">🙏</p>
               {/* 20/11 (Max) : avec le bonus, son message seul (« Thanks! Your $5 bonus… »). */}
               {bonusLundi
-                ? <h2 className="font-semibold text-lg" data-testid="merci-bonus">{t("ui.merci_bonus", { date: dateLundi(bonusLundi, langue) })}</h2>
+                ? <h2 className="font-semibold text-lg" data-testid="merci-bonus">{t("ui.merci_bonus", { date: dateLundi(bonusLundi, langue), montant: bonusMontant })}</h2>
                 : <h2 className="font-semibold text-xl">{t("ui.merci")}</h2>}
               <p className="text-muted-foreground text-sm">{t("ui.merci_texte")}</p>
             </div>

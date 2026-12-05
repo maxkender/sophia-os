@@ -24,8 +24,8 @@ export const TEXTES = {
   /** 7. Message vide ou flou. */
   flou: "What exactly is happening? You can send a screenshot.",
   meme_probleme: "Thanks, we've added you to the same issue. We'll update you there.",
-  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même ou passe par Slack. */
-  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or post your question in Slack in #posting-help. The team will pick it up there.",
+  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même. 05/12 : là où il a écrit, jamais vers Slack. */
+  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or simply reply here. The team will pick it up.",
   /** 8. Le posteur dit que ce n'est pas réglé. */
   rouverte: "Sorry it's still not fixed. The team is looking at it again with everything you sent.",
   /** 7. Le minimum quand l'équipe doit regarder. */

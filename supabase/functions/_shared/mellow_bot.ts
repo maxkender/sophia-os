@@ -240,20 +240,47 @@ export interface ReponseMellow {
   nouvelle_adresse: string | null;
   /** Le problème est chez Mellow : le posteur contacte le support Mellow. */
   support_mellow: boolean;
+  /**
+   * 05/12 : la réponse ne regarde que lui (son adresse email, son compte) : dans un salon Slack, elle part en message
+   * privé. Une question générale (inscription, carte, Turquie / IBAN, numéro fiscal, sécurité, bonus…) : dans le fil.
+   */
+  personnel: boolean;
+}
+
+/** 05/12 : les cas Mellow qui ne regardent que lui (son adresse email, son compte) : message privé dans un salon Slack. */
+export const CAS_MELLOW_PERSONNELS: ReadonlySet<CasMellow> = new Set(["email_signe", "email_existe", "fiscal_existe", "utilisateur_introuvable"]);
+
+const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
+/** Une adresse email personnelle dans le texte (celle du support Mellow n'en est pas une). */
+function contientEmailPerso(texte: string): boolean {
+  return (texte.match(EMAIL) ?? []).some((e) => e.toLowerCase() !== SUPPORT_MELLOW);
 }
 
 /** La réponse à un cas connu (avant escalade). `demandesAvant` : réponses déjà faites au même problème. */
 export function reponseCasMellow(
   cas: CasMellow,
-  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean },
+  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean },
 ): ReponseMellow {
-  const r = (texte: string, extra: Partial<ReponseMellow> = {}): ReponseMellow => ({ texte, nouvelle_adresse: null, support_mellow: false, ...extra });
-  const email = o.suivi?.email ? ` to ${o.suivi.email}` : "";
+  const brute = reponseBruteMellow(cas, o);
+  const personnel = brute.personnel || CAS_MELLOW_PERSONNELS.has(cas) || !!brute.nouvelle_adresse || contientEmailPerso(brute.texte);
+  return { ...brute, personnel };
+}
+
+function reponseBruteMellow(
+  cas: CasMellow,
+  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean },
+): ReponseMellow {
+  const r = (texte: string, extra: Partial<ReponseMellow> = {}): ReponseMellow => ({ texte, nouvelle_adresse: null, support_mellow: false, personnel: false, ...extra });
+  // 05/12 : dans un salon Slack (tout le monde lit), jamais son adresse ni son étape à lui dans une réponse générale.
+  const email = o.suivi?.email && !o.enPublic ? ` to ${o.suivi.email}` : "";
   switch (cas) {
-    case "pourquoi":
-      return r(`${o.nouveau ? TEXTES_MELLOW.pourquoi_nouveau : TEXTES_MELLOW.pourquoi} Your next step: ${texteEtapeMellow(o.suivi, o.pays)}`);
+    case "pourquoi": {
+      const texte = o.nouveau ? TEXTES_MELLOW.pourquoi_nouveau : TEXTES_MELLOW.pourquoi;
+      return r(o.enPublic ? texte : `${texte} Your next step: ${texteEtapeMellow(o.suivi, o.pays)}`);
+    }
     case "invitation":
-      if (emailRefuseParMellow(o.suivi?.email)) return r(TEXTES_MELLOW.email_signe);
+      // Son adresse est refusée par Mellow : ça ne regarde que lui.
+      if (emailRefuseParMellow(o.suivi?.email)) return r(TEXTES_MELLOW.email_signe, { personnel: true });
       // 04/12 : pas encore invité : l'invitation part (une fois par jour) ; jamais « regarde tes spams » avant l'envoi.
       if (!o.suivi?.invite_at) return r(TEXTES_MELLOW.invitation_en_route);
       return r(TEXTES_MELLOW.invitation.replace("{email}", email ? `, sent${email}` : ""));

@@ -1,8 +1,8 @@
 import { assert, assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
 
 import {
-  accuseReception, ACTIONS, appliquerGardeFous, type DecisionBot, lireDecision, lireTop10, promptBot, signer, testOk, TEXTE_ON_VERIFIE, texteBugMax, texteListeAdrien, texteTop10,
-  troisPhrases,
+  accuseReception, ACTIONS, appliquerGardeFous, type DecisionBot, lireDecision, lireTop10, promptBot, questionGeneraleMellow, renvoieVersSlack, sansRenvoiSlack, signer, testOk,
+  TEXTE_ON_VERIFIE, TEXTE_REPONDRE_ICI, texteBugMax, texteListeAdrien, texteTop10, troisPhrases,
 } from "./bot_support.ts";
 
 const base: DecisionBot = {
@@ -124,4 +124,53 @@ Deno.test("2/12 : « Oh now I understand » et « j'ai compris » ne reçoivent 
     assertEquals(accuseReception(t), true, t);
   }
   for (const t of ["I don't understand", "I understand but where do I put the extra text?", "now what?"]) assertEquals(accuseReception(t), false, t);
+});
+
+Deno.test("05/12 : salon Slack, une question générale sur Mellow se répond dans le fil (pas en message privé)", () => {
+  const s = { ...o, source: "slack_salon" as const, plateforme: "mellow" as const, connu: true };
+  for (const m of [
+    "How do I sign up on Mellow?", "Which card can I add on Mellow?", "Turkey is not in the IBAN list on Mellow",
+    "What tax number does Mellow ask for?", "Is Mellow safe?", "Do we still get the bonus with Mellow?", "Why are we leaving Ruul?",
+    "Comment s'inscrire sur Mellow ?",
+  ]) {
+    assert(questionGeneraleMellow(m, "mellow"), m);
+    const r = appliquerGardeFous({ ...base, personnel: true, reponse: "Add a Visa or Mastercard debit card in Mellow." }, { ...s, message: m });
+    assertEquals(r.personnel, false, m);
+    assertEquals(r.reponse, "Add a Visa or Mastercard debit card in Mellow.", m);
+  }
+});
+
+Deno.test("05/12 : salon Slack, sa paie, son compte, son adresse : toujours en message privé", () => {
+  const s = { ...o, source: "slack_salon" as const, plateforme: "mellow" as const, connu: true };
+  for (const m of [
+    "I haven't received my payment on Mellow", "Where is my bonus? I was not paid", "Mellow: my account is blocked",
+    "Can you change my email for Mellow?", "Please use ana.b@example.com for Mellow", "I got 14 € on Mellow instead of 28 €",
+  ]) {
+    assertEquals(questionGeneraleMellow(m, "mellow"), false, m);
+    assertEquals(appliquerGardeFous({ ...base, personnel: true, reponse: "We're on it." }, { ...s, message: m }).personnel, true, m);
+  }
+  // Une réponse avec un montant reste privée, même pour une question générale.
+  assertEquals(appliquerGardeFous({ ...base, personnel: true, reponse: "You'll get 14 $ on Monday." }, { ...s, message: "Is Mellow safe?" }).personnel, true);
+  // Pas un posteur Mellow et rien sur Mellow : la règle d'avant.
+  assertEquals(questionGeneraleMellow("Is it safe?", "ruul"), false);
+});
+
+Deno.test("05/12 : une demande du dashboard (Help) n'est jamais renvoyée vers Slack", () => {
+  const avant = "File an appeal directly in TikTok. Make sure to also let us know the same day in #posting-help on Slack.";
+  assertEquals(sansRenvoiSlack(avant, { message: "my post was removed" }), "File an appeal directly in TikTok.");
+  assertEquals(
+    appliquerGardeFous({ ...base, categorie: "tiktok", reponse: "Please appeal in TikTok. If it fails, let us know in #posting-help on Slack so we can assign you a new handle." }, { ...o, message: "TikTok banned my account" }).reponse,
+    "Please appeal in TikTok.",
+  );
+  assertEquals(sansRenvoiSlack("You can also share screenshots in the #posting-help channel on Slack if needed.", { message: "I can't send pictures here" }), TEXTE_REPONDRE_ICI);
+  assertEquals(sansRenvoiSlack("Puedes preguntar en Slack.", { message: "hola" }), TEXTE_REPONDRE_ICI);
+  // Rejoindre Slack (une étape de son installation) n'est pas un renvoi ; une question sur Slack garde sa réponse.
+  assertEquals(renvoieVersSlack("Please also join our Slack workspace."), false);
+  assertEquals(renvoieVersSlack("Use hashtags like #fyp."), false);
+  assertEquals(sansRenvoiSlack("Ask in #posting-help on Slack.", { message: "What is Slack for?" }), "Ask in #posting-help on Slack.");
+  assertEquals(sansRenvoiSlack("Ask in #posting-help.", { categorie: "slack" }), "Ask in #posting-help.");
+  // Dans un salon Slack, rien ne change.
+  assertEquals(appliquerGardeFous({ ...base, reponse: "Ask in #posting-help on Slack." }, { ...o, source: "slack_salon", message: "help" }).reponse, "Ask in #posting-help on Slack.");
+  // Le prompt du canal Help l'interdit aussi.
+  assertStringIncludes(promptBot({ message: "hi", source: "help", plateforme: "mellow", fiche: "F", contexte: "", infos: [], catalogue: [], historique: [] }), "Ne le renvoie JAMAIS vers Slack");
 });

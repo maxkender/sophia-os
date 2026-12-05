@@ -87,6 +87,8 @@ Deno.test("18/11 : « personne ne répond » → escalader soi-même ou Slack", 
     "You never answer", "Personne ne me répond", "Nadie me responde", "Nessuno mi risponde", "Ich habe keine Antwort bekommen",
   ]) assertEquals(detecterCas(m, upwork).cas, "pas_de_reponse", m);
   assertEquals(detecterCas("When will I get paid?", upwork).cas, null);
+  // 05/12 : la réponse reste là où il a écrit (dashboard), jamais vers Slack.
+  assertEquals(/slack|#posting-help/i.test(TEXTES.pas_de_reponse), false);
   assertEquals(detecterCas("Can you answer this: how many posts per day?", upwork).cas, null);
 });
 

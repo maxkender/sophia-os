@@ -1,0 +1,51 @@
+{
+  "source_id": "cs-o324",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f6770628-3417-4e6c-bb7e-ef918e23af14",
+  "titre": "5 ways to get a teacher to notice you positively #studytok #studytips #school",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [
+    "f6770628-3417-4e6c-bb7e-ef918e23af14"
+  ],
+  "notes": "Déclinaison G1 de f6770628 (notre cs-o063), ligne 11 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot (symboles compris). Façons neuves, aucune du parent ni de cs-o063. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "6ec5179d",
+      "texte_overlay": "¡·*·.·:☆:·.·*·° 5 ways to get a teacher\nto notice you positively",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "d8e2ed02",
+      "texte_overlay": "1. say hello when you come in\nit's tiny. it's remembered.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "aa4b6377",
+      "texte_overlay": "2. ask a question about the lesson, not the test\ncuriosity stands out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "b68559a0",
+      "texte_overlay": "3. do the optional homework once\nthey always notice who did.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "e02d7fc9",
+      "texte_overlay": "4. bring a related fact you found\nthe student who gets the references makes class better.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "4. bring a related fact you found\non a micro-learning app like the Sophia app.\nthe student who gets the references makes class better."
+    },
+    {
+      "position": 6,
+      "media_id": "a56a0375",
+      "texte_overlay": "5. say thank you after a good lesson\nteachers rarely hear it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o460",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0a989354-7378-4e04-833f-7c9f8192cd5c",
+  "titre": "pourquoi je suis revenue au journal papier (et ce que ça a changé) #journal #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [
+    "0a989354-7378-4e04-833f-7c9f8192cd5c"
+  ],
+  "notes": "G2, déclinaison de 0a989354 (« ce que j'ai appris en lisant un vrai journal papier chaque matin pendant un mois », G1 gagnante, génération 1 en français ; meilleur passage en 3,9 k vues, r 5,01), en français, 3e et dernière déclinaison G2 (après bsg-o425 et o442). Accroche reformulée : « pourquoi je suis revenue au journal papier (et ce que ça a changé) ». cta C. Idées neuves. Routine du 5/12 sur BLEO (par_jour passé de 18 à 9 le 4/12, décision d'Adrien : 30 % de full tests au plus ; angle de placement appliqué à la slide Sophia ; slide Sophia jamais sur une personne reconnaissable ; validation automatique à 1 h, aperçus relus avant dépôt). Jauge : 3 full tests et 6 déclinaisons ; seules 5 lignes de la boîte sont déclinables (1 à 4, et 5 avec de vraies sources vérifiées), donc 8 posts : 5 déclinaisons et 3 full tests, plutôt que dépasser 30 % de full tests. Lignes sautées : 6 et 8 (accroches de plus de 120 caractères), 7 (accroche exigée bancale), 9 (« tinas ai ») et suivantes.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "8ad9aaf8",
+      "texte_overlay": "pourquoi je suis revenue au journal papier\n(et ce que ça a changé)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "99b515f3",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "5604e51a",
+      "texte_overlay": "1. il ne me suit pas\n\npas d'algorithme.\nje lis ce que d'autres ont choisi pour moi.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "5ec327ed",
+      "texte_overlay": "2. les mots croisés\n\nle petit plaisir\nde la dernière page.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "fe44b994",
+      "texte_overlay": "3. les éditos\n\ndes avis argumentés,\nmême quand je ne suis pas d'accord.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "ad8b53e4",
+      "texte_overlay": "4. le papier se partage\n\nje laisse le journal sur la table\net toute la famille le lit.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "32bf54e9",
+      "texte_overlay": "5. je comprends l'actualité\n\npas seulement les titres,\nmais le pourquoi.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "f7083383",
+      "texte_overlay": "tu lis encore le journal ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

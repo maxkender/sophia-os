@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o626",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "f679e9f9-659d-47ee-88d0-43fe40b9380a",
+ "titre": "Things to do alone to stop caring what people think #men #confidence #alone #growth #mindset",
+ "musique_titre": "ominous (slowed + reverb)",
+ "musique_url": "https://www.tiktok.com/music/ominous-slowed-reverb-7520047082217113616",
+ "inspirations": [
+  "f679e9f9-659d-47ee-88d0-43fe40b9380a"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Déclinaison G1 de la ligne 80 de la boîte (parent f679e9f9, @motiondreambig). Accroche du parent mot pour mot. Même format : une action par slide + une ligne. Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "f0c7f0f0",
+   "texte_overlay": "Things to do alone to stop caring\nwhat people think",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7670994209670827286/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "9abe8921",
+   "texte_overlay": "go to the cinema alone\n\nbest seat, no compromise.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7670994209670827286/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "46694105",
+   "texte_overlay": "eat at a nice restaurant alone\n\nno phone. order dessert.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7670994209670827286/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "cebf4aed",
+   "texte_overlay": "try a new class at the gym\n\nbe the beginner on purpose.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7670994209670827286/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "6fa3ecd5",
+   "texte_overlay": "learn about something nobody around you cares about\n\nthe man who knows things is taken seriously.",
+   "texte_sophia": "learn about something nobody around you cares about.\ni use the Sophia app. people take you seriously.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7670994209670827286/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "2ca66ef1",
+   "texte_overlay": "take a long drive with no destination",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7670994209670827286/6.jpg"
+  }
+ ]
+}

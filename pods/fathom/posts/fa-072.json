@@ -1,0 +1,109 @@
+{
+ "id": "fa-072",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Things You Should Know How To Fix"
+ },
+ "legendes": {
+  "en": "3 Things You Should Know How To Fix #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta B, Sophia en 3e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : fix a running toilet, patch a hole in the wall, fix a flat bike tire. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 THINGS",
+       "bronze": true
+      }
+     ],
+     "YOU SHOULD KNOW",
+     [
+      {
+       "t": "HOW TO FIX",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FIX A",
+     "RUNNING TOILET"
+    ],
+    "video": {
+     "id": "UV-peiKW9gM",
+     "titre": "How to Fix A Running Toilet GUARANTEED | DIY Plumbing Repair",
+     "chaine": "Roger Wakefield Plumbing Education",
+     "vues": "5.6M views",
+     "date": "7 years ago",
+     "duree": "7:25",
+     "avatar": "https://yt3.ggpht.com/_bVfVpwXNgV7gH26Vz6ADPMRAMZpoP1NGl2EwaRdfiM5xpxGyJdiRAd--S4v7j4y2xcedUGsnAM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PATCH A HOLE",
+     "IN THE WALL"
+    ],
+    "video": {
+     "id": "uvQK7WTkKpI",
+     "titre": "How to Fix Holes in Drywall - 4 Easy Methods",
+     "chaine": "LRN2DIY",
+     "vues": "6.8M views",
+     "date": "5 years ago",
+     "duree": "15:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBjUDKFhKM_6_EHV6J-f08CW-sRauydwyXlpVtzYK46y8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN HOW",
+     "THINGS WORK"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FIX A FLAT",
+     "BIKE TIRE"
+    ],
+    "video": {
+     "id": "58STtUM-Wow",
+     "titre": "How to Fix a Flat Tire on a Bicycle",
+     "chaine": "Park Tool",
+     "vues": "709K views",
+     "date": "10 years ago",
+     "duree": "6:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mv82BL3GFB-3ROTc7XGHtVHjTeGE1jKpB7Ldv4M5BKm-k=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

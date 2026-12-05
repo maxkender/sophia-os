@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o465",
+  "type_bleo": "full_test",
+  "titre": "les choses que j'aime faire seule au musée un jour de semaine #musee #seule #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Différent de bsg-o402 (musées seule en général) : le jour de semaine. Aucun fait daté. Routine du 5/12 sur BLEO (par_jour passé de 18 à 9 le 4/12, décision d'Adrien : 30 % de full tests au plus ; angle de placement appliqué à la slide Sophia ; slide Sophia jamais sur une personne reconnaissable ; validation automatique à 1 h, aperçus relus avant dépôt). Jauge : 3 full tests et 6 déclinaisons ; seules 5 lignes de la boîte sont déclinables (1 à 4, et 5 avec de vraies sources vérifiées), donc 8 posts : 5 déclinaisons et 3 full tests, plutôt que dépasser 30 % de full tests. Lignes sautées : 6 et 8 (accroches de plus de 120 caractères), 7 (accroche exigée bancale), 9 (« tinas ai ») et suivantes.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ff833b84",
+      "texte_overlay": "les choses que j'aime faire seule\nau musée un jour de semaine",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a6ba2b7f",
+      "texte_overlay": "1. avoir une salle pour moi\n\nle mardi matin,\nles chefs-d'œuvre sont presque vides.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a6aad0fc",
+      "texte_overlay": "2. revenir voir une seule œuvre\n\ncomme on retrouve\nune vieille amie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "1ef9cce9",
+      "texte_overlay": "3. suivre une visite guidée\n\nles guides racontent\nce que les cartels taisent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "31f66098",
+      "texte_overlay": "4. dessiner sur un banc\n\nmal, mais avec plaisir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "9f6b0fa3",
+      "texte_overlay": "5. comprendre ce que je regarde\n\navant, je passais devant les tableaux sans m'arrêter.\nmaintenant, j'apprends un truc sur le monde chaque matin. et chaque référence me parle enfin.",
+      "texte_sophia": "5. comprendre ce que je regarde\n\navant, je passais devant les tableaux sans m'arrêter.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et chaque référence me parle enfin.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "ff38a1c4",
+      "texte_overlay": "tu y vas quand, toi ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

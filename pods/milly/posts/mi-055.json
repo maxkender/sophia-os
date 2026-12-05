@@ -1,0 +1,740 @@
+{
+ "id": "mi-055",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "chocolat",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Full test (jauge du 05/12 : 1 full test sur 3). Famille « How to [verbe] … » de @bdnf.milly, format de « How to Study for 10+ Hours » (310,8 k vues), fond chocolat (texte noir). Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta A. Faits vérifiés : les personnes qui réfléchissent plus analytiquement distinguent mieux les vraies informations des fausses, qu'elles soient de leur bord ou non (Pennycook et Rand, Cognition 2019) ; les vérificateurs professionnels quittent vite le site pour voir ce que d'autres sources en disent (« lecture latérale ») et jugent plus vite et mieux que des historiens et des étudiants (Wineburg et McGrew, Teachers College Record 2019) ; faire penser à l'exactitude avant de partager améliore la qualité de ce qu'on partage (Pennycook et al., Nature 2021) ; jouer au jeu Bad News, qui montre les techniques de désinformation, rend moins crédules face aux faux titres (Roozenbeek et van der Linden, Palgrave Communications 2019). 11 langues. Images : banque (irm-coronale, synapse, tep), sans texte.",
+ "titre": {
+  "en": "How to Spot Fake News",
+  "fr": "Comment repérer les fake news",
+  "es": "Cómo detectar noticias falsas",
+  "es-419": "Cómo detectar noticias falsas",
+  "it": "Come riconoscere le fake news",
+  "tr": "Sahte haberleri nasıl fark edersin",
+  "pt-BR": "Como identificar fake news",
+  "sl": "Kako prepoznati lažne novice",
+  "hr": "Kako prepoznati lažne vijesti",
+  "de": "Wie du Fake News erkennst",
+  "hu": "Hogyan ismerd fel az álhíreket"
+ },
+ "legendes": {
+  "en": "pause, check, then share #criticalthinking #fakenews #brain #psychology #learning",
+  "fr": "ralentis, vérifie, puis partage #espritcritique #fakenews #cerveau #psychologie #apprendre",
+  "es": "para, comprueba y luego comparte #pensamientocrítico #noticiasfalsas #cerebro #psicología #aprender",
+  "es-419": "para, revisa y luego comparte #pensamientocrítico #noticiasfalsas #cerebro #psicología #aprender",
+  "it": "fermati, verifica, poi condividi #pensierocritico #fakenews #cervello #psicologia #imparare",
+  "tr": "dur, kontrol et, sonra paylaş #eleştireldüşünme #sahtehaber #beyin #psikoloji #öğrenme",
+  "pt-BR": "pare, confira e depois compartilhe #pensamentocritico #fakenews #cerebro #psicologia #aprender",
+  "sl": "ustavi se, preveri, šele nato deli #kritičnomišljenje #lažnenovice #možgani #psihologija #učenje",
+  "hr": "zastani, provjeri, pa tek onda podijeli #kritičkomišljenje #lažnevijesti #mozak #psihologija #učenje",
+  "de": "innehalten, prüfen, dann teilen #kritischesdenken #fakenews #gehirn #psychologie #lernen",
+  "hu": "állj meg, ellenőrizd, csak aztán oszd meg #kritikusgondolkodás #álhírek #agy #pszichológia #tanulás"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-coronale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Spot",
+      "taille": "grand"
+     },
+     {
+      "t": "Fake News",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Repérer",
+      "taille": "grand"
+     },
+     {
+      "t": "les Fake News",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Detectar",
+      "taille": "grand"
+     },
+     {
+      "t": "Noticias Falsas",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Detectar",
+      "taille": "grand"
+     },
+     {
+      "t": "Noticias Falsas",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Riconoscere",
+      "taille": "grand"
+     },
+     {
+      "t": "le Fake News",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Sahte Haberleri",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Fark Edersin",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Identificar",
+      "taille": "grand"
+     },
+     {
+      "t": "Fake News",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Prepoznati",
+      "taille": "grand"
+     },
+     {
+      "t": "Lažne Novice",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Prepoznati",
+      "taille": "grand"
+     },
+     {
+      "t": "Lažne Vijesti",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du",
+      "taille": "petit"
+     },
+     {
+      "t": "Fake News",
+      "taille": "grand"
+     },
+     {
+      "t": "Erkennst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Ismerd fel",
+      "taille": "grand"
+     },
+     {
+      "t": "az Álhíreket",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Slow Down Before You Believe",
+    "blocs": [
+     {
+      "p": "Falling for fake news is often about speed, not politics. In one study, people who tended to think things through were better at telling true headlines from false ones, whether the story suited their views or not."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Before sharing, ask yourself one question: is this accurate? Simply prompting people to think about accuracy made them share better-quality news."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Ralentis avant de croire",
+    "blocs": [
+     {
+      "p": "Tomber dans une fausse info, c'est souvent une question de vitesse, pas d'opinion. Dans une étude, les personnes qui prenaient le temps de réfléchir distinguaient mieux les vrais titres des faux, que l'histoire aille dans leur sens ou non."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Avant de partager, pose-toi une seule question : est-ce que c'est exact ? Le simple fait d'inciter les gens à penser à l'exactitude leur a fait partager des infos de meilleure qualité."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Frena antes de creer",
+    "blocs": [
+     {
+      "p": "Caer en una noticia falsa suele ser cuestión de prisa, no de ideología. En un estudio, quienes tendían a pensar las cosas con calma distinguían mejor los titulares verdaderos de los falsos, encajara o no la historia con sus ideas."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Antes de compartir, hazte una sola pregunta: ¿esto es exacto? Solo con animar a la gente a pensar en la exactitud, compartió noticias de más calidad."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Frena antes de creer",
+    "blocs": [
+     {
+      "p": "Caer en una noticia falsa muchas veces es cuestión de prisa, no de ideología. En un estudio, quienes solían pensar las cosas con calma distinguían mejor los titulares verdaderos de los falsos, coincidiera o no la historia con sus ideas."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Antes de compartir, hazte una sola pregunta: ¿esto es cierto? Solo con motivar a las personas a pensar en la exactitud, compartieron noticias de mejor calidad."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Rallenta prima di credere",
+    "blocs": [
+     {
+      "p": "Cadere in una notizia falsa spesso dipende dalla fretta, non dalle idee politiche. In uno studio, chi tendeva a riflettere distingueva meglio i titoli veri da quelli falsi, che la storia fosse in linea con le sue opinioni o no."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Prima di condividere, fatti una sola domanda: è accurato? Il solo invito a pensare all'accuratezza ha fatto condividere notizie di qualità migliore."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "İnanmadan önce yavaşla",
+    "blocs": [
+     {
+      "p": "Sahte habere kanmak çoğu zaman siyasetle değil, hızla ilgilidir. Bir çalışmada üzerine düşünmeye eğilimli kişiler, haber görüşlerine uysun ya da uymasın, doğru başlıkları sahtelerinden daha iyi ayırdı."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Paylaşmadan önce kendine tek bir soru sor: bu doğru mu? İnsanları doğruluğu düşünmeye yönlendirmek bile daha kaliteli haber paylaşmalarını sağladı."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Desacelere antes de acreditar",
+    "blocs": [
+     {
+      "p": "Cair em notícia falsa muitas vezes é questão de pressa, não de política. Num estudo, quem costumava pensar com calma distinguia melhor manchetes verdadeiras de falsas, combinando ou não a história com suas opiniões."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Antes de compartilhar, faça uma única pergunta: isso é verdade? Só lembrar as pessoas de pensar na precisão fez elas compartilharem notícias de mais qualidade."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Upočasni, preden verjameš",
+    "blocs": [
+     {
+      "p": "Nasesti lažni novici je pogosto stvar naglice, ne politike. V eni raziskavi so ljudje, ki so stvari raje premislili, bolje ločili resnične naslove od lažnih, ne glede na to, ali se je zgodba ujemala z njihovimi pogledi."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Preden deliš, si postavi eno samo vprašanje: ali je to točno? Že spodbuda, naj ljudje pomislijo na točnost, je izboljšala kakovost novic, ki so jih delili."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Uspori prije nego povjeruješ",
+    "blocs": [
+     {
+      "p": "Nasjesti lažnoj vijesti često je stvar žurbe, a ne politike. U jednom istraživanju ljudi skloni promišljanju bolje su razlikovali istinite naslove od lažnih, bez obzira na to slaže li se priča s njihovim stavovima."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Prije dijeljenja postavi si jedno pitanje: je li ovo točno? Već poticaj da ljudi pomisle na točnost poboljšao je kvalitetu vijesti koje su dijelili."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Mach langsam, bevor du glaubst",
+    "blocs": [
+     {
+      "p": "Auf Falschmeldungen hereinzufallen hat oft mit Tempo zu tun, nicht mit Politik. In einer Studie unterschieden Menschen, die Dinge eher durchdachten, wahre und falsche Schlagzeilen besser, egal ob die Geschichte zu ihrer Meinung passte."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Stell dir vor dem Teilen eine einzige Frage: Stimmt das? Schon der Hinweis, an Genauigkeit zu denken, ließ Menschen hochwertigere Nachrichten teilen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Lassíts, mielőtt elhiszed",
+    "blocs": [
+     {
+      "p": "Az álhírek bedőlése gyakran a sietségen múlik, nem a politikán. Egy vizsgálatban akik hajlamosak voltak végiggondolni a dolgokat, jobban megkülönböztették az igaz címeket a hamisaktól, akár illett a hír a nézeteikhez, akár nem."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Megosztás előtt tegyél fel magadnak egyetlen kérdést: pontos ez? Már az is jobb minőségű hírek megosztásához vezetett, ha az embereket a pontosságra emlékeztették."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Know How Tricks Work",
+    "blocs": [
+     {
+      "p": "Learning the tricks protects you. After playing a game that showed how misinformation is made, using emotion, fake experts and conspiracy, people rated fake headlines as less reliable."
+     },
+     {
+      "p": "General knowledge is your best filter too. Build it every evening, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "I use Sophia for this: one short lesson before bed, every night, like a training session for the mind."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Connais les ficelles",
+    "blocs": [
+     {
+      "p": "Connaître les ficelles protège. Après un jeu qui montrait comment on fabrique la désinformation, avec l'émotion, les faux experts et le complot, les participants jugeaient les faux titres moins fiables."
+     },
+     {
+      "p": "La culture générale est aussi ton meilleur filtre. Construis-la chaque soir, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "J'utilise Sophia pour ça : une courte leçon avant de dormir, chaque soir, comme une séance d'entraînement pour l'esprit."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Conoce los trucos",
+    "blocs": [
+     {
+      "p": "Conocer los trucos protege. Tras jugar a un juego que mostraba cómo se fabrica la desinformación, con emociones, falsos expertos y conspiraciones, la gente consideraba menos fiables los titulares falsos."
+     },
+     {
+      "p": "La cultura general también es tu mejor filtro. Constrúyela cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Uso Sophia para esto: una lección corta antes de dormir, cada noche, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Conoce los trucos",
+    "blocs": [
+     {
+      "p": "Conocer los trucos protege. Después de jugar un juego que mostraba cómo se fabrica la desinformación, con emociones, falsos expertos y conspiraciones, las personas consideraban menos confiables los titulares falsos."
+     },
+     {
+      "p": "La cultura general también es tu mejor filtro. Constrúyela cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Yo uso Sophia para esto: una lección corta antes de dormir, todas las noches, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Conosci i trucchi",
+    "blocs": [
+     {
+      "p": "Conoscere i trucchi protegge. Dopo un gioco che mostrava come si fabbrica la disinformazione, con emozioni, falsi esperti e complotti, i partecipanti giudicavano meno affidabili i titoli falsi."
+     },
+     {
+      "p": "Anche la cultura generale è il tuo miglior filtro. Costruiscila ogni sera, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Io uso Sophia per questo: una breve lezione prima di dormire, ogni sera, come un allenamento per la mente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Hileleri tanı",
+    "blocs": [
+     {
+      "p": "Hileleri bilmek korur. Duygu, sahte uzmanlar ve komplo kullanarak dezenformasyonun nasıl üretildiğini gösteren bir oyunu oynayan kişiler, sahte başlıkları daha az güvenilir buldu."
+     },
+     {
+      "p": "Genel kültür de en iyi filtrendir. Onu her akşam bir antrenman gibi kur: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Bunun için Sophia kullanıyorum: her gece yatmadan önce kısa bir ders, zihin için bir antrenman gibi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Conheça os truques",
+    "blocs": [
+     {
+      "p": "Conhecer os truques protege. Depois de jogar um jogo que mostrava como a desinformação é fabricada, com emoção, falsos especialistas e conspiração, as pessoas acharam as manchetes falsas menos confiáveis."
+     },
+     {
+      "p": "Cultura geral também é seu melhor filtro. Construa toda noite, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Eu uso a Sophia para isso: uma lição curta antes de dormir, toda noite, como um treino para a mente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Poznaj trike",
+    "blocs": [
+     {
+      "p": "Poznavanje trikov ščiti. Po igri, ki je pokazala, kako nastajajo dezinformacije s čustvi, lažnimi strokovnjaki in zarotami, so udeleženci lažne naslove ocenili kot manj zanesljive."
+     },
+     {
+      "p": "Tudi splošna razgledanost je tvoj najboljši filter. Gradi jo vsak večer, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to uporabljam Sophio: kratka lekcija pred spanjem, vsak večer, kot trening za um."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Upoznaj trikove",
+    "blocs": [
+     {
+      "p": "Poznavanje trikova štiti. Nakon igre koja je pokazala kako nastaju dezinformacije, uz emocije, lažne stručnjake i zavjere, sudionici su lažne naslove ocijenili manje pouzdanima."
+     },
+     {
+      "p": "I opće znanje tvoj je najbolji filtar. Gradi ga svake večeri, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to koristim Sophiju: kratka lekcija prije spavanja, svake večeri, kao trening za um."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Kenne die Tricks",
+    "blocs": [
+     {
+      "p": "Wer die Tricks kennt, ist geschützt. Nach einem Spiel, das zeigte, wie Desinformation mit Emotionen, falschen Experten und Verschwörungen gemacht wird, hielten Teilnehmende falsche Schlagzeilen für weniger glaubwürdig."
+     },
+     {
+      "p": "Auch Allgemeinwissen ist dein bester Filter. Bau es jeden Abend auf, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ich nutze Sophia dafür: eine kurze Lektion vor dem Schlafen, jeden Abend, wie ein Training für den Kopf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Ismerd a trükköket",
+    "blocs": [
+     {
+      "p": "A trükkök ismerete véd. Egy olyan játék után, amely megmutatta, hogyan készül a dezinformáció érzelmekkel, álszakértőkkel és összeesküvésekkel, a résztvevők kevésbé tartották megbízhatónak a hamis címeket."
+     },
+     {
+      "p": "Az általános műveltség is a legjobb szűrőd. Építsd minden este, mint egy edzést: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Én erre a Sophiát használom: egy rövid lecke lefekvés előtt, minden este, mint egy edzés az elmének."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Read Sideways",
+    "blocs": [
+     {
+      "p": "Professional fact-checkers don't stay on a suspicious page. They open new tabs to see what other sources say about the site and the claim, and in tests they reached the right answer faster and more often than historians and students."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "When something looks surprising, search the claim and the source before you read further."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Lis en largeur",
+    "blocs": [
+     {
+      "p": "Les vérificateurs professionnels ne restent pas sur une page suspecte. Ils ouvrent de nouveaux onglets pour voir ce que disent d'autres sources du site et de l'affirmation, et dans des tests ils trouvaient la bonne réponse plus vite et plus souvent que des historiens et des étudiants."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quand quelque chose te surprend, cherche l'affirmation et la source avant de lire plus loin."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Lee de lado",
+    "blocs": [
+     {
+      "p": "Los verificadores profesionales no se quedan en una página sospechosa. Abren pestañas nuevas para ver qué dicen otras fuentes del sitio y de la afirmación, y en pruebas llegaban a la respuesta correcta más rápido y más a menudo que historiadores y estudiantes."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Cuando algo te sorprenda, busca la afirmación y la fuente antes de seguir leyendo."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Lee hacia los lados",
+    "blocs": [
+     {
+      "p": "Los verificadores profesionales no se quedan en una página sospechosa. Abren pestañas nuevas para ver qué dicen otras fuentes del sitio y de la afirmación, y en pruebas llegaban a la respuesta correcta más rápido y más seguido que historiadores y estudiantes."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Cuando algo te sorprenda, busca la afirmación y la fuente antes de seguir leyendo."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Leggi di lato",
+    "blocs": [
+     {
+      "p": "I fact-checker professionisti non restano su una pagina sospetta. Aprono nuove schede per vedere cosa dicono altre fonti del sito e dell'affermazione, e nei test arrivavano alla risposta giusta più in fretta e più spesso di storici e studenti."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quando qualcosa ti sorprende, cerca l'affermazione e la fonte prima di continuare a leggere."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Yana doğru oku",
+    "blocs": [
+     {
+      "p": "Profesyonel doğrulayıcılar şüpheli bir sayfada kalmaz. Başka kaynakların site ve iddia hakkında ne dediğine bakmak için yeni sekmeler açarlar; testlerde tarihçilerden ve öğrencilerden daha hızlı ve daha sık doğru cevaba ulaştılar."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Bir şey sana şaşırtıcı geldiğinde, okumaya devam etmeden önce iddiayı ve kaynağı ara."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Leia para os lados",
+    "blocs": [
+     {
+      "p": "Checadores profissionais não ficam numa página suspeita. Abrem novas abas para ver o que outras fontes dizem do site e da afirmação, e nos testes chegavam à resposta certa mais rápido e com mais frequência do que historiadores e estudantes."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quando algo parecer surpreendente, pesquise a afirmação e a fonte antes de continuar lendo."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Beri vstran",
+    "blocs": [
+     {
+      "p": "Poklicni preverjevalci dejstev ne ostanejo na sumljivi strani. Odprejo nove zavihke, da vidijo, kaj drugi viri pravijo o strani in trditvi, in so v preizkusih hitreje in pogosteje prišli do pravilnega odgovora kot zgodovinarji in študenti."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Ko se ti nekaj zdi presenetljivo, poišči trditev in vir, preden bereš naprej."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Čitaj ustranu",
+    "blocs": [
+     {
+      "p": "Profesionalni provjeravatelji činjenica ne ostaju na sumnjivoj stranici. Otvaraju nove kartice da vide što drugi izvori kažu o stranici i tvrdnji, a u testovima su brže i češće dolazili do točnog odgovora od povjesničara i studenata."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Kad te nešto iznenadi, potraži tvrdnju i izvor prije nego što nastaviš čitati."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lies seitwärts",
+    "blocs": [
+     {
+      "p": "Profi-Faktenchecker bleiben nicht auf einer verdächtigen Seite. Sie öffnen neue Tabs, um zu sehen, was andere Quellen über die Seite und die Behauptung sagen, und kamen in Tests schneller und öfter zur richtigen Antwort als Historiker und Studierende."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Wenn dich etwas überrascht, such nach der Behauptung und der Quelle, bevor du weiterliest."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Olvass oldalra",
+    "blocs": [
+     {
+      "p": "A profi tényellenőrök nem maradnak egy gyanús oldalon. Új lapokat nyitnak, hogy megnézzék, mit mondanak más források az oldalról és az állításról, és a teszteken gyorsabban és gyakrabban jutottak helyes válaszra, mint történészek és diákok."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Ha valami meglepőnek tűnik, keress rá az állításra és a forrásra, mielőtt tovább olvasnál."
+     }
+    ]
+   }
+  }
+ ]
+}

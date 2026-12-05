@@ -21,14 +21,14 @@
 // Découverte (--decouvrir) : recherche par mots-clés ou #hashtags, pour
 // trouver d'autres comptes de la niche qui font des vues ce mois-ci.
 //
-// Budget : 1 $ par semaine glissante (journal donnees/depenses_apify.json).
+// Budget : 5 $ par semaine glissante (Adrien, 04/12 ; 1 $ avant) (journal donnees/depenses_apify.json).
 // Au-delà, la commande s'arrête : demande l'accord de l'humain avant --hors-budget.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { aujourdhui, jours, PREUVE_JOURS_MAX, PREUVE_VUES_MIN } from "./api.ts";
 import { planche } from "./planche.ts";
 
 const API = "https://api.apify.com/v2";
-const BUDGET_SEMAINE = 1.0;
+const BUDGET_SEMAINE = 5.0;
 const JOURNAL = "donnees/depenses_apify.json";
 
 const args = process.argv.slice(2);

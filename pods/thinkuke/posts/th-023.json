@@ -1,0 +1,532 @@
+{
+ "id": "th-023",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "6 niche habits of highly intelligent people (variante : people who think clearly)"
+ },
+ "titre": {
+  "en": "6 niche habits of people who think clearly",
+  "sr": "6 neobičnih navika ljudi koji jasno razmišljaju",
+  "hu": "azok 6 különös szokása, akik tisztán gondolkodnak",
+  "it": "6 abitudini di nicchia di chi pensa con chiarezza",
+  "ro": "6 obiceiuri de nișă ale celor care gândesc limpede",
+  "de": "6 ungewöhnliche Gewohnheiten klarer Denker",
+  "tr": "net düşünen insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi cilvēkiem, kas domā skaidri",
+  "pt-BR": "6 hábitos de nicho de quem pensa com clareza",
+  "sk": "6 netypických zvykov ľudí, ktorí myslia jasne",
+  "cs": "6 netypických zvyků lidí, kteří myslí jasně",
+  "hr": "6 neobičnih navika ljudi koji jasno razmišljaju",
+  "lt": "6 neįprasti aiškiai mąstančių žmonių įpročiai",
+  "pl": "6 niszowych nawyków ludzi, którzy myślą jasno"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (4/12, demande du chef des podz : stock sous 7 jours) dans la famille prouvée « N niche habits of … », variante neuve « people who think clearly ». Habitudes à nous, sans fait chiffré à sourcer. Artura en dernière habitude (« what painters know about clarity »). 14 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/oeuvres/lettre-corot.jpg": {
+   "musee": "The Met",
+   "id": "435976",
+   "titre": "The Letter",
+   "artiste": "Camille Corot",
+   "date": "ca. 1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435976"
+  },
+  "images/oeuvres/nature-morte-flegel.jpg": {
+   "musee": "The Met",
+   "id": "436305",
+   "titre": "Still Life",
+   "artiste": "Georg Flegel",
+   "date": "probably ca. 1625–30",
+   "url": "https://www.metmuseum.org/art/collection/search/436305"
+  },
+  "images/oeuvres/grotte-aligny.jpg": {
+   "musee": "The Met",
+   "id": "435857",
+   "titre": "Landscape with a Cave",
+   "artiste": "Théodore Caruelle d'Aligny",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/435857"
+  },
+  "images/oeuvres/agar-corot.jpg": {
+   "musee": "The Met",
+   "id": "435962",
+   "titre": "Hagar in the Wilderness",
+   "artiste": "Camille Corot",
+   "date": "1835",
+   "url": "https://www.metmuseum.org/art/collection/search/435962"
+  },
+  "images/oeuvres/riviere-cigognes.jpg": {
+   "musee": "The Met",
+   "id": "436083",
+   "titre": "A River Landscape with Storks",
+   "artiste": "Charles-François Daubigny",
+   "date": "1864",
+   "url": "https://www.metmuseum.org/art/collection/search/436083"
+  },
+  "images/oeuvres/jeune-femme-degas.jpg": {
+   "musee": "The Met",
+   "id": "436153",
+   "titre": "Portrait of a Young Woman",
+   "artiste": "Edgar Degas",
+   "date": "ca. 1885",
+   "url": "https://www.metmuseum.org/art/collection/search/436153"
+  },
+  "images/oeuvres/jeune-femme-credi.jpg": {
+   "musee": "The Met",
+   "id": "436910",
+   "titre": "Portrait of a Young Woman",
+   "artiste": "Lorenzo di Credi (Lorenzo d'Andrea d'Oderigo)",
+   "date": "ca. 1490–1500",
+   "url": "https://www.metmuseum.org/art/collection/search/436910"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/lettre-corot.jpg",
+   "en": {
+    "titre": "6 niche habits of\npeople who think clearly",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\nljudi koji jasno razmišljaju",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "azok 6 különös szokása,\nakik tisztán gondolkodnak",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndi chi pensa con chiarezza",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale celor care gândesc limpede",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\nklarer Denker",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "net düşünen insanların\n6 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\ncilvēkiem, kas domā skaidri",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde quem pensa com clareza",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nľudí, ktorí myslia jasne",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\nlidí, kteří myslí jasně",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\nljudi koji jasno razmišljaju",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti aiškiai mąstančių\nžmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\nludzi, którzy myślą jasno",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/nature-morte-flegel.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the point in one sentence",
+    "texte": "before writing anything long, an email, an essay, a message to the boss, they write the point in one sentence. if they can't, they're not ready to write yet."
+   },
+   "sr": {
+    "titre": "poenta u jednoj rečenici",
+    "texte": "pre nego što napišu bilo šta dugačko, mejl, esej, poruku šefu, zapišu poentu u jednoj rečenici. ako ne mogu, još nisu spremni da pišu."
+   },
+   "hu": {
+    "titre": "a lényeg egy mondatban",
+    "texte": "mielőtt bármi hosszabbat írnának, egy e-mailt, egy esszét, egy üzenetet a főnöknek, leírják a lényeget egy mondatban. ha nem megy, még nem állnak készen az írásra."
+   },
+   "it": {
+    "titre": "il punto in una frase",
+    "texte": "prima di scrivere qualcosa di lungo, una mail, un saggio, un messaggio al capo, scrivono il punto in una frase. se non ci riescono, non sono ancora pronti a scrivere."
+   },
+   "ro": {
+    "titre": "ideea într-o propoziție",
+    "texte": "înainte să scrie ceva lung, un email, un eseu, un mesaj către șef, scriu ideea într-o singură propoziție. dacă nu pot, încă nu sunt pregătiți să scrie."
+   },
+   "de": {
+    "titre": "der Kern in einem Satz",
+    "texte": "bevor sie etwas Längeres schreiben, eine Mail, einen Aufsatz, eine Nachricht an die Chefin, schreiben sie den Kern in einem Satz auf. wenn das nicht geht, sind sie noch nicht bereit."
+   },
+   "tr": {
+    "titre": "asıl mesaj tek cümlede",
+    "texte": "uzun bir şey yazmadan önce, bir e-posta, bir makale, patrona bir mesaj, asıl mesajı tek cümleyle yazarlar. yazamıyorlarsa henüz yazmaya hazır değildirler."
+   },
+   "lv": {
+    "titre": "būtība vienā teikumā",
+    "texte": "pirms rakstīt kaut ko garu, e-pastu, eseju, ziņu priekšniekam, viņi uzraksta būtību vienā teikumā. ja nevar, viņi vēl nav gatavi rakstīt."
+   },
+   "pt-BR": {
+    "titre": "a ideia numa frase",
+    "texte": "antes de escrever qualquer coisa longa, um e-mail, uma redação, uma mensagem para o chefe, eles escrevem a ideia principal numa frase. se não conseguem, ainda não estão prontos para escrever."
+   },
+   "sk": {
+    "titre": "pointa v jednej vete",
+    "texte": "skôr než napíšu niečo dlhé, mail, esej, správu šéfovi, napíšu pointu do jednej vety. ak to nejde, ešte nie sú pripravení písať."
+   },
+   "cs": {
+    "titre": "pointa v jedné větě",
+    "texte": "než napíšou něco dlouhého, mail, esej, zprávu šéfovi, napíšou pointu do jedné věty. když to nejde, ještě nejsou připravení psát."
+   },
+   "hr": {
+    "titre": "poanta u jednoj rečenici",
+    "texte": "prije nego što napišu išta dugačko, mail, esej, poruku šefu, zapišu poantu u jednoj rečenici. ako ne mogu, još nisu spremni pisati."
+   },
+   "lt": {
+    "titre": "esmė vienu sakiniu",
+    "texte": "prieš rašydami ką nors ilgo, laišką, esė, žinutę vadovui, jie užrašo esmę vienu sakiniu. jei nepavyksta, jie dar nepasiruošę rašyti."
+   },
+   "pl": {
+    "titre": "sedno w jednym zdaniu",
+    "texte": "zanim napiszą coś dłuższego, maila, esej, wiadomość do szefa, zapisują sedno w jednym zdaniu. jeśli nie potrafią, nie są jeszcze gotowi pisać."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/grotte-aligny.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "paper before the screen",
+    "texte": "when a problem is messy, they think it through on paper before opening the laptop. boxes, arrows, crossed-out words. the screen comes once they know what they want."
+   },
+   "sr": {
+    "titre": "papir pre ekrana",
+    "texte": "kad je problem zamršen, razmisle o njemu na papiru pre nego što otvore laptop. kvadrati, strelice, precrtane reči. ekran dolazi tek kad znaju šta hoće."
+   },
+   "hu": {
+    "titre": "papír a képernyő előtt",
+    "texte": "ha egy probléma kusza, papíron gondolják végig, mielőtt kinyitnák a laptopot. dobozok, nyilak, áthúzott szavak. a képernyő csak akkor jön, amikor már tudják, mit akarnak."
+   },
+   "it": {
+    "titre": "la carta prima dello schermo",
+    "texte": "quando un problema è confuso, lo ragionano su carta prima di aprire il portatile. riquadri, frecce, parole cancellate. lo schermo arriva quando sanno cosa vogliono."
+   },
+   "ro": {
+    "titre": "hârtia înaintea ecranului",
+    "texte": "când o problemă e încâlcită, o gândesc pe hârtie înainte să deschidă laptopul. căsuțe, săgeți, cuvinte tăiate. ecranul vine abia când știu ce vor."
+   },
+   "de": {
+    "titre": "Papier vor dem Bildschirm",
+    "texte": "wenn ein Problem verworren ist, denken sie es auf Papier durch, bevor sie den Laptop aufklappen. Kästen, Pfeile, durchgestrichene Wörter. der Bildschirm kommt erst, wenn sie wissen, was sie wollen."
+   },
+   "tr": {
+    "titre": "ekrandan önce kâğıt",
+    "texte": "bir sorun karışıksa, dizüstünü açmadan önce kâğıt üzerinde düşünürler. kutular, oklar, üstü çizilmiş kelimeler. ekran, ne istediklerini bildiklerinde gelir."
+   },
+   "lv": {
+    "titre": "papīrs pirms ekrāna",
+    "texte": "ja problēma ir sarežģīta, viņi to pārdomā uz papīra, pirms atver klēpjdatoru. rāmīši, bultas, nosvītroti vārdi. ekrāns nāk tikai tad, kad viņi zina, ko grib."
+   },
+   "pt-BR": {
+    "titre": "papel antes da tela",
+    "texte": "quando um problema está confuso, eles pensam nele no papel antes de abrir o notebook. caixas, setas, palavras riscadas. a tela só vem quando eles sabem o que querem."
+   },
+   "sk": {
+    "titre": "papier pred obrazovkou",
+    "texte": "keď je problém zamotaný, premyslia ho na papieri skôr, než otvoria notebook. rámčeky, šípky, prečiarknuté slová. obrazovka príde, až keď vedia, čo chcú."
+   },
+   "cs": {
+    "titre": "papír před obrazovkou",
+    "texte": "když je problém zamotaný, promyslí ho na papíře dřív, než otevřou notebook. rámečky, šipky, přeškrtnutá slova. obrazovka přijde, až když vědí, co chtějí."
+   },
+   "hr": {
+    "titre": "papir prije ekrana",
+    "texte": "kad je problem zapetljan, promisle ga na papiru prije nego što otvore laptop. kvadratići, strelice, prekrižene riječi. ekran dolazi tek kad znaju što žele."
+   },
+   "lt": {
+    "titre": "popierius prieš ekraną",
+    "texte": "kai problema painiai susipynusi, jie ją apmąsto ant popieriaus prieš atsiversdami kompiuterį. langeliai, rodyklės, išbraukti žodžiai. ekranas ateina tik tada, kai jie žino, ko nori."
+   },
+   "pl": {
+    "titre": "papier przed ekranem",
+    "texte": "kiedy problem jest zagmatwany, przemyślają go na papierze, zanim otworzą laptopa. ramki, strzałki, skreślone słowa. ekran przychodzi dopiero, gdy wiedzą, czego chcą."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/agar-corot.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a smaller question",
+    "texte": "when they're stuck on a big question, they shrink it until it has an answer. not what to do with their life, but what to learn this month."
+   },
+   "sr": {
+    "titre": "manje pitanje",
+    "texte": "kad zapnu na velikom pitanju, smanjuju ga dok ne dobije odgovor. ne šta da rade sa životom, nego šta da nauče ovog meseca."
+   },
+   "hu": {
+    "titre": "egy kisebb kérdés",
+    "texte": "ha elakadnak egy nagy kérdésnél, addig kicsinyítik, amíg lesz rá válasz. nem azt, hogy mit kezdjenek az életükkel, hanem hogy mit tanuljanak meg ebben a hónapban."
+   },
+   "it": {
+    "titre": "una domanda più piccola",
+    "texte": "quando sono bloccati su una grande domanda, la rimpiccioliscono finché non ha una risposta. non cosa fare della propria vita, ma cosa imparare questo mese."
+   },
+   "ro": {
+    "titre": "o întrebare mai mică",
+    "texte": "când se blochează la o întrebare mare, o micșorează până când are un răspuns. nu ce să facă cu viața lor, ci ce să învețe luna asta."
+   },
+   "de": {
+    "titre": "eine kleinere Frage",
+    "texte": "wenn sie an einer großen Frage hängen, machen sie sie kleiner, bis es eine Antwort gibt. nicht, was sie mit ihrem Leben anfangen sollen, sondern was sie diesen Monat lernen wollen."
+   },
+   "tr": {
+    "titre": "daha küçük bir soru",
+    "texte": "büyük bir soruda takılınca, bir cevabı olana kadar onu küçültürler. hayatlarıyla ne yapacaklarını değil, bu ay ne öğreneceklerini sorarlar."
+   },
+   "lv": {
+    "titre": "mazāks jautājums",
+    "texte": "ja viņi iestrēgst pie liela jautājuma, viņi to samazina, līdz tam ir atbilde. nevis ko darīt ar savu dzīvi, bet ko iemācīties šomēnes."
+   },
+   "pt-BR": {
+    "titre": "uma pergunta menor",
+    "texte": "quando travam numa pergunta grande, eles a diminuem até ela ter resposta. não o que fazer da vida, mas o que aprender este mês."
+   },
+   "sk": {
+    "titre": "menšia otázka",
+    "texte": "keď uviaznu na veľkej otázke, zmenšujú ju, kým nemá odpoveď. nie čo robiť so životom, ale čo sa naučiť tento mesiac."
+   },
+   "cs": {
+    "titre": "menší otázka",
+    "texte": "když se zaseknou na velké otázce, zmenšují ji, dokud nemá odpověď. ne co dělat se životem, ale co se naučit tento měsíc."
+   },
+   "hr": {
+    "titre": "manje pitanje",
+    "texte": "kad zapnu na velikom pitanju, smanjuju ga dok ne dobije odgovor. ne što učiniti sa životom, nego što naučiti ovaj mjesec."
+   },
+   "lt": {
+    "titre": "mažesnis klausimas",
+    "texte": "įstrigę ties dideliu klausimu, jie jį mažina, kol jis turi atsakymą. ne ką daryti su savo gyvenimu, o ko išmokti šį mėnesį."
+   },
+   "pl": {
+    "titre": "mniejsze pytanie",
+    "texte": "kiedy utkną na wielkim pytaniu, zmniejszają je, aż będzie miało odpowiedź. nie co zrobić ze swoim życiem, tylko czego nauczyć się w tym miesiącu."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/riviere-cigognes.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a deadline for small decisions",
+    "texte": "a menu gets one minute, a gift ten, a weekend plan one evening. small choices get small amounts of time, so the big ones get their full attention."
+   },
+   "sr": {
+    "titre": "rok za male odluke",
+    "texte": "jelovnik dobija jedan minut, poklon deset, plan za vikend jedno veče. male odluke dobijaju malo vremena, pa velike dobijaju punu pažnju."
+   },
+   "hu": {
+    "titre": "határidő a kis döntésekre",
+    "texte": "az étlap egy percet kap, egy ajándék tízet, a hétvégi terv egy estét. a kis döntések kevés időt kapnak, így a nagyok teljes figyelmet."
+   },
+   "it": {
+    "titre": "una scadenza per le piccole scelte",
+    "texte": "il menù ha un minuto, un regalo dieci, il programma del weekend una sera. alle piccole scelte poco tempo, così quelle grandi hanno tutta l'attenzione."
+   },
+   "ro": {
+    "titre": "un termen pentru deciziile mici",
+    "texte": "meniul primește un minut, un cadou zece, planul de weekend o seară. alegerile mici primesc puțin timp, ca cele mari să primească toată atenția."
+   },
+   "de": {
+    "titre": "eine Frist für kleine Entscheidungen",
+    "texte": "die Speisekarte bekommt eine Minute, ein Geschenk zehn, der Wochenendplan einen Abend. kleine Entscheidungen bekommen wenig Zeit, damit die großen die volle Aufmerksamkeit bekommen."
+   },
+   "tr": {
+    "titre": "küçük kararlara süre",
+    "texte": "menüye bir dakika, bir hediyeye on, hafta sonu planına bir akşam. küçük seçimlere az zaman verirler, böylece büyükler tüm dikkati alır."
+   },
+   "lv": {
+    "titre": "termiņš mazajiem lēmumiem",
+    "texte": "ēdienkartei viena minūte, dāvanai desmit, nedēļas nogales plānam viens vakars. mazām izvēlēm maz laika, lai lielās saņemtu pilnu uzmanību."
+   },
+   "pt-BR": {
+    "titre": "um prazo para decisões pequenas",
+    "texte": "o cardápio ganha um minuto, um presente dez, o plano do fim de semana uma noite. escolhas pequenas ganham pouco tempo, para que as grandes tenham toda a atenção."
+   },
+   "sk": {
+    "titre": "termín pre malé rozhodnutia",
+    "texte": "jedálny lístok dostane minútu, darček desať, plán na víkend jeden večer. malé voľby dostanú málo času, aby veľké dostali plnú pozornosť."
+   },
+   "cs": {
+    "titre": "lhůta pro malá rozhodnutí",
+    "texte": "jídelní lístek dostane minutu, dárek deset, plán na víkend jeden večer. malé volby dostanou málo času, aby ty velké dostaly plnou pozornost."
+   },
+   "hr": {
+    "titre": "rok za male odluke",
+    "texte": "jelovnik dobije jednu minutu, poklon deset, plan za vikend jednu večer. mali izbori dobiju malo vremena, kako bi veliki dobili punu pažnju."
+   },
+   "lt": {
+    "titre": "terminas mažiems sprendimams",
+    "texte": "meniu gauna vieną minutę, dovana dešimt, savaitgalio planas vieną vakarą. maži pasirinkimai gauna mažai laiko, kad dideli gautų visą dėmesį."
+   },
+   "pl": {
+    "titre": "termin na małe decyzje",
+    "texte": "menu dostaje minutę, prezent dziesięć, plan na weekend jeden wieczór. małe wybory dostają mało czasu, żeby duże dostały całą uwagę."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/jeune-femme-degas.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "reading it out loud",
+    "texte": "before sending something important, they read it out loud. the sentences that make them stumble are the ones that weren't clear in their head either."
+   },
+   "sr": {
+    "titre": "čitanje naglas",
+    "texte": "pre nego što pošalju nešto važno, pročitaju to naglas. rečenice na kojima zapnu su one koje ni u glavi nisu bile jasne."
+   },
+   "hu": {
+    "titre": "hangosan felolvasni",
+    "texte": "mielőtt elküldenének valami fontosat, hangosan felolvassák. azok a mondatok, amiken megbotlanak, a fejükben sem voltak tiszták."
+   },
+   "it": {
+    "titre": "leggerlo ad alta voce",
+    "texte": "prima di mandare qualcosa di importante, lo leggono ad alta voce. le frasi su cui inciampano sono quelle che non erano chiare nemmeno nella loro testa."
+   },
+   "ro": {
+    "titre": "cititul cu voce tare",
+    "texte": "înainte să trimită ceva important, îl citesc cu voce tare. propozițiile la care se poticnesc sunt cele care nu erau clare nici în mintea lor."
+   },
+   "de": {
+    "titre": "laut vorlesen",
+    "texte": "bevor sie etwas Wichtiges abschicken, lesen sie es laut vor. die Sätze, über die sie stolpern, waren auch im Kopf nicht klar."
+   },
+   "tr": {
+    "titre": "sesli okumak",
+    "texte": "önemli bir şeyi göndermeden önce sesli okurlar. takıldıkları cümleler, kafalarında da net olmayan cümlelerdir."
+   },
+   "lv": {
+    "titre": "lasīt skaļi",
+    "texte": "pirms nosūtīt kaut ko svarīgu, viņi to izlasa skaļi. teikumi, pie kuriem viņi paklūp, nebija skaidri arī galvā."
+   },
+   "pt-BR": {
+    "titre": "ler em voz alta",
+    "texte": "antes de mandar algo importante, eles leem em voz alta. as frases em que tropeçam são as que também não estavam claras na cabeça."
+   },
+   "sk": {
+    "titre": "čítanie nahlas",
+    "texte": "skôr než pošlú niečo dôležité, prečítajú si to nahlas. vety, na ktorých zakopnú, neboli jasné ani v ich hlave."
+   },
+   "cs": {
+    "titre": "čtení nahlas",
+    "texte": "než pošlou něco důležitého, přečtou si to nahlas. věty, na kterých zakopnou, nebyly jasné ani v jejich hlavě."
+   },
+   "hr": {
+    "titre": "čitanje naglas",
+    "texte": "prije nego što pošalju nešto važno, pročitaju to naglas. rečenice na kojima zapnu nisu bile jasne ni u glavi."
+   },
+   "lt": {
+    "titre": "skaityti garsiai",
+    "texte": "prieš išsiųsdami ką nors svarbaus, jie tai perskaito garsiai. sakiniai, ties kuriais suklumpa, nebuvo aiškūs ir galvoje."
+   },
+   "pl": {
+    "titre": "czytanie na głos",
+    "texte": "zanim wyślą coś ważnego, czytają to na głos. zdania, na których się potykają, nie były jasne także w ich głowie."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/jeune-femme-credi.jpg",
+   "en": {
+    "titre": "what painters know about clarity",
+    "texte": "a great painting tells your eye where to look first. seeing how the masters did it, one masterpiece every morning, quietly teaches them to put the main thing first."
+   },
+   "sr": {
+    "titre": "šta slikari znaju o jasnoći",
+    "texte": "dobra slika govori oku gde da pogleda prvo. kad gledaju kako su to radili majstori, jedno remek-delo svakog jutra, tiho uče da glavnu stvar stave na prvo mesto."
+   },
+   "hu": {
+    "titre": "amit a festők a tisztaságról tudnak",
+    "texte": "egy nagy festmény megmondja a szemnek, hova nézzen először. ha minden reggel egy mesterművön látják, hogyan csinálták a mesterek, csendben megtanulják a lényeget előre tenni."
+   },
+   "it": {
+    "titre": "cosa sanno i pittori della chiarezza",
+    "texte": "un grande quadro dice all'occhio dove guardare per primo. vedendo come facevano i maestri, un capolavoro ogni mattina, imparano in silenzio a mettere la cosa principale per prima."
+   },
+   "ro": {
+    "titre": "ce știu pictorii despre claritate",
+    "texte": "un tablou mare îi spune ochiului unde să privească întâi. văzând cum făceau maeștrii, o capodoperă în fiecare dimineață, învață pe nesimțite să pună lucrul principal pe primul loc."
+   },
+   "de": {
+    "titre": "was Maler über Klarheit wissen",
+    "texte": "ein großes Gemälde sagt dem Auge, wohin es zuerst schauen soll. wer jeden Morgen an einem Meisterwerk sieht, wie die Meister das machten, lernt nebenbei, das Wichtigste nach vorn zu stellen."
+   },
+   "tr": {
+    "titre": "ressamların netlik hakkında bildikleri",
+    "texte": "büyük bir tablo göze önce nereye bakacağını söyler. ustaların bunu nasıl yaptığını her sabah bir şaheserde görürken, en önemli şeyi başa koymayı sessizce öğrenirler."
+   },
+   "lv": {
+    "titre": "ko gleznotāji zina par skaidrību",
+    "texte": "laba glezna pasaka acij, kur skatīties vispirms. redzot, kā to darīja meistari, katru rītu vienā šedevrā, viņi klusi iemācās likt galveno pirmajā vietā."
+   },
+   "pt-BR": {
+    "titre": "o que os pintores sabem sobre clareza",
+    "texte": "uma grande pintura diz ao olho para onde olhar primeiro. vendo como os mestres faziam isso, uma obra-prima por manhã, eles aprendem sem perceber a colocar o principal em primeiro lugar."
+   },
+   "sk": {
+    "titre": "čo vedia maliari o jasnosti",
+    "texte": "veľký obraz povie oku, kam sa má pozrieť najprv. keď vidia, ako to robili majstri, každé ráno na jednom majstrovskom diele, potichu sa naučia dávať hlavnú vec na prvé miesto."
+   },
+   "cs": {
+    "titre": "co vědí malíři o jasnosti",
+    "texte": "velký obraz řekne oku, kam se má podívat nejdřív. když vidí, jak to dělali mistři, každé ráno na jednom mistrovském díle, potichu se naučí dávat hlavní věc na první místo."
+   },
+   "hr": {
+    "titre": "što slikari znaju o jasnoći",
+    "texte": "velika slika govori oku kamo da prvo pogleda. dok gledaju kako su to radili majstori, jedno remek-djelo svako jutro, tiho nauče glavnu stvar staviti na prvo mjesto."
+   },
+   "lt": {
+    "titre": "ką dailininkai žino apie aiškumą",
+    "texte": "didis paveikslas pasako akiai, kur žiūrėti pirmiausia. matydami, kaip tai darė meistrai, kiekvieną rytą po šedevrą, jie tyliai išmoksta svarbiausią dalyką dėti pirmą."
+   },
+   "pl": {
+    "titre": "co malarze wiedzą o jasności",
+    "texte": "wielki obraz mówi oku, gdzie spojrzeć najpierw. widząc, jak robili to mistrzowie, jedno arcydzieło każdego ranka, po cichu uczą się stawiać najważniejsze na początku."
+   }
+  }
+ ]
+}

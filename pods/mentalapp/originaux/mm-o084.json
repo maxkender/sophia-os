@@ -1,0 +1,815 @@
+{
+ "id": "mm-o084",
+ "titre": "Stress relief tier list",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "stress relief, ranked by what actually calms you #stress #mentalmaxxing #tierlist #anxiety",
+  "pt-BR": "o que tira o estresse, pelo que acalma de verdade #estresse #mentalmaxxing #tierlist #ansiedade",
+  "it": "cosa toglie lo stress, in base a cosa calma davvero #stress #mentalmaxxing #tierlist #ansia",
+  "es": "lo que quita el estrés, según lo que calma de verdad #estres #mentalmaxxing #tierlist #ansiedad",
+  "de": "stressabbau, gerankt nach dem, was dich wirklich beruhigt #stress #mentalmaxxing #tierlist #stressabbau",
+  "fr": "ce qui enlève le stress, classé selon ce qui calme vraiment #stress #mentalmaxxing #tierlist #anxiete",
+  "hu": "stresszoldás, aszerint rangsorolva, ami tényleg megnyugtat #stressz #mentalmaxxing #tierlist #szorongas",
+  "pl": "sposoby na stres, według tego, co naprawdę uspokaja #stres #mentalmaxxing #tierlist #samorozwoj",
+  "ro": "ce te scapă de stres, clasat după ce chiar te calmează #stres #mentalmaxxing #tierlist #anxietate",
+  "tr": "stres atmanın yolları, gerçekten neyin sakinleştirdiğine göre sıralandı #stres #mentalmaxxing #tierlist #kaygı"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7698939556371975431/1",
+   "boite": [
+    252,
+    402,
+    606,
+    726
+   ]
+  },
+  "haut": {
+   "en": "stress relief",
+   "pt-BR": "o que tira",
+   "it": "cosa toglie",
+   "es": "lo que quita",
+   "de": "stressabbau",
+   "fr": "anti-stress",
+   "hu": "stresszoldás",
+   "pl": "sposoby na stres",
+   "ro": "anti-stres",
+   "tr": "stres atma"
+  },
+  "gros": {
+   "en": "tier list",
+   "pt-BR": "o estresse",
+   "it": "lo stress",
+   "es": "el estrés",
+   "de": "tier list",
+   "fr": "tier list",
+   "hu": "tier list",
+   "pl": "tier list",
+   "ro": "tier list",
+   "tr": "tier list"
+  },
+  "bas": {
+   "en": "(what really works)",
+   "pt-BR": "tier list",
+   "it": "tier list",
+   "es": "tier list",
+   "de": "(was echt hilft)",
+   "fr": "(ce qui marche)",
+   "hu": "(ami tényleg megy)",
+   "pl": "(co serio działa)",
+   "ro": "(ce merge de fapt)",
+   "tr": "(ne işe yarıyor)"
+  },
+  "edition": {
+   "en": "calm mind edition",
+   "pt-BR": "edição mente calma",
+   "it": "edizione mente calma",
+   "es": "edición mente tranquila",
+   "de": "ruhiger-kopf-edition",
+   "fr": "édition esprit calme",
+   "hu": "nyugodt fej kiadás",
+   "pl": "edycja: spokojna głowa",
+   "ro": "ediția minte calmă",
+   "tr": "sakin zihin versiyonu"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7697820355800370448/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7688926567183027474/1",
+     "boite": [
+      328,
+      300,
+      424,
+      490
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my stress kit",
+  "pt-BR": "avalia meu kit",
+  "it": "vota il mio kit",
+  "es": "califica mi kit",
+  "de": "bewerte mein kit",
+  "fr": "note mon kit",
+  "hu": "pontozd a kitem",
+  "pl": "oceń mój zestaw",
+  "ro": "notează-mi kitul",
+  "tr": "stres kitimi puanla"
+ },
+ "pied": {
+  "en": "what calms you down fastest?",
+  "pt-BR": "o que te acalma mais rápido?",
+  "it": "cosa ti calma più in fretta?",
+  "es": "¿qué te calma más rápido?",
+  "de": "was beruhigt dich am schnellsten?",
+  "fr": "qu’est-ce qui te calme le plus vite ?",
+  "hu": "mi nyugtat le a leggyorsabban?",
+  "pl": "co cię najszybciej uspokaja?",
+  "ro": "ce te calmează cel mai repede?",
+  "tr": "seni en hızlı ne sakinleştirir?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "instant calm",
+    "pt-BR": "calma na hora",
+    "it": "calma subito",
+    "es": "calma al instante",
+    "de": "sofort ruhig",
+    "fr": "calme direct",
+    "hu": "azonnali nyugi",
+    "pl": "spokój od razu",
+    "ro": "calm instant",
+    "tr": "anında sakinlik"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "pt-BR": "caminhada longa|lá fora",
+      "it": "una lunga|passeggiata",
+      "es": "un paseo|largo",
+      "de": "langer|spaziergang",
+      "fr": "une longue|balade dehors",
+      "hu": "hosszú séta|a szabadban",
+      "pl": "długi spacer|na dworze",
+      "ro": "o plimbare|lungă afară",
+      "tr": "dışarıda uzun|bir yürüyüş"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "breathing",
+      "pt-BR": "respiração",
+      "it": "respirazione",
+      "es": "respirar",
+      "de": "atemübungen",
+      "fr": "respiration",
+      "hu": "légzés",
+      "pl": "oddychanie",
+      "ro": "respirație",
+      "tr": "nefes|egzersizi"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "time in nature",
+      "pt-BR": "natureza",
+      "it": "natura",
+      "es": "naturaleza",
+      "de": "zeit in|der natur",
+      "fr": "la nature",
+      "hu": "természet",
+      "pl": "czas|w naturze",
+      "ro": "timp|în natură",
+      "tr": "doğada|vakit geçirmek"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "great",
+    "pt-BR": "ótimo",
+    "it": "ottimo",
+    "es": "genial",
+    "de": "top",
+    "fr": "top",
+    "hu": "szuper",
+    "pl": "super",
+    "ro": "super",
+    "tr": "harika"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|before bed",
+      "pt-BR": "ler antes|de dormir",
+      "it": "leggere prima|di dormire",
+      "es": "leer antes|de dormir",
+      "de": "lesen vorm|schlafen",
+      "fr": "lire avant|de dormir",
+      "hu": "esti|olvasás",
+      "pl": "czytanie|przed snem",
+      "ro": "să citești|seara",
+      "tr": "yatmadan|önce okumak"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pt-BR": "chá",
+      "it": "tisana",
+      "es": "infusión",
+      "de": "kräutertee",
+      "fr": "tisane",
+      "hu": "gyógytea",
+      "pl": "ziołowa|herbata",
+      "ro": "ceai|de plante",
+      "tr": "bitki çayı"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "pt-BR": "carinho|no pet",
+      "it": "coccole|al gatto",
+      "es": "mimos|a tu mascota",
+      "de": "haustier|kuscheln",
+      "fr": "câliner|ton chat",
+      "hu": "kisállat|simogatás",
+      "pl": "przytulanie|pupila",
+      "ro": "îmbrățișări|cu pisica",
+      "tr": "evcil hayvana|sarılmak"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "warm shower",
+      "pt-BR": "banho quente",
+      "it": "doccia calda",
+      "es": "ducha|caliente",
+      "de": "warme|dusche",
+      "fr": "douche|chaude",
+      "hu": "meleg|zuhany",
+      "pl": "ciepły|prysznic",
+      "ro": "duș cald",
+      "tr": "ılık duş"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "pt-BR": "ajuda",
+    "it": "aiuta",
+    "es": "ayuda",
+    "de": "hilft",
+    "fr": "ça aide",
+    "hu": "segít",
+    "pl": "pomaga",
+    "ro": "ajută",
+    "tr": "işe yarar"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "pt-BR": "música",
+      "it": "musica",
+      "es": "música",
+      "de": "musik",
+      "fr": "musique",
+      "hu": "zene",
+      "pl": "muzyka",
+      "ro": "muzică",
+      "tr": "müzik"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "pt-BR": "cozinhar",
+      "it": "cucinare",
+      "es": "cocinar",
+      "de": "kochen",
+      "fr": "cuisiner",
+      "hu": "főzés",
+      "pl": "gotowanie",
+      "ro": "gătitul",
+      "tr": "yemek yapmak"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "sitting|in silence",
+      "pt-BR": "ficar|em silêncio",
+      "it": "stare|in silenzio",
+      "es": "estar|en silencio",
+      "de": "in stille|sitzen",
+      "fr": "rester|en silence",
+      "hu": "csendben|ülni",
+      "pl": "siedzenie|w ciszy",
+      "ro": "să stai|în liniște",
+      "tr": "sessizce|oturmak"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "a good book",
+      "pt-BR": "um bom livro",
+      "it": "un buon libro",
+      "es": "un buen libro",
+      "de": "ein gutes|buch",
+      "fr": "un bon livre",
+      "hu": "egy jó könyv",
+      "pl": "dobra|książka",
+      "ro": "o carte bună",
+      "tr": "iyi bir|kitap"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "pt-BR": "meh",
+    "it": "mah",
+    "es": "meh",
+    "de": "meh",
+    "fr": "bof",
+    "hu": "meh",
+    "pl": "meh",
+    "ro": "meh",
+    "tr": "eh işte"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie",
+      "pt-BR": "um filme",
+      "it": "un film",
+      "es": "una peli",
+      "de": "ein film",
+      "fr": "un film",
+      "hu": "egy film",
+      "pl": "film",
+      "ro": "un film",
+      "tr": "bir film"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "long naps",
+      "pt-BR": "cochilos|longos",
+      "it": "pisolini|lunghi",
+      "es": "siestas|largas",
+      "de": "lange|nickerchen",
+      "fr": "longues|siestes",
+      "hu": "hosszú|szundi",
+      "pl": "długie|drzemki",
+      "ro": "pui de somn|lungi",
+      "tr": "uzun|şekerlemeler"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "shopping",
+      "pt-BR": "compras",
+      "it": "shopping",
+      "es": "compras",
+      "de": "shopping",
+      "fr": "shopping",
+      "hu": "vásárlás",
+      "pl": "zakupy",
+      "ro": "shopping",
+      "tr": "alışveriş"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "pt-BR": "um podcast",
+      "it": "un podcast",
+      "es": "un podcast",
+      "de": "ein podcast",
+      "fr": "un podcast",
+      "hu": "egy podcast",
+      "pl": "podcast",
+      "ro": "un podcast",
+      "tr": "bir podcast"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "numbs it",
+    "pt-BR": "só anestesia",
+    "it": "anestetizza",
+    "es": "lo adormece",
+    "de": "betäubt nur",
+    "fr": "ça anesthésie",
+    "hu": "csak tompít",
+    "pl": "tylko znieczula",
+    "ro": "doar amorțește",
+    "tr": "uyuşturur"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "comfort food",
+      "pt-BR": "comida|afetiva",
+      "it": "cibo|consolatorio",
+      "es": "comida|reconfortante",
+      "de": "comfort food",
+      "fr": "bouffe|réconfort",
+      "hu": "stresszevés",
+      "pl": "zajadanie|stresu",
+      "ro": "mâncare|de consolare",
+      "tr": "moral|yemekleri"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "snacking",
+      "pt-BR": "beliscar",
+      "it": "spizzicare",
+      "es": "picotear",
+      "de": "snacken",
+      "fr": "grignoter",
+      "hu": "nassolás",
+      "pl": "podjadanie",
+      "ro": "gustărele",
+      "tr": "atıştırmak"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|“to relax”",
+      "pt-BR": "games|“pra relaxar”",
+      "it": "gaming “per|rilassarsi”",
+      "es": "gaming “para|relajarse”",
+      "de": "zocken|„zum chillen”",
+      "fr": "jeux vidéo|« pour chill »",
+      "hu": "gaming|„pihenésnek”",
+      "pl": "granie|„na relaks”",
+      "ro": "gaming|„de relaxare”",
+      "tr": "gaming|“rahatlamak”"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "pt-BR": "youtube|na cama",
+      "it": "youtube|a letto",
+      "es": "youtube|en la cama",
+      "de": "youtube|im bett",
+      "fr": "youtube|au lit",
+      "hu": "youtube|az ágyban",
+      "pl": "youtube|w łóżku",
+      "ro": "youtube|în pat",
+      "tr": "yatakta|youtube"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "more stress",
+   "pt-BR": "mais estresse",
+   "it": "più stress",
+   "es": "más estrés",
+   "de": "mehr stress",
+   "fr": "plus de stress",
+   "hu": "még több stressz",
+   "pl": "więcej stresu",
+   "ro": "mai mult stres",
+   "tr": "daha çok stres"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "it": "doomscrolling",
+     "es": "doomscrolling",
+     "de": "doomscrolling",
+     "fr": "doomscrolling",
+     "hu": "doomscrolling",
+     "pl": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     272,
+     853,
+     90,
+     94
+    ],
+    "t": {
+     "en": "checking|the news",
+     "pt-BR": "checar|notícias",
+     "it": "leggere|le news",
+     "es": "mirar|las noticias",
+     "de": "nachrichten|checken",
+     "fr": "checker|les infos",
+     "hu": "hírek|görgetése",
+     "pl": "sprawdzanie|newsów",
+     "ro": "să citești|știrile",
+     "tr": "haberlere|bakmak"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pt-BR": "apps de aposta",
+     "it": "app di scommesse",
+     "es": "apps de apuestas",
+     "de": "wett-apps",
+     "fr": "applis|de paris",
+     "hu": "fogadós|appok",
+     "pl": "aplikacje|bukmacherskie",
+     "ro": "aplicații|de pariuri",
+     "tr": "bahis|uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "de": "deine option|(kommentier)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te opciód|(kommentelj)",
+     "pl": "twoja opcja|(skomentuj)",
+     "ro": "opțiunea ta|(comentează)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 20/11 : full test, accroche « X tier list » (forme de @mentalapp), thème stress. Langues en, pt-BR, it, es ; couverture propre à chaque langue. cta A bis (3e case du S+). Rattrapage du 25/11 : de, fr, hu, pl, ro (textes traduits par un sous-agent, relus sur la planche). Rattrapage du 27/11 : tr (textes traduits par un sous-agent, relus sur la planche)."
+}

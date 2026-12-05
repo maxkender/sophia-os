@@ -1,0 +1,494 @@
+{
+  "id": "pg-003",
+  "format": "remake",
+  "type_bleo": "full_test",
+  "titre": {
+    "it": "11 missioni da fare con tua madre prima dei 30 anni",
+    "en": "11 missions to do with your mom before 30",
+    "hu": "11 küldetés anyukáddal 30 előtt",
+    "sr": "11 misija sa mamom pre 30. godine",
+    "pt-BR": "11 missões para fazer com a sua mãe antes dos 30",
+    "ro": "11 misiuni de făcut cu mama ta înainte de 30 de ani",
+    "tr": "Annenle 30 yaşından önce yapman gereken 11 görev"
+  },
+  "legendes": {
+    "it": "11 missioni da fare con tua madre prima dei 30 anni 🤍 quale faresti per prima? #mamma #madreefiglia #famiglia #ricordi",
+    "en": "11 missions to do with your mom before 30 🤍 which one would you do first? #mom #motherdaughter #family #memories",
+    "hu": "11 küldetés anyukáddal 30 előtt 🤍 melyikkel kezdenéd? #anya #anyaéslánya #család #emlékek",
+    "sr": "11 misija sa mamom pre 30. godine 🤍 koju bi prvu uradila? #mama #majkaićerka #porodica #uspomene",
+    "pt-BR": "11 missões para fazer com a sua mãe antes dos 30 🤍 qual você faria primeiro? #mãe #mãeefilha #família #memorias",
+    "ro": "11 misiuni de făcut cu mama ta înainte de 30 de ani 🤍 pe care ai face-o prima? #mama #mamășifiică #familie #amintiri",
+    "tr": "Annenle 30 yaşından önce yapman gereken 11 görev 🤍 ilk hangisini yapardın? #anne #anneilekızı #aile #anılar"
+  },
+  "musique": {
+    "titre": "Late Night",
+    "url": "https://www.tiktok.com/music/Late-Night-6849381976718215170"
+  },
+  "notes": "Full test du 05/12 (boîte vide ; le remake de « 3 anni in una casa di riposo » attend toujours ses slides, la veille Apify ayant été refusée le 03/12, donc §5.2 : un full test à la place). Accroche neuve au format de ses « missioni » : « 11 missioni da fare con tua madre prima dei 30 anni », écrite par nous. Sans IA : ses 13 pages de papier gris (post 7709551392221908256), texte effacé et réécrit en Liberation Serif à ses tailles. Slide 3 : la slide Sophia, « 2. Rifare i compiti insieme », la phrase vraie seule, sans logo ni capture (Adrien, 02/12). Aucune autre appli, aucune marque.",
+  "images": {
+    "images/source/7709551392221908256/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 1
+    },
+    "images/source/7709551392221908256/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 2
+    },
+    "images/source/7709551392221908256/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 3
+    },
+    "images/source/7709551392221908256/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 4
+    },
+    "images/source/7709551392221908256/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 5
+    },
+    "images/source/7709551392221908256/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 6
+    },
+    "images/source/7709551392221908256/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 7
+    },
+    "images/source/7709551392221908256/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 8
+    },
+    "images/source/7709551392221908256/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 9
+    },
+    "images/source/7709551392221908256/10.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 10
+    },
+    "images/source/7709551392221908256/11.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 11
+    },
+    "images/source/7709551392221908256/12.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 12
+    },
+    "images/source/7709551392221908256/13.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 13
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7709551392221908256/1.jpg",
+      "efface": [
+        [
+          88,
+          611,
+          703,
+          293
+        ]
+      ],
+      "bloc": {
+        "x": 106,
+        "y": 629,
+        "bas": 880,
+        "largeur": 707,
+        "taille": 56.7,
+        "pas": 1.18,
+        "para": 0,
+        "ancre": "centre"
+      },
+      "it": "**11 missioni da fare con tua madre** prima dei 30 anni (dopo, vi vedrete solo a Natale):",
+      "en": "**11 missions to do with your mom** before 30 (after that, you’ll only see her at Christmas):",
+      "hu": "**11 küldetés anyukáddal** 30 előtt (utána már csak karácsonykor találkoztok):",
+      "sr": "**11 misija sa mamom** pre 30. godine (posle toga, viđaćete se samo za praznike):",
+      "pt-BR": "**11 missões para fazer com a sua mãe** antes dos 30 (depois, vocês só vão se ver no Natal):",
+      "ro": "**11 misiuni de făcut cu mama ta** înainte de 30 de ani (după, o să vă vedeți doar de Crăciun):",
+      "tr": "**Annenle 30 yaşından önce yapman gereken 11 görev** (sonrasında onu sadece bayramlarda göreceksin):"
+    },
+    {
+      "image": "images/source/7709551392221908256/2.jpg",
+      "efface": [
+        [
+          56,
+          423,
+          929,
+          639
+        ]
+      ],
+      "bloc": {
+        "x": 74,
+        "y": 441,
+        "bas": 1038,
+        "largeur": 933,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **1. Farti raccontare i suoi 20 anni**\n\nDove viveva, cosa sognava, chi amava.\n\nScoprirai una ragazza che non conoscevi.\n\nRegistrala mentre parla.\n\nUn giorno quella voce varrà più di tutto.",
+      "en": "## **1. Get her to tell you about her 20s**\n\nWhere she lived, what she dreamed of, who she loved.\n\nYou’ll meet a girl you never knew.\n\nRecord her while she talks.\n\nOne day that voice will be worth everything.",
+      "hu": "## **1. Meséltesd el vele a húszas éveit**\n\nHol lakott, miről álmodott, kit szeretett.\n\nEgy lányt ismersz meg, akit sosem ismertél.\n\nVedd fel, ahogy mesél.\n\nEgy nap az a hang mindennél többet ér majd.",
+      "sr": "## **1. Neka ti ispriča svoje dvadesete**\n\nGde je živela, o čemu je sanjala, koga je volela.\n\nUpoznaćeš devojku koju nisi poznavala.\n\nSnimi je dok priča.\n\nJednog dana taj glas vredeće više od svega.",
+      "pt-BR": "## **1. Ouvir como foram os 20 anos dela**\n\nOnde morava, com o que sonhava, quem amava.\n\nVocê vai conhecer uma garota que não conhecia.\n\nGrave enquanto ela fala.\n\nUm dia essa voz vai valer mais que tudo.",
+      "ro": "## **1. S-o rogi să-ți povestească anii ei de 20**\n\nUnde locuia, la ce visa, pe cine iubea.\n\nO să cunoști o fată pe care n-o știai.\n\nÎnregistreaz-o în timp ce vorbește.\n\nÎntr-o zi vocea aia o să valoreze mai mult decât orice.",
+      "tr": "## **1. Ona 20’li yaşlarını anlattırmak**\n\nNerede yaşadığını, neyin hayalini kurduğunu, kimi sevdiğini.\n\nHiç tanımadığın bir kızla tanışacaksın.\n\nAnlatırken sesini kaydet.\n\nBir gün o ses her şeyden değerli olacak."
+    },
+    {
+      "image": "images/source/7709551392221908256/3.jpg",
+      "efface": [
+        [
+          100,
+          247,
+          930,
+          800
+        ]
+      ],
+      "bloc": {
+        "x": 118,
+        "y": 265,
+        "bas": 812,
+        "largeur": 880,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "haut",
+        "limite": 838
+      },
+      "sophia": {
+        "logo": [
+          118,
+          872,
+          148
+        ],
+        "nom": 63
+      },
+      "it": "## **2. Rifare i compiti insieme**\n\nCome a 8 anni, ma stavolta imparate tutte e due.\n\nDieci minuti al giorno, poi la sera vi chiamate.\n\nIo lo faccio con l’app Sophia: brevi lezioni scritte da professori, e un quiz dopo ognuna.",
+      "en": "## **2. Do homework together again**\n\nLike at 8, but now you both learn.\n\nTen minutes a day, then a call at night.\n\nI do it with the Sophia app: short lessons written by teachers, and a quiz after each one.",
+      "hu": "## **2. Újra együtt tanulni**\n\nMint nyolcévesen, de most mindketten tanultok.\n\nNapi tíz perc, aztán este felhívjátok egymást.\n\nÉn a Sophia alkalmazással csinálom: tanárok által írt rövid leckék, és mindegyik után egy kvíz.",
+      "sr": "## **2. Ponovo raditi domaći zajedno**\n\nKao sa 8 godina, ali sad učite obe.\n\nDeset minuta dnevno, pa se uveče čujete.\n\nJa to radim u aplikaciji Sophia: kratke lekcije koje pišu profesori i kviz posle svake.",
+      "pt-BR": "## **2. Voltar a fazer lição juntas**\n\nComo aos 8, mas agora as duas aprendem.\n\nDez minutos por dia, e uma ligação à noite.\n\nEu faço isso com o app Sophia: aulas curtas escritas por professores e um quiz depois de cada uma.",
+      "ro": "## **2. Să faceți din nou temele împreună**\n\nCa la 8 ani, dar acum învățați amândouă.\n\nZece minute pe zi, apoi seara vă sunați.\n\nEu fac asta cu aplicația Sophia: lecții scurte scrise de profesori și un quiz după fiecare.",
+      "tr": "## **2. Yeniden birlikte ders çalışmak**\n\n8 yaşındaki gibi, ama bu sefer ikiniz birlikte.\n\nGünde on dakika, akşam bir telefon.\n\nBen bunu Sophia uygulamasıyla yapıyorum: öğretmenlerin yazdığı kısa dersler ve her dersten sonra bir test."
+    },
+    {
+      "image": "images/source/7709551392221908256/4.jpg",
+      "efface": [
+        [
+          101,
+          396,
+          906,
+          651
+        ]
+      ],
+      "bloc": {
+        "x": 119,
+        "y": 414,
+        "bas": 1023,
+        "largeur": 910,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **3. Portarla nel posto che sogna da sempre**\n\nLo paghi tu, anche se è solo un weekend.\n\nLei dirà «non dovevi».\n\nPoi fotograferà tutto, come una bambina.\n\nÈ il regalo più bello che le farai.",
+      "en": "## **3. Take her to the place she’s always dreamed of**\n\nYou pay, even if it’s just a weekend.\n\nShe’ll say “you shouldn’t have.”\n\nThen she’ll take pictures of everything, like a little girl.\n\nIt’s the best gift you’ll ever give her.",
+      "hu": "## **3. Elvinni oda, ahová mindig is vágyott**\n\nTe fizeted, akkor is, ha csak egy hétvége.\n\nAzt mondja majd: „nem kellett volna”.\n\nAztán mindent lefotóz, mint egy kislány.\n\nEz lesz a legszebb ajándékod neki.",
+      "sr": "## **3. Odvesti je na mesto o kom oduvek sanja**\n\nTi plaćaš, makar to bio samo vikend.\n\nReći će „nisi morala”.\n\nOnda će slikati sve, kao devojčica.\n\nTo je najlepši poklon koji ćeš joj dati.",
+      "pt-BR": "## **3. Levar ela ao lugar dos sonhos dela**\n\nVocê paga, nem que seja só um fim de semana.\n\nEla vai dizer “não precisava”.\n\nDepois vai fotografar tudo, como uma menina.\n\nÉ o presente mais bonito que você vai dar a ela.",
+      "ro": "## **3. S-o duci în locul la care visează dintotdeauna**\n\nPlătești tu, chiar dacă e doar un weekend.\n\nO să spună „nu trebuia”.\n\nApoi o să fotografieze tot, ca o fetiță.\n\nE cel mai frumos cadou pe care i-l vei face.",
+      "tr": "## **3. Onu hep hayalini kurduğu yere götürmek**\n\nParasını sen ödersin, bir hafta sonu bile olsa.\n\n“Hiç gerek yoktu” diyecek.\n\nSonra küçük bir kız gibi her şeyin fotoğrafını çekecek.\n\nOna vereceğin en güzel hediye bu olacak."
+    },
+    {
+      "image": "images/source/7709551392221908256/5.jpg",
+      "efface": [
+        [
+          41,
+          420,
+          973,
+          592
+        ]
+      ],
+      "bloc": {
+        "x": 59,
+        "y": 438,
+        "bas": 988,
+        "largeur": 977,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **4. Chiederle scusa per l’adolescenza**\n\nLe porte sbattute, i «ti odio», i silenzi.\n\nLei se li ricorda tutti, anche se non lo dice.\n\nBasta una frase: «scusa, avevi ragione».\n\nVedrai i suoi occhi diventare lucidi.",
+      "en": "## **4. Apologize for your teenage years**\n\nThe slammed doors, the “I hate you”s, the silences.\n\nShe remembers all of them, even if she won’t say it.\n\nOne sentence is enough: “sorry, you were right.”\n\nYou’ll see her eyes fill up.",
+      "hu": "## **4. Bocsánatot kérni a kamaszkorodért**\n\nA becsapott ajtók, a „utállak”, a hallgatások.\n\nMindegyikre emlékszik, még ha nem is mondja.\n\nEgy mondat elég: „bocs, igazad volt”.\n\nLátni fogod, ahogy könnybe lábad a szeme.",
+      "sr": "## **4. Izviniti joj se za pubertet**\n\nZalupljena vrata, „mrzim te”, ćutanja.\n\nSeća se svega, iako to ne kaže.\n\nDovoljna je jedna rečenica: „izvini, bila si u pravu”.\n\nVidećeš kako joj oči zasuze.",
+      "pt-BR": "## **4. Pedir desculpas pela adolescência**\n\nAs portas batidas, os “te odeio”, os silêncios.\n\nEla lembra de todos, mesmo sem dizer.\n\nBasta uma frase: “desculpa, você tinha razão”.\n\nVocê vai ver os olhos dela se encherem de lágrimas.",
+      "ro": "## **4. Să-i ceri iertare pentru adolescență**\n\nUșile trântite, „te urăsc”-urile, tăcerile.\n\nȘi le amintește pe toate, chiar dacă nu spune.\n\nE de ajuns o frază: „scuze, aveai dreptate”.\n\nO să-i vezi ochii umezindu-se.",
+      "tr": "## **4. Ergenliğin için özür dilemek**\n\nÇarpılan kapılar, “senden nefret ediyorum”lar, suskunluklar.\n\nSöylemese de hepsini hatırlıyor.\n\nTek cümle yeter: “özür dilerim, haklıydın.”\n\nGözlerinin dolduğunu göreceksin."
+    },
+    {
+      "image": "images/source/7709551392221908256/6.jpg",
+      "efface": [
+        [
+          110,
+          294,
+          777,
+          758
+        ]
+      ],
+      "bloc": {
+        "x": 128,
+        "y": 312,
+        "bas": 1028,
+        "largeur": 781,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **5. Imparare il suo piatto della domenica**\n\nAi fornelli con lei, senza ricetta scritta.\n\n«Un po’ di questo, quanto basta di quello.»\n\nScrivi tutto su un quaderno.\n\nUn giorno lo cucinerai tu per tutta la famiglia.",
+      "en": "## **5. Learn her Sunday dish**\n\nAt the stove with her, no written recipe.\n\n“A bit of this, as much as you need of that.”\n\nWrite everything down in a notebook.\n\nOne day you’ll cook it for the whole family.",
+      "hu": "## **5. Megtanulni a vasárnapi főztjét**\n\nVele a tűzhely mellett, leírt recept nélkül.\n\n„Ebből egy kicsit, abból amennyi kell.”\n\nÍrj le mindent egy füzetbe.\n\nEgy nap te főzöd majd az egész családnak.",
+      "sr": "## **5. Naučiti njeno nedeljno jelo**\n\nUz šporet sa njom, bez zapisanog recepta.\n\n„Malo ovoga, onoga koliko treba.”\n\nZapiši sve u svesku.\n\nJednog dana ti ćeš ga kuvati za celu porodicu.",
+      "pt-BR": "## **5. Aprender o prato de domingo dela**\n\nNo fogão com ela, sem receita escrita.\n\n“Um pouco disso, quanto baste daquilo.”\n\nAnote tudo num caderno.\n\nUm dia você vai fazer para a família inteira.",
+      "ro": "## **5. Să înveți mâncarea ei de duminică**\n\nLa aragaz cu ea, fără rețetă scrisă.\n\n„Puțin din asta, cât trebuie din aia.”\n\nScrie totul într-un caiet.\n\nÎntr-o zi o vei găti tu pentru toată familia.",
+      "tr": "## **5. Pazar yemeğini öğrenmek**\n\nOcağın başında onunla, yazılı tarif olmadan.\n\n“Bundan biraz, ondan da kararınca.”\n\nHer şeyi bir deftere yaz.\n\nBir gün bütün aileye sen pişireceksin."
+    },
+    {
+      "image": "images/source/7709551392221908256/7.jpg",
+      "efface": [
+        [
+          77,
+          429,
+          956,
+          512
+        ]
+      ],
+      "bloc": {
+        "x": 95,
+        "y": 447,
+        "bas": 917,
+        "largeur": 945,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **6. Guardare insieme le vecchie foto**\n\nTirate fuori gli album dalla cantina.\n\nLei a 25 anni, con un taglio che non riconosci.\n\nFatti dire chi c’è in ogni foto.",
+      "en": "## **6. Go through old photos together**\n\nGet the albums out of the basement.\n\nHer at 25, with a haircut you don’t recognize.\n\nHave her tell you who’s in every picture.",
+      "hu": "## **6. Együtt nézegetni a régi fotókat**\n\nHozzátok fel az albumokat a pincéből.\n\nŐ 25 évesen, olyan frizurával, amit nem ismersz.\n\nKérdezd meg, ki van minden képen.",
+      "sr": "## **6. Zajedno gledati stare slike**\n\nIzvadite albume iz podruma.\n\nOna sa 25 godina, sa frizurom koju ne prepoznaješ.\n\nNeka ti kaže ko je na svakoj slici.",
+      "pt-BR": "## **6. Ver as fotos antigas juntas**\n\nTirem os álbuns do fundo do armário.\n\nEla aos 25, com um corte de cabelo que você não reconhece.\n\nPeça para ela dizer quem está em cada foto.",
+      "ro": "## **6. Să vă uitați împreună la pozele vechi**\n\nScoateți albumele din debara.\n\nEa la 25 de ani, cu o tunsoare pe care n-o recunoști.\n\nRoag-o să-ți spună cine e în fiecare poză.",
+      "tr": "## **6. Birlikte eski fotoğraflara bakmak**\n\nAlbümleri bodrumdan çıkarın.\n\n25 yaşında, tanımadığın bir saç modeliyle.\n\nHer fotoğrafta kim var, anlatsın."
+    },
+    {
+      "image": "images/source/7709551392221908256/8.jpg",
+      "efface": [
+        [
+          149,
+          328,
+          818,
+          700
+        ]
+      ],
+      "bloc": {
+        "x": 167,
+        "y": 346,
+        "bas": 1004,
+        "largeur": 822,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **7. Uscire a cena come due amiche**\n\nNiente famiglia, niente fratelli.\n\nUn bel ristorante, vi vestite eleganti.\n\nParlate di tutto, non solo di te.\n\nScoprirai una donna, non solo tua madre.",
+      "en": "## **7. Go out to dinner like two friends**\n\nNo family, no siblings.\n\nA nice restaurant, you both dress up.\n\nTalk about everything, not just you.\n\nYou’ll discover a woman, not just your mom.",
+      "hu": "## **7. Elmenni vacsorázni, mint két barátnő**\n\nSemmi család, semmi testvérek.\n\nEgy szép étterem, kiöltöztök.\n\nBeszéljetek mindenről, ne csak rólad.\n\nEgy nőt ismersz meg, nem csak az anyukádat.",
+      "sr": "## **7. Izaći na večeru kao dve drugarice**\n\nBez porodice, bez braće i sestara.\n\nLep restoran, obe se lepo obucite.\n\nPričajte o svemu, ne samo o tebi.\n\nUpoznaćeš ženu, ne samo svoju mamu.",
+      "pt-BR": "## **7. Sair para jantar como duas amigas**\n\nSem família, sem irmãos.\n\nUm restaurante bonito, as duas bem arrumadas.\n\nFalem de tudo, não só de você.\n\nVocê vai descobrir uma mulher, não só a sua mãe.",
+      "ro": "## **7. Să ieșiți la cină ca două prietene**\n\nFără familie, fără frați.\n\nUn restaurant frumos, vă îmbrăcați elegant.\n\nVorbiți despre orice, nu doar despre tine.\n\nO să descoperi o femeie, nu doar pe mama ta.",
+      "tr": "## **7. İki arkadaş gibi akşam yemeğine çıkmak**\n\nAile yok, kardeşler yok.\n\nGüzel bir restoran, ikiniz de şık giyinin.\n\nHer şeyden konuşun, sadece senden değil.\n\nSadece anneni değil, bir kadını tanıyacaksın."
+    },
+    {
+      "image": "images/source/7709551392221908256/9.jpg",
+      "efface": [
+        [
+          174,
+          309,
+          855,
+          747
+        ]
+      ],
+      "bloc": {
+        "x": 192,
+        "y": 327,
+        "bas": 1032,
+        "largeur": 848,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **8. Scriverle una lettera**\n\nTutto quello che non le hai mai detto.\n\nA mano, su carta, senza fretta.\n\nLasciala nella sua borsa senza dire niente.\n\nLa terrà nel portafoglio per anni.",
+      "en": "## **8. Write her a letter**\n\nEverything you’ve never told her.\n\nBy hand, on paper, no rush.\n\nSlip it into her bag without a word.\n\nShe’ll keep it in her wallet for years.",
+      "hu": "## **8. Levelet írni neki**\n\nMindent, amit sosem mondtál el neki.\n\nKézzel, papírra, kapkodás nélkül.\n\nCsúsztasd a táskájába szó nélkül.\n\nÉvekig a pénztárcájában hordja majd.",
+      "sr": "## **8. Napisati joj pismo**\n\nSve što joj nikad nisi rekla.\n\nRukom, na papiru, bez žurbe.\n\nUbaci ga u njenu torbu bez reči.\n\nNosiće ga u novčaniku godinama.",
+      "pt-BR": "## **8. Escrever uma carta para ela**\n\nTudo o que você nunca disse.\n\nÀ mão, no papel, sem pressa.\n\nColoque na bolsa dela sem dizer nada.\n\nEla vai guardar na carteira por anos.",
+      "ro": "## **8. Să-i scrii o scrisoare**\n\nTot ce nu i-ai spus niciodată.\n\nDe mână, pe hârtie, fără grabă.\n\nStrecoar-o în geanta ei fără un cuvânt.\n\nO s-o țină în portofel ani de zile.",
+      "tr": "## **8. Ona bir mektup yazmak**\n\nOna hiç söylemediğin her şey.\n\nElle, kâğıda, acele etmeden.\n\nHiçbir şey demeden çantasına koy.\n\nYıllarca cüzdanında taşıyacak."
+    },
+    {
+      "image": "images/source/7709551392221908256/10.jpg",
+      "efface": [
+        [
+          124,
+          286,
+          883,
+          758
+        ]
+      ],
+      "bloc": {
+        "x": 142,
+        "y": 304,
+        "bas": 1020,
+        "largeur": 887,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **9. Insegnarle tu qualcosa, per una volta**\n\nLei ti ha insegnato a leggere e ad allacciarti le scarpe.\n\nOra tocca a te: un ballo, una ricetta, una lingua.\n\nSarà un’allieva impaziente.\n\nE fiera di te come non mai.",
+      "en": "## **9. Teach her something, for once**\n\nShe taught you to read and tie your shoes.\n\nNow it’s your turn: a dance, a recipe, a language.\n\nShe’ll be an impatient student.\n\nAnd prouder of you than ever.",
+      "hu": "## **9. Egyszer te tanítani neki valamit**\n\nŐ tanított meg olvasni és cipőt kötni.\n\nMost rajtad a sor: egy tánc, egy recept, egy nyelv.\n\nTürelmetlen tanítvány lesz.\n\nÉs büszkébb rád, mint valaha.",
+      "sr": "## **9. Bar jednom ti nju nešto naučiti**\n\nOna te je naučila da čitaš i vežeš pertle.\n\nSad je tvoj red: ples, recept, jezik.\n\nBiće nestrpljiva učenica.\n\nI ponosnija na tebe nego ikad.",
+      "pt-BR": "## **9. Ensinar algo a ela, pelo menos uma vez**\n\nEla te ensinou a ler e a amarrar o tênis.\n\nAgora é a sua vez: uma dança, uma receita, um idioma.\n\nEla vai ser uma aluna impaciente.\n\nE mais orgulhosa de você do que nunca.",
+      "ro": "## **9. Să o înveți tu ceva, măcar o dată**\n\nEa te-a învățat să citești și să-ți legi șireturile.\n\nAcum e rândul tău: un dans, o rețetă, o limbă.\n\nO să fie o elevă nerăbdătoare.\n\nȘi mai mândră de tine ca niciodată.",
+      "tr": "## **9. Bir kez de sen ona bir şey öğretmek**\n\nO sana okumayı ve ayakkabı bağlamayı öğretti.\n\nŞimdi sıra sende: bir dans, bir tarif, bir dil.\n\nSabırsız bir öğrenci olacak.\n\nVe seninle her zamankinden çok gurur duyacak."
+    },
+    {
+      "image": "images/source/7709551392221908256/11.jpg",
+      "efface": [
+        [
+          94,
+          429,
+          775,
+          571
+        ]
+      ],
+      "bloc": {
+        "x": 112,
+        "y": 447,
+        "bas": 976,
+        "largeur": 779,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **10. Un pomeriggio senza telefono**\n\nSolo voi due, un tè e il divano.\n\nNessuna notifica, nessuna fretta.\n\nNon ricordi l’ultima volta.",
+      "en": "## **10. An afternoon without phones**\n\nJust the two of you, tea and the couch.\n\nNo notifications, no rush.\n\nYou can’t remember the last time.",
+      "hu": "## **10. Egy délután telefon nélkül**\n\nCsak ti ketten, egy tea és a kanapé.\n\nSemmi értesítés, semmi sietség.\n\nNem is emlékszel, mikor volt utoljára.",
+      "sr": "## **10. Jedno popodne bez telefona**\n\nSamo vas dve, čaj i kauč.\n\nBez obaveštenja, bez žurbe.\n\nNe sećaš se kad je bilo poslednji put.",
+      "pt-BR": "## **10. Uma tarde sem celular**\n\nSó vocês duas, um chá e o sofá.\n\nSem notificações, sem pressa.\n\nVocê nem lembra a última vez.",
+      "ro": "## **10. O după-amiază fără telefon**\n\nDoar voi două, un ceai și canapeaua.\n\nFără notificări, fără grabă.\n\nNu-ți mai amintești ultima dată.",
+      "tr": "## **10. Telefonsuz bir öğleden sonra**\n\nSadece ikiniz, bir çay ve kanepe.\n\nBildirim yok, acele yok.\n\nEn son ne zamandı, hatırlamıyorsun bile."
+    },
+    {
+      "image": "images/source/7709551392221908256/12.jpg",
+      "efface": [
+        [
+          102,
+          430,
+          861,
+          580
+        ]
+      ],
+      "bloc": {
+        "x": 120,
+        "y": 448,
+        "bas": 986,
+        "largeur": 865,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **11. Dirle «ti voglio bene» per prima**\n\nNon in un messaggio, non a fine telefonata.\n\nGuardandola negli occhi, senza motivo.\n\nLo dice sempre lei, da trent’anni.\n\nStavolta anticipala tu.",
+      "en": "## **11. Say “I love you” first**\n\nNot in a text, not at the end of a call.\n\nLooking her in the eyes, for no reason.\n\nShe’s always the one who says it, for thirty years.\n\nThis time, beat her to it.",
+      "hu": "## **11. Elsőként mondani, hogy „szeretlek”**\n\nNem üzenetben, nem a hívás végén.\n\nA szemébe nézve, ok nélkül.\n\nHarminc éve mindig ő mondja.\n\nMost előzd meg.",
+      "sr": "## **11. Prva joj reći „volim te”**\n\nNe u poruci, ne na kraju poziva.\n\nGledajući je u oči, bez razloga.\n\nTrideset godina to uvek ona kaže.\n\nOvaj put je preteci.",
+      "pt-BR": "## **11. Dizer “eu te amo” primeiro**\n\nNão por mensagem, não no fim da ligação.\n\nOlhando nos olhos dela, sem motivo.\n\nHá trinta anos é sempre ela que diz.\n\nDessa vez, diga antes.",
+      "ro": "## **11. Să-i spui prima „te iubesc”**\n\nNu într-un mesaj, nu la final de apel.\n\nPrivind-o în ochi, fără motiv.\n\nDe treizeci de ani, ea o spune mereu.\n\nDe data asta, ia-o înainte.",
+      "tr": "## **11. “Seni seviyorum”u önce sen söylemek**\n\nMesajla değil, telefonun sonunda değil.\n\nGözlerine bakarak, sebepsiz yere.\n\nOtuz yıldır hep o söylüyor.\n\nBu sefer ondan önce davran."
+    },
+    {
+      "image": "images/source/7709551392221908256/13.jpg",
+      "efface": [
+        [
+          88,
+          420,
+          935,
+          439
+        ]
+      ],
+      "bloc": {
+        "x": 106,
+        "y": 438,
+        "bas": 835,
+        "largeur": 934,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 30,
+        "ancre": "centre"
+      },
+      "it": "Un giorno le telefonate diventeranno più corte, le visite più rare.\n\nDirai «passo la prossima settimana» e passeranno i mesi.\n\nScegli la prima missione per questo weekend.",
+      "en": "One day the calls will get shorter, the visits rarer.\n\nYou’ll say “I’ll come by next week” and months will go by.\n\nPick the first mission for this weekend.",
+      "hu": "Egy nap rövidebbek lesznek a hívások, ritkábbak a látogatások.\n\nAzt mondod majd, „jövő héten átugrom”, és eltelnek a hónapok.\n\nVálaszd ki az első küldetést erre a hétvégére.",
+      "sr": "Jednog dana pozivi će biti kraći, posete ređe.\n\nReći ćeš „svratiću sledeće nedelje” i proći će meseci.\n\nIzaberi prvu misiju za ovaj vikend.",
+      "pt-BR": "Um dia as ligações vão ficar mais curtas, as visitas mais raras.\n\nVocê vai dizer “passo aí semana que vem” e os meses vão passar.\n\nEscolha a primeira missão para este fim de semana.",
+      "ro": "Într-o zi apelurile vor fi mai scurte, vizitele mai rare.\n\nVei spune „trec săptămâna viitoare” și vor trece lunile.\n\nAlege prima misiune pentru weekendul ăsta.",
+      "tr": "Bir gün telefonlar kısalacak, ziyaretler seyrekleşecek.\n\n“Haftaya uğrarım” diyeceksin ve aylar geçecek.\n\nBu hafta sonu için ilk görevi seç."
+    }
+  ]
+}

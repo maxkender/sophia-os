@@ -1,0 +1,407 @@
+{
+  "id": "sx-004",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+    "vues": 57800,
+    "publie_le": "2026-10-01",
+    "accroche": "How to debloat in 24H (Bojack guide)"
+  },
+  "titre": "24H debloating guide, best way to glow up 🌟 #selfimprovement #glowup #debloat #routine #fyp",
+  "musique": {
+    "titre": "sonido original",
+    "url": "https://www.tiktok.com/music/sonido-original-7669363215532313375"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Son « 24H debloating guide » (57,8 k vues, 01/10) : 7 de ses 8 slides (sans « Get your blood flow going » : l'imprimé de marque du t-shirt passe sur son bras, pas d'effacement propre ; sa photo d'étirement reste sur la couverture, recadrée sans le logo du tapis). Sa couverture (des visages, avec un crédit à un autre créateur, « (Bojack guide) ») est recomposée de quatre de SES photos du post (étirement, tapis de course, sauna, gourde), sans le crédit ni dans le texte ni dans la légende. La slide de l'appli est sa propre slide 5, « High protein, low carb meal » : sa grille de repas, avec le téléphone de Calyra sur la case du bas à droite (en double avec le haut à gauche ; sx-002 bas à gauche, sx-003 haut à droite). Le texte est « Eat healthy and track your carbs », sans appli, et ses numéros suivent (il avait deux « 3. »). Les autres slides ont leurs cases en double : ses légendes sont effacées en recopiant la case propre de la diagonale. Sa slide « 150-200 mg of caffeine » devient « A strong black coffee » : le contrôle refuse une dose (médicament).",
+  "images": {
+    "images/source/7691742207736368416/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 1
+    },
+    "images/source/7691742207736368416/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 3
+    },
+    "images/source/7691742207736368416/4.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 4
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7691742207736368416/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 6
+    },
+    "images/source/7691742207736368416/7.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 7
+    },
+    "images/source/7691742207736368416/8.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 8
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7691742207736368416/1.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7691742207736368416/cellule-etirement.jpg"
+        },
+        {
+          "id": "tr",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7691742207736368416/cellule-course.jpg"
+        },
+        {
+          "id": "bl",
+          "type": "image",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7691742207736368416/cellule-sauna.jpg"
+        },
+        {
+          "id": "br",
+          "type": "image",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7691742207736368416/cellule-gourde.jpg"
+        }
+      ],
+      "texte": "How to debloat in 24H",
+      "reference": "images/source/7691742207736368416/1.jpg",
+      "banque": {
+        "legende": "four photo grid: a young man stretching in a yoga studio, a man running on a treadmill in a gym, a man sitting in a wooden sauna, a hand holding a clear water bottle outdoors",
+        "media_id": "082ec064-591d-4a2b-8404-ab87bd60d9c9"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-004/1.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/3.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "1. A strong black coffee",
+      "reference": "images/source/7691742207736368416/3.jpg",
+      "banque": {
+        "legende": "four photo grid: an iced black coffee with a straw and a double-walled glass of espresso",
+        "media_id": "dd2532b5-65bc-4517-98ef-4083b465601a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-004/2.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/4.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "2. 1.5 L of water in 2H",
+      "reference": "images/source/7691742207736368416/4.jpg",
+      "banque": {
+        "legende": "four photo grid: a clear water bottle with time markings held outdoors and lying on white sheets",
+        "media_id": "fbc87aa8-9a6c-4178-9f4d-07e1dd4f3800"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-004/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          600,
+          1000,
+          400,
+          650
+        ],
+        "rotation": 4,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "080222a6-221c-4580-a0d3-0406a8e664e0"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-004/4.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "3. 0.5 L of water until 5pm",
+      "reference": "images/source/7691742207736368416/6.jpg",
+      "banque": {
+        "legende": "four photo grid: frosted water bottles with hourly time markings on white bed sheets",
+        "media_id": "9ccd536b-13c7-401c-bf7c-38e5379cca64"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-004/5.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/7.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "marque-gourde-tr",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            929,
+            373,
+            20,
+            28
+          ]
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "4. Low intensity cardio",
+      "reference": "images/source/7691742207736368416/7.jpg",
+      "banque": {
+        "legende": "four photo grid: a man running on a treadmill in a gym and a first person view of hands on a treadmill with a smartwatch",
+        "media_id": "1d88cb58-58c5-47a6-914b-2c8b6043a346"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-004/6.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/8.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "5. 30 minutes hot sauna",
+      "reference": "images/source/7691742207736368416/8.jpg",
+      "banque": {
+        "legende": "four photo grid: a dim wooden sauna with a towel on the bench and a man sitting inside",
+        "media_id": "750f20eb-532e-4ab3-85ed-d604a41418e3"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-004/7.jpg"
+    }
+  ]
+}

@@ -40,6 +40,10 @@ vi.mock("@/features/moteur/apiMultiApp", async (importOriginal) => ({
 const ayantPoste = vi.hoisted(() => ({ lirePosteursAyantPublie: vi.fn<() => Promise<Set<string>>>(async () => new Set()) }));
 vi.mock("@/features/moteur/etapesApi", async (orig) => ({ ...(await orig<typeof import("@/features/moteur/etapesApi")>()), ...ayantPoste }));
 
+// 04/12 : l'activité de la vue Analyse (RPC 0962), vide par défaut.
+const activitePosteurs = vi.hoisted(() => ({ lireActivitePosteurs: vi.fn<() => Promise<Map<string, unknown>>>(async () => new Map()) }));
+vi.mock("@/features/posteurs/analyseApi", () => activitePosteurs);
+
 import { AdminPostersPage } from "./AdminPostersPage";
 
 function profil(over: Partial<PosterProfil> & { id: string; role: PosterProfil["role"] }): PosterProfil {
@@ -525,5 +529,34 @@ describe("AdminPostersPage — par zone", () => {
       expect((screen.getByLabelText("Cohort (start Monday)") as HTMLSelectElement).value).toBe("2026-10-12");
       expect(screen.getByText(/^Cohort 12 Oct · week \d+$/)).toBeTruthy();
     });
+  });
+});
+
+describe("AdminPostersPage — vue Analyse (04/12)", () => {
+  beforeEach(() => {
+    listerPosters.mockReset();
+    listerPosters.mockResolvedValue(PROFILS);
+    listerComptes.mockReset();
+    listerComptes.mockResolvedValue([]);
+    listerApplications.mockResolvedValue([]);
+    labelsDesComptes.mockResolvedValue(new Map());
+    listerLiensLabels.mockResolvedValue([]);
+    premiersJoursComptes.mockResolvedValue(new Map());
+    activitePosteurs.lireActivitePosteurs.mockReset();
+    activitePosteurs.lireActivitePosteurs.mockResolvedValue(new Map());
+  });
+
+  it("?vue=analyse : une ligne par posteur (ni HM ni admin), son HM, et le filtre HM dans l'adresse", async () => {
+    renderPage("/?vue=analyse&a_hm=kris");
+    const vue = await screen.findByTestId("vue-analyse-posteurs");
+    await waitFor(() => expect(vue.querySelectorAll("tbody tr[data-posteur]").length).toBe(1));
+    const ligne = vue.querySelector('tbody tr[data-posteur="marta"]') as HTMLElement;
+    expect(within(ligne).getByText("Kris")).toBeTruthy();
+    fireEvent.click(within(screen.getByTestId("filtres-actifs")).getByRole("button", { name: "Tout effacer" }));
+    await waitFor(() =>
+      expect([...vue.querySelectorAll("tbody tr[data-posteur]")].map((tr) => tr.getAttribute("data-posteur")).sort()).toEqual(
+        ["beyza", "elodie", "marta", "seule"],
+      ),
+    );
   });
 });

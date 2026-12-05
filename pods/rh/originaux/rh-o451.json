@@ -1,0 +1,58 @@
+{
+ "source_id": "rh-o451",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "a5957c7e-4fa1-4f44-9f97-90dec2d802a5",
+ "titre": "ex-rh : 5 questions d'entretien, et la réponse qui me faisait sourire #recrutement #entretien #rechercheemploi #emploi #jobtips",
+ "musique_titre": "take a moment to breathe.",
+ "musique_url": "https://www.tiktok.com/music/take-a-moment-to-breathe-7200846574183221250",
+ "inspirations": [
+  "d3d9cd2f-2ef4-4c9e-87df-b06c6dbdb1c8",
+  "b80c0573-ff44-459e-beeb-e54be7ea617d"
+ ],
+ "notes": "BLEO voie 1, routine du 05/12 (toute la banque, sans tri de fond, angle de placement appliqué). cta B (consigne : « utilise l'appli Sophia… »), slide Sophia en position 3. Déclinaison G2 de la ligne #1 (parent a5957c7e), 3e et dernière pour cette ligne : même promesse, autres mots, questions différentes de rh-o310, rh-o372 et rh-o420. Angle : en entretien, la culture générale rend mémorable. Inspirations reprises de rh-o310. On recadre sans rien inventer, aucune vraie entreprise.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "c0c62d29",
+   "texte_overlay": "ex-rh :\n5 questions d'entretien,\net la réponse qui me faisait sourire",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "d1c13738",
+   "texte_overlay": "« pourquoi on vous prendrait ? »\ncelle qui répondait avec un exemple, pas un adjectif",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "2f2ab02e",
+   "texte_overlay": "« qu'est-ce que vous avez appris récemment ? »\ncelle qui racontait un vrai sujet en 30 secondes",
+   "texte_sophia": "« qu'est-ce que vous avez appris récemment ? »\ncelle qui racontait un vrai sujet en 30 secondes. utilise l'appli Sophia 5 minutes par jour, t'en auras toujours un",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/2.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "789d4a59",
+   "texte_overlay": "« vous avez une question ? »\ncelle qui me demandait ce qui me plaisait ici",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/3.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "3f302a56",
+   "texte_overlay": "« un mot pour vous décrire ? »\ncelle qui choisissait un mot inattendu, et l'expliquait",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/3.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "982da0c1",
+   "texte_overlay": "« et en dehors du travail ? »\ncelle qui avait une passion qu'elle nourrissait un peu chaque jour",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/4.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "af69b68d",
+   "texte_overlay": "laquelle tu serais ?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/7.jpg"
+  }
+ ]
+}

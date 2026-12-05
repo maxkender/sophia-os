@@ -30,7 +30,8 @@
     "hu": "Üzenetek, amiktől mosolyogni fog.",
     "pt-BR": "Mensagens que fazem ela sorrir.",
     "es": "Mensajes que la hacen sonreír.",
-    "sr": "Poruke zbog kojih će se nasmejati."
+    "sr": "Poruke zbog kojih će se nasmejati.",
+    "sk": "Správy, ktoré ju rozosmejú."
   },
   "legendes": {
     "en": "#textingadvice #datingtips #tipsformen ",
@@ -40,7 +41,8 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
-    "sr": "#savetizamuškarce #veze #zavođenje "
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "sk": "#vztahy #radyprechlapov #randenie "
   },
   "slides": [
     {
@@ -68,6 +70,9 @@
       },
       "sr": {
         "titre": "PORUKE ZBOG\nKOJIH ĆE SE\nNASMEJATI."
+      },
+      "sk": {
+        "titre": "SPRÁVY, KTORÉ\nJU ROZOSMEJÚ."
       }
     },
     {
@@ -127,6 +132,13 @@
           "**Umesto:**\n„jt”",
           "**Napiši:**\n„Dobro jutro. Danas ćeš ih sve oduvati.”"
         ]
+      },
+      "sk": {
+        "titre": "Dobré ráno.",
+        "paragraphes": [
+          "**Namiesto:**\n„dr“",
+          "**Napíš:**\n„Dobré ráno. Choď dnes vyhrať.“"
+        ]
       }
     },
     {
@@ -185,6 +197,13 @@
         "paragraphes": [
           "**Umesto:**\n„srećno”",
           "**Napiši:**\n„Spremila si se za ovo. Pozovi me posle, hoću detalje.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď ju čaká veľký deň.",
+        "paragraphes": [
+          "**Namiesto:**\n„veľa šťastia“",
+          "**Napíš:**\n„Pripravila si sa na to. Potom mi zavolaj, chcem detaily.“"
         ]
       }
     },
@@ -270,6 +289,16 @@
         "apres": [
           "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
         ]
+      },
+      "sk": {
+        "titre": "Pošli jej niečo krásne.",
+        "avant": [
+          "**Namiesto:** „haha“",
+          "**Napíš:** „Seurat namaľoval túto noc z drobných farebných bodiek. Spomenul som si na teba.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
       }
     },
     {
@@ -328,6 +357,13 @@
         "paragraphes": [
           "**Umesto:**\n„baš bez veze”",
           "**Napiši:**\n„Hoćeš da se izduvaš ili da te razonodim? Dobar sam u oba.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď mala zlý deň.",
+        "paragraphes": [
+          "**Namiesto:**\n„to je na nič“",
+          "**Napíš:**\n„Chceš sa vyrozprávať, alebo rozptýliť? Viem oboje.“"
         ]
       }
     },
@@ -388,6 +424,13 @@
           "**Umesto:**\n„lp”",
           "**Napiši:**\n„Laku noć. Sutra u isto vreme?”"
         ]
+      },
+      "sk": {
+        "titre": "Pred spaním.",
+        "paragraphes": [
+          "**Namiesto:**\n„dn“",
+          "**Napíš:**\n„Dobrú noc. Zajtra v rovnakom čase?“"
+        ]
       }
     },
     {
@@ -447,6 +490,13 @@
           "Kratko je u redu. Lenjo nije.",
           "**Dečak šalje reči.**\n**Muškarac šalje osećaj.**"
         ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Krátke je v poriadku. Lenivé nie.",
+          "**Chlapec posiela slová.**\n**Muž posiela pocit.**"
+        ]
       }
     },
     {
@@ -489,6 +539,11 @@
         "gras": "Zaprati",
         "milieu": " da ne propustiš",
         "suite": "šta sledi."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
       }
     }
   ]

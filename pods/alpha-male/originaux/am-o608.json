@@ -1,0 +1,54 @@
+{
+ "source_id": "am-o608",
+ "type_bleo": "full_test",
+ "titre": "Hot apple cider for a winter night #men #winter #applecider #recipe #cozy",
+ "musique_titre": "bipolar (slowed)",
+ "musique_url": "https://www.tiktok.com/music/bipolar-slowed-7391819517150660624",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Full test du jour (1 sur 11, jauge : 11 sur 37 ; thèmes de saison). Accroche jamais faite chez nous : aucun « apple cider » dans donnees/label.json. reference_url : slides du deck de référence 7609286012627373334, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "658d4923",
+   "texte_overlay": "Hot apple cider for a\nwinter night",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "39577269",
+   "texte_overlay": "1. Fresh pressed juice, not concentrate",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "0f9d3be1",
+   "texte_overlay": "2. Cinnamon, cloves, orange peel",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4321736d",
+   "texte_overlay": "3. Simmer 20 minutes. Never boil.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "3b2b1c0d",
+   "texte_overlay": "4. Maple or honey, a little",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "c423bc0e",
+   "texte_overlay": "5. Big mugs, by the fire",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "faa67864",
+   "texte_overlay": "6. Know why it's called wassail\n\nThe toast that started it all.",
+   "texte_sophia": "6. Know why it's called wassail\n\nI read it on the Sophia app.\nThe toast that started it all.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/7.jpg"
+  }
+ ]
+}

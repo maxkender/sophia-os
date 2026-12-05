@@ -1,0 +1,464 @@
+{
+ "source_id": "lo-005",
+ "compte": "thatgirlvaultco",
+ "source": {
+  "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+  "vues": 907000,
+  "publie_le": "2026-10-29",
+  "accroche": "healthy snack ideas"
+ },
+ "type_bleo": "full_test",
+ "titre": "healthy snack ideas 🍓\n\n#healthyfood #healthyeating #snackideas #healthysnacks #wellness",
+ "langue_source": "en",
+ "musique_titre": "heaven can wait",
+ "musique_url": "https://www.tiktok.com/music/heaven-can-wait-7687266973537422102",
+ "inspirations": [],
+ "notes": "« healthy snack ideas » de @thatgirlvaultco (907 k vues, 29/10, 9 slides) : sur chaque slide, deux photos du même en-cas l'une sur l'autre, son texte « Classique » de TikTok au milieu, à la jointure. Images PROPRES sans IA : ses lettres recalées dans sa police et refaites par retouche par exemples (comme lo-003). Aucune marque, aucune célébrité ; couverture : sa photo du milieu (une femme qui boit une bouteille, son texte et ses émojis dessus) remplacée sur l'image propre seulement par une photo de la banque de l'OS (trois smoothies, b2e2f80b) ; sa référence la garde. Un texte par slide, en anglais, en minuscules comme elle. Slide 10, la DERNIÈRE : la slide Calyra (slide_app), le bol saumon-quinoa de la banque (5b5c288b) et la vraie capture de Calyra, libellés anglais ; son texte pont sans appli, réécrit par l'OS avec la pub Calyra. Full test. ÉTAT 03/12 : PAS DÉPOSÉ. Son texte est posé SUR LA JOINTURE des deux photos : la retouche par exemples mélange les deux photos et laisse des restes de lettres (« yo », « a ») ; la recopie verticale de chaque moitié double les bords d'assiette ; la recopie horizontale le long de la jointure (pieces) laisse des fantômes de lettres (le masque recalé ne couvre pas tout son contour). À reprendre : recaler la police sur ce compte (le score passe mais le masque est trop fin), ou un effacement qui traite chaque moitié séparément avec la forme exacte des lettres.",
+ "images": {
+  "images/source/7702223284351274248/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 1
+  },
+  "images/source/7702223284351274248/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 2
+  },
+  "images/source/7702223284351274248/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 3
+  },
+  "images/source/7702223284351274248/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 4
+  },
+  "images/source/7702223284351274248/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 5
+  },
+  "images/source/7702223284351274248/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 6
+  },
+  "images/source/7702223284351274248/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 7
+  },
+  "images/source/7702223284351274248/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 8
+  },
+  "images/source/7702223284351274248/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7702223284351274248",
+   "slide": 9
+  },
+  "images/banque/smoothies-trois.jpg": {
+   "source": "banque",
+   "banque": "b2e2f80b-a747-45ba-90c5-ee8742d54630"
+  },
+  "images/banque/bol-saumon-quinoa.jpg": {
+   "source": "banque",
+   "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+  }
+ },
+ "slides": [
+  {
+   "position": 1,
+   "image": "images/source/7702223284351274248/1.jpg",
+   "zones": [
+    {
+     "id": "photo2",
+     "type": "image",
+     "box": [
+      0,
+      640,
+      1080,
+      640
+     ],
+     "src": "images/banque/smoothies-trois.jpg",
+     "seulement": [
+      "propre"
+     ]
+    }
+   ],
+   "texte_overlay": "healthy snack ideas",
+   "legende_banque": "collage of three photos: a wooden board with spinach, ginger, avocado, green apples and cucumber, three glasses of mango, green and berry smoothies with fruit, a bowl of green salad held on a lap"
+  },
+  {
+   "position": 2,
+   "image": "images/source/7702223284351274248/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      376,
+      898,
+      368,
+      104
+     ],
+     "ancien": "yogurt bowls",
+     "pieces": [
+      {
+       "x": [
+        0,
+        560
+       ],
+       "decalage": [
+        -214,
+        0
+       ]
+      },
+      {
+       "x": [
+        560,
+        1080
+       ],
+       "decalage": [
+        214,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "yogurt bowls",
+   "legende_banque": "a white bowl of yogurt with banana slices, blueberries, strawberries and chia seeds above a bowl of yogurt with raspberries, blueberries and granola"
+  },
+  {
+   "position": 3,
+   "image": "images/source/7702223284351274248/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      232,
+      898,
+      680,
+      104
+     ],
+     "ancien": "apples and peanut butter",
+     "pieces": [
+      {
+       "x": [
+        0,
+        572
+       ],
+       "decalage": [
+        -370,
+        0
+       ]
+      },
+      {
+       "x": [
+        572,
+        1080
+       ],
+       "decalage": [
+        370,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "apples and peanut butter",
+   "legende_banque": "apple slices with cinnamon and a scoop of peanut butter on a white plate, above apple slices and peanut butter on a scalloped white plate"
+  },
+  {
+   "position": 4,
+   "image": "images/source/7702223284351274248/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      216,
+      898,
+      648,
+      104
+     ],
+     "ancien": "hummus and veggies",
+     "pieces": [
+      {
+       "x": [
+        0,
+        540
+       ],
+       "decalage": [
+        -354,
+        0
+       ]
+      },
+      {
+       "x": [
+        540,
+        1080
+       ],
+       "decalage": [
+        354,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "hummus and veggies",
+   "legende_banque": "a plate of hummus with baby carrots and cucumber sticks above a bowl of celery and carrot sticks with hummus"
+  },
+  {
+   "position": 5,
+   "image": "images/source/7702223284351274248/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      248,
+      898,
+      584,
+      104
+     ],
+     "ancien": "avocado rice cakes",
+     "pieces": [
+      {
+       "x": [
+        0,
+        540
+       ],
+       "decalage": [
+        -322,
+        0
+       ]
+      },
+      {
+       "x": [
+        540,
+        1080
+       ],
+       "decalage": [
+        322,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "avocado rice cakes",
+   "legende_banque": "two rice cakes topped with mashed avocado above two rice cakes with cottage cheese and sliced avocado"
+  },
+  {
+   "position": 6,
+   "image": "images/source/7702223284351274248/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      296,
+      898,
+      472,
+      104
+     ],
+     "ancien": "stuffed peppers",
+     "pieces": [
+      {
+       "x": [
+        0,
+        532
+       ],
+       "decalage": [
+        -266,
+        0
+       ]
+      },
+      {
+       "x": [
+        532,
+        1080
+       ],
+       "decalage": [
+        266,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "stuffed peppers",
+   "legende_banque": "mini bell peppers stuffed with cream cheese and seeds on a white plate, twice"
+  },
+  {
+   "position": 7,
+   "image": "images/source/7702223284351274248/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      344,
+      898,
+      384,
+      104
+     ],
+     "ancien": "frozen fruit",
+     "pieces": [
+      {
+       "x": [
+        0,
+        536
+       ],
+       "decalage": [
+        -222,
+        0
+       ]
+      },
+      {
+       "x": [
+        536,
+        1080
+       ],
+       "decalage": [
+        222,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "frozen fruit",
+   "legende_banque": "a bowl of frozen grapes, raspberries and blueberries above a bowl of frozen mixed berries"
+  },
+  {
+   "position": 8,
+   "image": "images/source/7702223284351274248/8.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      333,
+      898,
+      412,
+      104
+     ],
+     "ancien": "protein balls",
+     "pieces": [
+      {
+       "x": [
+        0,
+        539
+       ],
+       "decalage": [
+        -236,
+        0
+       ]
+      },
+      {
+       "x": [
+        539,
+        1080
+       ],
+       "decalage": [
+        236,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "protein balls",
+   "legende_banque": "oat protein balls on a round grey plate above protein balls in a glass baking dish"
+  },
+  {
+   "position": 9,
+   "image": "images/source/7702223284351274248/9.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      208,
+      898,
+      672,
+      104
+     ],
+     "ancien": "chocolate banana bites",
+     "pieces": [
+      {
+       "x": [
+        0,
+        544
+       ],
+       "decalage": [
+        -366,
+        0
+       ]
+      },
+      {
+       "x": [
+        544,
+        1080
+       ],
+       "decalage": [
+        366,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "texte_overlay": "chocolate banana bites",
+   "legende_banque": "banana slices half dipped in dark chocolate with chopped nuts above banana bites with chocolate and coconut"
+  },
+  {
+   "position": 10,
+   "image": "images/banque/bol-saumon-quinoa.jpg",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      262,
+      352,
+      556,
+      1150
+     ],
+     "rotation": 4,
+     "efface": "aucun"
+    }
+   ],
+   "slide_app": true,
+   "carte": {
+    "mois": "February 2026",
+    "jours": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI",
+     "SAT",
+     "SUN"
+    ],
+    "calories": "Calories",
+    "proteines": "Protein",
+    "lipides": "Fat",
+    "glucides": "Carbs",
+    "micronutriments": "Micronutrients",
+    "voir_tout": "See all",
+    "calcium": "Calcium"
+   },
+   "texte_overlay": "bonus: know what's in your snacks",
+   "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen"
+  }
+ ]
+}

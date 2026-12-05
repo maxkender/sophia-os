@@ -1,0 +1,815 @@
+{
+ "id": "mm-o106",
+ "titre": "Things that drain your energy",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that drain your energy, ranked #energy #mentalmaxxing #tierlist #burnout",
+  "fr": "ce qui vide ton énergie, classé #energie #mentalmaxxing #tierlist #burnout",
+  "hu": "amik lemerítenek, rangsorolva #energia #mentalmaxxing #tierlist #kiégés",
+  "pl": "co wysysa twoją energię, w rankingu #energia #mentalmaxxing #tierlist #wypalenie",
+  "de": "dinge, die deine energie killen, gerankt #energie #mentalmaxxing #tierlist #burnout",
+  "es": "cosas que te drenan la energía, en ranking #energia #mentalmaxxing #tierlist #burnout",
+  "it": "cose che ti prosciugano l’energia, in classifica #energia #mentalmaxxing #tierlist #burnout",
+  "pt-BR": "coisas que drenam sua energia, ranqueadas #energia #mentalmaxxing #tierlist #burnout",
+  "ro": "lucruri care îți consumă energia, clasate #energie #mentalmaxxing #tierlist #burnout",
+  "tr": "enerjini emen şeyler, sıralandı #enerji #mentalmaxxing #tierlist #tükenmişlik"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7690401294120389889/2",
+   "boite": [
+    216,
+    6,
+    648,
+    498
+   ]
+  },
+  "haut": {
+   "en": "things that",
+   "fr": "ce qui",
+   "hu": "amik",
+   "pl": "co",
+   "de": "dinge, die",
+   "es": "cosas que",
+   "it": "cose che",
+   "pt-BR": "coisas que",
+   "ro": "lucruri care",
+   "tr": "enerjini"
+  },
+  "gros": {
+   "en": "drain",
+   "fr": "vide",
+   "hu": "lemerítenek",
+   "pl": "wysysa",
+   "de": "killen",
+   "es": "drenan",
+   "it": "prosciugano",
+   "pt-BR": "drenam",
+   "ro": "consumă",
+   "tr": "emen"
+  },
+  "bas": {
+   "en": "your energy",
+   "fr": "ton énergie",
+   "hu": "(rangsor)",
+   "pl": "twoją energię",
+   "de": "deine energie",
+   "es": "tu energía",
+   "it": "la tua energia",
+   "pt-BR": "sua energia",
+   "ro": "energia ta",
+   "tr": "şeyler"
+  },
+  "edition": {
+   "en": "low battery edition",
+   "fr": "édition batterie faible",
+   "hu": "lemerült kiadás",
+   "pl": "edycja niska bateria",
+   "de": "akku leer edition",
+   "es": "edición batería baja",
+   "it": "edizione batteria scarica",
+   "pt-BR": "edição bateria fraca",
+   "ro": "ediția baterie descărcată",
+   "tr": "düşük şarj edisyonu"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7692474077684059400/1",
+     "boite": [
+      290,
+      430,
+      520,
+      500
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7699644186470976786/6",
+     "boite": [
+      160,
+      400,
+      780,
+      500
+     ]
+    },
+    "mise": "collage"
+   },
+   "de": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7707297266737958151/1",
+     "boite": [
+      450,
+      370,
+      360,
+      350
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "collage"
+   },
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7697820355800370448/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "fr": "prouve-moi le contraire",
+  "hu": "cáfolj meg",
+  "pl": "udowodnij, że się mylę",
+  "de": "beweis mir das gegenteil",
+  "es": "demuéstrame lo contrario",
+  "it": "dimostrami il contrario",
+  "pt-BR": "me prova o contrário",
+  "ro": "dovedește-mi contrariul",
+  "tr": "aksini kanıtla"
+ },
+ "pied": {
+  "en": "what drained you today?",
+  "fr": "qu’est-ce qui t’a vidé aujourd’hui ?",
+  "hu": "ma mi merített le?",
+  "pl": "co cię dziś wyssało?",
+  "de": "was hat dich heute ausgelaugt?",
+  "es": "¿qué te drenó hoy?",
+  "it": "cosa ti ha prosciugato oggi?",
+  "pt-BR": "o que te drenou hoje?",
+  "ro": "ce te-a secat azi?",
+  "tr": "bugün seni ne tüketti?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "recharges you",
+    "fr": "te recharge",
+    "hu": "feltölt",
+    "pl": "ładuje cię",
+    "de": "lädt dich auf",
+    "es": "te recarga",
+    "it": "ti ricarica",
+    "pt-BR": "te recarrega",
+    "ro": "te reîncarcă",
+    "tr": "şarj eder"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "fr": "8h de sommeil",
+      "hu": "8 óra alvás",
+      "pl": "8h snu",
+      "de": "8h schlaf",
+      "es": "8h de sueño",
+      "it": "8 ore di sonno",
+      "pt-BR": "8h de sono",
+      "ro": "8h de somn",
+      "tr": "8 saat uyku"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "fr": "une longue|marche dehors",
+      "hu": "hosszú séta|a szabadban",
+      "pl": "długi spacer|na dworze",
+      "de": "langer spaziergang|draußen",
+      "es": "un paseo largo|afuera",
+      "it": "una lunga|passeggiata fuori",
+      "pt-BR": "uma caminhada|longa lá fora",
+      "ro": "o plimbare lungă|afară",
+      "tr": "dışarıda|uzun yürüyüş"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      60,
+      840,
+      170,
+      160
+     ],
+     "t": {
+      "en": "real food",
+      "fr": "vraie bouffe",
+      "hu": "igazi kaja",
+      "pl": "prawdziwe jedzenie",
+      "de": "echtes essen",
+      "es": "comida real",
+      "it": "cibo vero",
+      "pt-BR": "comida de verdade",
+      "ro": "mâncare reală",
+      "tr": "gerçek yemek"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "gives energy",
+    "fr": "donne de l’énergie",
+    "hu": "energiát ad",
+    "pl": "daje energię",
+    "de": "gibt energie",
+    "es": "da energía",
+    "it": "dà energia",
+    "pt-BR": "dá energia",
+    "ro": "dă energie",
+    "tr": "enerji verir"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "fr": "douche froide",
+      "hu": "hideg zuhany",
+      "pl": "zimny prysznic",
+      "de": "kalte dusche",
+      "es": "ducha fría",
+      "it": "doccia fredda",
+      "pt-BR": "banho gelado",
+      "ro": "duș rece",
+      "tr": "soğuk duş"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sunlight",
+      "fr": "soleil",
+      "hu": "napfény",
+      "pl": "słońce",
+      "de": "sonnenlicht",
+      "es": "luz del sol",
+      "it": "luce del sole",
+      "pt-BR": "luz do sol",
+      "ro": "lumina soarelui",
+      "tr": "güneş ışığı"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "fr": "boire de l’eau",
+      "hu": "vízivás",
+      "pl": "picie wody",
+      "de": "wasser",
+      "es": "agua",
+      "it": "acqua",
+      "pt-BR": "água",
+      "ro": "apă",
+      "tr": "su"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "fr": "muscu",
+      "hu": "súlyzózás",
+      "pl": "siłka",
+      "de": "gym",
+      "es": "pesas",
+      "it": "pesi",
+      "pt-BR": "musculação",
+      "ro": "sală",
+      "tr": "ağırlık"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "neutral",
+    "fr": "neutre",
+    "hu": "semleges",
+    "pl": "neutralne",
+    "de": "neutral",
+    "es": "neutral",
+    "it": "neutro",
+    "pt-BR": "neutro",
+    "ro": "neutru",
+    "tr": "nötr"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "fr": "musique",
+      "hu": "zene",
+      "pl": "muzyka",
+      "de": "musik",
+      "es": "música",
+      "it": "musica",
+      "pt-BR": "música",
+      "ro": "muzică",
+      "tr": "müzik"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "fr": "cuisiner",
+      "hu": "főzés",
+      "pl": "gotowanie",
+      "de": "kochen",
+      "es": "cocinar",
+      "it": "cucinare",
+      "pt-BR": "cozinhar",
+      "ro": "gătit",
+      "tr": "yemek yapmak"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "fr": "un podcast",
+      "hu": "podcast",
+      "pl": "podcast",
+      "de": "ein podcast",
+      "es": "un podcast",
+      "it": "un podcast",
+      "pt-BR": "um podcast",
+      "ro": "un podcast",
+      "tr": "bir podcast"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "tidying up",
+      "fr": "ranger",
+      "hu": "rendrakás",
+      "pl": "sprzątanie",
+      "de": "aufräumen",
+      "es": "ordenar",
+      "it": "riordinare",
+      "pt-BR": "arrumar",
+      "ro": "făcut ordine",
+      "tr": "toparlanmak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "slow drain",
+    "fr": "vide doucement",
+    "hu": "lassan merít",
+    "pl": "powoli wysysa",
+    "de": "zieht langsam",
+    "es": "drena lento",
+    "it": "prosciuga piano",
+    "pt-BR": "drena devagar",
+    "ro": "consumă încet",
+    "tr": "yavaş tüketir"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "coffee",
+      "fr": "café",
+      "hu": "kávé",
+      "pl": "kawa",
+      "de": "kaffee",
+      "es": "café",
+      "it": "caffè",
+      "pt-BR": "café",
+      "ro": "cafea",
+      "tr": "kahve"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "fr": "groupes|de discussion",
+      "hu": "csoportos|chatek",
+      "pl": "czaty|grupowe",
+      "de": "gruppenchats",
+      "es": "grupos de chat",
+      "it": "chat di gruppo",
+      "pt-BR": "grupos de chat",
+      "ro": "grupuri de chat",
+      "tr": "grup sohbetleri"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "fr": "shopping|en ligne",
+      "hu": "online|vásárlás",
+      "pl": "zakupy|online",
+      "de": "online-|shopping",
+      "es": "compras|online",
+      "it": "shopping|online",
+      "pt-BR": "compras|online",
+      "ro": "shopping|online",
+      "tr": "online|alışveriş"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "fr": "une série",
+      "hu": "egy sorozat",
+      "pl": "serial",
+      "de": "eine serie",
+      "es": "una serie",
+      "it": "una serie",
+      "pt-BR": "uma série",
+      "ro": "un serial",
+      "tr": "bir dizi"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "drains fast",
+    "fr": "vide vite",
+    "hu": "gyorsan merít",
+    "pl": "szybko wysysa",
+    "de": "killt schnell",
+    "es": "drena rápido",
+    "it": "prosciuga subito",
+    "pt-BR": "drena rápido",
+    "ro": "consumă rapid",
+    "tr": "hızlı tüketir"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "fr": "sucre",
+      "hu": "cukor",
+      "pl": "cukier",
+      "de": "zucker",
+      "es": "azúcar",
+      "it": "zucchero",
+      "pt-BR": "açúcar",
+      "ro": "zahăr",
+      "tr": "şeker"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all night",
+      "fr": "gaming|toute la nuit",
+      "hu": "egész éjjeli|gaming",
+      "pl": "granie|całą noc",
+      "de": "zocken|die ganze nacht",
+      "es": "gaming|toda la noche",
+      "it": "giocare|tutta notte",
+      "pt-BR": "jogar|a noite toda",
+      "ro": "gaming|toată noaptea",
+      "tr": "sabaha kadar|oyun"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "fr": "checker|les likes",
+      "hu": "lájkok|nézése",
+      "pl": "sprawdzanie|lajków",
+      "de": "likes checken",
+      "es": "mirar los likes",
+      "it": "controllare i like",
+      "pt-BR": "checar likes",
+      "ro": "verificat like-uri",
+      "tr": "beğenilere bakmak"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "fr": "grignotage tardif",
+      "hu": "késői nasi",
+      "pl": "nocna|przekąska",
+      "de": "später snack",
+      "es": "picoteo nocturno",
+      "it": "spuntino tardivo",
+      "pt-BR": "lanchinho tarde",
+      "ro": "gustare târzie",
+      "tr": "gece atıştırması"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "dead battery",
+   "fr": "batterie à plat",
+   "hu": "lemerült",
+   "pl": "bateria 0%",
+   "de": "akku leer",
+   "es": "batería muerta",
+   "it": "batteria a zero",
+   "pt-BR": "bateria zerada",
+   "ro": "baterie moartă",
+   "tr": "şarj bitti"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "fr": "scroller sans fin",
+     "hu": "doomscrolling",
+     "pl": "doomscrolling",
+     "de": "doomscrolling",
+     "es": "doomscrolling",
+     "it": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "fr": "reels à l’infini",
+     "hu": "végtelen reels",
+     "pl": "reels bez końca",
+     "de": "endlose reels",
+     "es": "reels sin fin",
+     "it": "reel infiniti",
+     "pt-BR": "reels sem fim",
+     "ro": "reels la nesfârșit",
+     "tr": "bitmeyen reels"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "fr": "applis de paris",
+     "hu": "fogadási appok",
+     "pl": "bukmacherka",
+     "de": "wett-apps",
+     "es": "apps de apuestas",
+     "it": "app di scommesse",
+     "pt-BR": "apps de aposta",
+     "ro": "aplicații de pariuri",
+     "tr": "bahis uygulamaları"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te tipped|(kommenteld)",
+     "pl": "twój typ|(skomentuj)",
+     "de": "deine option|(kommentier)",
+     "es": "tu opción|(comenta)",
+     "it": "la tua opzione|(commenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "ro": "opțiunea ta|(comentează)",
+     "tr": "senin seçeneğin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 26/11 : full test, accroche « things that X », thème énergie (vidée). Langues en, fr, hu, pl ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

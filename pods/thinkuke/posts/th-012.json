@@ -1,0 +1,463 @@
+{
+ "id": "th-012",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : genuinely curious people)"
+ },
+ "titre": {
+  "en": "5 niche habits of genuinely curious people",
+  "sr": "5 neobičnih navika zaista radoznalih ljudi",
+  "hu": "a valóban kíváncsi emberek 5 különös szokása",
+  "it": "5 abitudini di nicchia delle persone davvero curiose",
+  "ro": "5 obiceiuri de nișă ale oamenilor cu adevărat curioși",
+  "de": "5 ungewöhnliche Gewohnheiten wirklich neugieriger Menschen",
+  "tr": "gerçekten meraklı insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi patiesi zinātkāriem cilvēkiem",
+  "pt-BR": "5 hábitos de nicho de pessoas realmente curiosas",
+  "sk": "5 netypických zvykov naozaj zvedavých ľudí",
+  "cs": "5 netypických zvyků opravdu zvědavých lidí",
+  "hr": "5 neobičnih navika zaista znatiželjnih ljudi",
+  "lt": "5 neįprasti tikrai smalsių žmonių įpročiai",
+  "pl": "5 niszowych nawyków naprawdę ciekawskich ludzi"
+ },
+ "legendes": {
+  "en": "#learning #studytips #brainreset #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (boîte vide, 2/12) dans sa famille prouvée « 5 niche habits of … » (50,5 k le 16/10), variante neuve « genuinely curious people » (les variantes de l'AGENT.md sont toutes faites à 5, 6 et 7). Habitudes à nous, sans chiffre ni étude cités. Artura en dernière habitude (« a new artist every week »). 14 langues traduites à la main (2/12).",
+ "oeuvres": {
+  "images/oeuvres/auberge-hals.jpg": {
+   "musee": "The Met",
+   "id": "436616",
+   "titre": "Young Man and Woman in an Inn",
+   "artiste": "Frans Hals",
+   "date": "1623",
+   "url": "https://www.metmuseum.org/art/collection/search/436616"
+  },
+  "images/oeuvres/garcon-luth.jpg": {
+   "musee": "The Met",
+   "id": "436626",
+   "titre": "Boy with a Lute",
+   "artiste": "Frans Hals",
+   "date": "ca. 1625",
+   "url": "https://www.metmuseum.org/art/collection/search/436626"
+  },
+  "images/oeuvres/cueillette-olives.jpg": {
+   "musee": "The Met",
+   "id": "436536",
+   "titre": "Women Picking Olives",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436536"
+  },
+  "images/oeuvres/ballet-robert.jpg": {
+   "musee": "The Met",
+   "id": "436123",
+   "titre": "The Ballet from \"Robert le Diable\"",
+   "artiste": "Edgar Degas",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/436123"
+  },
+  "images/oeuvres/oliviers-van-gogh.jpg": {
+   "musee": "The Met",
+   "id": "437998",
+   "titre": "Olive Trees",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/437998"
+  },
+  "images/oeuvres/madame-bernier.jpg": {
+   "musee": "The Met",
+   "id": "437424",
+   "titre": "Madame Édouard Bernier (Marie-Octavie-Stéphanie Laurens, 1838–1920)",
+   "artiste": "Auguste Renoir",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/437424"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/auberge-hals.jpg",
+   "en": {
+    "titre": "5 niche habits of\ngenuinely curious people",
+    "legende": "(steal them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika\nzaista radoznalih ljudi",
+    "legende": "(ukradi ih)"
+   },
+   "hu": {
+    "titre": "a valóban kíváncsi emberek\n5 különös szokása",
+    "legende": "(lopd el őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndelle persone davvero curiose",
+    "legende": "(rubale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă\nale oamenilor cu adevărat curioși",
+    "legende": "(fură-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\nwirklich neugieriger Menschen",
+    "legende": "(klau sie)"
+   },
+   "tr": {
+    "titre": "gerçekten meraklı insanların\n5 niş alışkanlığı",
+    "legende": "(çal bunları)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi\npatiesi zinātkāriem cilvēkiem",
+    "legende": "(nozodz tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde pessoas realmente curiosas",
+    "legende": "(roube)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov\nnaozaj zvedavých ľudí",
+    "legende": "(ukradni ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků\nopravdu zvědavých lidí",
+    "legende": "(ukradni je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika\nzaista znatiželjnih ljudi",
+    "legende": "(ukradi ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti tikrai smalsių\nžmonių įpročiai",
+    "legende": "(pasivok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków\nnaprawdę ciekawskich ludzi",
+    "legende": "(ukradnij je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/garcon-luth.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "asking how things are made",
+    "texte": "pencils, glass, maps, bread. they look up how ordinary things are made, and the world slowly turns into a museum of clever ideas."
+   },
+   "sr": {
+    "titre": "pitanje kako se stvari prave",
+    "texte": "olovke, staklo, mape, hleb. istražuju kako se prave obične stvari, i svet polako postaje muzej pametnih ideja."
+   },
+   "hu": {
+    "titre": "hogyan készülnek a dolgok",
+    "texte": "ceruza, üveg, térkép, kenyér. utánanéznek, hogyan készülnek a hétköznapi dolgok, és a világ lassan okos ötletek múzeumává válik."
+   },
+   "it": {
+    "titre": "chiedersi come sono fatte le cose",
+    "texte": "matite, vetro, mappe, pane. cercano come si fanno le cose di tutti i giorni, e il mondo piano piano diventa un museo di idee geniali."
+   },
+   "ro": {
+    "titre": "să afli cum sunt făcute lucrurile",
+    "texte": "creioane, sticlă, hărți, pâine. caută cum se fac lucrurile obișnuite, iar lumea devine încet un muzeu de idei ingenioase."
+   },
+   "de": {
+    "titre": "fragen, wie Dinge gemacht werden",
+    "texte": "Bleistifte, Glas, Landkarten, Brot. sie schauen nach, wie alltägliche Dinge hergestellt werden, und die Welt wird langsam zu einem Museum cleverer Ideen."
+   },
+   "tr": {
+    "titre": "şeylerin nasıl yapıldığını sormak",
+    "texte": "kalem, cam, harita, ekmek. sıradan şeylerin nasıl yapıldığını araştırırlar ve dünya yavaş yavaş zekice fikirlerle dolu bir müzeye dönüşür."
+   },
+   "lv": {
+    "titre": "jautāt, kā lietas tiek taisītas",
+    "texte": "zīmuļi, stikls, kartes, maize. viņi noskaidro, kā tiek taisītas ikdienišķas lietas, un pasaule lēnām kļūst par gudru ideju muzeju."
+   },
+   "pt-BR": {
+    "titre": "perguntar como as coisas são feitas",
+    "texte": "lápis, vidro, mapas, pão. eles pesquisam como as coisas comuns são feitas, e o mundo vai virando um museu de ideias geniais."
+   },
+   "sk": {
+    "titre": "pýtať sa, ako sa veci vyrábajú",
+    "texte": "ceruzky, sklo, mapy, chlieb. zisťujú, ako sa vyrábajú obyčajné veci, a svet sa pomaly mení na múzeum dômyselných nápadov."
+   },
+   "cs": {
+    "titre": "ptát se, jak se věci vyrábějí",
+    "texte": "tužky, sklo, mapy, chleba. zjišťují, jak se vyrábějí obyčejné věci, a svět se pomalu mění v muzeum chytrých nápadů."
+   },
+   "hr": {
+    "titre": "pitanje kako se stvari rade",
+    "texte": "olovke, staklo, karte, kruh. istražuju kako se rade obične stvari, i svijet polako postaje muzej pametnih ideja."
+   },
+   "lt": {
+    "titre": "klausti, kaip daiktai gaminami",
+    "texte": "pieštukai, stiklas, žemėlapiai, duona. jie pasidomi, kaip gaminami įprasti daiktai, ir pasaulis pamažu tampa sumanių idėjų muziejumi."
+   },
+   "pl": {
+    "titre": "pytanie, jak powstają rzeczy",
+    "texte": "ołówki, szkło, mapy, chleb. sprawdzają, jak powstają zwykłe rzeczy, a świat powoli zamienia się w muzeum sprytnych pomysłów."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/cueillette-olives.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "asking people about their job",
+    "texte": "the taxi driver, the baker, the nurse. they ask people what their job is really like, and get a free lesson in a world they'll never work in."
+   },
+   "sr": {
+    "titre": "pitanje ljudima o poslu",
+    "texte": "taksista, pekar, medicinska sestra. pitaju ljude kakav im je posao zapravo, i dobiju besplatnu lekciju o svetu u kom nikad neće raditi."
+   },
+   "hu": {
+    "titre": "kérdezni az embereket a munkájukról",
+    "texte": "a taxisofőr, a pék, az ápoló. megkérdezik, milyen valójában a munkájuk, és ingyen leckét kapnak egy világról, ahol sosem fognak dolgozni."
+   },
+   "it": {
+    "titre": "chiedere alle persone del loro lavoro",
+    "texte": "il tassista, il fornaio, l'infermiera. chiedono alle persone com'è davvero il loro lavoro, e ricevono una lezione gratis su un mondo in cui non lavoreranno mai."
+   },
+   "ro": {
+    "titre": "să-i întrebi pe oameni despre munca lor",
+    "texte": "taximetristul, brutarul, asistenta. îi întreabă pe oameni cum e de fapt munca lor și primesc o lecție gratuită despre o lume în care nu vor lucra niciodată."
+   },
+   "de": {
+    "titre": "Menschen nach ihrem Job fragen",
+    "texte": "der Taxifahrer, der Bäcker, die Pflegerin. sie fragen Menschen, wie ihr Job wirklich ist, und bekommen eine Gratislektion über eine Welt, in der sie nie arbeiten werden."
+   },
+   "tr": {
+    "titre": "insanlara işlerini sormak",
+    "texte": "taksici, fırıncı, hemşire. insanlara işlerinin aslında nasıl olduğunu sorarlar ve hiç çalışmayacakları bir dünya hakkında bedava bir ders alırlar."
+   },
+   "lv": {
+    "titre": "jautāt cilvēkiem par viņu darbu",
+    "texte": "taksists, maiznieks, medmāsa. viņi jautā cilvēkiem, kāds patiesībā ir viņu darbs, un saņem bezmaksas stundu par pasauli, kurā paši nekad nestrādās."
+   },
+   "pt-BR": {
+    "titre": "perguntar sobre o trabalho dos outros",
+    "texte": "o taxista, o padeiro, a enfermeira. eles perguntam como é de verdade o trabalho das pessoas e ganham uma aula de graça sobre um mundo em que nunca vão trabalhar."
+   },
+   "sk": {
+    "titre": "pýtať sa ľudí na ich prácu",
+    "texte": "taxikár, pekár, zdravotná sestra. pýtajú sa ľudí, aká je ich práca naozaj, a dostanú bezplatnú lekciu o svete, v ktorom nikdy nebudú pracovať."
+   },
+   "cs": {
+    "titre": "ptát se lidí na jejich práci",
+    "texte": "taxikář, pekař, zdravotní sestra. ptají se lidí, jaká je jejich práce doopravdy, a dostanou lekci zdarma o světě, ve kterém nikdy nebudou pracovat."
+   },
+   "hr": {
+    "titre": "pitanje ljudima o poslu",
+    "texte": "taksist, pekar, medicinska sestra. pitaju ljude kakav im je posao zapravo i dobiju besplatnu lekciju o svijetu u kojem nikad neće raditi."
+   },
+   "lt": {
+    "titre": "klausti žmonių apie jų darbą",
+    "texte": "taksistas, kepėjas, slaugė. jie klausia žmonių, koks iš tikrųjų yra jų darbas, ir gauna nemokamą pamoką apie pasaulį, kuriame patys niekada nedirbs."
+   },
+   "pl": {
+    "titre": "pytanie ludzi o ich pracę",
+    "texte": "taksówkarz, piekarz, pielęgniarka. pytają ludzi, jak naprawdę wygląda ich praca, i dostają darmową lekcję o świecie, w którym sami nigdy nie będą pracować."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/ballet-robert.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the small museum",
+    "texte": "in a new city they skip the famous museum and go to the tiny one: clocks, maps, a local painter. no queue, and it's always the one they talk about later."
+   },
+   "sr": {
+    "titre": "mali muzej",
+    "texte": "u novom gradu preskoče čuveni muzej i odu u onaj sitni: satovi, mape, lokalni slikar. nema reda, a uvek je to onaj o kome posle pričaju."
+   },
+   "hu": {
+    "titre": "a kis múzeum",
+    "texte": "egy új városban kihagyják a híres múzeumot, és a parányiba mennek: órák, térképek, egy helyi festő. nincs sor, és mindig ez az, amiről később mesélnek."
+   },
+   "it": {
+    "titre": "il piccolo museo",
+    "texte": "in una città nuova saltano il museo famoso e vanno in quello minuscolo: orologi, mappe, un pittore locale. niente fila, ed è sempre quello di cui parlano dopo."
+   },
+   "ro": {
+    "titre": "muzeul mic",
+    "texte": "într-un oraș nou sar peste muzeul celebru și merg la cel mititel: ceasuri, hărți, un pictor local. fără coadă, și e mereu cel despre care povestesc după."
+   },
+   "de": {
+    "titre": "das kleine Museum",
+    "texte": "in einer neuen Stadt lassen sie das berühmte Museum aus und gehen ins winzige: Uhren, Karten, ein Maler aus der Gegend. keine Schlange, und genau davon erzählen sie später."
+   },
+   "tr": {
+    "titre": "küçük müze",
+    "texte": "yeni bir şehirde ünlü müzeyi atlar, minicik olana giderler: saatler, haritalar, yerel bir ressam. sıra yoktur ve sonradan hep o müzeyi anlatırlar."
+   },
+   "lv": {
+    "titre": "mazais muzejs",
+    "texte": "jaunā pilsētā viņi izlaiž slaveno muzeju un dodas uz mazo: pulksteņi, kartes, vietējais gleznotājs. nav rindas, un vēlāk viņi vienmēr stāsta tieši par to."
+   },
+   "pt-BR": {
+    "titre": "o museu pequeno",
+    "texte": "numa cidade nova, eles pulam o museu famoso e vão no minúsculo: relógios, mapas, um pintor local. sem fila, e é sempre dele que eles falam depois."
+   },
+   "sk": {
+    "titre": "malé múzeum",
+    "texte": "v novom meste vynechajú slávne múzeum a idú do toho malinkého: hodiny, mapy, miestny maliar. žiadny rad, a práve o ňom potom rozprávajú."
+   },
+   "cs": {
+    "titre": "malé muzeum",
+    "texte": "v novém městě vynechají slavné muzeum a jdou do toho malinkého: hodiny, mapy, místní malíř. žádná fronta, a právě o něm pak vyprávějí."
+   },
+   "hr": {
+    "titre": "mali muzej",
+    "texte": "u novom gradu preskoče slavni muzej i odu u onaj sitni: satovi, karte, lokalni slikar. nema reda, a uvijek je to onaj o kojem poslije pričaju."
+   },
+   "lt": {
+    "titre": "mažas muziejus",
+    "texte": "naujame mieste jie praleidžia garsųjį muziejų ir eina į mažytį: laikrodžiai, žemėlapiai, vietinis dailininkas. jokios eilės, ir vėliau jie visada pasakoja būtent apie jį."
+   },
+   "pl": {
+    "titre": "małe muzeum",
+    "texte": "w nowym mieście omijają słynne muzeum i idą do malutkiego: zegary, mapy, miejscowy malarz. bez kolejki, i to zawsze o nim potem opowiadają."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/oliviers-van-gogh.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the history of their street",
+    "texte": "they know why their street has its name and what stood there a hundred years ago. the walk home becomes a story they're part of."
+   },
+   "sr": {
+    "titre": "istorija njihove ulice",
+    "texte": "znaju zašto se njihova ulica tako zove i šta je tu stajalo pre sto godina. put do kuće postaje priča čiji su i oni deo."
+   },
+   "hu": {
+    "titre": "az utcájuk története",
+    "texte": "tudják, miért kapta a nevét az utcájuk, és mi állt ott száz évvel ezelőtt. a hazaút egy történetté válik, aminek ők is részei."
+   },
+   "it": {
+    "titre": "la storia della loro via",
+    "texte": "sanno perché la loro via si chiama così e cosa c'era lì cento anni fa. la strada di casa diventa una storia di cui fanno parte anche loro."
+   },
+   "ro": {
+    "titre": "istoria străzii lor",
+    "texte": "știu de ce strada lor poartă numele ăsta și ce era acolo acum o sută de ani. drumul spre casă devine o poveste din care fac și ei parte."
+   },
+   "de": {
+    "titre": "die Geschichte ihrer Straße",
+    "texte": "sie wissen, warum ihre Straße so heißt und was dort vor hundert Jahren stand. der Heimweg wird zu einer Geschichte, zu der sie selbst gehören."
+   },
+   "tr": {
+    "titre": "sokaklarının tarihi",
+    "texte": "sokaklarının adını neden aldığını ve yüz yıl önce orada ne olduğunu bilirler. eve dönüş yolu, kendilerinin de parçası olduğu bir hikâyeye dönüşür."
+   },
+   "lv": {
+    "titre": "viņu ielas vēsture",
+    "texte": "viņi zina, kāpēc viņu ielai ir tāds nosaukums un kas tur atradās pirms simts gadiem. ceļš uz mājām kļūst par stāstu, kurā viņi paši piedalās."
+   },
+   "pt-BR": {
+    "titre": "a história da rua deles",
+    "texte": "eles sabem por que a rua deles tem esse nome e o que existia ali cem anos atrás. o caminho de casa vira uma história da qual eles fazem parte."
+   },
+   "sk": {
+    "titre": "história ich ulice",
+    "texte": "vedia, prečo sa ich ulica volá tak, ako sa volá, a čo tam stálo pred sto rokmi. cesta domov sa zmení na príbeh, ktorého sú súčasťou."
+   },
+   "cs": {
+    "titre": "historie jejich ulice",
+    "texte": "vědí, proč se jejich ulice jmenuje tak, jak se jmenuje, a co tam stálo před sto lety. cesta domů se změní v příběh, jehož jsou součástí."
+   },
+   "hr": {
+    "titre": "povijest njihove ulice",
+    "texte": "znaju zašto se njihova ulica tako zove i što je tu stajalo prije sto godina. put kući postaje priča čiji su i oni dio."
+   },
+   "lt": {
+    "titre": "jų gatvės istorija",
+    "texte": "jie žino, kodėl jų gatvė taip vadinasi ir kas ten stovėjo prieš šimtą metų. kelias namo tampa istorija, kurios dalis yra ir jie."
+   },
+   "pl": {
+    "titre": "historia ich ulicy",
+    "texte": "wiedzą, skąd nazwa ich ulicy i co stało tam sto lat temu. droga do domu staje się historią, której są częścią."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/madame-bernier.jpg",
+   "en": {
+    "titre": "a new artist every week",
+    "texte": "every morning, one painting and its story. some days it's a name they'd never heard of, and that's the best part: curiosity needs new doors."
+   },
+   "sr": {
+    "titre": "novi umetnik svake nedelje",
+    "texte": "svakog jutra jedna slika i njena priča. nekih dana to je ime za koje nikad nisu čuli, i to je najbolji deo: radoznalosti trebaju nova vrata."
+   },
+   "hu": {
+    "titre": "minden héten egy új művész",
+    "texte": "minden reggel egy festmény és a története. van, hogy olyan név, amiről sosem hallottak, és ez a legjobb rész: a kíváncsiságnak új ajtók kellenek."
+   },
+   "it": {
+    "titre": "un nuovo artista ogni settimana",
+    "texte": "ogni mattina un quadro e la sua storia. certi giorni è un nome mai sentito, ed è la parte più bella: la curiosità ha bisogno di porte nuove."
+   },
+   "ro": {
+    "titre": "un artist nou în fiecare săptămână",
+    "texte": "în fiecare dimineață, un tablou și povestea lui. în unele zile e un nume de care n-au auzit niciodată, și asta e partea cea mai bună: curiozitatea are nevoie de uși noi."
+   },
+   "de": {
+    "titre": "jede Woche ein neuer Künstler",
+    "texte": "jeden Morgen ein Gemälde und seine Geschichte. manchmal ist es ein Name, den sie noch nie gehört haben, und genau das ist das Beste: Neugier braucht neue Türen."
+   },
+   "tr": {
+    "titre": "her hafta yeni bir sanatçı",
+    "texte": "her sabah bir tablo ve hikâyesi. bazı günler hiç duymadıkları bir isim çıkar, en güzel kısmı da bu: merakın yeni kapılara ihtiyacı vardır."
+   },
+   "lv": {
+    "titre": "katru nedēļu jauns mākslinieks",
+    "texte": "katru rītu viena glezna un tās stāsts. dažās dienās tas ir vārds, ko viņi nekad nav dzirdējuši, un tas ir labākais: zinātkārei vajag jaunas durvis."
+   },
+   "pt-BR": {
+    "titre": "um artista novo toda semana",
+    "texte": "toda manhã, uma pintura e a sua história. em alguns dias é um nome que eles nunca tinham ouvido, e essa é a melhor parte: a curiosidade precisa de portas novas."
+   },
+   "sk": {
+    "titre": "každý týždeň nový umelec",
+    "texte": "každé ráno jeden obraz a jeho príbeh. niekedy je to meno, o ktorom nikdy nepočuli, a to je na tom najlepšie: zvedavosť potrebuje nové dvere."
+   },
+   "cs": {
+    "titre": "každý týden nový umělec",
+    "texte": "každé ráno jeden obraz a jeho příběh. někdy je to jméno, o kterém nikdy neslyšeli, a to je na tom nejlepší: zvědavost potřebuje nové dveře."
+   },
+   "hr": {
+    "titre": "novi umjetnik svaki tjedan",
+    "texte": "svako jutro jedna slika i njezina priča. nekih dana to je ime za koje nikad nisu čuli, i to je najbolji dio: znatiželji trebaju nova vrata."
+   },
+   "lt": {
+    "titre": "kas savaitę naujas menininkas",
+    "texte": "kiekvieną rytą vienas paveikslas ir jo istorija. kai kuriomis dienomis tai vardas, kurio jie niekada nebuvo girdėję, ir tai geriausia dalis: smalsumui reikia naujų durų."
+   },
+   "pl": {
+    "titre": "co tydzień nowy artysta",
+    "texte": "każdego ranka jeden obraz i jego historia. czasem to nazwisko, którego nigdy nie słyszeli, i to jest najlepsze: ciekawość potrzebuje nowych drzwi."
+   }
+  }
+ ]
+}

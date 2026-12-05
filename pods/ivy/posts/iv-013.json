@@ -1,0 +1,557 @@
+{
+ "id": "iv-013",
+ "theme": "elegante",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7689277465910545671",
+  "vues": 35100,
+  "publie_le": "2026-09-25",
+  "accroche": "5 Habilidades que pueden cambiar tus conversaciones"
+ },
+ "titre": {
+  "es": "5 Cosas que hacen las personas cultas sin darse cuenta",
+  "en": "5 Things cultured people do without realising",
+  "sr": "5 stvari koje obrazovani ljudi rade a da nisu svesni",
+  "hu": "5 dolog, amit a művelt emberek észrevétlenül csinálnak",
+  "it": "5 cose che le persone colte fanno senza accorgersene",
+  "ro": "5 lucruri pe care oamenii culți le fac fără să-și dea seama",
+  "de": "5 Dinge, die gebildete Menschen tun, ohne es zu merken"
+ },
+ "legendes": {
+  "es": "La cultura también es una forma de mirar el mundo 📚✨ #cultura #curiosidad #habitos #aprender #fyp",
+  "en": "Culture is also a way of looking at the world 📚✨ #culture #curiosity #habits #learning #fyp",
+  "sr": "Kultura je i način da gledaš svet 📚✨ #kultura #radoznalost #navike #učenje #fyp",
+  "hu": "A műveltség egy módja is annak, ahogy a világot nézed 📚✨ #kultúra #kíváncsiság #szokások #tanulás #fyp",
+  "it": "La cultura è anche un modo di guardare il mondo 📚✨ #cultura #curiosità #abitudini #imparare #fyp",
+  "ro": "Cultura e și un fel de a privi lumea 📚✨ #cultura #curiozitate #obiceiuri #invatare #fyp",
+  "de": "Bildung ist auch eine Art, die Welt zu sehen 📚✨ #bildung #neugier #gewohnheiten #lernen #fyp"
+ },
+ "musique": {
+  "titre": "ecoute cherie",
+  "url": "https://www.tiktok.com/music/ecoute-cherie-7066841102959266566"
+ },
+ "notes": "Full test : accroche neuve « 5 Cosas que hacen las personas cultas sin darse cuenta », au format elegante de sa famille « 5 Habilidades… » (35,1 k). Habitudes à nous (demander pourquoi, lire les classiques, reconnaître des tableaux, voyager curieux, admettre ce qu’on ne sait pas), jamais ses compétences (dont écouter). Artura au point 3 sur 5, logo au rendu. Fait : Joan of Arc de Jules Bastien-Lepage (1879, Met 435621) montre Jeanne dans le jardin de ses parents à Domrémy, au moment où elle entend les voix des saints, peints translucides derrière elle (notice du Met). Objets du Met détourés sans IA, repris de nos posts. 7 langues traduites à la main (5/12).",
+ "oeuvres": {
+  "images/objets/pliages.png": {
+   "musee": "The Met",
+   "id": "78428",
+   "titre": "Models of Paper Folding (Origata tehon)",
+   "artiste": "",
+   "date": "1697",
+   "url": "https://www.metmuseum.org/art/collection/search/78428"
+  },
+  "images/objets/boite-couture.png": {
+   "musee": "The Met",
+   "id": "7404",
+   "titre": "Sewing Box",
+   "artiste": "",
+   "date": "ca. 1840",
+   "url": "https://www.metmuseum.org/art/collection/search/7404"
+  },
+  "images/objets/oiseau-paradis.png": {
+   "musee": "The Met",
+   "id": "206504",
+   "titre": "Bird of paradise (quetzal) (one of a pair)",
+   "artiste": "Meissen Manufactory",
+   "date": "1733",
+   "url": "https://www.metmuseum.org/art/collection/search/206504"
+  },
+  "images/objets/diderot.png": {
+   "musee": "The Met",
+   "id": "205719",
+   "titre": "Denis Diderot (1713–1784)",
+   "artiste": "Jean Antoine Houdon",
+   "date": "1773",
+   "url": "https://www.metmuseum.org/art/collection/search/205719"
+  },
+  "images/objets/athena-chouette.png": {
+   "musee": "The Met",
+   "id": "254648",
+   "titre": "Bronze statuette of Athena flying her owl",
+   "artiste": "",
+   "date": "ca. 460 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/254648"
+  },
+  "images/oeuvres/jeanne-arc.jpg": {
+   "musee": "The Met",
+   "id": "435621",
+   "titre": "Joan of Arc",
+   "artiste": "Jules Bastien-Lepage",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/435621"
+  },
+  "images/objets/flacon-parfum.png": {
+   "musee": "The Met",
+   "id": "204953",
+   "titre": "Perfume bottle",
+   "artiste": "Jasper Fysher",
+   "date": "foot 1577/78, body ca. 1585",
+   "url": "https://www.metmuseum.org/art/collection/search/204953"
+  },
+  "images/objets/buste-femme.png": {
+   "musee": "The Met",
+   "id": "250701",
+   "titre": "Marble bust of a woman",
+   "artiste": "",
+   "date": "mid–3rd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/250701"
+  },
+  "images/objets/chouette-2.png": {
+   "musee": "The Met",
+   "id": "202557",
+   "titre": "Owl",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "1753–58",
+   "url": "https://www.metmuseum.org/art/collection/search/202557"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/pliages.png",
+     "x": -40,
+     "y": 30,
+     "l": 380,
+     "rot": -10
+    },
+    {
+     "image": "images/objets/boite-couture.png",
+     "x": 30,
+     "y": 1030,
+     "l": 300,
+     "rot": -5
+    },
+    {
+     "image": "images/objets/oiseau-paradis.png",
+     "x": 790,
+     "y": 920,
+     "l": 240
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    }
+   ],
+   "es": {
+    "numero": "5",
+    "lignes": [
+     "# Cosas",
+     "que hacen las personas",
+     "~ cultas",
+     "sin darse",
+     "# Cuenta"
+    ]
+   },
+   "en": {
+    "numero": "5",
+    "lignes": [
+     "# Things",
+     "~ cultured",
+     "people do",
+     "without",
+     "# Realising"
+    ]
+   },
+   "sr": {
+    "numero": "5",
+    "lignes": [
+     "# Stvari",
+     "koje rade",
+     "~ obrazovani",
+     "ljudi a da nisu",
+     "# Svesni"
+    ]
+   },
+   "hu": {
+    "numero": "5",
+    "lignes": [
+     "# Dolog,",
+     "amit a",
+     "~ művelt",
+     "emberek észrevétlenül",
+     "# Csinálnak"
+    ]
+   },
+   "it": {
+    "numero": "5",
+    "lignes": [
+     "# Cose",
+     "che le persone",
+     "~ colte",
+     "fanno senza",
+     "# Accorgersene"
+    ]
+   },
+   "ro": {
+    "numero": "5",
+    "lignes": [
+     "# Lucruri",
+     "pe care oamenii",
+     "~ culți",
+     "le fac fără",
+     "# Să-și dea seama"
+    ]
+   },
+   "de": {
+    "numero": "5",
+    "lignes": [
+     "# Dinge,",
+     "die",
+     "~ gebildete",
+     "Menschen tun, ohne",
+     "# Es zu merken"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/diderot.png",
+     "x": 760,
+     "y": 700,
+     "l": 260
+    }
+   ],
+   "es": {
+    "titre": "Preguntan el\nPORQUÉ",
+    "chapo": "No se quedan con la primera respuesta",
+    "texte": "Ante una noticia o un dato curioso, buscan **de dónde viene**: así aprenden algo cada día."
+   },
+   "en": {
+    "titre": "They ask\nWHY",
+    "chapo": "They don't settle for the first answer",
+    "texte": "When they hear some news or a fun fact, they look up **where it comes from**: that's how they learn something every day."
+   },
+   "sr": {
+    "titre": "Pitaju\nZAŠTO",
+    "chapo": "Ne zadovoljavaju se prvim odgovorom",
+    "texte": "Kad čuju vest ili zanimljivost, traže **odakle potiče**: tako svaki dan nauče nešto novo."
+   },
+   "hu": {
+    "titre": "Megkérdezik,\nMIÉRT",
+    "chapo": "Nem érik be az első válasszal",
+    "texte": "Ha hallanak egy hírt vagy érdekességet, utánanéznek, **honnan ered**: így minden nap tanulnak valamit."
+   },
+   "it": {
+    "titre": "Chiedono il\nPERCHÉ",
+    "chapo": "Non si fermano alla prima risposta",
+    "texte": "Davanti a una notizia o a una curiosità, cercano **da dove viene**: così imparano qualcosa ogni giorno."
+   },
+   "ro": {
+    "titre": "Întreabă\nDE CE",
+    "chapo": "Nu se mulțumesc cu primul răspuns",
+    "texte": "Când aud o știre sau o curiozitate, caută **de unde vine**: așa învață ceva în fiecare zi."
+   },
+   "de": {
+    "titre": "Sie fragen\nWARUM",
+    "chapo": "Die erste Antwort reicht ihnen nicht",
+    "texte": "Bei einer Nachricht oder einem Fun Fact suchen sie, **woher er kommt**: So lernen sie jeden Tag etwas."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/athena-chouette.png",
+     "x": 790,
+     "y": 640,
+     "l": 230,
+     "rot": 3
+    }
+   ],
+   "es": {
+    "titre": "Leen a los\nCLÁSICOS",
+    "chapo": "Aunque sea poco a poco",
+    "texte": "Un capítulo de **La Odisea** o del **Quijote** de vez en cuando les da referencias para toda la vida."
+   },
+   "en": {
+    "titre": "They read\nTHE CLASSICS",
+    "chapo": "Even just a little at a time",
+    "texte": "A chapter of **The Odyssey** or **Don Quixote** now and then gives them references for life."
+   },
+   "sr": {
+    "titre": "Čitaju\nKLASIKE",
+    "chapo": "Makar malo po malo",
+    "texte": "Poglavlje **Odiseje** ili **Don Kihota** s vremena na vreme daje im reference za ceo život."
+   },
+   "hu": {
+    "titre": "Olvassák a\nKLASSZIKUSOKAT",
+    "chapo": "Akár csak apránként",
+    "texte": "Néha egy fejezet az **Odüsszeiából** vagy a **Don Quijotéból** egy életre szóló utalásokat ad nekik."
+   },
+   "it": {
+    "titre": "Leggono i\nCLASSICI",
+    "chapo": "Anche solo un po' alla volta",
+    "texte": "Un capitolo dell'**Odissea** o del **Don Chisciotte** ogni tanto dà loro riferimenti per tutta la vita."
+   },
+   "ro": {
+    "titre": "Citesc\nCLASICII",
+    "chapo": "Chiar și puțin câte puțin",
+    "texte": "Un capitol din **Odiseea** sau din **Don Quijote** din când în când le dă repere pentru toată viața."
+   },
+   "de": {
+    "titre": "Sie lesen\nKLASSIKER",
+    "chapo": "Auch nur Stück für Stück",
+    "texte": "Ab und zu ein Kapitel aus der **Odyssee** oder dem **Don Quijote** gibt ihnen Bezüge fürs ganze Leben."
+   }
+  },
+  {
+   "type": "artura",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/oeuvres/jeanne-arc.jpg",
+     "x": 640,
+     "y": 990,
+     "l": 380,
+     "rot": -3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 790,
+     "y": 470,
+     "l": 180
+    }
+   ],
+   "largeur": {
+    "texte": 600
+   },
+   "es": {
+    "titre": "Reconocen\nCUADROS",
+    "chapo": "Y saben contar su historia",
+    "texte": "Saben que **Bastien-Lepage** pintó a **Juana de Arco** oyendo voces en el jardín de sus padres. Con **Artura** conoces una obra al día y su historia."
+   },
+   "en": {
+    "titre": "They recognise\nPAINTINGS",
+    "chapo": "And can tell their story",
+    "texte": "They know **Bastien-Lepage** painted **Joan of Arc** hearing voices in her parents' garden. With **Artura** you get to know one artwork a day and its story."
+   },
+   "sr": {
+    "titre": "Prepoznaju\nSLIKE",
+    "chapo": "I znaju njihovu priču",
+    "texte": "Znaju da je **Bastijen-Lepaž** naslikao **Jovanku Orleanku** kako čuje glasove u vrtu roditelja. U aplikaciji **Artura** upoznaješ jedno delo dnevno i njegovu priču."
+   },
+   "hu": {
+    "titre": "Felismerik a\nFESTMÉNYEKET",
+    "chapo": "És tudják a történetüket",
+    "texte": "Tudják, hogy **Bastien-Lepage** úgy festette meg **Jeanne d'Arcot**, ahogy szülei kertjében hangokat hall. Az **Artura** appban naponta megismersz egy művet és a történetét."
+   },
+   "it": {
+    "titre": "Riconoscono i\nQUADRI",
+    "chapo": "E sanno raccontarne la storia",
+    "texte": "Sanno che **Bastien-Lepage** dipinse **Giovanna d'Arco** mentre sente le voci nel giardino dei genitori. Con **Artura** conosci un'opera al giorno e la sua storia."
+   },
+   "ro": {
+    "titre": "Recunosc\nTABLOURI",
+    "chapo": "Și le știu povestea",
+    "texte": "Știu că **Bastien-Lepage** a pictat-o pe **Ioana d'Arc** auzind voci în grădina părinților ei. Cu **Artura** cunoști o operă pe zi și povestea ei."
+   },
+   "de": {
+    "titre": "Sie erkennen\nGEMÄLDE",
+    "chapo": "Und kennen ihre Geschichte",
+    "texte": "Sie wissen, dass **Bastien-Lepage** **Jeanne d'Arc** malte, wie sie im Garten ihrer Eltern Stimmen hört. Mit **Artura** lernst du jeden Tag ein Werk und seine Geschichte kennen."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/flacon-parfum.png",
+     "x": 780,
+     "y": 700,
+     "l": 240,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "titre": "Viajan con\nCURIOSIDAD",
+    "chapo": "No solo por las fotos",
+    "texte": "Antes de un viaje leen un poco sobre el lugar: un **museo**, una **leyenda**, un plato típico."
+   },
+   "en": {
+    "titre": "They travel with\nCURIOSITY",
+    "chapo": "Not just for the photos",
+    "texte": "Before a trip they read a little about the place: a **museum**, a **legend**, a local dish."
+   },
+   "sr": {
+    "titre": "Putuju s\nRADOZNALOŠĆU",
+    "chapo": "Ne samo zbog fotografija",
+    "texte": "Pre puta pročitaju ponešto o mestu: neki **muzej**, neku **legendu**, tipično jelo."
+   },
+   "hu": {
+    "titre": "Kíváncsian\nUTAZNAK",
+    "chapo": "Nem csak a fotókért",
+    "texte": "Egy utazás előtt olvasnak a helyről: egy **múzeumról**, egy **legendáról**, egy helyi ételről."
+   },
+   "it": {
+    "titre": "Viaggiano con\nCURIOSITÀ",
+    "chapo": "Non solo per le foto",
+    "texte": "Prima di un viaggio leggono qualcosa sul posto: un **museo**, una **leggenda**, un piatto tipico."
+   },
+   "ro": {
+    "titre": "Călătoresc cu\nCURIOZITATE",
+    "chapo": "Nu doar pentru poze",
+    "texte": "Înainte de o călătorie citesc puțin despre loc: un **muzeu**, o **legendă**, un fel de mâncare tipic."
+   },
+   "de": {
+    "titre": "Sie reisen\nNEUGIERIG",
+    "chapo": "Nicht nur für die Fotos",
+    "texte": "Vor einer Reise lesen sie ein bisschen über den Ort: ein **Museum**, eine **Legende**, ein typisches Gericht."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/buste-femme.png",
+     "x": 730,
+     "y": 740,
+     "l": 320
+    }
+   ],
+   "es": {
+    "titre": "Admiten que\nNO SABEN",
+    "chapo": "Y les despierta curiosidad",
+    "texte": "Decir «**no lo sé, cuéntame**» no les da vergüenza: es su forma favorita de aprender."
+   },
+   "en": {
+    "titre": "They admit\nNOT KNOWING",
+    "chapo": "And it makes them curious",
+    "texte": "Saying «**I don't know, tell me**» doesn't embarrass them: it's their favourite way to learn."
+   },
+   "sr": {
+    "titre": "Priznaju da\nNE ZNAJU",
+    "chapo": "I to ih čini radoznalim",
+    "texte": "Ne stide se da kažu «**ne znam, ispričaj mi**»: to im je omiljeni način da uče."
+   },
+   "hu": {
+    "titre": "Bevallják, ha\nNEM TUDJÁK",
+    "chapo": "És ez kíváncsivá teszi őket",
+    "texte": "Nem szégyellik kimondani: «**nem tudom, meséld el**». Így tanulnak a legszívesebben."
+   },
+   "it": {
+    "titre": "Ammettono di\nNON SAPERE",
+    "chapo": "E li incuriosisce",
+    "texte": "Dire «**non lo so, raccontami**» non li imbarazza: è il loro modo preferito di imparare."
+   },
+   "ro": {
+    "titre": "Recunosc\nCE NU ȘTIU",
+    "chapo": "Și asta îi face curioși",
+    "texte": "Să spună «**nu știu, povestește-mi**» nu-i rușinează: e felul lor preferat de a învăța."
+   },
+   "de": {
+    "titre": "Sie geben\nLÜCKEN ZU",
+    "chapo": "Und werden neugierig",
+    "texte": "«**Weiß ich nicht, erzähl mal**» zu sagen ist ihnen nicht peinlich: So lernen sie am liebsten."
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/chouette-2.png",
+     "x": 770,
+     "y": 760,
+     "l": 210,
+     "rot": 4
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    },
+    {
+     "type": "etincelles",
+     "x": 150,
+     "y": 1080,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "lignes": [
+     "La cultura no se presume, se {COMPARTE}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Culture isn't for showing off, it's for {SHARING}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Kulturom se ne hvališ, ona se {DELI}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A műveltséggel nem dicsekszünk, hanem {MEGOSZTJUK}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "La cultura non si ostenta, si {CONDIVIDE}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Cultura nu se etalează, se {ÎMPARTE}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Bildung zeigt man nicht an, man {TEILT} sie"
+    ]
+   }
+  }
+ ]
+}

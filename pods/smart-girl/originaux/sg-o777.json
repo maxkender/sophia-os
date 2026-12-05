@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o777",
+ "type_bleo": "full_test",
+ "titre": "the surprising history of skiing #skiing #winter #history #smartgirl #alps",
+ "musique_titre": "salvatore",
+ "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Full test 13/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« skiing » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the surprising history of skiing » (retenue : de saison), « ski trip tips » (écartée : conseil), « winter sports » (écartée : vague). Faits vérifiés : des gravures rupestres de skieurs en Norvège (plusieurs millénaires), un vieux ski retrouvé en Suède (environ 5 000 ans), les soldats norvégiens à ski, le premier téléski moderne à Davos (1934), les premiers Jeux olympiques d'hiver à Chamonix (1924). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "791756f6",
+   "texte_overlay": "the surprising history of skiing",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "dbf2ed07",
+   "texte_overlay": "thousands of years old\n\nskiers carved on rocks in norway.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "62540fba",
+   "texte_overlay": "one ski found in sweden\n\nabout 5,000 years old.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "d6b6d56b",
+   "texte_overlay": "first, a way to travel\n\nthen soldiers trained on skis.",
+   "texte_sophia": "skiing was first a way to travel. i read it on\nan app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "16abdbe5",
+   "texte_overlay": "1924\n\nthe first winter olympics, chamonix.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "63a06b2f",
+   "texte_overlay": "1934\n\nthe first modern ski lift, davos.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "433b55cc",
+   "texte_overlay": "save this for your ski trip",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

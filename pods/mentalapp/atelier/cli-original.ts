@@ -68,7 +68,8 @@ writeFileSync(`sortie/apercus/${id}.jpg`, await planche.encode("jpeg", 85));
 console.log(`${id} : sortie/originaux/${id}/ · planche sortie/apercus/${id}.jpg`);
 
 if (essai || deposer) {
-  if (!decks[LANGUE_SOURCE]) throw new Error(`pas de deck en ${LANGUE_SOURCE} (langue source) : rien déposé`);
+  // Rattrapage (npm run boite) : des langues en plus d'un post déjà validé, sans la langue source.
+  if (!decks[LANGUE_SOURCE] && !langues.length) throw new Error(`pas de deck à déposer`);
   const top = [...lireManifeste().posts].sort((a, b) => b.vues - a.vues)[0];
   const corps = {
     action: "deposer",

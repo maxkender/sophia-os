@@ -1,0 +1,1150 @@
+{
+ "id": "rn-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7711536352944295201",
+  "vues": 105300,
+  "publie_le": "2026-11-24",
+  "accroche": "healthy food inspo"
+ },
+ "titre": {
+  "en": "healthy food inspo",
+  "hu": "egészséges ételek inspiráció",
+  "sr": "inspiracija za zdravu hranu",
+  "it": "ispirazione cibo sano",
+  "ro": "inspirație mâncare sănătoasă",
+  "pt-BR": "inspiração de comida saudável",
+  "tr": "sağlıklı beslenme ilhamı"
+ },
+ "legendes": {
+  "en": "#healthy #foodinspo #healthycooking",
+  "hu": "#egészséges #ételinspiráció #egészségesfőzés",
+  "sr": "#zdravo #inspiracijazahranu #zdravokuvanje",
+  "it": "#sano #ispirazionecibo #cucinasana",
+  "ro": "#sanatos #inspiratiemancare #gatitsanatos",
+  "pt-BR": "#saudavel #inspiracaodecomida #cozinhasaudavel",
+  "tr": "#sağlıklı #yemekilhamı #sağlıklıyemek"
+ },
+ "musique": {
+  "titre": "son original - UFCMADNESS",
+  "url": "https://www.tiktok.com/music/son-original-UFCMADNESS-7520643260239432470"
+ },
+ "notes": "Remake de son post « healthy food inspo » (105,3 k vues, 24/11) : la couverture en trois photos (tapis de course, ventre, tartines d'avocat) puis quatre plats, une phrase en gras par slide et ses ingrédients en vignettes. SANS IA : ses 5 slides au pixel près, ses textes effacés par retouche et réécrits en Figtree Bold / TikTok Sans dans les 7 langues ; la petite marque verticale du tapis de course du milieu effacée. Slide 6 AJOUTÉE : la page Calyra de rn-001 (vraie capture, libellés traduits, « How I track it », le logo en vignette).",
+ "images": {
+  "images/source/7711536352944295201/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711536352944295201",
+   "slide": 1
+  },
+  "images/source/7711536352944295201/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711536352944295201",
+   "slide": 2
+  },
+  "images/source/7711536352944295201/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711536352944295201",
+   "slide": 3
+  },
+  "images/source/7711536352944295201/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711536352944295201",
+   "slide": 4
+  },
+  "images/source/7711536352944295201/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711536352944295201",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7711536352944295201/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      437,
+      858,
+      200,
+      212
+     ],
+     "ecrire": [
+      449,
+      871,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 50.7,
+     "pas": 1.24
+    }
+   ],
+   "en": {
+    "couv": "healthy\nfood\ninspo"
+   },
+   "hu": {
+    "couv": "egészséges\nételek\ninspiráció"
+   },
+   "sr": {
+    "couv": "inspiracija\nza zdravu\nhranu"
+   },
+   "it": {
+    "couv": "ispirazione\ncibo\nsano"
+   },
+   "ro": {
+    "couv": "inspirație\nmâncare\nsănătoasă"
+   },
+   "pt-BR": {
+    "couv": "inspiração\nde comida\nsaudável"
+   },
+   "tr": {
+    "couv": "sağlıklı\nbeslenme\nilhamı"
+   }
+  },
+  {
+   "image": "images/source/7711536352944295201/2.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      85,
+      1101,
+      914,
+      148
+     ],
+     "ecrire": [
+      52,
+      1112,
+      980,
+      146
+     ],
+     "taille": 62,
+     "pas": 1.08,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      129,
+      1492,
+      156,
+      52
+     ],
+     "ecrire": [
+      47,
+      1503,
+      320,
+      96
+     ],
+     "taille": 41,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      447,
+      1495,
+      191,
+      56
+     ],
+     "ecrire": [
+      382,
+      1503,
+      320,
+      96
+     ],
+     "taille": 41,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      738,
+      1492,
+      277,
+      60
+     ],
+     "ecrire": [
+      716,
+      1503,
+      320,
+      96
+     ],
+     "taille": 41,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      171,
+      1787,
+      77,
+      54
+     ],
+     "ecrire": [
+      49,
+      1798,
+      320,
+      96
+     ],
+     "taille": 41,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      472,
+      1787,
+      139,
+      54
+     ],
+     "ecrire": [
+      381,
+      1798,
+      320,
+      96
+     ],
+     "taille": 41,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      788,
+      1787,
+      177,
+      54
+     ],
+     "ecrire": [
+      716,
+      1798,
+      320,
+      96
+     ],
+     "taille": 41,
+     "pas": 1.02,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "s": "Salmon with creamy dill sauce\nand roasted potato fries.",
+    "e1": "salmon",
+    "e2": "potatoes",
+    "e3": "Greek yogurt",
+    "e4": "dill",
+    "e5": "lemon",
+    "e6": "olive oil"
+   },
+   "hu": {
+    "s": "Lazac krémes kapros szósszal és sült hasábburgonyával.",
+    "e1": "lazac",
+    "e2": "burgonya",
+    "e3": "görög joghurt",
+    "e4": "kapor",
+    "e5": "citrom",
+    "e6": "olívaolaj"
+   },
+   "sr": {
+    "s": "Losos u kremastom sosu od mirođije i pečeni krompirići.",
+    "e1": "losos",
+    "e2": "krompir",
+    "e3": "grčki jogurt",
+    "e4": "mirođija",
+    "e5": "limun",
+    "e6": "maslinovo ulje"
+   },
+   "it": {
+    "s": "Salmone con salsa cremosa all’aneto e patatine al forno.",
+    "e1": "salmone",
+    "e2": "patate",
+    "e3": "yogurt greco",
+    "e4": "aneto",
+    "e5": "limone",
+    "e6": "olio d’oliva"
+   },
+   "ro": {
+    "s": "Somon cu sos cremos de mărar și cartofi la cuptor.",
+    "e1": "somon",
+    "e2": "cartofi",
+    "e3": "iaurt grecesc",
+    "e4": "mărar",
+    "e5": "lămâie",
+    "e6": "ulei de măsline"
+   },
+   "pt-BR": {
+    "s": "Salmão com molho cremoso de endro e batatas assadas.",
+    "e1": "salmão",
+    "e2": "batatas",
+    "e3": "iogurte grego",
+    "e4": "endro",
+    "e5": "limão",
+    "e6": "azeite"
+   },
+   "tr": {
+    "s": "Kremalı dereotu soslu somon ve fırında patates.",
+    "e1": "somon",
+    "e2": "patates",
+    "e3": "süzme yoğurt",
+    "e4": "dereotu",
+    "e5": "limon",
+    "e6": "zeytinyağı"
+   }
+  },
+  {
+   "image": "images/source/7711536352944295201/3.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      72,
+      1185,
+      936,
+      88
+     ],
+     "ecrire": [
+      50,
+      1196,
+      980,
+      164
+     ],
+     "taille": 70,
+     "pas": 1.08,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      89,
+      1533,
+      264,
+      63
+     ],
+     "ecrire": [
+      61,
+      1544,
+      320,
+      103
+     ],
+     "taille": 44,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      508,
+      1543,
+      115,
+      53
+     ],
+     "ecrire": [
+      405,
+      1544,
+      320,
+      103
+     ],
+     "taille": 44,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      801,
+      1533,
+      174,
+      54
+     ],
+     "ecrire": [
+      728,
+      1544,
+      320,
+      103
+     ],
+     "taille": 44,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      317,
+      1792,
+      90,
+      54
+     ],
+     "ecrire": [
+      202,
+      1803,
+      320,
+      103
+     ],
+     "taille": 44,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      627,
+      1802,
+      164,
+      53
+     ],
+     "ecrire": [
+      549,
+      1803,
+      320,
+      103
+     ],
+     "taille": 44,
+     "pas": 1.02,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "s": "Green beans with fried eggs.",
+    "e1": "green beans",
+    "e2": "eggs",
+    "e3": "olive oil",
+    "e4": "salt",
+    "e5": "pepper"
+   },
+   "hu": {
+    "s": "Zöldbab tükörtojással.",
+    "e1": "zöldbab",
+    "e2": "tojás",
+    "e3": "olívaolaj",
+    "e4": "só",
+    "e5": "bors"
+   },
+   "sr": {
+    "s": "Boranija sa jajima na oko.",
+    "e1": "boranija",
+    "e2": "jaja",
+    "e3": "maslinovo ulje",
+    "e4": "so",
+    "e5": "biber"
+   },
+   "it": {
+    "s": "Fagiolini con uova all’occhio di bue.",
+    "e1": "fagiolini",
+    "e2": "uova",
+    "e3": "olio d’oliva",
+    "e4": "sale",
+    "e5": "pepe"
+   },
+   "ro": {
+    "s": "Fasole verde cu ouă ochiuri.",
+    "e1": "fasole verde",
+    "e2": "ouă",
+    "e3": "ulei de măsline",
+    "e4": "sare",
+    "e5": "piper"
+   },
+   "pt-BR": {
+    "s": "Vagem com ovos fritos.",
+    "e1": "vagem",
+    "e2": "ovos",
+    "e3": "azeite",
+    "e4": "sal",
+    "e5": "pimenta"
+   },
+   "tr": {
+    "s": "Yumurtalı taze fasulye.",
+    "e1": "taze fasulye",
+    "e2": "yumurta",
+    "e3": "zeytinyağı",
+    "e4": "tuz",
+    "e5": "karabiber"
+   }
+  },
+  {
+   "image": "images/source/7711536352944295201/4.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      115,
+      1036,
+      852,
+      143
+     ],
+     "ecrire": [
+      51,
+      1047,
+      980,
+      139
+     ],
+     "taille": 59,
+     "pas": 1.085,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      125,
+      1428,
+      155,
+      47
+     ],
+     "ecrire": [
+      42,
+      1436,
+      320,
+      92
+     ],
+     "taille": 41,
+     "pas": 0.92,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      478,
+      1434,
+      130,
+      42
+     ],
+     "ecrire": [
+      383,
+      1436,
+      320,
+      92
+     ],
+     "taille": 41,
+     "pas": 0.92,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      819,
+      1425,
+      122,
+      51
+     ],
+     "ecrire": [
+      720,
+      1436,
+      320,
+      92
+     ],
+     "taille": 41,
+     "pas": 0.92,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      121,
+      1730,
+      169,
+      88
+     ],
+     "ecrire": [
+      45,
+      1741,
+      320,
+      92
+     ],
+     "taille": 41,
+     "pas": 0.92,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      466,
+      1730,
+      156,
+      51
+     ],
+     "ecrire": [
+      384,
+      1741,
+      320,
+      92
+     ],
+     "taille": 41,
+     "pas": 0.92,
+     "graisse": 700
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      811,
+      1731,
+      149,
+      95
+     ],
+     "ecrire": [
+      725,
+      1741,
+      320,
+      92
+     ],
+     "taille": 41,
+     "pas": 0.92,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "s": "Creamy tomato soup\nwith grilled cheese sandwich.",
+    "e1": "tomato",
+    "e2": "cream",
+    "e3": "bread",
+    "e4": "cheddar\ncheese",
+    "e5": "olive oil",
+    "e6": "salt &\npepper"
+   },
+   "hu": {
+    "s": "Krémes paradicsomleves grillezett sajtos szendviccsel.",
+    "e1": "paradicsom",
+    "e2": "tejszín",
+    "e3": "kenyér",
+    "e4": "cheddar\nsajt",
+    "e5": "olívaolaj",
+    "e6": "só és\nbors"
+   },
+   "sr": {
+    "s": "Kremasta čorba od paradajza sa tostiranim sendvičem sa sirom.",
+    "e1": "paradajz",
+    "e2": "slatka\npavlaka",
+    "e3": "hleb",
+    "e4": "čedar\nsir",
+    "e5": "maslinovo\nulje",
+    "e6": "so i\nbiber"
+   },
+   "it": {
+    "s": "Crema di pomodoro con toast al formaggio.",
+    "e1": "pomodoro",
+    "e2": "panna",
+    "e3": "pane",
+    "e4": "cheddar",
+    "e5": "olio d’oliva",
+    "e6": "sale e\npepe"
+   },
+   "ro": {
+    "s": "Supă cremă de roșii cu sandviș cald cu brânză.",
+    "e1": "roșii",
+    "e2": "smântână",
+    "e3": "pâine",
+    "e4": "brânză\ncheddar",
+    "e5": "ulei de\nmăsline",
+    "e6": "sare și\npiper"
+   },
+   "pt-BR": {
+    "s": "Sopa cremosa de tomate com misto quente.",
+    "e1": "tomate",
+    "e2": "creme de\nleite",
+    "e3": "pão",
+    "e4": "queijo\ncheddar",
+    "e5": "azeite",
+    "e6": "sal e\npimenta"
+   },
+   "tr": {
+    "s": "Kremalı domates çorbası ve kaşarlı tost.",
+    "e1": "domates",
+    "e2": "krema",
+    "e3": "ekmek",
+    "e4": "çedar\npeyniri",
+    "e5": "zeytinyağı",
+    "e6": "tuz ve\nkarabiber"
+   }
+  },
+  {
+   "image": "images/source/7711536352944295201/5.jpg",
+   "zones": [
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      68,
+      1088,
+      950,
+      133
+     ],
+     "ecrire": [
+      53,
+      1099,
+      980,
+      131
+     ],
+     "taille": 55,
+     "pas": 1.09,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      134,
+      1475,
+      155,
+      51
+     ],
+     "ecrire": [
+      51,
+      1486,
+      320,
+      99
+     ],
+     "taille": 42,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      471,
+      1478,
+      146,
+      96
+     ],
+     "ecrire": [
+      384,
+      1486,
+      320,
+      99
+     ],
+     "taille": 42,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      802,
+      1475,
+      149,
+      100
+     ],
+     "ecrire": [
+      716,
+      1486,
+      320,
+      99
+     ],
+     "taille": 42,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      90,
+      1794,
+      159,
+      48
+     ],
+     "ecrire": [
+      47,
+      1801,
+      245,
+      99
+     ],
+     "taille": 42,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      358,
+      1790,
+      125,
+      52
+     ],
+     "ecrire": [
+      298,
+      1801,
+      245,
+      99
+     ],
+     "taille": 42,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e6",
+     "type": "etiquette",
+     "box": [
+      597,
+      1790,
+      165,
+      52
+     ],
+     "ecrire": [
+      557,
+      1801,
+      245,
+      99
+     ],
+     "taille": 42,
+     "pas": 1.02,
+     "graisse": 700
+    },
+    {
+     "id": "e7",
+     "type": "etiquette",
+     "box": [
+      853,
+      1790,
+      166,
+      52
+     ],
+     "ecrire": [
+      813,
+      1801,
+      245,
+      99
+     ],
+     "taille": 42,
+     "pas": 1.02,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "s": "Grilled salmon with collard greens,\nsweet potato, and tomato salad.",
+    "e1": "salmon",
+    "e2": "sweet\npotato",
+    "e3": "collard\ngreens",
+    "e4": "tomato",
+    "e5": "onion",
+    "e6": "cilantro",
+    "e7": "olive oil"
+   },
+   "hu": {
+    "s": "Grillezett lazac leveles kellel, édesburgonyával és paradicsomsalátával.",
+    "e1": "lazac",
+    "e2": "édes-\nburgonya",
+    "e3": "leveles\nkel",
+    "e4": "paradicsom",
+    "e5": "hagyma",
+    "e6": "koriander",
+    "e7": "olívaolaj"
+   },
+   "sr": {
+    "s": "Grilovani losos sa raštanom, batatom i salatom od paradajza.",
+    "e1": "losos",
+    "e2": "batat",
+    "e3": "raštan",
+    "e4": "paradajz",
+    "e5": "crni luk",
+    "e6": "korijander",
+    "e7": "maslinovo\nulje"
+   },
+   "it": {
+    "s": "Salmone alla griglia con cavolo verde, patata dolce e insalata di pomodori.",
+    "e1": "salmone",
+    "e2": "patata\ndolce",
+    "e3": "cavolo\nverde",
+    "e4": "pomodoro",
+    "e5": "cipolla",
+    "e6": "coriandolo",
+    "e7": "olio\nd’oliva"
+   },
+   "ro": {
+    "s": "Somon la grătar cu varză verde, cartof dulce și salată de roșii.",
+    "e1": "somon",
+    "e2": "cartof\ndulce",
+    "e3": "varză\nverde",
+    "e4": "roșie",
+    "e5": "ceapă",
+    "e6": "coriandru",
+    "e7": "ulei de\nmăsline"
+   },
+   "pt-BR": {
+    "s": "Salmão grelhado com couve, batata-doce e salada de tomate.",
+    "e1": "salmão",
+    "e2": "batata-\ndoce",
+    "e3": "couve",
+    "e4": "tomate",
+    "e5": "cebola",
+    "e6": "coentro",
+    "e7": "azeite"
+   },
+   "tr": {
+    "s": "Izgara somon, kara lahana, tatlı patates ve domates salatası.",
+    "e1": "somon",
+    "e2": "tatlı\npatates",
+    "e3": "kara\nlahana",
+    "e4": "domates",
+    "e5": "soğan",
+    "e6": "kişniş",
+    "e7": "zeytinyağı"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

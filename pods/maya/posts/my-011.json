@@ -1,0 +1,614 @@
+{
+ "id": "my-011",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7709535686579342614",
+  "vues": 59300,
+  "publie_le": "2026-11-18",
+  "accroche": "Ta taille ne S’AFFINERA PAS tant que tu t’entraîneras comme un homme, fais plutôt ça :"
+ },
+ "titre": {
+  "fr": "Ta taille ne paraîtra PAS plus fine tant que tu ne feras que du cardio",
+  "en": "Your waist WON'T look smaller as long as you only do cardio",
+  "sr": "Struk ti NEĆE izgledati uže dok god radiš samo kardio",
+  "hu": "A derekad NEM fog karcsúbbnak tűnni, amíg csak kardiózol",
+  "it": "La tua vita NON sembrerà più sottile finché farai solo cardio",
+  "ro": "Talia ta NU va părea mai subțire cât timp faci doar cardio",
+  "de": "Deine Taille wirkt NICHT schmaler, solange du nur Cardio machst"
+ },
+ "legendes": {
+  "fr": "garde-la pour ta prochaine séance 💗 #taillefine #gymgirls #conseilsmuscu",
+  "en": "save it for your next session 💗 #snatchedwaist #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening 💗 #uzanstruk #gymgirls #teretana",
+  "hu": "mentsd el a következő edzésedre 💗 #karcsuderek #gymgirls #edzestippek",
+  "it": "salvalo per il prossimo allenamento 💗 #vitasottile #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul antrenament 💗 #taliesubtire #gymgirls #salasport",
+  "de": "speicher es dir für dein nächstes Training 💗 #schmaletaille #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7572094878394469134"
+ },
+ "notes": "Original (03/12) dans sa famille « taille fine » (sa liste « Ta taille ne S’AFFINERA PAS tant que… », 59,3 k vues, 18/11), sur un angle neuf : « tant que tu ne feras que du cardio ». #1 le haut du corps (élévations latérales, rowing, oiseau), #2 la slide Calyra (une phrase neuve, pods/CALYRA.md), #3 le gainage (planche, bird dog, superman) et « à éviter ». Illustrations et couverture de la banque du podz, sans visage ni marque. 7 langues traduites à la main.",
+ "images": {
+  "images/exercices/elevations-laterales.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, standing and doing dumbbell lateral raises, arms raised out to the sides at shoulder height, front view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/rowing-poulie-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, seated at a low cable row machine, pulling the handle to her stomach with a straight back, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "4084c6a2-4623-4e90-ae18-b0a8030d8674"
+  },
+  "images/exercices/oiseau-halteres.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, bent forward at the hips holding light dumbbells, arms opening out to the sides in a reverse fly, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "17595704-7414-4f9b-832f-491d48401f8e"
+  },
+  "images/exercices/planche.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, holding a forearm plank on a pink mat, body in a straight line, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/bird-dog.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, on all fours on a mat, opposite arm and leg extended in a straight line, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "25289008-41b7-4626-adc8-3895986b1b4c"
+  },
+  "images/exercices/superman.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, lying face down on a mat, arms and legs lifted off the floor in a superman hold, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "e6dba595-36db-4bbe-8bb6-9545032a7ddd"
+  },
+  "images/photos/couverture-abdos-b.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "soul_2",
+   "prompt": "Realistic phone photo, mirror selfie in a gym changing area with warm light: a young woman with straight black hair in a low ponytail holds a plain phone in front of her face so her face is completely hidden, wearing a plain solid beige sports bra and plain grey joggers, toned midriff, hand on hip. All clothing plain and unbranded, no lettering, no logos, no text anywhere.",
+   "id": "79c63b0b-5d0b-4ed8-9c0d-62b4b2d9cfa1"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-abdos-b.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Ta taille ne paraîtra PAS plus fine tant que tu ne feras que du cardio, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your waist WON'T look smaller as long as you only do cardio, do this instead:"
+   },
+   "sr": {
+    "texte": "Struk ti NEĆE izgledati uže dok god radiš samo kardio, radije uradi ovo:"
+   },
+   "hu": {
+    "texte": "A derekad NEM fog karcsúbbnak tűnni, amíg csak kardiózol, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "La tua vita NON sembrerà più sottile finché farai solo cardio, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Talia ta NU va părea mai subțire cât timp faci doar cardio, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Deine Taille wirkt NICHT schmaler, solange du nur Cardio machst, mach lieber das:"
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#1",
+   "items": [
+    {
+     "image": "images/exercices/elevations-laterales.jpg"
+    },
+    {
+     "image": "images/exercices/rowing-poulie-assis.jpg"
+    },
+    {
+     "image": "images/exercices/oiseau-halteres.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "haut du corps · des épaules qui affinent la taille",
+    "titre": [
+     "taille",
+     "fine"
+    ],
+    "items": [
+     {
+      "nom": "Élévations latérales",
+      "badge": "3 × 15 reps",
+      "note": "Des épaules plus larges, une taille qui paraît plus fine"
+     },
+     {
+      "nom": "Rowing poulie assis",
+      "badge": "3 × 12 reps",
+      "note": "Serre les omoplates à chaque répétition"
+     },
+     {
+      "nom": "Oiseau haltères",
+      "badge": "3 × 15 reps",
+      "note": "Haltères légers, le dos bien plat"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "upper body · shoulders that make your waist look smaller",
+    "titre": [
+     "snatched",
+     "waist"
+    ],
+    "items": [
+     {
+      "nom": "Lateral raises",
+      "badge": "3 × 15 reps",
+      "note": "Wider shoulders, a waist that looks smaller"
+     },
+     {
+      "nom": "Seated cable row",
+      "badge": "3 × 12 reps",
+      "note": "Squeeze your shoulder blades on every rep"
+     },
+     {
+      "nom": "Reverse fly",
+      "badge": "3 × 15 reps",
+      "note": "Light dumbbells, flat back"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "gornji deo tela · ramena od kojih struk izgleda uži",
+    "titre": [
+     "uzan",
+     "struk"
+    ],
+    "items": [
+     {
+      "nom": "Bočna odručenja",
+      "badge": "3 × 15 pon.",
+      "note": "Šira ramena, struk izgleda uži"
+     },
+     {
+      "nom": "Veslanje na sajli sedeći",
+      "badge": "3 × 12 pon.",
+      "note": "Stegni lopatice u svakom ponavljanju"
+     },
+     {
+      "nom": "Razvlačenje u pretklonu",
+      "badge": "3 × 15 pon.",
+      "note": "Lagane bučice, ravna leđa"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "felsőtest · vállak, amelyektől karcsúbb a derék",
+    "titre": [
+     "karcsú",
+     "derék"
+    ],
+    "items": [
+     {
+      "nom": "Oldalemelés",
+      "badge": "3 × 15 ism.",
+      "note": "Szélesebb váll, karcsúbbnak tűnő derék"
+     },
+     {
+      "nom": "Ülő evezés csigán",
+      "badge": "3 × 12 ism.",
+      "note": "Minden ismétlésnél húzd össze a lapockáid"
+     },
+     {
+      "nom": "Döntött törzsű széttárás",
+      "badge": "3 × 15 ism.",
+      "note": "Könnyű súlyzók, egyenes hát"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "parte alta · spalle che snelliscono la vita",
+    "titre": [
+     "vita",
+     "sottile"
+    ],
+    "items": [
+     {
+      "nom": "Alzate laterali",
+      "badge": "3 × 15 rip.",
+      "note": "Spalle più ampie, una vita che sembra più sottile"
+     },
+     {
+      "nom": "Pulley basso",
+      "badge": "3 × 12 rip.",
+      "note": "Stringi le scapole a ogni ripetizione"
+     },
+     {
+      "nom": "Alzate a busto flesso",
+      "badge": "3 × 15 rip.",
+      "note": "Manubri leggeri, schiena dritta"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "partea de sus · umeri care subțiază talia",
+    "titre": [
+     "talie",
+     "subțire"
+    ],
+    "items": [
+     {
+      "nom": "Ridicări laterale",
+      "badge": "3 × 15 rep.",
+      "note": "Umeri mai lați, o talie care pare mai subțire"
+     },
+     {
+      "nom": "Ramat la scripete",
+      "badge": "3 × 12 rep.",
+      "note": "Strânge omoplații la fiecare repetare"
+     },
+     {
+      "nom": "Fluturări din aplecat",
+      "badge": "3 × 15 rep.",
+      "note": "Gantere ușoare, spatele drept"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Oberkörper · Schultern, die die Taille schmaler wirken lassen",
+    "titre": [
+     "schmale",
+     "taille"
+    ],
+    "items": [
+     {
+      "nom": "Seitheben",
+      "badge": "3 × 15 Wdh.",
+      "note": "Breitere Schultern, die Taille wirkt schmaler"
+     },
+     {
+      "nom": "Rudern am Kabelzug",
+      "badge": "3 × 12 Wdh.",
+      "note": "Schulterblätter bei jeder Wdh. zusammenziehen"
+     },
+     {
+      "nom": "Reverse Flys vorgebeugt",
+      "badge": "3 × 15 Wdh.",
+      "note": "Leichte Kurzhanteln, gerader Rücken"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "marque": "#2",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Le cardio n’est pas l’ennemi, mais c’est le muscle qui dessine ta silhouette : des protéines à chaque repas, des assiettes qui te rassasient. Je prends mes repas en photo sur **l’appli Calyra** pour voir d’un coup d’œil mes protéines et mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Cardio isn’t the enemy, but muscle is what shapes your figure: protein at every meal, plates that keep you full. I snap my meals on **the Calyra app** to see my protein and macros at a glance.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Kardio nije neprijatelj, ali mišić oblikuje figuru: proteini u svakom obroku, tanjiri koji te zasite. Slikam obroke u **aplikaciji Calyra** da odmah vidim proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A kardió nem ellenség, de az izom formálja az alakod: fehérje minden étkezésnél, laktató tányérok. Lefotózom az étkezéseimet a **Calyra alkalmazásban**, és egy pillantással látom a fehérjét és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Il cardio non è il nemico, ma è il muscolo a disegnare la figura: proteine a ogni pasto, piatti che saziano. Fotografo i pasti con **l’app Calyra** per vedere subito proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Cardioul nu e dușmanul, dar mușchiul îți conturează silueta: proteine la fiecare masă, farfurii care te sațiază. Îmi fotografiez mesele în **aplicația Calyra** ca să văd dintr-o privire proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Cardio ist nicht der Feind, aber Muskeln formen deine Figur: Protein zu jeder Mahlzeit, Teller, die satt machen. Ich fotografiere meine Mahlzeiten in der **Calyra-App** und sehe auf einen Blick Protein und Makros.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#3",
+   "items": [
+    {
+     "image": "images/exercices/planche.jpg"
+    },
+    {
+     "image": "images/exercices/bird-dog.jpg"
+    },
+    {
+     "image": "images/exercices/superman.jpg"
+    },
+    {
+     "eviter": true
+    }
+   ],
+   "fr": {
+    "sous_titre": "gainage · un centre solide",
+    "titre": [
+     "taille",
+     "fine"
+    ],
+    "items": [
+     {
+      "nom": "Planche",
+      "badge": "3 × 30-45 sec",
+      "note": "Le corps aligné, ne creuse pas le dos"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 reps / côté",
+      "note": "Bras et jambe opposés, lentement"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 reps",
+      "note": "Bras et jambes décollés, 2 secondes en haut"
+     },
+     {
+      "nom": "À éviter",
+      "badge": "1 h de cardio, rien d’autre",
+      "note": "Garde 2 à 3 séances de renfo par semaine"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "core · a strong midsection",
+    "titre": [
+     "snatched",
+     "waist"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sec",
+      "note": "Body in one line, don’t arch your back"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 reps / side",
+      "note": "Opposite arm and leg, slowly"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 reps",
+      "note": "Lift arms and legs, hold 2 seconds"
+     },
+     {
+      "nom": "Avoid",
+      "badge": "1 hour of cardio, nothing else",
+      "note": "Keep 2 to 3 strength sessions a week"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "stabilnost trupa · jak centar",
+    "titre": [
+     "uzan",
+     "struk"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sek",
+      "note": "Telo u liniji, ne uvijaj leđa"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 pon. / strana",
+      "note": "Suprotna ruka i noga, polako"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 pon.",
+      "note": "Podigni ruke i noge, zadrži 2 sekunde"
+     },
+     {
+      "nom": "Izbegavaj",
+      "badge": "sat kardija i ništa drugo",
+      "note": "Zadrži 2-3 treninga snage nedeljno"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "törzs · erős középrész",
+    "titre": [
+     "karcsú",
+     "derék"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 mp",
+      "note": "Egyenes testvonal, ne homoríts"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 ism. / oldal",
+      "note": "Ellentétes kar és láb, lassan"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 ism.",
+      "note": "Emeld meg a karod és a lábad, tartsd 2 mp-ig"
+     },
+     {
+      "nom": "Kerüld",
+      "badge": "egy óra kardió, semmi más",
+      "note": "Heti 2-3 erősítő edzés legyen"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "core · un centro solido",
+    "titre": [
+     "vita",
+     "sottile"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sec",
+      "note": "Corpo in linea, non inarcare la schiena"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 rip. / lato",
+      "note": "Braccio e gamba opposti, lentamente"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 rip.",
+      "note": "Solleva braccia e gambe, tieni 2 secondi"
+     },
+     {
+      "nom": "Da evitare",
+      "badge": "un’ora di cardio e basta",
+      "note": "Tieni 2-3 allenamenti di forza a settimana"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "core · un abdomen puternic",
+    "titre": [
+     "talie",
+     "subțire"
+    ],
+    "items": [
+     {
+      "nom": "Planșă",
+      "badge": "3 × 30-45 sec",
+      "note": "Corpul drept, nu arcui spatele"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 rep. / parte",
+      "note": "Braț și picior opuse, lent"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 rep.",
+      "note": "Ridică brațele și picioarele, ține 2 secunde"
+     },
+     {
+      "nom": "De evitat",
+      "badge": "o oră de cardio și atât",
+      "note": "Păstrează 2-3 antrenamente de forță pe săptămână"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Core · eine starke Mitte",
+    "titre": [
+     "schmale",
+     "taille"
+    ],
+    "items": [
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 Sek.",
+      "note": "Körper in einer Linie, kein Hohlkreuz"
+     },
+     {
+      "nom": "Bird Dog",
+      "badge": "3 × 10 Wdh. / Seite",
+      "note": "Gegenüberliegender Arm und Bein, langsam"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 Wdh.",
+      "note": "Arme und Beine heben, 2 Sekunden halten"
+     },
+     {
+      "nom": "Vermeiden",
+      "badge": "eine Stunde Cardio, sonst nichts",
+      "note": "Behalte 2-3 Krafteinheiten pro Woche"
+     }
+    ]
+   }
+  }
+ ]
+}

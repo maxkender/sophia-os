@@ -11,7 +11,8 @@
   "pt": "10/10 habilidades que os ricos aprendem cedo",
   "pt-BR": "10/10 habilidades que os ricos aprendem cedo",
   "it": "10/10 abilità che i ricchi imparano presto",
-  "es-419": "10/10 habilidades que los ricos aprenden pronto"
+  "es-419": "10/10 habilidades que los ricos aprenden pronto",
+  "es": "10/10 habilidades que los ricos aprenden pronto"
  },
  "legendes": {
   "en": "10/10 Skills Rich People Learn Early #skills #learnontiktok #selfmastery",
@@ -19,13 +20,14 @@
   "pt": "10/10 habilidades que os ricos aprendem cedo #habilidades #aprendernotiktok #desenvolvimentopessoal",
   "pt-BR": "10/10 habilidades que os ricos aprendem cedo #habilidades #aprendanotiktok #desenvolvimentopessoal",
   "it": "10/10 abilità che i ricchi imparano presto #imparacontiktok #crescitapersonale #abilità",
-  "es-419": "10/10 habilidades que los ricos aprenden pronto #aprendeentiktok #desarrollopersonal #habilidades"
+  "es-419": "10/10 habilidades que los ricos aprenden pronto #aprendeentiktok #desarrollopersonal #habilidades",
+  "es": "10/10 habilidades que los ricos aprenden pronto #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
  },
- "notes": "cta C. Variante de l'accroche de fa-014 : étapes nouvelles (intérêts composés, lecture rapide), Sophia à l'étape 2 au milieu, autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers).",
+ "notes": "cta C. Variante de l'accroche de fa-014 : étapes nouvelles (intérêts composés, lecture rapide), Sophia à l'étape 2 au milieu, autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 05/12 : ajouté en es (texte de l'es-419, mêmes vidéos).",
  "slides": [
   {
    "type": "couverture",
@@ -116,6 +118,23 @@
     ]
    },
    "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES QUE",
+     [
+      {
+       "t": "LOS RICOS APRENDEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
     "lignes": [
      [
       {
@@ -224,6 +243,21 @@
      "duree": "6:25",
      "avatar": "https://yt3.ggpht.com/RvRUK0MqXB-H3X0h4mTGmVEE9vE4uiUHyxQkWg8Lz8T3O0eVdX91opQ4EgehxYzZamnsFi9UMQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "ENTIENDE EL INTERÉS",
+     "COMPUESTO"
+    ],
+    "video": {
+     "id": "6YiZ5SIMBdY",
+     "titre": "Qué es el Interés Compuesto | Explicado FÁCIL 🎓",
+     "chaine": "Economipedia",
+     "vues": "52 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "6:25",
+     "avatar": "https://yt3.ggpht.com/RvRUK0MqXB-H3X0h4mTGmVEE9vE4uiUHyxQkWg8Lz8T3O0eVdX91opQ4EgehxYzZamnsFi9UMQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -295,6 +329,19 @@
     }
    },
    "es-419": {
+    "titre": [
+     "APRENDE ALGO",
+     "CADA DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de scrollear."
+     ]
+    }
+   },
+   "es": {
     "titre": [
      "APRENDE ALGO",
      "CADA DÍA"
@@ -395,6 +442,21 @@
      "titre": "La Mejor Técnica de Lectura Rápida 📖 [Apréndela en 10 minutos]🤩",
      "chaine": "Fernando Fernández Fernández",
      "vues": "666 k vistas",
+     "date": "hace 7 años",
+     "duree": "6:47",
+     "avatar": "https://yt3.ggpht.com/CuhDZCLull2nwLiynAaQNX3g3tbb8On9caFcjkhv_vfbVyJgkX7BB1gbO44wNNTwHUYX-8uxcg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LEE MÁS",
+     "RÁPIDO"
+    ],
+    "video": {
+     "id": "NxHyGzFCpKQ",
+     "titre": "La Mejor Técnica de Lectura Rápida 📖 [Apréndela en 10 minutos]🤩",
+     "chaine": "Fernando Fernández Fernández",
+     "vues": "671 K visualizaciones",
      "date": "hace 7 años",
      "duree": "6:47",
      "avatar": "https://yt3.ggpht.com/CuhDZCLull2nwLiynAaQNX3g3tbb8On9caFcjkhv_vfbVyJgkX7BB1gbO44wNNTwHUYX-8uxcg=s176-c-k-c0x00ffffff-no-rj"

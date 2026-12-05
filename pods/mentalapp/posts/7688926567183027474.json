@@ -11,7 +11,8 @@
   "tr": "dopamin kaynakları tier list, son bölüm #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "tier list das fontes de dopamina, última parte #dopamine #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "tier list źródeł dopaminy, ostatnia część #mentalmaxxing #dopamina #tierlist #rozwojosobisty",
-  "hu": "dopamin-források tier list, utolsó rész #mentalmaxxing #dopamin #tierlist #önfejlesztés"
+  "hu": "dopamin-források tier list, utolsó rész #mentalmaxxing #dopamin #tierlist #önfejlesztés",
+  "ro": "tier list cu surse de dopamină, ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala"
  },
  "app": {
   "position": 2,
@@ -78,6 +79,9 @@
        "tier list:"
       ],
       "hu": [
+       "tier list:"
+      ],
+      "ro": [
        "tier list:"
       ]
      }
@@ -414,6 +418,9 @@
       ],
       "hu": [
        "Dopamin"
+      ],
+      "ro": [
+       "surse de"
       ]
      }
     },
@@ -469,6 +476,9 @@
       ],
       "hu": [
        "források"
+      ],
+      "ro": [
+       "dopamină"
       ]
      }
     },
@@ -636,6 +646,9 @@
       ],
       "hu": [
        "pt3 (vége)"
+      ],
+      "ro": [
+       "pt3 (final)"
       ]
      }
     },
@@ -932,6 +945,9 @@
       ],
       "hu": [
        "cáfolj meg"
+      ],
+      "ro": [
+       "dovedește-mi că greșesc"
       ]
      }
     },
@@ -1371,6 +1387,10 @@
       "hu": [
        "pénzt",
        "kapni"
+      ],
+      "ro": [
+       "să primești",
+       "bani"
       ]
      }
     },
@@ -1441,6 +1461,10 @@
       "hu": [
        "profi lenni",
        "valamiben"
+      ],
+      "ro": [
+       "să stăpânești",
+       "un skill"
       ]
      }
     },
@@ -1495,6 +1519,9 @@
        "sport"
       ],
       "hu": [
+       "sport"
+      ],
+      "ro": [
        "sport"
       ]
      }
@@ -1551,6 +1578,9 @@
       ],
       "hu": [
        "nyerni"
+      ],
+      "ro": [
+       "să câștigi"
       ]
      }
     },
@@ -1634,6 +1664,9 @@
       ],
       "hu": [
        "valódi, kiérdemelt, tartós"
+      ],
+      "ro": [
+       "real, meritat, durează"
       ]
      }
     },
@@ -1801,6 +1834,9 @@
       ],
       "hu": [
        "jó kaja"
+      ],
+      "ro": [
+       "mâncare bună"
       ]
      }
     },
@@ -1856,6 +1892,9 @@
       ],
       "hu": [
        "séta"
+      ],
+      "ro": [
+       "plimbări"
       ]
      }
     },
@@ -1911,6 +1950,9 @@
       ],
       "hu": [
        "jó alvás"
+      ],
+      "ro": [
+       "somn bun"
       ]
      }
     },
@@ -1966,6 +2008,9 @@
       ],
       "hu": [
        "utazás"
+      ],
+      "ro": [
+       "călătorie"
       ]
      }
     },
@@ -2021,6 +2066,9 @@
       ],
       "hu": [
        "erős, még kiérdemelt"
+      ],
+      "ro": [
+       "puternic, tot meritat"
       ]
      }
     },
@@ -2244,6 +2292,9 @@
       ],
       "hu": [
        "jó idő"
+      ],
+      "ro": [
+       "vreme frumoasă"
       ]
      }
     },
@@ -2299,6 +2350,9 @@
       ],
       "hu": [
        "főzés"
+      ],
+      "ro": [
+       "gătit"
       ]
      }
     },
@@ -2353,6 +2407,9 @@
        "film"
       ],
       "hu": [
+       "film"
+      ],
+      "ro": [
        "film"
       ]
      }
@@ -2409,6 +2466,9 @@
       ],
       "hu": [
        "jó zene"
+      ],
+      "ro": [
+       "muzică bună"
       ]
      }
     },
@@ -2464,6 +2524,9 @@
       ],
       "hu": [
        "stabil, enyhe"
+      ],
+      "ro": [
+       "solid, ușor"
       ]
      }
     },
@@ -2839,6 +2902,9 @@
       ],
       "hu": [
        "könyv"
+      ],
+      "ro": [
+       "carte"
       ]
      }
     },
@@ -2894,6 +2960,9 @@
       ],
       "hu": [
        "új szett"
+      ],
+      "ro": [
+       "outfit nou"
       ]
      }
     },
@@ -3005,6 +3074,9 @@
       ],
       "hu": [
        "hideg víz"
+      ],
+      "ro": [
+       "apă rece"
       ]
      }
     },
@@ -3060,6 +3132,9 @@
       ],
       "hu": [
        "semleges, oké"
+      ],
+      "ro": [
+       "neutru, ok"
       ]
      }
     },
@@ -3186,6 +3261,10 @@
       "hu": [
        "youtube",
        "a háttérben"
+      ],
+      "ro": [
+       "youtube",
+       "pe fundal"
       ]
      }
     },
@@ -3241,6 +3320,9 @@
       ],
       "hu": [
        "scrollozás"
+      ],
+      "ro": [
+       "scroll"
       ]
      }
     },
@@ -3296,6 +3378,9 @@
       ],
       "hu": [
        "szemétkaja"
+      ],
+      "ro": [
+       "junk food"
       ]
      }
     },
@@ -3350,6 +3435,9 @@
        "granie"
       ],
       "hu": [
+       "gaming"
+      ],
+      "ro": [
        "gaming"
       ]
      }
@@ -3406,6 +3494,9 @@
       ],
       "hu": [
        "olcsó, nagyjából ártalmatlan"
+      ],
+      "ro": [
+       "ieftin, mai mult inofensiv"
       ]
      }
     },
@@ -3790,6 +3881,10 @@
       "hu": [
        "teljesen haszontalan /",
        "rossz szokás"
+      ],
+      "ro": [
+       "complet inutil",
+       "/ obicei prost"
       ]
      }
     },
@@ -3845,6 +3940,9 @@
       ],
       "hu": [
        "szerencsejáték"
+      ],
+      "ro": [
+       "jocuri de noroc"
       ]
      }
     },
@@ -3900,6 +3998,9 @@
       ],
       "hu": [
        "függőségek"
+      ],
+      "ro": [
+       "dependențe"
       ]
      }
     },
@@ -3956,6 +4057,9 @@
       ],
       "hu": [
        "kényszervásárlás"
+      ],
+      "ro": [
+       "shopping compulsiv"
       ]
      }
     },
@@ -4010,6 +4114,9 @@
        "goon"
       ],
       "hu": [
+       "goon"
+      ],
+      "ro": [
        "goon"
       ]
      }
@@ -4069,6 +4176,9 @@
       ],
       "hu": [
        "mi hiányzik a listáról?"
+      ],
+      "ro": [
+       "vezi părțile anterioare"
       ]
      }
     },
@@ -4140,6 +4250,10 @@
       "hu": [
        "első kávé",
        "/ esti tea"
+      ],
+      "ro": [
+       "prima cafea",
+       "/ ceai de seară"
       ]
      },
      "couleur": "#151a13",
@@ -4210,6 +4324,10 @@
       "hu": [
        "a te tipped",
        "(kommenteld)"
+      ],
+      "ro": [
+       "opțiunea ta",
+       "(comentează)"
       ]
      },
      "couleur": "#151a13",
@@ -4271,6 +4389,9 @@
       ],
       "hu": [
        "próbáld ki"
+      ],
+      "ro": [
+       "încearcă asta"
       ]
      },
      "couleur": "#51302a",

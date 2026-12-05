@@ -1,0 +1,950 @@
+{
+ "id": "my-010",
+ "format": "programme",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7706951681539378464",
+  "vues": 548900,
+  "publie_le": "2026-11-11",
+  "accroche": "Tes fessiers ne grossiront pas tant que tu n’auras pas compris ça :"
+ },
+ "titre": {
+  "fr": "Ton dos NE SE DESSINERA PAS tant que tu ne feras que du tirage vertical",
+  "en": "Your back WON'T get defined as long as you only do lat pulldowns",
+  "sr": "Leđa ti se NEĆE oblikovati dok god radiš samo povlačenje na lat mašini",
+  "hu": "A hátad NEM lesz formás, amíg csak lehúzást csinálsz",
+  "it": "La tua schiena NON si definirà finché farai solo lat machine",
+  "ro": "Spatele tău NU se va contura cât timp faci doar tracțiuni la helcometru",
+  "de": "Dein Rücken wird NICHT definiert, solange du nur Latziehen machst"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance dos 💗 #seancedos #dos #gymgirls #conseilsmuscu",
+  "en": "save it for your next back day 💗 #backworkout #backday #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening leđa 💗 #trening #leđa #gymgirls #teretana",
+  "hu": "mentsd el a következő hátedzésedre 💗 #hatedzes #edzes #gymgirls #edzestippek",
+  "it": "salvalo per il tuo prossimo allenamento schiena 💗 #allenamentoschiena #schiena #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul antrenament de spate 💗 #antrenamentspate #spate #gymgirls #salasport",
+  "de": "speicher es dir für deinen nächsten Rückentag 💗 #rückentraining #backday #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "son original - Miss Grand International",
+  "url": "https://www.tiktok.com/music/original-sound-7285951632413362950"
+ },
+ "notes": "Full test (03/12) au format de son tube (le programme : les 3 muscles puis une grille de 4 exercices par muscle), sur le dos : « Ton dos ne se dessinera pas tant que tu ne feras que du tirage vertical ». Grand dorsal, trapèzes, lombaires ; slide Calyra au milieu (03), une phrase neuve (l’appli estime, pods/CALYRA.md). Planche du dos faite de trois rendus Seedream assemblés ; rendus 3D de la banque et neufs (Seedream) ; couverture Seedream assombrie en haut, visage caché. 7 langues traduites à la main.",
+ "images": {
+  "images/exercices/anatomie-3-dos.jpg": {
+   "source": "généré (fal), trois images assemblées",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing seen exactly from behind, arms slightly away from the body, cropped from the head to the hips, anatomy chart view. ONLY the latissimus dorsi are red: the two large wing-shaped muscles on the lower and outer back, from under the armpits down to the waist. Shoulders, trapezius and spine stay grey. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin. ||| Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing seen exactly from behind, arms slightly away from the body, cropped from the head to the hips, anatomy chart view. ONLY the rhomboids and middle trapezius are red: the area between the spine and the inner edges of the two shoulder blades, in the middle of the upper back. Shoulders, neck, lats and lower back stay grey. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin. ||| Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing seen exactly from behind, arms slightly away from the body, cropped from the head to the hips, anatomy chart view. ONLY the erector spinae are red: two vertical columns of muscle running along both sides of the lower spine, just above the hips. Shoulders, upper back and lats stay grey. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "assemblage": "trois rendus d'un mannequin de dos (grand dorsal, trapèzes, lombaires) mis à la même échelle et posés côte à côte, fond éclairci en blanc (03/12)"
+  },
+  "images/exercices/hyperextension.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a back extension on a 45-degree hyperextension bench, seen from the side: her body faces DOWN toward the floor, her hips rest on the hip pad, her heels are hooked under the rear ankle pads, her torso rises until head, back and legs form one straight diagonal line, arms crossed on her chest, the lower back in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/tirage-vertical-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a wide-grip lat pulldown seated at a plain cable machine, bar pulled to the upper chest, viewed from behind, the latissimus dorsi in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/rowing-haltere-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a one-arm dumbbell row: left knee and left hand resting on a flat bench, right foot on the floor, back flat and parallel to the floor, right hand pulling a dumbbell up to the hip with the elbow close to the body, side view, the latissimus dorsi (side of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/rowing-poulie-3d.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition full body, seated on a low cable row machine with feet on the foot plate and knees slightly bent, torso upright, pulling a V handle to the stomach with elbows back and shoulder blades squeezed, side view, the middle back between the shoulder blades (rhomboids and middle trapezius) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/exercices/traction-assistee.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing an assisted pull-up on a plain assisted pull-up machine, kneeling on the assistance pad, wide grip, chin rising toward the bar, viewed from behind, the latissimus dorsi (wide side muscles of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "fond éclairci en blanc et recadré au plus près (03/12)"
+  },
+  "images/photos/couverture-dos-b.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic phone photo, mirror selfie in a softly lit minimalist gym with only a plain white wall and a plain black bench behind her, nothing else in the frame, lots of empty space above her head, a young woman with long light brown wavy hair seen from behind and slightly to the side, wearing a plain solid black open-back sports bra and plain grey leggings, toned back visible: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "haut de la photo assombri en dégradé pour que le texte blanc se lise (03/12)"
+  },
+  "images/exercices/face-pull-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a cable face pull with a rope, standing, pulling the rope toward her face with elbows high, side view. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4966346a-c8ce-4e85-8b2a-ed368192a79e"
+  },
+  "images/exercices/oiseau-buste-penche.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a bent-over dumbbell reverse fly, torso leaning forward, arms opening out to the sides, side view. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "51392076-4720-49ad-9341-21956d3dfbb8"
+  },
+  "images/exercices/pec-deck-inverse.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated facing a pec deck machine performing a reverse fly, arms opening backwards, viewed from behind. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "6f79e68e-0b6d-4f3b-b85b-0419b2d898ff"
+  },
+  "images/exercices/ecarte-inverse-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a standing cable reverse fly between two cable towers, arms opening out to the sides at shoulder height, viewed from behind. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "eab83e7c-044c-4f42-af76-0a7df1b8d82c"
+  },
+  "images/exercices/bird-dog-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on all fours on a mat performing a bird dog, opposite arm and leg extended in a straight line, side view. The core and lower back muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "21f1fd18-ed09-491f-b138-4983a5017010"
+  },
+  "images/exercices/good-morning.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell good morning, barbell across the upper back, hinging forward at the hips with a flat back and soft knees, side view. The hamstrings and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "0f18894e-13e0-44ee-9dfc-271c5b77dff3"
+  },
+  "images/exercices/souleve-de-terre-roumain.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a Romanian deadlift with a barbell, hips pushed back, slight knee bend, flat back, side view. The glutes and hamstrings are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-dos-b.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Ton dos NE SE DESSINERA PAS tant que tu ne feras que du tirage vertical, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your back WON'T get defined as long as you only do lat pulldowns, do this instead:"
+   },
+   "sr": {
+    "texte": "Leđa ti se NEĆE oblikovati dok god radiš samo povlačenje na lat mašini, radije uradi ovo:"
+   },
+   "hu": {
+    "texte": "A hátad NEM lesz formás, amíg csak lehúzást csinálsz, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "La tua schiena NON si definirà finché farai solo lat machine, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Spatele tău NU se va contura cât timp faci doar tracțiuni la helcometru, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Dein Rücken wird NICHT definiert, solange du nur Latziehen machst, mach lieber das:"
+   }
+  },
+  {
+   "type": "muscles",
+   "numero": "01",
+   "image": "images/exercices/anatomie-3-dos.jpg",
+   "fr": {
+    "titre": [
+     "pour un dos",
+     "bien dessiné"
+    ],
+    "sous_titre": "le dos, ce sont 3 zones",
+    "muscles": [
+     {
+      "nom": "grand dorsal",
+      "role": "la largeur, le V"
+     },
+     {
+      "nom": "trapèzes",
+      "role": "le haut du dos, la posture"
+     },
+     {
+      "nom": "lombaires",
+      "role": "le bas du dos, le maintien"
+     }
+    ],
+    "pied": "travaille les trois, et ton dos se dessine de haut en bas"
+   },
+   "en": {
+    "titre": [
+     "for a back",
+     "that’s defined"
+    ],
+    "sous_titre": "your back is 3 zones",
+    "muscles": [
+     {
+      "nom": "lats",
+      "role": "width, the V shape"
+     },
+     {
+      "nom": "traps",
+      "role": "the upper back, posture"
+     },
+     {
+      "nom": "lower back",
+      "role": "the low back, support"
+     }
+    ],
+    "pied": "train all three, and your back gets defined top to bottom"
+   },
+   "sr": {
+    "titre": [
+     "za oblikovana",
+     "leđa"
+    ],
+    "sous_titre": "leđa čine 3 zone",
+    "muscles": [
+     {
+      "nom": "latissimus",
+      "role": "širina, V oblik"
+     },
+     {
+      "nom": "trapezius",
+      "role": "gornji deo leđa, držanje"
+     },
+     {
+      "nom": "donji deo leđa",
+      "role": "slabine, stabilnost"
+     }
+    ],
+    "pied": "treniraj sve tri, i leđa se oblikuju odozgo do dole"
+   },
+   "hu": {
+    "titre": [
+     "a formás",
+     "hátért"
+    ],
+    "sous_titre": "a hát 3 részből áll",
+    "muscles": [
+     {
+      "nom": "széles hátizom",
+      "role": "a szélesség, a V-forma"
+     },
+     {
+      "nom": "csuklyásizom",
+      "role": "a felső hát, a tartás"
+     },
+     {
+      "nom": "derék",
+      "role": "a hát alja, a stabilitás"
+     }
+    ],
+    "pied": "edzd mindhármat, és a hátad fentről lefelé formás lesz"
+   },
+   "it": {
+    "titre": [
+     "per una schiena",
+     "definita"
+    ],
+    "sous_titre": "la schiena sono 3 zone",
+    "muscles": [
+     {
+      "nom": "gran dorsale",
+      "role": "l’ampiezza, la forma a V"
+     },
+     {
+      "nom": "trapezio",
+      "role": "la parte alta, la postura"
+     },
+     {
+      "nom": "lombari",
+      "role": "la parte bassa, il sostegno"
+     }
+    ],
+    "pied": "allenale tutte e tre e la schiena si definisce dall’alto in basso"
+   },
+   "ro": {
+    "titre": [
+     "pentru un spate",
+     "conturat"
+    ],
+    "sous_titre": "spatele are 3 zone",
+    "muscles": [
+     {
+      "nom": "marele dorsal",
+      "role": "lățimea, forma de V"
+     },
+     {
+      "nom": "trapezul",
+      "role": "partea de sus, postura"
+     },
+     {
+      "nom": "zona lombară",
+      "role": "partea de jos, stabilitatea"
+     }
+    ],
+    "pied": "lucrează-le pe toate trei și spatele se conturează de sus până jos"
+   },
+   "de": {
+    "titre": [
+     "für einen",
+     "definierten Rücken"
+    ],
+    "sous_titre": "dein Rücken besteht aus 3 Zonen",
+    "muscles": [
+     {
+      "nom": "breiter Rückenmuskel",
+      "role": "Breite, die V-Form"
+     },
+     {
+      "nom": "Trapezmuskel",
+      "role": "oberer Rücken, Haltung"
+     },
+     {
+      "nom": "unterer Rücken",
+      "role": "Lendenbereich, Stabilität"
+     }
+    ],
+    "pied": "trainiere alle drei, und dein Rücken wird von oben bis unten definiert"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "02",
+   "cartes": [
+    {
+     "image": "images/exercices/tirage-vertical-3d.jpg"
+    },
+    {
+     "image": "images/exercices/traction-assistee.jpg"
+    },
+    {
+     "image": "images/exercices/rowing-haltere-3d.jpg"
+    },
+    {
+     "image": "images/exercices/rowing-poulie-3d.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "grand dorsal",
+    "sous_titre": "la largeur · le V",
+    "cartes": [
+     {
+      "nom": "Tirage vertical",
+      "detail": "prise large, à la poitrine · 4×10-12"
+     },
+     {
+      "nom": "Traction assistée",
+      "detail": "à la machine · 3×8-10"
+     },
+     {
+      "nom": "Rowing haltère",
+      "detail": "un bras, coude au corps · 3×10"
+     },
+     {
+      "nom": "Rowing poulie basse",
+      "detail": "prise serrée · 3×12"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "lats",
+    "sous_titre": "width · the V",
+    "cartes": [
+     {
+      "nom": "Lat pulldown",
+      "detail": "wide grip, to the chest · 4×10-12"
+     },
+     {
+      "nom": "Assisted pull-up",
+      "detail": "on the machine · 3×8-10"
+     },
+     {
+      "nom": "Dumbbell row",
+      "detail": "one arm, elbow tucked · 3×10"
+     },
+     {
+      "nom": "Seated cable row",
+      "detail": "close grip · 3×12"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "latissimus",
+    "sous_titre": "širina · V oblik",
+    "cartes": [
+     {
+      "nom": "Povlačenje na lat mašini",
+      "detail": "širok hvat, do grudi · 4×10-12"
+     },
+     {
+      "nom": "Asistirani zgibovi",
+      "detail": "na mašini · 3×8-10"
+     },
+     {
+      "nom": "Veslanje bučicom",
+      "detail": "jednom rukom, lakat uz telo · 3×10"
+     },
+     {
+      "nom": "Veslanje na sajli sedeći",
+      "detail": "uzak hvat · 3×12"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "széles hátizom",
+    "sous_titre": "szélesség · V-forma",
+    "cartes": [
+     {
+      "nom": "Széles lehúzás",
+      "detail": "széles fogás, mellig · 4×10-12"
+     },
+     {
+      "nom": "Gépi húzódzkodás",
+      "detail": "rásegítéssel · 3×8-10"
+     },
+     {
+      "nom": "Egykezes evezés",
+      "detail": "könyök a test mellett · 3×10"
+     },
+     {
+      "nom": "Ülő evezés csigán",
+      "detail": "szűk fogás · 3×12"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "gran dorsale",
+    "sous_titre": "ampiezza · forma a V",
+    "cartes": [
+     {
+      "nom": "Lat machine",
+      "detail": "presa larga, al petto · 4×10-12"
+     },
+     {
+      "nom": "Trazioni assistite",
+      "detail": "alla macchina · 3×8-10"
+     },
+     {
+      "nom": "Rematore con manubrio",
+      "detail": "un braccio, gomito vicino · 3×10"
+     },
+     {
+      "nom": "Pulley basso",
+      "detail": "presa stretta · 3×12"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "marele dorsal",
+    "sous_titre": "lățime · forma de V",
+    "cartes": [
+     {
+      "nom": "Tracțiuni la helcometru",
+      "detail": "priză largă, la piept · 4×10-12"
+     },
+     {
+      "nom": "Tracțiuni asistate",
+      "detail": "la aparat · 3×8-10"
+     },
+     {
+      "nom": "Ramat cu gantera",
+      "detail": "o mână, cotul lipit · 3×10"
+     },
+     {
+      "nom": "Ramat la scripete",
+      "detail": "priză strânsă · 3×12"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "breiter rückenmuskel",
+    "sous_titre": "Breite · V-Form",
+    "cartes": [
+     {
+      "nom": "Latziehen",
+      "detail": "breiter Griff, zur Brust · 4×10-12"
+     },
+     {
+      "nom": "Unterstützte Klimmzüge",
+      "detail": "an der Maschine · 3×8-10"
+     },
+     {
+      "nom": "Einarmiges Kurzhantelrudern",
+      "detail": "Ellbogen eng am Körper · 3×10"
+     },
+     {
+      "nom": "Rudern am Kabelzug",
+      "detail": "enger Griff · 3×12"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Pour que ton dos se dessine, il lui faut de quoi construire : des protéines à chaque repas, sans compter chaque bouchée. Je prends juste mon assiette en photo sur **l’appli Calyra**, et elle m’estime mes protéines et mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "For your back to get defined, it needs something to build with: protein at every meal, without counting every bite. I just snap my plate on **the Calyra app**, and it estimates my protein and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Da bi se leđa oblikovala, treba im materijal: proteini u svakom obroku, bez brojanja svakog zalogaja. Ja samo slikam tanjir u **aplikaciji Calyra** i ona mi proceni proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "Ahhoz, hogy a hátad formás legyen, építőanyag kell: fehérje minden étkezésnél, minden falat számolgatása nélkül. Én csak lefotózom a tányérom a **Calyra alkalmazásban**, és megbecsüli a fehérjét és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Perché la schiena si definisca, le serve materiale per costruire: proteine a ogni pasto, senza contare ogni boccone. Io fotografo solo il piatto con **l’app Calyra** e lei mi stima proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Ca spatele să se contureze, are nevoie de material de construcție: proteine la fiecare masă, fără să numeri fiecare îmbucătură. Eu doar îmi fotografiez farfuria în **aplicația Calyra** și îmi estimează proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Damit dein Rücken definiert wird, braucht er Baumaterial: Protein zu jeder Mahlzeit, ohne jeden Bissen zu zählen. Ich fotografiere einfach meinen Teller in der **Calyra-App**, und sie schätzt mir Protein und Makros.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "04",
+   "cartes": [
+    {
+     "image": "images/exercices/face-pull-3d.jpg"
+    },
+    {
+     "image": "images/exercices/oiseau-buste-penche.jpg"
+    },
+    {
+     "image": "images/exercices/pec-deck-inverse.jpg"
+    },
+    {
+     "image": "images/exercices/ecarte-inverse-poulie.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "trapèzes",
+    "sous_titre": "le haut du dos · la posture",
+    "cartes": [
+     {
+      "nom": "Face pull",
+      "detail": "à la corde, coudes hauts · 3×15"
+     },
+     {
+      "nom": "Oiseau buste penché",
+      "detail": "haltères légers · 3×15"
+     },
+     {
+      "nom": "Pec deck inversé",
+      "detail": "à la machine · 3×12-15"
+     },
+     {
+      "nom": "Écarté inversé à la poulie",
+      "detail": "bras tendus · 3×12"
+     }
+    ],
+    "pied": "garde **1 à 2 exercices** par séance"
+   },
+   "en": {
+    "titre": "traps",
+    "sous_titre": "upper back · posture",
+    "cartes": [
+     {
+      "nom": "Face pull",
+      "detail": "rope, elbows high · 3×15"
+     },
+     {
+      "nom": "Bent-over reverse fly",
+      "detail": "light dumbbells · 3×15"
+     },
+     {
+      "nom": "Reverse pec deck",
+      "detail": "on the machine · 3×12-15"
+     },
+     {
+      "nom": "Cable reverse fly",
+      "detail": "arms straight · 3×12"
+     }
+    ],
+    "pied": "keep **1 to 2 exercises** per session"
+   },
+   "sr": {
+    "titre": "trapezius",
+    "sous_titre": "gornji deo leđa · držanje",
+    "cartes": [
+     {
+      "nom": "Face pull",
+      "detail": "sa konopcem, laktovi visoko · 3×15"
+     },
+     {
+      "nom": "Razvlačenje u pretklonu",
+      "detail": "lagane bučice · 3×15"
+     },
+     {
+      "nom": "Obrnuti pec deck",
+      "detail": "na mašini · 3×12-15"
+     },
+     {
+      "nom": "Obrnuto razvlačenje na sajli",
+      "detail": "ispružene ruke · 3×12"
+     }
+    ],
+    "pied": "zadrži **1 do 2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "csuklyásizom",
+    "sous_titre": "felső hát · tartás",
+    "cartes": [
+     {
+      "nom": "Face pull",
+      "detail": "kötéllel, magas könyökkel · 3×15"
+     },
+     {
+      "nom": "Döntött törzsű széttárás",
+      "detail": "könnyű súlyzók · 3×15"
+     },
+     {
+      "nom": "Fordított pec deck",
+      "detail": "gépen · 3×12-15"
+     },
+     {
+      "nom": "Fordított tárogatás csigán",
+      "detail": "nyújtott karral · 3×12"
+     }
+    ],
+    "pied": "edzésenként **1-2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "trapezio",
+    "sous_titre": "parte alta · postura",
+    "cartes": [
+     {
+      "nom": "Face pull",
+      "detail": "con la corda, gomiti alti · 3×15"
+     },
+     {
+      "nom": "Alzate a busto flesso",
+      "detail": "manubri leggeri · 3×15"
+     },
+     {
+      "nom": "Pec deck inverso",
+      "detail": "alla macchina · 3×12-15"
+     },
+     {
+      "nom": "Croci inverse ai cavi",
+      "detail": "braccia tese · 3×12"
+     }
+    ],
+    "pied": "tieni **1 o 2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "trapezul",
+    "sous_titre": "partea de sus · postura",
+    "cartes": [
+     {
+      "nom": "Face pull",
+      "detail": "cu frânghia, coatele sus · 3×15"
+     },
+     {
+      "nom": "Fluturări din aplecat",
+      "detail": "gantere ușoare · 3×15"
+     },
+     {
+      "nom": "Pec deck invers",
+      "detail": "la aparat · 3×12-15"
+     },
+     {
+      "nom": "Fluturări inverse la scripete",
+      "detail": "brațe întinse · 3×12"
+     }
+    ],
+    "pied": "păstrează **1-2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "trapezmuskel",
+    "sous_titre": "oberer Rücken · Haltung",
+    "cartes": [
+     {
+      "nom": "Face Pull",
+      "detail": "am Seil, Ellbogen hoch · 3×15"
+     },
+     {
+      "nom": "Reverse Flys vorgebeugt",
+      "detail": "leichte Kurzhanteln · 3×15"
+     },
+     {
+      "nom": "Reverse Butterfly",
+      "detail": "an der Maschine · 3×12-15"
+     },
+     {
+      "nom": "Reverse Flys am Kabelzug",
+      "detail": "Arme gestreckt · 3×12"
+     }
+    ],
+    "pied": "behalte **1 bis 2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "05",
+   "cartes": [
+    {
+     "image": "images/exercices/hyperextension.jpg"
+    },
+    {
+     "image": "images/exercices/bird-dog-3d.jpg"
+    },
+    {
+     "image": "images/exercices/good-morning.jpg"
+    },
+    {
+     "image": "images/exercices/souleve-de-terre-roumain.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "lombaires",
+    "sous_titre": "le bas du dos · le maintien",
+    "cartes": [
+     {
+      "nom": "Extension lombaire",
+      "detail": "au banc à 45° · 3×12"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "lent et contrôlé · 3×10 par côté"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "barre légère, dos plat · 3×10"
+     },
+     {
+      "nom": "Soulevé de terre roumain",
+      "detail": "hanches en arrière · 3×10"
+     }
+    ],
+    "pied": "garde **1 exercice** par séance"
+   },
+   "en": {
+    "titre": "lower back",
+    "sous_titre": "low back · support",
+    "cartes": [
+     {
+      "nom": "Back extension",
+      "detail": "45° bench · 3×12"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "slow and controlled · 3×10 per side"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "light bar, flat back · 3×10"
+     },
+     {
+      "nom": "Romanian deadlift",
+      "detail": "hips back · 3×10"
+     }
+    ],
+    "pied": "keep **1 exercise** per session"
+   },
+   "sr": {
+    "titre": "donji deo leđa",
+    "sous_titre": "slabine · stabilnost",
+    "cartes": [
+     {
+      "nom": "Hiperekstenzije",
+      "detail": "klupa pod 45° · 3×12"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "polako i kontrolisano · 3×10 po strani"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "laka šipka, ravna leđa · 3×10"
+     },
+     {
+      "nom": "Rumunsko mrtvo dizanje",
+      "detail": "kukovi unazad · 3×10"
+     }
+    ],
+    "pied": "zadrži **1 vežbu** po treningu"
+   },
+   "hu": {
+    "titre": "derék",
+    "sous_titre": "hát alja · stabilitás",
+    "cartes": [
+     {
+      "nom": "Hiperextenzió",
+      "detail": "45°-os padon · 3×12"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "lassan, kontrolláltan · 3×10 oldalanként"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "könnyű rúd, egyenes hát · 3×10"
+     },
+     {
+      "nom": "Román felhúzás",
+      "detail": "csípő hátra · 3×10"
+     }
+    ],
+    "pied": "edzésenként **1 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "lombari",
+    "sous_titre": "parte bassa · sostegno",
+    "cartes": [
+     {
+      "nom": "Hyperextension",
+      "detail": "panca a 45° · 3×12"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "lento e controllato · 3×10 per lato"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "bilanciere leggero, schiena dritta · 3×10"
+     },
+     {
+      "nom": "Stacco rumeno",
+      "detail": "anche indietro · 3×10"
+     }
+    ],
+    "pied": "tieni **1 esercizio** per allenamento"
+   },
+   "ro": {
+    "titre": "zona lombară",
+    "sous_titre": "partea de jos · stabilitate",
+    "cartes": [
+     {
+      "nom": "Hiperextensii",
+      "detail": "bancă la 45° · 3×12"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "lent și controlat · 3×10 pe parte"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "bară ușoară, spatele drept · 3×10"
+     },
+     {
+      "nom": "Îndreptări românești",
+      "detail": "șoldurile în spate · 3×10"
+     }
+    ],
+    "pied": "păstrează **1 exercițiu** pe antrenament"
+   },
+   "de": {
+    "titre": "unterer rücken",
+    "sous_titre": "Lendenbereich · Stabilität",
+    "cartes": [
+     {
+      "nom": "Rückenstrecker",
+      "detail": "an der 45°-Bank · 3×12"
+     },
+     {
+      "nom": "Bird Dog",
+      "detail": "langsam und kontrolliert · 3×10 pro Seite"
+     },
+     {
+      "nom": "Good Morning",
+      "detail": "leichte Stange, gerader Rücken · 3×10"
+     },
+     {
+      "nom": "Rumänisches Kreuzheben",
+      "detail": "Hüfte nach hinten · 3×10"
+     }
+    ],
+    "pied": "behalte **1 Übung** pro Training"
+   }
+  }
+ ]
+}

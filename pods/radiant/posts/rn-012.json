@@ -1,0 +1,1235 @@
+{
+ "id": "rn-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+  "vues": 25000,
+  "publie_le": "2026-11-15",
+  "accroche": "healthy snacks inspo"
+ },
+ "titre": {
+  "en": "healthy snacks inspo",
+  "hu": "egészséges nasi inspiráció",
+  "sr": "inspiracija za zdrave užine",
+  "it": "ispirazione spuntini sani",
+  "ro": "inspirație gustări sănătoase",
+  "pt-BR": "inspiração de lanches saudáveis",
+  "tr": "sağlıklı atıştırmalık ilhamı"
+ },
+ "legendes": {
+  "en": "#healthysnacks #healthyrecipeideas #healthyfoodie #cleanfood",
+  "hu": "#egészségesnasi #egészségesreceptek #gasztro #tisztaétkezés",
+  "sr": "#zdraveužine #zdravirecepti #hrana #čistaishrana",
+  "it": "#spuntinisani #ricettesane #foodie #cibopulito",
+  "ro": "#gustarisanatoase #retetesanatoase #foodie #mancarecurata",
+  "pt-BR": "#lanchessaudaveis #receitassaudaveis #comida #comidadeverdade",
+  "tr": "#sağlıklıatıştırmalık #sağlıklıtarifler #yemek #temizbeslenme"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7270233427155421984"
+ },
+ "notes": "Remake de sa liste « healthy snacks inspo » (25 k vues, 15/11) : la couverture en trois photos (tapis de course, ventre et peignoir, bol de figues et café) puis cinq en-cas, le nom en gras, le plat et ses ingrédients en vignettes. SANS IA : ses 6 slides au pixel près, ses textes effacés par retouche et réécrits en Figtree (Bold ou Medium, comme ses lettres sur chaque slide) / TikTok Sans dans les 7 langues ; la petite marque verticale du tapis de course du milieu effacée. Slide 7 AJOUTÉE : la page Calyra de rn-001.",
+ "images": {
+  "images/source/7708184198690999584/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+   "slide": 1
+  },
+  "images/source/7708184198690999584/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+   "slide": 2
+  },
+  "images/source/7708184198690999584/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+   "slide": 3
+  },
+  "images/source/7708184198690999584/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+   "slide": 4
+  },
+  "images/source/7708184198690999584/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+   "slide": 5
+  },
+  "images/source/7708184198690999584/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708184198690999584/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      453,
+      873,
+      187,
+      175
+     ],
+     "ecrire": [
+      465,
+      885,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 44,
+     "pas": 1.24
+    }
+   ],
+   "en": {
+    "couv": "healthy\nsnacks\ninspo"
+   },
+   "hu": {
+    "couv": "egészséges\nnasi\ninspiráció"
+   },
+   "sr": {
+    "couv": "inspiracija\nza zdrave\nužine"
+   },
+   "it": {
+    "couv": "ispirazione\nspuntini\nsani"
+   },
+   "ro": {
+    "couv": "inspirație\ngustări\nsănătoase"
+   },
+   "pt-BR": {
+    "couv": "inspiração\nde lanches\nsaudáveis"
+   },
+   "tr": {
+    "couv": "sağlıklı\natıştırmalık\nilhamı"
+   }
+  },
+  {
+   "image": "images/source/7708184198690999584/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      415,
+      1288,
+      256,
+      82
+     ],
+     "ecrire": [
+      63,
+      1299,
+      960,
+      102
+     ],
+     "taille": 82
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      155,
+      1378,
+      777,
+      154
+     ],
+     "ecrire": [
+      63,
+      1389,
+      960,
+      152
+     ],
+     "taille": 64,
+     "pas": 1.1,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      158,
+      1785,
+      126,
+      56
+     ],
+     "ecrire": [
+      71,
+      1790,
+      300,
+      96
+     ],
+     "taille": 42,
+     "pas": 0.95,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      463,
+      1783,
+      161,
+      89
+     ],
+     "ecrire": [
+      393,
+      1790,
+      300,
+      96
+     ],
+     "taille": 42,
+     "pas": 0.95,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      795,
+      1792,
+      166,
+      89
+     ],
+     "ecrire": [
+      728,
+      1790,
+      300,
+      96
+     ],
+     "taille": 42,
+     "pas": 0.95,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "snack:",
+    "s": "apple slices with almond\nbutter and cacao granola",
+    "e1": "apple",
+    "e2": "almond\nbutter",
+    "e3": "cacao\ngranola"
+   },
+   "hu": {
+    "t": "nasi:",
+    "s": "almaszeletek mandulavajjal és kakaós granolával",
+    "e1": "alma",
+    "e2": "mandula-\nvaj",
+    "e3": "kakaós\ngranola"
+   },
+   "sr": {
+    "t": "užina:",
+    "s": "kriške jabuke sa puterom od badema i kakao granolom",
+    "e1": "jabuka",
+    "e2": "puter od\nbadema",
+    "e3": "kakao\ngranola"
+   },
+   "it": {
+    "t": "spuntino:",
+    "s": "fettine di mela con burro di mandorle e granola al cacao",
+    "e1": "mela",
+    "e2": "burro di\nmandorle",
+    "e3": "granola\nal cacao"
+   },
+   "ro": {
+    "t": "gustare:",
+    "s": "felii de măr cu unt de migdale și granola cu cacao",
+    "e1": "măr",
+    "e2": "unt de\nmigdale",
+    "e3": "granola\ncu cacao"
+   },
+   "pt-BR": {
+    "t": "lanche:",
+    "s": "fatias de maçã com pasta de amêndoas e granola de cacau",
+    "e1": "maçã",
+    "e2": "pasta de\namêndoas",
+    "e3": "granola\nde cacau"
+   },
+   "tr": {
+    "t": "ara öğün:",
+    "s": "badem ezmeli ve kakaolu granolalı elma dilimleri",
+    "e1": "elma",
+    "e2": "badem\nezmesi",
+    "e3": "kakaolu\ngranola"
+   }
+  },
+  {
+   "image": "images/source/7708184198690999584/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      400,
+      1191,
+      285,
+      88
+     ],
+     "ecrire": [
+      62,
+      1202,
+      960,
+      114
+     ],
+     "taille": 93
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      178,
+      1285,
+      732,
+      166
+     ],
+     "ecrire": [
+      64,
+      1296,
+      960,
+      167
+     ],
+     "taille": 70,
+     "pas": 1.13,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      65,
+      1703,
+      141,
+      49
+     ],
+     "ecrire": [
+      35,
+      1714,
+      200,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      249,
+      1703,
+      187,
+      89
+     ],
+     "ecrire": [
+      242,
+      1714,
+      200,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      461,
+      1703,
+      163,
+      49
+     ],
+     "ecrire": [
+      442,
+      1714,
+      200,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      674,
+      1707,
+      133,
+      54
+     ],
+     "ecrire": [
+      640,
+      1714,
+      200,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      841,
+      1703,
+      210,
+      49
+     ],
+     "ecrire": [
+      841,
+      1714,
+      210,
+      91
+     ],
+     "taille": 38,
+     "pas": 1.05,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "Snack:",
+    "s": "banana bread with\nyogurt and blueberries",
+    "e1": "banana",
+    "e2": "dark\nchocolate",
+    "e3": "almonds",
+    "e4": "yogurt",
+    "e5": "blueberries"
+   },
+   "hu": {
+    "t": "Nasi:",
+    "s": "banánkenyér joghurttal és áfonyával",
+    "e1": "banán",
+    "e2": "ét-\ncsokoládé",
+    "e3": "mandula",
+    "e4": "joghurt",
+    "e5": "áfonya"
+   },
+   "sr": {
+    "t": "Užina:",
+    "s": "hleb od banane sa jogurtom i borovnicama",
+    "e1": "banana",
+    "e2": "crna\nčokolada",
+    "e3": "bademi",
+    "e4": "jogurt",
+    "e5": "borovnice"
+   },
+   "it": {
+    "t": "Spuntino:",
+    "s": "banana bread con yogurt e mirtilli",
+    "e1": "banana",
+    "e2": "cioccolato\nfondente",
+    "e3": "mandorle",
+    "e4": "yogurt",
+    "e5": "mirtilli"
+   },
+   "ro": {
+    "t": "Gustare:",
+    "s": "chec cu banane, iaurt și afine",
+    "e1": "banană",
+    "e2": "ciocolată\nneagră",
+    "e3": "migdale",
+    "e4": "iaurt",
+    "e5": "afine"
+   },
+   "pt-BR": {
+    "t": "Lanche:",
+    "s": "pão de banana com iogurte e mirtilos",
+    "e1": "banana",
+    "e2": "chocolate\namargo",
+    "e3": "amêndoas",
+    "e4": "iogurte",
+    "e5": "mirtilos"
+   },
+   "tr": {
+    "t": "Ara öğün:",
+    "s": "yoğurt ve yaban mersinli muzlu kek",
+    "e1": "muz",
+    "e2": "bitter\nçikolata",
+    "e3": "badem",
+    "e4": "yoğurt",
+    "e5": "yaban\nmersini"
+   }
+  },
+  {
+   "image": "images/source/7708184198690999584/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      402,
+      1281,
+      285,
+      89
+     ],
+     "ecrire": [
+      64,
+      1292,
+      960,
+      113
+     ],
+     "taille": 92
+    },
+    {
+     "id": "s",
+     "type": "phrase",
+     "box": [
+      80,
+      1378,
+      915,
+      147
+     ],
+     "ecrire": [
+      47,
+      1389,
+      980,
+      144
+     ],
+     "taille": 58,
+     "pas": 1.2
+    },
+    {
+     "id": "e1",
+     "type": "phrase",
+     "box": [
+      67,
+      1763,
+      119,
+      59
+     ],
+     "ecrire": [
+      26,
+      1774,
+      200,
+      96
+     ],
+     "taille": 40,
+     "pas": 1.05
+    },
+    {
+     "id": "e2",
+     "type": "phrase",
+     "box": [
+      293,
+      1763,
+      88,
+      51
+     ],
+     "ecrire": [
+      237,
+      1774,
+      200,
+      96
+     ],
+     "taille": 40,
+     "pas": 1.05
+    },
+    {
+     "id": "e3",
+     "type": "phrase",
+     "box": [
+      465,
+      1763,
+      147,
+      51
+     ],
+     "ecrire": [
+      438,
+      1774,
+      200,
+      96
+     ],
+     "taille": 40,
+     "pas": 1.05
+    },
+    {
+     "id": "e4",
+     "type": "phrase",
+     "box": [
+      654,
+      1763,
+      172,
+      51
+     ],
+     "ecrire": [
+      640,
+      1774,
+      200,
+      96
+     ],
+     "taille": 40,
+     "pas": 1.05
+    },
+    {
+     "id": "e5",
+     "type": "phrase",
+     "box": [
+      871,
+      1763,
+      162,
+      59
+     ],
+     "ecrire": [
+      852,
+      1774,
+      200,
+      96
+     ],
+     "taille": 40,
+     "pas": 1.05
+    }
+   ],
+   "en": {
+    "t": "snack:",
+    "s": "apple and kiwi with cheese,\nwhole-grain crackers and pretzels",
+    "e1": "apple",
+    "e2": "kiwi",
+    "e3": "cheese",
+    "e4": "crackers",
+    "e5": "pretzels"
+   },
+   "hu": {
+    "t": "nasi:",
+    "s": "alma és kivi sajttal, teljes kiőrlésű keksszel és perecekkel",
+    "e1": "alma",
+    "e2": "kivi",
+    "e3": "sajt",
+    "e4": "keksz",
+    "e5": "perec"
+   },
+   "sr": {
+    "t": "užina:",
+    "s": "jabuka i kivi sa sirom, integralnim krekerima i perecama",
+    "e1": "jabuka",
+    "e2": "kivi",
+    "e3": "sir",
+    "e4": "krekeri",
+    "e5": "perece"
+   },
+   "it": {
+    "t": "spuntino:",
+    "s": "mela e kiwi con formaggio, cracker integrali e pretzel",
+    "e1": "mela",
+    "e2": "kiwi",
+    "e3": "formaggio",
+    "e4": "cracker",
+    "e5": "pretzel"
+   },
+   "ro": {
+    "t": "gustare:",
+    "s": "măr și kiwi cu brânză, biscuiți integrali și covrigei",
+    "e1": "măr",
+    "e2": "kiwi",
+    "e3": "brânză",
+    "e4": "biscuiți",
+    "e5": "covrigei"
+   },
+   "pt-BR": {
+    "t": "lanche:",
+    "s": "maçã e kiwi com queijo, biscoitos integrais e pretzels",
+    "e1": "maçã",
+    "e2": "kiwi",
+    "e3": "queijo",
+    "e4": "biscoitos",
+    "e5": "pretzels"
+   },
+   "tr": {
+    "t": "ara öğün:",
+    "s": "peynirli elma ve kivi, tam buğday kraker ve pretzel",
+    "e1": "elma",
+    "e2": "kivi",
+    "e3": "peynir",
+    "e4": "kraker",
+    "e5": "pretzel"
+   }
+  },
+  {
+   "image": "images/source/7708184198690999584/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      404,
+      1220,
+      281,
+      88
+     ],
+     "ecrire": [
+      64,
+      1231,
+      960,
+      111
+     ],
+     "taille": 90
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      100,
+      1313,
+      888,
+      149
+     ],
+     "ecrire": [
+      64,
+      1324,
+      960,
+      148
+     ],
+     "taille": 62,
+     "pas": 1.11,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      26,
+      1714,
+      216,
+      92
+     ],
+     "ecrire": [
+      31,
+      1725,
+      205,
+      93
+     ],
+     "taille": 37,
+     "pas": 1.16,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      292,
+      1718,
+      131,
+      53
+     ],
+     "ecrire": [
+      257,
+      1725,
+      200,
+      93
+     ],
+     "taille": 37,
+     "pas": 1.16,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      491,
+      1714,
+      139,
+      49
+     ],
+     "ecrire": [
+      460,
+      1725,
+      200,
+      93
+     ],
+     "taille": 37,
+     "pas": 1.16,
+     "graisse": 700
+    },
+    {
+     "id": "e4",
+     "type": "etiquette",
+     "box": [
+      691,
+      1714,
+      144,
+      57
+     ],
+     "ecrire": [
+      663,
+      1725,
+      200,
+      93
+     ],
+     "taille": 37,
+     "pas": 1.16,
+     "graisse": 700
+    },
+    {
+     "id": "e5",
+     "type": "etiquette",
+     "box": [
+      879,
+      1714,
+      182,
+      49
+     ],
+     "ecrire": [
+      870,
+      1725,
+      200,
+      93
+     ],
+     "taille": 37,
+     "pas": 1.16,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "snack:",
+    "s": "whole-grain toast with yogurt,\nbanana and granola",
+    "e1": "whole-grain\nbread",
+    "e2": "yogurt",
+    "e3": "banana",
+    "e4": "granola",
+    "e5": "chocolate"
+   },
+   "hu": {
+    "t": "nasi:",
+    "s": "teljes kiőrlésű pirítós joghurttal, banánnal és granolával",
+    "e1": "barna\nkenyér",
+    "e2": "joghurt",
+    "e3": "banán",
+    "e4": "granola",
+    "e5": "csokoládé"
+   },
+   "sr": {
+    "t": "užina:",
+    "s": "integralni tost sa jogurtom, bananom i granolom",
+    "e1": "integralni\nhleb",
+    "e2": "jogurt",
+    "e3": "banana",
+    "e4": "granola",
+    "e5": "čokolada"
+   },
+   "it": {
+    "t": "spuntino:",
+    "s": "toast integrale con yogurt, banana e granola",
+    "e1": "pane\nintegrale",
+    "e2": "yogurt",
+    "e3": "banana",
+    "e4": "granola",
+    "e5": "cioccolato"
+   },
+   "ro": {
+    "t": "gustare:",
+    "s": "pâine integrală prăjită cu iaurt, banană și granola",
+    "e1": "pâine\nintegrală",
+    "e2": "iaurt",
+    "e3": "banană",
+    "e4": "granola",
+    "e5": "ciocolată"
+   },
+   "pt-BR": {
+    "t": "lanche:",
+    "s": "torrada integral com iogurte, banana e granola",
+    "e1": "pão\nintegral",
+    "e2": "iogurte",
+    "e3": "banana",
+    "e4": "granola",
+    "e5": "chocolate"
+   },
+   "tr": {
+    "t": "ara öğün:",
+    "s": "yoğurtlu, muzlu ve granolalı tam buğday tost",
+    "e1": "tam buğday\nekmeği",
+    "e2": "yoğurt",
+    "e3": "muz",
+    "e4": "granola",
+    "e5": "çikolata"
+   }
+  },
+  {
+   "image": "images/source/7708184198690999584/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      402,
+      1229,
+      276,
+      86
+     ],
+     "ecrire": [
+      60,
+      1240,
+      960,
+      109
+     ],
+     "taille": 88
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      57,
+      1321,
+      970,
+      84
+     ],
+     "ecrire": [
+      47,
+      1332,
+      990,
+      83
+     ],
+     "taille": 66,
+     "graisse": 700
+    },
+    {
+     "id": "e1",
+     "type": "etiquette",
+     "box": [
+      133,
+      1756,
+      120,
+      55
+     ],
+     "ecrire": [
+      33,
+      1763,
+      320,
+      113
+     ],
+     "taille": 49,
+     "pas": 1.0,
+     "graisse": 700
+    },
+    {
+     "id": "e2",
+     "type": "etiquette",
+     "box": [
+      461,
+      1752,
+      154,
+      70
+     ],
+     "ecrire": [
+      378,
+      1763,
+      320,
+      113
+     ],
+     "taille": 49,
+     "pas": 1.0,
+     "graisse": 700
+    },
+    {
+     "id": "e3",
+     "type": "etiquette",
+     "box": [
+      758,
+      1752,
+      249,
+      59
+     ],
+     "ecrire": [
+      722,
+      1763,
+      320,
+      113
+     ],
+     "taille": 49,
+     "pas": 1.0,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "snack:",
+    "s": "oatmeal with cinnamon apples",
+    "e1": "oats",
+    "e2": "apple",
+    "e3": "cinnamon"
+   },
+   "hu": {
+    "t": "nasi:",
+    "s": "zabkása fahéjas almával",
+    "e1": "zabpehely",
+    "e2": "alma",
+    "e3": "fahéj"
+   },
+   "sr": {
+    "t": "užina:",
+    "s": "ovsena kaša sa jabukama i cimetom",
+    "e1": "ovas",
+    "e2": "jabuka",
+    "e3": "cimet"
+   },
+   "it": {
+    "t": "spuntino:",
+    "s": "porridge con mele alla cannella",
+    "e1": "avena",
+    "e2": "mela",
+    "e3": "cannella"
+   },
+   "ro": {
+    "t": "gustare:",
+    "s": "terci de ovăz cu mere și scorțișoară",
+    "e1": "ovăz",
+    "e2": "măr",
+    "e3": "scorțișoară"
+   },
+   "pt-BR": {
+    "t": "lanche:",
+    "s": "mingau de aveia com maçã e canela",
+    "e1": "aveia",
+    "e2": "maçã",
+    "e3": "canela"
+   },
+   "tr": {
+    "t": "ara öğün:",
+    "s": "tarçınlı elmalı yulaf lapası",
+    "e1": "yulaf",
+    "e2": "elma",
+    "e3": "tarçın"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

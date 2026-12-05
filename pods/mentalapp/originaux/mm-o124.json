@@ -1,0 +1,575 @@
+{
+ "id": "mm-o124",
+ "titre": "How to read more books",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to read more books when you never finish one, ranked #booktok #mentalmaxxing #tierlist #reading",
+  "fr": "comment lire plus de livres quand t’en finis jamais un, classé #booktok #mentalmaxxing #tierlist #lecture",
+  "pl": "jak czytać więcej książek, gdy żadnej nie kończysz, ranking #booktok #mentalmaxxing #tierlist #czytanie",
+  "hu": "hogyan olvass több könyvet, ha sosem fejezel be egyet, rangsorolva #booktok #mentalmaxxing #tierlist #olvasás",
+  "de": "wie du mehr Bücher liest, wenn du nie eins fertig machst, gerankt #booktok #mentalmaxxing #tierlist #lesen"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7695464528787623176/1",
+   "boite": [
+    150,
+    260,
+    820,
+    560
+   ]
+  },
+  "haut": {
+   "en": "how to read",
+   "fr": "comment lire",
+   "pl": "jak czytać",
+   "hu": "hogyan olvass",
+   "de": "wie du mehr"
+  },
+  "gros": {
+   "en": "more books",
+   "fr": "plus de livres",
+   "pl": "więcej książek",
+   "hu": "több könyvet",
+   "de": "Bücher liest"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "fr": "(classé)",
+   "pl": "(ranking)",
+   "hu": "(rangsor)",
+   "de": "(Ranking)"
+  },
+  "edition": {
+   "en": "bookworm edition",
+   "fr": "édition rat de bibli",
+   "pl": "edycja mola książkowego",
+   "hu": "könyvmoly kiadás",
+   "de": "Bücherwurm-Edition"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7707297266737958151/1",
+     "boite": [
+      450,
+      370,
+      360,
+      350
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7699644186470976786/2",
+     "boite": [
+      320,
+      480,
+      440,
+      410
+     ]
+    },
+    "mise": "collage"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my reading tricks",
+  "fr": "note mes astuces",
+  "pl": "oceń moje triki",
+  "hu": "értékeld a trükkjeim",
+  "de": "bewerte meine Tricks"
+ },
+ "pied": {
+  "en": "what are you reading right now?",
+  "fr": "tu lis quoi en ce moment ?",
+  "pl": "co teraz czytasz?",
+  "hu": "mit olvasol most?",
+  "de": "was liest du gerade?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "pages fly",
+    "fr": "ça se dévore",
+    "pl": "strony lecą",
+    "hu": "falod a lapokat",
+    "de": "Seiten fliegen"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "10 pages",
+      "fr": "10 pages",
+      "pl": "10 stron",
+      "hu": "10 oldal",
+      "de": "10 Seiten"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "fr": "téléphone dans|une autre pièce",
+      "pl": "telefon|w innym pokoju",
+      "hu": "telefon|másik szobában",
+      "de": "Handy im|anderen Raum"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      608,
+      400,
+      96,
+      100
+     ],
+     "t": {
+      "en": "phone-free|mornings",
+      "fr": "matins|sans téléphone",
+      "pl": "poranki|bez telefonu",
+      "hu": "reggelek|telefon nélkül",
+      "de": "Morgen|ohne Handy"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "fr": "marche",
+    "pl": "działa",
+    "hu": "működik",
+    "de": "wirkt"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "quiet room",
+      "fr": "pièce calme",
+      "pl": "cichy pokój",
+      "hu": "csendes szoba",
+      "de": "ruhiger raum"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "fr": "un thé",
+      "pl": "herbata",
+      "hu": "tea",
+      "de": "tee"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      360,
+      185,
+      155
+     ],
+     "t": {
+      "en": "morning|sunlight",
+      "fr": "soleil|du matin",
+      "pl": "poranne|słońce",
+      "hu": "reggeli|napfény",
+      "de": "Morgen-|sonne"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "fr": "un podcast",
+      "pl": "podcast",
+      "hu": "podcast",
+      "de": "ein Podcast"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "fr": "aide",
+    "pl": "pomaga",
+    "hu": "segít",
+    "de": "hilft"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "an early night",
+      "fr": "se coucher tôt",
+      "pl": "wcześnie spać",
+      "hu": "korai lefekvés",
+      "de": "früh schlafen"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "fr": "un café",
+      "pl": "jedna kawa",
+      "hu": "egy kávé",
+      "de": "ein Kaffee"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a long walk",
+      "fr": "une longue|marche",
+      "pl": "długi|spacer",
+      "hu": "hosszú|séta",
+      "de": "ein langer|Spaziergang"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "fr": "étirements",
+      "pl": "rozciąganie",
+      "hu": "nyújtás",
+      "de": "dehnen"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "fr": "bof",
+    "pl": "meh",
+    "hu": "meh",
+    "de": "naja"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "fr": "une série",
+      "pl": "serial",
+      "hu": "egy sorozat",
+      "de": "eine Serie"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late coffee",
+      "fr": "café le soir",
+      "pl": "późna kawa",
+      "hu": "késői kávé",
+      "de": "Kaffee am Abend"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in the background",
+      "fr": "youtube|en fond",
+      "pl": "youtube|w tle",
+      "hu": "youtube|a háttérben",
+      "de": "YouTube|im Hintergrund"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "notifications",
+      "fr": "notifications",
+      "pl": "powiadomienia",
+      "hu": "értesítések",
+      "de": "Benachrichti-|gungen"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "book closed",
+    "fr": "livre fermé",
+    "pl": "książka zamknięta",
+    "hu": "könyv becsukva",
+    "de": "Buch zu"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      585,
+      1077,
+      98,
+      91
+     ],
+     "t": {
+      "en": "doomscrolling",
+      "fr": "scroller sans fin",
+      "pl": "doomscrolling",
+      "hu": "doomscrolling",
+      "de": "Doomscrolling"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      421,
+      863,
+      91,
+      84
+     ],
+     "t": {
+      "en": "reels in bed",
+      "fr": "reels au lit",
+      "pl": "reels w łóżku",
+      "hu": "reels az ágyban",
+      "de": "Reels im Bett"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      258,
+      1067,
+      100,
+      109
+     ],
+     "t": {
+      "en": "betting apps",
+      "fr": "applis de paris",
+      "pl": "bukmacherka",
+      "hu": "fogadási appok",
+      "de": "Wett-Apps"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "fr": "groupes|de discussion",
+      "pl": "czaty|grupowe",
+      "hu": "csoportos|chatek",
+      "de": "gruppenchats"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "page 3 forever",
+   "fr": "page 3 à vie",
+   "pl": "wiecznie strona 3",
+   "hu": "örökre a 3. oldal",
+   "de": "ewig Seite 3"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "fr": "reels à l’infini",
+     "pl": "reels bez końca",
+     "hu": "végtelen reels",
+     "de": "endlose Reels"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     764,
+     860,
+     124,
+     92
+    ],
+    "t": {
+     "en": "gaming|all night",
+     "fr": "gaming|toute la nuit",
+     "pl": "granie|całą noc",
+     "hu": "egész éjjeli|gaming",
+     "de": "Gaming die|ganze Nacht"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     760,
+     258,
+     115,
+     92
+    ],
+    "t": {
+     "en": "sleeping|till 11",
+     "fr": "dormir|jusqu’à 11h",
+     "pl": "spanie|do 11",
+     "hu": "alvás|11-ig",
+     "de": "schlafen|bis 11"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "pl": "twój typ|(skomentuj)",
+     "hu": "a te tipped|(kommenteld)",
+     "de": "deine Wahl|(kommentiere)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 02/12 : full test, accroche « how to X », thème lecture. Langues en, fr, pl, hu, de ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

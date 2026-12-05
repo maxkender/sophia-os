@@ -241,9 +241,19 @@ export function dansFenetre(maintenant: Date, type: TypeParcours): boolean {
  */
 export const TYPES_VOIX_JOIN: readonly TypeParcours[] = [
   "invite_a", "invite_b", "samedi_ruul", "demain", "tiktok", "warmup", "slack", "ruul",
-  // 03/12 : l'étape de paie Mellow de la checklist de Join (join_etapes « mellow »).
-  "mellow", "samedi_mellow",
+  // 03/12 : le samedi Mellow de la checklist de Join (join_etapes « mellow »).
+  // 04/12 (Max) : la relance « mellow » (tous les 2 jours, 7 au plus) n'en fait plus partie : les rappels de Join sont
+  // trop rares pour finir Mellow ; ce moteur la relance aussi pour eux. Jamais le même jour qu'un rappel de Join : un
+  // rappel parti est noté « join_rappel » dans ruul_parcours_envois et compte comme l'email du jour (emailAujourdhui) ;
+  // dans l'autre sens, Join lit l'email du jour du parcours (email_jour).
+  "samedi_mellow",
 ];
+
+/** Un rappel de Join (checklist) est-il parti aujourd'hui (Paris) ? Il tient lieu d'email du jour. */
+export function rappelJoinAujourdhui(e: EtatParcours, maintenant: Date): boolean {
+  const auj = partiesLocales(maintenant, PARIS).date;
+  return e.envois.some((x) => x.ok && x.type === "join_rappel" && partiesLocales(new Date(x.at), PARIS).date === auj);
+}
 
 /** Mellow : l'étape qui manque (dans l'ordre de Mellow ; la vérification seulement si le pays l'exige). */
 export function etapeMellowParcours(e: EtatParcours): EtapeMellow {
@@ -302,9 +312,13 @@ function carteMellow(e: EtatParcours, t: number): Decision | null {
   return null;
 }
 
-/** Mellow : la relance de l'étape Mellow (la 1re au plus tôt 20 h après l'invitation, puis tous les 2 jours). */
-function relanceMellow(e: EtatParcours, t: number, joinParle: (type: TypeParcours) => boolean): Decision | null {
-  if (!mellowEnCours(e) || joinParle("mellow")) return null;
+/**
+ * Mellow : la relance de l'étape Mellow (la 1re au plus tôt 20 h après l'invitation, puis tous les 2 jours). 04/12 :
+ * aussi pour un posteur dont Join fait les rappels, mais jamais le jour d'un rappel de Join.
+ */
+function relanceMellow(e: EtatParcours, maintenant: Date): Decision | null {
+  const t = maintenant.getTime();
+  if (!mellowEnCours(e) || rappelJoinAujourdhui(e, maintenant)) return null;
   const m = etatMellow(e);
   if (m.n >= MAX_RELANCES_MELLOW || !m.depuis) return null;
   const attente = m.n === 0 ? DELAI_APRES_INVITATION_H * H_MS : 2 * JOUR;
@@ -339,7 +353,7 @@ export function prochainEnvoi(
   }
   // La relance de paie : Ruul pas prêt (tous les 2 jours, 6 au plus) ou l'étape Mellow (tous les 2 jours, 7 au plus).
   const relancePaie = (): Decision | null => {
-    if (mellow) return relanceMellow(e, t, joinParle);
+    if (mellow) return relanceMellow(e, maintenant);
     return ruulEnCours && !joinParle("ruul") && ruul.n < RUUL_MAX && ruul.depuis && t - new Date(ruul.depuis).getTime() >= 2 * JOUR
       ? { type: "ruul", cle: `ruul_${ruul.n + 1}` } : null;
   };

@@ -71,6 +71,8 @@ export type Post = {
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
+  /** Qualité JPEG du rendu (84 par défaut) : un deck de 7 slides × 7 langues à 84 dépasse ce que la fonction `pods` accepte (HTTP 546). */
+  qualite_jpeg?: number;
 };
 
 export function lirePost(id: string): Post {
@@ -261,5 +263,5 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   }
   // Qualité 84 : 7 langues × 6 photos plein format doivent tenir dans un dépôt (la fonction `pods`
   // refuse un corps de 30 Mo : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 84));
+  return retirerMetadonnees(c.toBuffer("image/jpeg", post.qualite_jpeg ?? 84));
 }

@@ -1,0 +1,410 @@
+{
+ "id": "ps-008",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "what psychology taught me about memory",
+  "hu": "amit a pszichológia megtanított nekem az emlékezetről",
+  "sr": "šta me je psihologija naučila o pamćenju",
+  "it": "cosa mi ha insegnato la psicologia sulla memoria",
+  "ro": "ce m-a învățat psihologia despre memorie",
+  "pt-BR": "o que a psicologia me ensinou sobre a memória",
+  "tr": "psikolojinin bana hafıza hakkında öğrettikleri"
+ },
+ "legendes": {
+  "en": "did any of these surprise you?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "meglepett valamelyik?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "da li te je nešto od ovoga iznenadilo?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "qualcosa ti ha sorpreso?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "te-a surprins ceva de aici?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "algum desses te surpreendeu?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "bunlardan biri seni şaşırttı mı?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "original sound (sa musique du 30/09/2025)",
+  "url": "https://www.tiktok.com/music/original-sound-7334779717684185861"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  }
+ },
+ "notes": "Full test : « what psychology taught me about memory », une accroche jamais faite chez nous, à son format (un effet par slide, son titre suivi de deux-points, sa définition, à la 1re personne comme son « aspiring therapist »). SANS IA : ses slides baroques du 6/10 sur son fond propre `baroque`, sa couverture du 8/11 (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés). Slide Sophia en 4e sur 5, juste après l'effet testing (cta D : « How I test myself: », le LOGO, la phrase vraie ; rien n'est promis sur la mémoire). Deck ramené à 5 slides : Forgetting Curve laissée (4 slides baroques seulement) ; la slide Sophia en 4e sur 5.",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "what psychology taught\nme about memory"
+   },
+   "hu": {
+    "c": "amit a pszichológia megtanított\nnekem az emlékezetről"
+   },
+   "sr": {
+    "c": "šta me je psihologija\nnaučila o pamćenju"
+   },
+   "it": {
+    "c": "cosa mi ha insegnato la\npsicologia sulla memoria"
+   },
+   "ro": {
+    "c": "ce m-a învățat psihologia\ndespre memorie"
+   },
+   "pt-BR": {
+    "c": "o que a psicologia me\nensinou sobre a memória"
+   },
+   "tr": {
+    "c": "psikolojinin bana hafıza\nhakkında öğrettikleri"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Spacing Effect:",
+    "d": "We remember more when we review something a little at a time, spread over days, than when we cram it all at once."
+   },
+   "hu": {
+    "t": "Az elosztott gyakorlás hatása:",
+    "d": "Többre emlékszünk, ha valamit apránként, napokra elosztva ismétlünk át, mint ha egyszerre zsúfoljuk be az egészet."
+   },
+   "sr": {
+    "t": "Efekat raspoređenog učenja:",
+    "d": "Više pamtimo kada nešto ponavljamo malo-pomalo, raspoređeno na više dana, nego kada sve nabubamo odjednom."
+   },
+   "it": {
+    "t": "L'effetto di spaziatura:",
+    "d": "Ricordiamo di più quando ripassiamo un po' alla volta, nell'arco di più giorni, che quando studiamo tutto in una volta."
+   },
+   "ro": {
+    "t": "Efectul de spațiere:",
+    "d": "Ținem minte mai mult când recapitulăm puțin câte puțin, pe parcursul mai multor zile, decât când tocim totul deodată."
+   },
+   "pt-BR": {
+    "t": "O efeito do espaçamento:",
+    "d": "Lembramos mais quando revisamos um pouco de cada vez, ao longo de vários dias, do que quando estudamos tudo de uma vez."
+   },
+   "tr": {
+    "t": "Aralıklı Tekrar Etkisi:",
+    "d": "Bir şeyi tek seferde ezberlemek yerine günlere yayarak azar azar tekrar ettiğimizde daha çok hatırlarız."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Testing Effect:",
+    "d": "Trying to recall something, like answering quiz questions, strengthens memory more than simply rereading it."
+   },
+   "hu": {
+    "t": "A felidézési hatás:",
+    "d": "Ha megpróbálunk felidézni valamit, például kvízkérdésekre válaszolunk, az jobban erősíti az emlékezetet, mint az egyszerű újraolvasás."
+   },
+   "sr": {
+    "t": "Efekat testiranja:",
+    "d": "Pokušaj da se nečega prisetimo, na primer odgovaranje na pitanja iz kviza, jača pamćenje više od pukog ponovnog čitanja."
+   },
+   "it": {
+    "t": "L'effetto testing:",
+    "d": "Sforzarsi di ricordare qualcosa, ad esempio rispondendo alle domande di un quiz, rafforza la memoria più che rileggere."
+   },
+   "ro": {
+    "t": "Efectul testării:",
+    "d": "Încercarea de a-ți aminti ceva, de exemplu răspunzând la întrebările unui test, întărește memoria mai mult decât simpla recitire."
+   },
+   "pt-BR": {
+    "t": "O efeito da testagem:",
+    "d": "Tentar lembrar algo, como ao responder perguntas de um quiz, fortalece a memória mais do que simplesmente reler."
+   },
+   "tr": {
+    "t": "Test Etkisi:",
+    "d": "Bir şeyi hatırlamaya çalışmak, örneğin test sorularını yanıtlamak, belleği sadece yeniden okumaktan daha çok güçlendirir."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "How I test myself:",
+    "d": "The Sophia app: short lessons written by teachers, with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Így kérdezem ki magam:",
+    "d": "A Sophia alkalmazás: tanárok által írt rövid leckék, minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Kako sebe preslišavam:",
+    "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici, sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Come mi metto alla prova:",
+    "d": "L'app Sophia: brevi lezioni scritte da insegnanti, con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Cum mă verific:",
+    "d": "Aplicația Sophia: lecții scurte scrise de profesori, cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Como eu me testo:",
+    "d": "O app Sophia: aulas curtas escritas por professores, com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Kendimi nasıl test ediyorum:",
+    "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Serial Position Effect:",
+    "d": "We tend to remember the first and last items on a list best, and forget the ones in the middle."
+   },
+   "hu": {
+    "t": "A sorrendi hatás:",
+    "d": "Egy lista első és utolsó elemeire emlékszünk a legjobban, a középsőket pedig könnyebben elfelejtjük."
+   },
+   "sr": {
+    "t": "Efekat serijskog položaja:",
+    "d": "Najbolje pamtimo prve i poslednje stavke na spisku, a lakše zaboravljamo one u sredini."
+   },
+   "it": {
+    "t": "L'effetto posizione seriale:",
+    "d": "Tendiamo a ricordare meglio il primo e l'ultimo elemento di una lista, e a dimenticare quelli in mezzo."
+   },
+   "ro": {
+    "t": "Efectul poziției seriale:",
+    "d": "Tindem să ținem minte cel mai bine primele și ultimele elemente dintr-o listă și să le uităm pe cele din mijloc."
+   },
+   "pt-BR": {
+    "t": "O efeito de posição serial:",
+    "d": "Tendemos a lembrar melhor os primeiros e os últimos itens de uma lista, e a esquecer os do meio."
+   },
+   "tr": {
+    "t": "Sıralama Konumu Etkisi:",
+    "d": "Bir listenin ilk ve son öğelerini en iyi hatırlar, ortadakileri daha kolay unuturuz."
+   }
+  }
+ ]
+}

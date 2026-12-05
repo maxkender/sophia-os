@@ -1,0 +1,731 @@
+{
+ "id": "tg-049",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "56ee00eb-83cf-4b3b-9c7e-d3a47263a1f9",
+ "titre": {
+  "en": "5 tiny things that quietly help an adhd brain focus",
+  "bg": "5 малки неща, които тихо помагат на адхд мозъка да се фокусира",
+  "cs": "5 drobností, které potichu pomáhají adhd mozku se soustředit",
+  "de": "5 kleine dinge, die einem adhs-gehirn leise beim fokus helfen",
+  "el": "5 μικρά πράγματα που βοηθούν αθόρυβα έναν εγκέφαλο με ΔΕΠΥ να συγκεντρωθεί",
+  "es-419": "5 cositas que ayudan en silencio a un cerebro con tdah a enfocarse",
+  "fr": "5 petits trucs qui aident en douce un cerveau tdah à se concentrer",
+  "hu": "5 apró dolog, ami csendben segít az adhd-s agynak fókuszálni",
+  "it": "5 piccole cose che aiutano in silenzio un cervello adhd a concentrarsi",
+  "lv": "5 sīkumi, kas klusi palīdz adhd smadzenēm koncentrēties",
+  "pt-BR": "5 coisinhas que ajudam em silêncio um cérebro com tdah a focar",
+  "ro": "5 lucruri mici care ajută în liniște un creier cu adhd să se concentreze",
+  "sr": "5 sitnica koje tiho pomažu adhd mozgu da se fokusira",
+  "tr": "dehb'li beynin odaklanmasına sessizce yardım eden 5 küçük şey"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #selfimprovement",
+  "bg": "#адхд #фокус #мозък #продуктивност #самоусъвършенстване",
+  "cs": "#adhd #fokus #mozek #produktivita #seberozvoj",
+  "de": "#adhs #fokus #gehirn #produktivität #selbstverbesserung",
+  "el": "#δεπυ #συγκεντρωση #εγκεφαλος #παραγωγικοτητα #αυτοβελτιωση",
+  "es-419": "#tdah #enfoque #cerebro #productividad #crecimientopersonal",
+  "fr": "#tdah #concentration #cerveau #productivité #développementpersonnel",
+  "hu": "#adhd #fókusz #agy #produktivitás #önfejlesztés",
+  "it": "#adhd #concentrazione #cervello #produttività #crescitapersonale",
+  "lv": "#adhd #fokuss #smadzenes #produktivitāte #pašattīstība",
+  "pt-BR": "#tdah #foco #cerebro #produtividade #autodesenvolvimento",
+  "ro": "#adhd #focus #creier #productivitate #dezvoltarepersonala",
+  "sr": "#adhd #fokus #mozak #produktivnost #samorazvoj",
+  "tr": "#dehb #odak #beyin #verimlilik #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-037 (famille gagnante de la boîte du 05/12 : es-419 3,6 k, bg 857, hu 737), titre du parent mot pour mot, autres choses, autres images. Couverture : une IRM neuve (irm-049). Slide Calyra (« a snack before deep work », angle « manger plus sain », photo de repas de la banque 04a84ffc, sans logo ni « pro tip »), slide Artura sur un détail des Amandiers en fleurs de Van Gogh (90467941, domaine public), cta Artura A. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-049.jpg": "04a84ffc-b66b-4c70-a99b-5349d3734c2b",
+  "images/banque/a-amandier.jpg": "90467941-6bd4-41d7-b083-83bf1520f5ef"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-049.jpg",
+   "en": {
+    "titre": "5 tiny things that quietly help\nan adhd brain focus",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки неща, които тихо\nпомагат на адхд фокуса",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 drobností, které potichu\npomáhají adhd mozku",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleine dinge, die adhs-\nköpfen leise beim fokus helfen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικρά πράγματα που βοηθούν\nτη συγκέντρωση με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cositas que ayudan a un\ncerebro con tdah a enfocarse",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petits trucs qui aident\nun cerveau tdah à se concentrer",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apró dolog, ami segít az\nadhd-s agynak fókuszálni",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccole cose che aiutano\nun cervello adhd a concentrarsi",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 sīkumi, kas klusi palīdz\nadhd smadzenēm fokusēties",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisinhas que ajudam um\ncérebro com tdah a focar",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri mici care ajută\nfocusul unui creier cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 sitnica koje pomažu adhd\nmozgu da se fokusira",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb'li beyne sessizce\nodak veren 5 küçük şey",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ventilateur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a soft background hum",
+    "accroche": "noise your brain _can ignore_",
+    "colonne": [
+     "a steady hum covers the small sounds that pull a busy brain away, without giving it anything to follow"
+    ],
+    "chute": "a fan or rain sounds, low volume"
+   },
+   "bg": {
+    "nom": "тихо бучене на фон",
+    "accroche": "шум, който мозъкът _може да игнорира_",
+    "colonne": [
+     "равномерното бучене покрива малките звуци, които разсейват зает мозък, без да му дава нещо за следене"
+    ],
+    "chute": "вентилатор или звук на дъжд, тихо"
+   },
+   "cs": {
+    "nom": "tiché bzučení v pozadí",
+    "accroche": "hluk, který mozek _umí ignorovat_",
+    "colonne": [
+     "stálé bzučení přehluší drobné zvuky, které rozptylují neklidný mozek, a nedá mu nic, co by sledoval"
+    ],
+    "chute": "větrák nebo zvuk deště, potichu"
+   },
+   "de": {
+    "nom": "ein leises summen",
+    "accroche": "geräusche, die dein gehirn _ignorieren kann_",
+    "colonne": [
+     "ein gleichmäßiges summen überdeckt kleine geräusche, die ein unruhiges gehirn ablenken, ohne ihm etwas zum folgen zu geben"
+    ],
+    "chute": "ein ventilator oder regengeräusche, leise"
+   },
+   "el": {
+    "nom": "ένας απαλός θόρυβος",
+    "accroche": "θόρυβος που ο εγκέφαλος _αγνοεί_",
+    "colonne": [
+     "ένα σταθερό βουητό καλύπτει τους μικρούς ήχους που αποσπούν έναν ανήσυχο εγκέφαλο, χωρίς να του δίνει κάτι να ακολουθήσει"
+    ],
+    "chute": "ανεμιστήρας ή ήχος βροχής, χαμηλά"
+   },
+   "es-419": {
+    "nom": "un zumbido de fondo",
+    "accroche": "un ruido que tu cerebro _puede ignorar_",
+    "colonne": [
+     "un zumbido constante tapa los ruiditos que distraen a un cerebro inquieto, sin darle nada que seguir"
+    ],
+    "chute": "un ventilador o sonido de lluvia, volumen bajo"
+   },
+   "fr": {
+    "nom": "un léger bruit de fond",
+    "accroche": "un bruit que ton cerveau _peut ignorer_",
+    "colonne": [
+     "un ronronnement régulier couvre les petits bruits qui distraient un cerveau agité, sans rien lui donner à suivre"
+    ],
+    "chute": "un ventilo ou un bruit de pluie, volume bas"
+   },
+   "hu": {
+    "nom": "halk háttérzaj",
+    "accroche": "zaj, amit az agyad _figyelmen kívül hagy_",
+    "colonne": [
+     "az egyenletes zúgás elfedi a kis zajokat, amik elvonják a nyüzsgő agyat, és nem ad neki semmit, amit követnie kell"
+    ],
+    "chute": "ventilátor vagy esőhang, halkan"
+   },
+   "it": {
+    "nom": "un leggero rumore di fondo",
+    "accroche": "un rumore che il cervello _può ignorare_",
+    "colonne": [
+     "un ronzio costante copre i piccoli suoni che distraggono un cervello agitato, senza dargli nulla da seguire"
+    ],
+    "chute": "un ventilatore o suoni di pioggia, a volume basso"
+   },
+   "lv": {
+    "nom": "kluss fona dūciens",
+    "accroche": "troksnis, ko smadzenes _var ignorēt_",
+    "colonne": [
+     "vienmērīgs dūciens nosedz sīkās skaņas, kas novērš nemierīgas smadzenes, nedodot tām neko, kam sekot"
+    ],
+    "chute": "ventilators vai lietus skaņas, klusi"
+   },
+   "pt-BR": {
+    "nom": "um zumbido de fundo",
+    "accroche": "um som que o cérebro _consegue_ _ignorar_",
+    "colonne": [
+     "um zumbido constante cobre os pequenos sons que distraem um cérebro agitado, sem dar nada para ele seguir"
+    ],
+    "chute": "um ventilador ou som de chuva, volume baixo"
+   },
+   "ro": {
+    "nom": "un zumzet de fundal",
+    "accroche": "zgomot pe care creierul îl _poate ignora_",
+    "colonne": [
+     "un zumzet constant acoperă sunetele mici care distrag un creier agitat, fără să-i dea ceva de urmărit"
+    ],
+    "chute": "un ventilator sau sunet de ploaie, încet"
+   },
+   "sr": {
+    "nom": "tihi šum u pozadini",
+    "accroche": "šum koji mozak _može da ignoriše_",
+    "colonne": [
+     "ravnomerno zujanje prekriva sitne zvuke koji ometaju nemiran mozak, a ne daje mu ništa da prati"
+    ],
+    "chute": "ventilator ili zvuk kiše, tiho"
+   },
+   "tr": {
+    "nom": "hafif bir arka plan uğultusu",
+    "accroche": "beyninin _görmezden gelebileceği_ ses",
+    "colonne": [
+     "sabit bir uğultu, dağınık bir beyni çeken küçük sesleri örter ve ona takip edecek bir şey vermez"
+    ],
+    "chute": "bir vantilatör ya da yağmur sesi, kısık"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-049.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "a snack before deep work",
+    "accroche": "_fuel_ before the _hard part_",
+    "colonne": [
+     "fruit and a handful of nuts give your brain steady energy, so you don't stop after ten minutes to look for food",
+     "i snap my snack with the calyra app to see the protein, carbs and fat in it"
+    ],
+    "chute": "berries, kiwi and almonds in one bowl"
+   },
+   "bg": {
+    "nom": "закуска преди дълбока работа",
+    "accroche": "_енергия_ преди _трудната част_",
+    "colonne": [
+     "плодове и шепа ядки дават стабилна енергия, за да не спираш след десет минути да търсиш храна",
+     "снимам закуската си с приложението calyra, за да видя протеина, въглехидратите и мазнините"
+    ],
+    "chute": "горски плодове, киви и бадеми в една купа"
+   },
+   "cs": {
+    "nom": "svačina před hlubokou prací",
+    "accroche": "_palivo_ před _těžkou částí_",
+    "colonne": [
+     "ovoce a hrst ořechů dají stálou energii, takže po deseti minutách nepřestaneš hledat jídlo",
+     "fotím svačinu v aplikaci calyra a vidím bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "borůvky, kiwi a mandle v jedné misce"
+   },
+   "de": {
+    "nom": "ein snack vor dem fokus",
+    "accroche": "_energie_ vor dem _schweren teil_",
+    "colonne": [
+     "obst und eine handvoll nüsse geben stabile energie, damit du nicht nach zehn minuten essen suchst",
+     "ich fotografiere meinen snack mit der calyra-app und sehe protein, kohlenhydrate und fett"
+    ],
+    "chute": "beeren, kiwi und mandeln in einer schüssel"
+   },
+   "el": {
+    "nom": "σνακ πριν τη δουλειά",
+    "accroche": "_καύσιμο_ πριν το _δύσκολο_",
+    "colonne": [
+     "φρούτα και λίγοι ξηροί καρποί δίνουν σταθερή ενέργεια, για να μη σταματάς σε δέκα λεπτά να ψάχνεις φαγητό",
+     "φωτογραφίζω το σνακ με την εφαρμογή calyra για να δω πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "φράουλες, ακτινίδιο και αμύγδαλα σε ένα μπολ"
+   },
+   "es-419": {
+    "nom": "un snack antes de trabajar",
+    "accroche": "_energía_ antes de la _parte difícil_",
+    "colonne": [
+     "fruta y un puñado de nueces dan energía estable, así no paras a los diez minutos a buscar comida",
+     "le tomo foto a mi snack con la app calyra para ver la proteína, los carbohidratos y la grasa"
+    ],
+    "chute": "fresas, kiwi y almendras en un tazón"
+   },
+   "fr": {
+    "nom": "un en-cas avant de bosser",
+    "accroche": "du _carburant_ avant le _plus dur_",
+    "colonne": [
+     "des fruits et une poignée de noix donnent une énergie stable, pour ne pas t'arrêter au bout de dix minutes pour manger",
+     "je prends mon en-cas en photo avec l'appli calyra pour voir les protéines, glucides et lipides"
+    ],
+    "chute": "fraises, kiwi et amandes dans un bol"
+   },
+   "hu": {
+    "nom": "nasi munka előtt",
+    "accroche": "_üzemanyag_ a _nehéz rész_ előtt",
+    "colonne": [
+     "gyümölcs és egy marék dió stabil energiát ad, így nem állsz meg tíz perc után kaját keresni",
+     "a calyra alkalmazással lefotózom a nasim, és látom a fehérjét, szénhidrátot és zsírt"
+    ],
+    "chute": "eper, kivi és mandula egy tálban"
+   },
+   "it": {
+    "nom": "uno spuntino prima di lavorare",
+    "accroche": "_carburante_ prima della _parte dura_",
+    "colonne": [
+     "frutta e una manciata di frutta secca danno energia stabile, così non ti fermi dopo dieci minuti a cercare cibo",
+     "fotografo lo spuntino con l'app calyra per vedere proteine, carboidrati e grassi"
+    ],
+    "chute": "fragole, kiwi e mandorle in una ciotola"
+   },
+   "lv": {
+    "nom": "uzkoda pirms dziļa darba",
+    "accroche": "_enerģija_ pirms _grūtās daļas_",
+    "colonne": [
+     "augļi un sauja riekstu dod stabilu enerģiju, lai pēc desmit minūtēm neapstātos meklēt ēdienu",
+     "es nofotografēju uzkodu ar lietotni calyra un redzu olbaltumvielas, ogļhidrātus un taukus"
+    ],
+    "chute": "ogas, kivi un mandeles vienā bļodā"
+   },
+   "pt-BR": {
+    "nom": "um lanche antes do foco",
+    "accroche": "_energia_ antes da _parte difícil_",
+    "colonne": [
+     "frutas e um punhado de castanhas dão energia estável, para você não parar depois de dez minutos atrás de comida",
+     "eu fotografo meu lanche com o app calyra para ver as proteínas, os carboidratos e as gorduras"
+    ],
+    "chute": "frutas vermelhas, kiwi e amêndoas numa tigela"
+   },
+   "ro": {
+    "nom": "o gustare înainte de lucru",
+    "accroche": "_energie_ înainte de _partea grea_",
+    "colonne": [
+     "fructele și o mână de nuci dau energie stabilă, ca să nu te oprești după zece minute să cauți mâncare",
+     "îmi fotografiez gustarea cu aplicația calyra ca să văd proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "fructe de pădure, kiwi și migdale într-un bol"
+   },
+   "sr": {
+    "nom": "užina pre ozbiljnog rada",
+    "accroche": "_gorivo_ pre _teškog dela_",
+    "colonne": [
+     "voće i šaka orašastih plodova daju stabilnu energiju, pa ne staješ posle deset minuta da tražiš hranu",
+     "slikam užinu aplikacijom calyra da vidim proteine, ugljene hidrate i masti"
+    ],
+    "chute": "jagode, kivi i bademi u jednoj činiji"
+   },
+   "tr": {
+    "nom": "derin işten önce atıştırmalık",
+    "accroche": "_zor kısımdan_ önce _yakıt_",
+    "colonne": [
+     "meyve ve bir avuç kuruyemiş sabit enerji verir, on dakika sonra yemek aramak için durmazsın",
+     "atıştırmalığımı calyra uygulamasıyla fotoğraflıyorum, protein, karbonhidrat ve yağını görüyorum"
+    ],
+    "chute": "orman meyvesi, kivi ve badem tek kasede"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carafe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "water within reach",
+    "accroche": "one less _reason to get up_",
+    "colonne": [
+     "a full glass on your desk keeps you from wandering to the kitchen and losing the thread"
+    ],
+    "chute": "fill it before you sit down"
+   },
+   "bg": {
+    "nom": "вода под ръка",
+    "accroche": "една _причина по-малко_ да станеш",
+    "colonne": [
+     "пълна чаша на бюрото те пази да не тръгнеш към кухнята и да изгубиш нишката"
+    ],
+    "chute": "напълни я, преди да седнеш"
+   },
+   "cs": {
+    "nom": "voda na dosah",
+    "accroche": "o _důvod méně_ vstávat",
+    "colonne": [
+     "plná sklenice na stole tě zastaví, abys nešel do kuchyně a neztratil nit"
+    ],
+    "chute": "naplň ji, než si sedneš"
+   },
+   "de": {
+    "nom": "wasser in reichweite",
+    "accroche": "ein _grund weniger_ aufzustehen",
+    "colonne": [
+     "ein volles glas auf dem tisch hält dich davon ab, in die küche zu laufen und den faden zu verlieren"
+    ],
+    "chute": "füll es, bevor du dich hinsetzt"
+   },
+   "el": {
+    "nom": "νερό δίπλα σου",
+    "accroche": "ένας _λόγος λιγότερος_ να σηκωθείς",
+    "colonne": [
+     "ένα γεμάτο ποτήρι στο γραφείο σε γλιτώνει από βόλτες στην κουζίνα και χαμένο ειρμό"
+    ],
+    "chute": "γέμισέ το πριν κάτσεις"
+   },
+   "es-419": {
+    "nom": "agua a la mano",
+    "accroche": "una _razón menos_ para pararte",
+    "colonne": [
+     "un vaso lleno en tu escritorio evita que vayas a la cocina y pierdas el hilo"
+    ],
+    "chute": "llénalo antes de sentarte"
+   },
+   "fr": {
+    "nom": "de l'eau à portée de main",
+    "accroche": "une _raison de moins_ de te lever",
+    "colonne": [
+     "un verre plein sur ton bureau t'évite d'aller traîner à la cuisine et de perdre le fil"
+    ],
+    "chute": "remplis-le avant de t'asseoir"
+   },
+   "hu": {
+    "nom": "víz karnyújtásnyira",
+    "accroche": "eggyel _kevesebb ok_ felállni",
+    "colonne": [
+     "egy teli pohár az asztalon megóv attól, hogy a konyhába kóborolj és elveszítsd a fonalat"
+    ],
+    "chute": "töltsd meg, mielőtt leülsz"
+   },
+   "it": {
+    "nom": "l'acqua a portata di mano",
+    "accroche": "un _motivo in meno_ per alzarti",
+    "colonne": [
+     "un bicchiere pieno sulla scrivania ti evita di andare in cucina e perdere il filo"
+    ],
+    "chute": "riempilo prima di sederti"
+   },
+   "lv": {
+    "nom": "ūdens tepat uz galda",
+    "accroche": "viens _iemesls mazāk_ piecelties",
+    "colonne": [
+     "pilna glāze uz galda neļauj tev aiziet uz virtuvi un pazaudēt domu pavedienu"
+    ],
+    "chute": "piepildi to, pirms apsēdies"
+   },
+   "pt-BR": {
+    "nom": "água ao alcance",
+    "accroche": "um _motivo a menos_ para levantar",
+    "colonne": [
+     "um copo cheio na mesa evita que você vá até a cozinha e perca o fio da meada"
+    ],
+    "chute": "encha antes de sentar"
+   },
+   "ro": {
+    "nom": "apă la îndemână",
+    "accroche": "un _motiv în minus_ să te ridici",
+    "colonne": [
+     "un pahar plin pe birou te oprește să mergi la bucătărie și să pierzi firul"
+    ],
+    "chute": "umple-l înainte să te așezi"
+   },
+   "sr": {
+    "nom": "voda na dohvat ruke",
+    "accroche": "jedan _razlog manje_ da ustaneš",
+    "colonne": [
+     "pun čaš na stolu te čuva da ne odlutaš do kuhinje i izgubiš nit"
+    ],
+    "chute": "napuni ga pre nego što sedneš"
+   },
+   "tr": {
+    "nom": "su elinin altında",
+    "accroche": "kalkmak için _bir sebep_ _eksik_",
+    "colonne": [
+     "masandaki dolu bir bardak, mutfağa gidip ipin ucunu kaçırmanı engeller"
+    ],
+    "chute": "oturmadan önce doldur"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-amandier.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "a calm painting in view",
+    "accroche": "_branches_ instead of _tabs_",
+    "colonne": [
+     "a soft painting where your eyes land between tasks gives them a pause that doesn't pull you into a feed",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "put one painting where your eyes rest"
+   },
+   "bg": {
+    "nom": "спокойна картина пред очите",
+    "accroche": "_клони_ вместо _табове_",
+    "colonne": [
+     "мека картина, на която очите ти кацат между задачите, им дава пауза, която не те дърпа към фийда",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "сложи картина там, където очите ти почиват"
+   },
+   "cs": {
+    "nom": "klidný obraz na očích",
+    "accroche": "_větve_ místo _záložek_",
+    "colonne": [
+     "jemný obraz, na kterém ti mezi úkoly spočine zrak, dá očím pauzu, která tě nevtáhne do feedu",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "dej obraz tam, kde odpočívají oči"
+   },
+   "de": {
+    "nom": "ein ruhiges bild im blick",
+    "accroche": "_zweige_ statt _tabs_",
+    "colonne": [
+     "ein sanftes bild, auf dem deine augen zwischen aufgaben landen, gibt ihnen eine pause ohne feed",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "häng ein bild dorthin, wo deine augen ruhen"
+   },
+   "el": {
+    "nom": "ένας ήρεμος πίνακας",
+    "accroche": "_κλαδιά_ αντί για _καρτέλες_",
+    "colonne": [
+     "ένας απαλός πίνακας εκεί που ξεκουράζονται τα μάτια ανάμεσα στις δουλειές δίνει παύση χωρίς να σε τραβά σε feed",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "βάλε έναν πίνακα εκεί που ξεκουράζονται τα μάτια"
+   },
+   "es-419": {
+    "nom": "una pintura tranquila a la vista",
+    "accroche": "_ramas_ en vez de _pestañas_",
+    "colonne": [
+     "una pintura suave donde tus ojos descansan entre tareas les da una pausa que no te jala a un feed",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "pon una pintura donde descansan tus ojos"
+   },
+   "fr": {
+    "nom": "un tableau calme en vue",
+    "accroche": "des _branches_ au lieu des _onglets_",
+    "colonne": [
+     "un tableau doux où tes yeux se posent entre deux tâches leur offre une pause qui ne t'aspire pas dans un fil",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "mets un tableau là où tes yeux se reposent"
+   },
+   "hu": {
+    "nom": "egy nyugodt festmény",
+    "accroche": "_ágak_ a _fülek_ helyett",
+    "colonne": [
+     "egy lágy festmény, amin a szemed megpihen két feladat között, olyan szünetet ad, ami nem húz be egy feedbe",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "tegyél egy festményt oda, ahol a szemed pihen"
+   },
+   "it": {
+    "nom": "un quadro calmo davanti",
+    "accroche": "_rami_ invece di _schede_",
+    "colonne": [
+     "un dipinto morbido dove gli occhi si posano tra un compito e l'altro dà una pausa che non ti trascina in un feed",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "metti un quadro dove riposano gli occhi"
+   },
+   "lv": {
+    "nom": "mierīga glezna redzeslokā",
+    "accroche": "_zari_, nevis _cilnes_",
+    "colonne": [
+     "maiga glezna, uz kuras acis nolaižas starp uzdevumiem, dod tām pauzi, kas neievelk plūsmā",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "noliec gleznu, kur atpūšas acis"
+   },
+   "pt-BR": {
+    "nom": "uma pintura calma à vista",
+    "accroche": "_galhos_ em vez de _abas_",
+    "colonne": [
+     "uma pintura suave onde seus olhos pousam entre as tarefas dá uma pausa que não te puxa para o feed",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "coloque uma pintura onde seus olhos descansam"
+   },
+   "ro": {
+    "nom": "un tablou calm la vedere",
+    "accroche": "_ramuri_ în loc de _taburi_",
+    "colonne": [
+     "un tablou blând unde ochii se opresc între sarcini le dă o pauză care nu te trage în feed",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "pune un tablou unde se odihnesc ochii"
+   },
+   "sr": {
+    "nom": "mirna slika na vidiku",
+    "accroche": "_grane_ umesto _tabova_",
+    "colonne": [
+     "nežna slika na kojoj ti oči odmore između zadataka daje pauzu koja te ne uvlači u feed",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "stavi jednu sliku gde ti se oči odmaraju"
+   },
+   "tr": {
+    "nom": "gözünün önünde sakin bir tablo",
+    "accroche": "_sekmeler_ yerine _dallar_",
+    "colonne": [
+     "işler arasında gözlerinin konduğu yumuşak bir tablo, seni akışa çekmeyen bir mola verir",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "gözlerinin dinlendiği yere bir tablo koy"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fiche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "write the next step",
+    "accroche": "_one_ card, _one_ step",
+    "colonne": [
+     "when you know the very next action, your brain stops circling and just does it"
+    ],
+    "chute": "one card, one step, flip it when done"
+   },
+   "bg": {
+    "nom": "запиши следващата стъпка",
+    "accroche": "_една_ карта, _една_ стъпка",
+    "colonne": [
+     "когато знаеш следващото действие, мозъкът спира да се върти в кръг и просто го прави"
+    ],
+    "chute": "една карта, една стъпка, обърни я, когато е готово"
+   },
+   "cs": {
+    "nom": "napiš další krok",
+    "accroche": "_jedna_ kartička, _jeden_ krok",
+    "colonne": [
+     "když znáš další akci, mozek přestane kroužit a prostě to udělá"
+    ],
+    "chute": "jedna kartička, jeden krok, otoč ji, až bude hotovo"
+   },
+   "de": {
+    "nom": "schreib den nächsten schritt",
+    "accroche": "_eine_ karte, _ein_ schritt",
+    "colonne": [
+     "wenn du die nächste handlung kennst, hört dein gehirn auf zu kreisen und macht es einfach"
+    ],
+    "chute": "eine karte, ein schritt, umdrehen, wenn erledigt"
+   },
+   "el": {
+    "nom": "γράψε το επόμενο βήμα",
+    "accroche": "_μία_ κάρτα, _ένα_ βήμα",
+    "colonne": [
+     "όταν ξέρεις την αμέσως επόμενη κίνηση, ο εγκέφαλος σταματά να γυρίζει γύρω γύρω και την κάνει"
+    ],
+    "chute": "μία κάρτα, ένα βήμα, γύρνα την όταν τελειώσεις"
+   },
+   "es-419": {
+    "nom": "escribe el siguiente paso",
+    "accroche": "_una_ tarjeta, _un_ paso",
+    "colonne": [
+     "cuando sabes la siguiente acción, tu cerebro deja de dar vueltas y la hace"
+    ],
+    "chute": "una tarjeta, un paso, voltéala al terminar"
+   },
+   "fr": {
+    "nom": "écris la prochaine étape",
+    "accroche": "_une_ fiche, _une_ étape",
+    "colonne": [
+     "quand tu connais la toute prochaine action, ton cerveau arrête de tourner en rond et la fait"
+    ],
+    "chute": "une fiche, une étape, retourne-la une fois faite"
+   },
+   "hu": {
+    "nom": "írd le a következő lépést",
+    "accroche": "_egy_ kártya, _egy_ lépés",
+    "colonne": [
+     "ha tudod a következő lépést, az agyad abbahagyja a körözést, és egyszerűen megcsinálja"
+    ],
+    "chute": "egy kártya, egy lépés, fordítsd meg, ha kész"
+   },
+   "it": {
+    "nom": "scrivi il prossimo passo",
+    "accroche": "_un_ cartoncino, _un_ passo",
+    "colonne": [
+     "quando sai qual è la prossima azione, il cervello smette di girare a vuoto e la fa"
+    ],
+    "chute": "un cartoncino, un passo, giralo quando hai finito"
+   },
+   "lv": {
+    "nom": "uzraksti nākamo soli",
+    "accroche": "_viena_ kartīte, _viens_ solis",
+    "colonne": [
+     "kad zini nākamo darbību, smadzenes pārstāj riņķot un vienkārši to izdara"
+    ],
+    "chute": "viena kartīte, viens solis, apgriez, kad gatavs"
+   },
+   "pt-BR": {
+    "nom": "escreva o próximo passo",
+    "accroche": "_um_ cartão, _um_ passo",
+    "colonne": [
+     "quando você sabe a próxima ação, o cérebro para de dar voltas e simplesmente faz"
+    ],
+    "chute": "um cartão, um passo, vire quando terminar"
+   },
+   "ro": {
+    "nom": "scrie următorul pas",
+    "accroche": "_un_ cartonaș, _un_ pas",
+    "colonne": [
+     "când știi următoarea acțiune, creierul nu se mai învârte în cerc și pur și simplu o face"
+    ],
+    "chute": "un cartonaș, un pas, întoarce-l când e gata"
+   },
+   "sr": {
+    "nom": "zapiši sledeći korak",
+    "accroche": "_jedna_ kartica, _jedan_ korak",
+    "colonne": [
+     "kad znaš baš sledeću radnju, mozak prestaje da se vrti u krug i samo je uradi"
+    ],
+    "chute": "jedna kartica, jedan korak, okreni je kad završiš"
+   },
+   "tr": {
+    "nom": "sonraki adımı yaz",
+    "accroche": "_bir_ kart, _bir_ adım",
+    "colonne": [
+     "bir sonraki hareketi bildiğinde beynin dönüp durmayı bırakır ve sadece yapar"
+    ],
+    "chute": "bir kart, bir adım, bitince çevir"
+   }
+  }
+ ]
+}

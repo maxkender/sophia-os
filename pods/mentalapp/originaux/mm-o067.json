@@ -13,7 +13,10 @@
   "tr": "dopamin kaynakları tier list, son kısım #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
   "pt-BR": "tier list de fontes de dopamina, última parte #dopamina #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "tier list źródeł dopaminy, ostatnia część #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
-  "hu": "dopaminforrások tier list, utolsó rész #dopamin #mentalmaxxing #tierlist #önfejlesztés"
+  "hu": "dopaminforrások tier list, utolsó rész #dopamin #mentalmaxxing #tierlist #önfejlesztés",
+  "hr": "tier list izvora dopamina, zadnji dio #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "ro": "tier list cu surse de dopamină, ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "sr": "tier lista izvora dopamina, poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "image": {
@@ -34,7 +37,10 @@
    "tr": "tier list:",
    "pt-BR": "tier list de",
    "pl": "tier list:",
-   "hu": "tier list:"
+   "hu": "tier list:",
+   "hr": "tier list:",
+   "ro": "tier list:",
+   "sr": "tier lista:"
   },
   "gros": {
    "en": "Dopamine",
@@ -45,7 +51,10 @@
    "tr": "dopamin",
    "pt-BR": "fontes de",
    "pl": "źródła",
-   "hu": "dopamin"
+   "hu": "dopamin",
+   "hr": "Izvori",
+   "ro": "Surse",
+   "sr": "Izvori"
   },
   "bas": {
    "en": "sources pt3 (final)",
@@ -56,7 +65,10 @@
    "tr": "kaynakları 3",
    "pt-BR": "dopamina pt3",
    "pl": "dopaminy 3",
-   "hu": "források 3"
+   "hu": "források 3",
+   "hr": "dopamina pt3 kraj",
+   "ro": "de dopamină pt3",
+   "sr": "dopamina pt3 kraj"
   },
   "mise": "collage",
   "par_langue": {
@@ -94,6 +106,102 @@
      ]
     },
     "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7690401294120389889/1",
+     "boite": [
+      280,
+      50,
+      520,
+      430
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7697820355800370448/1",
+     "boite": [
+      222,
+      402,
+      636,
+      756
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "classique"
+   },
+   "hr": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7687779616861293831/1",
+     "boite": [
+      390,
+      260,
+      300,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "sr": {
+    "image": {
+     "src": "7690401294120389889/2",
+     "boite": [
+      216,
+      6,
+      648,
+      498
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -106,7 +214,10 @@
   "tr": "sıralamamı puanla",
   "pt-BR": "avalia meu ranking",
   "pl": "oceń mój ranking",
-  "hu": "értékeld a rangsorom"
+  "hu": "értékeld a rangsorom",
+  "hr": "ocijeni moj poredak",
+  "ro": "notează-mi clasamentul",
+  "sr": "oceni moj poredak"
  },
  "pied": {
   "en": "what’s missing from all 3 parts?",
@@ -117,7 +228,10 @@
   "tr": "3 kısımda da eksik olan ne?",
   "pt-BR": "o que faltou nas 3 partes?",
   "pl": "czego brakuje we wszystkich 3 częściach?",
-  "hu": "mi hiányzik mind a 3 részből?"
+  "hu": "mi hiányzik mind a 3 részből?",
+  "hr": "što fali u sva 3 dijela?",
+  "ro": "ce lipsește din cele 3 părți?",
+  "sr": "šta fali u sva 3 dela?"
  },
  "rangs": [
   {
@@ -133,7 +247,10 @@
     "tr": "gerçek, hak edilen",
     "pt-BR": "real, merecida",
     "pl": "prawdziwe, zasłużone",
-    "hu": "valódi, kiérdemelt"
+    "hu": "valódi, kiérdemelt",
+    "hr": "pravo, zasluženo",
+    "ro": "real, câștigat",
+    "sr": "pravo, zasluženo"
    },
    "cases": [
     {
@@ -153,7 +270,10 @@
       "tr": "yeni bir|rekor",
       "pt-BR": "um novo|recorde",
       "pl": "nowa|życiówka",
-      "hu": "új egyéni|csúcs"
+      "hu": "új egyéni|csúcs",
+      "hr": "novi PR",
+      "ro": "un PR nou",
+      "sr": "novi PR"
      }
     },
     {
@@ -173,7 +293,10 @@
       "tr": "doğada|bir gün",
       "pt-BR": "um dia na|natureza",
       "pl": "dzień|w naturze",
-      "hu": "egy nap|a szabadban"
+      "hu": "egy nap|a szabadban",
+      "hr": "dan|u prirodi",
+      "ro": "o zi|în natură",
+      "sr": "dan|u prirodi"
      }
     },
     {
@@ -193,7 +316,10 @@
       "tr": "bir beceride|ustalaşmak",
       "pt-BR": "dominar uma|habilidade",
       "pl": "opanować|umiejętność",
-      "hu": "profi lenni|valamiben"
+      "hu": "profi lenni|valamiben",
+      "hr": "savladati|vještinu",
+      "ro": "să stăpânești|un skill",
+      "sr": "savladati|veštinu"
      }
     },
     {
@@ -214,7 +340,10 @@
     "tr": "güçlü",
     "pt-BR": "forte",
     "pl": "mocne",
-    "hu": "erős"
+    "hu": "erős",
+    "hr": "jako",
+    "ro": "puternic",
+    "sr": "jako"
    },
    "cases": [
     {
@@ -234,7 +363,10 @@
       "tr": "yürümek",
       "pt-BR": "caminhar",
       "pl": "spacer",
-      "hu": "séta"
+      "hu": "séta",
+      "hr": "šetnja",
+      "ro": "plimbări",
+      "sr": "šetnja"
      }
     },
     {
@@ -254,7 +386,10 @@
       "tr": "derin uyku",
       "pt-BR": "sono|profundo",
       "pl": "głęboki sen",
-      "hu": "mély alvás"
+      "hu": "mély alvás",
+      "hr": "dubok san",
+      "ro": "somn profund",
+      "sr": "dubok san"
      }
     },
     {
@@ -274,7 +409,10 @@
       "tr": "meditasyon",
       "pt-BR": "meditação",
       "pl": "medytacja",
-      "hu": "meditáció"
+      "hu": "meditáció",
+      "hr": "meditacija",
+      "ro": "meditație",
+      "sr": "meditacija"
      }
     },
     {
@@ -294,7 +432,10 @@
       "tr": "soğuk duş",
       "pt-BR": "banho gelado",
       "pl": "zimny prysznic",
-      "hu": "hideg zuhany"
+      "hu": "hideg zuhany",
+      "hr": "hladni tuš",
+      "ro": "duș rece",
+      "sr": "hladan tuš"
      }
     }
    ]
@@ -312,7 +453,10 @@
     "tr": "sağlam",
     "pt-BR": "sólido",
     "pl": "solidne",
-    "hu": "stabil"
+    "hu": "stabil",
+    "hr": "solidno",
+    "ro": "solid",
+    "sr": "solidno"
    },
    "cases": [
     {
@@ -332,7 +476,10 @@
       "tr": "evcil hayvanla|vakit",
       "pt-BR": "tempo com|o pet",
       "pl": "czas|ze zwierzakiem",
-      "hu": "idő|a kedvenceddel"
+      "hu": "idő|a kedvenceddel",
+      "hr": "vrijeme|s ljubimcem",
+      "ro": "timp cu|animalul tău",
+      "sr": "vreme sa ljubimcem"
      }
     },
     {
@@ -352,7 +499,10 @@
       "tr": "iyi yemek",
       "pt-BR": "comida boa",
       "pl": "dobre jedzenie",
-      "hu": "jó kaja"
+      "hu": "jó kaja",
+      "hr": "dobra hrana",
+      "ro": "mâncare bună",
+      "sr": "dobra hrana"
      }
     },
     {
@@ -372,7 +522,10 @@
       "tr": "yemek yapmak",
       "pt-BR": "cozinhar",
       "pl": "gotowanie",
-      "hu": "főzés"
+      "hu": "főzés",
+      "hr": "kuhanje",
+      "ro": "gătit",
+      "sr": "kuvanje"
      }
     },
     {
@@ -392,7 +545,10 @@
       "tr": "plak",
       "pt-BR": "vinil",
       "pl": "winyle",
-      "hu": "bakelit"
+      "hu": "bakelit",
+      "hr": "vinili",
+      "ro": "viniluri",
+      "sr": "vinil"
      }
     }
    ]
@@ -410,7 +566,10 @@
     "tr": "nötr",
     "pt-BR": "neutro",
     "pl": "neutralne",
-    "hu": "semleges"
+    "hu": "semleges",
+    "hr": "neutralno",
+    "ro": "neutru",
+    "sr": "neutralno"
    },
    "cases": [
     {
@@ -430,7 +589,10 @@
       "tr": "kahve",
       "pt-BR": "café",
       "pl": "kawa",
-      "hu": "kávé"
+      "hu": "kávé",
+      "hr": "kava",
+      "ro": "cafea",
+      "sr": "kafa"
      }
     },
     {
@@ -450,7 +612,10 @@
       "tr": "filmler",
       "pt-BR": "filmes",
       "pl": "filmy",
-      "hu": "filmek"
+      "hu": "filmek",
+      "hr": "filmovi",
+      "ro": "filme",
+      "sr": "filmovi"
      }
     },
     {
@@ -470,7 +635,10 @@
       "tr": "espresso",
       "pt-BR": "espresso",
       "pl": "espresso",
-      "hu": "eszpresszó"
+      "hu": "eszpresszó",
+      "hr": "espresso",
+      "ro": "espresso",
+      "sr": "espreso"
      }
     },
     {
@@ -490,7 +658,10 @@
       "tr": "alışveriş",
       "pt-BR": "compras",
       "pl": "zakupy",
-      "hu": "vásárlás"
+      "hu": "vásárlás",
+      "hr": "šoping",
+      "ro": "shopping",
+      "sr": "šoping"
      }
     }
    ]
@@ -508,7 +679,10 @@
     "tr": "ucuz",
     "pt-BR": "barata",
     "pl": "tanie",
-    "hu": "olcsó"
+    "hu": "olcsó",
+    "hr": "jeftino",
+    "ro": "ieftin",
+    "sr": "jeftino"
    },
    "cases": [
     {
@@ -528,7 +702,10 @@
       "tr": "abur cubur",
       "pt-BR": "junk food",
       "pl": "fast food",
-      "hu": "gyorskaja"
+      "hu": "gyorskaja",
+      "hr": "brza hrana",
+      "ro": "junk food",
+      "sr": "brza hrana"
      }
     },
     {
@@ -548,7 +725,10 @@
       "tr": "gaming",
       "pt-BR": "gaming",
       "pl": "gaming",
-      "hu": "gaming"
+      "hu": "gaming",
+      "hr": "gaming",
+      "ro": "gaming",
+      "sr": "gejming"
      }
     },
     {
@@ -568,7 +748,10 @@
       "tr": "beğeniler",
       "pt-BR": "likes",
       "pl": "lajki",
-      "hu": "lájkok"
+      "hu": "lájkok",
+      "hr": "lajkovi",
+      "ro": "like-uri",
+      "sr": "lajkovi"
      }
     },
     {
@@ -588,7 +771,10 @@
       "tr": "youtube",
       "pt-BR": "youtube",
       "pl": "youtube",
-      "hu": "youtube"
+      "hu": "youtube",
+      "hr": "youtube",
+      "ro": "youtube",
+      "sr": "youtube"
      }
     }
    ]
@@ -607,7 +793,10 @@
    "tr": "işe yaramaz",
    "pt-BR": "inútil",
    "pl": "bezużyteczne",
-   "hu": "haszontalan"
+   "hu": "haszontalan",
+   "hr": "beskorisno",
+   "ro": "inutil",
+   "sr": "beskorisno"
   },
   "cases": [
    {
@@ -627,7 +816,10 @@
      "tr": "bitmeyen reels",
      "pt-BR": "reels sem fim",
      "pl": "nieskończone|reelsy",
-     "hu": "végtelen reels"
+     "hu": "végtelen reels",
+     "hr": "beskonačni|reelsi",
+     "ro": "reels-uri|la nesfârșit",
+     "sr": "beskrajni rilsovi"
     }
    },
    {
@@ -647,7 +839,10 @@
      "tr": "bahis|uygulamaları",
      "pt-BR": "apps de|aposta",
      "pl": "apki|bukmacherskie",
-     "hu": "fogadós|appok"
+     "hu": "fogadós|appok",
+     "hr": "kladioničke|aplikacije",
+     "ro": "aplicații|de pariuri",
+     "sr": "kladioničke apke"
     }
    },
    {
@@ -667,7 +862,10 @@
      "tr": "gece 3’te|scroll",
      "pt-BR": "scroll|às 3h",
      "pl": "scroll|o 3 w nocy",
-     "hu": "hajnali 3-as|görgetés"
+     "hu": "hajnali 3-as|görgetés",
+     "hr": "skrolanje|u 3 ujutro",
+     "ro": "scroll|la 3 noaptea",
+     "sr": "skrolovanje u 3 ujutru"
     }
    },
    {
@@ -687,10 +885,13 @@
      "tr": "senin seçimin|(yorum yap)",
      "pt-BR": "sua opção|(comenta)",
      "pl": "twoja opcja|(komentuj)",
-     "hu": "a te opciód|(kommentelj)"
+     "hu": "a te opciód|(kommentelj)",
+     "hr": "tvoj izbor|(komentiraj)",
+     "ro": "opțiunea ta|(comentează)",
+     "sr": "tvoj izbor|(komentariši)"
     }
    }
   ]
  },
- "notes": "routine du 17/11 : déclinaison G1 du remake 7688926567183027474 (« tier list of Dopamine sources pt3 (final) », es 6,2 k, r 6,16), titre mot pour mot, en tier list originale (autres images, autre couverture). Parent déclaré : la version Sophia (015a132c). cta B. 9 langues. Refusé le 17/11 (accroche_voisine avec mm-o066, même jour) : à déposer demain. Livré le 18/11 en en, fr, de, es seulement, couverture propre à chaque langue (en : collage scanners, fr : Hardy, de : collage pape DJ, es : aura)."
+ "notes": "routine du 17/11 : déclinaison G1 du remake 7688926567183027474 (« tier list of Dopamine sources pt3 (final) », es 6,2 k, r 6,16), titre mot pour mot, en tier list originale (autres images, autre couverture). Parent déclaré : la version Sophia (015a132c). cta B. 9 langues. Refusé le 17/11 (accroche_voisine avec mm-o066, même jour) : à déposer demain. Livré le 18/11 en en, fr, de, es seulement, couverture propre à chaque langue (en : collage scanners, fr : Hardy, de : collage pape DJ, es : aura). Rattrapage du 19/11 (hu, it, pl, pt-BR, tr), couverture propre à chaque langue. Rattrapage du 24/11 : hr, ro (langues ouvertes le 24/11, textes traduits par un sous-agent puis relus sur la planche)."
 }

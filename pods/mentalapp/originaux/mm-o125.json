@@ -1,0 +1,576 @@
+{
+ "id": "mm-o125",
+ "titre": "Evening habits that protect tomorrow",
+ "position_app": 2,
+ "legendes": {
+  "en": "evening habits that protect tomorrow, ranked #eveningroutine #mentalmaxxing #tierlist #selfimprovement",
+  "pl": "wieczorne nawyki, które chronią twoje jutro, ranking #wieczornarutyna #mentalmaxxing #tierlist #rozwojosobisty",
+  "fr": "les habitudes du soir qui sauvent ton lendemain, classées #routinedusoir #mentalmaxxing #tierlist #developpementpersonnel",
+  "hu": "esti szokások, amik megvédik a holnapot, rangsorolva #estirutin #mentalmaxxing #tierlist #önfejlesztés",
+  "de": "Abendgewohnheiten, die deinen nächsten Tag retten, gerankt #abendroutine #mentalmaxxing #tierlist #selbstverbesserung"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7687663666392583432/2",
+   "boite": [
+    55,
+    590,
+    380,
+    430
+   ]
+  },
+  "haut": {
+   "en": "evening habits",
+   "pl": "wieczorne nawyki",
+   "fr": "les habitudes du soir",
+   "hu": "esti szokások,",
+   "de": "Abendgewohnheiten,"
+  },
+  "gros": {
+   "en": "that protect",
+   "pl": "które chronią",
+   "fr": "qui sauvent",
+   "hu": "amik megvédik",
+   "de": "die dein Morgen"
+  },
+  "bas": {
+   "en": "tomorrow",
+   "pl": "jutro",
+   "fr": "ton lendemain",
+   "hu": "a holnapot",
+   "de": "retten"
+  },
+  "edition": {
+   "en": "tomorrow-you edition",
+   "pl": "edycja jutrzejszego ciebie",
+   "fr": "édition toi de demain",
+   "hu": "holnapi éned kiadás",
+   "de": "Edition: dein Morgen-Ich"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7697820355800370448/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7687663666392583432/1",
+     "boite": [
+      128,
+      498,
+      824,
+      450
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7697820355800370448/1",
+     "boite": [
+      222,
+      402,
+      636,
+      756
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my evening",
+  "pl": "oceń mój wieczór",
+  "fr": "note ma soirée",
+  "hu": "értékeld az estém",
+  "de": "bewerte meinen Abend"
+ },
+ "pied": {
+  "en": "how did you wake up today?",
+  "pl": "jak się dziś obudziłeś?",
+  "fr": "t’es réveillé comment ce matin ?",
+  "hu": "hogy ébredtél ma?",
+  "de": "wie bist du heute aufgewacht?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "protects tomorrow",
+    "pl": "chroni jutro",
+    "fr": "protège demain",
+    "hu": "megvédi a holnapot",
+    "de": "schützt morgen"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|before bed",
+      "pl": "czytanie|przed snem",
+      "fr": "lire avant|de dormir",
+      "hu": "olvasás|lefekvés előtt",
+      "de": "Lesen vor|dem Schlafen"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "setting|tomorrow’s goal",
+      "pl": "cel|na jutro",
+      "fr": "fixer l’objectif|de demain",
+      "hu": "holnapi cél|kitűzése",
+      "de": "Ziel für|morgen setzen"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone out|of the room",
+      "pl": "telefon|poza sypialnią",
+      "fr": "téléphone|hors chambre",
+      "hu": "telefon|a szobán kívül",
+      "de": "Handy raus|aus dem Zimmer"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pl": "mocne",
+    "fr": "fort",
+    "hu": "erős",
+    "de": "stark"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pl": "ziołowa herbata",
+      "fr": "tisane",
+      "hu": "gyógytea",
+      "de": "Kräutertee"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pl": "medytacja",
+      "fr": "méditation",
+      "hu": "meditáció",
+      "de": "Meditation"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "hot shower",
+      "pl": "gorący prysznic",
+      "fr": "douche chaude",
+      "hu": "forró zuhany",
+      "de": "heiße Dusche"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "evening walk",
+      "pl": "wieczorny spacer",
+      "fr": "balade du soir",
+      "hu": "esti séta",
+      "de": "Abendspaziergang"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "pl": "solidne",
+    "fr": "solide",
+    "hu": "stabil",
+    "de": "solide"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "a game|of chess",
+      "pl": "partia|szachów",
+      "fr": "une partie|d’échecs",
+      "hu": "egy parti|sakk",
+      "de": "eine Partie|Schach"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "time with|a pet",
+      "pl": "czas|ze zwierzakiem",
+      "fr": "temps avec|un animal",
+      "hu": "idő a|háziállattal",
+      "de": "Zeit mit|einem Haustier"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|dinner",
+      "pl": "gotowanie|kolacji",
+      "fr": "cuisiner|le dîner",
+      "hu": "vacsorát|főzni",
+      "de": "Abendessen|kochen"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "pl": "cały album",
+      "fr": "un album entier",
+      "hu": "egy teljes album",
+      "de": "ein ganzes Album"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "it depends",
+    "pl": "zależy",
+    "fr": "ça dépend",
+    "hu": "attól függ",
+    "de": "kommt drauf an"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "old playlists",
+      "pl": "stare playlisty",
+      "fr": "vieilles playlists",
+      "hu": "régi playlistek",
+      "de": "alte Playlists"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "pl": "nocna przekąska",
+      "fr": "grignotage tardif",
+      "hu": "késői nasi",
+      "de": "später Snack"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "evening nap",
+      "pl": "wieczorna drzemka",
+      "fr": "sieste du soir",
+      "hu": "esti szundi",
+      "de": "Abendnickerchen"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one movie",
+      "pl": "jeden film",
+      "fr": "un seul film",
+      "hu": "egy film",
+      "de": "ein Film"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "costs you",
+    "pl": "kosztuje cię",
+    "fr": "te coûte",
+    "hu": "megfizetsz érte",
+    "de": "kostet dich"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "junk food",
+      "pl": "śmieciowe żarcie",
+      "fr": "malbouffe",
+      "hu": "szemétkaja",
+      "de": "Junkfood"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "coffee|after 5pm",
+      "pl": "kawa|po 17",
+      "fr": "café|après 17h",
+      "hu": "kávé|17 óra után",
+      "de": "Kaffee|nach 17 Uhr"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|till 2am",
+      "pl": "granie|do 2 w nocy",
+      "fr": "gaming|jusqu’à 2h",
+      "hu": "gaming|hajnali 2-ig",
+      "de": "Gaming|bis 2 Uhr"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "pl": "youtube|w łóżku",
+      "fr": "youtube|au lit",
+      "hu": "youtube|az ágyban",
+      "de": "YouTube|im Bett"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "ruins tomorrow",
+   "pl": "rujnuje jutro",
+   "fr": "ruine demain",
+   "hu": "tönkreteszi a holnapot",
+   "de": "ruiniert morgen"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "fr": "reels au lit",
+     "hu": "reels az ágyban",
+     "de": "Reels im Bett"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "fr": "scroller sans fin",
+     "hu": "doomscrolling",
+     "de": "Doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "bukmacherka",
+     "fr": "applis de paris",
+     "hu": "fogadási appok",
+     "de": "Wett-Apps"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te tipped|(kommenteld)",
+     "de": "deine Wahl|(kommentiere)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 03/12 : déclinaison G2 #3 de la boîte (parent mm-o091-s, 6,1 k vues en pt-BR), accroche reformulée « Evening habits that protect tomorrow ». Cases du parent remélangées, Sophia en 2e case du S+. Langues en, pl, fr, hu, de ; couverture propre à chaque langue.",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "eec47387-3daa-4c39-867a-0f416d754d51"
+}

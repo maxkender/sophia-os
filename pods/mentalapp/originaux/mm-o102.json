@@ -1,0 +1,863 @@
+{
+ "id": "mm-o102",
+ "titre": "Things that age your brain",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that age your brain, ranked #brainhealth #mentalmaxxing #tierlist #brainrot",
+  "it": "cose che invecchiano il tuo cervello, in classifica #cervello #mentalmaxxing #tierlist #brainrot",
+  "es": "cosas que envejecen tu cerebro, en ranking #cerebro #mentalmaxxing #tierlist #brainrot",
+  "pt-BR": "coisas que envelhecem seu cérebro, ranqueadas #cerebro #mentalmaxxing #tierlist #brainrot",
+  "de": "Dinge, die dein Gehirn altern lassen, gerankt #gehirn #mentalmaxxing #tierlist #brainrot",
+  "fr": "ce qui fait vieillir ton cerveau, classé #cerveau #mentalmaxxing #tierlist #brainrot",
+  "hu": "dolgok, amik öregítik az agyad, rangsorolva #agy #mentalmaxxing #tierlist #brainrot",
+  "pl": "rzeczy, które postarzają twój mózg, ranking #mózg #mentalmaxxing #tierlist #brainrot",
+  "ro": "lucruri care îți îmbătrânesc creierul, în clasament #creier #mentalmaxxing #tierlist #brainrot",
+  "tr": "beynini yaşlandıran şeyler, sıralandı #beyin #mentalmaxxing #tierlist #brainrot",
+  "sr": "stvari koje stare tvoj mozak, rangirano #zdravmozak #mentalmaxxing #tierlist #brainrot"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7695071104116870407/1",
+   "boite": [
+    260,
+    320,
+    560,
+    600
+   ]
+  },
+  "haut": {
+   "en": "things that",
+   "it": "cose che",
+   "es": "cosas que",
+   "pt-BR": "coisas que",
+   "de": "Dinge, die",
+   "fr": "ce qui fait",
+   "hu": "dolgok, amik",
+   "pl": "rzeczy, które",
+   "ro": "lucruri care îți",
+   "tr": "beynini",
+   "sr": "stvari koje"
+  },
+  "gros": {
+   "en": "age",
+   "it": "invecchiano",
+   "es": "envejecen",
+   "pt-BR": "envelhecem",
+   "de": "dein Gehirn",
+   "fr": "vieillir",
+   "hu": "öregítik",
+   "pl": "postarzają",
+   "ro": "îmbătrânesc",
+   "tr": "yaşlandıran",
+   "sr": "stare"
+  },
+  "bas": {
+   "en": "your brain",
+   "it": "il tuo cervello",
+   "es": "tu cerebro",
+   "pt-BR": "seu cérebro",
+   "de": "altern lassen",
+   "fr": "ton cerveau",
+   "hu": "az agyad",
+   "pl": "twój mózg",
+   "ro": "creierul",
+   "tr": "şeyler",
+   "sr": "tvoj mozak"
+  },
+  "edition": {
+   "en": "brain health edition",
+   "it": "edizione cervello",
+   "es": "edición cerebro",
+   "pt-BR": "edição cérebro",
+   "de": "Gehirn-Edition",
+   "fr": "édition cerveau",
+   "hu": "agyegészség kiadás",
+   "pl": "edycja: mózg",
+   "ro": "ediția creier",
+   "tr": "beyin sağlığı versiyonu",
+   "sr": "izdanje: zdrav mozak"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7697820355800370448/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7693198322500259090/1",
+     "boite": [
+      265,
+      425,
+      580,
+      815
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/1",
+     "boite": [
+      252,
+      402,
+      606,
+      726
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7692474077684059400/1",
+     "boite": [
+      290,
+      430,
+      520,
+      500
+     ]
+    },
+    "mise": "collage"
+   },
+   "sr": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "prove me wrong",
+  "it": "dimostrami il contrario",
+  "es": "demuéstrame lo contrario",
+  "pt-BR": "me prova o contrário",
+  "de": "beweis mir das Gegenteil",
+  "fr": "prouve-moi le contraire",
+  "hu": "cáfolj meg",
+  "pl": "udowodnij, że nie",
+  "ro": "contrazice-mă",
+  "tr": "aksini kanıtla",
+  "sr": "dokaži da grešim"
+ },
+ "pied": {
+  "en": "which one are you guilty of?",
+  "it": "di quale sei colpevole?",
+  "es": "¿de cuál eres culpable?",
+  "pt-BR": "de qual você é culpado?",
+  "de": "wobei fühlst du dich ertappt?",
+  "fr": "lequel tu fais, avoue ?",
+  "hu": "te melyikben vagy bűnös?",
+  "pl": "do czego się przyznajesz?",
+  "ro": "tu de care ești vinovat?",
+  "tr": "sen hangisinden suçlusun?",
+  "sr": "za šta si ti kriv?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "keeps it young",
+    "it": "lo tiene giovane",
+    "es": "lo mantiene joven",
+    "pt-BR": "mantém jovem",
+    "de": "hält es jung",
+    "fr": "le garde jeune",
+    "hu": "fiatalon tartja",
+    "pl": "trzyma go młodym",
+    "ro": "îl ține tânăr",
+    "tr": "genç tutar",
+    "sr": "čuva ga mladim"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "it": "imparare qualcosa",
+      "es": "aprender algo",
+      "pt-BR": "aprender|algo novo",
+      "de": "etwas Neues lernen",
+      "fr": "apprendre|une compétence",
+      "hu": "új skill|tanulása",
+      "pl": "nauka|czegoś nowego",
+      "ro": "să înveți|ceva nou",
+      "tr": "yeni bir şey|öğrenmek",
+      "sr": "učenje|veštine"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading",
+      "it": "leggere",
+      "es": "leer",
+      "pt-BR": "ler",
+      "de": "lesen",
+      "fr": "lire",
+      "hu": "olvasás",
+      "pl": "czytanie",
+      "ro": "cititul",
+      "tr": "kitap okumak",
+      "sr": "čitanje"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "it": "una lunga|passeggiata",
+      "es": "un paseo|largo",
+      "pt-BR": "caminhada longa|lá fora",
+      "de": "ein langer|Spaziergang",
+      "fr": "une longue|marche dehors",
+      "hu": "hosszú séta|a szabadban",
+      "pl": "długi spacer|na dworze",
+      "ro": "o plimbare|lungă afară",
+      "tr": "dışarıda|uzun yürüyüş",
+      "sr": "duga šetnja|napolju"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "protects it",
+    "it": "lo protegge",
+    "es": "lo protege",
+    "pt-BR": "protege",
+    "de": "schützt es",
+    "fr": "le protège",
+    "hu": "védi",
+    "pl": "chroni go",
+    "ro": "îl protejează",
+    "tr": "korur",
+    "sr": "štiti ga"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "it": "8 ore di sonno",
+      "es": "8h de sueño",
+      "pt-BR": "8h de sono",
+      "de": "8h Schlaf",
+      "fr": "8h|de sommeil",
+      "hu": "8 óra alvás",
+      "pl": "8h snu",
+      "ro": "8 ore|de somn",
+      "tr": "8 saat uyku",
+      "sr": "8h sna"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "it": "meditazione",
+      "es": "meditación",
+      "pt-BR": "meditação",
+      "de": "Meditation",
+      "fr": "méditation",
+      "hu": "meditáció",
+      "pl": "medytacja",
+      "ro": "meditație",
+      "tr": "meditasyon",
+      "sr": "meditacija"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess",
+      "it": "scacchi",
+      "es": "ajedrez",
+      "pt-BR": "xadrez",
+      "de": "Schach",
+      "fr": "échecs",
+      "hu": "sakk",
+      "pl": "szachy",
+      "ro": "șah",
+      "tr": "satranç",
+      "sr": "šah"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "it": "doccia fredda",
+      "es": "ducha fría",
+      "pt-BR": "banho gelado",
+      "de": "kalte Dusche",
+      "fr": "douche|froide",
+      "hu": "hideg zuhany",
+      "pl": "zimny|prysznic",
+      "ro": "duș rece",
+      "tr": "soğuk duş",
+      "sr": "hladan tuš"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "fine",
+    "it": "ok",
+    "es": "bien",
+    "pt-BR": "ok",
+    "de": "okay",
+    "fr": "ça va",
+    "hu": "rendben",
+    "pl": "okej",
+    "ro": "ok",
+    "tr": "idare eder",
+    "sr": "okej"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "it": "musica",
+      "es": "música",
+      "pt-BR": "música",
+      "de": "Musik",
+      "fr": "musique",
+      "hu": "zene",
+      "pl": "muzyka",
+      "ro": "muzică",
+      "tr": "müzik",
+      "sr": "muzika"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "it": "cucinare",
+      "es": "cocinar",
+      "pt-BR": "cozinhar",
+      "de": "Kochen",
+      "fr": "cuisiner",
+      "hu": "főzés",
+      "pl": "gotowanie",
+      "ro": "gătit",
+      "tr": "yemek yapmak",
+      "sr": "kuvanje"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "it": "bere acqua",
+      "es": "beber agua",
+      "pt-BR": "água",
+      "de": "Wasser trinken",
+      "fr": "boire|de l’eau",
+      "hu": "vízivás",
+      "pl": "picie wody",
+      "ro": "apă",
+      "tr": "su içmek",
+      "sr": "voda"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "a podcast",
+      "it": "un podcast",
+      "es": "un pódcast",
+      "pt-BR": "um podcast",
+      "de": "ein Podcast",
+      "fr": "un podcast",
+      "hu": "egy podcast",
+      "pl": "podcast",
+      "ro": "un podcast",
+      "tr": "bir podcast",
+      "sr": "podkast"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "slowly ages it",
+    "it": "invecchia piano",
+    "es": "envejece lento",
+    "pt-BR": "envelhece devagar",
+    "de": "altert langsam",
+    "fr": "vieillit doucement",
+    "hu": "lassan öregíti",
+    "pl": "powoli postarza",
+    "ro": "îmbătrânire lentă",
+    "tr": "yavaş yaşlandırır",
+    "sr": "polako ga stari"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "espresso",
+      "it": "espresso",
+      "es": "espresso",
+      "pt-BR": "espresso",
+      "de": "Espresso",
+      "fr": "expresso",
+      "hu": "eszpresszó",
+      "pl": "espresso",
+      "ro": "espresso",
+      "tr": "espresso",
+      "sr": "espreso"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series",
+      "it": "una serie",
+      "es": "una serie",
+      "pt-BR": "uma série",
+      "de": "eine Serie",
+      "fr": "une série",
+      "hu": "egy sorozat",
+      "pl": "serial",
+      "ro": "un serial",
+      "tr": "dizi",
+      "sr": "serija"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "it": "shopping|online",
+      "es": "compras|online",
+      "pt-BR": "compras|online",
+      "de": "Online-|Shopping",
+      "fr": "shopping|en ligne",
+      "hu": "online|vásárlás",
+      "pl": "zakupy|online",
+      "ro": "cumpărături|online",
+      "tr": "online|alışveriş",
+      "sr": "onlajn|šoping"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "sleeping in",
+      "it": "dormire tanto",
+      "es": "dormir de más",
+      "pt-BR": "dormir|até tarde",
+      "de": "ausschlafen",
+      "fr": "grasse mat’",
+      "hu": "délig alvás",
+      "pl": "spanie|do południa",
+      "ro": "dormit|până târziu",
+      "tr": "öğlene kadar|uyumak",
+      "sr": "spavanje do podne"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "ages it fast",
+    "it": "invecchia in fretta",
+    "es": "envejece rápido",
+    "pt-BR": "envelhece rápido",
+    "de": "altert schnell",
+    "fr": "le vieillit vite",
+    "hu": "gyorsan öregíti",
+    "pl": "szybko postarza",
+    "ro": "îmbătrânire rapidă",
+    "tr": "hızla yaşlandırır",
+    "sr": "brzo ga stari"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "it": "zucchero",
+      "es": "azúcar",
+      "pt-BR": "açúcar",
+      "de": "Zucker",
+      "fr": "sucre",
+      "hu": "cukor",
+      "pl": "cukier",
+      "ro": "zahăr",
+      "tr": "şeker",
+      "sr": "šećer"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all night",
+      "it": "gaming tutta|la notte",
+      "es": "gaming toda|la noche",
+      "pt-BR": "jogar|a noite toda",
+      "de": "Gaming die|ganze Nacht",
+      "fr": "gaming|toute la nuit",
+      "hu": "egész éjjel|gaming",
+      "pl": "granie|całą noc",
+      "ro": "gaming|toată noaptea",
+      "tr": "sabaha kadar|oyun",
+      "sr": "gejming|cele noći"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "it": "youtube|a letto",
+      "es": "youtube|en la cama",
+      "pt-BR": "youtube|na cama",
+      "de": "YouTube|im Bett",
+      "fr": "youtube|au lit",
+      "hu": "youtube|az ágyban",
+      "pl": "youtube|w łóżku",
+      "ro": "youtube|în pat",
+      "tr": "yatakta|youtube",
+      "sr": "youtube|u krevetu"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "it": "chat|di gruppo",
+      "es": "chats|de grupo",
+      "pt-BR": "grupos|de conversa",
+      "de": "gruppenchats",
+      "fr": "les convs|de groupe",
+      "hu": "csoportos|chatek",
+      "pl": "czaty|grupowe",
+      "ro": "grupuri|de chat",
+      "tr": "grup|sohbetleri",
+      "sr": "grupni četovi"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "brainrot",
+   "it": "brainrot",
+   "es": "brainrot",
+   "pt-BR": "brainrot",
+   "de": "Brainrot",
+   "fr": "brainrot",
+   "hu": "brainrot",
+   "pl": "brainrot",
+   "ro": "brainrot",
+   "tr": "brainrot",
+   "sr": "brainrot"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "it": "doomscrolling",
+     "es": "scroll infinito",
+     "pt-BR": "doomscrolling",
+     "de": "Doomscrolling",
+     "fr": "scroller|sans fin",
+     "hu": "végtelen|görgetés",
+     "pl": "doomscrolling",
+     "ro": "doomscrolling",
+     "tr": "sonsuz|kaydırma",
+     "sr": "doomscrolling"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "it": "reel infiniti",
+     "es": "reels sin fin",
+     "pt-BR": "reels infinitos",
+     "de": "endlose Reels",
+     "fr": "reels|à l’infini",
+     "hu": "végtelen|reels",
+     "pl": "niekończące|się reelsy",
+     "ro": "reels|la nesfârșit",
+     "tr": "bitmeyen|reels",
+     "sr": "beskrajni rilsi"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "it": "app di scommesse",
+     "es": "apps de apuestas",
+     "pt-BR": "apps de aposta",
+     "de": "Wett-Apps",
+     "fr": "applis|de paris",
+     "hu": "fogadási|appok",
+     "pl": "aplikacje|bukmacherskie",
+     "ro": "aplicații|de pariuri",
+     "tr": "bahis|uygulamaları",
+     "sr": "aplikacije za klađenje"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "de": "deine Wahl|(kommentiere)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te tipped|(kommentben)",
+     "pl": "twoja opcja|(skomentuj)",
+     "ro": "varianta ta|(comentează)",
+     "tr": "senin seçimin|(yorumla)",
+     "sr": "tvoj izbor|(komentar)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 25/11 : full test, accroche « things that X », thème vieillissement du cerveau. Langues en, it, es, pt-BR, de ; couverture propre à chaque langue. cta A bis (2e case du S+). Rattrapage du 30/11 : fr, hu, pl, ro, tr (textes traduits par un sous-agent, relus sur la planche)."
+}

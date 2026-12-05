@@ -1,0 +1,551 @@
+{
+  "id": "hl-039",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "d42e0743-eee7-4aae-91ff-630ebd1fa2c3",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G1 de hl-010 (« How to reply when she leaves you on read. », titre mot pour mot ; passages el 4,1 k (r 3,52)). Même gabarit « Instead of: / Say: », autres situations, autre tableau, autre cta. Carte Artura (3) : Fragonard, The Love Letter (The Met 436322), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : une jeune femme, une lettre et des fleurs à la main, lève les yeux vers nous. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/fragonard-lettre.jpg": {
+      "musee": "The Met",
+      "id": "436322",
+      "titre": "The Love Letter",
+      "artiste": "Jean Honoré Fragonard",
+      "date": "early 1770s",
+      "url": "https://www.metmuseum.org/art/collection/search/436322"
+    }
+  },
+  "titre": {
+    "en": "How to reply when she leaves you on read.",
+    "el": "Τι να κάνεις όταν σε αφήνει στο seen.",
+    "es-419": "Qué hacer cuando te deja en visto.",
+    "it": "Cosa fare quando ti lascia in visualizzato.",
+    "hu": "Mit tegyél, ha látta, de nem válaszol.",
+    "sr": "Šta da radiš kad te ostavi na seen.",
+    "pt-BR": "O que fazer quando ela te deixa no vácuo.",
+    "sk": "Ako odpovedať, keď ťa nechá na prečítaní.",
+    "es": "Qué hacer cuando te deja en visto."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #texting ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO REPLY\nWHEN SHE LEAVES\nYOU ON READ."
+      },
+      "el": {
+        "titre": "ΤΙ ΝΑ ΚΑΝΕΙΣ\nΟΤΑΝ ΣΕ ΑΦΗΝΕΙ\nΣΤΟ SEEN."
+      },
+      "es-419": {
+        "titre": "QUÉ HACER\nCUANDO TE DEJA\nEN VISTO."
+      },
+      "it": {
+        "titre": "COSA FARE\nQUANDO TI LASCIA\nIN VISUALIZZATO."
+      },
+      "hu": {
+        "titre": "MIT TEGYÉL,\nHA LÁTTA,\nDE NEM VÁLASZOL."
+      },
+      "sr": {
+        "titre": "ŠTA DA RADIŠ\nKAD TE OSTAVI\nNA SEEN."
+      },
+      "pt-BR": {
+        "titre": "O QUE FAZER\nQUANDO ELA\nTE DEIXA\nNO VÁCUO."
+      },
+      "sk": {
+        "titre": "AKO ODPOVEDAŤ,\nKEĎ ŤA NECHÁ\nNA PREČÍTANÍ."
+      },
+      "es": {
+        "titre": "QUÉ HACER\nCUANDO TE DEJA\nEN VISTO."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The first evening.",
+        "paragraphes": [
+          "**Instead of:**\n“Hello???”",
+          "**Say:**\nNothing. Go to the gym.\nSee your friends."
+        ]
+      },
+      "el": {
+        "titre": "Το πρώτο βράδυ.",
+        "paragraphes": [
+          "**Αντί για:**\n«Γεια???»",
+          "**Πες:**\nΤίποτα. Πήγαινε γυμναστήριο. Δες τους φίλους σου."
+        ]
+      },
+      "es-419": {
+        "titre": "La primera noche.",
+        "paragraphes": [
+          "**En vez de:**\n“¿¿¿Hola???”",
+          "**Dile:**\nNada. Ve al gimnasio. Ve a tus amigos."
+        ]
+      },
+      "it": {
+        "titre": "La prima sera.",
+        "paragraphes": [
+          "**Invece di:**\n“Ciao???”",
+          "**Scrivi:**\nNiente. Vai in palestra. Vedi i tuoi amici."
+        ]
+      },
+      "hu": {
+        "titre": "Az első este.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Szia???”",
+          "**Hanem ezt:**\nSemmit. Menj edzeni. Találkozz a barátaiddal."
+        ]
+      },
+      "sr": {
+        "titre": "Prve večeri.",
+        "paragraphes": [
+          "**Umesto:**\n„Ćao???”",
+          "**Napiši:**\nNišta. Idi u teretanu. Vidi se s prijateljima."
+        ]
+      },
+      "pt-BR": {
+        "titre": "A primeira noite.",
+        "paragraphes": [
+          "**Em vez de:**\n“Oi???”",
+          "**Mande:**\nNada. Vai pra academia. Encontra seus amigos."
+        ]
+      },
+      "sk": {
+        "titre": "Prvý večer.",
+        "paragraphes": [
+          "**Namiesto:**\n„Ahoj???“",
+          "**Napíš:**\nNič. Choď do posilňovne. Stretni sa s kamarátmi."
+        ]
+      },
+      "es": {
+        "titre": "La primera noche.",
+        "paragraphes": [
+          "**En vez de:**\n“¿¿¿Hola???”",
+          "**Dile:**\nNada. Ve al gimnasio. Queda con tus amigos."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Two days later.",
+        "paragraphes": [
+          "**Instead of:**\n“Guess you're busy lol”",
+          "**Say:**\n“Saw a dog wearing boots\ntoday. Thought you\nshould know.”"
+        ]
+      },
+      "el": {
+        "titre": "Δύο μέρες μετά.",
+        "paragraphes": [
+          "**Αντί για:**\n«Μάλλον είσαι πνιγμένη χαχα»",
+          "**Πες:**\n«Είδα σήμερα έναν σκύλο με μπότες. Είπα να το ξέρεις.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Dos días después.",
+        "paragraphes": [
+          "**En vez de:**\n“Supongo que estás ocupada jaja”",
+          "**Dile:**\n“Hoy vi un perro con botas. Pensé que debías saberlo.”"
+        ]
+      },
+      "it": {
+        "titre": "Due giorni dopo.",
+        "paragraphes": [
+          "**Invece di:**\n“Immagino tu sia impegnata ahah”",
+          "**Scrivi:**\n“Oggi ho visto un cane con gli stivali. Dovevi saperlo.”"
+        ]
+      },
+      "hu": {
+        "titre": "Két nappal később.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Gondolom, elfoglalt vagy haha”",
+          "**Hanem ezt:**\n„Ma láttam egy csizmás kutyát. Gondoltam, tudnod kell.”"
+        ]
+      },
+      "sr": {
+        "titre": "Dva dana kasnije.",
+        "paragraphes": [
+          "**Umesto:**\n„Valjda si zauzeta haha”",
+          "**Napiši:**\n„Danas sam video psa u čizmama. Mislio sam da treba da znaš.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Dois dias depois.",
+        "paragraphes": [
+          "**Em vez de:**\n“Acho que você tá ocupada kkk”",
+          "**Mande:**\n“Vi um cachorro de botas hoje. Achei que você devia saber.”"
+        ]
+      },
+      "sk": {
+        "titre": "O dva dni neskôr.",
+        "paragraphes": [
+          "**Namiesto:**\n„Asi máš veľa práce haha“",
+          "**Napíš:**\n„Dnes som videl psa v čižmách. Mala by si to vedieť.“"
+        ]
+      },
+      "es": {
+        "titre": "Dos días después.",
+        "paragraphes": [
+          "**En vez de:**\n“Supongo que estás ocupada jaja”",
+          "**Dile:**\n“Hoy he visto un perro con botas. Pensé que debías saberlo.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/fragonard-lettre.jpg",
+      "en": {
+        "titre": "Send something worth answering.",
+        "avant": [
+          "**Instead of:** “u there?”",
+          "**Say:** “Fragonard's girl looks up\nfrom a love letter, like\nshe just got caught.”"
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Στείλε κάτι που αξίζει απάντηση.",
+        "avant": [
+          "**Αντί για:** «είσαι εκεί;»",
+          "**Πες:** «Η κοπέλα του Φραγκονάρ σηκώνει το βλέμμα από ένα ερωτικό γράμμα, σαν να την έπιασαν.»"
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Manda algo que valga una respuesta.",
+        "avant": [
+          "**En vez de:** “¿estás?”",
+          "**Dile:** “La chica de Fragonard levanta la vista de una carta de amor, como si la hubieran pillado.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Manda qualcosa che meriti risposta.",
+        "avant": [
+          "**Invece di:** “ci sei?”",
+          "**Scrivi:** “La ragazza di Fragonard alza gli occhi da una lettera d'amore, come se l'avessero colta sul fatto.”"
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Küldj olyat, amire érdemes válaszolni.",
+        "avant": [
+          "**Ne ezt:** „ott vagy?”",
+          "**Hanem ezt:** „Fragonard lánya felnéz egy szerelmes levélből, mintha rajtakapták volna.”"
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Pošalji nešto vredno odgovora.",
+        "avant": [
+          "**Umesto:** „jesi tu?”",
+          "**Napiši:** „Fragonarova devojka podiže pogled sa ljubavnog pisma, kao da su je uhvatili.”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mande algo que mereça resposta.",
+        "avant": [
+          "**Em vez de:** “tá aí?”",
+          "**Mande:** “A moça de Fragonard tira os olhos de uma carta de amor, como se tivesse sido pega.”"
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Pošli niečo, na čo sa oplatí odpísať.",
+        "avant": [
+          "**Namiesto:** „si tam?“",
+          "**Napíš:** „Fragonardovo dievča zdvihne zrak od ľúbostného listu, akoby ju pristihli.“"
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Manda algo que valga una respuesta.",
+        "avant": [
+          "**En vez de:** “¿estás ahí?”",
+          "**Dile:** “La chica de Fragonard levanta la vista de una carta de amor, como si la hubieran pillado.”"
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she finally answers.",
+        "paragraphes": [
+          "**Instead of:**\n“Oh, NOW you reply?”",
+          "**Say:**\n“Hey you.\nHow was your weekend?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν επιτέλους απαντά.",
+        "paragraphes": [
+          "**Αντί για:**\n«Α, ΤΩΡΑ απαντάς;»",
+          "**Πες:**\n«Γεια σου. Πώς πέρασες το σαββατοκύριακο;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando por fin responde.",
+        "paragraphes": [
+          "**En vez de:**\n“Ah, ¿AHORA contestas?”",
+          "**Dile:**\n“Hola, tú. ¿Qué tal tu fin de semana?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando finalmente risponde.",
+        "paragraphes": [
+          "**Invece di:**\n“Ah, ADESSO rispondi?”",
+          "**Scrivi:**\n“Ehi, tu. Com'è andato il weekend?”"
+        ]
+      },
+      "hu": {
+        "titre": "Amikor végre válaszol.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Ó, MOST válaszolsz?”",
+          "**Hanem ezt:**\n„Szia. Milyen volt a hétvégéd?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad konačno odgovori.",
+        "paragraphes": [
+          "**Umesto:**\n„A, SAD odgovaraš?”",
+          "**Napiši:**\n„Ćao, ti. Kakav ti je bio vikend?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela finalmente responde.",
+        "paragraphes": [
+          "**Em vez de:**\n“Ah, AGORA você responde?”",
+          "**Mande:**\n“Oi, você. Como foi seu fim de semana?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď konečne odpíše.",
+        "paragraphes": [
+          "**Namiesto:**\n„Á, TERAZ odpisuješ?“",
+          "**Napíš:**\n„Ahoj. Aký bol tvoj víkend?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando por fin responde.",
+        "paragraphes": [
+          "**En vez de:**\n“Ah, ¿AHORA contestas?”",
+          "**Dile:**\n“Hola, tú. ¿Qué tal tu fin de semana?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "If she apologizes.",
+        "paragraphes": [
+          "**Instead of:**\n“It's fine I guess.”",
+          "**Say:**\n“No stress. Life happens.\nCoffee this week?”"
+        ]
+      },
+      "el": {
+        "titre": "Αν ζητήσει συγγνώμη.",
+        "paragraphes": [
+          "**Αντί για:**\n«Οκ, μάλλον.»",
+          "**Πες:**\n«Κανένα άγχος. Συμβαίνουν αυτά. Καφέ αυτή την εβδομάδα;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Si se disculpa.",
+        "paragraphes": [
+          "**En vez de:**\n“Está bien, supongo.”",
+          "**Dile:**\n“Tranquila. Pasa. ¿Un café esta semana?”"
+        ]
+      },
+      "it": {
+        "titre": "Se si scusa.",
+        "paragraphes": [
+          "**Invece di:**\n“Va bene, credo.”",
+          "**Scrivi:**\n“Tranquilla. Capita. Un caffè questa settimana?”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha bocsánatot kér.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Oké, gondolom.”",
+          "**Hanem ezt:**\n„Semmi gond. Előfordul. Egy kávé a héten?”"
+        ]
+      },
+      "sr": {
+        "titre": "Ako se izvini.",
+        "paragraphes": [
+          "**Umesto:**\n„Ok je, valjda.”",
+          "**Napiši:**\n„Bez stresa. Dešava se. Kafa ove nedelje?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pedir desculpa.",
+        "paragraphes": [
+          "**Em vez de:**\n“Tudo bem, eu acho.”",
+          "**Mande:**\n“Relaxa. Acontece. Um café essa semana?”"
+        ]
+      },
+      "sk": {
+        "titre": "Ak sa ospravedlní.",
+        "paragraphes": [
+          "**Namiesto:**\n„V pohode, asi.“",
+          "**Napíš:**\n„Žiadny stres. Stáva sa. Káva tento týždeň?“"
+        ]
+      },
+      "es": {
+        "titre": "Si se disculpa.",
+        "paragraphes": [
+          "**En vez de:**\n“Está bien, supongo.”",
+          "**Dile:**\n“Tranquila. Pasa. ¿Un café esta semana?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "You can't control her phone.\nYou control your calm.",
+          "**A boy counts the hours.**\n**A man fills them.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Δεν ελέγχεις το κινητό της. Ελέγχεις την ηρεμία σου.",
+          "**Το αγόρι μετράει τις ώρες.**\n**Ο άντρας τις γεμίζει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No controlas su teléfono. Controlas tu calma.",
+          "**Un niño cuenta las horas.**\n**Un hombre las llena.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Non controlli il suo telefono. Controlli la tua calma.",
+          "**Un ragazzino conta le ore.**\n**Un uomo le riempie.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Az ő telefonja nem a te dolgod. A nyugalmad igen.",
+          "**A kisfiú számolja az órákat.**\n**A férfi megtölti őket.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ne kontrolišeš njen telefon. Kontrolišeš svoj mir.",
+          "**Dečak broji sate.**\n**Muškarac ih ispunjava.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Você não controla o celular dela. Controla a sua calma.",
+          "**O garoto conta as horas.**\n**O homem preenche elas.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Jej mobil neovládaš. Ovládaš svoj pokoj.",
+          "**Chlapec počíta hodiny.**\n**Muž ich napĺňa.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No controlas su teléfono. Controlas tu calma.",
+          "**Un niño cuenta las horas.**\n**Un hombre las llena.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

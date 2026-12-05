@@ -1,4 +1,4 @@
-// Usage : npm run fond -- <nom> <slide> [<slide> …] [--secours <slide> …] [--zone x,y,l,h]
+// Usage : npm run fond -- <nom> <slide> [<slide> …] [--secours <slide> …] [--zone x,y,l,h] [--elargir 3]
 //   ex. npm run fond -- livres images/source/7560793699752348950/{2,3,4,5}.jpg --secours images/source/7556716656752397590/{2,3,4,5,6,7}.jpg
 //       npm run fond -- couverture-1 images/source/7560793699752348950/1.jpg --secours images/source/7562870516273483030/1.jpg images/source/7561848911275494678/1.jpg --zone 150,860,790,190
 //
@@ -31,6 +31,7 @@ const args = process.argv.slice(2);
 const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const nom = args[0];
 const zoneArg = opt("--zone");
+const ELARGIR = Number(opt("--elargir") ?? 3); // marge autour de ses lettres, en px (3 par défaut ; plus si des points clairs restent)
 const iS = args.indexOf("--secours");
 const fin = (i: number) => {
   const j = args.findIndex((a, k) => k > i && a.startsWith("--"));
@@ -151,7 +152,7 @@ function masque(i: number): Uint8Array {
       const v = lumi(d, q);
       if (v > 120 && v > min + 22) m[q] = 1;
     }
-  for (let pass = 0; pass < 3; pass++) {
+  for (let pass = 0; pass < ELARGIR; pass++) {
     const a = m.slice();
     for (let y = Math.max(1, ZY); y < Math.min(H - 1, ZY + ZH); y++)
       for (let x = Math.max(1, ZX); x < Math.min(L - 1, ZX + ZL); x++) {

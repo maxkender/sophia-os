@@ -1,0 +1,346 @@
+{
+ "id": "md-050",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Of Love That Had To Wait",
+  "el": "Πίνακες για αγάπες που περίμεναν",
+  "es-419": "Pinturas de amores que tuvieron que esperar",
+  "it": "Quadri di amori che hanno dovuto aspettare",
+  "fr": "Des tableaux d'amours qui ont dû attendre",
+  "hu": "Festmények a várakozó szerelemről",
+  "sr": "Slike ljubavi koja je morala da čeka",
+  "hr": "Slike ljubavi koja je morala čekati",
+  "lv": "Gleznas par mīlestību, kurai bija jāgaida",
+  "ro": "Tablouri cu iubiri care au trebuit să aștepte",
+  "pt-BR": "Pinturas de amores que tiveram que esperar",
+  "cs": "Obrazy lásky, která musela čekat",
+  "de": "Gemälde über Liebe, die warten musste",
+  "tr": "Beklemek zorunda kalan aşkların tabloları"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #fragonard #bouguereau #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #fragonard #bouguereau #μουσείο",
+  "es-419": "#historiadelarte #pintura #fragonard #bouguereau #museo",
+  "it": "#storiadellarte #pittura #fragonard #bouguereau #museo",
+  "fr": "#histoiredelart #peinture #fragonard #bouguereau #musée",
+  "hu": "#művészettörténet #festészet #fragonard #bouguereau #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #fragonard #bouguereau #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #fragonard #bouguereau #muzej",
+  "lv": "#mākslasvēsture #glezniecība #fragonard #bouguereau #muzejs",
+  "ro": "#istoriaartei #pictură #fragonard #bouguereau #muzeu",
+  "pt-BR": "#históriadaarte #pintura #fragonard #bouguereau #museu",
+  "cs": "#dějinyumění #malířství #fragonard #bouguereau #muzeum",
+  "de": "#kunstgeschichte #malerei #fragonard #bouguereau #museum",
+  "tr": "#sanattarihi #resim #fragonard #bouguereau #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/fragonard-baiser.jpg": {
+   "musee": "The Met",
+   "id": "436325",
+   "titre": "The Stolen Kiss",
+   "artiste": "Jean Honoré Fragonard",
+   "date": "ca. 1760",
+   "url": "https://www.metmuseum.org/art/collection/search/436325"
+  },
+  "images/oeuvres/dehooch-visite.jpg": {
+   "musee": "The Met",
+   "id": "436678",
+   "titre": "The Visit",
+   "artiste": "Pieter de Hooch",
+   "date": "ca. 1657",
+   "url": "https://www.metmuseum.org/art/collection/search/436678"
+  },
+  "images/oeuvres/bouguereau-demande.jpg": {
+   "musee": "The Met",
+   "id": "435753",
+   "titre": "The Proposal",
+   "artiste": "William Bouguereau",
+   "date": "1872",
+   "url": "https://www.metmuseum.org/art/collection/search/435753"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin7-02.jpg": "https://www.pinterest.com/pin/468022586298952326/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts : aucune déjà postée. Faits vérifiés : Fragonard, Le Baiser volé (vers 1760) : prix de Rome 1752 ; passé de mode après la Révolution, mort en 1806 dans l'oubli. Pieter de Hooch, La Visite (vers 1657) : à Delft vers 1652-1660, comme Vermeer ; mort en 1684 au Dolhuis (asile) d'Amsterdam. Bouguereau, La Demande en mariage (1872) : fiancé à Elizabeth Jane Gardner en 1879, mariage différé par l'opposition de sa mère, célébré en juin 1896 après la mort de celle-ci. Slide Artura : version `cta B` (le petit chien), son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 4/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin7-02.jpg",
+   "en": {
+    "titre": "Paintings Of Love That Had To Wait"
+   },
+   "el": {
+    "titre": "Πίνακες για αγάπες που περίμεναν"
+   },
+   "es-419": {
+    "titre": "Pinturas de amores que tuvieron que esperar"
+   },
+   "it": {
+    "titre": "Quadri di amori che hanno dovuto aspettare"
+   },
+   "fr": {
+    "titre": "Des tableaux d'amours qui ont dû attendre"
+   },
+   "hu": {
+    "titre": "Festmények a várakozó szerelemről"
+   },
+   "sr": {
+    "titre": "Slike ljubavi koja je morala da čeka"
+   },
+   "hr": {
+    "titre": "Slike ljubavi koja je morala čekati"
+   },
+   "lv": {
+    "titre": "Gleznas par mīlestību, kurai bija jāgaida"
+   },
+   "ro": {
+    "titre": "Tablouri cu iubiri care au trebuit să aștepte"
+   },
+   "pt-BR": {
+    "titre": "Pinturas de amores que tiveram que esperar"
+   },
+   "cs": {
+    "titre": "Obrazy lásky, která musela čekat"
+   },
+   "de": {
+    "titre": "Gemälde über Liebe, die warten musste"
+   },
+   "tr": {
+    "titre": "Beklemek zorunda kalan aşkların tabloları"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/fragonard-baiser.jpg",
+   "en": {
+    "titre": "The Stolen Kiss",
+    "texte": "was painted around 1760 by Fragonard, the painter of playful love scenes. After the Revolution his style fell out of fashion, and he died almost forgotten in 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "el": {
+    "titre": "Το κλεμμένο φιλί",
+    "texte": "ζωγραφίστηκε γύρω στο 1760 από τον Φραγκονάρ, τον ζωγράφο των παιχνιδιάρικων ερωτικών σκηνών. Μετά την Επανάσταση το ύφος του βγήκε από τη μόδα και πέθανε σχεδόν ξεχασμένος το 1806.",
+    "artiste": "Ζαν-Ονορέ Φραγκονάρ"
+   },
+   "es-419": {
+    "titre": "El beso robado",
+    "texte": "fue pintado hacia 1760 por Fragonard, el pintor de las escenas de amor juguetonas. Tras la Revolución su estilo pasó de moda, y murió casi olvidado en 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "it": {
+    "titre": "Il bacio rubato",
+    "texte": "fu dipinto intorno al 1760 da Fragonard, il pittore delle scene d'amore giocose. Dopo la Rivoluzione il suo stile passò di moda, e morì quasi dimenticato nel 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "fr": {
+    "titre": "Le Baiser volé",
+    "texte": "a été peint vers 1760 par Fragonard, le peintre des scènes d'amour espiègles. Après la Révolution, son style est passé de mode, et il est mort presque oublié en 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "hu": {
+    "titre": "Az ellopott csók",
+    "texte": "1760 körül festette Fragonard, a pajkos szerelmi jelenetek festője. A forradalom után stílusa kiment a divatból, és szinte elfeledve halt meg 1806-ban.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "sr": {
+    "titre": "Ukradeni poljubac",
+    "texte": "naslikao je oko 1760. Fragonar, slikar razigranih ljubavnih scena. Posle Revolucije njegov stil je izašao iz mode, i umro je gotovo zaboravljen 1806.",
+    "artiste": "Žan-Onore Fragonar"
+   },
+   "hr": {
+    "titre": "Ukradeni poljubac",
+    "texte": "naslikao je oko 1760. Fragonard, slikar razigranih ljubavnih prizora. Nakon Revolucije njegov je stil izašao iz mode, i umro je gotovo zaboravljen 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "lv": {
+    "titre": "Nozagtais skūpsts",
+    "texte": "ap 1760. gadu gleznoja Fragonārs, rotaļīgu mīlas ainu gleznotājs. Pēc revolūcijas viņa stils izgāja no modes, un viņš nomira gandrīz aizmirsts 1806. gadā.",
+    "artiste": "Žans Onorē Fragonārs"
+   },
+   "ro": {
+    "titre": "Sărutul furat",
+    "texte": "a fost pictat în jurul anului 1760 de Fragonard, pictorul scenelor de dragoste jucăușe. După Revoluție stilul lui a ieșit din modă, iar el a murit aproape uitat în 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "pt-BR": {
+    "titre": "O beijo roubado",
+    "texte": "foi pintado por volta de 1760 por Fragonard, o pintor das cenas de amor brincalhonas. Depois da Revolução, seu estilo saiu de moda, e ele morreu quase esquecido em 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "cs": {
+    "titre": "Ukradený polibek",
+    "texte": "namaloval kolem roku 1760 Fragonard, malíř hravých milostných scén. Po revoluci jeho styl vyšel z módy a zemřel téměř zapomenutý v roce 1806.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "de": {
+    "titre": "Der gestohlene Kuss",
+    "texte": "malte Fragonard um 1760, der Maler verspielter Liebesszenen. Nach der Revolution kam sein Stil aus der Mode, und er starb 1806 fast vergessen.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "tr": {
+    "titre": "Çalınan Öpücük",
+    "texte": "1760 civarında, oyunbaz aşk sahnelerinin ressamı Fragonard tarafından yapıldı. Devrimden sonra üslubu modası geçti ve 1806'da neredeyse unutulmuş olarak öldü.",
+    "artiste": "Jean-Honoré Fragonard"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/dehooch-visite.jpg",
+   "en": {
+    "titre": "The Visit",
+    "texte": "was painted around 1657 by Pieter de Hooch, who worked in Delft in the same years as Vermeer. He died in 1684 in an Amsterdam asylum. I only noticed the little dog by the chair because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Pieter de Hooch"
+   },
+   "el": {
+    "titre": "Η επίσκεψη",
+    "texte": "ζωγραφίστηκε γύρω στο 1657 από τον Πίτερ ντε Χοχ, που δούλευε στο Ντελφτ τα ίδια χρόνια με τον Βερμέερ. Πέθανε το 1684 σε ένα άσυλο του Άμστερνταμ. Πρόσεξα το σκυλάκι δίπλα στην καρέκλα μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Πίτερ ντε Χοχ"
+   },
+   "es-419": {
+    "titre": "La visita",
+    "texte": "fue pintada hacia 1657 por Pieter de Hooch, que trabajó en Delft en los mismos años que Vermeer. Murió en 1684 en un asilo de Ámsterdam. Solo noté el perrito junto a la silla gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Pieter de Hooch"
+   },
+   "it": {
+    "titre": "La visita",
+    "texte": "fu dipinta intorno al 1657 da Pieter de Hooch, che lavorava a Delft negli stessi anni di Vermeer. Morì nel 1684 in un manicomio di Amsterdam. Ho notato il cagnolino accanto alla sedia solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Pieter de Hooch"
+   },
+   "fr": {
+    "titre": "La Visite",
+    "texte": "a été peinte vers 1657 par Pieter de Hooch, qui travaillait à Delft dans les mêmes années que Vermeer. Il est mort en 1684 dans un asile d'Amsterdam. Je n'ai remarqué le petit chien près de la chaise que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Pieter de Hooch"
+   },
+   "hu": {
+    "titre": "A látogatás",
+    "texte": "1657 körül festette Pieter de Hooch, aki ugyanazokban az években dolgozott Delftben, mint Vermeer. 1684-ben halt meg egy amszterdami elmegyógyintézetben. A szék melletti kiskutyát csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Pieter de Hooch"
+   },
+   "sr": {
+    "titre": "Poseta",
+    "texte": "naslikao je oko 1657. Piter de Hoh, koji je radio u Delftu istih godina kad i Vermer. Umro je 1684. u jednoj amsterdamskoj ludnici. Psića pored stolice primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Piter de Hoh"
+   },
+   "hr": {
+    "titre": "Posjet",
+    "texte": "naslikao je oko 1657. Pieter de Hooch, koji je radio u Delftu istih godina kad i Vermeer. Umro je 1684. u jednoj amsterdamskoj umobolnici. Psića pokraj stolca primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Pieter de Hooch"
+   },
+   "lv": {
+    "titre": "Vizīte",
+    "texte": "ap 1657. gadu gleznoja Pīters de Hohs, kurš strādāja Delftā tajos pašos gados, kad Vermērs. Viņš nomira 1684. gadā kādā Amsterdamas patversmē. Sunīti pie krēsla pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Pīters de Hohs"
+   },
+   "ro": {
+    "titre": "Vizita",
+    "texte": "a fost pictată în jurul anului 1657 de Pieter de Hooch, care lucra la Delft în aceiași ani cu Vermeer. A murit în 1684 într-un azil din Amsterdam. Am observat cățelușul de lângă scaun doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Pieter de Hooch"
+   },
+   "pt-BR": {
+    "titre": "A visita",
+    "texte": "foi pintada por volta de 1657 por Pieter de Hooch, que trabalhava em Delft nos mesmos anos que Vermeer. Ele morreu em 1684 num asilo de Amsterdã. Só notei o cachorrinho perto da cadeira graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Pieter de Hooch"
+   },
+   "cs": {
+    "titre": "Návštěva",
+    "texte": "namaloval kolem roku 1657 Pieter de Hooch, který pracoval v Delftu ve stejných letech jako Vermeer. Zemřel roku 1684 v amsterdamském blázinci. Pejska u židle jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Pieter de Hooch"
+   },
+   "de": {
+    "titre": "Der Besuch",
+    "texte": "malte Pieter de Hooch um 1657, der in denselben Jahren wie Vermeer in Delft arbeitete. Er starb 1684 in einem Amsterdamer Irrenhaus. Den kleinen Hund neben dem Stuhl habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Pieter de Hooch"
+   },
+   "tr": {
+    "titre": "Ziyaret",
+    "texte": "1657 civarında, Vermeer'le aynı yıllarda Delft'te çalışan Pieter de Hooch tarafından yapıldı. 1684'te Amsterdam'da bir akıl hastanesinde öldü. Sandalyenin yanındaki küçük köpeği ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Pieter de Hooch"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/bouguereau-demande.jpg",
+   "en": {
+    "titre": "The Proposal",
+    "texte": "was painted in 1872. Bouguereau later fell in love with his student, the painter Elizabeth Gardner, but his mother opposed the marriage. They waited seventeen years and married in 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "el": {
+    "titre": "Η πρόταση γάμου",
+    "texte": "ζωγραφίστηκε το 1872. Αργότερα ο Μπουγκρό ερωτεύτηκε τη μαθήτριά του, τη ζωγράφο Ελίζαμπεθ Γκάρντνερ, αλλά η μητέρα του αντιτάχθηκε στον γάμο. Περίμεναν δεκαεπτά χρόνια και παντρεύτηκαν το 1896.",
+    "artiste": "Ουίλιαμ Μπουγκρό"
+   },
+   "es-419": {
+    "titre": "La propuesta",
+    "texte": "fue pintada en 1872. Más tarde Bouguereau se enamoró de su alumna, la pintora Elizabeth Gardner, pero su madre se opuso a la boda. Esperaron diecisiete años y se casaron en 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "it": {
+    "titre": "La proposta",
+    "texte": "fu dipinta nel 1872. Più tardi Bouguereau si innamorò della sua allieva, la pittrice Elizabeth Gardner, ma sua madre si oppose alle nozze. Aspettarono diciassette anni e si sposarono nel 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "fr": {
+    "titre": "La Demande en mariage",
+    "texte": "a été peinte en 1872. Plus tard, Bouguereau est tombé amoureux de son élève, la peintre Elizabeth Gardner, mais sa mère s'est opposée au mariage. Ils ont attendu dix-sept ans et se sont mariés en 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "hu": {
+    "titre": "A leánykérés",
+    "texte": "1872-ben készült. Bouguereau később beleszeretett tanítványába, Elizabeth Gardner festőnőbe, de az anyja ellenezte a házasságot. Tizenhét évet vártak, és 1896-ban házasodtak össze.",
+    "artiste": "William Bouguereau"
+   },
+   "sr": {
+    "titre": "Prosidba",
+    "texte": "naslikana je 1872. Bugro se kasnije zaljubio u svoju učenicu, slikarku Elizabet Gardner, ali se njegova majka protivila braku. Čekali su sedamnaest godina i venčali se 1896.",
+    "artiste": "Vilijam Bugro"
+   },
+   "hr": {
+    "titre": "Prosidba",
+    "texte": "naslikana je 1872. Bouguereau se poslije zaljubio u svoju učenicu, slikaricu Elizabeth Gardner, ali mu se majka protivila braku. Čekali su sedamnaest godina i vjenčali se 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "lv": {
+    "titre": "Bildinājums",
+    "texte": "gleznots 1872. gadā. Vēlāk Bugro iemīlējās savā skolniecē, gleznotājā Elizabetē Gārdnerē, taču viņa māte bija pret laulībām. Viņi gaidīja septiņpadsmit gadus un apprecējās 1896. gadā.",
+    "artiste": "Viljams Bugro"
+   },
+   "ro": {
+    "titre": "Cererea în căsătorie",
+    "texte": "a fost pictată în 1872. Mai târziu, Bouguereau s-a îndrăgostit de eleva lui, pictorița Elizabeth Gardner, dar mama lui s-a opus căsătoriei. Au așteptat șaptesprezece ani și s-au căsătorit în 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "pt-BR": {
+    "titre": "O pedido",
+    "texte": "foi pintado em 1872. Mais tarde, Bouguereau se apaixonou por sua aluna, a pintora Elizabeth Gardner, mas a mãe dele se opôs ao casamento. Eles esperaram dezessete anos e se casaram em 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "cs": {
+    "titre": "Žádost o ruku",
+    "texte": "vznikla v roce 1872. Bouguereau se později zamiloval do své žačky, malířky Elizabeth Gardnerové, ale jeho matka byla proti sňatku. Čekali sedmnáct let a vzali se v roce 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "de": {
+    "titre": "Der Antrag",
+    "texte": "entstand 1872. Später verliebte sich Bouguereau in seine Schülerin, die Malerin Elizabeth Gardner, doch seine Mutter war gegen die Heirat. Sie warteten siebzehn Jahre und heirateten 1896.",
+    "artiste": "William Bouguereau"
+   },
+   "tr": {
+    "titre": "Evlilik Teklifi",
+    "texte": "1872'de yapıldı. Bouguereau daha sonra öğrencisi, ressam Elizabeth Gardner'a âşık oldu, ama annesi evliliğe karşı çıktı. On yedi yıl beklediler ve 1896'da evlendiler.",
+    "artiste": "William Bouguereau"
+   }
+  }
+ ]
+}

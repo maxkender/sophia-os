@@ -1,0 +1,527 @@
+{
+ "id": "mm-o093",
+ "titre": "Hard hobbies ranked",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "hard hobbies, ranked by what they give back #hobbies #mentalmaxxing #tierlist #selfimprovement",
+  "de": "schwere Hobbys, danach gerankt, was sie zurückgeben #hobbys #mentalmaxxing #tierlist #selbstverbesserung",
+  "it": "hobby difficili, in base a cosa ti restituiscono #hobby #mentalmaxxing #tierlist #crescitapersonale",
+  "hu": "nehéz hobbik, aszerint, mit adnak vissza #hobbi #mentalmaxxing #tierlist #önfejlesztés"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7705592407714254081/1",
+   "boite": [
+    200,
+    380,
+    650,
+    490
+   ]
+  },
+  "haut": {
+   "en": "hard hobbies",
+   "de": "schwere Hobbys",
+   "it": "hobby difficili",
+   "hu": "nehéz hobbik"
+  },
+  "gros": {
+   "en": "ranked",
+   "de": "gerankt",
+   "it": "classificati",
+   "hu": "rangsorolva"
+  },
+  "bas": {
+   "en": "(worth it?)",
+   "de": "(lohnt es sich?)",
+   "it": "(ne vale la pena?)",
+   "hu": "(megéri?)"
+  },
+  "edition": {
+   "en": "no shortcuts edition",
+   "de": "ohne Abkürzungen",
+   "it": "senza scorciatoie",
+   "hu": "kiskapuk nélkül"
+  },
+  "par_langue": {
+   "de": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7690939244096834824/1",
+     "boite": [
+      255,
+      238,
+      550,
+      745
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7697820355800370448/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my hobbies",
+  "de": "bewerte meine Hobbys",
+  "it": "vota i miei hobby",
+  "hu": "értékeld a hobbijaim"
+ },
+ "pied": {
+  "en": "what’s your hardest hobby?",
+  "de": "was ist dein härtestes Hobby?",
+  "it": "qual è il tuo hobby più difficile?",
+  "hu": "mi a legnehezebb hobbid?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "changes your life",
+    "de": "verändert dein Leben",
+    "it": "ti cambia la vita",
+    "hu": "megváltoztat"
+   },
+   "cases": [
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      805,
+      241,
+      99,
+      94
+     ],
+     "t": {
+      "en": "learning|hard things",
+      "de": "Schweres|lernen",
+      "it": "imparare|cose difficili",
+      "hu": "nehéz dolgok|tanulása"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "archery",
+      "de": "bogenschießen",
+      "it": "tiro|con l’arco",
+      "hu": "íjászat"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      432,
+      392,
+      80,
+      86
+     ],
+     "t": {
+      "en": "climbing|or sport",
+      "de": "Klettern|oder Sport",
+      "it": "arrampicata|o sport",
+      "hu": "mászás|vagy sport"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "worth it",
+    "de": "lohnt sich",
+    "it": "ne vale la pena",
+    "hu": "megéri"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess",
+      "de": "Schach",
+      "it": "scacchi",
+      "hu": "sakk"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "de": "Krafttraining",
+      "it": "pesi",
+      "hu": "súlyzózás"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking",
+      "de": "Kochen",
+      "it": "cucinare",
+      "hu": "főzés"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "gardening",
+      "de": "gärtnern",
+      "it": "giardinaggio",
+      "hu": "kertészkedés"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "de": "solide",
+    "it": "solido",
+    "hu": "stabil"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "vinyl|collecting",
+      "de": "vinyl|sammeln",
+      "it": "collezionare|vinili",
+      "hu": "bakelit-|gyűjtés"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "pc building",
+      "de": "pc bauen",
+      "it": "montare un pc",
+      "hu": "pc-építés"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "yoga",
+      "de": "yoga",
+      "it": "yoga",
+      "hu": "jóga"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|long books",
+      "de": "lange Bücher|lesen",
+      "it": "leggere|libri lunghi",
+      "hu": "hosszú könyvek|olvasása"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "just a phase",
+    "de": "nur eine Phase",
+    "it": "solo una fase",
+    "hu": "csak fázis"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "journaling",
+      "de": "Journaling",
+      "it": "scrivere",
+      "hu": "naplóírás"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "buying new gear",
+      "de": "neues Equipment",
+      "it": "comprare attrezzatura",
+      "hu": "új felszerelés|vásárlása"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "a nerdy hobby",
+      "de": "ein Nerd-|Hobby",
+      "it": "un hobby|da nerd",
+      "hu": "egy kocka|hobbi"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "making|playlists",
+      "de": "playlists|bauen",
+      "it": "fare|playlist",
+      "hu": "playlist-|készítés"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "easy dopamine",
+    "de": "billiges Dopamin",
+    "it": "dopamina facile",
+    "hu": "olcsó dopamin"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming",
+      "de": "Gaming",
+      "it": "gaming",
+      "hu": "gaming"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "de": "Zucker",
+      "it": "zucchero",
+      "hu": "cukor"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube",
+      "de": "YouTube",
+      "it": "youtube",
+      "hu": "youtube"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "snacks",
+      "de": "snacks",
+      "it": "snack",
+      "hu": "nassolás"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "not a hobby",
+   "de": "kein Hobby",
+   "it": "non è un hobby",
+   "hu": "nem hobbi"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "de": "Doomscrolling",
+     "it": "doomscrolling",
+     "hu": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "de": "Wett-Apps",
+     "it": "app di scommesse",
+     "hu": "fogadási appok"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     272,
+     853,
+     90,
+     94
+    ],
+    "t": {
+     "en": "likes",
+     "de": "Likes",
+     "it": "like",
+     "hu": "lájkok"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "de": "deine Wahl|(kommentiere)",
+     "it": "la tua scelta|(commenta)",
+     "hu": "a te tipped|(kommenteld)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 22/11 : full test, accroche « X ranked », thème hobbies difficiles. Langues en, de, it, hu ; couverture propre à chaque langue. cta A bis (2e case du S+)."
+}

@@ -28,7 +28,7 @@
   "titre": "Becha (Sped Up)",
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
- "notes": "Full test du 04/12 (boîte vide, rythme 3) : nouvelle accroche « Dinner Tierlist », vérifiée libre par bleo_verifier_depot le 03/12. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis diner (Seedream), jauge CORTISOL ; 7 éléments de F à S. Élément Calyra (slide 7, second A tier) « A Dinner Plate You Snapped » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : une demi-grande pizza pepperoni ≈ 1 000 kcal (tables nutritionnelles des chaînes) ; viande transformée (OMS/CIRC, sans le dire au post) ; brocoli riche en fibres et vitamine C (USDA) ; limiter la viande rouge à quelques fois par semaine (WCRF : 350 à 500 g cuits par semaine) ; saumon riche en oméga-3 (EFSA). Rien de médical, aucun chiffre promis.",
+ "notes": "Full test du 04/12 (boîte vide, rythme 3) : nouvelle accroche « Dinner Tierlist », vérifiée libre par bleo_verifier_depot le 03/12. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis diner (Seedream), jauge CORTISOL ; 7 éléments de F à S. Élément Calyra (slide 7, second A tier) « A Dinner Plate You Snapped » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : une demi-grande pizza pepperoni ≈ 1 000 kcal (tables nutritionnelles des chaînes) ; viande transformée (OMS/CIRC, sans le dire au post) ; brocoli riche en fibres et vitamine C (USDA) ; limiter la viande rouge à quelques fois par semaine (WCRF : 350 à 500 g cuits par semaine) ; saumon riche en oméga-3 (EFSA). Rien de médical, aucun chiffre promis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url.",
  "banque": {
   "images/banque/di-pizza.jpg": "e3bff9f5-3a33-498e-9b20-d430b243f149",
   "images/banque/di-teriyaki.jpg": "151b006e-e755-4f6f-8c5b-9141bd77e543",
@@ -535,5 +535,6 @@
     ]
    }
   }
- ]
+ ],
+ "type_bleo": "full_test"
 }

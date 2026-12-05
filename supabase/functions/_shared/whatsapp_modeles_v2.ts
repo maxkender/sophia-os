@@ -133,6 +133,47 @@ export const MODELE_MELLOW_SETUP: ModeleV2 = {
 };
 
 /**
+ * 04/12 (Max, « relances cohérentes ») : les modèles des relances v2 (relances_v2.ts, MODELE_V2), à part de
+ * MODELES_V2 : soumettre_modeles_v2 ne les soumet pas ; l'action soumettre_modeles_relances_v2 le fait, sur l'OK de
+ * Max. Tant qu'un modèle n'est pas APPROVED, la relance part sans WhatsApp (email et canal habituel seulement).
+ * Variables : le prénom, puis une ligne (le texte complet part par email).
+ */
+export const MODELES_RELANCES_V2: ModeleV2[] = [
+  {
+    nom: "start_tomorrow",
+    variables: ["prénom", "ligne (anglais)"],
+    corps: "Hi {{1}}, a quick note from the Vik Studios team: {{2}}.\n\n" +
+      "Tomorrow morning, your first posts will be waiting for you on your dashboard (button below). Any question? Reply here.",
+    exemples: ["Ana", "you start posting tomorrow. Still missing: click \"Start warmup\" on your dashboard"],
+    boutons: [DASH],
+  },
+  {
+    nom: "start_today_first_post",
+    variables: ["prénom", "ligne (anglais)"],
+    corps: "Hi {{1}}, {{2}}\n\n" +
+      "Download the slides, post them on TikTok with the caption shown, then paste the link of your post on your dashboard. Any question? Reply here.",
+    exemples: ["Ana", `today is your first posting day, your first post is ready: ${DASHBOARD_V2}/posts/0000`],
+    boutons: [DASH],
+  },
+  {
+    nom: "post_not_done_today",
+    variables: ["prénom", "ligne (anglais)"],
+    corps: "Hi {{1}}, {{2}}\n\n" +
+      "Post it on TikTok, then paste the link on your dashboard. You're paid for the posts you publish. Something blocking you? Reply here.",
+    exemples: ["Ana", `you haven't posted today's post yet, it's still time: ${DASHBOARD_V2}/posts/0000`],
+    boutons: [DASH],
+  },
+  {
+    nom: "next_step_reminder",
+    variables: ["prénom", "prochaine étape (anglais)"],
+    corps: "Hi {{1}}, a quick reminder from the Vik Studios team. Your next step: {{2}}.\n\n" +
+      "Everything you need is on your dashboard (button below). Something blocking you? Reply here.",
+    exemples: ["Ana", "click \"Start warmup\" on your dashboard"],
+    boutons: [DASH],
+  },
+];
+
+/**
  * 25/11 (Max) : jamais les mots bot / IA / automatique, ni leurs équivalents dans les langues des modèles traduits
  * (es, pt_BR, it, de, fr, pl, ro, hu, cs, el, tr). Regex Unicode : \b de JavaScript ne connaît que l'ASCII, les
  * bornes de mot sont donc des lettres ou chiffres Unicode. Les sigles (AI, IA, KI…) sont lus en majuscules

@@ -1,0 +1,532 @@
+{
+ "id": "th-018",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : unusually wise people)"
+ },
+ "titre": {
+  "en": "6 niche habits of unusually wise people",
+  "sr": "6 neobičnih navika neobično mudrih ljudi",
+  "hu": "a szokatlanul bölcs emberek 6 különös szokása",
+  "it": "6 abitudini di nicchia delle persone insolitamente sagge",
+  "ro": "6 obiceiuri de nișă ale oamenilor neobișnuit de înțelepți",
+  "de": "6 ungewöhnliche Gewohnheiten auffallend weiser Menschen",
+  "tr": "alışılmadık derecede bilge insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi neparasti gudriem cilvēkiem",
+  "pt-BR": "6 hábitos de nicho de pessoas incomumente sábias",
+  "sk": "6 netypických zvykov nezvyčajne múdrych ľudí",
+  "cs": "6 netypických zvyků neobvykle moudrých lidí",
+  "hr": "6 neobičnih navika neobično mudrih ljudi",
+  "lt": "6 neįprasti nepaprastai išmintingų žmonių įpročiai",
+  "pl": "6 niszowych nawyków niezwykle mądrych ludzi"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #habits #selfimprovement #brainreset #learning",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (4/12) dans sa famille prouvée « N niche habits of … », variante neuve « unusually wise people ». Habitudes à nous. Source : le « shutdown ritual », Cal Newport, « Deep Work », 2016. « 400-year-old painting » : le tableau de la slide Artura est le portrait d'Anna van der Aar par Frans Hals, 1626 (Met 436618). Artura en dernière habitude (« advice from old paintings »). 14 langues traduites à la main (4/12).",
+ "oeuvres": {
+  "images/oeuvres/mort-socrate.jpg": {
+   "musee": "The Met",
+   "id": "436105",
+   "titre": "The Death of Socrates",
+   "artiste": "Jacques Louis David",
+   "date": "1787",
+   "url": "https://www.metmuseum.org/art/collection/search/436105"
+  },
+  "images/oeuvres/foret-hiver.jpg": {
+   "musee": "The Met",
+   "id": "438816",
+   "titre": "The Forest in Winter at Sunset",
+   "artiste": "Théodore Rousseau",
+   "date": "ca. 1846–67",
+   "url": "https://www.metmuseum.org/art/collection/search/438816"
+  },
+  "images/oeuvres/tete-jeune-femme-greuze.jpg": {
+   "musee": "The Met",
+   "id": "436582",
+   "titre": "Head of a Young Woman",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "possibly 1780s",
+   "url": "https://www.metmuseum.org/art/collection/search/436582"
+  },
+  "images/oeuvres/sage-cascade.jpg": {
+   "musee": "The Met",
+   "id": "39581",
+   "titre": "Chinese Scholar Contemplating a Waterfall",
+   "artiste": "Soga Shōhaku",
+   "date": "late18th–early 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/39581"
+  },
+  "images/oeuvres/filles-mendes.jpg": {
+   "musee": "The Met",
+   "id": "438014",
+   "titre": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
+   "artiste": "Auguste Renoir",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/438014"
+  },
+  "images/oeuvres/moissonneurs.jpg": {
+   "musee": "The Met",
+   "id": "435809",
+   "titre": "The Harvesters",
+   "artiste": "Pieter Bruegel the Elder",
+   "date": "1565",
+   "url": "https://www.metmuseum.org/art/collection/search/435809"
+  },
+  "images/oeuvres/anna-van-der-aar.jpg": {
+   "musee": "The Met",
+   "id": "436618",
+   "titre": "Anna van der Aar (born 1576/77, died after 1626)",
+   "artiste": "Frans Hals",
+   "date": "1626",
+   "url": "https://www.metmuseum.org/art/collection/search/436618"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/mort-socrate.jpg",
+   "en": {
+    "titre": "6 niche habits of\nunusually wise people",
+    "legende": "(try them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\nneobično mudrih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "hu": {
+    "titre": "a szokatlanul bölcs emberek\n6 különös szokása",
+    "legende": "(próbáld ki őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndelle persone insolitamente sagge",
+    "legende": "(provale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale oamenilor neobișnuit de înțelepți",
+    "legende": "(încearcă-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\nauffallend weiser Menschen",
+    "legende": "(probier sie aus)"
+   },
+   "tr": {
+    "titre": "alışılmadık derecede bilge\ninsanların 6 niş alışkanlığı",
+    "legende": "(dene)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\nneparasti gudriem cilvēkiem",
+    "legende": "(izmēģini tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde pessoas incomumente sábias",
+    "legende": "(teste)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nnezvyčajne múdrych ľudí",
+    "legende": "(vyskúšaj ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\nneobvykle moudrých lidí",
+    "legende": "(vyzkoušej je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\nneobično mudrih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti nepaprastai\nišmintingų žmonių įpročiai",
+    "legende": "(išbandyk)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\nniezwykle mądrych ludzi",
+    "legende": "(wypróbuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/foret-hiver.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "closing the day on purpose",
+    "texte": "before they stop working, they write tomorrow's first task and tidy the desk. cal newport calls it a shutdown ritual. the work stays at work, and the evening is theirs."
+   },
+   "sr": {
+    "titre": "zatvoriti dan namerno",
+    "texte": "pre nego što prestanu da rade, zapišu prvi zadatak za sutra i srede sto. kal njuport to zove ritual zatvaranja. posao ostaje na poslu, a veče je njihovo."
+   },
+   "hu": {
+    "titre": "szándékosan lezárni a napot",
+    "texte": "mielőtt abbahagynák a munkát, felírják a holnapi első feladatot, és rendet raknak az asztalon. cal newport ezt zárórituálénak hívja. a munka ott marad, az este az övék."
+   },
+   "it": {
+    "titre": "chiudere la giornata apposta",
+    "texte": "prima di smettere di lavorare, scrivono il primo compito di domani e mettono in ordine la scrivania. cal newport lo chiama rituale di chiusura. il lavoro resta al lavoro, la sera è loro."
+   },
+   "ro": {
+    "titre": "să închei ziua cu intenție",
+    "texte": "înainte să se oprească din lucru, își notează prima sarcină de mâine și fac ordine pe birou. cal newport îi spune ritual de închidere. munca rămâne la muncă, iar seara e a lor."
+   },
+   "de": {
+    "titre": "den Tag bewusst abschließen",
+    "texte": "bevor sie aufhören zu arbeiten, notieren sie die erste Aufgabe für morgen und räumen den Schreibtisch auf. Cal Newport nennt das ein Feierabendritual. die Arbeit bleibt bei der Arbeit, der Abend gehört ihnen."
+   },
+   "tr": {
+    "titre": "günü bilerek kapatmak",
+    "texte": "işi bırakmadan önce yarının ilk görevini yazar ve masalarını toplarlar. cal newport buna kapanış ritüeli der. iş işte kalır, akşam onlarındır."
+   },
+   "lv": {
+    "titre": "apzināti noslēgt dienu",
+    "texte": "pirms beigt darbu, viņi pieraksta rītdienas pirmo uzdevumu un sakārto galdu. kals ņūports to sauc par noslēguma rituālu. darbs paliek darbā, un vakars ir viņu."
+   },
+   "pt-BR": {
+    "titre": "fechar o dia de propósito",
+    "texte": "antes de parar de trabalhar, eles anotam a primeira tarefa de amanhã e arrumam a mesa. cal newport chama isso de ritual de encerramento. o trabalho fica no trabalho, e a noite é deles."
+   },
+   "sk": {
+    "titre": "vedome uzavrieť deň",
+    "texte": "skôr než prestanú pracovať, zapíšu si prvú úlohu na zajtra a upracú stôl. cal newport tomu hovorí rituál ukončenia. práca zostane v práci a večer patrí im."
+   },
+   "cs": {
+    "titre": "vědomě uzavřít den",
+    "texte": "než přestanou pracovat, zapíšou si první úkol na zítřek a uklidí stůl. cal newport tomu říká rituál ukončení. práce zůstane v práci a večer patří jim."
+   },
+   "hr": {
+    "titre": "namjerno zatvoriti dan",
+    "texte": "prije nego što prestanu raditi, zapišu prvi zadatak za sutra i pospreme stol. cal newport to zove ritual zatvaranja. posao ostaje na poslu, a večer je njihova."
+   },
+   "lt": {
+    "titre": "sąmoningai užbaigti dieną",
+    "texte": "prieš baigdami darbą, jie užsirašo pirmą rytojaus užduotį ir susitvarko stalą. calas newportas tai vadina užbaigimo ritualu. darbas lieka darbe, o vakaras priklauso jiems."
+   },
+   "pl": {
+    "titre": "świadome zamykanie dnia",
+    "texte": "zanim skończą pracę, zapisują pierwsze zadanie na jutro i sprzątają biurko. cal newport nazywa to rytuałem zamknięcia. praca zostaje w pracy, a wieczór należy do nich."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/tete-jeune-femme-greuze.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "protecting their evenings",
+    "texte": "they say no to most invitations, kindly and without long excuses. an evening with nothing planned is where they read, rest and actually think."
+   },
+   "sr": {
+    "titre": "čuvanje večeri",
+    "texte": "kažu ne većini poziva, ljubazno i bez dugih izgovora. veče bez plana je vreme kad čitaju, odmaraju i zaista razmišljaju."
+   },
+   "hu": {
+    "titre": "megvédeni az estéket",
+    "texte": "a legtöbb meghívásra nemet mondanak, kedvesen és hosszú kifogások nélkül. egy tervek nélküli este az, amikor olvasnak, pihennek és tényleg gondolkodnak."
+   },
+   "it": {
+    "titre": "proteggere le serate",
+    "texte": "dicono di no alla maggior parte degli inviti, con gentilezza e senza lunghe scuse. una serata senza programmi è quella in cui leggono, riposano e pensano davvero."
+   },
+   "ro": {
+    "titre": "să-și apere serile",
+    "texte": "refuză majoritatea invitațiilor, politicos și fără scuze lungi. o seară fără planuri e cea în care citesc, se odihnesc și chiar gândesc."
+   },
+   "de": {
+    "titre": "ihre Abende schützen",
+    "texte": "sie sagen zu den meisten Einladungen nein, freundlich und ohne lange Ausreden. ein Abend ohne Plan ist der, an dem sie lesen, sich ausruhen und wirklich nachdenken."
+   },
+   "tr": {
+    "titre": "akşamlarını korumak",
+    "texte": "davetlerin çoğuna nazikçe ve uzun bahaneler olmadan hayır derler. planı olmayan bir akşam, okudukları, dinlendikleri ve gerçekten düşündükleri zamandır."
+   },
+   "lv": {
+    "titre": "sargāt savus vakarus",
+    "texte": "lielākajai daļai ielūgumu viņi saka nē, laipni un bez gariem attaisnojumiem. vakars bez plāniem ir tas, kad viņi lasa, atpūšas un patiešām domā."
+   },
+   "pt-BR": {
+    "titre": "proteger as noites",
+    "texte": "eles dizem não para a maioria dos convites, com gentileza e sem longas desculpas. uma noite sem planos é quando eles leem, descansam e pensam de verdade."
+   },
+   "sk": {
+    "titre": "chrániť svoje večery",
+    "texte": "väčšine pozvaní povedia nie, milo a bez dlhých výhovoriek. večer bez plánu je ten, keď čítajú, oddychujú a naozaj premýšľajú."
+   },
+   "cs": {
+    "titre": "chránit své večery",
+    "texte": "většině pozvání řeknou ne, mile a bez dlouhých výmluv. večer bez plánu je ten, kdy čtou, odpočívají a opravdu přemýšlejí."
+   },
+   "hr": {
+    "titre": "čuvanje večeri",
+    "texte": "kažu ne većini poziva, ljubazno i bez dugih isprika. večer bez plana je vrijeme kad čitaju, odmaraju se i zaista razmišljaju."
+   },
+   "lt": {
+    "titre": "saugoti savo vakarus",
+    "texte": "daugumai kvietimų jie pasako ne, mandagiai ir be ilgų pasiteisinimų. vakaras be planų yra tas, kai jie skaito, ilsisi ir iš tikrųjų mąsto."
+   },
+   "pl": {
+    "titre": "chronienie wieczorów",
+    "texte": "odmawiają większości zaproszeń, uprzejmie i bez długich wymówek. wieczór bez planów to czas, kiedy czytają, odpoczywają i naprawdę myślą."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/sage-cascade.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "letting small mistakes go",
+    "texte": "when someone gets a small fact wrong in conversation, they let it pass. winning the detail costs the conversation, and the conversation was the point."
+   },
+   "sr": {
+    "titre": "puštanje sitnih grešaka",
+    "texte": "kad neko u razgovoru pogreši u sitnoj činjenici, puste to. pobeda u detalju košta razgovora, a razgovor je bio poenta."
+   },
+   "hu": {
+    "titre": "elengedni az apró hibákat",
+    "texte": "ha valaki egy apró tényt elront beszélgetés közben, hagyják. a részlet megnyerése a beszélgetésbe kerül, pedig a beszélgetés volt a lényeg."
+   },
+   "it": {
+    "titre": "lasciar correre i piccoli errori",
+    "texte": "quando qualcuno sbaglia un piccolo dettaglio in una conversazione, lasciano correre. vincere sul dettaglio costa la conversazione, ed era la conversazione il punto."
+   },
+   "ro": {
+    "titre": "să treci peste greșelile mici",
+    "texte": "când cineva greșește un detaliu mic într-o conversație, trec peste. să câștigi la detaliu te costă conversația, iar conversația era scopul."
+   },
+   "de": {
+    "titre": "kleine Fehler stehen lassen",
+    "texte": "wenn jemand im Gespräch ein kleines Detail falsch hat, lassen sie es durchgehen. das Detail zu gewinnen kostet das Gespräch, und um das Gespräch ging es."
+   },
+   "tr": {
+    "titre": "küçük yanlışları geçmek",
+    "texte": "biri sohbette küçük bir bilgiyi yanlış söylediğinde üstünde durmazlar. ayrıntıyı kazanmak sohbete mal olur, oysa asıl mesele sohbetti."
+   },
+   "lv": {
+    "titre": "palaist garām mazas kļūdas",
+    "texte": "kad kāds sarunā kļūdās kādā sīkā faktā, viņi to palaiž garām. uzvara detaļā maksā sarunu, bet tieši saruna bija galvenais."
+   },
+   "pt-BR": {
+    "titre": "deixar os errinhos passarem",
+    "texte": "quando alguém erra um detalhe pequeno na conversa, eles deixam passar. ganhar no detalhe custa a conversa, e a conversa era o que importava."
+   },
+   "sk": {
+    "titre": "nechať malé chyby tak",
+    "texte": "keď sa niekto v rozhovore pomýli v drobnom fakte, nechajú to tak. vyhrať v detaile stojí rozhovor, a o rozhovor predsa išlo."
+   },
+   "cs": {
+    "titre": "nechat malé chyby být",
+    "texte": "když se někdo v rozhovoru splete v drobném faktu, nechají to být. vyhrát v detailu stojí rozhovor, a o rozhovor přece šlo."
+   },
+   "hr": {
+    "titre": "puštanje sitnih pogrešaka",
+    "texte": "kad netko u razgovoru pogriješi u sitnoj činjenici, puste to. pobjeda u detalju stoji razgovora, a razgovor je bio poanta."
+   },
+   "lt": {
+    "titre": "praleisti mažas klaidas",
+    "texte": "kai kas nors pokalbyje suklysta dėl smulkaus fakto, jie tai praleidžia. laimėti detalę kainuoja pokalbį, o pokalbis ir buvo esmė."
+   },
+   "pl": {
+    "titre": "odpuszczanie drobnych błędów",
+    "texte": "kiedy ktoś w rozmowie pomyli drobny szczegół, puszczają to mimo uszu. wygranie szczegółu kosztuje rozmowę, a to rozmowa była najważniejsza."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/filles-mendes.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "thanking specifically",
+    "texte": "they never just say \"thanks\". they say what exactly helped and why. people remember a specific thank you for years, and it costs ten more seconds."
+   },
+   "sr": {
+    "titre": "konkretna zahvalnost",
+    "texte": "nikad ne kažu samo „hvala“. kažu šta im je tačno pomoglo i zašto. ljudi pamte konkretno hvala godinama, a košta deset sekundi više."
+   },
+   "hu": {
+    "titre": "konkrétan megköszönni",
+    "texte": "sosem mondják csak azt, hogy „köszi“. elmondják, pontosan mi segített és miért. a konkrét köszönetre az emberek évekig emlékeznek, és csak tíz másodperccel tart tovább."
+   },
+   "it": {
+    "titre": "ringraziare nel dettaglio",
+    "texte": "non dicono mai solo \"grazie\". dicono cosa ha aiutato esattamente e perché. un grazie preciso le persone lo ricordano per anni, e costa dieci secondi in più."
+   },
+   "ro": {
+    "titre": "să mulțumești concret",
+    "texte": "nu spun niciodată doar „mersi“. spun exact ce i-a ajutat și de ce. oamenii țin minte ani de zile un mulțumesc concret, iar asta costă zece secunde în plus."
+   },
+   "de": {
+    "titre": "konkret danken",
+    "texte": "sie sagen nie nur „danke“. sie sagen, was genau geholfen hat und warum. an ein konkretes Danke erinnern sich Menschen jahrelang, und es kostet zehn Sekunden mehr."
+   },
+   "tr": {
+    "titre": "somut teşekkür etmek",
+    "texte": "asla sadece „teşekkürler“ demezler. tam olarak neyin işe yaradığını ve nedenini söylerler. insanlar somut bir teşekkürü yıllarca hatırlar ve sadece on saniye daha sürer."
+   },
+   "lv": {
+    "titre": "pateikties konkrēti",
+    "texte": "viņi nekad nesaka tikai „paldies“. viņi pasaka, kas tieši palīdzēja un kāpēc. konkrētu paldies cilvēki atceras gadiem, un tas prasa tikai desmit sekundes vairāk."
+   },
+   "pt-BR": {
+    "titre": "agradecer de forma específica",
+    "texte": "eles nunca dizem só \"obrigado\". dizem exatamente o que ajudou e por quê. as pessoas lembram por anos de um obrigado específico, e ele custa dez segundos a mais."
+   },
+   "sk": {
+    "titre": "ďakovať konkrétne",
+    "texte": "nikdy nepovedia len „ďakujem“. povedia, čo presne pomohlo a prečo. na konkrétne poďakovanie si ľudia pamätajú roky a stojí to len desať sekúnd navyše."
+   },
+   "cs": {
+    "titre": "děkovat konkrétně",
+    "texte": "nikdy neřeknou jen „díky“. řeknou, co přesně pomohlo a proč. na konkrétní poděkování si lidé pamatují roky a stojí to jen deset vteřin navíc."
+   },
+   "hr": {
+    "titre": "konkretna zahvala",
+    "texte": "nikad ne kažu samo „hvala“. kažu što im je točno pomoglo i zašto. ljudi pamte konkretno hvala godinama, a košta deset sekundi više."
+   },
+   "lt": {
+    "titre": "dėkoti konkrečiai",
+    "texte": "jie niekada nesako tik „ačiū“. jie pasako, kas tiksliai padėjo ir kodėl. konkretų ačiū žmonės prisimena metų metus, o tai kainuoja dešimt sekundžių daugiau."
+   },
+   "pl": {
+    "titre": "dziękowanie konkretnie",
+    "texte": "nigdy nie mówią tylko „dzięki“. mówią, co dokładnie pomogło i dlaczego. konkretne podziękowanie ludzie pamiętają latami, a kosztuje dziesięć sekund więcej."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/moissonneurs.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "sleeping on purchases",
+    "texte": "for anything that isn't urgent, they wait a full day before buying. if they still want it tomorrow, it was a decision. if not, it was a mood."
+   },
+   "sr": {
+    "titre": "prespavati kupovinu",
+    "texte": "za sve što nije hitno, čekaju ceo dan pre kupovine. ako to i sutra žele, bila je to odluka. ako ne, bilo je raspoloženje."
+   },
+   "hu": {
+    "titre": "aludni egyet a vásárlásra",
+    "texte": "minden nem sürgős dolognál egy teljes napot várnak a vásárlással. ha holnap is kell, döntés volt. ha nem, csak hangulat."
+   },
+   "it": {
+    "titre": "dormirci sopra prima di comprare",
+    "texte": "per tutto ciò che non è urgente, aspettano un giorno intero prima di comprare. se domani lo vogliono ancora, era una decisione. se no, era solo umore."
+   },
+   "ro": {
+    "titre": "să dormi peste o cumpărătură",
+    "texte": "pentru orice nu e urgent, așteaptă o zi întreagă înainte să cumpere. dacă a doua zi încă vor lucrul acela, a fost o decizie. dacă nu, a fost o toană."
+   },
+   "de": {
+    "titre": "eine Nacht über Käufe schlafen",
+    "texte": "bei allem, was nicht dringend ist, warten sie einen ganzen Tag, bevor sie kaufen. wenn sie es morgen noch wollen, war es eine Entscheidung. wenn nicht, eine Laune."
+   },
+   "tr": {
+    "titre": "alışverişi ertesi güne bırakmak",
+    "texte": "acil olmayan her şey için almadan önce tam bir gün beklerler. ertesi gün hâlâ istiyorlarsa bu bir karardı. istemiyorlarsa sadece bir hevesti."
+   },
+   "lv": {
+    "titre": "pirkumu atlikt uz rītu",
+    "texte": "visam, kas nav steidzams, viņi pirms pirkšanas nogaida veselu dienu. ja rīt viņi to joprojām grib, tas bija lēmums. ja ne, tas bija noskaņojums."
+   },
+   "pt-BR": {
+    "titre": "dormir antes de comprar",
+    "texte": "para tudo o que não é urgente, eles esperam um dia inteiro antes de comprar. se ainda quiserem amanhã, foi uma decisão. se não, foi só um impulso."
+   },
+   "sk": {
+    "titre": "vyspať sa na nákup",
+    "texte": "pri všetkom, čo nie je naliehavé, čakajú pred kúpou celý deň. ak to budú chcieť aj zajtra, bolo to rozhodnutie. ak nie, bola to nálada."
+   },
+   "cs": {
+    "titre": "vyspat se na nákup",
+    "texte": "u všeho, co není naléhavé, čekají před koupí celý den. pokud to budou chtít i zítra, bylo to rozhodnutí. pokud ne, byla to nálada."
+   },
+   "hr": {
+    "titre": "prespavati kupnju",
+    "texte": "za sve što nije hitno, čekaju cijeli dan prije kupnje. ako to i sutra žele, bila je to odluka. ako ne, bilo je raspoloženje."
+   },
+   "lt": {
+    "titre": "pirkinį atidėti rytdienai",
+    "texte": "viskam, kas neskubu, jie prieš pirkdami palaukia visą dieną. jei rytoj vis dar to nori, tai buvo sprendimas. jei ne, tai buvo nuotaika."
+   },
+   "pl": {
+    "titre": "przespanie się z zakupem",
+    "texte": "przy wszystkim, co nie jest pilne, czekają cały dzień przed zakupem. jeśli jutro nadal tego chcą, była to decyzja. jeśli nie, był to kaprys."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/anna-van-der-aar.jpg",
+   "en": {
+    "titre": "advice from old paintings",
+    "texte": "a 400-year-old painting is a message from someone who already lived through it all. every morning they read one, with its story, before the day starts talking."
+   },
+   "sr": {
+    "titre": "saveti starih slika",
+    "texte": "slika stara 400 godina je poruka nekoga ko je sve to već prošao. svakog jutra pročitaju jednu, sa njenom pričom, pre nego što dan počne da priča."
+   },
+   "hu": {
+    "titre": "régi festmények tanácsai",
+    "texte": "egy 400 éves festmény üzenet valakitől, aki már mindent átélt. minden reggel elolvasnak egyet a történetével együtt, mielőtt a nap megszólalna."
+   },
+   "it": {
+    "titre": "consigli dai quadri antichi",
+    "texte": "un quadro di 400 anni è un messaggio di qualcuno che ci è già passato. ogni mattina ne leggono uno, con la sua storia, prima che la giornata inizi a parlare."
+   },
+   "ro": {
+    "titre": "sfaturi din tablouri vechi",
+    "texte": "un tablou vechi de 400 de ani e un mesaj de la cineva care a trecut deja prin toate. în fiecare dimineață citesc unul, cu povestea lui, înainte ca ziua să înceapă să vorbească."
+   },
+   "de": {
+    "titre": "Rat von alten Gemälden",
+    "texte": "ein 400 Jahre altes Gemälde ist eine Nachricht von jemandem, der alles schon erlebt hat. jeden Morgen lesen sie eins mit seiner Geschichte, bevor der Tag zu reden beginnt."
+   },
+   "tr": {
+    "titre": "eski tablolardan öğütler",
+    "texte": "400 yıllık bir tablo, her şeyi çoktan yaşamış birinden gelen bir mesajdır. her sabah gün konuşmaya başlamadan önce birini hikâyesiyle okurlar."
+   },
+   "lv": {
+    "titre": "veco gleznu padomi",
+    "texte": "400 gadus veca glezna ir vēstījums no kāda, kurš visu to jau ir piedzīvojis. katru rītu viņi izlasa vienu, kopā ar tās stāstu, pirms diena sāk runāt."
+   },
+   "pt-BR": {
+    "titre": "conselhos de pinturas antigas",
+    "texte": "uma pintura de 400 anos é uma mensagem de alguém que já passou por tudo. toda manhã eles leem uma, com a sua história, antes de o dia começar a falar."
+   },
+   "sk": {
+    "titre": "rady starých obrazov",
+    "texte": "400 rokov starý obraz je odkaz od niekoho, kto už všetko prežil. každé ráno si jeden prečítajú aj s jeho príbehom, skôr než deň začne hovoriť."
+   },
+   "cs": {
+    "titre": "rady starých obrazů",
+    "texte": "400 let starý obraz je vzkaz od někoho, kdo už všechno prožil. každé ráno si jeden přečtou i s jeho příběhem, než den začne mluvit."
+   },
+   "hr": {
+    "titre": "savjeti starih slika",
+    "texte": "slika stara 400 godina poruka je nekoga tko je sve to već prošao. svako jutro pročitaju jednu, s njezinom pričom, prije nego što dan počne govoriti."
+   },
+   "lt": {
+    "titre": "senų paveikslų patarimai",
+    "texte": "400 metų senumo paveikslas yra žinia nuo žmogaus, kuris visa tai jau išgyveno. kiekvieną rytą jie perskaito vieną kartu su jo istorija, kol diena dar neprabilo."
+   },
+   "pl": {
+    "titre": "rady starych obrazów",
+    "texte": "obraz sprzed 400 lat to wiadomość od kogoś, kto wszystko już przeżył. każdego ranka czytają jeden, razem z jego historią, zanim dzień zacznie mówić."
+   }
+  }
+ ]
+}

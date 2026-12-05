@@ -40,6 +40,10 @@ export const POLICE = {
   source: "IK Source Sans 3 Medium",
   sourceGras: "IK Source Sans 3 Bold",
   poppins: "IK Poppins ExtraBold",
+  /** Ses carnets en 9:16 (19/09) : titres au pinceau, notes manuscrites. */
+  pinceau: "IK Caveat Brush",
+  main: "IK Patrick Hand",
+  carnet: "IK Architects Daughter",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -64,5 +68,8 @@ const fichiers: Record<string, string> = {
   [POLICE.source]: "SourceSans3-500.ttf",
   [POLICE.sourceGras]: "SourceSans3-700.ttf",
   [POLICE.poppins]: "Poppins-800.ttf",
+  [POLICE.pinceau]: "CaveatBrush-400.ttf",
+  [POLICE.main]: "PatrickHand-400.ttf",
+  [POLICE.carnet]: "ArchitectsDaughter-400.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

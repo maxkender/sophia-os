@@ -1,0 +1,499 @@
+{
+ "id": "pa-017",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7499251806028008726",
+  "vues": 2893,
+  "publie_le": "2025-04-30",
+  "accroche": "Tu veux affiner tes jambes ? Alors essayes ces exercices >>>>"
+ },
+ "titre": {
+  "fr": "Séance jambes sans matériel",
+  "en": "Legs workout, no equipment",
+  "hu": "Lábedzés eszköz nélkül",
+  "sr": "Trening nogu bez opreme",
+  "it": "Allenamento gambe senza attrezzi",
+  "ro": "Antrenament de picioare fără echipament",
+  "pt-BR": "Treino de pernas sem equipamento"
+ },
+ "legendes": {
+  "fr": "à faire chez toi ou à la salle 🦵\n\n#jambes #muscu #sportalamaison #musculationfemme #pourtoi",
+  "en": "do it at home or at the gym 🦵\n\n#legworkout #homeworkout #gymgirl #legs #fyp",
+  "hu": "otthon vagy edzőteremben 🦵\n\n#lábedzés #otthoniedzés #edzés #fitness #fyp",
+  "sr": "kod kuće ili u teretani 🦵\n\n#noge #treningkodkuće #trening #fitnes #fyp",
+  "it": "a casa o in palestra 🦵\n\n#gambe #allenamentoacasa #allenamento #fitness #perte",
+  "ro": "acasă sau la sală 🦵\n\n#picioare #antrenamentacasa #antrenament #fitness #pentrutine",
+  "pt-BR": "em casa ou na academia 🦵\n\n#pernas #treinoemcasa #treino #fitness #fyp"
+ },
+ "musique": {
+  "titre": "i love vlada",
+  "url": "https://www.tiktok.com/music/original-sound-7262356106323004193"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, « Séance jambes sans matériel >>> », sur SA séance jambes au poids du corps (2,9 k vues, 30/04/2025 ; son « affiner tes jambes » n’est pas repris, pas de promesse). SANS IA : sa couverture et 3 de ses 4 exercices au pixel près (images/source/7499251806028008726) ; sa slide 2 (« Cossack squats ») est laissée : ses répétitions touchent la tête du dessin. Ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée ; un bout d’objet coupé en haut à droite de sa slide 4 effacé. Page Calyra ajoutée en 3e, au milieu (« Et ce que tu manges ? ») ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7499251806028008726/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7499251806028008726",
+   "slide": 1
+  },
+  "images/source/7499251806028008726/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7499251806028008726",
+   "slide": 3
+  },
+  "images/source/7499251806028008726/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7499251806028008726",
+   "slide": 4
+  },
+  "images/source/7499251806028008726/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7499251806028008726",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7499251806028008726/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      380,
+      1105,
+      320,
+      92
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      120,
+      866,
+      840,
+      192
+     ],
+     "taille": 66
+    }
+   ],
+   "fr": {
+    "q": "Séance jambes sans matériel >>>"
+   },
+   "en": {
+    "q": "Legs workout, no equipment >>>"
+   },
+   "hu": {
+    "q": "Lábedzés eszköz nélkül >>>"
+   },
+   "sr": {
+    "q": "Trening nogu bez opreme >>>"
+   },
+   "it": {
+    "q": "Allenamento gambe senza attrezzi >>>"
+   },
+   "ro": {
+    "q": "Antrenament de picioare fără echipament >>>"
+   },
+   "pt-BR": {
+    "q": "Treino de pernas sem equipamento >>>"
+   }
+  },
+  {
+   "image": "images/source/7499251806028008726/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      484,
+      960,
+      74
+     ],
+     "taille": 56
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      380,
+      555,
+      320,
+      52
+     ],
+     "taille": 40
+    }
+   ],
+   "fr": {
+    "t": "Pont fessier avec ouverture",
+    "r": "3x12 reps"
+   },
+   "en": {
+    "t": "Bridge hip abduction",
+    "r": "3x12 reps"
+   },
+   "hu": {
+    "t": "Csípőemelés térdnyitással",
+    "r": "3x12 ismétlés"
+   },
+   "sr": {
+    "t": "Most sa otvaranjem kolena",
+    "r": "3x12 pon."
+   },
+   "it": {
+    "t": "Ponte glutei con apertura",
+    "r": "3x12 rip."
+   },
+   "ro": {
+    "t": "Pod fesier cu deschidere",
+    "r": "3x12 rep."
+   },
+   "pt-BR": {
+    "t": "Ponte com abdução",
+    "r": "3x12 rep."
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et ce que tu manges ?",
+    "c": "tes jambes travaillent pendant la séance, et savoir ce que tu manges aide aussi : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And what you eat?",
+    "c": "your legs work during the session, and knowing what you eat helps too: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És amit eszel?",
+    "c": "a lábad az edzés alatt dolgozik, és az is segít, ha tudod, mit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A šta jedeš?",
+    "c": "noge rade tokom treninga, a pomaže i da znaš šta jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E cosa mangi?",
+    "c": "le gambe lavorano durante l’allenamento, e sapere cosa mangi aiuta: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Și ce mănânci?",
+    "c": "picioarele lucrează în timpul antrenamentului, iar să știi ce mănânci ajută și el: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E o que você come?",
+    "c": "suas pernas trabalham no treino, e saber o que você come também ajuda: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7499251806028008726/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      996,
+      438,
+      84,
+      30
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      457,
+      960,
+      64
+     ],
+     "taille": 56
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      380,
+      536,
+      320,
+      50
+     ],
+     "taille": 38
+    }
+   ],
+   "fr": {
+    "t": "Étirement des adducteurs",
+    "r": "3x12 reps"
+   },
+   "en": {
+    "t": "Adductor stretch",
+    "r": "3x12 reps"
+   },
+   "hu": {
+    "t": "Combközelítő nyújtás",
+    "r": "3x12 ismétlés"
+   },
+   "sr": {
+    "t": "Istezanje aduktora",
+    "r": "3x12 pon."
+   },
+   "it": {
+    "t": "Allungamento adduttori",
+    "r": "3x12 rip."
+   },
+   "ro": {
+    "t": "Întinderea adductorilor",
+    "r": "3x12 rep."
+   },
+   "pt-BR": {
+    "t": "Alongamento de adutores",
+    "r": "3x12 rep."
+   }
+  },
+  {
+   "image": "images/source/7499251806028008726/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      718,
+      960,
+      68
+     ],
+     "taille": 56
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      380,
+      790,
+      320,
+      48
+     ],
+     "taille": 37
+    }
+   ],
+   "fr": {
+    "t": "Frog pump au poids du corps",
+    "r": "3x12 reps"
+   },
+   "en": {
+    "t": "Bodyweight frog pump",
+    "r": "3x12 reps"
+   },
+   "hu": {
+    "t": "Békapumpa saját testsúllyal",
+    "r": "3x12 ismétlés"
+   },
+   "sr": {
+    "t": "Žablji most bez tegova",
+    "r": "3x12 pon."
+   },
+   "it": {
+    "t": "Frog pump a corpo libero",
+    "r": "3x12 rip."
+   },
+   "ro": {
+    "t": "Frog pump cu greutatea corpului",
+    "r": "3x12 rep."
+   },
+   "pt-BR": {
+    "t": "Frog pump com peso do corpo",
+    "r": "3x12 rep."
+   }
+  }
+ ]
+}

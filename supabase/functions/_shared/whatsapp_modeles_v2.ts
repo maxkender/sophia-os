@@ -6,7 +6,12 @@
  */
 
 export const DASHBOARD_V2 = "https://sophia-marketing-orga.vercel.app";
-export const SLACK_V2 = "https://join.slack.com/t/sophia-system/shared_invite/zt-4hweboq01-NKLzgvGLbJMHBtoB7N0iBQ";
+/** 05/12 : le lien d'invitation Slack en dur, seulement en secours (l'ancien a expiré le 05/12). La source est le
+ * réglage slack_lien_invitation ; ce qu'on envoie aux posteurs est SLACK_STABLE, qui y redirige. */
+export const SLACK_V2 = "https://join.slack.com/t/vik-studio-system/shared_invite/zt-4jucnrfg0-hvctCQZdKD3rRNYLS~h4Ng";
+/** 05/12 : une adresse à nous, stable (vercel.json → join?slack=1 → 302 vers reglages.slack_lien_invitation). Un lien
+ * Slack expiré se répare en changeant le réglage, sans toucher aux emails ni aux modèles WhatsApp. */
+export const SLACK_STABLE = `https://sophia-marketing-orga.vercel.app/slack`;
 const VIDEO_EXEMPLE = "https://drive.google.com/file/d/vikstudios-guide/view";
 
 export interface BoutonUrl {
@@ -24,7 +29,9 @@ export interface ModeleV2 {
 }
 
 const DASH: BoutonUrl = { texte: "Open my dashboard", url: DASHBOARD_V2 };
-const SLACK: BoutonUrl = { texte: "Join Slack", url: SLACK_V2 };
+/** Le lien des modèles déjà APPROVED chez Meta (expiré) : MODELES_V2 le garde, pour rester identique à ce qui est approuvé. */
+const SLACK_V2_ANCIEN = "https://join.slack.com/t/sophia-system/shared_invite/zt-4hweboq01-NKLzgvGLbJMHBtoB7N0iBQ";
+const SLACK: BoutonUrl = { texte: "Join Slack", url: SLACK_V2_ANCIEN };
 
 export const MODELES_V2: ModeleV2[] = [
   {
@@ -258,3 +265,12 @@ export function requeteModele(m: ModeleV2, langue = "en", categorie = "UTILITY")
     ],
   };
 }
+
+/**
+ * 05/12 : les modèles anglais de MODELES_V2 qui ont le bouton « Join Slack » (lien d'invitation écrit en dur chez Meta,
+ * expiré le 05/12), en copie « _v3 » dont le bouton pointe vers SLACK_STABLE. À soumettre à Meta seulement avec l'OK de
+ * Max (action soumettre_modeles_slack_v3) ; les envois ne passent sur _v3 qu'une fois APPROVED (changement de code).
+ */
+export const MODELES_SLACK_V3: ModeleV2[] = MODELES_V2
+  .filter((m) => m.boutons.some((b) => b.url === SLACK_V2_ANCIEN || b.url === SLACK_V2))
+  .map((m) => ({ ...m, nom: `${m.nom}_v3`, boutons: m.boutons.map((b) => (b.texte === "Join Slack" ? { ...b, url: SLACK_STABLE } : b)) }));

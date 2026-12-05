@@ -285,11 +285,37 @@ export function texteEmailReponse(prenom: string | null, reponse: string, osUrl:
   };
 }
 
+/** 05/12 (Max) : une décision du samedi exécutée sur un compte (vendredi_decisions). */
+export interface DecisionCompte {
+  handle: string | null;
+  decision_max: string | null;
+  decision_proposee: string | null;
+  raison: string | null;
+  execute_at: string | null;
+}
+
+/**
+ * 05/12 (Max) : les comptes coupés ou recréés ces dernières semaines, avec la raison notée, pour que le bot réponde
+ * « j'ai perdu un compte » avec la vraie raison (ex. shadowban) au lieu de deviner une règle.
+ */
+export function comptesCoupes(lignes: DecisionCompte[] | null | undefined): { compte: string; le: string; decision: string; raison: string }[] {
+  const libelle: Record<string, string> = {
+    kill_pay: "compte arrêté ; ses posts déjà faits sont payés normalement",
+    kill_np: "compte arrêté, sans paie pour ce compte cette semaine",
+    recreate: "compte remplacé par un nouveau compte",
+  };
+  return (lignes ?? []).flatMap((l) => {
+    const d = l.decision_max ?? l.decision_proposee ?? "";
+    if (!(d in libelle)) return [];
+    return [{ compte: l.handle ?? "?", le: (l.execute_at ?? "").slice(0, 10), decision: libelle[d], raison: (l.raison ?? "").slice(0, 300) }];
+  });
+}
+
 /** 0673 : tout ce que l'OS sait du posteur (messages, paie, milestones, posts), pour le bot. Coupé à `plafond`. */
 export function contexteTexte(c: Record<string, unknown> | null, plafond = 20_000): string {
   if (!c) return "";
   // Les faits d'abord (paie, milestones, posts), puis les messages : une coupe ne perd que les plus vieux messages.
-  const ordre = ["paie_semaines", "paie_ruul", "paie_mellow", "mellow_taches", "ruul_lignes", "ruul_lot_envois", "paie_upwork", "milestones", "posts", "demandes_help", "decisions", "posts_recents", "ruul_dernier_import",
+  const ordre = ["paie_semaines", "paie_ruul", "paie_mellow", "mellow_taches", "ruul_lignes", "ruul_lot_envois", "paie_upwork", "milestones", "posts", "demandes_help", "decisions", "comptes_coupes", "posts_recents", "ruul_dernier_import",
     "envoye_par_os", "messages_au_bot", "messages_slack", "messages_upwork"];
   const range = Object.fromEntries([...ordre.filter((k) => k in c).map((k) => [k, c[k]]), ...Object.entries(c).filter(([k]) => !ordre.includes(k))]);
   const t = `DONNÉES DE L'OS SUR CE POSTEUR (montants en dollars ; « de » : posteur, hm, max, os, nous) :\n${JSON.stringify(range)}`;

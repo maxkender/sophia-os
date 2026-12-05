@@ -44,7 +44,9 @@ import {
 } from "../_shared/mellow_bot.ts";
 import {
   CATEGORIES_PROBLEME,
+  comptesCoupes,
   contexteTexte,
+  type DecisionCompte,
   estCategorie,
   type Fiche,
   ficheTexte,
@@ -109,6 +111,8 @@ const OS_URL = "https://sophia-marketing-orga.vercel.app";
 /** L'ID Slack de Max (ADMINS_SLACK). */
 const MAX_SLACK = "U0BL5FRLBEU";
 const ADRIEN_SLACK = "U0BMTK7BLCW";
+/** 05/12 (Max) : un posteur qui tague l'équipe dans Slack s'adresse à elle : le bot ne répond pas à sa place. */
+const RAISON_EQUIPE_TAGUEE = "Message adressé à l'équipe (tag Slack) : le bot ne répond pas, à l'équipe de répondre.";
 
 type Db = ReturnType<typeof serviceClient>;
 
@@ -252,6 +256,7 @@ Deno.serve(async (request) => {
         return json(await messageSlack(db, {
           canal: String(body.canal ?? ""), ts: String(body.ts ?? ""), auteur: String(body.auteur ?? ""), texte: String(body.texte ?? ""),
           nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" || body.plateforme === "mellow" ? body.plateforme : null,
+          equipeTaguee: body.equipe_taguee === true,
         }));
       case "brevo_entrants":
         // 18/11 (Max) : la réception des emails ne marche plus depuis le 16/11 : ce que Brevo a reçu, et ses
@@ -318,10 +323,12 @@ Deno.serve(async (request) => {
           return json(await messageSlack(db, {
             canal, ts: String(body.ts), fil: parent, auteur: String(body.auteur), texte: texteSuite,
             nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" || body.plateforme === "mellow" ? body.plateforme : null,
+            equipeTaguee: body.equipe_taguee === true,
           }));
         }
         return json(await suiteFilSlack(db, {
           canal, parent_ts: parent, ts: typeof body.ts === "string" ? body.ts : null, texte: texteSuite, demande: dem.id as string, poster: (dem.poster_id as string | null) ?? null,
+          equipeTaguee: body.equipe_taguee === true,
         }));
       }
       case "lien_mot_de_passe":
@@ -388,19 +395,26 @@ async function contexte(db: Db, poster: string): Promise<string> {
   // 0682 : + ses demandes Help et nos réponses, les décisions, ses posts récents, le dernier import Ruul.
   // 05/12 (Max, 0966) : + ses tâches Mellow et ses lignes / paquets Ruul, quel que soit son canal : à toute plainte de
   // paiement, le bot vérifie tout (paie, Mellow, Ruul, Upwork).
-  const [base, plus, paie] = await Promise.all([
+  const [base, plus, paie, coupes] = await Promise.all([
     db.rpc("support_contexte", { p_poster: poster }),
     db.rpc("support_contexte_plus", { p_poster: poster }),
     db.rpc("support_contexte_paie", { p_poster: poster }),
+    // 05/12 (Max) : les comptes coupés le samedi et pourquoi (le bot inventait « 6 posts par semaine » à un shadowban).
+    db.from("vendredi_decisions").select("handle, decision_max, decision_proposee, raison, execute_at")
+      .eq("poster_id", poster).eq("execution_statut", "fait").gte("execute_at", new Date(Date.now() - 21 * 86_400_000).toISOString())
+      .order("execute_at", { ascending: false }).limit(10),
   ]);
+  if (coupes.error) console.warn(`[support] comptes coupés : ${coupes.error.message}`);
   if (base.error) console.warn(`[support] contexte : ${base.error.message}`);
   if (plus.error) console.warn(`[support] contexte_plus : ${plus.error.message}`);
   if (paie.error) console.warn(`[support] contexte_paie : ${paie.error.message}`);
   if (base.error && plus.error && paie.error) return "";
+  const coupesTexte = comptesCoupes((coupes.data ?? []) as DecisionCompte[]);
   return contexteTexte({
     ...((plus.data ?? {}) as Record<string, unknown>),
     ...((paie.data ?? {}) as Record<string, unknown>),
     ...((base.data ?? {}) as Record<string, unknown>),
+    ...(coupesTexte.length ? { comptes_coupes: coupesTexte } : {}),
   });
 }
 
@@ -2903,7 +2917,7 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
  * va à Max (« We're checking » dans le fil seulement pour une vraie remontée). Jamais de renvoi vers Help ni #questions
  * quand on connaît le posteur. Tout passe par la page Contrôle.
  */
-async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string; auteur: string; texte: string; nom: string | null; plateforme: Plateforme | null }) {
+async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string; auteur: string; texte: string; nom: string | null; plateforme: Plateforme | null; equipeTaguee?: boolean }) {
   const filReponse = o.fil ?? o.ts;
   const texte = o.texte.trim();
   if (!o.canal || !o.ts || texte.length < 2) return { ok: false, error: "canal, ts et texte requis" };
@@ -2911,6 +2925,19 @@ async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string
   if ((deja ?? []).length) return { ok: true, deja: true };
   const { data: p } = await db.from("profiles").select("id").eq("slack_user_id", o.auteur).limit(1).maybeSingle();
   const poster = (p?.id as string | undefined) ?? null;
+  // 05/12 (Max) : un message qui tague l'équipe (« @Adrien … ») lui est adressé : il entre au support pour elle, le bot se tait.
+  if (o.equipeTaguee) {
+    const { data: aj, error } = await db.rpc("support_ajouter", {
+      p: {
+        poster_id: poster, type: "question", categorie: "autre", texte, source: "slack_salon", escalader: true, plateforme: o.plateforme,
+        bot_reponse: null, bot_decision: "adrien", brouillon: null, slack_canal: o.canal, slack_ts: o.ts, slack_user: o.nom ?? o.auteur,
+      },
+    });
+    if (error) return { ok: false, error: `support_ajouter : ${error.message}` };
+    const id = (aj as { id?: string } | null)?.id ?? null;
+    if (id) await db.from("support_demandes").update({ niveau: "adrien", raison: RAISON_EQUIPE_TAGUEE }).eq("id", id);
+    return { ok: true, id, niveau: "adrien", envoi: "rien (équipe taguée)" };
+  }
   // 05/12 (refonte du support) : le bot v2 (réglage support_bot_v2 : on = il répond, simulation = il calcule à côté).
   const modeV2 = await lireModeV2(db);
   const messageV2: MessageV2 = { canal: "slack", poster, texte, at: heureSlack(o.ts), slack: { canal: o.canal, ts: o.ts, fil: o.fil ?? null, public: true } };
@@ -2978,9 +3005,16 @@ async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string
  * 21/11 (Max) : la suite d'un fil Slack suivi (le posteur répond au bot) : le bot lit le message, vérifie et répond dans
  * le même fil. Un simple « thanks » / « ok » : noté vu, pas de réponse.
  */
-async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; ts?: string | null; texte: string; demande: string; poster: string | null }) {
+async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; ts?: string | null; texte: string; demande: string; poster: string | null; equipeTaguee?: boolean }) {
   const maintenant = new Date().toISOString();
   if (o.texte.length < 1) return { ok: true, ignore: "vide" };
+  // 05/12 (Max) : « @Adrien something is not right » : le message est pour l'équipe. Il entre dans le fil de la demande,
+  // qui repasse « à répondre » pour elle ; le bot ne répond pas à sa place.
+  if (o.equipeTaguee) {
+    await db.from("support_messages").insert({ demande_id: o.demande, auteur: "posteur", auteur_id: o.poster, texte: o.texte.slice(0, 4000) });
+    await db.from("support_demandes").update({ statut: "ouvert", posteur_at: maintenant, maj_at: maintenant }).eq("id", o.demande);
+    return { ok: true, id: o.demande, envoi: "rien (équipe taguée)" };
+  }
   // 05/12 (refonte du support) : le bot v2 lit tout le fil (réglage support_bot_v2 : on = il répond, simulation = à côté).
   const modeV2 = await lireModeV2(db);
   const messageV2: MessageV2 = {

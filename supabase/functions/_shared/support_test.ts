@@ -1,6 +1,8 @@
 import { assert, assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
 
 import {
+  comptesCoupes,
+  contexteTexte,
   depuisAideSlack,
   ficheTexte,
   libelleCategorie,
@@ -138,4 +140,17 @@ Deno.test("0966 : les tâches Mellow et les paquets Ruul passent avant les messa
   assert(t.indexOf("mellow_taches") < t.indexOf("ruul_lot_envois"));
   assert(t.indexOf("ruul_lot_envois") < t.indexOf("messages_upwork"));
   assert(t.length <= 381);
+});
+
+Deno.test("comptesCoupes : le shadowban du samedi arrive au bot avec sa raison, « keep » n'y est pas", () => {
+  const c = comptesCoupes([
+    { handle: "compte.test1", decision_max: null, decision_proposee: "kill_pay", raison: "Shadowban : 4 derniers posts sous 100 vues", execute_at: "2026-12-05T17:00:32Z" },
+    { handle: "compte.test2", decision_max: null, decision_proposee: "keep", raison: "Ventre mou", execute_at: "2026-12-05T17:00:32Z" },
+    { handle: "compte.test3", decision_max: "kill_np", decision_proposee: "kill_pay", raison: "Aucun post", execute_at: "2026-11-28T17:00:00Z" },
+  ]);
+  assertEquals(c.length, 2);
+  assertEquals(c[0], { compte: "compte.test1", le: "2026-12-05", decision: "compte arrêté ; ses posts déjà faits sont payés normalement", raison: "Shadowban : 4 derniers posts sous 100 vues" });
+  assertEquals(c[1].decision, "compte arrêté, sans paie pour ce compte cette semaine");
+  assertStringIncludes(contexteTexte({ comptes_coupes: c }), "Shadowban");
+  assertEquals(comptesCoupes(null), []);
 });

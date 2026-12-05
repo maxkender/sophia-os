@@ -321,3 +321,6 @@ verify_jwt = false
 # 03/12 : Mellow nous appelle sans JWT ; signature X-Sign vérifiée dans la fonction (pas encore déclarée chez Mellow).
 [functions.mellow-webhook]
 verify_jwt = false
+
+[functions.calyra-import]
+verify_jwt = false

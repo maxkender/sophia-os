@@ -1,0 +1,90 @@
+{
+ "id": "sc-030",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7702564380084276493",
+  "vues": 92700,
+  "publie_le": "2026-10-30",
+  "accroche": "(la fatigue, 4 slides ; légende #burnout)"
+ },
+ "titre": {
+  "en": "What to look at based on how tired you are"
+ },
+ "legendes": {
+  "en": "how tired are you today, really? 😮‍💨\n#art #paintings #arthistory #tired #slowliving"
+ },
+ "musique": {
+  "titre": "Conception (Black Thought)",
+  "url": "https://www.tiktok.com/music/Conception-6932877606937987074"
+ },
+ "oeuvres": {
+  "images/oeuvres/rousseau-paysage-riviere.jpg": {
+   "musee": "The Met",
+   "id": "437519",
+   "titre": "A River Landscape",
+   "artiste": "Théodore Rousseau",
+   "date": "ca. 1845–50",
+   "url": "https://www.metmuseum.org/art/collection/search/437519"
+  },
+  "images/oeuvres/daubigny-cigognes.jpg": {
+   "musee": "The Met",
+   "id": "436083",
+   "titre": "A River Landscape with Storks",
+   "artiste": "Charles-François Daubigny",
+   "date": "1864",
+   "url": "https://www.metmuseum.org/art/collection/search/436083"
+  },
+  "images/oeuvres/molijn-chaumiere.jpg": {
+   "musee": "The Met",
+   "id": "437102",
+   "titre": "Landscape with a Cottage",
+   "artiste": "Pieter de Molijn",
+   "date": "1629",
+   "url": "https://www.metmuseum.org/art/collection/search/437102"
+  },
+  "images/oeuvres/cuyp-enfants-vache.jpg": {
+   "musee": "The Met",
+   "id": "436065",
+   "titre": "Children and a Cow",
+   "artiste": "Aelbert Cuyp",
+   "date": "1635–39",
+   "url": "https://www.metmuseum.org/art/collection/search/436065"
+  }
+ },
+ "notes": "Preuve : son post du 30/10 (93 k vues, 4 slides) sur la fatigue : ici la famille « What … based on … » (sc-006 « What to look at based on what your mind is doing » est l'un de nos meilleurs, 868 vues médianes) ; quoi regarder selon sa fatigue, jamais une promesse de repos ni un diagnostic. Couverture : Théodore Rousseau, A River Landscape (ca. 1845–50, Met 437519 ; bords rognés). Faits (visibles) : A River Landscape with Storks (Daubigny, 1864, Met 436083) ; Landscape with a Cottage (Pieter de Molijn, 1629, Met 437102), un chemin de sable et un grand ciel ; Children and a Cow (Cuyp, 1635–39, Met 436065). Slide Artura (3, sur 4) : Molijn avec le logo ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/rousseau-paysage-riviere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What to look at based on {how tired you are}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/daubigny-cigognes.jpg",
+   "en": {
+    "titre": "A little tired",
+    "texte": "Look at still water. Daubigny painted a quiet river with storks along the bank, and nothing in a hurry."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/molijn-chaumiere.jpg",
+   "en": {
+    "titre": "Really tired",
+    "texte": "Look at a lot of sky. Molijn put a small cottage under huge clouds and let the sky do the rest. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cuyp-enfants-vache.jpg",
+   "en": {
+    "titre": "Running on empty",
+    "texte": "Look at something simple. Three children, a dog, a cow standing in the field. Cuyp painted an afternoon where nothing happens."
+   }
+  }
+ ]
+}

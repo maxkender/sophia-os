@@ -1,0 +1,117 @@
+{
+ "id": "sc-031",
+ "titre": {
+  "en": "5 paintings that will help you love the night"
+ },
+ "legendes": {
+  "en": "night people, this one's for you 🌙\n#art #paintings #night #moonlight #arthistory"
+ },
+ "musique": {
+  "titre": "Deep in a Wave",
+  "url": "https://www.tiktok.com/music/Deep-in-a-Wave-7080777625089690414"
+ },
+ "oeuvres": {
+  "images/oeuvres/friedrich-lune.jpg": {
+   "musee": "The Met",
+   "id": "438417",
+   "titre": "Two Men Contemplating the Moon",
+   "artiste": "Caspar David Friedrich",
+   "date": "ca. 1825–30",
+   "url": "https://www.metmuseum.org/art/collection/search/438417"
+  },
+  "images/oeuvres/dahl-copenhague.jpg": {
+   "musee": "The Met",
+   "id": "439343",
+   "titre": "Copenhagen Harbor by Moonlight",
+   "artiste": "Johan Christian Dahl",
+   "date": "1846",
+   "url": "https://www.metmuseum.org/art/collection/search/439343"
+  },
+  "images/oeuvres/balke-cap-nord.jpg": {
+   "musee": "The Met",
+   "id": "441379",
+   "titre": "The North Cape by Moonlight",
+   "artiste": "Peder Balke",
+   "date": "1848",
+   "url": "https://www.metmuseum.org/art/collection/search/441379"
+  },
+  "images/oeuvres/aivazovsky-lune.jpg": {
+   "musee": "The Met",
+   "id": "437979",
+   "titre": "Ship by Moonlight",
+   "artiste": "Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437979"
+  },
+  "images/oeuvres/carus-milkel.jpg": {
+   "musee": "The Met",
+   "id": "788905",
+   "titre": "Schloss Milkel in Moonlight",
+   "artiste": "Carl Gustav Carus",
+   "date": "ca. 1833–35",
+   "url": "https://www.metmuseum.org/art/collection/search/788905"
+  },
+  "images/oeuvres/wright-virgile.jpg": {
+   "musee": "The Met",
+   "id": "441769",
+   "titre": "Virgil's Tomb by Moonlight, with Silius Italicus Declaiming",
+   "artiste": "Joseph Wright (Wright of Derby)",
+   "date": "1779",
+   "url": "https://www.metmuseum.org/art/collection/search/441769"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « 5 … that will help you … » au format de @scilla2047 : aimer la nuit, cinq clairs de lune. Couverture : Caspar David Friedrich, Two Men Contemplating the Moon (ca. 1825–30, Met 438417). Faits : Copenhagen Harbor by Moonlight (J. C. Dahl, 1846, Met 439343) ; The North Cape by Moonlight (Peder Balke, 1848, Met 441379), une barque sous la lune ; Ship by Moonlight (Aivazovsky, Met 437979), des silhouettes sur la plage ; Schloss Milkel in Moonlight (Carus, ca. 1833–35, Met 788905), une fenêtre allumée ; Virgil's Tomb by Moonlight (Wright of Derby, 1779, Met 441769) : le tombeau de Virgile est près de Naples. Slide Artura (4) : Aivazovsky avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/friedrich-lune.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "5 paintings that will help you {love the night}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/dahl-copenhague.jpg",
+   "en": {
+    "titre": "Copenhagen Harbor",
+    "texte": "The day's work is still lying on the dock, but the moon has taken over the harbor. Dahl painted the city going quiet."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/balke-cap-nord.jpg",
+   "en": {
+    "titre": "The North Cape",
+    "texte": "One small boat on black water, a cliff, and a moon breaking through the clouds. Balke painted the top of Norway at night."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/aivazovsky-lune.jpg",
+   "en": {
+    "titre": "Ship by Moonlight",
+    "texte": "A path of moonlight on the waves, and a few tiny figures on the beach watching it. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/carus-milkel.jpg",
+   "en": {
+    "titre": "Schloss Milkel",
+    "texte": "The moon behind the trees, and one warm window still lit. Carus painted the moment everyone else has gone to bed."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/wright-virgile.jpg",
+   "en": {
+    "titre": "Virgil's Tomb",
+    "texte": "Wright painted the tomb of the poet Virgil, near Naples, under a moon wrapped in clouds. A small light glows inside."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

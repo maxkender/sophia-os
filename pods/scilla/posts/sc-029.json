@@ -1,0 +1,122 @@
+{
+ "id": "sc-029",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7703310352443788558",
+  "vues": 108800,
+  "publie_le": "2026-11-01",
+  "accroche": "(la rêverie, 7 slides, 5,1 k enregistrements ; légende #daydreaming)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you let your mind wander"
+ },
+ "legendes": {
+  "en": "where does your mind go? 💭\n#art #paintings #daydreaming #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "original sound (post_chredits)",
+  "url": "https://www.tiktok.com/music/original-sound-7637459306972236566"
+ },
+ "oeuvres": {
+  "images/oeuvres/corot-reverie.jpg": {
+   "musee": "The Met",
+   "id": "435981",
+   "titre": "Reverie",
+   "artiste": "Camille Corot",
+   "date": "1857 or later",
+   "url": "https://www.metmuseum.org/art/collection/search/435981"
+  },
+  "images/oeuvres/degas-jeune-femme.jpg": {
+   "musee": "The Met",
+   "id": "436153",
+   "titre": "Portrait of a Young Woman",
+   "artiste": "Edgar Degas",
+   "date": "ca. 1885",
+   "url": "https://www.metmuseum.org/art/collection/search/436153"
+  },
+  "images/oeuvres/greuze-garcon.jpg": {
+   "musee": "The Met",
+   "id": "436588",
+   "titre": "Head of a Young Boy",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "1763",
+   "url": "https://www.metmuseum.org/art/collection/search/436588"
+  },
+  "images/oeuvres/courbet-promayet.jpg": {
+   "musee": "The Met",
+   "id": "436008",
+   "titre": "Alphonse Promayet (1822–1872)",
+   "artiste": "Gustave Courbet",
+   "date": "1851",
+   "url": "https://www.metmuseum.org/art/collection/search/436008"
+  },
+  "images/oeuvres/lautrec-emilie.jpg": {
+   "musee": "The Met",
+   "id": "437839",
+   "titre": "Émilie",
+   "artiste": "Henri de Toulouse-Lautrec",
+   "date": "late 1890s",
+   "url": "https://www.metmuseum.org/art/collection/search/437839"
+  },
+  "images/oeuvres/cezanne-maison-lezardee.jpg": {
+   "musee": "The Met",
+   "id": "435874",
+   "titre": "The House with the Cracked Walls",
+   "artiste": "Paul Cézanne",
+   "date": "1892–94",
+   "url": "https://www.metmuseum.org/art/collection/search/435874"
+  }
+ },
+ "notes": "Preuve : son post du 1/11 (109 k vues, 5,1 k enregistrements) sur la rêverie : ici la famille « 5 … that will help you … », laisser filer ses pensées devant des gens perdus dans les leurs ; jamais un mot sur le maladaptive daydreaming ni une promesse. Couverture : Corot, Reverie (1857 ou après, Met 435981). Faits (visibles) : Portrait of a Young Woman (Degas, ca. 1885, Met 436153), les yeux baissés, un papier peint à fleurs ; Head of a Young Boy (Greuze, 1763, Met 436588), la tête tournée, le regard vers le haut ; Alphonse Promayet (Courbet, 1851, Met 436008), un ami de Courbet, les yeux baissés ; Émilie (Toulouse-Lautrec, fin des années 1890, Met 437839), un cavalier derrière elle ; The House with the Cracked Walls (Cézanne, 1892–94, Met 435874). Slide Artura (4) : Courbet avec le logo ; cta B. Bords rognés (Degas, Courbet).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/corot-reverie.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "titre": "5 paintings that will help you {let your mind wander}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/degas-jeune-femme.jpg",
+   "en": {
+    "titre": "Eyes down",
+    "texte": "Degas caught a young woman looking at nothing in particular. The flowers on the wall behind her are just a few loose strokes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/greuze-garcon.jpg",
+   "en": {
+    "titre": "Looking up",
+    "texte": "Head turned, eyes somewhere above us. Greuze painted a boy who has already left the room in his head."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/courbet-promayet.jpg",
+   "en": {
+    "titre": "Somewhere else",
+    "texte": "Courbet painted his friend Alphonse Promayet with his eyes down and his mind clearly elsewhere. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/lautrec-emilie.jpg",
+   "en": {
+    "titre": "Half here",
+    "texte": "A rider passes behind her and she doesn't turn around. Lautrec kept everything around her pale and loose, so your eyes get to drift too."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cezanne-maison-lezardee.jpg",
+   "en": {
+    "titre": "Far away",
+    "texte": "A house with a crack running down its wall, alone on the rocks. Cézanne gives you a place to go when you need a minute."
+   }
+  }
+ ]
+}

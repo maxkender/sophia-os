@@ -88,7 +88,9 @@ d'argent sont groupés à la fin. Pas de secret, pas de mot de passe, pas de nom
   posteur arrêté ou « ne plus contacter ») ; elle respecte le budget du jour (45 nouvelles conversations). Anglais, jamais
   « bot », « IA » ni « automatique ».
 - **Fermetures** : `plan_kill_desactiver(poster, motif)` puis action `kill_lot` de la fonction upwork (simulation
-  `executer: false`, puis `true`), 30 contrats au plus par appel.
+  `executer: false`, puis `true`), 30 contrats au plus par appel. **Le message de fin part AVANT la fermeture** (05/12) :
+  une fois le contrat fermé, la conversation Upwork est en lecture seule (« You cannot modify a read-only room ») et le
+  message ne part plus jamais. Mettre le message dans la file, attendre qu'il soit `envoye`, puis fermer.
 - Chaque point traité : `audit_problemes` mis à jour (décision, fait_at, résultat).
 
 ## Apprendre (le cerveau du support)

@@ -9,6 +9,10 @@ modèle (dans un podz d'originaux : l'original écrit sur un de ses tubes) ;
 `full_test` = une accroche neuve, ce qu'on appelle un original ; `declinaison`
 = G1 (accroche du parent mot pour mot) ou G2 (accroche reformulée).
 
+Attention au mot : dans ce rapport, « percée » veut dire un post à r ≥ 2
+(deux fois la médiane de son compte). Dans le glossaire de BLEO, une percée
+est un post à 10 000 vues ou plus ; ce chiffre-là est dans la colonne « ≥ 10 k ».
+
 ## En bref
 
 - Les **remakes font mieux que les originaux** : 16,7 % de posts à r ≥ 2

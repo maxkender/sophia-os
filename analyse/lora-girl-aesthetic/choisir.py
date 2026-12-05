@@ -1,7 +1,7 @@
 import json
 d=json.load(open("dix.json"))
-pick={0:2,1:0,2:1,3:0,4:1,5:2,6:2,7:0,8:1,9:2}
-fix={7:[("1.4 billion speakers.","Over a billion speakers."),("Spoken across Europe, Brazil, and parts of Africa.","Spoken in Portugal, Brazil, and parts of Africa.")],
+pick={0:2,1:0,2:1,3:0,4:1,5:2,6:1,7:0,8:1,9:2}
+fix={}
      9:[(" to regulate cortisol / levels to lower cravings."," to calm your body.").__class__ and ("and regulate cortisol\nlevels to lower cravings.","and calm your body."),
         ("\n\nthis can reduce\ndepression and anxiety.",""),
         ("\n\nthis can prevent\nheadaches, fatigue,\nirritability, and difficulty\nconcentrating.",""),

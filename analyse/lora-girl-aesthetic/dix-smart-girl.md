@@ -1,10 +1,9 @@
 # 10 slideshows smart_girl écrits par le LoRA (04/12/2026)
 
-Checkpoint `000024`. 3 versions générées par sujet, la meilleure gardée (toutes dans `dix-brut.json`). Aucune appli citée : la slide Sophia reste à ajouter.
+Checkpoint `000024`. Texte brut du LoRA, sans retouche. 3 versions par sujet dans `dix-brut.json`.
 
 
 ## 1. `vocabulary-words`
-
 
 ```
 Slide 1:
@@ -62,7 +61,6 @@ follow for more
 
 
 ## 2. `hobbies-smarter`
-
 
 ```
 Slide 1:
@@ -126,7 +124,6 @@ improves critical thinking.
 
 
 ## 3. `disgustingly-educated`
-
 
 ```
 Slide 1:
@@ -214,9 +211,6 @@ everyday.
 
 ## 4. `neat-and-intelligent`
 
-> à relire : l'item « protein at every meal » touche à l'alimentation (garde-fou du label) — à remplacer si besoin.
-
-
 ```
 Slide 1:
 habits that keep me
@@ -280,7 +274,6 @@ yourself in other areas as well
 
 ## 5. `attractive-behaviours`
 
-
 ```
 Slide 1:
 behaviour that makes you look 10x more attractive & educated
@@ -312,7 +305,6 @@ the most
 
 
 ## 6. `high-status-woman`
-
 
 ```
 Slide 1:
@@ -364,54 +356,55 @@ inspiration <3
 
 ## 7. `laws-of-influence`
 
-> version gardée sans tactiques de manipulation (la v2 avait le « door-in-the-face »).
-
-
 ```
 Slide 1:
-7 laws to make people respect you
+5 laws of psychology you can use to make
+respect impossible to avoid
 
 Slide 2:
-The Law of Silence
-Speak when you have something to say, not to fill the silence. The less you talk, the more weight your words carry.
+The Benjamin Franklin Effect
+
+Ask someone for a small favour.
+
+The person who helps you will rationalise that they must like you. Since our brains crave consistency, they'll act friendlier toward you to justify their action.
 
 Slide 3:
-The Law of Boundaries
-Learn to say no without
-explaining yourself. People
-respect those who protect
-their time and peace.
+The Zeigarnik Effect
+Leave conversations unfinished.
+
+People remember interrupted tasks better than completed ones. Stop mid-story during a high point and they'll be eager to continue talking to you.
 
 Slide 4:
-The Law of Confidence
-Walk into every room like you belong there. Confidence is a magnet for respect.
+The Pratfall Effect
+Strategically reveal a flaw.
+
+Competent people who make small mistakes become more appealing. A brilliant person who spills a drink appears more human and relatable.
 
 Slide 5:
-The Law of Consistency
-Show up the same way every
-day. Respect is built on
-reliability, not random
-moments of greatness.
+FORD Method
+Ask specific questions.
+
+Focus on Family, Occupation,
+Recreation, Dreams. People love talking
+about these areas. You become
+memorable by letting others feel
+interesting.
 
 Slide 6:
-The Law of Self-Worth
-Stop seeking validation from
-others. When you respect
-yourself first, the world
-follows.
+The Door-in-the-Face Technique
+Start with a huge request.
+
+When someone rejects a major ask,
+follow with your actual smaller request.
+They’ll comply out of guilt or contrast,
+making your real goal seem reasonable.
 
 Slide 7:
-The Law of Standards
-Don't lower your standards to
-fit in. The right people will rise
-to meet them.
+follow for more
 ```
 
 
 ## 8. `languages-doors`
-
-> corrigé : Mandarin « 1.4 billion speakers » (faux, ~1,1 milliard) → « Over a billion » ; portugais « across Europe » → « in Portugal ».
-
 
 ```
 Slide 1:
@@ -424,7 +417,7 @@ The global language of business, science, and tech. No explanation needed.
 
 Slide 3:
 2. Mandarin Chinese
-Over a billion speakers. If you're interested in trade, business or diplomacy,
+1.4 billion speakers. If you're interested in trade, business or diplomacy,
 it's invaluable.
 
 Slide 4:
@@ -442,12 +435,11 @@ Europe's economic engine. A huge advantage in engineering, finance, and internat
 
 Slide 7:
 6. Portuguese
-Spoken in Portugal, Brazil, and parts of Africa. Growing influence in global trade and diplomacy.
+Spoken across Europe, Brazil, and parts of Africa. Growing influence in global trade and diplomacy.
 ```
 
 
 ## 9. `magnetic-speaking`
-
 
 ```
 Slide 1:
@@ -540,9 +532,6 @@ silence is a tool. use it.
 
 ## 10. `calm-mind-7-days`
 
-> retiré les promesses santé (« lower cravings », « reduce depression and anxiety », « heart health », « prevent headaches »).
-
-
 ```
 Slide 1:
 how to safely
@@ -608,6 +597,11 @@ prevent sensory overload
 and the release of
 cortisol.
 
+this can prevent
+headaches, fatigue,
+irritability, and difficulty
+concentrating.
+
 Slide 6:
 day 5: movement for
 the body
@@ -616,7 +610,11 @@ try gentle yoga, walking,
 or stretching.
 
 this can release tension
-and calm your body.
+and regulate cortisol
+levels to lower cravings.
+
+this can reduce
+depression and anxiety.
 
 Slide 7:
 day 6: exposure to
@@ -625,8 +623,9 @@ nature
 spend 10 minutes
 outside in the sunlight.
 
-morning light helps
-your sleep rhythm.
+this can lower cortisol,
+improve sleep, and
+benefit heart health.
 
 Slide 8:
 day 7: calming the
@@ -639,6 +638,7 @@ apply a heating pad to
 your neck, shoulders,
 and back.
 
-warmth helps tense
-muscles relax.
+this can relax tense
+muscles and lower
+cortisol levels.
 ```

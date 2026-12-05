@@ -548,6 +548,19 @@ Garde-fou : si les nouveaux gagnants baissent 2 semaines de suite, on monte la p
   - **Le rythme sur les vraies vues.** Un pod sous r 1 ne monte plus. Mais on ne descend jamais sous ce qu'il faut pour remplir les créneaux du label sans resservir de perdants.
 - Les valeurs de départ et « le gagnant avant ses déclinaisons » ne jouent qu'à l'intérieur d'un label : sans risque pour les autres.
 
+**Étude des labels 100 % podz (rapport `2026-12-05-labels-100-podz.md`) : le plan est différent pour eux.**
+- 42 labels actifs, seulement 17 avec des posts (les 16 podz Calyra n'ont encore aucun passage). 2,9 % des posts à 10 k.
+- Sur leurs 2 premiers passages : full test 1,1 % à 10 k ; remake 4,4 % ; G1 3,7 % ; G2 4,3 %. **Le remake fait 4 fois mieux que le full test.**
+- Ensuite : un contenu à 10 k fait encore 8,5 % ; un r ≥ 2 dans ses 2 premiers passages, 3,0 % ; un r ≥ 2 tardif, 0,6 %.
+- Créneaux : 38 % file à juger, 21 % déclinaisons pas jugées, 16,5 % r ≥ 2 seul, 14 % perdants (6 → 17 % par semaine), **10 % vrais gagnants**. Stock de récolte : 232 couples, environ 7 jours.
+- Sur ces labels, chaque compte ne publie que le label : **r ≈ 1 par construction**. Le r ne sert pas à juger le label, seulement à comparer ses contenus.
+- Ce qui change dans le plan pour ces labels :
+  - gagnant = 10 k ou r ≥ 2 sur les 2 premiers passages : **oui** (≈ 41 créneaux par jour rendus, sans perte) ;
+  - quota de 3 full tests par jour : **non**. Plus de remakes, et un plafond de part de full tests par label (par exemple 1 sur 3) ;
+  - déclinaisons dans la file à juger : **non** tant que leur stock de 10 k est sous une semaine (sinon −15 % de posts à 10 k : les créneaux iraient à des perdants) ;
+  - rythme : jugé sur le % à 10 k par rapport à la flotte des podz (14 jours, 30 posts mûrs au moins), **pas sur le r** ;
+  - cas à part : relancer Fathomly (1,5 contenu par jour pour 54 créneaux, 43 % de répétitions) ; revoir cozy_girl et milly (50 % et 39 % de créneaux à des perdants, 0 % à 10 k) ; dorian et white_bg pas au-delà de 3 à 5 contenus par jour.
+
 ## Suivi des pistes précédentes
 
 - **Audit n°2, sur le repli de BLEO** : corrigé. Ce n'est pas le repli. 62 % des « perdants resservis » sont un retard de verdict ; le reste vient de valeurs de départ trop hautes.

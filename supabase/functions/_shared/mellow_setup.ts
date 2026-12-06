@@ -8,7 +8,7 @@
  * Variables (gardées telles quelles par la traduction) : {email}, {ligne}.
  */
 export const TEXTES_MELLOW_SETUP_EN = {
-  excuse: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid (from this Monday), set up your Mellow account below (about 10 minutes). The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
+  excuse: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid (from this Monday), set up your Mellow account below (about 10 minutes). The weeks you've already done are kept and paid on Mellow.",
   titre: "To get paid every Monday, set up Mellow (once, about 10 minutes):",
   invitation: "Open the invitation email from Mellow (sent to {email}) and create your account with that same email. Don't change it.",
   invitationSansEmail: "Open the invitation email from Mellow and create your account with that same email. Don't change it.",

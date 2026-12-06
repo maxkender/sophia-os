@@ -8,7 +8,21 @@
   "pt-BR": "4 hobbies que mantêm seu cérebro jovem",
   "es-419": "4 pasatiempos que mantienen tu cerebro joven",
   "fr": "4 loisirs pour un cerveau jeune",
-  "es": "4 aficiones para un cerebro joven"
+  "es": "4 aficiones para un cerebro joven",
+  "cs": "4 koníčky, které udrží tvůj mozek mladý",
+  "et": "4 hobi, mis hoiavad su aju noorena",
+  "fi": "4 harrastusta, jotka pitävät aivosi nuorina",
+  "hr": "4 hobija koji održavaju mozak mladim",
+  "hu": "4 hobbi, ami fiatalon tartja az agyad",
+  "lt": "4 pomėgiai, kurie palaiko jauną smegenų būklę",
+  "nl": "4 hobby's die je brein jong houden",
+  "no": "4 hobbyer som holder hjernen ung",
+  "pl": "4 hobby, które utrzymują mózg w młodości",
+  "ro": "4 hobby-uri care îți țin creierul tânăr",
+  "sl": "4 hobiji, ki ohranjajo možgane mlade",
+  "sr": "4 hobija koji održavaju mozak mladim",
+  "sv": "4 hobbyer som håller hjärnan ung",
+  "tr": "Beynini genç tutan 4 hobi"
  },
  "legendes": {
   "en": "4 Hobbies That Keep Your Brain Young #brainhealth #learnontiktok #selfimprovement",
@@ -17,13 +31,27 @@
   "pt-BR": "4 hobbies que mantêm seu cérebro jovem #cérebro #aprendanotiktok #desenvolvimentopessoal",
   "es-419": "4 pasatiempos que mantienen tu cerebro joven #cerebro #aprendeentiktok #desarrollopersonal",
   "fr": "4 loisirs pour un cerveau jeune #cerveau #apprendresurtiktok #loisirs",
-  "es": "4 aficiones para un cerebro joven #cerebro #aprendeentiktok #aficiones"
+  "es": "4 aficiones para un cerebro joven #cerebro #aprendeentiktok #aficiones",
+  "cs": "4 koníčky, které udrží tvůj mozek mladý #dovednosti #seberozvoj #vzdělávání",
+  "et": "4 hobi, mis hoiavad su aju noorena #oskused #eneseareng #õppimine",
+  "fi": "4 harrastusta, jotka pitävät aivosi nuorina #taidot #itsensäkehittäminen #oppiminen",
+  "hr": "4 hobija koji održavaju mozak mladim #vještine #osobnirazvoj #učenje",
+  "hu": "4 hobbi, ami fiatalon tartja az agyad #készségek #önfejlesztés #tanulás",
+  "lt": "4 pomėgiai, kurie palaiko jauną smegenų būklę #įgūdžiai #saviugda #mokymasis",
+  "nl": "4 hobby's die je brein jong houden #skills #zelfontwikkeling #leren",
+  "no": "4 hobbyer som holder hjernen ung #ferdigheter #selvutvikling #læring",
+  "pl": "4 hobby, które utrzymują mózg w młodości #umiejętności #rozwójosobisty #nauka",
+  "ro": "4 hobby-uri care îți țin creierul tânăr #abilități #dezvoltarepersonală #învățare",
+  "sl": "4 hobiji, ki ohranjajo možgane mlade #veščine #osebnarast #učenje",
+  "sr": "4 hobija koji održavaju mozak mladim #veštine #ličnirazvoj #učenje",
+  "sv": "4 hobbyer som håller hjärnan ung #färdigheter #självutveckling #lärande",
+  "tr": "Beynini genç tutan 4 hobi #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta C. Full test (jauge BLEO du 07/11) : accroche neuve au format liste de @fathom0g (« 4 Hobbies That Keep Your Brain Young »), jamais faite chez nous. Étapes : échecs, Rubik's cube, Sophia, course à pied. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue.",
+ "notes": "cta C. Full test (jauge BLEO du 07/11) : accroche neuve au format liste de @fathom0g (« 4 Hobbies That Keep Your Brain Young »), jamais faite chez nous. Étapes : échecs, Rubik's cube, Sophia, course à pied. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 06/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr ; vidéos d'échecs, de Rubik et de course déjà choisies dans nos autres posts.",
  "slides": [
   {
    "type": "couverture",
@@ -146,6 +174,238 @@
       }
      ]
     ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "KONÍČKY, KTERÉ UDRŽÍ",
+     [
+      {
+       "t": "TVŮJ MOZEK MLADÝ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBI, MIS HOIAVAD",
+     [
+      {
+       "t": "SU AJU NOORENA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HARRASTUSTA, JOTKA PITÄVÄT",
+     [
+      {
+       "t": "AIVOSI NUORINA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBIJA KOJI ODRŽAVAJU",
+     [
+      {
+       "t": "MOZAK MLADIM",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBI, AMI FIATALON",
+     [
+      {
+       "t": "TARTJA AZ AGYAD",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "POMĖGIAI, KURIE PALAIKO",
+     [
+      {
+       "t": "JAUNAS SMEGENIS",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBY'S DIE JE",
+     [
+      {
+       "t": "BREIN JONG HOUDEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBYER SOM HOLDER",
+     [
+      {
+       "t": "HJERNEN UNG",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBY, KTÓRE UTRZYMUJĄ",
+     [
+      {
+       "t": "MÓZG W MŁODOŚCI",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBY-URI CARE ÎȚI",
+     [
+      {
+       "t": "ȚIN CREIERUL TÂNĂR",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBIJI, KI OHRANJAJO",
+     [
+      {
+       "t": "MOŽGANE MLADE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBIJA KOJI ODRŽAVAJU",
+     [
+      {
+       "t": "MOZAK MLADIM",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBYER SOM HÅLLER",
+     [
+      {
+       "t": "HJÄRNAN UNG",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "BEYNİNİ GENÇ TUTAN",
+     [
+      {
+       "t": "4 HOBİ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -248,6 +508,202 @@
      "date": "hace 6 meses",
      "duree": "19:43",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kTu7ZL5ZR2EeI1H5CZzLpaQ3GTjqbIva8Ry323qw1CLw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "HRAJ ŠACHY"
+    ],
+    "video": {
+     "id": "AxaUKh9RwDM",
+     "titre": "Každý šachista MUSÍ znát tyto osvědčené principy",
+     "chaine": "Šachy s Kateřinou",
+     "vues": "72 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "32:38",
+     "avatar": "https://yt3.ggpht.com/ENZnW9ACKxjwRdIAiDH2KOA-84UcEoPThB4j1CXfqq7e9ZpofmAjqtBw_aLjP78asc4t_0QVdaM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MÄNGI MALET"
+    ],
+    "video": {
+     "id": "_jq9Aq6xxFA",
+     "titre": "6. - Sudoku 9x9 lahendamine",
+     "chaine": "Portaal Vint",
+     "vues": "3,6 tuh vaatamist",
+     "date": "8 aasta eest",
+     "duree": "13:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mUyRammvuZtas9_m_MNRlBSEY3LFBj9BSwI1v6HIWYlg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "PELAA SHAKKIA"
+    ],
+    "video": {
+     "id": "q2Se3AGVJDE",
+     "titre": "Shakin säännöt haltuun tämän videon kautta!",
+     "chaine": "Saulin Shakki",
+     "vues": "23 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "16.31",
+     "avatar": "https://yt3.ggpht.com/VqikIqyZ6OpQZHMke6w0TXnQbAQioFex8OpA1AfE1lWTavClvyg6_mP59Akab3fSAkFlBjhBug=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "IGRAJ ŠAH"
+    ],
+    "video": {
+     "id": "g17sV6Q_ZVU",
+     "titre": "Kako Igrati Šah?",
+     "chaine": "e-kako portal",
+     "vues": "263 tis. pregleda",
+     "date": "prije 15 godina",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "SAKKOZZ"
+    ],
+    "video": {
+     "id": "44yI-8sUWz4",
+     "titre": "Hogyan kell sakkozni? - Játékszabályok",
+     "chaine": "video LCZ",
+     "vues": "130 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "45:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtvoyfkol_VcNslvSu4JC-Lo_IkqTWJ4OS_aabkogWlg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽAISK ŠACHMATAIS"
+    ],
+    "video": {
+     "id": "WEE1RgXXM5M",
+     "titre": "Šakutė žaidžiant šachmatais",
+     "chaine": "Lietuvos šachmatų mokykla",
+     "vues": "886 peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "57:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mb4EE68VOkHooF-XhHaTbt-Zqk6TxLY8jKQd3o3hWlGA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "SPEEL SCHAAK"
+    ],
+    "video": {
+     "id": "C-pktIlaJlg",
+     "titre": "Schaken: Gouden Regels van de  opening",
+     "chaine": "DeTorenRules",
+     "vues": "241K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "5:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kN97a8_czOonaNuvpUTx4GNqlpCNP7iJ5eXV0nxMLzZA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SPILL SJAKK"
+    ],
+    "video": {
+     "id": "V299mtn9Okg",
+     "titre": "Hvordan spiller man sjakk (del 1/5) - BRIKKENES BEVEGELSER",
+     "chaine": "Sjakktreneren",
+     "vues": "9,4k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "8:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxA6rlqHJJgrSKBZqOI3keARBM7EM_Cx-wYI5mpXw9Mg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "GRAJ W SZACHY"
+    ],
+    "video": {
+     "id": "H0r8QBph9ug",
+     "titre": "Szachy. Schemat myślenia dla początkujących.",
+     "chaine": "Kanał Szachowy",
+     "vues": "46 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "29:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kpUIKoaBMkxOAMwuVJkWh7SR_AEJjsrJStkU-XyU-5GA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "JOACĂ ȘAH"
+    ],
+    "video": {
+     "id": "C27Ih6c03bs",
+     "titre": "Cum se muta piesele in jocul de SAH ???",
+     "chaine": "SAHISTII ROMANIEI",
+     "vues": "93 K de vizionări",
+     "date": "acum 5 ani",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/7_ZB7L9o7yxUA2ghJqiHiORVi8md0OVkomVMtaiSP-IHnFLIfFNzXcouYQOqUYaJEvt8P8iekfM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "IGRAJ ŠAH"
+    ],
+    "video": {
+     "id": "Gfm1vwVs3nM",
+     "titre": "(SLO) osnove šahovske taktike",
+     "chaine": "Šahovski Kmet",
+     "vues": "3,1 tis. ogledov",
+     "date": "pred 7 leti",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nhopaIMutdzNOMQ65VUvZTZzLqKKAFfuAcAf_czQJ9kQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "IGRAJ ŠAH"
+    ],
+    "video": {
+     "id": "hMr58ok-jhI",
+     "titre": "Šta treba raditi u otvaranju, a šta ne?! (PRINCIPI OTVARANJA)",
+     "chaine": "Šah Klub Pobednik",
+     "vues": "136 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "13.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjBA5upHpUrthDa14X-VDRz16APU8qJJ8BImB4w4chGQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SPELA SCHACK"
+    ],
+    "video": {
+     "id": "AoK4H_8bkv8",
+     "titre": "Schackfyran för nybörjare   Del 1",
+     "chaine": "Schack i skolan",
+     "vues": "101 154 visningar",
+     "date": "för 12 år sen",
+     "duree": "19:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n0hsLdkzybeLxwqVP9fbPQi_X8TQdA7nO3ERvX81s=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "SATRANÇ OYNA"
+    ],
+    "video": {
+     "id": "maFTIRH2nD8",
+     "titre": "SATRANÇ NASIL OYNANIR 🧐",
+     "chaine": "NASIL OYNANIR",
+     "vues": "1,7 Mn görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "10:59",
+     "avatar": "https://yt3.ggpht.com/bzzmk78nsVf32AHmIfKeYXdemACjK3hMYoKv19VbBIOqKjUv3S_2yB--4KdNDsWAOkUJ2y37TCU=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -357,6 +813,216 @@
      "duree": "38:31",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_ki1hWmCujGbk4_8wNHIVdZOe9p81HW8rK5uiib7ecptlU=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "SLOŽ",
+     "RUBIKOVU KOSTKU"
+    ],
+    "video": {
+     "id": "B1NyZI_uva4",
+     "titre": "Jak složit 3x3 Rubikovu kostku pro začátečníky | FYFT.cz",
+     "chaine": "FYFT",
+     "vues": "478 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "32:49",
+     "avatar": "https://yt3.ggpht.com/sddxRMGkrNIv0Pb4JCGs0lHz5KTnC14BcBugdJMr6QePRyNuI7ccdgKPn4lEns26tDNgnEx7=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "LAHENDA",
+     "RUBIKU KUUBIK"
+    ],
+    "video": {
+     "id": "VFCsxdeIuQI",
+     "titre": "Õpetus 3x3 Ruubiku Kuubiku lahendamiseks (algajatele)",
+     "chaine": "CHT Kuubikud",
+     "vues": "12 tuh vaatamist",
+     "date": "7 aasta eest",
+     "duree": "13:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF4Ttf9AtlmOdJJWSHDs-9YAeo0ZkSGnSXmK3pmE78pA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "RATKAISE",
+     "RUBIKIN KUUTIO"
+    ],
+    "video": {
+     "id": "dNq8GaLAKAs",
+     "titre": "Opi ratkaisemaan Rubikin kuutio 15 minuutissa (Aloittelijan metodi)",
+     "chaine": "Kuutiostore",
+     "vues": "140 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "14.25",
+     "avatar": "https://yt3.ggpht.com/T99m7K_AnKscZ8PTJ1D8dStwnu0Vyoru_nwCLZ65tBimo7B_1L01_lSUTeNQm5IpOIg9Hw3B2q4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "SLOŽI",
+     "RUBIKOVU KOCKU"
+    ],
+    "video": {
+     "id": "r2JEev05mpk",
+     "titre": "Kako složiti Rubikovu kocku? (početnička metoda)",
+     "chaine": "Maja Zavišić",
+     "vues": "115 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "11:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxh3w-x1vh8bcy7j3XWNKRlUEl6FaR89HsNSyUww8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "RAKD KI A",
+     "RUBIK-KOCKÁT"
+    ],
+    "video": {
+     "id": "QPGLfKJubGA",
+     "titre": "Tanuld Meg Kirakni A Rubik Kockát 20 Perc Alatt | Rubik Kocka Kirakása Kezdőknek Egyszerűen Magyarul",
+     "chaine": "Rubik kocka - Rkocka",
+     "vues": "136 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "18:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgxUeV-bIdnPgufzxqs0VRrmeKkPiRSNDudd0evgh-Hw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SUDĖLIOK",
+     "RUBIKO KUBĄ"
+    ],
+    "video": {
+     "id": "3CvQzwDllkc",
+     "titre": "Kaip išspręsti rubiko kubiką",
+     "chaine": "KlauskitLT",
+     "vues": "95 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "23:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9Hf87IMnKtgyjC2a318et-JuQ-N7SP_-w2fq1l8qspg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LOS EEN",
+     "RUBIKS KUBUS OP"
+    ],
+    "video": {
+     "id": "TNaWwq78BK8",
+     "titre": "kubus oplossen beginners ★  Rubik's kubus oplossen in 6 min ★ Rubik's cube 3x3 puzzel",
+     "chaine": "Martin Haenen",
+     "vues": "2 mln. weergaven",
+     "date": "12 jaar geleden",
+     "duree": "6:44",
+     "avatar": "https://yt3.ggpht.com/qRpNdVx-BgpnLIsH76i8r07FkptHNsYCQBy1MTCxkUNJvnacOGocVsME8gUYQsNUAg6uaH1jPw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LØS EN",
+     "RUBIKS KUBE"
+    ],
+    "video": {
+     "id": "WQZAglyeMT4",
+     "titre": "Slik Løser Du En Rubik's Kube | Trinn 1 - Bli Kjent Med Kuben",
+     "chaine": "MasterCubeStore",
+     "vues": "62k avspillinger",
+     "date": "for 3 år siden",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/R5NNz0n3F9qHH_txvrRCN1ksBA8F7c1n2-gpvNgx2i1jC27msIXR9gHGjbUG0LZ5XQVE4sShjw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "UŁÓŻ",
+     "KOSTKĘ RUBIKA"
+    ],
+    "video": {
+     "id": "3ErY8DbkGhw",
+     "titre": "Jak w najprostszy sposób rozwiązać klasyczną kostkę Rubika",
+     "chaine": "JASNA STRONA",
+     "vues": "3,9 mln wyświetleń",
+     "date": "7 lat temu",
+     "duree": "11:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGpISWVI2lHYt-kjYJC5OAh6gHZEXlfLFzDnZAt-vltc0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "REZOLVĂ",
+     "CUBUL RUBIK"
+    ],
+    "video": {
+     "id": "7Pp7S8UJeI0",
+     "titre": "Cum sa rezolvi Cubul Rubik in 9 MINUTE | Cea mai simpla metoda - Tutorial pentru incepatori",
+     "chaine": "Domnu' Puzzle - Cristian Leana",
+     "vues": "97 K de vizionări",
+     "date": "acum 1 an",
+     "duree": "8:51",
+     "avatar": "https://yt3.ggpht.com/jlhnq0Mmx_QH1mF-MM5FQRVY2CGuBaZUekAxo31pTSLF2C48buiMtQiDlx7wPwCJCgHsS4vm=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "SESTAVI",
+     "RUBIKOVO KOCKO"
+    ],
+    "video": {
+     "id": "RQnt54AIb3c",
+     "titre": "Kako sestaviti Rubikovo kocko? (enostaven vodič)",
+     "chaine": "Nik Škrlec",
+     "vues": "604 tis. ogledov",
+     "date": "pred 8 leti",
+     "duree": "37:24",
+     "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SLOŽI",
+     "RUBIKOVU KOCKU"
+    ],
+    "video": {
+     "id": "r2JEev05mpk",
+     "titre": "Kako složiti Rubikovu kocku? (početnička metoda)",
+     "chaine": "Maja Zavišić",
+     "vues": "115 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "11.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxh3w-x1vh8bcy7j3XWNKRlUEl6FaR89HsNSyUww8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÖS EN",
+     "RUBIKS KUB"
+    ],
+    "video": {
+     "id": "WTbUjcWKKvs",
+     "titre": "Hur man löser Rubiks kub - Lättaste metoden (utan svåra algoritmer)",
+     "chaine": "Cuboss",
+     "vues": "903 512 visningar",
+     "date": "för 5 år sen",
+     "duree": "26:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kLRaXJ2vtLAVNXM99YMzriS-UyrMkI_8b6okDvFilFa5M=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "RUBİK KÜPÜ",
+     "ÇÖZ"
+    ],
+    "video": {
+     "id": "FoscW8F9kLU",
+     "titre": "ZEKA KÜPÜ NASIL ÇÖZÜLÜR (ÖĞRENME GARANTİLİ!)",
+     "chaine": "Tuna Özsoy",
+     "vues": "559 B görüntüleme",
+     "date": "10 yıl önce",
+     "duree": "14:03",
+     "avatar": "https://yt3.ggpht.com/nenigceom6iWbgHKDDqcQtOj7atM6qBNzusi05Hs72M3jaIjlYCbz8KNUmtVe5ujgQVndgeZ0JI=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -450,6 +1116,188 @@
      "texte": [
       "lo que abro",
       "en vez de hacer scroll."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE KAŽDÝ DEN",
+     "NĚCO NOVÉHO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI IGA PÄEV",
+     "MIDAGI UUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI JOKA PÄIVÄ",
+     "JOTAIN UUTTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mitä avaan",
+      "selaamisen sijaan."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI SVAKI DAN",
+     "NEŠTO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umjesto skrolanja."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MINDEN NAP",
+     "VALAMI ÚJAT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "KASDIEN IŠMOK",
+     "KAŽKO NAUJO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ką atidarau",
+      "vietoj naršymo."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER ELKE DAG",
+     "IETS NIEUWS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR NOE NYTT",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "UCZ SIĘ CODZIENNIE",
+     "CZEGOŚ NOWEGO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otwieram",
+      "zamiast scrollowania."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ CEVA NOU",
+     "ÎN FIECARE ZI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "VSAK DAN SE NAUČI",
+     "NEKAJ NOVEGA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kar odprem",
+      "namesto skrolanja."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI SVAKI DAN",
+     "NEŠTO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umesto skrolovanja."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG NÅGOT",
+     "NYTT VARJE DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "HER GÜN YENİ",
+     "BİR ŞEY ÖĞREN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
      ]
     }
    }
@@ -559,6 +1407,216 @@
      "date": "hace 9 meses",
      "duree": "11:40",
      "avatar": "https://yt3.ggpht.com/SguB99f68c4uvH6xnjt8cvLF7TXO0n1mVT-kVHLPE2eT1eI1Hmz_6E4R2pTVUDon5stHdPRciQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "CHOĎ",
+     "BĚHAT"
+    ],
+    "video": {
+     "id": "DXYOzQ-kpAk",
+     "titre": "Jak začít běhat | Vše o běhání",
+     "chaine": "Sportisimo Česká republika",
+     "vues": "157 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lya351Wf5-ipuFMgutNBCdTAeYX781bxijZoJFm93IkRM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MINE",
+     "JOOKSMA"
+    ],
+    "video": {
+     "id": "PuzN4uWKmkw",
+     "titre": "Roman Fosti - Kuidas alustada jooksmisega?",
+     "chaine": "Eesti Terviserajad",
+     "vues": "2,7 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "18:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mrPAlcd_WAYXSRHlobIU-51cEr8DWMoGGEYTfhc4S6gg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "LÄHDE",
+     "JUOKSULENKILLE"
+    ],
+    "video": {
+     "id": "PIkOrBnxFuc",
+     "titre": "Opi oikea juoksutekniikka",
+     "chaine": "Yhteishyvä",
+     "vues": "113 t. katselukertaa",
+     "date": "12 vuotta sitten",
+     "duree": "2.21",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "IDI",
+     "TRČATI"
+    ],
+    "video": {
+     "id": "0V8jVNLB-To",
+     "titre": "KAKO NAUČITI TRČATI",
+     "chaine": "GosponCoach",
+     "vues": "1,1 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "1:34",
+     "avatar": "https://yt3.ggpht.com/2KN-iqxK-5v6G9PObT9w1RhQoECpPTIo9eAQ_QyKqAFYE2DeBdgMPLXLKgteDLjW7ShXJo_NBg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MENJ EL",
+     "FUTNI"
+    ],
+    "video": {
+     "id": "c9XFHSvjd5o",
+     "titre": "Hogyan kezdj el futni? - 23 tipp kezdő futóknak",
+     "chaine": "Futólépés",
+     "vues": "57 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "19:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzECXArR-TGIICHv0fkQ1vCyxR-ZThJD5-gLV4xyVFrg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "EIK",
+     "PABĖGIOTI"
+    ],
+    "video": {
+     "id": "fHxzo-3856Q",
+     "titre": "Kaip pradėti bėgioti? Bėgimo intervalai pradedantiesiems",
+     "chaine": "Karolis Gečas",
+     "vues": "488 peržiūrų",
+     "date": "prieš 7 mėnesius",
+     "duree": "25:52",
+     "avatar": "https://yt3.ggpht.com/TjzV8scUSDE1xaNcysBQBQOoHFufQi9UxuGP9sfgEjALa2A5xCnsAFynx2cG3lxptDjrR0R2UNU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "GA",
+     "HARDLOPEN"
+    ],
+    "video": {
+     "id": "1kLB41vSF4M",
+     "titre": "4 tips als je begint met hardlopen",
+     "chaine": "Running Holland",
+     "vues": "2,4K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "1:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nU72mL3ocztigxk7yQpp61K40ZePYKvjsErcrXOnV1UA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "GÅ EN",
+     "LØPETUR"
+    ],
+    "video": {
+     "id": "hQDvrwUdj4c",
+     "titre": "Slik får du riktig løpeteknikk!",
+     "chaine": "Löplabbet Norge",
+     "vues": "88k avspillinger",
+     "date": "for 7 år siden",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mEiiUyqLtHkajcvDXJ8o0PDPC4448BRxtMNU6wAhBYjYo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "IDŹ",
+     "POBIEGAĆ"
+    ],
+    "video": {
+     "id": "j3GjGElUdN0",
+     "titre": "Jak zacząć biegać? Poradnik dla początkujących! 🏃‍♂️💨",
+     "chaine": "Michał Wrzosek",
+     "vues": "426 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "15:31",
+     "avatar": "https://yt3.ggpht.com/BBYiocm0G2Va3Nx3-cxwqk38toCLbk6iuh0R2m0ImgLWYUrUtAc45_TdKH4DDCPilu7xoXyZ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "IEȘI LA",
+     "ALERGAT"
+    ],
+    "video": {
+     "id": "P5tcsSHDso4",
+     "titre": "7 lucruri de care să ții cont dacă începi alergarea în 2026",
+     "chaine": "Nicu Aleargă",
+     "vues": "3,9 K de vizionări",
+     "date": "acum 1 an",
+     "duree": "6:10",
+     "avatar": "https://yt3.ggpht.com/KpWjGFp5rWsty9KnEfMVTq6Ce77SLZIMgn7JyWJD9dj5u_k8z-eWVbKcydSYwrdHsiikDiw1XA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "POJDI",
+     "TEČI"
+    ],
+    "video": {
+     "id": "r3nsA1sunwk",
+     "titre": "Koristni nasveti, kako pričeti s tekom?",
+     "chaine": "Trener, atlet, športnik, Gašper Predanič",
+     "vues": "392 ogledov",
+     "date": "pred 3 leti",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/8JJpkVZBDR9waT63dbKc6antHhuHJR_qIOL74l54I_4StmaEPCqSoWHjt63L1aDQ1iB5rdlz=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "IDI DA",
+     "TRČIŠ"
+    ],
+    "video": {
+     "id": "2UKS_KLLy7Y",
+     "titre": "KAKO POČETI SA TRČANJEM: Pronašla sam motivaciju da promenim svoje navike + VEGANSKI PROTEINSKI ŠEJK",
+     "chaine": "Katarina Sharon",
+     "vues": "27 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "15.52",
+     "avatar": "https://yt3.ggpht.com/E11ADuVZdkQv-GPfuxcJ771uLu-fYSsvwz9eegzDWV445FW8rkBjROQ4wR-_vnENkd-XzMPOiA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "GÅ UT OCH",
+     "SPRINGA"
+    ],
+    "video": {
+     "id": "LKKco_DyxtE",
+     "titre": "MINA BÄSTA LÖPTIPS FÖR NYBÖRJARE",
+     "chaine": "Fanny & Patrik",
+     "vues": "8 321 visningar",
+     "date": "för 2 år sen",
+     "duree": "5:41",
+     "avatar": "https://yt3.ggpht.com/so-Y46uueItgfwfNUxwpEaO0QLCODAChUDbEzKkP5Eigb2kHiDzqFDqQ6ZCnUTBIbQ-bGhBV=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "KOŞUYA",
+     "ÇIK"
+    ],
+    "video": {
+     "id": "exP2QvDnzww",
+     "titre": "Koşuya nasıl başlarım. Yürü-koş tekniği",
+     "chaine": "Asla Durma",
+     "vues": "179 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "10:12",
+     "avatar": "https://yt3.ggpht.com/gEx1s674dnu05r3JC5weXwCKiDl5kXGbfHCBUpc5oYSSL3um3djZamLtma-FqBj7qoDnkUxs1Aw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

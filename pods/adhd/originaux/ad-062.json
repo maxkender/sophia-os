@@ -1,0 +1,50 @@
+{
+  "source_id": "ad-062",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f71eb981-4984-421a-98a5-7fe6b2982bc9",
+  "titre": "different battery, not lazy #adhd #adhdtiktok #neurodivergent #adhdcheck #fyp",
+  "musique_titre": "Hollow Ridge",
+  "musique_url": "https://www.tiktok.com/music/hollow-ridge-7676977254018304046",
+  "inspirations": [
+    "9399b7b2"
+  ],
+  "notes": "Parent f71eb981 = notre ad-009 (« ADHD habits that look lazy (but aren't) », r 5,4). Déclinaison G1 : slide 1 = accroche du parent mot pour mot. Items neufs, aucune appli, aucun diagnostic. Items distincts d'ad-009, ad-045, ad-056.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "b194b583",
+      "texte_overlay": "ADHD habits\nthat look lazy\n(but aren't)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "1363522c",
+      "texte_overlay": "1. cancelling plans last minute\n\nthe energy you had at noon\nis gone by 7",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "1fa9fe09",
+      "texte_overlay": "2. lying in the grass\ninstead of working\n\nsometimes the brain needs\nto go quiet first",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "1dc538ff",
+      "texte_overlay": "3. staring at the sky\nfor 10 minutes\n\nit's not zoning out,\nit's recharging",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "41a5a9be",
+      "texte_overlay": "4. sitting outside the door\nbefore going in\n\nthe next task\nfeels very loud",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "ca5a1126",
+      "texte_overlay": "it's not laziness.\nit's a brain that runs\non a different battery",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686190261982072086/6.jpg"
+    }
+  ]
+}

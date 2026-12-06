@@ -89,7 +89,7 @@ Regarde **toujours** la planche de chaque langue, puis les slides en taille rée
 ## Leçons (1/12)
 
 - **9 slides ne passent pas** : le dépôt de th-007 à 9 slides a été refusé (HTTP 546, environ 23 Mo envoyés). Reste à 8 slides au plus, et allège les tableaux très détaillés (pointillisme, foules) si un dépôt à 8 slides est refusé.
-- **Vise moins de 17 Mo** (`livrer --essai`) : le 4/12, deux dépôts de 18,4 et 19 Mo ont été refusés (HTTP 546). Une couverture chargée pèse à elle seule près de 4 Mo sur 14 langues : c'est le premier tableau à alléger. Un 546 sous 17 Mo peut être passager : relance une fois (même livraison).
+- **Vise moins de 17 Mo** (`livrer --essai`) : le 4/12, deux dépôts de 18,4 et 19 Mo ont été refusés (HTTP 546). Une couverture chargée pèse à elle seule près de 4 Mo sur 14 langues : c'est le premier tableau à alléger. Un 546 sous 17 Mo est souvent passager (vu à 14 Mo le 5/12) : relance jusqu’à trois fois, la livraison reste la même.
 - **Slide Artura : un tableau vertical**, sinon la carte App Store chevauche un tableau en largeur.
 - **La Met bloque (403) après une rafale de recherches** : `npm run oeuvre -- --chercher` lit jusqu'à 120 fiches. Cherche peu, espace les appels (30 s ou plus), et télécharge par id connu.
 - **Les filtres de `livrer` lisent toutes les langues** : le turc « hataları » contient « atala » (une autre appli de l'OS) ; l'anglais « cure » est pris pour une promesse de soin. Reformule.

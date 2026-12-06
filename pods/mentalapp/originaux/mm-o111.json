@@ -13,7 +13,8 @@
   "hu": "dolgok, amiktől mentálisan erős leszel, rangsorolva #mentaliserő #mentalmaxxing #tierlist #fegyelem",
   "pt-BR": "coisas que te deixam mentalmente forte, ranqueadas #forcamental #mentalmaxxing #tierlist #disciplina",
   "ro": "lucruri care te fac puternic mental, în clasament #fortamentala #mentalmaxxing #tierlist #disciplina",
-  "tr": "seni mental olarak güçlü yapan şeyler, sıralı #mentalgüç #mentalmaxxing #tierlist #disiplin"
+  "tr": "seni mental olarak güçlü yapan şeyler, sıralı #mentalgüç #mentalmaxxing #tierlist #disiplin",
+  "sr": "stvari koje te čine mentalno jakim, rangirane #mentalnasnaga #mentalmaxxing #tierlist #disciplina"
  },
  "couverture": {
   "mise": "classique",
@@ -36,7 +37,8 @@
    "hu": "amiktől",
    "pt-BR": "coisas que te deixam",
    "ro": "lucruri care te fac",
-   "tr": "seni"
+   "tr": "seni",
+   "sr": "stvari koje te čine"
   },
   "gros": {
    "en": "mentally",
@@ -48,7 +50,8 @@
    "hu": "mentálisan",
    "pt-BR": "mentalmente",
    "ro": "puternic",
-   "tr": "mental olarak"
+   "tr": "mental olarak",
+   "sr": "mentalno"
   },
   "bas": {
    "en": "strong",
@@ -60,7 +63,8 @@
    "hu": "erős leszel",
    "pt-BR": "forte",
    "ro": "mental",
-   "tr": "güçlü yapanlar"
+   "tr": "güçlü yapanlar",
+   "sr": "jakim"
   },
   "edition": {
    "en": "no excuses edition",
@@ -72,7 +76,8 @@
    "hu": "kifogások nélkül",
    "pt-BR": "edição sem desculpas",
    "ro": "ediția fără scuze",
-   "tr": "bahanesiz edisyon"
+   "tr": "bahanesiz edisyon",
+   "sr": "izdanje bez izgovora"
   },
   "par_langue": {
    "de": {
@@ -182,6 +187,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7690401294120389889/2",
+     "boite": [
+      216,
+      6,
+      648,
+      498
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -195,7 +212,8 @@
   "hu": "bizonyítsd be, hogy nem",
   "pt-BR": "me prova o contrário",
   "ro": "demonstrează-mi contrariul",
-  "tr": "aksini kanıtla"
+  "tr": "aksini kanıtla",
+  "sr": "ubedi me u suprotno"
  },
  "pied": {
   "en": "what made you mentally stronger?",
@@ -207,7 +225,8 @@
   "hu": "mitől lettél erősebb?",
   "pt-BR": "o que te deixou mais forte?",
   "ro": "ce te-a făcut mai puternic?",
-  "tr": "seni ne güçlendirdi?"
+  "tr": "seni ne güçlendirdi?",
+  "sr": "šta te je mentalno ojačalo?"
  },
  "rangs": [
   {
@@ -224,7 +243,8 @@
     "hu": "megtörhetetlen",
     "pt-BR": "inquebrável",
     "ro": "de neclintit",
-    "tr": "kırılmaz"
+    "tr": "kırılmaz",
+    "sr": "neslomivo"
    },
    "cases": [
     {
@@ -248,7 +268,8 @@
       "hu": "hideg zuhany",
       "pt-BR": "banho gelado",
       "ro": "duș rece",
-      "tr": "soğuk duş"
+      "tr": "soğuk duş",
+      "sr": "hladan tuš"
      }
     },
     {
@@ -269,7 +290,8 @@
       "hu": "betartani|a szavad",
       "pt-BR": "cumprir|sua palavra",
       "ro": "să-ți ții|cuvântul",
-      "tr": "sözünü|tutmak"
+      "tr": "sözünü|tutmak",
+      "sr": "održati|reč"
      }
     },
     {
@@ -290,7 +312,8 @@
       "hu": "kemény|edzés",
       "pt-BR": "um treino|pesado",
       "ro": "un antrenament|greu",
-      "tr": "zorlu bir|antrenman"
+      "tr": "zorlu bir|antrenman",
+      "sr": "težak|trening"
      }
     }
    ]
@@ -309,7 +332,8 @@
     "hu": "erős",
     "pt-BR": "forte",
     "ro": "puternic",
-    "tr": "güçlü"
+    "tr": "güçlü",
+    "sr": "jako"
    },
    "cases": [
     {
@@ -330,7 +354,8 @@
       "hu": "meditáció",
       "pt-BR": "meditação",
       "ro": "meditație",
-      "tr": "meditasyon"
+      "tr": "meditasyon",
+      "sr": "meditacija"
      }
     },
     {
@@ -351,7 +376,8 @@
       "hu": "nehéz dolgokat|tanulni",
       "pt-BR": "aprender|coisas difíceis",
       "ro": "să înveți|lucruri grele",
-      "tr": "zor şeyler|öğrenmek"
+      "tr": "zor şeyler|öğrenmek",
+      "sr": "učiti|teške stvari"
      }
     },
     {
@@ -372,7 +398,8 @@
       "hu": "hosszú séta|a szabadban",
       "pt-BR": "uma caminhada|longa lá fora",
       "ro": "o plimbare|lungă afară",
-      "tr": "dışarıda|uzun yürüyüş"
+      "tr": "dışarıda|uzun yürüyüş",
+      "sr": "duga šetnja|napolju"
      }
     },
     {
@@ -393,7 +420,8 @@
       "hu": "kertészkedés",
       "pt-BR": "jardinagem",
       "ro": "grădinărit",
-      "tr": "bahçecilik"
+      "tr": "bahçecilik",
+      "sr": "baštovanstvo"
      }
     }
    ]
@@ -412,7 +440,8 @@
     "hu": "stabil",
     "pt-BR": "sólido",
     "ro": "solid",
-    "tr": "sağlam"
+    "tr": "sağlam",
+    "sr": "solidno"
    },
    "cases": [
     {
@@ -433,7 +462,8 @@
       "hu": "olvasás",
       "pt-BR": "ler",
       "ro": "cititul",
-      "tr": "kitap okumak"
+      "tr": "kitap okumak",
+      "sr": "čitanje"
      }
     },
     {
@@ -454,7 +484,8 @@
       "hu": "sakk",
       "pt-BR": "xadrez",
       "ro": "șah",
-      "tr": "satranç"
+      "tr": "satranç",
+      "sr": "šah"
      }
     },
     {
@@ -475,7 +506,8 @@
       "hu": "8 óra alvás",
       "pt-BR": "8h de sono",
       "ro": "8h de somn",
-      "tr": "8 saat uyku"
+      "tr": "8 saat uyku",
+      "sr": "8h sna"
      }
     },
     {
@@ -496,7 +528,8 @@
       "hu": "főzés",
       "pt-BR": "cozinhar",
       "ro": "gătitul",
-      "tr": "yemek yapmak"
+      "tr": "yemek yapmak",
+      "sr": "kuvanje"
      }
     }
    ]
@@ -515,7 +548,8 @@
     "hu": "puhány",
     "pt-BR": "fraco",
     "ro": "moale",
-    "tr": "yumuşak"
+    "tr": "yumuşak",
+    "sr": "slabašno"
    },
    "cases": [
     {
@@ -536,7 +570,8 @@
       "hu": "motivációs|videók",
       "pt-BR": "vídeos de|motivação",
       "ro": "clipuri|motivaționale",
-      "tr": "motivasyon|videoları"
+      "tr": "motivasyon|videoları",
+      "sr": "motivacioni|videi"
      }
     },
     {
@@ -557,7 +592,8 @@
       "hu": "pörgős playlist",
       "pt-BR": "playlist de hype",
       "ro": "playlist de hype",
-      "tr": "gaz playlist"
+      "tr": "gaz playlist",
+      "sr": "hype plejlista"
      }
     },
     {
@@ -578,7 +614,8 @@
       "hu": "kávé",
       "pt-BR": "café",
       "ro": "cafea",
-      "tr": "kahve"
+      "tr": "kahve",
+      "sr": "kafa"
      }
     },
     {
@@ -599,7 +636,8 @@
       "hu": "étrendkiegészítők",
       "pt-BR": "suplementos",
       "ro": "suplimente",
-      "tr": "takviyeler"
+      "tr": "takviyeler",
+      "sr": "suplementi"
      }
     }
    ]
@@ -618,7 +656,8 @@
     "hu": "gyengít",
     "pt-BR": "te enfraquece",
     "ro": "te slăbește",
-    "tr": "seni zayıflatır"
+    "tr": "seni zayıflatır",
+    "sr": "čini te slabim"
    },
    "cases": [
     {
@@ -639,7 +678,8 @@
       "hu": "lájkokat nézni",
       "pt-BR": "checar curtidas",
       "ro": "verifici like-uri",
-      "tr": "beğeni kontrolü"
+      "tr": "beğeni kontrolü",
+      "sr": "proveravanje lajkova"
      }
     },
     {
@@ -660,7 +700,8 @@
       "hu": "egész nap|gamelés",
       "pt-BR": "jogar|o dia todo",
       "ro": "gaming|toată ziua",
-      "tr": "bütün gün|oyun"
+      "tr": "bütün gün|oyun",
+      "sr": "gejming|ceo dan"
      }
     },
     {
@@ -681,7 +722,8 @@
       "hu": "junk food",
       "pt-BR": "junk food",
       "ro": "junk food",
-      "tr": "abur cubur"
+      "tr": "abur cubur",
+      "sr": "brza hrana"
      }
     },
     {
@@ -702,7 +744,8 @@
       "hu": "délig alvás",
       "pt-BR": "dormir até tarde",
       "ro": "dormit până târziu",
-      "tr": "geç kalkmak"
+      "tr": "geç kalkmak",
+      "sr": "spavanje do podne"
      }
     }
    ]
@@ -722,7 +765,8 @@
    "hu": "törékeny",
    "pt-BR": "frágil",
    "ro": "fragil",
-   "tr": "kırılgan"
+   "tr": "kırılgan",
+   "sr": "krhko"
   },
   "cases": [
    {
@@ -743,7 +787,8 @@
      "hu": "doomscrolling",
      "pt-BR": "doomscrolling",
      "ro": "doomscrolling",
-     "tr": "doomscrolling"
+     "tr": "doomscrolling",
+     "sr": "doomscrolling"
     }
    },
    {
@@ -764,7 +809,8 @@
      "hu": "végtelen reelsek",
      "pt-BR": "reels sem fim",
      "ro": "reels la infinit",
-     "tr": "bitmeyen reelsler"
+     "tr": "bitmeyen reelsler",
+     "sr": "beskrajni rilsovi"
     }
    },
    {
@@ -785,7 +831,8 @@
      "hu": "fogadós appok",
      "pt-BR": "apps de aposta",
      "ro": "aplicații de pariuri",
-     "tr": "bahis uygulamaları"
+     "tr": "bahis uygulamaları",
+     "sr": "kladionice"
     }
    },
    {
@@ -806,7 +853,8 @@
      "hu": "a te opciód|(kommentelj)",
      "pt-BR": "sua opção|(comenta)",
      "ro": "varianta ta|(comentează)",
-     "tr": "senin seçimin|(yorum yap)"
+     "tr": "senin seçimin|(yorum yap)",
+     "sr": "tvoja opcija|(komentar)"
     }
    }
   ]

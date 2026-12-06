@@ -30,7 +30,8 @@
     "hu": "Hogyan hiányozz neki.",
     "pt-BR": "Como fazer ela sentir sua falta.",
     "es": "Cómo hacer que te eche de menos.",
-    "sr": "Kako da joj nedostaješ."
+    "sr": "Kako da joj nedostaješ.",
+    "sk": "Ako jej začať chýbať."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #attraction ",
@@ -40,7 +41,8 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "es": "#consejosdecitas #consejosparahombres #ligar ",
-    "sr": "#savetizamuškarce #veze #zavođenje "
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "sk": "#vztahy #radyprechlapov #randenie "
   },
   "slides": [
     {
@@ -68,6 +70,9 @@
       },
       "sr": {
         "titre": "KAKO DA\nJOJ NEDOSTAJEŠ."
+      },
+      "sk": {
+        "titre": "AKO JEJ\nZAČAŤ CHÝBAŤ."
       }
     },
     {
@@ -127,6 +132,13 @@
           "Ako uvek odgovoriš za deset sekundi, poručuješ da nemaš ništa drugo da radiš.",
           "Živi svoj dan. Odgovori kad stigneš."
         ]
+      },
+      "sk": {
+        "titre": "Nebuď stále k dispozícii.",
+        "paragraphes": [
+          "Odpovedať vždy do desiatich sekúnd hovorí, že nemáš nič iné na práci.",
+          "Ži svoj deň. Odpíš, keď môžeš."
+        ]
       }
     },
     {
@@ -185,6 +197,13 @@
         "paragraphes": [
           "Pesmu koju si joj pokazao. Mesto na koje si je odveo.",
           "Daj joj stvari koje je podsećaju na tebe."
+        ]
+      },
+      "sk": {
+        "titre": "Zanechaj niečo po sebe.",
+        "paragraphes": [
+          "Pesničku, ktorú si jej ukázal. Miesto, kam si ju vzal.",
+          "Daj jej veci, ktoré jej ťa pripomenú."
         ]
       }
     },
@@ -270,6 +289,16 @@
         "apres": [
           "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
         ]
+      },
+      "sk": {
+        "titre": "Ukáž jej obraz.",
+        "avant": [
+          "Van Goghove Kosatce mali kedysi ružové pozadie.",
+          "Vybledlo do biela. Povedz jej to a už ich nikdy neuvidí rovnako."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
       }
     },
     {
@@ -329,6 +358,13 @@
           "Ne hladno. Toplo, pa odlaziš: „Moram da idem. Bilo je lepo.”",
           "Pusti da tišina uradi ostalo."
         ]
+      },
+      "sk": {
+        "titre": "Ukonči hovor prvý.",
+        "paragraphes": [
+          "Nie chladne. Vrúcne a preč: „Musím ísť. Bolo to fajn.“",
+          "Zvyšok nechaj na ticho."
+        ]
       }
     },
     {
@@ -379,6 +415,12 @@
         "titre": "Imaj svoje planove.",
         "paragraphes": [
           "Kad pita za petak, ponekad je odgovor: „Zauzet sam. Nedelja?”"
+        ]
+      },
+      "sk": {
+        "titre": "Maj vlastné plány.",
+        "paragraphes": [
+          "Keď sa spýta na piatok, niekedy je odpoveď: „Mám program. Nedeľa?“"
         ]
       }
     },
@@ -439,6 +481,13 @@
           "Ne može da joj nedostaje neko ko nikad ne ode.",
           "**Dečak je uvek tu.**\n**Muškarac vredi čekanja.**"
         ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Nemôže jej chýbať niekto, kto nikdy neodíde.",
+          "**Chlapec je tam vždy.**\n**Muž stojí za čakanie.**"
+        ]
       }
     },
     {
@@ -481,6 +530,11 @@
         "gras": "Zaprati",
         "milieu": " da ne propustiš",
         "suite": "šta sledi."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
       }
     }
   ]

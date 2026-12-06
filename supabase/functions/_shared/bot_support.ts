@@ -68,6 +68,8 @@ export interface EntreeBot {
   historique: { cree_at: string; categorie: string | null; texte: string; bot_reponse?: string | null }[];
   /** Personne introuvable dans l'OS (Slack). */
   inconnu?: boolean;
+  /** 05/12 : un candidat Join (pas encore posteur) retrouvé par son numéro WhatsApp ou l'email cité : fiche = sa candidature. */
+  candidat?: boolean;
   /** 0677 : les consignes de Max (page Support › Consignes), à respecter avant tout le reste. */
   consignes?: string[];
   /** 0680 : les documents de Support › Documents (Comment fonctionne Vik Studios, Poster Guide…). */
@@ -76,6 +78,8 @@ export interface EntreeBot {
   etat?: string;
   /** 17/11 (point 5) : la langue du message, détectée sur le message (pas sur le pays). */
   langue?: string | null;
+  /** 05/12 (0969) : les réponses de Max (WhatsApp) à des questions proches, à relire : des exemples à adapter. */
+  exemples?: { question: string; reponse: string }[];
 }
 
 export function promptBot(e: EntreeBot): string {
@@ -90,7 +94,7 @@ export function promptBot(e: EntreeBot): string {
     : "(aucune)";
   return `Tu réponds aux posteurs (créateurs TikTok payés selon un tarif par semaine) au nom de « the Vik Studios team ».
 Canal : ${e.source === "slack_salon" ? "un salon Slack public (tout le monde lit)" : "la page Help du dashboard (privée)"}.
-Plateforme de paie du posteur : ${plateforme}.${e.inconnu ? "\nCette personne est INTROUVABLE dans l'OS : demande-lui l'email utilisé pour s'inscrire." : ""}
+Plateforme de paie du posteur : ${plateforme}.${e.candidat ? `\nCette personne est un CANDIDAT, pas encore posteur (sa fiche ci-dessous vient de sa candidature) : on l'a déjà retrouvée, ne lui demande JAMAIS son email. Réponds seulement avec ce que disent le catalogue, les infos et les documents. Un tarif, un montant, son contrat ou sa signature en particulier, ou ce qu'ils ne couvrent pas : reponse = "${TEXTE_ON_VERIFIE}", niveau "max". N'invente rien sur sa candidature.` : e.inconnu ? "\nCette personne est INTROUVABLE dans l'OS : demande-lui l'email utilisé pour s'inscrire." : ""}
 
 PROCÉDURE
 1. Lis sa fiche, ses données et ses demandes passées (ci-dessous).
@@ -124,7 +128,8 @@ VÉRIFIER AVANT D'AFFIRMER (obligatoire)
 - Posteur Ruul qui parle d'Upwork (milestone, contrat Upwork) : réponds qu'il est payé par Ruul (même tarif par semaine, payé dès que ses semaines validées atteignent le minimum de 50 € par paiement, la date sur son dashboard), sans JAMAIS écrire le mot « Upwork ».
 - Un compte Ruul « Active » n'est PAS à créer : ne lui dis jamais de finir ou créer son compte Ruul.
 - DÉJÀ RÉPONDU : lis « demandes_help » (ce qu'il a demandé et ce qu'on lui a répondu). Ne te contredis jamais. S'il revient avec le même problème, ne répète pas la même réponse : cherche plus loin dans ses données ; à la 3e fois, niveau "adrien".
-- En salon Slack : si le message est personnel (paie, montant, compte), mets personnel = true : ta réponse lui part en message privé, jamais dans le salon.
+- En salon Slack : personnel = true SEULEMENT pour un sujet qui ne regarde que lui (SA paie ou un montant, SON compte, SON adresse email) : ta réponse lui part en message privé, jamais dans le salon. Une question générale sur Mellow (inscription, carte, Turquie / IBAN, numéro fiscal, « Mellow est-il sûr ? », bonus, pourquoi on quitte Ruul) : personnel = false, tu réponds dans le fil, pour que tout le monde lise la réponse.
+- Canal Help du dashboard : la demande se règle ICI. Ne le renvoie JAMAIS vers Slack (#posting-help, #questions ou un autre salon) pour poser sa question, la signaler ou envoyer une capture : s'il faut plus de détails, demande-lui de répondre ici.
 - Fraude, litige, menace, paiement hors plateforme : niveau "max", reponse = "${TEXTE_ON_VERIFIE}" (jamais de réponse vide).
 
 CAS À RÉPONSE FIXE (17/11, Max) — classe-les avec ces catégories, le code met la réponse exacte :
@@ -140,6 +145,12 @@ DASHBOARD = HELP (une seule source de vérité)
 - Si ce qu'il décrit contredit le dashboard d'une façon qui ne peut venir que de notre côté (ex. « nothing planned » alors que des posts sont prévus aujourd'hui, warm-up validé chez nous mais bloqué chez lui) : ecart_dashboard = true, ecart_detail = l'écart en une phrase, niveau "adrien".
 
 ARRÊTS ET KILLS : le code lit la vraie situation et répond lui-même ; ne dis jamais qu'un arrêt est fait, ni qu'il est arrêté, sans que l'OS le montre.
+
+COMPTE COUPÉ (05/12, Max) : il dit avoir perdu un compte, ou qu'un de ses comptes a été désactivé → lis « comptes_coupes » dans ses données.
+- Raison notée pour ce compte : dis-la en mots simples (shadowban = les derniers posts du compte ne font presque plus de vues : TikTok ne le montre plus) ; dis que ses posts déjà faits sont payés normalement SEULEMENT si c'est noté. Niveau "bot". S'il conteste encore après cette explication : niveau "adrien".
+- Aucune raison notée : n'invente AUCUNE règle (jamais « 6 posts par semaine » ni une autre règle de paie pour expliquer une coupure) : reponse = "${TEXTE_ON_VERIFIE}", niveau "adrien".
+
+ESPACEMENT DES POSTS (05/12, Max) : sur un même compte TikTok, deux posts doivent être publiés à au moins 1 h d'écart. Conseil : préparer le post suivant à l'avance et l'enregistrer en brouillon dans TikTok, puis le publier au moins 1 h plus tard. Des posts publiés à moins d'1 h d'écart ne peuvent pas être validés. Dis-le quand il demande s'il peut publier ses posts à la suite, ou combien de temps attendre entre deux posts. Niveau "bot".
 
 ESCALADE (niveau "adrien" ou "max") : remplis "resume" (le problème en une ligne, en français) et "action_proposee" (ex. « fermer le contrat Upwork », « verser 14 $ », « bug dashboard à corriger »). Un bug technique réel : "bug_cle" = un nom court et stable du bug (ex. "mark_as_published_erreur"), le même pour tous ceux qui signalent le même bug.
 
@@ -175,7 +186,10 @@ ${(e.documents ?? []).length ? e.documents!.map((d) => `### ${d.titre}\n${d.text
 
 CATALOGUE (réponses types : officielles, du bot FAQ, et la FAQ pour sa situation)
 ${catalogue || "(vide)"}
-
+${(e.exemples ?? []).length ? `
+RÉPONSES DE L'ÉQUIPE À DES QUESTIONS PROCHES (exemples récents, pas encore relus : ils montrent comment l'équipe a tranché ; adapte-les à CE posteur, ne les recopie pas si sa fiche ou ses données disent autre chose ; ils comptent comme le catalogue)
+${e.exemples!.map((x) => `- Question : ${x.question.slice(0, 300)}\n  Réponse de l'équipe : ${x.reponse.slice(0, 600)}`).join("\n")}
+` : ""}
 SA FICHE
 ${e.fiche}
 
@@ -253,7 +267,7 @@ export function plainteSansDonnees(message: string, plateforme: PlateformeBot, a
 
 export function appliquerGardeFous(
   d: DecisionBot,
-  o: { source: SourceBot; plateforme: PlateformeBot; lienHelp: string; nbMemeSujet: number; connu?: boolean },
+  o: { source: SourceBot; plateforme: PlateformeBot; lienHelp: string; nbMemeSujet: number; connu?: boolean; message?: string | null },
 ): DecisionBot {
   const r: DecisionBot = { ...d, risque: [...d.risque] };
   if (o.nbMemeSujet >= 2 && !r.risque.includes("repetition")) r.risque.push("repetition");
@@ -272,6 +286,10 @@ export function appliquerGardeFous(
   if (PARLE_DE_BOT.test(r.reponse)) {
     r.reponse = r.reponse.split(/(?<=[.!?])\s+/).filter((p) => !PARLE_DE_BOT.test(p)).join(" ").trim();
   }
+  // 05/12 : une question générale sur Mellow se répond dans le fil (tout le monde la lit), pas en message privé.
+  if (o.source === "slack_salon" && r.personnel && o.message && questionGeneraleMellow(o.message, o.plateforme) && !MONTANT.test(r.reponse) && !SUJET_PERSO.test(r.reponse)) {
+    r.personnel = false;
+  }
   // Salon public : sujet perso → message privé si on connaît le posteur (13/11) ; sinon Help ; jamais de montant en public.
   if (o.source === "slack_salon" && (r.personnel || MONTANT.test(r.reponse)) && o.connu) {
     r.personnel = true;
@@ -281,9 +299,49 @@ export function appliquerGardeFous(
     r.reponse = `Please use Help on your dashboard: ${o.lienHelp} (or, if you can't, reply here with the email you signed up with and we'll find you).`;
     if (r.action !== "lien_slack") r.action = null;
   }
+  // 05/12 : une demande du dashboard (Help) se règle sur le dashboard : jamais de renvoi vers Slack.
+  if (o.source !== "slack_salon") r.reponse = sansRenvoiSlack(r.reponse, { message: o.message, categorie: r.categorie, action: r.action });
   if (!r.reponse || (r.niveau !== "bot" && r.reponse.length < 3)) r.reponse = TEXTE_ON_VERIFIE;
   r.reponse = troisPhrases(r.reponse);
   return r;
+}
+
+/**
+ * 05/12 : une phrase qui envoie le posteur poser, signaler ou montrer quelque chose sur Slack (un salon « #posting-help »,
+ * « on Slack », « in Slack »…). « Join our Slack workspace » (une étape de son installation) n'est pas un renvoi.
+ */
+const RENVOI_SLACK = /#[a-z0-9_-]*(help|questions|posters|general|support)\b|\b(on|in|via|through|en|sur|dans|su|auf|in|na|w|em|no|pe|op|på)\s+(our\s+|notre\s+|nuestro\s+|il\s+nostro\s+|unserem\s+)?slack\b|\bslack\s+(channel|salon|canal|kanal|canale)\b/i;
+
+export function renvoieVersSlack(phrase: string): boolean {
+  return RENVOI_SLACK.test(phrase);
+}
+
+/** La relance quand toute la réponse renvoyait vers Slack : on reste sur le dashboard. */
+export const TEXTE_REPONDRE_ICI = "Reply here with the details (what you see, and when) and we'll take care of it.";
+
+/**
+ * 05/12 (boucle dashboard ↔ Slack) : une demande ouverte sur le dashboard reçoit sa réponse sur le dashboard. Les phrases
+ * qui le renvoient vers Slack sont retirées, sauf si sa question porte sur Slack lui-même (rejoindre Slack, le lien).
+ */
+export function sansRenvoiSlack(reponse: string, o: { message?: string | null; categorie?: string | null; action?: string | null } = {}): string {
+  if (o.categorie === "slack" || o.action === "lien_slack" || /slack/i.test(o.message ?? "")) return reponse;
+  const phrases = reponse.replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+/);
+  const gardees = phrases.filter((p) => !renvoieVersSlack(p));
+  if (gardees.length === phrases.length) return reponse;
+  // Le reste de la réponse est dans sa langue : la relance (en anglais) seulement s'il ne reste rien.
+  return gardees.length ? gardees.join(" ").trim() : TEXTE_REPONDRE_ICI;
+}
+
+/** 05/12 : une question GÉNÉRALE sur Mellow (inscription, carte, Turquie / IBAN, numéro fiscal, sécurité, bonus, Ruul). */
+const SUJET_GENERAL_MELLOW = /\b(mellow|ruul|bonus(es)?|iban|turkey|t[uü]rkiye|turquie|tax\s*(number|id)|num[ée]ro\s+fiscal|cards?|carte|sign(ing)?\s?up|inscri\w*|regist\w*|safe|secure|security|legit|scam|s[ûu]r|s[ée]curis\w*)\b/i;
+/** Ce qui ne regarde que lui : sa paie, son compte, son adresse email, un montant. */
+const SUJET_PERSO = /\bmy\s+(own\s+)?(pay|payment|payments|salary|money|balance|earnings|invoice|e-?mail|account|contract)\b|\b(mon|ma|mes)\s+(paie|paiement|salaire|argent|solde|compte|e-?mail|adresse|contrat)\b|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/i;
+
+export function questionGeneraleMellow(message: string, plateforme: PlateformeBot): boolean {
+  const t = message.replace(/[’‘`]/g, "'");
+  if (plateforme !== "mellow" && !/mellow/i.test(t)) return false;
+  if (!SUJET_GENERAL_MELLOW.test(t)) return false;
+  return !SUJET_PERSO.test(t) && !PLAINTE_PAIE.test(t) && !MONTANT.test(t);
 }
 
 /** Le texte envoyé : la réponse, puis la signature (une fois). */
@@ -420,4 +478,35 @@ export function texteBugMax(b: { nom: string; plateforme: "ruul" | "upwork" | "m
     ...(b.raison ? [`L'OS : ${b.raison}`] : []),
     `${osUrl.replace(/\/+$/, "")}/admin/bot`,
   ].join("\n");
+}
+
+/** « We're checking » dans la langue du posteur (le modèle la traduit parfois) : le bot n'a pas de réponse sûre. */
+const ON_VERIFIE = /we('|’| a)re checking|we('|’| a)re looking into|nous v[ée]rifions|on v[ée]rifie|estamos (verificando|revisando)|stiamo verificando|wir (pr[üu]fen|[üu]berpr[üu]fen)|sprawdzamy|kontrol ediyoruz|i'm not sure about this one/i;
+
+/**
+ * 05/12 (Max) : le bot n'était pas sûr. Il a répondu « We're checking » (aucune règle ne couvre le cas, donnée
+ * manquante, modèle muet) au lieu d'une vraie réponse, sans que ce soit un risque d'argent / fraude (déjà à Max),
+ * un écart du dashboard ou un bug nommé (déjà en ticket). Rend la raison en français, ou null s'il était sûr.
+ */
+export function raisonIncertain(d: Pick<DecisionBot, "niveau" | "reponse" | "risque" | "ecart_dashboard" | "bug_cle" | "raison">): string | null {
+  if (d.niveau === "bot") return null;
+  if (d.risque.some((x) => RISQUES_MAX.includes(x))) return null;
+  if (d.ecart_dashboard || d.bug_cle) return null;
+  if (d.reponse !== TEXTE_ON_VERIFIE && !ON_VERIFIE.test(d.reponse)) return null;
+  return `le bot n'avait pas de réponse sûre${d.raison ? ` (${d.raison.slice(0, 200)})` : ""}`;
+}
+
+/** Un réglage { mode: "on" } (ou true) : allumé ; tout le reste (absent, { mode: "off" }…) : éteint. */
+export const modeAllume = (v: unknown) => v === true || (!!v && typeof v === "object" && (v as { mode?: unknown }).mode === "on");
+
+/**
+ * 05/12 (Max, réglage support_incertain_max, éteint par défaut) : le bot n'est pas sûr (raisonIncertain) et la demande
+ * irait à Adrien : elle va à Max (niveau « max » : le cron WhatsApp de Max la lui envoie, il répond en citant le code).
+ * Le posteur garde seulement « We're checking » (jamais de réponse inventée). Modifie `d` ; rend true s'il l'a passée.
+ */
+export function incertainVersMax(d: DecisionBot, allume: boolean): boolean {
+  if (!allume || d.niveau !== "adrien" || !raisonIncertain(d)) return false;
+  d.niveau = "max";
+  d.raison = `${d.raison} (pas sûr : à Max, réglage support_incertain_max)`.trim();
+  return true;
 }

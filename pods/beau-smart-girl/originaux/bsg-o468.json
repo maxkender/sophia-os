@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o468",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "01a65a95-de05-4cb2-87a1-cb29ff2810b8",
+  "titre": "7 habits to get used to for a better life backed by science (with sources) #habits #selfimprovement",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [
+    "01a65a95-de05-4cb2-87a1-cb29ff2810b8"
+  ],
+  "notes": "G1, déclinaison de 01a65a95 (« 7 habits to get used to for a better life backed by science (with sources) », génération 0 ; meilleur passage de 11,9 k vues, r 6,38), en anglais. 1re déclinaison (famille à 10 k). cta A. Habitudes neuves, rien du parent (ni yoga, ni sauerkraut, ni autre appli). Formulations prudentes (« linked to »), sources vérifiées le 5 et 6/12 sur Wikipédia (en) et citées sur la dernière slide : Testing effect, Spacing effect, Sleep and memory (« memories better consolidated by nocturnal sleep and daytime naps »), Circadian rhythm (lumière, principal synchroniseur), Exercise (« lower mortality rate »), Social isolation (risque comparable au tabac, d'après House 2001), Writing therapy (« improved mood », soutien empirique mitigé), Nature therapy (« lower stress and depressive symptoms »), Reading (« linked to increased cognitive progress in vocabulary »). Aucune promesse chiffrée ni médicale. Routine du 6/12, BLEO V2 (boîte réduite aux familles à 10 k, quota de full tests du jour : 2 sur 9). Angle de placement appliqué à la slide Sophia ; slide Sophia jamais sur une personne reconnaissable ; aperçus relus avant dépôt. Lignes déclinées : 5, 6, 7, 9, 10 (une par parent). Lignes sautées : 1 (accroche exigée bancale), 2 (plus de 120 caractères), 3 (« tinas ai », autre appli), 4 (« other then »), 8 (« activties »). 7 posts au lieu de 9 : plus de ligne propre dans la boîte et quota de full tests atteint.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "9962a039",
+      "texte_overlay": "7 habits to get used to for a better life\nbacked by science (with sources)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f0850f3e",
+      "texte_overlay": "1. get daylight in the morning\n\nlight is the main signal\nthat sets your body clock. (1)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "e73af8d0",
+      "texte_overlay": "2. move every day\n\nregular exercise is linked\nto a lower mortality rate. (2)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "e7b0dbba",
+      "texte_overlay": "3. see your people\n\nsocial isolation is linked\nto worse health outcomes. (3)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "d9890eb2",
+      "texte_overlay": "4. protect your sleep\n\nsleep helps consolidate\nwhat you learned during the day. (4)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "18e37dd1",
+      "texte_overlay": "5. walk in nature\n\ntime in nature is linked\nto lower stress. (5)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "2c8ff7f3",
+      "texte_overlay": "6. feed your curiosity\n\nbefore, i scrolled every morning.\nnow i learn one new thing every morning. and i start the day with something real.",
+      "texte_sophia": "6. feed your curiosity\n\nbefore, i scrolled every morning.\nnow i open the Sophia app every morning. and i start the day with something real.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "da46512a",
+      "texte_overlay": "7. read for pleasure\n\nreading is linked\nto a richer vocabulary. (6)\n\nsources: wikipedia (1) circadian rhythm\n(2) exercise (3) social isolation\n(4) sleep and memory (5) nature therapy (6) reading",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

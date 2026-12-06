@@ -16,7 +16,15 @@
       "Bash(npm run deposer)",
       "Bash(POD_JETON=* npm run livrer *)",
       "Bash(POD_JETON=* npm run deposer *)",
-      "Bash(POD_JETON=* npm run deposer)"
+      "Bash(POD_JETON=* npm run deposer)",
+      "Bash(POD_JETON=* npm run boite)",
+      "Bash(POD_JETON=* npm run boite *)",
+      "Bash(POD_JETON=* npm run etat)",
+      "Bash(POD_JETON=* npm run etat *)",
+      "Bash(POD_JETON=* npm run images)",
+      "Bash(POD_JETON=* npm run images *)",
+      "Bash(POD_JETON=* npm run photos)",
+      "Bash(POD_JETON=* npm run photos *)"
     ]
   },
    "autoMode": {

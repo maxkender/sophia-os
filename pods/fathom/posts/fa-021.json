@@ -12,7 +12,21 @@
   "it": "Video di YouTube di livello S da guardare assolutamente",
   "es-419": "Videos de YouTube nivel S que tienes que ver",
   "fr": "Les vidéos YouTube de niveau S à voir absolument",
-  "es": "Videos de YouTube nivel S que tienes que ver"
+  "es": "Videos de YouTube nivel S que tienes que ver",
+  "cs": "S-tier videa na YouTube, která musíš vidět",
+  "et": "S-taseme YouTube'i videod, mida pead nägema",
+  "fi": "S-tason YouTube-videot, jotka sinun on nähtävä",
+  "hr": "S-tier YouTube videi koje moraš pogledati",
+  "hu": "S-szintű YouTube-videók, amiket látnod kell",
+  "lt": "S lygio YouTube vaizdo įrašai, kuriuos privalai pamatyti",
+  "nl": "S-tier YouTube-video's die je moet zien",
+  "no": "S-tier YouTube-videoer du må se",
+  "pl": "Filmy na YouTube z topki S, które musisz zobaczyć",
+  "ro": "Videoclipuri YouTube de nivel S pe care trebuie să le vezi",
+  "sl": "S-tier videi na YouTubu, ki jih moraš videti",
+  "sr": "S-tier YouTube snimci koje moraš da pogledaš",
+  "sv": "S-tier YouTube-videor du måste se",
+  "tr": "İzlemen gereken S seviye YouTube videoları"
  },
  "legendes": {
   "en": "S Tier YouTube Videos You Need To Watch #youtube #learnontiktok #selfimprovement",
@@ -21,13 +35,27 @@
   "it": "Video di YouTube di livello S da guardare assolutamente #imparacontiktok #curiosità #cultura",
   "es-419": "Videos de YouTube nivel S que tienes que ver #aprendeentiktok #curiosidades #cultura",
   "fr": "Les vidéos YouTube de niveau S à voir absolument #apprendresurtiktok #curiosité #culture",
-  "es": "Videos de YouTube nivel S que tienes que ver #aprendeentiktok #curiosidades #cultura"
+  "es": "Videos de YouTube nivel S que tienes que ver #aprendeentiktok #curiosidades #cultura",
+  "cs": "S-tier videa na YouTube, která musíš vidět #dovednosti #seberozvoj #vzdělávání",
+  "et": "S-taseme YouTube'i videod, mida pead nägema #oskused #eneseareng #õppimine",
+  "fi": "S-tason YouTube-videot, jotka sinun on nähtävä #taidot #itsensäkehittäminen #oppiminen",
+  "hr": "S-tier YouTube videi koje moraš pogledati #vještine #osobnirazvoj #učenje",
+  "hu": "S-szintű YouTube-videók, amiket látnod kell #készségek #önfejlesztés #tanulás",
+  "lt": "S lygio YouTube vaizdo įrašai, kuriuos privalai pamatyti #įgūdžiai #saviugda #mokymasis",
+  "nl": "S-tier YouTube-video's die je moet zien #skills #zelfontwikkeling #leren",
+  "no": "S-tier YouTube-videoer du må se #ferdigheter #selvutvikling #læring",
+  "pl": "Filmy na YouTube z topki S, które musisz zobaczyć #umiejętności #rozwójosobisty #nauka",
+  "ro": "Videoclipuri YouTube de nivel S pe care trebuie să le vezi #abilități #dezvoltarepersonală #învățare",
+  "sl": "S-tier videi na YouTubu, ki jih moraš videti #veščine #osebnarast #učenje",
+  "sr": "S-tier YouTube snimci koje moraš da pogledaš #veštine #ličnirazvoj #učenje",
+  "sv": "S-tier YouTube-videor du måste se #färdigheter #självutveckling #lärande",
+  "tr": "İzlemen gereken S seviye YouTube videoları #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
  },
- "notes": "Variante de fa-006. cta C (1re personne). Sophia à l'étape 2 « IF YOU ONLY HAVE 5 MINUTES ». Pas d'UnSwipe. Autres vidéos (Kurzgesagt, Veritasium), le titre de la vidéo en titre d'étape comme les siennes. en, de et pt (Portugal).",
+ "notes": "Variante de fa-006. cta C (1re personne). Sophia à l'étape 2 « IF YOU ONLY HAVE 5 MINUTES ». Pas d'UnSwipe. Autres vidéos (Kurzgesagt, Veritasium), le titre de la vidéo en titre d'étape comme les siennes. en, de et pt (Portugal). 06/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr ; ce sont des vidéos précises (Kurzgesagt, Veritasium), gardées en anglais avec le titre que YouTube affiche dans chaque langue.",
  "slides": [
   {
    "type": "couverture",
@@ -135,6 +163,174 @@
       }
      ]
     ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "VIDEA NA YOUTUBE,",
+     "KTERÁ MUSÍŠ VIDĚT"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE'I VIDEOD,",
+     "MIDA PEAD NÄGEMA"
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE-VIDEOT,",
+     "JOTKA SINUN ON NÄHTÄVÄ"
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE VIDEI",
+     "KOJE MORAŠ POGLEDATI"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE-VIDEÓK,",
+     "AMIKET LÁTNOD KELL"
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE ĮRAŠAI,",
+     "KURIUOS PRIVALAI PAMATYTI"
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE-VIDEO'S",
+     "DIE JE MOET ZIEN"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE-VIDEOER",
+     "DU MÅ SE"
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "FILMY NA YOUTUBE,",
+     "KTÓRE MUSISZ ZOBACZYĆ"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "VIDEOCLIPURI YOUTUBE",
+     "PE CARE TREBUIE SĂ LE VEZI"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "VIDEI NA YOUTUBU,",
+     "KI JIH MORAŠ VIDETI"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE SNIMCI KOJE",
+     "MORAŠ DA POGLEDAŠ"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE-VIDEOR",
+     "DU MÅSTE SE"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "S TIER",
+       "bronze": true
+      }
+     ],
+     "İZLEMEN GEREKEN",
+     "YOUTUBE VİDEOLARI"
+    ]
    }
   },
   {
@@ -240,6 +436,202 @@
      "duree": "6:43",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "CO JE ŽIVOT?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mil. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MIS ON ELU?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mln vaatamist",
+     "date": "11 aasta eest",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MITÄ ON ELÄMÄ?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 milj. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "5.57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ŠTO JE ŽIVOT?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mil. pregleda",
+     "date": "prije 11 godina",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MI AZ ÉLET?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 M megtekintés",
+     "date": "11 évvel ezelőtt",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAS YRA GYVYBĖ?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mln. peržiūrų",
+     "date": "prieš 11 metų",
+     "duree": "05:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "WAT IS LEVEN?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "Wat is leven? Is de dood echt?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mln. weergaven",
+     "date": "11 jaar geleden",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVA ER LIV?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mill. avspillinger",
+     "date": "for 11 år siden",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "CZYM JEST ŻYCIE?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "Czym Jest Życie? Czy Śmierć Istnieje?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mln wyświetleń",
+     "date": "11 lat temu",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CE ESTE VIAȚA?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mil. de vizionări",
+     "date": "acum 11 ani",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAJ JE ŽIVLJENJE?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mio. ogledov",
+     "date": "pred 11 leti",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ŠTA JE ŽIVOT?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "What Is Life? Is Death Real?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mil. pregleda",
+     "date": "pre 11 godina",
+     "duree": "5.57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VAD ÄR LIV?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "Vad är liv? Är döden verklig?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 mn visningar",
+     "date": "för 11 år sen",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "HAYAT NEDİR?"
+    ],
+    "video": {
+     "id": "QOCaacO8wus",
+     "titre": "Hayat Nedir? Ölüm gerçek mi?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "14 Mn görüntüleme",
+     "date": "11 yıl önce",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -332,6 +724,188 @@
      "texte": [
       "lo que abro",
       "en vez de hacer scroll."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "KDYŽ MÁŠ JEN",
+     "5 MINUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "KUI SUL ON VAID",
+     "5 MINUTIT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "JOS SINULLA ON",
+     "VAIN 5 MINUUTTIA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mitä avaan",
+      "selaamisen sijaan."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "AKO IMAŠ SAMO",
+     "5 MINUTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umjesto skrolanja."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "HA CSAK",
+     "5 PERCED VAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "JEI TURI TIK",
+     "5 MINUTES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ką atidarau",
+      "vietoj naršymo."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "ALS JE MAAR",
+     "5 MINUTEN HEBT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "HAR DU BARE",
+     "5 MINUTTER"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "JEŚLI MASZ",
+     "TYLKO 5 MINUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otwieram",
+      "zamiast scrollowania."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "DACĂ AI DOAR",
+     "5 MINUTE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "ČE IMAŠ SAMO",
+     "5 MINUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kar odprem",
+      "namesto skrolanja."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "AKO IMAŠ SAMO",
+     "5 MINUTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umesto skrolovanja."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "OM DU BARA HAR",
+     "5 MINUTER"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "SADECE",
+     "5 DAKİKAN VARSA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
      ]
     }
    }
@@ -442,6 +1016,216 @@
      "duree": "9:35",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "AŽ TOTO ČÍSLO",
+     "DOSÁHNE 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mil. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KUI SEE NUMBER",
+     "JÕUAB 5200-NI"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mln vaatamist",
+     "date": "5 aasta eest",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "KUN TÄMÄ LUKU",
+     "ON 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 milj. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "9.36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "KAD OVAJ BROJ",
+     "DOSEGNE 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mil. pregleda",
+     "date": "prije 5 godina",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "AMIKOR EZ A SZÁM",
+     "ELÉRI AZ 5200-AT"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 M megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAI ŠIS SKAIČIUS",
+     "PASIEKS 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mln. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "09:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "ALS DIT GETAL",
+     "5200 BEREIKT"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mln. weergaven",
+     "date": "5 jaar geleden",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "NÅR DETTE TALLET",
+     "NÅR 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mill. avspillinger",
+     "date": "for 5 år siden",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "GDY TA LICZBA",
+     "DOJDZIE DO 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mln wyświetleń",
+     "date": "5 lat temu",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CÂND ACEST NUMĂR",
+     "AJUNGE LA 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mil. de vizionări",
+     "date": "acum 5 ani",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KO TO ŠTEVILO",
+     "DOSEŽE 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mio. ogledov",
+     "date": "pred 5 leti",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KADA OVAJ BROJ",
+     "DOSTIGNE 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mil. pregleda",
+     "date": "pre 5 godina",
+     "duree": "9.36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "NÄR DET HÄR TALET",
+     "NÅR 5200"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "When This Number Hits 5200 - You Will be Dead",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 mn visningar",
+     "date": "för 5 år sen",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "BU SAYI",
+     "5200 OLDUĞUNDA"
+    ],
+    "video": {
+     "id": "JXeJANDKwDc",
+     "titre": "Hayatınızla Ne Yapıyorsunuz? Son Demler",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "12 Mn görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -549,6 +1333,216 @@
      "duree": "6:30",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "MÁŠ",
+     "SVOBODNOU VŮLI?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mil. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KAS SUL ON",
+     "VABA TAHE?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mln vaatamist",
+     "date": "2 aasta eest",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "ONKO SINULLA",
+     "VAPAA TAHTO?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 milj. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "12.18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "IMAŠ LI",
+     "SLOBODNU VOLJU?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mil. pregleda",
+     "date": "prije 2 godine",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "VAN",
+     "SZABAD AKARATOD?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 M megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "AR TURI",
+     "LAISVĄ VALIĄ?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mln. peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "HEB JE EEN",
+     "VRIJE WIL?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mln. weergaven",
+     "date": "2 jaar geleden",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HAR DU",
+     "FRI VILJE?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mill. avspillinger",
+     "date": "for 2 år siden",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "CZY MASZ",
+     "WOLNĄ WOLĘ?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mln wyświetleń",
+     "date": "2 lata temu",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "AI",
+     "LIBER ARBITRU?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mil. de vizionări",
+     "date": "acum 2 ani",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "IMAŠ",
+     "SVOBODNO VOLJO?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mio. ogledov",
+     "date": "pred 2 l.",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "DA LI IMAŠ",
+     "SLOBODNU VOLJU?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mil. pregleda",
+     "date": "pre 2 godine",
+     "duree": "12.18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "HAR DU",
+     "FRI VILJA?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 mn visningar",
+     "date": "för 2 år sen",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ÖZGÜR İRADEN",
+     "VAR MI?"
+    ],
+    "video": {
+     "id": "UebSfjmQNvs",
+     "titre": "Do You Have a Free Will?",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "6,6 Mn görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -655,6 +1649,202 @@
      "date": "hace 2 años",
      "duree": "27:12",
      "avatar": "https://yt3.ggpht.com/eEzOCQszM2PCifAaJlJhjRsewotTEIqDdqt9YN4qS2Y-JldCdUMHW19ULcIqd-3WvQi70qvENqU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "TEORIE HER"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mil. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MÄNGUTEOORIA"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mln vaatamist",
+     "date": "2 aasta eest",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "PELITEORIA"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 milj. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "27.19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "TEORIJA IGARA"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mil. pregleda",
+     "date": "prije 2 godine",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "JÁTÉKELMÉLET"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 M megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽAIDIMŲ TEORIJA"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mln. peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "SPELTHEORIE"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mln. weergaven",
+     "date": "2 jaar geleden",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SPILLTEORI"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mill. avspillinger",
+     "date": "for 2 år siden",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "TEORIA GIER"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mln wyświetleń",
+     "date": "2 lata temu",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "TEORIA JOCURILOR"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mil. de vizionări",
+     "date": "acum 2 ani",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "TEORIJA IGER"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mio. ogledov",
+     "date": "pred 2 l.",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "TEORIJA IGARA"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mil. pregleda",
+     "date": "pre 2 godine",
+     "duree": "27.19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SPELTEORI"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Once you understand game theory, you understand the world.",
+     "chaine": "Veritasium",
+     "vues": "28 mn visningar",
+     "date": "för 2 år sen",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "OYUN TEORİSİ"
+    ],
+    "video": {
+     "id": "mScpHTIi-kM",
+     "titre": "Bu, dünyaya bakışınızı değiştirecek",
+     "chaine": "Veritasium",
+     "vues": "28 Mn görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "27:19",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

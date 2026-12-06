@@ -1,0 +1,623 @@
+{
+ "id": "mm-o136",
+ "titre": "How to get out of a rut",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "how to get out of a rut, ranked #motivation #mentalmaxxing #tierlist #selfimprovement",
+  "pl": "jak wyjść z dołka, ranking #motywacja #mentalmaxxing #tierlist #rozwojosobisty",
+  "it": "come uscire dal loop, in classifica #motivazione #mentalmaxxing #tierlist #crescitapersonale",
+  "tr": "durgunluktan nasıl çıkılır, sıralı #motivasyon #mentalmaxxing #tierlist #kişiselgelişim",
+  "lv": "kā izkļūt no bedres, reitings #motivacija #mentalmaxxing #tierlist #pasattistiba",
+  "sk": "ako sa dostať z krízy, rebríček #motivacia #mentalmaxxing #tierlist #sebarozvoj"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7690401294120389889/2",
+   "boite": [
+    216,
+    6,
+    648,
+    498
+   ]
+  },
+  "haut": {
+   "en": "how to get",
+   "pl": "jak wyjść",
+   "it": "come uscire",
+   "tr": "durgunluktan",
+   "lv": "kā izkļūt",
+   "sk": "ako sa dostať"
+  },
+  "gros": {
+   "en": "out of a rut",
+   "pl": "z dołka",
+   "it": "dal loop",
+   "tr": "nasıl çıkılır",
+   "lv": "no bedres",
+   "sk": "z krízy"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pl": "(ranking)",
+   "it": "(classifica)",
+   "tr": "(sıralı)",
+   "lv": "(reitings)",
+   "sk": "(rebríček)"
+  },
+  "edition": {
+   "en": "restart edition",
+   "pl": "edycja restart",
+   "it": "edizione restart",
+   "tr": "yeniden başla özel",
+   "lv": "restarta izdevums",
+   "sk": "edícia reštart"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7697820355800370448/3",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "lv": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "collage"
+   },
+   "sk": {
+    "image": {
+     "src": "7687663666392583432/1",
+     "boite": [
+      128,
+      498,
+      824,
+      450
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my reset",
+  "pl": "oceń mój reset",
+  "it": "vota il mio reset",
+  "tr": "resetimi puanla",
+  "lv": "novērtē manu restartu",
+  "sk": "ohodnoť môj reštart"
+ },
+ "pied": {
+  "en": "what got you out last time?",
+  "pl": "co cię ostatnio wyciągnęło?",
+  "it": "cosa ti ha tirato fuori?",
+  "tr": "seni en son ne çıkardı?",
+  "lv": "kas tevi izvilka pēdējo reizi?",
+  "sk": "čo ťa naposledy vytiahlo?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "gets you out",
+    "pl": "wyciąga cię",
+    "it": "ti tira fuori",
+    "tr": "seni çıkarır",
+    "lv": "izvelk ārā",
+    "sk": "vytiahne ťa"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "a day|without phone",
+      "pl": "dzień|bez telefonu",
+      "it": "un giorno|senza telefono",
+      "tr": "telefonsuz|bir gün",
+      "lv": "diena|bez telefona",
+      "sk": "deň|bez mobilu"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "learning|a skill",
+      "pl": "nauka|czegoś nowego",
+      "it": "imparare qualcosa",
+      "tr": "yeni beceri",
+      "lv": "jaunas prasmes|apgūšana",
+      "sk": "učiť sa|novú zručnosť"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "pl": "ciężki|trening",
+      "it": "un allenamento|duro",
+      "tr": "zor bir|antrenman",
+      "lv": "smags|treniņš",
+      "sk": "tvrdý|tréning"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "pl": "działa",
+    "it": "funziona",
+    "tr": "işe yarar",
+    "lv": "strādā",
+    "sk": "funguje"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      766,
+      394,
+      110,
+      110
+     ],
+     "t": {
+      "en": "a long walk|outside",
+      "pl": "długi spacer|na dworze",
+      "it": "una lunga|passeggiata",
+      "tr": "uzun bir|yürüyüş",
+      "lv": "gara pastaiga|ārā",
+      "sk": "dlhá prechádzka|vonku"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "deep clean",
+      "pl": "wielkie|sprzątanie",
+      "it": "pulizie|a fondo",
+      "tr": "büyük|temizlik",
+      "lv": "lielā|tīrīšana",
+      "sk": "veľké|upratovanie"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|a real meal",
+      "pl": "gotowanie|prawdziwego obiadu",
+      "it": "cucinare|davvero",
+      "tr": "gerçek yemek|yapmak",
+      "lv": "gatavot|īstu ēdienu",
+      "sk": "uvariť si|poriadne jedlo"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "an early night",
+      "pl": "wcześnie spać",
+      "it": "andare a letto presto",
+      "tr": "erken yatmak",
+      "lv": "agri|gulēt",
+      "sk": "ísť skoro|spať"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "pl": "pomaga",
+    "it": "aiuta",
+    "tr": "yardımcı",
+    "lv": "palīdz",
+    "sk": "pomáha"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pl": "medytacja",
+      "it": "meditazione",
+      "tr": "meditasyon",
+      "lv": "meditācija",
+      "sk": "meditácia"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      273,
+      691,
+      62,
+      114
+     ],
+     "t": {
+      "en": "road trip",
+      "pl": "road trip",
+      "it": "road trip",
+      "tr": "yolculuk",
+      "lv": "ceļojums|ar auto",
+      "sk": "výlet|autom"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      265,
+      692,
+      112,
+      108
+     ],
+     "t": {
+      "en": "new album",
+      "pl": "nowy album",
+      "it": "album nuovo",
+      "tr": "yeni albüm",
+      "lv": "jauns|albums",
+      "sk": "nový|album"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "hiking",
+      "pl": "wędrówka",
+      "it": "trekking",
+      "tr": "doğa yürüyüşü",
+      "lv": "pārgājiens",
+      "sk": "turistika"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "pl": "meh",
+    "it": "mah",
+    "tr": "eh",
+    "lv": "nu tā",
+    "sk": "nič moc"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "new outfit",
+      "pl": "nowy outfit",
+      "it": "outfit nuovo",
+      "tr": "yeni kıyafet",
+      "lv": "jauns|tērps",
+      "sk": "nový|outfit"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking likes",
+      "pl": "sprawdzanie|lajków",
+      "it": "controllare|i like",
+      "tr": "beğenilere|bakmak",
+      "lv": "laiku|pārbaudīšana",
+      "sk": "kontrola|lajkov"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      760,
+      258,
+      115,
+      92
+     ],
+     "t": {
+      "en": "a 2h nap",
+      "pl": "drzemka 2h",
+      "it": "pisolino|di 2 ore",
+      "tr": "2 saat uyku",
+      "lv": "2 h|diendusa",
+      "sk": "2 h|šlofík"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "comfort food",
+      "pl": "comfort food",
+      "it": "cibo|consolatorio",
+      "tr": "teselli|yemeği",
+      "lv": "mierinošs|ēdiens",
+      "sk": "jedlo|na útechu"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "keeps you stuck",
+    "pl": "trzyma w miejscu",
+    "it": "ti blocca",
+    "tr": "seni bağlar",
+    "lv": "tur uz vietas",
+    "sk": "drží ťa dole"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "gaming|all day",
+      "pl": "granie|cały dzień",
+      "it": "gaming|tutto il giorno",
+      "tr": "bütün gün|oyun",
+      "lv": "spēles|visu dienu",
+      "sk": "hry|celý deň"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|marathon",
+      "pl": "maraton|youtube",
+      "it": "maratona|youtube",
+      "tr": "youtube|maratonu",
+      "lv": "youtube|maratons",
+      "sk": "youtube|maratón"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late nights",
+      "pl": "zarwane|noce",
+      "it": "notti tarde",
+      "tr": "geç saatler",
+      "lv": "vēlas|naktis",
+      "sk": "ponocovanie"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "junk food",
+      "pl": "śmieciowe żarcie",
+      "it": "cibo spazzatura",
+      "tr": "abur cubur",
+      "lv": "neveselīgs|ēdiens",
+      "sk": "nezdravé|jedlo"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "stuck forever",
+   "pl": "utknięty na zawsze",
+   "it": "bloccato per sempre",
+   "tr": "sonsuza dek takılı",
+   "lv": "mūžīgi iestrēdzis",
+   "sk": "zaseknutý navždy"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "it": "doomscrolling",
+     "tr": "sonsuz scroll",
+     "lv": "doomscrolling",
+     "sk": "doomscrolling"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pl": "reels w łóżku",
+     "it": "reel a letto",
+     "tr": "yatakta reels",
+     "lv": "rīli|gultā",
+     "sk": "reelsy|v posteli"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "bukmacherka",
+     "it": "app di scommesse",
+     "tr": "bahis uygulamaları",
+     "lv": "derību|lietotnes",
+     "sk": "stávkové|appky"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "it": "la tua scelta|(commenta)",
+     "tr": "senin seçimin|(yorum yap)",
+     "lv": "tavs variants|(komentārā)",
+     "sk": "tvoja možnosť|(komentuj)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 06/12 : full test, accroche « how to X », thème sortir d’une mauvaise passe. Langues en, pl, it, tr + lv et sk (ouvertes le 06/12, premier rendu) ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

@@ -7,6 +7,7 @@ import {
   type EvenementSlack,
   type LigneSuivie,
   MESSAGE_ATTENTE_SLACK,
+  mentionneEquipe,
   propositionDe,
   reponseDansFil,
   type ReglagesFaq,
@@ -31,8 +32,8 @@ import { chargerModeSituations, colonnesSituation, situationSansRisque } from ".
 import { relierNouveau } from "../_shared/slack_relier.ts";
 import { proposerLienSlack } from "../_shared/slack_connect.ts";
 import { messageAGarder } from "../_shared/slack_messages.ts";
-import { aDesImages, texteSlackAvecCaptures } from "../_shared/slack_captures.ts";
-import { decrireCapture } from "../_shared/gemini.ts";
+import { aDesImages } from "../_shared/slack_captures.ts";
+import { texteSlackLu } from "../_shared/support_captures.ts";
 import { json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import { bloquer, PAUSE } from "../_shared/pause.ts";
 import { niveauQuestionPersonnelle, parleDeLAutrePlateforme, questionPersonnelle, texteRenvoiHelp } from "../_shared/support.ts";
@@ -114,7 +115,8 @@ Deno.serve(async (request) => {
       const db = serviceClient();
       const user = ev.user;
       const repondu = (async () => {
-        const texte = aDesImages(payload.event) ? await texteSlackAvecCaptures(jetonSlackFaq(), payload.event, decrireCapture) : ev.text ?? "";
+        // 05/12 : lue EN IMAGE par le modèle, avec le premier jeton Slack qui a files:read (_shared/support_captures.ts).
+        const texte = aDesImages(payload.event) ? await texteSlackLu(payload.event as Parameters<typeof texteSlackLu>[0], { db }) : ev.text ?? "";
         await Promise.all([
           db.rpc("nudge_repondu_slack", { p_slack_user: user }),
           db.rpc("reponse_noter_slack", { p_slack_user: user, p_ts: ev.ts ?? null, p_texte: texte }),
@@ -196,7 +198,7 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   // 24/11 (Max) : dans un canal suivi, les captures jointes sont lues et décrites (« [Screenshot: …] 📎 lien ») avant
   // le bot et le résumé ; une capture seule devient un message à part entière.
   const ev = ev0.channel && canaux.includes(ev0.channel) && !ev0.bot_id && aDesImages(ev0)
-    ? { ...ev0, text: await texteSlackAvecCaptures(token, ev0, decrireCapture) }
+    ? { ...ev0, text: await texteSlackLu(ev0, { db }) }
     : ev0;
   const tri = trierEvenementSlack(ev, { canaux, admins, botUserId });
   if (tri.cas === "ignore") return;
@@ -207,14 +209,16 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   if (!admins.has(tri.auteur) && !managers.has(tri.auteur)) {
     // 03/12 : dans le salon de paie (Mellow et Ruul US), la plateforme suit le canal de paie du posteur.
     const plateforme = await plateformeDuMessage(db, tri.canal, tri.auteur);
+    // 05/12 (Max) : un message qui tague l'équipe (« @Adrien … ») est pour elle : le support le garde, le bot se tait.
+    const equipe_taguee = mentionneEquipe(tri.texte, new Set([...admins, ...managers.keys()]));
     try {
       if (tri.cas === "suite") {
         // 21/11 (Max) : le bot répond aussi dans le fil ; l'auteur et le ts servent quand le fil n'est pas une demande suivie.
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme });
+        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme, equipe_taguee });
       } else {
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme });
+        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme, equipe_taguee });
       }
     } catch (e) {
       console.error("[slack-faq] support", messageErreur(e));

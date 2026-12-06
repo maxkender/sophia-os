@@ -1,0 +1,467 @@
+{
+ "post_id": "var-fer-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "texte": "10/10 habits for iron discipline"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(niche edition)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09c7f50a.jpg",
+      "boite": [
+       0,
+       300,
+       2048,
+       1487
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop buying stuff for a new habit"
+     ],
+     "texte": "say [[“i don't”]], not “i can't”"
+    },
+    "T2": {
+     "en": [
+      "new gym clothes, a planner, a nice notebook,",
+      "buying it feels like you've already started"
+     ],
+     "texte": "“i can't eat sugar” sounds like a punishment. “i don't eat sugar” is [[who you are]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "from the idea of",
+      "changing"
+     ],
+     "texte": "in one study, it [[held up better]] against temptation"
+    },
+    "T4": {
+     "en": [
+      "without doing any",
+      "of the work"
+     ],
+     "texte": "[[it comes from you,]] not from a rule"
+    },
+    "T5": {
+     "en": [
+      "start with what you already have. the habit is the hard",
+      "part, not the equipment"
+     ],
+     "texte": "find your “i don't” line for your worst temptation and [[keep saying it]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_75f95ab8.jpg",
+      "boite": [
+       0,
+       350,
+       2048,
+       1600
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "work out in the morning"
+     ],
+     "texte": "save your podcast [[for the gym]]"
+    },
+    "T2": {
+     "en": [
+      "before your brain has time to talk you out of it"
+     ],
+     "texte": "your favourite show, [[only while you move]]"
+    },
+    "T3": {
+     "en": [
+      "your cortisol is at its peak",
+      "in the morning, so it's",
+      "when you have the most",
+      "energy to do hard things"
+     ],
+     "texte": "in one study, people who saved their audiobook for the gym [[went more often]]"
+    },
+    "T4": {
+     "en": [
+      "and how you start your",
+      "day sets the tone for the",
+      "rest of it"
+     ],
+     "texte": "your brain starts [[looking forward to it]] instead of dodging it"
+    },
+    "T5": {
+     "en": [
+      "discipline gets easier when the hardest thing is already",
+      "done by 8am"
+     ],
+     "texte": "works for chores, revision, [[anything you keep putting off]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09c80f85.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1633
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "do [[one small thing]] every day"
+    },
+    "T2": {
+     "en": [
+      "every hour you spend scrolling is an hour you could",
+      "spend developing your mind"
+     ],
+     "texte": "5 minutes every day beats [[one huge session once a month]]"
+    },
+    "T3": {
+     "en": [
+      "read 10 pages a day, even",
+      "when you don't feel like it"
+     ],
+     "texte": "[[same time, same place]], even when you don't feel like it"
+    },
+    "T4": {
+     "en": [
+      "you say you want to read",
+      "more, then find yourself",
+      "scrolling all day"
+     ],
+     "texte": "eventually [[you stop needing motivation]] to do it"
+    },
+    "T5": {
+     "en": [
+      "i used to be the same until i",
+      "found this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "texte": "i used to doomscroll, now i do [[a 5 min lesson on the Sophia app]]. today: why the renaissance began in italy"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 47,
+      "y": 229,
+      "l": 830,
+      "h": 60
+     },
+     "lignes": [
+      {
+       "x": 47,
+       "y": 229,
+       "l": 830,
+       "h": 60,
+       "base": 286
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 39,
+      "y": 335,
+      "l": 833,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 335,
+       "l": 833,
+       "h": 36,
+       "base": 362
+      },
+      {
+       "x": 40,
+       "y": 378,
+       "l": 461,
+       "h": 36,
+       "base": 412
+      }
+     ],
+     "pas": 50,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 553,
+      "y": 385,
+      "l": 438,
+      "h": 826
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 691,
+      "y": 1213,
+      "l": 292,
+      "h": 124
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 33,
+      "y": 495,
+      "l": 426,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 33,
+       "y": 495,
+       "l": 426,
+       "h": 36,
+       "base": 528
+      },
+      {
+       "x": 35,
+       "y": 536,
+       "l": 412,
+       "h": 38,
+       "base": 566
+      }
+     ],
+     "pas": 38,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 32,
+      "y": 627,
+      "l": 414,
+      "h": 124
+     },
+     "lignes": [
+      {
+       "x": 35,
+       "y": 627,
+       "l": 411,
+       "h": 36,
+       "base": 660
+      },
+      {
+       "x": 32,
+       "y": 670,
+       "l": 391,
+       "h": 37,
+       "base": 704
+      },
+      {
+       "x": 33,
+       "y": 714,
+       "l": 251,
+       "h": 37,
+       "base": 747
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 30,
+      "y": 818,
+      "l": 449,
+      "h": 166
+     },
+     "lignes": [
+      {
+       "x": 31,
+       "y": 818,
+       "l": 446,
+       "h": 36,
+       "base": 852
+      },
+      {
+       "x": 32,
+       "y": 861,
+       "l": 447,
+       "h": 38,
+       "base": 896
+      },
+      {
+       "x": 30,
+       "y": 904,
+       "l": 426,
+       "h": 38,
+       "base": 939
+      },
+      {
+       "x": 30,
+       "y": 949,
+       "l": 132,
+       "h": 35,
+       "base": 983
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop watching motivational edits"
+     ],
+     "texte": "talk to yourself [[using your name]]"
+    },
+    "T2": {
+     "en": [
+      "david goggins clips, gym edits at 1am, speeches",
+      "with sad piano music"
+     ],
+     "texte": "instead of “i'm going to mess this up”, try [[“alex, you've got this”]]"
+    },
+    "T3": {
+     "en": [
+      "you feel ready to",
+      "change your whole life,",
+      "then go straight back to",
+      "scrolling"
+     ],
+     "texte": "in studies, it helped people [[handle stress]] before speaking in public"
+    },
+    "T4": {
+     "en": [
+      "your brain gets the",
+      "feeling of progress",
+      "without doing",
+      "anything"
+     ],
+     "texte": "it gives you [[a bit of distance]], like advising someone else"
+    },
+    "T5": {
+     "en": [
+      "close the video and go",
+      "do the thing"
+     ],
+     "texte": "try it [[before the hard thing]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1fb44a78.jpg",
+      "boite": [
+       100,
+       0,
+       1860,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "forget [[the 21 days]]"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "in one study, the typical habit took [[66 days]] to become automatic"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "and missing a day here and there [[didn't ruin anything]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "the rule: [[never miss twice]]. one miss is an accident, two is the start of a new habit"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_22fb440e.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       1915
+      ]
+     }
+    }
+   }
+  }
+ }
+}

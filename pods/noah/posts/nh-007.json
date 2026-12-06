@@ -1,0 +1,613 @@
+{
+ "id": "nh-007",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+  "vues": 5512,
+  "publie_le": "2026-11-25",
+  "accroche": "the optimal morning routine (realist edition)"
+ },
+ "titre": {
+  "en": "the optimal morning routine (realist edition)",
+  "hu": "a tökéletes reggeli rutin (realista kiadás)",
+  "sr": "savršena jutarnja rutina (realistično izdanje)",
+  "it": "la routine mattutina ideale (edizione realista)",
+  "ro": "rutina de dimineață ideală (ediția realistă)",
+  "pt-BR": "a rotina matinal ideal (edição realista)",
+  "tr": "ideal sabah rutini (gerçekçi versiyon)"
+ },
+ "legendes": {
+  "en": "the realist edition. save it for tomorrow morning.\n\n#selfimprovement #discipline #lockedin #morningroutine #mindset",
+  "hu": "a realista kiadás. mentsd el holnap reggelre.\n\n#önfejlesztés #fegyelem #reggelirutin #mindset #fejlődés",
+  "sr": "realistično izdanje. sačuvaj za sutra ujutru.\n\n#samorazvoj #disciplina #jutarnjarutina #mindset #napredak",
+  "it": "l'edizione realista. salvalo per domattina.\n\n#crescitapersonale #disciplina #routinemattutina #mindset #miglioramento",
+  "ro": "ediția realistă. salvează-l pentru mâine dimineață.\n\n#dezvoltarepersonala #disciplina #rutinadedimineata #mindset #progres",
+  "pt-BR": "a edição realista. salva pra amanhã de manhã.\n\n#autodesenvolvimento #disciplina #rotinamatinal #mindset #foco",
+  "tr": "gerçekçi versiyon. yarın sabah için kaydet.\n\n#kişiselgelişim #disiplin #sabahrutini #mindset #odak"
+ },
+ "musique": {
+  "titre": "still love you (2x slowed)",
+  "url": "https://www.tiktok.com/music/still-love-you-2x-slowed-7697162081816578054"
+ },
+ "images": {
+  "images/source/7712228886376975637/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 1
+  },
+  "images/source/7712228886376975637/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 2
+  },
+  "images/source/7712228886376975637/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 3
+  },
+  "images/source/7712228886376975637/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 4
+  },
+  "images/source/7712228886376975637/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 5
+  },
+  "images/source/7712228886376975637/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 6
+  },
+  "images/source/7712228886376975637/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 7
+  },
+  "images/source/7712228886376975637/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712228886376975637",
+   "slide": 8
+  }
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : une accroche du compte modèle jamais faite chez nous, « the optimal morning routine (realist edition) » (5,5 k vues chez lui, 25/11). SANS IA : ses 8 slides au pixel près (images/source/7712228886376975637), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1, ses mots soulignés gardés (slide 2). Ses images (silhouettes de dos, chat en méditation, inconnus) restent : ni célébrité ni marque. Slide 8 (sa slide Wondering, la dernière) : sa capture et sa carte App Store effacées, le logo de Sophia à la place ; sa phrase sur Wondering (et Duolingo, « Comment ROUTINE and I'll send it ») devient une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes).",
+ "slides": [
+  {
+   "image": "images/source/7712228886376975637/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "vertical": "bas",
+     "box": [
+      40,
+      412,
+      1000,
+      123
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      535,
+      680,
+      60
+     ]
+    }
+   ],
+   "en": {
+    "t": "the optimal morning routine",
+    "p": "(realist edition)"
+   },
+   "hu": {
+    "t": "a tökéletes reggeli rutin",
+    "p": "(realista kiadás)"
+   },
+   "sr": {
+    "t": "savršena jutarnja rutina",
+    "p": "(realistično izdanje)"
+   },
+   "it": {
+    "t": "la routine mattutina ideale",
+    "p": "(edizione realista)"
+   },
+   "ro": {
+    "t": "rutina de dimineață ideală",
+    "p": "(ediția realistă)"
+   },
+   "pt-BR": {
+    "t": "a rotina matinal ideal",
+    "p": "(edição realista)"
+   },
+   "tr": {
+    "t": "ideal sabah rutini",
+    "p": "(gerçekçi versiyon)"
+   }
+  },
+  {
+   "image": "images/source/7712228886376975637/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      200,
+      1000,
+      262
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      200,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      64,
+      460,
+      960,
+      450
+     ],
+     "largeur": 690
+    }
+   ],
+   "en": {
+    "t": "wake up before 7 AM",
+    "c": "You _don't_ need to _wake up_ at _5 AM_ to have a productive day. Just find a reasonable time before 7 and stick to it. Consistency matters more than the exact time."
+   },
+   "hu": {
+    "t": "kelj fel reggel 7 előtt",
+    "c": "_Nem_ kell hajnali _5-kor_ _kelned_ ahhoz, hogy produktív legyen a napod. Csak találj egy észszerű időpontot 7 előtt, és tartsd magad hozzá. A rendszeresség többet számít, mint a pontos időpont."
+   },
+   "sr": {
+    "t": "ustani pre 7 ujutru",
+    "c": "_Ne_ moraš da _ustaješ_ u _5 ujutru_ da bi ti dan bio produktivan. Samo nađi razumno vreme pre 7 i drži ga se. Doslednost je važnija od tačnog sata."
+   },
+   "it": {
+    "t": "svegliati prima delle 7",
+    "c": "_Non_ devi _svegliarti_ alle _5_ per avere una giornata produttiva. Trova un orario ragionevole prima delle 7 e rispettalo. La costanza conta più dell'orario esatto."
+   },
+   "ro": {
+    "t": "trezește-te înainte de 7",
+    "c": "_Nu_ trebuie să te _trezești_ la _5 dimineața_ ca să ai o zi productivă. Găsește o oră rezonabilă înainte de 7 și ține-te de ea. Constanța contează mai mult decât ora exactă."
+   },
+   "pt-BR": {
+    "t": "acorde antes das 7",
+    "c": "Você _não_ precisa _acordar_ às _5 da manhã_ pra ter um dia produtivo. Só escolha um horário razoável antes das 7 e mantenha. Constância importa mais do que o horário exato."
+   },
+   "tr": {
+    "t": "sabah 7'den önce kalk",
+    "c": "Verimli bir gün için sabah _5'te_ _kalkmak_ _zorunda değilsin_. 7'den önce makul bir saat bul ve ona sadık kal. Düzenli olmak, tam saatten daha önemli."
+   }
+  },
+  {
+   "image": "images/source/7712228886376975637/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      205,
+      1000,
+      322
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      205,
+      1000,
+      255
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      62,
+      525,
+      960,
+      400
+     ],
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "stay off your phone for the first hour",
+    "c": "Think of your brain like wet clay in the morning. Don't immediately fill it with notifications, random videos and other people's problems. Give yourself some time before the internet gets your attention."
+   },
+   "hu": {
+    "t": "az első órában ne nyúlj a telefonodhoz",
+    "c": "Gondolj úgy az agyadra reggel, mint a nedves agyagra. Ne töltsd meg rögtön értesítésekkel, véletlen videókkal és mások problémáival. Adj magadnak egy kis időt, mielőtt az internet elkapja a figyelmedet."
+   },
+   "sr": {
+    "t": "prvi sat ne diraj telefon",
+    "c": "Zamisli da ti je mozak ujutru kao vlažna glina. Nemoj odmah da ga puniš obaveštenjima, nasumičnim videima i tuđim problemima. Daj sebi malo vremena pre nego što ti internet ukrade pažnju."
+   },
+   "it": {
+    "t": "stai lontano dal telefono per la prima ora",
+    "c": "Pensa al tuo cervello al mattino come ad argilla bagnata. Non riempirlo subito di notifiche, video a caso e problemi degli altri. Concediti un po' di tempo prima che internet si prenda la tua attenzione."
+   },
+   "ro": {
+    "t": "stai departe de telefon în prima oră",
+    "c": "Gândește-te la creierul tău dimineața ca la lut ud. Nu-l umple imediat cu notificări, videoclipuri la întâmplare și problemele altora. Dă-ți puțin timp înainte ca internetul să-ți acapareze atenția."
+   },
+   "pt-BR": {
+    "t": "fique longe do celular na primeira hora",
+    "c": "Pense no seu cérebro de manhã como argila molhada. Não encha ele logo de cara com notificações, vídeos aleatórios e problemas dos outros. Dê um tempo pra você antes que a internet pegue sua atenção."
+   },
+   "tr": {
+    "t": "ilk bir saat telefona dokunma",
+    "c": "Sabahları beynini ıslak kil gibi düşün. Onu hemen bildirimlerle, rastgele videolarla ve başkalarının sorunlarıyla doldurma. İnternet dikkatini çekmeden önce kendine biraz zaman tanı."
+   }
+  },
+  {
+   "image": "images/source/7712228886376975637/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      240,
+      1000,
+      259
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      240,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      72,
+      497,
+      420,
+      560
+     ],
+     "largeur": 405
+    }
+   ],
+   "en": {
+    "t": "brush your teeth properly",
+    "c": "Brush for two minutes, floss and actually take care of your teeth. Do it like your dentist is standing right behind you."
+   },
+   "hu": {
+    "t": "moss fogat rendesen",
+    "c": "Moss fogat két percig, használj fogselymet, és tényleg törődj a fogaiddal. Csináld úgy, mintha a fogorvosod ott állna mögötted."
+   },
+   "sr": {
+    "t": "peri zube kako treba",
+    "c": "Peri zube dva minuta, koristi konac i zaista vodi računa o zubima. Radi to kao da ti zubar stoji odmah iza leđa."
+   },
+   "it": {
+    "t": "lavati i denti come si deve",
+    "c": "Lavali per due minuti, usa il filo interdentale e prenditi davvero cura dei tuoi denti. Fallo come se il tuo dentista fosse proprio dietro di te."
+   },
+   "ro": {
+    "t": "spală-te pe dinți cum trebuie",
+    "c": "Spală-te două minute, folosește ața dentară și chiar ai grijă de dinți. Fă-o ca și cum dentistul tău ar sta chiar în spatele tău."
+   },
+   "pt-BR": {
+    "t": "escove os dentes direito",
+    "c": "Escove por dois minutos, passe fio dental e cuide de verdade dos seus dentes. Faça como se o seu dentista estivesse bem atrás de você."
+   },
+   "tr": {
+    "t": "dişlerini düzgün fırçala",
+    "c": "İki dakika fırçala, diş ipi kullan ve dişlerine gerçekten iyi bak. Bunu diş hekimin hemen arkanda duruyormuş gibi yap."
+   }
+  },
+  {
+   "image": "images/source/7712228886376975637/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      197,
+      1000,
+      242
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      197,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      65,
+      437,
+      480,
+      620
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "take a shower",
+    "c": "Cold or warm, nobody cares. You don't need an ice bath to become a better person. Just get clean and ready for the day."
+   },
+   "hu": {
+    "t": "zuhanyozz le",
+    "c": "Hideg vagy meleg, senkit nem érdekel. Nem kell jeges fürdő ahhoz, hogy jobb ember legyél. Csak legyél tiszta, és készülj fel a napra."
+   },
+   "sr": {
+    "t": "istuširaj se",
+    "c": "Hladno ili toplo, nikoga nije briga. Ne treba ti ledena kupka da bi postao bolja osoba. Samo se operi i spremi za dan."
+   },
+   "it": {
+    "t": "fatti una doccia",
+    "c": "Fredda o calda, non importa a nessuno. Non ti serve un bagno nel ghiaccio per diventare una persona migliore. Lavati e preparati per la giornata."
+   },
+   "ro": {
+    "t": "fă un duș",
+    "c": "Rece sau caldă, nu-i pasă nimănui. Nu ai nevoie de o baie cu gheață ca să devii un om mai bun. Doar spală-te și pregătește-te de zi."
+   },
+   "pt-BR": {
+    "t": "tome um banho",
+    "c": "Frio ou quente, ninguém liga. Você não precisa de banho de gelo pra virar uma pessoa melhor. Só se limpe e fique pronto pro dia."
+   },
+   "tr": {
+    "t": "duş al",
+    "c": "Soğuk ya da sıcak, kimsenin umurunda değil. Daha iyi biri olmak için buz banyosuna ihtiyacın yok. Sadece temizlen ve güne hazırlan."
+   }
+  },
+  {
+   "image": "images/source/7712228886376975637/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      240,
+      1000,
+      218
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      240,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      66,
+      456,
+      960,
+      500
+     ],
+     "largeur": 935
+    }
+   ],
+   "en": {
+    "t": "do 20 push-ups",
+    "c": "You don't need an elaborate workout. Just get your body moving. Do 20 push-ups, stretch a little or take a short walk."
+   },
+   "hu": {
+    "t": "csinálj 20 fekvőtámaszt",
+    "c": "Nincs szükséged bonyolult edzésre. Csak mozgasd meg a tested. Csinálj 20 fekvőtámaszt, nyújts egy kicsit, vagy menj el egy rövid sétára."
+   },
+   "sr": {
+    "t": "uradi 20 sklekova",
+    "c": "Ne treba ti komplikovan trening. Samo pokreni telo. Uradi 20 sklekova, malo se istegni ili kratko prošetaj."
+   },
+   "it": {
+    "t": "fai 20 flessioni",
+    "c": "Non ti serve un allenamento complicato. Muovi il corpo. Fai 20 flessioni, un po' di stretching o una breve passeggiata."
+   },
+   "ro": {
+    "t": "fă 20 de flotări",
+    "c": "Nu ai nevoie de un antrenament complicat. Doar pune-ți corpul în mișcare. Fă 20 de flotări, întinde-te puțin sau fă o plimbare scurtă."
+   },
+   "pt-BR": {
+    "t": "faça 20 flexões",
+    "c": "Você não precisa de um treino elaborado. Só coloque o corpo pra mexer. Faça 20 flexões, alongue um pouco ou dê uma volta curta."
+   },
+   "tr": {
+    "t": "20 şınav çek",
+    "c": "Karmaşık bir antrenmana ihtiyacın yok. Sadece vücudunu hareket ettir. 20 şınav çek, biraz esne ya da kısa bir yürüyüş yap."
+   }
+  },
+  {
+   "image": "images/source/7712228886376975637/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      240,
+      1000,
+      233
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      240,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      66,
+      471,
+      960,
+      470
+     ],
+     "largeur": 948
+    }
+   ],
+   "en": {
+    "t": "journal (optional)",
+    "c": "Write down your thoughts or plan your day. Don't feel like journaling? Take a walk, sit quietly or do nothing. You're allowed to ease into the morning. It's not being lazy."
+   },
+   "hu": {
+    "t": "írj naplót (nem kötelező)",
+    "c": "Írd le a gondolataidat, vagy tervezd meg a napodat. Nincs kedved naplót írni? Sétálj egyet, ülj csendben, vagy ne csinálj semmit. Szabad lassan belerázódni a reggelbe. Ez nem lustaság."
+   },
+   "sr": {
+    "t": "piši dnevnik (opciono)",
+    "c": "Zapiši svoje misli ili isplaniraj dan. Ne ide ti se pisanje? Prošetaj, sedi u tišini ili ne radi ništa. Smeš polako da uđeš u jutro. To nije lenjost."
+   },
+   "it": {
+    "t": "scrivi un diario (facoltativo)",
+    "c": "Scrivi i tuoi pensieri o pianifica la giornata. Non ti va di scrivere? Fai una passeggiata, stai in silenzio o non fare niente. Puoi iniziare la mattina con calma. Non è pigrizia."
+   },
+   "ro": {
+    "t": "scrie într-un jurnal (opțional)",
+    "c": "Scrie-ți gândurile sau planifică-ți ziua. N-ai chef să scrii? Fă o plimbare, stai în liniște sau nu face nimic. Ai voie să intri ușor în dimineață. Nu e lene."
+   },
+   "pt-BR": {
+    "t": "escreva um diário (opcional)",
+    "c": "Escreva o que está pensando ou planeje o seu dia. Sem vontade de escrever? Dê uma volta, fique em silêncio ou não faça nada. Você pode começar a manhã com calma. Isso não é preguiça."
+   },
+   "tr": {
+    "t": "günlük yaz (isteğe bağlı)",
+    "c": "Düşüncelerini yaz ya da gününü planla. Yazmak içinden gelmiyor mu? Yürüyüşe çık, sessizce otur ya da hiçbir şey yapma. Sabaha yavaş yavaş başlamak serbest. Bu tembellik değil."
+   }
+  },
+  {
+   "image": "images/source/7712228886376975637/8.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      177,
+      1000,
+      201
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      177,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      61,
+      376,
+      980,
+      400
+     ],
+     "largeur": 962
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      150,
+      790,
+      900,
+      560
+     ]
+    }
+   ],
+   "en": {
+    "t": "learn something new",
+    "c": "You've spent the first hour keeping distractions out, now do something productive first. Pick a topic you've been curious about and spend some time exploring it. I usually use Sophia to do this: short lessons written by teachers on history, philosophy, science or economics, with a quiz after each one. Ten minutes is enough."
+   },
+   "hu": {
+    "t": "tanulj valami újat",
+    "c": "Az első órát azzal töltötted, hogy távol tartottad a zavaró dolgokat, most csinálj először valami hasznosat. Válassz egy témát, ami régóta érdekel, és szánj rá egy kis időt. Én erre általában a Sophia alkalmazást használom: rövid leckék történelemből, filozófiából, tudományból vagy közgazdaságtanból, tanárok írják őket, mindegyik után egy kvíz. Tíz perc elég."
+   },
+   "sr": {
+    "t": "nauči nešto novo",
+    "c": "Prvi sat si proveo držeći ometanja podalje, sad prvo uradi nešto korisno. Izaberi temu koja te odavno zanima i posveti joj malo vremena. Ja za to obično koristim aplikaciju Sophia: kratke lekcije iz istorije, filozofije, nauke ili ekonomije koje pišu profesori, sa kvizom posle svake. Deset minuta je dovoljno."
+   },
+   "it": {
+    "t": "impara qualcosa di nuovo",
+    "c": "Hai passato la prima ora a tenere lontane le distrazioni, ora fai prima qualcosa di utile. Scegli un argomento che ti incuriosisce da tempo e dedicagli un po' di tempo. Io di solito uso Sophia: lezioni brevi di storia, filosofia, scienze o economia scritte da professori, con un quiz dopo ognuna. Bastano dieci minuti."
+   },
+   "ro": {
+    "t": "învață ceva nou",
+    "c": "Ți-ai petrecut prima oră ținând distragerile departe, acum fă mai întâi ceva productiv. Alege un subiect care te intrigă de mult și petrece puțin timp explorându-l. Eu folosesc de obicei Sophia: lecții scurte de istorie, filozofie, științe sau economie, scrise de profesori, cu un quiz după fiecare. Zece minute sunt de ajuns."
+   },
+   "pt-BR": {
+    "t": "aprenda algo novo",
+    "c": "Você passou a primeira hora mantendo as distrações longe, agora faça algo produtivo primeiro. Escolha um assunto que te deixa curioso e passe um tempo explorando. Eu costumo usar o Sophia pra isso: lições curtas de história, filosofia, ciências ou economia, escritas por professores, com um quiz depois de cada uma. Dez minutos bastam."
+   },
+   "tr": {
+    "t": "yeni bir şey öğren",
+    "c": "İlk saati dikkat dağıtıcıları uzak tutarak geçirdin, şimdi önce verimli bir şey yap. Uzun zamandır merak ettiğin bir konu seç ve onu keşfetmeye biraz zaman ayır. Ben bunun için genelde Sophia'yı kullanıyorum: tarih, felsefe, bilim ya da ekonomi üzerine öğretmenlerin yazdığı kısa dersler, her dersin ardından kısa bir test. On dakika yeter."
+   }
+  }
+ ]
+}

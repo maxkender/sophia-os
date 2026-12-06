@@ -2,10 +2,36 @@
  "id": "tg-055",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 things that make cleaning your room easier with adhd"
+  "en": "5 things that make cleaning your room easier with adhd",
+  "bg": "5 неща, които правят чистенето на стаята по-лесно с адхд",
+  "cs": "5 věcí, které s adhd usnadní úklid pokoje",
+  "de": "5 dinge, die das zimmeraufräumen mit adhs leichter machen",
+  "el": "5 πράγματα που κάνουν πιο εύκολο το συγύρισμα του δωματίου με ΔΕΠΥ",
+  "es-419": "5 cosas que hacen más fácil limpiar tu cuarto con tdah",
+  "fr": "5 trucs qui rendent le rangement de ta chambre plus facile avec un tdah",
+  "hu": "5 dolog, ami megkönnyíti a szobatakarítást adhd-val",
+  "it": "5 cose che rendono più facile pulire la stanza con l'adhd",
+  "lv": "5 lietas, kas atvieglo istabas tīrīšanu ar adhd",
+  "pt-BR": "5 coisas que facilitam arrumar o quarto com tdah",
+  "ro": "5 lucruri care fac curățenia în cameră mai ușoară cu adhd",
+  "sr": "5 stvari koje olakšavaju sređivanje sobe kad imaš adhd",
+  "tr": "dehb ile odanı temizlemeyi kolaylaştıran 5 şey"
  },
  "legendes": {
-  "en": "#adhd #cleaning #roomreset #brain #productivity"
+  "en": "#adhd #cleaning #roomreset #brain #productivity",
+  "bg": "#адхд #чистене #стая #мозък #продуктивност",
+  "cs": "#adhd #uklid #pokoj #mozek #produktivita",
+  "de": "#adhs #aufräumen #zimmer #gehirn #produktivität",
+  "el": "#δεπυ #συγύρισμα #δωμάτιο #εγκέφαλος #παραγωγικότητα",
+  "es-419": "#tdah #limpieza #cuarto #cerebro #productividad",
+  "fr": "#tdah #rangement #chambre #cerveau #productivité",
+  "hu": "#adhd #takarítás #szobarend #agy #produktivitás",
+  "it": "#adhd #pulizie #cameretta #cervello #produttività",
+  "lv": "#adhd #tīrīšana #istaba #smadzenes #produktivitāte",
+  "pt-BR": "#tdah #limpeza #arrumacao #cerebro #produtividade",
+  "ro": "#adhd #curatenie #camera #creier #productivitate",
+  "sr": "#adhd #čišćenje #sređivanjesobe #mozak #produktivnost",
+  "tr": "#dehb #temizlik #odadüzeni #beyin #verimlilik"
  },
  "musique": {
   "titre": "original sound",
@@ -19,6 +45,58 @@
    "en": {
     "titre": "5 things that make cleaning\nyour room easier with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща, които улесняват\nчистенето на стаята с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, které s adhd\nusnadní úklid pokoje",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge, die aufräumen mit\nadhs leichter machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα που κάνουν πιο\nεύκολο το συγύρισμα με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas que facilitan\nlimpiar tu cuarto con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 trucs pour ranger ta\nchambre plus facilement",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog, ami megkönnyíti\na takarítást adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose che rendono facile\npulire la stanza con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, kas atvieglo\nistabas tīrīšanu ar adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que facilitam\narrumar o quarto com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri care fac curățenia\nmai ușoară cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari koje olakšavaju\nsređivanje sobe uz adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile odanı temizlemeyi\nkolaylaştıran 5 şey",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -34,6 +112,110 @@
      "throwing everything into one basket clears the floor fast, and a clear floor makes the rest feel possible"
     ],
     "chute": "one basket, five minutes, then sort it"
+   },
+   "bg": {
+    "nom": "един кош за всичко",
+    "accroche": "_подреди_ после, _разчисти_ сега",
+    "colonne": [
+     "да хвърлиш всичко в един кош разчиства пода бързо, а чистият под прави останалото възможно"
+    ],
+    "chute": "един кош, пет минути, после подреди"
+   },
+   "cs": {
+    "nom": "jeden koš na všechno",
+    "accroche": "_třiď_ potom, _uklízej_ teď",
+    "colonne": [
+     "hodit všechno do jednoho koše rychle vyčistí podlahu a čistá podlaha udělá zbytek proveditelným"
+    ],
+    "chute": "jeden koš, pět minut, pak roztřiď"
+   },
+   "de": {
+    "nom": "ein korb für alles",
+    "accroche": "_später_ sortieren, _jetzt_ frei",
+    "colonne": [
+     "alles in einen korb zu werfen macht den boden schnell frei, und ein freier boden lässt den rest machbar wirken"
+    ],
+    "chute": "ein korb, fünf minuten, dann sortieren"
+   },
+   "el": {
+    "nom": "ένα καλάθι για όλα",
+    "accroche": "_ξεχώρισε_ μετά, _άδειασε_ τώρα",
+    "colonne": [
+     "ρίχνοντας τα πάντα σε ένα καλάθι αδειάζει γρήγορα το πάτωμα, και ένα άδειο πάτωμα κάνει τα υπόλοιπα εφικτά"
+    ],
+    "chute": "ένα καλάθι, πέντε λεπτά, μετά ξεχωρίζεις"
+   },
+   "es-419": {
+    "nom": "una canasta para todo",
+    "accroche": "_ordena_ después, _despeja_ ahora",
+    "colonne": [
+     "echar todo en una sola canasta despeja el piso rápido, y un piso despejado hace posible lo demás"
+    ],
+    "chute": "una canasta, cinco minutos, luego ordenas"
+   },
+   "fr": {
+    "nom": "un panier pour tout",
+    "accroche": "_trie_ plus tard, _dégage_ maintenant",
+    "colonne": [
+     "tout jeter dans un seul panier libère le sol vite, et un sol libre rend le reste faisable"
+    ],
+    "chute": "un panier, cinq minutes, puis tu tries"
+   },
+   "hu": {
+    "nom": "egy kosár mindennek",
+    "accroche": "_rendezd_ később, _tüntesd el_ most",
+    "colonne": [
+     "ha mindent egy kosárba dobsz, a padló gyorsan tiszta lesz, és ettől a többi is lehetségesnek tűnik"
+    ],
+    "chute": "egy kosár, öt perc, aztán válogasd szét"
+   },
+   "it": {
+    "nom": "un cesto per tutto",
+    "accroche": "_ordina_ dopo, _libera_ ora",
+    "colonne": [
+     "buttare tutto in un solo cesto libera il pavimento in fretta, e un pavimento libero rende il resto possibile"
+    ],
+    "chute": "un cesto, cinque minuti, poi ordini"
+   },
+   "lv": {
+    "nom": "viens grozs visam",
+    "accroche": "_šķiro_ vēlāk, _novāc_ tagad",
+    "colonne": [
+     "visu iemest vienā grozā ātri atbrīvo grīdu, un tīra grīda liek pārējam šķist iespējamam"
+    ],
+    "chute": "viens grozs, piecas minūtes, tad šķiro"
+   },
+   "pt-BR": {
+    "nom": "um cesto pra tudo",
+    "accroche": "_separe_ depois, _libere_ agora",
+    "colonne": [
+     "jogar tudo num cesto libera o chão rápido, e um chão livre faz o resto parecer possível"
+    ],
+    "chute": "um cesto, cinco minutos, depois separe"
+   },
+   "ro": {
+    "nom": "un coș pentru tot",
+    "accroche": "_sortezi_ mai târziu, _eliberezi_ acum",
+    "colonne": [
+     "să arunci totul într-un coș eliberează podeaua repede, iar o podea liberă face restul să pară posibil"
+    ],
+    "chute": "un coș, cinci minute, apoi sortezi"
+   },
+   "sr": {
+    "nom": "jedna korpa za sve",
+    "accroche": "_sortiraj_ kasnije, _raščisti_ sad",
+    "colonne": [
+     "kad sve ubaciš u jednu korpu, pod se brzo raščisti, a čist pod čini da ostatak deluje izvodljivo"
+    ],
+    "chute": "jedna korpa, pet minuta, pa sortiraj"
+   },
+   "tr": {
+    "nom": "her şey için bir sepet",
+    "accroche": "_sonra_ ayır, _şimdi_ topla",
+    "colonne": [
+     "her şeyi tek sepete atmak yeri hızla boşaltıyor ve boş bir zemin gerisini mümkün gösteriyor"
+    ],
+    "chute": "bir sepet, beş dakika, sonra ayır"
    }
   },
   {
@@ -50,6 +232,123 @@
      "i snap my snack with the calyra app so i know what i'm actually eating"
     ],
     "chute": "berries and yogurt, then back to it"
+   },
+   "bg": {
+    "nom": "пауза за снак по средата",
+    "accroche": "_зареди_, после _довърши_",
+    "colonne": [
+     "чистенето гори енергия, а бърз снак с плодове и протеин те спира да се откажеш по средата",
+     "снимам снака си с приложението calyra, за да знам какво наистина ям"
+    ],
+    "chute": "горски плодове и кисело мляко, после пак"
+   },
+   "cs": {
+    "nom": "pauza na svačinu v půlce",
+    "accroche": "_dobij_ se, pak _dokonči_",
+    "colonne": [
+     "úklid stojí energii a rychlá svačina s ovocem a bílkovinami tě zastaví, abys to v půlce nevzdal",
+     "fotím svačinu v aplikaci calyra, ať vím, co vlastně jím"
+    ],
+    "chute": "ovoce a jogurt, pak zpátky do toho"
+   },
+   "de": {
+    "nom": "snackpause zur halbzeit",
+    "accroche": "_auftanken_, dann _fertig_",
+    "colonne": [
+     "aufräumen kostet energie, und ein schneller snack mit obst und protein verhindert, dass du mittendrin aufgibst",
+     "ich fotografiere meinen snack mit der calyra-app, damit ich weiß, was ich wirklich esse"
+    ],
+    "chute": "beeren und joghurt, dann weiter"
+   },
+   "el": {
+    "nom": "διάλειμμα για σνακ στη μέση",
+    "accroche": "_γέμισε_ μπαταρίες, μετά _τελείωσε_",
+    "colonne": [
+     "το συγύρισμα θέλει ενέργεια, και ένα σνακ με φρούτα και πρωτεΐνη σε κρατά να μην τα παρατήσεις στη μέση",
+     "φωτογραφίζω το σνακ με την εφαρμογή calyra για να ξέρω τι τρώω στ' αλήθεια"
+    ],
+    "chute": "μύρτιλα και γιαούρτι, και πάλι στη δουλειά"
+   },
+   "es-419": {
+    "nom": "un snack a la mitad",
+    "accroche": "_recarga_, luego _termina_",
+    "colonne": [
+     "limpiar gasta energía, y un snack rápido con fruta y proteína evita que abandones a la mitad",
+     "le tomo foto a mi snack con la app calyra para saber qué estoy comiendo de verdad"
+    ],
+    "chute": "moras y yogur, y de vuelta a limpiar"
+   },
+   "fr": {
+    "nom": "une pause goûter à mi-chemin",
+    "accroche": "_recharge_, puis _finis_",
+    "colonne": [
+     "ranger demande de l'énergie, et un petit en-cas avec fruits et protéines t'évite d'abandonner à moitié",
+     "je prends mon en-cas en photo avec l'appli calyra pour savoir ce que je mange vraiment"
+    ],
+    "chute": "myrtilles et yaourt, puis on reprend"
+   },
+   "hu": {
+    "nom": "nasiszünet félúton",
+    "accroche": "_tölts fel_, aztán _fejezd be_",
+    "colonne": [
+     "a takarítás energiát éget, egy gyors gyümölcsös, fehérjés nasi megakadályozza, hogy félúton feladd",
+     "a calyra alkalmazással lefotózom a nasim, hogy tudjam, mit eszem valójában"
+    ],
+    "chute": "bogyók és joghurt, aztán vissza"
+   },
+   "it": {
+    "nom": "una pausa spuntino a metà",
+    "accroche": "_ricarica_, poi _finisci_",
+    "colonne": [
+     "pulire consuma energia, e uno spuntino con frutta e proteine ti evita di mollare a metà",
+     "fotografo lo spuntino con l'app calyra così so cosa sto mangiando davvero"
+    ],
+    "chute": "mirtilli e yogurt, poi si riparte"
+   },
+   "lv": {
+    "nom": "uzkodu pauze pusceļā",
+    "accroche": "_uzpildi_, tad _pabeidz_",
+    "colonne": [
+     "tīrīšana patērē enerģiju, un ātra uzkoda ar augļiem un olbaltumvielām neļauj padoties pusceļā",
+     "es nofotografēju uzkodu ar lietotni calyra, lai zinātu, ko patiesībā ēdu"
+    ],
+    "chute": "ogas un jogurts, tad atpakaļ"
+   },
+   "pt-BR": {
+    "nom": "uma pausa pro lanche",
+    "accroche": "_reabasteça_, depois _termine_",
+    "colonne": [
+     "arrumar gasta energia, e um lanche rápido com fruta e proteína evita que você desista no meio",
+     "eu fotografo o lanche com o app calyra pra saber o que estou comendo de verdade"
+    ],
+    "chute": "frutas vermelhas e iogurte, e de volta"
+   },
+   "ro": {
+    "nom": "o pauză de gustare",
+    "accroche": "_reîncarci_, apoi _termini_",
+    "colonne": [
+     "curățenia consumă energie, iar o gustare rapidă cu fructe și proteine te oprește să renunți la jumătate",
+     "îmi fotografiez gustarea cu aplicația calyra ca să știu ce mănânc de fapt"
+    ],
+    "chute": "fructe de pădure și iaurt, apoi înapoi"
+   },
+   "sr": {
+    "nom": "pauza za užinu na pola",
+    "accroche": "_dopuni se_, pa _završi_",
+    "colonne": [
+     "čišćenje troši energiju, a brza užina sa voćem i proteinima te sprečava da odustaneš na pola",
+     "slikam užinu aplikacijom calyra da znam šta zapravo jedem"
+    ],
+    "chute": "bobice i jogurt, pa nazad"
+   },
+   "tr": {
+    "nom": "yarıda atıştırma molası",
+    "accroche": "_yakıt_ al, sonra _bitir_",
+    "colonne": [
+     "temizlik enerji harcatıyor ve meyveli, proteinli hızlı bir atıştırmalık yarıda bırakmanı engelliyor",
+     "atıştırmalığımı calyra uygulamasıyla fotoğraflıyorum, böylece ne yediğimi biliyorum"
+    ],
+    "chute": "meyve ve yoğurt, sonra devam"
    }
   },
   {
@@ -65,6 +364,110 @@
      "a whole room is too much for an adhd brain, one corner has a clear end you can actually see"
     ],
     "chute": "start with the corner you see from bed"
+   },
+   "bg": {
+    "nom": "един ъгъл наведнъж",
+    "accroche": "_малки_ зони, _истински_ напредък",
+    "colonne": [
+     "цяла стая е твърде много за адхд мозък, а един ъгъл има ясен край, който виждаш"
+    ],
+    "chute": "започни с ъгъла, който виждаш от леглото"
+   },
+   "cs": {
+    "nom": "jeden kout po druhém",
+    "accroche": "_malé_ zóny, _skutečný_ pokrok",
+    "colonne": [
+     "celý pokoj je na adhd mozek moc, jeden kout má jasný konec, který vidíš"
+    ],
+    "chute": "začni koutem, který vidíš z postele"
+   },
+   "de": {
+    "nom": "eine ecke nach der anderen",
+    "accroche": "_kleine_ zonen, _echter_ fortschritt",
+    "colonne": [
+     "ein ganzes zimmer ist zu viel für ein adhs-gehirn, eine ecke hat ein klares ende, das du siehst"
+    ],
+    "chute": "fang mit der ecke an, die du vom bett siehst"
+   },
+   "el": {
+    "nom": "μία γωνία τη φορά",
+    "accroche": "_μικρές_ ζώνες, _αληθινή_ πρόοδος",
+    "colonne": [
+     "ένα ολόκληρο δωμάτιο είναι πολύ για εγκέφαλο με ΔΕΠΥ, μια γωνία έχει καθαρό τέλος που το βλέπεις"
+    ],
+    "chute": "ξεκίνα από τη γωνία που βλέπεις από το κρεβάτι"
+   },
+   "es-419": {
+    "nom": "una esquina a la vez",
+    "accroche": "zonas _chicas_, avances _reales_",
+    "colonne": [
+     "un cuarto entero es demasiado para un cerebro con tdah, una esquina tiene un final claro que sí ves"
+    ],
+    "chute": "empieza por la esquina que ves desde la cama"
+   },
+   "fr": {
+    "nom": "un coin à la fois",
+    "accroche": "de _petites_ zones, de _vrais_ progrès",
+    "colonne": [
+     "une chambre entière, c'est trop pour un cerveau tdah, un coin a une fin claire que tu vois vraiment"
+    ],
+    "chute": "commence par le coin que tu vois depuis ton lit"
+   },
+   "hu": {
+    "nom": "egyszerre egy sarok",
+    "accroche": "_kis_ zónák, _valódi_ haladás",
+    "colonne": [
+     "egy egész szoba túl sok az adhd-s agynak, egy saroknak látható vége van"
+    ],
+    "chute": "kezdd azzal a sarokkal, amit az ágyból látsz"
+   },
+   "it": {
+    "nom": "un angolo alla volta",
+    "accroche": "zone _piccole_, progressi _veri_",
+    "colonne": [
+     "una stanza intera è troppo per un cervello adhd, un angolo ha una fine chiara che vedi davvero"
+    ],
+    "chute": "inizia dall'angolo che vedi dal letto"
+   },
+   "lv": {
+    "nom": "viens stūris pēc kārtas",
+    "accroche": "_mazas_ zonas, _īsts_ progress",
+    "colonne": [
+     "visa istaba adhd smadzenēm ir par daudz, vienam stūrim ir skaidras beigas, ko vari redzēt"
+    ],
+    "chute": "sāc ar stūri, ko redzi no gultas"
+   },
+   "pt-BR": {
+    "nom": "um canto de cada vez",
+    "accroche": "zonas _pequenas_, progresso _real_",
+    "colonne": [
+     "um quarto inteiro é demais pra um cérebro com tdah, um canto tem um fim que você enxerga"
+    ],
+    "chute": "comece pelo canto que você vê da cama"
+   },
+   "ro": {
+    "nom": "câte un colț pe rând",
+    "accroche": "zone _mici_, progres _real_",
+    "colonne": [
+     "o cameră întreagă e prea mult pentru un creier cu adhd, un colț are un final clar pe care îl vezi"
+    ],
+    "chute": "începe cu colțul pe care îl vezi din pat"
+   },
+   "sr": {
+    "nom": "jedan ugao po jedan",
+    "accroche": "_male_ zone, _pravi_ napredak",
+    "colonne": [
+     "cela soba je previše za adhd mozak, a jedan ugao ima kraj koji stvarno vidiš"
+    ],
+    "chute": "počni od ugla koji vidiš iz kreveta"
+   },
+   "tr": {
+    "nom": "bir seferde bir köşe",
+    "accroche": "_küçük_ alanlar, _gerçek_ ilerleme",
+    "colonne": [
+     "bütün oda dehb'li bir beyin için fazla, bir köşenin görebildiğin net bir sonu var"
+    ],
+    "chute": "yataktan gördüğün köşeyle başla"
    }
   },
   {
@@ -81,6 +484,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "clean, then one painting with a tea"
+   },
+   "bg": {
+    "nom": "картина като финална линия",
+    "accroche": "_чист рафт_, _тиха рамка_",
+    "colonne": [
+     "старите натюрморти са спокойни и подредени, и да погледнеш един след чистене е малка награда за очите",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "почисти, после една картина с чай"
+   },
+   "cs": {
+    "nom": "obraz jako cílová páska",
+    "accroche": "_čistá police_, _klidný_ rám",
+    "colonne": [
+     "staré zátiší jsou klidná a uspořádaná a pohled na jedno po úklidu je malá odměna pro oči",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "ukliď, pak jeden obraz s čajem"
+   },
+   "de": {
+    "nom": "ein gemälde als ziellinie",
+    "accroche": "ein _sauberes regal_, ein _ruhiger rahmen_",
+    "colonne": [
+     "alte stillleben sind ruhig und geordnet, und eins nach dem aufräumen anzuschauen ist eine kleine belohnung für die augen",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "aufräumen, dann ein gemälde mit tee"
+   },
+   "el": {
+    "nom": "ένας πίνακας για τερματισμό",
+    "accroche": "ένα _καθαρό ράφι_, ένα _ήρεμο κάδρο_",
+    "colonne": [
+     "οι παλιές νεκρές φύσεις είναι ήρεμες και τακτοποιημένες, και μια ματιά μετά το συγύρισμα ανταμείβει τα μάτια",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "συγύρισε, μετά ένας πίνακας με ένα τσάι"
+   },
+   "es-419": {
+    "nom": "una pintura como meta",
+    "accroche": "un _estante limpio_, un _marco tranquilo_",
+    "colonne": [
+     "los bodegones antiguos son calmados y ordenados, y ver uno después de limpiar es un pequeño premio para tus ojos",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "limpia, luego una pintura con un té"
+   },
+   "fr": {
+    "nom": "un tableau comme arrivée",
+    "accroche": "une _étagère propre_, un _cadre calme_",
+    "colonne": [
+     "les vieilles natures mortes sont calmes et ordonnées, en regarder une après le rangement récompense tes yeux",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "range, puis un tableau avec un thé"
+   },
+   "hu": {
+    "nom": "festmény mint célvonal",
+    "accroche": "_tiszta polc_, _nyugodt keret_",
+    "colonne": [
+     "a régi csendéletek nyugodtak és rendezettek, takarítás után egyet megnézni kis jutalom a szemednek",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "takaríts, aztán egy festmény egy teával"
+   },
+   "it": {
+    "nom": "un dipinto come traguardo",
+    "accroche": "una _mensola pulita_, una _cornice calma_",
+    "colonne": [
+     "le vecchie nature morte sono calme e ordinate, guardarne una dopo le pulizie è un piccolo premio per gli occhi",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "pulisci, poi un dipinto con un tè"
+   },
+   "lv": {
+    "nom": "glezna kā finiša līnija",
+    "accroche": "_tīrs plaukts_, _mierīgs_ rāmis",
+    "colonne": [
+     "vecās klusās dabas ir mierīgas un sakārtotas, un paskatīties uz vienu pēc tīrīšanas ir maza balva acīm",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "notīri, tad viena glezna ar tēju"
+   },
+   "pt-BR": {
+    "nom": "uma pintura de chegada",
+    "accroche": "_estante limpa_, _moldura calma_",
+    "colonne": [
+     "naturezas-mortas antigas são calmas e ordenadas, e olhar uma depois de arrumar é um prêmio pros olhos",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "arrume, depois uma pintura com um chá"
+   },
+   "ro": {
+    "nom": "un tablou ca linie de sosire",
+    "accroche": "un _raft curat_, o _ramă liniștită_",
+    "colonne": [
+     "naturile statice vechi sunt calme și ordonate, iar să privești una după curățenie e o mică recompensă pentru ochi",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "curățenie, apoi un tablou cu un ceai"
+   },
+   "sr": {
+    "nom": "slika kao cilj",
+    "accroche": "_čista polica_, _miran ram_",
+    "colonne": [
+     "stare mrtve prirode su mirne i uređene, i pogled na jednu posle čišćenja je mala nagrada za oči",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "očisti, pa jedna slika uz čaj"
+   },
+   "tr": {
+    "nom": "bitiş çizgisi olarak tablo",
+    "accroche": "_temiz raf_, _sakin_ çerçeve",
+    "colonne": [
+     "eski natürmortlar sakin ve düzenli, temizlikten sonra birine bakmak gözlerin için küçük bir ödül",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "temizle, sonra çayla bir tablo"
    }
   },
   {
@@ -96,6 +616,110 @@
      "when small things have one spot, they stop piling up and you stop losing ten minutes looking for them"
     ],
     "chute": "one bowl by the door, starting today"
+   },
+   "bg": {
+    "nom": "място за дребните неща",
+    "accroche": "ключовете _в купата_",
+    "colonne": [
+     "когато дребните неща имат свое място, спират да се трупат и спираш да ги търсиш по десет минути"
+    ],
+    "chute": "една купа до вратата, от днес"
+   },
+   "cs": {
+    "nom": "místo pro drobnosti",
+    "accroche": "klíče _do misky_",
+    "colonne": [
+     "když mají drobnosti jedno místo, přestanou se hromadit a ty neztrácíš deset minut hledáním"
+    ],
+    "chute": "jedna miska u dveří, od dneška"
+   },
+   "de": {
+    "nom": "ein platz für kleinkram",
+    "accroche": "schlüssel _in die schale_",
+    "colonne": [
+     "wenn kleine dinge einen festen platz haben, stapeln sie sich nicht mehr, und du suchst nicht mehr zehn minuten"
+    ],
+    "chute": "eine schale an der tür, ab heute"
+   },
+   "el": {
+    "nom": "μια θέση για τα μικρά",
+    "accroche": "τα κλειδιά _στο μπολ_",
+    "colonne": [
+     "όταν τα μικρά πράγματα έχουν μία θέση σταματούν να στοιβάζονται και δεν χάνεις δέκα λεπτά να τα ψάχνεις"
+    ],
+    "chute": "ένα μπολ δίπλα στην πόρτα, από σήμερα"
+   },
+   "es-419": {
+    "nom": "un lugar para cosas chicas",
+    "accroche": "las llaves van _en el tazón_",
+    "colonne": [
+     "cuando las cosas chicas tienen un lugar dejan de amontonarse y ya no pierdes diez minutos buscándolas"
+    ],
+    "chute": "un tazón junto a la puerta, desde hoy"
+   },
+   "fr": {
+    "nom": "une place pour chaque objet",
+    "accroche": "les clés vont _dans le bol_",
+    "colonne": [
+     "quand les petites choses ont une place, elles arrêtent de s'empiler et tu ne perds plus dix minutes à les chercher"
+    ],
+    "chute": "un bol près de la porte, dès aujourd'hui"
+   },
+   "hu": {
+    "nom": "helye az apróságoknak",
+    "accroche": "a kulcs _a tálba_ megy",
+    "colonne": [
+     "ha az apróságoknak egy helyük van, nem halmozódnak, és nem keresel tíz percet"
+    ],
+    "chute": "egy tál az ajtó mellett, mától"
+   },
+   "it": {
+    "nom": "un posto per le piccole cose",
+    "accroche": "le chiavi vanno _nella ciotola_",
+    "colonne": [
+     "quando le piccole cose hanno un posto smettono di accumularsi e non perdi dieci minuti a cercarle"
+    ],
+    "chute": "una ciotola vicino alla porta, da oggi"
+   },
+   "lv": {
+    "nom": "mājas sīkām lietām",
+    "accroche": "atslēgas _bļodā_",
+    "colonne": [
+     "kad sīkām lietām ir viena vieta, tās vairs nekrājas un tu nezaudē desmit minūtes, tās meklējot"
+    ],
+    "chute": "viena bļoda pie durvīm, sākot no šodienas"
+   },
+   "pt-BR": {
+    "nom": "um lugar pras coisinhas",
+    "accroche": "as chaves vão _na tigela_",
+    "colonne": [
+     "quando as coisinhas têm um lugar, elas não se acumulam e você não perde dez minutos procurando"
+    ],
+    "chute": "uma tigela perto da porta, a partir de hoje"
+   },
+   "ro": {
+    "nom": "un loc pentru lucrurile mici",
+    "accroche": "cheile _în bol_",
+    "colonne": [
+     "când lucrurile mici au un singur loc, nu se mai adună și nu mai pierzi zece minute căutându-le"
+    ],
+    "chute": "un bol lângă ușă, de azi"
+   },
+   "sr": {
+    "nom": "mesto za sitnice",
+    "accroche": "ključevi idu _u činiju_",
+    "colonne": [
+     "kad sitnice imaju jedno mesto, ne gomilaju se i ne gubiš deset minuta tražeći ih"
+    ],
+    "chute": "jedna činija kraj vrata, od danas"
+   },
+   "tr": {
+    "nom": "küçük eşyalara bir yer",
+    "accroche": "anahtarlar _kaseye_ _gider_",
+    "colonne": [
+     "küçük eşyaların tek bir yeri olunca birikmiyor ve onları aramak için on dakika kaybetmiyorsun"
+    ],
+    "chute": "kapının yanına bir kase, bugünden itibaren"
    }
   }
  ],

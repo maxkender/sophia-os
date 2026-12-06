@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "6609cdf9-4017-43ac-9f52-c7dac174bcd0",
  "titre": {
-  "en": "5 signs your brain is finally unrotting"
+  "en": "5 signs your brain is finally unrotting",
+  "bg": "5 знака, че мозъкът ти най-сетне не гние",
+  "cs": "5 znamení, že se tvůj mozek konečně zotavuje",
+  "de": "5 zeichen, dass dein gehirn endlich nicht mehr verrottet",
+  "el": "5 σημάδια ότι ο εγκέφαλός σου επιτέλους συνέρχεται",
+  "es-419": "5 señales de que tu cerebro por fin se está desintoxicando",
+  "fr": "5 signes que ton cerveau arrête enfin de pourrir",
+  "hu": "5 jel, hogy az agyad végre gyógyul a görgetésből",
+  "it": "5 segnali che il tuo cervello sta finalmente guarendo dal brain rot",
+  "lv": "5 pazīmes, ka tavas smadzenes beidzot atgūstas",
+  "pt-BR": "5 sinais de que seu cérebro finalmente está desapodrecendo",
+  "ro": "5 semne că creierul tău nu mai putrezește",
+  "sr": "5 znakova da ti se mozak konačno oporavlja",
+  "tr": "beyninin sonunda toparlandığının 5 işareti"
  },
  "legendes": {
-  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus"
+  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus",
+  "bg": "#допаминдетокс #мозък #екранновреме #самоусъвършенстване #фокус",
+  "cs": "#dopaminovydetox #mozek #casuobrazovky #seberozvoj #fokus",
+  "de": "#dopamindetox #gehirn #bildschirmzeit #selbstverbesserung #fokus",
+  "el": "#ντοπαμινη #εγκεφαλος #οθονη #αυτοβελτιωση #συγκεντρωση",
+  "es-419": "#detoxdopamina #cerebro #tiempodepantalla #crecimientopersonal #enfoque",
+  "fr": "#détoxdopamine #cerveau #tempsdécran #développementpersonnel #concentration",
+  "hu": "#dopamindetox #agy #képernyőidő #önfejlesztés #fókusz",
+  "it": "#dopaminedetox #cervello #screentime #crescitapersonale #concentrazione",
+  "lv": "#dopamīnadetokss #smadzenes #ekrānalaiks #pašattīstība #fokuss",
+  "pt-BR": "#detoxdedopamina #cerebro #tempodetela #autodesenvolvimento #foco",
+  "ro": "#detoxdopamina #creier #timpecran #dezvoltarepersonala #focus",
+  "sr": "#dopamindetoks #mozak #vremenaekranu #samorazvoj #fokus",
+  "tr": "#dopamindetoksu #beyin #ekransüresi #kişiselgelişim #odak"
  },
  "musique": {
   "titre": "original sound",
@@ -26,6 +52,58 @@
    "en": {
     "titre": "5 signs your brain is\nfinally unrotting",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 знака, че мозъкът ти\nнай-сетне не гние",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 znamení, že se tvůj mozek\nkonečně zotavuje",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 zeichen, dass dein gehirn\nendlich nicht mehr verrottet",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 σημάδια ότι ο εγκέφαλός\nσου επιτέλους συνέρχεται",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 señales de que tu cerebro\npor fin se desintoxica",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 signes que ton cerveau\narrête enfin de pourrir",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 jel, hogy az agyad végre\nkezd magához térni",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 segnali che il tuo cervello\nesce dal brain rot",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka tavas smadzenes\nbeidzot atgūstas",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que seu cérebro\nestá finalmente voltando",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 semne că creierul tău\nnu mai putrezește",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 znakova da ti se mozak\nkonačno oporavlja",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "beyninin sonunda\ntoparlandığının 5 işareti",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -41,6 +119,110 @@
      "you can pick up a book after a few days and still know where you were, because your attention stayed with it"
     ],
     "chute": "ten pages a night, same bookmark"
+   },
+   "bg": {
+    "nom": "помниш какво си прочел",
+    "accroche": "_историята_ още е _там_",
+    "colonne": [
+     "можеш да вземеш книга след няколко дни и пак да знаеш докъде си стигнал, защото вниманието ти е останало с нея"
+    ],
+    "chute": "десет страници на вечер, същият разделител"
+   },
+   "cs": {
+    "nom": "pamatuješ si, co čteš",
+    "accroche": "_příběh_ tam pořád _je_",
+    "colonne": [
+     "po pár dnech otevřeš knihu a víš, kde jsi skončil, protože tvoje pozornost u ní zůstala"
+    ],
+    "chute": "deset stránek večer, stejná záložka"
+   },
+   "de": {
+    "nom": "du erinnerst dich ans gelesene",
+    "accroche": "die _geschichte_ ist noch _da_",
+    "colonne": [
+     "du nimmst ein buch nach ein paar tagen wieder auf und weißt noch, wo du warst, weil deine aufmerksamkeit dabeiblieb"
+    ],
+    "chute": "zehn seiten pro abend, gleiches lesezeichen"
+   },
+   "el": {
+    "nom": "θυμάσαι ό,τι διαβάζεις",
+    "accroche": "η _ιστορία_ είναι ακόμα _εκεί_",
+    "colonne": [
+     "πιάνεις ένα βιβλίο μετά από μέρες και ξέρεις ακόμα πού ήσουν, γιατί η προσοχή σου έμεινε εκεί"
+    ],
+    "chute": "δέκα σελίδες το βράδυ, ίδιος σελιδοδείκτης"
+   },
+   "es-419": {
+    "nom": "recuerdas lo que lees",
+    "accroche": "la _historia_ sigue _ahí_",
+    "colonne": [
+     "retomas un libro después de unos días y todavía sabes dónde ibas, porque tu atención se quedó con él"
+    ],
+    "chute": "diez páginas por noche, el mismo separador"
+   },
+   "fr": {
+    "nom": "tu retiens ce que tu lis",
+    "accroche": "l'_histoire_ est encore _là_",
+    "colonne": [
+     "tu reprends un livre après quelques jours et tu sais encore où tu en étais, parce que ton attention est restée"
+    ],
+    "chute": "dix pages par soir, le même marque-page"
+   },
+   "hu": {
+    "nom": "emlékszel, mit olvastál",
+    "accroche": "a _történet_ még _megvan_",
+    "colonne": [
+     "pár nap után is tudod, hol tartottál a könyvben, mert a figyelmed vele maradt"
+    ],
+    "chute": "esténként tíz oldal, ugyanazzal a könyvjelzővel"
+   },
+   "it": {
+    "nom": "ricordi quello che leggi",
+    "accroche": "la _storia_ è ancora _lì_",
+    "colonne": [
+     "riprendi un libro dopo qualche giorno e sai ancora dov'eri, perché la tua attenzione è rimasta lì"
+    ],
+    "chute": "dieci pagine a sera, lo stesso segnalibro"
+   },
+   "lv": {
+    "nom": "tu atceries izlasīto",
+    "accroche": "_stāsts_ vēl ir _tur_",
+    "colonne": [
+     "pēc dažām dienām atverot grāmatu, tu zini, kur paliki, jo tava uzmanība palika ar to"
+    ],
+    "chute": "desmit lappuses vakarā, tā pati grāmatzīme"
+   },
+   "pt-BR": {
+    "nom": "você lembra do que leu",
+    "accroche": "a _história_ ainda está _ali_",
+    "colonne": [
+     "você retoma um livro depois de alguns dias e ainda sabe onde parou, porque sua atenção ficou com ele"
+    ],
+    "chute": "dez páginas por noite, o mesmo marcador"
+   },
+   "ro": {
+    "nom": "îți amintești ce ai citit",
+    "accroche": "_povestea_ e încă _acolo_",
+    "colonne": [
+     "poți relua o carte după câteva zile și tot știi unde ai rămas, pentru că atenția ta a stat cu ea"
+    ],
+    "chute": "zece pagini pe seară, același semn de carte"
+   },
+   "sr": {
+    "nom": "pamtiš šta si pročitao",
+    "accroche": "_priča_ je i dalje _tu_",
+    "colonne": [
+     "posle par dana i dalje znaš gde si stao u knjizi, jer je tvoja pažnja ostala uz nju"
+    ],
+    "chute": "deset strana svako veče, isti obeleživač"
+   },
+   "tr": {
+    "nom": "okuduğunu hatırlıyorsun",
+    "accroche": "_hikaye_ hâlâ _orada_",
+    "colonne": [
+     "birkaç gün sonra kitabı açınca nerede kaldığını biliyorsun, çünkü dikkatin onunla kaldı"
+    ],
+    "chute": "her gece on sayfa, aynı ayraç"
    }
   },
   {
@@ -57,6 +239,123 @@
      "i snap my plate with the calyra app and the protein, carbs and fat finally make sense to me"
     ],
     "chute": "steak, eggs and something green"
+   },
+   "bg": {
+    "nom": "ядеш на масата",
+    "accroche": "хранене, _не_ _снак_ в леглото",
+    "colonne": [
+     "седнал на истинска чиния с протеин, вместо да похапваш цял ден, енергията ти спира да пада",
+     "снимам чинията си с приложението calyra и протеинът, въглехидратите и мазнините най-сетне имат смисъл"
+    ],
+    "chute": "пържола, яйца и нещо зелено"
+   },
+   "cs": {
+    "nom": "jíš u stolu",
+    "accroche": "_jídlo_, ne _svačina_ v posteli",
+    "colonne": [
+     "sednout si k pořádnému talíři s bílkovinami místo celodenního ujídání znamená, že ti nepadá energie",
+     "fotím talíř v aplikaci calyra a bílkoviny, sacharidy a tuky mi konečně dávají smysl"
+    ],
+    "chute": "steak, vejce a něco zeleného"
+   },
+   "de": {
+    "nom": "du isst am tisch",
+    "accroche": "eine mahlzeit, _kein_ _snack_ im bett",
+    "colonne": [
+     "ein richtiger teller mit protein statt den ganzen tag zu naschen, und deine energie bricht nicht mehr ein",
+     "ich fotografiere meinen teller mit der calyra-app, und protein, kohlenhydrate und fett ergeben endlich sinn"
+    ],
+    "chute": "steak, eier und etwas grünes"
+   },
+   "el": {
+    "nom": "τρως στο τραπέζι",
+    "accroche": "γεύμα, _όχι_ _τσιμπολόγημα_ στο κρεβάτι",
+    "colonne": [
+     "ένα κανονικό πιάτο με πρωτεΐνη αντί για τσιμπολόγημα όλη μέρα σταματά τις πτώσεις ενέργειας",
+     "φωτογραφίζω το πιάτο με την εφαρμογή calyra και πρωτεΐνη, υδατάνθρακες και λιπαρά βγάζουν νόημα"
+    ],
+    "chute": "μπριζόλα, αυγά και κάτι πράσινο"
+   },
+   "es-419": {
+    "nom": "comes en la mesa",
+    "accroche": "una comida, _no_ un _snack_ en la cama",
+    "colonne": [
+     "sentarte frente a un plato de verdad con proteína en vez de picar todo el día frena los bajones de energía",
+     "le tomo foto a mi plato con la app calyra y la proteína, los carbos y las grasas por fin tienen sentido"
+    ],
+    "chute": "carne, huevos y algo verde"
+   },
+   "fr": {
+    "nom": "tu manges à table",
+    "accroche": "un repas, _pas_ un _grignotage_ au lit",
+    "colonne": [
+     "t'asseoir devant une vraie assiette avec des protéines au lieu de grignoter toute la journée, c'est la fin des coups de barre",
+     "je prends mon assiette en photo avec l'appli calyra et les protéines, glucides et lipides ont enfin du sens"
+    ],
+    "chute": "steak, œufs et un peu de vert"
+   },
+   "hu": {
+    "nom": "asztalnál eszel",
+    "accroche": "étkezés, _nem_ _nassolás_ az ágyban",
+    "colonne": [
+     "egy rendes tányér fehérjével egész napos csipegetés helyett: az energiád nem esik össze",
+     "a calyra alkalmazással lefotózom a tányéromat, és végre értem a fehérjét, szénhidrátot és zsírt"
+    ],
+    "chute": "steak, tojás és valami zöld"
+   },
+   "it": {
+    "nom": "mangi a tavola",
+    "accroche": "un pasto, _non_ uno _spuntino_ a letto",
+    "colonne": [
+     "sederti davanti a un piatto vero con proteine invece di spizzicare tutto il giorno ferma i cali di energia",
+     "fotografo il piatto con l'app calyra e proteine, carboidrati e grassi finalmente hanno senso"
+    ],
+    "chute": "bistecca, uova e qualcosa di verde"
+   },
+   "lv": {
+    "nom": "tu ēd pie galda",
+    "accroche": "_maltīte_, nevis _uzkoda_ gultā",
+    "colonne": [
+     "apsēsties pie īsta šķīvja ar olbaltumvielām, nevis visu dienu uzkost, nozīmē, ka enerģija vairs nekrīt",
+     "es fotografēju šķīvi ar lietotni calyra, un olbaltumvielas, ogļhidrāti un tauki beidzot ir saprotami"
+    ],
+    "chute": "steiks, olas un kaut kas zaļš"
+   },
+   "pt-BR": {
+    "nom": "você come à mesa",
+    "accroche": "uma refeição, _não_ _beliscar_ na cama",
+    "colonne": [
+     "sentar para um prato de verdade com proteína em vez de beliscar o dia todo faz sua energia parar de despencar",
+     "eu fotografo o prato com o app calyra e proteína, carboidrato e gordura finalmente fazem sentido"
+    ],
+    "chute": "bife, ovos e algo verde"
+   },
+   "ro": {
+    "nom": "mănânci la masă",
+    "accroche": "o masă, _nu_ un _snack_ în pat",
+    "colonne": [
+     "o farfurie adevărată cu proteine în loc să ronțăi toată ziua, și energia nu mai cade",
+     "îmi fotografiez farfuria cu aplicația calyra și proteinele, carbohidrații și grăsimile au în sfârșit sens"
+    ],
+    "chute": "friptură, ouă și ceva verde"
+   },
+   "sr": {
+    "nom": "jedeš za stolom",
+    "accroche": "obrok, a _ne_ _grickanje_ u krevetu",
+    "colonne": [
+     "pravi tanjir sa proteinima umesto grickanja ceo dan znači da ti energija više ne pada",
+     "slikam tanjir aplikacijom calyra i proteini, ugljeni hidrati i masti mi konačno imaju smisla"
+    ],
+    "chute": "biftek, jaja i nešto zeleno"
+   },
+   "tr": {
+    "nom": "masada yiyorsun",
+    "accroche": "yatakta _atıştırma_ değil, _öğün_",
+    "colonne": [
+     "gün boyu atıştırmak yerine proteinli gerçek bir tabakla oturmak enerjinin düşmesini engelliyor",
+     "tabağımı calyra uygulamasıyla fotoğraflıyorum, protein, karbonhidrat ve yağ artık anlamlı geliyor"
+    ],
+    "chute": "biftek, yumurta ve yeşil bir şey"
    }
   },
   {
@@ -72,6 +371,110 @@
      "standing in a queue with nothing to do doesn't feel unbearable anymore, your head can just idle"
     ],
     "chute": "leave the phone in your pocket next time"
+   },
+   "bg": {
+    "nom": "можеш да чакаш на опашка",
+    "accroche": "без телефон, _без паника_",
+    "colonne": [
+     "да стоиш на опашка без нищо за правене вече не е непоносимо, главата ти просто може да почива"
+    ],
+    "chute": "следващия път остави телефона в джоба"
+   },
+   "cs": {
+    "nom": "vydržíš čekat ve frontě",
+    "accroche": "bez mobilu, _bez_ _paniky_",
+    "colonne": [
+     "stát ve frontě bez ničeho na práci už není k nevydržení, hlava může jen tak odpočívat"
+    ],
+    "chute": "příště nech mobil v kapse"
+   },
+   "de": {
+    "nom": "du kannst anstehen",
+    "accroche": "kein handy, _keine panik_",
+    "colonne": [
+     "in einer schlange zu stehen, ohne etwas zu tun, fühlt sich nicht mehr unerträglich an, dein kopf darf einfach leerlaufen"
+    ],
+    "chute": "lass das handy nächstes mal in der tasche"
+   },
+   "el": {
+    "nom": "περιμένεις στην ουρά",
+    "accroche": "χωρίς κινητό, _χωρίς πανικό_",
+    "colonne": [
+     "να περιμένεις σε μια ουρά χωρίς να κάνεις τίποτα δεν είναι πια αβάσταχτο, το μυαλό απλώς ξεκουράζεται"
+    ],
+    "chute": "άφησε το κινητό στην τσέπη την επόμενη φορά"
+   },
+   "es-419": {
+    "nom": "puedes hacer fila",
+    "accroche": "sin celular, _sin pánico_",
+    "colonne": [
+     "esperar en una fila sin hacer nada ya no se siente insoportable, tu cabeza solo descansa"
+    ],
+    "chute": "deja el celular en el bolsillo la próxima vez"
+   },
+   "fr": {
+    "nom": "tu peux faire la queue",
+    "accroche": "pas de téléphone, _pas de panique_",
+    "colonne": [
+     "attendre dans une file sans rien faire n'est plus insupportable, ta tête peut juste tourner au ralenti"
+    ],
+    "chute": "laisse le téléphone dans ta poche la prochaine fois"
+   },
+   "hu": {
+    "nom": "ki tudsz várni egy sort",
+    "accroche": "telefon nélkül, _pánik_ _nélkül_",
+    "colonne": [
+     "sorban állni úgy, hogy nincs mit csinálni, már nem elviselhetetlen, a fejed egyszerűen pihen"
+    ],
+    "chute": "legközelebb maradjon a telefon a zsebedben"
+   },
+   "it": {
+    "nom": "riesci a fare la fila",
+    "accroche": "niente telefono, _niente panico_",
+    "colonne": [
+     "stare in fila senza fare nulla non è più insopportabile, la testa può semplicemente rallentare"
+    ],
+    "chute": "lascia il telefono in tasca la prossima volta"
+   },
+   "lv": {
+    "nom": "tu vari pagaidīt rindā",
+    "accroche": "bez telefona, bez _panikas_",
+    "colonne": [
+     "stāvēt rindā bez nekā darāma vairs nav neizturami, galva var vienkārši atpūsties"
+    ],
+    "chute": "nākamreiz atstāj telefonu kabatā"
+   },
+   "pt-BR": {
+    "nom": "você consegue esperar na fila",
+    "accroche": "sem celular, _sem_ _pânico_",
+    "colonne": [
+     "ficar numa fila sem nada pra fazer não parece mais insuportável, sua cabeça só descansa"
+    ],
+    "chute": "da próxima vez, deixe o celular no bolso"
+   },
+   "ro": {
+    "nom": "poți sta la coadă",
+    "accroche": "fără telefon, _fără panică_",
+    "colonne": [
+     "să stai la coadă fără nimic de făcut nu mai e insuportabil, mintea ta poate doar să se odihnească"
+    ],
+    "chute": "data viitoare lasă telefonul în buzunar"
+   },
+   "sr": {
+    "nom": "možeš da čekaš u redu",
+    "accroche": "bez telefona, _bez_ _panike_",
+    "colonne": [
+     "stajanje u redu bez ikakvog posla više nije nepodnošljivo, glava ti samo odmara"
+    ],
+    "chute": "sledeći put ostavi telefon u džepu"
+   },
+   "tr": {
+    "nom": "sırada bekleyebiliyorsun",
+    "accroche": "telefon yok, _panik_ _yok_",
+    "colonne": [
+     "yapacak hiçbir şey olmadan sırada beklemek artık dayanılmaz değil, kafan öylece dinlenebiliyor"
+    ],
+    "chute": "bir dahakine telefonu cebinde bırak"
    }
   },
   {
@@ -88,6 +491,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "pick one painting and count the colors"
+   },
+   "bg": {
+    "nom": "една картина те задържа",
+    "accroche": "_градина_ за _пет минути_",
+    "colonne": [
+     "можеш да стоиш пред една картина и да откриваш нови цветя, вместо да превъртиш след две секунди",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "избери една картина и преброй цветовете"
+   },
+   "cs": {
+    "nom": "obraz tě udrží",
+    "accroche": "_zahrada_ na _pět minut_",
+    "colonne": [
+     "vydržíš stát u jednoho obrazu a nacházet nové květy, místo abys po dvou vteřinách scrolloval dál",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "vyber obraz a spočítej barvy"
+   },
+   "de": {
+    "nom": "ein gemälde hält dich fest",
+    "accroche": "ein _garten_ für _fünf minuten_",
+    "colonne": [
+     "du kannst vor einem gemälde stehen und immer neue blumen finden, statt nach zwei sekunden weiterzuwischen",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "such dir ein gemälde und zähl die farben"
+   },
+   "el": {
+    "nom": "ένας πίνακας σε κρατάει",
+    "accroche": "ένας _κήπος_ για _πέντε λεπτά_",
+    "colonne": [
+     "μπορείς να μείνεις μπροστά σε έναν πίνακα και να βρίσκεις νέα λουλούδια, αντί να σκρολάρεις σε δύο δεύτερα",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "διάλεξε έναν πίνακα και μέτρα τα χρώματα"
+   },
+   "es-419": {
+    "nom": "una pintura te atrapa",
+    "accroche": "un _jardín_ por _cinco minutos_",
+    "colonne": [
+     "puedes quedarte frente a una pintura y seguir encontrando flores nuevas, en vez de deslizar a los dos segundos",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "elige una pintura y cuenta los colores"
+   },
+   "fr": {
+    "nom": "un tableau te retient",
+    "accroche": "un _jardin_ pendant _cinq minutes_",
+    "colonne": [
+     "tu peux rester devant un tableau et trouver sans cesse de nouvelles fleurs, au lieu de swiper après deux secondes",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "choisis un tableau et compte les couleurs"
+   },
+   "hu": {
+    "nom": "egy festmény leköt",
+    "accroche": "egy _kert_ _öt percre_",
+    "colonne": [
+     "egy festmény előtt állva újabb és újabb virágokat találsz, ahelyett hogy két másodperc után továbblapoznál",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "válassz egy festményt, és számold meg a színeit"
+   },
+   "it": {
+    "nom": "un dipinto ti trattiene",
+    "accroche": "un _giardino_ per _cinque minuti_",
+    "colonne": [
+     "puoi restare davanti a un dipinto e trovare sempre nuovi fiori, invece di scorrere dopo due secondi",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "scegli un dipinto e conta i colori"
+   },
+   "lv": {
+    "nom": "glezna tevi notur",
+    "accroche": "_dārzs_ uz _piecām minūtēm_",
+    "colonne": [
+     "tu vari stāvēt pie vienas gleznas un atrast arvien jaunus ziedus, nevis pāršķirt pēc divām sekundēm",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "izvēlies gleznu un saskaiti krāsas"
+   },
+   "pt-BR": {
+    "nom": "uma pintura te prende",
+    "accroche": "um _jardim_ por _cinco minutos_",
+    "colonne": [
+     "você fica diante de uma pintura e continua achando flores novas, em vez de passar adiante em dois segundos",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "escolha uma pintura e conte as cores"
+   },
+   "ro": {
+    "nom": "un tablou te ține",
+    "accroche": "o _grădină_ pentru _cinci minute_",
+    "colonne": [
+     "poți sta în fața unui tablou și să găsești mereu flori noi, în loc să dai mai departe după două secunde",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "alege un tablou și numără culorile"
+   },
+   "sr": {
+    "nom": "slika te zadrži",
+    "accroche": "_bašta_ na _pet minuta_",
+    "colonne": [
+     "možeš da stojiš ispred jedne slike i stalno nalaziš nove cvetove, umesto da posle dve sekunde skroluješ dalje",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "izaberi jednu sliku i prebroj boje"
+   },
+   "tr": {
+    "nom": "bir tablo seni tutuyor",
+    "accroche": "beş _dakikalık_ bir _bahçe_",
+    "colonne": [
+     "iki saniyede kaydırmak yerine bir tablonun önünde durup yeni çiçekler bulmaya devam edebiliyorsun",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bir tablo seç ve renkleri say"
    }
   },
   {
@@ -103,6 +623,110 @@
      "the half-done projects pile is getting smaller, and finishing something feels better than starting ten"
     ],
     "chute": "pick one small project and close it this week"
+   },
+   "bg": {
+    "nom": "довършваш започнатото",
+    "accroche": "_последното парче_ е _приятно_",
+    "colonne": [
+     "купчината недовършени проекти намалява, и да довършиш нещо е по-хубаво от това да започнеш десет"
+    ],
+    "chute": "довърши един малък проект тази седмица"
+   },
+   "cs": {
+    "nom": "dokončíš, co začneš",
+    "accroche": "_poslední dílek_ je _skvělý_",
+    "colonne": [
+     "hromada rozdělaných projektů se zmenšuje a dokončit jednu věc je lepší než začít deset"
+    ],
+    "chute": "vyber malý projekt a dokonči ho tento týden"
+   },
+   "de": {
+    "nom": "du bringst dinge zu ende",
+    "accroche": "das _letzte teil_ fühlt sich _gut_ an",
+    "colonne": [
+     "der stapel halbfertiger projekte wird kleiner, und etwas fertig zu machen fühlt sich besser an als zehn anzufangen"
+    ],
+    "chute": "ein kleines projekt, diese woche abschließen"
+   },
+   "el": {
+    "nom": "τελειώνεις ό,τι ξεκινάς",
+    "accroche": "το _τελευταίο κομμάτι_ είναι _ωραίο_",
+    "colonne": [
+     "η στοίβα με τα μισά projects μικραίνει, και το να τελειώνεις κάτι είναι καλύτερο από το να ξεκινάς δέκα"
+    ],
+    "chute": "διάλεξε ένα μικρό project και κλείσ' το αυτή τη βδομάδα"
+   },
+   "es-419": {
+    "nom": "terminas lo que empiezas",
+    "accroche": "la _última pieza_ se siente _bien_",
+    "colonne": [
+     "la pila de proyectos a medias se achica, y terminar algo se siente mejor que empezar diez"
+    ],
+    "chute": "elige un proyecto pequeño y termínalo esta semana"
+   },
+   "fr": {
+    "nom": "tu finis ce que tu commences",
+    "accroche": "la _dernière pièce_ fait du _bien_",
+    "colonne": [
+     "la pile de projets à moitié faits rétrécit, et finir quelque chose fait plus de bien qu'en commencer dix"
+    ],
+    "chute": "choisis un petit projet et termine-le cette semaine"
+   },
+   "hu": {
+    "nom": "befejezed, amit elkezdesz",
+    "accroche": "jó érzés az _utolsó darab_",
+    "colonne": [
+     "a félkész projektek kupaca egyre kisebb, és befejezni valamit jobb érzés, mint tízet elkezdeni"
+    ],
+    "chute": "válassz egy kis projektet, és zárd le a héten"
+   },
+   "it": {
+    "nom": "finisci quello che inizi",
+    "accroche": "l'_ultimo pezzo_ fa _bene_",
+    "colonne": [
+     "la pila di progetti a metà si riduce, e finire qualcosa dà più soddisfazione che iniziarne dieci"
+    ],
+    "chute": "scegli un piccolo progetto e chiudilo questa settimana"
+   },
+   "lv": {
+    "nom": "tu pabeidz iesākto",
+    "accroche": "_pēdējā_ _detaļa_ ir patīkama",
+    "colonne": [
+     "pusgatavo projektu kaudze sarūk, un pabeigt vienu lietu ir labāk nekā iesākt desmit"
+    ],
+    "chute": "izvēlies mazu projektu un pabeidz to šonedēļ"
+   },
+   "pt-BR": {
+    "nom": "você termina o que começa",
+    "accroche": "a _última peça_ é _boa_",
+    "colonne": [
+     "a pilha de projetos pela metade está diminuindo, e terminar algo é melhor que começar dez"
+    ],
+    "chute": "escolha um projeto pequeno e feche esta semana"
+   },
+   "ro": {
+    "nom": "termini ce începi",
+    "accroche": "_ultima piesă_ e _plăcută_",
+    "colonne": [
+     "teancul de proiecte neterminate se micșorează, și să termini ceva e mai bine decât să începi zece"
+    ],
+    "chute": "termină un proiect mic săptămâna asta"
+   },
+   "sr": {
+    "nom": "završavaš ono što počneš",
+    "accroche": "_poslednji deo_ prija",
+    "colonne": [
+     "gomila polovičnih projekata se smanjuje, i završiti nešto prija više nego započeti deset stvari"
+    ],
+    "chute": "izaberi jedan mali projekat i završi ga ove nedelje"
+   },
+   "tr": {
+    "nom": "başladığını bitiriyorsun",
+    "accroche": "_son parça_ _iyi_ hissettiriyor",
+    "colonne": [
+     "yarım kalan projeler azalıyor ve bir şeyi bitirmek on şeye başlamaktan daha iyi geliyor"
+    ],
+    "chute": "küçük bir proje seç ve bu hafta bitir"
    }
   }
  ],

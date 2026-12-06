@@ -2,10 +2,36 @@
  "id": "tg-056",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 calming things to do after a long day with adhd"
+  "en": "5 calming things to do after a long day with adhd",
+  "bg": "5 успокояващи неща след дълъг ден с адхд",
+  "cs": "5 uklidňujících věcí po dlouhém dni s adhd",
+  "de": "5 beruhigende dinge nach einem langen tag mit adhs",
+  "el": "5 ήρεμα πράγματα για μετά από μια κουραστική μέρα με ΔΕΠΥ",
+  "es-419": "5 cosas que calman después de un día largo con tdah",
+  "fr": "5 trucs apaisants à faire après une longue journée avec un tdah",
+  "hu": "5 megnyugtató dolog egy hosszú nap után adhd-val",
+  "it": "5 cose rilassanti da fare dopo una lunga giornata con l'adhd",
+  "lv": "5 nomierinošas lietas pēc garas dienas ar adhd",
+  "pt-BR": "5 coisas calmantes pra fazer depois de um dia longo com tdah",
+  "ro": "5 lucruri liniștitoare după o zi lungă cu adhd",
+  "sr": "5 smirujućih stvari posle dugog dana kad imaš adhd",
+  "tr": "dehb ile uzun bir günün ardından yapılacak 5 sakinleştirici şey"
  },
  "legendes": {
-  "en": "#adhd #evening #calm #brain #selfcare"
+  "en": "#adhd #evening #calm #brain #selfcare",
+  "bg": "#адхд #вечер #спокойствие #мозък #грижазасебе",
+  "cs": "#adhd #vecer #klid #mozek #peceosebe",
+  "de": "#adhs #abend #ruhe #gehirn #selfcare",
+  "el": "#δεπυ #βράδυ #ηρεμία #εγκέφαλος #αυτοφροντίδα",
+  "es-419": "#tdah #noche #calma #cerebro #autocuidado",
+  "fr": "#tdah #soirée #calme #cerveau #prendresoindesoi",
+  "hu": "#adhd #este #nyugalom #agy #öngondoskodás",
+  "it": "#adhd #sera #calma #cervello #curadisé",
+  "lv": "#adhd #vakars #miers #smadzenes #rūpesparsevi",
+  "pt-BR": "#tdah #noite #calma #cerebro #autocuidado",
+  "ro": "#adhd #seara #liniste #creier #selfcare",
+  "sr": "#adhd #veče #mir #mozak #brigaosebi",
+  "tr": "#dehb #akşam #sakinlik #beyin #özbakım"
  },
  "musique": {
   "titre": "original sound",
@@ -19,6 +45,58 @@
    "en": {
     "titre": "5 calming things to do after\na long day with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 успокояващи неща след\nдълъг ден с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 uklidňujících věcí po\ndlouhém dni s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 beruhigende dinge nach\neinem langen tag mit adhs",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 ήρεμα πράγματα μετά από\nκουραστική μέρα με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas que calman después\nde un día largo con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 trucs apaisants après\nune longue journée (tdah)",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 megnyugtató dolog egy\nhosszú nap után adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose rilassanti dopo\nuna lunga giornata con adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 nomierinošas lietas pēc\ngaras dienas ar adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas calmantes depois\nde um dia longo com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri liniștitoare după\no zi lungă cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 smirujućih stvari posle\ndugog dana uz adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "uzun bir günün ardından\n5 sakinleştirici şey",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -34,6 +112,110 @@
      "walking with nowhere to be gives your head time to sort the day, and the light slows everything down"
     ],
     "chute": "twenty minutes, no headphones"
+   },
+   "bg": {
+    "nom": "бавна разходка по залез",
+    "accroche": "остави деня _зад себе си_",
+    "colonne": [
+     "да вървиш без цел дава време на главата да подреди деня, а светлината забавя всичко"
+    ],
+    "chute": "двайсет минути, без слушалки"
+   },
+   "cs": {
+    "nom": "pomalá procházka při západu",
+    "accroche": "nech den _za_ _sebou_",
+    "colonne": [
+     "chůze bez cíle dá hlavě čas si den utřídit a světlo všechno zpomalí"
+    ],
+    "chute": "dvacet minut, bez sluchátek"
+   },
+   "de": {
+    "nom": "ein langsamer gang im abendrot",
+    "accroche": "lass den tag _hinter dir_",
+    "colonne": [
+     "ohne ziel zu gehen gibt deinem kopf zeit, den tag zu sortieren, und das licht macht alles langsamer"
+    ],
+    "chute": "zwanzig minuten, keine kopfhörer"
+   },
+   "el": {
+    "nom": "αργή βόλτα στο ηλιοβασίλεμα",
+    "accroche": "άφησε τη μέρα _πίσω σου_",
+    "colonne": [
+     "το περπάτημα χωρίς προορισμό δίνει στο μυαλό χρόνο να τακτοποιήσει τη μέρα, και το φως τα επιβραδύνει όλα"
+    ],
+    "chute": "είκοσι λεπτά, χωρίς ακουστικά"
+   },
+   "es-419": {
+    "nom": "caminar al atardecer",
+    "accroche": "deja el día _atrás_",
+    "colonne": [
+     "caminar sin prisa le da tiempo a tu cabeza para ordenar el día, y la luz lo hace todo más lento"
+    ],
+    "chute": "veinte minutos, sin audífonos"
+   },
+   "fr": {
+    "nom": "marcher au coucher du soleil",
+    "accroche": "laisse la journée _derrière toi_",
+    "colonne": [
+     "marcher sans but laisse à ta tête le temps de trier la journée, et la lumière ralentit tout"
+    ],
+    "chute": "vingt minutes, sans écouteurs"
+   },
+   "hu": {
+    "nom": "lassú séta naplementekor",
+    "accroche": "hagyd _magad mögött_ a napot",
+    "colonne": [
+     "céltalan séta közben a fejed rendezi a napot, és a fény mindent lelassít"
+    ],
+    "chute": "húsz perc, fülhallgató nélkül"
+   },
+   "it": {
+    "nom": "camminare al tramonto",
+    "accroche": "lascia la giornata _alle spalle_",
+    "colonne": [
+     "camminare senza meta dà alla testa il tempo di riordinare la giornata, e la luce rallenta tutto"
+    ],
+    "chute": "venti minuti, senza cuffie"
+   },
+   "lv": {
+    "nom": "lēna pastaiga saulrietā",
+    "accroche": "atstāj dienu _aiz_ _sevis_",
+    "colonne": [
+     "iešana bez steigas dod galvai laiku sakārtot dienu, un gaisma visu palēnina"
+    ],
+    "chute": "divdesmit minūtes, bez austiņām"
+   },
+   "pt-BR": {
+    "nom": "caminhar no pôr do sol",
+    "accroche": "deixe o dia _pra trás_",
+    "colonne": [
+     "andar sem ter pra onde ir dá tempo pra cabeça organizar o dia, e a luz desacelera tudo"
+    ],
+    "chute": "vinte minutos, sem fone"
+   },
+   "ro": {
+    "nom": "o plimbare lentă la apus",
+    "accroche": "lasă ziua _în urmă_",
+    "colonne": [
+     "să mergi fără grabă îi dă minții timp să ordoneze ziua, iar lumina încetinește totul"
+    ],
+    "chute": "douăzeci de minute, fără căști"
+   },
+   "sr": {
+    "nom": "spora šetnja u suton",
+    "accroche": "ostavi dan _iza sebe_",
+    "colonne": [
+     "šetnja bez cilja daje glavi vreme da sredi dan, a svetlo sve usporava"
+    ],
+    "chute": "dvadeset minuta, bez slušalica"
+   },
+   "tr": {
+    "nom": "gün batımında yavaş yürüyüş",
+    "accroche": "günü _arkanda_ _bırak_",
+    "colonne": [
+     "acelesi olmayan bir yürüyüş kafana günü toparlamak için zaman veriyor ve ışık her şeyi yavaşlatıyor"
+    ],
+    "chute": "yirmi dakika, kulaklıksız"
    }
   },
   {
@@ -50,6 +232,123 @@
      "i snap my bowl with the calyra app and see the protein without doing any math"
     ],
     "chute": "chicken, carrots, potatoes and broth"
+   },
+   "bg": {
+    "nom": "топла домашна супа",
+    "accroche": "вечеря като _одеяло_",
+    "colonne": [
+     "супа с пиле и зеленчуци е лесна, топла и балансирана, по-добре от това да пропуснеш вечерята в уморена вечер",
+     "снимам купата си с приложението calyra и виждам протеина без сметки"
+    ],
+    "chute": "пиле, моркови, картофи и бульон"
+   },
+   "cs": {
+    "nom": "teplá domácí polévka",
+    "accroche": "večeře jako _deka_",
+    "colonne": [
+     "polévka s kuřetem a zeleninou je snadná, teplá a vyvážená, lepší než vynechat večeři po únavném dni",
+     "fotím misku v aplikaci calyra a vidím bílkoviny bez počítání"
+    ],
+    "chute": "kuře, mrkev, brambory a vývar"
+   },
+   "de": {
+    "nom": "eine warme hausgemachte suppe",
+    "accroche": "ein abendessen wie eine _decke_",
+    "colonne": [
+     "eine suppe mit hähnchen und gemüse ist einfach, warm und ausgewogen, besser als an müden abenden nichts zu essen",
+     "ich fotografiere meine schüssel mit der calyra-app und sehe das protein ohne rechnen"
+    ],
+    "chute": "hähnchen, karotten, kartoffeln und brühe"
+   },
+   "el": {
+    "nom": "ζεστή σπιτική σούπα",
+    "accroche": "δείπνο σαν _κουβέρτα_",
+    "colonne": [
+     "μια σούπα με κοτόπουλο και λαχανικά είναι εύκολη, ζεστή και ισορροπημένη, καλύτερη από το να μη φας ένα κουρασμένο βράδυ",
+     "φωτογραφίζω το μπολ με την εφαρμογή calyra και βλέπω την πρωτεΐνη χωρίς πράξεις"
+    ],
+    "chute": "κοτόπουλο, καρότα, πατάτες και ζωμός"
+   },
+   "es-419": {
+    "nom": "una sopa casera calientita",
+    "accroche": "una cena que se siente como _cobija_",
+    "colonne": [
+     "una sopa con pollo y verduras es fácil, caliente y balanceada, mejor que saltarte la cena una noche cansada",
+     "le tomo foto a mi plato con la app calyra y veo la proteína sin hacer cuentas"
+    ],
+    "chute": "pollo, zanahoria, papa y caldo"
+   },
+   "fr": {
+    "nom": "une soupe maison bien chaude",
+    "accroche": "un dîner qui fait l'effet d'un _plaid_",
+    "colonne": [
+     "une soupe poulet légumes, c'est simple, chaud et équilibré, mieux que sauter le dîner un soir de fatigue",
+     "je prends mon bol en photo avec l'appli calyra et je vois les protéines sans faire de calcul"
+    ],
+    "chute": "poulet, carottes, pommes de terre et bouillon"
+   },
+   "hu": {
+    "nom": "meleg házi leves",
+    "accroche": "vacsora, ami olyan, mint egy _takaró_",
+    "colonne": [
+     "egy csirkés-zöldséges leves egyszerű, meleg és kiegyensúlyozott, jobb, mint fáradtan kihagyni a vacsorát",
+     "a calyra alkalmazással lefotózom a tálat, és számolás nélkül látom a fehérjét"
+    ],
+    "chute": "csirke, répa, krumpli és alaplé"
+   },
+   "it": {
+    "nom": "una zuppa calda fatta in casa",
+    "accroche": "una cena che sembra una _coperta_",
+    "colonne": [
+     "una zuppa con pollo e verdure è facile, calda ed equilibrata, meglio che saltare la cena in una sera stanca",
+     "fotografo la ciotola con l'app calyra e vedo le proteine senza fare conti"
+    ],
+    "chute": "pollo, carote, patate e brodo"
+   },
+   "lv": {
+    "nom": "silta mājas zupa",
+    "accroche": "vakariņas kā _sega_",
+    "colonne": [
+     "zupa ar vistu un dārzeņiem ir vienkārša, silta un sabalansēta, labāk nekā izlaist vakariņas nogurušā vakarā",
+     "es nofotografēju bļodu ar lietotni calyra un redzu olbaltumvielas bez rēķināšanas"
+    ],
+    "chute": "vista, burkāni, kartupeļi un buljons"
+   },
+   "pt-BR": {
+    "nom": "uma sopa caseira quentinha",
+    "accroche": "jantar que parece um _cobertor_",
+    "colonne": [
+     "uma sopa com frango e legumes é fácil, quente e equilibrada, melhor que pular o jantar cansado",
+     "eu fotografo a tigela com o app calyra e vejo a proteína sem fazer conta"
+    ],
+    "chute": "frango, cenoura, batata e caldo"
+   },
+   "ro": {
+    "nom": "o supă caldă făcută acasă",
+    "accroche": "o cină ca o _pătură_",
+    "colonne": [
+     "o supă cu pui și legume e simplă, caldă și echilibrată, mai bună decât să sari peste cină într-o seară obosită",
+     "îmi fotografiez bolul cu aplicația calyra și văd proteinele fără calcule"
+    ],
+    "chute": "pui, morcovi, cartofi și supă"
+   },
+   "sr": {
+    "nom": "topla domaća supa",
+    "accroche": "večera kao _ćebe_",
+    "colonne": [
+     "supa sa piletinom i povrćem je laka, topla i izbalansirana, bolja od preskakanja večere kad si umoran",
+     "slikam činiju aplikacijom calyra i vidim proteine bez ikakve računice"
+    ],
+    "chute": "piletina, šargarepa, krompir i supa"
+   },
+   "tr": {
+    "nom": "ev yapımı sıcak çorba",
+    "accroche": "_battaniye_ gibi _hissettiren_ akşam yemeği",
+    "colonne": [
+     "tavuklu, sebzeli bir çorba kolay, sıcak ve dengeli, yorgun bir akşam yemeği atlamaktan iyi",
+     "kasemi calyra uygulamasıyla fotoğraflıyorum ve hesap yapmadan proteini görüyorum"
+    ],
+    "chute": "tavuk, havuç, patates ve et suyu"
    }
   },
   {
@@ -65,6 +364,110 @@
      "soft, warm light in the evening is a quiet signal to slow down after a day of bright screens"
     ],
     "chute": "one lamp on, the big light off"
+   },
+   "bg": {
+    "nom": "приглуши светлината",
+    "accroche": "кажи на мозъка, че _е вечер_",
+    "colonne": [
+     "мека, топла светлина вечер е тих сигнал да забавиш след ден с ярки екрани"
+    ],
+    "chute": "една лампа, голямата светлина изключена"
+   },
+   "cs": {
+    "nom": "ztlum světla",
+    "accroche": "řekni mozku, že _je večer_",
+    "colonne": [
+     "měkké teplé světlo večer je tichý signál ke zpomalení po dni plném jasných obrazovek"
+    ],
+    "chute": "jedna lampa zapnutá, velké světlo vypnuté"
+   },
+   "de": {
+    "nom": "das licht dimmen",
+    "accroche": "sag deinem gehirn: _es ist abend_",
+    "colonne": [
+     "weiches, warmes licht am abend ist ein leises signal zum runterfahren nach einem tag voller heller bildschirme"
+    ],
+    "chute": "eine lampe an, das große licht aus"
+   },
+   "el": {
+    "nom": "χαμήλωσε τα φώτα",
+    "accroche": "πες στον εγκέφαλο _ότι είναι βράδυ_",
+    "colonne": [
+     "ένα απαλό ζεστό φως το βράδυ είναι ήσυχο σήμα να χαλαρώσεις μετά από μια μέρα με οθόνες"
+    ],
+    "chute": "μία λάμπα αναμμένη, το μεγάλο φως σβηστό"
+   },
+   "es-419": {
+    "nom": "baja las luces",
+    "accroche": "dile a tu cerebro _que ya es de noche_",
+    "colonne": [
+     "una luz cálida y suave en la noche es una señal tranquila para bajar el ritmo después de un día de pantallas"
+    ],
+    "chute": "una lámpara prendida, la luz grande apagada"
+   },
+   "fr": {
+    "nom": "baisse la lumière",
+    "accroche": "dis à ton cerveau _que c'est le soir_",
+    "colonne": [
+     "une lumière douce et chaude le soir, c'est un signal discret pour ralentir après une journée d'écrans"
+    ],
+    "chute": "une lampe allumée, le plafonnier éteint"
+   },
+   "hu": {
+    "nom": "halkítsd a fényeket",
+    "accroche": "jelezd az agyadnak, hogy _este van_",
+    "colonne": [
+     "a lágy, meleg esti fény csendes jel a lassításra egy képernyős nap után"
+    ],
+    "chute": "egy lámpa be, a nagy villany ki"
+   },
+   "it": {
+    "nom": "abbassa le luci",
+    "accroche": "di' al cervello _che è sera_",
+    "colonne": [
+     "una luce calda e soffusa la sera è un segnale tranquillo per rallentare dopo una giornata di schermi"
+    ],
+    "chute": "una lampada accesa, la luce grande spenta"
+   },
+   "lv": {
+    "nom": "pritumšo gaismu",
+    "accroche": "pasaki smadzenēm, ka _ir vakars_",
+    "colonne": [
+     "maiga, silta gaisma vakarā ir kluss signāls palēnināt tempu pēc dienas ar spilgtiem ekrāniem"
+    ],
+    "chute": "viena lampa ieslēgta, lielā gaisma izslēgta"
+   },
+   "pt-BR": {
+    "nom": "diminua as luzes",
+    "accroche": "avise o cérebro que _é noite_",
+    "colonne": [
+     "luz suave e quente à noite é um sinal calmo pra desacelerar depois de um dia de telas fortes"
+    ],
+    "chute": "um abajur aceso, a luz grande apagada"
+   },
+   "ro": {
+    "nom": "lumină mai slabă",
+    "accroche": "spune-i creierului că _e seară_",
+    "colonne": [
+     "lumina caldă și slabă seara e un semnal liniștit să încetinești după o zi de ecrane luminoase"
+    ],
+    "chute": "o lampă aprinsă, lumina mare stinsă"
+   },
+   "sr": {
+    "nom": "prigušite svetla",
+    "accroche": "reci mozgu _da je veče_",
+    "colonne": [
+     "meko, toplo svetlo uveče je tih znak da usporiš posle dana punog jakih ekrana"
+    ],
+    "chute": "jedna lampa upaljena, veliko svetlo ugašeno"
+   },
+   "tr": {
+    "nom": "ışıkları kıs",
+    "accroche": "beynine _akşam olduğunu_ söyle",
+    "colonne": [
+     "akşam yumuşak ve sıcak ışık, parlak ekranlarla geçen bir günden sonra yavaşlamak için sessiz bir işaret"
+    ],
+    "chute": "bir lamba açık, büyük ışık kapalı"
    }
   },
   {
@@ -81,6 +484,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "one painting, then lights out"
+   },
+   "bg": {
+    "nom": "картина за края на деня",
+    "accroche": "_тиха стая_, една _рамка_",
+    "colonne": [
+     "няколко минути пред картина дават на ума едно бавно нещо преди сън",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "една картина, после гасиш"
+   },
+   "cs": {
+    "nom": "obraz na konec dne",
+    "accroche": "_tichá místnost_, jeden _rám_",
+    "colonne": [
+     "pár minut nad obrazem dá mysli jednu pomalou věc, které se chytit před spaním",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden obraz, pak zhasnout"
+   },
+   "de": {
+    "nom": "ein gemälde zum tagesende",
+    "accroche": "ein _stiller raum_, ein _rahmen_",
+    "colonne": [
+     "ein paar minuten vor einem gemälde geben deinem kopf eine langsame sache vor dem schlafen",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "ein gemälde, dann licht aus"
+   },
+   "el": {
+    "nom": "ένας πίνακας για το τέλος",
+    "accroche": "ένα _ήσυχο δωμάτιο_, ένα _κάδρο_",
+    "colonne": [
+     "μερικά λεπτά μπροστά σε έναν πίνακα δίνουν στο μυαλό ένα αργό πράγμα να κρατήσει πριν τον ύπνο",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας πίνακας, μετά φώτα σβηστά"
+   },
+   "es-419": {
+    "nom": "una pintura para cerrar el día",
+    "accroche": "un _cuarto quieto_, un _marco_",
+    "colonne": [
+     "ver una pintura unos minutos le da a tu mente una sola cosa lenta que sostener antes de dormir",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una pintura, luego luces fuera"
+   },
+   "fr": {
+    "nom": "un tableau pour finir",
+    "accroche": "une _pièce calme_, un _cadre_",
+    "colonne": [
+     "regarder un tableau quelques minutes donne à ton esprit une seule chose lente à tenir avant de dormir",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un tableau, puis lumière éteinte"
+   },
+   "hu": {
+    "nom": "egy festmény a nap végén",
+    "accroche": "egy _csendes terem_, egy _keret_",
+    "colonne": [
+     "pár percig egy festményt nézni egyetlen lassú dolgot ad a fejednek alvás előtt",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy festmény, aztán villanyoltás"
+   },
+   "it": {
+    "nom": "un dipinto per chiudere",
+    "accroche": "una _stanza quieta_, una _cornice_",
+    "colonne": [
+     "guardare un dipinto per qualche minuto dà alla mente una sola cosa lenta da tenere prima di dormire",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un dipinto, poi luci spente"
+   },
+   "lv": {
+    "nom": "glezna dienas noslēgumam",
+    "accroche": "_klusa istaba_, viens _rāmis_",
+    "colonne": [
+     "dažas minūtes skatīties uz gleznu dod prātam vienu lēnu lietu, pie kā turēties pirms miega",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena glezna, tad gaisma ārā"
+   },
+   "pt-BR": {
+    "nom": "uma pintura pra fechar o dia",
+    "accroche": "uma _sala quieta_, uma _moldura_",
+    "colonne": [
+     "olhar uma pintura por alguns minutos dá à mente uma coisa lenta antes de dormir",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma pintura, depois luz apagada"
+   },
+   "ro": {
+    "nom": "un tablou la final de zi",
+    "accroche": "o _cameră liniștită_, o _ramă_",
+    "colonne": [
+     "câteva minute în fața unui tablou îi dau minții un lucru lent de ținut înainte de somn",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un tablou, apoi stingi lumina"
+   },
+   "sr": {
+    "nom": "slika za kraj dana",
+    "accroche": "_tiha soba_, jedan _ram_",
+    "colonne": [
+     "par minuta gledanja slike daje umu jednu sporu stvar pred spavanje",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedna slika, pa gasi svetlo"
+   },
+   "tr": {
+    "nom": "günü bitiren bir tablo",
+    "accroche": "_sessiz oda_, tek _çerçeve_",
+    "colonne": [
+     "birkaç dakika bir tabloya bakmak, uyumadan önce zihnine tutunacak yavaş bir şey veriyor",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir tablo, sonra ışıklar kapalı"
    }
   },
   {
@@ -96,6 +616,110 @@
      "writing three small good moments helps your brain stop replaying what went wrong today"
     ],
     "chute": "three lines, every night, same notebook"
+   },
+   "bg": {
+    "nom": "запиши три хубави неща",
+    "accroche": "завърши с _нещо хубаво_",
+    "colonne": [
+     "да запишеш три малки хубави момента помага на мозъка да спре да превърта какво се е объркало днес"
+    ],
+    "chute": "три реда, всяка вечер, същата тетрадка"
+   },
+   "cs": {
+    "nom": "napiš tři dobré věci",
+    "accroche": "skonči na _něčem dobrém_",
+    "colonne": [
+     "zapsat tři malé dobré chvíle pomáhá mozku přestat přehrávat, co dnes nevyšlo"
+    ],
+    "chute": "tři řádky každý večer, stejný sešit"
+   },
+   "de": {
+    "nom": "drei gute dinge aufschreiben",
+    "accroche": "mit _etwas gutem_ enden",
+    "colonne": [
+     "drei kleine gute momente aufzuschreiben hilft deinem gehirn, nicht mehr zu wiederholen, was heute schiefging"
+    ],
+    "chute": "drei zeilen, jeden abend, gleiches heft"
+   },
+   "el": {
+    "nom": "γράψε τρία καλά πράγματα",
+    "accroche": "τελείωσε με _κάτι καλό_",
+    "colonne": [
+     "γράφοντας τρεις μικρές καλές στιγμές ο εγκέφαλος σταματά να ξαναπαίζει ό,τι πήγε στραβά σήμερα"
+    ],
+    "chute": "τρεις γραμμές, κάθε βράδυ, το ίδιο τετράδιο"
+   },
+   "es-419": {
+    "nom": "escribe tres cosas buenas",
+    "accroche": "termina con _algo bueno_",
+    "colonne": [
+     "escribir tres pequeños momentos buenos ayuda a tu cerebro a dejar de repetir lo que salió mal hoy"
+    ],
+    "chute": "tres líneas, cada noche, la misma libreta"
+   },
+   "fr": {
+    "nom": "écris trois bonnes choses",
+    "accroche": "finis sur _quelque chose de bien_",
+    "colonne": [
+     "écrire trois petits bons moments aide ton cerveau à arrêter de rejouer ce qui a raté aujourd'hui"
+    ],
+    "chute": "trois lignes, chaque soir, le même carnet"
+   },
+   "hu": {
+    "nom": "írj le három jó dolgot",
+    "accroche": "zárj _valami jóval_",
+    "colonne": [
+     "három kis jó pillanat leírása segít, hogy az agyad ne pörgesse újra, mi ment rosszul"
+    ],
+    "chute": "három sor, minden este, ugyanaz a füzet"
+   },
+   "it": {
+    "nom": "scrivi tre cose belle",
+    "accroche": "chiudi con _qualcosa di bello_",
+    "colonne": [
+     "scrivere tre piccoli momenti belli aiuta il cervello a smettere di ripensare a ciò che è andato storto"
+    ],
+    "chute": "tre righe, ogni sera, lo stesso quaderno"
+   },
+   "lv": {
+    "nom": "uzraksti trīs labas lietas",
+    "accroche": "beidz dienu ar _kaut ko labu_",
+    "colonne": [
+     "trīs mazu labu brīžu pierakstīšana palīdz smadzenēm beigt atkārtot to, kas šodien nogāja greizi"
+    ],
+    "chute": "trīs rindas katru vakaru, tā pati klade"
+   },
+   "pt-BR": {
+    "nom": "escreva três coisas boas",
+    "accroche": "termine com _algo bom_",
+    "colonne": [
+     "escrever três pequenos momentos bons ajuda o cérebro a parar de repetir o que deu errado"
+    ],
+    "chute": "três linhas, toda noite, o mesmo caderno"
+   },
+   "ro": {
+    "nom": "scrie trei lucruri bune",
+    "accroche": "termină cu _ceva bun_",
+    "colonne": [
+     "să scrii trei momente bune mici îl ajută pe creier să nu mai repete ce a mers prost azi"
+    ],
+    "chute": "trei rânduri, în fiecare seară, același caiet"
+   },
+   "sr": {
+    "nom": "zapiši tri dobre stvari",
+    "accroche": "završi na _nečemu dobrom_",
+    "colonne": [
+     "zapisivanje tri mala dobra trenutka pomaže mozgu da ne vrti ono što je pošlo naopako"
+    ],
+    "chute": "tri reda, svako veče, ista sveska"
+   },
+   "tr": {
+    "nom": "üç güzel şey yaz",
+    "accroche": "günü _güzel bir şeyle_ bitir",
+    "colonne": [
+     "üç küçük güzel anı yazmak, beyninin bugün yanlış gidenleri tekrar oynatmasını durduruyor"
+    ],
+    "chute": "her gece üç satır, aynı defter"
    }
   }
  ],

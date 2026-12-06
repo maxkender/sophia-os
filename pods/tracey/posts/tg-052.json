@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "81af0e20-c870-4efc-a923-7ee3d3af85a1",
  "titre": {
-  "en": "10/10 sports that actually work if you have adhd"
+  "en": "10/10 sports that actually work if you have adhd",
+  "bg": "10/10 спорта, които наистина работят, ако имаш адхд",
+  "cs": "10/10 sportů, co fakt fungují s adhd",
+  "de": "10/10 sportarten, die wirklich funktionieren, wenn du adhs hast",
+  "el": "10/10 αθλήματα που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 deportes que sí funcionan si tienes tdah",
+  "fr": "10/10 sports qui marchent vraiment quand on a un tdah",
+  "hu": "10/10 sport, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 sport che funzionano davvero se hai l'adhd",
+  "lv": "10/10 sporta veidi, kas tiešām der, ja tev ir adhd",
+  "pt-BR": "10/10 esportes que realmente funcionam se você tem tdah",
+  "ro": "10/10 sporturi care chiar funcționează dacă ai adhd",
+  "sr": "10/10 sportova koji stvarno pomažu ako imaš adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan sporlar"
  },
  "legendes": {
-  "en": "#adhd #sports #focus #brain #selfimprovement"
+  "en": "#adhd #sports #focus #brain #selfimprovement",
+  "bg": "#адхд #спорт #фокус #мозък #самоусъвършенстване",
+  "cs": "#adhd #sport #fokus #mozek #seberozvoj",
+  "de": "#adhs #sport #fokus #gehirn #selbstverbesserung",
+  "el": "#δεπυ #αθλητισμός #συγκέντρωση #εγκέφαλος #αυτοβελτίωση",
+  "es-419": "#tdah #deportes #enfoque #cerebro #crecimientopersonal",
+  "fr": "#tdah #sport #concentration #cerveau #developpementpersonnel",
+  "hu": "#adhd #sport #fókusz #agy #önfejlesztés",
+  "it": "#adhd #sport #concentrazione #cervello #crescitapersonale",
+  "lv": "#adhd #sports #fokuss #smadzenes #pašattīstība",
+  "pt-BR": "#tdah #esportes #foco #cerebro #autodesenvolvimento",
+  "ro": "#adhd #sport #focus #creier #dezvoltarepersonală",
+  "sr": "#adhd #sport #fokus #mozak #samorazvoj",
+  "tr": "#dehb #spor #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -26,6 +52,58 @@
    "en": {
     "titre": "10/10 sports that actually\nwork if you have adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 спорта, които наистина\nработят, ако имаш адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 sportů, co fakt\nfungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 sportarten, die wirklich\nfunktionieren, wenn du adhs hast",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 αθλήματα που πραγματικά\nδουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 deportes que sí funcionan\nsi tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 sports qui marchent\nvraiment quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 sport, ami tényleg\nműködik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 sport che funzionano\ndavvero se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 sporta veidi, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 esportes que realmente\nfuncionam se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 sporturi care chiar\nfuncționează dacă ai adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 sportova koji stvarno\npomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan sporlar",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -41,6 +119,110 @@
      "four walls, one ball and no time to think about anything else, a busy brain finally gets quiet"
     ],
     "chute": "most sports centers rent a court for an hour"
+   },
+   "bg": {
+    "nom": "скуош",
+    "accroche": "топката се връща _по-бързо_ всеки _път_",
+    "colonne": [
+     "четири стени, една топка и никакво време да мислиш за друго, натовареният мозък най-сетне утихва"
+    ],
+    "chute": "повечето спортни центрове дават корт под наем на час"
+   },
+   "cs": {
+    "nom": "squash",
+    "accroche": "míček se vrací _pořád_ _rychleji_",
+    "colonne": [
+     "čtyři stěny, jeden míček a žádný čas myslet na nic jiného, zaneprázdněný mozek se konečně ztiší"
+    ],
+    "chute": "většina sportovních center pronajímá kurt na hodinu"
+   },
+   "de": {
+    "nom": "squash",
+    "accroche": "der ball kommt _schneller_ jedes _mal_",
+    "colonne": [
+     "vier wände, ein ball und keine zeit, an etwas anderes zu denken, ein voller kopf wird endlich still"
+    ],
+    "chute": "die meisten sportzentren vermieten einen court pro stunde"
+   },
+   "el": {
+    "nom": "σκουός",
+    "accroche": "η μπάλα γυρνά _πιο γρήγορα_ κάθε _φορά_",
+    "colonne": [
+     "τέσσερις τοίχοι, μία μπάλα και καθόλου χρόνος για άλλες σκέψεις, ένα ανήσυχο μυαλό επιτέλους ηρεμεί"
+    ],
+    "chute": "τα περισσότερα κέντρα νοικιάζουν γήπεδο με την ώρα"
+   },
+   "es-419": {
+    "nom": "squash",
+    "accroche": "la pelota vuelve _más rápido_ cada _vez_",
+    "colonne": [
+     "cuatro paredes, una pelota y cero tiempo para pensar en otra cosa, un cerebro inquieto por fin se calma"
+    ],
+    "chute": "casi todos los centros rentan una cancha por hora"
+   },
+   "fr": {
+    "nom": "le squash",
+    "accroche": "la balle revient _plus vite_ à chaque _fois_",
+    "colonne": [
+     "quatre murs, une balle et pas le temps de penser à autre chose, un cerveau agité se calme enfin"
+    ],
+    "chute": "la plupart des salles louent un court à l'heure"
+   },
+   "hu": {
+    "nom": "squash",
+    "accroche": "a labda _minden_ _ütésre_ gyorsabb",
+    "colonne": [
+     "négy fal, egy labda, és nincs idő másra gondolni: a zsúfolt agy végre elcsendesedik"
+    ],
+    "chute": "a legtöbb sportközpontban órára bérelhető pálya"
+   },
+   "it": {
+    "nom": "squash",
+    "accroche": "la palla torna _più veloce_ ogni _volta_",
+    "colonne": [
+     "quattro muri, una palla e nessun tempo per pensare ad altro, un cervello agitato finalmente si calma"
+    ],
+    "chute": "quasi tutti i centri affittano un campo a ore"
+   },
+   "lv": {
+    "nom": "skvošs",
+    "accroche": "bumba atlec _arvien_ _ātrāk_",
+    "colonne": [
+     "četras sienas, viena bumba un nav laika domāt par ko citu, aizņemtas smadzenes beidzot nomierinās"
+    ],
+    "chute": "lielākā daļa sporta centru iznomā laukumu uz stundu"
+   },
+   "pt-BR": {
+    "nom": "squash",
+    "accroche": "a bola volta _mais rápida_ toda _vez_",
+    "colonne": [
+     "quatro paredes, uma bola e nenhum tempo pra pensar em outra coisa, um cérebro agitado finalmente silencia"
+    ],
+    "chute": "a maioria dos centros esportivos aluga quadra por hora"
+   },
+   "ro": {
+    "nom": "squash",
+    "accroche": "mingea vine _mai repede_ de fiecare _dată_",
+    "colonne": [
+     "patru pereți, o minge și niciun timp să te gândești la altceva, un creier agitat se liniștește în sfârșit"
+    ],
+    "chute": "majoritatea centrelor sportive închiriază un teren pe oră"
+   },
+   "sr": {
+    "nom": "skvoš",
+    "accroche": "loptica se vraća _brže_ _svaki_ put",
+    "colonne": [
+     "četiri zida, jedna loptica i nema vremena za druge misli, prenatrpan mozak konačno utihne"
+    ],
+    "chute": "većina sportskih centara iznajmljuje teren na sat"
+   },
+   "tr": {
+    "nom": "squash",
+    "accroche": "top her seferinde _daha hızlı_ _dönüyor_",
+    "colonne": [
+     "dört duvar, bir top ve başka bir şey düşünmeye zaman yok, meşgul bir beyin sonunda susuyor"
+    ],
+    "chute": "çoğu spor merkezi saatlik kort kiralıyor"
    }
   },
   {
@@ -57,6 +239,123 @@
      "i check my snack with the calyra app to see the carbs before a game"
     ],
     "chute": "a bowl of kiwi and a glass of water"
+   },
+   "bg": {
+    "nom": "снак преди мача",
+    "accroche": "_енергия_ без _тежест_",
+    "colonne": [
+     "лек снак с естествена захар час преди игра ти дава енергия, без да те забавя",
+     "проверявам снака си с приложението calyra, за да видя въглехидратите преди мач"
+    ],
+    "chute": "купа киви и чаша вода"
+   },
+   "cs": {
+    "nom": "svačina před zápasem",
+    "accroche": "_energie_ bez _těžkosti_",
+    "colonne": [
+     "lehká svačina s přírodním cukrem hodinu před hrou ti dá energii a nezpomalí tě",
+     "před zápasem si v aplikaci calyra kontroluju sacharidy ve svačině"
+    ],
+    "chute": "miska kiwi a sklenice vody"
+   },
+   "de": {
+    "nom": "ein snack vor dem spiel",
+    "accroche": "_energie_ ohne _schwere_",
+    "colonne": [
+     "ein leichter snack mit natürlichem zucker eine stunde vor dem spiel gibt dir energie, ohne dich auszubremsen",
+     "ich prüfe meinen snack mit der calyra-app, um die kohlenhydrate vor dem spiel zu sehen"
+    ],
+    "chute": "eine schüssel kiwi und ein glas wasser"
+   },
+   "el": {
+    "nom": "σνακ πριν τον αγώνα",
+    "accroche": "_ενέργεια_ χωρίς _βάρος_",
+    "colonne": [
+     "ένα ελαφρύ σνακ με φυσική ζάχαρη μία ώρα πριν παίξεις δίνει ενέργεια χωρίς να σε κόβει",
+     "ελέγχω το σνακ με την εφαρμογή calyra για να δω τους υδατάνθρακες πριν τον αγώνα"
+    ],
+    "chute": "ένα μπολ ακτινίδια και ένα ποτήρι νερό"
+   },
+   "es-419": {
+    "nom": "un snack antes del partido",
+    "accroche": "_energía_ sin sentirte _pesado_",
+    "colonne": [
+     "un snack ligero con azúcar natural una hora antes de jugar te da energía sin frenarte",
+     "reviso mi snack con la app calyra para ver los carbos antes de un partido"
+    ],
+    "chute": "un bowl de kiwi y un vaso de agua"
+   },
+   "fr": {
+    "nom": "un en-cas avant le match",
+    "accroche": "de l'_énergie_ sans se sentir _lourd_",
+    "colonne": [
+     "un en-cas léger avec du sucre naturel une heure avant de jouer donne de l'énergie sans te ralentir",
+     "je vérifie mon en-cas avec l'appli calyra pour voir les glucides avant un match"
+    ],
+    "chute": "un bol de kiwis et un verre d'eau"
+   },
+   "hu": {
+    "nom": "meccs előtti nasi",
+    "accroche": "_energia_ _nehézség_ nélkül",
+    "colonne": [
+     "egy könnyű, természetes cukros nasi egy órával játék előtt energiát ad, de nem lassít le",
+     "a calyra alkalmazással megnézem a nasim szénhidrátját meccs előtt"
+    ],
+    "chute": "egy tál kivi és egy pohár víz"
+   },
+   "it": {
+    "nom": "uno spuntino pre-partita",
+    "accroche": "_energia_ senza sentirsi _pesanti_",
+    "colonne": [
+     "uno spuntino leggero con zuccheri naturali un'ora prima di giocare dà energia senza rallentarti",
+     "controllo lo spuntino con l'app calyra per vedere i carboidrati prima di una partita"
+    ],
+    "chute": "una ciotola di kiwi e un bicchiere d'acqua"
+   },
+   "lv": {
+    "nom": "uzkoda pirms spēles",
+    "accroche": "_enerģija_ bez _smaguma_",
+    "colonne": [
+     "viegla uzkoda ar dabīgo cukuru stundu pirms spēles dod enerģiju un nebremzē",
+     "pirms spēles es pārbaudu uzkodas ogļhidrātus ar lietotni calyra"
+    ],
+    "chute": "bļoda kivi un glāze ūdens"
+   },
+   "pt-BR": {
+    "nom": "um lanche antes do jogo",
+    "accroche": "_energia_ sem ficar _pesado_",
+    "colonne": [
+     "um lanche leve com açúcar natural uma hora antes de jogar dá energia sem te deixar lento",
+     "eu confiro meu lanche com o app calyra pra ver os carboidratos antes do jogo"
+    ],
+    "chute": "uma tigela de kiwi e um copo d'água"
+   },
+   "ro": {
+    "nom": "o gustare înainte de meci",
+    "accroche": "_energie_ fără _greutate_",
+    "colonne": [
+     "o gustare ușoară cu zahăr natural cu o oră înainte de joc îți dă energie fără să te încetinească",
+     "îmi verific gustarea cu aplicația calyra ca să văd carbohidrații înainte de meci"
+    ],
+    "chute": "un bol de kiwi și un pahar cu apă"
+   },
+   "sr": {
+    "nom": "užina pre utakmice",
+    "accroche": "_energija_ bez _težine_",
+    "colonne": [
+     "laka užina sa prirodnim šećerom sat pre igre daje energiju, a ne usporava te",
+     "proverim užinu aplikacijom calyra da vidim ugljene hidrate pre utakmice"
+    ],
+    "chute": "činija kivija i čaša vode"
+   },
+   "tr": {
+    "nom": "maç öncesi atıştırmalık",
+    "accroche": "_ağırlaştırmayan_ _enerji_",
+    "colonne": [
+     "oynamadan bir saat önce doğal şekerli hafif bir atıştırmalık seni yavaşlatmadan enerji veriyor",
+     "maçtan önce atıştırmalığımın karbonhidratına calyra uygulamasıyla bakıyorum"
+    ],
+    "chute": "bir kase kivi ve bir bardak su"
    }
   },
   {
@@ -72,6 +371,110 @@
      "each route is a short problem to solve with your hands, and you see right away if you cracked it"
     ],
     "chute": "most gyms rent shoes and give a free intro"
+   },
+   "bg": {
+    "nom": "боулдъринг",
+    "accroche": "всяка стена е _пъзел_",
+    "colonne": [
+     "всеки маршрут е кратка задача за ръцете ти, и веднага виждаш дали си я решил"
+    ],
+    "chute": "повечето зали дават обувки и безплатно въведение"
+   },
+   "cs": {
+    "nom": "bouldering",
+    "accroche": "každá stěna je _hádanka_",
+    "colonne": [
+     "každá cesta je krátký problém, který řešíš rukama, a hned vidíš, jestli jsi ho rozlouskl"
+    ],
+    "chute": "většina stěn půjčí boty a dá úvodní lekci zdarma"
+   },
+   "de": {
+    "nom": "bouldern",
+    "accroche": "jede wand ist ein _rätsel_",
+    "colonne": [
+     "jede route ist ein kurzes problem für deine hände, und du siehst sofort, ob du es gelöst hast"
+    ],
+    "chute": "die meisten hallen verleihen schuhe und geben eine gratis-einführung"
+   },
+   "el": {
+    "nom": "μπόλντερινγκ",
+    "accroche": "κάθε τοίχος είναι _παζλ_",
+    "colonne": [
+     "κάθε διαδρομή είναι ένα μικρό πρόβλημα που λύνεις με τα χέρια, και βλέπεις αμέσως αν τα κατάφερες"
+    ],
+    "chute": "τα περισσότερα γυμναστήρια νοικιάζουν παπούτσια με δωρεάν γνωριμία"
+   },
+   "es-419": {
+    "nom": "boulder",
+    "accroche": "cada muro es un _rompecabezas_",
+    "colonne": [
+     "cada ruta es un problema corto que resuelves con las manos, y ves al instante si lo lograste"
+    ],
+    "chute": "casi todos los gimnasios rentan zapatos y dan una intro gratis"
+   },
+   "fr": {
+    "nom": "le bloc",
+    "accroche": "chaque mur est un _puzzle_",
+    "colonne": [
+     "chaque voie est un petit problème à résoudre avec tes mains, et tu vois tout de suite si tu l'as réussi"
+    ],
+    "chute": "la plupart des salles louent les chaussons et offrent une initiation"
+   },
+   "hu": {
+    "nom": "boulderezés",
+    "accroche": "minden fal egy _fejtörő_",
+    "colonne": [
+     "minden útvonal egy rövid feladat, amit a kezeddel oldasz meg, és azonnal látod, sikerült-e"
+    ],
+    "chute": "a legtöbb teremben bérelhető cipő és ingyenes bevezető"
+   },
+   "it": {
+    "nom": "bouldering",
+    "accroche": "ogni parete è un _puzzle_",
+    "colonne": [
+     "ogni via è un piccolo problema da risolvere con le mani, e vedi subito se l'hai risolto"
+    ],
+    "chute": "quasi tutte le palestre noleggiano le scarpette e offrono una prova"
+   },
+   "lv": {
+    "nom": "boulderings",
+    "accroche": "katra siena ir _mīkla_",
+    "colonne": [
+     "katrs maršruts ir īsa problēma, ko risini ar rokām, un uzreiz redzi, vai tev izdevās"
+    ],
+    "chute": "lielākā daļa zāļu iznomā apavus un dod bezmaksas ievadu"
+   },
+   "pt-BR": {
+    "nom": "boulder",
+    "accroche": "cada parede é um _quebra-cabeça_",
+    "colonne": [
+     "cada via é um problema curto pra resolver com as mãos, e você vê na hora se conseguiu"
+    ],
+    "chute": "a maioria das academias aluga sapatilha e dá aula grátis"
+   },
+   "ro": {
+    "nom": "bouldering",
+    "accroche": "fiecare perete e un _puzzle_",
+    "colonne": [
+     "fiecare traseu e o problemă scurtă pentru mâinile tale, și vezi imediat dacă ai rezolvat-o"
+    ],
+    "chute": "majoritatea sălilor închiriază pantofi și oferă o inițiere gratuită"
+   },
+   "sr": {
+    "nom": "bouldering",
+    "accroche": "svaki zid je _zagonetka_",
+    "colonne": [
+     "svaka ruta je kratak zadatak koji rešavaš rukama, i odmah vidiš da li si ga rešio"
+    ],
+    "chute": "većina sala iznajmljuje patike i daje besplatan uvod"
+   },
+   "tr": {
+    "nom": "bouldering",
+    "accroche": "her duvar bir _bulmaca_",
+    "colonne": [
+     "her rota ellerinle çözdüğün kısa bir problem, çözüp çözmediğini hemen görüyorsun"
+    ],
+    "chute": "çoğu salon ayakkabı kiralıyor ve ücretsiz tanıtım yapıyor"
    }
   },
   {
@@ -88,6 +491,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "look at one statue and find where the weight is"
+   },
+   "bg": {
+    "nom": "спортисти в старата скулптура",
+    "accroche": "първите _спортни снимки_",
+    "colonne": [
+     "древните скулптори изучавали как тялото се движи и почива, и внимателното гледане тренира окото като бавен повтор",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "погледни една статуя и открий къде е тежестта"
+   },
+   "cs": {
+    "nom": "sportovci ve starém sochařství",
+    "accroche": "první _sportovní_ _fotky_",
+    "colonne": [
+     "antičtí sochaři studovali, jak se těla hýbou a odpočívají, a pozorný pohled trénuje oko jako pomalý záznam",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "podívej se na sochu a najdi, kde je váha"
+   },
+   "de": {
+    "nom": "sportler in alten skulpturen",
+    "accroche": "die ersten _sportfotos_",
+    "colonne": [
+     "antike bildhauer studierten, wie körper sich bewegen und ruhen, und genaues hinsehen trainiert dein auge wie eine zeitlupe",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "schau eine statue an und finde, wo das gewicht liegt"
+   },
+   "el": {
+    "nom": "αθλητές στην αρχαία γλυπτική",
+    "accroche": "οι πρώτες _αθλητικές φωτογραφίες_",
+    "colonne": [
+     "οι αρχαίοι γλύπτες μελετούσαν πώς κινείται και ξεκουράζεται ένα σώμα, και η προσεκτική ματιά εκπαιδεύει το μάτι σαν αργό ριπλέι",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κοίτα ένα άγαλμα και βρες πού πέφτει το βάρος"
+   },
+   "es-419": {
+    "nom": "atletas en escultura antigua",
+    "accroche": "las primeras _fotos deportivas_",
+    "colonne": [
+     "los escultores antiguos estudiaban cómo se mueve y descansa un cuerpo, y mirar de cerca entrena tu ojo como una repetición lenta",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "mira una estatua y encuentra dónde está el peso"
+   },
+   "fr": {
+    "nom": "la sculpture antique sportive",
+    "accroche": "les premières _photos de sport_",
+    "colonne": [
+     "les sculpteurs antiques étudiaient comment un corps bouge et se repose, et regarder de près entraîne ton œil comme un ralenti",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "regarde une statue et trouve où tombe le poids"
+   },
+   "hu": {
+    "nom": "sportolók az ókori szobrokon",
+    "accroche": "az első _sportfotók_",
+    "colonne": [
+     "az ókori szobrászok tanulmányozták, hogyan mozog és pihen a test, és a részletek lassított visszajátszásként edzik a szemed",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "nézz meg egy szobrot, és keresd meg, hol a súlypontja"
+   },
+   "it": {
+    "nom": "atleti nella scultura antica",
+    "accroche": "le prime _foto sportive_",
+    "colonne": [
+     "gli scultori antichi studiavano come un corpo si muove e riposa, e guardare da vicino allena l'occhio come un replay lento",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "guarda una statua e trova dove cade il peso"
+   },
+   "lv": {
+    "nom": "sportisti senās skulptūrās",
+    "accroche": "pirmās _sporta_ _fotogrāfijas_",
+    "colonne": [
+     "senie tēlnieki pētīja, kā ķermenis kustas un atpūšas, un vērīgs skats trenē aci kā lēns atkārtojums",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "apskati statuju un atrodi, kur ir svars"
+   },
+   "pt-BR": {
+    "nom": "atletas na escultura antiga",
+    "accroche": "as primeiras _fotos_ de _esporte_",
+    "colonne": [
+     "escultores antigos estudavam como o corpo se move e descansa, e olhar de perto treina o olho como um replay lento",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "olhe uma estátua e descubra onde está o peso"
+   },
+   "ro": {
+    "nom": "sportivi în sculptura veche",
+    "accroche": "primele _poze sportive_",
+    "colonne": [
+     "sculptorii antici studiau cum se mișcă și se odihnește corpul, iar privitul atent îți antrenează ochiul ca un reluat lent",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "privește o statuie și găsește unde e greutatea"
+   },
+   "sr": {
+    "nom": "sportisti u staroj skulpturi",
+    "accroche": "prve _sportske_ _fotografije_",
+    "colonne": [
+     "antički vajari su proučavali kako se telo kreće i odmara, a pažljivo gledanje trenira oko kao usporen snimak",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "pogledaj jednu statuu i nađi gde joj je težina"
+   },
+   "tr": {
+    "nom": "eski heykellerde sporcular",
+    "accroche": "ilk _spor_ _fotoğrafları_",
+    "colonne": [
+     "antik heykeltıraşlar bedenlerin nasıl hareket edip dinlendiğini inceledi, yakından bakmak gözünü ağır çekim tekrar gibi eğitiyor",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir heykele bak, ağırlığın nerede olduğunu bul"
    }
   },
   {
@@ -103,6 +623,110 @@
      "it's fast, social and full of quick decisions, and the disc keeps everyone moving the whole game"
     ],
     "chute": "look for a pickup game in a park near you"
+   },
+   "bg": {
+    "nom": "ултимейт фризби",
+    "accroche": "без съдия, _само_ _тичане_",
+    "colonne": [
+     "бързо е, социално и пълно с бързи решения, а дискът държи всички в движение целия мач"
+    ],
+    "chute": "потърси свободна игра в парк близо до теб"
+   },
+   "cs": {
+    "nom": "ultimate frisbee",
+    "accroche": "bez rozhodčího, _pořád_ _běh_",
+    "colonne": [
+     "je rychlé, společenské a plné rychlých rozhodnutí, disk drží všechny v pohybu celou hru"
+    ],
+    "chute": "najdi si hru v parku poblíž"
+   },
+   "de": {
+    "nom": "ultimate frisbee",
+    "accroche": "kein schiri, _nur_ _laufen_",
+    "colonne": [
+     "es ist schnell, gesellig und voller schneller entscheidungen, und die scheibe hält alle das ganze spiel in bewegung"
+    ],
+    "chute": "such ein offenes spiel in einem park in deiner nähe"
+   },
+   "el": {
+    "nom": "άλτιμετ φρίσμπι",
+    "accroche": "χωρίς διαιτητή, _μόνο_ _τρέξιμο_",
+    "colonne": [
+     "είναι γρήγορο, ομαδικό και γεμάτο γρήγορες αποφάσεις, και ο δίσκος κρατά όλους σε κίνηση όλο το παιχνίδι"
+    ],
+    "chute": "ψάξε ένα ανοιχτό παιχνίδι σε πάρκο κοντά σου"
+   },
+   "es-419": {
+    "nom": "ultimate frisbee",
+    "accroche": "sin árbitro, _pura_ _carrera_",
+    "colonne": [
+     "es rápido, en equipo y lleno de decisiones veloces, y el disco mantiene a todos moviéndose todo el partido"
+    ],
+    "chute": "busca un partido abierto en un parque cerca"
+   },
+   "fr": {
+    "nom": "l'ultimate frisbee",
+    "accroche": "pas d'arbitre, _que_ de la _course_",
+    "colonne": [
+     "c'est rapide, collectif et plein de décisions éclair, et le disque fait bouger tout le monde tout le match"
+    ],
+    "chute": "cherche une partie libre dans un parc près de chez toi"
+   },
+   "hu": {
+    "nom": "ultimate frisbee",
+    "accroche": "nincs bíró, _csak_ _futás_",
+    "colonne": [
+     "gyors, társasági és tele van villámdöntésekkel, a korong egész meccsen mozgásban tart mindenkit"
+    ],
+    "chute": "keress egy nyílt játékot egy közeli parkban"
+   },
+   "it": {
+    "nom": "ultimate frisbee",
+    "accroche": "niente arbitro, _solo_ _corsa_",
+    "colonne": [
+     "è veloce, di gruppo e pieno di decisioni rapide, e il disco tiene tutti in movimento per tutta la partita"
+    ],
+    "chute": "cerca una partita libera in un parco vicino a te"
+   },
+   "lv": {
+    "nom": "ultimate frisbijs",
+    "accroche": "bez tiesneša, _tikai_ _skriešana_",
+    "colonne": [
+     "tas ir ātrs, sabiedrisks un pilns ar ātriem lēmumiem, un disks visus tur kustībā visu spēli"
+    ],
+    "chute": "meklē spēli parkā netālu no tevis"
+   },
+   "pt-BR": {
+    "nom": "ultimate frisbee",
+    "accroche": "sem juiz, _só_ _corrida_",
+    "colonne": [
+     "é rápido, social e cheio de decisões rápidas, e o disco mantém todo mundo em movimento o jogo inteiro"
+    ],
+    "chute": "procure um jogo aberto num parque perto de você"
+   },
+   "ro": {
+    "nom": "ultimate frisbee",
+    "accroche": "fără arbitru, _doar_ _alergare_",
+    "colonne": [
+     "e rapid, social și plin de decizii rapide, iar discul îi ține pe toți în mișcare tot jocul"
+    ],
+    "chute": "caută un joc deschis într-un parc din apropiere"
+   },
+   "sr": {
+    "nom": "altimet frizbi",
+    "accroche": "bez sudije, _samo_ _trčanje_",
+    "colonne": [
+     "brz je, društven i pun brzih odluka, a disk drži sve u pokretu celu utakmicu"
+    ],
+    "chute": "potraži slobodnu igru u parku blizu sebe"
+   },
+   "tr": {
+    "nom": "ultimate frizbi",
+    "accroche": "hakem yok, _hep_ _koşu_",
+    "colonne": [
+     "hızlı, sosyal ve hızlı kararlarla dolu, disk herkesi maç boyunca hareket ettiriyor"
+    ],
+    "chute": "yakınındaki parkta bir oyun ara"
    }
   }
  ],

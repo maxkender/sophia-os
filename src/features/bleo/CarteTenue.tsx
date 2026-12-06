@@ -430,7 +430,7 @@ function TableauTenue({ labels, d, admin, ouvrir }: { labels: LabelTenue[]; d: T
 }
 
 /**
- * BLEO, tenue des labels (0981, rapport 2026-12-06-v2-labels-anciens §8) : chaque label mixte ou d'import,
+ * BLEO, tenue des labels (0983, rapport 2026-12-06-v2-labels-anciens §8) : chaque label mixte ou d'import,
  * vu après le tirage de 14 h. Ce qui reste de 10 k neufs à J+3 … J+21, les tests en stock, les imports, le plan
  * de demain et le prochain mur. Rien ne part seul : « ouvrir les vieux imports » et « plan B » sont des boutons
  * de l'admin, avec confirmation.

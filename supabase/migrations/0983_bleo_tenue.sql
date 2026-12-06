@@ -1,4 +1,4 @@
--- 0981 : la tenue des labels (carte « Tenue des labels » de /admin/bleo/tableau).
+-- 0983 : la tenue des labels (carte « Tenue des labels » de /admin/bleo/tableau).
 --
 -- Spec : analyse/rapports/2026-12-06-v2-labels-anciens.md §8 (piste P95), go de Max le 6/12.
 -- Décision de Max : RIEN NE SE FAIT SEUL. La règle calcule et affiche ; chaque action est une
@@ -74,7 +74,7 @@ create table if not exists public.bleo_tenue_jours (
 );
 create index if not exists bleo_tenue_jours_label_idx on public.bleo_tenue_jours (label_id, jour desc);
 comment on table public.bleo_tenue_jours is
-  'Tenue des labels (0981), une ligne par label et par jour de plan : R (récolte), T (tests), F (flux d''imports), état. Remplie par bleo_tenue_calculer après le tirage.';
+  'Tenue des labels (0983), une ligne par label et par jour de plan : R (récolte), T (tests), F (flux d''imports), état. Remplie par bleo_tenue_calculer après le tirage.';
 
 create table if not exists public.bleo_plans_b (
   id uuid primary key default gen_random_uuid(),
@@ -94,7 +94,7 @@ create table if not exists public.bleo_plans_b (
 );
 create unique index if not exists bleo_plans_b_un_en_cours on public.bleo_plans_b (label_id) where statut = 'en_cours';
 comment on table public.bleo_plans_b is
-  'Plans B de la tenue des labels (0981) : un label de secours ajouté à la moitié des comptes d''un label rouge, l''autre moitié en témoin. Lancés et clos par l''admin.';
+  'Plans B de la tenue des labels (0983) : un label de secours ajouté à la moitié des comptes d''un label rouge, l''autre moitié en témoin. Lancés et clos par l''admin.';
 
 create table if not exists public.bleo_tenue_journal (
   id bigint generated always as identity primary key,
@@ -104,7 +104,7 @@ create table if not exists public.bleo_tenue_journal (
   label_id uuid references public.labels(id) on delete set null,
   details jsonb not null default '{}'::jsonb
 );
-comment on table public.bleo_tenue_journal is 'Les gestes de la tenue des labels (0981) : vieux imports ouverts ou fermés, plans B lancés ou clos.';
+comment on table public.bleo_tenue_journal is 'Les gestes de la tenue des labels (0983) : vieux imports ouverts ou fermés, plans B lancés ou clos.';
 
 alter table public.bleo_tenue_jours enable row level security;
 alter table public.bleo_plans_b enable row level security;
@@ -283,7 +283,7 @@ end;
 $function$;
 
 comment on function public.bleo_tenue_calculer(uuid) is
-  'Tenue des labels (0981) : calcule R, T, F et l''état de chaque label mixte ou d''import pour le plan donné (par défaut le dernier plan fini sans erreur) et les écrit dans bleo_tenue_jours. Ne touche à rien d''autre.';
+  'Tenue des labels (0983) : calcule R, T, F et l''état de chaque label mixte ou d''import pour le plan donné (par défaut le dernier plan fini sans erreur) et les écrit dans bleo_tenue_jours. Ne touche à rien d''autre.';
 
 -- Après le tirage de 14 h (heure de Paris) : une fois par plan.
 create or replace function public.bleo_tenue_cron()
@@ -401,7 +401,7 @@ end;
 $function$;
 
 comment on function public.bleo_tenue(integer) is
-  'Tenue des labels (0981), pour la carte de /admin/bleo/tableau : le dernier calcul, l''état et depuis combien de jours, la frise, les imports, le plan B en cours et son résultat. Lecture seule, admins.';
+  'Tenue des labels (0983), pour la carte de /admin/bleo/tableau : le dernier calcul, l''état et depuis combien de jours, la frise, les imports, le plan B en cours et son résultat. Lecture seule, admins.';
 
 -- 5. Bouton : ouvrir ou refermer les vieux imports d'un label.
 create or replace function public.bleo_tenue_vieux_imports(p_label uuid, p_ouvrir boolean)
@@ -468,7 +468,7 @@ end;
 $function$;
 
 comment on function public.bleo_tenue_vieux_imports(uuid, boolean) is
-  'Tenue des labels (0981), bouton de l''admin : ouvre la file à juger du label aux imports jusqu''à tenue.vieux_imports_jours (60) jours, ou referme ce que ce bouton a ouvert. Noté dans bleo_tenue_journal. Pris au tirage suivant.';
+  'Tenue des labels (0983), bouton de l''admin : ouvre la file à juger du label aux imports jusqu''à tenue.vieux_imports_jours (60) jours, ou referme ce que ce bouton a ouvert. Noté dans bleo_tenue_journal. Pris au tirage suivant.';
 
 -- 6. Bouton : lancer un plan B.
 create or replace function public.bleo_plan_b_lancer(p_label uuid, p_secours uuid, p_note text default null)
@@ -584,7 +584,7 @@ end;
 $function$;
 
 comment on function public.bleo_plan_b_lancer(uuid, uuid, text) is
-  'Tenue des labels (0981), bouton de l''admin : après N jours rouges de suite, ajoute le label de secours choisi à la moitié des comptes actifs du label (tirée au hasard), l''autre moitié en témoin. Chaque ajout est noté dans comptes_deplacements.';
+  'Tenue des labels (0983), bouton de l''admin : après N jours rouges de suite, ajoute le label de secours choisi à la moitié des comptes actifs du label (tirée au hasard), l''autre moitié en témoin. Chaque ajout est noté dans comptes_deplacements.';
 
 -- 7. Bouton : clore un plan B.
 create or replace function public.bleo_plan_b_clore(p_plan uuid, p_decision text, p_note text default null)
@@ -685,7 +685,7 @@ end;
 $function$;
 
 comment on function public.bleo_plan_b_clore(uuid, text, text) is
-  'Tenue des labels (0981), bouton de l''admin : clôt un plan B. garder : le secours reste sur la moitié ; etendre : les témoins le prennent aussi ; retirer : le secours quitte les comptes du plan ; deplacer : tous les comptes du plan quittent le label pour le secours (notés dans comptes_deplacements).';
+  'Tenue des labels (0983), bouton de l''admin : clôt un plan B. garder : le secours reste sur la moitié ; etendre : les témoins le prennent aussi ; retirer : le secours quitte les comptes du plan ; deplacer : tous les comptes du plan quittent le label pour le secours (notés dans comptes_deplacements).';
 
 -- 8. Droits.
 revoke all on function public.bleo_tenue_calculer(uuid) from public, anon;

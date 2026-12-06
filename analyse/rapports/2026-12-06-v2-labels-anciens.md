@@ -397,7 +397,7 @@ Ce qu'il faut construire :
 La requête `analyse/outils/v2-labels-anciens-2026-12-06/tenue.sql` en est la base, testée sur le plan du 7/12.
 
 **Construit le 6/12 au soir (go de Max).**
-- Migration `supabase/migrations/0981_bleo_tenue.sql` :
+- Migration `supabase/migrations/0983_bleo_tenue.sql` :
   - `bleo_tenue_calculer()` remplit `bleo_tenue_jours` (une ligne par label et par jour de plan), chaque jour à 14 h 25 après le tirage (tâche `bleo-tenue`). Elle ajoute R3, R21 et les imports de 30 à 60 jours ;
   - `bleo_tenue()` est la lecture pour la page ;
   - trois boutons, réservés à l'admin et notés au journal `bleo_tenue_journal` : `bleo_tenue_vieux_imports` (ouvrir ou refermer), `bleo_plan_b_lancer`, `bleo_plan_b_clore`.
@@ -407,7 +407,7 @@ La requête `analyse/outils/v2-labels-anciens-2026-12-06/tenue.sql` en est la ba
   - le plan compte dès demain s'il est lancé avant 14 h, dès après-demain ensuite ;
   - aucun secours n'est imposé : celui des réglages est seulement présélectionné, et RH n'en a pas.
 - La carte « Tenue des labels » est sur la page, entre le plan de demain et les podz. Les labels verts y sont repliés. Elle a des tests (`tenue.test.ts`, `CarteTenue.test.tsx`).
-- Migration appliquée en prod le 6/12 vers 15 h 30. Premier calcul (plan du 7/12) : 3 rouges, 4 oranges et 16 verts, comme le classement plus haut.
+- Migration appliquée en prod le 6/12 vers 15 h 30. Elle portait d'abord le numéro 0981, déjà pris par `0981_soupape_dix_k` : renumérotée 0983 dans le dépôt et dans l'historique des migrations de la prod (0982 est `podz_posts_modeles`). Premier calcul (plan du 7/12) : 3 rouges, 4 oranges et 16 verts, comme le classement plus haut.
 - Les boutons ont été essayés sur clean_study dans une transaction annulée. Rien n'est resté.
   - Les vieux imports s'ouvrent (60 jours) puis se referment : la limite revient à ce qu'elle était.
   - Le plan B est refusé à 1 jour rouge, et refusé pour RH, qui est orange.

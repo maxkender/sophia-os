@@ -1,4 +1,4 @@
-// BLEO — tenue des labels (0981) : la logique de la carte, sans React.
+// BLEO — tenue des labels (0983) : la logique de la carte, sans React.
 // Le calcul (R, T, F, état) est fait en base par `bleo_tenue_calculer` après le tirage ; ici, seulement
 // ce que la page en dit : le prochain mur, les boutons à proposer, les secours possibles, le résultat d'un plan B.
 

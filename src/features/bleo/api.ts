@@ -695,7 +695,7 @@ export async function lireTableauBleo(jours = 21): Promise<TableauBleo> {
 }
 
 // ---------------------------------------------------------------------------------------
-// Tenue des labels (0981) : `bleo_tenue()` en lecture, et les trois boutons de l'admin.
+// Tenue des labels (0983) : `bleo_tenue()` en lecture, et les trois boutons de l'admin.
 // Rien ne part seul : chaque écriture est un clic de l'admin, avec confirmation.
 
 export type EtatTenue = "vert" | "orange" | "rouge";

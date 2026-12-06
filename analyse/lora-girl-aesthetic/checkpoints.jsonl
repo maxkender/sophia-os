@@ -1,0 +1,3 @@
+{"name": "000024", "batch": 1, "epoch": 1, "state_path": "tinker://9aac99ec-1e11-5bbb-b6c6-cb7e3385c8b3:train:0/weights/000024", "sampler_path": "tinker://9aac99ec-1e11-5bbb-b6c6-cb7e3385c8b3:train:0/sampler_weights/000024", "elapsed_tokens": 160083}
+{"name": "000048", "batch": 2, "epoch": 2, "state_path": "tinker://9aac99ec-1e11-5bbb-b6c6-cb7e3385c8b3:train:0/weights/000048", "sampler_path": "tinker://9aac99ec-1e11-5bbb-b6c6-cb7e3385c8b3:train:0/sampler_weights/000048", "elapsed_tokens": 312482}
+{"name": "final", "batch": 0, "epoch": 3, "state_path": "tinker://9aac99ec-1e11-5bbb-b6c6-cb7e3385c8b3:train:0/weights/final", "sampler_path": "tinker://9aac99ec-1e11-5bbb-b6c6-cb7e3385c8b3:train:0/sampler_weights/final", "elapsed_tokens": 443454}

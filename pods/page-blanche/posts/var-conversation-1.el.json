@@ -1,0 +1,317 @@
+{
+ "post_id": "var-conversation-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your focus"
+     ],
+     "texte": "πώς να μη μένεις ποτέ χωρίς κουβέντα"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "texte": "(ακόμα και με αγνώστους)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_47642c38.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching youtube while you eat"
+     ],
+     "texte": "κάνε [[τη δεύτερη ερώτηση]]"
+    },
+    "T2": {
+     "en": [
+      "you can't even sit through a 10 minute meal",
+      "without a video on"
+     ],
+     "texte": "οι περισσότεροι κάνουν μία ερώτηση, ακούν την απάντηση και κολλάνε"
+    },
+    "T3": {
+     "en": [
+      "your brain learns that",
+      "every quiet moment",
+      "needs something to fill it"
+     ],
+     "texte": "μην αλλάξεις θέμα. ρώτα [[κάτι ακόμα]] γι' αυτό που μόλις είπε"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but eat",
+      "one meal a day with",
+      "nothing on"
+     ],
+     "texte": "«για στάσου, πώς [[ξεκίνησες να το κάνεις;]]» πιάνει σχεδόν πάντα"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1e2c62ff.jpg",
+      "boite": [
+       0,
+       0,
+       2208,
+       1888
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping to the best part"
+     ],
+     "texte": "πρόσεξε [[την έξτρα λεπτομέρεια]]"
+    },
+    "T2": {
+     "en": [
+      "skipping intros, dragging to the drop, reading",
+      "the ending first, your brain gets the reward",
+      "without the wait"
+     ],
+     "texte": "σπάνια απαντάει κανείς μόνο στην ερώτηση. το «καλά, μόλις γύρισα από λισαβόνα» κρύβει [[ένα δεύτερο θέμα]]"
+    },
+    "T3": {
+     "en": [
+      "so anything that",
+      "builds slowly",
+      "starts feeling",
+      "unbearably",
+      "boring"
+     ],
+     "texte": "άσε το «καλά» και πήγαινε κατευθείαν στη λισαβόνα, εκεί είναι [[η πόρτα]]"
+    },
+    "T4": {
+     "en": [
+      "that's why a slow film or a good book now feels",
+      "impossible to get into"
+     ],
+     "texte": "κάθε απάντηση σου δίνει την επόμενη ερώτηση αν [[ακούς στ' αλήθεια]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_034ecea6.jpg",
+      "boite": [
+       0,
+       0,
+       1170,
+       716
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching movie recaps"
+     ],
+     "texte": "το κόλπο [[FORD]]"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour film explained in",
+      "10 minutes feels like you're",
+      "saving time"
+     ],
+     "texte": "family, occupation, recreation, dreams: οικογένεια, δουλειά, χόμπι, όνειρα"
+    },
+    "T3": {
+     "en": [
+      "but your brain never",
+      "practises sitting through",
+      "a slow story"
+     ],
+     "texte": "αν σβήσει ένα θέμα, [[πάνε στην επόμενη πόρτα]]"
+    },
+    "T4": {
+     "en": [
+      "watch the whole thing",
+      "once and notice how",
+      "hard it is not to skip"
+     ],
+     "texte": "τα όνειρα πάνε πιο βαθιά: ρώτα τι [[σχεδιάζουν κρυφά]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_88626235.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "texte": "ζήτα [[να σου εξηγήσουν]]"
+    },
+    "T2": {
+     "en": [
+      "you go on tiktok without even",
+      "realising, then lose hours of",
+      "your day to it. that is",
+      "destroying your patience"
+     ],
+     "texte": "οι άνθρωποι λάμπουν όταν μπορούν [[να σου μάθουν κάτι]]: τη δουλειά τους, ένα χόμπι, την πόλη τους"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "texte": "και κράτα κι εσύ κάτι να πεις. τα 5 λεπτά μου σήμερα στην [[εφαρμογή Sophia]]: γιατί η αναγέννηση ξεκίνησε στην ιταλία"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "texte": "[[η περιέργεια κολλάει!!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "checking how long a video is before",
+      "you press play"
+     ],
+     "texte": "φύγε όσο είναι ακόμα ωραία, [[μην περιμένεις να σβήσει]]"
+    },
+    "T2": {
+     "en": [
+      "if it's longer than 10",
+      "minutes you skip it, even",
+      "when it's about something",
+      "you actually care about"
+     ],
+     "texte": "κλείσε με ένα γέλιο ή μια ωραία στιγμή, όχι μετά από πέντε λεπτά [[αμήχανα νεύματα]] στην πόρτα"
+    },
+    "T3": {
+     "en": [
+      "your brain has decided",
+      "everything has to be quick",
+      "to be worth it"
+     ],
+     "texte": "συνήθως θυμόμαστε πώς τελείωσε μια κουβέντα [[πιο πολύ από τη μέση]]"
+    },
+    "T4": {
+     "en": [
+      "pick one long video or podcast this week and finish it without",
+      "skipping"
+     ],
+     "texte": "πες «τα λέμε την επόμενη φορά» και έχεις ήδη [[την αρχή για τον δεύτερο γύρο]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00946db8.jpg",
+      "boite": [
+       0,
+       700,
+       2048,
+       1300
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -32,8 +32,10 @@ export const SUPPORT_MELLOW = "support@mellow.io";
 
 export const TEXTES_MELLOW = {
   /** Les excuses, une seule fois par posteur (le code les ajoute devant la 1re réponse Mellow). */
-  excuses: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), set up your Mellow account (about 10 minutes). The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
-  pourquoi: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), set up your Mellow account (about 10 minutes): open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card (a card in your local currency works too, your bank converts). The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
+  excuses: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), set up your Mellow account (about 10 minutes). The weeks you've already done are kept and paid on Mellow.",
+  pourquoi: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), set up your Mellow account (about 10 minutes): open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card (a card in your local currency works too, your bank converts). The weeks you've already done are kept and paid on Mellow.",
+  /** 05/12 (Max) : le seul bonus aujourd'hui est le parrainage ; jamais de bonus de performance ni sur les vues. */
+  bonus: "For now, the only bonus is the referral bonus: $10 per friend you invite, paid once their first week has been paid. There's no bonus on views.",
   /** Une nouvelle recrue (jamais passée par Ruul) : pas d'excuses. */
   pourquoi_nouveau: "You get paid every Monday through Mellow. Set up your Mellow account (about 10 minutes): open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card (a card in your local currency works too, your bank converts).",
   paie: "You're paid every Monday via Mellow for the week that just ended. The money lands on your Mellow balance and you withdraw it to your card (it usually arrives in minutes). Mellow charges you no fee for withdrawals.",
@@ -240,20 +242,47 @@ export interface ReponseMellow {
   nouvelle_adresse: string | null;
   /** Le problème est chez Mellow : le posteur contacte le support Mellow. */
   support_mellow: boolean;
+  /**
+   * 05/12 : la réponse ne regarde que lui (son adresse email, son compte) : dans un salon Slack, elle part en message
+   * privé. Une question générale (inscription, carte, Turquie / IBAN, numéro fiscal, sécurité, bonus…) : dans le fil.
+   */
+  personnel: boolean;
+}
+
+/** 05/12 : les cas Mellow qui ne regardent que lui (son adresse email, son compte) : message privé dans un salon Slack. */
+export const CAS_MELLOW_PERSONNELS: ReadonlySet<CasMellow> = new Set(["email_signe", "email_existe", "fiscal_existe", "utilisateur_introuvable"]);
+
+const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
+/** Une adresse email personnelle dans le texte (celle du support Mellow n'en est pas une). */
+function contientEmailPerso(texte: string): boolean {
+  return (texte.match(EMAIL) ?? []).some((e) => e.toLowerCase() !== SUPPORT_MELLOW);
 }
 
 /** La réponse à un cas connu (avant escalade). `demandesAvant` : réponses déjà faites au même problème. */
 export function reponseCasMellow(
   cas: CasMellow,
-  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean },
+  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean },
 ): ReponseMellow {
-  const r = (texte: string, extra: Partial<ReponseMellow> = {}): ReponseMellow => ({ texte, nouvelle_adresse: null, support_mellow: false, ...extra });
-  const email = o.suivi?.email ? ` to ${o.suivi.email}` : "";
+  const brute = reponseBruteMellow(cas, o);
+  const personnel = brute.personnel || CAS_MELLOW_PERSONNELS.has(cas) || !!brute.nouvelle_adresse || contientEmailPerso(brute.texte);
+  return { ...brute, personnel };
+}
+
+function reponseBruteMellow(
+  cas: CasMellow,
+  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean },
+): ReponseMellow {
+  const r = (texte: string, extra: Partial<ReponseMellow> = {}): ReponseMellow => ({ texte, nouvelle_adresse: null, support_mellow: false, personnel: false, ...extra });
+  // 05/12 : dans un salon Slack (tout le monde lit), jamais son adresse ni son étape à lui dans une réponse générale.
+  const email = o.suivi?.email && !o.enPublic ? ` to ${o.suivi.email}` : "";
   switch (cas) {
-    case "pourquoi":
-      return r(`${o.nouveau ? TEXTES_MELLOW.pourquoi_nouveau : TEXTES_MELLOW.pourquoi} Your next step: ${texteEtapeMellow(o.suivi, o.pays)}`);
+    case "pourquoi": {
+      const texte = o.nouveau ? TEXTES_MELLOW.pourquoi_nouveau : TEXTES_MELLOW.pourquoi;
+      return r(o.enPublic ? texte : `${texte} Your next step: ${texteEtapeMellow(o.suivi, o.pays)}`);
+    }
     case "invitation":
-      if (emailRefuseParMellow(o.suivi?.email)) return r(TEXTES_MELLOW.email_signe);
+      // Son adresse est refusée par Mellow : ça ne regarde que lui.
+      if (emailRefuseParMellow(o.suivi?.email)) return r(TEXTES_MELLOW.email_signe, { personnel: true });
       // 04/12 : pas encore invité : l'invitation part (une fois par jour) ; jamais « regarde tes spams » avant l'envoi.
       if (!o.suivi?.invite_at) return r(TEXTES_MELLOW.invitation_en_route);
       return r(TEXTES_MELLOW.invitation.replace("{email}", email ? `, sent${email}` : ""));
@@ -316,7 +345,7 @@ export const CLE_EXCUSES_MELLOW = "mellow_excuses";
  * Source : help.mellow.io + API Mellow, lus le 03/12.
  */
 export const GUIDE_MELLOW = `PARCOURS MELLOW (posteur payé par Mellow ; source : Mellow, 03/12)
-- Pourquoi : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow. Le code ajoute lui-même, une seule fois, les excuses ; toi, ne parle jamais de Ruul ni d'Upwork. Pour continuer d'être payé (dès ce lundi), il crée son compte Mellow (environ 10 minutes). Les semaines déjà faites sont gardées et payées sur Mellow. Les bonus de performance (s'il y a droit) vont à ceux qui passent sur Mellow et continuent avec nous. Ne parle jamais de bot, d'IA ni d'automatisation.
+- Pourquoi : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow. Le code ajoute lui-même, une seule fois, les excuses ; toi, ne parle jamais de Ruul ni d'Upwork. Pour continuer d'être payé (dès ce lundi), il crée son compte Mellow (environ 10 minutes). Les semaines déjà faites sont gardées et payées sur Mellow. Bonus (05/12, Max) : ne promets JAMAIS de bonus de performance ni de bonus sur les vues. S'il demande un bonus, dis : « ${TEXTES_MELLOW.bonus} » Ne parle jamais de bot, d'IA ni d'automatisation.
 - Paie : chaque lundi via Mellow, pour la semaine qui vient de finir. L'argent arrive sur son solde Mellow, il le retire sur sa carte (en quelques minutes en général). Mellow ne lui prend aucun frais de retrait.
 - Étapes (environ 10 minutes) :
   0. Pas encore invité (fiche Mellow sans date d'invitation) : l'invitation arrive par email dans les 24 heures (envoyée une fois par jour) ; ne lui dis pas de regarder ses spams. Ne pas s'inscrire seul sur my.mellow.io : utiliser le lien de l'email d'invitation.

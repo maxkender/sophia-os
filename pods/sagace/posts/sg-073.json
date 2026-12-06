@@ -1,0 +1,3385 @@
+{
+ "id": "sg-073",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour oser prendre la parole",
+  "en": "10/10 skills to finally speak up",
+  "de": "10/10 Skills, um sicher vor Leuten zu sprechen",
+  "it": "Competenze 10/10 per osare prendere la parola",
+  "pt-BR": "Habilidades 10/10 para perder a vergonha de falar",
+  "tr": "Topluluk önünde konuşmak için 10/10 beceriler",
+  "ro": "Abilități 10/10 ca să vorbești fără teamă",
+  "cs": "Dovednosti 10/10 pro mluvení bez strachu",
+  "hu": "10/10 készségek a magabiztos beszédhez",
+  "el": "Δεξιότητες 10/10 για να μιλάς χωρίς φόβο",
+  "sr": "Veštine 10/10 da govoriš bez treme",
+  "es": "Habilidades 10/10 para atreverte a hablar en público",
+  "es-419": "Habilidades 10/10 para atreverte a hablar en público",
+  "pl": "Umiejętności 10/10, żeby mówić bez tremy",
+  "sk": "Zručnosti 10/10 pre hovorenie bez trémy",
+  "hr": "Vještine 10/10 da govoriš bez treme",
+  "sv": "10/10 färdigheter för att våga tala inför andra",
+  "lv": "10/10 prasmes, lai runātu bez bailēm",
+  "bg": "Умения 10/10 да говориш без страх",
+  "fi": "10/10 taidot, joilla uskallat puhua",
+  "lt": "10/10 įgūdžiai, kad drąsiai kalbėtum"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour oser prendre la parole #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to finally speak up #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills, um sicher vor Leuten zu sprechen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 per osare prendere la parola #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 para perder a vergonha de falar #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Topluluk önünde konuşmak için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 ca să vorbești fără teamă #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10 pro mluvení bez strachu #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek a magabiztos beszédhez #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για να μιλάς χωρίς φόβο #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 da govoriš bez treme #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para atreverte a hablar en público #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para atreverte a hablar en público #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, żeby mówić bez tremy #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10 pre hovorenie bez trémy #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 da govoriš bez treme #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter för att våga tala inför andra #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, lai runātu bez bailēm #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10 да говориш без страх #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, joilla uskallat puhua #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kad drąsiai kalbėtum #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Full test du 06/12 : « Compétences 10/10 pour oser prendre la parole », une promesse jamais testée chez nous (prendre la parole : voix, trac, langage corporel, exposé, conversation). Musique de sg-070. Sophia en étape 4 (slide 5), cta B, « NOURRIR / SES CONVERSATIONS ». Écarts faute de vidéo native : lt, le langage corporel devient la posture (« IŠTAISYTI / LAIKYSENĄ ») ; lv, la conversation devient « parler aux gens difficiles » (Runas skola) ; fi, la conversation devient « renforcer sa confiance » et l'exposé « se présenter face caméra » ; lt, la conversation devient la psychologie du lien (« SUPRASTI / BENDRAVIMĄ »). Miniatures écartées : célébrités (Christian Bale, Daniel Craig, Robert Downey Jr., Cillian Murphy, JFK/Nixon), photos de banque d'images (ro, tr), podcasts avec invité (sk, ro, lt), personnages sous licence (pt-BR), un repost TikTok (ro). Titres natifs remis à la main là où YouTube rendait l'anglais : fr, it, es, es-419, pl.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "POUR OSER",
+      "cap": 150
+     },
+     {
+      "t": "PRENDRE",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "LA PAROLE",
+      "cap": 190
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "TO FINALLY",
+      "cap": 150
+     },
+     {
+      "t": "SPEAK",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "UP",
+      "cap": 190
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "UM SICHER",
+      "cap": 150
+     },
+     {
+      "t": "VOR LEUTEN",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZU SPRECHEN",
+      "cap": 190
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "PER OSARE",
+      "cap": 150
+     },
+     {
+      "t": "PRENDERE",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "LA PAROLA",
+      "cap": 190
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "PARA PERDER",
+      "cap": 150
+     },
+     {
+      "t": "A VERGONHA",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "DE FALAR",
+      "cap": 190
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "TOPLULUK ÖNÜNDE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KONUŞMAK İÇİN",
+      "cap": 160
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "CA SĂ VORBEȘTI",
+      "cap": 150
+     },
+     {
+      "t": "FĂRĂ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "TEAMĂ",
+      "cap": 190
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "PRO MLUVENÍ",
+      "cap": 150
+     },
+     {
+      "t": "BEZ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "STRACHU",
+      "cap": 190
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "A MAGABIZTOS",
+      "cap": 160
+     },
+     {
+      "t": "BESZÉDHEZ",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΓΙΑ ΝΑ ΜΙΛΑΣ",
+      "cap": 150
+     },
+     {
+      "t": "ΧΩΡΙΣ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΦΟΒΟ",
+      "cap": 190
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "DA GOVORIŠ",
+      "cap": 150
+     },
+     {
+      "t": "BEZ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "TREME",
+      "cap": 190
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "PARA ATREVERTE",
+      "cap": 150
+     },
+     {
+      "t": "A HABLAR",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN PÚBLICO",
+      "cap": 190
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "PARA ATREVERTE",
+      "cap": 150
+     },
+     {
+      "t": "A HABLAR",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN PÚBLICO",
+      "cap": 190
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "ŻEBY MÓWIĆ",
+      "cap": 150
+     },
+     {
+      "t": "BEZ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "TREMY",
+      "cap": 190
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "PRE HOVORENIE",
+      "cap": 150
+     },
+     {
+      "t": "BEZ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "TRÉMY",
+      "cap": 190
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "DA GOVORIŠ",
+      "cap": 150
+     },
+     {
+      "t": "BEZ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "TREME",
+      "cap": 190
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "FÖR ATT VÅGA",
+      "cap": 150
+     },
+     {
+      "t": "TALA INFÖR",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "ANDRA",
+      "cap": 190
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "LAI RUNĀTU",
+      "cap": 150
+     },
+     {
+      "t": "BEZ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "BAILĒM",
+      "cap": 190
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "ДА ГОВОРИШ",
+      "cap": 150
+     },
+     {
+      "t": "БЕЗ",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "СТРАХ",
+      "cap": 190
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "JOILLA",
+      "cap": 150
+     },
+     {
+      "t": "USKALLAT",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "PUHUA",
+      "cap": 190
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KAD DRĄSIAI",
+      "cap": 160
+     },
+     {
+      "t": "KALBĖTUM",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "POSER",
+     [
+      {
+       "t": "SA VOIX",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-3ik69WmzVk",
+     "titre": "Charisme : comment avoir une voix impactante (5 conseils)",
+     "chaine": "Emilio",
+     "vues": "519 k vues",
+     "date": "il y a 5 ans",
+     "duree": "14:53",
+     "avatar": "https://yt3.ggpht.com/NKv2f_MdR9cZPEeTwmr9M7kCB-w6SN4Zq9ENKN0yPk-AisjMvMkuhBG2kr7ZQ3Vng5Oil3A-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "PROJECT",
+     [
+      {
+       "t": "YOUR VOICE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KOfB0Y58o4I",
+     "titre": "How to project your voice when speaking | Techniques to speak from diaphragm | Vocal Projection",
+     "chaine": "Garen Tee",
+     "vues": "115K views",
+     "date": "6 years ago",
+     "duree": "6:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nqJfjZNFnjgRIb3Mw1ReZtKve6Mm20GVVtP_vAYOMNXAA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DIE STIMME",
+     [
+      {
+       "t": "TRAINIEREN",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2yVN8NdjyJI",
+     "titre": "Stimmtraining - das 2-Minuten-Stimmtraining für eine kraftvolle Sprechstimme",
+     "chaine": "Rhetorik Masterclass - Ariane Willikonsky",
+     "vues": "483.235 Aufrufe",
+     "date": "vor 16 Jahren",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/iVgopkNhKvu8RNQUT-vIwfZRoQu41UIiprQetPkCo4HPZrn5wqfSO6nrX57wy2GwmHThQ0g_zg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "MODULARE",
+     [
+      {
+       "t": "LA VOCE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rAyx1XJSQbw",
+     "titre": "Come modulare la voce - Come modulare voce, tono e volume per comunicare meglio",
+     "chaine": "Giuseppe Franco",
+     "vues": "22K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "4:50",
+     "avatar": "https://yt3.ggpht.com/uShOTlb5DV9FCn1tHOSQW1Ngz672eF8ssSJrdsHan7R7Civy2d9LEzpJaKFSrfraqF4USK5Pcw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MELHORAR",
+     [
+      {
+       "t": "SUA VOZ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VQ7XRJSrO3A",
+     "titre": "Melhore a SUA VOZ AGORA com esses EXERCÍCIOS!",
+     "chaine": "Cá me disse",
+     "vues": "144 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "10:57",
+     "avatar": "https://yt3.ggpht.com/tFF2eqE1wX873MoVzRzEU4n4udBR541KuUyTnf65kZYdjVONoti6wbPAhgH2OF6US9PABqymGg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SESİNİ",
+     [
+      {
+       "t": "GÜZELLEŞTİR",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QchFbftBjOI",
+     "titre": "Sesinizi güzelleştirin. Sesiniz kimliğinizdir. - Diksiyon eğitimi",
+     "chaine": "Diksiyon - Eray Özden AKÇA",
+     "vues": "121 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/R_-dTJM56W1nXUwhrETNX1GrQk8F4MKfAQ4--Zcin1sAwQZFAvEYLnuJ92wdvGeF7PxrMB__qg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI FOLOSEȘTI",
+     [
+      {
+       "t": "VOCEA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NAQ7_pHLU1M",
+     "titre": "Obtine o Voce Puternica si Stabila cu 3 Tehnici de Baza din CVT! [Cursuri de Canto]",
+     "chaine": "Vocal Chief",
+     "vues": "5,5 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "10:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knVr-c_Av5Zfh8BeEfOf3N5ay-ZHCs55AHcGAxILaF4w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PRACOVAT",
+     [
+      {
+       "t": "S HLASEM",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D2Igsdm91uM",
+     "titre": "Hlasová cvičení 01",
+     "chaine": "Andrea Hávová",
+     "vues": "104 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klN9i4f8M34KUqQx_fhmsi7dPA8p2LX7Y92Hx4P4g6RbFe=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "EDZD",
+     [
+      {
+       "t": "A HANGOD",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "40mcGj58KBQ",
+     "titre": "Beszédtechnikai gyakorlatok",
+     "chaine": "Tilos Radio",
+     "vues": "64 E megtekintés",
+     "date": "10 évvel ezelőtt",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/W1dJTmgm16ytkYUEN7iwFvfTQnFWr52ajru9AIAIBXLL5e9gmatZ-6B2IMJisZoleZRsP3d21Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΞΕΚΛΕΙΔΩΣΕ",
+     [
+      {
+       "t": "ΤΗ ΦΩΝΗ ΣΟΥ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Aj-OyAH321k",
+     "titre": "ΤΑ 5 TIPS - ΚΛΕΙΔΙΑ ΓΙΑ ΝΑ ΞΕΚΛΕΙΔΩΣΕΙΣ ΤΗ ΦΩΝΗ ΣΟΥ! | 5 KEYS TO UNLOCK YOUR VOICE Sotiria Selisiou",
+     "chaine": "Sotiria Selisiou",
+     "vues": "138 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "13:52",
+     "avatar": "https://yt3.ggpht.com/eybTridLrFjmQPMg29DqMNjypnEmsgxkKRd3dMVBplPtZZIE1CH03lCYyGTXPz8wNzqU9RjaSA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "GOVORITI",
+     [
+      {
+       "t": "DUBLJIM GLASOM",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9XIE5k1yo98",
+     "titre": "Kako govoriti dublje",
+     "chaine": "Nada Zekovic",
+     "vues": "91 hilj. pregleda",
+     "date": "pre 12 godina",
+     "duree": "4:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mWDBtNjp_XtL2Ik6BZOhRjXiMwYN3OV4EtPkNvLE8AK24=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PROYECTAR",
+     [
+      {
+       "t": "LA VOZ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WIzntbpLtGA",
+     "titre": "Como PROYECTAR la voz en 3 PASOS  [muy efectivo] ¡La base para aprender a cantar bien!",
+     "chaine": "Voz Viva",
+     "vues": "20 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "15:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9q6nUtY1ilqg4ZSSC83ufdv-Faq2U_u1Mul8id8wfL0Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HABLAR",
+     [
+      {
+       "t": "MÁS FUERTE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CABOmBMatEs",
+     "titre": "Voz Bajita | Cómo hablar más fuerte | Diafragma S | Tavo Garay | 🎙️",
+     "chaine": "Tavo Garay",
+     "vues": "518 k vistas",
+     "date": "hace 6 años",
+     "duree": "1:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mvy4YpaLRj5W2d-0HVi7m6t2bWpIresLTYdNpC0WSJOw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MIEĆ",
+     [
+      {
+       "t": "LEPSZY GŁOS",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kZPv8V0snQs",
+     "titre": "6 ćwiczeń na lepszy głos | Kammel Czanel #71",
+     "chaine": "Tomasz Kammel",
+     "vues": "467 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "10:52",
+     "avatar": "https://yt3.ggpht.com/yST9svcXhB3crm_MoCUUyxsTyhHFWPz294WLcWsOema4Zcc7gy9mQhVkB30RLQQ_vR1P6o9bBA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "STARAŤ SA",
+     [
+      {
+       "t": "O SVOJ HLAS",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PsQc0zR4l7A",
+     "titre": "Hlas potrebuje starostlivosť a pravidelný tréning, aby vám dobre slúžil ♡",
+     "chaine": "vyuka spevu",
+     "vues": "972 zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "1:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvzPYFYUdixIfgkhovAQhe7O9k8CJUzecuKPCE53D6JXc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RAZGIBATI",
+     [
+      {
+       "t": "GLAS I IZGOVOR",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dnFKz9VvVYI",
+     "titre": "Vježbe za kućno razgibavanje glasa i izgovora",
+     "chaine": "Umjetnost komunikacije",
+     "vues": "14 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "21:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n53ePxlrH97fa3FqGt39N9cGek7LFlgckTHVZpliOF1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "TA HAND",
+     [
+      {
+       "t": "OM DIN RÖST",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O5x0hDhfapI",
+     "titre": "3 tips för din röst",
+     "chaine": "Cecilia Granquist AB",
+     "vues": "25 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "6:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmspR2-jaLdKZZi_RVYNbdp9i4JrlOdYHANgteEDBi3lA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "TRENĒT",
+     [
+      {
+       "t": "BALSI",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3QuNnHqJe9I",
+     "titre": "5 IZCILI balss vingrinājumi",
+     "chaine": "Runas skola",
+     "vues": "1,3 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/_iIzRgqD-Imyrgzvn1A1yuy4aXoGJ5dvaWaIXqEr5dEY6nbqLihbDMh-jUgI-HXC-GVOBqjZIA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПОДОБРИ",
+     [
+      {
+       "t": "ИЗКАЗА СИ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VDXeEuNr3B0",
+     "titre": "СУПЕРСИЛИ - Как да подобрим ИЗКАЗА си?",
+     "chaine": "Polly Nedkova",
+     "vues": "54 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "15:39",
+     "avatar": "https://yt3.ggpht.com/KByAiWm6cabVdax2eaq11Q3P6vhF8snYEBSObWEKiX6rdtMHew8cCzj-65rd4UBMORXUUGg8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PARANNA",
+     [
+      {
+       "t": "ÄÄNESI KESTÄVYYTTÄ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Zb9KjXK8WgU",
+     "titre": "Näin sain käheyden pois äänestäni – paranna äänen kestävyyttä äänenkäytön harjoituksilla",
+     "chaine": "Ääniluotsi",
+     "vues": "1,6 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "7:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k5ZXgXhWMgjr4mGLrIbD6P_2UMC7qn9G5Iphu1dOjKXm4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "LAVINTI",
+     [
+      {
+       "t": "BALSĄ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uDc0g_khEPg",
+     "titre": "Kaip pradėti lavinti balsą per kūno veiksmą? (gerklos)",
+     "chaine": "VOKOLOGIJA",
+     "vues": "215 peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/YiRH2vtZoAiiw0irOPuBxmQTBNN6oJQbz2NsT1bQwNT0ZOwZud7bvx_mO1XVlT9HP3TAo9j5Og=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "VAINCRE",
+     [
+      {
+       "t": "LE TRAC",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "c5RX5Eb6d6c",
+     "titre": "Comment gérer son trac ?",
+     "chaine": "KEY VOX - Coaching en prise de parole",
+     "vues": "4,1 k vues",
+     "date": "il y a 7 ans",
+     "duree": "1:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lV95myxCqExtta1RonVdFopJTyvN7jxJ9hqYlomWmz5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BEAT",
+     [
+      {
+       "t": "STAGE FRIGHT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "K93fMnFKwfI",
+     "titre": "The science of stage fright (and how to overcome it) - Mikael Cho",
+     "chaine": "TED-Ed",
+     "vues": "1.7M views",
+     "date": "13 years ago",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "LAMPENFIEBER",
+     [
+      {
+       "t": "ÜBERWINDEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cP-nmybFvg0",
+     "titre": "Lampenfieber überwinden: so geht's (Mental-Hack) // Hilfe bei Redeangst // Mentalist Timon Krause",
+     "chaine": "Timon Krause",
+     "vues": "74.038 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/sKP1R3ktO8r-JOseiErr58km7JliyJQ-vK8ebnJAjwf16LWSL-srsi9OcDfY5AlzjwcS9EKMYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "GESTIRE",
+     [
+      {
+       "t": "L'ANSIA DA PALCO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vUaBmHw2pAo",
+     "titre": "Come gestire l'ansia di parlare in pubblico",
+     "chaine": "Roberto Mercadini",
+     "vues": "77K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "24:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXtUHdapm_S7rtQ8dY7SJ0cr8nuXbFnsjke_vKws34YmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "VENCER",
+     [
+      {
+       "t": "O MEDO DE FALAR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Jc-xit_RaXc",
+     "titre": "Como Vencer o Medo de Falar em Público | SejaUmaPessoaMelhor",
+     "chaine": "SejaUmaPessoaMelhor",
+     "vues": "326 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "9:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBEKiwRwi0Fnd_43I8K9BP7JDviZrrCnjPcF2077o1K5M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SAHNE HEYECANINI",
+     [
+      {
+       "t": "KONTROL ET",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aTsIpt9aUJc",
+     "titre": "Sahne heyecanımı nasıl kontrol edebilirim?",
+     "chaine": "Wise TV",
+     "vues": "252 B görüntüleme",
+     "date": "11 yıl önce",
+     "duree": "5:00",
+     "avatar": "https://yt3.ggpht.com/AsjLthI4GyVgVkKL-eCDmI_RXGmsbCLiKF8mA6kfkyAOw2iGYQcQkLP4yJ3_lLYphPaX1NrsS-8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNVINGI",
+     [
+      {
+       "t": "FRICA DE PUBLIC",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mj0sZz5Qr7Y",
+     "titre": "Frica de a vorbi in public: Cum o depășești?",
+     "chaine": "Extreme Training",
+     "vues": "26 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "7:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m2BI26pB93sEd8lP6RXwoBnnr45OEDAJ6DAkBW0yDtEw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZVLÁDNOUT",
+     [
+      {
+       "t": "TRÉMU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V3TDJV-F6ac",
+     "titre": "7 tipů, jak zvládat nervozitu, trému a stres | Co dělat před zkouškou nebo prezentací",
+     "chaine": "Hana Stejskalová",
+     "vues": "2,9 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "8:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_krpjUdyL-S6UrGBokZI3p9V70WQs8cXd26Q7DR0Mc2PA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "GYŐZD LE",
+     [
+      {
+       "t": "A LÁMPALÁZAT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XrrL46wzv3Q",
+     "titre": "7 tipp lámpaláz ellen || Kávészünet pszichológussal",
+     "chaine": "Kávészünet pszichológussal",
+     "vues": "16 E megtekintés",
+     "date": "10 évvel ezelőtt",
+     "duree": "11:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_moWgn_92nGOcZZGOhWBTuGr_Lq1iKLabKzPogbNz6LKg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΞΕΠΕΡΑΣΕ",
+     [
+      {
+       "t": "ΤΟ ΤΡΑΚ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YsNLJ606JOk",
+     "titre": "Πώς να ξεπεράσεις τον φόβο έκθεσης σε κοινό | Νίνα Καλούτσα",
+     "chaine": "Nina Kaloutsa - VOICE. PUBLIC SPEAKING. PRESENCE.",
+     "vues": "5,7 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/KOXn-EzywU8PzoMq488A8WyrcpXpMS4pfr_vARxHlY1Ds20DEElkgzWOVwNJD-a2o0X6iOxW3g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POBEDITI",
+     [
+      {
+       "t": "TREMU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ddrZo3R4_Z4",
+     "titre": "Trema i kako upravljati tremom - 3 jednostavna saveta da se rešite treme [2019]",
+     "chaine": "Poslovi Infostud",
+     "vues": "29 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/TgFcrFHcHeZqKrWoUQJBkwe94Mx32RS_LTsu0lEbVlKfumgw2csOcdrnQz2OcGrY7TMLqh3PIA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "SUPERAR",
+     [
+      {
+       "t": "EL MIEDO ESCÉNICO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UqyOvP21sN8",
+     "titre": "Trucos para superar el miedo escénico",
+     "chaine": "Teresa Baró • Comunicación de éxito",
+     "vues": "131 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "6:50",
+     "avatar": "https://yt3.ggpht.com/SpCnWtGCgzS65JJTetZqeVuZJ8u3s2e9JyUh_rMT5XR4ncLwIONo8sZn84U_6a4SENq1dG4z9ok=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PERDER",
+     [
+      {
+       "t": "EL MIEDO A HABLAR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5_EI7EjWkPs",
+     "titre": "¡CÓMO HABLAR EN PÚBLICO SIN MIEDO!",
+     "chaine": "Paola Herrera",
+     "vues": "117 k vistas",
+     "date": "hace 2 años",
+     "duree": "12:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNuN61UoIEvX65L6wttZ1i7xoIrtpbDKXpqCMeDK2zURc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POKONAĆ",
+     [
+      {
+       "t": "TREMĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "R300eJAM0UI",
+     "titre": "Jak pokonać stres przed wystąpieniami / 3 SPOSOBY NA TREMĘ I STRES",
+     "chaine": "DOBRA MOWA. Wystąpienia publiczne",
+     "vues": "2,3 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "5:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbfbe_iFkKmZJhsgYPbm2_jHV3lDygwnMwg2vbZM9NamM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZBAVIŤ SA",
+     [
+      {
+       "t": "TRÉMY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Os5902Og0GQ",
+     "titre": "3 spôsoby ako sa zbaviť trémy",
+     "chaine": "Martin Prodaj",
+     "vues": "29 tis. zhliadnutí",
+     "date": "pred 17 rokmi",
+     "duree": "8:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldtq93adKoETncy1Hm4_c_94tXlkfHwbsqoOdd-U1wiJmc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POBIJEDITI",
+     [
+      {
+       "t": "TREMU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p8V-a_1FVEE",
+     "titre": "Trema te blokira prije nastupa? Što glumci rade iza pozornice // Rade Radolović E019",
+     "chaine": "Saša Tenodi | Moć komunikacije",
+     "vues": "3,1 tis. pregleda",
+     "date": "prije 1 godine",
+     "duree": "1:53:49",
+     "avatar": "https://yt3.ggpht.com/OblT64s5i0fJ5WUA3v3McKCFNTkISEszMqradzxSTFCRbiZ5ukv_shwnAjMfuNILBEZOBAMv7xM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "VÅGA PRATA",
+     [
+      {
+       "t": "INFÖR GRUPP",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZRh9VJqVPW0",
+     "titre": "Våga prata inför grupp: 3 tips för framgångsrika presentationer",
+     "chaine": "Framfot företagsutbildning",
+     "vues": "14 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "2:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyOx4xCJIAR78ItPqlfhsDg-0vz7cIovdLI-LSG0CoNw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KONTROLĒT",
+     [
+      {
+       "t": "UZTRAUKUMU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t-vi1Tcr1JM",
+     "titre": "Kā kontrolēt uztraukumu publikas priekšā | Runas skolas metode",
+     "chaine": "Runas skola",
+     "vues": "2,6 tūkst. skatījumu",
+     "date": "pirms 2 gadiem",
+     "duree": "28:13",
+     "avatar": "https://yt3.ggpht.com/_iIzRgqD-Imyrgzvn1A1yuy4aXoGJ5dvaWaIXqEr5dEY6nbqLihbDMh-jUgI-HXC-GVOBqjZIA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПРЕОДОЛЕЙ",
+     [
+      {
+       "t": "СТРАХА ОТ ПУБЛИКА",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kI6YzFsK81M",
+     "titre": "Страх от говорене пред публика: 10 Техники да спреш да блокираш",
+     "chaine": "Психолог Любомир Левтеров",
+     "vues": "2,1 хил. показвания",
+     "date": "преди 10 месеца",
+     "duree": "18:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNNXSxvUNupBHzvWdoS6oWUaWTcEtH6LVRv6zx48ppPQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HALLITSE",
+     [
+      {
+       "t": "ESIINTYMISJÄNNITYS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QnVlLlyQurs",
+     "titre": "Esiintymisjännitys - kokeile näitä kolmea vinkkiä!",
+     "chaine": "Puhujaksi -valmennus",
+     "vues": "6,9 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "2:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ODMF21M14HNDVHpr4h6AnbQW6_zVNn2nY6zFqmqT2Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "ĮVEIKTI",
+     [
+      {
+       "t": "SCENOS BAIMĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_4e7xP2IxjQ",
+     "titre": "Kaip įveikti scenos baimės jausmą",
+     "chaine": "Brigita Jurkonyte",
+     "vues": "283 peržiūros",
+     "date": "prieš 5 metus",
+     "duree": "5:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n37TvvpV1035L1nZ1e_9eQken3I147S_37irYSyBDAcI0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "MAÎTRISER",
+     [
+      {
+       "t": "SON LANGAGE CORPOREL",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3ve4Pd5aEmw",
+     "titre": "Maîtrisez et déchiffrez le langage corporel !! Le guide pratique de Allan et Barbara Pease",
+     "chaine": "Mind Parachutes",
+     "vues": "249 k vues",
+     "date": "il y a 7 ans",
+     "duree": "10:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mg-fkeMcbr4kvHtkJp4WzyFP8h5QQnA_E5HKNKFwW-KTo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MASTER",
+     [
+      {
+       "t": "YOUR BODY LANGUAGE",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "z7LQZ00ZWP0",
+     "titre": "Give Me 9 Minutes & I'll Fix Your Body Language",
+     "chaine": "Philipp Humm",
+     "vues": "382K views",
+     "date": "3 weeks ago",
+     "duree": "9:13",
+     "avatar": "https://yt3.ggpht.com/jPiQZDgXoOs0GfSOOqhr4DWBxpR29Wurc_dRgsmRHnDIbVZQdutgeXQCqXLLMHzgnNtUNoEEsQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SELBSTBEWUSST",
+     [
+      {
+       "t": "AUFTRETEN",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ry8aHvwJ1SA",
+     "titre": "Selbstbewusst auftreten – 5 Tipps für mehr Ausstrahlung und Überzeugungskraft!",
+     "chaine": "Dr. Wlodarek Life Coaching",
+     "vues": "77.319 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "11:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kb8Og70NnHbaowWKGQ6nijdAWk-rfSfQ3-edqYEaWiras=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CAPIRE",
+     [
+      {
+       "t": "IL LINGUAGGIO DEL CORPO",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9C4WYfgGPWk",
+     "titre": "6 COSE che NON ti hanno detto sul LINGUAGGIO del CORPO",
+     "chaine": "Detective Skills | Microespressioni",
+     "vues": "11K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "10:21",
+     "avatar": "https://yt3.ggpht.com/SP5P4DpBsEVbXV0DM5ggoYKt7b9SDq-IsYP1zLU3mbQGPsRWU4sD6RHBeTU0ZCkaLYebti_e_Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DOMINAR",
+     [
+      {
+       "t": "A LINGUAGEM CORPORAL",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N4ALCBXe_Y8",
+     "titre": "Técnicas de linguagem corporal para apresentações",
+     "chaine": "ÓHQUEMFALA! Comunicação e Oratória",
+     "vues": "63 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "18:05",
+     "avatar": "https://yt3.ggpht.com/rP1nk5acSTAZ_39dY9GnRIOx6fr5SdhHvXmcFMhx6lAkQrjRT6zbt0g14fSno3cWgsUcQXvCJZA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ÖZGÜVENLİ",
+     [
+      {
+       "t": "BEDEN DİLİ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RastG_UKq84",
+     "titre": "Daha Öz Güvenli Bir Beden Dili",
+     "chaine": "Psikolog Tuba Dadaşoğlu",
+     "vues": "421 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "14:33",
+     "avatar": "https://yt3.ggpht.com/4r7t6tRSCtfipLR_bpfHnJlQxmAZEhvpBP8AJvj4Cx4sSFkll5DHs8Gq3C83wQv-21n36AJoMd4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ STĂPÂNEȘTI",
+     [
+      {
+       "t": "LIMBAJUL TRUPULUI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gcIts-VI1UM",
+     "titre": "Alex Tihon, cum transmitem incredere prin limbajul trupului?",
+     "chaine": "Limbajul Trupului",
+     "vues": "340 vizionări",
+     "date": "acum 1 an",
+     "duree": "20:30",
+     "avatar": "https://yt3.ggpht.com/_oSnFvMcoAq95orHo4uA3odiLLCko-2SQqyEcyPqHSp-qj0qCAodgBkDQzbh2fn-_VV2xF1L=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ROZUMĚT",
+     [
+      {
+       "t": "ŘEČI TĚLA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JAtTViDyB2g",
+     "titre": "Řeč těla: Jak vnímat a rozumět signálům druhých.",
+     "chaine": "Pavel Procházka",
+     "vues": "295 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "13:03",
+     "avatar": "https://yt3.ggpht.com/7qkSLG6DKlK2W6XEWnTyvausSZCtVTpRyxtGC58uUFKYU4am-5ikSlkJePB6SUw6zlhL1aaK=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FEJLESZD",
+     [
+      {
+       "t": "A TESTBESZÉDED",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Dn6E-TyuBK8",
+     "titre": "Testbeszéd fejlesztése - tippek férfiaknak",
+     "chaine": "Magabiztosférfi.hu",
+     "vues": "10 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nHMVq27h4aRKort2BZvtqb6YR-ZxA6TtvryLKhigcTXw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΔΟΥΛΕΨΕ",
+     [
+      {
+       "t": "ΤΗ ΓΛΩΣΣΑ ΤΟΥ ΣΩΜΑΤΟΣ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cPWl0DlhAoA",
+     "titre": "7 τρόποι να έχεις αυτοπεποίθηση με τη γλώσσα σώματος | Agnes Alice Mariakaki",
+     "chaine": "Agnes Alice Mariakaki",
+     "vues": "61 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "10:36",
+     "avatar": "https://yt3.ggpht.com/rkttEp8D4t2dpQQ8g7V-cUvWKCZpecKEyBeEawkJAWvPyCOjRG2ynSfltGfDPqcWUgUy_c5jyw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "GOVOR TELA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D81x4bL3X3c",
+     "titre": "Kako bolje možemo proceniti ljude : prateći GOVOR TELA ili slušajući šta GOVORE ?",
+     "chaine": "Dubinska Psihologija i korisni Životni Saveti",
+     "vues": "2 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "14:34",
+     "avatar": "https://yt3.ggpht.com/J170L1g8z7f0LPo0VCmfbp5iopQ_tiLARBPI5E4Zw-Mzc4rQln4St_s6YlGPZBaaKeYvODAZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "EL LENGUAJE CORPORAL",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nSGNn9VAb3s",
+     "titre": "Lee a Cualquiera en 10 Segundos (Lenguaje Corporal)",
+     "chaine": "Mejora Diaria",
+     "vues": "2,1 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "17:44",
+     "avatar": "https://yt3.ggpht.com/Jp-JdsMqvyTOTInAOAIxzdX86LWBBf_BDB6F1CxJyewgSd0T5W2m88sCaZdjXCZykIp4C6rD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "TENER",
+     [
+      {
+       "t": "UN LENGUAJE CORPORAL SEGURO",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AExIhr6hkok",
+     "titre": "Aprende a Tener un LENGUAJE CORPORAL SEGURO",
+     "chaine": "La Píldora Mágica",
+     "vues": "423 k vistas",
+     "date": "hace 5 años",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/mbvY1PpASlEGdtBb6rCSXf5WnBQ4DOUG-vdyEKKVvB6zyNbvY0Br9NNpcdbTe0Z9aS0Rx9hg1Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PANOWAĆ",
+     [
+      {
+       "t": "NAD MOWĄ CIAŁA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Qknbwi1FDQg",
+     "titre": "4 OZNAKI które sugerują pewność siebie *mowa ciała*",
+     "chaine": "Piotr Tomaszewski Podcast",
+     "vues": "16 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "7:11",
+     "avatar": "https://yt3.ggpht.com/5F5BQFPPTEtAy8vJDKdhUmJGXI08i9CU8VHIsHTd1mJ18oh_gSyXCRcBp_2fLul65jxd_dLhQYk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYŽAROVAŤ",
+     [
+      {
+       "t": "SEBAVEDOMIE",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vFatl1ZOW-g",
+     "titre": "Vyžaruj extrémne sebavedomie (aj keď si ticho a nič nehovoríš)",
+     "chaine": "Tomáš Vepi",
+     "vues": "11 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "18:12",
+     "avatar": "https://yt3.ggpht.com/Gll-rBV43edXEesNUFwJx4WgfpKOEMyRMY6rsQwfpJZ9LTWNEGID_VRskor7ffEuksDDYibN=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "GOVOR TIJELA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jXOKQ2gka-k",
+     "titre": "Pročitajte Ljude Čim Ih Vidite (14 Primjera Govora Tijela)",
+     "chaine": "Online Lekcije",
+     "vues": "40 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "3:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BEHÄRSKA",
+     [
+      {
+       "t": "KROPPSSPRÅKET",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OBIwx3nw_zo",
+     "titre": "Briljera när du ska presentera - Ditt kroppsspråk avslöjar dig",
+     "chaine": "Motivation.se",
+     "vues": "36 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "3:16",
+     "avatar": "https://yt3.ggpht.com/ZKOm9wzv-MQpObFqx55eEZSL8GhW_n88hQGbM-dQub5Jz4VAmgRA_9YornCwvweesMd12jAQGA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LASĪT",
+     [
+      {
+       "t": "ĶERMEŅA VALODU",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0Yom1evunFg",
+     "titre": "Ķermeņa valoda",
+     "chaine": "Runas skola",
+     "vues": "796 skatījumi",
+     "date": "pirms 2 gadiem",
+     "duree": "5:22",
+     "avatar": "https://yt3.ggpht.com/_iIzRgqD-Imyrgzvn1A1yuy4aXoGJ5dvaWaIXqEr5dEY6nbqLihbDMh-jUgI-HXC-GVOBqjZIA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "РАЗЧИТАЙ",
+     [
+      {
+       "t": "ЖЕСТОВЕТЕ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oFJcD9V3Cvo",
+     "titre": "🤫 10 жеста с ръце, които те издават без да знаеш",
+     "chaine": "Maria Lozanova",
+     "vues": "232 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "13:41",
+     "avatar": "https://yt3.ggpht.com/shhZcz291oOF-BIPnhQb_NLGtEtp-5B8Os0SfBTg8R9NxPTAKEFv8sVY5CxgzShyo0XphyhIabQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "KEHONKIELI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "g5ujqo2pnA0",
+     "titre": "Kohtaamisen taito ja kehonkieli",
+     "chaine": "Rautahöyhen Oy",
+     "vues": "674 katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "2:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lFqPj08Rfl8H2g3EKHQKdosJxlNgEmAna9izMPJKvb_A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠTAISYTI",
+     [
+      {
+       "t": "LAIKYSENĄ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E3RazJgJWEc",
+     "titre": "Kaip pagerinti laikyseną - višutinės kūno dalies stiprinimas 1",
+     "chaine": "Dienos Treniruotė",
+     "vues": "2,1 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "7:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0l0qOrgmHE-W439E1y30k_pS964umSRRZcCdehwPU2g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "NOURRIR",
+     [
+      {
+       "t": "SES CONVERSATIONS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FEED",
+     [
+      {
+       "t": "YOUR CONVERSATIONS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "GESPRÄCHE",
+     [
+      {
+       "t": "BEREICHERN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "ARRICCHIRE",
+     [
+      {
+       "t": "LE CONVERSAZIONI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ENRIQUECER",
+     [
+      {
+       "t": "SUAS CONVERSAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SOHBETLERİNİ",
+     [
+      {
+       "t": "ZENGİNLEŞTİR",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI ÎMBOGĂȚEȘTI",
+     [
+      {
+       "t": "CONVERSAȚIILE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "OBOHATIT",
+     [
+      {
+       "t": "SVÉ ROZHOVORY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "GAZDAGÍTSD",
+     [
+      {
+       "t": "A BESZÉLGETÉSEID",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΕΜΠΛΟΥΤΙΣΕ",
+     [
+      {
+       "t": "ΤΙΣ ΣΥΖΗΤΗΣΕΙΣ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "OBOGATITI",
+     [
+      {
+       "t": "SVOJE RAZGOVORE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ENRIQUECER",
+     [
+      {
+       "t": "TUS CONVERSACIONES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ENRIQUECER",
+     [
+      {
+       "t": "TUS CONVERSACIONES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WZBOGACIĆ",
+     [
+      {
+       "t": "SWOJE ROZMOWY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OBOHATIŤ",
+     [
+      {
+       "t": "SVOJE ROZHOVORY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OBOGATITI",
+     [
+      {
+       "t": "SVOJE RAZGOVORE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BERIKA",
+     [
+      {
+       "t": "DINA SAMTAL",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "BAGĀTINĀT",
+     [
+      {
+       "t": "SAVAS SARUNAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ОБОГАТИ",
+     [
+      {
+       "t": "РАЗГОВОРИТЕ СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RIKASTA",
+     [
+      {
+       "t": "KESKUSTELUJASI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PRATURTINTI",
+     [
+      {
+       "t": "SAVO POKALBIUS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉUSSIR",
+     [
+      {
+       "t": "UN ORAL",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PN0YPICyIXc",
+     "titre": "7 conseils importants pour réussir vos examens Oraux",
+     "chaine": "FabienOlicard",
+     "vues": "518 k vues",
+     "date": "il y a 8 ans",
+     "duree": "5:28",
+     "avatar": "https://yt3.ggpht.com/hOu5CGjWlGlRYry-hXYT20RX4D5XkZcxJ_DOfkz24oK2-UQKLSJjhkhdaZtSxcY2eS8X8PVr=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "NAIL",
+     [
+      {
+       "t": "A PRESENTATION",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1sOgYNgq88E",
+     "titre": "What’s the best way to give a presentation?",
+     "chaine": "TED-Ed",
+     "vues": "943K views",
+     "date": "1 year ago",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "ÜBERZEUGEND",
+     [
+      {
+       "t": "PRÄSENTIEREN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vDwiKMsoEP4",
+     "titre": "Rhetorik: 5 Tricks für überzeugende Präsentationen",
+     "chaine": "RedeFabrik - Kommunikation & Charisma",
+     "vues": "23.776 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "7:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n-amDRIUD0mk0CI3xOcWzaskdQKqCEzbk6aiNF5vN6x6I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "PREPARARE",
+     [
+      {
+       "t": "UNA PRESENTAZIONE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ex5WV6Dy9vY",
+     "titre": "Come si prepara una presentazione: una mini guida passo/passo",
+     "chaine": "Marco Montemagno",
+     "vues": "143K visualizzazioni",
+     "date": "9 anni fa",
+     "duree": "3:36",
+     "avatar": "https://yt3.ggpht.com/EOMbOyBvSy-zofGVKXy0JJ8RCbXZSXo9ZJHgFvCOqXe0LXx6q5WRZ4SecYtjZMtnjGUJlcU3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "BOAS APRESENTAÇÕES",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ded0NZyK_TE",
+     "titre": "COMO FAZER BOAS APRESENTAÇÕES E FALAR EM PÚBLICO! - Débora Aladim",
+     "chaine": "Débora Aladim",
+     "vues": "1,3 mi visualizações",
+     "date": "há 8 anos",
+     "duree": "23:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lFEtf74hQTl0uQmbVMrdocLyjP89VDf8t7L6UH963fYLMm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ETKİLİ",
+     [
+      {
+       "t": "SUNUM YAP",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Kie5Qi_Uae4",
+     "titre": "Etkili Sunum Hazırlama Teknikleri - Full Eğitim",
+     "chaine": "Hakan Çamoğlu",
+     "vues": "196 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "19:49",
+     "avatar": "https://yt3.ggpht.com/fS1tT9pAg4QeCcYqDXcfjoo4FFWe3nGF9k_9A2dlY2dHIGqy44WFk5FG9VAJfNpcah53aTWjDA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ VORBEȘTI",
+     [
+      {
+       "t": "BINE ÎN PUBLIC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CPbILJZL_e0",
+     "titre": "Vorbești în public? Evită aceste 9 greșeli fatale în prezentări",
+     "chaine": "Ovidiu Oltean",
+     "vues": "87 K vizionări",
+     "date": "acum 1 an",
+     "duree": "22:21",
+     "avatar": "https://yt3.ggpht.com/FBzimQk0C2wKRR4S8povtF9H8Iv3mLhuCeZlS_J8SzcqRSwjqYiY3W-Gcn7HqbZaSQvUkchUMw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SPRÁVNĚ",
+     [
+      {
+       "t": "PREZENTOVAT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bhqZQiwhDHY",
+     "titre": "Jak správně prezentovat z projektoru či u flipchartu",
+     "chaine": "KurzyKomunikace.cz",
+     "vues": "16 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "3:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJlWIw0DQD-aooh0Vu07f5VTAtH7tt3_0iQvJ-C0Zr1A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "BESZÉLJ",
+     [
+      {
+       "t": "HITELESEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Vjxb7VZYsqo",
+     "titre": "Nyilvános beszéd - így hiteles és hatásos | kommunikációs tréning gyakorlatok, tanfolyam",
+     "chaine": "Manhertz József",
+     "vues": "9,9 E megtekintés",
+     "date": "11 évvel ezelőtt",
+     "duree": "7:25",
+     "avatar": "https://yt3.ggpht.com/An87dMqK7Cm8bvaDDRvKH15a-IdNOoqW9cVIM3DFtYcYpt-hm8g_JJaY0Ft06h1u-DDr5Dd8gD4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΓΙΝΕ",
+     [
+      {
+       "t": "ΚΑΛΟΣ ΟΜΙΛΗΤΗΣ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L6VX8detgQM",
+     "titre": "5 μυστικά για να γίνεις επιτυχημένος ομιλητής | Νίνα Καλούτσα",
+     "chaine": "Nina Kaloutsa - VOICE. PUBLIC SPEAKING. PRESENCE.",
+     "vues": "3,8 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/KOXn-EzywU8PzoMq488A8WyrcpXpMS4pfr_vARxHlY1Ds20DEElkgzWOVwNJD-a2o0X6iOxW3g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ODRŽATI",
+     [
+      {
+       "t": "JAVNI NASTUP",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aV32yvOwYfQ",
+     "titre": "Javni nastup - Šta čini uspešan javni nastup? | Učionica medijske pismenosti",
+     "chaine": "Novosadska novinarska škola",
+     "vues": "6,1 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "7:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtsb5QqCjthDEy6Th62lx775csdXWtd1GAhONGWGzDlgA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "UNA BUENA EXPOSICIÓN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3-2pwlEZR9U",
+     "titre": "¿Cómo hacer una buena presentación oral?",
+     "chaine": "Profe Marcos Vélez",
+     "vues": "11 K visualizaciones",
+     "date": "hace 7 años",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kQ_-c7zo9z1xdGxA-VXdRW9Ae9_9KSwJL_kDDcvox-nrou=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "EXPONER",
+     [
+      {
+       "t": "EN CLASE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BwAtqPAnHu4",
+     "titre": "☝️Cómo EXPONER EN CLASE Fácilmente y sin Nervios (Mi Método Secreto en 5 Pasos)",
+     "chaine": "Pablo Lomeli",
+     "vues": "1.6 M de vistas",
+     "date": "hace 3 años",
+     "duree": "13:49",
+     "avatar": "https://yt3.ggpht.com/TNrzGZw9eayfdIOn3hNMPKS2hmpPTF69bQewxOgaxylAbPt9GNZ1FtutSCiQQhI_7WUli7Hbrg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PROWADZIĆ",
+     [
+      {
+       "t": "UDANE PREZENTACJE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "621Ws_-0GOo",
+     "titre": "W jaki sposób prowadzić udane prezentacje? - Mateusz Grzesiak Lifehacks #3 - [ Mateusz Grzesiak ]",
+     "chaine": "Mateusz Grzesiak",
+     "vues": "68 tys. wyświetleń",
+     "date": "11 lat temu",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbV7etm-Zy7llvwrO_naC5cc4sjse77vNpsKkUxvyUPw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PREZENTOVAŤ",
+     [
+      {
+       "t": "PRED ĽUĎMI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MFzzQFKUVt8",
+     "titre": "Ako prezentovať pred ľuďmi na 1*",
+     "chaine": "Zmudri",
+     "vues": "5,3 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/xZKDYhC-Y7ImQZo-48SSWC0cH8Bt_89FNDhs808CRafYsrWwG-oVnyCezqfFGqdC_igp25lF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OPUSTITI SE",
+     [
+      {
+       "t": "PRED LJUDIMA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xtuUpRCBnl0",
+     "titre": "Kako se opustiti pred kamerom? | Savjeti i vježbe za javni nastup tijekom kojeg ćeš zvučati kao TI",
+     "chaine": "Ana Labaš",
+     "vues": "388 pregleda",
+     "date": "prije 3 godine",
+     "duree": "9:50",
+     "avatar": "https://yt3.ggpht.com/CH8T6-RUWcHSamkrYTirHWkhoYKApXdbdfYQGot2xwZNQKX5sYOZDI-dnoDL3nhFVmbsp08J=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "HÅLLA EN",
+     [
+      {
+       "t": "MUNTLIG PRESENTATION",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VQYPWUryG3o",
+     "titre": "Muntlig presentation",
+     "chaine": "Mariella Andersson",
+     "vues": "24 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "11:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ktqZ06rSTha5KQAWs-KjBQakgSrMTH-22iZQRAo8LU1g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "VEIDOT",
+     [
+      {
+       "t": "PREZENTĀCIJAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nYiyd8E-FXg",
+     "titre": "Ieteikumi prezentāciju veidošanai",
+     "chaine": "Mercuri International , SIA",
+     "vues": "1,3 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nyAXfmOqgmZLSWxaOZWAxK2M2obMqDt2OZqExoeNB1wg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ГОВОРИ",
+     [
+      {
+       "t": "ПРЕД ГОЛЯМА ПУБЛИКА",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "86GZ7tXb5w4",
+     "titre": "Трикове за говорене пред голяма публика!",
+     "chaine": "Юли Тонкин",
+     "vues": "6,3 хил. показвания",
+     "date": "преди 8 години",
+     "duree": "4:14",
+     "avatar": "https://yt3.ggpht.com/Bhow4NFYGpsV849okHO-AxgVnduu7Yq3_O9l4EtH4P-fyIyxyKnhuLC2aZAi_sEJ5oAxfbQ4Ig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ESIINNY",
+     [
+      {
+       "t": "KAMERAN EDESSÄ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W6TpYjte6bk",
+     "titre": "Esiintyminen kameran edessä - AntinStory22",
+     "chaine": "OneMinStory",
+     "vues": "1,5 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "1:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k1gS617ZPAxvPAW6U0xFNRtM1UVxXRpypBASjASKg6y-M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "KALBĖTI",
+     [
+      {
+       "t": "VIEŠAI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cEnwSmldRAs",
+     "titre": "Viešasis kalbėjimas: kaip drąsiai ir užtikrintai reikšti mintis?",
+     "chaine": "Alisa Management Laboratory",
+     "vues": "3,7 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "40:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k1OJNYZJDqfCWQZmW0HPqwSiqwOIjrGTZuQv230xxL9Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LANCER",
+     [
+      {
+       "t": "UNE CONVERSATION",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VAJe1uCxQQY",
+     "titre": "Comment Débuter une Conversation avec N'importe Qui",
+     "chaine": "Laganne",
+     "vues": "465 k vues",
+     "date": "il y a 2 ans",
+     "duree": "7:52",
+     "avatar": "https://yt3.ggpht.com/-ceP61H04EOsy9TFXzTYrBxh3CGsGRVX-rctTgvgZ2QuwuoZBZ88M432hz9Zq8eoZhQEGaX47A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "START",
+     [
+      {
+       "t": "A CONVERSATION",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1mAtV2uFT-w",
+     "titre": "How to Start a Conversation Without Making It Awkward",
+     "chaine": "ThatGuy",
+     "vues": "166K views",
+     "date": "1 month ago",
+     "duree": "7:33",
+     "avatar": "https://yt3.ggpht.com/ONbc2Df39BjmVA01vnzzGO6stXm63saNAqTY6xdA8JzyWrySEid_FBoGX1B7mujh4bSqgQWW_Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SMALLTALK",
+     [
+      {
+       "t": "MEISTERN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tRSYtflUENg",
+     "titre": "3 Smalltalk-Tricks für Leute, die Smalltalk hassen",
+     "chaine": "Sebastian",
+     "vues": "48.150 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "2:49",
+     "avatar": "https://yt3.ggpht.com/fqm2NW8YsXAvncRZWLR2CaHMZDZqAsSpYN2BUj6KnWotP4Ca_eFbCiPT5ZFZa40Po3Wznlj3vA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "INIZIARE",
+     [
+      {
+       "t": "UNA CONVERSAZIONE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JaF7axqLHXI",
+     "titre": "10 modi per iniziare una Conversazione piacevole",
+     "chaine": "Comunicare il Sorriso di Dio",
+     "vues": "7,9K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kUCBvTEJzpCe2d39kO0MmThhhFwHgKZA1NScIkuh0yYeY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PUXAR",
+     [
+      {
+       "t": "ASSUNTO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "F1hCIqduWRM",
+     "titre": "COMO SEMPRE TER ASSUNTO COM QUALQUER PESSOA",
+     "chaine": "Academia do Carisma",
+     "vues": "314 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "8:23",
+     "avatar": "https://yt3.ggpht.com/Z1MEhLTcH_KQnq6gcFJM2ROqR1NUIybbdI7eu7xx5MbrtlLnDy06Tsc6qVauNEJYC_Wy8Js8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SOHBETİ",
+     [
+      {
+       "t": "KEYİFLİ KIL",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7aUECUdA_5A",
+     "titre": "Sizinle Sohbet Etmeyi Sevecekler. (5 özellik)",
+     "chaine": "Diksiyon TV - Mennan Şahin",
+     "vues": "382 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "6:28",
+     "avatar": "https://yt3.ggpht.com/svQSi2Ypzs_jz7kX9wIS-qakjO2bXC0wwOFR_vRDpFpfFeN0uIhhVO0B3IW0dabtO85yyQiCAQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNCEPI",
+     [
+      {
+       "t": "O CONVERSAȚIE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cMVFGbc2siY",
+     "titre": "Cum sa incepi o conversatie",
+     "chaine": "Cristian Stan",
+     "vues": "60 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "7:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nPRh224MsnPnaurMfz4xgbZdq8MZM_h3VwMpb6VukNroU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZAČÍT",
+     [
+      {
+       "t": "KONVERZACI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6mCmru24BOI",
+     "titre": "Jak začít a udržet konverzaci s kýmkoliv",
+     "chaine": "Dominika Chaloupková",
+     "vues": "10 tis. zhlédnutí",
+     "date": "před 3 měsíci",
+     "duree": "8:42",
+     "avatar": "https://yt3.ggpht.com/vUxOu-8DxJ1kXPCRycz3NUzLGzNuXtTLnrEJ2A2dBYSpYMx9tz0mx_GPV92F1NwqFdq7PhZnWA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "KEZDEMÉNYEZZ",
+     [
+      {
+       "t": "BESZÉLGETÉST",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "91f1DdGFvtg",
+     "titre": "9 beszélgetésindító, ami mindig működik",
+     "chaine": "Tudástár Klub",
+     "vues": "17 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "9:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k9O8l32wzNxCGROpzANlVY7ad0Py_c6yQkL70fkmsIjA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΞΕΚΙΝΑ",
+     [
+      {
+       "t": "ΜΙΑ ΣΥΖΗΤΗΣΗ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9OYTzOQT_CE",
+     "titre": "Πώς να ξεκινήσω συζήτηση με ένα άτομο που με ενδιαφέρει",
+     "chaine": "Τάνια Μπαταλαμά",
+     "vues": "54 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "3:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ng3oZmx7md-DVqySBE7NClfb4E214jJhQQpUhEGChhLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZAPOČETI",
+     [
+      {
+       "t": "RAZGOVOR",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5BQd4Lq8Bw4",
+     "titre": "Kako započeti razgovor u bilo kojoj situaciji",
+     "chaine": "Boris Teodosijević",
+     "vues": "32 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "14:31",
+     "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "INICIAR",
+     [
+      {
+       "t": "UNA CONVERSACIÓN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WcOjpogubs4",
+     "titre": "Cómo Iniciar Una Conversación Con Cualquiera? Supera La Timidez y Habla Con Confianza",
+     "chaine": "Adrià Solà Pastor",
+     "vues": "895 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "14:07",
+     "avatar": "https://yt3.ggpht.com/teuevM7HuT6ap1FW50v80NmmwmuNJhyKiWhznSEmFleIqPES39v7MksSKi4sLDPTn2C0u87D_g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "NUNCA QUEDARTE",
+     [
+      {
+       "t": "SIN TEMA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jVfNfCxptbw",
+     "titre": "El Arte de Jamás Quedarte Sin Tema de Conversación",
+     "chaine": "De Verdad Simple",
+     "vues": "1.5 M de vistas",
+     "date": "hace 1 año",
+     "duree": "10:05",
+     "avatar": "https://yt3.ggpht.com/ZxK5VOj8qooybhE_7J0jehUuL2q9Ok7YzWevqTQAnYmq_NEQletqdcUjNGB0Zy7t-JjJ-u63=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZACZĄĆ",
+     [
+      {
+       "t": "ROZMOWĘ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7Wt5mnOA8y4",
+     "titre": "Jak zacząć rozmowę z obcym człowiekiem",
+     "chaine": "Alex Barszczewski - Życie Pełne Życia",
+     "vues": "83 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "14:56",
+     "avatar": "https://yt3.ggpht.com/84jn3vRRzdi0Pk6zTIHkSBBE2abEpB2JOtxWxn8O4CiQOuiJUDXvjFWnxzu2JykkTnFCeVhK1g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "LEPŠIE",
+     [
+      {
+       "t": "KOMUNIKOVAŤ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "meCaDMtjwNQ",
+     "titre": "12 minút, ktoré zmenia spôsob ako komunikuješ",
+     "chaine": "Tomáš Vepi",
+     "vues": "10 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "12:19",
+     "avatar": "https://yt3.ggpht.com/Gll-rBV43edXEesNUFwJx4WgfpKOEMyRMY6rsQwfpJZ9LTWNEGID_VRskor7ffEuksDDYibN=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZAPOČETI",
+     [
+      {
+       "t": "RAZGOVOR",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "u2db6CIweYw",
+     "titre": "Kako Započeti Razgovor Sa Bilo Kim",
+     "chaine": "Online Lekcije",
+     "vues": "189 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "5:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "STARTA",
+     [
+      {
+       "t": "ETT SAMTAL",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FuAQQ9-YhE0",
+     "titre": "6 SÄTT ATT STARTA EN KONVERSATION MED VEM SOM HELST",
+     "chaine": "Fanny Nord",
+     "vues": "27 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "9:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nlT8gG5HFnAxxTp3pl5AH9BaEDSwwHC-3MVfDSCRE6JgQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "RUNĀT",
+     [
+      {
+       "t": "AR GRŪTIEM CILVĒKIEM",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iBqjz1pLzWk",
+     "titre": "Kā runāt ar vainotājiem, vispārinātājiem un drāmas pulciņa cilvēkiem",
+     "chaine": "Runas skola",
+     "vues": "571 skatījums",
+     "date": "pirms 1 gada",
+     "duree": "9:14",
+     "avatar": "https://yt3.ggpht.com/_iIzRgqD-Imyrgzvn1A1yuy4aXoGJ5dvaWaIXqEr5dEY6nbqLihbDMh-jUgI-HXC-GVOBqjZIA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЗАГОВОРИ",
+     [
+      {
+       "t": "ВСЕКИ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5hirwW6iN6A",
+     "titre": "6 начина как да заговориш ВСЕКИ уверено 💫",
+     "chaine": "Maria Lozanova",
+     "vues": "45 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/shhZcz291oOF-BIPnhQb_NLGtEtp-5B8Os0SfBTg8R9NxPTAKEFv8sVY5CxgzShyo0XphyhIabQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "VAHVISTA",
+     [
+      {
+       "t": "ITSEVARMUUTTA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HLBkB6Qt3BM",
+     "titre": "Itsevarmuuden lisääminen - 3 käytännön tapaa vahvistaa itsevarmuutta",
+     "chaine": "uskallainnostua",
+     "vues": "4,6 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "9:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLPuW3ad9t096flz16WCgW1BPmrsXU8l-8y9MJKA98B1o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUPRASTI",
+     [
+      {
+       "t": "BENDRAVIMĄ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qkUh1TkhUYc",
+     "titre": "2 / Bendravimo psichologija: santykiai – su dėstytoja Laura Rimkute –",
+     "chaine": "iGrow / Identity Institute",
+     "vues": "325 peržiūros",
+     "date": "prieš 9 metus",
+     "duree": "2:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ngVPuQeX1T7Oc3iucxhfwXlPq5fboOoD1bWDwJATenEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  }
+ ]
+}

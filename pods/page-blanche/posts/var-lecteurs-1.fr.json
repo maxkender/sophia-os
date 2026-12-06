@@ -1,0 +1,363 @@
+{
+ "post_id": "var-lecteurs-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "ruining your memory"
+     ],
+     "fr": "10/10 habitudes qui flinguent ta mémoire en douce",
+     "texte": "ce que les lecteurs font autrement"
+    },
+    "T4": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(pas une question de temps)",
+     "alignement": "droite"
+    },
+    "T2": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1a5bfbf5.jpg",
+      "boite": [
+       0,
+       0,
+       1664,
+       2496
+      ]
+     }
+    },
+    "I2": {
+     "remplacer": {
+      "source": "sources/os_0278531a.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    },
+    "I3": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "listening to music all the time"
+     ],
+     "fr": "écouter de la musique [[tout le temps]]",
+     "texte": "le soir, [[un livre au lit]]"
+    },
+    "T2": {
+     "en": [
+      "on walks, in the shower, while you study, before",
+      "you sleep"
+     ],
+     "fr": "en marchant, sous la douche, en révisant, avant de dormir",
+     "texte": "le tel charge loin du lit, le livre attend sur la table de nuit"
+    },
+    "T5": {
+     "en": [
+      "your brain uses quiet",
+      "moments to replay and",
+      "store what happened in",
+      "your day"
+     ],
+     "fr": "ton cerveau profite des moments calmes pour [[rejouer et ranger]] ta journée",
+     "texte": "un écran le soir [[retarde le sommeil]], sa lumière trompe ton cerveau"
+    },
+    "T6": {
+     "en": [
+      "give it 10 minutes of",
+      "silence and you'll",
+      "remember so much more"
+     ],
+     "fr": "offre-lui 10 minutes de silence et [[tu retiendras bien plus]]",
+     "texte": "10 pages et [[le sommeil arrive tout seul]]"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T7": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_11287cde.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching productivity videos"
+     ],
+     "fr": "mater des [[vidéos de productivité]]",
+     "texte": "ils [[écrivent dans leurs livres]]"
+    },
+    "T2": {
+     "en": [
+      "study with me, how i plan my week, 5am morning",
+      "routines, you watch other people be productive"
+     ],
+     "fr": "study with me, ma semaine, routines à 5h du mat, tu regardes les autres [[être productifs]]",
+     "texte": "ils soulignent, cornent les pages, notent des « ?! » dans la marge, le livre devient [[un vrai brouillon]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "like you’ve actually",
+      "done something"
+     ],
+     "fr": "ton cerveau prend [[sa dose de dopamine]] comme si t'avais bossé",
+     "texte": "redire une idée avec tes mots, c'est ce qui [[la fait rester]]"
+    },
+    "T4": {
+     "en": [
+      "close the video and do the thing instead"
+     ],
+     "fr": "ferme la vidéo et [[fais-le vraiment]]",
+     "texte": "un crayon glissé dans le livre, [[toujours]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0777402d.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "leur tel sert [[à autre chose]]"
+    },
+    "T2": {
+     "en": [
+      "you watch hundreds of videos",
+      "a day and can't remember a",
+      "single one by dinner. that is",
+      "frying your memory"
+     ],
+     "fr": "tu regardes des centaines de vidéos par jour et le soir [[t'en as plus une seule en tête]]. ça grille ta mémoire",
+     "texte": "le tel, ils l'ont en main comme tout le monde. mais ils évitent le feed sans fin qui [[te vide la tête]]"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "fr": "ce qui a remplacé mon scroll, c'est un livre le soir, des balades sans musique et [[l'appli Sophia]], hier sur Camus",
+     "texte": "avant je scrollais H24, maintenant j'apprends un truc en 5 min sur [[l'appli Sophia]], hier c'était Camus et Sisyphe"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "fr": "[[protège ta mémoire !!]]",
+     "texte": "[[lis, même 5 min !!]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "typing notes on your laptop"
+     ],
+     "fr": "prendre tes notes [[sur ton ordi]]",
+     "texte": "ils ont [[le prochain livre]] prêt"
+    },
+    "T2": {
+     "en": [
+      "typing is so fast that you",
+      "copy everything word for",
+      "word without thinking",
+      "about it"
+     ],
+     "fr": "tu tapes si vite que tu recopies tout [[mot pour mot]] sans y réfléchir",
+     "texte": "un livre fini le soir ? le suivant attend déjà sur la pile, [[pas de trou]] de trois semaines"
+    },
+    "T3": {
+     "en": [
+      "writing by hand forces you",
+      "to put it in your own words,",
+      "so it actually sticks"
+     ],
+     "fr": "écrire à la main t'oblige à [[le dire avec tes mots]], du coup ça reste vraiment",
+     "texte": "ils notent chaque titre qu'on leur conseille, du coup [[jamais en panne]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00525728.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "reading book summaries"
+     ],
+     "fr": "lire des [[résumés de livres]]",
+     "texte": "ils vont à la [[bibliothèque]]"
+    },
+    "T2": {
+     "en": [
+      "blinkist, 10 minute youtube recaps, “5 lessons from",
+      "atomic habits” threads, you feel like you’ve read 50",
+      "books this year"
+     ],
+     "fr": "applis de résumés, récaps vidéo de 10 min, threads « 5 leçons de… », t'as l'impression d'avoir [[lu 50 livres cette année]]",
+     "texte": "c'est souvent gratuit, tu repars avec trois livres, et si le premier te gave, tu le rends [[sans avoir dépensé un centime]]"
+    },
+    "T3": {
+     "en": [
+      "but you only get the",
+      "conclusions, never the",
+      "thinking that got there"
+     ],
+     "fr": "mais t'as que [[les conclusions]], jamais le raisonnement derrière",
+     "texte": "un emprunt a [[une date de retour]], ça motive à l'ouvrir"
+    },
+    "T4": {
+     "en": [
+      "so a week later you",
+      "remember nothing,",
+      "because your brain",
+      "never did the work"
+     ],
+     "fr": "une semaine après t'as tout oublié, parce que [[ton cerveau a rien fait]]",
+     "texte": "et c'est en traînant dans les rayons qu'on tombe sur [[le livre qu'on cherchait pas]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0d760124.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  }
+ }
+}

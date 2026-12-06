@@ -1,0 +1,109 @@
+{
+ "id": "fa-082",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Skills That Make You Hard To Replace"
+ },
+ "legendes": {
+  "en": "3 Skills That Make You Hard To Replace #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7541284794651527966"
+ },
+ "notes": "cta B, Sophia en 3e étape. Full test (quota BLEO V2 du 06/12) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : master excel, speak without rambling, write clearly. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 SKILLS",
+       "bronze": true
+      }
+     ],
+     "THAT MAKE YOU",
+     [
+      {
+       "t": "HARD TO REPLACE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MASTER",
+     "EXCEL"
+    ],
+    "video": {
+     "id": "LgXzzu68j7M",
+     "titre": "Excel Tutorial for Beginners",
+     "chaine": "Kevin Stratvert",
+     "vues": "8M views",
+     "date": "3 years ago",
+     "duree": "16:17",
+     "avatar": "https://yt3.ggpht.com/FHaircC3fnPqOhk3M4POJQlPF2_yVnCj5W60SNbFL_zK5jzmJ5mNyFVaoLKZufC4uPo4WP8gQw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPEAK",
+     "WITHOUT RAMBLING"
+    ],
+    "video": {
+     "id": "5m-C5mwpmxU",
+     "titre": "The 3-2-1 Speaking Trick That Forces You To Stop Rambling!",
+     "chaine": "Vinh Giang",
+     "vues": "8.6M views",
+     "date": "1 year ago",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/9tb3n5juqeflrf4pSonU3AMOyFpVxqmmuhhUR1ikjiFWAY5idhFBAXmRHPojPbb85zQNIEz5FA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A LITTLE",
+     "ABOUT EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WRITE",
+     "CLEARLY"
+    ],
+    "video": {
+     "id": "H3tw-qqnwj4",
+     "titre": "3 Tips for Clear and Concise Writing: How To Improve Your Writing",
+     "chaine": "High-Value Writing",
+     "vues": "62K views",
+     "date": "4 years ago",
+     "duree": "6:56",
+     "avatar": "https://yt3.ggpht.com/KgRYc7A23NwDhtZCelxPvU8-GsWCcyqtH09X5PJzYYRF_W97FesvaA98u-RQzSFlsGKxTu-B60c=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

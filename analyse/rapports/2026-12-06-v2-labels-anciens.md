@@ -16,7 +16,8 @@
 
 1. **Oui, il y a plus de récolte dans les labels anciens.** Dans les 7 labels, le plan V2 du 6/12 donne 392 créneaux à des gagnants à 10 k, contre 174 avant. Les tests passent de 142 à 49. Les gagnants sans 10 k passent de 368 à 190 créneaux.
    - Posts à 10 k attendus pour 100 créneaux : 4,9 avant, 8,4 en V2 (+70 %).
-   - Mais la plupart des créneaux en plus vont à des 10 k **resservis dans une langue déjà servie** (58 → 220). Ils font 7 % de posts à 10 k, contre 16 % pour un 10 k en langue neuve (116 → 172 créneaux).
+   - La plupart des créneaux en plus vont à des 10 k **resservis dans une langue déjà servie** (58 → 220). En moyenne, ils font 7 % de posts à 10 k, contre 16 % en langue neuve (116 → 172 créneaux).
+   - *Corrigé le 6/12 après-midi (§5) :* cet écart ne veut pas dire que le tirage se trompe. Ce qui reste en langue neuve dans les grosses langues, ce sont des 10 k faibles. Un fort gagnant resservi fait mieux.
 2. **Quatre labels n'ont plus rien à tester : smart_girl, alpha_male, RH et weird_alpha (0 test le 6/12), et clean_study n'en a qu'un.**
    - Aucun import frais. Les 505 full tests en attente ont été archivés.
    - Ce matin, les podz ont déposé exactement leur quota de full tests : 2, 2, 2, 2, 1, 1, 1.
@@ -147,5 +148,67 @@ La règle : on ne déclenche rien tant que le label a au moins 7 jours de stock 
 - P75 : rien n'a bougé ; les imports sont taris dans RH, clean_study, weird_alpha et alpha_male (§3).
 - P79 : proposition resserrée aux langues de moins de 7 jours de stock de 10 k (§4).
 - P89 (nouvelle) : l'échelle du §4 pour les labels sans rien à tester et à récolte courte.
+
+## 5. Précisions (6/12 après-midi, après les questions de Max)
+
+**1. Un 10 k resservi plutôt qu'un 10 k en langue neuve : pourquoi ?**
+
+Les 16 % et 7 % sont des moyennes qui mélangent des contenus très différents. La valeur du tirage explique l'essentiel de l'écart.
+
+Gagnants à 10 k servis hors test, labels anciens, posts mûrs du 16/11 au 2/12 :
+
+| Valeur du tirage | Langue neuve | Langue déjà servie |
+| --- | --- | --- |
+| moins de 1,5 | 4,9 % (304) | 2,8 % (290) |
+| 1,5 à 2,5 | 7,8 % (605) | 6,0 % (200) |
+| 2,5 à 4 | 15,4 % (552) | 11,1 % (190) |
+| 4 ou plus | 24,3 % (916) | 13,1 % (130) |
+
+- **À valeur égale,** la langue neuve fait mieux.
+- **Mais le stock en langue neuve des grosses langues est faible.** Les forts gagnants y ont déjà été postés : ces langues ont le plus de créneaux, elles ont été servies en premier.
+  - alpha_male en allemand : 46 contenus à 10 k jamais postés en allemand, de valeur médiane 1,3 (au plus 2,4). Les 10 k resservis choisis en allemand le 6/12 valent 4,5 en moyenne.
+  - Même chose en tr (médiane 1,2) et en el (1,3), et chez smart_girl en el (0,5).
+- Un 10 k n'est pas une garantie : certains contenus ont fait 10 k une fois, puis peu ailleurs. Leur valeur le dit.
+- **Le tirage a donc raison** de servir un fort gagnant déjà posté une ou deux fois dans la langue (environ 11 à 13 %) plutôt qu'un 10 k faible jamais posté (environ 5 à 8 %).
+- Limite : les valeurs mesurées viennent d'avant V2. Avec la fatigue à 0,8, un 10 k resservi vaut plus qu'avant à force égale.
+
+**2. « Court en de et tr (4 jours) » chez alpha_male.**
+
+Ça veut dire : il reste environ 50 contenus à 10 k jamais postés en allemand. alpha_male a 12 à 14 créneaux par jour en allemand. Si chaque créneau en prenait un, le stock tiendrait 4 jours.
+
+En pratique, le tirage n'y puise pas : il ressert des forts gagnants, qui font 13,2 % chez alpha_male. Ce n'est donc pas un problème pour alpha_male.
+
+**3. « Plein d'imports à tester », mais aucun test : le plafond de 30 jours.**
+
+Le tirage ne teste aucun import de plus de 30 jours. C'est le réglage `reglages.bleo.file_juger.age_max_import_jours = 30`, avec deux exceptions par label, `age_max_import_jours_labels` : history et psychologiefaits à 60.
+
+Imports qui pourraient être testés (moins de 2 passages, hors reprises) :
+
+| Label | Testables | Dont de moins de 30 jours |
+| --- | --- | --- |
+| alpha_male | 452 (401 jamais postés, importés de juillet à septembre) | 0 |
+| alpha_male_yellow | 102 | 20 |
+| weird_alpha | 96 | 1 |
+| smart_girl | 62 | 1 |
+| RH | 52 | 0 |
+| beau_smart_girl | 33 | 16 |
+| clean_study | 5 | 0 |
+
+- Les 4 imports récents d'alpha_male (23/11) sont des reprises : même accroche qu'une famille existante. Ils attendent le verdict de leur famille et ne sont pas testés.
+- **Conséquence pour P79 : pas de code à écrire.** Ajouter `"rh"` (et `"clean-study"`) à `age_max_import_jours_labels` suffit.
+  - Les tests V2 vont d'abord dans les langues à moins de 21 jours de stock, donc là où RH manque de récolte.
+  - Pour alpha_male, mieux vaut ne pas le faire : ses 40 places de test passeraient à des imports de plus de 60 jours (2,9 % en test), à la place de 10 k resservis (13,2 %).
+
+**4. « V2 gère déjà, il y place ses tests en premier » (alpha_male_yellow, beau_smart_girl).**
+
+« Ses tests », ce sont les créneaux de test du label : au plus 30 % de ses créneaux hors anglais, remplis par sa file à juger (imports frais d'abord, chacun sur 2 posts).
+- V2 choisit les langues de ces tests :
+  - d'abord celles où le label a le moins de 10 k à récolter ;
+  - au plus la moitié des créneaux d'une langue ;
+  - tr, pl et nl en dernier.
+- alpha_male_yellow, le 6/12 : 27 tests.
+  - 4 en de, 4 en it et 4 en es (4 à 6 jours de stock), puis 3 chacun en hu, fr, hr, el et sr.
+  - 0 en ro (15 jours), en tr et en lt.
+- La raison : dans une langue où il n'y a plus de bon gagnant à poster, un test ne prend la place que d'un post faible. Dans une langue riche en récolte, il prendrait celle d'un 10 k à 15-25 %.
 
 Requêtes : celles de ce rapport sont dans `analyse/outils/v2-labels-anciens-2026-12-06/`.

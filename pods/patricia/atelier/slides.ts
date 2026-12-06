@@ -61,6 +61,8 @@ export type Zone = {
   efface?: Effacement;
   /** Alignement (centré par défaut). */
   align?: "centre" | "gauche";
+  /** Couleur du texte noir (« #111111 » par défaut) : son gris d'une page de texte. */
+  couleur?: string;
   /** `calyra` : inclinaison en degrés (0 par défaut). */
   rotation?: number;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -471,7 +473,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         ctx.fillText(ln, lx, ly);
         ctx.restore();
       } else {
-        ctx.fillStyle = "#111111";
+        ctx.fillStyle = z.couleur ?? "#111111";
         ctx.fillText(ln, lx, ly);
       }
     }

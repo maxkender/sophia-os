@@ -1,0 +1,460 @@
+{
+ "id": "ps-013",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "the psychology of friendship",
+  "hu": "a barátság pszichológiája",
+  "sr": "psihologija prijateljstva",
+  "it": "la psicologia dell'amicizia",
+  "ro": "psihologia prieteniei",
+  "pt-BR": "a psicologia da amizade",
+  "tr": "arkadaşlığın psikolojisi"
+ },
+ "legendes": {
+  "en": "which one describes your friendships?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik illik a barátságaidra?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "šta od ovoga opisuje tvoja prijateljstva?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale descrive le tue amicizie?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "care îți descrie prieteniile?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual descreve suas amizades?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "hangisi arkadaşlıklarını anlatıyor?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "Echo Sax No.9 (sa musique du 8/11/2025)",
+  "url": "https://www.tiktok.com/music/echo-sax-no-9-7519915405457360913"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Full test : « the psychology of friendship », une accroche jamais faite chez nous, à son format (un point par slide, son titre suivi de deux-points, sa définition en serif blanc). SANS IA : ses slides de vieux livres du 2/10 sur son fond propre `livres`, sa couverture du 13/10 (fond propre couverture-psych, l'enseigne floutée). Slide Sophia en 4e (cta A, le LOGO, la phrase vraie). Faits vérifiés, sans chiffres ni années (chiffres elzéviriens).",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "the psychology\nof friendship"
+   },
+   "hu": {
+    "c": "a barátság\npszichológiája"
+   },
+   "sr": {
+    "c": "psihologija\nprijateljstva"
+   },
+   "it": {
+    "c": "la psicologia\ndell'amicizia"
+   },
+   "ro": {
+    "c": "psihologia\nprieteniei"
+   },
+   "pt-BR": {
+    "c": "a psicologia\nda amizade"
+   },
+   "tr": {
+    "c": "arkadaşlığın\npsikolojisi"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Proximity Effect:",
+    "d": "We're more likely to become friends with people we see often, like neighbours, classmates or colleagues."
+   },
+   "hu": {
+    "t": "A közelségi hatás:",
+    "d": "Nagyobb eséllyel barátkozunk össze azokkal, akiket gyakran látunk, például a szomszédainkkal, osztálytársainkkal vagy kollégáinkkal."
+   },
+   "sr": {
+    "t": "Efekat blizine:",
+    "d": "Češće se sprijateljimo sa ljudima koje često viđamo, poput komšija, drugova iz razreda ili kolega."
+   },
+   "it": {
+    "t": "L'effetto vicinanza:",
+    "d": "È più probabile diventare amici delle persone che vediamo spesso, come vicini di casa, compagni di classe o colleghi."
+   },
+   "ro": {
+    "t": "Efectul proximității:",
+    "d": "Ne împrietenim mai ușor cu oamenii pe care îi vedem des, ca vecinii, colegii de clasă sau colegii de muncă."
+   },
+   "pt-BR": {
+    "t": "O efeito da proximidade:",
+    "d": "Temos mais chance de fazer amizade com pessoas que vemos com frequência, como vizinhos, colegas de classe ou de trabalho."
+   },
+   "tr": {
+    "t": "Yakınlık Etkisi:",
+    "d": "Komşular, sınıf arkadaşları ya da iş arkadaşları gibi sık gördüğümüz insanlarla arkadaş olma olasılığımız daha yüksektir."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Similarity Attraction:",
+    "d": "We tend to bond with people who share our values, interests and sense of humour."
+   },
+   "hu": {
+    "t": "A hasonlóság vonzása:",
+    "d": "Hajlamosak vagyunk azokhoz kötődni, akikkel közösek az értékeink, az érdeklődésünk és a humorunk."
+   },
+   "sr": {
+    "t": "Privlačnost sličnosti:",
+    "d": "Skloni smo da se zbližimo sa ljudima koji dele naše vrednosti, interesovanja i smisao za humor."
+   },
+   "it": {
+    "t": "L'attrazione per la somiglianza:",
+    "d": "Tendiamo a legare con le persone che condividono i nostri valori, i nostri interessi e il nostro senso dell'umorismo."
+   },
+   "ro": {
+    "t": "Atracția asemănării:",
+    "d": "Tindem să ne apropiem de oamenii care ne împărtășesc valorile, interesele și simțul umorului."
+   },
+   "pt-BR": {
+    "t": "A atração pela semelhança:",
+    "d": "Tendemos a criar laços com pessoas que compartilham nossos valores, interesses e senso de humor."
+   },
+   "tr": {
+    "t": "Benzerlik Çekimi:",
+    "d": "Değerlerimizi, ilgi alanlarımızı ve mizah anlayışımızı paylaşan insanlarla bağ kurma eğilimindeyiz."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Where I find more topics:",
+    "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Ahol még több témát találok:",
+    "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, irodalom), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Gde nalazim još tema:",
+    "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, književnost), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Dove trovo altri argomenti:",
+    "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, letteratura), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Unde găsesc și alte subiecte:",
+    "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, literatură), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Onde eu encontro mais temas:",
+    "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, literatura), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Daha fazla konu bulduğum yer:",
+    "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, edebiyat) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Self-Disclosure:",
+    "d": "Opening up a little at a time, and having the other person open up in return, helps a friendship grow closer."
+   },
+   "hu": {
+    "t": "Önfeltárás:",
+    "d": "Ha apránként megnyílunk, és a másik is megnyílik nekünk, a barátság egyre szorosabbá válik."
+   },
+   "sr": {
+    "t": "Samootkrivanje:",
+    "d": "Kada se otvaramo malo-pomalo, a druga osoba nam uzvraća istim, prijateljstvo postaje sve bliže."
+   },
+   "it": {
+    "t": "L'apertura di sé:",
+    "d": "Aprirsi un po' alla volta, mentre anche l'altra persona si apre a sua volta, aiuta un'amicizia a diventare più stretta."
+   },
+   "ro": {
+    "t": "Dezvăluirea de sine:",
+    "d": "Când ne deschidem puțin câte puțin, iar celălalt se deschide la rândul lui, prietenia devine tot mai apropiată."
+   },
+   "pt-BR": {
+    "t": "A autorrevelação:",
+    "d": "Se abrir aos poucos, e ver a outra pessoa se abrir também, ajuda uma amizade a ficar mais próxima."
+   },
+   "tr": {
+    "t": "Kendini Açma:",
+    "d": "Azar azar açılmak ve karşındakinin de sana açılması, bir arkadaşlığın daha da yakınlaşmasını sağlar."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Liking Gap:",
+    "d": "After a conversation, people tend to underestimate how much the other person liked them."
+   },
+   "hu": {
+    "t": "A rokonszenv-szakadék:",
+    "d": "Egy beszélgetés után hajlamosak vagyunk alábecsülni, mennyire kedvelt minket a másik."
+   },
+   "sr": {
+    "t": "Jaz u dopadanju:",
+    "d": "Posle razgovora skloni smo da potcenimo koliko smo se drugoj osobi dopali."
+   },
+   "it": {
+    "t": "Il liking gap:",
+    "d": "Dopo una conversazione tendiamo a sottovalutare quanto siamo piaciuti all'altra persona."
+   },
+   "ro": {
+    "t": "Decalajul simpatiei:",
+    "d": "După o conversație, tindem să subestimăm cât de mult i-am plăcut celuilalt."
+   },
+   "pt-BR": {
+    "t": "A lacuna da simpatia:",
+    "d": "Depois de uma conversa, a gente tende a subestimar o quanto a outra pessoa gostou da gente."
+   },
+   "tr": {
+    "t": "Beğenilme Boşluğu:",
+    "d": "Bir sohbetten sonra, karşımızdakinin bizi ne kadar sevdiğini hafife alma eğilimindeyiz."
+   }
+  }
+ ]
+}

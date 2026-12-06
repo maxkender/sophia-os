@@ -32,10 +32,13 @@ async function appeler<T>(corps: Record<string, unknown>): Promise<T> {
   return data;
 }
 
-/** 20/11 : `bonus_lundi` : le lundi où le bonus est ajouté à la paie (questionnaire terminé, posteur ciblé). */
+/**
+ * 20/11 : `bonus_lundi` : le lundi où le bonus est ajouté à la paie (questionnaire terminé, posteur ciblé).
+ * 05/12 : `bonus_montant` : son montant (celui du pop-up : 3 $ pour la 2e vague).
+ */
 export function sauverReponses(
   slug: string, jeton: string, b: Brouillon, termine = false, langue = "en", jetonPopup: string | null = null,
-): Promise<{ ok: true; bonus_lundi?: string | null }> {
+): Promise<{ ok: true; bonus_lundi?: string | null; bonus_montant?: number | null }> {
   return appeler({
     action: "sauver", slug, jeton, nom: b.identite.nom, email: b.identite.email, tiktok: b.identite.tiktok, langue, t: jetonPopup,
     reponses: b.reponses, captures: b.captures, section: b.ecran, termine,
@@ -164,6 +167,7 @@ export async function lienCapture(chemin: string): Promise<string | null> {
 export interface MonPopup {
   slug: string;
   titre: string;
+  /** 05/12 : le bonus de CE pop-up (3 $ pour la 2e vague), sinon celui du questionnaire. */
   bonus?: number;
   /** 20/11 : la langue de son compte (le pop-up et le questionnaire s'affichent dedans). */
   langue?: string;
@@ -191,12 +195,14 @@ export async function fermerPopup(slug: string, ouvert: boolean): Promise<void> 
 
 export function lienQuestionnaire(
   slug: string, origine = typeof window !== "undefined" ? window.location.origin : "", langue?: string,
-  extra?: { t?: string; comptes?: number },
+  extra?: { t?: string; comptes?: number; bonus?: number },
 ): string {
   const q = new URLSearchParams();
   if (langue && langue !== "en") q.set("lang", langue);
   if (extra?.t) q.set("t", extra.t);
   if (extra?.comptes && extra.comptes > 1) q.set("comptes", String(extra.comptes));
+  // 05/12 : le bonus promis par le pop-up (la première ligne du questionnaire le reprend).
+  if (extra?.bonus && Number.isFinite(extra.bonus) && extra.bonus > 0) q.set("b", String(extra.bonus));
   const s = q.toString();
   return `${origine}/questionnaire/${slug}${s ? `?${s}` : ""}`;
 }

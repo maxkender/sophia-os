@@ -98,6 +98,8 @@ export type Slide = {
   appli?: { box: Box };
   /** La slide d'appli : l'image d'une variante (Artura : un tableau), à la place de `colle`. */
   oeuvre?: Partial<Record<App, Oeuvre>>;
+  /** Ses couleurs sur cette slide (son titre change de couleur d'une slide à l'autre), à la place de celles du post. */
+  couleurs?: { fond?: string; titre?: string; sous?: string };
   [langue: string]: unknown;
 };
 export type Provenance = { source: string; url: string; slide: number };
@@ -379,7 +381,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const ou = `${post.id} ${langue}${estSlideApp(s) ? ` ${app}` : ""} #${n}`;
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
-  const fond = post.couleurs?.fond ?? FOND;
+  const couleurs = { ...post.couleurs, ...s.couleurs };
+  const fond = couleurs.fond ?? FOND;
   if (s.image === "fond") {
     if (!estSlideApp(s)) throw new Error(`${ou} : « fond » est réservé à la slide d'appli`);
     ctx.fillStyle = fond;
@@ -430,7 +433,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   if (!t || !t.titre?.trim()) throw new Error(`${ou} : textes manquants`);
   const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou);
   for (const [i, ln] of lignes.entries()) {
-    ctx.fillStyle = i < nTitre ? (post.couleurs?.titre ?? NOIR) : (post.couleurs?.sous ?? NOIR);
+    ctx.fillStyle = i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
     police(ctx, ln.taille, ln.approche);
     ctx.fillText(ln.texte, ln.x, ln.base);
   }

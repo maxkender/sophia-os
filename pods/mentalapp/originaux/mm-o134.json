@@ -1,0 +1,576 @@
+{
+ "id": "mm-o134",
+ "titre": "Why you can’t focus (ranked)",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "84ce1277-05fc-4c30-a8c7-bf4861fa554e",
+ "legendes": {
+  "en": "why you can’t focus, ranked from fine to fatal #focus #mentalmaxxing #tierlist #productivity",
+  "pl": "dlaczego nie możesz się skupić, ranking #skupienie #mentalmaxxing #tierlist #produktywność",
+  "es": "por qué no te concentras, en ranking #concentracion #mentalmaxxing #tierlist #productividad",
+  "fr": "pourquoi t’arrives pas à te concentrer, classé #concentration #mentalmaxxing #tierlist #productivite",
+  "ro": "de ce nu te poți concentra, clasament #concentrare #mentalmaxxing #tierlist #productivitate"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7687663666392583432/1",
+   "boite": [
+    128,
+    498,
+    824,
+    450
+   ]
+  },
+  "haut": {
+   "en": "why you",
+   "pl": "dlaczego",
+   "es": "por qué",
+   "fr": "pourquoi",
+   "ro": "de ce"
+  },
+  "gros": {
+   "en": "can’t focus",
+   "pl": "nie możesz",
+   "es": "no te concentras",
+   "fr": "t’arrives pas",
+   "ro": "nu te poți"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "pl": "się skupić",
+   "es": "(ranking)",
+   "fr": "à te concentrer",
+   "ro": "concentra"
+  },
+  "edition": {
+   "en": "excuses edition",
+   "pl": "edycja wymówek",
+   "es": "edición excusas",
+   "fr": "édition excuses",
+   "ro": "ediția scuze"
+  },
+  "par_langue": {
+   "pl": {
+    "image": {
+     "src": "7697820355800370448/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "which one is you?",
+  "pl": "który to ty?",
+  "es": "¿cuál eres tú?",
+  "fr": "c’est lequel toi ?",
+  "ro": "care ești tu?"
+ },
+ "pied": {
+  "en": "what breaks your focus most?",
+  "pl": "co najbardziej cię rozprasza?",
+  "es": "¿qué te desconcentra más?",
+  "fr": "qu’est-ce qui te déconcentre ?",
+  "ro": "ce te distrage cel mai tare?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "focus-proof",
+    "pl": "chroni skupienie",
+    "es": "a prueba de todo",
+    "fr": "anti-distraction",
+    "ro": "focus de fier"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "one clear|goal",
+      "pl": "jeden jasny|cel",
+      "es": "una meta|clara",
+      "fr": "un objectif|clair",
+      "ro": "un scop|clar"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "pl": "8h snu",
+      "es": "8h de sueño",
+      "fr": "8h de sommeil",
+      "ro": "8h de somn"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone in|another room",
+      "pl": "telefon|w innym pokoju",
+      "es": "móvil en|otra habitación",
+      "fr": "téléphone dans|une autre pièce",
+      "ro": "telefonul în|altă cameră"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "harmless",
+    "pl": "niegroźne",
+    "es": "inofensivo",
+    "fr": "inoffensif",
+    "ro": "inofensiv"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "silence",
+      "pl": "cisza",
+      "es": "silencio",
+      "fr": "le silence",
+      "ro": "liniște"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "clean desk",
+      "pl": "czyste biurko",
+      "es": "escritorio|ordenado",
+      "fr": "bureau rangé",
+      "ro": "birou|curat"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "pl": "picie wody",
+      "es": "beber agua",
+      "fr": "boire de l’eau",
+      "ro": "apă"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "daylight",
+      "pl": "światło dzienne",
+      "es": "luz del día",
+      "fr": "lumière du jour",
+      "ro": "lumina|zilei"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "small leak",
+    "pl": "mały wyciek",
+    "es": "fuga pequeña",
+    "fr": "petite fuite",
+    "ro": "pierdere mică"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music|with lyrics",
+      "pl": "muzyka|ze słowami",
+      "es": "música|con letra",
+      "fr": "musique|avec paroles",
+      "ro": "muzică|cu versuri"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "third coffee",
+      "pl": "trzecia kawa",
+      "es": "tercer café",
+      "fr": "troisième café",
+      "ro": "a treia|cafea"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "long naps",
+      "pl": "długie|drzemki",
+      "es": "siestas|largas",
+      "fr": "longues|siestes",
+      "ro": "somnuri|lungi"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "snacking",
+      "pl": "podjadanie",
+      "es": "picotear",
+      "fr": "grignoter",
+      "ro": "ronțăit"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "big leak",
+    "pl": "duży wyciek",
+    "es": "fuga grande",
+    "fr": "grosse fuite",
+    "ro": "pierdere mare"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "pl": "zakupy|online",
+      "es": "compras|online",
+      "fr": "shopping|en ligne",
+      "ro": "shopping|online"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in the background",
+      "pl": "youtube|w tle",
+      "es": "youtube|de fondo",
+      "fr": "youtube|en fond",
+      "ro": "youtube|pe fundal"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "sugar rush",
+      "pl": "cukrowy|haj",
+      "es": "subidón de azúcar",
+      "fr": "shoot de sucre",
+      "ro": "val|de zahăr"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "notifications",
+      "pl": "powiadomienia",
+      "es": "notificaciones",
+      "fr": "notifications",
+      "ro": "notificări"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "focus gone",
+    "pl": "skupienie znika",
+    "es": "foco perdido",
+    "fr": "focus perdu",
+    "ro": "focus pierdut"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a series|while working",
+      "pl": "serial|przy pracy",
+      "es": "una serie|mientras trabajas",
+      "fr": "une série|en bossant",
+      "ro": "un serial|la muncă"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "group chats",
+      "pl": "czaty|grupowe",
+      "es": "chats|de grupo",
+      "fr": "groupes|de discussion",
+      "ro": "grupuri|de chat"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "late nights",
+      "pl": "późne noce",
+      "es": "trasnochar",
+      "fr": "nuits courtes",
+      "ro": "nopți|pierdute"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "“one” match",
+      "pl": "„jeden” mecz",
+      "es": "“una” partida",
+      "fr": "« une » partie",
+      "ro": "„un” meci"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "focus killer",
+   "pl": "zabójca skupienia",
+   "es": "asesino del foco",
+   "fr": "tueur de focus",
+   "ro": "ucigaș de focus"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "pl": "reels bez końca",
+     "es": "reels sin fin",
+     "fr": "reels à l’infini",
+     "ro": "reels|la nesfârșit"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pl": "doomscrolling",
+     "es": "scroll infinito",
+     "fr": "scroller sans fin",
+     "ro": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pl": "bukmacherka",
+     "es": "apps de apuestas",
+     "fr": "applis de paris",
+     "ro": "aplicații|de pariuri"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pl": "twój typ|(skomentuj)",
+     "es": "tu opción|(comenta)",
+     "fr": "ton choix|(commente)",
+     "ro": "varianta ta|(comentează)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 06/12 : déclinaison G2 #1 de la boîte (parent mm-o098-s, 4,8 k vues en en), 3e accroche reformulée « Why you can’t focus (ranked) ». Cases du parent remélangées, Sophia en 1re case du S+. Langues en, pl, es, fr, ro ; couverture propre à chaque langue."
+}

@@ -1,0 +1,558 @@
+{
+ "id": "rc-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7610869231160151316",
+  "vues": 315400,
+  "publie_le": "2026-02-25",
+  "accroche": "Bu kiloyu verirken neleri değiştirdim"
+ },
+ "titre": {
+  "es": "lo que cambié mientras bajaba de peso",
+  "en": "what i changed while losing weight",
+  "hu": "amit megváltoztattam fogyás közben",
+  "sr": "šta sam promenila dok sam mršala",
+  "it": "cosa ho cambiato mentre dimagrivo",
+  "ro": "ce am schimbat când slăbeam",
+  "pt-BR": "o que eu mudei enquanto emagrecia"
+ },
+ "legendes": {
+  "es": "lo que cambié, plato a plato 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "what i changed, plate by plate 🤍\n\n#healthyswaps #healthyeating #weightloss #mealideas #healthyrecipes",
+  "hu": "amit megváltoztattam, tányérról tányérra 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #receptek",
+  "sr": "šta sam promenila, tanjir po tanjir 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #recepti",
+  "it": "cosa ho cambiato, piatto dopo piatto 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #ricettesane",
+  "ro": "ce am schimbat, farfurie cu farfurie 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #retete",
+  "pt-BR": "o que eu mudei, prato a prato 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #receitas"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/music/orijinal-ses-7594180143715830535"
+ },
+ "notes": "Remake de son post « Bu kiloyu verirken neleri değiştirdim » (@diyetteyz, 315,4 k vues, 25/02, 6 slides), SANS IA. Sa couverture (balance 90,4 → 50,5 kg, ALTUS) n'est pas reprise ; sa slide 3 (un paquet de café de marque, « café qui accélère le métabolisme ») non plus. Ses slides 2, 4, 5, 6 : ses deux lignes (le plat calorique, l'alternative) effacées par la retouche « lettres » et réécrites dans les 7 langues, son « + » gardé ; le titre du post reprend sa phrase de couverture. Slide Calyra AJOUTÉE à la fin (deux photos neuves de la banque).",
+ "images": {
+  "images/source/7610869231160151316/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7610869231160151316",
+   "slide": 2
+  },
+  "images/source/7610869231160151316/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7610869231160151316",
+   "slide": 4
+  },
+  "images/source/7610869231160151316/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7610869231160151316",
+   "slide": 5
+  },
+  "images/source/7610869231160151316/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7610869231160151316",
+   "slide": 6
+  },
+  "images/banque/saumon-assiette.jpg": {
+   "source": "banque",
+   "banque": "234582ad-c356-4600-ad42-15f9c466b990"
+  },
+  "images/banque/granola-banane.jpg": {
+   "source": "banque",
+   "banque": "07913604-b0e1-42aa-9d38-94501e5b6b68"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7610869231160151316/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      770,
+      880,
+      176
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      980,
+      880,
+      100
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "plato enorme, una bomba de calorías",
+    "b": "un plato equilibrado que llena"
+   },
+   "en": {
+    "a": "a huge calorie-bomb plate",
+    "b": "a balanced, filling plate"
+   },
+   "hu": {
+    "a": "hatalmas kalóriabomba tányér",
+    "b": "kiegyensúlyozott, laktató tányér"
+   },
+   "sr": {
+    "a": "ogroman kaloričan tanjir",
+    "b": "uravnotežen tanjir koji zasićuje"
+   },
+   "it": {
+    "a": "un piattone bomba calorica",
+    "b": "un piatto equilibrato che sazia"
+   },
+   "ro": {
+    "a": "o farfurie uriașă, plină de calorii",
+    "b": "o farfurie echilibrată care te satură"
+   },
+   "pt-BR": {
+    "a": "um pratão bomba calórica",
+    "b": "um prato equilibrado que sustenta"
+   }
+  },
+  {
+   "image": "images/source/7610869231160151316/4.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      850,
+      880,
+      100
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      966,
+      880,
+      100
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "postres muy calóricos",
+    "b": "recetas que encajan en mi plan"
+   },
+   "en": {
+    "a": "high-calorie desserts",
+    "b": "recipes that fit my plan"
+   },
+   "hu": {
+    "a": "kalóriadús desszertek",
+    "b": "receptek, amik beleférnek"
+   },
+   "sr": {
+    "a": "kalorični deserti",
+    "b": "recepti koji se uklapaju u plan"
+   },
+   "it": {
+    "a": "dolci molto calorici",
+    "b": "ricette adatte al mio piano"
+   },
+   "ro": {
+    "a": "deserturi foarte calorice",
+    "b": "rețete potrivite planului meu"
+   },
+   "pt-BR": {
+    "a": "sobremesas muito calóricas",
+    "b": "receitas que cabem no meu plano"
+   }
+  },
+  {
+   "image": "images/source/7610869231160151316/5.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      866,
+      880,
+      78
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      984,
+      880,
+      130
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "desayunos con mucho aceite",
+    "b": "un desayuno equilibrado\ncon mucha proteína"
+   },
+   "en": {
+    "a": "oily, unbalanced breakfasts",
+    "b": "a balanced,\nprotein-rich breakfast"
+   },
+   "hu": {
+    "a": "olajos, kiegyensúlyozatlan reggelik",
+    "b": "kiegyensúlyozott,\nfehérjedús reggeli"
+   },
+   "sr": {
+    "a": "masni, neuravnoteženi doručci",
+    "b": "uravnotežen doručak\nbogat proteinima"
+   },
+   "it": {
+    "a": "colazioni piene d'olio",
+    "b": "una colazione equilibrata\nricca di proteine"
+   },
+   "ro": {
+    "a": "mic dejun plin de ulei",
+    "b": "un mic dejun echilibrat,\nbogat în proteine"
+   },
+   "pt-BR": {
+    "a": "café da manhã cheio de óleo",
+    "b": "um café da manhã equilibrado\ne rico em proteína"
+   }
+  },
+  {
+   "image": "images/source/7610869231160151316/6.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      856,
+      880,
+      86
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      984,
+      880,
+      130
+     ],
+     "taille": 42,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "en lugar de comida rápida",
+    "b": "comida rápida casera\nque encaja en mi plan"
+   },
+   "en": {
+    "a": "instead of fast food",
+    "b": "homemade fast food\nthat fits my plan"
+   },
+   "hu": {
+    "a": "gyorskaja helyett",
+    "b": "házi gyorskaja,\nami belefér a tervembe"
+   },
+   "sr": {
+    "a": "umesto brze hrane",
+    "b": "domaća brza hrana\nkoja se uklapa u plan"
+   },
+   "it": {
+    "a": "invece del fast food",
+    "b": "fast food fatto in casa\nadatto al mio piano"
+   },
+   "ro": {
+    "a": "în loc de fast-food",
+    "b": "fast-food de casă\npotrivit planului meu"
+   },
+   "pt-BR": {
+    "a": "em vez de fast food",
+    "b": "fast food caseiro\nque cabe no meu plano"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      960
+     ],
+     "src": "images/banque/saumon-assiette.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      1080,
+      960
+     ],
+     "src": "images/banque/granola-banane.jpg"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      80,
+      240,
+      920,
+      220
+     ],
+     "taille": 52
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      520,
+      480,
+      960
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      60,
+      1530,
+      960,
+      270
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "h": "mi truco: saber qué hay en mi plato",
+    "b": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "h": "my trick: knowing what's on my plate",
+    "b": "i snap my plate and the Calyra app estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "a trükköm: tudni, mi van a tányéromon",
+    "b": "lefotózom a tányért, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "moj trik: da znam šta mi je u tanjiru",
+    "b": "slikam tanjir i aplikacija Calyra mi proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "il mio trucco: sapere cosa c'è nel piatto",
+    "b": "fotografo il piatto e l’app Calyra mi stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "trucul meu: să știu ce am în farfurie",
+    "b": "fac o poză farfuriei și aplicația Calyra îmi estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "meu truque: saber o que tem no prato",
+    "b": "tiro uma foto do prato e o app Calyra estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

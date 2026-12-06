@@ -139,6 +139,9 @@ largement dans toute la banque.
    (déjà très diffusées cette semaine) sont en fin de boîte : ne les prends que
    s'il ne reste rien d'autre.
 4. **Boîte vide** : uniquement des full tests, et dis-le dans ton compte rendu.
+   Depuis BLEO V2 (5/12, 0976), dans un label mixte, tes full tests ont un
+   quota du jour (`npm run boite`, la jauge) : au-delà, le guichet refuse
+   (`quota_full_tests`). Boîte vide et quota fait : arrête-toi là pour le jour.
 
 ### 4.3 Écrire une déclinaison
 
@@ -204,6 +207,8 @@ prends la ligne suivante de la boîte.
 | `accroche_voisine` | Une livraison du jour de ton label a déjà un hook presque pareil (mêmes mots pour l'essentiel) | La ligne suivante de la boîte |
 | `famille_close`, `famille_non_gagnante` | La famille n'est plus dans la boîte | Relance `npm run boite`, la ligne suivante |
 | `famille_inconnue` | Le parent vient d'être validé, pas encore rattaché | Le décliner demain |
+| `quota_full_tests` | BLEO V2 : le quota de full tests du jour de ton label est fait (les imports remplissent la file à juger, ou tes derniers full tests n'ont pas fait 10 k) | Une déclinaison de la boîte à la place ; boîte vide : arrête-toi pour le jour |
+| `famille_sans_10k`, `parent_sans_10k` | BLEO V2 : dans un label mixte, on ne décline que les familles qui ont fait 10 k, et une G2 part d'une G1 qui a fait 10 k | La ligne suivante de la boîte (relance `npm run boite`) |
 | `generation_max`, `parent_non_gagnant` | Pas de G3, et une G2 se fait sur une G1 gagnante | Le parent de la ligne de la boîte, tel quel |
 | `accroche_differente` | G1 : l'accroche n'est pas celle du parent | Reprends-la mot pour mot |
 | `accroche_identique` | G2 : l'accroche n'a pas été reformulée | Reformule-la |

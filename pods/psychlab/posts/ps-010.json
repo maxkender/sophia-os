@@ -1,0 +1,410 @@
+{
+ "id": "ps-010",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "study lessons I learned from psychology",
+  "hu": "tanulási leckék, amiket a pszichológiától tanultam",
+  "sr": "lekcije o učenju iz psihologije",
+  "it": "lezioni sullo studio che ho imparato dalla psicologia",
+  "ro": "lecții despre învățat pe care le-am luat din psihologie",
+  "pt-BR": "lições de estudo que aprendi com a psicologia",
+  "tr": "psikolojiden öğrendiğim çalışma dersleri"
+ },
+ "legendes": {
+  "en": "which one are you trying this week?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyiket próbálod ki ezen a héten?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "šta ćeš isprobati ove nedelje?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale proverai questa settimana?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "pe care îl încerci săptămâna asta?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual você vai testar essa semana?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "bu hafta hangisini deneyeceksin?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "Echo Sax No.9 (sa musique du 8/11/2025)",
+  "url": "https://www.tiktok.com/music/echo-sax-no-9-7519915405457360913"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  }
+ },
+ "notes": "Full test : « study lessons I learned from psychology », une accroche jamais faite chez nous, à son format (un point par slide, son titre suivi de deux-points, sa définition en serif blanc). Trois points (il n'a que quatre slides baroques). SANS IA : ses slides baroques du 6/10 sur son fond propre `baroque`, sa couverture du 8/11 (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés). Slide Sophia en 4e (cta D, le LOGO, la phrase vraie). Faits vérifiés, sans chiffres ni années (chiffres elzéviriens).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "study lessons I learned\nfrom psychology"
+   },
+   "hu": {
+    "c": "tanulási leckék, amiket\na pszichológiától tanultam"
+   },
+   "sr": {
+    "c": "lekcije o učenju\niz psihologije"
+   },
+   "it": {
+    "c": "lezioni sullo studio che ho\nimparato dalla psicologia"
+   },
+   "ro": {
+    "c": "lecții despre învățat pe care\nle-am luat din psihologie"
+   },
+   "pt-BR": {
+    "c": "lições de estudo que\naprendi com a psicologia"
+   },
+   "tr": {
+    "c": "psikolojiden öğrendiğim\nçalışma dersleri"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Planning Fallacy:",
+    "d": "We underestimate how long tasks will take, even when similar tasks took longer than planned before."
+   },
+   "hu": {
+    "t": "A tervezési tévedés:",
+    "d": "Alábecsüljük, mennyi ideig tart egy feladat, még akkor is, ha a hasonló feladatok korábban tovább tartottak a tervezettnél."
+   },
+   "sr": {
+    "t": "Zabluda planiranja:",
+    "d": "Potcenjujemo koliko će nam vremena trebati za neki zadatak, čak i kada su slični zadaci ranije trajali duže od plana."
+   },
+   "it": {
+    "t": "La fallacia della pianificazione:",
+    "d": "Sottovalutiamo quanto tempo richiederà un compito, anche quando in passato compiti simili hanno richiesto più del previsto."
+   },
+   "ro": {
+    "t": "Eroarea planificării:",
+    "d": "Subestimăm cât va dura o sarcină, chiar și când sarcini asemănătoare au durat mai mult decât am plănuit."
+   },
+   "pt-BR": {
+    "t": "A falácia do planejamento:",
+    "d": "Subestimamos quanto tempo uma tarefa vai levar, mesmo quando tarefas parecidas já demoraram mais do que o planejado."
+   },
+   "tr": {
+    "t": "Planlama Yanılgısı:",
+    "d": "Benzer işler daha önce planladığımızdan uzun sürmüş olsa bile, bir işin ne kadar süreceğini hafife alırız."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Generation Effect:",
+    "d": "We remember information better when we produce it ourselves, like filling in a blank, than when we simply read it."
+   },
+   "hu": {
+    "t": "A generálási hatás:",
+    "d": "Jobban emlékszünk arra, amit mi magunk hozunk létre, például egy hiányzó szót kitöltve, mint arra, amit csak elolvasunk."
+   },
+   "sr": {
+    "t": "Efekat generisanja:",
+    "d": "Bolje pamtimo informacije koje sami proizvedemo, na primer kada dopunimo prazno mesto, nego one koje samo pročitamo."
+   },
+   "it": {
+    "t": "L'effetto generazione:",
+    "d": "Ricordiamo meglio un'informazione quando la produciamo noi, ad esempio completando uno spazio vuoto, che quando la leggiamo e basta."
+   },
+   "ro": {
+    "t": "Efectul generării:",
+    "d": "Ținem minte mai bine informațiile pe care le producem noi, de exemplu completând un spațiu gol, decât pe cele pe care doar le citim."
+   },
+   "pt-BR": {
+    "t": "O efeito de geração:",
+    "d": "Lembramos melhor de uma informação quando nós mesmos a produzimos, como ao completar uma lacuna, do que quando só a lemos."
+   },
+   "tr": {
+    "t": "Üretme Etkisi:",
+    "d": "Bir bilgiyi, örneğin bir boşluğu doldurarak kendimiz ürettiğimizde, sadece okuduğumuzdan daha iyi hatırlarız."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "How I test myself:",
+    "d": "The Sophia app: short lessons written by teachers, with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Így kérdezem ki magam:",
+    "d": "A Sophia alkalmazás: tanárok által írt rövid leckék, minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Kako sebe preslišavam:",
+    "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici, sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Come mi metto alla prova:",
+    "d": "L'app Sophia: brevi lezioni scritte da insegnanti, con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Cum mă verific:",
+    "d": "Aplicația Sophia: lecții scurte scrise de profesori, cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Como eu me testo:",
+    "d": "O app Sophia: aulas curtas escritas por professores, com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Kendimi nasıl test ediyorum:",
+    "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Interleaving:",
+    "d": "Mixing different types of problems while practising often leads to better long-term learning than doing one type at a time."
+   },
+   "hu": {
+    "t": "Váltogatott gyakorlás:",
+    "d": "Ha gyakorlás közben különböző típusú feladatokat keverünk, az gyakran tartósabb tanuláshoz vezet, mint ha egyszerre csak egy típussal foglalkozunk."
+   },
+   "sr": {
+    "t": "Ispreplitano vežbanje:",
+    "d": "Mešanje različitih tipova zadataka tokom vežbanja često dovodi do trajnijeg učenja nego kada vežbamo jedan po jedan tip."
+   },
+   "it": {
+    "t": "L'interleaving:",
+    "d": "Alternare diversi tipi di esercizi mentre ci si allena porta spesso a un apprendimento più duraturo che farne un tipo alla volta."
+   },
+   "ro": {
+    "t": "Practica alternată:",
+    "d": "Amestecarea mai multor tipuri de probleme în timpul exersării duce adesea la o învățare mai durabilă decât un singur tip pe rând."
+   },
+   "pt-BR": {
+    "t": "A prática intercalada:",
+    "d": "Misturar tipos diferentes de exercícios ao praticar costuma levar a um aprendizado mais duradouro do que fazer um tipo de cada vez."
+   },
+   "tr": {
+    "t": "Karma Çalışma:",
+    "d": "Çalışırken farklı türde soruları karıştırmak, çoğu zaman tek tür soruyla çalışmaktan daha kalıcı bir öğrenme sağlar."
+   }
+  }
+ ]
+}

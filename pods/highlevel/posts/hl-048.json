@@ -1,0 +1,505 @@
+{
+  "id": "hl-048",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), conseils titrés. Accroche neuve « HOW TO BE A MAN SHE CAN TRUST. ». Carte Artura (3) : Rembrandt, Herman Doomer (The Met 437392), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Herman Doomer était un artisan, fabricant de cadres et de meubles en ébène ; Rembrandt a aussi peint sa femme, en pendant. Routine du 05/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/rembrandt-doomer.jpg": {
+      "musee": "The Met",
+      "id": "437392",
+      "titre": "Herman Doomer (ca. 1595–1650)",
+      "artiste": "Rembrandt (Rembrandt van Rijn)",
+      "date": "1640",
+      "url": "https://www.metmuseum.org/art/collection/search/437392"
+    }
+  },
+  "titre": {
+    "en": "How to be a man she can trust.",
+    "el": "Πώς να είσαι άντρας που μπορεί να εμπιστευτεί.",
+    "es-419": "Cómo ser un hombre en quien pueda confiar.",
+    "it": "Come essere un uomo di cui può fidarsi.",
+    "hu": "Hogyan legyél olyan férfi, akiben megbízhat.",
+    "sr": "Kako da budeš muškarac kome može da veruje.",
+    "pt-BR": "Como ser um homem em quem ela pode confiar.",
+    "sk": "Ako byť muž, ktorému môže veriť.",
+    "es": "Cómo ser un hombre en quien pueda confiar."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #trust ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO BE\nA MAN SHE\nCAN TRUST."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΕΙΣΑΙ\nΑΝΤΡΑΣ ΠΟΥ\nΜΠΟΡΕΙ ΝΑ\nΕΜΠΙΣΤΕΥΤΕΙ."
+      },
+      "es-419": {
+        "titre": "CÓMO SER\nUN HOMBRE\nEN QUIEN PUEDA\nCONFIAR."
+      },
+      "it": {
+        "titre": "COME ESSERE\nUN UOMO DI CUI\nPUÒ FIDARSI."
+      },
+      "hu": {
+        "titre": "HOGYAN LEGYÉL\nOLYAN FÉRFI,\nAKIBEN\nMEGBÍZHAT."
+      },
+      "sr": {
+        "titre": "KAKO DA BUDEŠ\nMUŠKARAC\nKOME MOŽE\nDA VERUJE."
+      },
+      "pt-BR": {
+        "titre": "COMO SER\nUM HOMEM EM\nQUEM ELA PODE\nCONFIAR."
+      },
+      "sk": {
+        "titre": "AKO BYŤ\nMUŽ, KTORÉMU\nMÔŽE VERIŤ."
+      },
+      "es": {
+        "titre": "CÓMO SER\nUN HOMBRE\nEN QUIEN PUEDA\nCONFIAR."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Do what you say.",
+        "paragraphes": [
+          "Every time.\nEven the small things."
+        ]
+      },
+      "el": {
+        "titre": "Κάνε ό,τι λες.",
+        "paragraphes": [
+          "Κάθε φορά. Ακόμα και τα μικρά."
+        ]
+      },
+      "es-419": {
+        "titre": "Haz lo que dices.",
+        "paragraphes": [
+          "Siempre. Incluso lo pequeño."
+        ]
+      },
+      "it": {
+        "titre": "Fai quello che dici.",
+        "paragraphes": [
+          "Sempre. Anche le piccole cose."
+        ]
+      },
+      "hu": {
+        "titre": "Tedd meg, amit mondasz.",
+        "paragraphes": [
+          "Mindig. Még az apróságokat is."
+        ]
+      },
+      "sr": {
+        "titre": "Uradi ono što kažeš.",
+        "paragraphes": [
+          "Svaki put. Čak i sitnice."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Faça o que você diz.",
+        "paragraphes": [
+          "Sempre. Até as coisas pequenas."
+        ]
+      },
+      "sk": {
+        "titre": "Urob, čo povieš.",
+        "paragraphes": [
+          "Vždy. Aj drobnosti."
+        ]
+      },
+      "es": {
+        "titre": "Haz lo que dices.",
+        "paragraphes": [
+          "Siempre. Incluso lo pequeño."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Be the same with everyone.",
+        "paragraphes": [
+          "How you treat the waiter\nis how she'll expect\nto be treated."
+        ]
+      },
+      "el": {
+        "titre": "Να είσαι ίδιος με όλους.",
+        "paragraphes": [
+          "Όπως φέρεσαι στον σερβιτόρο, έτσι περιμένει να φερθείς κι εκείνης."
+        ]
+      },
+      "es-419": {
+        "titre": "Sé igual con todos.",
+        "paragraphes": [
+          "Como tratas al mesero es como ella espera que la trates."
+        ]
+      },
+      "it": {
+        "titre": "Sii uguale con tutti.",
+        "paragraphes": [
+          "Come tratti il cameriere è come lei si aspetta di essere trattata."
+        ]
+      },
+      "hu": {
+        "titre": "Légy mindenkivel ugyanolyan.",
+        "paragraphes": [
+          "Ahogy a pincérrel bánsz, úgy várja, hogy vele is bánj."
+        ]
+      },
+      "sr": {
+        "titre": "Budi isti sa svima.",
+        "paragraphes": [
+          "Kako se ponašaš prema konobaru, tako očekuje da se ponašaš i prema njoj."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Seja igual com todo mundo.",
+        "paragraphes": [
+          "Do jeito que você trata o garçom, ela espera ser tratada."
+        ]
+      },
+      "sk": {
+        "titre": "Buď rovnaký ku všetkým.",
+        "paragraphes": [
+          "Ako sa správaš k čašníkovi, tak čaká, že sa budeš správať aj k nej."
+        ]
+      },
+      "es": {
+        "titre": "Sé igual con todos.",
+        "paragraphes": [
+          "Como tratas al camarero es como ella espera que la trates."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/rembrandt-doomer.jpg",
+      "en": {
+        "titre": "Notice the quiet ones.",
+        "avant": [
+          "Rembrandt painted this frame maker,\nand his wife in a matching portrait."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Πρόσεχε τους αθόρυβους.",
+        "avant": [
+          "Ο Ρέμπραντ ζωγράφισε αυτόν τον κορνιζοποιό, και τη γυναίκα του σε ταιριαστό πορτρέτο."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Fíjate en la gente callada.",
+        "avant": [
+          "Rembrandt pintó a este fabricante de marcos, y a su esposa en un retrato a juego."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Nota chi sta in silenzio.",
+        "avant": [
+          "Rembrandt dipinse questo corniciaio, e sua moglie in un ritratto gemello."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Figyelj a csendesekre.",
+        "avant": [
+          "Rembrandt megfestette ezt a képkeretkészítőt, és a feleségét egy párdarabon."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Primećuj tihe ljude.",
+        "avant": [
+          "Rembrant je naslikao ovog ramara, i njegovu ženu na portretu u paru."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Repare nas pessoas quietas.",
+        "avant": [
+          "Rembrandt pintou este fabricante de molduras, e a esposa dele num retrato par."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Všímaj si tichých ľudí.",
+        "avant": [
+          "Rembrandt namaľoval tohto výrobcu rámov aj jeho ženu na portréte do páru."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Fíjate en la gente callada.",
+        "avant": [
+          "Rembrandt pintó a este fabricante de marcos, y a su esposa en un retrato a juego."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Keep her secrets.",
+        "paragraphes": [
+          "What she tells you\nstays with you."
+        ]
+      },
+      "el": {
+        "titre": "Κράτα τα μυστικά της.",
+        "paragraphes": [
+          "Ό,τι σου λέει μένει σε σένα."
+        ]
+      },
+      "es-419": {
+        "titre": "Guarda sus secretos.",
+        "paragraphes": [
+          "Lo que te cuenta se queda contigo."
+        ]
+      },
+      "it": {
+        "titre": "Custodisci i suoi segreti.",
+        "paragraphes": [
+          "Quello che ti dice resta con te."
+        ]
+      },
+      "hu": {
+        "titre": "Őrizd meg a titkait.",
+        "paragraphes": [
+          "Amit elmond, az nálad marad."
+        ]
+      },
+      "sr": {
+        "titre": "Čuvaj njene tajne.",
+        "paragraphes": [
+          "Ono što ti kaže ostaje kod tebe."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Guarde os segredos dela.",
+        "paragraphes": [
+          "O que ela te conta fica com você."
+        ]
+      },
+      "sk": {
+        "titre": "Uchovaj jej tajomstvá.",
+        "paragraphes": [
+          "Čo ti povie, zostane pri tebe."
+        ]
+      },
+      "es": {
+        "titre": "Guarda sus secretos.",
+        "paragraphes": [
+          "Lo que te cuenta se queda contigo."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Tell the truth early.",
+        "paragraphes": [
+          "Bad news only gets\nworse with time."
+        ]
+      },
+      "el": {
+        "titre": "Πες την αλήθεια νωρίς.",
+        "paragraphes": [
+          "Τα άσχημα νέα χειροτερεύουν με τον χρόνο."
+        ]
+      },
+      "es-419": {
+        "titre": "Di la verdad pronto.",
+        "paragraphes": [
+          "Las malas noticias empeoran con el tiempo."
+        ]
+      },
+      "it": {
+        "titre": "Di' subito la verità.",
+        "paragraphes": [
+          "Le brutte notizie peggiorano col tempo."
+        ]
+      },
+      "hu": {
+        "titre": "Mondd meg időben az igazat.",
+        "paragraphes": [
+          "A rossz hír az idővel csak rosszabb lesz."
+        ]
+      },
+      "sr": {
+        "titre": "Reci istinu na vreme.",
+        "paragraphes": [
+          "Loše vesti s vremenom postaju samo gore."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Fale a verdade cedo.",
+        "paragraphes": [
+          "Notícia ruim só piora com o tempo."
+        ]
+      },
+      "sk": {
+        "titre": "Povedz pravdu včas.",
+        "paragraphes": [
+          "Zlé správy sa časom len zhoršujú."
+        ]
+      },
+      "es": {
+        "titre": "Di la verdad pronto.",
+        "paragraphes": [
+          "Las malas noticias empeoran con el tiempo."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Trust isn't built in big moments.\nIt's built in every small one.",
+          "**A boy promises.**\n**A man delivers.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η εμπιστοσύνη δεν χτίζεται στις μεγάλες στιγμές. Χτίζεται σε κάθε μικρή.",
+          "**Το αγόρι υπόσχεται.**\n**Ο άντρας το κάνει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La confianza no se construye en los grandes momentos. Se construye en cada pequeño.",
+          "**Un niño promete.**\n**Un hombre cumple.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "La fiducia non nasce nei grandi momenti. Nasce in ogni piccolo.",
+          "**Un ragazzino promette.**\n**Un uomo mantiene.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A bizalom nem a nagy pillanatokban épül. Hanem minden apróban.",
+          "**A kisfiú ígérget.**\n**A férfi teljesít.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Poverenje se ne gradi u velikim trenucima. Gradi se u svakom malom.",
+          "**Dečak obećava.**\n**Muškarac ispunjava.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Confiança não se constrói nos grandes momentos. Se constrói em cada pequeno.",
+          "**O garoto promete.**\n**O homem cumpre.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Dôvera sa nebuduje vo veľkých chvíľach. Buduje sa v každej malej.",
+          "**Chlapec sľubuje.**\n**Muž plní.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La confianza no se construye en los grandes momentos. Se construye en cada pequeño.",
+          "**Un niño promete.**\n**Un hombre cumple.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

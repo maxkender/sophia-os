@@ -147,7 +147,7 @@ La règle : on ne déclenche rien tant que le label a au moins 7 jours de stock 
 - P73 : V2 tourne ; plan du 6/12 vérifié label par label (§1).
 - P75 : rien n'a bougé ; les imports sont taris dans RH, clean_study, weird_alpha et alpha_male (§3).
 - P79 : proposition resserrée aux langues de moins de 7 jours de stock de 10 k (§4).
-- P89 (nouvelle) : l'échelle du §4 pour les labels sans rien à tester et à récolte courte.
+- P93 (nouvelle) : l'échelle du §4 pour les labels sans rien à tester et à récolte courte.
 
 ## 5. Précisions (6/12 après-midi, après les questions de Max)
 
@@ -293,7 +293,7 @@ Trois manques pour décider où mettre les imports :
 2. **Aucun chiffre sur les imports reçus.** Il manque, par label : les imports valides sur 7 et 14 jours, les rejetés, la date du dernier import. C'est ce qui aurait montré que RH n'a rien reçu depuis le 27/11. Il faut l'ajouter à `bleo_tableau` (une migration).
 3. **La boîte des podz n'est pas en jours.** Il faudrait ajouter places ÷ déclinaisons par jour (calculable sur la page, avec les livraisons qu'elle a déjà).
 
-Proposition (P90) : ces trois ajouts, plus une ligne d'état par label (« tient sur la récolte », « tient sur ses imports », « ne tient pas : il faut N imports par semaine »). Changement de code et migration : go de Max.
+Proposition (P94) : ces trois ajouts, plus une ligne d'état par label (« tient sur la récolte », « tient sur ses imports », « ne tient pas : il faut N imports par semaine »). Changement de code et migration : go de Max.
 
 Requêtes : celles de ce rapport sont dans `analyse/outils/v2-labels-anciens-2026-12-06/`.
 

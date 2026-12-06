@@ -1,0 +1,101 @@
+{
+ "id": "sc-034",
+ "titre": {
+  "en": "What a painting tells you based on what's on the table"
+ },
+ "legendes": {
+  "en": "what's on your table today? 🍐\n#art #paintings #stilllife #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Deep in a Wave",
+  "url": "https://www.tiktok.com/music/Deep-in-a-Wave-7080777625089690414"
+ },
+ "oeuvres": {
+  "images/oeuvres/fantin-fleurs-fruits.jpg": {
+   "musee": "The Met",
+   "id": "436293",
+   "titre": "Still Life with Flowers and Fruit",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1866",
+   "url": "https://www.metmuseum.org/art/collection/search/436293"
+  },
+  "images/oeuvres/cezanne-pommes-poires.jpg": {
+   "musee": "The Met",
+   "id": "435883",
+   "titre": "Still Life with Apples and Pears",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1891–92",
+   "url": "https://www.metmuseum.org/art/collection/search/435883"
+  },
+  "images/oeuvres/fantin-pensees.jpg": {
+   "musee": "The Met",
+   "id": "436294",
+   "titre": "Still Life with Pansies",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436294"
+  },
+  "images/oeuvres/vollon-fromage.jpg": {
+   "musee": "The Met",
+   "id": "437916",
+   "titre": "Still Life with Cheese",
+   "artiste": "Antoine Vollon",
+   "date": "probably late 1870s",
+   "url": "https://www.metmuseum.org/art/collection/search/437916"
+  },
+  "images/oeuvres/renoir-figues.jpg": {
+   "musee": "The Met",
+   "id": "441104",
+   "titre": "Still Life with Flowers and Prickly Pears",
+   "artiste": "Auguste Renoir",
+   "date": "ca. 1885",
+   "url": "https://www.metmuseum.org/art/collection/search/441104"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « What … based on … » au format de @scilla2047 : les natures mortes, ce qu'il y a sur la table. Couverture : Fantin-Latour, Still Life with Flowers and Fruit (1866, Met 436293). Faits (visibles) : Still Life with Apples and Pears (Cézanne, ca. 1891–92, Met 435883) ; Still Life with Pansies (Fantin-Latour, 1874, Met 436294), des pensées en pots et des pommes ; Still Life with Cheese (Vollon, probablement fin des années 1870, Met 437916), un fromage, un grand bol, des tomates ; Still Life with Flowers and Prickly Pears (Renoir, ca. 1885, Met 441104), des fleurs dans un vase et des figues de Barbarie sur un linge. Slide Artura (3, sur 5) : Fantin-Latour avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/fantin-fleurs-fruits.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {what's on the table}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cezanne-pommes-poires.jpg",
+   "en": {
+    "titre": "If it's fruit",
+    "texte": "It's about looking. Cézanne painted the same apples and pears again and again, and every time the table seems to tilt a little."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/fantin-pensees.jpg",
+   "en": {
+    "titre": "If it's flowers",
+    "texte": "It's about time. Fantin-Latour painted his pansies at their freshest, and pansies never stay that way for long. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vollon-fromage.jpg",
+   "en": {
+    "titre": "If it's food",
+    "texte": "It's about sharing. Vollon painted a big wedge of cheese, a bowl and a few tomatoes, ready for whoever sits down."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-figues.jpg",
+   "en": {
+    "titre": "If it's everything",
+    "texte": "It's about joy. Renoir crowded the table with flowers and prickly pears, as if he couldn't choose."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

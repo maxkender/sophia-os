@@ -1,0 +1,92 @@
+{
+ "id": "sc-032",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7704045509631118606",
+  "vues": 230500,
+  "publie_le": "2026-11-03",
+  "accroche": "(le gabarit « … based on your coping mechanism » ; 17 k enregistrements)"
+ },
+ "titre": {
+  "en": "What to look at based on how your week went"
+ },
+ "legendes": {
+  "en": "be honest, how was it? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/boudin-metternich.jpg": {
+   "musee": "The Met",
+   "id": "437988",
+   "titre": "Princess Pauline Metternich (1836–1921) on the Beach",
+   "artiste": "Eugène Boudin",
+   "date": "ca. 1865–67",
+   "url": "https://www.metmuseum.org/art/collection/search/437988"
+  },
+  "images/oeuvres/pater-foire.jpg": {
+   "musee": "The Met",
+   "id": "437257",
+   "titre": "The Fair at Bezons",
+   "artiste": "Jean-Baptiste Joseph Pater",
+   "date": "ca. 1733",
+   "url": "https://www.metmuseum.org/art/collection/search/437257"
+  },
+  "images/oeuvres/lemoine-atelier.jpg": {
+   "musee": "The Met",
+   "id": "436875",
+   "titre": "The Interior of a Woman Painter's Studio",
+   "artiste": "Marie Victoire Lemoine",
+   "date": "1789",
+   "url": "https://www.metmuseum.org/art/collection/search/436875"
+  },
+  "images/oeuvres/kalf-bol.jpg": {
+   "musee": "The Met",
+   "id": "436805",
+   "titre": "Still Life with Fruit, Glassware, and a Wanli Bowl",
+   "artiste": "Willem Kalf",
+   "date": "1659",
+   "url": "https://www.metmuseum.org/art/collection/search/436805"
+  }
+ },
+ "notes": "Déclinaison G1 de sc-015 (boîte du 6/12, famille « what to look at based on how your week went », meilleur passage cs 313 vues) : le titre du parent mot pour mot, d'autres semaines, d'autres tableaux, un autre cta. Couverture : Boudin, Princess Pauline Metternich on the Beach (ca. 1865–67, Met 437988). Faits (visibles) : The Fair at Bezons (Pater, ca. 1733, Met 437257), une foule qui danse et s'assoit dans l'herbe ; The Interior of a Woman Painter's Studio (Marie Victoire Lemoine, 1789, Met 436875), une femme à la palette, une jeune fille qui dessine ; Still Life with Fruit, Glassware, and a Wanli Bowl (Willem Kalf, 1659, Met 436805), un bol bleu et blanc, une peau de citron. Slide Artura (3, sur 4) : Lemoine avec le logo ; cta B. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/boudin-metternich.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "titre": "What to look at based on {how your week went}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/pater-foire.jpg",
+   "en": {
+    "titre": "Too lonely",
+    "texte": "Look at a crowd having fun. Pater painted a fair where people dance, sit on the grass and fill every corner."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/lemoine-atelier.jpg",
+   "en": {
+    "titre": "Too scattered",
+    "texte": "Look at someone focused. Lemoine painted a painter with her palette and a girl bent over her drawing, both lost in their work. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/kalf-bol.jpg",
+   "en": {
+    "titre": "Too noisy",
+    "texte": "Look at something dark and quiet. Kalf lets a blue-and-white bowl and a curl of lemon peel shine out of the shadows."
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "064608d1-2638-4175-a620-aca61e073b49"
+}

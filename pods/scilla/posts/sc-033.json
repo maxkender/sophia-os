@@ -1,0 +1,90 @@
+{
+ "id": "sc-033",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7671014929549364493",
+  "vues": 102700,
+  "publie_le": "2026-08-06",
+  "accroche": "(5 slides, 7,9 k enregistrements ; légende #healing)"
+ },
+ "titre": {
+  "en": "How your favorite time of day reveals what you look for"
+ },
+ "legendes": {
+  "en": "morning, midday or sunset? 🌅\n#art #paintings #arthistory #slowliving #light"
+ },
+ "musique": {
+  "titre": "original sound (Bobo)",
+  "url": "https://www.tiktok.com/music/original-sound-7598958342899272450"
+ },
+ "oeuvres": {
+  "images/oeuvres/claude-lever.jpg": {
+   "musee": "The Met",
+   "id": "435907",
+   "titre": "Sunrise",
+   "artiste": "Claude Lorrain (Claude Gellée)",
+   "date": "possibly 1646–47",
+   "url": "https://www.metmuseum.org/art/collection/search/435907"
+  },
+  "images/oeuvres/troyon-marche.jpg": {
+   "musee": "The Met",
+   "id": "437846",
+   "titre": "Going to Market",
+   "artiste": "Constant Troyon",
+   "date": "1860",
+   "url": "https://www.metmuseum.org/art/collection/search/437846"
+  },
+  "images/oeuvres/manet-famille-monet.jpg": {
+   "musee": "The Met",
+   "id": "436965",
+   "titre": "The Monet Family in Their Garden at Argenteuil",
+   "artiste": "Edouard Manet",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436965"
+  },
+  "images/oeuvres/koekkoek-rhin.jpg": {
+   "musee": "The Met",
+   "id": "436827",
+   "titre": "Sunset on the Rhine",
+   "artiste": "Barend Cornelis Koekkoek",
+   "date": "1853",
+   "url": "https://www.metmuseum.org/art/collection/search/436827"
+  }
+ },
+ "notes": "Preuve : son post du 6/08 (103 k vues, 7,9 k enregistrements) : ici sa famille « How your … reveal … », un jeu sur le moment de la journée qu'on préfère et la lumière des tableaux, jamais un diagnostic ni une promesse. Couverture : Claude Lorrain, Sunrise (peut-être 1646–47, Met 435907). Faits (visibles) : Going to Market (Troyon, 1860, Met 437846), un âne, des moutons et un chien sur un chemin dans la brume ; The Monet Family in Their Garden at Argenteuil (Manet, 1874, Met 436965), Camille et leur fils sur l'herbe, Claude Monet derrière avec un arrosoir, des poules ; Sunset on the Rhine (Koekkoek, 1853, Met 436827). Slide Artura (3, sur 4) : Manet avec le logo ; cta C. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/claude-lever.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "How your favorite time of day reveals {what you look for}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/troyon-marche.jpg",
+   "en": {
+    "titre": "Early morning",
+    "texte": "You like a fresh start. Troyon painted a donkey, a few sheep and a dog on a misty road, the day still soft around them."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/manet-famille-monet.jpg",
+   "en": {
+    "titre": "Midday",
+    "texte": "You look for people. Manet painted the Monet family in their sunny garden: Camille and their son on the grass, Claude with his watering can. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/koekkoek-rhin.jpg",
+   "en": {
+    "titre": "Sunset",
+    "texte": "You look for calm. Koekkoek painted the Rhine valley in warm evening light, everything slowing down at once."
+   }
+  }
+ ]
+}

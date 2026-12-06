@@ -1,0 +1,363 @@
+{
+ "post_id": "var-lecteurs-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "ruining your memory"
+     ],
+     "fr": "10/10 habitudes qui flinguent ta mémoire en douce",
+     "texte": "какво правят читателите по различен начин"
+    },
+    "T4": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(не е въпрос на време)",
+     "alignement": "droite"
+    },
+    "T2": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_06312d58.jpg",
+      "boite": [
+       0,
+       300,
+       1600,
+       2350
+      ]
+     }
+    },
+    "I2": {
+     "remplacer": {
+      "source": "sources/os_03299b03.jpg",
+      "boite": [
+       0,
+       0,
+       832,
+       1248
+      ]
+     }
+    },
+    "I3": "garder"
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "listening to music all the time"
+     ],
+     "fr": "écouter de la musique [[tout le temps]]",
+     "texte": "вечер [[книга в леглото]]"
+    },
+    "T2": {
+     "en": [
+      "on walks, in the shower, while you study, before",
+      "you sleep"
+     ],
+     "fr": "en marchant, sous la douche, en révisant, avant de dormir",
+     "texte": "телефонът се зарежда в друга стая, книгата чака на нощното шкафче"
+    },
+    "T5": {
+     "en": [
+      "your brain uses quiet",
+      "moments to replay and",
+      "store what happened in",
+      "your day"
+     ],
+     "fr": "ton cerveau profite des moments calmes pour [[rejouer et ranger]] ta journée",
+     "texte": "екранът вечер [[отлага съня]], светлината му заблуждава мозъка"
+    },
+    "T6": {
+     "en": [
+      "give it 10 minutes of",
+      "silence and you'll",
+      "remember so much more"
+     ],
+     "fr": "offre-lui 10 minutes de silence et [[tu retiendras bien plus]]",
+     "texte": "10 страници и [[сънят идва сам]]"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T7": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_11287cde.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching productivity videos"
+     ],
+     "fr": "mater des [[vidéos de productivité]]",
+     "texte": "[[пишат в книгите си]]"
+    },
+    "T2": {
+     "en": [
+      "study with me, how i plan my week, 5am morning",
+      "routines, you watch other people be productive"
+     ],
+     "fr": "study with me, ma semaine, routines à 5h du mat, tu regardes les autres [[être productifs]]",
+     "texte": "подчертават, прегъват ъгълчета, пишат « ?! » в полето, книгата става [[истинска чернова]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "like you’ve actually",
+      "done something"
+     ],
+     "fr": "ton cerveau prend [[sa dose de dopamine]] comme si t'avais bossé",
+     "texte": "да кажеш идея със свои думи, това я [[кара да остане]]"
+    },
+    "T4": {
+     "en": [
+      "close the video and do the thing instead"
+     ],
+     "fr": "ferme la vidéo et [[fais-le vraiment]]",
+     "texte": "молив в книгата, [[винаги]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0777402d.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "телефонът им служи [[за друго]]"
+    },
+    "T2": {
+     "en": [
+      "you watch hundreds of videos",
+      "a day and can't remember a",
+      "single one by dinner. that is",
+      "frying your memory"
+     ],
+     "fr": "tu regardes des centaines de vidéos par jour et le soir [[t'en as plus une seule en tête]]. ça grille ta mémoire",
+     "texte": "държат телефона като всички, но избягват безкрайния фийд, който [[изпразва главата]]"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "fr": "ce qui a remplacé mon scroll, c'est un livre le soir, des balades sans musique et [[l'appli Sophia]], hier sur Camus",
+     "texte": "преди скролвах по цял ден, сега научавам нещо за 5 мин в [[приложението Sophia]], вчера: защо Ренесансът се ражда в Италия"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "fr": "[[protège ta mémoire !!]]",
+     "texte": "[[чети, дори 5 мин!!]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "typing notes on your laptop"
+     ],
+     "fr": "prendre tes notes [[sur ton ordi]]",
+     "texte": "[[следващата книга]] е готова"
+    },
+    "T2": {
+     "en": [
+      "typing is so fast that you",
+      "copy everything word for",
+      "word without thinking",
+      "about it"
+     ],
+     "fr": "tu tapes si vite que tu recopies tout [[mot pour mot]] sans y réfléchir",
+     "texte": "свърши книга вечерта? следващата вече е на купчината, [[без дупки]] от три седмици"
+    },
+    "T3": {
+     "en": [
+      "writing by hand forces you",
+      "to put it in your own words,",
+      "so it actually sticks"
+     ],
+     "fr": "écrire à la main t'oblige à [[le dire avec tes mots]], du coup ça reste vraiment",
+     "texte": "записват всяко заглавие, което им препоръчат, и [[никога не остават без книга]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": ""
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00525728.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "reading book summaries"
+     ],
+     "fr": "lire des [[résumés de livres]]",
+     "texte": "ходят в [[библиотеката]]"
+    },
+    "T2": {
+     "en": [
+      "blinkist, 10 minute youtube recaps, “5 lessons from",
+      "atomic habits” threads, you feel like you’ve read 50",
+      "books this year"
+     ],
+     "fr": "applis de résumés, récaps vidéo de 10 min, threads « 5 leçons de… », t'as l'impression d'avoir [[lu 50 livres cette année]]",
+     "texte": "обикновено е безплатно, излизаш с три книги и ако първата те отегчи, я връщаш [[без да платиш нищо]]"
+    },
+    "T3": {
+     "en": [
+      "but you only get the",
+      "conclusions, never the",
+      "thinking that got there"
+     ],
+     "fr": "mais t'as que [[les conclusions]], jamais le raisonnement derrière",
+     "texte": "заетите книги имат [[срок за връщане]], това мотивира да ги отвориш"
+    },
+    "T4": {
+     "en": [
+      "so a week later you",
+      "remember nothing,",
+      "because your brain",
+      "never did the work"
+     ],
+     "fr": "une semaine après t'as tout oublié, parce que [[ton cerveau a rien fait]]",
+     "texte": "а докато се разхождаш между рафтовете, намираш [[книга, която дори не търсеше]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0d760124.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  }
+ }
+}

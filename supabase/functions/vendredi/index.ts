@@ -4,6 +4,7 @@ import { generateTextFast } from "../_shared/gemini.ts";
 import { normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
 import { assertRole, corsHeaders, json, messageErreur, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import {
+  attendMax,
   besoinApify,
   classerCompte,
   classerReponse,
@@ -283,7 +284,9 @@ async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean
   const lignes = (await lireLignes(supabase, o.lundi))
     .filter((l) => l.executable && !l.execution_statut && l.compte_id)
     .map((l) => ({ ...l, finale: l.decision_max ?? l.decision_proposee }))
-    .filter((l) => l.finale !== "keep");
+    .filter((l) => l.finale !== "keep")
+    // 05/12 (Max) : un compte américain n'est exécuté que sur sa décision à lui.
+    .filter((l) => !attendMax(l));
   // Les Kills d'abord (rapides), puis les recréations.
   lignes.sort((a, b) => Number(a.finale === "recreate") - Number(b.finale === "recreate"));
   if (o.simuler) {

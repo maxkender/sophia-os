@@ -102,6 +102,31 @@ function resumeErreur(corps: Record<string, unknown>): string {
   return m ? JSON.stringify(m).slice(0, 300) : "";
 }
 
+/**
+ * 05/12 : le détail d'une erreur de l'API Mellow (jamais d'une connexion : pas de jeton dans ces corps). Le 03/12, trois
+ * invitations ont fini en « HTTP 422 » sans rien d'autre : le corps n'avait ni message, ni error, ni errors, ni title.
+ * On lit aussi detail / violations / fields, sinon un extrait du corps ; un corps vide est dit tel quel.
+ */
+export function detailErreurApi(donnees: unknown): string {
+  if (donnees == null || donnees === "") return "(corps vide)";
+  if (typeof donnees !== "object") return String(donnees).slice(0, 300);
+  const o = donnees as Record<string, unknown>;
+  const connu = resumeErreur(o);
+  if (connu) return connu;
+  const autre = o.detail ?? o.violations ?? o.fields ?? o.data;
+  if (autre) return JSON.stringify(autre).slice(0, 300);
+  const brut = JSON.stringify(o);
+  return brut === "{}" || brut === "[]" ? "(corps vide)" : brut.slice(0, 300);
+}
+
+/**
+ * 05/12 : l'erreur d'une invitation à une adresse que Mellow connaît peut-être déjà (« email already exists », ou un 422
+ * muet comme le 03/12) : on la cherche alors par GET /customer/freelancer-by-email (lecture seule).
+ */
+export function peutEtreAdresseConnue(message: string): boolean {
+  return /already|exist|HTTP 422 (\(corps vide\)|$)/i.test(message.trim());
+}
+
 /** Un appel à l'API Mellow, authentifié. */
 export async function appelMellow<T = unknown>(
   methode: "GET" | "POST" | "PUT" | "DELETE",
@@ -128,8 +153,7 @@ export async function appelMellow<T = unknown>(
     donnees = texte.slice(0, 300);
   }
   if (!r.ok) {
-    const det = donnees && typeof donnees === "object" ? resumeErreur(donnees as Record<string, unknown>) : String(donnees ?? "");
-    throw new ErreurMellow(`${methode} ${chemin} : HTTP ${r.status} ${det}`, r.status);
+    throw new ErreurMellow(`${methode} ${chemin} : HTTP ${r.status} ${detailErreurApi(donnees)}`, r.status);
   }
   return donnees as T;
 }

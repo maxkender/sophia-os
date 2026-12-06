@@ -48,7 +48,7 @@ export function SuiviPosteurs({ slug }: { slug: string }) {
         <CardDescription>
           Pas vu {compte(["pas_vu"])} · vu {compte(["vu"])} · plus tard {compte(["plus_tard"])} · en cours {compte(["en_cours"])} · répondu{" "}
           {compte(["repondu", "bonus_ajoute", "bonus_paye"])} · bonus ajoutés {compte(["bonus_ajoute", "bonus_paye"])} (
-          {liste.reduce((s, l) => s + Number(l.bonus_montant ?? 0), 0)} $ / 150 $) · payés {compte(["bonus_paye"])}
+          {liste.reduce((s, l) => s + Number(l.bonus_montant ?? 0), 0)} $ ; plafonds : 150 $ vague 1, 90 $ vague 2) · payés {compte(["bonus_paye"])}
         </CardDescription>
       </CardHeader>
       <CardContent className="overflow-x-auto">

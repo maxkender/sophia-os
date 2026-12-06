@@ -88,7 +88,9 @@ d'argent sont groupés à la fin. Pas de secret, pas de mot de passe, pas de nom
   posteur arrêté ou « ne plus contacter ») ; elle respecte le budget du jour (45 nouvelles conversations). Anglais, jamais
   « bot », « IA » ni « automatique ».
 - **Fermetures** : `plan_kill_desactiver(poster, motif)` puis action `kill_lot` de la fonction upwork (simulation
-  `executer: false`, puis `true`), 30 contrats au plus par appel.
+  `executer: false`, puis `true`), 30 contrats au plus par appel. **Le message de fin part AVANT la fermeture** (05/12) :
+  une fois le contrat fermé, la conversation Upwork est en lecture seule (« You cannot modify a read-only room ») et le
+  message ne part plus jamais. Mettre le message dans la file, attendre qu'il soit `envoye`, puis fermer.
 - Chaque point traité : `audit_problemes` mis à jour (décision, fait_at, résultat).
 
 ## Apprendre (le cerveau du support)
@@ -100,6 +102,15 @@ Chaque décision de Max sur un cas qui peut revenir devient une règle, dans la 
 - garde-fou d'envoi : `relances_bloquees` (migration 0913) et `_shared/garde_relances.ts`.
 Une PR par lot de règles, tests Deno verts, merge = déploiement. Le lundi, dans le récap : les règles ajoutées la semaine
 passée et combien de demandes le bot a réglées seul.
+
+## WhatsApp avec Max (04/12, migration 0959, réglage `support_whatsapp_max`, éteint par défaut)
+
+Quand le réglage est allumé, l'OS envoie aussi les points `propose` de `audit_problemes` à Max sur WhatsApp (un message
+par point, code « P12 », table `whatsapp_max_problemes`). Ses réponses sont dans `whatsapp_max_reponses` : un « ok » /
+« non » met `decision` (et `statut` valide / refuse) sur la ligne d'audit, comme une réponse dans le fil Slack.
+Quand Max écrit « grok ? » ou « creuse », une ligne d'audit `whatsapp_max:<code>:…` est créée : l'analyser comme un point
+normal, puis renvoyer la réponse dans son fil WhatsApp avec la fonction `whatsapp`, action
+`max_analyse_repondre { code, texte }` (en français, cause + solution), et passer la ligne d'audit à `fait`.
 
 ## Ne jamais
 

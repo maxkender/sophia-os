@@ -11,7 +11,8 @@
   "sl": "stvari, ki so me brez truda naredile bolj razgledano",
   "de": "was mich klüger gemacht hat, ohne mich anzustrengen",
   "sk": "veci, vďaka ktorým som bez námahy rozhľadenejšia",
-  "sv": "saker som gjorde mig smartare utan att jag försökte"
+  "sv": "saker som gjorde mig smartare utan att jag försökte",
+  "hu": "dolgok, amiktől okosabb lettem, erőlködés nélkül"
  },
  "legendes": {
   "en": "none of these feel like studying, that's the point. save it <3 #girlblogger #selfimprovement #learning #booktok #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "nič od tega ni videti kot učenje, in v tem je bistvo. shrani si <3 #girlblogger #osebnirazvoj #učenje #booktok #thatgirl",
   "de": "nichts davon fühlt sich nach lernen an, genau darum geht's. speicher es dir <3 #girlblogger #selbstverbesserung #lernen #booktok #thatgirl",
   "sk": "nič z toho nepôsobí ako učenie, a o to ide. ulož si to <3 #girlblogger #osobnyrozvoj #ucenie #booktok #thatgirl",
-  "sv": "inget av det här känns som att plugga, det är hela poängen. spara den <3 #girlblogger #självutveckling #lärande #booktok #thatgirl"
+  "sv": "inget av det här känns som att plugga, det är hela poängen. spara den <3 #girlblogger #självutveckling #lärande #booktok #thatgirl",
+  "hu": "ezek egyike sem érződik tanulásnak, és pont ez a lényeg. mentsd el <3 #girlblogger #önfejlesztés #tanulás #booktok #thatgirl"
  },
  "musique": {
   "titre": "life is moving",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "saker som gjorde\nmig smartare utan\natt jag försökte"
+   },
+   "hu": {
+    "titre": "dolgok, amiktől\nokosabb lettem,\nerőlködés nélkül"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "När himlen är klar hittar jag en stjärna eller planet och tar reda på vad den heter. venus är det ljusaste där uppe efter månen.",
      "Det tar en minut, och nu är himlen en karta jag kan läsa"
+    ]
+   },
+   "hu": {
+    "titre": "1. felnézni éjszaka",
+    "paragraphes": [
+     "Ha tiszta az ég, megkeresek egy csillagot vagy bolygót, és utánanézek a nevének. a vénusz a legfényesebb a hold után.",
+     "Egy perc, és az ég olyan lesz, mint egy térkép, amit el tudok olvasni"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Jag stickar på kvällarna med en historiepodd i öronen. händerna är upptagna, så jag lyssnar på riktigt.",
      "En halsduk och ett helt århundrade senare minns jag allt"
     ]
+   },
+   "hu": {
+    "titre": "2. kötés egy podcasttal",
+    "paragraphes": [
+     "Esténként kötök, közben egy történelmi podcast szól a fülemben. a kezem el van foglalva, így tényleg figyelek.",
+     "Egy sál és egy egész évszázad később mindenre emlékszem"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. jag gör den med min matcha före jobbet.",
      "Det känns aldrig som att plugga, och det växer snabbare än något annat"
+    ]
+   },
+   "hu": {
+    "titre": "3. napi egy lecke",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. munka előtt csinálom a matchám mellett.",
+     "Sosem érződik tanulásnak, és gyorsabban összeadódik, mint bármi más"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Jag tar en annan väg hem varje dag och lägger märke till det jag aldrig sett: en gammal dörr, ett årtal på en vägg, ett konstigt träd.",
      "Hjärnan vaknar på autopilotdagar, och staden fortsätter lära mig saker"
     ]
+   },
+   "hu": {
+    "titre": "4. más úton haza",
+    "paragraphes": [
+     "Minden nap más úton megyek haza, és észreveszem, amit sosem láttam: egy régi ajtót, egy évszámot a falon, egy furcsa fát.",
+     "Az agyam felébred a robotpilóta-napokon, és a város folyton tanít valamit"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Jag slutade skriva mina anteckningar på datorn och började skriva dem för hand, långsamt, med egna ord.",
      "När du skriver det förstår du det, och det sitter kvar i veckor"
     ]
+   },
+   "hu": {
+    "titre": "5. kézzel írt jegyzetek",
+    "paragraphes": [
+     "Abbahagytam a jegyzetek gépelését, és elkezdtem kézzel írni őket, lassan, a saját szavaimmal.",
+     "Ha leírod, megérted, és hetekig veled marad"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

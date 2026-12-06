@@ -1,0 +1,467 @@
+{
+ "post_id": "var-fer-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "texte": "10/10 συνήθειες για σιδερένια πειθαρχία"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(niche έκδοση)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0589c1fe.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1720
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop buying stuff for a new habit"
+     ],
+     "texte": "λέγε [[«δεν κάνω»]], όχι «δεν μπορώ»"
+    },
+    "T2": {
+     "en": [
+      "new gym clothes, a planner, a nice notebook,",
+      "buying it feels like you've already started"
+     ],
+     "texte": "το «δεν μπορώ να φάω ζάχαρη» ακούγεται σαν τιμωρία. το «δεν τρώω ζάχαρη» είναι [[αυτό που είσαι]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "from the idea of",
+      "changing"
+     ],
+     "texte": "σε μια μελέτη, το «δεν κάνω» [[άντεξε καλύτερα]] στον πειρασμό"
+    },
+    "T4": {
+     "en": [
+      "without doing any",
+      "of the work"
+     ],
+     "texte": "[[έρχεται από σένα,]] όχι από έναν κανόνα"
+    },
+    "T5": {
+     "en": [
+      "start with what you already have. the habit is the hard",
+      "part, not the equipment"
+     ],
+     "texte": "βρες τη δική σου φράση «δεν κάνω» για τον χειρότερο πειρασμό σου και [[επανάλαβέ τη]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_75f95ab8.jpg",
+      "boite": [
+       0,
+       350,
+       2048,
+       1600
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "work out in the morning"
+     ],
+     "texte": "κράτα το podcast σου [[για το γυμναστήριο]]"
+    },
+    "T2": {
+     "en": [
+      "before your brain has time to talk you out of it"
+     ],
+     "texte": "η αγαπημένη σου σειρά, [[μόνο όταν κινείσαι]]"
+    },
+    "T3": {
+     "en": [
+      "your cortisol is at its peak",
+      "in the morning, so it's",
+      "when you have the most",
+      "energy to do hard things"
+     ],
+     "texte": "σε μια μελέτη, όσοι άκουγαν το audiobook τους μόνο στο γυμναστήριο [[πήγαιναν πιο συχνά]]"
+    },
+    "T4": {
+     "en": [
+      "and how you start your",
+      "day sets the tone for the",
+      "rest of it"
+     ],
+     "texte": "ο εγκέφαλός σου αρχίζει να [[περιμένει την προπόνηση]] αντί να την αποφεύγει"
+    },
+    "T5": {
+     "en": [
+      "discipline gets easier when the hardest thing is already",
+      "done by 8am"
+     ],
+     "texte": "πιάνει και για δουλειές του σπιτιού, διάβασμα, [[ό,τι αναβάλλεις]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09c80f85.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1633
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "κάνε [[κάτι μικρό]] κάθε μέρα"
+    },
+    "T2": {
+     "en": [
+      "every hour you spend scrolling is an hour you could",
+      "spend developing your mind"
+     ],
+     "texte": "5 λεπτά κάθε μέρα νικάνε [[μια τεράστια προσπάθεια μία φορά τον μήνα]]"
+    },
+    "T3": {
+     "en": [
+      "read 10 pages a day, even",
+      "when you don't feel like it"
+     ],
+     "texte": "[[ίδια ώρα, ίδιο μέρος]], ακόμα κι αν δεν έχεις όρεξη"
+    },
+    "T4": {
+     "en": [
+      "you say you want to read",
+      "more, then find yourself",
+      "scrolling all day"
+     ],
+     "texte": "με τον καιρό [[δεν χρειάζεσαι πια κίνητρο]] για να το κάνεις"
+    },
+    "T5": {
+     "en": [
+      "i used to be the same until i",
+      "found this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "texte": "παλιά έκανα ατελείωτο scroll, τώρα κάνω [[ένα μάθημα 5 λεπτών στην εφαρμογή Sophia]]. σήμερα: γιατί η αναγέννηση ξεκίνησε στην ιταλία"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 47,
+      "y": 229,
+      "l": 830,
+      "h": 60
+     },
+     "lignes": [
+      {
+       "x": 47,
+       "y": 229,
+       "l": 830,
+       "h": 60,
+       "base": 286
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 39,
+      "y": 335,
+      "l": 833,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 335,
+       "l": 833,
+       "h": 36,
+       "base": 362
+      },
+      {
+       "x": 40,
+       "y": 378,
+       "l": 461,
+       "h": 36,
+       "base": 412
+      }
+     ],
+     "pas": 50,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 553,
+      "y": 385,
+      "l": 438,
+      "h": 826
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 691,
+      "y": 1213,
+      "l": 292,
+      "h": 124
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 33,
+      "y": 495,
+      "l": 426,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 33,
+       "y": 495,
+       "l": 426,
+       "h": 36,
+       "base": 528
+      },
+      {
+       "x": 35,
+       "y": 536,
+       "l": 412,
+       "h": 38,
+       "base": 566
+      }
+     ],
+     "pas": 38,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 32,
+      "y": 627,
+      "l": 414,
+      "h": 124
+     },
+     "lignes": [
+      {
+       "x": 35,
+       "y": 627,
+       "l": 411,
+       "h": 36,
+       "base": 660
+      },
+      {
+       "x": 32,
+       "y": 670,
+       "l": 391,
+       "h": 37,
+       "base": 704
+      },
+      {
+       "x": 33,
+       "y": 714,
+       "l": 251,
+       "h": 37,
+       "base": 747
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 30,
+      "y": 818,
+      "l": 449,
+      "h": 166
+     },
+     "lignes": [
+      {
+       "x": 31,
+       "y": 818,
+       "l": 446,
+       "h": 36,
+       "base": 852
+      },
+      {
+       "x": 32,
+       "y": 861,
+       "l": 447,
+       "h": 38,
+       "base": 896
+      },
+      {
+       "x": 30,
+       "y": 904,
+       "l": 426,
+       "h": 38,
+       "base": 939
+      },
+      {
+       "x": 30,
+       "y": 949,
+       "l": 132,
+       "h": 35,
+       "base": 983
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop watching motivational edits"
+     ],
+     "texte": "μίλα στον εαυτό σου [[με το όνομά σου]]"
+    },
+    "T2": {
+     "en": [
+      "david goggins clips, gym edits at 1am, speeches",
+      "with sad piano music"
+     ],
+     "texte": "αντί για «θα τα κάνω όλα χάλια», πες «[[άλεξ, το έχεις]]»"
+    },
+    "T3": {
+     "en": [
+      "you feel ready to",
+      "change your whole life,",
+      "then go straight back to",
+      "scrolling"
+     ],
+     "texte": "σε μελέτες, βοήθησε τους ανθρώπους να [[διαχειριστούν το άγχος]] πριν μιλήσουν δημόσια"
+    },
+    "T4": {
+     "en": [
+      "your brain gets the",
+      "feeling of progress",
+      "without doing",
+      "anything"
+     ],
+     "texte": "σου δίνει [[λίγη απόσταση]], σαν να συμβουλεύεις κάποιον άλλον"
+    },
+    "T5": {
+     "en": [
+      "close the video and go",
+      "do the thing"
+     ],
+     "texte": "δοκίμασέ το [[πριν από το δύσκολο]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1fb44a78.jpg",
+      "boite": [
+       100,
+       0,
+       1860,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "ξέχνα [[τις 21 μέρες]]"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "σε μια μελέτη, μια τυπική συνήθεια χρειάστηκε [[66 μέρες]] για να γίνει αυτόματη"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "και το να χάσεις μια μέρα πού και πού [[δεν χάλασε τίποτα]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "ο κανόνας: [[ποτέ δύο φορές στη σειρά]]. μία φορά είναι ατύχημα, δύο είναι η αρχή μιας νέας συνήθειας"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_22fb440e.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       1915
+      ]
+     }
+    }
+   }
+  }
+ }
+}

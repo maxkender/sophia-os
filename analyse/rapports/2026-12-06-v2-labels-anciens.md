@@ -407,7 +407,12 @@ La requête `analyse/outils/v2-labels-anciens-2026-12-06/tenue.sql` en est la ba
   - le plan compte dès demain s'il est lancé avant 14 h, dès après-demain ensuite ;
   - aucun secours n'est imposé : celui des réglages est seulement présélectionné, et RH n'en a pas.
 - La carte « Tenue des labels » est sur la page, entre le plan de demain et les podz. Les labels verts y sont repliés. Elle a des tests (`tenue.test.ts`, `CarteTenue.test.tsx`).
-- La migration n'est pas encore appliquée en prod : la confirmation demandée par Supabase n'a pas eu de réponse. La carte reste vide tant qu'elle ne l'est pas.
+- Migration appliquée en prod le 6/12 vers 15 h 30. Premier calcul (plan du 7/12) : 3 rouges, 4 oranges et 16 verts, comme le classement plus haut.
+- Les boutons ont été essayés sur clean_study dans une transaction annulée. Rien n'est resté.
+  - Les vieux imports s'ouvrent (60 jours) puis se referment : la limite revient à ce qu'elle était.
+  - Le plan B est refusé à 1 jour rouge, et refusé pour RH, qui est orange.
+  - Avec 7 jours rouges simulés : 22 comptes reçoivent smart_girl, 23 restent témoins, 22 ajouts sont notés, début le 8/12.
+  - Un deuxième plan B est refusé. La clôture « déplacer » fait passer les 45 comptes du plan à smart_girl.
 
 **Vérifié, sans suite : les perdants dans les labels neufs.**
 - Demain, male_fit pose 19 perdants sur 34 créneaux, dont 16 hors anglais, alors que 180 imports attendent leur test. La part à tester est pleine : 9 sur 9.

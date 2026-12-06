@@ -1,0 +1,550 @@
+{
+  "id": "hl-054",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « DESTROY HER EGO WITH THESE WORDS. » (2,1 M), « She says: / You say: ». Accroche neuve « HOW TO MEET HER PARENTS LIKE A MAN. ». Carte Artura (3) : John Constable, Salisbury Cathedral from the Bishop's Grounds (The Met 435922), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : Constable a peint l'évêque, son commanditaire, et sa femme en bas à gauche du tableau. Routine du 06/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/constable-salisbury.jpg": {
+      "musee": "The Met",
+      "id": "435922",
+      "titre": "Salisbury Cathedral from the Bishop's Grounds",
+      "artiste": "John Constable",
+      "date": "ca. 1825",
+      "url": "https://www.metmuseum.org/art/collection/search/435922"
+    }
+  },
+  "titre": {
+    "en": "How to meet her parents like a man.",
+    "el": "Πώς να γνωρίσεις τους γονείς της σαν άντρας.",
+    "es-419": "Cómo conocer a sus padres como un hombre.",
+    "it": "Come conoscere i suoi genitori da uomo.",
+    "hu": "Hogyan ismerd meg a szüleit férfi módjára.",
+    "sr": "Kako da upoznaš njene roditelje kao muškarac.",
+    "pt-BR": "Como conhecer os pais dela como um homem.",
+    "sk": "Ako spoznať jej rodičov ako chlap.",
+    "es": "Cómo conocer a sus padres como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #relationships ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO MEET\nHER PARENTS\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ\nΓΝΩΡΙΣΕΙΣ\nΤΟΥΣ ΓΟΝΕΙΣ ΤΗΣ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO CONOCER\nA SUS PADRES\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME CONOSCERE\nI SUOI GENITORI\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN\nISMERD MEG\nA SZÜLEIT FÉRFI\nMÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA\nUPOZNAŠ NJENE\nRODITELJE\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO CONHECER\nOS PAIS DELA\nCOMO UM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO SPOZNAŤ\nJEJ RODIČOV\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO CONOCER\nA SUS PADRES\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's nervous about it.",
+        "paragraphes": [
+          "**She says:**\n“My dad can be intense.”",
+          "**You say:**\n“Good. I'll bring my\nbest handshake.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν αγχώνεται γι' αυτό.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Ο μπαμπάς μου είναι λίγο αυστηρός.»",
+          "**Εσύ λες:**\n«Ωραία. Θα φέρω την καλύτερη χειραψία μου.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando está nerviosa por eso.",
+        "paragraphes": [
+          "**Ella dice:**\n“Mi papá puede ser intenso.”",
+          "**Tú dices:**\n“Bien. Llevaré mi mejor apretón de manos.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando è agitata per questo.",
+        "paragraphes": [
+          "**Lei dice:**\n“Mio padre è un tipo intenso.”",
+          "**Tu dici:**\n“Bene. Porterò la mia stretta di mano migliore.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha izgul miatta.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Apám elég kemény tud lenni.”",
+          "**Te mondod:**\n„Jó. Hozom a legjobb kézfogásomat.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad je nervozna zbog toga.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Moj tata ume da bude strog.”",
+          "**Ti kažeš:**\n„Dobro. Doneću svoj najbolji stisak ruke.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela tá nervosa com isso.",
+        "paragraphes": [
+          "**Ela diz:**\n“Meu pai é meio intenso.”",
+          "**Você diz:**\n“Ótimo. Vou levar meu melhor aperto de mão.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď je z toho nervózna.",
+        "paragraphes": [
+          "**Ona povie:**\n„Môj otec vie byť prísny.“",
+          "**Ty povieš:**\n„Dobre. Prinesiem svoje najlepšie podanie ruky.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando está nerviosa por eso.",
+        "paragraphes": [
+          "**Ella dice:**\n“Mi padre puede ser intenso.”",
+          "**Tú dices:**\n“Bien. Llevaré mi mejor apretón de manos.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks what you'll wear.",
+        "paragraphes": [
+          "**She says:**\n“What are you wearing?”",
+          "**You say:**\n“A shirt your mom\nwon't have to forgive.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά τι θα φορέσεις.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Τι θα φορέσεις;»",
+          "**Εσύ λες:**\n«Ένα πουκάμισο που η μαμά σου δεν θα χρειαστεί να συγχωρέσει.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta qué te vas a poner.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Qué te vas a poner?”",
+          "**Tú dices:**\n“Una camisa que tu mamá no tendrá que perdonar.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede cosa indosserai.",
+        "paragraphes": [
+          "**Lei dice:**\n“Cosa ti metti?”",
+          "**Tu dici:**\n“Una camicia che tua madre non dovrà perdonare.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha megkérdezi, mit veszel fel.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Mit veszel fel?”",
+          "**Te mondod:**\n„Egy inget, amit anyukádnak nem kell megbocsátania.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita šta ćeš obući.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Šta ćeš obući?”",
+          "**Ti kažeš:**\n„Košulju koju tvoja mama neće morati da oprosti.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta o que você vai vestir.",
+        "paragraphes": [
+          "**Ela diz:**\n“O que você vai vestir?”",
+          "**Você diz:**\n“Uma camisa que sua mãe não vai precisar perdoar.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, čo si oblečieš.",
+        "paragraphes": [
+          "**Ona povie:**\n„Čo si oblečieš?“",
+          "**Ty povieš:**\n„Košeľu, ktorú tvoja mama nebude musieť odpúšťať.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta qué te vas a poner.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Qué te vas a poner?”",
+          "**Tú dices:**\n“Una camisa que tu madre no tendrá que perdonar.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/constable-salisbury.jpg",
+      "en": {
+        "titre": "When her mom loves art.",
+        "avant": [
+          "**She says:** “My mom loves paintings.”",
+          "**You say:** “Perfect. Constable put the\nbishop who paid for it in the corner.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Αν η μαμά της αγαπά την τέχνη.",
+        "avant": [
+          "**Εκείνη λέει:** «Η μαμά μου λατρεύει τους πίνακες.»",
+          "**Εσύ λες:** «Τέλεια. Ο Κόνσταμπλ έβαλε στη γωνία τον επίσκοπο που τον πλήρωσε.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Si a su mamá le encanta el arte.",
+        "avant": [
+          "**Ella dice:** “A mi mamá le encantan los cuadros.”",
+          "**Tú dices:** “Perfecto. Constable puso en la esquina al obispo que lo pagó.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Se sua madre ama l'arte.",
+        "avant": [
+          "**Lei dice:** “Mia madre adora i quadri.”",
+          "**Tu dici:** “Perfetto. Constable mise nell'angolo il vescovo che lo pagò.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Ha az anyja imádja a művészetet.",
+        "avant": [
+          "**Ő mondja:** „Anyukám imádja a festményeket.”",
+          "**Te mondod:** „Tökéletes. Constable a sarokba festette a megrendelő püspököt.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Kad njena mama voli umetnost.",
+        "avant": [
+          "**Ona kaže:** „Moja mama obožava slike.”",
+          "**Ti kažeš:** „Savršeno. Konstabl je u ugao stavio biskupa koji ju je platio.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se a mãe dela ama arte.",
+        "avant": [
+          "**Ela diz:** “Minha mãe ama quadros.”",
+          "**Você diz:** “Perfeito. Constable pôs no canto o bispo que pagou o quadro.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Keď jej mama miluje umenie.",
+        "avant": [
+          "**Ona povie:** „Moja mama zbožňuje obrazy.“",
+          "**Ty povieš:** „Super. Constable dal do rohu biskupa, ktorý ho zaplatil.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Si a su madre le encanta el arte.",
+        "avant": [
+          "**Ella dice:** “A mi madre le encantan los cuadros.”",
+          "**Tú dices:** “Perfecto. Constable puso en la esquina al obispo que lo pagó.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks if you're scared.",
+        "paragraphes": [
+          "**She says:**\n“Are you scared?”",
+          "**You say:**\n“A little. They made you.\nI want them to like me.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά αν φοβάσαι.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Φοβάσαι;»",
+          "**Εσύ λες:**\n«Λίγο. Αυτοί σε μεγάλωσαν. Θέλω να με συμπαθήσουν.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta si tienes miedo.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Tienes miedo?”",
+          "**Tú dices:**\n“Un poco. Ellos te criaron. Quiero caerles bien.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede se hai paura.",
+        "paragraphes": [
+          "**Lei dice:**\n“Hai paura?”",
+          "**Tu dici:**\n“Un po'. Ti hanno cresciuta loro. Voglio piacergli.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha megkérdezi, félsz-e.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Félsz?”",
+          "**Te mondod:**\n„Egy kicsit. Ők neveltek fel. Szeretném, ha kedvelnének.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita da li se plašiš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Plašiš li se?”",
+          "**Ti kažeš:**\n„Malo. Oni su te odgajili. Želim da im se dopadnem.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta se você tá com medo.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tá com medo?”",
+          "**Você diz:**\n“Um pouco. Eles te criaram. Quero que gostem de mim.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, či sa bojíš.",
+        "paragraphes": [
+          "**Ona povie:**\n„Bojíš sa?“",
+          "**Ty povieš:**\n„Trochu. Oni ťa vychovali. Chcem, aby ma mali radi.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta si tienes miedo.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Tienes miedo?”",
+          "**Tú dices:**\n“Un poco. Ellos te criaron. Quiero caerles bien.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "After dinner.",
+        "paragraphes": [
+          "**She says:**\n“So? What did you think?”",
+          "**You say:**\n“I see where you get\nyour kindness from.”"
+        ]
+      },
+      "el": {
+        "titre": "Μετά το δείπνο.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Λοιπόν; Τι λες;»",
+          "**Εσύ λες:**\n«Τώρα καταλαβαίνω από πού πήρες την καλοσύνη σου.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Después de la cena.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Y? ¿Qué te parecieron?”",
+          "**Tú dices:**\n“Ya veo de dónde sacaste tu bondad.”"
+        ]
+      },
+      "it": {
+        "titre": "Dopo cena.",
+        "paragraphes": [
+          "**Lei dice:**\n“Allora? Che ne pensi?”",
+          "**Tu dici:**\n“Ora capisco da chi hai preso la tua gentilezza.”"
+        ]
+      },
+      "hu": {
+        "titre": "Vacsora után.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Na? Mit gondolsz?”",
+          "**Te mondod:**\n„Most már látom, kitől örökölted a kedvességed.”"
+        ]
+      },
+      "sr": {
+        "titre": "Posle večere.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Pa? Šta misliš?”",
+          "**Ti kažeš:**\n„Sad vidim na koga si tako dobra.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Depois do jantar.",
+        "paragraphes": [
+          "**Ela diz:**\n“E aí? O que achou?”",
+          "**Você diz:**\n“Agora sei de onde vem sua gentileza.”"
+        ]
+      },
+      "sk": {
+        "titre": "Po večeri.",
+        "paragraphes": [
+          "**Ona povie:**\n„Tak? Čo hovoríš?“",
+          "**Ty povieš:**\n„Už viem, po kom máš tú láskavosť.“"
+        ]
+      },
+      "es": {
+        "titre": "Después de la cena.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Y? ¿Qué te han parecido?”",
+          "**Tú dices:**\n“Ya veo de dónde sacaste tu bondad.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Meeting her family is meeting\nwhat matters to her.",
+          "**A boy performs.**\n**A man shows respect.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Γνωρίζοντας την οικογένειά της, γνωρίζεις ό,τι μετράει γι' αυτήν.",
+          "**Το αγόρι κάνει σόου.**\n**Ο άντρας δείχνει σεβασμό.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Conocer a su familia es conocer lo que le importa.",
+          "**Un niño actúa.**\n**Un hombre muestra respeto.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Conoscere la sua famiglia è conoscere ciò che conta per lei.",
+          "**Un ragazzino recita.**\n**Un uomo mostra rispetto.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A családját megismerni azt jelenti, hogy megismered, ami fontos neki.",
+          "**A kisfiú szerepel.**\n**A férfi tiszteletet mutat.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Upoznati njenu porodicu znači upoznati ono što joj je važno.",
+          "**Dečak glumi.**\n**Muškarac pokazuje poštovanje.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Conhecer a família dela é conhecer o que importa pra ela.",
+          "**O garoto se exibe.**\n**O homem mostra respeito.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Spoznať jej rodinu znamená spoznať, na čom jej záleží.",
+          "**Chlapec hrá divadlo.**\n**Muž prejavuje rešpekt.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Conocer a su familia es conocer lo que le importa.",
+          "**Un niño actúa.**\n**Un hombre muestra respeto.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

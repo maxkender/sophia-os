@@ -219,8 +219,12 @@ export function corpsModele(to: string, nom: string, langue: string, variables: 
 }
 
 /** Le corps d'un message texte libre (seulement dans la fenêtre de 24 h). */
-export function corpsTexte(to: string, texte: string) {
-  return { messaging_product: "whatsapp", to: to.replace(/^\+/, ""), type: "text", text: { body: texte.slice(0, 4000), preview_url: true } };
+export function corpsTexte(to: string, texte: string, repondreA?: string | null) {
+  return {
+    messaging_product: "whatsapp", to: to.replace(/^\+/, ""), type: "text", text: { body: texte.slice(0, 4000), preview_url: true },
+    // 04/12 : une réponse dans le fil (le message cité), pour la conversation avec Max.
+    ...(repondreA ? { context: { message_id: repondreA } } : {}),
+  };
 }
 
 /** Le mode et les numéros autorisés (réglage whatsapp_mode). En test, seuls les numéros autorisés reçoivent. */

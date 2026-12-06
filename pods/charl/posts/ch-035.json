@@ -1,0 +1,480 @@
+{
+  "id": "ch-035",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8fbb3bdf-88d0-4f8b-8a6c-ee83da6a3f32",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7713224660661407009",
+    "vues": 203500,
+    "publie_le": "2026-11-28",
+    "accroche": "cómo dejar de ser TÍMIDO (según la ciencia)"
+  },
+  "titre": {
+    "es": "cómo dejar de ser tímido (según la ciencia)",
+    "fr": "comment ne plus être timide (selon la science)",
+    "it": "come smettere di essere timido (secondo la scienza)",
+    "pt-BR": "como deixar de ser tímido (segundo a ciência)",
+    "de": "so bist du nicht mehr schüchtern (laut wissenschaft)",
+    "ro": "cum să nu mai fii timid (după știință)",
+    "hu": "hogyan ne légy többé félénk (a tudomány szerint)",
+    "es-419": "cómo dejar de ser tímido (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#timido #timidez #confianza #conversacion #habitos",
+    "fr": "#timide #timidite #confiance #conversation #habitudes",
+    "it": "#timido #timidezza #fiducia #conversazione #abitudini",
+    "pt-BR": "#timido #timidez #confianca #conversa #habitos",
+    "de": "#schuechtern #schuechternheit #selbstvertrauen #gespraech #gewohnheiten",
+    "ro": "#timid #timiditate #incredere #conversatie #obiceiuri",
+    "hu": "#felenk #felenkseg #onbizalom #beszelgetes #szokasok",
+    "es-419": "#timido #timidez #confianza #conversacion #habitos"
+  },
+  "musique": {
+    "titre": "sonido original",
+    "url": "https://www.tiktok.com/music/sonido-original-7634280557904661255"
+  },
+  "notes": "Déclinaison G1 n° 2 de ch-017 (boîte du 06/12 : famille gagnante, 12,1 k vues en pt-BR chez @nicole.aprende860, 1/3 faites avec ch-032) : le titre du parent mot pour mot, « cómo dejar de ser tímido (según la ciencia) », les mêmes titres traduits que ch-017 ; tout le reste change (autres points, faits, images, musique, cta). Faits vérifiés : Boothby et Bohns (2021, Personality and Social Psychology Bulletin, Cornell et université de Toronto) : on sous-estime combien un compliment fait plaisir à celui qui le reçoit, et on surestime sa gêne ; Mehl, Vazire, Holleran et Clark (2010, Psychological Science, université de l'Arizona) : enregistrés au quotidien, les participants les plus heureux ont moins de bavardage et plus de conversations de fond ; Wesselmann, Cardoso, Slater et Williams (2012, Psychological Science, Purdue) : un inconnu qui vous regarde sans vous voir donne un sentiment d'exclusion, un regard en face et un sourire, un sentiment de lien. Rien de médical (« timidez », jamais un trouble). Slide Sophia (4) : LOGO, cta A (ch-017 en B, ch-032 en C). Images : 12 Seedream (silhouettes, objets) et 2 IRM de la banque ; la slide Sophia sans visage (une bougie et deux tasses, des silhouettes dans l'ombre).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s35-irm.jpg"
+        },
+        {
+          "image": "images/photos/s35-ascensor.jpg"
+        },
+        {
+          "image": "images/photos/s21-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s35-mirada.jpg"
+        },
+        {
+          "image": "images/photos/s35-cerebro.jpg"
+        },
+        {
+          "image": "images/photos/s35-plaza.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo dejar de ser",
+        "mot": "TÍMIDO",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment ne plus être",
+        "mot": "TIMIDE",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come smettere di essere",
+        "mot": "TIMIDO",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como deixar de ser",
+        "mot": "TÍMIDO",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so bist du nicht mehr",
+        "mot": "SCHÜCHTERN",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să nu mai fii",
+        "mot": "TIMID",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "hogyan ne légy többé",
+        "mot": "FÉLÉNK",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo dejar de ser",
+        "mot": "TÍMIDO",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s35-nota.jpg"
+        },
+        {
+          "image": "images/photos/s35-pasillo.jpg"
+        }
+      ],
+      "es": {
+        "titre": "di algo amable.",
+        "paragraphes": [
+          "te callas el cumplido porque crees que **sonará raro**.",
+          "en cornell, unas personas tuvieron que hacer un cumplido a un desconocido. **subestimaron mucho** lo bien que le iba a sentar al otro.",
+          "y el otro se sintió **mucho menos incómodo** de lo que esperaban."
+        ]
+      },
+      "fr": {
+        "titre": "dis un truc gentil.",
+        "paragraphes": [
+          "tu gardes le compliment pour toi parce que tu crois **que ça fera bizarre**.",
+          "à cornell, des gens devaient faire un compliment à un inconnu. **ils ont largement sous-estimé** le plaisir que ça ferait à l'autre.",
+          "et l'autre a été **bien moins gêné** qu'ils ne le pensaient."
+        ]
+      },
+      "it": {
+        "titre": "sii gentile.",
+        "paragraphes": [
+          "ti tieni il complimento perché pensi **che sembrerà strano**.",
+          "alla cornell, alcune persone dovevano fare un complimento a uno sconosciuto. **sottovalutarono di molto** quanto avrebbe fatto piacere all'altro.",
+          "e l'altro fu **molto meno a disagio** del previsto."
+        ]
+      },
+      "pt-BR": {
+        "titre": "fala algo gentil.",
+        "paragraphes": [
+          "você guarda o elogio porque acha **que vai soar estranho**.",
+          "em cornell, pessoas tinham que elogiar um desconhecido. **subestimaram muito** o quanto o outro ia gostar.",
+          "e o outro ficou **bem menos sem graça** do que esperavam."
+        ]
+      },
+      "de": {
+        "titre": "sag was nettes.",
+        "paragraphes": [
+          "du behältst das kompliment für dich, weil du glaubst, **es wirkt komisch**.",
+          "an der cornell sollten menschen einem fremden ein kompliment machen. sie **unterschätzten stark**, wie sehr es den anderen freuen würde.",
+          "und der andere war **viel weniger verlegen**, als sie dachten."
+        ]
+      },
+      "ro": {
+        "titre": "spune ceva frumos.",
+        "paragraphes": [
+          "îți ții complimentul pentru tine pentru că crezi **că va suna ciudat**.",
+          "la cornell, niște oameni trebuiau să facă un compliment unui necunoscut. **au subestimat mult** cât de bine i-ar prinde celuilalt.",
+          "iar celălalt a fost **mult mai puțin stânjenit** decât se așteptau."
+        ]
+      },
+      "hu": {
+        "titre": "légy kedves.",
+        "paragraphes": [
+          "megtartod magadnak a bókot, mert azt hiszed, **furcsán hangzik majd**.",
+          "a cornellen embereknek bókot kellett mondaniuk egy idegennek. **nagyon alábecsülték**, mennyire jólesik majd a másiknak.",
+          "és a másik **sokkal kevésbé jött zavarba**, mint várták."
+        ]
+      },
+      "es-419": {
+        "titre": "di algo amable.",
+        "paragraphes": [
+          "te callas el cumplido porque crees que **sonará raro**.",
+          "en cornell, unas personas tuvieron que hacer un cumplido a un desconocido. **subestimaron mucho** lo bien que le iba a sentar al otro.",
+          "y el otro se sintió **mucho menos incómodo** de lo que esperaban."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s35-sofa.jpg"
+        },
+        {
+          "image": "images/photos/s22-irm.jpg"
+        }
+      ],
+      "es": {
+        "titre": "menos charla vacía",
+        "paragraphes": [
+          "en arizona, unos investigadores grabaron trocitos del día a día de unos voluntarios.",
+          "los más felices tenían **menos charla de relleno** y **más conversaciones de verdad**.",
+          "no hace falta hablar del tiempo: **pregunta algo que te importe**."
+        ]
+      },
+      "fr": {
+        "titre": "moins de blabla",
+        "paragraphes": [
+          "en arizona, des chercheurs ont enregistré des bouts du quotidien de volontaires.",
+          "les plus heureux avaient **moins de blabla** et **plus de vraies conversations**.",
+          "pas besoin de parler météo: **pose une question qui compte pour toi**."
+        ]
+      },
+      "it": {
+        "titre": "meno chiacchiere",
+        "paragraphes": [
+          "in arizona, alcuni ricercatori registrarono pezzetti della giornata di alcuni volontari.",
+          "i più felici avevano **meno chiacchiere di riempimento** e **più conversazioni vere**.",
+          "non serve parlare del tempo: **chiedi qualcosa che ti interessa**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "menos papo vazio",
+        "paragraphes": [
+          "no arizona, pesquisadores gravaram pedacinhos do dia a dia de voluntários.",
+          "os mais felizes tinham **menos papo furado** e **mais conversas de verdade**.",
+          "não precisa falar do tempo: **pergunta algo que te interessa**."
+        ]
+      },
+      "de": {
+        "titre": "weniger smalltalk",
+        "paragraphes": [
+          "in arizona zeichneten forschende kleine ausschnitte aus dem alltag von freiwilligen auf.",
+          "die glücklichsten hatten **weniger leeres gerede** und **mehr echte gespräche**.",
+          "du musst nicht übers wetter reden: **frag etwas, das dich interessiert**."
+        ]
+      },
+      "ro": {
+        "titre": "mai puțină vorbărie",
+        "paragraphes": [
+          "în arizona, niște cercetători au înregistrat bucățele din ziua unor voluntari.",
+          "cei mai fericiți aveau **mai puțină vorbărie** și **mai multe conversații adevărate**.",
+          "nu trebuie să vorbești despre vreme: **întreabă ceva ce te interesează**."
+        ]
+      },
+      "hu": {
+        "titre": "kevesebb üres duma",
+        "paragraphes": [
+          "arizonában kutatók rövid részleteket vettek fel önkéntesek hétköznapjaiból.",
+          "a legboldogabbaknak **kevesebb üres csevegésük** és **több valódi beszélgetésük** volt.",
+          "nem kell az időjárásról beszélni: **kérdezz olyat, ami érdekel**."
+        ]
+      },
+      "es-419": {
+        "titre": "menos charla vacía",
+        "paragraphes": [
+          "en arizona, unos investigadores grabaron trocitos del día a día de unos voluntarios.",
+          "los más felices tenían **menos charla de relleno** y **más conversaciones de verdad**.",
+          "no hace falta hablar del tiempo: **pregunta algo que te importe**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s35-vela.jpg"
+        }
+      ],
+      "es": {
+        "titre": "empieza el día distinto",
+        "paragraphes": [
+          "la timidez crece cuando **no tienes nada que contar**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "y ya tengo **algo de qué hablar** antes de salir de casa."
+        ]
+      },
+      "fr": {
+        "titre": "change ton matin",
+        "paragraphes": [
+          "la timidité grandit quand **tu n'as rien à raconter**.",
+          "j'ai remplacé le premier scroll de la journée par **une courte leçon sur Sophia**: 10 minutes et un quiz à la fin.",
+          "et j'ai déjà **de quoi parler** avant de sortir."
+        ]
+      },
+      "it": {
+        "titre": "cambia il mattino",
+        "paragraphes": [
+          "la timidezza cresce quando **non hai niente da raccontare**.",
+          "ho cambiato il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "e ho già **qualcosa di cui parlare** prima di uscire."
+        ]
+      },
+      "pt-BR": {
+        "titre": "começa o dia diferente",
+        "paragraphes": [
+          "a timidez cresce quando **você não tem nada pra contar**.",
+          "troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "e já tenho **assunto** antes de sair de casa."
+        ]
+      },
+      "de": {
+        "titre": "starte den tag anders",
+        "paragraphes": [
+          "schüchternheit wächst, wenn **du nichts zu erzählen hast**.",
+          "ich habe das erste scrollen am tag durch **eine kurze lektion in Sophia** ersetzt: 10 minuten und ein quiz am ende.",
+          "und schon habe ich **ein thema**, bevor ich das haus verlasse."
+        ]
+      },
+      "ro": {
+        "titre": "începe ziua altfel",
+        "paragraphes": [
+          "timiditatea crește când **nu ai nimic de povestit**.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "și am deja **despre ce vorbi** înainte să ies din casă."
+        ]
+      },
+      "hu": {
+        "titre": "kezdd másképp a napot",
+        "paragraphes": [
+          "a félénkség akkor nő, ha **nincs mit mesélned**.",
+          "a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "és mire kilépek az ajtón, már **van miről beszélnem**."
+        ]
+      },
+      "es-419": {
+        "titre": "empieza el día distinto",
+        "paragraphes": [
+          "la timidez crece cuando **no tienes nada que contar**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "y ya tengo **algo de qué hablar** antes de salir de casa."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s35-cocina.jpg"
+        },
+        {
+          "image": "images/photos/s35-paseo.jpg"
+        }
+      ],
+      "es": {
+        "titre": "mira y sonríe.",
+        "paragraphes": [
+          "en purdue, unos desconocidos se cruzaron con otros: unos los miraban **como si no existieran**, otros **a los ojos y con una sonrisa**.",
+          "una simple mirada hacía sentir a la gente **más conectada**.",
+          "no hace falta una charla: **mira y sonríe** a quien te cruzas."
+        ]
+      },
+      "fr": {
+        "titre": "regarde et souris.",
+        "paragraphes": [
+          "à purdue, des inconnus croisaient d'autres gens: certains les regardaient **comme s'ils n'existaient pas**, d'autres **dans les yeux avec un sourire**.",
+          "un simple regard faisait se sentir **plus connecté**.",
+          "pas besoin d'une conversation: **regarde et souris** à ceux que tu croises."
+        ]
+      },
+      "it": {
+        "titre": "guarda e sorridi.",
+        "paragraphes": [
+          "a purdue, alcuni sconosciuti incrociavano altre persone: alcuni le guardavano **come se non esistessero**, altri **negli occhi con un sorriso**.",
+          "un semplice sguardo faceva sentire **più in contatto**.",
+          "non serve una chiacchierata: **guarda e sorridi** a chi incroci."
+        ]
+      },
+      "pt-BR": {
+        "titre": "olha e sorri.",
+        "paragraphes": [
+          "em purdue, desconhecidos cruzavam com outras pessoas: uns olhavam **como se elas não existissem**, outros **nos olhos e com um sorriso**.",
+          "um simples olhar fazia as pessoas se sentirem **mais conectadas**.",
+          "não precisa de conversa: **olha e sorri** pra quem você cruza."
+        ]
+      },
+      "de": {
+        "titre": "schau hin und lächle.",
+        "paragraphes": [
+          "in purdue begegneten fremde anderen menschen: manche schauten sie an, **als wären sie luft**, andere **in die augen, mit einem lächeln**.",
+          "ein einfacher blick ließ menschen sich **verbundener** fühlen.",
+          "du brauchst kein gespräch: **schau hin und lächle**, wenn du jemandem begegnest."
+        ]
+      },
+      "ro": {
+        "titre": "privește și zâmbește.",
+        "paragraphes": [
+          "la purdue, niște necunoscuți se intersectau cu alți oameni: unii îi priveau **ca și cum n-ar exista**, alții **în ochi, cu un zâmbet**.",
+          "o simplă privire îi făcea pe oameni să se simtă **mai conectați**.",
+          "nu-ți trebuie o discuție: **privește și zâmbește** celor pe care îi întâlnești."
+        ]
+      },
+      "hu": {
+        "titre": "nézz rá és mosolyogj.",
+        "paragraphes": [
+          "a purdue-n idegenek elhaladtak mások mellett: egyesek **átnéztek rajtuk**, mások **a szemükbe néztek, mosolyogva**.",
+          "egy egyszerű pillantástól az emberek **jobban kötődni** éreztek.",
+          "nem kell beszélgetés: **nézz rá és mosolyogj** arra, akivel összefutsz."
+        ]
+      },
+      "es-419": {
+        "titre": "mira y sonríe.",
+        "paragraphes": [
+          "en purdue, unos desconocidos se cruzaron con otros: unos los miraban **como si no existieran**, otros **a los ojos y con una sonrisa**.",
+          "una simple mirada hacía sentir a la gente **más conectada**.",
+          "no hace falta una charla: **mira y sonríe** a quien te cruzas."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s35-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la timidez se entrena.",
+        "paragraphes": [
+          "no se quita esperando: **se quita en cosas pequeñas**.",
+          "di algo amable, **pregunta de verdad** y mira a los ojos.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **haz hoy un cumplido**."
+        ]
+      },
+      "fr": {
+        "titre": "la timidité s'entraîne.",
+        "paragraphes": [
+          "elle ne part pas en attendant: **elle part par petites choses**.",
+          "dis un truc gentil, **pose une vraie question** et regarde dans les yeux.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **fais un compliment aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "la timidezza si allena.",
+        "paragraphes": [
+          "non passa aspettando: **passa con le piccole cose**.",
+          "di' qualcosa di gentile, **fai una domanda vera** e guarda negli occhi.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **fai un complimento oggi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "timidez se treina.",
+        "paragraphes": [
+          "não passa esperando: **passa nas coisas pequenas**.",
+          "fala algo gentil, **pergunta de verdade** e olha nos olhos.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **faz um elogio hoje**."
+        ]
+      },
+      "de": {
+        "titre": "schüchternheit ist übung.",
+        "paragraphes": [
+          "sie geht nicht durchs warten weg: **sondern durch kleine schritte**.",
+          "sag was nettes, **stell eine echte frage** und schau in die augen.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **mach heute ein kompliment**."
+        ]
+      },
+      "ro": {
+        "titre": "timiditatea se antrenează.",
+        "paragraphes": [
+          "nu trece așteptând: **trece prin lucruri mici**.",
+          "spune ceva frumos, **pune o întrebare adevărată** și privește în ochi.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **fă azi un compliment**."
+        ]
+      },
+      "hu": {
+        "titre": "a félénkség edzhető.",
+        "paragraphes": [
+          "nem múlik el várakozással: **apró lépésekkel múlik el**.",
+          "mondj valami kedveset, **kérdezz igazán**, és nézz a szemébe.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **mondj ma egy bókot**."
+        ]
+      },
+      "es-419": {
+        "titre": "la timidez se entrena.",
+        "paragraphes": [
+          "no se quita esperando: **se quita en cosas pequeñas**.",
+          "di algo amable, **pregunta de verdad** y mira a los ojos.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **haz hoy un cumplido**."
+        ]
+      }
+    }
+  ]
+}

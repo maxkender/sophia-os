@@ -1,0 +1,347 @@
+{
+ "id": "md-058",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "5a1a08df-021c-4041-9073-e0710d63d172",
+ "titre": {
+  "en": "Paintings That Stopped Me In My Tracks",
+  "el": "Πίνακες που με πάγωσαν",
+  "es-419": "Pinturas que me dejaron paralizada",
+  "it": "Quadri che mi hanno fermata di colpo",
+  "fr": "Les tableaux qui m'ont arrêtée net",
+  "hu": "Festmények, amelyek előtt megtorpantam",
+  "sr": "Slike koje su me zaustavile u mestu",
+  "hr": "Slike koje su me zaustavile u mjestu",
+  "lv": "Gleznas, kas lika man sastingt",
+  "ro": "Tablouri care m-au oprit în loc",
+  "pt-BR": "Pinturas que me fizeram parar na hora",
+  "cs": "Obrazy, u kterých jsem se zastavila",
+  "de": "Gemälde, die mich innehalten ließen",
+  "tr": "Beni olduğum yerde durduran tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #franshals #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #βανγκογκ #χαλς #μουσείο",
+  "es-419": "#historiadelarte #pintura #vangogh #franshals #museo",
+  "it": "#storiadellarte #pittura #vangogh #franshals #museo",
+  "fr": "#histoiredelart #peinture #vangogh #franshals #musee",
+  "hu": "#művészettörténet #festészet #vangogh #franshals #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #vangogh #franshals #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #vangogh #franshals #muzej",
+  "lv": "#mākslasvēsture #glezniecība #vangogh #franshals #muzejs",
+  "ro": "#istoriaartei #pictura #vangogh #franshals #muzeu",
+  "pt-BR": "#historiadaarte #pintura #vangogh #franshals #museu",
+  "cs": "#dějinyumění #malířství #vangogh #franshals #muzeum",
+  "de": "#kunstgeschichte #malerei #vangogh #franshals #museum",
+  "tr": "#sanattarihi #resim #vangogh #franshals #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/vangogh-berceuse.jpg": {
+   "musee": "The Met",
+   "id": "437984",
+   "titre": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/437984"
+  },
+  "images/oeuvres/hals-carnaval.jpg": {
+   "musee": "The Met",
+   "id": "436622",
+   "titre": "Merrymakers at Shrovetide",
+   "artiste": "Frans Hals",
+   "date": "ca. 1616–17",
+   "url": "https://www.metmuseum.org/art/collection/search/436622"
+  },
+  "images/oeuvres/lenain-famille.jpg": {
+   "musee": "The Met",
+   "id": "438779",
+   "titre": "A Peasant Family",
+   "artiste": "Antoine Le Nain",
+   "date": "ca. 1640–48",
+   "url": "https://www.metmuseum.org/art/collection/search/438779"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin10-07.jpg": "https://www.pinterest.com/pin/1103452346187002949/"
+ },
+ "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Van Gogh, La Berceuse (1889) : Augustine Roulin ; cinq versions ; lettres à Theo : en triptyque entre deux Tournesols. Hals, Joyeux drilles de mardi gras (vers 1616-17) : personnages du théâtre de carnaval (Peeckelhaeringh, Hans Worst), fiche du Met. Antoine Le Nain, Une famille de paysans (vers 1640-48, cuivre) : frères Antoine, Louis et Mathieu, signature « Le Nain » seule, attributions débattues. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin10-07.jpg",
+   "en": {
+    "titre": "Paintings That Stopped Me In My Tracks"
+   },
+   "el": {
+    "titre": "Πίνακες που με πάγωσαν"
+   },
+   "es-419": {
+    "titre": "Pinturas que me dejaron paralizada"
+   },
+   "it": {
+    "titre": "Quadri che mi hanno fermata di colpo"
+   },
+   "fr": {
+    "titre": "Les tableaux qui m'ont arrêtée net"
+   },
+   "hu": {
+    "titre": "Festmények, amelyek előtt megtorpantam"
+   },
+   "sr": {
+    "titre": "Slike koje su me zaustavile u mestu"
+   },
+   "hr": {
+    "titre": "Slike koje su me zaustavile u mjestu"
+   },
+   "lv": {
+    "titre": "Gleznas, kas lika man sastingt"
+   },
+   "ro": {
+    "titre": "Tablouri care m-au oprit în loc"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que me fizeram parar na hora"
+   },
+   "cs": {
+    "titre": "Obrazy, u kterých jsem se zastavila"
+   },
+   "de": {
+    "titre": "Gemälde, die mich innehalten ließen"
+   },
+   "tr": {
+    "titre": "Beni olduğum yerde durduran tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-berceuse.jpg",
+   "en": {
+    "titre": "La Berceuse",
+    "texte": "is Augustine Roulin, the postman's wife, holding the rope of a cradle we can't see. Van Gogh painted five versions and imagined each one hanging between two of his sunflower paintings.",
+    "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Η Νανουρίστρα",
+    "texte": "είναι η Ογκυστίν Ρουλέν, η γυναίκα του ταχυδρόμου, που κρατά το σχοινί μιας κούνιας που δεν βλέπουμε. Ο Βαν Γκογκ ζωγράφισε πέντε εκδοχές και φανταζόταν την καθεμία ανάμεσα σε δύο πίνακές του με ηλιοτρόπια.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "es-419": {
+    "titre": "La Berceuse",
+    "texte": "es Augustine Roulin, la esposa del cartero, sosteniendo la cuerda de una cuna que no vemos. Van Gogh pintó cinco versiones y se imaginaba cada una colgada entre dos de sus cuadros de girasoles.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "La Berceuse",
+    "texte": "è Augustine Roulin, la moglie del postino, che tiene la corda di una culla che non vediamo. Van Gogh ne dipinse cinque versioni e immaginava ognuna appesa tra due dei suoi quadri di girasoli.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "La Berceuse",
+    "texte": "est Augustine Roulin, la femme du facteur, qui tient la corde d'un berceau qu'on ne voit pas. Van Gogh en a peint cinq versions et imaginait chacune accrochée entre deux de ses tableaux de tournesols.",
+    "artiste": "Vincent van Gogh"
+   },
+   "hu": {
+    "titre": "La Berceuse",
+    "texte": "Augustine Roulin, a postás felesége, aki egy bölcső kötelét fogja, amelyet nem látunk. Van Gogh öt változatot festett, és mindegyiket két napraforgós képe közé képzelte.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "La Berceuse",
+    "texte": "je Ogistin Rulen, poštarova žena, koja drži konopac kolevke koju ne vidimo. Van Gog je naslikao pet verzija i zamišljao je svaku kako visi između dve njegove slike suncokreta.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "La Berceuse",
+    "texte": "je Augustine Roulin, poštarova žena, koja drži uže kolijevke koju ne vidimo. Van Gogh je naslikao pet verzija i zamišljao svaku kako visi između dviju njegovih slika suncokreta.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "La Berceuse",
+    "texte": "ir Ogistīna Rulēna, pastnieka sieva, kas tur šūpuļa auklu, kuru mēs neredzam. Van Gogs uzgleznoja piecas versijas un iztēlojās katru starp divām savām saulespuķu gleznām.",
+    "artiste": "Vinsents van Gogs"
+   },
+   "ro": {
+    "titre": "La Berceuse",
+    "texte": "este Augustine Roulin, soția poștașului, care ține sfoara unui leagăn pe care nu-l vedem. Van Gogh a pictat cinci versiuni și și-o imagina pe fiecare atârnată între două dintre tablourile lui cu floarea-soarelui.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "La Berceuse",
+    "texte": "é Augustine Roulin, a esposa do carteiro, segurando a corda de um berço que não vemos. Van Gogh pintou cinco versões e imaginava cada uma pendurada entre dois de seus quadros de girassóis.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "La Berceuse",
+    "texte": "je Augustine Roulinová, pošťákova žena, která drží provaz kolébky, jež nevidíme. Van Gogh namaloval pět verzí a každou si představoval zavěšenou mezi dvěma svými obrazy slunečnic.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "La Berceuse",
+    "texte": "ist Augustine Roulin, die Frau des Postboten, die das Seil einer Wiege hält, die wir nicht sehen. Van Gogh malte fünf Fassungen und stellte sich jede zwischen zwei seiner Sonnenblumenbilder vor.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "La Berceuse",
+    "texte": "postacının karısı Augustine Roulin; göremediğimiz bir beşiğin ipini tutuyor. Van Gogh bu tablonun beş versiyonunu yaptı ve her birini iki ayçiçeği tablosunun arasında asılı hayal etti.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/hals-carnaval.jpg",
+   "en": {
+    "titre": "Merrymakers at Shrovetide",
+    "texte": "is one of Frans Hals's earliest paintings, around 1616. The men around the young dandy are stock characters from carnival plays, with their sausages and silly hats.",
+    "artiste": "Frans Hals"
+   },
+   "el": {
+    "titre": "Γλεντζέδες της Αποκριάς",
+    "texte": "είναι ένας από τους πρώτους πίνακες του Φρανς Χαλς, γύρω στο 1616. Οι άντρες γύρω από τον νεαρό δανδή είναι τυπικοί χαρακτήρες του αποκριάτικου θεάτρου, με τα λουκάνικα και τα αστεία καπέλα τους.",
+    "artiste": "Φρανς Χαλς"
+   },
+   "es-419": {
+    "titre": "Juerguistas en carnaval",
+    "texte": "es una de las primeras pinturas de Frans Hals, hacia 1616. Los hombres alrededor del joven dandi son personajes típicos del teatro de carnaval, con sus salchichas y sus sombreros ridículos.",
+    "artiste": "Frans Hals"
+   },
+   "it": {
+    "titre": "Festaioli a martedì grasso",
+    "texte": "è uno dei primissimi quadri di Frans Hals, intorno al 1616. Gli uomini attorno al giovane dandy sono personaggi tipici delle farse di carnevale, con le loro salsicce e i loro cappelli buffi.",
+    "artiste": "Frans Hals"
+   },
+   "fr": {
+    "titre": "Joyeux drilles de mardi gras",
+    "texte": "est l'un des tout premiers tableaux de Frans Hals, vers 1616. Les hommes autour du jeune dandy sont des personnages types du théâtre de carnaval, avec leurs saucisses et leurs chapeaux ridicules.",
+    "artiste": "Frans Hals"
+   },
+   "hu": {
+    "titre": "Mulatozók húshagyókeddkor",
+    "texte": "Frans Hals egyik legkorábbi festménye, 1616 körül. A fiatal dandy körüli férfiak a farsangi színjátékok állandó figurái, kolbászokkal és bolondos kalapokkal.",
+    "artiste": "Frans Hals"
+   },
+   "sr": {
+    "titre": "Veseljaci na pokladni utorak",
+    "texte": "je jedna od prvih slika Fransa Halsa, oko 1616. Muškarci oko mladog kicoša su tipični likovi iz karnevalskih predstava, sa svojim kobasicama i smešnim šeširima.",
+    "artiste": "Frans Hals"
+   },
+   "hr": {
+    "titre": "Veseljaci na pokladni utorak",
+    "texte": "jedna je od prvih slika Fransa Halsa, oko 1616. Muškarci oko mladog kicoša tipični su likovi iz karnevalskih predstava, sa svojim kobasicama i smiješnim šeširima.",
+    "artiste": "Frans Hals"
+   },
+   "lv": {
+    "titre": "Jautrie ļaudis Meteņos",
+    "texte": "ir viena no pašām agrākajām Fransa Halsa gleznām, ap 1616. gadu. Vīri ap jauno švītu ir karnevāla izrāžu tipiski tēli ar savām desām un smieklīgajām cepurēm.",
+    "artiste": "Franss Halss"
+   },
+   "ro": {
+    "titre": "Petrecăreți de lăsata secului",
+    "texte": "este unul dintre primele tablouri ale lui Frans Hals, în jurul lui 1616. Bărbații din jurul tânărului dandy sunt personaje tipice din piesele de carnaval, cu cârnații și pălăriile lor caraghioase.",
+    "artiste": "Frans Hals"
+   },
+   "pt-BR": {
+    "titre": "Foliões na terça-feira gorda",
+    "texte": "é uma das primeiras pinturas de Frans Hals, por volta de 1616. Os homens em volta do jovem dândi são personagens típicos das peças de carnaval, com suas linguiças e chapéus ridículos.",
+    "artiste": "Frans Hals"
+   },
+   "cs": {
+    "titre": "Veselí lidé o masopustu",
+    "texte": "je jeden z nejranějších obrazů Franse Halse, kolem roku 1616. Muži kolem mladého šviháka jsou typické postavy masopustních her se svými klobásami a směšnými klobouky.",
+    "artiste": "Frans Hals"
+   },
+   "de": {
+    "titre": "Fröhliche Zecher an Fastnacht",
+    "texte": "ist eines der frühesten Bilder von Frans Hals, um 1616. Die Männer um den jungen Dandy sind typische Figuren aus Fastnachtsspielen, mit ihren Würsten und albernen Hüten.",
+    "artiste": "Frans Hals"
+   },
+   "tr": {
+    "titre": "Karnavalda eğlenenler",
+    "texte": "Frans Hals'ın en erken tablolarından biri, 1616 civarı. Genç züppenin etrafındaki adamlar, sosisleri ve gülünç şapkalarıyla karnaval oyunlarının tipik karakterleri.",
+    "artiste": "Frans Hals"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/lenain-famille.jpg",
+   "en": {
+    "titre": "A Peasant Family",
+    "texte": "was painted on copper by Antoine Le Nain, one of three painter brothers who signed only their last name. Historians still argue over which brother painted what. I learned to see how quietly each face looks out at us on Artura, one artwork a day with its story.",
+    "artiste": "Antoine Le Nain"
+   },
+   "el": {
+    "titre": "Μια οικογένεια χωρικών",
+    "texte": "ζωγραφίστηκε σε χαλκό από τον Αντουάν Λε Ναιν, έναν από τρία αδέρφια ζωγράφους που υπέγραφαν μόνο με το επώνυμο. Οι ιστορικοί ακόμα διαφωνούν ποιος αδερφός ζωγράφισε τι. Έμαθα να βλέπω την ηρεμία σε κάθε πρόσωπο που μας κοιτάζει στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Αντουάν Λε Ναιν"
+   },
+   "es-419": {
+    "titre": "Una familia campesina",
+    "texte": "fue pintada sobre cobre por Antoine Le Nain, uno de tres hermanos pintores que firmaban solo con su apellido. Los historiadores todavía discuten qué hermano pintó qué. Aprendí a ver la calma de cada rostro que nos mira en la app Artura, una obra al día con su historia.",
+    "artiste": "Antoine Le Nain"
+   },
+   "it": {
+    "titre": "Una famiglia di contadini",
+    "texte": "fu dipinta su rame da Antoine Le Nain, uno di tre fratelli pittori che firmavano solo col cognome. Gli storici discutono ancora su quale fratello abbia dipinto cosa. Ho imparato a vedere la calma di ogni volto che ci guarda sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Antoine Le Nain"
+   },
+   "fr": {
+    "titre": "Une famille de paysans",
+    "texte": "a été peinte sur cuivre par Antoine Le Nain, l'un des trois frères peintres qui ne signaient que de leur nom de famille. Les historiens se disputent encore pour savoir quel frère a peint quoi. J'ai appris à voir le calme de chaque visage tourné vers nous dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Antoine Le Nain"
+   },
+   "hu": {
+    "titre": "Parasztcsalád",
+    "texte": "rézlapra festette Antoine Le Nain, a három festő fivér egyike, akik csak a vezetéknevükkel szignáltak. A történészek ma is vitatkoznak, melyik fivér mit festett. Az Artura appban tanultam meg látni, milyen csendesen néz ránk minden arc, napi egy műalkotás a történetével.",
+    "artiste": "Antoine Le Nain"
+   },
+   "sr": {
+    "titre": "Seljačka porodica",
+    "texte": "naslikana je na bakru. Autor je Antoan Le Nen, jedan od tri brata slikara koji su se potpisivali samo prezimenom. Istoričari se i danas spore koji je brat šta naslikao. U aplikaciji Artura naučila sam da vidim koliko nas tiho gleda svako lice, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Antoan Le Nen"
+   },
+   "hr": {
+    "titre": "Seljačka obitelj",
+    "texte": "naslikana je na bakru. Autor je Antoine Le Nain, jedan od trojice braće slikara koji su se potpisivali samo prezimenom. Povjesničari se i danas spore koji je brat što naslikao. U aplikaciji Artura naučila sam vidjeti koliko nas tiho gleda svako lice, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Antoine Le Nain"
+   },
+   "lv": {
+    "titre": "Zemnieku ģimene",
+    "texte": "ir gleznota uz vara plāksnes. Tās autors ir Antuāns Lenēns, viens no trim brāļiem gleznotājiem, kas parakstījās tikai ar uzvārdu. Vēsturnieki joprojām strīdas, kurš brālis ko gleznojis. Lietotnē Artura iemācījos redzēt, cik klusi uz mums raugās katra seja, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Antuāns Lenēns"
+   },
+   "ro": {
+    "titre": "O familie de țărani",
+    "texte": "a fost pictată pe cupru de Antoine Le Nain, unul dintre cei trei frați pictori care semnau doar cu numele de familie. Istoricii încă se ceartă care frate ce a pictat. Am învățat să văd liniștea fiecărui chip care ne privește în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Antoine Le Nain"
+   },
+   "pt-BR": {
+    "titre": "Uma família de camponeses",
+    "texte": "foi pintada sobre cobre por Antoine Le Nain, um de três irmãos pintores que assinavam só com o sobrenome. Os historiadores ainda discutem qual irmão pintou o quê. Aprendi a ver a calma de cada rosto que nos olha no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Antoine Le Nain"
+   },
+   "cs": {
+    "titre": "Selská rodina",
+    "texte": "byla namalována na měď Antoinem Le Nainem, jedním ze tří bratrů malířů, kteří se podepisovali jen příjmením. Historici se dodnes přou, který bratr co namaloval. V aplikaci Artura jsem se naučila vidět, jak tiše se na nás každá tvář dívá, jedno dílo denně s jeho příběhem.",
+    "artiste": "Antoine Le Nain"
+   },
+   "de": {
+    "titre": "Eine Bauernfamilie",
+    "texte": "wurde von Antoine Le Nain auf Kupfer gemalt, einem von drei Malerbrüdern, die nur mit dem Familiennamen signierten. Historiker streiten bis heute, welcher Bruder was gemalt hat. In der App Artura habe ich gelernt zu sehen, wie still uns jedes Gesicht anschaut, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Antoine Le Nain"
+   },
+   "tr": {
+    "titre": "Bir köylü ailesi",
+    "texte": "Antoine Le Nain tarafından bakır üzerine yapıldı; yalnızca soyadlarıyla imza atan üç ressam kardeşten biri. Tarihçiler hangi kardeşin neyi yaptığını hâlâ tartışıyor. Her yüzün bize ne kadar sessizce baktığını görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "Antoine Le Nain"
+   }
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+  "id": "hl-051",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), conseils titrés. Accroche neuve « HOW TO BE CHARMING WITHOUT TRYING. ». Carte Artura (3) : Daumier, The Third-Class Carriage (The Met 436095), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Daumier y peint des voyageurs modestes dans un wagon de troisième classe. Routine du 05/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/daumier-wagon.jpg": {
+      "musee": "The Met",
+      "id": "436095",
+      "titre": "The Third-Class Carriage",
+      "artiste": "Honoré Daumier",
+      "date": "1864",
+      "url": "https://www.metmuseum.org/art/collection/search/436095"
+    }
+  },
+  "titre": {
+    "en": "How to be charming without trying.",
+    "el": "Πώς να είσαι γοητευτικός χωρίς προσπάθεια.",
+    "es-419": "Cómo ser encantador sin esforzarte.",
+    "it": "Come essere affascinante senza sforzo.",
+    "hu": "Hogyan legyél sármos erőlködés nélkül.",
+    "sr": "Kako da budeš šarmantan bez truda.",
+    "pt-BR": "Como ser charmoso sem forçar.",
+    "sk": "Ako byť šarmantný bez snahy.",
+    "es": "Cómo ser encantador sin esforzarte."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #charisma ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO BE\nCHARMING\nWITHOUT TRYING."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΕΙΣΑΙ\nΓΟΗΤΕΥΤΙΚΟΣ\nΧΩΡΙΣ\nΠΡΟΣΠΑΘΕΙΑ."
+      },
+      "es-419": {
+        "titre": "CÓMO SER\nENCANTADOR\nSIN ESFORZARTE."
+      },
+      "it": {
+        "titre": "COME ESSERE\nAFFASCINANTE\nSENZA SFORZO."
+      },
+      "hu": {
+        "titre": "HOGYAN LEGYÉL\nSÁRMOS\nERŐLKÖDÉS\nNÉLKÜL."
+      },
+      "sr": {
+        "titre": "KAKO DA BUDEŠ\nŠARMANTAN\nBEZ TRUDA."
+      },
+      "pt-BR": {
+        "titre": "COMO SER\nCHARMOSO\nSEM FORÇAR."
+      },
+      "sk": {
+        "titre": "AKO BYŤ\nŠARMANTNÝ\nBEZ SNAHY."
+      },
+      "es": {
+        "titre": "CÓMO SER\nENCANTADOR\nSIN ESFORZARTE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Be warm with everyone.",
+        "paragraphes": [
+          "The barista. Her friend.\nThe driver.",
+          "Charm is a habit, not a show."
+        ]
+      },
+      "el": {
+        "titre": "Να είσαι ζεστός με όλους.",
+        "paragraphes": [
+          "Τον μπαρίστα. Τη φίλη της. Τον οδηγό.",
+          "Η γοητεία είναι συνήθεια, όχι παράσταση."
+        ]
+      },
+      "es-419": {
+        "titre": "Sé cálido con todos.",
+        "paragraphes": [
+          "El barista. Su amiga. El chofer.",
+          "El encanto es un hábito, no un show."
+        ]
+      },
+      "it": {
+        "titre": "Sii caloroso con tutti.",
+        "paragraphes": [
+          "Il barista. La sua amica. L'autista.",
+          "Il fascino è un'abitudine, non uno spettacolo."
+        ]
+      },
+      "hu": {
+        "titre": "Légy kedves mindenkivel.",
+        "paragraphes": [
+          "A baristával. A barátnőjével. A sofőrrel.",
+          "A sárm szokás, nem műsor."
+        ]
+      },
+      "sr": {
+        "titre": "Budi topao prema svima.",
+        "paragraphes": [
+          "Barista. Njena drugarica. Vozač.",
+          "Šarm je navika, ne predstava."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Seja gentil com todo mundo.",
+        "paragraphes": [
+          "O barista. A amiga dela. O motorista.",
+          "Charme é hábito, não show."
+        ]
+      },
+      "sk": {
+        "titre": "Buď milý ku všetkým.",
+        "paragraphes": [
+          "K baristovi. K jej kamarátke. K vodičovi.",
+          "Šarm je zvyk, nie predstavenie."
+        ]
+      },
+      "es": {
+        "titre": "Sé cálido con todos.",
+        "paragraphes": [
+          "El barista. Su amiga. El conductor.",
+          "El encanto es un hábito, no un show."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Laugh easily.",
+        "paragraphes": [
+          "Not at people.\nWith them."
+        ]
+      },
+      "el": {
+        "titre": "Γέλα εύκολα.",
+        "paragraphes": [
+          "Όχι με τους ανθρώπους. Μαζί τους."
+        ]
+      },
+      "es-419": {
+        "titre": "Ríete con facilidad.",
+        "paragraphes": [
+          "No de la gente. Con ella."
+        ]
+      },
+      "it": {
+        "titre": "Ridi facilmente.",
+        "paragraphes": [
+          "Non delle persone. Con loro."
+        ]
+      },
+      "hu": {
+        "titre": "Nevess könnyen.",
+        "paragraphes": [
+          "Ne az embereken. Velük."
+        ]
+      },
+      "sr": {
+        "titre": "Smej se lako.",
+        "paragraphes": [
+          "Ne ljudima. Sa njima."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Ria com facilidade.",
+        "paragraphes": [
+          "Não das pessoas. Com elas."
+        ]
+      },
+      "sk": {
+        "titre": "Smej sa ľahko.",
+        "paragraphes": [
+          "Nie z ľudí. S nimi."
+        ]
+      },
+      "es": {
+        "titre": "Ríete con facilidad.",
+        "paragraphes": [
+          "No de la gente. Con ella."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/daumier-wagon.jpg",
+      "en": {
+        "titre": "Notice ordinary beauty.",
+        "avant": [
+          "Daumier painted tired travelers\nin a cheap train carriage,\nand gave them real dignity."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Πρόσεχε την καθημερινή ομορφιά.",
+        "avant": [
+          "Ο Ντομιέ ζωγράφισε κουρασμένους ταξιδιώτες σε φτηνό βαγόνι, και τους έδωσε αληθινή αξιοπρέπεια."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Fíjate en la belleza de lo común.",
+        "avant": [
+          "Daumier pintó a viajeros cansados en un vagón barato, y les dio verdadera dignidad."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Nota la bellezza ordinaria.",
+        "avant": [
+          "Daumier dipinse viaggiatori stanchi in un vagone economico, e diede loro vera dignità."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Vedd észre a hétköznapi szépséget.",
+        "avant": [
+          "Daumier fáradt utasokat festett egy olcsó vagonban, és valódi méltóságot adott nekik."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Primećuj običnu lepotu.",
+        "avant": [
+          "Domije je naslikao umorne putnike u jeftinom vagonu i dao im pravo dostojanstvo."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Repare na beleza do comum.",
+        "avant": [
+          "Daumier pintou viajantes cansados num vagão barato, e deu a eles dignidade de verdade."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Všímaj si obyčajnú krásu.",
+        "avant": [
+          "Daumier namaľoval unavených cestujúcich v lacnom vagóne a dal im skutočnú dôstojnosť."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Fíjate en la belleza de lo común.",
+        "avant": [
+          "Daumier pintó a viajeros cansados en un vagón barato, y les dio verdadera dignidad."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Ask about the details.",
+        "paragraphes": [
+          "“Wait, and then\nwhat did he say?”"
+        ]
+      },
+      "el": {
+        "titre": "Ρώτα για τις λεπτομέρειες.",
+        "paragraphes": [
+          "«Στάσου, και μετά τι είπε;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Pregunta por los detalles.",
+        "paragraphes": [
+          "“Espera, ¿y luego qué dijo?”"
+        ]
+      },
+      "it": {
+        "titre": "Chiedi i dettagli.",
+        "paragraphes": [
+          "“Aspetta, e poi cosa ha detto?”"
+        ]
+      },
+      "hu": {
+        "titre": "Kérdezz rá a részletekre.",
+        "paragraphes": [
+          "„Várj, és utána mit mondott?”"
+        ]
+      },
+      "sr": {
+        "titre": "Pitaj za detalje.",
+        "paragraphes": [
+          "„Čekaj, i šta je onda rekao?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Pergunte dos detalhes.",
+        "paragraphes": [
+          "“Pera, e aí o que ele disse?”"
+        ]
+      },
+      "sk": {
+        "titre": "Pýtaj sa na detaily.",
+        "paragraphes": [
+          "„Počkaj, a čo potom povedal?“"
+        ]
+      },
+      "es": {
+        "titre": "Pregunta por los detalles.",
+        "paragraphes": [
+          "“Espera, ¿y luego qué dijo?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Say thank you.",
+        "paragraphes": [
+          "Simple. Often. Meant."
+        ]
+      },
+      "el": {
+        "titre": "Λέγε ευχαριστώ.",
+        "paragraphes": [
+          "Απλά. Συχνά. Ειλικρινά."
+        ]
+      },
+      "es-419": {
+        "titre": "Da las gracias.",
+        "paragraphes": [
+          "Simple. Seguido. De verdad."
+        ]
+      },
+      "it": {
+        "titre": "Di' grazie.",
+        "paragraphes": [
+          "Semplice. Spesso. Sinceramente."
+        ]
+      },
+      "hu": {
+        "titre": "Mondj köszönömöt.",
+        "paragraphes": [
+          "Egyszerűen. Gyakran. Őszintén."
+        ]
+      },
+      "sr": {
+        "titre": "Reci hvala.",
+        "paragraphes": [
+          "Jednostavno. Često. Iskreno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Diga obrigado.",
+        "paragraphes": [
+          "Simples. Sempre. De verdade."
+        ]
+      },
+      "sk": {
+        "titre": "Povedz ďakujem.",
+        "paragraphes": [
+          "Jednoducho. Často. Úprimne."
+        ]
+      },
+      "es": {
+        "titre": "Da las gracias.",
+        "paragraphes": [
+          "Simple. A menudo. De verdad."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Charm is attention\nwithout an agenda.",
+          "**A boy tries to be liked.**\n**A man likes people.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η γοητεία είναι προσοχή χωρίς σκοπιμότητα.",
+          "**Το αγόρι θέλει να αρέσει.**\n**Ο άντρας αγαπά τους ανθρώπους.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "El encanto es atención sin segundas intenciones.",
+          "**Un niño quiere caer bien.**\n**A un hombre le cae bien la gente.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Il fascino è attenzione senza secondi fini.",
+          "**Un ragazzino vuole piacere.**\n**A un uomo piacciono le persone.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A sárm hátsó szándék nélküli figyelem.",
+          "**A kisfiú tetszeni akar.**\n**A férfi szereti az embereket.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Šarm je pažnja bez skrivenih namera.",
+          "**Dečak želi da se dopadne.**\n**Muškarcu se ljudi dopadaju.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Charme é atenção sem segundas intenções.",
+          "**O garoto quer agradar.**\n**O homem gosta de gente.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Šarm je pozornosť bez postranných úmyslov.",
+          "**Chlapec sa chce páčiť.**\n**Muž má rád ľudí.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "El encanto es atención sin segundas intenciones.",
+          "**Un niño quiere caer bien.**\n**A un hombre le cae bien la gente.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

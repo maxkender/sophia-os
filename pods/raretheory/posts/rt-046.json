@@ -2,10 +2,22 @@
   "id": "rt-046",
   "type_bleo": "full_test",
   "titre": {
-    "en": "bug topics that are lowkey fascinating"
+    "en": "bug topics that are lowkey fascinating",
+    "it": "argomenti sugli insetti sotto sotto affascinanti",
+    "fr": "faits sur les insectes en vrai fascinants",
+    "hu": "rovaros témák, amik lowkey lenyűgözőek",
+    "ro": "teme despre insecte lowkey fascinante",
+    "sv": "insektsgrejer som är lowkey fascinerande",
+    "de": "insekten, die lowkey faszinierend sind"
   },
   "legendes": {
-    "en": "insects have been on earth way longer than us, and honestly they're better at almost everything.\n\ninsect superpowers, ant societies, bees and wasps, butterflies and moths, and the strangest bugs alive.\n\npick one and look it up. u'll never step on an ant the same way.\n\nsave this for ur next nature walk.\n\n#insects #nature #science #curiosity #studytok"
+    "en": "insects have been on earth way longer than us, and honestly they're better at almost everything.\n\ninsect superpowers, ant societies, bees and wasps, butterflies and moths, and the strangest bugs alive.\n\npick one and look it up. u'll never step on an ant the same way.\n\nsave this for ur next nature walk.\n\n#insects #nature #science #curiosity #studytok",
+    "it": "gli insetti sono sulla terra da molto più tempo di noi, e onestamente sono più bravi di noi quasi in tutto.\n\nsuperpoteri degli insetti, società delle formiche, api e vespe, farfalle e falene e gli insetti più strani del pianeta.\n\nscegline uno e cercalo. non pesterai mai più una formica allo stesso modo.\n\nsalvalo per la tua prossima passeggiata nella natura.\n\n#insects #nature #science #curiosity #studytok #insetti #natura #perte",
+    "fr": "les insectes sont sur terre depuis bien plus longtemps que nous, et honnêtement ils sont meilleurs que nous en presque tout.\n\nles super-pouvoirs des insectes, les sociétés de fourmis, les abeilles et les guêpes, les papillons de jour et de nuit, et les bestioles les plus étranges.\n\nchoisis-en un et cherche-le. tu marcheras plus jamais sur une fourmi pareil.\n\nenregistre ça pour ta prochaine balade nature.\n\n#insectes #nature #sciences #studytok #learning",
+    "hu": "a rovarok sokkal régebb óta vannak a földön, mint mi, és őszintén szinte mindenben jobbak nálunk.\n\nrovarszupererők, hangyatársadalmak, méhek és darazsak, lepkék és molyok, és a legfurább élő bogarak.\n\nválassz egyet, és nézz utána. soha többé nem lépsz rá ugyanúgy egy hangyára.\n\nmentsd el a következő természetjárásodra.\n\n#rovarok #természet #magyartiktok #studytok #learning",
+    "ro": "insectele sunt pe pământ de mult mai mult timp decât noi și, sincer, sunt mai bune aproape la orice.\n\nsuperputerile insectelor, societățile furnicilor, albine și viespi, fluturi și molii și cele mai ciudate insecte care există.\n\nalege unul și caută-l. n-o să mai calci pe o furnică la fel.\n\nsalvează asta pt următoarea plimbare în natură.\n\n#studytok #learning #insecte #natura #romania",
+    "sv": "insekter har funnits på jorden mycket längre än vi, och ärligt talat är de bättre på nästan allt.\n\ninsekters superkrafter, myrsamhällen, bin och getingar, fjärilar och nattfjärilar och de konstigaste insekterna som finns.\n\nvälj ett och googla det. du kommer aldrig trampa på en myra på samma sätt igen.\n\nspara det här till nästa naturpromenad.\n\n#insekter #natur #learning #studytok #fördig",
+    "de": "insekten gibt es schon viel länger auf der erde als uns, und ehrlich gesagt sind sie in fast allem besser.\n\nsuperkräfte der insekten, ameisenstaaten, bienen und wespen, schmetterlinge und motten und die seltsamsten insekten der welt.\n\nsuch dir eins aus und schau es nach. danach trittst du nie wieder einfach so auf eine ameise.\n\nspeicher dir das für deinen nächsten spaziergang in der natur.\n\n#studytok #learning #insekten #natur #allgemeinwissen"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +49,30 @@
       "en": {
         "titre": "bug topics that are\nlowkey fascinating",
         "sous_titre": "tiny but unreal"
+      },
+      "it": {
+        "titre": "gli insetti: cose che\nti affascineranno",
+        "sous_titre": "minuscoli ma incredibili"
+      },
+      "fr": {
+        "titre": "faits sur les insectes\nen vrai fascinants",
+        "sous_titre": "minuscules mais dingues"
+      },
+      "hu": {
+        "titre": "rovaros témák, amik\nlowkey lenyűgözőek",
+        "sous_titre": "aprók, de hihetetlenek"
+      },
+      "ro": {
+        "titre": "teme despre insecte\nlowkey fascinante",
+        "sous_titre": "mici, dar ireale"
+      },
+      "sv": {
+        "titre": "insektsgrejer som är\nlowkey fascinerande",
+        "sous_titre": "pyttesmå men sjuka"
+      },
+      "de": {
+        "titre": "insekten, die lowkey\nfaszinierend sind",
+        "sous_titre": "winzig, aber unglaublich"
       }
     },
     {
@@ -54,6 +90,96 @@
           "Dung Beetles and the Milky Way",
           "Stick Insect Camouflage",
           "Compound Eyes"
+        ]
+      },
+      "it": {
+        "titre": "Superpoteri degli insetti",
+        "sujets": [
+          "La forza delle formiche",
+          "Il volo delle libellule",
+          "I salti delle pulci",
+          "Il canto delle cicale",
+          "La luce delle lucciole",
+          "Le idrometre",
+          "La ventilazione dei termitai",
+          "Gli scarabei stercorari e la Via Lattea",
+          "Il mimetismo degli insetti stecco",
+          "Gli occhi composti"
+        ]
+      },
+      "fr": {
+        "titre": "Super-pouvoirs des insectes",
+        "sujets": [
+          "Force des fourmis",
+          "Vol des libellules",
+          "Sauts des puces",
+          "Chant des cigales",
+          "Lumière des lucioles",
+          "Gerris",
+          "Ventilation des termitières",
+          "Les bousiers et la Voie lactée",
+          "Camouflage des phasmes",
+          "Yeux composés"
+        ]
+      },
+      "hu": {
+        "titre": "Rovarszupererők",
+        "sujets": [
+          "A hangyák ereje",
+          "A szitakötők repülése",
+          "A bolhák ugrása",
+          "A kabócák éneke",
+          "A szentjánosbogarak fénye",
+          "A molnárpoloskák",
+          "A termeszvárak szellőzése",
+          "A ganajtúrók és a Tejút",
+          "A botsáskák álcázása",
+          "Az összetett szem"
+        ]
+      },
+      "ro": {
+        "titre": "Superputerile insectelor",
+        "sujets": [
+          "Forța furnicilor",
+          "Zborul libelulelor",
+          "Săriturile puricilor",
+          "Cântecul cicadelor",
+          "Lumina licuricilor",
+          "Cizmarii de apă",
+          "Ventilația mușuroaielor de termite",
+          "Gândacii de bălegar și Calea Lactee",
+          "Camuflajul insectelor-băț",
+          "Ochii compuși"
+        ]
+      },
+      "sv": {
+        "titre": "Insekters superkrafter",
+        "sujets": [
+          "Myrors styrka",
+          "Trollsländors flygförmåga",
+          "Lopphopp",
+          "Cikadors sång",
+          "Eldflugornas ljus",
+          "Skräddare",
+          "Termitstackarnas ventilation",
+          "Dyngbaggar och Vintergatan",
+          "Vandrande pinnars kamouflage",
+          "Facettögon"
+        ]
+      },
+      "de": {
+        "titre": "Superkräfte der Insekten",
+        "sujets": [
+          "Die Kraft der Ameisen",
+          "Der Flug der Libellen",
+          "Flohsprünge",
+          "Zikadengesänge",
+          "Das Licht der Glühwürmchen",
+          "Wasserläufer",
+          "Die Belüftung von Termitenhügeln",
+          "Mistkäfer und die Milchstraße",
+          "Die Tarnung der Stabschrecken",
+          "Facettenaugen"
         ]
       }
     },
@@ -73,6 +199,96 @@
           "Ant Bridges",
           "Ant Pheromone Trails"
         ]
+      },
+      "it": {
+        "titre": "Le società delle formiche",
+        "sujets": [
+          "Le formiche tagliafoglie",
+          "Le formiche legionarie",
+          "Le supercolonie di formiche",
+          "Le zattere delle formiche di fuoco",
+          "Le formiche mielifere",
+          "Le formiche tessitrici",
+          "Le formiche che allevano afidi",
+          "Le formiche dalle mandibole a scatto",
+          "I ponti di formiche",
+          "Le piste di feromoni"
+        ]
+      },
+      "fr": {
+        "titre": "Sociétés de fourmis",
+        "sujets": [
+          "Fourmis coupeuses de feuilles",
+          "Fourmis légionnaires",
+          "Supercolonies de fourmis",
+          "Radeaux de fourmis de feu",
+          "Fourmis pot-de-miel",
+          "Fourmis tisserandes",
+          "Fourmis éleveuses de pucerons",
+          "Fourmis à mâchoires piégeuses",
+          "Ponts de fourmis",
+          "Pistes de phéromones"
+        ]
+      },
+      "hu": {
+        "titre": "Hangyatársadalmak",
+        "sujets": [
+          "Levélvágó hangyák",
+          "Vándorhangyák",
+          "Hangya-szuperkolóniák",
+          "A tűzhangyák tutajai",
+          "Mézesbödön-hangyák",
+          "Szövőhangyák",
+          "Levéltetveket tartó hangyák",
+          "Csapdaállkapcsú hangyák",
+          "Hangyahidak",
+          "A hangyák feromonösvényei"
+        ]
+      },
+      "ro": {
+        "titre": "Societățile furnicilor",
+        "sujets": [
+          "Furnicile tăietoare de frunze",
+          "Furnicile-armată",
+          "Supercoloniile de furnici",
+          "Plutele furnicilor de foc",
+          "Furnicile-butoi de miere",
+          "Furnicile țesătoare",
+          "Furnicile care cresc afide",
+          "Furnicile cu fălci-capcană",
+          "Podurile de furnici",
+          "Traseele de feromoni"
+        ]
+      },
+      "sv": {
+        "titre": "Myrsamhällen",
+        "sujets": [
+          "Bladskärarmyror",
+          "Vandringsmyror",
+          "Myrsuperkolonier",
+          "Eldmyrors flottar",
+          "Honungsmyror",
+          "Vävarmyror",
+          "Myror som håller bladlöss",
+          "Fällkäksmyror",
+          "Myrbroar",
+          "Myrors doftspår"
+        ]
+      },
+      "de": {
+        "titre": "Ameisenstaaten",
+        "sujets": [
+          "Blattschneiderameisen",
+          "Wanderameisen",
+          "Superkolonien",
+          "Die Flöße der Feuerameisen",
+          "Honigtopfameisen",
+          "Weberameisen",
+          "Ameisen, die Blattläuse halten",
+          "Schnappkieferameisen",
+          "Ameisenbrücken",
+          "Die Duftspuren der Ameisen"
+        ]
       }
     },
     {
@@ -82,6 +298,48 @@
         "paragraphes": [
           "i didn't learn this from nature documentaries. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
           "they're written by actual professors, with a little quiz after. the science ones are my favorite."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "non l'ho imparato dai documentari. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. quelle di scienze sono le mie preferite."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "j'ai pas appris tout ça dans des documentaires animaliers. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. celles de sciences sont mes préférées."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "ezt nem természetfilmekből tanultam. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. a tudományos leckék a kedvenceim."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "n-am învățat asta din documentare despre natură. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. cele de științe sunt preferatele mele."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "jag lärde mig inte det här från naturdokumentärer. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. naturvetenskapslektionerna är mina favoriter."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "ich hab das alles nicht aus naturdokus gelernt. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. die wissenschafts-lektionen mag ich am liebsten."
         ]
       }
     },
@@ -101,6 +359,96 @@
           "Orchid Bees",
           "Pollination"
         ]
+      },
+      "it": {
+        "titre": "Api e vespe",
+        "sujets": [
+          "La danza delle api",
+          "Le api regine",
+          "I bombi",
+          "Le api muratrici",
+          "Le api senza pungiglione",
+          "Come si fa il miele",
+          "Le vespe dei fichi",
+          "Le vespe cartonaie",
+          "Le api delle orchidee",
+          "L'impollinazione"
+        ]
+      },
+      "fr": {
+        "titre": "Abeilles et guêpes",
+        "sujets": [
+          "Danse des abeilles",
+          "Reines",
+          "Bourdons",
+          "Osmies",
+          "Abeilles sans dard",
+          "Comment le miel est fait",
+          "Guêpes du figuier",
+          "Guêpes poliste",
+          "Abeilles des orchidées",
+          "Pollinisation"
+        ]
+      },
+      "hu": {
+        "titre": "Méhek és darazsak",
+        "sujets": [
+          "A riszáló tánc",
+          "A méhkirálynők",
+          "Poszméhek",
+          "Faliméhek",
+          "Fullánktalan méhek",
+          "Hogyan készül a méz",
+          "Fügedarazsak",
+          "Papírdarazsak",
+          "Orchideaméhek",
+          "Beporzás"
+        ]
+      },
+      "ro": {
+        "titre": "Albine și viespi",
+        "sujets": [
+          "Dansul albinelor",
+          "Mătcile",
+          "Bondarii",
+          "Albinele zidar",
+          "Albinele fără ac",
+          "Cum se face mierea",
+          "Viespile smochinului",
+          "Viespile de hârtie",
+          "Albinele orhideelor",
+          "Polenizarea"
+        ]
+      },
+      "sv": {
+        "titre": "Bin och getingar",
+        "sujets": [
+          "Binas dans",
+          "Bidrottningar",
+          "Humlor",
+          "Murarbin",
+          "Gaddlösa bin",
+          "Hur honung blir till",
+          "Fikonsteklar",
+          "Pappersgetingar",
+          "Orkidébin",
+          "Pollinering"
+        ]
+      },
+      "de": {
+        "titre": "Bienen und Wespen",
+        "sujets": [
+          "Der Schwänzeltanz",
+          "Bienenköniginnen",
+          "Hummeln",
+          "Mauerbienen",
+          "Stachellose Bienen",
+          "Wie Honig entsteht",
+          "Feigenwespen",
+          "Feldwespen",
+          "Prachtbienen",
+          "Bestäubung"
+        ]
       }
     },
     {
@@ -118,6 +466,96 @@
           "Butterfly Wing Scales",
           "Why Moths Fly to Light",
           "Silk Moths"
+        ]
+      },
+      "it": {
+        "titre": "Farfalle e falene",
+        "sujets": [
+          "La metamorfosi",
+          "La migrazione della monarca",
+          "La falena Atlante",
+          "La falena luna",
+          "Le sfingi",
+          "L'evoluzione della falena delle betulle",
+          "Le farfalle morpho",
+          "Le squame delle ali",
+          "Perché le falene volano verso la luce",
+          "I bachi da seta"
+        ]
+      },
+      "fr": {
+        "titre": "Papillons de jour et de nuit",
+        "sujets": [
+          "Métamorphose",
+          "Migration du monarque",
+          "Attacus atlas",
+          "Papillon lune",
+          "Sphinx",
+          "Évolution de la phalène du bouleau",
+          "Morphos",
+          "Écailles des ailes",
+          "Pourquoi les papillons de nuit vont vers la lumière",
+          "Bombyx du mûrier"
+        ]
+      },
+      "hu": {
+        "titre": "Lepkék és molyok",
+        "sujets": [
+          "Átalakulás",
+          "A pompás királylepke vándorlása",
+          "Az atlaszlepke",
+          "Az amerikai holdpille",
+          "Szenderek",
+          "A nyírfaaraszoló evolúciója",
+          "Morpholepkék",
+          "A lepkeszárny pikkelyei",
+          "Miért repülnek a molyok a fényre",
+          "A selyemlepke"
+        ]
+      },
+      "ro": {
+        "titre": "Fluturi și molii",
+        "sujets": [
+          "Metamorfoza",
+          "Migrația fluturelui monarh",
+          "Molia Atlas",
+          "Molia Luna",
+          "Fluturii sfinx",
+          "Evoluția moliei piperate",
+          "Fluturii Morpho",
+          "Solzii de pe aripile fluturilor",
+          "De ce zboară moliile spre lumină",
+          "Viermii de mătase"
+        ]
+      },
+      "sv": {
+        "titre": "Fjärilar och nattfjärilar",
+        "sujets": [
+          "Metamorfos",
+          "Monarkfjärilens flytt",
+          "Atlasspinnaren",
+          "Månspinnaren",
+          "Svärmare",
+          "Björkmätarens evolution",
+          "Morphofjärilar",
+          "Fjärilsvingarnas fjäll",
+          "Varför nattfjärilar söker sig till ljus",
+          "Silkesfjärilar"
+        ]
+      },
+      "de": {
+        "titre": "Schmetterlinge und Motten",
+        "sujets": [
+          "Die Metamorphose",
+          "Die Wanderung des Monarchfalters",
+          "Der Atlasspinner",
+          "Der Mondspinner",
+          "Schwärmer",
+          "Die Evolution des Birkenspanners",
+          "Morphofalter",
+          "Die Schuppen der Schmetterlingsflügel",
+          "Warum Motten ins Licht fliegen",
+          "Seidenspinner"
         ]
       }
     },
@@ -137,6 +575,96 @@
           "Water Boatmen",
           "Caddisfly Larvae"
         ]
+      },
+      "it": {
+        "titre": "Gli insetti più strani",
+        "sujets": [
+          "La mantide orchidea",
+          "L'insetto foglia",
+          "Lo scarabeo Golia",
+          "La weta gigante",
+          "Lo scarabeo Ercole",
+          "I membracidi",
+          "La farfalla dalle ali di vetro",
+          "I buprestidi",
+          "I corissidi",
+          "Le larve di tricottero"
+        ]
+      },
+      "fr": {
+        "titre": "Les bestioles les plus étranges",
+        "sujets": [
+          "Mante orchidée",
+          "Phyllie",
+          "Scarabée goliath",
+          "Wéta géant",
+          "Dynaste Hercule",
+          "Membracides",
+          "Papillon de verre",
+          "Buprestes",
+          "Notonectes",
+          "Larves de phrygane"
+        ]
+      },
+      "hu": {
+        "titre": "A legfurább rovarok",
+        "sujets": [
+          "Az orchideasáska",
+          "A levélrovar",
+          "A góliátbogár",
+          "Az óriás weta",
+          "A herkulesbogár",
+          "Púposkabócák",
+          "Az üvegszárnyú lepke",
+          "Díszbogarak",
+          "Evezőspoloskák",
+          "Tegzeslárvák"
+        ]
+      },
+      "ro": {
+        "titre": "Cele mai ciudate insecte",
+        "sujets": [
+          "Călugărița-orhidee",
+          "Insecta-frunză",
+          "Gândacul Goliat",
+          "Weta uriașă",
+          "Gândacul Hercule",
+          "Cicadele-cocoașă",
+          "Fluturele cu aripi de sticlă",
+          "Gândacii-bijuterie",
+          "Ploșnițele înotătoare",
+          "Larvele de trihoptere"
+        ]
+      },
+      "sv": {
+        "titre": "De konstigaste insekterna",
+        "sujets": [
+          "Orkidébönsyrsan",
+          "Vandrande blad",
+          "Goliatbaggen",
+          "Jätteweta",
+          "Herkulesbaggen",
+          "Hornstritar",
+          "Glasvingefjärilen",
+          "Praktbaggar",
+          "Buksimmare",
+          "Nattsländelarver"
+        ]
+      },
+      "de": {
+        "titre": "Die seltsamsten Insekten",
+        "sujets": [
+          "Die Orchideenmantis",
+          "Das Wandelnde Blatt",
+          "Der Goliathkäfer",
+          "Die Riesenweta",
+          "Der Herkuleskäfer",
+          "Buckelzirpen",
+          "Der Glasflügelfalter",
+          "Prachtkäfer",
+          "Ruderwanzen",
+          "Köcherfliegenlarven"
+        ]
       }
     },
     {
@@ -144,6 +672,30 @@
       "en": {
         "texte": "save this and pick one to start with. look it up tonight and watch a short video of it in action.",
         "gras": "OR.. keep thinking bugs are just annoying."
+      },
+      "it": {
+        "texte": "salvalo e scegli l'argomento da cui partire. cercalo stasera e guardalo in azione in un breve video.",
+        "gras": "O.. continua a pensare che gli insetti siano solo fastidiosi."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. cherche-le ce soir et regarde une petite vidéo de lui en action.",
+        "gras": "OU.. continue de croire que les insectes, c'est juste chiant."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. nézz utána ma este, és nézz meg róla egy rövid videót működés közben.",
+        "gras": "VAGY.. hidd tovább, hogy a bogarak csak idegesítőek."
+      },
+      "ro": {
+        "texte": "salvează asta și alege unul ca să începi. caută-l diseară și uită-te la un video scurt cu el în acțiune.",
+        "gras": "SAU.. continuă să crezi că insectele sunt doar enervante."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett att börja med. googla det i kväll och kolla på en kort video av det i action.",
+        "gras": "ELLER.. fortsätt att tro att insekter bara är irriterande."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. schau es heute abend nach und sieh dir ein kurzes video davon an.",
+        "gras": "ODER.. find insekten weiter einfach nur nervig."
       }
     }
   ]

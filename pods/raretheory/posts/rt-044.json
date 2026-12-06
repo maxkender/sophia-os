@@ -3,10 +3,22 @@
   "type_bleo": "declinaison",
   "parent_contenu_id": "0db06687-ef4f-4ed8-99ea-18723999c9a3",
   "titre": {
-    "en": "topics that make museums way more interesting"
+    "en": "topics that make museums way more interesting",
+    "it": "cose che rendono i musei molto più interessanti",
+    "fr": "sujets qui rendent les musées vraiment plus intéressants",
+    "hu": "így lesz a múzeum sokkal izgalmasabb",
+    "ro": "subiecte care fac muzeele mult mai interesante",
+    "sv": "ämnen som gör att museer blir mycket roligare",
+    "de": "so werden museen viel spannender"
   },
   "legendes": {
-    "en": "most people walk through a museum in an hour and remember nothing. these make every room worth stopping in.\n\npaintings with a story, objects with a past, details to look for, the secrets behind the walls, and museums worth the trip.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok"
+    "en": "most people walk through a museum in an hour and remember nothing. these make every room worth stopping in.\n\npaintings with a story, objects with a past, details to look for, the secrets behind the walls, and museums worth the trip.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
+    "it": "quasi tutti girano un museo in un'ora e non si ricordano niente. queste cose rendono ogni sala degna di una sosta.\n\nquadri con una storia, oggetti con un passato, dettagli da cercare, i segreti dietro le pareti e musei che valgono il viaggio.\n\nsalvalo prima del tuo prossimo giorno al museo.\n\n#museum #arthistory #learning #curiosity #studytok #musei #storiadellarte #perte",
+    "fr": "la plupart des gens traversent un musée en une heure et retiennent rien. avec ça, chaque salle vaut le coup de s'arrêter.\n\ndes tableaux qui ont une histoire, des objets qui ont un passé, des détails à repérer, les secrets derrière les murs, et des musées qui valent le voyage.\n\nenregistre ça avant ta prochaine journée au musée.\n\n#musee #histoiredelart #apprendresurtiktok #studytok #learning",
+    "hu": "a legtöbben egy óra alatt végigmennek egy múzeumon, és semmire sem emlékeznek. ezektől minden teremben megéri megállni.\n\nfestmények egy történettel, tárgyak múlttal, részletek, amiket keress, a falak mögötti titkok, és múzeumok, amikért megéri utazni.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning",
+    "ro": "majoritatea oamenilor trec printr-un muzeu într-o oră și nu-și amintesc nimic. astea fac ca fiecare sală să merite o oprire.\n\ntablouri cu o poveste, obiecte cu un trecut, detalii de căutat, secretele din spatele zidurilor și muzee care merită drumul.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
+    "sv": "de flesta går igenom ett museum på en timme och minns ingenting. de här gör varje rum värt att stanna i.\n\nmålningar med en historia, föremål med ett förflutet, detaljer att spana efter, hemligheterna bakom väggarna och museer som är värda resan.\n\nspara det här innan nästa museidag.\n\n#museum #konsthistoria #learning #studytok #fördig",
+    "de": "die meisten laufen in einer stunde durch ein museum und merken sich nichts. mit diesen themen lohnt sich jeder raum.\n\ngemälde mit geschichte, objekte mit vergangenheit, details, auf die du achten kannst, die geheimnisse hinter den kulissen und museen, die die reise wert sind.\n\nspeicher dir das vor deinem nächsten museumstag.\n\n#studytok #learning #museum #kunstgeschichte #allgemeinwissen"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -38,6 +50,24 @@
       ],
       "en": {
         "titre": "topics that make\nmuseums way more\ninteresting"
+      },
+      "it": {
+        "titre": "cose che rendono\ni musei molto più\ninteressanti"
+      },
+      "fr": {
+        "titre": "sujets qui rendent\nles musées vraiment\nplus intéressants"
+      },
+      "hu": {
+        "titre": "így lesz a múzeum\nsokkal izgalmasabb"
+      },
+      "ro": {
+        "titre": "subiecte care fac\nmuzeele mult mai\ninteresante"
+      },
+      "sv": {
+        "titre": "ämnen som gör att\nmuseer blir mycket\nroligare"
+      },
+      "de": {
+        "titre": "so werden museen\nviel spannender"
       }
     },
     {
@@ -58,6 +88,108 @@
           "Water Lilies",
           "The Swing"
         ]
+      },
+      "it": {
+        "titre": "Quadri con una storia",
+        "sujets": [
+          "Il carro di fieno",
+          "La valorosa Téméraire",
+          "Viandante sul mare di nebbia",
+          "La grande onda di Kanagawa",
+          "Una domenica alla Grande-Jatte",
+          "Cacciatori nella neve",
+          "I nottambuli",
+          "American Gothic",
+          "Il bacio",
+          "Ballo al Moulin de la Galette",
+          "Le ninfee",
+          "L'altalena"
+        ]
+      },
+      "fr": {
+        "titre": "Tableaux qui ont une histoire",
+        "sujets": [
+          "La Charrette de foin",
+          "Le Dernier Voyage du Téméraire",
+          "Le Voyageur contemplant une mer de nuages",
+          "La Grande Vague de Kanagawa",
+          "Un dimanche à la Grande Jatte",
+          "Les Chasseurs dans la neige",
+          "Nighthawks",
+          "American Gothic",
+          "Le Baiser",
+          "Bal du moulin de la Galette",
+          "Les Nymphéas",
+          "L'Escarpolette"
+        ]
+      },
+      "hu": {
+        "titre": "Festmények egy történettel",
+        "sujets": [
+          "A szénásszekér",
+          "A harcos Temeraire",
+          "Vándor a ködtenger felett",
+          "A nagy hullám Kanagavánál",
+          "Vasárnap délután a Grande Jatte szigeten",
+          "Vadászok a hóban",
+          "Éjjeli baglyok",
+          "Amerikai gótika",
+          "A csók",
+          "Bál a Moulin de la Galette-ben",
+          "Vízililiomok",
+          "A hinta"
+        ]
+      },
+      "ro": {
+        "titre": "Tablouri cu o poveste",
+        "sujets": [
+          "Carul cu fân",
+          "Temeraire remorcat spre ultimul doc",
+          "Drumețul deasupra mării de ceață",
+          "Marele val de la Kanagawa",
+          "Duminică pe insula La Grande Jatte",
+          "Vânătorii în zăpadă",
+          "Nighthawks",
+          "American Gothic",
+          "Sărutul",
+          "Bal la Moulin de la Galette",
+          "Nuferii",
+          "Leagănul"
+        ]
+      },
+      "sv": {
+        "titre": "Målningar med en historia",
+        "sujets": [
+          "Höskrindan",
+          "Det kämpande Temeraire",
+          "Vandraren över dimhavet",
+          "Den stora vågen vid Kanagawa",
+          "En söndag på La Grande Jatte",
+          "Jägarna i snön",
+          "Nighthawks",
+          "American Gothic",
+          "Kyssen",
+          "Bal du moulin de la Galette",
+          "Näckrosor",
+          "Gungan"
+        ]
+      },
+      "de": {
+        "titre": "Gemälde mit Geschichte",
+        "sujets": [
+          "Der Heuwagen",
+          "Die letzte Fahrt der Temeraire",
+          "Der Wanderer über dem Nebelmeer",
+          "Die große Welle vor Kanagawa",
+          "Ein Sonntag auf La Grande Jatte",
+          "Die Jäger im Schnee",
+          "Nighthawks",
+          "American Gothic",
+          "Der Kuss",
+          "Bal du moulin de la Galette",
+          "Seerosen",
+          "Die Schaukel"
+        ]
       }
     },
     {
@@ -77,6 +209,102 @@
           "The Hope Diamond",
           "The Cheapside Hoard"
         ]
+      },
+      "it": {
+        "titre": "Oggetti con un passato",
+        "sujets": [
+          "Il disco di Festo",
+          "L'esercito di terracotta",
+          "La mantellina d'oro di Mold",
+          "Il vaso Portland",
+          "Il cilindro di Ciro",
+          "Il vaso di Warka",
+          "L'uomo leone",
+          "Il codice di Dresda",
+          "Il Libro di Kells",
+          "Il diamante Hope",
+          "Il tesoro di Cheapside"
+        ]
+      },
+      "fr": {
+        "titre": "Objets qui ont un passé",
+        "sujets": [
+          "Disque de Phaistos",
+          "Armée de terre cuite",
+          "Cape en or de Mold",
+          "Vase Portland",
+          "Cylindre de Cyrus",
+          "Vase d'Uruk",
+          "Homme-lion",
+          "Codex de Dresde",
+          "Livre de Kells",
+          "Diamant Hope",
+          "Trésor de Cheapside"
+        ]
+      },
+      "hu": {
+        "titre": "Tárgyak múlttal",
+        "sujets": [
+          "A phaisztoszi korong",
+          "Az agyaghadsereg",
+          "A moldi arany vállgallér",
+          "A portlandi váza",
+          "A Kürosz-henger",
+          "A warkai váza",
+          "Az oroszlánember",
+          "A drezdai kódex",
+          "A kellsi kódex",
+          "A Hope-gyémánt",
+          "A cheapside-i kincs"
+        ]
+      },
+      "ro": {
+        "titre": "Obiecte cu un trecut",
+        "sujets": [
+          "Discul de la Phaistos",
+          "Armata de teracotă",
+          "Pelerina de aur de la Mold",
+          "Vasul Portland",
+          "Cilindrul lui Cirus",
+          "Vasul de la Warka",
+          "Omul-leu",
+          "Codexul Dresda",
+          "Cartea din Kells",
+          "Diamantul Hope",
+          "Tezaurul din Cheapside"
+        ]
+      },
+      "sv": {
+        "titre": "Föremål med ett förflutet",
+        "sujets": [
+          "Faistosdisken",
+          "Terrakottaarmén",
+          "Guldmanteln från Mold",
+          "Portlandvasen",
+          "Kyroscylindern",
+          "Warkavasen",
+          "Lejonmannen",
+          "Dresdenkodexen",
+          "Book of Kells",
+          "Hopediamanten",
+          "Cheapsideskatten"
+        ]
+      },
+      "de": {
+        "titre": "Objekte mit Vergangenheit",
+        "sujets": [
+          "Der Diskos von Phaistos",
+          "Die Terrakotta-Armee",
+          "Das Goldcape von Mold",
+          "Die Portlandvase",
+          "Der Kyros-Zylinder",
+          "Die Uruk-Vase",
+          "Der Löwenmensch",
+          "Der Dresdner Codex",
+          "Das Book of Kells",
+          "Der Hope-Diamant",
+          "Der Cheapside-Hort"
+        ]
       }
     },
     {
@@ -86,6 +314,48 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. now i know what to look for before i even get there."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. ora so cosa cercare prima ancora di arrivare."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. maintenant je sais quoi regarder avant même d'arriver."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. most már tudom, mit keressek, mielőtt odaérek."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. acum știu la ce să mă uit înainte să ajung acolo."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. nu vet jag vad jag ska titta efter innan jag ens är där."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. jetzt weiß ich schon vorher, worauf ich achten muss."
         ]
       }
     },
@@ -106,6 +376,102 @@
           "Dogs as Symbols of Loyalty",
           "Vanitas Still Lifes"
         ]
+      },
+      "it": {
+        "titre": "Dettagli da cercare",
+        "sujets": [
+          "Gli autoritratti nascosti",
+          "Le firme degli artisti",
+          "I pentimenti",
+          "La crettatura",
+          "I disegni preparatori",
+          "Gli specchi convessi",
+          "Le mosche dipinte",
+          "Le aureole",
+          "I gigli nelle Annunciazioni",
+          "Il cane simbolo di fedeltà",
+          "Le nature morte vanitas"
+        ]
+      },
+      "fr": {
+        "titre": "Détails à repérer",
+        "sujets": [
+          "Autoportraits cachés",
+          "Signatures d'artistes",
+          "Repentirs",
+          "Craquelures",
+          "Dessins sous-jacents",
+          "Miroirs convexes",
+          "Mouches peintes",
+          "Auréoles",
+          "Lys des Annonciations",
+          "Le chien, symbole de fidélité",
+          "Vanités"
+        ]
+      },
+      "hu": {
+        "titre": "Részletek, amiket keress",
+        "sujets": [
+          "Rejtett önarcképek",
+          "A művészek szignói",
+          "Pentimentók",
+          "Krakelúr",
+          "Alárajzolások",
+          "Domború tükrök",
+          "Festett legyek",
+          "Glóriák",
+          "Liliomok az angyali üdvözleteken",
+          "A kutya mint a hűség jelképe",
+          "Vanitas-csendéletek"
+        ]
+      },
+      "ro": {
+        "titre": "Detalii de căutat",
+        "sujets": [
+          "Autoportretele ascunse",
+          "Semnăturile artiștilor",
+          "Pentimentii",
+          "Craclurile",
+          "Desenele de sub pictură",
+          "Oglinzile convexe",
+          "Muștele pictate",
+          "Aureolele",
+          "Crinii din Buneverstiri",
+          "Câinii ca simbol al loialității",
+          "Naturile statice vanitas"
+        ]
+      },
+      "sv": {
+        "titre": "Detaljer att spana efter",
+        "sujets": [
+          "Dolda självporträtt",
+          "Konstnärers signaturer",
+          "Pentimenti",
+          "Krakelyr",
+          "Underteckningar",
+          "Konvexa speglar",
+          "Målade flugor",
+          "Glorior",
+          "Liljor i bebådelsebilder",
+          "Hundar som symbol för trohet",
+          "Vanitasstilleben"
+        ]
+      },
+      "de": {
+        "titre": "Details, auf die du achten kannst",
+        "sujets": [
+          "Versteckte Selbstporträts",
+          "Signaturen der Künstler",
+          "Pentimenti",
+          "Craquelé",
+          "Unterzeichnungen",
+          "Konvexspiegel",
+          "Gemalte Fliegen",
+          "Heiligenscheine",
+          "Lilien in Verkündigungsszenen",
+          "Hunde als Symbol der Treue",
+          "Vanitas-Stillleben"
+        ]
       }
     },
     {
@@ -123,6 +489,96 @@
           "Why Museums Ban Flash",
           "Climate Control for Paintings",
           "The Hermitage Cats"
+        ]
+      },
+      "it": {
+        "titre": "Dietro le pareti",
+        "sujets": [
+          "Il restauro",
+          "Le ricerche sulla provenienza",
+          "I falsi famosi",
+          "Han van Meegeren",
+          "Le radiografie dei quadri",
+          "La riflettografia infrarossa",
+          "I depositi dei musei",
+          "Perché nei musei il flash è vietato",
+          "Il controllo del clima per i quadri",
+          "I gatti dell'Ermitage"
+        ]
+      },
+      "fr": {
+        "titre": "Derrière les murs",
+        "sujets": [
+          "Restauration d'œuvres",
+          "Recherche de provenance",
+          "Faux célèbres",
+          "Han van Meegeren",
+          "Radiographie des tableaux",
+          "Réflectographie infrarouge",
+          "Réserves des musées",
+          "Pourquoi le flash est interdit",
+          "Climat contrôlé pour les tableaux",
+          "Les chats de l'Ermitage"
+        ]
+      },
+      "hu": {
+        "titre": "A falak mögött",
+        "sujets": [
+          "Restaurálás",
+          "Provenienciakutatás",
+          "Híres hamisítványok",
+          "Han van Meegeren",
+          "Festmények röntgenképe",
+          "Infravörös reflektográfia",
+          "Múzeumi raktárak",
+          "Miért tilos a vaku a múzeumban",
+          "Klímaszabályozás a festményekért",
+          "Az Ermitázs macskái"
+        ]
+      },
+      "ro": {
+        "titre": "În spatele zidurilor",
+        "sujets": [
+          "Restaurarea operelor de artă",
+          "Cercetarea provenienței",
+          "Falsuri celebre",
+          "Han van Meegeren",
+          "Radiografiile tablourilor",
+          "Reflectografia în infraroșu",
+          "Depozitele muzeelor",
+          "De ce interzic muzeele blițul",
+          "Controlul climei pentru tablouri",
+          "Pisicile de la Ermitaj"
+        ]
+      },
+      "sv": {
+        "titre": "Bakom väggarna",
+        "sujets": [
+          "Konstrestaurering",
+          "Proveniensforskning",
+          "Kända förfalskningar",
+          "Han van Meegeren",
+          "Röntgen av målningar",
+          "Infraröd reflektografi",
+          "Museernas magasin",
+          "Varför museer förbjuder blixt",
+          "Klimatkontroll för målningar",
+          "Eremitagets katter"
+        ]
+      },
+      "de": {
+        "titre": "Hinter den Kulissen",
+        "sujets": [
+          "Restaurierung",
+          "Provenienzforschung",
+          "Berühmte Fälschungen",
+          "Han van Meegeren",
+          "Röntgenbilder von Gemälden",
+          "Infrarotreflektografie",
+          "Museumsdepots",
+          "Warum Museen Blitzlicht verbieten",
+          "Klimatisierung für Gemälde",
+          "Die Katzen der Eremitage"
         ]
       }
     },
@@ -143,6 +599,102 @@
           "The Mauritshuis",
           "The Museum of Islamic Art in Doha"
         ]
+      },
+      "it": {
+        "titre": "Musei che valgono il viaggio",
+        "sujets": [
+          "Il Kunsthistorisches Museum",
+          "Il Pergamonmuseum",
+          "Il British Museum",
+          "Il Grand Egyptian Museum",
+          "Il Museo nazionale del Palazzo",
+          "Il Museo nazionale di antropologia",
+          "Il Musée de l'Orangerie",
+          "La Tate Modern",
+          "Il Belvedere",
+          "Il Mauritshuis",
+          "Il Museo di arte islamica di Doha"
+        ]
+      },
+      "fr": {
+        "titre": "Musées qui valent le voyage",
+        "sujets": [
+          "Kunsthistorisches Museum",
+          "Pergamonmuseum",
+          "British Museum",
+          "Grand Musée égyptien",
+          "Musée national du palais",
+          "Musée national d'anthropologie",
+          "Musée de l'Orangerie",
+          "Tate Modern",
+          "Belvédère",
+          "Mauritshuis",
+          "Musée d'art islamique de Doha"
+        ]
+      },
+      "hu": {
+        "titre": "Múzeumok, amikért megéri utazni",
+        "sujets": [
+          "A bécsi Kunsthistorisches Museum",
+          "A Pergamon Múzeum",
+          "A British Museum",
+          "A Nagy Egyiptomi Múzeum",
+          "A tajpeji Nemzeti Palotamúzeum",
+          "A mexikói Nemzeti Antropológiai Múzeum",
+          "A Musée de l'Orangerie",
+          "A Tate Modern",
+          "A Belvedere",
+          "A Mauritshuis",
+          "A dohai Iszlám Művészeti Múzeum"
+        ]
+      },
+      "ro": {
+        "titre": "Muzee care merită drumul",
+        "sujets": [
+          "Kunsthistorisches Museum",
+          "Muzeul Pergamon",
+          "British Museum",
+          "Marele Muzeu Egiptean",
+          "Muzeul Palatului Național",
+          "Muzeul Național de Antropologie",
+          "Musée de l'Orangerie",
+          "Tate Modern",
+          "Belvedere",
+          "Mauritshuis",
+          "Muzeul de Artă Islamică din Doha"
+        ]
+      },
+      "sv": {
+        "titre": "Museer värda resan",
+        "sujets": [
+          "Kunsthistorisches Museum",
+          "Pergamonmuseet",
+          "British Museum",
+          "Stora egyptiska museet",
+          "Nationella palatsmuseet",
+          "Nationalmuseet för antropologi",
+          "Musée de l'Orangerie",
+          "Tate Modern",
+          "Belvedere",
+          "Mauritshuis",
+          "Museet för islamisk konst i Doha"
+        ]
+      },
+      "de": {
+        "titre": "Museen, die die Reise wert sind",
+        "sujets": [
+          "Das Kunsthistorische Museum",
+          "Das Pergamonmuseum",
+          "Das British Museum",
+          "Das Grand Egyptian Museum",
+          "Das Nationale Palastmuseum",
+          "Das Nationalmuseum für Anthropologie",
+          "Das Musée de l'Orangerie",
+          "Die Tate Modern",
+          "Das Belvedere",
+          "Das Mauritshuis",
+          "Das Museum für Islamische Kunst in Doha"
+        ]
       }
     },
     {
@@ -150,6 +702,30 @@
       "en": {
         "texte": "save this and take it to ur next museum day. pick three things from this list and go find them in person.",
         "gras": "OR.. rush through it in an hour and remember nothing."
+      },
+      "it": {
+        "texte": "salvalo e portalo al museo la prossima volta. scegli tre cose da questa lista e vai a cercarle di persona.",
+        "gras": "O.. giralo in un'ora e non ricordarti niente."
+      },
+      "fr": {
+        "texte": "enregistre ça pour ta prochaine journée au musée. choisis trois trucs de cette liste et va les voir en vrai.",
+        "gras": "OU.. traverse tout en une heure et retiens rien."
+      },
+      "hu": {
+        "texte": "mentsd el, és vidd magaddal a következő múzeumos napodra. válassz ki hármat erről a listáról, és keresd meg őket élőben.",
+        "gras": "VAGY.. rohanj végig rajta egy óra alatt, és ne emlékezz semmire."
+      },
+      "ro": {
+        "texte": "salvează asta și ia-o cu tine la următoarea vizită la muzeu. alege trei lucruri din lista asta și caută-le pe viu.",
+        "gras": "SAU.. treci prin el într-o oră și nu-ți amintești nimic."
+      },
+      "sv": {
+        "texte": "spara det här och ta med det till nästa museidag. välj tre saker från listan och leta upp dem på riktigt.",
+        "gras": "ELLER.. spring igenom på en timme och kom inte ihåg något."
+      },
+      "de": {
+        "texte": "speicher dir das und nimm es mit ins nächste museum. such dir drei dinge von der liste aus und finde sie vor ort.",
+        "gras": "ODER.. hetz in einer stunde durch und merk dir nichts."
       }
     }
   ]

@@ -12,7 +12,7 @@
 -- Seuls changent : 4 déclarations, la lecture de `podz_label_dix_k` et deux
 -- raisons de refus. Retour arrière : réappliquer la fonction d'avant (0874).
 --
--- ✅ Appliquée le 2026-12-06 à 15 h 25 (heure de Paris, MCP), sur go de Max.
+-- ✅ Appliquée le 2026-12-06 à 15 h 17 (heure de Paris, MCP), sur go de Max.
 -- Ce soir à 20 h, seuls sagace (da, et, nl), dorian (lv, sk, cs) et
 -- mentalmaxxing (el, cs, fi) reçoivent des langues. polytay, fathomly,
 -- white-bg, milly et cozy-girl restent sous 2,3 % ; charl et raretheory ont

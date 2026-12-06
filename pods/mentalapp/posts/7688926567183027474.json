@@ -12,7 +12,8 @@
   "pt-BR": "tier list das fontes de dopamina, última parte #dopamine #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "pl": "tier list źródeł dopaminy, ostatnia część #mentalmaxxing #dopamina #tierlist #rozwojosobisty",
   "hu": "dopamin-források tier list, utolsó rész #mentalmaxxing #dopamin #tierlist #önfejlesztés",
-  "ro": "tier list cu surse de dopamină, ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala"
+  "ro": "tier list cu surse de dopamină, ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "sr": "tier lista izvora dopamina, poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "app": {
   "position": 2,
@@ -83,6 +84,9 @@
       ],
       "ro": [
        "tier list:"
+      ],
+      "sr": [
+       "tier lista"
       ]
      }
     },
@@ -421,6 +425,9 @@
       ],
       "ro": [
        "surse de"
+      ],
+      "sr": [
+       "Dopamin"
       ]
      }
     },
@@ -479,6 +486,9 @@
       ],
       "ro": [
        "dopamină"
+      ],
+      "sr": [
+       "izvora"
       ]
      }
     },
@@ -649,6 +659,9 @@
       ],
       "ro": [
        "pt3 (final)"
+      ],
+      "sr": [
+       "deo 3 (kraj)"
       ]
      }
     },
@@ -948,6 +961,9 @@
       ],
       "ro": [
        "dovedește-mi că greșesc"
+      ],
+      "sr": [
+       "ubedi me u suprotno"
       ]
      }
     },
@@ -1391,6 +1407,10 @@
       "ro": [
        "să primești",
        "bani"
+      ],
+      "sr": [
+       "dobijanje",
+       "para"
       ]
      }
     },
@@ -1465,6 +1485,10 @@
       "ro": [
        "să stăpânești",
        "un skill"
+      ],
+      "sr": [
+       "savladati",
+       "veštinu"
       ]
      }
     },
@@ -1522,6 +1546,9 @@
        "sport"
       ],
       "ro": [
+       "sport"
+      ],
+      "sr": [
        "sport"
       ]
      }
@@ -1581,6 +1608,9 @@
       ],
       "ro": [
        "să câștigi"
+      ],
+      "sr": [
+       "pobeda"
       ]
      }
     },
@@ -1667,6 +1697,9 @@
       ],
       "ro": [
        "real, meritat, durează"
+      ],
+      "sr": [
+       "pravo, zasluženo, traje"
       ]
      }
     },
@@ -1837,6 +1870,9 @@
       ],
       "ro": [
        "mâncare bună"
+      ],
+      "sr": [
+       "dobra hrana"
       ]
      }
     },
@@ -1895,6 +1931,9 @@
       ],
       "ro": [
        "plimbări"
+      ],
+      "sr": [
+       "šetnja"
       ]
      }
     },
@@ -1953,6 +1992,9 @@
       ],
       "ro": [
        "somn bun"
+      ],
+      "sr": [
+       "dobar san"
       ]
      }
     },
@@ -2011,6 +2053,9 @@
       ],
       "ro": [
        "călătorie"
+      ],
+      "sr": [
+       "putovanje"
       ]
      }
     },
@@ -2069,6 +2114,9 @@
       ],
       "ro": [
        "puternic, tot meritat"
+      ],
+      "sr": [
+       "jako, i dalje zasluženo"
       ]
      }
     },
@@ -2295,6 +2343,9 @@
       ],
       "ro": [
        "vreme frumoasă"
+      ],
+      "sr": [
+       "lepo vreme"
       ]
      }
     },
@@ -2353,6 +2404,9 @@
       ],
       "ro": [
        "gătit"
+      ],
+      "sr": [
+       "kuvanje"
       ]
      }
     },
@@ -2410,6 +2464,9 @@
        "film"
       ],
       "ro": [
+       "film"
+      ],
+      "sr": [
        "film"
       ]
      }
@@ -2469,6 +2526,9 @@
       ],
       "ro": [
        "muzică bună"
+      ],
+      "sr": [
+       "dobra muzika"
       ]
      }
     },
@@ -2527,6 +2587,9 @@
       ],
       "ro": [
        "solid, ușor"
+      ],
+      "sr": [
+       "solidno, blago"
       ]
      }
     },
@@ -2905,6 +2968,9 @@
       ],
       "ro": [
        "carte"
+      ],
+      "sr": [
+       "knjiga"
       ]
      }
     },
@@ -2963,6 +3029,9 @@
       ],
       "ro": [
        "outfit nou"
+      ],
+      "sr": [
+       "novi autfit"
       ]
      }
     },
@@ -3077,6 +3146,9 @@
       ],
       "ro": [
        "apă rece"
+      ],
+      "sr": [
+       "hladna voda"
       ]
      }
     },
@@ -3135,6 +3207,9 @@
       ],
       "ro": [
        "neutru, ok"
+      ],
+      "sr": [
+       "neutralno, okej"
       ]
      }
     },
@@ -3265,6 +3340,10 @@
       "ro": [
        "youtube",
        "pe fundal"
+      ],
+      "sr": [
+       "youtube",
+       "u pozadini"
       ]
      }
     },
@@ -3323,6 +3402,9 @@
       ],
       "ro": [
        "scroll"
+      ],
+      "sr": [
+       "skrolovanje"
       ]
      }
     },
@@ -3381,6 +3463,9 @@
       ],
       "ro": [
        "junk food"
+      ],
+      "sr": [
+       "brza hrana"
       ]
      }
     },
@@ -3439,6 +3524,9 @@
       ],
       "ro": [
        "gaming"
+      ],
+      "sr": [
+       "gejming"
       ]
      }
     },
@@ -3497,6 +3585,9 @@
       ],
       "ro": [
        "ieftin, mai mult inofensiv"
+      ],
+      "sr": [
+       "jeftino, uglavnom bezopasno"
       ]
      }
     },
@@ -3885,6 +3976,10 @@
       "ro": [
        "complet inutil",
        "/ obicei prost"
+      ],
+      "sr": [
+       "potpuno beskorisno /",
+       "loša navika"
       ]
      }
     },
@@ -3943,6 +4038,9 @@
       ],
       "ro": [
        "jocuri de noroc"
+      ],
+      "sr": [
+       "kockanje"
       ]
      }
     },
@@ -4001,6 +4099,9 @@
       ],
       "ro": [
        "dependențe"
+      ],
+      "sr": [
+       "zavisnosti"
       ]
      }
     },
@@ -4060,6 +4161,9 @@
       ],
       "ro": [
        "shopping compulsiv"
+      ],
+      "sr": [
+       "doomshopping"
       ]
      }
     },
@@ -4117,6 +4221,9 @@
        "goon"
       ],
       "ro": [
+       "goon"
+      ],
+      "sr": [
        "goon"
       ]
      }
@@ -4179,6 +4286,9 @@
       ],
       "ro": [
        "vezi părțile anterioare"
+      ],
+      "sr": [
+       "pogledaj prethodne delove"
       ]
      }
     },
@@ -4254,6 +4364,10 @@
       "ro": [
        "prima cafea",
        "/ ceai de seară"
+      ],
+      "sr": [
+       "prva kafa",
+       "/ večernji čaj"
       ]
      },
      "couleur": "#151a13",
@@ -4328,6 +4442,10 @@
       "ro": [
        "opțiunea ta",
        "(comentează)"
+      ],
+      "sr": [
+       "tvoja opcija",
+       "(komentar)"
       ]
      },
      "couleur": "#151a13",
@@ -4392,6 +4510,9 @@
       ],
       "ro": [
        "încearcă asta"
+      ],
+      "sr": [
+       "probaj ovo"
       ]
      },
      "couleur": "#51302a",

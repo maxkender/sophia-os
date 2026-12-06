@@ -1,0 +1,612 @@
+{
+ "id": "nh-006",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+  "vues": 6428,
+  "publie_le": "2026-11-30",
+  "accroche": "10/10 ways to improve your quality of life (save this)"
+ },
+ "titre": {
+  "en": "10/10 ways to improve your quality of life (save this)",
+  "hu": "10/10 módszer, hogy jobb legyen az életed (mentsd el)",
+  "sr": "10/10 načina da poboljšaš kvalitet života (sačuvaj ovo)",
+  "it": "10/10 modi per migliorare la qualità della tua vita (salvalo)",
+  "ro": "10/10 moduri să-ți îmbunătățești calitatea vieții (salvează asta)",
+  "pt-BR": "10/10 jeitos de melhorar sua qualidade de vida (salva isso)",
+  "tr": "Hayat kaliteni artırmanın 10/10 yolu (bunu kaydet)"
+ },
+ "legendes": {
+  "en": "small upgrades, big difference. save it for later.\n\n#selfimprovement #clarity #lockedin #mindset #qualityoflife",
+  "hu": "kis változások, nagy különbség. mentsd el későbbre.\n\n#önfejlesztés #fegyelem #férfiak #mindset #fejlődés",
+  "sr": "male promene, velika razlika. sačuvaj za kasnije.\n\n#samorazvoj #disciplina #muškarci #mindset #napredak",
+  "it": "piccoli cambiamenti, grande differenza. salvalo per dopo.\n\n#crescitapersonale #disciplina #uomini #mindset #miglioramento",
+  "ro": "schimbări mici, diferență mare. salvează-l pentru mai târziu.\n\n#dezvoltarepersonala #disciplina #barbati #mindset #progres",
+  "pt-BR": "pequenas mudanças, grande diferença. salva pra depois.\n\n#autodesenvolvimento #disciplina #masculinidade #mindset #foco",
+  "tr": "küçük değişiklikler, büyük fark. sonra bakmak için kaydet.\n\n#kişiselgelişim #disiplin #erkek #mindset #odak"
+ },
+ "musique": {
+  "titre": "SimpsonWave1995",
+  "url": "https://www.tiktok.com/music/SimpsonWave1995-7263848568460757793"
+ },
+ "images": {
+  "images/source/7714041794526498069/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 1
+  },
+  "images/source/7714041794526498069/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 2
+  },
+  "images/source/7714041794526498069/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 3
+  },
+  "images/source/7714041794526498069/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 4
+  },
+  "images/source/7714041794526498069/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 5
+  },
+  "images/source/7714041794526498069/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 6
+  },
+  "images/source/7714041794526498069/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 7
+  },
+  "images/source/7714041794526498069/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714041794526498069",
+   "slide": 8
+  }
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : une accroche du compte modèle jamais faite chez nous, « 10/10 ways to improve your quality of life (save this) » (6,4 k vues chez lui, 30/11). SANS IA : ses 8 slides au pixel près (images/source/7714041794526498069), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Ses images (rayon de soleil, homme de dos dans un champ, amis anonymes, peinture, pêcheurs de dos, chambre, homme en colère devant son ordinateur) restent : ni célébrité ni marque. Slide 5 (sa slide Wondering, au milieu) : sa capture et sa carte App Store effacées, le logo de Sophia à la place ; son chiffre douteux (« 15-21 hours… 15-21 years ») devient un constat sûr (des heures par jour, des années sur une vie), sa phrase sur Wondering (et Duolingo, « link in bio ») une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour). Slide 6 : son titre en double (« get outside more often ») devient « pick up a real hobby », ce que dit son texte.",
+ "slides": [
+  {
+   "image": "images/source/7714041794526498069/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 66,
+     "box": [
+      40,
+      385,
+      1000,
+      210
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      600,
+      680,
+      62
+     ]
+    }
+   ],
+   "en": {
+    "t": "10/10 ways to improve your\nquality of life",
+    "p": "(save this)"
+   },
+   "hu": {
+    "t": "10/10 módszer, hogy jobb legyen az életed",
+    "p": "(mentsd el)"
+   },
+   "sr": {
+    "t": "10/10 načina da poboljšaš kvalitet života",
+    "p": "(sačuvaj ovo)"
+   },
+   "it": {
+    "t": "10/10 modi per migliorare la qualità della tua vita",
+    "p": "(salvalo)"
+   },
+   "ro": {
+    "t": "10/10 moduri să-ți îmbunătățești calitatea vieții",
+    "p": "(salvează asta)"
+   },
+   "pt-BR": {
+    "t": "10/10 jeitos de melhorar sua qualidade de vida",
+    "p": "(salva isso)"
+   },
+   "tr": {
+    "t": "Hayat kaliteni artırmanın 10/10 yolu",
+    "p": "(bunu kaydet)"
+   }
+  },
+  {
+   "image": "images/source/7714041794526498069/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      197,
+      1000,
+      298
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      197,
+      1000,
+      255
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      50,
+      493,
+      500,
+      700
+     ],
+     "largeur": 480
+    }
+   ],
+   "en": {
+    "t": "stop consuming so much negativity",
+    "c": "You don't need to know about every terrible thing happening in the world. Constantly exposing yourself to bad news, outrage, and other people's problems can make everything feel worse than it actually is. Stay informed, obviously, but you don't need to know the daily death toll."
+   },
+   "hu": {
+    "t": "ne fogyassz ennyi negatívumot",
+    "c": "Nem kell tudnod minden szörnyűségről, ami a világban történik. Ha folyamatosan rossz híreknek, felháborodásnak és mások problémáinak teszed ki magad, minden rosszabbnak tűnik, mint amilyen valójában. Maradj tájékozott, persze, de nem kell tudnod a napi halálos áldozatok számát."
+   },
+   "sr": {
+    "t": "prestani da upijaš toliko negativnosti",
+    "c": "Ne moraš da znaš za svaku strašnu stvar koja se dešava u svetu. Kad se stalno izlažeš lošim vestima, besu i tuđim problemima, sve deluje gore nego što zaista jeste. Budi informisan, naravno, ali ne moraš da znaš dnevni broj mrtvih."
+   },
+   "it": {
+    "t": "smetti di consumare così tanta negatività",
+    "c": "Non devi sapere di ogni cosa terribile che succede nel mondo. Esporti di continuo a brutte notizie, indignazione e problemi degli altri può far sembrare tutto peggio di quanto sia davvero. Resta informato, ovvio, ma non ti serve sapere il bilancio quotidiano dei morti."
+   },
+   "ro": {
+    "t": "nu mai consuma atâta negativitate",
+    "c": "Nu trebuie să știi despre fiecare lucru groaznic care se întâmplă în lume. Dacă te expui constant la vești proaste, indignare și problemele altora, totul poate părea mai rău decât este. Rămâi informat, evident, dar nu trebuie să știi bilanțul zilnic al morților."
+   },
+   "pt-BR": {
+    "t": "pare de consumir tanta negatividade",
+    "c": "Você não precisa saber de cada coisa terrível que acontece no mundo. Se expor o tempo todo a notícia ruim, indignação e problema dos outros pode fazer tudo parecer pior do que realmente é. Fique informado, claro, mas você não precisa saber o número de mortos do dia."
+   },
+   "tr": {
+    "t": "bu kadar çok olumsuzluk tüketmeyi bırak",
+    "c": "Dünyada olan her korkunç şeyi bilmek zorunda değilsin. Sürekli kötü haberlere, öfkeye ve başkalarının sorunlarına maruz kalmak her şeyi olduğundan daha kötü hissettirebilir. Elbette haberdar ol, ama günlük ölü sayısını bilmene gerek yok."
+   }
+  },
+  {
+   "image": "images/source/7714041794526498069/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      187,
+      1000,
+      293
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      187,
+      1000,
+      255
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      43,
+      478,
+      515,
+      720
+     ],
+     "largeur": 460
+    }
+   ],
+   "en": {
+    "t": "spend more time with people you like",
+    "c": "Make plans with your friends. Call your family. Visit someone just because you feel like seeing them. Having people you can laugh with, talk to and spend time around makes a massive difference to how enjoyable your life feels.\n\nDon't let all your relationships become occasional birthday messages."
+   },
+   "hu": {
+    "t": "tölts több időt azokkal, akiket szeretsz",
+    "c": "Szervezz programot a barátaiddal. Hívd fel a családodat. Látogass meg valakit csak azért, mert kedved van látni. Ha vannak emberek, akikkel nevethetsz, beszélgethetsz és időt tölthetsz, az óriási különbséget jelent abban, mennyire élvezed az életed.\n\nNe hagyd, hogy minden kapcsolatod alkalmi születésnapi üzenetekké váljon."
+   },
+   "sr": {
+    "t": "provodi više vremena sa ljudima koje voliš",
+    "c": "Pravi planove sa prijateljima. Pozovi porodicu. Poseti nekoga samo zato što ti se viđa. Kad imaš ljude sa kojima možeš da se smeješ, pričaš i provodiš vreme, to ogromno menja koliko uživaš u životu.\n\nNe dozvoli da se svi tvoji odnosi svedu na čestitke za rođendan."
+   },
+   "it": {
+    "t": "passa più tempo con le persone che ti piacciono",
+    "c": "Fai programmi con i tuoi amici. Chiama la tua famiglia. Vai a trovare qualcuno solo perché ti va di vederlo. Avere persone con cui ridere, parlare e passare il tempo fa un'enorme differenza su quanto ti godi la vita.\n\nNon lasciare che tutte le tue relazioni diventino auguri di compleanno occasionali."
+   },
+   "ro": {
+    "t": "petrece mai mult timp cu oamenii care îți plac",
+    "c": "Fă planuri cu prietenii. Sună-ți familia. Vizitează pe cineva doar pentru că ai chef să-l vezi. Să ai oameni cu care să râzi, să vorbești și să petreci timp face o diferență uriașă în cât de mult te bucuri de viață.\n\nNu lăsa toate relațiile tale să devină mesaje ocazionale de ziua de naștere."
+   },
+   "pt-BR": {
+    "t": "passe mais tempo com quem você gosta",
+    "c": "Faça planos com os seus amigos. Ligue pra sua família. Visite alguém só porque está com vontade de ver a pessoa. Ter gente pra rir, conversar e passar tempo junto faz uma diferença enorme em quanto você curte a vida.\n\nNão deixe todas as suas relações virarem mensagens de aniversário de vez em quando."
+   },
+   "tr": {
+    "t": "sevdiğin insanlarla daha çok vakit geçir",
+    "c": "Arkadaşlarınla plan yap. Aileni ara. Birini sırf görmek istediğin için ziyaret et. Birlikte gülebileceğin, konuşabileceğin ve vakit geçirebileceğin insanların olması, hayatından ne kadar keyif aldığında büyük fark yaratır.\n\nBütün ilişkilerinin ara sıra atılan doğum günü mesajlarına dönüşmesine izin verme."
+   }
+  },
+  {
+   "image": "images/source/7714041794526498069/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      214,
+      1000,
+      260
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      214,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      31,
+      472,
+      520,
+      700
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "get outside more often",
+    "c": "Go for a walk, explore somewhere you've never been, sit in a park or grab something to eat. Spending most of your time in the same room, doing the same things, can make your days feel awfully repetitive."
+   },
+   "hu": {
+    "t": "menj ki gyakrabban a szabadba",
+    "c": "Menj el sétálni, fedezz fel egy helyet, ahol még sosem jártál, ülj le egy parkban, vagy egyél valamit. Ha az időd nagy részét ugyanabban a szobában, ugyanazokat csinálva töltöd, a napjaid borzasztóan egyformának tűnhetnek."
+   },
+   "sr": {
+    "t": "izlazi napolje češće",
+    "c": "Prošetaj, istraži neko mesto gde nikad nisi bio, sedi u park ili pojedi nešto napolju. Ako većinu vremena provodiš u istoj sobi radeći iste stvari, dani mogu da ti deluju užasno jednolično."
+   },
+   "it": {
+    "t": "esci più spesso",
+    "c": "Vai a fare una passeggiata, esplora un posto dove non sei mai stato, siediti in un parco o prendi qualcosa da mangiare. Passare quasi tutto il tempo nella stessa stanza, facendo le stesse cose, può rendere le giornate terribilmente ripetitive."
+   },
+   "ro": {
+    "t": "ieși afară mai des",
+    "c": "Du-te la o plimbare, explorează un loc unde n-ai fost niciodată, stai într-un parc sau ia ceva de mâncare. Dacă îți petreci cea mai mare parte a timpului în aceeași cameră, făcând aceleași lucruri, zilele pot părea îngrozitor de repetitive."
+   },
+   "pt-BR": {
+    "t": "saia mais de casa",
+    "c": "Vá dar uma caminhada, conheça um lugar onde você nunca foi, sente num parque ou vá comer alguma coisa. Passar a maior parte do tempo no mesmo quarto, fazendo as mesmas coisas, pode deixar seus dias muito repetitivos."
+   },
+   "tr": {
+    "t": "daha sık dışarı çık",
+    "c": "Yürüyüşe çık, hiç gitmediğin bir yeri keşfet, bir parkta otur ya da dışarıda bir şeyler ye. Zamanının çoğunu aynı odada, aynı şeyleri yaparak geçirmek günlerini fena halde tekdüze hissettirebilir."
+   }
+  },
+  {
+   "image": "images/source/7714041794526498069/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      170,
+      1000,
+      217
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      170,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      62,
+      385,
+      520,
+      900
+     ],
+     "largeur": 505
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      600,
+      410,
+      440,
+      880
+     ]
+    }
+   ],
+   "en": {
+    "t": "Watch your screentime",
+    "c": "Most of us spend hours a day looking at our phones. Add that up over a lifetime and it's years. Crazy, isn't it?\n\nBut let's be honest, you're still going to use your phone, so why not at least learn something before you do?\n\nI open Sophia first: short lessons written by teachers, with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Figyeld a képernyőidődet",
+    "c": "A legtöbben napi több órát töltünk a telefonunkkal. Ha ezt egy egész életre összeadod, évek jönnek ki. Őrület, nem?\n\nDe legyünk őszinték, úgyis használni fogod a telefonod, szóval miért ne tanulnál előtte legalább valamit?\n\nÉn először a Sophia alkalmazást nyitom meg: rövid leckék, tanárok írják őket, mindegyik után egy kvíz. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Pazi koliko vremena provodiš na telefonu",
+    "c": "Većina nas provede nekoliko sati dnevno gledajući u telefon. Kad to sabereš kroz ceo život, to su godine. Ludo, zar ne?\n\nAli budimo iskreni, svejedno ćeš koristiti telefon, pa zašto bar ne bi naučio nešto pre toga?\n\nJa prvo otvorim aplikaciju Sophia: kratke lekcije koje pišu profesori, sa kvizom posle svake. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Controlla il tuo tempo davanti allo schermo",
+    "c": "Quasi tutti passiamo ore ogni giorno a guardare il telefono. Sommale su tutta una vita e sono anni. Pazzesco, no?\n\nMa siamo onesti, il telefono lo userai comunque, quindi perché non imparare almeno qualcosa prima?\n\nIo apro prima Sophia: lezioni brevi scritte da professori, con un quiz dopo ognuna. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Fii atent la timpul petrecut pe ecran",
+    "c": "Majoritatea dintre noi petrecem ore în fiecare zi uitându-ne în telefon. Adunate pe o viață întreagă, sunt ani. Nebunie, nu?\n\nDar hai să fim sinceri, tot o să folosești telefonul, așa că de ce să nu înveți măcar ceva înainte?\n\nEu deschid întâi Sophia: lecții scurte scrise de profesori, cu un quiz după fiecare. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Fique de olho no seu tempo de tela",
+    "c": "A maioria de nós passa horas por dia olhando pro celular. Somando isso numa vida inteira, dá anos. Loucura, né?\n\nMas vamos ser sinceros, você vai usar o celular de qualquer jeito, então por que não aprender pelo menos alguma coisa antes?\n\nEu abro o Sophia primeiro: lições curtas escritas por professores, com um quiz depois de cada uma. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Ekran süreni takip et",
+    "c": "Çoğumuz her gün saatlerimizi telefona bakarak geçiriyoruz. Bunu bir ömür boyunca toplarsan yıllar ediyor. Çılgınca, değil mi?\n\nAma dürüst olalım, telefonunu nasılsa kullanacaksın, o zaman neden önce en azından bir şey öğrenmiyorsun?\n\nBen önce Sophia'yı açıyorum: öğretmenlerin yazdığı kısa dersler, her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7714041794526498069/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      258,
+      1000,
+      196
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      258,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      53,
+      452,
+      960,
+      460
+     ],
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "t": "pick up a real hobby",
+    "c": "Learn to cook, fish, pick up an instrument, go swimming or try something you've always been curious about. It's nice to have things you're genuinely interested in that don't involve watching someone else do something on your phone. Mine's painting."
+   },
+   "hu": {
+    "t": "találj egy igazi hobbit",
+    "c": "Tanulj meg főzni, horgászni, kezdj el egy hangszeren játszani, járj úszni, vagy próbálj ki valamit, ami mindig is érdekelt. Jó, ha vannak dolgok, amik tényleg érdekelnek, és nem arról szólnak, hogy a telefonodon nézed, ahogy valaki más csinál valamit. Az enyém a festés."
+   },
+   "sr": {
+    "t": "nađi pravi hobi",
+    "c": "Nauči da kuvaš, pecaš, počni da sviraš neki instrument, idi na plivanje ili probaj nešto što te oduvek zanima. Lepo je imati stvari koje te zaista zanimaju, a koje se ne svode na gledanje kako neko drugi nešto radi na tvom telefonu. Moja je slikanje."
+   },
+   "it": {
+    "t": "trova un vero hobby",
+    "c": "Impara a cucinare, a pescare, inizia a suonare uno strumento, vai a nuotare o prova qualcosa che ti ha sempre incuriosito. È bello avere cose che ti interessano davvero e che non consistono nel guardare qualcun altro fare qualcosa sul tuo telefono. La mia è la pittura."
+   },
+   "ro": {
+    "t": "apucă-te de un hobby adevărat",
+    "c": "Învață să gătești, să pescuiești, apucă-te de un instrument, mergi la înot sau încearcă ceva care te-a atras mereu. E bine să ai lucruri care te interesează cu adevărat și care nu înseamnă să te uiți pe telefon cum face altcineva ceva. A mea e pictura."
+   },
+   "pt-BR": {
+    "t": "arrume um hobby de verdade",
+    "c": "Aprenda a cozinhar, a pescar, comece a tocar um instrumento, vá nadar ou tente algo que sempre te deixou curioso. É bom ter coisas que você realmente curte e que não sejam ver outra pessoa fazendo algo no seu celular. A minha é a pintura."
+   },
+   "tr": {
+    "t": "gerçek bir hobi edin",
+    "c": "Yemek yapmayı, balık tutmayı öğren, bir enstrüman çalmaya başla, yüzmeye git ya da hep merak ettiğin bir şeyi dene. Telefonunda başka birinin bir şey yapmasını izlemekten ibaret olmayan, gerçekten ilgini çeken şeylerin olması güzel. Benimki resim yapmak."
+   }
+  },
+  {
+   "image": "images/source/7714041794526498069/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      250,
+      1000,
+      284
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      250,
+      1000,
+      255
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      55,
+      532,
+      540,
+      660
+     ],
+     "largeur": 490
+    }
+   ],
+   "en": {
+    "t": "make your immediate environment enjoyable",
+    "c": "You don't need to spend a fortune redecorating your house, but living in a space that feels comfortable and pleasant can make your everyday life a little better. Let a little sunlight in and clean your room up."
+   },
+   "hu": {
+    "t": "tedd kellemessé a közvetlen környezeted",
+    "c": "Nem kell egy vagyont költened a lakásod átrendezésére, de ha kényelmes és kellemes helyen élsz, a hétköznapjaid egy kicsit jobbak lesznek. Engedj be egy kis napfényt, és takarítsd ki a szobád."
+   },
+   "sr": {
+    "t": "učini svoj prostor prijatnim",
+    "c": "Ne moraš da potrošiš bogatstvo na preuređenje stana, ali život u prostoru koji je udoban i prijatan može da ti malo ulepša svakodnevicu. Pusti malo sunca unutra i sredi svoju sobu."
+   },
+   "it": {
+    "t": "rendi piacevole l'ambiente in cui vivi",
+    "c": "Non devi spendere una fortuna per ristrutturare casa, ma vivere in uno spazio comodo e piacevole può migliorare un po' la tua vita di tutti i giorni. Fai entrare un po' di luce e metti in ordine la tua stanza."
+   },
+   "ro": {
+    "t": "fă-ți plăcut spațiul în care trăiești",
+    "c": "Nu trebuie să cheltui o avere ca să-ți redecorezi casa, dar să trăiești într-un spațiu confortabil și plăcut îți poate face viața de zi cu zi puțin mai bună. Lasă să intre puțină lumină și fă curat în cameră."
+   },
+   "pt-BR": {
+    "t": "deixe o lugar onde você vive agradável",
+    "c": "Você não precisa gastar uma fortuna redecorando a casa, mas morar num lugar confortável e agradável pode deixar seu dia a dia um pouco melhor. Deixe entrar um pouco de sol e arrume o seu quarto."
+   },
+   "tr": {
+    "t": "yaşadığın ortamı keyifli hale getir",
+    "c": "Evini baştan dekore etmek için servet harcamana gerek yok, ama rahat ve hoş bir yerde yaşamak gündelik hayatını biraz daha iyi yapabilir. İçeri biraz güneş ışığı al ve odanı topla."
+   }
+  },
+  {
+   "image": "images/source/7714041794526498069/8.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      250,
+      1000,
+      284
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      250,
+      1000,
+      255
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      54,
+      532,
+      960,
+      380
+     ],
+     "largeur": 880
+    }
+   ],
+   "en": {
+    "t": "spend less time arguing with strangers",
+    "c": "Most internet arguments won't change anyone's mind, and you'll probably forget what you were arguing about tomorrow. Save your energy, mate."
+   },
+   "hu": {
+    "t": "vitatkozz kevesebbet idegenekkel",
+    "c": "A legtöbb internetes vita senkinek nem változtatja meg a véleményét, és valószínűleg holnapra már azt is elfelejted, min vitatkoztál. Spórold meg az energiádat, haver."
+   },
+   "sr": {
+    "t": "manje se svađaj sa strancima",
+    "c": "Većina rasprava na internetu nikome neće promeniti mišljenje, a ti ćeš sutra verovatno zaboraviti oko čega si se svađao. Sačuvaj energiju, brate."
+   },
+   "it": {
+    "t": "passa meno tempo a litigare con gli sconosciuti",
+    "c": "La maggior parte delle discussioni online non fa cambiare idea a nessuno, e domani probabilmente avrai dimenticato su cosa stavi litigando. Risparmia le energie, amico."
+   },
+   "ro": {
+    "t": "petrece mai puțin timp certându-te cu străini",
+    "c": "Majoritatea certurilor de pe internet nu schimbă părerea nimănui, iar mâine probabil o să uiți despre ce te certai. Păstrează-ți energia, frate."
+   },
+   "pt-BR": {
+    "t": "perca menos tempo discutindo com estranhos",
+    "c": "A maioria das discussões na internet não muda a opinião de ninguém, e amanhã você provavelmente vai esquecer sobre o que estava discutindo. Guarda a sua energia, mano."
+   },
+   "tr": {
+    "t": "yabancılarla tartışmaya daha az vakit harca",
+    "c": "İnternetteki tartışmaların çoğu kimsenin fikrini değiştirmez ve muhtemelen yarın ne hakkında tartıştığını unutursun. Enerjini boşa harcama, dostum."
+   }
+  }
+ ]
+}

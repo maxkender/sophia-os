@@ -1,0 +1,430 @@
+{
+ "id": "at-046",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7710277615113768225",
+  "vues": 21100,
+  "publie_le": "2026-11-20",
+  "accroche": "mal aux tibias en courant ? / do & don'ts"
+ },
+ "titre": {
+  "en": "shin splints do and don’ts",
+  "fr": "mal aux tibias : les do & don’ts",
+  "de": "schienbeinschmerzen: die do & don’ts",
+  "it": "dolore alle tibie: i do & don’ts",
+  "es-419": "dolor de espinillas: los do & don’ts",
+  "hu": "sípcsontfájás: a do & don’ts",
+  "ro": "dureri de tibie: do & don’ts",
+  "tr": "kaval kemiği ağrısı: do & don’ts",
+  "el": "πόνος στις κνήμες: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #shinsplints #runningtips #girlswhorun #beginnerrunner",
+  "fr": "#courseapied #tibias #running #conseil #debutante",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Original tiré de leur « mal aux tibias en courant ? » (@hannah.run5, 21 k, déjà en do & don'ts), style `objets`. Prévention seulement (progression, sols souples, repos, chaussures, renfo des mollets), aucun soin d'une blessure. Objets neufs : baskets-plates, vieilles-baskets ; couverture : coureuse-pluie. Carte Calyra au milieu des « Do » de la slide 3 (après la sortie). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). BLEO V2 : quota de full tests à 0 ce jour, donc deux originaux sourcés. Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-pluie.png",
+   "en": {
+    "titre": "shin splints\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "mal aux tibias :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "schienbeinschmerzen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "dolore alle tibie:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "dolor de espinillas:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "sípcsontfájás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "dureri de tibie:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "kaval kemiği ağrısı:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "πόνος στις κνήμες:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/chaussures-trail.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/medaille.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "your runs",
+    "do": [
+     "+10% a week,\nat most",
+     "soft trails\nand grass",
+     "rest days\nbetween runs"
+    ],
+    "dont": [
+     "doubling\nyour distance",
+     "running\nevery day"
+    ]
+   },
+   "fr": {
+    "titre": "tes sorties",
+    "do": [
+     "+10 % par\nsemaine max",
+     "chemins\net herbe",
+     "du repos entre\nles sorties"
+    ],
+    "dont": [
+     "doubler\nta distance",
+     "courir\ntous les jours"
+    ]
+   },
+   "de": {
+    "titre": "deine läufe",
+    "do": [
+     "max. +10 %\npro woche",
+     "weiche wege\nund gras",
+     "ruhetage\ndazwischen"
+    ],
+    "dont": [
+     "strecke\nverdoppeln",
+     "jeden tag\nlaufen"
+    ]
+   },
+   "it": {
+    "titre": "le tue corse",
+    "do": [
+     "max +10 %\na settimana",
+     "sentieri\ne prato",
+     "riposo\ntra le corse"
+    ],
+    "dont": [
+     "raddoppiare\nla distanza",
+     "correre\nogni giorno"
+    ]
+   },
+   "es-419": {
+    "titre": "tus salidas",
+    "do": [
+     "máx. +10 %\npor semana",
+     "senderos\ny pasto",
+     "descanso\nentre salidas"
+    ],
+    "dont": [
+     "duplicar\nla distancia",
+     "correr\ntodos los días"
+    ]
+   },
+   "hu": {
+    "titre": "a futásaid",
+    "do": [
+     "max. +10 %\nhetente",
+     "puha ösvény\nés fű",
+     "pihenőnapok\nközött"
+    ],
+    "dont": [
+     "dupla táv\nhirtelen",
+     "futás\nminden nap"
+    ]
+   },
+   "ro": {
+    "titre": "ieșirile tale",
+    "do": [
+     "max. +10 %\npe săptămână",
+     "poteci\nși iarbă",
+     "pauză\nîntre ieșiri"
+    ],
+    "dont": [
+     "distanța\ndublată",
+     "alergat\nîn fiecare zi"
+    ]
+   },
+   "tr": {
+    "titre": "koşuların",
+    "do": [
+     "haftalık\nen çok +%10",
+     "yumuşak yol\nve çim",
+     "koşular arası\ndinlenme"
+    ],
+    "dont": [
+     "mesafeyi\nikiye katlamak",
+     "her gün\nkoşmak"
+    ]
+   },
+   "el": {
+    "titre": "οι έξοδοί σου",
+    "do": [
+     "έως +10 %\nτη βδομάδα",
+     "χώμα\nκαι γρασίδι",
+     "ξεκούραση\nανάμεσα"
+    ],
+    "dont": [
+     "διπλή\nαπόσταση",
+     "τρέξιμο\nκάθε μέρα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/rouleau.png",
+    "calyra",
+    "images/objets/yaourt.png"
+   ],
+   "dont": [
+    "images/objets/bouillotte.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "after your run",
+    "do": [
+     "foam roll\nyour calves",
+     "your macros in\nthe calyra app",
+     "calcium-rich\nfoods"
+    ],
+    "dont": [
+     "running\nthrough pain",
+     "hard runs\nback to back"
+    ]
+   },
+   "fr": {
+    "titre": "après la sortie",
+    "do": [
+     "mollets\nau rouleau",
+     "tes macros via\nl’appli calyra",
+     "du calcium\nau menu"
+    ],
+    "dont": [
+     "courir\nen ayant mal",
+     "séances dures\nà la suite"
+    ]
+   },
+   "de": {
+    "titre": "nach dem lauf",
+    "do": [
+     "waden\nausrollen",
+     "makros in der\ncalyra-app",
+     "kalzium\nim essen"
+    ],
+    "dont": [
+     "trotz schmerz\nlaufen",
+     "harte läufe\nam stück"
+    ]
+   },
+   "it": {
+    "titre": "dopo la corsa",
+    "do": [
+     "rullo\nsui polpacci",
+     "i tuoi macro\nnell’app calyra",
+     "cibi ricchi\ndi calcio"
+    ],
+    "dont": [
+     "correre\ncol dolore",
+     "corse dure\ndi fila"
+    ]
+   },
+   "es-419": {
+    "titre": "después de correr",
+    "do": [
+     "rodillo\nen gemelos",
+     "tus macros en\nla app calyra",
+     "comida rica\nen calcio"
+    ],
+    "dont": [
+     "correr\ncon dolor",
+     "salidas duras\nseguidas"
+    ]
+   },
+   "hu": {
+    "titre": "futás után",
+    "do": [
+     "vádli\nhengerezése",
+     "makrók a\ncalyra\nalkalmazásban",
+     "kalciumdús\nételek"
+    ],
+    "dont": [
+     "futás\nfájdalommal",
+     "kemény futás\negymás után"
+    ]
+   },
+   "ro": {
+    "titre": "după alergare",
+    "do": [
+     "rolă\npe gambe",
+     "macro-urile în\naplicația\ncalyra",
+     "mult calciu\nîn farfurie"
+    ],
+    "dont": [
+     "alergi\ncu dureri",
+     "ieșiri grele\nla rând"
+    ]
+   },
+   "tr": {
+    "titre": "koşudan sonra",
+    "do": [
+     "baldıra\nköpük rulo",
+     "makrolar\ncalyra\nuygulamasında",
+     "kalsiyumlu\nbesinler"
+    ],
+    "dont": [
+     "ağrıyla koşmak",
+     "art arda\nzor koşular"
+    ]
+   },
+   "el": {
+    "titre": "μετά το τρέξιμο",
+    "do": [
+     "ρολό\nστις γάμπες",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "τροφές\nμε ασβέστιο"
+    ],
+    "dont": [
+     "τρέξιμο\nμε πόνο",
+     "δύσκολα\nσυνέχεια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/boite-chaussures.png",
+    "images/objets/halteres.png"
+   ],
+   "dont": [
+    "images/objets/baskets-plates.png",
+    "images/objets/vieilles-baskets.png"
+   ],
+   "en": {
+    "titre": "prevention",
+    "do": [
+     "cushioned\nshoes",
+     "a new pair\nevery 800 km",
+     "calf raises"
+    ],
+    "dont": [
+     "flat fashion\nsneakers",
+     "worn-out\nshoes"
+    ]
+   },
+   "fr": {
+    "titre": "la prévention",
+    "do": [
+     "des baskets\namorties",
+     "neuves tous\nles 800 km",
+     "montées\nsur pointes"
+    ],
+    "dont": [
+     "semelles\nplates",
+     "baskets usées"
+    ]
+   },
+   "de": {
+    "titre": "vorbeugung",
+    "do": [
+     "gedämpfte\nschuhe",
+     "neue schuhe\nalle 800 km",
+     "wadenheben"
+    ],
+    "dont": [
+     "flache\nsneaker",
+     "abgelaufene\nschuhe"
+    ]
+   },
+   "it": {
+    "titre": "la prevenzione",
+    "do": [
+     "scarpe\nammortizzate",
+     "nuove ogni\n800 km",
+     "sollevamenti\nsulle punte"
+    ],
+    "dont": [
+     "scarpe\npiatte",
+     "scarpe\nconsumate"
+    ]
+   },
+   "es-419": {
+    "titre": "la prevención",
+    "do": [
+     "tenis\namortiguados",
+     "nuevos cada\n800 km",
+     "elevaciones\nde talón"
+    ],
+    "dont": [
+     "tenis\nplanos",
+     "tenis\ngastados"
+    ]
+   },
+   "hu": {
+    "titre": "a megelőzés",
+    "do": [
+     "párnázott\ncipő",
+     "új pár\n800 km-enként",
+     "lábujjhegyre\nemelés"
+    ],
+    "dont": [
+     "lapos\ntornacipő",
+     "kopott cipő"
+    ]
+   },
+   "ro": {
+    "titre": "prevenția",
+    "do": [
+     "pantofi\ncu amortizare",
+     "pereche nouă\nla 800 km",
+     "ridicări\npe vârfuri"
+    ],
+    "dont": [
+     "tălpi\nplate",
+     "pantofi\nuzați"
+    ]
+   },
+   "tr": {
+    "titre": "önlem",
+    "do": [
+     "yastıklı\nayakkabı",
+     "her 800 km’de\nyeni çift",
+     "parmak ucunda\nyükselme"
+    ],
+    "dont": [
+     "düz tabanlı\nspor ayakkabı",
+     "eskimiş\nayakkabı"
+    ]
+   },
+   "el": {
+    "titre": "η πρόληψη",
+    "do": [
+     "παπούτσια\nμε απόσβεση",
+     "νέο ζευγάρι\nανά 800 χλμ",
+     "ανυψώσεις\nστις μύτες"
+    ],
+    "dont": [
+     "επίπεδα\nπαπούτσια",
+     "φθαρμένα\nπαπούτσια"
+    ]
+   }
+  }
+ ]
+}

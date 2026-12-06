@@ -1,0 +1,368 @@
+{
+ "id": "dr-095",
+ "format": "iceberg",
+ "titre": {
+  "en": "Iceberg of renaissance soul hobbies",
+  "it": "Iceberg degli hobby da spirito rinascimentale",
+  "tr": "Rönesans ruhlu hobiler buzdağı",
+  "hu": "A reneszánsz lelkek hobbijainak jéghegye"
+ },
+ "legendes": {
+  "en": "#iceberg #hobbies #renaissance #lockedin #selfimprovement",
+  "it": "#iceberg #hobby #curiosità #cultura",
+  "tr": "#buzdağı #hobi #kendinigeliştir #bilgi",
+  "hu": "#jéghegy #hobbi #önfejlesztés #érdekességek"
+ },
+ "musique": {
+  "titre": "original sound - 432pa.hp",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "notes": "Déclinaison G2 de dr-024 (1/3 ; passage de 6,4 k en it) : accroche reformulée (« renaissance soul » au lieu de « polymath »), même promesse, loisirs presque tous nouveaux (objets détourés de la banque). Sophia au 2e étage (jamais au 1er). En (source), it, tr, hu ; variantes de couverture différentes par langue. dr-004 (même famille) gardé hors des rattrapages du jour pour éviter l'accroche voisine.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "renaissance soul hobbies",
+    "variante": 3
+   },
+   "it": {
+    "haut": "Iceberg degli hobby",
+    "bas": "da spirito rinascimentale",
+    "variante": 4
+   },
+   "tr": {
+    "haut": "Rönesans ruhlu",
+    "bas": "hobiler buzdağı",
+    "variante": 5
+   },
+   "hu": {
+    "haut": "A reneszánsz lelkek",
+    "bas": "hobbijainak jéghegye",
+    "variante": 6
+   }
+  },
+  {
+   "type": "iceberg",
+   "app": "sophia",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "film photography",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "guitar",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "crosswords",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "journaling",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia every day",
+       "image": "sophia"
+      },
+      {
+       "t": "jigsaw puzzles",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "birdwatching",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "tea tasting",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flute",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "violin",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "star navigation",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "reading runes",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteorite hunting",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "ship models",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "a bit of everything",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "fotografia analogica",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "chitarra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "cruciverba",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "diario",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia ogni giorno",
+       "image": "sophia"
+      },
+      {
+       "t": "puzzle",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "birdwatching",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "degustare tè",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flauto",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "violino",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "navigare con le stelle",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "leggere le rune",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "cercare meteoriti",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "modellini di navi",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "un po' di tutto",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "film fotoğrafçılığı",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitar",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "bulmaca",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "günlük tutmak",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "her gün sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "yapboz",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "kuş gözlemi",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "çay tadımı",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "flüt",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "keman",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "yıldızlarla yön bulma",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "run okumak",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "göktaşı avı",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "gemi maketleri",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "her şeyden biraz",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "analóg fotózás",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "gitár",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "keresztrejtvény",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "naplóírás",
+       "image": "images/objets/carnet.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "kirakós",
+       "image": "images/objets/puzzle.png"
+      },
+      {
+       "t": "madárlesés",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "teakóstolás",
+       "image": "images/objets/tasse-the.png"
+      }
+     ],
+     [
+      {
+       "t": "fuvola",
+       "image": "images/objets/flute.png"
+      },
+      {
+       "t": "hegedű",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "csillagnavigáció",
+       "image": "images/objets/sextant.png"
+      }
+     ],
+     [
+      {
+       "t": "rúnaolvasás",
+       "image": "images/objets/pierre-runique.png"
+      },
+      {
+       "t": "meteoritvadászat",
+       "image": "images/objets/meteorite.png"
+      },
+      {
+       "t": "hajómakettek",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "mindenből egy kicsit",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c177a562-acd6-446d-85bf-4e57ec056ce4"
+}

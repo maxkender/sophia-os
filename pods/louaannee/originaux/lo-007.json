@@ -1,0 +1,273 @@
+{
+  "source_id": "lo-007",
+  "compte": "thatgirlvaultco",
+  "source": {
+    "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7668439420453866759",
+    "vues": 236100,
+    "publie_le": "2026-07-30",
+    "accroche": "healthy snack alternatives"
+  },
+  "type_bleo": "full_test",
+  "titre": "healthy snack alternatives 🍕\n\n#healthyfood #healthyeating #snackideas #healthyswaps #wellness",
+  "langue_source": "en",
+  "musique_titre": "Originalton",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7650515684477045537",
+  "inspirations": [],
+  "notes": "« healthy snack alternatives » de @thatgirlvaultco (236 k vues, 7 slides, 5 reprises) : sur chaque slide, une envie en haut (« pizza ») et son alternative en bas (« bagel pizza »), son texte « Classique » de TikTok au milieu de chaque photo. Images PROPRES sans IA : ses lettres recalées et refaites par retouche par exemples. Couverture : ses deux photos du haut (une femme qui fait des abdos ; son texte et ses émojis sur un buste) remplacées sur l'image propre par la banque de l'OS (kiwis 1ba3c9c0, bol fraises-kiwi 30a522d5), sa référence les garde. Aucune marque lisible, aucune célébrité. Sa couverture disait « healthy alternatives for your cravings », déjà pris par lo-003 : notre accroche est la légende de son post, « healthy snack alternatives ». Slide 6, la DERNIÈRE : la slide Calyra (slide_app), une salade à l'avocat de la banque (0f6480b4) et la vraie capture de Calyra, libellés anglais ; son texte pont sans appli. Full test. Ses slides 3 (pâtes) et 4 (mozzarella sticks) ne sont pas reprises : la retouche laissait des restes de lettres. Sa slide 5 (fries / roasted potatoes) : sa photo du bas remplacée sur l'image propre par la banque (pommes de terre rôties, 644716bb), pour la même raison ; sa référence la garde.",
+  "images": {
+    "images/source/7668439420453866759/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7668439420453866759",
+      "slide": 1
+    },
+    "images/source/7668439420453866759/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7668439420453866759",
+      "slide": 2
+    },
+    "images/source/7668439420453866759/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7668439420453866759",
+      "slide": 5
+    },
+    "images/source/7668439420453866759/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7668439420453866759",
+      "slide": 6
+    },
+    "images/source/7668439420453866759/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7668439420453866759",
+      "slide": 7
+    },
+    "images/banque/kiwis.jpg": {
+      "source": "banque",
+      "banque": "1ba3c9c0-842e-4864-bcd5-fd9969777dca"
+    },
+    "images/banque/bol-fraises-kiwi.jpg": {
+      "source": "banque",
+      "banque": "30a522d5-d3f4-489f-90bb-ba1f859913e3"
+    },
+    "images/banque/salade-avocat.jpg": {
+      "source": "banque",
+      "banque": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
+    },
+    "images/banque/pommes-de-terre-steak.jpg": {
+      "source": "banque",
+      "banque": "644716bb-4674-4798-8aba-e7720a7cfe50"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7668439420453866759/1.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            640
+          ],
+          "src": "images/banque/kiwis.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            640,
+            1080,
+            640
+          ],
+          "src": "images/banque/bol-fraises-kiwi.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "healthy snack alternatives",
+      "legende_banque": "collage of three photos: a white bowl of sliced kiwi, a white bowl of strawberries and kiwi, avocado toast with a yogurt bowl and a cup of tea",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-007/1.jpg",
+      "media_id": "e081cbeb-772a-4071-a43d-410b08321fe3"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7668439420453866759/2.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            440,
+            410,
+            200,
+            108
+          ],
+          "ancien": "pizza"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            360,
+            1298,
+            368,
+            108
+          ],
+          "ancien": "bagel pizza"
+        }
+      ],
+      "texte_overlay": "pizza\nbagel pizza",
+      "legende_banque": "a margherita pizza with basil above two bagel halves topped with tomato sauce, melted cheese and pepperoni",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-007/2.jpg",
+      "media_id": "3d7bbd88-112f-4c0f-ba74-441307c19a0f"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7668439420453866759/5.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            448,
+            418,
+            184,
+            92
+          ],
+          "ancien": "fries"
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            1080,
+            960
+          ],
+          "src": "images/banque/pommes-de-terre-steak.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "fries\nroasted potatoes",
+      "legende_banque": "a bowl of french fries with parsley above a plate of roasted potato wedges with sliced steak and asparagus",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-007/3.jpg",
+      "media_id": "e92c79c3-80dd-49ff-b920-8f871d37d5b5"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7668439420453866759/6.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            392,
+            650,
+            296,
+            84
+          ],
+          "ancien": "ice cream"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            344,
+            1298,
+            392,
+            92
+          ],
+          "ancien": "yogurt with fruit"
+        }
+      ],
+      "texte_overlay": "ice cream\nyogurt with fruit",
+      "legende_banque": "a bowl of vanilla ice cream with a chocolate chip cookie above a bowl of yogurt with strawberries, raspberries and blueberries",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-007/4.jpg",
+      "media_id": "eec87146-af59-46be-8fd3-0c448d52b7e7"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7668439420453866759/7.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            440,
+            466,
+            200,
+            92
+          ],
+          "ancien": "chips"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            408,
+            1418,
+            264,
+            92
+          ],
+          "ancien": "popcorn"
+        }
+      ],
+      "texte_overlay": "chips\npopcorn",
+      "legende_banque": "a bowl of ridged potato chips above a bowl of popcorn",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-007/5.jpg",
+      "media_id": "1437fbfa-82d9-4bd1-852b-1908f41e5827"
+    },
+    {
+      "position": 6,
+      "image": "images/banque/salade-avocat.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: see what's really in your snack",
+      "legende_banque": "a white bowl of green salad with avocado, tomatoes and mozzarella with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-007/6.jpg",
+      "media_id": "416b09bc-a5a8-408d-8f84-7cbad67e172e"
+    }
+  ]
+}

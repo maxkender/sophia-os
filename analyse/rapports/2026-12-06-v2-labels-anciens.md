@@ -1,0 +1,151 @@
+# Analyse du 2026-12-06 : BLEO V2 dans les labels anciens, un jour après
+
+*6 décembre 2026, vers 14 h. Analyste, lecture seule de la base de prod.*
+
+**Données.**
+- Plans du 6/12 : avant V2 (run 69180ded, tiré le 5/12 à 14 h) et V2 (run 756de2d7, celui que minuit a suivi).
+- 7 labels anciens mixtes : smart_girl, alpha_male, alpha_male_yellow, beau_smart_girl, RH, weird_alpha, clean_study.
+- Taux par type de créneau : posts mûrs publiés du 16/11 au 2/12, sans les rappels.
+  - « 10 k » : un contenu qui avait déjà un passage à 10 000 vues au moins 2 jours avant le post.
+  - « Langue neuve » : premier post du contenu dans la langue.
+- Stock de récolte : la définition du tirage V2 (gagnants jamais postés dans la langue ÷ créneaux du label dans la langue). Ici, on ne compte que les gagnants à 10 k.
+
+**Réserve.** Aucun post V2 n'est encore mûr : ceux du 6/12 le seront le 9/12. Les chiffres « attendus » ci-dessous sont des estimations, pas une mesure.
+
+## En bref
+
+1. **Oui, il y a plus de récolte dans les labels anciens.** Dans les 7 labels, le plan V2 du 6/12 donne 392 créneaux à des gagnants à 10 k, contre 174 avant. Les tests passent de 142 à 49. Les gagnants sans 10 k passent de 368 à 190 créneaux.
+   - Posts à 10 k attendus pour 100 créneaux : 4,9 avant, 8,4 en V2 (+70 %).
+   - Mais la plupart des créneaux en plus vont à des 10 k **resservis dans une langue déjà servie** (58 → 220). Ils font 7 % de posts à 10 k, contre 16 % pour un 10 k en langue neuve (116 → 172 créneaux).
+2. **Quatre labels n'ont plus rien à tester : smart_girl, alpha_male, RH et weird_alpha (0 test le 6/12), et clean_study n'en a qu'un.**
+   - Aucun import frais. Les 505 full tests en attente ont été archivés.
+   - Ce matin, les podz ont déposé exactement leur quota de full tests : 2, 2, 2, 2, 1, 1, 1.
+3. **Deux labels n'ont plus rien à tester ET presque plus de récolte : clean_study et RH.**
+   - **clean_study** : 1,7 jour de stock de 10 k en moyenne, moins de 7 jours dans ses 14 langues. Il vit de gagnants sans 10 k (1,8 % à 10 k).
+   - **RH** : 2 à 6 jours de stock en tr, ro, it, el, de et fr, là où sont ses créneaux. Il ressert des 10 k (35 créneaux), mais chez RH, un 10 k resservi ne fait que 3,8 %.
+   - smart_girl et weird_alpha ont plus de 5 semaines de récolte : pas d'urgence.
+   - alpha_male est court en de et tr (4 jours), mais chez lui un 10 k resservi fait 13,2 % : ça tient.
+4. **La cause : les imports sont taris dans ces labels.** Imports valides sur 7 jours : 0 pour clean_study, RH et weird_alpha ; 1 pour alpha_male et beau_smart_girl.
+   - Aucun sujet d'éclaireur ne vise un label ancien depuis 14 jours.
+   - 7 comptes candidats attendent une décision (alpha_male 4 depuis le 28/11, smart_girl 2, clean_study 1).
+5. **Le plan : une échelle à 4 barreaux (§4), à appliquer seulement là où la récolte manque.** Dans l'ordre :
+   - des imports frais (11,4 % en test, RH 32 %) ;
+   - les vieux imports (environ 3 %, deux fois un full test) ;
+   - la récolte d'un label voisin (clean_study ← smart_girl) ;
+   - jamais plus de full tests (0,3 %).
+
+## 1. Ce que V2 a changé dans les labels anciens (plan du 6/12)
+
+| Label | Créneaux avant → V2 | Tests | 10 k langue neuve | 10 k resservis | Sans 10 k | 10 k attendus pour 100 créneaux |
+| --- | --- | --- | --- | --- | --- | --- |
+| alpha_male | 150 → 169 | 23 → 0 | 29 → 43 | 18 → 83 | 74 → 37 | 8,5 → 13,8 |
+| smart_girl | 142 → 128 | 30 → 1 | 30 → 45 | 10 → 50 | 68 → 28 | 6,0 → 9,1 |
+| alpha_male_yellow | 108 → 102 | 30 → 27 | 10 → 20 | 9 → 21 | 59 → 34 | 4,1 → 5,6 |
+| RH | 92 → 82 | 15 → 0 | 19 → 27 | 9 → 35 | 49 → 20 | 4,8 → 7,2 |
+| beau_smart_girl | 80 → 74 | 24 → 20 | 11 → 16 | 5 → 11 | 40 → 27 | 1,7 → 5,0 |
+| weird_alpha | 78 → 47 | 7 → 0 | 14 → 13 | 6 → 15 | 51 → 19 | 2,0 → 3,5 |
+| clean_study | 44 → 40 | 13 → 1 | 3 → 8 | 1 → 5 | 27 → 26 | 2,5 → 5,0 |
+| **7 labels** | **694 → 642** | **142 → 49** | **116 → 172** | **58 → 220** | **368 → 190** | **4,9 → 8,4** |
+
+*Sans 10 k : gagnants sans 10 k et non-gagnants. Les rappels ne sont pas dans les colonnes.*
+
+Pourquoi il y a moins de créneaux :
+- 33 comptes ont été désactivés le 5/12 au soir (P80) ;
+- l'A/B weird_alpha (P78) a ajouté alpha_male à 23 comptes weird_alpha. Une partie de leurs créneaux est donc passée à alpha_male (weird_alpha 78 → 47, alpha_male 150 → 169).
+
+Sur les mêmes 603 comptes, P77 estimait +25 posts à 10 k par jour dans ces labels.
+
+**Taux mesurés par type de créneau** (posts à 10 k, du 16/11 au 2/12) :
+
+| Label | 10 k, langue neuve | 10 k resservi | Sans 10 k | Test d'import | Test de podz |
+| --- | --- | --- | --- | --- | --- |
+| alpha_male | 23,8 % (735) | 13,2 % (228) | 3,6 % | 14,2 % (295) | 0 % (216) |
+| smart_girl | 15,2 % (495) | 6,6 % (183) | 4,2 % | 8,2 % (207) | 0,8 % (260) |
+| RH | 15,1 % (352) | **3,8 % (130)** | 2,5 % | **32,1 % (28)** | 0 % (141) |
+| clean_study | 14,5 % (62) | 0 sur 17 | 1,8 % | 5,0 % (20) | 0,9 % (112) |
+| alpha_male_yellow | 10,4 % (297) | 3,9 % (102) | 1,8 % | 8,2 % (159) | 0 % (212) |
+| beau_smart_girl | 6,3 % (272) | 4,9 % (82) | 0,8 % | 9,8 % (41) | 0,4 % (276) |
+| weird_alpha | 6,1 % (164) | 4,4 % (68) | 0,9 % | 0 sur 3 | 0 % (110) |
+| **7 labels** | **15,6 %** | **7,2 %** | **2,3 %** | **11,4 %** | **0,3 %** |
+
+## 2. Les deux situations
+
+**A. Il reste des imports à tester, mais la récolte est courte : alpha_male_yellow et beau_smart_girl.**
+
+C'est le cas que V2 sait gérer. Les tests vont d'abord dans les langues où la récolte manque :
+- alpha_male_yellow : 4 tests en de, en it et en es (4 à 6 jours de stock), aucun en tr, en ro ni en lt ;
+- beau_smart_girl : 4 tests en it (2 jours de stock), 3 en el. Aucun en tr ni en nl, et c'est voulu : un 10 k trouvé dans ces langues se retrouve mal ailleurs.
+
+Rien à changer. Il faut seulement que les imports continuent d'arriver : alpha_male_yellow en a reçu 73 valides en 7 jours, beau_smart_girl 1.
+
+**B. Plus rien à tester, et une récolte courte : clean_study et RH, et alpha_male dans quelques langues.**
+
+| Label | À tester aujourd'hui | Stock de 10 k (jours) | Langues courtes (moins de 7 jours) | Ce que V2 met à la place |
+| --- | --- | --- | --- | --- |
+| clean_study | 0 import frais ; 5 imports de 30 à 60 jours ; 2 full tests par jour | 1,7 en moyenne | toutes les 14 (es 0, tr, es-419, de et it 1, …) | des gagnants sans 10 k : 26 créneaux sur 40, à 1,8 % |
+| RH | 0 import frais ; 52 de plus de 60 jours ; 1 full test par jour (frein qualité) | 12,4 en moyenne | tr 2, ro 3, it 4, el 5, de 6, fr 6 | 35 créneaux de 10 k resservis, à 3,8 % (it : 5 sur 6, bg : 4 sur 4) |
+| alpha_male | 4 imports de 10 à 30 jours ; 467 de plus de 60 jours ; 2 full tests par jour | 17,9 en moyenne | de 4, tr 4, el 6, hu 6 | des 10 k resservis, à 13,2 % : ça tient |
+| smart_girl | 1 import frais ; 12 imports de 30 à 60 jours ; 68 de plus de 60 jours | 37,7 | el 6 | pas d'urgence |
+| weird_alpha | 1 import de 10 à 30 jours ; 111 de plus de 60 jours | 35,8 | aucune | pas d'urgence |
+
+Dans cette situation, V2 se rabat d'abord sur les 10 k resservis, puis sur les gagnants sans 10 k. Ça marche chez alpha_male (13 %), pas chez RH (3,8 %) ni chez clean_study (1,8 %). Le quota de full tests ne remonte pas au-delà de 2 par jour, et c'est voulu : 0,3 % de posts à 10 k en test.
+
+## 3. Pourquoi plus rien n'arrive : les imports sont taris
+
+Imports reçus dans ces labels (14 jours) :
+
+| Label | Reçus | Valides | Valides sur 7 jours | Dernier import valide |
+| --- | --- | --- | --- | --- |
+| smart_girl | 413 | 103 | 23 | 3/12 |
+| alpha_male_yellow | 314 | 105 | 73 | 4/12 |
+| alpha_male | 113 | 100 | 1 | 1/12 |
+| RH | 35 | 2 | 0 | 27/11 |
+| beau_smart_girl | 34 | 21 | 1 | 30/11 |
+| weird_alpha | 43 | 1 | 0 | 23/11 |
+| clean_study | 6 | 0 | 0 | aucun |
+
+- Depuis V2 (5/12, 17 h), aucun import valide n'est arrivé dans ces 7 labels.
+- Les comptes sources de ces labels sont épuisés.
+- Les éclaireurs n'ont aucun sujet sur ces labels : les 4 derniers sujets (26 au 30/11) portaient sur le fitness, l'adhd, la psychologie et l'éloquence.
+- 7 candidats attendent une décision : alpha_male 4 (depuis le 28/11), smart_girl 2 (4/12), clean_study 1 (2/12).
+
+Le plan du 5/12 (P75) demandait +94 imports par semaine pour RH, +48 pour clean_study et +95 pour alpha_male. Rien n'a encore bougé.
+
+## 4. Le plan : que faire quand un label n'a plus rien à tester et peu de récolte
+
+La règle : on ne déclenche rien tant que le label a au moins 7 jours de stock de 10 k dans une langue. En dessous, on monte l'échelle, barreau par barreau.
+
+| # | Barreau | Rendement | Pour qui | Qui décide | Comment on saura |
+| --- | --- | --- | --- | --- | --- |
+| 0 | V2 tout seul : la part à tester non prise va à la récolte, puis aux 10 k resservis | 7 % pour un 10 k resservi (RH 3,8 %, alpha_male 13 %) | tous | déjà en place | P77, lundi 8/12 et 15/12 |
+| 1 | **Imports frais** : un sujet d'éclaireur par label, et trancher les 7 candidats en attente | 11,4 % en test (RH 32 %, alpha_male 14 %) ; un import qui perce se récolte ensuite à 15 % dans une vingtaine de langues | **RH et clean_study d'abord**, puis alpha_male et weird_alpha | Max (sujets et candidats), éclaireurs | imports valides par semaine et par label (§3) ; tests placés dans le plan |
+| 2 | **Vieux imports**, seulement dans les langues de moins de 7 jours de stock, après les imports frais et les full tests (P79) | 3,5 % de 30 à 60 jours, 2,9 % au-delà : deux fois un full test, et ce qui perce redevient de la récolte | RH (52), clean_study (5), beau_smart_girl (49) ; pas alpha_male, où le resservi fait 13 % | Max (go), moteur : règle du tirage à écrire | % à 10 k de ces tests ; jours de stock de RH en tr, ro, it et el |
+| 3 | **Emprunter la récolte d'un label voisin** : smart_girl sur une partie des comptes clean_study, comme l'A/B weird_alpha + alpha_male (P78) | inconnu : c'est ce que mesure l'A/B (lecture le 22/12) | clean_study : 1,7 jour de 10 k, alors que smart_girl en a 12 à 109 jours dans 11 de ses 14 langues | Max (go) | A/B sur la moitié des 45 comptes clean_study, 14 jours, même requête que `21_ab_weird_alpha.sql` |
+| ✗ | Plus de full tests | 0,3 % de posts à 10 k (1 327 posts de test depuis le 16/11) | personne | — | quota inchangé tant que les full tests restent sous 2 % (P77) |
+
+**Ce que je recommande, dans l'ordre :**
+
+1. **Aujourd'hui : ouvrir deux sujets d'éclaireurs, RH et clean_study.**
+   - Les sujets vont dans la Bible des comptes (`sources_sujets`).
+   - Trancher les 7 candidats en attente.
+   - C'est le seul levier qui crée de nouveaux gagnants.
+   - **Gain attendu :** 20 imports frais par semaine dans RH, c'est 40 posts de test. Ils feraient 5 posts à 10 k au taux moyen (11,4 %), 13 au taux de RH (32 %, mais sur 28 posts seulement). Surtout, chaque import qui perce devient un gagnant à récolter dans une vingtaine de langues, à 15 %.
+2. **Cette semaine : le go sur P79, réduit aux langues de moins de 7 jours de stock.**
+   - Pour RH, ça remplace une partie des 35 créneaux de 10 k resservis (3,8 %) par ses 52 vieux imports.
+   - Le gain du jour est à peu près nul ; le gain des gagnants trouvés, lui, est réel.
+3. **clean_study : décider l'A/B avec smart_girl.**
+   - On peut le décider maintenant, ou attendre la lecture de l'A/B weird_alpha le 22/12.
+   - Attendre veut dire 16 jours de plus à 5 posts à 10 k pour 100 créneaux.
+4. **smart_girl, weird_alpha et alpha_male : rien.**
+   - Ils ont des semaines de récolte, ou un resservi qui marche.
+   - On ne leur ajoute pas de vieux imports.
+5. **Ne pas juger V2 avant le 9/12.** La mesure de lundi 8/12 (P77) ne verra que les posts du 6/12, à moins de 2 jours. La vraie lecture : le 15/12.
+
+## Suivi
+
+- P73 : V2 tourne ; plan du 6/12 vérifié label par label (§1).
+- P75 : rien n'a bougé ; les imports sont taris dans RH, clean_study, weird_alpha et alpha_male (§3).
+- P79 : proposition resserrée aux langues de moins de 7 jours de stock de 10 k (§4).
+- P89 (nouvelle) : l'échelle du §4 pour les labels sans rien à tester et à récolte courte.
+
+Requêtes : celles de ce rapport sont dans `analyse/outils/v2-labels-anciens-2026-12-06/`.

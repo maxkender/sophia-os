@@ -1,0 +1,559 @@
+{
+  "id": "hl-050",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO TEXT LIKE A MAN NOT A BOY. » (3,8 M), « Instead of: / Say: ». Accroche neuve « HOW TO SET BOUNDARIES LIKE A MAN. ». Carte Artura (3) : Henri Rousseau, The Repast of the Lion (The Met 438822), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : Rousseau n'a jamais quitté la France ; ses jungles viennent du Jardin des Plantes et des serres de Paris. Routine du 05/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/rousseau-lion.jpg": {
+      "musee": "The Met",
+      "id": "438822",
+      "titre": "The Repast of the Lion",
+      "artiste": "Henri Rousseau (le Douanier)",
+      "date": "ca. 1907",
+      "url": "https://www.metmuseum.org/art/collection/search/438822"
+    }
+  },
+  "titre": {
+    "en": "How to set boundaries like a man.",
+    "el": "Πώς να βάζεις όρια σαν άντρας.",
+    "es-419": "Cómo poner límites como un hombre.",
+    "it": "Come mettere dei limiti da uomo.",
+    "hu": "Hogyan húzz határokat férfi módjára.",
+    "sr": "Kako da postaviš granice kao muškarac.",
+    "pt-BR": "Como colocar limites como um homem.",
+    "sk": "Ako nastaviť hranice ako chlap.",
+    "es": "Cómo poner límites como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #boundaries ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO SET\nBOUNDARIES\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΒΑΖΕΙΣ\nΟΡΙΑ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO PONER\nLÍMITES\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME METTERE\nDEI LIMITI\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN HÚZZ\nHATÁROKAT\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA\nPOSTAVIŠ GRANICE\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO COLOCAR\nLIMITES\nCOMO UM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO NASTAVIŤ\nHRANICE\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO PONER\nLÍMITES\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's late again.",
+        "paragraphes": [
+          "**Instead of:**\n“It's fine, don't worry.”\n(it isn't)",
+          "**Say:**\n“I'd love it if we kept our times.\nIt matters to me.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν αργεί ξανά.",
+        "paragraphes": [
+          "**Αντί για:**\n«Δεν πειράζει.» (πειράζει)",
+          "**Πες:**\n«Θα ήθελα να κρατάμε τις ώρες μας. Μετράει για μένα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando vuelve a llegar tarde.",
+        "paragraphes": [
+          "**En vez de:**\n“No pasa nada.” (sí pasa)",
+          "**Dile:**\n“Me gustaría que respetáramos los horarios. Me importa.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando è di nuovo in ritardo.",
+        "paragraphes": [
+          "**Invece di:**\n“Tranquilla, figurati.” (non è vero)",
+          "**Dille:**\n“Mi piacerebbe rispettare gli orari. Per me conta.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha megint késik.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Semmi baj.” (de van)",
+          "**Hanem ezt:**\n„Szeretném, ha tartanánk az időpontokat. Fontos nekem.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad opet kasni.",
+        "paragraphes": [
+          "**Umesto:**\n„Nema veze.” (ima)",
+          "**Reci:**\n„Voleo bih da poštujemo dogovoreno vreme. Bitno mi je.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela atrasa de novo.",
+        "paragraphes": [
+          "**Em vez de:**\n“Tudo bem.” (não tá)",
+          "**Diga:**\n“Queria que a gente respeitasse os horários. Isso importa pra mim.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď zase mešká.",
+        "paragraphes": [
+          "**Namiesto:**\n„To je v pohode.“ (nie je)",
+          "**Povedz:**\n„Bol by som rád, keby sme dodržiavali časy. Záleží mi na tom.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando vuelve a llegar tarde.",
+        "paragraphes": [
+          "**En vez de:**\n“No pasa nada.” (sí pasa)",
+          "**Dile:**\n“Me gustaría que respetáramos los horarios. Me importa.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When plans keep changing.",
+        "paragraphes": [
+          "**Instead of:**\n“Whatever works for you.”",
+          "**Say:**\n“Let's pick a day\nand keep it.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν τα σχέδια αλλάζουν συνέχεια.",
+        "paragraphes": [
+          "**Αντί για:**\n«Ό,τι σε βολεύει.»",
+          "**Πες:**\n«Ας διαλέξουμε μια μέρα και ας την κρατήσουμε.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando los planes cambian todo el rato.",
+        "paragraphes": [
+          "**En vez de:**\n“Lo que te quede bien.”",
+          "**Dile:**\n“Elijamos un día y respetémoslo.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando i piani cambiano sempre.",
+        "paragraphes": [
+          "**Invece di:**\n“Come ti va meglio.”",
+          "**Dille:**\n“Scegliamo un giorno e teniamolo.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha folyton változnak a tervek.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Ahogy neked jó.”",
+          "**Hanem ezt:**\n„Válasszunk egy napot, és tartsuk is.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad se planovi stalno menjaju.",
+        "paragraphes": [
+          "**Umesto:**\n„Kako tebi odgovara.”",
+          "**Reci:**\n„Hajde da izaberemo dan i da ga se držimo.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando os planos mudam toda hora.",
+        "paragraphes": [
+          "**Em vez de:**\n“O que for melhor pra você.”",
+          "**Diga:**\n“Vamos escolher um dia e manter.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa plány stále menia.",
+        "paragraphes": [
+          "**Namiesto:**\n„Ako ti to vyhovuje.“",
+          "**Povedz:**\n„Vyberme si deň a dodržme ho.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando los planes cambian todo el rato.",
+        "paragraphes": [
+          "**En vez de:**\n“Lo que mejor te venga.”",
+          "**Dile:**\n“Elijamos un día y respetémoslo.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/rousseau-lion.jpg",
+      "en": {
+        "titre": "When she mocks your hobby.",
+        "avant": [
+          "**Instead of:** “Art? Really?”",
+          "**Say:** “Really. Rousseau painted\njungles without ever\nleaving France.”"
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Όταν κοροϊδεύει το χόμπι σου.",
+        "avant": [
+          "**Αντί για:** «Τέχνη; Σοβαρά;»",
+          "**Πες:** «Σοβαρά. Ο Ρουσό ζωγράφιζε ζούγκλες χωρίς να φύγει ποτέ από τη Γαλλία.»"
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando se burla de tu pasatiempo.",
+        "avant": [
+          "**En vez de:** “¿Arte? ¿En serio?”",
+          "**Dile:** “En serio. Rousseau pintó selvas sin salir nunca de Francia.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Quando prende in giro la tua passione.",
+        "avant": [
+          "**Invece di:** “L'arte? Davvero?”",
+          "**Dille:** “Davvero. Rousseau dipingeva giungle senza mai lasciare la Francia.”"
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Ha kigúnyolja a hobbidat.",
+        "avant": [
+          "**Ne ezt:** „Művészet? Komolyan?”",
+          "**Hanem ezt:** „Komolyan. Rousseau dzsungeleket festett, pedig sosem hagyta el Franciaországot.”"
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Kad ismeva tvoj hobi.",
+        "avant": [
+          "**Umesto:** „Umetnost? Ozbiljno?”",
+          "**Reci:** „Ozbiljno. Ruso je slikao džungle, a nikad nije napustio Francusku.”"
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela zoa seu hobby.",
+        "avant": [
+          "**Em vez de:** “Arte? Sério?”",
+          "**Diga:** “Sério. Rousseau pintava selvas sem nunca sair da França.”"
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "sk": {
+        "titre": "Keď si robí srandu z tvojho koníčka.",
+        "avant": [
+          "**Namiesto:** „Umenie? Vážne?“",
+          "**Povedz:** „Vážne. Rousseau maľoval džungle, hoci nikdy neopustil Francúzsko.“"
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Cuando se burla de tu pasatiempo.",
+        "avant": [
+          "**En vez de:** “¿Arte? ¿En serio?”",
+          "**Dile:** “En serio. Rousseau pintó selvas sin salir nunca de Francia.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When you need time.",
+        "paragraphes": [
+          "**Instead of:**\nGhosting for three days.",
+          "**Say:**\n“I need tonight to myself.\nTalk tomorrow?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν χρειάζεσαι χρόνο.",
+        "paragraphes": [
+          "**Αντί για:**\nΝα εξαφανιστείς για τρεις μέρες.",
+          "**Πες:**\n«Χρειάζομαι το απόψε για μένα. Τα λέμε αύριο;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando necesitas tiempo.",
+        "paragraphes": [
+          "**En vez de:**\nDesaparecer tres días.",
+          "**Dile:**\n“Necesito esta noche para mí. ¿Hablamos mañana?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando ti serve tempo.",
+        "paragraphes": [
+          "**Invece di:**\nSparire per tre giorni.",
+          "**Dille:**\n“Stasera ho bisogno di stare per conto mio. Ci sentiamo domani?”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha időre van szükséged.",
+        "paragraphes": [
+          "**Ne ezt:**\nHárom napra eltűnni.",
+          "**Hanem ezt:**\n„Ma estére egyedül kell lennem. Holnap beszélünk?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad ti treba vremena.",
+        "paragraphes": [
+          "**Umesto:**\nNestati na tri dana.",
+          "**Reci:**\n„Treba mi večeras za sebe. Čujemo se sutra?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando você precisa de tempo.",
+        "paragraphes": [
+          "**Em vez de:**\nSumir por três dias.",
+          "**Diga:**\n“Preciso dessa noite pra mim. Conversamos amanhã?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď potrebuješ čas.",
+        "paragraphes": [
+          "**Namiesto:**\nNa tri dni zmiznúť.",
+          "**Povedz:**\n„Dnes večer potrebujem byť sám. Ozveme sa zajtra?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando necesitas tiempo.",
+        "paragraphes": [
+          "**En vez de:**\nDesaparecer tres días.",
+          "**Dile:**\n“Necesito esta noche para mí. ¿Hablamos mañana?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she raises her voice.",
+        "paragraphes": [
+          "**Instead of:**\nYelling back.",
+          "**Say:**\n“I want to hear you.\nLet's talk when we're calm.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν υψώνει τη φωνή.",
+        "paragraphes": [
+          "**Αντί για:**\nΝα φωνάξεις κι εσύ.",
+          "**Πες:**\n«Θέλω να σε ακούσω. Ας μιλήσουμε όταν ηρεμήσουμε.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando levanta la voz.",
+        "paragraphes": [
+          "**En vez de:**\nGritarle tú también.",
+          "**Dile:**\n“Quiero escucharte. Hablemos cuando estemos tranquilos.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando alza la voce.",
+        "paragraphes": [
+          "**Invece di:**\nUrlare anche tu.",
+          "**Dille:**\n“Voglio ascoltarti. Parliamone quando siamo calmi.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha felemeli a hangját.",
+        "paragraphes": [
+          "**Ne ezt:**\nVisszakiabálni.",
+          "**Hanem ezt:**\n„Hallani akarlak. Beszéljük meg, ha megnyugodtunk.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad podigne glas.",
+        "paragraphes": [
+          "**Umesto:**\nVikati i ti.",
+          "**Reci:**\n„Želim da te čujem. Pričajmo kad se smirimo.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela levanta a voz.",
+        "paragraphes": [
+          "**Em vez de:**\nGritar de volta.",
+          "**Diga:**\n“Quero te ouvir. Vamos conversar quando estivermos calmos.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď zvýši hlas.",
+        "paragraphes": [
+          "**Namiesto:**\nKričať späť.",
+          "**Povedz:**\n„Chcem ťa počuť. Porozprávajme sa, keď sa upokojíme.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando levanta la voz.",
+        "paragraphes": [
+          "**En vez de:**\nGritarle tú también.",
+          "**Dile:**\n“Quiero escucharte. Hablemos cuando estemos tranquilos.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Boundaries aren't walls.\nThey show her who you are.",
+          "**A boy swallows it.**\n**A man says it kindly.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Τα όρια δεν είναι τείχη. Της δείχνουν ποιος είσαι.",
+          "**Το αγόρι το καταπίνει.**\n**Ο άντρας το λέει ευγενικά.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Los límites no son muros. Le muestran quién eres.",
+          "**Un niño se lo traga.**\n**Un hombre lo dice con amabilidad.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "I limiti non sono muri. Le mostrano chi sei.",
+          "**Un ragazzino se lo tiene dentro.**\n**Un uomo lo dice con gentilezza.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A határok nem falak. Megmutatják, ki vagy.",
+          "**A kisfiú lenyeli.**\n**A férfi kedvesen kimondja.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Granice nisu zidovi. Pokazuju joj ko si.",
+          "**Dečak proguta.**\n**Muškarac kaže ljubazno.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Limites não são muros. Mostram quem você é.",
+          "**O garoto engole.**\n**O homem fala com gentileza.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Hranice nie sú múry. Ukazujú jej, kto si.",
+          "**Chlapec to prehltne.**\n**Muž to povie láskavo.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Los límites no son muros. Le muestran quién eres.",
+          "**Un niño se lo traga.**\n**Un hombre lo dice con amabilidad.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

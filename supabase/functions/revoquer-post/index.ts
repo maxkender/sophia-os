@@ -24,6 +24,7 @@ const VERROU_RECHARGE_MS = 3 * 60_000;
  * et la MÊME date.
  *
  *   Admin  : { postId } → { ok, newPostId }
+ *            { postId, sans_rejet: true } (support, 05/12) : remplacé sans rejeter le slideshow (comme une recharge).
  *   Poster : { postId } → { ok, newPostId, recharges_createur, restantes }
  *            — max 2 recharges, uniquement si non publié.
  *
@@ -177,7 +178,9 @@ Deno.serve(async (request) => {
     // de toute la flotte, toutes langues, définitivement — c'est ce qui vidait
     // les pools (243 slideshows perdus ainsi). Seule une révocation admin
     // condamne le contenu.
-    const estRechargeCreateur = acces.role === "poster";
+    // 05/12 (support, actions) : un remplacement demandé par le support (son indisponible, lien cassé : `sans_rejet`)
+    // n'est pas un verdict sur le slideshow non plus : il ne le rejette pas pour toute la flotte.
+    const estRechargeCreateur = acces.role === "poster" || body?.sans_rejet === true;
     const raisonRejet = estRechargeCreateur
       ? "Rechargé par le créateur : slideshow buggé (texte décalé / incohérent)"
       : "Révoqué à la main : incohérent / non intégrable pour Sophia";

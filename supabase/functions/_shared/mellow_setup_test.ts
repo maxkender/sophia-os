@@ -27,3 +27,8 @@ Deno.test("03/12 : la traduction garde {email}, {ligne}, my.mellow.io, les marqu
   assert(!pas.includes("my.mellow.io"), pas);
   assert(valeurs.includes("{email}"));
 });
+
+Deno.test("05/12 : l'excuse ne promet plus de bonus de performance", () => {
+  assert(!/performance|eligible/i.test(TEXTES_MELLOW_SETUP_EN.excuse));
+  assert(TEXTES_MELLOW_SETUP_EN.excuse.endsWith("kept and paid on Mellow."));
+});

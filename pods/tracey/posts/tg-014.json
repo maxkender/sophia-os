@@ -11,7 +11,10 @@
   "hu": "10/10 kreatív hobbi, ami tényleg működik, ha adhd-s vagy",
   "it": "10/10 hobby creativi che funzionano se hai l'adhd",
   "pt-BR": "10/10 hobbies criativos que funcionam de verdade se você tem tdah",
-  "sr": "10/10 kreativnih hobija koji stvarno pomažu ako imaš adhd"
+  "sr": "10/10 kreativnih hobija koji stvarno pomažu ako imaš adhd",
+  "cs": "10/10 kreativních koníčků, co fakt fungují s adhd",
+  "lv": "10/10 radoši hobiji, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan yaratıcı hobiler"
  },
  "legendes": {
   "en": "#adhd #hobbies #creative #focus #brain",
@@ -23,7 +26,10 @@
   "hu": "#adhd #hobbi #kreatív #fókusz #agy",
   "it": "#adhd #hobby #creativita #concentrazione #cervello",
   "pt-BR": "#tdah #hobbies #criatividade #foco #cerebro",
-  "sr": "#adhd #hobi #kreativno #fokus #mozak"
+  "sr": "#adhd #hobi #kreativno #fokus #mozak",
+  "cs": "#adhd #konicky #kreativita #fokus #mozek",
+  "lv": "#adhd #hobiji #radošums #fokuss #smadzenes",
+  "tr": "#dehb #hobiler #yaratıcılık #odak #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +83,18 @@
    "sr": {
     "titre": "10/10 kreativnih hobija koji\nstvarno pomažu ako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 kreativních koníčků,\nco fakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 radoši hobiji, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten işe\nyarayan yaratıcı hobiler",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -164,6 +182,30 @@
      "svaki bod je sitan i gledaš kako slika raste, pa rasut mozak uvek zna _šta je sledeće_"
     ],
     "chute": "đerđef, igla i jeftina šema"
+   },
+   "cs": {
+    "nom": "vyšívání",
+    "accroche": "jedna _malá květina_ po druhé",
+    "colonne": [
+     "každý steh je drobný a vidíš, jak obrázek roste, takže roztěkaný mozek vždy ví, _co dál_"
+    ],
+    "chute": "rámeček, jehla a levná předloha"
+   },
+   "lv": {
+    "nom": "izšūšana",
+    "accroche": "pa vienam _mazam ziedam_",
+    "colonne": [
+     "katrs dūriens ir sīks, un tu redzi, kā aug attēls, tāpēc izklaidīgas smadzenes vienmēr zina, _kas tālāk_"
+    ],
+    "chute": "stīpa, adata un lēts raksts"
+   },
+   "tr": {
+    "nom": "nakış",
+    "accroche": "her seferinde _küçük bir çiçek_",
+    "colonne": [
+     "her ilmek minicik ve resmin büyüdüğünü görürsün, dağınık bir beyin hep _sırada ne var_ bilir"
+    ],
+    "chute": "bir kasnak, bir iğne ve ucuz bir desen"
    }
   },
   {
@@ -261,6 +303,33 @@
      "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
     ],
     "chute": "izaberi jednu sliku i precrtaj jedan detalj"
+   },
+   "cs": {
+    "nom": "učit se dívat na umění",
+    "accroche": "kraď nápady _starým mistrům_",
+    "colonne": [
+     "když se pozorně díváš, jak malíř pracoval se světlem a barvou, tvoje projekty dostanou _nové nápady_",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "vyber obraz a okopíruj jeden detail"
+   },
+   "lv": {
+    "nom": "mācīties skatīties mākslu",
+    "accroche": "aizņemies idejas no _vecajiem meistariem_",
+    "colonne": [
+     "rūpīgi aplūkojot, kā gleznotājs izmantoja gaismu un krāsu, tavi projekti iegūst _jaunas idejas_",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "izvēlies gleznu un nokopē vienu detaļu"
+   },
+   "tr": {
+    "nom": "sanata bakmayı öğrenmek",
+    "accroche": "_eski ustalardan_ fikir çal",
+    "colonne": [
+     "bir ressamın ışık ve rengi nasıl kullandığına yakından bakmak kendi projelerine _yeni fikirler_ verir",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir tablo seç ve bir detayını kopyala"
    }
   },
   {
@@ -348,6 +417,30 @@
      "svaki pregib je jasan korak, a za deset minuta držiš nešto što si _napravio_"
     ],
     "chute": "počni sa papirnim ždralom"
+   },
+   "cs": {
+    "nom": "origami",
+    "accroche": "jeden papír, _bez lepidla_, _bez nepořádku_",
+    "colonne": [
+     "každý přehyb je jasný krok a za deset minut držíš něco, co jsi _vyrobil_"
+    ],
+    "chute": "začni papírovým jeřábem"
+   },
+   "lv": {
+    "nom": "origami",
+    "accroche": "viena lapa, _bez līmes_, _bez netīrības_",
+    "colonne": [
+     "katrs locījums ir skaidrs solis, un desmit minūtēs tu turi rokās kaut ko, ko esi _izveidojis_"
+    ],
+    "chute": "sāc ar papīra dzērvi"
+   },
+   "tr": {
+    "nom": "origami",
+    "accroche": "tek kâğıt, _yapıştırıcı yok_, _dağınıklık yok_",
+    "colonne": [
+     "her katlama net bir adım ve on dakikada elinde _yaptığın_ bir şey olur"
+    ],
+    "chute": "bir kâğıt turnayla başla"
    }
   },
   {
@@ -568,6 +661,30 @@
      "kratko je, radiš rukama, lepo miriše i dobiješ nešto što _stvarno koristiš_ sutradan"
     ],
     "chute": "komplet sa voskom, fitiljima i teglama je dovoljan"
+   },
+   "cs": {
+    "nom": "výroba svíček",
+    "accroche": "rozpustit, nalít, počkat, _hotovo_",
+    "colonne": [
+     "je to krátké, manuální a voní to, a druhý den máš něco, co _opravdu použiješ_"
+    ],
+    "chute": "stačí sada s voskem, knoty a sklenicemi"
+   },
+   "lv": {
+    "nom": "sveču liešana",
+    "accroche": "izkausē, ielej, pagaidi, _gatavs_",
+    "colonne": [
+     "tas ir īsi, ar rokām un labi smaržo, un nākamajā dienā tev ir kaut kas, ko _tiešām vari izmantot_"
+    ],
+    "chute": "pietiek ar komplektu ar vasku, dakts un burciņām"
+   },
+   "tr": {
+    "nom": "mum yapımı",
+    "accroche": "erit, dök, bekle, _bitti_",
+    "colonne": [
+     "kısa, elle yapılan ve güzel kokan bir iş, ertesi gün _gerçekten kullanabileceğin_ bir şey elde edersin"
+    ],
+    "chute": "balmumu, fitil ve kavanozlu bir set yeter"
    }
   }
  ]

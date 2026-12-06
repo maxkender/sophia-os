@@ -190,6 +190,7 @@ export function AdminLayout() {
           title: t("navSection.bleo"),
           items: [
             { to: "/admin/bleo", label: t("nav.bleo"), icon: Radar, description: t("navDesc.bleo") },
+            { to: "/admin/bleo/tableau", label: t("nav.bleoTableau"), icon: Gauge, description: t("navDesc.bleoTableau") },
             { to: "/admin/bleo/plan", label: t("nav.bleoPlan"), icon: Shuffle, description: t("navDesc.bleoPlan") },
             {
               to: "/admin/bleo/familles",

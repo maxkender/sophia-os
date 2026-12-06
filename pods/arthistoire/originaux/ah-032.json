@@ -1,0 +1,62 @@
+{
+  "source_id": "ah-032",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "d1aeca0f-a8b2-44b7-aa2d-f01c6ab5c657",
+  "titre": "Le peintre te regarde, le roi et la reine sont dans le miroir. Et Velázquez s'est peint avec une croix qu'il n'avait pas encore. 👑 #art #histoire #peinture #velazquez",
+  "musique_titre": "Einaudi: Experience",
+  "musique_url": "https://www.tiktok.com/music/einaudi-experience-6749405407854200834",
+  "inspirations": [
+    "d1aeca0f-a8b2-44b7-aa2d-f01c6ab5c657"
+  ],
+  "notes": "Déclinaison G1 de « tu crois regarder ce tableau » (parent d1aeca0f, @glacis1, fr), accroche mot pour mot. Nouvel angle : qui est qui, et la vie du tableau. Images : celles du parent (seules images de Las Meninas dans la banque), sans l'image au logo (3cff5dc0) ni celle aux cercles (132656a6), ni le Picasso (502c12f6). Tableau : Las Meninas, Velázquez, 1656, Prado (pas au Met). Faits (Wikipédia en « Las Meninas », lu le 5/12) : l'infante Marguerite-Thérèse, 5 ans, entourée de ses demoiselles d'honneur, d'une duègne, d'un garde, de deux nains et d'un chien ; une ménine lui offre à boire dans une tasse rouge ; le nain Nicolás Pertusato réveille du pied un mâtin endormi ; le miroir du fond reflète le roi et la reine ; au fond, José Nieto, chambellan de la reine, s'arrête sur les marches ; sur la poitrine du peintre, la croix rouge de l'ordre de Santiago, qu'il ne reçut qu'en 1659, trois ans après le tableau ; abîmé par l'incendie de l'Alcázar en 1734 ; au Prado depuis sa fondation en 1819.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "98b98d61",
+      "texte_overlay": "Tu crois regarder ce tableau",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "4052f9cd",
+      "texte_overlay": "Au centre, l'infante Marguerite-Thérèse.\nElle a 5 ans.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f3defcf9",
+      "texte_overlay": "Une demoiselle d'honneur\nlui offre à boire\ndans une petite tasse rouge.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a5a4244a",
+      "texte_overlay": "Le peintre, Velázquez, s'est peint lui-même.\nSur sa poitrine, une croix rouge.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "6dae827f",
+      "texte_overlay": "Il ne l'a reçue qu'en 1659,\ntrois ans après le tableau.\nElle a été ajoutée plus tard.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "62f1841c",
+      "texte_overlay": "Au fond, un homme s'arrête\nsur les marches :\nle chambellan de la reine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "d8d4ff7d",
+      "texte_overlay": "En 1734, le palais brûle.\nLe tableau est sauvé, mais abîmé.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "809deeb5",
+      "texte_overlay": "Les Ménines\nDiego Velázquez\n1656",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7621292061890776342/8.jpg"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+ "id": "at-045",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7707033912911924510",
+  "vues": 20000,
+  "publie_le": "2026-11-11",
+  "accroche": "what to eat after a run / and what to skip"
+ },
+ "titre": {
+  "en": "after-run food do and don’ts",
+  "fr": "manger après courir : les do & don’ts",
+  "de": "essen nach dem lauf: die do & don’ts",
+  "it": "mangiare dopo la corsa: i do & don’ts",
+  "es-419": "comida post-running: los do & don’ts",
+  "hu": "evés futás után: a do & don’ts",
+  "ro": "mâncare după alergare: do & don’ts",
+  "tr": "koşu sonrası beslenme: do & don’ts",
+  "el": "φαγητό μετά το τρέξιμο: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #recovery #runningnutrition #girlswhorun #runningtips",
+  "fr": "#courseapied #recup #nutrition #running #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Original tiré de leur « what to eat after a run » (@katrina.run, 20 k), en do & don'ts au format de leur tube, style `objets`. Objets neufs : lait-chocolat, oeufs, bol-riz-poulet, fruits-rouges, bonbons, barre ; couverture : coureuse-profil-1. Carte Calyra au milieu des « Do » de la slide 3 (le repas d'après). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). BLEO V2 : quota de full tests à 0 ce jour, donc deux originaux sourcés. Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "after-run food\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "manger après courir :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "essen nach dem lauf:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "mangiare dopo la corsa:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "comida post-running:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "evés futás után:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "mâncare după alergare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "koşu sonrası beslenme:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "φαγητό μετά το τρέξιμο:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/lait-chocolat.png",
+    "images/objets/yaourt.png",
+    "images/objets/banane.png"
+   ],
+   "dont": [
+    "images/objets/canette.png",
+    "images/objets/burger.png"
+   ],
+   "en": {
+    "titre": "the first hour",
+    "do": [
+     "chocolate\nmilk",
+     "greek yogurt",
+     "a banana"
+    ],
+    "dont": [
+     "energy drinks",
+     "a burger\nand fries"
+    ]
+   },
+   "fr": {
+    "titre": "la première heure",
+    "do": [
+     "un lait\nchocolaté",
+     "un yaourt grec",
+     "une banane"
+    ],
+    "dont": [
+     "les boissons\nénergisantes",
+     "burger-frites"
+    ]
+   },
+   "de": {
+    "titre": "die erste stunde",
+    "do": [
+     "kakao",
+     "griechischer\njoghurt",
+     "eine banane"
+    ],
+    "dont": [
+     "energydrinks",
+     "burger\nmit pommes"
+    ]
+   },
+   "it": {
+    "titre": "la prima ora",
+    "do": [
+     "latte\nal cacao",
+     "yogurt greco",
+     "una banana"
+    ],
+    "dont": [
+     "energy drink",
+     "burger\ne patatine"
+    ]
+   },
+   "es-419": {
+    "titre": "la primera hora",
+    "do": [
+     "leche\ncon chocolate",
+     "yogur griego",
+     "un plátano"
+    ],
+    "dont": [
+     "bebidas\nenergéticas",
+     "hamburguesa\ny papas"
+    ]
+   },
+   "hu": {
+    "titre": "az első óra",
+    "do": [
+     "kakaós tej",
+     "görög joghurt",
+     "egy banán"
+    ],
+    "dont": [
+     "energiaital",
+     "burger\nés krumpli"
+    ]
+   },
+   "ro": {
+    "titre": "prima oră",
+    "do": [
+     "lapte\ncu cacao",
+     "iaurt grecesc",
+     "o banană"
+    ],
+    "dont": [
+     "energizante",
+     "burger\ncu cartofi"
+    ]
+   },
+   "tr": {
+    "titre": "ilk saat",
+    "do": [
+     "kakaolu süt",
+     "yunan yoğurdu",
+     "bir muz"
+    ],
+    "dont": [
+     "enerji içeceği",
+     "burger\nve patates"
+    ]
+   },
+   "el": {
+    "titre": "η πρώτη ώρα",
+    "do": [
+     "γάλα\nκακάο",
+     "στραγγιστό\nγιαούρτι",
+     "μια μπανάνα"
+    ],
+    "dont": [
+     "ενεργειακά\nποτά",
+     "burger\nμε πατάτες"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bol-riz-poulet.png",
+    "calyra",
+    "images/objets/oeufs.png"
+   ],
+   "dont": [
+    "images/objets/barre.png",
+    "images/objets/bonbons.png"
+   ],
+   "en": {
+    "titre": "the next meal",
+    "do": [
+     "rice and\nchicken",
+     "your macros in\nthe calyra app",
+     "boiled eggs"
+    ],
+    "dont": [
+     "just a\nprotein bar",
+     "a bag\nof candy"
+    ]
+   },
+   "fr": {
+    "titre": "le repas d’après",
+    "do": [
+     "riz\net poulet",
+     "tes macros via\nl’appli calyra",
+     "des œufs durs"
+    ],
+    "dont": [
+     "juste une\nbarre protéine",
+     "un paquet\nde bonbons"
+    ]
+   },
+   "de": {
+    "titre": "die nächste mahlzeit",
+    "do": [
+     "reis\nmit hähnchen",
+     "makros in der\ncalyra-app",
+     "gekochte eier"
+    ],
+    "dont": [
+     "nur ein\nproteinriegel",
+     "eine tüte\ngummibärchen"
+    ]
+   },
+   "it": {
+    "titre": "il pasto dopo",
+    "do": [
+     "riso\ne pollo",
+     "i tuoi macro\nnell’app calyra",
+     "uova sode"
+    ],
+    "dont": [
+     "solo una\nbarretta",
+     "un sacchetto\ndi caramelle"
+    ]
+   },
+   "es-419": {
+    "titre": "la siguiente comida",
+    "do": [
+     "arroz\ncon pollo",
+     "tus macros en\nla app calyra",
+     "huevo cocido"
+    ],
+    "dont": [
+     "solo una barra\nde proteína",
+     "una bolsa\nde gomitas"
+    ]
+   },
+   "hu": {
+    "titre": "a következő étkezés",
+    "do": [
+     "rizs\ncsirkével",
+     "makrók a\ncalyra\nalkalmazásban",
+     "főtt tojás"
+    ],
+    "dont": [
+     "csak egy\nfehérjeszelet",
+     "egy zacskó\ngumicukor"
+    ]
+   },
+   "ro": {
+    "titre": "masa următoare",
+    "do": [
+     "orez\ncu pui",
+     "macro-urile în\naplicația\ncalyra",
+     "ouă fierte"
+    ],
+    "dont": [
+     "doar un baton\nproteic",
+     "o pungă\nde jeleuri"
+    ]
+   },
+   "tr": {
+    "titre": "sonraki öğün",
+    "do": [
+     "pilav\nve tavuk",
+     "makrolar\ncalyra\nuygulamasında",
+     "haşlanmış\nyumurta"
+    ],
+    "dont": [
+     "sadece bir\nprotein bar",
+     "bir paket\nşeker"
+    ]
+   },
+   "el": {
+    "titre": "το επόμενο γεύμα",
+    "do": [
+     "ρύζι\nμε κοτόπουλο",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "βραστά αυγά"
+    ],
+    "dont": [
+     "μόνο μια\nprotein bar",
+     "ένα σακουλάκι\nζελεδάκια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/fruits-rouges.png",
+    "images/objets/gourde.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/vin.png",
+    "images/objets/cafes.png"
+   ],
+   "en": {
+    "titre": "the evening",
+    "do": [
+     "a bowl\nof berries",
+     "water\nall evening",
+     "an early night"
+    ],
+    "dont": [
+     "a glass\nof wine",
+     "a sugary latte"
+    ]
+   },
+   "fr": {
+    "titre": "le soir",
+    "do": [
+     "des fruits\nrouges",
+     "de l’eau\nle soir",
+     "au lit tôt"
+    ],
+    "dont": [
+     "un verre\nde vin",
+     "un latte\nsucré"
+    ]
+   },
+   "de": {
+    "titre": "der abend",
+    "do": [
+     "eine schale\nbeeren",
+     "wasser\nam abend",
+     "früh ins bett"
+    ],
+    "dont": [
+     "ein glas wein",
+     "süßer latte"
+    ]
+   },
+   "it": {
+    "titre": "la sera",
+    "do": [
+     "frutti rossi",
+     "acqua\nla sera",
+     "a letto presto"
+    ],
+    "dont": [
+     "un bicchiere\ndi vino",
+     "latte\nzuccherato"
+    ]
+   },
+   "es-419": {
+    "titre": "la noche",
+    "do": [
+     "un tazón\nde moras",
+     "agua\nen la noche",
+     "dormir\ntemprano"
+    ],
+    "dont": [
+     "una copa\nde vino",
+     "un latte\nazucarado"
+    ]
+   },
+   "hu": {
+    "titre": "az este",
+    "do": [
+     "bogyós\ngyümölcsök",
+     "víz\negész este",
+     "korai lefekvés"
+    ],
+    "dont": [
+     "egy pohár bor",
+     "cukros latte"
+    ]
+   },
+   "ro": {
+    "titre": "seara",
+    "do": [
+     "fructe\nde pădure",
+     "apă\ntoată seara",
+     "culcare\ndevreme"
+    ],
+    "dont": [
+     "un pahar\nde vin",
+     "latte\ncu zahăr"
+    ]
+   },
+   "tr": {
+    "titre": "akşam",
+    "do": [
+     "bir kase\norman meyvesi",
+     "akşam boyu\nsu",
+     "erken uyku"
+    ],
+    "dont": [
+     "bir kadeh\nşarap",
+     "şekerli latte"
+    ]
+   },
+   "el": {
+    "titre": "το βράδυ",
+    "do": [
+     "ένα μπολ\nμούρα",
+     "νερό\nόλο το βράδυ",
+     "νωρίς ύπνος"
+    ],
+    "dont": [
+     "ένα ποτήρι\nκρασί",
+     "γλυκό latte"
+    ]
+   }
+  }
+ ]
+}

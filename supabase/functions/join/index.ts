@@ -53,6 +53,7 @@
  * Bienvenue d'une fiche créée par Join avec un lien « Set my password » : 2 WhatsApp, account_ready avec ce lien
  * (clé join_acces_lien:<candidature>), puis welcome_start (clé welcome:<posteur>) s'il y a un @ de l'OS.
  */
+import { SLACK_V2 } from "../_shared/whatsapp_modeles_v2.ts";
 import { corsHeaders, estSecretCron, json, serviceClient } from "../_shared/supabase.ts";
 import { lienMotDePasse } from "../_shared/lien_mot_de_passe.ts";
 import { envoyerWhatsApp, lireModeWhatsApp, modelesApprouves, numeroBloque } from "../_shared/whatsapp_envoi.ts";
@@ -1734,8 +1735,23 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
   return erreur("action inconnue", 404);
 }
 
+/** 05/12 : le lien d'invitation Slack du réglage slack_lien_invitation (secours : SLACK_V2), en redirection 302. */
+async function redirectionSlack(): Promise<Response> {
+  let lien = SLACK_V2;
+  try {
+    const { data } = await serviceClient().from("reglages").select("valeur").eq("cle", "slack_lien_invitation").maybeSingle();
+    const v = typeof data?.valeur === "string" ? data.valeur.trim() : "";
+    if (/^https:\/\/join\.slack\.com\//.test(v)) lien = v;
+  } catch (e) {
+    console.error("join slack", e instanceof Error ? e.message : String(e));
+  }
+  return new Response(null, { status: 302, headers: { location: lien, "cache-control": "no-store" } });
+}
+
 Deno.serve(async (request) => {
   if (request.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
+  // 05/12 : /slack (vercel.json) : redirige vers le lien d'invitation Slack du réglage (un lien expiré se change là).
+  if (request.method === "GET" && new URL(request.url).searchParams.has("slack")) return await redirectionSlack();
   if (request.method !== "POST") return erreur("POST attendu", 405);
   let b: Corps;
   try {

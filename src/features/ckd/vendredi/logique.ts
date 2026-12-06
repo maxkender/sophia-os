@@ -36,6 +36,7 @@ export const LIBELLE_DRAPEAU: Record<string, string> = {
   ventre_mou: "ventre mou",
   poste_sans_lien: "posté sans lien",
   liens_non_colles: "liens non collés",
+  us: "🇺🇸 américain : ta décision",
 };
 
 /** Le choix de la page samedi qui correspond à la décision du moteur (les deux pages montrent la même chose). */
@@ -43,7 +44,9 @@ export function choixSamediDuMoteur(d: DecisionVendredi): "kill" | "kill_np" | "
   return d === "kill_pay" ? "kill" : d;
 }
 
-export type FiltreVendredi = "a_voir" | "kills" | "pas_sur" | "tout";
+export type FiltreVendredi = "a_voir" | "kills" | "pas_sur" | "us" | "tout";
+
+const estUs = (l: LigneVendredi) => (l.drapeaux ?? []).includes("us");
 
 /** « À voir » : tout sauf « rien à signaler » (une ligne décidée par Max ou exécutée reste visible). */
 export function filtrerVendredi(lignes: readonly LigneVendredi[], f: FiltreVendredi): LigneVendredi[] {
@@ -52,10 +55,12 @@ export function filtrerVendredi(lignes: readonly LigneVendredi[], f: FiltreVendr
       return lignes.filter((l) => l.decision_finale === "kill_pay" || l.decision_finale === "kill_np");
     case "pas_sur":
       return lignes.filter((l) => l.categorie === "pas_sur");
+    case "us":
+      return lignes.filter(estUs);
     case "tout":
       return [...lignes];
     default:
-      return lignes.filter((l) => l.categorie !== "ok" || l.decision_max !== null || l.execution_statut !== null);
+      return lignes.filter((l) => l.categorie !== "ok" || estUs(l) || l.decision_max !== null || l.execution_statut !== null);
   }
 }
 
@@ -70,6 +75,8 @@ export function compterVendredi(lignes: readonly LigneVendredi[]) {
     pas_sur: ex.filter((l) => l.categorie === "pas_sur").length,
     inactifs: lignes.filter((l) => l.categorie === "inactif").length,
     executes: lignes.filter((l) => l.execution_statut === "fait").length,
+    us: ex.filter(estUs).length,
+    us_sans_decision: ex.filter((l) => estUs(l) && l.decision_max === null).length,
   };
 }
 

@@ -1,0 +1,811 @@
+{
+  "id": "rt-047",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "prehistoric life that sounds made up",
+    "it": "creature preistoriche che sembrano inventate",
+    "fr": "une préhistoire qui a l'air inventée",
+    "hu": "őskori lények, amik kitaláltnak tűnnek",
+    "ro": "viață preistorică ce sună inventat",
+    "sv": "förhistoriskt liv som låter påhittat",
+    "de": "urzeit-tiere, die total erfunden klingen",
+    "tr": "uydurma gibi duran tarih öncesi canlılar"
+  },
+  "legendes": {
+    "en": "long before us, the planet was ruled by creatures that sound completely invented. they weren't.\n\ndinosaurs worth knowing, life before the dinosaurs, ice age giants, ancient seas, and how we know any of it.\n\npick one and look up how big it really was.\n\nsave this for ur next museum trip.\n\n#dinosaurs #prehistoric #science #curiosity #studytok",
+    "it": "molto prima di noi, il pianeta era dominato da creature che sembrano completamente inventate. non lo erano.\n\ndinosauri da conoscere, la vita prima dei dinosauri, i giganti dell'era glaciale, i mari antichi e come facciamo a saperlo.\n\nscegline uno e scopri quanto era grande davvero.\n\nsalvalo per la tua prossima visita al museo.\n\n#dinosaurs #prehistoric #science #curiosity #studytok #dinosauri #scienza #perte",
+    "fr": "bien avant nous, la planète était dominée par des créatures qui ont l'air complètement inventées. elles l'étaient pas.\n\ndes dinosaures à connaître, la vie avant les dinosaures, les géants de l'ère glaciaire, les mers anciennes, et comment on sait tout ça.\n\nchoisis-en un et regarde quelle taille il faisait vraiment.\n\nenregistre ça pour ta prochaine sortie au musée.\n\n#dinosaures #prehistoire #sciences #studytok #learning",
+    "hu": "jóval előttünk olyan lények uralták a bolygót, amik teljesen kitaláltnak hangzanak. pedig nem azok.\n\ndinoszauruszok, akiket érdemes ismerni, élet a dinoszauruszok előtt, a jégkorszak óriásai, ősi tengerek, és hogy honnan tudunk erről egyáltalán.\n\nválassz egyet, és nézz utána, mekkora volt valójában.\n\nmentsd el a következő múzeumlátogatásodra.\n\n#dinoszauruszok #őskor #magyartiktok #studytok #learning",
+    "ro": "cu mult înaintea noastră, planeta era condusă de creaturi care sună complet inventate. nu erau.\n\ndinozauri care merită știuți, viața dinaintea dinozaurilor, giganții erei glaciare, mări străvechi și cum știm toate astea.\n\nalege unul și caută cât de mare era de fapt.\n\nsalvează asta pt următoarea vizită la muzeu.\n\n#studytok #learning #dinozauri #stiinta #romania",
+    "sv": "långt före oss styrdes planeten av varelser som låter helt påhittade. det var de inte.\n\ndinosaurier värda att känna till, liv före dinosaurierna, istidens jättar, urtidens hav och hur vi vet något av det.\n\nvälj en och kolla upp hur stor den faktiskt var.\n\nspara det här till nästa museibesök.\n\n#dinosaurier #förhistoria #learning #studytok #fördig",
+    "de": "lange vor uns wurde der planet von wesen beherrscht, die komplett ausgedacht klingen. waren sie aber nicht.\n\ndinosaurier, die man kennen sollte, leben vor den dinosauriern, riesen der eiszeit, urzeitliche meere und woher wir das alles wissen.\n\nsuch dir eins aus und schau nach, wie groß es wirklich war.\n\nspeicher dir das für deinen nächsten museumsbesuch.\n\n#studytok #learning #dinosaurier #urzeit #allgemeinwissen",
+    "tr": "bizden çok önce gezegeni, tamamen uydurulmuş gibi duran yaratıklar yönetiyordu. uydurma değillerdi.\n\nbilinmesi gereken dinozorlar, dinozorlardan önceki hayat, buzul çağı devleri, antik denizler ve bunları nereden bildiğimiz.\n\nbirini seç ve gerçekte ne kadar büyük olduğuna bak.\n\nbir sonraki müze gezin için kaydet.\n\n#studytok #learning #dinozorlar #bilim #keşfet"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/os-dinosaure.jpg": "9821836f-23dd-4a1e-8a6e-e76e4cd5e737",
+    "images/banque/empreinte-fossile.jpg": "c1a3901c-6cd0-4432-9624-4bff71d2a02d"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Espèces et notions réelles de paléontologie, vérifiées ; aucune reprise de rt-041 (Cambrien, trilobites, ammonites, Mary Anning), rien de sanglant. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : patte fossile géante dans un musée (9821836f, visiteuse de dos, cadrée loin du cartel), empreinte fossile et main (c1a3901c), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/os-dinosaure.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.3
+          }
+        },
+        {
+          "image": "images/banque/empreinte-fossile.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "prehistoric life that\nsounds made up",
+        "sous_titre": "all of it was real"
+      },
+      "it": {
+        "titre": "creature preistoriche\nche sembrano finte",
+        "sous_titre": "ed era tutto vero"
+      },
+      "fr": {
+        "titre": "une préhistoire qui a\nl'air inventée",
+        "sous_titre": "et pourtant tout est vrai"
+      },
+      "hu": {
+        "titre": "őskori lények, amik\nkitaláltnak tűnnek",
+        "sous_titre": "mind valódi volt"
+      },
+      "ro": {
+        "titre": "viață preistorică ce\nsună inventat",
+        "sous_titre": "totul a fost real"
+      },
+      "sv": {
+        "titre": "förhistoriskt liv som\nlåter påhittat",
+        "sous_titre": "allt var på riktigt"
+      },
+      "de": {
+        "titre": "urzeit-tiere, die total\nerfunden klingen",
+        "sous_titre": "alles davon war echt"
+      },
+      "tr": {
+        "titre": "uydurma gibi duran\ntarih öncesi canlılar",
+        "sous_titre": "hepsi gerçekti"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Dinosaurs Worth Knowing",
+        "sujets": [
+          "Tyrannosaurus Rex",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Velociraptor",
+          "Spinosaurus",
+          "Ankylosaurus",
+          "Argentinosaurus",
+          "Parasaurolophus",
+          "Archaeopteryx",
+          "Microraptor",
+          "Therizinosaurus"
+        ]
+      },
+      "it": {
+        "titre": "Dinosauri da conoscere",
+        "sujets": [
+          "Il tirannosauro",
+          "Il triceratopo",
+          "Lo stegosauro",
+          "Il brachiosauro",
+          "Il velociraptor",
+          "Lo spinosauro",
+          "L'anchilosauro",
+          "L'argentinosauro",
+          "Il parasaurolofo",
+          "L'archeopterige",
+          "Il microraptor",
+          "Il therizinosauro"
+        ]
+      },
+      "fr": {
+        "titre": "Dinosaures à connaître",
+        "sujets": [
+          "Tyrannosaurus rex",
+          "Tricératops",
+          "Stégosaure",
+          "Brachiosaure",
+          "Vélociraptor",
+          "Spinosaure",
+          "Ankylosaure",
+          "Argentinosaure",
+          "Parasaurolophus",
+          "Archæoptéryx",
+          "Microraptor",
+          "Therizinosaure"
+        ]
+      },
+      "hu": {
+        "titre": "Dinoszauruszok, akiket érdemes ismerni",
+        "sujets": [
+          "Tyrannosaurus rex",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Velociraptor",
+          "Spinosaurus",
+          "Ankylosaurus",
+          "Argentinosaurus",
+          "Parasaurolophus",
+          "Archaeopteryx",
+          "Microraptor",
+          "Therizinosaurus"
+        ]
+      },
+      "ro": {
+        "titre": "Dinozauri care merită știuți",
+        "sujets": [
+          "Tyrannosaurus rex",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Velociraptor",
+          "Spinosaurus",
+          "Ankylosaurus",
+          "Argentinosaurus",
+          "Parasaurolophus",
+          "Archaeopteryx",
+          "Microraptor",
+          "Therizinosaurus"
+        ]
+      },
+      "sv": {
+        "titre": "Dinosaurier värda att känna till",
+        "sujets": [
+          "Tyrannosaurus rex",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Velociraptor",
+          "Spinosaurus",
+          "Ankylosaurus",
+          "Argentinosaurus",
+          "Parasaurolophus",
+          "Archaeopteryx",
+          "Microraptor",
+          "Therizinosaurus"
+        ]
+      },
+      "de": {
+        "titre": "Dinosaurier, die man kennen sollte",
+        "sujets": [
+          "Tyrannosaurus rex",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Velociraptor",
+          "Spinosaurus",
+          "Ankylosaurus",
+          "Argentinosaurus",
+          "Parasaurolophus",
+          "Archaeopteryx",
+          "Microraptor",
+          "Therizinosaurus"
+        ]
+      },
+      "tr": {
+        "titre": "Bilinmesi gereken dinozorlar",
+        "sujets": [
+          "Tyrannosaurus rex",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Velociraptor",
+          "Spinosaurus",
+          "Ankylosaurus",
+          "Argentinosaurus",
+          "Parasaurolophus",
+          "Archaeopteryx",
+          "Microraptor",
+          "Therizinosaurus"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Before the Dinosaurs",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimetrodon",
+          "Lystrosaurus",
+          "Carboniferous Swamps",
+          "The Permian Extinction"
+        ]
+      },
+      "it": {
+        "titre": "Prima dei dinosauri",
+        "sujets": [
+          "L'anomalocaris",
+          "L'hallucigenia",
+          "Il dunkleosteus",
+          "Il tiktaalik",
+          "La meganeura",
+          "L'arthropleura",
+          "Il dimetrodonte",
+          "Il listrosauro",
+          "Le paludi del Carbonifero",
+          "L'estinzione del Permiano"
+        ]
+      },
+      "fr": {
+        "titre": "Avant les dinosaures",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimétrodon",
+          "Lystrosaurus",
+          "Marais du Carbonifère",
+          "Extinction du Permien"
+        ]
+      },
+      "hu": {
+        "titre": "A dinoszauruszok előtt",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimetrodon",
+          "Lystrosaurus",
+          "A karbon kori mocsarak",
+          "A perm végi kihalás"
+        ]
+      },
+      "ro": {
+        "titre": "Înainte de dinozauri",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimetrodon",
+          "Lystrosaurus",
+          "Mlaștinile din Carbonifer",
+          "Extincția din Permian"
+        ]
+      },
+      "sv": {
+        "titre": "Före dinosaurierna",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimetrodon",
+          "Lystrosaurus",
+          "Karbonens sumpskogar",
+          "Perm–trias-utdöendet"
+        ]
+      },
+      "de": {
+        "titre": "Vor den Dinosauriern",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimetrodon",
+          "Lystrosaurus",
+          "Die Sümpfe des Karbons",
+          "Das Massenaussterben im Perm"
+        ]
+      },
+      "tr": {
+        "titre": "Dinozorlardan önce",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimetrodon",
+          "Lystrosaurus",
+          "Karbonifer bataklıkları",
+          "Permiyen yok oluşu"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. the science ones always end with me on a fossil page."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. quelle di scienze finiscono sempre con me su una pagina di fossili."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. celles de sciences finissent toujours avec moi sur une page de fossiles."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. a tudományos leckék után mindig egy fosszíliás oldalon kötök ki."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. cele de științe se termină mereu cu mine pe o pagină despre fosile."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. lektionerna om naturvetenskap slutar alltid med att jag hamnar på en fossilsida."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. nach den wissenschafts-lektionen lande ich immer auf einer fossilien-seite."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. bilim dersleri hep bir fosil sayfasında bitiyor."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ice Age Giants",
+        "sujets": [
+          "Woolly Mammoths",
+          "Mastodons",
+          "Smilodon",
+          "Megatherium",
+          "Glyptodons",
+          "Woolly Rhinos",
+          "Cave Bears",
+          "The Irish Elk",
+          "Diprotodon",
+          "Megalania"
+        ]
+      },
+      "it": {
+        "titre": "I giganti dell'era glaciale",
+        "sujets": [
+          "I mammut lanosi",
+          "I mastodonti",
+          "Lo smilodonte",
+          "Il megaterio",
+          "I gliptodonti",
+          "I rinoceronti lanosi",
+          "Gli orsi delle caverne",
+          "Il megacero",
+          "Il diprotodonte",
+          "La megalania"
+        ]
+      },
+      "fr": {
+        "titre": "Géants de l'ère glaciaire",
+        "sujets": [
+          "Mammouths laineux",
+          "Mastodontes",
+          "Smilodon",
+          "Mégathérium",
+          "Glyptodontes",
+          "Rhinocéros laineux",
+          "Ours des cavernes",
+          "Mégacéros",
+          "Diprotodon",
+          "Mégalania"
+        ]
+      },
+      "hu": {
+        "titre": "A jégkorszak óriásai",
+        "sujets": [
+          "Gyapjas mamutok",
+          "Masztodonok",
+          "A kardfogú tigris",
+          "Az óriáslajhár",
+          "Glyptodonok",
+          "Gyapjas orrszarvúk",
+          "Barlangi medvék",
+          "Az óriásszarvas",
+          "Diprotodon",
+          "Megalania"
+        ]
+      },
+      "ro": {
+        "titre": "Giganții erei glaciare",
+        "sujets": [
+          "Mamuții lânoși",
+          "Mastodonții",
+          "Smilodon",
+          "Megatherium",
+          "Gliptodonții",
+          "Rinocerii lânoși",
+          "Urșii de peșteră",
+          "Cerbul irlandez",
+          "Diprotodon",
+          "Megalania"
+        ]
+      },
+      "sv": {
+        "titre": "Istidens jättar",
+        "sujets": [
+          "Ullhåriga mammutar",
+          "Mastodonter",
+          "Smilodon",
+          "Megatherium",
+          "Glyptodonter",
+          "Ullhåriga noshörningar",
+          "Grottbjörnar",
+          "Jättehjorten",
+          "Diprotodon",
+          "Megalania"
+        ]
+      },
+      "de": {
+        "titre": "Riesen der Eiszeit",
+        "sujets": [
+          "Wollhaarmammuts",
+          "Mastodonten",
+          "Smilodon",
+          "Megatherium",
+          "Glyptodonten",
+          "Wollnashörner",
+          "Höhlenbären",
+          "Der Riesenhirsch",
+          "Diprotodon",
+          "Megalania"
+        ]
+      },
+      "tr": {
+        "titre": "Buzul çağı devleri",
+        "sujets": [
+          "Yünlü mamutlar",
+          "Mastodonlar",
+          "Smilodon",
+          "Megatherium",
+          "Glyptodonlar",
+          "Yünlü gergedanlar",
+          "Mağara ayıları",
+          "İrlanda geyiği",
+          "Diprotodon",
+          "Megalania"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Seas",
+        "sujets": [
+          "Megalodon",
+          "Mosasaurus",
+          "Plesiosaurs",
+          "Ichthyosaurs",
+          "Elasmosaurus",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaurus",
+          "Helicoprion",
+          "Archelon"
+        ]
+      },
+      "it": {
+        "titre": "I mari antichi",
+        "sujets": [
+          "Il megalodonte",
+          "Il mosasauro",
+          "I plesiosauri",
+          "Gli ittiosauri",
+          "L'elasmosauro",
+          "Il liopleurodonte",
+          "Il livyatan",
+          "Il basilosauro",
+          "L'helicoprion",
+          "L'archelon"
+        ]
+      },
+      "fr": {
+        "titre": "Mers anciennes",
+        "sujets": [
+          "Mégalodon",
+          "Mosasaure",
+          "Plésiosaures",
+          "Ichtyosaures",
+          "Élasmosaure",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaure",
+          "Helicoprion",
+          "Archelon"
+        ]
+      },
+      "hu": {
+        "titre": "Ősi tengerek",
+        "sujets": [
+          "Megalodon",
+          "Mosasaurus",
+          "Pleziosauruszok",
+          "Ichthyosauruszok",
+          "Elasmosaurus",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaurus",
+          "Helicoprion",
+          "Archelon"
+        ]
+      },
+      "ro": {
+        "titre": "Mări străvechi",
+        "sujets": [
+          "Megalodon",
+          "Mosasaurus",
+          "Plesiozaurii",
+          "Ihtiozaurii",
+          "Elasmosaurus",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaurus",
+          "Helicoprion",
+          "Archelon"
+        ]
+      },
+      "sv": {
+        "titre": "Urtidens hav",
+        "sujets": [
+          "Megalodon",
+          "Mosasaurus",
+          "Plesiosaurier",
+          "Iktyosaurier",
+          "Elasmosaurus",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaurus",
+          "Helicoprion",
+          "Archelon"
+        ]
+      },
+      "de": {
+        "titre": "Urzeitliche Meere",
+        "sujets": [
+          "Megalodon",
+          "Mosasaurus",
+          "Plesiosaurier",
+          "Ichthyosaurier",
+          "Elasmosaurus",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaurus",
+          "Helicoprion",
+          "Archelon"
+        ]
+      },
+      "tr": {
+        "titre": "Antik denizler",
+        "sujets": [
+          "Megalodon",
+          "Mosasaurus",
+          "Plesiozorlar",
+          "İhtiyozorlar",
+          "Elasmosaurus",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaurus",
+          "Helicoprion",
+          "Archelon"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How We Know",
+        "sujets": [
+          "Fossilization",
+          "Radiometric Dating",
+          "Trace Fossils",
+          "Coprolites",
+          "The Chicxulub Impact",
+          "Feathered Dinosaurs",
+          "Dinosaurs and Birds",
+          "The Coelacanth",
+          "Sue the T. Rex",
+          "The La Brea Tar Pits"
+        ]
+      },
+      "it": {
+        "titre": "Come facciamo a saperlo",
+        "sujets": [
+          "La fossilizzazione",
+          "La datazione radiometrica",
+          "Le tracce fossili",
+          "I coproliti",
+          "L'impatto di Chicxulub",
+          "I dinosauri piumati",
+          "Dinosauri e uccelli",
+          "Il celacanto",
+          "Sue, il tirannosauro",
+          "I pozzi di catrame di La Brea"
+        ]
+      },
+      "fr": {
+        "titre": "Comment on le sait",
+        "sujets": [
+          "Fossilisation",
+          "Datation radiométrique",
+          "Traces fossiles",
+          "Coprolithes",
+          "Impact de Chicxulub",
+          "Dinosaures à plumes",
+          "Dinosaures et oiseaux",
+          "Cœlacanthe",
+          "Sue, le T. rex",
+          "Fosses de bitume de La Brea"
+        ]
+      },
+      "hu": {
+        "titre": "Honnan tudjuk",
+        "sujets": [
+          "Fosszilizáció",
+          "Radiometrikus kormeghatározás",
+          "Nyomfosszíliák",
+          "Koprolitok",
+          "A Chicxulub-becsapódás",
+          "Tollas dinoszauruszok",
+          "Dinoszauruszok és madarak",
+          "A bojtosúszós hal",
+          "Sue, a T. rex",
+          "A La Brea-i kátránytavak"
+        ]
+      },
+      "ro": {
+        "titre": "Cum știm",
+        "sujets": [
+          "Fosilizarea",
+          "Datarea radiometrică",
+          "Urmele fosile",
+          "Coproliții",
+          "Impactul de la Chicxulub",
+          "Dinozaurii cu pene",
+          "Dinozaurii și păsările",
+          "Celacantul",
+          "Sue, T. rex-ul",
+          "Gropile de smoală La Brea"
+        ]
+      },
+      "sv": {
+        "titre": "Hur vi vet",
+        "sujets": [
+          "Fossilisering",
+          "Radiometrisk datering",
+          "Spårfossil",
+          "Koproliter",
+          "Chicxulubnedslaget",
+          "Fjäderklädda dinosaurier",
+          "Dinosaurier och fåglar",
+          "Kvastfeningen",
+          "T. rex-fossilet Sue",
+          "Asfaltgroparna i La Brea"
+        ]
+      },
+      "de": {
+        "titre": "Woher wir das wissen",
+        "sujets": [
+          "Fossilisation",
+          "Radiometrische Datierung",
+          "Spurenfossilien",
+          "Koprolithen",
+          "Der Chicxulub-Einschlag",
+          "Gefiederte Dinosaurier",
+          "Dinosaurier und Vögel",
+          "Der Quastenflosser",
+          "Sue, der T. rex",
+          "Die La Brea Tar Pits"
+        ]
+      },
+      "tr": {
+        "titre": "Nereden biliyoruz",
+        "sujets": [
+          "Fosilleşme",
+          "Radyometrik tarihleme",
+          "İz fosilleri",
+          "Koprolitler",
+          "Chicxulub çarpması",
+          "Tüylü dinozorlar",
+          "Dinozorlar ve kuşlar",
+          "Selakant",
+          "T. rex Sue",
+          "La Brea katran çukurları"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. look up how big it really was next to a person.",
+        "gras": "OR.. keep thinking dinosaurs are just for kids."
+      },
+      "it": {
+        "texte": "salvalo e scegli l'argomento da cui partire. scopri quanto era grande davvero, in confronto a una persona.",
+        "gras": "O.. continua a credere che i dinosauri siano roba da bambini."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par où commencer. regarde quelle taille il faisait vraiment à côté d'un humain.",
+        "gras": "OU.. continue de croire que les dinosaures, c'est pour les enfants."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. nézz utána, mekkora volt valójában egy emberhez képest.",
+        "gras": "VAGY.. hidd tovább, hogy a dinók csak gyerekeknek valók."
+      },
+      "ro": {
+        "texte": "salvează asta și alege unul ca să începi. caută cât de mare era de fapt pe lângă un om.",
+        "gras": "SAU.. crede în continuare că dinozaurii sunt doar pt copii."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att börja med. kolla upp hur stor den faktiskt var jämfört med en människa.",
+        "gras": "ELLER.. fortsätt tro att dinosaurier bara är för barn."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins zum anfangen aus. schau nach, wie groß es neben einem menschen wirklich war.",
+        "gras": "ODER.. glaub weiter, dinos sind nur was für kinder."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. bir insanın yanında ne kadar büyük kaldığına bak.",
+        "gras": "YA DA.. dinozorları sadece çocuk işi sanıp dur."
+      }
+    }
+  ]
+}

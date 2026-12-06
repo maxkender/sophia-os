@@ -1,0 +1,576 @@
+{
+ "id": "mm-o135",
+ "titre": "The evening habits that decide your morning",
+ "position_app": 2,
+ "legendes": {
+  "en": "the evening habits that decide your morning, ranked #eveningroutine #mentalmaxxing #tierlist #selfimprovement",
+  "pt-BR": "os hábitos da noite que decidem sua manhã, em ranking #rotinadanoite #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "hu": "esti szokások, amik eldöntik a reggeled, rangsorolva #estirutin #mentalmaxxing #tierlist #önfejlesztés",
+  "es": "los hábitos de noche que deciden tu mañana, en ranking #rutinadenoche #mentalmaxxing #tierlist #superacionpersonal",
+  "ro": "obiceiurile de seară care îți decid dimineața, clasament #rutinadeseara #mentalmaxxing #tierlist #dezvoltarepersonala"
+ },
+ "couverture": {
+  "mise": "collage",
+  "image": {
+   "src": "7686526569703017735/2",
+   "boite": [
+    30,
+    792,
+    362,
+    380
+   ]
+  },
+  "haut": {
+   "en": "evening habits",
+   "pt-BR": "hábitos da noite",
+   "hu": "esti szokások,",
+   "es": "hábitos de noche",
+   "ro": "obiceiuri de seară"
+  },
+  "gros": {
+   "en": "that decide",
+   "pt-BR": "que decidem",
+   "hu": "amik eldöntik",
+   "es": "que deciden",
+   "ro": "care îți decid"
+  },
+  "bas": {
+   "en": "your morning",
+   "pt-BR": "sua manhã",
+   "hu": "a reggeled",
+   "es": "tu mañana",
+   "ro": "dimineața"
+  },
+  "edition": {
+   "en": "morning-after edition",
+   "pt-BR": "edição manhã seguinte",
+   "hu": "másnap reggel kiadás",
+   "es": "edición mañana siguiente",
+   "ro": "ediția a doua zi"
+  },
+  "par_langue": {
+   "pt-BR": {
+    "image": {
+     "src": "7692811167261248775/1",
+     "boite": [
+      134,
+      280,
+      746,
+      588
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7699644186470976786/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7697820355800370448/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "ro": {
+    "image": {
+     "src": "7699644186470976786/6",
+     "boite": [
+      160,
+      400,
+      780,
+      500
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my night",
+  "pt-BR": "avalie minha noite",
+  "hu": "értékeld az estém",
+  "es": "califica mi noche",
+  "ro": "notează-mi seara"
+ },
+ "pied": {
+  "en": "how was your morning?",
+  "pt-BR": "como foi sua manhã?",
+  "hu": "milyen volt a reggeled?",
+  "es": "¿qué tal tu mañana?",
+  "ro": "cum a fost dimineața ta?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "protects tomorrow",
+    "pt-BR": "protege o amanhã",
+    "hu": "megvédi a holnapot",
+    "es": "protege tu mañana",
+    "ro": "protejează mâine"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      266,
+      247,
+      117,
+      104
+     ],
+     "t": {
+      "en": "setting|tomorrow’s goal",
+      "pt-BR": "definir a meta|de amanhã",
+      "hu": "holnapi cél|kitűzése",
+      "es": "fijar la meta|de mañana",
+      "ro": "obiectivul|de mâine"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone out|of the room",
+      "pt-BR": "celular fora|do quarto",
+      "hu": "telefon|a szobán kívül",
+      "es": "móvil fuera|del cuarto",
+      "ro": "telefonul|în altă cameră"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      443,
+      241,
+      140,
+      112
+     ],
+     "t": {
+      "en": "reading|before bed",
+      "pt-BR": "ler antes|de dormir",
+      "hu": "olvasás|lefekvés előtt",
+      "es": "leer antes|de dormir",
+      "ro": "citit seara|în pat"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "pt-BR": "forte",
+    "hu": "erős",
+    "es": "fuerte",
+    "ro": "puternic"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "pt-BR": "meditação",
+      "hu": "meditáció",
+      "es": "meditación",
+      "ro": "meditație"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "evening walk",
+      "pt-BR": "caminhada|à noite",
+      "hu": "esti séta",
+      "es": "paseo nocturno",
+      "ro": "plimbare|de seară"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      289,
+      393,
+      79,
+      107
+     ],
+     "t": {
+      "en": "hot shower",
+      "pt-BR": "banho quente",
+      "hu": "forró zuhany",
+      "es": "ducha caliente",
+      "ro": "duș|fierbinte"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "herbal tea",
+      "pt-BR": "chá de ervas",
+      "hu": "gyógytea",
+      "es": "infusión",
+      "ro": "ceai|de plante"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "pt-BR": "sólido",
+    "hu": "stabil",
+    "es": "sólido",
+    "ro": "solid"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|dinner",
+      "pt-BR": "fazer|o jantar",
+      "hu": "vacsorát|főzni",
+      "es": "cocinar|la cena",
+      "ro": "să gătești|cina"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "a full album",
+      "pt-BR": "um álbum inteiro",
+      "hu": "egy teljes album",
+      "es": "un álbum entero",
+      "ro": "un album|întreg"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "time with|a pet",
+      "pt-BR": "tempo com|um pet",
+      "hu": "idő a|háziállattal",
+      "es": "tiempo con|tu mascota",
+      "ro": "timp cu|animăluțul"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "a game|of chess",
+      "pt-BR": "uma partida|de xadrez",
+      "hu": "egy parti|sakk",
+      "es": "una partida|de ajedrez",
+      "ro": "o partidă|de șah"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "it depends",
+    "pt-BR": "depende",
+    "hu": "attól függ",
+    "es": "depende",
+    "ro": "depinde"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "old playlists",
+      "pt-BR": "playlists|antigas",
+      "hu": "régi playlistek",
+      "es": "playlists viejas",
+      "ro": "playlisturi|vechi"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "pt-BR": "lanche|de madrugada",
+      "hu": "késői nasi",
+      "es": "picoteo tardío",
+      "ro": "gustare|târzie"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "one movie",
+      "pt-BR": "um filme",
+      "hu": "egy film",
+      "es": "una peli",
+      "ro": "un singur|film"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "evening nap",
+      "pt-BR": "cochilo|à noite",
+      "hu": "esti szundi",
+      "es": "siesta de tarde",
+      "ro": "somn|de seară"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "costs you",
+    "pt-BR": "te custa caro",
+    "hu": "megfizetsz érte",
+    "es": "te cuesta",
+    "ro": "te costă"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "junk food",
+      "pt-BR": "junk food",
+      "hu": "szemétkaja",
+      "es": "comida basura",
+      "ro": "junk food"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      54,
+      866,
+      146,
+      106
+     ],
+     "t": {
+      "en": "coffee|after 5pm",
+      "pt-BR": "café|depois das 17h",
+      "hu": "kávé|17 óra után",
+      "es": "café|después de las 5",
+      "ro": "cafea|după ora 17"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "pt-BR": "youtube|na cama",
+      "hu": "youtube|az ágyban",
+      "es": "youtube|en la cama",
+      "ro": "youtube|în pat"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      759,
+      856,
+      120,
+      96
+     ],
+     "t": {
+      "en": "gaming|till 2am",
+      "pt-BR": "games|até as 2h",
+      "hu": "gaming|hajnali 2-ig",
+      "es": "gaming|hasta las 2",
+      "ro": "gaming|până la 2"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "ruins tomorrow",
+   "pt-BR": "destrói o amanhã",
+   "hu": "tönkreteszi a holnapot",
+   "es": "arruina tu mañana",
+   "ro": "îți strică mâine"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "reels in bed",
+     "pt-BR": "reels na cama",
+     "hu": "reels az ágyban",
+     "es": "reels en la cama",
+     "ro": "reels în pat"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "doomscrolling",
+     "pt-BR": "doomscrolling",
+     "hu": "doomscrolling",
+     "es": "doomscrolling",
+     "ro": "doomscrolling"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "pt-BR": "apps de aposta",
+     "hu": "fogadási appok",
+     "es": "apps de apuestas",
+     "ro": "aplicații|de pariuri"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "pt-BR": "sua opção|(comenta)",
+     "hu": "a te tipped|(kommenteld)",
+     "es": "tu opción|(comenta)",
+     "ro": "opțiunea ta|(comentează)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 06/12 : déclinaison G2 #4 de la boîte (parent mm-o091-s, 6,1 k vues en pt-BR), 2e accroche reformulée « The evening habits that decide your morning ». Cases du parent remélangées, Sophia en 3e case du S+. Langues en, pt-BR, hu, es, ro ; couverture propre à chaque langue.",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "eec47387-3daa-4c39-867a-0f416d754d51"
+}

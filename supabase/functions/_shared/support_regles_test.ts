@@ -2,7 +2,7 @@ import { assertEquals } from "jsr:@std/assert@1";
 
 import {
   detecterCas, estDemandeArret, estPasRegle, estProfilUpwork, estQuestionStatut, type EtatReel, ligneStatut, premierJourPostsParis, situation, TEXTES, texteStatut, texteWarmup,
-  ditPasRecu, estArretDouteux, estCodeRuul, estQuestionPaie, paieRuulEnRoute, REGLE_PAIE_RUUL, samediDeTraitement, texteArret, texteCodeRuul, textePaieRuul,
+  ditPasRecu, estArretDouteux, estAutrePosteurDuFil, estCodeRuul, estQuestionPaie, paieRuulEnRoute, REGLE_PAIE_RUUL, samediDeTraitement, texteArret, texteCodeRuul, textePaieRuul,
 } from "./support_regles.ts";
 
 const ruul = { plateforme: "ruul" as const, attenteLienUpwork: false };
@@ -87,6 +87,8 @@ Deno.test("18/11 : « personne ne répond » → escalader soi-même ou Slack", 
     "You never answer", "Personne ne me répond", "Nadie me responde", "Nessuno mi risponde", "Ich habe keine Antwort bekommen",
   ]) assertEquals(detecterCas(m, upwork).cas, "pas_de_reponse", m);
   assertEquals(detecterCas("When will I get paid?", upwork).cas, null);
+  // 05/12 : la réponse reste là où il a écrit (dashboard), jamais vers Slack.
+  assertEquals(/slack|#posting-help/i.test(TEXTES.pas_de_reponse), false);
   assertEquals(detecterCas("Can you answer this: how many posts per day?", upwork).cas, null);
 });
 
@@ -186,4 +188,12 @@ Deno.test("21/11 : arrêt clair, doute (une question) et faux stop", () => {
     assertEquals(estDemandeArret(m), false, m);
     assertEquals(estArretDouteux(m), false, m);
   }
+});
+
+Deno.test("fil Slack : un autre posteur relié n'est pas la suite de la demande", () => {
+  assertEquals(estAutrePosteurDuFil("poster-b", "poster-a"), true);
+  assertEquals(estAutrePosteurDuFil("poster-a", "poster-a"), false);
+  assertEquals(estAutrePosteurDuFil(null, "poster-a"), false);
+  assertEquals(estAutrePosteurDuFil("poster-b", null), false);
+  assertEquals(estAutrePosteurDuFil(undefined, undefined), false);
 });

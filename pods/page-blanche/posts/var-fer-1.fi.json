@@ -1,0 +1,467 @@
+{
+ "post_id": "var-fer-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "texte": "10/10 tottumusta rautaiseen itsekuriin"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(niche-versio)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_7ae579a2.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1720
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop buying stuff for a new habit"
+     ],
+     "texte": "sano [[“en tee”]], älä “en voi”"
+    },
+    "T2": {
+     "en": [
+      "new gym clothes, a planner, a nice notebook,",
+      "buying it feels like you've already started"
+     ],
+     "texte": "“en voi syödä sokeria” kuulostaa rangaistukselta. “en syö sokeria” kertoo, [[kuka olet]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "from the idea of",
+      "changing"
+     ],
+     "texte": "eräässä tutkimuksessa “en tee” [[kesti kiusausta paremmin]]"
+    },
+    "T4": {
+     "en": [
+      "without doing any",
+      "of the work"
+     ],
+     "texte": "[[se tulee sinusta]], ei säännöstä"
+    },
+    "T5": {
+     "en": [
+      "start with what you already have. the habit is the hard",
+      "part, not the equipment"
+     ],
+     "texte": "keksi oma “en tee” -lause pahimpaan kiusaukseesi ja [[toista sitä]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_75f95ab8.jpg",
+      "boite": [
+       0,
+       350,
+       2048,
+       1600
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "work out in the morning"
+     ],
+     "texte": "säästä podcast [[treeneihin]]"
+    },
+    "T2": {
+     "en": [
+      "before your brain has time to talk you out of it"
+     ],
+     "texte": "lempisarjasi, [[vain kun liikut]]"
+    },
+    "T3": {
+     "en": [
+      "your cortisol is at its peak",
+      "in the morning, so it's",
+      "when you have the most",
+      "energy to do hard things"
+     ],
+     "texte": "eräässä tutkimuksessa ne, jotka kuuntelivat äänikirjaa vain salilla, [[kävivät siellä useammin]]"
+    },
+    "T4": {
+     "en": [
+      "and how you start your",
+      "day sets the tone for the",
+      "rest of it"
+     ],
+     "texte": "aivosi alkavat [[odottaa treeniä]] sen välttelyn sijaan"
+    },
+    "T5": {
+     "en": [
+      "discipline gets easier when the hardest thing is already",
+      "done by 8am"
+     ],
+     "texte": "toimii myös siivoukseen, opiskeluun, [[kaikkeen mitä lykkäät]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09c80f85.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1633
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "tee [[yksi pieni juttu]] joka päivä"
+    },
+    "T2": {
+     "en": [
+      "every hour you spend scrolling is an hour you could",
+      "spend developing your mind"
+     ],
+     "texte": "5 minuuttia joka päivä voittaa [[yhden jättitreenin kerran kuussa]]"
+    },
+    "T3": {
+     "en": [
+      "read 10 pages a day, even",
+      "when you don't feel like it"
+     ],
+     "texte": "[[sama aika, sama paikka]], vaikka ei huvittaisi"
+    },
+    "T4": {
+     "en": [
+      "you say you want to read",
+      "more, then find yourself",
+      "scrolling all day"
+     ],
+     "texte": "lopulta [[et enää tarvitse motivaatiota]] siihen"
+    },
+    "T5": {
+     "en": [
+      "i used to be the same until i",
+      "found this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "texte": "ennen scrollasin loputtomiin, nyt teen [[5 minuutin oppitunnin Sophia-sovelluksessa]]. tänään: miksi renessanssi alkoi italiasta"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 47,
+      "y": 229,
+      "l": 830,
+      "h": 60
+     },
+     "lignes": [
+      {
+       "x": 47,
+       "y": 229,
+       "l": 830,
+       "h": 60,
+       "base": 286
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 39,
+      "y": 335,
+      "l": 833,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 335,
+       "l": 833,
+       "h": 36,
+       "base": 362
+      },
+      {
+       "x": 40,
+       "y": 378,
+       "l": 461,
+       "h": 36,
+       "base": 412
+      }
+     ],
+     "pas": 50,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 553,
+      "y": 385,
+      "l": 438,
+      "h": 826
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 691,
+      "y": 1213,
+      "l": 292,
+      "h": 124
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 33,
+      "y": 495,
+      "l": 426,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 33,
+       "y": 495,
+       "l": 426,
+       "h": 36,
+       "base": 528
+      },
+      {
+       "x": 35,
+       "y": 536,
+       "l": 412,
+       "h": 38,
+       "base": 566
+      }
+     ],
+     "pas": 38,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 32,
+      "y": 627,
+      "l": 414,
+      "h": 124
+     },
+     "lignes": [
+      {
+       "x": 35,
+       "y": 627,
+       "l": 411,
+       "h": 36,
+       "base": 660
+      },
+      {
+       "x": 32,
+       "y": 670,
+       "l": 391,
+       "h": 37,
+       "base": 704
+      },
+      {
+       "x": 33,
+       "y": 714,
+       "l": 251,
+       "h": 37,
+       "base": 747
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 30,
+      "y": 818,
+      "l": 449,
+      "h": 166
+     },
+     "lignes": [
+      {
+       "x": 31,
+       "y": 818,
+       "l": 446,
+       "h": 36,
+       "base": 852
+      },
+      {
+       "x": 32,
+       "y": 861,
+       "l": 447,
+       "h": 38,
+       "base": 896
+      },
+      {
+       "x": 30,
+       "y": 904,
+       "l": 426,
+       "h": 38,
+       "base": 939
+      },
+      {
+       "x": 30,
+       "y": 949,
+       "l": 132,
+       "h": 35,
+       "base": 983
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop watching motivational edits"
+     ],
+     "texte": "puhu itsellesi [[omalla nimelläsi]]"
+    },
+    "T2": {
+     "en": [
+      "david goggins clips, gym edits at 1am, speeches",
+      "with sad piano music"
+     ],
+     "texte": "sen sijaan että ajattelet “mä mokaan tän”, sano [[“alex, sä hoidat tän”]]"
+    },
+    "T3": {
+     "en": [
+      "you feel ready to",
+      "change your whole life,",
+      "then go straight back to",
+      "scrolling"
+     ],
+     "texte": "tutkimuksissa se auttoi [[käsittelemään stressiä]] ennen esiintymistä"
+    },
+    "T4": {
+     "en": [
+      "your brain gets the",
+      "feeling of progress",
+      "without doing",
+      "anything"
+     ],
+     "texte": "se luo [[vähän etäisyyttä]], kuin neuvoisit jotain toista"
+    },
+    "T5": {
+     "en": [
+      "close the video and go",
+      "do the thing"
+     ],
+     "texte": "kokeile sitä [[ennen vaikeaa juttua]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1fb44a78.jpg",
+      "boite": [
+       100,
+       0,
+       1860,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "unohda [[21 päivää]]"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "eräässä tutkimuksessa tyypillisen tavan automatisoituminen kesti [[66 päivää]]"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "eikä yksittäinen väliin jäänyt päivä [[pilannut mitään]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "sääntö: [[älä jätä väliin kahdesti putkeen]]. yksi väliin jäänyt on vahinko, kaksi on uuden tavan alku"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_22fb440e.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       1915
+      ]
+     }
+    }
+   }
+  }
+ }
+}

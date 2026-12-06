@@ -10,6 +10,7 @@
 //   glycogen… ») : Arial Bold, ici Arimo Bold (mêmes chasses) ; « slide to
 //   learn » : Arimo Bold Italic ;
 // - ses pieds (« SLIDE FOR WHY → ») : Roboto Bold Italic ;
+// - les paragraphes de ses slides « HOW TO FIX IT » (menton, bassin) : Lato Regular ;
 // - les libellés de la capture de Calyra : TikTok Sans.
 // Enregistrées sous des noms à nous.
 
@@ -27,6 +28,7 @@ export const POLICE = {
   pied: "MX Roboto Bold Italic",
   texte: "MX TikTok Sans",
   gras: "MX TikTok Sans SemiBold",
+  lato: "MX Lato",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "BebasNeue-Regular.ttf"), POLICE.titre);
@@ -37,3 +39,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-BoldItalic.ttf"), POLICE.itali
 GlobalFonts.registerFromPath(join(DOSSIER, "Roboto-BoldItalic.ttf"), POLICE.pied);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.gras);
+GlobalFonts.registerFromPath(join(DOSSIER, "Lato-Regular.ttf"), POLICE.lato);

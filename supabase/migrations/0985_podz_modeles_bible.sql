@@ -5,7 +5,8 @@
 -- `pods.modeles` (0785) n'était rempli que pour les 19 podz créés avant le 20/11 ; les 33 suivants
 -- n'avaient leur modèle que dans leur nom, leur manifeste ou leur AGENT.md. Le relevé du 6/12
 -- (pods/manifestes.mjs, 0982) n'a donc vu que 44 des 57 comptes modèles des 52 podz actifs : il
--- lisait les manifestes, et 10 podz n'en ont pas (alpha_male, clean_study, rh, la page blanche…).
+-- lisait les manifestes, et 10 podz qui ont un compte modèle n'en ont pas (alpha_male, clean_study, rh, la
+-- page blanche…).
 --
 -- Désormais :
 --   - `pods.modeles` est rempli pour tous les podz actifs : les @ de leur nom (comme 0785), les

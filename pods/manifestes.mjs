@@ -6,8 +6,8 @@
 // lundi on y ajoute les nouveaux. Ce script :
 //   1. relève les posts des comptes modèles des podz actifs (Apify,
 //      clockworks~tiktok-scraper). Les comptes modèles d'un podz : `pods.modeles`
-//      (la Bible des comptes les y ajoute, 0985), plus les comptes de son
-//      manifeste et les @ de son nom ;
+//      (la Bible des comptes les ajoute et les retire, 0985) ; s'il est vide (un
+//      podz tout juste créé), les comptes de son manifeste et les @ de son nom ;
 //   2. les écrit dans la base (`podz_posts_modeles`, migrations 0982 et 0984),
 //      d'où le compteur de la page Podz : posts prouvés qui restent à refaire ;
 //   3. ajoute au manifeste (`sources/manifeste.json`) les posts à 10 k ou plus
@@ -159,8 +159,8 @@ function idsDuManifeste(m) {
 }
 
 /**
- * Les podz à relever et leurs comptes modèles : `pods.modeles`, plus les comptes de leur manifeste et les @ de leur
- * nom. Sans la clé de la base (--compter seulement), les podz qui ont un manifeste.
+ * Les podz à relever et leurs comptes modèles : `pods.modeles`, ou, s'il est vide, les comptes de leur manifeste et
+ * les @ de leur nom. Sans la clé de la base (--compter seulement), les podz qui ont un manifeste.
  */
 async function lirePodz() {
   const parSlug = dossiersParSlug();
@@ -174,7 +174,9 @@ async function lirePodz() {
     if (!garde) continue;
     const lu = lireManifeste(dossier);
     if (!CLE && !lu) continue;
-    const comptes = new Set([...(l.modeles ?? []).map(pseudo), ...comptesDuNom(l.nom), ...(lu ? comptesDuManifeste(lu.manifeste) : [])]);
+    // `pods.modeles` fait foi (la Bible l'écrit, 0985) ; vide (un podz tout juste créé) : son manifeste et son nom.
+    const modeles = (l.modeles ?? []).map(pseudo).filter(Boolean);
+    const comptes = new Set(modeles.length ? modeles : [...comptesDuNom(l.nom), ...(lu ? comptesDuManifeste(lu.manifeste) : [])]);
     comptes.delete("");
     liste.push({ pod: l.slug, dossier, ...(lu ?? {}), comptes: [...comptes].sort() });
   }

@@ -89,6 +89,7 @@ import { AdminFichesPage } from "@/pages/admin/AdminFichesPage";
 import { AdminRelectureNativePage } from "@/pages/admin/AdminRelectureNativePage";
 import { AdminBleoPage } from "@/pages/admin/AdminBleoPage";
 import { AdminBleoPlanPage } from "@/pages/admin/AdminBleoPlanPage";
+import { AdminBleoTableauPage } from "@/pages/admin/AdminBleoTableauPage";
 import { AdminBleoFamillesPage } from "@/pages/admin/AdminBleoFamillesPage";
 import { AdminBleoFamillePage } from "@/pages/admin/AdminBleoFamillePage";
 import { AdminBleoReglagesPage } from "@/pages/admin/AdminBleoReglagesPage";
@@ -230,6 +231,7 @@ export function AppRouter() {
               <Route path="/admin/labels" element={<AdminLabelsPage />} />
               {/* BLEO (docs/bleo.md), en lecture seule : la nuit, les plans, les familles, les podz. */}
               <Route path="/admin/bleo" element={<AdminBleoPage />} />
+              <Route path="/admin/bleo/tableau" element={<AdminBleoTableauPage />} />
               <Route path="/admin/bleo/plan" element={<AdminBleoPlanPage />} />
               <Route path="/admin/bleo/familles" element={<AdminBleoFamillesPage />} />
               <Route path="/admin/bleo/familles/:id" element={<AdminBleoFamillePage />} />

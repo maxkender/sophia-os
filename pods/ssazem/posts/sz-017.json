@@ -1,0 +1,165 @@
+{
+ "id": "sz-017",
+ "source": {
+  "url": "https://www.tiktok.com/@ssazem/photo/7684342391771286797",
+  "vues": 25200,
+  "publie_le": "2026-09-11",
+  "accroche": "break patterns, that no longer support you."
+ },
+ "titre": {
+  "en": "break patterns, that no longer support you.",
+  "sr": "prekini obrasce koji te više ne podržavaju.",
+  "el": "σπάσε μοτίβα που δεν σε στηρίζουν πια.",
+  "it": "rompi gli schemi che non ti sostengono più."
+ },
+ "legendes": {
+  "en": "#fyp #venting",
+  "sr": "#fyp #venting",
+  "el": "#fyp #venting",
+  "it": "#fyp #venting"
+ },
+ "musique": {
+  "titre": "original sound - Matt",
+  "url": "https://www.tiktok.com/music/original-sound-7638059143613434654"
+ },
+ "pinterest": {
+  "images/pinterest/pin-cerf-brume.jpg": "https://www.pinterest.com/pin/e1_AfqPShyLNbi-PQUb_Gvd7zv5SZngRienv8cO9GMNHUT5pl5ark1MhA/",
+  "images/pinterest/pin-chien-ciel.jpg": "https://www.pinterest.com/pin/e1_AfqPShyT2hGJLGqVZlVfSm0D3FGK2rQ9gdHNukRzX6lDSIXLGxmf/",
+  "images/pinterest/pin-cerf-arbre.jpg": "https://www.pinterest.com/pin/e1_AfqPShxHNLY_D1he4OW04BTQodSovzkNUm5M59Uv0zUOcS12RDoP/",
+  "images/pinterest/pin-chien-rocher.jpg": "https://www.pinterest.com/pin/e1_AfqPShyhUIRKXZIGcqmMtPUCOBo525GWH-gvomPoCuqBIY_gfplJ/",
+  "images/pinterest/pin-marcheur-sapins.jpg": "https://www.pinterest.com/pin/e1_AfqPShzRDIvmCmEyIGU2ZL1heAxkluYijznGDLaBp-WcQUUl5uZk/"
+ },
+ "notes": "Remake de « break patterns, that no longer supports you. » (25,2 k vues, 11/09 ; son autre gabarit, carrés de couleur) : ses phrases 1 (« supports » corrigé), 2, 3 et 5, dans sa mise en page carrée habituelle. Ses photos (un personnage, des inconnus, un chien et une vache sous des carrés de couleur) écartées : photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (4) à la place de sa phrase 4 (« the only way to thug it out, is to thug it through. ») : cta B. Livré en en, sr, el, it (langues à livrer du 05/12).",
+ "slides": [
+  {
+   "type": "citation",
+   "image": "images/pinterest/pin-cerf-brume.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 150,
+    "droite": 1300,
+    "base": 200
+   },
+   "en": {
+    "gauche": "break\npatterns,",
+    "droite": "that no longer\nsupport you."
+   },
+   "sr": {
+    "gauche": "prekini\nobrasce",
+    "droite": "koji te više\nne podržavaju."
+   },
+   "el": {
+    "gauche": "σπάσε\nμοτίβα",
+    "droite": "που δεν σε\nστηρίζουν πια."
+   },
+   "it": {
+    "gauche": "rompi\ngli schemi",
+    "droite": "che non ti\nsostengono più."
+   }
+  },
+  {
+   "type": "citation",
+   "image": "images/pinterest/pin-chien-ciel.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 150,
+    "droite": 1300,
+    "base": 200
+   },
+   "en": {
+    "gauche": "never touch\nanything,",
+    "droite": "with half of\nyour heart."
+   },
+   "sr": {
+    "gauche": "nikad ništa\nne radi",
+    "droite": "sa pola\nsrca."
+   },
+   "el": {
+    "gauche": "μην αγγίζεις\nποτέ τίποτα",
+    "droite": "με τη μισή\nσου καρδιά."
+   },
+   "it": {
+    "gauche": "non toccare\nmai niente",
+    "droite": "con metà\ndel cuore."
+   }
+  },
+  {
+   "type": "citation",
+   "image": "images/pinterest/pin-cerf-arbre.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 240,
+    "droite": 1180,
+    "base": 450
+   },
+   "en": {
+    "gauche": "you are more\nthan the hardest\ndays",
+    "droite": "you've\nsurvived."
+   },
+   "sr": {
+    "gauche": "vredniš više\nod najtežih\ndana",
+    "droite": "koje si\npreživeo."
+   },
+   "el": {
+    "gauche": "είσαι κάτι\nπαραπάνω από\nτις πιο δύσκολες μέρες",
+    "droite": "που έχεις\nπεράσει."
+   },
+   "it": {
+    "gauche": "sei più\ndei giorni\npiù duri",
+    "droite": "che hai\nsuperato."
+   }
+  },
+  {
+   "type": "sophia",
+   "image": "images/pinterest/pin-chien-rocher.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 150,
+    "droite": 1250,
+    "base": 200
+   },
+   "en": {
+    "gauche": "i stopped scrolling\nand started learning\non Sophia,",
+    "droite": "my mind got\nquieter."
+   },
+   "sr": {
+    "gauche": "ne skrolujem više,\nučim u aplikaciji\nSophia,",
+    "droite": "um mi je\nmirniji."
+   },
+   "el": {
+    "gauche": "σταμάτησα\nτο σκρολάρισμα,\nμαθαίνω στο Sophia,",
+    "droite": "το μυαλό μου\nησύχασε."
+   },
+   "it": {
+    "gauche": "non scrollo più,\nora imparo\nsu Sophia,",
+    "droite": "la mia mente\nè più tranquilla."
+   }
+  },
+  {
+   "type": "citation",
+   "image": "images/pinterest/pin-marcheur-sapins.jpg",
+   "encre": "blanc",
+   "place": {
+    "x": 150,
+    "droite": 1300,
+    "base": 200
+   },
+   "en": {
+    "gauche": "you're doing\nbetter",
+    "droite": "than you\nthink."
+   },
+   "sr": {
+    "gauche": "ide ti\nbolje",
+    "droite": "nego što\nmisliš."
+   },
+   "el": {
+    "gauche": "τα πας\nκαλύτερα",
+    "droite": "απ' όσο\nνομίζεις."
+   },
+   "it": {
+    "gauche": "stai andando\nmeglio",
+    "droite": "di quanto\npensi."
+   }
+  }
+ ]
+}

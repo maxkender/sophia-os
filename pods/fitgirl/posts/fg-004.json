@@ -29,7 +29,7 @@
   "titre": "fragment - slowed",
   "url": "https://www.tiktok.com/music/fragment-slowed-7459875618131413009"
  },
- "notes": "EN ATTENTE (04/12) : pas livré, sa couverture n'est pas au niveau (son texte blanc effacé sur la photo du sol laisse des plaques et casse la jointure du tapis). À refaire avant tout dépôt. Son post « You will NOT get abs until you understand this » (22700 vues, 2026-11-06), 4 slides : sa couverture photo (en 2:3, recadrée en 9:16 par `npm run reprendre -- 7704863006647176479 --remplir 1`, son texte blanc effacé en recopiant le sol de sa photo et réécrit en TikTok Sans), ses planches d'anatomie et ses notes iPhone (DM Sans), au pixel près, ses textes réécrits dans les 7 langues. Ses photos avant/après d'une personne réelle et sa phrase d'appli (Gymeo) sont retirées : sa slide 4 sert deux fois, une fois pour la slide Calyra (en 4 : la vraie capture de l'appli à la place de ses photos et le témoignage « tracking my plates with the Calyra app »), une fois pour ses 3 conseils (en 5, la dernière).",
+ "notes": "Son post « You will NOT get abs until you understand this » (22700 vues, 2026-11-06), 4 slides : sa couverture photo (en 2:3, recadrée en 9:16 par `npm run reprendre -- 7704863006647176479 --remplir 1`, son texte blanc effacé en recopiant le sol de sa photo et réécrit en TikTok Sans), ses planches d'anatomie et ses notes iPhone (DM Sans), au pixel près, ses textes réécrits dans les 7 langues. Ses photos avant/après d'une personne réelle et sa phrase d'appli (Gymeo) sont retirées de sa slide 4 (ses 3 conseils, la dernière). La slide Calyra est sa slide 3 (sa liste), complétée dans sa page blanche : la vraie capture de l'appli et le témoignage « tracking my plates with the Calyra app ».",
  "images": {
   "images/siennes/7704863006647176479/1.jpg": {
    "source": "@fitgirlglowup",
@@ -62,12 +62,12 @@
      "box": [
       30,
       736,
-      1040,
+      1020,
       120
      ],
      "masque": "#FFFFFF",
      "recopie": [
-      0,
+      18,
       110
      ]
     },
@@ -84,17 +84,17 @@
       190
      ],
      "lignes": 2,
-     "pas": 1.72,
-     "taille": 84.4,
+     "pas": 1.2,
+     "taille": 81.2,
      "masque": "#FFFFFF",
      "recopie": [
-      0,
+      33,
       202
      ],
      "efface": [
       30,
       610,
-      1040,
+      1010,
       145
      ]
     }
@@ -423,80 +423,15 @@
      "lignes": 1,
      "align": "gauche",
      "taille": 41.4
-    }
-   ],
-   "en": {
-    "titre": "One exercise per\nmovement",
-    "i1": "Cable crunch → flexion",
-    "i2": "Russian twists → rotation",
-    "i3": "Plank → anti-extension",
-    "series": "3 x 10–12 reps each"
-   },
-   "hu": {
-    "titre": "Mozgásonként\negy gyakorlat",
-    "i1": "Kábeles hasprés → hajlítás",
-    "i2": "Orosz csavarás → rotáció",
-    "i3": "Plank → anti-extenzió",
-    "series": "3 x 10–12 ismétlés mindegyikből"
-   },
-   "sr": {
-    "titre": "Jedna vežba\npo pokretu",
-    "i1": "Krančevi na sajli → fleksija",
-    "i2": "Ruski uvrtaji → rotacija",
-    "i3": "Plank → anti-ekstenzija",
-    "series": "3 x 10–12 ponavljanja svaka"
-   },
-   "it": {
-    "titre": "Un esercizio\nper movimento",
-    "i1": "Crunch al cavo → flessione",
-    "i2": "Russian twist → rotazione",
-    "i3": "Plank → anti-estensione",
-    "series": "3 x 10–12 ripetizioni ciascuno"
-   },
-   "ro": {
-    "titre": "Un exercițiu\npe mișcare",
-    "i1": "Abdomene la cablu → flexie",
-    "i2": "Russian twists → rotație",
-    "i3": "Plank → anti-extensie",
-    "series": "3 x 10–12 repetări fiecare"
-   },
-   "pt-BR": {
-    "titre": "Um exercício\npor movimento",
-    "i1": "Abdominal na polia → flexão",
-    "i2": "Russian twist → rotação",
-    "i3": "Prancha → antiextensão",
-    "series": "3 x 10–12 repetições cada"
-   },
-   "tr": {
-    "titre": "Her hareket için\ntek egzersiz",
-    "i1": "Kablo crunch → fleksiyon",
-    "i2": "Russian twist → rotasyon",
-    "i3": "Plank → anti-ekstansiyon",
-    "series": "her biri 3 x 10–12 tekrar"
-   }
-  },
-  {
-   "image": "images/siennes/7704863006647176479/4.jpg",
-   "zones": [
-    {
-     "id": "corps",
-     "type": "efface",
-     "box": [
-      40,
-      290,
-      1000,
-      1370
-     ],
-     "fond": "#FEFEFE"
     },
     {
-     "id": "titre",
+     "id": "titre2",
      "type": "texte",
      "police": "notesGras",
      "couleur": "#0E0E0E",
      "box": [
       86,
-      322,
+      868,
       930,
       116
      ],
@@ -510,10 +445,10 @@
      "id": "app",
      "type": "calyra",
      "box": [
-      392,
-      462,
-      296,
-      580
+      86,
+      1000,
+      300,
+      640
      ]
     },
     {
@@ -524,21 +459,26 @@
      "couleur": "#0E0E0E",
      "accent": "#0E0E0E",
      "box": [
-      86,
-      1090,
-      930,
-      470
+      420,
+      1010,
+      600,
+      640
      ],
-     "lignes": 8,
+     "lignes": 13,
      "align": "gauche",
      "vertical": "haut",
-     "pas": 1.38,
+     "pas": 1.36,
      "taille": 41.6
     }
    ],
    "en": {
-    "titre": "The part nobody tells you about abs:",
+    "titre": "One exercise per\nmovement",
+    "i1": "Cable crunch → flexion",
+    "i2": "Russian twists → rotation",
+    "i3": "Plank → anti-extension",
+    "titre2": "The part nobody tells you about abs:",
     "p": "Abs show when there's less fat over them, and that part happens in the kitchen. What actually changed things for me: tracking my plates with the *Calyra app.* One photo, and I see my calories and protein for the day.",
+    "series": "3 x 10–12 reps each",
     "carte": {
      "mois": "February 2026",
      "jours": [
@@ -560,8 +500,13 @@
     }
    },
    "hu": {
-    "titre": "Amit senki nem mond el a kockás hasról:",
+    "titre": "Mozgásonként\negy gyakorlat",
+    "i1": "Kábeles hasprés → hajlítás",
+    "i2": "Orosz csavarás → rotáció",
+    "i3": "Plank → anti-extenzió",
+    "titre2": "Amit senki nem mond el a kockás hasról:",
     "p": "A hasizom akkor látszik, ha kevesebb zsír van rajta, és ez a konyhában dől el. Ami nálam tényleg mindent megváltoztatott: a *Calyra alkalmazással* követem a tányéromat. Egy fotó, és látom a napi kalóriát és fehérjét.",
+    "series": "3 x 10–12 ismétlés mindegyikből",
     "carte": {
      "mois": "2026. február",
      "jours": [
@@ -583,8 +528,13 @@
     }
    },
    "sr": {
-    "titre": "Ono što ti niko ne kaže o trbušnjacima:",
+    "titre": "Jedna vežba\npo pokretu",
+    "i1": "Krančevi na sajli → fleksija",
+    "i2": "Ruski uvrtaji → rotacija",
+    "i3": "Plank → anti-ekstenzija",
+    "titre2": "Ono što ti niko ne kaže o trbušnjacima:",
     "p": "Trbušnjaci se vide kad je preko njih manje masti, a to se rešava u kuhinji. Ono što je meni zaista sve promenilo: pratim svoje obroke u *aplikaciji Calyra.* Jedna fotografija i vidim kalorije i proteine za taj dan.",
+    "series": "3 x 10–12 ponavljanja svaka",
     "carte": {
      "mois": "februar 2026.",
      "jours": [
@@ -606,8 +556,13 @@
     }
    },
    "it": {
-    "titre": "Quello che nessuno ti dice sugli addominali:",
+    "titre": "Un esercizio\nper movimento",
+    "i1": "Crunch al cavo → flessione",
+    "i2": "Russian twist → rotazione",
+    "i3": "Plank → anti-estensione",
+    "titre2": "Quello che nessuno ti dice sugli addominali:",
     "p": "Gli addominali si vedono quando sopra c'è meno grasso, e questo si decide in cucina. Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con *l’app Calyra.* Una foto, e vedo calorie e proteine della giornata.",
+    "series": "3 x 10–12 ripetizioni ciascuno",
     "carte": {
      "mois": "febbraio 2026",
      "jours": [
@@ -629,8 +584,13 @@
     }
    },
    "ro": {
-    "titre": "Ce nu-ți spune nimeni despre abdomen:",
+    "titre": "Un exercițiu\npe mișcare",
+    "i1": "Abdomene la cablu → flexie",
+    "i2": "Russian twists → rotație",
+    "i3": "Plank → anti-extensie",
+    "titre2": "Ce nu-ți spune nimeni despre abdomen:",
     "p": "Abdomenul se vede când e mai puțină grăsime peste el, iar asta se decide în bucătărie. Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în *aplicația Calyra.* O poză și văd caloriile și proteinele din ziua aceea.",
+    "series": "3 x 10–12 repetări fiecare",
     "carte": {
      "mois": "februarie 2026",
      "jours": [
@@ -652,8 +612,13 @@
     }
    },
    "pt-BR": {
-    "titre": "O que ninguém te conta sobre abdômen:",
+    "titre": "Um exercício\npor movimento",
+    "i1": "Abdominal na polia → flexão",
+    "i2": "Russian twist → rotação",
+    "i3": "Prancha → antiextensão",
+    "titre2": "O que ninguém te conta sobre abdômen:",
     "p": "O abdômen aparece quando tem menos gordura por cima, e isso se resolve na cozinha. O que realmente mudou tudo pra mim: registrar meus pratos no *app Calyra.* Uma foto e eu vejo as calorias e a proteína do dia.",
+    "series": "3 x 10–12 repetições cada",
     "carte": {
      "mois": "fevereiro de 2026",
      "jours": [
@@ -675,8 +640,13 @@
     }
    },
    "tr": {
-    "titre": "Karın kasları hakkında kimsenin söylemediği:",
+    "titre": "Her hareket için\ntek egzersiz",
+    "i1": "Kablo crunch → fleksiyon",
+    "i2": "Russian twist → rotasyon",
+    "i3": "Plank → anti-ekstansiyon",
+    "titre2": "Karın kasları hakkında kimsenin söylemediği:",
     "p": "Karın kasları üzerlerinde daha az yağ olduğunda görünür ve bu mutfakta belirlenir. Benim için her şeyi gerçekten değiştiren şey: tabaklarımı *Calyra uygulamasıyla* takip etmek. Bir fotoğraf ve günün kalorisini ve proteinini görüyorum.",
+    "series": "her biri 3 x 10–12 tekrar",
     "carte": {
      "mois": "Şubat 2026",
      "jours": [

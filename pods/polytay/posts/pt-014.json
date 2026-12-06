@@ -11,7 +11,8 @@
   "sl": "stvari, ki sem jih nehala početi in so me naredile bolj razgledano",
   "de": "dinge, mit denen ich aufgehört habe und die mich klüger gemacht haben",
   "sk": "veci, s ktorými som prestala a vďaka ktorým som rozhľadenejšia",
-  "sv": "saker jag slutade göra som gjorde mig smartare"
+  "sv": "saker jag slutade göra som gjorde mig smartare",
+  "hu": "dolgok, amiket abbahagytam, és okosabb lettem tőlük"
  },
  "legendes": {
   "en": "sometimes getting smarter is mostly quitting things. which one are you dropping <3 #girlblogger #selfimprovement #learning #thatgirl #booktok",
@@ -24,7 +25,8 @@
   "sl": "včasih je biti bolj razgledana predvsem to, da nehaš z nečim. katero opustiš ti <3 #girlblogger #osebnirazvoj #učenje #thatgirl #booktok",
   "de": "manchmal heißt klüger werden vor allem: mit dingen aufhören. womit hörst du auf <3 #girlblogger #selbstverbesserung #lernen #thatgirl #booktokdeutschland",
   "sk": "niekedy byť rozhľadenejšia znamená hlavne s niečím prestať. s čím prestaneš ty <3 #girlblogger #osobnyrozvoj #ucenie #thatgirl #booktok",
-  "sv": "ibland handlar det om att sluta med saker för att bli smartare. vilken slutar du med <3 #girlblogger #självutveckling #lärande #thatgirl #booktoksverige"
+  "sv": "ibland handlar det om att sluta med saker för att bli smartare. vilken slutar du med <3 #girlblogger #självutveckling #lärande #thatgirl #booktoksverige",
+  "hu": "néha az okosodás főleg abbahagyásból áll. te melyiket hagyod el? <3 #girlblogger #önfejlesztés #tanulás #thatgirl #booktok"
  },
  "musique": {
   "titre": "Solace",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "saker jag slutade\ngöra som gjorde\nmig smartare"
+   },
+   "hu": {
+    "titre": "dolgok, amiket\nabbahagytam, és\nokosabb lettem\ntőlük"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Förut läste jag tio artiklar om dagen och mindes ingen. nu läser jag en, långsamt, hela vägen till slutet.",
      "Att läsa mindre, men ordentligt, är det som faktiskt fastnar"
+    ]
+   },
+   "hu": {
+    "titre": "1. abbahagytam a futólagos olvasást",
+    "paragraphes": [
+     "Régen napi tíz cikket olvastam, és egyikre sem emlékeztem. most egyet olvasok, lassan, egészen a végéig.",
+     "Kiderült, hogy kevesebbet, de rendesen olvasni az, amitől tényleg megmaradnak a dolgok"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "När någon nämner något jag inte känner till frågar jag. eller så skriver jag ner det och slår upp det samma kväll.",
      "Varje litet »vad är det?« blev något jag nu kan förklara själv"
     ]
+   },
+   "hu": {
+    "titre": "2. abbahagytam a bólogatást",
+    "paragraphes": [
+     "Ha valaki olyasmit említ, amit nem ismerek, egyszerűen megkérdezem. vagy felírom, és este utánanézek.",
+     "Minden kis „az mi?” olyasmi lett, amit most már én is el tudok magyarázni"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "Nu gör jag en kort lektion på Sophia i stället för att scrolla innan jag somnar. historia, filosofi eller naturvetenskap, skriven av riktiga professorer, med ett litet quiz efteråt.",
      "Tio minuter, och jag somnar med något riktigt i huvudet"
+    ]
+   },
+   "hu": {
+    "titre": "3. nem a feeddel zárom a napot",
+    "paragraphes": [
+     "Most lefekvés előtt görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól, a végén egy kis kvízzel.",
+     "Tíz perc, és egy igazi gondolattal alszom el"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Ingen podd, serie och mobil på samma gång längre. en sak, tills den är klar, sedan nästa.",
      "Min koncentration kom tillbaka, och mitt minne också"
     ]
+   },
+   "hu": {
+    "titre": "4. egyszerre csak egy dolog",
+    "paragraphes": [
+     "Nincs többé podcast, sorozat és telefon egyszerre. egy dolog, amíg kész nincs, aztán a következő.",
+     "Visszajött a figyelmem, és vele együtt a memóriám is"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Ingen föds till mattemänniska eller språkmänniska. jag valde ämnet jag alltid undvikit och gav det en video i veckan.",
      "Nu är det ett av mina favoritämnen att prata om"
     ]
+   },
+   "hu": {
+    "titre": "5. nem mondom, hogy „nem megy”",
+    "paragraphes": [
+     "Senki sem születik matekosnak vagy történelmesnek. kiválasztottam a témát, amit mindig kerültem, és hetente adtam neki egy videót.",
+     "Ma ez az egyik dolog, amiről a legszívesebben beszélek"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

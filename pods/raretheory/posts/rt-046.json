@@ -8,7 +8,8 @@
     "hu": "rovaros témák, amik lowkey lenyűgözőek",
     "ro": "teme despre insecte lowkey fascinante",
     "sv": "insektsgrejer som är lowkey fascinerande",
-    "de": "insekten, die lowkey faszinierend sind"
+    "de": "insekten, die lowkey faszinierend sind",
+    "tr": "aslında acayip ilginç böcek konuları"
   },
   "legendes": {
     "en": "insects have been on earth way longer than us, and honestly they're better at almost everything.\n\ninsect superpowers, ant societies, bees and wasps, butterflies and moths, and the strangest bugs alive.\n\npick one and look it up. u'll never step on an ant the same way.\n\nsave this for ur next nature walk.\n\n#insects #nature #science #curiosity #studytok",
@@ -17,7 +18,8 @@
     "hu": "a rovarok sokkal régebb óta vannak a földön, mint mi, és őszintén szinte mindenben jobbak nálunk.\n\nrovarszupererők, hangyatársadalmak, méhek és darazsak, lepkék és molyok, és a legfurább élő bogarak.\n\nválassz egyet, és nézz utána. soha többé nem lépsz rá ugyanúgy egy hangyára.\n\nmentsd el a következő természetjárásodra.\n\n#rovarok #természet #magyartiktok #studytok #learning",
     "ro": "insectele sunt pe pământ de mult mai mult timp decât noi și, sincer, sunt mai bune aproape la orice.\n\nsuperputerile insectelor, societățile furnicilor, albine și viespi, fluturi și molii și cele mai ciudate insecte care există.\n\nalege unul și caută-l. n-o să mai calci pe o furnică la fel.\n\nsalvează asta pt următoarea plimbare în natură.\n\n#studytok #learning #insecte #natura #romania",
     "sv": "insekter har funnits på jorden mycket längre än vi, och ärligt talat är de bättre på nästan allt.\n\ninsekters superkrafter, myrsamhällen, bin och getingar, fjärilar och nattfjärilar och de konstigaste insekterna som finns.\n\nvälj ett och googla det. du kommer aldrig trampa på en myra på samma sätt igen.\n\nspara det här till nästa naturpromenad.\n\n#insekter #natur #learning #studytok #fördig",
-    "de": "insekten gibt es schon viel länger auf der erde als uns, und ehrlich gesagt sind sie in fast allem besser.\n\nsuperkräfte der insekten, ameisenstaaten, bienen und wespen, schmetterlinge und motten und die seltsamsten insekten der welt.\n\nsuch dir eins aus und schau es nach. danach trittst du nie wieder einfach so auf eine ameise.\n\nspeicher dir das für deinen nächsten spaziergang in der natur.\n\n#studytok #learning #insekten #natur #allgemeinwissen"
+    "de": "insekten gibt es schon viel länger auf der erde als uns, und ehrlich gesagt sind sie in fast allem besser.\n\nsuperkräfte der insekten, ameisenstaaten, bienen und wespen, schmetterlinge und motten und die seltsamsten insekten der welt.\n\nsuch dir eins aus und schau es nach. danach trittst du nie wieder einfach so auf eine ameise.\n\nspeicher dir das für deinen nächsten spaziergang in der natur.\n\n#studytok #learning #insekten #natur #allgemeinwissen",
+    "tr": "böcekler dünyada bizden çok daha uzun süredir var ve açıkçası neredeyse her şeyde bizden iyiler.\n\nböceklerin süper güçleri, karınca toplumları, arılar ve eşek arıları, kelebekler ve güveler ve yaşayan en tuhaf böcekler.\n\nbirini seç ve araştır. bir daha bir karıncaya aynı gözle bakmayacaksın.\n\nbir sonraki doğa yürüyüşün için kaydet.\n\n#studytok #learning #böcekler #doğa #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -73,6 +75,10 @@
       "de": {
         "titre": "insekten, die lowkey\nfaszinierend sind",
         "sous_titre": "winzig, aber unglaublich"
+      },
+      "tr": {
+        "titre": "aslında acayip ilginç\nböcek konuları",
+        "sous_titre": "minicik ama inanılmaz"
       }
     },
     {
@@ -180,6 +186,21 @@
           "Mistkäfer und die Milchstraße",
           "Die Tarnung der Stabschrecken",
           "Facettenaugen"
+        ]
+      },
+      "tr": {
+        "titre": "Böceklerin süper güçleri",
+        "sujets": [
+          "Karıncaların gücü",
+          "Yusufçuğun uçuşu",
+          "Pirenin sıçraması",
+          "Ağustosböceği şarkıları",
+          "Ateş böceği ışığı",
+          "Su örümcekleri",
+          "Termit tepelerinin havalandırması",
+          "Bok böcekleri ve Samanyolu",
+          "Çubuk böceği kamuflajı",
+          "Bileşik gözler"
         ]
       }
     },
@@ -289,6 +310,21 @@
           "Ameisenbrücken",
           "Die Duftspuren der Ameisen"
         ]
+      },
+      "tr": {
+        "titre": "Karınca toplumları",
+        "sujets": [
+          "Yaprak kesen karıncalar",
+          "Ordu karıncaları",
+          "Karınca süperkolonileri",
+          "Ateş karıncası salları",
+          "Bal karıncaları",
+          "Dokumacı karıncalar",
+          "Yaprak biti güden karıncalar",
+          "Kapan çeneli karıncalar",
+          "Karınca köprüleri",
+          "Feromon izleri"
+        ]
       }
     },
     {
@@ -331,7 +367,7 @@
       "sv": {
         "titre": "en lektion varje kväll",
         "paragraphes": [
-          "jag lärde mig inte det här från naturdokumentärer. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "det här har jag inte från naturprogram på tv. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
           "de är skrivna av riktiga professorer, med ett litet quiz efteråt. naturvetenskapslektionerna är mina favoriter."
         ]
       },
@@ -340,6 +376,13 @@
         "paragraphes": [
           "ich hab das alles nicht aus naturdokus gelernt. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
           "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. die wissenschafts-lektionen mag ich am liebsten."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "bunu doğa belgesellerinden öğrenmedim. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. en sevdiklerim bilim dersleri."
         ]
       }
     },
@@ -449,6 +492,21 @@
           "Prachtbienen",
           "Bestäubung"
         ]
+      },
+      "tr": {
+        "titre": "Arılar ve eşek arıları",
+        "sujets": [
+          "Sallanma dansı",
+          "Kraliçe arılar",
+          "Bombus arıları",
+          "Duvarcı arılar",
+          "İğnesiz arılar",
+          "Bal nasıl yapılır",
+          "İncir arıları",
+          "Kâğıt eşek arıları",
+          "Orkide arıları",
+          "Tozlaşma"
+        ]
       }
     },
     {
@@ -556,6 +614,21 @@
           "Die Schuppen der Schmetterlingsflügel",
           "Warum Motten ins Licht fliegen",
           "Seidenspinner"
+        ]
+      },
+      "tr": {
+        "titre": "Kelebekler ve güveler",
+        "sujets": [
+          "Başkalaşım",
+          "Kral kelebeği göçü",
+          "Atlas güvesi",
+          "Ay güvesi",
+          "Atmaca güveleri",
+          "Biber güvesinin evrimi",
+          "Morfo kelebekleri",
+          "Kelebek kanadı pulları",
+          "Güveler neden ışığa uçar",
+          "İpek böcekleri"
         ]
       }
     },
@@ -665,6 +738,21 @@
           "Ruderwanzen",
           "Köcherfliegenlarven"
         ]
+      },
+      "tr": {
+        "titre": "En tuhaf böcekler",
+        "sujets": [
+          "Orkide peygamberdevesi",
+          "Yürüyen yaprak",
+          "Goliath böceği",
+          "Dev weta",
+          "Herkül böceği",
+          "Boynuzlu ağaç zıpzıpları",
+          "Cam kanatlı kelebek",
+          "Mücevher böcekleri",
+          "Su kayıkçıları",
+          "Tegzik larvaları"
+        ]
       }
     },
     {
@@ -696,6 +784,10 @@
       "de": {
         "texte": "speicher dir das und such dir eins zum anfangen aus. schau es heute abend nach und sieh dir ein kurzes video davon an.",
         "gras": "ODER.. find insekten weiter einfach nur nervig."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. bu gece araştır ve onunla ilgili kısa bir video izle.",
+        "gras": "YA DA.. böcekleri hep sinir bozucu sanmaya devam et."
       }
     }
   ]

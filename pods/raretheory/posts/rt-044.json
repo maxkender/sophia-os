@@ -9,7 +9,8 @@
     "hu": "így lesz a múzeum sokkal izgalmasabb",
     "ro": "subiecte care fac muzeele mult mai interesante",
     "sv": "ämnen som gör att museer blir mycket roligare",
-    "de": "so werden museen viel spannender"
+    "de": "so werden museen viel spannender",
+    "tr": "müzeleri çok daha ilginç yapan konular"
   },
   "legendes": {
     "en": "most people walk through a museum in an hour and remember nothing. these make every room worth stopping in.\n\npaintings with a story, objects with a past, details to look for, the secrets behind the walls, and museums worth the trip.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -18,7 +19,8 @@
     "hu": "a legtöbben egy óra alatt végigmennek egy múzeumon, és semmire sem emlékeznek. ezektől minden teremben megéri megállni.\n\nfestmények egy történettel, tárgyak múlttal, részletek, amiket keress, a falak mögötti titkok, és múzeumok, amikért megéri utazni.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning",
     "ro": "majoritatea oamenilor trec printr-un muzeu într-o oră și nu-și amintesc nimic. astea fac ca fiecare sală să merite o oprire.\n\ntablouri cu o poveste, obiecte cu un trecut, detalii de căutat, secretele din spatele zidurilor și muzee care merită drumul.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
     "sv": "de flesta går igenom ett museum på en timme och minns ingenting. de här gör varje rum värt att stanna i.\n\nmålningar med en historia, föremål med ett förflutet, detaljer att spana efter, hemligheterna bakom väggarna och museer som är värda resan.\n\nspara det här innan nästa museidag.\n\n#museum #konsthistoria #learning #studytok #fördig",
-    "de": "die meisten laufen in einer stunde durch ein museum und merken sich nichts. mit diesen themen lohnt sich jeder raum.\n\ngemälde mit geschichte, objekte mit vergangenheit, details, auf die du achten kannst, die geheimnisse hinter den kulissen und museen, die die reise wert sind.\n\nspeicher dir das vor deinem nächsten museumstag.\n\n#studytok #learning #museum #kunstgeschichte #allgemeinwissen"
+    "de": "die meisten laufen in einer stunde durch ein museum und merken sich nichts. mit diesen themen lohnt sich jeder raum.\n\ngemälde mit geschichte, objekte mit vergangenheit, details, auf die du achten kannst, die geheimnisse hinter den kulissen und museen, die die reise wert sind.\n\nspeicher dir das vor deinem nächsten museumstag.\n\n#studytok #learning #museum #kunstgeschichte #allgemeinwissen",
+    "tr": "çoğu insan bir müzeyi bir saatte gezip hiçbir şey hatırlamıyor. bunlar her odayı durmaya değer kılıyor.\n\nhikâyesi olan tablolar, geçmişi olan eserler, bakılacak detaylar, duvarların ardındaki sırlar ve yolculuğa değer müzeler.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -68,6 +70,9 @@
       },
       "de": {
         "titre": "so werden museen\nviel spannender"
+      },
+      "tr": {
+        "titre": "müzeleri çok daha\nilginç yapan konular"
       }
     },
     {
@@ -190,6 +195,23 @@
           "Seerosen",
           "Die Schaukel"
         ]
+      },
+      "tr": {
+        "titre": "Hikâyesi olan tablolar",
+        "sujets": [
+          "Saman Arabası",
+          "Savaşan Temeraire",
+          "Sis Denizi Üzerindeki Gezgin",
+          "Kanagawa'da Büyük Dalga",
+          "Grande Jatte Adası'nda Bir Pazar",
+          "Kardaki Avcılar",
+          "Gece Kuşları",
+          "Amerikan Gotiği",
+          "Öpücük",
+          "Moulin de la Galette'te Dans",
+          "Nilüferler",
+          "Salıncak"
+        ]
       }
     },
     {
@@ -305,6 +327,22 @@
           "Der Hope-Diamant",
           "Der Cheapside-Hort"
         ]
+      },
+      "tr": {
+        "titre": "Geçmişi olan eserler",
+        "sujets": [
+          "Phaistos diski",
+          "Terakota Ordusu",
+          "Mold altın pelerini",
+          "Portland Vazosu",
+          "Kiros Bildirgesi",
+          "Warka Vazosu",
+          "Aslan Adam",
+          "Dresden Kodeksi",
+          "Kells'in Kitabı",
+          "Hope Elması",
+          "Cheapside Hazinesi"
+        ]
       }
     },
     {
@@ -356,6 +394,13 @@
         "paragraphes": [
           "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
           "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. jetzt weiß ich schon vorher, worauf ich achten muss."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. artık oraya varmadan neye bakacağımı biliyorum."
         ]
       }
     },
@@ -472,6 +517,22 @@
           "Hunde als Symbol der Treue",
           "Vanitas-Stillleben"
         ]
+      },
+      "tr": {
+        "titre": "Bakılacak detaylar",
+        "sujets": [
+          "Gizli otoportreler",
+          "Sanatçı imzaları",
+          "Pentimento",
+          "Boya çatlakları",
+          "Alt çizimler",
+          "Dışbükey aynalar",
+          "Resmedilmiş sinekler",
+          "Haleler",
+          "Müjde sahnelerindeki zambaklar",
+          "Sadakat sembolü köpekler",
+          "Vanitas natürmortları"
+        ]
       }
     },
     {
@@ -579,6 +640,21 @@
           "Warum Museen Blitzlicht verbieten",
           "Klimatisierung für Gemälde",
           "Die Katzen der Eremitage"
+        ]
+      },
+      "tr": {
+        "titre": "Duvarların ardında",
+        "sujets": [
+          "Sanat restorasyonu",
+          "Provenans araştırması",
+          "Ünlü sahtecilikler",
+          "Han van Meegeren",
+          "Tabloların röntgeni",
+          "Kızılötesi reflektografi",
+          "Müze depoları",
+          "Müzeler neden flaşı yasaklar",
+          "Tablolar için iklim kontrolü",
+          "Ermitaj'ın kedileri"
         ]
       }
     },
@@ -695,6 +771,22 @@
           "Das Mauritshuis",
           "Das Museum für Islamische Kunst in Doha"
         ]
+      },
+      "tr": {
+        "titre": "Yolculuğa değer müzeler",
+        "sujets": [
+          "Viyana Sanat Tarihi Müzesi",
+          "Bergama Müzesi",
+          "British Museum",
+          "Büyük Mısır Müzesi",
+          "Ulusal Saray Müzesi",
+          "Ulusal Antropoloji Müzesi",
+          "Orangerie Müzesi",
+          "Tate Modern",
+          "Belvedere",
+          "Mauritshuis",
+          "Doha İslam Sanatları Müzesi"
+        ]
       }
     },
     {
@@ -726,6 +818,10 @@
       "de": {
         "texte": "speicher dir das und nimm es mit ins nächste museum. such dir drei dinge von der liste aus und finde sie vor ort.",
         "gras": "ODER.. hetz in einer stunde durch und merk dir nichts."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir sonraki müze gününde yanına al. bu listeden üç şey seç ve git onları kendi gözünle bul.",
+        "gras": "YA DA.. bir saatte koştur ve hiçbir şey hatırlama."
       }
     }
   ]

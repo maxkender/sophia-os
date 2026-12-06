@@ -3,12 +3,13 @@
   "type_bleo": "full_test",
   "titre": {
     "en": "prehistoric life that sounds made up",
-    "it": "vita preistorica che sembra inventata",
+    "it": "creature preistoriche che sembrano inventate",
     "fr": "une préhistoire qui a l'air inventée",
     "hu": "őskori lények, amik kitaláltnak tűnnek",
     "ro": "viață preistorică ce sună inventat",
     "sv": "förhistoriskt liv som låter påhittat",
-    "de": "urzeit-tiere, die total erfunden klingen"
+    "de": "urzeit-tiere, die total erfunden klingen",
+    "tr": "uydurma gibi duran tarih öncesi canlılar"
   },
   "legendes": {
     "en": "long before us, the planet was ruled by creatures that sound completely invented. they weren't.\n\ndinosaurs worth knowing, life before the dinosaurs, ice age giants, ancient seas, and how we know any of it.\n\npick one and look up how big it really was.\n\nsave this for ur next museum trip.\n\n#dinosaurs #prehistoric #science #curiosity #studytok",
@@ -17,7 +18,8 @@
     "hu": "jóval előttünk olyan lények uralták a bolygót, amik teljesen kitaláltnak hangzanak. pedig nem azok.\n\ndinoszauruszok, akiket érdemes ismerni, élet a dinoszauruszok előtt, a jégkorszak óriásai, ősi tengerek, és hogy honnan tudunk erről egyáltalán.\n\nválassz egyet, és nézz utána, mekkora volt valójában.\n\nmentsd el a következő múzeumlátogatásodra.\n\n#dinoszauruszok #őskor #magyartiktok #studytok #learning",
     "ro": "cu mult înaintea noastră, planeta era condusă de creaturi care sună complet inventate. nu erau.\n\ndinozauri care merită știuți, viața dinaintea dinozaurilor, giganții erei glaciare, mări străvechi și cum știm toate astea.\n\nalege unul și caută cât de mare era de fapt.\n\nsalvează asta pt următoarea vizită la muzeu.\n\n#studytok #learning #dinozauri #stiinta #romania",
     "sv": "långt före oss styrdes planeten av varelser som låter helt påhittade. det var de inte.\n\ndinosaurier värda att känna till, liv före dinosaurierna, istidens jättar, urtidens hav och hur vi vet något av det.\n\nvälj en och kolla upp hur stor den faktiskt var.\n\nspara det här till nästa museibesök.\n\n#dinosaurier #förhistoria #learning #studytok #fördig",
-    "de": "lange vor uns wurde der planet von wesen beherrscht, die komplett ausgedacht klingen. waren sie aber nicht.\n\ndinosaurier, die man kennen sollte, leben vor den dinosauriern, riesen der eiszeit, urzeitliche meere und woher wir das alles wissen.\n\nsuch dir eins aus und schau nach, wie groß es wirklich war.\n\nspeicher dir das für deinen nächsten museumsbesuch.\n\n#studytok #learning #dinosaurier #urzeit #allgemeinwissen"
+    "de": "lange vor uns wurde der planet von wesen beherrscht, die komplett ausgedacht klingen. waren sie aber nicht.\n\ndinosaurier, die man kennen sollte, leben vor den dinosauriern, riesen der eiszeit, urzeitliche meere und woher wir das alles wissen.\n\nsuch dir eins aus und schau nach, wie groß es wirklich war.\n\nspeicher dir das für deinen nächsten museumsbesuch.\n\n#studytok #learning #dinosaurier #urzeit #allgemeinwissen",
+    "tr": "bizden çok önce gezegeni, tamamen uydurulmuş gibi duran yaratıklar yönetiyordu. uydurma değillerdi.\n\nbilinmesi gereken dinozorlar, dinozorlardan önceki hayat, buzul çağı devleri, antik denizler ve bunları nereden bildiğimiz.\n\nbirini seç ve gerçekte ne kadar büyük olduğuna bak.\n\nbir sonraki müze gezin için kaydet.\n\n#studytok #learning #dinozorlar #bilim #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -52,7 +54,7 @@
         "sous_titre": "all of it was real"
       },
       "it": {
-        "titre": "vita preistorica che\nsembra inventata",
+        "titre": "creature preistoriche\nche sembrano finte",
         "sous_titre": "ed era tutto vero"
       },
       "fr": {
@@ -74,6 +76,10 @@
       "de": {
         "titre": "urzeit-tiere, die total\nerfunden klingen",
         "sous_titre": "alles davon war echt"
+      },
+      "tr": {
+        "titre": "uydurma gibi duran\ntarih öncesi canlılar",
+        "sous_titre": "hepsi gerçekti"
       }
     },
     {
@@ -196,6 +202,23 @@
           "Microraptor",
           "Therizinosaurus"
         ]
+      },
+      "tr": {
+        "titre": "Bilinmesi gereken dinozorlar",
+        "sujets": [
+          "Tyrannosaurus rex",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Velociraptor",
+          "Spinosaurus",
+          "Ankylosaurus",
+          "Argentinosaurus",
+          "Parasaurolophus",
+          "Archaeopteryx",
+          "Microraptor",
+          "Therizinosaurus"
+        ]
       }
     },
     {
@@ -304,6 +327,21 @@
           "Die Sümpfe des Karbons",
           "Das Massenaussterben im Perm"
         ]
+      },
+      "tr": {
+        "titre": "Dinozorlardan önce",
+        "sujets": [
+          "Anomalocaris",
+          "Hallucigenia",
+          "Dunkleosteus",
+          "Tiktaalik",
+          "Meganeura",
+          "Arthropleura",
+          "Dimetrodon",
+          "Lystrosaurus",
+          "Karbonifer bataklıkları",
+          "Permiyen yok oluşu"
+        ]
       }
     },
     {
@@ -347,7 +385,7 @@
         "titre": "det jag läser först",
         "paragraphes": [
           "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
-          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. naturvetenskapslektionerna slutar alltid med att jag hamnar på en fossilsida."
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. lektionerna om naturvetenskap slutar alltid med att jag hamnar på en fossilsida."
         ]
       },
       "de": {
@@ -355,6 +393,13 @@
         "paragraphes": [
           "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
           "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. nach den wissenschafts-lektionen lande ich immer auf einer fossilien-seite."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. bilim dersleri hep bir fosil sayfasında bitiyor."
         ]
       }
     },
@@ -464,6 +509,21 @@
           "Diprotodon",
           "Megalania"
         ]
+      },
+      "tr": {
+        "titre": "Buzul çağı devleri",
+        "sujets": [
+          "Yünlü mamutlar",
+          "Mastodonlar",
+          "Smilodon",
+          "Megatherium",
+          "Glyptodonlar",
+          "Yünlü gergedanlar",
+          "Mağara ayıları",
+          "İrlanda geyiği",
+          "Diprotodon",
+          "Megalania"
+        ]
       }
     },
     {
@@ -565,6 +625,21 @@
           "Mosasaurus",
           "Plesiosaurier",
           "Ichthyosaurier",
+          "Elasmosaurus",
+          "Liopleurodon",
+          "Livyatan",
+          "Basilosaurus",
+          "Helicoprion",
+          "Archelon"
+        ]
+      },
+      "tr": {
+        "titre": "Antik denizler",
+        "sujets": [
+          "Megalodon",
+          "Mosasaurus",
+          "Plesiozorlar",
+          "İhtiyozorlar",
           "Elasmosaurus",
           "Liopleurodon",
           "Livyatan",
@@ -680,6 +755,21 @@
           "Sue, der T. rex",
           "Die La Brea Tar Pits"
         ]
+      },
+      "tr": {
+        "titre": "Nereden biliyoruz",
+        "sujets": [
+          "Fosilleşme",
+          "Radyometrik tarihleme",
+          "İz fosilleri",
+          "Koprolitler",
+          "Chicxulub çarpması",
+          "Tüylü dinozorlar",
+          "Dinozorlar ve kuşlar",
+          "Selakant",
+          "T. rex Sue",
+          "La Brea katran çukurları"
+        ]
       }
     },
     {
@@ -711,6 +801,10 @@
       "de": {
         "texte": "speicher dir das und such dir eins zum anfangen aus. schau nach, wie groß es neben einem menschen wirklich war.",
         "gras": "ODER.. glaub weiter, dinos sind nur was für kinder."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. bir insanın yanında ne kadar büyük kaldığına bak.",
+        "gras": "YA DA.. dinozorları sadece çocuk işi sanıp dur."
       }
     }
   ]

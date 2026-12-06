@@ -9,7 +9,8 @@
     "hu": "wikipédia-oldalak hajnali 2-re",
     "ro": "pagini de wikipedia de citit la 2 noaptea",
     "sv": "wikipediaartiklar att läsa kl. 2 på natten",
-    "de": "wikipedia-artikel für 2 uhr nachts"
+    "de": "wikipedia-artikel für 2 uhr nachts",
+    "tr": "gece 2'de okunacak wikipedia sayfaları"
   },
   "legendes": {
     "en": "for the nights when ur brain refuses to switch off.\n\nocean mysteries, forgotten inventions, physics that sounds wrong, lists u'll scroll forever, and animals that break every rule.\n\nall real pages. all worth one more tab.\n\nsave this for ur next late night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -18,7 +19,8 @@
     "hu": "azokra az éjszakákra, amikor az agyad nem hajlandó kikapcsolni.\n\naz óceán rejtélyei, elfeledett találmányok, fizika, ami tévesnek hangzik, listák, amiket örökké görgethetsz, és állatok, amik minden szabályt felrúgnak.\n\nmind valódi oldal. mind megér még egy lapot.\n\nmentsd el a következő késő estére.\n\n#tanulás #önfejlesztés #magyartiktok #studytok #learning",
     "ro": "pt nopțile în care creierul refuză să se oprească.\n\nmistere din ocean, invenții uitate, fizică ce sună greșit, liste pe care le scrollezi la nesfârșit și animale care încalcă toate regulile.\n\ntoate sunt pagini reale. toate merită încă un tab.\n\nsalvează asta pt următoarea noapte târzie.\n\n#studytok #learning #invatare #curiozitati #romania",
     "sv": "för nätterna när hjärnan vägrar stänga av.\n\nhavets mysterier, bortglömda uppfinningar, fysik som låter fel, listor du kan scrolla i evighet och djur som bryter mot alla regler.\n\nallt är riktiga sidor. allt är värt en flik till.\n\nspara det här till nästa sena kväll.\n\n#learning #studytok #plugga #allmänbildning #fördig",
-    "de": "für die nächte, in denen dein hirn einfach nicht abschalten will.\n\nrätsel des ozeans, vergessene erfindungen, physik, die falsch klingt, listen, durch die du ewig scrollst, und tiere, die jede regel brechen.\n\nalles echte seiten. alles einen tab mehr wert.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #wikipedia #allgemeinwissen #wissen"
+    "de": "für die nächte, in denen dein hirn einfach nicht abschalten will.\n\nrätsel des ozeans, vergessene erfindungen, physik, die falsch klingt, listen, durch die du ewig scrollst, und tiere, die jede regel brechen.\n\nalles echte seiten. alles einen tab mehr wert.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #wikipedia #allgemeinwissen #wissen",
+    "tr": "beyninin kapanmayı reddettiği geceler için.\n\nokyanus gizemleri, unutulmuş icatlar, yanlış gibi duran fizik, sonsuza kadar kaydıracağın listeler ve her kuralı yıkan hayvanlar.\n\nhepsi gerçek sayfalar. hepsi bir sekme daha açmaya değer.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #keşfet #bilgi #merak"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -74,6 +76,10 @@
       "de": {
         "titre": "wikipedia-artikel für\n2 uhr nachts",
         "sous_titre": "noch ein link, dann schlafen"
+      },
+      "tr": {
+        "titre": "gece 2'de okunacak\nwikipedia sayfaları",
+        "sous_titre": "bir tık daha, sonra uyku"
       }
     },
     {
@@ -189,6 +195,22 @@
           "Unterwasserseen",
           "Die Ostsee-Anomalie"
         ]
+      },
+      "tr": {
+        "titre": "Okyanus gizemleri",
+        "sujets": [
+          "Bloop",
+          "Mariana Çukuru",
+          "52 hertz balinası",
+          "Süt denizleri",
+          "Tuzlu buz sarkıtları",
+          "Hidrotermal bacalar",
+          "Balina düşüşleri",
+          "Sargasso Denizi",
+          "Dev dalgalar",
+          "Su altı gölleri",
+          "Baltık Denizi anomalisi"
+        ]
       }
     },
     {
@@ -296,6 +318,21 @@
           "Das Monorad",
           "Das mechanische Fernsehen",
           "Die Brieftaubenfotografie"
+        ]
+      },
+      "tr": {
+        "titre": "Unutulmuş icatlar",
+        "sujets": [
+          "Telharmonium",
+          "Pnömatik tüp postası",
+          "Théâtrophone",
+          "Optik telgraf",
+          "Atmosferik demiryolu",
+          "Fonotograf",
+          "Gelgit tahmin makineleri",
+          "Tek tekerlekli araç",
+          "Mekanik televizyon",
+          "Güvercinle fotoğrafçılık"
         ]
       }
     },
@@ -412,6 +449,22 @@
           "Der Leidenfrost-Effekt",
           "Der Welle-Teilchen-Dualismus"
         ]
+      },
+      "tr": {
+        "titre": "Yanlış gibi duran fizik",
+        "sujets": [
+          "Kuantum tünelleme",
+          "Kuantum dolanıklık",
+          "Zaman genişlemesi",
+          "Çift yarık deneyi",
+          "Schrödinger'in kedisi",
+          "İkizler paradoksu",
+          "Casimir etkisi",
+          "Süperakışkanlık",
+          "Mutlak sıfır",
+          "Leidenfrost etkisi",
+          "Dalga-parçacık ikiliği"
+        ]
       }
     },
     {
@@ -463,6 +516,13 @@
         "paragraphes": [
           "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
           "10 minuten am tag, und genau das schickt mich nachts immer noch in zehn weitere tabs."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve geceleri beni on sekme daha açmaya iten şey hâlâ o."
         ]
       }
     },
@@ -571,6 +631,21 @@
           "Liste der Haustiere",
           "Liste der größten Städte der Geschichte",
           "Liste der ältesten bewohnten Städte"
+        ]
+      },
+      "tr": {
+        "titre": "Kaydırmaya değer listeler",
+        "sujets": [
+          "Vikipedi: Sıra dışı maddeler",
+          "Ulusal hayvanlar listesi",
+          "En yüksek heykeller listesi",
+          "En uzun köprüler listesi",
+          "Uzunluğa göre nehirler",
+          "Derinliğe göre göller",
+          "Dünyanın en yüksek dağları",
+          "Evcil hayvanlar listesi",
+          "Tarihin en büyük şehirleri",
+          "En eski sürekli yerleşimler"
         ]
       }
     },
@@ -694,6 +769,23 @@
           "Der Hoatzin",
           "Die Sandkreise der Kugelfische"
         ]
+      },
+      "tr": {
+        "titre": "Kuralları yıkan hayvanlar",
+        "sujets": [
+          "Ornitorenk",
+          "Çıplak köstebek faresi",
+          "Taklitçi ahtapot",
+          "Okçu balığı",
+          "Elektrikli yılan balığı",
+          "Mürekkep balığı kamuflajı",
+          "Kargagillerin zekâsı",
+          "Sinekkuşu uyuşukluğu",
+          "Donup katılaşan orman kurbağaları",
+          "El ele tutuşan deniz samurları",
+          "Hoatzin",
+          "Balon balığının kum çemberleri"
+        ]
       }
     },
     {
@@ -725,6 +817,10 @@
       "de": {
         "texte": "speicher dir das für die nächste lange nacht. mach eine seite auf, klick auf jeden link, der spannend aussieht, und schau, wo du landest.",
         "gras": "ODER.. scroll bis zum morgengrauen im selben feed."
+      },
+      "tr": {
+        "texte": "bir dahaki uykusuz gecen için bunu kaydet. bir sayfa aç, ilginç görünen her bağlantıya tıkla ve nereye vardığına bak.",
+        "gras": "YA DA.. gün doğana kadar aynı akışı kaydır dur."
       }
     }
   ]

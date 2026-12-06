@@ -1,0 +1,432 @@
+{
+ "id": "sm-052",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "New Jeans",
+  "url": "https://www.tiktok.com/music/new-jeans-7251860325203593218"
+ },
+ "notes": "Full test du 06/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, papier vert, stickers, bulle) : « apps i open at my favorite café table » (la première, « apps for a cozy café study date », refusée par le guichet : theme_gagnant, trop proche de « cozy apps for a calmer study routine »). Sophia en 2e carte (slide 3, cta B), ni première ni dernière. Angle de placement du label (journée de révision) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Goodnotes (notes manuscrites), Tide (minuteur de concentration, sons de nature), Structured (agenda visuel). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de sa liste du 04/11 (70 k).",
+ "titre": {
+  "en": "apps i open at my favorite café table",
+  "fr": "les applis de mes sessions de révision au café",
+  "es": "apps para una tarde de estudio en la cafetería",
+  "es-419": "apps para una tarde de estudio en un café",
+  "it": "app per un pomeriggio di studio al bar",
+  "tr": "kafede ders çalışırken kullandığım uygulamalar",
+  "pt-BR": "apps pra uma tarde de estudos no café",
+  "de": "apps für einen lernnachmittag im café",
+  "sl": "aplikacije za popoldne učenja v kavarni",
+  "hu": "appok egy kávézós tanulós délutánhoz"
+ },
+ "legendes": {
+  "en": "latte, window seat, three chapters ☕📚 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "latte, place à la fenêtre, trois chapitres ☕📚 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "latte, mesa junto a la ventana, tres temas ☕📚 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "latte, mesa junto a la ventana, tres temas ☕📚 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "latte, posto vicino alla finestra, tre capitoli ☕📚 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "latte, cam kenarı, üç bölüm ☕📚 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "latte, mesa na janela, três capítulos ☕📚 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "latte, fensterplatz, drei kapitel ☕📚 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "latte, mesto ob oknu, tri poglavja ☕📚 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "latte, ablak melletti hely, három fejezet ☕📚 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 40,
+     "y": 150,
+     "l": 220,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 840,
+     "y": 120,
+     "l": 170,
+     "rotation": 12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 730,
+     "l": 280,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 230,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps i open at\nmy favorite\ncafé table",
+    "sous": "window seat\nedition"
+   },
+   "fr": {
+    "titre": "les applis de\nmes révisions\nau café",
+    "sous": "spécial\nplace à la fenêtre"
+   },
+   "es": {
+    "titre": "apps para\nestudiar en\nla cafetería",
+    "sous": "edición\njunto a la ventana"
+   },
+   "es-419": {
+    "titre": "apps para\nestudiar en\nun café",
+    "sous": "edición\njunto a la ventana"
+   },
+   "it": {
+    "titre": "app per\nstudiare\nal bar",
+    "sous": "edizione\nvicino alla finestra"
+   },
+   "tr": {
+    "titre": "kafede ders\nçalışmak için\nuygulamalar",
+    "sous": "cam kenarı\nversiyonu"
+   },
+   "pt-BR": {
+    "titre": "apps pra\nestudar\nno café",
+    "sous": "edição\nmesa na janela"
+   },
+   "de": {
+    "titre": "apps fürs\nlernen\nim café",
+    "sous": "fensterplatz-\nedition"
+   },
+   "sl": {
+    "titre": "aplikacije\nza učenje\nv kavarni",
+    "sous": "izdaja\nob oknu"
+   },
+   "hu": {
+    "titre": "appok a\nkávézós\ntanuláshoz",
+    "sous": "ablak melletti\nkiadás"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/goodnotes/icone.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tablette.png",
+     "x": 740,
+     "y": 670,
+     "l": 300,
+     "rotation": -8
+    }
+   ],
+   "en": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "my notes in one notebook on my tablet, with pretty highlights. it makes a café table feel like a real desk."
+   },
+   "fr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "mes notes dans un seul cahier sur ma tablette, avec de jolis surlignages. une table de café devient un vrai bureau."
+   },
+   "es": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "mis apuntes en un cuaderno en la tablet, con subrayados bonitos. la mesa de la cafetería se vuelve mi escritorio."
+   },
+   "es-419": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "mis apuntes en un cuaderno en la tablet, con subrayados bonitos. una mesa de café se vuelve un escritorio de verdad."
+   },
+   "it": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "i miei appunti in un quaderno sul tablet, con evidenziature carine. un tavolino del bar diventa una vera scrivania."
+   },
+   "tr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "notlarım tabletimde tek bir defterde, güzel işaretlemelerle. kafe masası gerçek bir çalışma masasına dönüşüyor."
+   },
+   "pt-BR": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "minhas anotações num caderno só no tablet, com grifos bonitos. uma mesa de café vira uma escrivaninha de verdade."
+   },
+   "de": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "meine notizen in einem heft auf dem tablet, mit schönen markierungen. so wird ein cafétisch zum echten schreibtisch."
+   },
+   "sl": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "moji zapiski v enem zvezku na tablici, z lepim podčrtavanjem. kavarniška miza postane prava pisalna miza."
+   },
+   "hu": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "a jegyzeteim egy füzetben a tabletemen, szép kiemelésekkel. a kávézóasztal igazi íróasztallá válik."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 12
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "short lessons written by actual professors, so you learn something new every day in 10 minutes!",
+    "bulle": "my coffee break: off the syllabus!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "des leçons courtes écrites par de vrais profs, pour apprendre un truc nouveau chaque jour en 10 minutes !",
+    "bulle": "ma pause café : un truc hors programme !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "mi pausa del café: algo que no entra en el examen!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "mi pausa del café: algo que no viene en el examen!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lezioni brevi scritte da veri professori, così impari qualcosa di nuovo ogni giorno in 10 minuti!",
+    "bulle": "la mia pausa caffè: qualcosa fuori programma!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "gerçek öğretmenlerin yazdığı kısa dersler, her gün 10 dakikada yeni bir şey öğrenmek için!",
+    "bulle": "kahve molam: müfredatta olmayan bir şey!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aulas curtas escritas por professores de verdade, pra aprender algo novo todo dia em 10 minutos!",
+    "bulle": "minha pausa do café: algo fora da matéria!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kurze lektionen von echten profs, damit du jeden tag in 10 minuten etwas neues lernst!",
+    "bulle": "meine kaffeepause: etwas, das nicht im stoff ist!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kratke lekcije, ki jih pišejo pravi profesorji, da se vsak dan v 10 minutah naučiš nekaj novega!",
+    "bulle": "moj odmor za kavo: nekaj, kar ni v snovi!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "rövid leckék, amiket igazi tanárok írnak, hogy minden nap 10 perc alatt tanulj valami újat!",
+    "bulle": "a kávészünetem: valami, ami nincs a tananyagban!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/tide/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/ecouteurs.png",
+     "x": 50,
+     "y": 740,
+     "l": 270,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "a focus timer with soft rain sounds in my earphones. the café noise fades and i finally get into it."
+   },
+   "fr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un minuteur de concentration avec un bruit de pluie dans mes écouteurs. le bruit du café s'efface et je m'y mets enfin."
+   },
+   "es": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un temporizador de concentración con sonido de lluvia en los cascos. el ruido de la cafetería desaparece y por fin me concentro."
+   },
+   "es-419": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un temporizador de concentración con sonido de lluvia en los audífonos. el ruido del café desaparece y por fin me concentro."
+   },
+   "it": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un timer per la concentrazione con il suono della pioggia nelle cuffiette. il rumore del bar sparisce e finalmente mi concentro."
+   },
+   "tr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "kulaklığımda yağmur sesli bir odak zamanlayıcısı. kafenin gürültüsü kayboluyor ve sonunda odaklanıyorum."
+   },
+   "pt-BR": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "um timer de foco com som de chuva no fone. o barulho do café some e eu finalmente engreno."
+   },
+   "de": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "ein fokus-timer mit regengeräuschen in den kopfhörern. der café-lärm verschwindet und ich komme endlich rein."
+   },
+   "sl": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "časovnik za zbranost z zvokom dežja v slušalkah. hrup kavarne izgine in končno se zberem."
+   },
+   "hu": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "fókuszidőzítő esőhanggal a fülhallgatómban. a kávézó zaja eltűnik, és végre belejövök."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/structured/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/pince.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 820,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "my afternoon as a little timeline: two study blocks, one coffee break, then home before dark."
+   },
+   "fr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "mon après-midi en petite frise : deux sessions de révision, une pause café, puis retour avant la nuit."
+   },
+   "es": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "mi tarde en una línea de tiempo: dos bloques de estudio, una pausa para el café y a casa antes de que anochezca."
+   },
+   "es-419": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "mi tarde en una línea de tiempo: dos bloques de estudio, una pausa para el café y a casa antes de que oscurezca."
+   },
+   "it": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "il mio pomeriggio in una piccola linea del tempo: due blocchi di studio, una pausa caffè, poi a casa prima del buio."
+   },
+   "tr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "öğleden sonram küçük bir zaman çizelgesinde: iki çalışma bloğu, bir kahve molası, sonra hava kararmadan eve."
+   },
+   "pt-BR": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "minha tarde numa linha do tempo: dois blocos de estudo, uma pausa pro café e pra casa antes de escurecer."
+   },
+   "de": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "mein nachmittag als kleine zeitleiste: zwei lernblöcke, eine kaffeepause, dann vor der dunkelheit nach hause."
+   },
+   "sl": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "moje popoldne na majhni časovnici: dva bloka učenja, odmor za kavo, potem domov pred temo."
+   },
+   "hu": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "a délutánom egy kis idővonalon: két tanulós blokk, egy kávészünet, aztán haza sötétedés előtt."
+   }
+  }
+ ]
+}

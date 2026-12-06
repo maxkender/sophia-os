@@ -41,3 +41,23 @@ export function capturesValides(v: unknown, prefixe: string): Record<string, str
   }
   return out;
 }
+
+/** 05/12 : le nom de la plateforme de paie d'un canal (le message à Max). */
+export function nomPaie(canal: string | null | undefined): string {
+  return canal === "mellow" ? "Mellow" : canal === "ruul" ? "Ruul" : "Upwork";
+}
+
+/**
+ * 20/11, 05/12 (2e vague à 3 $) : la phrase sur le bonus du message à Max quand un questionnaire est terminé ;
+ * le montant et le canal viennent du bonus créé (questionnaire_bonus_creer), jamais d'une valeur fixe.
+ */
+export function phraseBonusMax(
+  b: { ok?: boolean; lundi?: string | null; raison?: string; montant?: number | null; canal?: string | null },
+  posterId: string | null,
+  canalPosteur: string | null,
+): string {
+  if (!b.ok) return posterId ? `Pas de bonus (${b.raison ?? "?"}).` : "Réponse non reliée à un posteur : pas de bonus.";
+  const jj = b.lundi ? `${b.lundi.slice(8, 10)}/${b.lundi.slice(5, 7)}` : "";
+  const montant = Number.isFinite(Number(b.montant)) && Number(b.montant) > 0 ? `${Number(b.montant)} $` : "?";
+  return `Bonus ${montant} ajouté à sa paie du lundi ${jj} (${nomPaie(b.canal ?? canalPosteur)}).`;
+}

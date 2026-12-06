@@ -237,6 +237,10 @@ async function relever(comptes, parCompte) {
   return { items, cout: run.usageTotalUsd ?? null, minutes: Math.round((Date.now() - debut) / 60_000) };
 }
 
+// Une légende coupée au milieu d'un emoji garde un demi-caractère que la base refuse
+// (PGRST102, relevé des 13 comptes du 6/12) : on coupe par caractère et on retire les restes.
+const legendeDe = (t) => (t ? Array.from(String(t)).slice(0, 500).join("").replace(/[\ud800-\udfff]/gu, "") || null : null);
+
 function versPost(item) {
   const id = item.id ? String(item.id) : null;
   if (!id || !/^\d{10,25}$/.test(id)) return null;
@@ -253,7 +257,7 @@ function versPost(item) {
     partages: Number(item.shareCount ?? 0),
     enregistrements: Number(item.collectCount ?? 0),
     commentaires: Number(item.commentCount ?? 0),
-    legende: item.text ? String(item.text).slice(0, 500) : null,
+    legende: legendeDe(item.text),
     slides: Array.isArray(item.slideshowImageLinks) && item.slideshowImageLinks.length ? item.slideshowImageLinks.length : null,
     musique: musique.musicName || musique.musicId ? { titre: musique.musicName ?? null, id: musique.musicId ? String(musique.musicId) : null } : null,
     total_compte: Number(auteur.video ?? 0) || null,
@@ -451,7 +455,7 @@ const releves = [];
 let coutTotal = 0;
 const relu = args.includes("--relu") ? args[args.indexOf("--relu") + 1] : null;
 if (relu) {
-  releves.push(...JSON.parse(readFileSync(relu, "utf8")));
+  releves.push(...JSON.parse(readFileSync(relu, "utf8")).map((p) => ({ ...p, legende: legendeDe(p.legende) })));
   console.log(`Relevé relu dans ${relu} : ${releves.length} posts (Apify non rappelé)`);
 } else {
   for (const [liste, parCompte] of [

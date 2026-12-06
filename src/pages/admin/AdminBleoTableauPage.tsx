@@ -19,6 +19,7 @@ import {
 } from "@/features/bleo/api";
 import { CATEGORIES_PLAN, formaterJour, formaterNombre, formaterPart, formaterQuand, part } from "@/features/bleo/format";
 import { BarresEmpilees, BarresJours, BarreTranches, Legende, type LigneJours, type SerieEmpilee } from "@/features/bleo/GraphesTableau";
+import { CarteTenue } from "@/features/bleo/CarteTenue";
 import { EnteteTableau, EtatRequete, Ligne, TD, TD_NUM, TH, TH_NUM, Tableau, TitreCarte, selectClass } from "@/features/bleo/ui";
 import { cn } from "@/lib/utils";
 
@@ -682,6 +683,8 @@ export function AdminBleoTableauPage() {
             <CarteAlertes alertes={alertes} />
             <CartePlan d={d} />
           </div>
+
+          <CarteTenue />
 
           <section className="space-y-3" aria-labelledby="bleo-tableau-podz">
             <div className="space-y-1">

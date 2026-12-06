@@ -20,7 +20,7 @@
 --   - Le relevé du lundi relève en entier un compte modèle jamais relevé : un compte ajouté depuis
 --     la Bible a ses posts à 10 k dans le manifeste et au compteur le lundi suivant.
 --
--- ⏳ Pas encore appliquée (6/12) : attend la réponse de Max sur la confirmation de la base (0984).
+-- ✅ Appliquée le 2026-12-06 à 15 h 53 (heure de Paris, MCP), sur go de Max.
 --
 -- Retour arrière : `drop function public.podz_modele(text, text, text)` ; les modèles remplis
 -- restent justes (ils ne décident de rien d'autre que du relevé).

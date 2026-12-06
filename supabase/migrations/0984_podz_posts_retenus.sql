@@ -15,8 +15,7 @@
 --     qui viennent d'un post TikTok. À 0, le podz écrit des originaux (alpha_male, rh…) : aucun
 --     post du modèle n'y est « refait », la page le dit au lieu d'afficher « à refaire ».
 --
--- ⏳ Pas encore appliquée : le 6/12 vers 16 h, la base a demandé une confirmation (le compteur est
--- recréé : `drop function`), restée sans réponse. À appliquer sur la réponse de Max.
+-- ✅ Appliquée le 2026-12-06 à 15 h 53 (heure de Paris, MCP), sur go de Max.
 --
 -- Retour arrière : réappliquer les deux fonctions de 0982, puis
 -- `alter table public.podz_posts_modeles drop column retenu`.

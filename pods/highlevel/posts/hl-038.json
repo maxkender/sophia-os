@@ -1,7 +1,7 @@
 {
   "id": "hl-038",
   "type_bleo": "declinaison",
-  "parent_contenu_id": "b3a60186-1cfa-412a-b7f8-1b2dbacb16d7",
+  "parent_contenu_id": "876e228e-0b80-4567-93e3-4ea42645f0e9",
   "source": {
     "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
     "vues": 2100000,
@@ -12,7 +12,7 @@
     "titre": "M83 Solitude",
     "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
   },
-  "notes": "Déclinaison G2 de hl-024 (« What to say when she tests you. » ; accroche reformulée : « HER TESTS, YOUR ANSWERS. »). Gabarit « She says: / You say: ». Carte Artura (3) : Turner, Whalers (The Met 437854), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : tableau de vers 1845 ; Turner, né en 1775, avait autour de soixante-dix ans. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "notes": "Déclinaison G2 de la famille « What to say when she tests you. » (parent hl-028 depuis la boîte du 06/12 ; d'abord écrite sur hl-024) (« What to say when she tests you. » ; accroche reformulée : « HER TESTS, YOUR ANSWERS. »). Gabarit « She says: / You say: ». Carte Artura (3) : Turner, Whalers (The Met 437854), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : tableau de vers 1845 ; Turner, né en 1775, avait autour de soixante-dix ans. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
   "oeuvres": {
     "images/oeuvres/turner-baleiniers.jpg": {
       "musee": "The Met",

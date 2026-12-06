@@ -7,10 +7,36 @@
   "accroche": "(5 slides, 7,9 k enregistrements ; légende #healing)"
  },
  "titre": {
-  "en": "How your favorite time of day reveals what you look for"
+  "en": "How your favorite time of day reveals what you look for",
+  "de": "Was deine liebste Tageszeit darüber verrät, was du suchst",
+  "fr": "Ton moment préféré de la journée révèle ce que tu cherches",
+  "it": "Il tuo momento preferito della giornata rivela cosa cerchi",
+  "es": "Lo que tu momento favorito del día revela sobre lo que buscas",
+  "pt-BR": "Sua hora favorita do dia revela o que você procura",
+  "nl": "Wat je favoriete moment van de dag zegt over wat je zoekt",
+  "pl": "Twoja ulubiona pora dnia zdradza, czego szukasz",
+  "tr": "Günün en sevdiğin saati ne aradığını ele veriyor",
+  "sr": "Tvoje omiljeno doba dana otkriva šta tražiš",
+  "hu": "A kedvenc napszakod elárulja, mit keresel",
+  "ro": "Ce spune ora ta preferată din zi despre ce cauți",
+  "lv": "Tavs mīļākais diennakts laiks atklāj, ko tu meklē",
+  "cs": "Tvoje oblíbená denní doba prozradí, co hledáš"
  },
  "legendes": {
-  "en": "morning, midday or sunset? 🌅\n#art #paintings #arthistory #slowliving #light"
+  "en": "morning, midday or sunset? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "de": "morgens, mittags oder bei Sonnenuntergang? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "fr": "matin, midi ou coucher de soleil ? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "it": "mattina, mezzogiorno o tramonto? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "es": "¿mañana, mediodía o atardecer? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "pt-BR": "manhã, meio-dia ou pôr do sol? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "nl": "ochtend, middag of zonsondergang? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "pl": "poranek, południe czy zachód słońca? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "tr": "sabah, öğle mi gün batımı mı? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "sr": "jutro, podne ili zalazak sunca? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "hu": "reggel, dél vagy naplemente? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "ro": "dimineața, la prânz sau la apus? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "lv": "rīts, pusdienlaiks vai saulriets? 🌅\n#art #paintings #arthistory #slowliving #light",
+  "cs": "ráno, poledne, nebo západ slunce? 🌅\n#art #paintings #arthistory #slowliving #light"
  },
  "musique": {
   "titre": "original sound (Bobo)",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "How your favorite time of day reveals {what you look for}"
+   },
+   "de": {
+    "titre": "Was deine liebste Tageszeit darüber verrät, {was du suchst}"
+   },
+   "fr": {
+    "titre": "Ton moment préféré de la journée révèle {ce que tu cherches}"
+   },
+   "it": {
+    "titre": "Il tuo momento preferito della giornata rivela {cosa cerchi}"
+   },
+   "es": {
+    "titre": "Lo que tu momento favorito del día revela sobre {lo que buscas}"
+   },
+   "pt-BR": {
+    "titre": "Sua hora favorita do dia revela {o que você procura}"
+   },
+   "nl": {
+    "titre": "Wat je favoriete moment van de dag zegt over {wat je zoekt}"
+   },
+   "pl": {
+    "titre": "Twoja ulubiona pora dnia zdradza, {czego szukasz}"
+   },
+   "tr": {
+    "titre": "Günün en sevdiğin saati {ne aradığını} ele veriyor"
+   },
+   "sr": {
+    "titre": "Tvoje omiljeno doba dana otkriva {šta tražiš}"
+   },
+   "hu": {
+    "titre": "A kedvenc napszakod elárulja, {mit keresel}"
+   },
+   "ro": {
+    "titre": "Ce spune ora ta preferată din zi despre {ce cauți}"
+   },
+   "lv": {
+    "titre": "Tavs mīļākais diennakts laiks atklāj, {ko tu meklē}"
+   },
+   "cs": {
+    "titre": "Tvoje oblíbená denní doba prozradí, {co hledáš}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "Early morning",
     "texte": "You like a fresh start. Troyon painted a donkey, a few sheep and a dog on a misty road, the day still soft around them."
+   },
+   "de": {
+    "titre": "Früher Morgen",
+    "texte": "Du magst Neuanfänge. Troyon hat einen Esel, ein paar Schafe und einen Hund auf einem nebligen Weg gemalt. Der Tag um sie herum ist noch ganz sanft."
+   },
+   "fr": {
+    "titre": "Tôt le matin",
+    "texte": "Tu aimes repartir de zéro. Troyon a peint un âne, quelques moutons et un chien sur une route brumeuse, la journée encore douce autour d'eux."
+   },
+   "it": {
+    "titre": "Mattina presto",
+    "texte": "Ti piacciono i nuovi inizi. Troyon ha dipinto un asino, qualche pecora e un cane su una strada nebbiosa, con la giornata ancora morbida intorno."
+   },
+   "es": {
+    "titre": "A primera hora",
+    "texte": "Te gusta empezar de cero. Troyon pintó un burro, unas ovejas y un perro en un camino con niebla, con el día todavía suave a su alrededor."
+   },
+   "pt-BR": {
+    "titre": "Bem cedinho",
+    "texte": "Você gosta de recomeçar. Troyon pintou um burro, algumas ovelhas e um cachorro numa estrada com neblina, o dia ainda suave ao redor."
+   },
+   "nl": {
+    "titre": "Vroege ochtend",
+    "texte": "Je houdt van een frisse start. Troyon schilderde een ezel, een paar schapen en een hond op een mistige weg, de dag nog zacht om hen heen."
+   },
+   "pl": {
+    "titre": "Wczesny poranek",
+    "texte": "Lubisz nowe początki. Troyon namalował osła, kilka owiec i psa na zamglonej drodze, a dzień wokół nich jest jeszcze miękki."
+   },
+   "tr": {
+    "titre": "Sabahın erken saatleri",
+    "texte": "Taze başlangıçları seversin. Troyon, sisli bir yolda bir eşek, birkaç koyun ve bir köpek resmetti; gün etraflarında hâlâ yumuşacık."
+   },
+   "sr": {
+    "titre": "Rano jutro",
+    "texte": "Voliš nove početke. Trojon je naslikao magarca, nekoliko ovaca i psa na maglovitom putu, dok je dan oko njih još mekan."
+   },
+   "hu": {
+    "titre": "Kora reggel",
+    "texte": "Szereted az új kezdetet. Troyon egy szamarat, néhány birkát és egy kutyát festett egy ködös úton, körülöttük még puha a nap."
+   },
+   "ro": {
+    "titre": "Dimineața devreme",
+    "texte": "Îți plac începuturile. Troyon a pictat un măgar, câteva oi și un câine pe un drum în ceață, cu ziua încă blândă în jurul lor."
+   },
+   "lv": {
+    "titre": "Agrs rīts",
+    "texte": "Tev patīk svaigs sākums. Troyon uzgleznoja ēzeli, dažas aitas un suni uz miglaina ceļa, un diena ap tiem vēl ir maiga."
+   },
+   "cs": {
+    "titre": "Brzy ráno",
+    "texte": "Baví tě nové začátky. Troyon namaloval osla, pár ovcí a psa na mlhavé cestě a den kolem nich je ještě měkký."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "Midday",
     "texte": "You look for people. Manet painted the Monet family in their sunny garden: Camille and their son on the grass, Claude with his watering can. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Mittag",
+    "texte": "Du suchst Menschen. Manet hat die Familie Monet in ihrem sonnigen Garten gemalt: Camille und ihr Sohn im Gras, Claude mit seiner Gießkanne. Mit Artura habe ich wieder hinschauen gelernt, ein Gemälde nach dem anderen."
+   },
+   "fr": {
+    "titre": "Midi",
+    "texte": "Tu cherches les gens. Manet a peint la famille Monet dans son jardin ensoleillé : Camille et leur fils dans l'herbe, Claude avec son arrosoir. J'ai réappris à regarder, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Mezzogiorno",
+    "texte": "Cerchi le persone. Manet ha dipinto la famiglia Monet nel giardino pieno di sole: Camille e il figlio sull'erba, Claude con l'annaffiatoio. Ho reimparato a guardare un dipinto alla volta, su Artura."
+   },
+   "es": {
+    "titre": "Mediodía",
+    "texte": "Buscas a la gente. Manet pintó a la familia Monet en su jardín soleado: Camille y su hijo en la hierba, Claude con su regadera. Volví a aprender a mirar, un cuadro cada vez, en Artura."
+   },
+   "pt-BR": {
+    "titre": "Meio-dia",
+    "texte": "Você procura gente. Manet pintou a família Monet no jardim ensolarado: Camille e o filho na grama, Claude com o regador. Reaprendi a olhar um quadro de cada vez, no Artura."
+   },
+   "nl": {
+    "titre": "Middag",
+    "texte": "Je zoekt mensen. Manet schilderde de familie Monet in hun zonnige tuin: Camille en hun zoon in het gras, Claude met zijn gieter. Ik leerde opnieuw kijken, één schilderij tegelijk, op Artura."
+   },
+   "pl": {
+    "titre": "Południe",
+    "texte": "Szukasz ludzi. Manet namalował rodzinę Monetów w słonecznym ogrodzie: Camille i syn na trawie, Claude z konewką. Znów nauczyłam się patrzeć, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "Öğle",
+    "texte": "İnsanları ararsın. Manet, Monet ailesini güneşli bahçelerinde resmetti: Camille ve oğulları çimenlerde, Claude elinde sulama kovasıyla. Artura uygulamasında her seferinde bir tabloyla yeniden bakmayı öğrendim."
+   },
+   "sr": {
+    "titre": "Podne",
+    "texte": "Tražiš ljude. Mane je naslikao porodicu Mone u njihovoj sunčanoj bašti: Kamij i sina na travi, Kloda s kanticom za zalivanje. Ponovo sam naučila da gledam, sliku po sliku, u aplikaciji Artura."
+   },
+   "hu": {
+    "titre": "Dél",
+    "texte": "Embereket keresel. Manet a Monet családot festette a napsütötte kertjükben: Camille és a fiuk a fűben, Claude a locsolókannájával. Az Artura alkalmazásban tanultam meg újra nézni, egyszerre egy festményt."
+   },
+   "ro": {
+    "titre": "La prânz",
+    "texte": "Cauți oameni. Manet a pictat familia Monet în grădina lor însorită: Camille și fiul lor pe iarbă, Claude cu stropitoarea. În aplicația Artura am învățat să privesc din nou, câte un tablou pe rând."
+   },
+   "lv": {
+    "titre": "Pusdienlaiks",
+    "texte": "Tu meklē cilvēkus. Manet uzgleznoja Monet ģimeni viņu saulainajā dārzā: Camille un viņu dēls zālē, Claude ar lejkannu. Lietotnē Artura es iemācījos atkal skatīties, pa vienai gleznai."
+   },
+   "cs": {
+    "titre": "Poledne",
+    "texte": "Hledáš lidi. Manet namaloval rodinu Monet na jejich slunné zahradě: Camille a jejich syn v trávě, Claude s konví. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "Sunset",
     "texte": "You look for calm. Koekkoek painted the Rhine valley in warm evening light, everything slowing down at once."
+   },
+   "de": {
+    "titre": "Sonnenuntergang",
+    "texte": "Du suchst Ruhe. Koekkoek hat das Rheintal im warmen Abendlicht gemalt. Alles wird auf einmal langsamer."
+   },
+   "fr": {
+    "titre": "Coucher de soleil",
+    "texte": "Tu cherches le calme. Koekkoek a peint la vallée du Rhin dans la lumière chaude du soir. Tout ralentit d'un coup."
+   },
+   "it": {
+    "titre": "Tramonto",
+    "texte": "Cerchi la calma. Koekkoek ha dipinto la valle del Reno nella luce calda della sera. Tutto rallenta insieme."
+   },
+   "es": {
+    "titre": "Atardecer",
+    "texte": "Buscas calma. Koekkoek pintó el valle del Rin con la luz cálida de la tarde. Todo va más lento a la vez."
+   },
+   "pt-BR": {
+    "titre": "Pôr do sol",
+    "texte": "Você procura calma. Koekkoek pintou o vale do Reno na luz quente do fim de tarde, tudo desacelerando ao mesmo tempo."
+   },
+   "nl": {
+    "titre": "Zonsondergang",
+    "texte": "Je zoekt rust. Koekkoek schilderde het Rijndal in warm avondlicht, alles dat tegelijk vertraagt."
+   },
+   "pl": {
+    "titre": "Zachód słońca",
+    "texte": "Szukasz spokoju. Koekkoek namalował dolinę Renu w ciepłym wieczornym świetle, gdy wszystko naraz zwalnia."
+   },
+   "tr": {
+    "titre": "Gün batımı",
+    "texte": "Huzur ararsın. Koekkoek, Ren vadisini sıcak akşam ışığında resmetti; her şey aynı anda yavaşlıyor."
+   },
+   "sr": {
+    "titre": "Zalazak sunca",
+    "texte": "Tražiš mir. Kukuk je naslikao dolinu Rajne u toploj večernjoj svetlosti, kad sve odjednom usporava."
+   },
+   "hu": {
+    "titre": "Naplemente",
+    "texte": "Nyugalmat keresel. Koekkoek a Rajna völgyét festette meleg esti fényben, ahol minden egyszerre lelassul."
+   },
+   "ro": {
+    "titre": "La apus",
+    "texte": "Cauți liniștea. Koekkoek a pictat valea Rinului în lumina caldă a serii, când totul încetinește deodată."
+   },
+   "lv": {
+    "titre": "Saulriets",
+    "texte": "Tu meklē mieru. Koekkoek uzgleznoja Reinas ieleju siltā vakara gaismā, kad viss vienlaikus palēninās."
+   },
+   "cs": {
+    "titre": "Západ slunce",
+    "texte": "Hledáš klid. Koekkoek namaloval údolí Rýna v teplém večerním světle, kdy se všechno najednou zpomalí."
    }
   }
  ]

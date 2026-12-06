@@ -43,5 +43,10 @@
   {"rang":28,"url":"https://www.tiktok.com/@bittersheeps/photo/7489682252809391406","publie_le":"2025-04-05","vues":7654,"likes":696,"enregistrements":34,"partages":40,"slides":5,"legende":"#fyp #foryou #fypage #foryoupage #fypシ #fypシ゚viral #viral #trending","musique":{"titre":"Outfit","id":"7452948646768068625"}},
   {"rang":29,"url":"https://www.tiktok.com/@bittersheeps/photo/7513047360159714603","publie_le":"2025-06-07","vues":6819,"likes":1015,"enregistrements":60,"partages":9,"slides":6,"legende":"sources? you can fact check on google. #fyp","musique":{"titre":"For The Summer, Or Forever","id":"6763834349931481090"}},
   {"rang":30,"url":"https://www.tiktok.com/@bittersheeps/photo/7518913630071524621","publie_le":"2025-06-22","vues":6654,"likes":573,"enregistrements":134,"partages":20,"slides":6,"legende":"#fyp #bittersheeps #foryou #foryoupage #eurosummer #summer #fypシ゚viral #world","musique":{"titre":"Old Man","id":"6705080101127587841"}}
- ]
+ ],
+ "posts_prouves": {
+  "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
+  "videos": false,
+  "releve_complet_le": "2026-12-06"
+ }
 }

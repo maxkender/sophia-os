@@ -33,7 +33,7 @@ Le label est 100 % podz : il ne doit pas servir chaque jour le même post tradui
 - **Une couverture par langue** (demande d'Adrien du 17/11) : les comptes ne doivent jamais montrer la même couverture.
 	- Liste : une image de couverture différente dans chaque langue (`slides[0].<langue>.image`), et pas celles du post précédent. Réserve : les cerveaux en IRM de `images/cerveau-*.jpg` (pas `cerveau-02`, raté) et les images de `images/` qui vont avec le sujet ; régénère des cerveaux quand la réserve s'use.
 	- Iceberg : son décor, une variante par langue (`slides[0].<langue>.variante`, 0 à 6 : miroir, zoom, teinte), dans l'ordre de `LANGUES`. Un contenu ne va qu'à un compte par langue (0720) : un 2e compte dans une langue double les posts à faire.
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

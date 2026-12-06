@@ -24,7 +24,7 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Le label** : `milly` (migration 0779), qui sert **Sophia seule**, 100 % podz, genre non fixé (son public est mixte). L'OS le range en voie 2 dès le premier original validé (avant : `npm run boite` dit voie 1, c'est normal). Aucun compte au lancement : la règle « démarrage d'un podz » ou Adrien et Max (Pilotage). `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **En anglais d'abord, puis dans les 11 langues du label** (`LANGUES` dans `atelier/api.ts` : en, fr, es, es-419, it, tr, pt-BR, sl, hr, de, hu, depuis la refonte des labels du 20/11 ; `npm run livrer` ne livre que celles où le label a un compte). Chaque langue est écrite nativement, pas mot à mot : même gabarit, mêmes images, mêmes faits. Son ton : sérieux, dense, un peu « manuel de neurosciences », des majuscules aux mots des titres en anglais (« Sleep Is When Intelligence Is Consolidated »). Cormorant dessine ses accents hauts et détachés : c'est sa forme, pas un bug.
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

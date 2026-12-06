@@ -1,0 +1,87 @@
+{
+ "id": "md-061",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "a847d905-8548-4e39-801e-96a1df45806b",
+ "titre": {
+  "en": "Paintings That Make Me Feel Tiny"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #ruisdael #boudin #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/ruisdael-bles2.jpg": {
+   "musee": "The Met",
+   "id": "437547",
+   "titre": "Grainfields",
+   "artiste": "Jacob van Ruisdael",
+   "date": "mid- or late 1660s",
+   "url": "https://www.metmuseum.org/art/collection/search/437547"
+  },
+  "images/oeuvres/boudin-dieppe.jpg": {
+   "musee": "The Met",
+   "id": "437987",
+   "titre": "On the Beach, Dieppe",
+   "artiste": "Eugène Boudin",
+   "date": "1864",
+   "url": "https://www.metmuseum.org/art/collection/search/437987"
+  },
+  "images/oeuvres/daubigny-cigognes.jpg": {
+   "musee": "The Met",
+   "id": "436083",
+   "titre": "A River Landscape with Storks",
+   "artiste": "Charles-François Daubigny",
+   "date": "1864",
+   "url": "https://www.metmuseum.org/art/collection/search/436083"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin10-04.jpg": "https://www.pinterest.com/pin/988117974502940470/"
+ },
+ "notes": "Déclinaison G2 de md-009 (« Paintings That Make Me Feel So Small », 0/3 dans la boîte du 6/12) : même promesse, autres mots. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Ruisdael, Champs de blé (milieu ou fin des années 1660) ; Goethe, « Ruysdael als Dichter » (1816). Boudin, Sur la plage, Dieppe (1864) : « le roi des ciels », mot attribué à Corot. Daubigny, Paysage de rivière avec cigognes (1864) : juré du Salon de 1868, défend Monet, Renoir, Pissarro ; démissionne en 1870 quand Monet est refusé. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin10-04.jpg",
+   "en": {
+    "titre": "Paintings That Make Me Feel Tiny"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ruisdael-bles2.jpg",
+   "en": {
+    "titre": "Grainfields",
+    "texte": "was painted by Ruisdael in the 1660s, under a sky that takes up most of the canvas. In 1816 Goethe wrote a whole essay calling Ruisdael a poet.",
+    "artiste": "Jacob van Ruisdael"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/boudin-dieppe.jpg",
+   "en": {
+    "titre": "On the Beach, Dieppe",
+    "texte": "was painted in 1864 by Boudin, whose skies were so admired that Corot called him the king of the skies.",
+    "artiste": "Eugène Boudin"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/daubigny-cigognes.jpg",
+   "en": {
+    "titre": "A River Landscape with Storks",
+    "texte": "was painted in 1864. Four years later Daubigny sat on the Salon jury and fought to let in young painters like Monet and Renoir. I learned to see the storks hiding in the reeds on Artura, one artwork a day with its story.",
+    "artiste": "Charles-François Daubigny"
+   }
+  }
+ ]
+}

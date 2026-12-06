@@ -1,0 +1,86 @@
+{
+ "id": "md-062",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Of Places I'd Wake Up In"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #pissarro #sisley #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/pissarro-tuileries.jpg": {
+   "musee": "The Met",
+   "id": "437313",
+   "titre": "The Garden of the Tuileries on a Spring Morning",
+   "artiste": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/437313"
+  },
+  "images/oeuvres/sisley-villeneuve.jpg": {
+   "musee": "The Met",
+   "id": "437680",
+   "titre": "The Bridge at Villeneuve-la-Garenne",
+   "artiste": "Alfred Sisley",
+   "date": "1872",
+   "url": "https://www.metmuseum.org/art/collection/search/437680"
+  },
+  "images/oeuvres/hobbema-village.jpg": {
+   "musee": "The Met",
+   "id": "436652",
+   "titre": "Entrance to a Village",
+   "artiste": "Meyndert Hobbema",
+   "date": "ca. 1665",
+   "url": "https://www.metmuseum.org/art/collection/search/436652"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin10-05.jpg": "https://www.pinterest.com/pin/1118018676263118735/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Pissarro, Le Jardin des Tuileries, matin de printemps (1899) : appartement 204 rue de Rivoli (1899), série des Tuileries. Sisley, Le Pont de Villeneuve-la-Garenne (1872) : ruine de l'entreprise paternelle après 1870-71, vit de sa peinture dans la gêne. Hobbema, Entrée d'un village (vers 1665) ; L'Allée de Middelharnis (1689, National Gallery, Londres). Slide Artura : version `cta B` (la barque sous le pont), son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin10-05.jpg",
+   "en": {
+    "titre": "Paintings Of Places I'd Wake Up In"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/pissarro-tuileries.jpg",
+   "en": {
+    "titre": "The Garden of the Tuileries on a Spring Morning",
+    "texte": "was painted in 1899 from Pissarro's apartment on the rue de Rivoli. He painted the same garden again and again from that window, in every season.",
+    "artiste": "Camille Pissarro"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/sisley-villeneuve.jpg",
+   "en": {
+    "titre": "The Bridge at Villeneuve-la-Garenne",
+    "texte": "was painted in 1872, the year after the war that ruined Sisley's father. From then on, he lived on what his paintings sold, which was very little. I only noticed the little boat under the bridge because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Alfred Sisley"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/hobbema-village.jpg",
+   "en": {
+    "titre": "Entrance to a Village",
+    "texte": "was painted around 1665 by Hobbema. His most famous painting, The Avenue at Middelharnis, came much later, in 1689, when he hardly painted anymore.",
+    "artiste": "Meindert Hobbema"
+   }
+  }
+ ]
+}

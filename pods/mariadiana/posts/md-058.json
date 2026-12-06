@@ -1,0 +1,87 @@
+{
+ "id": "md-058",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "5a1a08df-021c-4041-9073-e0710d63d172",
+ "titre": {
+  "en": "Paintings That Stopped Me In My Tracks"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #franshals #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/vangogh-berceuse.jpg": {
+   "musee": "The Met",
+   "id": "437984",
+   "titre": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/437984"
+  },
+  "images/oeuvres/hals-carnaval.jpg": {
+   "musee": "The Met",
+   "id": "436622",
+   "titre": "Merrymakers at Shrovetide",
+   "artiste": "Frans Hals",
+   "date": "ca. 1616–17",
+   "url": "https://www.metmuseum.org/art/collection/search/436622"
+  },
+  "images/oeuvres/lenain-famille.jpg": {
+   "musee": "The Met",
+   "id": "438779",
+   "titre": "A Peasant Family",
+   "artiste": "Antoine Le Nain",
+   "date": "ca. 1640–48",
+   "url": "https://www.metmuseum.org/art/collection/search/438779"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin10-07.jpg": "https://www.pinterest.com/pin/1103452346187002949/"
+ },
+ "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Van Gogh, La Berceuse (1889) : Augustine Roulin ; cinq versions ; lettres à Theo : en triptyque entre deux Tournesols. Hals, Joyeux drilles de mardi gras (vers 1616-17) : personnages du théâtre de carnaval (Peeckelhaeringh, Hans Worst), fiche du Met. Antoine Le Nain, Une famille de paysans (vers 1640-48, cuivre) : frères Antoine, Louis et Mathieu, signature « Le Nain » seule, attributions débattues. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin10-07.jpg",
+   "en": {
+    "titre": "Paintings That Stopped Me In My Tracks"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/vangogh-berceuse.jpg",
+   "en": {
+    "titre": "La Berceuse",
+    "texte": "is Augustine Roulin, the postman's wife, holding the rope of a cradle we can't see. Van Gogh painted five versions and imagined each one hanging between two of his sunflower paintings.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/hals-carnaval.jpg",
+   "en": {
+    "titre": "Merrymakers at Shrovetide",
+    "texte": "is one of Frans Hals's earliest paintings, around 1616. The men around the young dandy are stock characters from carnival plays, with their sausages and silly hats.",
+    "artiste": "Frans Hals"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/lenain-famille.jpg",
+   "en": {
+    "titre": "A Peasant Family",
+    "texte": "was painted on copper by Antoine Le Nain, one of three painter brothers who signed only their last name. Historians still argue over which brother painted what. I learned to see how quietly each face looks out at us on Artura, one artwork a day with its story.",
+    "artiste": "Antoine Le Nain"
+   }
+  }
+ ]
+}

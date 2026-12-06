@@ -1,0 +1,87 @@
+{
+ "id": "md-060",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "5a1a08df-021c-4041-9073-e0710d63d172",
+ "titre": {
+  "en": "Paintings That Stopped Me In My Tracks"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #poussin #vangogh #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/poussin-renaud.jpg": {
+   "musee": "The Met",
+   "id": "437327",
+   "titre": "The Companions of Rinaldo",
+   "artiste": "Nicolas Poussin",
+   "date": "ca. 1633",
+   "url": "https://www.metmuseum.org/art/collection/search/437327"
+  },
+  "images/oeuvres/vangogh-lauriers.jpg": {
+   "musee": "The Met",
+   "id": "436530",
+   "titre": "Oleanders",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436530"
+  },
+  "images/oeuvres/fantin-autoportrait.jpg": {
+   "musee": "The Met",
+   "id": "436297",
+   "titre": "Self-Portrait",
+   "artiste": "Henri Fantin-Latour",
+   "date": "ca. 1858",
+   "url": "https://www.metmuseum.org/art/collection/search/436297"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin10-03.jpg": "https://www.pinterest.com/pin/912964155751408482/"
+ },
+ "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Poussin, Les Compagnons de Renaud (vers 1633) : La Jérusalem délivrée (Tasse), chant XIV. Van Gogh, Lauriers-roses (1888, Arles) : le livre est La Joie de vivre de Zola (fiche du Met). Fantin-Latour (né en 1836), Autoportrait (vers 1858) ; Hommage à Delacroix (1864, Orsay) avec Manet, Whistler, Baudelaire. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin10-03.jpg",
+   "en": {
+    "titre": "Paintings That Stopped Me In My Tracks"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/poussin-renaud.jpg",
+   "en": {
+    "titre": "The Companions of Rinaldo",
+    "texte": "comes from Tasso's poem Jerusalem Delivered: two knights fight their way past a dragon to rescue their friend. Poussin painted it in Rome around 1633.",
+    "artiste": "Nicolas Poussin"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vangogh-lauriers.jpg",
+   "en": {
+    "titre": "Oleanders",
+    "texte": "was painted in Arles in 1888. The yellow book on the table is Émile Zola's novel La Joie de vivre. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/fantin-autoportrait.jpg",
+   "en": {
+    "titre": "Self-Portrait",
+    "texte": "was painted by Henri Fantin-Latour around 1858, when he was 22. A few years later he painted his friends Manet, Whistler and Baudelaire gathered around a portrait of Delacroix.",
+    "artiste": "Henri Fantin-Latour"
+   }
+  }
+ ]
+}

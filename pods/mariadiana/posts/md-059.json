@@ -1,0 +1,87 @@
+{
+ "id": "md-059",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "5a1a08df-021c-4041-9073-e0710d63d172",
+ "titre": {
+  "en": "Paintings That Stopped Me In My Tracks"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #gauguin #holbein #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/gauguin-ferme.jpg": {
+   "musee": "The Met",
+   "id": "436448",
+   "titre": "A Farm in Brittany",
+   "artiste": "Paul Gauguin",
+   "date": "ca. 1894",
+   "url": "https://www.metmuseum.org/art/collection/search/436448"
+  },
+  "images/oeuvres/watteau-comediens.jpg": {
+   "musee": "The Met",
+   "id": "437925",
+   "titre": "The French Comedians",
+   "artiste": "Antoine Watteau",
+   "date": "ca. 1720",
+   "url": "https://www.metmuseum.org/art/collection/search/437925"
+  },
+  "images/oeuvres/holbein-hertenstein.jpg": {
+   "musee": "The Met",
+   "id": "436657",
+   "titre": "Benedikt von Hertenstein (born about 1495, died 1522)",
+   "artiste": "Hans Holbein the Younger",
+   "date": "1517",
+   "url": "https://www.metmuseum.org/art/collection/search/436657"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin10-02.jpg": "https://www.pinterest.com/pin/754564112607858686/"
+ },
+ "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Gauguin, Une ferme en Bretagne (vers 1894) : rixe avec des marins à Concarneau (mai 1894), cheville brisée, séquelles durables. Watteau, Les Comédiens-Français (vers 1720) : mort en juillet 1721 (tuberculose). Holbein le Jeune, Benedikt von Hertenstein (1517) : Holbein né vers 1497 ; Hertenstein tué à la bataille de la Bicoque (1522) ; frise d'après Mantegna (fiche du Met). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin10-02.jpg",
+   "en": {
+    "titre": "Paintings That Stopped Me In My Tracks"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/gauguin-ferme.jpg",
+   "en": {
+    "titre": "A Farm in Brittany",
+    "texte": "was painted around 1894, back in France between his trips to Tahiti. That year, in a brawl with sailors in Concarneau, Gauguin's ankle was broken; it never healed properly.",
+    "artiste": "Paul Gauguin"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/watteau-comediens.jpg",
+   "en": {
+    "titre": "The French Comedians",
+    "texte": "shows actors of the Comédie-Française taking a bow. Watteau painted it around 1720, a year before he died of tuberculosis.",
+    "artiste": "Antoine Watteau"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/holbein-hertenstein.jpg",
+   "en": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "was painted in 1517 by a Holbein of about twenty. The young man in the red hat was killed in battle five years later, at Bicocca. I only noticed the frieze of soldiers above his head because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Hans Holbein the Younger"
+   }
+  }
+ ]
+}

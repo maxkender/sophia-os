@@ -1,0 +1,86 @@
+{
+ "id": "md-063",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Smell Like The Sea"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #courbet #jongkind #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/courbet-barque.jpg": {
+   "musee": "The Met",
+   "id": "436012",
+   "titre": "The Fishing Boat",
+   "artiste": "Gustave Courbet",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/436012"
+  },
+  "images/oeuvres/jongkind-honfleur.jpg": {
+   "musee": "The Met",
+   "id": "436785",
+   "titre": "Honfleur",
+   "artiste": "Johan Barthold Jongkind",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/436785"
+  },
+  "images/oeuvres/daubigny-etaples.jpg": {
+   "musee": "The Met",
+   "id": "436084",
+   "titre": "Boats on the Seacoast at Etaples",
+   "artiste": "Charles-François Daubigny",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/436084"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin10-09.jpg": "https://www.pinterest.com/pin/716353884526072485/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Courbet, La Barque de pêche (1865) : été 1865 à Trouville avec Whistler. Jongkind, Honfleur (1865) : Monet, « c'est à lui que je dois l'éducation définitive de mon œil ». Daubigny, Bateaux sur la côte à Étaples (1871) : à Londres pendant la guerre de 1870, présente Monet au marchand Durand-Ruel. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin10-09.jpg",
+   "en": {
+    "titre": "Paintings That Smell Like The Sea"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/courbet-barque.jpg",
+   "en": {
+    "titre": "The Fishing Boat",
+    "texte": "was painted in 1865 on the Normandy coast, the summer Courbet spent painting beside his friend Whistler at Trouville.",
+    "artiste": "Gustave Courbet"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/jongkind-honfleur.jpg",
+   "en": {
+    "titre": "Honfleur",
+    "texte": "was painted by Johan Barthold Jongkind in 1865. Monet later said he owed Jongkind the final education of his eye.",
+    "artiste": "Johan Barthold Jongkind"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/daubigny-etaples.jpg",
+   "en": {
+    "titre": "Boats on the Seacoast at Étaples",
+    "texte": "was painted in 1871, after Daubigny came back from London, where he had fled the war and helped a young Monet sell his paintings. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Charles-François Daubigny"
+   }
+  }
+ ]
+}

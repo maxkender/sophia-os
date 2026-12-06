@@ -325,7 +325,7 @@ Trois mesures, lues dans le plan qui vient d'être tiré :
 | Orange | ni vert ni rouge | le label est signalé, avec ses candidats d'éclaireurs en attente. Si R7 < 50 % et que le label a des imports de 30 à 60 jours : bouton « ouvrir les vieux imports » (`age_max_import_jours_labels` à 60, réversible, noté au journal) |
 | Rouge | R7 < 25 % et T < 3 jours et aucun import valide en 7 jours | comme orange, et le label de secours est affiché |
 | Rouge 7 jours de suite | — | bouton « plan B » : le label de secours ajouté à la moitié des comptes du label, tirée au hasard, pour 14 jours |
-| Fin du plan B, 14 jours plus tard | au moins 20 posts mûrs de chaque côté | le % de posts à 10 k des comptes avec et sans le secours. Max choisit : étendre le secours à tous les comptes, déplacer les comptes (`compte_deplacer`), ou les mettre en pause. Repère proposé : étendre si les comptes avec le secours font au moins 1,5 fois plus |
+| Fin du plan B, 14 jours plus tard | au moins 20 posts mûrs de chaque côté | le % de posts à 10 k des comptes avec et sans le secours. Max choisit, quand il veut : garder, étendre le secours aux témoins, le retirer, ou déplacer tous les comptes du plan vers le secours. Repère proposé : étendre si les comptes avec le secours font au moins 1,5 fois plus |
 | Sortie | 7 jours verts de suite | l'alerte s'éteint ; un plan B en cours ne s'arrête que si Max l'arrête |
 
 Garde-fous :
@@ -335,7 +335,7 @@ Garde-fous :
 
 **Label de secours.** Il sert la même appli, au même genre, avec R14 ≥ 50 %. On prend celui qui garde le plus de jours de 10 k une fois les créneaux ajoutés. Max confirme que l'audience colle. Proposé aujourd'hui :
 - clean_study (Sophia, femme) → smart_girl (R14 70 %) ;
-- RH (Sophia, femme) → weird_alpha (R14 91 %). smart_girl ne peut pas prendre RH en plus de clean_study : environ 60 créneaux de plus par jour, et son R14 tomberait vers 50 % ;
+- RH (Sophia, femme) : aucun secours proposé. Max a refusé weird_alpha le 6/12 au soir ; il choisira le secours au lancement du plan B. smart_girl ne peut pas prendre RH en plus de clean_study : environ 60 créneaux de plus par jour, et son R14 tomberait vers 50 % ;
 - psych_art (Sophia, homme) → alpha_male (R14 61 % ; 7 créneaux de plus ne changent rien). psychologiefaits est plus proche par le thème, mais son R14 est à 48 % ;
 - become_sophia (Sophia, homme, 5 comptes) → alpha_male.
 
@@ -394,7 +394,20 @@ Ce qu'il faut construire :
 - la carte sur la page ;
 - les boutons « ouvrir les vieux imports » et « plan B », que Max active ; rien ne part seul.
 
-C'est une migration et un changement de la page : il faut le go de Max. La requête `analyse/outils/v2-labels-anciens-2026-12-06/tenue.sql` en est la base, testée sur le plan du 7/12.
+La requête `analyse/outils/v2-labels-anciens-2026-12-06/tenue.sql` en est la base, testée sur le plan du 7/12.
+
+**Construit le 6/12 au soir (go de Max).**
+- Migration `supabase/migrations/0981_bleo_tenue.sql` :
+  - `bleo_tenue_calculer()` remplit `bleo_tenue_jours` (une ligne par label et par jour de plan), chaque jour à 14 h 25 après le tirage (tâche `bleo-tenue`). Elle ajoute R3, R21 et les imports de 30 à 60 jours ;
+  - `bleo_tenue()` est la lecture pour la page ;
+  - trois boutons, réservés à l'admin et notés au journal `bleo_tenue_journal` : `bleo_tenue_vieux_imports` (ouvrir ou refermer), `bleo_plan_b_lancer`, `bleo_plan_b_clore`.
+- Plan B :
+  - il refuse tant que le label n'a pas 7 jours rouges de suite, s'il a moins de 21 jours ou un plan B en cours, et si le secours ne sert pas la même appli ;
+  - le secours est ajouté à la moitié des comptes actifs, tirée au hasard. Chaque ajout est noté dans `comptes_deplacements` ;
+  - le plan compte dès demain s'il est lancé avant 14 h, dès après-demain ensuite ;
+  - aucun secours n'est imposé : celui des réglages est seulement présélectionné, et RH n'en a pas.
+- La carte « Tenue des labels » est sur la page, entre le plan de demain et les podz. Les labels verts y sont repliés. Elle a des tests (`tenue.test.ts`, `CarteTenue.test.tsx`).
+- La migration n'est pas encore appliquée en prod : la confirmation demandée par Supabase n'a pas eu de réponse. La carte reste vide tant qu'elle ne l'est pas.
 
 **Vérifié, sans suite : les perdants dans les labels neufs.**
 - Demain, male_fit pose 19 perdants sur 34 créneaux, dont 16 hors anglais, alors que 180 imports attendent leur test. La part à tester est pleine : 9 sur 9.

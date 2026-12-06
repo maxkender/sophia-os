@@ -693,3 +693,135 @@ export async function lireTableauBleo(jours = 21): Promise<TableauBleo> {
   if (error) throw error;
   return data as TableauBleo;
 }
+
+// ---------------------------------------------------------------------------------------
+// Tenue des labels (0981) : `bleo_tenue()` en lecture, et les trois boutons de l'admin.
+// Rien ne part seul : chaque écriture est un clic de l'admin, avec confirmation.
+
+export type EtatTenue = "vert" | "orange" | "rouge";
+
+export interface ResultatPlanB {
+  avec_posts: number;
+  avec_10k: number;
+  temoins_posts: number;
+  temoins_10k: number;
+}
+
+export type StatutPlanB = "en_cours" | "garde" | "etendu" | "retire" | "deplace";
+export type DecisionPlanB = "garder" | "etendre" | "retirer" | "deplacer";
+
+export interface PlanBTenue {
+  id: string;
+  secours_label_id: string;
+  secours: string;
+  statut: StatutPlanB;
+  debut: string;
+  fin_prevue: string;
+  lance_le: string;
+  clos_le: string | null;
+  n_avec: number;
+  n_temoins: number;
+  /** Posts publiés depuis le début du plan, mûrs (plus de 3 jours), hors rappels. */
+  resultat: ResultatPlanB | null;
+}
+
+export interface LabelTenue {
+  label_id: string;
+  label: string;
+  slug: string;
+  genre: string | null;
+  applications: string[];
+  etat: EtatTenue;
+  /** Jours de suite dans cet état, celui du dernier calcul compris. */
+  jours_etat: number;
+  historique: Array<{ jour: string; etat: EtatTenue }> | null;
+  creneaux: number;
+  tests: number;
+  g10k: number;
+  gsans: number;
+  perdants: number;
+  /** Part des créneaux hors anglais que le stock de 10 k neufs pourrait remplir à J+3, J+7, J+14, J+21. */
+  r3: number | null;
+  r7: number | null;
+  r14: number | null;
+  r21: number | null;
+  nouveaux_10k_sem: number | null;
+  /** Jours de tests en stock (null : pas de place pour tester). */
+  t_jours: number | null;
+  /** Imports valides par semaine ÷ besoin. */
+  f: number | null;
+  imports_testables: number;
+  podz_testables: number;
+  /** Imports plus vieux que la limite d'âge et de moins de `vieux_imports_jours` jours. */
+  imports_vieux: number;
+  imp7: number;
+  imp14: number;
+  dernier_import: string | null;
+  capacite_test: number | null;
+  besoin_sem: number | null;
+  age_max_import: number | null;
+  vieux_imports_ouverts: boolean;
+  /** Candidats des éclaireurs en attente de décision. */
+  candidats: number;
+  secours_propose: { label_id: string; label: string } | null;
+  plan_b: PlanBTenue | null;
+}
+
+export interface AutreLabelTenue {
+  label_id: string;
+  label: string;
+  slug: string;
+  genre: string | null;
+  applications: string[];
+  etat: EtatTenue | null;
+  r14: number | null;
+  creneaux: number | null;
+}
+
+export interface TenueBleo {
+  /** Le jour de plan du dernier calcul (null : jamais calculé). */
+  jour: string | null;
+  calcule_le: string | null;
+  seuils: Partial<Record<"r14_vert" | "f_vert" | "t_vert" | "r7_rouge" | "t_rouge", number>>;
+  jours_rouges_plan_b: number;
+  duree_plan_b_jours: number;
+  vieux_imports_jours: number;
+  labels: LabelTenue[];
+  autres_labels: AutreLabelTenue[];
+}
+
+export async function lireTenueBleo(historique = 14): Promise<TenueBleo> {
+  const { data, error } = await supabase.rpc("bleo_tenue", { p_historique: historique });
+  if (error) throw error;
+  return data as TenueBleo;
+}
+
+/** Bouton « ouvrir les vieux imports » (ou les refermer) : limite d'âge du label à 60 jours, pris au tirage suivant. */
+export async function changerVieuxImports(labelId: string, ouvrir: boolean): Promise<{ label: string; age_max: number | null; change: boolean }> {
+  const { data, error } = await supabase.rpc("bleo_tenue_vieux_imports", { p_label: labelId, p_ouvrir: ouvrir });
+  if (error) throw error;
+  return data as { label: string; age_max: number | null; change: boolean };
+}
+
+export interface LancementPlanB {
+  plan: string;
+  label: string;
+  secours: string;
+  avec: number;
+  temoins: number;
+  debut: string;
+  fin_prevue: string;
+}
+
+/** Bouton « plan B » : le secours choisi est ajouté à la moitié des comptes du label, l'autre moitié en témoin. */
+export async function lancerPlanB(labelId: string, secoursId: string, note?: string): Promise<LancementPlanB> {
+  const { data, error } = await supabase.rpc("bleo_plan_b_lancer", { p_label: labelId, p_secours: secoursId, p_note: note ?? null });
+  if (error) throw error;
+  return data as LancementPlanB;
+}
+
+export async function clorePlanB(planId: string, decision: DecisionPlanB, note?: string): Promise<{ comptes: number }> {
+  const { data, error } = await supabase.rpc("bleo_plan_b_clore", { p_plan: planId, p_decision: decision, p_note: note ?? null });
+  if (error) throw error;
+  return data as { comptes: number };
+}

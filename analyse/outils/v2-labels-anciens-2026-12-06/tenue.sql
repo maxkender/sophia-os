@@ -1,5 +1,5 @@
 -- Règle de tenue des labels (rapport 2026-12-06-v2-labels-anciens §8, P95). Lecture seule.
--- À lancer après le tirage de 14 h : lit le dernier plan actif. Base de la future fonction bleo_tenue().
+-- À lancer après le tirage de 14 h : lit le dernier plan actif. Base de bleo_tenue_calculer() (migration 0981_bleo_tenue).
 --
 -- R7, R14 : part des créneaux hors anglais que le stock de 10 k jamais postés dans leur langue pourrait encore
 --           remplir dans 7 et 14 jours, si chaque créneau en prenait un. Par langue : stock + nouveaux 10 k créés

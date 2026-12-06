@@ -10110,6 +10110,60 @@
    "notes": "declinaison G1 de original-096, cta B",
    "type_bleo": "declinaison",
    "parent_contenu_id": "7d330562-49fa-4b0c-98f7-577dc92d5196"
+  },
+  {
+   "post_id": "original-124",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#espritcritique #psychologie #culturegenerale",
+   "musique": {
+    "titre": "Solace",
+    "auteur": "Txmy",
+    "original": false,
+    "id": "7629352188019509265",
+    "url_tiktok": "https://www.tiktok.com/music/x-7629352188019509265"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7691007701127564576_1",
+    "2": "7712142199261154582_2",
+    "3": "7710658274160430358_2",
+    "4": "7699523873712164128_4",
+    "5": "7712142199261154582_6",
+    "6": "7699939278847085857_4",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta C",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-lecteurs-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#lecture #bookstagram #habitudes",
+   "musique": {
+    "titre": "original sound - Sean | Bangkok Photographer",
+    "auteur": "Sean | Bangkok Photographer",
+    "original": true,
+    "id": "7670141900171217672",
+    "url_tiktok": "https://www.tiktok.com/music/x-7670141900171217672"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7712084997800332567_1",
+    "2": "7712084997800332567_2",
+    "3": "7704304928449121568_5",
+    "4": "7712084997800332567_4",
+    "5": "7712084997800332567_6",
+    "6": "7704304928449121568_6"
+   },
+   "notes": "declinaison G1 de original-077, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "fd8a5131-47f3-45a7-8c21-be313280aac8"
   }
  ]
 }

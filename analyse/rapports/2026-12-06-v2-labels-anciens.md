@@ -255,4 +255,44 @@ Imports qui pourraient être testés (moins de 2 passages, hors reprises) :
 
 Sans nouvelles familles à 10 k, la plupart des podz des labels anciens n'auront plus rien à décliner vers le 20/12. Or les nouvelles familles viennent des tests, donc surtout des imports frais.
 
+## 7. Plan du 7/12, labels qui ne tiennent pas, et ce que montre la page BLEO
+
+**Plan du 7/12, labels anciens.**
+
+- **Full tests : 1 → 22 créneaux.** Le plan du 6/12 a été tiré le 5/12 au soir, juste après l'archivage des 505 full tests en attente : il n'y avait plus rien à tester (le seul créneau est un reste de clean_study du 30/11).
+  - Le 6/12 au matin, les podz ont déposé leur quota, soit 11 full tests.
+  - Le tirage de 14 h les a classés, puis posés sur 2 passages chacun : alpha_male 4, smart_girl 4, beau_smart_girl 4, clean_study 4, RH 2, weird_alpha 2, alpha_male_yellow 2.
+  - C'est le régime normal V2 : environ 10 à 11 full tests par jour, soit 20 à 22 créneaux. alpha_male et alpha_male_yellow viennent de passer au frein qualité (quota 1).
+- **Tests d'imports : 48 → 28.** Les imports frais d'alpha_male_yellow et de beau_smart_girl, arrivés du 30/11 au 4/12, ont eu leurs 2 passages de test le 6/12. Il n'en arrive plus.
+  - alpha_male_yellow : 27 → 11 ; beau_smart_girl : 20 → 17 (dont 14 de 10 à 30 jours) ; smart_girl : 1 → 0.
+  - Sans nouveaux imports, ces tests tombent à presque rien en 1 à 2 jours.
+
+**Quand un label ne tient pas.** Le tirage remplit toujours tous les créneaux (aucun créneau vide). Il descend une échelle : tests, 10 k en langue neuve, 10 k resservis, gagnants sans 10 k, perdants en langue neuve, puis il relâche les garde-fous. Le compte poste donc toujours, mais du plus faible : ses vues baissent. Le 7/12 :
+
+| Label | Créneaux | Tests | Gagnants à 10 k | Gagnants sans 10 k | Perdants |
+| --- | --- | --- | --- | --- | --- |
+| RH | 84 | 2 (full tests) | 59 (surtout resservis, 3,8 %) | 18 | 5 |
+| clean_study | 42 | 4 (full tests) | 10 | 26 (1,8 %) | 2 |
+| psych_art | 14 | 6 (ses derniers imports, par repli `hors_file`) | 0 | 0 | 8 |
+
+- Le seul automatisme : le quota de full tests monte au plafond quand les imports manquent (clean_study 2 ; RH 1, à cause du frein qualité). psych_art n'a pas de podz, donc pas de full test.
+- Rien d'autre n'est prévu : aucune alerte de recrutement, aucun déplacement de comptes.
+
+**La page `/admin/bleo/tableau` (0977)** montre déjà :
+- par label : créneaux, tests du plan sur la place pour en faire, testables, imports frais, plus vieux et trop vieux (plus de 30 jours), full tests en attente, force des sources, récolte à prendre (dont 10 k) ;
+- par langue : créneaux, tests, jours de récolte ;
+- par podz : quota et raison, boîte (familles, places), livraisons par jour ;
+- des alertes : récolte courte, label sans test, frein qualité, boîte vide ;
+- les 10 k par semaine, en test et en récolte.
+
+Trois manques pour décider où mettre les imports :
+1. **Les jours de récolte comptent tous les gagnants, pas seulement les 10 k.** Les gagnants sans 10 k font 2,3 %, à peine plus qu'un perdant, donc la page rassure à tort.
+   - clean_study apparaît à 18 à 27 jours par langue, alors qu'il a 0 à 2,5 jours de 10 k.
+   - RH en tr : 8 jours affichés, 2,1 jours de 10 k ; en el : 15 contre 4,7 ; en it : 14,5 contre 3,7.
+   - La donnée existe déjà (`a_prendre_10k`) : c'est un changement de la page seulement, et l'alerte passerait à « moins de 7 jours de 10 k ».
+2. **Aucun chiffre sur les imports reçus.** Il manque, par label : les imports valides sur 7 et 14 jours, les rejetés, la date du dernier import. C'est ce qui aurait montré que RH n'a rien reçu depuis le 27/11. Il faut l'ajouter à `bleo_tableau` (une migration).
+3. **La boîte des podz n'est pas en jours.** Il faudrait ajouter places ÷ déclinaisons par jour (calculable sur la page, avec les livraisons qu'elle a déjà).
+
+Proposition (P90) : ces trois ajouts, plus une ligne d'état par label (« tient sur la récolte », « tient sur ses imports », « ne tient pas : il faut N imports par semaine »). Changement de code et migration : go de Max.
+
 Requêtes : celles de ce rapport sont dans `analyse/outils/v2-labels-anciens-2026-12-06/`.

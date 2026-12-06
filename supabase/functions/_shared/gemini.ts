@@ -2,6 +2,7 @@ import { blocConsignePlacement, variantesSansCopieAngle } from "./angle_placemen
 import { enumererMarques } from "./catalogue_applications.ts";
 import { downloadImage } from "./apify.ts";
 import { variantesSansFrancaisResiduel } from "./deck_langue.ts";
+import { construirePromptModelePlacement, estModelePlacement, lireReponseModelePlacement } from "./placement_modele.ts";
 import { messageErreur } from "./supabase.ts";
 import { dimensionsImage, effacerTexte, type Zone } from "./inpaint.ts";
 import { nettoyerViaFalTextRemoval } from "./fal_text_removal.ts";
@@ -642,6 +643,9 @@ export interface SophiaPlacement {
  * grammatical du deck (instructif / confession), choisit la slide à remplacer,
  * et produit 3 variantes dans ce mode. Le pipeline en retient une, les deux
  * autres restent disponibles pour l'admin.
+ *
+ * Si le prompt maître contient `{deck}`, c'est un modèle (placement_modele.ts) :
+ * il porte ses repères et sa sortie, et le modèle rend UNE slide.
  */
 export async function integrateSophia(input: {
   masterPrompt: string;
@@ -694,6 +698,42 @@ export async function integrateSophia(input: {
 
   const code = input.langue ?? "fr";
   const langue = LANGUES[code] ?? code;
+
+  // Prompt maître « modèle » (il contient {deck}) : il porte ses repères et sa
+  // sortie, le code n'y ajoute rien (placement_modele.ts).
+  if (estModelePlacement(input.masterPrompt)) {
+    const prompt = construirePromptModelePlacement(input.masterPrompt, {
+      langue,
+      angle: input.angle,
+      deck: slideList,
+      autorisees: autoriseesTxt,
+      legende: input.caption,
+      corrections: examples,
+    });
+    for (let essai = 0; essai < 4; essai += 1) {
+      if (essai > 0) await new Promise((r) => setTimeout(r, 1500 * essai + Math.random() * 1000));
+      try {
+        const parts = await callWithFallback(TEXT_MODELS, [{ text: prompt }]);
+        const reponse = lireReponseModelePlacement(textOf(parts));
+        if (!reponse) continue;
+        // Mêmes garde-fous que le prompt à règles : forme française « l'appli »
+        // hors français, formule de l'angle recopiée hors français.
+        const variants = variantesSansCopieAngle(
+          variantesSansFrancaisResiduel([reponse.slide], input.langue),
+          input.angle,
+          input.langue,
+        );
+        const positionFinale = autorisees.includes(reponse.position)
+          ? reponse.position
+          : autorisees[autorisees.length - 1];
+        if (!positionFinale || variants.length === 0) continue;
+        return { chosenPosition: positionFinale, mode: "", variants, bestIndex: 0 };
+      } catch {
+        // appel en échec : on retente après l'attente
+      }
+    }
+    return null;
+  }
 
   // Le prompt maître (édité par l'admin) porte toute la doctrine ; le code n'y
   // ajoute que les données du deck et un format de sortie JSON stable.

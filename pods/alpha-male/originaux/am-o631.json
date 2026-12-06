@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o631",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "369db925-a0d3-4cb2-8561-2a4d878401ba",
+ "titre": "4 tips that could save your life #men #safety #survival #skills #life",
+ "musique_titre": "sonido original",
+ "musique_url": "https://www.tiktok.com/music/sonido-original-7607213209031887638",
+ "inspirations": [
+  "369db925-a0d3-4cb2-8561-2a4d878401ba"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Déclinaison G1 de la ligne 87 de la boîte (parent 369db925, @behimdaily8). Accroche du parent mot pour mot. Même format : un conseil par slide. Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "f00f07d3",
+   "texte_overlay": "4 tips that could save your life",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7584221832010599702/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "80a433d1",
+   "texte_overlay": "1. Car going into water?\nWindow first, then seatbelt.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7584221832010599702/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "4e5d07d4",
+   "texte_overlay": "2. Someone choking?\nFive back blows, five abdominal thrusts.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7584221832010599702/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4664a08f",
+   "texte_overlay": "3. Smell gas?\nDon't touch a light switch. Get out.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7584221832010599702/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "739d25a0",
+   "texte_overlay": "4. Know the basics of first aid\n\nThe man who knows is the one people turn to.",
+   "texte_sophia": "4. Know the basics of first aid.\nI learned them on the Sophia app.\nNow people turn to me.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7584221832010599702/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "971ccac4",
+   "texte_overlay": "Stay calm. Act fast.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7584221832010599702/6.jpg"
+  }
+ ]
+}

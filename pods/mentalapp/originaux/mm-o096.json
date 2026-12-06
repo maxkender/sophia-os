@@ -1,0 +1,815 @@
+{
+ "id": "mm-o096",
+ "titre": "Things that give you real energy",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "things that give you real energy, ranked by how long it lasts #energy #mentalmaxxing #tierlist #selfimprovement",
+  "es": "lo que te da energía, según cuánto dura #energia #mentalmaxxing #tierlist #superacionpersonal",
+  "pt-BR": "o que te dá energia, por quanto tempo dura #energia #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "it": "cosa ti dà energia, in base a quanto dura #energia #mentalmaxxing #tierlist #crescitapersonale",
+  "de": "dinge, die dir echte energie geben, gerankt danach, wie lange sie anhält #energie #mentalmaxxing #tierlist #selbstverbesserung",
+  "fr": "ce qui te donne une vraie énergie, classé selon combien de temps ça dure #energie #mentalmaxxing #tierlist #developpementpersonnel",
+  "hu": "dolgok, amik valódi energiát adnak, aszerint rangsorolva, meddig tart #energia #mentalmaxxing #tierlist #önfejlesztés",
+  "pl": "rzeczy, które dają ci prawdziwą energię, ranking według tego, jak długo działa #energia #mentalmaxxing #tierlist #samorozwój",
+  "ro": "lucruri care îți dau energie reală, în funcție de cât durează #energie #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "tr": "sana gerçek enerji veren şeyler, ne kadar sürdüğüne göre sıralı #enerji #mentalmaxxing #tierlist #kişiselgelişim"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7699644186470976786/4",
+   "boite": [
+    320,
+    430,
+    440,
+    460
+   ]
+  },
+  "haut": {
+   "en": "things that give you",
+   "es": "lo que te da",
+   "pt-BR": "o que te dá",
+   "it": "cosa ti dà",
+   "de": "was dir echte",
+   "fr": "ce qui te donne de la",
+   "hu": "amik valódi",
+   "pl": "co daje ci prawdziwą",
+   "ro": "ce îți dă",
+   "tr": "sana gerçek"
+  },
+  "gros": {
+   "en": "real energy",
+   "es": "energía",
+   "pt-BR": "energia",
+   "it": "energia",
+   "de": "energie",
+   "fr": "vraie",
+   "hu": "energiát",
+   "pl": "energię",
+   "ro": "energie",
+   "tr": "enerji"
+  },
+  "bas": {
+   "en": "(ranked)",
+   "es": "(rankeado)",
+   "pt-BR": "(ranqueado)",
+   "it": "(classifica)",
+   "de": "gibt (gerankt)",
+   "fr": "énergie (classé)",
+   "hu": "adnak (rangsor)",
+   "pl": "(ranking)",
+   "ro": "reală (clasament)",
+   "tr": "verenler (sıralı)"
+  },
+  "edition": {
+   "en": "all-day energy edition",
+   "es": "edición energía",
+   "pt-BR": "edição energia",
+   "it": "edizione energia",
+   "de": "edition: energie den ganzen tag",
+   "fr": "édition énergie toute la journée",
+   "hu": "egész napos energia kiadás",
+   "pl": "edycja: energia na cały dzień",
+   "ro": "ediția energie toată ziua",
+   "tr": "gün boyu enerji özel"
+  },
+  "par_langue": {
+   "es": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "collage"
+   },
+   "it": {
+    "image": {
+     "src": "7691308606603447559/1",
+     "boite": [
+      250,
+      300,
+      630,
+      516
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "classique"
+   },
+   "fr": {
+    "image": {
+     "src": "7699644186470976786/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7693198322500259090/1",
+     "boite": [
+      265,
+      425,
+      580,
+      815
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7697820355800370448/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rate my energy stack",
+  "es": "califica mi energía",
+  "pt-BR": "avalia minha energia",
+  "it": "vota la mia energia",
+  "de": "bewerte mein energie-setup",
+  "fr": "note mes sources d’énergie",
+  "hu": "értékeld az energiaforrásaimat",
+  "pl": "oceń moje źródła energii",
+  "ro": "notează-mi sursele de energie",
+  "tr": "enerji listemi puanla"
+ },
+ "pied": {
+  "en": "what gives you the most energy?",
+  "es": "¿qué te da más energía?",
+  "pt-BR": "o que te dá mais energia?",
+  "it": "cosa ti dà più energia?",
+  "de": "was gibt dir am meisten energie?",
+  "fr": "qu’est-ce qui te donne le plus d’énergie ?",
+  "hu": "mi ad neked a legtöbb energiát?",
+  "pl": "co daje ci najwięcej energii?",
+  "ro": "ce îți dă cea mai multă energie?",
+  "tr": "sana en çok enerjiyi ne veriyor?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "all-day energy",
+    "es": "energía todo el día",
+    "pt-BR": "energia o dia todo",
+    "it": "energia tutto il giorno",
+    "de": "ganztags-energie",
+    "fr": "toute la journée",
+    "hu": "egész napra elég",
+    "pl": "na cały dzień",
+    "ro": "energie toată ziua",
+    "tr": "gün boyu enerji"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "es": "8h de sueño",
+      "pt-BR": "8h de sono",
+      "it": "8 ore di sonno",
+      "de": "8 std schlaf",
+      "fr": "8h de sommeil",
+      "hu": "8 óra alvás",
+      "pl": "8h snu",
+      "ro": "8 ore de somn",
+      "tr": "8 saat uyku"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sunlight",
+      "es": "sol",
+      "pt-BR": "sol",
+      "it": "sole",
+      "de": "sonnenlicht",
+      "fr": "soleil",
+      "hu": "napfény",
+      "pl": "słońce",
+      "ro": "lumina|soarelui",
+      "tr": "güneş ışığı"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a long walk",
+      "es": "un paseo|largo",
+      "pt-BR": "uma longa|caminhada",
+      "it": "una lunga|camminata",
+      "de": "langer|spaziergang",
+      "fr": "une longue|marche",
+      "hu": "hosszú séta",
+      "pl": "długi spacer",
+      "ro": "o plimbare|lungă",
+      "tr": "uzun yürüyüş"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "es": "fuerte",
+    "pt-BR": "forte",
+    "it": "forte",
+    "de": "stark",
+    "fr": "fort",
+    "hu": "erős",
+    "pl": "mocne",
+    "ro": "puternic",
+    "tr": "güçlü"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "es": "ducha fría",
+      "pt-BR": "banho gelado",
+      "it": "doccia fredda",
+      "de": "kalte dusche",
+      "fr": "douche froide",
+      "hu": "hideg zuhany",
+      "pl": "zimny|prysznic",
+      "ro": "duș rece",
+      "tr": "soğuk duş"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      60,
+      840,
+      170,
+      160
+     ],
+     "t": {
+      "en": "real food",
+      "es": "comida real",
+      "pt-BR": "comida|de verdade",
+      "it": "cibo vero",
+      "de": "echtes essen",
+      "fr": "vraie bouffe",
+      "hu": "rendes kaja",
+      "pl": "prawdziwe|jedzenie",
+      "ro": "mâncare|adevărată",
+      "tr": "gerçek yemek"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      862,
+      100,
+      134
+     ],
+     "t": {
+      "en": "water",
+      "es": "beber agua",
+      "pt-BR": "água",
+      "it": "bere acqua",
+      "de": "wasser",
+      "fr": "de l’eau",
+      "hu": "víz",
+      "pl": "woda",
+      "ro": "apă",
+      "tr": "su"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      28,
+      624,
+      196,
+      156
+     ],
+     "t": {
+      "en": "lifting",
+      "es": "pesas",
+      "pt-BR": "musculação",
+      "it": "pesi",
+      "de": "krafttraining",
+      "fr": "la muscu",
+      "hu": "súlyzózás",
+      "pl": "siłownia",
+      "ro": "sala",
+      "tr": "ağırlık|çalışmak"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "good",
+    "es": "bien",
+    "pt-BR": "bom",
+    "it": "buono",
+    "de": "gut",
+    "fr": "bien",
+    "hu": "jó",
+    "pl": "dobre",
+    "ro": "bun",
+    "tr": "iyi"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "es": "un café",
+      "pt-BR": "um café",
+      "it": "un caffè",
+      "de": "ein kaffee",
+      "fr": "un café",
+      "hu": "egy kávé",
+      "pl": "jedna kawa",
+      "ro": "o cafea",
+      "tr": "bir kahve"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a 20 min nap",
+      "es": "siesta de|20 min",
+      "pt-BR": "cochilo de|20 min",
+      "it": "pisolino|di 20 min",
+      "de": "20 min|powernap",
+      "fr": "sieste|de 20 min",
+      "hu": "20 perces|szundi",
+      "pl": "drzemka|20 min",
+      "ro": "pui de somn|de 20 min",
+      "tr": "20 dakikalık|şekerleme"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "es": "música",
+      "pt-BR": "música",
+      "it": "musica",
+      "de": "musik",
+      "fr": "musique",
+      "hu": "zene",
+      "pl": "muzyka",
+      "ro": "muzică",
+      "tr": "müzik"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "stretching",
+      "es": "estiramientos",
+      "pt-BR": "alongamento",
+      "it": "stretching",
+      "de": "dehnen",
+      "fr": "étirements",
+      "hu": "nyújtás",
+      "pl": "rozciąganie",
+      "ro": "stretching",
+      "tr": "esneme"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "short boost",
+    "es": "subidón corto",
+    "pt-BR": "pico curto",
+    "it": "picco breve",
+    "de": "kurzer boost",
+    "fr": "boost rapide",
+    "hu": "rövid löket",
+    "pl": "krótki zastrzyk",
+    "ro": "boost scurt",
+    "tr": "anlık enerji"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "espresso",
+      "es": "espresso",
+      "pt-BR": "espresso",
+      "it": "espresso",
+      "de": "espresso",
+      "fr": "espresso",
+      "hu": "eszpresszó",
+      "pl": "espresso",
+      "ro": "espresso",
+      "tr": "espresso"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "es": "suplementos",
+      "pt-BR": "suplementos",
+      "it": "integratori",
+      "de": "supplements",
+      "fr": "compléments",
+      "hu": "étrend-|kiegészítők",
+      "pl": "suplementy",
+      "ro": "suplimente",
+      "tr": "takviyeler"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "hype playlist",
+      "es": "playlist motivadora",
+      "pt-BR": "playlist|pra animar",
+      "it": "playlist carica",
+      "de": "hype-playlist",
+      "fr": "playlist|qui motive",
+      "hu": "pörgős|playlist",
+      "pl": "motywująca|playlista",
+      "ro": "playlist|motivant",
+      "tr": "gaz veren|playlist"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "es": "un té",
+      "pt-BR": "um chá",
+      "it": "un tè",
+      "de": "tee",
+      "fr": "un thé",
+      "hu": "tea",
+      "pl": "herbata",
+      "ro": "ceai",
+      "tr": "çay"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "crash later",
+    "es": "bajón después",
+    "pt-BR": "queda depois",
+    "it": "crollo dopo",
+    "de": "crash danach",
+    "fr": "crash après",
+    "hu": "utána a zuhanás",
+    "pl": "potem zjazd",
+    "ro": "prăbușire după",
+    "tr": "sonra çöküş"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "es": "azúcar",
+      "pt-BR": "açúcar",
+      "it": "zucchero",
+      "de": "zucker",
+      "fr": "le sucre",
+      "hu": "cukor",
+      "pl": "cukier",
+      "ro": "zahăr",
+      "tr": "şeker"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "cheat meals",
+      "es": "cheat meals",
+      "pt-BR": "cheat meal",
+      "it": "cheat meal",
+      "de": "cheat meals",
+      "fr": "cheat meals",
+      "hu": "cheat mealek",
+      "pl": "cheat meale",
+      "ro": "cheat meal-uri",
+      "tr": "cheat meal"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "es": "picoteo tardío",
+      "pt-BR": "lanche|de madrugada",
+      "it": "spuntino tardivo",
+      "de": "später snack",
+      "fr": "grignotage|tard",
+      "hu": "késő esti|nasi",
+      "pl": "późna|przekąska",
+      "ro": "gustare|târzie",
+      "tr": "gece|atıştırması"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "es": "youtube|en la cama",
+      "pt-BR": "youtube|na cama",
+      "it": "youtube|a letto",
+      "de": "youtube|im bett",
+      "fr": "youtube|au lit",
+      "hu": "youtube|az ágyban",
+      "pl": "youtube|w łóżku",
+      "ro": "youtube|în pat",
+      "tr": "yatakta|youtube"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "drains you",
+   "es": "te drena",
+   "pt-BR": "te esgota",
+   "it": "ti svuota",
+   "de": "saugt dich aus",
+   "fr": "te vide",
+   "hu": "lemerít",
+   "pl": "wysysa cię",
+   "ro": "te stoarce",
+   "tr": "seni tüketir"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "es": "scroll a las 3",
+     "pt-BR": "scroll às 3h",
+     "it": "scrollare alle 3",
+     "de": "scrollen|um 3 uhr",
+     "fr": "scroller|à 3h",
+     "hu": "görgetés|hajnali 3-kor",
+     "pl": "scrollowanie|o 3 w nocy",
+     "ro": "scroll|la 3 noaptea",
+     "tr": "gece 3’te|scroll"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "es": "reels sin fin",
+     "pt-BR": "reels infinitos",
+     "it": "reel infiniti",
+     "de": "endlose reels",
+     "fr": "reels sans fin",
+     "hu": "végtelen reels",
+     "pl": "reelsy|bez końca",
+     "ro": "reels la|nesfârșit",
+     "tr": "sonsuz reels"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     764,
+     860,
+     124,
+     92
+    ],
+    "t": {
+     "en": "gaming|all night",
+     "es": "gaming toda|la noche",
+     "pt-BR": "jogar|a noite toda",
+     "it": "gaming tutta|la notte",
+     "de": "gaming|bis früh",
+     "fr": "gaming|toute la nuit",
+     "hu": "egész éjjeli|gaming",
+     "pl": "granie|całą noc",
+     "ro": "gaming|toată noaptea",
+     "tr": "sabaha kadar|oyun"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "it": "la tua scelta|(commenta)",
+     "de": "deine wahl|(kommentier)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te ötleted|(kommentben)",
+     "pl": "twój wybór|(skomentuj)",
+     "ro": "alegerea ta|(comentează)",
+     "tr": "senin seçimin|(yorum yap)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 23/11 : full test, accroche « things that X » (« Energy boosters ranked » refusé en theme_gagnant, voisin de confidence boosters), thème énergie. Langues en, es, pt-BR, it ; couverture propre à chaque langue. cta A (1re case du S+). Rattrapage du 29/11 : de, fr, hu, pl, ro, tr (textes traduits par un sous-agent, relus sur la planche)."
+}

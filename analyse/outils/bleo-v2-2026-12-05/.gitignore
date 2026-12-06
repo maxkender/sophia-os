@@ -1,0 +1,6 @@
+data.json
+recent.json
+*.pkl
+__pycache__/
+sortie/
+plans.json

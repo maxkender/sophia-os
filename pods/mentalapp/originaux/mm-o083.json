@@ -1,0 +1,815 @@
+{
+ "id": "mm-o083",
+ "titre": "how to fix your brain fog",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "brain fog fixes, ranked by how fast they clear your head #brainfog #mentalmaxxing #tierlist #focus",
+  "it": "rimedi alla nebbia mentale, in base a quanto ti schiariscono #nebbiamentale #mentalmaxxing #tierlist #concentrazione",
+  "es": "trucos contra la niebla mental, según lo rápido que despejan #nieblamental #mentalmaxxing #tierlist #concentracion",
+  "tr": "beyin sisine çözümler, kafanı ne kadar hızlı açtığına göre #beyinsisi #mentalmaxxing #tierlist #odak",
+  "de": "fixes gegen brain fog, gerankt danach, wie schnell sie deinen kopf klären #brainfog #mentalmaxxing #tierlist #fokus",
+  "fr": "remèdes au brouillard mental, classés selon la vitesse où ils t’éclaircissent #brouillardmental #mentalmaxxing #tierlist #concentration",
+  "hu": "agyköd elleni trükkök, rangsorolva aszerint, milyen gyorsan tisztítják a fejed #agyköd #mentalmaxxing #tierlist #fókusz",
+  "pl": "sposoby na mgłę mózgową, ranking wg tego, jak szybko czyszczą głowę #mgłamózgowa #mentalmaxxing #tierlist #skupienie",
+  "pt-BR": "soluções pra névoa mental, ranqueadas por quão rápido limpam a mente #névoamental #mentalmaxxing #tierlist #foco",
+  "ro": "remedii pentru ceața mentală, după cât de repede îți limpezesc mintea #ceatamentala #mentalmaxxing #tierlist #concentrare"
+ },
+ "couverture": {
+  "mise": "collage",
+  "image": {
+   "src": "7686526569703017735/1",
+   "boite": [
+    300,
+    318,
+    610,
+    600
+   ]
+  },
+  "haut": {
+   "en": "how to fix your",
+   "it": "come eliminare",
+   "es": "cómo quitarte",
+   "tr": "beyin sisini",
+   "de": "wie du deinen",
+   "fr": "comment virer ton",
+   "hu": "így tüntesd el",
+   "pl": "jak pozbyć się",
+   "pt-BR": "como acabar com sua",
+   "ro": "cum scapi de"
+  },
+  "gros": {
+   "en": "brain fog",
+   "it": "la nebbia",
+   "es": "la niebla",
+   "tr": "nasıl",
+   "de": "brain fog",
+   "fr": "brouillard",
+   "hu": "az agyködöt",
+   "pl": "mgły",
+   "pt-BR": "névoa mental",
+   "ro": "ceața mentală"
+  },
+  "bas": {
+   "en": "(for good)",
+   "it": "mentale",
+   "es": "mental",
+   "tr": "dağıtırsın",
+   "de": "(für immer) los wirst",
+   "fr": "(pour de bon)",
+   "hu": "(végleg)",
+   "pl": "(na dobre)",
+   "pt-BR": "(de vez)",
+   "ro": "(definitiv)"
+  },
+  "edition": {
+   "en": "clear head edition",
+   "it": "edizione mente lucida",
+   "es": "edición mente clara",
+   "tr": "berrak kafa sürümü",
+   "de": "klarer kopf edition",
+   "fr": "édition tête claire",
+   "hu": "tiszta fej kiadás",
+   "pl": "edycja czysta głowa",
+   "pt-BR": "edição mente limpa",
+   "ro": "ediția minte limpede"
+  },
+  "par_langue": {
+   "it": {
+    "image": {
+     "src": "7698939556371975431/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "tr": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7687663666392583432/2",
+     "boite": [
+      55,
+      590,
+      380,
+      430
+     ]
+    },
+    "mise": "collage"
+   },
+   "fr": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "hu": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7699644186470976786/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7697820355800370448/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "ro": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "rank my fixes",
+  "it": "vota i miei rimedi",
+  "es": "califica mis trucos",
+  "tr": "yöntemlerimi puanla",
+  "de": "rank meine fixes",
+  "fr": "classe mes remèdes",
+  "hu": "rangsorold a trükkjeim",
+  "pl": "oceń moje sposoby",
+  "pt-BR": "ranqueia minhas dicas",
+  "ro": "clasează-mi remediile"
+ },
+ "pied": {
+  "en": "how foggy is your brain today?",
+  "it": "quanto è annebbiato il tuo cervello oggi?",
+  "es": "¿qué tan nublada tienes la mente hoy?",
+  "tr": "bugün kafan ne kadar bulanık?",
+  "de": "wie benebelt ist dein kopf heute?",
+  "fr": "ton cerveau est embrumé à quel point ?",
+  "hu": "mennyire ködös ma az agyad?",
+  "pl": "jak bardzo zamglony masz dziś mózg?",
+  "pt-BR": "quão nublada tá sua mente hoje?",
+  "ro": "cât de încețoșat e creierul tău azi?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "clears it fast",
+    "it": "schiarisce subito",
+    "es": "la despeja rápido",
+    "tr": "hemen açar",
+    "de": "klärt sofort",
+    "fr": "éclaircit vite",
+    "hu": "gyorsan kitisztít",
+    "pl": "czyści szybko",
+    "pt-BR": "limpa rápido",
+    "ro": "limpezește rapid"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "8h of sleep",
+      "it": "8 ore di sonno",
+      "es": "8h de sueño",
+      "tr": "8 saat uyku",
+      "de": "8h schlaf",
+      "fr": "8h de sommeil",
+      "hu": "8 óra alvás",
+      "pl": "8h snu",
+      "pt-BR": "8h de sono",
+      "ro": "8h de somn"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      365,
+      35,
+      125,
+      175
+     ],
+     "t": {
+      "en": "water",
+      "it": "acqua",
+      "es": "agua",
+      "tr": "su",
+      "de": "wasser",
+      "fr": "eau",
+      "hu": "víz",
+      "pl": "woda",
+      "pt-BR": "água",
+      "ro": "apă"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a long walk",
+      "it": "una lunga|camminata",
+      "es": "un paseo|largo",
+      "tr": "uzun|yürüyüş",
+      "de": "langer spaziergang",
+      "fr": "une longue marche",
+      "hu": "egy hosszú séta",
+      "pl": "długi spacer",
+      "pt-BR": "uma caminhada longa",
+      "ro": "o plimbare lungă"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "works",
+    "it": "funziona",
+    "es": "funciona",
+    "tr": "işe yarar",
+    "de": "wirkt",
+    "fr": "ça marche",
+    "hu": "működik",
+    "pl": "działa",
+    "pt-BR": "funciona",
+    "ro": "merge"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold shower",
+      "it": "doccia fredda",
+      "es": "ducha fría",
+      "tr": "soğuk duş",
+      "de": "kalte dusche",
+      "fr": "douche froide",
+      "hu": "hideg zuhany",
+      "pl": "zimny prysznic",
+      "pt-BR": "banho gelado",
+      "ro": "duș rece"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      58,
+      362,
+      180,
+      146
+     ],
+     "t": {
+      "en": "sunlight",
+      "it": "luce del sole",
+      "es": "luz del sol",
+      "tr": "güneş ışığı",
+      "de": "sonnenlicht",
+      "fr": "soleil",
+      "hu": "napfény",
+      "pl": "słońce",
+      "pt-BR": "luz do sol",
+      "ro": "lumina soarelui"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      60,
+      840,
+      170,
+      160
+     ],
+     "t": {
+      "en": "real food",
+      "it": "cibo vero",
+      "es": "comida real",
+      "tr": "gerçek yemek",
+      "de": "echtes essen",
+      "fr": "vraie bouffe",
+      "hu": "rendes kaja",
+      "pl": "prawdziwe jedzenie",
+      "pt-BR": "comida de verdade",
+      "ro": "mâncare reală"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      325,
+      1078,
+      175,
+      160
+     ],
+     "t": {
+      "en": "a hard|workout",
+      "it": "allenamento|tosto",
+      "es": "un entreno|duro",
+      "tr": "zorlu bir|antrenman",
+      "de": "hartes|workout",
+      "fr": "grosse|séance",
+      "hu": "kemény|edzés",
+      "pl": "ciężki|trening",
+      "pt-BR": "treino|pesado",
+      "ro": "antrenament|intens"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "helps",
+    "it": "aiuta",
+    "es": "ayuda",
+    "tr": "yardım eder",
+    "de": "hilft",
+    "fr": "aide",
+    "hu": "segít",
+    "pl": "pomaga",
+    "pt-BR": "ajuda",
+    "ro": "ajută"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea",
+      "it": "un tè",
+      "es": "un té",
+      "tr": "çay",
+      "de": "tee",
+      "fr": "thé",
+      "hu": "tea",
+      "pl": "herbata",
+      "pt-BR": "chá",
+      "ro": "ceai"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "it": "un solo caffè",
+      "es": "un solo café",
+      "tr": "tek kahve",
+      "de": "ein kaffee",
+      "fr": "un seul café",
+      "hu": "egy kávé",
+      "pl": "jedna kawa",
+      "pt-BR": "um café",
+      "ro": "o cafea"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      870,
+      85,
+      150,
+      130
+     ],
+     "t": {
+      "en": "a walk|first",
+      "it": "una camminata|prima",
+      "es": "caminar|antes",
+      "tr": "önce|yürüyüş",
+      "de": "erst|spazieren",
+      "fr": "marcher|d’abord",
+      "hu": "előbb|egy séta",
+      "pl": "najpierw|spacer",
+      "pt-BR": "caminhar|primeiro",
+      "ro": "întâi|o plimbare"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      441,
+      398,
+      96,
+      104
+     ],
+     "t": {
+      "en": "meditation",
+      "it": "meditazione",
+      "es": "meditación",
+      "tr": "meditasyon",
+      "de": "meditation",
+      "fr": "méditation",
+      "hu": "meditáció",
+      "pl": "medytacja",
+      "pt-BR": "meditação",
+      "ro": "meditație"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "barely",
+    "it": "poco",
+    "es": "apenas",
+    "tr": "pek değil",
+    "de": "kaum",
+    "fr": "à peine",
+    "hu": "alig",
+    "pl": "ledwo",
+    "pt-BR": "quase nada",
+    "ro": "abia"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      860,
+      365,
+      165,
+      155
+     ],
+     "t": {
+      "en": "espresso",
+      "it": "espresso",
+      "es": "espresso",
+      "tr": "espresso",
+      "de": "espresso",
+      "fr": "espresso",
+      "hu": "eszpresszó",
+      "pl": "espresso",
+      "pt-BR": "espresso",
+      "ro": "espresso"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      885,
+      658,
+      115,
+      122
+     ],
+     "t": {
+      "en": "supplements",
+      "it": "integratori",
+      "es": "suplementos",
+      "tr": "takviyeler",
+      "de": "supplements",
+      "fr": "compléments",
+      "hu": "étrend-kiegészítők",
+      "pl": "suplementy",
+      "pt-BR": "suplementos",
+      "ro": "suplimente"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "a nap",
+      "it": "un pisolino",
+      "es": "una siesta",
+      "tr": "şekerleme",
+      "de": "ein nap",
+      "fr": "une sieste",
+      "hu": "szundi",
+      "pl": "drzemka",
+      "pt-BR": "um cochilo",
+      "ro": "un pui de somn"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      608,
+      1085,
+      145,
+      145
+     ],
+     "t": {
+      "en": "music",
+      "it": "musica",
+      "es": "música",
+      "tr": "müzik",
+      "de": "musik",
+      "fr": "musique",
+      "hu": "zene",
+      "pl": "muzyka",
+      "pt-BR": "música",
+      "ro": "muzică"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "makes it worse",
+    "it": "peggiora",
+    "es": "la empeora",
+    "tr": "kötüleştirir",
+    "de": "macht's schlimmer",
+    "fr": "empire",
+    "hu": "rontja",
+    "pl": "pogarsza",
+    "pt-BR": "piora",
+    "ro": "înrăutățește"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      601,
+      847,
+      99,
+      106
+     ],
+     "t": {
+      "en": "sugar",
+      "it": "zucchero",
+      "es": "azúcar",
+      "tr": "şeker",
+      "de": "zucker",
+      "fr": "sucre",
+      "hu": "cukor",
+      "pl": "cukier",
+      "pt-BR": "açúcar",
+      "ro": "zahăr"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      264,
+      845,
+      104,
+      110
+     ],
+     "t": {
+      "en": "junk food",
+      "it": "cibo spazzatura",
+      "es": "comida basura",
+      "tr": "abur cubur",
+      "de": "junk food",
+      "fr": "malbouffe",
+      "hu": "junk food",
+      "pl": "śmieciowe jedzenie",
+      "pt-BR": "junk food",
+      "ro": "junk food"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      265,
+      551,
+      102,
+      98
+     ],
+     "t": {
+      "en": "late snack",
+      "it": "spuntino|tardivo",
+      "es": "picoteo tarde",
+      "tr": "gece|atıştırması",
+      "de": "später snack",
+      "fr": "grignoter tard",
+      "hu": "késői nasi",
+      "pl": "podjadanie w nocy",
+      "pt-BR": "lanchinho tarde",
+      "ro": "gustare târzie"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "likes",
+      "it": "i like",
+      "es": "likes",
+      "tr": "beğeniler",
+      "de": "likes",
+      "fr": "les likes",
+      "hu": "lájkok",
+      "pl": "lajki",
+      "pt-BR": "likes",
+      "ro": "like-uri"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "full fog",
+   "it": "nebbia totale",
+   "es": "niebla total",
+   "tr": "tam sis",
+   "de": "voller nebel",
+   "fr": "brouillard total",
+   "hu": "teljes köd",
+   "pl": "totalna mgła",
+   "pt-BR": "névoa total",
+   "ro": "ceață totală"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am scrolling",
+     "it": "scrollare|alle 3",
+     "es": "scroll|a las 3am",
+     "tr": "gece 3’te|scroll",
+     "de": "scrollen um 3 uhr",
+     "fr": "scroller à 3h",
+     "hu": "görgetés hajnali 3-kor",
+     "pl": "scrollowanie o 3 w nocy",
+     "pt-BR": "scrollar às 3h",
+     "ro": "scroll la 3 noaptea"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless reels",
+     "it": "reels infiniti",
+     "es": "reels sin fin",
+     "tr": "bitmeyen reels",
+     "de": "endlose reels",
+     "fr": "reels à l’infini",
+     "hu": "végtelen reels",
+     "pl": "niekończące się rolki",
+     "pt-BR": "reels sem fim",
+     "ro": "reels la nesfârșit"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     764,
+     860,
+     124,
+     92
+    ],
+    "t": {
+     "en": "gaming|all night",
+     "it": "giocare|tutta notte",
+     "es": "jugar|toda la noche",
+     "tr": "sabaha kadar|oyun",
+     "de": "zocken|die ganze nacht",
+     "fr": "gaming|toute la nuit",
+     "hu": "gamelés|egész éjjel",
+     "pl": "granie|całą noc",
+     "pt-BR": "jogar|a noite toda",
+     "ro": "gaming|toată noaptea"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "it": "la tua scelta|(commenta)",
+     "es": "tu opción|(comenta)",
+     "tr": "senin seçimin|(yorum yap)",
+     "de": "deine option|(kommentier)",
+     "fr": "ton choix|(commente)",
+     "hu": "a te opciód|(kommenteld)",
+     "pl": "twoja opcja|(komentuj)",
+     "pt-BR": "sua opção|(comenta)",
+     "ro": "opțiunea ta|(comentează)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 20/11 : full test, accroche « how to fix your X » (forme de @mentalapp), thème brouillard mental. Langues en, it, es, tr ; couverture propre à chaque langue. cta A (1re case du S+)."
+}

@@ -8,18 +8,22 @@
  "titre": {
   "en": "5 Ways to Build Peak Intelligence",
   "de": "5 Wege zu maximaler Intelligenz",
-  "pt-BR": "5 maneiras de turbinar sua inteligência"
+  "pt-BR": "5 maneiras de turbinar sua inteligência",
+  "es": "5 formas de potenciar tu inteligencia",
+  "es-419": "5 formas de potenciar tu inteligencia"
  },
  "legendes": {
   "en": "5 Ways to Build Peak Intelligence #intelligence #learnontiktok #selfimprovement",
   "de": "5 Wege zu maximaler Intelligenz #intelligenz #lernenmittiktok #selbstverbesserung",
-  "pt-BR": "5 maneiras de turbinar sua inteligência #inteligencia #aprendanotiktok #autodesenvolvimento"
+  "pt-BR": "5 maneiras de turbinar sua inteligência #inteligencia #aprendanotiktok #autodesenvolvimento",
+  "es": "5 formas de potenciar tu inteligencia #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "5 formas de potenciar tu inteligencia #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "remplace fa-010 (carte UnSwipe retirée). L'étape 2 « PROTECT YOUR ATTENTION » redevient une étape normale avec sa vraie vidéo YouTube native (TED-Ed en anglais, Quarks en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
+ "notes": "remplace fa-010 (carte UnSwipe retirée). L'étape 2 « PROTECT YOUR ATTENTION » redevient une étape normale avec sa vraie vidéo YouTube native (TED-Ed en anglais, Quarks en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -63,6 +67,46 @@
      [
       {
        "t": "INTELIGÊNCIA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "FORMAS DE"
+      }
+     ],
+     "POTENCIAR TU",
+     [
+      {
+       "t": "INTELIGENCIA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "FORMAS DE"
+      }
+     ],
+     "POTENCIAR TU",
+     [
+      {
+       "t": "INTELIGENCIA",
        "bronze": true
       }
      ]
@@ -116,6 +160,36 @@
      "duree": "7:33",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lEiX15MGmvyp5vev7AAtB2CxEN4iwJySocJ0zuJ48RWUQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "APRENDE ALGO",
+     "DIFÍCIL"
+    ],
+    "video": {
+     "id": "EzvL_sJ4x7o",
+     "titre": "Cómo Aprender TODO Lo Que QUIERAS: TÉCNICA FEYNMAN (5 PASOS)",
+     "chaine": "Super Interesante",
+     "vues": "3,4 M de visualizaciones",
+     "date": "hace 5 años",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k32kCEaGNJCSs-4JqYSmasRpE4Hl-p6ykdFEmUv_a6ww=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE ALGO",
+     "DIFÍCIL"
+    ],
+    "video": {
+     "id": "EzvL_sJ4x7o",
+     "titre": "Cómo Aprender TODO Lo Que QUIERAS: TÉCNICA FEYNMAN (5 PASOS)",
+     "chaine": "Super Interesante",
+     "vues": "3.4 M de vistas",
+     "date": "hace 5 años",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k32kCEaGNJCSs-4JqYSmasRpE4Hl-p6ykdFEmUv_a6ww=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -163,6 +237,36 @@
      "date": "há 5 anos",
      "duree": "5:00",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVg8GVA7dOXyB8g285Sj7lG9mOpjnmrOj2dsU_Wv9NBg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "PROTEGE TU",
+     "ATENCIÓN"
+    ],
+    "video": {
+     "id": "EmHIoI-ceoI",
+     "titre": "Cómo AUMENTAR tu CONCENTRACIÓN | Dr. La Rosa",
+     "chaine": "DR LA ROSA",
+     "vues": "4,1 M de visualizaciones",
+     "date": "hace 5 años",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/4XzGgPmez1JUP6EhJPtAYim9gQ6UdFEnbTmV0OOXdEDqi0IERRz1MDyefq9A-CLz7g0NFnrN=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "PROTEGE TU",
+     "ATENCIÓN"
+    ],
+    "video": {
+     "id": "EmHIoI-ceoI",
+     "titre": "Cómo AUMENTAR tu CONCENTRACIÓN | Dr. La Rosa",
+     "chaine": "DR LA ROSA",
+     "vues": "4.1 M de vistas",
+     "date": "hace 5 años",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/4XzGgPmez1JUP6EhJPtAYim9gQ6UdFEnbTmV0OOXdEDqi0IERRz1MDyefq9A-CLz7g0NFnrN=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -212,6 +316,36 @@
      "duree": "22:27",
      "avatar": "https://yt3.ggpht.com/tWWhDWilU1B5nONPfpoVwZVTLvT_zNbAGagzPmt0Xakyoop-2NlCCTMH5y40q35oaKLg5KKdO5Q=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "LEE LIBROS",
+     "DIFÍCILES"
+    ],
+    "video": {
+     "id": "Wh2K2in1Ssg",
+     "titre": "Cómo leer libros difíciles (y entenderlos)",
+     "chaine": "V de Livros",
+     "vues": "54 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "10:41",
+     "avatar": "https://yt3.ggpht.com/e5_aiyFJOrQM4jp3md1MPNcrXGDpKQ6X9FdwaQvZhOKRIzLuM3S1npHSSOCKBduT4yUxD-5y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LEE LIBROS",
+     "DIFÍCILES"
+    ],
+    "video": {
+     "id": "Wh2K2in1Ssg",
+     "titre": "Cómo leer libros difíciles (y entenderlos)",
+     "chaine": "V de Livros",
+     "vues": "54 k vistas",
+     "date": "hace 1 año",
+     "duree": "10:41",
+     "avatar": "https://yt3.ggpht.com/e5_aiyFJOrQM4jp3md1MPNcrXGDpKQ6X9FdwaQvZhOKRIzLuM3S1npHSSOCKBduT4yUxD-5y=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -253,6 +387,32 @@
      "texte": [
       "aprenda algo novo todo dia,",
       "em 5 minutos."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "ALIMENTA TU",
+     "CURIOSIDAD"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "ALIMENTA TU",
+     "CURIOSIDAD"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
      ]
     }
    }
@@ -302,6 +462,36 @@
      "date": "há 2 anos",
      "duree": "12:45",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "PRIORIZA EL",
+     "SUEÑO PROFUNDO"
+    ],
+    "video": {
+     "id": "9O05deB9Y_s",
+     "titre": "Claves neurocientíficas para dormir mejor. Pablo Barrecheguren, neurocientífico",
+     "chaine": "AprendemosJuntos",
+     "vues": "1 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "7:56",
+     "avatar": "https://yt3.ggpht.com/P3VvY1o8Gv3-maXnVrfmLvtk3C6MPr_KHG85a2Wi-NiOYfQTP3BksrMxrKjTFl-NbIKW-rVn=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "PRIORIZA EL",
+     "SUEÑO PROFUNDO"
+    ],
+    "video": {
+     "id": "9O05deB9Y_s",
+     "titre": "Claves neurocientíficas para dormir mejor. Pablo Barrecheguren, neurocientífico",
+     "chaine": "AprendemosJuntos",
+     "vues": "1 M de vistas",
+     "date": "hace 1 año",
+     "duree": "7:56",
+     "avatar": "https://yt3.ggpht.com/P3VvY1o8Gv3-maXnVrfmLvtk3C6MPr_KHG85a2Wi-NiOYfQTP3BksrMxrKjTFl-NbIKW-rVn=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

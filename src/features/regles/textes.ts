@@ -8,6 +8,10 @@
 export const REGLE_LIEN =
   "A post only counts when you mark it published with its link on your dashboard, the same day, before midnight (your time). After midnight it counts as missed.";
 
+/** 05/12 (Max) : au moins 1 h entre deux posts d'un même compte (texte fixe, en anglais). */
+export const REGLE_ESPACEMENT =
+  "On each TikTok account, publish your posts at least 1 hour apart: prepare the next one as a TikTok draft and publish it later. Posts less than 1 hour apart can't be validated.";
+
 /** `warmup_regle_texte` : la règle unique du warm-up. */
 export const REGLE_WARMUP =
   "Create your TikTok account, click Start warmup and follow 5 accounts before Sunday midnight.";

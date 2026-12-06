@@ -8,18 +8,22 @@
  "titre": {
   "en": "How To Step Outside Of Your Comfort Zone",
   "de": "Wie du deine Komfortzone verlässt",
-  "pt-BR": "Como sair da sua zona de conforto"
+  "pt-BR": "Como sair da sua zona de conforto",
+  "es": "Cómo salir de tu zona de confort",
+  "es-419": "Cómo salir de tu zona de confort"
  },
  "legendes": {
   "en": "How To Step Outside Of Your Comfort Zone #comfortzone #selfimprovement #learnontiktok",
   "de": "Wie du deine Komfortzone verlässt #komfortzone #selbstverbesserung #lernenmittiktok",
-  "pt-BR": "Como sair da sua zona de conforto #zonadeconforto #autodesenvolvimento #aprendanotiktok"
+  "pt-BR": "Como sair da sua zona de conforto #zonadeconforto #autodesenvolvimento #aprendanotiktok",
+  "es": "Cómo salir de tu zona de confort #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Cómo salir de tu zona de confort #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7435207007541480224"
  },
- "notes": "remplace fa-022 (carte UnSwipe retirée). L'étape 2 « GO A WEEK WITHOUT REELS » redevient une étape normale avec sa vraie vidéo YouTube native (ripthatpageout en anglais, Inken Rott en allemand) ; le reste du deck est inchangé (accroche, vidéos, son, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives.",
+ "notes": "remplace fa-022 (carte UnSwipe retirée). L'étape 2 « GO A WEEK WITHOUT REELS » redevient une étape normale avec sa vraie vidéo YouTube native (ripthatpageout en anglais, Inken Rott en allemand) ; le reste du deck est inchangé (accroche, vidéos, son, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -60,6 +64,40 @@
      [
       {
        "t": "ZONA DE CONFORTO",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "CÓMO SALIR",
+       "bronze": true
+      }
+     ],
+     "DE TU",
+     [
+      {
+       "t": "ZONA DE CONFORT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "CÓMO SALIR",
+       "bronze": true
+      }
+     ],
+     "DE TU",
+     [
+      {
+       "t": "ZONA DE CONFORT",
        "bronze": true
       }
      ]
@@ -109,6 +147,34 @@
      "duree": "6:16",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBEKiwRwi0Fnd_43I8K9BP7JDviZrrCnjPcF2077o1K5M=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "DATE DUCHAS FRÍAS"
+    ],
+    "video": {
+     "id": "JP7A8z8jKqQ",
+     "titre": "Beneficios REALES de las DUCHAS FRIAS (Revisión)",
+     "chaine": "Dr. Borja Bandera",
+     "vues": "102 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "12:40",
+     "avatar": "https://yt3.ggpht.com/gi0i7sEQDnOpk2fnbvw4XKZnf3aZKVmGnSPK9UDReWHkpR6BHiBKGzxY9A8rbxzSIivxtDRhmao=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "DATE DUCHAS FRÍAS"
+    ],
+    "video": {
+     "id": "JP7A8z8jKqQ",
+     "titre": "Beneficios REALES de las DUCHAS FRIAS (Revisión)",
+     "chaine": "Dr. Borja Bandera",
+     "vues": "102 k vistas",
+     "date": "hace 4 años",
+     "duree": "12:40",
+     "avatar": "https://yt3.ggpht.com/gi0i7sEQDnOpk2fnbvw4XKZnf3aZKVmGnSPK9UDReWHkpR6BHiBKGzxY9A8rbxzSIivxtDRhmao=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -157,6 +223,36 @@
      "duree": "12:02",
      "avatar": "https://yt3.ggpht.com/OTYFvyU919jH9jY4pdu5OJsqzEnxtCIie48q6M85JhHoVngTN4q6PoWWJ1F7ia73rqSOZUF5mw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "PASA UNA SEMANA",
+     "SIN REELS"
+    ],
+    "video": {
+     "id": "0veiG0Ht-qU",
+     "titre": "Eliminé las Redes Sociales 90 Días y Cambió mi Cerebro",
+     "chaine": "Sergio Begueria",
+     "vues": "360 K visualizaciones",
+     "date": "hace 2 meses",
+     "duree": "23:23",
+     "avatar": "https://yt3.ggpht.com/WcnVDyTGcckOkSI0_X1ZllXnqBAxjMXrvW-dHfnfC-625bfQv05V6xtKm59FSv4eTzN8vMZxAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "PASA UNA SEMANA",
+     "SIN REELS"
+    ],
+    "video": {
+     "id": "0veiG0Ht-qU",
+     "titre": "Eliminé las Redes Sociales 90 Días y Cambió mi Cerebro",
+     "chaine": "Sergio Begueria",
+     "vues": "360 k vistas",
+     "date": "hace 2 meses",
+     "duree": "23:23",
+     "avatar": "https://yt3.ggpht.com/WcnVDyTGcckOkSI0_X1ZllXnqBAxjMXrvW-dHfnfC-625bfQv05V6xtKm59FSv4eTzN8vMZxAw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -202,6 +298,34 @@
      "duree": "25:03",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l__mQwM1JikEklXVBxvgWgsfUVNujkTgovZACahgxff3k=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "APRENDE A BAILAR"
+    ],
+    "video": {
+     "id": "ieczAz4DI3M",
+     "titre": "5 PASOS que DEBES APRENDER para BAILAR (de TODO) 🕺🚀",
+     "chaine": "Baila Facilito",
+     "vues": "5,2 M de visualizaciones",
+     "date": "hace 4 años",
+     "duree": "13:54",
+     "avatar": "https://yt3.ggpht.com/1vI3CQHm387wdluYo7uYPbGGHtZ1w4MV7WoW0v41TWV2F3d32TIzOBZlVH7u1eJPwVAPk0aX=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE A BAILAR"
+    ],
+    "video": {
+     "id": "ieczAz4DI3M",
+     "titre": "5 PASOS que DEBES APRENDER para BAILAR (de TODO) 🕺🚀",
+     "chaine": "Baila Facilito",
+     "vues": "5.2 M de vistas",
+     "date": "hace 4 años",
+     "duree": "13:54",
+     "avatar": "https://yt3.ggpht.com/1vI3CQHm387wdluYo7uYPbGGHtZ1w4MV7WoW0v41TWV2F3d32TIzOBZlVH7u1eJPwVAPk0aX=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -243,6 +367,32 @@
      "texte": [
       "aprenda algo novo todo dia,",
       "em 5 minutos."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "ELIGE UN TEMA",
+     "QUE NO CONOCES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "ELIGE UN TEMA",
+     "QUE NO CONOCES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo cada día,",
+      "en 5 minutos."
      ]
     }
    }
@@ -292,6 +442,36 @@
      "date": "há 3 anos",
      "duree": "4:14",
      "avatar": "https://yt3.ggpht.com/B4--cpJcIO2FHLq1hmzOdtK1ybe2bQ7D2l_2P5LOE74iOtlpk0Q-dIReUhsFqH3WJkuO3tXUHQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE A NADAR",
+     "DE ADULTO"
+    ],
+    "video": {
+     "id": "euQ7VNaPVH4",
+     "titre": "👉 Aprende a Nadar desde Cero!✅ Guía Completa para Principiantes | PARTE 1",
+     "chaine": "AprendeNadando",
+     "vues": "908 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "13:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l68hdZRgSwCtd0M0iifWo5z4tEWC7uhk0KOtCOVuuOLA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE A NADAR",
+     "DE ADULTO"
+    ],
+    "video": {
+     "id": "euQ7VNaPVH4",
+     "titre": "👉 Aprende a Nadar desde Cero!✅ Guía Completa para Principiantes | PARTE 1",
+     "chaine": "AprendeNadando",
+     "vues": "908 k vistas",
+     "date": "hace 3 años",
+     "duree": "13:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l68hdZRgSwCtd0M0iifWo5z4tEWC7uhk0KOtCOVuuOLA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

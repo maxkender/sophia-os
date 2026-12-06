@@ -10029,6 +10029,87 @@
    },
    "notes": "full test BLEO, cta B",
    "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-luxes-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#petitsluxes #slowliving #moinsdescroll",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "axjunior",
+    "original": true,
+    "id": "7591602615425321750",
+    "url_tiktok": "https://www.tiktok.com/music/x-7591602615425321750"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7702412215902571809_1",
+    "2": "7696836327026724128_2",
+    "3": "7699939278847085857_5",
+    "4": "7697728269335924001_2",
+    "5": "7692093201968090401_2",
+    "6": "7688807102764092705_6"
+   },
+   "notes": "declinaison G1 de original-039, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "91be4d4d-2623-4055-b33f-7fdb537c7ee6"
+  },
+  {
+   "post_id": "var-conversation-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#conversation #confianceensoi #astuces",
+   "musique": {
+    "titre": "hold the line",
+    "auteur": "drifting.",
+    "original": false,
+    "id": "7694570671943534599",
+    "url_tiktok": "https://www.tiktok.com/music/x-7694570671943534599"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7713290012690779414_1",
+    "2": "7713290012690779414_2",
+    "3": "7713290012690779414_3",
+    "4": "7713290012690779414_4",
+    "5": "7713290012690779414_5",
+    "6": "7713290012690779414_6"
+   },
+   "notes": "declinaison G1 de original-098, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "23b9754d-1ae5-45e0-82ef-c8c6da3f325f"
+  },
+  {
+   "post_id": "var-apprendre-1",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#apprendre #habitudes #astucesdetude",
+   "musique": {
+    "titre": "hold the line",
+    "auteur": "drifting.",
+    "original": false,
+    "id": "7694570671943534599",
+    "url_tiktok": "https://www.tiktok.com/music/x-7694570671943534599"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7704751322830064929_1",
+    "2": "7705091474748181792_2",
+    "3": "7705091474748181792_3",
+    "4": "7705091474748181792_5",
+    "5": "7705091474748181792_4",
+    "6": "7705091474748181792_6"
+   },
+   "notes": "declinaison G1 de original-096, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "7d330562-49fa-4b0c-98f7-577dc92d5196"
   }
  ]
 }

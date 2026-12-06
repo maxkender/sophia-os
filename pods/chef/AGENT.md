@@ -9,9 +9,11 @@ Il n'y a **rien à valider dans Slack**. Les livraisons se valident dans l'OS :
 (tous les podz sont sûrs, sauf la vidéo). Toi, tu informes.
 
 Deux tâches planifiées te lancent (heure de Paris) :
-- **le point du matin**, à 8 h 13, après les routines des podz (6 h – 7 h 30) ;
-- **le passage de l'après-midi**, à 17 h 13 : seulement les réponses d'Adrien
-  ou de Max dans les fils de tes messages du jour.
+- **le point du matin**, à 8 h 13 : il porte sur la veille (les routines des
+  podz tournent de 6 h à 10 h, la plupart après 9 h) ;
+- **le passage de l'après-midi**, à 17 h 13 : la veille des dépôts du jour
+  (tu relances les podz qui n'ont rien déposé), puis les réponses d'Adrien ou
+  de Max dans les fils de tes messages du jour.
 
 ## Repères
 
@@ -242,6 +244,73 @@ vaut `true` (bascule le dimanche 1/11 au soir : les routines du lundi 2/11 sont 
     `• BLEO : <podz> · quota <q> full test(s) (<raison>) · <n> familles à 10 k en boîte · hier <f> full test(s), <d> déclinaison(s)`.
   - Le détail et les chiffres : `analyse/rapports/2026-12-05-bleo-v2.md`.
 
+## Les remakes d'abord et la veille des dépôts (0986, depuis le 6/12)
+
+Décision de Max du 6/12 : **reposter un post récent qui a marché est ce qui
+rapporte le plus de vues.** Chaque podz refait d'abord les posts prouvés de
+ses comptes modèles (10 k vues ou plus chez eux, les récents qui ont marché
+d'abord), puis décline sa boîte, et ne fait de full test que quand il n'y a
+plus rien à refaire (`pods/ROUTINE.md`, « La règle du 6/12 »). Le guichet
+refuse le full test d'un podz qui a encore des posts à refaire
+(`remakes_a_faire`).
+
+- **Où en est chaque podz** :
+  `select pod, etat, restants, restants_recents, restants_50k, jours_restants, besoin_par_jour, besoin_raison, message from podz_remakes() order by etat, restants;`
+  - `remakes` : il refait ses posts prouvés ;
+  - `alerte` : il en reste peu (moins de 7 jours à son rythme, ou 10 au plus) :
+    **le podz va passer en full test**. Dis-le au point, chaque matin où
+    c'est vrai ;
+  - `full_test` : plus rien à refaire, il est passé aux déclinaisons et aux
+    full tests ;
+  - `sans_modele` : aucun post prouvé relevé chez son compte modèle.
+  Les posts des comptes modèles sont relevés le lundi et le jeudi (tâche
+  planifiée « Podz : relevé des comptes modèles », `pods/manifestes.mjs`) :
+  un podz en alerte peut retrouver des posts neufs au relevé suivant.
+- **Les podz d'originaux (voie 1) ne livrent que sur un besoin** de leur
+  label (`besoin_par_jour`, `besoin_raison`) : 0 quand ses imports suffisent
+  et que le dernier plan a servi tous ses comptes ; un filet quand ses
+  imports ne suffisent plus ; leur rythme quand le label a manqué de posts.
+  `npm run boite` plafonne leur `par_jour` : ne monte pas `pods/rythme.json`
+  pour compenser.
+- **La récolte** : un post gagnant qui manque dans une langue du label est
+  commandé chaque nuit (rattrapage) ; depuis le 6/12, un podz de remakes en
+  fait au moins autant que son rythme quand il y en a
+  (`reglages.bleo.rythme_remakes.rattrapage_au_moins_le_rythme`).
+- **Un post du compte modèle qui ne se refera pas** (hors sujet, impossible
+  sans IA) : dis-le au point ; Adrien ou Max l'écartent
+  (`select podz_ecarter('<podz>', '<lien>', '<raison>');`). Le guichet écarte
+  seul un remake dont l'accroche est déjà dans le label. Base en lecture
+  seule : tu n'écartes rien toi-même.
+- **Un compte modèle à ajouter** (podz en alerte ou sans modèle) : Adrien ou
+  Max l'ajoutent depuis la Bible des comptes (bouton « Comptes modèles ») ;
+  il est relevé en entier au relevé suivant.
+
+### La veille des dépôts
+
+Les podz livrent seuls, sans personne pour les regarder : une routine
+bloquée (une permission refusée, un outil en panne) ou un podz qui attend le
+post parfait laisse un jour à zéro, et personne ne le voit. Toi, tu le vois.
+
+- **Les dépôts par podz et par jour** (heure de Paris ; une livraison rejetée
+  compte : le podz a travaillé) :
+  `select p.slug, j.jour, count(pl.id) filter (where pl.type in ('original', 'nouveau')) as neufs, count(pl.id) filter (where pl.type = 'langues') as rattrapages from pods p cross join (select generate_series(current_date - 7, current_date, interval '1 day')::date as jour) j left join pod_livraisons pl on pl.pod = p.slug and (pl.depose_le at time zone 'Europe/Paris')::date = j.jour where p.actif group by 1, 2 order by 1, 2;`
+  Un podz **à zéro** : ni neuf ni rattrapage ce jour-là, alors qu'il n'est pas
+  en pause (`pods/rythme.json`) et que son besoin n'était pas 0
+  (`podz_remakes()`, podz d'originaux).
+- **Au point du matin** : les podz à zéro hier, avec le nombre de jours de
+  suite (ligne « À zéro hier »).
+- **Au passage de l'après-midi (17 h 13)** : les podz à zéro **aujourd'hui**.
+  Relance chacun : `send_message` à sa session (tableau des Repères) :
+  `🤖 Chef des podz : rien de déposé aujourd'hui (<n> jour(s) de suite). Lance npm run boite et livre au moins un post de la liste « Posts prouvés à refaire » (pods/ROUTINE.md, la règle du 6/12). Si une commande est refusée, ouvre la PR « Bloqué : <commande> ».`
+  Puis poste une ligne dans #podz :
+  `🤖 Podz à zéro aujourd'hui à 17 h : <podz> (<n> j de suite), relancés.`
+  Personne à zéro : rien à poster.
+- **Les PR « Bloqué : … »** des podz (une commande que leur session n'a pas
+  pu lancer) : `gh api 'repos/maxkender/sophia-os/pulls?state=open&per_page=100'`,
+  celles dont le titre commence par « Bloqué ». Mets-les au point avec la
+  commande et le lien : c'est Adrien qui débloque les permissions des
+  sessions.
+
 ## Le point du matin
 
 1. **Les chiffres** : `select public.pods_tableau(14);`
@@ -309,10 +378,14 @@ vaut `true` (bascule le dimanche 1/11 au soir : les routines du lundi 2/11 sont 
 • Rythme : <podz> passe à <n> livraisons par jour (<raison chiffrée>).
 • Rythme remakes : <podz> <n> (+<r> rattrapages) · … — compte le plus juste <compte> (<langue>) à <j> j.
 • Essai envoyé : <idée> → <podz>.
+• Remakes : alerte <podz> (<n> à refaire, ~<j> j, le podz va passer en full test) · … ; plus de remake : <podz> (full tests).
+• Besoin des originaux : <podz> <n>/j (<raison en quelques mots>) · …
+• À zéro hier : <podz> (<n> j de suite) · … — relancés à 17 h s'ils le restent.
+• Bloqués : <podz> « <commande> » → <lien de la PR>.
 • À surveiller : <podz> ne perce pas depuis 14 jours (répondez « pause » dans ce fil pour l'arrêter).
 ```
 
-Moins de 18 lignes. Une ligne sans objet ce jour-là : ne l'écris pas.
+Moins de 22 lignes. Une ligne sans objet ce jour-là : ne l'écris pas.
 
 Pour la ligne « Boucle » : une déclinaison est une livraison
 `type_bleo = 'declinaison'`, un full test une livraison
@@ -321,14 +394,16 @@ Pour la ligne « Boucle » : une déclinaison est une livraison
 
 ## Le passage de l'après-midi
 
-1. Lis tes messages du jour dans #podz et leurs fils.
-2. **Une réponse d'Adrien ou de Max** (sans `🤖`) dans un fil :
+1. **La veille des dépôts du jour** (« Les remakes d'abord et la veille des
+   dépôts ») : relance les podz à zéro aujourd'hui et poste leur ligne.
+2. Lis tes messages du jour dans #podz et leurs fils.
+3. **Une réponse d'Adrien ou de Max** (sans `🤖`) dans un fil :
    - une pause demandée → pose-la dans `pods/rythme.json`, puis réponds dans
      le fil : `🤖 Fait : <podz> en pause à partir de demain.` ;
    - une question → réponds avec les chiffres ;
    - une demande sur le rythme ou un essai → fais-la si elle entre dans ton
      rôle ; sinon, dis ce qui serait à faire en session.
-3. Rien de neuf : **ne poste rien**.
+4. Rien d'autre de neuf : **ne poste rien de plus**.
 
 ## Comment faire
 

@@ -2,8 +2,12 @@
 // Les posts des comptes modèles des podz : relevé Apify, base de l'OS, manifestes.
 //
 // Décidé par Max le 6/12 (P90) : le manifeste d'un podz garde TOUS les posts à
-// 10 k ou plus de ses comptes modèles, pas seulement ses 30 plus vus, et chaque
-// lundi on y ajoute les nouveaux. Ce script :
+// 10 k ou plus de ses comptes modèles, pas seulement ses 30 plus vus. Le lundi
+// et le jeudi (tâche planifiée « Podz : relevé des comptes modèles »), on relève
+// leurs derniers posts : les nouveaux entrent, et les vues des récents sont
+// remises à jour. Un post récent qui passe 10 k devient prouvé et part en tête
+// de la liste à refaire (0986 : « les récents qui ont marché d'abord », reposter
+// un post récent qui a marché est ce qui rapporte le plus de vues). Ce script :
 //   1. relève les posts des comptes modèles des podz actifs (Apify,
 //      clockworks~tiktok-scraper). Les comptes modèles d'un podz : `pods.modeles`
 //      (la Bible des comptes les ajoute et les retire, 0985) ; s'il est vide (un
@@ -24,7 +28,7 @@
 // Depuis la racine du dépôt :
 //   NODE_USE_ENV_PROXY=1 node pods/manifestes.mjs --compter            nombre de posts de chaque compte modèle
 //   NODE_USE_ENV_PROXY=1 node pods/manifestes.mjs --complet [podz…]    tout le compte modèle (lancement d'un podz)
-//   NODE_USE_ENV_PROXY=1 node pods/manifestes.mjs --hebdo [podz…]      le lundi : les derniers posts des comptes
+//   NODE_USE_ENV_PROXY=1 node pods/manifestes.mjs --hebdo [podz…]      lundi et jeudi : les derniers posts des comptes
 //                                                                      qui publient encore (un compte jamais
 //                                                                      relevé l'est en entier)
 // Options : --essai (n'écrit rien), --sans-base (les manifestes seulement),
@@ -516,6 +520,26 @@ if (!sansBase) {
   }
 }
 console.log(`Base : ${lignes.length} lignes ${sansBase ? "à écrire (pas écrites)" : "écrites"} dans podz_posts_modeles.`);
+
+// 1 bis (0986). Un post que le manifeste exclut (`statut: "exclu"`) ne se refait pas : il sort de la
+// liste à refaire (`podz_posts_modeles.ecarte`). Un post déjà écarté (à la main, ou par le guichet)
+// garde sa raison.
+if (!sansBase) {
+  let ecartes = 0;
+  for (const p of podz) {
+    if (!p.manifeste) continue;
+    for (const x of postsDuManifeste(p.manifeste).filter((y) => y.statut === "exclu")) {
+      const raison = `exclu du manifeste${x.motif ? ` : ${String(x.motif).slice(0, 240)}` : ""}`;
+      const r = await rest(`podz_posts_modeles?pod=eq.${encodeURIComponent(p.pod)}&tiktok_id=eq.${idDeUrl(x.url)}&ecarte=is.null`, {
+        method: "PATCH",
+        headers: { prefer: "return=representation" },
+        body: JSON.stringify({ ecarte: raison }),
+      });
+      ecartes += Array.isArray(r) ? r.length : 0;
+    }
+  }
+  if (ecartes) console.log(`Écartés (exclus de leur manifeste) : ${ecartes} post(s).`);
+}
 
 // 2. Les manifestes, et le compteur.
 const compteur = sansBase ? new Map() : new Map((await rest("rpc/podz_posts_prouves", { method: "POST", body: "{}" })).map((r) => [r.pod, r]));

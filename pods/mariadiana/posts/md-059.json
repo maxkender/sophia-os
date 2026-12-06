@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "5a1a08df-021c-4041-9073-e0710d63d172",
  "titre": {
-  "en": "Paintings That Stopped Me In My Tracks"
+  "en": "Paintings That Stopped Me In My Tracks",
+  "el": "Πίνακες που με πάγωσαν",
+  "es-419": "Pinturas que me dejaron paralizada",
+  "it": "Quadri che mi hanno fermata di colpo",
+  "fr": "Les tableaux qui m'ont arrêtée net",
+  "hu": "Festmények, amelyek előtt megtorpantam",
+  "sr": "Slike koje su me zaustavile u mestu",
+  "hr": "Slike koje su me zaustavile u mjestu",
+  "lv": "Gleznas, kas lika man sastingt",
+  "ro": "Tablouri care m-au oprit în loc",
+  "pt-BR": "Pinturas que me fizeram parar na hora",
+  "cs": "Obrazy, které mě zastavily na místě",
+  "de": "Gemälde, die mich innehalten ließen",
+  "tr": "Beni olduğum yerde durduran tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #gauguin #holbein #museum"
+  "en": "#arthistory #painting #gauguin #holbein #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #gauguin #holbein #μουσείο",
+  "es-419": "#historiadelarte #pintura #gauguin #holbein #museo",
+  "it": "#storiadellarte #pittura #gauguin #holbein #museo",
+  "fr": "#histoiredelart #peinture #gauguin #holbein #musée",
+  "hu": "#művészettörténet #festészet #gauguin #holbein #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #gauguin #holbein #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #gauguin #holbein #muzej",
+  "lv": "#mākslasvēsture #glezniecība #gauguin #holbein #muzejs",
+  "ro": "#istoriaartei #pictura #gauguin #holbein #muzeu",
+  "pt-BR": "#históriadaarte #pintura #gauguin #holbein #museu",
+  "cs": "#dějinyumění #malířství #gauguin #holbein #muzeum",
+  "de": "#kunstgeschichte #malerei #gauguin #holbein #museum",
+  "tr": "#sanattarihi #resim #gauguin #holbein #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -47,13 +73,52 @@
  "pinterest": {
   "images/pinterest/pin10-02.jpg": "https://www.pinterest.com/pin/754564112607858686/"
  },
- "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Gauguin, Une ferme en Bretagne (vers 1894) : rixe avec des marins à Concarneau (mai 1894), cheville brisée, séquelles durables. Watteau, Les Comédiens-Français (vers 1720) : mort en juillet 1721 (tuberculose). Holbein le Jeune, Benedikt von Hertenstein (1517) : Holbein né vers 1497 ; Hertenstein tué à la bataille de la Bicoque (1522) ; frise d'après Mantegna (fiche du Met). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Gauguin, Une ferme en Bretagne (vers 1894) : rixe avec des marins à Concarneau (mai 1894), cheville brisée, séquelles durables. Watteau, Les Comédiens-Français (vers 1720) : mort en juillet 1721 (tuberculose). Holbein le Jeune, Benedikt von Hertenstein (1517) : Holbein né vers 1497 ; Hertenstein tué à la bataille de la Bicoque (1522) ; frise d'après Mantegna (fiche du Met). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA. EN ATTENTE (6/12) : prête et traduite, refusée le 6/12 (famille_du_jour : une déclinaison par famille et par jour) ; à livrer un jour suivant.",
  "slides": [
   {
    "type": "couverture",
    "image": "images/pinterest/pin10-02.jpg",
    "en": {
     "titre": "Paintings That Stopped Me In My Tracks"
+   },
+   "el": {
+    "titre": "Πίνακες που με πάγωσαν"
+   },
+   "es-419": {
+    "titre": "Pinturas que me dejaron paralizada"
+   },
+   "it": {
+    "titre": "Quadri che mi hanno fermata di colpo"
+   },
+   "fr": {
+    "titre": "Les tableaux qui m'ont arrêtée net"
+   },
+   "hu": {
+    "titre": "Festmények, amelyek előtt megtorpantam"
+   },
+   "sr": {
+    "titre": "Slike koje su me zaustavile u mestu"
+   },
+   "hr": {
+    "titre": "Slike koje su me zaustavile u mjestu"
+   },
+   "lv": {
+    "titre": "Gleznas, kas lika man sastingt"
+   },
+   "ro": {
+    "titre": "Tablouri care m-au oprit în loc"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que me fizeram parar na hora"
+   },
+   "cs": {
+    "titre": "Obrazy, které mě zastavily na místě"
+   },
+   "de": {
+    "titre": "Gemälde, die mich innehalten ließen"
+   },
+   "tr": {
+    "titre": "Beni olduğum yerde durduran tablolar"
    }
   },
   {
@@ -62,6 +127,71 @@
    "en": {
     "titre": "A Farm in Brittany",
     "texte": "was painted around 1894, back in France between his trips to Tahiti. That year, in a brawl with sailors in Concarneau, Gauguin's ankle was broken; it never healed properly.",
+    "artiste": "Paul Gauguin"
+   },
+   "el": {
+    "titre": "Μια φάρμα στη Βρετάνη",
+    "texte": "ζωγραφίστηκε γύρω στο 1894, όταν ο Γκογκέν είχε γυρίσει στη Γαλλία ανάμεσα στα ταξίδια του στην Ταϊτή. Εκείνη τη χρονιά, σε έναν καβγά με ναύτες στο Κονκαρνό, του έσπασαν τον αστράγαλο· δεν γιατρεύτηκε ποτέ σωστά.",
+    "artiste": "Πολ Γκογκέν"
+   },
+   "es-419": {
+    "titre": "Una granja en Bretaña",
+    "texte": "fue pintada hacia 1894, cuando Gauguin había vuelto a Francia entre sus viajes a Tahití. Ese año, en una pelea con marineros en Concarneau, le rompieron el tobillo; nunca se curó del todo.",
+    "artiste": "Paul Gauguin"
+   },
+   "it": {
+    "titre": "Una fattoria in Bretagna",
+    "texte": "fu dipinta intorno al 1894, quando Gauguin era tornato in Francia tra un viaggio e l'altro a Tahiti. Quell'anno, in una rissa con dei marinai a Concarneau, si ruppe la caviglia; non guarì mai del tutto.",
+    "artiste": "Paul Gauguin"
+   },
+   "fr": {
+    "titre": "Une ferme en Bretagne",
+    "texte": "a été peinte vers 1894, quand Gauguin était revenu en France entre ses voyages à Tahiti. Cette année-là, lors d'une bagarre avec des marins à Concarneau, il s'est fait briser la cheville ; elle n'a jamais vraiment guéri.",
+    "artiste": "Paul Gauguin"
+   },
+   "hu": {
+    "titre": "Bretagne-i tanya",
+    "texte": "1894 körül készült, amikor Gauguin két tahiti útja között visszatért Franciaországba. Abban az évben Concarneau-ban egy matrózokkal vívott verekedésben eltört a bokája; soha nem gyógyult meg rendesen.",
+    "artiste": "Paul Gauguin"
+   },
+   "sr": {
+    "titre": "Farma u Bretanji",
+    "texte": "naslikana je oko 1894, kada se Gogen vratio u Francusku između putovanja na Tahiti. Te godine su mu u tuči s mornarima u Konkarnou slomili zglob; nikada nije potpuno zarastao.",
+    "artiste": "Pol Gogen"
+   },
+   "hr": {
+    "titre": "Farma u Bretanji",
+    "texte": "naslikana je oko 1894., kada se Gauguin vratio u Francusku između putovanja na Tahiti. Te su mu godine u tučnjavi s mornarima u Concarneauu slomili gležanj; nikada nije potpuno zacijelio.",
+    "artiste": "Paul Gauguin"
+   },
+   "lv": {
+    "titre": "Ferma Bretaņā",
+    "texte": "gleznota ap 1894. gadu, kad Gogēns starp braucieniem uz Taiti bija atgriezies Francijā. Tajā gadā kautiņā ar jūrniekiem Konkarno viņam salauza potīti; tā nekad pilnībā nesadzija.",
+    "artiste": "Pols Gogēns"
+   },
+   "ro": {
+    "titre": "O fermă în Bretania",
+    "texte": "a fost pictată în jurul lui 1894, când Gauguin se întorsese în Franța între călătoriile în Tahiti. În acel an, într-o încăierare cu marinari la Concarneau, i s-a rupt glezna; nu s-a vindecat niciodată complet.",
+    "artiste": "Paul Gauguin"
+   },
+   "pt-BR": {
+    "titre": "Uma fazenda na Bretanha",
+    "texte": "foi pintada por volta de 1894, quando Gauguin tinha voltado à França entre as viagens ao Taiti. Naquele ano, numa briga com marinheiros em Concarneau, ele quebrou o tornozelo; nunca sarou direito.",
+    "artiste": "Paul Gauguin"
+   },
+   "cs": {
+    "titre": "Statek v Bretani",
+    "texte": "vznikl kolem roku 1894, kdy se Gauguin mezi cestami na Tahiti vrátil do Francie. Toho roku mu v rvačce s námořníky v Concarneau zlomili kotník; už se nikdy pořádně nezahojil.",
+    "artiste": "Paul Gauguin"
+   },
+   "de": {
+    "titre": "Ein Bauernhof in der Bretagne",
+    "texte": "entstand um 1894, als Gauguin zwischen seinen Tahiti-Reisen wieder in Frankreich war. In jenem Jahr brach man ihm bei einer Schlägerei mit Seeleuten in Concarneau den Knöchel; er heilte nie richtig.",
+    "artiste": "Paul Gauguin"
+   },
+   "tr": {
+    "titre": "Bretanya'da bir çiftlik",
+    "texte": "1894 civarında, Gauguin Tahiti yolculukları arasında Fransa'ya döndüğünde yapıldı. O yıl Concarneau'da denizcilerle çıkan bir kavgada ayak bileği kırıldı; bir daha hiç tam iyileşmedi.",
     "artiste": "Paul Gauguin"
    }
   },
@@ -72,6 +202,71 @@
     "titre": "The French Comedians",
     "texte": "shows actors of the Comédie-Française taking a bow. Watteau painted it around 1720, a year before he died of tuberculosis.",
     "artiste": "Antoine Watteau"
+   },
+   "el": {
+    "titre": "Οι Γάλλοι κωμωδοί",
+    "texte": "δείχνει ηθοποιούς της Κομεντί Φρανσέζ να υποκλίνονται. Ο Βατό τον ζωγράφισε γύρω στο 1720, έναν χρόνο πριν πεθάνει από φυματίωση.",
+    "artiste": "Αντουάν Βατό"
+   },
+   "es-419": {
+    "titre": "Los comediantes franceses",
+    "texte": "muestra a actores de la Comédie-Française haciendo una reverencia. Watteau la pintó hacia 1720, un año antes de morir de tuberculosis.",
+    "artiste": "Antoine Watteau"
+   },
+   "it": {
+    "titre": "I commedianti francesi",
+    "texte": "mostra gli attori della Comédie-Française che si inchinano. Watteau lo dipinse intorno al 1720, un anno prima di morire di tubercolosi.",
+    "artiste": "Antoine Watteau"
+   },
+   "fr": {
+    "titre": "Les Comédiens-Français",
+    "texte": "montre des acteurs de la Comédie-Française qui saluent. Watteau l'a peint vers 1720, un an avant de mourir de la tuberculose.",
+    "artiste": "Antoine Watteau"
+   },
+   "hu": {
+    "titre": "A francia komédiások",
+    "texte": "a Comédie-Française színészeit mutatja meghajlás közben. Watteau 1720 körül festette, egy évvel azelőtt, hogy tuberkulózisban meghalt.",
+    "artiste": "Antoine Watteau"
+   },
+   "sr": {
+    "titre": "Francuski komedijanti",
+    "texte": "prikazuju glumce Komedi Fransez dok se klanjaju. Vato ju je naslikao oko 1720, godinu dana pre nego što je umro od tuberkuloze.",
+    "artiste": "Antoan Vato"
+   },
+   "hr": {
+    "titre": "Francuski komičari",
+    "texte": "prikazuju glumce Comédie-Française dok se klanjaju. Watteau ju je naslikao oko 1720., godinu dana prije nego što je umro od tuberkuloze.",
+    "artiste": "Antoine Watteau"
+   },
+   "lv": {
+    "titre": "Franču komiķi",
+    "texte": "rāda Comédie-Française aktierus paklanāmies. Vato to gleznoja ap 1720. gadu, gadu pirms nāves no tuberkulozes.",
+    "artiste": "Antuāns Vato"
+   },
+   "ro": {
+    "titre": "Comedianții francezi",
+    "texte": "îi arată pe actorii Comédie-Française făcând o plecăciune. Watteau l-a pictat în jurul lui 1720, cu un an înainte să moară de tuberculoză.",
+    "artiste": "Antoine Watteau"
+   },
+   "pt-BR": {
+    "titre": "Os comediantes franceses",
+    "texte": "mostra atores da Comédie-Française fazendo uma reverência. Watteau pintou o quadro por volta de 1720, um ano antes de morrer de tuberculose.",
+    "artiste": "Antoine Watteau"
+   },
+   "cs": {
+    "titre": "Francouzští komedianti",
+    "texte": "ukazují herce Comédie-Française, jak se uklánějí. Watteau je namaloval kolem roku 1720, rok předtím, než zemřel na tuberkulózu.",
+    "artiste": "Antoine Watteau"
+   },
+   "de": {
+    "titre": "Die französischen Komödianten",
+    "texte": "zeigt Schauspieler der Comédie-Française bei der Verbeugung. Watteau malte es um 1720, ein Jahr bevor er an Tuberkulose starb.",
+    "artiste": "Antoine Watteau"
+   },
+   "tr": {
+    "titre": "Fransız komedyenler",
+    "texte": "Comédie-Française oyuncularını selam verirken gösteriyor. Watteau onu 1720 civarında, veremden ölmeden bir yıl önce yaptı.",
+    "artiste": "Antoine Watteau"
    }
   },
   {
@@ -81,6 +276,71 @@
     "titre": "Benedikt von Hertenstein",
     "texte": "was painted in 1517 by a Holbein of about twenty. The young man in the red hat was killed in battle five years later, at Bicocca. I only noticed the frieze of soldiers above his head because of Artura, which zooms into the details you'd miss.",
     "artiste": "Hans Holbein the Younger"
+   },
+   "el": {
+    "titre": "Μπένεντικτ φον Χέρτενσταϊν",
+    "texte": "ζωγραφίστηκε το 1517 από έναν Χολμπάιν περίπου είκοσι χρονών. Ο νεαρός με το κόκκινο καπέλο σκοτώθηκε σε μάχη πέντε χρόνια αργότερα, στη Μπικόκα. Πρόσεξα τη ζωφόρο με τους στρατιώτες πάνω από το κεφάλι του μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Χανς Χολμπάιν"
+   },
+   "es-419": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "fue pintado en 1517 por un Holbein de unos veinte años. El joven del sombrero rojo murió en batalla cinco años después, en Bicocca. Solo noté el friso de soldados sobre su cabeza gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Hans Holbein"
+   },
+   "it": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "fu dipinto nel 1517 da un Holbein di circa vent'anni. Il giovane dal cappello rosso morì in battaglia cinque anni dopo, alla Bicocca. Ho notato il fregio di soldati sopra la sua testa solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Hans Holbein"
+   },
+   "fr": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "a été peint en 1517 par un Holbein d'à peine vingt ans. Le jeune homme au chapeau rouge est mort au combat cinq ans plus tard, à la Bicoque. Je n'ai remarqué la frise de soldats au-dessus de sa tête que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Hans Holbein"
+   },
+   "hu": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "1517-ben festette egy nagyjából húszéves Holbein. A piros kalapos fiatalember öt évvel később elesett a bicoccai csatában. A feje fölötti katonás frízt csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Hans Holbein"
+   },
+   "sr": {
+    "titre": "Benedikt fon Hertenštajn",
+    "texte": "naslikao je 1517. Holbajn od dvadesetak godina. Mladić sa crvenim šeširom poginuo je u bici pet godina kasnije, kod Bikoke. Friz s vojnicima iznad njegove glave primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Hans Holbajn"
+   },
+   "hr": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "naslikao je 1517. Holbein od dvadesetak godina. Mladić s crvenim šeširom poginuo je u bitci pet godina kasnije, kod Bicocce. Friz s vojnicima iznad njegove glave primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Hans Holbein"
+   },
+   "lv": {
+    "titre": "Benedikts fon Hertenšteins",
+    "texte": "1517. gadā gleznoja ap divdesmit gadus vecais Holbeins. Jauneklis sarkanajā cepurē pēc pieciem gadiem krita kaujā pie Bikokas. Karavīru frīzi virs viņa galvas pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Hanss Holbeins"
+   },
+   "ro": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "a fost pictat în 1517 de un Holbein de vreo douăzeci de ani. Tânărul cu pălărie roșie a murit în luptă cinci ani mai târziu, la Bicocca. Am observat friza cu soldați de deasupra capului său doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Hans Holbein"
+   },
+   "pt-BR": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "foi pintado em 1517 por um Holbein de uns vinte anos. O jovem de chapéu vermelho morreu em batalha cinco anos depois, em Bicocca. Só notei o friso de soldados acima da cabeça dele graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Hans Holbein"
+   },
+   "cs": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "namaloval roku 1517 zhruba dvacetiletý Holbein. Mladík v červeném klobouku padl o pět let později v bitvě u Bicoccy. Vlysu s vojáky nad jeho hlavou jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Hans Holbein"
+   },
+   "de": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "wurde 1517 von einem etwa zwanzigjährigen Holbein gemalt. Der junge Mann mit dem roten Hut fiel fünf Jahre später in der Schlacht bei Bicocca. Den Fries mit Soldaten über seinem Kopf habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Hans Holbein"
+   },
+   "tr": {
+    "titre": "Benedikt von Hertenstein",
+    "texte": "1517'de yirmi yaşlarındaki Holbein tarafından yapıldı. Kırmızı şapkalı genç adam beş yıl sonra Bicocca'da savaşta öldü. Başının üstündeki asker frizini ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Hans Holbein"
    }
   }
  ]

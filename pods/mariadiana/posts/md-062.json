@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings Of Places I'd Wake Up In"
+  "en": "Paintings Of Places I'd Wake Up In",
+  "el": "Πίνακες με μέρη που θα ήθελα να ξυπνάω",
+  "es-419": "Pinturas de lugares donde quisiera despertar",
+  "it": "Quadri di posti dove vorrei svegliarmi",
+  "fr": "Des tableaux de lieux où j'aimerais me réveiller",
+  "hu": "Festmények helyekről, ahol felébrednék",
+  "sr": "Slike mesta gde bih volela da se budim",
+  "hr": "Slike mjesta u kojima bih se voljela buditi",
+  "lv": "Gleznas ar vietām, kur gribētu pamosties",
+  "ro": "Tablouri cu locuri unde m-aș trezi",
+  "pt-BR": "Pinturas de lugares onde eu queria acordar",
+  "cs": "Obrazy míst, kde bych se chtěla probouzet",
+  "de": "Gemälde von Orten, an denen ich aufwachen will",
+  "tr": "Uyanmak istediğim yerlerin tabloları"
  },
  "legendes": {
-  "en": "#arthistory #painting #pissarro #sisley #museum"
+  "en": "#arthistory #painting #pissarro #sisley #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #pissarro #sisley #μουσείο",
+  "es-419": "#historiadelarte #pintura #pissarro #sisley #museo",
+  "it": "#storiadellarte #pittura #pissarro #sisley #museo",
+  "fr": "#histoiredelart #peinture #pissarro #sisley #musée",
+  "hu": "#művészettörténet #festészet #pissarro #sisley #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #pissarro #sisley #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #pissarro #sisley #muzej",
+  "lv": "#mākslasvēsture #glezniecība #pissarro #sisley #muzejs",
+  "ro": "#istoriaartei #pictură #pissarro #sisley #muzeu",
+  "pt-BR": "#históriadaarte #pintura #pissarro #sisley #museu",
+  "cs": "#dějinyumění #malířství #pissarro #sisley #muzeum",
+  "de": "#kunstgeschichte #malerei #pissarro #sisley #museum",
+  "tr": "#sanattarihi #resim #pissarro #sisley #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
    "image": "images/pinterest/pin10-05.jpg",
    "en": {
     "titre": "Paintings Of Places I'd Wake Up In"
+   },
+   "el": {
+    "titre": "Πίνακες με μέρη που θα ήθελα να ξυπνάω"
+   },
+   "es-419": {
+    "titre": "Pinturas de lugares donde quisiera despertar"
+   },
+   "it": {
+    "titre": "Quadri di posti dove vorrei svegliarmi"
+   },
+   "fr": {
+    "titre": "Des tableaux de lieux où j'aimerais me réveiller"
+   },
+   "hu": {
+    "titre": "Festmények helyekről, ahol felébrednék"
+   },
+   "sr": {
+    "titre": "Slike mesta gde bih volela da se budim"
+   },
+   "hr": {
+    "titre": "Slike mjesta u kojima bih se voljela buditi"
+   },
+   "lv": {
+    "titre": "Gleznas ar vietām, kur gribētu pamosties"
+   },
+   "ro": {
+    "titre": "Tablouri cu locuri unde m-aș trezi"
+   },
+   "pt-BR": {
+    "titre": "Pinturas de lugares onde eu queria acordar"
+   },
+   "cs": {
+    "titre": "Obrazy míst, kde bych se chtěla probouzet"
+   },
+   "de": {
+    "titre": "Gemälde von Orten, an denen ich aufwachen will"
+   },
+   "tr": {
+    "titre": "Uyanmak istediğim yerlerin tabloları"
    }
   },
   {
@@ -61,6 +126,71 @@
    "en": {
     "titre": "The Garden of the Tuileries on a Spring Morning",
     "texte": "was painted in 1899 from Pissarro's apartment on the rue de Rivoli. He painted the same garden again and again from that window, in every season.",
+    "artiste": "Camille Pissarro"
+   },
+   "el": {
+    "titre": "Ο κήπος του Κεραμεικού ένα ανοιξιάτικο πρωί",
+    "texte": "ζωγραφίστηκε το 1899 από το διαμέρισμα του Πισαρό στην οδό Ριβολί. Ζωγράφισε τον ίδιο κήπο ξανά και ξανά από εκείνο το παράθυρο, σε κάθε εποχή.",
+    "artiste": "Καμίγ Πισαρό"
+   },
+   "es-419": {
+    "titre": "El jardín de las Tullerías una mañana de primavera",
+    "texte": "fue pintado en 1899 desde el apartamento de Pissarro en la calle de Rivoli. Pintó el mismo jardín una y otra vez desde esa ventana, en todas las estaciones.",
+    "artiste": "Camille Pissarro"
+   },
+   "it": {
+    "titre": "Il giardino delle Tuileries in una mattina di primavera",
+    "texte": "fu dipinto nel 1899 dall'appartamento di Pissarro in rue de Rivoli. Dipinse lo stesso giardino più e più volte da quella finestra, in ogni stagione.",
+    "artiste": "Camille Pissarro"
+   },
+   "fr": {
+    "titre": "Le Jardin des Tuileries, matin de printemps",
+    "texte": "a été peint en 1899 depuis l'appartement de Pissarro, rue de Rivoli. Il a peint ce même jardin encore et encore depuis cette fenêtre, à chaque saison.",
+    "artiste": "Camille Pissarro"
+   },
+   "hu": {
+    "titre": "A Tuileriák kertje egy tavaszi reggelen",
+    "texte": "1899-ben készült Pissarro Rue de Rivoli-i lakásából. Ugyanazt a kertet festette meg újra és újra abból az ablakból, minden évszakban.",
+    "artiste": "Camille Pissarro"
+   },
+   "sr": {
+    "titre": "Vrt Tiljerija jednog prolećnog jutra",
+    "texte": "naslikan je 1899. iz Pisarovog stana u Ulici Rivoli. Isti vrt slikao je iznova i iznova s tog prozora, u svako godišnje doba.",
+    "artiste": "Kamij Pisaro"
+   },
+   "hr": {
+    "titre": "Vrt Tuileries jednog proljetnog jutra",
+    "texte": "naslikan je 1899. iz Pissarrova stana u ulici Rivoli. Isti vrt slikao je iznova i iznova s tog prozora, u svako godišnje doba.",
+    "artiste": "Camille Pissarro"
+   },
+   "lv": {
+    "titre": "Tilerī dārzs pavasara rītā",
+    "texte": "Pisaro gleznoja 1899. gadā no sava dzīvokļa Rivoli ielā. Viņš gleznoja to pašu dārzu atkal un atkal no šī loga, katrā gadalaikā.",
+    "artiste": "Kamils Pisaro"
+   },
+   "ro": {
+    "titre": "Grădina Tuileries într-o dimineață de primăvară",
+    "texte": "a fost pictat în 1899 din apartamentul lui Pissarro de pe rue de Rivoli. A pictat aceeași grădină iar și iar de la acea fereastră, în fiecare anotimp.",
+    "artiste": "Camille Pissarro"
+   },
+   "pt-BR": {
+    "titre": "O Jardim das Tulherias numa manhã de primavera",
+    "texte": "foi pintado em 1899 do apartamento de Pissarro na rue de Rivoli. Ele pintou o mesmo jardim de novo e de novo daquela janela, em todas as estações.",
+    "artiste": "Camille Pissarro"
+   },
+   "cs": {
+    "titre": "Zahrada Tuileries za jarního rána",
+    "texte": "namaloval Pissarro roku 1899 ze svého bytu v ulici Rivoli. Stejnou zahradu maloval z toho okna znovu a znovu, v každém ročním období.",
+    "artiste": "Camille Pissarro"
+   },
+   "de": {
+    "titre": "Der Tuileriengarten an einem Frühlingsmorgen",
+    "texte": "malte Pissarro 1899 aus seiner Wohnung in der Rue de Rivoli. Denselben Garten malte er von diesem Fenster aus immer wieder, zu jeder Jahreszeit.",
+    "artiste": "Camille Pissarro"
+   },
+   "tr": {
+    "titre": "Bir bahar sabahı Tuileries Bahçesi",
+    "texte": "1899'da Pissarro'nun Rivoli Caddesi'ndeki dairesinden yapıldı. Aynı bahçeyi o pencereden her mevsimde tekrar tekrar resmetti.",
     "artiste": "Camille Pissarro"
    }
   },
@@ -71,6 +201,71 @@
     "titre": "The Bridge at Villeneuve-la-Garenne",
     "texte": "was painted in 1872, the year after the war that ruined Sisley's father. From then on, he lived on what his paintings sold, which was very little. I only noticed the little boat under the bridge because of Artura, which zooms into the details you'd miss.",
     "artiste": "Alfred Sisley"
+   },
+   "el": {
+    "titre": "Η γέφυρα στο Βιλνέβ-λα-Γκαρέν",
+    "texte": "ζωγραφίστηκε το 1872, έναν χρόνο μετά τον πόλεμο που κατέστρεψε τον πατέρα του Σισλέ. Από τότε ζούσε από όσα πουλούσαν οι πίνακές του, δηλαδή ελάχιστα. Πρόσεξα τη βαρκούλα κάτω από τη γέφυρα μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Αλφρέντ Σισλέ"
+   },
+   "es-419": {
+    "titre": "El puente de Villeneuve-la-Garenne",
+    "texte": "fue pintado en 1872, un año después de la guerra que arruinó al padre de Sisley. Desde entonces vivió de lo que vendían sus cuadros, que era muy poco. Solo noté el botecito bajo el puente gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Alfred Sisley"
+   },
+   "it": {
+    "titre": "Il ponte di Villeneuve-la-Garenne",
+    "texte": "fu dipinto nel 1872, l'anno dopo la guerra che rovinò il padre di Sisley. Da allora visse di ciò che vendevano i suoi quadri, cioè pochissimo. Ho notato la barchetta sotto il ponte solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Alfred Sisley"
+   },
+   "fr": {
+    "titre": "Le Pont de Villeneuve-la-Garenne",
+    "texte": "a été peint en 1872, un an après la guerre qui avait ruiné le père de Sisley. Dès lors, il a vécu de ce que rapportaient ses tableaux, c'est-à-dire très peu. Je n'ai remarqué la petite barque sous le pont que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Alfred Sisley"
+   },
+   "hu": {
+    "titre": "A villeneuve-la-garenne-i híd",
+    "texte": "1872-ben készült, egy évvel azután a háború után, amely tönkretette Sisley apját. Attól kezdve abból élt, amit a képei hoztak, vagyis nagyon kevésből. A híd alatti csónakot csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Alfred Sisley"
+   },
+   "sr": {
+    "titre": "Most u Vilnev-la-Gareni",
+    "texte": "naslikan je 1872, godinu dana posle rata koji je upropastio Sislijevog oca. Od tada je živeo od onoga što su mu slike donosile, a to je bilo jako malo. Čamčić ispod mosta primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Alfred Sisli"
+   },
+   "hr": {
+    "titre": "Most u Villeneuve-la-Garenneu",
+    "texte": "naslikan je 1872., godinu dana nakon rata koji je upropastio Sisleyjeva oca. Od tada je živio od onoga što su mu slike donosile, a to je bilo vrlo malo. Čamčić ispod mosta primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Alfred Sisley"
+   },
+   "lv": {
+    "titre": "Tilts Vilnēvā-la-Garennā",
+    "texte": "tika uzgleznots 1872. gadā, gadu pēc kara, kas izputināja Sislija tēvu. Kopš tā laika viņš dzīvoja no tā, ko nesa viņa gleznas, — tas bija ļoti maz. Laiviņu zem tilta pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Alfreds Sislijs"
+   },
+   "ro": {
+    "titre": "Podul de la Villeneuve-la-Garenne",
+    "texte": "a fost pictat în 1872, la un an după războiul care îl ruinase pe tatăl lui Sisley. De atunci a trăit din ce aduceau tablourile lui, adică foarte puțin. Am observat bărcuța de sub pod doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Alfred Sisley"
+   },
+   "pt-BR": {
+    "titre": "A ponte de Villeneuve-la-Garenne",
+    "texte": "foi pintado em 1872, um ano depois da guerra que arruinou o pai de Sisley. Desde então ele viveu do que seus quadros vendiam, que era muito pouco. Só notei o barquinho debaixo da ponte graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Alfred Sisley"
+   },
+   "cs": {
+    "titre": "Most ve Villeneuve-la-Garenne",
+    "texte": "vznikl roku 1872, rok po válce, která zruinovala Sisleyho otce. Od té doby žil z toho, co vynesly jeho obrazy, a to bylo velmi málo. Loďky pod mostem jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Alfred Sisley"
+   },
+   "de": {
+    "titre": "Die Brücke von Villeneuve-la-Garenne",
+    "texte": "entstand 1872, ein Jahr nach dem Krieg, der Sisleys Vater ruiniert hatte. Von da an lebte er von dem, was seine Bilder einbrachten, und das war sehr wenig. Das kleine Boot unter der Brücke habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Alfred Sisley"
+   },
+   "tr": {
+    "titre": "Villeneuve-la-Garenne Köprüsü",
+    "texte": "1872'de, Sisley'nin babasını mahveden savaştan bir yıl sonra yapıldı. O andan itibaren tablolarının getirdiğiyle yaşadı, bu da çok azdı. Köprünün altındaki küçük kayığı ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Alfred Sisley"
    }
   },
   {
@@ -79,6 +274,71 @@
    "en": {
     "titre": "Entrance to a Village",
     "texte": "was painted around 1665 by Hobbema. His most famous painting, The Avenue at Middelharnis, came much later, in 1689, when he hardly painted anymore.",
+    "artiste": "Meindert Hobbema"
+   },
+   "el": {
+    "titre": "Είσοδος σε ένα χωριό",
+    "texte": "ζωγραφίστηκε γύρω στο 1665 από τον Χόμπεμα. Ο πιο διάσημος πίνακάς του, Η λεωφόρος του Μίντελχαρνις, ήρθε πολύ αργότερα, το 1689, όταν σχεδόν δεν ζωγράφιζε πια.",
+    "artiste": "Μάιντερτ Χόμπεμα"
+   },
+   "es-419": {
+    "titre": "Entrada a un pueblo",
+    "texte": "fue pintado hacia 1665 por Hobbema. Su cuadro más famoso, La avenida de Middelharnis, llegó mucho después, en 1689, cuando ya casi no pintaba.",
+    "artiste": "Meindert Hobbema"
+   },
+   "it": {
+    "titre": "Ingresso a un villaggio",
+    "texte": "fu dipinto intorno al 1665 da Hobbema. Il suo quadro più famoso, Il viale di Middelharnis, arrivò molto più tardi, nel 1689, quando ormai non dipingeva quasi più.",
+    "artiste": "Meindert Hobbema"
+   },
+   "fr": {
+    "titre": "Entrée d'un village",
+    "texte": "a été peint vers 1665 par Hobbema. Son tableau le plus célèbre, L'Allée de Middelharnis, est venu bien plus tard, en 1689, quand il ne peignait presque plus.",
+    "artiste": "Meindert Hobbema"
+   },
+   "hu": {
+    "titre": "Egy falu bejárata",
+    "texte": "Hobbema festette 1665 körül. Leghíresebb képe, A middelharnisi fasor, jóval később, 1689-ben született, amikor már alig festett.",
+    "artiste": "Meindert Hobbema"
+   },
+   "sr": {
+    "titre": "Ulaz u selo",
+    "texte": "naslikao je Hobema oko 1665. Njegova najpoznatija slika, Aleja u Midelharnisu, nastala je mnogo kasnije, 1689, kada skoro više nije slikao.",
+    "artiste": "Majndert Hobema"
+   },
+   "hr": {
+    "titre": "Ulaz u selo",
+    "texte": "naslikao je Hobbema oko 1665. Njegova najpoznatija slika, Aleja u Middelharnisu, nastala je mnogo kasnije, 1689., kada gotovo više nije slikao.",
+    "artiste": "Meindert Hobbema"
+   },
+   "lv": {
+    "titre": "Ieeja ciemā",
+    "texte": "Hobema gleznoja ap 1665. gadu. Viņa slavenākā glezna, Midelharnisas aleja, tapa daudz vēlāk, 1689. gadā, kad viņš gandrīz vairs negleznoja.",
+    "artiste": "Meinderts Hobema"
+   },
+   "ro": {
+    "titre": "Intrarea într-un sat",
+    "texte": "a fost pictat în jurul anului 1665 de Hobbema. Cel mai faimos tablou al lui, Aleea de la Middelharnis, a venit mult mai târziu, în 1689, când aproape că nu mai picta.",
+    "artiste": "Meindert Hobbema"
+   },
+   "pt-BR": {
+    "titre": "Entrada de uma aldeia",
+    "texte": "foi pintado por volta de 1665 por Hobbema. Seu quadro mais famoso, A alameda de Middelharnis, veio muito depois, em 1689, quando ele quase já não pintava.",
+    "artiste": "Meindert Hobbema"
+   },
+   "cs": {
+    "titre": "Vstup do vesnice",
+    "texte": "namaloval Hobbema kolem roku 1665. Jeho nejslavnější obraz, Alej v Middelharnisu, vznikl mnohem později, roku 1689, kdy už skoro nemaloval.",
+    "artiste": "Meindert Hobbema"
+   },
+   "de": {
+    "titre": "Dorfeingang",
+    "texte": "malte Hobbema um 1665. Sein berühmtestes Bild, Die Allee von Middelharnis, entstand viel später, 1689, als er kaum noch malte.",
+    "artiste": "Meindert Hobbema"
+   },
+   "tr": {
+    "titre": "Bir köyün girişi",
+    "texte": "Hobbema tarafından 1665 civarında yapıldı. En ünlü tablosu Middelharnis Yolu çok daha sonra, 1689'da, artık neredeyse hiç resim yapmadığı bir dönemde geldi.",
     "artiste": "Meindert Hobbema"
    }
   }

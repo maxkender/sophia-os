@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "5a1a08df-021c-4041-9073-e0710d63d172",
  "titre": {
-  "en": "Paintings That Stopped Me In My Tracks"
+  "en": "Paintings That Stopped Me In My Tracks",
+  "el": "Πίνακες που με πάγωσαν",
+  "es-419": "Pinturas que me dejaron paralizada",
+  "it": "Quadri che mi hanno fermata di colpo",
+  "fr": "Les tableaux qui m'ont arrêtée net",
+  "hu": "Festmények, amelyek előtt megtorpantam",
+  "sr": "Slike koje su me zaustavile u mestu",
+  "hr": "Slike koje su me zaustavile u mjestu",
+  "lv": "Gleznas, kas lika man sastingt",
+  "ro": "Tablouri care m-au oprit în loc",
+  "pt-BR": "Pinturas que me fizeram parar na hora",
+  "cs": "Obrazy, které mě zastavily na místě",
+  "de": "Gemälde, vor denen ich stehen blieb",
+  "tr": "Beni olduğum yerde durduran tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #poussin #vangogh #museum"
+  "en": "#arthistory #painting #poussin #vangogh #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #πουσέν #βανγκογκ #μουσείο",
+  "es-419": "#historiadelarte #pintura #poussin #vangogh #museo",
+  "it": "#storiadellarte #pittura #poussin #vangogh #museo",
+  "fr": "#histoiredelart #peinture #poussin #vangogh #musée",
+  "hu": "#művészettörténet #festészet #poussin #vangogh #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #pusen #vangog #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #poussin #vangogh #muzej",
+  "lv": "#mākslasvēsture #glezniecība #pusēns #vangogs #muzejs",
+  "ro": "#istoriaartei #pictură #poussin #vangogh #muzeu",
+  "pt-BR": "#históriadaarte #pintura #poussin #vangogh #museu",
+  "cs": "#dějinyumění #malířství #poussin #vangogh #muzeum",
+  "de": "#kunstgeschichte #malerei #poussin #vangogh #museum",
+  "tr": "#sanattarihi #resim #poussin #vangogh #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -47,13 +73,52 @@
  "pinterest": {
   "images/pinterest/pin10-03.jpg": "https://www.pinterest.com/pin/912964155751408482/"
  },
- "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Poussin, Les Compagnons de Renaud (vers 1633) : La Jérusalem délivrée (Tasse), chant XIV. Van Gogh, Lauriers-roses (1888, Arles) : le livre est La Joie de vivre de Zola (fiche du Met). Fantin-Latour (né en 1836), Autoportrait (vers 1858) ; Hommage à Delacroix (1864, Orsay) avec Manet, Whistler, Baudelaire. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA.",
+ "notes": "Déclinaison G1 de md-024 (« Paintings That Stopped Me In My Tracks », 0/3 dans la boîte du 6/12 ; it 4,7 k, r 5,37) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts (attribution contrôlée : aucune œuvre d'atelier ni copie) : aucune déjà postée. Faits vérifiés : Poussin, Les Compagnons de Renaud (vers 1633) : La Jérusalem délivrée (Tasse), chant XIV. Van Gogh, Lauriers-roses (1888, Arles) : le livre est La Joie de vivre de Zola (fiche du Met). Fantin-Latour (né en 1836), Autoportrait (vers 1858) ; Hommage à Delacroix (1864, Orsay) avec Manet, Whistler, Baudelaire. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 6/12), jamais d'image IA. EN ATTENTE (6/12) : prête et traduite, refusée le 6/12 (famille_du_jour : une déclinaison par famille et par jour) ; à livrer un jour suivant.",
  "slides": [
   {
    "type": "couverture",
    "image": "images/pinterest/pin10-03.jpg",
    "en": {
     "titre": "Paintings That Stopped Me In My Tracks"
+   },
+   "el": {
+    "titre": "Πίνακες που με πάγωσαν"
+   },
+   "es-419": {
+    "titre": "Pinturas que me dejaron paralizada"
+   },
+   "it": {
+    "titre": "Quadri che mi hanno fermata di colpo"
+   },
+   "fr": {
+    "titre": "Les tableaux qui m'ont arrêtée net"
+   },
+   "hu": {
+    "titre": "Festmények, amelyek előtt megtorpantam"
+   },
+   "sr": {
+    "titre": "Slike koje su me zaustavile u mestu"
+   },
+   "hr": {
+    "titre": "Slike koje su me zaustavile u mjestu"
+   },
+   "lv": {
+    "titre": "Gleznas, kas lika man sastingt"
+   },
+   "ro": {
+    "titre": "Tablouri care m-au oprit în loc"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que me fizeram parar na hora"
+   },
+   "cs": {
+    "titre": "Obrazy, které mě zastavily na místě"
+   },
+   "de": {
+    "titre": "Gemälde, vor denen ich stehen blieb"
+   },
+   "tr": {
+    "titre": "Beni olduğum yerde durduran tablolar"
    }
   },
   {
@@ -62,6 +127,71 @@
    "en": {
     "titre": "The Companions of Rinaldo",
     "texte": "comes from Tasso's poem Jerusalem Delivered: two knights fight their way past a dragon to rescue their friend. Poussin painted it in Rome around 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "el": {
+    "titre": "Οι σύντροφοι του Ρινάλντο",
+    "texte": "προέρχονται από το ποίημα του Τάσσο «Ελευθερωμένη Ιερουσαλήμ»: δύο ιππότες περνούν μαχόμενοι έναν δράκο για να σώσουν τον φίλο τους. Ο Πουσέν το ζωγράφισε στη Ρώμη γύρω στο 1633.",
+    "artiste": "Νικολά Πουσέν"
+   },
+   "es-419": {
+    "titre": "Los compañeros de Reinaldo",
+    "texte": "vienen del poema de Tasso Jerusalén liberada: dos caballeros se abren paso ante un dragón para rescatar a su amigo. Poussin lo pintó en Roma hacia 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "it": {
+    "titre": "I compagni di Rinaldo",
+    "texte": "vengono dal poema del Tasso Gerusalemme liberata: due cavalieri si fanno strada contro un drago per salvare il loro amico. Poussin lo dipinse a Roma intorno al 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "fr": {
+    "titre": "Les Compagnons de Renaud",
+    "texte": "viennent du poème du Tasse, La Jérusalem délivrée : deux chevaliers affrontent un dragon pour délivrer leur ami. Poussin l'a peint à Rome vers 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "hu": {
+    "titre": "Rinaldo társai",
+    "texte": "Tasso A megszabadított Jeruzsálem című eposzából lépnek elő: két lovag egy sárkányon át tör utat, hogy megmentse a barátját. Poussin Rómában festette 1633 körül.",
+    "artiste": "Nicolas Poussin"
+   },
+   "sr": {
+    "titre": "Rinaldovi drugovi",
+    "texte": "dolaze iz Tasove poeme Oslobođeni Jerusalim: dva viteza se probijaju pored zmaja da spasu svog prijatelja. Pusen ju je naslikao u Rimu oko 1633.",
+    "artiste": "Nikola Pusen"
+   },
+   "hr": {
+    "titre": "Rinaldovi drugovi",
+    "texte": "dolaze iz Tassova spjeva Oslobođeni Jeruzalem: dva viteza probijaju se pokraj zmaja da spase svojega prijatelja. Poussin ju je naslikao u Rimu oko 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "lv": {
+    "titre": "Rinaldo biedri",
+    "texte": "nāk no Tasso poēmas “Atbrīvotā Jeruzaleme”: divi bruņinieki cīnās garām pūķim, lai izglābtu savu draugu. Pusēns to gleznoja Romā ap 1633. gadu.",
+    "artiste": "Nikolā Pusēns"
+   },
+   "ro": {
+    "titre": "Tovarășii lui Rinaldo",
+    "texte": "vin din poemul lui Tasso, Ierusalimul eliberat: doi cavaleri își croiesc drum pe lângă un dragon ca să-și salveze prietenul. Poussin l-a pictat la Roma, în jurul anului 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "pt-BR": {
+    "titre": "Os companheiros de Rinaldo",
+    "texte": "vêm do poema de Tasso Jerusalém libertada: dois cavaleiros enfrentam um dragão para resgatar o amigo. Poussin o pintou em Roma por volta de 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "cs": {
+    "titre": "Rinaldovi druhové",
+    "texte": "pocházejí z Tassovy básně Osvobozený Jeruzalém: dva rytíři se probíjejí kolem draka, aby zachránili svého přítele. Poussin obraz namaloval v Římě kolem roku 1633.",
+    "artiste": "Nicolas Poussin"
+   },
+   "de": {
+    "titre": "Die Gefährten Rinaldos",
+    "texte": "stammen aus Tassos Epos Das befreite Jerusalem: Zwei Ritter kämpfen sich an einem Drachen vorbei, um ihren Freund zu retten. Poussin malte das Bild um 1633 in Rom.",
+    "artiste": "Nicolas Poussin"
+   },
+   "tr": {
+    "titre": "Rinaldo'nun Yoldaşları",
+    "texte": "Tasso'nun Kurtarılmış Kudüs adlı şiirinden geliyor: iki şövalye, arkadaşlarını kurtarmak için bir ejderhanın önünden geçmeye çalışıyor. Poussin bu tabloyu 1633 civarında Roma'da yaptı.",
     "artiste": "Nicolas Poussin"
    }
   },
@@ -72,6 +202,71 @@
     "titre": "Oleanders",
     "texte": "was painted in Arles in 1888. The yellow book on the table is Émile Zola's novel La Joie de vivre. Artura gives me one painting a day and the story behind it; this one stayed with me.",
     "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Πικροδάφνες",
+    "texte": "ζωγραφίστηκαν στην Αρλ το 1888. Το κίτρινο βιβλίο πάνω στο τραπέζι είναι το μυθιστόρημα του Εμίλ Ζολά «Η χαρά της ζωής». Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "es-419": {
+    "titre": "Adelfas",
+    "texte": "fue pintado en Arlés en 1888. El libro amarillo sobre la mesa es la novela de Émile Zola La alegría de vivir. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "Oleandri",
+    "texte": "fu dipinto ad Arles nel 1888. Il libro giallo sul tavolo è il romanzo di Émile Zola La gioia di vivere. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "Lauriers-roses",
+    "texte": "a été peint à Arles en 1888. Le livre jaune sur la table est le roman d'Émile Zola, La Joie de vivre. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Vincent van Gogh"
+   },
+   "hu": {
+    "titre": "Leanderek",
+    "texte": "1888-ban készült Arles-ban. Az asztalon fekvő sárga könyv Émile Zola Az élet öröme című regénye. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "Oleandri",
+    "texte": "naslikani su u Arlu 1888. Žuta knjiga na stolu je roman Emila Zole Radost života. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "Oleandri",
+    "texte": "naslikani su u Arlesu 1888. Žuta knjiga na stolu roman je Émilea Zole Radost života. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "Oleandri",
+    "texte": "gleznoti Arlā 1888. gadā. Dzeltenā grāmata uz galda ir Emīla Zolā romāns “Dzīvesprieks”. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Vinsents van Gogs"
+   },
+   "ro": {
+    "titre": "Leandri",
+    "texte": "a fost pictat la Arles în 1888. Cartea galbenă de pe masă este romanul lui Émile Zola, Bucuria de a trăi. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "Oleandros",
+    "texte": "foi pintado em Arles em 1888. O livro amarelo sobre a mesa é o romance de Émile Zola A alegria de viver. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Oleandry",
+    "texte": "vznikly v Arles roku 1888. Žlutá kniha na stole je román Émila Zoly Radost ze života. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "Oleander",
+    "texte": "wurde 1888 in Arles gemalt. Das gelbe Buch auf dem Tisch ist Émile Zolas Roman Die Lebensfreude. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "Zakkumlar",
+    "texte": "1888'de Arles'da yapıldı. Masadaki sarı kitap, Émile Zola'nın Yaşama Sevinci adlı romanı. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
+    "artiste": "Vincent van Gogh"
    }
   },
   {
@@ -81,6 +276,71 @@
     "titre": "Self-Portrait",
     "texte": "was painted by Henri Fantin-Latour around 1858, when he was 22. A few years later he painted his friends Manet, Whistler and Baudelaire gathered around a portrait of Delacroix.",
     "artiste": "Henri Fantin-Latour"
+   },
+   "el": {
+    "titre": "Αυτοπροσωπογραφία",
+    "texte": "ζωγραφίστηκε από τον Ανρί Φαντέν-Λατούρ γύρω στο 1858, όταν ήταν 22 χρονών. Λίγα χρόνια αργότερα ζωγράφισε τους φίλους του Μανέ, Γουίσλερ και Μποντλέρ γύρω από ένα πορτρέτο του Ντελακρουά.",
+    "artiste": "Φαντέν-Λατούρ"
+   },
+   "es-419": {
+    "titre": "Autorretrato",
+    "texte": "fue pintado por Henri Fantin-Latour hacia 1858, cuando tenía 22 años. Pocos años después pintó a sus amigos Manet, Whistler y Baudelaire reunidos alrededor de un retrato de Delacroix.",
+    "artiste": "Fantin-Latour"
+   },
+   "it": {
+    "titre": "Autoritratto",
+    "texte": "fu dipinto da Henri Fantin-Latour intorno al 1858, quando aveva 22 anni. Pochi anni dopo dipinse i suoi amici Manet, Whistler e Baudelaire riuniti attorno a un ritratto di Delacroix.",
+    "artiste": "Fantin-Latour"
+   },
+   "fr": {
+    "titre": "Autoportrait",
+    "texte": "a été peint par Henri Fantin-Latour vers 1858, à 22 ans. Quelques années plus tard, il a peint ses amis Manet, Whistler et Baudelaire réunis autour d'un portrait de Delacroix.",
+    "artiste": "Fantin-Latour"
+   },
+   "hu": {
+    "titre": "Önarckép",
+    "texte": "Henri Fantin-Latour festette 1858 körül, 22 évesen. Néhány évvel később barátait, Manet-t, Whistlert és Baudelaire-t festette meg Delacroix egyik portréja körül.",
+    "artiste": "Fantin-Latour"
+   },
+   "sr": {
+    "titre": "Autoportret",
+    "texte": "naslikao je Anri Fanten-Latur oko 1858, kada je imao 22 godine. Nekoliko godina kasnije naslikao je svoje prijatelje Manea, Vislera i Bodlera okupljene oko portreta Delakroe.",
+    "artiste": "Fanten-Latur"
+   },
+   "hr": {
+    "titre": "Autoportret",
+    "texte": "naslikao je Henri Fantin-Latour oko 1858., kada je imao 22 godine. Nekoliko godina poslije naslikao je svoje prijatelje Maneta, Whistlera i Baudelairea okupljene oko portreta Delacroixa.",
+    "artiste": "Fantin-Latour"
+   },
+   "lv": {
+    "titre": "Pašportrets",
+    "texte": "gleznojis Anrī Fantēns-Latūrs ap 1858. gadu, kad viņam bija 22 gadi. Dažus gadus vēlāk viņš uzgleznoja savus draugus Manē, Visleru un Bodlēru pulcējamies ap Delakruā portretu.",
+    "artiste": "Fantēns-Latūrs"
+   },
+   "ro": {
+    "titre": "Autoportret",
+    "texte": "a fost pictat de Henri Fantin-Latour în jurul anului 1858, la 22 de ani. Câțiva ani mai târziu i-a pictat pe prietenii săi Manet, Whistler și Baudelaire adunați în jurul unui portret al lui Delacroix.",
+    "artiste": "Fantin-Latour"
+   },
+   "pt-BR": {
+    "titre": "Autorretrato",
+    "texte": "foi pintado por Henri Fantin-Latour por volta de 1858, aos 22 anos. Poucos anos depois, ele pintou os amigos Manet, Whistler e Baudelaire reunidos em torno de um retrato de Delacroix.",
+    "artiste": "Fantin-Latour"
+   },
+   "cs": {
+    "titre": "Autoportrét",
+    "texte": "namaloval Henri Fantin-Latour kolem roku 1858, ve 22 letech. O pár let později namaloval své přátele Maneta, Whistlera a Baudelaira shromážděné kolem Delacroixova portrétu.",
+    "artiste": "Fantin-Latour"
+   },
+   "de": {
+    "titre": "Selbstbildnis",
+    "texte": "wurde um 1858 von Henri Fantin-Latour gemalt, als er 22 war. Wenige Jahre später malte er seine Freunde Manet, Whistler und Baudelaire, versammelt um ein Porträt von Delacroix.",
+    "artiste": "Fantin-Latour"
+   },
+   "tr": {
+    "titre": "Otoportre",
+    "texte": "Henri Fantin-Latour tarafından 1858 civarında, 22 yaşındayken yapıldı. Birkaç yıl sonra arkadaşları Manet, Whistler ve Baudelaire'i bir Delacroix portresinin etrafında toplanmış hâlde resmetti.",
+    "artiste": "Fantin-Latour"
    }
   }
  ]

@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings That Smell Like The Sea"
+  "en": "Paintings That Smell Like The Sea",
+  "el": "Πίνακες που μυρίζουν θάλασσα",
+  "es-419": "Pinturas que huelen a mar",
+  "it": "Quadri che profumano di mare",
+  "fr": "Des tableaux qui sentent la mer",
+  "hu": "Festmények, amelyeknek tengerillatuk van",
+  "sr": "Slike koje mirišu na more",
+  "hr": "Slike koje mirišu na more",
+  "lv": "Gleznas, kas smaržo pēc jūras",
+  "ro": "Tablouri care miros a mare",
+  "pt-BR": "Pinturas com cheiro de mar",
+  "cs": "Obrazy, které voní mořem",
+  "de": "Gemälde, die nach Meer riechen",
+  "tr": "Deniz kokan tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #courbet #jongkind #museum"
+  "en": "#arthistory #painting #courbet #jongkind #museum",
+  "el": "#arthistory #painting #courbet #jongkind #museum",
+  "es-419": "#arthistory #painting #courbet #jongkind #museum",
+  "it": "#arthistory #painting #courbet #jongkind #museum",
+  "fr": "#arthistory #painting #courbet #jongkind #museum",
+  "hu": "#arthistory #painting #courbet #jongkind #museum",
+  "sr": "#arthistory #painting #courbet #jongkind #museum",
+  "hr": "#arthistory #painting #courbet #jongkind #museum",
+  "lv": "#arthistory #painting #courbet #jongkind #museum",
+  "ro": "#arthistory #painting #courbet #jongkind #museum",
+  "pt-BR": "#arthistory #painting #courbet #jongkind #museum",
+  "cs": "#arthistory #painting #courbet #jongkind #museum",
+  "de": "#arthistory #painting #courbet #jongkind #museum",
+  "tr": "#arthistory #painting #courbet #jongkind #museum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
    "image": "images/pinterest/pin10-09.jpg",
    "en": {
     "titre": "Paintings That Smell Like The Sea"
+   },
+   "el": {
+    "titre": "Πίνακες που μυρίζουν θάλασσα"
+   },
+   "es-419": {
+    "titre": "Pinturas que huelen a mar"
+   },
+   "it": {
+    "titre": "Quadri che profumano di mare"
+   },
+   "fr": {
+    "titre": "Des tableaux qui sentent la mer"
+   },
+   "hu": {
+    "titre": "Festmények, amelyeknek tengerillatuk van"
+   },
+   "sr": {
+    "titre": "Slike koje mirišu na more"
+   },
+   "hr": {
+    "titre": "Slike koje mirišu na more"
+   },
+   "lv": {
+    "titre": "Gleznas, kas smaržo pēc jūras"
+   },
+   "ro": {
+    "titre": "Tablouri care miros a mare"
+   },
+   "pt-BR": {
+    "titre": "Pinturas com cheiro de mar"
+   },
+   "cs": {
+    "titre": "Obrazy, které voní mořem"
+   },
+   "de": {
+    "titre": "Gemälde, die nach Meer riechen"
+   },
+   "tr": {
+    "titre": "Deniz kokan tablolar"
    }
   },
   {
@@ -61,6 +126,71 @@
    "en": {
     "titre": "The Fishing Boat",
     "texte": "was painted in 1865 on the Normandy coast, the summer Courbet spent painting beside his friend Whistler at Trouville.",
+    "artiste": "Gustave Courbet"
+   },
+   "el": {
+    "titre": "Η ψαρόβαρκα",
+    "texte": "ζωγραφίστηκε το 1865 στις ακτές της Νορμανδίας, το καλοκαίρι που ο Κουρμπέ ζωγράφιζε δίπλα στον φίλο του Γουίστλερ στο Τρουβίλ.",
+    "artiste": "Γκυστάβ Κουρμπέ"
+   },
+   "es-419": {
+    "titre": "La barca de pesca",
+    "texte": "fue pintada en 1865 en la costa de Normandía, el verano en que Courbet pintó junto a su amigo Whistler en Trouville.",
+    "artiste": "Gustave Courbet"
+   },
+   "it": {
+    "titre": "La barca da pesca",
+    "texte": "fu dipinta nel 1865 sulla costa della Normandia, l'estate in cui Courbet dipinse accanto all'amico Whistler a Trouville.",
+    "artiste": "Gustave Courbet"
+   },
+   "fr": {
+    "titre": "La Barque de pêche",
+    "texte": "a été peinte en 1865 sur la côte normande, l'été où Courbet peignait aux côtés de son ami Whistler à Trouville.",
+    "artiste": "Gustave Courbet"
+   },
+   "hu": {
+    "titre": "A halászbárka",
+    "texte": "1865-ben készült a normandiai parton, azon a nyáron, amikor Courbet barátja, Whistler mellett festett Trouville-ban.",
+    "artiste": "Gustave Courbet"
+   },
+   "sr": {
+    "titre": "Ribarski čamac",
+    "texte": "naslikan je 1865. na obali Normandije, onog leta kada je Kurbe slikao pored svog prijatelja Vislera u Truvilu.",
+    "artiste": "Gistav Kurbe"
+   },
+   "hr": {
+    "titre": "Ribarski čamac",
+    "texte": "naslikan je 1865. na obali Normandije, onoga ljeta kad je Courbet slikao uz svog prijatelja Whistlera u Trouvilleu.",
+    "artiste": "Gustave Courbet"
+   },
+   "lv": {
+    "titre": "Zvejas laiva",
+    "texte": "gleznota 1865. gadā Normandijas krastā, tajā vasarā, kad Kurbē gleznoja blakus savam draugam Vistleram Truvilā.",
+    "artiste": "Gistavs Kurbē"
+   },
+   "ro": {
+    "titre": "Barca de pescuit",
+    "texte": "a fost pictată în 1865 pe coasta Normandiei, în vara în care Courbet picta alături de prietenul său Whistler la Trouville.",
+    "artiste": "Gustave Courbet"
+   },
+   "pt-BR": {
+    "titre": "O barco de pesca",
+    "texte": "foi pintado em 1865 no litoral da Normandia, no verão em que Courbet pintou ao lado do amigo Whistler em Trouville.",
+    "artiste": "Gustave Courbet"
+   },
+   "cs": {
+    "titre": "Rybářský člun",
+    "texte": "vznikl v roce 1865 na normandském pobřeží, v létě, kdy Courbet maloval vedle svého přítele Whistlera v Trouville.",
+    "artiste": "Gustave Courbet"
+   },
+   "de": {
+    "titre": "Das Fischerboot",
+    "texte": "entstand 1865 an der normannischen Küste, in dem Sommer, in dem Courbet neben seinem Freund Whistler in Trouville malte.",
+    "artiste": "Gustave Courbet"
+   },
+   "tr": {
+    "titre": "Balıkçı Teknesi",
+    "texte": "1865'te Normandiya kıyısında, Courbet'nin Trouville'de arkadaşı Whistler'ın yanında resim yaptığı yaz yapıldı.",
     "artiste": "Gustave Courbet"
    }
   },
@@ -71,6 +201,71 @@
     "titre": "Honfleur",
     "texte": "was painted by Johan Barthold Jongkind in 1865. Monet later said he owed Jongkind the final education of his eye.",
     "artiste": "Johan Barthold Jongkind"
+   },
+   "el": {
+    "titre": "Ονφλέρ",
+    "texte": "ζωγραφίστηκε από τον Γιόχαν Μπάρτχολντ Γιόνγκκιντ το 1865. Ο Μονέ είπε αργότερα ότι χρωστούσε στον Γιόνγκκιντ την οριστική εκπαίδευση του ματιού του.",
+    "artiste": "Γιόχαν Γιόνγκκιντ"
+   },
+   "es-419": {
+    "titre": "Honfleur",
+    "texte": "fue pintado por Johan Barthold Jongkind en 1865. Monet diría después que le debía a Jongkind la educación definitiva de su ojo.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "it": {
+    "titre": "Honfleur",
+    "texte": "fu dipinto da Johan Barthold Jongkind nel 1865. Monet disse poi di dovere a Jongkind l'educazione definitiva del suo occhio.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "fr": {
+    "titre": "Honfleur",
+    "texte": "a été peint par Johan Barthold Jongkind en 1865. Monet dira plus tard qu'il lui devait l'éducation définitive de son œil.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "hu": {
+    "titre": "Honfleur",
+    "texte": "Johan Barthold Jongkind festette 1865-ben. Monet később azt mondta, Jongkindnak köszönheti, hogy végleg megtanult látni.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "sr": {
+    "titre": "Onfler",
+    "texte": "naslikao je Johan Bartold Jonkind 1865. Mone je kasnije rekao da Jonkindu duguje konačno obrazovanje svog oka.",
+    "artiste": "Johan Jonkind"
+   },
+   "hr": {
+    "titre": "Honfleur",
+    "texte": "naslikao je Johan Barthold Jongkind 1865. Monet je poslije rekao da Jongkindu duguje konačno obrazovanje svog oka.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "lv": {
+    "titre": "Onflēra",
+    "texte": "1865. gadā gleznoja Johans Bartolds Jonkinds. Monē vēlāk teica, ka Jonkindam ir parādā savas acs galīgo izglītību.",
+    "artiste": "Johans Jonkinds"
+   },
+   "ro": {
+    "titre": "Honfleur",
+    "texte": "a fost pictat de Johan Barthold Jongkind în 1865. Monet a spus mai târziu că îi datora lui Jongkind educația definitivă a ochiului său.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "pt-BR": {
+    "titre": "Honfleur",
+    "texte": "foi pintado por Johan Barthold Jongkind em 1865. Monet diria depois que devia a Jongkind a educação definitiva do seu olhar.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "cs": {
+    "titre": "Honfleur",
+    "texte": "namaloval Johan Barthold Jongkind v roce 1865. Monet později řekl, že Jongkindovi vděčí za konečné vzdělání svého oka.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "de": {
+    "titre": "Honfleur",
+    "texte": "malte Johan Barthold Jongkind 1865. Monet sagte später, er verdanke Jongkind die endgültige Schulung seines Auges.",
+    "artiste": "Johan Barthold Jongkind"
+   },
+   "tr": {
+    "titre": "Honfleur",
+    "texte": "1865'te Johan Barthold Jongkind tarafından yapıldı. Monet sonradan gözünün asıl eğitimini Jongkind'e borçlu olduğunu söyledi.",
+    "artiste": "Johan Barthold Jongkind"
    }
   },
   {
@@ -79,6 +274,71 @@
    "en": {
     "titre": "Boats on the Seacoast at Étaples",
     "texte": "was painted in 1871, after Daubigny came back from London, where he had fled the war and helped a young Monet sell his paintings. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "el": {
+    "titre": "Βάρκες στην ακτή του Ετάπλ",
+    "texte": "ζωγραφίστηκαν το 1871, όταν ο Ντομπινί γύρισε από το Λονδίνο, όπου είχε καταφύγει στον πόλεμο και είχε βοηθήσει τον νεαρό Μονέ να πουλήσει τους πίνακές του. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Σαρλ-Φρανσουά Ντομπινί"
+   },
+   "es-419": {
+    "titre": "Barcos en la costa de Étaples",
+    "texte": "fueron pintados en 1871, cuando Daubigny volvió de Londres, adonde había huido de la guerra y donde ayudó al joven Monet a vender sus cuadros. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "it": {
+    "titre": "Barche sulla costa di Étaples",
+    "texte": "furono dipinte nel 1871, quando Daubigny tornò da Londra, dove era fuggito dalla guerra e aveva aiutato il giovane Monet a vendere i suoi quadri. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "fr": {
+    "titre": "Bateaux sur la côte à Étaples",
+    "texte": "ont été peints en 1871, au retour de Daubigny de Londres, où il avait fui la guerre et aidé le jeune Monet à vendre ses tableaux. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "hu": {
+    "titre": "Hajók az étaples-i parton",
+    "texte": "1871-ben készült, amikor Daubigny hazatért Londonból, ahová a háború elől menekült, és ahol segített a fiatal Monet-nak eladni a képeit. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "sr": {
+    "titre": "Čamci na obali kod Etapla",
+    "texte": "naslikani su 1871, kada se Dobinji vratio iz Londona, gde je pobegao od rata i pomogao mladom Moneu da proda svoje slike. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Šarl-Fransoa Dobinji"
+   },
+   "hr": {
+    "titre": "Čamci na obali kod Étaplesa",
+    "texte": "naslikani su 1871., kad se Daubigny vratio iz Londona, kamo je pobjegao od rata i gdje je pomogao mladom Monetu prodati slike. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "lv": {
+    "titre": "Laivas Etaplas krastā",
+    "texte": "gleznotas 1871. gadā, kad Dobiņī atgriezās no Londonas, kurp bija bēdzis no kara un kur palīdzēja jaunajam Monē pārdot gleznas. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Šarls Fransuā Dobiņī"
+   },
+   "ro": {
+    "titre": "Bărci pe țărmul de la Étaples",
+    "texte": "au fost pictate în 1871, când Daubigny s-a întors de la Londra, unde fugise de război și îl ajutase pe tânărul Monet să-și vândă tablourile. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "pt-BR": {
+    "titre": "Barcos no litoral de Étaples",
+    "texte": "foram pintados em 1871, quando Daubigny voltou de Londres, para onde tinha fugido da guerra e onde ajudou o jovem Monet a vender seus quadros. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "cs": {
+    "titre": "Lodě na pobřeží u Étaples",
+    "texte": "vznikly v roce 1871, když se Daubigny vrátil z Londýna, kam utekl před válkou a kde pomohl mladému Monetovi prodávat obrazy. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "de": {
+    "titre": "Boote an der Küste bei Étaples",
+    "texte": "entstanden 1871, als Daubigny aus London zurückkam, wohin er vor dem Krieg geflohen war und wo er dem jungen Monet half, Bilder zu verkaufen. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "tr": {
+    "titre": "Étaples Kıyısında Tekneler",
+    "texte": "1871'de, Daubigny savaştan kaçtığı ve genç Monet'nin tablolarını satmasına yardım ettiği Londra'dan döndüğünde yapıldı. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
     "artiste": "Charles-François Daubigny"
    }
   }

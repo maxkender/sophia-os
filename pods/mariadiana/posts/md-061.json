@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "a847d905-8548-4e39-801e-96a1df45806b",
  "titre": {
-  "en": "Paintings That Make Me Feel Tiny"
+  "en": "Paintings That Make Me Feel Tiny",
+  "el": "Πίνακες που με κάνουν να νιώθω μια κουκκίδα",
+  "es-419": "Pinturas que me hacen sentir diminuta",
+  "it": "Quadri che mi fanno sentire minuscola",
+  "fr": "Des tableaux qui me rendent toute petite",
+  "hu": "Festmények, melyek mellett apró vagyok",
+  "sr": "Slike pred kojima se osećam sićušno",
+  "hr": "Slike pred kojima se osjećam sićušno",
+  "lv": "Gleznas, kas liek man justies sīkai",
+  "ro": "Tablouri care mă fac minusculă",
+  "pt-BR": "Pinturas que me fazem sentir minúscula",
+  "cs": "Obrazy, před kterými se cítím nepatrná",
+  "de": "Gemälde, neben denen ich winzig bin",
+  "tr": "Önünde minicik kaldığım tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #ruisdael #boudin #museum"
+  "en": "#arthistory #painting #ruisdael #boudin #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #ρόισνταλ #μπουντέν #μουσείο",
+  "es-419": "#historiadelarte #pintura #ruisdael #boudin #museo",
+  "it": "#storiadellarte #pittura #ruisdael #boudin #museo",
+  "fr": "#histoiredelart #peinture #ruisdael #boudin #musee",
+  "hu": "#művészettörténet #festészet #ruisdael #boudin #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #ruisdael #boudin #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #ruisdael #boudin #muzej",
+  "lv": "#mākslasvēsture #glezniecība #ruisdael #boudin #muzejs",
+  "ro": "#istoriaartei #pictura #ruisdael #boudin #muzeu",
+  "pt-BR": "#historiadaarte #pintura #ruisdael #boudin #museu",
+  "cs": "#dějinyumění #malířství #ruisdael #boudin #muzeum",
+  "de": "#kunstgeschichte #malerei #ruisdael #boudin #museum",
+  "tr": "#sanattarihi #resim #ruisdael #boudin #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -54,6 +80,45 @@
    "image": "images/pinterest/pin10-04.jpg",
    "en": {
     "titre": "Paintings That Make Me Feel Tiny"
+   },
+   "el": {
+    "titre": "Πίνακες που με κάνουν να νιώθω μια κουκκίδα"
+   },
+   "es-419": {
+    "titre": "Pinturas que me hacen sentir diminuta"
+   },
+   "it": {
+    "titre": "Quadri che mi fanno sentire minuscola"
+   },
+   "fr": {
+    "titre": "Des tableaux qui me rendent toute petite"
+   },
+   "hu": {
+    "titre": "Festmények, melyek mellett apró vagyok"
+   },
+   "sr": {
+    "titre": "Slike pred kojima se osećam sićušno"
+   },
+   "hr": {
+    "titre": "Slike pred kojima se osjećam sićušno"
+   },
+   "lv": {
+    "titre": "Gleznas, kas liek man justies sīkai"
+   },
+   "ro": {
+    "titre": "Tablouri care mă fac minusculă"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que me fazem sentir minúscula"
+   },
+   "cs": {
+    "titre": "Obrazy, před kterými se cítím nepatrná"
+   },
+   "de": {
+    "titre": "Gemälde, neben denen ich winzig bin"
+   },
+   "tr": {
+    "titre": "Önünde minicik kaldığım tablolar"
    }
   },
   {
@@ -62,6 +127,71 @@
    "en": {
     "titre": "Grainfields",
     "texte": "was painted by Ruisdael in the 1660s, under a sky that takes up most of the canvas. In 1816 Goethe wrote a whole essay calling Ruisdael a poet.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "el": {
+    "titre": "Χωράφια με στάχυα",
+    "texte": "ζωγραφίστηκαν από τον Ρόισνταλ τη δεκαετία του 1660, κάτω από έναν ουρανό που πιάνει σχεδόν όλο τον καμβά. Το 1816 ο Γκαίτε έγραψε ένα ολόκληρο δοκίμιο που αποκαλούσε τον Ρόισνταλ ποιητή.",
+    "artiste": "Γιάκομπ βαν Ρόισνταλ"
+   },
+   "es-419": {
+    "titre": "Campos de trigo",
+    "texte": "fueron pintados por Ruisdael en la década de 1660, bajo un cielo que ocupa casi todo el lienzo. En 1816, Goethe escribió un ensayo entero llamando poeta a Ruisdael.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "it": {
+    "titre": "Campi di grano",
+    "texte": "furono dipinti da Ruisdael negli anni Sessanta del Seicento, sotto un cielo che occupa quasi tutta la tela. Nel 1816 Goethe scrisse un intero saggio per definire Ruisdael un poeta.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "fr": {
+    "titre": "Champs de blé",
+    "texte": "ont été peints par Ruisdael dans les années 1660, sous un ciel qui occupe presque toute la toile. En 1816, Goethe a écrit tout un essai pour dire que Ruisdael était un poète.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "hu": {
+    "titre": "Gabonamezők",
+    "texte": "Ruisdael festette az 1660-as években, egy olyan ég alatt, amely szinte az egész vásznat betölti. 1816-ban Goethe egy egész esszében nevezte költőnek Ruisdaelt.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "sr": {
+    "titre": "Žitna polja",
+    "texte": "naslikao je Rojsdal šezdesetih godina XVII veka, pod nebom koje zauzima gotovo celo platno. Gete je 1816. napisao čitav esej u kojem Rojsdala naziva pesnikom.",
+    "artiste": "Jakob van Rojsdal"
+   },
+   "hr": {
+    "titre": "Žitna polja",
+    "texte": "naslikao je Ruisdael šezdesetih godina XVII. stoljeća, pod nebom koje zauzima gotovo cijelo platno. Goethe je 1816. napisao cijeli esej u kojem Ruisdaela naziva pjesnikom.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "lv": {
+    "titre": "Labības lauki",
+    "texte": "Reisdāls gleznoja 1660. gados zem debesīm, kas aizņem gandrīz visu audeklu. 1816. gadā Gēte uzrakstīja veselu eseju, nosaucot Reisdālu par dzejnieku.",
+    "artiste": "Jākobs van Reisdāls"
+   },
+   "ro": {
+    "titre": "Lanuri de grâu",
+    "texte": "au fost pictate de Ruisdael în anii 1660, sub un cer care ocupă aproape toată pânza. În 1816, Goethe a scris un eseu întreg în care îl numea pe Ruisdael poet.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "pt-BR": {
+    "titre": "Campos de trigo",
+    "texte": "foram pintados por Ruisdael nos anos 1660, sob um céu que ocupa quase toda a tela. Em 1816, Goethe escreveu um ensaio inteiro chamando Ruisdael de poeta.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "cs": {
+    "titre": "Obilná pole",
+    "texte": "namaloval Ruisdael v 60. letech 17. století, pod nebem, které zabírá skoro celé plátno. V roce 1816 napsal Goethe celou esej, v níž Ruisdaela nazval básníkem.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "de": {
+    "titre": "Kornfelder",
+    "texte": "wurden von Ruisdael in den 1660er-Jahren gemalt, unter einem Himmel, der fast die ganze Leinwand einnimmt. 1816 schrieb Goethe einen ganzen Aufsatz, in dem er Ruisdael einen Dichter nannte.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "tr": {
+    "titre": "Buğday Tarlaları",
+    "texte": "Ruisdael tarafından 1660'larda, neredeyse tüm tuvali kaplayan bir gökyüzünün altında yapıldı. Goethe 1816'da Ruisdael'i şair olarak anlatan koca bir deneme yazdı.",
     "artiste": "Jacob van Ruisdael"
    }
   },
@@ -72,6 +202,71 @@
     "titre": "On the Beach, Dieppe",
     "texte": "was painted in 1864 by Boudin, whose skies were so admired that Corot called him the king of the skies.",
     "artiste": "Eugène Boudin"
+   },
+   "el": {
+    "titre": "Στην παραλία, Ντιέπ",
+    "texte": "ζωγραφίστηκε το 1864 από τον Μπουντέν, που οι ουρανοί του θαυμάζονταν τόσο ώστε ο Κορό τον αποκάλεσε βασιλιά των ουρανών.",
+    "artiste": "Ευζέν Μπουντέν"
+   },
+   "es-419": {
+    "titre": "En la playa, Dieppe",
+    "texte": "fue pintado en 1864 por Boudin, cuyos cielos eran tan admirados que Corot lo llamó el rey de los cielos.",
+    "artiste": "Eugène Boudin"
+   },
+   "it": {
+    "titre": "Sulla spiaggia, Dieppe",
+    "texte": "fu dipinto nel 1864 da Boudin, i cui cieli erano così ammirati che Corot lo chiamò il re dei cieli.",
+    "artiste": "Eugène Boudin"
+   },
+   "fr": {
+    "titre": "Sur la plage, Dieppe",
+    "texte": "a été peint en 1864 par Boudin, dont les ciels étaient si admirés que Corot l'appelait le roi des ciels.",
+    "artiste": "Eugène Boudin"
+   },
+   "hu": {
+    "titre": "A strandon, Dieppe",
+    "texte": "1864-ben festette Boudin, akinek egeit annyira csodálták, hogy Corot az egek királyának nevezte.",
+    "artiste": "Eugène Boudin"
+   },
+   "sr": {
+    "titre": "Na plaži, Dijep",
+    "texte": "naslikao je 1864. Buden, čija su neba bila toliko cenjena da ga je Koro nazvao kraljem neba.",
+    "artiste": "Ežen Buden"
+   },
+   "hr": {
+    "titre": "Na plaži, Dieppe",
+    "texte": "naslikao je 1864. Boudin, čija su nebesa bila toliko cijenjena da ga je Corot nazvao kraljem nebesa.",
+    "artiste": "Eugène Boudin"
+   },
+   "lv": {
+    "titre": "Pludmalē, Djepa",
+    "texte": "1864. gadā gleznoja Budēns, kura debesis apbrīnoja tik ļoti, ka Koro viņu nosauca par debesu karali.",
+    "artiste": "Ežens Budēns"
+   },
+   "ro": {
+    "titre": "Pe plajă, Dieppe",
+    "texte": "a fost pictat în 1864 de Boudin, ale cărui ceruri erau atât de admirate încât Corot l-a numit regele cerurilor.",
+    "artiste": "Eugène Boudin"
+   },
+   "pt-BR": {
+    "titre": "Na praia, Dieppe",
+    "texte": "foi pintado em 1864 por Boudin, cujos céus eram tão admirados que Corot o chamava de rei dos céus.",
+    "artiste": "Eugène Boudin"
+   },
+   "cs": {
+    "titre": "Na pláži v Dieppe",
+    "texte": "namaloval v roce 1864 Boudin, jehož nebe bylo tak obdivované, že mu Corot říkal král oblohy.",
+    "artiste": "Eugène Boudin"
+   },
+   "de": {
+    "titre": "Am Strand von Dieppe",
+    "texte": "wurde 1864 von Boudin gemalt, dessen Himmel so bewundert wurden, dass Corot ihn den König der Himmel nannte.",
+    "artiste": "Eugène Boudin"
+   },
+   "tr": {
+    "titre": "Plajda, Dieppe",
+    "texte": "1864'te Boudin tarafından yapıldı; gökyüzleri o kadar beğenilirdi ki Corot ona gökyüzünün kralı derdi.",
+    "artiste": "Eugène Boudin"
    }
   },
   {
@@ -80,6 +275,71 @@
    "en": {
     "titre": "A River Landscape with Storks",
     "texte": "was painted in 1864. Four years later Daubigny sat on the Salon jury and fought to let in young painters like Monet and Renoir. I learned to see the storks hiding in the reeds on Artura, one artwork a day with its story.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "el": {
+    "titre": "Τοπίο ποταμού με πελαργούς",
+    "texte": "ζωγραφίστηκε το 1864. Τέσσερα χρόνια αργότερα ο Ντομπινιί ήταν στην κριτική επιτροπή του Σαλόν και πάλεψε να μπουν νέοι ζωγράφοι όπως ο Μονέ και ο Ρενουάρ. Έμαθα να βλέπω τους πελαργούς που κρύβονται στα καλάμια στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Σαρλ-Φρανσουά Ντομπινιί"
+   },
+   "es-419": {
+    "titre": "Paisaje fluvial con cigüeñas",
+    "texte": "fue pintado en 1864. Cuatro años después, Daubigny formó parte del jurado del Salón y luchó para que entraran pintores jóvenes como Monet y Renoir. Aprendí a ver las cigüeñas escondidas entre los juncos en la app Artura, una obra al día con su historia.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "it": {
+    "titre": "Paesaggio fluviale con cicogne",
+    "texte": "fu dipinto nel 1864. Quattro anni dopo Daubigny era nella giuria del Salon e si batté per far entrare pittori giovani come Monet e Renoir. Ho imparato a vedere le cicogne nascoste tra le canne sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "fr": {
+    "titre": "Paysage de rivière avec cigognes",
+    "texte": "a été peint en 1864. Quatre ans plus tard, Daubigny était juré du Salon et s'est battu pour faire entrer de jeunes peintres comme Monet et Renoir. J'ai appris à voir les cigognes cachées dans les roseaux dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "hu": {
+    "titre": "Folyóparti táj gólyákkal",
+    "texte": "1864-ben készült. Négy évvel később Daubigny a Szalon zsűrijében ült, és harcolt azért, hogy olyan fiatal festők is bekerüljenek, mint Monet és Renoir. Az Artura appban tanultam meg látni a nádasban rejtőző gólyákat, napi egy műalkotás a történetével.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "sr": {
+    "titre": "Rečni pejzaž sa rodama",
+    "texte": "naslikan je 1864. Četiri godine kasnije Dobinji je bio u žiriju Salona i borio se da uđu mladi slikari poput Monea i Renoara. U aplikaciji Artura naučila sam da vidim rode skrivene u trsci, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Šarl-Fransoa Dobinji"
+   },
+   "hr": {
+    "titre": "Riječni krajolik s rodama",
+    "texte": "naslikan je 1864. Četiri godine poslije Daubigny je bio u žiriju Salona i borio se da uđu mladi slikari poput Moneta i Renoira. U aplikaciji Artura naučila sam vidjeti rode skrivene u trsci, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "lv": {
+    "titre": "Upes ainava ar stārķiem",
+    "texte": "gleznota 1864. gadā. Četrus gadus vēlāk Dobiņī bija Salona žūrijā un cīnījās, lai tajā tiktu jauni gleznotāji, piemēram, Monē un Renuārs. Lietotnē Artura iemācījos redzēt niedrēs paslēptos stārķus, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Šarls Fransuā Dobiņī"
+   },
+   "ro": {
+    "titre": "Peisaj de râu cu berze",
+    "texte": "a fost pictat în 1864. Patru ani mai târziu, Daubigny era în juriul Salonului și s-a luptat ca pictori tineri precum Monet și Renoir să fie primiți. Am învățat să văd berzele ascunse în stuf în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "pt-BR": {
+    "titre": "Paisagem fluvial com cegonhas",
+    "texte": "foi pintada em 1864. Quatro anos depois, Daubigny estava no júri do Salão e lutou para aceitar pintores jovens como Monet e Renoir. Aprendi a ver as cegonhas escondidas nos juncos no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "cs": {
+    "titre": "Říční krajina s čápy",
+    "texte": "vznikla v roce 1864. O čtyři roky později zasedal Daubigny v porotě Salonu a bojoval o přijetí mladých malířů, jako byli Monet a Renoir. V aplikaci Artura jsem se naučila vidět čápy schované v rákosí, jedno dílo denně s jeho příběhem.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "de": {
+    "titre": "Flusslandschaft mit Störchen",
+    "texte": "wurde 1864 gemalt. Vier Jahre später saß Daubigny in der Jury des Salons und kämpfte dafür, junge Maler wie Monet und Renoir zuzulassen. In der App Artura habe ich gelernt, die Störche im Schilf zu sehen, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Charles-François Daubigny"
+   },
+   "tr": {
+    "titre": "Leylekli Nehir Manzarası",
+    "texte": "1864'te yapıldı. Dört yıl sonra Daubigny Salon jürisindeydi ve Monet, Renoir gibi genç ressamların kabul edilmesi için savaştı. Sazlıkların arasına saklanmış leylekleri görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
     "artiste": "Charles-François Daubigny"
    }
   }

@@ -801,11 +801,19 @@ async function valider(
       Object.entries(decks).map(async ([langue, d]) => [langue, await legendeLocale(textes, l.titre, langue, d.hashtags ?? "")] as const),
     ),
   );
+  // Une déclinaison arrive avec le lien TikTok de son remake parent. Ce lien est déjà
+  // celui du parent, et deux contenus ne peuvent pas porter le même
+  // (contenus_source_url_uidx) : la validation échouait (4 déclinaisons de tracey
+  // bloquées du 2 au 6/12). La déclinaison laisse le lien à son parent, qui garde
+  // la trace du post d'origine ; sa famille vient de `parent_contenu_id`.
+  const lienDejaPris = l.type_bleo === "declinaison" && l.source_url
+    ? Boolean((await supabase.from("contenus").select("id").eq("source_url", l.source_url).limit(1)).data?.length)
+    : false;
   const { data: contenu, error: cErr } = await supabase
     .from("contenus")
     .insert({
       titre: (l.titre ?? textes[0] ?? "Pod").slice(0, 160),
-      source_url: l.source_url,
+      source_url: lienDejaPris ? null : l.source_url,
       langue_source: l.langue_source,
       musique_url: l.musique_url,
       musique_titre: l.musique_titre,

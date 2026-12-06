@@ -22,12 +22,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_81b70afb.jpg",
+      "source": "sources/os_21309c15.jpg",
       "boite": [
-       150,
        0,
-       2146,
-       1664
+       0,
+       2368,
+       1760
       ]
      }
     }
@@ -119,7 +119,7 @@
       "to watch a tiktok?"
      ],
      "fr": "y'a vraiment urgence à regarder [[un tiktok]] ?",
-     "texte": "svarbius dalykus [[geriau skaityk popieriuje]]"
+     "texte": "svarbius dalykus [[skaityk popieriuje]]"
     }
    },
    "images": {
@@ -215,7 +215,7 @@
       "“5 minutes” turns into 45"
      ],
      "fr": "le fil est sans fin, rien ne t'arrête, du coup [[« 5 min » ça devient 45]]",
-     "texte": "viename tyrime valgymas žaidžiant žaidimą ekrane vėliau [[skatino daugiau užkandžiauti]]"
+     "texte": "tyrime valgymas žaidžiant ekrane vėliau [[skatino užkandžiauti]]"
     },
     "T4": {
      "en": [

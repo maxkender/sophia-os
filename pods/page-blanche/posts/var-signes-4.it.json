@@ -22,12 +22,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0f796a21.jpg",
+      "source": "sources/os_0bfdae52.jpg",
       "boite": [
-       420,
        0,
-       1940,
-       1504
+       0,
+       2368,
+       1760
       ]
      }
     }
@@ -215,7 +215,7 @@
       "“5 minutes” turns into 45"
      ],
      "fr": "le fil est sans fin, rien ne t'arrête, du coup [[« 5 min » ça devient 45]]",
-     "texte": "in uno studio, mangiare giocando a un videogioco faceva [[sgranocchiare di più]] dopo"
+     "texte": "in uno studio, chi mangiava giocando [[sgranocchiava di più]] dopo"
     },
     "T4": {
      "en": [

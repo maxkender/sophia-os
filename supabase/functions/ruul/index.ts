@@ -55,6 +55,7 @@ import {
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
 import { ANNONCE_RYTHME_EN, REPERES_RYTHME, remplirRythme, reperesIntacts, sansGras, variablesRythmeWhatsApp } from "../_shared/ruul_rythme.ts";
 import { avecPiedHelp } from "../_shared/relance_jour.ts";
+import { ANNONCE_ESPACEMENT_EN, remplirEspacement, repereIntact } from "../_shared/espacement.ts";
 import { generateTextFast } from "../_shared/gemini.ts";
 import { type AbsenceLue, lireReponseAbsence, parleAbsence, promptAbsence } from "../_shared/absence_message.ts";
 import { estManque, OBJET_KYC, texteKyc } from "../_shared/ruul_kyc.ts";
@@ -235,6 +236,10 @@ Deno.serve(async (request) => {
       return json(body?.whatsapp === true
         ? await rythmeAnnonceWhatsApp(supabase, body?.confirmer === true)
         : await rythmeAnnonce(supabase, body?.confirmer === true, body?.email !== false));
+    }
+    // 05/12 (Max) : au moins 1 h entre deux posts d'un même compte : pop-up + email, dans la langue du posteur, une fois.
+    if (body?.action === "espacement_annonce") {
+      return json(await espacementAnnonce(supabase, body?.confirmer === true, body?.email !== false, Number(body?.jours) || 7));
     }
     if (body?.action === "candidatures") return json(await candidatures(supabase));
     // 0688 : le parcours Ruul (toutes les heures) ; l'aperçu de ses emails pour un posteur (rien n'est envoyé).
@@ -920,6 +925,76 @@ async function rythmeAnnonce(supabase: Supabase, confirmer: boolean, avecEmail: 
       } else bilan.sans_email++;
     }
     const { error: e2 } = await supabase.from("ruul_rythme_annonces").upsert(maj, { onConflict: "poster_id" });
+    if (e2) bilan.erreurs.push(`${l.poster_id} : suivi ${e2.message}`);
+  }
+  return { ok: true, posteurs: lignes.length, ...bilan };
+}
+
+/**
+ * 05/12 (Max) : aux posteurs qui ont publié deux posts à moins d'une heure d'écart sur un même compte (espacement_cibles :
+ * heure réelle lue dans l'identifiant TikTok, posteurs actifs et joignables, hors tests) : un pop-up (posteur_annonces)
+ * et un email à son adresse joignable, dans sa langue. Une seule fois par posteur (espacement_annonces). Sans
+ * confirmer: true : un aperçu (nombre par langue, exemple anglais), rien n'est écrit ni envoyé.
+ */
+async function espacementAnnonce(supabase: Supabase, confirmer: boolean, avecEmail: boolean, jours: number) {
+  const { data, error } = await supabase.rpc("espacement_cibles", { p_jours: jours });
+  if (error) throw error;
+  const lignes = (data ?? []) as { poster_id: string; prenom: string | null; langue: string | null; paires: number; ecart_min_minutes: number }[];
+  const { data: faits } = await supabase.from("espacement_annonces").select("poster_id, popup_at, email_at");
+  const deja = new Map(((faits ?? []) as { poster_id: string; popup_at: string | null; email_at: string | null }[]).map((f) => [f.poster_id, f]));
+  const traductions = new Map<string, { objet: string; corps: string; bouton: string }>();
+  const gabarit = async (langue: string) => {
+    if (traductions.has(langue)) return traductions.get(langue)!;
+    let t = { ...ANNONCE_ESPACEMENT_EN, bouton: "Open my dashboard" };
+    if (langueTraduite(langue)) {
+      try {
+        const { champs } = await traduireChamps(supabase, langue, { ...ANNONCE_ESPACEMENT_EN, bouton: "Open my dashboard" }, ["{prenom}"]);
+        if (champs.objet && champs.corps && repereIntact(champs.corps)) t = { objet: champs.objet, corps: champs.corps, bouton: champs.bouton || t.bouton };
+      } catch { /* l'anglais */ }
+    }
+    traductions.set(langue, t);
+    return t;
+  };
+  const reste = lignes.filter((l) => !deja.get(l.poster_id)?.popup_at || (avecEmail && !deja.get(l.poster_id)?.email_at));
+  if (!confirmer) {
+    const parLangue: Record<string, number> = {};
+    for (const l of reste) { const k = normaliserLangue(l.langue ?? "en"); parLangue[k] = (parLangue[k] ?? 0) + 1; }
+    const t = await gabarit("en");
+    return {
+      ok: true, simulation: true, jours, posteurs: lignes.length, a_prevenir: reste.length, par_langue: parLangue,
+      sous_15_min: reste.filter((l) => l.ecart_min_minutes < 15).length,
+      exemple: { langue: "en", objet: t.objet, texte: remplirEspacement(sansGras(t.corps), reste[0]?.prenom ?? "Ana") },
+      consigne: "rien n'est parti : confirmer: true pour envoyer",
+    };
+  }
+  const bilan = { popups: 0, emails: 0, sans_email: 0, erreurs: [] as string[], reste: 0 };
+  const debut = Date.now();
+  let traites = 0;
+  for (const l of reste) {
+    if (Date.now() - debut > 110_000) { bilan.reste = reste.length - traites; break; }
+    traites++;
+    const langue = normaliserLangue(l.langue ?? "en");
+    const t = await gabarit(langue);
+    const texte = remplirEspacement(t.corps, l.prenom);
+    const etat = deja.get(l.poster_id);
+    const maj: Record<string, unknown> = { poster_id: l.poster_id, langue, paires: l.paires, ecart_min_minutes: l.ecart_min_minutes };
+    if (!etat?.popup_at) {
+      const { error: e } = await supabase.from("posteur_annonces").upsert({ poster_id: l.poster_id, cle: "espacement:2026-12", texte }, { onConflict: "poster_id,cle", ignoreDuplicates: true });
+      if (e) bilan.erreurs.push(`${l.poster_id} : pop-up ${e.message}`);
+      else { maj.popup_at = new Date().toISOString(); bilan.popups++; }
+    }
+    if (avecEmail && !etat?.email_at) {
+      const { data: adresse } = await supabase.rpc("ruul_adresse_joignable", { p_poster: l.poster_id });
+      if (typeof adresse === "string" && adresse) {
+        const { data: pr } = await supabase.from("profiles").select("ruul_jeton").eq("id", l.poster_id).maybeSingle();
+        const lienStop = pr?.ruul_jeton ? `${URL_FONCTION}?stop=${pr.ruul_jeton}` : URL_DASHBOARD;
+        const pied = langueTraduite(langue) ? (await traduireChamps(supabase, langue, { ...PIED_EN })).champs : undefined;
+        const e = rendreEmailRuul({ objet: t.objet, corps: sansGras(texte), lienStop, langue, pied, bouton: { texte: t.bouton, lien: URL_DASHBOARD } });
+        const r = await envoyerEmail(adresse, t.objet, e.html, e.texte, lienStop, ["espacement", "annonce"]);
+        if (r.ok) { maj.email_at = new Date().toISOString(); bilan.emails++; } else bilan.erreurs.push(`${l.poster_id} : email ${r.erreur}`);
+      } else bilan.sans_email++;
+    }
+    const { error: e2 } = await supabase.from("espacement_annonces").upsert(maj, { onConflict: "poster_id" });
     if (e2) bilan.erreurs.push(`${l.poster_id} : suivi ${e2.message}`);
   }
   return { ok: true, posteurs: lignes.length, ...bilan };

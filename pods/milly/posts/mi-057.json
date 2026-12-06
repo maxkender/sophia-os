@@ -1,0 +1,741 @@
+{
+ "id": "mi-057",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7683191907333180702",
+  "vues": 142100,
+  "publie_le": "2026-09-08",
+  "accroche": "Habits / that increase / Intelligence"
+ },
+ "fond": "bordeaux",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d6cfd1ed-a33a-42d0-876e-a18dee13eacf",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Déclinaison G2 de mi-028 « Habits that increase Creativity » (ligne 2 de la boîte du 06/12, 2/3 ; passages es-419 4,3 k vues r 4,76 et tr 1,5 k) : même promesse, autres mots (« Daily Habits for a more Creative Mind »), autres conseils que mi-028, mi-048 et mi-050, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : après quatre jours de randonnée sans téléphone ni écran, des participants résolvaient environ 50 % de problèmes créatifs (RAT) de plus (Atchley, Strayer et Atchley, PLoS ONE 2012) ; préparer son petit-déjeuner dans un ordre inhabituel, ou vivre des événements inattendus en réalité virtuelle, a rendu la pensée plus flexible (Ritter et al., Journal of Experimental Social Psychology 2012) ; on résout mieux les problèmes d'intuition (insight) à l'heure de la journée où l'on est le moins en forme (Wieth et Zacks, Thinking & Reasoning 2011). 11 langues. Images : banque (irm-axiale, golgi, irm-activite), sans texte, aucune du parent.",
+ "titre": {
+  "en": "Daily Habits for a more Creative Mind",
+  "fr": "Habitudes du quotidien pour un esprit plus créatif",
+  "es": "Hábitos diarios para una mente más creativa",
+  "es-419": "Hábitos diarios para una mente más creativa",
+  "it": "Abitudini quotidiane per una mente più creativa",
+  "tr": "Daha yaratıcı bir zihin için günlük alışkanlıklar",
+  "pt-BR": "Hábitos diários para uma mente mais criativa",
+  "sl": "Vsakodnevne navade za bolj ustvarjalen um",
+  "hr": "Svakodnevne navike za kreativniji um",
+  "de": "Tägliche Gewohnheiten für einen kreativeren Kopf",
+  "hu": "Napi szokások egy kreatívabb elméért"
+ },
+ "legendes": {
+  "en": "creativity is a habit, not a gift #creativity #brain #habits #psychology #neuroscience",
+  "fr": "la créativité est une habitude, pas un don #créativité #cerveau #habitudes #psychologie #neurosciences",
+  "es": "la creatividad es un hábito, no un don #creatividad #cerebro #hábitos #psicología #neurociencia",
+  "es-419": "la creatividad es un hábito, no un don #creatividad #cerebro #hábitos #psicología #neurociencia",
+  "it": "la creatività è un'abitudine, non un dono #creatività #cervello #abitudini #psicologia #neuroscienze",
+  "tr": "yaratıcılık bir yetenek değil, bir alışkanlık #yaratıcılık #beyin #alışkanlıklar #psikoloji #nörobilim",
+  "pt-BR": "criatividade é hábito, não dom #criatividade #cerebro #habitos #psicologia #neurociencia",
+  "sl": "ustvarjalnost je navada, ne dar #ustvarjalnost #možgani #navade #psihologija #nevroznanost",
+  "hr": "kreativnost je navika, a ne dar #kreativnost #mozak #navike #psihologija #neuroznanost",
+  "de": "kreativität ist eine gewohnheit, kein talent #kreativität #gehirn #gewohnheiten #psychologie #neurowissenschaft",
+  "hu": "a kreativitás szokás, nem adottság #kreativitás #agy #szokások #pszichológia #idegtudomány"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-axiale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "Daily Habits",
+      "taille": "grand"
+     },
+     {
+      "t": "for a more",
+      "taille": "petit"
+     },
+     {
+      "t": "Creative Mind",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Habitudes",
+      "taille": "grand"
+     },
+     {
+      "t": "pour un esprit",
+      "taille": "petit"
+     },
+     {
+      "t": "plus Créatif",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "para una mente",
+      "taille": "petit"
+     },
+     {
+      "t": "más Creativa",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "para una mente",
+      "taille": "petit"
+     },
+     {
+      "t": "más Creativa",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Abitudini",
+      "taille": "grand"
+     },
+     {
+      "t": "per una mente",
+      "taille": "petit"
+     },
+     {
+      "t": "più Creativa",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Daha Yaratıcı",
+      "taille": "grand"
+     },
+     {
+      "t": "bir zihin için",
+      "taille": "petit"
+     },
+     {
+      "t": "Alışkanlıklar",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Hábitos",
+      "taille": "grand"
+     },
+     {
+      "t": "para uma mente",
+      "taille": "petit"
+     },
+     {
+      "t": "mais Criativa",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Navade",
+      "taille": "grand"
+     },
+     {
+      "t": "za bolj",
+      "taille": "petit"
+     },
+     {
+      "t": "Ustvarjalen Um",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Svakodnevne",
+      "taille": "grand"
+     },
+     {
+      "t": "navike za",
+      "taille": "petit"
+     },
+     {
+      "t": "Kreativniji Um",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Gewohnheiten",
+      "taille": "grand"
+     },
+     {
+      "t": "für einen",
+      "taille": "petit"
+     },
+     {
+      "t": "Kreativeren Kopf",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Napi Szokások",
+      "taille": "grand"
+     },
+     {
+      "t": "egy Kreatívabb",
+      "taille": "petit"
+     },
+     {
+      "t": "Elméért",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Go Offline In Nature",
+    "blocs": [
+     {
+      "p": "Screens fill every gap your ideas need. After four days of hiking with no phones or devices, people solved about 50% more creative word problems than a group tested before their trip."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "You don't need four days to start: take a walk outside and leave your phone at home."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Déconnecte dans la nature",
+    "blocs": [
+     {
+      "p": "Les écrans remplissent tous les vides dont tes idées ont besoin. Après quatre jours de randonnée sans téléphone ni écran, des participants résolvaient environ 50 % de problèmes créatifs de plus qu'un groupe testé avant de partir."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Pas besoin de quatre jours pour commencer : va marcher dehors et laisse ton téléphone à la maison."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Desconecta en la naturaleza",
+    "blocs": [
+     {
+      "p": "Las pantallas llenan todos los huecos que tus ideas necesitan. Tras cuatro días de senderismo sin móvil ni pantallas, los participantes resolvieron alrededor de un 50 % más de problemas creativos que un grupo evaluado antes del viaje."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "No necesitas cuatro días para empezar: sal a caminar y deja el móvil en casa."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Desconéctate en la naturaleza",
+    "blocs": [
+     {
+      "p": "Las pantallas llenan todos los huecos que tus ideas necesitan. Después de cuatro días de caminata sin celular ni pantallas, los participantes resolvieron alrededor de un 50 % más de problemas creativos que un grupo evaluado antes del viaje."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "No necesitas cuatro días para empezar: sal a caminar y deja el celular en casa."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Disconnettiti nella natura",
+    "blocs": [
+     {
+      "p": "Gli schermi riempiono ogni vuoto di cui le tue idee hanno bisogno. Dopo quattro giorni di escursioni senza telefono né schermi, i partecipanti risolvevano circa il 50 % di problemi creativi in più di un gruppo testato prima della partenza."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Non servono quattro giorni per iniziare: fai una passeggiata all'aperto e lascia il telefono a casa."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Doğada bağlantıyı kes",
+    "blocs": [
+     {
+      "p": "Ekranlar, fikirlerinin ihtiyaç duyduğu her boşluğu doldurur. Telefonsuz ve ekransız dört günlük bir doğa yürüyüşünden sonra katılımcılar, geziden önce test edilen bir gruba göre yaklaşık %50 daha fazla yaratıcı problem çözdü."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Başlamak için dört gün gerekmez: dışarıda yürüyüşe çık ve telefonunu evde bırak."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Desconecte na natureza",
+    "blocs": [
+     {
+      "p": "As telas preenchem todos os vazios de que suas ideias precisam. Depois de quatro dias de trilha sem celular nem telas, os participantes resolveram cerca de 50 % mais problemas criativos do que um grupo testado antes da viagem."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Você não precisa de quatro dias para começar: saia para caminhar e deixe o celular em casa."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Odklopi se v naravi",
+    "blocs": [
+     {
+      "p": "Zasloni zapolnijo vsako vrzel, ki jo potrebujejo tvoje ideje. Po štirih dneh pohodništva brez telefonov in zaslonov so udeleženci rešili približno 50 % več ustvarjalnih nalog kot skupina, preizkušena pred odhodom."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Za začetek ne potrebuješ štirih dni: pojdi na sprehod in telefon pusti doma."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Isključi se u prirodi",
+    "blocs": [
+     {
+      "p": "Ekrani popunjavaju svaku prazninu koja treba tvojim idejama. Nakon četiri dana planinarenja bez mobitela i ekrana sudionici su riješili otprilike 50 % više kreativnih zadataka od skupine testirane prije puta."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Za početak ne trebaš četiri dana: prošetaj vani, a mobitel ostavi kod kuće."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Geh offline in die Natur",
+    "blocs": [
+     {
+      "p": "Bildschirme füllen jede Lücke, die deine Ideen brauchen. Nach vier Tagen Wandern ohne Handy und Geräte lösten Teilnehmende rund 50 % mehr kreative Aufgaben als eine Gruppe, die vor der Tour getestet wurde."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Du brauchst keine vier Tage für den Anfang: Geh draußen spazieren und lass dein Handy zu Hause."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Kapcsolódj ki a természetben",
+    "blocs": [
+     {
+      "p": "A képernyők kitöltenek minden szünetet, amire az ötleteidnek szüksége van. Négy nap telefon és képernyő nélküli túrázás után a résztvevők nagyjából 50 %-kal több kreatív feladatot oldottak meg, mint egy indulás előtt tesztelt csoport."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Nem kell négy nap a kezdéshez: menj el sétálni, és hagyd otthon a telefonodat."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Break Your Routine",
+    "blocs": [
+     {
+      "p": "Small surprises loosen up your thinking. In experiments, people who made their breakfast in an unusual order, or saw unexpected events in virtual reality, became more flexible thinkers afterwards."
+     },
+     {
+      "p": "Give your mind something unfamiliar every evening, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Casse ta routine",
+    "blocs": [
+     {
+      "p": "Les petites surprises assouplissent la pensée. Dans des expériences, les personnes qui préparaient leur petit-déjeuner dans un ordre inhabituel, ou vivaient des événements inattendus en réalité virtuelle, pensaient ensuite de façon plus flexible."
+     },
+     {
+      "p": "Donne à ton esprit quelque chose d'inconnu chaque soir, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Rompe tu rutina",
+    "blocs": [
+     {
+      "p": "Las pequeñas sorpresas aflojan el pensamiento. En experimentos, quienes prepararon su desayuno en un orden inusual, o vivieron sucesos inesperados en realidad virtual, pensaron después de forma más flexible."
+     },
+     {
+      "p": "Dale a tu mente algo desconocido cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Rompe tu rutina",
+    "blocs": [
+     {
+      "p": "Las pequeñas sorpresas sueltan el pensamiento. En experimentos, las personas que prepararon su desayuno en un orden poco común, o vivieron eventos inesperados en realidad virtual, pensaron después de forma más flexible."
+     },
+     {
+      "p": "Dale a tu mente algo desconocido cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Rompi la routine",
+    "blocs": [
+     {
+      "p": "Le piccole sorprese sciolgono il pensiero. Negli esperimenti, chi preparava la colazione in un ordine insolito, o viveva eventi inattesi in realtà virtuale, pensava poi in modo più flessibile."
+     },
+     {
+      "p": "Dai alla mente qualcosa di sconosciuto ogni sera, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Rutinini boz",
+    "blocs": [
+     {
+      "p": "Küçük sürprizler düşünceyi gevşetir. Deneylerde kahvaltısını alışılmadık bir sırayla hazırlayanlar ya da sanal gerçeklikte beklenmedik olaylar yaşayanlar, sonrasında daha esnek düşündü."
+     },
+     {
+      "p": "Zihnine her akşam bilmediği bir şey ver, bir antrenman gibi: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Quebre sua rotina",
+    "blocs": [
+     {
+      "p": "Pequenas surpresas soltam o pensamento. Em experimentos, quem preparou o café da manhã numa ordem incomum, ou viveu eventos inesperados em realidade virtual, passou a pensar de forma mais flexível."
+     },
+     {
+      "p": "Dê à sua mente algo desconhecido toda noite, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Prekini rutino",
+    "blocs": [
+     {
+      "p": "Majhna presenečenja sprostijo razmišljanje. V poskusih so ljudje, ki so si zajtrk pripravili v nenavadnem vrstnem redu ali v navidezni resničnosti doživeli nepričakovane dogodke, nato razmišljali bolj prožno."
+     },
+     {
+      "p": "Umu vsak večer daj nekaj neznanega, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Prekini rutinu",
+    "blocs": [
+     {
+      "p": "Mala iznenađenja opuštaju razmišljanje. U pokusima su ljudi koji su doručak pripremili neuobičajenim redoslijedom ili u virtualnoj stvarnosti doživjeli neočekivane događaje poslije razmišljali fleksibilnije."
+     },
+     {
+      "p": "Daj umu svake večeri nešto nepoznato, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Brich deine Routine",
+    "blocs": [
+     {
+      "p": "Kleine Überraschungen lockern das Denken. In Experimenten dachten Menschen flexibler, nachdem sie ihr Frühstück in ungewohnter Reihenfolge zubereitet oder in virtueller Realität Unerwartetes erlebt hatten."
+     },
+     {
+      "p": "Gib deinem Kopf jeden Abend etwas Unbekanntes, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Törd meg a rutinodat",
+    "blocs": [
+     {
+      "p": "A kis meglepetések fellazítják a gondolkodást. Kísérletekben azok, akik szokatlan sorrendben készítették el a reggelijüket, vagy virtuális valóságban váratlan eseményeket éltek át, utána rugalmasabban gondolkodtak."
+     },
+     {
+      "p": "Adj az elmédnek minden este valami ismeretlent, mint egy edzés: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Create When You're A Bit Tired",
+    "blocs": [
+     {
+      "p": "Your best ideas may come at your worst time. People solved insight problems better at their non-optimal time of day, morning people in the evening and night owls in the morning, because a tired brain filters less."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Keep analytical work for your peak hours and save brainstorming for when you're a little less sharp."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Crée quand tu es un peu fatigué",
+    "blocs": [
+     {
+      "p": "Tes meilleures idées viennent peut-être au pire moment. Les gens résolvaient mieux les problèmes d'intuition à l'heure où ils étaient le moins en forme, le soir pour les lève-tôt et le matin pour les couche-tard, car un cerveau fatigué filtre moins."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Garde le travail d'analyse pour tes heures de pointe et le brainstorming pour quand tu es un peu moins vif."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Crea cuando estés algo cansado",
+    "blocs": [
+     {
+      "p": "Tus mejores ideas pueden llegar en tu peor momento. La gente resolvía mejor los problemas de intuición en su hora menos óptima del día, los madrugadores por la noche y los noctámbulos por la mañana, porque un cerebro cansado filtra menos."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Guarda el trabajo analítico para tus horas de máximo rendimiento y la lluvia de ideas para cuando estés un poco menos despierto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Crea cuando estés un poco cansado",
+    "blocs": [
+     {
+      "p": "Tus mejores ideas pueden llegar en tu peor momento. Las personas resolvían mejor los problemas de intuición en su hora menos óptima del día, los madrugadores en la noche y los nocturnos en la mañana, porque un cerebro cansado filtra menos."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Guarda el trabajo analítico para tus horas de mejor rendimiento y la lluvia de ideas para cuando estés un poco menos despierto."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Crea quando sei un po' stanco",
+    "blocs": [
+     {
+      "p": "Le idee migliori possono arrivare nel momento peggiore. Le persone risolvevano meglio i problemi di intuizione nell'ora meno favorevole della giornata, la sera per i mattinieri e la mattina per i nottambuli, perché un cervello stanco filtra meno."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Tieni il lavoro analitico per le ore migliori e il brainstorming per quando sei un po' meno lucido."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Biraz yorgunken üret",
+    "blocs": [
+     {
+      "p": "En iyi fikirlerin en kötü saatinde gelebilir. İnsanlar sezgi problemlerini günün en verimsiz saatinde daha iyi çözdü: sabahçılar akşam, gece kuşları sabah. Çünkü yorgun bir beyin daha az eleme yapar."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Analitik işleri en verimli saatlerine, beyin fırtınasını ise biraz daha az keskin olduğun zamana sakla."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Crie quando estiver um pouco cansado",
+    "blocs": [
+     {
+      "p": "Suas melhores ideias podem chegar na sua pior hora. As pessoas resolviam melhor problemas de intuição no horário menos favorável do dia, os matutinos à noite e os notívagos de manhã, porque um cérebro cansado filtra menos."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Deixe o trabalho analítico para suas horas de pico e o brainstorming para quando estiver um pouco menos afiado."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Ustvarjaj, ko si malo utrujen",
+    "blocs": [
+     {
+      "p": "Najboljše ideje lahko pridejo ob najslabši uri. Ljudje so naloge z uvidom bolje reševali ob zanje najmanj ugodnem času dneva, jutranji tipi zvečer in nočne ptice zjutraj, saj utrujeni možgani manj filtrirajo."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Analitično delo prihrani za ure, ko si najbolj zbran, iskanje idej pa za trenutke, ko si malo manj oster."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Stvaraj kad si malo umoran",
+    "blocs": [
+     {
+      "p": "Najbolje ideje mogu doći u najgore vrijeme. Ljudi su zadatke uvida bolje rješavali u dijelu dana kad su najmanje u formi, jutarnji tipovi navečer, a noćne ptice ujutro, jer umoran mozak manje filtrira."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Analitički posao čuvaj za sate kad si najoštriji, a smišljanje ideja za trenutke kad si malo manje svjež."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Sei kreativ, wenn du etwas müde bist",
+    "blocs": [
+     {
+      "p": "Deine besten Ideen kommen vielleicht zur schlechtesten Zeit. Menschen lösten Einsichtsaufgaben besser zu ihrer ungünstigsten Tageszeit, Frühaufsteher abends und Nachteulen morgens, denn ein müdes Gehirn filtert weniger."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Heb analytische Arbeit für deine besten Stunden auf und das Brainstorming für Momente, in denen du etwas weniger wach bist."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Alkoss, amikor kicsit fáradt vagy",
+    "blocs": [
+     {
+      "p": "A legjobb ötleteid a legrosszabb órádban jöhetnek. Az emberek a belátásos feladatokat a nap számukra legkedvezőtlenebb szakaszában oldották meg jobban, a korán kelők este, az éjszakai baglyok reggel, mert a fáradt agy kevésbé szűr."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Az elemző munkát tartsd a legjobb óráidra, az ötletelést pedig akkorra, amikor kicsit kevésbé vagy éles."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -3716,9 +3716,19 @@ async function envoyerMessage(
       });
     }
     if (relais) return await envoyerMessage(supabase, par, contratId, texte, { ...o, exclure: [...(o.exclure ?? []), COMPTE_SECOURS] });
-    return { ok: false, error: `compte de secours : ${r.erreur ?? "message non confirmé"}`, budget: estLimiteUpwork(r.erreur), compte };
+    return { ok: false, error: `compte de secours : ${r.erreur ?? "message non confirmé"}`, ...siBudget(r.erreur), compte };
   }
-  return { ok: false, error: r.erreur ?? "message non confirmé par Upwork", budget: estLimiteUpwork(r.erreur), compte };
+  return { ok: false, error: r.erreur ?? "message non confirmé par Upwork", ...siBudget(r.erreur), compte };
+}
+
+/**
+ * 05/12 : « budget » n'apparaît dans la réponse que s'il est atteint. upwork_messages_file_passer lit la réponse en
+ * texte (content ilike '%budget%') : un « "budget": false » y passait pour la limite du jour, et un refus définitif
+ * (« You cannot modify a read-only room », contrat fermé) était remis en tête de file à chaque passage, bloquant tous
+ * les messages derrière lui.
+ */
+function siBudget(erreur: string | null | undefined): { budget?: true } {
+  return estLimiteUpwork(erreur) ? { budget: true } : {};
 }
 
 /** addUserToRoom (par le compte de Max, propriétaire) : Adrien entre dans la conversation. Rend l'erreur, ou null. */

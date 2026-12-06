@@ -565,3 +565,131 @@ export async function listerLabelsBleo(): Promise<LabelBleo[]> {
   if (error) throw error;
   return (data ?? []) as LabelBleo[];
 }
+
+// ---------------------------------------------------------------------------------------
+// Tableau de bord BLEO V2 (/admin/bleo/tableau) : `bleo_tableau()` (0977), un JSON, en lecture.
+
+/** La file à juger d'un label (un contenu compte pour le plus petit de ses labels, comme au tirage). */
+export interface FileAJuger {
+  /** Pas encore leurs passages de test (passages_test). */
+  en_attente: number;
+  /** En attente et plaçables par le tirage (famille, accroche, âge). */
+  testables: number;
+  imports_frais: number;
+  imports_plus_vieux: number;
+  full_tests: number;
+  autres_podz: number;
+  /** Imports plus vieux que l'âge limite : le tirage ne les teste plus. */
+  imports_trop_vieux: number;
+  podz_non_testables: number;
+  /** Leurs passages de test sont posés : on attend la mesure. */
+  en_mesure: number;
+  en_mesure_10k: number;
+  /** Force des imports testables : les vues de leur source. */
+  source_1m: number;
+  source_100k: number;
+  source_10k: number;
+  source_moins_10k: number;
+  source_inconnue: number;
+}
+
+export interface SemaineLabelBleo {
+  semaine: string;
+  passages: number;
+  dix_k: number;
+  tests: number;
+  tests_10k: number;
+  recolte: number;
+  recolte_10k: number;
+}
+
+export interface LabelTableauBleo {
+  label_id: string;
+  label: string;
+  slug: string;
+  cent_podz: boolean;
+  creneaux: number;
+  tests_plan: number;
+  file_juger: { capacite?: number; utilise?: number } | null;
+  age_max_import_jours: number | null;
+  a_juger: Partial<FileAJuger>;
+  recolte_a_prendre: number;
+  recolte_a_prendre_10k: number;
+  semaines: SemaineLabelBleo[];
+}
+
+export interface LangueTableauBleo {
+  label_id: string;
+  label: string;
+  langue: string;
+  creneaux: number;
+  tests: number;
+  recolte_jour: number;
+  gagnants: number;
+  a_prendre: number;
+  a_prendre_10k: number;
+  /** Récolte à prendre en jours de créneaux du label dans la langue. */
+  jours: number | null;
+  sans_test: boolean;
+  /** La décision du plan (resume.langues_test, 0976) ; absente pour une langue sans test. */
+  test: { ok?: boolean; max?: number; jours?: number; tests?: number } | null;
+}
+
+export interface JourPodzBleo {
+  jour: string;
+  ft: number;
+  decl: number;
+  autres: number;
+  quota: number | null;
+}
+
+export interface PodzTableauBleo {
+  pod: string;
+  label_id: string;
+  label: string;
+  mixte: boolean;
+  quota: number | null;
+  raison: string | null;
+  plafond: number | null;
+  budget: number | null;
+  imports_passages: number | null;
+  ft_attente: number | null;
+  ft_passages: number | null;
+  ft_10k: number | null;
+  familles_en_boite: number | null;
+  places_boite: number;
+  par_jour_mesure: number | null;
+  part_full_test: number | null;
+  par_jour_reference: number | null;
+  jours: JourPodzBleo[] | null;
+}
+
+export interface TableauBleo {
+  genere_le: string;
+  jour: string;
+  seuil_10k: number;
+  passages_test: number;
+  import_frais_jours: number;
+  age_max_import_jours: number | null;
+  stock_max_jours: number | null;
+  langues_sans_test: string[];
+  v2: { archives: number; familles_recalculees: number; contenus_recalcules: number };
+  plan: {
+    run_id: string;
+    jour_vise: string;
+    fini_le: string | null;
+    tests_places: number | null;
+    par_categorie: Record<string, number> | null;
+    par_file: Record<string, number> | null;
+    creneaux: number | null;
+  } | null;
+  labels: LabelTableauBleo[];
+  langues: LangueTableauBleo[];
+  podz: PodzTableauBleo[];
+}
+
+export async function lireTableauBleo(jours = 21): Promise<TableauBleo> {
+  const { data, error } = await supabase.rpc("bleo_tableau", { p_jours: jours });
+  if (error) throw error;
+  return data as TableauBleo;
+}

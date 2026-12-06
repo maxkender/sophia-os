@@ -16,7 +16,13 @@
   "ro": "Abilități 10/10 care te transformă într-un geniu",
   "cs": "Dovednosti 10/10, které z tebe udělají génia",
   "hu": "10/10-es készségek, amiktől zseni leszel",
-  "sr": "Veštine 10/10 koje te pretvaraju u genija"
+  "sr": "Veštine 10/10 koje te pretvaraju u genija",
+  "es-419": "Habilidades 10/10 que te convierten en un genio",
+  "pl": "Umiejętności 10/10, które zrobią z ciebie geniusza",
+  "sk": "Zručnosti 10/10, ktoré z teba urobia génia",
+  "hr": "Vještine 10/10 koje te pretvaraju u genija",
+  "fi": "10/10-taidot, jotka tekevät sinusta neron",
+  "lv": "Prasmes 10/10, kas tevi pārvērš par ģēniju"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te transforment en génie #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -28,13 +34,19 @@
   "ro": "Abilități 10/10 care te transformă într-un geniu #invatapetiktok #dezvoltarepersonala #abilitati",
   "cs": "Dovednosti 10/10, které z tebe udělají génia #učímesenatiktoku #osobnírozvoj #dovednosti",
   "hu": "10/10-es készségek, amiktől zseni leszel #tanuljtiktokon #önfejlesztés #készségek",
-  "sr": "Veštine 10/10 koje te pretvaraju u genija #učinatiktoku #samorazvoj #veštine"
+  "sr": "Veštine 10/10 koje te pretvaraju u genija #učinatiktoku #samorazvoj #veštine",
+  "es-419": "Habilidades 10/10 que te convierten en un genio #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, które zrobią z ciebie geniusza #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré z teba urobia génia #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje te pretvaraju u genija #učinatiktoku #osobnirazvoj #vještine",
+  "fi": "10/10-taidot, jotka tekevät sinusta neron #opitiktokissa #itsensäkehittäminen #taidot",
+  "lv": "Prasmes 10/10, kas tevi pārvērš par ģēniju #mācītiestiktokā #pašattīstība #prasmes"
  },
  "musique": {
   "titre": "original sound - T07",
   "url": "https://www.tiktok.com/music/original-sound-7690376253924231949"
  },
- "notes": "Remake de son post à 5,3 k (03/11, « Compétences 10/10 qui te transforme en génie ») : sa couverture brun/noir à ses tailles relevées (127/91/123/182), « TRAMSFORME » corrigé en « TRANSFORMENT ». Ses 3 compétences dans son ordre et ses couleurs, titres sur 3 lignes à ses tailles (calcul mental, apprendre comme une machine, négocier tout ce que tu veux, « TOUS CE QUE » corrigé), sans ligne de temps comme les siennes ; 2 ajoutées dans son esprit : résoudre un Rubik's cube (orange), lire une partition (bleu). D'autres vraies vidéos que les siennes (LesCoursSimples, Major Prépa, Laetitia Valstar), natives dans chaque langue. Ses « e-books » retirés ; Sophia en étape 4 sur 7 (cta C : « MUSCLER / SON ESPRIT »).",
+ "notes": "Remake de son post à 5,3 k (03/11, « Compétences 10/10 qui te transforme en génie ») : sa couverture brun/noir à ses tailles relevées (127/91/123/182), « TRAMSFORME » corrigé en « TRANSFORMENT ». Ses 3 compétences dans son ordre et ses couleurs, titres sur 3 lignes à ses tailles (calcul mental, apprendre comme une machine, négocier tout ce que tu veux, « TOUS CE QUE » corrigé), sans ligne de temps comme les siennes ; 2 ajoutées dans son esprit : résoudre un Rubik's cube (orange), lire une partition (bleu). D'autres vraies vidéos que les siennes (LesCoursSimples, Major Prépa, Laetitia Valstar), natives dans chaque langue. Ses « e-books » retirés ; Sophia en étape 4 sur 7 (cta C : « MUSCLER / SON ESPRIT »). Decks es-419, fi, hr, lv, pl, sk ajoutés le 06/12 (titre et couverture de sg-041, cta C). lv : calcul mental → « apprendre les maths sans stress » (Ernesta Metode), apprendre comme une machine → stratégie aux échecs (Fédération lettone), négocier → construire un discours convaincant (Runas skola), faute de vidéos lettones ; fi : négocier illustré par une simulation de négociation salariale (Juura) ; sk : calcul mental par la multiplication par 11, négociation par Family Business (27 vues).",
  "slides": [
   {
    "type": "couverture",
@@ -273,6 +285,150 @@
      },
      {
       "t": "U GENIJA",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "QUE TE",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "CONVIERTEN EN",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "UN GENIO",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "KTÓRE ZROBIĄ",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "Z CIEBIE",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "GENIUSZA",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "KTORÉ Z TEBA",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "UROBIA",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "GÉNIA",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "KOJE TE",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "PRETVARAJU",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "U GENIJA",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "JOTKA TEKEVÄT",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "SINUSTA",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "NERON",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "KAS TEVI",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "PĀRVĒRŠ PAR",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "ĢĒNIJU",
       "couleur": "noir",
       "cap": 182
      }
@@ -529,6 +685,132 @@
      "date": "pre 15 godina",
      "duree": "1:06",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "SER EL",
+     [
+      {
+       "t": "MEJOR EN",
+       "couleur": "#c04848"
+      }
+     ],
+     "CÁLCULO MENTAL"
+    ],
+    "video": {
+     "id": "L7iRlOnEdZc",
+     "titre": "Calcula Más Rápido que una Calculadora 🧮",
+     "chaine": "Matemáticas con Juan",
+     "vues": "1.8 M de vistas",
+     "date": "hace 1 año",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "BĄDŹ",
+     [
+      {
+       "t": "NAJLEPSZY W",
+       "couleur": "#c04848"
+      }
+     ],
+     "LICZENIU W PAMIĘCI"
+    ],
+    "video": {
+     "id": "mYo5TYLanLI",
+     "titre": "Matematyczne triki, których nie nauczą Cię w szkole!",
+     "chaine": "iWiesz",
+     "vues": "59 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nZw5WcJ7hb9WcclwQAh7s5RBWjkykOCJzwDF9ARC5P5w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "BUĎ",
+     [
+      {
+       "t": "NAJLEPŠÍ V",
+       "couleur": "#c04848"
+      }
+     ],
+     "POČÍTANÍ ZPAMÄTI"
+    ],
+    "video": {
+     "id": "X1Hw-u0vgws",
+     "titre": "Násobenie 2-ciferných čísel číslom 11",
+     "chaine": "Rudolf Zrebny",
+     "vues": "505 zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "1:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOjeshHGtcp02i_t2PD7Hs2xvdBL3ptfptd7uFoWBokAc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "BUDI",
+     [
+      {
+       "t": "NAJBOLJI U",
+       "couleur": "#c04848"
+      }
+     ],
+     "RAČUNANJU NAPAMET"
+    ],
+    "video": {
+     "id": "-_3guDfAIcM",
+     "titre": "VEDSKA MATEMATIKA - Trikovi za brže računanje",
+     "chaine": "Toni Milun",
+     "vues": "3 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "0:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_khpnaLOfoFxW_sY5i-yZj0G_TQVCy7JDxtJxkRpN2cj2A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OLE",
+     [
+      {
+       "t": "PARAS",
+       "couleur": "#c04848"
+      }
+     ],
+     "PÄÄSSÄLASKUSSA"
+    ],
+    "video": {
+     "id": "DK5IYRvvBGs",
+     "titre": "Desimaalien kertolasku päässä",
+     "chaine": "Yommat!",
+     "vues": "15 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_llccKjcqAbfTHarL4sJaiiUH7-tbfFRSVXxRsB3VFhdw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCIES",
+     [
+      {
+       "t": "MATEMĀTIKU",
+       "couleur": "#c04848"
+      }
+     ],
+     "BEZ STRESA"
+    ],
+    "video": {
+     "id": "d6sBxtRScgc",
+     "titre": "Kā iemācīties matemātiku, ja nesanāk? | Tiešraides Momenti",
+     "chaine": "Ernesta Metode",
+     "vues": "711 skatījumu",
+     "date": "pirms 2 mēnešiem",
+     "duree": "5:22",
+     "avatar": "https://yt3.ggpht.com/9F9tsUqbCfpjusW-5-_ifI7q4uMVftmDGKpPi6d0iYdhy46OUf3PyfvC6kK2W-5SQYVXZOtyng=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -833,6 +1115,162 @@
      "duree": "39:46",
      "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es-419": {
+    "titre": [
+     [
+      {
+       "t": "APRENDER",
+       "couleur": "#6c5418"
+      }
+     ],
+     "COMO UNA",
+     [
+      {
+       "t": "MÁQUINA",
+       "couleur": "#6c5418"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MLzrI6WYw3I",
+     "titre": "Cómo Memorizar y Aprender más Rápido",
+     "chaine": "La Píldora Mágica",
+     "vues": "2.4 M de vistas",
+     "date": "hace 6 años",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/mbvY1PpASlEGdtBb6rCSXf5WnBQ4DOUG-vdyEKKVvB6zyNbvY0Br9NNpcdbTe0Z9aS0Rx9hg1Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "UCZ SIĘ",
+       "couleur": "#6c5418"
+      }
+     ],
+     "JAK",
+     [
+      {
+       "t": "MASZYNA",
+       "couleur": "#6c5418"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ne5yvGtqYfE",
+     "titre": "Wszystkie TECHNIKI NAUKI, które MUSISZ znać",
+     "chaine": "Michał Kuryłek",
+     "vues": "558 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "13:17",
+     "avatar": "https://yt3.ggpht.com/qOTv6XUoaqAQB3il4x9fLAnG-1Y3XUKiEXNgXpBYKz6zcgZMB31yxZicR0Lt6j6oUr50GDELzA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "UČ SA",
+       "couleur": "#6c5418"
+      }
+     ],
+     "AKO",
+     [
+      {
+       "t": "STROJ",
+       "couleur": "#6c5418"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BXz-cBc_snI",
+     "titre": "Ako sa (efektívne) učiť?",
+     "chaine": "VÚDPaP",
+     "vues": "1 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "27:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBevdHNgBuBoWMMAO4LqX9yHSOxDYNl5Dn9mNGjvKMCzI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "UČI",
+       "couleur": "#6c5418"
+      }
+     ],
+     "KAO",
+     [
+      {
+       "t": "STROJ",
+       "couleur": "#6c5418"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pMh2aXbSZVI",
+     "titre": "NAJVAŽNIJI VIDEO O UČENJU! *faze učenja i kako učiti u kojoj fazi*",
+     "chaine": "Marija Vlahović",
+     "vues": "18 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "13:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k38vQ-I1xRvCXBt3SCyYl_T5GOQOL_36r-gK56eTdgB5I=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "OPI",
+       "couleur": "#6c5418"
+      }
+     ],
+     "KUIN",
+     [
+      {
+       "t": "KONE",
+       "couleur": "#6c5418"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2oZS4RyltA8",
+     "titre": "Opiskele tehokkaammin | Parhaat opiskelutekniikat",
+     "chaine": "Studentti",
+     "vues": "69 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "9:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mW23Qyx-37Qd6GUPi_KxssQjZmGO-NTJ5DtY7VbP66rA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "APGŪSTI",
+       "couleur": "#6c5418"
+      }
+     ],
+     "ŠAHA",
+     [
+      {
+       "t": "STRATĒĢIJU",
+       "couleur": "#6c5418"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cxbmBa2ZpbQ",
+     "titre": "LSSO apmācību cikls (3): šaha stratēģijas iesācējiem.",
+     "chaine": "Latvian Chess Federation",
+     "vues": "1,7 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "1:08:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ln2W_tHuHx1ldKwLMb-KeNmMQ1cKaJSpwPpPtzD0epcQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1046,6 +1484,132 @@
     },
     "sous": [
      "5 min dnevno"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "EJERCITAR",
+     [
+      {
+       "t": "TU MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ĆWICZ",
+     [
+      {
+       "t": "UMYSŁ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "TRÉNUJ",
+     [
+      {
+       "t": "MYSEĽ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "VJEŽBAJ",
+     [
+      {
+       "t": "UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TREENAA",
+     [
+      {
+       "t": "AJATTELUA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "TRENĒ",
+     [
+      {
+       "t": "PRĀTU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
     ]
    }
   },
@@ -1300,6 +1864,132 @@
      "duree": "30:45",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbSBvziAXUfayI9FqrqEhwkd0L3FGZj1opgmliiVmK4CY=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es-419": {
+    "titre": [
+     "NEGOCIAR",
+     [
+      {
+       "t": "TODO LO QUE",
+       "couleur": "#e41818"
+      }
+     ],
+     "QUIERAS"
+    ],
+    "video": {
+     "id": "Ch7Q-0XQ2I0",
+     "titre": "La gente que usa estos 7 poderes, gana una negociación || Cómo negociar bien",
+     "chaine": "Aprendiz Libros",
+     "vues": "406 k vistas",
+     "date": "hace 4 años",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGAeloDkqCu3T9Ci74b3fEah_ObpQREbi_cGvXqxr6ew=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NEGOCJUJ",
+     [
+      {
+       "t": "WSZYSTKO, CO",
+       "couleur": "#e41818"
+      }
+     ],
+     "CHCESZ"
+    ],
+    "video": {
+     "id": "xxtUYUNmfAk",
+     "titre": "Jak negocjować ceny? Czyli cztery strategie negocjacyjne",
+     "chaine": "Łukasz Hodorowicz - Pomagam firmom osiągnąć sukces",
+     "vues": "19 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "14:36",
+     "avatar": "https://yt3.ggpht.com/txiXrf5I3N9YHV3Alu9KshCrP9Y8YDM8r5IrqAz-zEcJmaZNE22dRhOaU6u46OobyRmKsp_Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "VYJEDNAJ SI",
+     [
+      {
+       "t": "VŠETKO, ČO",
+       "couleur": "#e41818"
+      }
+     ],
+     "CHCEŠ"
+    ],
+    "video": {
+     "id": "PrMOFIVbw_c",
+     "titre": "Prečo by ste mali vedieť, ako vyjednávať? | V skratke (Ep. 88)",
+     "chaine": "Family Business",
+     "vues": "27 zhliadnutí",
+     "date": "pred 11 mesiacmi",
+     "duree": "19:19",
+     "avatar": "https://yt3.ggpht.com/WJLMZ2XjFz1GlNukunqzY9jwbec_RKlxCcAvYR9Mkog3amfYzfdklQRxx2By155VWdWrDRUH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PREGOVARAJ",
+     [
+      {
+       "t": "O SVEMU ŠTO",
+       "couleur": "#e41818"
+      }
+     ],
+     "ŽELIŠ"
+    ],
+    "video": {
+     "id": "jckC8NM-abo",
+     "titre": "Najjednostavnija tehnika pregovaranja",
+     "chaine": "Borna Jurišković - Pregovaranje i Prodaja",
+     "vues": "2,8 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "6:28",
+     "avatar": "https://yt3.ggpht.com/OePR3s1fw-dcaDprbDZYBxOws-bEnpLZdsC1PkRCzfs3eHH-y81sB6zBNazUvCSyGk_tOaV4uw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "NEUVOTTELE",
+     [
+      {
+       "t": "MITÄ VAIN",
+       "couleur": "#e41818"
+      }
+     ],
+     "HALUAT"
+    ],
+    "video": {
+     "id": "yAzOE3sBQFA",
+     "titre": "PALKKANEUVOTTELU - simulaatio",
+     "chaine": "Juura",
+     "vues": "385 katselukertaa",
+     "date": "7 kuukautta sitten",
+     "duree": "6:30",
+     "avatar": "https://yt3.ggpht.com/85Njtp1ehBtJ-TR6hKRSzMzWUhoats6UwYDMMTfB0UgtuGCLAh0_5dN6bJtgIzcvoz8UbV3C=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "VEIDO",
+     [
+      {
+       "t": "PĀRLIECINOŠU",
+       "couleur": "#e41818"
+      }
+     ],
+     "RUNU"
+    ],
+    "video": {
+     "id": "0D40T7TkpVo",
+     "titre": "Veidojiet publiskās runas tikai šādi",
+     "chaine": "Runas skola",
+     "vues": "1 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "9:31",
+     "avatar": "https://yt3.ggpht.com/_iIzRgqD-Imyrgzvn1A1yuy4aXoGJ5dvaWaIXqEr5dEY6nbqLihbDMh-jUgI-HXC-GVOBqjZIA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1503,6 +2193,126 @@
      "duree": "17:42",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1mnnQ2gMKN8yex-GKlxtgg6KSiWowHCtE5xP1Stwg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es-419": {
+    "titre": [
+     "RESOLVER UN",
+     [
+      {
+       "t": "CUBO RUBIK",
+       "couleur": "#e8862a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GyY0OxDk5lI",
+     "titre": "Resolver cubo de Rubik 3x3 (Principiantes) | Rápido y Fácil | EL MEJOR TUTORIAL | Español",
+     "chaine": "Cuby",
+     "vues": "86 M de vistas",
+     "date": "hace 11 años",
+     "duree": "38:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ki1hWmCujGbk4_8wNHIVdZOe9p81HW8rK5uiib7ecptlU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "UŁÓŻ",
+     [
+      {
+       "t": "KOSTKĘ RUBIKA",
+       "couleur": "#e8862a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tBvDk8EA5OE",
+     "titre": "Jak Ułożyć Kostkę Rubika 🚀 Dla Początkujących",
+     "chaine": "modusbeke",
+     "vues": "999 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "6:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3BLBLCAWLDVLb2ZpKVYDsHNSq_a6V0lmJ-Q3s3_-N5B8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "POSKLADAJ",
+     [
+      {
+       "t": "RUBIKOVU KOCKU",
+       "couleur": "#e8862a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0_hQqnoIQPE",
+     "titre": "Skutočne najjednoduchší spôsob ako poskladať rubikovú kocku. pozri popis,druhé video,ako na žltú.",
+     "chaine": "Marek Krajčovič",
+     "vues": "367 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "14:35",
+     "avatar": "https://yt3.ggpht.com/O166dtOHE_WNYxS-9wRa6qfbvLz-VHvaJ8DIiUwKwGCPkH_1Mna9_9pB9Q15sRoCjJewKU7dwQE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "SLOŽI",
+     [
+      {
+       "t": "RUBIKOVU KOCKU",
+       "couleur": "#e8862a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ePVwh2aqVnw",
+     "titre": "Najlakši način kako složiti Rubikovu kocku",
+     "chaine": "Karlito Miskito",
+     "vues": "800 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "24:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lRk5EewEMPadxJSDx4Q3TFjN8f79bZ4hykmqNJy50=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "RATKAISE",
+     [
+      {
+       "t": "RUBIKIN KUUTIO",
+       "couleur": "#e8862a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dNq8GaLAKAs",
+     "titre": "Opi ratkaisemaan Rubikin kuutio 15 minuutissa (Aloittelijan metodi)",
+     "chaine": "Kuutiostore",
+     "vues": "141 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "14:25",
+     "avatar": "https://yt3.ggpht.com/T99m7K_AnKscZ8PTJ1D8dStwnu0Vyoru_nwCLZ65tBimo7B_1L01_lSUTeNQm5IpOIg9Hw3B2q4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "SALIEC",
+     [
+      {
+       "t": "RUBIKA KUBU",
+       "couleur": "#e8862a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fNoHvwE2sMs",
+     "titre": "Kubika rubika pamācība",
+     "chaine": "Kristofers Caune",
+     "vues": "5,3 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "13:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k1fQaUyRqcZSPDaTLznB0ut0ngSJ9kew58cTioG24=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1705,6 +2515,126 @@
      "date": "pre 5 godina",
      "duree": "26:13",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l7gCzuo8uXd5Zd0WDBpIvj3A_tS0PBlrB42dstswr3njw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "PARTITURAS",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1tJlggBIWvo",
+     "titre": "Cómo leer partitura fácil y rápido #4 -Obeth Toledo",
+     "chaine": "Obeth Toledo",
+     "vues": "646 k vistas",
+     "date": "hace 7 años",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMfyp7vqjyrSplXE_NI7Wu2qCHIyNhbnJ_Y3WL_tc_3Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "CZYTAJ",
+     [
+      {
+       "t": "NUTY",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MVGUUTTwQhU",
+     "titre": "Jak czytać NUTY - wysokości dźwięków",
+     "chaine": "Szkoła Pianina",
+     "vues": "89 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "4:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_md0zLCWj3l8HaDUpD6B63124E0Y-PLy0ONwjx02Bpz0g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "ČÍTAJ",
+     [
+      {
+       "t": "NOTY",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EJzPubdrpUk",
+     "titre": "Noty - ako ich rýchlo čítať a ako správne sedieť za klavírom",
+     "chaine": "školapremňa",
+     "vues": "6,5 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "12:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1X3cT6L6ZNrOHhTgrLE-MQpz4ywyGR3WwHPCagA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ČITAJ",
+     [
+      {
+       "t": "NOTE",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bng79710caE",
+     "titre": "PODJELA NOTA PO TRAJANJU",
+     "chaine": "Robert Jambrušić",
+     "vues": "11 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/jHd2BeRXkEhHdlO7zcojHP4SlwuPl2v2Ombnm8sVYA2RHuGTmpzQma6fHm41y7oz23PtTnywjA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "LUE",
+     [
+      {
+       "t": "NUOTTEJA",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nxwR6lJu3HA",
+     "titre": "Kuinka Nuotteja Luetaan?",
+     "chaine": "Hanna-Mari Piano",
+     "vues": "9,7 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/1LWU7bbTQplxJUkmTwCu2nU6-WXuV9dIJO65O_i9PjeuaJH0NF1OJUQwfq0s8bWbGeSdeSIScg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "LASI",
+     [
+      {
+       "t": "NOTIS",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cF4ShZ_jCJI",
+     "titre": "Kā iemācīties notis?",
+     "chaine": "Kristīnes Mūzikas ābece",
+     "vues": "2,3 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "6:28",
+     "avatar": "https://yt3.ggpht.com/TiXUkhzzh6DivYJfNVqWoPNOEE75TSfIS1TnwiqVzBpU9xvWBl5k4hB--qYHexTm93zZkv87-Q=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

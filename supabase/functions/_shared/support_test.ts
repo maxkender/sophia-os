@@ -1,6 +1,8 @@
 import { assert, assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
 
 import {
+  comptesCoupes,
+  contexteTexte,
   depuisAideSlack,
   ficheTexte,
   libelleCategorie,
@@ -123,4 +125,34 @@ Deno.test("0673 : contexte coupé, verdict lu (et refusé s'il est invalide)", a
   assertEquals(lireVerdict('{"verdict":"peut-etre","phrase":"x"}'), null);
   assertEquals(lireVerdict('{"verdict":"incertain","phrase":""}'), null);
   assertStringIncludes(promptVerdict({ categorie: "paiement", texte: "not paid", fiche: "F", contexte: "C" }), "Jamais d'invention");
+});
+
+Deno.test("0966 : les tâches Mellow et les paquets Ruul passent avant les messages (une coupe ne les perd pas)", async () => {
+  const { contexteTexte } = await import("./support.ts");
+  const t = contexteTexte({
+    messages_upwork: [{ texte: "x".repeat(400) }],
+    ruul_lot_envois: [{ semaine: "2026-11-23", statut_ruul: "PARTIALLY_PAID" }],
+    mellow_taches: [{ semaine: "2026-11-30", statut: "payee", montant: 25 }],
+    paie_semaines: [{ semaine: "2026-11-30" }],
+  }, 380);
+  assertStringIncludes(t, "\"mellow_taches\"");
+  assertStringIncludes(t, "PARTIALLY_PAID");
+  assert(t.indexOf("mellow_taches") < t.indexOf("ruul_lot_envois"));
+  assert(t.indexOf("ruul_lot_envois") < t.indexOf("messages_upwork"));
+  assert(t.length <= 381);
+});
+
+Deno.test("comptesCoupes : le shadowban du samedi arrive au bot avec sa raison, « keep » n'y est pas", () => {
+  const c = comptesCoupes([
+    { handle: "compte.test1", decision_max: null, decision_proposee: "kill_pay", raison: "Shadowban : 4 derniers posts sous 100 vues", execute_at: "2026-12-05T17:00:32Z" },
+    { handle: "compte.test2", decision_max: null, decision_proposee: "keep", raison: "Ventre mou", execute_at: "2026-12-05T17:00:32Z" },
+    { handle: "compte.test3", decision_max: "kill_np", decision_proposee: "kill_pay", raison: "Aucun post", execute_at: "2026-11-28T17:00:00Z" },
+  ]);
+  assertEquals(c.length, 2);
+  assertEquals(c[0], { compte: "compte.test1", le: "2026-12-05", decision: "compte arrêté ; ses posts déjà faits sont payés normalement", raison: "Shadowban : 4 derniers posts sous 100 vues" });
+  assertEquals(c[1].decision, "compte arrêté, sans paie pour ce compte cette semaine");
+  assertStringIncludes(contexteTexte({ comptes_coupes: c }), "Shadowban");
+  assertEquals(comptesCoupes(null), []);
+  // Un compte réactivé depuis n'est plus coupé.
+  assertEquals(comptesCoupes([{ handle: "compte.test4", decision_max: null, decision_proposee: "kill_pay", raison: "Shadowban", execute_at: "2026-12-05T17:00:32Z", reactive: true }]), []);
 });

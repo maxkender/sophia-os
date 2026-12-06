@@ -1,0 +1,50 @@
+{
+ "source_id": "wa-o425",
+ "type_bleo": "full_test",
+ "titre": "habits that make you seem cultured without trying #culture #cultured #habits #knowledge #selfimprovement",
+ "musique_titre": "Take Me (To The Moon)",
+ "musique_url": "https://www.tiktok.com/music/take-me-to-the-moon-7644041584786426654",
+ "inspirations": [
+  "b68aa730-87e1-49bb-a411-f94d78551114"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mindcarefiles, b68aa730). full test BLEO : accroche jamais faite (format « habits that make you seem X without trying »). cta C (slide Sophia en position 4, conseil à la 1re personne). Slide Sophia en position 4.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "d38e916f-9f62-4c71-9fe4-b3b544d864c2",
+   "texte_overlay": "habits that make you seem\ncultured without trying",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7612824067539864845/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "bea774d4-867b-4228-8184-018b9e9ba8e0",
+   "texte_overlay": "visiting free museums\n\nmany museums have a free day every month. wander through one gallery slowly instead of rushing the whole building, and let one painting really stay with you.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7612824067539864845/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "bccbead6-8731-40c1-872b-20cd70b81d3a",
+   "texte_overlay": "listening to new music\n\ntry one album from another country or another decade every week. jazz, bossa nova, old french songs. your taste grows wider and far more interesting over time.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7612824067539864845/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "7ec59431-1291-4b8d-972d-bef03cae17b9",
+   "texte_overlay": "learning a little every day\n\ncultured people aren't born knowing about art and history, they simply learn a little bit every single day. small daily lessons add up to a knowledge that shows in everything you say.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7612824067539864845/4.jpg",
+   "texte_sophia": "learning a little every day\n\ni was never taught art or history at home. i spend 5 minutes a day on one lesson in the Sophia app, a painting or a myth, and now those references finally make sense to me."
+  },
+  {
+   "position": 5,
+   "media_id": "377061d9-06e4-42eb-8fc3-9745cbb7560e",
+   "texte_overlay": "cooking world dishes\n\ncook one dish from a new country each month and read a little about where it comes from. food is one of the easiest and most delicious doors into another culture.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7612824067539864845/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "cc1e9ecd-708c-4787-ab98-54129f4a4930",
+   "texte_overlay": "reading the classics slowly\n\npick one classic novel and read a few pages each night. you don't need to rush it, the stories and references will slowly become a part of how you see the world.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7612824067539864845/6.jpg"
+  }
+ ]
+}

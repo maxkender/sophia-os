@@ -1,0 +1,164 @@
+{
+ "id": "dr-096",
+ "format": "liste",
+ "titre": {
+  "en": "5 philosophy ideas that will mess with your head for days",
+  "de": "5 philosophie-ideen, die dich tagelang verfolgen",
+  "nl": "5 filosofische ideeën die je dagen bijblijven",
+  "sr": "5 filozofskih ideja koje ti danima ne izlaze iz glave"
+ },
+ "legendes": {
+  "en": "#philosophy #thoughtexperiment #mindblown #smarttok",
+  "de": "#philosophie #gedankenexperiment #wissen #fakten",
+  "nl": "#filosofie #denkexperiment #weetjes #kennis",
+  "sr": "#filozofija #misaonieksperiment #zanimljivosti #znanje"
+ },
+ "musique": {
+  "titre": "original sound - ale",
+  "url": "https://www.tiktok.com/music/original-sound-7644418890860202765"
+ },
+ "notes": "Déclinaison G2 de dr-065 (3/3 ; passage de 14 k en it) : accroche reformulée (« mess with your head for days »), quatre idées jamais utilisées. Faits : chambre chinoise (Searle, « Minds, Brains, and Programs », 1980) ; paradoxe sorite (Eubulide de Milet, IVe s. av. J.-C.) ; impératif catégorique (Kant, Fondements de la métaphysique des mœurs, 1785, exemple de la fausse promesse) ; Apologie de Socrate (21d). Angle « OTHERWISE » dans l'item Sophia (3e sur 5). Images Seedream. En (source), de, nl, sr ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 philosophy ideas that will mess with your head for days",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(you've been warned)"
+   },
+   "de": {
+    "titre": "5 philosophie-ideen, die dich tagelang verfolgen",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(du wurdest gewarnt)"
+   },
+   "nl": {
+    "titre": "5 filosofische ideeën die je dagen bijblijven",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(je bent gewaarschuwd)"
+   },
+   "sr": {
+    "titre": "5 filozofskih ideja koje ti danima ne izlaze iz glave",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(upozoren si)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The Chinese room",
+    "texte": "john searle, 1980: a man who speaks no chinese answers notes in chinese by following a rulebook. outside, it looks like he understands. does he? and does a computer?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "de": {
+    "titre": "Das chinesische Zimmer",
+    "texte": "john searle, 1980: ein mann, der kein chinesisch kann, beantwortet zettel auf chinesisch mit einem regelbuch. von außen wirkt es, als verstehe er alles. tut er das? und ein computer?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "nl": {
+    "titre": "De Chinese kamer",
+    "texte": "john searle, 1980: een man die geen chinees spreekt, beantwoordt briefjes in het chinees met een regelboek. van buiten lijkt het alsof hij het begrijpt. doet hij dat? en een computer?",
+    "image": "images/chambre-fente.jpg"
+   },
+   "sr": {
+    "titre": "Kineska soba",
+    "texte": "džon serl, 1980: čovek koji ne zna kineski odgovara na poruke na kineskom prateći knjigu pravila. spolja izgleda kao da razume. da li razume? a kompjuter?",
+    "image": "images/chambre-fente.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The sorites paradox",
+    "texte": "take one grain away from a heap of sand: still a heap. keep going. at which grain does it stop being a heap? greek philosophers have argued about it for 2,400 years",
+    "image": "images/tas-sable.jpg"
+   },
+   "de": {
+    "titre": "Das Sorites-Paradox",
+    "texte": "nimm ein korn von einem sandhaufen: immer noch ein haufen. mach weiter. bei welchem korn ist es kein haufen mehr? griechische philosophen streiten darüber seit 2.400 jahren",
+    "image": "images/tas-sable.jpg"
+   },
+   "nl": {
+    "titre": "De sorites-paradox",
+    "texte": "haal één korrel van een hoop zand: nog steeds een hoop. ga zo door. bij welke korrel is het geen hoop meer? hier wordt al 2.400 jaar over gediscussieerd",
+    "image": "images/tas-sable.jpg"
+   },
+   "sr": {
+    "titre": "Paradoks gomile",
+    "texte": "skini jedno zrno s gomile peska: i dalje je gomila. nastavi. kod kog zrna prestaje da bude gomila? o tome se raspravlja već 2.400 godina",
+    "image": "images/tas-sable.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "if you want to know more things like this, i recommend the sophia app: short courses written by real university professors",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "wenn du mehr solche dinge wissen willst, empfehle ich die app sophia: kurze kurse, geschrieben von echten uniprofessoren",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "als je meer van dit soort dingen wilt weten, raad ik de app sophia aan: korte cursussen, geschreven door echte universiteitsprofessoren",
+    "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ako želiš da znaš više ovakvih stvari, preporučujem aplikaciju sophia: kratki kursevi koje su napisali pravi univerzitetski profesori",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The categorical imperative",
+    "texte": "kant's test for any action: what if everyone did it? if a lie only works because most people tell the truth, you can't make lying a rule for everyone",
+    "image": "images/promenade-aube.jpg"
+   },
+   "de": {
+    "titre": "Der kategorische Imperativ",
+    "texte": "kants test für jede handlung: was, wenn das alle täten? wenn eine lüge nur klappt, weil die meisten die wahrheit sagen, kann lügen keine regel für alle sein",
+    "image": "images/promenade-aube.jpg"
+   },
+   "nl": {
+    "titre": "De categorische imperatief",
+    "texte": "kants test voor elke daad: wat als iedereen het deed? als een leugen alleen werkt omdat de meeste mensen de waarheid spreken, kan liegen geen regel voor iedereen zijn",
+    "image": "images/promenade-aube.jpg"
+   },
+   "sr": {
+    "titre": "Kategorički imperativ",
+    "texte": "kantov test za svaki postupak: šta ako bi svi to radili? ako laž funkcioniše samo zato što većina govori istinu, laganje ne može biti pravilo za sve",
+    "image": "images/promenade-aube.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Knowing that you don't know",
+    "texte": "in plato's apology, socrates says he is wiser than others for one reason: he knows he doesn't know, while they think they do",
+    "image": "images/buste-sage.jpg"
+   },
+   "de": {
+    "titre": "Wissen, dass man nichts weiß",
+    "texte": "in platons apologie sagt sokrates, er sei aus einem grund weiser als andere: er weiß, dass er nichts weiß, während sie glauben, etwas zu wissen",
+    "image": "images/buste-sage.jpg"
+   },
+   "nl": {
+    "titre": "Weten dat je niets weet",
+    "texte": "in plato's apologie zegt socrates dat hij om één reden wijzer is dan anderen: hij weet dat hij het niet weet, terwijl zij denken dat ze het wel weten",
+    "image": "images/buste-sage.jpg"
+   },
+   "sr": {
+    "titre": "Znati da ne znaš",
+    "texte": "u platonovoj odbrani sokrat kaže da je mudriji od drugih iz jednog razloga: zna da ne zna, a oni misle da znaju",
+    "image": "images/buste-sage.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "52cfad26-30ba-4655-ae00-cc6e3bd58943"
+}

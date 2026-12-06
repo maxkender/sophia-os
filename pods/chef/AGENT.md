@@ -218,6 +218,29 @@ vaut `true` (bascule le dimanche 1/11 au soir : les routines du lundi 2/11 sont 
   puis `• Familles : <n> closes cette nuit, <n> générations 2 ouvertes`.
 - **La règle 8** (objectif 30 %) ne monte pas le rythme d'un podz de la
   voie 1 : seul `bleo_rythme_resultats()` le fait (0716).
+- **BLEO V2 (depuis le 5/12, 0976 ; décidé par Max)**, pour les podz de la
+  voie 1 des labels mixtes (smart_girl, alpha_male, beau_smart_girl,
+  alpha_yellow, rh, clean_study, weird_alpha, adhd, art_histoire) :
+  - **Full tests : un quota par jour**, de 0 à 3, lu chaque matin :
+    `select pod, full_tests_quota, quota_raison from bleo_jauge where full_tests_quota is not null order by pod;`
+    (1 quand aucun passage de test du podz n'a fait 10 k en 21 jours, 3 quand
+    3 % ou plus en font ; 0 ou 1 quand les imports remplissent la file à
+    juger). Le guichet refuse le full test de trop (`quota_full_tests`) : le
+    podz dépose une déclinaison à la place. Les labels 100 % podz gardent la
+    jauge, au plus une livraison sur trois en full test.
+  - **Déclinaisons : seulement les familles qui ont fait 10 k** (refus
+    `famille_sans_10k`), et une génération 2 seulement depuis une génération 1
+    qui a fait 10 k (`parent_sans_10k`). Ces refus sont normaux.
+  - **Le rythme ne monte plus.** `bleo_rythme_resultats()` ne propose que des
+    baisses (hausse gelée : `reglages.bleo.podz.rythme_resultats.hausse_gelee`),
+    et les règles 2, 6 et 8 ne montent plus le rythme de ces podz : un compte
+    à court de posts neufs, dis-le dans la ligne « Stock » sans toucher au
+    rythme. Rythmes posés le 5/12 : smart-girl 20, alpha-male 18, rh 6,
+    clean-study 4, adhd 3, originaux (weird_alpha) 5 ; beau-smart-girl 9,
+    alpha-yellow 9 et arthistoire 5 inchangés.
+  - **Le point** : leur ligne BLEO donne le quota et sa raison :
+    `• BLEO : <podz> · quota <q> full test(s) (<raison>) · <n> familles à 10 k en boîte · hier <f> full test(s), <d> déclinaison(s)`.
+  - Le détail et les chiffres : `analyse/rapports/2026-12-05-bleo-v2.md`.
 
 ## Le point du matin
 

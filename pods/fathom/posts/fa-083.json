@@ -1,0 +1,109 @@
+{
+ "id": "fa-083",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Winter Skills Worth Learning"
+ },
+ "legendes": {
+  "en": "3 Winter Skills Worth Learning #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7513258213266279199"
+ },
+ "notes": "cta A, Sophia en 2e étape. Full test (quota BLEO V2 du 06/12) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : ice skate, ski on your first day, drive safely on snow. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 WINTER SKILLS",
+       "bronze": true
+      }
+     ],
+     "WORTH",
+     [
+      {
+       "t": "LEARNING",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "ICE",
+     "SKATE"
+    ],
+    "video": {
+     "id": "rv-mHUQG6lg",
+     "titre": "BEST VIDEO FOR ICE SKATING BEGINNERS! || HOW TO ICE SKATE | Coach Michelle Hong",
+     "chaine": "Coach Michelle Hong",
+     "vues": "2.1M views",
+     "date": "7 years ago",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/7pjwAk3bRQ5BRPfANB7Vy3h6IalxbwfQiUJWjjMYTBW8l5Ucq2WJcrid5mcJLxxfT8RnkwsbDQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "NEW EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SKI ON YOUR",
+     "FIRST DAY"
+    ],
+    "video": {
+     "id": "n-UBie4Ioqo",
+     "titre": "How to Ski - What you need to know for your first day | REI",
+     "chaine": "REI",
+     "vues": "3.4M views",
+     "date": "7 years ago",
+     "duree": "9:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUHsFlWaQfLNKhYHZLgGcKJi5KSUr85H6SVO7smUbsrng=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DRIVE SAFELY",
+     "ON SNOW"
+    ],
+    "video": {
+     "id": "7t_sYFBYCKs",
+     "titre": "Everything You Need To Know About Driving In The Snow",
+     "chaine": "Engineering Explained",
+     "vues": "1.5M views",
+     "date": "8 years ago",
+     "duree": "5:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mFX9zV-Eb4C0r8is3Gu7UpwPFm1vH1bbQT72Rv-rme7Po=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

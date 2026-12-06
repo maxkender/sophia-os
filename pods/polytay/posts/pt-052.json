@@ -1,0 +1,710 @@
+{
+ "id": "pt-052",
+ "source": null,
+ "titre": {
+  "en": "skills to learn in your early twenties that last a lifetime",
+  "fr": "des compétences à apprendre au début de la vingtaine qui servent toute la vie",
+  "es": "habilidades para aprender a los veintipocos que duran toda la vida",
+  "es-419": "habilidades para aprender a los veintitantos que duran toda la vida",
+  "it": "competenze da imparare a vent'anni che durano tutta la vita",
+  "tr": "yirmili yaşlarının başında öğrenip ömür boyu kullanacağın beceriler",
+  "pt-BR": "habilidades pra aprender no começo dos vinte que duram a vida toda",
+  "sl": "veščine, ki se jih naučiš pri dvajsetih in ti ostanejo za vse življenje",
+  "de": "fähigkeiten, die du mit anfang zwanzig lernst und dein leben lang behältst",
+  "sk": "zručnosti, ktoré sa naučíš na začiatku dvadsiatky a vydržia celý život",
+  "sv": "färdigheter att lära sig i början av tjugoårsåldern som håller hela livet",
+  "hu": "készségek, amiket húszas éveid elején tanulsz meg, és egy életre szólnak",
+  "sr": "veštine koje naučiš na početku dvadesetih i traju ceo život"
+ },
+ "legendes": {
+  "en": "learn them once in your twenties, keep them forever. which one is yours? <3 #girlblogger #selfimprovement #learning #thatgirl #booktok",
+  "fr": "apprises une fois à vingt ans, gardées pour toujours. laquelle est la tienne ? <3 #girlblogger #developpementpersonnel #apprendre #thatgirl #booktok",
+  "es": "apréndelas una vez a los veinte y guárdalas para siempre. ¿cuál es la tuya? <3 #girlblogger #desarrollopersonal #aprender #thatgirl #booktok",
+  "es-419": "apréndelas una vez a los veinte y quédatelas para siempre. ¿cuál es la tuya? <3 #girlblogger #desarrollopersonal #aprender #thatgirl #booktok",
+  "it": "imparate una volta a vent'anni, tenute per sempre. qual è la tua? <3 #girlblogger #crescitapersonale #imparare #thatgirl #booktok",
+  "tr": "yirmilerinde bir kez öğren, sonsuza dek kalsın. seninki hangisi? <3 #girlblogger #kişiselgelişim #öğrenmek #thatgirl #booktok",
+  "pt-BR": "aprende uma vez aos vinte e guarda pra sempre. qual é a sua? <3 #girlblogger #autodesenvolvimento #aprender #thatgirl #booktok",
+  "sl": "enkrat se jih naučiš pri dvajsetih, ostanejo za vedno. katera je tvoja? <3 #girlblogger #osebnirazvoj #učenje #thatgirl #booktok",
+  "de": "einmal mit zwanzig gelernt, für immer behalten. welche ist deine? <3 #girlblogger #selbstverbesserung #lernen #thatgirl #booktok",
+  "sk": "raz sa ich naučíš v dvadsiatke a zostanú navždy. ktorá je tvoja? <3 #girlblogger #osobnyrozvoj #ucenie #thatgirl #booktok",
+  "sv": "lär dig dem en gång i tjugoårsåldern och behåll dem för alltid. vilken är din? <3 #girlblogger #självutveckling #lärande #thatgirl #booktok",
+  "hu": "egyszer tanulod meg húszévesen, és örökre megmarad. melyik a tiéd? <3 #girlblogger #önfejlesztés #tanulás #thatgirl #booktok",
+  "sr": "jednom ih naučiš u dvadesetim i zauvek ostaju. koja je tvoja? <3 #girlblogger #licnirazvoj #ucenje #thatgirl #booktok"
+ },
+ "musique": {
+  "titre": "bleu de nuit",
+  "url": "https://www.tiktok.com/music/bleu-de-nuit-7617883902271457297"
+ },
+ "notes": "Déclinaison G2 (BLEO, 06/12) de pt-039 « things to learn before you turn 25 » (G1 gagnante : es-419 10,1 k ; pt-BR 2,9 k r 6,24) : même promesse (apprendre jeune ce qui sert toute la vie), autres mots. Faits : Napoléon franchissant les Alpes de David (vers 1801), il a en réalité traversé à dos de mule (vrai) ; les arbres caducs perdent leurs feuilles pour économiser l'eau en hiver (vrai) ; Atkinson Grimshaw a peint les rues de Leeds et Londres au clair de lune dans les années 1880 (vrai). Slide Sophia selon l'angle de placement du label. Photos neuves.",
+ "banque": {
+  "images/banque/couv-bureau-lampe-livres.jpg": "35cf375e-d12d-4304-9751-035c8241352d",
+  "images/banque/couv-jardin-fleurs-peinture.jpg": "6f08019c-1df1-4b68-9e1c-47f8cf946ff7",
+  "images/banque/david-napoleon-alpes.jpg": "07184dfe-d79c-4b05-a710-b10493942e8a",
+  "images/banque/ingres-paolo-francesca.jpg": "04cf0c0d-cff4-4cf4-a8c8-435197e7455d",
+  "images/banque/allee-arbres-soleil.jpg": "167e0038-7e94-4b96-9b11-148595f6c2cc",
+  "images/banque/foret-automne-colline.jpg": "a00bfde7-501c-4bf4-b1d4-18fed9c6bd60",
+  "images/banque/etageres-lampe-nuit.jpg": "52c1d107-099b-4898-940f-8c4073d6efaa",
+  "images/banque/bibliotheque-rayons.jpg": "4cf964d1-c6ab-4c2a-bad1-c5b650070e80",
+  "images/banque/bibliotheque-bois-objets.jpg": "312a65e8-9958-4cc7-a1b2-e0b676c23ca0",
+  "images/banque/grimshaw-rue-lune.jpg": "10fb1a9b-d5cd-46c8-b604-18ffaec67183",
+  "images/banque/promenade-ville-crepuscule.jpg": "10ef8f60-c28c-4575-bcab-6dd2a721b571"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-bureau-lampe-livres.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-jardin-fleurs-peinture.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 530
+   },
+   "en": {
+    "titre": "skills to learn in\nyour early twenties\nthat last\na lifetime"
+   },
+   "fr": {
+    "titre": "des compétences à\napprendre au début\nde la vingtaine qui\nservent toute la vie"
+   },
+   "es": {
+    "titre": "habilidades para\naprender a los\nveintipocos que\nduran toda la vida"
+   },
+   "es-419": {
+    "titre": "habilidades para\naprender a los\nveintitantos que\nduran toda la vida"
+   },
+   "it": {
+    "titre": "competenze da\nimparare a vent'anni\nche durano\ntutta la vita"
+   },
+   "tr": {
+    "titre": "yirmili yaşlarının\nbaşında öğrenip\nömür boyu\nkullanacağın\nbeceriler"
+   },
+   "pt-BR": {
+    "titre": "habilidades pra\naprender no começo\ndos vinte que\nduram a vida toda"
+   },
+   "sl": {
+    "titre": "veščine, ki se jih\nnaučiš pri dvajsetih\nin ti ostanejo za\nvse življenje"
+   },
+   "de": {
+    "titre": "fähigkeiten, die du\nmit anfang zwanzig\nlernst und ein\nleben lang behältst"
+   },
+   "sk": {
+    "titre": "zručnosti, ktoré sa\nnaučíš na začiatku\ndvadsiatky a vydržia\ncelý život"
+   },
+   "sv": {
+    "titre": "färdigheter att lära\nsig i början av\ntjugoårsåldern som\nhåller hela livet"
+   },
+   "hu": {
+    "titre": "készségek, amiket\nhúszas éveid elején\ntanulsz, és egy\néletre szólnak"
+   },
+   "sr": {
+    "titre": "veštine koje\nnaučiš na početku\ndvadesetih i traju\nceo život"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/david-napoleon-alpes.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/ingres-paolo-francesca.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. how to read a painting",
+    "paragraphes": [
+     "Learn to ask what the painter wanted you to believe. in david's napoleon crossing the alps, he rides a rearing horse. in real life, he crossed on a mule.",
+     "Once you see it, every painting becomes a story with a point of view"
+    ]
+   },
+   "fr": {
+    "titre": "1. savoir lire un tableau",
+    "paragraphes": [
+     "Apprends à te demander ce que le peintre voulait te faire croire. dans le bonaparte franchissant les alpes de david, il monte un cheval cabré. en vrai, il a traversé à dos de mule.",
+     "Une fois que tu le vois, chaque tableau devient une histoire avec un point de vue"
+    ]
+   },
+   "es": {
+    "titre": "1. leer un cuadro",
+    "paragraphes": [
+     "Aprende a preguntarte qué quería hacerte creer el pintor. en el napoleón cruzando los alpes de david, monta un caballo encabritado. en la vida real cruzó en mula.",
+     "Cuando lo ves, cada cuadro se vuelve una historia con un punto de vista"
+    ]
+   },
+   "es-419": {
+    "titre": "1. leer un cuadro",
+    "paragraphes": [
+     "Aprende a preguntarte qué quería hacerte creer el pintor. en el napoleón cruzando los alpes de david, monta un caballo encabritado. en la vida real cruzó en mula.",
+     "Cuando lo ves, cada cuadro se vuelve una historia con un punto de vista"
+    ]
+   },
+   "it": {
+    "titre": "1. leggere un quadro",
+    "paragraphes": [
+     "Impara a chiederti cosa voleva farti credere il pittore. nel napoleone che valica le alpi di david, cavalca un cavallo impennato. in realtà passò su un mulo.",
+     "Quando lo vedi, ogni quadro diventa una storia con un punto di vista"
+    ]
+   },
+   "tr": {
+    "titre": "1. bir tabloyu okumak",
+    "paragraphes": [
+     "Ressamın sana neye inanmanı istediğini sormayı öğren. david'in alpleri geçen napolyon'unda şaha kalkmış bir ata biner. gerçekte bir katırla geçti.",
+     "Bunu bir kez görünce her tablo bakış açısı olan bir hikâyeye dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. ler um quadro",
+    "paragraphes": [
+     "Aprenda a se perguntar o que o pintor queria que você acreditasse. no napoleão cruzando os alpes de david, ele monta um cavalo empinado. na vida real, atravessou numa mula.",
+     "Depois que você vê isso, todo quadro vira uma história com ponto de vista"
+    ]
+   },
+   "sl": {
+    "titre": "1. brati sliko",
+    "paragraphes": [
+     "Nauči se vprašati, v kaj te je slikar hotel prepričati. na davidovem napoleonu na prelazu čez alpe jaha konja na zadnjih nogah. v resnici je šel čez na mulu.",
+     "Ko to enkrat vidiš, vsaka slika postane zgodba z zornim kotom"
+    ]
+   },
+   "de": {
+    "titre": "1. ein gemälde lesen",
+    "paragraphes": [
+     "Lern zu fragen, was der maler dich glauben lassen wollte. in davids napoleon beim überschreiten der alpen reitet er ein steigendes pferd. in wahrheit ritt er auf einem maultier.",
+     "Wenn du das einmal siehst, wird jedes bild zur geschichte mit standpunkt"
+    ]
+   },
+   "sk": {
+    "titre": "1. čítať obraz",
+    "paragraphes": [
+     "Nauč sa pýtať, čomu ťa chcel maliar presvedčiť. na davidovom napoleonovi prechádzajúcom alpy jazdí na vzpínajúcom sa koni. v skutočnosti prešiel na mulici.",
+     "Keď to raz uvidíš, každý obraz sa stane príbehom s pohľadom"
+    ]
+   },
+   "sv": {
+    "titre": "1. att läsa en målning",
+    "paragraphes": [
+     "Lär dig fråga vad målaren ville få dig att tro. i davids napoleon korsar alperna rider han en stegrande häst. i verkligheten red han över på en mulåsna.",
+     "När du väl ser det blir varje målning en historia med en synvinkel"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy festmény olvasása",
+    "paragraphes": [
+     "Tanuld meg megkérdezni, mit akart elhitetni veled a festő. david napóleon átkel az alpokon című képén ágaskodó lovon ül. a valóságban öszvéren kelt át.",
+     "Ha egyszer meglátod, minden festmény nézőpontos történet lesz"
+    ]
+   },
+   "sr": {
+    "titre": "1. kako čitati sliku",
+    "paragraphes": [
+     "Nauči da pitaš u šta je slikar hteo da te ubedi. na davidovoj slici napoleon prelazi alpe on jaše konja koji se propinje. u stvarnosti je prešao na mazgi.",
+     "Kad to jednom vidiš, svaka slika postane priča sa tačkom gledišta"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/allee-arbres-soleil.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/foret-automne-colline.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. how to read the seasons",
+    "paragraphes": [
+     "Learn the trees on your street and watch them change. deciduous trees drop their leaves in autumn to save water through winter.",
+     "Every walk turns into a calendar you can read without a phone"
+    ]
+   },
+   "fr": {
+    "titre": "2. savoir lire les saisons",
+    "paragraphes": [
+     "Apprends les arbres de ta rue et regarde-les changer. les arbres à feuilles caduques les perdent en automne pour économiser l'eau en hiver.",
+     "Chaque balade devient un calendrier qu'on lit sans téléphone"
+    ]
+   },
+   "es": {
+    "titre": "2. leer las estaciones",
+    "paragraphes": [
+     "Aprende los árboles de tu calle y míralos cambiar. los árboles de hoja caduca las pierden en otoño para ahorrar agua en invierno.",
+     "Cada paseo se vuelve un calendario que lees sin móvil"
+    ]
+   },
+   "es-419": {
+    "titre": "2. leer las estaciones",
+    "paragraphes": [
+     "Aprende los árboles de tu calle y míralos cambiar. los árboles de hoja caduca las tiran en otoño para ahorrar agua en invierno.",
+     "Cada caminata se vuelve un calendario que lees sin celular"
+    ]
+   },
+   "it": {
+    "titre": "2. leggere le stagioni",
+    "paragraphes": [
+     "Impara gli alberi della tua strada e guardali cambiare. gli alberi a foglia caduca le perdono in autunno per risparmiare acqua d'inverno.",
+     "Ogni passeggiata diventa un calendario che leggi senza telefono"
+    ]
+   },
+   "tr": {
+    "titre": "2. mevsimleri okumak",
+    "paragraphes": [
+     "Sokağındaki ağaçları öğren ve değişmelerini izle. yaprak döken ağaçlar kışın su biriktirmek için yapraklarını sonbaharda döker.",
+     "Her yürüyüş telefonsuz okunan bir takvime dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. ler as estações",
+    "paragraphes": [
+     "Aprenda as árvores da sua rua e veja elas mudarem. as árvores caducifólias perdem as folhas no outono pra economizar água no inverno.",
+     "Toda caminhada vira um calendário que você lê sem celular"
+    ]
+   },
+   "sl": {
+    "titre": "2. brati letne čase",
+    "paragraphes": [
+     "Spoznaj drevesa na svoji ulici in opazuj, kako se spreminjajo. listavci jeseni odvržejo liste, da pozimi varčujejo z vodo.",
+     "Vsak sprehod postane koledar, ki ga bereš brez telefona"
+    ]
+   },
+   "de": {
+    "titre": "2. die jahreszeiten lesen",
+    "paragraphes": [
+     "Lern die bäume deiner straße kennen und sieh ihnen beim wandel zu. laubbäume werfen im herbst ihre blätter ab, um im winter wasser zu sparen.",
+     "Jeder spaziergang wird zum kalender, den du ohne handy liest"
+    ]
+   },
+   "sk": {
+    "titre": "2. čítať ročné obdobia",
+    "paragraphes": [
+     "Spoznaj stromy na svojej ulici a sleduj, ako sa menia. listnaté stromy na jeseň zhadzujú listy, aby v zime šetrili vodu.",
+     "Každá prechádzka sa zmení na kalendár, ktorý čítaš bez telefónu"
+    ]
+   },
+   "sv": {
+    "titre": "2. att läsa årstiderna",
+    "paragraphes": [
+     "Lär dig träden på din gata och se dem förändras. lövträd fäller sina löv på hösten för att spara vatten under vintern.",
+     "Varje promenad blir en kalender du läser utan mobil"
+    ]
+   },
+   "hu": {
+    "titre": "2. az évszakok olvasása",
+    "paragraphes": [
+     "Ismerd meg az utcád fáit, és figyeld, ahogy változnak. a lombhullató fák ősszel elhullajtják leveleiket, hogy télen vizet spóroljanak.",
+     "Minden séta egy telefon nélkül olvasható naptár lesz"
+    ]
+   },
+   "sr": {
+    "titre": "2. kako čitati godišnja doba",
+    "paragraphes": [
+     "Upoznaj drveće u svojoj ulici i gledaj kako se menja. listopadno drveće u jesen odbacuje lišće da bi zimi štedelo vodu.",
+     "Svaka šetnja postane kalendar koji čitaš bez telefona"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/etageres-lampe-nuit.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. know more things",
+    "paragraphes": [
+     "The earlier you start knowing a bit of everything, the easier every conversation gets.",
+     "I read 10 minutes a day on the Sophia app, short courses by real university professors, and I never run out of things to talk about."
+    ]
+   },
+   "fr": {
+    "titre": "3. en savoir plus",
+    "paragraphes": [
+     "Plus tôt tu sais un peu de tout, plus chaque conversation devient facile.",
+     "Je lis 10 minutes par jour sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, et je ne suis jamais à court de sujets."
+    ]
+   },
+   "es": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Cuanto antes sepas un poco de todo, más fácil será cada conversación.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin temas de conversación."
+    ]
+   },
+   "es-419": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Mientras antes sepas un poco de todo, más fácil se vuelve cada plática.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin de qué platicar."
+    ]
+   },
+   "it": {
+    "titre": "3. sapere più cose",
+    "paragraphes": [
+     "Prima inizi a sapere un po' di tutto, più ogni conversazione diventa facile.",
+     "Leggo 10 minuti al giorno sull'app Sophia, brevi corsi di veri professori universitari, e non resto mai senza argomenti."
+    ]
+   },
+   "tr": {
+    "titre": "3. daha çok şey bil",
+    "paragraphes": [
+     "Her şeyden biraz bilmeye ne kadar erken başlarsan, her sohbet o kadar kolaylaşır.",
+     "Her gün Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, ve konuşacak konum hiç bitmiyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. saber mais coisas",
+    "paragraphes": [
+     "Quanto antes você souber um pouco de tudo, mais fácil fica cada conversa.",
+     "Eu leio 10 minutos por dia no app Sophia, cursos curtinhos de professores universitários de verdade, e nunca fico sem assunto."
+    ]
+   },
+   "sl": {
+    "titre": "3. vedi več",
+    "paragraphes": [
+     "Prej ko veš malo o vsem, lažji je vsak pogovor.",
+     "Vsak dan 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, in nikoli mi ne zmanjka tem za pogovor."
+    ]
+   },
+   "de": {
+    "titre": "3. mehr wissen",
+    "paragraphes": [
+     "Je früher du ein bisschen von allem weißt, desto leichter wird jedes gespräch.",
+     "Ich lese jeden tag 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, und mir gehen nie die themen aus."
+    ]
+   },
+   "sk": {
+    "titre": "3. vedieť viac",
+    "paragraphes": [
+     "Čím skôr vieš trochu o všetkom, tým ľahší je každý rozhovor.",
+     "Každý deň čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, a nikdy mi nedôjdu témy na rozhovor."
+    ]
+   },
+   "sv": {
+    "titre": "3. kunna mer",
+    "paragraphes": [
+     "Ju tidigare du kan lite om allt, desto lättare blir varje samtal.",
+     "Jag läser 10 minuter om dagen i Sophia-appen, korta kurser av riktiga universitetsprofessorer, och jag får aldrig slut på saker att prata om."
+    ]
+   },
+   "hu": {
+    "titre": "3. tudj többet",
+    "paragraphes": [
+     "Minél korábban tudsz mindenről egy kicsit, annál könnyebb minden beszélgetés.",
+     "Naponta 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, és sosem fogyok ki a témákból."
+    ]
+   },
+   "sr": {
+    "titre": "3. znaj više",
+    "paragraphes": [
+     "Što ranije znaš pomalo o svemu, lakši je svaki razgovor.",
+     "Svaki dan čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, i nikad mi ne ponestane tema za razgovor."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/bibliotheque-rayons.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/bibliotheque-bois-objets.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. how to keep a reading list",
+    "paragraphes": [
+     "Write every book you finish in one notebook, with one line about what it taught you. start now, not at thirty.",
+     "In ten years you'll have a map of who you became"
+    ]
+   },
+   "fr": {
+    "titre": "4. tenir une liste de lecture",
+    "paragraphes": [
+     "Note chaque livre terminé dans un seul carnet, avec une ligne sur ce qu'il t'a appris. commence maintenant, pas à trente ans.",
+     "Dans dix ans, tu auras la carte de qui tu es devenue"
+    ]
+   },
+   "es": {
+    "titre": "4. llevar una lista de lecturas",
+    "paragraphes": [
+     "Apunta cada libro que termines en un solo cuaderno, con una línea sobre lo que te enseñó. empieza ahora, no a los treinta.",
+     "En diez años tendrás un mapa de quién te volviste"
+    ]
+   },
+   "es-419": {
+    "titre": "4. llevar una lista de lecturas",
+    "paragraphes": [
+     "Anota cada libro que termines en un solo cuaderno, con una línea sobre lo que te enseñó. empieza ya, no a los treinta.",
+     "En diez años vas a tener un mapa de quién te volviste"
+    ]
+   },
+   "it": {
+    "titre": "4. tenere una lista di letture",
+    "paragraphes": [
+     "Scrivi ogni libro finito in un solo quaderno, con una riga su cosa ti ha insegnato. inizia ora, non a trent'anni.",
+     "Tra dieci anni avrai la mappa di chi sei diventata"
+    ]
+   },
+   "tr": {
+    "titre": "4. bir okuma listesi tutmak",
+    "paragraphes": [
+     "Bitirdiğin her kitabı tek bir deftere yaz, sana ne öğrettiğine dair bir satırla. otuzunda değil, şimdi başla.",
+     "On yıl sonra kime dönüştüğünün haritası elinde olur"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. ter uma lista de leitura",
+    "paragraphes": [
+     "Anote cada livro que terminar num único caderno, com uma linha sobre o que ele te ensinou. comece agora, não aos trinta.",
+     "Em dez anos você vai ter o mapa de quem você se tornou"
+    ]
+   },
+   "sl": {
+    "titre": "4. voditi seznam knjig",
+    "paragraphes": [
+     "Vsako prebrano knjigo zapiši v en sam zvezek, z eno vrstico o tem, kaj te je naučila. začni zdaj, ne pri tridesetih.",
+     "Čez deset let boš imela zemljevid tega, kar si postala"
+    ]
+   },
+   "de": {
+    "titre": "4. eine leseliste führen",
+    "paragraphes": [
+     "Schreib jedes fertige buch in ein einziges notizbuch, mit einer zeile darüber, was es dir beigebracht hat. fang jetzt an, nicht mit dreißig.",
+     "In zehn jahren hast du eine landkarte davon, wer du geworden bist"
+    ]
+   },
+   "sk": {
+    "titre": "4. viesť zoznam kníh",
+    "paragraphes": [
+     "Každú dočítanú knihu si zapíš do jedného zošita, s jedným riadkom o tom, čo ťa naučila. začni teraz, nie v tridsiatke.",
+     "O desať rokov budeš mať mapu toho, kým si sa stala"
+    ]
+   },
+   "sv": {
+    "titre": "4. att föra en läslista",
+    "paragraphes": [
+     "Skriv varje bok du läser ut i en enda anteckningsbok, med en rad om vad den lärde dig. börja nu, inte vid trettio.",
+     "Om tio år har du en karta över vem du blev"
+    ]
+   },
+   "hu": {
+    "titre": "4. olvasási lista vezetése",
+    "paragraphes": [
+     "Írj fel minden befejezett könyvet egyetlen füzetbe, egy sorral arról, mit tanított. most kezdd, ne harmincévesen.",
+     "Tíz év múlva térképed lesz arról, kivé lettél"
+    ]
+   },
+   "sr": {
+    "titre": "4. kako voditi listu knjiga",
+    "paragraphes": [
+     "Zapiši svaku pročitanu knjigu u jednu svesku, sa jednim redom o tome šta te je naučila. počni sada, ne u tridesetim.",
+     "Za deset godina imaćeš mapu onoga što si postala"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/grimshaw-rue-lune.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/promenade-ville-crepuscule.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. how to see your city",
+    "paragraphes": [
+     "Learn your city through its old paintings. atkinson grimshaw painted moonlit streets of leeds and london in the 1880s.",
+     "Your evening walk home suddenly looks like a museum wall"
+    ]
+   },
+   "fr": {
+    "titre": "5. savoir voir ta ville",
+    "paragraphes": [
+     "Découvre ta ville à travers ses vieux tableaux. atkinson grimshaw a peint les rues de leeds et de londres au clair de lune dans les années 1880.",
+     "Ton retour du soir ressemble soudain à un mur de musée"
+    ]
+   },
+   "es": {
+    "titre": "5. ver tu ciudad",
+    "paragraphes": [
+     "Conoce tu ciudad a través de sus cuadros antiguos. atkinson grimshaw pintó calles de leeds y londres a la luz de la luna en la década de 1880.",
+     "Tu vuelta a casa de noche de repente parece una pared de museo"
+    ]
+   },
+   "es-419": {
+    "titre": "5. ver tu ciudad",
+    "paragraphes": [
+     "Conoce tu ciudad a través de sus pinturas antiguas. atkinson grimshaw pintó calles de leeds y londres a la luz de la luna en los años 1880.",
+     "Tu regreso a casa de noche de pronto parece una pared de museo"
+    ]
+   },
+   "it": {
+    "titre": "5. vedere la tua città",
+    "paragraphes": [
+     "Scopri la tua città attraverso i suoi vecchi quadri. atkinson grimshaw dipinse strade di leeds e londra al chiaro di luna negli anni '80 dell'ottocento.",
+     "Il ritorno a casa la sera sembra all'improvviso una parete di museo"
+    ]
+   },
+   "tr": {
+    "titre": "5. şehrini görmek",
+    "paragraphes": [
+     "Şehrini eski tablolarıyla tanı. atkinson grimshaw 1880'lerde leeds ve londra sokaklarını ay ışığında resmetti.",
+     "Akşam eve dönüşün birden bir müze duvarına benzer"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. enxergar sua cidade",
+    "paragraphes": [
+     "Conheça sua cidade pelos quadros antigos dela. atkinson grimshaw pintou ruas de leeds e londres sob a lua nos anos 1880.",
+     "Sua volta pra casa à noite de repente parece uma parede de museu"
+    ]
+   },
+   "sl": {
+    "titre": "5. videti svoje mesto",
+    "paragraphes": [
+     "Spoznaj svoje mesto skozi stare slike. atkinson grimshaw je v 1880-ih slikal ulice leedsa in londona v mesečini.",
+     "Tvoja pot domov zvečer naenkrat spominja na muzejsko steno"
+    ]
+   },
+   "de": {
+    "titre": "5. deine stadt sehen",
+    "paragraphes": [
+     "Lern deine stadt über ihre alten gemälde kennen. atkinson grimshaw malte in den 1880ern mondbeschienene straßen in leeds und london.",
+     "Dein heimweg am abend sieht plötzlich aus wie eine museumswand"
+    ]
+   },
+   "sk": {
+    "titre": "5. vidieť svoje mesto",
+    "paragraphes": [
+     "Spoznaj svoje mesto cez jeho staré obrazy. atkinson grimshaw v 80. rokoch 19. storočia maľoval ulice leedsu a londýna v mesačnom svite.",
+     "Tvoja cesta domov večer zrazu vyzerá ako stena múzea"
+    ]
+   },
+   "sv": {
+    "titre": "5. att se din stad",
+    "paragraphes": [
+     "Lär känna din stad genom dess gamla målningar. atkinson grimshaw målade månbelysta gator i leeds och london på 1880-talet.",
+     "Din kvällspromenad hem ser plötsligt ut som en museivägg"
+    ]
+   },
+   "hu": {
+    "titre": "5. a városod meglátása",
+    "paragraphes": [
+     "Ismerd meg a városodat a régi festményein keresztül. atkinson grimshaw az 1880-as években holdfényes leedsi és londoni utcákat festett.",
+     "Az esti hazaút hirtelen olyan, mint egy múzeum fala"
+    ]
+   },
+   "sr": {
+    "titre": "5. kako videti svoj grad",
+    "paragraphes": [
+     "Upoznaj svoj grad kroz njegove stare slike. atkinson grimšo je 1880-ih slikao ulice lidsa i londona pod mesečinom.",
+     "Tvoj večernji povratak kući odjednom liči na zid muzeja"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0ec045c6-6198-441a-ab36-c1947e8fe3b2"
+}

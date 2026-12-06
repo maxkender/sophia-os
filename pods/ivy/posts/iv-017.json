@@ -31,11 +31,83 @@
   "url": "https://www.tiktok.com/music/Ghibli-style-nostalgic-waltz-6817306569852585985"
  },
  "notes": "Accroche neuve « 3 Hobbies que puedes empezar sin gastar nada », au format amarillo de sa famille « 3 Hobbies… » (927,6 k, 439,9 k). Hobbies à nous (dessin, l’art et ses histoires, la bibliothèque), jamais les siens. Artura au point 2, logo au rendu. Fait : Madame X (Madame Pierre Gautreau) de John Singer Sargent (1883–84, Met 12127) fit scandale au Salon de 1884, la bretelle de la robe tombant de l’épaule ; Sargent la repeignit ensuite sur l’épaule (notice du Met). 7 langues traduites à la main (6/12).",
- "oeuvres": {},
+ "oeuvres": {
+  "images/objets/chat-egyptien.png": {
+   "musee": "The Met",
+   "id": "552880",
+   "titre": "Statuette of a cat",
+   "artiste": "",
+   "date": "664–332 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/552880"
+  },
+  "images/objets/theiere.png": {
+   "musee": "The Met",
+   "id": "687439",
+   "titre": "Teapot",
+   "artiste": "Saint-Cloud factory",
+   "date": "ca. 1720–30",
+   "url": "https://www.metmuseum.org/art/collection/search/687439"
+  },
+  "images/objets/instruments-dessin.png": {
+   "musee": "The Met",
+   "id": "198857",
+   "titre": "Pocket set of drawing instruments",
+   "artiste": "Peter Dollond",
+   "date": "ca. 1755–60",
+   "url": "https://www.metmuseum.org/art/collection/search/198857"
+  },
+  "images/objets/crayon.png": {
+   "musee": "The Met",
+   "id": "210039",
+   "titre": "Pencil with eraser and lead holder (part of a set)",
+   "artiste": "S. Mordan & Co., England",
+   "date": "1848–49",
+   "url": "https://www.metmuseum.org/art/collection/search/210039"
+  },
+  "images/oeuvres/madame-x.jpg": {
+   "musee": "The Met",
+   "id": "12127",
+   "titre": "Madame X (Virginie Amélie Avegno Gautreau)",
+   "artiste": "John Singer Sargent",
+   "date": "1883–84",
+   "url": "https://www.metmuseum.org/art/collection/search/12127"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  }
+ },
  "slides": [
   {
    "type": "couverture",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/chat-egyptien.png",
+     "x": 60,
+     "y": -40,
+     "l": 120,
+     "rot": -6
+    },
+    {
+     "image": "images/objets/theiere.png",
+     "x": 720,
+     "y": 1000,
+     "l": 320,
+     "rot": -4
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -113,7 +185,22 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/instruments-dessin.png",
+     "x": 720,
+     "y": 760,
+     "l": 330,
+     "rot": 4
+    },
+    {
+     "image": "images/objets/crayon.png",
+     "x": 720,
+     "y": 620,
+     "l": 330,
+     "rot": -15
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -219,6 +306,13 @@
      "x": 800,
      "y": 540,
      "l": 220
+    },
+    {
+     "image": "images/oeuvres/madame-x.jpg",
+     "x": 800,
+     "y": 800,
+     "l": 220,
+     "rot": 3
     }
    ],
    "deco": [
@@ -239,7 +333,7 @@
     "liste_titre": "Empieza aprendiendo",
     "liste": [
      "Una obra al día en **Artura**",
-     "El escándalo del Salón",
+     "El escándalo",
      "Su historia"
     ]
    },
@@ -283,7 +377,7 @@
     "liste_titre": "Inizia imparando",
     "liste": [
      "Un'opera al giorno su **Artura**",
-     "Lo scandalo del Salon",
+     "Lo scandalo",
      "La sua storia"
     ]
    },
@@ -312,7 +406,22 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/reliure.png",
+     "x": 760,
+     "y": 420,
+     "l": 270,
+     "rot": 5
+    },
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 700,
+     "y": 1060,
+     "l": 340,
+     "rot": -10
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",

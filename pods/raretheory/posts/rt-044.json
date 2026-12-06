@@ -1,0 +1,156 @@
+{
+  "id": "rt-044",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0db06687-ef4f-4ed8-99ea-18723999c9a3",
+  "titre": {
+    "en": "topics that make museums way more interesting"
+  },
+  "legendes": {
+    "en": "most people walk through a museum in an hour and remember nothing. these make every room worth stopping in.\n\npaintings with a story, objects with a past, details to look for, the secrets behind the walls, and museums worth the trip.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/louvre-nuit.jpg": "65a40ede-2f98-446a-acf4-0c263a893ab4",
+    "images/banque/sculpture-cavalier.jpg": "39b40e0d-4465-4c7c-b600-5a83422fcecc"
+  },
+  "notes": "Déclinaison G1 de rt-013 (famille gagnante de la boîte du 06/12 : 5 k vues en italien chez viola.crescita560). Titre du parent MOT POUR MOT, même coupe de couverture. Autres catégories, autres sujets (aucune reprise du parent ni de rt-035), autres photos, autre cta (B, le parent avait A). Aucun nu mis en avant, rien de violent ni de politique (pas de débat de restitution). Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture. Photos : le Louvre et sa pyramide la nuit (65a40ede, silhouettes minuscules), sculpture d'un cavalier ailé dans une salle sombre (39b40e0d, cadrée en haut, sans les visiteurs du bas), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/louvre-nuit.jpg",
+          "cadrage": {
+            "x": 0.45,
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/sculpture-cavalier.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.3
+          }
+        }
+      ],
+      "en": {
+        "titre": "topics that make\nmuseums way more\ninteresting"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Paintings With a Story",
+        "sujets": [
+          "The Hay Wain",
+          "The Fighting Temeraire",
+          "Wanderer above the Sea of Fog",
+          "The Great Wave off Kanagawa",
+          "A Sunday on La Grande Jatte",
+          "The Hunters in the Snow",
+          "Nighthawks",
+          "American Gothic",
+          "The Kiss",
+          "Bal du moulin de la Galette",
+          "Water Lilies",
+          "The Swing"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Objects With a Past",
+        "sujets": [
+          "The Phaistos Disc",
+          "The Terracotta Army",
+          "The Mold Gold Cape",
+          "The Portland Vase",
+          "The Cyrus Cylinder",
+          "The Warka Vase",
+          "The Lion Man",
+          "The Dresden Codex",
+          "The Book of Kells",
+          "The Hope Diamond",
+          "The Cheapside Hoard"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. now i know what to look for before i even get there."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Details to Look For",
+        "sujets": [
+          "Hidden Self-Portraits",
+          "Artists' Signatures",
+          "Pentimenti",
+          "Craquelure",
+          "Underdrawings",
+          "Convex Mirrors",
+          "Painted Flies",
+          "Halos",
+          "Lilies in Annunciations",
+          "Dogs as Symbols of Loyalty",
+          "Vanitas Still Lifes"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Behind the Walls",
+        "sujets": [
+          "Art Restoration",
+          "Provenance Research",
+          "Famous Forgeries",
+          "Han van Meegeren",
+          "X-Rays of Paintings",
+          "Infrared Reflectography",
+          "Museum Storage Rooms",
+          "Why Museums Ban Flash",
+          "Climate Control for Paintings",
+          "The Hermitage Cats"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Museums Worth the Trip",
+        "sujets": [
+          "The Kunsthistorisches Museum",
+          "The Pergamon Museum",
+          "The British Museum",
+          "The Grand Egyptian Museum",
+          "The National Palace Museum",
+          "The National Museum of Anthropology",
+          "The Musée de l'Orangerie",
+          "Tate Modern",
+          "The Belvedere",
+          "The Mauritshuis",
+          "The Museum of Islamic Art in Doha"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and take it to ur next museum day. pick three things from this list and go find them in person.",
+        "gras": "OR.. rush through it in an hour and remember nothing."
+      }
+    }
+  ]
+}

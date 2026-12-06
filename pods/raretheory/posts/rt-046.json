@@ -1,0 +1,150 @@
+{
+  "id": "rt-046",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "bug topics that are lowkey fascinating"
+  },
+  "legendes": {
+    "en": "insects have been on earth way longer than us, and honestly they're better at almost everything.\n\ninsect superpowers, ant societies, bees and wasps, butterflies and moths, and the strangest bugs alive.\n\npick one and look it up. u'll never step on an ant the same way.\n\nsave this for ur next nature walk.\n\n#insects #nature #science #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/papillon-morio.jpg": "143037bf-5ac4-45ce-97b5-0447e61eeb51",
+    "images/banque/magnolia-ciel.jpg": "1f4a5770-bfa4-4daf-8bf3-b4cbfbd6472b"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Insectes et comportements réels, vérifiés ; rien de médical (piqûres, maladies) ni d'effrayant mis en avant. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : papillon morio sur du bois (143037bf), branche de magnolia en fleurs (1f4a5770), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/papillon-morio.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/magnolia-ciel.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.4
+          }
+        }
+      ],
+      "en": {
+        "titre": "bug topics that are\nlowkey fascinating",
+        "sous_titre": "tiny but unreal"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Insect Superpowers",
+        "sujets": [
+          "Ant Strength",
+          "Dragonfly Flight",
+          "Flea Jumps",
+          "Cicada Songs",
+          "Firefly Light",
+          "Water Striders",
+          "Termite Mound Ventilation",
+          "Dung Beetles and the Milky Way",
+          "Stick Insect Camouflage",
+          "Compound Eyes"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ant Societies",
+        "sujets": [
+          "Leafcutter Ants",
+          "Army Ants",
+          "Ant Supercolonies",
+          "Fire Ant Rafts",
+          "Honeypot Ants",
+          "Weaver Ants",
+          "Ants Farming Aphids",
+          "Trap-Jaw Ants",
+          "Ant Bridges",
+          "Ant Pheromone Trails"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i didn't learn this from nature documentaries. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. the science ones are my favorite."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Bees and Wasps",
+        "sujets": [
+          "The Waggle Dance",
+          "Queen Bees",
+          "Bumblebees",
+          "Mason Bees",
+          "Stingless Bees",
+          "How Honey Is Made",
+          "Fig Wasps",
+          "Paper Wasps",
+          "Orchid Bees",
+          "Pollination"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Butterflies and Moths",
+        "sujets": [
+          "Metamorphosis",
+          "The Monarch Migration",
+          "The Atlas Moth",
+          "The Luna Moth",
+          "Hawk Moths",
+          "Peppered Moth Evolution",
+          "Morpho Butterflies",
+          "Butterfly Wing Scales",
+          "Why Moths Fly to Light",
+          "Silk Moths"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Strangest Bugs",
+        "sujets": [
+          "The Orchid Mantis",
+          "The Walking Leaf",
+          "The Goliath Beetle",
+          "The Giant Weta",
+          "The Hercules Beetle",
+          "Treehoppers",
+          "The Glasswing Butterfly",
+          "Jewel Beetles",
+          "Water Boatmen",
+          "Caddisfly Larvae"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. look it up tonight and watch a short video of it in action.",
+        "gras": "OR.. keep thinking bugs are just annoying."
+      }
+    }
+  ]
+}

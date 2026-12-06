@@ -24,8 +24,8 @@ export const TEXTES = {
   /** 7. Message vide ou flou. */
   flou: "What exactly is happening? You can send a screenshot.",
   meme_probleme: "Thanks, we've added you to the same issue. We'll update you there.",
-  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même ou passe par Slack. */
-  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or post your question in Slack in #posting-help. The team will pick it up there.",
+  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même. 05/12 : là où il a écrit, jamais vers Slack. */
+  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or simply reply here. The team will pick it up.",
   /** 8. Le posteur dit que ce n'est pas réglé. */
   rouverte: "Sorry it's still not fixed. The team is looking at it again with everything you sent.",
   /** 7. Le minimum quand l'équipe doit regarder. */
@@ -400,4 +400,13 @@ export function etatDashboardTexte(e: EtatReel | null): string {
     `- paiements : ${e.paie.length ? e.paie.map((p) => `semaine ${p.semaine} ${p.total ?? p.montant ?? 0} $ ${p.paye_at ? "payé" : p.statut ?? ""}`).join(" ; ") : "aucun"}`,
     `- arrêt : ${e.arret ? `${e.arret.source ?? ""} ${e.arret.statut ?? ""} le ${(e.arret.le ?? "").slice(0, 10)} (${e.arret.motif ?? "sans motif"})` : "aucun"}`,
   ].join("\n");
+}
+
+/**
+ * 05/12 (Max) : un AUTRE posteur qui écrit dans le fil Slack d'une demande (« I have the same question ») n'est pas la
+ * suite de cette demande : son message devient sa propre demande (même fil pour la réponse), jamais rattaché au
+ * demandeur. Seul un auteur relié à un posteur différent compte : un auteur inconnu (pas relié) reste la suite du fil.
+ */
+export function estAutrePosteurDuFil(auteurPoster: string | null | undefined, demandePoster: string | null | undefined): boolean {
+  return !!auteurPoster && !!demandePoster && auteurPoster !== demandePoster;
 }

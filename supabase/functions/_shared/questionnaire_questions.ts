@@ -3,7 +3,9 @@
  * CSV), le pop-up et la fonction questionnaire (bonus : questionnaire terminé). Textes en anglais (la source) ;
  * affichés dans la langue du posteur par la traduction (action « textes »). Jamais « bot » ni « AI ».
  * 15/11 (Max) : la première version. 20/11 (Max) : bonus de 5 $, section « Your daily posting routine »,
- * Q13 (scroll) et Q16 (comment) précisées, au moins une capture pour terminer.
+ * Q13 (scroll) et Q16 (comment) précisées, au moins une capture pour terminer. 05/12 (Max, 2e vague) : le montant du
+ * bonus est celui du pop-up du posteur ({montant} : 3 $ pour la 2e vague, 5 $ sinon) ; le pop-up DEMANDE d'abord
+ * s'il veut répondre.
  */
 
 export type TypeQuestion = "choix" | "multi" | "texte" | "long" | "pays" | "capture";
@@ -36,8 +38,24 @@ export interface Section {
 
 export const SLUG_TOP_POSTERS = "top-posters";
 
-/** 20/11 (Max) : le titre du pop-up et la première ligne du questionnaire. */
-export const ACCROCHE_BONUS = "Hey! You'll get a $5 bonus for answering this (about 5 minutes).";
+/** 20/11 (Max) : la première ligne du questionnaire. 05/12 : `{montant}` = le bonus du pop-up du posteur (« $3 »). */
+export const ACCROCHE_BONUS = "Hey! You'll get a {montant} bonus for answering this (about 5 minutes).";
+
+/** 05/12 (Max, 2e vague) : le titre du pop-up, une question d'abord (oui → le questionnaire ; plus tard). */
+export const QUESTION_POPUP = "Would you like to answer a short questionnaire? You'll get {montant} when you finish it.";
+
+/** Le bonus du questionnaire quand le pop-up n'en porte pas (vague 1, questionnaires.bonus). */
+export const BONUS_DEFAUT = 5;
+
+/**
+ * 05/12 : le montant affiché (« $3 », « $2.50 ») ; repli sur le bonus par défaut si la valeur est absente ou
+ * invalide (jamais « $0 » ni « $NaN »).
+ */
+export function montantDollars(v: unknown): string {
+  const n = typeof v === "number" ? v : typeof v === "string" && v.trim() ? Number(v) : NaN;
+  const m = Number.isFinite(n) && n > 0 && n <= 100 ? n : BONUS_DEFAUT;
+  return `$${Number.isInteger(m) ? m : m.toFixed(2)}`;
+}
 
 export const INTRO =
   "We'd like to understand what you do on your account, so we can help everyone do as well. Your answers stay private. Questions marked (optional) can be skipped.";
@@ -229,11 +247,12 @@ export function idsTextesLibres(): string[] {
 
 /** 20/11 : les textes de l'écran (hors questions), en anglais. `{date}` : la date du lundi du bonus. */
 export const TEXTES_UI = {
-  popup_titre: ACCROCHE_BONUS,
+  popup_titre: QUESTION_POPUP,
   popup_texte: "We'd like to understand what you do on your account, so we can help everyone do as well. Your answers stay private.",
   popup_plus_tard: "Later",
-  popup_repondre: "Answer the questions",
+  popup_repondre: "Yes, answer the questions",
   titre: "A few questions about your account",
+  accroche: ACCROCHE_BONUS,
   intro: INTRO,
   nom: "First name and last name",
   email: "Email",
@@ -261,7 +280,7 @@ export const TEXTES_UI = {
   capture_recue: "screenshot(s) received: {n}",
   merci: MERCI,
   merci_texte: "Your answers have been sent. You can close this page.",
-  merci_bonus: "Thanks! Your $5 bonus will be added to your next payment.",
+  merci_bonus: "Thanks! Your {montant} bonus will be added to your next payment.",
 } as const;
 
 export type CleUi = keyof typeof TEXTES_UI;

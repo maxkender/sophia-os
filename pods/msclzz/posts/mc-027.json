@@ -1,0 +1,596 @@
+{
+ "id": "mc-027",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Talk About Yourself Without Sounding Arrogant",
+  "de": "So redest du über dich, ohne arrogant zu wirken",
+  "it": "Come parlare di te senza sembrare arrogante",
+  "fr": "Comment parler de toi sans paraître arrogant",
+  "pt-BR": "Como falar de você sem parecer arrogante",
+  "es-419": "Cómo hablar de ti sin sonar arrogante",
+  "pl": "Jak mówić o sobie i nie brzmieć arogancko",
+  "cs": "Jak mluvit o sobě a nepůsobit arogantně"
+ },
+ "legendes": {
+  "en": "Nobody minds hearing about your wins. They mind being made to feel small.\n\n#psychology #socialskills #confidence #communication #charisma",
+  "de": "Niemand stört sich daran, von deinen Erfolgen zu hören. Sondern daran, sich klein zu fühlen.\n\n#psychologie #socialskills #selbstbewusstsein #kommunikation #charisma",
+  "it": "A nessuno dà fastidio sentire dei tuoi successi. Dà fastidio sentirsi piccoli.\n\n#psicologia #socialskills #autostima #comunicazione #carisma",
+  "fr": "Personne n'est gêné d'entendre parler de tes réussites. Ce qui gêne, c'est de se sentir petit.\n\n#psychologie #socialskills #confiance #communication #charisme",
+  "pt-BR": "Ninguém se incomoda de ouvir suas conquistas. O que incomoda é se sentir pequeno.\n\n#psicologia #habilidadessociais #confianca #comunicacao #carisma",
+  "es-419": "A nadie le molesta escuchar tus logros. Le molesta sentirse pequeño.\n\n#psicologia #habilidadessociales #confianza #comunicacion #carisma",
+  "pl": "Nikomu nie przeszkadza słuchanie o twoich sukcesach. Przeszkadza mu, że czuje się mały.\n\n#psychologia #umiejetnoscispoleczne #pewnosc #komunikacja #charyzma",
+  "cs": "Nikomu nevadí slyšet o tvých úspěších. Vadí mu, když se cítí malý.\n\n#psychologie #socialniskills #sebevedomi #komunikace #charisma"
+ },
+ "musique": {
+  "titre": "Skins - Slowed + Reverb - KREZUS & Surreal_dvd",
+  "url": "https://www.tiktok.com/music/Skins-Slowed-Reverb-7380314289540859921"
+ },
+ "compte": {
+  "images/compte/deux-silhouettes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7692894810088148246",
+   "slide": 4
+  },
+  "images/compte/orchidee.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 6
+  },
+  "images/compte/chouette.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7702878583785639190",
+   "slide": 3
+  },
+  "images/compte/colombes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 2
+  },
+  "images/compte/statue-fissuree.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 1
+  },
+  "images/compte/ange-ailes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 4
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : parler de soi sans paraître arrogant (raconter le chemin plutôt que le résultat, dire ce qui a été dur, rendre le mérite). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (6) : « BE INTERESTED IN MORE THAN YOU » ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Talk About Yourself {Without Sounding Arrogant}"
+   },
+   "image": "images/compte/deux-silhouettes.jpg",
+   "de": {
+    "titre": "So redest du über dich, {ohne arrogant zu wirken}"
+   },
+   "it": {
+    "titre": "Come parlare di te {senza sembrare arrogante}"
+   },
+   "fr": {
+    "titre": "Comment parler de toi {sans paraître arrogant}"
+   },
+   "pt-BR": {
+    "titre": "Como falar de você {sem parecer arrogante}"
+   },
+   "es-419": {
+    "titre": "Cómo hablar de ti {sin sonar arrogante}"
+   },
+   "pl": {
+    "titre": "Jak mówić o sobie {i nie brzmieć arogancko}"
+   },
+   "cs": {
+    "titre": "Jak mluvit o sobě {a nepůsobit arogantně}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOU USE IT",
+    "avant": [
+     "Hiding your wins makes you forgettable.",
+     "Listing them makes you exhausting.",
+     "[The difference is never what you did. It's how you tell it.]"
+    ]
+   },
+   "image": "images/compte/orchidee.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS, BEVOR DU ES BENUTZT",
+    "avant": [
+     "Deine Erfolge zu verstecken macht dich vergessenswert.",
+     "Sie aufzuzählen macht dich anstrengend.",
+     "[Der Unterschied ist nie, was du getan hast. Sondern wie du es erzählst.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DI USARLO",
+    "avant": [
+     "Nascondere i tuoi successi ti rende dimenticabile.",
+     "Elencarli ti rende pesante.",
+     "[La differenza non è mai cosa hai fatto. È come lo racconti.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT DE L'UTILISER",
+    "avant": [
+     "Cacher tes réussites te rend oubliable.",
+     "Les énumérer te rend épuisant.",
+     "[La différence, ce n'est jamais ce que tu as fait. C'est comment tu le racontes.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DE USAR",
+    "avant": [
+     "Esconder suas conquistas te deixa esquecível.",
+     "Listar todas te deixa cansativo.",
+     "[A diferença nunca é o que você fez. É como você conta.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE USARLO",
+    "avant": [
+     "Esconder tus logros te vuelve olvidable.",
+     "Enumerarlos te vuelve agotador.",
+     "[La diferencia nunca es lo que hiciste. Es cómo lo cuentas.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ, ZANIM TEGO UŻYJESZ",
+    "avant": [
+     "Ukrywanie sukcesów sprawia, że łatwo o tobie zapomnieć.",
+     "Wyliczanie ich sprawia, że jesteś męczący.",
+     "[Różnica to nigdy to, co zrobiłeś. Tylko jak o tym opowiadasz.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO, NEŽ TO POUŽIJEŠ",
+    "avant": [
+     "Když schováváš své úspěchy, lidi na tebe zapomenou.",
+     "Když je vyjmenováváš, jsi vyčerpávající.",
+     "[Rozdíl nikdy není v tom, co jsi udělal. Ale v tom, jak to vyprávíš.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "TELL THE {STORY,} NOT THE RESULT",
+    "avant": [
+     "“I got promoted” is a scoreboard.",
+     "“I almost quit in March, then this one project changed everything” is a story people want to hear."
+    ],
+    "apres": [
+     "{People celebrate journeys. They envy results.}"
+    ]
+   },
+   "image": "images/compte/chouette.jpg",
+   "de": {
+    "titre": "ERZÄHL DIE {GESCHICHTE,} NICHT DAS ERGEBNIS",
+    "avant": [
+     "„Ich wurde befördert“ ist eine Anzeigetafel.",
+     "„Im März hätte ich fast hingeschmissen, dann hat dieses eine Projekt alles verändert“ ist eine Geschichte, die man hören will."
+    ],
+    "apres": [
+     "{Menschen feiern Wege. Ergebnisse beneiden sie.}"
+    ]
+   },
+   "it": {
+    "titre": "RACCONTA LA {STORIA,} NON IL RISULTATO",
+    "avant": [
+     "“Mi hanno promosso” è un tabellone dei punti.",
+     "“A marzo stavo quasi per mollare, poi un progetto ha cambiato tutto” è una storia che la gente vuole sentire."
+    ],
+    "apres": [
+     "{Le persone festeggiano i percorsi. I risultati li invidiano.}"
+    ]
+   },
+   "fr": {
+    "titre": "RACONTE {L'HISTOIRE,} PAS LE RÉSULTAT",
+    "avant": [
+     "« J'ai eu une promotion », c'est un tableau des scores.",
+     "« En mars j'ai failli tout lâcher, puis un projet a tout changé », c'est une histoire qu'on a envie d'entendre."
+    ],
+    "apres": [
+     "{Les gens célèbrent les parcours. Ils envient les résultats.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "CONTE A {HISTÓRIA,} NÃO O RESULTADO",
+    "avant": [
+     "“Fui promovido” é um placar.",
+     "“Em março eu quase desisti, aí um projeto mudou tudo” é uma história que as pessoas querem ouvir."
+    ],
+    "apres": [
+     "{As pessoas celebram trajetórias. Resultados elas invejam.}"
+    ]
+   },
+   "es-419": {
+    "titre": "CUENTA LA {HISTORIA,} NO EL RESULTADO",
+    "avant": [
+     "“Me ascendieron” es un marcador.",
+     "“En marzo casi renuncio, y luego un proyecto lo cambió todo” es una historia que la gente quiere escuchar."
+    ],
+    "apres": [
+     "{La gente celebra los caminos. Los resultados los envidia.}"
+    ]
+   },
+   "pl": {
+    "titre": "OPOWIEDZ {HISTORIĘ,} NIE WYNIK",
+    "avant": [
+     "„Dostałem awans” to tablica wyników.",
+     "„W marcu prawie rzuciłem wszystko, a potem jeden projekt zmienił wszystko” to historia, której ludzie chcą słuchać."
+    ],
+    "apres": [
+     "{Ludzie świętują drogę. Wynikom zazdroszczą.}"
+    ]
+   },
+   "cs": {
+    "titre": "VYPRÁVĚJ {PŘÍBĚH,} NE VÝSLEDEK",
+    "avant": [
+     "„Povýšili mě“ je výsledková tabule.",
+     "„V březnu jsem to málem vzdal, pak jeden projekt všechno změnil“ je příběh, který lidi chtějí slyšet."
+    ],
+    "apres": [
+     "{Lidi oslavují cestu. Výsledkům závidí.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAY WHAT WAS {HARD}",
+    "avant": [
+     "Mention the part you struggled with, the thing you got wrong first.",
+     "It's not fake modesty. It's the part they can relate to."
+    ],
+    "apres": [
+     "{The struggle is what makes the win feel shared.}"
+    ]
+   },
+   "image": "images/compte/colombes.jpg",
+   "de": {
+    "titre": "SAG, WAS {SCHWER} WAR",
+    "avant": [
+     "Erwähn den Teil, mit dem du gekämpft hast, das, was du zuerst falsch gemacht hast.",
+     "Das ist keine falsche Bescheidenheit. Das ist der Teil, mit dem sie etwas anfangen können."
+    ],
+    "apres": [
+     "{Der Kampf macht den Erfolg zu etwas Gemeinsamem.}"
+    ]
+   },
+   "it": {
+    "titre": "DI' COSA È STATO {DIFFICILE}",
+    "avant": [
+     "Parla della parte in cui hai faticato, della cosa che all'inizio hai sbagliato.",
+     "Non è falsa modestia. È la parte in cui si riconoscono."
+    ],
+    "apres": [
+     "{La fatica è ciò che rende il successo condiviso.}"
+    ]
+   },
+   "fr": {
+    "titre": "DIS CE QUI A ÉTÉ {DUR}",
+    "avant": [
+     "Parle de la partie où tu as galéré, du truc que tu as raté au début.",
+     "Ce n'est pas de la fausse modestie. C'est la partie à laquelle ils peuvent s'identifier."
+    ],
+    "apres": [
+     "{C'est la galère qui rend la réussite partagée.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DIGA O QUE FOI {DIFÍCIL}",
+    "avant": [
+     "Fale da parte em que você sofreu, da coisa que errou no começo.",
+     "Não é falsa modéstia. É a parte com que elas se identificam."
+    ],
+    "apres": [
+     "{A luta é o que faz a conquista ser compartilhada.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DI QUÉ FUE {DIFÍCIL}",
+    "avant": [
+     "Menciona la parte en la que batallaste, lo que hiciste mal al principio.",
+     "No es falsa modestia. Es la parte con la que se identifican."
+    ],
+    "apres": [
+     "{La lucha es lo que hace que el logro se sienta compartido.}"
+    ]
+   },
+   "pl": {
+    "titre": "POWIEDZ, CO BYŁO {TRUDNE}",
+    "avant": [
+     "Wspomnij część, z którą się męczyłeś, rzecz, którą na początku zrobiłeś źle.",
+     "To nie fałszywa skromność. To część, z którą mogą się utożsamić."
+    ],
+    "apres": [
+     "{To zmaganie sprawia, że sukces staje się wspólny.}"
+    ]
+   },
+   "cs": {
+    "titre": "ŘEKNI, CO BYLO {TĚŽKÉ}",
+    "avant": [
+     "Zmiň tu část, se kterou ses trápil, to, co jsi nejdřív pokazil.",
+     "Není to falešná skromnost. Je to ta část, ve které se najdou."
+    ],
+    "apres": [
+     "{Díky boji je úspěch společný.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{GIVE} SOME OF IT AWAY",
+    "avant": [
+     "Name the person who helped, the friend who pushed you, the luck you had.",
+     "Then turn it back to them. “What about you, what are you working on?”"
+    ],
+    "apres": [
+     "{Confident people share credit. Insecure people collect it.}"
+    ]
+   },
+   "image": "images/compte/statue-fissuree.jpg",
+   "de": {
+    "titre": "{GIB} ETWAS DAVON AB",
+    "avant": [
+     "Nenn die Person, die geholfen hat, den Freund, der dich angetrieben hat, das Glück, das du hattest.",
+     "Dann gib die Frage zurück. „Und du, woran arbeitest du gerade?“"
+    ],
+    "apres": [
+     "{Selbstbewusste Menschen teilen den Verdienst. Unsichere sammeln ihn.}"
+    ]
+   },
+   "it": {
+    "titre": "{CEDINE} UN PO'",
+    "avant": [
+     "Nomina chi ti ha aiutato, l'amico che ti ha spinto, la fortuna che hai avuto.",
+     "Poi rigira la domanda. “E tu, a cosa stai lavorando?”"
+    ],
+    "apres": [
+     "{Chi è sicuro di sé condivide il merito. Chi è insicuro lo colleziona.}"
+    ]
+   },
+   "fr": {
+    "titre": "{PARTAGE} LE MÉRITE",
+    "avant": [
+     "Cite la personne qui t'a aidé, l'ami qui t'a poussé, la chance que tu as eue.",
+     "Puis renvoie la question. « Et toi, tu bosses sur quoi en ce moment ? »"
+    ],
+    "apres": [
+     "{Les gens sûrs d'eux partagent le mérite. Les gens peu sûrs d'eux le collectionnent.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{DIVIDA} O MÉRITO",
+    "avant": [
+     "Cite quem te ajudou, o amigo que te empurrou, a sorte que você teve.",
+     "Depois devolva a pergunta. “E você, tá trabalhando em quê?”"
+    ],
+    "apres": [
+     "{Gente confiante divide o mérito. Gente insegura coleciona.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{COMPARTE} EL MÉRITO",
+    "avant": [
+     "Nombra a quien te ayudó, al amigo que te empujó, la suerte que tuviste.",
+     "Luego regrésales la pregunta. “¿Y tú, en qué estás trabajando?”"
+    ],
+    "apres": [
+     "{La gente segura comparte el mérito. La gente insegura lo colecciona.}"
+    ]
+   },
+   "pl": {
+    "titre": "{PODZIEL SIĘ} ZASŁUGĄ",
+    "avant": [
+     "Wymień osobę, która pomogła, znajomego, który cię popchnął, szczęście, które miałeś.",
+     "Potem odwróć pytanie. „A ty, nad czym teraz pracujesz?”"
+    ],
+    "apres": [
+     "{Pewni siebie ludzie dzielą się zasługą. Niepewni ją kolekcjonują.}"
+    ]
+   },
+   "cs": {
+    "titre": "{PODĚL SE} O ZÁSLUHY",
+    "avant": [
+     "Jmenuj člověka, který pomohl, kamaráda, co tě postrčil, štěstí, které jsi měl.",
+     "Pak otázku vrať. „A ty, na čem teď děláš?“"
+    ],
+    "apres": [
+     "{Sebevědomí lidé se o zásluhy dělí. Nejistí je sbírají.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "BE INTERESTED IN {MORE THAN YOU}",
+    "avant": [
+     "The people who talk about themselves best usually talk about a lot of other things too.",
+     "When you're curious about the world, your own story becomes one topic among many."
+    ],
+    "apres": [
+     "I learn one short lesson a day on {Sophia,} so I always have one ready.",
+     "{Curious beats impressive.}"
+    ]
+   },
+   "de": {
+    "titre": "INTERESSIER DICH FÜR {MEHR ALS DICH}",
+    "avant": [
+     "Wer am besten über sich selbst redet, redet meistens auch über viele andere Dinge.",
+     "Wenn du neugierig auf die Welt bist, wird deine eigene Geschichte zu einem Thema unter vielen."
+    ],
+    "apres": [
+     "Ich lerne jeden Tag eine kurze Lektion auf {Sophia,} also habe ich immer eine parat.",
+     "{Neugierig schlägt beeindruckend.}"
+    ]
+   },
+   "it": {
+    "titre": "INTERESSATI A {PIÙ CHE A TE}",
+    "avant": [
+     "Chi parla meglio di sé di solito parla anche di tante altre cose.",
+     "Quando sei curioso del mondo, la tua storia diventa un argomento tra tanti."
+    ],
+    "apres": [
+     "Imparo una breve lezione al giorno su {Sophia,} così ne ho sempre una pronta.",
+     "{La curiosità batte l'essere impressionanti.}"
+    ]
+   },
+   "fr": {
+    "titre": "INTÉRESSE-TOI À {PLUS QUE TOI}",
+    "avant": [
+     "Ceux qui parlent le mieux d'eux-mêmes parlent aussi de plein d'autres choses.",
+     "Quand tu es curieux du monde, ta propre histoire devient un sujet parmi d'autres."
+    ],
+    "apres": [
+     "J'apprends une courte leçon par jour sur {Sophia,} comme ça j'en ai toujours une sous la main.",
+     "{Curieux vaut mieux qu'impressionnant.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SE INTERESSE POR {MAIS QUE VOCÊ}",
+    "avant": [
+     "Quem fala melhor de si geralmente fala de muitas outras coisas também.",
+     "Quando você é curioso sobre o mundo, sua história vira um assunto entre muitos."
+    ],
+    "apres": [
+     "Eu aprendo uma lição curta por dia no {Sophia,} então sempre tenho uma pronta.",
+     "{Curioso ganha de impressionante.}"
+    ]
+   },
+   "es-419": {
+    "titre": "INTERÉSATE EN {ALGO MÁS QUE TÚ}",
+    "avant": [
+     "Quienes mejor hablan de sí mismos suelen hablar también de muchas otras cosas.",
+     "Cuando te da curiosidad el mundo, tu propia historia se vuelve un tema entre muchos."
+    ],
+    "apres": [
+     "Aprendo una lección corta al día en {Sophia,} así que siempre tengo una lista.",
+     "{Ser curioso le gana a ser impresionante.}"
+    ]
+   },
+   "pl": {
+    "titre": "INTERESUJ SIĘ {CZYMŚ WIĘCEJ NIŻ SOBĄ}",
+    "avant": [
+     "Ci, którzy najlepiej mówią o sobie, zwykle mówią też o wielu innych rzeczach.",
+     "Kiedy ciekawi cię świat, twoja historia staje się jednym tematem z wielu."
+    ],
+    "apres": [
+     "Codziennie przerabiam jedną krótką lekcję w {Sophia,} więc zawsze mam coś w zanadrzu.",
+     "{Ciekawość wygrywa z robieniem wrażenia.}"
+    ]
+   },
+   "cs": {
+    "titre": "ZAJÍMEJ SE O {VÍC NEŽ O SEBE}",
+    "avant": [
+     "Kdo o sobě mluví nejlíp, obvykle mluví i o spoustě jiných věcí.",
+     "Když tě zajímá svět, tvůj vlastní příběh je jen jedno téma z mnoha."
+    ],
+    "apres": [
+     "Každý den si projdu jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
+     "{Zvědavost poráží snahu ohromit.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{SAVE THIS} FOR LATER",
+    "avant": [
+     "Tell the story, not the result.",
+     "Say what was hard.",
+     "Give some of it away."
+    ],
+    "apres": [
+     "{Nobody minds hearing about your wins. They mind being made to feel small.}"
+    ]
+   },
+   "image": "images/compte/ange-ailes.jpg",
+   "de": {
+    "titre": "{SPEICHER DAS} FÜR SPÄTER",
+    "avant": [
+     "Erzähl die Geschichte, nicht das Ergebnis.",
+     "Sag, was schwer war.",
+     "Gib etwas davon ab."
+    ],
+    "apres": [
+     "{Niemand stört sich daran, von deinen Erfolgen zu hören. Sondern daran, sich klein zu fühlen.}"
+    ]
+   },
+   "it": {
+    "titre": "{SALVALO} PER DOPO",
+    "avant": [
+     "Racconta la storia, non il risultato.",
+     "Di' cosa è stato difficile.",
+     "Cedine un po'."
+    ],
+    "apres": [
+     "{A nessuno dà fastidio sentire dei tuoi successi. Dà fastidio sentirsi piccoli.}"
+    ]
+   },
+   "fr": {
+    "titre": "{GARDE ÇA} POUR PLUS TARD",
+    "avant": [
+     "Raconte l'histoire, pas le résultat.",
+     "Dis ce qui a été dur.",
+     "Partage le mérite."
+    ],
+    "apres": [
+     "{Personne n'est gêné d'entendre parler de tes réussites. Ce qui gêne, c'est de se sentir petit.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{SALVA ISSO} PRA DEPOIS",
+    "avant": [
+     "Conte a história, não o resultado.",
+     "Diga o que foi difícil.",
+     "Divida o mérito."
+    ],
+    "apres": [
+     "{Ninguém se incomoda de ouvir suas conquistas. O que incomoda é se sentir pequeno.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{GUARDA ESTO} PARA DESPUÉS",
+    "avant": [
+     "Cuenta la historia, no el resultado.",
+     "Di qué fue difícil.",
+     "Comparte el mérito."
+    ],
+    "apres": [
+     "{A nadie le molesta escuchar tus logros. Le molesta sentirse pequeño.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZAPISZ TO} NA PÓŹNIEJ",
+    "avant": [
+     "Opowiedz historię, nie wynik.",
+     "Powiedz, co było trudne.",
+     "Podziel się zasługą."
+    ],
+    "apres": [
+     "{Nikomu nie przeszkadza słuchanie o twoich sukcesach. Przeszkadza mu, że czuje się mały.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ULOŽ SI TO} NA POTOM",
+    "avant": [
+     "Vyprávěj příběh, ne výsledek.",
+     "Řekni, co bylo těžké.",
+     "Poděl se o zásluhy."
+    ],
+    "apres": [
+     "{Nikomu nevadí slyšet o tvých úspěších. Vadí mu, když se cítí malý.}"
+    ]
+   }
+  }
+ ]
+}

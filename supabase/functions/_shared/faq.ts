@@ -395,6 +395,16 @@ const SOUS_TYPES_HUMAINS = new Set(["file_share", "thread_broadcast"]);
 const QUESTION_MAX = 3_500;
 
 /**
+ * 05/12 (Max) : un message qui tague quelqu'un de l'équipe (« @Adrien something is not right ») lui est adressé : le bot
+ * ne répond pas à sa place. Vrai si le texte mentionne (<@U…>) un membre de `equipe` (admins et HM).
+ */
+export function mentionneEquipe(texte: string | null | undefined, equipe: ReadonlySet<string>): boolean {
+  if (!texte) return false;
+  for (const m of texte.matchAll(/<@([A-Z0-9]+)(?:\|[^>]*)?>/g)) if (equipe.has(m[1])) return true;
+  return false;
+}
+
+/**
  * Ce qu'on fait d'un événement `message` : une nouvelle question (message
  * racine), la suite d'un fil qu'on suit, ou rien. Pure : pas de base, pas de
  * Slack, pour qu'on puisse tester chaque cas.

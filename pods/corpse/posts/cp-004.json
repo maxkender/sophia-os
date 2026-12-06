@@ -1,0 +1,625 @@
+{
+ "id": "cp-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7708829194670574870",
+  "vues": 98400,
+  "publie_le": "2026-11-16",
+  "accroche": "writing prompts"
+ },
+ "titre": {
+  "en": "writing prompts",
+  "hu": "írási ötletek",
+  "sr": "ideje za pisanje",
+  "it": "spunti di scrittura",
+  "pt-BR": "ideias para escrever",
+  "ro": "idei de scris",
+  "tr": "yazma fikirleri"
+ },
+ "legendes": {
+  "en": "save these for your next writing session.\n\n#writingprompts #writing #creativewriting #journaling #writers",
+  "hu": "mentsd el a következő íráshoz.\n\n#írásiötletek #írás #kreatívírás #napló #íróknak",
+  "sr": "sačuvaj za sledeće pisanje.\n\n#idejezapisanje #pisanje #kreativnopisanje #dnevnik #pisci",
+  "it": "salvali per la prossima volta che scrivi.\n\n#spuntidiscrittura #scrittura #scritturacreativa #diario #scrittori",
+  "pt-BR": "salva pra próxima vez que for escrever.\n\n#ideiasparaescrever #escrita #escritacriativa #diario #escritoras",
+  "ro": "salvează pentru următoarea sesiune de scris.\n\n#ideidescris #scris #scriscreativ #jurnal #scriitoare",
+  "tr": "bir sonraki yazışın için kaydet.\n\n#yazmafikirleri #yazmak #yaratıcıyazarlık #günlük #yazarlar"
+ },
+ "musique": {
+  "titre": "original sound - Tiffany’s Diary",
+  "url": "https://www.tiktok.com/music/original-sound-7628376344515857183"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#000000",
+  "sous": "#000000"
+ },
+ "notes": "Preuve : « writing prompts » (98,4 k vues, 12 k enregistrements, 16/11), son post rose de 7 slides, un titre de couleur différente par slide (mesurée : noir, brun #472308, bordeaux #560304, bleu nuit #0a354c / #06334c). Remake SANS IA : 5 de ses slides (1080 × 1268, complétées avec son fond), ses textes effacés et réécrits en Arimo à ses tailles (mesurées par largeur, superposées). Slides sautées : « defenestrate » (son titre posé sur un livre à nom d'autrice lisible), « the opposite » (son texte posé sur un cahier). Retouches : son filigrane « made by » effacé partout ; slide 3 (the tree), sa pile de livres (titres, auteurs, visage) effacée à son fond et remplacée par son carnet ouvert de « fun journaling prompts » (7706139216165604630, slide 2, réduit) ; slide 6, son arabesque recollée au-dessus du titre. Slide d'appli en 4 : Sophia sur sa lettre-puzzle (7711380713571912982, slide 3), « write a story about something you learned » ; Artura sur « Still Life with Pansies » de Fantin-Latour (1874, The Met 436294), « write the story behind a painting ». Traduit à la main, au féminin (sr « naučila », pt « a si mesma »).",
+ "images": {
+  "images/source/7708829194670574870/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708829194670574870",
+   "slide": 1
+  },
+  "images/source/7708829194670574870/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708829194670574870",
+   "slide": 2
+  },
+  "images/source/7708829194670574870/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708829194670574870",
+   "slide": 5
+  },
+  "images/source/7708829194670574870/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708829194670574870",
+   "slide": 6
+  },
+  "images/source/7708829194670574870/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708829194670574870",
+   "slide": 7
+  },
+  "images/source/7711380713571912982/3.jpg": {
+   "source": "sa slide (sa lettre-puzzle)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7711380713571912982",
+   "slide": 3
+  },
+  "images/source/7706139216165604630/2.jpg": {
+   "source": "sa slide (son carnet ouvert)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 2
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/fantin-latour-pensees.jpg": {
+   "musee": "The Met",
+   "id": "436294",
+   "titre": "Still Life with Pansies",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436294"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708829194670574870/1.jpg",
+   "efface": [
+    [
+     30,
+     585,
+     475,
+     330
+    ],
+    [
+     470,
+     760,
+     170,
+     150
+    ]
+   ],
+   "obstacles": [
+    [
+     110,
+     90,
+     500,
+     440
+    ],
+    [
+     522,
+     690,
+     175,
+     40
+    ],
+    [
+     490,
+     925,
+     540,
+     280
+    ]
+   ],
+   "bloc": {
+    "x": 44,
+    "base": 710,
+    "titre": 166,
+    "pas": 161,
+    "bas": 925,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "writing\nprompts"
+   },
+   "hu": {
+    "titre": "írási\nötletek"
+   },
+   "sr": {
+    "titre": "ideje za\npisanje"
+   },
+   "it": {
+    "titre": "spunti di\nscrittura"
+   },
+   "pt-BR": {
+    "titre": "ideias para\nescrever"
+   },
+   "ro": {
+    "titre": "idei de\nscris"
+   },
+   "tr": {
+    "titre": "yazma\nfikirleri"
+   }
+  },
+  {
+   "image": "images/source/7708829194670574870/2.jpg",
+   "couleurs": {
+    "titre": "#472308"
+   },
+   "efface": [
+    [
+     35,
+     505,
+     960,
+     490
+    ]
+   ],
+   "obstacles": [
+    [
+     516,
+     30,
+     510,
+     470
+    ]
+   ],
+   "bloc": {
+    "x": 48,
+    "base": 621,
+    "titre": 124.6,
+    "pas": 125,
+    "sous": 68.8,
+    "pasSous": 68,
+    "xSous": 51,
+    "ecart": 86,
+    "bas": 1300,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "the problem",
+    "sous": "ask yourself what the biggest\nproblem in this phase of your\nlife is and give that problem\nto a character. by the end, they\nmust have solved it"
+   },
+   "hu": {
+    "titre": "a probléma",
+    "sous": "kérdezd meg magadtól, mi most az életed legnagyobb problémája, és add oda egy szereplőnek. a történet végére meg kell oldania"
+   },
+   "sr": {
+    "titre": "problem",
+    "sous": "zapitaj se koji je najveći problem u ovoj fazi tvog života i daj ga nekom liku. do kraja priče mora da ga reši"
+   },
+   "it": {
+    "titre": "il problema",
+    "sous": "chiediti qual è il problema più grande di questa fase della tua vita e dallo a un personaggio. alla fine, deve averlo risolto"
+   },
+   "pt-BR": {
+    "titre": "o problema",
+    "sous": "pergunte a si mesma qual é o maior problema dessa fase da sua vida e dê esse problema a uma personagem. no final, ela precisa resolvê-lo"
+   },
+   "ro": {
+    "titre": "problema",
+    "sous": "întreabă-te care e cea mai mare problemă din etapa asta a vieții tale și dă-o unui personaj. până la final, trebuie s-o rezolve"
+   },
+   "tr": {
+    "titre": "sorun",
+    "sous": "hayatının bu döneminde en büyük sorunun ne, kendine sor ve bu sorunu bir karaktere ver. sonunda onu çözmüş olmalı"
+   }
+  },
+  {
+   "image": "images/source/7708829194670574870/5.jpg",
+   "couleurs": {
+    "titre": "#560304"
+   },
+   "efface": [
+    [
+     40,
+     500,
+     800,
+     400
+    ],
+    [
+     40,
+     900,
+     520,
+     65
+    ],
+    [
+     50,
+     88,
+     425,
+     390
+    ],
+    [
+     160,
+     465,
+     350,
+     42
+    ]
+   ],
+   "colle": [
+    {
+     "de": "images/source/7706139216165604630/2.jpg",
+     "box": [
+      505,
+      860,
+      521,
+      305
+     ],
+     "a": [
+      40,
+      120
+     ],
+     "echelle": 0.82
+    }
+   ],
+   "obstacles": [
+    [
+     40,
+     120,
+     430,
+     255
+    ],
+    [
+     565,
+     900,
+     470,
+     370
+    ]
+   ],
+   "bloc": {
+    "x": 45,
+    "base": 637,
+    "titre": 170,
+    "pas": 170,
+    "sous": 71.3,
+    "pasSous": 71,
+    "xSous": 57,
+    "ecart": 88,
+    "bas": 1300,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "the tree",
+    "sous": "write about a significant\ntree from your life. make\nsure this piece is really\npersonal to you"
+   },
+   "hu": {
+    "titre": "a fa",
+    "sous": "írj egy fáról, ami fontos volt az életedben. legyen ez az írás igazán személyes"
+   },
+   "sr": {
+    "titre": "drvo",
+    "sous": "piši o drvetu koje ti je nešto značilo u životu. neka ovaj tekst bude zaista lični"
+   },
+   "it": {
+    "titre": "l'albero",
+    "sous": "scrivi di un albero importante nella tua vita. fai in modo che questo testo sia davvero personale"
+   },
+   "pt-BR": {
+    "titre": "a árvore",
+    "sous": "escreva sobre uma árvore importante na sua vida. capriche pra que o texto seja bem pessoal"
+   },
+   "ro": {
+    "titre": "copacul",
+    "sous": "scrie despre un copac important din viața ta. fă ca textul ăsta să fie cu adevărat personal"
+   },
+   "tr": {
+    "titre": "ağaç",
+    "sous": "hayatında önemli bir ağaç hakkında yaz. bu yazının gerçekten kişisel olmasına dikkat et"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7711380713571912982/3.jpg",
+     "box": [
+      595,
+      125,
+      420,
+      380
+     ],
+     "a": [
+      600,
+      70
+     ]
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/fantin-latour-pensees.jpg",
+     "a": [
+      480,
+      60,
+      560,
+      467
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     700,
+     960,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     595,
+     60,
+     430,
+     400
+    ],
+    [
+     470,
+     50,
+     580,
+     490
+    ],
+    [
+     680,
+     950,
+     370,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 48,
+    "base": 690,
+    "titre": 124.6,
+    "pas": 125,
+    "sous": 68.8,
+    "pasSous": 68,
+    "xSous": 51,
+    "ecart": 86,
+    "bas": 1300,
+    "droiteSous": 680,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "write a story about\nsomething you learned",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "write the story\nbehind a painting",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "couleurs": {
+    "titre": "#0a354c"
+   },
+   "hu": {
+    "sophia": {
+     "titre": "írj egy történetet\narról, amit tanultál",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "írd meg egy\nfestmény történetét",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "napiši priču o\nnečemu što si naučila",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "napiši priču\niza jedne slike",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "scrivi una storia su\nqualcosa che hai imparato",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "scrivi la storia\ndietro un dipinto",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "escreva uma história\nsobre algo que aprendeu",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "escreva a história\npor trás de uma pintura",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "scrie o poveste despre\nceva ce ai învățat",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "scrie povestea\ndin spatele unui tablou",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "öğrendiğin bir şey\nhakkında hikâye yaz",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "bir tablonun ardındaki\nhikâyeyi yaz",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708829194670574870/6.jpg",
+   "couleurs": {
+    "titre": "#0a354c"
+   },
+   "efface": [
+    [
+     30,
+     520,
+     920,
+     215
+    ],
+    [
+     30,
+     735,
+     698,
+     160
+    ]
+   ],
+   "obstacles": [
+    [
+     715,
+     750,
+     330,
+     522
+    ]
+   ],
+   "bloc": {
+    "x": 37,
+    "base": 646,
+    "titre": 100.6,
+    "pas": 100,
+    "sous": 68.8,
+    "pasSous": 70,
+    "xSous": 47,
+    "ecart": 70,
+    "bas": 1300,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "breaking the 4th wall",
+    "sous": "write a story about itself.\nyou choose what that\nmeans to you"
+   },
+   "hu": {
+    "titre": "a negyedik fal áttörése",
+    "sous": "írj egy történetet önmagáról. hogy ez mit jelent, azt te döntöd el"
+   },
+   "sr": {
+    "titre": "probijanje četvrtog zida",
+    "sous": "napiši priču o samoj sebi. ti biraš šta to znači za tebe"
+   },
+   "it": {
+    "titre": "rompere la quarta parete",
+    "sous": "scrivi una storia su se stessa. sei tu a scegliere cosa significa per te"
+   },
+   "pt-BR": {
+    "titre": "quebrando a quarta parede",
+    "sous": "escreva uma história sobre ela mesma. você escolhe o que isso significa"
+   },
+   "ro": {
+    "titre": "spargerea celui de-al patrulea zid",
+    "sous": "scrie o poveste despre ea însăși. tu alegi ce înseamnă asta"
+   },
+   "tr": {
+    "titre": "dördüncü duvarı yıkmak",
+    "sous": "kendisi hakkında bir hikâye yaz. bunun ne anlama geldiğini sen seç"
+   }
+  },
+  {
+   "image": "images/source/7708829194670574870/7.jpg",
+   "couleurs": {
+    "titre": "#06334c"
+   },
+   "efface": [
+    [
+     20,
+     515,
+     840,
+     353
+    ],
+    [
+     520,
+     470,
+     315,
+     57
+    ],
+    [
+     498,
+     485,
+     24,
+     30
+    ]
+   ],
+   "obstacles": [
+    [
+     0,
+     120,
+     520,
+     330
+    ],
+    [
+     522,
+     870,
+     462,
+     360
+    ]
+   ],
+   "bloc": {
+    "x": 25,
+    "base": 610,
+    "titre": 130.6,
+    "pas": 130,
+    "sous": 72,
+    "pasSous": 70,
+    "xSous": 42,
+    "ecart": 89,
+    "bas": 865,
+    "min": 0.6,
+    "sousMin": 50
+   },
+   "en": {
+    "titre": "10 things I like",
+    "sous": "make a list of your top 10\nfavourite things and mix\nthem all into a story"
+   },
+   "colle": [
+    {
+     "de": "images/source/7708829194670574870/7.jpg",
+     "box": [
+      0,
+      380,
+      500,
+      138
+     ],
+     "a": [
+      0,
+      380
+     ]
+    }
+   ],
+   "hu": {
+    "titre": "10 dolog, amit szeretek",
+    "sous": "írd le a 10 kedvenc dolgodat, és keverd össze őket egy történetben"
+   },
+   "sr": {
+    "titre": "10 stvari koje volim",
+    "sous": "napravi listu svojih 10 omiljenih stvari i spoji ih sve u jednu priču"
+   },
+   "it": {
+    "titre": "10 cose che mi piacciono",
+    "sous": "fai una lista delle tue 10 cose preferite e mescolale tutte in una storia"
+   },
+   "pt-BR": {
+    "titre": "10 coisas que eu amo",
+    "sous": "faça uma lista das suas 10 coisas favoritas e junte todas numa história"
+   },
+   "ro": {
+    "titre": "10 lucruri care îmi plac",
+    "sous": "fă o listă cu cele 10 lucruri preferate și pune-le pe toate într-o poveste"
+   },
+   "tr": {
+    "titre": "sevdiğim 10 şey",
+    "sous": "en sevdiğin 10 şeyin listesini yap ve hepsini bir hikâyede birleştir"
+   }
+  }
+ ]
+}

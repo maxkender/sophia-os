@@ -7,7 +7,7 @@
  */
 import { type CandidatureRuul, lundiSuivant, manquesCandidature } from "./ruul.ts";
 import { guideRuul, LIEN_RUUL, PHRASE_QUESTION_OS } from "./parcours_ruul.ts";
-import { DASHBOARD_V2, SLACK_V2 } from "./whatsapp_modeles_v2.ts";
+import { DASHBOARD_V2, SLACK_STABLE } from "./whatsapp_modeles_v2.ts";
 import { cleBienvenue, dateLocale, echeanceTexte, joursEntre, jourSemaineLocal, type TypeRelance } from "./whatsapp_relances.ts";
 
 /** 23/11 (Max) : l'identité légale de la société, affichée sur le site, en tête du contrat et dans les mentions légales. */
@@ -29,7 +29,8 @@ export const SOCIETE = {
 export const VIDEO_GUIDE_URL = "https://drive.google.com/file/d/10SuGjYGgOtLuW8WkOht1XPbyiM2z9fQi/view?usp=sharing";
 
 /** Le lien d'invitation Slack des posteurs (le même que les modèles WhatsApp v2). */
-export const LIEN_SLACK = SLACK_V2;
+// 05/12 : l'adresse stable qui redirige vers reglages.slack_lien_invitation (plus le lien Slack écrit en dur).
+export const LIEN_SLACK = SLACK_STABLE;
 /** Le dashboard de l'OS (là où le posteur se connecte une fois son compte créé). */
 export const LIEN_DASHBOARD_OS = DASHBOARD_V2;
 /** La page Join (sa checklist personnelle). La fonction peut la remplacer (JOIN_URL) pour les liens des emails. */

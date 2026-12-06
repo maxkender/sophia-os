@@ -19,6 +19,10 @@
       "destination": "https://mbikecieskoobeizixig.supabase.co/functions/v1/whatsapp/:path*"
     },
     {
+      "source": "/slack",
+      "destination": "https://mbikecieskoobeizixig.supabase.co/functions/v1/join?slack=1"
+    },
+    {
       "source": "/((?!assets/|api/qg/|api/whatsapp/).*)",
       "destination": "/index.html"
     }

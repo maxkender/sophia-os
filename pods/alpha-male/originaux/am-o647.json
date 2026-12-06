@@ -1,0 +1,63 @@
+{
+ "source_id": "am-o647",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c6635c73-7f27-4291-b295-8a8ea95564a4",
+ "titre": "Manners nobody says out loud #men #manners #respect #etiquette #life",
+ "musique_titre": "Expansion",
+ "musique_url": "https://www.tiktok.com/music/expansion-7383085187666184209",
+ "inspirations": [
+  "c6635c73-7f27-4291-b295-8a8ea95564a4"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO V2, 06/12. Déclinaison G2 de la ligne 1 de la boîte (parent c6635c73 = notre am-o139 ; 1e déclinaison). Promesse reformulée. Même format : la situation, puis la règle. Items neufs, ni de am-o139. reference_url de am-o139 (1 à 8) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 06/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "7b0ad896",
+   "texte_overlay": "Manners nobody says out loud",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "559966a3",
+   "texte_overlay": "1. Someone paid for dinner:\n\nYou get the next one.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "372e2bb6",
+   "texte_overlay": "2. Someone drove you home:\n\nWait until they leave.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4f704071",
+   "texte_overlay": "3. Invited to someone's home:\n\nNever arrive empty-handed.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "c54b4956",
+   "texte_overlay": "4. Someone helped you move:\n\nPizza and beer, minimum.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "f8cefcff",
+   "texte_overlay": "5. Someone talks about their passion:\n\nKnow enough to ask good questions.",
+   "texte_sophia": "5. Someone talks about their passion:\nI learn a bit of everything on the Sophia app.\nPeople take you seriously.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "39f424cc",
+   "texte_overlay": "6. You borrowed something:\n\nReturn it better.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "b3dad19c",
+   "texte_overlay": "7. You're introduced:\n\nStand up. Always.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7692180922078137601/8.jpg"
+  }
+ ]
+}

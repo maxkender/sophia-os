@@ -4,12 +4,22 @@
  "titre": {
   "en": "5 untranslatable words that genuinely describe your life",
   "pt-BR": "5 palavras intraduzíveis que descrevem sua vida",
-  "hu": "5 lefordíthatatlan szó, ami leírja az életed"
+  "hu": "5 lefordíthatatlan szó, ami leírja az életed",
+  "de": "5 unübersetzbare wörter, die dein leben beschreiben",
+  "it": "5 parole intraducibili che descrivono la tua vita",
+  "nl": "5 onvertaalbare woorden die jouw leven beschrijven",
+  "sr": "5 neprevodivih reči koje opisuju tvoj život",
+  "tr": "hayatını anlatan çevrilemeyen 5 kelime"
  },
  "legendes": {
   "en": "#words #languages #niche #smarttok",
   "pt-BR": "#palavras #idiomas #curiosidades #aprender",
-  "hu": "#szavak #nyelvek #érdekességek #tanulás"
+  "hu": "#szavak #nyelvek #érdekességek #tanulás",
+  "de": "#wörter #sprachen #wissen #fakten",
+  "it": "#parole #lingue #curiosità #cultura",
+  "nl": "#woorden #talen #weetjes #kennis",
+  "sr": "#reči #jezici #zanimljivosti #znanje",
+  "tr": "#kelimeler #diller #bilgi #ilginç"
  },
  "musique": {
   "titre": "Ashes and Embers - WATIWO LIA",
@@ -33,6 +43,31 @@
     "titre": "5 lefordíthatatlan szó, ami leírja az életed",
     "image": "images/cerveau-10.jpg",
     "legende": "(nincs rá magyar szó)"
+   },
+   "de": {
+    "titre": "5 unübersetzbare wörter, die dein leben beschreiben",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(in andere sprachen unübersetzbar)"
+   },
+   "it": {
+    "titre": "5 parole intraducibili che descrivono la tua vita",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(intraducibili)"
+   },
+   "nl": {
+    "titre": "5 onvertaalbare woorden die jouw leven beschrijven",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(onvertaalbaar)"
+   },
+   "sr": {
+    "titre": "5 neprevodivih reči koje opisuju tvoj život",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(neprevodivo)"
+   },
+   "tr": {
+    "titre": "hayatını anlatan çevrilemeyen 5 kelime",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(çevrilemez)"
    }
   },
   {
@@ -51,6 +86,31 @@
     "titre": "Tsundoku",
     "texte": "japán: könyveket venni, és hagyni, hogy olvasatlanul halmozódjanak. a szó az 1800-as évek vége óta létezik",
     "image": "images/tsundoku.jpg"
+   },
+   "de": {
+    "titre": "Tsundoku",
+    "texte": "japanisch: bücher kaufen und sie ungelesen stapeln. das wort gibt es seit dem späten 19. jahrhundert",
+    "image": "images/tsundoku.jpg"
+   },
+   "it": {
+    "titre": "Tsundoku",
+    "texte": "giapponese: comprare libri e lasciarli accumulare senza leggerli. la parola esiste dalla fine dell'ottocento",
+    "image": "images/tsundoku.jpg"
+   },
+   "nl": {
+    "titre": "Tsundoku",
+    "texte": "japans: boeken kopen en ze ongelezen laten opstapelen. het woord bestaat sinds het eind van de 19e eeuw",
+    "image": "images/tsundoku.jpg"
+   },
+   "sr": {
+    "titre": "Tsundoku",
+    "texte": "japanski: kupovati knjige i pustiti da se gomilaju, a ne čitati ih. reč postoji od kraja 19. veka",
+    "image": "images/tsundoku.jpg"
+   },
+   "tr": {
+    "titre": "Tsundoku",
+    "texte": "japonca: kitap alıp okumadan üst üste yığmak. kelime 1800'lerin sonundan beri var",
+    "image": "images/tsundoku.jpg"
    }
   },
   {
@@ -68,6 +128,31 @@
    "hu": {
     "titre": "Waldeinsamkeit",
     "texte": "német: az erdei egyedüllét érzése, békés és kicsit hátborzongató. ludwig tieck költő tette híressé 1797-ben",
+    "image": "images/foret-dore.jpg"
+   },
+   "de": {
+    "titre": "Waldeinsamkeit",
+    "texte": "deutsch: das gefühl, allein im wald zu sein, friedlich und ein bisschen unheimlich. der dichter ludwig tieck machte es 1797 berühmt",
+    "image": "images/foret-dore.jpg"
+   },
+   "it": {
+    "titre": "Waldeinsamkeit",
+    "texte": "tedesco: la sensazione di essere soli nel bosco, in pace e un po' inquieti. il poeta ludwig tieck la rese famosa nel 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "nl": {
+    "titre": "Waldeinsamkeit",
+    "texte": "duits: het gevoel alleen in het bos te zijn, vredig en een beetje griezelig. de dichter ludwig tieck maakte het in 1797 beroemd",
+    "image": "images/foret-dore.jpg"
+   },
+   "sr": {
+    "titre": "Waldeinsamkeit",
+    "texte": "nemački: osećaj da si sam u šumi, spokojno i pomalo jezivo. pesnik ludvig tik ju je proslavio 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "tr": {
+    "titre": "Waldeinsamkeit",
+    "texte": "almanca: ormanda yalnız olmanın huzurlu ve biraz ürkütücü hissi. şair ludwig tieck onu 1797'de ünlü yaptı",
     "image": "images/foret-dore.jpg"
    }
   },
@@ -88,6 +173,31 @@
     "titre": "Napi egy lecke a Sophián",
     "texte": "napi 10 perc, egy igazi professzor által írt lecke, aztán egy kvíz. így találtam rá ezekre a szavakra",
     "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "10 minuten am tag, eine lektion von einem echten professor, dann ein quiz. so habe ich all diese wörter gefunden",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti al giorno, una lezione scritta da un vero professore, poi un quiz. è così che ho trovato tutte queste parole",
+    "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "10 minuten per dag, een les geschreven door een echte professor, dan een quiz. zo heb ik al deze woorden gevonden",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. odatle su sve ove reči",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "günde 10 dakika, gerçek bir profesörün yazdığı bir ders, sonra bir quiz. bütün bu kelimeleri böyle buldum",
+    "telephone": "cours"
    }
   },
   {
@@ -105,6 +215,31 @@
    "hu": {
     "titre": "Sobremesa",
     "texte": "spanyol: az az idő, amit az étkezés után az asztalnál beszélgetve töltesz. senki nem áll fel, senki nem szedi le a tányérokat",
+    "image": "images/coin-table.jpg"
+   },
+   "de": {
+    "titre": "Sobremesa",
+    "texte": "spanisch: die zeit, in der man nach dem essen noch am tisch sitzt und redet. keiner steht auf, keiner räumt ab",
+    "image": "images/coin-table.jpg"
+   },
+   "it": {
+    "titre": "Sobremesa",
+    "texte": "spagnolo: il tempo passato a chiacchierare a tavola dopo aver finito di mangiare. nessuno si alza, nessuno sparecchia",
+    "image": "images/coin-table.jpg"
+   },
+   "nl": {
+    "titre": "Sobremesa",
+    "texte": "spaans: de tijd dat je na het eten nog aan tafel blijft praten. niemand staat op, niemand ruimt af",
+    "image": "images/coin-table.jpg"
+   },
+   "sr": {
+    "titre": "Sobremesa",
+    "texte": "španski: vreme koje provedeš u razgovoru za stolom kad se obrok završi. niko ne ustaje, niko ne skuplja tanjire",
+    "image": "images/coin-table.jpg"
+   },
+   "tr": {
+    "titre": "Sobremesa",
+    "texte": "ispanyolca: yemek bittikten sonra masada sohbet ederek geçen zaman. kimse kalkmaz, kimse masayı toplamaz",
     "image": "images/coin-table.jpg"
    }
   },
@@ -124,6 +259,31 @@
     "titre": "Kummerspeck",
     "texte": "német, szó szerint \"bánatszalonna\": a súly, amit érzelmi evéssel szedsz fel",
     "image": "images/kummerspeck.jpg"
+   },
+   "de": {
+    "titre": "Kummerspeck",
+    "texte": "deutsch: das gewicht, das man zunimmt, wenn man seine gefühle wegisst. andere sprachen haben dafür kein wort",
+    "image": "images/kummerspeck.jpg"
+   },
+   "it": {
+    "titre": "Kummerspeck",
+    "texte": "tedesco, letteralmente \"lardo del dispiacere\": i chili presi mangiando per consolarsi",
+    "image": "images/kummerspeck.jpg"
+   },
+   "nl": {
+    "titre": "Kummerspeck",
+    "texte": "duits, letterlijk \"verdrietspek\": de kilo's die je aankomt door je gevoelens weg te eten",
+    "image": "images/kummerspeck.jpg"
+   },
+   "sr": {
+    "titre": "Kummerspeck",
+    "texte": "nemački, doslovno \"slanina od tuge\": kilogrami koje dobiješ jedući zbog osećanja",
+    "image": "images/kummerspeck.jpg"
+   },
+   "tr": {
+    "titre": "Kummerspeck",
+    "texte": "almanca, kelimesi kelimesine \"keder pastırması\": duygularını yiyerek aldığın kilolar",
+    "image": "images/kummerspeck.jpg"
    }
   },
   {
@@ -141,6 +301,31 @@
    "hu": {
     "titre": "Hiraeth",
     "texte": "walesi: honvágy egy otthon után, ahová nem mehetsz vissza, vagy ami talán sosem létezett",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "de": {
+    "titre": "Hiraeth",
+    "texte": "walisisch: heimweh nach einem zuhause, zu dem man nicht zurück kann, oder das es vielleicht nie gab",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "it": {
+    "titre": "Hiraeth",
+    "texte": "gallese: nostalgia di una casa in cui non puoi tornare, o che forse non è mai esistita",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "nl": {
+    "titre": "Hiraeth",
+    "texte": "welsh: heimwee naar een thuis waar je niet meer naartoe kunt, of dat misschien nooit heeft bestaan",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "sr": {
+    "titre": "Hiraeth",
+    "texte": "velški: čežnja za domom u koji ne možeš da se vratiš, ili koji možda nikad nije ni postojao",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "tr": {
+    "titre": "Hiraeth",
+    "texte": "galce: geri dönemeyeceğin, belki de hiç var olmamış bir eve duyulan özlem",
     "image": "images/paysage-cazin.jpg"
    }
   }

@@ -10,7 +10,13 @@
       "Bash(gh api -X POST repos/maxkender/sophia-os/pulls *)",
       "Bash(gh api --method POST repos/maxkender/sophia-os/pulls *)",
       "Bash(gh api -X PUT repos/maxkender/sophia-os/pulls/*)",
-      "Bash(gh api --method PUT repos/maxkender/sophia-os/pulls/*)"
+      "Bash(gh api --method PUT repos/maxkender/sophia-os/pulls/*)",
+      "Bash(npm run livrer *)",
+      "Bash(npm run deposer *)",
+      "Bash(npm run deposer)",
+      "Bash(POD_JETON=* npm run livrer *)",
+      "Bash(POD_JETON=* npm run deposer *)",
+      "Bash(POD_JETON=* npm run deposer)"
     ]
   },
   "autoMode": {

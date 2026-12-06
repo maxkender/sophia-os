@@ -1,0 +1,109 @@
+{
+ "id": "fa-084",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Things You Can Learn In One Evening"
+ },
+ "legendes": {
+  "en": "3 Things You Can Learn In One Evening #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta C, Sophia en 3e étape. Full test (quota BLEO V2 du 06/12) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : the sign language alphabet, tie a tie, fold a fitted sheet. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 THINGS",
+       "bronze": true
+      }
+     ],
+     "YOU CAN LEARN",
+     [
+      {
+       "t": "IN ONE EVENING",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE SIGN LANGUAGE",
+     "ALPHABET"
+    ],
+    "video": {
+     "id": "DBQINq0SsAw",
+     "titre": "Learn the ASL Alphabet Fast | American Sign Language ABCs",
+     "chaine": "Learn How to Sign",
+     "vues": "1.9M views",
+     "date": "3 years ago",
+     "duree": "13:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mjylWENsAjiqg9Ctp5NmnDOSyEtVO0KV44Mfk_XOBh1n8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TIE",
+     "A TIE"
+    ],
+    "video": {
+     "id": "4fHMbXWcoq0",
+     "titre": "How to tie a tie EASY WAY (Slowly & Mirrored) Windsor knot",
+     "chaine": "How to tie a tie",
+     "vues": "53M views",
+     "date": "6 years ago",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFUUnQj9xU7fdnvgnZ0fXXDyQ1Yz2eBMpdwR3GJWrkPA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "A NEW TOPIC",
+     "EVERY NIGHT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FOLD A",
+     "FITTED SHEET"
+    ],
+    "video": {
+     "id": "JGZCyVkMhIM",
+     "titre": "How to Fold a Fitted Sheet: Our Best Method",
+     "chaine": "NYT Wirecutter",
+     "vues": "1.2M views",
+     "date": "8 years ago",
+     "duree": "3:26",
+     "avatar": "https://yt3.ggpht.com/GdastF8wDqfyxHFGzx4CVPIx0bvfO2WwwmRmrU_r1x16xFHJj-hbEy6vGfXGDA-3yQDpwgmoJQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

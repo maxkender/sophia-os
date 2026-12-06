@@ -1,0 +1,1064 @@
+{
+ "post_id": "var-apprendre-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 hobbies to make you",
+      "extremely intelligent"
+     ],
+     "texte": "comment vraiment prendre l'habitude d'apprendre"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "texte": "(même si t'as détesté l'école)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_46bb519a.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop binge-watching video essays"
+     ],
+     "texte": "fais-toi un [[plan « si... alors »]]"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour video about history or psychology makes",
+      "you feel like you're learning so much"
+     ],
+     "texte": "« je vais apprendre plus », c'est trop flou. dis plutôt « si je suis dans le bus, [[je lis un article]] »"
+    },
+    "T3": {
+     "en": [
+      "but you're just",
+      "passively watching",
+      "someone else think,"
+     ],
+     "texte": "ton cerveau arrête de choisir [[et suit juste le signal]],"
+    },
+    "T4": {
+     "en": [
+      "and your brain",
+      "never has to do the",
+      "work"
+     ],
+     "texte": "pas besoin de motivation [[ni de volonté]]"
+    },
+    "T6": {
+     "en": [
+      "just watching a video essay does not mean you learnt",
+      "anything, you just wasted 2 hours"
+     ],
+     "texte": "une analyse de 94 études montre que ces plans [[aident vraiment à passer à l'action]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_161ebd66.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 42,
+      "y": 234,
+      "l": 870,
+      "h": 58
+     },
+     "lignes": [
+      {
+       "x": 42,
+       "y": 234,
+       "l": 870,
+       "h": 58,
+       "base": 279
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 349,
+      "l": 812,
+      "h": 80
+     },
+     "lignes": [
+      {
+       "x": 44,
+       "y": 349,
+       "l": 812,
+       "h": 36,
+       "base": 376
+      },
+      {
+       "x": 44,
+       "y": 392,
+       "l": 589,
+       "h": 37,
+       "base": 420
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 394,
+      "y": 460,
+      "l": 568,
+      "h": 453
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 37,
+      "y": 490,
+      "l": 325,
+      "h": 122
+     },
+     "lignes": [
+      {
+       "x": 41,
+       "y": 490,
+       "l": 227,
+       "h": 37,
+       "base": 517
+      },
+      {
+       "x": 37,
+       "y": 533,
+       "l": 312,
+       "h": 37,
+       "base": 561
+      },
+      {
+       "x": 40,
+       "y": 577,
+       "l": 322,
+       "h": 35,
+       "base": 605
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 37,
+      "y": 707,
+      "l": 319,
+      "h": 123
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 707,
+       "l": 235,
+       "h": 36,
+       "base": 735
+      },
+      {
+       "x": 40,
+       "y": 752,
+       "l": 316,
+       "h": 34,
+       "base": 779
+      },
+      {
+       "x": 37,
+       "y": 795,
+       "l": 83,
+       "h": 35,
+       "base": 822
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 385,
+      "y": 829,
+      "l": 7,
+      "h": 19
+     },
+     "lignes": [
+      {
+       "x": 385,
+       "y": 829,
+       "l": 7,
+       "h": 19,
+       "base": 839
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T6",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 945,
+      "l": 876,
+      "h": 82
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 945,
+       "l": 876,
+       "h": 39,
+       "base": 974
+      },
+      {
+       "x": 40,
+       "y": 990,
+       "l": 551,
+       "h": 37,
+       "base": 1018
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "face your fears instead of running"
+     ],
+     "texte": "interroge-toi au lieu de [[relire]]"
+    },
+    "T2": {
+     "en": [
+      "every time you avoid it, the fear gets bigger"
+     ],
+     "texte": "relire donne l'impression de bosser mais [[ça reste pas]]"
+    },
+    "T3": {
+     "en": [
+      "the conversation",
+      "you keep putting",
+      "off, the class you're",
+      "scared to speak in,"
+     ],
+     "texte": "ferme la page et essaie de te rappeler tout ce que t'as appris, même en vrac,"
+    },
+    "T4": {
+     "en": [
+      "the thing you think",
+      "you'll fail at"
+     ],
+     "texte": "c'est cet effort [[qui te fait apprendre]]"
+    },
+    "T5": {
+     "en": [
+      "the more you do things scared, the faster you learn",
+      "and the easier hard things get"
+     ],
+     "texte": "dans une étude de 2006, ceux qui s'interrogeaient [[retenaient plus une semaine après]] que ceux qui relisaient"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_015e2113.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 41,
+      "y": 232,
+      "l": 854,
+      "h": 60
+     },
+     "lignes": [
+      {
+       "x": 41,
+       "y": 232,
+       "l": 854,
+       "h": 60,
+       "base": 279
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 42,
+      "y": 342,
+      "l": 708,
+      "h": 37
+     },
+     "lignes": [
+      {
+       "x": 42,
+       "y": 342,
+       "l": 708,
+       "h": 37,
+       "base": 370
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 44,
+      "y": 397,
+      "l": 558,
+      "h": 446
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 627,
+      "y": 417,
+      "l": 315,
+      "h": 167
+     },
+     "lignes": [
+      {
+       "x": 627,
+       "y": 417,
+       "l": 271,
+       "h": 36,
+       "base": 445
+      },
+      {
+       "x": 628,
+       "y": 462,
+       "l": 268,
+       "h": 36,
+       "base": 489
+      },
+      {
+       "x": 628,
+       "y": 505,
+       "l": 312,
+       "h": 36,
+       "base": 533
+      },
+      {
+       "x": 629,
+       "y": 549,
+       "l": 301,
+       "h": 35,
+       "base": 576
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 627,
+      "y": 635,
+      "l": 304,
+      "h": 80
+     },
+     "lignes": [
+      {
+       "x": 627,
+       "y": 635,
+       "l": 304,
+       "h": 37,
+       "base": 663
+      },
+      {
+       "x": 627,
+       "y": 679,
+       "l": 181,
+       "h": 36,
+       "base": 707
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 859,
+      "l": 833,
+      "h": 81
+     },
+     "lignes": [
+      {
+       "x": 36,
+       "y": 859,
+       "l": 833,
+       "h": 37,
+       "base": 887
+      },
+      {
+       "x": 36,
+       "y": 903,
+       "l": 489,
+       "h": 37,
+       "base": 931
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "play chess"
+     ],
+     "texte": "revois-le [[le lendemain]]"
+    },
+    "T2": {
+     "en": [
+      "chess forces you to think ahead, spot patterns,",
+      "and constantly ask \"what am i missing?\""
+     ],
+     "texte": "bachoter a l'air efficace, mais une petite révision un ou deux jours après [[le grave dans ta tête]]"
+    },
+    "T3": {
+     "en": [
+      "don't just play random",
+      "games, analyse them",
+      "afterwards"
+     ],
+     "texte": "prends 2 minutes pour revoir [[la leçon d'hier]]"
+    },
+    "T4": {
+     "en": [
+      "even 20–30 minutes a",
+      "day trains your brain",
+      "to solve problems",
+      "instead of just reacting"
+     ],
+     "texte": "une synthèse de 300+ expériences sur la mémoire montre que [[espacer bat le bachotage]] sur la durée"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0d53a61f.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 42,
+      "y": 224,
+      "l": 267,
+      "h": 54
+     },
+     "lignes": [
+      {
+       "x": 42,
+       "y": 224,
+       "l": 267,
+       "h": 54,
+       "base": 266
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 320,
+      "l": 765,
+      "h": 82
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 320,
+       "l": 765,
+       "h": 38,
+       "base": 349
+      },
+      {
+       "x": 41,
+       "y": 365,
+       "l": 651,
+       "h": 37,
+       "base": 393
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 40,
+      "y": 435,
+      "l": 508,
+      "h": 561
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 569,
+      "y": 477,
+      "l": 359,
+      "h": 116
+     },
+     "lignes": [
+      {
+       "x": 570,
+       "y": 478,
+       "l": 357,
+       "h": 34,
+       "base": 504
+      },
+      {
+       "x": 570,
+       "y": 522,
+       "l": 345,
+       "h": 34,
+       "base": 548
+      },
+      {
+       "x": 570,
+       "y": 564,
+       "l": 173,
+       "h": 36,
+       "base": 591
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 565,
+      "y": 672,
+      "l": 371,
+      "h": 167
+     },
+     "lignes": [
+      {
+       "x": 566,
+       "y": 672,
+       "l": 360,
+       "h": 35,
+       "base": 699
+      },
+      {
+       "x": 565,
+       "y": 715,
+       "l": 332,
+       "h": 37,
+       "base": 743
+      },
+      {
+       "x": 566,
+       "y": 759,
+       "l": 290,
+       "h": 36,
+       "base": 787
+      },
+      {
+       "x": 567,
+       "y": 802,
+       "l": 369,
+       "h": 37,
+       "base": 830
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "fais bosser [[ton tel pour toi]]"
+    },
+    "T2": {
+     "en": [
+      "every hour you spend scrolling is an hour you could",
+      "spend developing your mind"
+     ],
+     "texte": "tu vas prendre ton tel cent fois aujourd'hui de toute façon, alors [[autant qu'une serve à apprendre]]"
+    },
+    "T3": {
+     "en": [
+      "read 10 pages a day, even",
+      "when you don't feel like it"
+     ],
+     "texte": "[[une leçon de 5 min]] tient dans une file d'attente ou un trajet"
+    },
+    "T4": {
+     "en": [
+      "you say you want to read",
+      "more, but get caught in the",
+      "algorithm every time"
+     ],
+     "texte": "et le lendemain, le sujet te revient en tête [[sans même forcer]]"
+    },
+    "T5": {
+     "en": [
+      "i used to doomscroll all day",
+      "but now use this thing that",
+      "blocks my apps until i read",
+      "for 20 minutes"
+     ],
+     "texte": "mes 5 min du jour sur [[l'appli Sophia]] : pourquoi Camus imagine Sisyphe heureux. et ce soir je sais encore l'expliquer"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 47,
+      "y": 229,
+      "l": 830,
+      "h": 60
+     },
+     "lignes": [
+      {
+       "x": 47,
+       "y": 229,
+       "l": 830,
+       "h": 60,
+       "base": 276
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 39,
+      "y": 335,
+      "l": 833,
+      "h": 80
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 335,
+       "l": 833,
+       "h": 39,
+       "base": 362
+      },
+      {
+       "x": 40,
+       "y": 376,
+       "l": 461,
+       "h": 39,
+       "base": 406
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 555,
+      "y": 380,
+      "l": 431,
+      "h": 822
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 33,
+      "y": 495,
+      "l": 424,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 33,
+       "y": 495,
+       "l": 424,
+       "h": 37,
+       "base": 522
+      },
+      {
+       "x": 35,
+       "y": 538,
+       "l": 411,
+       "h": 36,
+       "base": 566
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 33,
+      "y": 627,
+      "l": 446,
+      "h": 123
+     },
+     "lignes": [
+      {
+       "x": 34,
+       "y": 627,
+       "l": 411,
+       "h": 37,
+       "base": 654
+      },
+      {
+       "x": 33,
+       "y": 670,
+       "l": 446,
+       "h": 37,
+       "base": 698
+      },
+      {
+       "x": 33,
+       "y": 712,
+       "l": 335,
+       "h": 38,
+       "base": 741
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 30,
+      "y": 819,
+      "l": 443,
+      "h": 165
+     },
+     "lignes": [
+      {
+       "x": 33,
+       "y": 819,
+       "l": 440,
+       "h": 36,
+       "base": 846
+      },
+      {
+       "x": 33,
+       "y": 862,
+       "l": 434,
+       "h": 37,
+       "base": 890
+      },
+      {
+       "x": 30,
+       "y": 906,
+       "l": 435,
+       "h": 36,
+       "base": 934
+      },
+      {
+       "x": 30,
+       "y": 949,
+       "l": 239,
+       "h": 35,
+       "base": 977
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 691,
+      "y": 1212,
+      "l": 291,
+      "h": 124
+     }
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "journal every night"
+     ],
+     "texte": "un jour raté ? [[continue]]"
+    },
+    "T2": {
+     "en": [
+      "your thoughts feel messy and unclear until you try to",
+      "write them down"
+     ],
+     "texte": "un jour sauté, on dirait un échec, alors la plupart des gens [[lâchent tout]]"
+    },
+    "T3": {
+     "en": [
+      "even 5 minutes before",
+      "bed is proven to help",
+      "you think more clearly"
+     ],
+     "texte": "mais dans une étude de l'UCL, rater un jour [[n'a presque rien changé]] à l'habitude,"
+    },
+    "T4": {
+     "en": [
+      "and you start noticing",
+      "patterns in your own life",
+      "you'd never see otherwise"
+     ],
+     "texte": "il a fallu environ 66 jours pour que ça devienne automatique, alors [[reviens juste demain]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0f4215fd.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 239,
+      "l": 470,
+      "h": 56
+     },
+     "lignes": [
+      {
+       "x": 35,
+       "y": 239,
+       "l": 470,
+       "h": 56,
+       "base": 282
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 38,
+      "y": 351,
+      "l": 856,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 351,
+       "l": 855,
+       "h": 37,
+       "base": 379
+      },
+      {
+       "x": 38,
+       "y": 395,
+       "l": 276,
+       "h": 35,
+       "base": 423
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 486,
+      "y": 486,
+      "l": 528,
+      "h": 504
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 45,
+      "y": 536,
+      "l": 363,
+      "h": 124
+     },
+     "lignes": [
+      {
+       "x": 46,
+       "y": 536,
+       "l": 362,
+       "h": 32,
+       "base": 564
+      },
+      {
+       "x": 48,
+       "y": 578,
+       "l": 339,
+       "h": 38,
+       "base": 608
+      },
+      {
+       "x": 45,
+       "y": 624,
+       "l": 360,
+       "h": 36,
+       "base": 651
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 726,
+      "l": 428,
+      "h": 124
+     },
+     "lignes": [
+      {
+       "x": 41,
+       "y": 726,
+       "l": 354,
+       "h": 37,
+       "base": 754
+      },
+      {
+       "x": 40,
+       "y": 770,
+       "l": 392,
+       "h": 36,
+       "base": 798
+      },
+      {
+       "x": 41,
+       "y": 814,
+       "l": 427,
+       "h": 36,
+       "base": 842
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    }
+   ]
+  }
+ }
+}

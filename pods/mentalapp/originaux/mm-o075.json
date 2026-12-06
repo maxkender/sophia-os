@@ -14,7 +14,8 @@
   "hu": "dopaminlöketek, aszerint, mit hagynak maguk után #dopamin #mentalmaxxing #tierlist #önfejlesztés",
   "pl": "strzały dopaminy według tego, co po nich zostaje #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
   "pt-BR": "doses de dopamina, pelo que deixam em você #dopamina #mentalmaxxing #tierlist #desenvolvimentopessoal",
-  "ro": "doze de dopamină, clasate după ce-ți lasă #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala"
+  "ro": "doze de dopamină, clasate după ce-ți lasă #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "sr": "dopamin hitovi, rangirani po tome šta ti ostave #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "mise": "classique",
@@ -37,7 +38,8 @@
    "hu": "tier list:",
    "pl": "tier list:",
    "pt-BR": "tier list das",
-   "ro": "tier list cu"
+   "ro": "tier list cu",
+   "sr": "tier lista"
   },
   "gros": {
    "en": "Dopamine",
@@ -49,7 +51,8 @@
    "hu": "dopamin",
    "pl": "strzały",
    "pt-BR": "doses de",
-   "ro": "doze de"
+   "ro": "doze de",
+   "sr": "Dopamin"
   },
   "bas": {
    "en": "hits",
@@ -61,7 +64,8 @@
    "hu": "löketek",
    "pl": "dopaminy",
    "pt-BR": "dopamina",
-   "ro": "dopamină"
+   "ro": "dopamină",
+   "sr": "hitova"
   },
   "edition": {
    "en": "earned edition",
@@ -73,7 +77,8 @@
    "hu": "kiérdemelt kiadás",
    "pl": "edycja zasłużona",
    "pt-BR": "edição merecida",
-   "ro": "ediția meritată"
+   "ro": "ediția meritată",
+   "sr": "zasluženo izdanje"
   },
   "par_langue": {
    "fr": {
@@ -183,6 +188,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -196,7 +213,8 @@
   "hu": "légy őszinte",
   "pl": "bądź szczery",
   "pt-BR": "seja sincero",
-  "ro": "fii sincer"
+  "ro": "fii sincer",
+  "sr": "budi iskren"
  },
  "pied": {
   "en": "which one did you get today?",
@@ -208,7 +226,8 @@
   "hu": "ma melyik volt meg?",
   "pl": "który miałeś dziś?",
   "pt-BR": "qual você teve hoje?",
-  "ro": "ce doză ai prins azi?"
+  "ro": "ce doză ai prins azi?",
+  "sr": "koji si dobio danas?"
  },
  "rangs": [
   {
@@ -225,7 +244,8 @@
     "hu": "kiérdemelt, tartós",
     "pl": "zasłużone, trwałe",
     "pt-BR": "merecido, dura",
-    "ro": "meritat, durează"
+    "ro": "meritat, durează",
+    "sr": "zasluženo, traje"
    },
    "cases": [
     {
@@ -246,7 +266,8 @@
       "hu": "befejezni,|amit elkezdesz",
       "pl": "kończenie|tego, co zaczynasz",
       "pt-BR": "terminar o que|você começa",
-      "ro": "să termini|ce începi"
+      "ro": "să termini|ce începi",
+      "sr": "završiti|što počneš"
      }
     },
     {
@@ -270,7 +291,8 @@
       "hu": "egy nap|a szabadban",
       "pl": "dzień|w naturze",
       "pt-BR": "um dia na|natureza",
-      "ro": "o zi|în natură"
+      "ro": "o zi|în natură",
+      "sr": "dan|u prirodi"
      }
     },
     {
@@ -291,7 +313,8 @@
       "hu": "profi lenni|valamiben",
       "pl": "opanować|umiejętność",
       "pt-BR": "dominar uma|habilidade",
-      "ro": "să stăpânești|un skill"
+      "ro": "să stăpânești|un skill",
+      "sr": "savladati|veštinu"
      }
     }
    ]
@@ -310,7 +333,8 @@
     "hu": "erős",
     "pl": "mocne",
     "pt-BR": "forte",
-    "ro": "puternic"
+    "ro": "puternic",
+    "sr": "jako"
    },
    "cases": [
     {
@@ -331,7 +355,8 @@
       "hu": "reggeli|napfény",
       "pl": "poranne|słońce",
       "pt-BR": "sol|da manhã",
-      "ro": "soare|de dimineață"
+      "ro": "soare|de dimineață",
+      "sr": "jutarnje|sunce"
      }
     },
     {
@@ -352,7 +377,8 @@
       "hu": "hideg víz|az arcodra",
       "pl": "zimna woda|na twarz",
       "pt-BR": "água fria|no rosto",
-      "ro": "apă rece|pe față"
+      "ro": "apă rece|pe față",
+      "sr": "hladna voda|na lice"
      }
     },
     {
@@ -373,7 +399,8 @@
       "hu": "egy parti|sakk",
       "pl": "partia|szachów",
       "pt-BR": "uma partida|de xadrez",
-      "ro": "o partidă|de șah"
+      "ro": "o partidă|de șah",
+      "sr": "partija|šaha"
      }
     },
     {
@@ -394,7 +421,8 @@
       "hu": "főzni|a haveroknak",
       "pl": "gotowanie|dla znajomych",
       "pt-BR": "cozinhar|pros amigos",
-      "ro": "gătit|pentru amici"
+      "ro": "gătit|pentru amici",
+      "sr": "kuvanje|za drugare"
      }
     }
    ]
@@ -413,7 +441,8 @@
     "hu": "stabil",
     "pl": "solidne",
     "pt-BR": "sólido",
-    "ro": "solid"
+    "ro": "solid",
+    "sr": "solidno"
    },
    "cases": [
     {
@@ -434,7 +463,8 @@
       "hu": "egy teljes|éjszakai alvás",
       "pl": "przespana|cała noc",
       "pt-BR": "uma noite|inteira de sono",
-      "ro": "somn bun|toată noaptea"
+      "ro": "somn bun|toată noaptea",
+      "sr": "cela noć|sna"
      }
     },
     {
@@ -455,7 +485,8 @@
       "hu": "új album",
       "pl": "nowy album",
       "pt-BR": "álbum novo",
-      "ro": "album nou"
+      "ro": "album nou",
+      "sr": "novi album"
      }
     },
     {
@@ -476,7 +507,8 @@
       "hu": "kisállat|simogatás",
       "pl": "przytulanie|zwierzaka",
       "pt-BR": "carinho|no pet",
-      "ro": "îmbrățișări|cu animalul"
+      "ro": "îmbrățișări|cu animalul",
+      "sr": "maženje ljubimca"
      }
     },
     {
@@ -497,7 +529,8 @@
       "hu": "séta|vacsora után",
       "pl": "spacer|po kolacji",
       "pt-BR": "caminhar|pós-janta",
-      "ro": "o plimbare|după cină"
+      "ro": "o plimbare|după cină",
+      "sr": "šetnja|posle večere"
      }
     }
    ]
@@ -516,7 +549,8 @@
     "hu": "kölcsönvett",
     "pl": "pożyczone",
     "pt-BR": "emprestado",
-    "ro": "împrumutat"
+    "ro": "împrumutat",
+    "sr": "pozajmljeno"
    },
    "cases": [
     {
@@ -537,7 +571,8 @@
       "hu": "egy kávé",
       "pl": "jedna kawa",
       "pt-BR": "um café",
-      "ro": "o singură|cafea"
+      "ro": "o singură|cafea",
+      "sr": "jedna kafa"
      }
     },
     {
@@ -558,7 +593,8 @@
       "hu": "filmest",
       "pl": "wieczór filmowy",
       "pt-BR": "noite de filme",
-      "ro": "seară|de film"
+      "ro": "seară|de film",
+      "sr": "filmsko veče"
      }
     },
     {
@@ -579,7 +615,8 @@
       "hu": "online|vásárlás",
       "pl": "zakupy|online",
       "pt-BR": "compras|online",
-      "ro": "shopping|online"
+      "ro": "shopping|online",
+      "sr": "onlajn|kupovina"
      }
     },
     {
@@ -600,7 +637,8 @@
       "hu": "régi playlistek",
       "pl": "stare playlisty",
       "pt-BR": "playlists|antigas",
-      "ro": "playlisturi|vechi"
+      "ro": "playlisturi|vechi",
+      "sr": "stare plejliste"
      }
     }
    ]
@@ -619,7 +657,8 @@
     "hu": "olcsó",
     "pl": "tanie",
     "pt-BR": "barato",
-    "ro": "ieftin"
+    "ro": "ieftin",
+    "sr": "jeftino"
    },
    "cases": [
     {
@@ -640,7 +679,8 @@
       "hu": "cukorlöket",
       "pl": "cukrowy|haj",
       "pt-BR": "pico de|açúcar",
-      "ro": "val de zahăr"
+      "ro": "val de zahăr",
+      "sr": "nalet šećera"
      }
     },
     {
@@ -661,7 +701,8 @@
       "hu": "lájkok|a posztjaidon",
       "pl": "lajki|pod postami",
       "pt-BR": "likes nos|seus posts",
-      "ro": "like-uri|la postări"
+      "ro": "like-uri|la postări",
+      "sr": "lajkovi na|objave"
      }
     },
     {
@@ -682,7 +723,8 @@
       "hu": "ranked meccsek",
       "pl": "rankedy",
       "pt-BR": "partidas|ranqueadas",
-      "ro": "meciuri|ranked"
+      "ro": "meciuri|ranked",
+      "sr": "rankovane partije"
      }
     },
     {
@@ -703,7 +745,8 @@
       "hu": "youtube|az ágyban",
       "pl": "youtube|w łóżku",
       "pt-BR": "youtube|na cama",
-      "ro": "youtube|în pat"
+      "ro": "youtube|în pat",
+      "sr": "youtube|u krevetu"
      }
     }
    ]
@@ -723,7 +766,8 @@
    "hu": "lemerít",
    "pl": "drenuje cię",
    "pt-BR": "te esgota",
-   "ro": "te golește"
+   "ro": "te golește",
+   "sr": "isisava te"
   },
   "cases": [
    {
@@ -744,7 +788,8 @@
      "hu": "„csak egy reel”",
      "pl": "„tylko jeden reel”",
      "pt-BR": "“só um reel”",
-     "ro": "„doar un reel”"
+     "ro": "„doar un reel”",
+     "sr": "“samo jedan rils”"
     }
    },
    {
@@ -765,7 +810,8 @@
      "hu": "fogadási appok",
      "pl": "bukmacherka",
      "pt-BR": "apps de aposta",
-     "ro": "aplicații|de pariuri"
+     "ro": "aplicații|de pariuri",
+     "sr": "kladionice"
     }
    },
    {
@@ -786,7 +832,8 @@
      "hu": "gaming|hajnali 2-ig",
      "pl": "granie|do 2 w nocy",
      "pt-BR": "games|até as 2h",
-     "ro": "gaming|până la 2"
+     "ro": "gaming|până la 2",
+     "sr": "gejming|do 2h"
     }
    },
    {
@@ -807,7 +854,8 @@
      "hu": "a te tipped|(kommenteld)",
      "pl": "twój typ|(skomentuj)",
      "pt-BR": "sua opção|(comenta)",
-     "ro": "opțiunea ta|(comentează)"
+     "ro": "opțiunea ta|(comentează)",
+     "sr": "tvoja opcija|(komentar)"
     }
    }
   ]

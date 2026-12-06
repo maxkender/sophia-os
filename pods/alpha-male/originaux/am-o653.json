@@ -1,0 +1,57 @@
+{
+ "source_id": "am-o653",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7567a3a0-37ce-480d-89b3-bafcaea0dfb9",
+ "titre": "Small things that instantly make a man more interesting #men #interesting #charisma #conversation #selfimprovement",
+ "musique_titre": "boohoo",
+ "musique_url": "https://www.tiktok.com/music/boohoo-7228135360868649774",
+ "inspirations": [
+  "7567a3a0-37ce-480d-89b3-bafcaea0dfb9"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO V2, 06/12. Déclinaison G1 de la ligne 57 de la boîte (parent 7567a3a0, notre am-o117). Accroche du parent mot pour mot. Même format : la chose + une ligne. Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 6, 1) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 06/12) appliqué à la slide Sophia — conversations : toujours avoir quelque chose d'intéressant à dire.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "fac5f0fb",
+   "texte_overlay": "Small things that instantly make\na man more interesting",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "69f6381e",
+   "texte_overlay": "1. One trip with a real story",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "5b33862d",
+   "texte_overlay": "2. One skill people don't expect",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "fc55e58d",
+   "texte_overlay": "3. Always something interesting to say\n\nA new fact a day is enough.",
+   "texte_sophia": "3. Always something interesting to say.\nI get a new fact a day on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "499475f1",
+   "texte_overlay": "4. One book you can talk about for an hour",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "3d78eee4",
+   "texte_overlay": "5. Opinions, held lightly",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "f9ccbdd2",
+   "texte_overlay": "6. Curiosity about everyone",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/1.jpg"
+  }
+ ]
+}

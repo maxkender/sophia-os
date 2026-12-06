@@ -63,6 +63,8 @@ export type Zone = {
   espace?: number;
   /** `texte`, `legende` : aligné à gauche dans sa largeur de mise en page (son paragraphe de « practice speaking without filler words »). */
   aligne?: "gauche";
+  /** `legende` : en Open Sans Bold Italic (ses catégories « cultural hobbies »). */
+  italique?: boolean;
   /** `titre` : en Playfair Display Bold (ses titres en gras). */
   gras?: boolean;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -493,7 +495,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (z.type === "masque" || z.type === "efface") continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}) };
+    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.italique && z.type === "legende" ? { police: POLICE.legendeItalique } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}) };
     const lm = Math.min(L - 40, z.largeur ?? l);
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, lm, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);

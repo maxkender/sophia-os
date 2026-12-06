@@ -1,0 +1,737 @@
+{
+ "id": "tg-035",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7710706163360255263",
+  "vues": 532100,
+  "publie_le": "2026-11-21",
+  "accroche": "10/10 niche hobbies that actually work if you have adhd"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "65ab3f8d-14fb-47ac-b2cc-c9a87993ee18",
+ "titre": {
+  "en": "10/10 niche hobbies that actually work if you have adhd",
+  "bg": "10/10 нишови хобита, които наистина работят, ако имаш адхд",
+  "cs": "10/10 neobvyklých koníčků, které fakt fungují, když máš adhd",
+  "de": "10/10 nischen-hobbys, die wirklich funktionieren, wenn du adhs hast",
+  "el": "10/10 ιδιαίτερα χόμπι που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hobbies de nicho que sí funcionan si tienes tdah",
+  "fr": "10/10 loisirs de niche qui marchent vraiment quand on a un tdah",
+  "hu": "10/10 különleges hobbi, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 hobby di nicchia che funzionano davvero se hai l'adhd",
+  "lv": "10/10 nišas hobiji, kas tiešām strādā, ja tev ir adhd",
+  "pt-BR": "10/10 hobbies de nicho que realmente funcionam se você tem tdah",
+  "ro": "10/10 hobby-uri de nișă care chiar funcționează dacă ai adhd",
+  "sr": "10/10 neobičnih hobija koji stvarno pomažu ako imaš adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan niş hobiler"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #focus #brain #niche",
+  "bg": "#адхд #хобита #фокус #мозък #нишово",
+  "cs": "#adhd #konicky #fokus #mozek #nika",
+  "de": "#adhs #hobbys #fokus #gehirn #nische",
+  "el": "#δεπυ #χόμπι #συγκέντρωση #εγκέφαλος #niche",
+  "es-419": "#tdah #hobbies #enfoque #cerebro #nicho",
+  "fr": "#tdah #loisirs #concentration #cerveau #niche",
+  "hu": "#adhd #hobbi #fókusz #agy #különleges",
+  "it": "#adhd #hobby #concentrazione #cervello #nicchia",
+  "lv": "#adhd #hobiji #fokuss #smadzenes #niša",
+  "pt-BR": "#tdah #hobbies #foco #cerebro #nicho",
+  "ro": "#adhd #hobby #focus #creier #nișă",
+  "sr": "#adhd #hobi #fokus #mozak #neobično",
+  "tr": "#dehb #hobi #niş #odak #beyin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-003 (famille gagnante de la boîte du 30/11 : el 7,2 k, it 5,8 k, de 4,2 k), titre du parent mot pour mot, autres loisirs, autres images, autre CTA (B). Couverture : une IRM neuve (irm-035). Slide Atala sur une photo de course de la banque (4b54aed1), slide Artura sur un tableau ou un musée de la banque (17aca04b), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« decoding your food », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
+ "banque": {
+  "images/banque/a-miroir.jpg": "17aca04b-f84a-4be0-b2bb-5dce3b34b4e3",
+  "images/banque/repas-035.jpg": "1d53c347-5c5d-4ceb-aaec-0622393d6503"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-035.jpg",
+   "en": {
+    "titre": "10/10 niche hobbies that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 нишови хобита, които\nнаистина работят при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 neobvyklých koníčků,\nkteré fakt fungují při adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 nischen-hobbys, die\nbei adhs wirklich funktionieren",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 ιδιαίτερα χόμπι που\nδουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies de nicho que sí\nfuncionan si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs de niche qui\nmarchent vraiment avec un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 különleges hobbi, ami\ntényleg működik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby di nicchia che\nfunzionano davvero se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 nišas hobiji, kas tiešām\nstrādā, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies de nicho que\nfuncionam de verdade com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri de nișă care\nchiar funcționează cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 neobičnih hobija koji\nstvarno pomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan niş hobiler",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/calligraphie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "calligraphy",
+    "accroche": "one stroke, _one breath_, _full focus_",
+    "colonne": [
+     "each stroke takes a second and you see right away if it worked, so a scattered brain locks onto the _pen_"
+    ],
+    "chute": "a broad nib pen and cheap ink to start"
+   },
+   "bg": {
+    "nom": "калиграфия",
+    "accroche": "един щрих, _един дъх_, _пълен фокус_",
+    "colonne": [
+     "всеки щрих трае секунда и веднага виждаш дали е станал, така разпиляният мозък остава на _перото_"
+    ],
+    "chute": "широко перо и евтино мастило стигат"
+   },
+   "cs": {
+    "nom": "kaligrafie",
+    "accroche": "jeden tah, _jeden nádech_, _plný fokus_",
+    "colonne": [
+     "každý tah trvá vteřinu a hned vidíš, jestli se povedl, takže roztěkaný mozek se přilepí k _peru_"
+    ],
+    "chute": "široké pero a levný inkoust na začátek"
+   },
+   "de": {
+    "nom": "kalligrafie",
+    "accroche": "ein strich, _ein atemzug_, _voller fokus_",
+    "colonne": [
+     "jeder strich dauert eine sekunde und du siehst sofort, ob er sitzt, also bleibt ein zerstreuter kopf an der _feder_"
+    ],
+    "chute": "eine breite feder und günstige tinte reichen"
+   },
+   "el": {
+    "nom": "καλλιγραφία",
+    "accroche": "μία πινελιά, _μία ανάσα_, _πλήρης προσοχή_",
+    "colonne": [
+     "κάθε γραμμή κρατάει ένα δευτερόλεπτο και βλέπεις αμέσως αν πέτυχε, οπότε το σκόρπιο μυαλό κολλάει στην _πένα_"
+    ],
+    "chute": "μια φαρδιά πένα και φθηνό μελάνι"
+   },
+   "es-419": {
+    "nom": "caligrafía",
+    "accroche": "un trazo, _una respiración_, _toda tu atención_",
+    "colonne": [
+     "cada trazo dura un segundo y ves al instante si salió bien, así que un cerebro disperso se engancha a la _pluma_"
+    ],
+    "chute": "una pluma ancha y tinta barata para empezar"
+   },
+   "fr": {
+    "nom": "la calligraphie",
+    "accroche": "un trait, _un souffle_, _pleine attention_",
+    "colonne": [
+     "chaque trait prend une seconde et tu vois tout de suite si c'est réussi, alors un cerveau éparpillé se fixe sur la _plume_"
+    ],
+    "chute": "une plume large et de l'encre pas chère"
+   },
+   "hu": {
+    "nom": "kalligráfia",
+    "accroche": "egy vonás, _egy levegő_, _teljes fókusz_",
+    "colonne": [
+     "minden vonás egy másodperc, és rögtön látod, sikerült-e, így a szétszórt agy rátapad a _tollra_"
+    ],
+    "chute": "egy széles hegyű toll és olcsó tinta elég"
+   },
+   "it": {
+    "nom": "calligrafia",
+    "accroche": "un tratto, _un respiro_, _tutta l'attenzione_",
+    "colonne": [
+     "ogni tratto dura un secondo e vedi subito se è riuscito, così un cervello sparpagliato si aggancia al _pennino_"
+    ],
+    "chute": "un pennino largo e inchiostro economico"
+   },
+   "lv": {
+    "nom": "kaligrāfija",
+    "accroche": "viens vilciens, _viena elpa_, _pilns fokuss_",
+    "colonne": [
+     "katrs vilciens aizņem sekundi, un tu uzreiz redzi, vai izdevās, tāpēc izklaidīgs prāts pieķeras _spalvai_"
+    ],
+    "chute": "plata spalva un lēta tinte sākumam"
+   },
+   "pt-BR": {
+    "nom": "caligrafia",
+    "accroche": "um traço, _um fôlego_, _foco total_",
+    "colonne": [
+     "cada traço leva um segundo e você vê na hora se deu certo, então um cérebro disperso gruda na _caneta_"
+    ],
+    "chute": "uma caneta de ponta larga e tinta barata"
+   },
+   "ro": {
+    "nom": "caligrafie",
+    "accroche": "o linie, _o respirație_, _focus total_",
+    "colonne": [
+     "fiecare linie durează o secundă și vezi imediat dacă a ieșit, așa că un creier împrăștiat rămâne pe _peniță_"
+    ],
+    "chute": "o peniță lată și cerneală ieftină ajung"
+   },
+   "sr": {
+    "nom": "kaligrafija",
+    "accroche": "jedan potez, _jedan dah_, _pun fokus_",
+    "colonne": [
+     "svaki potez traje sekundu i odmah vidiš da li je uspeo, pa se rasut mozak zalepi za _pero_"
+    ],
+    "chute": "široko pero i jeftino mastilo za početak"
+   },
+   "tr": {
+    "nom": "kaligrafi",
+    "accroche": "tek fırça darbesi, _tek nefes_, _tam odak_",
+    "colonne": [
+     "her darbe bir saniye sürer ve işe yarayıp yaramadığını hemen görürsün, böylece dağınık bir beyin _kaleme_ kilitlenir"
+    ],
+    "chute": "geniş uçlu bir kalem ve ucuz mürekkep yeter"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-035.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "decoding your food",
+    "accroche": "a nerdy hobby _for foodies_",
+    "colonne": [
+     "seeing your meals as nutrients is oddly satisfying, and patterns show up within a week",
+     "i snap each plate with the calyra app and look at the protein, carbs and fat"
+    ],
+    "chute": "one photo before each meal, that's the whole hobby"
+   },
+   "de": {
+    "nom": "dein essen entschlüsseln",
+    "accroche": "ein nerd-hobby _für foodies_",
+    "colonne": [
+     "deine mahlzeiten als nährstoffe zu sehen ist seltsam befriedigend, und muster zeigen sich in einer woche",
+     "ich fotografiere jeden teller mit der calyra-app und schaue protein, kohlenhydrate und fett an"
+    ],
+    "chute": "ein foto vor jeder mahlzeit, das ist das hobby"
+   },
+   "bg": {
+    "nom": "да разгадаеш храната си",
+    "accroche": "нърд хоби _за гурмани_",
+    "colonne": [
+     "да виждаш храненията си като вещества е странно приятно, а моделите се появяват за седмица",
+     "снимам всяка чиния с приложението calyra и гледам протеин, въглехидрати и мазнини"
+    ],
+    "chute": "една снимка преди всяко хранене, това е хобито"
+   },
+   "ro": {
+    "nom": "să-ți decodezi mâncarea",
+    "accroche": "un hobby de tocilar _pentru gurmanzi_",
+    "colonne": [
+     "să-ți vezi mesele ca nutrienți e ciudat de satisfăcător, iar tiparele apar într-o săptămână",
+     "fotografiez fiecare farfurie cu aplicația calyra și mă uit la proteine, carbohidrați și grăsimi"
+    ],
+    "chute": "o poză înainte de fiecare masă, ăsta e hobby-ul"
+   },
+   "hu": {
+    "nom": "az ételed megfejtése",
+    "accroche": "kocka hobbi _ínyenceknek_",
+    "colonne": [
+     "furcsán jó tápanyagként látni az ételeidet, és egy hét alatt kijönnek a minták",
+     "minden tányért a calyra alkalmazással fotózok le, és a makrókat nézem"
+    ],
+    "chute": "egy fotó minden étkezés előtt, ennyi a hobbi"
+   },
+   "sr": {
+    "nom": "dešifrovanje hrane",
+    "accroche": "štreberski hobi _za gurmane_",
+    "colonne": [
+     "čudno je zadovoljavajuće videti obroke kao nutrijente, a obrasci se pojave za nedelju",
+     "svaki tanjir slikam aplikacijom calyra i gledam proteine, ugljene hidrate i masti"
+    ],
+    "chute": "jedna slika pre svakog obroka, to je ceo hobi"
+   },
+   "pt-BR": {
+    "nom": "decifrar sua comida",
+    "accroche": "um hobby nerd _pra quem ama comer_",
+    "colonne": [
+     "ver suas refeições como nutrientes é estranhamente satisfatório, e os padrões aparecem em uma semana",
+     "fotografo cada prato com o app calyra e olho proteína, carboidrato e gordura"
+    ],
+    "chute": "uma foto antes de cada refeição, esse é o hobby"
+   },
+   "fr": {
+    "nom": "décoder ce que tu manges",
+    "accroche": "un loisir de geek _pour gourmands_",
+    "colonne": [
+     "voir tes repas en nutriments, c'est étrangement satisfaisant, et les habitudes apparaissent en une semaine",
+     "je prends chaque assiette avec l'appli calyra et je regarde protéines, glucides et lipides"
+    ],
+    "chute": "une photo avant chaque repas, c'est tout"
+   },
+   "it": {
+    "nom": "decifrare il tuo cibo",
+    "accroche": "un hobby nerd _per buongustai_",
+    "colonne": [
+     "vedere i pasti come nutrienti è stranamente soddisfacente, e le abitudini emergono in una settimana",
+     "fotografo ogni piatto con l'app calyra e guardo proteine, carboidrati e grassi"
+    ],
+    "chute": "una foto prima di ogni pasto, tutto qui"
+   },
+   "es-419": {
+    "nom": "descifrar tu comida",
+    "accroche": "un hobby nerd _para foodies_",
+    "colonne": [
+     "ver tus comidas como nutrientes es raramente satisfactorio, y los patrones aparecen en una semana",
+     "fotografío cada plato con la app calyra y veo proteína, carbohidratos y grasa"
+    ],
+    "chute": "una foto antes de cada comida, eso es todo"
+   },
+   "el": {
+    "nom": "αποκωδικοποίησε το φαγητό",
+    "accroche": "ένα nerdy χόμπι _για foodies_",
+    "colonne": [
+     "να βλέπεις τα γεύματα ως θρεπτικά είναι παράξενα ικανοποιητικό, και τα μοτίβα φαίνονται σε μια εβδομάδα",
+     "φωτογραφίζω κάθε πιάτο με την εφαρμογή calyra και βλέπω πρωτεΐνη, υδατάνθρακες, λιπαρά"
+    ],
+    "chute": "μια φωτό πριν από κάθε γεύμα, αυτό είναι όλο"
+   },
+   "tr": {
+    "nom": "yemeğini çözmek",
+    "accroche": "_yemek meraklıları_ için inek hobisi",
+    "colonne": [
+     "öğünlerini besin olarak görmek garip derecede tatmin edici, kalıplar bir haftada ortaya çıkar",
+     "her tabağı calyra uygulamasıyla çekip protein, karbonhidrat ve yağa bakıyorum"
+    ],
+    "chute": "her öğünden önce bir fotoğraf, hobi bu kadar"
+   },
+   "lv": {
+    "nom": "atšifrēt savu ēdienu",
+    "accroche": "nerdu hobijs _gardēžiem_",
+    "colonne": [
+     "redzēt maltītes kā uzturvielas ir dīvaini apmierinoši, un likumsakarības parādās nedēļas laikā",
+     "katru šķīvi nofotografēju ar lietotni calyra un skatos olbaltumvielas, ogļhidrātus un taukus"
+    ],
+    "chute": "viena bilde pirms katras maltītes, tas ir viss"
+   },
+   "cs": {
+    "nom": "luštit své jídlo",
+    "accroche": "nerdský koníček _pro gurmány_",
+    "colonne": [
+     "vidět jídla jako živiny je zvláštně uspokojivé a vzorce se ukážou do týdne",
+     "každý talíř fotím v aplikaci calyra a koukám na bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "jedna fotka před každým jídlem, to je celé"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/speleo.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "caving",
+    "accroche": "a whole world _under the ground_",
+    "colonne": [
+     "every turn is new and a little scary, so a brain that bores fast stays switched on the whole time"
+    ],
+    "chute": "go with a club, never alone"
+   },
+   "bg": {
+    "nom": "пещерняшство",
+    "accroche": "цял свят _под земята_",
+    "colonne": [
+     "всеки завой е нов и малко страшен, така мозък, който бързо се отегчава, остава _буден_ през цялото време"
+    ],
+    "chute": "ходи с клуб, никога сам"
+   },
+   "cs": {
+    "nom": "jeskyňaření",
+    "accroche": "celý svět _pod zemí_",
+    "colonne": [
+     "každá zatáčka je nová a trochu strašidelná, takže mozek, který se rychle nudí, zůstane celou dobu zapnutý"
+    ],
+    "chute": "jdi s klubem, nikdy sám"
+   },
+   "de": {
+    "nom": "höhlenwandern",
+    "accroche": "eine ganze welt _unter der erde_",
+    "colonne": [
+     "jede biegung ist neu und ein bisschen unheimlich, also bleibt ein kopf, der sich schnell langweilt, die ganze zeit _wach_"
+    ],
+    "chute": "geh mit einem verein, nie allein"
+   },
+   "el": {
+    "nom": "σπηλαιολογία",
+    "accroche": "ένας ολόκληρος κόσμος _κάτω από τη γη_",
+    "colonne": [
+     "κάθε στροφή είναι καινούργια και λίγο τρομακτική, οπότε ένα μυαλό που βαριέται γρήγορα μένει _ξύπνιο_"
+    ],
+    "chute": "πήγαινε με σύλλογο, ποτέ μόνος"
+   },
+   "es-419": {
+    "nom": "espeleología",
+    "accroche": "todo un mundo _bajo tierra_",
+    "colonne": [
+     "cada curva es nueva y un poco intensa, así que un cerebro que se aburre rápido sigue _encendido_"
+    ],
+    "chute": "ve con un club, nunca solo"
+   },
+   "fr": {
+    "nom": "la spéléo",
+    "accroche": "tout un monde _sous la terre_",
+    "colonne": [
+     "chaque virage est nouveau et un peu flippant, alors un cerveau qui s'ennuie vite reste allumé _tout le long_"
+    ],
+    "chute": "va avec un club, jamais seul"
+   },
+   "hu": {
+    "nom": "barlangászat",
+    "accroche": "egy egész világ _a föld alatt_",
+    "colonne": [
+     "minden kanyar új és kicsit ijesztő, így a gyorsan unatkozó agy végig _bekapcsolva_ marad"
+    ],
+    "chute": "klubbal menj, sosem egyedül"
+   },
+   "it": {
+    "nom": "speleologia",
+    "accroche": "un mondo intero _sotto terra_",
+    "colonne": [
+     "ogni curva è nuova e un po' da brividi, così un cervello che si annoia in fretta resta _acceso_"
+    ],
+    "chute": "vai con un club, mai da solo"
+   },
+   "lv": {
+    "nom": "alu pētniecība",
+    "accroche": "vesela pasaule _zem zemes_",
+    "colonne": [
+     "katrs pagrieziens ir jauns un mazliet biedējošs, tāpēc prāts, kam ātri apnīk, paliek nomodā visu laiku"
+    ],
+    "chute": "ej ar klubu, nekad viens"
+   },
+   "pt-BR": {
+    "nom": "espeleologia",
+    "accroche": "um mundo inteiro _debaixo da terra_",
+    "colonne": [
+     "cada curva é nova e um pouco assustadora, então um cérebro que se entedia rápido fica _ligado_ o tempo todo"
+    ],
+    "chute": "vá com um clube, nunca sozinho"
+   },
+   "ro": {
+    "nom": "explorarea peșterilor",
+    "accroche": "o lume întreagă _sub pământ_",
+    "colonne": [
+     "fiecare cotitură e nouă și puțin înfricoșătoare, așa că un creier care se plictisește repede rămâne _treaz_ tot timpul"
+    ],
+    "chute": "mergi cu un club, niciodată singur"
+   },
+   "sr": {
+    "nom": "speleologija",
+    "accroche": "ceo svet _ispod zemlje_",
+    "colonne": [
+     "svaki zaokret je nov i malo strašan, pa mozak kom brzo dosadi ostaje _uključen_ sve vreme"
+    ],
+    "chute": "idi sa klubom, nikad sam"
+   },
+   "tr": {
+    "nom": "mağaracılık",
+    "accroche": "_yerin altında_ bütün bir dünya",
+    "colonne": [
+     "her dönemeç yeni ve biraz ürkütücü, böylece çabuk sıkılan bir beyin baştan sona uyanık kalır"
+    ],
+    "chute": "bir kulüple git, asla yalnız gitme"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-miroir.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "hidden details in old paintings",
+    "accroche": "a _tiny mirror_ can hide a _whole room_",
+    "colonne": [
+     "old painters hid people, rooms and jokes in tiny corners, and finding them feels like a puzzle",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "zoom into one corner of one painting"
+   },
+   "bg": {
+    "nom": "скрити детайли в стари картини",
+    "accroche": "едно _малко огледало_ може да скрие _цяла стая_",
+    "colonne": [
+     "старите художници са крили хора, стаи и шеги в малки ъгли, а да ги намериш е като загадка",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "увеличи един ъгъл на една картина"
+   },
+   "cs": {
+    "nom": "skryté detaily ve starých obrazech",
+    "accroche": "_malé zrcátko_ může skrývat _celý pokoj_",
+    "colonne": [
+     "staří malíři schovávali lidi, pokoje a vtipy do malých koutů a jejich hledání je jako hádanka",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "přibliž si jeden roh jednoho obrazu"
+   },
+   "de": {
+    "nom": "versteckte details in alten gemälden",
+    "accroche": "ein _kleiner spiegel_ kann einen _ganzen raum_ verstecken",
+    "colonne": [
+     "alte maler haben menschen, räume und witze in winzigen ecken versteckt, und sie zu finden ist wie ein rätsel",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "zoom in eine ecke eines gemäldes"
+   },
+   "el": {
+    "nom": "κρυφές λεπτομέρειες σε πίνακες",
+    "accroche": "ένας _μικρός καθρέφτης_ κρύβει _ένα ολόκληρο δωμάτιο_",
+    "colonne": [
+     "οι παλιοί ζωγράφοι έκρυβαν ανθρώπους, δωμάτια και αστεία στις γωνίες, και το ψάξιμο μοιάζει με γρίφο",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κάνε ζουμ σε μια γωνία ενός πίνακα"
+   },
+   "es-419": {
+    "nom": "detalles ocultos en pinturas antiguas",
+    "accroche": "un _espejito_ puede esconder _un cuarto entero_",
+    "colonne": [
+     "los pintores escondían gente, cuartos y chistes en las esquinas, y encontrarlos se siente como un acertijo",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "haz zoom en una esquina de una sola pintura"
+   },
+   "fr": {
+    "nom": "les détails cachés des vieux tableaux",
+    "accroche": "un _petit miroir_ peut cacher _toute une pièce_",
+    "colonne": [
+     "les vieux peintres cachaient des gens, des pièces et des blagues dans les coins, et les trouver, c'est une énigme",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "zoome sur un coin d'un seul tableau"
+   },
+   "hu": {
+    "nom": "rejtett részletek régi festményeken",
+    "accroche": "egy _apró tükör_ egy _egész szobát_ rejthet",
+    "colonne": [
+     "a régi festők embereket, szobákat és poénokat rejtettek apró sarkokba, megtalálni őket olyan, mint egy rejtvény",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "közelíts rá egy festmény egyik sarkára"
+   },
+   "it": {
+    "nom": "dettagli nascosti nei quadri antichi",
+    "accroche": "un _piccolo specchio_ può nascondere _una stanza intera_",
+    "colonne": [
+     "i vecchi pittori nascondevano persone, stanze e scherzi negli angoli, e trovarli è un rompicapo",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "zooma su un angolo di un solo quadro"
+   },
+   "lv": {
+    "nom": "slēptas detaļas vecās gleznās",
+    "accroche": "_mazs spogulis_ var slēpt _veselu istabu_",
+    "colonne": [
+     "vecie gleznotāji slēpa cilvēkus, istabas un jokus mazos stūros, un to atrašana ir kā mīkla",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "pietuvini viena gleznas stūri"
+   },
+   "pt-BR": {
+    "nom": "detalhes escondidos na arte",
+    "accroche": "um _espelho minúsculo_ pode esconder _uma sala inteira_",
+    "colonne": [
+     "pintores antigos escondiam pessoas, salas e piadas em cantos minúsculos, e achar isso é um quebra-cabeça",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "dê zoom em um canto de uma pintura"
+   },
+   "ro": {
+    "nom": "detalii ascunse în tablouri vechi",
+    "accroche": "o _oglindă mică_ poate ascunde o _cameră întreagă_",
+    "colonne": [
+     "pictorii vechi au ascuns oameni, camere și glume în colțuri mici, iar să le găsești e ca un puzzle",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "mărește un colț dintr-un tablou"
+   },
+   "sr": {
+    "nom": "skriveni detalji na starim slikama",
+    "accroche": "malo _ogledalo_ može da sakrije _celu sobu_",
+    "colonne": [
+     "stari slikari su krili ljude, sobe i šale u malim uglovima, a pronaći ih je kao zagonetka",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "zumiraj jedan ugao jedne slike"
+   },
+   "tr": {
+    "nom": "eski tablolardaki gizli detaylar",
+    "accroche": "_küçük bir ayna_ koca bir _odayı_ saklayabilir",
+    "colonne": [
+     "eski ressamlar küçük köşelere insanlar, odalar ve şakalar sakladı; onları bulmak bir bulmaca gibi",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "tek bir tablonun tek bir köşesine yakınlaş"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cuir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "leather crafting",
+    "accroche": "punch, _stitch_, and it's _yours_",
+    "colonne": [
+     "the steps are slow and physical, and a small wallet is finished in one weekend"
+    ],
+    "chute": "start with a small kit and two needles"
+   },
+   "bg": {
+    "nom": "работа с кожа",
+    "accroche": "пробиваш, _шиеш_ и е _твое_",
+    "colonne": [
+     "стъпките са бавни и с ръце, а малък портфейл е готов за един уикенд"
+    ],
+    "chute": "започни с малък комплект и две игли"
+   },
+   "cs": {
+    "nom": "práce s kůží",
+    "accroche": "prorazit, _sešít_ a je to _tvoje_",
+    "colonne": [
+     "kroky jsou pomalé a fyzické a malá peněženka je hotová za jeden víkend"
+    ],
+    "chute": "začni s malou sadou a dvěma jehlami"
+   },
+   "de": {
+    "nom": "leder nähen",
+    "accroche": "stanzen, _nähen_, und es ist _deins_",
+    "colonne": [
+     "die schritte sind langsam und körperlich, und eine kleine geldbörse ist an einem wochenende fertig"
+    ],
+    "chute": "fang mit einem kleinen set und zwei nadeln an"
+   },
+   "el": {
+    "nom": "δερματοτεχνία",
+    "accroche": "τρυπάς, _ράβεις_ και είναι _δικό σου_",
+    "colonne": [
+     "τα βήματα είναι αργά και χειροπιαστά, και ένα μικρό πορτοφόλι τελειώνει σε ένα _σαββατοκύριακο_"
+    ],
+    "chute": "ξεκίνα με ένα μικρό κιτ και δύο βελόνες"
+   },
+   "es-419": {
+    "nom": "trabajo en cuero",
+    "accroche": "perforar, _coser_ y es _tuyo_",
+    "colonne": [
+     "los pasos son lentos y físicos, y una cartera pequeña queda lista en un _fin de semana_"
+    ],
+    "chute": "empieza con un kit chico y dos agujas"
+   },
+   "fr": {
+    "nom": "le travail du cuir",
+    "accroche": "percer, _coudre_, et c'est _à toi_",
+    "colonne": [
+     "les étapes sont lentes et physiques, et un petit portefeuille est fini en un _week-end_"
+    ],
+    "chute": "commence avec un petit kit et deux aiguilles"
+   },
+   "hu": {
+    "nom": "bőrművesség",
+    "accroche": "lyukaszt, _varr_, és _a tiéd_",
+    "colonne": [
+     "a lépések lassúak és kézzelfoghatók, egy kis pénztárca egy hétvége alatt kész"
+    ],
+    "chute": "kezdd egy kis készlettel és két tűvel"
+   },
+   "it": {
+    "nom": "lavorare la pelle",
+    "accroche": "fora, _cuci_, ed è _tuo_",
+    "colonne": [
+     "i passaggi sono lenti e manuali, e un piccolo portafoglio è finito in un _weekend_"
+    ],
+    "chute": "inizia con un piccolo kit e due aghi"
+   },
+   "lv": {
+    "nom": "ādas darinājumi",
+    "accroche": "caurdur, _šuj_, un tas ir _tavs_",
+    "colonne": [
+     "soļi ir lēni un fiziski, un mazs maciņš ir gatavs vienā nedēļas nogalē"
+    ],
+    "chute": "sāc ar mazu komplektu un divām adatām"
+   },
+   "pt-BR": {
+    "nom": "artesanato em couro",
+    "accroche": "fura, _costura_ e é _seu_",
+    "colonne": [
+     "os passos são lentos e manuais, e uma carteira pequena fica pronta em um fim de semana"
+    ],
+    "chute": "comece com um kit pequeno e duas agulhas"
+   },
+   "ro": {
+    "nom": "lucru cu pielea",
+    "accroche": "perforezi, _coși_ și e _al tău_",
+    "colonne": [
+     "pașii sunt lenți și fizici, iar un portofel mic e gata într-un weekend"
+    ],
+    "chute": "începe cu un kit mic și două ace"
+   },
+   "sr": {
+    "nom": "rad sa kožom",
+    "accroche": "probuši, _prošij_ i _tvoje je_",
+    "colonne": [
+     "koraci su spori i fizički, a mali novčanik je gotov za jedan vikend"
+    ],
+    "chute": "počni sa malim kompletom i dve igle"
+   },
+   "tr": {
+    "nom": "deri işçiliği",
+    "accroche": "del, _dik_ ve _senin olsun_",
+    "colonne": [
+     "adımlar yavaş ve fiziksel, küçük bir cüzdan tek bir hafta sonunda biter"
+    ],
+    "chute": "küçük bir set ve iki iğneyle başla"
+   }
+  }
+ ]
+}

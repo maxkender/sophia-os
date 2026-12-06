@@ -20,8 +20,15 @@
  *
  * Un motif PAR APPLICATION (`motifConcurrentApplication`) : les concurrents
  * d'Unswipe sont les applis de temps d'écran, ceux de micabo les applis
- * d'étude. Sans motif passé, toutes les fonctions gardent celui de Sophia : les
- * appels Sophia (import, composer) ne changent pas.
+ * d'étude, ceux d'Atala les applis de plans de course, ceux
+ * d'Artura les applis d'art, ceux de Calyra les compteurs de calories. Sans
+ * motif passé,
+ * toutes les fonctions gardent celui de Sophia : les appels Sophia (import,
+ * composer) ne changent pas.
+ *
+ * Ajouter une application : écrire son motif ici et l'inscrire dans
+ * `MOTIFS_PAR_APPLICATION`. Une application du catalogue
+ * (`catalogue_applications.ts`) sans motif fait échouer `concurrents_test.ts`.
  */
 
 /**
@@ -134,9 +141,159 @@ export const MOTIF_CONCURRENT_MICABO = new RegExp(
   "iu",
 );
 
-const MOTIFS_PAR_APPLICATION: Readonly<Record<string, RegExp>> = {
+/**
+ * Concurrents d'Atala (course à pied) : ceux de Sophia + les applis qui
+ * donnent un plan d'entraînement ou coachent la course. Première liste, écrite
+ * le 19/11 AVANT tout stock de running : à mesurer sur les slides des premiers
+ * labels importés (faux positifs, applis oubliées), comme l'ont été celles
+ * d'Unswipe et de micabo.
+ * Conditions, pour ne pas prendre un mot courant ou une chaussure :
+ *  - « nike run club » ou « NRC » ; jamais « nike running » seul (« my nike
+ *    running shoes ») ;
+ *  - « adidas running app » ou « runtastic » ; jamais « adidas running » seul ;
+ *  - « runmotion », « trainingpeaks », « runsmart », « runcoach », « mapmyrun »
+ *    collés seulement (« run smart, not hard », « your training peaks at
+ *    week 10 ») ;
+ *  - « couch to 5k » sous toutes ses formes (« couch 2 5k », « c25k »).
+ * PAS Strava ni Garmin / Apple Watch seuls : ce sont l'endroit où l'on
+ * enregistre sa sortie et la montre, cités comme outils dans le conseil, pas
+ * une appli qui prend la place d'Atala. « garmin coach » (les plans), si.
+ */
+export const MOTIF_CONCURRENT_ATALA = new RegExp(
+  [
+    MOTIF_CONCURRENT.source,
+    ...[
+      "runna",
+      String.raw`nike\s+run\s?club`,
+      "nrc",
+      String.raw`couch\s+(?:to|2)\s+5\s?k`,
+      "c25k",
+      "runkeeper",
+      String.raw`adidas\s+running\s+app`,
+      "runtastic",
+      "coopah",
+      String.raw`kiprun\s+pacer`,
+      String.raw`campus\s+coach`,
+      "runmotion",
+      "trainingpeaks",
+      String.raw`garmin\s+coach`,
+      String.raw`none\s+to\s+run`,
+      "trenara",
+      "runsmart",
+      "runcoach",
+      "mapmyrun",
+      String.raw`zombies,?\s+run`,
+      String.raw`run\s+with\s+hal`,
+    ].map(motEntier),
+  ].join("|"),
+  "iu",
+);
+
+/**
+ * Concurrents d'Artura (une œuvre d'art par jour, son histoire, des jeux pour
+ * l'œil) : ceux de Sophia + les applis d'art. Première liste, écrite le 23/11
+ * AVANT tout stock d'art : à mesurer sur les slides des premiers labels
+ * importés, comme l'ont été celles d'Unswipe et de micabo.
+ * Conditions, pour ne pas prendre un mot courant :
+ *  - « dailyart » collé, ou « daily art app » ; jamais « daily art » seul
+ *    (« my daily art habit ») ;
+ *  - « google arts & culture » (et, and, und, y, e) ; jamais « google » seul ;
+ *  - « artsy » suivi de « app » ou « .net », ou « app Artsy » ; jamais
+ *    l'adjectif (« an artsy girl ») ;
+ *  - « magnus » suivi de « app » ou « art » ; jamais le prénom seul.
+ * PAS les musées ni leurs sites (Louvre, MoMA, Met) : ce sont les lieux où
+ * sont les œuvres, cités dans le conseil.
+ */
+export const MOTIF_CONCURRENT_ARTURA = new RegExp(
+  [
+    MOTIF_CONCURRENT.source,
+    ...[
+      "dailyart",
+      String.raw`daily\s+art\s+app`,
+      "smartify",
+      String.raw`google\s+arts?\s*(?:&|and|et|und|y|e)\s*culture`,
+      String.raw`artsy\s*(?:app|\.net)`,
+      String.raw`(?:app|appli|application)\s+artsy`,
+      String.raw`magnus\s+(?:app|art)`,
+      "artivive",
+    ].map(motEntier),
+  ].join("|"),
+  "iu",
+);
+
+/**
+ * Concurrents de Calyra (compteur de calories : une photo de l'assiette donne
+ * calories, macros et micronutriments) : ceux de Sophia + les applis qui
+ * comptent les calories ou les macros. Première liste, écrite le 29/11 AVANT
+ * tout stock de nutrition : à mesurer sur les slides des premiers labels
+ * importés, comme l'ont été celles d'Unswipe et de micabo.
+ * Conditions, pour ne pas prendre un mot courant :
+ *  - « cal ai » (aussi collé) ; jamais « cal » seul ;
+ *  - « myfitnesspal », « my fitness pal » ou « MFP » ;
+ *  - « lose it » suivi de « ! » ou de « app », ou collé (« loseit ») ; jamais
+ *    le verbe seul (« i want to lose it ») ;
+ *  - « noom » en mot entier, « weight watchers » (aussi collé) ou « WW app » ;
+ *  - « carb manager », « macrofactor », « snapcalorie », « bitepal »,
+ *    « fatsecret » collés ou en deux mots selon leur marque.
+ * Plus les applis que citent les comptes source de Calyra eux-mêmes, relevées
+ * sur le stock : « Buffro » (suivi de séances), « Ora-Calorie », « Micron »,
+ * « Nutrikado », « Countr ». À compléter à chaque nouvelle source : ces
+ * comptes sont presque tous la vitrine d'une appli.
+ * PAS Yuka ni Open Food Facts (ils notent un produit, ils ne comptent rien),
+ * ni les montres et Apple Santé / Health : des outils cités dans le conseil.
+ */
+export const MOTIF_CONCURRENT_CALYRA = new RegExp(
+  [
+    MOTIF_CONCURRENT.source,
+    ...[
+      String.raw`cal\s?ai`,
+      "myfitnesspal",
+      String.raw`my\s+fitness\s+pal`,
+      "mfp",
+      "yazio",
+      String.raw`lose\s+it\s*(?:!|app)`,
+      "loseit",
+      "lifesum",
+      "foodvisor",
+      "cronometer",
+      String.raw`fat\s?secret`,
+      "macrofactor",
+      "noom",
+      String.raw`weight\s?watchers`,
+      String.raw`ww\s+app`,
+      "snapcalorie",
+      "bitepal",
+      String.raw`carb\s+manager`,
+      "fitia",
+      // Les applis que poussent nos propres comptes source (relevé du 29/11 sur
+      // le premier stock) : @vancedeltoid cite « Buffro » dans 23 posts sur 30,
+      // @giulia.lomb1 « Ora-Calorie » dans 8 sur 9.
+      "buffro",
+      // « Ora-Calorie » (it), « Ora-Calorías » (es), avec ou sans tiret.
+      String.raw`ora[-\s]?calor(?:ies?|[ií]as?)`,
+      // Relevé du soir du 29/11, sur les 176 premiers posts gardés : « Micron »
+      // (@arthur.lct, 23 posts sur 24), « Nutrikado » (@ireneee.27, 21 sur 21),
+      // « Countr » / « Countr IA » (@jean.shape, 15 sur 30). Mots entiers :
+      // « micronutriments » et « country » n'en sont pas.
+      "micron",
+      "nutrikado",
+      String.raw`countr(?:\s+ia)?`,
+    ].map(motEntier),
+  ].join("|"),
+  "iu",
+);
+
+/**
+ * Le motif de chaque application hors Sophia (qui garde `MOTIF_CONCURRENT`).
+ * Une application du catalogue DOIT avoir sa ligne ici, même si elle n'a pour
+ * l'instant que les concurrents de Sophia.
+ */
+export const MOTIFS_PAR_APPLICATION: Readonly<Record<string, RegExp>> = {
   unswipe: MOTIF_CONCURRENT_UNSWIPE,
   micabo: MOTIF_CONCURRENT_MICABO,
+  atala: MOTIF_CONCURRENT_ATALA,
+  artura: MOTIF_CONCURRENT_ARTURA,
+  calyra: MOTIF_CONCURRENT_CALYRA,
 };
 
 /** Motif des concurrents d'une application ; celui de Sophia par défaut. */

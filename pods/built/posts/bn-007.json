@@ -1,0 +1,340 @@
+{
+ "id": "bn-007",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7706497431722151175",
+  "vues": 101400,
+  "publie_le": "2026-11-10",
+  "accroche": "How To Become Extremely Attractive."
+ },
+ "titre": {
+  "en": "how to look more attractive without trying",
+  "de": "wie du attraktiver wirkst, ohne dich anzustrengen",
+  "es-419": "cómo verte más atractivo sin esforzarte",
+  "it": "come sembrare più attraente senza sforzo",
+  "pl": "jak wyglądać atrakcyjniej bez wysiłku",
+  "tr": "çabalamadan daha çekici görünmenin yolları",
+  "hu": "hogyan légy vonzóbb erőlködés nélkül",
+  "el": "πώς να δείχνεις πιο ελκυστικός χωρίς προσπάθεια",
+  "ro": "cum să pari mai atrăgător fără efort",
+  "sr": "kako da izgledaš privlačnije bez truda"
+ },
+ "legendes": {
+  "en": "effortless is a habit #attractive #selfimprovement #tipsformen #running #confidence",
+  "de": "lässig ist eine gewohnheit #attractive #selfimprovement #tipsformen #running #confidence",
+  "es-419": "verse natural también es un hábito #attractive #selfimprovement #tipsformen #running #confidence",
+  "it": "la naturalezza è un'abitudine #attractive #selfimprovement #tipsformen #running #confidence",
+  "pl": "luz to też nawyk #attractive #selfimprovement #tipsformen #running #confidence",
+  "tr": "rahatlık da bir alışkanlık #attractive #selfimprovement #tipsformen #running #confidence",
+  "hu": "a laza is egy szokás #attractive #selfimprovement #tipsformen #running #confidence",
+  "el": "το άνετο είναι συνήθεια #attractive #selfimprovement #tipsformen #running #confidence",
+  "ro": "și naturalețea e un obicei #attractive #selfimprovement #tipsformen #running #confidence",
+  "sr": "i opuštenost je navika #attractive #selfimprovement #tipsformen #running #confidence"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7204936507338001158"
+ },
+ "notes": "Full test (boîte vide, aucun post neuf chez lui à la veille du 23/11). Famille « How To Become Extremely Attractive. » de @built.not.born61 (101.4 k vues, 2026-11-10), même gabarit. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V3, objet shaker, logo de Calyra), le reste ne change pas ; déposé sous bn-007-c.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-7.png",
+   "en": {
+    "titre": "HOW TO LOOK\nMORE ATTRACTIVE\nWITHOUT TRYING."
+   },
+   "de": {
+    "titre": "WIE DU\nATTRAKTIVER WIRKST,\nOHNE DICH ANZUSTRENGEN."
+   },
+   "es-419": {
+    "titre": "CÓMO VERTE\nMÁS ATRACTIVO\nSIN ESFORZARTE."
+   },
+   "it": {
+    "titre": "COME SEMBRARE\nPIÙ ATTRAENTE\nSENZA SFORZO."
+   },
+   "pl": {
+    "titre": "JAK WYGLĄDAĆ\nATRAKCYJNIEJ\nBEZ WYSIŁKU."
+   },
+   "tr": {
+    "titre": "ÇABALAMADAN\nDAHA ÇEKİCİ\nGÖRÜNMENİN YOLLARI."
+   },
+   "hu": {
+    "titre": "HOGYAN LÉGY\nVONZÓBB\nERŐLKÖDÉS NÉLKÜL."
+   },
+   "el": {
+    "titre": "ΠΩΣ ΝΑ ΔΕΙΧΝΕΙΣ\nΠΙΟ ΕΛΚΥΣΤΙΚΟΣ\nΧΩΡΙΣ ΠΡΟΣΠΑΘΕΙΑ."
+   },
+   "ro": {
+    "titre": "CUM SĂ PARI\nMAI ATRĂGĂTOR\nFĂRĂ EFORT."
+   },
+   "sr": {
+    "titre": "KAKO DA IZGLEDAŠ\nPRIVLAČNIJE\nBEZ TRUDA."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/parfum.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "1. Smell clean, not loud",
+    "texte": "Shower, deodorant, one spray of cologne. Clean beats strong every time."
+   },
+   "de": {
+    "titre": "1. Riech sauber, nicht laut",
+    "texte": "Duschen, Deo, ein Sprüher Parfüm. Sauber schlägt stark, jedes Mal."
+   },
+   "es-419": {
+    "titre": "1. Huele a limpio",
+    "texte": "Baño, desodorante y un disparo de perfume. Lo limpio le gana a lo fuerte siempre."
+   },
+   "it": {
+    "titre": "1. Profuma di pulito",
+    "texte": "Doccia, deodorante, uno spruzzo di profumo. Il pulito batte il forte, sempre."
+   },
+   "pl": {
+    "titre": "1. Pachnij czysto",
+    "texte": "Prysznic, dezodorant, jedno psiknięcie perfum. Czysto wygrywa z mocno, zawsze."
+   },
+   "tr": {
+    "titre": "1. Temiz koku",
+    "texte": "Duş, deodorant, bir sıkım parfüm. Temiz koku her zaman ağır kokuyu yener."
+   },
+   "hu": {
+    "titre": "1. Legyél tiszta illatú",
+    "texte": "Zuhany, dezodor, egy fújás parfüm. A tiszta mindig legyőzi az erőset."
+   },
+   "el": {
+    "titre": "1. Μύρισε καθαρό",
+    "texte": "Ντους, αποσμητικό, ένας ψεκασμός άρωμα. Το καθαρό κερδίζει το βαρύ, πάντα."
+   },
+   "ro": {
+    "titre": "1. Miroase a curat",
+    "texte": "Duș, deodorant, un puf de parfum. Curatul bate mirosul puternic, mereu."
+   },
+   "sr": {
+    "titre": "1. Mirisi čisto",
+    "texte": "Tuš, dezodorans, jedan prsk parfema. Čisto uvek pobeđuje jako."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/coupe-ongles.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "2. Keep your nails short",
+    "texte": "Short and clean, always. People notice your hands more than you think."
+   },
+   "de": {
+    "titre": "2. Kurze Nägel",
+    "texte": "Kurz und sauber, immer. Leute achten mehr auf deine Hände, als du denkst."
+   },
+   "es-419": {
+    "titre": "2. Uñas cortas",
+    "texte": "Cortas y limpias, siempre. La gente se fija en tus manos más de lo que crees."
+   },
+   "it": {
+    "titre": "2. Unghie corte",
+    "texte": "Corte e pulite, sempre. La gente guarda le tue mani più di quanto pensi."
+   },
+   "pl": {
+    "titre": "2. Krótkie paznokcie",
+    "texte": "Krótkie i czyste, zawsze. Ludzie patrzą na twoje dłonie częściej, niż myślisz."
+   },
+   "tr": {
+    "titre": "2. Tırnakların kısa olsun",
+    "texte": "Her zaman kısa ve temiz. İnsanlar ellerine sandığından daha çok bakar."
+   },
+   "hu": {
+    "titre": "2. Rövid körmök",
+    "texte": "Rövid és tiszta, mindig. Többen nézik a kezed, mint gondolnád."
+   },
+   "el": {
+    "titre": "2. Κοντά νύχια",
+    "texte": "Κοντά και καθαρά, πάντα. Ο κόσμος κοιτάει τα χέρια σου πιο πολύ απ' όσο νομίζεις."
+   },
+   "ro": {
+    "titre": "2. Unghii scurte",
+    "texte": "Scurte și curate, mereu. Oamenii se uită la mâinile tale mai mult decât crezi."
+   },
+   "sr": {
+    "titre": "2. Kratki nokti",
+    "texte": "Kratki i čisti, uvek. Ljudi gledaju tvoje ruke više nego što misliš."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/shaker.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "3. Hit your protein daily",
+    "texte": "If you train, aim for about 1.6 g of protein per kg of body weight. The Calyra app adds up what you eat so you see where you stand."
+   },
+   "de": {
+    "titre": "3. Erreich dein Eiweiß täglich",
+    "texte": "Wenn du trainierst, peil etwa 1,6 g Eiweiß pro kg Körpergewicht an. Die Calyra-App zählt zusammen, was du isst."
+   },
+   "es-419": {
+    "titre": "3. Llega a tu proteína diaria",
+    "texte": "Si entrenas, apunta a unos 1,6 g de proteína por kg de peso. La app Calyra suma lo que comes para que veas dónde vas."
+   },
+   "it": {
+    "titre": "3. Raggiungi le proteine ogni giorno",
+    "texte": "Se ti alleni, punta a circa 1,6 g di proteine per kg di peso. L'app Calyra somma quello che mangi, così vedi a che punto sei."
+   },
+   "pl": {
+    "titre": "3. Dobijaj do białka codziennie",
+    "texte": "Jeśli trenujesz, celuj w około 1,6 g białka na kg masy ciała. Aplikacja Calyra sumuje, co jesz, więc widzisz, gdzie jesteś."
+   },
+   "tr": {
+    "titre": "3. Her gün proteinine ulaş",
+    "texte": "Antrenman yapıyorsan kilo başına yaklaşık 1,6 g protein hedefle. Calyra uygulaması yediklerini toplar, nerede olduğunu görürsün."
+   },
+   "hu": {
+    "titre": "3. Érd el a napi fehérjét",
+    "texte": "Ha edzel, testsúlykilónként kb. 1,6 g fehérje a cél. A Calyra alkalmazás összeadja, amit eszel, így látod, hol tartasz."
+   },
+   "el": {
+    "titre": "3. Πιάσε την πρωτεΐνη σου",
+    "texte": "Αν γυμνάζεσαι, στόχευσε σε περίπου 1,6 g πρωτεΐνης ανά κιλό. Η εφαρμογή Calyra αθροίζει ό,τι τρως, για να βλέπεις πού είσαι."
+   },
+   "ro": {
+    "titre": "3. Atinge-ți proteina zilnic",
+    "texte": "Dacă te antrenezi, țintește cam 1,6 g de proteină pe kg de corp. Aplicația Calyra adună ce mănânci, ca să vezi unde ești."
+   },
+   "sr": {
+    "titre": "3. Unesi proteine svaki dan",
+    "texte": "Ako treniraš, ciljaj oko 1,6 g proteina po kg telesne mase. Aplikacija Calyra sabira šta jedeš, pa vidiš gde si."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/montre.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "4. Wear one good watch",
+    "texte": "A simple watch makes any outfit look finished. No logo, no noise."
+   },
+   "de": {
+    "titre": "4. Trag eine gute Uhr",
+    "texte": "Eine schlichte Uhr macht jedes Outfit komplett. Kein Logo, kein Lärm."
+   },
+   "es-419": {
+    "titre": "4. Usa un buen reloj",
+    "texte": "Un reloj sencillo hace que cualquier outfit se vea completo. Sin logos, sin ruido."
+   },
+   "it": {
+    "titre": "4. Un buon orologio",
+    "texte": "Un orologio semplice completa qualsiasi outfit. Niente logo, niente rumore."
+   },
+   "pl": {
+    "titre": "4. Noś dobry zegarek",
+    "texte": "Prosty zegarek domyka każdy outfit. Bez logo, bez hałasu."
+   },
+   "tr": {
+    "titre": "4. İyi bir saat tak",
+    "texte": "Sade bir saat her kombini tamamlar. Logo yok, gürültü yok."
+   },
+   "hu": {
+    "titre": "4. Hordj egy jó órát",
+    "texte": "Egy egyszerű óra minden szettet befejez. Se logó, se zaj."
+   },
+   "el": {
+    "titre": "4. Φόρα ένα καλό ρολόι",
+    "texte": "Ένα απλό ρολόι ολοκληρώνει κάθε ντύσιμο. Χωρίς λογότυπο, χωρίς φασαρία."
+   },
+   "ro": {
+    "titre": "4. Poartă un ceas bun",
+    "texte": "Un ceas simplu completează orice ținută. Fără logo, fără zgomot."
+   },
+   "sr": {
+    "titre": "4. Nosi dobar sat",
+    "texte": "Jednostavan sat zaokruži svaku kombinaciju. Bez logoa, bez buke."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/ciseaux.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "5. Keep your hair trimmed",
+    "texte": "A fresh cut every few weeks keeps you sharp, even in a plain t-shirt."
+   },
+   "de": {
+    "titre": "5. Halte die Haare kurz",
+    "texte": "Alle paar Wochen ein frischer Schnitt, und du siehst gepflegt aus, selbst im schlichten T-Shirt."
+   },
+   "es-419": {
+    "titre": "5. Pelo siempre recortado",
+    "texte": "Un corte fresco cada pocas semanas te mantiene bien, hasta con una playera lisa."
+   },
+   "it": {
+    "titre": "5. Capelli sempre in ordine",
+    "texte": "Un taglio fresco ogni poche settimane e sei a posto, anche con una t-shirt semplice."
+   },
+   "pl": {
+    "titre": "5. Dbaj o fryzurę",
+    "texte": "Świeże cięcie co kilka tygodni i wyglądasz dobrze nawet w zwykłym T-shircie."
+   },
+   "tr": {
+    "titre": "5. Saçını kısa tut",
+    "texte": "Birkaç haftada bir taze kesim, düz bir tişörtle bile derli toplu görünürsün."
+   },
+   "hu": {
+    "titre": "5. Tartsd rövidre a hajad",
+    "texte": "Pár hetente egy friss hajvágás, és ápolt vagy egy sima pólóban is."
+   },
+   "el": {
+    "titre": "5. Κοντό κούρεμα",
+    "texte": "Ένα φρέσκο κούρεμα κάθε λίγες βδομάδες και δείχνεις περιποιημένος, ακόμα και με απλό μπλουζάκι."
+   },
+   "ro": {
+    "titre": "5. Părul mereu tuns",
+    "texte": "O tunsoare proaspătă la câteva săptămâni și arăți îngrijit chiar și într-un tricou simplu."
+   },
+   "sr": {
+    "titre": "5. Uredna kosa",
+    "texte": "Sveže šišanje na par nedelja i izgledaš sređeno i u običnoj majici."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-3.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

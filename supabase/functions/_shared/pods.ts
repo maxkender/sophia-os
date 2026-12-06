@@ -14,10 +14,11 @@ import {
   pertinenceSuffisante,
   scoreStockable,
 } from "./pertinence_apps.ts";
+import { SLUGS_APPLICATIONS } from "./catalogue_applications.ts";
 import { ID_SOPHIA, SLUG_SOPHIA } from "./multi_app.ts";
-import { lireParLots } from "./lots.ts";
+import { lireParLots, lireTout } from "./lots.ts";
 import { chargerPrompt } from "./supabase.ts";
-import { passagesPourTier, type Tier } from "./tierlist.ts";
+import { passagesPourTier, type Tier, tierImport } from "./tierlist.ts";
 import { sonderSchemaTiersApplication, TABLE_TIERS_APPLICATION } from "./tiers_application.ts";
 
 // deno-lint-ignore no-explicit-any
@@ -70,6 +71,28 @@ export async function estContenuLivre(supabase: Supabase, contenuId: string): Pr
 }
 
 /**
+ * Les `id` de tous les contenus livrés, paginés sur `id` : ils ont passé 1000 le 28/11 (plafond PostgREST), et la
+ * lecture d'un bloc levait sur le garde-fou de complétude (un compte sans posts le 29/11). Tolérant comme les
+ * appelants : en cas d'erreur, liste vide (rien n'est retiré du pool, le garde-fou du deck reste en place).
+ */
+async function idsContenusLivres(supabase: Supabase): Promise<string[]> {
+  try {
+    const livres = await lireTout<{ id: string }>(
+      "Contenus livrés",
+      (curseur, taille) => {
+        let q = supabase.from("contenus").select("id").eq("livre", true);
+        if (curseur) q = q.gt("id", curseur.id);
+        return q.order("id", { ascending: true }).limit(taille);
+      },
+      { ancre: (c) => c.id },
+    );
+    return livres.map((c) => c.id);
+  } catch {
+    return [];
+  }
+}
+
+/**
  * Contenus livrés qu'on ne peut PAS servir dans `langue` (pas de deck complet
  * dans cette langue). L'assignation les retire du pool avant le tirage : sinon
  * un compte « de » les piocherait, échouerait au deck et perdrait l'essai (et un
@@ -77,9 +100,8 @@ export async function estContenuLivre(supabase: Supabase, contenuId: string): Pr
  * de lecture, rien n'est retiré et l'échec franc de `deckLivre` reste le garde-fou.
  */
 export async function contenusLivresHorsLangue(supabase: Supabase, langue: string): Promise<Set<string>> {
-  const { data: livres, error } = await supabase.from("contenus").select("id").eq("livre", true);
-  if (error || !livres?.length) return new Set();
-  const ids = (livres as { id: string }[]).map((c) => c.id);
+  const ids = await idsContenusLivres(supabase);
+  if (!ids.length) return new Set();
   // Par lots : plus de 400 contenus livrés le 16/11, un seul in() faisait échouer minuit.
   let decks: { contenu_id: string; slides: Partial<SlideLivree>[] | null }[];
   try {
@@ -209,9 +231,8 @@ export async function contenusLivresHorsApplication(
   langue: string,
   app: ApplicationDeck,
 ): Promise<Set<string>> {
-  const { data: livres, error } = await supabase.from("contenus").select("id").eq("livre", true);
-  if (error || !livres?.length) return new Set();
-  const ids = (livres as { id: string }[]).map((c) => c.id);
+  const ids = await idsContenusLivres(supabase);
+  if (!ids.length) return new Set();
   let decks: { contenu_id: string; statut: string; slides: Partial<SlideLivree>[] | null }[];
   try {
     decks = await lireParLots(ids, "decks d'application livrés", (lot) =>
@@ -250,6 +271,16 @@ export function motsCherches(cherche: string): string[] {
 }
 
 /**
+ * Un mot cherché, pris en DÉBUT de mot dans la description (Postgres `~*`,
+ * `\m`) : « man » ne trouve plus « woman » (le 19/11, « man running » rendait
+ * surtout des femmes), « run » trouve toujours « running ». Les mots viennent
+ * de `motsCherches` (lettres, chiffres, apostrophe, tiret : rien à échapper).
+ */
+export function motifDebutDeMot(mot: string): string {
+  return `\\m${mot.replace(/[^\p{L}\p{N}'-]/gu, "")}`;
+}
+
+/**
  * Descriptions à écarter d'une recherche de photos (action `photos`), en
  * expression valable en JavaScript comme en Postgres (`~*`) :
  * - une personne entière (« a young woman… », « a person sitting… ») : son
@@ -260,6 +291,17 @@ export function motsCherches(cherche: string): string[] {
  */
 export const LEGENDE_A_ECARTER =
   "(^|[^a-z])(woman|women|girls?|man|men|boys?|lady|ladies|child|children|kids?|students?|persons?|people|teenagers?|actor|actress|couple|baby|someone|faces?|head|eyes|profile|portrait|selfie|smiles?|smiling|texts?|titled|reads|says|logos?|collage|graphic|screenshot|posters?|memes?|quotes?|words|brand)([^a-z'’]|$)";
+
+/**
+ * Pour un podz dont les photos montrent des filles (podz 20, `personnes: true`
+ * dans l'action `photos`) : la personne entière est permise, mais pas un
+ * visage mis en avant (portrait, selfie, sourire, visage, yeux, profil), ni
+ * un acteur, ni du texte, un logo, un collage ou une capture d'écran. Les
+ * drapeaux de visage de la banque ne sont remplis que pour l'UGC : l'agent
+ * regarde chaque photo gardée en taille réelle.
+ */
+export const LEGENDE_A_ECARTER_PERSONNES =
+  "(^|[^a-z])(actor|actress|faces?|eyes|profile|portrait|selfie|smiles?|smiling|texts?|titled|reads|says|logos?|collage|graphic|screenshot|posters?|memes?|quotes?|words|brand)([^a-z'’]|$)";
 
 /** SHA-256 hexadécimal (jeton d'agent comparé à `pods.jeton_hash`). */
 export async function sha256Hex(texte: string): Promise<string> {
@@ -344,8 +386,13 @@ export function controlerImageBanque(octets: Uint8Array, legende: string): strin
 export interface SlideDeposee {
   position: number;
   position_sophia?: boolean;
-  /** Alias de `position_sophia` (la slide de l'app), surtout pour les decks d'application. */
-  position_app?: boolean;
+  /**
+   * Alias de `position_sophia` (la slide de l'app), surtout pour les decks
+   * d'application et les labels hors Sophia d'UNE application (`true`). Label
+   * hors Sophia qui sert PLUSIEURS applications (24/11) : le slug de
+   * l'application de la slide (`"atala"`), voir `verifierMarquesApplications`.
+   */
+  position_app?: boolean | string;
   jpeg_base64: string;
 }
 
@@ -373,11 +420,17 @@ const RE_CODE_LANGUE = /^[a-z]{2}(-(?:[A-Z]{2}|\d{3}))?$/;
  *   Chaque deck porte UNE slide de l'application du label (`position_app`, ou
  *   son alias `position_sophia`), jamais la couverture : l'OS en tire la
  *   variante de l'application (`decksApplicationDepuisBase`).
+ * - `[slug]` : la même chose quand on connaît le slug de l'application ;
+ *   `position_app` peut alors aussi valoir ce slug, jamais un autre.
+ * - `[slug, slug, …]` : label hors Sophia qui sert PLUSIEURS applications
+ *   (Atala et Artura, 24/11) : une slide par application, marquée de son slug
+ *   (`verifierMarquesApplications`) ; l'OS tire une variante par application
+ *   (`decksApplicationsDepuisBase`).
  */
 export function verifierDepot(
   decks: Record<string, DeckDepose> | null | undefined,
   langueSource: string,
-  slideApp: "sophia" | "application" = "sophia",
+  slideApp: "sophia" | "application" | readonly string[] = "sophia",
 ): string[] {
   const erreurs: string[] = [];
   const langues = Object.keys(decks ?? {});
@@ -393,6 +446,19 @@ export function verifierDepot(
       if (!slides.some((s) => s.position_sophia)) erreurs.push(`${langue} : aucune slide de l'app`);
       continue;
     }
+    if (typeof slideApp !== "string" && slideApp.length > 1) {
+      erreurs.push(...verifierMarquesApplications(langue, slides, slideApp));
+      continue;
+    }
+    const seule = typeof slideApp === "string" ? null : (slideApp[0] ?? null);
+    if (seule) {
+      for (const s of slides) {
+        const marque = slugSlideApp(s);
+        if (marque !== null && marque !== seule) {
+          erreurs.push(`${langue} #${s.position} : position_app « ${marque} » : le label ne sert que ${seule}`);
+        }
+      }
+    }
     const apps = slides.filter(estSlideApp);
     if (apps.length !== 1) erreurs.push(`${langue} : ${apps.length} slide(s) de l'app (une seule attendue)`);
     else if (positions.length && Number(apps[0].position) === Math.min(...positions)) {
@@ -402,6 +468,64 @@ export function verifierDepot(
   return erreurs;
 }
 
+/**
+ * Label hors Sophia qui sert PLUSIEURS applications (décision d'Adrien du
+ * 24/11, Atala et Artura) : chaque post porte une slide d'appli par
+ * application. Dans chaque deck, pour chaque application servie, UNE slide
+ * marquée `position_app: "<slug>"`, jamais la couverture ; une slide ne porte
+ * qu'une application. `position_app: true` (ou `position_sophia`) ne dit pas
+ * laquelle : refusé. Rend les erreurs du deck de `langue` (vide = accepté).
+ */
+export function verifierMarquesApplications(
+  langue: string,
+  slides: readonly Partial<SlideDeposee>[],
+  slugs: readonly string[],
+): string[] {
+  const erreurs: string[] = [];
+  const servies = new Set(slugs);
+  const liste = slugs.join(", ");
+  const positions = slides.map((s) => Number(s.position));
+  const couverture = positions.length ? Math.min(...positions) : null;
+  const parApplication = new Map<string, number[]>(slugs.map((slug) => [slug, []]));
+  for (const s of slides) {
+    const ou = `${langue} #${s.position}`;
+    const marque = (s as { position_app?: unknown }).position_app;
+    if (marque === undefined || marque === null || marque === false || marque === "") {
+      if (s.position_sophia) {
+        erreurs.push(`${ou} : position_sophia ambigu, le label sert ${liste} : marque la slide position_app: "<slug>"`);
+      }
+      continue;
+    }
+    if (marque === true) {
+      erreurs.push(`${ou} : position_app: true ambigu, le label sert ${liste} : mets le slug de l'application (position_app: "${slugs[0]}")`);
+      continue;
+    }
+    if (Array.isArray(marque)) {
+      erreurs.push(`${ou} : une slide ne porte qu'une application (position_app: "<slug>")`);
+      continue;
+    }
+    if (typeof marque !== "string") {
+      erreurs.push(`${ou} : position_app invalide (slug attendu : ${liste})`);
+      continue;
+    }
+    if (!servies.has(marque)) {
+      erreurs.push(`${ou} : position_app « ${marque} » : le label ne sert pas cette application (${liste})`);
+      continue;
+    }
+    parApplication.get(marque)!.push(Number(s.position));
+  }
+  for (const slug of slugs) {
+    const p = parApplication.get(slug)!;
+    if (p.length !== 1) erreurs.push(`${langue} : ${p.length} slide(s) ${slug} (une seule attendue)`);
+    else if (p[0] === couverture) erreurs.push(`${langue} : la slide ${slug} ne peut pas être la couverture`);
+  }
+  return erreurs;
+}
+
+/** Slug marqué sur une slide d'un label multi-applications (`position_app: "atala"`), sinon `null`. */
+export const slugSlideApp = (s: { position_app?: unknown }): string | null =>
+  typeof s.position_app === "string" && s.position_app !== "" ? s.position_app : null;
+
 /** Slide d'un deck déposé, une fois son image au stockage. */
 export interface SlideEnvoyee {
   position: number;
@@ -409,6 +533,8 @@ export interface SlideEnvoyee {
   url: string | null;
   /** La slide de l'application (`position_app` ou `position_sophia` au dépôt). */
   app: boolean;
+  /** Label multi-applications : le slug marqué sur la slide (`slugSlideApp`), sinon absent ou `null`. */
+  application?: string | null;
 }
 
 /**
@@ -430,6 +556,46 @@ export function decksApplicationDepuisBase(
     };
   }
   return { [slugApp]: parLangue };
+}
+
+/**
+ * Les variantes d'un label hors Sophia, une par application servie. Une seule
+ * application : `decksApplicationDepuisBase`, à l'identique (la slide marquée
+ * `app`). Plusieurs (Atala et Artura, 24/11) : pour chacune, les MÊMES images,
+ * seule la slide marquée de son slug (`application`) est sa slide d'appli ; la
+ * slide de l'autre application reste dans le deck comme une slide de contenu.
+ */
+export function decksApplicationsDepuisBase(
+  slugs: readonly string[],
+  decks: Record<string, { hashtags: string; slides: SlideEnvoyee[] }>,
+): DecksApplicationsLivres {
+  if (slugs.length === 1) return decksApplicationDepuisBase(slugs[0], decks);
+  const sortie: DecksApplicationsLivres = {};
+  for (const slug of slugs) {
+    const marques = Object.fromEntries(
+      Object.entries(decks).map(([langue, d]) => [
+        langue,
+        { hashtags: d.hashtags, slides: d.slides.map((s) => ({ ...s, app: s.application === slug })) },
+      ]),
+    );
+    Object.assign(sortie, decksApplicationDepuisBase(slug, marques));
+  }
+  return sortie;
+}
+
+/** Fusion par application PUIS par langue : une langue redéposée remplace l'ancienne. */
+export function fusionnerDecksApps(
+  avant: DecksApplicationsLivres | null | undefined,
+  nouveau: DecksApplicationsLivres,
+): DecksApplicationsLivres {
+  const r: DecksApplicationsLivres = { ...(avant ?? {}) };
+  for (const [app, parLangue] of Object.entries(nouveau)) r[app] = { ...(r[app] ?? {}), ...parLangue };
+  return r;
+}
+
+/** `{ unswipe: ["fr"] }` ; label multi-applications : `{ atala: ["en"], artura: ["en"] }`. */
+export function resumeDecksApps(d: DecksApplicationsLivres | null | undefined): Record<string, string[]> {
+  return Object.fromEntries(Object.entries(d ?? {}).map(([app, parLangue]) => [app, Object.keys(parLangue ?? {})]));
 }
 
 /**
@@ -469,7 +635,8 @@ export interface SlideAppLivree {
 export type DecksApplicationsLivres = Record<string, Record<string, { hashtags?: string; slides: SlideAppLivree[] }>>;
 
 /** La slide de l'application (`position_app`, ou son alias `position_sophia`). */
-export const estSlideApp = (s: Partial<SlideAppDeposee>): boolean => Boolean(s.position_app || s.position_sophia);
+export const estSlideApp = (s: { position_app?: unknown; position_sophia?: unknown }): boolean =>
+  Boolean(s.position_app || s.position_sophia);
 
 /**
  * Contrôles des decks d'application d'un dépôt, AVANT tout envoi au stockage.
@@ -661,6 +828,124 @@ export async function ecrireDecksApplications(
 }
 
 // ---------------------------------------------------------------------------
+// Validation d'une livraison d'un label hors Sophia multi-applications (24/11)
+// ---------------------------------------------------------------------------
+
+/** Ce que la validation a mesuré pour UNE application du label. */
+export interface NoteApplicationLivraison {
+  slug: string;
+  /** Pertinence notée avec le prompt de l'application (`pertinence_<slug>`). */
+  pertinence: number;
+  raison: string;
+  /** Note d'import (ELO) calculée avec CETTE pertinence. */
+  elo: number;
+}
+
+export interface RangApplicationLivraison extends NoteApplicationLivraison {
+  /** La note arrondie au centième, comme `pod_livraisons.note_import`. */
+  note: number;
+  /** Rang d'entrée de l'application ; `null` : sous le seuil, elle ne sert pas ce contenu. */
+  tier: Tier | null;
+}
+
+/**
+ * Rang de chaque application d'un label multi-applications, chacune comme
+ * l'application seule d'un label hors Sophia (pod 6) : rang imposé (« Tout
+ * valider en B », validation automatique), sinon celui d'un original (pas de
+ * post source), sinon celui de SA note d'import (`null` sous le seuil). La
+ * livraison n'est écartée que si AUCUNE application n'a de rang, comme un
+ * import n'est rejeté que s'il n'est pertinent pour aucune application.
+ * `meilleure` : la note la plus haute (à égalité, la première) ; c'est celle
+ * de la livraison (`note_import`, `tier`) et de la porte
+ * (`contenus.pertinence_score`, le max des applications, comme à l'import).
+ */
+export function rangsApplicationsLivraison(
+  notes: readonly NoteApplicationLivraison[],
+  opts: { tierForce: Tier | null; original: boolean; seuil: number },
+): { rangs: RangApplicationLivraison[]; retenues: RangApplicationLivraison[]; meilleure: RangApplicationLivraison | null } {
+  const rangs: RangApplicationLivraison[] = notes.map((n) => ({
+    ...n,
+    note: Math.round(n.elo * 100) / 100,
+    tier: opts.tierForce ?? (opts.original ? (TIER_ORIGINAL as Tier) : tierImport(n.elo, opts.seuil)),
+  }));
+  const meilleure = rangs.reduce<RangApplicationLivraison | null>((m, r) => (m === null || r.elo > m.elo ? r : m), null);
+  return { rangs, retenues: rangs.filter((r) => r.tier !== null), meilleure };
+}
+
+/**
+ * Ce que la validation d'un label multi-applications a décidé, pour le rapport
+ * du contenu (`tier_rapport`) et la réponse : les applications servies, la
+ * pertinence, la note et le rang de chacune, celles sous le seuil
+ * (`ecartees`) et celles du label sans variante (`sans_deck`, cochées après
+ * le dépôt).
+ */
+export function rapportApplicationsLivraison(rangs: readonly RangApplicationLivraison[], sansDeck: readonly string[] = []) {
+  const ecartees = rangs.filter((r) => !r.tier).map((r) => r.slug);
+  return {
+    applications: rangs.filter((r) => r.tier).map((r) => r.slug),
+    par_application: Object.fromEntries(
+      rangs.map((r) => [
+        r.slug,
+        { pertinence: r.pertinence, elo: r.note, tier: r.tier, passages: r.tier ? passagesPourTier(r.tier) : 0 },
+      ]),
+    ),
+    ...(ecartees.length ? { ecartees } : {}),
+    ...(sansDeck.length ? { sans_deck: [...sansDeck] } : {}),
+  };
+}
+
+/**
+ * Validation d'un label multi-applications : une application sous le seuil ne
+ * sert pas le contenu. Sa ligne `contenu_pertinences` le dit (non éligible,
+ * avec sa note), comme à l'import ; ni deck, ni rang. Toute erreur LÈVE :
+ * l'appelant défait le contenu.
+ */
+export async function ecarterApplicationLivraison(
+  supabase: Supabase,
+  contenuId: string,
+  applicationId: string,
+  r: RangApplicationLivraison,
+  opts: { pod: string; seuil: number },
+): Promise<void> {
+  const { error } = await supabase.from("contenu_pertinences").upsert(
+    {
+      contenu_id: contenuId,
+      application_id: applicationId,
+      score: scoreStockable(r.pertinence),
+      note: r.note,
+      eligible: false,
+      raison: `livraison pod ${opts.pod} : note ${r.note} < ${opts.seuil} (pertinence ${r.pertinence} : ${r.raison})`,
+      prompt_cle: `pertinence_${r.slug}`,
+      angles: null,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: "contenu_id,application_id" },
+  );
+  if (error) throw new Error(`pertinence ${r.slug} : ${error.message ?? error}`);
+}
+
+/**
+ * Livraison « langues » d'un post d'un label multi-applications : ses
+ * variantes ne vont qu'aux applications que le post sert déjà (ligne
+ * `contenu_pertinences` éligible, écrite à sa validation), avec LEUR
+ * pertinence. Une application écartée à la validation (sous le seuil), ou
+ * cochée sur le label depuis, n'est pas servie par ces nouvelles langues.
+ */
+export function applicationsDesLanguesLivrees(
+  slugsLivres: readonly string[],
+  pertinences: ReadonlyMap<string, { eligible: boolean; score: number | null }>,
+): { servies: { slug: string; score: number | null }[]; ignorees: string[] } {
+  const servies: { slug: string; score: number | null }[] = [];
+  const ignorees: string[] = [];
+  for (const slug of slugsLivres) {
+    const p = pertinences.get(slug);
+    if (p?.eligible) servies.push({ slug, score: p.score });
+    else ignorees.push(slug);
+  }
+  return { servies, ignorees };
+}
+
+// ---------------------------------------------------------------------------
 // Originaux traduisibles (pod 2 et suivants)
 // ---------------------------------------------------------------------------
 
@@ -684,6 +969,15 @@ export interface SlideOriginale {
    */
   texte_sophia?: string | null;
   /**
+   * Label qui ne sert PAS Sophia (podz 42 et 52 en mode texte, Adrien 01/12) :
+   * UNE slide au plus, jamais la couverture, dont l'image est la slide de
+   * l'appli faite par le podz (un plat et la vraie capture de l'appli). Son
+   * texte de base reste SANS appli ; l'OS y écrit la pub de l'application du
+   * compte, dans chaque langue (position imposée du placement). Sans elle,
+   * l'OS choisit lui-même la slide à réécrire.
+   */
+  slide_app?: boolean | null;
+  /**
    * Slide TikTok d'inspiration (texte d'origine posé dessus), stockée dans
    * `medias/brut/` : le poster s'en sert de modèle pour placer le texte.
    */
@@ -696,11 +990,22 @@ export const TIER_ORIGINAL = "B";
 const LONGUEUR_MAX_ACCROCHE = 120;
 const LONGUEUR_MAX_SLIDE = 320;
 const MOT_SOPHIA = /\bsophia\b/i;
-// Les applis d'étude de la niche du pod 12 (Penman, Quizlet, Anki, Knowt, StudyFetch) comptent aussi.
-const AUTRE_APPLI =
-  /\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|actualize|unscroll|elqo|kodi[\s-]+(?:ai|app)|unswipe|micabo|penman|quizlet|anki|knowt|study[\s-]?fetch)\b/i;
-/** Les slides d'inspiration viennent du stockage de l'OS (`medias/brut/`), jamais d'un CDN qui expire. */
-export const REFERENCE_VALIDE = /^https:\/\/[a-z0-9]+\.supabase\.co\/storage\/v1\/object\/public\/medias\/brut\//;
+// Les applis d'étude de la niche du pod 12 (Penman, Quizlet, Anki, Knowt, StudyFetch) comptent aussi,
+// et nos autres applications (le catalogue, hors Sophia) : le texte de base d'un original n'en cite aucune.
+const AUTRE_APPLI = new RegExp(
+  String.raw`\b(vent[\s-]?now|readup|turbo[\s-]?resume|bycat|actualize|unscroll|elqo|kodi[\s-]+(?:ai|app)|penman|quizlet|anki|knowt|study[\s-]?fetch|${
+    SLUGS_APPLICATIONS.filter((s) => s !== SLUG_SOPHIA).join("|")
+  })\b`,
+  "i",
+);
+/**
+ * Les slides d'inspiration viennent du stockage de l'OS, jamais d'un CDN qui
+ * expire : `medias/brut/` (l'import), ou `medias/pods/<pod>/references/` (les
+ * slides d'origine qu'un podz de remakes en mode texte envoie lui-même par
+ * `upload_url`, podz 42 et 52, Adrien 01/12).
+ */
+export const REFERENCE_VALIDE =
+  /^https:\/\/[a-z0-9]+\.supabase\.co\/storage\/v1\/object\/public\/medias\/(brut\/|pods\/[a-z0-9_-]{3,60}\/references\/[a-z0-9_-]{3,60}\/\d{1,2}\.jpg$)/;
 
 /**
  * Contrôles d'un original AVANT tout accès base. `sophia` : le label du pod
@@ -724,6 +1029,10 @@ export function verifierOriginal(
   if (!labelSophia && sophia.length) {
     erreurs.push(`${sophia.length} slide(s) Sophia : le label ne sert pas Sophia, l'OS place l'appli de chaque compte (aucune attendue)`);
   }
+  const apps = deck.filter((s) => s.slide_app === true);
+  if (labelSophia && apps.length) erreurs.push(`${apps.length} slide(s) d'appli : un label qui sert Sophia met sa version Sophia dans texte_sophia`);
+  if (!labelSophia && apps.length > 1) erreurs.push(`${apps.length} slides d'appli (une au plus)`);
+  if (apps.some((s) => Number(s.position) === 1)) erreurs.push("#1 : la slide d'appli ne peut pas être la couverture");
   for (const s of deck) {
     const t = String(s.texte_overlay ?? "").trim();
     const max = Number(s.position) === 1 ? LONGUEUR_MAX_ACCROCHE : LONGUEUR_MAX_SLIDE;
@@ -731,7 +1040,7 @@ export function verifierOriginal(
     else if (t.length > max) erreurs.push(`#${s.position} : ${t.length} caractères (max ${max})`);
     if (MOT_SOPHIA.test(t)) erreurs.push(`#${s.position} : le texte de base cite Sophia (mettre la version Sophia dans texte_sophia)`);
     if (AUTRE_APPLI.test(t)) erreurs.push(`#${s.position} : mention d'appli interdite`);
-    if (!REFERENCE_VALIDE.test(String(s.reference_url ?? ""))) erreurs.push(`#${s.position} : slide d'inspiration manquante (medias/brut/…)`);
+    if (!REFERENCE_VALIDE.test(String(s.reference_url ?? ""))) erreurs.push(`#${s.position} : slide d'inspiration manquante (medias/brut/… ou medias/pods/<pod>/references/…)`);
     const ts = String(s.texte_sophia ?? "").trim();
     if (ts) {
       if (Number(s.position) === 1) erreurs.push("#1 : la slide Sophia ne peut pas être la couverture");
@@ -848,11 +1157,13 @@ export interface ItemVideo {
 
 /**
  * Fichiers qu'un pod peut envoyer au stockage (chemins relatifs à pods/<pod>/) :
- * le persona d'un compte, la réaction livrée d'un compte, et les entrées de
- * l'animation (la réaction source coupée, l'image de départ de chaque compte).
+ * le persona d'un compte, la réaction livrée d'un compte, les entrées de
+ * l'animation (la réaction source coupée, l'image de départ de chaque compte),
+ * et les slides d'origine d'un original (`references/<post>/<n>.jpg`, montrées
+ * au créateur pour placer le texte).
  */
 export const CHEMIN_POD =
-  /^(personas\/[0-9a-f-]{36}\.(jpg|png)|reactions\/[a-z0-9_-]{3,60}\/[0-9a-f-]{36}\.mp4|sources\/[a-z0-9_-]{3,60}\/(reaction\.mp4|[0-9a-f-]{36}\.(jpg|png)))$/i;
+  /^(personas\/[0-9a-f-]{36}\.(jpg|png)|reactions\/[a-z0-9_-]{3,60}\/[0-9a-f-]{36}\.mp4|sources\/[a-z0-9_-]{3,60}\/(reaction\.mp4|[0-9a-f-]{36}\.(jpg|png))|references\/[a-z0-9_-]{3,60}\/\d{1,2}\.jpg)$/i;
 
 export function verifierVideo(pod: string, items: Partial<ItemVideo>[] | null | undefined): string[] {
   const liste = items ?? [];

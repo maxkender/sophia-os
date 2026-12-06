@@ -7,6 +7,7 @@ import { assert, assertAlmostEquals, assertEquals } from "jsr:@std/assert@1";
 import {
   CAPACITE_MIN,
   capacite,
+  capaciteLangue,
   choisirLabel,
   classerLabels,
   cleFermeture,
@@ -18,12 +19,16 @@ import {
   estSuspendu,
   facteurPerformance,
   joursApresCompte,
+  joursReserve,
   labelsFermesConnus,
   lireReglagesChoixLabel,
   normaliserStatLabel,
+  palierPlein,
   partsPlafonnees,
+  placeLibrePod,
   poidsLabel,
   REGLAGES_CHOIX_LABEL_DEFAUT,
+  scoreEquilibre,
   type ReglagesChoixLabel,
   type StatLabelCreation,
   testPodPlein,
@@ -491,6 +496,11 @@ Deno.test("rien à choisir : null ; doublons ignorés ; lignes RPC normalisées"
       pod_seul: false,
       livre_langue: true,
       niveau_pod: null,
+      contenus_valides: null,
+      stock_langue: null,
+      langue_ouverte: false,
+      palier_podz: null,
+      cible_langue: null,
     },
   );
   const vide = normaliserStatLabel({ label_id: "x" });
@@ -651,4 +661,144 @@ Deno.test("pays saturé : 4 alpha_male sur 5 en Pologne, le 6e va ailleurs même
   assertEquals(choisirLabel([pool[0]], R), "alpha_male");
   // Le seuil se règle.
   assertEquals(lireReglagesChoixLabel({ part_max_pays: 0.4 }).partMaxPays, 0.4);
+});
+
+// ── Place libre d'un podz (0794) : une langue ouverte sans compte passe avant tout, tout le temps ──
+
+Deno.test("place libre : une langue ouverte par un podz, sans compte, passe devant tout, même hors test", () => {
+  // Sorti du test depuis longtemps (26 comptes), perf faible, anti-rafale contre lui.
+  const libre = stat({ ...FATHOMLY, comptes_total: 26, comptes_langue: 0, langue_ouverte: true, perf_label: 0.8, passages: 200, recents_langue: 2 });
+  assert(placeLibrePod(libre));
+  assertEquals(choisirLabel([...FR_24_10, libre], R), "fathomly");
+  // Sans langue ouverte (podz en pause, ou label en texte + banque) : pas de place.
+  assertEquals(placeLibrePod(stat({ ...FATHOMLY, comptes_langue: 0 })), false);
+  // Déjà un compte dans la langue : pas de place.
+  assertEquals(placeLibrePod(stat({ ...FATHOMLY, comptes_langue: 1, langue_ouverte: true })), false);
+  // Un podz qui n'a encore rien livré : il n'aurait rien à poster.
+  assertEquals(placeLibrePod(stat({ ...FATHOMLY, comptes_langue: 0, langue_ouverte: true, livre_langue: false })), false);
+  // Un label ordinaire (sources) n'a jamais de place de podz.
+  assertEquals(placeLibrePod(stat({ label_id: "alpha_male", langue_ouverte: true })), false);
+});
+
+Deno.test("place libre : elle passe le plafond du test, mais jamais une fermeture", () => {
+  // En test, déjà ses 3 comptes : écarté d'habitude (test plein).
+  const plein = stat({ ...FATHOMLY, comptes_total: 3, comptes_langue: 0 });
+  assert(testPodPlein(plein, R, APP));
+  assertEquals(classerLabels([plein, stat({ label_id: "alpha_male" })], R).map((c) => c.label_id), ["alpha_male"]);
+  const pleinOuvert = { ...plein, langue_ouverte: true };
+  assertEquals(choisirLabel([pleinOuvert, stat({ label_id: "alpha_male" })], R), "fathomly");
+  // Fermé à la main : la place ne le rouvre pas.
+  const ferme = reglages({ fermes: ["fathomly"] });
+  assertEquals(choisirLabel([pleinOuvert, stat({ label_id: "alpha_male" })], ferme), "alpha_male");
+});
+
+Deno.test("place libre : deux podz avec une place se départagent comme d'habitude, devant les autres", () => {
+  const a = stat({ ...FATHOMLY, label_id: "milly", comptes_total: 11, langue_ouverte: true });
+  const b = stat({ ...FATHOMLY, label_id: "polytay", comptes_total: 4, langue_ouverte: true });
+  const ordre = classerLabels([stat({ label_id: "alpha_male" }), a, b], R).map((c) => c.label_id);
+  assertEquals(ordre[2], "alpha_male");
+  assertEquals(new Set(ordre.slice(0, 2)), new Set(["milly", "polytay"]));
+});
+
+// ── Paliers des labels 100 % podz (0874) : 7 langues × 1, 14 × 1, 14 × 2, sans test ──
+
+Deno.test("palier : un label au palier n'est jamais en test, même à 0 compte et 0 post", () => {
+  const neuf = stat({ ...FATHOMLY, label_id: "msclzz", comptes_total: 0, passages: 0, palier_podz: 1, cible_langue: 1, langue_ouverte: true });
+  assertEquals(enTestPod(neuf, R, APP), false);
+  assertEquals(testPodPlein({ ...neuf, comptes_total: 9 }, R, APP), false);
+  assertEquals(demarragePod(neuf, R, APP), false);
+  // Sa langue ouverte sans compte : une place, devant tout.
+  assert(placeLibrePod(neuf));
+  assertEquals(choisirLabel([...FR_24_10, neuf], R), "msclzz");
+});
+
+Deno.test("palier 3 : deux comptes par langue, le second passe encore devant tout", () => {
+  const un = stat({ ...FATHOMLY, label_id: "sagace", comptes_total: 15, comptes_langue: 1, palier_podz: 3, cible_langue: 2, langue_ouverte: true });
+  assert(placeLibrePod(un));
+  assertEquals(choisirLabel([...FR_24_10, un], R), "sagace");
+  // Deux comptes dans la langue : plein, écarté (il ne prend rien hors de ses places).
+  const deux = { ...un, comptes_langue: 2 };
+  assertEquals(placeLibrePod(deux), false);
+  assert(palierPlein(deux));
+  assertEquals(classerLabels([...FR_24_10, deux], R).some((c) => c.label_id === "sagace"), false);
+});
+
+Deno.test("palier : hors de ses langues (cible 0) ou sans rien livré, aucune place et écarté", () => {
+  const hors = stat({ ...FATHOMLY, label_id: "scilla_art", comptes_total: 2, palier_podz: 1, cible_langue: 0 });
+  assertEquals(placeLibrePod(hors), false);
+  assert(palierPlein(hors));
+  assertEquals(classerLabels([stat({ label_id: "alpha_male" }), hors], R).map((c) => c.label_id), ["alpha_male"]);
+  const rienLivre = stat({ ...FATHOMLY, label_id: "dorian_art", palier_podz: 1, cible_langue: 1, langue_ouverte: true, livre_langue: false });
+  assert(palierPlein(rienLivre));
+  // Un ancien label (sans palier) garde l'ancienne règle : une seule place par langue, puis le test.
+  const ancien = stat({ ...FATHOMLY, comptes_langue: 1, langue_ouverte: true, cible_langue: 1 });
+  assertEquals(placeLibrePod(ancien), false);
+  assertEquals(palierPlein(ancien), false);
+});
+
+Deno.test("palier : un label fermé reste fermé, même avec une place", () => {
+  const place = stat({ ...FATHOMLY, label_id: "msclzz", palier_podz: 1, cible_langue: 1, langue_ouverte: true });
+  const ferme = reglages({ fermes: ["msclzz"] });
+  assertEquals(choisirLabel([place, stat({ label_id: "alpha_male" })], ferme), "alpha_male");
+});
+
+Deno.test("palier : normaliserStatLabel lit le palier et la cible", () => {
+  const s = normaliserStatLabel({ label_id: "x", palier_podz: 2, cible_langue: "1" });
+  assertEquals(s.palier_podz, 2);
+  assertEquals(s.cible_langue, 1);
+  const sans = normaliserStatLabel({ label_id: "x" });
+  assertEquals(sans.palier_podz, null);
+});
+
+// ── Équilibre par langue (0877) ───────────────────────────────────────────
+
+const EQUILIBRE = reglages({ decroissanceLangue: 0.5, perfMin: 0.5, perfMax: 2, reserveCibleJours: 30 });
+
+Deno.test("équilibre par langue : sans le réglage (1), aucun score et la réserve de flotte", () => {
+  const classes = classerLabels([stat({ label_id: "a", stock_langue: 1 }), stat({ label_id: "b" })], R, { applicationId: APP });
+  assert(classes.every((c) => c.score === null));
+  assert(classes.every((c) => !c.aSec && !c.suspendu));
+  assertEquals(lireReglagesChoixLabel({ decroissance_langue: 0.5 }).decroissanceLangue, 0.5);
+  assertEquals(lireReglagesChoixLabel({ decroissance_langue: 3 }).decroissanceLangue, 1);
+  assertEquals(lireReglagesChoixLabel(null).decroissanceLangue, 1);
+  assertEquals(normaliserStatLabel({ label_id: "a", stock_langue: "173" }).stock_langue, 173);
+  assertEquals(normaliserStatLabel({ label_id: "a" }).stock_langue, null);
+});
+
+Deno.test("équilibre par langue : chaque compte de la langue divise le score, la performance ne vaut qu'un compte", () => {
+  const fort = { label_id: "fort", passages: 500, perf_label: 20, stock_langue: 5000 };
+  const moyen = { label_id: "moyen", passages: 500, perf_label: 1, stock_langue: 5000 };
+  assertEquals(choisirLabel([stat(fort), stat(moyen)], EQUILIBRE, { applicationId: APP }), "fort");
+  assertEquals(
+    choisirLabel([stat({ ...fort, comptes_langue: 3 }), stat({ ...moyen, comptes_langue: 1 })], EQUILIBRE, { applicationId: APP }),
+    "moyen",
+  );
+  // Sur 40 comptes, le label à ×20 mesuré n'a pas plus de deux comptes d'avance.
+  const comptes: Record<string, number> = { a: 0, b: 0, c: 0, fort: 0 };
+  for (let i = 0; i < 40; i += 1) {
+    const stats = Object.entries(comptes).map(([id, n]) =>
+      stat({ label_id: id, passages: 500, perf_label: id === "fort" ? 20 : 1, comptes_langue: n, comptes_pays: n, stock_langue: 5000 })
+    );
+    comptes[choisirLabel(stats, EQUILIBRE, { applicationId: APP })!] += 1;
+  }
+  assert(comptes.fort <= comptes.a + 2, JSON.stringify(comptes));
+  assert(Math.max(comptes.a, comptes.b, comptes.c) - Math.min(comptes.a, comptes.b, comptes.c) <= 1, JSON.stringify(comptes));
+});
+
+Deno.test("équilibre par langue : le stock est celui de la langue, pour la capacité, « à sec » et la réserve basse", () => {
+  const gros = stat({ label_id: "gros", stock_langue: 1745, comptes_langue: 2, passages_restants: 1, demande_jour: 50 });
+  const petit = stat({ label_id: "petit", stock_langue: 173, comptes_langue: 2 });
+  const classes = classerLabels([petit, gros], EQUILIBRE, { applicationId: APP });
+  assertEquals(classes[0].label_id, "gros");
+  assert(!classes[0].aSec && !classes[0].suspendu);
+  assertAlmostEquals(joursReserve(gros, EQUILIBRE), 1745 / 6);
+  assertAlmostEquals(capaciteLangue(petit, EQUILIBRE), 173 / 6 / 30);
+  assert(estASec(stat({ label_id: "vide", stock_langue: 1 }), EQUILIBRE));
+  assert(estSuspendu(stat({ label_id: "bas", stock_langue: 12, comptes_langue: 1 }), EQUILIBRE));
+  // Sans chiffre pour la langue : la réserve de flotte.
+  const sans = stat({ label_id: "sans", passages_restants: 24, demande_jour: 10 });
+  assertEquals(joursReserve(sans, EQUILIBRE), joursApresCompte(sans, EQUILIBRE));
+  // Un label 100 % pod n'est pas jugé sur le stock de la langue.
+  assertEquals(capaciteLangue(stat({ label_id: "pod", pod_seul: true, stock_langue: 0 }), EQUILIBRE), 1);
+  assertAlmostEquals(scoreEquilibre(stat({ label_id: "x", stock_langue: 5000, comptes_langue: 3 }), EQUILIBRE), 0.125);
 });

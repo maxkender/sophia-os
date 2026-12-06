@@ -1,14 +1,19 @@
 import { blocConsignePlacement, variantesSansCopieAngle } from "./angle_placement.ts";
+import { enumererMarques } from "./catalogue_applications.ts";
 import { downloadImage } from "./apify.ts";
 import { variantesSansFrancaisResiduel } from "./deck_langue.ts";
+import { construirePromptModelePlacement, estModelePlacement, lireReponseModelePlacement } from "./placement_modele.ts";
 import { messageErreur } from "./supabase.ts";
 import { dimensionsImage, effacerTexte, type Zone } from "./inpaint.ts";
 import { nettoyerViaFalTextRemoval } from "./fal_text_removal.ts";
 import { nettoyerViaReplicateTextRemoval } from "./replicate_text_removal.ts";
+import { type CheminNettoyage, cheminsPourEssai } from "./chemins_nettoyage.ts";
+import { CONSIGNE_VERIF_TEXTE, CONSIGNE_VERIF_TEXTE_COMPAREE, lireVerdictTexte, MODELES_VERIF_TEXTE, type VerdictTexte } from "./verif_texte.ts";
 import { upscaleViaSeedVr } from "./fal_seedvr_upscale.ts";
 import { falAuthHeaders, falHebergerOctets, falKey, falQueueAwaitJson, falQueueSubmit } from "./fal_queue.ts";
 import { serviceClient } from "./supabase.ts";
 import { retirerContentCredentials } from "./c2pa.ts";
+import { octetsDepuisBase64 } from "./base64_octets.ts";
 
 const BASE = "https://generativelanguage.googleapis.com/v1beta/models";
 
@@ -317,7 +322,7 @@ tapé dans le texte, le fond coloré derrière le texte, ni le watermark TikTok
   collée. Transcris la slide normalement, puis ajoute une dernière ligne
   exactement : (sticker contenu)
 Pas un sticker du tout (transcris normalement, sans marque) : nos applis
-Sophia, UnSwipe, Micabo (carte, icône ou capture).
+${enumererMarques()} (carte, icône ou capture).
 Toujours du CONTENU, jamais une PUB : une grande plateforme citée comme outil
 dans le conseil de la slide (LinkedIn, YouTube, Spotify, Substack, Google,
 Wikipedia, Instagram…).`;
@@ -638,6 +643,9 @@ export interface SophiaPlacement {
  * grammatical du deck (instructif / confession), choisit la slide à remplacer,
  * et produit 3 variantes dans ce mode. Le pipeline en retient une, les deux
  * autres restent disponibles pour l'admin.
+ *
+ * Si le prompt maître contient `{deck}`, c'est un modèle (placement_modele.ts) :
+ * il porte ses repères et sa sortie, et le modèle rend UNE slide.
  */
 export async function integrateSophia(input: {
   masterPrompt: string;
@@ -690,6 +698,42 @@ export async function integrateSophia(input: {
 
   const code = input.langue ?? "fr";
   const langue = LANGUES[code] ?? code;
+
+  // Prompt maître « modèle » (il contient {deck}) : il porte ses repères et sa
+  // sortie, le code n'y ajoute rien (placement_modele.ts).
+  if (estModelePlacement(input.masterPrompt)) {
+    const prompt = construirePromptModelePlacement(input.masterPrompt, {
+      langue,
+      angle: input.angle,
+      deck: slideList,
+      autorisees: autoriseesTxt,
+      legende: input.caption,
+      corrections: examples,
+    });
+    for (let essai = 0; essai < 4; essai += 1) {
+      if (essai > 0) await new Promise((r) => setTimeout(r, 1500 * essai + Math.random() * 1000));
+      try {
+        const parts = await callWithFallback(TEXT_MODELS, [{ text: prompt }]);
+        const reponse = lireReponseModelePlacement(textOf(parts));
+        if (!reponse) continue;
+        // Mêmes garde-fous que le prompt à règles : forme française « l'appli »
+        // hors français, formule de l'angle recopiée hors français.
+        const variants = variantesSansCopieAngle(
+          variantesSansFrancaisResiduel([reponse.slide], input.langue),
+          input.angle,
+          input.langue,
+        );
+        const positionFinale = autorisees.includes(reponse.position)
+          ? reponse.position
+          : autorisees[autorisees.length - 1];
+        if (!positionFinale || variants.length === 0) continue;
+        return { chosenPosition: positionFinale, mode: "", variants, bestIndex: 0 };
+      } catch {
+        // appel en échec : on retente après l'attente
+      }
+    }
+    return null;
+  }
 
   // Le prompt maître (édité par l'admin) porte toute la doctrine ; le code n'y
   // ajoute que les données du deck et un format de sortie JSON stable.
@@ -814,7 +858,7 @@ Réponds UNIQUEMENT en JSON, sans bloc de code ni commentaire :
  */
 async function sembleDegeneree(base64: string): Promise<boolean> {
   try {
-    const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+    const bytes = octetsDepuisBase64(base64);
     const dims = dimensionsImage(bytes);
     if (!dims || dims.w === 0 || dims.h === 0) return false;
     const megapixels = (dims.w * dims.h) / 1_000_000;
@@ -922,7 +966,7 @@ async function luminanceMoyenne(bytes: Uint8Array): Promise<number | null> {
 }
 
 /** Moteur effectivement utilisé pour un nettoyage réussi. */
-export type MoteurNettoyage = "text_removal" | "replicate_text_removal";
+export type MoteurNettoyage = "text_removal" | "replicate_text_removal" | "effaceur_lama";
 
 export type ProviderNettoyage = "fal" | "replicate";
 
@@ -930,6 +974,7 @@ export type ProviderNettoyage = "fal" | "replicate";
 export type EtapeNettoyageId =
   | "text_removal"
   | "replicate_text_removal"
+  | "effaceur_lama"
   | "upscale"
   | "c2pa"
   | "ready";
@@ -959,6 +1004,56 @@ export interface CleanImageOpts {
   upscaleAvantStrip?: boolean;
   /** Facteur SeedVR (défaut ×2). */
   upscaleFactor?: number;
+  /**
+   * Numéro de l'essai pour cette image (import) : chaque essai commence par un autre chemin
+   * (voir chemins_nettoyage.ts). Absent : principal → second, comme avant.
+   */
+  essai?: number;
+  /** Test (`nettoyer-test`) : les chemins à prendre, dans l'ordre, à la place du réglage. */
+  chemins?: CheminNettoyage[];
+  /**
+   * Import (24/11) : contrôle « reste-t-il du texte ? » sur chaque résultat, avant l'agrandissement. Du texte reste :
+   * ce moteur compte comme raté et le suivant de l'essai prend la main.
+   */
+  verifierTexte?: boolean;
+}
+
+/**
+ * Reste-t-il du texte ajouté sur une image nettoyée ? Un appel, le modèle le moins cher d'abord (verif_texte.ts).
+ * `null` : pas de réponse lisible (panne, réponse vide) — l'appelant accepte l'image, comme avant.
+ */
+export async function texteRestant(base64: string, mime: string, original?: Part | null): Promise<VerdictTexte | null> {
+  const nettoyee: Part = { inline_data: { mime_type: mime, data: base64 } };
+  // Avec l'original : seule la légende ajoutée compte, pas le texte de la scène (verif_texte.ts).
+  const parts: Part[] = original
+    ? [original, nettoyee, { text: CONSIGNE_VERIF_TEXTE_COMPAREE }]
+    : [nettoyee, { text: CONSIGNE_VERIF_TEXTE }];
+  for (const model of MODELES_VERIF_TEXTE) {
+    try {
+      const reponse = await call(model, parts, { temperature: 0 });
+      const verdict = lireVerdictTexte(textOf(reponse));
+      if (verdict) return verdict;
+    } catch {
+      // modèle suivant
+    }
+  }
+  return null;
+}
+
+/**
+ * Effaceur : Gemini Flash repère les rectangles de texte (lecture, jamais refusée), LaMa (Replicate, sans
+ * modération, ~0,0004 $) efface ces zones. Rien d'inventé : il prolonge le décor autour du masque.
+ */
+async function nettoyerViaEffaceur(
+  imageUrl: string,
+  onProgress?: (detail: string) => void | Promise<void>,
+): Promise<string | null> {
+  await onProgress?.("repérage des zones de texte (Gemini Flash)");
+  const image = await fetchImageAsInline(imageUrl);
+  const resultat = await inpaintFallback(image, imageUrl);
+  if (!resultat) throw new Error("effaceur : aucune zone de texte repérée, ou aucun jeton Replicate");
+  await onProgress?.("zones effacées (LaMa)");
+  return resultat;
 }
 
 async function lireProviderPrincipal(): Promise<ProviderNettoyage> {
@@ -994,8 +1089,10 @@ export async function cleanImage(
   };
 
   const premier = await lireProviderPrincipal();
-  const second: ProviderNettoyage = premier === "fal" ? "replicate" : "fal";
-  const chaine: ProviderNettoyage[] = [premier, second];
+  const chaine: CheminNettoyage[] = opts?.chemins?.length ? opts.chemins : cheminsPourEssai(premier, opts?.essai);
+  // L'original, pour que le contrôle ne compte que la légende ajoutée (pas le texte de la scène).
+  const original: Part | null = opts?.verifierTexte ? await fetchImageAsInline(imageUrl).catch(() => null) : null;
+  const NOMS: Record<CheminNettoyage, string> = { fal: "Fal", replicate: "Replicate", effaceur: "Effaceur (Gemini + LaMa)" };
 
   let base64: string | null = null;
   let moteur: MoteurNettoyage | null = null;
@@ -1005,10 +1102,10 @@ export async function cleanImage(
     const provider = chaine[i]!;
     const rang = i + 1;
     const estPremier = i === 0;
-    const autre = provider === "fal" ? "Replicate" : "Fal";
+    const autre = chaine[i + 1] ? NOMS[chaine[i + 1]!] : "aucun";
     const etapeId: EtapeNettoyageId =
-      provider === "fal" ? "text_removal" : "replicate_text_removal";
-    const nom = provider === "fal" ? "Fal" : "Replicate";
+      provider === "fal" ? "text_removal" : provider === "replicate" ? "replicate_text_removal" : "effaceur_lama";
+    const nom = NOMS[provider];
 
     if (base64) {
       await emit({
@@ -1030,7 +1127,11 @@ export async function cleanImage(
     let polls = 0;
     try {
       const resultat =
-        provider === "fal"
+        provider === "effaceur"
+          ? await nettoyerViaEffaceur(imageUrl, async (detail) => {
+              await emit({ etape: etapeId, statut: "encours", detail: `${rang === 1 ? "①" : "②"} ${nom}: ${detail}` });
+            })
+          : provider === "fal"
           ? await nettoyerViaFalTextRemoval(imageUrl, async (p) => {
               if (typeof p.polls === "number") polls = p.polls;
               if (p.phase === "submit") {
@@ -1088,9 +1189,19 @@ export async function cleanImage(
               }
             });
 
-      if (resultat && !(await sembleDegeneree(resultat))) {
+      const degeneree = resultat ? await sembleDegeneree(resultat) : false;
+      const verdict = resultat && !degeneree && opts?.verifierTexte
+        ? await texteRestant(resultat, mimeDepuisBase64(resultat, "image/png").mime, original)
+        : null;
+      if (verdict?.reste) {
+        await emit({
+          etape: etapeId,
+          statut: "echec",
+          detail: `${rang === 1 ? "①" : "②"} ${nom}: du texte reste (« ${verdict.extrait} »)${chaine[i + 1] ? ` → ${autre}` : ""}`,
+        });
+      } else if (resultat && !degeneree) {
         base64 = resultat;
-        moteur = etapeId === "text_removal" ? "text_removal" : "replicate_text_removal";
+        moteur = etapeId === "text_removal" ? "text_removal" : etapeId === "replicate_text_removal" ? "replicate_text_removal" : "effaceur_lama";
         await emit({
           etape: etapeId,
           statut: "ok",
@@ -1128,10 +1239,10 @@ export async function cleanImage(
     await emit({
       etape: "ready",
       statut: "echec",
-      detail: "Fal + Replicate text-removal indisponibles ou sorties noires",
+      detail: `${chaine.map((c) => NOMS[c]).join(" + ")} : indisponibles, refusés ou sorties noires`,
     });
     throw new RefusRetouche(
-      "nettoyage: Fal/Replicate text-removal indisponibles ou sorties noires",
+      `nettoyage: ${chaine.map((c) => NOMS[c]).join(" + ")} indisponibles, refusés ou sorties noires`,
     );
   }
 
@@ -1151,7 +1262,7 @@ export async function cleanImage(
     });
     try {
       const { mime: mimeIn } = mimeDepuisBase64(base64, "image/png");
-      const bytesIn = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+      const bytesIn = octetsDepuisBase64(base64);
       const ext =
         mimeIn.includes("png")
           ? "png"
@@ -1270,7 +1381,7 @@ async function inpaintFallback(image: Part, imageUrl: string): Promise<string | 
   const zones = await detecterZonesTexte(image);
   if (zones.length === 0) return null;
 
-  const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+  const bytes = octetsDepuisBase64(base64);
   return await effacerTexte(imageUrl, bytes, mime, zones);
 }
 

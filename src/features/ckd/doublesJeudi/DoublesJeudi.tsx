@@ -1,21 +1,29 @@
 /**
- * 18/11 (Max) : le doublement du jeudi. Au plus 40 comptes, les stars d'abord puis les vues de la semaine complète
- * d'avant ; pour chacun OUI ou NON et le label du 2e compte (toujours un autre label, une autre app si possible).
- * Rien ne se fait sans OUI. À côté : ce qui démarre lundi par pays (nouveaux posteurs et 2e comptes validés).
+ * 18/11 (Max), règle du 19/11 (0761) : le doublement du jeudi. Au plus 40 posteurs, classés par vues (vues médianes,
+ * puis % de posts viraux sur les 7 derniers jours) ; une proposition par posteur ; pour chacun OUI ou NON et le label
+ * du 2e compte (toujours un autre label). Rien ne se fait sans OUI. À côté : ce qui démarre lundi par pays.
  */
+import { NOM_PLATEFORME, plateformeDuCanal } from "@/features/ruul/canal";
 import * as React from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Check, ExternalLink, Loader2, RefreshCw, Sparkles, Star, X } from "lucide-react";
 
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { EmptyState } from "@/components/ui/card";
+import { StatTile } from "@/components/ui/stat";
+
 import { MICRO_LABEL } from "@/components/ui/micro-label";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { drapeauPays } from "@/features/moteur/pays";
 import { cn } from "@/lib/utils";
 
 import {
   ajouterJours, compteurs, creerDeuxieme, decider, formaterVues, jeudiDeLaSemaine, type LabelPossible, lireLabelsPossibles,
-  lireLundi, lirePropositions, type LigneLundi, preparerPropositions, type PropositionDouble, toutRefuser,
+  etatReponse, lireLundi, lirePropositions, lireReponses, type LigneLundi, pctViraux, preparerPropositions, type PropositionDouble,
+  type ReponseDouble, toutRefuser,
 } from "./api";
 
 const dateCourte = (jour: string) => new Date(`${jour}T12:00:00Z`).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
@@ -27,6 +35,8 @@ export function DoublesJeudi({ maintenant = new Date(), jeudi: jeudiForce }: { m
   const cle = ["doubles-jeudi", jeudi];
   const q = useQuery({ queryKey: cle, queryFn: () => lirePropositions(jeudi) });
   const lundiQ = useQuery({ queryKey: ["doubles-jeudi-lundi", jeudi], queryFn: () => lireLundi(jeudi) });
+  const reponsesQ = useQuery({ queryKey: ["doubles-jeudi-reponses", jeudi], queryFn: () => lireReponses(jeudi), refetchInterval: 60_000 });
+  const reponseDe = new Map((reponsesQ.data ?? []).map((r) => [r.id, r]));
   const rafraichir = () => {
     void qc.invalidateQueries({ queryKey: cle });
     void qc.invalidateQueries({ queryKey: ["doubles-jeudi-lundi", jeudi] });
@@ -40,15 +50,16 @@ export function DoublesJeudi({ maintenant = new Date(), jeudi: jeudiForce }: { m
     <section className="space-y-4" data-testid="doubles-jeudi">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h2 className="flex items-center gap-2 text-lg font-semibold"><Sparkles className="size-4 text-amber-500" /> Doublement du jeudi</h2>
+          <h2 className="flex items-center gap-2 text-base font-semibold"><Sparkles className="size-4 text-warning" /> Doublement du jeudi</h2>
           <p className="text-sm text-muted-foreground">
-            Jeudi {dateCourte(jeudi).replace(/^jeudi /, "")} · au plus 40 comptes, stars d'abord, puis vues de la semaine complète d'avant. Rien ne part sans ton OUI.
+            Jeudi {dateCourte(jeudi).replace(/^jeudi /, "")} · au plus 40 posteurs, classés par vues médianes puis % de posts viraux (7 derniers jours).
+            Le 2e compte fait son warm-up jusqu'à dimanche et démarre lundi {dateCourte(lundi).replace(/^lundi /, "")} ; la paie passe à 2 comptes ce lundi-là. Rien ne part sans ton OUI.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <Compteur n={c.oui} libelle="OUI" ton="text-emerald-700 dark:text-emerald-300" />
-          <Compteur n={c.non} libelle="NON" ton="text-zinc-500" />
-          <Compteur n={c.reste} libelle="à décider" ton="text-amber-700 dark:text-amber-300" />
+          <Badge size="lg" variant="success"><b className="tabular-nums">{c.oui}</b> OUI</Badge>
+          <Badge size="lg" variant="neutral"><b className="tabular-nums">{c.non}</b> NON</Badge>
+          <Badge size="lg" variant="warning"><b className="tabular-nums">{c.reste}</b> à décider</Badge>
           <Button variant="outline" size="sm" onClick={() => preparer.mutate()} disabled={preparer.isPending}>
             <RefreshCw className={cn("size-3.5", preparer.isPending && "animate-spin")} /> {liste.length ? "Compléter" : "Calculer les propositions"}
           </Button>
@@ -61,14 +72,12 @@ export function DoublesJeudi({ maintenant = new Date(), jeudi: jeudiForce }: { m
 
       <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_300px]">
         <div className="space-y-2">
-          {q.isLoading && <p className="text-sm text-muted-foreground">Chargement…</p>}
-          {q.error && <p className="text-sm text-destructive">{(q.error as Error).message}</p>}
+          {q.isLoading && <Chargement />}
+          <ErreurChargement erreur={q.error} />
           {!q.isLoading && !liste.length && (
-            <div className="rounded-xl border border-dashed px-5 py-8 text-center text-sm text-muted-foreground">
-              Pas encore de propositions pour ce jeudi. Elles se calculent jeudi à 7 h (ou avec « Calculer les propositions »).
-            </div>
+            <EmptyState title="Pas encore de propositions pour ce jeudi." description="Elles se calculent jeudi à 7 h (ou avec « Calculer les propositions »)." />
           )}
-          {liste.map((p) => <LigneProposition key={p.id} p={p} onChange={rafraichir} />)}
+          {liste.map((p) => <LigneProposition key={p.id} p={p} reponse={reponseDe.get(p.id)} onChange={rafraichir} />)}
         </div>
         <ResumeLundi lundi={lundi} lignes={lundiQ.data ?? []} />
       </div>
@@ -76,11 +85,8 @@ export function DoublesJeudi({ maintenant = new Date(), jeudi: jeudiForce }: { m
   );
 }
 
-function Compteur({ n, libelle, ton }: { n: number; libelle: string; ton: string }) {
-  return <span className="rounded-full border bg-card px-2.5 py-1 text-xs"><b className={cn("tabular-nums", ton)}>{n}</b> {libelle}</span>;
-}
 
-function LigneProposition({ p, onChange }: { p: PropositionDouble; onChange: () => void }) {
+function LigneProposition({ p, reponse, onChange }: { p: PropositionDouble; reponse?: ReponseDouble; onChange: () => void }) {
   const [label, setLabel] = React.useState<string | null>(p.label_choisi_id ?? p.label_propose_id);
   const [ouvert, setOuvert] = React.useState(false);
   const labels = useQuery({ queryKey: ["doubles-jeudi-labels", p.compte_id], queryFn: () => lireLabelsPossibles(p.compte_id), enabled: ouvert, staleTime: 10 * 60_000 });
@@ -95,10 +101,10 @@ function LigneProposition({ p, onChange }: { p: PropositionDouble; onChange: () 
   const non = useMutation({ mutationFn: () => decider(p.id, "non", null), onSettled: onChange });
   const decide = p.decision !== null;
   const cree = p.statut === "cree";
-  const bord = cree ? "border-emerald-300 bg-emerald-50/40 dark:border-emerald-900 dark:bg-emerald-950/10"
-    : p.decision === "non" ? "opacity-60" : p.statut === "erreur" ? "border-red-300 dark:border-red-900" : "";
+  const bord = cree ? "border-success/40 bg-success/4"
+    : p.decision === "non" ? "opacity-60" : p.statut === "erreur" ? "border-destructive/40" : "";
   const options: LabelPossible[] = labels.data ?? [];
-  const nomPropose = options.find((l) => l.label_id === label)?.nom;
+  const nomPropose = options.find((l) => l.label_id === label)?.nom ?? (label === p.label_propose_id ? p.label_propose_nom : null);
 
   return (
     <article className={cn("grid gap-3 rounded-xl border bg-card p-3 shadow-sm sm:grid-cols-[2rem_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,1.2fr)_auto] sm:items-center", bord)} data-testid="proposition-double">
@@ -106,16 +112,19 @@ function LigneProposition({ p, onChange }: { p: PropositionDouble; onChange: () 
       <div className="min-w-0">
         <p className="flex items-center gap-1.5 truncate text-sm font-medium">
           <span aria-hidden>{drapeauPays(p.pays)}</span>{p.poster_nom ?? "—"}
-          {p.star && <span className="inline-flex items-center gap-0.5 rounded-full bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold text-amber-800 dark:bg-amber-950 dark:text-amber-200"><Star className="size-3 fill-current" /> star</span>}
+          {p.star && <Badge size="sm" variant="warning" className="font-semibold"><Star className="fill-current" /> star</Badge>}
         </p>
         <p className="truncate text-xs text-muted-foreground">
           {p.handle ? <a href={`https://www.tiktok.com/@${p.handle}`} target="_blank" rel="noreferrer" className="font-medium text-foreground hover:underline">@{p.handle}</a> : "—"}
-          {" · "}{p.label_nom ?? "?"}{p.app_nom ? ` (${p.app_nom})` : ""}{p.hm_nom ? ` · HM ${p.hm_nom}` : ""}
+          {" · "}{p.label_nom ?? "?"}{p.app_nom ? ` (${p.app_nom})` : ""}{p.canal_paie === "ruul" || p.canal_paie === "mellow" ? ` · ${NOM_PLATEFORME[plateformeDuCanal(p.canal_paie)]}` : ""}{p.hm_nom ? ` · HM ${p.hm_nom}` : ""}
         </p>
       </div>
       <div className="flex items-center gap-4 text-sm">
         <div><p className={MICRO_LABEL}>Vues méd.</p><p className="font-semibold tabular-nums">{formaterVues(p.vues_med)}</p></div>
-        <div><p className={MICRO_LABEL}>Bons posts</p><p className="tabular-nums">{p.bons ?? 0}/{p.posts ?? 0}</p></div>
+        <div title="Posts viraux : au moins 5 fois les vues médianes de la langue sur la semaine">
+          <p className={MICRO_LABEL}>Viraux</p>
+          <p className="tabular-nums">{p.viraux ?? 0}/{p.posts ?? 0}{pctViraux(p) != null && <span className="ml-1 text-xs text-muted-foreground">{pctViraux(p)} %</span>}</p>
+        </div>
         {p.meilleur_url && (
           <a href={p.meilleur_url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
             meilleur {formaterVues(p.meilleur_vues)} <ExternalLink className="size-3" />
@@ -142,13 +151,13 @@ function LigneProposition({ p, onChange }: { p: PropositionDouble; onChange: () 
         </select>
       </div>
       <div className="flex items-center justify-end gap-1.5">
-        {cree ? (
-          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-medium text-emerald-800 dark:bg-emerald-950 dark:text-emerald-200"><Check className="size-3.5" /> Compte créé</span>
+        {p.decision === "oui" && p.statut !== "erreur" ? (
+          <EtatPosteur r={reponse} cree={cree} />
         ) : p.decision === "non" ? (
           <span className="text-xs text-muted-foreground">Refusé</span>
         ) : (
           <>
-            <Button size="sm" className="bg-emerald-600 text-white hover:bg-emerald-700" disabled={!label || oui.isPending || (decide && p.statut !== "erreur")} onClick={() => oui.mutate()}>
+            <Button size="sm" className="bg-success text-white hover:bg-success/90" disabled={!label || oui.isPending || (decide && p.statut !== "erreur")} onClick={() => oui.mutate()}>
               {oui.isPending ? <Loader2 className="size-3.5 animate-spin" /> : <Check className="size-3.5" />} {p.statut === "erreur" ? "Réessayer" : "OUI"}
             </Button>
             {!decide && <Button size="sm" variant="outline" disabled={non.isPending} onClick={() => non.mutate()}>NON</Button>}
@@ -162,6 +171,17 @@ function LigneProposition({ p, onChange }: { p: PropositionDouble; onChange: () 
   );
 }
 
+/** 0802 : après le OUI, la réponse du posteur (le compte n'est créé qu'à son accord). */
+function EtatPosteur({ r, cree }: { r?: ReponseDouble; cree: boolean }) {
+  const e = etatReponse(r);
+  const variante = e.ton === "ok" ? "success" : e.ton === "non" ? "neutral" : "warning";
+  return (
+    <Badge size="lg" variant={variante} className="max-w-[16rem]" title={cree ? "2e compte créé" : "2e compte créé à l'accord du posteur"} data-testid="etat-posteur">
+      {e.ton === "ok" && <Check />}<span className="truncate">{e.texte}</span>
+    </Badge>
+  );
+}
+
 function ResumeLundi({ lundi, lignes }: { lundi: string; lignes: LigneLundi[] }) {
   const tot = lignes.reduce((a, l) => ({ n: a.n + l.nouveaux, d: a.d + l.doubles, t: a.t + l.total }), { n: 0, d: 0, t: 0 });
   return (
@@ -170,41 +190,34 @@ function ResumeLundi({ lundi, lignes }: { lundi: string; lignes: LigneLundi[] })
         <p className={MICRO_LABEL}>Démarrent lundi</p>
         <p className="text-sm font-semibold first-letter:uppercase">{dateCourte(lundi)}</p>
       </div>
-      <div className="grid grid-cols-3 gap-px bg-border/70 text-center">
-        <Chiffre n={tot.n} libelle="nouveaux" />
-        <Chiffre n={tot.d} libelle="2e comptes" />
-        <Chiffre n={tot.t} libelle="comptes" fort />
+      <div className="grid grid-cols-3 gap-px border-b bg-border/70">
+        <StatTile compact label="nouveaux" value={tot.n} />
+        <StatTile compact label="2e comptes" value={tot.d} />
+        <StatTile compact label="comptes" value={tot.t} />
       </div>
-      <table className="w-full text-sm">
-        <thead>
-          <tr className="border-y bg-muted/20 text-left">
-            <th className={cn(MICRO_LABEL, "px-4 py-1.5 font-medium")}>Pays</th>
-            <th className={cn(MICRO_LABEL, "px-2 py-1.5 text-right font-medium")}>Nouv.</th>
-            <th className={cn(MICRO_LABEL, "px-2 py-1.5 text-right font-medium")}>2e</th>
-            <th className={cn(MICRO_LABEL, "px-4 py-1.5 text-right font-medium")}>Total</th>
-          </tr>
-        </thead>
-        <tbody className="divide-y">
+      <Table cadreClassName="px-4">
+        <THead>
+          <TRow>
+            <TH>Pays</TH>
+            <TH align="droite">Nouv.</TH>
+            <TH align="droite">2e</TH>
+            <TH align="droite">Total</TH>
+          </TRow>
+        </THead>
+        <TBody>
           {lignes.map((l) => (
-            <tr key={l.pays}>
-              <td className="px-4 py-1.5"><span className="mr-1.5" aria-hidden>{drapeauPays(l.pays)}</span>{l.pays}</td>
-              <td className="px-2 py-1.5 text-right tabular-nums">{l.nouveaux}</td>
-              <td className="px-2 py-1.5 text-right tabular-nums">{l.doubles || "—"}</td>
-              <td className="px-4 py-1.5 text-right font-semibold tabular-nums">{l.total}</td>
-            </tr>
+            <TRow key={l.pays}>
+              <TCell><span className="mr-1.5" aria-hidden>{drapeauPays(l.pays)}</span>{l.pays}</TCell>
+              <TCell align="droite">{l.nouveaux}</TCell>
+              <TCell align="droite">{l.doubles || "—"}</TCell>
+              <TCell align="droite" className="font-semibold">{l.total}</TCell>
+            </TRow>
           ))}
-          {!lignes.length && <tr><td colSpan={4} className="px-4 py-4 text-center text-xs text-muted-foreground">Personne pour lundi pour l'instant.</td></tr>}
-        </tbody>
-      </table>
+          {!lignes.length && <TRow><TCell colSpan={4} className="text-center text-xs text-muted-foreground">Personne pour lundi pour l'instant.</TCell></TRow>}
+        </TBody>
+      </Table>
     </aside>
   );
 }
 
-function Chiffre({ n, libelle, fort }: { n: number; libelle: string; fort?: boolean }) {
-  return (
-    <div className="bg-card px-2 py-3">
-      <p className={cn("text-xl font-semibold tabular-nums", fort && "text-primary")}>{n}</p>
-      <p className="text-[11px] text-muted-foreground">{libelle}</p>
-    </div>
-  );
-}
+

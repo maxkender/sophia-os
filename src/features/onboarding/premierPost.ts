@@ -59,8 +59,11 @@ export function toutRepondu(reponses: Reponses): boolean {
 }
 
 /** Les questions répondues « No », dans l'ordre du pop-up. */
-export function manquants(reponses: Reponses): QuestionPremierPost[] {
-  return QUESTIONS_PREMIER_POST.filter((q) => reponses[q.cle] === "non");
+export function manquants(
+  reponses: Reponses,
+  questions: readonly QuestionPremierPost[] = QUESTIONS_PREMIER_POST,
+): QuestionPremierPost[] {
+  return questions.filter((q) => reponses[q.cle] === "non");
 }
 
 /** Retour aux questions après l'écran rouge : les « No » sont à redonner. */

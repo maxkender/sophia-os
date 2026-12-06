@@ -1,0 +1,681 @@
+{
+ "id": "kx-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7704429439421091080",
+  "vues": 88800,
+  "publie_le": "2026-11-04",
+  "accroche": "HOW TO GO FROM MID TO ATTRACTIVE"
+ },
+ "titre": {
+  "en": "How to go from mid to attractive",
+  "sr": "Kako da od prosečnog postaneš privlačan",
+  "hu": "Hogyan legyél átlagosból vonzó",
+  "it": "Come passare da normale ad attraente",
+  "ro": "Cum să treci de la banal la atrăgător",
+  "de": "So wirst du von Durchschnitt zu attraktiv",
+  "tr": "Sıradanlıktan çekiciliğe nasıl geçilir"
+ },
+ "legendes": {
+  "en": "Your sign to start taking better care of yourself 🔥 #GlowUp #glowuptips #SelfImprovement #groomingtips #attractiveness",
+  "sr": "Ovo je tvoj znak da počneš bolje da brineš o sebi 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Ez a jel, hogy jobban kezdj törődni magaddal 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Questo è il segnale per iniziare a prenderti più cura di te 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Acesta e semnul să începi să ai mai multă grijă de tine 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Das ist dein Zeichen, besser auf dich zu achten 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Kendine daha iyi bakmaya başlaman için işaretin bu 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "original sound - Testosterone",
+  "url": "https://www.tiktok.com/music/original-sound-7670918534746098454"
+ },
+ "notes": "Remake de son post « HOW TO GO FROM MID TO ATTRACTIVE » (4/11, 88,8 k vues, rang 5 du manifeste), même musique. SES slides 1, 2, 4, 5 et 6 au pixel près, son personnage compris ; son gabarit en quatre cases, légendes en capitales grasses (zone `gras`, Montserrat 800) et l'étiquette rouge posée sur ses traits noirs (pastille `haut`, `rayon`, `marge`, `traits`), ajoutés à l'atelier le 2/12. Retirée : sa slide 3 (« JAWLINE » : « proper mewing 24/7 », et une légende fausse sous l'exercice du cou). « NO JUNK FOOD » → « LESS JUNK FOOD », « EAT LOTS OF BANANAS » → « EAT BANANAS », l'étiquette « ACNE » → « CLEAR SKIN ». Sa case LooksLab (« Hair Analysis », « LINK IN MY BIO ») devient la case Calyra : « EAT ENOUGH PROTEIN », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (2/12).",
+ "images": {
+  "images/source/7704429439421091080/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7704429439421091080",
+   "slide": 1
+  },
+  "images/source/7704429439421091080/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7704429439421091080",
+   "slide": 2
+  },
+  "images/source/7704429439421091080/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7704429439421091080",
+   "slide": 4
+  },
+  "images/source/7704429439421091080/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7704429439421091080",
+   "slide": 5
+  },
+  "images/source/7704429439421091080/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7704429439421091080",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7704429439421091080/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      180,
+      1320,
+      575
+     ],
+     "taille": 200
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nGO FROM MID\n{TO ATTRACTIVE}"
+   },
+   "sr": {
+    "t": "KAKO DA OD\nPROSEČNOG\n{POSTANEŠ PRIVLAČAN}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nÁTLAGOSBÓL\n{VONZÓ}"
+   },
+   "it": {
+    "t": "COME PASSARE\nDA NORMALE\n{AD ATTRAENTE}"
+   },
+   "ro": {
+    "t": "CUM SĂ TRECI\nDE LA BANAL\n{LA ATRĂGĂTOR}"
+   },
+   "de": {
+    "t": "SO WIRST DU\nVON DURCHSCHNITT\n{ZU ATTRAKTIV}"
+   },
+   "tr": {
+    "t": "SIRADANLIKTAN\n{ÇEKİCİLİĞE}\nNASIL GEÇİLİR"
+   }
+  },
+  {
+   "image": "images/source/7704429439421091080/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "gras",
+     "box": [
+      30,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "gras",
+     "box": [
+      766,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "gras",
+     "box": [
+      25,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "gras",
+     "box": [
+      768,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      380,
+      836,
+      680,
+      128
+     ],
+     "haut": 119,
+     "rayon": 0.25,
+     "marge": 32,
+     "police": "bebas",
+     "taille": 118,
+     "largeur": 200,
+     "traits": [
+      [
+       380,
+       895,
+       680,
+       5
+      ],
+      [
+       733,
+       836,
+       5,
+       128
+      ]
+     ]
+    }
+   ],
+   "en": {
+    "t": "DEBLOAT / LEAN FACE",
+    "a": "CARDIO",
+    "b": "LESS JUNK FOOD",
+    "c": "EAT BANANAS",
+    "d": "DRINK 2–3 L OF WATER A DAY"
+   },
+   "sr": {
+    "t": "BEZ NADUTOSTI",
+    "a": "KARDIO",
+    "b": "MANJE BRZE HRANE",
+    "c": "JEDI BANANE",
+    "d": "PIJ 2–3 L VODE DNEVNO"
+   },
+   "hu": {
+    "t": "PUFFADÁS ELLEN",
+    "a": "KARDIÓ",
+    "b": "KEVESEBB GYORSKAJA",
+    "c": "EGYÉL BANÁNT",
+    "d": "IGYÁL NAPI 2–3 L VIZET"
+   },
+   "it": {
+    "t": "SGONFIA IL VISO",
+    "a": "CARDIO",
+    "b": "MENO JUNK FOOD",
+    "c": "MANGIA BANANE",
+    "d": "BEVI 2–3 L D'ACQUA AL GIORNO"
+   },
+   "ro": {
+    "t": "FAȚĂ MAI SUPLĂ",
+    "a": "CARDIO",
+    "b": "MAI PUȚIN FAST-FOOD",
+    "c": "MĂNÂNCĂ BANANE",
+    "d": "BEA 2–3 L DE APĂ PE ZI"
+   },
+   "de": {
+    "t": "SCHLANKERES GESICHT",
+    "a": "CARDIO",
+    "b": "WENIGER JUNKFOOD",
+    "c": "ISS BANANEN",
+    "d": "TRINK 2–3 L WASSER AM TAG"
+   },
+   "tr": {
+    "t": "DAHA İNCE BİR YÜZ",
+    "a": "KARDİYO",
+    "b": "DAHA AZ ABUR CUBUR",
+    "c": "MUZ YE",
+    "d": "GÜNDE 2–3 L SU İÇ"
+   }
+  },
+  {
+   "image": "images/source/7704429439421091080/4.jpg",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      10,
+      120,
+      712,
+      492
+     ]
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      10,
+      612,
+      712,
+      104
+     ],
+     "taille": 34
+    },
+    {
+     "id": "a",
+     "type": "gras",
+     "box": [
+      30,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "gras",
+     "box": [
+      766,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "gras",
+     "box": [
+      25,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "gras",
+     "box": [
+      768,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      380,
+      836,
+      680,
+      128
+     ],
+     "haut": 119,
+     "rayon": 0.25,
+     "marge": 32,
+     "police": "bebas",
+     "taille": 118,
+     "largeur": 200,
+     "traits": [
+      [
+       380,
+       895,
+       680,
+       5
+      ],
+      [
+       733,
+       836,
+       5,
+       128
+      ]
+     ]
+    }
+   ],
+   "en": {
+    "t": "HEALTHY HAIR",
+    "x": "Hair is made of keratin, a protein. The Calyra app shows your protein from one photo.",
+    "a": "EAT ENOUGH PROTEIN",
+    "b": "DERMA ROLLER",
+    "c": "EGG HAIR MASK",
+    "d": "DON'T SHAMPOO TOO OFTEN",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "ZDRAVA KOSA",
+    "x": "Kosa je građena od keratina, proteina. Aplikacija Calyra ti sa jedne slike pokaže proteine.",
+    "a": "DOVOLJNO PROTEINA",
+    "b": "DERMA ROLER",
+    "c": "MASKA OD JAJA",
+    "d": "NE PERI KOSU PREČESTO",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "EGÉSZSÉGES HAJ",
+    "x": "A haj keratinból, egy fehérjéből áll. A Calyra alkalmazás egy fotóból mutatja a fehérjét.",
+    "a": "EGYÉL ELÉG FEHÉRJÉT",
+    "b": "DERMAROLLER",
+    "c": "TOJÁSOS HAJPAKOLÁS",
+    "d": "NE MOSS HAJAT TÚL GYAKRAN",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "CAPELLI SANI",
+    "x": "I capelli sono cheratina, una proteina. L'app Calyra ti mostra le proteine da una foto.",
+    "a": "PIÙ PROTEINE",
+    "b": "DERMA ROLLER",
+    "c": "MASCHERA ALL'UOVO",
+    "d": "NON LAVARLI TROPPO SPESSO",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "PĂR SĂNĂTOS",
+    "x": "Părul e făcut din keratină, o proteină. Aplicația Calyra îți arată proteinele dintr-o poză.",
+    "a": "DESTULE PROTEINE",
+    "b": "DERMA ROLLER",
+    "c": "MASCĂ CU OU",
+    "d": "NU TE SPĂLA PREA DES PE CAP",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "GESUNDE HAARE",
+    "x": "Haare sind aus Keratin, einem Protein. Die Calyra-App zeigt dein Protein per Foto.",
+    "a": "ISS GENUG PROTEIN",
+    "b": "DERMAROLLER",
+    "c": "EI-HAARMASKE",
+    "d": "NICHT ZU OFT SHAMPOONIEREN",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "SAĞLIKLI SAÇ",
+    "x": "Saç, bir protein olan keratinden oluşur. Calyra uygulaması proteini fotoğraftan gösterir.",
+    "a": "YETERLİ PROTEİN YE",
+    "b": "DERMA ROLLER",
+    "c": "YUMURTALI SAÇ MASKESİ",
+    "d": "ÇOK SIK ŞAMPUANLAMA",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7704429439421091080/5.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "gras",
+     "box": [
+      30,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "gras",
+     "box": [
+      766,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "gras",
+     "box": [
+      25,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "gras",
+     "box": [
+      768,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      380,
+      836,
+      680,
+      128
+     ],
+     "haut": 119,
+     "rayon": 0.25,
+     "marge": 32,
+     "police": "bebas",
+     "taille": 118,
+     "largeur": 200,
+     "traits": [
+      [
+       380,
+       895,
+       680,
+       5
+      ],
+      [
+       733,
+       836,
+       5,
+       128
+      ]
+     ]
+    }
+   ],
+   "en": {
+    "t": "CLEAR SKIN",
+    "a": "EAT LESS SWEETS",
+    "b": "USE A CLEANSER",
+    "c": "EAT CARROTS",
+    "d": "DRINK GINGER TEA"
+   },
+   "sr": {
+    "t": "ČISTA KOŽA",
+    "a": "MANJE SLATKIŠA",
+    "b": "KORISTI GEL ZA LICE",
+    "c": "JEDI ŠARGAREPU",
+    "d": "PIJ ČAJ OD ĐUMBIRA"
+   },
+   "hu": {
+    "t": "TISZTA BŐR",
+    "a": "KEVESEBB ÉDESSÉG",
+    "b": "ARCLEMOSÓ GÉL",
+    "c": "EGYÉL RÉPÁT",
+    "d": "IGYÁL GYÖMBÉRTEÁT"
+   },
+   "it": {
+    "t": "PELLE PULITA",
+    "a": "MENO DOLCI",
+    "b": "USA UN DETERGENTE",
+    "c": "MANGIA CAROTE",
+    "d": "BEVI TÈ ALLO ZENZERO"
+   },
+   "ro": {
+    "t": "PIELE CURATĂ",
+    "a": "MAI PUȚINE DULCIURI",
+    "b": "GEL DE CURĂȚARE",
+    "c": "MĂNÂNCĂ MORCOVI",
+    "d": "BEA CEAI DE GHIMBIR"
+   },
+   "de": {
+    "t": "REINE HAUT",
+    "a": "WENIGER SÜSSES",
+    "b": "BENUTZ EIN WASCHGEL",
+    "c": "ISS KAROTTEN",
+    "d": "TRINK INGWERTEE"
+   },
+   "tr": {
+    "t": "TEMİZ CİLT",
+    "a": "DAHA AZ TATLI",
+    "b": "YÜZ TEMİZLEYİCİ",
+    "c": "HAVUÇ YE",
+    "d": "ZENCEFİL ÇAYI İÇ"
+   }
+  },
+  {
+   "image": "images/source/7704429439421091080/6.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "gras",
+     "box": [
+      30,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "gras",
+     "box": [
+      766,
+      716,
+      664,
+      104
+     ],
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "gras",
+     "box": [
+      25,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "gras",
+     "box": [
+      768,
+      1567,
+      660,
+      140
+     ],
+     "taille": 64
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      380,
+      836,
+      680,
+      128
+     ],
+     "haut": 119,
+     "rayon": 0.25,
+     "marge": 32,
+     "police": "bebas",
+     "taille": 118,
+     "largeur": 200,
+     "traits": [
+      [
+       380,
+       895,
+       680,
+       5
+      ],
+      [
+       733,
+       836,
+       5,
+       128
+      ]
+     ]
+    }
+   ],
+   "en": {
+    "t": "BE IN SHAPE",
+    "a": "BE CONSISTENT",
+    "b": "GO TO THE GYM",
+    "c": "EAT PLENTY OF PROTEIN",
+    "d": "GET QUALITY SLEEP"
+   },
+   "sr": {
+    "t": "BUDI U FORMI",
+    "a": "BUDI DOSLEDAN",
+    "b": "IDI U TERETANU",
+    "c": "JEDI DOSTA PROTEINA",
+    "d": "KVALITETNO SPAVAJ"
+   },
+   "hu": {
+    "t": "LÉGY FORMÁBAN",
+    "a": "LÉGY KITARTÓ",
+    "b": "JÁRJ EDZENI",
+    "c": "EGYÉL SOK FEHÉRJÉT",
+    "d": "ALUDJ JÓL"
+   },
+   "it": {
+    "t": "IN FORMA",
+    "a": "SII COSTANTE",
+    "b": "VAI IN PALESTRA",
+    "c": "MANGIA TANTE PROTEINE",
+    "d": "DORMI BENE"
+   },
+   "ro": {
+    "t": "FII ÎN FORMĂ",
+    "a": "FII CONSECVENT",
+    "b": "MERGI LA SALĂ",
+    "c": "MĂNÂNCĂ MULTE PROTEINE",
+    "d": "DORMI BINE"
+   },
+   "de": {
+    "t": "BLEIB FIT",
+    "a": "BLEIB DRAN",
+    "b": "GEH INS GYM",
+    "c": "ISS VIEL PROTEIN",
+    "d": "SCHLAF GUT"
+   },
+   "tr": {
+    "t": "FORMDA KAL",
+    "a": "İSTİKRARLI OL",
+    "b": "SPOR SALONUNA GİT",
+    "c": "BOL PROTEİN YE",
+    "d": "KALİTELİ UYU"
+   }
+  }
+ ]
+}

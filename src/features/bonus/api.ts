@@ -86,7 +86,7 @@ export async function lierRecrue(referralId: string, recrueId: string | null): P
 /** 0564 : une ligne de la carte « Bonus de lundi ». */
 export interface LigneBonusLundi {
   id: string;
-  type: "comment_master" | "parrainage" | "manuel";
+  type: "comment_master" | "parrainage" | "manuel" | "questionnaire";
   nom: string;
   detail: string;
   quantite: number | null;
@@ -105,7 +105,9 @@ export interface LigneBonusLundi {
   envoi_at: string | null;
   paye_at: string | null;
   /** 0585 : le canal du parrain ; « ruul » = à payer via Ruul (jamais sur Upwork). */
-  canal_paie?: "upwork" | "ruul";
+  canal_paie?: "upwork" | "ruul" | "mellow";
+  /** 0937 (03/12) : le canal du posteur aujourd'hui ; « mellow » = la ligne part dans le lot Mellow du lundi. */
+  canal_posteur?: string | null;
 }
 
 export interface CarteBonusLundi {
@@ -164,7 +166,7 @@ export async function envoyerBonus(lundi: string): Promise<{ ok: boolean; payes?
 /** 0569 : un bonus envoyé (payé ou en échec). */
 export interface BonusEnvoye {
   id: string;
-  type: "comment_master" | "parrainage" | "manuel";
+  type: "comment_master" | "parrainage" | "manuel" | "questionnaire";
   nom: string;
   detail: string;
   montant: number;

@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o389",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "6e280e4b-a10b-489e-b486-e746c877cf6f",
+  "titre": "comment être à la fois belle et passionnante (sans en faire trop) #glowup #culture #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [
+    "6e280e4b-a10b-489e-b486-e746c877cf6f"
+  ],
+  "notes": "G2, déclinaison de 6e280e4b (« comment être jolie et vraiment intéressante en même temps », G1 gagnante, génération 1 en français ; meilleur passage fr 2,6 k vues, r 2,29), en français, 1re déclinaison. Accroche reformulée : « comment être à la fois belle et passionnante (sans en faire trop) ». cta A. Idées neuves (rien du parent : ni parfum, ni « je connais pas, raconte »). Angle : confiance, savoir plus que la plupart des filles de son âge, discrètement. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "cadf8dbd",
+      "texte_overlay": "comment être à la fois\nbelle et passionnante\n(sans en faire trop)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a48c0f55",
+      "texte_overlay": "1. un rituel du matin pour soi\n\nun soin, une tenue, un café.\non part du bon pied.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "266e46a4",
+      "texte_overlay": "2. une passion qu'on raconte bien\n\nl'opéra, les volcans, la mode.\nles yeux brillent quand on en parle.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "b303fcaa",
+      "texte_overlay": "3. des questions plutôt que des réponses\n\nla curiosité\nest le plus beau des accessoires.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "210bee59",
+      "texte_overlay": "4. une posture droite, une voix posée\n\non n'a pas besoin\nde parler fort.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "181576f3",
+      "texte_overlay": "5. savoir un peu plus, sans le montrer\n\navant, je me taisais quand on parlait d'art.\nmaintenant, j'apprends un truc sur le monde chaque matin. et j'ai toujours quelque chose à partager.",
+      "texte_sophia": "5. savoir un peu plus, sans le montrer\n\navant, je me taisais quand on parlait d'art.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et j'ai toujours quelque chose à partager.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "a319c998",
+      "texte_overlay": "laquelle tu adoptes en premier ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

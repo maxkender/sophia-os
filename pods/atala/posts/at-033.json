@@ -1,0 +1,430 @@
+{
+ "id": "at-033",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7705552211064982815",
+  "vues": 27800,
+  "publie_le": "2026-11-07",
+  "accroche": "winter running / *excuses*"
+ },
+ "titre": {
+  "en": "winter motivation do and don’ts",
+  "fr": "motivation en hiver : les do & don’ts",
+  "de": "wintermotivation: die do & don’ts",
+  "it": "motivarsi d’inverno: i do & don’ts",
+  "es-419": "motivación invernal: los do & don’ts",
+  "hu": "téli motiváció: a do & don’ts",
+  "ro": "motivație iarna: do & don’ts",
+  "tr": "kış motivasyonu: do & don’ts",
+  "el": "κίνητρο τον χειμώνα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #winterrunning #runningmotivation #girlswhorun #runningtips",
+  "fr": "#courseapied #motivation #hiver #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Preuve : « winter running / excuses » de @katrina.run (28 k vues, 07/11) : leur sujet (tenir l'hiver) au format do & don'ts de leur tube, style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 2 (il sait déjà quoi courir le lendemain). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-hiver.png",
+   "en": {
+    "titre": "winter motivation\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "motivation en hiver :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "wintermotivation:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "motivarsi d’inverno:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "motivación invernal:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "téli motiváció:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "motivație iarna:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "kış motivasyonu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "κίνητρο τον χειμώνα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tenue.png",
+    "calyra",
+    "images/objets/reveil.png"
+   ],
+   "dont": [
+    "images/objets/telephone.png",
+    "images/objets/vin.png"
+   ],
+   "en": {
+    "titre": "the night before",
+    "do": [
+     "kit by\nthe bed",
+     "your macros in\nthe calyra app",
+     "alarm across\nthe room"
+    ],
+    "dont": [
+     "checking the\nweather twice",
+     "a glass\nof wine"
+    ]
+   },
+   "fr": {
+    "titre": "la veille",
+    "do": [
+     "ta tenue\nprès du lit",
+     "tes macros via\nl’appli calyra",
+     "le réveil loin\ndu lit"
+    ],
+    "dont": [
+     "la météo\n10 fois",
+     "un verre\nde vin"
+    ]
+   },
+   "de": {
+    "titre": "am vorabend",
+    "do": [
+     "sachen\nneben dem bett",
+     "makros in der\ncalyra-app",
+     "wecker weit\nweg vom bett"
+    ],
+    "dont": [
+     "zehnmal\nwetter checken",
+     "ein glas wein"
+    ]
+   },
+   "it": {
+    "titre": "la sera prima",
+    "do": [
+     "vestiti\nsul comodino",
+     "i tuoi macro\nnell’app calyra",
+     "sveglia\nfuori portata"
+    ],
+    "dont": [
+     "il meteo\ndieci volte",
+     "un bicchiere\ndi vino"
+    ]
+   },
+   "es-419": {
+    "titre": "la noche antes",
+    "do": [
+     "ropa junto\na la cama",
+     "tus macros en\nla app calyra",
+     "alarma lejos\nde la cama"
+    ],
+    "dont": [
+     "ver el clima\ndiez veces",
+     "una copa\nde vino"
+    ]
+   },
+   "hu": {
+    "titre": "előző este",
+    "do": [
+     "ruha\naz ágy mellett",
+     "makrók a\ncalyra\nalkalmazásban",
+     "ébresztő\na szoba végén"
+    ],
+    "dont": [
+     "időjárás-lesés",
+     "egy pohár bor"
+    ]
+   },
+   "ro": {
+    "titre": "seara dinainte",
+    "do": [
+     "hainele\nlângă pat",
+     "macro-urile în\naplicația\ncalyra",
+     "alarma\ndeparte de pat"
+    ],
+    "dont": [
+     "vremea\nde zece ori",
+     "un pahar\nde vin"
+    ]
+   },
+   "tr": {
+    "titre": "önceki akşam",
+    "do": [
+     "kıyafet\nyatak başında",
+     "makrolar\ncalyra\nuygulamasında",
+     "uzakta\nbir alarm"
+    ],
+    "dont": [
+     "havaya\non kez bakmak",
+     "şarap içmek"
+    ]
+   },
+   "el": {
+    "titre": "το βράδυ πριν",
+    "do": [
+     "ρούχα\nστο κομοδίνο",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "ξυπνητήρι\nστην άλλη άκρη"
+    ],
+    "dont": [
+     "καιρός\nδέκα φορές",
+     "ποτήρι κρασί"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/the.png",
+    "images/objets/ecouteurs.png",
+    "images/objets/gants.png"
+   ],
+   "dont": [
+    "images/objets/reveil.png",
+    "images/objets/doudoune.png"
+   ],
+   "en": {
+    "titre": "the morning",
+    "do": [
+     "a hot tea",
+     "a playlist\nyou love",
+     "gloves on,\nout the door"
+    ],
+    "dont": [
+     "hitting\nsnooze 5 times",
+     "waiting till\nit’s warmer"
+    ]
+   },
+   "fr": {
+    "titre": "le matin",
+    "do": [
+     "un thé chaud",
+     "ta playlist\ndu moment",
+     "gants mis,\non y va"
+    ],
+    "dont": [
+     "snoozer\n5 fois",
+     "attendre\nle beau temps"
+    ]
+   },
+   "de": {
+    "titre": "am morgen",
+    "do": [
+     "heißer tee",
+     "playlist,\ndie du liebst",
+     "handschuhe an\nund raus"
+    ],
+    "dont": [
+     "5x snooze",
+     "auf wärmeres\nwetter warten"
+    ]
+   },
+   "it": {
+    "titre": "la mattina",
+    "do": [
+     "un tè caldo",
+     "una playlist\nche ami",
+     "guanti su\ne via"
+    ],
+    "dont": [
+     "5 snooze",
+     "aspettare\nil caldo"
+    ]
+   },
+   "es-419": {
+    "titre": "en la mañana",
+    "do": [
+     "un té caliente",
+     "una playlist\nque ames",
+     "guantes\ny a la calle"
+    ],
+    "dont": [
+     "5 veces snooze",
+     "esperar\nel calorcito"
+    ]
+   },
+   "hu": {
+    "titre": "reggel",
+    "do": [
+     "forró tea",
+     "kedvenc zene",
+     "kesztyű fel\nés irány ki"
+    ],
+    "dont": [
+     "5x szundi",
+     "várni\na melegre"
+    ]
+   },
+   "ro": {
+    "titre": "dimineața",
+    "do": [
+     "ceai fierbinte",
+     "muzica\nta preferată",
+     "mănușile\nși pe ușă"
+    ],
+    "dont": [
+     "snooze\nde 5 ori",
+     "aștepți\nsă fie cald"
+    ]
+   },
+   "tr": {
+    "titre": "sabah",
+    "do": [
+     "sıcak çay",
+     "sevdiğin\nbir liste",
+     "eldivenler\nve çık"
+    ],
+    "dont": [
+     "5 kez erteleme",
+     "sıcak beklemek"
+    ]
+   },
+   "el": {
+    "titre": "το πρωί",
+    "do": [
+     "ζεστό τσάι",
+     "μουσική\nπου λατρεύεις",
+     "γάντια\nκαι έξω"
+    ],
+    "dont": [
+     "5 φορές snooze",
+     "περιμένεις\nνα ζεστάνει"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/montre.png",
+    "images/objets/chaussures.png",
+    "images/objets/gilet.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the run",
+    "do": [
+     "just 20 min",
+     "an easy pace",
+     "a hi-vis vest"
+    ],
+    "dont": [
+     "all or nothing",
+     "“i’ll just\ngo to the gym”"
+    ]
+   },
+   "fr": {
+    "titre": "la sortie",
+    "do": [
+     "juste 20 min",
+     "un rythme cool",
+     "du fluo"
+    ],
+    "dont": [
+     "tout ou rien",
+     "la salle\n« à la place »"
+    ]
+   },
+   "de": {
+    "titre": "der lauf",
+    "do": [
+     "nur 20 min",
+     "lockeres tempo",
+     "warnweste"
+    ],
+    "dont": [
+     "alles\noder nichts",
+     "„lieber\nins gym“"
+    ]
+   },
+   "it": {
+    "titre": "la corsa",
+    "do": [
+     "solo 20 minuti",
+     "ritmo lento",
+     "il gilet fluo"
+    ],
+    "dont": [
+     "tutto o niente",
+     "«meglio\nla palestra»"
+    ]
+   },
+   "es-419": {
+    "titre": "la salida",
+    "do": [
+     "solo 20 min",
+     "ritmo suave",
+     "chaleco flúor"
+    ],
+    "dont": [
+     "todo o nada",
+     "«mejor\nel gym»"
+    ]
+   },
+   "hu": {
+    "titre": "a futás",
+    "do": [
+     "csak 20 perc",
+     "laza tempó",
+     "neon mellény"
+    ],
+    "dont": [
+     "minden\nvagy semmi",
+     "„inkább\na terembe”"
+    ]
+   },
+   "ro": {
+    "titre": "alergarea",
+    "do": [
+     "doar 20 min",
+     "ritm lejer",
+     "vestă fluo"
+    ],
+    "dont": [
+     "tot sau nimic",
+     "„mai bine\nla sală”"
+    ]
+   },
+   "tr": {
+    "titre": "koşu",
+    "do": [
+     "sadece 20 dk",
+     "rahat tempo",
+     "fosforlu yelek"
+    ],
+    "dont": [
+     "ya hep ya hiç",
+     "“onun yerine\nspor salonu”"
+    ]
+   },
+   "el": {
+    "titre": "η έξοδος",
+    "do": [
+     "μόνο 20 λεπτά",
+     "χαλαρός ρυθμός",
+     "γιλέκο φλούο"
+    ],
+    "dont": [
+     "όλα ή τίποτα",
+     "«γυμναστήριο»"
+    ]
+   }
+  }
+ ]
+}

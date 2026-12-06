@@ -19,7 +19,9 @@
   "pl": "3 nawyki, które procentują przez całe życie",
   "ro": "3 obiceiuri care te răsplătesc toată viața",
   "sv": "3 vanor som lönar sig hela livet",
-  "tr": "Ömür boyu karşılığını veren 3 alışkanlık"
+  "tr": "Ömür boyu karşılığını veren 3 alışkanlık",
+  "et": "3 harjumust, mis tasuvad end ära kogu elu",
+  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą"
  },
  "legendes": {
   "en": "3 Habits That Pay Off For Life #selfimprovement #learnontiktok #selfmastery",
@@ -38,13 +40,15 @@
   "pl": "3 nawyki, które procentują przez całe życie #nawyki #rozwójosobisty #nauka",
   "ro": "3 obiceiuri care te răsplătesc toată viața #obiceiuri #dezvoltarepersonală #învățare",
   "sv": "3 vanor som lönar sig hela livet #vanor #självutveckling #lärande",
-  "tr": "Ömür boyu karşılığını veren 3 alışkanlık #alışkanlıklar #kişiselgelişim #öğrenme"
+  "tr": "Ömür boyu karşılığını veren 3 alışkanlık #alışkanlıklar #kişiselgelişim #öğrenme",
+  "et": "3 harjumust, mis tasuvad end ära kogu elu #harjumused #eneseareng #õppimine",
+  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą #įpročiai #saviugda #mokymasis"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7636068211729599264"
  },
- "notes": "cta C. Déclinaison G1 de fa-056 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Habits That Pay Off For Life »), traductions du parent ; autres étapes (course, Sophia, journal), autre CTA, autre son (0671). Sophia à l'étape 2 comme le parent. Langues des comptes du label (7), vidéos natives par langue. 17/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (en sl, l'étape journal devient le journal de gratitude, faute de vidéo native sur le journal).",
+ "notes": "cta C. Déclinaison G1 de fa-056 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Habits That Pay Off For Life »), traductions du parent ; autres étapes (course, Sophia, journal), autre CTA, autre son (0671). Sophia à l'étape 2 comme le parent. Langues des comptes du label (7), vidéos natives par langue. 17/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (en sl, l'étape journal devient le journal de gratitude, faute de vidéo native sur le journal). 29/11 : ajouté en et et lt.",
  "slides": [
   {
    "type": "couverture",
@@ -337,6 +341,40 @@
       }
      ]
     ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "3 HARJUMUST",
+       "bronze": true
+      }
+     ],
+     "MIS TASUVAD END ÄRA",
+     [
+      {
+       "t": "KOGU ELU",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "3 ĮPROČIAI",
+       "bronze": true
+      }
+     ],
+     "KURIE ATSIPERKA",
+     [
+      {
+       "t": "VISĄ GYVENIMĄ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -595,6 +633,36 @@
      "duree": "10:12",
      "avatar": "https://yt3.ggpht.com/gEx1s674dnu05r3JC5weXwCKiDl5kXGbfHCBUpc5oYSSL3um3djZamLtma-FqBj7qoDnkUxs1Aw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "HAKKA",
+     "JOOKSMA"
+    ],
+    "video": {
+     "id": "PuzN4uWKmkw",
+     "titre": "Roman Fosti - Kuidas alustada jooksmisega?",
+     "chaine": "Eesti Terviserajad",
+     "vues": "2,7 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "18:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mrPAlcd_WAYXSRHlobIU-51cEr8DWMoGGEYTfhc4S6gg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "PRADĖK",
+     "BĖGIOTI"
+    ],
+    "video": {
+     "id": "fHxzo-3856Q",
+     "titre": "Kaip pradėti bėgioti? Bėgimo intervalai pradedantiesiems",
+     "chaine": "Karolis Gečas",
+     "vues": "488 peržiūrų",
+     "date": "prieš 7 mėnesius",
+     "duree": "25:52",
+     "avatar": "https://yt3.ggpht.com/TjzV8scUSDE1xaNcysBQBQOoHFufQi9UxuGP9sfgEjALa2A5xCnsAFynx2cG3lxptDjrR0R2UNU=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -818,6 +886,32 @@
      "texte": [
       "kaydırmak yerine",
       "açtığım şey."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "IGA PÄEV"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "MOKYKIS",
+     "KASDIEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ką atidarau",
+      "vietoj naršymo."
      ]
     }
    }
@@ -1077,6 +1171,36 @@
      "date": "9 yıl önce",
      "duree": "3:31",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lp_UelgwuaIA3NJ0_hx62DXLtffOQulrPdnh1IHld-WQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "PEA",
+     "PÄEVIKUT"
+    ],
+    "video": {
+     "id": "QXebmuEg-pU",
+     "titre": "Miks ma olen 38 aastat päevikut pidanud  ja miks ka Sina võiksid alustada",
+     "chaine": "Peep Vain",
+     "vues": "551 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "9:54",
+     "avatar": "https://yt3.ggpht.com/ueDhNYF2cOzpKP6YCI5d858xoVpwlKuUQTKjYz8idmQtw9FaGDQhpEGiAK7XwZvxGviQhGTevg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "RAŠYK",
+     "DIENORAŠTĮ"
+    ],
+    "video": {
+     "id": "Xct6h9wrLaE",
+     "titre": "Dienoraščio rašymas: kaip ir kodėl rašyti?",
+     "chaine": "Kristina Naudžė",
+     "vues": "153 peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "15:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWxs76FWK3zH4OnQKAfU05BzT8Ao-KUCqwhdh5X6s4POOHta4ToH0skn4tyf_yydneLw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

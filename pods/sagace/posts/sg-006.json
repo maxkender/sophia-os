@@ -14,7 +14,15 @@
   "pt-BR": "Habilidades nota 10 que você pode aprender em um dia",
   "tr": "Bir günde öğrenebileceğin 10/10 beceriler",
   "ro": "Abilități de 10/10 pe care le poți învăța într-o zi",
-  "cs": "Dovednosti na 10/10, které se naučíš za jeden den"
+  "cs": "Dovednosti na 10/10, které se naučíš za jeden den",
+  "hu": "10/10-es készségek, amiket egy nap alatt megtanulhatsz",
+  "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan",
+  "es-419": "Habilidades 10/10 que puedes aprender en un día",
+  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň",
+  "lv": "10/10 prasmes, ko vari apgūt vienā dienā",
+  "hr": "Vještine 10/10 koje možeš naučiti u jednom danu",
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień",
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -24,13 +32,21 @@
   "pt-BR": "Habilidades nota 10 que você pode aprender em um dia #aprendanotiktok #desenvolvimentopessoal #habilidades",
   "tr": "Bir günde öğrenebileceğin 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
   "ro": "Abilități de 10/10 pe care le poți învăța într-o zi #invatapetiktok #dezvoltarepersonala #abilitati",
-  "cs": "Dovednosti na 10/10, které se naučíš za jeden den #učímesenatiktoku #osobnírozvoj #dovednosti"
+  "cs": "Dovednosti na 10/10, které se naučíš za jeden den #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10-es készségek, amiket egy nap alatt megtanulhatsz #tanuljtiktokon #önfejlesztés #készségek",
+  "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan #učinatiktoku #samorazvoj #veštine",
+  "es-419": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades",
+  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "lv": "10/10 prasmes, ko vari apgūt vienā dienā #mācītiestiktokā #pašattīstība #prasmes",
+  "hr": "Vještine 10/10 koje možeš naučiti u jednom danu #učinatiktoku #osobnirazvoj #vještine",
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée.",
+ "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée. Deck sr ajouté le 26/11 (rattrapage) : titre et couverture de sg-039 ; vidéos Pravi Trenutak, Mirjana Spajić Buturac, Знање У Пракси (titre natif en cyrillique), Najbolji domaći recepti, e-kako portal (chaîne croate, la seule correcte pour la cravate). Decks es-419, sk, lv ajoutés le 28/11 (rattrapage) : vidéos natives ; cta C ; en sk et lv « lire les nuages » devient « comprendre les nuages » (pas de tuto natif sur la lecture des nuages), en lv « monstre du calcul » devient « maître du calcul mental ». hr et pl (29/11) : en hr, la cravate devient « IZGLAČATI KOŠULJU » (repasser une chemise, IRONMAN) : les vidéos croates de cravate sont déjà prises en hr ; titre pl de Marcin Nawrocki repris dans sa version polonaise native. fi (02/12) : aucune vidéo finnoise sur la lecture des nuages, l'étape devient « YMMÄRRÄ UKKOSTA » (Ilmatieteen laitos, la naissance de l'orage).",
  "slides": [
   {
    "type": "couverture",
@@ -194,6 +210,170 @@
      },
      {
       "t": "ZA JEDEN DEN",
+      "cap": 118
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 138
+     },
+     {
+      "t": "AMIKET EGY NAP ALATT",
+      "cap": 120
+     },
+     {
+      "t": "MEGTANULHATSZ",
+      "couleur": "brun",
+      "cap": 190
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 138
+     },
+     {
+      "t": "KOJE MOŽEŠ DA",
+      "cap": 120
+     },
+     {
+      "t": "NAUČIŠ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "ZA JEDAN DAN",
+      "cap": 118
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 138
+     },
+     {
+      "t": "QUE PUEDES",
+      "cap": 120
+     },
+     {
+      "t": "APRENDER",
+      "cap": 190,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN UN DÍA",
+      "cap": 118
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 138
+     },
+     {
+      "t": "KTORÉ SA",
+      "cap": 120
+     },
+     {
+      "t": "NAUČÍŠ",
+      "cap": 190,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZA JEDEN DEŇ",
+      "cap": 118
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 138
+     },
+     {
+      "t": "KO VARI",
+      "cap": 120
+     },
+     {
+      "t": "APGŪT",
+      "cap": 190,
+      "couleur": "brun"
+     },
+     {
+      "t": "VIENĀ DIENĀ",
+      "cap": 118
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 138
+     },
+     {
+      "t": "KOJE MOŽEŠ",
+      "cap": 120
+     },
+     {
+      "t": "NAUČITI",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "U JEDNOM DANU",
+      "cap": 118
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 138
+     },
+     {
+      "t": "KTÓRYCH",
+      "cap": 120
+     },
+     {
+      "t": "NAUCZYSZ SIĘ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "W JEDEN DZIEŃ",
+      "cap": 118
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 138
+     },
+     {
+      "t": "JOTKA OPIT",
+      "cap": 120
+     },
+     {
+      "t": "YHDESSÄ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "PÄIVÄSSÄ",
       "cap": 118
      }
     ]
@@ -383,6 +563,190 @@
     },
     "sous": [
      "2-3 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ISMERD FEL",
+     [
+      {
+       "t": "A FELHŐKET",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "sous": [
+     "2-3 óra a tanuláshoz"
+    ],
+    "video": {
+     "id": "NJiu9m4Z-os",
+     "titre": "OMSZ felhőatlasz (timelapse)",
+     "chaine": "HungaroMet Zrt. (MET HU)",
+     "vues": "21 E megtekintés",
+     "date": "13 évvel ezelőtt",
+     "duree": "12:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mL3DpngbIEHVmVyuucknb8KLPUWeNbzZkuCejUckmkldI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO ČITATI",
+     [
+      {
+       "t": "OBLAKE",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8D_7ItVm7xg",
+     "titre": "Kako nastaje oblak - Vrste oblaka na osnovu visine",
+     "chaine": "Pravi Trenutak",
+     "vues": "4,7 hilj. pregleda",
+     "date": "pre 10 godina",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/oerOUEk48imPaYdjoymUBgyQa8V5cwW5-0NiDICy2p0PuPcxbfXnJyLjvTjfMWHGUKCGoNoHMTU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CÓMO",
+     [
+      {
+       "t": "LEER LAS NUBES",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fFlsbaBtVPo",
+     "titre": "Clasificación de las Nubes: Aprende a leer el cielo en 3 minutos",
+     "chaine": "Nacho Bergara",
+     "vues": "120 k vistas",
+     "date": "hace 10 meses",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/SxEYLfbBvsXPr7-QoQD4Roi8ItgjiWVvhdkf33hBmTOw77IzeO7HUEPiQswgIj39OieVEL3YVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "AKO",
+     [
+      {
+       "t": "POROZUMIEŤ OBLAKOM",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cc-7ATCeQEM",
+     "titre": "🌦️ Kde sa „varia“ oblaky? Objav fascinujúci svet troposféry – kuchyne počasia! ☁️🌪️",
+     "chaine": "Meteorológia pre každého",
+     "vues": "426 zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/j7ACX8BTWAXTn8TZIQjZMRU8EGgmuFstZ24ABqJ-oxvVcY1j_e0uzX8_rmZ5a0OPF1T4oPOMv_s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KĀ",
+     [
+      {
+       "t": "SAPRAST MĀKOŅUS",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w39g4P7LfKw",
+     "titre": "Kā veidojas mākoņi?",
+     "chaine": "FIZMIX lv",
+     "vues": "26 tūkst. skatījumu",
+     "date": "pirms 10 gadiem",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgkZXE2aUZj-qZrCwH4x0sMuMBjYgC0AkHh2YLw-IKjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 stundas mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "KAKO",
+     [
+      {
+       "t": "ČITATI OBLAKE",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1Lt-COfxr1w",
+     "titre": "Oblaci, Vrste i Brojke",
+     "chaine": "TOP 5 Zanimljivosti",
+     "vues": "6 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/uR6cKbLMIk4_7mjQHE3d36rdize5-B_TbtVwYKSpaHqAHgS_NTir894w8ktS2lXrOc_Re8mK6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "JAK",
+     [
+      {
+       "t": "CZYTAĆ CHMURY",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oEXC-CdPeeg",
+     "titre": "Klasyfikacja chmur Materiał do prowadzenia lekcji zdalnych",
+     "chaine": "Zoom Natury",
+     "vues": "16 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koCGdJ_7u5BiQv3UnO7LSOtF0GKh-y7xmwHrrpA7t5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "YMMÄRRÄ",
+     [
+      {
+       "t": "UKKOSTA",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OkOdA62UJfs",
+     "titre": "Ukkosen synty",
+     "chaine": "Ilmatieteen laitos",
+     "vues": "5,2 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "0:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhjLuqPV0XvSoXWNpA0ytwbg-sRH2sp2Ln89QlHeCEAg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
     ]
    }
   },
@@ -579,6 +943,198 @@
     "sous": [
      "3-4 hodiny na naučení"
     ]
+   },
+   "hu": {
+    "titre": [
+     "LEGYÉL",
+     [
+      {
+       "t": "ZSENI",
+       "couleur": "#e0262b"
+      }
+     ],
+     "FEJSZÁMOLÁSBAN"
+    ],
+    "sous": [
+     "3-4 óra a tanuláshoz"
+    ],
+    "video": {
+     "id": "bwnCBpvMsdU",
+     "titre": "Egyszerű matematika – Kétjegyű számok szorzása fejben",
+     "chaine": "Hétköznapi okosságok",
+     "vues": "15 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "4:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ntSaC5Lo5eZM01Ucih-9s77DK-rlSOj8Wzb_UHUShyCA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "POSTATI",
+     [
+      {
+       "t": "MAŠINA",
+       "couleur": "#e0262b"
+      }
+     ],
+     "U RAČUNANJU NAPAMET"
+    ],
+    "video": {
+     "id": "mt7TIGxDuEs",
+     "titre": "VEDSKA MATEMATIKA: Trikovi za brže množenje",
+     "chaine": "Mirjana Spajić Buturac",
+     "vues": "20 hilj. pregleda",
+     "date": "pre 11 godina",
+     "duree": "2:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mRoRHb7E9uFpUXqx2DocFuQil1ll85ZLPsYvFqz47z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 sata za učenje"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "VOLVERTE",
+     [
+      {
+       "t": "UN MONSTRUO",
+       "couleur": "#e0262b"
+      }
+     ],
+     "DEL CÁLCULO MENTAL"
+    ],
+    "video": {
+     "id": "TvV-mTlvoV8",
+     "titre": "CÁLCULO MENTAL PARA SUMAS- Superfacil y rapido",
+     "chaine": "Daniel Carreón",
+     "vues": "58 k vistas",
+     "date": "hace 1 año",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/l7sq5ZuUXMJ1tSpkYTHJNBUHxyGnDCVXY8w9fA3pwMJeqECqtBa2ul73aWYUwXkzRlWhBdLhmDc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "STAŤ SA",
+     [
+      {
+       "t": "MONŠTROM",
+       "couleur": "#e0262b"
+      }
+     ],
+     "V POČÍTANÍ SPAMÄTI"
+    ],
+    "video": {
+     "id": "VCmyK2nZPaU",
+     "titre": "DRUHÁ MOCNINA ČÍSEL - počítanie bez kalkulačky",
+     "chaine": "MaTYkár",
+     "vues": "21 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "10:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mvwSeT-L0wvTn8nAu7wBqvNbp-aLIOMWCfa8iGhp-q6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 hodiny na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KĻŪT PAR",
+     [
+      {
+       "t": "MEISTARU",
+       "couleur": "#e0262b"
+      }
+     ],
+     "GALVAS RĒĶINOS"
+    ],
+    "video": {
+     "id": "VCKtpoLuWZc",
+     "titre": "Reizināšana galvā. (Divciparu un trīsciparu skaitļu reizināšanas ar viencipara skaitli)",
+     "chaine": "AA Kornejeva",
+     "vues": "2,3 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "7:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lB2qqy26yIynEzU0Vs_PyPQfSy07KKzizt0cEk-xhvOw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 stundas mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POSTATI",
+     [
+      {
+       "t": "MAJSTOR",
+       "couleur": "#e0262b"
+      }
+     ],
+     "RAČUNANJA NAPAMET"
+    ],
+    "video": {
+     "id": "zSuDGzlD57s",
+     "titre": "Množenje uz pomoć magičnih prstića (brojevi 6, 7, 8 i 9)",
+     "chaine": "Matemagičar",
+     "vues": "32 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "0:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAsjW8dWy4Qwf_T2ynTWnlP2HK32YSBQtrhtNhp4pv6g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 sata učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZOSTAĆ",
+     [
+      {
+       "t": "MISTRZEM",
+       "couleur": "#e0262b"
+      }
+     ],
+     "LICZENIA W PAMIĘCI"
+    ],
+    "video": {
+     "id": "2KfXJ1LerYM",
+     "titre": "TRICK 1: Błyskawiczne MNOŻENIE w pamięci liczb dwucyfrowych (97 i 96)",
+     "chaine": "MatboyTV",
+     "vues": "34 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIxZ4ksPoVT-yM2uGgGlTvllxN7hOsbmAeGgCc_MSUdA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 godziny nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LASKE",
+     [
+      {
+       "t": "PÄÄSSÄ",
+       "couleur": "#e0262b"
+      }
+     ],
+     "SALAMANNOPEASTI"
+    ],
+    "video": {
+     "id": "Un6bbCa4ssc",
+     "titre": "Päässälaskutekniikoita",
+     "chaine": "Yommat!",
+     "vues": "12 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "7:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_llccKjcqAbfTHarL4sJaiiUH7-tbfFRSVXxRsB3VFhdw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -750,6 +1306,174 @@
     },
     "sous": [
      "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TÁPLÁLD",
+     [
+      {
+       "t": "AZ AGYAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "napi 5 perc"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "HRANITI",
+     [
+      {
+       "t": "SVOJ MOZAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umesto skrolovanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ALIMENTAR",
+     [
+      {
+       "t": "TU CEREBRO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAKŔMIŤ",
+     [
+      {
+       "t": "SVOJ MOZOG",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "BAROT",
+     [
+      {
+       "t": "SAVAS SMADZENES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAHRANITI",
+     [
+      {
+       "t": "SVOJ MOZAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAKARMIĆ",
+     [
+      {
+       "t": "SWÓJ MÓZG",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RUOKI",
+     [
+      {
+       "t": "AIVOJASI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -938,6 +1662,190 @@
     "sous": [
      "1 hodina na naučení"
     ]
+   },
+   "hu": {
+    "titre": [
+     "TÁJÉKOZÓDJ",
+     [
+      {
+       "t": "AZ ERDŐBEN",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "sous": [
+     "1 óra a tanuláshoz"
+    ],
+    "video": {
+     "id": "rE_Q4_nchnM",
+     "titre": "Tájékozódás a természet segítségével? Így találd meg a helyes utat!",
+     "chaine": "Erdősuli",
+     "vues": "9,4 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "12:13",
+     "avatar": "https://yt3.ggpht.com/xlNDc8KwmIlkioirnCBeRDddXwrEO0H78tyWh8LHLdNM5Glf1y713tH9okBfDBYyrY4P9Dh_=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SNAĆI SE",
+     [
+      {
+       "t": "U ŠUMI",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7ScirYpsITE",
+     "titre": "Како пронаћи север без компаса ?",
+     "chaine": "Знање У Пракси",
+     "vues": "5,4 hilj. pregleda",
+     "date": "pre 11 godina",
+     "duree": "1:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKokEClXCOkeEnIj56m1A5IpY5vIpPxWKIoS2CMgj61g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ORIENTARTE EN",
+     [
+      {
+       "t": "EL BOSQUE",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "i4lPmV25W64",
+     "titre": "¿¡CÓMO ORIENTARSE con un PALO y el SOL!? - Método FÁCIL | Técnicas de Supervivencia en la Montaña",
+     "chaine": "Aventuristico",
+     "vues": "15 k vistas",
+     "date": "hace 4 años",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nn2wc5uY8b7-ouoAfwaVUPuJC3IRiuKL92hOW7CmwtOQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ORIENTOVAŤ SA",
+     [
+      {
+       "t": "V LESE",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lLgWAbEOxec",
+     "titre": "URČENIE SVETOVÝCH STRÁN BEZ KOMPASU: Určovanie Severu podľa Tieňa Slnka a Hodiniek",
+     "chaine": "Život v prírode",
+     "vues": "5,1 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "24:49",
+     "avatar": "https://yt3.ggpht.com/bPdfuJ-PS2oOJ7f8W5TfuDY2C4-brjHf5T-lAYngHz-htf3PbT9sFlWYbyPeJ_zT8gUwd5J5SA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ORIENTĒTIES",
+     [
+      {
+       "t": "MEŽĀ",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QbVNzGPJAiM",
+     "titre": "Video pamācība - orientēšanās, izmantojot karti un kompasu.",
+     "chaine": "Zemessardzes 4.Kurzemes brigāde",
+     "vues": "10 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhUuuTKYxPFdUDHvK92J3-RZs0bvijArmpM5vsrcPNpP8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SNAĆI SE",
+     [
+      {
+       "t": "U ŠUMI",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CViV9bHZwFs",
+     "titre": "Orijentacija - Kako pronaći sjever!?🌍",
+     "chaine": "VedraGeografija",
+     "vues": "937 pregleda",
+     "date": "prije 3 godine",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbJgvO1Sh01O8t6i2NnqkBXTWs2Q-lZYtciNIYm7dP3g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ORIENTOWAĆ SIĘ",
+     [
+      {
+       "t": "W LESIE",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mdaq4zbV4yA",
+     "titre": "Jak nawigować BEZ KOMPASU (metoda gnomonu)",
+     "chaine": "Kajetan Wilczyński ADVENTURER",
+     "vues": "51 tys. wyświetleń",
+     "date": "10 lat temu",
+     "duree": "4:00",
+     "avatar": "https://yt3.ggpht.com/TQJRlVohhx-DJZ3gHvStNT78wQnXLrhSa8ovYO2VIfJWm4lLT3KGPcYl9HbzG434r_khoOiN2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SUUNNISTA",
+     [
+      {
+       "t": "METSÄSSÄ",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LOJMZ4pIcQc",
+     "titre": "Suunnan ottaminen kompassilla - Nopeat Niksit",
+     "chaine": "Partioaitta",
+     "vues": "70 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "0:52",
+     "avatar": "https://yt3.ggpht.com/w17fDWa3OpUMi5rF8-PkZMBgrUWT5Utl4Gmi9icbk86p5ep9JK77kyLB4Df9D0RWSKjAtT-zzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -1124,6 +2032,190 @@
     },
     "sous": [
      "30 minut na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "KÉSZÍTS OMLETTET",
+     [
+      {
+       "t": "MINT EGY SÉF",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "sous": [
+     "30 perc a tanuláshoz"
+    ],
+    "video": {
+     "id": "zW8TyC9s3Kg",
+     "titre": "A tökéletes 🧀SAJTOS🧀 omlett 🍳",
+     "chaine": "Street Kitchen",
+     "vues": "515 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/3fJMKfBUrEM8w4WhBqBI-Md-eoeRjHcnuQZ9EGOOtgDa2nRkBRrVRwop9sZ-SlvEBei7E0lT0Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI OMLET",
+     [
+      {
+       "t": "KAO KUVAR",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lQ8vvZT_WMc",
+     "titre": "Kako se pravi Omlet - Savršen doručak",
+     "chaine": "Najbolji domaći recepti",
+     "vues": "790 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/H9NlYiNskl2FQ3-VnrKjdgEsvEE4Fn6ICNTNP7U4vi3juxGCjD4cHMW2U12SJnN1U7nyK5Gjuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER UN OMELETTE",
+     [
+      {
+       "t": "COMO UN CHEF",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FzT7-Ay-1X4",
+     "titre": "OMELETTE DE HUEVO: TÉCNICA INFALIBLE (Tortilla francesa) - ¡Huevo, Paulina!",
+     "chaine": "Paulina Cocina",
+     "vues": "831 k vistas",
+     "date": "hace 7 años",
+     "duree": "5:33",
+     "avatar": "https://yt3.ggpht.com/P0V5-Jm1Fy52BElhuvjpUnhCWa0rUZ7s7021beosWE5WgUQlvkgl7L8Z8durFuthhGh0MxpGsw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UROBIŤ OMELETU",
+     [
+      {
+       "t": "AKO ŠÉFKUCHÁR",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lOmN314aIPc",
+     "titre": "Ako pripraviť nadýchanú omeletu? 🍳 | Marcel Ihnačák | Kuchyna Lidla",
+     "chaine": "Kuchyňa Lidla",
+     "vues": "148 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/bnp4TW9sYNfOkq0H_87CNoectYSzqZ4QF19zCjTUJCHVtakEa5rkPSlbE4aNUFIjfVTf1yJl=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAGATAVOT OMLETI",
+     [
+      {
+       "t": "KĀ ŠEFPAVĀRS",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mXspWSxN0ZU",
+     "titre": "Klasiskā krāsnī cepta omlete",
+     "chaine": "Receptes Video Virtuve",
+     "vues": "6,1 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "4:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n2HpAB5lc6Cr2ZrWfuchTrxPkUs7kfRvwaGNj_LBFFH60=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI OMLET",
+     [
+      {
+       "t": "KAO KUHAR",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cI2o4wKM2Ss",
+     "titre": "Kako napraviti omlet? Trikovi koji su važni da vam uspije!",
+     "chaine": "Daniela Čotić Grbić",
+     "vues": "21 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "7:10",
+     "avatar": "https://yt3.ggpht.com/tEftFUFNHHk74X8U4Jmx92pugtymY-IHP7IHfAtfC3-Di5Bj3wLj_DQDd6XVjEwmih-7kLB7=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ OMLET",
+     [
+      {
+       "t": "JAK SZEF KUCHNI",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ld7Guv2AR5M",
+     "titre": "Jak zrobić omlet?",
+     "chaine": "morelka3",
+     "vues": "1,6 mln wyświetleń",
+     "date": "12 lat temu",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/-YGDDAOGpPMJDBHz3qfhHaZLmHU1IwR_D-IOzI_FyEs7QE6OjGXNmUKcx1OEMh3ilMjW8PvgRw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEE MUNAKAS",
+     [
+      {
+       "t": "KUIN KOKKI",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W0G53Bwv9QI",
+     "titre": "Täydellinen munakas | Parasta nyt | K-Ruoka",
+     "chaine": "K-Ruoka",
+     "vues": "784 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/N5IuojoNYlNSpwPyr_ndBFe3dFA43ulmrnOo4buZOnG7asuVc0DJjUdf-66CA8fQvXQ5fg4j=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
     ]
    }
   },
@@ -1315,6 +2407,192 @@
     },
     "sous": [
      "15 minut na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "KÖSS",
+     [
+      {
+       "t": "NYAKKENDŐT",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "sous": [
+     "15 perc a tanuláshoz"
+    ],
+    "video": {
+     "id": "d5XoSOCL_9Q",
+     "titre": "Nyakkendő kötés -  windsor csomó",
+     "chaine": "sityak2000",
+     "vues": "1,7 M megtekintés",
+     "date": "13 évvel ezelőtt",
+     "duree": "1:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhmwHCeXqYElKbz1BP2R68FB75U1TDukBT5LeuL2P8Ig=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "VEZATI",
+     [
+      {
+       "t": "ČVOR",
+       "couleur": "#b77bd6"
+      }
+     ],
+     "NA KRAVATI"
+    ],
+    "video": {
+     "id": "b62Gb-deMsQ",
+     "titre": "Kako zavezati kravatu?",
+     "chaine": "e-kako portal",
+     "vues": "1,3 mil. pregleda",
+     "date": "pre 15 godina",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "UN NUDO",
+       "couleur": "#b77bd6"
+      }
+     ],
+     "DE CORBATA"
+    ],
+    "video": {
+     "id": "V_e2KGAywLM",
+     "titre": "Cómo hacer el nudo de la corbata FÁCIL y RÁPIDO | Humberto Gutiérrez",
+     "chaine": "Consejos Imagen",
+     "vues": "20 M de vistas",
+     "date": "hace 8 años",
+     "duree": "4:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcXHJmLuU9CHJdVBWhjeoKC9v9Ne4C0XEhMltM1r4v4A8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UVIAZAŤ SI",
+     [
+      {
+       "t": "KRAVATU",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tfZnLTHsArc",
+     "titre": "Ako uviazať kravatu   uzol Half windsor",
+     "chaine": "Bubibubi sk",
+     "vues": "175 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "1:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_miLnLMfDRJOBMmCsQBxMzwcAP6wictnjoFDaQPPAxvxA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SASIET",
+     [
+      {
+       "t": "KAKLASAITI",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "leVm0DFBt7Y",
+     "titre": "Kā sasiet kaklasaiti?",
+     "chaine": "TukumaJauniesuTV",
+     "vues": "66 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "4:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nK1Q8ao35tevxRNgQ0pcOaOGZf6PzTqkYoFEhJ33fSdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "IZGLAČATI",
+     [
+      {
+       "t": "KOŠULJU",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dBJ2RjMCRSs",
+     "titre": "IRONMAN školica peglanja - lekcija košulje",
+     "chaine": "IRONMAN - jer volimo peglanje",
+     "vues": "4,6 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "6:53",
+     "avatar": "https://yt3.ggpht.com/P8RVR8zYV7ti6OpDqqWA7MIurdP3lAEGb4r_UoBgHESzxthl6Kw4guMzOkMtKKNqaF9F-KoHUFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZAWIĄZAĆ",
+     [
+      {
+       "t": "KRAWAT",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vCmEiDAozLs",
+     "titre": "Jak ŁATWO I SZYBKO zawiązać krawat - Windsor i Four-In-Hand + WSKAZÓWKI",
+     "chaine": "Marcin Nawrocki",
+     "vues": "282 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "7:02",
+     "avatar": "https://yt3.ggpht.com/ReLfzSpDv7UmbDNjyvaSFjbbE0JsGlvYvbQ4TpSSXwChk55lFLiDEQz-MnracUKc0z8XPob5IQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SOLMI",
+     [
+      {
+       "t": "SOLMIO",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kcgLK4bqgZU",
+     "titre": "Opi tekemään kravattisolmu",
+     "chaine": "MartatTV",
+     "vues": "139 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "2:30",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
     ]
    }
   }

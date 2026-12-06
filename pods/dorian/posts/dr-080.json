@@ -1,0 +1,330 @@
+{
+ "id": "dr-080",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696252759917481236",
+  "vues": 382200,
+  "publie_le": "2026-10-13",
+  "accroche": "10/10 skills to learn if you have ADHD"
+ },
+ "titre": {
+  "en": "10/10 skills to learn instead of doomscrolling",
+  "ro": "abilități 10/10 de învățat în loc să dai scroll",
+  "it": "skill 10/10 da imparare invece di scrollare",
+  "de": "10/10 skills statt doomscrolling",
+  "hu": "10/10 készség görgetés helyett",
+  "nl": "10/10 skills om te leren in plaats van doomscrollen",
+  "pt-BR": "habilidades 10/10 pra aprender em vez de rolar o feed",
+  "tr": "sonsuz kaydırma yerine öğrenilecek 10/10 beceriler",
+  "sr": "10/10 veštine umesto beskrajnog skrolovanja"
+ },
+ "legendes": {
+  "en": "#niche #skills #selfimprovement #lockedin",
+  "ro": "#abilități #dezvoltarepersonală #învățare #hobby",
+  "it": "#skill #crescitapersonale #imparare #hobby",
+  "de": "#skills #selbstverbesserung #lernen #hobbys",
+  "hu": "#készségek #önfejlesztés #tanulás #hobbi",
+  "nl": "#skills #zelfontwikkeling #leren #hobbys",
+  "pt-BR": "#habilidades #autodesenvolvimento #aprender #hobbies",
+  "tr": "#beceri #kişiselgelişim #öğrenmek #hobi",
+  "sr": "#veštine #samorazvoj #učenje #hobi"
+ },
+ "musique": {
+  "titre": "QUANTUM - PHNKR & dnvn & Phonk King",
+  "url": "https://www.tiktok.com/music/original-sound-7550638270103996417"
+ },
+ "notes": "Déclinaison G2 de dr-035 (2/3) : accroche reformulée (« instead of doomscrolling »), autres compétences. Faits : alphabet OTAN ; record de lancer d'avion en papier 88,31 m (Guinness, 2022) ; prise en griffe ; lignes de la clé de sol mi-sol-si-ré-fa. Images Seedream et objets de la banque. En, ro, it ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "10/10 skills to learn instead of doomscrolling",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(one evening each)"
+   },
+   "ro": {
+    "titre": "abilități 10/10 de învățat în loc să dai scroll",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(câte o seară)"
+   },
+   "it": {
+    "titre": "skill 10/10 da imparare invece di scrollare",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(una serata ciascuna)"
+   },
+   "de": {
+    "titre": "10/10 skills statt doomscrolling",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(je ein abend)"
+   },
+   "hu": {
+    "titre": "10/10 készség görgetés helyett",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(mindegyik egy este)"
+   },
+   "nl": {
+    "titre": "10/10 skills om te leren in plaats van doomscrollen",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(elk één avond)"
+   },
+   "pt-BR": {
+    "titre": "habilidades 10/10 pra aprender em vez de rolar o feed",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(uma noite cada)"
+   },
+   "tr": {
+    "titre": "sonsuz kaydırma yerine öğrenilecek 10/10 beceriler",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(her biri bir akşam)"
+   },
+   "sr": {
+    "titre": "10/10 veštine umesto beskrajnog skrolovanja",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(po jedno veče)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The NATO alphabet",
+    "texte": "alfa, bravo, charlie, delta… 26 words, one evening. spelling your name over the phone will never be painful again",
+    "image": "images/objets/micro.png"
+   },
+   "ro": {
+    "titre": "Alfabetul NATO",
+    "texte": "alfa, bravo, charlie, delta… 26 de cuvinte, o seară. să-ți spui numele la telefon nu va mai fi niciodată un chin",
+    "image": "images/objets/micro.png"
+   },
+   "it": {
+    "titre": "L'alfabeto NATO",
+    "texte": "alfa, bravo, charlie, delta… 26 parole, una serata. dettare il tuo nome al telefono non sarà più una tortura",
+    "image": "images/objets/micro.png"
+   },
+   "de": {
+    "titre": "Das NATO-alphabet",
+    "texte": "alfa, bravo, charlie, delta… 26 wörter, ein abend. deinen namen am telefon zu buchstabieren wird nie wieder mühsam",
+    "image": "images/objets/micro.png"
+   },
+   "hu": {
+    "titre": "A NATO-ábécé",
+    "texte": "alfa, bravo, charlie, delta… 26 szó, egy este. a neved betűzése telefonon soha többé nem lesz kín",
+    "image": "images/objets/micro.png"
+   },
+   "nl": {
+    "titre": "Het NAVO-alfabet",
+    "texte": "alfa, bravo, charlie, delta… 26 woorden, één avond. je naam spellen aan de telefoon wordt nooit meer een gedoe",
+    "image": "images/objets/micro.png"
+   },
+   "pt-BR": {
+    "titre": "O alfabeto da OTAN",
+    "texte": "alfa, bravo, charlie, delta… 26 palavras, uma noite. soletrar seu nome no telefone nunca mais vai ser um sofrimento",
+    "image": "images/objets/micro.png"
+   },
+   "tr": {
+    "titre": "NATO alfabesi",
+    "texte": "alfa, bravo, charlie, delta… 26 kelime, bir akşam. telefonda adını kodlamak bir daha asla eziyet olmaz",
+    "image": "images/objets/micro.png"
+   },
+   "sr": {
+    "titre": "NATO abeceda",
+    "texte": "alfa, bravo, charlie, delta… 26 reči, jedno veče. sricanje imena preko telefona više nikad neće biti muka",
+    "image": "images/objets/micro.png"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Paper planes",
+    "texte": "a good dart fold takes five minutes. the world record throw is over 88 metres",
+    "image": "images/avion-papier.jpg"
+   },
+   "ro": {
+    "titre": "Avioane de hârtie",
+    "texte": "o împăturire bună durează cinci minute. recordul mondial la aruncare e de peste 88 de metri",
+    "image": "images/avion-papier.jpg"
+   },
+   "it": {
+    "titre": "Aeroplanini di carta",
+    "texte": "una buona piega richiede cinque minuti. il record mondiale di lancio supera gli 88 metri",
+    "image": "images/avion-papier.jpg"
+   },
+   "de": {
+    "titre": "Papierflieger",
+    "texte": "ein guter pfeilflieger ist in fünf minuten gefaltet. der weltrekord im werfen liegt bei über 88 metern",
+    "image": "images/avion-papier.jpg"
+   },
+   "hu": {
+    "titre": "Papírrepülők",
+    "texte": "egy jó nyílrepülőt öt perc összehajtani. a dobási világrekord több mint 88 méter",
+    "image": "images/avion-papier.jpg"
+   },
+   "nl": {
+    "titre": "Papieren vliegtuigjes",
+    "texte": "een goede pijlvouw duurt vijf minuten. het wereldrecord werpen staat op meer dan 88 meter",
+    "image": "images/avion-papier.jpg"
+   },
+   "pt-BR": {
+    "titre": "Aviõezinhos de papel",
+    "texte": "uma boa dobra leva cinco minutos. o recorde mundial de lançamento passa de 88 metros",
+    "image": "images/avion-papier.jpg"
+   },
+   "tr": {
+    "titre": "Kâğıt uçaklar",
+    "texte": "iyi bir ok uçak katlamak beş dakika sürer. fırlatma dünya rekoru 88 metreyi geçiyor",
+    "image": "images/avion-papier.jpg"
+   },
+   "sr": {
+    "titre": "Papirni avioni",
+    "texte": "dobar avion se presavije za pet minuta. svetski rekord u bacanju je preko 88 metara",
+    "image": "images/avion-papier.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes, a lesson written by an actual professor, then a quiz so it sticks. a better habit than doomscrolling",
+    "telephone": "cours"
+   },
+   "ro": {
+    "titre": "O lecție pe zi pe Sophia",
+    "texte": "10 minute, o lecție scrisă de un profesor adevărat, apoi un quiz ca să rămână. un obicei mai bun decât scrollul fără sfârșit",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti, una lezione scritta da un vero professore, poi un quiz per fissarla. un'abitudine migliore dello scroll infinito",
+    "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "10 minuten, eine lektion von einem echten professor, dann ein quiz, damit es hängen bleibt. eine bessere gewohnheit als doomscrolling",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "10 perc, egy igazi professzor által írt lecke, aztán egy kvíz, hogy megmaradjon. jobb szokás, mint a végtelen görgetés",
+    "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "10 minuten, een les geschreven door een echte professor, daarna een quiz zodat het blijft hangen. een betere gewoonte dan doomscrollen",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "10 minutos, uma lição escrita por um professor de verdade, e depois um quiz pra fixar. um hábito melhor que rolar o feed sem fim",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. sonsuz kaydırmaktan daha iyi bir alışkanlık",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. bolja navika od beskrajnog skrolovanja",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Knife skills",
+    "texte": "learn the claw grip: fingertips tucked in, knuckles guiding the blade. one evening and you chop faster and safer",
+    "image": "images/planche-oignon.jpg"
+   },
+   "ro": {
+    "titre": "Tehnica cuțitului",
+    "texte": "învață priza în gheară: vârfurile degetelor strânse, încheieturile ghidând lama. o seară și tai mai repede și mai sigur",
+    "image": "images/planche-oignon.jpg"
+   },
+   "it": {
+    "titre": "Usare il coltello",
+    "texte": "impara la presa ad artiglio: punte delle dita piegate, nocche che guidano la lama. una serata e tagli più veloce e più sicuro",
+    "image": "images/planche-oignon.jpg"
+   },
+   "de": {
+    "titre": "Messertechnik",
+    "texte": "lern den krallengriff: fingerspitzen eingezogen, die knöchel führen die klinge. ein abend, und du schneidest schneller und sicherer",
+    "image": "images/planche-oignon.jpg"
+   },
+   "hu": {
+    "titre": "Késtechnika",
+    "texte": "tanuld meg a karomfogást: az ujjbegyek behajlítva, az ujjpercek vezetik a pengét. egy este, és gyorsabban és biztonságosabban vágsz",
+    "image": "images/planche-oignon.jpg"
+   },
+   "nl": {
+    "titre": "Messentechniek",
+    "texte": "leer de klauwgreep: vingertoppen naar binnen, knokkels geleiden het mes. één avond en je snijdt sneller en veiliger",
+    "image": "images/planche-oignon.jpg"
+   },
+   "pt-BR": {
+    "titre": "Técnica de faca",
+    "texte": "aprenda a pegada em garra: pontas dos dedos pra dentro, os nós dos dedos guiando a lâmina. uma noite e você corta mais rápido e com mais segurança",
+    "image": "images/planche-oignon.jpg"
+   },
+   "tr": {
+    "titre": "Bıçak tekniği",
+    "texte": "pençe tutuşunu öğren: parmak uçları içeride, boğumlar bıçağa yol gösterir. bir akşamda daha hızlı ve daha güvenli doğrarsın",
+    "image": "images/planche-oignon.jpg"
+   },
+   "sr": {
+    "titre": "Rad s nožem",
+    "texte": "nauči hvat kandžom: vrhovi prstiju uvučeni, zglobovi vode sečivo. jedno veče i sečeš brže i sigurnije",
+    "image": "images/planche-oignon.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Reading music",
+    "texte": "the lines of the treble clef are e, g, b, d, f: \"every good boy does fine\". one evening and you can read a simple melody",
+    "image": "images/objets/piano.png"
+   },
+   "ro": {
+    "titre": "Citirea notelor",
+    "texte": "liniile portativului în cheia sol sunt mi, sol, si, re, fa. o seară și poți citi o melodie simplă",
+    "image": "images/objets/piano.png"
+   },
+   "it": {
+    "titre": "Leggere la musica",
+    "texte": "le righe del pentagramma in chiave di violino sono mi, sol, si, re, fa. una serata e leggi una melodia semplice",
+    "image": "images/objets/piano.png"
+   },
+   "de": {
+    "titre": "Noten lesen",
+    "texte": "die linien im violinschlüssel sind e, g, h, d, f. ein abend, und du kannst eine einfache melodie lesen",
+    "image": "images/objets/piano.png"
+   },
+   "hu": {
+    "titre": "Kottaolvasás",
+    "texte": "a violinkulcs vonalain e, g, h, d, f áll. egy este, és el tudsz olvasni egy egyszerű dallamot",
+    "image": "images/objets/piano.png"
+   },
+   "nl": {
+    "titre": "Noten lezen",
+    "texte": "de lijnen van de g-sleutel zijn e, g, b, d, f. één avond en je kunt een simpele melodie lezen",
+    "image": "images/objets/piano.png"
+   },
+   "pt-BR": {
+    "titre": "Ler partitura",
+    "texte": "as linhas da clave de sol são mi, sol, si, ré, fá. uma noite e você lê uma melodia simples",
+    "image": "images/objets/piano.png"
+   },
+   "tr": {
+    "titre": "Nota okumak",
+    "texte": "sol anahtarındaki çizgiler mi, sol, si, re, fa. bir akşamda basit bir melodiyi okuyabilirsin",
+    "image": "images/objets/piano.png"
+   },
+   "sr": {
+    "titre": "Čitanje nota",
+    "texte": "linije violinskog ključa su mi, sol, si, re, fa. jedno veče i možeš da pročitaš jednostavnu melodiju",
+    "image": "images/objets/piano.png"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "92c986bf-21dc-46fa-a3ec-859cc7a88bb8"
+}

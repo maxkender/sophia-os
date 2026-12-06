@@ -1,0 +1,55 @@
+{
+  "source_id": "ah-008",
+  "type_bleo": "full_test",
+  "titre": "Rembrandt l'a peint sans qu'on lui impose de sujet. Trois siècles plus tard, il devenait le tableau le plus cher du monde. 🏛️ #art #histoire #peinture #rembrandt",
+  "musique_titre": "Solitude ( Felsmann + Tiley Reinterpretation) - Slowed Down",
+  "musique_url": "https://www.tiktok.com/music/solitude-felsmann-tiley-reinterpretation-7050179691797433094",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Aristotle with a Bust of Homer, Rembrandt, 1653, The Met 61.198, objet 437394, domaine public. Faits (Wikipédia en « Aristotle with a Bust of Homer ») : peint en 1653 pour le noble sicilien Don Antonio Ruffo, qui n'avait demandé aucun sujet précis ; l'homme a été pris pour Albert le Grand, le Tasse, l'Arioste, Virgile ou le poète hollandais Hooft ; Julius Held (1969) l'identifie à Aristote ; acheté par le Met en 1961 pour 2,3 millions de dollars, le prix le plus élevé jamais payé pour un tableau à l'époque. Accroches écartées : « QUI EST CET HOMME ? », « LE TABLEAU LE PLUS CHER DU MONDE ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "fbff59c3",
+      "texte_overlay": "ON A PAYÉ UNE FORTUNE POUR LUI\nET POURTANT ...",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "66f597cb",
+      "texte_overlay": "Sa main se pose\nsur le buste d'Homère, le poète.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "9793f707",
+      "texte_overlay": "Mais lui, qui est-il ?\nPendant longtemps, personne n'était d'accord.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "b38503e0",
+      "texte_overlay": "On y a vu Virgile, le Tasse,\nun poète hollandais…\nAujourd'hui, on y voit Aristote.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "6871db30",
+      "texte_overlay": "Rembrandt le peint en 1653\npour un noble sicilien\nqui ne lui avait imposé aucun sujet.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "89e9575a",
+      "texte_overlay": "En 1961, le Met l'achète 2,3 millions de dollars.\nJamais un tableau n'avait coûté aussi cher.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "2d08f2c5",
+      "texte_overlay": "Aristote contemplant le buste d'Homère\nRembrandt\n1653",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

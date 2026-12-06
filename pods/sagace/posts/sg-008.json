@@ -9,7 +9,16 @@
   "pt-BR": "Habilidades 10/10 que a escola não te ensina",
   "tr": "Okulun sana öğretmediği 10/10 beceriler",
   "ro": "Abilități 10/10 pe care școala nu te învață",
-  "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí"
+  "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí",
+  "sr": "Veštine 10/10 koje te škola neće naučiti",
+  "hu": "10/10-es készségek, amikre az iskola nem tanít meg",
+  "el": "Δεξιότητες 10/10 που δεν σου μαθαίνει το σχολείο",
+  "es-419": "Habilidades 10/10 que la escuela no te enseña",
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí",
+  "lv": "10/10 prasmes, ko skola tev nemāca",
+  "hr": "Vještine 10/10 koje te škola nikad neće naučiti",
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła",
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta"
  },
  "legendes": {
   "fr": "Compétences 10/10 que l'école ne t'apprend pas #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -19,13 +28,22 @@
   "pt-BR": "Habilidades 10/10 que a escola não te ensina #aprendanotiktok #desenvolvimentopessoal #habilidades",
   "tr": "Okulun sana öğretmediği 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
   "ro": "Abilități 10/10 pe care școala nu te învață #invatapetiktok #dezvoltarepersonala #abilitati",
-  "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí #učímesenatiktoku #osobnírozvoj #dovednosti"
+  "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "sr": "Veštine 10/10 koje te škola neće naučiti #učinatiktoku #samorazvoj #veštine",
+  "hu": "10/10-es készségek, amikre az iskola nem tanít meg #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 που δεν σου μαθαίνει το σχολείο #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "es-419": "Habilidades 10/10 que la escuela no te enseña #aprendeentiktok #desarrollopersonal #habilidades",
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "lv": "10/10 prasmes, ko skola tev nemāca #mācītiestiktokā #pašattīstība #prasmes",
+  "hr": "Vještine 10/10 koje te škola nikad neće naučiti #učinatiktoku #osobnirazvoj #vještine",
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr, sans post source) : « Compétences 10/10 que l'école ne t'apprend pas », couverture sur son décor (4 lignes noir/brun, 3 en turc). 5 compétences de vie universelles (changer une roue, réussir un entretien, gérer son stress, lire deux fois plus vite, apprendre à coder), vraies vidéos natives dans les 8 langues. Sophia en étape 4 sur 7 (cta B : « COMBLER / SES LACUNES »).",
+ "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr, sans post source) : « Compétences 10/10 que l'école ne t'apprend pas », couverture sur son décor (4 lignes noir/brun, 3 en turc). 5 compétences de vie universelles (changer une roue, réussir un entretien, gérer son stress, lire deux fois plus vite, apprendre à coder), vraies vidéos natives dans les 8 langues. Sophia en étape 4 sur 7 (cta B : « COMBLER / SES LACUNES »). Rattrapage es-419, sk, lv du 28/11 : vidéos natives, cta B. hr/pl (29/11) : vidéos natives (AutoMarket.hr, HZZ, Adela Franceković, srednjaHR, ItMentorstva ; ForumWiedzy, Alex Barszczewski, Joanna Dronka, Paweł Regiec, Kropka308), cta B. Rattrapage fi 05/12 : cta B, vidéos finnoises natives.",
  "slides": [
   {
    "type": "couverture",
@@ -196,6 +214,204 @@
      {
       "t": "NENAUČÍ",
       "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 111
+     },
+     {
+      "t": "KOJE TE ŠKOLA",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "NEĆE",
+      "cap": 120
+     },
+     {
+      "t": "NAUČITI",
+      "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 111
+     },
+     {
+      "t": "AMIKRE AZ ISKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NEM TANÍT",
+      "cap": 150
+     },
+     {
+      "t": "MEG",
+      "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 111
+     },
+     {
+      "t": "ΠΟΥ ΤΟ ΣΧΟΛΕΙΟ",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΔΕΝ ΣΟΥ",
+      "cap": 120
+     },
+     {
+      "t": "ΜΑΘΑΙΝΕΙ",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "t": "QUE LA ESCUELA",
+      "cap": 140,
+      "couleur": "brun"
+     },
+     {
+      "t": "NO TE",
+      "cap": 150
+     },
+     {
+      "t": "ENSEÑA",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 111
+     },
+     {
+      "t": "KTORÉ ŤA ŠKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIKDY",
+      "cap": 150
+     },
+     {
+      "t": "NENAUČÍ",
+      "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 111
+     },
+     {
+      "t": "KO SKOLA",
+      "cap": 170,
+      "couleur": "brun"
+     },
+     {
+      "t": "TEV",
+      "cap": 150
+     },
+     {
+      "t": "NEMĀCA",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 111
+     },
+     {
+      "t": "KOJE TE ŠKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIKAD NEĆE",
+      "cap": 150
+     },
+     {
+      "t": "NAUČITI",
+      "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 111
+     },
+     {
+      "t": "KTÓRYCH NIE",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAUCZY CIĘ",
+      "cap": 150
+     },
+     {
+      "t": "SZKOŁA",
+      "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 111
+     },
+     {
+      "t": "JOITA KOULU",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "EI SINULLE",
+      "cap": 120
+     },
+     {
+      "t": "OPETA",
+      "cap": 283,
       "couleur": "brun"
      }
     ]
@@ -386,6 +602,213 @@
     "sous": [
      "30 min na naučení"
     ]
+   },
+   "sr": {
+    "titre": [
+     "ZAMENITI",
+     [
+      {
+       "t": "GUMU",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N8EIYU_XSH0",
+     "titre": "Kako da zamenite gumu na putu",
+     "chaine": "TotalEnergies Serbia",
+     "vues": "101 hilj. pregleda",
+     "date": "pre 10 godina",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/DhQOogJa3bRyhtmvH51v1dcWUlujXaMdqemJIWPZ-jv5coVbK_YlcFA_SsjwYP3CCkMj8T5g7A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "CSERÉLJ",
+     [
+      {
+       "t": "KEREKET",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DBeKbNlID0w",
+     "titre": "Hogyan cserélj kereket az autódon? - Alapjárat Bütykölde",
+     "chaine": "Alapjárat",
+     "vues": "28 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "5:56",
+     "avatar": "https://yt3.ggpht.com/FvGUjxhv8-2nq7HQ9QWaRNG2shHjBuQqp-MzW0Mk2Aeb-pOaXD03Zj65F5xcHjxKzAoZcOGEGic=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΑΛΛΑΖΕΙΣ",
+     [
+      {
+       "t": "ΛΑΣΤΙΧΟ",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ],
+    "video": {
+     "id": "JrYmM_nJY5A",
+     "titre": "DIY: Πως αλλάζουμε ένα 'σκασμένο' λάστιχο",
+     "chaine": "Mind The Car",
+     "vues": "48 χιλ. προβολές",
+     "date": "πριν από 9 έτη",
+     "duree": "4:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mrUGS2ncDcd9bAhmdBWjE1zUT6Y4GTPxSLWjK7Zj-VCQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "CAMBIAR",
+     [
+      {
+       "t": "UNA LLANTA",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gvZJelDAFrQ",
+     "titre": "COMO CAMBIAR UNA LLANTA DE CARRO🚘/FACIL DE HACER✅",
+     "chaine": "Primera Marcha",
+     "vues": "775 k vistas",
+     "date": "hace 6 años",
+     "duree": "7:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdyhvXoboe7qhOwDxiobGl63QgOU21Wax5Y-ICzilaLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYMENIŤ",
+     [
+      {
+       "t": "KOLESO",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KBb-CxfYwVQ",
+     "titre": "NÁVOD - AKO VYMENIŤ KOLESO?",
+     "chaine": "AUTORIDE",
+     "vues": "65 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/zNpCrgvXtBYYU8nYyxA6DHoY7VSLzCKRF63Z6a_DUk20OJkAlJRxkDigpTYXdCbwjPw2B7sr3uY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "NOMAINĪT",
+     [
+      {
+       "t": "RIEPAS",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eGaXir_g_ac",
+     "titre": "Riepu nomaiņa, vai var kaut ko sačakarēt? Padomi no iAuto.lv",
+     "chaine": "Jauni Auto",
+     "vues": "12 tūkst. skatījumu",
+     "date": "pirms 10 gadiem",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/uNoOVi0lHIzjHLPA5mJiQrpoFoG64qdlaEVJqw3GbPSeBqU8tturj9T_EBAJ8jFEB713mPWjZQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PROMIJENITI",
+     [
+      {
+       "t": "KOTAČ",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zxZ0OE0iHAE",
+     "titre": "Kako zamijeniti kotač na autu u nekoliko poteza? - Ispravno je sigurno by CVH",
+     "chaine": "AutoMarket.hr",
+     "vues": "135 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nREY8nVC6PX8YVzDJtS4gD45D9mduzL9etuxfoY8m5CCQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYMIENIĆ",
+     [
+      {
+       "t": "KOŁO",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XWRnjoPuuB8",
+     "titre": "Jak wymienić koło w samochodzie? Poradnik dla kierowcy, który nigdy wcześniej nie wymieniał koła!",
+     "chaine": "ForumWiedzy",
+     "vues": "341 tys. wyświetleń",
+     "date": "13 lat temu",
+     "duree": "7:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCE-YRnr9qadgHV34HxC_Prrq5MCU_rApLg8R0xTE6img=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "VAIHDA",
+     [
+      {
+       "t": "RENGAS",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CLhwPcy0OzA",
+     "titre": "Auton renkaiden vaihto – näin näppärästi teet sen itse",
+     "chaine": "MartatTV",
+     "vues": "34 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "1:56",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
    }
   },
   {
@@ -573,6 +996,213 @@
     "sous": [
      "2-3 hodiny na naučení"
     ]
+   },
+   "sr": {
+    "titre": [
+     "PROĆI",
+     [
+      {
+       "t": "RAZGOVOR ZA POSAO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iIW71IbHaiI",
+     "titre": "Intervju za posao i kako rasturiti na istom | Priprema za razgovor za posao",
+     "chaine": "Poslovi Infostud",
+     "vues": "82 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "7:45",
+     "avatar": "https://yt3.ggpht.com/TgFcrFHcHeZqKrWoUQJBkwe94Mx32RS_LTsu0lEbVlKfumgw2csOcdrnQz2OcGrY7TMLqh3PIA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TAROLJ",
+     [
+      {
+       "t": "AZ ÁLLÁSINTERJÚN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WH9e_12gCk8",
+     "titre": "Hogyan válaszolj az 5 legrémisztőbb állásinterjú kérdésre?",
+     "chaine": "CV Factory - Karrierpercek Ágival",
+     "vues": "49 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "5:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lhCmXwogkR9CPJW9PWxKhpq2RT8N1MNRsqUUoFo5J_qwI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΠΕΡΝΑΣ",
+     [
+      {
+       "t": "ΜΙΑ ΣΥΝΕΝΤΕΥΞΗ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "sous": [
+     "2-3 ώρες για να μάθεις"
+    ],
+    "video": {
+     "id": "MB_GrrFZdPs",
+     "titre": "Συνέντευξη για Δουλειά: 9 Πράγματα που ΠΡΕΠΕΙ να Ξέρεις - Business Review Greece",
+     "chaine": "Business Review Greece",
+     "vues": "30 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "7:45",
+     "avatar": "https://yt3.ggpht.com/QRRYkzkrslaOasOSeBh_VadSPI-5uwk6RmVIUMEhrbdQPyrlBWCuEQA-KLe_RjY0mZZCwhHDpQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "PASAR UNA",
+     [
+      {
+       "t": "ENTREVISTA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "enx_eZKckXM",
+     "titre": "Cómo hacer una entrevista ESPECTACULAR y que destaques de tu competencia",
+     "chaine": "Virna Vitteri - Coach de Carrera",
+     "vues": "1.6 M de vistas",
+     "date": "hace 3 años",
+     "duree": "6:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIyIxfbcV7eZtPZN1qieRkf0ro1XVDyO9EZrToyDziyw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZVLÁDNUŤ",
+     [
+      {
+       "t": "POHOVOR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_VFdiLleUKg",
+     "titre": "Ako sa pripraviť na pohovor",
+     "chaine": "Profesia.sk",
+     "vues": "12 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "5:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kTWa7PkH8f4Xje2lnF_TtNDzoDxIwRpy1TfEKePHTdJsI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZTURĒT",
+     [
+      {
+       "t": "DARBA INTERVIJU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ma_fftADPRI",
+     "titre": "5 LIETAS KO NEDARĪT DARBA INTERVIJĀ| EHR X ELT",
+     "chaine": "EHR",
+     "vues": "9,5 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "8:50",
+     "avatar": "https://yt3.ggpht.com/__qk_U-AdUdAD-M-hev62eu34_vR2RxubvmtFPZRudvpxfDUtY4eRoPwWf6o5BHkPUhHip08mA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 stundas mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PROĆI",
+     [
+      {
+       "t": "RAZGOVOR ZA POSAO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bSyVHEm1Z_I",
+     "titre": "Razgovor za posao",
+     "chaine": "HZZ - Hrvatski zavod za zapošljavanje",
+     "vues": "35 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "3:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nK4tyEeuO7uKa8DO8WFxMjqXvLIAnMWT2rY9NrDbsBhKM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PRZEJŚĆ",
+     [
+      {
+       "t": "ROZMOWĘ O PRACĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "r917oZNTfLw",
+     "titre": "Rozmowa kwalifikacyjna - jak dobrze odpowiadać na rozmowie o pracę",
+     "chaine": "Alex Barszczewski - Życie Pełne Życia",
+     "vues": "503 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "22:45",
+     "avatar": "https://yt3.ggpht.com/84jn3vRRzdi0Pk6zTIHkSBBE2abEpB2JOtxWxn8O4CiQOuiJUDXvjFWnxzu2JykkTnFCeVhK1g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ONNISTU",
+     [
+      {
+       "t": "TYÖHAASTATTELUSSA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gvbkEx-z0Wg",
+     "titre": "Miten onnistua työhaastattelussa? 🏆 Katso vinkit, joilla teet vaikutuksen 💪 Duunivinkit",
+     "chaine": "Duunivinkit",
+     "vues": "40 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l_xtCzXSJBPGeZhiq8wX3IrjHglpzP_aO-kDBH4vynfg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -744,6 +1374,195 @@
     },
     "sous": [
      "5 min denně"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POPUNI",
+     [
+      {
+       "t": "SVOJE PRAZNINE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "PÓTOLD",
+     [
+      {
+       "t": "A HIÁNYOSSÁGAIDAT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΑΛΥΨΕ",
+     [
+      {
+       "t": "ΤΑ ΚΕΝΑ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LLENAR",
+     [
+      {
+       "t": "TUS VACÍOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "DOPLNIŤ SI",
+     [
+      {
+       "t": "MEDZERY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "AIZPILDĪT",
+     [
+      {
+       "t": "ZINĀŠANU ROBUS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POPUNITI",
+     [
+      {
+       "t": "PRAZNINE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UZUPEŁNIĆ",
+     [
+      {
+       "t": "LUKI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TÄYTÄ",
+     [
+      {
+       "t": "TIETOAUKKOSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -932,6 +1751,213 @@
     "sous": [
      "trénink několik dní"
     ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "KONTROLISATI",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "STRES"
+    ],
+    "video": {
+     "id": "7kuF9wGImbY",
+     "titre": "Kako se osloboditi stresa",
+     "chaine": "Boris Teodosijević",
+     "vues": "62 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "15:42",
+     "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vežbanje nekoliko dana"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "KEZELD",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "A STRESSZT"
+    ],
+    "video": {
+     "id": "6KTVygS4fR4",
+     "titre": "A stressz három megközelítése - verbális, mentális és testközpontú stresszoldás | STRESSZKEZELÉS",
+     "chaine": "Kaszás Ágnes",
+     "vues": "1,2 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "8:39",
+     "avatar": "https://yt3.ggpht.com/BtqcZLOF13Ca6WHgdH3O7zVRF0-smMS95mCuCbvCmWKZyGm7TgerrzApU8_YfBbVDh67Eeu_9Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "több napos gyakorlás"
+    ]
+   },
+   "el": {
+    "titre": [
+     [
+      {
+       "t": "ΝΑ ΔΙΑΧΕΙΡΙΖΕΣΑΙ",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "ΤΟ ΑΓΧΟΣ"
+    ],
+    "sous": [
+     "εξάσκηση για αρκετές μέρες"
+    ],
+    "video": {
+     "id": "Fpj6zNRzwPk",
+     "titre": "Τι να κάνεις όταν έχεις επίμονο άγχος | Agnes Alice Mariakaki",
+     "chaine": "Agnes Alice Mariakaki",
+     "vues": "104 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "12:52",
+     "avatar": "https://yt3.ggpht.com/rkttEp8D4t2dpQQ8g7V-cUvWKCZpecKEyBeEawkJAWvPyCOjRG2ynSfltGfDPqcWUgUy_c5jyw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     [
+      {
+       "t": "MANEJAR",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "EL ESTRÉS"
+    ],
+    "video": {
+     "id": "3rM4W-xXT6Q",
+     "titre": "Cómo manejar el estrés - 5 claves",
+     "chaine": "Psicologia Manzano",
+     "vues": "483 k vistas",
+     "date": "hace 6 años",
+     "duree": "14:30",
+     "avatar": "https://yt3.ggpht.com/0RSIUxRSO7Sz7v0jIJpll394wKjdQo0CEVioxeyH1YJsvFbXZ60-w5zuPv3A1HnYZE5jjni8NQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica de varios días"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "ZVLÁDAŤ",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "STRES"
+    ],
+    "video": {
+     "id": "jsHGJlKtPOE",
+     "titre": "Ako sa zbaviť stresu?",
+     "chaine": "Zmudri G",
+     "vues": "4,2 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "3:00",
+     "avatar": "https://yt3.ggpht.com/p_CIV9QJWk3BYDivKbVfPd49CclbB9Z30XmJDq_PLh-1VI3Y9Y2J4Htld_2oE2Y1yB5cjMjlNFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "tréning niekoľko dní"
+    ]
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "PĀRVALDĪT",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "STRESU"
+    ],
+    "video": {
+     "id": "OJlvo-bdF7c",
+     "titre": "Kā tikt galā ar ikdienas stresu? Praktiski jogas pasniedzējas padomi",
+     "chaine": "BENU Aptieka",
+     "vues": "647 skatījumi",
+     "date": "pirms 6 gadiem",
+     "duree": "13:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mAXDAc8X0hTVEWNIMyPRyoemwG865Ircf5yE--4k-kcw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "vairāku dienu prakse"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "UPRAVLJATI",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "STRESOM"
+    ],
+    "video": {
+     "id": "ED71qm8cruM",
+     "titre": "Kako se riješiti stresa?",
+     "chaine": "Adela Franceković -Transformacijski principi",
+     "vues": "1,4 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nI1TfZgcLwfukb2xddcsfUIy0ARmAPxTVSFPgrRtU07jQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vježba kroz nekoliko dana"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "RADZIĆ SOBIE",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "ZE STRESEM"
+    ],
+    "video": {
+     "id": "O4DU6fHodGA",
+     "titre": "Radzenie sobie ze STRESEM. Metody na uspokojenie, stres. Techniki relaksacyjne oddechowe |O,choroba!",
+     "chaine": "O, choroba! Joanna Dronka - Skrzypczak",
+     "vues": "39 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "10:25",
+     "avatar": "https://yt3.ggpht.com/e1qOdili7znXJiY-F5V4gr-CNhK_S2Bx2wX6ZRvdsS9FP-XQhBtfmtLjElh_qhvMY7Ik4MjOJg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Trening przez kilka dni"
+    ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "HALLITSE",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "STRESSIÄSI"
+    ],
+    "video": {
+     "id": "UUFHG2xuRw8",
+     "titre": "Stressin hallinta - Näin voit kehittää stressin sietokykyäsi | Duunitori",
+     "chaine": "Duunitori",
+     "vues": "5,5 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lvb9IzAoVVZRZdnuQwjEth4jSBla2ksh7YJhZitu9lvIo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "harjoittelua useana päivänä"
+    ]
    }
   },
   {
@@ -1119,6 +2145,213 @@
     "sous": [
      "≈ 10 hodin na naučení"
     ]
+   },
+   "sr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "DVA PUTA BRŽE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OkRIPo18l_M",
+     "titre": "Brzo Citanje - 3 NAJEFIKASNIJE Tehnike Brzog Citanja",
+     "chaine": "Jovana Miljkovic",
+     "vues": "80 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "4:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 sati za učenje"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "OLVASS",
+     [
+      {
+       "t": "KÉTSZER GYORSABBAN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RyfZh_1qhcQ",
+     "titre": "Villámolvasás elmagyarázva",
+     "chaine": "Lantos Tanulási Stratégiák",
+     "vues": "23 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "6:42",
+     "avatar": "https://yt3.ggpht.com/RdoLob1EMcMjlbJCz3ZV_Ao8nqZpSh0KSrE6ZiYMeIhhgRQf-PAvkDf_rE88ysOelC61T-f8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΔΙΑΒΑΖΕΙΣ",
+     [
+      {
+       "t": "ΔΙΠΛΑΣΙΑ ΓΡΗΓΟΡΑ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "sous": [
+     "≈ 10 ώρες για να μάθεις"
+    ],
+    "video": {
+     "id": "JTbNEeegusQ",
+     "titre": "Πώς να Διαβάζεις 2 Φορές Πιο Γρήγορα & να Θυμάσαι Περισσότερα!",
+     "chaine": "Εγκέφαλος - Μνήμη - Μάθηση",
+     "vues": "180 προβολές",
+     "date": "πριν από 3 εβδ.",
+     "duree": "18:33",
+     "avatar": "https://yt3.ggpht.com/x_iGTTbl0_hxu7pVawP11se6kg_uYnP2zsUKXAZMX13bGF4vkIRzDLzqFpTogwag63971U5l=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "EL DOBLE DE RÁPIDO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GU_lSE_dlK4",
+     "titre": "📚 3 EJERCICIOS para LEER más RÁPIDO y Comprender Mejor | Técnicas de Estudio #6",
+     "chaine": "Pablo Lomeli",
+     "vues": "1.3 M de vistas",
+     "date": "hace 7 años",
+     "duree": "16:25",
+     "avatar": "https://yt3.ggpht.com/TNrzGZw9eayfdIOn3hNMPKS2hmpPTF69bQewxOgaxylAbPt9GNZ1FtutSCiQQhI_7WUli7Hbrg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ČÍTAŤ",
+     [
+      {
+       "t": "DVAKRÁT RÝCHLEJŠIE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "piB-PshUGWA",
+     "titre": "Ako čítať RÝCHLEJŠIE",
+     "chaine": "Dejepis Inak",
+     "vues": "70 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "10:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBhPYPYBuXMMfPWSRC6JZOBAV6bf_dcjVoY-LR2lUzLFw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 hodín na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LASĪT",
+     [
+      {
+       "t": "DIVREIZ ĀTRĀK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1ov1wM5ULx8",
+     "titre": "Ātrlasīšana Rīgā - 1. daļa. Irina Lando. Speed Reading.",
+     "chaine": "Ирина Ландо (Irina Lando)",
+     "vues": "553 skatījumi",
+     "date": "pirms 12 gadiem",
+     "duree": "3:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nwbhzBZtix67H_jt22E0Q7KBh4XnBVdcE5LW2oXFfSZg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 stundas mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "DVOSTRUKO BRŽE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EQXx_TngXu4",
+     "titre": "Brzo učenje: fokusirano čitanje olakšava i skraćuje učenje",
+     "chaine": "srednjaHR",
+     "vues": "79 tis. pregleda",
+     "date": "prije 11 godina",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lori9-6KQHtqU8MEazFvRHsYDdGf0w3NdctCEqJ4MwmXY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 sati učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "CZYTAĆ",
+     [
+      {
+       "t": "DWA RAZY SZYBCIEJ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BnTmag66BSA",
+     "titre": "Jak Czytać 2x Szybciej — 4 Proste Techniki",
+     "chaine": "Paweł Regiec — eStrategie",
+     "vues": "3 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "13:52",
+     "avatar": "https://yt3.ggpht.com/6LrgcIxyIddyzt_U-Hebsj6o8M_Cm89y4x4JNSlpde_mJfHrC-v6oPmBRW0GCV8E3sirq4oyOA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 godzin nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LUE",
+     [
+      {
+       "t": "KAKSI KERTAA NOPEAMMIN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CngLNwbKT1U",
+     "titre": "Pikalukeminen I, nopeustesti",
+     "chaine": "Ilkka Liukas",
+     "vues": "374 katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "1:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9eP2DubxGqWrnoBD9xLCpqSFq0S7tES0l_sdqEjFQAA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1305,6 +2538,213 @@
     },
     "sous": [
      "≈ 100 hodin na naučení"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAUČI",
+     [
+      {
+       "t": "DA PROGRAMIRAŠ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1oEoWVvl9kI",
+     "titre": "Nauči PYTHON za 10 minuta!",
+     "chaine": "Lazar Bulatovic (Cysecor)",
+     "vues": "127 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "11:20",
+     "avatar": "https://yt3.ggpht.com/XrwgItTlRTmSQn2XVCTJA2KADSnERLkQ-DGnNIvNCJXvfaFA3DnRrS-DCD0VIqVcveZ3-THX=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 sati za učenje"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG",
+     [
+      {
+       "t": "PROGRAMOZNI",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "b09clOkzbtc",
+     "titre": "Mi az a programozás? (#0 Programozás Tutorial)",
+     "chaine": "KódKurzus",
+     "vues": "109 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "9:52",
+     "avatar": "https://yt3.ggpht.com/H7fL2NL-ahLtc8ljbC1aLuMGarOBm4muGaFxAoarqntiua4U1JiPz-7u-se662NgsKatEUY_2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΘΕ",
+     [
+      {
+       "t": "ΠΡΟΓΡΑΜΜΑΤΙΣΜΟ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "≈ 100 ώρες για να μάθεις"
+    ],
+    "video": {
+     "id": "or6vnjYtEoU",
+     "titre": "Προγραμματισμός σε C για Αρχάριους | FULL COURSE Ελληνικά",
+     "chaine": "CodeGRow",
+     "vues": "11 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "3:37:20",
+     "avatar": "https://yt3.ggpht.com/Ppryh4nJsiYSHAx-9Q6elmkTZEH48jZ9g2CJxlPJ3jEwrjVw3bpUgBEQ3F_Ic67QtRVTfNFejg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER A",
+     [
+      {
+       "t": "PROGRAMAR",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VxrIZGQfxmE",
+     "titre": "Aprende a programar ahora! - curso de introducción a la programación desde CERO",
+     "chaine": "HolaMundo",
+     "vues": "2.5 M de vistas",
+     "date": "hace 4 años",
+     "duree": "26:40",
+     "avatar": "https://yt3.ggpht.com/mNbmN9qWmMpQ-XN37IejdhwF5rn2-WD6fjRY8ZKcYUFer6F5Y-2vQTCDs3HpCHmOBtpeeWgu6g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAUČIŤ SA",
+     [
+      {
+       "t": "PROGRAMOVAŤ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "q4mn8HYNURQ",
+     "titre": "Kde sa naučiť programovať | rady pre samoukov",
+     "chaine": "Informatika s Mišom",
+     "vues": "8,7 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "17:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lixyBioJEsikHNHJrUw1tQvo-ajc92l5k9ncSa_RwDCA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 hodín na naučenie"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCĪTIES",
+     [
+      {
+       "t": "PROGRAMMĒT",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mD2pEUf65qA",
+     "titre": "C# Programmēšanas kurss iesācējiem | Apmācības kurss, kas palīdzēs uzsākt programmētāja karjeru",
+     "chaine": "e-kursi",
+     "vues": "1 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "5:27",
+     "avatar": "https://yt3.ggpht.com/FyL-VakbgN-lAiPu9mU_nA_4HiUl8LkzohHBRUd-LY4VUTHUSRyxhJaRwCGrTdGffQN4xmjm2g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 stundas mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAUČITI",
+     [
+      {
+       "t": "PROGRAMIRATI",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MZBoAPZNax8",
+     "titre": "Kako bih ja naučio programiranje u 2026?",
+     "chaine": "ItMentorstva",
+     "vues": "8,1 tis. pregleda",
+     "date": "prije 9 mjeseci",
+     "duree": "15:56",
+     "avatar": "https://yt3.ggpht.com/2iEbmrs4DW7r1yDpXzALMQXbav6V2p1ghoOjOre63h0xczvvvkM0R6gsb0eFarVUCJjnoeM3Zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 sati učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAUCZYĆ SIĘ",
+     [
+      {
+       "t": "PROGRAMOWAĆ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Xcf1CUqvfxM",
+     "titre": "NAUKA PROGRAMOWANIA",
+     "chaine": "Kropka308",
+     "vues": "296 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "11:56",
+     "avatar": "https://yt3.ggpht.com/zmKkjMaAD-HhFgigCw5YIFDl_B2srW9fG3n8GuDWa5QQj4UBUvS9SECYQxjkkP81inurRyIj5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 godzin nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "KOODAAMAAN",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OfoMoRdVZRE",
+     "titre": "OPITAAN KOODAAMAAN! - Ohjelmointia aloittelijoille - osa 1",
+     "chaine": "Koodikööri",
+     "vues": "2,8 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "20:20",
+     "avatar": "https://yt3.ggpht.com/YIXilAUIhj132AWq273WGfNi5LrRZDFaJVWrtLgncycRfTImSGRSzndX5IHEQamJIGF6LoFzGcQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 tuntia opetteluun"
     ]
    }
   }

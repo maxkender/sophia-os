@@ -24,7 +24,8 @@ import { chargerReglagesChoixLabel, statsChoixLabel } from "../_shared/fermeture
 import { choisirLabel } from "../_shared/choix_label_equilibre.ts";
 import { CANAL_QUESTIONS_DEFAUT, epinglerQuestions, TEXTE_QUESTIONS_DEFAUT } from "../_shared/slack_questions.ts";
 import { canauxDuBot, historiqueCanal } from "../_shared/slack_messages.ts";
-import { lireTout } from "../_shared/lots.ts";
+import { lireParLots, lireTout } from "../_shared/lots.ts";
+import { texteDeuxiemeCompte } from "../_shared/fin_collaboration.ts";
 import { estLienCourt, handleDuLien, handleMajoritaire, handlesProches, resoudreLienCourt } from "../_shared/handle_liens.ts";
 import { assertRole, corsHeaders, json, messageErreur, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 
@@ -575,27 +576,23 @@ async function doubleCreer(supabase: Supabase, propositionId: string) {
   return cree;
 }
 
-/** 18/11 : ce que le posteur lit sur son dashboard quand Max valide son 2e compte le jeudi (traduit ensuite). */
-export function texteDoubleJeudi(handle: string | null, lundi: string): string {
-  const compte = handle ? `@${handle.replace(/^@/, "")}` : "your account";
-  const jour = new Date(`${lundi}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
-  return `Good news: ${compte} is doing great, so you now have a 2nd TikTok account on your dashboard. ` +
-    `Create it and start its warm-up today: it starts posting on Monday ${jour}. From that week, your weekly payment covers your 2 accounts.`;
-}
-
 /**
  * 18/11 (Max) : le doublement du jeudi. Une ligne validée OUI (doubles_jeudi, statut a_creer) : le 2e compte est créé
  * (même langue et pays, le label choisi, son application), le posteur est prévenu sur son dashboard dans sa langue ;
  * il démarre le lendemain de son warm-up, avec la cohorte du lundi. Deux clics ne créent pas deux comptes.
  */
-async function doubleJeudi(supabase: Supabase, id: string): Promise<{ ok: boolean; error?: string; compteId?: string; deja?: boolean }> {
+async function doubleJeudi(supabase: Supabase, id: string): Promise<{ ok: boolean; error?: string; compteId?: string; deja?: boolean; attente?: string }> {
   if (!/^[0-9a-f-]{36}$/.test(id)) return { ok: false, error: "id invalide" };
   const { data: d, error } = await supabase.from("doubles_jeudi")
-    .select("id, jeudi, compte_id, poster_id, statut, label_choisi_id, label_propose_id, nouveau_compte_id").eq("id", id).maybeSingle();
+    .select("id, jeudi, compte_id, poster_id, statut, label_choisi_id, label_propose_id, nouveau_compte_id, reponse").eq("id", id).maybeSingle();
   if (error) throw error;
   if (!d) return { ok: false, error: "proposition introuvable" };
   if (d.statut === "cree" && d.nouveau_compte_id) return { ok: true, compteId: String(d.nouveau_compte_id), deja: true };
   if (d.statut !== "a_creer") return { ok: false, error: "pas validée (OUI), ou annulée" };
+  // 21/11 (Max) : le 2e compte n'est créé qu'après l'accord du posteur (la proposition part par la fonction support).
+  if (d.reponse !== "oui") {
+    return { ok: true, attente: d.reponse ? `réponse du posteur : ${d.reponse}` : "proposition envoyée au posteur : le compte sera créé à son accord" };
+  }
   // Réserver : un seul appel crée le compte.
   const { data: reserve } = await supabase.from("doubles_jeudi").update({ erreur: "création en cours" })
     .eq("id", id).eq("statut", "a_creer").is("erreur", null).select("id");
@@ -628,15 +625,21 @@ async function doubleJeudi(supabase: Supabase, id: string): Promise<{ ok: boolea
     }
     const { error: e3 } = await supabase.rpc("jeudi_double_cree", { p_id: id, p_compte: cree.compteId });
     if (e3) throw e3;
-    // Le posteur est prévenu sur son dashboard (pop-up « info »), dans sa langue.
+    // 19/11 (Max) : le posteur est prévenu à sa prochaine connexion par un bandeau clair, dans sa langue :
+    // quel compte, quel label, quand il démarre (lundi, après le warm-up), ce qu'il gagne en plus.
     const lundi = ajouterJours(String(d.jeudi), 4);
-    const { data: langue } = await supabase.rpc("parrainage_langue_pays", { p_pays: ancien.pays });
-    const en = texteDoubleJeudi(ancien.handle_tiktok, lundi);
-    const texte = await traduireDouble(en, typeof langue === "string" ? langue : null);
-    await supabase.from("posteur_messages").upsert(
-      { poster_id: d.poster_id, compte_id: cree.compteId, type: "info", semaine: lundi, texte, visible_de: new Date().toISOString() },
-      { onConflict: "poster_id,type,semaine", ignoreDuplicates: true },
-    );
+    // 2/12 (0913) : la langue du posteur (le pays où il vit), plus celle de son compte TikTok.
+    const { data: langue } = await supabase.rpc("email_langue_poster", { p_poster: d.poster_id });
+    const { data: profil } = await supabase.from("profiles").select("canal_paie").eq("id", d.poster_id).maybeSingle();
+    const { data: nomLabel } = await supabase.from("labels").select("nom").eq("id", labelId).maybeSingle();
+    // 0867 : le tarif d'un compte selon la même règle que la paie (contrat figé, tarif signé, sinon zone du pays).
+    const { data: tarifLu } = await supabase.rpc("posteur_tarif_semaine", { p_poster: d.poster_id });
+    const tarif = Number(tarifLu ?? 0) || null;
+    const en = texteDeuxiemeCompte({ handle: ancien.handle_tiktok, label: (nomLabel?.nom as string | undefined) ?? null, lundi, tarif, canal: (profil?.canal_paie as string | null | undefined) ?? null });
+    const lg = typeof langue === "string" ? langue : null;
+    const texte = await traduireDouble(en, lg);
+    const { error: e4 } = await supabase.rpc("texte_poster_ecrire", { p_poster: d.poster_id, p_cle: `compte_double:${cree.compteId}`, p_en: en, p_texte: texte, p_langue: lg });
+    if (e4) console.error("bandeau 2e compte :", e4.message);
     return { ok: true, compteId: cree.compteId };
   } catch (e) {
     return await echec(messageErreur(e));
@@ -1143,16 +1146,15 @@ async function releverCohorte(supabase: Supabase, lundiDemande: string | null) {
   if (error) throw error;
   const ids = (profils ?? []).map((x) => String(x.id));
   if (ids.length === 0) return { ok: true, lundi, comptes: 0 };
-  const { data: comptes, error: errC } = await supabase.from("comptes").select("id, handle_tiktok")
-    .in("poster_id", ids).eq("is_active", true).not("warmup_started_at", "is", null).not("handle_tiktok", "is", null);
-  if (errC) throw errC;
+  // 29/11 : par lots (542 recrues dans la cohorte du 30/11 : un seul in() dépassait la borne de 400 valeurs).
+  const tous = await lireParLots<{ id: string; handle_tiktok: string }>(ids, "Comptes de la cohorte", (lot) =>
+    supabase.from("comptes").select("id, handle_tiktok")
+      .in("poster_id", lot).eq("is_active", true).not("warmup_started_at", "is", null).not("handle_tiktok", "is", null));
   // Relevés en plusieurs passages (cron toutes les 10 min pendant l'heure) : un compte relevé il y a moins d'1 h est sauté,
   // et un passage s'arrête avant la limite de 150 s des fonctions.
-  const tous = (comptes ?? []) as { id: string; handle_tiktok: string }[];
-  const { data: recents } = tous.length
-    ? await supabase.from("ckd_warmup_releves").select("compte_id").in("compte_id", tous.map((c) => c.id))
-      .gte("releve_at", new Date(Date.now() - 60 * 60_000).toISOString())
-    : { data: [] };
+  const depuis = new Date(Date.now() - 60 * 60_000).toISOString();
+  const recents = await lireParLots<{ compte_id: string }>(tous.map((c) => c.id), "Relevés récents de la cohorte", (lot) =>
+    supabase.from("ckd_warmup_releves").select("compte_id").in("compte_id", lot).gte("releve_at", depuis));
   const deja = new Set((recents ?? []).map((r) => String(r.compte_id)));
   const liste = tous.filter((c) => !deja.has(c.id));
   const debut = Date.now();

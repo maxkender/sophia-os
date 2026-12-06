@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { lireDerniereSimulation, type SimulationPaie as TSimulation, simulerPaie } from "@/features/paie/api-upwork/api";
 
@@ -37,7 +38,7 @@ export function SimulationPaie() {
             {t("paie.simulation.lancer")}
           </Button>
         )}
-        {simuler.error && <p className="text-destructive">{(simuler.error as Error).message}</p>}
+        <ErreurChargement erreur={simuler.error} />
         {s && (
           <>
             <div className="flex flex-wrap gap-1.5" data-testid="simulation-categories">
@@ -58,7 +59,7 @@ export function SimulationPaie() {
             )}
             {(s.ecarts_comptes ?? []).length > 0 && (
               <div className="space-y-1" data-testid="simulation-ecarts">
-                <p className="font-medium text-amber-700 dark:text-amber-400">{t("paie.simulation.ecarts", { n: s.ecarts_comptes!.length })}</p>
+                <p className="font-medium text-warning-foreground">{t("paie.simulation.ecarts", { n: s.ecarts_comptes!.length })}</p>
                 <ul className="divide-y rounded-md border text-xs">
                   {s.ecarts_comptes!.map((e, i) => (
                     <li key={`${e.contrat ?? e.poster}-${i}`} className="flex flex-wrap items-center gap-2 p-2">

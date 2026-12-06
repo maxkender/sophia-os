@@ -1,0 +1,389 @@
+{
+ "id": "dr-059",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694034602935012628",
+  "vues": 1200000,
+  "publie_le": "2026-10-07",
+  "accroche": "8 coding projects that are genuinely f*cking difficult"
+ },
+ "titre": {
+  "en": "5 science ideas your brain refuses to accept",
+  "it": "5 idee scientifiche che il tuo cervello rifiuta",
+  "de": "5 wissenschaftliche ideen, die dein gehirn nicht akzeptiert",
+  "hu": "5 tudományos ötlet, amit az agyad nem hajlandó elfogadni",
+  "nl": "5 wetenschappelijke ideeën die je brein weigert te geloven",
+  "pt-BR": "5 ideias da ciência que seu cérebro se recusa a aceitar",
+  "sv": "5 vetenskapliga idéer som din hjärna vägrar acceptera",
+  "tr": "beyninin kabul etmeyi reddettiği 5 bilimsel fikir"
+ },
+ "legendes": {
+  "en": "#niche #science #physics #smarttok",
+  "it": "#scienza #fisica #curiosità #cultura",
+  "de": "#wissenschaft #physik #wissen #lernen",
+  "hu": "#tudomány #fizika #tudás #érdekességek",
+  "nl": "#wetenschap #natuurkunde #weetjes #leren",
+  "pt-BR": "#ciência #física #curiosidades #aprender",
+  "sv": "#vetenskap #fysik #kunskap #lärande",
+  "tr": "#bilim #fizik #bilgi #öğrenmek"
+ },
+ "musique": {
+  "titre": "original sound - Neopatrickharris",
+  "url": "https://www.tiktok.com/music/original-sound-7687733674313288461"
+ },
+ "notes": "Déclinaison G2 de dr-033 (meilleur passage it 16,5 k) : accroche reformulée (« your brain refuses to accept »), autres idées. Faits : double fente électron par électron (Tonomura 1989) ; Monty Hall (2/3, polémique de 1990) ; invariance de c ; chat de Schrödinger (1935, critique de l'interprétation de Copenhague) ; Banach-Tarski (1924, axiome du choix). Images Seedream. En, it, de ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 science ideas your brain refuses to accept",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(still true)"
+   },
+   "it": {
+    "titre": "5 idee scientifiche che il tuo cervello rifiuta",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(eppure è vero)"
+   },
+   "de": {
+    "titre": "5 wissenschaftliche ideen, die dein gehirn nicht akzeptiert",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(trotzdem wahr)"
+   },
+   "hu": {
+    "titre": "5 tudományos ötlet, amit az agyad nem hajlandó elfogadni",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(mégis igaz)"
+   },
+   "nl": {
+    "titre": "5 wetenschappelijke ideeën die je brein weigert te geloven",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(toch waar)"
+   },
+   "pt-BR": {
+    "titre": "5 ideias da ciência que seu cérebro se recusa a aceitar",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(mesmo assim é verdade)"
+   },
+   "sv": {
+    "titre": "5 vetenskapliga idéer som din hjärna vägrar acceptera",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(ändå sant)"
+   },
+   "tr": {
+    "titre": "beyninin kabul etmeyi reddettiği 5 bilimsel fikir",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(yine de doğru)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The double-slit experiment",
+    "difficulte": "33/50",
+    "texte": "fire single electrons, one at a time, at two slits. they still build up a wave pattern, as if each one went through both",
+    "image": "images/double-fente.jpg"
+   },
+   "it": {
+    "titre": "L'esperimento della doppia fenditura",
+    "difficulte": "33/50",
+    "texte": "spara elettroni uno alla volta contro due fenditure. formano comunque una figura d'onda, come se ognuno passasse da entrambe",
+    "image": "images/double-fente.jpg"
+   },
+   "de": {
+    "titre": "Das Doppelspaltexperiment",
+    "difficulte": "33/50",
+    "texte": "schieß einzelne elektronen, eins nach dem anderen, auf zwei spalte. trotzdem entsteht ein wellenmuster, als ginge jedes durch beide",
+    "image": "images/double-fente.jpg"
+   },
+   "hu": {
+    "titre": "A kettős rés kísérlet",
+    "difficulte": "33/50",
+    "texte": "lőj ki egyesével elektronokat két résre. mégis hullámmintázat rajzolódik ki, mintha mindegyik mindkettőn átmenne",
+    "image": "images/double-fente.jpg"
+   },
+   "nl": {
+    "titre": "Het dubbelspleetexperiment",
+    "difficulte": "33/50",
+    "texte": "schiet losse elektronen, één voor één, op twee spleten. toch ontstaat er een golfpatroon, alsof elk elektron door allebei ging",
+    "image": "images/double-fente.jpg"
+   },
+   "pt-BR": {
+    "titre": "O experimento da fenda dupla",
+    "difficulte": "33/50",
+    "texte": "dispare elétrons um de cada vez contra duas fendas. mesmo assim, forma-se um padrão de onda, como se cada um passasse pelas duas",
+    "image": "images/double-fente.jpg"
+   },
+   "sv": {
+    "titre": "Dubbelspaltexperimentet",
+    "difficulte": "33/50",
+    "texte": "skjut enstaka elektroner, en i taget, mot två spalter. ändå bildas ett vågmönster, som om varje elektron gick genom båda",
+    "image": "images/double-fente.jpg"
+   },
+   "tr": {
+    "titre": "Çift yarık deneyi",
+    "difficulte": "33/50",
+    "texte": "elektronları tek tek iki yarığa doğru gönder. yine de bir dalga deseni oluşur, sanki her biri ikisinden birden geçmiş gibi",
+    "image": "images/double-fente.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The Monty Hall problem",
+    "difficulte": "35/50",
+    "texte": "three doors, one prize. you pick one, the host opens an empty one. switching wins 2 times out of 3. even mathematicians argued about it",
+    "image": "images/trois-portes.jpg"
+   },
+   "it": {
+    "titre": "Il problema di Monty Hall",
+    "difficulte": "35/50",
+    "texte": "tre porte, un premio. ne scegli una, il conduttore ne apre una vuota. cambiare vince 2 volte su 3. persino i matematici ci hanno litigato",
+    "image": "images/trois-portes.jpg"
+   },
+   "de": {
+    "titre": "Das Ziegenproblem",
+    "difficulte": "35/50",
+    "texte": "drei türen, ein preis. du wählst eine, der moderator öffnet eine leere. wechseln gewinnt in 2 von 3 fällen. selbst mathematiker haben darüber gestritten",
+    "image": "images/trois-portes.jpg"
+   },
+   "hu": {
+    "titre": "A Monty Hall-probléma",
+    "difficulte": "35/50",
+    "texte": "három ajtó, egy nyeremény. választasz egyet, a műsorvezető kinyit egy üreset. ha váltasz, 3-ból 2-szer nyersz. még a matematikusok is vitatkoztak rajta",
+    "image": "images/trois-portes.jpg"
+   },
+   "nl": {
+    "titre": "Het Monty Hall-probleem",
+    "difficulte": "35/50",
+    "texte": "drie deuren, één prijs. je kiest er een, de presentator opent een lege. wisselen wint 2 van de 3 keer. zelfs wiskundigen maakten er ruzie over",
+    "image": "images/trois-portes.jpg"
+   },
+   "pt-BR": {
+    "titre": "O problema de Monty Hall",
+    "difficulte": "35/50",
+    "texte": "três portas, um prêmio. você escolhe uma, o apresentador abre uma vazia. trocar ganha 2 vezes em 3. até matemáticos brigaram por isso",
+    "image": "images/trois-portes.jpg"
+   },
+   "sv": {
+    "titre": "Monty Hall-problemet",
+    "difficulte": "35/50",
+    "texte": "tre dörrar, ett pris. du väljer en, programledaren öppnar en tom. att byta vinner 2 gånger av 3. till och med matematiker bråkade om det",
+    "image": "images/trois-portes.jpg"
+   },
+   "tr": {
+    "titre": "Monty Hall problemi",
+    "difficulte": "35/50",
+    "texte": "üç kapı, bir ödül. birini seçersin, sunucu boş bir kapıyı açar. değiştirirsen 3'te 2 kazanırsın. matematikçiler bile bunun üzerine tartıştı",
+    "image": "images/trois-portes.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "difficulte": "4/50",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. science explained so it actually makes sense",
+    "telephone": "quiz"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "difficulte": "4/50",
+    "texte": "quello che apro invece di scrollare: una lezione, un quiz, fine. la scienza spiegata in modo che abbia senso",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "difficulte": "4/50",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. wissenschaft so erklärt, dass sie sinn ergibt",
+    "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "difficulte": "4/50",
+    "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. tudomány úgy elmagyarázva, hogy értelme legyen",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "difficulte": "4/50",
+    "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. wetenschap zo uitgelegd dat het klopt in je hoofd",
+    "telephone": "quiz"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "difficulte": "4/50",
+    "texte": "o que eu abro em vez de rolar o feed: uma lição, um quiz, pronto. ciência explicada de um jeito que faz sentido",
+    "telephone": "quiz"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "difficulte": "4/50",
+    "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. vetenskap förklarad så att den går ihop",
+    "telephone": "quiz"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "difficulte": "4/50",
+    "texte": "ekranı kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. bilim mantıklı gelecek şekilde anlatılmış",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Light ignores your speed",
+    "difficulte": "40/50",
+    "texte": "run toward a beam of light or away from it: you'll always measure the same speed, about 300,000 km per second. time bends to make it work",
+    "image": "images/faisceau-lumiere.jpg"
+   },
+   "it": {
+    "titre": "La luce ignora la tua velocità",
+    "difficulte": "40/50",
+    "texte": "corri verso un raggio di luce o allontanati: misurerai sempre la stessa velocità, circa 300.000 km al secondo. è il tempo a piegarsi",
+    "image": "images/faisceau-lumiere.jpg"
+   },
+   "de": {
+    "titre": "Licht ignoriert dein Tempo",
+    "difficulte": "40/50",
+    "texte": "lauf auf einen lichtstrahl zu oder von ihm weg: du misst immer dieselbe geschwindigkeit, etwa 300.000 km pro sekunde. die zeit verbiegt sich dafür",
+    "image": "images/faisceau-lumiere.jpg"
+   },
+   "hu": {
+    "titre": "A fény nem törődik a sebességeddel",
+    "difficulte": "40/50",
+    "texte": "fuss egy fénysugár felé vagy el tőle: mindig ugyanazt a sebességet méred, kb. 300 000 km másodpercenként. ehhez az idő hajlik meg",
+    "image": "images/faisceau-lumiere.jpg"
+   },
+   "nl": {
+    "titre": "Licht negeert je snelheid",
+    "difficulte": "40/50",
+    "texte": "ren naar een lichtstraal toe of ervan weg: je meet altijd dezelfde snelheid, ongeveer 300.000 km per seconde. de tijd buigt mee om dat kloppend te maken",
+    "image": "images/faisceau-lumiere.jpg"
+   },
+   "pt-BR": {
+    "titre": "A luz ignora sua velocidade",
+    "difficulte": "40/50",
+    "texte": "corra na direção de um feixe de luz ou fuja dele: você sempre mede a mesma velocidade, uns 300 mil km por segundo. é o tempo que se dobra pra isso funcionar",
+    "image": "images/faisceau-lumiere.jpg"
+   },
+   "sv": {
+    "titre": "Ljuset struntar i din fart",
+    "difficulte": "40/50",
+    "texte": "spring mot en ljusstråle eller bort från den: du mäter alltid samma hastighet, ungefär 300 000 km i sekunden. tiden böjer sig för att det ska gå ihop",
+    "image": "images/faisceau-lumiere.jpg"
+   },
+   "tr": {
+    "titre": "Işık hızını umursamaz",
+    "difficulte": "40/50",
+    "texte": "bir ışık huzmesine doğru koş ya da ondan kaç: hep aynı hızı ölçersin, saniyede yaklaşık 300.000 km. bunun için zaman eğilir",
+    "image": "images/faisceau-lumiere.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Schrödinger's cat",
+    "difficulte": "44/50",
+    "texte": "in 1935 erwin schrödinger imagined a cat in a box that's both alive and dead until you look. he meant it to show how absurd quantum theory sounded",
+    "image": "images/boite-chat.jpg"
+   },
+   "it": {
+    "titre": "Il gatto di Schrödinger",
+    "difficulte": "44/50",
+    "texte": "nel 1935 erwin schrödinger immaginò un gatto in una scatola vivo e morto insieme finché non guardi. lo intendeva come una critica alla teoria quantistica",
+    "image": "images/boite-chat.jpg"
+   },
+   "de": {
+    "titre": "Schrödingers Katze",
+    "difficulte": "44/50",
+    "texte": "1935 stellte sich erwin schrödinger eine katze in einer kiste vor, die lebendig und tot zugleich ist, bis man hinschaut. er meinte es als kritik an der quantentheorie",
+    "image": "images/boite-chat.jpg"
+   },
+   "hu": {
+    "titre": "Schrödinger macskája",
+    "difficulte": "44/50",
+    "texte": "1935-ben erwin schrödinger elképzelt egy macskát egy dobozban, ami egyszerre él és halott, amíg bele nem nézel. azt akarta megmutatni, milyen abszurdnak hangzik a kvantumelmélet",
+    "image": "images/boite-chat.jpg"
+   },
+   "nl": {
+    "titre": "De kat van Schrödinger",
+    "difficulte": "44/50",
+    "texte": "in 1935 bedacht erwin schrödinger een kat in een doos die tegelijk levend en dood is tot je kijkt. hij wilde laten zien hoe absurd de kwantumtheorie klonk",
+    "image": "images/boite-chat.jpg"
+   },
+   "pt-BR": {
+    "titre": "O gato de Schrödinger",
+    "difficulte": "44/50",
+    "texte": "em 1935 erwin schrödinger imaginou um gato numa caixa, vivo e morto ao mesmo tempo até você olhar. ele queria mostrar como a teoria quântica soava absurda",
+    "image": "images/boite-chat.jpg"
+   },
+   "sv": {
+    "titre": "Schrödingers katt",
+    "difficulte": "44/50",
+    "texte": "1935 föreställde sig erwin schrödinger en katt i en låda som är både levande och död tills du tittar. han ville visa hur absurd kvantteorin lät",
+    "image": "images/boite-chat.jpg"
+   },
+   "tr": {
+    "titre": "Schrödinger'in kedisi",
+    "difficulte": "44/50",
+    "texte": "1935'te erwin schrödinger, sen bakana kadar hem canlı hem ölü olan, kutudaki bir kedi hayal etti. kuantum teorisinin ne kadar saçma göründüğünü göstermek istiyordu",
+    "image": "images/boite-chat.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Banach-Tarski",
+    "difficulte": "49/50",
+    "texte": "in 1924 two mathematicians proved you can cut a ball into a few pieces and reassemble them into two balls the same size. in pure math, not with real matter",
+    "image": "images/sphere-doree.jpg"
+   },
+   "it": {
+    "titre": "Banach-Tarski",
+    "difficulte": "49/50",
+    "texte": "nel 1924 due matematici dimostrarono che si può tagliare una sfera in pochi pezzi e ricomporli in due sfere uguali. in matematica pura, non con la materia vera",
+    "image": "images/sphere-doree.jpg"
+   },
+   "de": {
+    "titre": "Banach-Tarski",
+    "difficulte": "49/50",
+    "texte": "1924 bewiesen zwei mathematiker, dass man eine kugel in wenige teile zerlegen und daraus zwei gleich große kugeln bauen kann. in reiner mathematik, nicht mit echter materie",
+    "image": "images/sphere-doree.jpg"
+   },
+   "hu": {
+    "titre": "Banach–Tarski",
+    "difficulte": "49/50",
+    "texte": "1924-ben két matematikus bebizonyította, hogy egy gömb néhány darabra vágható, és ezekből két ugyanakkora gömb rakható össze. a tiszta matekban, nem valódi anyaggal",
+    "image": "images/sphere-doree.jpg"
+   },
+   "nl": {
+    "titre": "Banach-Tarski",
+    "difficulte": "49/50",
+    "texte": "in 1924 bewezen twee wiskundigen dat je een bol in een paar stukken kunt snijden en daar twee even grote bollen van kunt maken. in pure wiskunde, niet met echte materie",
+    "image": "images/sphere-doree.jpg"
+   },
+   "pt-BR": {
+    "titre": "Banach-Tarski",
+    "difficulte": "49/50",
+    "texte": "em 1924 dois matemáticos provaram que dá pra cortar uma bola em poucos pedaços e montar duas bolas do mesmo tamanho. na matemática pura, não com matéria de verdade",
+    "image": "images/sphere-doree.jpg"
+   },
+   "sv": {
+    "titre": "Banach–Tarski",
+    "difficulte": "49/50",
+    "texte": "1924 bevisade två matematiker att man kan dela ett klot i några bitar och sätta ihop dem till två lika stora klot. i ren matematik, inte med riktig materia",
+    "image": "images/sphere-doree.jpg"
+   },
+   "tr": {
+    "titre": "Banach-Tarski",
+    "difficulte": "49/50",
+    "texte": "1924'te iki matematikçi bir topu birkaç parçaya bölüp onlardan aynı büyüklükte iki top yapılabileceğini kanıtladı. saf matematikte, gerçek maddeyle değil",
+    "image": "images/sphere-doree.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "da477374-efbd-4d50-8e85-e50690d9371c"
+}

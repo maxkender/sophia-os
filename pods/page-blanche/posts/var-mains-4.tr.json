@@ -1,0 +1,362 @@
+{
+ "post_id": "var-mains-4",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "fr": "",
+     "texte": "ellerin hep telefonda mı? onlara [[başka bir iş]] ver"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience edition)"
+     ],
+     "fr": "",
+     "texte": "(başparmakların biraz dinlensin)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00ba245c.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "let yourself be bored"
+     ],
+     "fr": "",
+     "texte": "[[örgü]] örmeyi öğren"
+    },
+    "T2": {
+     "en": [
+      "every queue, walk and",
+      "bathroom break gets filled",
+      "with input now"
+     ],
+     "fr": "",
+     "texte": "iki şiş, bir yumak ve ilk gün sadece düz örgü. [[hepsi bu]]"
+    },
+    "T3": {
+     "en": [
+      "that sounds harmless, but",
+      "you're removing every",
+      "chance your attention has",
+      "to sit still"
+     ],
+     "fr": "",
+     "texte": "iki elin de şişte, yani [[telefonu tutacak elin kalmıyor]]. ritim de kafanı sakinleştiriyor"
+    },
+    "T4": {
+     "en": [
+      "spend 20–30 minutes a day with no podcast,",
+      "music, scrolling or second screen"
+     ],
+     "fr": "",
+     "texte": "dizi izlerken bile örebilirsin. ilk atkın yamuk olacak ama [[tamamen senin]]"
+    },
+    "T5": {
+     "en": [
+      "listen to your thoughts"
+     ],
+     "fr": "",
+     "texte": "[[kışa bir atkın hazır]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_63ea7c6d.jpg",
+      "boite": [
+       300,
+       0,
+       1400,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop procrastinating and",
+      "make a first draft"
+     ],
+     "fr": "",
+     "texte": "masaya [[1000 parçalık]] bir yapboz kur"
+    },
+    "T2": {
+     "en": [
+      "an idiot in motion goes",
+      "further than a genius at",
+      "rest"
+     ],
+     "fr": "",
+     "texte": "önce kenarları yap, sonra parçaları [[renge göre ayır]]"
+    },
+    "T3": {
+     "en": [
+      "get the first draft out",
+      "first, even if it feels",
+      "embarrassing"
+     ],
+     "fr": "",
+     "texte": "o tek eksik parçayı ararken [[zaman ekransız akıp gidiyor]]"
+    },
+    "T4": {
+     "en": [
+      "once something exists, you can fix it. staring at a blank",
+      "page gives you nothing to improve"
+     ],
+     "fr": "",
+     "texte": "yapbozu masada açık bırak, elin telefonu her aradığında [[üç parça]] yerleştir"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_27c54892.jpg",
+      "boite": [
+       0,
+       600,
+       1760,
+       1260
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write in a journal every day"
+     ],
+     "fr": "",
+     "texte": "bir bitkiyi [[yeni saksıya]] al"
+    },
+    "T2": {
+     "en": [
+      "your thoughts feel messy and unclear until you try to",
+      "write them down"
+     ],
+     "fr": "",
+     "texte": "bir torba toprak, biraz daha büyük bir saksı ve masaya serilmiş gazete"
+    },
+    "T3": {
+     "en": [
+      "writing forces you to",
+      "slow down and actually",
+      "figure out what you",
+      "think"
+     ],
+     "fr": "",
+     "texte": "kökleri parmaklarınla açarsın, toprağı bastırırsın: [[ellerin toprağın içinde]]"
+    },
+    "T4": {
+     "en": [
+      "even 5 minutes before",
+      "bed is proven to be",
+      "enough to start",
+      "thinking more clearly"
+     ],
+     "fr": "",
+     "texte": "sonra sabahları sularsın ve [[her yeni yaprak]] küçük bir mutluluk olur"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_c8b6f398.jpg",
+      "boite": [
+       400,
+       0,
+       1500,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "go on long walks without music"
+     ],
+     "fr": "",
+     "texte": "[[origami]] ile kâğıt katla"
+    },
+    "T2": {
+     "en": [
+      "most people fill every walk with podcasts or music",
+      "and think they're being productive"
+     ],
+     "fr": "",
+     "texte": "kare bir kâğıt yeter. işe o klasik [[kâğıt turnayla]] başla"
+    },
+    "T3": {
+     "en": [
+      "but your brain only",
+      "starts thinking for",
+      "itself when nothing is",
+      "feeding it input"
+     ],
+     "fr": "",
+     "texte": "her kat net olmalı, yoksa her şey dağılır, yani [[bütün dikkatin parmaklarında]]"
+    },
+    "T4": {
+     "en": [
+      "walk in silence, let your mind wander, and your best",
+      "ideas will come from walks"
+     ],
+     "fr": "",
+     "texte": "katladığın her turna masada kalır, [[kaydırdığın videolar kalmaz]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_eef60cec.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn things with no obvious",
+      "payoff"
+     ],
+     "fr": "",
+     "texte": "o kotun [[paçasını]] sonunda kendin kısalt"
+    },
+    "T2": {
+     "en": [
+      "history, philosophy,",
+      "physics, economics,",
+      "languages, whatever",
+      "genuinely interests you"
+     ],
+     "fr": "",
+     "texte": "bir dikiş makinesi, bir makara iplik ve haftalardır sandalyede bekleyen o kot"
+    },
+    "T3": {
+     "en": [
+      "not every hour needs to",
+      "make money"
+     ],
+     "fr": "",
+     "texte": "[[pedal var, ekran yok]]"
+    },
+    "T4": {
+     "en": [
+      "broad knowledge gives your brain more ideas",
+      "to connect when you actually need to solve",
+      "something"
+     ],
+     "fr": "",
+     "texte": "paçayı iki kez kıvır, toplu iğneyle tuttur, kumaşı iki elinle yönlendirerek düz dik ve ütüle"
+    },
+    "T5": {
+     "en": [
+      "also, it is just fun to be knowledgable!!"
+     ],
+     "fr": "",
+     "texte": "üstelik [[kot tam boyunda!!]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1554cc4c.jpg",
+      "boite": [
+       700,
+       0,
+       1500,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "fr": "",
+     "texte": "ama telefonu [[yine eline alırsan]]"
+    },
+    "T2": {
+     "en": [
+      "every hour you spend scrolling is an hour you could"
+     ],
+     "fr": "",
+     "texte": "olur, kimse bütün gün örgü örmüyor"
+    },
+    "T3": {
+     "en": [
+      "read 10 pages a day, even",
+      "when you don't feel like it"
+     ],
+     "fr": "",
+     "texte": "o zaman en azından [[neden açtığını]] bil"
+    },
+    "T4": {
+     "en": [
+      "you say you want to read",
+      "more, but get caught in the",
+      "algorithm every time"
+     ],
+     "fr": "",
+     "texte": "kısa bir ders, bir şey öğren, sonra kilitle. [[kaydırma yok]]"
+    },
+    "T5": {
+     "en": [
+      "i used to doomscroll all day",
+      "but now use this thing that",
+      "blocks my apps until i read"
+     ],
+     "fr": "",
+     "texte": "[[Sophia uygulamasında]] bugünkü 5 dakikam: rönesans neden italya'da doğdu. sonra örgüye döndüm"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

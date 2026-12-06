@@ -1,0 +1,109 @@
+{
+ "id": "fa-079",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Study Methods Used By Top Students"
+ },
+ "legendes": {
+  "en": "3 Study Methods Used By Top Students #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta A, Sophia en 2e étape. Full test (04/12, demande d'Adrien relayée par le chef des podz : remakes neufs en anglais pour chloe.improve et emily.improve133) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Étapes : active recall, spaced repetition, the feynman technique. Anglais d'abord, vraies vidéos anglaises ; les autres langues suivront en rattrapage.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 STUDY METHODS",
+       "bronze": true
+      }
+     ],
+     "USED BY",
+     [
+      {
+       "t": "TOP STUDENTS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "ACTIVE",
+     "RECALL"
+    ],
+    "video": {
+     "id": "IyvlgRf7u3Y",
+     "titre": "How to do ACTIVE RECALL Effectively? (4 Techniques worked for me)",
+     "chaine": "Tiny Medicine",
+     "vues": "1.6M views",
+     "date": "4 years ago",
+     "duree": "3:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l86SVzamob4iiKcux-I_ERpjTvYmA9rhouDyc3nvgF4TM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN IN",
+     "5-MINUTE BITES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPACED",
+     "REPETITION"
+    ],
+    "video": {
+     "id": "Z-zNHHpXoMM",
+     "titre": "How to Study for Exams - Spaced Repetition | Evidence-based revision tips",
+     "chaine": "Ali Abdaal",
+     "vues": "2.2M views",
+     "date": "8 years ago",
+     "duree": "26:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m2xx6mCZwsyjARnkwBKJxEv0FqGxGS2NwWNkjWH__Smw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE FEYNMAN",
+     "TECHNIQUE"
+    ],
+    "video": {
+     "id": "tkm0TNFzIeg",
+     "titre": "The Feynman Technique",
+     "chaine": "Sprouts",
+     "vues": "7.7M views",
+     "date": "11 years ago",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

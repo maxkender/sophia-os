@@ -1,0 +1,413 @@
+{
+ "post_id": "var-grille-3",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your brain"
+     ],
+     "texte": "10/10 uskyldige vaner, der slider på din hjerne"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "texte": "(forskningen er klar)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_08adffa7.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to touch type"
+     ],
+     "texte": "læse alt [[aftenen før]]"
+    },
+    "T2": {
+     "en": [
+      "you'll spend thousands of hours typing in your life,",
+      "and most people still look down at the keyboard"
+     ],
+     "texte": "du sidder hele aftenen før eksamen og føler, at du har [[styr på det hele]]"
+    },
+    "T3": {
+     "en": [
+      "touch typing lets you",
+      "think and type at the",
+      "same time"
+     ],
+     "texte": "en uge senere er [[næsten det hele væk]]"
+    },
+    "T4": {
+     "en": [
+      "instead of losing your",
+      "train of thought every",
+      "time you look for a key"
+     ],
+     "texte": "over 300 forsøg viser det: [[spred din læsning]] ud over flere dage"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0c4852fa.jpg",
+      "boite": [
+       0,
+       250,
+       1760,
+       1354
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "get your sleep in order"
+     ],
+     "texte": "[[aldrig rejse dig]] fra stolen"
+    },
+    "T2": {
+     "en": [
+      "when you’re tired, the part of your brain behind",
+      "self-control is the first to slow down"
+     ],
+     "texte": "forelæsning, computer, bus, sofa: fra morgen til aften [[går du næsten ikke]]"
+    },
+    "T3": {
+     "en": [
+      "that’s why it’s so",
+      "much harder to say",
+      "no to junk food and",
+      "scrolling after a bad",
+      "night"
+     ],
+     "texte": "hos voksne på 45 til 75 år: flere timer siddende, [[tyndere hukommelsesområde]] i hjernen"
+    },
+    "T4": {
+     "en": [
+      "a lot of the time you’re not lazy, you’re just tired, so",
+      "fix your sleep first"
+     ],
+     "texte": "rejs dig hver time og gå en lille tur, din hjerne [[har brug for bevægelse]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0161939d.jpg",
+      "boite": [
+       0,
+       230,
+       944,
+       726
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to speak in front of people"
+     ],
+     "texte": "læse alt [[kun på skærm]]"
+    },
+    "T2": {
+     "en": [
+      "most people would rather do anything than talk in",
+      "front of a room"
+     ],
+     "texte": "pdf'er, artikler, noter: du skimmer, mens du scroller, og [[springer halvdelen over]]"
+    },
+    "T3": {
+     "en": [
+      "every time you do it",
+      "anyway, your brain",
+      "learns that the fear",
+      "doesn't actually stop",
+      "you"
+     ],
+     "texte": "på skærm læser man hurtigere, men [[forstår mindre]] af det, man lige har læst"
+    },
+    "T4": {
+     "en": [
+      "and once you can do that, you stay calm under",
+      "pressure and almost nothing feels scary anymore"
+     ],
+     "texte": "en metaanalyse af 54 studier (2018): papir vinder, [[især når tiden er knap]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_02f74c80.jpg",
+      "boite": [
+       0,
+       0,
+       3008,
+       1376
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 224,
+      "l": 862,
+      "h": 62
+     },
+     "lignes": [
+      {
+       "x": 44,
+       "y": 224,
+       "l": 862,
+       "h": 62,
+       "base": 283
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 366,
+      "l": 897,
+      "h": 82
+     },
+     "lignes": [
+      {
+       "x": 43,
+       "y": 366,
+       "l": 894,
+       "h": 41,
+       "base": 404
+      },
+      {
+       "x": 40,
+       "y": 414,
+       "l": 860,
+       "h": 34,
+       "base": 445
+      }
+     ],
+     "pas": 41,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 441,
+      "y": 470,
+      "l": 558,
+      "h": 377
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 539,
+      "l": 379,
+      "h": 233
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 539,
+       "l": 356,
+       "h": 39,
+       "base": 569
+      },
+      {
+       "x": 39,
+       "y": 587,
+       "l": 337,
+       "h": 40,
+       "base": 617
+      },
+      {
+       "x": 40,
+       "y": 635,
+       "l": 341,
+       "h": 32,
+       "base": 666
+      },
+      {
+       "x": 36,
+       "y": 684,
+       "l": 379,
+       "h": 40,
+       "base": 721
+      },
+      {
+       "x": 37,
+       "y": 740,
+       "l": 67,
+       "h": 32,
+       "base": 769
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 884,
+      "l": 892,
+      "h": 88
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 884,
+       "l": 848,
+       "h": 39,
+       "base": 921
+      },
+      {
+       "x": 36,
+       "y": 931,
+       "l": 892,
+       "h": 41,
+       "base": 969
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to write clearly"
+     ],
+     "texte": "leve [[mellem 4 vægge]]"
+    },
+    "T2": {
+     "en": [
+      "your thoughts feel messy and unclear until you",
+      "try to write them down"
+     ],
+     "texte": "værelse, timer, bus, skærme: hele ugen [[ser du ikke ét træ]]"
+    },
+    "T3": {
+     "en": [
+      "writing forces your",
+      "brain to put your",
+      "ideas in order and",
+      "find the parts that",
+      "don't make sense"
+     ],
+     "texte": "efter 50 minutters gåtur i en park klarede folk [[en opmærksomhedstest bedre]] end efter en tur i byen"
+    },
+    "T4": {
+     "en": [
+      "and people who can explain things clearly get",
+      "taken seriously everywhere they go"
+     ],
+     "texte": "du behøver ikke en skov: en tur i den lokale park, og [[dit hoved får luft]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_08a2703e.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1354
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "mobilen [[ved siden af]], når du læser"
+    },
+    "T2": {
+     "en": [
+      "we are entering a LITERARY CRISIS. less people",
+      "are reading than ever before"
+     ],
+     "texte": "skærmen nedad, lyden slået fra, du rører den ikke, og alligevel [[stjæler den fokus]]"
+    },
+    "T3": {
+     "en": [
+      "reading builds patience,",
+      "focus, and the ability to",
+      "keep going without",
+      "constant stimulation"
+     ],
+     "texte": "i et studie fra 2017 klarede dem, der havde den [[i et andet rum]], testene bedre"
+    },
+    "T4": {
+     "en": [
+      "if you struggle with",
+      "doomscrolling"
+     ],
+     "texte": "det, der erstattede min scrolling:"
+    },
+    "T5": {
+     "en": [
+      "i recommend this thing",
+      "that blocks tiktok until i",
+      "read a book for 20 minutes"
+     ],
+     "texte": "en bog, en gåtur og renæssancen i Italien i [[Sophia-appen]], når jeg alligevel tager mobilen"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

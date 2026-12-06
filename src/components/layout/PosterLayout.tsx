@@ -11,6 +11,7 @@ import { NudgePopup } from "@/features/moteur/NudgePopup";
 import { PopupMessagesPosteur } from "@/features/messagesPosteurs/PopupMessagesPosteur";
 import { AnnoncesPopup } from "@/features/annonces/AnnoncesPopup";
 import { DebutPopup } from "@/features/annonces/DebutPopup";
+import { LundiSansTiktokPopup } from "@/features/annonces/LundiSansTiktokPopup";
 import { ReviewPopup } from "@/features/reviews/ReviewPopup";
 import { OnboardingPopup } from "@/features/onboarding/OnboardingPopup";
 import { useEspaceRelecteur } from "@/features/relectureNative/useEspaceRelecteur";
@@ -19,8 +20,10 @@ import { useParrainageActif } from "@/features/bonus/parrainageActif";
 import { useAuth } from "@/features/auth/AuthContext";
 import { BandeauEmailRuul } from "@/features/ruul/BandeauEmailRuul";
 import { BandeauCompteArrete } from "@/features/fin/BandeauCompteArrete";
+import { BanniereWhatsApp } from "@/features/whatsapp/BanniereWhatsApp";
 import { BoutonHelp } from "@/features/support/BoutonHelp";
 import { QuestionnairePopup } from "@/features/questionnaire/QuestionnairePopup";
+import { OffreCommentMasterPopup } from "@/features/commentMasters/OffreCommentMasterPopup";
 
 export function PosterLayout() {
   const { t, i18n } = useTranslation();
@@ -62,6 +65,10 @@ export function PosterLayout() {
       <BandeauEmailRuul />
       {/* 18/11 (Max) : un de ses 2 comptes a été désactivé : en haut, jusqu'à « Got it ». */}
       <BandeauCompteArrete />
+      {/* 0839 : numéro WhatsApp + accord ; rien tant que le réglage whatsapp_banniere est éteint (par défaut). */}
+      <SectionSure nom="WhatsApp">
+        <BanniereWhatsApp />
+      </SectionSure>
       {/*
         11/11 : chaque pop-up dans sa SectionSure. Ils s'ouvrent par-dessus le
         calendrier et ne se ferment que par leur bouton : un pop-up qui plantait
@@ -85,11 +92,14 @@ export function PosterLayout() {
         <AnnoncesPopup />
       </SectionSure>
       <SectionSure nom="Getting started">
+        {/* 04/12 (Max) : lundi sans compte TikTok installé : départ au lundi suivant. */}
+        <LundiSansTiktokPopup />
         <DebutPopup />
       </SectionSure>
       {/* 15/11 : seulement pour les posteurs choisis par Max (page Questionnaires). */}
       <SectionSure nom="Questionnaire">
         <QuestionnairePopup />
+        <OffreCommentMasterPopup />
       </SectionSure>
       <PageSure />
     </AppShell>

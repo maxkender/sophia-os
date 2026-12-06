@@ -1,0 +1,604 @@
+{
+ "id": "mc-019",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Make People Feel Heard",
+  "de": "So fühlen sich Menschen gehört",
+  "it": "Come far sentire le persone ascoltate",
+  "fr": "Comment faire en sorte que les gens se sentent écoutés",
+  "pt-BR": "Como fazer as pessoas se sentirem ouvidas",
+  "es-419": "Cómo hacer que la gente se sienta escuchada",
+  "pl": "Jak sprawić, żeby ludzie czuli się wysłuchani",
+  "cs": "Jak dát lidem pocit, že je posloucháš"
+ },
+ "legendes": {
+  "en": "People don't remember your advice. They remember feeling understood.\n\n#psychology #socialskills #communication #friendship #listening",
+  "de": "Menschen erinnern sich nicht an deinen Rat. Sie erinnern sich daran, verstanden worden zu sein.\n\n#psychologie #socialskills #kommunikation #freundschaft #zuhören",
+  "it": "Le persone non ricordano i tuoi consigli. Ricordano di essersi sentite capite.\n\n#psicologia #socialskills #comunicazione #amicizia #ascolto",
+  "fr": "Les gens ne se souviennent pas de tes conseils. Ils se souviennent de s'être sentis compris.\n\n#psychologie #socialskills #communication #amitie #ecoute",
+  "pt-BR": "As pessoas não lembram dos seus conselhos. Lembram de se sentir entendidas.\n\n#psicologia #habilidadessociais #comunicacao #amizade #escuta",
+  "es-419": "La gente no recuerda tus consejos. Recuerda haberse sentido entendida.\n\n#psicologia #habilidadessociales #comunicacion #amistad #escucha",
+  "pl": "Ludzie nie pamiętają twoich rad. Pamiętają, że czuli się zrozumiani.\n\n#psychologia #umiejetnoscispoleczne #komunikacja #przyjazn #sluchanie",
+  "cs": "Lidi si nepamatují tvoje rady. Pamatují si, že se cítili pochopení.\n\n#psychologie #socialniskills #komunikace #pratelstvi #naslouchani"
+ },
+ "musique": {
+  "titre": "Eyes - Slowed - HAIX",
+  "url": "https://www.tiktok.com/music/Eyes-Slowed-7649330848147933200"
+ },
+ "compte": {
+  "images/compte/mains-yeux.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 8
+  },
+  "images/compte/silhouette-portail.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 5
+  },
+  "images/compte/deux-visages.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 3
+  },
+  "images/compte/yeux-teles.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 5
+  },
+  "images/compte/masques.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 5
+  },
+  "images/compte/colombes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 2
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : faire se sentir écouté (ne pas réparer, reformuler, une question de plus). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (6) : « HAVE SOMETHING TO GIVE BACK » ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Make People {Feel Heard}"
+   },
+   "image": "images/compte/mains-yeux.jpg",
+   "de": {
+    "titre": "So fühlen sich Menschen {gehört}"
+   },
+   "it": {
+    "titre": "Come far sentire le persone {ascoltate}"
+   },
+   "fr": {
+    "titre": "Comment faire en sorte que les gens {se sentent écoutés}"
+   },
+   "pt-BR": {
+    "titre": "Como fazer as pessoas {se sentirem ouvidas}"
+   },
+   "es-419": {
+    "titre": "Cómo hacer que la gente {se sienta escuchada}"
+   },
+   "pl": {
+    "titre": "Jak sprawić, żeby ludzie {czuli się wysłuchani}"
+   },
+   "cs": {
+    "titre": "Jak dát lidem pocit, {že je posloucháš}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOUR NEXT CONVERSATION",
+    "avant": [
+     "Most people are not listening. They are waiting.",
+     "Waiting for their turn, their story, their advice.",
+     "[People can feel the difference in about two seconds.]"
+    ]
+   },
+   "image": "images/compte/silhouette-portail.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS VOR DEINEM NÄCHSTEN GESPRÄCH",
+    "avant": [
+     "Die meisten Menschen hören nicht zu. Sie warten.",
+     "Auf ihren Einsatz, ihre Geschichte, ihren Rat.",
+     "[Menschen spüren den Unterschied in etwa zwei Sekunden.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DELLA TUA PROSSIMA CONVERSAZIONE",
+    "avant": [
+     "La maggior parte delle persone non ascolta. Aspetta.",
+     "Aspetta il suo turno, la sua storia, il suo consiglio.",
+     "[Le persone sentono la differenza in circa due secondi.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT TA PROCHAINE CONVERSATION",
+    "avant": [
+     "La plupart des gens n'écoutent pas. Ils attendent.",
+     "Leur tour, leur histoire, leur conseil.",
+     "[Les gens sentent la différence en deux secondes.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DA SUA PRÓXIMA CONVERSA",
+    "avant": [
+     "A maioria das pessoas não está ouvindo. Está esperando.",
+     "Esperando a vez delas, a história delas, o conselho delas.",
+     "[As pessoas sentem a diferença em uns dois segundos.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE TU PRÓXIMA CONVERSACIÓN",
+    "avant": [
+     "La mayoría de la gente no está escuchando. Está esperando.",
+     "Esperando su turno, su historia, su consejo.",
+     "[La gente siente la diferencia en unos dos segundos.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ PRZED NASTĘPNĄ ROZMOWĄ",
+    "avant": [
+     "Większość ludzi nie słucha. Czeka.",
+     "Na swoją kolej, swoją historię, swoją radę.",
+     "[Ludzie czują różnicę w jakieś dwie sekundy.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO PŘED DALŠÍM ROZHOVOREM",
+    "avant": [
+     "Většina lidí neposlouchá. Čeká.",
+     "Na svůj tah, svůj příběh, svou radu.",
+     "[Lidi ten rozdíl poznají asi za dvě vteřiny.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{DON'T} FIX IT",
+    "avant": [
+     "They tell you something hard and you jump straight to advice.",
+     "It sounds helpful. It feels like being rushed."
+    ],
+    "apres": [
+     "{Most people want to be understood before they want to be helped.}"
+    ]
+   },
+   "image": "images/compte/deux-visages.jpg",
+   "de": {
+    "titre": "{REPARIER} ES NICHT",
+    "avant": [
+     "Sie erzählen dir etwas Schweres, und du springst sofort zum Ratschlag.",
+     "Es klingt hilfreich. Es fühlt sich an wie gehetzt werden."
+    ],
+    "apres": [
+     "{Die meisten wollen erst verstanden werden, bevor sie Hilfe wollen.}"
+    ]
+   },
+   "it": {
+    "titre": "{NON} AGGIUSTARE",
+    "avant": [
+     "Ti raccontano qualcosa di difficile e tu salti subito al consiglio.",
+     "Sembra utile. Si vive come una fretta."
+    ],
+    "apres": [
+     "{Quasi tutti vogliono essere capiti prima di essere aiutati.}"
+    ]
+   },
+   "fr": {
+    "titre": "NE {RÉPARE} PAS",
+    "avant": [
+     "On te raconte un truc dur et tu sautes direct aux conseils.",
+     "Ça a l'air utile. Ça donne l'impression d'être pressé."
+    ],
+    "apres": [
+     "{La plupart des gens veulent être compris avant d'être aidés.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{NÃO} TENTE CONSERTAR",
+    "avant": [
+     "Te contam algo difícil e você pula direto pro conselho.",
+     "Parece ajuda. Dá a sensação de ser apressado."
+    ],
+    "apres": [
+     "{A maioria quer ser entendida antes de querer ser ajudada.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{NO} LO ARREGLES",
+    "avant": [
+     "Te cuentan algo difícil y saltas directo al consejo.",
+     "Suena útil. Se siente como que te apuran."
+    ],
+    "apres": [
+     "{La mayoría quiere ser entendida antes de querer ser ayudada.}"
+    ]
+   },
+   "pl": {
+    "titre": "{NIE} NAPRAWIAJ",
+    "avant": [
+     "Mówią ci coś trudnego, a ty od razu przechodzisz do rad.",
+     "Brzmi pomocnie. Czuje się to jak poganianie."
+    ],
+    "apres": [
+     "{Większość ludzi chce być zrozumiana, zanim zechce pomocy.}"
+    ]
+   },
+   "cs": {
+    "titre": "{NEOPRAVUJ} TO",
+    "avant": [
+     "Řeknou ti něco těžkého a ty hned skočíš k radám.",
+     "Zní to užitečně. Působí to jako popohánění."
+    ],
+    "apres": [
+     "{Většina lidí chce být pochopená dřív, než chce pomoc.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAY IT {BACK}",
+    "avant": [
+     "“So it's less about the job and more about feeling stuck?”",
+     "Put what they said in your own words. If you're wrong, they'll correct you, and that's even better."
+    ],
+    "apres": [
+     "{Getting it slightly wrong still shows you were really listening.}"
+    ]
+   },
+   "image": "images/compte/yeux-teles.jpg",
+   "de": {
+    "titre": "SAG ES {ZURÜCK}",
+    "avant": [
+     "„Also geht es weniger um den Job und mehr darum, dass du dich festgefahren fühlst?“",
+     "Sag mit deinen eigenen Worten, was sie gesagt haben. Wenn du falsch liegst, korrigieren sie dich, und das ist sogar besser."
+    ],
+    "apres": [
+     "{Selbst leicht daneben zeigt, dass du wirklich zugehört hast.}"
+    ]
+   },
+   "it": {
+    "titre": "RIPETILO {CON PAROLE TUE}",
+    "avant": [
+     "“Quindi non è tanto il lavoro, è più che ti senti bloccato?”",
+     "Rimetti con parole tue quello che hanno detto. Se sbagli, ti correggono, ed è ancora meglio."
+    ],
+    "apres": [
+     "{Anche sbagliare di poco mostra che stavi ascoltando davvero.}"
+    ]
+   },
+   "fr": {
+    "titre": "{REFORMULE}",
+    "avant": [
+     "« Donc c'est moins le boulot que le fait de te sentir bloqué ? »",
+     "Redis avec tes mots ce qu'ils ont dit. Si tu te trompes, ils te corrigent, et c'est encore mieux."
+    ],
+    "apres": [
+     "{Même se tromper un peu montre que tu écoutais vraiment.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DEVOLVA {COM SUAS PALAVRAS}",
+    "avant": [
+     "“Então é menos sobre o trabalho e mais sobre se sentir travado?”",
+     "Repita com suas palavras o que a pessoa disse. Se errar, ela te corrige, e isso é ainda melhor."
+    ],
+    "apres": [
+     "{Errar um pouco ainda mostra que você estava ouvindo de verdade.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DEVUÉLVELO {CON TUS PALABRAS}",
+    "avant": [
+     "“¿Entonces es menos por el trabajo y más porque te sientes estancado?”",
+     "Di con tus palabras lo que dijeron. Si te equivocas, te corrigen, y eso es todavía mejor."
+    ],
+    "apres": [
+     "{Equivocarte un poco igual muestra que de verdad estabas escuchando.}"
+    ]
+   },
+   "pl": {
+    "titre": "POWTÓRZ {SWOIMI SŁOWAMI}",
+    "avant": [
+     "„Czyli chodzi mniej o pracę, a bardziej o to, że czujesz, że stoisz w miejscu?”",
+     "Powiedz swoimi słowami, co powiedzieli. Jeśli się pomylisz, poprawią cię, a to nawet lepiej."
+    ],
+    "apres": [
+     "{Nawet lekka pomyłka pokazuje, że naprawdę słuchałeś.}"
+    ]
+   },
+   "cs": {
+    "titre": "ŘEKNI TO {ZPÁTKY}",
+    "avant": [
+     "„Takže jde míň o práci a víc o to, že se cítíš zaseknutý?“",
+     "Řekni vlastními slovy, co řekli. Když se spleteš, opraví tě, a to je ještě lepší."
+    ],
+    "apres": [
+     "{I když se trochu spleteš, ukazuje to, že jsi opravdu poslouchal.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{ASK} ONE MORE",
+    "avant": [
+     "When they finish, don't change the subject.",
+     "Ask one more question about the same thing. “What was the hardest part?”"
+    ],
+    "apres": [
+     "{The second question is where people feel heard.}"
+    ]
+   },
+   "image": "images/compte/masques.jpg",
+   "de": {
+    "titre": "{FRAG} NOCH EINMAL",
+    "avant": [
+     "Wenn sie fertig sind, wechsle nicht das Thema.",
+     "Stell noch eine Frage zum selben Thema. „Was war das Schwerste daran?“"
+    ],
+    "apres": [
+     "{Bei der zweiten Frage fühlen sich Menschen gehört.}"
+    ]
+   },
+   "it": {
+    "titre": "{FAI} UNA DOMANDA IN PIÙ",
+    "avant": [
+     "Quando finiscono, non cambiare argomento.",
+     "Fai un'altra domanda sulla stessa cosa. “Qual è stata la parte più difficile?”"
+    ],
+    "apres": [
+     "{È alla seconda domanda che le persone si sentono ascoltate.}"
+    ]
+   },
+   "fr": {
+    "titre": "{POSE} UNE QUESTION DE PLUS",
+    "avant": [
+     "Quand ils ont fini, ne change pas de sujet.",
+     "Pose une autre question sur la même chose. « C'était quoi, le plus dur ? »"
+    ],
+    "apres": [
+     "{C'est à la deuxième question que les gens se sentent écoutés.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{PERGUNTE} MAIS UMA",
+    "avant": [
+     "Quando a pessoa terminar, não mude de assunto.",
+     "Faça mais uma pergunta sobre a mesma coisa. “Qual foi a parte mais difícil?”"
+    ],
+    "apres": [
+     "{É na segunda pergunta que as pessoas se sentem ouvidas.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{PREGUNTA} UNA MÁS",
+    "avant": [
+     "Cuando terminen, no cambies de tema.",
+     "Haz una pregunta más sobre lo mismo. “¿Qué fue lo más difícil?”"
+    ],
+    "apres": [
+     "{Es en la segunda pregunta donde la gente se siente escuchada.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZAPYTAJ} JESZCZE RAZ",
+    "avant": [
+     "Kiedy skończą, nie zmieniaj tematu.",
+     "Zadaj jeszcze jedno pytanie o to samo. „Co było najtrudniejsze?”"
+    ],
+    "apres": [
+     "{To przy drugim pytaniu ludzie czują się wysłuchani.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ZEPTEJ SE} JEŠTĚ JEDNOU",
+    "avant": [
+     "Když domluví, neměň téma.",
+     "Polož ještě jednu otázku ke stejné věci. „Co bylo nejtěžší?“"
+    ],
+    "apres": [
+     "{Až u druhé otázky mají lidi pocit, že je posloucháš.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{HAVE SOMETHING} TO GIVE BACK",
+    "avant": [
+     "Listening doesn't mean having nothing to say.",
+     "When it's your turn, bring something that connects: a fact, a story, a different way to see it."
+    ],
+    "apres": [
+     "Ten minutes on {Sophia} every morning, and I never run out of things to talk about.",
+     "{Heard first. Then something new.}"
+    ]
+   },
+   "de": {
+    "titre": "{HAB ETWAS,} DAS DU ZURÜCKGEBEN KANNST",
+    "avant": [
+     "Zuhören heißt nicht, nichts zu sagen zu haben.",
+     "Wenn du dran bist, bring etwas mit, das anknüpft: einen Fakt, eine Geschichte, eine andere Sicht."
+    ],
+    "apres": [
+     "Zehn Minuten auf {Sophia} jeden Morgen, und mir gehen nie die Gesprächsthemen aus.",
+     "{Erst zuhören. Dann etwas Neues.}"
+    ]
+   },
+   "it": {
+    "titre": "{ABBI QUALCOSA} DA RESTITUIRE",
+    "avant": [
+     "Ascoltare non vuol dire non avere niente da dire.",
+     "Quando tocca a te, porta qualcosa che si collega: un fatto, una storia, un altro modo di vederla."
+    ],
+    "apres": [
+     "Dieci minuti su {Sophia} ogni mattina, e non resto mai senza cose di cui parlare.",
+     "{Prima ascoltare. Poi qualcosa di nuovo.}"
+    ]
+   },
+   "fr": {
+    "titre": "{AIE QUELQUE CHOSE} À DONNER EN RETOUR",
+    "avant": [
+     "Écouter, ce n'est pas n'avoir rien à dire.",
+     "Quand c'est ton tour, apporte quelque chose qui fait le lien : un fait, une histoire, une autre façon de voir."
+    ],
+    "apres": [
+     "Dix minutes sur {Sophia} chaque matin, et je ne suis jamais à court de sujets.",
+     "{D'abord écouter. Ensuite, du neuf.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{TENHA ALGO} PRA DEVOLVER",
+    "avant": [
+     "Ouvir não significa não ter nada pra dizer.",
+     "Na sua vez, traga algo que conecte: um fato, uma história, outro jeito de ver."
+    ],
+    "apres": [
+     "Dez minutos no {Sophia} toda manhã, e nunca me faltam assuntos.",
+     "{Primeiro ouvir. Depois algo novo.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{TEN ALGO} QUE DAR DE VUELTA",
+    "avant": [
+     "Escuchar no significa no tener nada que decir.",
+     "Cuando te toque, trae algo que conecte: un dato, una historia, otra forma de verlo."
+    ],
+    "apres": [
+     "Diez minutos en {Sophia} cada mañana, y nunca me quedo sin temas de conversación.",
+     "{Primero escuchar. Luego algo nuevo.}"
+    ]
+   },
+   "pl": {
+    "titre": "{MIEJ COŚ,} CO MOŻESZ ODDAĆ",
+    "avant": [
+     "Słuchanie nie znaczy, że nie masz nic do powiedzenia.",
+     "Kiedy przyjdzie twoja kolej, wnieś coś, co się łączy: fakt, historię, inne spojrzenie."
+    ],
+    "apres": [
+     "Dziesięć minut w {Sophia} każdego ranka i nigdy nie brakuje mi tematów do rozmowy.",
+     "{Najpierw wysłuchać. Potem coś nowego.}"
+    ]
+   },
+   "cs": {
+    "titre": "{MĚJ CO} VRÁTIT",
+    "avant": [
+     "Poslouchat neznamená nemít co říct.",
+     "Když jsi na řadě, přines něco, co navazuje: fakt, příběh, jiný pohled."
+    ],
+    "apres": [
+     "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
+     "{Nejdřív poslouchat. Pak něco nového.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAVE THIS {FOR LATER}",
+    "avant": [
+     "Don't fix it.",
+     "Say it back.",
+     "Ask one more.",
+     "Then add something real."
+    ],
+    "apres": [
+     "{People don't remember your advice. They remember feeling understood.}"
+    ]
+   },
+   "image": "images/compte/colombes.jpg",
+   "de": {
+    "titre": "SPEICHER DAS {FÜR SPÄTER}",
+    "avant": [
+     "Reparier es nicht.",
+     "Sag es zurück.",
+     "Frag noch einmal.",
+     "Dann gib etwas Echtes dazu."
+    ],
+    "apres": [
+     "{Menschen erinnern sich nicht an deinen Rat. Sie erinnern sich daran, verstanden worden zu sein.}"
+    ]
+   },
+   "it": {
+    "titre": "SALVALO {PER DOPO}",
+    "avant": [
+     "Non aggiustare.",
+     "Ripetilo con parole tue.",
+     "Fai una domanda in più.",
+     "Poi aggiungi qualcosa di vero."
+    ],
+    "apres": [
+     "{Le persone non ricordano i tuoi consigli. Ricordano di essersi sentite capite.}"
+    ]
+   },
+   "fr": {
+    "titre": "GARDE ÇA {POUR PLUS TARD}",
+    "avant": [
+     "Ne répare pas.",
+     "Reformule.",
+     "Pose une question de plus.",
+     "Puis apporte quelque chose de vrai."
+    ],
+    "apres": [
+     "{Les gens ne se souviennent pas de tes conseils. Ils se souviennent de s'être sentis compris.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SALVA ISSO {PRA DEPOIS}",
+    "avant": [
+     "Não tente consertar.",
+     "Devolva com suas palavras.",
+     "Pergunte mais uma.",
+     "Depois traga algo real."
+    ],
+    "apres": [
+     "{As pessoas não lembram dos seus conselhos. Lembram de se sentir entendidas.}"
+    ]
+   },
+   "es-419": {
+    "titre": "GUARDA ESTO {PARA DESPUÉS}",
+    "avant": [
+     "No lo arregles.",
+     "Devuélvelo con tus palabras.",
+     "Pregunta una más.",
+     "Luego aporta algo real."
+    ],
+    "apres": [
+     "{La gente no recuerda tus consejos. Recuerda haberse sentido entendida.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPISZ TO {NA PÓŹNIEJ}",
+    "avant": [
+     "Nie naprawiaj.",
+     "Powtórz swoimi słowami.",
+     "Zapytaj jeszcze raz.",
+     "Potem dodaj coś prawdziwego."
+    ],
+    "apres": [
+     "{Ludzie nie pamiętają twoich rad. Pamiętają, że czuli się zrozumiani.}"
+    ]
+   },
+   "cs": {
+    "titre": "ULOŽ SI TO {NA POTOM}",
+    "avant": [
+     "Neopravuj to.",
+     "Řekni to zpátky.",
+     "Zeptej se ještě jednou.",
+     "Pak přidej něco skutečného."
+    ],
+    "apres": [
+     "{Lidi si nepamatují tvoje rady. Pamatují si, že se cítili pochopení.}"
+    ]
+   }
+  }
+ ]
+}

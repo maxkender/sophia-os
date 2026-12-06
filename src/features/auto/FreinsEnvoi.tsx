@@ -4,6 +4,7 @@ import { OctagonPause } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { localeDate } from "@/locales/localeDate";
 
@@ -57,7 +58,7 @@ export function FreinsEnvoi() {
             )}
           </div>
         ))}
-        {lever.error && <p className="text-destructive">{(lever.error as Error).message}</p>}
+        <ErreurChargement erreur={lever.error} />
       </CardContent>
     </Card>
   );

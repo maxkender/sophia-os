@@ -1,4 +1,4 @@
-import { lireParLots } from "../_shared/lots.ts";
+import { lireParLots, lireTout } from "../_shared/lots.ts";
 import {
   abregerPourJournal,
   aRenouveler,
@@ -35,7 +35,18 @@ import {
   urlAutorisation,
   urlRetour,
 } from "../_shared/upwork.ts";
-import { type MalgreStop, STOP_POSTEUR, stopDuContrat, typeUpworkPermisMalgreStop } from "../_shared/stop.ts";
+import {
+  type MalgreStop,
+  NE_PLUS_CONTACTER,
+  nePlusContacterContrat,
+  permisApresArret,
+  RELANCE_BLOQUEE,
+  relancesBloqueesContrat,
+  STOP_POSTEUR,
+  stopDuContrat,
+  typeUpworkPermisMalgreStop,
+} from "../_shared/stop.ts";
+import { prenomPourNote, texteAmiActif } from "../_shared/garde_relances.ts";
 import {
   type Annonce,
   bienvenueARattraper,
@@ -65,7 +76,22 @@ import {
 import { deduireTarif } from "../_shared/tarifs.ts";
 import { noteBonus } from "../_shared/bonus.ts";
 import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
+import { nicheDuPosteur } from "../_shared/niche_posteur.ts";
 import { type EtatParcours, lignesPointSoirRuul } from "../_shared/parcours_ruul.ts";
+import {
+  aFaire as etapeAFaire,
+  derniereEtape,
+  type EtapeInactif,
+  etapesEnEchec,
+  OBJET_FIN_INACTIF,
+  prevenirMax,
+  statutInactif,
+  TEXTE_FIN_INACTIF,
+  texteFinInactif,
+} from "../_shared/inactifs.ts";
+import { normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
+import { envoyerEmailSite, rendreEmailRuul } from "../_shared/ruul.ts";
+import { appelSlack, retirerDesCanaux } from "../_shared/slack_retrait.ts";
 import { avecLienMotDePasse, LIEN_APERCU, refusMotDePasseUpwork, refusPaiementUpwork } from "../_shared/lien_mot_de_passe.ts";
 import { noter429, passageDu } from "../_shared/frequences.ts";
 import { decoderHtml, derniersMessagesSalon } from "../_shared/contexte.ts";
@@ -109,8 +135,10 @@ import {
   type JalonUpwork,
   lireJalonsContrat,
   lireReglagesPaieApi,
+  nomJalonSemaine,
   PAYEES,
   type PlanPaiement,
+  planDecalage,
   planPaiement,
   type ReglagesPaieApi,
   refusMode,
@@ -121,15 +149,18 @@ import { ajouterJours, maintenantParis, semaineIso as semaineIsoDe } from "../_s
 import { assertRole, corsHeaders, json, messageErreur, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import { posteurExistantDeErreur } from "../_shared/contrat_unique.ts";
 import { automationEnPause, bloquer, noterBloquee, PAUSE } from "../_shared/pause.ts";
+import { generateTextFast } from "../_shared/gemini.ts";
 import { choisirCompte, COMPTE_SECOURS, type CompteDuJour, estCompteDeMax, lireCompte, UPWORK_USER_MAX } from "../_shared/upwork_comptes.ts";
 import { estLimiteUpwork } from "../_shared/garde_fous.ts";
 import { type PlanKill, planKill, texteKill } from "../_shared/kill_upwork.ts";
+import { ciblePlan, jalonPaye, type LignePlan as LignePlanPaie, ORDRE_GROUPES } from "../_shared/plan_paie.ts";
 import { planCompleterOffre, semainesDepuis } from "../_shared/offres.ts";
 
 type Supabase = ReturnType<typeof serviceClient>;
 
 /** 0684 : les raisons acceptées pour un message Upwork malgré un STOP. */
-const MOTIFS_MALGRE_STOP: unknown[] = ["confirmation_arret", "paie", "reponse", "manuel"];
+// 2/12 : « message_fin » (le message de fin ou l'explication d'une fermeture) passe aussi la liste « ne plus contacter ».
+const MOTIFS_MALGRE_STOP: unknown[] = ["confirmation_arret", "paie", "reponse", "manuel", "message_fin"];
 
 /** L'OS, où l'admin revient après avoir autorisé Upwork (src/features/recrutements/constantes.ts). */
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
@@ -282,11 +313,35 @@ Deno.serve(async (request) => {
         return json(await paiePayer(supabase, par, String(body.semaine ?? ""), body.ids));
       case "paie_auto":
         return json(await paieAuto(supabase, par));
-      case "paie_auto_lancer":
+      case "paie_auto_lancer": {
         if (body.confirmer !== true) return json({ ok: false, error: "confirmation manquante" }, 400);
-        return json(await paieAuto(supabase, par, { lancer: true }));
+        const paie = await paieAuto(supabase, par, { lancer: true });
+        // 21/11 (Max) : le clic du lundi envoie aussi les bonus de la semaine (parrainage, Comment Masters, questionnaire).
+        const bonus = await bonusAuto(supabase, par, ["parrainage", "comment_master", "questionnaire"], aujourdhuiParis())
+          .catch((e) => ({ ok: false, error: messageErreur(e) }));
+        return json({ ...paie, bonus });
+      }
+      case "bonus_auto":
+        // 21/11 (Max) : le bonus questionnaire Upwork part dès que le questionnaire est fini (cron horaire), seul type
+        // envoyé hors du clic du lundi.
+        return json(await bonusAuto(supabase, par, ["questionnaire"], null));
       case "paie_reconcilier":
         return json(await paieReconcilier(supabase, par));
+      case "rattrapage_executer":
+        // 19/11 (Max) : les lignes bloquées par le nom de la semaine des milestones : rien ne part sans son clic.
+        // 19/11 : aussi au nom de Max (valide_par) quand il l'a validé par écrit (appel serveur, secret du cron).
+        {
+          const validePar = par ?? (acces.userId === "cron" && typeof body.valide_par === "string" && /^[0-9a-f-]{36}$/.test(body.valide_par) ? body.valide_par : null);
+          if (body.confirmer !== true || !validePar) return json({ ok: false, error: "confirmation de Max manquante" }, 400);
+          return json(await rattrapageExecuter(supabase, validePar, String(body.semaine ?? ""), Array.isArray(body.ids) ? body.ids.map(String) : null));
+        }
+      case "jalons_aligner":
+        // 21/11 (Max) : dimanche soir, la semaine qui commence a son milestone au bon nom et au bon montant (via l'API,
+        // avant la paie du lundi). « simuler » : la liste seule, rien n'est modifié.
+        return json(await jalonsAligner(supabase, par, body.simuler === true, typeof body.lundi === "string" ? body.lundi : null));
+      case "decalages_appliquer":
+        // 19/11 (Max) : cohorte décalée : ses milestones à venir renommées (cron du lundi, après decalages_noter).
+        return json(await decalagesAppliquer(supabase, par, body.simuler === true));
       case "paie_question":
         return json(await paieQuestion(supabase, par, String(body.poster_id ?? ""), body.simuler === true));
       case "paie_simulation":
@@ -331,6 +386,13 @@ Deno.serve(async (request) => {
       case "bonus_parrainage_payer":
         // 0553 : le lundi (cron), les bonus de parrainage à payer, par bonus Upwork.
         return json(await bonusParrainagePayer(supabase, par));
+      case "plan_paie_lire":
+        // 23/11 (Max) : le plan de paie (Control > Paie) relu chez Upwork, ligne par ligne. Lecture seule.
+        return json(await planPaieLire(supabase, par, String(body.plan ?? "W47")));
+      case "plan_paie_executer":
+        // 23/11 (Max) : libérer / fermer / killer les lignes cochées du plan. Seulement au clic de Max (jamais le cron).
+        if (!par || acces.userId === "cron" || body.confirmer !== true) return json({ ok: false, error: "réservé au clic de l'admin" }, 403);
+        return json(await planPaieExecuter(supabase, par, String(body.plan ?? "W47"), Array.isArray(body.ids) ? body.ids.map(String) : []));
       case "bonus_envoyer":
         // 0564 : « Tout envoyer » sur la carte « Bonus de lundi » ; seulement au clic de Max (jamais le cron).
         if (!par) return json({ ok: false, error: "réservé au clic de l'admin" }, 403);
@@ -342,6 +404,13 @@ Deno.serve(async (request) => {
         return json(await repriseConversations(supabase, par));
       case "arrets":
         return json(await traiterArrets(supabase, par));
+      case "inactifs":
+        // 20/11 (Max) : les inactifs arrêtés automatiquement, le samedi (cron 19:07), reprise le dimanche ; « simuler » : rien n'est fait.
+        return json(await inactifsTraiter(supabase, par, {
+          reprise: body.reprise === true,
+          simuler: body.simuler === true,
+          jour: typeof body.jour === "string" && /^\d{4}-\d{2}-\d{2}$/.test(body.jour) ? body.jour : null,
+        }));
       case "arrets_verifier": {
         // 0464 : lundi 20 h et mardi 12 h (Paris) ; le passage se lit dans le jour.
         const jour = maintenantParis().isoJour;
@@ -1234,6 +1303,14 @@ async function chargerLignes(
     lireParLots(posteurs, "paie : comptes", (lot) => supabase.from("comptes").select("poster_id, pays").in("poster_id", lot).limit(900)),
   ]);
   const contratDe = new Map((profils ?? []).map((p) => [p.id as string, (p.upwork_contract_id as string | null) ?? null]));
+  // 19/11 (Max) : cohorte décalée (paie_decalages) : la milestone au nom de la semaine prévue compte pour la semaine due.
+  const decalages = await lireParLots(posteurs, "paie : décalages", (lot) =>
+    supabase.from("paie_decalages").select("poster_id, ecart_semaines, premiere_semaine").in("poster_id", lot).lte("premiere_semaine", semaine));
+  const decalageDe = new Map<string, { ecart: number }>();
+  for (const d of decalages ?? []) {
+    const ecart = Number(d.ecart_semaines ?? 0);
+    if (ecart > 0) decalageDe.set(String(d.poster_id), { ecart: Math.max(ecart, decalageDe.get(String(d.poster_id))?.ecart ?? 0) });
+  }
   // 0574 : les posteurs Ruul sont payés par le lot Ruul, jamais par l'API Upwork.
   const ruul = new Set((profils ?? []).filter((p) => p.canal_paie === "ruul").map((p) => p.id as string));
   const paysDe = new Map<string, (string | null)[]>();
@@ -1254,6 +1331,7 @@ async function chargerLignes(
     contrat_id: contratDe.get(brute.poster_id) ?? null,
     hors_upwork: ruul.has(brute.poster_id) || estHorsUpwork(contratDe.get(brute.poster_id) ?? null, paysDe.get(brute.poster_id) ?? []),
     nb_comptes: Number(brute.nb_comptes ?? 1),
+    decalage: decalageDe.get(brute.poster_id) ?? null,
     // deno-lint-ignore no-explicit-any
     moins6: (Array.isArray(brute.detail_comptes) ? brute.detail_comptes : []).filter((d: any) => d?.moins6 === true).length,
     // deno-lint-ignore no-explicit-any
@@ -1480,7 +1558,9 @@ async function profilsHorsUpwork(supabase: Supabase): Promise<string[]> {
   const { data: profils } = await supabase.from("profiles").select("id, prenom, nom").eq("is_active", true).is("upwork_contract_id", null);
   const ids = (profils ?? []).map((p) => p.id as string);
   if (!ids.length) return [];
-  const { data: comptes } = await supabase.from("comptes").select("poster_id, pays").in("poster_id", ids);
+  // 29/11 : par lots (585 profils hors contrat Upwork : un seul in() dépassait la borne de 400 et la simulation levait).
+  const comptes = await lireParLots<{ poster_id: string; pays: string | null }>(ids, "hors Upwork : comptes", (lot) =>
+    supabase.from("comptes").select("poster_id, pays").in("poster_id", lot));
   const paysDe = new Map<string, (string | null)[]>();
   for (const c of comptes ?? []) paysDe.set(String(c.poster_id), [...(paysDe.get(String(c.poster_id)) ?? []), (c.pays as string | null) ?? null]);
   return (profils ?? []).filter((p) => estHorsUpwork(null, paysDe.get(p.id as string) ?? []))
@@ -1676,8 +1756,23 @@ async function executerRenommage(supabase: Supabase, par: string | null, semaine
     par, action: "paie_renommer_jalon", query: MUTATION_EDITER_JALON, tenant, contrat: ligne.contrat_id, montant: 0,
     variables: { input: { id: rn.jalon_id, description: rn.vers } },
   });
-  const etapes = [{ etape: "renommer", jalon: rn.jalon_id, de: rn.de, vers: rn.vers, erreur: edite.erreur }];
+  const etapes: Record<string, unknown>[] = [{ etape: "renommer", jalon: rn.jalon_id, de: rn.de, vers: rn.vers, erreur: edite.erreur }];
   if (edite.erreur || !edite.data?.editMilestone) {
+    // 19/11 (Max) : Upwork refuse de renommer une milestone active (« active or rejected milestones can be edited only by
+    // contract milestone proposals ») : l'OS la compte pour la semaine suivante (paie_jalons_semaine), sans bloquer.
+    const suivante = ajouterJours(semaine, 7);
+    const { error: eFixe } = await supabase.from("paie_jalons_semaine").upsert({
+      jalon_id: rn.jalon_id, contrat_id: ligne.contrat_id, nom: rn.de, semaine: suivante,
+      raison: `0 post, gardé : milestone active comptée pour la semaine du ${suivante} (renommage refusé par Upwork)`, cree_par: par, annule_at: null,
+    });
+    if (!eFixe) {
+      etapes.push({ etape: "compter_semaine_suivante", jalon: rn.jalon_id, semaine: suivante, erreur: null });
+      await supabase.from("paie_paiements_api").update({
+        statut: "paye", financement: "renomme_os", erreur: null, etapes, plan, lignes: ligne.ids, updated_at: new Date().toISOString(),
+      }).eq("id", id);
+      await marquerLignes(supabase, ligne.ids, par, "suivante");
+      return { resultat: "paye", plan };
+    }
     const raison = `0 post, gardé : ${rn.de} à renommer en « ${rn.vers} » à la main (${edite.erreur ?? "réponse vide"})`;
     await supabase.from("paie_paiements_api").update({ statut: "a_verifier", erreur: raison, etapes, plan, lignes: ligne.ids, updated_at: new Date().toISOString() }).eq("id", id);
     await aFaire(supabase, {
@@ -1691,6 +1786,362 @@ async function executerRenommage(supabase: Supabase, par: string | null, semaine
   }).eq("id", id);
   await marquerLignes(supabase, ligne.ids, par, "suivante");
   return { resultat: "paye", plan };
+}
+
+// ---------------------------------------------------------------------------
+// 19/11 (Max) : paie bloquée par le nom de la semaine des milestones (cohortes décalées).
+// ---------------------------------------------------------------------------
+
+interface Rattrapage {
+  id: string;
+  semaine: string;
+  poster_id: string;
+  paie_semaine_id: string;
+  paiement_api_id: string | null;
+  contrat_id: string | null;
+  action: string;
+  jalon_id: string | null;
+  jalon_nom: string | null;
+  jalon_montant: number | null;
+  semaine_jalon: string | null;
+  du: number;
+  faits: number;
+  statut: string;
+  montant_paye: number | null;
+  message_statut: string | null;
+}
+
+/** « 9 Nov ». */
+function jourCourt(jour: string): string {
+  return new Date(`${jour}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+}
+
+/** Traduit un texte court anglais dans la langue du posteur (l'anglais si la traduction échoue). */
+async function traduireCourt(texte: string, langue: string | null, cache: Map<string, string>): Promise<string> {
+  const l = (langue ?? "en").toLowerCase();
+  if (!l || l.startsWith("en")) return texte;
+  const cle = `${l}:${texte}`;
+  const deja = cache.get(cle);
+  if (deja) return deja;
+  let sortie = texte;
+  try {
+    const r = (await generateTextFast(
+      `Translate this short message into the language whose ISO code is "${l}". Keep the amount and the "$" exactly as they are. ` +
+        `Same meaning, natural, friendly and short, nothing added. Reply with the translation only.\n\n${texte}`,
+    )).trim().replace(/^["«“]+|["»”]+$/g, "");
+    if (r && r.length < texte.length * 3 && /\d/.test(r)) sortie = r;
+  } catch { /* l'anglais */ }
+  cache.set(cle, sortie);
+  return sortie;
+}
+
+/**
+ * Les lignes approuvées par Max (paie_rattrapages) : approuver la milestone financée telle quelle (le moteur de paie,
+ * verrou et plafonds compris, jamais deux fois), marquer payée celle déjà payée à la main sur Upwork, ou garder la
+ * milestone pour la semaine suivante (0 post). Rien n'est financé. Puis le message au posteur (une fois).
+ * Reprenable : un nouveau clic reprend les lignes pas encore faites et les messages pas encore partis.
+ */
+async function rattrapageExecuter(supabase: Supabase, par: string, semaine: string, ids: string[] | null) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(semaine)) return { ok: false, error: "semaine invalide" };
+  if (await bloquer(supabase, { fonction: "upwork", action: "rattrapage_executer", cible: semaine })) return { ok: false, error: PAUSE };
+  const debut = Date.now();
+  let q = supabase.from("paie_rattrapages").select("*").eq("semaine", semaine).in("statut", ["propose", "fait"]);
+  if (ids?.length) q = q.in("id", ids);
+  const { data, error } = await q;
+  if (error) throw error;
+  const lignesR = (data ?? []) as Rattrapage[];
+  const r = await reglagesPaieApi(supabase);
+  const { lignes, tenantDe } = await chargerLignes(supabase, semaine);
+  await jetonValide(supabase, par);
+  const bilan: Record<string, unknown>[] = [];
+  const maj = (id: string, champs: Record<string, unknown>) =>
+    supabase.from("paie_rattrapages").update({ ...champs, maj_at: new Date().toISOString() }).eq("id", id);
+  const compter = (x: Rattrapage) =>
+    supabase.from("paie_jalons_semaine").upsert({
+      jalon_id: x.jalon_id, contrat_id: x.contrat_id, nom: x.jalon_nom, semaine: x.semaine_jalon ?? x.semaine,
+      raison: `rattrapage du ${x.semaine} (nom de semaine décalé), validé par Max`, cree_par: par, annule_at: null,
+    });
+  const liberer = (x: Rattrapage, raison: string) =>
+    x.paiement_api_id
+      ? supabase.from("paie_paiements_api").update({ statut: "libere", libere_par: par, libere_raison: raison, updated_at: new Date().toISOString() })
+        .eq("id", x.paiement_api_id).eq("statut", "a_verifier")
+      : Promise.resolve(null);
+
+  // 19/11 (Max) : plafonds du rattrapage : 60 $ par posteur et par semaine, 600 $ en tout (déjà payé compris).
+  const PLAFOND_LIGNE = 60;
+  const PLAFOND_TOTAL = 600;
+  const { data: dejaPayes } = await supabase.from("paie_rattrapages").select("montant_paye").eq("statut", "fait").in("action", ["approuver", "financer_main"]);
+  let totalPaye = ((dejaPayes ?? []) as { montant_paye: number | null }[]).reduce((t, y) => t + Number(y.montant_paye ?? 0), 0);
+  let plafondAtteint: string | null = null;
+  /** Une milestone déjà comptée ou approuvée pour une autre semaine : jamais réutilisée. */
+  const dejaUtilisee = async (x: Rattrapage): Promise<string | null> => {
+    if (!x.jalon_id) return null;
+    const cible = x.semaine_jalon ?? x.semaine;
+    const { data: fixe } = await supabase.from("paie_jalons_semaine").select("semaine").eq("jalon_id", x.jalon_id).is("annule_at", null).maybeSingle();
+    if (fixe && String(fixe.semaine) !== cible) return `${x.jalon_nom} déjà comptée pour la semaine du ${fixe.semaine}`;
+    const { data: api } = await supabase.from("paie_paiements_api").select("semaine").eq("jalon_approuve", x.jalon_id).in("statut", ["paye", "deja_payee"])
+      .neq("semaine", x.semaine).limit(1);
+    if (api?.length) return `${x.jalon_nom} déjà utilisée pour la semaine du ${api[0].semaine}`;
+    return null;
+  };
+
+  for (const x of lignesR.filter((y) => y.statut === "propose")) {
+    if (Date.now() - debut > 90_000) break;
+    const decide = { decide_par: par, decide_at: new Date().toISOString() };
+    try {
+      if (["approuver", "marquer_payee", "garder"].includes(x.action)) {
+        const reutilisee = await dejaUtilisee(x);
+        if (reutilisee) throw new Error(`${reutilisee} : rien n'est fait`);
+      }
+      if (x.action === "approuver" || x.action === "financer_main") {
+        const montant = Number(x.action === "approuver" ? (x.jalon_montant ?? x.du) : x.du);
+        if (!(montant > 0) || montant > PLAFOND_LIGNE) throw new Error(`montant ${montant} $ hors plafond (${PLAFOND_LIGNE} $ par posteur et par semaine) : rien n'est payé`);
+        if (totalPaye + montant > PLAFOND_TOTAL) {
+          plafondAtteint = `plafond de ${PLAFOND_TOTAL} $ atteint (${totalPaye} $ déjà payés) : arrêt, à demander à Max`;
+          break;
+        }
+        const { data: ps } = await supabase.from("paie_semaines").select("paye_at").eq("id", x.paie_semaine_id).maybeSingle();
+        // Semaine déjà cochée payée : seul le complément du 2e compte peut encore partir.
+        if (ps?.paye_at && x.action === "financer_main" && !(x.jalon_nom ?? "").includes("2nd acc")) {
+          throw new Error("semaine déjà cochée payée : rien n'est payé");
+        }
+      }
+      if (x.action === "financer_main") {
+        // Upwork ne finance pas par l'API sur ce compte (paiement à confirmer à la main) : paiement direct du montant
+        // exact (bonus « Give bonus », sendCustomPayment), marqué avant l'appel : jamais deux fois.
+        const montant = Number(x.du);
+        const contrat = x.contrat_id ?? "";
+        const { data: uc } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", contrat).maybeSingle();
+        if (!contrat || uc?.organisation_id !== ORG_VIK) throw new Error(`contrat ${contrat || "absent"} hors VIk Studios : rien n'est payé`);
+        await maj(x.id, { ...decide, statut: "erreur", resultat: "paiement envoyé à Upwork, réponse pas encore reçue (ne pas relancer sans vérifier)" });
+        const envoi = await ecrire(supabase, {
+          par, action: "paie_rattrapage_direct", query: MUTATION_BONUS, tenant: ORG_VIK, contrat, montant, compte: COMPTE,
+          variables: { input: { contractId: contrat, amount: montant, comment: `Weekly posting - week of ${jourCourt(x.semaine)}`, notes: `rattrapage ${x.id}`, type: "BONUS" } },
+        });
+        if (envoi.erreur) {
+          await maj(x.id, { statut: "erreur", resultat: `Upwork : ${envoi.erreur} (rien n'est payé)` });
+          bilan.push({ id: x.id, action: x.action, resultat: "erreur", raison: envoi.erreur });
+          continue;
+        }
+        const invoice = (envoi.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
+        totalPaye += montant;
+        const { data: lp } = await supabase.from("paie_semaines").select("id, paye_at").eq("id", x.paie_semaine_id).maybeSingle();
+        if (lp && !lp.paye_at) await marquerLignes(supabase, [x.paie_semaine_id], par, "paye");
+        if (x.paiement_api_id) {
+          await supabase.from("paie_paiements_api").update({
+            statut: "paye", montant_approuve: montant, financement: "bonus", erreur: `payée par paiement direct (rattrapage, facture ${invoice ?? "?"})`,
+            updated_at: new Date().toISOString(),
+          }).eq("id", x.paiement_api_id).eq("statut", "a_verifier");
+        }
+        await maj(x.id, { statut: "fait", resultat: `payée par paiement direct Upwork (${montant} $, facture ${invoice ?? "?"})`, montant_paye: montant });
+        bilan.push({ id: x.id, action: x.action, resultat: "fait", montant });
+        continue;
+      }
+      if (x.action === "garder") {
+        const { error: e } = await compter(x);
+        if (e) throw e;
+        await liberer(x, "0 post : milestone gardée pour la semaine suivante (rattrapage)");
+        await maj(x.id, { ...decide, statut: "fait", resultat: `${x.jalon_nom} comptée pour la semaine du ${x.semaine_jalon}` });
+        bilan.push({ id: x.id, action: x.action, resultat: "fait" });
+        continue;
+      }
+      if (x.action !== "approuver" && x.action !== "marquer_payee") continue;
+      const ligne = lignes.find((l) => l.ids.includes(x.paie_semaine_id));
+      if (!ligne || !ligne.contrat_id) throw new Error("ligne de paie introuvable");
+      const tenant = tenantDe.get(ligne.contrat_id) ?? null;
+      if (x.action === "marquer_payee") {
+        const relu = await relireJalons(supabase, par, ligne.contrat_id, tenant, "rattrapage_relire");
+        const j = relu.jalons?.find((y) => y.id === x.jalon_id);
+        if (!j || !PAYEES.includes(j.etat)) throw new Error(`${x.jalon_nom} n'est pas payée sur Upwork (${j?.etat ?? relu.erreur ?? "introuvable"}) : rien n'est marqué`);
+        const { error: e } = await compter(x);
+        if (e) throw e;
+        const montant = j.paye ?? j.depot ?? x.du;
+        if (x.paiement_api_id) {
+          await supabase.from("paie_paiements_api").update({
+            statut: "deja_payee", montant_approuve: montant, jalon_approuve: x.jalon_id, erreur: `${x.jalon_nom} payée à la main sur Upwork`,
+            updated_at: new Date().toISOString(),
+          }).eq("id", x.paiement_api_id).eq("statut", "a_verifier");
+        }
+        await marquerLignes(supabase, ligne.ids, par, "paye");
+        await maj(x.id, { ...decide, statut: "fait", resultat: `déjà payée sur Upwork (${x.jalon_nom}, ${montant} $) : marquée payée`, montant_paye: montant });
+        bilan.push({ id: x.id, action: x.action, resultat: "fait", montant });
+        continue;
+      }
+      // Approuver : la milestone compte pour la semaine due, puis le moteur de paie (verrou, plafonds, jamais deux fois).
+      const { error: e } = await compter(x);
+      if (e) throw e;
+      await liberer(x, "rattrapage approuvé par Max : nouvel essai");
+      const p = await planLigne(supabase, par, semaine, ligne, tenant, r);
+      if (p.plan.statut !== "pret" || p.plan.approuver?.jalon_id !== x.jalon_id) {
+        throw new Error(`plan inattendu : ${p.plan.statut}${p.plan.raison ? ` (${p.plan.raison})` : ""}${p.plan.approuver ? `, milestone ${p.plan.approuver.nom}` : ""} : rien n'est payé`);
+      }
+      // Rien n'est financé ici : la semaine suivante suit le circuit normal du lundi.
+      const plan = { ...p.plan, financer: null, total: Math.round(((p.plan.approuver?.montant ?? 0) + (p.plan.complement?.montant ?? 0)) * 100) / 100 };
+      const issue = await executer(supabase, par, semaine, { ...p, plan }, null);
+      if (issue.resultat !== "paye") throw new Error(`${issue.resultat}${issue.raison ? ` : ${issue.raison}` : ""}`);
+      totalPaye += plan.approuver!.montant;
+      await maj(x.id, { ...decide, statut: "fait", resultat: `payée : ${plan.approuver!.nom} approuvée (${plan.approuver!.montant} $)`, montant_paye: plan.approuver!.montant });
+      bilan.push({ id: x.id, action: x.action, resultat: "fait", montant: plan.approuver!.montant });
+    } catch (err) {
+      await maj(x.id, { ...decide, statut: "erreur", resultat: messageErreur(err) });
+      bilan.push({ id: x.id, action: x.action, resultat: "erreur", raison: messageErreur(err) });
+    }
+  }
+
+  // Le message au posteur, une fois, dans sa langue (payée, ou déjà payée à la main avec du retard).
+  const { data: faites } = await supabase.from("paie_rattrapages").select("*").eq("semaine", semaine).eq("statut", "fait")
+    .in("action", ["approuver", "financer_main", "marquer_payee"]).is("message_statut", null);
+  const cache = new Map<string, string>();
+  let messages = 0;
+  for (const x of (faites ?? []) as Rattrapage[]) {
+    if (Date.now() - debut > 120_000) break;
+    if (x.action === "marquer_payee") {
+      // Déjà payée à la main avant : pas de « payée maintenant, désolé du retard ».
+      await maj(x.id, { message_statut: "pas de message (déjà payée avant)" });
+      continue;
+    }
+    if (!(Number(x.montant_paye ?? 0) > 0) || x.faits <= 0) {
+      await maj(x.id, { message_statut: "pas de message (rien à payer)" });
+      continue;
+    }
+    const { data: c } = await supabase.from("comptes").select("pays").eq("poster_id", x.poster_id).order("created_at").limit(1).maybeSingle();
+    const langue = c?.pays ? (LANGUE_DU_PAYS[String(c.pays).toUpperCase()] ?? null) : null;
+    const texte = await traduireCourt(`Your week of ${jourCourt(semaine)} (${Number(x.montant_paye)} $) has been paid. Sorry for the delay!`, langue, cache);
+    const envoi = await messagePosteur(supabase, par, x.poster_id, texte, "paie");
+    await maj(x.id, { message_statut: envoi.ok ? "envoye" : `erreur : ${"error" in envoi ? envoi.error : "non envoyé"}`, message_at: envoi.ok ? new Date().toISOString() : null });
+    if (envoi.ok) messages++;
+  }
+  const reste = lignesR.filter((y) => y.statut === "propose" && ["approuver", "marquer_payee", "garder", "financer_main"].includes(y.action)).length -
+    bilan.length;
+  return {
+    ok: true, semaine, faits: bilan.filter((b) => b.resultat === "fait").length, erreurs: bilan.filter((b) => b.resultat === "erreur"), messages, reste,
+    total_paye: totalPaye, plafond: plafondAtteint, bilan,
+  };
+}
+
+/**
+ * Point 5 (Max, 19/11) : une cohorte décalée (paie_decalages, « prevu », noté cette semaine) : ses milestones
+ * à venir sont renommées sur Upwork (non financées) ou comptées pour leur nouvelle semaine (financées, qu'Upwork
+ * refuse de renommer). Le statut passe à « renomme » (ou « erreur » avec le détail). Hors mode « on » : simulation.
+ */
+async function decalagesAppliquer(supabase: Supabase, par: string | null, simulerDemande: boolean) {
+  const debut = Date.now();
+  const r = await reglagesPaieApi(supabase);
+  const simuler = simulerDemande || r.mode !== "on";
+  const p = maintenantParis();
+  const lundi = ajouterJours(p.jour, -(p.isoJour - 1));
+  const { data, error } = await supabase.from("paie_decalages").select("*").eq("statut", "prevu")
+    .gte("premiere_semaine", lundi).gte("cree_at", new Date(Date.now() - 8 * 86_400_000).toISOString()).not("contrat_id", "is", null);
+  if (error) throw error;
+  if (!simuler) await jetonValide(supabase, par);
+  const bilan: Record<string, unknown>[] = [];
+  for (const d of (data ?? []) as { poster_id: string; semaine_prevue: string; contrat_id: string; ecart_semaines: number }[]) {
+    if (Date.now() - debut > 200_000) break;
+    const { data: org } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", d.contrat_id).maybeSingle();
+    const tenant = (org?.organisation_id as string | null) ?? null;
+    if (!orgDeLOs(tenant)) {
+      bilan.push({ poster: d.poster_id, contrat: d.contrat_id, ignore: "contrat hors VIk Studios" });
+      continue;
+    }
+    const relu = await relireJalons(supabase, par, d.contrat_id, tenant, "decalage_relire");
+    if (!relu.jalons) {
+      bilan.push({ poster: d.poster_id, contrat: d.contrat_id, erreur: `milestones illisibles : ${relu.erreur}` });
+      continue;
+    }
+    const jalons = avecSemainesFixees(relu.jalons, await semainesFixees(supabase, [d.contrat_id]));
+    const plan = planDecalage(jalons, semaineIsoDe(d.semaine_prevue), Number(d.ecart_semaines), (n) => lundiDeSemaine(n));
+    if (simuler) {
+      bilan.push({ poster: d.poster_id, contrat: d.contrat_id, simulation: true, ...plan });
+      continue;
+    }
+    const erreurs: string[] = [];
+    for (const rn of plan.renommer) {
+      const edite = await ecrire(supabase, {
+        par, action: "decalage_renommer_jalon", query: MUTATION_EDITER_JALON, tenant, contrat: d.contrat_id, montant: 0,
+        variables: { input: { id: rn.jalon_id, description: rn.vers } },
+      });
+      if (edite.erreur || !edite.data?.editMilestone) erreurs.push(`${rn.de} → ${rn.vers} : ${edite.erreur ?? "réponse vide"}`);
+    }
+    for (const c of plan.compter) {
+      const { error: e } = await supabase.from("paie_jalons_semaine").upsert({
+        jalon_id: c.jalon_id, contrat_id: d.contrat_id, nom: c.nom, semaine: c.semaine,
+        raison: `cohorte décalée de ${d.ecart_semaines} semaine(s) : milestone financée comptée pour la semaine du ${c.semaine}`, cree_par: par, annule_at: null,
+      });
+      if (e) erreurs.push(`${c.nom} : ${e.message}`);
+    }
+    const detail = [
+      plan.renommer.length ? `renommées : ${plan.renommer.map((x) => `${x.de} → ${x.vers}`).join(", ")}` : null,
+      plan.compter.length ? `comptées : ${plan.compter.map((x) => `${x.nom} → ${x.semaine}`).join(", ")}` : null,
+      erreurs.length ? `erreurs : ${erreurs.join(" ; ")}` : null,
+    ].filter(Boolean).join(" · ") || "rien à renommer";
+    await supabase.from("paie_decalages").update({ statut: erreurs.length ? "erreur" : "renomme", detail, maj_at: new Date().toISOString() })
+      .eq("poster_id", d.poster_id).eq("semaine_prevue", d.semaine_prevue);
+    bilan.push({ poster: d.poster_id, contrat: d.contrat_id, renommees: plan.renommer.length, comptees: plan.compter.length, erreurs });
+  }
+  return { ok: true, simulation: simuler, decalages: (data ?? []).length, bilan };
+}
+
+/**
+ * 21/11 (Max) : « Chaque dimanche soir, l'OS vérifie chaque contrat actif : la semaine qui commence a son milestone, au
+ * bon nom et au bon montant. » Le calcul est celui de la paie du lundi (paie_alignement_attendu). Un milestone pas
+ * encore financé est corrigé via l'API (nom + montant) ; un milestone financé au mauvais montant n'est jamais modifié
+ * (Upwork refuse) : le complément part au paiement de la semaine. Pas de milestone : la paie du lundi le crée.
+ */
+async function jalonsAligner(supabase: Supabase, par: string | null, simulerDemande: boolean, lundiDemande: string | null) {
+  const debut = Date.now();
+  const r = await reglagesPaieApi(supabase);
+  const simuler = simulerDemande || r.mode !== "on";
+  const p = maintenantParis();
+  // Dimanche : la semaine qui commence demain. Un autre jour : le lundi qui suit.
+  const lundi = lundiDemande && /^\d{4}-\d{2}-\d{2}$/.test(lundiDemande) ? lundiDemande : ajouterJours(p.jour, 8 - p.isoJour);
+  const { data: attendus, error } = await supabase.rpc("paie_alignement_attendu", { p_lundi: lundi });
+  if (error) throw error;
+  type Attendu = { poster_id: string; prenom: string | null; contrat_id: string; organisation_id: string | null; action: string; comptes: number; montant: number };
+  const lignes = ((attendus ?? []) as Attendu[]).filter((a) => a.contrat_id && ["financer", "financer_normal", "financer_double"].includes(a.action) && Number(a.montant) > 0);
+  const caches = new Map<string, JalonUpwork[]>();
+  const contrats = lignes.map((l) => l.contrat_id);
+  for (let i = 0; i < contrats.length; i += 200) {
+    const { data } = await supabase.from("upwork_jalons").select("contrat_id, jalons").in("contrat_id", contrats.slice(i, i + 200));
+    for (const c of (data ?? []) as { contrat_id: string; jalons: JalonUpwork[] | null }[]) caches.set(c.contrat_id, c.jalons ?? []);
+  }
+  const n = semaineIsoDe(lundi);
+  const resultats: Record<string, unknown>[] = [];
+  let corriges = 0;
+  if (!simuler) await jetonValide(supabase, par);
+  for (const l of lignes) {
+    if (Date.now() - debut > 200_000) { resultats.push({ arret: "budget de temps atteint, reprise au prochain passage" }); break; }
+    const nom = nomJalonSemaine(lundi, Number(l.comptes) || 1);
+    const montant = Math.round(Number(l.montant) * 100) / 100;
+    const jalons = caches.get(l.contrat_id) ?? [];
+    const deLaSemaine = jalons.filter((j) => semaineDe(j) === n && !PAYEES.includes(j.etat));
+    const base = { poster: l.prenom ?? l.poster_id, poster_id: l.poster_id, contrat: l.contrat_id, attendu: { nom, montant } };
+    if (!deLaSemaine.length) { resultats.push({ ...base, action: "creer_lundi", detail: "pas encore de milestone : la paie du lundi le crée" }); continue; }
+    if (deLaSemaine.length > 1) { resultats.push({ ...base, action: "a_verifier", detail: `${deLaSemaine.length} milestones Week ${n}`, actuel: deLaSemaine.map((j) => ({ nom: j.nom, montant: j.depot, etat: j.etat })) }); continue; }
+    const j = deLaSemaine[0]!;
+    const bonMontant = j.depot !== null && Math.abs(j.depot - montant) < 0.009;
+    if (bonMontant && j.nom === nom) continue;
+    const actuel = { id: j.id, nom: j.nom, montant: j.depot, etat: j.etat };
+    if (j.etat !== "NotFunded") {
+      resultats.push({ ...base, actuel, action: bonMontant ? "nom_finance" : "complement_au_paiement",
+        detail: bonMontant ? "financé : Upwork ne le renomme pas, la paie le reconnaît par son numéro de semaine" : "financé à un autre montant : la différence part au paiement de la semaine (complément 2e compte)" });
+      continue;
+    }
+    if (simuler) { resultats.push({ ...base, actuel, action: bonMontant ? "renommer" : "renommer_et_montant", simulation: true }); continue; }
+    if (!orgDeLOs(l.organisation_id)) { resultats.push({ ...base, actuel, action: "ignore", detail: "contrat hors VIk Studios" }); continue; }
+    const edite = await ecrire(supabase, {
+      par, action: "aligner_jalon", query: MUTATION_EDITER_JALON, tenant: l.organisation_id, contrat: l.contrat_id, montant,
+      variables: { input: { id: j.id, description: nom, depositAmount: centimes(montant) } },
+    });
+    if (edite.erreur || !edite.data?.editMilestone) {
+      resultats.push({ ...base, actuel, action: "erreur", detail: edite.erreur ?? "réponse vide" });
+      await aFaire(supabase, { cle: `aligner:${lundi}:${l.contrat_id}`, titre: `Milestone Week ${n} de ${l.prenom ?? l.poster_id} pas corrigé`,
+        detail: `attendu « ${nom} » à ${montant} $ : ${edite.erreur ?? "réponse vide"}`, poster_id: l.poster_id, contrat_id: l.contrat_id, semaine: lundi });
+      continue;
+    }
+    corriges++;
+    resultats.push({ ...base, actuel, action: bonMontant ? "renomme" : "renomme_et_montant" });
+  }
+  return { ok: true, simulation: simuler, lundi, semaine: n, contrats: lignes.length, corriges, a_corriger: resultats.filter((x) => x.action !== "creer_lundi").length, resultats };
 }
 
 /** Payer depuis la liste (bouton) : le même moteur que la paie automatique, ligne par ligne. */
@@ -2642,6 +3093,17 @@ async function testerDroits(supabase: Supabase, par: string | null) {
 // ---------------------------------------------------------------------------
 
 /** Une ÉCRITURE GraphQL : un seul essai, journalisée, jamais relancée. */
+/** 21/11 : le refus d'une écriture Upwork pour un posteur payé par Ruul. */
+const POSTEUR_RUUL = "posteur Ruul : jamais de contrat, de milestone ni de message Upwork";
+
+/** Le contrat n'appartient-il qu'à des posteurs RUUL (au moins un, aucun posteur Upwork) ? */
+async function contratDePosteurRuul(supabase: Supabase, contrat: string | null | undefined): Promise<boolean> {
+  if (!contrat) return false;
+  const { data, error } = await supabase.from("profiles").select("canal_paie").eq("upwork_contract_id", contrat);
+  if (error || !data?.length) return false;
+  return data.every((p) => p.canal_paie === "ruul");
+}
+
 async function ecrire(
   supabase: Supabase,
   o: {
@@ -2659,6 +3121,12 @@ async function ecrire(
 ): Promise<{ data: any; erreur: string | null }> {
   // Prompt 22 : le grand interrupteur passe avant tout (rien n'est écrit sur Upwork).
   if (await bloquer(supabase, { fonction: "upwork", action: o.action, cible: o.contrat })) return { data: null, erreur: PAUSE };
+  // 21/11 (Max) : une plateforme par posteur ; un posteur RUUL n'a jamais de contrat, de milestone ni de message Upwork.
+  if (await contratDePosteurRuul(supabase, o.contrat)) {
+    await noter(supabase, { par: o.par, action: o.action, contrat: o.contrat, montant: o.montant ?? null,
+      requete: { refuse: "posteur Ruul" }, reponse: null, erreur: POSTEUR_RUUL, statut: null, duree: 0 });
+    return { data: null, erreur: POSTEUR_RUUL };
+  }
   const jeton = await jetonValide(supabase, o.par, o.compte);
   const debut = Date.now();
   let statut: number | null = null;
@@ -2748,7 +3216,7 @@ async function bonusParrainagePayer(supabase: Supabase, par: string | null) {
     const { data: filleul } = await supabase.from("profiles").select("prenom").eq("id", b.recrue_id).maybeSingle();
     // Marquée avant l'envoi : une erreur réseau ne renvoie jamais un second bonus.
     await supabase.from("bonus").update({ envoi_at: new Date().toISOString() }).eq("id", b.id);
-    const comment = `Referral bonus: thank you for bringing ${String(filleul?.prenom ?? "your friend").trim() || "your friend"} to the team!`;
+    const comment = `Referral bonus: thank you for bringing ${prenomPourNote(filleul?.prenom as string | null | undefined)} to the team!`;
     const r = await ecrire(supabase, {
       par, action: "bonus_parrainage", query: MUTATION_BONUS, tenant: ORG_VIK, contrat, montant, compte: COMPTE,
       variables: { input: { contractId: contrat, amount: montant, comment, notes: `parrainage ${b.referral_id}`, type: "BONUS" } },
@@ -2756,12 +3224,204 @@ async function bonusParrainagePayer(supabase: Supabase, par: string | null) {
     if (r.erreur) { await echec(`Upwork : ${r.erreur}`); continue; }
     const invoice = (r.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
     await supabase.from("bonus").update({ statut: "paye", paye_at: new Date().toISOString(), upwork_invoice: invoice, erreur: null }).eq("id", b.id);
-    // 0561 : le parrain est prévenu (un message, après le paiement).
-    const prenomFilleul = String((filleul as { prenom?: string } | null)?.prenom ?? "").trim() || "your friend";
-    await messagePosteur(supabase, par, String(b.poster_id), `Your friend ${prenomFilleul} is now active, +$10 bonus this Monday 🎉`, "parrainage");
-    resultats.push({ bonus: b.id, ok: true, invoice });
+    // 0561 : le parrain est prévenu (un message, après le paiement). 0913 : seulement si l'ami est encore actif à cet
+    // instant (pas désactivé, pas de contrat terminé, pas de STOP) ; le prénom sans possessif (« Antonio's »).
+    const ami = await annonceAmiActive(supabase, b.recrue_id as string | null);
+    if (ami.annoncer) {
+      await messagePosteur(supabase, par, String(b.poster_id), texteAmiActif((filleul as { prenom?: string } | null)?.prenom, montant), "parrainage");
+    }
+    resultats.push({ bonus: b.id, ok: true, invoice, ...(ami.annoncer ? {} : { message: `pas annoncé : ${ami.raison}` }) });
   }
   return { ok: true, payes: resultats.filter((x) => x.ok).length, resultats };
+}
+
+// ---------------------------------------------------------------------------
+// 23/11 (Max) : le plan de paie d'une semaine (Control > Paie, carte « Plan W47 »). Chaque jalon est reconnu par son
+// NUMÉRO ; on libère toujours avant de fermer ou de killer ; rien ne part sans le clic de Max ; jamais deux fois.
+// ---------------------------------------------------------------------------
+
+interface LigneDuPlan {
+  id: string;
+  groupe: LignePlanPaie["groupe"];
+  posteur: string;
+  poster_id: string | null;
+  contrat_id: string;
+  jalon_id: string | null;
+  semaine: string;
+  fermer: boolean;
+  jamais_fermer: boolean;
+  note: string | null;
+  statut: string;
+  resultat: string | null;
+  jalon_libere: string | null;
+  montant: number | null;
+  envoi_at: string | null;
+}
+
+async function lignesDuPlan(supabase: Supabase, plan: string): Promise<LigneDuPlan[]> {
+  const { data, error } = await supabase.from("paie_plan_lignes").select("*").eq("plan", plan);
+  if (error) throw new Error(`plan : ${error.message}`);
+  return (data ?? []) as LigneDuPlan[];
+}
+
+async function tenantDe(supabase: Supabase, contrat: string): Promise<string | null> {
+  const { data } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", contrat).maybeSingle();
+  return (data?.organisation_id as string | null) ?? null;
+}
+
+async function fichesDuContrat(supabase: Supabase, contrat: string): Promise<string[]> {
+  const { data } = await supabase.from("profiles").select("id").eq("upwork_contract_id", contrat);
+  return (data ?? []).map((x) => String(x.id));
+}
+
+/** La semaine du plan est-elle payée pour ce contrat (toutes ses fiches) ? Dû 0 $ compte comme payé. */
+async function semainePlanPayee(supabase: Supabase, contrat: string, semaine: string): Promise<{ payee: boolean; du: number }> {
+  const ids = await fichesDuContrat(supabase, contrat);
+  if (!ids.length) return { payee: false, du: 0 };
+  const { data: ps } = await supabase.from("paie_semaines").select("montant, montant_corrige, paye_at, exclu").in("poster_id", ids).eq("semaine", semaine);
+  const lignes = (ps ?? []).filter((x) => !x.exclu);
+  const du = (x: { montant: unknown; montant_corrige: unknown }) => Number(x.montant_corrige ?? x.montant ?? 0);
+  const restant = lignes.filter((x) => !x.paye_at).reduce((n, x) => n + du(x), 0);
+  return { payee: restant <= 0.009, du: Math.round(restant * 100) / 100 };
+}
+
+async function planPaieLire(supabase: Supabase, par: string | null, plan: string) {
+  const lignes = await lignesDuPlan(supabase, plan);
+  const sortie: Record<string, unknown>[] = [];
+  for (const l of lignes) {
+    if (l.groupe === "kill") {
+      sortie.push({ ...l, semaine_payee: await semainePlanPayee(supabase, l.contrat_id, l.semaine) });
+      continue;
+    }
+    if (l.groupe === "bloque" || l.statut === "libere" || l.statut === "ferme") {
+      sortie.push({ ...l, etat: l.groupe === "bloque" ? "bloque" : "fait" });
+      continue;
+    }
+    const tenant = await tenantDe(supabase, l.contrat_id);
+    if (tenant !== ORG_VIK) {
+      sortie.push({ ...l, etat: "a_voir", raison: "contrat hors VIk Studios ou non lu" });
+      continue;
+    }
+    // Toujours relu chez Upwork (jamais le cache) : le cache peut dater de plusieurs jours.
+    const lu = await relireJalons(supabase, par, l.contrat_id, tenant, "plan_paie_lire");
+    if (!lu.jalons) {
+      sortie.push({ ...l, etat: "a_voir", raison: `jalons illisibles : ${lu.erreur}` });
+      continue;
+    }
+    const c = ciblePlan(l, lu.jalons);
+    sortie.push(c.ok
+      ? { ...l, etat: "pret", jalon: { id: c.jalon.id, nom: c.jalon.nom, etat: c.jalon.etat, montant: c.jalon.depot } }
+      : { ...l, etat: c.etat, raison: c.raison });
+  }
+  return { ok: true, plan, lignes: sortie };
+}
+
+async function planPaieExecuter(supabase: Supabase, par: string, plan: string, ids: string[]) {
+  if (await bloquer(supabase, { fonction: "upwork", action: "plan_paie_executer", cible: plan })) return { ok: false, error: PAUSE };
+  if (!ids.length || ids.length > 60) return { ok: false, error: "1 à 60 lignes" };
+  const expediteur = await verifierExpediteur(supabase);
+  if (expediteur) return { ok: false, error: expediteur };
+  const choisies = (await lignesDuPlan(supabase, plan)).filter((l) => ids.includes(l.id))
+    .sort((a, b) => ORDRE_GROUPES.indexOf(a.groupe) - ORDRE_GROUPES.indexOf(b.groupe));
+  const resultats: Record<string, unknown>[] = [];
+  const noter = async (l: LigneDuPlan, maj: Record<string, unknown>) => {
+    await supabase.from("paie_plan_lignes").update(maj).eq("id", l.id);
+    resultats.push({ id: l.id, posteur: l.posteur, groupe: l.groupe, ...maj });
+  };
+  const maintenant = () => new Date().toISOString();
+  for (const l of choisies) {
+    if (l.groupe === "bloque") {
+      resultats.push({ id: l.id, posteur: l.posteur, statut: "bloque", resultat: "bloqué : décision de Max" });
+      continue;
+    }
+    const tenant = await tenantDe(supabase, l.contrat_id);
+    if (tenant !== ORG_VIK) {
+      await noter(l, { statut: "erreur", resultat: "contrat hors VIk Studios : jamais touché" });
+      continue;
+    }
+
+    if (l.groupe === "kill") {
+      const posters = await fichesDuContrat(supabase, l.contrat_id);
+      for (const pid of posters) {
+        await supabase.rpc("plan_kill_desactiver", { p_poster: pid, p_motif: `Kill ${plan} : n'a pas posté (consigne de Max)` });
+      }
+      // Toujours payer avant de fermer : la semaine du plan relue maintenant ; sinon le kill attend (contrat ouvert).
+      const s = await semainePlanPayee(supabase, l.contrat_id, l.semaine);
+      if (!s.payee) {
+        await noter(l, { statut: "kille", resultat: `désactivé ; contrat laissé ouvert : semaine du ${l.semaine} pas encore payée (${s.du} $)`, fait_at: maintenant(), fait_par: par });
+        continue;
+      }
+      const info = await infoKill(supabase, par, l.contrat_id, posters, null);
+      const r = info.plan.decision === "fermer" ? await fermerKill(supabase, par, info) : { ferme: false, rendu: null, erreur: info.plan.raison };
+      if (r.ferme) for (const pid of posters) await noterFinKill(supabase, pid);
+      await noter(l, {
+        statut: r.ferme || info.plan.decision === "deja_ferme" ? "kille_ferme" : "kille",
+        resultat: texteKill({ desactive: true, contrat: l.contrat_id, plan: info.plan, ferme: r.ferme, rendu: r.rendu, erreur: r.erreur, case_cochee: true }),
+        fait_at: maintenant(),
+        fait_par: par,
+      });
+      continue;
+    }
+
+    // Libérer : jalon relu par son numéro (ou le seul financé, pour Grok), marqué avant l'appel, jamais deux fois.
+    let jalonLibere = l.statut === "libere" ? l.jalon_libere : null;
+    if (!jalonLibere) {
+      if (l.envoi_at) {
+        resultats.push({ id: l.id, posteur: l.posteur, statut: l.statut, resultat: "déjà tenté : à vérifier à la main sur Upwork" });
+        continue;
+      }
+      const lu = await relireJalons(supabase, par, l.contrat_id, tenant, "plan_paie_relire");
+      if (!lu.jalons) {
+        await noter(l, { statut: "erreur", resultat: `jalons illisibles : ${lu.erreur}` });
+        continue;
+      }
+      const c = ciblePlan(l, lu.jalons);
+      if (!c.ok) {
+        await noter(l, { statut: c.etat === "deja_paye" ? "deja_paye" : "a_faire", resultat: c.raison });
+        continue;
+      }
+      const { data: marque } = await supabase.from("paie_plan_lignes").update({ envoi_at: maintenant(), statut: "en_cours", jalon_libere: c.jalon.id })
+        .eq("id", l.id).is("envoi_at", null).select("id");
+      if (!marque?.length) {
+        resultats.push({ id: l.id, posteur: l.posteur, resultat: "déjà en cours" });
+        continue;
+      }
+      const montant = c.jalon.depot as number;
+      const ap = await ecrire(supabase, {
+        par, action: "plan_paie_liberer", query: MUTATION_APPROUVER, tenant, contrat: l.contrat_id, montant,
+        variables: { input: { id: c.jalon.id, paidAmount: centimes(montant), paymentComment: c.jalon.nom || "Weekly posting" } },
+      });
+      if (ap.erreur || !ap.data?.approveMilestone) {
+        await noter(l, { statut: "erreur", resultat: `approbation : ${ap.erreur ?? "réponse vide"}` });
+        continue;
+      }
+      const apres = await relireJalons(supabase, par, l.contrat_id, tenant, "plan_paie_confirmer");
+      if (!jalonPaye(apres.jalons, c.jalon.id)) {
+        await noter(l, { statut: "erreur", resultat: "approuvé, mais pas encore lu « payé » chez Upwork : à vérifier", montant });
+        continue;
+      }
+      jalonLibere = c.jalon.id;
+      const pids = await fichesDuContrat(supabase, l.contrat_id);
+      if (pids.length) {
+        await supabase.from("paie_semaines").update({ paye_at: maintenant(), paye_par: par }).in("poster_id", pids).eq("semaine", l.semaine).is("paye_at", null);
+      }
+      await noter(l, { statut: "libere", resultat: `jalon #${c.jalon.id} (${c.jalon.nom}) libéré : ${montant} $`, montant, fait_at: maintenant(), fait_par: par });
+    }
+    // Fermer seulement après le paiement confirmé, et jamais un contrat que Max garde ouvert (Paganelli, Galacz).
+    if (l.fermer && !l.jamais_fermer && jalonLibere) {
+      const fe = await ecrire(supabase, {
+        par, action: "plan_paie_fermer", query: MUTATION_FERMER_CONTRAT, tenant, contrat: l.contrat_id,
+        variables: { contractId: l.contrat_id, input: { reasonRef: await raisonFin(supabase) } },
+      });
+      const ok = !fe.erreur && fe.data?.endContractByClient?.success === true;
+      if (ok) for (const pid of await fichesDuContrat(supabase, l.contrat_id)) await noterFinKill(supabase, pid);
+      await noter(l, {
+        statut: ok ? "ferme" : "libere",
+        resultat: ok ? `jalon #${jalonLibere} libéré puis contrat ${l.contrat_id} fermé` : `libéré ; fermeture : ${fe.erreur ?? "non confirmée par Upwork"}`,
+      });
+    }
+  }
+  return { ok: true, plan, faits: resultats.length, resultats };
 }
 
 /**
@@ -2800,7 +3460,7 @@ async function bonusEnvoyer(supabase: Supabase, par: string, lundi: string) {
       const { data: f } = await supabase.from("profiles").select("prenom").eq("id", b.recrue_id).maybeSingle();
       prenomFilleul = (f?.prenom as string | null) ?? null;
     }
-    const comment = noteBonus({ type: String(b.type), quantite: b.quantite, periode_fin: b.periode_fin, raison: b.raison, prenom_filleul: prenomFilleul });
+    const comment = noteBonus({ type: String(b.type), quantite: b.quantite, periode_fin: b.periode_fin, raison: b.raison, prenom_filleul: prenomFilleul === null ? null : prenomPourNote(prenomFilleul) });
     // Marquée (validée par Max, envoi commencé) avant l'appel : jamais deux fois.
     const maintenant = new Date().toISOString();
     await supabase.from("bonus").update({ envoi_at: maintenant, valide_at: maintenant, valide_par: par }).eq("id", b.id);
@@ -2812,10 +3472,69 @@ async function bonusEnvoyer(supabase: Supabase, par: string, lundi: string) {
     const invoice = (r.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
     await supabase.from("bonus").update({ statut: "paye", paye_at: new Date().toISOString(), paye_par: par, upwork_invoice: invoice, erreur: null }).eq("id", b.id);
     if (b.type === "parrainage") {
-      const prenom = String(prenomFilleul ?? "").trim() || "your friend";
-      await messagePosteur(supabase, par, String(b.poster_id), `Your friend ${prenom} is now active, +$${montant} bonus this Monday 🎉`, "parrainage");
+      // 0913 : annoncé seulement si l'ami est encore actif maintenant ; prénom propre.
+      const ami = await annonceAmiActive(supabase, b.recrue_id as string | null);
+      if (ami.annoncer) await messagePosteur(supabase, par, String(b.poster_id), texteAmiActif(prenomFilleul, montant), "parrainage");
     }
     resultats.push({ bonus: b.id, ok: true, invoice });
+  }
+  return { ok: true, payes: resultats.filter((x) => x.ok).length, echecs: resultats.filter((x) => !x.ok).length, resultats };
+}
+
+/**
+ * 21/11 (Max) : les bonus qui partent seuls, par bonus Upwork (sendCustomPayment) sur le contrat du posteur, VIk Studios
+ * seulement, jamais avant le test validé, jamais deux fois (marqué avant l'envoi). `lundiMax` : seulement les bonus de
+ * ce lundi ou d'avant (la paie du lundi) ; null : tous (le questionnaire, dès qu'il est fini). Plafond : base de la
+ * dernière semaine + bonus au-dessus de paie_plafond_ligne (60 $) → à vérifier, rien ne part.
+ */
+async function bonusAuto(supabase: Supabase, par: string | null, types: string[], lundiMax: string | null) {
+  const { data: tests } = await supabase.from("upwork_bonus_tests").select("id").eq("statut", "envoye").not("valide_at", "is", null).limit(1);
+  if (!tests?.length) return { ok: true, payes: 0, raison: "test du bonus pas encore validé : rien ne part" };
+  const expediteur = await verifierExpediteur(supabase);
+  if (expediteur) return { ok: false, error: expediteur };
+  const r = await reglagesPaieApi(supabase);
+  let req = supabase.from("bonus").select("id, poster_id, recrue_id, type, montant, quantite, periode_fin, raison, lundi_bonus")
+    .in("type", types).in("statut", ["a_valider", "a_payer"]).eq("canal_paie", "upwork").is("envoi_at", null).gt("montant", 0).limit(60);
+  if (lundiMax) req = req.lte("lundi_bonus", lundiMax);
+  const { data: lignes, error } = await req;
+  if (error) return { ok: false, error: error.message };
+  const resultats: Record<string, unknown>[] = [];
+  for (const b of lignes ?? []) {
+    const montant = Number(b.montant);
+    const echec = async (erreur: string, verifier = false) => {
+      await supabase.from("bonus").update({ erreur, ...(verifier ? { a_verifier: true } : {}) }).eq("id", b.id);
+      await aFaire(supabase, { cle: `bonus:${b.id}`, type: "paie", titre: `Bonus ${b.type} ${montant} $ pas envoyé`, detail: erreur, poster_id: b.poster_id });
+      resultats.push({ bonus: b.id, ok: false, erreur });
+    };
+    if (!(montant > 0 && montant <= 50)) { await echec(`montant ${montant} $ hors limites`, true); continue; }
+    const { data: base } = await supabase.from("paie_semaines").select("montant, montant_corrige").eq("poster_id", b.poster_id)
+      .order("semaine", { ascending: false }).limit(1).maybeSingle();
+    const baseSemaine = Number(base?.montant_corrige ?? base?.montant ?? 0);
+    if (r.plafond_ligne > 0 && baseSemaine + montant > r.plafond_ligne + 0.009) {
+      await echec(`base ${baseSemaine} $ + bonus ${montant} $ au-dessus du plafond (${r.plafond_ligne} $) : à vérifier`, true);
+      continue;
+    }
+    const { data: pr } = await supabase.from("profiles").select("upwork_contract_id").eq("id", b.poster_id).maybeSingle();
+    const contrat = String(pr?.upwork_contract_id ?? "");
+    if (!contrat) { await echec("pas de contrat Upwork relié"); continue; }
+    const { data: uc } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", contrat).maybeSingle();
+    if (uc?.organisation_id !== ORG_VIK) { await echec(`contrat ${contrat} hors VIk Studios`); continue; }
+    let prenomFilleul: string | null = null;
+    if (b.type === "parrainage" && b.recrue_id) {
+      const { data: f } = await supabase.from("profiles").select("prenom").eq("id", b.recrue_id).maybeSingle();
+      prenomFilleul = (f?.prenom as string | null) ?? null;
+    }
+    const comment = noteBonus({ type: String(b.type), quantite: b.quantite, periode_fin: b.periode_fin, raison: b.raison, prenom_filleul: prenomFilleul });
+    const maintenant = new Date().toISOString();
+    await supabase.from("bonus").update({ envoi_at: maintenant, valide_at: maintenant, valide_par: par }).eq("id", b.id);
+    const envoi = await ecrire(supabase, {
+      par, action: `bonus_${b.type}`, query: MUTATION_BONUS, tenant: ORG_VIK, contrat, montant, compte: COMPTE,
+      variables: { input: { contractId: contrat, amount: montant, comment, notes: `bonus ${b.id}`, type: "BONUS" } },
+    });
+    if (envoi.erreur) { await echec(`Upwork : ${envoi.erreur}`); continue; }
+    const invoice = (envoi.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
+    await supabase.from("bonus").update({ statut: "paye", paye_at: new Date().toISOString(), paye_par: par, upwork_invoice: invoice, erreur: null }).eq("id", b.id);
+    resultats.push({ bonus: b.id, type: b.type, ok: true, invoice });
   }
   return { ok: true, payes: resultats.filter((x) => x.ok).length, echecs: resultats.filter((x) => !x.ok).length, resultats };
 }
@@ -2859,6 +3578,21 @@ async function bonusTest(supabase: Supabase, par: string | null, id: string) {
 }
 
 /**
+ * 0913 (2/12) : « Your friend X is now active » ne part que si l'ami est encore actif au moment de l'envoi (un ami
+ * dont le contrat a été terminé la veille ne l'est plus). Le bonus, lui, est payé comme avant.
+ */
+async function annonceAmiActive(supabase: Supabase, amiId: string | null): Promise<{ annoncer: boolean; raison: string | null }> {
+  if (!amiId) return { annoncer: false, raison: "ami inconnu" };
+  const { data, error } = await supabase.rpc("relances_bloquees", { p_poster: amiId });
+  if (error) {
+    // Avant la migration 0913 : au moins le profil actif.
+    const { data: p } = await supabase.from("profiles").select("is_active").eq("id", amiId).maybeSingle();
+    return p?.is_active ? { annoncer: true, raison: null } : { annoncer: false, raison: "ami désactivé (ou illisible)" };
+  }
+  return typeof data === "string" && data ? { annoncer: false, raison: `ami plus actif : ${data}` } : { annoncer: true, raison: null };
+}
+
+/**
  * « Send on Upwork » (page Pipeline, Relances) : le texte, dans la conversation
  * du contrat du posteur, une fois, puis noté dans `nudges` (canal upwork, à la
  * main) : il apparaît dans l'historique et compte comme une relance.
@@ -2870,8 +3604,12 @@ async function messagePosteur(supabase: Supabase, par: string | null, posterId: 
   if (!contrat) return { ok: false, error: "contrat Upwork non relié à ce posteur" };
   // 0684 : confirmation d'arrêt, paie ou message tapé à la main : permis malgré un STOP ; le reste non.
   const manuel = !!par && par !== "cron";
-  const envoi = await envoyerMessage(supabase, par, contrat, texte.trim(),
-    typeUpworkPermisMalgreStop(type, manuel) ? { malgreStop: String(type ?? "").includes("stop") ? "confirmation_arret" : type === "paie" ? "paie" : "manuel" } : {});
+  // 0913 : une réponse du support (« support_reponse »…) n'est pas une relance : pas de garde relances_bloquees.
+  const reponse = typeof type === "string" && type.includes("reponse");
+  const envoi = await envoyerMessage(supabase, par, contrat, texte.trim(), {
+    ...(typeUpworkPermisMalgreStop(type, manuel) ? { malgreStop: String(type ?? "").includes("stop") ? "confirmation_arret" : type === "paie" ? "paie" : "manuel" } as const : {}),
+    ...(reponse ? { reponse: true } : {}),
+  });
   if (!envoi.ok) return envoi;
   await supabase.from("nudges").insert({
     poster_id: posterId,
@@ -2917,11 +3655,19 @@ async function envoyerMessage(
   par: string | null,
   contratId: string,
   texte: string,
-  o: { prioritaire?: boolean; exclure?: string[]; forcer?: string; malgreStop?: MalgreStop } = {},
+  o: { prioritaire?: boolean; exclure?: string[]; forcer?: string; malgreStop?: MalgreStop; reponse?: boolean } = {},
 ): Promise<{ ok: boolean; error?: string; budget?: boolean; reporter?: boolean; story_id?: string; compte?: string; stop?: boolean }> {
   if (!contratId || !texte.trim()) return { ok: false, error: "contrat_id et texte requis" };
   // 0684 : un posteur qui a dit STOP ne reçoit plus rien sur Upwork, sauf les exceptions nommées.
   if (!o.malgreStop && await stopDuContrat(supabase, contratId)) return { ok: false, error: STOP_POSTEUR, stop: true };
+  // 0797 : un posteur arrêté (liste « ne plus contacter ») : plus rien sur Upwork, sauf le message de fin.
+  if (!permisApresArret(o.malgreStop) && await nePlusContacterContrat(supabase, contratId)) return { ok: false, error: NE_PLUS_CONTACTER, stop: true };
+  // 0913 (2/12) : un envoi automatique (ni réponse, ni paie, ni confirmation d'arrêt, ni message à la main, ni message
+  // de fin) ne part pas à un posteur désactivé, au contrat terminé, avec un STOP ouvert ou sans accès au dashboard.
+  if (!o.malgreStop && !o.reponse) {
+    const bloque = await relancesBloqueesContrat(supabase, contratId);
+    if (bloque) return { ok: false, error: `${RELANCE_BLOQUEE} : ${bloque}`, stop: true };
+  }
   // 1/11 : jamais de mot de passe sur Upwork, quel que soit le message.
   const refus = refusMotDePasseUpwork(texte);
   if (refus) return { ok: false, error: refus };
@@ -2970,9 +3716,19 @@ async function envoyerMessage(
       });
     }
     if (relais) return await envoyerMessage(supabase, par, contratId, texte, { ...o, exclure: [...(o.exclure ?? []), COMPTE_SECOURS] });
-    return { ok: false, error: `compte de secours : ${r.erreur ?? "message non confirmé"}`, budget: estLimiteUpwork(r.erreur), compte };
+    return { ok: false, error: `compte de secours : ${r.erreur ?? "message non confirmé"}`, ...siBudget(r.erreur), compte };
   }
-  return { ok: false, error: r.erreur ?? "message non confirmé par Upwork", budget: estLimiteUpwork(r.erreur), compte };
+  return { ok: false, error: r.erreur ?? "message non confirmé par Upwork", ...siBudget(r.erreur), compte };
+}
+
+/**
+ * 05/12 : « budget » n'apparaît dans la réponse que s'il est atteint. upwork_messages_file_passer lit la réponse en
+ * texte (content ilike '%budget%') : un « "budget": false » y passait pour la limite du jour, et un refus définitif
+ * (« You cannot modify a read-only room », contrat fermé) était remis en tête de file à chaque passage, bloquant tous
+ * les messages derrière lui.
+ */
+function siBudget(erreur: string | null | undefined): { budget?: true } {
+  return estLimiteUpwork(erreur) ? { budget: true } : {};
 }
 
 /** addUserToRoom (par le compte de Max, propriétaire) : Adrien entre dans la conversation. Rend l'erreur, ou null. */
@@ -3071,11 +3827,20 @@ async function contexteRegle(
   supabase: Supabase,
   languesPays: { pays: string | null; langue: string | null }[],
 ): Promise<Pick<InfosApi, "hms_regle" | "pays_fermes" | "langue_de">> {
-  const [{ data: roles }, { data: zones }, { data: fermes }, { data: actifs }] = await Promise.all([
+  const [{ data: roles }, { data: zones }, { data: fermes }, actifs] = await Promise.all([
     supabase.from("user_roles").select("user_id").eq("role", "hiring_manager"),
     supabase.from("hm_pays").select("pays, hm_id").not("hm_id", "is", null),
     supabase.from("parrainage_pays").select("pays").eq("recrutement_ouvert", false),
-    supabase.from("profiles").select("manager_id").eq("is_active", true).not("manager_id", "is", null),
+    // 29/11 : paginée, plus de 1000 posteurs actifs avec une HM (plafond PostgREST).
+    lireTout<{ id: string; manager_id: string | null }>(
+      "Posteurs actifs par HM",
+      (curseur, taille) => {
+        let q = supabase.from("profiles").select("id, manager_id").eq("is_active", true).not("manager_id", "is", null);
+        if (curseur) q = q.gt("id", curseur.id);
+        return q.order("id", { ascending: true }).limit(taille);
+      },
+      { ancre: (p) => p.id },
+    ),
   ]);
   const ids = (roles ?? []).map((r) => String(r.user_id));
   const { data: profils } = ids.length
@@ -3200,9 +3965,26 @@ async function accueillir(supabase: Supabase, par: string | null) {
     ? await supabase.from("accueils").select("*").in("contrat_id", ids)
     : { data: [] };
   const connuDe = new Map((connus ?? []).map((a) => [String(a.contrat_id), a]));
-  const [{ data: profils }, { data: comptesPays }, hms, { data: hmNotees }] = await Promise.all([
-    supabase.from("profiles").select("id, prenom, nom, is_active, upwork_contract_id, canal_paie"),
-    supabase.from("comptes").select("poster_id, pays, langue").not("pays", "is", null),
+  // 24/11 : plus de 1000 profils et comptes : lus par pages (le plafond PostgREST cassait chaque passage).
+  const [profils, comptesPays, hms, { data: hmNotees }] = await Promise.all([
+    lireTout<{ id: string; prenom: string | null; nom: string | null; is_active: boolean; upwork_contract_id: string | null; canal_paie: string | null }>(
+      "accueil : profils",
+      (curseur, taille) => {
+        let q = supabase.from("profiles").select("id, prenom, nom, is_active, upwork_contract_id, canal_paie");
+        if (curseur) q = q.gt("id", curseur.id);
+        return q.order("id", { ascending: true }).limit(taille);
+      },
+      { ancre: (l) => l.id },
+    ),
+    lireTout<{ id: string; poster_id: string; pays: string | null; langue: string | null }>(
+      "accueil : comptes avec pays",
+      (curseur, taille) => {
+        let q = supabase.from("comptes").select("id, poster_id, pays, langue").not("pays", "is", null);
+        if (curseur) q = q.gt("id", curseur.id);
+        return q.order("id", { ascending: true }).limit(taille);
+      },
+      { ancre: (l) => l.id },
+    ),
     hmsDeLOs(supabase),
     supabase.from("hm_upwork").select("upwork_id, hm_id").not("hm_id", "is", null),
   ]);
@@ -3339,7 +4121,7 @@ async function accueillir(supabase: Supabase, par: string | null) {
         ...base, statut: "simule", raison: "test : rien n'est créé ni envoyé", cohorte_lundi: cohorte || null,
         message_texte: messageAccueil(modele, {
           prenom: details.prenom, url: OS_URL, email: "(login créé à la création)", lien_mot_de_passe: LIEN_APERCU,
-          slack, cohorte_lundi: cohorte, handle: "(@ généré à la création)",
+          slack, cohorte_lundi: cohorte, handle: "(@ généré à la création)", niche: "(niche du label, choisie à la création)",
         }),
       });
       bilan.simules++;
@@ -3538,9 +4320,10 @@ async function creerAccueilMaintenant(
   return { ok: true, statut: apres?.statut, raison: apres?.raison ?? null, poster_id: apres?.poster_id ?? null };
 }
 
-/** 0474 : le message « Not warmed up » (Slack, sinon Upwork). */
-const MESSAGE_PAS_CHAUD =
-  "You haven't warmed up your account enough. Warm it up tomorrow (Monday): scroll a few minutes, like and follow at least 5 accounts in the general knowledge niche. You start posting on Tuesday.";
+/** 0474 : le message « Not warmed up » (Slack, sinon Upwork). 19/11 : la niche du label de son compte. */
+function messagePasChaud(niche: string): string {
+  return `You haven't warmed up your account enough. Warm it up tomorrow (Monday): scroll a few minutes, like and follow at least 5 accounts in the ${niche} niche. You start posting on Tuesday.`;
+}
 
 /**
  * 0474 : le check du warm-up du dimanche soir. « ok » : rien ne part, elle
@@ -3553,18 +4336,19 @@ async function deciderWarmup(supabase: Supabase, par: string | null, posterId: s
   if (error) return { ok: false, error: error.message };
   if (decision === "ok") return { ok: true, decision };
   const { data: p } = await supabase.from("profiles").select("slack_user_id").eq("id", posterId).maybeSingle();
+  const message = messagePasChaud(await nicheDuPosteur(supabase, posterId));
   let canal = "slack";
   let statut = "envoye";
   let erreur: string | null = null;
   if (p?.slack_user_id) {
-    const r = await ecrireAuPosteur(supabase, posterId, MESSAGE_PAS_CHAUD);
+    const r = await ecrireAuPosteur(supabase, posterId, message);
     if (r.statut !== "envoye") {
       statut = "erreur";
       erreur = "erreur" in r ? r.erreur ?? r.statut : r.statut;
     }
   } else {
     canal = "upwork";
-    const r = await messagePosteur(supabase, par, posterId, MESSAGE_PAS_CHAUD, "warmup_check");
+    const r = await messagePosteur(supabase, par, posterId, message, "warmup_check");
     if (!r.ok) {
       statut = "erreur";
       erreur = "error" in r ? String(r.error ?? "non envoyé") : "non envoyé";
@@ -3755,6 +4539,7 @@ async function creerEtAccueillir(
   const pret = await texteBienvenue(supabase, cree.userId, messageAccueil(modele, {
     prenom: a.prenom, url: OS_URL, email: cree.email ?? "", slack,
     cohorte_lundi: a.cohorte_lundi, handle: await handleACreer(supabase, cree.userId),
+    niche: await nicheDuPosteur(supabase, cree.userId),
   }));
   if (pret.erreur) {
     const erreur = `message de bienvenue : ${pret.erreur}`;
@@ -4087,6 +4872,7 @@ async function accueillirExistant(
     prenom: (p.prenom as string | null) ?? (base.prenom as string | null) ?? null, url: OS_URL, email: (p.email as string | null) ?? "",
     slack, cohorte_lundi: cohorte,
     handle: await handleACreer(supabase, posterId),
+    niche: await nicheDuPosteur(supabase, posterId),
   }));
   if (pret.erreur) {
     const erreur = `message de bienvenue : ${pret.erreur}`;
@@ -4128,8 +4914,10 @@ async function amorcerAnnonces(supabase: Supabase, par: string | null) {
   if (error) throw error;
   const ids = (posteurs ?? []).map((p) => p.id as string);
   const [{ data: comptes }, { data: contrats }, { data: connues }] = await Promise.all([
-    supabase.from("comptes").select("poster_id, pays, langue, created_at").in("poster_id", ids).eq("type_compte", "perso")
-      .order("created_at"),
+    // 29/11 : par lots (468 posteurs Upwork actifs), puis remis dans l'ordre de création.
+    lireParLots<{ poster_id: string; pays: string | null; langue: string | null; created_at: string }>(ids, "annonces : comptes", (lot) =>
+      supabase.from("comptes").select("poster_id, pays, langue, created_at").in("poster_id", lot).eq("type_compte", "perso"))
+      .then((data) => ({ data: data.sort((a, b) => String(a.created_at).localeCompare(String(b.created_at))) })),
     supabase.from("upwork_contrats").select("contrat_id, organisation_id").not("contrat_id", "is", null),
     supabase.from("annonces_pays").select("job_id, pays, generique, maj_par"),
   ]);
@@ -4859,6 +5647,282 @@ async function finsDeContrat(supabase: Supabase, par: string | null, reel: boole
   return bilan;
 }
 
+// ---------------------------------------------------------------------------
+// 20/11 (Max) : le kill automatique des inactifs (0797), sans validation, chaque samedi.
+// ---------------------------------------------------------------------------
+
+interface LigneInactif {
+  id: string;
+  samedi: string;
+  poster_id: string;
+  categorie: "A" | "B" | "alerte";
+  canal_paie: string | null;
+  statut: string;
+  etapes: EtapeInactif[] | null;
+  tentatives: number;
+  detail: { prenom?: string | null; contrat_id?: string | null; comptes_sans_posts?: string[] } | null;
+}
+
+const etapeInactif = (action: EtapeInactif["action"], statut: EtapeInactif["statut"], detail: string | null): EtapeInactif =>
+  ({ action, statut, detail: detail ? detail.slice(0, 400) : null, at: new Date().toISOString() });
+
+/** Le samedi traité : aujourd'hui (samedi), la veille (reprise du dimanche) ; en simulation, le samedi qui vient. */
+function samediInactifs(p: { jour: string; isoJour: number }, reprise: boolean): string {
+  if (reprise) return ajouterJours(p.jour, -((p.isoJour + 1) % 7));
+  return ajouterJours(p.jour, (6 - p.isoJour + 7) % 7);
+}
+
+async function inactifsTraiter(supabase: Supabase, par: string | null, o: { reprise: boolean; simuler: boolean; jour: string | null }) {
+  const debut = Date.now();
+  const p = maintenantParis();
+  const { data: regl } = await supabase.from("reglages").select("valeur").eq("cle", "inactifs_auto").maybeSingle();
+  const r = (regl?.valeur ?? {}) as { mode?: string; canal_alertes?: string };
+  const simuler = o.simuler || r.mode !== "on";
+  const samedi = o.jour ?? samediInactifs(p, o.reprise);
+  // Sécurité : uniquement le samedi (et la reprise le dimanche), jamais un autre jour.
+  if (!simuler && !o.reprise && p.isoJour !== 6) return { ok: true, ignore: "uniquement le samedi" };
+  if (!simuler && o.reprise && p.isoJour !== 7) return { ok: true, ignore: "la reprise n'a lieu que le dimanche" };
+  if (!simuler && await automationEnPause(supabase)) {
+    await noterBloquee(supabase, { fonction: "upwork", action: "inactifs" });
+    return { ok: true, ignore: PAUSE };
+  }
+
+  // 1. Le samedi : la détection (une ligne par posteur et par samedi, jamais deux fois).
+  if (!o.reprise) {
+    const { data: cands, error } = await supabase.rpc("inactifs_detecter", { p_jour: samedi });
+    if (error) throw error;
+    const liste = (cands ?? []) as { poster_id: string; categorie: "A" | "B" | "alerte"; canal_paie: string; prenom: string | null;
+      signe_le: string; debut: string | null; connecte: boolean; prevus: number; comptes_sans_posts: string[]; contrat_id: string | null }[];
+    if (simuler) {
+      const compte = (c: string) => liste.filter((x) => x.categorie === c).length;
+      return { ok: true, simulation: true, samedi, A: compte("A"), B: compte("B"), alertes: compte("alerte"),
+        detail: liste.map((x) => ({ categorie: x.categorie, canal: x.canal_paie, prenom: x.prenom, debut: x.debut, signe_le: x.signe_le, prevus: x.prevus })) };
+    }
+    for (const c of liste) {
+      const { data: langue } = await supabase.rpc("email_langue_poster", { p_poster: c.poster_id });
+      await supabase.from("inactifs_auto").upsert({
+        samedi, poster_id: c.poster_id, categorie: c.categorie, canal_paie: c.canal_paie, langue: (langue as string | null) ?? null,
+        detail: { prenom: c.prenom, contrat_id: c.contrat_id, debut: c.debut, signe_le: c.signe_le, prevus: c.prevus, comptes_sans_posts: c.comptes_sans_posts },
+      }, { onConflict: "samedi,poster_id", ignoreDuplicates: true });
+    }
+  }
+  if (simuler) return { ok: true, simulation: true, samedi, ignore: "reprise simulée : rien à faire" };
+
+  const { data: lignes, error: errL } = await supabase.from("inactifs_auto").select("*").eq("samedi", samedi)
+    .in("statut", o.reprise ? ["erreur", "a_faire", "en_cours"] : ["a_faire", "en_cours"]).order("cree_at");
+  if (errL) throw errL;
+  const bilan = { samedi, arretes: 0, alertes: 0, erreurs: [] as string[], max_prevenu: 0 };
+  const cacheTexte = new Map<string, string>();
+  const testFermeture = await fermetureTestee(supabase);
+  for (const l of (lignes ?? []) as LigneInactif[]) {
+    if (Date.now() - debut > 240_000) break;
+    if (l.categorie === "alerte") {
+      await alerteAssignation(supabase, l, r.canal_alertes ?? "ops-alertes");
+      bilan.alertes++;
+      continue;
+    }
+    const etapes = await inactifUn(supabase, par, l, cacheTexte, testFermeture);
+    const statut = statutInactif(etapes);
+    const tentatives = (l.tentatives ?? 0) + 1;
+    const echecs = etapesEnEchec(etapes);
+    const erreur = echecs.map((e) => `${e.action} : ${e.detail ?? "échec"}`).join(" · ") || null;
+    await supabase.from("inactifs_auto").update({ etapes, statut, tentatives, erreur, maj_at: new Date().toISOString(),
+      prochain_essai: statut === "erreur" && tentatives < 2 ? ajouterJours(samedi, 1) : null }).eq("id", l.id);
+    if (statut === "fait") bilan.arretes++;
+    else bilan.erreurs.push(`${l.detail?.prenom ?? l.poster_id} : ${erreur}`);
+    // Max n'est prévenu qu'au 2e échec.
+    if (prevenirMax(tentatives, etapes)) {
+      await dmMax(`:warning: Inactif arrêté automatiquement (${l.detail?.prenom ?? l.poster_id}, ${l.canal_paie === "ruul" ? "Ruul" : "Upwork"}) : ` +
+        `étape en échec deux fois : ${erreur}. ${OS_URL}/admin/auto/rapport-kills`);
+      await supabase.from("inactifs_auto").update({ max_prevenu_at: new Date().toISOString() }).eq("id", l.id);
+      bilan.max_prevenu++;
+    }
+  }
+  return { ok: bilan.erreurs.length === 0, ...bilan, erreurs: bilan.erreurs.slice(0, 20) };
+}
+
+/** Un inactif, dans l'ordre de Max ; chaque étape déjà faite n'est jamais refaite. */
+async function inactifUn(supabase: Supabase, par: string | null, l: LigneInactif, cache: Map<string, string>, testFermeture: boolean): Promise<EtapeInactif[]> {
+  const etapes: EtapeInactif[] = [...(l.etapes ?? [])];
+  const ruul = l.canal_paie === "ruul";
+  const { data: pr } = await supabase.from("profiles")
+    .select("prenom, upwork_contract_id, slack_user_id, email_perso, ruul_email").eq("id", l.poster_id).maybeSingle();
+  const contrat = (pr?.upwork_contract_id as string | null) ?? null;
+  // Avant tout : dans la liste « ne plus contacter » (plus rien d'autre ne part, même pendant les étapes).
+  await supabase.from("ne_plus_contacter").upsert({ poster_id: l.poster_id, source: "inactif_auto" }, { onConflict: "poster_id", ignoreDuplicates: true });
+
+  // 1. Le message de fin, dans sa langue (Upwork : la conversation du contrat ; Ruul : email + page de fin).
+  if (etapeAFaire(etapes, "message")) {
+    try {
+      const { data: lg } = await supabase.rpc("email_langue_poster", { p_poster: l.poster_id });
+      const langue = normaliserLangue((lg as string | null) ?? "en");
+      let modele = cache.get(langue);
+      if (!modele) {
+        const { champs } = await traduireChamps(supabase, langue, { texte: TEXTE_FIN_INACTIF, objet: OBJET_FIN_INACTIF });
+        modele = `${champs.texte}\u0000${champs.objet}`;
+        cache.set(langue, modele);
+      }
+      const [corpsModele, objet] = modele.split("\u0000") as [string, string];
+      const texte = texteFinInactif(corpsModele, pr?.prenom as string | null);
+      let canal: string | null = null;
+      let erreur: string | null = null;
+      if (!ruul) {
+        if (!contrat) erreur = "contrat Upwork non relié";
+        else {
+          const env = await envoyerMessage(supabase, par, contrat, texte, { prioritaire: true, malgreStop: "message_fin" });
+          if (env.ok) canal = "upwork";
+          else erreur = `Upwork : ${env.error ?? "non envoyé"}`;
+        }
+      } else {
+        const { data: hub } = await supabase.from("hub_posteurs").select("email_perso").eq("profile_id", l.poster_id).maybeSingle();
+        const email = [hub?.email_perso, pr?.email_perso, pr?.ruul_email]
+          .map((x) => String(x ?? "").trim()).find((x) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x) && !/@sophia\.com$/i.test(x)) ?? null;
+        // La page de fin du dashboard (le bandeau), même texte.
+        await supabase.rpc("texte_poster_ecrire", { p_poster: l.poster_id, p_cle: "fin", p_en: texteFinInactif(TEXTE_FIN_INACTIF, pr?.prenom as string | null), p_texte: texte, p_langue: langue });
+        if (!email) erreur = "pas d'email connu (page de fin écrite)";
+        else {
+          const e = rendreEmailRuul({ objet, titre: "Vik Studios", corps: texte, lienStop: OS_URL, sansPied: true });
+          const r = await envoyerEmailSite(email, objet, e.html, e.texte, OS_URL, ["fin_collaboration", "message_fin", "inactif_auto"]);
+          if (r.ok) canal = "email+bandeau";
+          else erreur = `email : ${r.erreur ?? "échec"}`;
+        }
+        await supabase.rpc("texte_poster_envoye", { p_poster: l.poster_id, p_cle: "fin", p_erreur: erreur });
+      }
+      if (canal) await supabase.from("ne_plus_contacter").update({ message_fin_at: new Date().toISOString(), message_fin_canal: canal }).eq("poster_id", l.poster_id);
+      etapes.push(erreur ? etapeInactif("message", "erreur", erreur) : etapeInactif("message", "fait", `${canal} (${langue})`));
+    } catch (e) {
+      etapes.push(etapeInactif("message", "erreur", messageErreur(e)));
+    }
+  }
+
+  // 2. Upwork : le contrat terminé, sans paiement (après le message ; le financé non payé revient à la fermeture).
+  if (etapeAFaire(etapes, "upwork")) {
+    if (ruul) etapes.push(etapeInactif("upwork", "sans_objet", "posteur Ruul"));
+    else if (etapeAFaire(etapes, "message")) etapes.push(etapeInactif("upwork", "erreur", "le message de fin n'est pas parti : contrat pas encore terminé"));
+    else if (!contrat) etapes.push(etapeInactif("upwork", "erreur", "contrat Upwork non relié"));
+    else if (!testFermeture) etapes.push(etapeInactif("upwork", "erreur", "le test de fermeture des contrats n'a pas réussi"));
+    else {
+      try {
+        const { data: c } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", contrat).maybeSingle();
+        const tenant = (c?.organisation_id as string | undefined) ?? null;
+        const lu = await lire(supabase, { par, action: "inactif_jalons", query: REQUETE_JALONS, variables: { id: contrat }, tenant });
+        if (lu.erreur || !lu.data?.contractDetails) throw new Error(`milestones illisibles (${lu.erreur ?? "réponse vide"})`);
+        const plan = planUpwork(lireJalonsContrat(lu.data.contractDetails));
+        const echecs: string[] = [];
+        for (const j of plan.supprimer) {
+          const w = await ecrire(supabase, { par, action: "inactif_supprimer_jalon", query: MUTATION_SUPPRIMER_JALON, variables: { input: { id: j.id } }, tenant, contrat });
+          if (w.erreur || w.data?.deleteMilestone !== true) echecs.push(`${j.nom ?? j.id} : ${w.erreur ?? "non confirmé"}`);
+        }
+        const { data: rg } = await supabase.from("reglages").select("valeur").eq("cle", "arret_raison_upwork").maybeSingle();
+        const raison = typeof rg?.valeur === "string" && rg.valeur.trim() ? rg.valeur.trim() : RAISON_FIN_DEFAUT;
+        const f = await fermerContrat(supabase, par, contrat, tenant, raison, l.poster_id);
+        if (!f.ferme) throw new Error(f.raison ?? "contrat non terminé");
+        const rendu = plan.rembourser.length ? ` ; financé rendu à la fermeture : ${decrireJalons(plan.rembourser)}` : "";
+        etapes.push(etapeInactif("upwork", "fait", `contrat terminé sans paiement${echecs.length ? ` (milestones non supprimées : ${echecs.join(" ; ")})` : ""}${rendu}`));
+      } catch (e) {
+        etapes.push(etapeInactif("upwork", "erreur", messageErreur(e)));
+      }
+    }
+  }
+
+  // 3. Ruul : pas d'API pour retirer un workmate (aucun paiement ne part : il n'est plus dans le lot).
+  if (etapeAFaire(etapes, "ruul")) {
+    etapes.push(ruul
+      ? etapeInactif("ruul", "a_la_main", "Ruul n'a pas d'API pour retirer un workmate : aucun paiement ne part ; à retirer de Ruul à la main si besoin")
+      : etapeInactif("ruul", "sans_objet", "posteur Upwork"));
+  }
+
+  // 4. L'OS : l'arrêt (posteur et comptes désactivés, relances périmées, « To remove from Slack ») ; le compte TikTok libéré.
+  if (etapeAFaire(etapes, "os")) {
+    try {
+      const motif = l.categorie === "A" ? "Inactif automatique : jamais connecté (14 jours)" : "Inactif automatique : n'a jamais posté (14 jours)";
+      if (ruul) {
+        const { error } = await supabase.rpc("ruul_desactiver", { p_poster: l.poster_id, p_source: "manuel", p_motif: motif });
+        if (error) throw error;
+      } else {
+        const { data: a, error } = await supabase.from("arrets").insert({ poster_id: l.poster_id, source: "manuel", motif, statut: "a_faire" }).select("id").single();
+        if (error) throw error;
+        // Le contrat est déjà terminé ici (ou le sera à la reprise) : la fin de contrat du lundi ne le refait pas.
+        const { data: ar } = await supabase.from("arrets").select("etapes").eq("id", a.id).maybeSingle();
+        const fin = derniereEtape(etapes, "upwork")?.statut === "fait"
+          ? { action: "fermeture", statut: "fait", detail: "contrat terminé sans paiement (inactif automatique)", at: new Date().toISOString() }
+          : { action: "fermeture", statut: "a_faire", detail: "inactif automatique : reprise le lendemain", at: new Date().toISOString() };
+        await supabase.from("arrets").update({ etapes: [...((ar?.etapes ?? []) as unknown[]), fin] }).eq("id", a.id);
+        await supabase.from("inactifs_auto").update({ arret_id: a.id }).eq("id", l.id);
+      }
+      const { data: verif } = await supabase.from("profiles").select("is_active").eq("id", l.poster_id).maybeSingle();
+      etapes.push(verif?.is_active === false ? etapeInactif("os", "fait", "posteur et comptes désactivés") : etapeInactif("os", "erreur", "posteur encore actif"));
+    } catch (e) {
+      etapes.push(etapeInactif("os", "erreur", messageErreur(e)));
+    }
+  }
+
+  // 5. Slack : retiré de ses canaux (le compte reste dans « To remove from Slack » pour la désactivation).
+  if (etapeAFaire(etapes, "slack")) {
+    const slackUser = (pr?.slack_user_id as string | null) ?? null;
+    if (!slackUser) etapes.push(etapeInactif("slack", "sans_objet", "pas de compte Slack relié"));
+    else {
+      const jeton = Deno.env.get("SLACK_BOT_TOKEN") ?? Deno.env.get("SLACK_BOT_TOKEN2") ?? Deno.env.get("SLACK_HM_BOT_TOKEN");
+      if (!jeton) etapes.push(etapeInactif("slack", "erreur", "jeton Slack absent"));
+      else {
+        const b = await retirerDesCanaux(appelSlack(jeton), slackUser, true);
+        etapes.push(b.erreur || b.echecs.length
+          ? etapeInactif("slack", "erreur", `${b.erreur ?? ""} ${b.echecs.join(" ; ")}`.trim())
+          : etapeInactif("slack", "fait", b.retires.length ? `retiré de ${b.retires.join(", ")}` : "dans aucun canal"));
+      }
+    }
+  }
+
+  // 6. Ses tickets ouverts, fermés.
+  if (etapeAFaire(etapes, "tickets")) {
+    const maintenant = new Date().toISOString();
+    const [a, b] = await Promise.all([
+      supabase.from("problemes").update({ statut: "ferme_auto", ferme_raison: "posteur arrêté (inactif automatique)", ferme_at: maintenant, maj_at: maintenant })
+        .eq("poster_id", l.poster_id).eq("statut", "ouvert").select("id"),
+      supabase.from("support_demandes").update({ statut: "resolu" }).eq("poster_id", l.poster_id).in("statut", ["bot", "ouvert", "attente_posteur"]).select("id"),
+    ]);
+    const err = a.error?.message ?? b.error?.message ?? null;
+    etapes.push(err ? etapeInactif("tickets", "erreur", err) : etapeInactif("tickets", "fait", `${(a.data ?? []).length + (b.data ?? []).length} fermé(s)`));
+  }
+  return etapes;
+}
+
+/** L'alerte « bug d'assignation » : #ops-alertes (sinon un DM à Max), puis l'assignation relancée pour ces comptes. */
+async function alerteAssignation(supabase: Supabase, l: LigneInactif, canal: string) {
+  const comptes = l.detail?.comptes_sans_posts ?? [];
+  const texte = `:rotating_light: Bug d'assignation : ${l.detail?.prenom ?? l.poster_id} (${l.canal_paie === "ruul" ? "Ruul" : "Upwork"}) ` +
+    `a ${comptes.length} compte(s) sorti(s) du warm-up sans aucun post prévu. Pas arrêté ; l'OS relance l'assignation.`;
+  const jeton = Deno.env.get("SLACK_HM_BOT_TOKEN") ?? Deno.env.get("SLACK_BOT_TOKEN");
+  let poste = false;
+  if (jeton) {
+    const res = await fetch("https://slack.com/api/chat.postMessage", {
+      method: "POST",
+      headers: { authorization: `Bearer ${jeton}`, "content-type": "application/json; charset=utf-8" },
+      body: JSON.stringify({ channel: canal, text: texte }),
+    }).then((x) => x.json()).catch(() => null) as { ok?: boolean } | null;
+    poste = res?.ok === true;
+  }
+  if (!poste) await dmMax(`${texte} (#${canal} introuvable pour le bot)`);
+  // L'OS corrige l'assignation : la fonction d'assignation, compte par compte, pour aujourd'hui.
+  const resultats: string[] = [];
+  const url = Deno.env.get("SUPABASE_URL");
+  const secret = secretCronConnu();
+  for (const compteId of comptes) {
+    if (!url || !secret) break;
+    const r = await fetch(`${url}/functions/v1/assignation`, {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-cron-secret": secret },
+      body: JSON.stringify({ compteId, manuel: true }),
+    }).then((x) => `${x.status}`).catch((e) => messageErreur(e));
+    resultats.push(`${compteId} : ${r}`);
+  }
+  await supabase.from("inactifs_auto").update({
+    statut: "alerte", tentatives: (l.tentatives ?? 0) + 1, maj_at: new Date().toISOString(),
+    etapes: [{ action: "alerte", statut: poste ? "fait" : "dm_max", detail: canal, at: new Date().toISOString() },
+      { action: "assignation", statut: "relancee", detail: resultats.join(" ; ") || "aucun compte", at: new Date().toISOString() }],
+  }).eq("id", l.id);
+}
+
 async function verifier(supabase: Supabase) {
   // Prompt 25 v4 : chaque compte connecté (Max, et Adrien s'il a connecté le sien).
   const { data: comptes } = await supabase.from("upwork_connexion").select("compte, statut, alerte_at, access_secret_id");
@@ -5143,9 +6207,13 @@ async function offresCompleter(supabase: Supabase, par: string | null, contrats:
     const contrat = String(a.contrat_id ?? "");
     if (!contrat || ["autre_activite", "hm"].includes(String(a.classement ?? "")) || a.statut === "doublon") continue;
     if (!contrats?.length && (faits.has(contrat) || recents.has(contrat))) continue;
+    // 0867 (26/11) : un contrat au tarif figé (posteurs US d'avant les 30 $, Israël…) se complète à SON tarif ;
+    // sinon le tarif de la zone du pays (États-Unis : zone US, 30 $ pour les nouvelles recrues).
+    const { data: fige } = await supabase.from("contrats_tarifs").select("force_tarif").eq("contrat_id", contrat).maybeSingle();
     const { data: zp } = await supabase.from("zones_paie_pays").select("zone").eq("pays", String(a.pays ?? "").toUpperCase()).is("retire_at", null).maybeSingle();
     const { data: z } = zp ? await supabase.from("zones_paie").select("tarif").eq("zone", zp.zone).maybeSingle() : { data: null };
-    const tarif = z?.tarif !== undefined && z?.tarif !== null ? Number(z.tarif) : null;
+    const tarif = fige?.force_tarif != null ? Number(fige.force_tarif)
+      : z?.tarif !== undefined && z?.tarif !== null ? Number(z.tarif) : null;
     const relu = await relireJalons(supabase, par, contrat, ORG_VIK_OFFRES, "offre_completer_lecture");
     await noterLecture(supabase, "offre", contrat);
     if (!relu.jalons) {

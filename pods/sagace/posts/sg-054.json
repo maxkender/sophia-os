@@ -1,0 +1,2845 @@
+{
+ "id": "sg-054",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour sauver quelqu'un",
+  "en": "10/10 skills to save someone",
+  "de": "10/10-Skills, um jemanden zu retten",
+  "it": "Abilità 10/10 per salvare qualcuno",
+  "pt-BR": "Habilidades 10/10 para salvar alguém",
+  "tr": "Birini kurtarmak için 10/10 beceriler",
+  "ro": "Abilități 10/10 ca să salvezi pe cineva",
+  "cs": "Dovednosti 10/10, kterými někoho zachráníš",
+  "hu": "10/10 készségek, amikkel megmenthetsz valakit",
+  "el": "Δεξιότητες 10/10 για να σώσεις κάποιον",
+  "sr": "Veštine 10/10 kojima možeš da spaseš nekoga",
+  "es": "Habilidades 10/10 para salvar a alguien",
+  "es-419": "Habilidades 10/10 para salvar a alguien",
+  "pl": "Umiejętności 10/10, by kogoś uratować",
+  "sk": "Zručnosti 10/10, ktorými niekoho zachrániš",
+  "hr": "Vještine 10/10 kojima možeš nekoga spasiti",
+  "sv": "10/10-färdigheter för att rädda någon",
+  "lv": "Prasmes 10/10, lai kādu izglābtu"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour sauver quelqu'un #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to save someone #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, um jemanden zu retten #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Abilità 10/10 per salvare qualcuno #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 para salvar alguém #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Birini kurtarmak için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 ca să salvezi pe cineva #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, kterými někoho zachráníš #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek, amikkel megmenthetsz valakit #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για να σώσεις κάποιον #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 kojima možeš da spaseš nekoga #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para salvar a alguien #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para salvar a alguien #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, by kogoś uratować #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktorými niekoho zachrániš #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 kojima možeš nekoga spasiti #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter för att rädda någon #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "Prasmes 10/10, lai kādu izglābtu #mācītiestiktokā #pašattīstība #prasmes"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Full test du 29/11 : accroche neuve « Compétences 10/10 pour sauver quelqu'un » (gestes de premiers secours, promesse jamais testée), couverture neuve dans son style, musique de sg-051. Étapes : massage cardiaque, manœuvre de Heimlich, PLS, Sophia en étape 4 (cta A, « APPRENDRE / LES BONS RÉFLEXES »), brûlure, défibrillateur ; vraies vidéos natives (Croix-Rouge, SAMU, hôpitaux…). hr : l'étape brûlure devient « ZAUSTAVITI / KRVARENJE » (arrêter un saignement, Croix-Rouge croate), aucune vidéo croate sur les brûlures. sr : la vidéo défibrillateur (Ruke govore) a un titre en cyrillique, seule vidéo serbe sur le sujet.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "POUR SAUVER",
+      "cap": 130
+     },
+     {
+      "t": "QUELQU'UN",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "TO SAVE",
+      "cap": 130
+     },
+     {
+      "t": "SOMEONE",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "UM JEMANDEN",
+      "cap": 130
+     },
+     {
+      "t": "ZU RETTEN",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "ABILITÀ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PER SALVARE",
+      "cap": 130
+     },
+     {
+      "t": "QUALCUNO",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA SALVAR",
+      "cap": 130
+     },
+     {
+      "t": "ALGUÉM",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "BİRİNİ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KURTARMAK İÇİN",
+      "cap": 130
+     },
+     {
+      "t": "BECERİLER",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CA SĂ SALVEZI",
+      "cap": 130
+     },
+     {
+      "t": "PE CINEVA",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KTERÝMI NĚKOHO",
+      "cap": 130
+     },
+     {
+      "t": "ZACHRÁNÍŠ",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "AMIKKEL MEGMENTHETSZ",
+      "cap": 130
+     },
+     {
+      "t": "VALAKIT",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΓΙΑ ΝΑ ΣΩΣΕΙΣ",
+      "cap": 130
+     },
+     {
+      "t": "ΚΑΠΟΙΟΝ",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KOJIMA MOŽEŠ DA",
+      "cap": 130
+     },
+     {
+      "t": "SPASEŠ NEKOGA",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA SALVAR",
+      "cap": 130
+     },
+     {
+      "t": "A ALGUIEN",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA SALVAR",
+      "cap": 130
+     },
+     {
+      "t": "A ALGUIEN",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "BY KOGOŚ",
+      "cap": 130
+     },
+     {
+      "t": "URATOWAĆ",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KTORÝMI NIEKOHO",
+      "cap": 130
+     },
+     {
+      "t": "ZACHRÁNIŠ",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KOJIMA MOŽEŠ",
+      "cap": 130
+     },
+     {
+      "t": "NEKOGA SPASITI",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "FÖR ATT",
+      "cap": 130
+     },
+     {
+      "t": "RÄDDA NÅGON",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "LAI KĀDU",
+      "cap": 130
+     },
+     {
+      "t": "IZGLĀBTU",
+      "couleur": "brun",
+      "cap": 210
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE UN",
+     [
+      {
+       "t": "MASSAGE CARDIAQUE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6bgq5tlOja8",
+     "titre": "Comment faire un massage cardiaque",
+     "chaine": "Le Figaro",
+     "vues": "146 k vues",
+     "date": "il y a 10 ans",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/XdZoq42VpxVA7NDBKfaAi-kO664L97NCZZXLkIFxgQrne4d6JgoazzHDouIBlh_serwA6UQaamA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "DO",
+     [
+      {
+       "t": "CPR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BQNNOh8c8ks",
+     "titre": "How to do CPR on an Adult - First Aid Training - St John Ambulance",
+     "chaine": "St John Ambulance",
+     "vues": "1.6M views",
+     "date": "10 years ago",
+     "duree": "3:56",
+     "avatar": "https://yt3.ggpht.com/3_EKVZ4cYtPnl5RtfXgOGkN4w3KpDelNVlEs1qjcyfyxDLDIt8km0jA5Iq6J7FxewSsN1LVVtA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DIE",
+     [
+      {
+       "t": "HERZDRUCKMASSAGE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rLuo_XqkFmY",
+     "titre": "Erste Hilfe: Wiederbelebung",
+     "chaine": "AOK - Der Gesundheitskanal",
+     "vues": "265.562 Aufrufe",
+     "date": "vor 13 Jahren",
+     "duree": "3:31",
+     "avatar": "https://yt3.ggpht.com/1KJj46cSlEvqgWy1uGX7wollCZPtXWjlG54h7sAuVMpkRTofPHp_T-wGncl3rjT73v0BgaX8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE IL",
+     [
+      {
+       "t": "MASSAGGIO CARDIACO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I-eFjl2G9vg",
+     "titre": "Quali sono le manovre corrette per una Rianimazione Cardiopolmonare -  con o senza Defibrillatore",
+     "chaine": "MedicinaInformazione",
+     "vues": "223K visualizzazioni",
+     "date": "13 anni fa",
+     "duree": "5:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mnViShPeWKdPdkIOiup4C0e-sSRoVBOtH7S6Q1EuXxOAo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "MASSAGEM CARDÍACA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VhvGTP_BzPU",
+     "titre": "Como fazer compressão cardíaca?",
+     "chaine": "Hcor",
+     "vues": "236 mil visualizações",
+     "date": "há 9 anos",
+     "duree": "2:39",
+     "avatar": "https://yt3.ggpht.com/x-ISpYG78urmTxflHgSK5lTkKH9clxKS7fVxhSSHhyoJ7nCyYVYqmkCYyE4Acwc6ldFoLD7Q5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "KALP MASAJI",
+       "couleur": "#c2393d"
+      }
+     ],
+     "YAPMAK"
+    ],
+    "video": {
+     "id": "n6akoj11CjM",
+     "titre": "Suni teneffüs ve kalp masajı nasıl yapılır?",
+     "chaine": "Sağlık",
+     "vues": "732 B görüntüleme",
+     "date": "12 yıl önce",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nB2j6w0wKnurQlkq3a3Vazat8s0ewbCovvbaSwk3_W-w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "MASAJ CARDIAC",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5nSDMLoA94A",
+     "titre": "Resuscitarea cardio pulmonară cu 2 salvatori",
+     "chaine": "Manual Video de Prim Ajutor",
+     "vues": "62 K vizionări",
+     "date": "acum 9 ani",
+     "duree": "3:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ninhD620v-pMRm1X6Le7PVNqWa8Lny3EpIyu1nmPmDHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "NEPŘÍMÁ",
+     [
+      {
+       "t": "MASÁŽ SRDCE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cNVUyLPma8s",
+     "titre": "Resuscitace dospělých",
+     "chaine": "Plzeň TV",
+     "vues": "48 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "6:04",
+     "avatar": "https://yt3.ggpht.com/7rHXoI1bGolA8pLom5q-ZAlMtkl1R_bnEvdx2VqKhhkMOjw-RPbDGlE1LGUhLB0y0PctGozA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "SZÍVMASSZÁZS",
+       "couleur": "#c2393d"
+      }
+     ],
+     "HELYESEN"
+    ],
+    "video": {
+     "id": "b_MtEI0O7k8",
+     "titre": "Elsősegélynyújtás - Alapszintű újraélesztés",
+     "chaine": "WEBBeteg portál",
+     "vues": "70 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mfaiXEDTU-pF5wQBW7E5MZjjrRCUp737WDZnEBxA46zA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΝΕΙΣ",
+     [
+      {
+       "t": "ΚΑΡΠΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XAKLvKzy3rI",
+     "titre": "Πώς κάνουμε ΚΑΡΠΑ και χρήση απινιδωτη",
+     "chaine": "Lamianow",
+     "vues": "11 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_liBa2gyE_WsqZ_-5OZOYpVFOHFgNVoj5Sh31Rd0IqJuE0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "MASAŽA",
+       "couleur": "#c2393d"
+      }
+     ],
+     "SRCA"
+    ],
+    "video": {
+     "id": "0Rjfxhkt1r0",
+     "titre": "Postupak reanimacije - Svetski dan oživljavanja",
+     "chaine": "Crveni krst Inđija",
+     "vues": "1 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "5:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nl0wNAiw-4K92g4dnPuB35iLBYZQLff6AcU_LQZNI8-_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "MASAJE CARDÍACO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NSokxUMFmkI",
+     "titre": "¿Cómo se hace un masaje cardíaco?",
+     "chaine": "El Diario Montañés",
+     "vues": "33 K visualizaciones",
+     "date": "hace 9 años",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ken0WZMIRxcEoWLtkVgRgzb_ZNuKUXAn1lHqKWb2lEHwG3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "RCP",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lG--e0vGX3w",
+     "titre": "Cómo hacer RCP en adultos(2022) | Doctor Negrete",
+     "chaine": "Doctor Negrete",
+     "vues": "229 k vistas",
+     "date": "hace 4 años",
+     "duree": "4:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMET0LOuZpFPAx3VVYnhvwFeMr5xJ-Lmn_quEV4LYBhFE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "MASAŻ",
+       "couleur": "#c2393d"
+      }
+     ],
+     "SERCA"
+    ],
+    "video": {
+     "id": "xvIO9t0MxIM",
+     "titre": "RESUSCYTACJA (RKO) DOROSŁYCH - PIERWSZA POMOC PRZEDMEDYCZNA",
+     "chaine": "W&W Consulting",
+     "vues": "561 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/DynG53pSwppqRcic66AlkEm88cQj2Ni-g8M7ggzus1IUPBPVUR4Wiir3SneHtZ3k8Nyx78L2Cw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NEPRIAMA",
+     [
+      {
+       "t": "MASÁŽ SRDCA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4d7WVF0-ZN8",
+     "titre": "Postup resuscitácie dospelého dvomi záchrancami",
+     "chaine": "Slovenská Resuscitačná Rada",
+     "vues": "4,7 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "4:49",
+     "avatar": "https://yt3.ggpht.com/2-RUrlj7ZaFp1sOT2WJS4MYpSZkHdnYEJHp8V07csMzbqNIL3P5_e_bxD_IX51cX9W_XE4X7ox4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "MASAŽA",
+       "couleur": "#c2393d"
+      }
+     ],
+     "SRCA"
+    ],
+    "video": {
+     "id": "HtfS4D7Cels",
+     "titre": "Osnovno održavanje života (kardiopulmonalna reanimacija)",
+     "chaine": "Kabinet Vjestina",
+     "vues": "5,9 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "10:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nc2jUk2b7VAlMNljuWDWJG-5ZYCxcrGJBY0vb_QLfRpA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖRA",
+     [
+      {
+       "t": "HLR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eJf_aCu6yR8",
+     "titre": "Hjärt- och lungräddning så gör du",
+     "chaine": "Installatörsföretagen",
+     "vues": "57 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "7:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ltkGE9Et1Jrhp-w9e6xx5zSyT38hNSX29FY0XYpvDUZ4s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SIRDS",
+     [
+      {
+       "t": "MASĀŽA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DPLwvywXcPY",
+     "titre": "Zini, kā palīdzēt nelaimes gadījumā: sirds masāža un elpināšana",
+     "chaine": "Autoklubs LAMB",
+     "vues": "4,7 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "2:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVFG7pBtTdwN25GQC1SGLSEUO5bxoewVTX7YRTSxi6Cg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     [
+      {
+       "t": "LA MANŒUVRE",
+       "couleur": "#d0a239"
+      }
+     ],
+     "DE HEIMLICH"
+    ],
+    "video": {
+     "id": "jZyHhqbqRCg",
+     "titre": "Manoeuvre de heimlich",
+     "chaine": "Médecine TV",
+     "vues": "83 k vues",
+     "date": "il y a 8 ans",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nZDx0iMvx0SEzIo7cyzg1swc0brJhv7HtgMFIOvvlNA7A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLICH",
+       "couleur": "#d0a239"
+      }
+     ],
+     "MANEUVER"
+    ],
+    "video": {
+     "id": "ZVYOEMP5sKo",
+     "titre": "How to Perform the Heimlich Maneuver | In Case of Emergency | Mass General Brigham",
+     "chaine": "Mass General Brigham",
+     "vues": "652K views",
+     "date": "3 years ago",
+     "duree": "2:16",
+     "avatar": "https://yt3.ggpht.com/Jxx3gDlpsmiXN8DwFjGkE4bhRQTMAzNjp-MfAEDRR91aVudr5hiX1UT5PQvPemIY36tvykLmyg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DER",
+     [
+      {
+       "t": "HEIMLICH-GRIFF",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J_8rotr_UIs",
+     "titre": "Der Heimlich-Griff - wenn man sich verschluckt hat und zu ersticken droht | Dr. Johannes Wimmer",
+     "chaine": "Die Techniker",
+     "vues": "3,7 Mio. Aufrufe",
+     "date": "vor 8 Jahren",
+     "duree": "2:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwxrV798aao3tuBc6IacdtmU72JpOV895tjHv6EVUdEYE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     [
+      {
+       "t": "MANOVRA",
+       "couleur": "#d0a239"
+      }
+     ],
+     "DI HEIMLICH"
+    ],
+    "video": {
+     "id": "8A6ZnnaBsmM",
+     "titre": "Disostruzione: la Manovra di Heimlich",
+     "chaine": "Ausl Modena",
+     "vues": "81K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nYOu23FYle5UBv7GndzT44kcrAt5eZFUPE1vfr051yn-k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     [
+      {
+       "t": "MANOBRA",
+       "couleur": "#d0a239"
+      }
+     ],
+     "DE HEIMLICH"
+    ],
+    "video": {
+     "id": "nVztTfKBT6M",
+     "titre": "Manobra de Heimlich no adulto (OVACE)",
+     "chaine": "Cuidar em Enfermagem IFPR",
+     "vues": "578 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "3:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k8wPcrbvJeeQWC5duF57KE5MOSoRfSmQszPcF27CLvWQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLICH",
+       "couleur": "#d0a239"
+      }
+     ],
+     "MANEVRASI"
+    ],
+    "video": {
+     "id": "n62uzMvnbOQ",
+     "titre": "Soluk Borusu Tıkanmasında İlk Müdahaleyi Nasıl Yapabiliriz? Heimlich Manevrası Nedir, Nasıl Yapılır?",
+     "chaine": "İstanbul Kültür Üniversitesi",
+     "vues": "16 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "2:44",
+     "avatar": "https://yt3.ggpht.com/uVDcTi5yHsp-hUoshxp2M1vuBHL12piSSA7kdnNdQ1Vj3FWd7uUHc9yunVcf8hhORM1CAADxvg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     [
+      {
+       "t": "MANEVRA",
+       "couleur": "#d0a239"
+      }
+     ],
+     "HEIMLICH"
+    ],
+    "video": {
+     "id": "mW0tMOHY_fw",
+     "titre": "Atelier de sănătate: Cum facem manevra Heimlich (manevra de salvare de la sufocare) (@TVR1)",
+     "chaine": "TVR",
+     "vues": "41 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "8:31",
+     "avatar": "https://yt3.ggpht.com/W1ly0FYMK5B3M39sRmLARUZ-kiLZpGWPNjcSnhq-4mR78oHyVyoa4j4V3fUXoudGCIXhhdZx=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLICHŮV",
+       "couleur": "#d0a239"
+      }
+     ],
+     "MANÉVR"
+    ],
+    "video": {
+     "id": "Js-vl875V-s",
+     "titre": "Heimlichův manévr – Jak zachránit život při dušení jídlem",
+     "chaine": "SEFEX Safety film experts  & Kosorinsky",
+     "vues": "10 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "1:01",
+     "avatar": "https://yt3.ggpht.com/8ILoLAVFLdxMOkSojXAGc2unVNib6kWPYogU13XFet2m8lARqyqSnSTXnRreFjVvGjE3uZoaWQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLICH",
+       "couleur": "#d0a239"
+      }
+     ],
+     "MŰFOGÁS"
+    ],
+    "video": {
+     "id": "TUX7ctZerKY",
+     "titre": "Mi a teendő, ha „félrenyeljük” a falatot?",
+     "chaine": "BKK – Budapesti Közlekedési Központ",
+     "vues": "32 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "1:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kVS_0oAN-voyIQmX0UaDLUZPszLf8YJpSkayk1vKGCBA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     [
+      {
+       "t": "ΧΕΙΡΙΣΜΟΣ",
+       "couleur": "#d0a239"
+      }
+     ],
+     "HEIMLICH"
+    ],
+    "video": {
+     "id": "WJibNRMgfP4",
+     "titre": "Πρώτες Βοήθειες/Πνιγμονή",
+     "chaine": "Ελληνική Ομάδα Διάσωσης",
+     "vues": "234 χιλ. προβολές",
+     "date": "πριν από 11 έτη",
+     "duree": "2:43",
+     "avatar": "https://yt3.ggpht.com/V4E37IQutRmXsmvQnt_4c8MpZsedwa2i2GvxgcFXci-ZuH1TGeHUlQSEAZWeUZVcheB2iMKQFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "HAJMLIHOV",
+       "couleur": "#d0a239"
+      }
+     ],
+     "ZAHVAT"
+    ],
+    "video": {
+     "id": "NMkErDUruPo",
+     "titre": "Prva pomoć kod zagušenja",
+     "chaine": "Crveni krst Srbije/Red Cross of Serbia",
+     "vues": "7,6 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "2:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_muQTYHpIOi3CQz_4JQmoMb49Hujp3V2QLtDk9-1olqU9Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "MANIOBRA",
+       "couleur": "#d0a239"
+      }
+     ],
+     "DE HEIMLICH"
+    ],
+    "video": {
+     "id": "vBvMbXjCA14",
+     "titre": "Enfermeras explican cómo realizar la maniobra de Heimlich en caso de atragantamiento",
+     "chaine": "CODEM Madrid y Fernando Astasio",
+     "vues": "1,4 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "2:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lp1qKmnrkPbEgIgDR4-S7aKuaLBu7ZbmxPhDFLcvqskzo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     [
+      {
+       "t": "MANIOBRA",
+       "couleur": "#d0a239"
+      }
+     ],
+     "DE HEIMLICH"
+    ],
+    "video": {
+     "id": "CsMfu8Iuvgc",
+     "titre": "Maniobra de Heimlich (adulto, niño, bebé y en ti mismo)",
+     "chaine": "Juanse Rodríguez MD",
+     "vues": "3.2 M de vistas",
+     "date": "hace 6 años",
+     "duree": "5:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxEPO1G0F3lSQ9XrAvYhNcwiaJAMridEuCMtkBnMzfMPA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "CHWYT",
+       "couleur": "#d0a239"
+      }
+     ],
+     "HEIMLICHA"
+    ],
+    "video": {
+     "id": "wHxKjZFpUVk",
+     "titre": "Zadławienie u osoby dorosłej🚨 #zadławienie",
+     "chaine": "Kursy pierwszej pomocy Adrian Zadorecki",
+     "vues": "158 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfV9kHj2uInlqhtUc-jXJD_nhb6wgZvz-eu01kHaNym363=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLICHOV",
+       "couleur": "#d0a239"
+      }
+     ],
+     "MANÉVER"
+    ],
+    "video": {
+     "id": "f6IwXWNQIog",
+     "titre": "BAŠTRNG - SEPRP - Dusenie",
+     "chaine": "Baštrng Michal Kubovčík",
+     "vues": "368 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLy8dvYar8ciYMTTBEPNXXJu0eN4ExUH1FMJ41zPKs8g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLICHOV",
+       "couleur": "#d0a239"
+      }
+     ],
+     "HVAT"
+    ],
+    "video": {
+     "id": "eokWjH-9wyU",
+     "titre": "Gušenje odrasle osobe i djece starije od godinu dana",
+     "chaine": "Croatian Red Cross Hrvatski Crveni kriz",
+     "vues": "774 pregleda",
+     "date": "prije 4 tjedna",
+     "duree": "1:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lT4bqcKKpQdza7f35t5bbUbAnjCox5oIyPYJGbSVO7XpI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLICH",
+       "couleur": "#d0a239"
+      }
+     ],
+     "MANÖVERN"
+    ],
+    "video": {
+     "id": "H-BDTYmoOg0",
+     "titre": "Luftvägsstopp VUXEN – så gör du om någon sätter i halen och slutar andas!",
+     "chaine": "Hjärtochlungräddning.se",
+     "vues": "40 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "1:43",
+     "avatar": "https://yt3.ggpht.com/WQvwZerPlXcbsOChN5e5OMxdukbVfBHDngtIyvyIdWBTPbGwKepYpj-2fkluFxLFsFQYq1mFrNs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "HEIMLIHA",
+       "couleur": "#d0a239"
+      }
+     ],
+     "PAŅĒMIENS"
+    ],
+    "video": {
+     "id": "BVocuHX4xOI",
+     "titre": "Kā sniegt pirmo palīdzību aizrīšanās gadījumos?",
+     "chaine": "NMP dienests",
+     "vues": "8,3 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "7:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIlLrN4Jo7T6hLK6AKHwwjxXcg_a6-AA4WXX6gPArZ1bc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "METTRE",
+     [
+      {
+       "t": "EN PLS",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NIAmZJDca_s",
+     "titre": "Mettre une personne en position latérale de sécurité",
+     "chaine": "Doctissimo",
+     "vues": "832 k vues",
+     "date": "il y a 8 ans",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/kwtE8Vn8ftjY9h_X-MOFnAfn_Y9_LJh3Z4XgDfZNYi0olO-T97DGnj4zHgiyd-myRauzOQQwXpY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     [
+      {
+       "t": "RECOVERY",
+       "couleur": "#3a929a"
+      }
+     ],
+     "POSITION"
+    ],
+    "video": {
+     "id": "TRQePNmR66w",
+     "titre": "How to put someone into the recovery position | NHS",
+     "chaine": "NHS",
+     "vues": "607K views",
+     "date": "8 years ago",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/zeFVQICrEzrOcnmnlSBE1wbQlA0IzBZt-30I1wZm4zIPVoh9Y_0Z5JBhFyr5fos0sj8xTCaD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "STABILE",
+       "couleur": "#3a929a"
+      }
+     ],
+     "SEITENLAGE"
+    ],
+    "video": {
+     "id": "oKHaHnFM9bU",
+     "titre": "112 - Tutorial - 01 - Stabile Seitenlage",
+     "chaine": "BerlinerFeuerwehrTV",
+     "vues": "50.451 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "3:09",
+     "avatar": "https://yt3.ggpht.com/HXENuQxvjHmSbD2e110HSqpcec9pYEy1moaPWKRLZJxZlBX6bxq6oZM4tHL-dYi8Ofgwg1DqDIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LA POSIZIONE",
+     [
+      {
+       "t": "LATERALE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4m3Lm8-31fc",
+     "titre": "Primo soccorso - posizione laterale di sicurezza",
+     "chaine": "PNRA “ItaliAntartide” ItaliAntartide",
+     "vues": "365K visualizzazioni",
+     "date": "9 anni fa",
+     "duree": "6:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_laX6598ZJJnOdoGbjeOnmD5c6JO-ZwuRpD1FqJvic5Jw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "POSIÇÃO LATERAL",
+     [
+      {
+       "t": "DE SEGURANÇA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V4JJ1YR5J5I",
+     "titre": "Posição Lateral de Segurança no Afogado por CB R. Felipe CBMAM",
+     "chaine": "Sobrasa Brasil",
+     "vues": "9,5 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/KtdTayu7-EhY2y_5jLiigtBT8n2eZZ0X6-M6BK2QkskqxlMRgcCotLTeDsk2NLbRfXEx-GOPWl8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "KOMA",
+       "couleur": "#3a929a"
+      }
+     ],
+     "POZİSYONU"
+    ],
+    "video": {
+     "id": "wj2_5bRlMtU",
+     "titre": "Koma Pozisyonu Uygulaması İlkyardım Eğitimi - Akademi Akad",
+     "chaine": "Akademi Akad İlkyardım Eğitim Merkezi",
+     "vues": "98 B görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "2:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nddx5FyHyI3lOwMUiEFIvwCgFmN3vN_YMx0E67uEa_YQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "POZIȚIA",
+     [
+      {
+       "t": "LATERALĂ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "k4yYTQrOElQ",
+     "titre": "Poziția laterală de siguranță | Învață Primul Ajutor!",
+     "chaine": "Crucea Roșie Română",
+     "vues": "1,9 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "2:49",
+     "avatar": "https://yt3.ggpht.com/yLy7hA2LfiXJCPMxPLoknI83PWiuRApMf5SDuvZ78GX88zQa6GMKkzIsUd8G3bTY1zO6urtt9Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     [
+      {
+       "t": "STABILIZOVANÁ",
+       "couleur": "#3a929a"
+      }
+     ],
+     "POLOHA"
+    ],
+    "video": {
+     "id": "LtImEBTGtiY",
+     "titre": "STABILIZOVANÁ POLOHA",
+     "chaine": "Hasičský záchranný sbor České republiky",
+     "vues": "14 tis. zhlédnutí",
+     "date": "před 14 lety",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l62c15jAnogu3S_soPRrZFP60LLPp01OlYZkwtDYZLow=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "STABIL",
+       "couleur": "#3a929a"
+      }
+     ],
+     "OLDALFEKTETÉS"
+    ],
+    "video": {
+     "id": "Gh3x9ppxPts",
+     "titre": "3. Stabil oldalfektetés - Elsősegélynyújtási ismeretek 4.0",
+     "chaine": "elsosegely. hu",
+     "vues": "336 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "2:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lI2WXIOf2Avm3PQP5KsMW20uWm6ivgxXndmOOPGZwES6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΘΕΣΗ",
+     [
+      {
+       "t": "ΑΝΑΝΗΨΗΣ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UAwmiTOhhdo",
+     "titre": "Θέση ανάνηψης",
+     "chaine": "Despoina Parasyri",
+     "vues": "23 χιλ. προβολές",
+     "date": "πριν από 12 έτη",
+     "duree": "1:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mv3Q4mmczDnuH2wVkH1ErQCqscT7A6o93UzT171eWQ44k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "BOČNI",
+       "couleur": "#3a929a"
+      }
+     ],
+     "POLOŽAJ"
+    ],
+    "video": {
+     "id": "tDD9mGlvnL0",
+     "titre": "Prva pomoc - 2.1. Postavljanje unesrecenog u bocni polozaj (besvesno stanje)",
+     "chaine": "Medicinska Skola Pancevo",
+     "vues": "1,6 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "0:40",
+     "avatar": "https://yt3.ggpht.com/ZJBgUD4BzJ3YQbFlLZvUvwBtkAREt8A2HJAC6Qk5slNt-RmG6Ws8dVBX-tZ37-JO9uK1M94Yxw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "POSICIÓN LATERAL",
+     [
+      {
+       "t": "DE SEGURIDAD",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cLA-g8mWal4",
+     "titre": "3. Primeros Auxilios: Posición Lateral de Seguridad",
+     "chaine": "Cruz Roja en Euskadi - Gurutze Gorria Euskadin",
+     "vues": "528 K visualizaciones",
+     "date": "hace 10 años",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/c8gFOAAPHqPvkYaUVYDGo5NtqYEmdvigbyj-7ZAlVXRGSwU_M_7WaieLULGL1zgRzUcnIUIPAQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "POSICIÓN LATERAL",
+     [
+      {
+       "t": "DE SEGURIDAD",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aJANgSszCJI",
+     "titre": "Persona INCONSCIENTE como ACTUAR [ Que es PLS?]",
+     "chaine": "Miguel ASSAL",
+     "vues": "35 k vistas",
+     "date": "hace 3 años",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/1BD4Nr505vPpnZZbpmVb9PpoIW2XuU2sZgcfM8YSdFU55G6ujEvve16jmuqifV9U1DnS-c-N=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POZYCJA BOCZNA",
+     [
+      {
+       "t": "BEZPIECZNA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "o0KutNaPk8c",
+     "titre": "POZYCJA BOCZNA BEZPIECZNA - PIERWSZA POMOC PRZEDMEDYCZNA",
+     "chaine": "W&W Consulting",
+     "vues": "573 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "1:58",
+     "avatar": "https://yt3.ggpht.com/DynG53pSwppqRcic66AlkEm88cQj2Ni-g8M7ggzus1IUPBPVUR4Wiir3SneHtZ3k8Nyx78L2Cw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "STABILIZOVANÁ",
+       "couleur": "#3a929a"
+      }
+     ],
+     "POLOHA"
+    ],
+    "video": {
+     "id": "sy91b6tiXzs",
+     "titre": "Vieš uložiť človeka do stabilizovanej polohy?",
+     "chaine": "nedroguj.sk",
+     "vues": "16 tis. zhliadnutí",
+     "date": "pred 12 rokmi",
+     "duree": "1:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m6TRFpP0TnBDoHLhPufUhIShb2n2cAIwnA4sk7M2g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "BOČNI",
+       "couleur": "#3a929a"
+      }
+     ],
+     "POLOŽAJ"
+    ],
+    "video": {
+     "id": "tyzNQFxtemQ",
+     "titre": "Bočni položaj",
+     "chaine": "Nursing4you",
+     "vues": "788 pregleda",
+     "date": "prije 6 godina",
+     "duree": "0:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nX8NgabG5tMt_f3cO21YyqMBD7yYg5C1EQ7cYAq49q8A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "STABILT",
+       "couleur": "#3a929a"
+      }
+     ],
+     "SIDOLÄGE"
+    ],
+    "video": {
+     "id": "gCLhPVZRDVg",
+     "titre": "Så här lägger du en medvetslös person i stabilt sidoläge",
+     "chaine": "svenskarodakorset",
+     "vues": "21 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2I1bWz0Zj3FphE04nS2I8K692VJRrjuwt8-Q2hOpXaJ8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "STABILĀ",
+       "couleur": "#3a929a"
+      }
+     ],
+     "SĀNU POZA"
+    ],
+    "video": {
+     "id": "G6ww1-13xqs",
+     "titre": "“Pirmās palīdzības ABC”.  Pareiza sānu poza",
+     "chaine": "Rīta Panorāma",
+     "vues": "44 tūkst. skatījumu",
+     "date": "pirms 9 gadiem",
+     "duree": "2:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxooXYtlhMP4yC389fK2_VoSdwhTW2_X0MhxIyfndw1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "APPRENDRE",
+     [
+      {
+       "t": "LES BONS RÉFLEXES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "THE RIGHT REFLEXES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DIE RICHTIGEN",
+     [
+      {
+       "t": "REFLEXE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kurze Kurse, geschrieben",
+      "von echten Lehrern."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "IMPARARE",
+     [
+      {
+       "t": "I RIFLESSI GIUSTI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "corsi brevi scritti",
+      "da veri professori."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "OS REFLEXOS CERTOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aulas curtas escritas",
+      "por professores de verdade."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DOĞRU",
+     [
+      {
+       "t": "REFLEKSLER",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "gerçek öğretmenlerin",
+      "yazdığı kısa dersler."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "REFLEXELE",
+     [
+      {
+       "t": "CORECTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lecții scurte scrise",
+      "de profesori adevărați."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SPRÁVNÉ",
+     [
+      {
+       "t": "REFLEXY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátké lekce od",
+      "skutečných učitelů."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A HELYES",
+     [
+      {
+       "t": "REFLEXEK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΤΑ ΣΩΣΤΑ",
+     [
+      {
+       "t": "ΑΝΤΑΝΑΚΛΑΣΤΙΚΑ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "σύντομα μαθήματα",
+      "από αληθινούς καθηγητές."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRAVI",
+     [
+      {
+       "t": "REFLEKSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LOS REFLEJOS",
+     [
+      {
+       "t": "CORRECTOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LOS REFLEJOS",
+     [
+      {
+       "t": "CORRECTOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "clases cortas escritas",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WŁAŚCIWE",
+     [
+      {
+       "t": "ODRUCHY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SPRÁVNE",
+     [
+      {
+       "t": "REFLEXY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátke lekcie od",
+      "skutočných učiteľov."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PRAVI",
+     [
+      {
+       "t": "REFLEKSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "RÄTT",
+     [
+      {
+       "t": "REFLEXER",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAREIZIE",
+     [
+      {
+       "t": "REFLEKSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "īsas nodarbības, ko raksta",
+      "īsti skolotāji."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "SOIGNER",
+     [
+      {
+       "t": "UNE BRÛLURE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aJsU-jz5ig0",
+     "titre": "Les Brûlures  Généralités et brûlures thermiques",
+     "chaine": "Protection Civile",
+     "vues": "30 k vues",
+     "date": "il y a 1 an",
+     "duree": "4:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZjxX6OPy-_B3tBPmIB-huG68k5hbrdaer04w6W5Gd8g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "TREAT",
+     [
+      {
+       "t": "A BURN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XGnLkUty69g",
+     "titre": "First Aid: How to Treat Burns",
+     "chaine": "RafflesHospital",
+     "vues": "216K views",
+     "date": "9 years ago",
+     "duree": "1:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njePSYIs_wmPcOwcSrNmmyUERIjDJBGefnsn4DNt8e9Vs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "VERBRENNUNGEN",
+       "couleur": "#a9715d"
+      }
+     ],
+     "KÜHLEN"
+    ],
+    "video": {
+     "id": "Lkt1NQXH4ZI",
+     "titre": "Erste Hilfe: Was tun bei einer Verbrennung?",
+     "chaine": "Österreichisches Rotes Kreuz",
+     "vues": "20.104 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "1:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVP1OtQFV1QPTTQv5xrqQN4hhJL86R24UsEYX4JdsZ0w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CURARE",
+     [
+      {
+       "t": "UN'USTIONE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8_to1s_l9ts",
+     "titre": "Le Ustioni",
+     "chaine": "Azienda ULSS 8 Berica",
+     "vues": "82K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "3:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kPQ0OokK2mkegmUcoGlfLfD-w6mZMoDKN5So5G-M0MJmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CUIDAR DE",
+     [
+      {
+       "t": "UMA QUEIMADURA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nxX7XTpyVNY",
+     "titre": "Queimaduras | Dicas de Saúde",
+     "chaine": "Drauzio Varella",
+     "vues": "1,3 mi visualizações",
+     "date": "há 15 anos",
+     "duree": "1:57",
+     "avatar": "https://yt3.ggpht.com/eKO6HupEds-Nnin2SJBUqojJww8qz6k76qWrKVZGJ3wYxBvRmtmjtfhd8UfFTyoYFgL99xr8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "YANIKTA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "İLK YARDIM"
+    ],
+    "video": {
+     "id": "QuIfMRI4wl0",
+     "titre": "Yanıklarda ilk yardım nasıl yapılır?",
+     "chaine": "TV360",
+     "vues": "162 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "9:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZVDU4urtdSMj-Ubv76W22JRs-GiLQN1UA29bzu4aa6uk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ TRATEZI",
+     [
+      {
+       "t": "O ARSURĂ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L6gnKOoyIV8",
+     "titre": "Arsuri Casnice: Ce Sa Faci Daca Patesti Asa Ceva Acasa",
+     "chaine": "Pacientul 2.0",
+     "vues": "58 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "5:47",
+     "avatar": "https://yt3.ggpht.com/vCZnhRJXq9D2mGZ8D0sNGHaHjh3dxbsl-J4sg7SAwGcj167VXI8dIPasEf-bV-77JAq29lmHxFU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "OŠETŘIT",
+     [
+      {
+       "t": "POPÁLENINU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WHa69YV1J6c",
+     "titre": "Jak poskytnout první pomoc při popáleninách a zlomeninách – Instruktážní video",
+     "chaine": "SEFEX Safety film experts  & Kosorinsky",
+     "vues": "1,2 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "1:27",
+     "avatar": "https://yt3.ggpht.com/8ILoLAVFLdxMOkSojXAGc2unVNib6kWPYogU13XFet2m8lARqyqSnSTXnRreFjVvGjE3uZoaWQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ELLÁTNI EGY",
+     [
+      {
+       "t": "ÉGÉST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3hzVniHfdMQ",
+     "titre": "Égési sérülések - Okos Doboz",
+     "chaine": "Okos Doboz - oktató játék gyerekeknek",
+     "vues": "23 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kHHNmIYjQBCKU3_6L-u7tec6f92SWldorPcI4Mh5XHrQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΡΟΝΤΙΖΕΙΣ",
+     [
+      {
+       "t": "ΕΝΑ ΕΓΚΑΥΜΑ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "78SVRsARnw0",
+     "titre": "Πρώτες Βοήθειες/Εγκαύματα και διαστρέμματα",
+     "chaine": "Ελληνική Ομάδα Διάσωσης",
+     "vues": "65 χιλ. προβολές",
+     "date": "πριν από 11 έτη",
+     "duree": "3:31",
+     "avatar": "https://yt3.ggpht.com/V4E37IQutRmXsmvQnt_4c8MpZsedwa2i2GvxgcFXci-ZuH1TGeHUlQSEAZWeUZVcheB2iMKQFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZBRINUTI",
+     [
+      {
+       "t": "OPEKOTINU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YR3JasgbvuY",
+     "titre": "Prva pomoć kod opekotina",
+     "chaine": "Crveni krst Srbije/Red Cross of Serbia",
+     "vues": "17 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_muQTYHpIOi3CQz_4JQmoMb49Hujp3V2QLtDk9-1olqU9Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CURAR",
+     [
+      {
+       "t": "UNA QUEMADURA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "07QX5atWhgs",
+     "titre": "Quemaduras: cómo tratarlas",
+     "chaine": "CANAL ENFERMERO - Consejo General Enfermería",
+     "vues": "714 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/nXGAi5lk4ZT1tnQ507x4v4MnrWYpQZtSoiM5Q6MSv68F23-QRbK_WWv8yPlQk_yGINlujnMP=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ATENDER",
+     [
+      {
+       "t": "UNA QUEMADURA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eZ0bK-6b3gg",
+     "titre": "¿Qué hacer en las quemaduras? | Primeros auxilios ⛑ | Dra. Ana Guajardo",
+     "chaine": "Dra. Ana Guajardo",
+     "vues": "47 k vistas",
+     "date": "hace 5 años",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nj0fkpEziaEYLgs4-3u4qwxtLwhNvR8Rudm3Zs8dtijw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OPATRZYĆ",
+     [
+      {
+       "t": "OPARZENIE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "l6PCmaO5DC8",
+     "titre": "Jak postępować przy oparzeniach? Pierwsza pomoc w minutę",
+     "chaine": "Eskulapa - uczymy ratować życie",
+     "vues": "26 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l14pYkl73orEe8b019ivdxDBgakC4el1iD1OkZsQfkK8U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OŠETRIŤ",
+     [
+      {
+       "t": "POPÁLENINU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hFwqQuSU0rs",
+     "titre": "Popáleniny (SK)",
+     "chaine": "Safety Training",
+     "vues": "2 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/c42ot8bPYcUIEARUFr5uifWwLC9gpmgNTCNFAb-GAyi182hDiYIuBcJDym2zTGU4X88w_XnxWA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZAUSTAVITI",
+     [
+      {
+       "t": "KRVARENJE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B_KehUzA2zk",
+     "titre": "Jako vanjsko krvarenje",
+     "chaine": "Croatian Red Cross Hrvatski Crveni kriz",
+     "vues": "1,4 tis. pregleda",
+     "date": "prije 4 tjedna",
+     "duree": "1:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lT4bqcKKpQdza7f35t5bbUbAnjCox5oIyPYJGbSVO7XpI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BEHANDLA EN",
+     [
+      {
+       "t": "BRÄNNSKADA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "z0IR0Q8rgpA",
+     "titre": "Första hjälpen vid brännskador",
+     "chaine": "svenskarodakorset",
+     "vues": "5,2 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "1:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2I1bWz0Zj3FphE04nS2I8K692VJRrjuwt8-Q2hOpXaJ8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "APSTRĀDĀT",
+     [
+      {
+       "t": "APDEGUMU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hibeQPy5xGE",
+     "titre": "Ko darīt, ja ir gūts apdegums?",
+     "chaine": "Veselības centrs 4",
+     "vues": "2,3 tūkst. skatījumu",
+     "date": "pirms 10 gadiem",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/6_56YVaguTFUghfP5a5A9AfoT9QAzBkp790WLmqsnwt1mmIG3TmGYhm8qhPVKVY1LS9nCHoGzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "UTILISER UN",
+     [
+      {
+       "t": "DÉFIBRILLATEUR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "05cUZdnoYKk",
+     "titre": "Comment utiliser un défibrillateur",
+     "chaine": "Sdis Isère - Sdis 38",
+     "vues": "17 k vues",
+     "date": "il y a 4 ans",
+     "duree": "1:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSuknmbNa5xYdK6Q-Fp3tCjmaK_2yM5rj_kHmAdmOwvYA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "USE AN",
+     [
+      {
+       "t": "AED",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BPxgFPdGpKE",
+     "titre": "Automated external defibrillators: How to use an AED",
+     "chaine": "Mayo Clinic",
+     "vues": "134K views",
+     "date": "3 years ago",
+     "duree": "2:25",
+     "avatar": "https://yt3.ggpht.com/XaMRV3XB7tpRur1rxjg09DPJbpyT9p7Eo0s7ldb0ayI6eyq07nMuI6U_zURm02cS7l4fmZy_Lg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN DEFIBRILLATOR",
+     [
+      {
+       "t": "BEDIENEN",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Qleo-1xlwF4",
+     "titre": "Erste-Hilfe-Tutorial: Defibrillator",
+     "chaine": "Johanniter-Unfall-Hilfe e.V.",
+     "vues": "187.758 Aufrufe",
+     "date": "vor 7 Jahren",
+     "duree": "2:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l15BdS2HJgtfPyrqRwzI-VEDm_3cXsE0W-tk9JHGDmYrc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "USARE IL",
+     [
+      {
+       "t": "DEFIBRILLATORE",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AtUf6M4gSOE",
+     "titre": "Funzioni ed utilizzo del Defibrillatore semiautomatico esterno (DAE o AED)",
+     "chaine": "Francesco Pastore",
+     "vues": "91K visualizzazioni",
+     "date": "9 anni fa",
+     "duree": "8:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfRDmMmjFPRFDlWG23Pi17PR-4-s9X493VBJbZlYcpwA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "USAR O",
+     [
+      {
+       "t": "DESFIBRILADOR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oElJmrUlEB8",
+     "titre": "SAMU 192: Como usar um desfibrilador em caso de parada cardíaca?",
+     "chaine": "Ministério da Saúde",
+     "vues": "39 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/x_MfzMoYMoobOPS2z7qwwgvRSQTz21fjF4s8eWh_a_z5gtdDXH4H_MEwE1yA2ITYc-Sx9l3D=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "DEFİBRİLATÖR",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "KULLANMAK"
+    ],
+    "video": {
+     "id": "i3L833QD8Q0",
+     "titre": "Yetişkinlerde Temel Yaşam Desteği + OED Kullanımı",
+     "chaine": "Red Eğitim",
+     "vues": "20 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/NKvf4DIcxPcDZc96rpwxSZ9SiOp3jlJOkbNO3fIMMRYZJuin-rGY8oHI_jouYboq5PrP5dSkvQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FOLOSEȘTI",
+     [
+      {
+       "t": "DEFIBRILATORUL",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oLBPAhpUCSw",
+     "titre": "Defibrilatorul Extern Automat (DEA)| MĂSURI DE PRIM AJUTOR",
+     "chaine": "Doctorisa",
+     "vues": "8,6 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "2:06",
+     "avatar": "https://yt3.ggpht.com/kzMaHbw9svX-8pQIysPZyEaAJ9d2pcDDiYyaVm4VRadHhtffX2fQS13VH0sugiZCroutDyiz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "POUŽÍT",
+     [
+      {
+       "t": "DEFIBRILÁTOR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pdEg0R2HJDE",
+     "titre": "První pomoc při srdeční zástavě - naučte se, jak použít automatický externí defibrilátor",
+     "chaine": "WorkMed - kurzy první pomoci a zdraví",
+     "vues": "34 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHKSqSi-7iNbNL8hwi2EqO4afGAkrpujc2sFHBzaNidQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "DEFIBRILLÁTOR",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "HASZNÁLATA"
+    ],
+    "video": {
+     "id": "-6vw3Ki0f-w",
+     "titre": "6. Defibrillátor használata - Elsősegélynyújtási ismeretek 4.0",
+     "chaine": "elsosegely. hu",
+     "vues": "72 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "2:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lI2WXIOf2Avm3PQP5KsMW20uWm6ivgxXndmOOPGZwES6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΧΡΗΣΙΜΟΠΟΙΕΙΣ",
+     [
+      {
+       "t": "ΑΠΙΝΙΔΩΤΗ",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Zz2XBMI9Igo",
+     "titre": "Χρήση εξωτερικού αυτόματου απινιδωτή",
+     "chaine": "Despoina Parasyri",
+     "vues": "40 χιλ. προβολές",
+     "date": "πριν από 12 έτη",
+     "duree": "6:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mv3Q4mmczDnuH2wVkH1ErQCqscT7A6o93UzT171eWQ44k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "KORISTITI",
+     [
+      {
+       "t": "DEFIBRILATOR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5-oWrpjPt7c",
+     "titre": "Upotreba defibrilatora (AED) – korak po korak",
+     "chaine": "Ruke govore",
+     "vues": "270 pregleda",
+     "date": "pre 9 meseci",
+     "duree": "4:00",
+     "avatar": "https://yt3.ggpht.com/y6-vz10lsVqIQIq5qn_3MP_qyB8d1G_ap-43pWJChp1tjeJxJkV5ZWXBSm_pdfqiZHGTaLE5nQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "USAR UN",
+     [
+      {
+       "t": "DESFIBRILADOR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5TkFfGlUy40",
+     "titre": "Uso del Desfibrilador Externo Semiautomático",
+     "chaine": "Escuela de Pacientes CyL",
+     "vues": "506 K visualizaciones",
+     "date": "hace 12 años",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/67fiEvOKS6e8bXZBkjyAYhmXYYyLJG83Xfp7ZmkKXeUQfaYNE536dCZ4Rp2KnjK-Dfri8UMiaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "USAR UN",
+     [
+      {
+       "t": "DESFIBRILADOR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0CrQn73pIXE",
+     "titre": "Salvemos Vidas: Uso del DEA (desfibrilador externo automático)",
+     "chaine": "UTalcaTV",
+     "vues": "15 k vistas",
+     "date": "hace 3 años",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/oEvEdpjQf5WAXSQ80V91Ke5lxvTqUp5CBEVFq1vF7ycIEhTjm8887rcPaUKl3tOR_LLS1dY0KPs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UŻYĆ",
+     [
+      {
+       "t": "DEFIBRYLATORA",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZVteqRHc8rw",
+     "titre": "Instrukcja użycia defibrylatora AED",
+     "chaine": "Autostrada Wielkopolska",
+     "vues": "28 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "2:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwAUNizjC9MH0v3mlQYm1lb12xfTa_B-6xNE1s7W3SnQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POUŽIŤ",
+     [
+      {
+       "t": "DEFIBRILÁTOR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hd8YGb6Sofo",
+     "titre": "Ako použiť AED defibrilátor pri zástave srdca",
+     "chaine": "Slovenské elektrárne",
+     "vues": "16 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "3:47",
+     "avatar": "https://yt3.ggpht.com/QaDnrSjaHrNz6CiCmJPxjuKtMSEBQkbQZcocBhZALSpsH0RLDuIxldoQttbIaj-WsmJ9Bhtf=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "KORISTITI",
+     [
+      {
+       "t": "DEFIBRILATOR",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7D6KbNXwBsE",
+     "titre": "Kako defibrilatorom spasiti život?",
+     "chaine": "Grad Jastrebarsko",
+     "vues": "4,5 tis. pregleda",
+     "date": "prije 9 godina",
+     "duree": "7:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3PFgj6o9vAF2dTg2p1q1RqgjUTPIeKhBRpnNQDPLT2Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "ANVÄNDA EN",
+     [
+      {
+       "t": "HJÄRTSTARTARE",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "keSon22ZwkU",
+     "titre": "Hur använder jag en hjärtstartare?",
+     "chaine": "Hjärt -Lungfonden",
+     "vues": "11 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "1:39",
+     "avatar": "https://yt3.ggpht.com/AsSP50X5Tg7lnupedMeasQWXPwg2yXSZ0tuuqjNzwrPfvUl2GwtP3i7rF595n5YGZirfMUhElFU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LIETOT",
+     [
+      {
+       "t": "DEFIBRILATORU",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7S0on0TciLo",
+     "titre": "Kas ir ārējais automātiskais defibrilators?",
+     "chaine": "NMP dienests",
+     "vues": "4,8 tūkst. skatījumu",
+     "date": "pirms 2 gadiem",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIlLrN4Jo7T6hLK6AKHwwjxXcg_a6-AA4WXX6gPArZ1bc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min, lai iemācītos"
+    ]
+   }
+  }
+ ]
+}

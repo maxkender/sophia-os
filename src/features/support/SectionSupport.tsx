@@ -1,4 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { BadgePlateforme } from "@/features/ruul/BadgePlateforme";
+import { plateformeDuCanal } from "@/features/ruul/canal";
 import * as React from "react";
 import { useSearchParams } from "react-router-dom";
 
@@ -49,12 +51,7 @@ const ONGLETS_SUPPORT: readonly { cle: OngletSupport; contenu: string }[] = [
   { cle: "controle", contenu: "🎛️ Contrôle" },
   { cle: "bot", contenu: "⚙️ Réglages du bot" },
 ];
-type VueBoite = "messagerie" | "repondre" | "toutes";
-const VUES_BOITE: readonly { cle: VueBoite; contenu: string }[] = [
-  { cle: "messagerie", contenu: "Par posteur" },
-  { cle: "repondre", contenu: "À répondre" },
-  { cle: "toutes", contenu: "Toutes les demandes" },
-];
+type VueBoite = "messagerie";
 /** Les anciens onglets (liens déjà partagés : ?onglet=boite, ?onglet=tester…) mènent au bon endroit. */
 const ANCIENS: Record<string, OngletSupport> = {
   repondre: "boite", toutes: "boite", apercu: "bot", tester: "bot", consignes: "bot", regles: "bot", catalogue: "bot", documents: "bot", exemples: "bot", tests: "bot", suivi: "bot",
@@ -70,7 +67,6 @@ export function SectionSupport() {
   const [params, setParams] = useSearchParams();
   const brut = params.get("onglet") ?? "";
   const onglet: OngletSupport = ONGLETS_SUPPORT.some((o) => o.cle === brut) ? (brut as OngletSupport) : ANCIENS[brut] ?? "boite";
-  const vue: VueBoite = brut === "repondre" || brut === "toutes" ? brut : "messagerie";
   const choisir = (o: OngletSupport | VueBoite) => {
     const p = new URLSearchParams(params);
     p.set("onglet", o === "messagerie" ? "boite" : o);
@@ -90,12 +86,9 @@ export function SectionSupport() {
         />
       </div>
       {toutes.error && <p className="text-sm text-destructive">{(toutes.error as Error).message}</p>}
-      {onglet === "boite" && (
-        <Segments libelle="Vue de la boîte" options={VUES_BOITE.map((o) => (o.cle === "repondre" && n > 0 ? { ...o, contenu: `${o.contenu} (${n})` } : o))} actif={vue} onChange={choisir} />
-      )}
-      {onglet === "boite" && vue === "messagerie" && <Boite />}
-      {onglet === "boite" && vue === "repondre" && <ARepondre lignes={toutes.data ?? []} charge={toutes.isLoading} />}
-      {onglet === "boite" && vue === "toutes" && <Toutes lignes={toutes.data ?? []} />}
+      {/* 22/11 (Max) : une seule vue « Par posteur », avec un filtre « À répondre / Tout » (les anciennes vues
+          « À répondre » et « Toutes les demandes » ne sont plus affichées ; leurs adresses mènent ici). */}
+      {onglet === "boite" && <Boite />}
       {onglet === "entrainer" && <Entrainer />}
       {onglet === "controle" && <Controle />}
       {onglet === "bot" && <BotSait initial={(SOUS_BOT as readonly string[]).includes(brut) ? (brut as SousBot) : "tester"} />}
@@ -164,7 +157,7 @@ const quand = (at: string) => new Date(at).toLocaleString("fr-FR", { day: "2-dig
 
 // --- a) À répondre ----------------------------------------------------------------
 
-function ARepondre({ lignes, charge }: { lignes: LigneToutes[]; charge: boolean }) {
+export function ARepondre({ lignes, charge }: { lignes: LigneToutes[]; charge: boolean }) {
   const [bot, setBot] = React.useState("");
   const liste = aRepondre(lignes).filter((l) => !bot || l.bot_responsable === bot || l.regle_par_bot === bot || l.remonte_par === bot);
   return (
@@ -202,7 +195,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
       else {
         await enregistrerEntree(null, {
           question: l.texte.slice(0, 500), formulations: [l.texte.slice(0, 500)], reponse: texte.trim(), action: null, niveau: "bot",
-          portee: l.plateforme === "ruul" || l.plateforme === "upwork" ? l.plateforme : "tous", categorie: l.categorie, actif: true, valide: true,
+          portee: l.plateforme === "ruul" || l.plateforme === "upwork" || l.plateforme === "mellow" ? l.plateforme : "tous", categorie: l.categorie, actif: true, valide: true,
         });
       }
     },
@@ -219,7 +212,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
           <div className="flex flex-wrap items-center gap-2">
             <b>{l.nom}</b>
             {l.email && <span className="text-muted-foreground text-xs">{l.email}</span>}
-            {l.plateforme && <Badge variant="outline">{l.plateforme === "ruul" ? "Ruul" : "Upwork"}</Badge>}
+            {l.plateforme && <BadgePlateforme plateforme={plateformeDuCanal(l.plateforme)} />}
             <Badge variant="outline">{SOURCES[l.source] ?? l.source}</Badge>
             <ChezBot d={l} />
             <QuiAAgi d={l} />
@@ -238,7 +231,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
             <p className="pb-1 text-muted-foreground text-xs uppercase">La fiche</p>
             {fiche ? (
               <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-xs">
-                <dt className="text-muted-foreground">Plateforme</dt><dd>{fiche.plateforme === "ruul" ? "Ruul" : "Upwork"}{fiche.debut ? ` · début ${fiche.debut}` : ""}</dd>
+                <dt className="text-muted-foreground">Plateforme</dt><dd>{fiche.plateforme === "ruul" ? "Ruul (US)" : fiche.plateforme === "mellow" ? "Mellow" : "Upwork"}{fiche.debut ? ` · début ${fiche.debut}` : ""}</dd>
                 <dt className="text-muted-foreground">Étape</dt><dd>{fiche.manque.length ? `manque : ${fiche.manque.join(", ")}` : "tout fait"}</dd>
                 <dt className="text-muted-foreground">Paie</dt><dd>{fiche.derniere_paie?.semaine ? `${fiche.derniere_paie.semaine} · ${fiche.derniere_paie.statut ?? "?"}${fiche.derniere_paie.montant != null ? ` · ${fiche.derniere_paie.montant} $` : ""}` : "—"}</dd>
                 {fiche.ruul && <><dt className="text-muted-foreground">Ruul</dt><dd>{fiche.ruul.statut ?? "?"}</dd></>}
@@ -272,7 +265,7 @@ function CarteARepondre({ l }: { l: LigneToutes }) {
               {type === "regle" ? (
                 <Textarea value={texteRegle} onChange={(e) => setRegle(e.target.value)} rows={3} aria-label="La règle apprise" />
               ) : (
-                <p className="text-muted-foreground text-xs">La question et ta réponse entrent au catalogue, validées, pour {l.plateforme === "ruul" ? "Ruul" : l.plateforme === "upwork" ? "Upwork" : "tous"}.</p>
+                <p className="text-muted-foreground text-xs">La question et ta réponse entrent au catalogue, validées, pour {l.plateforme === "ruul" ? "Ruul" : l.plateforme === "mellow" ? "Mellow" : l.plateforme === "upwork" ? "Upwork" : "tous"}.</p>
               )}
             </>
           )}
@@ -299,7 +292,7 @@ function BoutonCapture({ capture }: { capture: string }) {
 
 // --- b) Toutes les demandes ----------------------------------------------------------
 
-function Toutes({ lignes }: { lignes: LigneToutes[] }) {
+export function Toutes({ lignes }: { lignes: LigneToutes[] }) {
   const [f, setF] = React.useState<FiltresToutes>({ q: "", source: "", statut: "", niveau: "", qui: "", bot: "" });
   const [ouverte, setOuverte] = React.useState<string | null>(null);
   const liste = filtrerToutes(lignes, f);
@@ -449,7 +442,7 @@ function BotSait({ initial }: { initial: SousBot }) {
 
 /** Aperçu posteur : la page Help exacte d'un posteur réel ou d'un faux profil Upwork / Ruul. */
 function ApercuPosteur() {
-  const [mode, setMode] = React.useState<"vrai" | "upwork" | "ruul">("upwork");
+  const [mode, setMode] = React.useState<"vrai" | "upwork" | "ruul" | "mellow">("upwork");
   const [recherche, setRecherche] = React.useState("");
   const [posteur, setPosteur] = React.useState<PosteurTrouve | null>(null);
   const trouves = useQuery({ queryKey: ["bot", "posteurs", recherche], queryFn: () => chercherPosteurs(recherche), enabled: mode === "vrai" && recherche.trim().length >= 2 });
@@ -460,7 +453,7 @@ function ApercuPosteur() {
       <Card>
         <CardContent className="space-y-2 p-4">
           <Segments libelle="Quel posteur" actif={mode} onChange={(m) => { setMode(m); setPosteur(null); }}
-            options={[{ cle: "upwork", contenu: "Faux profil Upwork" }, { cle: "ruul", contenu: "Faux profil Ruul" }, { cle: "vrai", contenu: "Vrai posteur" }]} />
+            options={[{ cle: "upwork", contenu: "Faux profil Upwork" }, { cle: "mellow", contenu: "Faux profil Mellow" }, { cle: "ruul", contenu: "Faux profil Ruul (US)" }, { cle: "vrai", contenu: "Vrai posteur" }]} />
           {mode === "vrai" && (
             posteur ? (
               <p className="text-sm">Vu comme <b>{posteur.nom}</b> ({posteur.plateforme === "ruul" ? "Ruul" : "Upwork"}) ·{" "}

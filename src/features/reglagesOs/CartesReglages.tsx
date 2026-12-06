@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useAuth } from "@/features/auth/AuthContext";
+import { SLUGS_APPLICATIONS } from "@/features/moteur/catalogueApplications";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 
 import { isoVersLocalParis, lireReglagesBruts, localParisVersIso, RAISONS_FIN_UPWORK, remplirVariables, variablesInconnues } from "./api";
@@ -84,7 +85,8 @@ function ChampTexte({
 const CLES_UPWORK = ["accueil_message_texte", "arret_raison_upwork"] as const;
 /** Les variables du message de bienvenue (fonction upwork, messageAccueil). */
 /** 1/11 : plus de mot de passe ni de guide (Upwork) : le lien « Set my password », créé à l'envoi. */
-export const VARIABLES_ACCUEIL = ["prenom", "url", "email", "lien_mot_de_passe", "handle", "slack", "date"] as const;
+/** 19/11 : {niche}, la niche du warm-up, celle du label du compte (running, study, general knowledge…). */
+export const VARIABLES_ACCUEIL = ["prenom", "url", "email", "lien_mot_de_passe", "handle", "niche", "slack", "date"] as const;
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
 
 /** Le lundi qui suit aujourd'hui (Paris), pour l'aperçu. */
@@ -120,6 +122,7 @@ export function CarteMessagesUpwork() {
     email: "anas@sophia.com",
     lien_mot_de_passe: `${OS_URL}/set-password?t=…`,
     handle: "ana.studies",
+    niche: "study",
     slack: texte(lu.data?.slack_lien_invitation) || "https://join.slack.com/…",
     date: dateAnglaise(prochainLundi()),
   };
@@ -248,7 +251,8 @@ export function CarteCohorteAccueil() {
 
 const CLES_TEXTES = ["lien_1000", "ckd_raison_textes", "slack_boutons"] as const;
 export const CHAMPS_LIEN_1000 = ["titre", "message", "titre_relance", "message_relance"] as const;
-export const APPLIS_LIEN_1000 = ["sophia", "unswipe", "micabo"] as const;
+/** Un lien par application du catalogue : une application sans lien recevrait celui de Sophia. */
+export const APPLIS_LIEN_1000 = SLUGS_APPLICATIONS;
 export const CHAMPS_RAISON = ["shadowban_zero", "shadowban_faibles", "vues_basses", "posts_manquants"] as const;
 export const CHAMPS_BOUTONS = [
   "done", "aide", "stop", "confirmer_titre", "confirmer_texte", "confirmer_oui", "confirmer_non", "merci",
@@ -306,7 +310,7 @@ export function CarteTextesPosteurs() {
             <ChampTexte key={k} id={`lien1000-${k}`} label={t(`reglagesOs.textes.lien.${k}`)} valeur={b.lien[k]!} admin={admin}
               lignes={k.startsWith("titre") ? 1 : 3} onChange={(v) => setB({ ...b, lien: { ...b.lien, [k]: v } })} />
           ))}
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {APPLIS_LIEN_1000.map((k) => (
               <label key={k} className="block space-y-1 text-sm">
                 <span className="font-medium">{t("reglagesOs.textes.lienAppli", { appli: k })}</span>

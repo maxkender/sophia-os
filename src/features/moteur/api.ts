@@ -104,7 +104,7 @@ import {
   type AssignationABlancLog,
   type AssignationABlancResultat,
 } from "./assignationABlanc";
-import type { ContenusABlancResultat, SlideshowABlanc } from "./contenusABlanc";
+import { type ContenusABlancResultat, mediasDesSlides, type SlideshowABlanc } from "./contenusABlanc";
 
 export type { EloImportRapport };
 export type { ApplicationOs };
@@ -582,13 +582,35 @@ export async function listerComptes(): Promise<CompteAvecDetails[]> {
  * ni assigné ni mesuré par le serveur, qui ne lit que les comptes actifs.
  * L'éditeur et les tests gardent `listerComptes` (actifs seulement).
  */
+/**
+ * 30/11 : la base rend 1 000 lignes au plus par requête. Au-delà (1 793 profils, 1 874 comptes ce jour-là), la page
+ * Posters n'en voyait qu'une partie : 9 posteurs italiens affichés au lieu de 64. On lit donc page par page, dans un
+ * ordre stable (la requête doit trier sur une clé unique en dernier), jusqu'à une page incomplète.
+ */
+export async function toutesLesLignes<T>(
+  requete: (de: number, a: number) => PromiseLike<{ data: T[] | null; error: unknown }>,
+  taille = 1000,
+): Promise<T[]> {
+  const tout: T[] = [];
+  for (let de = 0; ; de += taille) {
+    const { data, error } = await requete(de, de + taille - 1);
+    if (error) throw error;
+    const lot = data ?? [];
+    tout.push(...lot);
+    if (lot.length < taille) return tout;
+  }
+}
+
 export async function listerComptesAvecDormants(): Promise<CompteAvecDetails[]> {
-  const { data, error } = await supabase
-    .from("comptes")
-    .select("*, comptes_reference(handle_tiktok), applications(slug), profiles(prenom, nom, upwork_url)")
-    .order("created_at", { ascending: false });
-  if (error) throw error;
-  return ((data ?? []) as CompteAvecDetails[]).map((c) => {
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("comptes")
+      .select("*, comptes_reference(handle_tiktok), applications(slug), profiles(prenom, nom, upwork_url)")
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
+  return (data as CompteAvecDetails[]).map((c) => {
     const app = (c as { applications?: { slug?: string } }).applications;
     return {
       ...c,
@@ -753,18 +775,21 @@ export async function supprimerCompte(id: string): Promise<void> {
 // --- Posters ----------------------------------------------------------------
 
 export async function listerPosters(): Promise<PosterProfil[]> {
-  const { data: profils, error } = await supabase
-    .from("profiles")
-    .select(
-      "id, prenom, nom, email, langues, nationalite, upwork_url, upwork_contrat_url, email_perso, manager_id, is_active, must_change_password, cout_mensuel, zone_recrutement, photo_url, cohorte_lundi",
-    )
-    .order("created_at", { ascending: false });
-  if (error) throw error;
+  // 30/11 : page par page (plus de 1 000 profils, rôles et comptes : la liste était tronquée).
+  const profils = await toutesLesLignes((de, a) =>
+    supabase
+      .from("profiles")
+      .select(
+        "id, prenom, nom, email, langues, nationalite, upwork_url, upwork_contrat_url, email_perso, manager_id, is_active, must_change_password, cout_mensuel, zone_recrutement, photo_url, cohorte_lundi",
+      )
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
 
-  const { data: roles, error: errRoles } = await supabase
-    .from("user_roles")
-    .select("user_id, role");
-  if (errRoles) throw errRoles;
+  const roles = await toutesLesLignes((de, a) =>
+    supabase.from("user_roles").select("user_id, role").order("user_id").order("role").range(de, a),
+  );
   const parUtilisateur = new Map((roles ?? []).map((r) => [r.user_id, r.role]));
 
   // Le pseudo TikTok du poster vit sur son compte de publication ; on rapatrie
@@ -775,14 +800,17 @@ export async function listerPosters(): Promise<PosterProfil[]> {
   // après une migration, bundle périmé en cache navigateur…) doit afficher une
   // erreur, pas « 0 compte » sur chaque créateur — ce mensonge ressemble à une
   // perte de données.
-  const { data: comptes, error: errComptes } = await supabase
-    .from("comptes")
-    .select(
-      "id, poster_id, type_compte, langue, pays, application_id, parts_applications, handle_tiktok, persona_nom, persona_bio, avatar_url, classement, classement_maj_at, warmup_started_at, warmup_ends_at, comptes_reference(handle_tiktok), applications(slug)",
-    )
-    .eq("is_active", true)
-    .order("created_at", { ascending: false });
-  if (errComptes) throw errComptes;
+  const comptes = await toutesLesLignes((de, a) =>
+    supabase
+      .from("comptes")
+      .select(
+        "id, poster_id, type_compte, langue, pays, application_id, parts_applications, handle_tiktok, persona_nom, persona_bio, avatar_url, classement, classement_maj_at, warmup_started_at, warmup_ends_at, comptes_reference(handle_tiktok), applications(slug)",
+      )
+      .eq("is_active", true)
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
   const comptesParPoster = new Map<string, CompteResumePoster[]>();
   for (const c of comptes ?? []) {
     const ref = (c as { comptes_reference?: { handle_tiktok?: string } }).comptes_reference;
@@ -1942,16 +1970,18 @@ export async function lireCohorteAccueil(): Promise<ContexteAccueil> {
  * (null s'il n'est pas connu). Lecture admin (RLS de `hub_posteurs`).
  */
 export async function lireZonesCohorteRuul(): Promise<Map<string, string | null>> {
-  const { data, error } = await supabase
-    .from("hub_posteurs")
-    .select("profile_id, hm_zone_id")
-    .eq("statut", "cree");
-  if (error) {
-    console.warn(`[posters] cohorte Ruul non lue : ${error.message}`);
+  // 1/12 : par pages (plus de 1 000 fiches du site à venir).
+  let data: { profile_id: string | null; hm_zone_id: string | null }[];
+  try {
+    data = await toutesLesLignes((de, a) =>
+      supabase.from("hub_posteurs").select("profile_id, hm_zone_id").eq("statut", "cree").order("hub_id").range(de, a),
+    );
+  } catch (e) {
+    console.warn(`[posters] cohorte Ruul non lue : ${e instanceof Error ? e.message : String(e)}`);
     return new Map();
   }
   return new Map(
-    ((data ?? []) as { profile_id: string | null; hm_zone_id: string | null }[])
+    data
       .filter((r) => r.profile_id)
       .map((r) => [r.profile_id as string, r.hm_zone_id]),
   );
@@ -2884,6 +2914,63 @@ async function lireVuesParJour(du: string, au: string) {
   return lire(base);
 }
 
+/** Combien de posts la carte « Top posts d'hier » lit (elle en montre 8). */
+const TOP_POSTS_VEILLE = 15;
+
+/**
+ * Les posts d'hier les plus vus. `applicationId` : seulement ceux qui promeuvent cette application (0887) ; sans
+ * lui, toutes applications confondues.
+ */
+function lireTopPostsVeille(veille: string, applicationId?: string | null) {
+  let q = supabase
+    .from("passages")
+    .select("id, compte_id, application_id, vues, publie_url, contenus(titre), comptes(handle_tiktok, persona_nom)")
+    .eq("statut", "publie")
+    .eq("date_publication_prevue", veille)
+    .not("vues", "is", null);
+  if (applicationId) q = q.eq("application_id", applicationId);
+  return q.order("vues", { ascending: false }).limit(TOP_POSTS_VEILLE);
+}
+
+// deno-lint-ignore no-explicit-any
+function versPostsVeille(lignes: any[] | null | undefined): PilotageDashboard["postsVeille"] {
+  return (lignes ?? []).map((p) => ({
+    id: p.id as string,
+    titre: (p.contenus?.titre as string | null) ?? null,
+    handle: (p.comptes?.handle_tiktok as string | null) ?? null,
+    vues: Number(p.vues ?? 0),
+    publie_url: (p.publie_url as string | null) ?? null,
+    compte_id: p.compte_id as string,
+    application_id: (p.application_id as string | null) ?? null,
+  }));
+}
+
+/** Pilotage, « Top posts d'hier » d'UNE application (0887). */
+export async function chargerTopPostsVeilleApplication(applicationId: string): Promise<PilotageDashboard["postsVeille"]> {
+  const veille = ajouterJoursParisCalendaire(aujourdhuiParis(), -1);
+  const { data, error } = await lireTopPostsVeille(veille, applicationId);
+  if (error) throw error;
+  return versPostsVeille(data);
+}
+
+/**
+ * Pilotage, « Vues par jour » d'UNE application (0887) : la même série que `vuesSerie`, limitée aux posts qui
+ * promeuvent cette application (`vues_par_jour_publication_app`).
+ */
+export async function chargerVuesParJourApplication(applicationId: string): Promise<PilotageDashboard["vuesSerie"]> {
+  const auj = aujourdhuiParis();
+  const veille = ajouterJoursParisCalendaire(auj, -1);
+  const { data, error } = await supabase
+    .from("vues_par_jour_publication_app")
+    .select("jour, vues, posts_mesures, nb_comptes, vues_j1, vues_j3, vues_j7, posts_j1, posts_j3, posts_j7, med, med_j1, med_j3, med_j7")
+    .eq("application_id", applicationId)
+    .gte("jour", ajouterJoursParisCalendaire(auj, -JOURS_VUES_PILOTAGE))
+    .lte("jour", veille)
+    .order("jour", { ascending: true });
+  if (error) throw error;
+  return serieVuesParJour(data ?? [], veille);
+}
+
 /** Données Pilotage : courbe vues, classements ELO / recruteurs, alertes posts. */
 export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
   // Fuseau Paris (comme minuit / assignation) — pas l'heure locale du navigateur.
@@ -2907,14 +2994,7 @@ export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
       .eq("is_active", true),
     supabase.from("user_roles").select("user_id, role"),
     supabase.from("profiles").select("id, prenom, nom, manager_id, is_active"),
-    supabase
-      .from("passages")
-      .select("id, compte_id, application_id, vues, publie_url, contenus(titre), comptes(handle_tiktok, persona_nom)")
-      .eq("statut", "publie")
-      .eq("date_publication_prevue", veille)
-      .not("vues", "is", null)
-      .order("vues", { ascending: false })
-      .limit(15),
+    lireTopPostsVeille(veille),
   ]);
   if (errSerie) throw errSerie;
   if (errComptes) throw errComptes;
@@ -3069,16 +3149,7 @@ export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
 
   const postsJours = await chargerPostsJours(ajouterJoursParisCalendaire(auj, -JOURS_POSTS_PILOTAGE), veille);
 
-  // deno-lint-ignore no-explicit-any
-  const postsVeilleMapped = ((postsVeille ?? []) as any[]).map((p) => ({
-    id: p.id as string,
-    titre: (p.contenus?.titre as string | null) ?? null,
-    handle: (p.comptes?.handle_tiktok as string | null) ?? null,
-    vues: Number(p.vues ?? 0),
-    publie_url: (p.publie_url as string | null) ?? null,
-    compte_id: p.compte_id as string,
-    application_id: (p.application_id as string | null) ?? null,
-  }));
+  const postsVeilleMapped = versPostsVeille(postsVeille);
 
   return {
     vuesSerie: serieVuesParJour(serie ?? [], veille),
@@ -5656,6 +5727,14 @@ export type { AssignationABlancLog, AssignationABlancResultat };
  * rendue (elle porte `resultat`, partiel compris). Partagé par le test d'un
  * compte et le test de notation / placement de quelques slideshows.
  */
+/** 30/11 : le serveur refuse un 2e test à blanc sur la même instance (409) : on peut réessayer. */
+export class InstanceABlancOccupee extends Error {}
+
+/** Attente avant un nouvel essai quand l'instance est occupée : 4 à 8 s. */
+const ATTENTE_INSTANCE_MS = () => 4_000 + Math.random() * 4_000;
+/** Au plus 10 minutes d'attente (les autres tests finissent en 150 s chacun au plus). */
+const ESSAIS_INSTANCE_MAX = 100;
+
 async function posterFluxABlanc(
   corps: Record<string, unknown>,
   onLog?: (ligne: AssignationABlancLog) => void,
@@ -5690,6 +5769,7 @@ async function posterFluxABlanc(
     if (/idle timeout|150s/i.test(message)) {
       message = "Timeout Edge (150s) — relance le test à blanc.";
     }
+    if (res.status === 409) throw new InstanceABlancOccupee(message);
     throw new Error(message);
   }
 
@@ -5780,16 +5860,26 @@ export async function lancerContenusABlanc(
   langue: string | null,
   onLog?: (ligne: AssignationABlancLog) => void,
 ): Promise<ContenusABlancResultat> {
-  const fin = await posterFluxABlanc(
-    {
-      mode: "contenus",
-      applicationId,
-      contenuIds,
-      ...(langue ? { langue } : {}),
-    },
-    onLog,
-  );
-  return fin.resultat as ContenusABlancResultat;
+  const corps = {
+    mode: "contenus",
+    applicationId,
+    contenuIds,
+    ...(langue ? { langue } : {}),
+  };
+  // 30/11 : plusieurs tests lancés ensemble (un par lot, un par label) peuvent tomber sur la même instance, qui n'en
+  // fait qu'un à la fois (409) : on attend et on réessaie, au lieu d'échouer.
+  for (let essai = 1; ; essai += 1) {
+    try {
+      const fin = await posterFluxABlanc(corps, onLog);
+      return fin.resultat as ContenusABlancResultat;
+    } catch (e) {
+      if (!(e instanceof InstanceABlancOccupee) || essai >= ESSAIS_INSTANCE_MAX) throw e;
+      if (essai === 1) {
+        onLog?.({ at: new Date().toISOString(), detail: "Un autre test tourne sur le serveur : en attente de son tour…" });
+      }
+      await new Promise((r) => setTimeout(r, ATTENTE_INSTANCE_MS()));
+    }
+  }
 }
 
 /** Ids des labels qui servent une application (`label_applications`) ; [] avant 0256. */
@@ -5817,7 +5907,7 @@ export async function listerSlideshowsLabelABlanc(
 ): Promise<SlideshowABlanc[]> {
   let q = supabase
     .from("contenus")
-    .select("id, titre, langue_source, vues_source, created_at, contenu_labels!inner(label_id)")
+    .select("id, titre, langue_source, vues_source, created_at, structure_slides, contenu_labels!inner(label_id)")
     .eq("contenu_labels.label_id", labelId)
     .eq("statut", "valide")
     .eq("import_statut", "done")
@@ -5827,12 +5917,23 @@ export async function listerSlideshowsLabelABlanc(
   if (r) q = q.ilike("titre", `%${r}%`);
   const { data, error } = await q;
   if (error) throw error;
-  return ((data ?? []) as Array<Record<string, unknown>>).map((c) => ({
+  const lignes = (data ?? []) as Array<Record<string, unknown>>;
+  // 30/11 : les images des slides (aperçu dans la liste et les résultats), lues dans la médiathèque. Un échec de
+  // lecture ne bloque pas le test : la liste reste, sans images.
+  const medias = new Map(lignes.map((c) => [String(c.id), mediasDesSlides(c.structure_slides)]));
+  const ids = [...new Set([...medias.values()].flat())];
+  const urls = new Map<string, string>();
+  for (const lot of decouperEnLots(ids, 300)) {
+    const { data: m } = await supabase.from("media_library").select("id, url").in("id", lot);
+    for (const x of (m ?? []) as Array<{ id: string; url: string | null }>) if (x.url) urls.set(String(x.id), x.url);
+  }
+  return lignes.map((c) => ({
     id: String(c.id),
     titre: (c.titre as string | null) ?? null,
     langue_source: (c.langue_source as string | null) ?? null,
     vues_source: c.vues_source === null || c.vues_source === undefined ? null : Number(c.vues_source),
     created_at: String(c.created_at ?? ""),
+    slides: (medias.get(String(c.id)) ?? []).map((id) => urls.get(id)).filter((u): u is string => Boolean(u)),
   }));
 }
 
@@ -5995,27 +6096,57 @@ export interface SuiviMinuit {
 
 /** État de l'assignation d'une date, compte par compte : passages v-next
  *  (source de vérité), avec le post pont pour l'ouverture admin / poster. */
+const PAGE_SUIVI = 1000;
+
+/** Toutes les lignes d'une requête, par pages de 1 000 (plafond PostgREST), même forme `{ data, error }`. */
+async function lireParPagesSuivi<T>(
+  requete: (from: number, to: number) => PromiseLike<{ data: T[] | null; error: unknown }>,
+): Promise<{ data: T[]; error: unknown }> {
+  const toutes: T[] = [];
+  for (let from = 0; ; from += PAGE_SUIVI) {
+    const { data, error } = await requete(from, from + PAGE_SUIVI - 1);
+    if (error) return { data: toutes, error };
+    const lot = data ?? [];
+    toutes.push(...lot);
+    if (lot.length < PAGE_SUIVI) return { data: toutes, error: null };
+  }
+}
+
 export async function suiviAssignation(date: string): Promise<SuiviMinuit[]> {
+  // 27/11 : par pages. Une requête PostgREST s'arrête à 1 000 lignes ; avec ~1 050 passages par jour,
+  // les comptes au-delà de la 1 000e ligne apparaissaient « incomplets » (et « Passages prêts » plafonnait à 1 000).
   const [comptesRes, passagesRes, postsRes, regRes] = await Promise.all([
-    supabase
-      .from("comptes")
-      .select(
-        "id, persona_nom, handle_tiktok, avatar_url, langue, posts_par_jour, warmup_started_at, warmup_ends_at",
-      )
-      .eq("is_active", true)
-      .order("persona_nom", { nullsFirst: false }),
-    supabase
-      .from("passages")
-      .select("id, compte_id, post_id, statut")
-      .eq("date_publication_prevue", date)
-      .order("created_at"),
-    supabase
-      .from("posts")
-      .select("id, compte_id, type, statut, pipeline_statut, pipeline_etape, pipeline_erreur")
-      .eq("date_publication_prevue", date)
-      .eq("est_test", false)
-      .in("type", ["contenu", "video"])
-      .order("created_at"),
+    lireParPagesSuivi((from, to) =>
+      supabase
+        .from("comptes")
+        .select(
+          "id, persona_nom, handle_tiktok, avatar_url, langue, posts_par_jour, warmup_started_at, warmup_ends_at",
+        )
+        .eq("is_active", true)
+        .order("persona_nom", { nullsFirst: false })
+        .order("id")
+        .range(from, to)
+    ),
+    lireParPagesSuivi((from, to) =>
+      supabase
+        .from("passages")
+        .select("id, compte_id, post_id, statut")
+        .eq("date_publication_prevue", date)
+        .order("created_at")
+        .order("id")
+        .range(from, to)
+    ),
+    lireParPagesSuivi((from, to) =>
+      supabase
+        .from("posts")
+        .select("id, compte_id, type, statut, pipeline_statut, pipeline_etape, pipeline_erreur")
+        .eq("date_publication_prevue", date)
+        .eq("est_test", false)
+        .in("type", ["contenu", "video"])
+        .order("created_at")
+        .order("id")
+        .range(from, to)
+    ),
     supabase.from("reglages").select("valeur").eq("cle", "frequence").maybeSingle(),
   ]);
   if (comptesRes.error) throw comptesRes.error;
@@ -6702,6 +6833,8 @@ export async function creerLabel(
     genre?: "homme" | "femme";
     /** @deprecated Ignoré : les applications d'un label vivent dans `label_applications`. */
     application_id?: string | null;
+    /** 0951 : un label vidéo (« fond + texte »). Envoyé seulement s'il vaut `video`. */
+    format?: "slideshow" | "video";
   },
 ): Promise<Label> {
   const base = slugify(nom);
@@ -6718,6 +6851,7 @@ export async function creerLabel(
         slug,
         couleur: couleur ?? null,
         genre,
+        ...(opts?.format === "video" ? { format: "video" } : {}),
       })
       .select()
       .single();
@@ -8117,7 +8251,9 @@ export async function aDejaPublie(): Promise<boolean> {
  * des labels de tous les comptes.
  */
 export async function comptesDuLabel(labelId: string): Promise<Set<string>> {
-  const { data, error } = await supabase.from("compte_labels").select("compte_id").eq("label_id", labelId);
-  if (error) throw error;
-  return new Set((data ?? []).map((r) => (r as { compte_id: string }).compte_id));
+  // 1/12 : par pages (un label peut porter plus de 1 000 comptes).
+  const data = await toutesLesLignes<{ compte_id: string }>((de, a) =>
+    supabase.from("compte_labels").select("compte_id").eq("label_id", labelId).order("compte_id").range(de, a),
+  );
+  return new Set(data.map((r) => r.compte_id));
 }

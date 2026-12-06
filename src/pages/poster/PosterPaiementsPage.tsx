@@ -6,7 +6,10 @@ import { CalendarCheck, ExternalLink, IdCard, MessageCircle, Wallet } from "luci
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { lireCohorteAccueil } from "@/features/moteur/api";
+import { PaiementsMellow } from "@/features/mellow/PaiementsMellow";
+import { useMonMellow } from "@/features/mellow/setup";
 import { lireMesPaiementsRuul, type MaPaieRuul } from "@/features/ruul/api";
+import { MesPaiementsMellow } from "@/features/mellow/MesPaiementsMellow";
 import { useRegles } from "@/features/regles/api";
 import { finPremiereSemaineRuul, formaterJour, partiesParis, premierPaiementRuul } from "@/features/onboarding/datesRuul";
 
@@ -23,8 +26,13 @@ export function PosterPaiementsPage() {
   const cohorte = useQuery({ queryKey: ["accueil-cohorte"], queryFn: lireCohorteAccueil, staleTime: Infinity });
   // Prompt 21, C8 : le seul lien Slack, le réglage slack_lien_invitation.
   const { slack } = useRegles();
+  // 03/12 (Max) : payé par Mellow (tous sauf les US) : la page Mellow, même hors cohorte du site.
+  const mellow = useMonMellow();
 
-  if (cohorte.isPending) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (cohorte.isPending || mellow.isPending) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (mellow.data?.canal === "mellow") {
+    return <PaiementsMellow m={mellow.data} debutLe={cohorte.data?.cohorteRuul ? (cohorte.data.debutLe ?? null) : null} slack={slack ?? null} />;
+  }
   if (!cohorte.data?.cohorteRuul) return <Navigate to="/calendrier" replace />;
 
   const { emailRuul, identite, debutLe } = cohorte.data;
@@ -63,6 +71,8 @@ export function PosterPaiementsPage() {
       </Card>
 
       <MesPaiements />
+      {/* 03/12 : ce qui a été payé par Mellow (rien tant qu'aucune ligne n'est payée). */}
+      <MesPaiementsMellow />
 
       <Card>
         <CardHeader>
@@ -139,6 +149,17 @@ const COULEUR_STATUT: Record<MaPaieRuul["statut"], string> = {
   none: "text-muted-foreground",
 };
 
+function ajouterJoursIso(jour: string, n: number): string {
+  const d = new Date(`${jour}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+/** « Monday, November 23 » dans la langue du posteur. */
+function formaterJourLong(jour: string, langue: string): string {
+  return new Date(`${jour}T12:00:00Z`).toLocaleDateString(langue || "en", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
+}
+
 /** 0738 : chaque semaine comptée, son montant, son détail et où en est le paiement. */
 export function MesPaiements() {
   const { t, i18n } = useTranslation();
@@ -168,6 +189,15 @@ export function MesPaiements() {
                 <div className="text-right">
                   <div className="font-semibold tabular-nums">{Number(l.total).toFixed(2)} $</div>
                   <div className={`text-xs ${COULEUR_STATUT[l.statut]}`}>{t(`paiementsRuul.statut_${l.statut}`)}</div>
+                  {/* 21/11 (Max) : le lot part le lundi ; la validation bancaire de Ruul prend 1 à 2 jours ouvrés. */}
+                  {l.statut === "processing" && (
+                    <div className="text-xs text-muted-foreground" data-testid="paie-ruul-attendue">
+                      {t("paiementsRuul.envoyeAttendu", {
+                        lundi: formaterJourLong(ajouterJoursIso(l.semaine, 7), i18n.language),
+                        mercredi: formaterJourLong(ajouterJoursIso(l.semaine, 9), i18n.language),
+                      })}
+                    </div>
+                  )}
                 </div>
               </li>
             ))}

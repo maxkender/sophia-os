@@ -1,0 +1,802 @@
+{
+ "id": "dr-050",
+ "format": "iceberg",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of grandpa hobbies",
+  "nl": "IJsberg van opa-hobby's",
+  "hu": "A nagypapa-hobbik jéghegye",
+  "de": "Eisberg der Opa-Hobbys",
+  "it": "Iceberg degli hobby da nonno",
+  "pt-BR": "Iceberg de hobbies de vovô",
+  "sv": "Isberget av morfarshobbyer",
+  "tr": "Dede hobileri buzdağı",
+  "sr": "Ledeni breg dedinih hobija"
+ },
+ "legendes": {
+  "en": "#iceberg #hobbies #grandpa #oldsoul #selfimprovement",
+  "nl": "#ijsberg #hobbys #opa #zelfontwikkeling",
+  "hu": "#jéghegy #hobbi #nagypapa #önfejlesztés",
+  "de": "#eisberg #hobbys #opa #selbstverbesserung",
+  "it": "#iceberg #hobby #nonno #crescitapersonale",
+  "pt-BR": "#iceberg #hobbies #vovô #autodesenvolvimento",
+  "sv": "#isberg #hobbyer #morfar #självutveckling",
+  "tr": "#buzdağı #hobi #dede #kişiselgelişim",
+  "sr": "#hobi #deda #znanje #samorazvoj"
+ },
+ "musique": {
+  "titre": "Loving machine slowed instrumental - ew, gif",
+  "url": "https://www.tiktok.com/music/original-sound-7277055046490032942"
+ },
+ "notes": "Original sur son iceberg à 1,1 M (« Iceberg of ADHD hobbies »), sujet « grandpa ». Sophia au 2e étage (icône). En, nl, hu ; variantes 3, 4, 5. Première livraison neuve en hongrois (langue ouverte le 23/11).",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "grandpa hobbies",
+    "variante": 3
+   },
+   "nl": {
+    "haut": "IJsberg van",
+    "bas": "opa-hobby's",
+    "variante": 4
+   },
+   "hu": {
+    "haut": "A nagypapa-hobbik",
+    "bas": "jéghegye",
+    "variante": 5
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "Opa-Hobbys",
+    "variante": 0
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby da nonno",
+    "variante": 1
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies de vovô",
+    "variante": 2
+   },
+   "sv": {
+    "haut": "Isberget av",
+    "bas": "morfarshobbyer",
+    "variante": 6
+   },
+   "tr": {
+    "haut": "Dede hobileri",
+    "bas": "buzdağı",
+    "variante": 0
+   },
+   "sr": {
+    "haut": "Ledeni breg",
+    "bas": "dedinih hobija",
+    "variante": 5
+   }
+  },
+  {
+   "type": "iceberg",
+   "app": "sophia",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "crosswords",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "chess",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "morning tea",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "long walks",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "a sophia lesson a day",
+       "image": "sophia"
+      },
+      {
+       "t": "fishing",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "radio news",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "pipe stories",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "pickling",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "gardening",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "fixing everything",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "model ships",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "pigeon racing",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "card games",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "old cameras",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "writing letters by hand",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "nl": {
+    "etages": [
+     [
+      {
+       "t": "puzzels",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "schaken",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "ochtendthee",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "lange wandelingen",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "elke dag sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "vissen",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "radionieuws",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "pijpverhalen",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "inmaken",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "tuinieren",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "alles repareren",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "modelschepen",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "duivensport",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "kaarten",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "oude camera's",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "brieven met de hand",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "oneens?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "keresztrejtvény",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "sakk",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "reggeli tea",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "hosszú séták",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "horgászat",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "rádióhírek",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "pipás sztorik",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "savanyúság",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "kertészkedés",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "mindent megjavítani",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "hajómakettek",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "galambászat",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "kártya",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "régi fényképezők",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "kézzel írt levelek",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "kreuzworträtsel",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "schach",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "morgentee",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "lange spaziergänge",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "jeden tag sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "angeln",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "radio hören",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "pfeife",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "einlegen",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "gärtnern",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "alles reparieren",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "modellschiffe",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "brieftauben",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "kartenspiele",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "alte kameras",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "handgeschriebene briefe",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "nicht einverstanden?"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "cruciverba",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "scacchi",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "tè del mattino",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "lunghe passeggiate",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia ogni giorno",
+       "image": "sophia"
+      },
+      {
+       "t": "pesca",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "radiogiornale",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "storie con la pipa",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "sottaceti",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "giardinaggio",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "aggiustare tutto",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "modellini di navi",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "piccioni viaggiatori",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "giochi di carte",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "vecchie fotocamere",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "scrivere lettere a mano",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "palavras cruzadas",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "xadrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "chá da manhã",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "longas caminhadas",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia todo dia",
+       "image": "sophia"
+      },
+      {
+       "t": "pescar",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "rádio de notícias",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "histórias de cachimbo",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "fazer conservas",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "jardinagem",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "consertar tudo",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "navios em miniatura",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "pombos-correio",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "jogos de cartas",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "câmeras antigas",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "escrever cartas à mão",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sv": {
+    "etages": [
+     [
+      {
+       "t": "korsord",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "schack",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "morgonte",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "långa promenader",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia varje dag",
+       "image": "sophia"
+      },
+      {
+       "t": "fiske",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "radionyheter",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "pipskrönor",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "inläggning",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "trädgård",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "laga allt",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "modellskepp",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "brevduvor",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "kortspel",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "gamla kameror",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "skriva brev för hand",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "håller inte med?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "bulmaca",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "satranç",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "sabah çayı",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "uzun yürüyüşler",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "her gün sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "balık tutmak",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "radyo haberleri",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "pipo hikâyeleri",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "turşu kurmak",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "bahçecilik",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "her şeyi tamir",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "gemi maketleri",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "güvercin yarışı",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "kâğıt oyunları",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "eski kameralar",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "elle mektup yazmak",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "ukrštenice",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "jutarnji čaj",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "duge šetnje",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "pecanje",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "vesti na radiju",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "priče uz lulu",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "zimnica",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "baštovanstvo",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "popravka svega",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "makete brodova",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "golubovi pismonoše",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "kartanje",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "stari fotoaparati",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "pisma rukom",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

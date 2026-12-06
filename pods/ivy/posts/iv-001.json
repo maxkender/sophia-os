@@ -1,0 +1,572 @@
+{
+ "id": "iv-001",
+ "theme": "amarillo",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7688908110521502982",
+  "vues": 927600,
+  "publie_le": "2026-09-24",
+  "accroche": "3 Hobbies que te harán más interesante"
+ },
+ "titre": {
+  "es": "3 Hobbies que te harán más interesante",
+  "en": "3 Hobbies that will make you more interesting",
+  "sr": "3 hobija koji te čine zanimljivijom osobom",
+  "hu": "3 hobbi, amitől érdekesebb leszel",
+  "it": "3 hobby che ti renderanno più interessante",
+  "ro": "3 hobby-uri care te fac o persoană mai interesantă",
+  "de": "3 Hobbys, die dich interessanter machen"
+ },
+ "legendes": {
+  "es": "Saber un poco de todo te hace una persona muy interesante ✨📚 #hobbies #aprender #cultura #curiosidad #fyp",
+  "en": "Knowing a little about everything makes you so interesting ✨📚 #hobbies #learning #curiosity #selfimprovement #fyp",
+  "sr": "Kada znaš pomalo o svemu, mnogo si zanimljivija osoba ✨📚 #hobiji #učenje #radoznalost #samorazvoj #fyp",
+  "hu": "Ha mindenről tudsz egy kicsit, sokkal érdekesebb vagy ✨📚 #hobbi #tanulás #kíváncsiság #önfejlesztés #fyp",
+  "it": "Sapere un po' di tutto ti rende una persona interessantissima ✨📚 #hobby #imparare #curiosità #crescitapersonale #fyp",
+  "ro": "Să știi câte puțin din toate te face o persoană foarte interesantă ✨📚 #hobby #invatare #curiozitate #dezvoltarepersonala #fyp",
+  "de": "Von allem ein bisschen zu wissen macht dich richtig interessant ✨📚 #hobbys #lernen #neugier #selbstverbesserung #fyp"
+ },
+ "musique": {
+  "titre": "Stray.wav",
+  "url": "https://www.tiktok.com/music/Stray.wav-7446781768647247873"
+ },
+ "notes": "Preuve : son tube « 3 Hobbies que te harán más interesante » (927,6 k vues, 67,6 k enregistrements, 24/9), même musique (Stray.wav), thème « amarillo ». Hobbies à nous (astronomie, histoire de l’art, échecs), jamais les siens (géographie, lecture, langue des signes). Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Objets du Met détourés (lunettes, buste de Marc Aurèle, astrolabe, horloge astronomique, dame d’échecs, sablier) et la « Jeune femme à l’aiguière » de Vermeer. 7 langues traduites à la main (30/11).",
+ "oeuvres": {
+  "images/objets/marc-aurele.png": {
+   "musee": "The Met",
+   "id": "195735",
+   "titre": "Marcus Aurelius",
+   "artiste": "",
+   "date": "late 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/195735"
+  },
+  "images/objets/astrolabe.png": {
+   "musee": "The Met",
+   "id": "923639",
+   "titre": "Astrolabe",
+   "artiste": "Regiomontanus",
+   "date": "1462",
+   "url": "https://www.metmuseum.org/art/collection/search/923639"
+  },
+  "images/oeuvres/femme-cruche.jpg": {
+   "musee": "The Met",
+   "id": "437881",
+   "titre": "Young Woman with a Water Pitcher",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1662",
+   "url": "https://www.metmuseum.org/art/collection/search/437881"
+  },
+  "images/objets/dame-echecs.png": {
+   "musee": "The Met",
+   "id": "201581",
+   "titre": "Chessman (Queen)",
+   "artiste": "Elkington & Co.",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/201581"
+  },
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/horloge-astronomique.png": {
+   "musee": "The Met",
+   "id": "209211",
+   "titre": "Astronomical table clock",
+   "artiste": "Jeremias Metzger",
+   "date": "1568",
+   "url": "https://www.metmuseum.org/art/collection/search/209211"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/lunettes.png",
+     "x": -70,
+     "y": -160,
+     "l": 430,
+     "rot": -12
+    },
+    {
+     "image": "images/objets/marc-aurele.png",
+     "x": 740,
+     "y": 960,
+     "l": 280
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies",
+     "que te",
+     "{harán} más",
+     "{interesante}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies that",
+     "{will make}",
+     "you more",
+     "{interesting}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Hobija koji",
+     "te {čine}",
+     "zanimljivijom",
+     "{osobom}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Hobbi, amitől",
+     "{érdekesebb}",
+     "{leszel}"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Hobby che",
+     "ti {renderanno}",
+     "più",
+     "{interessante}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Hobby-uri",
+     "care te {fac}",
+     "o persoană",
+     "mai {interesantă}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Hobbys,",
+     "die dich",
+     "{interessanter}",
+     "{machen}"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/astrolabe.png",
+     "x": 800,
+     "y": 390,
+     "l": 250
+    },
+    {
+     "image": "images/objets/horloge-astronomique.png",
+     "x": 720,
+     "y": 830,
+     "l": 290,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "fleche",
+     "x": 1010,
+     "y": 860,
+     "x2": 700,
+     "y2": 770
+    }
+   ],
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Astronomía",
+    "texte": "¿Sabrías encontrar la **Estrella Polar** en el cielo? ¿Y la constelación de **Orión**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Constelaciones",
+     "Fases de la luna",
+     "Planetas",
+     "Eclipses"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Astronomy",
+    "texte": "Could you find the **North Star** in the sky? Or the constellation **Orion**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Constellations",
+     "Moon phases",
+     "Planets",
+     "Eclipses"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Astronomiju",
+    "texte": "Možeš li da pronađeš **Severnjaču** na nebu? A sazvežđe **Orion**?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Sazvežđa",
+     "Mesečeve mene",
+     "Planete",
+     "Pomračenja"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Csillagászatot",
+    "texte": "Megtalálnád a **Sarkcsillagot** az égen? És az **Orion** csillagképet?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Csillagképek",
+     "Holdfázisok",
+     "Bolygók",
+     "Fogyatkozások"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Astronomia",
+    "texte": "Sapresti trovare la **Stella Polare** nel cielo? E la costellazione di **Orione**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Costellazioni",
+     "Fasi lunari",
+     "Pianeti",
+     "Eclissi"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Astronomie",
+    "texte": "Ai ști să găsești **Steaua Polară** pe cer? Dar constelația **Orion**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Constelațiile",
+     "Fazele Lunii",
+     "Planetele",
+     "Eclipsele"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Astronomie",
+    "texte": "Würdest du den **Polarstern** am Himmel finden? Und das Sternbild **Orion**?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Sternbilder",
+     "Mondphasen",
+     "Planeten",
+     "Finsternisse"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    },
+    {
+     "image": "images/oeuvres/femme-cruche.jpg",
+     "x": 735,
+     "y": 900,
+     "l": 310,
+     "rot": 3
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Historia del arte",
+    "texte": "¿Sabrías decir por qué la **Mona Lisa** es tan famosa? ¿O quién pintó **La joven de la perla**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Los grandes pintores",
+     "Los detalles ocultos"
+    ]
+   },
+   "largeur": {
+    "liste": 560
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Art history",
+    "texte": "Could you say why the **Mona Lisa** is so famous? Or who painted **Girl with a Pearl Earring**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "The great painters",
+     "The hidden details"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Istoriju umetnosti",
+    "texte": "Znaš li zašto je **Mona Liza** toliko poznata? Ili ko je naslikao **Devojku sa bisernom minđušom**?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Velike slikare",
+     "Skrivene detalje"
+    ]
+   },
+   "hu": {
+    "surtitre": "Ismerd meg",
+    "titre": "A művészetet",
+    "texte": "Tudod, miért olyan híres a **Mona Lisa**? Vagy ki festette a **Leány gyöngy fülbevalóval** című képet?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "A nagy festők",
+     "A rejtett részletek"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Storia dell'arte",
+    "texte": "Sapresti dire perché la **Gioconda** è così famosa? O chi ha dipinto **La ragazza con l'orecchino di perla**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "I grandi pittori",
+     "I dettagli nascosti"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Istoria artei",
+    "texte": "Ai ști să spui de ce e atât de celebră **Mona Lisa**? Sau cine a pictat **Fata cu cercel de perlă**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Marii pictori",
+     "Detaliile ascunse"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Kunstgeschichte",
+    "texte": "Weißt du, warum die **Mona Lisa** so berühmt ist? Oder wer das **Mädchen mit dem Perlenohrring** gemalt hat?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Die großen Maler",
+     "Die versteckten Details"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/dame-echecs.png",
+     "x": 790,
+     "y": 220,
+     "l": 220,
+     "rot": 6
+    },
+    {
+     "image": "images/objets/sablier.png",
+     "x": 790,
+     "y": 860,
+     "l": 210,
+     "rot": -8
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 720,
+     "taille": 0.6
+    }
+   ],
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Ajedrez",
+    "texte": "Cada partida entrena tu **memoria**, tu **paciencia** y tu forma de **pensar antes de actuar**.",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Cómo se mueve cada pieza",
+     "Aperturas básicas",
+     "Jaque mate en dos",
+     "Partidas famosas"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Chess",
+    "texte": "Every game trains your **memory**, your **patience** and your habit of **thinking before acting**.",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "How each piece moves",
+     "Basic openings",
+     "Mate in two",
+     "Famous games"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Šah",
+    "texte": "Svaka partija vežba tvoje **pamćenje**, tvoje **strpljenje** i naviku da **razmisliš pre nego što deluješ**.",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Kako se kreće svaka figura",
+     "Osnovna otvaranja",
+     "Mat u dva poteza",
+     "Čuvene partije"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Sakkozni",
+    "texte": "Minden játszma edzi a **memóriádat**, a **türelmedet** és azt, hogy **előbb gondolkodj, aztán cselekedj**.",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Hogyan lépnek a bábuk",
+     "Alap megnyitások",
+     "Matt két lépésben",
+     "Híres játszmák"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Scacchi",
+    "texte": "Ogni partita allena la tua **memoria**, la tua **pazienza** e il modo di **pensare prima di agire**.",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Come si muove ogni pezzo",
+     "Aperture di base",
+     "Scacco matto in due",
+     "Partite famose"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Șah",
+    "texte": "Fiecare partidă îți antrenează **memoria**, **răbdarea** și obiceiul de a **gândi înainte să acționezi**.",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Cum se mută fiecare piesă",
+     "Deschideri de bază",
+     "Mat în două mutări",
+     "Partide celebre"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Schach",
+    "texte": "Jede Partie trainiert dein **Gedächtnis**, deine **Geduld** und das **Denken, bevor du handelst**.",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Wie jede Figur zieht",
+     "Einfache Eröffnungen",
+     "Matt in zwei Zügen",
+     "Berühmte Partien"
+    ]
+   },
+   "largeur": {
+    "liste": 600
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "No dejes que el {doomscrolling} te robe la {curiosidad}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Don't let {doomscrolling} steal your {curiosity}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ne dozvoli da ti {doomscrolling} ukrade {radoznalost}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Ne hagyd, hogy a {doomscrolling} elvegye a {kíváncsiságodat}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Non lasciare che il {doomscrolling} ti rubi la {curiosità}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Nu lăsa {doomscrolling-ul} să-ți fure {curiozitatea}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lass dir deine {Neugier} nicht vom {Doomscrolling} stehlen"
+    ]
+   }
+  }
+ ]
+}

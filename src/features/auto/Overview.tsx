@@ -6,6 +6,8 @@ import { AlertTriangle, CheckCircle2, Clock, Link2 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
+import { StatTile } from "@/components/ui/stat";
 import { useAuth } from "@/features/auth/AuthContext";
 import { duree } from "@/features/pipeline/logique";
 import { lienConnexionUpwork } from "@/features/upwork/api";
@@ -13,6 +15,7 @@ import { localeDate } from "@/locales/localeDate";
 import { cn } from "@/lib/utils";
 
 import { CompteursUpwork } from "./CompteursUpwork";
+import { PontHub } from "./PontHub";
 import { lireAujourdhui, lireSante, lireSemaine, type EtatTacheAuto, type SanteCompteUpwork } from "./api";
 import { BudgetUpwork } from "./sent/Attente";
 import { joursSemaine, type EtatJour } from "./logique";
@@ -77,7 +80,7 @@ export function SanteAuto() {
   const statut = u?.statut ?? "deconnecte";
   return (
     <div className="space-y-3 border-t pt-3" data-testid="sante-auto">
-      {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {u?.alerte && (
         <p role="alert" className="rounded-md bg-destructive/10 px-3 py-2 font-medium text-destructive" data-testid="alerte-jeton">
           {t("auto.sante.alerteJeton", { quand: le(u.access_expire_at) })}
@@ -104,7 +107,7 @@ export function SanteAuto() {
             {t("upwork.reconnecter")}
           </Button>
         )}
-        {reconnecter.error && <p className="text-destructive">{(reconnecter.error as Error).message}</p>}
+        <ErreurChargement erreur={reconnecter.error} />
       </div>
       {/* Prompt 25 v4 : le compte de secours (Adrien), pour les messages seulement. */}
       <CompteSecours c={lu.data?.upwork_comptes?.find((x) => x.compte === "secours") ?? null} admin={admin} />
@@ -112,6 +115,8 @@ export function SanteAuto() {
       <BudgetUpwork />
       {/* Décisions finales 4 : les messages Upwork par jour et par type, ceux confiés aux HM, ce qui attend. */}
       <CompteursUpwork />
+      {/* 0848 (24/11) : le pont Hub ↔ OS (vik-studios-creators.com), vert ou rouge. */}
+      <PontHub />
       <div className="space-y-1">
         <p className="font-medium">{t("auto.sante.titreTaches")}</p>
         <ul className="divide-y text-sm" data-testid="taches-auto">
@@ -166,7 +171,7 @@ function CompteSecours({ c, admin }: { c: SanteCompteUpwork | null; admin: boole
           {c?.connecte_une_fois ? t("auto.sante.secoursReconnecter") : t("auto.sante.secoursConnecter")}
         </Button>
       )}
-      {connecter.error && <p className="text-destructive">{(connecter.error as Error).message}</p>}
+      <ErreurChargement erreur={connecter.error} />
     </div>
   );
 }
@@ -175,26 +180,14 @@ function CompteSecours({ c, admin }: { c: SanteCompteUpwork | null; admin: boole
 // Today
 // ---------------------------------------------------------------------------
 
-function Compteur({ n, libelle, vers, alerte }: { n: number; libelle: string; vers: string; alerte?: boolean }) {
-  return (
-    <Link
-      to={vers}
-      className={cn(
-        "flex min-w-36 flex-1 flex-col rounded-lg border px-3 py-2 transition-colors hover:bg-muted/50",
-        alerte && n > 0 && "border-warning/60 bg-warning/10",
-      )}
-      data-compteur={vers}
-    >
-      <span className="text-xl font-semibold tabular-nums">{n}</span>
-      <span className="text-xs text-muted-foreground">{libelle}</span>
-    </Link>
-  );
-}
+
 
 /**
  * Prompt 22, partie 3 : « Today », des compteurs cliquables. Un clic mène à
- * la bonne page, déjà filtrée (Logs pour les messages partis, Needs you pour
- * ce qui est à lire, Recruits pour les Kills, les contrats et les arrêts).
+ * la bonne page, déjà filtrée (le journal de l'automatisation pour les messages
+ * partis, Problèmes pour ce qui est à lire, Recruits pour les Kills, les contrats
+ * et les arrêts). 30/11 (étape 2) : sortie de Vue d'ensemble, elle est en tête de
+ * Messages envoyés › Journal de l'automatisation (le journal qu'elle filtre).
  */
 export function CarteAujourdhui() {
   const { t } = useTranslation();
@@ -205,14 +198,14 @@ export function CarteAujourdhui() {
   const total = messages.reduce((s, [, n]) => s + n, 0);
   const jour = d?.jour ?? "";
   const journal = (action?: string) =>
-    `/admin/auto/logs?source=message&du=${jour}&au=${jour}${action ? `&action=${encodeURIComponent(action)}` : ""}`;
+    `/admin/auto/sent?onglet=automatisation&source=message&du=${jour}&au=${jour}${action ? `&action=${encodeURIComponent(action)}` : ""}`;
   return (
     <Card data-testid="carte-aujourdhui">
       <CardHeader>
-        <CardTitle className="text-base">{t("auto.today.titre")}</CardTitle>
+        <CardTitle>{t("auto.today.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-3 text-sm">
-        {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         {d && (
           <>
             <div className="space-y-1">
@@ -229,13 +222,22 @@ export function CarteAujourdhui() {
                 ))}
               </div>
             </div>
-            <div className="flex flex-wrap gap-2">
-              <Compteur n={d.kills.length} libelle={t("auto.today.kills")} vers="/admin/auto/recruits?risque=1" alerte />
-              <Compteur n={d.a_lire} libelle={t("auto.today.aLire")} vers="/admin/auto/needs-you?type=message_a_lire,reponse_peu_sure" alerte />
-              <Compteur n={d.questions_paie} libelle={t("auto.today.questionsPaie")} vers="/admin/auto/needs-you?type=question_paie" alerte />
-              <Compteur n={d.contrats_a_relier} libelle={t("auto.today.contrats")} vers="/admin/auto/recruits#contrats" alerte />
-              <Compteur n={d.arrets_a_la_main} libelle={t("auto.today.arrets")} vers="/admin/auto/recruits#arrets" alerte />
-              <Compteur n={d.paie_a_verifier} libelle={t("auto.today.paie")} vers="/admin/auto/payroll" alerte />
+            {/* Des cases StatTile cliquables : une case qui attend quelqu'un passe en orange. */}
+            <div className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border bg-border/70 sm:grid-cols-3">
+              {(
+                [
+                  [d.kills.length, t("auto.today.kills"), "/admin/auto/recruits?risque=1"],
+                  [d.a_lire, t("auto.today.aLire"), "/admin/auto/problemes?type=message_a_lire,reponse_peu_sure"],
+                  [d.questions_paie, t("auto.today.questionsPaie"), "/admin/auto/problemes?type=question_paie"],
+                  [d.contrats_a_relier, t("auto.today.contrats"), "/admin/auto/recruits#contrats"],
+                  [d.arrets_a_la_main, t("auto.today.arrets"), "/admin/auto/recruits#arrets"],
+                  [d.paie_a_verifier, t("auto.today.paie"), "/admin/auto/payroll"],
+                ] as const
+              ).map(([n, libelle, vers]) => (
+                <Link key={vers} to={vers} data-compteur={vers} className="grid transition-opacity hover:opacity-80">
+                  <StatTile compact label={libelle} value={n} tone={n > 0 ? "attention" : "neutre"} />
+                </Link>
+              ))}
             </div>
             {d.kills.length > 0 && (
               <ul className="space-y-0.5" data-testid="kills-en-cours">
@@ -273,10 +275,10 @@ export function CarteSemaine() {
   return (
     <Card data-testid="carte-semaine">
       <CardHeader>
-        <CardTitle className="text-base">{t("auto.semaine.titre")}</CardTitle>
+        <CardTitle>{t("auto.semaine.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="text-sm">
-        {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         <ol className="grid gap-2 sm:grid-cols-4">
           {jours.map((j) => (
             <li key={j.jour} className="space-y-1 rounded-lg border p-2" data-jour={j.jour} data-etat={j.etat}>

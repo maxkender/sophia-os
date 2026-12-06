@@ -15,10 +15,15 @@ import {
   type LignePaieApi,
   lireJalonsContrat,
   lireReglagesPaieApi,
+  nomJalonComplement,
+  nomJalonSemaine,
+  planDecalage,
   planPaiement,
   refusMode,
   semaineDuNom,
+  semaineAVenir,
 } from "./paiement.ts";
+import { ajouterJours } from "./ckd.ts";
 
 const S = "2026-11-02";
 const R = lireReglagesPaieApi({ paie_api: { mode: "on" } });
@@ -68,7 +73,8 @@ Deno.test("Payer : approuver Week 45 (financée à 15 $ avant la suppression du 
   const p = planPaiement(ligne({ montant: 15, montant_calcule: 15 }), embauche, S, R);
   assertEquals(p.statut, "pret");
   assertEquals(p.approuver, { jalon_id: "m1", nom: "Week 45", montant: 15, depot: 15, sous_paiement: null });
-  assertEquals(p.financer, { mode: "existant", jalon_id: "m2", nom: "Week 46", montant: 14, editer: false });
+  // 21/11 : la Week 46 existante est renommée au nom standard (« Week 46 · 09/11–15/11 · 1 account »).
+  assertEquals(p.financer, { mode: "existant", jalon_id: "m2", nom: "Week 46 · 09/11–15/11 · 1 account", montant: 14, editer: true });
   assertEquals(p.total, 29);
 });
 
@@ -78,7 +84,7 @@ Deno.test("Payer moins : montant réduit et raison ; Week 46 absente : à créer
   assertEquals(p.statut, "pret");
   assertEquals(p.approuver?.montant, 12);
   assertEquals(p.approuver?.sous_paiement, "Missed posts: 2 $ deducted");
-  assertEquals(p.financer, { mode: "creer", jalon_id: null, nom: "Week 46", montant: 14, editer: false });
+  assertEquals(p.financer, { mode: "creer", jalon_id: null, nom: "Week 46 · 09/11–15/11 · 1 account", montant: 14, editer: false });
 });
 
 Deno.test("Double : la Week 46 existante est renommée « (2 acc) » et passe au tarif × 2", () => {
@@ -88,7 +94,9 @@ Deno.test("Double : la Week 46 existante est renommée « (2 acc) » et passe au
     S,
     R,
   );
-  assertEquals(p.financer, { mode: "existant", jalon_id: "m2", nom: "Week 46 (2 acc)", montant: 28, editer: true });
+  assertEquals(p.financer?.nom, nomJalonSemaine(ajouterJours(S, 7), 2));
+  assert(p.financer?.nom.endsWith("· 2 accounts"));
+  assertEquals(p.financer, { mode: "existant", jalon_id: "m2", nom: p.financer!.nom, montant: 28, editer: true });
 });
 
 Deno.test("Kill : approuver la dernière semaine, ne rien financer, fermer à la main ; Annuler : rembourser à la main", () => {
@@ -100,9 +108,15 @@ Deno.test("Kill : approuver la dernière semaine, ne rien financer, fermer à la
 });
 
 Deno.test("prompt 26 : milestone financée pour une autre semaine → Needs you (rien ne part) ; sans numéro, seule : payée", () => {
-  const p = planPaiement(ligne(), [j("m0", "Week 44", "Active", 1), j("m1", "Week 46", "NotFunded", 2)], S, R);
+  // 23/11 (point 7) : seule financée, au montant dû : prise pour la semaine due ; à un autre montant : refusée.
+  const seule = planPaiement(ligne(), [j("m0", "Week 44", "Active", 1), j("m1", "Week 46", "NotFunded", 2)], S, R);
+  assertEquals([seule.statut, seule.approuver?.jalon_id], ["pret", "m0"]);
+  const p = planPaiement(ligne(), [j("m0", "Week 44", "Active", 1, 20), j("m1", "Week 46", "NotFunded", 2)], S, R);
   assertEquals(p.statut, "refuse");
   assert(p.raison?.includes("autre semaine"));
+  const deuxAutres = planPaiement(ligne(), [j("m0", "Week 43", "Active", 1), j("m1", "Week 44", "Active", 2)], S, R);
+  assertEquals(deuxAutres.statut, "refuse");
+  assertEquals([semaineAVenir(48, 47), semaineAVenir(46, 47), semaineAVenir(1, 52), semaineAVenir(52, 1), semaineAVenir(null, 47)], [true, false, true, false, false]);
   const essai = planPaiement(ligne(), [j("m0", "Trial week", "Active", 1), j("m1", "Week 46", "NotFunded", 2)], S, R);
   assertEquals([essai.statut, essai.approuver?.jalon_id, essai.financer?.jalon_id], ["pret", "m0", "m1"]);
   const deuxSans = planPaiement(ligne(), [j("m0", "Trial week", "Active", 1), j("m1", "Posting", "Active", 2)], S, R);
@@ -151,7 +165,7 @@ Deno.test("prompt 21, B9 : 1re semaine du 2e compte, le reste part dans un compl
   );
   assertEquals(p.statut, "pret");
   assertEquals(p.approuver?.montant, 14);
-  assertEquals(p.complement, { nom: "Week 45 (2nd acc)", montant: 14 });
+  assertEquals(p.complement, { nom: nomJalonComplement(S), montant: 14 });
   assertEquals(p.total, 56);
   // Un seul compte : pas de complément, la milestone inattendue est refusée.
   assertEquals(planPaiement(ligne({ montant: 28, montant_calcule: 28 }), [j("m1", "Week 45", "Active", 1, 14)], S, R).statut, "refuse");
@@ -226,4 +240,60 @@ Deno.test("0515 : un milestone compté pour une autre semaine que son nom", () =
   assertEquals([p.statut, p.approuver?.jalon_id], ["pret", "m5"]);
   assertEquals(semaineDe(alina[0]), 45);
   assertEquals(semaineDe(alina[1]), 47);
+});
+
+// ---------------------------------------------------------------------------------------------------------------
+// 19/11 (Max) : cohorte décalée (paie_decalages) : on ne bloque plus un paiement à cause du nom de la semaine.
+// Semaine payée : 9 nov. 2026 = Week 46 ; la cohorte prévue le 2/11 (Week 45) a été décalée d'une semaine.
+// ---------------------------------------------------------------------------------------------------------------
+
+const S46 = "2026-11-09";
+
+Deno.test("19/11 : décalé d'une semaine : « Week 45 » financée compte pour la Week 46 (1er cas : Mohammad Kazemi)", () => {
+  const jalons = [j("m1", "Week 45", "Submitted", 1, 15), j("m2", "Week 46", "NotFunded", 2), j("m3", "Week 47", "NotFunded", 3)];
+  // Sans décalage : bloqué comme avant.
+  assertEquals(planPaiement(ligne(), jalons, S46, R).statut, "refuse");
+  const p = planPaiement(ligne({ decalage: { ecart: 1 } }), jalons, S46, R);
+  assertEquals(p.statut, "pret");
+  assertEquals(p.approuver?.jalon_id, "m1");
+  // 1re semaine financée à 15 $ (offre d'avant la suppression du +1 $) : payée en entier.
+  assertEquals(p.approuver?.montant, 15);
+});
+
+Deno.test("19/11 : décalé : sans « Week 45 », la première active (« Trial week ») ; deux candidates : à vérifier", () => {
+  const essai = planPaiement(ligne({ decalage: { ecart: 1 } }), [j("m1", "Trial week", "Active", 1, 14), j("m2", "Week 47", "Active", 2, 14)], S46, R);
+  assertEquals([essai.statut, essai.approuver?.jalon_id], ["pret", "m1"]);
+  const deux = planPaiement(ligne({ decalage: { ecart: 1 } }), [j("m1", "Week 45", "Active", 1), j("m2", "Week 45", "Active", 2)], S46, R);
+  assertEquals(deux.statut, "refuse");
+  // Une milestone d'une semaine à venir n'est jamais prise à la place.
+  const avenir = planPaiement(ligne({ decalage: { ecart: 1 } }), [j("m1", "Week 48", "Active", 1)], S46, R);
+  assertEquals(avenir.statut, "refuse");
+});
+
+Deno.test("19/11 : la milestone de la semaine déjà payée à la main : jamais repayée, même avec une autre financée", () => {
+  const p = planPaiement(ligne(), [j("m1", "Week 46", "Paid", 1, 14, 14), j("m2", "Week 47", "Active", 2)], S46, R);
+  assertEquals(p.statut, "deja_payee");
+  assertEquals(p.montant_trouve, 14);
+});
+
+Deno.test("19/11 : décalage appliqué : non financées renommées (la plus lointaine d'abord), financée comptée pour sa nouvelle semaine", () => {
+  const lundis: Record<number, string> = { 46: "2026-11-09", 47: "2026-11-16", 48: "2026-11-23", 49: "2026-11-30" };
+  const p = planDecalage(
+    [j("m0", "Week 44", "Paid", 0, 14, 14), j("m1", "Week 45", "Active", 1, 15), j("m2", "Week 46", "NotFunded", 2), j("m3", "week 47 - TikTok", "NotFunded", 3),
+      j("m4", "Trial week", "Active", 4)],
+    45, 1, (n) => lundis[n],
+  );
+  assertEquals(p.renommer, [{ jalon_id: "m3", de: "week 47 - TikTok", vers: "Week 48 - TikTok" }, { jalon_id: "m2", de: "Week 46", vers: "Week 47" }]);
+  assertEquals(p.compter, [{ jalon_id: "m1", nom: "Week 45", semaine: "2026-11-09" }]);
+  // Une milestone déjà fixée à la main (0515) ne bouge pas ; un écart nul : rien.
+  const fixee = planDecalage([{ ...j("m1", "Week 45", "Active", 1), semaine: 46 }], 45, 1, (n) => lundis[n]);
+  assertEquals(fixee, { renommer: [], compter: [] });
+  assertEquals(planDecalage([j("m2", "Week 46", "NotFunded", 2)], 45, 0, (n) => lundis[n]), { renommer: [], compter: [] });
+});
+
+Deno.test("21/11 : nom standard des milestones et doublement accepté après le financement", () => {
+  assertEquals(nomJalonSemaine("2026-11-23", 1), "Week 48 · 23/11–29/11 · 1 account");
+  assertEquals(nomJalonSemaine("2026-11-23", 2), "Week 48 · 23/11–29/11 · 2 accounts");
+  assertEquals(nomJalonComplement("2026-11-23"), "Week 48 · 23/11–29/11 · 2nd account top-up");
+  assertEquals(semaineDuNom(nomJalonSemaine("2026-11-30", 2)), 49);
 });

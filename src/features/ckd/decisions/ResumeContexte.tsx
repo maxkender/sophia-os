@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { Badge } from "@/components/ui/badge";
+import { Chargement } from "@/components/ui/etats";
 import { localeDate } from "@/locales/localeDate";
 
 import { datesCourtes, type ResumeContexte as Resume, extrait } from "./resumeContexte";
@@ -62,7 +63,7 @@ export function ResumeContexte({
         {(derniereConnexion !== undefined || dernierPost !== undefined) && (
           <p className="text-muted-foreground">{t(`${P}.activite`, { connexion: jour(derniereConnexion), post: jour(dernierPost) })}</p>
         )}
-        {chargement && <p className="text-muted-foreground">{t(`${P}.chargement`)}</p>}
+        {chargement && <Chargement label={t(`${P}.chargement`)} />}
         {r && r.fil.length > 0 && (
           <ul className="divide-y rounded border">
             {r.fil.map((e, i) => (

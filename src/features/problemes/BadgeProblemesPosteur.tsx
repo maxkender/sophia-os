@@ -22,7 +22,7 @@ export function BadgeProblemesPosteur({ r }: { r: ResumeProblemes | undefined })
   const { t } = useTranslation();
   if (!r) return null;
   return (
-    <div className="mt-1 max-w-72 space-y-0.5 text-[11px]" data-testid="badge-problemes">
+    <div className="mt-1 max-w-72 space-y-0.5 text-xs" data-testid="badge-problemes">
       {r.kill_samedi_lundi && (
         <Badge variant="error" data-testid="kill-samedi-prevu">{t("problemes.kill.prevu", { date: samediDe(r.kill_samedi_lundi) })}</Badge>
       )}

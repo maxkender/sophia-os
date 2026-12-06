@@ -80,6 +80,10 @@ verify_jwt = false
 [functions.creation-manuelle]
 verify_jwt = false
 
+# 0951 : vidéos « fond + texte » (page /admin/videos, import ciblé de la page Sources). JWT admin revérifié par la fonction.
+[functions.contenus-video]
+verify_jwt = false
+
 # 0700 : le suivi des emails (journal, réessais, livraisons Brevo) : cron toutes les 10 minutes.
 [functions.emails]
 verify_jwt = false
@@ -177,6 +181,9 @@ verify_jwt = false
 [functions.preparation]
 verify_jwt = false
 
+[functions.qualite-posts]
+verify_jwt = false
+
 [functions.rattrapage-elo]
 verify_jwt = false
 
@@ -199,6 +206,9 @@ verify_jwt = false
 verify_jwt = false
 
 [functions.ruul]
+verify_jwt = false
+
+[functions.qg]
 verify_jwt = false
 
 [functions.questionnaire]
@@ -283,6 +293,9 @@ verify_jwt = false
 [functions.variations]
 verify_jwt = false
 
+[functions.vendredi]
+verify_jwt = false
+
 [functions.bot_propositions]
 verify_jwt = false
 
@@ -294,4 +307,27 @@ verify_jwt = false
 
 # 18/11 : la Bible des comptes (miniatures). Contrôle d'accès interne : admin au sens strict (assertRole), ou x-cron-secret.
 [functions.bible]
+verify_jwt = false
+
+[functions.whatsapp]
+verify_jwt = false
+
+[functions.join]
+verify_jwt = false
+
+[functions.mellow]
+verify_jwt = false
+
+# 03/12 : Mellow nous appelle sans JWT ; signature X-Sign vérifiée dans la fonction (pas encore déclarée chez Mellow).
+[functions.mellow-webhook]
+verify_jwt = false
+
+# 05/12 : la vision des captures du support (diagnostic des jetons Slack, relecture sans envoi). Contrôle d'accès
+# interne : admin (assertRole) ou x-cron-secret.
+[functions.support-captures]
+verify_jwt = false
+
+# 05/12 : l'évaluation du bot support v2 sur le jeu de test (rejoue les cas, rien n'est envoyé). Contrôle d'accès
+# interne : admin (assertRole) ou x-cron-secret.
+[functions.support-v2-eval]
 verify_jwt = false

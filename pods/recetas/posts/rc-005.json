@@ -1,0 +1,540 @@
+{
+ "id": "rc-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7576209676853923080",
+  "vues": 726900,
+  "publie_le": "2025-11-24",
+  "accroche": "bu kilodan düşerken yediğim bazı sağlıklı seçenekler"
+ },
+ "titre": {
+  "es": "algunas opciones sanas que comí mientras bajaba de peso",
+  "en": "some healthy options i ate while losing weight",
+  "hu": "néhány egészséges étel, amit fogyás közben ettem",
+  "sr": "neke zdrave opcije koje sam jela dok sam gubila kilograme",
+  "it": "alcune opzioni sane che mangiavo mentre perdevo peso",
+  "ro": "câteva opțiuni sănătoase pe care le mâncam când slăbeam",
+  "pt-BR": "algumas opções saudáveis que eu comia enquanto emagrecia"
+ },
+ "legendes": {
+  "es": "lo que comía mientras bajaba de peso 🤍\n\n#dieta #comidasaludable #ideasdecomida #altoenproteina #recetassanas",
+  "en": "what i ate while losing weight 🤍\n\n#healthyeating #mealideas #highprotein #whatieatinaday #healthyrecipes",
+  "hu": "amit fogyás közben ettem 🤍\n\n#dieta #egeszseges #etelotletek #feherje #receptek",
+  "sr": "šta sam jela dok sam gubila kilograme 🤍\n\n#dijeta #zdravahrana #idejezaobrok #proteini #recepti",
+  "it": "cosa mangiavo mentre perdevo peso 🤍\n\n#dieta #mangiaresano #ideepasti #proteine #ricettesane",
+  "ro": "ce mâncam când slăbeam 🤍\n\n#dieta #mancaresanatoasa #ideidemancare #proteine #retete",
+  "pt-BR": "o que eu comia enquanto emagrecia 🤍\n\n#dieta #comidasaudavel #ideiasderefeicao #proteina #receitas"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/music/orijinal-ses-7568192741899209493"
+ },
+ "notes": "Remake de son 4e post le plus vu (@diyetteyz, 727 k vues, 24/11/2025, 6 slides), SANS IA : ses collages au pixel près, ses légendes effacées par la retouche « lettres » et réécrites dans les 7 langues. Sa couverture (sa balance 90,4 kg → 50,5 kg, marque ALTUS) n'est pas reprise : une promesse chiffrée et une marque ; sa phrase de couverture (« des options saines que j'ai mangées en perdant du poids ») passe sur sa slide 2 (ses en-cas), qui devient la couverture. Slide Calyra AJOUTÉE à la fin : un collage de 4 repas de la banque (autres photos que rc-003 et rc-004), la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7576209676853923080/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576209676853923080",
+   "slide": 2
+  },
+  "images/source/7576209676853923080/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576209676853923080",
+   "slide": 3
+  },
+  "images/source/7576209676853923080/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576209676853923080",
+   "slide": 4
+  },
+  "images/source/7576209676853923080/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576209676853923080",
+   "slide": 5
+  },
+  "images/source/7576209676853923080/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7576209676853923080",
+   "slide": 6
+  },
+  "images/banque/oeufs-avocat-bol.jpg": {
+   "source": "banque",
+   "banque": "0d2ab2d3-8467-4944-9f98-8260bd9094f2"
+  },
+  "images/banque/yaourt-fraises.jpg": {
+   "source": "banque",
+   "banque": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c"
+  },
+  "images/banque/riz-curry.jpg": {
+   "source": "banque",
+   "banque": "07f69968-ba63-4a14-a157-93a5f6d51d7c"
+  },
+  "images/banque/fruits-bol.jpg": {
+   "source": "banque",
+   "banque": "12b68e58-4519-461f-a78d-1a8777f54330"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7576209676853923080/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      110,
+      888,
+      860,
+      150
+     ],
+     "taille": 46,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "t": "algunas opciones sanas que comí\nmientras bajaba de peso"
+   },
+   "en": {
+    "t": "some healthy options i ate\nwhile losing weight"
+   },
+   "hu": {
+    "t": "néhány egészséges étel, amit\nfogyás közben ettem"
+   },
+   "sr": {
+    "t": "neke zdrave opcije koje sam jela\ndok sam gubila kilograme"
+   },
+   "it": {
+    "t": "alcune opzioni sane che mangiavo\nmentre perdevo peso"
+   },
+   "ro": {
+    "t": "câteva opțiuni sănătoase pe care\nle mâncam când slăbeam"
+   },
+   "pt-BR": {
+    "t": "algumas opções saudáveis que eu comia\nenquanto emagrecia"
+   }
+  },
+  {
+   "image": "images/source/7576209676853923080/3.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      912,
+      780,
+      96
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "c": "«lo que comía alto en proteína»"
+   },
+   "en": {
+    "c": "“my high-protein meals”"
+   },
+   "hu": {
+    "c": "„fehérjedús ételeim”"
+   },
+   "sr": {
+    "c": "„moji obroci bogati proteinima”"
+   },
+   "it": {
+    "c": "«i miei pasti proteici»"
+   },
+   "ro": {
+    "c": "„mesele mele bogate în proteine”"
+   },
+   "pt-BR": {
+    "c": "“minhas refeições ricas em proteína”"
+   }
+  },
+  {
+   "image": "images/source/7576209676853923080/4.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      912,
+      780,
+      96
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "c": "«desayunos distintos»"
+   },
+   "en": {
+    "c": "“different breakfasts”"
+   },
+   "hu": {
+    "c": "„különféle reggelik”"
+   },
+   "sr": {
+    "c": "„različiti doručci”"
+   },
+   "it": {
+    "c": "«colazioni diverse»"
+   },
+   "ro": {
+    "c": "„mese de dimineață diferite”"
+   },
+   "pt-BR": {
+    "c": "“cafés da manhã diferentes”"
+   }
+  },
+  {
+   "image": "images/source/7576209676853923080/5.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      912,
+      780,
+      96
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "c": "«la proteína importa»"
+   },
+   "en": {
+    "c": "“protein matters”"
+   },
+   "hu": {
+    "c": "„a fehérje fontos”"
+   },
+   "sr": {
+    "c": "„proteini su važni”"
+   },
+   "it": {
+    "c": "«le proteine contano»"
+   },
+   "ro": {
+    "c": "„proteinele contează”"
+   },
+   "pt-BR": {
+    "c": "“proteína importa”"
+   }
+  },
+  {
+   "image": "images/source/7576209676853923080/6.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      912,
+      780,
+      96
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "c": "«ideas de ensaladas»"
+   },
+   "en": {
+    "c": "“salad ideas”"
+   },
+   "hu": {
+    "c": "„salátaötletek”"
+   },
+   "sr": {
+    "c": "„ideje za salate”"
+   },
+   "it": {
+    "c": "«idee di insalate»"
+   },
+   "ro": {
+    "c": "„idei de salate”"
+   },
+   "pt-BR": {
+    "c": "“ideias de salada”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/oeufs-avocat-bol.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      540,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/yaourt-fraises.jpg"
+    },
+    {
+     "id": "p3",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/riz-curry.jpg"
+    },
+    {
+     "id": "p4",
+     "type": "image",
+     "box": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/fruits-bol.jpg"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      80,
+      240,
+      920,
+      220
+     ],
+     "taille": 52
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      520,
+      480,
+      960
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      60,
+      1530,
+      960,
+      270
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "h": "dejé de adivinar lo que comía",
+    "b": "la app Calyra me estima las calorías y los macros con una foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "h": "i stopped guessing what i ate",
+    "b": "the Calyra app estimates the calories and macros from one photo of my plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "nem találgattam többé, mit eszem",
+    "b": "a Calyra alkalmazás egy fotóból megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "prestala sam da nagađam šta jedem",
+    "b": "aplikacija Calyra mi iz jedne fotografije tanjira proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "ho smesso di indovinare cosa mangiavo",
+    "b": "l’app Calyra mi stima calorie e macro da una foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "am încetat să ghicesc ce mănânc",
+    "b": "aplicația Calyra îmi estimează caloriile și macro-urile dintr-o poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "parei de adivinhar o que eu comia",
+    "b": "o app Calyra estima as calorias e os macros com uma foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

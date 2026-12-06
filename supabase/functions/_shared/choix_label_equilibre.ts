@@ -75,6 +75,54 @@
  * Plein, il est écarté comme un label fermé, mais ce n'est pas une fermeture :
  * la nuit ne le retire à personne.
  *
+ * PLACE LIBRE D'UN PODZ (0794, décision d'Adrien du 20/11) : une langue OUVERTE
+ * par un podz actif (`pods.langues`) où son label n'a aucun compte passe AVANT
+ * TOUT, tout le temps : pendant le test (même au-delà de `testPodComptes`) et
+ * après. Ouvrir une langue est la décision ; le compte suivant de cette langue
+ * la remplit. Seuls restent écartés un label fermé, et un podz qui n'a encore
+ * rien livré (aucun contenu : il n'aurait rien à poster). La langue ouverte vient de
+ * `podz_labels_langue_ouverte` (`statsChoixLabel`), pas de `livre_langue` : un
+ * label 100 % podz en texte + banque (aucune liste de langues) ou dont le podz
+ * est en pause n'a pas de place.
+ *
+ * PALIERS DES LABELS 100 % PODZ (0874, décision d'Adrien du 27/11). Un label
+ * au palier n'est plus testé : palier 1 = 7 langues × 1 compte, palier 2 =
+ * 14 × 1, palier 3 = 14 × 2 (une semaine à r > 0,9 fait monter, tâche
+ * `podz_paliers_maj`, qui ouvre aussi les langues). Ses places (langue
+ * ouverte, moins de comptes que sa cible) passent avant tout, comme la place
+ * libre ; hors de ses places il est écarté (`palierPlein`). Les nouveaux
+ * labels 100 % podz y entrent d'office, un ancien par `podz_passer_en_paliers`.
+ * Palier et cible viennent de `podz_places_langue` (`statsChoixLabel`).
+ *
+ * ÉQUILIBRE PAR LANGUE (0877, décision de Max du 28/11). Avec le réglage
+ * `decroissance_langue` (d) sous 1, les étapes 2, 4, 5 et 7 ci-dessus
+ * (poids, parts, retards, récence) laissent la place à UN score :
+ *
+ *     score = performance × capacité de la langue × d ^ comptes dans la langue
+ *
+ * Le plus haut score prend le compte. Pourquoi : la performance était un
+ * chiffre de flotte, la réserve aussi, et rien ne baissait quand un label
+ * s'empilait dans une langue. psychologiefaits (×20 mesuré sur 16 comptes,
+ * surtout hongrois) et History ont reçu 31 et 25 des 89 comptes hongrois, 19 et
+ * 17 des 57 serbes, sans un post serbe mesuré, avec 302 et 173 contenus quand
+ * alpha_male en avait 1 745 pour 7 comptes. Or même label + même langue = les
+ * mêmes posts : chaque compte de plus y vaut moins que le précédent.
+ *   - `d ^ comptes` code cette baisse : à d = 0,5, un label à ×2 n'a jamais
+ *     plus d'un compte d'avance sur un label à ×1 dans une langue, quelle que
+ *     soit la taille du marché. La performance (bornée par `perfMin` /
+ *     `perfMax`, sans exposant) ne fait plus que départager.
+ *   - Le STOCK est celui de la LANGUE : les contenus valides du label jamais
+ *     postés dans cette langue (`stock_langue`, fonction `stock_langue_labels`).
+ *     Jours = stock ÷ ((comptes de la langue + 1) × `postsParJourNouveau`) ; la
+ *     capacité les rapporte à `reserveCibleJours`, « à sec » et « réserve
+ *     basse » les lisent aussi (`joursReserve`). Sans chiffre pour la langue :
+ *     la réserve de flotte, comme avant.
+ *   - Les écarts gardent leur ordre (places de podz, à sec, langue saturée,
+ *     rafales, pays saturé, réserve basse) ; à score égal, le moins de comptes
+ *     dans le pays, puis dans la flotte.
+ * Sans le réglage (d = 1, le défaut) : rien ne change, ni le classement ni
+ * les écarts.
+ *
  * Module pur : les chiffres viennent de `stats_choix_label` (migration 0287),
  * les réglages de `reglages.choix_labels` (`lireReglagesChoixLabel`).
  */
@@ -121,6 +169,33 @@ export interface StatLabelCreation {
    * servies où l'application recrute ; `null` s'il n'y en a aucune.
    */
   niveau_pod?: number | null;
+  /**
+   * Contenus valides du label que l'application peut servir (0867), lus à part
+   * (`contenus_valides_labels`). Absent : la règle « langue saturée » ne joue pas.
+   */
+  contenus_valides?: number | null;
+  /**
+   * Contenus valides du label JAMAIS POSTÉS dans la langue du compte (0877),
+   * lus à part (`stock_langue_labels`). Absent : la réserve de flotte.
+   */
+  stock_langue?: number | null;
+  /**
+   * Un podz ACTIF du label a ouvert la langue du compte (`pods.langues`, 0794).
+   * Posé par `statsChoixLabel`, absent des vieilles lectures : faux.
+   */
+  langue_ouverte?: boolean;
+  /**
+   * PALIER du label 100 % podz (0874) : 1, 2 ou 3 ; nul ou absent = l'ancien
+   * test (`testPodComptes` comptes, `testPodPosts` posts). Posé par
+   * `statsChoixLabel` (`podz_places_langue`).
+   */
+  palier_podz?: number | null;
+  /**
+   * Comptes que le label peut avoir dans la langue du compte (0874) : celle de
+   * son palier (1 ou 2) si un podz actif l'a ouverte, 1 sans palier, 0 pour un
+   * label au palier hors de ses langues. Absent : 1.
+   */
+  cible_langue?: number | null;
 }
 
 /** Une fermeture mémorisée : clé `cleFermeture(application, label)`. */
@@ -145,6 +220,14 @@ export interface ReglagesChoixLabel {
   /** Part des comptes d'un PAYS au-delà de laquelle un label n'en reçoit plus (0354). */
   partMaxPays: number;
   rafaleRecents: number;
+  /** Contenus valides qu'il faut au label pour UN compte de plus dans une langue (0867). */
+  contenusParCompteLangue: number;
+  /**
+   * ÉQUILIBRE PAR LANGUE (0877) : ce par quoi le score d'un label est multiplié
+   * à chaque compte qu'il a déjà dans la langue (entre 0 et 1, 0,5 = divisé par
+   * deux). 1 (le défaut) : l'ancienne règle (parts et retards), rien ne change.
+   */
+  decroissanceLangue: number;
   /** Comptes réaffectés au plus par nuit (garde-fou d'un réglage mal posé). */
   relabelsMaxParNuit: number;
   /** Label 100 % pod en test : comptes au plus, toutes langues confondues (0353). */
@@ -181,6 +264,8 @@ export const REGLAGES_CHOIX_LABEL_DEFAUT: Readonly<ReglagesChoixLabel> = Object.
   partMax: 0.5,
   partMaxPays: 0.5,
   rafaleRecents: 2,
+  contenusParCompteLangue: 30,
+  decroissanceLangue: 1,
   relabelsMaxParNuit: 20,
   testPodComptes: 3,
   testPodPosts: 30,
@@ -200,6 +285,14 @@ const EPS = 1e-9;
 /** Clé de tri tolérante ET transitive : deux valeurs à moins de EPS près se valent. */
 function cle(x: number): number {
   return Math.round(x / EPS);
+}
+
+/**
+ * Clé de tri d'un SCORE (0877), sur son logarithme : un score est un produit
+ * qui descend très bas (0,5 ^ 30 comptes), l'écart qui compte est relatif.
+ */
+function cleScore(x: number): number {
+  return Math.round(Math.log(Math.max(x, Number.MIN_VALUE)) / EPS);
 }
 
 function nombre(v: unknown): number {
@@ -254,6 +347,8 @@ export function lireReglagesChoixLabel(valeur: unknown): ReglagesChoixLabel {
     partMax: Math.min(1, positif(v.part_max, d.partMax)),
     partMaxPays: Math.min(1, positif(v.part_max_pays, d.partMaxPays)),
     rafaleRecents: positif(v.rafale_recents, d.rafaleRecents),
+    contenusParCompteLangue: positif(v.contenus_par_compte_langue, d.contenusParCompteLangue),
+    decroissanceLangue: Math.min(1, positif(v.decroissance_langue, d.decroissanceLangue)),
     relabelsMaxParNuit: Math.max(0, Math.round(nombre(v.relabels_max_par_nuit ?? d.relabelsMaxParNuit))),
     testPodComptes: Math.max(1, Math.round(positif(v.test_pod_comptes, d.testPodComptes))),
     testPodPosts: Math.max(1, Math.round(positif(v.test_pod_posts, d.testPodPosts))),
@@ -284,6 +379,11 @@ export function normaliserStatLabel(brut: Record<string, unknown>): StatLabelCre
     pod_seul: brut.pod_seul === true,
     livre_langue: brut.livre_langue !== false,
     niveau_pod: nombreOuNull(brut.niveau_pod),
+    contenus_valides: nombreOuNull(brut.contenus_valides),
+    stock_langue: nombreOuNull(brut.stock_langue),
+    langue_ouverte: brut.langue_ouverte === true,
+    palier_podz: nombreOuNull(brut.palier_podz),
+    cible_langue: nombreOuNull(brut.cible_langue),
   };
 }
 
@@ -390,6 +490,8 @@ export function enAvanceRemplissage(s: StatLabelCreation): boolean {
  */
 export function enTestPod(s: StatLabelCreation, r: ReglagesChoixLabel, applicationId: string): boolean {
   if (!estPodSeul(s)) return false;
+  // 0874 : un label au palier n'est jamais en test, ses places font la règle.
+  if (s.palier_podz) return false;
   if (s.comptes_total > r.testPodComptes) return false;
   if (r.ouvertsApp.includes(cleFermeture(applicationId, s.label_id)) || r.ouverts.includes(s.label_id)) return false;
   const rel = perfRelative(s);
@@ -417,6 +519,28 @@ export function demarragePod(s: StatLabelCreation, r: ReglagesChoixLabel, applic
     s.livre_langue !== false;
 }
 
+/**
+ * PLACE LIBRE D'UN PODZ (0794) : un podz actif du label a ouvert cette langue
+ * et le label n'y a aucun compte. Passe avant tout, tout le temps.
+ */
+export function placeLibrePod(s: StatLabelCreation): boolean {
+  // `livre_langue` faux : le label n'a encore AUCUN contenu pour l'application
+  // (0654). Un podz qui n'a rien livré ne tire pas de compte : il n'aurait rien
+  // à poster.
+  // 0874 : jusqu'à la cible de la langue (1 compte, ou 2 au palier 3), plus seulement une langue vide.
+  return estPodSeul(s) && s.langue_ouverte === true && s.livre_langue !== false &&
+    s.comptes_langue < Math.max(1, s.cible_langue ?? 1);
+}
+
+/**
+ * PALIER PLEIN (0874) : un label au palier ne reçoit un compte QUE sur une de
+ * ses places (langue ouverte, sous sa cible). Ailleurs, il est écarté comme un
+ * label fermé : il attend sa semaine à r > 0,9 (tâche `podz_paliers_maj`).
+ */
+export function palierPlein(s: StatLabelCreation): boolean {
+  return estPodSeul(s) && Boolean(s.palier_podz) && !placeLibrePod(s);
+}
+
 /** Stock compté dans le poids ; un label 100 % pod n'est pas jugé sur son stock. */
 export function capacite(
   s: StatLabelCreation,
@@ -426,13 +550,52 @@ export function capacite(
   return Math.min(1, Math.max(CAPACITE_MIN, joursApresCompte(s, r) / r.reserveCibleJours));
 }
 
+/**
+ * Jours de contenu qui resteraient au label avec ce compte en plus, pour les
+ * règles de réserve. ÉQUILIBRE PAR LANGUE (0877) : le stock est celui de la
+ * langue du compte (contenus jamais postés dans cette langue), partagé entre
+ * les comptes que le label y aurait. Sans le réglage, ou sans chiffre pour la
+ * langue : la réserve de flotte (`joursApresCompte`).
+ */
+export function joursReserve(
+  s: StatLabelCreation,
+  r: ReglagesChoixLabel = REGLAGES_CHOIX_LABEL_DEFAUT,
+): number {
+  const stock = s.stock_langue;
+  if (!(r.decroissanceLangue < 1) || stock === null || stock === undefined || !Number.isFinite(stock)) {
+    return joursApresCompte(s, r);
+  }
+  return Math.max(0, stock) / ((s.comptes_langue + 1) * r.postsParJourNouveau);
+}
+
+/** Capacité lue sur `joursReserve` ; un label 100 % pod n'est pas jugé sur son stock. */
+export function capaciteLangue(
+  s: StatLabelCreation,
+  r: ReglagesChoixLabel = REGLAGES_CHOIX_LABEL_DEFAUT,
+): number {
+  if (estPodSeul(s)) return 1;
+  return Math.min(1, Math.max(CAPACITE_MIN, joursReserve(s, r) / r.reserveCibleJours));
+}
+
+/**
+ * LE score de l'équilibre par langue (0877) : performance × capacité de la
+ * langue × `decroissanceLangue` ^ comptes du label dans la langue. Toujours
+ * strictement positif (planchers de la performance et de la capacité).
+ */
+export function scoreEquilibre(
+  s: StatLabelCreation,
+  r: ReglagesChoixLabel = REGLAGES_CHOIX_LABEL_DEFAUT,
+): number {
+  return facteurPerformance(s, r) * capaciteLangue(s, r) * r.decroissanceLangue ** s.comptes_langue;
+}
+
 /** Passe après les autres : réserve basse, ou, pour un label 100 % pod, en avance de remplissage. */
 export function estSuspendu(
   s: StatLabelCreation,
   r: ReglagesChoixLabel = REGLAGES_CHOIX_LABEL_DEFAUT,
 ): boolean {
   if (estPodSeul(s)) return enAvanceRemplissage(s);
-  return joursApresCompte(s, r) < r.reserveMinJours;
+  return joursReserve(s, r) < r.reserveMinJours;
 }
 
 /**
@@ -446,6 +609,21 @@ export function estSaturePays({ comptes_pays }: StatLabelCreation, nPays: number
   return nPays > 0 && comptes_pays > r.partMaxPays * nPays + EPS;
 }
 
+/**
+ * LANGUE SATURÉE (0867, décision de Max du 27/11) : avec un compte de plus,
+ * le label aurait moins de `contenusParCompteLangue` contenus valides par
+ * compte dans cette langue. Même label + même langue = le même post traduit
+ * à l'identique sur tous ces comptes : psychologiefaits (244 contenus) a reçu
+ * 27 recrues hongroises en une semaine. Ne juge pas un label 100 % pod (son
+ * stock suit ses comptes) ni un label sans chiffre de contenus.
+ */
+export function estSatureLangue(s: StatLabelCreation, r: ReglagesChoixLabel): boolean {
+  if (estPodSeul(s)) return false;
+  const n = s.contenus_valides;
+  if (n === null || n === undefined || !Number.isFinite(n)) return false;
+  return (s.comptes_langue + 1) * r.contenusParCompteLangue > n + EPS;
+}
+
 /** Passe après TOUS : à sec, ou, pour un label 100 % pod, langue que son pod ne sert pas (compte muet). */
 export function estASec(
   s: StatLabelCreation,
@@ -456,7 +634,7 @@ export function estASec(
   // la soupape (0722) lui ouvre des langues neuves. Kaja avait reçu un 2e
   // compte allemand (paul.bildung326) parce que ses 3 langues étaient servies.
   if (estPodSeul(s)) return s.livre_langue === false || s.comptes_langue >= 1;
-  return joursApresCompte(s, r) < JOURS_A_SEC;
+  return joursReserve(s, r) < JOURS_A_SEC;
 }
 
 export function poidsLabel(
@@ -500,6 +678,8 @@ export interface LabelClasse {
   retardLangue: number;
   retardPays: number;
   retardFlotte: number;
+  /** Score de l'équilibre par langue (0877) ; `null` sous l'ancienne règle. */
+  score: number | null;
   /** Récence la plus forte des deux dimensions (0 = absent des derniers comptes). */
   recence: number;
   /** Déjà sur `rafaleRecents` des derniers comptes de la langue. */
@@ -508,10 +688,14 @@ export interface LabelClasse {
   rafalePays: boolean;
   /** Déjà plus de `partMaxPays` des comptes du pays (0354). */
   saturePays: boolean;
+  /** Moins de `contenusParCompteLangue` contenus par compte dans la langue avec ce compte en plus (0867). */
+  satureLangue: boolean;
   /** Moins de `reserveMinJours` de réserve avec ce compte en plus. */
   suspendu: boolean;
   /** Label de podz en démarrage, absent de cette langue : passe avant les autres (0716). */
   demarrage: boolean;
+  /** Langue ouverte par son podz, sans aucun compte : passe avant TOUT (0794). */
+  placeLibre: boolean;
   /** Moins de `JOURS_A_SEC` de réserve avec ce compte en plus. */
   aSec: boolean;
 }
@@ -533,7 +717,10 @@ export function classerLabels(
   const uniques = new Map<string, StatLabelCreation>();
   for (const s of stats) if (s.label_id && !uniques.has(s.label_id)) uniques.set(s.label_id, s);
   const liste = [...uniques.values()].filter(
-    (s) => opts.ignorerFermeture || (!estFerme(s.label_id, app, r, s) && !testPodPlein(s, r, app)),
+    // 0794 : une place libre passe le plafond du test (la langue ouverte est la décision).
+    (s) =>
+      opts.ignorerFermeture ||
+      (!estFerme(s.label_id, app, r, s) && !palierPlein(s) && (!testPodPlein(s, r, app) || placeLibrePod(s))),
   );
   if (liste.length === 0) return [];
 
@@ -550,19 +737,26 @@ export function classerLabels(
     retardLangue: parts[i] * (nLangue + 1) - s.comptes_langue,
     retardPays: parts[i] * (nPays + 1) - s.comptes_pays,
     retardFlotte: parts[i] * (nFlotte + 1) - s.comptes_total,
+    score: r.decroissanceLangue < 1 ? scoreEquilibre(s, r) : null,
     recence: Math.max(s.recence_langue, s.recence_pays),
     rafaleLangue: s.recents_langue >= r.rafaleRecents,
     rafalePays: s.recents_pays >= r.rafaleRecents,
     saturePays: estSaturePays(s, nPays, r),
+    satureLangue: estSatureLangue(s, r),
     suspendu: estSuspendu(s, r),
     aSec: estASec(s, r),
     demarrage: demarragePod(s, r, app),
+    placeLibre: placeLibrePod(s),
   }));
   // Un écart ne joue que s'il ne frappe pas tous les candidats.
   const regles: Array<(c: LabelClasse) => boolean> = [
+    // PRIORITÉ ABSOLUE (0794) : une langue ouverte par un podz, sans compte.
+    (c) => !c.placeLibre,
     (c) => c.aSec,
     // Démarrage d'un podz (0716) : ses comptes de test d'abord, une langue chacun.
     (c) => !c.demarrage,
+    // 0867 : plus assez de contenus pour un compte de plus dans cette langue.
+    (c) => c.satureLangue,
     (c) => c.rafaleLangue,
     // L'ÉLÉMENT CENTRAL (0354) : un label qui tient déjà plus de la moitié d'un
     // pays n'y reçoit plus de compte, quels que soient sa réserve et sa perf.
@@ -579,6 +773,16 @@ export function classerLabels(
   return classes.sort((a, b) => {
     for (const ecarte of ecarts) {
       if (ecarte(a) !== ecarte(b)) return ecarte(a) ? 1 : -1;
+    }
+    // ÉQUILIBRE PAR LANGUE (0877) : le plus haut score, puis le moins de
+    // comptes dans le pays, puis dans la flotte.
+    if (a.score !== null && b.score !== null) {
+      if (cleScore(a.score) !== cleScore(b.score)) return cleScore(b.score) - cleScore(a.score);
+      const sa = uniques.get(a.label_id)!;
+      const sb = uniques.get(b.label_id)!;
+      if (sa.comptes_pays !== sb.comptes_pays) return sa.comptes_pays - sb.comptes_pays;
+      if (sa.comptes_total !== sb.comptes_total) return sa.comptes_total - sb.comptes_total;
+      return a.label_id < b.label_id ? -1 : a.label_id > b.label_id ? 1 : 0;
     }
     if (niveau(a) !== niveau(b)) return niveau(b) - niveau(a);
     // La récence ne départage que des labels EN RETARD (dans les deux

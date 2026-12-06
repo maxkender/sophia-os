@@ -11,7 +11,8 @@ const rpc = vi.hoisted(() => vi.fn());
 vi.mock("@/lib/supabase/client", () => ({ supabase: { rpc } }));
 
 import type { Probleme } from "./api";
-import { actionProposee, depuis, PageProblemesClaire, sections } from "./PageProblemesClaire";
+import { actionProposee, depuis, sections } from "./claire";
+import { PageProblemesClaire } from "./PageProblemesClaire";
 
 const p = (o: Partial<Probleme>): Probleme => ({
   id: "x", poster_id: "poster", contrat_id: null, nom: "Ana T.", hm: null, cohorte: null, actif: true, categorie: "paie", niveau: "samedi",

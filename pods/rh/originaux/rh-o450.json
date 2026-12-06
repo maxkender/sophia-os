@@ -1,0 +1,57 @@
+{
+ "source_id": "rh-o450",
+ "type_bleo": "full_test",
+ "titre": "ce que je fais la veille d'une grosse journée de boulot #travail #organisation #routine #stress #jobtips",
+ "musique_titre": "Raindance",
+ "musique_url": "https://www.tiktok.com/music/raindance-7591537888661703446",
+ "inspirations": [
+  "d3d9cd2f-2ef4-4c9e-87df-b06c6dbdb1c8",
+  "b80c0573-ff44-459e-beeb-e54be7ea617d"
+ ],
+ "notes": "BLEO voie 1, routine du 05/12 (toute la banque, sans tri de fond, angle de placement appliqué). cta D (l'appli est un item d'une liste), slide Sophia en position 6. Full test : accroche jamais faite chez nous (la veille d'une grosse journée). Angle : être prise au sérieux au travail. Inspirations reprises de rh-o236. On recadre sans rien inventer, aucune vraie entreprise.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "3dfa5f04",
+   "texte_overlay": "ce que je fais\nla veille d'une grosse journée\nde boulot",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "16818a92",
+   "texte_overlay": "je prépare ma tenue et mon sac",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "a090de50",
+   "texte_overlay": "j'écris les 3 choses à réussir demain",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/2.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4a04349e",
+   "texte_overlay": "je relis mes notes pour la réunion importante",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/3.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "62d53387",
+   "texte_overlay": "je me couche à l'heure\nles soirées tardives se paient le lendemain",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/3.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "e98d8f17",
+   "texte_overlay": "je lis un truc qui n'a rien à voir\nmes 3 options : un roman, un podcast, 5 minutes à apprendre",
+   "texte_sophia": "je lis un truc qui n'a rien à voir\nmes 3 options : un roman, un podcast, 5 minutes sur l'appli Sophia",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/7.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "6930e0a5",
+   "texte_overlay": "tu fais quoi la veille, toi ?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/7.jpg"
+  }
+ ]
+}

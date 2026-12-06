@@ -1,0 +1,1547 @@
+{
+ "id": "mx-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7683597901100076310",
+  "vues": 87600,
+  "publie_le": "2026-09-09",
+  "accroche": "HOW YOUR NECK CHANGES YOUR FACE (The hidden reason your not attractive)"
+ },
+ "papier": "images/source/7683597901100076310/papier.jpg",
+ "titre": {
+  "en": "How your neck changes your face",
+  "hu": "Hogyan változtatja meg a nyakad az arcodat",
+  "sr": "Kako tvoj vrat menja tvoje lice",
+  "it": "Come il tuo collo cambia il tuo viso",
+  "pt-BR": "Como seu pescoço muda seu rosto",
+  "tr": "Boynun yüzünü nasıl değiştirir",
+  "de": "Wie dein Nacken dein Gesicht verändert"
+ },
+ "legendes": {
+  "en": "The hidden reason your jaw looks weaker 💪 #neck #jawline #glowup #mensfitness #selfimprovement",
+  "hu": "A rejtett ok, amiért gyengébbnek tűnik az állkapcsod 💪 #nyak #allkapocs #glowup #edzes #onfejlesztes",
+  "sr": "Skriveni razlog zašto ti vilica deluje slabije 💪 #vrat #vilica #glowup #trening #samorazvoj",
+  "it": "Il motivo nascosto per cui la tua mascella sembra più debole 💪 #collo #mascella #glowup #palestra #crescitapersonale",
+  "pt-BR": "O motivo escondido de sua mandíbula parecer mais fraca 💪 #pescoço #mandibula #glowup #treino #autocuidado",
+  "tr": "Çenenin daha zayıf görünmesinin gizli nedeni 💪 #boyun #çenehattı #glowup #antrenman #kişiselgelişim",
+  "de": "Der versteckte Grund, warum dein Kiefer schwächer wirkt 💪 #nacken #kieferlinie #glowup #training #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7296962900140411680"
+ },
+ "notes": "Son post du 09/09 (87,6 k vues), 5 slides : couverture, BEFORE | AFTER, WHY YOUR NECK MATTERS, HOW TO TRAIN IT, fin. Pas de slide d'appli : le point Calyra est AJOUTÉ en 5e (avant sa fin), sur son papier recomposé, dans le gabarit de sa slide 4 (« FEED THE MUSCLE », 01 / 02, la vraie capture de l'appli à droite à la place de ses photos, SANS logo ni nom de l'appli). Ses textes effacés au papier ; son bouton « SAVE THIS AND MEASURE YOURS » vidé par rangées (son gris) et réécrit en blanc souligné. « THEMODERNMAN » et ses @ effacés. Conseils prudents : « Start light » ajouté aux neck curls ; « hyoid » remplacé par la posture et le dessous du menton. Aucune marque lisible.",
+ "images": {
+  "images/source/7683597901100076310/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7683597901100076310",
+   "slide": 1
+  },
+  "images/source/7683597901100076310/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7683597901100076310",
+   "slide": 2
+  },
+  "images/source/7683597901100076310/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7683597901100076310",
+   "slide": 3
+  },
+  "images/source/7683597901100076310/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7683597901100076310",
+   "slide": 4
+  },
+  "images/source/7683597901100076310/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7683597901100076310",
+   "slide": 5
+  },
+  "images/source/7683597901100076310/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7683597901100076310",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7683597901100076310/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      122,
+      292,
+      836,
+      475
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      148,
+      782,
+      785,
+      118
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      642,
+      1362,
+      330,
+      48
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      296,
+      900,
+      470
+     ],
+     "taille": 156,
+     "espace": 0.0275,
+     "pas": 1.12,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      110,
+      790,
+      860,
+      112
+     ],
+     "taille": 44,
+     "espace": 0.0925,
+     "pas": 1.27,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW YOUR *NECK*\nCHANGES YOUR\nFACE",
+    "s": "(The hidden reason you're not\nattractive)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "HOGYAN VÁLTOZTATJA\nMEG A *NYAKAD*\nAZ ARCODAT",
+    "s": "(A rejtett ok, amiért nem vagy\nvonzó)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO TVOJ *VRAT*\nMENJA TVOJE\nLICE",
+    "s": "(Skriveni razlog zašto nisi\nprivlačan)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME IL TUO *COLLO*\nCAMBIA IL TUO\nVISO",
+    "s": "(Il motivo nascosto per cui\nnon sei attraente)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO SEU *PESCOÇO*\nMUDA SEU\nROSTO",
+    "s": "(O motivo escondido de você\nnão ser atraente)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*BOYNUN*\nYÜZÜNÜ NASIL\nDEĞİŞTİRİR",
+    "s": "(Çekici görünmemenin gizli\nnedeni)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WIE DEIN *NACKEN*\nDEIN GESICHT\nVERÄNDERT",
+    "s": "(Der versteckte Grund, warum du\nnicht attraktiv wirkst)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7683597901100076310/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      36,
+      388,
+      470,
+      145
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      572,
+      388,
+      395,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      126,
+      1552,
+      685,
+      118
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      110,
+      1562,
+      700,
+      110
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "pas": 1.32,
+     "lignes": 2,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "HERE'S THE DIFFERENCE, AND\nHOW YOU CAN DO THE SAME",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "ÍME A KÜLÖNBSÉG, ÉS AZ,\nHOGYAN ÉRHETED EL TE IS",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "EVO RAZLIKE I KAKO\nI TI MOŽEŠ ISTO",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "ECCO LA DIFFERENZA E COME\nPUOI FARE LO STESSO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ESSA É A DIFERENÇA, E COMO\nVOCÊ PODE FAZER O MESMO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "İŞTE FARK VE AYNISINI\nNASIL YAPABİLECEĞİN",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "HIER DER UNTERSCHIED UND\nWIE DU ES AUCH SCHAFFST",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7683597901100076310/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      90,
+      252,
+      900,
+      392
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      52,
+      1062,
+      976,
+      635
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      142,
+      1718,
+      630,
+      58
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      258,
+      940,
+      390
+     ],
+     "taille": 128,
+     "espace": 0.03,
+     "pas": 1.125,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "pa",
+     "type": "sous",
+     "box": [
+      52,
+      1068,
+      976,
+      340
+     ],
+     "taille": 46,
+     "espace": 0.09,
+     "pas": 1.22,
+     "lignes": 6,
+     "couleur": "noir",
+     "accent": "vert",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "pb",
+     "type": "sous",
+     "box": [
+      52,
+      1410,
+      976,
+      290
+     ],
+     "taille": 46,
+     "espace": 0.09,
+     "pas": 1.22,
+     "lignes": 5,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      100,
+      1724,
+      700,
+      50
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "centre",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHY YOUR *NECK*\nMATTERS MORE THAN\nYOU THINK",
+    "pa": "Your neck is the frame for everything above it — jaw, face, hairline. *A thick neck makes a strong jaw look stronger* and widens your head-to-shoulder ratio",
+    "pb": "*Forward head posture pulls the whole neck-to-jaw frame down* and back. So even a strong jaw can look recessed once the frame behind it collapses",
+    "f": "SWIPE TO SEE WHAT TO DO",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MIÉRT SZÁMÍT\nTÖBBET A *NYAKAD*,\nMINT GONDOLNÁD",
+    "pa": "A nyakad a kerete mindennek, ami fölötte van: állkapocs, arc, hajvonal. *A vastag nyak az erős állkapcsot még erősebbnek mutatja*, és szélesíti a fej–váll arányt",
+    "pb": "*Az előreeső fejtartás lefelé és hátra húzza a nyak–állkapocs keretet*. Így még egy erős áll is hátrahúzottnak látszik, ha mögötte összeesik a keret",
+    "f": "LAPOZZ, MIT TEGYÉL",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ZAŠTO TVOJ *VRAT*\nZNAČI VIŠE NEGO\nŠTO MISLIŠ",
+    "pa": "Vrat je okvir za sve iznad njega: vilicu, lice, liniju kose. *Debeo vrat čini jaku vilicu još jačom* i širi odnos glave i ramena",
+    "pb": "*Glava isturena napred vuče ceo okvir od vrata do vilice nadole* i unazad. Tako i jaka vilica deluje uvučeno kada se okvir iza nje uruši",
+    "f": "PREVUCI DA VIDIŠ ŠTA DA RADIŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "PERCHÉ IL TUO *COLLO*\nCONTA PIÙ DI QUANTO\nPENSI",
+    "pa": "Il collo è la cornice di tutto ciò che sta sopra: mascella, viso, attaccatura dei capelli. *Un collo spesso fa sembrare ancora più forte una mascella forte* e allarga il rapporto testa-spalle",
+    "pb": "*La testa in avanti tira giù e indietro tutta la cornice collo-mascella*. Così anche una mascella forte sembra arretrata quando la cornice dietro cede",
+    "f": "SCORRI PER SAPERE COSA FARE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "POR QUE SEU *PESCOÇO*\nIMPORTA MAIS DO QUE\nVOCÊ PENSA",
+    "pa": "Seu pescoço é a moldura de tudo acima dele: mandíbula, rosto, linha do cabelo. *Um pescoço grosso deixa uma mandíbula forte ainda mais forte* e alarga a proporção cabeça-ombros",
+    "pb": "*A cabeça projetada para frente puxa toda a moldura pescoço-mandíbula para baixo* e para trás. Aí até uma mandíbula forte parece recuada quando a moldura atrás dela cede",
+    "f": "ARRASTE PARA VER O QUE FAZER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*BOYNUN* SANDIĞINDAN\nDAHA ÖNEMLİ",
+    "pa": "Boynun, üstündeki her şeyin çerçevesidir: çene, yüz, saç çizgisi. *Kalın bir boyun güçlü bir çeneyi daha da güçlü gösterir* ve baş-omuz oranını genişletir",
+    "pb": "*Öne eğik baş duruşu tüm boyun-çene çerçevesini aşağı* ve geriye çeker. Arkasındaki çerçeve çökünce güçlü bir çene bile geride görünür",
+    "f": "NE YAPACAĞINI GÖRMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WARUM DEIN *NACKEN*\nMEHR ZÄHLT, ALS DU\nDENKST",
+    "pa": "Dein Nacken ist der Rahmen für alles darüber: Kiefer, Gesicht, Haaransatz. *Ein kräftiger Nacken lässt einen starken Kiefer noch stärker wirken* und verbreitert das Kopf-Schulter-Verhältnis",
+    "pb": "*Eine nach vorn geschobene Kopfhaltung zieht den ganzen Rahmen von Nacken bis Kiefer nach unten* und hinten. Dann wirkt selbst ein starker Kiefer fliehend",
+    "f": "WISCH WEITER: WAS ZU TUN IST",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7683597901100076310/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      128,
+      278,
+      824,
+      114
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      82,
+      452,
+      400,
+      60
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      96,
+      562,
+      600,
+      340
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      72,
+      977,
+      405,
+      60
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      96,
+      1087,
+      645,
+      145
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      62,
+      1307,
+      310,
+      64
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      96,
+      1415,
+      585,
+      150
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      284,
+      880,
+      115
+     ],
+     "taille": 149,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      86,
+      460,
+      600,
+      60
+     ],
+     "taille": 50,
+     "espace": 0.005,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "sous",
+     "box": [
+      100,
+      570,
+      600,
+      340
+     ],
+     "taille": 37.75,
+     "espace": 0.1,
+     "pas": 1.27,
+     "lignes": 7,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      76,
+      984,
+      640,
+      60
+     ],
+     "taille": 50,
+     "espace": 0.005,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "sous",
+     "box": [
+      100,
+      1094,
+      630,
+      140
+     ],
+     "taille": 37.75,
+     "espace": 0.1,
+     "pas": 1.27,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      66,
+      1316,
+      600,
+      60
+     ],
+     "taille": 50,
+     "espace": 0.005,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "sous",
+     "box": [
+      100,
+      1420,
+      580,
+      150
+     ],
+     "taille": 37.75,
+     "espace": 0.1,
+     "pas": 1.27,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      191,
+      1612,
+      698,
+      124
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      200,
+      1618,
+      680,
+      116
+     ],
+     "taille": 48,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO TRAIN IT",
+    "h1": "01 / *Neck curls*",
+    "b1": "The fastest way to build a thicker neck: 3 sets of 12 slow, controlled reps, 2-3 times a week. Start light — neck muscle responds quickly",
+    "h2": "02 / *Chin tucks*",
+    "b2": "Fix your posture and tighten the area under your chin",
+    "h3": "03 / *Shrugs*",
+    "b3": "Every back day, to build your traps and balance your proportions",
+    "btn": "SAVE THIS AND MEASURE YOURS",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY EDZD",
+    "h1": "01 / *Nyakhajlítás*",
+    "b1": "A leggyorsabb út a vastagabb nyakhoz: 3 sorozat 12 lassú, kontrollált ismétléssel, heti 2-3 alkalommal. Kezdd könnyű súllyal, a nyakizom gyorsan reagál",
+    "h2": "02 / *Állbehúzás*",
+    "b2": "Javítja a tartást, és feszesebbé teszi az áll alatti részt",
+    "h3": "03 / *Vállvonogatás*",
+    "b3": "Minden hátnapon, a csuklyásizomért és az arányokért",
+    "btn": "MENTSD EL, ÉS MÉRD MEG A TIÉDET",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA GA TRENIRAŠ",
+    "h1": "01 / *Pregibi vrata*",
+    "b1": "Najbrži put do debljeg vrata: 3 serije po 12 sporih, kontrolisanih ponavljanja, 2-3 puta nedeljno. Počni lagano, mišići vrata brzo reaguju",
+    "h2": "02 / *Uvlačenje brade*",
+    "b2": "Popravlja držanje i zateže deo ispod brade",
+    "h3": "03 / *Sleganje ramenima*",
+    "b3": "Svakog dana za leđa, za trapez i bolje proporcije",
+    "btn": "SAČUVAJ I IZMERI SVOJ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME ALLENARLO",
+    "h1": "01 / *Curl per il collo*",
+    "b1": "Il modo più rapido per un collo più spesso: 3 serie da 12 ripetizioni lente e controllate, 2-3 volte a settimana. Inizia leggero, il collo risponde in fretta",
+    "h2": "02 / *Chin tuck*",
+    "b2": "Corregge la postura e rassoda la zona sotto il mento",
+    "h3": "03 / *Scrollate*",
+    "b3": "A ogni giorno di schiena, per i trapezi e le proporzioni",
+    "btn": "SALVALO E MISURA IL TUO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO TREINAR",
+    "h1": "01 / *Flexão de pescoço*",
+    "b1": "O jeito mais rápido de engrossar o pescoço: 3 séries de 12 repetições lentas e controladas, 2 a 3 vezes por semana. Comece leve, o pescoço responde rápido",
+    "h2": "02 / *Retração do queixo*",
+    "b2": "Corrige a postura e firma a região abaixo do queixo",
+    "h3": "03 / *Encolhimento*",
+    "b3": "Em todo treino de costas, para o trapézio e as proporções",
+    "btn": "SALVE E MEÇA O SEU",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL ÇALIŞTIRILIR",
+    "h1": "01 / *Boyun bükme*",
+    "b1": "Daha kalın bir boynun en hızlı yolu: haftada 2-3 kez, 12 yavaş ve kontrollü tekrardan 3 set. Hafif başla, boyun kasları hızlı tepki verir",
+    "h2": "02 / *Çene geri çekme*",
+    "b2": "Duruşunu düzeltir ve çenenin altını sıkılaştırır",
+    "h3": "03 / *Omuz silkme*",
+    "b3": "Her sırt gününde, trapez ve oranlar için",
+    "btn": "KAYDET VE KENDİNİ ÖLÇ",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO TRAINIERST DU IHN",
+    "h1": "01 / *Nacken-Curls*",
+    "b1": "Der schnellste Weg zu einem kräftigeren Nacken: 3 Sätze à 12 langsame, kontrollierte Wiederholungen, 2-3-mal pro Woche. Starte leicht",
+    "h2": "02 / *Chin Tucks*",
+    "b2": "Verbessern die Haltung und straffen die Partie unter dem Kinn",
+    "h3": "03 / *Shrugs*",
+    "b3": "An jedem Rückentag, für Trapez und Proportionen",
+    "btn": "SPEICHERN UND DEINEN MESSEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7683597901100076310/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      284,
+      880,
+      115
+     ],
+     "taille": 149,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      86,
+      500,
+      540,
+      60
+     ],
+     "taille": 50,
+     "espace": 0.005,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "sous",
+     "box": [
+      100,
+      605,
+      520,
+      300
+     ],
+     "taille": 37.75,
+     "espace": 0.1,
+     "pas": 1.27,
+     "lignes": 6,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      86,
+      930,
+      540,
+      60
+     ],
+     "taille": 50,
+     "espace": 0.005,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "sous",
+     "box": [
+      100,
+      1035,
+      520,
+      460
+     ],
+     "taille": 37.75,
+     "espace": 0.1,
+     "pas": 1.27,
+     "lignes": 9,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      650,
+      480,
+      410,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      191,
+      1615,
+      698,
+      122
+     ],
+     "de": "images/source/7683597901100076310/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      191,
+      1615,
+      698,
+      121
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      200,
+      1618,
+      680,
+      116
+     ],
+     "taille": 48,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "FEED THE MUSCLE",
+    "h1": "01 / *Enough protein*",
+    "b1": "A neck only grows if you eat enough protein to rebuild it, every day",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "ETESD AZ IZMOT",
+    "h1": "01 / *Elég fehérje*",
+    "b1": "A nyak csak akkor nő, ha minden nap elég fehérjét eszel az építéséhez",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "HRANI MIŠIĆ",
+    "h1": "01 / *Dovoljno proteina*",
+    "b1": "Vrat raste samo ako svakog dana uneseš dovoljno proteina da ga izgradiš",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "NUTRI IL MUSCOLO",
+    "h1": "01 / *Proteine giuste*",
+    "b1": "Il collo cresce solo se ogni giorno mangi abbastanza proteine per ricostruirlo",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "ALIMENTE O MÚSCULO",
+    "h1": "01 / *Mais proteína*",
+    "b1": "O pescoço só cresce se você comer proteína suficiente para reconstruí-lo, todo dia",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "KASI BESLE",
+    "h1": "01 / *Yeterli protein*",
+    "b1": "Boyun ancak her gün onu yeniden yapacak kadar protein yersen büyür",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "FÜTTERE DEN MUSKEL",
+    "h1": "01 / *Genug Protein*",
+    "b1": "Ein Nacken wächst nur, wenn du jeden Tag genug Protein isst, um ihn aufzubauen",
+    "h2": "02 / *Dein Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7683597901100076310/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      128,
+      380,
+      812,
+      754
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      158,
+      1228,
+      765,
+      118
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      132,
+      1418,
+      815,
+      265
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1702,
+      330,
+      48
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      385,
+      880,
+      750
+     ],
+     "taille": 141,
+     "espace": -0.005,
+     "pas": 1.12,
+     "lignes": 5,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      140,
+      1238,
+      800,
+      110
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1424,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "YOU CAN'T BUILD\nYOUR FACIAL\nATTRACTIVENESS\nWITHOUT BUILDING\nTHE BASE",
+    "r": "(SEND THIS TO SOMEONE WITH A SKINNY NECK)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "NEM ÉPÍTHETED FEL\nAZ ARCOD\nVONZEREJÉT\nAZ ALAPOK\nNÉLKÜL",
+    "r": "(KÜLDD EL ANNAK, AKINEK VÉKONY A NYAKA)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "NE MOŽEŠ DA\nIZGRADIŠ\nPRIVLAČNO LICE\nBEZ\nOSNOVE",
+    "r": "(POŠALJI OVO NEKOME SA TANKIM VRATOM)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "NON PUOI COSTRUIRE\nUN VISO\nATTRAENTE\nSENZA COSTRUIRE\nLA BASE",
+    "r": "(MANDALO A CHI HA IL COLLO SOTTILE)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "VOCÊ NÃO CONSTRÓI\nUM ROSTO\nATRAENTE\nSEM CONSTRUIR\nA BASE",
+    "r": "(MANDE PARA QUEM TEM O PESCOÇO FINO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "TEMELİ\nKURMADAN\nÇEKİCİ BİR YÜZ\nİNŞA\nEDEMEZSİN",
+    "r": "(İNCE BOYUNLU BİRİNE GÖNDER)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "OHNE BASIS\nKEIN\nATTRAKTIVES\nGESICHT",
+    "r": "(SCHICK DAS JEMANDEM MIT DÜNNEM NACKEN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

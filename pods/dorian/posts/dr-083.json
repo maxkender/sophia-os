@@ -1,0 +1,260 @@
+{
+ "id": "dr-083",
+ "format": "liste",
+ "titre": {
+  "en": "5 philosophy ideas that quietly change how you live",
+  "it": "5 idee filosofiche che ti cambiano la vita in silenzio",
+  "tr": "yaşama biçimini sessizce değiştiren 5 felsefi fikir",
+  "de": "5 philosophische ideen, die still verändern, wie du lebst",
+  "hu": "5 filozófiai gondolat, ami csendben átformál",
+  "nl": "5 filosofische ideeën die je stil veranderen",
+  "pt-BR": "5 ideias da filosofia que mudam sua vida em silêncio"
+ },
+ "legendes": {
+  "en": "#philosophy #mindset #stoicism #lockedin",
+  "it": "#filosofia #pensiero #riflessioni #crescitapersonale",
+  "tr": "#felsefe #düşünce #bilgi #kişiselgelişim",
+  "de": "#philosophie #denken #wissen #selbstverbesserung",
+  "hu": "#filozófia #gondolkodás #tudás #önfejlesztés",
+  "nl": "#filosofie #denken #kennis #zelfontwikkeling",
+  "pt-BR": "#filosofia #reflexão #conhecimento #autodesenvolvimento"
+ },
+ "musique": {
+  "titre": "оригинальный звук - butazer",
+  "url": "https://www.tiktok.com/music/original-sound-7648276161688062742"
+ },
+ "notes": "Déclinaison G2 de dr-053 (2/3 ; passages it 6,9 k, de 4,9 k, tr 3,8 k) : accroche reformulée (« quietly change how you live »), autres idées. Faits : Apologie de Socrate (399 av. J.-C.) ; rêve du papillon (Zhuangzi) ; âne de Buridan (XIVe s., nommé d'après lui) ; mono no aware, floraison des cerisiers ≈ une semaine. Images Seedream. En, it, tr ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 philosophy ideas that quietly change how you live",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(part five)"
+   },
+   "it": {
+    "titre": "5 idee filosofiche che ti cambiano la vita in silenzio",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(parte cinque)"
+   },
+   "tr": {
+    "titre": "yaşama biçimini sessizce değiştiren 5 felsefi fikir",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(beşinci bölüm)"
+   },
+   "de": {
+    "titre": "5 philosophische ideen, die still verändern, wie du lebst",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(teil fünf)"
+   },
+   "hu": {
+    "titre": "5 filozófiai gondolat, ami csendben átformál",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(ötödik rész)"
+   },
+   "nl": {
+    "titre": "5 filosofische ideeën die je stil veranderen",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(deel vijf)"
+   },
+   "pt-BR": {
+    "titre": "5 ideias da filosofia que mudam sua vida em silêncio",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(parte cinco)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The examined life",
+    "texte": "at his trial in 399 bc, socrates said the unexamined life is not worth living. he chose death over giving up asking questions",
+    "image": "images/buste-grec.jpg"
+   },
+   "it": {
+    "titre": "La vita esaminata",
+    "texte": "al processo del 399 a.c. socrate disse che una vita senza ricerca non vale la pena di essere vissuta. scelse la morte piuttosto che smettere di fare domande",
+    "image": "images/buste-grec.jpg"
+   },
+   "tr": {
+    "titre": "Sorgulanmış hayat",
+    "texte": "mö 399'daki yargılanmasında sokrates, sorgulanmamış bir hayatın yaşanmaya değmeyeceğini söyledi. soru sormayı bırakmaktansa ölümü seçti",
+    "image": "images/buste-grec.jpg"
+   },
+   "de": {
+    "titre": "Das geprüfte leben",
+    "texte": "bei seinem prozess 399 v. chr. sagte sokrates, ein ungeprüftes leben sei nicht lebenswert. er wählte lieber den tod, als aufzuhören, fragen zu stellen",
+    "image": "images/buste-grec.jpg"
+   },
+   "hu": {
+    "titre": "A megvizsgált élet",
+    "texte": "a kr. e. 399-es perén szókratész azt mondta, a meg nem vizsgált élet nem méltó az emberhez. inkább a halált választotta, mint hogy felhagyjon a kérdezéssel",
+    "image": "images/buste-grec.jpg"
+   },
+   "nl": {
+    "titre": "Het onderzochte leven",
+    "texte": "op zijn proces in 399 v.chr. zei socrates dat een leven zonder onderzoek niet de moeite waard is. hij koos liever de dood dan te stoppen met vragen stellen",
+    "image": "images/buste-grec.jpg"
+   },
+   "pt-BR": {
+    "titre": "A vida examinada",
+    "texte": "no julgamento em 399 a.c., sócrates disse que uma vida sem exame não vale a pena ser vivida. preferiu morrer a parar de fazer perguntas",
+    "image": "images/buste-grec.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The butterfly dream",
+    "texte": "zhuangzi dreamed he was a butterfly. on waking he wondered: am i a man who dreamed of a butterfly, or a butterfly dreaming it's a man?",
+    "image": "images/papillon-livre.jpg"
+   },
+   "it": {
+    "titre": "Il sogno della farfalla",
+    "texte": "zhuangzi sognò di essere una farfalla. al risveglio si chiese: sono un uomo che ha sognato una farfalla, o una farfalla che sogna di essere un uomo?",
+    "image": "images/papillon-livre.jpg"
+   },
+   "tr": {
+    "titre": "Kelebek rüyası",
+    "texte": "zhuangzi rüyasında kelebek olduğunu gördü. uyanınca düşündü: kelebek rüyası gören bir adam mıyım, yoksa adam olduğunu rüyasında gören bir kelebek mi?",
+    "image": "images/papillon-livre.jpg"
+   },
+   "de": {
+    "titre": "Der schmetterlingstraum",
+    "texte": "zhuangzi träumte, er sei ein schmetterling. beim aufwachen fragte er sich: bin ich ein mensch, der von einem schmetterling träumte, oder ein schmetterling, der träumt, ein mensch zu sein?",
+    "image": "images/papillon-livre.jpg"
+   },
+   "hu": {
+    "titre": "A pillangóálom",
+    "texte": "csuang-ce azt álmodta, hogy pillangó. ébredéskor azon tűnődött: ember vagyok, aki pillangóról álmodott, vagy pillangó, aki azt álmodja, hogy ember?",
+    "image": "images/papillon-livre.jpg"
+   },
+   "nl": {
+    "titre": "De vlinderdroom",
+    "texte": "zhuangzi droomde dat hij een vlinder was. bij het wakker worden vroeg hij zich af: ben ik een man die van een vlinder droomde, of een vlinder die droomt dat hij een man is?",
+    "image": "images/papillon-livre.jpg"
+   },
+   "pt-BR": {
+    "titre": "O sonho da borboleta",
+    "texte": "zhuangzi sonhou que era uma borboleta. ao acordar, se perguntou: sou um homem que sonhou ser borboleta, ou uma borboleta sonhando que é um homem?",
+    "image": "images/papillon-livre.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes, a lesson written by an actual professor, then a quiz so it sticks. one big idea a day",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti, una lezione scritta da un vero professore, poi un quiz per fissarla. una grande idea al giorno",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. günde bir büyük fikir",
+    "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "10 minuten, eine lektion von einem echten professor, dann ein quiz, damit es hängen bleibt. eine große idee am tag",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "10 perc, egy igazi professzor által írt lecke, aztán egy kvíz, hogy megmaradjon. napi egy nagy gondolat",
+    "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "10 minuten, een les geschreven door een echte professor, daarna een quiz zodat het blijft hangen. één groot idee per dag",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "10 minutos, uma lição escrita por um professor de verdade, e depois um quiz pra fixar. uma grande ideia por dia",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Buridan's donkey",
+    "texte": "a donkey stands exactly between two identical piles of hay, can't choose, and starves. named after the 14th-century philosopher jean buridan. sound familiar?",
+    "image": "images/ane-foin.jpg"
+   },
+   "it": {
+    "titre": "L'asino di Buridano",
+    "texte": "un asino sta esattamente tra due mucchi di fieno identici, non sa scegliere e muore di fame. prende il nome dal filosofo del trecento giovanni buridano. ti suona familiare?",
+    "image": "images/ane-foin.jpg"
+   },
+   "tr": {
+    "titre": "Buridan'ın eşeği",
+    "texte": "bir eşek iki aynı saman yığınının tam ortasında durur, seçemez ve açlıktan ölür. adını 14. yüzyıl filozofu jean buridan'dan alır. tanıdık geldi mi?",
+    "image": "images/ane-foin.jpg"
+   },
+   "de": {
+    "titre": "Buridans esel",
+    "texte": "ein esel steht genau zwischen zwei gleichen heuhaufen, kann sich nicht entscheiden und verhungert. benannt nach dem philosophen johannes buridan aus dem 14. jahrhundert. kommt dir bekannt vor?",
+    "image": "images/ane-foin.jpg"
+   },
+   "hu": {
+    "titre": "Buridan szamara",
+    "texte": "egy szamár pontosan két egyforma szénakazal között áll, nem tud dönteni, és éhen hal. a 14. századi filozófusról, jean buridanról kapta a nevét. ismerős?",
+    "image": "images/ane-foin.jpg"
+   },
+   "nl": {
+    "titre": "De ezel van Buridan",
+    "texte": "een ezel staat precies tussen twee gelijke hooibergen, kan niet kiezen en verhongert. vernoemd naar de 14e-eeuwse filosoof jean buridan. klinkt bekend?",
+    "image": "images/ane-foin.jpg"
+   },
+   "pt-BR": {
+    "titre": "O asno de Buridan",
+    "texte": "um burro fica exatamente entre dois montes de feno iguais, não consegue escolher e morre de fome. o nome vem do filósofo do século 14 jean buridan. soa familiar?",
+    "image": "images/ane-foin.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Mono no aware",
+    "texte": "a japanese idea: the gentle sadness of things passing. cherry blossoms are loved because they only last about a week",
+    "image": "images/sakura.jpg"
+   },
+   "it": {
+    "titre": "Mono no aware",
+    "texte": "un'idea giapponese: la malinconia dolce delle cose che passano. i ciliegi in fiore sono amati proprio perché durano circa una settimana",
+    "image": "images/sakura.jpg"
+   },
+   "tr": {
+    "titre": "Mono no aware",
+    "texte": "bir japon fikri: geçip giden şeylerin tatlı hüznü. kiraz çiçekleri yaklaşık bir hafta sürdükleri için bu kadar sevilir",
+    "image": "images/sakura.jpg"
+   },
+   "de": {
+    "titre": "Mono no aware",
+    "texte": "eine japanische idee: die sanfte traurigkeit der vergänglichen dinge. kirschblüten werden geliebt, weil sie nur etwa eine woche halten",
+    "image": "images/sakura.jpg"
+   },
+   "hu": {
+    "titre": "Mono no aware",
+    "texte": "egy japán gondolat: a múló dolgok szelíd szomorúsága. a cseresznyevirágot azért szeretik, mert csak nagyjából egy hétig tart",
+    "image": "images/sakura.jpg"
+   },
+   "nl": {
+    "titre": "Mono no aware",
+    "texte": "een japans idee: de zachte weemoed van dingen die voorbijgaan. kersenbloesem is geliefd omdat hij maar ongeveer een week duurt",
+    "image": "images/sakura.jpg"
+   },
+   "pt-BR": {
+    "titre": "Mono no aware",
+    "texte": "uma ideia japonesa: a tristeza suave das coisas que passam. as flores de cerejeira são amadas porque duram só uma semana, mais ou menos",
+    "image": "images/sakura.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9a39ed91-1dba-41eb-981b-f38eb0dd5462"
+}

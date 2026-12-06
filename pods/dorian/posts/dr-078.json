@@ -1,0 +1,149 @@
+{
+ "id": "dr-078",
+ "format": "liste",
+ "titre": {
+  "en": "5 places that genuinely look like another planet",
+  "sv": "5 platser som faktiskt ser ut som en annan planet",
+  "hu": "5 hely a földön, ami tényleg egy másik bolygónak tűnik"
+ },
+ "legendes": {
+  "en": "#travel #geography #earth #smarttok",
+  "sv": "#resor #geografi #jorden #kunskap",
+  "hu": "#utazás #földrajz #föld #érdekességek"
+ },
+ "musique": {
+  "titre": "Ashes and Embers - WATIWO LIA",
+  "url": "https://www.tiktok.com/music/original-sound-7569882137836849153"
+ },
+ "notes": "Full test (accroche neuve) au format de ses listes à cerveau en IRM. Faits : Pamukkale et Hiérapolis ; Salar de Uyuni ≈10 500 km² ; Socotra, ≈37 % de plantes endémiques, sang-dragon commercé dans l'Antiquité ; lac Natron, pH jusqu'à ≈10,5, principal site de reproduction des flamants nains ; dépression du Danakil, >100 m sous le niveau de la mer, Dallol. Images Seedream. En, sv, hu ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 places that genuinely look like another planet",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(all real)"
+   },
+   "sv": {
+    "titre": "5 platser som faktiskt ser ut som en annan planet",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(alla är på riktigt)"
+   },
+   "hu": {
+    "titre": "5 hely a földön, ami tényleg egy másik bolygónak tűnik",
+    "image": "images/cerveau-12.jpg",
+    "legende": "(mind valódi)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Pamukkale, Turkey",
+    "texte": "white terraces of travertine, built up by hot springs rich in calcium. the romans built a spa town, hierapolis, right on top",
+    "image": "images/pamukkale.jpg"
+   },
+   "sv": {
+    "titre": "Pamukkale, Turkiet",
+    "texte": "vita terrasser av travertin, uppbyggda av varma källor rika på kalcium. romarna byggde en kurort, hierapolis, precis ovanpå",
+    "image": "images/pamukkale.jpg"
+   },
+   "hu": {
+    "titre": "Pamukkale, Törökország",
+    "texte": "fehér mésztufa-teraszok, amiket kalciumban gazdag hőforrások építettek. a rómaiak fürdővárost építettek a tetejére, hierapoliszt",
+    "image": "images/pamukkale.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Salar de Uyuni, Bolivia",
+    "texte": "the largest salt flat on earth, about 10,000 km². after rain, a thin layer of water turns it into a mirror of the sky",
+    "image": "images/uyuni.jpg"
+   },
+   "sv": {
+    "titre": "Salar de Uyuni, Bolivia",
+    "texte": "världens största saltöken, ungefär 10 000 km². efter regn gör ett tunt lager vatten den till en spegel av himlen",
+    "image": "images/uyuni.jpg"
+   },
+   "hu": {
+    "titre": "Salar de Uyuni, Bolívia",
+    "texte": "a föld legnagyobb sósivataga, nagyjából 10 000 km². eső után egy vékony vízréteg az ég tükrévé változtatja",
+    "image": "images/uyuni.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. geography and history, one day at a time",
+    "telephone": "quiz"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. geografi och historia, en dag i taget",
+    "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. földrajz és történelem, napról napra",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Socotra, Yemen",
+    "texte": "about a third of its plants grow nowhere else on earth, like the dragon's blood tree, whose red sap was already traded in ancient times",
+    "image": "images/socotra.jpg"
+   },
+   "sv": {
+    "titre": "Sokotra, Jemen",
+    "texte": "ungefär en tredjedel av växterna finns ingen annanstans på jorden, som drakblodsträdet, vars röda kåda såldes redan under antiken",
+    "image": "images/socotra.jpg"
+   },
+   "hu": {
+    "titre": "Szokotra, Jemen",
+    "texte": "a növények nagyjából harmada sehol máshol nem nő a földön, például a sárkányvérfa, aminek vörös gyantájával már az ókorban kereskedtek",
+    "image": "images/socotra.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Lake Natron, Tanzania",
+    "texte": "the water is so alkaline it can burn skin. salt-loving microbes turn it red, and it's where most lesser flamingos are born",
+    "image": "images/natron.jpg"
+   },
+   "sv": {
+    "titre": "Natronsjön, Tanzania",
+    "texte": "vattnet är så basiskt att det kan bränna huden. saltälskande mikrober färgar det rött, och där föds de flesta små flamingor",
+    "image": "images/natron.jpg"
+   },
+   "hu": {
+    "titre": "Natron-tó, Tanzánia",
+    "texte": "a víz annyira lúgos, hogy megégetheti a bőrt. sókedvelő mikrobák festik vörösre, és itt születik a legtöbb kis flamingó",
+    "image": "images/natron.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Danakil Depression, Ethiopia",
+    "texte": "more than 100 m below sea level and one of the hottest places on earth. acid hot springs paint the ground yellow and green",
+    "image": "images/danakil.jpg"
+   },
+   "sv": {
+    "titre": "Danakilsänkan, Etiopien",
+    "texte": "över 100 meter under havsytan och en av de hetaste platserna på jorden. sura varma källor färgar marken gul och grön",
+    "image": "images/danakil.jpg"
+   },
+   "hu": {
+    "titre": "Danakil-mélyföld, Etiópia",
+    "texte": "több mint 100 méterrel a tengerszint alatt, a föld egyik legforróbb helye. savas hőforrások festik sárgára és zöldre a talajt",
+    "image": "images/danakil.jpg"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

@@ -1,0 +1,431 @@
+{
+ "id": "at-043",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 296100,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "strength for runners do and don’ts",
+  "fr": "renfo coureuse : les do & don’ts",
+  "de": "kraft für läuferinnen: die do & don’ts",
+  "it": "forza per runner: i do & don’ts",
+  "es-419": "fuerza para runners: los do & don’ts",
+  "hu": "erősítés futóknak: a do & don’ts",
+  "ro": "forță și alergare: do & don’ts",
+  "tr": "koşucular için kuvvet: do & don’ts",
+  "el": "ενδυνάμωση για δρομείς: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #strengthtraining #runningtips #girlswhorun #runnergirl",
+  "fr": "#courseapied #renfo #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Full test (accroche jamais faite chez nous : le renfo des coureuses), au format de leur tube (@hannah.run5, 296 k), style `objets`. Objets neufs : kettlebell, elastique ; couverture : coureuse-profil-2. Carte Calyra au milieu des « Do » de la slide 3 (la cuisine). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "strength for runners\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "renfo coureuse :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "kraft für läuferinnen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "forza per runner:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "fuerza para runners:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "erősítés futóknak:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "forță și alergare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "koşucular için kuvvet:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "ενδυνάμωση για δρομείς:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/halteres.png",
+    "images/objets/chaussures.png",
+    "images/objets/carnet.png"
+   ],
+   "dont": [
+    "images/objets/sac-sport.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "the plan",
+    "do": [
+     "2 sessions\na week",
+     "after an\neasy run",
+     "the same moves\nfor weeks"
+    ],
+    "dont": [
+     "leg day before\na long run",
+     "rushing\nthe reps"
+    ]
+   },
+   "fr": {
+    "titre": "le plan",
+    "do": [
+     "2 séances\npar semaine",
+     "après un\nfooting",
+     "les mêmes\nexos longtemps"
+    ],
+    "dont": [
+     "renfo jambes\navant le long",
+     "bâcler\ntes séries"
+    ]
+   },
+   "de": {
+    "titre": "der plan",
+    "do": [
+     "2 einheiten\npro woche",
+     "nach einem\nlockeren lauf",
+     "dieselben\nübungen lange"
+    ],
+    "dont": [
+     "beintag vor\ndem long run",
+     "wiederholungen\nhetzen"
+    ]
+   },
+   "it": {
+    "titre": "il piano",
+    "do": [
+     "2 sedute\na settimana",
+     "dopo una\ncorsa lenta",
+     "gli stessi\nesercizi"
+    ],
+    "dont": [
+     "squat prima\ndel lungo",
+     "ripetizioni\ndi fretta"
+    ]
+   },
+   "es-419": {
+    "titre": "el plan",
+    "do": [
+     "2 sesiones\npor semana",
+     "después de\nun trote",
+     "los mismos\nejercicios"
+    ],
+    "dont": [
+     "pierna antes\ndel fondo",
+     "repeticiones\ncon prisa"
+    ]
+   },
+   "hu": {
+    "titre": "a terv",
+    "do": [
+     "heti 2 edzés",
+     "egy laza\nfutás után",
+     "ugyanazok\na gyakorlatok"
+    ],
+    "dont": [
+     "lábnap\nhosszú előtt",
+     "kapkodó\nismétlések"
+    ]
+   },
+   "ro": {
+    "titre": "planul",
+    "do": [
+     "2 ședințe\npe săptămână",
+     "după o ieșire\nușoară",
+     "aceleași\nexerciții"
+    ],
+    "dont": [
+     "sală grea\nînainte",
+     "repetări\nîn grabă"
+    ]
+   },
+   "tr": {
+    "titre": "plan",
+    "do": [
+     "haftada\n2 seans",
+     "kolay bir\nkoşudan sonra",
+     "aynı\nhareketler"
+    ],
+    "dont": [
+     "uzun koşudan\nönce bacak",
+     "aceleyle\ntekrar"
+    ]
+   },
+   "el": {
+    "titre": "το πλάνο",
+    "do": [
+     "2 φορές\nτη βδομάδα",
+     "μετά από\nήρεμο τρέξιμο",
+     "ίδιες ασκήσεις\nγια βδομάδες"
+    ],
+    "dont": [
+     "πόδια πριν\nτο μεγάλο",
+     "βιαστικές\nεπαναλήψεις"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/yaourt.png",
+    "calyra",
+    "images/objets/banane.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "the kitchen",
+    "do": [
+     "protein after\nstrength",
+     "your macros in\nthe calyra app",
+     "carbs before\nthe session"
+    ],
+    "dont": [
+     "training\non empty",
+     "energy drinks\nas fuel"
+    ]
+   },
+   "fr": {
+    "titre": "la cuisine",
+    "do": [
+     "des protéines\naprès le renfo",
+     "tes macros via\nl’appli calyra",
+     "des glucides\nen amont"
+    ],
+    "dont": [
+     "t’entraîner\nà jeun",
+     "les boissons\nénergisantes"
+    ]
+   },
+   "de": {
+    "titre": "die küche",
+    "do": [
+     "eiweiß nach\ndem training",
+     "makros in der\ncalyra-app",
+     "carbs\nvorher"
+    ],
+    "dont": [
+     "nüchtern\ntrainieren",
+     "energydrinks\nals essen"
+    ]
+   },
+   "it": {
+    "titre": "la cucina",
+    "do": [
+     "proteine\ndopo la forza",
+     "i tuoi macro\nnell’app calyra",
+     "carbo\nprima"
+    ],
+    "dont": [
+     "allenarti\na digiuno",
+     "energy drink\ncome pasto"
+    ]
+   },
+   "es-419": {
+    "titre": "la cocina",
+    "do": [
+     "proteína\ndespués",
+     "tus macros en\nla app calyra",
+     "carbos\nantes"
+    ],
+    "dont": [
+     "entrenar\nen ayunas",
+     "energéticas\ncomo comida"
+    ]
+   },
+   "hu": {
+    "titre": "a konyha",
+    "do": [
+     "fehérje\nedzés után",
+     "makrók a\ncalyra\nalkalmazásban",
+     "szénhidrát\nelőtte"
+    ],
+    "dont": [
+     "éhgyomorra\nedzeni",
+     "energiaital\nétel helyett"
+    ]
+   },
+   "ro": {
+    "titre": "bucătăria",
+    "do": [
+     "proteine\ndupă forță",
+     "macro-urile în\naplicația\ncalyra",
+     "carbo\nînainte"
+    ],
+    "dont": [
+     "pe stomacul\ngol",
+     "energizante\nîn loc de masă"
+    ]
+   },
+   "tr": {
+    "titre": "mutfak",
+    "do": [
+     "kuvvetten\nsonra protein",
+     "makrolar\ncalyra\nuygulamasında",
+     "önce\nkarbonhidrat"
+    ],
+    "dont": [
+     "aç karnına\nantrenman",
+     "enerji içeceği"
+    ]
+   },
+   "el": {
+    "titre": "η κουζίνα",
+    "do": [
+     "πρωτεΐνη\nμετά",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "υδατάνθρακες\nπριν"
+    ],
+    "dont": [
+     "προπόνηση\nνηστική",
+     "energy drinks\nγια φαγητό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/kettlebell.png",
+    "images/objets/elastique.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/bouillotte.png",
+    "images/objets/halteres.png"
+   ],
+   "en": {
+    "titre": "the moves",
+    "do": [
+     "squats\nand lunges",
+     "glute work\nwith a band",
+     "planks for\nyour core"
+    ],
+    "dont": [
+     "lifting\nthrough pain",
+     "too heavy,\ntoo soon"
+    ]
+   },
+   "fr": {
+    "titre": "les exos",
+    "do": [
+     "squats\net fentes",
+     "fessiers\navec élastique",
+     "gainage\npour le tronc"
+    ],
+    "dont": [
+     "forcer\nen ayant mal",
+     "trop lourd,\ntrop tôt"
+    ]
+   },
+   "de": {
+    "titre": "die übungen",
+    "do": [
+     "squats und\nlunges",
+     "po-training\nmit band",
+     "planks\nfür den rumpf"
+    ],
+    "dont": [
+     "trotz schmerz\nweiter",
+     "zu schwer,\nzu früh"
+    ]
+   },
+   "it": {
+    "titre": "gli esercizi",
+    "do": [
+     "squat\ne affondi",
+     "glutei\ncon l’elastico",
+     "plank\nper il core"
+    ],
+    "dont": [
+     "sforzare\ncol dolore",
+     "troppo peso,\ntroppo presto"
+    ]
+   },
+   "es-419": {
+    "titre": "los ejercicios",
+    "do": [
+     "sentadillas\ny zancadas",
+     "glúteos\ncon liga",
+     "planchas\npara el core"
+    ],
+    "dont": [
+     "forzar\ncon dolor",
+     "mucho peso,\nmuy pronto"
+    ]
+   },
+   "hu": {
+    "titre": "a gyakorlatok",
+    "do": [
+     "guggolás\nés kitörés",
+     "farizom\ngumiszalaggal",
+     "plank\na törzsnek"
+    ],
+    "dont": [
+     "edzés\nfájdalommal",
+     "túl nehéz,\ntúl korán"
+    ]
+   },
+   "ro": {
+    "titre": "exercițiile",
+    "do": [
+     "genuflexiuni\nși fandări",
+     "fesieri\ncu bandă",
+     "planșă\npentru abdomen"
+    ],
+    "dont": [
+     "forțezi\ncu durere",
+     "prea greu,\nprea devreme"
+    ]
+   },
+   "tr": {
+    "titre": "hareketler",
+    "do": [
+     "squat ve\nlunge",
+     "bantla\nkalça işi",
+     "core için\nplank"
+    ],
+    "dont": [
+     "ağrıyla\nzorlamak",
+     "çok ağır,\nçok erken"
+    ]
+   },
+   "el": {
+    "titre": "οι ασκήσεις",
+    "do": [
+     "squats\nκαι lunges",
+     "γλουτοί\nμε λάστιχο",
+     "σανίδα\nγια τον κορμό"
+    ],
+    "dont": [
+     "ζόρι\nμε πόνο",
+     "πολύ βάρος,\nπολύ νωρίς"
+    ]
+   }
+  }
+ ]
+}

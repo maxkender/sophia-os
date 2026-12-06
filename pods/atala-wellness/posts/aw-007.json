@@ -1,0 +1,538 @@
+{
+ "id": "aw-007",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7685658162329963808",
+  "vues": 6080,
+  "accroche": "Comment vraiment reprogrammer ton corps, une habitude à la fois"
+ },
+ "titre": {
+  "en": "how to actually reset your body, one habit at a time",
+  "fr": "comment vraiment reset ton corps, une habitude à la fois",
+  "de": "wie du deinen körper echt resettest, habit für habit",
+  "it": "come resettare davvero il corpo, un'abitudine alla volta",
+  "hu": "így reseteld tényleg a tested, szokásról szokásra",
+  "ro": "cum să-ți resetezi cu adevărat corpul, obicei cu obicei",
+  "el": "πώς να κάνεις αληθινό reset στο σώμα, συνήθεια-συνήθεια"
+ },
+ "legendes": {
+  "en": "start with the easiest one ✨ #wellness #healthyhabits #thatgirl #selfcare #reset",
+  "fr": "commence par la plus facile ✨ #wellness #healthyhabits #thatgirl #selfcare #reset",
+  "de": "fang mit dem leichtesten an ✨ #wellness #healthyhabits #thatgirl #selfcare #reset",
+  "it": "inizia dalla più facile ✨ #wellness #healthyhabits #thatgirl #selfcare #reset",
+  "hu": "kezdd a legkönnyebbel ✨ #wellness #healthyhabits #thatgirl #selfcare #reset",
+  "ro": "începe cu cel mai ușor ✨ #wellness #healthyhabits #thatgirl #selfcare #reset",
+  "el": "ξεκίνα από την πιο εύκολη ✨ #wellness #healthyhabits #thatgirl #selfcare #reset"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide). Famille « comment vraiment reprogrammer ton corps, une habitude à la fois » de @healthy_with_emma6 (6,1 k). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : augmenter petit à petit, prévention par la méthode ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : 7 heures de sommeil ou plus pour un adulte (Watson et al., Sleep 2015, consensus AASM/SRS) ; respiration lente et détente, moins d'anxiété (Zaccaro et al., Frontiers in Human Neuroscience 2018, revue) ; finir la douche par 30 à 90 s d'eau froide et moins de jours d'arrêt maladie (Buijze et al., PLoS ONE 2016) ; écouter de la musique et moins de stress (de Witte et al., Health Psychology Review 2020, méta-analyse) ; 90 minutes de marche dans la nature et moins de rumination qu'en ville (Bratman et al., PNAS 2015). Photos : banque de l'OS ; Atala : 4b54aed1 (bord de mer au lever du soleil). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V7, photo de repas repas-07.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/rs-couv-a.jpg": "07321e82-afcd-4dca-bdf1-2163885fcde5",
+  "images/banque/rs-couv-b.jpg": "12aa2ce1-0ae2-46d2-85a3-8ba640a30879",
+  "images/banque/rs-sommeil.jpg": "1e4ad037-5e9e-4e46-b289-5f21d73dd8a7",
+  "images/banque/rs-souffle.jpg": "0de73a0f-b6ac-48cf-874c-b65f3d2834ca",
+  "images/banque/rs-douche.jpg": "a52f3d12-69ac-4ee6-af3e-0e1b9a83e578",
+  "images/banque/rs-musique.jpg": "6747bf28-ad8e-4954-8143-b16b1d756c8a",
+  "images/banque/rs-nature.jpg": "39b28c5b-4bed-407e-b7f4-0eaa22e86b13",
+  "images/banque/repas-07.jpg": "04a84ffc-b66b-4c70-a99b-5349d3734c2b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/rs-couv-a.jpg",
+    "images/banque/rs-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "how to actually reset your body, one habit at a time",
+    "note": "(backed by science)"
+   },
+   "fr": {
+    "titre": "comment vraiment reset ton corps, une habitude à la fois",
+    "note": "(validées par la science)"
+   },
+   "de": {
+    "titre": "wie du deinen körper echt resettest, habit für habit",
+    "note": "(laut wissenschaft)"
+   },
+   "it": {
+    "titre": "come resettare davvero il corpo, un'abitudine alla volta",
+    "note": "(lo dice la scienza)"
+   },
+   "hu": {
+    "titre": "így reseteld tényleg a tested, szokásról szokásra",
+    "note": "(a tudomány szerint)"
+   },
+   "ro": {
+    "titre": "cum să-ți resetezi cu adevărat corpul, obicei cu obicei",
+    "note": "(dovedite științific)"
+   },
+   "el": {
+    "titre": "πώς να κάνεις αληθινό reset στο σώμα, συνήθεια-συνήθεια",
+    "note": "(το λέει η επιστήμη)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/rs-sommeil.jpg",
+   "en": {
+    "titre": "sleep _7 hours_, minimum",
+    "intro": "it's the base of _every other habit_",
+    "paragraphes": [
+     "sleep experts agree that adults need _7 hours or more_ every night",
+     "pick your wake-up time, then count _back 8 hours_"
+    ],
+    "chute": "nothing works if _you're exhausted_"
+   },
+   "fr": {
+    "titre": "dors _7 heures_ minimum",
+    "intro": "c'est la base de _tout le reste_",
+    "paragraphes": [
+     "les experts du sommeil : un adulte a besoin de _7 heures ou plus_ par nuit",
+     "choisis ton heure de réveil, puis _recule de 8 heures_"
+    ],
+    "chute": "rien ne marche si _t'es épuisée_"
+   },
+   "de": {
+    "titre": "mind. _7 stunden_ schlafen",
+    "intro": "die basis für _jedes andere habit_",
+    "paragraphes": [
+     "laut schlafexperten brauchen erwachsene _7 stunden oder mehr_ pro nacht",
+     "wähl deine weckzeit und rechne _8 stunden zurück_"
+    ],
+    "chute": "nichts wirkt, wenn _du erschöpft bist_"
+   },
+   "it": {
+    "titre": "dormi _7 ore_, minimo",
+    "intro": "è la base di _ogni altra abitudine_",
+    "paragraphes": [
+     "per gli esperti del sonno, un adulto ha bisogno di _7 ore o più_ a notte",
+     "scegli l'ora della sveglia, poi conta _8 ore indietro_"
+    ],
+    "chute": "niente funziona se _sei distrutta_"
+   },
+   "hu": {
+    "titre": "aludj _7 órát_, minimum",
+    "intro": "ez az alapja _minden más szokásnak_",
+    "paragraphes": [
+     "alvásszakértők egyetértenek: felnőttnek _7 óra vagy több_ kell éjjel",
+     "válaszd ki az ébredést, és számolj _vissza 8 órát_"
+    ],
+    "chute": "semmi sem működik, ha _kimerült vagy_"
+   },
+   "ro": {
+    "titre": "dormi _7 ore_, minim",
+    "intro": "e baza _oricărui alt obicei_",
+    "paragraphes": [
+     "experții în somn: un adult are nevoie de _7 ore sau mai mult_ pe noapte",
+     "alege ora de trezire, apoi numără _8 ore înapoi_"
+    ],
+    "chute": "nimic nu merge dacă _ești epuizată_"
+   },
+   "el": {
+    "titre": "ύπνος _7 ώρες_ το λιγότερο",
+    "intro": "είναι η βάση _κάθε άλλης συνήθειας_",
+    "paragraphes": [
+     "οι ειδικοί ύπνου: ένας ενήλικας θέλει _7 ώρες ή περισσότερο_ τη νύχτα",
+     "διάλεξε ώρα ξυπνήματος και μέτρα _8 ώρες πίσω_"
+    ],
+    "chute": "τίποτα δεν πιάνει αν _είσαι εξαντλημένη_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/rs-souffle.jpg",
+   "en": {
+    "titre": "breathe _slower_",
+    "intro": "your breath is _the fastest reset_ you have",
+    "paragraphes": [
+     "a review found that slow breathing is linked to _more calm and less anxiety_",
+     "in for 4, out for 6. _5 times_, anywhere"
+    ],
+    "chute": "free, invisible, _always with you_"
+   },
+   "fr": {
+    "titre": "respire _lentement_",
+    "intro": "ton souffle, c'est _ton reset le plus rapide_",
+    "paragraphes": [
+     "une revue d'études lie la respiration lente à _plus de calme et moins d'anxiété_",
+     "inspire 4, expire 6. _5 fois_, partout"
+    ],
+    "chute": "gratuit, invisible, _toujours avec toi_"
+   },
+   "de": {
+    "titre": "_langsamer_ atmen",
+    "intro": "dein atem ist _der schnellste reset_, den du hast",
+    "paragraphes": [
+     "eine übersichtsarbeit verbindet langsames atmen mit _mehr ruhe und weniger angst_",
+     "4 ein, 6 aus. _5 mal_, überall"
+    ],
+    "chute": "gratis, unsichtbar, _immer dabei_"
+   },
+   "it": {
+    "titre": "respira _più piano_",
+    "intro": "il respiro è _il reset più veloce_ che hai",
+    "paragraphes": [
+     "una review collega il respiro lento a _più calma e meno ansia_",
+     "dentro per 4, fuori per 6. _5 volte_, ovunque"
+    ],
+    "chute": "gratis, invisibile, _sempre con te_"
+   },
+   "hu": {
+    "titre": "lélegezz _lassabban_",
+    "intro": "a légzésed _a leggyorsabb reset_, ami van",
+    "paragraphes": [
+     "egy áttekintés szerint a lassú légzés _több nyugalommal és kevesebb szorongással_ jár",
+     "be 4-ig, ki 6-ig. _5-ször_, bárhol"
+    ],
+    "chute": "ingyen, láthatatlan, _mindig veled_"
+   },
+   "ro": {
+    "titre": "respiră _mai încet_",
+    "intro": "respirația e _cel mai rapid reset_ pe care îl ai",
+    "paragraphes": [
+     "o analiză a legat respirația lentă de _mai mult calm și mai puțină anxietate_",
+     "inspiră 4, expiră 6. _de 5 ori_, oriunde"
+    ],
+    "chute": "gratis, invizibil, _mereu cu tine_"
+   },
+   "el": {
+    "titre": "ανάπνεε _πιο αργά_",
+    "intro": "η ανάσα είναι _το πιο γρήγορο reset_ σου",
+    "paragraphes": [
+     "μια ανασκόπηση συνδέει την αργή αναπνοή με _περισσότερη ηρεμία και λιγότερο άγχος_",
+     "εισπνοή 4, εκπνοή 6. _5 φορές_, παντού"
+    ],
+    "chute": "δωρεάν, αόρατο, _πάντα μαζί σου_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/rs-douche.jpg",
+   "en": {
+    "titre": "end your shower _cold_",
+    "intro": "30 seconds. _that's it_",
+    "paragraphes": [
+     "in a big study, people who ended their shower with cold water _took fewer sick days_",
+     "warm first, then cold for _the last 30 seconds_"
+    ],
+    "chute": "you'll scream. _then you'll love it_"
+   },
+   "fr": {
+    "titre": "douche qui finit _froide_",
+    "intro": "30 secondes. _c'est tout_",
+    "paragraphes": [
+     "une grande étude : finir sa douche à l'eau froide, c'était _moins d'arrêts maladie_",
+     "chaud d'abord, puis froid _les 30 dernières secondes_"
+    ],
+    "chute": "tu vas crier. _puis adorer_"
+   },
+   "de": {
+    "titre": "dusche _kalt_ beenden",
+    "intro": "30 sekunden. _das war's_",
+    "paragraphes": [
+     "in einer großen studie hatten leute, die kalt zu ende duschten, _weniger krankheitstage_",
+     "erst warm, dann kalt für _die letzten 30 sekunden_"
+    ],
+    "chute": "du wirst schreien. _dann liebst du es_"
+   },
+   "it": {
+    "titre": "chiudi la doccia _fredda_",
+    "intro": "30 secondi. _tutto qui_",
+    "paragraphes": [
+     "in un grande studio, chi finiva la doccia con acqua fredda _prendeva meno giorni di malattia_",
+     "prima calda, poi fredda per _gli ultimi 30 secondi_"
+    ],
+    "chute": "urlerai. _poi la amerai_"
+   },
+   "hu": {
+    "titre": "zuhany végén _hideg_",
+    "intro": "30 másodperc. _ennyi_",
+    "paragraphes": [
+     "egy nagy kutatásban, akik hideg vízzel zártak zuhanyt, _kevesebb betegnapot_ vettek ki",
+     "előbb meleg, aztán hideg _az utolsó 30 mp-ben_"
+    ],
+    "chute": "sikítani fogsz. _aztán imádni_"
+   },
+   "ro": {
+    "titre": "încheie dușul _rece_",
+    "intro": "30 de secunde. _atât_",
+    "paragraphes": [
+     "într-un studiu mare, cei care încheiau dușul cu apă rece _au avut mai puține zile de boală_",
+     "întâi cald, apoi rece _ultimele 30 de secunde_"
+    ],
+    "chute": "o să țipi. _apoi o să-ți placă_"
+   },
+   "el": {
+    "titre": "τελείωσε το ντους _κρύο_",
+    "intro": "30 δευτερόλεπτα. _τόσο_",
+    "paragraphes": [
+     "σε μεγάλη έρευνα, όσοι τελείωναν το ντους με κρύο νερό _έπαιρναν λιγότερες άδειες ασθενείας_",
+     "πρώτα ζεστό, μετά κρύο _τα τελευταία 30 δευτερόλεπτα_"
+    ],
+    "chute": "θα ουρλιάξεις. _μετά θα το λατρέψεις_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-07.jpg",
+   "en": {
+    "titre": "_smarter snacks_",
+    "intro": "the 4pm snack is where _half my day_ went",
+    "paragraphes": [
+     "fruit, yogurt, nuts: snacks that _actually fill you up_",
+     "my tip: i snap my snack with the Calyra app and see _its calories_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "_snacks malins_",
+    "intro": "mon goûter de 16h valait _la moitié du jour_",
+    "paragraphes": [
+     "fruit, yaourt, noix : des snacks qui _calent vraiment_",
+     "mon tip : je photographie mon snack avec l'appli Calyra et je vois _ses calories_ direct"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_klügere snacks_",
+    "intro": "im 16-uhr-snack steckte _mein halber tag_",
+    "paragraphes": [
+     "obst, joghurt, nüsse: snacks, die _wirklich satt machen_",
+     "mein tipp: ich knipse meinen snack mit der Calyra-App und sehe sofort _seine kalorien_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "_snack più furbi_",
+    "intro": "alle 16 lo snack si prendeva _mezza giornata_",
+    "paragraphes": [
+     "frutta, yogurt, frutta secca: snack che _saziano davvero_",
+     "il mio consiglio: scatto lo snack con l'app Calyra e vedo _le calorie_ in un attimo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_okosabb nasik_",
+    "intro": "a délutáni nasi vitte el _a napom felét_",
+    "paragraphes": [
+     "gyümölcs, joghurt, dió: nasik, amik _tényleg eltelítenek_",
+     "a tippem: lefotózom a nasim a Calyra alkalmazással, és rögtön látom _a kalóriáit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_gustări smart_",
+    "intro": "gustarea de la 4 îmi mânca _jumătate din zi_",
+    "paragraphes": [
+     "fructe, iaurt, nuci: gustări care _chiar te satură_",
+     "sfatul meu: pozez gustarea cu aplicația Calyra și văd _caloriile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_πιο έξυπνα σνακ_",
+    "intro": "στο σνακ των 4 πήγαινε _η μισή μου μέρα_",
+    "paragraphes": [
+     "φρούτα, γιαούρτι, καρποί: σνακ που _χορταίνουν αληθινά_",
+     "το tip μου: φωτό στο σνακ με την εφαρμογή Calyra και βλέπω _τις θερμίδες του_ αμέσως"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/rs-musique.jpg",
+   "en": {
+    "titre": "music _on purpose_",
+    "intro": "not background noise. _the songs you love_",
+    "paragraphes": [
+     "a big review found that listening to music _lowers stress_",
+     "one playlist for mornings, _one for hard days_"
+    ],
+    "chute": "your mood has _a soundtrack_"
+   },
+   "fr": {
+    "titre": "la musique _exprès_",
+    "intro": "pas en fond. _les chansons que tu aimes_",
+    "paragraphes": [
+     "une grande revue : écouter de la musique _baisse le stress_",
+     "une playlist du matin, _une pour les jours durs_"
+    ],
+    "chute": "ton humeur a _sa bande-son_"
+   },
+   "de": {
+    "titre": "musik _mit absicht_",
+    "intro": "kein hintergrund. _deine lieblingssongs_",
+    "paragraphes": [
+     "eine große übersichtsarbeit fand: musik hören _senkt stress_",
+     "eine playlist für morgens, _eine für harte tage_"
+    ],
+    "chute": "dein mood hat _einen soundtrack_"
+   },
+   "it": {
+    "titre": "musica _apposta_",
+    "intro": "non come sottofondo. _le canzoni che ami_",
+    "paragraphes": [
+     "una grande review: ascoltare musica _abbassa lo stress_",
+     "una playlist per il mattino, _una per i giorni no_"
+    ],
+    "chute": "l'umore ha _una colonna sonora_"
+   },
+   "hu": {
+    "titre": "zene _tudatosan_",
+    "intro": "nem háttérzaj. _a dalok, amiket szeretsz_",
+    "paragraphes": [
+     "egy nagy áttekintés szerint a zenehallgatás _csökkenti a stresszt_",
+     "egy playlist reggelre, _egy a nehéz napokra_"
+    ],
+    "chute": "a hangulatodnak _filmzenéje_ van"
+   },
+   "ro": {
+    "titre": "muzică _cu intenție_",
+    "intro": "nu pe fundal. _melodiile pe care le iubești_",
+    "paragraphes": [
+     "o analiză mare a găsit că muzica _scade stresul_",
+     "un playlist de dimineață, _unul pentru zile grele_"
+    ],
+    "chute": "starea ta are _o coloană sonoră_"
+   },
+   "el": {
+    "titre": "μουσική _με πρόθεση_",
+    "intro": "όχι για φόντο. _τα τραγούδια που αγαπάς_",
+    "paragraphes": [
+     "μια μεγάλη ανασκόπηση βρήκε ότι η μουσική _ρίχνει το στρες_",
+     "playlist για το πρωί, _ένα για τις δύσκολες μέρες_"
+    ],
+    "chute": "η διάθεσή σου έχει _soundtrack_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/rs-nature.jpg",
+   "en": {
+    "titre": "walk _somewhere green_",
+    "intro": "your brain needs _a break from the city_",
+    "paragraphes": [
+     "a study found a long walk in nature _quieted overthinking_ more than a walk in the city",
+     "park, forest, river. _no podcast_ this time"
+    ],
+    "chute": "the reset is _outside_"
+   },
+   "fr": {
+    "titre": "marche _au vert_",
+    "intro": "ton cerveau veut _une pause de la ville_",
+    "paragraphes": [
+     "une étude : une longue marche en nature _calmait plus les ruminations_ qu'en ville",
+     "parc, forêt, rivière. _pas de podcast_ cette fois"
+    ],
+    "chute": "le reset, _c'est dehors_"
+   },
+   "de": {
+    "titre": "_im grünen_ spazieren",
+    "intro": "dein kopf braucht _eine pause von der stadt_",
+    "paragraphes": [
+     "eine studie: ein langer spaziergang in der natur _beruhigte grübeleien_ mehr als einer in der stadt",
+     "park, wald, fluss. _kein podcast_ diesmal"
+    ],
+    "chute": "der reset ist _draußen_"
+   },
+   "it": {
+    "titre": "cammina _nel verde_",
+    "intro": "la mente ha bisogno _di una pausa dalla città_",
+    "paragraphes": [
+     "uno studio: una lunga camminata nella natura _calmava il rimuginare_ più di una in città",
+     "parco, bosco, fiume. _niente podcast_ stavolta"
+    ],
+    "chute": "il reset è _fuori_"
+   },
+   "hu": {
+    "titre": "sétálj _a zöldben_",
+    "intro": "az agyadnak _szünet kell a várostól_",
+    "paragraphes": [
+     "egy kutatásban a hosszú természetjárás _jobban csitította a rágódást_, mint a városi séta",
+     "park, erdő, folyó. _most podcast nélkül_"
+    ],
+    "chute": "a reset _kint van_"
+   },
+   "ro": {
+    "titre": "plimbă-te _prin verdeață_",
+    "intro": "creierul are nevoie _de o pauză de la oraș_",
+    "paragraphes": [
+     "un studiu: o plimbare lungă în natură _a calmat gânditul excesiv_ mai mult decât una prin oraș",
+     "parc, pădure, râu. _fără podcast_ de data asta"
+    ],
+    "chute": "resetul e _afară_"
+   },
+   "el": {
+    "titre": "περπάτα _κάπου πράσινα_",
+    "intro": "το μυαλό θέλει _ένα διάλειμμα από την πόλη_",
+    "paragraphes": [
+     "έρευνα: μια μεγάλη βόλτα στη φύση _ηρεμούσε το overthinking_ περισσότερο από μία στην πόλη",
+     "πάρκο, δάσος, ποτάμι. _όχι podcast_ αυτή τη φορά"
+    ],
+    "chute": "το reset είναι _έξω_"
+   }
+  }
+ ],
+ "calyra": "V7"
+}

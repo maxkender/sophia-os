@@ -18,8 +18,10 @@
  * Voir docs/faq-automatique.md.
  */
 
+import { enumererMarques } from "./catalogue_applications.ts";
 import { DEFINITION_PROBLEME_TECHNIQUE, DEFINITION_QUESTION } from "./frontiere_it.ts";
 import { estRoleManager } from "./roles.ts";
+import { SALONS_POSTEURS_TEXTE } from "./salons_slack.ts";
 
 export type DecisionFaq = "repondu" | "incertain" | "bug" | "inconnu" | "hors_sujet";
 export type EtatFaq =
@@ -46,7 +48,7 @@ export interface ReglagesFaq {
   message_attente: boolean;
 }
 
-/** 12/11 : #questions est archivé ; le salon par défaut est #posting-help (puis #ruul-posters, #upwork-posters). */
+/** 12/11 : #questions est archivé ; le salon par défaut est #posting-help (puis #mellow-posters, ex-#ruul-posters, et #upwork-posters). */
 export const CANAL_QUESTIONS = "C0CGA81NTDH";
 
 export const REGLAGES_FAQ_DEFAUT: ReglagesFaq = {
@@ -212,7 +214,7 @@ export function construirePromptFaq(input: {
 }): string {
   const slack = input.canal === "slack";
   const ou = slack
-    ? "posté sur Slack dans un salon des posteurs (#posting-help, #ruul-posters ou #upwork-posters)"
+    ? `posté sur Slack dans un salon des posteurs (${SALONS_POSTEURS_TEXTE})`
     : "posé dans la bulle d'aide de son dashboard (l'OS)";
   const langue = slack
     ? "Réponds dans la langue du message (le plus souvent l'anglais : toute la communication de l'équipe est en anglais)."
@@ -231,7 +233,7 @@ export function construirePromptFaq(input: {
     .map((t) => `${t.role === "user" ? "Personne" : "FAQ"} : ${t.content}`)
     .join("\n");
 
-  return `Tu es la FAQ automatique de Vik Studios (des posters publient sur TikTok des slideshows pour les applis Sophia, UnSwipe et Micabo).
+  return `Tu es la FAQ automatique de Vik Studios (des posters publient sur TikTok des slideshows pour les applis ${enumererMarques("et")}).
 Tu lis UN message ${ou} par ${libelleRole(input.role)}.
 Ta seule source est la BASE ci-dessous : d'abord les RÉPONSES OFFICIELLES (validées par Max), puis le guide officiel, puis les réponses validées par l'équipe. Une RÉPONSE OFFICIELLE gagne toujours (même sur le guide) ; si le guide et une réponse validée se contredisent, le guide gagne.
 Si une RÉPONSE OFFICIELLE couvre la question, c'est "repondu" : réponds avec elle, en anglais, mot pour mot quand elle répond exactement, sinon avec la partie qui répond. Ne dis jamais que la question est transmise à l'équipe quand une RÉPONSE OFFICIELLE y répond.
@@ -378,16 +380,29 @@ export interface EvenementSlack {
   ts?: string;
   thread_ts?: string;
   bot_id?: string;
+  /** Les fichiers joints (sous-type file_share) : les images sont décrites (slack_captures.ts). */
+  files?: unknown;
 }
 
 export type TriSlack =
   | { cas: "question"; canal: string; ts: string; auteur: string; texte: string }
-  | { cas: "suite"; canal: string; parentTs: string; auteur: string; texte: string }
+  | { cas: "suite"; canal: string; parentTs: string; ts: string; auteur: string; texte: string }
   | { cas: "ignore"; raison: string };
 
 /** Sous-types qui restent un vrai message de quelqu'un. */
 const SOUS_TYPES_HUMAINS = new Set(["file_share", "thread_broadcast"]);
-const QUESTION_MAX = 1_500;
+// 24/11 : jusqu'à 3 captures décrites (« [Screenshot: …] 📎 lien ») s'ajoutent au texte.
+const QUESTION_MAX = 3_500;
+
+/**
+ * 05/12 (Max) : un message qui tague quelqu'un de l'équipe (« @Adrien something is not right ») lui est adressé : le bot
+ * ne répond pas à sa place. Vrai si le texte mentionne (<@U…>) un membre de `equipe` (admins et HM).
+ */
+export function mentionneEquipe(texte: string | null | undefined, equipe: ReadonlySet<string>): boolean {
+  if (!texte) return false;
+  for (const m of texte.matchAll(/<@([A-Z0-9]+)(?:\|[^>]*)?>/g)) if (equipe.has(m[1])) return true;
+  return false;
+}
 
 /**
  * Ce qu'on fait d'un événement `message` : une nouvelle question (message
@@ -407,10 +422,10 @@ export function trierEvenementSlack(
 
   const texte = (ev.text ?? "").trim().slice(0, QUESTION_MAX);
   if (ev.thread_ts && ev.thread_ts !== ev.ts) {
-    return { cas: "suite", canal: ev.channel, parentTs: ev.thread_ts, auteur: ev.user, texte };
+    return { cas: "suite", canal: ev.channel, parentTs: ev.thread_ts, ts: ev.ts, auteur: ev.user, texte };
   }
   if (opts.admins.has(ev.user)) return { cas: "ignore", raison: "équipe" };
-  // Une capture seule : rien à lire. Si c'est un bug, l'IT guy la verra.
+  // Une capture seule et illisible : rien à lire (une capture lue arrive décrite dans le texte, slack_captures.ts).
   if (!texte) return { cas: "ignore", raison: "sans texte" };
   return { cas: "question", canal: ev.channel, ts: ev.ts, auteur: ev.user, texte };
 }

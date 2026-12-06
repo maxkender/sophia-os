@@ -1,0 +1,539 @@
+{
+ "id": "aw-020",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7695261782952185120",
+  "vues": 155500,
+  "publie_le": "2026-10-11",
+  "accroche": "ces habitudes que j'ai volées aux filles toujours parfaites <3"
+ },
+ "titre": {
+  "en": "habits i stole from girls with the prettiest slow mornings",
+  "fr": "ce que j'ai piqué aux filles aux plus jolis matins lents",
+  "de": "was ich mir von slow-morning-mädels abgeschaut hab",
+  "it": "abitudini rubate alle ragazze dalle mattine lente più belle",
+  "hu": "ellesett szokások a legszebb lassú reggelű lányoktól",
+  "ro": "obiceiuri furate de la fetele cu cele mai frumoase dimineți lente",
+  "el": "όσα έκλεψα από κορίτσια με τα πιο όμορφα αργά πρωινά"
+ },
+ "legendes": {
+  "en": "slow mornings era 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "fr": "ère slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "de": "slow-mornings-ära 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "it": "era slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "hu": "slow mornings éra 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "ro": "era slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "el": "εποχή slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (jauge : 1, boîte vide). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6 (155,5 k ; 5,7 k et 4,6 k pour ses reprises), sujet : les matins lents (aw-003 : le quotidien, aw-009 : l'hiver). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude : des habitudes, sans promesse. Photos : banque de l'OS (sans célébrité, sans marque) ; Atala : 14266c9b (chemin au bord d'un lac au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V6, photo de repas repas-20.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/sm-couv-a.jpg": "4fc9d3d3-a835-4947-8ddc-05e8f152c947",
+  "images/banque/sm-couv-b.jpg": "6ee277b5-5ea3-40ce-a10a-ba05afba9063",
+  "images/banque/sm-rideaux.jpg": "8e77c395-b67e-4dd7-9ca4-336252ef0065",
+  "images/banque/sm-bouilloire.jpg": "91846e39-be81-4ac6-aeed-7926a5baa3ec",
+  "images/banque/sm-pain.jpg": "e17202a2-99b9-4de4-b39b-781a02fc2f13",
+  "images/banque/sm-fleurs.jpg": "07321e82-afcd-4dca-bdf1-2163885fcde5",
+  "images/banque/sm-fenetre.jpg": "57f0105a-1412-44db-92d5-86bc1f9fb8e3",
+  "images/banque/repas-20.jpg": "3c42a290-9d2a-4455-bacb-8787fd94b59f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/sm-couv-a.jpg",
+    "images/banque/sm-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls with the prettiest slow mornings",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "ce que j'ai piqué aux filles aux plus jolis matins lents",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "was ich mir von slow-morning-mädels abgeschaut hab",
+    "note": "(die echt wirken)"
+   },
+   "it": {
+    "titre": "abitudini rubate alle ragazze dalle mattine lente più belle",
+    "note": "(funzionano davvero)"
+   },
+   "hu": {
+    "titre": "ellesett szokások a legszebb lassú reggelű lányoktól",
+    "note": "(tényleg működnek)"
+   },
+   "ro": {
+    "titre": "obiceiuri furate de la fetele cu cele mai frumoase dimineți lente",
+    "note": "(chiar funcționează)"
+   },
+   "el": {
+    "titre": "όσα έκλεψα από κορίτσια με τα πιο όμορφα αργά πρωινά",
+    "note": "(που όντως πιάνουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sm-rideaux.jpg",
+   "en": {
+    "titre": "open the curtains _wide_",
+    "intro": "not halfway. _all the way_",
+    "paragraphes": [
+     "they let the morning light fill the room _before anything else_",
+     "bed made, window open, _plants watered_"
+    ],
+    "chute": "light first, _then the day_"
+   },
+   "fr": {
+    "titre": "ouvre _grand_ les rideaux",
+    "intro": "pas à moitié. _en entier_",
+    "paragraphes": [
+     "elles laissent la lumière remplir la pièce _avant tout le reste_",
+     "lit fait, fenêtre ouverte, _plantes arrosées_"
+    ],
+    "chute": "la lumière, _puis la journée_"
+   },
+   "de": {
+    "titre": "vorhänge _ganz auf_",
+    "intro": "nicht halb. _ganz und gar_",
+    "paragraphes": [
+     "sie lassen das morgenlicht ins zimmer, _noch vor allem anderen_",
+     "bett gemacht, fenster auf, _blumen gegossen_"
+    ],
+    "chute": "erst licht, _dann der tag_"
+   },
+   "it": {
+    "titre": "apri le tende _del tutto_",
+    "intro": "non a metà. _fino in fondo_",
+    "paragraphes": [
+     "lasciano che la luce del mattino riempia la stanza _prima di tutto_",
+     "letto fatto, aria fresca, _piante bagnate_"
+    ],
+    "chute": "prima la luce, _poi il giorno_"
+   },
+   "hu": {
+    "titre": "_tárd ki_ a függönyt",
+    "intro": "nem félig. _egészen_",
+    "paragraphes": [
+     "hagyják, hogy a reggeli fény betöltse a szobát _minden előtt_",
+     "ágy kész, ablak nyitva, _virág meglocsolva_"
+    ],
+    "chute": "előbb a fény, _aztán a nap_"
+   },
+   "ro": {
+    "titre": "trage draperiile _complet_",
+    "intro": "nu pe jumătate. _de tot_",
+    "paragraphes": [
+     "lasă lumina dimineții să umple camera _înainte de orice_",
+     "pat făcut, geam deschis, _plante udate_"
+    ],
+    "chute": "întâi lumina, _apoi ziua_"
+   },
+   "el": {
+    "titre": "κουρτίνες _διάπλατα_",
+    "intro": "όχι μισές. _τελείως_",
+    "paragraphes": [
+     "αφήνουν το πρωινό φως να γεμίσει το δωμάτιο _πριν από όλα_",
+     "κρεβάτι στρωτό, παράθυρο ανοιχτό, _πότισμα_"
+    ],
+    "chute": "πρώτα το φως, _μετά η μέρα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sm-bouilloire.jpg",
+   "en": {
+    "titre": "make coffee _slowly_",
+    "intro": "no capsule. _the slow way_",
+    "paragraphes": [
+     "the 5 minutes waiting for the water are _the calmest of the day_",
+     "kettle on, _phone away_"
+    ],
+    "chute": "the ritual _is the point_"
+   },
+   "fr": {
+    "titre": "un café _tout doux_",
+    "intro": "zéro capsule. _à l'ancienne_",
+    "paragraphes": [
+     "les 5 minutes à attendre l'eau sont _les plus calmes de la journée_",
+     "l'eau chauffe, _tel rangé_"
+    ],
+    "chute": "tout est _dans le rituel_"
+   },
+   "de": {
+    "titre": "kaffee _ganz langsam_",
+    "intro": "keine kapsel. _ganz in ruhe_",
+    "paragraphes": [
+     "die 5 minuten, bis das wasser kocht, sind _die ruhigsten des tages_",
+     "kessel an, _handy weg_"
+    ],
+    "chute": "das ritual _ist der sinn_"
+   },
+   "it": {
+    "titre": "il caffè, _con calma_",
+    "intro": "zero capsule. _con lentezza_",
+    "paragraphes": [
+     "i 5 minuti ad aspettare l'acqua sono _i più calmi della giornata_",
+     "acqua su, _telefono via_"
+    ],
+    "chute": "il rito _è tutto_"
+   },
+   "hu": {
+    "titre": "főzz kávét _lassan_",
+    "intro": "semmi kapszula. _a lassú út_",
+    "paragraphes": [
+     "a vízre várás 5 perce _a nap legnyugodtabb része_",
+     "víz fel, _telefon el_"
+    ],
+    "chute": "a rituálé _a lényeg_"
+   },
+   "ro": {
+    "titre": "fă cafeaua _încet_",
+    "intro": "fără capsule. _pe îndelete_",
+    "paragraphes": [
+     "cele 5 minute de așteptat apa sunt _cele mai calme din zi_",
+     "apa pe foc, _telefon jos_"
+    ],
+    "chute": "ritualul _e totul_"
+   },
+   "el": {
+    "titre": "καφές _αργά αργά_",
+    "intro": "όχι κάψουλα. _με την ησυχία_",
+    "paragraphes": [
+     "τα 5 λεπτά που περιμένεις το νερό είναι _τα πιο ήρεμα της μέρας_",
+     "νερό πάνω, _κινητό κάτω_"
+    ],
+    "chute": "το τελετουργικό _είναι όλο_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sm-pain.jpg",
+   "en": {
+    "titre": "a _real breakfast_, sitting down",
+    "intro": "not a bar eaten _on the way out_",
+    "paragraphes": [
+     "toast, fruit, something warm. _on a plate_, at a table",
+     "even 10 minutes _counts_"
+    ],
+    "chute": "eat like _you matter_"
+   },
+   "fr": {
+    "titre": "un _vrai petit-déj_, assise",
+    "intro": "pas une barre mangée _en partant_",
+    "paragraphes": [
+     "tartines, fruits, un truc chaud. _dans une assiette_, à table",
+     "même 10 minutes _comptent_"
+    ],
+    "chute": "tu _le mérites_"
+   },
+   "de": {
+    "titre": "ein _echtes frühstück_, im sitzen",
+    "intro": "kein riegel _im rausgehen_",
+    "paragraphes": [
+     "toast, obst, was warmes. _auf einem teller_, am tisch",
+     "auch 10 minuten _zählen_"
+    ],
+    "chute": "du _bist es wert_"
+   },
+   "it": {
+    "titre": "una _vera colazione_, seduta",
+    "intro": "non una barretta _uscendo di casa_",
+    "paragraphes": [
+     "toast, frutta, qualcosa di caldo. _nel piatto_, a tavola",
+     "anche 10 minuti _contano_"
+    ],
+    "chute": "tu _te lo meriti_"
+   },
+   "hu": {
+    "titre": "_igazi reggeli_, ülve",
+    "intro": "nem egy szelet _kifelé menet_",
+    "paragraphes": [
+     "pirítós, gyümölcs, valami meleg. _tányéron_, asztalnál",
+     "10 perc is _számít_"
+    ],
+    "chute": "te is _számítasz_"
+   },
+   "ro": {
+    "titre": "un _mic dejun adevărat_, la masă",
+    "intro": "nu un baton _pe drum spre ușă_",
+    "paragraphes": [
+     "pâine prăjită, fructe, ceva cald. _pe farfurie_, la masă",
+     "și 10 minute _contează_"
+    ],
+    "chute": "și tu _contezi_"
+   },
+   "el": {
+    "titre": "ένα _αληθινό πρωινό_, καθιστή",
+    "intro": "όχι μπάρα _στο πόδι_",
+    "paragraphes": [
+     "τοστ, φρούτα, κάτι ζεστό. _σε πιάτο_, σε τραπέζι",
+     "και 10 λεπτά _μετράνε_"
+    ],
+    "chute": "φάε σαν _να μετράς_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-20.jpg",
+   "en": {
+    "titre": "a _balanced plate_, every meal",
+    "intro": "protein, veggies, _good carbs_",
+    "paragraphes": [
+     "a balanced plate keeps your energy _steady all afternoon_",
+     "my tip: the Calyra app shows me _the macros_ of my plate from a photo, so i see what's missing"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "_assiette équilibrée_, toujours",
+    "intro": "protéines, légumes, _féculents_",
+    "paragraphes": [
+     "une assiette équilibrée et ton énergie _tient bon_ tout l'aprèm",
+     "mon tip : l'appli Calyra me montre _les macros_ de mon assiette en photo, je vois ce qui manque"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_ausgewogener teller_, immer",
+    "intro": "protein, gemüse, _gute carbs_",
+    "paragraphes": [
+     "ein ausgewogener teller hält deine energie _stabil bis abends_",
+     "mein tipp: die Calyra-App zeigt mir per foto _die makros_ meines tellers, so seh ich, was fehlt"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "un _piatto bilanciato_, ogni pasto",
+    "intro": "proteine, verdure, _carbo buoni_",
+    "paragraphes": [
+     "un piatto bilanciato ti tiene _carica tutto il pomeriggio_",
+     "il mio consiglio: l'app Calyra mi mostra _i macro_ del piatto da una foto, così vedo cosa manca"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_kiegyensúlyozott tányér_, mindig",
+    "intro": "fehérje, zöldség, _jó szénhidrát_",
+    "paragraphes": [
+     "a kiegyensúlyozott tányértól _egész délután bírod_",
+     "a tippem: a Calyra alkalmazás fotóból mutatja a tányérom _makróit_, így látom, mi hiányzik"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_farfurie echilibrată_ mereu",
+    "intro": "proteine, legume, _carbo buni_",
+    "paragraphes": [
+     "o farfurie echilibrată îți ține energia _constantă până seara_",
+     "sfatul meu: aplicația Calyra îmi arată _macronutrienții_ din farfurie dintr-o poză, ca să văd ce lipsește"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_ισορροπημένο πιάτο_, πάντα",
+    "intro": "πρωτεΐνη, λαχανικά, _καλά carbs_",
+    "paragraphes": [
+     "το ισορροπημένο πιάτο σε κρατά _σταθερή όλο το απόγευμα_",
+     "το tip μου: η εφαρμογή Calyra μου δείχνει _τα macros_ του πιάτου από μια φωτό, και βλέπω τι λείπει"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sm-fleurs.jpg",
+   "en": {
+    "titre": "fresh flowers _on the table_",
+    "intro": "they make breakfast feel _like an occasion_",
+    "paragraphes": [
+     "one small bunch from the market lasts _the whole week_",
+     "a glass, _water, done_"
+    ],
+    "chute": "pretty mornings _on purpose_"
+   },
+   "fr": {
+    "titre": "des fleurs _sur la table_",
+    "intro": "le petit-déj devient _une petite fête_",
+    "paragraphes": [
+     "un petit bouquet du marché tient _toute la semaine_",
+     "un verre d'eau, _fini_"
+    ],
+    "chute": "des jolis matins _exprès_"
+   },
+   "de": {
+    "titre": "frische blumen _auf dem tisch_",
+    "intro": "so wird frühstück _zum kleinen anlass_",
+    "paragraphes": [
+     "ein kleiner strauß vom markt hält _die ganze woche_",
+     "ein glas wasser, _fertig_"
+    ],
+    "chute": "schöne morgen _mit absicht_"
+   },
+   "it": {
+    "titre": "fiori freschi _in tavola_",
+    "intro": "fanno sembrare la colazione _un'occasione_",
+    "paragraphes": [
+     "un mazzetto del mercato dura _tutta la settimana_",
+     "bicchiere, _acqua e via_"
+    ],
+    "chute": "mattine belle _apposta_"
+   },
+   "hu": {
+    "titre": "friss virág _az asztalon_",
+    "intro": "a reggeli _ünnepnek tűnik_ tőlük",
+    "paragraphes": [
+     "egy kis piaci csokor kitart _az egész héten_",
+     "egy pohár víz, _kész_"
+    ],
+    "chute": "szép reggelek _szándékosan_"
+   },
+   "ro": {
+    "titre": "flori proaspete _pe masă_",
+    "intro": "fac micul dejun să pară _o ocazie_",
+    "paragraphes": [
+     "un buchețel din piață ține _toată săptămâna_",
+     "un pahar cu apă, _gata_"
+    ],
+    "chute": "dimineți frumoase _intenționat_"
+   },
+   "el": {
+    "titre": "φρέσκα λουλούδια _στο τραπέζι_",
+    "intro": "κάνουν το πρωινό _να μοιάζει γιορτή_",
+    "paragraphes": [
+     "ένα μικρό μπουκέτο από τη λαϊκή κρατάει _όλη τη βδομάδα_",
+     "ένα ποτήρι νερό, _τέλος_"
+    ],
+    "chute": "ωραία πρωινά _επίτηδες_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/sm-fenetre.jpg",
+   "en": {
+    "titre": "5 minutes _at the window_",
+    "intro": "before the phone, _before the news_",
+    "paragraphes": [
+     "just look outside, breathe and _decide how your day will feel_",
+     "coffee in hand, _blanket on_"
+    ],
+    "chute": "slow start, _soft day_"
+   },
+   "fr": {
+    "titre": "5 minutes _à la fenêtre_",
+    "intro": "avant le tel, _avant les infos_",
+    "paragraphes": [
+     "regarde dehors, respire et _choisis l'ambiance de ta journée_",
+     "café en main, _plaid sur toi_"
+    ],
+    "chute": "matin lent, _jour doux_"
+   },
+   "de": {
+    "titre": "5 minuten _am fenster_",
+    "intro": "vor dem handy, _vor den news_",
+    "paragraphes": [
+     "schau raus, atme durch und _bestimm das gefühl deines tages_",
+     "kaffee in der hand, _decke um_"
+    ],
+    "chute": "ruhig rein, _sanfter tag_"
+   },
+   "it": {
+    "titre": "5 minuti _alla finestra_",
+    "intro": "prima del telefono, _prima delle news_",
+    "paragraphes": [
+     "guarda fuori, respira e _decidi come sarà la tua giornata_",
+     "caffè in mano, _coperta addosso_"
+    ],
+    "chute": "con calma, _giorno soft_"
+   },
+   "hu": {
+    "titre": "5 perc _az ablaknál_",
+    "intro": "telefon előtt, _hírek előtt_",
+    "paragraphes": [
+     "csak nézz ki, lélegezz, és _válaszd meg a napod hangulatát_",
+     "kávé a kézben, _pléd rajtad_"
+    ],
+    "chute": "lassú kezdés, _puha nap_"
+   },
+   "ro": {
+    "titre": "5 minute _la fereastră_",
+    "intro": "înainte de telefon, _înainte de știri_",
+    "paragraphes": [
+     "doar privește afară, respiră și _alege cum va fi ziua ta_",
+     "cafea în mână, _pătură pe umeri_"
+    ],
+    "chute": "start lent, _zi blândă_"
+   },
+   "el": {
+    "titre": "5 λεπτά _στο παράθυρο_",
+    "intro": "πριν το κινητό, _πριν τα νέα_",
+    "paragraphes": [
+     "κοίτα έξω, ανάπνευσε και _διάλεξε πώς θα νιώθει η μέρα σου_",
+     "καφές στο χέρι, _κουβερτούλα_"
+    ],
+    "chute": "αργή αρχή, _απαλή μέρα_"
+   }
+  }
+ ],
+ "calyra": "V6"
+}

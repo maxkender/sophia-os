@@ -1,6 +1,6 @@
 // Usage : npm run livrer -- <id> [--langues en] [--complement] [--essai <dossier>]
 //
-// Rend l'original posts/<id>.json dans les langues du podz (`LANGUES` : en, de, it, pt-BR, tr, sv, nl)
+// Rend l'original posts/<id>.json dans les langues du podz (`LANGUES` : en, de, it, pt-BR, tr, sv, nl, hu, sr, ro)
 // et le DÉPOSE dans la file de validation de l'OS (fonction Edge `pods`,
 // action `deposer`). Un deck incomplet arrête la livraison : chaque compte du
 // label poste dans une seule langue, un post sans la sienne le laisserait à sec.
@@ -31,7 +31,9 @@ const completes = languesCompletes(post);
 // déjà validé), seulement les langues demandées, sans la langue source.
 const complement = args.includes("--complement");
 const os = await languesDuLabel();
-const utiles = os?.a_livrer ? new Set<string>(os.a_livrer) : null;
+// Adrien 27/11 : on livre dans TOUTES les langues ouvertes du podz (sa liste LANGUES),
+// même là où le label n'a pas encore de compte : le deck attend le compte dans la file.
+const utiles = os?.a_livrer ? new Set<string>([...LANGUES]) : null;
 const demandees = opt("--langues")?.split(",").map((l) => l.trim()).filter(Boolean) ?? [...LANGUES];
 const sansCompte = utiles ? demandees.filter((l) => l !== LANGUE_SOURCE && !utiles.has(l)) : [];
 if (sansCompte.length) console.log(`${id} : pas de compte du label en ${sansCompte.join(", ")} : non livré`);

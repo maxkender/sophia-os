@@ -1,0 +1,839 @@
+{
+  "id": "hl-032",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « DESTROY HER EGO WITH THESE WORDS. » (2,1 M), « She says: / You say: ». Accroche neuve « HOW TO TAKE HER COMPLIMENTS LIKE A MAN. » (la 1re, « WHAT TO SAY WHEN SHE COMPLIMENTS YOU. », refusée par l'OS : thème gagnant « what to say when she tests you »). Carte Artura (3) : « When she says you're smart. », Manet, The Monet Family in Their Garden at Argenteuil (The Met 436965), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : pendant que Manet peignait Camille Monet et son fils, Renoir arriva et peignit la même scène à côté de lui. Routine du 02/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau téléchargé du Met (npm run oeuvre, l'API répond de nouveau).",
+  "oeuvres": {
+    "images/oeuvres/manet-famille-monet.jpg": {
+      "musee": "The Met",
+      "id": "436965",
+      "titre": "The Monet Family in Their Garden at Argenteuil",
+      "artiste": "Edouard Manet",
+      "date": "1874",
+      "url": "https://www.metmuseum.org/art/collection/search/436965"
+    }
+  },
+  "titre": {
+    "en": "How to take her compliments like a man.",
+    "el": "Πώς να δέχεσαι τα κομπλιμέντα της σαν άντρας.",
+    "es-419": "Cómo recibir sus cumplidos como un hombre.",
+    "it": "Come accettare i suoi complimenti da uomo.",
+    "hu": "Hogyan fogadd a bókjait férfi módjára.",
+    "sr": "Kako da primaš njene komplimente kao muškarac.",
+    "pt-BR": "Como receber os elogios dela como um homem.",
+    "ro": "Cum să-i primești complimentele ca un bărbat.",
+    "de": "Wie du ihre Komplimente wie ein Mann annimmst.",
+    "tr": "İltifatlarını bir erkek gibi nasıl kabul edersin.",
+    "lv": "Kā pieņemt viņas komplimentus kā vīrietis.",
+    "cs": "Jak přijmout její komplimenty jako chlap.",
+    "sk": "Ako prijať jej komplimenty ako chlap.",
+    "es": "Cómo recibir sus cumplidos como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #confidence ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO TAKE\nHER COMPLIMENTS\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΔΕΧΕΣΑΙ\nΤΑ ΚΟΜΠΛΙΜΕΝΤΑ\nΤΗΣ ΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO RECIBIR\nSUS CUMPLIDOS\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME ACCETTARE\nI SUOI\nCOMPLIMENTI\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN FOGADD\nA BÓKJAIT\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA PRIMAŠ\nNJENE\nKOMPLIMENTE\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO RECEBER\nOS ELOGIOS\nDELA COMO\nUM HOMEM."
+      },
+      "ro": {
+        "titre": "CUM SĂ-I PRIMEȘTI\nCOMPLIMENTELE\nCA UN BĂRBAT."
+      },
+      "de": {
+        "titre": "WIE DU IHRE\nKOMPLIMENTE\nWIE EIN MANN\nANNIMMST."
+      },
+      "tr": {
+        "titre": "İLTİFATLARINI\nBİR ERKEK GİBİ\nNASIL KABUL\nEDERSİN."
+      },
+      "lv": {
+        "titre": "KĀ PIEŅEMT\nVIŅAS\nKOMPLIMENTUS\nKĀ VĪRIETIS."
+      },
+      "cs": {
+        "titre": "JAK PŘIJMOUT\nJEJÍ\nKOMPLIMENTY\nJAKO CHLAP."
+      },
+      "sk": {
+        "titre": "AKO PRIJAŤ\nJEJ\nKOMPLIMENTY\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO RECIBIR\nSUS CUMPLIDOS\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says you look good.",
+        "paragraphes": [
+          "**She says:**\n“You look nice tonight.”",
+          "**You say:**\n“Thank you. You made\nme want to dress up.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι είσαι ωραίος.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Είσαι πολύ ωραίος απόψε.»",
+          "**Εσύ λες:**\n«Ευχαριστώ. Εσύ μου έδωσες λόγο να ντυθώ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que te ves bien.",
+        "paragraphes": [
+          "**Ella dice:**\n“Te ves bien esta noche.”",
+          "**Tú dices:**\n“Gracias. Tú me diste ganas de arreglarme.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che stai bene.",
+        "paragraphes": [
+          "**Lei dice:**\n“Stai bene stasera.”",
+          "**Tu dici:**\n“Grazie. Mi hai fatto venire voglia di vestirmi bene.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, jól nézel ki.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Jól nézel ki ma este.”",
+          "**Te mondod:**\n„Köszönöm. Miattad öltöztem ki.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da dobro izgledaš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Lepo izgledaš večeras.”",
+          "**Ti kažeš:**\n„Hvala. Zbog tebe sam poželeo da se sredim.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que você está bonito.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você está bonito hoje.”",
+          "**Você diz:**\n“Obrigado. Você me deu vontade de me arrumar.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când spune că arăți bine.",
+        "paragraphes": [
+          "**Ea spune:**\n„Arăți bine în seara asta.”",
+          "**Tu spui:**\n„Mulțumesc. Tu mi-ai dat chef să mă aranjez.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie sagt, du siehst gut aus.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Du siehst heute gut aus.“",
+          "**Du sagst:**\n„Danke. Wegen dir wollte ich mich schick machen.“"
+        ]
+      },
+      "tr": {
+        "titre": "İyi göründüğünü söylediğinde.",
+        "paragraphes": [
+          "**O der ki:**\n“Bu akşam çok iyi görünüyorsun.”",
+          "**Sen de ki:**\n“Teşekkürler. Senin için şık olmak istedim.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa saka, ka izskaties labi.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Tu šovakar labi izskaties.”",
+          "**Tu saki:**\n„Paldies. Tu man radīji vēlmi saposties.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když řekne, že ti to sluší.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Dneska ti to sluší.“",
+          "**Ty řekneš:**\n„Díky. Kvůli tobě jsem se chtěl hodit do gala.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že ti to pristane.",
+        "paragraphes": [
+          "**Ona povie:**\n„Dnes ti to pristane.“",
+          "**Ty povieš:**\n„Ďakujem. Kvôli tebe som sa chcel vyobliekať.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que estás guapo.",
+        "paragraphes": [
+          "**Ella dice:**\n“Estás muy guapo esta noche.”",
+          "**Tú dices:**\n“Gracias. Tú me diste ganas de arreglarme.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she likes your laugh.",
+        "paragraphes": [
+          "**She says:**\n“I love your laugh.”",
+          "**You say:**\n“Then keep being funny.\nIt's your fault.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν της αρέσει το γέλιο σου.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Λατρεύω το γέλιο σου.»",
+          "**Εσύ λες:**\n«Τότε συνέχισε να είσαι αστεία. Δικό σου φταίξιμο.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando le gusta tu risa.",
+        "paragraphes": [
+          "**Ella dice:**\n“Me encanta tu risa.”",
+          "**Tú dices:**\n“Entonces sigue siendo graciosa. Es tu culpa.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando le piace la tua risata.",
+        "paragraphes": [
+          "**Lei dice:**\n“Adoro la tua risata.”",
+          "**Tu dici:**\n“Allora continua a essere divertente. È colpa tua.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha tetszik neki a nevetésed.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Imádom a nevetésed.”",
+          "**Te mondod:**\n„Akkor maradj ilyen vicces. A te hibád.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad joj se sviđa tvoj smeh.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Obožavam tvoj smeh.”",
+          "**Ti kažeš:**\n„Onda nastavi da budeš duhovita. Tvoja krivica.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela gosta da sua risada.",
+        "paragraphes": [
+          "**Ela diz:**\n“Amo sua risada.”",
+          "**Você diz:**\n“Então continua engraçada. A culpa é sua.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când îi place râsul tău.",
+        "paragraphes": [
+          "**Ea spune:**\n„Îmi place la nebunie cum râzi.”",
+          "**Tu spui:**\n„Atunci rămâi la fel de amuzantă. E vina ta.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie dein Lachen mag.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Ich liebe dein Lachen.“",
+          "**Du sagst:**\n„Dann bleib so lustig. Ist deine Schuld.“"
+        ]
+      },
+      "tr": {
+        "titre": "Gülüşünü sevdiğinde.",
+        "paragraphes": [
+          "**O der ki:**\n“Gülüşüne bayılıyorum.”",
+          "**Sen de ki:**\n“O zaman komik olmaya devam et. Senin suçun.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņai patīk tavi smiekli.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Man ļoti patīk tavi smiekli.”",
+          "**Tu saki:**\n„Tad paliec tikpat jautra. Tā ir tava vaina.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když se jí líbí tvůj smích.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Zbožňuju tvůj smích.“",
+          "**Ty řekneš:**\n„Tak buď dál vtipná. Je to tvoje vina.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa jej páči tvoj smiech.",
+        "paragraphes": [
+          "**Ona povie:**\n„Zbožňujem tvoj smiech.“",
+          "**Ty povieš:**\n„Tak buď ďalej vtipná. Je to tvoja vina.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando le gusta tu risa.",
+        "paragraphes": [
+          "**Ella dice:**\n“Me encanta tu risa.”",
+          "**Tú dices:**\n“Entonces sigue siendo graciosa. Es tu culpa.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/manet-famille-monet.jpg",
+      "en": {
+        "titre": "When she says you're smart.",
+        "avant": [
+          "**She says:** “How do you know\nall this?”",
+          "**You say:** “Manet painted this. Renoir\npainted it too, beside him.”"
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι είσαι έξυπνος.",
+        "avant": [
+          "**Εκείνη λέει:** «Πώς τα ξέρεις όλα αυτά;»",
+          "**Εσύ λες:** «Το ζωγράφισε ο Μανέ. Κι ο Ρενουάρ, δίπλα του.»"
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que eres listo.",
+        "avant": [
+          "**Ella dice:** “¿Cómo sabes todo esto?”",
+          "**Tú dices:** “Lo pintó Manet. Renoir también, a su lado.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che sei intelligente.",
+        "avant": [
+          "**Lei dice:** “Come fai a sapere tutto questo?”",
+          "**Tu dici:** “L'ha dipinto Manet. Anche Renoir, accanto a lui.”"
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, okos vagy.",
+        "avant": [
+          "**Ő mondja:** „Honnan tudod ezt mind?”",
+          "**Te mondod:** „Manet festette. Renoir is, mellette.”"
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da si pametan.",
+        "avant": [
+          "**Ona kaže:** „Odakle znaš sve to?”",
+          "**Ti kažeš:** „Naslikao ju je Mane. I Renoar, pored njega.”"
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que você é inteligente.",
+        "avant": [
+          "**Ela diz:** “Como você sabe tudo isso?”",
+          "**Você diz:** “Manet pintou isto. Renoir também, ao lado dele.”"
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "ro": {
+        "titre": "Când spune că ești deștept.",
+        "avant": [
+          "**Ea spune:** „De unde știi toate astea?”",
+          "**Tu spui:** „A pictat-o Manet. Și Renoir, lângă el.”"
+        ],
+        "apres": [
+          "Artura îmi dă o operă pe zi și povestea ei.",
+          "Zece minute, și ești cel mai interesant bărbat din cameră."
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie sagt, du bist klug.",
+        "avant": [
+          "**Sie sagt:** „Woher weißt du das alles?“",
+          "**Du sagst:** „Das hat Manet gemalt. Renoir auch, direkt neben ihm.“"
+        ],
+        "apres": [
+          "Artura gibt mir jeden Tag ein Kunstwerk und seine Geschichte.",
+          "Zehn Minuten, und du bist der interessanteste Mann im Raum."
+        ]
+      },
+      "tr": {
+        "titre": "Zeki olduğunu söylediğinde.",
+        "avant": [
+          "**O der ki:** “Bunları nereden biliyorsun?”",
+          "**Sen de ki:** “Bunu Manet yaptı. Renoir de, hemen yanında.”"
+        ],
+        "apres": [
+          "Artura bana her gün bir eser ve hikâyesini veriyor.",
+          "On dakika, ve odadaki en ilginç adam sensin."
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa saka, ka esi gudrs.",
+        "avant": [
+          "**Viņa saka:** „No kurienes tu to visu zini?”",
+          "**Tu saki:** „To gleznoja Manē. Un Renuārs, viņam blakus.”"
+        ],
+        "apres": [
+          "Artura man katru dienu dod vienu mākslas darbu un tā stāstu.",
+          "Desmit minūtes, un tu esi interesantākais vīrietis telpā."
+        ]
+      },
+      "cs": {
+        "titre": "Když řekne, že jsi chytrý.",
+        "avant": [
+          "**Ona řekne:** „Jak tohle všechno víš?“",
+          "**Ty řekneš:** „Tohle namaloval Manet. A Renoir hned vedle něj.“"
+        ],
+        "apres": [
+          "Artura mi každý den dá jedno umělecké dílo a jeho příběh.",
+          "Deset minut, a jsi nejzajímavější chlap v místnosti."
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že si múdry.",
+        "avant": [
+          "**Ona povie:** „Ako toto všetko vieš?“",
+          "**Ty povieš:** „Toto namaľoval Manet. A Renoir hneď vedľa neho.“"
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que eres listo.",
+        "avant": [
+          "**Ella dice:** “¿Cómo sabes todo esto?”",
+          "**Tú dices:** “Lo pintó Manet. Renoir también, a su lado.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says you're sweet.",
+        "paragraphes": [
+          "**She says:**\n“You're actually really sweet.”",
+          "**You say:**\n“Don't tell anyone.\nI have a reputation.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι είσαι γλυκός.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Είσαι τελικά πολύ γλυκός.»",
+          "**Εσύ λες:**\n«Μην το πεις πουθενά. Έχω μια φήμη.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que eres tierno.",
+        "paragraphes": [
+          "**Ella dice:**\n“En realidad eres muy tierno.”",
+          "**Tú dices:**\n“No se lo digas a nadie. Tengo una reputación.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che sei dolce.",
+        "paragraphes": [
+          "**Lei dice:**\n“In realtà sei proprio dolce.”",
+          "**Tu dici:**\n“Non dirlo a nessuno. Ho una reputazione.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, édes vagy.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Igazából nagyon édes vagy.”",
+          "**Te mondod:**\n„Ne mondd el senkinek. Van egy hírnevem.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da si sladak.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Ti si zapravo baš sladak.”",
+          "**Ti kažeš:**\n„Ne govori nikome. Imam reputaciju.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que você é fofo.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você é muito fofo, sabia?”",
+          "**Você diz:**\n“Não conta pra ninguém. Tenho uma reputação.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când spune că ești dulce.",
+        "paragraphes": [
+          "**Ea spune:**\n„De fapt, ești foarte dulce.”",
+          "**Tu spui:**\n„Nu spune nimănui. Am o reputație.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie sagt, du bist süß.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Du bist eigentlich echt süß.“",
+          "**Du sagst:**\n„Sag's niemandem. Ich hab einen Ruf.“"
+        ]
+      },
+      "tr": {
+        "titre": "Tatlı olduğunu söylediğinde.",
+        "paragraphes": [
+          "**O der ki:**\n“Aslında çok tatlısın.”",
+          "**Sen de ki:**\n“Kimseye söyleme. Bir itibarım var.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa saka, ka esi mīļš.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Tu patiesībā esi ļoti mīļš.”",
+          "**Tu saki:**\n„Nevienam nesaki. Man ir reputācija.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když řekne, že jsi milý.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Ty jsi vlastně hrozně milý.“",
+          "**Ty řekneš:**\n„Nikomu to neříkej. Mám pověst.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že si milý.",
+        "paragraphes": [
+          "**Ona povie:**\n„Ty si vlastne strašne milý.“",
+          "**Ty povieš:**\n„Nikomu to nehovor. Mám povesť.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que eres un cielo.",
+        "paragraphes": [
+          "**Ella dice:**\n“En realidad eres un cielo.”",
+          "**Tú dices:**\n“No se lo digas a nadie. Tengo una reputación.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she likes your style.",
+        "paragraphes": [
+          "**She says:**\n“I like your jacket.”",
+          "**You say:**\n“Thanks. Noted for\nour next date.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν της αρέσει το στιλ σου.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Μου αρέσει το μπουφάν σου.»",
+          "**Εσύ λες:**\n«Ευχαριστώ. Το σημειώνω για το επόμενο ραντεβού μας.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando le gusta tu estilo.",
+        "paragraphes": [
+          "**Ella dice:**\n“Me gusta tu chaqueta.”",
+          "**Tú dices:**\n“Gracias. Anotado para nuestra próxima cita.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando le piace il tuo stile.",
+        "paragraphes": [
+          "**Lei dice:**\n“Mi piace la tua giacca.”",
+          "**Tu dici:**\n“Grazie. Me lo segno per il prossimo appuntamento.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha tetszik neki a stílusod.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Tetszik a dzsekid.”",
+          "**Te mondod:**\n„Köszi. Felírom a következő randinkra.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad joj se sviđa tvoj stil.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Sviđa mi se tvoja jakna.”",
+          "**Ti kažeš:**\n„Hvala. Zapisujem za naš sledeći sastanak.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela gosta do seu estilo.",
+        "paragraphes": [
+          "**Ela diz:**\n“Gostei da sua jaqueta.”",
+          "**Você diz:**\n“Valeu. Anotado pro nosso próximo encontro.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când îi place stilul tău.",
+        "paragraphes": [
+          "**Ea spune:**\n„Îmi place geaca ta.”",
+          "**Tu spui:**\n„Mersi. Notat pentru următoarea noastră întâlnire.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie deinen Stil mag.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Ich mag deine Jacke.“",
+          "**Du sagst:**\n„Danke. Notiert für unser nächstes Date.“"
+        ]
+      },
+      "tr": {
+        "titre": "Tarzını beğendiğinde.",
+        "paragraphes": [
+          "**O der ki:**\n“Ceketini beğendim.”",
+          "**Sen de ki:**\n“Teşekkürler. Bir sonraki buluşmamız için not aldım.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņai patīk tavs stils.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Man patīk tava jaka.”",
+          "**Tu saki:**\n„Paldies. Pierakstīju nākamajam randiņam.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když se jí líbí tvůj styl.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Líbí se mi tvoje bunda.“",
+          "**Ty řekneš:**\n„Díky. Zapsáno na naše příští rande.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa jej páči tvoj štýl.",
+        "paragraphes": [
+          "**Ona povie:**\n„Páči sa mi tvoja bunda.“",
+          "**Ty povieš:**\n„Vďaka. Zapísané na naše ďalšie rande.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando le gusta tu estilo.",
+        "paragraphes": [
+          "**Ella dice:**\n“Me gusta tu chaqueta.”",
+          "**Tú dices:**\n“Gracias. Anotado para nuestra próxima cita.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Taking a compliment well\nis a kind of confidence.",
+          "**A boy deflects it.**\n**A man enjoys it.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το να δέχεσαι σωστά ένα κομπλιμέντο είναι κι αυτό αυτοπεποίθηση.",
+          "**Το αγόρι το αποφεύγει.**\n**Ο άντρας το απολαμβάνει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Recibir bien un cumplido también es seguridad.",
+          "**Un niño lo esquiva.**\n**Un hombre lo disfruta.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Accettare bene un complimento è una forma di sicurezza.",
+          "**Un ragazzino lo schiva.**\n**Un uomo se lo gode.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Jól fogadni egy bókot is magabiztosság.",
+          "**A kisfiú elhárítja.**\n**A férfi élvezi.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Lepo primiti kompliment je vrsta samopouzdanja.",
+          "**Dečak ga odbija.**\n**Muškarac uživa u njemu.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Saber receber um elogio também é confiança.",
+          "**O garoto desconversa.**\n**O homem aproveita.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Să primești frumos un compliment e tot o formă de încredere.",
+          "**Băiatul îl ocolește.**\n**Bărbatul se bucură de el.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Ein Kompliment gut anzunehmen ist auch Selbstbewusstsein.",
+          "**Ein Junge wehrt es ab.**\n**Ein Mann genießt es.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "İltifatı güzel kabul etmek de bir özgüvendir.",
+          "**Çocuk geçiştirir.**\n**Adam tadını çıkarır.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Prast pieņemt komplimentu arī ir pārliecība.",
+          "**Puika no tā izvairās.**\n**Vīrietis to bauda.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Umět přijmout kompliment je taky sebevědomí.",
+          "**Kluk ho odbude.**\n**Chlap si ho užije.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Vedieť prijať kompliment je tiež sebavedomie.",
+          "**Chlapec ho odbije.**\n**Muž si ho užije.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Recibir bien un cumplido también es seguridad.",
+          "**Un niño lo esquiva.**\n**Un hombre lo disfruta.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

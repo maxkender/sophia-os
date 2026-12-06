@@ -4,9 +4,15 @@ L'OS fabrique des slideshows qui promeuvent une application. Jusqu'ici :
 Sophia (culture générale). Désormais aussi : **Unswipe** (reprendre le contrôle
 de son temps). Ce document est la référence du modèle et de son déploiement.
 
+> **Le mode d'emploi court est dans `docs/applications.md`** (19/11) : le
+> modèle en six phrases, le catalogue des applications, où vit quoi, ajouter
+> une application, ajouter un label, et l'état d'Atala (quatrième application,
+> course à pied, id `…0004`, migrations 0764 et 0765). Ce document-ci garde le
+> détail du moteur.
+
 ## À lire d'abord (mise à jour du 17/11)
 
-Cinq choses ont changé depuis la rédaction de ce document :
+Sept choses ont changé depuis la rédaction de ce document :
 
 1. **Le classement des contenus, c'est BLEO, plus la tierlist** (`bleo.mode =
    actif` depuis le 1/11, voir `docs/bleo.md`). La valeur d'un contenu est par
@@ -23,8 +29,11 @@ Cinq choses ont changé depuis la rédaction de ce document :
 3. **Une application s'ajoute depuis l'écran** : Labels & applications →
    « Ajouter une application » (`creerApplication`). Elle naît inactive, toutes
    langues, avec ses deux prompts vides ; un prompt vide vaut prompt absent
-   (pas de notation, activation refusée). Restent dans le code : sa liste de
-   concurrents (`_shared/concurrents.ts`) et son logo.
+   (pas de notation, activation refusée). Restent dans le code : sa ligne
+   au catalogue (`catalogueApplications.ts`), sa liste de concurrents
+   (`_shared/concurrents.ts`), son logo et sa couleur. Depuis le 19/11, la
+   ligne dépliée d'une application (« Préparation ») dit ce qui lui manque,
+   et un prompt marqué `[BROUILLON …]` bloque l'activation.
 
 4. **Les retours des relecteurs natifs savent pour quelle application ils
    valent** (0751, 18/11). `corrections_natives.application_id` : NULL = une
@@ -35,15 +44,48 @@ Cinq choses ont changé depuis la rédaction de ce document :
    placement de cette application (`chargerRetoursApplication`, à la suite du
    prompt maître). Rangée à l'insertion par un déclencheur, modifiable dans
    Relecture native → Corrections (« Vaut pour »).
+   **Où le voir** (19/11) : Traduction & placement (`/admin/chaine`). Onglet
+   Langues, le panneau d'une langue suit la chaîne en trois parties :
+   « 1 · Traduction » (son prompt, ce que les relecteurs natifs y ajoutent, la
+   localisation scolaire), « 2 · Placement » (par application qui sert la
+   langue : son prompt de placement, le même dans toutes les langues et
+   éditable d'ici, puis les retours natifs de cette langue sur sa slide, tels
+   que le modèle les lit) et « 3 · Relecteurs natifs » (le tri des corrections
+   et les règles de la langue : les sections de Relecture native, sur cette
+   seule langue). Onglet Placement : pour l'application du sélecteur, son
+   prompt, les mêmes blocs de retours, un par langue, et les angles par label.
+   L'aperçu recopie `blocRetoursApplication` du moteur
+   (`src/features/chaine/retoursApplication.ts`, un test tient les deux
+   identiques) et lit comme lui les 40 retours les plus récents.
+   En tête de l'onglet Langues, « Tout retenir » passe d'un clic toutes les
+   corrections proposées en « retenue », toutes langues confondues, après
+   confirmation (`retenirProposees`, par filtre et non par liste d'ids). Le
+   bouton « Retenir les N proposées » d'une langue passe par la même fonction.
 5. **Plus de fiches langue** (décision d'Adrien du 17/11). La page Fiches n'a
    plus que trois sortes (CTA, appli, label) ; le circuit de test « fiches »
    lit à leur place les règles et corrections des relecteurs natifs. Les
    lignes `bleo_fiches` de sorte `langue` restent en base, plus lues.
 
+6. **Une application inactive peut recevoir les recrues** (0770, 19/11).
+   Recruter et publier sont deux choses : une application « en préparation »
+   (inactive, déjà servie par un label slideshow) est candidate au choix
+   d'application d'un nouveau compte, et le reçoit si la cible
+   `repartition_applications` lui donne une part. Le compte fait son warm-up,
+   puis ne publie rien tant qu'elle n'est pas activée. Voir
+   `docs/applications.md` § 6.
+7. **Les recrues du site sont placées par le moteur** (19/11), comme toutes
+   les autres : `hub-posteurs` n'envoie plus d'application à manage-users, et
+   la page Allocation ne calcule plus de plancher ni de cible « impossible ».
+   Voir `docs/hub-posteurs.md`.
+
 **Un podz pour deux applications : à éviter.** Un original ouvert à une
 seconde application ne voit réécrire que sa slide d'appli, et la valeur BLEO
 est commune : les vues d'une application faussent le score de l'autre. Un
 label et un podz par application (comme Fathomly, Kaja, that_girl_study).
+**Exception décidée par Adrien le 24/11** : un label 100 % podz (images
+finies) peut servir plusieurs applications quand CHAQUE post porte une slide
+par application (@traceygreen589 : Atala et Artura). Voir § « Labels 100 %
+podz de plusieurs applications ».
 
 ## 1. Le modèle
 
@@ -305,8 +347,10 @@ label et un podz par application (comme Fathomly, Kaja, that_girl_study).
     langue du compte donne une information, pas un blocage ;
   - compte CM ou UGC vidéo → 400 `CHOIX_COMPTE_INCOMPATIBLE`. Après la
     création, la répartition se change sur la carte du compte (admin).
-- **File des créateurs par application** (Réglages → « Warmup & file de
-  labels ») : un sélecteur d'application (actives, Sophia par défaut) choisit
+- **File des créateurs par application** (page Allocation ; avant : Réglages
+  → « Warmup & file de labels ») : un sélecteur d'application (actives et en
+  préparation, Sophia par défaut ; ajout par nombre de comptes et affichage
+  par groupes depuis le 19/11, voir `docs/applications.md` § 6) choisit
   la File éditée (`par_application[slug]`, file générale + files par langue,
   même ergonomie qu'avant). Les labels proposés à l'ajout sont ceux qui
   servent l'application choisie ; une entrée déjà en File dont le label ne la
@@ -345,7 +389,10 @@ Migration 0270 (tiers par application, additive ; parties A puis B) :
 
 Constantes : Sophia = `00000000-0000-4000-8000-000000000001`,
 micabo = `00000000-0000-4000-8000-000000000002` (supprimée en 0257, recréée
-INACTIVE en 0272), Unswipe = `00000000-0000-4000-8000-000000000003` (0258).
+INACTIVE en 0272), Unswipe = `00000000-0000-4000-8000-000000000003` (0258),
+Atala = `00000000-0000-4000-8000-000000000004` (0764, INACTIVE), Artura =
+`…0005` (0846), Calyra = `…0006` (0879, INACTIVE). La liste de
+référence est le catalogue (`src/features/moteur/catalogueApplications.ts`).
 
 Logique pure partagée : `src/features/moteur/multiApp.ts` (tests vitest) et sa
 copie Deno `supabase/functions/_shared/multi_app.ts` (synchro testée). Lectures
@@ -620,6 +667,69 @@ pertinences dépassent un seuil élevé sur un label commun. Le modèle le perme
 déjà : variante `dual:sophia+unswipe` dans `contenu_langue_decks`, poids 0,5 par
 application dans la fenêtre de répartition (`EntreeFenetre.poids`), et une
 colonne `passages.application_secondaire_id` à ajouter.
+
+## Labels 100 % podz de plusieurs applications (24/11)
+
+Décision d'Adrien du 24/11 : « autoriser des podz 100 % podz qui couvrent
+plusieurs apps ». Premier cas : le podz de @traceygreen589, dont le label sert
+Atala ET Artura. Chaque post porte deux slides d'appli : une slide course avec
+le logo d'Atala, une slide art avec le logo d'Artura. Chaque compte du label
+promeut UNE application (sa répartition, choisie ailleurs dans l'OS) et reçoit
+la version de son application. Aucune migration : `label_applications` sait
+déjà lier un label à plusieurs applications.
+
+- **Dépôt** (`pods`, action `deposer`, images finies) : un seul deck par
+  langue dans `decks`, sans `decks_applications` (refusé, comme pour un label
+  d'une seule application). Chaque application du label a, dans CHAQUE deck,
+  une slide et une seule marquée de son slug, jamais la couverture :
+
+  ```json
+  "slides": [
+    { "position": 1, "jpeg_base64": "…" },
+    { "position": 2, "jpeg_base64": "…" },
+    { "position": 3, "jpeg_base64": "…", "position_app": "atala" },
+    { "position": 4, "jpeg_base64": "…" },
+    { "position": 5, "jpeg_base64": "…", "position_app": "artura" },
+    { "position": 6, "jpeg_base64": "…" }
+  ]
+  ```
+
+  Refusés (400) : `position_app: true` ou `position_sophia` (ambigus : quelle
+  application ?), un slug que le label ne sert pas, une application sans sa
+  slide ou avec deux, une slide d'appli en couverture, une liste de slugs sur
+  une slide. Un label d'une seule application accepte toujours
+  `position_app: true`, et aussi `position_app: "<son slug>"`, jamais un autre.
+- **Variantes** : l'OS tire une variante par application
+  (`decksApplicationsDepuisBase`, `_shared/pods.ts`) : les MÊMES images, seule
+  la slide de CETTE application marquée ; la slide de l'autre reste dans le
+  deck comme une slide de contenu. Le deck de base (`decks`) n'a aucune slide
+  Sophia. Un redépôt remplace ses langues application par application
+  (`fusionnerDecksApps`), une langue ajoutée à un post validé fait une
+  livraison « langues » avec les deux variantes. La réponse liste chaque
+  application et ses langues (`applications: { atala: ["en"], artura: ["en"] }`).
+- **Validation** (à la main, « Tout valider en B », validation automatique) :
+  chaque application est notée avec SON prompt (`pertinence_atala`,
+  `pertinence_artura` ; un prompt manquant bloque, 409) et reçoit SON rang,
+  exactement comme l'application seule d'un label hors Sophia : rang imposé,
+  sinon rang d'un original (pas de post source), sinon le rang de SA note
+  d'import (`rangsApplicationsLivraison`). Pour chacune : deck `pret` dans
+  `contenu_langue_decks` (variante = son slug), ligne `contenu_pertinences`
+  éligible, rang dans `contenu_tiers_application`. Le rang Sophia reste D / 0.
+  `contenus.pertinence_score` est la porte : la plus haute des pertinences,
+  comme à l'import ; `note_import` et `tier` de la livraison, la meilleure
+  note. Une application sous le seuil ne sert pas le post (ligne
+  `contenu_pertinences` non éligible avec sa note, ni deck ni rang) ; la
+  livraison n'est écartée que si AUCUNE application ne passe (le motif donne
+  la note de chacune). `contenus.tier_rapport` et la réponse portent
+  `applications` (servies), `par_application` (pertinence, note, rang),
+  `ecartees` et `sans_deck` (application cochée sur le label après le dépôt :
+  ce post ne la sert pas).
+- **Livraison « langues »** d'un post validé : les nouvelles langues ne vont
+  qu'aux applications que le post sert déjà (ligne éligible), avec LEUR
+  pertinence ; les autres sont rendues dans `applications_ignorees`.
+- **Limite** : la valeur BLEO d'un contenu reste commune à ses applications
+  (voir § « À lire d'abord ») : les vues des comptes Atala et celles des
+  comptes Artura font la même valeur.
 
 ## Angle de placement (label × application)
 

@@ -7,17 +7,23 @@
  },
  "titre": {
   "en": "5 Ways to Build Peak Intelligence",
-  "de": "5 Wege zu maximaler Intelligenz"
+  "de": "5 Wege zu maximaler Intelligenz",
+  "pt-BR": "5 maneiras de turbinar sua inteligência",
+  "es": "5 formas de potenciar tu inteligencia",
+  "es-419": "5 formas de potenciar tu inteligencia"
  },
  "legendes": {
   "en": "5 Ways to Build Peak Intelligence #intelligence #learnontiktok #selfimprovement",
-  "de": "5 Wege zu maximaler Intelligenz #intelligenz #lernenmittiktok #selbstverbesserung"
+  "de": "5 Wege zu maximaler Intelligenz #intelligenz #lernenmittiktok #selbstverbesserung",
+  "pt-BR": "5 maneiras de turbinar sua inteligência #inteligencia #aprendanotiktok #autodesenvolvimento",
+  "es": "5 formas de potenciar tu inteligencia #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "5 formas de potenciar tu inteligencia #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
  },
- "notes": "remplace fa-024 (carte UnSwipe retirée). L'étape 2 « CUT THE REELS » redevient une étape normale avec sa vraie vidéo YouTube native (kate cassidy en anglais, I am so Vio! en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Son changé (règle 0671 : l'ancien est déjà sur 8 de nos 20 derniers posts). Livré en en et de. Étape 1 : vidéos mémoire changées (miniatures Sherlock Holmes, personnage sous droits).",
+ "notes": "remplace fa-024 (carte UnSwipe retirée). L'étape 2 « CUT THE REELS » redevient une étape normale avec sa vraie vidéo YouTube native (kate cassidy en anglais, I am so Vio! en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Son changé (règle 0671 : l'ancien est déjà sur 8 de nos 20 derniers posts). Livré en en et de. Étape 1 : vidéos mémoire changées (miniatures Sherlock Holmes, personnage sous droits). 04/12 : ajouté en pt-BR (commande de rattrapage), vidéos brésiliennes natives. 05/12 : ajouté en es et es-419 (commandes de rattrapage), même texte en espagnol neutre et mêmes vidéos natives en espagnol.",
  "slides": [
   {
    "type": "couverture",
@@ -44,6 +50,66 @@
      ],
      "ZU MAXIMALER",
      "INTELLIGENZ"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "MANEIRAS DE"
+      }
+     ],
+     "TURBINAR SUA",
+     [
+      {
+       "t": "INTELIGÊNCIA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "FORMAS DE"
+      }
+     ],
+     "POTENCIAR TU",
+     [
+      {
+       "t": "INTELIGENCIA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "FORMAS DE"
+      }
+     ],
+     "POTENCIAR TU",
+     [
+      {
+       "t": "INTELIGENCIA",
+       "bronze": true
+      }
+     ]
     ]
    }
   },
@@ -78,6 +144,51 @@
      "duree": "8:46",
      "avatar": "https://yt3.ggpht.com/aIGzzscYq8dFCBxn4UACJwqOcmE25SggKOxONpKEtbZU5htx75hcfOvtyYwtaTFY0-DzATa8lGw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "CRIE UM",
+     "PALÁCIO DA MEMÓRIA"
+    ],
+    "video": {
+     "id": "dBpwc2JIMeA",
+     "titre": "Passo a Passo do palácio da memória - Técnica de memorização do Sherlock Holmes",
+     "chaine": "DalboniP",
+     "vues": "400 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "10:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l59u_FXxzX6fY2rLt6OcwL3UvPULq0XuEPo1XrDfAmADs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "CREA UN PALACIO",
+     "DE LA MEMORIA"
+    ],
+    "video": {
+     "id": "X_URHlAJ7aA",
+     "titre": "El Palacio de la Memoria: ¿Puedes hacerlo?",
+     "chaine": "Sprouts Español",
+     "vues": "102 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klre8Ns1D4uOEd5PcmlKPLplGS-1aVaNij25xEwdgbQA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "CREA UN PALACIO",
+     "DE LA MEMORIA"
+    ],
+    "video": {
+     "id": "X_URHlAJ7aA",
+     "titre": "El Palacio de la Memoria: ¿Puedes hacerlo?",
+     "chaine": "Sprouts Español",
+     "vues": "102 k vistas",
+     "date": "hace 3 años",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klre8Ns1D4uOEd5PcmlKPLplGS-1aVaNij25xEwdgbQA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -108,6 +219,48 @@
      "date": "vor 2 Jahren",
      "duree": "25:09",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCSNd6elF6qMWT5jj7pABIOh2fo9O0_f_SWX1OafKzODg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "CORTE OS REELS"
+    ],
+    "video": {
+     "id": "kIp9NXE1HQk",
+     "titre": "Basta apagar as redes sociais e ver o que acontece",
+     "chaine": "Eslen Delanogare",
+     "vues": "1 mi visualizações",
+     "date": "há 6 meses",
+     "duree": "12:02",
+     "avatar": "https://yt3.ggpht.com/OTYFvyU919jH9jY4pdu5OJsqzEnxtCIie48q6M85JhHoVngTN4q6PoWWJ1F7ia73rqSOZUF5mw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "CORTA LOS REELS"
+    ],
+    "video": {
+     "id": "0veiG0Ht-qU",
+     "titre": "Eliminé las Redes Sociales 90 Días y Cambió mi Cerebro",
+     "chaine": "Sergio Begueria",
+     "vues": "360 K visualizaciones",
+     "date": "hace 2 meses",
+     "duree": "23:23",
+     "avatar": "https://yt3.ggpht.com/WcnVDyTGcckOkSI0_X1ZllXnqBAxjMXrvW-dHfnfC-625bfQv05V6xtKm59FSv4eTzN8vMZxAw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "CORTA LOS REELS"
+    ],
+    "video": {
+     "id": "0veiG0Ht-qU",
+     "titre": "Eliminé las Redes Sociales 90 Días y Cambió mi Cerebro",
+     "chaine": "Sergio Begueria",
+     "vues": "360 k vistas",
+     "date": "hace 2 meses",
+     "duree": "23:23",
+     "avatar": "https://yt3.ggpht.com/WcnVDyTGcckOkSI0_X1ZllXnqBAxjMXrvW-dHfnfC-625bfQv05V6xtKm59FSv4eTzN8vMZxAw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -142,6 +295,51 @@
      "duree": "4:44",
      "avatar": "https://yt3.ggpht.com/7PXZmYddF8Wu0-9i5SUaeI9VBQyP_7f8uhbFZ_yXo5UgxpGuLQypVUFary-WHsxr9yzoHfZxig=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt-BR": {
+    "titre": [
+     "TOQUE UM",
+     "INSTRUMENTO"
+    ],
+    "video": {
+     "id": "V29UhFwMJIk",
+     "titre": "Como tocar um instrumento musical beneficia seu cérebro - Anita Collins",
+     "chaine": "Canto com Nayara Dutra",
+     "vues": "19 mil visualizações",
+     "date": "há 8 anos",
+     "duree": "4:45",
+     "avatar": "https://yt3.ggpht.com/ax3XioeVs6Qb3O7l3WE5TiG7wFimieaBdYH406eoF7SPZT0nWWAl1tKBIKBUyg_iiogLb2TC=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "TOCA UN",
+     "INSTRUMENTO"
+    ],
+    "video": {
+     "id": "lQrgGtf-Czk",
+     "titre": "Los beneficios para el cerebro de tocar un instrumento musical - Anita Collins",
+     "chaine": "Sé Curioso — TED-Ed",
+     "vues": "901 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "4:50",
+     "avatar": "https://yt3.ggpht.com/vdB0b-Jk-EZqJSDyLTaOIPOEbdM_xBDvTlhtvAdH4SkM5VXqDVnOLVialM_4Nked437AeVCt_A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "TOCA UN",
+     "INSTRUMENTO"
+    ],
+    "video": {
+     "id": "lQrgGtf-Czk",
+     "titre": "Los beneficios para el cerebro de tocar un instrumento musical - Anita Collins",
+     "chaine": "Sé Curioso — TED-Ed",
+     "vues": "901 k vistas",
+     "date": "hace 4 años",
+     "duree": "4:50",
+     "avatar": "https://yt3.ggpht.com/vdB0b-Jk-EZqJSDyLTaOIPOEbdM_xBDvTlhtvAdH4SkM5VXqDVnOLVialM_4Nked437AeVCt_A=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -170,6 +368,45 @@
      "texte": [
       "was ich öffne,",
       "statt zu scrollen."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDA ALGO",
+     "TODO DIA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "APRENDE ALGO",
+     "CADA DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDE ALGO",
+     "CADA DÍA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de scrollear."
      ]
     }
    }
@@ -202,6 +439,51 @@
      "date": "vor 3 Jahren",
      "duree": "3:55",
      "avatar": "https://yt3.ggpht.com/ugyuS-QZor_23jIe3iTM7zBQD80i8pDIES7gam-yVES2m-kUnzoQLTOpcBAFrqsrk0qlRw8Psw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "FAÇA CONTAS",
+     "DE CABEÇA"
+    ],
+    "video": {
+     "id": "oQjEa0QXpfc",
+     "titre": "COMO FAZER CONTAS DE CABEÇA E MAIS RÁPIDO - Matemática Básica Super (Aula 1.4)",
+     "chaine": "Matemática Absoluta - Ryo",
+     "vues": "241 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "15:10",
+     "avatar": "https://yt3.ggpht.com/XVJPEED2WUwQU_oWpar5dubweYMJF0PrXJAbnHN4YTetjxE74nIgis87-cCUOGlfzgViSUYbwUo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "HAZ CÁLCULO",
+     "MENTAL"
+    ],
+    "video": {
+     "id": "L7iRlOnEdZc",
+     "titre": "Calcula Más Rápido que una Calculadora 🧮",
+     "chaine": "Matemáticas con Juan",
+     "vues": "1,8 M de visualizaciones",
+     "date": "hace 1 año",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "HAZ CÁLCULO",
+     "MENTAL"
+    ],
+    "video": {
+     "id": "L7iRlOnEdZc",
+     "titre": "Calcula Más Rápido que una Calculadora 🧮",
+     "chaine": "Matemáticas con Juan",
+     "vues": "1.8 M de vistas",
+     "date": "hace 1 año",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

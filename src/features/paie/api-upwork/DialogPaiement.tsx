@@ -14,6 +14,8 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { BarreChargement } from "@/components/ui/progress";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Alert, AlertDescription } from "@/components/ui/alert";
 import { dollars } from "@/features/paie/logique";
 import { cn } from "@/lib/utils";
 
@@ -116,11 +118,11 @@ export function DialogPaiement({
         </DialogHeader>
         <DialogPanel className="space-y-3 pb-5" data-testid="dialog-paiement">
           {apercu.isFetching && <BarreChargement actif />}
-          {apercu.error && <p className="text-sm text-destructive">{(apercu.error as Error).message}</p>}
+          <ErreurChargement erreur={apercu.error} />
           {mode && mode !== "on" && (
-            <p className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs" data-testid="paiement-mode">
-              {t(`paie.api.modes.${mode}`)}
-            </p>
+            <Alert variant="warning" className="text-xs" data-testid="paiement-mode">
+              <AlertDescription className="text-foreground">{t(`paie.api.modes.${mode}`)}</AlertDescription>
+            </Alert>
           )}
           {lignes.length > 0 && (
             <ul className="divide-y rounded-lg border">
@@ -172,7 +174,7 @@ export function DialogPaiement({
               })}
             </p>
           )}
-          {confirmer.isError && <p className="text-sm text-destructive">{(confirmer.error as Error).message}</p>}
+          <ErreurChargement erreur={confirmer.error} />
         </DialogPanel>
       </DialogPopup>
     </Dialog>
@@ -218,12 +220,12 @@ export function EtatPaiementLigne({ etat, admin }: { etat: EtatPaiementApi; admi
   return (
     <div className="mt-1 space-y-0.5" data-etat-api={etat.statut}>
       <Badge variant={VARIANTE[etat.statut] ?? "secondary"}>{t(`paie.api.statuts.${etat.statut}`)}</Badge>
-      {etat.statut === "a_verifier" && etat.erreur && <p className="max-w-72 text-[11px] text-warning-foreground">{etat.erreur}</p>}
+      {etat.statut === "a_verifier" && etat.erreur && <p className="max-w-72 text-xs text-warning-foreground">{etat.erreur}</p>}
       {etat.statut === "a_verifier" && admin && (
         <Button
           size="sm"
           variant="ghost"
-          className="h-6 px-1.5 text-[11px]"
+          className="h-6 px-1.5 text-xs"
           disabled={liberer.isPending}
           onClick={() => {
             const raison = window.prompt(t("paie.api.libererRaison"));
@@ -233,7 +235,7 @@ export function EtatPaiementLigne({ etat, admin }: { etat: EtatPaiementApi; admi
           {t("paie.api.liberer")}
         </Button>
       )}
-      {liberer.isError && <p className="text-[11px] text-destructive">{(liberer.error as Error).message}</p>}
+      <ErreurChargement erreur={liberer.error} />
     </div>
   );
 }

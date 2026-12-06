@@ -1,0 +1,730 @@
+{
+ "id": "tg-034",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies that make adhd life easier",
+  "bg": "10/10 хобита, които улесняват живота с адхд",
+  "cs": "10/10 koníčků, které usnadní život s adhd",
+  "de": "10/10 hobbys, die das leben mit adhs leichter machen",
+  "el": "10/10 χόμπι που κάνουν πιο εύκολη τη ζωή με ΔΕΠΥ",
+  "es-419": "10/10 hobbies que hacen más fácil la vida con tdah",
+  "fr": "10/10 loisirs qui facilitent la vie avec un tdah",
+  "hu": "10/10 hobbi, ami könnyebbé teszi az adhd-s életet",
+  "it": "10/10 hobby che rendono più facile la vita con l'adhd",
+  "lv": "10/10 hobiji, kas atvieglo dzīvi ar adhd",
+  "pt-BR": "10/10 hobbies que facilitam a vida com tdah",
+  "ro": "10/10 hobby-uri care fac viața cu adhd mai ușoară",
+  "sr": "10/10 hobija koji olakšavaju život sa adhd",
+  "tr": "10/10 dehb'li hayatı kolaylaştıran hobiler"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #lifehacks #focus #brain",
+  "bg": "#адхд #хобита #лайфхакове #фокус #мозък",
+  "cs": "#adhd #konicky #lifehacky #fokus #mozek",
+  "de": "#adhs #hobbys #lifehacks #fokus #gehirn",
+  "el": "#δεπυ #χόμπι #κόλπα #συγκέντρωση #εγκέφαλος",
+  "es-419": "#tdah #hobbies #trucos #enfoque #cerebro",
+  "fr": "#tdah #loisirs #astuces #concentration #cerveau",
+  "hu": "#adhd #hobbi #lifehack #fókusz #agy",
+  "it": "#adhd #hobby #trucchi #concentrazione #cervello",
+  "lv": "#adhd #hobiji #dzīvesviltības #fokuss #smadzenes",
+  "pt-BR": "#tdah #hobbies #vidafacil #foco #cerebro",
+  "ro": "#adhd #hobbyuri #lifehacks #focus #creier",
+  "sr": "#adhd #hobi #lifehack #fokus #mozak",
+  "tr": "#dehb #hobi #hayattüyoları #odak #beyin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that make adhd life easier », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-034). Slide Atala sur une photo de course de la banque (7a7931d2), slide Artura sur un tableau ou un musée de la banque (3fbb1c94), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« healthy meal prep », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
+ "banque": {
+  "images/banque/a-galerie-silhouette.jpg": "3fbb1c94-726e-4318-9bea-1881cfea26e3",
+  "images/banque/repas-034.jpg": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-034.jpg",
+   "en": {
+    "titre": "10/10 hobbies that make adhd\nlife easier",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита, които улесняват\nживота с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, které usnadní\nživot s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 hobbys, die das leben\nmit adhs leichter machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι που κάνουν πιο\nεύκολη τη ζωή με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies que hacen más\nfácil la vida con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs qui facilitent\nla vie avec un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hobbi, ami könnyebbé\nteszi az adhd-s életet",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby che rendono più\nfacile la vita con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas atvieglo\ndzīvi ar adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies que facilitam\na vida com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri care fac\nviața cu adhd mai ușoară",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 hobija koji olakšavaju\nživot sa adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'li hayatı\nkolaylaştıran hobiler",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/mealprep.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "meal prep",
+    "accroche": "cook once, _eat all week_",
+    "colonne": [
+     "one sunday session means fewer decisions later, and a busy brain loves fewer decisions"
+    ],
+    "chute": "start with two meals, not five"
+   },
+   "bg": {
+    "nom": "готвене за седмицата",
+    "accroche": "готвиш веднъж, _ядеш цяла седмица_",
+    "colonne": [
+     "една сесия в неделя значи по-малко решения после, а претовареният мозък обича по-малко решения"
+    ],
+    "chute": "започни с две ястия, не с пет"
+   },
+   "cs": {
+    "nom": "meal prep",
+    "accroche": "uvař jednou, _jez celý týden_",
+    "colonne": [
+     "jedno nedělní vaření znamená později méně rozhodování a zahlcený mozek miluje méně rozhodování"
+    ],
+    "chute": "začni dvěma jídly, ne pěti"
+   },
+   "de": {
+    "nom": "meal prep",
+    "accroche": "einmal kochen, _die ganze woche essen_",
+    "colonne": [
+     "eine session am sonntag heißt weniger entscheidungen später, und ein voller kopf liebt weniger entscheidungen"
+    ],
+    "chute": "fang mit zwei gerichten an, nicht fünf"
+   },
+   "el": {
+    "nom": "meal prep",
+    "accroche": "μαγειρεύεις μία φορά, _τρως όλη την εβδομάδα_",
+    "colonne": [
+     "μια κυριακάτικη προετοιμασία σημαίνει λιγότερες αποφάσεις μετά, και ένα φορτωμένο μυαλό το λατρεύει"
+    ],
+    "chute": "ξεκίνα με δύο γεύματα, όχι πέντε"
+   },
+   "es-419": {
+    "nom": "meal prep",
+    "accroche": "cocinas una vez, _comes toda la semana_",
+    "colonne": [
+     "una sesión el domingo significa menos decisiones después, y un cerebro saturado ama decidir menos"
+    ],
+    "chute": "empieza con dos comidas, no cinco"
+   },
+   "fr": {
+    "nom": "le batch cooking",
+    "accroche": "cuisiner une fois, _manger toute la semaine_",
+    "colonne": [
+     "une séance le dimanche, c'est moins de décisions ensuite, et un cerveau surchargé adore avoir moins de décisions"
+    ],
+    "chute": "commence par deux repas, pas cinq"
+   },
+   "hu": {
+    "nom": "ételelőkészítés",
+    "accroche": "főzz egyszer, _egyél egész héten_",
+    "colonne": [
+     "egy vasárnapi alkalom kevesebb döntést jelent később, és a pörgő agy imádja a kevesebb döntést"
+    ],
+    "chute": "kezdd két étellel, nem öttel"
+   },
+   "it": {
+    "nom": "meal prep",
+    "accroche": "cucini una volta, _mangi tutta la settimana_",
+    "colonne": [
+     "una sessione la domenica vuol dire meno decisioni dopo, e un cervello pieno adora decidere meno"
+    ],
+    "chute": "inizia con due pasti, non cinque"
+   },
+   "lv": {
+    "nom": "ēdiens uz priekšu",
+    "accroche": "gatavo vienreiz, _ēd visu nedēļu_",
+    "colonne": [
+     "viena svētdienas sesija nozīmē mazāk lēmumu vēlāk, un aizņemts prāts mīl mazāk lēmumu"
+    ],
+    "chute": "sāc ar divām maltītēm, ne piecām"
+   },
+   "pt-BR": {
+    "nom": "marmitas da semana",
+    "accroche": "cozinha uma vez, _come a semana toda_",
+    "colonne": [
+     "uma sessão no domingo significa menos decisões depois, e um cérebro agitado ama menos decisões"
+    ],
+    "chute": "comece com duas refeições, não cinco"
+   },
+   "ro": {
+    "nom": "gătit pentru toată săptămâna",
+    "accroche": "gătești o dată, _mănânci toată săptămâna_",
+    "colonne": [
+     "o sesiune duminica înseamnă mai puține decizii apoi, iar o minte plină iubește mai puține decizii"
+    ],
+    "chute": "începe cu două feluri, nu cinci"
+   },
+   "sr": {
+    "nom": "spremanje obroka unapred",
+    "accroche": "kuvaj jednom, _jedi celu nedelju_",
+    "colonne": [
+     "jedna nedeljna sesija znači manje odluka kasnije, a zauzet mozak voli manje odluka"
+    ],
+    "chute": "počni sa dva obroka, ne pet"
+   },
+   "tr": {
+    "nom": "yemek hazırlığı",
+    "accroche": "bir kez pişir, _bütün hafta ye_",
+    "colonne": [
+     "bir pazar seansı sonra daha az karar demek, yoğun bir beyin de daha az kararı sever"
+    ],
+    "chute": "beş değil, iki yemekle başla"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-034.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "healthy meal prep",
+    "accroche": "future you _says thank you_",
+    "colonne": [
+     "food that's already cooked and balanced is one less thing between you and a decent day",
+     "i snap each box with the calyra app on sunday, then i don't think about it"
+    ],
+    "chute": "cook on sunday, portion into four boxes"
+   },
+   "de": {
+    "nom": "gesundes meal prep",
+    "accroche": "dein zukunfts-ich _sagt danke_",
+    "colonne": [
+     "schon gekochtes, ausgewogenes essen ist eine hürde weniger zwischen dir und einem guten tag",
+     "ich fotografiere jede box sonntags mit der calyra-app, dann denke ich nicht mehr dran"
+    ],
+    "chute": "sonntags kochen, in vier boxen teilen"
+   },
+   "bg": {
+    "nom": "здравословно meal prep",
+    "accroche": "бъдещото ти аз _ти благодари_",
+    "colonne": [
+     "вече сготвената балансирана храна е едно нещо по-малко между теб и един нормален ден",
+     "снимам всяка кутия с приложението calyra в неделя и после не мисля за нея"
+    ],
+    "chute": "готви в неделя, раздели в четири кутии"
+   },
+   "ro": {
+    "nom": "meal prep sănătos",
+    "accroche": "tu din viitor _îți mulțumești_",
+    "colonne": [
+     "mâncarea deja gătită și echilibrată e un lucru în minus între tine și o zi bună",
+     "fotografiez fiecare caserolă cu aplicația calyra duminica, apoi nu mă mai gândesc"
+    ],
+    "chute": "gătește duminică, împarte în patru caserole"
+   },
+   "hu": {
+    "nom": "egészséges meal prep",
+    "accroche": "a jövőbeli éned _megköszöni_",
+    "colonne": [
+     "a már megfőzött, kiegyensúlyozott étel eggyel kevesebb akadály egy jó nap előtt",
+     "vasárnap a calyra alkalmazással fotózok le minden dobozt, aztán nem gondolok rá"
+    ],
+    "chute": "főzz vasárnap, oszd négy dobozba"
+   },
+   "sr": {
+    "nom": "zdrava priprema obroka",
+    "accroche": "budući ti _kaže hvala_",
+    "colonne": [
+     "hrana koja je već skuvana i izbalansirana je jedna prepreka manje do dobrog dana",
+     "u nedelju slikam svaku kutiju aplikacijom calyra i onda ne mislim o tome"
+    ],
+    "chute": "kuvaj u nedelju, podeli u četiri kutije"
+   },
+   "pt-BR": {
+    "nom": "marmitas saudáveis",
+    "accroche": "o você do futuro _agradece_",
+    "colonne": [
+     "comida já pronta e equilibrada é um obstáculo a menos entre você e um dia bom",
+     "no domingo fotografo cada marmita com o app calyra e depois nem penso nisso"
+    ],
+    "chute": "cozinhe no domingo, divida em quatro potes"
+   },
+   "fr": {
+    "nom": "un meal prep sain",
+    "accroche": "le toi du futur _te remercie_",
+    "colonne": [
+     "un repas déjà cuisiné et équilibré, c'est un obstacle de moins entre toi et une bonne journée",
+     "je prends chaque boîte avec l'appli calyra le dimanche, puis je n'y pense plus"
+    ],
+    "chute": "cuisine le dimanche, répartis en quatre boîtes"
+   },
+   "it": {
+    "nom": "meal prep sano",
+    "accroche": "il te del futuro _ti ringrazia_",
+    "colonne": [
+     "cibo già cotto ed equilibrato è un ostacolo in meno tra te e una buona giornata",
+     "fotografo ogni contenitore con l'app calyra la domenica, poi non ci penso più"
+    ],
+    "chute": "cucina la domenica, dividi in quattro contenitori"
+   },
+   "es-419": {
+    "nom": "meal prep sano",
+    "accroche": "tu yo del futuro _te agradece_",
+    "colonne": [
+     "comida ya cocinada y balanceada es un obstáculo menos entre tú y un buen día",
+     "fotografío cada tupper con la app calyra el domingo y ya no lo pienso"
+    ],
+    "chute": "cocina el domingo, reparte en cuatro tuppers"
+   },
+   "el": {
+    "nom": "υγιεινό meal prep",
+    "accroche": "ο μελλοντικός εαυτός _σε ευχαριστεί_",
+    "colonne": [
+     "φαγητό ήδη μαγειρεμένο κι ισορροπημένο είναι ένα εμπόδιο λιγότερο ανάμεσα σε σένα και μια καλή μέρα",
+     "φωτογραφίζω κάθε ταπεράκι με την εφαρμογή calyra την κυριακή και δεν το σκέφτομαι"
+    ],
+    "chute": "μαγείρεψε κυριακή, μοίρασε σε τέσσερα ταπεράκια"
+   },
+   "tr": {
+    "nom": "sağlıklı yemek hazırlığı",
+    "accroche": "gelecekteki sen _teşekkür eder_",
+    "colonne": [
+     "önceden pişmiş dengeli yemek, seninle iyi bir gün arasındaki engellerden biri eksik demek",
+     "pazar günü her kutuyu calyra uygulamasıyla çekiyorum, sonra hiç düşünmüyorum"
+    ],
+    "chute": "pazar pişir, dört kutuya böl"
+   },
+   "lv": {
+    "nom": "veselīga ēdiena gatavošana",
+    "accroche": "nākotnes tu _saka paldies_",
+    "colonne": [
+     "jau gatavs un sabalansēts ēdiens ir viens šķērslis mazāk starp tevi un labu dienu",
+     "svētdien nofotografēju katru kastīti ar lietotni calyra un vairs par to nedomāju"
+    ],
+    "chute": "gatavo svētdien, sadali četrās kastītēs"
+   },
+   "cs": {
+    "nom": "zdravé předvaření",
+    "accroche": "budoucí ty _ti poděkuje_",
+    "colonne": [
+     "už uvařené a vyvážené jídlo je o jednu překážku míň mezi tebou a slušným dnem",
+     "v neděli vyfotím každou krabičku v aplikaci calyra a pak to neřeším"
+    ],
+    "chute": "uvař v neděli, rozděl do čtyř krabiček"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/couture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "basic sewing",
+    "accroche": "fix it _in ten minutes_, not _never_",
+    "colonne": [
+     "sewing a button or a patch is a small task with a clear end, and you keep the clothes you love"
+    ],
+    "chute": "a small kit with needles and thread"
+   },
+   "bg": {
+    "nom": "основно шиене",
+    "accroche": "поправено _за десет минути_, а не _никога_",
+    "colonne": [
+     "да пришиеш копче или кръпка е малка задача с ясен край, а запазваш дрехите, които обичаш"
+    ],
+    "chute": "малък комплект с игли и конци"
+   },
+   "cs": {
+    "nom": "základy šití",
+    "accroche": "oprav to _za deset minut_, ne _nikdy_",
+    "colonne": [
+     "přišít knoflík nebo záplatu je malý úkol s jasným koncem a oblečení, které máš rád, ti zůstane"
+    ],
+    "chute": "malá sada s jehlami a nití"
+   },
+   "de": {
+    "nom": "einfaches nähen",
+    "accroche": "in _zehn minuten_ repariert, nicht _nie_",
+    "colonne": [
+     "einen knopf oder einen flicken zu nähen ist eine kleine aufgabe mit klarem ende, und du behältst deine lieblingskleidung"
+    ],
+    "chute": "ein kleines set mit nadeln und faden"
+   },
+   "el": {
+    "nom": "βασικό ράψιμο",
+    "accroche": "φτιάξ' το _σε δέκα λεπτά_, όχι _ποτέ_",
+    "colonne": [
+     "ένα κουμπί ή ένα μπάλωμα είναι μικρή δουλειά με καθαρό τέλος, και κρατάς τα ρούχα που αγαπάς"
+    ],
+    "chute": "ένα μικρό κιτ με βελόνες και κλωστή"
+   },
+   "es-419": {
+    "nom": "costura básica",
+    "accroche": "arréglalo _en diez minutos_, no _nunca_",
+    "colonne": [
+     "coser un botón o un parche es una tarea chica con un final claro, y conservas la ropa que te gusta"
+    ],
+    "chute": "un kit pequeño con agujas e hilo"
+   },
+   "fr": {
+    "nom": "la couture de base",
+    "accroche": "réparer _en dix minutes_, pas _jamais_",
+    "colonne": [
+     "coudre un bouton ou un patch est une petite tâche avec une fin claire, et tu gardes les vêtements que tu aimes"
+    ],
+    "chute": "un petit kit avec aiguilles et fil"
+   },
+   "hu": {
+    "nom": "alap varrás",
+    "accroche": "javítsd meg _tíz perc alatt_, ne _soha_",
+    "colonne": [
+     "egy gomb vagy folt felvarrása kis feladat világos véggel, és megtarthatod a kedvenc ruháidat"
+    ],
+    "chute": "egy kis készlet tűkkel és cérnával"
+   },
+   "it": {
+    "nom": "cucito di base",
+    "accroche": "sistemalo _in dieci minuti_, non _mai_",
+    "colonne": [
+     "cucire un bottone o una toppa è un compito piccolo con una fine chiara, e tieni i vestiti che ami"
+    ],
+    "chute": "un piccolo kit con aghi e filo"
+   },
+   "lv": {
+    "nom": "pamata šūšana",
+    "accroche": "salabo _desmit minūtēs_, nevis _nekad_",
+    "colonne": [
+     "pogas vai ielāpa uzšūšana ir mazs darbs ar skaidrām beigām, un tu paturi drēbes, ko mīli"
+    ],
+    "chute": "mazs komplekts ar adatām un diegu"
+   },
+   "pt-BR": {
+    "nom": "costura básica",
+    "accroche": "conserte _em dez minutos_, não _nunca_",
+    "colonne": [
+     "pregar um botão ou um remendo é uma tarefa curta com fim claro, e você guarda as roupas que ama"
+    ],
+    "chute": "um kit pequeno com agulhas e linha"
+   },
+   "ro": {
+    "nom": "cusut de bază",
+    "accroche": "reparat _în zece minute_, nu _niciodată_",
+    "colonne": [
+     "să coși un nasture sau un petic e o sarcină mică cu un final clar, iar hainele preferate rămân cu tine"
+    ],
+    "chute": "un set mic cu ace și ață"
+   },
+   "sr": {
+    "nom": "osnovno šivenje",
+    "accroche": "popravi _za deset minuta_, ne _nikad_",
+    "colonne": [
+     "prišiti dugme ili zakrpu je mali zadatak sa jasnim krajem, a zadržiš odeću koju voliš"
+    ],
+    "chute": "mali komplet sa iglama i koncem"
+   },
+   "tr": {
+    "nom": "temel dikiş",
+    "accroche": "_hiç_ değil, _on dakikada_ tamir et",
+    "colonne": [
+     "düğme ya da yama dikmek net bir sonu olan küçük bir iş ve sevdiğin kıyafetleri saklarsın"
+    ],
+    "chute": "iğneli ve iplikli küçük bir set"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-galerie-silhouette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting a day",
+    "accroche": "something calm that _isn't a feed_",
+    "colonne": [
+     "a daily painting and its story is a short, calm habit that replaces a few minutes of scrolling",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at it with your morning coffee"
+   },
+   "bg": {
+    "nom": "една картина на ден",
+    "accroche": "нещо спокойно, което _не е фийд_",
+    "colonne": [
+     "една картина и историята ѝ всеки ден са кратък, спокоен навик вместо няколко минути скролване",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "разгледай я със сутрешното кафе"
+   },
+   "cs": {
+    "nom": "jeden obraz denně",
+    "accroche": "něco klidného, co _není feed_",
+    "colonne": [
+     "denní obraz a jeho příběh je krátký, klidný zvyk, který nahradí pár minut scrollování",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "dívej se na něj u ranní kávy"
+   },
+   "de": {
+    "nom": "ein gemälde am tag",
+    "accroche": "etwas ruhiges, das _kein feed_ ist",
+    "colonne": [
+     "ein tägliches gemälde und seine geschichte sind eine kurze, ruhige gewohnheit statt ein paar minuten scrollen",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "schau es dir beim morgenkaffee an"
+   },
+   "el": {
+    "nom": "ένας πίνακας τη μέρα",
+    "accroche": "κάτι ήρεμο που _δεν είναι feed_",
+    "colonne": [
+     "ένας πίνακας τη μέρα και η ιστορία του είναι μια σύντομη ήρεμη συνήθεια αντί για λίγο scroll",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κοίτα τον με τον πρωινό καφέ"
+   },
+   "es-419": {
+    "nom": "una pintura al día",
+    "accroche": "algo tranquilo que _no es un feed_",
+    "colonne": [
+     "una pintura diaria y su historia es un hábito corto y tranquilo que reemplaza unos minutos de scroll",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "mírala con tu café de la mañana"
+   },
+   "fr": {
+    "nom": "un tableau par jour",
+    "accroche": "un moment calme qui _n'est pas un feed_",
+    "colonne": [
+     "un tableau par jour et son histoire, c'est une habitude courte et calme qui remplace quelques minutes de scroll",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "regarde-le avec ton café du matin"
+   },
+   "hu": {
+    "nom": "napi egy festmény",
+    "accroche": "valami nyugodt, ami _nem egy feed_",
+    "colonne": [
+     "egy napi festmény a történetével rövid, nyugodt szokás, ami pár perc görgetést kivált",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "nézd meg a reggeli kávéd mellett"
+   },
+   "it": {
+    "nom": "un dipinto al giorno",
+    "accroche": "qualcosa di calmo che _non è un feed_",
+    "colonne": [
+     "un dipinto al giorno con la sua storia è un'abitudine breve e calma che sostituisce qualche minuto di scroll",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "guardalo col caffè del mattino"
+   },
+   "lv": {
+    "nom": "viena glezna dienā",
+    "accroche": "kaut kas mierīgs, kas _nav plūsma_",
+    "colonne": [
+     "ikdienas glezna un tās stāsts ir īss, mierīgs ieradums, kas aizstāj dažas minūtes ritināšanas",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "skaties uz to ar rīta kafiju"
+   },
+   "pt-BR": {
+    "nom": "uma pintura por dia",
+    "accroche": "algo calmo que _não é feed_",
+    "colonne": [
+     "uma pintura por dia com sua história é um hábito curto e calmo que troca uns minutos de rolagem",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "olhe junto com o café da manhã"
+   },
+   "ro": {
+    "nom": "un tablou pe zi",
+    "accroche": "ceva calm care _nu e un feed_",
+    "colonne": [
+     "un tablou pe zi și povestea lui e un obicei scurt și calm care înlocuiește câteva minute de scroll",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "privește-l la cafeaua de dimineață"
+   },
+   "sr": {
+    "nom": "jedna slika dnevno",
+    "accroche": "nešto mirno što _nije fid_",
+    "colonne": [
+     "dnevna slika sa pričom je kratka, mirna navika koja zameni par minuta skrolovanja",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "pogledaj je uz jutarnju kafu"
+   },
+   "tr": {
+    "nom": "günde bir tablo",
+    "accroche": "_akış olmayan_ sakin bir şey",
+    "colonne": [
+     "günlük bir tablo ve hikayesi, birkaç dakikalık kaydırmanın yerini alan kısa ve sakin bir alışkanlık",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "sabah kahvenle ona bak"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/judo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "martial arts",
+    "accroche": "clear rules, _a coach_ and _a belt_",
+    "colonne": [
+     "every class has a structure, and each new belt is a clear goal to work toward"
+    ],
+    "chute": "most clubs offer a free first class"
+   },
+   "bg": {
+    "nom": "бойни изкуства",
+    "accroche": "ясни правила, _треньор_ и _колан_",
+    "colonne": [
+     "всяка тренировка има структура, а всеки нов колан е ясна цел"
+    ],
+    "chute": "повечето клубове предлагат безплатна първа тренировка"
+   },
+   "cs": {
+    "nom": "bojová umění",
+    "accroche": "jasná pravidla, _trenér_ a _pásek_",
+    "colonne": [
+     "každá lekce má strukturu a každý nový pásek je jasný cíl"
+    ],
+    "chute": "většina klubů nabízí první lekci zdarma"
+   },
+   "de": {
+    "nom": "kampfsport",
+    "accroche": "klare regeln, _ein trainer_ und _ein gürtel_",
+    "colonne": [
+     "jede stunde hat eine struktur, und jeder neue gürtel ist ein klares ziel"
+    ],
+    "chute": "viele vereine bieten ein gratis-probetraining"
+   },
+   "el": {
+    "nom": "πολεμικές τέχνες",
+    "accroche": "καθαροί κανόνες, _ένας προπονητής_ και _μια ζώνη_",
+    "colonne": [
+     "κάθε μάθημα έχει δομή, και κάθε νέα ζώνη είναι ένας καθαρός στόχος"
+    ],
+    "chute": "οι περισσότεροι σύλλογοι δίνουν δωρεάν πρώτο μάθημα"
+   },
+   "es-419": {
+    "nom": "artes marciales",
+    "accroche": "reglas claras, _un coach_ y _un cinturón_",
+    "colonne": [
+     "cada clase tiene estructura, y cada cinturón nuevo es una meta clara"
+    ],
+    "chute": "casi todos los dojos regalan la primera clase"
+   },
+   "fr": {
+    "nom": "les arts martiaux",
+    "accroche": "des règles claires, _un coach_ et _une ceinture_",
+    "colonne": [
+     "chaque cours a une structure, et chaque nouvelle ceinture est un objectif clair"
+    ],
+    "chute": "la plupart des clubs offrent un premier cours"
+   },
+   "hu": {
+    "nom": "küzdősportok",
+    "accroche": "világos szabályok, _edző_ és _öv_",
+    "colonne": [
+     "minden edzésnek van szerkezete, és minden új öv világos cél"
+    ],
+    "chute": "a legtöbb klubban ingyenes az első edzés"
+   },
+   "it": {
+    "nom": "arti marziali",
+    "accroche": "regole chiare, _un coach_ e _una cintura_",
+    "colonne": [
+     "ogni lezione ha una struttura, e ogni nuova cintura è un obiettivo chiaro"
+    ],
+    "chute": "quasi tutti i club offrono la prima lezione"
+   },
+   "lv": {
+    "nom": "cīņas mākslas",
+    "accroche": "skaidri noteikumi, _treneris_ un _josta_",
+    "colonne": [
+     "katrai nodarbībai ir struktūra, un katra jaunā josta ir skaidrs mērķis"
+    ],
+    "chute": "daudzi klubi piedāvā bezmaksas pirmo nodarbību"
+   },
+   "pt-BR": {
+    "nom": "artes marciais",
+    "accroche": "regras claras, _um professor_ e _uma faixa_",
+    "colonne": [
+     "cada aula tem estrutura, e cada faixa nova é uma meta clara"
+    ],
+    "chute": "a maioria das academias tem aula experimental grátis"
+   },
+   "ro": {
+    "nom": "arte marțiale",
+    "accroche": "reguli clare, _un antrenor_ și _o centură_",
+    "colonne": [
+     "fiecare antrenament are o structură, iar fiecare centură nouă e un obiectiv clar"
+    ],
+    "chute": "multe cluburi oferă primul antrenament gratuit"
+   },
+   "sr": {
+    "nom": "borilačke veštine",
+    "accroche": "jasna pravila, _trener_ i _pojas_",
+    "colonne": [
+     "svaki trening ima strukturu, a svaki novi pojas je jasan cilj"
+    ],
+    "chute": "većina klubova nudi besplatan prvi trening"
+   },
+   "tr": {
+    "nom": "dövüş sanatları",
+    "accroche": "net kurallar, _bir hoca_ ve _bir kuşak_",
+    "colonne": [
+     "her dersin bir düzeni var ve her yeni kuşak çalışılacak net bir hedef"
+    ],
+    "chute": "çoğu kulüp ilk dersi ücretsiz verir"
+   }
+  }
+ ]
+}

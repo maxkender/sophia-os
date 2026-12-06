@@ -6,6 +6,15 @@ const api = vi.hoisted(() => ({
   lireMonOnboardingRuul: vi.fn(),
   jeSuisPretRuul: vi.fn(),
   enregistrerMonEmailRuul: vi.fn(),
+  monLienRuul: vi.fn(),
+}));
+// La niche du label du compte (19/11) : null = inconnue ; on garde si elle a été demandée.
+const niche = vi.hoisted(() => ({ valeur: null as string | null, actif: [] as boolean[] }));
+vi.mock("@/features/onboarding/maNiche", () => ({
+  useNicheComptePrincipal: (actif = true) => {
+    niche.actif.push(actif);
+    return niche.valeur;
+  },
 }));
 vi.mock("./api", () => api);
 vi.mock("@/features/moteur/api", () => ({ enregistrerIdentiteRuul: vi.fn() }));
@@ -30,6 +39,8 @@ function rendu() {
 
 beforeEach(async () => {
   vi.clearAllMocks();
+  niche.valeur = null;
+  niche.actif = [];
   await i18n.changeLanguage("en");
 });
 
@@ -85,6 +96,42 @@ describe("ChecklistRuul (0592)", () => {
     expect(screen.getByDisplayValue("ana@test.zz")).toBeInTheDocument();
     expect(container.textContent).toContain("Finish before Sunday 15 November, midnight (Paris time), to start on Monday 16 November.");
     expect(container.textContent?.toLowerCase()).not.toMatch(/upwork|milestone/);
+  });
+
+  it("19/11 : l'étape du warm-up nomme la niche du label du compte ; inconnue : rien de plus", async () => {
+    api.lireMonOnboardingRuul.mockResolvedValue(base);
+    niche.valeur = "study";
+    const a = rendu();
+    const ligne = await screen.findByTestId("niche-warmup");
+    expect(ligne.textContent).toBe("Scroll and follow accounts in your niche: study.");
+    expect(screen.getByTestId("ruul-etape-warmup").contains(ligne)).toBe(true);
+    a.unmount();
+
+    niche.valeur = null;
+    rendu();
+    expect(await screen.findByTestId("checklist-ruul")).toBeInTheDocument();
+    expect(screen.queryByTestId("niche-warmup")).toBeNull();
+  });
+
+  it("19/11 : pas Ruul, ou checklist finie : la niche n'est pas lue", async () => {
+    api.lireMonOnboardingRuul.mockResolvedValue({ ...base, ruul: false });
+    rendu();
+    await waitFor(() => expect(api.lireMonOnboardingRuul).toHaveBeenCalled());
+    await new Promise((r) => setTimeout(r, 0));
+    expect(niche.actif.length).toBeGreaterThan(0);
+    expect(niche.actif.every((a) => a === false)).toBe(true);
+  });
+
+  it("26/11 : lien Ruul automatique, « you can do it later » avant la première paie ; après : « required to get paid »", async () => {
+    // Départ lointain : la première semaine n'est pas encore payable.
+    api.lireMonOnboardingRuul.mockResolvedValue({ ...base, cohorte_lundi: "2099-01-05", ruul_lien_auto: true, ruul_onboarding: "NOT_REGISTERED" });
+    const a = rendu();
+    expect(await screen.findByTestId("setup-ruul-titre")).toHaveTextContent("Set up Ruul — you can do it later, before your first pay (5 min)");
+    a.unmount();
+    // Lundi de départ passé de plus de 7 jours : le texte habituel.
+    api.lireMonOnboardingRuul.mockResolvedValue({ ...base, cohorte_lundi: "2026-11-16", ruul_lien_auto: true, ruul_onboarding: "NOT_REGISTERED" });
+    rendu();
+    expect(await screen.findByTestId("setup-ruul-titre")).toHaveTextContent("Set up Ruul — required to get paid (5 min)");
   });
 
   it("invité sur Ruul : « It's done » marque le compte prêt", async () => {

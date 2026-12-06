@@ -1,0 +1,691 @@
+{
+ "id": "tg-008",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 winter hobbies that actually work if you have adhd",
+  "bg": "10/10 зимни хобита, които наистина работят, ако имаш адхд",
+  "de": "10/10 winter-hobbys, die bei adhs wirklich funktionieren",
+  "el": "10/10 χειμερινά χόμπι που δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hobbies de invierno que sí funcionan si tienes tdah",
+  "fr": "10/10 loisirs d'hiver qui marchent quand on a un tdah",
+  "hu": "10/10 téli hobbi, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 hobby invernali che funzionano se hai l'adhd",
+  "pt-BR": "10/10 hobbies de inverno que funcionam de verdade se você tem tdah",
+  "sr": "10/10 zimskih hobija koji stvarno pomažu ako imaš adhd",
+  "cs": "10/10 zimních koníčků, co fakt fungují s adhd",
+  "lv": "10/10 ziemas hobiji, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan kış hobileri"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #winter #focus #brain",
+  "bg": "#адхд #хобита #зима #фокус #мозък",
+  "de": "#adhs #hobbys #winter #fokus #gehirn",
+  "el": "#δεπυ #χόμπι #χειμώνας #συγκέντρωση #εγκέφαλος",
+  "es-419": "#tdah #hobbies #invierno #enfoque #cerebro",
+  "fr": "#tdah #loisirs #hiver #concentration #cerveau",
+  "hu": "#adhd #hobbi #tél #fókusz #agy",
+  "it": "#adhd #hobby #inverno #concentrazione #cervello",
+  "pt-BR": "#tdah #hobbies #inverno #foco #cerebro",
+  "sr": "#adhd #hobi #zima #fokus #mozak",
+  "cs": "#adhd #konicky #zima #fokus #mozek",
+  "lv": "#adhd #hobiji #ziema #fokuss #smadzenes",
+  "tr": "#dehb #hobiler #kış #odak #beyin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 winter hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (231396d9), slide Artura sur un tableau ou un musée de la banque (a159f9ee), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a balanced winter bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
+ "banque": {
+  "images/banque/a-salle-chaude.jpg": "a159f9ee-e822-4a3c-8021-f0c21c8d211d",
+  "images/banque/repas-008.jpg": "07f69968-ba63-4a14-a157-93a5f6d51d7c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/cerveau.jpg",
+   "en": {
+    "titre": "10/10 winter hobbies that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 зимни хобита, които\nнаистина работят при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "de": {
+    "titre": "10/10 winter-hobbys, die bei\nadhs wirklich funktionieren",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χειμερινά χόμπι που\nδουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies de invierno que\nsí funcionan si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs d'hiver qui\nmarchent quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 téli hobbi, ami tényleg\nműködik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby invernali che\nfunzionano se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies de inverno que\nfuncionam de verdade com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 zimskih hobija koji\nstvarno pomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 zimních koníčků, co\nfakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 ziemas hobiji, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten işe\nyarayan kış hobileri",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-008.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a balanced winter bowl",
+    "accroche": "comfort food that _still works_",
+    "colonne": [
+     "a warm bowl with protein, carbs and vegetables keeps you full on the dark days when cravings hit",
+     "one photo with the calyra app and i can see what my curry really brings"
+    ],
+    "chute": "make a big pot and eat it three days in a row"
+   },
+   "de": {
+    "nom": "eine ausgewogene winterschüssel",
+    "accroche": "soulfood, das _trotzdem passt_",
+    "colonne": [
+     "eine warme schüssel mit protein, kohlenhydraten und gemüse macht satt, wenn es früh dunkel wird",
+     "ein foto mit der calyra-app und ich sehe, was mein curry wirklich bringt"
+    ],
+    "chute": "koch einen großen topf für drei tage"
+   },
+   "bg": {
+    "nom": "балансирана зимна купа",
+    "accroche": "уютна храна, която _пак работи_",
+    "colonne": [
+     "топла купа с протеин, въглехидрати и зеленчуци те засища в тъмните дни, когато идват желанията",
+     "една снимка с приложението calyra и виждам какво всъщност ми дава кърито"
+    ],
+    "chute": "сготви голяма тенджера за три дни"
+   },
+   "ro": {
+    "nom": "un bol echilibrat de iarnă",
+    "accroche": "mâncare reconfortantă care _tot merge_",
+    "colonne": [
+     "un bol cald cu proteine, carbohidrați și legume te ține sătul în zilele întunecate, când apar poftele",
+     "o poză cu aplicația calyra și văd ce îmi aduce de fapt curry-ul"
+    ],
+    "chute": "fă o oală mare pentru trei zile"
+   },
+   "hu": {
+    "nom": "kiegyensúlyozott téli tál",
+    "accroche": "komfortétel, ami _működik is_",
+    "colonne": [
+     "egy meleg tál fehérjével, szénhidráttal és zöldséggel jóllakat a sötét napokon",
+     "egy fotó a calyra alkalmazással, és látom, mit ad valójában a curry"
+    ],
+    "chute": "főzz egy nagy fazékkal, és egyél belőle három napig"
+   },
+   "sr": {
+    "nom": "izbalansirana zimska činija",
+    "accroche": "utešna hrana koja _i radi_",
+    "colonne": [
+     "topla činija s proteinima, ugljenim hidratima i povrćem drži te sitom u mračnim danima",
+     "jedna slika aplikacijom calyra i vidim šta moj kari stvarno daje"
+    ],
+    "chute": "skuvaj veliki lonac i jedi tri dana zaredom"
+   },
+   "pt-BR": {
+    "nom": "uma tigela equilibrada de inverno",
+    "accroche": "comida afetiva que _funciona_",
+    "colonne": [
+     "uma tigela quente com proteína, carboidrato e legumes te deixa satisfeito nos dias escuros",
+     "uma foto com o app calyra e vejo o que meu curry realmente tem"
+    ],
+    "chute": "faça uma panela grande e coma três dias seguidos"
+   },
+   "fr": {
+    "nom": "un bol d'hiver équilibré",
+    "accroche": "du réconfort _qui tient_ au corps",
+    "colonne": [
+     "un bol chaud avec protéines, glucides et légumes te cale les jours sombres où les envies arrivent",
+     "une photo avec l'appli calyra et je vois ce que mon curry apporte vraiment"
+    ],
+    "chute": "une grosse marmite, trois jours de suite"
+   },
+   "it": {
+    "nom": "una ciotola d'inverno",
+    "accroche": "comfort food _che funziona_",
+    "colonne": [
+     "una ciotola calda con proteine, carboidrati e verdure ti sazia nei giorni bui quando arrivano le voglie",
+     "una foto con l'app calyra e vedo cosa porta davvero il mio curry"
+    ],
+    "chute": "una pentola grande per tre giorni"
+   },
+   "es-419": {
+    "nom": "un bowl de invierno",
+    "accroche": "comida reconfortante _que funciona_",
+    "colonne": [
+     "un bowl caliente con proteína, carbohidratos y verduras te llena en los días oscuros cuando llegan los antojos",
+     "una foto con la app calyra y veo lo que mi curry aporta de verdad"
+    ],
+    "chute": "una olla grande, tres días seguidos"
+   },
+   "el": {
+    "nom": "ένα χειμωνιάτικο μπολ",
+    "accroche": "comfort food _που δουλεύει_",
+    "colonne": [
+     "ένα ζεστό μπολ με πρωτεΐνη, υδατάνθρακες και λαχανικά σε χορταίνει τις σκοτεινές μέρες με λιγούρες",
+     "μια φωτό με την εφαρμογή calyra και βλέπω τι δίνει στ' αλήθεια το κάρι μου"
+    ],
+    "chute": "μια μεγάλη κατσαρόλα, τρεις μέρες"
+   },
+   "tr": {
+    "nom": "dengeli bir kış kasesi",
+    "accroche": "_hâlâ işe yarayan_ teselli yemeği",
+    "colonne": [
+     "protein, karbonhidrat ve sebzeli sıcak bir kase, canın bir şey çektiği karanlık günlerde seni tok tutar",
+     "calyra uygulamasıyla tek fotoğraf, körimin gerçekte ne verdiğini görüyorum"
+    ],
+    "chute": "büyük bir tencere yap, üç gün üst üste ye"
+   },
+   "lv": {
+    "nom": "sabalansēta ziemas bļoda",
+    "accroche": "mierinošs ēdiens, kas _joprojām der_",
+    "colonne": [
+     "silta bļoda ar olbaltumvielām, ogļhidrātiem un dārzeņiem notur sātu tumšajās dienās",
+     "viena bilde ar lietotni calyra, un es redzu, ko mans karijs tiešām dod"
+    ],
+    "chute": "uztaisi lielu katlu un ēd trīs dienas pēc kārtas"
+   },
+   "cs": {
+    "nom": "vyvážená zimní miska",
+    "accroche": "jídlo pro radost, _co funguje_",
+    "colonne": [
+     "teplá miska s bílkovinami, sacharidy a zeleninou tě zasytí v tmavých dnech, kdy přijdou chutě",
+     "jedna fotka v aplikaci calyra a vidím, co mi moje kari opravdu dá"
+    ],
+    "chute": "uvař velký hrnec a jez ho tři dny"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tricot.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "knitting",
+    "accroche": "your hands are busy, so your _mind slows down_",
+    "colonne": [
+     "the stitches repeat, the scarf grows a little every night, and you can _see_ the progress"
+    ],
+    "chute": "one ball of chunky wool and big needles to start"
+   },
+   "bg": {
+    "nom": "плетене",
+    "accroche": "ръцете са заети, _умът се успокоява_",
+    "colonne": [
+     "бримките се повтарят, шалът расте всяка вечер, и _виждаш_ напредъка"
+    ],
+    "chute": "едно кълбо дебела прежда и големи куки"
+   },
+   "de": {
+    "nom": "stricken",
+    "accroche": "hände beschäftigt, _kopf wird ruhig_",
+    "colonne": [
+     "die maschen wiederholen sich, der schal wächst jeden abend ein stück, und du _siehst_ den fortschritt"
+    ],
+    "chute": "ein knäuel dicke wolle und große nadeln"
+   },
+   "el": {
+    "nom": "πλέξιμο",
+    "accroche": "τα χέρια απασχολημένα, το _μυαλό ηρεμεί_",
+    "colonne": [
+     "οι πόντοι επαναλαμβάνονται, το κασκόλ μεγαλώνει κάθε βράδυ και _βλέπεις_ την πρόοδο"
+    ],
+    "chute": "ένα χοντρό κουβάρι και μεγάλες βελόνες"
+   },
+   "es-419": {
+    "nom": "tejer",
+    "accroche": "tus manos están ocupadas y tu _mente se calma_",
+    "colonne": [
+     "los puntos se repiten, la bufanda crece un poco cada noche y _ves_ el avance"
+    ],
+    "chute": "un ovillo grueso y agujas grandes para empezar"
+   },
+   "fr": {
+    "nom": "le tricot",
+    "accroche": "tes mains sont occupées, ton _esprit ralentit_",
+    "colonne": [
+     "les mailles se répètent, l'écharpe grandit un peu chaque soir et tu _vois_ tes progrès"
+    ],
+    "chute": "une pelote épaisse et de grosses aiguilles pour commencer"
+   },
+   "hu": {
+    "nom": "kötés",
+    "accroche": "a kezed foglalt, így _lelassul a fejed_",
+    "colonne": [
+     "a szemek ismétlődnek, a sál minden este nő egy kicsit, és _látod_ a haladást"
+    ],
+    "chute": "egy gombolyag vastag fonal és nagy tűk elég"
+   },
+   "it": {
+    "nom": "lavorare a maglia",
+    "accroche": "le mani sono occupate, la _mente rallenta_",
+    "colonne": [
+     "i punti si ripetono, la sciarpa cresce un po' ogni sera e i progressi si _vedono_"
+    ],
+    "chute": "un gomitolo grosso e ferri grandi per iniziare"
+   },
+   "pt-BR": {
+    "nom": "tricô",
+    "accroche": "mãos ocupadas, _mente mais calma_",
+    "colonne": [
+     "os pontos se repetem, o cachecol cresce um pouco toda noite, e você _vê_ o progresso"
+    ],
+    "chute": "um novelo grosso e agulhas grandes pra começar"
+   },
+   "sr": {
+    "nom": "pletenje",
+    "accroche": "ruke su zauzete, pa se _um smiri_",
+    "colonne": [
+     "petlje se ponavljaju, šal raste svako veče i _vidiš_ napredak"
+    ],
+    "chute": "jedno klupko debele vune i velike igle za početak"
+   },
+   "cs": {
+    "nom": "pletení",
+    "accroche": "ruce jsou zaměstnané, _mysl zpomalí_",
+    "colonne": [
+     "oka se opakují, šála každý večer trochu povyroste a pokrok _vidíš_"
+    ],
+    "chute": "na začátek klubko silné vlny a velké jehlice"
+   },
+   "lv": {
+    "nom": "adīšana",
+    "accroche": "rokas aizņemtas, _prāts palēninās_",
+    "colonne": [
+     "valdziņi atkārtojas, šalle katru vakaru mazliet aug, un tu _redzi_ progresu"
+    ],
+    "chute": "viens resnas dzijas kamols un lielas adatas sākumam"
+   },
+   "tr": {
+    "nom": "örgü",
+    "accroche": "ellerin meşgul, _zihnin yavaşlar_",
+    "colonne": [
+     "ilmekler tekrar eder, atkı her gece biraz büyür ve ilerlemeyi _görürsün_"
+    ],
+    "chute": "başlamak için bir yumak kalın yün ve kalın şişler"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-salle-chaude.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a museum on a cold day",
+    "accroche": "warm rooms, _no rush_, _one painting_",
+    "colonne": [
+     "winter is the best time to wander a gallery slowly and stop wherever something catches your eye",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "pick one room and stay until you're bored"
+   },
+   "bg": {
+    "nom": "музей в студен ден",
+    "accroche": "топли зали, _без бързане_, _една картина_",
+    "colonne": [
+     "зимата е идеална, за да обикаляш галерия бавно и да спираш, където нещо те грабне",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "избери една зала и стой, докато ти доскучае"
+   },
+   "de": {
+    "nom": "ein museum an kalten tagen",
+    "accroche": "warme räume, _keine eile_, _ein gemälde_",
+    "colonne": [
+     "im winter kannst du langsam durch eine galerie gehen und stehen bleiben, wo dich etwas packt",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "nimm einen raum und bleib, bis dir langweilig wird"
+   },
+   "el": {
+    "nom": "μουσείο μια κρύα μέρα",
+    "accroche": "ζεστές αίθουσες, _καμία βιασύνη_, _ένας πίνακας_",
+    "colonne": [
+     "ο χειμώνας είναι η καλύτερη εποχή για αργή βόλτα σε μια πινακοθήκη",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "διάλεξε μια αίθουσα και μείνε μέχρι να βαρεθείς"
+   },
+   "es-419": {
+    "nom": "un museo en un día frío",
+    "accroche": "salas calientitas, _sin prisa_, _una pintura_",
+    "colonne": [
+     "el invierno es el mejor momento para recorrer una galería despacio y parar donde algo te llame",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "elige una sala y quédate hasta aburrirte"
+   },
+   "fr": {
+    "nom": "un musée quand il fait froid",
+    "accroche": "des salles chaudes, _aucune urgence_, _un tableau_",
+    "colonne": [
+     "l'hiver, c'est le meilleur moment pour flâner dans une galerie et s'arrêter où ça accroche l'œil",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "choisis une salle et reste jusqu'à t'ennuyer"
+   },
+   "hu": {
+    "nom": "múzeum egy hideg napon",
+    "accroche": "meleg termek, _semmi rohanás_, _egy festmény_",
+    "colonne": [
+     "a tél a legjobb idő arra, hogy lassan végigsétálj egy galérián, és ott állj meg, ahol valami megfog",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "válassz egy termet, és maradj, amíg meg nem unod"
+   },
+   "it": {
+    "nom": "un museo quando fa freddo",
+    "accroche": "sale calde, _niente fretta_, _un dipinto_",
+    "colonne": [
+     "l'inverno è il momento migliore per girare una galleria con calma e fermarti dove ti cade l'occhio",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "scegli una sala e resta finché ti annoi"
+   },
+   "pt-BR": {
+    "nom": "um museu num dia frio",
+    "accroche": "salas quentes, _sem pressa_, _uma pintura_",
+    "colonne": [
+     "o inverno é perfeito pra andar devagar por uma galeria e parar onde algo chamar sua atenção",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "escolha uma sala e fique até cansar"
+   },
+   "sr": {
+    "nom": "muzej po hladnom danu",
+    "accroche": "tople sale, _bez žurbe_, _jedna slika_",
+    "colonne": [
+     "zima je najbolje vreme da polako prođeš galeriju i staneš gde god ti nešto zapne za oko",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "izaberi jednu salu i ostani dok ti ne dosadi"
+   },
+   "cs": {
+    "nom": "muzeum za chladného dne",
+    "accroche": "teplé sály, _žádný spěch_, _jeden obraz_",
+    "colonne": [
+     "zima je nejlepší čas pomalu procházet galerií a zastavit se, kde tě něco zaujme",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "vyber si jeden sál a zůstaň, dokud tě to nepřestane bavit"
+   },
+   "lv": {
+    "nom": "muzejs aukstā dienā",
+    "accroche": "siltas zāles, _bez steigas_, _viena glezna_",
+    "colonne": [
+     "ziema ir labākais laiks lēnām klīst pa galeriju un apstāties, kur kas piesaista skatienu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "izvēlies vienu zāli un paliec, līdz apnīk"
+   },
+   "tr": {
+    "nom": "soğuk bir günde müze",
+    "accroche": "sıcak salonlar, _acele yok_, _tek tablo_",
+    "colonne": [
+     "kış, bir galeride yavaşça dolaşıp gözüne çarpan yerde durmak için en iyi zaman",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir salon seç, sıkılana kadar kal"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/puzzle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "jigsaw puzzles",
+    "accroche": "every piece is a _tiny win_",
+    "colonne": [
+     "your eyes keep scanning for one shape or color, so a scattered brain locks onto _one job_"
+    ],
+    "chute": "start with 500 pieces, not 2000"
+   },
+   "bg": {
+    "nom": "пъзели",
+    "accroche": "всяко парче е _малка победа_",
+    "colonne": [
+     "очите ти търсят форма или цвят, така че разсеяният мозък се залепва за _една задача_"
+    ],
+    "chute": "започни с 500 парчета, не 2000"
+   },
+   "de": {
+    "nom": "puzzeln",
+    "accroche": "jedes teil ist ein _kleiner sieg_",
+    "colonne": [
+     "deine augen suchen eine form oder farbe, also bleibt ein zerstreuter kopf bei _einer aufgabe_"
+    ],
+    "chute": "fang mit 500 teilen an, nicht mit 2000"
+   },
+   "el": {
+    "nom": "παζλ",
+    "accroche": "κάθε κομμάτι είναι μια _μικρή νίκη_",
+    "colonne": [
+     "τα μάτια ψάχνουν ένα σχήμα ή χρώμα, έτσι το σκόρπιο μυαλό κλειδώνει σε _μία δουλειά_"
+    ],
+    "chute": "ξεκίνα με 500 κομμάτια, όχι 2000"
+   },
+   "es-419": {
+    "nom": "rompecabezas",
+    "accroche": "cada pieza es una _mini victoria_",
+    "colonne": [
+     "tus ojos buscan una forma o un color, así que un cerebro disperso se enfoca en _una sola tarea_"
+    ],
+    "chute": "empieza con 500 piezas, no con 2000"
+   },
+   "fr": {
+    "nom": "les puzzles",
+    "accroche": "chaque pièce est une _mini victoire_",
+    "colonne": [
+     "tes yeux cherchent une forme ou une couleur, donc un cerveau dispersé se fixe sur _une seule tâche_"
+    ],
+    "chute": "commence avec 500 pièces, pas 2000"
+   },
+   "hu": {
+    "nom": "kirakós",
+    "accroche": "minden darab egy _kis győzelem_",
+    "colonne": [
+     "a szemed egyetlen formát vagy színt keres, így a szétszórt agy _egy feladatra_ áll rá"
+    ],
+    "chute": "kezdd 500 darabbal, ne 2000-rel"
+   },
+   "it": {
+    "nom": "i puzzle",
+    "accroche": "ogni pezzo è una _piccola vittoria_",
+    "colonne": [
+     "gli occhi cercano una forma o un colore, così un cervello disperso si fissa su _un solo compito_"
+    ],
+    "chute": "inizia con 500 pezzi, non 2000"
+   },
+   "pt-BR": {
+    "nom": "quebra-cabeça",
+    "accroche": "cada peça é uma _mini vitória_",
+    "colonne": [
+     "seus olhos ficam procurando uma forma ou cor, então um cérebro disperso foca em _uma tarefa_"
+    ],
+    "chute": "comece com 500 peças, não 2000"
+   },
+   "sr": {
+    "nom": "slagalice",
+    "accroche": "svaki deo je _mala pobeda_",
+    "colonne": [
+     "oči stalno traže jedan oblik ili boju, pa se rasut um zaključa na _jedan zadatak_"
+    ],
+    "chute": "počni sa 500 delova, ne 2000"
+   },
+   "cs": {
+    "nom": "puzzle",
+    "accroche": "každý dílek je _malá výhra_",
+    "colonne": [
+     "oči hledají jeden tvar nebo barvu, takže roztěkaný mozek se chytí _jedné práce_"
+    ],
+    "chute": "začni s 500 dílky, ne s 2000"
+   },
+   "lv": {
+    "nom": "puzles",
+    "accroche": "katrs gabaliņš ir _maza uzvara_",
+    "colonne": [
+     "acis meklē vienu formu vai krāsu, un izkliedētas smadzenes pieķeras _vienam darbam_"
+    ],
+    "chute": "sāc ar 500 gabaliņiem, ne 2000"
+   },
+   "tr": {
+    "nom": "yapboz",
+    "accroche": "her parça _küçük bir zafer_",
+    "colonne": [
+     "gözlerin tek bir şekli ya da rengi arar, dağınık beynin _tek bir işe_ kilitlenir"
+    ],
+    "chute": "2000 değil, 500 parçayla başla"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/patinage.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "ice skating",
+    "accroche": "you _can't_ check your phone _on ice_",
+    "colonne": [
+     "balance needs all of your attention, and every lap you stay up is a small _win_ for your brain"
+    ],
+    "chute": "most rinks rent skates by the hour"
+   },
+   "bg": {
+    "nom": "кънки на лед",
+    "accroche": "на леда _не можеш_ да гледаш _телефона_",
+    "colonne": [
+     "равновесието иска цялото ти внимание, а всяка обиколка без падане е малка _победа_"
+    ],
+    "chute": "повечето пързалки дават кънки под наем"
+   },
+   "de": {
+    "nom": "eislaufen",
+    "accroche": "auf dem eis _kein blick_ aufs _handy_",
+    "colonne": [
+     "gleichgewicht braucht deine ganze aufmerksamkeit, und jede runde ohne sturz ist ein kleiner _sieg_"
+    ],
+    "chute": "die meisten eisbahnen verleihen schlittschuhe"
+   },
+   "el": {
+    "nom": "πατινάζ στον πάγο",
+    "accroche": "δεν κοιτάς το κινητό _πάνω στον πάγο_",
+    "colonne": [
+     "η ισορροπία θέλει όλη σου την προσοχή, και κάθε γύρος όρθια είναι μια μικρή _νίκη_"
+    ],
+    "chute": "τα περισσότερα παγοδρόμια νοικιάζουν πατίνια"
+   },
+   "es-419": {
+    "nom": "patinar sobre hielo",
+    "accroche": "no puedes ver el celular _en el hielo_",
+    "colonne": [
+     "el equilibrio pide toda tu atención, y cada vuelta sin caerte es una pequeña _victoria_"
+    ],
+    "chute": "casi todas las pistas rentan patines por hora"
+   },
+   "fr": {
+    "nom": "le patin à glace",
+    "accroche": "impossible de regarder ton téléphone _sur la glace_",
+    "colonne": [
+     "l'équilibre demande toute ton attention, et chaque tour sans tomber est une petite _victoire_"
+    ],
+    "chute": "la plupart des patinoires louent des patins à l'heure"
+   },
+   "hu": {
+    "nom": "korcsolyázás",
+    "accroche": "a _jégen_ nem tudod _nyomkodni_ a telefont",
+    "colonne": [
+     "az egyensúly minden figyelmedet leköti, és minden kör, amit állva teszel meg, egy kis _győzelem_"
+    ],
+    "chute": "a legtöbb pályán óradíjért bérelhetsz korit"
+   },
+   "it": {
+    "nom": "pattinare sul ghiaccio",
+    "accroche": "non puoi guardare il telefono _sul ghiaccio_",
+    "colonne": [
+     "l'equilibrio chiede tutta la tua attenzione, e ogni giro in piedi è una piccola _vittoria_"
+    ],
+    "chute": "quasi tutte le piste noleggiano i pattini a ore"
+   },
+   "pt-BR": {
+    "nom": "patinação no gelo",
+    "accroche": "no gelo você _não consegue_ olhar o _celular_",
+    "colonne": [
+     "o equilíbrio exige toda a sua atenção, e cada volta sem cair é uma pequena _vitória_ pro cérebro"
+    ],
+    "chute": "a maioria das pistas aluga patins por hora"
+   },
+   "sr": {
+    "nom": "klizanje",
+    "accroche": "na _ledu_ ne možeš da _gledaš telefon_",
+    "colonne": [
+     "ravnoteža traži svu tvoju pažnju, a svaki krug na nogama je mala _pobeda_ za mozak"
+    ],
+    "chute": "većina klizališta iznajmljuje klizaljke na sat"
+   },
+   "cs": {
+    "nom": "bruslení",
+    "accroche": "na ledě se do telefonu _nepodíváš_",
+    "colonne": [
+     "rovnováha chce celou tvou pozornost a každé kolo bez pádu je pro mozek malá _výhra_"
+    ],
+    "chute": "většina kluzišť půjčuje brusle na hodinu"
+   },
+   "lv": {
+    "nom": "slidošana",
+    "accroche": "uz ledus telefonā _nevari_ skatīties",
+    "colonne": [
+     "līdzsvars prasa visu uzmanību, un katrs aplis bez kritiena ir maza _uzvara_ smadzenēm"
+    ],
+    "chute": "lielākā daļa slidotavu iznomā slidas uz stundu"
+   },
+   "tr": {
+    "nom": "buz pateni",
+    "accroche": "buzda telefonuna _bakamazsın_",
+    "colonne": [
+     "denge tüm dikkatini ister, düşmeden attığın her tur beynin için küçük bir _zafer_"
+    ],
+    "chute": "çoğu pist saatlik paten kiralar"
+   }
+  }
+ ]
+}

@@ -19,6 +19,7 @@ import {
   Siren,
   type LucideIcon,
   Gift,
+  Landmark,
   GitBranch,
   Images,
   Languages,
@@ -41,7 +42,6 @@ import {
   UserPlus,
   Briefcase,
   Wallet,
-  Landmark,
   Globe2,
   LifeBuoy,
 } from "lucide-react";
@@ -62,10 +62,10 @@ const ICONES_MENU: Record<EntreeMenuAuto, LucideIcon> = {
   problemes: Siren,
   posteurs: Users,
   ruul: UserPlus,
+  mellow: Landmark,
   upwork: Briefcase,
   decisions: Gavel,
   paie: Wallet,
-  paie_ruul: Landmark,
   rapport_kills: ClipboardCheck,
   support: LifeBuoy,
   reglages: SlidersHorizontal,
@@ -177,6 +177,12 @@ export function AdminLayout() {
               icon: Film,
               description: t("navDesc.motion"),
             },
+            {
+              to: "/admin/videos",
+              label: t("nav.videos"),
+              icon: Film,
+              description: t("navDesc.videos"),
+            },
           ],
         },
         // BLEO (docs/bleo.md) : la nouvelle distribution, à blanc. Admin seulement.
@@ -184,6 +190,7 @@ export function AdminLayout() {
           title: t("navSection.bleo"),
           items: [
             { to: "/admin/bleo", label: t("nav.bleo"), icon: Radar, description: t("navDesc.bleo") },
+            { to: "/admin/bleo/tableau", label: t("nav.bleoTableau"), icon: Gauge, description: t("navDesc.bleoTableau") },
             { to: "/admin/bleo/plan", label: t("nav.bleoPlan"), icon: Shuffle, description: t("navDesc.bleoPlan") },
             {
               to: "/admin/bleo/familles",
@@ -192,12 +199,14 @@ export function AdminLayout() {
               description: t("navDesc.bleoFamilles"),
               end: false,
             },
-            // Pods (avec la boîte des podz en bas) et Allocation : déplacées ici telles quelles.
+            // Podz (liste, validation, chiffres avec la boîte BLEO) et Allocation.
             {
               to: "/admin/pods",
               label: t("nav.pods"),
               icon: Boxes,
               description: t("navDesc.pods"),
+              // La fiche d'un podz (/admin/pods/<slug>) garde l'entrée allumée.
+              end: false,
             },
             {
               to: "/admin/repartition",

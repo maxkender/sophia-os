@@ -1,0 +1,340 @@
+{
+ "id": "bn-026",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7706497431722151175",
+  "vues": 101400,
+  "publie_le": "2026-11-10",
+  "accroche": "How To Become Extremely Attractive."
+ },
+ "titre": {
+  "en": "how to become attractive for free",
+  "de": "wie du kostenlos attraktiv wirst",
+  "es-419": "cómo volverte atractivo gratis",
+  "it": "come diventare attraente gratis",
+  "pl": "jak stać się atrakcyjnym za darmo",
+  "tr": "nasıl ücretsiz çekici olunur",
+  "hu": "hogyan legyél vonzó ingyen",
+  "el": "πώς να γίνεις ελκυστικός δωρεάν",
+  "ro": "cum să devii atrăgător gratis",
+  "sr": "kako da postaneš privlačan besplatno"
+ },
+ "legendes": {
+  "en": "costs nothing #glowup #tipsformen #attractive #selfimprovement #running",
+  "de": "kostet nichts #glowup #tipsformen #attractive #selfimprovement #running",
+  "es-419": "no cuesta nada #glowup #tipsformen #attractive #selfimprovement #running",
+  "it": "non costa niente #glowup #tipsformen #attractive #selfimprovement #running",
+  "pl": "nic nie kosztuje #glowup #tipsformen #attractive #selfimprovement #running",
+  "tr": "hiçbir şeye mal olmaz #glowup #tipsformen #attractive #selfimprovement #running",
+  "hu": "semmibe sem kerül #glowup #tipsformen #attractive #selfimprovement #running",
+  "el": "δεν κοστίζει τίποτα #glowup #tipsformen #attractive #selfimprovement #running",
+  "ro": "nu costă nimic #glowup #tipsformen #attractive #selfimprovement #running",
+  "sr": "ne košta ništa #glowup #tipsformen #attractive #selfimprovement #running"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/originalton-7204936507338001158"
+ },
+ "notes": "Full test (boîte vide). Famille « How To Become Extremely Attractive. » de @built.not.born61 (101.4 k vues, 2026-11-10), même gabarit. En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V2, objet boite-repas, logo de Calyra), le reste ne change pas ; déposé sous bn-026-c.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-26.png",
+   "en": {
+    "titre": "HOW TO BECOME\nATTRACTIVE\nFOR FREE."
+   },
+   "de": {
+    "titre": "WIE DU\nKOSTENLOS\nATTRAKTIV WIRST."
+   },
+   "es-419": {
+    "titre": "CÓMO VOLVERTE\nATRACTIVO\nGRATIS."
+   },
+   "it": {
+    "titre": "COME DIVENTARE\nATTRAENTE\nGRATIS."
+   },
+   "pl": {
+    "titre": "JAK STAĆ SIĘ\nATRAKCYJNYM\nZA DARMO."
+   },
+   "tr": {
+    "titre": "NASIL ÜCRETSİZ\nÇEKİCİ\nOLUNUR."
+   },
+   "hu": {
+    "titre": "HOGYAN LEGYÉL\nVONZÓ\nINGYEN."
+   },
+   "el": {
+    "titre": "ΠΩΣ ΝΑ ΓΙΝΕΙΣ\nΕΛΚΥΣΤΙΚΟΣ\nΔΩΡΕΑΝ."
+   },
+   "ro": {
+    "titre": "CUM SĂ DEVII\nATRĂGĂTOR\nGRATIS."
+   },
+   "sr": {
+    "titre": "KAKO DA POSTANEŠ\nPRIVLAČAN\nBESPLATNO."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/masque.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "1. Sleep seven to nine hours",
+    "texte": "Tired eyes and dull skin are hard to hide. Sleep is the cheapest fix there is."
+   },
+   "de": {
+    "titre": "1. Schlaf sieben bis neun Stunden",
+    "texte": "Müde Augen und fahle Haut lassen sich schwer verstecken. Schlaf ist die günstigste Lösung, die es gibt."
+   },
+   "es-419": {
+    "titre": "1. Duerme de siete a nueve horas",
+    "texte": "Los ojos cansados y la piel apagada son difíciles de esconder. Dormir es lo más barato que hay."
+   },
+   "it": {
+    "titre": "1. Dormi dalle sette alle nove ore",
+    "texte": "Occhi stanchi e pelle spenta sono difficili da nascondere. Il sonno è il rimedio più economico che ci sia."
+   },
+   "pl": {
+    "titre": "1. Śpij od siedmiu do dziewięciu godzin",
+    "texte": "Zmęczonych oczu i szarej skóry nie ukryjesz. Sen to najtańsze rozwiązanie."
+   },
+   "tr": {
+    "titre": "1. Yedi ila dokuz saat uyu",
+    "texte": "Yorgun gözleri ve donuk cildi saklamak zordur. Uyku en ucuz çözümdür."
+   },
+   "hu": {
+    "titre": "1. Aludj hét-kilenc órát",
+    "texte": "A fáradt szemet és a fakó bőrt nehéz elrejteni. Az alvás a legolcsóbb megoldás."
+   },
+   "el": {
+    "titre": "1. Κοιμήσου 7 με 9 ώρες",
+    "texte": "Τα κουρασμένα μάτια και το θαμπό δέρμα δεν κρύβονται. Ο ύπνος είναι η πιο φθηνή λύση."
+   },
+   "ro": {
+    "titre": "1. Dormi șapte până la nouă ore",
+    "texte": "Ochii obosiți și pielea ternă se ascund greu. Somnul e cea mai ieftină soluție."
+   },
+   "sr": {
+    "titre": "1. Spavaj sedam do devet sati",
+    "texte": "Umorne oči i bledu kožu je teško sakriti. San je najjeftinije rešenje."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/brosse.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "2. Brush twice, floss once",
+    "texte": "Every day. A clean smile costs nothing and people notice it."
+   },
+   "de": {
+    "titre": "2. Zweimal putzen, einmal Zahnseide",
+    "texte": "Jeden Tag. Ein sauberes Lächeln kostet nichts und fällt auf."
+   },
+   "es-419": {
+    "titre": "2. Cepíllate dos veces, hilo una",
+    "texte": "Todos los días. Una sonrisa limpia no cuesta nada y la gente la nota."
+   },
+   "it": {
+    "titre": "2. Lavati i denti due volte, filo una",
+    "texte": "Ogni giorno. Un sorriso pulito non costa niente e si nota."
+   },
+   "pl": {
+    "titre": "2. Myj zęby dwa razy, nitkuj raz",
+    "texte": "Codziennie. Czysty uśmiech nic nie kosztuje, a ludzie go zauważają."
+   },
+   "tr": {
+    "titre": "2. İki kez fırçala, bir kez diş ipi",
+    "texte": "Her gün. Temiz bir gülüş bedavadır ve insanlar fark eder."
+   },
+   "hu": {
+    "titre": "2. Kétszer fogmosás, egyszer fogselyem",
+    "texte": "Minden nap. Egy tiszta mosoly semmibe sem kerül, és feltűnik."
+   },
+   "el": {
+    "titre": "2. Δύο φορές βούρτσα, μία οδοντικό νήμα",
+    "texte": "Κάθε μέρα. Ένα καθαρό χαμόγελο δεν κοστίζει τίποτα και φαίνεται."
+   },
+   "ro": {
+    "titre": "2. Spală-te pe dinți de două ori, ață o dată",
+    "texte": "În fiecare zi. Un zâmbet curat nu costă nimic și se observă."
+   },
+   "sr": {
+    "titre": "2. Peri zube dvaput, konac jednom",
+    "texte": "Svaki dan. Čist osmeh ne košta ništa, a ljudi ga primete."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
+   "mode": "objet",
+   "taille": 480,
+   "en": {
+    "titre": "3. Meal prep your lunches",
+    "texte": "Cook chicken, rice and veggies for three days. Snap one box on the Calyra app to see its calories and macros."
+   },
+   "de": {
+    "titre": "3. Bereite dein Mittagessen vor",
+    "texte": "Koch Hähnchen, Reis und Gemüse für drei Tage. Ein Foto einer Box in der Calyra-App zeigt Kalorien und Makros."
+   },
+   "es-419": {
+    "titre": "3. Prepara tus comidas",
+    "texte": "Cocina pollo, arroz y verduras para tres días. Toma una foto de un táper en la app Calyra y ve sus calorías y macros."
+   },
+   "it": {
+    "titre": "3. Prepara i pranzi in anticipo",
+    "texte": "Cucina pollo, riso e verdure per tre giorni. Fotografa una vaschetta con l'app Calyra e vedi calorie e macro."
+   },
+   "pl": {
+    "titre": "3. Przygotuj obiady z góry",
+    "texte": "Ugotuj kurczaka, ryż i warzywa na trzy dni. Zdjęcie jednego pudełka w aplikacji Calyra pokaże kalorie i makro."
+   },
+   "tr": {
+    "titre": "3. Öğle yemeklerini hazırla",
+    "texte": "Üç günlük tavuk, pirinç ve sebze pişir. Bir kutunun fotoğrafını Calyra uygulamasında çek, kalorisini ve makrolarını gör."
+   },
+   "hu": {
+    "titre": "3. Készítsd elő az ebédeid",
+    "texte": "Főzz csirkét, rizst és zöldséget három napra. Egy doboz fotója a Calyra alkalmazásban megmutatja a kalóriát és a makrókat."
+   },
+   "el": {
+    "titre": "3. Ετοίμασε τα γεύματά σου",
+    "texte": "Μαγείρεψε κοτόπουλο, ρύζι και λαχανικά για τρεις μέρες. Μια φωτογραφία ενός δοχείου στην εφαρμογή Calyra δείχνει θερμίδες και μακρο."
+   },
+   "ro": {
+    "titre": "3. Pregătește-ți prânzurile",
+    "texte": "Gătește pui, orez și legume pentru trei zile. O poză cu o caserolă în aplicația Calyra îți arată caloriile și macro."
+   },
+   "sr": {
+    "titre": "3. Pripremi ručkove unapred",
+    "texte": "Skuvaj piletinu, pirinač i povrće za tri dana. Fotografija jedne kutije u aplikaciji Calyra pokazuje kalorije i makroe."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/pince.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "4. Clean up your eyebrows",
+    "texte": "Pluck the few stray hairs between them. Your face looks cleaner right away."
+   },
+   "de": {
+    "titre": "4. Räum deine Augenbrauen auf",
+    "texte": "Zupf die paar losen Haare dazwischen. Dein Gesicht wirkt sofort gepflegter."
+   },
+   "es-419": {
+    "titre": "4. Arregla tus cejas",
+    "texte": "Quita los pelitos sueltos entre las cejas. Tu cara se ve más limpia al instante."
+   },
+   "it": {
+    "titre": "4. Sistema le sopracciglia",
+    "texte": "Togli i pochi peli sparsi in mezzo. Il viso sembra subito più curato."
+   },
+   "pl": {
+    "titre": "4. Ogarnij brwi",
+    "texte": "Wyskub kilka zbłąkanych włosków między nimi. Twarz od razu wygląda schludniej."
+   },
+   "tr": {
+    "titre": "4. Kaşlarını düzelt",
+    "texte": "Aradaki birkaç dağınık kılı al. Yüzün hemen daha temiz görünür."
+   },
+   "hu": {
+    "titre": "4. Rendezd a szemöldököd",
+    "texte": "Szedd ki a köztük lévő pár kósza szálat. Az arcod rögtön ápoltabb lesz."
+   },
+   "el": {
+    "titre": "4. Φτιάξε τα φρύδια σου",
+    "texte": "Βγάλε τις λίγες τρίχες ανάμεσά τους. Το πρόσωπο δείχνει αμέσως πιο περιποιημένο."
+   },
+   "ro": {
+    "titre": "4. Aranjează-ți sprâncenele",
+    "texte": "Scoate cele câteva fire rătăcite dintre ele. Fața arată imediat mai îngrijită."
+   },
+   "sr": {
+    "titre": "4. Sredi obrve",
+    "texte": "Počupaj par zalutalih dlačica između njih. Lice odmah izgleda urednije."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/canette.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "5. Skip sugary drinks",
+    "texte": "Soda adds a lot of sugar fast. Switch to water or sparkling water."
+   },
+   "de": {
+    "titre": "5. Lass süße Getränke weg",
+    "texte": "Limo liefert schnell viel Zucker. Steig auf Wasser oder Sprudel um."
+   },
+   "es-419": {
+    "titre": "5. Deja las bebidas azucaradas",
+    "texte": "El refresco mete mucha azúcar muy rápido. Cámbialo por agua natural o mineral."
+   },
+   "it": {
+    "titre": "5. Niente bibite zuccherate",
+    "texte": "Le bibite gassate danno tanto zucchero in poco tempo. Passa all'acqua, naturale o frizzante."
+   },
+   "pl": {
+    "titre": "5. Odpuść słodzone napoje",
+    "texte": "Napoje gazowane szybko dostarczają dużo cukru. Przejdź na wodę, zwykłą lub gazowaną."
+   },
+   "tr": {
+    "titre": "5. Şekerli içecekleri bırak",
+    "texte": "Gazlı içecekler hızla çok şeker verir. Suya ya da maden suyuna geç."
+   },
+   "hu": {
+    "titre": "5. Hagyd el a cukros italokat",
+    "texte": "Az üdítő gyorsan sok cukrot ad. Válts vízre vagy szódára."
+   },
+   "el": {
+    "titre": "5. Κόψε τα ζαχαρούχα ποτά",
+    "texte": "Τα αναψυκτικά δίνουν πολλή ζάχαρη γρήγορα. Πέρνα σε νερό ή ανθρακούχο."
+   },
+   "ro": {
+    "titre": "5. Renunță la băuturile cu zahăr",
+    "texte": "Sucurile aduc mult zahăr foarte repede. Treci pe apă plată sau minerală."
+   },
+   "sr": {
+    "titre": "5. Izbaci zaslađena pića",
+    "texte": "Gazirani sokovi brzo unose puno šećera. Pređi na vodu, običnu ili mineralnu."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-4.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

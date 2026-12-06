@@ -2,11 +2,14 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import * as React from "react";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import { changerPaysParrainage, inviterAmi, lireMonParrainage, lirePaysParrainage, lireSuiviParrainage, nomPays } from "./api";
 import { BlocParrainer } from "./BlocParrainer";
 import { PaysParrainage } from "./PaysParrainage";
 import { lireMonEmailRuul } from "@/features/ruul/api";
+import { useMonMellow } from "@/features/mellow/setup";
 import { LANGUE_PAR_PAYS } from "../../../supabase/functions/_shared/hub_posteurs";
 
 /** Le bloc « Refer a friend » du dashboard (seulement quand le parrainage par email est ouvert). */
@@ -15,6 +18,8 @@ export function ParrainerDashboard() {
   const q = useQuery({ queryKey: ["mon-parrainage"], queryFn: lireMonParrainage, staleTime: 60_000 });
   // 0592 : un parrain payé par Ruul : son bonus part avec sa paie Ruul (aucun texte Upwork).
   const ruul = useQuery({ queryKey: ["ruul-mon-email"], queryFn: lireMonEmailRuul, staleTime: 5 * 60_000 });
+  // 03/12 : payé par Mellow : son bonus part avec son paiement Mellow du lundi.
+  const mellow = useMonMellow();
   if (!q.data?.actif) return null;
   const pays = q.data.pays
     .map((p) => ({ code: p.code, nom: nomPays(p.code), ouvert: p.ouvert }))
@@ -26,6 +31,7 @@ export function ParrainerDashboard() {
       filleuls={filleuls}
       ceMois={q.data.ce_mois}
       ruul={Boolean(ruul.data?.ruul)}
+      mellow={mellow.data?.canal === "mellow"}
       envoyer={async (f) => {
         const r = await inviterAmi(f);
         await qc.invalidateQueries({ queryKey: ["mon-parrainage"] });
@@ -43,7 +49,7 @@ export function ReglagesPaysParrainage() {
     mutationFn: (v: { pays: string; champ: "envoi_auto" | "recrutement_ouvert"; valeur: boolean }) => changerPaysParrainage(v.pays, v.champ, v.valeur),
     onSettled: () => qc.invalidateQueries({ queryKey: ["parrainage-pays"] }),
   });
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const lignes = q.data.map((l) => ({ ...l, tarif: l.tarif === null ? null : Number(l.tarif), nom: nomPays(l.pays, "fr"), langue: LANGUE_PAR_PAYS[l.pays] ?? "en" }));
   return <PaysParrainage lignes={lignes} changer={(pays, champ, valeur) => changer.mutate({ pays, champ, valeur })} />;
@@ -53,8 +59,8 @@ export function ReglagesPaysParrainage() {
 export function SuiviParrainage() {
   const q = useQuery({ queryKey: ["parrainage-suivi"], queryFn: lireSuiviParrainage, refetchInterval: 600_000 });
   const [pays, setPays] = React.useState("tous");
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
-  if (q.isLoading || !q.data) return <p className="text-sm text-muted-foreground">Chargement…</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
+  if (q.isLoading || !q.data) return <Chargement />;
   const tousPays = [...new Set(q.data.lignes.map((l) => l.pays))].sort();
   const lignes = q.data.lignes.filter((l) => pays === "tous" || l.pays === pays);
   const total = lignes.reduce(
@@ -75,29 +81,29 @@ export function SuiviParrainage() {
         <CardHeader><CardTitle>Par pays et par semaine</CardTitle></CardHeader>
         <CardContent className="overflow-x-auto">
           {lignes.length === 0 ? <p className="text-sm text-muted-foreground">Aucun ami invité pour l'instant.</p> : (
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Semaine", "Pays", "Amis", "Emails envoyés", "Ouverts", "Cliqués", "Candidatures", "Actifs", "Bonus payés", "Coût / recrue"].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  {["Semaine", "Pays", "Amis", "Emails envoyés", "Ouverts", "Cliqués", "Candidatures", "Actifs", "Bonus payés", "Coût / recrue"].map((h) => <TH key={h}>{h}</TH>)}
+                </TRow>
+              </THead>
+              <TBody>
                 {lignes.map((l) => (
-                  <tr key={`${l.semaine}-${l.pays}`} className="border-b border-border/40">
-                    <td className="py-1.5 pr-3">{l.semaine.slice(8, 10)}/{l.semaine.slice(5, 7)}</td>
-                    <td className="py-1.5 pr-3">{nomPays(l.pays, "fr")}</td>
-                    <td className="py-1.5 pr-3">{l.invites}</td>
-                    <td className="py-1.5 pr-3">{l.emails}</td>
-                    <td className="py-1.5 pr-3">{l.ouverts}</td>
-                    <td className="py-1.5 pr-3">{l.cliques}</td>
-                    <td className="py-1.5 pr-3">{l.candidatures}</td>
-                    <td className="py-1.5 pr-3">{l.actifs}</td>
-                    <td className="py-1.5 pr-3">{l.bonus_payes}</td>
-                    <td className="py-1.5 pr-3">{l.cout_par_recrue !== null ? `${l.cout_par_recrue} $` : "—"}</td>
-                  </tr>
+                  <TRow key={`${l.semaine}-${l.pays}`}>
+                    <TCell>{l.semaine.slice(8, 10)}/{l.semaine.slice(5, 7)}</TCell>
+                    <TCell>{nomPays(l.pays, "fr")}</TCell>
+                    <TCell>{l.invites}</TCell>
+                    <TCell>{l.emails}</TCell>
+                    <TCell>{l.ouverts}</TCell>
+                    <TCell>{l.cliques}</TCell>
+                    <TCell>{l.candidatures}</TCell>
+                    <TCell>{l.actifs}</TCell>
+                    <TCell>{l.bonus_payes}</TCell>
+                    <TCell>{l.cout_par_recrue !== null ? `${l.cout_par_recrue} $` : "—"}</TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
           )}
         </CardContent>
       </Card>

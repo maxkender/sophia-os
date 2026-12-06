@@ -19,11 +19,16 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Le label** : `sagace` (migration 0724), qui sert **Sophia seul**, voie 2 de BLEO (100 % podz). L'OS le range en voie 2 dès le premier remake validé (`voie(labels)` lit la vue `labels_100_podz`) ; avant, `npm run boite` le dit en voie 1, c'est normal. Aucun compte au lancement : il en prend par la règle « démarrage d'un podz » (test sur 4 comptes français) ou par Adrien et Max (Pilotage). `npm run etat` te dit où il en est.
 - **Le rythme** : **au moins 2 livraisons par jour**, toujours dans toutes les langues (demande d'Adrien du 15/11). Dès que les comptes postent, l'OS calcule aussi un rythme (`npm run boite`, ligne « Rythme du jour ») : suis **le plus haut des deux**. Sans compte, rien n'est diffusé : tes remakes attendent dans la réserve.
 - **La session de coordination BLEO** (« coordination mise en place BLEO ») : ses messages sont une source de vérité pour toi (confirmé par Adrien le 15/11). Applique ses demandes sur le podz, et reporte-les ici quand elles changent une règle.
-- **En 8 langues : fr, en, de, it, pt-BR, tr, ro, cs** (décision d'Adrien du 15/11, puis le turc, le roumain et le tchèque le soir même par la session BLEO ; `LANGUES` dans `atelier/api.ts`, ta déclaration à l'OS). Un deck par langue dans **chaque** livraison : `npm run livrer` livre toutes les langues de `LANGUES`, que le label y ait déjà un compte ou pas.
-	- **Les comptes** : un par langue, arthur.leader648 (fr), owen.leader112 (en), moritz.antrieb19 (de), lorenzo.leader278 (it), rafael.constancia383 (pt-BR) : ils rejoignent le label quand **chaque langue a au moins 4 contenus validés**. kerem.zihniyet7342 (tr), sofia.citeste243 (ro) et karolina.moudrost792 (cs) postent dès le 16/11, 2 posts par jour chacun.
-	- **Les polices** sont complètes (Anton et Inter Medium, remplacées le 15/11) : ğ ş İ ı, ș ț ă, ě š č ř ž ů passent. Écris les titres **déjà en capitales**, avec le bon İ turc (« BİLGİ », pas « BILGI »).
+- **En 21 langues : fr, en, de, it, pt-BR, tr, ro, cs, hu, el, sr, es, es-419, pl, sk, hr, sv, lv, bg, fi, lt** (décision d'Adrien du 15/11, le turc, le roumain et le tchèque le soir même par la session BLEO, puis le hongrois, le grec et le serbe ouverts par la soupape le 22/11, puis l'espagnol d'Espagne et d'Amérique latine, le polonais, le slovaque, le croate, le suédois et le letton par le chef des podz, sur ordre d'Adrien, le 27/11, puis le bulgare, le finnois et le lituanien ouverts par les paliers de l'OS le 30/11 : un compte par langue au plus, tu n'en demandes pas d'autres ; `LANGUES` dans `atelier/api.ts`, ta déclaration à l'OS). Un deck par langue dans **chaque** livraison : `npm run livrer` livre toutes les langues de `LANGUES`, que le label y ait déjà un compte ou pas.
+	- **Les comptes** : un par langue, arthur.leader648 (fr), owen.leader112 (en), moritz.antrieb19 (de), lorenzo.leader278 (it), rafael.constancia383 (pt-BR) : ils rejoignent le label quand **chaque langue a au moins 4 contenus validés**. kerem.zihniyet7342 (tr), sofia.citeste243 (ro) et karolina.moudrost792 (cs) postent dès le 16/11, 2 posts par jour chacun ; emilija.uci875 (sr) dès le 23/11. `npm run boite` dit les comptes de chaque langue.
+	- **Les polices** sont complètes (Anton et Inter Medium, remplacées le 15/11) : ğ ş İ ı, ș ț ă, ě š č ř ž ů, ő ű, ñ, ą ę ł ń ś ź ż, ľ ĺ ŕ ô ä, đ ć, å ö, ā ē ī ū ķ ļ ņ ģ passent. Écris les titres **déjà en capitales**, avec le bon İ turc (« BİLGİ », pas « BILGI »).
+	- **Le grec** : Anton n'a pas le grec, l'atelier prend Fira Sans Extra Condensed Black pour tous les titres d'un deck `el` (tout seul, selon la langue). Titres en capitales **sans accents** (« ΔΕΞΙΟΤΗΤΕΣ », pas « ΔΕΞΙΌΤΗΤΕΣ »), comme l'écrivent les Grecs ; la ligne du temps garde ses accents en minuscules.
+	- **Le serbe** s'écrit **en latin** (l'usage de TikTok en Serbie), en ekavien (jamais en ijekavien) : du serbe (« vreme », « pre »), pas du croate ni du bosnien (« vrijeme », « prije ») ; prends des chaînes serbes. YouTube répond en cyrillique : `npm run youtube --langue sr` translittère vues et dates.
+	- **es et es-419** : deux decks distincts. `es` en espagnol d'Espagne (« tú », « móvil », « vosotros ») avec des chaînes espagnoles ; `es-419` en espagnol d'Amérique latine (« ustedes », « celular »), chaînes mexicaines, argentines, colombiennes… Pas la même vidéo dans les deux quand une aussi bonne existe.
+	- **Le bulgare** : Anton n'a pas le cyrillique, l'atelier prend Fira Sans Extra Condensed Black pour les titres d'un deck `bg` (comme le grec), en capitales. Des chaînes bulgares.
+	- **Le croate** s'écrit en ijekavien (« vrijeme », « prije », « općenito ») avec des chaînes croates : jamais du serbe. **Le slovaque** n'est pas du tchèque (« ako », « prehľad ») : des chaînes slovaques ; une chaîne tchèque seulement s'il n'y a rien de sérieux en slovaque, et alors dans le titre natif de la chaîne. **Le suédois** et **le letton** ont peu de vidéos : prends la plus sérieuse en langue native, même à quelques milliers de vues.
 	- **Les textes** : l'accroche gardée mot pour mot en français, puis traduite comme un natif l'écrirait (pas mot à mot), même nombre de lignes et même couleurs sur la couverture, `cap` ajustés pour que les lignes tiennent. Les titres d'étape, le temps et la carte Sophia sont traduits de même.
-	- **Les vidéos YouTube** : **une vraie vidéo native par langue** (une chaîne de cette langue, titre natif), jamais une vidéo doublée ou au titre traduit par la chaîne (« Comment gérer votre argent comme le top 1 % » de Mark Tilbury : non). `npm run youtube -- "…" --langue de` cherche dans la langue (YouTube de la région : en/US, de/DE, it/IT, pt-BR/BR, tr/TR, ro/RO, cs/CZ) et `--id <id> --langue de` écrit le bloc `video` au format de l'appli dans cette langue.
+	- **Les vidéos YouTube** : **une vraie vidéo native par langue** (une chaîne de cette langue, titre natif), jamais une vidéo doublée ou au titre traduit par la chaîne (« Comment gérer votre argent comme le top 1 % » de Mark Tilbury : non). `npm run youtube -- "…" --langue de` cherche dans la langue (YouTube de la région : en/US, de/DE, it/IT, pt-BR/BR, tr/TR, ro/RO, cs/CZ, hu/HU, el/GR, sr/RS, es/ES, es-419/MX, pl/PL, sk/SK, hr/HR, sv/SE, lv/LV, bg/BG, fi/FI, lt/LT ; vues et dates au format de l'appli dans chaque langue) et `--id <id> --langue de` écrit le bloc `video` au format de l'appli dans cette langue.
 - **Parfait ou rien**. Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
 
 ## Les règles d'un remake
@@ -64,6 +69,34 @@ rejette est validée toute seule 5 h après son dépôt.
 		| `cta C` | « kaydırmak yerine » / « açtığım şey. » | « ce deschid » / « în loc să dau scroll. » | « co otevírám » / « místo scrollování. » |
 		| temps | « günde 5 dk » | « 5 min pe zi » | « 5 min denně » |
 		| titre (ex.) | « GENEL KÜLTÜR / EDİN » | « SĂ AI / CULTURĂ GENERALĂ » | « MÍT / VŠEOBECNÝ PŘEHLED » |
+		| | hu | el | sr |
+		| --- | --- | --- | --- |
+		| `cta A` | « rövid leckék, valódi » / « tanárok tollából. » | « σύντομα μαθήματα » / « από αληθινούς καθηγητές. » | « kratke lekcije koje pišu » / « pravi profesori. » |
+		| `cta B` | « tanulj valami újat » / « minden nap. » | « μάθε κάτι καινούργιο » / « κάθε μέρα. » | « nauči nešto novo » / « svaki dan. » |
+		| `cta C` | « ezt nyitom meg » / « görgetés helyett. » | « αυτό ανοίγω » / « αντί να σκρολάρω. » | « ovo otvaram » / « umesto skrolovanja. » |
+		| temps | « napi 5 perc » | « 5 λεπτά τη μέρα » | « 5 min dnevno » |
+		| titre (ex.) | « LEGYEN / ÁLTALÁNOS MŰVELTSÉGED » | « ΑΠΟΚΤΗΣΕ / ΓΕΝΙΚΗ ΜΟΡΦΩΣΗ » | « IMATI / OPŠTU KULTURU » |
+		| | es | es-419 | pl |
+		| --- | --- | --- | --- |
+		| `cta A` | « cursos cortos escritos » / « por profesores de verdad. » | « clases cortas escritas » / « por profesores de verdad. » | « krótkie lekcje od » / « prawdziwych nauczycieli. » |
+		| `cta B` | « aprende algo nuevo » / « cada día. » | « aprende algo nuevo » / « todos los días. » | « naucz się czegoś » / « nowego każdego dnia. » |
+		| `cta C` | « lo que abro » / « en vez de hacer scroll. » | « lo que abro » / « en lugar de hacer scroll. » | « to otwieram » / « zamiast scrollować. » |
+		| temps | « 5 min al día » | « 5 min al día » | « 5 min dziennie » |
+		| titre (ex.) | « TENER / CULTURA GENERAL » | « TENER / CULTURA GENERAL » | « MIEĆ / WIEDZĘ OGÓLNĄ » |
+		| | sk | hr | sv | lv |
+		| --- | --- | --- | --- | --- |
+		| `cta A` | « krátke lekcie od » / « skutočných učiteľov. » | « kratke lekcije koje pišu » / « pravi profesori. » | « korta lektioner skrivna » / « av riktiga lärare. » | « īsas nodarbības, ko raksta » / « īsti skolotāji. » |
+		| `cta B` | « nauč sa každý deň » / « niečo nové. » | « nauči nešto novo » / « svaki dan. » | « lär dig något nytt » / « varje dag. » | « uzzini ko jaunu » / « katru dienu. » |
+		| `cta C` | « toto otváram » / « namiesto scrollovania. » | « ovo otvaram » / « umjesto skrolanja. » | « det jag öppnar » / « i stället för att scrolla. » | « to es atveru » / « ritināšanas vietā. » |
+		| temps | « 5 min denne » | « 5 min dnevno » | « 5 min om dagen » | « 5 min dienā » |
+		| titre (ex.) | « MAŤ / VŠEOBECNÝ PREHĽAD » | « IMATI / OPĆU KULTURU » | « FÅ BRED / ALLMÄNBILDNING » | « PAPLAŠINĀT / REDZESLOKU » |
+		| | bg | fi | lt |
+		| --- | --- | --- | --- |
+		| `cta A` | « кратки уроци, написани » / « от истински учители. » | « lyhyitä oppitunteja » / « oikeilta opettajilta. » | « trumpos pamokos, kurias » / « rašo tikri mokytojai. » |
+		| `cta B` | « научи нещо ново » / « всеки ден. » | « opi jotain uutta » / « joka päivä. » | « išmok ką nors naujo » / « kiekvieną dieną. » |
+		| `cta C` | « това отварям » / « вместо да скролвам. » | « tämän avaan » / « selaamisen sijaan. » | « tai atidarau » / « vietoj begalinio naršymo. » |
+		| temps | « 5 мин на ден » | « 5 min päivässä » | « 5 min per dieną » |
+		| titre (ex.) | « ДА ИМАШ / ОБЩА КУЛТУРА » | « SIVISTÄ / ITSEÄSI » | « PLĖSTI / AKIRATĮ » |
 	- Jamais une formule de pub (prompt `placement_sophia`) : ni « télécharge », ni « essaie », ni « lien en bio », ni « gratuit », ni « la meilleure appli ».
 - **Aucune appli concurrente** dans un deck : ni de Sophia (Kaja, Fathomly, Duolingo, Brilliant, Elevate, Imprint, Headway, Blinkist…), ni d'appli de temps d'écran (Opal, one sec, ScreenZen…). Ses « e-books » non plus.
 - **Les faits sont vrais** : un temps d'apprentissage réaliste, une vidéo qui tient sa promesse, rien sur Sophia qu'on ne sache vrai.
@@ -93,18 +126,23 @@ Lance `npm install` une fois par session. `livrer`, `etat` et `boite` demandent 
 | `npm run etat` | Montre les comptes du label, la file, le rang, puis les vues et le r de chaque remake en ligne. |
 | `npm run boite` | La journée BLEO (`pods/ROUTINE.md` §5) : le rythme, les full tests du jour, puis les familles gagnantes à décliner, dans l'ordre, avec le parent (`sg-001`) et son `parent_contenu_id`. |
 
+**Un post neuf en 21 langues pèse plus de 40 Mo** : la fonction `pods` répond HTTP 546. Livre-le en deux temps, dans la même livraison :
+`npm run livrer -- <id> --langues fr,en,de,it,pt-BR,tr,ro,cs,hu,el,sr`, puis `npm run livrer -- <id> --langues es,es-419,pl,sk,hr,sv,lv,bg,fi,lt --complement` (l'OS ajoute ces decks à la livraison du jour). Un 546 ou un 520 isolé : relance après une minute. Si le 546 revient à chaque essai (images lourdes), coupe en trois : `--langues fr,en,de,it,pt-BR,tr`, puis deux `--complement` de 7 et 8 langues.
+
+**L'ordre de dépôt du jour** : les déclinaisons d'abord, puis les full tests et les rattrapages. Le guichet refuse une déclinaison dont l'accroche ressemble à une livraison déjà déposée ce jour-là (`accroche_voisine`, par exemple « … pour avoir réponse à tout » après « … pour avoir la main verte ») : reformule alors l'accroche fr (titre, légende, couverture) et relivre.
+
 Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'outil Read, avant de livrer. Pour la couverture, mets la tienne à côté de la sienne : mêmes lignes, mêmes tailles, même place.
 
 ## Écrire un remake (`posts/<id>.json`)
 
 `posts/sg-001.json` (son post à 482 k) est l'exemple complet. Les ids : `sg-001`, `sg-002`…
 - `source` : le post refait (url, vues, date, accroche).
-- `titre` : l'accroche par langue (`fr`, `en`, `de`, `it`, `pt-BR`, `tr`, `ro`, `cs`), lue par l'OS comme le hook.
-- `legendes` : par langue, l'accroche et 3 hashtags de la langue (fr : `#apprendresurtiktok #learnontiktok #developpementpersonnel` ; en : `#learnontiktok #selfimprovement #skills` ; de : `#lernenmittiktok #persönlichkeitsentwicklung #skills` ; it : `#imparacontiktok #crescitapersonale #skills` ; pt-BR : `#aprendanotiktok #desenvolvimentopessoal #habilidades` ; tr : `#tiktoktaöğren #kişiselgelişim #beceriler` ; ro : `#invatapetiktok #dezvoltarepersonala #abilitati` ; cs : `#učímesenatiktoku #osobnírozvoj #dovednosti`).
+- `titre` : l'accroche par langue (`fr`, `en`, `de`, `it`, `pt-BR`, `tr`, `ro`, `cs`, `hu`, `el`, `sr`, `es`, `es-419`, `pl`, `sk`, `hr`, `sv`, `lv`), lue par l'OS comme le hook.
+- `legendes` : par langue, l'accroche et 3 hashtags de la langue (fr : `#apprendresurtiktok #learnontiktok #developpementpersonnel` ; en : `#learnontiktok #selfimprovement #skills` ; de : `#lernenmittiktok #persönlichkeitsentwicklung #skills` ; it : `#imparacontiktok #crescitapersonale #skills` ; pt-BR : `#aprendanotiktok #desenvolvimentopessoal #habilidades` ; tr : `#tiktoktaöğren #kişiselgelişim #beceriler` ; ro : `#invatapetiktok #dezvoltarepersonala #abilitati` ; cs : `#učímesenatiktoku #osobnírozvoj #dovednosti` ; hu : `#tanuljtiktokon #önfejlesztés #készségek` ; el : `#μάθεστοtiktok #αυτοβελτίωση #δεξιότητες` ; sr : `#učinatiktoku #samorazvoj #veštine` ; es et es-419 : `#aprendeentiktok #desarrollopersonal #habilidades` ; pl : `#uczsięnatiktoku #rozwójosobisty #umiejętności` ; sk : `#učímesanatiktoku #osobnýrozvoj #zručnosti` ; hr : `#učinatiktoku #osobnirazvoj #vještine` ; sv : `#lärdigpåtiktok #självutveckling #färdigheter` ; lv : `#mācītiestiktokā #pašattīstība #prasmes` ; bg : `#учисвтикток #саморазвитие #умения` ; fi : `#opitiktokissa #itsensäkehittäminen #taidot` ; lt : `#mokykistiktoke #saviugda #įgūdžiai`).
 - `musique` : la sienne (le manifeste la donne).
 - `type_bleo` et `parent_contenu_id` (BLEO, `pods/ROUTINE.md` §5.3 et §5.4) : `"declinaison"` avec l'id complet de la boîte, ou `"full_test"` (une accroche neuve, déposée sans `source`). Absents pour le remake d'un post du compte modèle.
 - `notes` : les vidéos changées, les fautes corrigées, la place et la version (`cta A`…) de l'étape Sophia.
-- `slides` : une entrée par slide, son contenu sous la clé de chaque langue (`fr`, `en`, `de`, `it`, `pt-BR`, `tr`, `ro`, `cs`).
+- `slides` : une entrée par slide, son contenu sous la clé de chaque langue (les 18 de `LANGUES`).
 	- `couverture` : `{ "fr": { "lignes": [{ "t": "COMPÉTENCE", "couleur": "brun", "cap": 144 }, { "t": "À APPRENDRE", "cap": 93 }, …] } }` ; une ligne écrite en simple chaîne est noire, à la taille par défaut.
 	- `etape` : `{ "fr": { "titre": [[{ "t": "GÉRER", "couleur": "#d0a239" }], "SON ARGENT"], "video": { … }, "sous": ["1 heure pour apprendre"] } }`.
 	- l'étape Sophia : `{ "type": "etape", "app": "sophia", "fr": { "titre": ["AVOIR UNE", [{ "t": "CULTURE G", "couleur": "#e07aa6" }]], "carte": { "nom": "SOPHIA", "texte": ["des cours courts écrits", "par de vrais profs."] }, "sous": ["5 min par jour"] } }`.

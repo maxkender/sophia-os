@@ -1,0 +1,539 @@
+{
+ "id": "aw-009",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7695261782952185120",
+  "vues": 155500,
+  "publie_le": "2026-10-11",
+  "accroche": "ces habitudes que j'ai volées aux filles toujours parfaites <3"
+ },
+ "titre": {
+  "en": "habits i stole from girls who glow all winter",
+  "fr": "ce que j'ai piqué aux filles radieuses tout l'hiver",
+  "de": "was ich mir von winter-glow-mädels abgeschaut hab",
+  "it": "abitudini rubate a chi brilla tutto l'inverno",
+  "hu": "ellesett szokások télen is ragyogó lányoktól",
+  "ro": "obiceiuri furate de la fete radiante toată iarna",
+  "el": "όσα έκλεψα από κορίτσια που λάμπουν όλο τον χειμώνα"
+ },
+ "legendes": {
+  "en": "winter girl era ❄️ #wellness #healthyhabits #thatgirl #selfcare #winter",
+  "fr": "ère winter girl ❄️ #wellness #healthyhabits #thatgirl #selfcare #winter",
+  "de": "winter-girl-ära ❄️ #wellness #healthyhabits #thatgirl #selfcare #winter",
+  "it": "era winter girl ❄️ #wellness #healthyhabits #thatgirl #selfcare #winter",
+  "hu": "winter girl éra ❄️ #wellness #healthyhabits #thatgirl #selfcare #winter",
+  "ro": "era winter girl ❄️ #wellness #healthyhabits #thatgirl #selfcare #winter",
+  "el": "εποχή winter girl ❄️ #wellness #healthyhabits #thatgirl #selfcare #winter"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6 (155,5 k à la veille du 23/11, 5,7 k et 4,6 k pour ses reprises), sujet : l'hiver (aw-003 a déjà fait la famille, sur le quotidien). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : quand ralentir ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : lumière du jour et horloge interne (fait établi, sans chiffre). Les autres slides n'avancent aucun chiffre ni promesse. Photos : banque de l'OS ; Atala : 45449141 (forêt enneigée, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V2, photo de repas repas-09.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/hv-couv-a.jpg": "0d4b5e0e-cd59-4931-8c1b-95a93fd0bad3",
+  "images/banque/hv-couv-b.jpg": "40ac5f68-eeb9-41d6-a1ec-c0eba9f39698",
+  "images/banque/hv-the.jpg": "26d975bf-b74e-4dbc-89b5-65bbac420dfd",
+  "images/banque/hv-neige.jpg": "15482c30-2177-46dd-9f14-50fb972119d5",
+  "images/banque/hv-plaid.jpg": "1d887420-4b95-42a8-ae97-d6c6ff02f743",
+  "images/banque/hv-fruits.jpg": "23298434-99aa-461a-bdf7-be5742597790",
+  "images/banque/hv-dimanche.jpg": "06926941-68e5-4cc0-beef-f3b5248cfa5f",
+  "images/banque/repas-09.jpg": "9a40336e-28aa-4a20-93ab-89e0722831e6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/hv-couv-a.jpg",
+    "images/banque/hv-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who glow all winter",
+    "note": "(winter edition)"
+   },
+   "fr": {
+    "titre": "ce que j'ai piqué aux filles radieuses tout l'hiver",
+    "note": "(édition hiver)"
+   },
+   "de": {
+    "titre": "was ich mir von winter-glow-mädels abgeschaut hab",
+    "note": "(winter-edition)"
+   },
+   "it": {
+    "titre": "abitudini rubate a chi brilla tutto l'inverno",
+    "note": "(versione inverno)"
+   },
+   "hu": {
+    "titre": "ellesett szokások télen is ragyogó lányoktól",
+    "note": "(téli kiadás)"
+   },
+   "ro": {
+    "titre": "obiceiuri furate de la fete radiante toată iarna",
+    "note": "(ediția de iarnă)"
+   },
+   "el": {
+    "titre": "όσα έκλεψα από κορίτσια που λάμπουν όλο τον χειμώνα",
+    "note": "(χειμερινή έκδοση)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hv-the.jpg",
+   "en": {
+    "titre": "a hot tea _every afternoon_",
+    "intro": "instead of the _third coffee_",
+    "paragraphes": [
+     "lemon, ginger, cinnamon. warm hands, _calm head_",
+     "a big mug and _5 quiet minutes_"
+    ],
+    "chute": "winter tastes like _this_"
+   },
+   "fr": {
+    "titre": "un thé chaud _chaque aprèm_",
+    "intro": "au lieu du _troisième café_",
+    "paragraphes": [
+     "citron, gingembre, cannelle. mains chaudes, _tête zen_",
+     "un gros mug, _5 minutes au calme_"
+    ],
+    "chute": "l'hiver a _ce goût-là_"
+   },
+   "de": {
+    "titre": "heißer tee _jeden nachmittag_",
+    "intro": "statt _dem dritten kaffee_",
+    "paragraphes": [
+     "zitrone, ingwer, zimt. warme hände, _ruhiger kopf_",
+     "großer becher, _5 ruhige minuten_"
+    ],
+    "chute": "winter schmeckt _so_"
+   },
+   "it": {
+    "titre": "un tè caldo _ogni pomeriggio_",
+    "intro": "al posto del _terzo caffè_",
+    "paragraphes": [
+     "limone, zenzero, cannella. mani calde, _testa calma_",
+     "tazzona e _5 minuti tranquilli_"
+    ],
+    "chute": "l'inverno sa _di questo_"
+   },
+   "hu": {
+    "titre": "forró tea _minden délután_",
+    "intro": "a _harmadik kávé_ helyett",
+    "paragraphes": [
+     "citrom, gyömbér, fahéj. meleg kéz, _nyugodt fej_",
+     "egy nagy bögre és _5 csendes perc_"
+    ],
+    "chute": "a tél _ilyen ízű_"
+   },
+   "ro": {
+    "titre": "ceai cald _după-amiaza_",
+    "intro": "în loc de _a treia cafea_",
+    "paragraphes": [
+     "lămâie, ghimbir, scorțișoară. mâini calde, _calm_",
+     "cană mare, _5 minute liniștite_"
+    ],
+    "chute": "iarna are _gustul ăsta_"
+   },
+   "el": {
+    "titre": "ζεστό τσάι _κάθε απόγευμα_",
+    "intro": "αντί για _τον τρίτο καφέ_",
+    "paragraphes": [
+     "λεμόνι, τζίντζερ, κανέλα. ζεστά χέρια, _ήρεμο μυαλό_",
+     "μεγάλη κούπα, _5 ήσυχα λεπτά_"
+    ],
+    "chute": "χειμώνας = _αυτή η γεύση_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hv-neige.jpg",
+   "en": {
+    "titre": "they go out _even when it's cold_",
+    "intro": "daylight is _rare_ in winter",
+    "paragraphes": [
+     "even a grey sky gives your body clock _the light it needs_",
+     "a 15-minute walk at lunch, _big scarf on_"
+    ],
+    "chute": "cold air, _clear mind_"
+   },
+   "fr": {
+    "titre": "elles sortent _même s'il fait froid_",
+    "intro": "en hiver, le jour est _rare_",
+    "paragraphes": [
+     "même gris, le ciel donne à ton horloge _la lumière qu'il lui faut_",
+     "15 minutes de marche à midi, _grosse écharpe_"
+    ],
+    "chute": "air froid, _tête claire_"
+   },
+   "de": {
+    "titre": "raus, _auch wenn's kalt ist_",
+    "intro": "im winter ist licht _rar_",
+    "paragraphes": [
+     "auch grauer himmel gibt der inneren uhr _das nötige licht_",
+     "mittags 15 minuten gehen, _dicker schal_"
+    ],
+    "chute": "kalte luft, _klarer kopf_"
+   },
+   "it": {
+    "titre": "escono _anche quando fa freddo_",
+    "intro": "d'inverno la luce è _rara_",
+    "paragraphes": [
+     "anche il cielo grigio dà all'orologio interno _la luce che serve_",
+     "15 minuti a piedi a pranzo, _sciarpone_"
+    ],
+    "chute": "aria fredda, _mente lucida_"
+   },
+   "hu": {
+    "titre": "kimennek, _akkor is, ha hideg van_",
+    "intro": "télen _ritka_ a nappali fény",
+    "paragraphes": [
+     "még a szürke ég is megadja a belső órádnak _a kellő fényt_",
+     "15 perc séta ebédidőben, _nagy sál_"
+    ],
+    "chute": "hideg levegő, _tiszta fej_"
+   },
+   "ro": {
+    "titre": "ies _chiar și când e frig_",
+    "intro": "lumina zilei e _rară_ iarna",
+    "paragraphes": [
+     "și un cer gri îi dă ceasului intern _lumina necesară_",
+     "15 minute de mers la prânz, _fular gros_"
+    ],
+    "chute": "aer rece, _minte limpede_"
+   },
+   "el": {
+    "titre": "βγαίνουν _ακόμα κι όταν κάνει κρύο_",
+    "intro": "τον χειμώνα, φως _σπάνιο_",
+    "paragraphes": [
+     "και ο γκρίζος ουρανός δίνει στο ρολόι σου _το φως που θέλει_",
+     "βόλτα 15 λεπτών το μεσημέρι, _μεγάλο κασκόλ_"
+    ],
+    "chute": "κρύος αέρας, _καθαρό μυαλό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hv-plaid.jpg",
+   "en": {
+    "titre": "cozy evenings, _on purpose_",
+    "intro": "they don't wait for the weekend to _slow down_",
+    "paragraphes": [
+     "blanket, warm drink, a show or a book. _phone in the other room_",
+     "make it a ritual, _not a reward_"
+    ],
+    "chute": "soft nights, _soft life_"
+   },
+   "fr": {
+    "titre": "soirées cosy, _exprès_",
+    "intro": "elles n'attendent pas le week-end pour _ralentir_",
+    "paragraphes": [
+     "plaid, boisson chaude, série ou livre. _téléphone dans l'autre pièce_",
+     "un rituel, _pas une récompense_"
+    ],
+    "chute": "soirées douces, _vie douce_"
+   },
+   "de": {
+    "titre": "cozy abende, _mit absicht_",
+    "intro": "kein warten aufs wochenende, um _runterzufahren_",
+    "paragraphes": [
+     "decke, warmes getränk, serie oder buch. _handy im anderen raum_",
+     "ein ritual, _keine belohnung_"
+    ],
+    "chute": "ruhige abende, _ruhiges leben_"
+   },
+   "it": {
+    "titre": "serate cozy, _apposta_",
+    "intro": "non aspettano il weekend per _rallentare_",
+    "paragraphes": [
+     "coperta, bevanda calda, serie o libro. _telefono di là_",
+     "un rituale, _non un premio_"
+    ],
+    "chute": "serate soft, _vita soft_"
+   },
+   "hu": {
+    "titre": "cozy esték, _szándékosan_",
+    "intro": "nem várják a hétvégét, hogy _lelassuljanak_",
+    "paragraphes": [
+     "pléd, meleg ital, egy sorozat vagy könyv. _telefon a másik szobában_",
+     "legyen rituálé, _ne jutalom_"
+    ],
+    "chute": "puha esték, _puha élet_"
+   },
+   "ro": {
+    "titre": "seri cozy, _intenționat_",
+    "intro": "nu așteaptă weekendul ca _să încetinească_",
+    "paragraphes": [
+     "pătură, băutură caldă, un serial sau o carte. _telefonul în altă cameră_",
+     "fă-l un ritual, _nu o recompensă_"
+    ],
+    "chute": "seri blânde, _viață blândă_"
+   },
+   "el": {
+    "titre": "cozy βράδια, _σκόπιμα_",
+    "intro": "δεν περιμένουν το σαββατοκύριακο για _να χαλαρώσουν_",
+    "paragraphes": [
+     "κουβέρτα, ζεστό ρόφημα, σειρά ή βιβλίο. _κινητό στο άλλο δωμάτιο_",
+     "κάν' το τελετουργία, _όχι ανταμοιβή_"
+    ],
+    "chute": "απαλά βράδια, _απαλή ζωή_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-09.jpg",
+   "en": {
+    "titre": "_protein_ at breakfast",
+    "intro": "a sweet breakfast leaves you _hungry by 10am_",
+    "paragraphes": [
+     "protein keeps you full for longer, so you _snack less_ all morning",
+     "my tip: i snap my bowl with the Calyra app and see _my protein_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "_protéines_ au petit-déj",
+    "intro": "un petit-déj sucré, et t'as _faim dès 10h_",
+    "paragraphes": [
+     "les protéines calent plus longtemps, donc tu _grignotes moins_ le matin",
+     "mon tip : je shoote mon bol avec l'appli Calyra et je vois _mes protéines_ direct"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_protein_ zum frühstück",
+    "intro": "ein süßes frühstück macht dich _um 10 hungrig_",
+    "paragraphes": [
+     "protein hält länger satt, also _snackst du weniger_ am vormittag",
+     "mein tipp: ich knipse meine bowl mit der Calyra-App und sehe sofort _mein protein_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "_proteine_ a colazione",
+    "intro": "una colazione dolce ti lascia _con la fame alle 10_",
+    "paragraphes": [
+     "le proteine saziano più a lungo, così _sgranocchi meno_ tutta la mattina",
+     "il mio consiglio: scatto la bowl con l'app Calyra e vedo _le proteine_ in un attimo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_fehérje_ reggelire",
+    "intro": "egy édes reggelitől _tízre éhes leszel_",
+    "paragraphes": [
+     "a fehérje tovább tart jóllakottan, így _kevesebbet nassolsz_ délelőtt",
+     "a tippem: lefotózom a tálam a Calyra alkalmazással, és rögtön látom _a fehérjémet_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_proteine_ la micul dejun",
+    "intro": "un mic dejun dulce te lasă _flămândă la 10_",
+    "paragraphes": [
+     "proteinele te țin sătulă mai mult, deci _ronțăi mai puțin_ dimineața",
+     "sfatul meu: fac o poză bolului cu aplicația Calyra și văd imediat _proteinele_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_πρωτεΐνη_ στο πρωινό",
+    "intro": "ένα γλυκό πρωινό σε αφήνει _πεινασμένη στις 10_",
+    "paragraphes": [
+     "η πρωτεΐνη σε χορταίνει περισσότερο, οπότε _τσιμπολογάς λιγότερο_ το πρωί",
+     "το tip μου: φωτό στο μπολ με την εφαρμογή Calyra και βλέπω _την πρωτεΐνη_ αμέσως"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hv-fruits.jpg",
+   "en": {
+    "titre": "fruit _every single day_",
+    "intro": "winter is not an excuse for _only comfort food_",
+    "paragraphes": [
+     "oranges, kiwis, berries. a bowl _next to you_ and you'll eat it",
+     "colour on your plate, _even in december_"
+    ],
+    "chute": "eat _the rainbow_, even in winter"
+   },
+   "fr": {
+    "titre": "des fruits _tous les jours_",
+    "intro": "l'hiver n'excuse pas _que du comfort food_",
+    "paragraphes": [
+     "oranges, kiwis, fruits rouges. un bol _à côté de toi_ et tu les manges",
+     "du coloré dans l'assiette, _même en décembre_"
+    ],
+    "chute": "mange _l'arc-en-ciel_, même en hiver"
+   },
+   "de": {
+    "titre": "obst, _jeden einzelnen tag_",
+    "intro": "winter ist keine ausrede für _nur comfort food_",
+    "paragraphes": [
+     "orangen, kiwis, beeren. eine schale _neben dir_ und du isst es",
+     "farbe auf dem teller, _auch im dezember_"
+    ],
+    "chute": "iss _den regenbogen_, auch im winter"
+   },
+   "it": {
+    "titre": "frutta _tutti i giorni_",
+    "intro": "l'inverno non è una scusa per _solo comfort food_",
+    "paragraphes": [
+     "arance, kiwi, frutti di bosco. una ciotola _accanto a te_ e la mangi",
+     "colore nel piatto, _anche a dicembre_"
+    ],
+    "chute": "mangia _l'arcobaleno_, pure d'inverno"
+   },
+   "hu": {
+    "titre": "gyümölcs _minden egyes nap_",
+    "intro": "a tél nem kifogás a _csak comfort foodra_",
+    "paragraphes": [
+     "narancs, kivi, bogyók. egy tál _melletted_, és meg is eszed",
+     "szín a tányéron, _decemberben is_"
+    ],
+    "chute": "edd _a szivárványt_ télen is"
+   },
+   "ro": {
+    "titre": "fructe _în fiecare zi_",
+    "intro": "iarna nu e o scuză pentru _doar comfort food_",
+    "paragraphes": [
+     "portocale, kiwi, fructe de pădure. un bol _lângă tine_ și le mănânci",
+     "culoare în farfurie, _chiar și în decembrie_"
+    ],
+    "chute": "mănâncă _curcubeul_, chiar și iarna"
+   },
+   "el": {
+    "titre": "φρούτα _κάθε μέρα_",
+    "intro": "ο χειμώνας δεν δικαιολογεί _μόνο comfort food_",
+    "paragraphes": [
+     "πορτοκάλια, ακτινίδια, μούρα. ένα μπολ _δίπλα σου_ και θα τα φας",
+     "χρώμα στο πιάτο, _ακόμα και τον δεκέμβριο_"
+    ],
+    "chute": "φάε _το ουράνιο τόξο_, και τον χειμώνα"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hv-dimanche.jpg",
+   "en": {
+    "titre": "a _slow sunday_ every week",
+    "intro": "no plans, _no alarm_",
+    "paragraphes": [
+     "coffee in bed, a long shower, clean sheets. _that's the plan_",
+     "protect it like _a meeting_"
+    ],
+    "chute": "sundays are _for you_"
+   },
+   "fr": {
+    "titre": "un _dimanche lent_ par semaine",
+    "intro": "zéro plan, _zéro réveil_",
+    "paragraphes": [
+     "café au lit, longue douche, draps propres. _voilà le plan_",
+     "protège-le comme _une réunion_"
+    ],
+    "chute": "le dimanche est _à toi_"
+   },
+   "de": {
+    "titre": "ein _slow sunday_ pro woche",
+    "intro": "keine pläne, _kein wecker_",
+    "paragraphes": [
+     "kaffee im bett, lange dusche, frische laken. _das ist der plan_",
+     "schütz ihn wie _ein meeting_"
+    ],
+    "chute": "sonntage sind _für dich_"
+   },
+   "it": {
+    "titre": "_slow sunday_ ogni settimana",
+    "intro": "zero piani, _zero sveglia_",
+    "paragraphes": [
+     "caffè a letto, doccia lunga, lenzuola pulite. _questo è il piano_",
+     "proteggila come _una riunione_"
+    ],
+    "chute": "la domenica è _per te_"
+   },
+   "hu": {
+    "titre": "heti egy _lassú vasárnap_",
+    "intro": "nincs terv, _nincs ébresztő_",
+    "paragraphes": [
+     "kávé az ágyban, hosszú zuhany, tiszta ágynemű. _ez a terv_",
+     "védd úgy, mint _egy meetinget_"
+    ],
+    "chute": "a vasárnap _a tiéd_"
+   },
+   "ro": {
+    "titre": "o _duminică lentă_ săptămânal",
+    "intro": "fără planuri, _fără alarmă_",
+    "paragraphes": [
+     "cafea în pat, duș lung, cearșafuri curate. _ăsta e planul_",
+     "protejeaz-o ca pe _o ședință_"
+    ],
+    "chute": "duminica e _a ta_"
+   },
+   "el": {
+    "titre": "μια _αργή κυριακή_ τη βδομάδα",
+    "intro": "ούτε πλάνα, _ούτε ξυπνητήρι_",
+    "paragraphes": [
+     "καφές στο κρεβάτι, μακρύ ντους, καθαρά σεντόνια. _αυτό το πλάνο_",
+     "προστάτεψέ την σαν _ραντεβού_"
+    ],
+    "chute": "κυριακή = _για σένα_"
+   }
+  }
+ ],
+ "calyra": "V2"
+}

@@ -89,3 +89,36 @@ export async function supprimerAnglePlacement(id: string): Promise<void> {
   const { error } = await supabase.from("angles_placement").delete().eq("id", id);
   if (error) throw error;
 }
+
+/**
+ * Les labels dont un podz livre des slides finies (voie 2 de `labels_100_podz`) : l'OS n'y place pas l'appli, donc
+ * aucun angle de placement n'y est lu. La page Labels s'en sert pour ne pas y afficher « angles missing ».
+ */
+export async function listerLabelsSlidesFinies(): Promise<string[]> {
+  const { data, error } = await supabase.from("labels_100_podz").select("label_id, voie").eq("voie", 2);
+  if (error) throw error;
+  return (data ?? []).map((l) => (l as { label_id: string }).label_id);
+}
+
+/**
+ * Les labels 100 % podz (`labels_100_podz`) : tout leur stock vient d'un podz, aucune source active. `voie` 2 : le
+ * podz livre des slides finies (l'OS n'y place pas l'appli) ; 1 : il livre du texte, que l'OS traduit et place.
+ */
+export async function listerLabels100Podz(): Promise<Array<{ label_id: string; voie: number }>> {
+  const { data, error } = await supabase.from("labels_100_podz").select("label_id, voie");
+  if (error) throw error;
+  return (data ?? []).map((l) => ({ label_id: String((l as { label_id: string }).label_id), voie: Number((l as { voie: number }).voie) }));
+}
+
+/**
+ * Les podz rattachés à un label (`pods`), pour dire sur la page Labels qu'un label « normal » (avec des sources) a
+ * aussi du stock écrit par un podz (alpha_male et son podz « Originaux alpha_male »).
+ */
+export async function listerPodzDesLabels(): Promise<Array<{ label_id: string; nom: string; actif: boolean }>> {
+  const { data, error } = await supabase.from("pods").select("label_id, nom, actif").not("label_id", "is", null);
+  if (error) throw error;
+  return (data ?? []).map((p) => {
+    const l = p as { label_id: string; nom: string | null; actif: boolean | null };
+    return { label_id: l.label_id, nom: l.nom ?? "", actif: l.actif !== false };
+  });
+}

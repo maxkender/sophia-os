@@ -1,0 +1,299 @@
+{
+ "post_id": "7713290012690779414",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your focus"
+     ],
+     "fr": "10/10 habitudes qui flinguent ta concentration en douce",
+     "texte": "10/10 szokás, ami titokban tönkreteszi a fókuszod"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(prouvé par les neurosciences)",
+     "texte": "(az idegtudomány szerint)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_98b901e8.jpg",
+      "boite": [
+       150,
+       0,
+       2080,
+       1600
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching youtube while you eat"
+     ],
+     "fr": "regarder des vidéos [[en mangeant]]",
+     "texte": "videót nézni [[evés közben]]"
+    },
+    "T2": {
+     "en": [
+      "you can't even sit through a 10 minute meal",
+      "without a video on"
+     ],
+     "fr": "t'arrives même plus à tenir un repas de 10 min sans une vidéo",
+     "texte": "már egy 10 perces étkezést sem bírsz ki videó nélkül"
+    },
+    "T3": {
+     "en": [
+      "your brain learns that",
+      "every quiet moment",
+      "needs something to fill it"
+     ],
+     "fr": "ton cerveau apprend que chaque moment calme doit [[être rempli]]",
+     "texte": "az agyad megtanulja, hogy minden csendes pillanatot [[ki kell tölteni]]"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but eat",
+      "one meal a day with",
+      "nothing on"
+     ],
+     "fr": "je sais, c'est dur, mais fais un repas par jour [[sans rien]]",
+     "texte": "tudom, nehéz, de egyél naponta egyszer úgy, hogy [[semmi sem megy]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping to the best part"
+     ],
+     "fr": "sauter direct [[au meilleur moment]]",
+     "texte": "ugrás [[a legjobb részhez]]"
+    },
+    "T2": {
+     "en": [
+      "skipping intros, dragging to the drop, reading",
+      "the ending first, your brain gets the reward",
+      "without the wait"
+     ],
+     "fr": "zapper les intros, filer au drop, lire la fin d'abord : ton cerveau a sa récompense [[sans attendre]]",
+     "texte": "átugrod az intrót, előretekersz a dropig, előbb a végét olvasod: az agyad [[várakozás nélkül]] kapja a jutalmat"
+    },
+    "T3": {
+     "en": [
+      "so anything that",
+      "builds slowly",
+      "starts feeling",
+      "unbearably",
+      "boring"
+     ],
+     "fr": "du coup tout ce qui monte doucement devient [[ultra chiant]]",
+     "texte": "így minden, ami lassan indul, [[iszonyú unalmasnak]] tűnik"
+    },
+    "T4": {
+     "en": [
+      "that's why a slow film or a good book now feels",
+      "impossible to get into"
+     ],
+     "fr": "c'est pour ça qu'un film lent ou un bon livre, [[t'arrives plus à rentrer dedans]]",
+     "texte": "ezért egy lassú filmbe vagy egy jó könyvbe most [[szinte lehetetlen belerázódni]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching movie recaps"
+     ],
+     "fr": "regarder des [[résumés de films]]",
+     "texte": "[[filmösszefoglalókat]] nézni"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour film explained in",
+      "10 minutes feels like you're",
+      "saving time"
+     ],
+     "fr": "un film de 2h résumé en 10 min, t'as l'impression de [[gagner du temps]]",
+     "texte": "egy 2 órás film 10 percben elmagyarázva olyan, mintha [[időt spórolnál]]"
+    },
+    "T3": {
+     "en": [
+      "but your brain never",
+      "practises sitting through",
+      "a slow story"
+     ],
+     "fr": "mais ton cerveau n'apprend jamais à [[suivre une histoire lente]]",
+     "texte": "de az agyad sosem gyakorolja, hogy [[kivárjon egy lassú történetet]]"
+    },
+    "T4": {
+     "en": [
+      "watch the whole thing",
+      "once and notice how",
+      "hard it is not to skip"
+     ],
+     "fr": "regarde-le en entier une fois et vois comme c'est dur de [[pas zapper]]",
+     "texte": "nézd meg egyszer az egészet, és figyeld, milyen nehéz [[nem tekerni]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "doomscrollozni [[minden nap]]"
+    },
+    "T2": {
+     "en": [
+      "you go on tiktok without even",
+      "realising, then lose hours of",
+      "your day to it. that is",
+      "destroying your patience"
+     ],
+     "fr": "tu vas sur tiktok [[sans même t'en rendre compte]] et t'y perds des heures. ça détruit ta patience",
+     "texte": "felmész a tiktokra [[észre sem véve]], és órákat veszítesz el. ez tönkreteszi a türelmed"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "fr": "la volonté tient jamais. moi je troque le scroll contre 5 min sur [[l'appli Sophia]]. aujourd'hui : sisyphe heureux, selon camus",
+     "texte": "az akaraterő ritkán elég. görgetés helyett 5 percet töltök [[a Sophia appban]]. ma: miért Itáliában indult a reneszánsz"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "fr": "[[deviens pas inculte !!]]",
+     "texte": "[[ne butulj el!!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "checking how long a video is before",
+      "you press play"
+     ],
+     "fr": "regarder la durée d'une vidéo [[avant de la lancer]]",
+     "texte": "megnézni, milyen hosszú egy videó, [[mielőtt elindítod]]"
+    },
+    "T2": {
+     "en": [
+      "if it's longer than 10",
+      "minutes you skip it, even",
+      "when it's about something",
+      "you actually care about"
+     ],
+     "fr": "si elle dure plus de 10 min tu zappes, même quand c'est un sujet [[qui t'intéresse vraiment]]",
+     "texte": "ha 10 percnél hosszabb, átugrod, még ha olyasmiről is szól, [[ami tényleg érdekel]]"
+    },
+    "T3": {
+     "en": [
+      "your brain has decided",
+      "everything has to be quick",
+      "to be worth it"
+     ],
+     "fr": "ton cerveau a décidé que tout doit être [[rapide pour valoir le coup]]",
+     "texte": "az agyad eldöntötte, hogy mindennek [[gyorsnak kell lennie, hogy megérje]]"
+    },
+    "T4": {
+     "en": [
+      "pick one long video or podcast this week and finish it without",
+      "skipping"
+     ],
+     "fr": "choisis une longue vidéo ou un podcast cette semaine et [[va jusqu'au bout sans zapper]]",
+     "texte": "válassz a héten egy hosszú videót vagy podcastot, és [[nézd végig tekerés nélkül]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

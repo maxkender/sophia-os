@@ -7,15 +7,25 @@ export const DEBUT_DELAIS = "2026-11-09";
 
 const arrondi = (n: number) => Math.round(n * 100) / 100;
 
+/** 03/12 : par où part un bonus : Mellow (posteur hors US), Ruul (posteur US) ou Upwork. */
+export function canalBonus(l: Pick<LigneBonusLundi, "canal_paie" | "canal_posteur">): "upwork" | "ruul" | "mellow" {
+  if (l.canal_paie === "mellow" || (l.canal_paie === "ruul" && l.canal_posteur === "mellow")) return "mellow";
+  return l.canal_paie === "ruul" ? "ruul" : "upwork";
+}
+
 /** Les lignes qui partiront au clic, leur total et le total frais compris. */
 export function totaux(lignes: LigneBonusLundi[]) {
   // 0585 : les lignes « à payer via Ruul » ne partent pas sur Upwork (Max les ajoute au paiement Ruul).
-  const aEnvoyer = lignes.filter((l) => l.statut === "a_valider" && !l.envoi_at && Number(l.montant) > 0 && l.canal_paie !== "ruul");
-  const ruul = lignes.filter((l) => l.canal_paie === "ruul" && (l.statut === "a_valider" || l.statut === "a_payer"));
+  // 03/12 : ni les lignes Mellow (hors US) : elles partent dans le lot Mellow du lundi (page Mellow).
+  const aEnvoyer = lignes.filter((l) => l.statut === "a_valider" && !l.envoi_at && Number(l.montant) > 0 && canalBonus(l) === "upwork");
+  const enCours = (l: LigneBonusLundi) => l.statut === "a_valider" || l.statut === "a_payer";
+  const ruul = lignes.filter((l) => canalBonus(l) === "ruul" && enCours(l));
+  const mellow = lignes.filter((l) => canalBonus(l) === "mellow" && enCours(l));
   const total = arrondi(aEnvoyer.reduce((s, l) => s + Number(l.montant), 0));
   return {
     n: aEnvoyer.length, total, frais: arrondi(total * FRAIS_UPWORK), totalFrais: arrondi(total * (1 + FRAIS_UPWORK)),
     nRuul: ruul.length, totalRuul: arrondi(ruul.reduce((s, l) => s + Number(l.montant), 0)),
+    nMellow: mellow.length, totalMellow: arrondi(mellow.reduce((s, l) => s + Number(l.montant), 0)),
   };
 }
 
@@ -38,4 +48,6 @@ export const LIBELLE_TYPE: Record<LigneBonusLundi["type"], string> = {
   comment_master: "Comment Master",
   parrainage: "Parrainage",
   manuel: "Bonus",
+  // 20/11 (Max) : le bonus du questionnaire « top posters » (5 $).
+  questionnaire: "Bonus questionnaire",
 };

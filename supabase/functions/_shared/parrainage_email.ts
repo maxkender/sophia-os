@@ -31,15 +31,15 @@ const EN: Textes = {
       "Hi {prenom},",
       "{referrer} recommended you for a paid side job with Sophia, a learning app.",
       "You post 2 ready-made slideshows a day on a TikTok account we give you. Everything is prepared for you (slides, caption, music), no camera and no experience needed.",
-      "💰 {tarif}/week · ⏱ under 10 minutes a day · 💸 paid every Monday",
+      "💰 {tarif}/week · ⏱ under 10 minutes a day",
     ],
     2: [
       "Hi {prenom},",
-      "Just a reminder, {referrer} recommended you for a paid side job with Sophia: 2 ready-made TikTok slideshows a day, under 10 minutes, {tarif}/week paid every Monday.",
+      "Just a reminder, {referrer} recommended you for a paid side job with Sophia: 2 ready-made TikTok slideshows a day, under 10 minutes, {tarif}/week.",
     ],
     5: [
       "Hi {prenom},",
-      "This is our last email. {referrer}'s recommendation is still open: 2 ready-made TikTok slideshows a day, {tarif}/week paid every Monday.",
+      "This is our last email. {referrer}'s recommendation is still open: 2 ready-made TikTok slideshows a day, {tarif}/week.",
       "If it's not for you, no worries, you won't hear from us again.",
     ],
   },
@@ -60,15 +60,15 @@ const EL: Textes = {
       "Γεια σου {prenom},",
       "Ο/Η {referrer} σε πρότεινε για μια αμειβόμενη δουλειά με λίγο χρόνο, με τη Sophia, μια εφαρμογή μάθησης.",
       "Δημοσιεύεις 2 έτοιμα slideshows την ημέρα σε έναν λογαριασμό TikTok που σου δίνουμε. Όλα είναι έτοιμα για σένα (slides, λεζάντα, μουσική), χωρίς κάμερα και χωρίς εμπειρία.",
-      "💰 {tarif}/εβδομάδα · ⏱ λιγότερο από 10 λεπτά την ημέρα · 💸 πληρωμή κάθε Δευτέρα",
+      "💰 {tarif}/εβδομάδα · ⏱ λιγότερο από 10 λεπτά την ημέρα",
     ],
     2: [
       "Γεια σου {prenom},",
-      "Μια υπενθύμιση: ο/η {referrer} σε πρότεινε για μια αμειβόμενη δουλειά με τη Sophia: 2 έτοιμα slideshows στο TikTok την ημέρα, λιγότερο από 10 λεπτά, {tarif}/εβδομάδα με πληρωμή κάθε Δευτέρα.",
+      "Μια υπενθύμιση: ο/η {referrer} σε πρότεινε για μια αμειβόμενη δουλειά με τη Sophia: 2 έτοιμα slideshows στο TikTok την ημέρα, λιγότερο από 10 λεπτά, {tarif}/εβδομάδα.",
     ],
     5: [
       "Γεια σου {prenom},",
-      "Αυτό είναι το τελευταίο μας email. Η πρόταση του/της {referrer} ισχύει ακόμα: 2 έτοιμα slideshows στο TikTok την ημέρα, {tarif}/εβδομάδα με πληρωμή κάθε Δευτέρα.",
+      "Αυτό είναι το τελευταίο μας email. Η πρόταση του/της {referrer} ισχύει ακόμα: 2 έτοιμα slideshows στο TikTok την ημέρα, {tarif}/εβδομάδα.",
       "Αν δεν σε ενδιαφέρει, κανένα πρόβλημα, δεν θα ξαναλάβεις κάτι από εμάς.",
     ],
   },
@@ -109,11 +109,20 @@ export function langueSite(langue: string | null | undefined): string {
 }
 
 /**
- * Le lien de l'email (J0, J+2, J+5, toutes les langues) : 10/11 (Max), le site
- * vik-studios-creators.com, page /{lang}/creators/slideshow, avec ?ref= (le code du parrain).
+ * L'ancien lien (10/11) : le site vik-studios-creators.com, page /{lang}/creators/slideshow, avec ?ref=. Plus utilisé
+ * par les emails depuis le 30/11 (lienJoin), gardé pour les liens déjà envoyés.
  */
 export function lienCreators(langue: string | null | undefined, code: string): string {
   return `${URL_SITE}/${langueSite(langue)}/creators/slideshow?ref=${encodeURIComponent(code)}`;
+}
+
+/**
+ * 30/11 (Max) : le lien des emails de parrainage (J0, J+2, J+5, relance) va directement sur Join,
+ * join.vikstudios.com/?ref=<code du parrain>, sans passer par l'ancien site.
+ */
+export const JOIN_URL_PARRAINAGE = "https://join.vikstudios.com";
+export function lienJoin(code: string): string {
+  return `${JOIN_URL_PARRAINAGE}/?ref=${encodeURIComponent(code.trim().toUpperCase())}`;
 }
 
 export interface DonneesEmail {
@@ -161,3 +170,23 @@ ${t.signature.map((s) => `<tr><td style="font-size:15px;line-height:1.4">${echap
 export function prochaineEtape(envoyes: number): EtapeEmail | null {
   return envoyes === 0 ? 0 : envoyes === 1 ? 2 : envoyes === 2 ? 5 : null;
 }
+
+/**
+ * 30/11 : les ouvertures et les clics relus chez Brevo (ils ne remontaient plus depuis le 10/11). Un seul événement
+ * par message et par type, le plus ancien (la première ouverture, le premier clic).
+ */
+export function premiersEvenements(
+  evenements: readonly { messageId?: string; event?: string; date?: string }[],
+): { messageId: string; type: "ouvert" | "clique"; at: string }[] {
+  const parCle = new Map<string, { messageId: string; type: "ouvert" | "clique"; at: string }>();
+  for (const e of evenements) {
+    const type = e.event === "opened" ? "ouvert" : e.event === "clicks" ? "clique" : null;
+    if (!type || !e.messageId || !e.date || Number.isNaN(Date.parse(e.date))) continue;
+    const at = new Date(e.date).toISOString();
+    const cle = `${e.messageId}|${type}`;
+    const deja = parCle.get(cle);
+    if (!deja || at < deja.at) parCle.set(cle, { messageId: e.messageId, type, at });
+  }
+  return [...parCle.values()];
+}
+

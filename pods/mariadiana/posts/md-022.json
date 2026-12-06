@@ -1,0 +1,266 @@
+{
+  "id": "md-022",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Make Me Want To Travel",
+    "el": "Πίνακες που με κάνουν να θέλω να ταξιδέψω",
+    "es-419": "Pinturas que me dan ganas de viajar",
+    "it": "Quadri che mi fanno venire voglia di viaggiare",
+    "fr": "Des tableaux qui donnent envie de voyager",
+    "hu": "Festmények, amiktől utazni vágyom",
+    "sr": "Slike zbog kojih želim da putujem",
+    "hr": "Slike zbog kojih želim putovati",
+    "lv": "Gleznas, kas liek man gribēt ceļot",
+    "ro": "Tablouri care îmi fac poftă de călătorii"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #canaletto #venice #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #canaletto #βενετία #μουσείο",
+    "es-419": "#historiadelarte #pintura #canaletto #venecia #museo",
+    "it": "#storiadellarte #pittura #canaletto #venezia #museo",
+    "fr": "#histoiredelart #peinture #canaletto #venise #musée",
+    "hu": "#művészettörténet #festészet #canaletto #velence #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #canaletto #venecija #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #canaletto #venecija #muzej",
+    "lv": "#mākslasvēsture #glezniecība #canaletto #venēcija #muzejs",
+    "ro": "#istoriaartei #pictură #canaletto #veneția #muzeu"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/canaletto-san-marco.jpg": {
+      "musee": "The Met",
+      "id": "435839",
+      "titre": "Piazza San Marco",
+      "artiste": "Canaletto (Giovanni Antonio Canal)",
+      "date": "late 1720s",
+      "url": "https://www.metmuseum.org/art/collection/search/435839"
+    },
+    "images/oeuvres/guardi-bacino.jpg": {
+      "musee": "The Met",
+      "id": "436596",
+      "titre": "Venice from the Bacino di San Marco",
+      "artiste": "Francesco Guardi",
+      "date": "ca. 1765–75",
+      "url": "https://www.metmuseum.org/art/collection/search/436596"
+    },
+    "images/oeuvres/degas-saint-valery.jpg": {
+      "musee": "The Met",
+      "id": "459098",
+      "titre": "View of Saint-Valéry-sur-Somme",
+      "artiste": "Edgar Degas",
+      "date": "1896–98",
+      "url": "https://www.metmuseum.org/art/collection/search/459098"
+    }
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Canaletto, Piazza San Marco (fin des années 1720) : vues vendues aux voyageurs du Grand Tour (anglais surtout). Guardi, Venise vue du bassin de Saint-Marc (vers 1765-75) : jugé de son vivant inférieur à Canaletto ; touche rapide. Degas, Vue de Saint-Valéry-sur-Somme (1896-98) : un de ses derniers paysages, vue déclinante. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-02.jpg",
+      "en": {
+        "titre": "Paintings That Make Me Want To Travel"
+      },
+      "el": {
+        "titre": "Πίνακες που με κάνουν να θέλω να ταξιδέψω"
+      },
+      "es-419": {
+        "titre": "Pinturas que me dan ganas de viajar"
+      },
+      "it": {
+        "titre": "Quadri che mi fanno venire voglia di viaggiare"
+      },
+      "fr": {
+        "titre": "Des tableaux qui donnent envie de voyager"
+      },
+      "hu": {
+        "titre": "Festmények, amiktől utazni vágyom"
+      },
+      "sr": {
+        "titre": "Slike zbog kojih želim da putujem"
+      },
+      "hr": {
+        "titre": "Slike zbog kojih želim putovati"
+      },
+      "lv": {
+        "titre": "Gleznas, kas liek man gribēt ceļot"
+      },
+      "ro": {
+        "titre": "Tablouri care îmi fac poftă de călătorii"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/canaletto-san-marco.jpg",
+      "en": {
+        "titre": "Piazza San Marco",
+        "texte": "is Venice in the late 1720s, sunlit and almost too perfect. Canaletto painted it for rich young travelers on their Grand Tour, who wanted to bring Venice home with them.",
+        "artiste": "Canaletto"
+      },
+      "el": {
+        "titre": "Πλατεία του Αγίου Μάρκου",
+        "texte": "είναι η Βενετία στα τέλη της δεκαετίας του 1720, λουσμένη στον ήλιο και σχεδόν υπερβολικά τέλεια. Ο Κανάλετο τη ζωγράφισε για πλούσιους νέους ταξιδιώτες του Grand Tour, που ήθελαν να πάρουν τη Βενετία μαζί τους.",
+        "artiste": "Κανάλετο"
+      },
+      "es-419": {
+        "titre": "Plaza de San Marcos",
+        "texte": "es Venecia a fines de la década de 1720, bañada de sol y casi demasiado perfecta. Canaletto la pintó para jóvenes viajeros ricos del Grand Tour, que querían llevarse Venecia a casa.",
+        "artiste": "Canaletto"
+      },
+      "it": {
+        "titre": "Piazza San Marco",
+        "texte": "è Venezia alla fine degli anni Venti del Settecento, assolata e quasi troppo perfetta. Canaletto la dipinse per i giovani viaggiatori ricchi del Grand Tour, che volevano portarsi Venezia a casa.",
+        "artiste": "Canaletto"
+      },
+      "fr": {
+        "titre": "La Place Saint-Marc",
+        "texte": "est Venise à la fin des années 1720, baignée de soleil et presque trop parfaite. Canaletto la peignait pour les jeunes voyageurs fortunés du Grand Tour, qui voulaient rapporter Venise chez eux.",
+        "artiste": "Canaletto"
+      },
+      "hu": {
+        "titre": "A Szent Márk tér",
+        "texte": "az 1720-as évek végének Velencéje, napfényben fürdőn, szinte túl tökéletesen. Canaletto a Grand Tour gazdag fiatal utazóinak festette, akik haza akarták vinni Velencét.",
+        "artiste": "Canaletto"
+      },
+      "sr": {
+        "titre": "Trg Svetog Marka",
+        "texte": "je Venecija s kraja 1720-ih, okupana suncem i gotovo previše savršena. Kanaleto ju je slikao za bogate mlade putnike na Grand Touru, koji su želeli da ponesu Veneciju kući.",
+        "artiste": "Kanaleto"
+      },
+      "hr": {
+        "titre": "Trg svetoga Marka",
+        "texte": "je Venecija s kraja 1720-ih, okupana suncem i gotovo previše savršena. Canaletto ju je slikao za bogate mlade putnike na Grand Touru, koji su htjeli ponijeti Veneciju kući.",
+        "artiste": "Canaletto"
+      },
+      "lv": {
+        "titre": "Svētā Marka laukums",
+        "texte": "ir Venēcija 1720. gadu beigās, saules pielieta un gandrīz pārāk perfekta. Kanaleto to gleznoja bagātiem jauniem Grand Tour ceļotājiem, kuri gribēja Venēciju aizvest sev līdzi uz mājām.",
+        "artiste": "Kanaleto"
+      },
+      "ro": {
+        "titre": "Piața San Marco",
+        "texte": "este Veneția de la sfârșitul anilor 1720, scăldată în soare și aproape prea perfectă. Canaletto a pictat-o pentru tinerii bogați aflați în Grand Tour, care voiau să ia Veneția cu ei acasă.",
+        "artiste": "Canaletto"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/guardi-bacino.jpg",
+      "en": {
+        "titre": "Venice from the Bacino di San Marco",
+        "texte": "is the same city seen by Francesco Guardi: looser, mistier, alive. In his lifetime he was considered a lesser Canaletto. I learned to see how his gondoliers are made of a few quick flicks of paint on Artura, one artwork a day with its story.",
+        "artiste": "Francesco Guardi"
+      },
+      "el": {
+        "titre": "Η Βενετία από τη λεκάνη του Αγίου Μάρκου",
+        "texte": "είναι η ίδια πόλη στα μάτια του Φραντσέσκο Γκουάρντι: πιο ελεύθερη, πιο θολή, ζωντανή. Όσο ζούσε, τον θεωρούσαν κατώτερο Κανάλετο. Έμαθα να βλέπω πώς οι γονδολιέρηδές του είναι φτιαγμένοι από λίγες γρήγορες πινελιές στην Artura, ένα έργο τέχνης τη μέρα με την ιστορία του.",
+        "artiste": "Γκουάρντι"
+      },
+      "es-419": {
+        "titre": "Venecia desde la cuenca de San Marcos",
+        "texte": "es la misma ciudad vista por Francesco Guardi: más suelta, más brumosa, viva. En vida lo consideraban un Canaletto menor. Aprendí a ver cómo sus gondoleros están hechos de unos pocos toques rápidos de pintura en Artura, una obra al día con su historia.",
+        "artiste": "Francesco Guardi"
+      },
+      "it": {
+        "titre": "Venezia dal bacino di San Marco",
+        "texte": "è la stessa città vista da Francesco Guardi: più libera, più nebbiosa, viva. In vita era considerato un Canaletto minore. Ho imparato a vedere come i suoi gondolieri siano fatti di pochi tocchi rapidi di colore su Artura, un'opera al giorno con la sua storia.",
+        "artiste": "Francesco Guardi"
+      },
+      "fr": {
+        "titre": "Venise vue du bassin de Saint-Marc",
+        "texte": "est la même ville vue par Francesco Guardi : plus libre, plus brumeuse, vivante. De son vivant, on le tenait pour un Canaletto de second rang. J'ai appris à voir que ses gondoliers ne sont que quelques touches rapides sur Artura, une œuvre par jour avec son histoire.",
+        "artiste": "Francesco Guardi"
+      },
+      "hu": {
+        "titre": "Velence a Szent Márk-medence felől",
+        "texte": "ugyanaz a város Francesco Guardi szemével: lazább, ködösebb, elevenebb. Életében gyengébb Canalettónak tartották. Az Artura appban, ahol minden nap egy műalkotás a történetével, tanultam meg látni, hogy gondolásai csak néhány gyors ecsetvonásból állnak.",
+        "artiste": "Francesco Guardi"
+      },
+      "sr": {
+        "titre": "Venecija sa basena Svetog Marka",
+        "texte": "je isti grad očima Frančeska Gvardija: slobodniji, magloviti, živ. Za života su ga smatrali slabijim Kanaletom. Naučila sam da vidim kako su njegovi gondolijeri samo nekoliko brzih poteza boje u aplikaciji Artura, jedno umetničko delo dnevno sa svojom pričom.",
+        "artiste": "Frančesko Gvardi"
+      },
+      "hr": {
+        "titre": "Venecija s bazena svetoga Marka",
+        "texte": "je isti grad očima Francesca Guardija: slobodniji, magloviti, živ. Za života su ga smatrali slabijim Canalettom. Naučila sam vidjeti kako su njegovi gondolijeri samo nekoliko brzih poteza boje u aplikaciji Artura, jedno umjetničko djelo dnevno s pričom.",
+        "artiste": "Francesco Guardi"
+      },
+      "lv": {
+        "titre": "Venēcija no Svētā Marka baseina",
+        "texte": "ir tā pati pilsēta Frančesko Gvardi acīm: brīvāka, miglaināka, dzīva. Dzīves laikā viņu uzskatīja par vājāku Kanaleto. Lietotnē Artura, kur katru dienu ir viens mākslas darbs ar stāstu, es iemācījos redzēt, ka viņa gondoljeri ir tikai daži ātri otas triepieni.",
+        "artiste": "Frančesko Gvardi"
+      },
+      "ro": {
+        "titre": "Veneția văzută din bazinul San Marco",
+        "texte": "este același oraș văzut de Francesco Guardi: mai liber, mai cețos, viu. În timpul vieții era considerat un Canaletto minor. Am învățat să văd cum gondolierii lui sunt doar câteva tușe rapide pe aplicația Artura, o operă pe zi cu povestea ei.",
+        "artiste": "Francesco Guardi"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/degas-saint-valery.jpg",
+      "en": {
+        "titre": "View of Saint-Valéry-sur-Somme",
+        "texte": "is one of the last paintings Degas made, in the late 1890s, when his eyesight was failing. The little town by the sea dissolves into patches of color.",
+        "artiste": "Edgar Degas"
+      },
+      "el": {
+        "titre": "Άποψη του Σαιν-Βαλερί-συρ-Σομ",
+        "texte": "είναι ένας από τους τελευταίους πίνακες του Ντεγκά, στα τέλη της δεκαετίας του 1890, όταν η όρασή του έσβηνε. Η μικρή πόλη δίπλα στη θάλασσα διαλύεται σε κηλίδες χρώματος.",
+        "artiste": "Ντεγκά"
+      },
+      "es-419": {
+        "titre": "Vista de Saint-Valéry-sur-Somme",
+        "texte": "es una de las últimas pinturas de Degas, de fines de la década de 1890, cuando su vista se apagaba. El pueblito junto al mar se disuelve en manchas de color.",
+        "artiste": "Edgar Degas"
+      },
+      "it": {
+        "titre": "Veduta di Saint-Valéry-sur-Somme",
+        "texte": "è uno degli ultimi quadri di Degas, della fine degli anni Novanta dell'Ottocento, quando la sua vista si stava spegnendo. La cittadina sul mare si dissolve in macchie di colore.",
+        "artiste": "Edgar Degas"
+      },
+      "fr": {
+        "titre": "Vue de Saint-Valéry-sur-Somme",
+        "texte": "est l'un des derniers tableaux de Degas, à la fin des années 1890, quand sa vue baissait. La petite ville au bord de la mer se dissout en taches de couleur.",
+        "artiste": "Edgar Degas"
+      },
+      "hu": {
+        "titre": "Saint-Valéry-sur-Somme látképe",
+        "texte": "Degas egyik utolsó festménye az 1890-es évek végéről, amikor már romlott a látása. A tengerparti kisváros színfoltokká oldódik.",
+        "artiste": "Edgar Degas"
+      },
+      "sr": {
+        "titre": "Pogled na Sen Valeri sir Som",
+        "texte": "je jedna od poslednjih Degaovih slika, s kraja 1890-ih, kada mu je vid slabio. Gradić kraj mora rastapa se u mrlje boje.",
+        "artiste": "Edgar Dega"
+      },
+      "hr": {
+        "titre": "Pogled na Saint-Valéry-sur-Somme",
+        "texte": "je jedna od posljednjih Degasovih slika, s kraja 1890-ih, kada mu je vid slabio. Gradić uz more rastapa se u mrlje boje.",
+        "artiste": "Edgar Degas"
+      },
+      "lv": {
+        "titre": "Senvalerī pie Sommas skats",
+        "texte": "ir viena no Degā pēdējām gleznām, 1890. gadu beigās, kad viņa redze vājinājās. Mazā pilsētiņa pie jūras izšķīst krāsu laukumos.",
+        "artiste": "Edgars Degā"
+      },
+      "ro": {
+        "titre": "Vedere din Saint-Valéry-sur-Somme",
+        "texte": "este unul dintre ultimele tablouri ale lui Degas, de la sfârșitul anilor 1890, când vederea îi slăbea. Orășelul de lângă mare se dizolvă în pete de culoare.",
+        "artiste": "Edgar Degas"
+      }
+    }
+  ],
+  "pinterest": {
+    "images/pinterest/pin-02.jpg": "https://www.pinterest.com/pin/1043990757348488986/"
+  }
+}

@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { semaineIso } from "@/features/moteur/cohortes";
 
 import { dollars, totaux, trier } from "./logique";
@@ -24,7 +25,7 @@ export function SectionPaieHm({ hmId }: { hmId: string | undefined }) {
       </CardHeader>
       <CardContent>
         {paie.error ? (
-          <p className="text-sm text-destructive">{(paie.error as Error).message}</p>
+          <ErreurChargement erreur={paie.error} />
         ) : (
           <TableauPaie lignes={lignes} />
         )}

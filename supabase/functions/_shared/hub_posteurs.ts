@@ -13,7 +13,9 @@
  *   - dans quelle langue il publie : la langue du PAYS, pas celle des emails
  *     choisie sur le formulaire (un Polonais peut lire nos emails en anglais
  *     et publier en polonais). Elle doit figurer dans les `langues` du HM ;
- *   - la répartition d'applications du compte (Sophia, UnSwipe, ou les deux).
+ *
+ * L'APPLICATION du compte n'est pas décidée ici (19/11) : c'est le moteur de
+ * l'OS qui la choisit, comme pour toute autre recrue (`applicationsDemandees`).
  */
 
 /** ISO 3166-1 alpha-2, la même liste que le site (src/config/countries.ts). */
@@ -321,20 +323,28 @@ export function carteDesZones(
   return { ouverts, fermes, inconnus: [...inconnus].sort() };
 }
 
-/** Applications que le site sait demander. */
-export const APPLICATIONS_HUB = ["sophia", "unswipe"] as const;
-
 /**
- * Répartition envoyée à manage-users (`parts_applications`).
- * Sophia seule → `null` : le chemin historique de création, inchangé.
+ * Ce que le site DEMANDE comme applications, gardé pour mémoire dans
+ * `hub_posteurs.applications`. Ce n'est plus une décision.
+ *
+ * Jusqu'au 19/11 le site choisissait l'application de ses candidats (décision
+ * du 18/10) : sa demande partait telle quelle dans `parts_applications`, et le
+ * moteur lui laissait la main. Dans les faits il demandait toujours Sophia
+ * (165 recrues sur 165 en 30 jours), soit une recrue sur trois hors de la
+ * cible posée dans Allocation. Depuis le 19/11, c'est LE MOTEUR qui choisit,
+ * comme pour toute autre recrue : `hub-posteurs` n'envoie plus aucune
+ * application à manage-users, qui applique la cible
+ * (`choisirApplicationPourCompte`).
+ *
+ * La demande reste lue pour ne pas casser le contrat du site, qui continue
+ * d'envoyer le champ : des slugs en minuscules, sans doublon, 8 au plus.
  */
-export function partsPourApplications(applications: unknown): Record<string, number> | null {
+export function applicationsDemandees(applications: unknown): string[] {
   const liste = Array.isArray(applications) ? applications : [];
-  const voulues = [...new Set(liste.map((a) => String(a ?? "").trim().toLowerCase()))]
-    .filter((a): a is (typeof APPLICATIONS_HUB)[number] => (APPLICATIONS_HUB as readonly string[]).includes(a));
-  if (voulues.length === 0 || (voulues.length === 1 && voulues[0] === "sophia")) return null;
-  if (voulues.length === 1) return { [voulues[0]]: 100 };
-  return { sophia: 50, unswipe: 50 };
+  const slugs = liste
+    .map((a) => String(a ?? "").trim().toLowerCase())
+    .filter((a) => /^[a-z0-9_-]{1,40}$/.test(a));
+  return [...new Set(slugs)].slice(0, 8);
 }
 
 /**
@@ -409,4 +419,131 @@ export const RESERVATION_PERIMEE_MS = 5 * 60_000;
 export function reservationPerimee(reserveAt: string | null | undefined, maintenant = Date.now()): boolean {
   const t = reserveAt ? new Date(reserveAt).getTime() : NaN;
   return !Number.isFinite(t) || maintenant - t > RESERVATION_PERIMEE_MS;
+}
+
+// ---------------------------------------------------------------------------
+// 24/11 : rejeu des signés bloqués (action `rejouer_bloques`).
+
+/** Ce que l'OS sait d'un signé bloqué : sa candidature (copie du site) et sa réservation. */
+export interface CandidatureBloquee {
+  site_id: string;
+  nom: string | null;
+  email: string | null;
+  pays: string | null;
+  pays_brut: string | null;
+  ref: string | null;
+  ruul_email: string | null;
+  start_monday: string | null;
+}
+
+export interface ReservationBloquee {
+  hub_id: string;
+  email_perso: string | null;
+  pays_code: string | null;
+  applications: string[] | null;
+  debut_le: string | null;
+}
+
+/** « Γιαννης Γιαννουλακης » → prénom « Γιαννης », nom « Γιαννουλακης » (premier mot / le reste). */
+export function separerNom(complet: string | null | undefined): { prenom: string; nom: string } {
+  const mots = String(complet ?? "").trim().split(/\s+/).filter(Boolean);
+  return { prenom: mots[0] ?? "", nom: mots.slice(1).join(" ") };
+}
+
+/** Le lundi de départ : celui de la candidature s'il n'est pas passé, sinon le premier lundi après aujourd'hui. */
+export function lundiDeDepart(start: string | null | undefined, aujourdhui: string): string | null {
+  const s = dateIso(start);
+  if (s && s >= aujourdhui) return s;
+  const d = new Date(`${aujourdhui}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return s;
+  const isoJour = d.getUTCDay() === 0 ? 7 : d.getUTCDay();
+  d.setUTCDate(d.getUTCDate() + (8 - isoJour));
+  return d.toISOString().slice(0, 10);
+}
+
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+/**
+ * Le corps que le site aurait envoyé à `creer_posteur` pour ce signé, reconstruit depuis
+ * `ruul_candidatures` et `hub_posteurs`, avec la zone et le tarif de la semaine de l'OS
+ * (`zones_paie_pays` → `zones_paie`). `manques` : ce qui manque ou est douteux (le rejeu l'écarte).
+ */
+export function corpsRejeu(
+  c: CandidatureBloquee,
+  r: ReservationBloquee,
+  paysOuverts: PaysOuvert[],
+  tarifs: Readonly<Record<string, number | null>>,
+  aujourdhui: string,
+): { corps: Record<string, unknown>; manques: string[] } {
+  const { prenom, nom } = separerNom(c.nom);
+  const pays = codePays(r.pays_code ?? c.pays, c.pays_brut);
+  const zone = pays ? paysOuverts.find((p) => p.pays === pays)?.zone ?? null : null;
+  const tarif = zone ? tarifs[zone] ?? null : null;
+  const emailPerso = String(r.email_perso ?? c.email ?? "").trim().toLowerCase();
+  const ruulEmail = String(c.ruul_email ?? "").trim().toLowerCase();
+  const start = lundiDeDepart(c.start_monday ?? r.debut_le, aujourdhui);
+  const corps: Record<string, unknown> = {
+    action: "creer_posteur",
+    hub_id: r.hub_id,
+    prenom,
+    nom,
+    email_perso: emailPerso,
+    pays_code: pays,
+    pays_nom: c.pays_brut ?? null,
+    applications: r.applications ?? [],
+    ruul_email: ruulEmail,
+    ref: c.ref ?? null,
+    plateforme_paie: "ruul",
+    zone,
+    tarif_semaine: tarif,
+    start_monday: start,
+    application_id: c.site_id,
+  };
+  const manques: string[] = [];
+  if (!estUuid(r.hub_id)) manques.push("hub_id");
+  if (!prenom) manques.push("prenom");
+  if (!nom) manques.push("nom");
+  if (!EMAIL.test(emailPerso)) manques.push("email_perso");
+  if (!EMAIL.test(ruulEmail)) manques.push("ruul_email");
+  if (!pays) manques.push("pays_code");
+  else if (!zone) manques.push("pays_non_ouvert");
+  if (zone && !(Number(tarif) > 0)) manques.push("tarif_semaine");
+  if (!start) manques.push("start_monday");
+  return { corps, manques };
+}
+
+/** Un tarif de la semaine plausible (USD) : > 0 et ≤ 100 (comme contrat_tarif_fixer). */
+const tarifValide = (v: unknown): number | null => {
+  if (v === null || v === undefined || v === "") return null;
+  const n = Number(v);
+  return Number.isFinite(n) && n > 0 && n <= 100 ? n : null;
+};
+
+/**
+ * 0867 (26/11, États-Unis à 30 $ pour les nouvelles recrues) : la zone et le tarif de la semaine gardés sur la fiche
+ * d'un nouveau posteur (`profiles.ruul_zone`, `ruul_tarif_semaine`), c'est-à-dire ceux de sa signature.
+ *  - Join envoie `zone` et `tarif_semaine` (ceux affichés à la signature) : ils sont gardés tels quels.
+ *  - L'ancien site (Hub) n'envoie ni l'un ni l'autre (seulement son propre `zone_paiement`, jamais lu ici) : c'est la
+ *    zone du pays dans l'OS (`zones_paie_pays`) et son tarif (`zones_paie`) au moment de la création qui sont figés.
+ * Une zone inconnue de l'OS est remplacée par celle du pays ; sans tarif valide, celui de la zone retenue. Ainsi un
+ * changement de zone plus tard ne touche jamais la paie d'un posteur déjà signé.
+ */
+export function zoneEtTarifSignes(
+  envoye: { zone?: unknown; tarif_semaine?: unknown },
+  zonePays: string | null,
+  tarifs: Readonly<Record<string, number | null>>,
+): { zone: string | null; tarif: number | null } {
+  const connue = (z: string | null): z is string => !!z && Object.prototype.hasOwnProperty.call(tarifs, z);
+  const demandee = String(envoye.zone ?? "").trim().toUpperCase();
+  const zone = connue(demandee) ? demandee : connue(zonePays) ? zonePays : null;
+  const tarif = tarifValide(envoye.tarif_semaine) ?? (zone ? tarifValide(tarifs[zone]) : null);
+  return { zone, tarif };
+}
+
+/**
+ * 03/12 (Max) : la plateforme de paie d'un nouveau posteur du site : Ruul aux États-Unis (Mellow ne paie pas les cartes
+ * américaines), Mellow partout ailleurs. L'invitation Mellow part de la fonction `mellow` (jamais de hub-posteurs).
+ */
+export function canalPaieRecrue(pays: string | null | undefined): "ruul" | "mellow" {
+  return String(pays ?? "").trim().toUpperCase() === "US" ? "ruul" : "mellow";
 }

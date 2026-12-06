@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o464",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "350a6ab2-be68-4a70-849d-68e937e54733",
+  "titre": "how to manage school backed by science (with sources) #studytips #student",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [
+    "350a6ab2-be68-4a70-849d-68e937e54733"
+  ],
+  "notes": "G1, déclinaison de 350a6ab2 (« how to manage school backed by science (with sources) », génération 0 ; meilleur passage en 4,3 k vues, r 6,97), en anglais. 1re déclinaison. cta A. Conseils neufs, chacun appuyé sur une source vérifiée le 5/12 et listée sur la dernière slide : testing effect (https://en.wikipedia.org/wiki/Testing_effect : « long-term memory is increased when part of the learning period is devoted to retrieving information from memory »), spacing effect (https://en.wikipedia.org/wiki/Spacing_effect : « learning is more effective when study sessions are spaced out »), sommeil (https://en.wikipedia.org/wiki/Sleep_and_memory : « memories better consolidated by nocturnal sleep and daytime naps »), pomodoro (https://en.wikipedia.org/wiki/Pomodoro_Technique : 25 minutes, courtes pauses, Francesco Cirillo). Formulations prudentes, aucune promesse chiffrée. Routine du 5/12 sur BLEO (par_jour passé de 18 à 9 le 4/12, décision d'Adrien : 30 % de full tests au plus ; angle de placement appliqué à la slide Sophia ; slide Sophia jamais sur une personne reconnaissable ; validation automatique à 1 h, aperçus relus avant dépôt). Jauge : 3 full tests et 6 déclinaisons ; seules 5 lignes de la boîte sont déclinables (1 à 4, et 5 avec de vraies sources vérifiées), donc 8 posts : 5 déclinaisons et 3 full tests, plutôt que dépasser 30 % de full tests. Lignes sautées : 6 et 8 (accroches de plus de 120 caractères), 7 (accroche exigée bancale), 9 (« tinas ai ») et suivantes.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f52ba5fa",
+      "texte_overlay": "how to manage school\nbacked by science (with sources)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "fc246b41",
+      "texte_overlay": "1. test yourself instead of rereading\n\nclose the book and try to recall it.\nretrieval practice beats rereading. (1)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ff965bde",
+      "texte_overlay": "2. spread your study sessions out\n\nthree short sessions over a week\nwork better than one long night. (2)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a1db183b",
+      "texte_overlay": "3. protect your sleep before exams\n\nsleep helps your brain\nconsolidate what you learned. (3)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "d6437a29",
+      "texte_overlay": "4. work in 25-minute blocks\n\nthe pomodoro technique:\n25 minutes of focus, then a short break. (4)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "fc4b18e6",
+      "texte_overlay": "5. look beyond the syllabus\n\nbefore, i only knew what was on the exam.\nnow i learn one new thing every morning. and real context makes every subject easier.",
+      "texte_sophia": "5. look beyond the syllabus\n\nbefore, i only knew what was on the exam.\nnow i open the Sophia app every morning. and real context makes every subject easier.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "29893f99",
+      "texte_overlay": "sources:\n\n(1) wikipedia: testing effect\n(2) wikipedia: spacing effect\n(3) wikipedia: sleep and memory\n(4) wikipedia: pomodoro technique",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -36,10 +36,15 @@ SONS = [
 SOPH_OK = ["surf", "wave", "ocean", "back to the camera", "silhouette", "swimming", "underwater", "diving", "laptop",
            "desk", "book", "coffee", "flat lay", "tennis court", "lighthouse", "skyline", "mountain", "landscape",
            "beach", "sunset", "sky", "forest", "lake", "river", "road", "bridge", "building", "field", "clouds", "plate",
-           "notebook", "chess", "piano", "guitar", "watch", "sea"]
+           "notebook", "chess", "piano", "guitar", "watch", "sea",
+           "street", "night", "window", "rain", "snow", "interior", "kitchen", "food", "shoes", "sneakers", "jacket",
+           "shelf", "vinyl", "record", "camera", "bicycle", "boat", "sail", "tree", "garden", "flower", "stairs", "sunrise"]
 SOPH_NON = ["edge of a swimming pool", "face", "portrait", "smiling", "looking at the camera", "two people", "three people",
             "group", "woman", "girl", "child", "showroom", "mercedes", "car",
-            "superman", "batman", "superhero", "spider", "cape", "costume", "actor", "celebrity", "monk", "yak", "lama"]
+            "superman", "batman", "superhero", "spider", "cape", "costume", "actor", "celebrity", "monk", "yak", "lama", "joker", "prison", "bars", "jail", "mask", "bane", "helmet", "villain", "vader", "star wars", "knight", "man swimming in the ocean", "shirtless", "walking"]
+
+# images vues sur un aperçu avec un visage reconnaissable : jamais sur la slide Sophia
+SOPH_EXCLUS = {"06e69b66", "0ca3b0a3", "1af3af0f", "3089a52f", "3c25311a", "418f56c3", "4afa79ac", "4d3a1468", "4f9f0624", "683dda1a", "99d2bcf3", "a04728e0", "a71f427e", "b71971e6", "c1b128f0", "d080a54e", "d947496d", "d9a6d9f7", "f01d70fc", "fc7de629"}
 
 CACHE = "donnees/cache/empreintes.json"
 
@@ -96,13 +101,20 @@ def main():
     if any(dist(k, t) < 12 for t in pris): return False
     return True
   def lum(k): return FP[k]["lum"]
-  couv = sorted([k for k in IM if IM[k]["est_hook"] and k in FP and ok(k)], key=lambda k: (not 12 <= lum(k) < 95, IM[k]["used_count"], k))
-  corps = sorted([k for k in IM if not IM[k]["est_hook"] and k in FP and ok(k)], key=lambda k: (IM[k]["used_count"], k))
-  soph = sorted([k for k in IM if k in FP and lum(k) < 130  
+  # style à préférer (jamais une exclusion) : bande de texte assez sombre et pas de texte déjà incrusté
+  def texte(k): return any(w in leg(k) for w in ["text", "quote", "words", "caption", "collage", "written", "letter"])
+  couv = sorted([k for k in IM if IM[k]["est_hook"] and k in FP and ok(k)], key=lambda k: (not 12 <= lum(k) < 95 or texte(k), IM[k]["used_count"], k))
+  corps = sorted([k for k in IM if not IM[k]["est_hook"] and k in FP and ok(k)], key=lambda k: (lum(k) >= 90 or texte(k), IM[k]["used_count"], k))
+  soph = sorted([k for k in IM if k in FP and k not in SOPH_EXCLUS and lum(k) < 200  
                  and any(w in leg(k) for w in SOPH_OK) and not any(w in leg(k) for w in SOPH_NON)
                  and not (re.search(r"\b(man|men|person|people|boy|guy|player)\b", leg(k))
                           and not any(w in leg(k) for w in ["back to the camera", "silhouette", "swimming", "underwater", "diving", "surfer"]))],
-                key=lambda k: (IM[k]["used_count"], k))
+                key=lambda k: (lum(k) >= 110 or texte(k), IM[k]["used_count"], k))
+  # secours quand les décors connus sont épuisés : image sombre dont la légende ne parle d'aucune personne ni d'aucun personnage
+  PERSONNE = SOPH_NON + ["face", "portrait", "couple", "screenshot", "text", "quote", "statue", "movie", "still from", "film",
+                         "knight", "scene", "his ", "her ", "woman", "man ", "men ", "person", "people", "boy", "guy", "player"]
+  soph += sorted([k for k in IM if k in FP and k not in SOPH_EXCLUS and k not in soph and lum(k) < 150
+                  and not any(w in leg(k) for w in PERSONNE)], key=lambda k: (lum(k) >= 85, IM[k]["used_count"], k))
   for d in D:
     if d.get("cov"): pris.append(d["cov"])
   ordre_sons = sorted(range(len(SONS)), key=lambda i: (sons20.count(SONS[i][1]), i))[:7]

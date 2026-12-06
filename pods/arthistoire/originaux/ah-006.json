@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-006",
+  "type_bleo": "full_test",
+  "titre": "Pour peindre ce tableau, Rosa Bonheur a dû demander à la police le droit de porter un pantalon. 🐎 #art #histoire #peinture #rosabonheur",
+  "musique_titre": "Golden Brown (Slowed Down Version)",
+  "musique_url": "https://www.tiktok.com/music/golden-brown-slowed-down-version-7528025040475179025",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : The Horse Fair, Rosa Bonheur, 1852-1855, The Met 87.25, objet 435702, domaine public. Faits : (Wikipédia en « The Horse Fair ») le marché aux chevaux du boulevard de l'Hôpital à Paris, l'hôpital de la Salpêtrière en fond ; elle y va deux fois par semaine pendant un an et demi (été 1850 - fin 1851), où elle fait les croquis dont naîtra le tableau ; elle demande à la police de Paris une « permission de travestissement » pour s'habiller en homme et ne pas attirer l'attention ; exposé au Salon de 1853 ; la reine Victoria demande une présentation privée à Buckingham Palace ; (Wikipédia en « Rosa Bonheur ») dans les années 1850 elle dut demander à la police le droit de porter un pantalon. Écarté : l'autoportrait supposé parmi les cavaliers (« it has been suggested »). Accroches écartées : « ELLE A DÛ SE DÉGUISER EN HOMME », « CE TABLEAU A ÉTÉ PEINT PAR UNE FEMME ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "6fcece88",
+      "texte_overlay": "ELLE VOULAIT SEULEMENT\nPEINDRE DES CHEVAUX\nET POURTANT ...",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ee292866",
+      "texte_overlay": "Paris, 1850.\nLe marché aux chevaux du boulevard de l'Hôpital.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "8d3cb9f2",
+      "texte_overlay": "Un monde d'hommes.\nUne femme y attire tous les regards.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "33ad3058",
+      "texte_overlay": "Alors Rosa Bonheur demande à la police\nle droit de s'habiller en homme.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "9754167a",
+      "texte_overlay": "Pendant un an et demi,\nelle y vient deux fois par semaine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "e4e6119c",
+      "texte_overlay": "Elle remplit ses carnets de croquis.\nLe tableau naîtra de ces dessins.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "04895a22",
+      "texte_overlay": "Au Salon de 1853, c'est un triomphe.\nLa reine Victoria demande à le voir en privé.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "98bc6519",
+      "texte_overlay": "Le Marché aux chevaux\nRosa Bonheur\n1852-1855",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

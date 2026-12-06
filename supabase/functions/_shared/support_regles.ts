@@ -24,8 +24,8 @@ export const TEXTES = {
   /** 7. Message vide ou flou. */
   flou: "What exactly is happening? You can send a screenshot.",
   meme_probleme: "Thanks, we've added you to the same issue. We'll update you there.",
-  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même ou passe par Slack. */
-  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or post your question in Slack in #posting-help. The team will pick it up there.",
+  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même. 05/12 : là où il a écrit, jamais vers Slack. */
+  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or simply reply here. The team will pick it up.",
   /** 8. Le posteur dit que ce n'est pas réglé. */
   rouverte: "Sorry it's still not fixed. The team is looking at it again with everything you sent.",
   /** 7. Le minimum quand l'équipe doit regarder. */
@@ -67,7 +67,10 @@ const PAS_REGLE = /(still|again|always)\s+(not|doesn'?t|isn'?t|can'?t|the\s+same
 const QUESTION_STATUT = /(still\s+(in|active|part|working|with\s+you|employed|on\s+the\s+team)|am\s+i\s+(fired|kicked|removed|out|stopped|done)|(was|were|been|got)\s+(i\s+)?(fired|kicked|removed|stopped|terminated|killed|deleted|deactivated|banned)|(account|contract|profile)\s+(was\s+|is\s+|has\s+been\s+)?(deleted|deactivated|disabled|closed|ended|stopped|terminated|removed)|access\s+(denied|refused|removed)|can'?t\s+(log\s?in|access)\s+(anymore|any\s+more)|why\s+(was|is)\s+my\s+(account|contract)|est-ce\s+que\s+je\s+(suis|fais)\s+toujours|compte\s+(supprimé|désactivé|bloqué)|contrat\s+(terminé|arrêté|fini)|sigo\s+(activo|dentro)|cuenta\s+(eliminada|desactivada)|ancora\s+attiv|account\s+(eliminato|disattivato)|noch\s+aktiv|konto\s+(gelöscht|deaktiviert))/i;
 
 /** 6. Une demande d'arrêt claire (STOP, fin de contrat, supprimer le compte). */
-const DEMANDE_ARRET = /^\s*stop\s*[.!]*\s*$|\b(i\s+(want|would\s+like|wish|need)\s+to\s+(stop|quit|leave|end|cancel|terminate)|please\s+(stop|end|close|cancel|terminate|delete)\s+(my\s+)?(contract|account|collaboration)|(delete|close|remove|deactivate|cancel)\s+my\s+(account|contract|profile)|i\s+(quit|resign)|i('m|\s+am)\s+(quitting|leaving|out)|je\s+(veux|souhaite)\s+(arr[eê]ter|quitter|supprimer)|(quiero|deseo)\s+(dejar|parar|cancelar|eliminar)|voglio\s+(smettere|lasciare|cancellare)|ich\s+(möchte|will)\s+(aufhören|kündigen|löschen))/i;
+const DEMANDE_ARRET = /^\s*stop\s*[.!]*\s*$|\b(i\s+(want|would\s+like|wish|need)\s+to\s+(stop|quit|leave|end|cancel|terminate)|(don'?t|do\s+not|no\s+longer)\s+want\s+to\s+(continue|work|post)|i\s+(want|would\s+like)\s+to\s+stop\s+posting|please\s+(stop|end|close|cancel|terminate|delete)\s+(my\s+)?(contract|account|collaboration)|(delete|close|remove|deactivate|cancel)\s+my\s+(account|contract|profile)|i\s+(quit|resign)|i('m|\s+am)\s+(quitting|leaving|out)|je\s+(veux|souhaite)\s+(arr[eê]ter|quitter|supprimer)|(quiero|deseo)\s+(dejar|parar|cancelar|eliminar)|voglio\s+(smettere|lasciare|cancellare)|ich\s+(möchte|will)\s+(aufhören|kündigen|löschen))/i;
+
+/** 19/11 (Max) : les demandes d'arrêt dans les autres langues (2 demandes en turc le 19/11). */
+const DEMANDE_ARRET_LANGUES = /(bırakmak|ayrılmak|durdurmak|sonlandırmak|bitirmek|iptal\s+etmek)\s+istiyorum|devam\s+etmek\s+istemiyorum|(sözleşme(mi|yi)|hesabımı|işi)\s+(feshet|sonlandır|iptal\s+et|sil|bırak|bitir)|çalışmayı\s+bırak|quero\s+(parar|sair|cancelar|desistir|encerrar)|não\s+quero\s+(mais\s+)?continuar|no\s+quiero\s+(seguir|continuar)|(quiero|deseo)\s+(terminar|renunciar|darme\s+de\s+baja)|je\s+ne\s+(veux|souhaite)\s+plus\s+(continuer|travailler|poster)|arr[êe]ter\s+(la\s+collaboration|mon\s+contrat|de\s+poster)|non\s+voglio\s+più\s+continuare|voglio\s+(terminare|interrompere)|nicht\s+mehr\s+weitermachen|(chcę|chciał(a|bym))\s+(zrezygnować|zakończyć|przestać)|rezygnuję|vreau\s+să\s+(renunț|mă\s+opresc|închei)|(ki\s+szeretnék\s+lépni|abba\s+szeretném\s+hagyni|be\s+szeretném\s+fejezni)/iu;
 
 export function lienUpwork(texte: string): string | null {
   const m = texte.match(LIEN_UPWORK);
@@ -82,7 +85,7 @@ export function estProfilUpwork(lien: string): boolean {
  * Le cas réglé par une réponse fixe, d'après le message seul (le modèle peut aussi l'avoir classé : voir
  * casDeCategorie). `attenteLienUpwork` : le posteur a demandé l'exception Upwork et on attend son lien.
  */
-export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" | null; attenteLienUpwork: boolean }): { cas: CasFixe; lien?: string; meme_que?: string } {
+export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" | "mellow" | null; attenteLienUpwork: boolean }): { cas: CasFixe; lien?: string; meme_que?: string } {
   const t = message.trim();
   const lien = lienUpwork(t);
   if (lien && (o.attenteLienUpwork || o.plateforme === "ruul")) return { cas: "upwork_lien", lien };
@@ -97,7 +100,7 @@ export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" 
 }
 
 /** Le cas d'après la catégorie donnée par le modèle (quand le message n'a pas été reconnu par les règles). */
-export function casDeCategorie(categorie: string, plateforme: "ruul" | "upwork" | null): CasFixe {
+export function casDeCategorie(categorie: string, plateforme: "ruul" | "upwork" | "mellow" | null): CasFixe {
   if (categorie === "lien_post") return "lien_post";
   if (categorie === "paie_upwork" && plateforme === "ruul") return "upwork_demande";
   if (categorie === "parrainage_cash") return "parrainage_cash";
@@ -107,7 +110,158 @@ export function casDeCategorie(categorie: string, plateforme: "ruul" | "upwork" 
 
 export const estPasRegle = (t: string) => PAS_REGLE.test(t);
 export const estQuestionStatut = (t: string) => QUESTION_STATUT.test(t);
-export const estDemandeArret = (t: string) => DEMANDE_ARRET.test(t);
+export const estDemandeArret = (t: string) => DEMANDE_ARRET.test(t.replace(/[’‘]/g, "'")) || DEMANDE_ARRET_LANGUES.test(t);
+
+/**
+ * 21/11 (Max) : « stop » sans demande claire : frustration ou condition (« I'm going to stop if… », « maybe I'll quit »,
+ * « bırakacağım eğer… »). Une seule question : « Do you want to end our collaboration? Yes / No ». Jamais « the app
+ * stopped », « stop sending me… » (ce ne sont pas des arrêts).
+ */
+const ARRET_DOUTE = /\b(going\s+to|gonna|will|might|may|thinking\s+(of|about)|considering)\s+(stop|quit|leave|give\s+up)\b|\b(stop|quit|leave|give\s+up)\b[^.?!]{0,40}\b(if|unless)\b|\b(if|unless)\b[^.?!]{0,60}\b(i('ll|\s+will)?\s+)(stop|quit|leave)\b|bırakaca[ğg]ım|bırakabilirim|vazgeçece[ğg]im|je\s+vais\s+(arr[eê]ter|quitter)|voy\s+a\s+(dejar|parar)|vou\s+(parar|desistir)|smetterò|ich\s+werde\s+aufhören/iu;
+const PAS_UN_ARRET = /\b(app|application|page|video|upload|site|dashboard|it|button|phone|ruul)\b[^.?!]{0,25}\b(stopped|stops|stop\s+working)|\bstop\s+(sending|emailing|messaging|spamming|notif)|durdu|çalışmıyor/iu;
+export const estArretDouteux = (t: string) => {
+  const x = t.replace(/[’‘]/g, "'");
+  return !estDemandeArret(x) && !PAS_UN_ARRET.test(x) && ARRET_DOUTE.test(x);
+};
+export const QUESTION_ARRET = "Do you want to end our collaboration? Yes / No";
+/** La réponse précédente du bot était la question d'arrêt. */
+export const aDemandeArret = (reponsePrecedente: string | null | undefined) => /end our collaboration\?/i.test(reponsePrecedente ?? "");
+
+/** 19/11 (Max) : le code à 6 chiffres de Ruul (connexion, vérification) : il vient de Ruul, pas de nous. */
+const CODE_RUUL = /\b(6|six)[\s-]?(digit|digits|chiffres|dígitos|cifre|stellig|haneli|cyfr)|(verification|verify|login|one[\s-]?time|security|confirmation|access)\s+code|\b(otp|2fa)\b|code\s+(from|of|for|on)\s+ruul|ruul[^.?!]{0,60}\b(code|kod|código|codice)\b|\b(code|kod|kodu|código|codice|kodem)\b[^.?!]{0,60}\b(ruul|e-?mail|mail|didn'?t|never|not\s+(receiv|com|arriv)|gelmedi|gelmiyor|no\s+(me\s+)?lleg|não\s+(chega|recebi)|non\s+arriva|nie\s+(przyszedł|dostałem))|doğrulama\s+kodu|código\s+de\s+verifica|codice\s+di\s+verifica|kod\s+weryfikacyjny|bestätigungscode|code\s+de\s+(vérification|confirmation)/iu;
+
+/** 19/11 (Max) : « quand serai-je payé ? » (plusieurs langues) : jamais sans réponse. */
+const QUESTION_PAIE = /(when|what\s+day)[^.?!]{0,50}\b(paid|pay|payment|payout|money|invoice|salary)|\b(pending|unpaid|open)\s+(invoices?|payments?)|\b(not|never)\s+(been\s+)?paid|haven'?t\s+(been\s+)?(paid|received\s+(my\s+)?(pay|payment|money))|didn'?t\s+(get|receive)\s+(my\s+)?(pay|payment|money|salary)|where\s+is\s+my\s+(pay|payment|money)|\bpayment\s+status|quand\s+(est-ce\s+que\s+)?(je\s+)?(serai|vais\s+être|suis)\s+pay|pas\s+(encore\s+)?(été\s+)?pay[ée]|cu[aá]ndo\s+(me\s+)?(pagan|pagar[aá]n|cobro|voy\s+a\s+cobrar)|quando\s+(vou\s+)?(ser\s+pag|receb|serò\s+pagat|mi\s+pagate|arriva\s+il\s+pagamento)|wann\s+(werde\s+ich\s+)?(bezahlt|bekomme\s+ich)|ne\s+zaman\s+(ödeme|ödenecek|para|maaş)|ödeme(m)?\s+(ne\s+zaman|gelmedi|yapılmadı|almadım)|ödemeyi\s+almadım|kiedy\s+(dostanę|wypłat|zapłat|płatno)|când\s+(voi\s+fi\s+plătit|primesc\s+bani)|mikor\s+(fizet|kapom)/iu;
+const PAS_RECU = /(not|never|haven'?t|didn'?t)\s+(been\s+)?(receiv|got|get|arriv)|no\s+(he\s+)?recib|não\s+recebi|almadım|gelmedi|nie\s+dostałem|pas\s+re[çc]u|non\s+(ho\s+)?ricevut|nicht\s+(erhalten|bekommen)/i;
+
+/** 19/11 : « I haven’t received the payment », « 4 invoices… only one payment » : l'apostrophe typographique et « the ». */
+const PAIE_PAS_RECUE = /(haven|didn|hasn|wasn|weren|have\s+not|did\s+not|has\s+not)['’]?t?\s+(been\s+)?(received|got|gotten|get|paid)[^.?!]{0,30}\b(pay|payment|payments|money|salary|invoice)|\binvoices?\b[^.?!]{0,60}\b(paid|payment|received)|\b(paid|payment)[^.?!]{0,40}\binvoices?\b/i;
+const norm = (t: string) => t.replace(/[’‘]/g, "'");
+
+export const estCodeRuul = (t: string) => CODE_RUUL.test(norm(t));
+export const estQuestionPaie = (t: string) => QUESTION_PAIE.test(norm(t)) || PAIE_PAS_RECUE.test(t);
+export const ditPasRecu = (t: string) => PAS_RECU.test(norm(t)) || /\bonly\s+(received|got)\s+(one|1)\b/i.test(t);
+
+/** AAAA-MM-JJ à Paris. */
+function jourParis(d: Date): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+}
+
+function plusJours(jour: string, n: number): string {
+  const d = new Date(`${jour}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+/** Le samedi où l'arrêt est traité (les Kills ne se font que le samedi) : aujourd'hui si c'est samedi, sinon le prochain. */
+export function samediDeTraitement(maintenant: Date): string {
+  const jour = jourParis(maintenant);
+  const dow = new Date(`${jour}T12:00:00Z`).getUTCDay(); // 6 = samedi
+  return plusJours(jour, (6 - dow + 7) % 7);
+}
+
+/** « Saturday 21 Nov » (heure de Paris). */
+function jourLong(jour: string): string {
+  return new Date(`${jour}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short", timeZone: "Europe/Paris" });
+}
+
+/**
+ * 19/11 (Max) : la réponse à une demande d'arrêt, avec la vraie situation : traitée le samedi, dernière semaine payée
+ * le lundi suivant (par Ruul ou Upwork), et il peut arrêter de poster dès ce samedi. Jamais « continue de poster ».
+ */
+export function texteArret(canal: "ruul" | "upwork" | "mellow", maintenant: Date): string {
+  const samedi = samediDeTraitement(maintenant);
+  const lundi = plusJours(samedi, 2);
+  // 02/12 (Max) : un posteur Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement chez Ruul).
+  // 03/12 (Max) : un posteur Mellow est payé chaque lundi via Mellow.
+  const paie = canal === "ruul"
+    ? "Your last validated weeks will be paid via Ruul with your next payment."
+    : canal === "mellow"
+    ? `Your last week will be paid on ${jourLong(lundi)} via Mellow.`
+    : `Your last week will be paid on ${jourLong(lundi)} via Upwork.`;
+  return `Your stop request is registered. It will be processed on ${jourLong(samedi)}. ${paie} You can stop posting from ${jourLong(samedi)}.`;
+}
+
+/** 19/11 (Max) : le code à 6 chiffres vient de Ruul ; on ne peut pas l'envoyer. */
+export function texteCodeRuul(emailRuul: string | null): string {
+  return `The 6-digit code is sent by Ruul, not by Vik Studios, so we can't send it to you. On app.ruul.io, click "Resend code" and check your spam folder${emailRuul ? ` (the code goes to ${emailRuul})` : ""}.`;
+}
+
+const MANQUE_RUUL: Record<string, string> = {
+  NOT_REGISTERED: "create your Ruul account, verify your identity and add your bank account",
+  PENDING_AGREEMENTS: "accept the agreements",
+  PENDING_KYC: "verify your identity (KYC)",
+  PENDING_COLLECTION_ACCOUNT: "add your bank account",
+};
+
+/**
+ * 21/11 (Max) : la règle de paie Ruul, avec le délai de la validation bancaire.
+ * 02/12 (Max) : plus chaque lundi : Ruul impose 50 € au moins par paiement, le posteur est payé dès que ses semaines
+ * validées atteignent le minimum (toutes les N semaines). Le tarif par semaine ne change pas.
+ */
+export const REGLE_PAIE_RUUL = "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, " +
+  "you are paid via Ruul every few weeks: as soon as your validated weeks add up to the minimum. Your dashboard shows your next " +
+  "payment date and amount. With a 2nd account, you are paid more often. " +
+  "Because of bank validation, the money usually reaches your account 1 to 2 business days after a payment is sent.";
+
+const ECHECS_RUUL = new Set(["FAILED", "REJECTED", "CANCELLED", "CANCELED", "RETURNED", "ERROR", "DECLINED"]);
+
+/**
+ * 21/11 (Max) : « je n'ai pas reçu ma paie » : le lot est-il parti ? Oui, compte Ruul prêt, avant mercredi soir : la
+ * date d'envoi et l'arrivée attendue (pas d'escalade avant jeudi). Jeudi ou après, ou échec chez Ruul : à Max, avec
+ * le statut Ruul du paiement. null : rien d'envoyé (les autres réponses s'appliquent).
+ */
+export function paieRuulEnRoute(e: EtatReel, maintenant: Date): { texte: string; escalader: boolean; statut: string; semaine: string } | null {
+  if ((e.ruul?.onboarding ?? "") !== "READY") return null;
+  const p = [...e.paie].sort((a, b) => b.semaine.localeCompare(a.semaine))
+    .find((x) => !x.paye_at && x.ruul_statut && x.ruul_statut !== "PAID" && x.statut !== "annule");
+  if (!p) return null;
+  const statut = String(p.ruul_statut).toUpperCase();
+  const lundi = plusJours(p.semaine, 7);
+  const mercredi = plusJours(p.semaine, 9);
+  const montant = Number(p.total ?? p.montant ?? 0);
+  const jour = jourParis(maintenant);
+  if (ECHECS_RUUL.has(statut)) {
+    return { texte: "We're checking your payment with Ruul, you'll get an answer within 24 h.", escalader: true, statut, semaine: p.semaine };
+  }
+  if (jour <= mercredi) {
+    return {
+      texte: `Your payment of ${montant} $ for the week of ${dateCourte(p.semaine)} was sent on ${jourLong(lundi)}. ` +
+        `It usually arrives within 1 to 2 business days (by ${jourLong(mercredi)}), because of bank validation.`,
+      escalader: false, statut, semaine: p.semaine,
+    };
+  }
+  return { texte: "We're checking your payment with Ruul, you'll get an answer within 24 h.", escalader: true, statut, semaine: p.semaine };
+}
+
+/**
+ * 19/11 (Max) : « quand serai-je payé ? » pour un posteur Ruul, d'après son vrai statut de paiement :
+ * payé le [date] / envoyé, en attente de son action sur Ruul / pas encore payable (ce qui manque) / la règle (02/12 :
+ * payé dès que les semaines validées atteignent 50 €, la date sur le dashboard).
+ */
+export function textePaieRuul(e: EtatReel, maintenant: Date, emailRuul: string | null = null): string {
+  const lignes = [...e.paie].sort((a, b) => b.semaine.localeCompare(a.semaine));
+  const payee = lignes.find((p) => p.paye_at || p.ruul_statut === "PAID");
+  const envoyee = lignes.find((p) => !p.paye_at && p.ruul_statut && p.ruul_statut !== "PAID" && !["annule"].includes(p.statut ?? ""));
+  const onboarding = e.ruul?.onboarding ?? "NOT_REGISTERED";
+  const montant = (p: EtatReel["paie"][number]) => Number(p.total ?? p.montant ?? 0);
+  const regle = REGLE_PAIE_RUUL;
+  // 21/11 (Max) : lot parti, compte prêt : la validation bancaire de Ruul (1 à 2 jours ouvrés).
+  const enRoute = paieRuulEnRoute(e, maintenant);
+  if (enRoute) return enRoute.texte;
+  if (envoyee) {
+    return `Your payment of ${montant(envoyee)} $ for the week of ${dateCourte(envoyee.semaine)} was sent on Ruul and is waiting for your action there (identity or bank). Log in to app.ruul.io to finish it and receive it.`;
+  }
+  if (onboarding !== "READY") {
+    const manque = MANQUE_RUUL[onboarding] ?? MANQUE_RUUL.NOT_REGISTERED;
+    return `Not payable yet: you still need to ${manque} on app.ruul.io${emailRuul ? ` (with ${emailRuul})` : ""}. Then click "It's done" on your dashboard. ${regle}`;
+  }
+  if (payee) {
+    const le = payee.paye_at ? dateCourte(payee.paye_at) : null;
+    return `Your payment of ${montant(payee)} $ for the week of ${dateCourte(payee.semaine)} was paid${le ? ` on ${le}` : ""} via Ruul. ${regle}`;
+  }
+  return `Your Ruul account is ready. ${regle}`;
+}
 
 // ---------------------------------------------------------------------------------------------------------------
 // 6. La vraie situation (support_etat_reel).
@@ -115,7 +269,7 @@ export const estDemandeArret = (t: string) => DEMANDE_ARRET.test(t);
 
 export interface EtatReel {
   actif: boolean;
-  canal_paie: "ruul" | "upwork";
+  canal_paie: "ruul" | "upwork" | "mellow";
   cohorte: string | null;
   comptes: { handle: string | null; actif: boolean; non_renouveler: boolean | null; raison: string | null; le: string | null }[];
   comptes_actifs: number;
@@ -228,7 +382,7 @@ export function ligneStatut(e: EtatReel | null): string {
     s.statut === "kill" ? `kill${s.le ? ` le ${s.le.slice(0, 10)}` : ""}${s.raison ? ` (${s.raison})` : ""}` : s.statut === "arret_en_cours" ? "arrêt en cours" : "actif",
     warmup,
     e.cohorte ? `cohorte du ${e.cohorte}` : null,
-    e.canal_paie === "ruul" ? `Ruul${e.ruul?.onboarding ? ` ${e.ruul.onboarding}` : ""}` : "Upwork",
+    e.canal_paie === "ruul" ? `Ruul${e.ruul?.onboarding ? ` ${e.ruul.onboarding}` : ""}` : e.canal_paie === "mellow" ? "Mellow" : "Upwork",
     e.posts_semaine ? `posts semaine ${e.posts_semaine.publies}/${e.posts_semaine.prevus}` : null,
   ].filter(Boolean).join(" · ");
 }
@@ -242,8 +396,17 @@ export function etatDashboardTexte(e: EtatReel | null): string {
     `- warm-up : ${texteWarmup(e.warmup)}`,
     `- posts aujourd'hui : ${e.posts_aujourdhui?.publies ?? 0} publiés sur ${e.posts_aujourdhui?.prevus ?? 0} prévus`,
     `- posts cette semaine : ${e.posts_semaine?.publies ?? 0} publiés sur ${e.posts_semaine?.prevus ?? 0} prévus (${e.posts_semaine?.liens ?? 0} avec lien)`,
-    `- canal de paie : ${e.canal_paie}${e.ruul ? ` (Ruul : ${e.ruul.onboarding ?? "?"})` : ""}`,
+    `- canal de paie : ${e.canal_paie}${e.ruul && e.canal_paie === "ruul" ? ` (Ruul : ${e.ruul.onboarding ?? "?"})` : ""}${e.canal_paie === "mellow" ? " (payé chaque lundi via Mellow ; son avancée Mellow est sur sa fiche)" : ""}`,
     `- paiements : ${e.paie.length ? e.paie.map((p) => `semaine ${p.semaine} ${p.total ?? p.montant ?? 0} $ ${p.paye_at ? "payé" : p.statut ?? ""}`).join(" ; ") : "aucun"}`,
     `- arrêt : ${e.arret ? `${e.arret.source ?? ""} ${e.arret.statut ?? ""} le ${(e.arret.le ?? "").slice(0, 10)} (${e.arret.motif ?? "sans motif"})` : "aucun"}`,
   ].join("\n");
+}
+
+/**
+ * 05/12 (Max) : un AUTRE posteur qui écrit dans le fil Slack d'une demande (« I have the same question ») n'est pas la
+ * suite de cette demande : son message devient sa propre demande (même fil pour la réponse), jamais rattaché au
+ * demandeur. Seul un auteur relié à un posteur différent compte : un auteur inconnu (pas relié) reste la suite du fil.
+ */
+export function estAutrePosteurDuFil(auteurPoster: string | null | undefined, demandePoster: string | null | undefined): boolean {
+  return !!auteurPoster && !!demandePoster && auteurPoster !== demandePoster;
 }

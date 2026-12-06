@@ -20,9 +20,8 @@
  */
 import { supabase } from "@/lib/supabase/client";
 
-import { ecrireReglage } from "../api";
+import { ecrireReglage, invoke } from "../api";
 
-import type { RecruesMarche } from "./provenance";
 import {
   lireCibleApplications,
   type CibleApplications,
@@ -84,6 +83,39 @@ function nombreOuNull(v: number | string | null | undefined): number | null {
   return Number.isFinite(n) ? n : null;
 }
 
+/** Taille d'une page de `simulation_repartition` (le max-rows par défaut de l'API). */
+const PAGE_SIMULATION = 1000;
+
+const cleStock = (labelId: string, langue: string | null | undefined) =>
+  `${labelId}|${String(langue ?? "").toLowerCase()}`;
+
+/**
+ * Le stock de chaque label dans chaque langue (0877, `stock_langue_labels`) :
+ * ses contenus valides jamais postés dans cette langue, ce que lit l'équilibre
+ * par langue du moteur (`joursReserve`). Ne lève jamais : sans la fonction
+ * (migration pas encore passée) ou en cas de panne, aucun chiffre, et le
+ * classement garde la réserve de flotte, comme le moteur.
+ */
+async function lireStocksLangue(applicationId: string, labels: string[]): Promise<Map<string, number>> {
+  const out = new Map<string, number>();
+  if (labels.length === 0) return out;
+  try {
+    const { data, error } = await supabase.rpc("stock_langue_labels", {
+      p_labels: labels,
+      p_application: applicationId,
+      p_langue: null,
+    });
+    if (error) return out;
+    for (const l of (data ?? []) as Array<{ label_id: string; langue: string; stock: number | string | null }>) {
+      const n = l.stock === null || l.stock === undefined ? NaN : Number(l.stock);
+      if (Number.isFinite(n)) out.set(cleStock(l.label_id, l.langue), n);
+    }
+  } catch {
+    // Pas de chiffre : réserve de flotte.
+  }
+  return out;
+}
+
 /**
  * Les marchés d'une application, triés du plus peuplé au moins peuplé.
  *
@@ -94,13 +126,28 @@ function nombreOuNull(v: number | string | null | undefined): number | null {
 export async function lireMarchesRepartition(
   applicationId: string,
 ): Promise<MarcheRepartition[]> {
-  const { data, error } = await supabase.rpc("simulation_repartition", {
-    p_application: applicationId,
-  });
-  if (error) throw error;
+  // La base rend au plus 1 000 lignes par appel (max-rows de l'API) : avec
+  // 50 marchés × 27 labels pour Sophia, la fin de l'alphabet (fr, hu, it, pl,
+  // pt-BR, ro, sr, sv, tr…) disparaissait de la page (27/11). On lit donc par
+  // pages, dans un ordre stable (langue, pays, label) pour ne rien sauter.
+  const lignes: LigneSimulation[] = [];
+  for (let debut = 0; ; debut += PAGE_SIMULATION) {
+    const { data, error } = await supabase
+      .rpc("simulation_repartition", { p_application: applicationId })
+      .order("langue")
+      .order("pays", { nullsFirst: true })
+      .order("label_id")
+      .range(debut, debut + PAGE_SIMULATION - 1);
+    if (error) throw error;
+    const page = (data ?? []) as LigneSimulation[];
+    lignes.push(...page);
+    if (page.length < PAGE_SIMULATION) break;
+  }
+
+  const stocks = await lireStocksLangue(applicationId, [...new Set(lignes.map((l) => l.label_id))]);
 
   const parMarche = new Map<string, MarcheRepartition>();
-  for (const l of (data ?? []) as LigneSimulation[]) {
+  for (const l of lignes) {
     const pays = l.pays ?? null;
     const k = `${l.langue}|${pays ?? ""}`;
     let m = parMarche.get(k);
@@ -126,6 +173,10 @@ export async function lireMarchesRepartition(
       pod_seul: l.pod_seul === true,
       livre_langue: l.livre_langue !== false,
       niveau_pod: nombreOuNull(l.niveau_pod),
+      // 0877 : le stock du label dans la langue du marché ; absent = réserve de flotte.
+      ...(stocks.has(cleStock(l.label_id, l.langue))
+        ? { stock_langue: stocks.get(cleStock(l.label_id, l.langue)) }
+        : {}),
       // Absent avant 0352 : on retombe sur le total, l'affichage d'avant.
       comptes_app: l.comptes_app === undefined || l.comptes_app === null ? nombre(l.comptes_total) : nombre(l.comptes_app),
     });
@@ -182,25 +233,31 @@ interface LigneRecrues {
   pays: string | null;
   recrues: number | string;
   recrues_site: number | string;
-  site_par_app: Record<string, number | string> | null;
+}
+
+/** Recrues d'un marché sur la fenêtre, et combien venaient du site. */
+export interface RecruesMarche {
+  langue: string;
+  pays: string | null;
+  /** Comptes créés sur la fenêtre, servis par l'assignation. */
+  recrues: number;
+  /** Parmi eux, ceux d'un poster venu du site de recrutement. */
+  recruesSite: number;
 }
 
 /** Nombre de jours sur lesquels on mesure la provenance des recrues. */
 export const PROVENANCE_JOURS = 30;
 
 /**
- * Combien de recrues par marché, combien venaient du site, et où le site les
- * a envoyées.
+ * Combien de recrues par marché, et combien venaient du site de recrutement.
  *
- * Ces recrues-là, le moteur ne les place pas : leur application est déjà
- * décidée quand il les voit. Sans ce chiffre, la page montrerait une cible
- * « 60 % Sophia » comme si les trois applications se disputaient chaque
- * recrue, alors qu'une partie est attribuée d'avance — en français, près
- * d'une sur deux.
- *
- * La répartition est MESURÉE, pas supposée (migration 0310) : le site décide
- * candidat par candidat et sait demander autre chose que Sophia. Le jour où
- * il le fait, la page suit sans qu'on y touche.
+ * UN CHIFFRE D'INFORMATION, plus une contrainte. Jusqu'au 19/11 le site
+ * choisissait l'application de ses candidats : ces recrues échappaient au
+ * moteur, et la page en déduisait un plancher par application et une cible
+ * « impossible ». Depuis, le moteur les place comme les autres
+ * (`choisirApplicationPourCompte`, manage-users) : la page dit seulement
+ * combien elles sont. La fonction SQL (0310, 0337) rend toujours leur
+ * ancienne répartition entre applications ; elle n'est plus lue.
  */
 export async function lireRecruesSite(
   jours: number = PROVENANCE_JOURS,
@@ -210,25 +267,20 @@ export async function lireRecruesSite(
   });
   if (error) throw error;
 
-  return ((data ?? []) as LigneRecrues[]).map((l) => {
-    const parApp: Record<string, number> = {};
-    for (const [slug, v] of Object.entries(l.site_par_app ?? {})) {
-      const n = nombre(v);
-      if (n > 0) parApp[slug] = n;
-    }
-    return {
-      langue: l.langue,
-      pays: l.pays ?? null,
-      recrues: nombre(l.recrues),
-      recruesSite: nombre(l.recrues_site),
-      siteParApp: parApp,
-    };
-  });
+  return ((data ?? []) as LigneRecrues[]).map((l) => ({
+    langue: l.langue,
+    pays: l.pays ?? null,
+    recrues: nombre(l.recrues),
+    recruesSite: nombre(l.recrues_site),
+  }));
 }
 
-/** La cible de répartition entre applications, si un admin en a posé une. */
+/**
+ * La cible de répartition entre applications, si un admin en a posé une.
+ * `slugs` : les applications qui peuvent recevoir un compte (`candidates.ts`).
+ */
 export async function lireCibleRepartitionApps(
-  slugsActifs: readonly string[],
+  slugs: readonly string[],
 ): Promise<CibleApplications> {
   const { data, error } = await supabase
     .from("reglages")
@@ -236,7 +288,39 @@ export async function lireCibleRepartitionApps(
     .eq("cle", "repartition_applications")
     .maybeSingle();
   if (error) throw error;
-  return lireCibleApplications(data?.valeur, slugsActifs);
+  return lireCibleApplications(data?.valeur, slugs);
+}
+
+/** La fonction SQL n'existe pas (encore) : PostgREST ne la trouve pas, ou Postgres. */
+function estFonctionAbsente(err: unknown): boolean {
+  const code = String((err as { code?: unknown } | null)?.code ?? "");
+  return code === "PGRST202" || code === "42883";
+}
+
+/**
+ * Les applications EN PRÉPARATION : inactives, mais déjà servies par au moins
+ * un label slideshow (`applications_en_preparation`, migration 0770). Elles
+ * peuvent recevoir de nouveaux comptes sans rien publier avant leur
+ * activation.
+ *
+ * La règle vit en SQL et le moteur lit LA MÊME fonction
+ * (`stats_choix_application`) : la page ne peut pas proposer une application
+ * que la création de compte ignorerait, ni l'inverse.
+ *
+ * Migration pas encore passée : aucune. La page se comporte alors comme avant
+ * (applications actives seules), ce qui est aussi ce que fait le moteur. Toute
+ * autre erreur lève : une panne ne doit pas faire disparaître une application
+ * de la cible sans le dire.
+ */
+export async function lireApplicationsEnPreparation(): Promise<string[]> {
+  const { data, error } = await supabase.rpc("applications_en_preparation");
+  if (error) {
+    if (estFonctionAbsente(error)) return [];
+    throw error;
+  }
+  return ((data ?? []) as Array<{ application_id?: unknown }>)
+    .map((l) => String(l.application_id ?? ""))
+    .filter(Boolean);
 }
 
 
@@ -403,4 +487,45 @@ export async function lireReglagesChoixLabelPoses(): Promise<boolean> {
   const v = data?.valeur;
   if (!v || typeof v !== "object" || Array.isArray(v)) return false;
   return CLES_BASE_REGLAGE_LABEL.some((cle) => (v as Record<string, unknown>)[cle] !== undefined);
+}
+
+/** Ce que rend la fermeture d'un label avec réaffectation (0794, `fermeture_labels.ts`). */
+export interface ReaffectationLabel {
+  dryRun: boolean;
+  deplaces: Array<{ compte_id: string; handle: string | null; langue?: string | null; de: string[]; vers: string; meme_theme?: boolean }>;
+  retires: Array<{ compte_id: string; handle: string | null; labels: string[] }>;
+  manuels: Array<{ compte_id: string; handle: string | null; raison: string }>;
+  /** Comptes pas encore traités (budget de temps) : rappeler. */
+  reportes: number;
+  erreurs: string[];
+}
+
+/**
+ * Réaffecte tout de suite les comptes d'un label fermé, dans le même thème
+ * d'abord (0794). `dryRun` : l'aperçu, rien n'est écrit. L'appel réel est borné
+ * en temps : tant que `reportes` n'est pas nul, il faut rappeler.
+ */
+export async function reaffecterLabelFerme(labelId: string, dryRun: boolean): Promise<ReaffectationLabel> {
+  const out = await invoke<{ ok: boolean; saute?: boolean; raison?: string; labels?: ReaffectationLabel; erreurs?: unknown }>(
+    "minuit-vnext",
+    { etapes: ["labels"], labels: [labelId], dryRun, forcer: true },
+  );
+  if (!out.labels) throw new Error(out.raison ?? "minuit-vnext : l'étape labels n'a rien rendu");
+  return out.labels;
+}
+
+/** Tous les comptes d'un label fermé, en plusieurs appels si besoin (6 au plus). */
+export async function reaffecterLabelFermeEnEntier(labelId: string): Promise<ReaffectationLabel> {
+  const total: ReaffectationLabel = { dryRun: false, deplaces: [], retires: [], manuels: [], reportes: 0, erreurs: [] };
+  for (let i = 0; i < 6; i++) {
+    const r = await reaffecterLabelFerme(labelId, false);
+    total.deplaces.push(...r.deplaces);
+    total.retires.push(...r.retires);
+    total.manuels.push(...r.manuels);
+    total.erreurs.push(...r.erreurs);
+    total.reportes = r.reportes;
+    // Plus rien à faire, ou un tour qui n'avance pas (que des comptes à voir à la main).
+    if (r.reportes === 0 || r.deplaces.length + r.retires.length === 0) break;
+  }
+  return total;
 }

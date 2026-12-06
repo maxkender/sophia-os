@@ -1,0 +1,2604 @@
+{
+  "id": "sg-028",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "6f7280f8-8673-4a05-8aae-9ed3374ec0dd",
+  "source": {
+    "url": "https://www.tiktok.com/@sagace.fr/video/7679488418337885473",
+    "vues": 153200,
+    "publie_le": "2026-08-29",
+    "accroche": "10 compétence 10/10 que tu peux apprendre au lieu de scrolle"
+  },
+  "titre": {
+    "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller",
+    "en": "10/10 skills you can learn instead of scrolling",
+    "de": "10/10 Skills, die du lernen kannst, statt zu scrollen",
+    "it": "Abilità 10/10 che puoi imparare invece di scrollare",
+    "pt-BR": "Habilidades 10/10 que você pode aprender em vez de rolar o feed",
+    "tr": "Kaydırmak yerine öğrenebileceğin 10/10 beceriler",
+    "ro": "Abilități 10/10 pe care le poți învăța în loc să dai scroll",
+    "cs": "Dovednosti 10/10, které se můžeš naučit místo scrollování",
+    "sr": "10 veština 10/10 koje možeš da naučiš umesto skrolovanja",
+    "hu": "10/10 készségek, amiket görgetés helyett megtanulhatsz",
+    "es-419": "10 habilidades 10/10 que puedes aprender en lugar de hacer scroll",
+    "sk": "10 zručností 10/10, ktoré sa môžeš naučiť namiesto scrollovania",
+    "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā",
+    "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja",
+    "pl": "10 umiejętności 10/10, których możesz się nauczyć zamiast scrollować",
+    "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan"
+  },
+  "legendes": {
+    "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
+    "en": "10/10 skills you can learn instead of scrolling #learnontiktok #selfimprovement #skills",
+    "de": "10/10 Skills, die du lernen kannst, statt zu scrollen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+    "it": "Abilità 10/10 che puoi imparare invece di scrollare #imparacontiktok #crescitapersonale #skills",
+    "pt-BR": "Habilidades 10/10 que você pode aprender em vez de rolar o feed #aprendanotiktok #desenvolvimentopessoal #habilidades",
+    "tr": "Kaydırmak yerine öğrenebileceğin 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+    "ro": "Abilități 10/10 pe care le poți învăța în loc să dai scroll #invatapetiktok #dezvoltarepersonala #abilitati",
+    "cs": "Dovednosti 10/10, které se můžeš naučit místo scrollování #učímesenatiktoku #osobnírozvoj #dovednosti",
+    "sr": "10 veština 10/10 koje možeš da naučiš umesto skrolovanja #učinatiktoku #samorazvoj #veštine",
+    "hu": "10/10 készségek, amiket görgetés helyett megtanulhatsz #tanuljtiktokon #önfejlesztés #készségek",
+    "es-419": "10 habilidades 10/10 que puedes aprender en lugar de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades",
+    "sk": "10 zručností 10/10, ktoré sa môžeš naučiť namiesto scrollovania #učímesanatiktoku #osobnýrozvoj #zručnosti",
+    "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
+    "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
+    "pl": "10 umiejętności 10/10, których możesz się nauczyć zamiast scrollować #uczsięnatiktoku #rozwójosobisty #umiejętności",
+    "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot"
+  },
+  "musique": {
+    "titre": "original sound - クリスティーナ",
+    "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+  },
+  "notes": "Déclinaison G1 de sg-004 (21/11) : titre, légende et couverture de sg-004 mot pour mot ; 5 autres compétences (faire un paquet cadeau, chanter juste, cirer ses chaussures, se tenir à table, cuire des pâtes), d'autres vraies vidéos natives ; Sophia en étape 4, cta C « CONNAÎTRE / L'HISTOIRE ». Deck sr (rattrapage du 25/11) : « cirer ses chaussures » devient « OČISTITI SVOJE CIPELE » (nettoyer ses chaussures, Praktična žena), faute de tuto serbe du cirage ; les pâtes sont des « makarone » (GIO KUHINJA). Decks hr et pl (rattrapage du 29/11) : hr « BONTON ZA STOLOM » (Konzum, le service et les couverts) et « SKUHATI TJESTENINU » (kuhaj i peci, pâtes à la poêle), faute de tuto croate des pâtes parfaites ; pl « WYPASTOWAĆ BUTY » (Klasyczne Buty).",
+  "slides": [
+    {
+      "type": "couverture",
+      "fr": {
+        "lignes": [
+          {
+            "t": "COMPÉTENCE",
+            "cap": 110
+          },
+          {
+            "t": "À APPRENDRE",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "AU LIEU",
+            "cap": 118
+          },
+          {
+            "t": "DE SCROLLER",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "en": {
+        "lignes": [
+          {
+            "t": "SKILLS",
+            "cap": 110
+          },
+          {
+            "t": "TO LEARN",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "INSTEAD OF",
+            "cap": 118
+          },
+          {
+            "t": "SCROLLING",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "de": {
+        "lignes": [
+          {
+            "t": "SKILLS",
+            "cap": 110
+          },
+          {
+            "t": "ZUM LERNEN",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "STATT ZU",
+            "cap": 118
+          },
+          {
+            "t": "SCROLLEN",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "it": {
+        "lignes": [
+          {
+            "t": "ABILITÀ",
+            "cap": 110
+          },
+          {
+            "t": "DA IMPARARE",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "INVECE DI",
+            "cap": 118
+          },
+          {
+            "t": "SCROLLARE",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "pt-BR": {
+        "lignes": [
+          {
+            "t": "HABILIDADES",
+            "cap": 110
+          },
+          {
+            "t": "PARA APRENDER",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "EM VEZ DE",
+            "cap": 118
+          },
+          {
+            "t": "ROLAR O FEED",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "tr": {
+        "lignes": [
+          {
+            "t": "KAYDIRMAK",
+            "cap": 110
+          },
+          {
+            "t": "YERİNE",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "ÖĞRENECEĞİN",
+            "cap": 118
+          },
+          {
+            "t": "BECERİLER",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "ro": {
+        "lignes": [
+          {
+            "t": "ABILITĂȚI",
+            "cap": 110
+          },
+          {
+            "t": "DE ÎNVĂȚAT",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "ÎN LOC SĂ",
+            "cap": 118
+          },
+          {
+            "t": "DAI SCROLL",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "cs": {
+        "lignes": [
+          {
+            "t": "DOVEDNOSTI",
+            "cap": 110
+          },
+          {
+            "t": "K NAUČENÍ",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "MÍSTO",
+            "cap": 118
+          },
+          {
+            "t": "SCROLLOVÁNÍ",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "sr": {
+        "lignes": [
+          {
+            "t": "VEŠTINE",
+            "cap": 110
+          },
+          {
+            "t": "KOJE MOŽEŠ DA NAUČIŠ",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "UMESTO",
+            "cap": 118
+          },
+          {
+            "t": "SKROLOVANJA",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "hu": {
+        "lignes": [
+          {
+            "t": "KÉSZSÉGEK",
+            "cap": 110
+          },
+          {
+            "t": "AMIKET MEGTANULHATSZ",
+            "couleur": "#f7b955",
+            "cap": 139
+          },
+          {
+            "t": "GÖRGETÉS",
+            "cap": 118
+          },
+          {
+            "t": "HELYETT",
+            "couleur": "#f7b955",
+            "cap": 152
+          }
+        ]
+      },
+      "es-419": {
+        "lignes": [
+          {
+            "t": "HABILIDADES",
+            "cap": 110
+          },
+          {
+            "t": "PARA APRENDER",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "EN LUGAR DE",
+            "cap": 118
+          },
+          {
+            "t": "HACER SCROLL",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "sk": {
+        "lignes": [
+          {
+            "t": "ZRUČNOSTI",
+            "cap": 110
+          },
+          {
+            "t": "NA NAUČENIE",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "NAMIESTO",
+            "cap": 118
+          },
+          {
+            "t": "SCROLLOVANIA",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "lv": {
+        "lignes": [
+          {
+            "t": "PRASMES",
+            "cap": 110
+          },
+          {
+            "t": "KO APGŪT",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "RITINĀŠANAS",
+            "cap": 118
+          },
+          {
+            "t": "VIETĀ",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "hr": {
+        "lignes": [
+          {
+            "t": "VJEŠTINE",
+            "cap": 110
+          },
+          {
+            "t": "KOJE MOŽEŠ NAUČITI",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "UMJESTO",
+            "cap": 118
+          },
+          {
+            "t": "SKROLANJA",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "pl": {
+        "lignes": [
+          {
+            "t": "UMIEJĘTNOŚCI",
+            "cap": 110
+          },
+          {
+            "t": "DO NAUKI",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "ZAMIAST",
+            "cap": 118
+          },
+          {
+            "t": "SCROLLOWANIA",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "fi": {
+        "lignes": [
+          {
+            "t": "TAIDOT,",
+            "cap": 110
+          },
+          {
+            "t": "JOTKA VOIT OPPIA",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "SELAAMISEN",
+            "cap": 118
+          },
+          {
+            "t": "SIJAAN",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "fr": {
+        "titre": [
+          "FAIRE UN",
+          [
+            {
+              "t": "PAQUET CADEAU",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "YiXhxA9a39A",
+          "titre": "🎁 Comment faire pour emballer un paquet cadeau ✨ TUTO FACILE",
+          "chaine": "Florie de Decobyflo",
+          "vues": "1,4 M de vues",
+          "date": "il y a 16 ans",
+          "duree": "5:39",
+          "avatar": "https://yt3.ggpht.com/blKncvql78n-gqab-NxyaPAMTtJFAUUK2D4BKJ4_h5lja-674K6kH4TW4CBZY4B_BScJJkcZ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min pour apprendre"
+        ]
+      },
+      "en": {
+        "titre": [
+          "WRAP",
+          [
+            {
+              "t": "A GIFT",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "l_pp-1qu9Ig",
+          "titre": "Giftology: How to Wrap a Box",
+          "chaine": "Hallmark",
+          "vues": "7.5M views",
+          "date": "12 years ago",
+          "duree": "1:54",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_ny5sur7EQ9gYZjwwi9mDs-ImKPuKnyUVNK4SxTgvOI6Q=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min to learn"
+        ]
+      },
+      "de": {
+        "titre": [
+          "GESCHENKE",
+          [
+            {
+              "t": "EINPACKEN",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "5g-8JZnLD8A",
+          "titre": "Geschenke verpacken - einfache Anleitung",
+          "chaine": "MsWellpappe",
+          "vues": "778.702 Aufrufe",
+          "date": "vor 8 Jahren",
+          "duree": "3:50",
+          "avatar": "https://yt3.ggpht.com/SrnGxJ0PFerEkOxMTcJyRx8sJr8EaF28DJaEPq0xAKD7R0vzXWTV8Bjh3IUeZFb6L0tB1OEG=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 Min. zum Lernen"
+        ]
+      },
+      "it": {
+        "titre": [
+          "INCARTARE",
+          [
+            {
+              "t": "UN REGALO",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "BmcBHAlEypU",
+          "titre": "Come impacchettare un regalo rettangolare | Gp Bimby &  co",
+          "chaine": "Miss. Giki",
+          "vues": "63K visualizzazioni",
+          "date": "4 anni fa",
+          "duree": "3:22",
+          "avatar": "https://yt3.ggpht.com/nUYfiHlsyrk2d_5gseC5pXeAxOVfAgRSbRhP8PaZu3lK-7lta15bkBwIH5u5a7tGPb0x1RyhYN8=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min per imparare"
+        ]
+      },
+      "pt-BR": {
+        "titre": [
+          "EMBRULHAR",
+          [
+            {
+              "t": "UM PRESENTE",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "Big8XBTwxP8",
+          "titre": "Como embrulhar uma caixa de papel de presente",
+          "chaine": "Dicas da Carol",
+          "vues": "262 mil visualizações",
+          "date": "há 4 anos",
+          "duree": "7:02",
+          "avatar": "https://yt3.ggpht.com/JkTCJrk1jVenqyXGa37vJoqq_tOgQS8sMYtregP63OsusPQqJxEz3jnPJqSbeB9FRU87x1vJJw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min para aprender"
+        ]
+      },
+      "tr": {
+        "titre": [
+          "HEDİYE",
+          [
+            {
+              "t": "PAKETLEMEK",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "EF1J68w82eM",
+          "titre": "Hediye Paketi Nasıl Yapılır? | Hediye Paketi Yapımı",
+          "chaine": "MigrosTV",
+          "vues": "363 B görüntüleme",
+          "date": "10 yıl önce",
+          "duree": "1:53",
+          "avatar": "https://yt3.ggpht.com/v8tvBQgwpbSKT1DeOQTrW58c9piWUw8bZnRGry_0W6E8QXg_ByycMyJzq94tyxtNjvlat_pvSw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "öğrenmek için 10 dk"
+        ]
+      },
+      "ro": {
+        "titre": [
+          "SĂ ÎMPACHETEZI",
+          [
+            {
+              "t": "UN CADOU",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "mB-FFPpccek",
+          "titre": "Cum sa impachetezi un cadou/ o cutie",
+          "chaine": "Lena",
+          "vues": "174 K vizionări",
+          "date": "acum 4 ani",
+          "duree": "3:01",
+          "avatar": "https://yt3.ggpht.com/jyq1DQ3rkr7UkHCFA3einpHlIA9c7aa7lmcntcBfcG3W3gi92vtZpuo9Oc1olwsvDEwTkU1Q=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min ca să înveți"
+        ]
+      },
+      "cs": {
+        "titre": [
+          "ZABALIT",
+          [
+            {
+              "t": "DÁREK",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "mClukoixbGU",
+          "titre": "Jak zabalit dárek - pevná krabice",
+          "chaine": "Slevomat",
+          "vues": "246 tis. zhlédnutí",
+          "date": "před 14 lety",
+          "duree": "1:35",
+          "avatar": "https://yt3.ggpht.com/kquQK1c_FWYVrimbo2gW1lCXxA1_Vbxn9rFC39BTaFNROAfs1n6amcAgidFqzvULdHoIKSABqw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min na naučení"
+        ]
+      },
+      "sr": {
+        "titre": [
+          "UMOTATI",
+          [
+            {
+              "t": "POKLON",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "sous": [
+          "10 min za učenje"
+        ],
+        "video": {
+          "id": "a1e8NczikZM",
+          "titre": "Kako da samo u nekoliko poteza spakujete veliki poklon - How to wrap a big gift",
+          "chaine": "Telegraf.rs TV",
+          "vues": "17 hilj. pregleda",
+          "date": "pre 10 godina",
+          "duree": "4:15",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4ASe8WFK0H4pdolP3gaMC-OiPSASEoxFwes61_gPpzg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "CSOMAGOLJ",
+          [
+            {
+              "t": "AJÁNDÉKOT",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "8uEgsMAL52U",
+          "titre": "Karácsonyi ajándék csomagolás segítség",
+          "chaine": "SegitunkFozni.hu",
+          "vues": "144 E megtekintés",
+          "date": "12 évvel ezelőtt",
+          "duree": "11:42",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_ku67YtW6F9mBn_ra5PYsa1JNgfsTOtvqaAy6fiOKeeow=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 perc a tanuláshoz"
+        ]
+      },
+      "es-419": {
+        "titre": [
+          "ENVOLVER",
+          [
+            {
+              "t": "UN REGALO",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "psMMAZOoa7s",
+          "titre": "Como envolver un regalo [basico]",
+          "chaine": "Craftingeek*",
+          "vues": "4.2 M de vistas",
+          "date": "hace 14 años",
+          "duree": "3:48",
+          "avatar": "https://yt3.ggpht.com/1lUejsOV8vOXX6Y6wp1j75jKezVfSI2qfyLSSJPZzXz5q996DIS1M4MgJ7dIwQzHOsrYU8X1nQ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min para aprender"
+        ]
+      },
+      "sk": {
+        "titre": [
+          "ZABALIŤ",
+          [
+            {
+              "t": "DARČEK",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "qcCP_zYEWnc",
+          "titre": "Pozrite sa, ako jednoducho a krásne zabaliť darčeky",
+          "chaine": "SME",
+          "vues": "43 tis. zhliadnutí",
+          "date": "pred 7 rokmi",
+          "duree": "6:58",
+          "avatar": "https://yt3.ggpht.com/ps1ial-uUChjL2_lekj2sWxSs1Q1JoUqAHUYJeHc_PZZhqgp1aiyyO-HPlHLzCBnSo1mpvxMJw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min na naučenie"
+        ]
+      },
+      "lv": {
+        "titre": [
+          "IESAIŅOT",
+          [
+            {
+              "t": "DĀVANU",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "R75YdD71zmM",
+          "titre": "Kā pareizi iesaiņot dāvanu kasti?",
+          "chaine": "Jauns․TV",
+          "vues": "1 tūkst. skatījumu",
+          "date": "pirms 2 gadiem",
+          "duree": "3:05",
+          "avatar": "https://yt3.ggpht.com/xJEUuoGzO9b7VPS9apRxe9TpJAT1iwGMd7QxuVn60ZrrasjsBafKOHBKOCNMtjdjAwgth1ECqQ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min mācību"
+        ]
+      },
+      "hr": {
+        "titre": [
+          "ZAMOTATI",
+          [
+            {
+              "t": "POKLON",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "HV7qrJFdbxs",
+          "titre": "Kako zamotati nepravilan poklon bez živciranja?",
+          "chaine": "Dom na kvadrat",
+          "vues": "4,6 tis. pregleda",
+          "date": "prije 11 mjeseci",
+          "duree": "6:08",
+          "avatar": "https://yt3.ggpht.com/5vw43TpfOqZX6pipeFMfLC6ZuHDipSRhOsx_N9zv9rXn7FFXWznkZJD_uh7AKxGxFyEt67KXOQ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min učenja"
+        ]
+      },
+      "pl": {
+        "titre": [
+          "ZAPAKOWAĆ",
+          [
+            {
+              "t": "PREZENT",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "ltF55JRoOCc",
+          "titre": "Jak zapakować prezent w papier krok po kroku?",
+          "chaine": "Ewelina Surlej – Creatywniej",
+          "vues": "780 tys. wyświetleń",
+          "date": "5 lat temu",
+          "duree": "5:42",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mFuTo7ghrlNIDPX3bZfZRs4JSswOvKBFRdqH7nrJXq5fw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min nauki"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "PAKETOI",
+          [
+            {
+              "t": "LAHJA",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "pr3h9yrzoOs",
+          "titre": "Paketoi kuin ammattilainen – oli paketin muoto mikä tahansa!",
+          "chaine": "Kotona",
+          "vues": "80 t. katselukertaa",
+          "date": "6 vuotta sitten",
+          "duree": "2:02",
+          "avatar": "https://yt3.ggpht.com/jEwIuF1OvOHAExjjmVChf8mmkY-2zRCryKqJoivD4SuUCjZO3zVqAuKho_lp-qj5ryqU17BF=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min opetteluun"
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "fr": {
+        "titre": [
+          "CHANTER",
+          [
+            {
+              "t": "JUSTE",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "nu2x4_0tguY",
+          "titre": "Comment chanter JUSTE la méthode INFAILLIBLE ! (apprendre à chanter juste)",
+          "chaine": "Elena Hurstel - Mentor et Coach Vocal",
+          "vues": "557 k vues",
+          "date": "il y a 5 ans",
+          "duree": "12:44",
+          "avatar": "https://yt3.ggpht.com/AES6WNyU6hhyvGyXrQLal2wUovpORrQ3rqJk1qnrOFqTLUlg0Mx-IMzx_twKBNc-dE0krgtisg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "Entraînement sur plusieurs jours"
+        ]
+      },
+      "en": {
+        "titre": [
+          "SING",
+          [
+            {
+              "t": "IN TUNE",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "jog-nfLldRI",
+          "titre": "Your FIRST Singing Lesson (Beginner Lesson from a REAL Vocal Coach)",
+          "chaine": "Ramsey Voice Studio",
+          "vues": "3.8M views",
+          "date": "4 years ago",
+          "duree": "11:06",
+          "avatar": "https://yt3.ggpht.com/nGsh720GwAaYxrrWiE8vHC1-462uhIRlmTntEPuITZh6MUWXtNV4iYa8X1yh605PYD6sYdZUkQI=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "practice over several days"
+        ]
+      },
+      "de": {
+        "titre": [
+          "RICHTIG",
+          [
+            {
+              "t": "SINGEN",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "LCx3g9Q9YUY",
+          "titre": "Sing mit! Der 1. Gesangsunterricht zum Mitmachen - singen lernen für Anfänger | singdu.de",
+          "chaine": "singDu",
+          "vues": "405.948 Aufrufe",
+          "date": "vor 5 Jahren",
+          "duree": "11:15",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_ncihqViJ8SZ3PvDg1mx46Nvmaz4YgllQtjDnsznBiZ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "Übung über mehrere Tage"
+        ]
+      },
+      "it": {
+        "titre": [
+          "CANTARE",
+          [
+            {
+              "t": "INTONATO",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "ShaUBylKdqw",
+          "titre": "Diventa un cantante intonato da fare invidia anche se credi di essere stonato come una campana.",
+          "chaine": "Salvatore Cilia - Voce al Top",
+          "vues": "110K visualizzazioni",
+          "date": "6 anni fa",
+          "duree": "6:40",
+          "avatar": "https://yt3.ggpht.com/rll1vEXgB6zzpBkf1jgi1UoF61xfgjbAFuumH6xwww5a-6uIvScnSxJaGrWy9u6fATr4ipOlIwk=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "allenamento in più giorni"
+        ]
+      },
+      "pt-BR": {
+        "titre": [
+          "CANTAR",
+          [
+            {
+              "t": "AFINADO",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "be2t3N5wgBI",
+          "titre": "COMO COMEÇAR A CANTAR: Primeiros Passos | Aula de Canto",
+          "chaine": "Cifra Club",
+          "vues": "2,8 mi visualizações",
+          "date": "há 4 anos",
+          "duree": "9:39",
+          "avatar": "https://yt3.ggpht.com/8VnmfIL6fFhhvUex818rd9t9sv9TkvvbQJKOMMRsCxan-NTdNSiboXjIK4HS48wpYMU6cQHg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "treino ao longo de vários dias"
+        ]
+      },
+      "tr": {
+        "titre": [
+          "DOĞRU",
+          [
+            {
+              "t": "ŞARKI SÖYLEMEK",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "EaxqMVBo_Xg",
+          "titre": "Sesim Kötü Şarkı Söyleyebilir Miyim?",
+          "chaine": "İzgi Gültekin",
+          "vues": "32 B görüntüleme",
+          "date": "1 yıl önce",
+          "duree": "8:53",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYCzCvPyHkXdrZzdBX-lX6b5mQf7FZwR-lBCSkg5xxOg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "birkaç gün pratik"
+        ]
+      },
+      "ro": {
+        "titre": [
+          "SĂ CÂNȚI",
+          [
+            {
+              "t": "CORECT",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "uZ9Dkohl2k4",
+          "titre": "🎶 SET VOCALIZE ÎNCĂLZIRE🎶 cu Andra Dan, profă de canto, îndrumător terapie vocală",
+          "chaine": "Andra Dan",
+          "vues": "188 K vizionări",
+          "date": "acum 3 ani",
+          "duree": "9:41",
+          "avatar": "https://yt3.ggpht.com/y2yECPrgUYg4l6rkXpnK_ZMs8aq2csNqEsilDpMO2BElWgPJw9ggKkO6P6bOce2f4jf1_AwdHw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "exercițiu câteva zile"
+        ]
+      },
+      "cs": {
+        "titre": [
+          "ZPÍVAT",
+          [
+            {
+              "t": "ČISTĚ",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "4g6zYXpI720",
+          "titre": "JAK SE NAUČIT ZPÍVAT #1 || Jak cvičit? Dělám to správně? Rozezpívání?",
+          "chaine": "Kristýna Krčmová",
+          "vues": "107 tis. zhlédnutí",
+          "date": "před 6 lety",
+          "duree": "13:26",
+          "avatar": "https://yt3.ggpht.com/XrnEcgwuu9ua0sM8s7GViwgD4_ISGbza8nk5XhViI1WnPDN-czo5YkWK0N4ZQRGLN-mz8H5h5A=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "trénink několik dní"
+        ]
+      },
+      "sr": {
+        "titre": [
+          "PEVATI",
+          [
+            {
+              "t": "ČISTO",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "sous": [
+          "Vežbanje nekoliko dana"
+        ],
+        "video": {
+          "id": "Kt0P6Wp7XNE",
+          "titre": "Tutorijal pevanja - Kako pevati bolje za par minuta",
+          "chaine": "Katarina Kovacevic",
+          "vues": "134 hilj. pregleda",
+          "date": "pre 7 godina",
+          "duree": "5:09",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcFkDbEj6v_rIndeUteLeQ_DEtrKgxvUwVcjfMYdYNnzQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "ÉNEKELJ",
+          [
+            {
+              "t": "TISZTÁN",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "2PrK5UY-KsY",
+          "titre": "3 Titok Hogy Jobban Énekelj Mint Valaha. 1 rész",
+          "chaine": "Tied a Hangod",
+          "vues": "23 E megtekintés",
+          "date": "4 évvel ezelőtt",
+          "duree": "3:11",
+          "avatar": "https://yt3.ggpht.com/Or0fRmtH2_RpAkTCYwmv9e-bhRWKE7TXEIUOkaIBaFjnjXBVPjF-B5ejID9OtuYj0PMFGN8rpg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "több napos gyakorlás"
+        ]
+      },
+      "es-419": {
+        "titre": [
+          "CANTAR",
+          [
+            {
+              "t": "AFINADO",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "QAlwo2BgKaU",
+          "titre": "🔥Como CANTAR afinado, COMO afinar la voz Ejercicios 🎵Clases de canto desde CERO, Natalia Bliss",
+          "chaine": "Natalia Bliss",
+          "vues": "996 k vistas",
+          "date": "hace 5 años",
+          "duree": "11:53",
+          "avatar": "https://yt3.ggpht.com/jhk8CLZtkp-OhYoxE8UeeNfdMXjcSzb1pYbX-oHNR91G83QrB1qgD7-Gq5CPwEy_X3YO7t5QGg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "Práctica de varios días"
+        ]
+      },
+      "sk": {
+        "titre": [
+          "SPIEVAŤ",
+          [
+            {
+              "t": "ČISTO",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "5Uq40vDKj0w",
+          "titre": "Lekcie spevu, alebo ako sa naučit spievat.",
+          "chaine": "vyuka spevu",
+          "vues": "114 tis. zhliadnutí",
+          "date": "pred 13 rokmi",
+          "duree": "3:26",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvzPYFYUdixIfgkhovAQhe7O9k8CJUzecuKPCE53D6JXc=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "Tréning na niekoľko dní"
+        ]
+      },
+      "lv": {
+        "titre": [
+          "DZIEDĀT",
+          [
+            {
+              "t": "TĪRI",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "rj18bNo971Q",
+          "titre": "Kā noturēt balss toni?",
+          "chaine": "Līvas Bondares Dziedāšanas klase",
+          "vues": "3,3 tūkst. skatījumu",
+          "date": "pirms 3 gadiem",
+          "duree": "5:14",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZU2nA5aEVwPP4q0jG9FfQlaIoxCMKE4ywz3O6cRBOhA=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "Vairāku dienu prakse"
+        ]
+      },
+      "hr": {
+        "titre": [
+          "PJEVATI",
+          [
+            {
+              "t": "ČISTO",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "9HeCSS4q82M",
+          "titre": "Vocalty -  Dosta \"propuhanog\" pjevanja - pjevaj punim glasom!",
+          "chaine": "VOCALTY - Oslobodi svoj glas",
+          "vues": "10 tis. pregleda",
+          "date": "prije 4 godine",
+          "duree": "2:05",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m6BBXpN6NtlF1jE0sS9t1ReO0xXY--YEqAP3bXQ0vraw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "Vježba kroz nekoliko dana"
+        ]
+      },
+      "pl": {
+        "titre": [
+          "ŚPIEWAĆ",
+          [
+            {
+              "t": "CZYSTO",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "Mh4Py9yLSAo",
+          "titre": "JAK ŚPIEWAĆ CZYSTO?",
+          "chaine": "Gosia Sacała",
+          "vues": "252 tys. wyświetleń",
+          "date": "7 lat temu",
+          "duree": "14:58",
+          "avatar": "https://yt3.ggpht.com/fYuQCdPSMPNPLgfoiQl87Mm-ty7aUoKQcyN1JHSJG60wD66enVLqFqC_81aLFPQTwdH6rWmVtgg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "Trening przez kilka dni"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "LAULA",
+          [
+            {
+              "t": "NUOTILLEEN",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "-7uGTmKde8U",
+          "titre": "LAULUVINKIT OSA 1 - KUINKA LÖYTÄÄ OMA ÄÄNI?",
+          "chaine": "Outonuotti",
+          "vues": "22 t. katselukertaa",
+          "date": "7 vuotta sitten",
+          "duree": "4:48",
+          "avatar": "https://yt3.ggpht.com/wZ3Ikv7gp6CNS8XnEUBo97EGVq2gB0McmL0wtMQakyOkroTEE1I5JPJz_LEqfMP43mM1wYPVwg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "harjoittelua useana päivänä"
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "app": "sophia",
+      "fr": {
+        "titre": [
+          "CONNAÎTRE",
+          [
+            {
+              "t": "L'HISTOIRE",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "ce que j'ouvre",
+            "au lieu de scroller."
+          ]
+        },
+        "sous": [
+          "5 min par jour"
+        ]
+      },
+      "en": {
+        "titre": [
+          "KNOW",
+          [
+            {
+              "t": "YOUR HISTORY",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "what I open",
+            "instead of scrolling."
+          ]
+        },
+        "sous": [
+          "5 min a day"
+        ]
+      },
+      "de": {
+        "titre": [
+          "GESCHICHTE",
+          [
+            {
+              "t": "VERSTEHEN",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "was ich öffne,",
+            "statt zu scrollen."
+          ]
+        },
+        "sous": [
+          "5 Min. am Tag"
+        ]
+      },
+      "it": {
+        "titre": [
+          "CONOSCERE",
+          [
+            {
+              "t": "LA STORIA",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "quello che apro",
+            "invece di scrollare."
+          ]
+        },
+        "sous": [
+          "5 min al giorno"
+        ]
+      },
+      "pt-BR": {
+        "titre": [
+          "CONHECER",
+          [
+            {
+              "t": "A HISTÓRIA",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "o que eu abro",
+            "em vez de rolar o feed."
+          ]
+        },
+        "sous": [
+          "5 min por dia"
+        ]
+      },
+      "tr": {
+        "titre": [
+          "TARİHİ",
+          [
+            {
+              "t": "ÖĞRENMEK",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "kaydırmak yerine",
+            "açtığım şey."
+          ]
+        },
+        "sous": [
+          "günde 5 dk"
+        ]
+      },
+      "ro": {
+        "titre": [
+          "SĂ ÎNVEȚI",
+          [
+            {
+              "t": "ISTORIE",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "ce deschid",
+            "în loc să dau scroll."
+          ]
+        },
+        "sous": [
+          "5 min pe zi"
+        ]
+      },
+      "cs": {
+        "titre": [
+          "ZNÁT",
+          [
+            {
+              "t": "HISTORII",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "co otevírám",
+            "místo scrollování."
+          ]
+        },
+        "sous": [
+          "5 min denně"
+        ]
+      },
+      "sr": {
+        "titre": [
+          "POZNAVATI",
+          [
+            {
+              "t": "ISTORIJU",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "sous": [
+          "5 min dnevno"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "ovo otvaram",
+            "umesto skrolovanja."
+          ]
+        }
+      },
+      "hu": {
+        "titre": [
+          "ISMERD",
+          [
+            {
+              "t": "A TÖRTÉNELMET",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "ezt nyitom meg",
+            "görgetés helyett."
+          ]
+        },
+        "sous": [
+          "napi 5 perc"
+        ]
+      },
+      "es-419": {
+        "titre": [
+          "CONOCER",
+          [
+            {
+              "t": "LA HISTORIA",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "lo que abro",
+            "en lugar de hacer scroll."
+          ]
+        },
+        "sous": [
+          "5 min al día"
+        ]
+      },
+      "sk": {
+        "titre": [
+          "POZNAŤ",
+          [
+            {
+              "t": "HISTÓRIU",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "toto otváram",
+            "namiesto scrollovania."
+          ]
+        },
+        "sous": [
+          "5 min denne"
+        ]
+      },
+      "lv": {
+        "titre": [
+          "ZINĀT",
+          [
+            {
+              "t": "VĒSTURI",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "to es atveru",
+            "ritināšanas vietā."
+          ]
+        },
+        "sous": [
+          "5 min dienā"
+        ]
+      },
+      "hr": {
+        "titre": [
+          "POZNAVATI",
+          [
+            {
+              "t": "POVIJEST",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "ovo otvaram",
+            "umjesto skrolanja."
+          ]
+        },
+        "sous": [
+          "5 min dnevno"
+        ]
+      },
+      "pl": {
+        "titre": [
+          "ZNAĆ",
+          [
+            {
+              "t": "HISTORIĘ",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "to otwieram",
+            "zamiast scrollować."
+          ]
+        },
+        "sous": [
+          "5 min dziennie"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "TUNNE",
+          [
+            {
+              "t": "HISTORIASI",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "tämän avaan",
+            "selaamisen sijaan."
+          ]
+        },
+        "sous": [
+          "5 min päivässä"
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "fr": {
+        "titre": [
+          "CIRER",
+          [
+            {
+              "t": "SES CHAUSSURES",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "5lFgd8bIDUM",
+          "titre": "Comment bien cirer ses chaussures en cuir ?",
+          "chaine": "Verygoodlord",
+          "vues": "115 k vues",
+          "date": "il y a 10 ans",
+          "duree": "2:12",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lHeAdbqzJ5eldbW8iT7Wa8LXybdq7R_dz2zP-8x3qHhEE=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min pour apprendre"
+        ]
+      },
+      "en": {
+        "titre": [
+          "POLISH",
+          [
+            {
+              "t": "YOUR SHOES",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "20Motb54GJI",
+          "titre": "How to Polish Your Leather Shoes | KIWI Shoe Care",
+          "chaine": "KIWI® Shoe Care UK",
+          "vues": "2.3M views",
+          "date": "11 years ago",
+          "duree": "1:50",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFSD0NDGoU8IwykMAa-s3zundxQSMftW4RV35axlpfSw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min to learn"
+        ]
+      },
+      "de": {
+        "titre": [
+          "SCHUHE",
+          [
+            {
+              "t": "RICHTIG PUTZEN",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "3qgQbFQfzoQ",
+          "titre": "Schuhe richtig putzen",
+          "chaine": "Maximilian Baumann",
+          "vues": "40.828 Aufrufe",
+          "date": "vor 9 Jahren",
+          "duree": "5:53",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvN57Y95_EK2Swpgkj4VQLo7iUTO3iYsgI4NoV42PwHdY=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 Min. zum Lernen"
+        ]
+      },
+      "it": {
+        "titre": [
+          "LUCIDARE",
+          [
+            {
+              "t": "LE SCARPE",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "yo0ZJ9agV9o",
+          "titre": "Come LUCIDARE le scarpe eleganti in 5 MINUTI 👞",
+          "chaine": "Cura della Scarpa",
+          "vues": "30K visualizzazioni",
+          "date": "4 anni fa",
+          "duree": "2:31",
+          "avatar": "https://yt3.ggpht.com/UtLu1CWF-eOU-90V0979AgCaoI8BpzsZqTm5HUGX_GzwI12wU1FUepnnNUfTb3Ti1obUlIej2g=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min per imparare"
+        ]
+      },
+      "pt-BR": {
+        "titre": [
+          "ENGRAXAR",
+          [
+            {
+              "t": "OS SAPATOS",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "rUQ1T9nllLY",
+          "titre": "Como Engraxar os Sapatos",
+          "chaine": "Engravatando",
+          "vues": "253 mil visualizações",
+          "date": "há 9 anos",
+          "duree": "2:51",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0xGZGFzMDK5SYpXrZ0vNLDbx6CSjj2c4QEGlU8udt0Pk=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min para aprender"
+        ]
+      },
+      "tr": {
+        "titre": [
+          "AYAKKABI",
+          [
+            {
+              "t": "BOYAMAK",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "ARsOqEHccV0",
+          "titre": "Ayakkabı nasıl boyanır?",
+          "chaine": "Mynet",
+          "vues": "53 B görüntüleme",
+          "date": "11 yıl önce",
+          "duree": "1:48",
+          "avatar": "https://yt3.ggpht.com/IdixDFIZLwUdq0ehR6KxdYTm0yY6jG-yk0MKdVZsv9UsWYmgZ-r18q4CPILZVf0biab6oNo=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "öğrenmek için 15 dk"
+        ]
+      },
+      "ro": {
+        "titre": [
+          "SĂ LUSTRUIEȘTI",
+          [
+            {
+              "t": "PANTOFII",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "vXU2_Pbx7Ig",
+          "titre": "Luciu la pantofi",
+          "chaine": "Valentin Frunze",
+          "vues": "7,8 K vizionări",
+          "date": "acum 7 ani",
+          "duree": "7:47",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kK3p5zvgaupPh8bBFmxDgJ5fXGSj1-rvpJFKezKU7GjdE=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min ca să înveți"
+        ]
+      },
+      "cs": {
+        "titre": [
+          "VYLEŠTIT",
+          [
+            {
+              "t": "BOTY",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "bTMD7S6jXhQ",
+          "titre": "Jak krémovat boty a jak se starat o kožené boty",
+          "chaine": "StyleMate",
+          "vues": "37 tis. zhlédnutí",
+          "date": "před 10 lety",
+          "duree": "12:52",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxDN0PSKTObJFvKDnIr00_TTYFauAoOFNv_9JcMDghnw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min na naučení"
+        ]
+      },
+      "sr": {
+        "titre": [
+          "OČISTITI",
+          [
+            {
+              "t": "SVOJE CIPELE",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "sous": [
+          "15 min za učenje"
+        ],
+        "video": {
+          "id": "gavm5y0Xx9o",
+          "titre": "Praktična žena - Kako da očistimo cipele?",
+          "chaine": "Prakticna zena",
+          "vues": "6 hilj. pregleda",
+          "date": "pre 6 godina",
+          "duree": "5:39",
+          "avatar": "https://yt3.ggpht.com/-E68F8tl3H22TyzHuukM4_cyu-2lPs0jhHFK0up4KmA-dBFqXmz0jM8m-l-9tRpsW9sI5v8G=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "TISZTÍTSD",
+          [
+            {
+              "t": "A CIPŐDET",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "cAQHOKmBh_s",
+          "titre": "Cipőtisztítás és gondozás",
+          "chaine": "Lukács László - Az élet iskolája",
+          "vues": "7,3 E megtekintés",
+          "date": "14 évvel ezelőtt",
+          "duree": "6:58",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOV3azcvK54Nuh5CP8thsh0arUTzgv8NLYfBBIqqyB3A=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 perc a tanuláshoz"
+        ]
+      },
+      "es-419": {
+        "titre": [
+          "LUSTRAR",
+          [
+            {
+              "t": "TUS ZAPATOS",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "wiXaf3PvWcg",
+          "titre": "Como bolear tus zapatos en 5 mins.",
+          "chaine": "Mi Yorch Style",
+          "vues": "367 k vistas",
+          "date": "hace 7 años",
+          "duree": "6:46",
+          "avatar": "https://yt3.ggpht.com/0IqoKipHH8CZZSAvhixAXdyMS6_uZ6G6dLOA4RukIYdqrNesI5daRqaWjzvKQPG0c24eowL9jw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min para aprender"
+        ]
+      },
+      "sk": {
+        "titre": [
+          "VYČISTIŤ",
+          [
+            {
+              "t": "TOPÁNKY",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "m8tdN7j9scQ",
+          "titre": "Návod ako vyčistiť vaše topánky z brúsenej kože",
+          "chaine": "Be Lenka",
+          "vues": "7,6 tis. zhliadnutí",
+          "date": "pred 5 rokmi",
+          "duree": "0:47",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mjWVDbgCDG17VskHnFNpDrJ4J7XNsXTJaMPGeIvj6T4eE=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min na naučenie"
+        ]
+      },
+      "lv": {
+        "titre": [
+          "KOPT",
+          [
+            {
+              "t": "APAVUS",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "cY5Gc9rIlwY",
+          "titre": "Ilgs apavu mūžs + kad jāiet pie kurpnieka",
+          "chaine": "PARĀDI MODI",
+          "vues": "2,6 tūkst. skatījumu",
+          "date": "pirms 11 gadiem",
+          "duree": "3:41",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_myiSJ87z2bMLbrrfTnlp3dopVY_c6ssEO-InmnKpXyWQ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min mācību"
+        ]
+      },
+      "hr": {
+        "titre": [
+          "OČISTITI",
+          [
+            {
+              "t": "KOŽNE CIPELE",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "FxkxQRR01k8",
+          "titre": "Kožne cipele su vam pune ogrebotina? Evo kako ih jednostavno očistiti koristeći samo jedan proizvod",
+          "chaine": "Večernji TV",
+          "vues": "7,3 tis. pregleda",
+          "date": "prije 3 godine",
+          "duree": "1:16",
+          "avatar": "https://yt3.ggpht.com/OFQd8zHNxbZS0D3DHkX7nmq6V6F1eTHnqYQA2t81br9PiHYgj760OdJ8odosM14b0vkoPoBlXw=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min učenja"
+        ]
+      },
+      "pl": {
+        "titre": [
+          "WYPASTOWAĆ",
+          [
+            {
+              "t": "BUTY",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "4xUfkmWtDIE",
+          "titre": "Jak poprawnie pastować obuwie? Jak pielęgnować i konserwować obuwie? Klasycznebuty.pl",
+          "chaine": "Klasyczne Buty",
+          "vues": "41 tys. wyświetleń",
+          "date": "9 lat temu",
+          "duree": "3:03",
+          "avatar": "https://yt3.ggpht.com/S_eL67oYcJi41RBNBXUMTD-SxK9f7xFLct4EkobZB6U4FqcL4G5o3j9sX8Z6KoQBAut1eS-qJSU=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min nauki"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "KIILLOTA",
+          [
+            {
+              "t": "KENKÄSI",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "0HXElPd3fNA",
+          "titre": "Näin teet pintanahkakenkien pikahuollon (VIDEO)",
+          "chaine": "Tyyliniekka",
+          "vues": "7,2 t. katselukertaa",
+          "date": "7 vuotta sitten",
+          "duree": "6:30",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nqps4dmIyBaTLNm9gdhs0Tbo8zchHg1p4wgZHWewr3VxE=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min opetteluun"
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "fr": {
+        "titre": [
+          "SE TENIR",
+          [
+            {
+              "t": "À TABLE",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "ycHhNl-7zOE",
+          "titre": "Bonnes Manières à Table : Comment se tenir ? 74 règles d'étiquette indispensables",
+          "chaine": "Apprendre les Bonnes Manières",
+          "vues": "634 k vues",
+          "date": "il y a 7 ans",
+          "duree": "9:09",
+          "avatar": "https://yt3.ggpht.com/ulfCcMMeA-6PUQBfbWBhHPMgPabQOQr7Npfv6R_P78EOYmkZA5SzyAguTEkkZRG_iHQmtK1ZL90=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 heure pour apprendre"
+        ]
+      },
+      "en": {
+        "titre": [
+          "MASTER",
+          [
+            {
+              "t": "TABLE MANNERS",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "FDGGv7z5r2c",
+          "titre": "Table Manners 101: Basic Dining Etiquette",
+          "chaine": "The Distilled Man",
+          "vues": "4.6M views",
+          "date": "9 years ago",
+          "duree": "9:27",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcQZlprkCtCD8v_lLh7dDZgpDnGvu0x5Z4HYxAgJHt6q4=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 hour to learn"
+        ]
+      },
+      "de": {
+        "titre": [
+          "GUTE",
+          [
+            {
+              "t": "TISCHMANIEREN",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "Tkh1bg3K22k",
+          "titre": "Tischmanieren",
+          "chaine": "BildungsTV",
+          "vues": "136.509 Aufrufe",
+          "date": "vor 13 Jahren",
+          "duree": "9:00",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mu2V600UDyCJ-5tMke1vsH8F7gqzkTIuk0mxF9hjWUz_M=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 Stunde zum Lernen"
+        ]
+      },
+      "it": {
+        "titre": [
+          "IL GALATEO",
+          [
+            {
+              "t": "A TAVOLA",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "agofe8DjA7w",
+          "titre": "Come usare il tovagliolo a tavola? 5 regole di Galateo utili! #GalateoDellaTavola #BonTon #Etiquette",
+          "chaine": "Elisa Motterle",
+          "vues": "2,8K visualizzazioni",
+          "date": "1 anno fa",
+          "duree": "4:40",
+          "avatar": "https://yt3.ggpht.com/Qxn_Auqb84vZSQAyyJhPIGBtV2rEQBCRHBW9sMy82R_XgOtzSbeRxOUTV2cpCNjLM-QkatN9ilk=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 ora per imparare"
+        ]
+      },
+      "pt-BR": {
+        "titre": [
+          "ETIQUETA",
+          [
+            {
+              "t": "À MESA",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "IABsvuVfkGI",
+          "titre": "ETIQUETA A MESA - 7 REGRAS INQUEBRÁVEIS | O que você nunca deve fazer durante a refeição!",
+          "chaine": "LaEtiqueta com Larissa",
+          "vues": "126 mil visualizações",
+          "date": "há 5 anos",
+          "duree": "9:48",
+          "avatar": "https://yt3.ggpht.com/ypMDCxrWh2FJBnwBrMFkYbJB-cSWy3Njm-CEHYM_7BFHE-y6rZ3tBAW6rw5Z9cIrTANA2AS92ig=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 hora para aprender"
+        ]
+      },
+      "tr": {
+        "titre": [
+          "SOFRA",
+          [
+            {
+              "t": "ADABI",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "H0oaqlQA_hY",
+          "titre": "Görgü kuralları, sofra adabı ve yemek kültürünün gizli sembolleri/ Yap-Yapma!",
+          "chaine": "Güneş Tulga",
+          "vues": "190 B görüntüleme",
+          "date": "6 yıl önce",
+          "duree": "4:37",
+          "avatar": "https://yt3.ggpht.com/aHFCKjIX80y-TsKfIq9w9eQ_3EoPxJyoTqnkBzx3oQ9dzzxLucBH2JSOb2N8IG0fQBMMWpW8=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "öğrenmek için 1 saat"
+        ]
+      },
+      "ro": {
+        "titre": [
+          "MANIERE",
+          [
+            {
+              "t": "LA MASĂ",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "tLk8JgvzbZc",
+          "titre": "Bunele maniere la masa | Reguli de eticheta❤️",
+          "chaine": "Andreea Balaban",
+          "vues": "296 K vizionări",
+          "date": "acum 6 ani",
+          "duree": "58:41",
+          "avatar": "https://yt3.ggpht.com/RlNLbWt93_okJFjSS0E80t3RIWAF6n8oZfFeswCmXLlmiqocQOXLfjQ3K1Fdom7zqLz3tg05LA=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 oră ca să înveți"
+        ]
+      },
+      "cs": {
+        "titre": [
+          "ETIKETA",
+          [
+            {
+              "t": "U STOLU",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "SgbJmkiuYBI",
+          "titre": "Etiketa stolování - jak ano a jak ne",
+          "chaine": "FSE UJEP",
+          "vues": "13 tis. zhlédnutí",
+          "date": "před 3 lety",
+          "duree": "10:08",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kz2wE5EdSjlsedqxxBuKMiJRvI56xEpsOpUWuLmuNTKQ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 hodina na naučení"
+        ]
+      },
+      "sr": {
+        "titre": [
+          "PONAŠATI SE",
+          [
+            {
+              "t": "ZA STOLOM",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "sous": [
+          "1 sat za učenje"
+        ],
+        "video": {
+          "id": "ZIKLXD1qG-I",
+          "titre": "Bonton u restoranu",
+          "chaine": "Nataša Ilić",
+          "vues": "87 hilj. pregleda",
+          "date": "pre 11 godina",
+          "duree": "5:35",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_ndSdVxsNWIJ10zBDthxUaYhrDnYXb3x3UJmG0HNqx3eQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "VISELKEDJ",
+          [
+            {
+              "t": "AZ ASZTALNÁL",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "974lJPczgy4",
+          "titre": "AZ ASZTALI ETIKETT 10 ALAPSZABÁLYA- amit mindenkinek illene tudni! | Polgár Tünde",
+          "chaine": "Polgár Tünde",
+          "vues": "15 E megtekintés",
+          "date": "1 évvel ezelőtt",
+          "duree": "22:36",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXrBMjThTBBdpElaqxZ8TB3jp_2qM_7C7qOgZKliKphg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 óra a tanuláshoz"
+        ]
+      },
+      "es-419": {
+        "titre": [
+          "MODALES",
+          [
+            {
+              "t": "EN LA MESA",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "01FnpNi9cao",
+          "titre": "ERRORES EN LA MESA: Modales y Etiqueta | Desiree Lowry",
+          "chaine": "Desiree Lowry",
+          "vues": "6.7 M de vistas",
+          "date": "hace 5 años",
+          "duree": "16:49",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kWJd1e3CnWDyAUkZsxFAnXc6aNRbYkEtAnYBuXsJqTMWU=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 hora para aprender"
+        ]
+      },
+      "sk": {
+        "titre": [
+          "ETIKETA",
+          [
+            {
+              "t": "PRI STOLE",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "FsJ4HTiX0ds",
+          "titre": "Spoločenská etiketa - Stolovanie v reštaurácií",
+          "chaine": "Ing. JUDr. Tomáš Leveš, MBE",
+          "vues": "11 tis. zhliadnutí",
+          "date": "pred 7 rokmi",
+          "duree": "2:05",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_ltXmn49HNLYiWzWIQ2OlE_t5aTp-iXPLVxquvDuwE6yy0=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 hodina na naučenie"
+        ]
+      },
+      "lv": {
+        "titre": [
+          "GALDA",
+          [
+            {
+              "t": "KULTŪRA",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "Mfpp5DuCsEY",
+          "titre": "Galda kultūra",
+          "chaine": "Pax Nax",
+          "vues": "1,6 tūkst. skatījumu",
+          "date": "pirms 11 gadiem",
+          "duree": "2:15",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mfSUyKdCYYICFwV6y56Km_zj6Z0jGdCAx5hgQljuPvtn4=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 stunda mācību"
+        ]
+      },
+      "hr": {
+        "titre": [
+          "BONTON",
+          [
+            {
+              "t": "ZA STOLOM",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "ZFOtAWtzKpE",
+          "titre": "DIY Sve što trebate znati o serviranju stola i pravilnom korištenju pribora za jelo",
+          "chaine": "Konzum",
+          "vues": "22 tis. pregleda",
+          "date": "prije 6 godina",
+          "duree": "1:15",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKWgPzSCJvr-toUEL7g5eFXFr0qDOTijYkzv2aNsA1t8c=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 sat učenja"
+        ]
+      },
+      "pl": {
+        "titre": [
+          "ZACHOWAĆ SIĘ",
+          [
+            {
+              "t": "PRZY STOLE",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "WWhtqAw1VWU",
+          "titre": "10 prostych zasad etykiety przy stole | Savoir-vivre",
+          "chaine": "Aleksandra Pakuła",
+          "vues": "119 tys. wyświetleń",
+          "date": "5 lat temu",
+          "duree": "11:14",
+          "avatar": "https://yt3.ggpht.com/YT8-OhQxesSd2ArBPdgsLVyx7wkzZ6dX5T6NkVkb2PoPeplG39Xv4ITS1d97KrTPHuoscHJ9pg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 godzina nauki"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "OSAA",
+          [
+            {
+              "t": "PÖYTÄTAVAT",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "C0AEzjWHoKQ",
+          "titre": "Millaisia ovat hyvät pöytätavat?",
+          "chaine": "Mahdollisuuksien Matkalaukut",
+          "vues": "6,6 t. katselukertaa",
+          "date": "3 vuotta sitten",
+          "duree": "4:49",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdQ77Xt0IgNPU694yYKgCx0xyxz7NTO1S967ayVH0MCY0=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 tunti opetteluun"
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "fr": {
+        "titre": [
+          "CUIRE",
+          [
+            {
+              "t": "DES PÂTES PARFAITES",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "LWde2ZX99Us",
+          "titre": "Comment cuire parfaitement les pâtes",
+          "chaine": "Ricardo Cuisine",
+          "vues": "112 k vues",
+          "date": "il y a 15 ans",
+          "duree": "1:37",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nf4llISJWONqrTLRQ8pA6ah8p_jsn59c4d_hzm_UP1jQ=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min pour apprendre"
+        ]
+      },
+      "en": {
+        "titre": [
+          "COOK",
+          [
+            {
+              "t": "PERFECT PASTA",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "u0p_dBCEDs4",
+          "titre": "How to Cook Pasta Perfectly: Here's Everything You Need to Know",
+          "chaine": "America's Test Kitchen",
+          "vues": "3M views",
+          "date": "13 years ago",
+          "duree": "2:21",
+          "avatar": "https://yt3.ggpht.com/sKzhpJifGA4tZFt-KHpQ7iUbc3FohuxAY7Gqiea8xOfMK_sb2iRsjkWzy8VEe8zlymCX6L0s=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min to learn"
+        ]
+      },
+      "de": {
+        "titre": [
+          "NUDELN",
+          [
+            {
+              "t": "RICHTIG KOCHEN",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "FXlPKj66P6E",
+          "titre": "Nudeln kochen – Tipps & Tricks für die perfekte Pasta | REWE Deine Küche",
+          "chaine": "REWE Deine Küche",
+          "vues": "235.102 Aufrufe",
+          "date": "vor 8 Jahren",
+          "duree": "2:16",
+          "avatar": "https://yt3.ggpht.com/6ICLmrRXwxYi-Dtkm5yu8BPBeGYEwYsAGj5a3sP6dUOUNZir2D3Pz7EkOoG4dgxN17AT0z9k=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 Min. zum Lernen"
+        ]
+      },
+      "it": {
+        "titre": [
+          "CUOCERE",
+          [
+            {
+              "t": "LA PASTA",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "_jetYnD_FrE",
+          "titre": "PASTA SENZA FUOCO (1) - Perché continuare a far bollire l'acqua è inutile",
+          "chaine": "Dario Bressanini",
+          "vues": "1,8 Mln visualizzazioni",
+          "date": "9 anni fa",
+          "duree": "3:47",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9Wb6xrZA-z9UKTiSTcP03OaiUyNHhA6Sz9uCUN3C8IBEq=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min per imparare"
+        ]
+      },
+      "pt-BR": {
+        "titre": [
+          "COZINHAR",
+          [
+            {
+              "t": "MACARRÃO",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "3RgQQ4YM5q8",
+          "titre": "COMO COZINHAR MACARRÃO NO PONTO CERTO - RECEITA PARA INICIANTES",
+          "chaine": "Maristela Furtado Coelho",
+          "vues": "197 mil visualizações",
+          "date": "há 2 anos",
+          "duree": "1:33",
+          "avatar": "https://yt3.ggpht.com/uBXfWSekKpwrIzH0_sq8ML0uW_gCwv4h0_V2ZYJz6OLNN5K6qfoVEpqrTe9VE--jI8Tikg4n=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min para aprender"
+        ]
+      },
+      "tr": {
+        "titre": [
+          "MAKARNA",
+          [
+            {
+              "t": "HAŞLAMAK",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "dEVKXhNU6As",
+          "titre": "SADE MAKARNA NASIL PİŞİRİLİR? İLK DEFA MAKARNA PİŞİRENLER İÇİN PÜF NOKTALARI İLE",
+          "chaine": "Serkan'ın Mutfağı",
+          "vues": "69 B görüntüleme",
+          "date": "3 yıl önce",
+          "duree": "4:20",
+          "avatar": "https://yt3.ggpht.com/5TRzBAXuO2Iy1--gbsytt5oGsYOLnEmpzb49kpnL2mOgaU3OwzYUdJDtO5byqqEIqgQYBtOsuA=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "öğrenmek için 30 dk"
+        ]
+      },
+      "ro": {
+        "titre": [
+          "SĂ FIERBI",
+          [
+            {
+              "t": "PASTELE",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "hlbHmv38e60",
+          "titre": "Cum să fierbi pastele",
+          "chaine": "SoDelicious România",
+          "vues": "29 K vizionări",
+          "date": "acum 5 ani",
+          "duree": "1:22",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lHQ_Cg9NZPb_l8j74r127CZJ86r8Cohm2vrbU3rTgf=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min ca să înveți"
+        ]
+      },
+      "cs": {
+        "titre": [
+          "UVAŘIT",
+          [
+            {
+              "t": "TĚSTOVINY",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "CqLwOPAGdyE",
+          "titre": "Jak správně uvařit těstoviny al dente?",
+          "chaine": "pizzeriecz",
+          "vues": "26 tis. zhlédnutí",
+          "date": "před 17 lety",
+          "duree": "2:23",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kDNLnRbmM4IZpcXg3avj8nnzzHBJ9szGJYEyTZp7UJXg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min na naučení"
+        ]
+      },
+      "sr": {
+        "titre": [
+          "SKUVATI",
+          [
+            {
+              "t": "SAVRŠENE MAKARONE",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "sous": [
+          "30 min za učenje"
+        ],
+        "video": {
+          "id": "ojIViNgwXlY",
+          "titre": "KAKO Napraviti SAVRŠENE Makarone | SLANI OBROK #1 | OBROK za 20 Minuta |",
+          "chaine": "GIO KUHINJA",
+          "vues": "105 hilj. pregleda",
+          "date": "pre 6 godina",
+          "duree": "2:28",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kaqnFSmnlhfU7MNNftybIVml6RZis1-DmIaiNbIUE=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "FŐZZ",
+          [
+            {
+              "t": "TÖKÉLETES TÉSZTÁT",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "1PzoCHdnHI4",
+          "titre": "A tésztafőzés alapjai",
+          "chaine": "benkonyhaja",
+          "vues": "76 E megtekintés",
+          "date": "14 évvel ezelőtt",
+          "duree": "1:41",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_k_qCrNOv-doQOYhOuutvon5H-Ln9ErjsR0x1RYUV8W0g=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 perc a tanuláshoz"
+        ]
+      },
+      "es-419": {
+        "titre": [
+          "COCINAR",
+          [
+            {
+              "t": "PASTA PERFECTA",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "KHFcw34PJv4",
+          "titre": "¿Cómo cocer pasta? #CursoDeCocina",
+          "chaine": "El Cocinero en Casa",
+          "vues": "165 k vistas",
+          "date": "hace 6 años",
+          "duree": "4:49",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMb_m5rVXTcp1Lr5ZxGJVkh0DXip-gZVR9NLQQ3Ykvwg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min para aprender"
+        ]
+      },
+      "sk": {
+        "titre": [
+          "UVARIŤ",
+          [
+            {
+              "t": "CESTOVINY",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "Z50CbNwIQcw",
+          "titre": "Ako uvariť špagety",
+          "chaine": "Ako Uvariť",
+          "vues": "57 tis. zhliadnutí",
+          "date": "pred 10 rokmi",
+          "duree": "9:51",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_k72oSg2Iwxxu3BjzaWL3cBQE7tlOxqLoGmc7JSc641sg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min na naučenie"
+        ]
+      },
+      "lv": {
+        "titre": [
+          "PAGATAVOT",
+          [
+            {
+              "t": "MAKARONUS",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "hwHp7CyPz9w",
+          "titre": "Mācāmies gatavot makaronus",
+          "chaine": "Līga Rozentāle",
+          "vues": "4,6 tūkst. skatījumu",
+          "date": "pirms 13 gadiem",
+          "duree": "10:33",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nmOzn1jZaFkxeXOzNtfkTYXXZDRhXGfj7XL8U43n1tVFk=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 stunda mācību"
+        ]
+      },
+      "hr": {
+        "titre": [
+          "SKUHATI",
+          [
+            {
+              "t": "TJESTENINU",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "3s_liSX80gc",
+          "titre": "TJESTENINA U TAVI RUCAK ZA 20 MINUTA",
+          "chaine": "kuhaj i peci",
+          "vues": "741 tis. pregleda",
+          "date": "prije 7 godina",
+          "duree": "5:53",
+          "avatar": "https://yt3.ggpht.com/WExVsFewlzexDspQ2pInIoEoOkFO587tuWZMxbzXeFNouoRiBrdKIOwaz3b_k2lX4_TMLq_3Tg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min učenja"
+        ]
+      },
+      "pl": {
+        "titre": [
+          "UGOTOWAĆ",
+          [
+            {
+              "t": "MAKARON",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "0DyQbnRkVoE",
+          "titre": "Jak ugotować makaron 🍝 | Dorota Kamińska",
+          "chaine": "Dorota Kamińska",
+          "vues": "239 tys. wyświetleń",
+          "date": "15 lat temu",
+          "duree": "1:16",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMy8ZbXZSeYBPpkjm_ixCtYeqt7yVPBsemAXgWmxOKd0w=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min nauki"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "KEITÄ",
+          [
+            {
+              "t": "TÄYDELLINEN PASTA",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "uMfbq8O0EMI",
+          "titre": "Pastan keittäminen",
+          "chaine": "Yhteishyvä",
+          "vues": "8,2 t. katselukertaa",
+          "date": "12 vuotta sitten",
+          "duree": "1:20",
+          "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min opetteluun"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+import { assertEquals } from "jsr:@std/assert@1";
+import {
+  controleSolde, corpsTache, deviseSolde, deviseSoldeLue, type LigneTache, payerLignes, type PosteurMellow, SOURCE_DEJA_PAYEE,
+  sourceDejaPayee, trierLignes,
+} from "./mellow_paie.ts";
+
+Deno.test("corpsTache : 3 attributs, prix, devise, échéance à 7 jours", () => {
+  const c = corpsTache(
+    { id: "x", poster_id: "p", cle: "semaine:2026-11-30", montant: 30, devise: "USD", tache_uuid: null, statut: "a_creer" },
+    42, 3086, new Date("2026-12-07T08:00:00Z"));
+  assertEquals(c.attributes.length, 3);
+  assertEquals(c.price, 30);
+  assertEquals(c.workerCurrency, "USD");
+  assertEquals(c.workerId, 42);
+  assertEquals(c.deadline, "2026-12-14 08:00:00");
+});
+
+// ---- 03/12 : la source relue juste avant de payer (jamais deux paiements) ----
+
+type Rangee = Record<string, unknown>;
+/** Un faux client Supabase en mémoire : select / eq / in, maybeSingle, et update(...).eq("id") noté. */
+function fauxClient(tables: Record<string, Rangee[]>) {
+  const maj: { table: string; valeurs: Rangee; id: unknown; si?: string }[] = [];
+  const from = (table: string) => {
+    const filtres: ((r: Rangee) => boolean)[] = [];
+    const rangees = () => (tables[table] ?? []).filter((r) => filtres.every((f) => f(r)));
+    const q = {
+      select: () => q,
+      eq: (c: string, v: unknown) => {
+        filtres.push((r) => r[c] === v);
+        return q;
+      },
+      in: (c: string, v: unknown[]) => {
+        filtres.push((r) => v.includes(r[c]));
+        return q;
+      },
+      is: () => q,
+      maybeSingle: () => Promise.resolve({ data: rangees()[0] ?? null, error: null }),
+      then: (ok: (x: { data: Rangee[]; error: null }) => unknown) => Promise.resolve({ data: rangees(), error: null }).then(ok),
+      update: (valeurs: Rangee) => ({
+        eq: (_c: string, id: unknown) => {
+          const entree: { table: string; valeurs: Rangee; id: unknown; si?: string } = { table, valeurs, id };
+          maj.push(entree);
+          const fait = Promise.resolve({ error: null });
+          return {
+            then: fait.then.bind(fait),
+            is: (c: string) => {
+              entree.si = `${c} is null`;
+              return fait;
+            },
+          };
+        },
+      }),
+    };
+    return q;
+  };
+  return { client: { from }, maj };
+}
+
+const coffreVide = { lire: () => Promise.resolve(null), ecrire: () => Promise.resolve() };
+
+/** Un posteur prêt chez Mellow (inscrit, profil complet, moyen de paiement, sans blocage). */
+const pret = (poster_id: string, x: Partial<PosteurMellow> = {}): PosteurMellow & Rangee => ({
+  poster_id, freelancer_id: 9, freelancer_uuid: `u-${poster_id}`, inscrit: true, profil_complet: true, moyen_paiement: true,
+  blocages: null, pret: true, pret_at: "2026-12-01T00:00:00Z", ...x,
+});
+
+const ligne = (x: Partial<LigneTache> = {}): LigneTache => ({
+  id: "t1", poster_id: "p1", cle: "semaine:2026-11-23:p1", montant: 20, devise: "USD", tache_uuid: null, statut: "a_creer",
+  semaine: "2026-11-23", source: "semaine", bonus_ids: null, ruul_paiement_id: null, ...x,
+});
+
+Deno.test("sourceDejaPayee : rien de payé ailleurs → null", async () => {
+  const { client } = fauxClient({ paie_semaines: [{ poster_id: "p1", semaine: "2026-11-23", paye_at: null }] });
+  assertEquals(await sourceDejaPayee(client, ligne()), null);
+});
+
+Deno.test("sourceDejaPayee : bonus, Ruul, Upwork, autre ligne Mellow", async () => {
+  const { client } = fauxClient({
+    bonus: [{ id: "b1", statut: "paye", paye_at: "x" }, { id: "b2", statut: "a_payer", paye_at: null }],
+    ruul_paiements: [{ id: "r1", poster_id: "p2", semaine: "2026-11-09", statut: "paye", paye_at: "x" }],
+    paie_semaines: [{ poster_id: "p3", semaine: "2026-11-23", paye_at: "x" }],
+    mellow_taches: [{ id: "autre", poster_id: "p4", semaine: "2026-11-23", source: "reste_ruul", statut: "payee" }],
+  });
+  assertEquals(await sourceDejaPayee(client, ligne({ source: "bonus", bonus_ids: ["b1"] })), "bonus déjà payé");
+  assertEquals(await sourceDejaPayee(client, ligne({ source: "bonus", bonus_ids: ["b2"] })), null);
+  assertEquals(
+    await sourceDejaPayee(client, ligne({ source: "reste_ruul", ruul_paiement_id: "r1", poster_id: "p2", semaine: "2026-11-09" })),
+    "déjà payé via Ruul",
+  );
+  assertEquals(await sourceDejaPayee(client, ligne({ poster_id: "p2", semaine: "2026-11-09" })), "semaine déjà payée via Ruul");
+  assertEquals(await sourceDejaPayee(client, ligne({ poster_id: "p3" })), "semaine déjà payée sur Upwork");
+  assertEquals(await sourceDejaPayee(client, ligne({ poster_id: "p4" })), "semaine déjà payée via Mellow");
+  // La ligne elle-même ne compte pas.
+  assertEquals(await sourceDejaPayee(client, ligne({ id: "autre", poster_id: "p4" })), null);
+});
+
+Deno.test("payerLignes : source payée ailleurs → annulée et sautée, sans appel à Mellow", async () => {
+  const { client, maj } = fauxClient({
+    mellow_posteurs: [pret("p1")],
+    paie_semaines: [{ poster_id: "p1", semaine: "2026-11-23", paye_at: "x" }],
+  });
+  // Aperçu : signalée, rien n'est écrit.
+  const apercu = await payerLignes(client, coffreVide, [ligne()], { serviceId: 1, executer: false });
+  assertEquals(apercu.details[0]?.etat, "source_deja_payee");
+  assertEquals(apercu.total, 0);
+  assertEquals(maj.length, 0);
+  // Paiement : annulée avant toute création chez Mellow (avec un coffre vide, un appel réel échouerait en erreur).
+  const res = await payerLignes(client, coffreVide, [ligne()], { serviceId: 1, executer: true });
+  assertEquals([res.payees, res.erreurs, res.details[0]?.etat], [0, 0, "source_deja_payee"]);
+  assertEquals(maj, [{ table: "mellow_taches", valeurs: { statut: "annulee", erreur: SOURCE_DEJA_PAYEE }, id: "t1" }]);
+});
+
+Deno.test("deviseSolde : la devise de la réponse, EUR par défaut", () => {
+  assertEquals(deviseSolde({ balanceAmount: 10, currency: "eur" }, null), "EUR");
+  assertEquals(deviseSolde({ balanceAmount: 10 }, { id: 1, currency: { code: "EUR" } }), "EUR");
+  assertEquals(deviseSolde({ balanceAmount: 10, currencyCode: "USD" }, null), "USD");
+  assertEquals(deviseSolde({ balanceAmount: 10 }, { id: 1 }), "EUR");
+  assertEquals(deviseSolde(null, null), "EUR");
+});
+
+// ---- 04/12 : seuls les posteurs prêts sont payés ; le solde sur ces lignes-là, même devise ----
+
+Deno.test("deviseSoldeLue : null quand Mellow ne renvoie pas de devise", () => {
+  assertEquals(deviseSoldeLue({ balanceAmount: 10 }, { id: 1 }), null);
+  assertEquals(deviseSoldeLue({ balanceAmount: 10, currency: "usd" }, null), "USD");
+});
+
+Deno.test("trierLignes : pas sur Mellow, pas inscrit, profil, moyen → en attente ; prêts d'abord, bloqués ensuite", () => {
+  const posteurs = new Map<string, PosteurMellow>([
+    ["a", pret("a", { freelancer_uuid: null })],
+    ["b", pret("b", { inscrit: false, profil_complet: false, moyen_paiement: false, pret: false })],
+    ["c", pret("c", { moyen_paiement: false, pret: false })],
+    ["d", pret("d", { blocages: [{ type: "nda" }], pret: false })],
+    ["e", pret("e")],
+  ]);
+  const ls = ["a", "b", "c", "d", "e", "z"].map((p) => ligne({ id: p, poster_id: p, cle: `k:${p}` }));
+  const { pretes, attente } = trierLignes(ls, posteurs);
+  assertEquals(pretes.map((p) => [p.ligne.poster_id, p.bloque]), [["e", false], ["d", true]]);
+  assertEquals(attente.map((x) => [x.ligne.poster_id, x.manque]), [
+    ["a", ["pas_sur_mellow"]],
+    ["b", ["pas_inscrit", "profil", "moyen_paiement"]],
+    ["c", ["moyen_paiement"]],
+    ["z", ["pas_sur_mellow"]],
+  ]);
+});
+
+Deno.test("payerLignes : les lignes des posteurs pas prêts ne sont ni créées ni touchées (aperçu et paiement)", async () => {
+  const { client, maj } = fauxClient({
+    mellow_posteurs: [pret("p1"), pret("p2", { inscrit: false, pret: false }), pret("p3", { freelancer_id: null, freelancer_uuid: null })],
+    paie_semaines: [],
+  });
+  const ls = [ligne({ id: "t1", poster_id: "p1" }), ligne({ id: "t2", poster_id: "p2", montant: 30 }), ligne({ id: "t3", poster_id: "p3", montant: 15 })];
+  const apercu = await payerLignes(client, coffreVide, ls, { serviceId: 1, executer: false });
+  assertEquals([apercu.total, apercu.pas_prets, apercu.montant_pas_prets], [20, 2, 45]);
+  assertEquals(apercu.details.map((d) => d.etat), ["pas_pret", "pas_sur_mellow", "apercu"]);
+  assertEquals(maj.length, 0);
+  // Paiement des seuls pas prêts : aucun appel à Mellow (le coffre vide le ferait échouer), rien d'écrit.
+  const res = await payerLignes(client, coffreVide, ls.slice(1), { serviceId: 1, executer: true });
+  assertEquals([res.payees, res.erreurs, res.pas_prets], [0, 0, 2]);
+  assertEquals(maj.length, 0);
+});
+
+Deno.test("payerLignes : une ligne que le solde ne couvre plus reste en attente, sans rien créer", async () => {
+  const { client, maj } = fauxClient({ mellow_posteurs: [pret("p1")], paie_semaines: [] });
+  const res = await payerLignes(client, coffreVide, [ligne()], { serviceId: 1, executer: true, budget: 10 });
+  assertEquals([res.payees, res.en_attente, res.erreurs, res.details[0]?.etat], [0, 1, 0, "solde_insuffisant"]);
+  assertEquals(maj.length, 0);
+});
+
+Deno.test("controleSolde : seules les lignes données comptent, même devise", () => {
+  const lignes = [{ montant: 20, devise: "USD" }, { montant: 30.5, devise: "USD" }];
+  // Devise renvoyée = devise des lignes.
+  const a = controleSolde({ solde: { balanceAmount: 60, currency: "USD" }, lignes });
+  assertEquals(a.ok && [a.total, a.budget, a.taux, a.source_devise], [50.5, 60, 1, "api"]);
+  assertEquals(controleSolde({ solde: { balanceAmount: 50, currency: "USD" }, lignes }).ok, false);
+  // Solde en EUR : 1 € compté 1 $ par défaut (prudent), ou le taux du réglage.
+  const b = controleSolde({ solde: { balanceAmount: 51, currency: "EUR" }, lignes });
+  assertEquals(b.ok && [b.devise_solde, b.taux, b.budget], ["EUR", 1, 51]);
+  assertEquals(controleSolde({ solde: { balanceAmount: 45, currency: "EUR" }, lignes }).ok, false);
+  const c = controleSolde({ solde: { balanceAmount: 45 }, societe: { currency: { code: "EUR" } }, reglage: { taux_usd_par_eur: 1.15 }, lignes });
+  assertEquals(c.ok && [c.taux, c.budget], [1.15, 51.75]);
+  // Taux hors bornes : ignoré (1).
+  assertEquals(controleSolde({ solde: { balanceAmount: 45, currency: "EUR" }, reglage: { taux_usd_par_eur: 40 }, lignes }).ok, false);
+  // Devise non renvoyée : celle du réglage, sinon au pair.
+  const d = controleSolde({ solde: { balanceAmount: 51 }, lignes });
+  assertEquals(d.ok && [d.source_devise, d.devise_solde, d.taux], ["inconnue", null, 1]);
+  const e = controleSolde({ solde: { balanceAmount: 51 }, reglage: { devise_solde: "eur" }, lignes });
+  assertEquals(e.ok && [e.source_devise, e.devise_solde], ["reglage", "EUR"]);
+  // Autre devise, plusieurs devises, solde illisible : refus.
+  const f = controleSolde({ solde: { balanceAmount: 1e6, currency: "GBP" }, lignes });
+  assertEquals(f.ok, false);
+  assertEquals(!f.ok && /GBP/.test(f.error), true);
+  assertEquals(controleSolde({ solde: { balanceAmount: 1e6 }, lignes: [...lignes, { montant: 1, devise: "EUR" }] }).ok, false);
+  assertEquals(controleSolde({ solde: {}, lignes }).ok, false);
+  // Rien à payer : passe.
+  assertEquals(controleSolde({ solde: { balanceAmount: 0 }, lignes: [] }).ok, true);
+});
+
+/** Mellow simulé (fetch) : renouvellement du jeton, création de tâche, contrôle des blocages, quick-pay. */
+function fauxMellow(blocages: unknown[]) {
+  const appels: string[] = [];
+  const avant = globalThis.fetch;
+  globalThis.fetch = ((url: string | URL, init?: RequestInit) => {
+    const chemin = String(url).replace(/^https:\/\/my\.mellow\.io\/api/, "");
+    appels.push(`${init?.method ?? "GET"} ${chemin.split("?")[0]}`);
+    let corps: unknown = {};
+    if (chemin.startsWith("/token/refresh")) corps = { token: "jeton", refreshToken: "r2" };
+    else if (chemin === "/customer/tasks") corps = { uuid: "tache-1" };
+    else if (chemin.startsWith("/customer/freelancers/check-task-requirements")) corps = blocages;
+    return Promise.resolve(new Response(JSON.stringify(corps), { status: 200 }));
+  }) as typeof fetch;
+  return { appels, retablir: () => (globalThis.fetch = avant) };
+}
+const coffrePlein = { lire: () => Promise.resolve("r1"), ecrire: () => Promise.resolve() };
+
+Deno.test("payerLignes : payé → blocages effacés même si pret_at est déjà posé (prêt une fois puis bloqué)", async () => {
+  const mellow = fauxMellow([]);
+  try {
+    const { client, maj } = fauxClient({
+      mellow_posteurs: [pret("p1", { blocages: [{ type: "contract" }], pret: false, pret_at: "2026-11-20T00:00:00Z" })],
+      paie_semaines: [],
+    });
+    const res = await payerLignes(client, coffrePlein, [ligne()], { serviceId: 1, executer: true, budget: 100 });
+    assertEquals([res.payees, res.erreurs, res.total], [1, 0, 20]);
+    assertEquals(mellow.appels.filter((a) => a.startsWith("POST /customer/tasks") || a.includes("check-task")), [
+      "POST /customer/tasks", "GET /customer/freelancers/check-task-requirements", "POST /customer/tasks/quick-pay",
+    ]);
+    const posteurs = maj.filter((m) => m.table === "mellow_posteurs");
+    // Effacés sans condition sur pret_at ; pret_at n'est posé que s'il est vide.
+    const sansCondition = posteurs.filter((m) => !m.si);
+    assertEquals(sansCondition.length >= 1, true);
+    assertEquals(sansCondition.every((m) => m.valeurs.blocages === null && m.valeurs.pret === true), true);
+    assertEquals(posteurs.filter((m) => m.si).map((m) => [Object.keys(m.valeurs), m.si]), [[["pret_at"], "pret_at is null"]]);
+    assertEquals(maj.some((m) => m.table === "mellow_taches" && m.valeurs.statut === "payee"), true);
+  } finally {
+    mellow.retablir();
+  }
+});
+
+Deno.test("payerLignes : blocages toujours là chez Mellow → pas payé, ligne en attente", async () => {
+  const mellow = fauxMellow([{ type: "nda" }]);
+  try {
+    const { client, maj } = fauxClient({ mellow_posteurs: [pret("p1", { blocages: [{ type: "nda" }], pret: false })], paie_semaines: [] });
+    const res = await payerLignes(client, coffrePlein, [ligne({ tache_uuid: "tache-0", statut: "creee" })], { serviceId: 1, executer: true, budget: 100 });
+    assertEquals([res.payees, res.en_attente, res.details[0]?.etat], [0, 1, "bloque"]);
+    assertEquals(mellow.appels.includes("POST /customer/tasks/quick-pay"), false);
+    assertEquals(maj.some((m) => m.table === "mellow_taches" && m.valeurs.statut === "payee"), false);
+  } finally {
+    mellow.retablir();
+  }
+});

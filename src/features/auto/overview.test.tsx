@@ -41,6 +41,9 @@ const frequences = vi.hoisted(() => ({
   enregistrerFrequences: vi.fn(async () => undefined),
 }));
 vi.mock("@/features/frequences/api", async (orig) => ({ ...(await orig<typeof import("@/features/frequences/api")>()), ...frequences }));
+vi.mock("./pontHubApi", () => ({
+  lireEtatPontHub: vi.fn(async () => ({ dernier_succes_at: null, dernier_echec: null, appels_24h: 0, echecs_24h: 0, incidents: [] })),
+}));
 const auth = vi.hoisted(() => ({ role: "admin" }));
 vi.mock("@/features/auth/AuthContext", () => ({ useAuth: () => ({ role: auth.role }) }));
 
@@ -172,14 +175,14 @@ describe("Overview → Today", () => {
     rendu(<CarteAujourdhui />);
     const total = await screen.findByTestId("messages-jour");
     expect(total.textContent).toBe("15 messages sent today");
-    expect(total.getAttribute("href")).toBe("/admin/auto/logs?source=message&du=2026-10-29&au=2026-10-29");
+    expect(total.getAttribute("href")).toBe("/admin/auto/sent?onglet=automatisation&source=message&du=2026-10-29&au=2026-10-29");
     expect(document.querySelector('[data-message-type="jeudi"]')!.getAttribute("href")).toBe(
-      "/admin/auto/logs?source=message&du=2026-10-29&au=2026-10-29&action=jeudi",
+      "/admin/auto/sent?onglet=automatisation&source=message&du=2026-10-29&au=2026-10-29&action=jeudi",
     );
     const lien = (libelle: string) => screen.getByText(libelle).closest("a")!.getAttribute("href");
     expect(lien("Kills in progress")).toBe("/admin/auto/recruits?risque=1");
-    expect(lien("Messages to read")).toBe("/admin/auto/needs-you?type=message_a_lire,reponse_peu_sure");
-    expect(lien("Pay questions")).toBe("/admin/auto/needs-you?type=question_paie");
+    expect(lien("Messages to read")).toBe("/admin/auto/problemes?type=message_a_lire,reponse_peu_sure");
+    expect(lien("Pay questions")).toBe("/admin/auto/problemes?type=question_paie");
     expect(lien("Contracts to link")).toBe("/admin/auto/recruits#contrats");
     expect(lien("Stops to finish by hand")).toBe("/admin/auto/recruits#arrets");
     expect(lien("Pay lines to check")).toBe("/admin/auto/payroll");
@@ -220,7 +223,7 @@ describe("Overview → This week", () => {
   });
 });
 
-describe("Overview → Switches (paie par l'API, bot FAQ)", () => {
+describe("Réglages → Interrupteurs (paie par l'API, bot FAQ)", () => {
   beforeEach(async () => {
     vi.clearAllMocks();
     auth.role = "admin";

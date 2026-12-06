@@ -27,16 +27,34 @@ describe("ecransPour", () => {
     expect(paie).toContain("Ruul");
     expect(paie).toContain("ana@example.com");
     expect(paie).not.toMatch(/hiring manager|upwork/i);
-    // 13/11 (Max) : jamais « crée ton compte sur ruul.io » : depuis l'email d'invitation.
+    // 13/11 (Max) : jamais « crée ton compte sur ruul.io ». 26/11 : plus d'invitation de Ruul ni de « It's done » :
+    // le lien personnel (email, dashboard, page Join), et Ruul peut attendre la première paie.
     expect(paie).not.toMatch(/ruul\.io/i);
-    expect(paie).toContain("invitation email from Ruul");
-    expect(paie).toContain("FROM that email");
-    expect(paie).toContain("It's done");
+    expect(paie).not.toMatch(/invitation email|within 24 hours|FROM that email|It's done/i);
+    expect(paie).toContain("personal Ruul link");
+    expect(paie).toContain("Open my Ruul setup");
+    expect(paie).toContain("you can do it later, before your first pay");
+    expect(paie).toContain("Same email address");
+    // 02/12 (Max) : plus « every Monday » : minimum de 50 € par paiement chez Ruul.
+    expect(paie).not.toMatch(/every Monday/);
+    expect(paie).toContain("minimum of 50 € per payment");
     expect(paie).toContain(REGLE_ARGENT);
     const slack = texte(ecrans, "slack");
-    expect(slack).toContain("#ruul-posters");
+    // 03/12 (option A) : les posteurs Ruul (US) ont #us-payments ; #ruul-posters devient #mellow-posters.
+    expect(slack).toContain("#us-payments");
     expect(slack).toContain("#posting-help");
     expect(slack).not.toMatch(/#ruul-questions|#questions|Lucia/);
+  });
+
+  it("03/12 : cohorte payée par Mellow : le salon de paie est #mellow-posters ; Ruul (US) : #us-payments", () => {
+    const mellow = texte(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com", paie: "mellow" }), "slack");
+    expect(mellow).toContain("#mellow-posters");
+    expect(mellow).toContain("#posting-help");
+    expect(mellow).not.toMatch(/#ruul-posters|#us-payments|#upwork-posters/);
+    const us = texte(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com", paie: "ruul" }), "slack");
+    expect(us).toContain("#us-payments");
+    expect(us).not.toMatch(/#ruul-posters|#mellow-posters/);
+    expect(texte(ecransPour({ cohorteRuul: false, emailRuul: null }), "slack")).toContain("#upwork-posters");
   });
 
   it("cohorte Ruul : l'écran Payments demande le nom de la pièce d'identité, l'accueil standard jamais", () => {
@@ -44,6 +62,39 @@ describe("ecransPour", () => {
       ecrans.filter((e) => e.blocs.some((b) => b.type === "identite")).map((e) => e.cle);
     expect(demande(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com" }))).toEqual(["paiements"]);
     expect(demande(ECRANS)).toEqual([]);
+  });
+
+  it("19/11 : la niche du label du compte est nommée sur la 1re semaine et sur le warm-up", () => {
+    const ecrans = ecransPour({ cohorteRuul: false, emailRuul: null, niche: "running" });
+    // Mêmes écrans, dans le même ordre : la niche remplace, elle n'ajoute rien.
+    expect(ecrans.map((e) => e.cle)).toEqual(ECRANS.map((e) => e.cle));
+    expect(ecrans.filter((e, i) => e !== ECRANS[i]).map((e) => e.cle)).toEqual(["compte", "warmup"]);
+    const compte = texte(ecrans, "compte");
+    expect(compte).toContain("follow **5 accounts** in your niche (**running**).");
+    expect(compte).toContain("**in the niche you will post in**: **running**.");
+    expect(texte(ecrans, "warmup")).toContain("of scrolling, in your niche: **running**.");
+    // Le reste de l'écran du warm-up ne bouge pas (la vidéo, l'attente).
+    const warmup = ecrans.find((e) => e.cle === "warmup")!;
+    const standard = ECRANS.find((e) => e.cle === "warmup")!;
+    expect(warmup.attente).toBe(standard.attente);
+    expect(warmup.blocs.slice(1)).toEqual(standard.blocs.slice(1));
+    // Cohorte Ruul : pareil, en plus de ses écrans à elle.
+    const ruul = ecransPour({ cohorteRuul: true, emailRuul: null, niche: "study" });
+    expect(ruul.filter((e, i) => e !== ECRANS[i]).map((e) => e.cle)).toEqual(["slack", "paiements", "compte", "warmup"]);
+    expect(texte(ruul, "warmup")).toContain("in your niche: **study**.");
+  });
+
+  it("19/11 : niche inconnue (aperçu admin, label illisible) : « your niche », sans en nommer une", () => {
+    for (const niche of [undefined, null, " "]) {
+      const ecrans = ecransPour({ cohorteRuul: false, emailRuul: null, niche });
+      expect(ecrans.find((e) => e.cle === "warmup")).toBe(ECRANS.find((e) => e.cle === "warmup"));
+      expect(texte(ecrans, "compte")).toBe(texte(ECRANS, "compte"));
+    }
+    expect(texte(ECRANS, "warmup")).toContain("of scrolling, in your niche.");
+    expect(texte(ECRANS, "compte")).toContain("follow **5 accounts** in your niche.");
+    expect(texte(ECRANS, "compte")).toContain("**in the niche you will post in**.");
+    // Aucune niche écrite en dur dans l'accueil : elle vient du label.
+    expect(JSON.stringify(ECRANS)).not.toMatch(/general knowledge/i);
   });
 
   it("cohorte Ruul sans adresse connue : renvoie à l'adresse de candidature", () => {
@@ -106,12 +157,15 @@ describe("accueil standard", () => {
       "4. Start warmup + follow 5 accounts",
       "5. Prepare your Ruul account",
       "6. Your first post",
-      "7. Your first payment: Monday 23 November, 10 $ for your first week",
+      "7. Your first payment: 10 $ per validated week",
     ]);
-    expect(frise.items[4]!.texte).toContain("Invitation email from Ruul");
+    expect(frise.items[4]!.texte).toContain("personal Ruul link");
+    expect(frise.items[4]!.texte).not.toMatch(/invitation email|It's done/i);
+    expect(frise.items[4]!.quand).toBe("Before your first pay");
     // Montant inconnu : pas de montant inventé.
     const sans = ecransPour({ cohorteRuul: true, emailRuul: null, premierPaiement: "Monday 23 November" });
-    expect(texte(sans, "compte")).toContain("7. Your first payment: Monday 23 November\"");
+    expect(texte(sans, "compte")).toContain("7. Your first payment\"");
+    expect(texte(sans, "compte")).toContain("Monday 23 November at the earliest");
   });
 
   it("28 oct., G : le @ et le lundi du posteur quand on les connaît", () => {

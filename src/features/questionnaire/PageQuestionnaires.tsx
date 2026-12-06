@@ -6,7 +6,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 
-import { envoyerPopup, lienCapture, lienQuestionnaire, type LigneReponse, lirePosteursChoix, lireReponsesAdmin } from "./api";
+import { envoyerPopup, lienQuestionnaire, type LigneReponse, lirePosteursChoix, lireReponsesAdmin } from "./api";
+import { Comparaison, FicheReponse, SuiviPosteurs } from "./SuiviTopPosters";
 import { colonnes, SECTIONS, SLUG_TOP_POSTERS } from "./questions";
 
 const COLONNES_OS: { id: string; libelle: string; valeur: (l: LigneReponse) => string }[] = [
@@ -49,12 +50,22 @@ export function PageQuestionnaires() {
   const lien = lienQuestionnaire(slug);
   const lignes = q.data ?? [];
   const terminees = lignes.filter((l) => l.termine_at).length;
+  const [onglet, setOnglet] = React.useState<"top" | "lien">("top");
   return (
     <div className="space-y-4" data-testid="page-questionnaires">
       <div>
         <h1 className="font-semibold text-xl">Questionnaires</h1>
         <p className="text-muted-foreground text-sm">Un formulaire par lien, sans connexion. Rien n'apparaît sur le dashboard des posteurs, sauf pour ceux à qui tu envoies le pop-up.</p>
       </div>
+      <div className="flex gap-1 border-b text-sm" role="tablist">
+        {([["top", "Top posters"], ["lien", "Lien et pop-up"]] as const).map(([k, l]) => (
+          <button key={k} type="button" role="tab" aria-selected={onglet === k} onClick={() => setOnglet(k)} data-testid={`onglet-${k}`}
+            className={onglet === k ? "border-primary border-b-2 px-3 py-1.5 font-medium" : "px-3 py-1.5 text-muted-foreground"}>
+            {l}
+          </button>
+        ))}
+      </div>
+      {onglet === "lien" && <>
       <Card>
         <CardHeader className="pb-2"><CardTitle className="text-base">Top posters</CardTitle></CardHeader>
         <CardContent className="flex flex-wrap items-center gap-2">
@@ -76,6 +87,10 @@ export function PageQuestionnaires() {
       </Card>
 
       <EnvoyerPopup slug={slug} />
+      </>}
+
+      {onglet === "top" && <>
+      <SuiviPosteurs slug={slug} />
 
       <Card>
         <CardHeader className="flex-row flex-wrap items-center gap-2 pb-2">
@@ -120,12 +135,14 @@ export function PageQuestionnaires() {
                       <td className="py-1.5 pr-2">
                         {l.termine_at ? <Badge variant="outline">terminé</Badge> : <Badge variant="outline">écran {l.section}/{SECTIONS.length + 1}</Badge>}{" "}
                         {l.poster_id ? <Badge variant="outline">reliée ({l.relie_par})</Badge> : <Badge variant="destructive">non reliée</Badge>}
+                        {l.langue && l.langue !== "en" ? <> <Badge variant="outline">{l.langue}</Badge></> : null}
+                        {l.bonus ? <> <Badge variant="outline">bonus {l.bonus.montant} $ · {l.bonus.lundi.slice(8, 10)}/{l.bonus.lundi.slice(5, 7)} · {l.bonus.statut}</Badge></> : null}
                       </td>
                       {COLONNES_OS.map((c) => <td key={c.id} className="whitespace-nowrap py-1.5 pr-2">{c.valeur(l) || "—"}</td>)}
                     </tr>
                     {ouverte === l.id && (
                       <tr className="border-b bg-muted/20">
-                        <td colSpan={2 + COLONNES_OS.length} className="p-3"><Detail l={l} /></td>
+                        <td colSpan={2 + COLONNES_OS.length} className="p-3"><FicheReponse l={l} /></td>
                       </tr>
                     )}
                   </React.Fragment>
@@ -135,56 +152,10 @@ export function PageQuestionnaires() {
           )}
         </CardContent>
       </Card>
-    </div>
-  );
-}
 
-function Detail({ l }: { l: LigneReponse }) {
-  return (
-    <div className="grid gap-4 md:grid-cols-2" data-testid="detail-reponse">
-      {SECTIONS.map((s) => (
-        <div key={s.id} className="space-y-1">
-          <p className="font-semibold text-sm">{s.titre}</p>
-          {s.questions.map((q) => {
-            if (q.type === "capture") {
-              const chemins = l.captures?.[q.id] ?? [];
-              return (
-                <div key={q.id} className="text-xs">
-                  <span className="text-muted-foreground">{q.n}. {q.texte} : </span>
-                  {chemins.length ? chemins.map((c, i) => <LienCapture key={c} chemin={c} n={i + 1} />) : "—"}
-                </div>
-              );
-            }
-            const v = texte(l.reponses[q.id]);
-            const d = q.detail ? texte(l.reponses[q.detail.id]) : "";
-            if (!v && !d && q.si) return null;
-            return (
-              <p key={q.id} className="text-xs">
-                <span className="text-muted-foreground">{q.n}. {q.texte} : </span>
-                {v || "—"}{d ? ` · ${q.detail!.libelle} : ${d}` : ""}
-              </p>
-            );
-          })}
-        </div>
-      ))}
+      <Comparaison lignes={lignes} />
+      </>}
     </div>
-  );
-}
-
-function LienCapture({ chemin, n }: { chemin: string; n: number }) {
-  const [url, setUrl] = React.useState<string | null>(null);
-  return (
-    <button
-      type="button"
-      className="mr-2 underline"
-      onClick={async () => {
-        const u = url ?? (await lienCapture(chemin));
-        setUrl(u);
-        if (u) window.open(u, "_blank", "noopener");
-      }}
-    >
-      capture {n}
-    </button>
   );
 }
 

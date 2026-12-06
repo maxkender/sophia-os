@@ -3,13 +3,21 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogFooter, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
 import { useAuth } from "@/features/auth/AuthContext";
+import { AnnonceReponsePopup } from "./AnnonceReponsePopup";
 import { annonceVue, lireAnnonces } from "./api";
+import { texteAvecGras } from "./gras";
 
 /** 1/11 : le message « Start Tuesday » (et les autres annonces de l'OS) en pop-up sur le dashboard du posteur. */
 export function AnnoncesPopup() {
   const { roleReel } = useAuth();
   if (roleReel !== "poster") return null;
-  return <Annonces />;
+  return (
+    <>
+      <Annonces />
+      {/* 04/12 : le pop-up du vendredi, à réponse libre (0947). */}
+      <AnnonceReponsePopup />
+    </>
+  );
 }
 
 function Annonces() {
@@ -28,7 +36,7 @@ function Annonces() {
           <DialogTitle>Message from the team</DialogTitle>
         </DialogHeader>
         <DialogPanel>
-          <p className="whitespace-pre-wrap text-sm leading-relaxed">{a.texte}</p>
+          <p className="whitespace-pre-wrap text-sm leading-relaxed">{texteAvecGras(a.texte)}</p>
         </DialogPanel>
         <DialogFooter>
           <Button loading={vue.isPending} onClick={() => vue.mutate(a.id)}>Got it</Button>

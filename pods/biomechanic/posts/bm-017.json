@@ -1,0 +1,732 @@
+{
+ "id": "bm-017",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
+  "vues": 717600,
+  "publie_le": "2026-10-19",
+  "accroche": "Morning Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "breakfast tierlist for optimal health",
+  "it": "tierlist della colazione per una salute ottimale",
+  "hu": "reggeli tierlist az optimális egészségért",
+  "sr": "tierlista doručka za optimalno zdravlje",
+  "ro": "tierlist mic dejun pentru o sănătate optimă",
+  "de": "frühstück tierlist für optimale gesundheit",
+  "tr": "optimal sağlık için kahvaltı tier listesi"
+ },
+ "legendes": {
+  "en": "what's on your plate this morning? 🍳 #breakfast #health #nutrition #biohacking #healthyfood",
+  "it": "cosa c'è nel tuo piatto stamattina? 🍳 #colazione #salute #nutrizione #benessere #ciboSano",
+  "hu": "mi van ma reggel a tányérodon? 🍳 #reggeli #egészség #táplálkozás #biohacking #egészségesétel",
+  "sr": "šta ti je jutros na tanjiru? 🍳 #doručak #zdravlje #ishrana #biohacking #zdravahrana",
+  "ro": "ce ai în farfurie azi dimineață? 🍳 #micdejun #sănătate #nutriție #biohacking #mâncaresănătoasă",
+  "de": "was liegt heute morgen auf deinem teller? 🍳 #frühstück #gesundheit #ernährung #biohacking #gesundessen",
+  "tr": "bu sabah tabağında ne var? 🍳 #kahvaltı #sağlık #beslenme #biohacking #sağlıklıbeslenme"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Full test du 02/12 (boîte vide, rythme 2) : nouvelle accroche « Breakfast Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis petitdej (Seedream), jauge CORTISOL ; un élément par slide de F à S. Élément Calyra (slide 10, second A tier) « A Breakfast You Actually Checked » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : le sucre et la farine blanche font monter et redescendre vite la glycémie (index glycémique) ; le jus n'a pas les fibres du fruit entier (OMS, sucres libres) ; beaucoup de granolas du commerce ont autant de sucre que des céréales (étiquettes) ; l'avoine apporte des fibres solubles, bêta-glucanes (EFSA) ; le yaourt grec a environ deux fois plus de protéines que le yaourt nature (≈ 10 g contre 3,5 à 5 g pour 100 g, USDA) ; l'œuf est une protéine complète. Rien de médical, aucun chiffre promis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url.",
+ "banque": {
+  "images/banque/bf-donuts.jpg": "db761d08-b33c-4e7f-92e2-4c2f0859ece2",
+  "images/banque/bf-croissant.jpg": "fcb92183-ea0d-4c3b-a6c2-9321bd1662fc",
+  "images/banque/bf-pancakes.jpg": "b03c0aa8-f7b0-42b8-ba11-3f5493757e7c",
+  "images/banque/bf-jus.jpg": "166dbb93-f823-4dad-995d-c091538c89e4",
+  "images/banque/bf-granola.jpg": "09d40bfe-f8a7-42c6-b013-a7f5f41cf416",
+  "images/banque/bf-avoine.jpg": "206cdbd4-b325-4869-9d17-45f9429d4ad5",
+  "images/banque/bf-smoothie.jpg": "00c54044-7130-4b08-834d-c4f6ffc628b7",
+  "images/banque/bf-yaourt.jpg": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c",
+  "images/banque/bf-calyra.jpg": "db097dd8-d35e-4709-87e1-5b753ea67fa3",
+  "images/banque/bf-oeufs.jpg": "a77fa488-f7a1-4b63-a7c2-323e9bd6bd14"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/petitdej.jpg",
+   "en": {
+    "lignes": [
+     "Breakfast Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Colazione",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Reggeli Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Doručka",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Mic Dejun",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Frühstück Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Kahvaltı Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-donuts.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Donuts For Breakfast",
+    "paragraphes": [
+     "Mostly sugar and white flour, with almost no protein or fibre. Your blood sugar rises fast, drops fast, and you are hungry again by mid-morning.",
+     "Keep them for a weekend treat, not a weekday start."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Ciambelle a Colazione",
+    "paragraphes": [
+     "Quasi solo zucchero e farina bianca, con pochissime proteine e fibre. La glicemia sale in fretta, scende in fretta, e a metà mattina hai di nuovo fame.",
+     "Tienile per un premio nel weekend, non per iniziare la settimana."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Fánk Reggelire",
+    "paragraphes": [
+     "Szinte csak cukor és fehér liszt, alig van benne fehérje vagy rost. A vércukrod gyorsan felmegy, gyorsan leesik, és délelőtt újra éhes vagy.",
+     "Hagyd hétvégi nassolásnak, ne hétköznapi kezdésnek."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Krofne za Doručak",
+    "paragraphes": [
+     "Uglavnom šećer i belo brašno, skoro bez proteina i vlakana. Šećer u krvi brzo skoči, brzo padne, i do pola jutra si opet gladan.",
+     "Ostavi ih za vikend, ne za početak radnog dana."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Gogoși la Micul Dejun",
+    "paragraphes": [
+     "Mai ales zahăr și făină albă, aproape fără proteine sau fibre. Glicemia crește repede, scade repede, și pe la mijlocul dimineții ți-e iar foame.",
+     "Păstrează-le pentru weekend, nu pentru o zi de lucru."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Donuts zum Frühstück",
+    "paragraphes": [
+     "Fast nur Zucker und Weißmehl, kaum Eiweiß oder Ballaststoffe. Dein Blutzucker steigt schnell, fällt schnell, und am Vormittag hast du wieder Hunger.",
+     "Heb sie dir fürs Wochenende auf, nicht für den Arbeitstag."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Kahvaltıda Donut",
+    "paragraphes": [
+     "Neredeyse sadece şeker ve beyaz un, protein ve lif yok denecek kadar az. Kan şekerin hızlı yükselir, hızlı düşer ve öğleden önce yine acıkırsın.",
+     "Onları hafta sonuna sakla, hafta içi güne böyle başlama."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-croissant.jpg",
+   "cadrage": {
+    "y": 0
+   },
+   "en": {
+    "tier": "F",
+    "nom": "A Croissant On Its Own",
+    "paragraphes": [
+     "Light and buttery, but a croissant is mostly fat and white flour, with little protein to keep you full until lunch.",
+     "If you have one, add eggs or a yogurt next to it."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Solo un Cornetto",
+    "paragraphes": [
+     "Leggero e burroso, ma un cornetto è soprattutto grasso e farina bianca, con poche proteine per arrivare sazio a pranzo.",
+     "Se lo prendi, aggiungi uova o uno yogurt accanto."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Csak Egy Croissant",
+    "paragraphes": [
+     "Könnyű és vajas, de a croissant főleg zsír és fehér liszt, kevés fehérjével, ami ebédig jóllakottan tartana.",
+     "Ha eszel egyet, tegyél mellé tojást vagy joghurtot."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Samo Kroasan",
+    "paragraphes": [
+     "Lagan i pun putera, ali kroasan je uglavnom mast i belo brašno, sa malo proteina koji bi te držali sitim do ručka.",
+     "Ako ga jedeš, dodaj jaja ili jogurt pored njega."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Doar un Croissant",
+    "paragraphes": [
+     "Ușor și cu unt, dar un croissant e mai ales grăsime și făină albă, cu puține proteine care să te țină sătul până la prânz.",
+     "Dacă mănânci unul, adaugă ouă sau un iaurt lângă el."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Nur ein Croissant",
+    "paragraphes": [
+     "Leicht und buttrig, aber ein Croissant ist vor allem Fett und Weißmehl, mit wenig Eiweiß, das bis Mittag satt macht.",
+     "Wenn du eins isst, nimm Eier oder Joghurt dazu."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Sadece Bir Kruvasan",
+    "paragraphes": [
+     "Hafif ve tereyağlı ama kruvasan çoğunlukla yağ ve beyaz undan oluşur, seni öğlene kadar tok tutacak protein azdır.",
+     "Yiyeceksen yanına yumurta ya da yoğurt ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-pancakes.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Pancakes With Syrup",
+    "paragraphes": [
+     "Syrup adds a lot of sugar on top of white flour. It tastes great, but the energy does not last long.",
+     "Fruit and a spoon of yogurt on top instead of syrup changes a lot."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Pancake con lo Sciroppo",
+    "paragraphes": [
+     "Lo sciroppo aggiunge tanto zucchero alla farina bianca. È buonissimo, ma l'energia non dura molto.",
+     "Frutta e un cucchiaio di yogurt al posto dello sciroppo cambiano tanto."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Palacsinta Sziruppal",
+    "paragraphes": [
+     "A szirup sok cukrot tesz a fehér lisztre. Finom, de az energia nem tart sokáig.",
+     "Gyümölcs és egy kanál joghurt a szirup helyett sokat változtat."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Palačinke sa Sirupom",
+    "paragraphes": [
+     "Sirup dodaje mnogo šećera na belo brašno. Ukusno je, ali energija ne traje dugo.",
+     "Voće i kašika jogurta umesto sirupa mnogo menjaju."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Clătite cu Sirop",
+    "paragraphes": [
+     "Siropul adaugă mult zahăr peste făina albă. E delicios, dar energia nu ține mult.",
+     "Fructe și o lingură de iaurt în loc de sirop schimbă mult."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Pancakes mit Sirup",
+    "paragraphes": [
+     "Sirup packt viel Zucker auf Weißmehl. Es schmeckt super, aber die Energie hält nicht lange.",
+     "Obst und ein Löffel Joghurt statt Sirup ändern viel."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Şuruplu Pankek",
+    "paragraphes": [
+     "Şurup beyaz unun üstüne bolca şeker ekler. Lezzetlidir ama enerjisi uzun sürmez.",
+     "Şurup yerine meyve ve bir kaşık yoğurt çok şey değiştirir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-jus.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "D",
+    "nom": "A Glass Of Juice On Its Own",
+    "paragraphes": [
+     "A glass of juice gives you the sugar of several oranges without the fibre that slows it down.",
+     "Eat the orange instead, and drink water or coffee with it."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Solo un Bicchiere di Succo",
+    "paragraphes": [
+     "Un bicchiere di succo ti dà lo zucchero di diverse arance senza la fibra che lo rallenta.",
+     "Mangia l'arancia e bevi acqua o caffè."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Csak Egy Pohár Gyümölcslé",
+    "paragraphes": [
+     "Egy pohár gyümölcslé több narancs cukrát adja, a rost nélkül, ami lassítaná.",
+     "Edd meg inkább a narancsot, és igyál mellé vizet vagy kávét."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Samo Čaša Soka",
+    "paragraphes": [
+     "Čaša soka ti daje šećer iz nekoliko pomorandži, bez vlakana koja ga usporavaju.",
+     "Pojedi radije pomorandžu, a uz nju pij vodu ili kafu."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Doar un Pahar de Suc",
+    "paragraphes": [
+     "Un pahar de suc îți dă zahărul din mai multe portocale, fără fibrele care îl încetinesc.",
+     "Mănâncă mai bine portocala și bea apă sau cafea."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Nur ein Glas Saft",
+    "paragraphes": [
+     "Ein Glas Saft liefert den Zucker mehrerer Orangen, ohne die Ballaststoffe, die ihn bremsen.",
+     "Iss lieber die Orange und trink Wasser oder Kaffee dazu."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Sadece Bir Bardak Meyve Suyu",
+    "paragraphes": [
+     "Bir bardak meyve suyu birkaç portakalın şekerini, onu yavaşlatan lif olmadan verir.",
+     "Onun yerine portakalı ye, yanında su ya da kahve iç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-granola.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Store-Bought Granola",
+    "paragraphes": [
+     "It looks healthy, but many granolas have as much sugar as cereal, and a small bowl adds up fast.",
+     "Use it as a topping, not the whole bowl."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Granola del Supermercato",
+    "paragraphes": [
+     "Sembra sana, ma tante granola hanno lo stesso zucchero dei cereali, e una ciotolina si somma in fretta.",
+     "Usala come topping, non come tutta la ciotola."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Bolti Granola",
+    "paragraphes": [
+     "Egészségesnek tűnik, de sok granolában annyi cukor van, mint a gabonapehelyben, és egy kis tál is gyorsan összeadódik.",
+     "Használd feltétnek, ne az egész tálnak."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Kupovna Granola",
+    "paragraphes": [
+     "Izgleda zdravo, ali mnoge granole imaju šećera kao pahuljice, a mala činija se brzo sabere.",
+     "Koristi je kao dodatak, ne kao celu činiju."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Granola din Magazin",
+    "paragraphes": [
+     "Pare sănătoasă, dar multe granola au la fel de mult zahăr ca cerealele, iar un bol mic se adună repede.",
+     "Folosește-o ca topping, nu ca tot bolul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Granola aus dem Laden",
+    "paragraphes": [
+     "Sieht gesund aus, aber viele Granolas haben so viel Zucker wie Cornflakes, und eine kleine Schüssel summiert sich schnell.",
+     "Nimm es als Topping, nicht als ganze Schüssel."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Hazır Granola",
+    "paragraphes": [
+     "Sağlıklı görünür ama çoğu granolada mısır gevreği kadar şeker vardır ve küçük bir kase bile hızla birikir.",
+     "Onu kasenin tamamı değil, üstüne serpilen bir ek olarak kullan."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-avoine.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Plain Oatmeal",
+    "paragraphes": [
+     "Oats give you slow carbs and soluble fibre, which help keep you full and steady through the morning.",
+     "Add fruit and a protein like yogurt or milk to make it a full meal."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Porridge Semplice",
+    "paragraphes": [
+     "L'avena ti dà carboidrati lenti e fibra solubile, che ti aiutano a restare sazio e stabile per tutta la mattina.",
+     "Aggiungi frutta e una proteina come yogurt o latte per farne un pasto completo."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Sima Zabkása",
+    "paragraphes": [
+     "A zab lassú szénhidrátot és oldható rostot ad, ami segít egész délelőtt jóllakottnak és kiegyensúlyozottnak maradni.",
+     "Tegyél hozzá gyümölcsöt és fehérjét, például joghurtot vagy tejet, hogy teljes étkezés legyen."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Obična Ovsena Kaša",
+    "paragraphes": [
+     "Ovas daje spore ugljene hidrate i rastvorljiva vlakna, koja ti pomažu da ostaneš sit i stabilan celo jutro.",
+     "Dodaj voće i protein, kao jogurt ili mleko, da bude pun obrok."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Terci Simplu de Ovăz",
+    "paragraphes": [
+     "Ovăzul îți dă carbohidrați lenți și fibre solubile, care te ajută să rămâi sătul și echilibrat toată dimineața.",
+     "Adaugă fructe și o proteină, ca iaurtul sau laptele, ca să fie o masă completă."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Einfaches Porridge",
+    "paragraphes": [
+     "Haferflocken liefern langsame Kohlenhydrate und lösliche Ballaststoffe, die dich den ganzen Vormittag satt halten.",
+     "Mit Obst und Eiweiß wie Joghurt oder Milch wird es eine ganze Mahlzeit."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Sade Yulaf Lapası",
+    "paragraphes": [
+     "Yulaf yavaş karbonhidrat ve çözünür lif verir, bu da sabah boyunca tok ve dengeli kalmana yardım eder.",
+     "Tam bir öğün olsun diye meyve ve yoğurt ya da süt gibi bir protein ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-smoothie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Green Smoothie",
+    "paragraphes": [
+     "Blended greens and fruit are an easy way to get more plants into your morning.",
+     "Add yogurt or milk for protein, or it will not hold you until lunch."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Uno Smoothie Verde",
+    "paragraphes": [
+     "Verdure e frutta frullate sono un modo facile per mettere più vegetali nella tua mattina.",
+     "Aggiungi yogurt o latte per le proteine, o non ti basterà fino a pranzo."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Zöld Smoothie",
+    "paragraphes": [
+     "A turmixolt zöldség és gyümölcs könnyű módja, hogy több növény kerüljön a reggeledbe.",
+     "Tegyél bele joghurtot vagy tejet a fehérje miatt, különben nem tart ki ebédig."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Zeleni Smuti",
+    "paragraphes": [
+     "Izblendirano povrće i voće su lak način da uneseš više biljaka ujutru.",
+     "Dodaj jogurt ili mleko zbog proteina, inače te neće držati do ručka."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Un Smoothie Verde",
+    "paragraphes": [
+     "Legumele și fructele mixate sunt un mod ușor de a pune mai multe plante în dimineața ta.",
+     "Adaugă iaurt sau lapte pentru proteine, altfel nu te ține până la prânz."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Ein Grüner Smoothie",
+    "paragraphes": [
+     "Gemixtes Grünzeug und Obst sind ein einfacher Weg, morgens mehr Pflanzen zu essen.",
+     "Gib Joghurt oder Milch für Eiweiß dazu, sonst hält er nicht bis Mittag."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yeşil Smoothie",
+    "paragraphes": [
+     "Blenderdan geçmiş yeşillik ve meyve, sabahına daha çok bitki katmanın kolay bir yoludur.",
+     "Protein için yoğurt ya da süt ekle, yoksa seni öğlene kadar tutmaz."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-yaourt.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Greek Yogurt With Berries",
+    "paragraphes": [
+     "Greek yogurt has about twice the protein of regular yogurt, and berries add fibre with little sugar.",
+     "A spoon of chia seeds on top adds even more fibre."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Yogurt Greco con Frutti Rossi",
+    "paragraphes": [
+     "Lo yogurt greco ha circa il doppio delle proteine di quello normale, e i frutti rossi aggiungono fibre con poco zucchero.",
+     "Un cucchiaio di semi di chia sopra aggiunge ancora più fibre."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Görög Joghurt Bogyókkal",
+    "paragraphes": [
+     "A görög joghurtban nagyjából kétszer annyi fehérje van, mint a simában, a bogyók pedig rostot adnak kevés cukorral.",
+     "Egy kanál chiamag a tetején még több rostot ad."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Grčki Jogurt sa Bobicama",
+    "paragraphes": [
+     "Grčki jogurt ima otprilike duplo više proteina od običnog, a bobice dodaju vlakna uz malo šećera.",
+     "Kašika čija semenki odozgo dodaje još više vlakana."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Iaurt Grecesc cu Fructe de Pădure",
+    "paragraphes": [
+     "Iaurtul grecesc are cam de două ori mai multe proteine decât cel obișnuit, iar fructele de pădure adaugă fibre cu puțin zahăr.",
+     "O lingură de semințe de chia deasupra adaugă și mai multe fibre."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Griechischer Joghurt mit Beeren",
+    "paragraphes": [
+     "Griechischer Joghurt hat etwa doppelt so viel Eiweiß wie normaler, und Beeren bringen Ballaststoffe mit wenig Zucker.",
+     "Ein Löffel Chiasamen obendrauf bringt noch mehr Ballaststoffe."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Meyveli Süzme Yoğurt",
+    "paragraphes": [
+     "Süzme yoğurtta normal yoğurdun yaklaşık iki katı protein vardır, meyveler de az şekerle lif ekler.",
+     "Üstüne bir kaşık chia tohumu daha da fazla lif katar."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/bf-calyra.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Breakfast You Actually Checked",
+    "paragraphes": [
+     "Most people guess what their breakfast holds, and they guess wrong. Protein is usually the part that is missing.",
+     "I snap my plate with the Calyra app: it estimates the calories and protein, so I know if it is enough."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Colazione Controllata",
+    "paragraphes": [
+     "Quasi tutti tirano a indovinare cosa c'è nella loro colazione, e sbagliano. Di solito mancano le proteine.",
+     "Fotografo il piatto con l'app Calyra: stima calorie e proteine, così so se basta."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egy Ellenőrzött Reggeli",
+    "paragraphes": [
+     "A legtöbben csak saccolják, mi van a reggelijükben, és rosszul saccolnak. Általában a fehérje hiányzik.",
+     "Lefotózom a tányért a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így tudom, elég-e."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Doručak Koji Proveriš",
+    "paragraphes": [
+     "Većina ljudi nagađa šta im je u doručku, i pogreše. Obično fale proteini.",
+     "Slikam tanjir aplikacijom Calyra: proceni kalorije i proteine, pa znam da li je dovoljno."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Un Mic Dejun Verificat",
+    "paragraphes": [
+     "Cei mai mulți ghicesc ce conține micul dejun și ghicesc greșit. De obicei lipsesc proteinele.",
+     "Îmi fotografiez farfuria cu aplicația Calyra: estimează caloriile și proteinele, așa știu dacă e destul."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Geprüftes Frühstück",
+    "paragraphes": [
+     "Die meisten schätzen, was in ihrem Frühstück steckt, und liegen daneben. Meist fehlt das Eiweiß.",
+     "Ich fotografiere meinen Teller mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so weiß ich, ob es reicht."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Kontrol Ettiğin Bir Kahvaltı",
+    "paragraphes": [
+     "Çoğu insan kahvaltısında ne olduğunu tahmin eder ve yanılır. Genelde eksik olan proteindir.",
+     "Tabağımı Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, böylece yeterli mi bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/bf-oeufs.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Eggs On Whole-Grain Toast",
+    "paragraphes": [
+     "Eggs give you complete protein and whole-grain bread adds fibre. Together they keep you full for hours.",
+     "Add avocado or vegetables and it is one of the best ways to start the day."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Uova su Pane Integrale",
+    "paragraphes": [
+     "Le uova danno proteine complete e il pane integrale aggiunge fibre. Insieme ti saziano per ore.",
+     "Aggiungi avocado o verdure ed è uno dei modi migliori per iniziare la giornata."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Tojás Teljes Kiőrlésű Pirítóson",
+    "paragraphes": [
+     "A tojás teljes értékű fehérjét ad, a teljes kiőrlésű kenyér rostot. Együtt órákig jóllakottan tartanak.",
+     "Tegyél hozzá avokádót vagy zöldséget, és ez az egyik legjobb kezdés."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Jaja na Integralnom Hlebu",
+    "paragraphes": [
+     "Jaja daju kompletne proteine, a integralni hleb dodaje vlakna. Zajedno te drže sitim satima.",
+     "Dodaj avokado ili povrće i to je jedan od najboljih početaka dana."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Ouă pe Pâine Integrală",
+    "paragraphes": [
+     "Ouăle îți dau proteine complete, iar pâinea integrală adaugă fibre. Împreună te țin sătul ore întregi.",
+     "Adaugă avocado sau legume și e unul dintre cele mai bune începuturi de zi."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Eier auf Vollkornbrot",
+    "paragraphes": [
+     "Eier liefern vollständiges Eiweiß, Vollkornbrot bringt Ballaststoffe. Zusammen machen sie stundenlang satt.",
+     "Mit Avocado oder Gemüse ist es einer der besten Starts in den Tag."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Tam Buğday Ekmeğinde Yumurta",
+    "paragraphes": [
+     "Yumurta tam protein verir, tam buğday ekmeği lif ekler. Birlikte seni saatlerce tok tutarlar.",
+     "Avokado ya da sebze ekle, güne başlamanın en iyi yollarından biri olsun."
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

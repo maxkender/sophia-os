@@ -1,0 +1,730 @@
+{
+ "id": "tg-029",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies that keep adhd hands busy",
+  "bg": "10/10 хобита, които държат ръцете заети при адхд",
+  "cs": "10/10 koníčků, co zaměstnají ruce s adhd",
+  "de": "10/10 hobbys, die adhs-hände beschäftigen",
+  "el": "10/10 χόμπι που απασχολούν τα χέρια με ΔΕΠΥ",
+  "es-419": "10/10 hobbies que mantienen ocupadas las manos con tdah",
+  "fr": "10/10 loisirs qui occupent les mains des tdah",
+  "hu": "10/10 hobbi, ami lefoglalja az adhd-s kezet",
+  "it": "10/10 hobby che tengono occupate le mani adhd",
+  "lv": "10/10 hobiji, kas adhd rokas notur aizņemtas",
+  "pt-BR": "10/10 hobbies que ocupam as mãos de quem tem tdah",
+  "ro": "10/10 hobby-uri care țin ocupate mâinile cu adhd",
+  "sr": "10/10 hobija koji zaokupe adhd ruke",
+  "tr": "10/10 dehb'li elleri meşgul tutan hobiler"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #crafts #focus #brain",
+  "bg": "#адхд #хобита #ръкоделие #фокус #мозък",
+  "cs": "#adhd #konicky #tvoreni #fokus #mozek",
+  "de": "#adhs #hobbys #basteln #fokus #gehirn",
+  "el": "#δεπυ #χόμπι #χειροτεχνία #συγκέντρωση #εγκέφαλος",
+  "es-419": "#tdah #hobbies #manualidades #enfoque #cerebro",
+  "fr": "#tdah #loisirs #créatif #concentration #cerveau",
+  "hu": "#adhd #hobbi #kézművesség #fókusz #agy",
+  "it": "#adhd #hobby #creatività #concentrazione #cervello",
+  "lv": "#adhd #hobiji #rokdarbi #fokuss #smadzenes",
+  "pt-BR": "#tdah #hobbies #artesanato #foco #cerebro",
+  "ro": "#adhd #hobbyuri #handmade #focus #creier",
+  "sr": "#adhd #hobi #rukotvorine #fokus #mozak",
+  "tr": "#dehb #hobi #elişi #odak #beyin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that keep adhd hands busy », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-029). Slide Atala sur une photo de course de la banque (09f1c9b6), slide Artura sur un tableau ou un musée de la banque (20411463), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« making a healthy bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
+ "banque": {
+  "images/banque/a-detail-rouge.jpg": "20411463-016b-425f-8990-e136cc157955",
+  "images/banque/repas-029.jpg": "0027a345-6282-4727-af48-9632fc45cb9d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-029.jpg",
+   "en": {
+    "titre": "10/10 hobbies that keep adhd\nhands busy",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита, които държат\nръцете заети при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, co zaměstnají\nruce s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 hobbys, die adhs-\nhände beschäftigen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι που απασχολούν\nτα χέρια με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies que mantienen\nocupadas las manos con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs qui occupent\nles mains des tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hobbi, ami lefoglalja\naz adhd-s kezet",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby che tengono\noccupate le mani adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas adhd rokas\nnotur aizņemtas",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies que ocupam as\nmãos de quem tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri care țin\nocupate mâinile cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 hobija koji zaokupe\nadhd ruke",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'li elleri meşgul\ntutan hobiler",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/crochet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "crochet",
+    "accroche": "one _small square_, then _another one_",
+    "colonne": [
+     "the loop repeats, your hands stay busy, and every finished square is a tiny _reward_"
+    ],
+    "chute": "start with one granny square"
+   },
+   "bg": {
+    "nom": "плетене на една кука",
+    "accroche": "едно _малко квадратче_, после _още едно_",
+    "colonne": [
+     "бримката се повтаря, ръцете ти са заети, а всяко готово квадратче е малка _награда_"
+    ],
+    "chute": "започни с едно квадратче"
+   },
+   "cs": {
+    "nom": "háčkování",
+    "accroche": "_jeden čtvereček_, pak _další_",
+    "colonne": [
+     "očko se opakuje, ruce zůstanou zaměstnané a každý hotový čtvereček je malá _odměna_"
+    ],
+    "chute": "začni jedním jednoduchým čtverečkem"
+   },
+   "de": {
+    "nom": "häkeln",
+    "accroche": "ein _kleines quadrat_, dann _noch eins_",
+    "colonne": [
+     "die schlaufe wiederholt sich, deine hände bleiben beschäftigt, und jedes fertige quadrat ist eine kleine _belohnung_"
+    ],
+    "chute": "fang mit einem granny square an"
+   },
+   "el": {
+    "nom": "βελονάκι",
+    "accroche": "ένα _μικρό τετράγωνο_, μετά _άλλο ένα_",
+    "colonne": [
+     "η θηλιά επαναλαμβάνεται, τα χέρια μένουν απασχολημένα και κάθε τετράγωνο είναι μια μικρή _ανταμοιβή_"
+    ],
+    "chute": "ξεκίνα με ένα granny τετράγωνο"
+   },
+   "es-419": {
+    "nom": "crochet",
+    "accroche": "un _cuadrito_ y luego _otro más_",
+    "colonne": [
+     "el punto se repite, tus manos siguen ocupadas y cada cuadrito terminado es una pequeña _recompensa_"
+    ],
+    "chute": "empieza con un solo cuadro granny"
+   },
+   "fr": {
+    "nom": "le crochet",
+    "accroche": "un _petit carré_, puis _un autre_",
+    "colonne": [
+     "la boucle se répète, tes mains restent occupées, et chaque carré fini est une petite _récompense_"
+    ],
+    "chute": "commence par un seul carré granny"
+   },
+   "hu": {
+    "nom": "horgolás",
+    "accroche": "egy _kis négyzet_, aztán _még egy_",
+    "colonne": [
+     "a hurok ismétlődik, a kezed elfoglalt, és minden kész négyzet egy apró _jutalom_"
+    ],
+    "chute": "kezdd egy nagymama-négyzettel"
+   },
+   "it": {
+    "nom": "uncinetto",
+    "accroche": "un _quadratino_, poi _un altro_",
+    "colonne": [
+     "il punto si ripete, le mani restano occupate e ogni quadrato finito è una piccola _ricompensa_"
+    ],
+    "chute": "inizia con un solo quadrato granny"
+   },
+   "lv": {
+    "nom": "tamborēšana",
+    "accroche": "_viens kvadrātiņš_, tad _vēl viens_",
+    "colonne": [
+     "cilpa atkārtojas, rokas ir aizņemtas, un katrs pabeigts kvadrātiņš ir maza _balva_"
+    ],
+    "chute": "sāc ar vienu vienkāršu kvadrātiņu"
+   },
+   "pt-BR": {
+    "nom": "crochê",
+    "accroche": "um _quadradinho_, depois _outro_",
+    "colonne": [
+     "o ponto se repete, as mãos ficam ocupadas e cada quadrado pronto é uma pequena _recompensa_"
+    ],
+    "chute": "comece com um quadradinho de vovó"
+   },
+   "ro": {
+    "nom": "croșetat",
+    "accroche": "un _pătrățel mic_, apoi _încă unul_",
+    "colonne": [
+     "bucla se repetă, mâinile tale rămân ocupate și fiecare pătrățel terminat e o mică _recompensă_"
+    ],
+    "chute": "începe cu un singur pătrățel"
+   },
+   "sr": {
+    "nom": "heklanje",
+    "accroche": "jedan _mali kvadrat_, pa _još jedan_",
+    "colonne": [
+     "petlja se ponavlja, ruke su ti zauzete, a svaki gotov kvadrat je mala _nagrada_"
+    ],
+    "chute": "počni sa jednim bakinim kvadratom"
+   },
+   "tr": {
+    "nom": "tığ işi",
+    "accroche": "_küçük bir kare_, sonra _bir tane daha_",
+    "colonne": [
+     "ilmek tekrar eder, ellerin meşgul kalır ve biten her kare küçük bir _ödül_"
+    ],
+    "chute": "tek bir motif kareyle başla"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-029.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "making a healthy bowl",
+    "accroche": "slicing, cracking, _arranging_",
+    "colonne": [
+     "a bowl keeps your hands busy for ten minutes and ends with a balanced meal",
+     "i snap the finished bowl with the calyra app to see what it brings"
+    ],
+    "chute": "avocado, eggs, greens and one crunchy topping"
+   },
+   "de": {
+    "nom": "eine gesunde bowl machen",
+    "accroche": "schneiden, aufschlagen, _anrichten_",
+    "colonne": [
+     "eine bowl hält deine hände zehn minuten beschäftigt und endet als ausgewogene mahlzeit",
+     "ich fotografiere die fertige bowl mit der calyra-app, um zu sehen, was sie bringt"
+    ],
+    "chute": "avocado, eier, grünes und etwas knuspriges"
+   },
+   "bg": {
+    "nom": "здравословна купа",
+    "accroche": "режеш, чупиш, _подреждаш_",
+    "colonne": [
+     "купата държи ръцете ти заети десет минути и завършва с балансирано хранене",
+     "снимам готовата купа с приложението calyra, за да видя какво дава"
+    ],
+    "chute": "авокадо, яйца, зеленчуци и нещо хрупкаво"
+   },
+   "ro": {
+    "nom": "un bol sănătos",
+    "accroche": "tai, spargi, _aranjezi_",
+    "colonne": [
+     "un bol îți ține mâinile ocupate zece minute și se termină cu o masă echilibrată",
+     "fotografiez bolul gata cu aplicația calyra ca să văd ce aduce"
+    ],
+    "chute": "avocado, ouă, verdețuri și ceva crocant"
+   },
+   "hu": {
+    "nom": "egészséges tál készítése",
+    "accroche": "szeletelés, törés, _rendezés_",
+    "colonne": [
+     "egy tál tíz percig leköti a kezed, és kiegyensúlyozott étellel ér véget",
+     "a kész tálat a calyra alkalmazással fotózom le, hogy lássam, mit ad"
+    ],
+    "chute": "avokádó, tojás, zöldség és valami ropogós"
+   },
+   "sr": {
+    "nom": "pravljenje zdrave činije",
+    "accroche": "seckanje, razbijanje, _slaganje_",
+    "colonne": [
+     "činija ti zaokupi ruke deset minuta i završi se izbalansiranim obrokom",
+     "gotovu činiju slikam aplikacijom calyra da vidim šta daje"
+    ],
+    "chute": "avokado, jaja, zelenje i nešto hrskavo"
+   },
+   "pt-BR": {
+    "nom": "montar uma tigela saudável",
+    "accroche": "cortar, quebrar, _arrumar_",
+    "colonne": [
+     "uma tigela ocupa suas mãos por dez minutos e termina numa refeição equilibrada",
+     "fotografo a tigela pronta com o app calyra pra ver o que ela traz"
+    ],
+    "chute": "abacate, ovos, folhas e algo crocante"
+   },
+   "fr": {
+    "nom": "faire un bol sain",
+    "accroche": "couper, casser, _disposer_",
+    "colonne": [
+     "un bol occupe tes mains dix minutes et se termine par un repas équilibré",
+     "je prends le bol fini en photo avec l'appli calyra pour voir ce qu'il apporte"
+    ],
+    "chute": "avocat, œufs, verdure et un truc croquant"
+   },
+   "it": {
+    "nom": "preparare una ciotola sana",
+    "accroche": "tagliare, rompere, _comporre_",
+    "colonne": [
+     "una ciotola tiene le mani occupate per dieci minuti e finisce con un pasto equilibrato",
+     "fotografo la ciotola finita con l'app calyra per vedere cosa porta"
+    ],
+    "chute": "avocado, uova, verdure e qualcosa di croccante"
+   },
+   "es-419": {
+    "nom": "armar un bowl sano",
+    "accroche": "cortar, romper, _acomodar_",
+    "colonne": [
+     "un bowl mantiene tus manos ocupadas diez minutos y termina en una comida balanceada",
+     "fotografío el bowl terminado con la app calyra para ver lo que aporta"
+    ],
+    "chute": "aguacate, huevos, verdes y algo crujiente"
+   },
+   "el": {
+    "nom": "φτιάξε ένα υγιεινό μπολ",
+    "accroche": "κόψε, σπάσε, _στήσε_",
+    "colonne": [
+     "ένα μπολ κρατά τα χέρια απασχολημένα δέκα λεπτά και τελειώνει σε ισορροπημένο γεύμα",
+     "φωτογραφίζω το έτοιμο μπολ με την εφαρμογή calyra για να δω τι δίνει"
+    ],
+    "chute": "αβοκάντο, αυγά, χόρτα κι ένα τραγανό topping"
+   },
+   "tr": {
+    "nom": "sağlıklı bir kase yapmak",
+    "accroche": "doğramak, kırmak, _dizmek_",
+    "colonne": [
+     "bir kase ellerini on dakika meşgul eder ve dengeli bir öğünle biter",
+     "bitmiş kaseyi calyra uygulamasıyla çekip ne verdiğine bakıyorum"
+    ],
+    "chute": "avokado, yumurta, yeşillik ve çıtır bir şey"
+   },
+   "lv": {
+    "nom": "veidot veselīgu bļodu",
+    "accroche": "griezt, sist, _kārtot_",
+    "colonne": [
+     "bļoda desmit minūtes nodarbina rokas un beidzas ar sabalansētu maltīti",
+     "gatavo bļodu nofotografēju ar lietotni calyra, lai redzētu, ko tā dod"
+    ],
+    "chute": "avokado, olas, zaļumi un kaut kas kraukšķīgs"
+   },
+   "cs": {
+    "nom": "dělat zdravou misku",
+    "accroche": "krájet, rozbíjet, _skládat_",
+    "colonne": [
+     "miska zaměstná ruce na deset minut a skončí vyváženým jídlem",
+     "hotovou misku vyfotím v aplikaci calyra a vidím, co mi dá"
+    ],
+    "chute": "avokádo, vejce, zelenina a něco křupavého"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/maquette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "painting miniatures",
+    "accroche": "a _tiny brush_ and _total focus_",
+    "colonne": [
+     "the details are so small that your attention narrows to one spot, and the model grows every night"
+    ],
+    "chute": "one small kit and three paints"
+   },
+   "bg": {
+    "nom": "рисуване на миниатюри",
+    "accroche": "_мъничка четка_ и _пълен фокус_",
+    "colonne": [
+     "детайлите са толкова малки, че вниманието ти се свива до една точка, а моделът расте всяка вечер"
+    ],
+    "chute": "един малък комплект и три бои"
+   },
+   "cs": {
+    "nom": "malování miniatur",
+    "accroche": "_drobný štětec_ a _plné soustředění_",
+    "colonne": [
+     "detaily jsou tak malé, že se pozornost zúží na jedno místo, a model každý večer roste"
+    ],
+    "chute": "jedna malá sada a tři barvy"
+   },
+   "de": {
+    "nom": "miniaturen bemalen",
+    "accroche": "ein _winziger pinsel_ und _voller fokus_",
+    "colonne": [
+     "die details sind so klein, dass deine aufmerksamkeit auf einen punkt schrumpft, und das modell wächst jeden abend"
+    ],
+    "chute": "ein kleines set und drei farben"
+   },
+   "el": {
+    "nom": "ζωγραφική μινιατούρων",
+    "accroche": "ένα _μικροσκοπικό πινέλο_ και _πλήρης συγκέντρωση_",
+    "colonne": [
+     "οι λεπτομέρειες είναι τόσο μικρές που η προσοχή σου στενεύει σε ένα σημείο"
+    ],
+    "chute": "ένα μικρό κιτ και τρία χρώματα"
+   },
+   "es-419": {
+    "nom": "pintar miniaturas",
+    "accroche": "un _pincel diminuto_ y _enfoque total_",
+    "colonne": [
+     "los detalles son tan pequeños que tu atención se reduce a un punto, y la maqueta crece cada noche"
+    ],
+    "chute": "un kit pequeño y tres pinturas"
+   },
+   "fr": {
+    "nom": "peindre des figurines",
+    "accroche": "un _pinceau minuscule_ et une _concentration totale_",
+    "colonne": [
+     "les détails sont si petits que ton attention se resserre sur un seul point, et la maquette avance chaque soir"
+    ],
+    "chute": "un petit kit et trois couleurs"
+   },
+   "hu": {
+    "nom": "miniatűrfestés",
+    "accroche": "_apró ecset_ és _teljes fókusz_",
+    "colonne": [
+     "a részletek olyan kicsik, hogy a figyelmed egy pontra szűkül, és a makett minden este nő"
+    ],
+    "chute": "egy kis készlet és három festék"
+   },
+   "it": {
+    "nom": "dipingere miniature",
+    "accroche": "un _pennello minuscolo_ e _concentrazione totale_",
+    "colonne": [
+     "i dettagli sono così piccoli che l'attenzione si stringe su un punto, e il modellino cresce ogni sera"
+    ],
+    "chute": "un piccolo kit e tre colori"
+   },
+   "lv": {
+    "nom": "miniatūru krāsošana",
+    "accroche": "_sīka ota_ un _pilns fokuss_",
+    "colonne": [
+     "detaļas ir tik mazas, ka uzmanība sašaurinās līdz vienam punktam, un modelis aug katru vakaru"
+    ],
+    "chute": "viens mazs komplekts un trīs krāsas"
+   },
+   "pt-BR": {
+    "nom": "pintar miniaturas",
+    "accroche": "_pincel minúsculo_ e _foco total_",
+    "colonne": [
+     "os detalhes são tão pequenos que a atenção se fecha num ponto, e a maquete cresce toda noite"
+    ],
+    "chute": "um kit pequeno e três tintas"
+   },
+   "ro": {
+    "nom": "pictat miniaturi",
+    "accroche": "o _pensulă mică_ și _focus total_",
+    "colonne": [
+     "detaliile sunt atât de mici încât atenția ți se strânge pe un singur punct, iar macheta crește în fiecare seară"
+    ],
+    "chute": "un set mic și trei culori"
+   },
+   "sr": {
+    "nom": "bojenje minijatura",
+    "accroche": "_sićušna četkica_ i _potpuni fokus_",
+    "colonne": [
+     "detalji su toliko sitni da ti se pažnja suzi na jednu tačku, a maketa raste svako veče"
+    ],
+    "chute": "jedan mali komplet i tri boje"
+   },
+   "tr": {
+    "nom": "minyatür boyama",
+    "accroche": "_minicik bir fırça_ ve _tam odak_",
+    "colonne": [
+     "detaylar o kadar küçük ki dikkatin tek bir noktaya daralır ve model her gece büyür"
+    ],
+    "chute": "küçük bir set ve üç boya"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-detail-rouge.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "zooming into a painting",
+    "accroche": "the _tiny details_ are where the _story_ is",
+    "colonne": [
+     "a fold of fabric, a small object, a hidden face: looking closely keeps a restless brain hunting",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one corner and look for a full minute"
+   },
+   "bg": {
+    "nom": "да се вгледаш в картина",
+    "accroche": "историята е в _малките детайли_",
+    "colonne": [
+     "гънка на плат, малък предмет, скрито лице: вглеждането държи неспокойния мозък нащрек",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "избери един ъгъл и гледай цяла минута"
+   },
+   "cs": {
+    "nom": "obraz zblízka",
+    "accroche": "_příběh_ je v _drobných detailech_",
+    "colonne": [
+     "záhyb látky, malý předmět, skrytá tvář: zblízka neklidný mozek pořád něco hledá",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s jeho příběhem a přiblížením detailů, které bys přehlédl"
+    ],
+    "chute": "vyber jeden roh a dívej se celou minutu"
+   },
+   "de": {
+    "nom": "in ein gemälde hineinzoomen",
+    "accroche": "in den _kleinen details_ steckt die _geschichte_",
+    "colonne": [
+     "eine stofffalte, ein kleiner gegenstand, ein verstecktes gesicht: genaues hinsehen hält einen unruhigen kopf auf der suche",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "nimm eine ecke und schau eine volle minute hin"
+   },
+   "el": {
+    "nom": "ζουμ σε έναν πίνακα",
+    "accroche": "η _ιστορία_ είναι στις _λεπτομέρειες_",
+    "colonne": [
+     "μια πτυχή υφάσματος, ένα αντικείμενο, ένα κρυμμένο πρόσωπο: το κοντινό βλέμμα κρατά το μυαλό σε αναζήτηση",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "διάλεξε μια γωνία και κοίτα την ένα λεπτό"
+   },
+   "es-419": {
+    "nom": "hacer zoom en una pintura",
+    "accroche": "la _historia_ está en los _detalles_",
+    "colonne": [
+     "un pliegue de tela, un objeto, una cara escondida: mirar de cerca mantiene a un cerebro inquieto buscando",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "elige una esquina y mírala un minuto entero"
+   },
+   "fr": {
+    "nom": "zoomer dans un tableau",
+    "accroche": "l'_histoire_ est dans les _petits détails_",
+    "colonne": [
+     "un pli de tissu, un objet, un visage caché : regarder de près garde un cerveau agité en chasse",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "choisis un coin et regarde-le une minute entière"
+   },
+   "hu": {
+    "nom": "ráközelíteni egy festményre",
+    "accroche": "az _apró részletekben_ van a _történet_",
+    "colonne": [
+     "egy ruharedő, egy kis tárgy, egy rejtett arc: a közeli nézés vadászaton tartja a nyugtalan agyat",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "válassz egy sarkot, és nézd egy teljes percig"
+   },
+   "it": {
+    "nom": "zoomare in un dipinto",
+    "accroche": "la _storia_ sta nei _dettagli_",
+    "colonne": [
+     "una piega di stoffa, un oggetto, un volto nascosto: guardare da vicino tiene a caccia un cervello irrequieto",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "scegli un angolo e guardalo per un minuto intero"
+   },
+   "lv": {
+    "nom": "glezna tuvplānā",
+    "accroche": "_stāsts_ slēpjas _sīkajās detaļās_",
+    "colonne": [
+     "auduma kroka, mazs priekšmets, paslēpta seja: rūpīga skatīšanās nemierīgu prātu tur modru un ziņkārīgu",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "izvēlies vienu stūri un skaties veselu minūti"
+   },
+   "pt-BR": {
+    "nom": "dar zoom numa pintura",
+    "accroche": "a _história_ está nos _detalhes_",
+    "colonne": [
+     "uma dobra de tecido, um objeto, um rosto escondido: olhar de perto mantém um cérebro inquieto caçando",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "escolha um canto e olhe por um minuto inteiro"
+   },
+   "ro": {
+    "nom": "să te uiți de aproape la un tablou",
+    "accroche": "povestea e în _detaliile mici_",
+    "colonne": [
+     "un fald de stofă, un obiect mic, o față ascunsă: privitul atent ține o minte agitată în căutare",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "alege un colț și privește un minut întreg"
+   },
+   "sr": {
+    "nom": "zumiranje u sliku",
+    "accroche": "u _sitnim detaljima_ je _priča_",
+    "colonne": [
+     "nabor tkanine, mali predmet, skriveno lice: pažljivo gledanje drži nemirni mozak u lovu",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "izaberi jedan ugao i gledaj ga ceo minut"
+   },
+   "tr": {
+    "nom": "bir tabloya yakından bakmak",
+    "accroche": "_hikaye_ _küçük detaylarda_ saklı",
+    "colonne": [
+     "bir kumaş kıvrımı, küçük bir nesne, gizli bir yüz: yakından bakmak huzursuz beyni avda tutar",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bir köşe seç ve tam bir dakika bak"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/mosaique.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "mosaic",
+    "accroche": "one tile, _one color_, _one spot_",
+    "colonne": [
+     "choosing and placing each piece keeps your hands busy and your eyes on _one decision_ at a time"
+    ],
+    "chute": "a small kit with a frame and glass tiles"
+   },
+   "bg": {
+    "nom": "мозайка",
+    "accroche": "едно парче, _един цвят_, _едно място_",
+    "colonne": [
+     "изборът и поставянето на всяко парче държат ръцете ти заети, а очите на _едно решение_"
+    ],
+    "chute": "малък комплект с рамка и стъклени плочки"
+   },
+   "cs": {
+    "nom": "mozaika",
+    "accroche": "jeden kousek, _jedna barva_, _jedno místo_",
+    "colonne": [
+     "vybírat a pokládat každý kousek zaměstná ruce a drží oči u _jednoho rozhodnutí_"
+    ],
+    "chute": "malá sada s rámečkem a skleněnými kostičkami"
+   },
+   "de": {
+    "nom": "mosaik",
+    "accroche": "ein stein, _eine farbe_, _ein platz_",
+    "colonne": [
+     "jedes teil auszuwählen und zu setzen hält deine hände beschäftigt und deine augen bei _einer entscheidung_"
+    ],
+    "chute": "ein kleines set mit rahmen und glassteinen"
+   },
+   "el": {
+    "nom": "ψηφιδωτό",
+    "accroche": "μια ψηφίδα, _ένα χρώμα_, _μια θέση_",
+    "colonne": [
+     "η επιλογή κάθε κομματιού κρατά τα χέρια απασχολημένα και τα μάτια σε _μία απόφαση_ τη φορά"
+    ],
+    "chute": "ένα μικρό κιτ με πλαίσιο και γυάλινες ψηφίδες"
+   },
+   "es-419": {
+    "nom": "mosaico",
+    "accroche": "una pieza, _un color_, _un lugar_",
+    "colonne": [
+     "elegir y colocar cada pieza mantiene tus manos ocupadas y tus ojos en _una decisión_ a la vez"
+    ],
+    "chute": "un kit pequeño con marco y piezas de vidrio"
+   },
+   "fr": {
+    "nom": "la mosaïque",
+    "accroche": "un carreau, _une couleur_, _une place_",
+    "colonne": [
+     "choisir et poser chaque pièce occupe tes mains et garde tes yeux sur _une décision_ à la fois"
+    ],
+    "chute": "un petit kit avec un cadre et des carreaux de verre"
+   },
+   "hu": {
+    "nom": "mozaik",
+    "accroche": "egy lapka, _egy szín_, _egy hely_",
+    "colonne": [
+     "minden darab kiválasztása és lerakása lefoglalja a kezed, és a szemed _egy döntésen_ marad"
+    ],
+    "chute": "egy kis készlet kerettel és üveglapkákkal"
+   },
+   "it": {
+    "nom": "mosaico",
+    "accroche": "una tessera, _un colore_, _un posto_",
+    "colonne": [
+     "scegliere e posare ogni pezzo tiene le mani occupate e gli occhi su _una scelta_ alla volta"
+    ],
+    "chute": "un piccolo kit con cornice e tessere di vetro"
+   },
+   "lv": {
+    "nom": "mozaīka",
+    "accroche": "viens gabaliņš, _viena krāsa_, _viena vieta_",
+    "colonne": [
+     "katra gabaliņa izvēle un ielikšana tur rokas aizņemtas un acis pie _viena lēmuma_"
+    ],
+    "chute": "mazs komplekts ar rāmi un stikla flīzītēm"
+   },
+   "pt-BR": {
+    "nom": "mosaico",
+    "accroche": "um caco, _uma cor_, _um lugar_",
+    "colonne": [
+     "escolher e encaixar cada peça ocupa as mãos e mantém os olhos em _uma decisão_ por vez"
+    ],
+    "chute": "um kit pequeno com moldura e pastilhas"
+   },
+   "ro": {
+    "nom": "mozaic",
+    "accroche": "o piesă, _o culoare_, _un loc_",
+    "colonne": [
+     "alegerea și așezarea fiecărei piese îți țin mâinile ocupate și ochii pe _o singură decizie_"
+    ],
+    "chute": "un set mic cu ramă și plăcuțe de sticlă"
+   },
+   "sr": {
+    "nom": "mozaik",
+    "accroche": "jedna pločica, _jedna boja_, _jedno mesto_",
+    "colonne": [
+     "biranje i slaganje svakog komada drži ruke zauzetim, a oči na _jednoj odluci_"
+    ],
+    "chute": "mali komplet sa ramom i staklenim pločicama"
+   },
+   "tr": {
+    "nom": "mozaik",
+    "accroche": "bir parça, _bir renk_, _bir yer_",
+    "colonne": [
+     "her parçayı seçip yerleştirmek ellerini meşgul, gözlerini _tek bir karar_ üzerinde tutar"
+    ],
+    "chute": "çerçeveli, cam parçalı küçük bir set"
+   }
+  }
+ ]
+}

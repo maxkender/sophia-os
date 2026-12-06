@@ -1,0 +1,137 @@
+{
+ "id": "ps-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology topics to explore when you're bored",
+  "hu": "pszichológiai témák, amiket felfedezhetsz, ha unatkozol",
+  "sr": "psihološke teme za istraživanje kad ti je dosadno",
+  "it": "argomenti di psicologia da esplorare quando ti annoi",
+  "ro": "subiecte de psihologie de explorat când te plictisești",
+  "pt-BR": "temas de psicologia para explorar quando bater o tédio",
+  "tr": "canın sıkıldığında keşfedecek psikoloji konuları"
+ },
+ "legendes": {
+  "en": "which one surprised you the most?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik lepett meg a legjobban?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "koji te je najviše iznenadio?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale ti ha sorpreso di più?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "care te-a surprins cel mai mult?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual deles mais te surpreendeu?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "en çok hangisi seni şaşırttı?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "sa musique (son tube du 13/10/2025)",
+  "url": "https://www.tiktok.com/music/original-sound-7473809427460836151"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": { "source": "sa slide", "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950", "slide": 1 },
+  "images/source/7560793699752348950/2.jpg": { "source": "sa slide", "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950", "slide": 2 },
+  "images/source/7560793699752348950/3.jpg": { "source": "sa slide", "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950", "slide": 3 },
+  "images/source/7556716656752397590/3.jpg": { "source": "sa slide", "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590", "slide": 3 },
+  "images/source/7560793699752348950/4.jpg": { "source": "sa slide", "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950", "slide": 4 },
+  "images/source/7560793699752348950/5.jpg": { "source": "sa slide", "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950", "slide": 5 },
+  "images/fond/couverture-psych.jpg": { "source": "son fond propre (npm run fond)", "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950", "slide": 1 },
+  "images/fond/livres.jpg": { "source": "son fond propre (npm run fond)", "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950", "slide": 2 }
+ },
+ "notes": "Preuve : son tube « psychology topics to explore when you're bored » (539,3 k vues, 41 k enregistrements, 13/10/2025), son post le plus vu ; le même format refait le 2/10 (329,3 k). Remake SANS IA : ses 5 slides au pixel près (images/source/7560793699752348950), ses textes réécrits dans les 7 langues du palier 1, en Playfair Display italique (couverture) et Cormorant Garamond (ses points), sur SON fond propre : sous chaque texte, sa même photo prise sur ses autres slides (npm run fond : les quatre points du post et ceux du 2/10 pour les vieux livres ; ses couvertures du 19/10 et du 16/10, au même collage, pour la couverture). Couverture : l'enseigne rouge en haut à droite (une marque de soda) floutée. La slide Sophia est un point au milieu de sa liste (4e sur 6, entre le Bystander et le Barnum) : sa slide « The Zeigarnik Effect » du 2/10 (même photo de livres), son texte effacé, le LOGO de Sophia, « Where I find more topics: » et une phrase vraie (des leçons courtes écrites par des profs, histoire, philosophie, sciences, géopolitique, littérature, économie, un quiz après chaque leçon, 10 minutes par jour). Ses définitions gardées (Pygmalion, Bystander, Barnum, Pratfall)."
+ ,
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    { "id": "c", "type": "couverture", "box": [150, 860, 790, 190] },
+    { "id": "marque", "type": "flou", "box": [1012, 118, 68, 92] }
+   ],
+   "en": { "c": "psychology topics to explore\nwhen you’re bored" },
+   "hu": { "c": "pszichológiai témák, amiket\nfelfedezhetsz, ha unatkozol" },
+   "sr": { "c": "psihološke teme za istraživanje\nkad ti je dosadno" },
+   "it": { "c": "argomenti di psicologia da\nesplorare quando ti annoi" },
+   "ro": { "c": "subiecte de psihologie de\nexplorat când te plictisești" },
+   "pt-BR": { "c": "temas de psicologia para\nexplorar quando bater o tédio" },
+   "tr": { "c": "canın sıkıldığında keşfedecek\npsikoloji konuları" }
+  },
+  {
+   "image": "images/source/7560793699752348950/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    { "id": "t", "type": "titre", "box": [140, 552, 800, 105] },
+    { "id": "d", "type": "texte", "box": [150, 712, 780, 490] }
+   ],
+   "en": { "t": "The Pygmalion Effect:", "d": "A person's expectations can influence the behavior of another person, causing them to act in a way that confirms the expectation." },
+   "hu": { "t": "A Pygmalion-hatás:", "d": "Egy ember elvárásai befolyásolhatják egy másik ember viselkedését, aki így végül az elvárásnak megfelelően cselekszik." },
+   "sr": { "t": "Pigmalion efekat:", "d": "Očekivanja jedne osobe mogu uticati na ponašanje druge osobe, pa ona počne da se ponaša tako da potvrdi ta očekivanja." },
+   "it": { "t": "L'effetto Pigmalione:", "d": "Le aspettative di una persona possono influenzare il comportamento di un'altra, spingendola ad agire in modo da confermarle." },
+   "ro": { "t": "Efectul Pygmalion:", "d": "Așteptările unei persoane pot influența comportamentul alteia, făcând-o să se poarte într-un fel care le confirmă." },
+   "pt-BR": { "t": "O efeito Pigmaleão:", "d": "As expectativas de uma pessoa podem influenciar o comportamento de outra, levando-a a agir de um jeito que confirma essas expectativas." },
+   "tr": { "t": "Pygmalion Etkisi:", "d": "Bir kişinin beklentileri, başka birinin davranışlarını etkileyebilir ve onun bu beklentiyi doğrulayacak şekilde davranmasına yol açar." }
+  },
+  {
+   "image": "images/source/7560793699752348950/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    { "id": "t", "type": "titre", "box": [140, 552, 800, 105] },
+    { "id": "d", "type": "texte", "box": [150, 712, 780, 490] }
+   ],
+   "en": { "t": "The Bystander Effect:", "d": "A social psychology phenomenon where people are less likely to help a victim when other people are present." },
+   "hu": { "t": "A bámészkodóhatás:", "d": "Szociálpszichológiai jelenség: az emberek kisebb eséllyel segítenek egy áldozatnak, ha mások is jelen vannak." },
+   "sr": { "t": "Efekat posmatrača:", "d": "Pojava iz socijalne psihologije: ljudi ređe pomažu žrtvi kada su prisutni i drugi ljudi." },
+   "it": { "t": "L'effetto spettatore:", "d": "Un fenomeno della psicologia sociale per cui le persone sono meno propense ad aiutare una vittima quando ci sono altre persone presenti." },
+   "ro": { "t": "Efectul spectatorului:", "d": "Un fenomen din psihologia socială prin care oamenii sunt mai puțin dispuși să ajute o victimă atunci când sunt de față și alte persoane." },
+   "pt-BR": { "t": "O efeito espectador:", "d": "Um fenômeno da psicologia social em que as pessoas têm menos chance de ajudar uma vítima quando há outras pessoas por perto." },
+   "tr": { "t": "Seyirci Etkisi:", "d": "İnsanların, başka kişiler de oradayken bir mağdura yardım etme olasılığının azaldığı bir sosyal psikoloji olgusu." }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    { "id": "logo", "type": "sophia", "box": [455, 330, 170, 170] },
+    { "id": "t", "type": "titre", "box": [140, 545, 800, 105] },
+    { "id": "d", "type": "texte", "box": [150, 680, 780, 580] }
+   ],
+   "en": { "t": "Where I find more topics:", "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, geopolitics, literature, economics), with a quiz after each one. Ten minutes a day." },
+   "hu": { "t": "Ahol még több témát találok:", "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan), minden lecke után egy kvízzel. Napi tíz perc." },
+   "sr": { "t": "Gde nalazim još tema:", "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, geopolitika, književnost, ekonomija), sa kvizom posle svake lekcije. Deset minuta dnevno." },
+   "it": { "t": "Dove trovo altri argomenti:", "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, geopolitica, letteratura, economia), con un quiz dopo ogni lezione. Dieci minuti al giorno." },
+   "ro": { "t": "Unde găsesc și alte subiecte:", "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, geopolitică, literatură, economie), cu un test scurt după fiecare lecție. Zece minute pe zi." },
+   "pt-BR": { "t": "Onde eu encontro mais temas:", "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, geopolítica, literatura, economia), com um quiz depois de cada aula. Dez minutos por dia." },
+   "tr": { "t": "Daha fazla konu bulduğum yer:", "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi) ve her dersin ardından kısa bir test. Günde on dakika." }
+  },
+  {
+   "image": "images/source/7560793699752348950/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    { "id": "t", "type": "titre", "box": [140, 552, 800, 105] },
+    { "id": "d", "type": "texte", "box": [150, 712, 780, 490] }
+   ],
+   "en": { "t": "The Barnum Effect:", "d": "People believe vague, general personality descriptions are accurate and specifically tailored to them." },
+   "hu": { "t": "A Barnum-hatás:", "d": "Az emberek a homályos, általános személyiségleírásokat pontosnak és kifejezetten rájuk szabottnak hiszik." },
+   "sr": { "t": "Barnumov efekat:", "d": "Ljudi veruju da su nejasni, uopšteni opisi ličnosti tačni i napravljeni baš za njih." },
+   "it": { "t": "L'effetto Barnum:", "d": "Le persone credono che descrizioni della personalità vaghe e generiche siano accurate e fatte apposta per loro." },
+   "ro": { "t": "Efectul Barnum:", "d": "Oamenii cred că descrierile de personalitate vagi și generale sunt exacte și făcute special pentru ei." },
+   "pt-BR": { "t": "O efeito Barnum:", "d": "As pessoas acreditam que descrições de personalidade vagas e genéricas são precisas e feitas sob medida para elas." },
+   "tr": { "t": "Barnum Etkisi:", "d": "İnsanlar belirsiz, genel kişilik tanımlarının doğru olduğuna ve tam da kendilerine göre yazıldığına inanır." }
+  },
+  {
+   "image": "images/source/7560793699752348950/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    { "id": "t", "type": "titre", "box": [140, 552, 800, 105] },
+    { "id": "d", "type": "texte", "box": [150, 712, 780, 490] }
+   ],
+   "en": { "t": "The Pratfall Effect:", "d": "A phenomenon whereby people or products that exhibit flaws become more appealing." },
+   "hu": { "t": "A pratfall-hatás:", "d": "Az a jelenség, amikor a hibát mutató emberek vagy termékek vonzóbbá válnak." },
+   "sr": { "t": "Pratfall efekat:", "d": "Pojava u kojoj ljudi ili proizvodi koji pokažu neku manu postaju privlačniji." },
+   "it": { "t": "L'effetto pratfall:", "d": "Un fenomeno per cui le persone o i prodotti che mostrano dei difetti diventano più attraenti." },
+   "ro": { "t": "Efectul pratfall:", "d": "Un fenomen prin care un om sau un produs cu defecte vizibile devine mai atrăgător." },
+   "pt-BR": { "t": "O efeito pratfall:", "d": "Um fenômeno em que pessoas ou produtos que mostram falhas se tornam mais atraentes." },
+   "tr": { "t": "Pratfall Etkisi:", "d": "Kusurlarını gösteren kişilerin ya da ürünlerin daha çekici hâle geldiği bir olgu." }
+  }
+ ]
+}

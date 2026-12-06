@@ -1,0 +1,542 @@
+// Le rendu des remakes de @kai.maxed (Calyra).
+//
+// Demande d'Adrien du 30/11 : « reprends le même personnage, l'idée est de
+// scrape ». On part de SES slides (1440 × 1800, images/source/<post>/<n>.jpg,
+// relevées par `npm run veille` puis `npm run source`) : ses illustrations et
+// son personnage restent tels quels, au pixel près ; seuls ses TEXTES sont
+// effacés et réécrits dans la langue du compte, dans ses polices :
+// - le fond : son quadrillage gris très clair, détecté sur chaque slide
+//   (période et phase des lignes) et redessiné sous chaque zone effacée, pour
+//   qu'aucune pièce ne se voie ;
+// - `couverture` : « HOW TO / GET AN INSANE / {GLOW UP} » en Anton, ombré ;
+// - `entete` : « {JAWLINE} UPGRADE HABITS » en Bebas Neue, souligné (rouge sous
+//   les mots en rouge, noir sous les autres) ;
+// - `pastille` : la pastille rouge (#A52934) et son texte blanc en Barlow 600 ;
+// - `legende` : la légende noire centrée en Poppins 500 ;
+// - `texte` : un texte libre (Poppins), aligné à gauche ou centré ;
+// - `titre` : le titre d'une astuce numérotée (« 2 . Vaseline for Eyes »), en
+//   Roboto, ombré, sur une ligne (son gabarit « astuces numérotées ✗ / ✓ ») ;
+// - `gras` : ses légendes en capitales grasses (« HAIR ANALYSIS »), Montserrat 800,
+//   centrées, 2 lignes au plus ;
+// - `conseil` : son explication (« Helps lock in moisture… ») ou son texte à
+//   côté de la case d'appli, en Open Sans 600 espacé, centré ;
+// - `calyra` : SA case d'appli (LooksLab, Skinmaxx…), effacée, devient la case
+//   Calyra : la vraie carte calories et macros de l'appli (libellés dans la
+//   langue) et son logo, avec son nom dessous, comme il pose le leur ;
+// - `efface` : une zone rendue au fond (un « LINK IN MY BIO », un badge) ;
+// - `flou` : une zone pixellisée (une marque lisible sur un produit).
+// `{mot}` met en rouge. Les coordonnées sont celles de sa slide (1440 × 1800) ;
+// la sortie fait 1080 × 1350. Un texte qui ne tient pas dans sa zone (même
+// réduit à 70 %) arrête le rendu.
+
+import { createCanvas, loadImage, type Image } from "@napi-rs/canvas";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { retirerMetadonnees } from "./metadonnees.ts";
+import { POLICE } from "./polices.ts";
+
+export const RACINE = join(import.meta.dirname, "..");
+export const SW = 1440;
+export const SH = 1800;
+export const L = 1080;
+export const H = 1350;
+export const ROUGE = "#A52934";
+const NOIR = "#111111";
+export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
+export const LOGO_CALYRA = "assets/calyra/logo.png";
+
+export type Zone = {
+  id: string;
+  type: "couverture" | "entete" | "pastille" | "legende" | "texte" | "titre" | "conseil" | "gras" | "calyra" | "efface" | "flou";
+  /** x, y, largeur, hauteur, dans sa slide (1440 × 1800). */
+  box: [number, number, number, number];
+  /** Taille de police de départ (repère 1440) ; sinon celle du type. */
+  taille?: number;
+  align?: "centre" | "gauche";
+  /** Largeur mini de la pastille (la sienne fait 460). */
+  largeur?: number;
+  /** `conseil` : nombre de lignes maximal (2 par défaut). */
+  lignes?: number;
+  /** `entete` : écart entre la ligne de base et le soulignement (10 par défaut ; 39 sur ses « HOW TO BECOME FINE »). */
+  ecart?: number;
+  /** `pastille` : « bebas » (capitales condensées) ; `titre` : « oswald » (« Healthy hair ») ; `texte` / `legende` : « fin » (Poppins 400). */
+  police?: "bebas" | "oswald" | "fin";
+  /** `titre` : sans ombre. */
+  ombre?: boolean;
+  /** `entete` : ligne de base imposée (repère 1440), sur une ligne. */
+  base?: number;
+  /** `entete` : épaisseur du soulignement (10 par défaut) ; `souligne: false` pour aucun. */
+  epais?: number;
+  souligne?: boolean;
+  /** `entete` : son trait de séparation gris qui passe sous l'en-tête (y, épaisseur, gris), redessiné autour du texte. */
+  trait?: { y: number; h: number; gris: number };
+  /** `pastille` : hauteur (76 par défaut), rayon (fraction de la hauteur, 0,4) et marge du texte de chaque côté (40). */
+  haut?: number;
+  rayon?: number;
+  marge?: number;
+  /** Ses traits noirs de séparation qui passent sous la zone : redessinés (x, y, l, h) juste après l'effacement. */
+  traits?: [number, number, number, number][];
+};
+export type TexteCalyra = { calories: string; proteines: string; lipides: string; glucides: string };
+export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
+export type Source = { source: string; url?: string; slide?: number };
+export type Post = {
+  id: string;
+  format: "remake";
+  source: { url: string; vues: number; publie_le?: string; accroche: string };
+  titre: Record<string, string>;
+  legendes: Record<string, string>;
+  musique: { titre: string; url: string };
+  notes?: string;
+  /** D'où vient chaque image (sa slide, son post). */
+  images?: Record<string, Source>;
+  slides: Slide[];
+  type_bleo?: "full_test" | "declinaison";
+  parent_contenu_id?: string;
+};
+
+export function lirePost(id: string): Post {
+  return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
+}
+const AVEC_TEXTE = new Set(["couverture", "entete", "pastille", "legende", "texte", "titre", "conseil", "gras"]);
+type Textes = Record<string, string> & { carte?: TexteCalyra };
+export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
+/** Une langue est complète quand chaque zone a son texte (et la carte Calyra ses 4 libellés). */
+export function languesCompletes(post: Post): string[] {
+  return Object.keys(post.titre).filter(
+    (l) =>
+      post.legendes[l] &&
+      post.slides.every((s) => {
+        const t = textes(s, l);
+        if (!t) return false;
+        return s.zones.every((z) => (AVEC_TEXTE.has(z.type) ? typeof t[z.id] === "string" && t[z.id].trim() !== "" : z.type !== "calyra" || (t.carte && Object.values(t.carte).every(Boolean))));
+      }),
+  );
+}
+/** La slide de l'appli, que l'OS marque `position_app: "calyra"`. */
+export const estSlideApp = (s: Slide) => s.zones.some((z) => z.type === "calyra");
+export function textesSlide(s: Slide, langue: string): string {
+  const t = textes(s, langue);
+  if (!t) return "";
+  return s.zones
+    .filter((z) => AVEC_TEXTE.has(z.type))
+    .map((z) => t[z.id] ?? "")
+    .concat(t.carte ? Object.values(t.carte) : [])
+    .join(" — ")
+    .replace(/[{}]/g, "")
+    .replace(/\n/g, " ");
+}
+
+// ---------------------------------------------------------------------------
+
+type Ctx = ReturnType<ReturnType<typeof createCanvas>["getContext"]>;
+
+const cache = new Map<string, Image>();
+async function image(chemin: string): Promise<Image> {
+  const f = join(RACINE, chemin);
+  if (!existsSync(f)) throw new Error(`image introuvable : ${chemin}`);
+  if (!cache.has(f)) cache.set(f, await loadImage(f));
+  return cache.get(f)!;
+}
+function police(ctx: Ctx, nom: string, taille: number) {
+  ctx.font = `${taille}px "${nom}"`;
+}
+function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + l, y, x + l, y + h, r);
+  ctx.arcTo(x + l, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + l, y, r);
+  ctx.closePath();
+}
+
+// --- Son fond : le quadrillage, détecté puis redessiné -----------------------
+
+type Grille = { xs: number[]; ys: number[]; fond: number };
+/** Les lignes du quadrillage : minima réguliers d'un profil pris dans une marge vide. */
+function lignes(profil: number[], taille: number): number[] {
+  const tri = [...profil].sort((a, b) => a - b);
+  const med = tri[Math.floor(tri.length / 2)];
+  const cand: number[] = [];
+  for (let i = 1; i < profil.length - 1; i++) if (profil[i] < med - 3 && profil[i] <= profil[i - 1] && profil[i] <= profil[i + 1]) cand.push(i);
+  // Regroupe les minima voisins.
+  const centres: number[] = [];
+  for (const c of cand) if (!centres.length || c - centres.at(-1)! > 6) centres.push(c);
+  const ecarts = centres.slice(1).map((c, i) => c - centres[i]).filter((e) => e > 90 && e < 230);
+  if (ecarts.length < 2) return [];
+  const p = [...ecarts].sort((a, b) => a - b)[Math.floor(ecarts.length / 2)];
+  // Affine la période sur toute la plage, puis la phase.
+  const k = Math.round((centres.at(-1)! - centres[0]) / p);
+  const per = k > 0 ? (centres.at(-1)! - centres[0]) / k : p;
+  const phases = centres.map((c) => ((c % per) + per) % per).sort((a, b) => a - b);
+  const ph = phases[Math.floor(phases.length / 2)];
+  const out: number[] = [];
+  for (let v = ph; v < taille; v += per) out.push(v);
+  return out;
+}
+function grilleDe(img: Image): Grille {
+  const c = createCanvas(img.width, img.height);
+  const x = c.getContext("2d");
+  x.drawImage(img, 0, 0);
+  const d = x.getImageData(0, 0, img.width, img.height).data;
+  const W = img.width;
+  const px = (X: number, Y: number) => {
+    const i = (Y * W + X) * 4;
+    return (d[i] + d[i + 1] + d[i + 2]) / 3;
+  };
+  const cols: number[] = [];
+  for (let X = 0; X < W; X++) {
+    let s = 0;
+    for (let Y = 20; Y < 100; Y++) s += px(X, Y);
+    cols.push(s / 80);
+  }
+  const rows: number[] = [];
+  for (let Y = 0; Y < img.height; Y++) {
+    let s = 0;
+    for (let X = W - 45; X < W - 5; X++) s += px(X, Y);
+    rows.push(s / 40);
+  }
+  const tri = [...cols].sort((a, b) => a - b);
+  return { xs: lignes(cols, W), ys: lignes(rows, img.height), fond: Math.round(tri[Math.floor(tri.length * 0.7)]) };
+}
+/** Rend une zone au fond : son blanc, ses lignes grises (3 px, plus sombres au centre). */
+function effacer(ctx: Ctx, g: Grille, [x, y, l, h]: Zone["box"]) {
+  ctx.fillStyle = `rgb(${g.fond},${g.fond},${g.fond})`;
+  ctx.fillRect(x, y, l, h);
+  const ton = (v: number) => `rgb(${v},${v},${v})`;
+  for (const lx of g.xs) {
+    if (lx < x - 2 || lx > x + l + 2) continue;
+    const c = Math.round(lx);
+    ctx.fillStyle = ton(g.fond - 5);
+    ctx.fillRect(Math.max(x, c - 1), y, 1, h);
+    ctx.fillRect(Math.min(x + l - 1, c + 1), y, 1, h);
+    ctx.fillStyle = ton(g.fond - 9);
+    ctx.fillRect(c, y, 1, h);
+  }
+  for (const ly of g.ys) {
+    if (ly < y - 2 || ly > y + h + 2) continue;
+    const c = Math.round(ly);
+    ctx.fillStyle = ton(g.fond - 5);
+    ctx.fillRect(x, Math.max(y, c - 1), l, 1);
+    ctx.fillRect(x, Math.min(y + h - 1, c + 1), l, 1);
+    ctx.fillStyle = ton(g.fond - 9);
+    ctx.fillRect(x, c, l, 1);
+  }
+}
+
+// --- Le texte : {rouge}, coupure en lignes, taille qui tient ---------------
+
+type Morceau = { t: string; rouge: boolean };
+function morceaux(s: string): Morceau[] {
+  const out: Morceau[] = [];
+  let rouge = false;
+  let cur = "";
+  for (const ch of s) {
+    if (ch === "{" || ch === "}") {
+      if (cur) out.push({ t: cur, rouge });
+      cur = "";
+      rouge = ch === "{";
+      continue;
+    }
+    cur += ch;
+  }
+  if (cur) out.push({ t: cur, rouge });
+  return out;
+}
+const largeurLigne = (ctx: Ctx, m: Morceau[]) => m.reduce((a, p) => a + ctx.measureText(p.t).width, 0);
+function coupe(ctx: Ctx, texte: string, max: number): string[] {
+  const out: string[] = [];
+  for (const para of texte.split("\n")) {
+    let cur = "";
+    // Seulement les espaces ordinaires : l'espace insécable garde la ponctuation avec son mot.
+    for (const mot of para.split(" ").filter(Boolean)) {
+      const essai = cur ? `${cur} ${mot}` : mot;
+      if (ctx.measureText(essai.replace(/[{}]/g, "")).width > max && cur) {
+        out.push(cur);
+        cur = mot;
+      } else cur = essai;
+    }
+    out.push(cur);
+  }
+  // Le rouge ouvert sur une ligne continue sur la suivante.
+  let ouvert = false;
+  return out.map((l) => {
+    const r = (ouvert ? "{" : "") + l;
+    for (const ch of l) if (ch === "{") ouvert = true; else if (ch === "}") ouvert = false;
+    return ouvert ? `${r}}` : r;
+  });
+}
+function ecrireLigne(ctx: Ctx, l: string, cx: number, y: number, couleur: string, align: "centre" | "gauche", x0: number) {
+  const m = morceaux(l);
+  let x = align === "centre" ? cx - largeurLigne(ctx, m) / 2 : x0;
+  for (const p of m) {
+    ctx.fillStyle = p.rouge ? ROUGE : couleur;
+    ctx.fillText(p.t, x, y);
+    x += ctx.measureText(p.t).width;
+  }
+}
+/** La plus grande taille (de `depart` à 70 %) où le texte tient dans la boîte en `maxLignes` lignes. */
+function ajuste(ctx: Ctx, nom: string, texte: string, depart: number, l: number, h: number, pas: number, maxLignes: number, ou: string, min = 0.7): { taille: number; lignes: string[] } {
+  for (let t = depart; t >= depart * min; t -= Math.max(1, depart * 0.02)) {
+    police(ctx, nom, t);
+    const ls = coupe(ctx, texte, l);
+    const trop = ls.some((x) => ctx.measureText(x.replace(/[{}]/g, "")).width > l);
+    if (!trop && ls.length <= maxLignes && ls.length * t * pas <= h + t * (pas - 0.75)) return { taille: t, lignes: ls };
+  }
+  throw new Error(`${ou} : « ${texte} » ne tient pas dans sa zone (${l} × ${h}), même réduit à 70 %`);
+}
+
+// --- La case Calyra -------------------------------------------------------
+
+async function caseCalyra(ctx: Ctx, [x, y, l, h]: Zone["box"], t: TexteCalyra) {
+  const cap = await image(CAPTURE_CALYRA);
+  // La carte flottante de la capture (648 × 1400) : x 86-546, y 652-966.
+  const cx = 86, cy = 652, cl = 460, ch = 314;
+  const k = Math.min((l * 0.7) / cl, (h * 0.86) / ch);
+  const cw = cl * k, chh = ch * k;
+  const x0 = x + 8, y0 = y + (h - chh) / 2;
+  ctx.save();
+  ctx.translate(x0, y0);
+  ctx.shadowColor = "rgba(0,0,0,0.16)";
+  ctx.shadowBlur = 26;
+  ctx.shadowOffsetY = 8;
+  rectArrondi(ctx, 0, 0, cw, chh, 24 * k);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  ctx.shadowColor = "transparent";
+  ctx.save();
+  rectArrondi(ctx, 0, 0, cw, chh, 24 * k);
+  ctx.clip();
+  ctx.drawImage(cap, cx, cy, cl, ch, 0, 0, cw, chh);
+  ctx.restore();
+  // Un liseré gris : la carte blanche se détache de son fond clair.
+  rectArrondi(ctx, 0, 0, cw, chh, 24 * k);
+  ctx.strokeStyle = "#D9D9D9";
+  ctx.lineWidth = 3;
+  ctx.stroke();
+  // Les libellés : effacés (blanc) puis réécrits, dans la langue du compte.
+  const efface = (ax: number, ay: number, al: number, ah: number) => {
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(ax * k, ay * k, al * k, ah * k);
+  };
+  const ecrit = (s: string, ax: number, ay: number, max: number, taille: number, centre = false) => {
+    let tt = taille;
+    police(ctx, POLICE.tiktokRegulier, tt * k);
+    while (ctx.measureText(s).width > max * k && tt > 9) police(ctx, POLICE.tiktokRegulier, (tt -= 0.5) * k);
+    ctx.fillStyle = "#5B5B5B";
+    const w = ctx.measureText(s).width;
+    ctx.fillText(s, centre ? ax * k - w / 2 : ax * k, ay * k);
+  };
+  efface(182, 86, 104, 30);
+  ecrit(t.calories, 232, 107, 100, 18, true);
+  efface(85, 220, 108, 26);
+  efface(216, 220, 96, 26);
+  efface(335, 220, 122, 26);
+  ecrit(t.proteines, 88, 239, 104, 16.5);
+  ecrit(t.lipides, 219, 239, 92, 16.5);
+  ecrit(t.glucides, 338, 239, 118, 16.5);
+  ctx.restore();
+  // Son logo et son nom dessous, comme il pose le logo de son appli.
+  const reste = x + l - (x0 + cw);
+  const lg = Math.min(118, reste * 0.78);
+  const lx = x0 + cw + (reste - lg) / 2;
+  const ly = y + h / 2 - lg * 0.72;
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.18)";
+  ctx.shadowBlur = 14;
+  ctx.shadowOffsetY = 4;
+  rectArrondi(ctx, lx, ly, lg, lg, lg * 0.24);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  ctx.restore();
+  ctx.save();
+  rectArrondi(ctx, lx, ly, lg, lg, lg * 0.24);
+  ctx.clip();
+  ctx.drawImage(await image(LOGO_CALYRA), lx, ly, lg, lg);
+  ctx.restore();
+  police(ctx, POLICE.legende, lg * 0.36);
+  ctx.fillStyle = NOIR;
+  const nw = ctx.measureText("Calyra").width;
+  ctx.fillText("Calyra", lx + lg / 2 - nw / 2, ly + lg + lg * 0.42);
+}
+
+/** Une zone pixellisée : une marque lisible sur un produit. */
+function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  const pas = 14;
+  const d = ctx.getImageData(x, y, l, h);
+  for (let by = 0; by < h; by += pas)
+    for (let bx = 0; bx < l; bx += pas) {
+      let r = 0, g = 0, b = 0, n = 0;
+      for (let yy = by; yy < Math.min(by + pas, h); yy++)
+        for (let xx = bx; xx < Math.min(bx + pas, l); xx++) {
+          const i = (yy * l + xx) * 4;
+          r += d.data[i]; g += d.data[i + 1]; b += d.data[i + 2]; n++;
+        }
+      ctx.fillStyle = `rgb(${r / n},${g / n},${b / n})`;
+      ctx.fillRect(x + bx, y + by, Math.min(pas, l - bx), Math.min(pas, h - by));
+    }
+}
+
+// ---------------------------------------------------------------------------
+
+export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+  const n = post.slides.indexOf(s) + 1;
+  const ou = `${post.id} ${langue} #${n}`;
+  const src = await image(s.image);
+  if (src.width !== SW || src.height !== SH) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, ses slides font ${SW} × ${SH}`);
+  const c = createCanvas(SW, SH);
+  const ctx = c.getContext("2d");
+  ctx.drawImage(src, 0, 0);
+  const g = grilleDe(src);
+  if (g.xs.length < 5 || g.ys.length < 5) throw new Error(`${ou} : quadrillage introuvable (marges du haut et de droite)`);
+  const t = textes(s, langue) ?? {};
+  for (const z of s.zones) {
+    const [x, y, l, h] = z.box;
+    if (x < 0 || y < 0 || x + l > SW || y + h > SH) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
+    if (z.type === "flou") {
+      flouter(ctx, z.box);
+      continue;
+    }
+    effacer(ctx, g, z.box);
+    for (const [tx, ty, tl, th] of z.traits ?? []) {
+      ctx.fillStyle = NOIR;
+      ctx.fillRect(tx, ty, tl, th);
+    }
+    if (z.type === "efface") continue;
+    if (z.type === "calyra") {
+      if (!t.carte) throw new Error(`${ou} : la case Calyra sans ses libellés (carte)`);
+      await caseCalyra(ctx, z.box, t.carte);
+      continue;
+    }
+    const texte = t[z.id];
+    if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
+    const cx = x + l / 2;
+    if (z.type === "couverture") {
+      // Son interligne serré (0,97) ; plus large quand une capitale porte un accent
+      // (Ă, Š, İ, Ç…), sinon l'accent touche la ligne d'au-dessus.
+      const pas = /[^\x00-\x7F]/.test(texte.replace(/[{}]/g, "")) ? 1.2 : 0.97;
+      const r = ajuste(ctx, POLICE.couverture, texte.toUpperCase(), z.taille ?? 200, l, h, pas, 4, `${ou} ${z.id}`);
+      police(ctx, POLICE.couverture, r.taille);
+      const pasL = r.taille * pas;
+      const y0 = y + (h - r.lignes.length * pasL) / 2 + r.taille * 0.83;
+      ctx.save();
+      ctx.shadowColor = "rgba(0,0,0,0.28)";
+      ctx.shadowBlur = 8;
+      ctx.shadowOffsetX = 4;
+      ctx.shadowOffsetY = 6;
+      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, y0 + i * pasL, NOIR, "centre", x));
+      ctx.restore();
+    } else if (z.type === "entete") {
+      // `base` : la ligne de base imposée (une ligne) ; sinon 30 px au-dessus du bas de la boîte.
+      const r = z.base
+        ? ajuste(ctx, POLICE.entete, texte.toUpperCase(), z.taille ?? 138, l - 40, 10_000, 0.95, 1, `${ou} ${z.id}`)
+        : ajuste(ctx, POLICE.entete, texte.toUpperCase(), z.taille ?? 138, l - 40, h - 30, 0.95, 2, `${ou} ${z.id}`);
+      police(ctx, POLICE.entete, r.taille);
+      const pasL = r.taille * 0.95;
+      const base = z.base ?? y + h - 30 - (r.lignes.length - 1) * pasL;
+      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, base + i * pasL, NOIR, "centre", x));
+      const der = morceaux(r.lignes.at(-1)!);
+      const lw = largeurLigne(ctx, der);
+      if (z.souligne !== false) {
+        // Le soulignement de la dernière ligne : rouge sous ses mots en rouge, noir sous les autres.
+        let ux = cx - lw / 2;
+        const uy = base + (r.lignes.length - 1) * pasL + (z.ecart ?? 10);
+        for (const p of der) {
+          const w = ctx.measureText(p.t).width;
+          ctx.fillStyle = p.rouge ? ROUGE : NOIR;
+          ctx.fillRect(ux, uy, w, z.epais ?? 10);
+          ux += w;
+        }
+      }
+      // Son trait de séparation gris, que l'en-tête interrompt : redessiné de part et d'autre.
+      if (z.trait) {
+        const v = z.trait.gris;
+        ctx.fillStyle = `rgb(${v},${v},${v})`;
+        const g0 = cx - lw / 2 - 6, d0 = cx + lw / 2 + 6;
+        if (g0 > x) ctx.fillRect(x, z.trait.y, g0 - x, z.trait.h);
+        if (d0 < x + l) ctx.fillRect(d0, z.trait.y, x + l - d0, z.trait.h);
+      }
+    } else if (z.type === "pastille") {
+      const ph = Math.min(z.haut ?? 76, h - 6);
+      const marge = z.marge ?? 40;
+      const nomP = z.police === "bebas" ? POLICE.entete : POLICE.pastille;
+      const r = ajuste(ctx, nomP, z.police === "bebas" ? texte.toUpperCase() : texte, z.taille ?? 57, l - 2 * marge, ph, 1, 1, `${ou} ${z.id}`);
+      police(ctx, nomP, r.taille);
+      const tw = ctx.measureText(r.lignes[0]).width;
+      const pw = Math.min(l - 20, Math.max(z.largeur ?? 460, tw + 2 * marge));
+      const py = y + (h - ph) / 2;
+      rectArrondi(ctx, cx - pw / 2, py, pw, ph, ph * (z.rayon ?? 0.4));
+      ctx.fillStyle = ROUGE;
+      ctx.fill();
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillText(r.lignes[0], cx - tw / 2, py + ph / 2 + r.taille * 0.35);
+    } else if (z.type === "titre") {
+      // Une ligne, le haut des capitales à 12 px du haut de la boîte, comme les siennes.
+      const nomT = z.police === "oswald" ? POLICE.manchette : POLICE.titre;
+      const r = ajuste(ctx, nomT, texte, z.taille ?? 130, l, h, 1, 1, `${ou} ${z.id}`);
+      police(ctx, nomT, r.taille);
+      const capH = ctx.measureText("H").actualBoundingBoxAscent;
+      ctx.save();
+      if (z.ombre !== false) {
+        ctx.shadowColor = "rgba(0,0,0,0.30)";
+        ctx.shadowBlur = 5;
+        ctx.shadowOffsetX = 3;
+        ctx.shadowOffsetY = 4;
+      }
+      ecrireLigne(ctx, r.lignes[0], cx, y + 12 + capH, NOIR, "centre", x);
+      ctx.restore();
+    } else if (z.type === "gras") {
+      // Une ligne d'abord (jusqu'à 75 %), comme ses légendes ; deux sinon.
+      let r: { taille: number; lignes: string[] };
+      try {
+        r = ajuste(ctx, POLICE.gras, texte, z.taille ?? 64, l - 20, h, 0.94, 1, `${ou} ${z.id}`, 0.75);
+      } catch {
+        r = ajuste(ctx, POLICE.gras, texte, z.taille ?? 64, l - 20, h, 0.94, z.lignes ?? 2, `${ou} ${z.id}`);
+      }
+      police(ctx, POLICE.gras, r.taille);
+      const pasL = r.taille * 0.94;
+      const y0 = y + (h - r.lignes.length * pasL) / 2 + r.taille * 0.82;
+      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, y0 + i * pasL, NOIR, "centre", x));
+    } else if (z.type === "conseil") {
+      const esp = (t: number) => `${(t * 0.06).toFixed(1)}px`;
+      const max = z.lignes ?? 2;
+      const depart = z.taille ?? 55;
+      let r: { taille: number; lignes: string[] } | undefined;
+      for (let t = depart; t >= depart * 0.75 && !r; t -= 1) {
+        police(ctx, POLICE.conseil, t);
+        ctx.letterSpacing = esp(t);
+        const ls = coupe(ctx, texte, l);
+        if (ls.length <= max && ls.every((x) => ctx.measureText(x.replace(/[{}]/g, "")).width <= l) && ls.length * t * 1.36 <= h + t * 0.36) r = { taille: t, lignes: ls };
+      }
+      if (!r) throw new Error(`${ou} ${z.id} : « ${texte} » ne tient pas dans sa zone (${l} × ${h}) en ${max} lignes`);
+      police(ctx, POLICE.conseil, r.taille);
+      ctx.letterSpacing = esp(r.taille);
+      const pasL = r.taille * 1.36;
+      const y0 = y + (h - r.lignes.length * pasL) / 2 + r.taille * 1.0;
+      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, y0 + i * pasL, NOIR, "centre", x));
+      ctx.letterSpacing = "0px";
+    } else {
+      // legende, texte
+      const align = z.align ?? "centre";
+      const nomL = z.police === "fin" ? POLICE.fin : POLICE.legende;
+      // Deux lignes d'abord (jusqu'à 78 %), comme les siennes ; trois seulement si le texte est long.
+      let r: { taille: number; lignes: string[] };
+      try {
+        // `lignes: 1` : une seule ligne, réduite jusqu'à 70 % (ses points numérotés).
+        r = z.lignes === 1 ? ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, 1.12, 1, `${ou} ${z.id}`, 0.7) : ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, 1.12, 2, `${ou} ${z.id}`, 0.78);
+      } catch {
+        r = ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, 1.12, 4, `${ou} ${z.id}`);
+      }
+      police(ctx, nomL, r.taille);
+      const pasL = r.taille * 1.12;
+      const y0 = y + (h - r.lignes.length * pasL) / 2 + r.taille * 0.8;
+      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, y0 + i * pasL, NOIR, align, x + 25));
+    }
+  }
+  const out = createCanvas(L, H);
+  const o = out.getContext("2d");
+  o.imageSmoothingQuality = "high";
+  o.drawImage(c, 0, 0, L, H);
+  return retirerMetadonnees(out.toBuffer("image/jpeg", 92));
+}

@@ -12,6 +12,7 @@
 import { createClient } from "jsr:@supabase/supabase-js@2";
 
 import { urlEmailSite } from "./site.ts";
+import { emailMessageFin, NE_PLUS_CONTACTER, nePlusContacterEmail } from "./stop.ts";
 
 export interface Message {
   to: string;
@@ -118,6 +119,24 @@ async function ecrire(db: Db, ligne: Record<string, unknown>) {
   }
 }
 
+export const ADRESSE_SOPHIA = "adresse de connexion @sophia.com (pas une vraie boîte)";
+
+/** 0808 : un login @sophia.com n'est jamais un destinataire (refus 550, puis « blocked » chez Brevo). */
+export function adresseInterdite(to: string | null | undefined): string | null {
+  return /@sophia\.com\s*$/i.test(to ?? "") ? ADRESSE_SOPHIA : null;
+}
+
+/** 0808 : une adresse dont le dernier envoi est revenu (hard bounce, bloquée, plainte). Lecture impossible : on tente. */
+async function adresseRevenue(db: Db, to: string): Promise<string | null> {
+  try {
+    if (typeof db.rpc !== "function") return null;
+    const { data, error } = await db.rpc("email_adresse_interdite", { p_adresse: to });
+    return !error && typeof data === "string" && data ? data : null;
+  } catch {
+    return null;
+  }
+}
+
 /**
  * L'envoi suivi : le seul chemin des emails de l'OS vers le site (et Brevo).
  * Le contenu est gardé tant que l'email n'est pas délivré (pour le réessayer), puis effacé.
@@ -125,6 +144,17 @@ async function ecrire(db: Db, ligne: Record<string, unknown>) {
 export async function envoyerSuivi(m: Message, fetchFn: typeof fetch = fetch): Promise<ResultatEnvoi> {
   const db = journal();
   const base = { destinataire: m.to, objet: m.objet, html: m.html, texte: m.texte, desabonnement: m.stop, tags: m.tags };
+  // 0797 : un posteur arrêté ne reçoit plus que le message de fin.
+  if (db && !emailMessageFin(m.tags) && await nePlusContacterEmail(db, m.to)) {
+    await ecrire(db, { destinataire: m.to, objet: m.objet, tags: m.tags, statut: "refuse", erreur: NE_PLUS_CONTACTER, tentatives: 0 });
+    return { ok: false, erreur: NE_PLUS_CONTACTER };
+  }
+  // 0808 (Max, 21/11) : jamais d'email vers un login @sophia.com (pas une vraie boîte) ni vers une adresse revenue.
+  const interdite = adresseInterdite(m.to) ?? (db ? await adresseRevenue(db, m.to) : null);
+  if (interdite) {
+    if (db) await ecrire(db, { destinataire: m.to, objet: m.objet, tags: m.tags, statut: "refuse", erreur: interdite, tentatives: 0 });
+    return { ok: false, erreur: interdite };
+  }
   if (db && await brevoSansCredit(db)) {
     await ecrire(db, { ...base, statut: "en_file", erreur: "Brevo sans crédit", prochain_essai_at: new Date().toISOString() });
     return { ok: true, en_file: true, erreur: "en file : Brevo sans crédit" };
@@ -212,16 +242,22 @@ export function statutLivraison(evenements: EvenementBrevo[]): { statut: StatutL
 
 /** Les événements Brevo d'un message_id (ou d'une adresse sur une période). */
 export async function evenementsBrevo(
-  q: { messageId?: string; email?: string; startDate?: string; endDate?: string; tags?: string },
+  q: {
+    messageId?: string; email?: string; startDate?: string; endDate?: string; tags?: string;
+    /** 30/11 : un type d'événement (opened, clicks…), une page (offset) et sa taille (5 000 au plus). */
+    event?: string; offset?: number; limit?: number; days?: number;
+  },
   fetchFn: typeof fetch = fetch,
 ): Promise<{ ok: boolean; evenements: EvenementBrevo[]; erreur: string | null }> {
-  const p = new URLSearchParams({ limit: "500", sort: "desc" });
+  const p = new URLSearchParams({ limit: String(Math.min(5000, Math.max(1, q.limit ?? 500))), sort: "desc" });
+  if (q.event) p.set("event", q.event);
+  if (q.offset) p.set("offset", String(q.offset));
   if (q.messageId) p.set("messageId", q.messageId);
   if (q.email) p.set("email", q.email);
   if (q.startDate) p.set("startDate", q.startDate);
   if (q.endDate) p.set("endDate", q.endDate);
   if (q.tags) p.set("tags", q.tags);
-  if (!q.startDate && !q.endDate) p.set("days", "30");
+  if (!q.startDate && !q.endDate) p.set("days", String(Math.min(90, Math.max(1, q.days ?? 30))));
   const r = await brevoGet(`/smtp/statistics/events?${p}`, fetchFn);
   if (!r.ok) return { ok: false, evenements: [], erreur: r.erreur };
   const ev = (r.data as { events?: EvenementBrevo[] } | null)?.events;

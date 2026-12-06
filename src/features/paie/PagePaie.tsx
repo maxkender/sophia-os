@@ -1,9 +1,13 @@
 import * as React from "react";
+import { DetailPaie } from "./DetailPaie";
+import { ResumePlateformes } from "./ResumePlateformes";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { ChevronLeft, ChevronRight, RefreshCw } from "lucide-react";
 
+import { EnteteMasquee } from "@/components/layout/enteteMasquee";
 import { Button } from "@/components/ui/button";
+import { OngletsAuto } from "@/features/auto/OngletsAuto";
 import { useAuth } from "@/features/auth/AuthContext";
 import { aujourdhuiParis, semaineIso } from "@/features/moteur/cohortes";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -12,10 +16,13 @@ import { ListePaie } from "./liste/ListePaie";
 import { semaineAPayer } from "./logique";
 import { ListeAFinancer } from "./api-upwork/ListeAFinancer";
 import { PaiementsManuels } from "./api-upwork/PaiementsManuels";
+import { RattrapagePaie } from "./api-upwork/RattrapagePaie";
+import { PlanPaie } from "./api-upwork/PlanPaie";
+import { BonusQuestionnairePaie } from "@/features/questionnaire/BonusQuestionnairePaie";
 import { ReglagesPaiementApi } from "./api-upwork/ReglagesPaiementApi";
 import { ReglagesPaie } from "./ReglagesPaie";
 import { ZonesPaie } from "@/features/reglagesOs/ZonesPaie";
-import { cn } from "@/lib/utils";
+import { useOnglet } from "@/features/auto/useOnglet";
 
 const ONGLETS_PAIE = ["liste", "reglages", "zones"] as const;
 
@@ -28,6 +35,8 @@ const ONGLETS_PAIE = ["liste", "reglages", "zones"] as const;
 export function PagePaie({ apres }: { apres?: React.ReactNode }) {
   const { t } = useTranslation();
   const { role } = useAuth();
+  // Dans « Recruitment Automation », le titre est celui de la page (PageAuto) : pas de 2e h1.
+  const enteteMasquee = React.useContext(EnteteMasquee);
   const queryClient = useQueryClient();
   const [semaine, setSemaine] = React.useState(() => semaineAPayer(aujourdhuiParis()));
   const recalculer = useMutation({
@@ -39,24 +48,20 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
   // Partie E : un onglet « Zones » (tarif par zone, pays → zone). Prompt 22,
   // partie 8 : un onglet « Réglages » (paie et bonus, paie par l'API : mode,
   // contrats de test, plafonds). La liste reste le premier onglet.
-  const [onglet, setOnglet] = React.useState<(typeof ONGLETS_PAIE)[number]>("liste");
+  // 30/11 (étape 2) : l'onglet vit dans l'adresse (?onglet=reglages), pour le lien de Réglages › Autres réglages.
+  const [onglet, setOnglet] = useOnglet(ONGLETS_PAIE, "liste");
 
   return (
     <div className="space-y-6">
-      <div className="inline-flex rounded-md border p-0.5 text-sm" role="tablist">
-        {ONGLETS_PAIE.map((o) => (
-          <button
-            key={o}
-            type="button"
-            role="tab"
-            aria-selected={onglet === o}
-            className={cn("rounded px-3 py-1", onglet === o ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:bg-muted")}
-            onClick={() => setOnglet(o)}
-          >
-            {t(`paie.onglets.${o}`)}
-          </button>
-        ))}
-      </div>
+      <ResumePlateformes semaine={semaine} />
+      <DetailPaie />
+      <OngletsAuto
+        id="paie"
+        libelle={t("paie.ongletsAria")}
+        onglets={ONGLETS_PAIE.map((o) => ({ cle: o, titre: t(`paie.onglets.${o}`) }))}
+        actif={onglet}
+        onChange={setOnglet}
+      />
       {onglet === "zones" ? (
         <ZonesPaie />
       ) : onglet === "reglages" ? (
@@ -67,9 +72,11 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
       ) : (
         <>
           <div>
-            <h1 className="text-lg font-semibold tracking-tight">
-              {t("paie.liste.titre", { numero: semaineIso(semaine), debut: semaine, fin })}
-            </h1>
+            {!enteteMasquee && (
+              <h1 className="text-lg font-semibold tracking-tight">
+                {t("paie.liste.titre", { numero: semaineIso(semaine), debut: semaine, fin })}
+              </h1>
+            )}
             <p className="text-sm text-muted-foreground">{t("paie.liste.sous")}</p>
           </div>
 
@@ -102,6 +109,11 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
             {recalculer.error && <span className="text-xs text-destructive">{(recalculer.error as Error).message}</span>}
           </div>
 
+          {/* 23/11 (Max) : le plan de paie W47 (libérer, fermer, Grok, kills), le récap et les contrats ouverts sans posteur. */}
+          {!simulation && <PlanPaie />}
+          {!simulation && <RattrapagePaie />}
+          {/* 20/11 (Max) : les bonus du questionnaire « top posters ». */}
+          {!simulation && <BonusQuestionnairePaie />}
           {!simulation && <PaiementsManuels />}
           {!simulation && <ListeAFinancer />}
 

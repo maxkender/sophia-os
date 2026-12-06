@@ -97,12 +97,13 @@ export function emailRattrapage(
   const mdpTexte = o.motDePasse
     ? `Your password: ${o.motDePasse}\nDoesn't work? Get a new password: ${l.motDePasse}`
     : `Your password: the one you chose. Forgot it? Get a new password: ${l.motDePasse}`;
+  // 26/11 (Max) : Ruul n'envoie plus d'invitation : le lien personnel d'inscription (API Ruul), par email et sur le dashboard.
   const ruulHtml = s.ruul_active
     ? `Your Ruul account is connected: just make sure your ID and bank account are done, then click<br><br>${bouton(l.pret, "It's done")}`
-    : `Open the invitation email from Ruul (check spam), create your account with <b>${echapper(s.ruul_email ?? "your email")}</b>, verify your ID, add your bank account, then click<br><br>${bouton(l.pret, "It's done")}`;
+    : `Open your personal Ruul link (we send it by email, and it's on your dashboard: « Open my Ruul setup »), create your account with <b>${echapper(s.ruul_email ?? "your email")}</b>, verify your ID, add your bank account, then click<br><br>${bouton(l.pret, "It's done")}`;
   const ruulTexte = s.ruul_active
     ? `Your Ruul account is connected: just make sure your ID and bank account are done, then click It's done: ${l.pret}`
-    : `Open the invitation email from Ruul (check spam), create your account with ${s.ruul_email ?? "your email"}, verify your ID, add your bank account, then click It's done: ${l.pret}`;
+    : `Open your personal Ruul link (we send it by email, and it's on your dashboard: « Open my Ruul setup »), create your account with ${s.ruul_email ?? "your email"}, verify your ID, add your bank account, then click It's done: ${l.pret}`;
   const handle = s.handle ? `@${s.handle}` : "the exact name shown on your dashboard";
 
   const etapes: Etape[] = [
@@ -142,7 +143,9 @@ export function emailRattrapage(
   const objet = `${prenom}, here's what's left before you start on Monday`;
   const intro = `You start posting on ${o.debut}. Here's exactly where you are:`;
   const fin1 = `Deadline: ${o.echeance}. If you're not ready by then, you'll simply start one week later.`;
-  const fin2 = "You're paid every Monday for the week you posted (Monday to Sunday).";
+  // 02/12 (Max) : plus « every Monday » : Ruul impose 50 € au moins par paiement.
+  const fin2 = "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, you are paid " +
+    "every few weeks: as soon as your validated weeks add up to the minimum. Your dashboard shows your next payment date and amount.";
   const arret = l.stop;
 
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${echapper(objet)}</title></head>

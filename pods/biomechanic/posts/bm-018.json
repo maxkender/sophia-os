@@ -1,0 +1,604 @@
+{
+ "id": "bm-018",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
+  "vues": 717600,
+  "publie_le": "2026-10-19",
+  "accroche": "Morning Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "snack tierlist for optimal health",
+  "it": "tierlist degli spuntini per una salute ottimale",
+  "hu": "nasi tierlist az optimális egészségért",
+  "sr": "tierlista grickalica za optimalno zdravlje",
+  "ro": "tierlist gustări pentru o sănătate optimă",
+  "de": "snack tierlist für optimale gesundheit",
+  "tr": "optimal sağlık için atıştırmalık tierlist"
+ },
+ "legendes": {
+  "en": "be honest, what did you snack on today? 🥜 #snacks #health #nutrition #biohacking #healthysnacks",
+  "it": "sii sincero, cosa hai sgranocchiato oggi? 🥜 #spuntini #salute #nutrizione #benessere #spuntinisani",
+  "hu": "őszintén, mit nassoltál ma? 🥜 #nasi #egészség #táplálkozás #biohacking #egészségesnasi",
+  "sr": "iskreno, šta si danas grickao? 🥜 #grickalice #zdravlje #ishrana #biohacking #zdravegrickalice",
+  "ro": "sincer, ce ai ronțăit azi? 🥜 #gustări #sănătate #nutriție #biohacking #gustărisănătoase",
+  "de": "mal ehrlich, was hast du heute gesnackt? 🥜 #snacks #gesundheit #ernährung #biohacking #gesundesnacks",
+  "tr": "dürüst ol, bugün ne atıştırdın? 🥜 #atıştırmalık #sağlık #beslenme #biohacking #sağlıklıatıştırmalık"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Full test du 02/12 (boîte vide, rythme 2) : nouvelle accroche « Snack Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis encas (Seedream), jauge CORTISOL ; 8 éléments de F à S (le muffin et le bol de fruits de la banque écartés : photos trop faibles). Élément Calyra (slide 8, second A tier) « A Snack You Actually Logged » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : un œuf entier ≈ 6 g de protéines et ≈ 70 à 78 kcal (USDA) ; le pop-corn à l'air est une céréale complète (≈ 30 kcal la tasse, USDA) ; les baies (fraises, framboises, myrtilles) ont moins de sucre que la plupart des fruits et beaucoup de fibres (USDA) ; les fruits à coque apportent graisses insaturées, protéines et fibres, denses en calories ; le pois chiche apporte fibres et protéines végétales. Rien de médical, aucun chiffre promis. | 05/12 : déclaré full_test (type_bleo) : la validation automatique échouait, la source_url du tube modèle étant déjà prise par un autre contenu (contenus_source_url_uidx) ; un full test part sans source_url.",
+ "banque": {
+  "images/banque/sn-chocolat.jpg": "7a43fe53-9d76-4a8f-9692-af30ccdd438c",
+  "images/banque/sn-cookies.jpg": "1400edc0-55d2-4462-8e4b-1e9b294e88c5",
+  "images/banque/sn-popcorn.jpg": "593f959b-c85f-496e-b37a-8affa8bfc1eb",
+  "images/banque/sn-baies.jpg": "1cc91ad2-44e7-4cfd-9cf8-e01868682af5",
+  "images/banque/sn-noix.jpg": "8f9d8323-49bf-4723-908b-fbde5ca27cf5",
+  "images/banque/sn-houmous.jpg": "3caf0458-6baf-4206-a9af-d505d10e76ce",
+  "images/banque/sn-calyra.jpg": "2778f2d3-5665-46f6-9d1f-7256ed709cc8",
+  "images/banque/sn-oeufs.jpg": "72e21f17-a9c2-4d8e-9fcb-0e0be5e95573"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/encas.jpg",
+   "en": {
+    "lignes": [
+     "Snack Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Spuntini",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Nasi Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Grickalica",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Gustări",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Snack Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Atıştırmalık Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sn-chocolat.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Chocolate Bars Between Meals",
+    "paragraphes": [
+     "A few squares turn into half a bar fast. It is a lot of sugar and fat in a small portion, and it rarely keeps you full.",
+     "If you want chocolate, have two squares after a meal, not as the snack."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Cioccolato Tra i Pasti",
+    "paragraphes": [
+     "Pochi quadratini diventano in fretta mezza tavoletta. È tanto zucchero e grasso in poco spazio, e raramente sazia.",
+     "Se hai voglia di cioccolato, prendine due quadratini dopo un pasto, non come spuntino."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Csoki Étkezések Között",
+    "paragraphes": [
+     "Pár kockából gyorsan fél tábla lesz. Sok cukor és zsír kis adagban, és ritkán laksz jól tőle.",
+     "Ha csokit kívánsz, egyél két kockát étkezés után, ne nasiként."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Čokolada Između Obroka",
+    "paragraphes": [
+     "Par kockica brzo postane pola table. To je mnogo šećera i masti u maloj porciji, a retko te zasiti.",
+     "Ako želiš čokoladu, pojedi dve kockice posle obroka, ne kao užinu."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Ciocolată Între Mese",
+    "paragraphes": [
+     "Câteva pătrățele devin repede jumătate de tabletă. E mult zahăr și grăsime într-o porție mică și rar te satură.",
+     "Dacă vrei ciocolată, ia două pătrățele după masă, nu ca gustare."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Schokolade Zwischendurch",
+    "paragraphes": [
+     "Aus ein paar Stücken wird schnell eine halbe Tafel. Viel Zucker und Fett in kleiner Menge, und satt macht es selten.",
+     "Wenn du Schokolade willst, nimm zwei Stücke nach dem Essen, nicht als Snack."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Öğün Arasında Çikolata",
+    "paragraphes": [
+     "Birkaç kare hızla yarım tablete dönüşür. Küçük bir porsiyonda çok şeker ve yağ vardır ve nadiren doyurur.",
+     "Canın çikolata isterse yemekten sonra iki kare ye, atıştırmalık olarak değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sn-cookies.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Cookies With Your Coffee",
+    "paragraphes": [
+     "Two or three cookies add up to a small meal in calories, mostly from sugar and butter.",
+     "Have one, and pair it with something with protein like milk or yogurt."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Biscotti Con il Caffè",
+    "paragraphes": [
+     "Due o tre biscotti valgono un piccolo pasto in calorie, quasi tutte da zucchero e burro.",
+     "Prendine uno e abbinalo a qualcosa di proteico, come latte o yogurt."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Keksz a Kávé Mellé",
+    "paragraphes": [
+     "Két-három keksz kalóriában egy kis étkezésnek felel meg, főleg cukorból és vajból.",
+     "Egyél egyet, és tegyél mellé fehérjét, például tejet vagy joghurtot."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Keks uz Kafu",
+    "paragraphes": [
+     "Dva ili tri keksa kalorijski vrede kao mali obrok, uglavnom od šećera i putera.",
+     "Pojedi jedan i uz njega nešto sa proteinima, kao mleko ili jogurt."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Biscuiți la Cafea",
+    "paragraphes": [
+     "Doi-trei biscuiți fac cât o masă mică în calorii, mai ales din zahăr și unt.",
+     "Ia unul și pune lângă el ceva cu proteine, ca laptele sau iaurtul."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Kekse zum Kaffee",
+    "paragraphes": [
+     "Zwei, drei Kekse haben so viele Kalorien wie eine kleine Mahlzeit, vor allem aus Zucker und Butter.",
+     "Nimm einen und kombiniere ihn mit Eiweiß wie Milch oder Joghurt."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Kahve Yanında Kurabiye",
+    "paragraphes": [
+     "İki üç kurabiye kalori olarak küçük bir öğüne denk gelir, çoğu şeker ve tereyağından.",
+     "Bir tane ye ve yanına süt ya da yoğurt gibi proteinli bir şey ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sn-popcorn.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Plain Popcorn",
+    "paragraphes": [
+     "Air-popped popcorn is a whole grain with fibre, and a big bowl has fewer calories than most snacks.",
+     "The problem is the butter and salt you add, not the corn."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Popcorn Semplici",
+    "paragraphes": [
+     "I popcorn ad aria sono un cereale integrale con fibre, e una ciotola grande ha meno calorie della maggior parte degli snack.",
+     "Il problema è il burro e il sale che aggiungi, non il mais."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Sima Pattogatott Kukorica",
+    "paragraphes": [
+     "A forró levegős popcorn teljes gabona rosttal, és egy nagy tálban kevesebb kalória van, mint a legtöbb nasiban.",
+     "A gond a vaj és a só, amit hozzáteszel, nem a kukorica."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Obične Kokice",
+    "paragraphes": [
+     "Kokice na vrelom vazduhu su integralna žitarica sa vlaknima, a velika činija ima manje kalorija od većine grickalica.",
+     "Problem je puter i so koje dodaješ, ne kukuruz."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Popcorn Simplu",
+    "paragraphes": [
+     "Popcornul făcut cu aer cald e un cereal integral cu fibre, iar un bol mare are mai puține calorii decât majoritatea gustărilor.",
+     "Problema e untul și sarea pe care le adaugi, nu porumbul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Einfaches Popcorn",
+    "paragraphes": [
+     "Heißluft-Popcorn ist Vollkorn mit Ballaststoffen, und eine große Schüssel hat weniger Kalorien als die meisten Snacks.",
+     "Das Problem sind Butter und Salz, nicht der Mais."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sade Patlamış Mısır",
+    "paragraphes": [
+     "Sıcak havayla patlatılmış mısır lifli bir tam tahıldır ve büyük bir kasesi çoğu atıştırmalıktan daha az kaloridir.",
+     "Sorun mısır değil, eklediğin tereyağı ve tuzdur."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sn-baies.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Bowl Of Berries",
+    "paragraphes": [
+     "Berries are full of fibre and water, with less sugar than most fruit.",
+     "They are light on protein, so they work best with yogurt or a few nuts."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Una Ciotola di Frutti Rossi",
+    "paragraphes": [
+     "I frutti rossi sono pieni di fibre e acqua, con meno zucchero della maggior parte della frutta.",
+     "Hanno poche proteine, quindi funzionano meglio con yogurt o qualche noce."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Egy Tál Bogyós Gyümölcs",
+    "paragraphes": [
+     "A bogyós gyümölcsök tele vannak rosttal és vízzel, és kevesebb bennük a cukor, mint a legtöbb gyümölcsben.",
+     "Kevés bennük a fehérje, ezért joghurttal vagy pár szem dióval a legjobbak."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Činija Bobičastog Voća",
+    "paragraphes": [
+     "Bobice su pune vlakana i vode, sa manje šećera od većine voća.",
+     "Imaju malo proteina, pa najbolje idu uz jogurt ili par oraha."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Un Bol de Fructe de Pădure",
+    "paragraphes": [
+     "Fructele de pădure sunt pline de fibre și apă, cu mai puțin zahăr decât majoritatea fructelor.",
+     "Au puține proteine, așa că merg cel mai bine cu iaurt sau câteva nuci."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Eine Schale Beeren",
+    "paragraphes": [
+     "Beeren stecken voller Ballaststoffe und Wasser, mit weniger Zucker als das meiste Obst.",
+     "Sie haben wenig Eiweiß, also am besten mit Joghurt oder ein paar Nüssen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Bir Kase Orman Meyvesi",
+    "paragraphes": [
+     "Orman meyveleri lif ve suyla doludur, çoğu meyveden daha az şeker içerir.",
+     "Proteinleri azdır, bu yüzden yoğurt ya da birkaç cevizle en iyisidir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sn-noix.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Handful Of Nuts",
+    "paragraphes": [
+     "Nuts give you healthy fats, some protein and fibre, and they keep you full for a long time.",
+     "They are dense in calories, so one handful is the portion, not the whole bag."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Una Manciata di Frutta Secca",
+    "paragraphes": [
+     "La frutta secca dà grassi buoni, un po' di proteine e fibre, e sazia a lungo.",
+     "È ricca di calorie, quindi la porzione è una manciata, non tutto il sacchetto."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Egy Marék Dió és Mogyoró",
+    "paragraphes": [
+     "A diófélék egészséges zsírt, némi fehérjét és rostot adnak, és sokáig jóllakottan tartanak.",
+     "Sok bennük a kalória, ezért egy marék az adag, nem az egész zacskó."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Šaka Orašastih Plodova",
+    "paragraphes": [
+     "Orašasti plodovi daju zdrave masti, nešto proteina i vlakana, i dugo te drže sitim.",
+     "Puni su kalorija, pa je porcija jedna šaka, ne cela kesa."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Un Pumn de Nuci",
+    "paragraphes": [
+     "Nucile îți dau grăsimi sănătoase, ceva proteine și fibre, și te țin sătul mult timp.",
+     "Au multe calorii, așa că porția e un pumn, nu toată punga."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Eine Handvoll Nüsse",
+    "paragraphes": [
+     "Nüsse liefern gesunde Fette, etwas Eiweiß und Ballaststoffe und halten lange satt.",
+     "Sie sind kalorienreich, also ist eine Handvoll die Portion, nicht die ganze Tüte."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Bir Avuç Kuruyemiş",
+    "paragraphes": [
+     "Kuruyemiş sağlıklı yağ, biraz protein ve lif verir, seni uzun süre tok tutar.",
+     "Kalorisi yüksektir, bu yüzden porsiyon bütün paket değil, bir avuçtur."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sn-houmous.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Carrot Sticks With Hummus",
+    "paragraphes": [
+     "Crunchy vegetables with a dip made from chickpeas, which give you fibre and plant protein.",
+     "It fills you up without the heavy feeling, and it takes two minutes to prepare."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Bastoncini di Carota con Hummus",
+    "paragraphes": [
+     "Verdure croccanti con una salsa di ceci, che ti danno fibre e proteine vegetali.",
+     "Sazia senza appesantire, e si prepara in due minuti."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Répahasábok Humusszal",
+    "paragraphes": [
+     "Ropogós zöldség csicseriborsó-krémmel, ami rostot és növényi fehérjét ad.",
+     "Jóllakat, de nem nehezít el, és két perc alatt kész."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Štapići Šargarepe sa Humusom",
+    "paragraphes": [
+     "Hrskavo povrće sa umakom od leblebija, koji daje vlakna i biljne proteine.",
+     "Zasiti te bez osećaja težine, a spremiš ga za dva minuta."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Bețișoare de Morcov cu Humus",
+    "paragraphes": [
+     "Legume crocante cu un sos din năut, care îți dă fibre și proteine vegetale.",
+     "Te satură fără să te simți greu și se face în două minute."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Karottensticks mit Hummus",
+    "paragraphes": [
+     "Knackiges Gemüse mit einem Dip aus Kichererbsen, die Ballaststoffe und pflanzliches Eiweiß liefern.",
+     "Macht satt ohne schweres Gefühl und ist in zwei Minuten fertig."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Humuslu Havuç Çubukları",
+    "paragraphes": [
+     "Nohuttan yapılan bir sosla çıtır sebzeler, nohut da lif ve bitkisel protein verir.",
+     "Ağırlık yapmadan doyurur ve iki dakikada hazırlanır."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/sn-calyra.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Snack You Actually Logged",
+    "paragraphes": [
+     "Snacks are the meals people forget. A few a day can add up to a whole extra meal without you noticing.",
+     "I snap them with the Calyra app too: it estimates the calories and protein, so nothing slips through."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Uno Spuntino Che Hai Annotato",
+    "paragraphes": [
+     "Gli spuntini sono i pasti che dimentichiamo. Qualcuno al giorno può fare un pasto in più senza che te ne accorga.",
+     "Fotografo anche quelli con l'app Calyra: stima calorie e proteine, così non mi sfugge niente."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egy Nasi, Amit Feljegyeztél",
+    "paragraphes": [
+     "A nasi az az étkezés, amit elfelejtünk. Napi néhány észrevétlenül egy egész plusz étkezést adhat ki.",
+     "Ezeket is lefotózom a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így semmi sem csúszik el."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Užina Koju Si Zapisao",
+    "paragraphes": [
+     "Užine su obroci koje zaboravljamo. Nekoliko dnevno može da se sabere u ceo obrok viška a da ne primetiš.",
+     "I njih slikam aplikacijom Calyra: proceni kalorije i proteine, pa mi ništa ne promakne."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Gustare Pe Care Ai Notat-o",
+    "paragraphes": [
+     "Gustările sunt mesele pe care le uităm. Câteva pe zi pot face o masă în plus fără să observi.",
+     "Le fotografiez și pe ele cu aplicația Calyra: estimează caloriile și proteinele, așa nu-mi scapă nimic."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Snack, den du Notierst",
+    "paragraphes": [
+     "Snacks sind die Mahlzeiten, die man vergisst. Ein paar am Tag ergeben unbemerkt eine ganze Extra-Mahlzeit.",
+     "Ich fotografiere sie auch mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so rutscht nichts durch."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Kaydettiğin Bir Atıştırmalık",
+    "paragraphes": [
+     "Atıştırmalıklar unuttuğumuz öğünlerdir. Günde birkaç tane fark etmeden koca bir öğün eder.",
+     "Onları da Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, böylece hiçbir şey kaçmaz."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sn-oeufs.jpg",
+   "cadrage": {
+    "y": 0.38
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Hard-Boiled Eggs",
+    "paragraphes": [
+     "Each egg has about 6 g of protein for around 70 calories. Easy to prepare, easy to carry.",
+     "Boil a few on Sunday and your snacks for the week are ready."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Uova Sode",
+    "paragraphes": [
+     "Ogni uovo ha circa 6 g di proteine per circa 70 calorie. Facile da preparare, facile da portare.",
+     "Cuocine qualcuno la domenica e gli spuntini della settimana sono pronti."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Keménytojás",
+    "paragraphes": [
+     "Egy tojásban kb. 6 g fehérje van, nagyjából 70 kalóriáért. Könnyű elkészíteni, könnyű magaddal vinni.",
+     "Főzz meg párat vasárnap, és kész a heti nasid."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Tvrdo Kuvana Jaja",
+    "paragraphes": [
+     "Svako jaje ima oko 6 g proteina za oko 70 kalorija. Lako se sprema, lako se nosi.",
+     "Skuvaj nekoliko u nedelju i užine za celu nedelju su spremne."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Ouă Fierte Tari",
+    "paragraphes": [
+     "Fiecare ou are cam 6 g de proteine la circa 70 de calorii. Ușor de făcut, ușor de luat cu tine.",
+     "Fierbe câteva duminica și gustările pentru toată săptămâna sunt gata."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Hartgekochte Eier",
+    "paragraphes": [
+     "Ein Ei hat etwa 6 g Eiweiß bei rund 70 Kalorien. Schnell gemacht, leicht mitzunehmen.",
+     "Koch am Sonntag ein paar, und deine Snacks für die Woche sind fertig."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Haşlanmış Yumurta",
+    "paragraphes": [
+     "Her yumurtada yaklaşık 70 kaloriye karşılık 6 g kadar protein vardır. Hazırlaması da taşıması da kolaydır.",
+     "Pazar günü birkaç tane haşla, haftalık atıştırmalıkların hazır."
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

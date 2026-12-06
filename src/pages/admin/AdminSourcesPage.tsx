@@ -59,6 +59,7 @@ import { ImportJobsPanel } from "@/features/moteur/ImportJobsPanel";
 import { LundiSourcesPanel } from "@/features/moteur/LundiSourcesPanel";
 import { MajSourcesPanel } from "@/features/moteur/MajSourcesPanel";
 import { drapeauLangue, LANGUES_CIBLES, nomLangue } from "@/features/moteur/langues";
+import { ImportVideoForm } from "@/features/videos/ImportVideoForm";
 import type { CompteReference, Label as NicheLabel } from "@/features/moteur/types";
 import { cn } from "@/lib/utils";
 import { supabase } from "@/lib/supabase/client";
@@ -1216,7 +1217,10 @@ interface InitialImport {
 function FormAjoutSource({ niches, onFermer, initial }: { niches: NicheLabel[]; onFermer: () => void; initial?: InitialImport }) {
   const { t } = useTranslation();
   const queryClient = useQueryClient();
-  const [mode, setMode] = React.useState<"compte" | "lien">("compte");
+  const [mode, setMode] = React.useState<"compte" | "lien" | "video">("compte");
+  // 0951 : un label vidéo ne reçoit ni compte ni slideshow, seulement des vidéos (mode « Vidéo »).
+  const nichesSlideshow = niches.filter((n) => n.format !== "video");
+  const nichesVideo = niches.filter((n) => n.format === "video");
   const [handle, setHandle] = React.useState(initial?.handle ?? "");
   const [url, setUrl] = React.useState("");
   const [nicheId, setNicheId] = React.useState(initial?.nicheId ?? "");
@@ -1283,7 +1287,9 @@ function FormAjoutSource({ niches, onFermer, initial }: { niches: NicheLabel[]; 
     <Card>
       <CardHeader>
         <CardTitle className="text-base">{t("sources.ajouterSource")}</CardTitle>
-        <CardDescription>{mode === "compte" ? t("sources.modeCompteAide") : t("sources.modeLienAide")}</CardDescription>
+        <CardDescription>
+          {mode === "compte" ? t("sources.modeCompteAide") : mode === "lien" ? t("sources.modeLienAide") : t("sources.modeVideoAide")}
+        </CardDescription>
         <CardAction>
           <Button size="sm" variant="ghost" onClick={onFermer}>
             {t("common.close")}
@@ -1309,10 +1315,13 @@ function FormAjoutSource({ niches, onFermer, initial }: { niches: NicheLabel[]; 
         options={[
           { cle: "compte", contenu: t("sources.modeCompte") },
           { cle: "lien", contenu: t("sources.modeLien") },
+          { cle: "video", contenu: t("sources.modeVideo") },
         ]}
       />
 
-      {niches.length === 0 ? (
+      {mode === "video" ? (
+        <ImportVideoForm labels={nichesVideo.map((n) => ({ id: n.id, nom: n.nom }))} />
+      ) : nichesSlideshow.length === 0 ? (
         <p className="text-sm text-warning">
           {t("sources.nicheAucune")}{" "}
           <Link to="/admin/labels" className="underline underline-offset-2">
@@ -1358,7 +1367,7 @@ function FormAjoutSource({ niches, onFermer, initial }: { niches: NicheLabel[]; 
             <Label htmlFor="niche-ajout">{t("sources.niche")}</Label>
             <NicheSelect
               id="niche-ajout"
-              niches={niches}
+              niches={nichesSlideshow}
               value={nicheId}
               onChange={setNicheId}
             />

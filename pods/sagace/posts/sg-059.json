@@ -1,0 +1,3350 @@
+{
+ "id": "sg-059",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "1fc168b5-547a-4ee9-9da1-5fde7ac7366f",
+ "titre": {
+  "fr": "Compétences 10/10 pour développer un esprit brillant",
+  "en": "10/10 skills to build a brilliant mind",
+  "de": "10/10 Skills für einen brillanten Verstand",
+  "it": "Competenze 10/10 per sviluppare una mente brillante",
+  "pt-BR": "Habilidades 10/10 para ter uma mente brilhante",
+  "tr": "Parlak bir zihin için 10/10 beceriler",
+  "ro": "Abilități 10/10 pentru o minte strălucită",
+  "cs": "Dovednosti 10/10 pro bystrou mysl",
+  "hu": "10/10 készségek egy éles elméhez",
+  "el": "Δεξιότητες 10/10 για ένα λαμπρό μυαλό",
+  "sr": "Veštine 10/10 za briljantan um",
+  "es": "Habilidades 10/10 para tener una mente brillante",
+  "es-419": "Habilidades 10/10 para una mente brillante",
+  "pl": "Umiejętności 10/10 dla błyskotliwego umysłu",
+  "sk": "Zručnosti 10/10 pre bystrú myseľ",
+  "hr": "Vještine 10/10 za briljantan um",
+  "sv": "10/10 färdigheter för ett skarpt sinne",
+  "lv": "10/10 prasmes izcilam prātam",
+  "bg": "Умения 10/10 за блестящ ум",
+  "fi": "10/10 taidot terävään mieleen",
+  "lt": "10/10 įgūdžiai aštriam protui"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour développer un esprit brillant #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to build a brilliant mind #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills für einen brillanten Verstand #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 per sviluppare una mente brillante #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 para ter uma mente brilhante #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Parlak bir zihin için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 pentru o minte strălucită #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10 pro bystrou mysl #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek egy éles elméhez #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για ένα λαμπρό μυαλό #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 za briljantan um #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para tener una mente brillante #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para una mente brillante #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10 dla błyskotliwego umysłu #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10 pre bystrú myseľ #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 za briljantan um #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter för ett skarpt sinne #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes izcilam prātam #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10 за блестящ ум #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot terävään mieleen #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai aštriam protui #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - T07",
+  "url": "https://www.tiktok.com/music/original-sound-7690376253924231949"
+ },
+ "notes": "Déclinaison G2 de sg-041 (01/12) : même promesse que « Compétences 10/10 qui te transforment en génie », autres mots (« … pour développer un esprit brillant »), couverture neuve dans son style, musique de sg-041. Cinq compétences de culture scientifique jamais prises chez nous : résoudre une équation, la photosynthèse, Pythagore, l'atome, la gravité ; vraies vidéos natives dans les 21 langues. Sophia en étape 3 (slide 4), cta B, « AFFÛTER / SON ESPRIT ». Miniatures écartées : Einstein dessiné (en, tr), groupe de jeunes et extrait étranger (sk photosynthèse), ado en skate (lv gravité). Points faibles : lv atome (450 vues), lt équation (systèmes d'équations, 570 vues), hr photosynthèse (schéma aux légendes anglaises), sr photosynthèse (Videopedija, chaîne de la région).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 122
+     },
+     {
+      "t": "POUR DÉVELOPPER",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "UN ESPRIT",
+      "cap": 150
+     },
+     {
+      "t": "BRILLANT",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "TO BUILD A",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "BRILLIANT",
+      "cap": 150
+     },
+     {
+      "t": "MIND",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "FÜR EINEN",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "BRILLANTEN",
+      "cap": 150
+     },
+     {
+      "t": "VERSTAND",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 122
+     },
+     {
+      "t": "PER SVILUPPARE",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "UNA MENTE",
+      "cap": 150
+     },
+     {
+      "t": "BRILLANTE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA TER UMA",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "MENTE",
+      "cap": 150
+     },
+     {
+      "t": "BRILHANTE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "PARLAK BİR",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ZİHİN İÇİN",
+      "cap": 160
+     },
+     {
+      "t": "BECERİLER",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 122
+     },
+     {
+      "t": "PENTRU O",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "MINTE",
+      "cap": 150
+     },
+     {
+      "t": "STRĂLUCITĂ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "PRO BYSTROU",
+      "cap": 160
+     },
+     {
+      "t": "MYSL",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "EGY ÉLES",
+      "cap": 160
+     },
+     {
+      "t": "ELMÉHEZ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 122
+     },
+     {
+      "t": "ΓΙΑ ΕΝΑ",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "ΛΑΜΠΡΟ",
+      "cap": 150
+     },
+     {
+      "t": "ΜΥΑΛΟ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ZA BRILJANTAN",
+      "cap": 160
+     },
+     {
+      "t": "UM",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA TENER UNA",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "MENTE",
+      "cap": 150
+     },
+     {
+      "t": "BRILLANTE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA UNA",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "MENTE",
+      "cap": 150
+     },
+     {
+      "t": "BRILLANTE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "DLA BŁYSKOTLIWEGO",
+      "cap": 160
+     },
+     {
+      "t": "UMYSŁU",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "PRE BYSTRÚ",
+      "cap": 160
+     },
+     {
+      "t": "MYSEĽ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ZA BRILJANTAN",
+      "cap": 160
+     },
+     {
+      "t": "UM",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "FÖR ETT SKARPT",
+      "cap": 160
+     },
+     {
+      "t": "SINNE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "IZCILAM",
+      "cap": 160
+     },
+     {
+      "t": "PRĀTAM",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ЗА БЛЕСТЯЩ",
+      "cap": 160
+     },
+     {
+      "t": "УМ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "TERÄVÄÄN",
+      "cap": 160
+     },
+     {
+      "t": "MIELEEN",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "AŠTRIAM",
+      "cap": 160
+     },
+     {
+      "t": "PROTUI",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉSOUDRE",
+     [
+      {
+       "t": "UNE ÉQUATION",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7ZZDMxKNyQA",
+     "titre": "Résoudre des équation du 1er degré (facile)",
+     "chaine": "Pikomath",
+     "vues": "547 k vues",
+     "date": "il y a 8 ans",
+     "duree": "6:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lT4q-CP31bpgObIqx3pORVOjq4AJ_BO2C9il6ngoFMBg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SOLVE AN",
+     [
+      {
+       "t": "EQUATION",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7GShZYevLGU",
+     "titre": "The Maths Prof: Solving Linear Equations (part 1)",
+     "chaine": "The Maths Prof",
+     "vues": "221K views",
+     "date": "9 years ago",
+     "duree": "8:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdlmlM-89vm_vqi0VbgteMwItlzqlo2J_DXsZy3XZpwC8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "GLEICHUNGEN",
+     [
+      {
+       "t": "LÖSEN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "m4BcNMIZj0w",
+     "titre": "Lineare GLEICHUNGEN lösen einfach erklärt – Gleichung nach x auflösen",
+     "chaine": "MathemaTrick",
+     "vues": "809.256 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "10:33",
+     "avatar": "https://yt3.ggpht.com/ugyuS-QZor_23jIe3iTM7zBQD80i8pDIES7gam-yVES2m-kUnzoQLTOpcBAFrqsrk0qlRw8Psw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RISOLVERE",
+     [
+      {
+       "t": "UN'EQUAZIONE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aCafZU1D9CY",
+     "titre": "Risolvere un'equazione di primo grado",
+     "chaine": "HUB Scuola",
+     "vues": "304K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "3:53",
+     "avatar": "https://yt3.ggpht.com/YYrJkIkRzpPreXlX_amdXYCspYWeSDOeALgjqkT1PgA3W1V5orMuxn_0UoI9ag9a6yr0wV0NYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "RESOLVER UMA",
+     [
+      {
+       "t": "EQUAÇÃO",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6dcszXnkRAI",
+     "titre": "Aprenda resolver Equação do 1º Grau 🔥 Prof Robson Liers",
+     "chaine": "Prof. Robson Liers - Mathematicamente",
+     "vues": "1,2 mi visualizações",
+     "date": "há 3 anos",
+     "duree": "10:28",
+     "avatar": "https://yt3.ggpht.com/x9nHoX0as0m0k7PG03OVrENi_JOdlnrS_ICRpq8w0BBqT_zNxueoyLvSQjxVUO1Jk2-AZ-KB=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DENKLEM",
+     [
+      {
+       "t": "ÇÖZMEK",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GtsHRuua07c",
+     "titre": "Ders 38 - Birinci Dereceden Denklemler",
+     "chaine": "3D Yayınları",
+     "vues": "787 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "38:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNkNqQzKoOv0761q5byTKFpP_r_hlGFiTzc-Smm9_-P_o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ REZOLVI",
+     [
+      {
+       "t": "O ECUAȚIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xpJgwDgpEk0",
+     "titre": "Ecuatii si inecuatii de gradul 1",
+     "chaine": "videomeditatii",
+     "vues": "238 K vizionări",
+     "date": "acum 13 ani",
+     "duree": "4:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nd5e63rT2TS7uA_KQq2fAyb82ycvGo1sybUD95-k7Iye0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ŘEŠIT",
+     [
+      {
+       "t": "ROVNICE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_aBFGyZPiEM",
+     "titre": "Lineární rovnice",
+     "chaine": "Matematika jednoduše",
+     "vues": "38 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "7:26",
+     "avatar": "https://yt3.ggpht.com/n3pVA8kWQ1bsJOPlm0PhlEsDyllRB5mP9YCrGTg5WEeqJCMIU1DWNym203NzI7HSbWAXkibb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "EGYENLETET",
+     [
+      {
+       "t": "MEGOLDANI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Cr4c3yXhSiE",
+     "titre": "Hogyan oldj meg egyenleteket?  | Egyszerűbb egyenletek",
+     "chaine": "Péter Retkes",
+     "vues": "107 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "21:18",
+     "avatar": "https://yt3.ggpht.com/YPUoN0tOChrZTo8gSXpEjblkGWareEcYMqkAHKk64iKwo8hyZcd87xEb5zLigXMb6IRXY7tLrg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΛΥΝΕΙΣ",
+     [
+      {
+       "t": "ΕΞΙΣΩΣΕΙΣ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x2OZTm9xXcQ",
+     "titre": "πως λύνω... εξισώσεις πρώτου βαθμού",
+     "chaine": "Νικόλαος Θωμάς",
+     "vues": "19 χιλ. προβολές",
+     "date": "πριν από 12 έτη",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k58GmwZ1jL15aBLXxk8f3koMJdV56mviqQvdeIJv6IdE8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "REŠITI",
+     [
+      {
+       "t": "JEDNAČINU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6t_sno33fP4",
+     "titre": "OŠ8 – Matematika, 36. čas: Rešavanje linearnih jednačina sa jednom nepoznatom (obrada)",
+     "chaine": "OŠ Stevan Nemanja - Stenjevac",
+     "vues": "6,5 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "33:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mTRGxVtAp59jETfElCs5bsJ1rmhvjelEsrXE-tUx0uHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "RESOLVER UNA",
+     [
+      {
+       "t": "ECUACIÓN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CN4n6Tfc5WI",
+     "titre": "ECUACIONES de PRIMER GRADO ☝ Básicas",
+     "chaine": "Susi Profe",
+     "vues": "3,6 M de visualizaciones",
+     "date": "hace 9 años",
+     "duree": "13:12",
+     "avatar": "https://yt3.ggpht.com/oR9sPa72Ly8N0pGFNtzFLLu3fej1M1UbingnLyJrpQOiU1ooz9iSzDUXSEc3Hu7c2nfk1o3GFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "RESOLVER UNA",
+     [
+      {
+       "t": "ECUACIÓN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IHblqjW8RY8",
+     "titre": "ECUACIONES DE PRIMER GRADO | Superfácil | Para principiantes",
+     "chaine": "Daniel Carreón",
+     "vues": "29 M de vistas",
+     "date": "hace 7 años",
+     "duree": "10:07",
+     "avatar": "https://yt3.ggpht.com/l7sq5ZuUXMJ1tSpkYTHJNBUHxyGnDCVXY8w9fA3pwMJeqECqtBa2ul73aWYUwXkzRlWhBdLhmDc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROZWIĄZAĆ",
+     [
+      {
+       "t": "RÓWNANIE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hJ-rlMFOT0g",
+     "titre": "RÓWNANIA 🕵️‍♂️ Rozwiązywanie równań ⭐ MATMAG",
+     "chaine": "MATMAG.pl",
+     "vues": "12 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "3:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_naEGu391AVQ5cws-yzzy0BfK28LHz7GkxPN_T4jZkYS4c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "RIEŠIŤ",
+     [
+      {
+       "t": "ROVNICE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YnsbFaQaWMQ",
+     "titre": "LINEÁRNE ROVNICE #1 - riešenie jednoduchých príkladov",
+     "chaine": "MaTYkár",
+     "vues": "227 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "9:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mvwSeT-L0wvTn8nAu7wBqvNbp-aLIOMWCfa8iGhp-q6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RIJEŠITI",
+     [
+      {
+       "t": "JEDNADŽBU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Vcg2eeYoWlA",
+     "titre": "Linearne jednadžbe 01",
+     "chaine": "Toni Milun",
+     "vues": "180 tis. pregleda",
+     "date": "prije 15 godina",
+     "duree": "2:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_khpnaLOfoFxW_sY5i-yZj0G_TQVCy7JDxtJxkRpN2cj2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÖSA EN",
+     [
+      {
+       "t": "EKVATION",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4G3liQHANLU",
+     "titre": "Att lösa ekvationer",
+     "chaine": "FrokenMatte",
+     "vues": "200 tn visningar",
+     "date": "för 15 år sedan",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nmC-kI2Wk2uav4eZvBu4SrB3x3pjYRjp8TsuexUGvPOQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ATRISINĀT",
+     [
+      {
+       "t": "VIENĀDOJUMU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MCMz5kUDLvQ",
+     "titre": "Lineāru vienādojumu risināšana",
+     "chaine": "Vija Rudzīte",
+     "vues": "6,4 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "1:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kSjCcScnCcm6PGbFCDX3-Pc67rSBlG84EumJkn0w3Dpmah=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА РЕШАВАШ",
+     [
+      {
+       "t": "УРАВНЕНИЯ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U71d-Yna3Hk",
+     "titre": "Математика 7 клас. Уравнения свеждащи се до линейни.",
+     "chaine": "Super Urok",
+     "vues": "18 хил. показвания",
+     "date": "преди 10 години",
+     "duree": "12:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mglmLFSdJ-Bgq9m0QVHTQnTcSponBsfcJQjZJzJg8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RATKAISE",
+     [
+      {
+       "t": "YHTÄLÖ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5AYtGPnWwrs",
+     "titre": "Yhtälön ratkaiseminen 👩‍🍳 Resepti! // Matikkapirkko",
+     "chaine": "matikkapirkko",
+     "vues": "95 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "7:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdDRpYLhmb27rYPFLJ0Ww5xHSCQLll3Q-X-j1fCBLoCA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SPRĘSTI",
+     [
+      {
+       "t": "LYGTIS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EhwFU9IMRcw",
+     "titre": "8 kl. 5.5. Sprendžiame tiesinių lygčių sistemas keitimo būdu",
+     "chaine": "Matematika Visiems",
+     "vues": "570 peržiūrų",
+     "date": "prieš 9 mėnesius",
+     "duree": "5:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kIQd925lZn3kNvSQBuSIvxotU3QPyWJUGr6nl8J4Bbkl1bcFpzgHabStJf-LedxUFwQA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "COMPRENDRE",
+     [
+      {
+       "t": "LA PHOTOSYNTHÈSE",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Tzoj_SX4yJA",
+     "titre": "La photosynthèse",
+     "chaine": "Damien Vallot",
+     "vues": "522 k vues",
+     "date": "il y a 7 ans",
+     "duree": "1:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n07mOY_expBWeUinkYDEjn_IuN7nJbWB5JnUzHWAWc69c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "UNDERSTAND",
+     [
+      {
+       "t": "PHOTOSYNTHESIS",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CMiPYHNNg28",
+     "titre": "Photosynthesis (UPDATED)",
+     "chaine": "Amoeba Sisters",
+     "vues": "6.6M views",
+     "date": "5 years ago",
+     "duree": "7:59",
+     "avatar": "https://yt3.ggpht.com/hyYVMd2dtKkv0BEEGbi9QZw10SH0GGutFxrBox5GprGdAIAFIuV53OdLERvtSG9yZXwSLRhYEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "FOTOSYNTHESE",
+     [
+      {
+       "t": "VERSTEHEN",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3QwabHBmUYw",
+     "titre": "Photosynthese einfach erklärt (explainity® Erklärvideo)",
+     "chaine": "explainity ® Erklärvideos",
+     "vues": "632.910 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/yzS4NHuaTy7dp1rNK9986gONvqufx-vGa5fLNjTWbNrm04Ug6V2Nte0xJtcx7EbfJu1AMGs-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CAPIRE LA",
+     [
+      {
+       "t": "FOTOSINTESI",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wEdtGgtpOgA",
+     "titre": "La fotosintesi clorofilliana",
+     "chaine": "HUB Scuola",
+     "vues": "152K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/YYrJkIkRzpPreXlX_amdXYCspYWeSDOeALgjqkT1PgA3W1V5orMuxn_0UoI9ag9a6yr0wV0NYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ENTENDER A",
+     [
+      {
+       "t": "FOTOSSÍNTESE",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ecxUJSD5Yfo",
+     "titre": "FOTOSSÍNTESE | BIOLOGIA | Mapa Mental | Quer Que Desenhe",
+     "chaine": "Descomplica",
+     "vues": "683 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "5:13",
+     "avatar": "https://yt3.ggpht.com/ZiSCzk3KAyRy158X7YJ_woIdyPP8LVPf2OT-C67dQeP57T1t6usdNuj8lOKCuscjrS_yPVtiKw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "FOTOSENTEZİ",
+     [
+      {
+       "t": "ANLAMAK",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qNUG9840lR4",
+     "titre": "Animasyonlarla Biyoloji : Fotosentez",
+     "chaine": "Senin Biyolojin",
+     "vues": "171 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/8EVIk_qgxiplOOC4NQIb9ODK3YLeZjpPx-nCowtvyuobKXZ6uh01WujuOLVXDEMsygFA7Vpu4A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNȚELEGI",
+     [
+      {
+       "t": "FOTOSINTEZA",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kp7Db_qj_Xk",
+     "titre": "Antimony Science - Fotosinteza",
+     "chaine": "Antimony Science",
+     "vues": "56 K vizionări",
+     "date": "acum 8 ani",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m2x241vSQaKslHMy9WaunqPE8OzX2u7D8D3erKuitJ2YU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "POCHOPIT",
+     [
+      {
+       "t": "FOTOSYNTÉZU",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zxhgNmaCVAM",
+     "titre": "Co je to fotosyntéza? – NEZkreslená věda II",
+     "chaine": "Otevřená věda",
+     "vues": "514 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "8:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kkBqW7uAONvhqfe-SlW7Jn9L1YgmBytSmhMHkhjlllzDM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MEGÉRTENI A",
+     [
+      {
+       "t": "FOTOSZINTÉZIST",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "q3BxKzAkS6A",
+     "titre": "Fotoszintézis - alapok",
+     "chaine": "Biológia Érthetően",
+     "vues": "48 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "11:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMuiPZkN5aezn_aEWLZSClHH2tbUStND7L9U4onAhsv-s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΤΑΛΑΒΕΙΣ",
+     [
+      {
+       "t": "ΤΗ ΦΩΤΟΣΥΝΘΕΣΗ",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DdAeN8MRKxQ",
+     "titre": "Φωτοσύνθεση 🌻 #MySchoolLab #animation",
+     "chaine": "My School Lab",
+     "vues": "14 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "3:09",
+     "avatar": "https://yt3.ggpht.com/h9diRAHhwYaKjGs-TyE9GmGFhAWUvpnBNY4XzNLoRohGEXER8pBX644FmvocCWE5oOCPesj81nk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "RAZUMETI",
+     [
+      {
+       "t": "FOTOSINTEZU",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AimAcKP2Uqk",
+     "titre": "Fotosinteza",
+     "chaine": "Videopedija",
+     "vues": "35 hilj. pregleda",
+     "date": "pre 12 godina",
+     "duree": "4:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mOymTEGUmlvi4F3ebB2k-cyes1LYeUs0W3A8cAkLjT1A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ENTENDER LA",
+     [
+      {
+       "t": "FOTOSÍNTESIS",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qc2Fh4_EWPs",
+     "titre": "La FOTOSÍNTESIS explicada: etapas, fórmula, productos, funciones",
+     "chaine": "Astraway",
+     "vues": "156 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "8:09",
+     "avatar": "https://yt3.ggpht.com/55G468zS6MpMF2MCN0-xJ9Ay0YEPYw3MzAzAtL3vu3tSTrghRZlc6sddyHkkM3k0MXPRDIic=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ENTENDER LA",
+     [
+      {
+       "t": "FOTOSÍNTESIS",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jQchvJoOAFo",
+     "titre": "Qué es la fotosíntesis y cómo se produce. Explicación fácil y sencilla",
+     "chaine": "Ciencia Divertida",
+     "vues": "78 k vistas",
+     "date": "hace 7 años",
+     "duree": "4:30",
+     "avatar": "https://yt3.ggpht.com/evgQb4sbnTc9zp_hUnB0BRuEsi7s-BQqkOstOX2RxnWnVpsTQoToIjQRqTpeQIqPGFnNpOdRVw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROZUMIEĆ",
+     [
+      {
+       "t": "FOTOSYNTEZĘ",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-KbAAaK8pYY",
+     "titre": "Fotosynteza #1 [ Czynności życiowe organizmów ]",
+     "chaine": "Pi-stacja Biologia",
+     "vues": "79 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "8:23",
+     "avatar": "https://yt3.ggpht.com/XqXYu1zdNfJjfu9Fpu12hfKaCsgiZN6hslWsi7HxVeKKW7-6zlXWNmJZcW7_LZR3hoxOh4-U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POCHOPIŤ",
+     [
+      {
+       "t": "FOTOSYNTÉZU",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f4K_SkMgDJE",
+     "titre": "Fotosyntéza a chemosyntéza",
+     "chaine": "BIO logicky",
+     "vues": "4,3 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mfVH_2RJJxvN3x9b8wlP1JwEVfXisblGD8ZNH3pLrfrA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RAZUMJETI",
+     [
+      {
+       "t": "FOTOSINTEZU",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NfpzcUKZkiU",
+     "titre": "FOTOSINTEZA   UVOD",
+     "chaine": "Biologija XIII",
+     "vues": "5 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "17:03",
+     "avatar": "https://yt3.ggpht.com/y4-yNZbNNTwHfxoUyxePfRHe3PViV-HQedITarTxrmmA6cYLPmxh6jjAq7emXx2gAp13ND-k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRSTÅ",
+     [
+      {
+       "t": "FOTOSYNTESEN",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Cz68FQFs2eI",
+     "titre": "Fotosyntes",
+     "chaine": "Uppsala universitet",
+     "vues": "336 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnHyfy1lLEZbkh_lx6Vtlth-zABomFBWHmHW5nvUzm_Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SAPRAST",
+     [
+      {
+       "t": "FOTOSINTĒZI",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ovCeJd8V3Ik",
+     "titre": "Fotosintēze un augu elpošana",
+     "chaine": "Sk.Sintija",
+     "vues": "7,3 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/3nnbZ4Lkc9elpxvZCxerrwFEoP6poHPqNkSp3w4UEF_rX-o2LxsOJWfLpVGf1LVY7SyBe-Tc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА РАЗБИРАШ",
+     [
+      {
+       "t": "ФОТОСИНТЕЗАТА",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O0peCG-pxGc",
+     "titre": "Фотосинтезата -   кратко учебно видео",
+     "chaine": "биология за всички - biology for everybody",
+     "vues": "3,9 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "6:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mX4X7zZnabvhAvE8alGH6jqC5Pz6dujt-pFrf83hEkaA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "YMMÄRRÄ",
+     [
+      {
+       "t": "YHTEYTTÄMINEN",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yM8a2uBA5ok",
+     "titre": "Yhteyttäminen",
+     "chaine": "Opetus.tv",
+     "vues": "59 t. katselukertaa",
+     "date": "14 vuotta sitten",
+     "duree": "4:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kwZCbNN_wDNyinv69p6TZJpNMx55XhEopCBy4JkobLSw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUPRASTI",
+     [
+      {
+       "t": "FOTOSINTEZĘ",
+       "couleur": "#3c9a4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gMDt0EYtcko",
+     "titre": "Fotosintezė",
+     "chaine": "Viktorija Beitienė",
+     "vues": "6,6 tūkst. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kezjAn-ee3W8dwM54Df8FzsdHuLRQkqkYUchhx5hc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "AFFÛTER",
+     [
+      {
+       "t": "SON ESPRIT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SHARPEN",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN VERSTAND",
+     [
+      {
+       "t": "SCHÄRFEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "AFFILARE",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "AFIAR",
+     [
+      {
+       "t": "A MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ZİHNİNİ",
+     [
+      {
+       "t": "KESKİNLEŞTİR",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI ASCUȚI",
+     [
+      {
+       "t": "MINTEA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "BROUSIT",
+     [
+      {
+       "t": "SVOU MYSL",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ÉLESÍTSD",
+     [
+      {
+       "t": "AZ ELMÉD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΑΚΟΝΙΣΕ",
+     [
+      {
+       "t": "ΤΟ ΜΥΑΛΟ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "IZOŠTRI",
+     [
+      {
+       "t": "SVOJ UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "AFILAR",
+     [
+      {
+       "t": "TU MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AFILAR",
+     [
+      {
+       "t": "TU CEREBRO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAOSTRZ",
+     [
+      {
+       "t": "SWÓJ UMYSŁ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZBRÚSIŤ",
+     [
+      {
+       "t": "SVOJU MYSEĽ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "IZOŠTRI",
+     [
+      {
+       "t": "SVOJ UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "VÄSSA",
+     [
+      {
+       "t": "DITT SINNE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "UZASINĀT",
+     [
+      {
+       "t": "SAVU PRĀTU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ИЗОСТРИШ",
+     [
+      {
+       "t": "УМА СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEROITA",
+     [
+      {
+       "t": "MIELESI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "AŠTRINK",
+     [
+      {
+       "t": "SAVO PROTĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "MAÎTRISER",
+     [
+      {
+       "t": "PYTHAGORE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "K6qjemwNH6o",
+     "titre": "La démonstration animée du théorème de Pythagore est magnifique",
+     "chaine": "Captain Carré",
+     "vues": "60 k vues",
+     "date": "il y a 4 ans",
+     "duree": "1:22",
+     "avatar": "https://yt3.ggpht.com/qyTxh0EpTajLqKt3-Nh8G9AWm-XOzgDOpUMqJHiv2TXa0wVf-LVCRkr4rw_jsGJvKUPnzq8hKA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MASTER",
+     [
+      {
+       "t": "PYTHAGORAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WqhlG3Vakw8",
+     "titre": "Math Antics - The Pythagorean Theorem",
+     "chaine": "mathantics",
+     "vues": "3.4M views",
+     "date": "9 years ago",
+     "duree": "12:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nU3J1nLOa0vCVpUxDEiRQktMopkv3-TzUPFNFjYVCkOb4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "PYTHAGORAS",
+     [
+      {
+       "t": "BEHERRSCHEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FECtVbC-mgk",
+     "titre": "Satz des Pythagoras | a² + b² = c² | Mathematik - einfach erklärt | Lehrerschmidt",
+     "chaine": "Lehrerschmidt",
+     "vues": "1,5 Mio. Aufrufe",
+     "date": "vor 9 Jahren",
+     "duree": "6:47",
+     "avatar": "https://yt3.ggpht.com/UyZNd_1wpswHfD461v_saXO6_nuxm4-C5TRz3PClMyBblASW2nOnMPXpUapKZJvXg47V198f6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "PADRONEGGIARE",
+     [
+      {
+       "t": "PITAGORA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "K_R7325RArQ",
+     "titre": "Il Teorema di Pitagora",
+     "chaine": "schooltoonchannel",
+     "vues": "710K visualizzazioni",
+     "date": "11 anni fa",
+     "duree": "4:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcCh7969ZK1BtcFgsXByVN1K0uflELCIa5Bzx7eCMajYU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DOMINAR",
+     [
+      {
+       "t": "PITÁGORAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7YeYeL2MjB4",
+     "titre": "TEOREMA DE PITÁGORAS | FÁCIL e RÁPIDO",
+     "chaine": "Dicasdemat Sandro Curió",
+     "vues": "2,3 mi visualizações",
+     "date": "há 3 anos",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mRbvYBdE058O7f7q0sdVQpy6yrm9Od-7oM_2zeLLjEs7U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PİSAGOR'U",
+     [
+      {
+       "t": "ÖĞRENMEK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DH1NGjSeobs",
+     "titre": "7dk'da PİSAGOR YENİ SÜRÜM",
+     "chaine": "tonguç AKADEMİ",
+     "vues": "842 B görüntüleme",
+     "date": "11 yıl önce",
+     "duree": "7:54",
+     "avatar": "https://yt3.ggpht.com/3UGsx8M9Z7jLHTF0PMqTMCGlp4KXlzF53uLhhLFI2EK81mcx2m3vlTvcnmsJbOCC_j_gV0WMqw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ STĂPÂNEȘTI",
+     [
+      {
+       "t": "PITAGORA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1xMD72YMyrk",
+     "titre": "Teorema lui Pitagora - RO",
+     "chaine": "Tutoriale-video",
+     "vues": "48 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "5:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mgROqdBvZfC-MV4xxvYPgdIx3Bxqbrunzk-mKmnf6mLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZVLÁDNOUT",
+     [
+      {
+       "t": "PYTHAGORA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ssvz3u8imgk",
+     "titre": "Pythagorova věta",
+     "chaine": "Matematika jednoduše",
+     "vues": "31 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "6:02",
+     "avatar": "https://yt3.ggpht.com/n3pVA8kWQ1bsJOPlm0PhlEsDyllRB5mP9YCrGTg5WEeqJCMIU1DWNym203NzI7HSbWAXkibb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ÉRTENI A",
+     [
+      {
+       "t": "PITAGORASZ-TÉTELT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5qB-oZEEzCg",
+     "titre": "Pitagorasz-tétel példák",
+     "chaine": "Zseni Leszek",
+     "vues": "127 E megtekintés",
+     "date": "11 évvel ezelőtt",
+     "duree": "5:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knM-tFq2fzW_iySbYQbJhNN_GFv6m3e5QFPStJ_2kb2vg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΞΕΡΕΙΣ ΤΟ",
+     [
+      {
+       "t": "ΠΥΘΑΓΟΡΕΙΟ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JMEak9olNdE",
+     "titre": "Πυθαγόρειο Θεώρημα",
+     "chaine": "ήδη-έτερον",
+     "vues": "32 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9m7Xa1CVIyDEJvieqjSaQlDQJQvYIbo-7eXt_Rs8y9jw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SAVLADATI",
+     [
+      {
+       "t": "PITAGORU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "r7pSD6n4Stg",
+     "titre": "PITAGORINA TEOREMA - priprema za kontrolni - matematika za 7 razred",
+     "chaine": "nevsky.edu",
+     "vues": "10 hilj. pregleda",
+     "date": "pre 2 godine",
+     "duree": "17:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nztMyiHoPfGm49JTSEgUnBmn7_alAeNtFOHB9hsx0xdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DOMINAR",
+     [
+      {
+       "t": "PITÁGORAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w6nh99v3r4A",
+     "titre": "TEOREMA DE PITÁGORAS 📐 Fórmula, Demostración y Ejemplos",
+     "chaine": "Susi Profe",
+     "vues": "2 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "9:27",
+     "avatar": "https://yt3.ggpht.com/oR9sPa72Ly8N0pGFNtzFLLu3fej1M1UbingnLyJrpQOiU1ooz9iSzDUXSEc3Hu7c2nfk1o3GFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "DOMINAR",
+     [
+      {
+       "t": "PITÁGORAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EtpBriFADEs",
+     "titre": "El asombroso Teorema de Pitágoras",
+     "chaine": "CuriosaMente",
+     "vues": "1 M de vistas",
+     "date": "hace 3 años",
+     "duree": "12:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OPANOWAĆ",
+     [
+      {
+       "t": "PITAGORASA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "im5M0qrA1gc",
+     "titre": "Twierdzenie Pitagorasa w 2 minuty!",
+     "chaine": "Tomasz Kokot",
+     "vues": "166 tys. wyświetleń",
+     "date": "10 lat temu",
+     "duree": "2:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m5J_Ho2iVtbbkcJEdxdCAMesDj27npAWGLFSE7EmIE5h4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZVLÁDNUŤ",
+     [
+      {
+       "t": "PYTAGORA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W7vsodysfNY",
+     "titre": "PYTAGOROVA VETA - vysvetlenie",
+     "chaine": "MaTYkár",
+     "vues": "35 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "6:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mvwSeT-L0wvTn8nAu7wBqvNbp-aLIOMWCfa8iGhp-q6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SAVLADATI",
+     [
+      {
+       "t": "PITAGORIN POUČAK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aeuM7BNtmdI",
+     "titre": "Pitagorin poučak / teorem - 1. dio - uvod i pojašnjenje logike za lakše pamćenje formula za a, b i c",
+     "chaine": "Antonija Horvatek - Matematički video na dlanu",
+     "vues": "99 tis. pregleda",
+     "date": "prije 14 godina",
+     "duree": "12:52",
+     "avatar": "https://yt3.ggpht.com/qizBhnEZHC7f_DJdZOQnGMpcpqVCMj0Q7KrJpa6wwfWLXPjjBT4fIrWwX2UwseKxXXWyGSEX5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "KUNNA",
+     [
+      {
+       "t": "PYTHAGORAS SATS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UWUQsORczE8",
+     "titre": "Åk 9 - Adam - Geometri - Pythagoras sats",
+     "chaine": "Mattecentrum Onlineakademin",
+     "vues": "15 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "2:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nHOfKjKmwbYONmyplc3Zg6z9EU2UUDCSR4Z3d2MHveEBg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "APGŪT PITAGORA",
+     [
+      {
+       "t": "TEORĒMU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L5ZYYAYAvxA",
+     "titre": "Pitagora teorēma",
+     "chaine": "Linda Lagzdiņa",
+     "vues": "3,5 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "10:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lkcsajgJyDHPLxZYbB1DpKkvN24J_IEynQSHY5aAI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗНАЕШ",
+     [
+      {
+       "t": "ПИТАГОР",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "byGWVFpbj54",
+     "titre": "Математика 9 клас. Питагорова теорема.",
+     "chaine": "Super Urok",
+     "vues": "14 хил. показвания",
+     "date": "преди 9 години",
+     "duree": "9:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mglmLFSdJ-Bgq9m0QVHTQnTcSponBsfcJQjZJzJg8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HALLITSE",
+     [
+      {
+       "t": "PYTHAGORAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I7gxwE0OsB4",
+     "titre": "Pythagoraan lause",
+     "chaine": "MATIKKAMATSKUT",
+     "vues": "105 t. katselukertaa",
+     "date": "12 vuotta sitten",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m66I-loUIkEyKzvbFVv0cZSSXWeJbAVbvN3Ayq6Sq0gw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠMANYTI",
+     [
+      {
+       "t": "PITAGORO TEOREMĄ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UHhzwbYbdPU",
+     "titre": "Pitagoro teorema: trumpai ir aiškiai",
+     "chaine": "Pasimokome.lt Korepetitoriai",
+     "vues": "18 tūkst. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCe-Oy1xUxft6W_pTge1auinIx7NNoPvk_-okInPf-GQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "SAVOIR CE",
+     [
+      {
+       "t": "QU'EST UN ATOME",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V0rBpLO0qn0",
+     "titre": "Qu'est-ce qu'un atome? - C'est pas sorcier",
+     "chaine": "C'est pas sorcier",
+     "vues": "380 k vues",
+     "date": "il y a 10 ans",
+     "duree": "1:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mM6iBpwKwzyyA6sGUzXdRgJbsEY_9RzW5m8GCkbqwgoHM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "KNOW WHAT",
+     [
+      {
+       "t": "AN ATOM IS",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pNroKeV2fgk",
+     "titre": "What is an atom | Matter | Physics | FuseSchool",
+     "chaine": "FuseSchool - Global Education",
+     "vues": "840K views",
+     "date": "8 years ago",
+     "duree": "4:00",
+     "avatar": "https://yt3.ggpht.com/LcOBYBlAfBT1l_viEV0WE7bdv-xyPKHoo3usqUGfJbrNKeqb61TUz1xndo_ZK2PgQcRDnlBUcvU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DAS ATOM",
+     [
+      {
+       "t": "VERSTEHEN",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BqeSHBgIRWI",
+     "titre": "Das Atom - Aufbau und Grundbegriffe",
+     "chaine": "Physik - simpleclub",
+     "vues": "1,1 Mio. Aufrufe",
+     "date": "vor 9 Jahren",
+     "duree": "5:01",
+     "avatar": "https://yt3.ggpht.com/MxwaLg6VCMgcO2tIDH23QJyTwAEbiDI7P416b4SNkgAqVZcR3PP6WhxsxXGj8LLeHCRA5FjT=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CAPIRE",
+     [
+      {
+       "t": "L'ATOMO",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "viYlcRc9iSE",
+     "titre": "GLI ATOMI spiegati in modo semplice per la scuola",
+     "chaine": "Facciamo Scienze",
+     "vues": "189K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "4:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nA23EGQXpxAYaz7c-1RMlHIKPyTC7iiEM5CKUR_BY2Yg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "O ÁTOMO",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jPL78QD6hBk",
+     "titre": "ESTRUTURA ATÔMICA | Como é Formado o Átomo?",
+     "chaine": "Toda Matéria",
+     "vues": "647 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/HzNmGq7dz8hluGyGAmMijcUKc_sp-9cynIvm9U41wDVqDmfREuHWjyuphcyajKWkrTfMTvZBgg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ATOMU",
+     [
+      {
+       "t": "ANLAMAK",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qCkJs_hxvzc",
+     "titre": "10dk da ATOM - tonguc akademi",
+     "chaine": "tonguç AKADEMİ",
+     "vues": "1,9 Mn görüntüleme",
+     "date": "12 yıl önce",
+     "duree": "14:00",
+     "avatar": "https://yt3.ggpht.com/3UGsx8M9Z7jLHTF0PMqTMCGlp4KXlzF53uLhhLFI2EK81mcx2m3vlTvcnmsJbOCC_j_gV0WMqw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNȚELEGI",
+     [
+      {
+       "t": "ATOMUL",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jfqF_LqwiVI",
+     "titre": "Ce Sunt Atomii ?",
+     "chaine": "ScinapseRo",
+     "vues": "104 K vizionări",
+     "date": "acum 13 ani",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kUCqUMhtGFttyRUdA3BHM7IPdlTtt-FhwQaQmjAolxnSs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "POCHOPIT",
+     [
+      {
+       "t": "ATOM",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nLUspwYZI98",
+     "titre": "Co je atom? – NEZkreslená věda II",
+     "chaine": "Otevřená věda",
+     "vues": "444 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "9:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kkBqW7uAONvhqfe-SlW7Jn9L1YgmBytSmhMHkhjlllzDM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MEGÉRTENI",
+     [
+      {
+       "t": "AZ ATOMOT",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zlKmegZRXZs",
+     "titre": "Az atom",
+     "chaine": "TudásPresszó ScienceCafe",
+     "vues": "7,3 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "2:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knIMUhVWy-XyZJ_Mxzk2nVMun-ORQk4kXntfH0lU68FA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΤΑΛΑΒΕΙΣ",
+     [
+      {
+       "t": "ΤΟ ΑΤΟΜΟ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LapHOn98X5w",
+     "titre": "Τι Είναι το Άτομο; - Smart Chemistry",
+     "chaine": "Smart Chemistry",
+     "vues": "32 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "2:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCbXSMOs-ZwOxOFtNCb-Eapy0dNNrwffKpXuqKHgGNQHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "RAZUMETI",
+     [
+      {
+       "t": "ATOM",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "G4Byvcen_KI",
+     "titre": "5 minuta za hemiju - Atom",
+     "chaine": "Brainz TV",
+     "vues": "4,9 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "4:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2e4hC3nHGVvGYV_MfseuFhznwZO3Exl6UriOuhKGK=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "EL ÁTOMO",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oPrXErLylxA",
+     "titre": "🔴 QUÉ es el ÁTOMO | Química | ESTRUCTURA ATÓMICA",
+     "chaine": "Clases Particulares en Ávila",
+     "vues": "575 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "4:33",
+     "avatar": "https://yt3.ggpht.com/tod__5P0Y2o16UAExLptSMGuXoPr0FPqbBlEjKeIcrHrHcY4Vatcko5nyef9ZX4EXqRR7Eb6=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "EL ÁTOMO",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L4dKhjnj3gw",
+     "titre": "¿Qué es un átomo ?",
+     "chaine": "Es Ciencia",
+     "vues": "365 k vistas",
+     "date": "hace 5 años",
+     "duree": "3:42",
+     "avatar": "https://yt3.ggpht.com/spQOnEJ2xvnB3ZJ5ZoDQZjs2hpQnS1S05Nx-tfjBWxfAZRzYUiuid5v-ipmrBFG2HQwPtKvSo9U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROZUMIEĆ",
+     [
+      {
+       "t": "ATOM",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WLY0MqbZoRM",
+     "titre": "Fizyka od podstaw: Co to są atomy i cząsteczki?",
+     "chaine": "Fizyka od Podstaw",
+     "vues": "267 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "12:15",
+     "avatar": "https://yt3.ggpht.com/yN1hgRaQnAJwQ8-H_w53aVPUgYZofSHayKpb8KajGTy9Y3uOA4qjO2cDjmlJXcbchiA6g8KV=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POCHOPIŤ",
+     [
+      {
+       "t": "ATÓM",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Pq2CRGHytI8",
+     "titre": "Atóm: základná štruktúra",
+     "chaine": "zVedaVie",
+     "vues": "4,1 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "6:42",
+     "avatar": "https://yt3.ggpht.com/ITU1DDwj4OFFp4In3NpM-wujE01umGzrYsN16W4RGcI08oXGbyRDHULd3CT3TgCtpq0ZkLfnxA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RAZUMJETI",
+     [
+      {
+       "t": "ATOM",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9sbdBK1bfWo",
+     "titre": "Kemija 7 - Atomi",
+     "chaine": "Eduvizija hr",
+     "vues": "64 tis. pregleda",
+     "date": "prije 14 godina",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNqPMbhUNpW36j1DuvHYiJw9ggdOvm57MyKwOYB209yxw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRSTÅ",
+     [
+      {
+       "t": "ATOMEN",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BgE3DA1r9VQ",
+     "titre": "Atomens delar (Kemi) - www.binogi.se",
+     "chaine": "Binogi Sverige",
+     "vues": "45 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/RfcRYjeYwkONci-rxUxKTDpBidXAKWptwC51cvOyjjWwuw_--NAEQzdxx_DBGaYWi826sz4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SAPRAST",
+     [
+      {
+       "t": "ATOMU",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xkntcrdzAoY",
+     "titre": "Kā ieraudzīt atomu? - Zinātniskais fakts",
+     "chaine": "Laboratorium Zinātnes Skola",
+     "vues": "450 skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/BMY6_NbSjItrZDPDMMpxLWYdEmiseiU2l37OJBehr_NoUmMLKHDTzVI3HbBfYX8JctLMgobViw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА РАЗБИРАШ",
+     [
+      {
+       "t": "АТОМА",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5Z7ATJwRZ8M",
+     "titre": "Строеж на атома и атомното ядро/ Физика 7 клас / EDUAL",
+     "chaine": "EDUAL",
+     "vues": "9,9 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "5:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mo6xnFXdF3V11pDkoPBEm8bdJrRWbrTBxPXWvbn8-rhGE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "YMMÄRRÄ",
+     [
+      {
+       "t": "ATOMI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jdhtnnMV93I",
+     "titre": "Atomin rakenne (yläkoulu)",
+     "chaine": "Opetus.tv",
+     "vues": "44 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kwZCbNN_wDNyinv69p6TZJpNMx55XhEopCBy4JkobLSw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUPRASTI",
+     [
+      {
+       "t": "ATOMĄ",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vSrfMgBI2Ig",
+     "titre": "Atomo sandara. Izotopai.",
+     "chaine": "Gamtamokslinis ugdymas",
+     "vues": "4,9 tūkst. peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "1:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lnBPtbP1wahUTibFBXckB9MmDz9iLbC7kjCu5F4WT8Mp6TLU2X-XMBvRB0tFwn3YlHnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "EXPLIQUER",
+     [
+      {
+       "t": "LA GRAVITÉ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5z1aNBe0mGc",
+     "titre": "[Comment ça marche ?] La gravitation",
+     "chaine": "CEA",
+     "vues": "274 k vues",
+     "date": "il y a 8 ans",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/fi5ftBp792mHdYFouME3y_3GvTpnxefMmtwBiYPzzj2LdMl2vi7zq7HsSWP8h4XLKQXgtWGy=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "EXPLAIN",
+     [
+      {
+       "t": "GRAVITY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uzjA5d0QXv8",
+     "titre": "Gravity Explained Simply",
+     "chaine": "MooMooMath and Science",
+     "vues": "994K views",
+     "date": "6 years ago",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/CBHuLxuECepqc74DR6KFdHzeYOWlpEpcpG3GRzBQ-wZIP3nukE2b3XEsRaPJr1vZzRd-TCSS=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SCHWERKRAFT",
+     [
+      {
+       "t": "ERKLÄREN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JAf5710tlHo",
+     "titre": "Universelles Gravitationsgesetz",
+     "chaine": "Physik - simpleclub",
+     "vues": "99.723 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "4:05",
+     "avatar": "https://yt3.ggpht.com/MxwaLg6VCMgcO2tIDH23QJyTwAEbiDI7P416b4SNkgAqVZcR3PP6WhxsxXGj8LLeHCRA5FjT=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SPIEGARE",
+     [
+      {
+       "t": "LA GRAVITÀ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jnOvuz1wzbI",
+     "titre": "La forza di gravità",
+     "chaine": "School in motion Festival",
+     "vues": "248K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "4:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k029DerVOd_EHOiC15fopF5mPJFVEmpYZ1CEFQibUZTQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "EXPLICAR",
+     [
+      {
+       "t": "A GRAVIDADE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jSSVmJItv8E",
+     "titre": "Quer que desenhe? Gravidade",
+     "chaine": "QuerQueDesenhe",
+     "vues": "271 mil visualizações",
+     "date": "há 12 anos",
+     "duree": "4:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjUIFRzlDNsOw3QcNeYdwYS260K8znOnOLlsgOyCvzhw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "YER ÇEKİMİNİ",
+     [
+      {
+       "t": "AÇIKLAMAK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XT_9pxiGXMU",
+     "titre": "YER ÇEKİMİ 🍎 Kütle Çekim Yasası Belgeseli 🌎 Bilim 101",
+     "chaine": "Bilim 101",
+     "vues": "103 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "5:51",
+     "avatar": "https://yt3.ggpht.com/s7yjcdi8kmXUGAPOZDcPJojy4w8-kcWZZ3-LTvaaEimsGY7HzHILQ9RqhL4t0tAZx74j3XBQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ EXPLICI",
+     [
+      {
+       "t": "GRAVITAȚIA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rL1RMA1F7vU",
+     "titre": "Gravitația",
+     "chaine": "Altceva",
+     "vues": "18 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "3:36",
+     "avatar": "https://yt3.ggpht.com/o6RbSbnf_17wT3XYQgvdppb3tJ_OJzWQp2j87nnMUkPKDS7yr5_J0DxtDmkwdwoU3IzbKt9bozM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VYSVĚTLIT",
+     [
+      {
+       "t": "GRAVITACI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-QSIJCnW4QY",
+     "titre": "Gravitace, to je síla... (alespoň podle Newtona)",
+     "chaine": "Dobré vědět",
+     "vues": "42 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "8:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lHea6oHTOsaA1VygIN0NWYBgXKsAXjA3nukv6JqbMflw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ELMAGYARÁZNI",
+     [
+      {
+       "t": "A GRAVITÁCIÓT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9weK1vq8iQs",
+     "titre": "Gravitáció  |  #14  |  ŰRKUTATÁS MAGYARUL",
+     "chaine": "Űrkutatás magyarul",
+     "vues": "354 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "19:29",
+     "avatar": "https://yt3.ggpht.com/smGVQ5nS5-SxWuXaY7Lfy-ZTqfZK0VRpmIBT9xZpgIoHOr6Ld8QXs1hKNtR86dFXcXR1-j4kVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΕΞΗΓΕΙΣ",
+     [
+      {
+       "t": "ΤΗ ΒΑΡΥΤΗΤΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dqHVM0S9XZU",
+     "titre": "Βαρύτητα",
+     "chaine": "Noesis Science Center",
+     "vues": "12 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "3:25",
+     "avatar": "https://yt3.ggpht.com/zI_z_u9OPM5y1EMdEJGuUqlQi_yafDEyOHESuGJ8bOM423V6qpZcf_Na9PC5H36rEC3UhqLE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "OBJASNITI",
+     [
+      {
+       "t": "GRAVITACIJU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PxzK-sUDeMY",
+     "titre": "Šta je GRAVITACIJA? *animirani video* za sve uzraste",
+     "chaine": "Zanimljivi Profa",
+     "vues": "2,3 hilj. pregleda",
+     "date": "pre 2 godine",
+     "duree": "1:34",
+     "avatar": "https://yt3.ggpht.com/XUVk1VoeDcwrUiW3n1Z5OcLCD8HrqTm5BKxcgtsPSDqH_zQ5HT0PEgjAEoMVvrwOyDqwebLBo0s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "EXPLICAR",
+     [
+      {
+       "t": "LA GRAVEDAD",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qPhxfuZLxfQ",
+     "titre": "La FUERZA DE LA GRAVEDAD y la Ley de Gravitación Universal de Newton (con Ejemplos)",
+     "chaine": "Astraway",
+     "vues": "337 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "6:49",
+     "avatar": "https://yt3.ggpht.com/55G468zS6MpMF2MCN0-xJ9Ay0YEPYw3MzAzAtL3vu3tSTrghRZlc6sddyHkkM3k0MXPRDIic=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "EXPLICAR",
+     [
+      {
+       "t": "LA GRAVEDAD",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iZ2EPe4KBWM",
+     "titre": "🚀¿Qué es la GRAVEDAD? 🍎 | FÍSICA |",
+     "chaine": "A Cierta Ciencia",
+     "vues": "74 k vistas",
+     "date": "hace 7 años",
+     "duree": "1:42",
+     "avatar": "https://yt3.ggpht.com/PD6PG7Ar9ksQ7h9Bn0t82z97CZqolG_unaCSycj7z_ZYqLsYf84PbBdBlwsbAomRYY689f1x=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYJAŚNIĆ",
+     [
+      {
+       "t": "GRAWITACJĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t-eoTZhiYqw",
+     "titre": "Jak naprawdę działa grawitacja? Pełne wyjaśnienie | Od Newtona do Einsteina",
+     "chaine": "AstroHoryzont",
+     "vues": "232 tys. wyświetleń",
+     "date": "3 miesiące temu",
+     "duree": "50:25",
+     "avatar": "https://yt3.ggpht.com/5Ec9VDSkMhWlWLobMSHG6_jwdZNc34wMmUienLv0AcwnETFDi5VDmkYMSBvk-8yA3694EeAcyQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYSVETLIŤ",
+     [
+      {
+       "t": "GRAVITÁCIU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FiLmBzyPVKA",
+     "titre": "8 FYZ 15 Gravitačná sila a hmotnosť telesa  Gravitačné pole B",
+     "chaine": "Ministerstvo školstva, výskumu, vývoja a mládežeSR",
+     "vues": "8,2 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "7:15",
+     "avatar": "https://yt3.ggpht.com/X4Plj_JzHBR4GDgmqS292HsQZpXvAEhTTFYHH95BnK5UpNuGAcyl87Dn92ZWEf496T6crk_QbQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OBJASNITI",
+     [
+      {
+       "t": "GRAVITACIJU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cGjZVQ-Ka_w",
+     "titre": "Fizika 1/ Gravitacijska sila",
+     "chaine": "Valter krajcar",
+     "vues": "1,1 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "14:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nTHGkkUU-8OFpB32TCUcesKY94QmuCr7Ho4QvTAbQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRKLARA",
+     [
+      {
+       "t": "GRAVITATIONEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "csGo-DuoFhk",
+     "titre": "Hur fungerar egentligen gravitation?",
+     "chaine": "Allt är fysik",
+     "vues": "5,1 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "4:47",
+     "avatar": "https://yt3.ggpht.com/R-Sl61JUqurby4OedzEHSoAFm5nwu_wxUDNGdHEM8GXEW6pfZr07vs29HGGfapVssc6ODWf7=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZSKAIDROT",
+     [
+      {
+       "t": "GRAVITĀCIJU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_Ub5oeHPSPo",
+     "titre": "Gravitācija. Priekšmetu krišana - Tavaklase.lv",
+     "chaine": "Laboratorium Zinātnes Skola",
+     "vues": "2,8 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "20:01",
+     "avatar": "https://yt3.ggpht.com/BMY6_NbSjItrZDPDMMpxLWYdEmiseiU2l37OJBehr_NoUmMLKHDTzVI3HbBfYX8JctLMgobViw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ОБЯСНЯВАШ",
+     [
+      {
+       "t": "ГРАВИТАЦИЯТА",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DGVionJ_E60",
+     "titre": "Какво е Гравитация?",
+     "chaine": "Какво е?",
+     "vues": "6,7 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "11:44",
+     "avatar": "https://yt3.ggpht.com/LZhfgKng5ikMYdOVD8xcsC1gPh_7NGhwW6hdZjOGfbovBwPwpIeM41qr2v_exwfTwOxlvE8Exw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SELITÄ",
+     [
+      {
+       "t": "PAINOVOIMA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CjhY-jEUK_s",
+     "titre": "Näin painovoima toimii Maassa ja muilla aurinkokuntamme planeetoilla – tulokset yllättävät! | 4K",
+     "chaine": "Kaukokatse",
+     "vues": "3,8 t. katselukertaa",
+     "date": "4 kuukautta sitten",
+     "duree": "23:49",
+     "avatar": "https://yt3.ggpht.com/UhvrUsrcTysUpRX1TuEiHHY0047AhfzKPhhkXsPjbmpj_mxH_SWQvZUG1C2ED_ad1t6HWelV=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAAIŠKINTI",
+     [
+      {
+       "t": "GRAVITACIJĄ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "47GnGNQ_-CI",
+     "titre": "Fizika prie kavos: Kaip veikia silpniausia iš gamtos jėgų - gravitacija? I dalis",
+     "chaine": "Mokslo sriuba",
+     "vues": "8,7 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  }
+ ]
+}

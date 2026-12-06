@@ -1,0 +1,68 @@
+// Les polices du compte modèle (@inkform.fit), reprises de ses slides (relevé
+// du 01/12), toutes en SIL OFL (polices/OFL.txt et OFL-TikTokSans.txt), avec
+// le latin étendu (fr, en, hu, sr latin, it, ro, pt-BR, de, tr : ő ű ș ț ğ ş ı ã ç).
+// Enregistrées sous des noms à nous.
+// - ses titres et ses noms d'exercices (« EAT TO MAINTAIN », « GOBLET SQUAT ») :
+//   Barlow Condensed 900 ;
+// - ses pastilles roses (« MESOMORPH · KEY 2 ») : Nunito Sans 800, espacé ;
+// - ses textes (« enough to fuel your lifts ») : Nunito Sans 400, en gras 700 ;
+// - la couverture (« IDENTIFY YOUR BODY TYPE ») : Abril Fatface ; ses étiquettes
+//   (« ECTOMORPH ») : Montserrat 800 ;
+// - les libellés de la capture de Calyra : TikTok Sans, proche de la police de l'appli.
+
+import { GlobalFonts } from "@napi-rs/canvas";
+import { join } from "node:path";
+
+const DOSSIER = join(import.meta.dirname, "..", "polices");
+
+export const POLICE = {
+  titre: "IK Barlow Condensed Black",
+  pastille: "IK Nunito Sans ExtraBold",
+  texte: "IK Nunito Sans",
+  gras: "IK Nunito Sans Bold",
+  appli: "IK TikTok Sans",
+  serif: "IK Abril Fatface",
+  etiquette: "IK Montserrat ExtraBold",
+  /** Ses semaines d'entraînement et de repas (« MONDAY », 4,4 M) : son serif condensé (Playfair Display resserré), sa ligne en italique, ses petites notes manuscrites. */
+  playfair: "IK Playfair Display Black",
+  playfairGras: "IK Playfair Display Bold",
+  playfairNormal: "IK Playfair Display",
+  italique: "IK Playfair Display Italic",
+  script: "IK Dancing Script",
+  /** Ses semaines au gabarit simple (« WHICH DO YOU PREFER? », 496 k) : Barlow Condensed, Roboto Condensed pour ses puces. */
+  barlow500: "IK Barlow Condensed Medium",
+  barlow700: "IK Barlow Condensed Bold",
+  barlow800: "IK Barlow Condensed ExtraBold",
+  roboto: "IK Roboto Condensed",
+  /** Sa semaine « every meal » (114 k) : Barlow Semi Condensed, Source Sans 3. */
+  semi800: "IK Barlow Semi Condensed ExtraBold",
+  semi900: "IK Barlow Semi Condensed Black",
+  source: "IK Source Sans 3 Medium",
+  sourceGras: "IK Source Sans 3 Bold",
+  poppins: "IK Poppins ExtraBold",
+} as const;
+
+const fichiers: Record<string, string> = {
+  [POLICE.titre]: "BarlowCondensed-900.ttf",
+  [POLICE.pastille]: "NunitoSans-800.ttf",
+  [POLICE.texte]: "NunitoSans-400.ttf",
+  [POLICE.gras]: "NunitoSans-700.ttf",
+  [POLICE.appli]: "TikTokSans-Regular.ttf",
+  [POLICE.serif]: "AbrilFatface-400.ttf",
+  [POLICE.etiquette]: "Montserrat-800.ttf",
+  [POLICE.playfair]: "PlayfairDisplay-900.ttf",
+  [POLICE.playfairGras]: "PlayfairDisplay-700.ttf",
+  [POLICE.playfairNormal]: "PlayfairDisplay-400.ttf",
+  [POLICE.italique]: "PlayfairDisplay-500i.ttf",
+  [POLICE.script]: "DancingScript-500.ttf",
+  [POLICE.barlow500]: "BarlowCondensed-500.ttf",
+  [POLICE.barlow700]: "BarlowCondensed-700.ttf",
+  [POLICE.barlow800]: "BarlowCondensed-800.ttf",
+  [POLICE.roboto]: "RobotoCondensed-400.ttf",
+  [POLICE.semi800]: "BarlowSemiCondensed-800.ttf",
+  [POLICE.semi900]: "BarlowSemiCondensed-900.ttf",
+  [POLICE.source]: "SourceSans3-500.ttf",
+  [POLICE.sourceGras]: "SourceSans3-700.ttf",
+  [POLICE.poppins]: "Poppins-800.ttf",
+};
+for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

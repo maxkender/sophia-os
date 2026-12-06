@@ -1,0 +1,551 @@
+{
+  "id": "hl-037",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "b3a60186-1cfa-412a-b7f8-1b2dbacb16d7",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G2 de hl-024 (« What to say when she tests you. » ; accroche reformulée : « WHEN SHE TESTS YOU, SAY THIS. »). Gabarit « She says: / You say: ». Carte Artura (3) : El Greco, View of Toledo (The Met 436575), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : c'est l'un des deux seuls paysages du Greco qui nous soient parvenus. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/greco-tolede.jpg": {
+      "musee": "The Met",
+      "id": "436575",
+      "titre": "View of Toledo",
+      "artiste": "El Greco (Domenikos Theotokopoulos)",
+      "date": "ca. 1599–1600",
+      "url": "https://www.metmuseum.org/art/collection/search/436575"
+    }
+  },
+  "titre": {
+    "en": "When she tests you, say this.",
+    "el": "Όταν σε δοκιμάζει, πες αυτό.",
+    "es-419": "Cuando te ponga a prueba, di esto.",
+    "it": "Quando ti mette alla prova, di' questo.",
+    "hu": "Ha tesztel, ezt mondd.",
+    "sr": "Kad te testira, reci ovo.",
+    "pt-BR": "Quando ela te testar, diga isso.",
+    "sk": "Keď ťa testuje, povedz toto.",
+    "es": "Cuando te ponga a prueba, di esto."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #flirting ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "WHEN SHE\nTESTS YOU,\nSAY THIS."
+      },
+      "el": {
+        "titre": "ΟΤΑΝ ΣΕ\nΔΟΚΙΜΑΖΕΙ,\nΠΕΣ ΑΥΤΟ."
+      },
+      "es-419": {
+        "titre": "CUANDO TE\nPONGA A PRUEBA,\nDI ESTO."
+      },
+      "it": {
+        "titre": "QUANDO TI\nMETTE ALLA PROVA,\nDI' QUESTO."
+      },
+      "hu": {
+        "titre": "HA TESZTEL,\nEZT MONDD."
+      },
+      "sr": {
+        "titre": "KAD TE\nTESTIRA,\nREČI OVO."
+      },
+      "pt-BR": {
+        "titre": "QUANDO ELA\nTE TESTAR,\nDIGA ISSO."
+      },
+      "sk": {
+        "titre": "KEĎ ŤA\nTESTUJE,\nPOVEDZ TOTO."
+      },
+      "es": {
+        "titre": "CUANDO TE\nPONGA A PRUEBA,\nDI ESTO."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says you're late.",
+        "paragraphes": [
+          "**She says:**\n“You're late.”",
+          "**You say:**\n“I am. Sorry.\nThe first drink is on me.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι άργησες.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Άργησες.»",
+          "**Εσύ λες:**\n«Ναι. Συγγνώμη. Το πρώτο ποτό το κερνάω.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que llegaste tarde.",
+        "paragraphes": [
+          "**Ella dice:**\n“Llegas tarde.”",
+          "**Tú dices:**\n“Sí. Perdón. La primera bebida la invito yo.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che sei in ritardo.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sei in ritardo.”",
+          "**Tu dici:**\n“Vero. Scusa. Il primo drink lo offro io.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, késtél.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Késtél.”",
+          "**Te mondod:**\n„Igaz. Bocsánat. Az első ital az enyém.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da kasniš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Kasniš.”",
+          "**Ti kažeš:**\n„Tačno. Izvini. Prvo piće je na meni.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que você atrasou.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você atrasou.”",
+          "**Você diz:**\n“Atrasei. Desculpa. O primeiro drink é por minha conta.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že meškáš.",
+        "paragraphes": [
+          "**Ona povie:**\n„Meškáš.“",
+          "**Ty povieš:**\n„Áno. Prepáč. Prvý drink platím ja.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que has llegado tarde.",
+        "paragraphes": [
+          "**Ella dice:**\n“Llegas tarde.”",
+          "**Tú dices:**\n“Sí. Perdona. La primera copa la pago yo.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says your joke was bad.",
+        "paragraphes": [
+          "**She says:**\n“That joke was terrible.”",
+          "**You say:**\n“And yet you laughed.\nThe evidence is clear.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι το αστείο σου ήταν κακό.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Αυτό το αστείο ήταν απαίσιο.»",
+          "**Εσύ λες:**\n«Κι όμως γέλασες. Τα στοιχεία είναι σαφή.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que tu chiste fue malo.",
+        "paragraphes": [
+          "**Ella dice:**\n“Ese chiste fue terrible.”",
+          "**Tú dices:**\n“Y aun así te reíste. Las pruebas son claras.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che la battuta era brutta.",
+        "paragraphes": [
+          "**Lei dice:**\n“Quella battuta era terribile.”",
+          "**Tu dici:**\n“Eppure hai riso. Le prove parlano chiaro.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, rossz volt a vicc.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Ez borzalmas vicc volt.”",
+          "**Te mondod:**\n„Mégis nevettél. A bizonyíték egyértelmű.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da je šala bila loša.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Ta šala je bila užasna.”",
+          "**Ti kažeš:**\n„A ipak si se nasmejala. Dokazi su jasni.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz que a piada foi ruim.",
+        "paragraphes": [
+          "**Ela diz:**\n“Essa piada foi horrível.”",
+          "**Você diz:**\n“E mesmo assim você riu. As provas são claras.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že vtip bol zlý.",
+        "paragraphes": [
+          "**Ona povie:**\n„Ten vtip bol hrozný.“",
+          "**Ty povieš:**\n„A predsa si sa zasmiala. Dôkazy sú jasné.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que tu chiste era malo.",
+        "paragraphes": [
+          "**Ella dice:**\n“Ese chiste ha sido terrible.”",
+          "**Tú dices:**\n“Y aun así te has reído. Las pruebas son claras.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/greco-tolede.jpg",
+      "en": {
+        "titre": "When she asks what you're into.",
+        "avant": [
+          "**She says:** “So what are you into?”",
+          "**You say:** “Landscapes. Only two by\nEl Greco survive.\nThis is one of them.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά τι σου αρέσει.",
+        "avant": [
+          "**Εκείνη λέει:** «Λοιπόν, τι σου αρέσει;»",
+          "**Εσύ λες:** «Τα τοπία. Μόνο δύο του Γκρέκο σώζονται. Αυτό είναι το ένα.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta qué te gusta.",
+        "avant": [
+          "**Ella dice:** “¿Y qué te gusta?”",
+          "**Tú dices:** “Los paisajes. Solo se conservan dos del Greco. Este es uno.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede cosa ti appassiona.",
+        "avant": [
+          "**Lei dice:** “Allora, cosa ti piace?”",
+          "**Tu dici:** “I paesaggi. Del Greco ne restano solo due. Questo è uno.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi, mi érdekel.",
+        "avant": [
+          "**Ő mondja:** „És téged mi érdekel?”",
+          "**Te mondod:** „A tájképek. El Grecótól csak kettő maradt fenn. Ez az egyik.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita šta voliš.",
+        "avant": [
+          "**Ona kaže:** „Pa, šta te zanima?”",
+          "**Ti kažeš:** „Pejzaži. Od El Greka su sačuvana samo dva. Ovo je jedan.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela pergunta do que você gosta.",
+        "avant": [
+          "**Ela diz:** “E aí, do que você gosta?”",
+          "**Você diz:** “Paisagens. Só duas de El Greco sobreviveram. Esta é uma.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, čo ťa baví.",
+        "avant": [
+          "**Ona povie:** „Tak čo ťa baví?“",
+          "**Ty povieš:** „Krajinky. Od El Greca sa zachovali len dve. Toto je jedna.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta qué te gusta.",
+        "avant": [
+          "**Ella dice:** “¿Y qué te gusta?”",
+          "**Tú dices:** “Los paisajes. Solo se conservan dos del Greco. Este es uno.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she mentions her ex.",
+        "paragraphes": [
+          "**She says:**\n“My ex used to do that.”",
+          "**You say:**\n“Then I'm in good company.\nOr bad. You tell me.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν αναφέρει τον πρώην της.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Ο πρώην μου το έκανε αυτό.»",
+          "**Εσύ λες:**\n«Τότε είμαι σε καλή παρέα. Ή κακή. Πες μου εσύ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando menciona a su ex.",
+        "paragraphes": [
+          "**Ella dice:**\n“Mi ex hacía eso.”",
+          "**Tú dices:**\n“Entonces estoy en buena compañía. O mala. Tú dime.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando nomina il suo ex.",
+        "paragraphes": [
+          "**Lei dice:**\n“Il mio ex lo faceva sempre.”",
+          "**Tu dici:**\n“Allora sono in buona compagnia. O cattiva. Dimmi tu.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha az exét említi.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Az exem is mindig ezt csinálta.”",
+          "**Te mondod:**\n„Akkor jó társaságban vagyok. Vagy rosszban. Te mondd meg.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pomene bivšeg.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Moj bivši je to radio.”",
+          "**Ti kažeš:**\n„Onda sam u dobrom društvu. Ili lošem. Ti mi reci.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela fala do ex.",
+        "paragraphes": [
+          "**Ela diz:**\n“Meu ex fazia isso.”",
+          "**Você diz:**\n“Então tô em boa companhia. Ou má. Você me diz.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď spomenie bývalého.",
+        "paragraphes": [
+          "**Ona povie:**\n„Môj bývalý to robil tiež.“",
+          "**Ty povieš:**\n„Tak som v dobrej spoločnosti. Alebo zlej. Povedz mi.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando menciona a su ex.",
+        "paragraphes": [
+          "**Ella dice:**\n“Mi ex hacía eso.”",
+          "**Tú dices:**\n“Entonces estoy en buena compañía. O mala. Tú dime.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks why you're single.",
+        "paragraphes": [
+          "**She says:**\n“Why are you still single?”",
+          "**You say:**\n“I was waiting for someone\nworth the effort.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά γιατί είσαι μόνος.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Γιατί είσαι ακόμα μόνος;»",
+          "**Εσύ λες:**\n«Περίμενα κάποια που να αξίζει τον κόπο.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta por qué estás soltero.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Por qué sigues soltero?”",
+          "**Tú dices:**\n“Estaba esperando a alguien que valiera la pena.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede perché sei single.",
+        "paragraphes": [
+          "**Lei dice:**\n“Come mai sei ancora single?”",
+          "**Tu dici:**\n“Aspettavo qualcuna che ne valesse la pena.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi, miért vagy egyedül.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Miért vagy még mindig egyedül?”",
+          "**Te mondod:**\n„Vártam valakire, aki megéri a fáradságot.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita zašto si sam.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Zašto si još uvek sam?”",
+          "**Ti kažeš:**\n„Čekao sam nekoga ko je vredan truda.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta por que tá solteiro.",
+        "paragraphes": [
+          "**Ela diz:**\n“Por que você ainda tá solteiro?”",
+          "**Você diz:**\n“Tava esperando alguém que valesse a pena.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, prečo si sám.",
+        "paragraphes": [
+          "**Ona povie:**\n„Prečo si ešte stále sám?“",
+          "**Ty povieš:**\n„Čakal som na niekoho, kto stojí za to.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta por qué estás soltero.",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Por qué sigues soltero?”",
+          "**Tú dices:**\n“Estaba esperando a alguien que valiera la pena.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "She isn't trying to beat you.\nShe wants to see who you are.",
+          "**A boy gets nervous.**\n**A man stays himself.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Δεν θέλει να σε νικήσει. Θέλει να δει ποιος είσαι.",
+          "**Το αγόρι αγχώνεται.**\n**Ο άντρας μένει ο εαυτός του.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No quiere ganarte. Quiere ver quién eres.",
+          "**Un niño se pone nervioso.**\n**Un hombre sigue siendo él.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Non vuole batterti. Vuole vedere chi sei.",
+          "**Un ragazzino si agita.**\n**Un uomo resta se stesso.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Nem legyőzni akar. Látni akarja, ki vagy.",
+          "**A kisfiú ideges lesz.**\n**A férfi önmaga marad.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ne pokušava da te pobedi. Želi da vidi ko si.",
+          "**Dečak se uznemiri.**\n**Muškarac ostaje svoj.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Ela não quer te vencer. Quer ver quem você é.",
+          "**O garoto fica nervoso.**\n**O homem continua ele mesmo.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Nechce ťa poraziť. Chce vidieť, kto si.",
+          "**Chlapec znervóznie.**\n**Muž zostane sám sebou.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No quiere ganarte. Quiere ver quién eres.",
+          "**Un niño se pone nervioso.**\n**Un hombre sigue siendo él.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

@@ -78,6 +78,23 @@ export function centimes(dollars: number): string {
 
 const arrondi = (n: number) => Math.round(n * 100) / 100;
 
+/**
+ * 21/11 (Max) : le nom standard d'un milestone : « Week 48 · 23/11–29/11 · 2 accounts ». Une semaine de paie = lundi →
+ * dimanche ; le nombre de comptes payés cette semaine-là.
+ */
+export function nomJalonSemaine(lundi: string, comptes: number): string {
+  const jj = (d: Date) => `${String(d.getUTCDate()).padStart(2, "0")}/${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+  const l = new Date(`${lundi}T12:00:00Z`);
+  const dim = new Date(l.getTime() + 6 * 86_400_000);
+  const n = Math.max(1, Math.round(comptes));
+  return `Week ${semaineIso(lundi)} · ${jj(l)}–${jj(dim)} · ${n} account${n > 1 ? "s" : ""}`;
+}
+
+/** Le milestone « complément 2e compte » d'une semaine déjà financée au tarif d'un compte. */
+export function nomJalonComplement(lundi: string): string {
+  return `${nomJalonSemaine(lundi, 2).replace(/ · 2 accounts$/, "")} · 2nd account top-up`;
+}
+
 /** « Week 45 », « Week 45 (2 acc) », « week45 » : le numéro de semaine du nom, ou null. */
 export function semaineDuNom(nom: string): number | null {
   const m = nom.match(/week\s*(\d{1,2})\b/i);
@@ -155,6 +172,12 @@ export interface LignePaieApi {
   nb_comptes?: number;
   /** Profil hors Upwork (pas de contrat, comptes en France) : jamais payé par l'API. */
   hors_upwork?: boolean;
+  /**
+   * 19/11 (Max) : cohorte décalée (paie_decalages). Ses milestones portent le nom de la semaine prévue :
+   * la financée de la semaine d'avant (`ecart` semaines plus tôt), sinon la première active, compte pour
+   * la semaine due. On ne bloque plus un paiement à cause du nom de la semaine.
+   */
+  decalage?: { ecart: number } | null;
 }
 
 /**
@@ -218,6 +241,13 @@ const vide = (statut: PlanPaiement["statut"], raison: string | null, extra: Part
 /** Payée : par nous, par Upwork (libérée seule après 14 jours) ou par le système (prompt 21, B7). */
 export const PAYEES = ["Paid", "PaidByUpwork", "PaidBySystem"];
 
+/** 23/11 : « Week s » est-elle après la semaine w (passage d'année compris) ? null (sans numéro) : non. */
+export function semaineAVenir(s: number | null, w: number): boolean {
+  if (s === null) return false;
+  const d = ((s - w) % 53 + 53) % 53;
+  return d > 0 && d < 27;
+}
+
 /**
  * Le plan d'une ligne. `semaine` : le lundi de la semaine payée. Au moindre
  * doute, « refuse » avec la raison : rien ne part pour cette ligne.
@@ -255,7 +285,18 @@ export function planPaiement(l: LignePaieApi, jalons: JalonUpwork[], semaine: st
   const deLaSemaine = finances.filter((x) => semaineDe(x) === w);
   const sansNumero = finances.filter((x) => semaineDe(x) === null);
   if (deLaSemaine.length > 1) return vide("refuse", `${deLaSemaine.length} milestones « Week ${w} » financées : laquelle approuver ? à vérifier`);
-  const a = deLaSemaine[0] ?? (sansNumero.length === 1 ? sansNumero[0] : null);
+  let a: JalonUpwork | null = deLaSemaine[0] ?? (sansNumero.length === 1 ? sansNumero[0] : null);
+  // La milestone de la semaine est déjà payée (à la main) : jamais repayée.
+  const payeeDeLaSemaine = jalons.find((j) => PAYEES.includes(j.etat) && semaineDe(j) === w);
+  if (!a && payeeDeLaSemaine) {
+    return vide("deja_payee", `${payeeDeLaSemaine.nom} déjà payée sur Upwork`, { montant_trouve: payeeDeLaSemaine.paye ?? payeeDeLaSemaine.depot });
+  }
+  if (!a && l.decalage && l.decalage.ecart > 0) a = jalonDecale(finances, w, l.decalage.ecart);
+  // 23/11 (Max, point 7) : le SEUL jalon financé non libéré du contrat, au montant dû, est pris pour la semaine due,
+  // quel que soit son nom (« Week 46 » financé pour la semaine 47, etc.).
+  // Jamais un jalon nommé pour une semaine à venir.
+  if (!a && finances.length === 1 && finances[0].depot !== null && !semaineAVenir(semaineDe(finances[0]), w) &&
+      Math.abs(finances[0].depot - arrondi(l.montant_calcule + l.retenue)) < 0.009) a = finances[0];
   if (!a) {
     return sansNumero.length > 1
       ? vide("refuse", `${sansNumero.length} milestones financées sans numéro de semaine : laquelle approuver ? à vérifier`)
@@ -275,7 +316,7 @@ export function planPaiement(l: LignePaieApi, jalons: JalonUpwork[], semaine: st
   const reste = arrondi(attendu - a.depot);
   const complement = reste > 0.009 && (l.nb_comptes ?? 1) >= 2 && l.tarif !== null && reste <= l.tarif + 0.009 &&
       Math.abs(l.montant - attendu) < 0.009
-    ? { nom: `Week ${w} (2nd acc)`, montant: reste }
+    ? { nom: nomJalonComplement(semaine), montant: reste }
     : null;
   // 0453 : plus de +1 $ en 1re semaine. Transition : une milestone déjà financée au tarif + 1 $
   // (offre acceptée avant la suppression) est payée en entier, sans rien réclamer.
@@ -304,6 +345,13 @@ export function planPaiement(l: LignePaieApi, jalons: JalonUpwork[], semaine: st
   if (suivanteFinancee.length === 1 && FINANCER_ACTIONS.includes(l.suivante_action ?? "")) {
     const deja = suivanteFinancee[0];
     if (l.suivante_montant !== null && deja.depot !== null && Math.abs(deja.depot - l.suivante_montant) > 0.009) {
+      // 21/11 (Max) : doublement accepté après le financement (au tarif d'un compte) : on ne bloque jamais la paie.
+      // Upwork ne modifie pas un milestone financé ; la différence (au plus un tarif) part le lundi suivant, au
+      // paiement de cette semaine, dans le milestone « complément 2e compte » (B9).
+      const manque = arrondi(l.suivante_montant - deja.depot);
+      if (l.suivante_action === "financer_double" && manque > 0 && l.tarif !== null && manque <= l.tarif + 0.009) {
+        return { ...vide("pret", null), approuver, complement, financer: null, total: arrondi(approuver.montant + (complement?.montant ?? 0)) };
+      }
       return vide("refuse", `${deja.nom} déjà financée à ${deja.depot} $, attendu ${l.suivante_montant} $ : à vérifier`);
     }
     return { ...vide("pret", null), approuver, complement, financer: null, total: arrondi(approuver.montant + (complement?.montant ?? 0)) };
@@ -318,7 +366,7 @@ export function planPaiement(l: LignePaieApi, jalons: JalonUpwork[], semaine: st
       if (montant > r.plafond_ligne) {
         return vide("refuse", `Week ${n} : ${montant} $ au-dessus du plafond par ligne (${r.plafond_ligne} $)`);
       }
-      const nom = double ? `Week ${n} (${l.suivante_comptes ?? 2} acc)` : `Week ${n}`;
+      const nom = nomJalonSemaine(ajouterJours(semaine, 7), double ? (l.suivante_comptes ?? 2) : 1);
       const candidates = jalons.filter((j) => j.etat === "NotFunded" && j.sequence > a.sequence && semaineDe(j) === n);
       if (candidates.length > 1) return vide("refuse", `${candidates.length} milestones « Week ${n} » non financées : à vérifier`);
       const existante = candidates[0];
@@ -354,6 +402,17 @@ export function planPaiement(l: LignePaieApi, jalons: JalonUpwork[], semaine: st
  * financé : la milestone financée « Week w » sert la semaine suivante, elle
  * devient « Week n » (le reste du nom gardé, « (2 acc) » compris).
  */
+/**
+ * 19/11 (Max) : cohorte décalée : la milestone financée de la semaine d'avant (nom « Week w-ecart »), sinon la
+ * première active (par ordre de création) dont le nom n'est pas une semaine à venir. null : aucune.
+ */
+export function jalonDecale(finances: JalonUpwork[], w: number, ecart: number): JalonUpwork | null {
+  const avant = finances.filter((x) => semaineDe(x) === w - ecart);
+  if (avant.length === 1) return avant[0];
+  if (avant.length > 1) return null;
+  return [...finances].sort((x, y) => x.sequence - y.sequence).find((x) => (semaineDe(x) ?? 0) < w) ?? null;
+}
+
 export function planRenommer(jalons: JalonUpwork[], w: number, n: number): PlanPaiement {
   const finances = jalons.filter((j) => ETATS_FINANCES.includes(j.etat));
   const cible = finances.filter((j) => semaineDe(j) === w);
@@ -365,4 +424,30 @@ export function planRenommer(jalons: JalonUpwork[], w: number, n: number): PlanP
   if (finances.some((j) => semaineDe(j) === n)) return vide("rien", `0 post : Week ${n} déjà financée, rien à renommer`);
   if (finances.length === 0) return vide("rien", "0 post : aucune milestone financée, rien à renommer");
   return vide("refuse", `0 post : milestone financée « ${finances.map((j) => j.nom || j.id).join(", ")} » à renommer en Week ${n} à la main`);
+}
+
+/**
+ * 19/11 (Max) : cohorte décalée de `ecart` semaines (paie_decalages, statut « prevu ») : ce qu'il faut faire de ses
+ * milestones à partir de la semaine prévue (`depuis`). Pas financées : renommées (« Week 46 » → « Week 47 »), de la
+ * plus lointaine à la plus proche pour ne jamais créer deux fois le même nom. Financées ou payées (Upwork refuse de
+ * les renommer) : comptées pour leur nouvelle semaine (paie_jalons_semaine). `lundiDe` : le lundi d'un numéro ISO.
+ */
+export function planDecalage(
+  jalons: JalonUpwork[],
+  depuis: number,
+  ecart: number,
+  lundiDe: (n: number) => string,
+): { renommer: { jalon_id: string; de: string; vers: string }[]; compter: { jalon_id: string; nom: string; semaine: string }[] } {
+  const renommer: { jalon_id: string; de: string; vers: string; n: number }[] = [];
+  const compter: { jalon_id: string; nom: string; semaine: string }[] = [];
+  if (!(ecart > 0)) return { renommer: [], compter: [] };
+  for (const j of jalons) {
+    if (j.semaine !== undefined && j.semaine !== null) continue;
+    const n = semaineDuNom(j.nom);
+    if (n === null || n < depuis) continue;
+    if (j.etat === "NotFunded") renommer.push({ jalon_id: j.id, de: j.nom, vers: j.nom.replace(/week\s*\d{1,2}/i, `Week ${n + ecart}`), n });
+    else compter.push({ jalon_id: j.id, nom: j.nom, semaine: lundiDe(n + ecart) });
+  }
+  renommer.sort((a, b) => b.n - a.n);
+  return { renommer: renommer.map(({ n: _n, ...r }) => r), compter };
 }

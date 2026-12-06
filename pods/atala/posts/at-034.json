@@ -1,0 +1,430 @@
+{
+ "id": "at-034",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7701469373592079647",
+  "vues": 191300,
+  "publie_le": "2026-10-27",
+  "accroche": "first 5k / do and don’ts"
+ },
+ "titre": {
+  "en": "after your race do and don’ts",
+  "fr": "après ta course : les do & don’ts",
+  "de": "nach dem rennen: die do & don’ts",
+  "it": "dopo la gara: i do & don’ts",
+  "es-419": "tras la carrera: los do & don’ts",
+  "hu": "verseny után: a do & don’ts",
+  "ro": "după cursă: do & don’ts",
+  "tr": "yarıştan sonra: do & don’ts",
+  "el": "μετά τον αγώνα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #raceday #runningtips #girlswhorun #recovery",
+  "fr": "#courseapied #recuperation #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Preuve : « first 5k / do and don’ts » de @katrina.run (191 k vues, 27/10) ; même gabarit, une étape voisine (la semaine après la course). Aucun objet neuf ; couverture : coureuse-profil-2. Logo d'Atala au milieu des « Do » de la slide 3 (reprendre progressivement). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "after your race\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "après ta course :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "nach dem rennen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "dopo la gara:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "tras la carrera:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "verseny után:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "după cursă:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "yarıştan sonra:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "μετά τον αγώνα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "images/objets/verre-eau.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/vin.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "that evening",
+    "do": [
+     "a real dinner",
+     "a big glass\nof water",
+     "an early night"
+    ],
+    "dont": [
+     "partying\ntill 3am",
+     "replaying\nyour splits"
+    ]
+   },
+   "fr": {
+    "titre": "le soir même",
+    "do": [
+     "un vrai dîner",
+     "un grand\nverre d’eau",
+     "au lit tôt"
+    ],
+    "dont": [
+     "faire la fête\njusqu’à 3 h",
+     "rejouer\nton chrono"
+    ]
+   },
+   "de": {
+    "titre": "am abend",
+    "do": [
+     "richtig essen",
+     "ein großes\nglas wasser",
+     "früh ins bett"
+    ],
+    "dont": [
+     "party bis\n3 uhr",
+     "zeiten\nimmer wieder"
+    ]
+   },
+   "it": {
+    "titre": "la sera",
+    "do": [
+     "un vero pasto",
+     "tanta acqua",
+     "a letto presto"
+    ],
+    "dont": [
+     "festa\nfino alle 3",
+     "rivedere\ni tempi"
+    ]
+   },
+   "es-419": {
+    "titre": "esa noche",
+    "do": [
+     "comer bien",
+     "un vaso\ngrande de agua",
+     "temprano\na la cama"
+    ],
+    "dont": [
+     "fiesta\nhasta las 3",
+     "revisar\ntus tiempos"
+    ]
+   },
+   "hu": {
+    "titre": "aznap este",
+    "do": [
+     "rendes vacsora",
+     "egy nagy\npohár víz",
+     "korán ágyba"
+    ],
+    "dont": [
+     "buli\nhajnal 3-ig",
+     "a köztes\nidőket nézni"
+    ]
+   },
+   "ro": {
+    "titre": "în seara aceea",
+    "do": [
+     "masă bună",
+     "un pahar\nmare cu apă",
+     "somn devreme"
+    ],
+    "dont": [
+     "petrecere\npână la 3",
+     "analizat\nfiecare km"
+    ]
+   },
+   "tr": {
+    "titre": "o akşam",
+    "do": [
+     "gerçek yemek",
+     "büyük bir\nbardak su",
+     "erken uyku"
+    ],
+    "dont": [
+     "sabah 3’e\nkadar parti",
+     "süreleri\ntekrar tekrar"
+    ]
+   },
+   "el": {
+    "titre": "εκείνο το βράδυ",
+    "do": [
+     "σωστό φαγητό",
+     "ένα μεγάλο\nποτήρι νερό",
+     "νωρίς ύπνος"
+    ],
+    "dont": [
+     "πάρτι\nως τις 3",
+     "ξανά και ξανά\nοι χρόνοι"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "calyra",
+    "images/objets/rouleau.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/telephone.png"
+   ],
+   "en": {
+    "titre": "the next days",
+    "do": [
+     "easy walks",
+     "your macros in\nthe calyra app",
+     "a foam roller"
+    ],
+    "dont": [
+     "intervals\nright away",
+     "signing up\nfor another"
+    ]
+   },
+   "fr": {
+    "titre": "les jours d’après",
+    "do": [
+     "des balades",
+     "tes macros via\nl’appli calyra",
+     "ton rouleau"
+    ],
+    "dont": [
+     "du fractionné\ntout de suite",
+     "t’inscrire\nà une autre"
+    ]
+   },
+   "de": {
+    "titre": "die tage danach",
+    "do": [
+     "spaziergänge",
+     "makros in der\ncalyra-app",
+     "faszienrolle"
+    ],
+    "dont": [
+     "intervalle\ngleich danach",
+     "direkt\nneu anmelden"
+    ]
+   },
+   "it": {
+    "titre": "i giorni dopo",
+    "do": [
+     "passeggiate",
+     "i tuoi macro\nnell’app calyra",
+     "un foam roller"
+    ],
+    "dont": [
+     "subito\nle ripetute",
+     "iscriverti\na un’altra"
+    ]
+   },
+   "es-419": {
+    "titre": "los días después",
+    "do": [
+     "caminatas",
+     "tus macros en\nla app calyra",
+     "un rodillo"
+    ],
+    "dont": [
+     "series\nde inmediato",
+     "inscribirte\na otra carrera"
+    ]
+   },
+   "hu": {
+    "titre": "a következő napok",
+    "do": [
+     "séták",
+     "makrók a\ncalyra\nalkalmazásban",
+     "masszázshenger"
+    ],
+    "dont": [
+     "résztáv\nmár másnap",
+     "azonnal\núj nevezés"
+    ]
+   },
+   "ro": {
+    "titre": "zilele următoare",
+    "do": [
+     "plimbări",
+     "macro-urile în\naplicația\ncalyra",
+     "rola de masaj"
+    ],
+    "dont": [
+     "intervale\ndin prima zi",
+     "înscriere\nla altă cursă"
+    ]
+   },
+   "tr": {
+    "titre": "sonraki günler",
+    "do": [
+     "yürüyüşler",
+     "makrolar\ncalyra\nuygulamasında",
+     "köpük rulo"
+    ],
+    "dont": [
+     "hemen interval",
+     "yeni yarışa\nhemen kayıt"
+    ]
+   },
+   "el": {
+    "titre": "τις επόμενες μέρες",
+    "do": [
+     "βόλτες",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "ρολό μασάζ"
+    ],
+    "dont": [
+     "interval\nτη 2η μέρα",
+     "νέα δήλωση\nγια αγώνα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/montre.png",
+    "images/objets/tapis-yoga.png",
+    "images/objets/the.png"
+   ],
+   "dont": [
+    "images/objets/halteres.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the week after",
+    "do": [
+     "a few\neasy runs",
+     "gentle yoga",
+     "a hot tea"
+    ],
+    "dont": [
+     "heavy squats",
+     "a long run\nby friday"
+    ]
+   },
+   "fr": {
+    "titre": "la semaine d’après",
+    "do": [
+     "quelques\nfootings lents",
+     "du yoga doux",
+     "un thé chaud"
+    ],
+    "dont": [
+     "squats lourds",
+     "du long\navant vendredi"
+    ]
+   },
+   "de": {
+    "titre": "die woche danach",
+    "do": [
+     "ein paar\nlockere läufe",
+     "sanftes yoga",
+     "heißer tee"
+    ],
+    "dont": [
+     "schwere squats",
+     "langer lauf\nbis freitag"
+    ]
+   },
+   "it": {
+    "titre": "la settimana dopo",
+    "do": [
+     "qualche\ncorsa lenta",
+     "yoga dolce",
+     "un tè caldo"
+    ],
+    "dont": [
+     "squat pesanti",
+     "un lungo\nentro venerdì"
+    ]
+   },
+   "es-419": {
+    "titre": "la semana siguiente",
+    "do": [
+     "trotes suaves",
+     "yoga suave",
+     "un té caliente"
+    ],
+    "dont": [
+     "mucha pierna\nen el gym",
+     "fondo largo\nel viernes"
+    ]
+   },
+   "hu": {
+    "titre": "a következő hét",
+    "do": [
+     "pár laza futás",
+     "lágy jóga",
+     "forró tea"
+    ],
+    "dont": [
+     "nehéz guggolás",
+     "péntekig\nhosszú futás"
+    ]
+   },
+   "ro": {
+    "titre": "săptămâna după",
+    "do": [
+     "ieșiri ușoare",
+     "yoga blândă",
+     "ceai fierbinte"
+    ],
+    "dont": [
+     "genuflexiuni",
+     "lungă\npână vineri"
+    ]
+   },
+   "tr": {
+    "titre": "sonraki hafta",
+    "do": [
+     "birkaç\nrahat koşu",
+     "hafif yoga",
+     "sıcak çay"
+    ],
+    "dont": [
+     "ağır squat",
+     "cumaya kadar\nuzun koşu"
+    ]
+   },
+   "el": {
+    "titre": "την άλλη εβδομάδα",
+    "do": [
+     "χαλαρό τρέξιμο",
+     "ήπια γιόγκα",
+     "ζεστό τσάι"
+    ],
+    "dont": [
+     "βαριά squats",
+     "μεγάλη έξοδος\nτην παρασκευή"
+    ]
+   }
+  }
+ ]
+}

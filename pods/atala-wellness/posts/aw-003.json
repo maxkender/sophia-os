@@ -1,0 +1,541 @@
+{
+ "id": "aw-003",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7694962320807709984",
+  "vues": 5714,
+  "accroche": "les habitudes que j'ai volées aux filles toujours parfaites"
+ },
+ "titre": {
+  "en": "habits i stole from girls who always look put together",
+  "fr": "ce que j'ai piqué aux filles toujours impeccables",
+  "de": "was ich mir bei mädels abgeschaut hab, die immer top aussehen",
+  "it": "abitudini che ho rubato alle ragazze sempre impeccabili",
+  "hu": "szokások, amiket a mindig rendezett lányoktól loptam",
+  "ro": "obiceiuri furate de la fetele mereu aranjate",
+  "el": "συνήθειες που έκλεψα από κορίτσια πάντα περιποιημένα"
+ },
+ "legendes": {
+  "en": "small things, every single day 🤍 #wellness #healthyhabits #thatgirl #selfcare #putTogether",
+  "fr": "des petits trucs, chaque jour 🤍 #wellness #healthyhabits #thatgirl #selfcare #putTogether",
+  "de": "kleine dinge, jeden einzelnen tag 🤍 #wellness #healthyhabits #thatgirl #selfcare #putTogether",
+  "it": "piccole cose, ogni singolo giorno 🤍 #wellness #healthyhabits #thatgirl #selfcare #putTogether",
+  "hu": "apróságok, minden egyes nap 🤍 #wellness #healthyhabits #thatgirl #selfcare #putTogether",
+  "ro": "lucruri mici, în fiecare zi 🤍 #wellness #healthyhabits #thatgirl #selfcare #putTogether",
+  "el": "μικρά πράγματα, κάθε μέρα 🤍 #wellness #healthyhabits #thatgirl #selfcare #putTogether"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide, voie 2, rythme 1). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6 (5,7 k ; 4,6 k et 4 k pour ses reprises), sujet : être « put together » au quotidien. 7 slides, Atala en 5e, texte selon placement_atala du 20/11 (un seul argument : quand ralentir ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : intérieur décrit comme encombré et cortisol du soir moins bien redescendu (Saxbe et Repetti, Personality and Social Psychology Bulletin 2010) ; écrire sa liste de tâches du lendemain avant de dormir et endormissement plus rapide qu'en écrivant ce qu'on a fini (Scullin et al., Journal of Experimental Psychology: General 2018). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 3845bb15 (plage au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V3, photo de repas repas-03.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/couverture-e.jpg": "0aa89a19-b61f-43f6-9d81-abd17b63269f",
+  "images/banque/couverture-f.jpg": "2d4703ad-77ca-4cab-8c11-da36963ff1cf",
+  "images/banque/tenue.jpg": "cc76d8b9-7ab4-4877-b61f-cbfe5a696800",
+  "images/banque/gourde.jpg": "3617605c-e4b1-4451-b671-e996f5855896",
+  "images/banque/chambre.jpg": "0b796059-ad91-40fb-8972-83ece7b9d04f",
+  "images/banque/cafe.jpg": "060f9bde-3a6d-4d81-84ee-e3b85a129b9d",
+  "images/banque/liste.jpg": "04454a82-1527-4b47-a7f3-2b6476689df7",
+  "images/banque/repas-03.jpg": "07a50a29-6e2d-4a38-9d9a-d2b3ba447a8f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/couverture-e.jpg",
+    "images/banque/couverture-f.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who always look put together",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "habitudes que j'ai piquées aux filles toujours impeccables",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "was ich mir bei mädels abgeschaut hab, die immer top aussehen",
+    "note": "(die echt wirken)"
+   },
+   "it": {
+    "titre": "abitudini che ho rubato alle ragazze sempre impeccabili",
+    "note": "(funzionano davvero)"
+   },
+   "hu": {
+    "titre": "szokások, amiket a mindig rendezett lányoktól loptam",
+    "note": "(tényleg működnek)"
+   },
+   "ro": {
+    "titre": "obiceiuri furate de la fetele mereu aranjate",
+    "note": "(chiar funcționează)"
+   },
+   "el": {
+    "titre": "συνήθειες που έκλεψα από κορίτσια πάντα περιποιημένα",
+    "note": "(που όντως πιάνουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/tenue.jpg",
+   "en": {
+    "titre": "pick your outfit _the night before_",
+    "intro": "the morning version of you has _zero patience_",
+    "paragraphes": [
+     "one less decision when you wake up, and _no panic_ in front of the mirror",
+     "outfit on the chair, bag by the door, _done_"
+    ],
+    "chute": "that is the _whole secret_"
+   },
+   "fr": {
+    "titre": "choisis ta tenue _la veille_",
+    "intro": "la toi du matin a _zéro patience_",
+    "paragraphes": [
+     "une décision de moins au réveil, et _zéro panique_ devant le miroir",
+     "tenue sur la chaise, sac près de la porte, _fini_"
+    ],
+    "chute": "c'est _tout le secret_"
+   },
+   "de": {
+    "titre": "outfit _am abend vorher_ wählen",
+    "intro": "dein morgen-ich hat _null geduld_",
+    "paragraphes": [
+     "eine entscheidung weniger beim aufwachen und _keine panik_ vorm spiegel",
+     "outfit auf den stuhl, tasche an die tür, _fertig_"
+    ],
+    "chute": "das ist _das ganze geheimnis_"
+   },
+   "it": {
+    "titre": "scegli l'outfit _la sera prima_",
+    "intro": "la te del mattino ha _zero pazienza_",
+    "paragraphes": [
+     "una decisione in meno al risveglio, e _zero panico_ davanti allo specchio",
+     "outfit sulla sedia, borsa alla porta, _fatto_"
+    ],
+    "chute": "è _tutto il segreto_"
+   },
+   "hu": {
+    "titre": "válaszd ki a ruhád _előző este_",
+    "intro": "a reggeli éned _nulla türelemmel_ bír",
+    "paragraphes": [
+     "eggyel kevesebb döntés ébredéskor, és _semmi pánik_ a tükör előtt",
+     "ruha a széken, táska az ajtónál, _kész_"
+    ],
+    "chute": "ez _az egész titok_"
+   },
+   "ro": {
+    "titre": "alege-ți ținuta _de cu seară_",
+    "intro": "tu cea de dimineață ai _zero răbdare_",
+    "paragraphes": [
+     "o decizie în minus la trezire și _zero panică_ în fața oglinzii",
+     "ținuta pe scaun, geanta la ușă, _gata_"
+    ],
+    "chute": "ăsta e _tot secretul_"
+   },
+   "el": {
+    "titre": "διάλεξε ρούχα _από το βράδυ_",
+    "intro": "η πρωινή σου εκδοχή έχει _μηδέν υπομονή_",
+    "paragraphes": [
+     "μια απόφαση λιγότερη στο ξύπνημα και _καθόλου πανικός_ στον καθρέφτη",
+     "ρούχα στην καρέκλα, τσάντα στην πόρτα, _τέλος_"
+    ],
+    "chute": "αυτό είναι _όλο το μυστικό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/gourde.jpg",
+   "en": {
+    "titre": "carry _a water bottle_ everywhere",
+    "intro": "they're never the girl who _forgot to drink_ all day",
+    "paragraphes": [
+     "if it's in your bag, you sip without _even thinking_",
+     "lemon, cucumber, mint. _make it pretty_ and you'll drink more"
+    ],
+    "chute": "a cute bottle is _half the habit_"
+   },
+   "fr": {
+    "titre": "_une gourde_ partout avec toi",
+    "intro": "jamais elles _n'oublient de boire_ de la journée",
+    "paragraphes": [
+     "si elle est dans ton sac, tu bois sans _même y penser_",
+     "citron, concombre, menthe. _fais-la jolie_ et tu boiras plus"
+    ],
+    "chute": "jolie gourde, _moitié de l'habitude_"
+   },
+   "de": {
+    "titre": "_eine trinkflasche_ immer dabei",
+    "intro": "sie sind nie die, die _das trinken vergisst_",
+    "paragraphes": [
+     "ist sie in der tasche, trinkst du _ohne nachzudenken_",
+     "zitrone, gurke, minze. _mach sie hübsch_ und du trinkst mehr"
+    ],
+    "chute": "süße flasche = _die halbe miete_"
+   },
+   "it": {
+    "titre": "_una borraccia_ sempre con te",
+    "intro": "non sono mai quella che _si scorda di bere_ tutto il giorno",
+    "paragraphes": [
+     "se è in borsa, bevi senza _neanche pensarci_",
+     "limone, cetriolo, menta. _rendila carina_ e berrai di più"
+    ],
+    "chute": "borraccia carina = _metà dell'opera_"
+   },
+   "hu": {
+    "titre": "_kulacs_ mindig nálad",
+    "intro": "ők sosem azok, akik _elfelejtenek inni_ egész nap",
+    "paragraphes": [
+     "ha a táskádban van, _gondolkodás nélkül_ kortyolsz",
+     "citrom, uborka, menta. _legyen csinos_, és többet iszol"
+    ],
+    "chute": "egy cuki kulacs _a szokás fele_"
+   },
+   "ro": {
+    "titre": "_o sticlă de apă_ mereu la tine",
+    "intro": "nu sunt niciodată fata care _a uitat să bea_ toată ziua",
+    "paragraphes": [
+     "dacă e în geantă, bei fără _să te gândești_",
+     "lămâie, castravete, mentă. _fă-o drăguță_ și o să bei mai mult"
+    ],
+    "chute": "sticlă drăguță = _jumătate din obicei_"
+   },
+   "el": {
+    "titre": "_ένα μπουκάλι νερό_ παντού",
+    "intro": "δεν είναι ποτέ αυτή που _ξέχασε να πιει_ όλη μέρα",
+    "paragraphes": [
+     "αν είναι στην τσάντα, πίνεις χωρίς _καν να το σκεφτείς_",
+     "λεμόνι, αγγούρι, δυόσμος. _κάν' το όμορφο_ και θα πίνεις πιο πολύ"
+    ],
+    "chute": "όμορφο μπουκάλι = _μισή συνήθεια_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/chambre.jpg",
+   "en": {
+    "titre": "reset your room _every night_",
+    "intro": "a messy room follows you _into your evening_",
+    "paragraphes": [
+     "a study found that women who described their homes as cluttered _stayed more stressed_ in the evening",
+     "make the bed, clothes away, _10 minutes_ max"
+    ],
+    "chute": "calm room, _calm head_"
+   },
+   "fr": {
+    "titre": "range ta chambre _chaque soir_",
+    "intro": "une chambre en bazar te suit _toute la soirée_",
+    "paragraphes": [
+     "selon une étude, les femmes qui trouvaient leur maison encombrée _restaient plus stressées_ le soir",
+     "lit fait, vêtements rangés, _10 minutes_ max"
+    ],
+    "chute": "chambre zen, _tête zen_"
+   },
+   "de": {
+    "titre": "zimmer-reset _jeden abend_",
+    "intro": "chaos im zimmer folgt dir _in den abend_",
+    "paragraphes": [
+     "laut einer studie _blieben frauen abends gestresster_, die ihr zuhause als unordentlich beschrieben",
+     "bett machen, kleidung weg, _10 minuten_ max"
+    ],
+    "chute": "ruhe im zimmer, _ruhe im kopf_"
+   },
+   "it": {
+    "titre": "riordina la camera _ogni sera_",
+    "intro": "il disordine in camera ti segue _fino a sera_",
+    "paragraphes": [
+     "uno studio: le donne che descrivevano la casa come disordinata _restavano più stressate_ la sera",
+     "letto fatto, vestiti via, _10 minuti_ max"
+    ],
+    "chute": "stanza zen, _testa zen_"
+   },
+   "hu": {
+    "titre": "rendezd a szobád _minden este_",
+    "intro": "a rendetlen szoba _az estédbe_ is elkísér",
+    "paragraphes": [
+     "egy kutatásban a nők, akik zsúfoltnak írták le az otthonukat, _este is stresszesebbek maradtak_",
+     "ágyazás, ruhák el, _10 perc_ max"
+    ],
+    "chute": "nyugi szoba, _nyugi fej_"
+   },
+   "ro": {
+    "titre": "fă ordine _în fiecare seară_",
+    "intro": "o cameră dezordonată te urmărește _toată seara_",
+    "paragraphes": [
+     "un studiu a arătat că femeile care își descriau casa ca aglomerată _rămâneau mai stresate_ seara",
+     "patul făcut, hainele la loc, _10 minute_ max"
+    ],
+    "chute": "cameră calmă, _minte calmă_"
+   },
+   "el": {
+    "titre": "συμμάζεμα _κάθε βράδυ_",
+    "intro": "ένα ακατάστατο δωμάτιο σε ακολουθεί _και το βράδυ_",
+    "paragraphes": [
+     "μια έρευνα βρήκε ότι γυναίκες που έβλεπαν το σπίτι τους ακατάστατο _έμεναν πιο αγχωμένες_ το βράδυ",
+     "στρώσε κρεβάτι, ρούχα στη θέση, _10 λεπτά_ max"
+    ],
+    "chute": "ήρεμο δωμάτιο, _ήρεμο μυαλό_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-03.jpg",
+   "en": {
+    "titre": "eat out _without guessing_",
+    "intro": "a dinner out doesn't have to _ruin your week_",
+    "paragraphes": [
+     "i used to guess, then _feel lost_ about what i'd actually eaten",
+     "my tip: i take a photo of my plate with the Calyra app and _see the macros_, no scale needed"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "resto _sans deviner_",
+    "intro": "un resto n'a pas à _ruiner ta semaine_",
+    "paragraphes": [
+     "avant je devinais, puis _je me sentais perdue_ sur ce que j'avais mangé",
+     "mon tip : je prends mon assiette en photo avec l'appli Calyra et _je vois les macros_, sans balance"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "auswärts essen _ohne raten_",
+    "intro": "ein restaurantbesuch _ruiniert nicht deine woche_",
+    "paragraphes": [
+     "früher hab ich geraten und _wusste nie_, was ich wirklich gegessen hatte",
+     "mein tipp: ich fotografiere meinen teller mit der Calyra-App und _sehe die makros_, ganz ohne waage"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "fuori _senza indovinare_",
+    "intro": "una cena fuori non deve _rovinarti la settimana_",
+    "paragraphes": [
+     "tiravo a indovinare e poi _mi sentivo persa_ su cosa avevo mangiato",
+     "il mio consiglio: fotografo il piatto con l'app Calyra e _vedo i macro_, senza bilancia"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "étterem _találgatás nélkül_",
+    "intro": "egy vacsora étteremben nem _teszi tönkre a heted_",
+    "paragraphes": [
+     "régen találgattam, aztán _elveszettnek éreztem magam_, mit is ettem",
+     "a tippem: lefotózom a tányérom a Calyra alkalmazással, és _látom a makrókat_, mérleg nélkül"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "în oraș _fără să ghicești_",
+    "intro": "o cină în oraș nu trebuie să _îți strice săptămâna_",
+    "paragraphes": [
+     "ghiceam, apoi _mă simțeam pierdută_ cu ce mâncasem de fapt",
+     "sfatul meu: fac o poză farfuriei cu aplicația Calyra și _văd macronutrienții_, fără cântar"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "έξω _χωρίς μαντεψιές_",
+    "intro": "ένα δείπνο έξω δεν _σου χαλάει τη βδομάδα_",
+    "paragraphes": [
+     "μάντευα και μετά _ένιωθα χαμένη_ για το τι είχα φάει",
+     "το tip μου: βγάζω φωτό το πιάτο με την εφαρμογή Calyra και _βλέπω τα macros_, χωρίς ζυγαριά"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/cafe.jpg",
+   "cadrage": {
+    "x": 0
+   },
+   "en": {
+    "titre": "drink your coffee _slowly_",
+    "intro": "they never look rushed, because _they aren't_",
+    "paragraphes": [
+     "10 calm minutes before the day _changes the whole morning_",
+     "no phone, no emails. _just the coffee_ and the window"
+    ],
+    "chute": "slow mornings look _so good_ on you"
+   },
+   "fr": {
+    "titre": "bois ton café _lentement_",
+    "intro": "jamais l'air pressées, car _elles ne le sont pas_",
+    "paragraphes": [
+     "10 minutes calmes avant la journée _changent toute la matinée_",
+     "ni téléphone ni mails. _juste le café_ et la fenêtre"
+    ],
+    "chute": "les matins lents te vont _si bien_"
+   },
+   "de": {
+    "titre": "kaffee _langsam_ trinken",
+    "intro": "sie wirken nie gehetzt, weil _sie es nicht sind_",
+    "paragraphes": [
+     "10 ruhige minuten vor dem tag _verändern den ganzen morgen_",
+     "kein handy, keine mails. _nur der kaffee_ und das fenster"
+    ],
+    "chute": "langsame morgen stehen dir _so gut_"
+   },
+   "it": {
+    "titre": "bevi il caffè _con calma_",
+    "intro": "non sembrano mai di corsa, perché _non lo sono_",
+    "paragraphes": [
+     "10 minuti calmi prima del giorno _cambiano tutta la mattina_",
+     "niente telefono, niente mail. _solo il caffè_ e la finestra"
+    ],
+    "chute": "le mattine lente ti stanno _così bene_"
+   },
+   "hu": {
+    "titre": "idd _lassan_ a kávéd",
+    "intro": "sosem tűnnek kapkodónak, mert _nem is azok_",
+    "paragraphes": [
+     "10 nyugodt perc a nap előtt _az egész reggelt megváltoztatja_",
+     "se telefon, se email. _csak a kávé_ és az ablak"
+    ],
+    "chute": "a lassú reggelek _nagyon jól_ állnak"
+   },
+   "ro": {
+    "titre": "bea cafeaua _încet_",
+    "intro": "nu par niciodată grăbite, pentru că _nu sunt_",
+    "paragraphes": [
+     "10 minute de liniște înainte de zi _schimbă toată dimineața_",
+     "fără telefon, fără mailuri. _doar cafeaua_ și fereastra"
+    ],
+    "chute": "diminețile lente îți stau _atât de bine_"
+   },
+   "el": {
+    "titre": "πιες τον καφέ _αργά_",
+    "intro": "δεν δείχνουν ποτέ βιαστικές, γιατί _δεν είναι_",
+    "paragraphes": [
+     "10 ήρεμα λεπτά πριν τη μέρα _αλλάζουν όλο το πρωί_",
+     "χωρίς κινητό, χωρίς mail. _μόνο ο καφές_ και το παράθυρο"
+    ],
+    "chute": "τα αργά πρωινά σου _πάνε τόσο_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/liste.jpg",
+   "en": {
+    "titre": "write tomorrow's _to-do list_",
+    "intro": "your brain stops _replaying it_ in bed",
+    "paragraphes": [
+     "in a study, people who wrote their to-do list before bed _fell asleep faster_ than people who wrote about what they'd finished",
+     "3 lines, _5 minutes_, lights off"
+    ],
+    "chute": "plan it, then _let it go_"
+   },
+   "fr": {
+    "titre": "écris _ta to-do_ de demain",
+    "intro": "ton cerveau arrête de _la ressasser_ au lit",
+    "paragraphes": [
+     "dans une étude, ceux qui écrivaient leur to-do avant de dormir _s'endormaient plus vite_ que ceux qui notaient ce qu'ils avaient fini",
+     "3 lignes, _5 minutes_, on éteint"
+    ],
+    "chute": "planifie, puis _lâche prise_"
+   },
+   "de": {
+    "titre": "die _to-do-liste_ für morgen",
+    "intro": "im bett _kreist sie nicht mehr_ im kopf",
+    "paragraphes": [
+     "in einer studie _schliefen leute schneller ein_, die vor dem schlafen ihre to-dos notierten, als die, die erledigtes aufschrieben",
+     "3 zeilen, _5 minuten_, licht aus"
+    ],
+    "chute": "planen, dann _loslassen_"
+   },
+   "it": {
+    "titre": "scrivi la _to-do list_ di domani",
+    "intro": "il cervello smette di _ripassarla_ a letto",
+    "paragraphes": [
+     "in uno studio, chi scriveva la to-do list prima di dormire _si addormentava prima_ di chi scriveva cosa aveva finito",
+     "3 righe, _5 minuti_, luci spente"
+    ],
+    "chute": "scrivi, poi _lascia andare_"
+   },
+   "hu": {
+    "titre": "írd meg a holnapi _teendőlistát_",
+    "intro": "az agyad nem _pörgeti tovább_ az ágyban",
+    "paragraphes": [
+     "egy kutatásban, akik lefekvés előtt teendőlistát írtak, _gyorsabban elaludtak_, mint akik a már elvégzett dolgokról írtak",
+     "3 sor, _5 perc_, lámpaoltás"
+    ],
+    "chute": "tervezd, aztán _engedd el_"
+   },
+   "ro": {
+    "titre": "scrie _to-do list-ul_ de mâine",
+    "intro": "creierul nu _o mai derulează_ în pat",
+    "paragraphes": [
+     "într-un studiu, cei care își scriau to-do list-ul înainte de somn _adormeau mai repede_ decât cei care scriau ce terminaseră",
+     "3 rânduri, _5 minute_, stingi lumina"
+    ],
+    "chute": "planifică, apoi _lasă-l_"
+   },
+   "el": {
+    "titre": "γράψε το _to-do list_ του αύριο",
+    "intro": "το μυαλό _δεν το ξαναπαίζει_ στο κρεβάτι",
+    "paragraphes": [
+     "σε έρευνα, όσοι έγραφαν to-do list πριν τον ύπνο _αποκοιμιόντουσαν πιο γρήγορα_ από όσους έγραφαν τι είχαν τελειώσει",
+     "3 γραμμές, _5 λεπτά_, φώτα σβηστά"
+    ],
+    "chute": "σχεδίασέ το, μετά _άφησέ το_"
+   }
+  }
+ ],
+ "calyra": "V3"
+}

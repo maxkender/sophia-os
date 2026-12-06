@@ -1,0 +1,59 @@
+// Les polices du compte modèle (@fitgirlglowup), reprises de ses slides
+// (relevé du 01/12), toutes en SIL OFL (polices/OFL*.txt), avec le latin
+// étendu des 7 langues (en, hu, sr latin, it, ro, pt-BR, tr : ő ű ș ț č ć đ ğ ş ı İ ã ç).
+// Enregistrées sous des noms à nous.
+// - ses titres et ses noms d'exercices (« GLUTE MAXIMUS », « HIP THRUST ») :
+//   League Gothic, condensée, épaissie d'un trait au rendu ;
+// - ses mots manuscrits (« properly », « 2 or 3 ») : Great Vibes ;
+// - ses phrases (sa slide d'appli) : Nunito 700, et 600 dans ses cases ;
+// - les libellés de la capture de Calyra : TikTok Sans, proche de la police de l'appli.
+// Ses slides crème (« I want to start training at home », 02/12) :
+// - ses titres et ses noms d'exercices, ronds et très gras : Paytone One (Lilita
+//   One, plus proche encore, n'a ni ő, ű, ș, ț, ğ, ş, č, ć, đ) ;
+// - ses pastilles orange et ses mots en gras : Nunito 800.
+// Ses slides serif (« Want a rounder booty? », 03/12) : Source Serif 4 Black (ses
+// titres), Source Serif 4 Italic 600 (ses sous-titres), Inter 500 à 700 (ses étiquettes
+// espacées, ses noms d'exercices, ses phrases).
+// Ses posts « notes » (« You will NOT get abs until you understand this », 04/12) :
+// DM Sans 400 et 700 (ses notes iPhone, ses planches d'anatomie), TikTok Sans 600
+// (le texte de sa couverture photo).
+
+import { GlobalFonts } from "@napi-rs/canvas";
+import { join } from "node:path";
+
+const DOSSIER = join(import.meta.dirname, "..", "polices");
+
+export const POLICE = {
+  titre: "FG League Gothic",
+  script: "FG Great Vibes",
+  texte: "FG Nunito Bold",
+  texteLeger: "FG Nunito SemiBold",
+  appli: "FG TikTok Sans",
+  appliGras: "FG Nunito Bold",
+  rond: "FG Paytone One",
+  texteNoir: "FG Nunito ExtraBold",
+  serif: "FG Source Serif Black",
+  italique: "FG Source Serif Italic",
+  sans: "FG Inter Medium",
+  sansDemi: "FG Inter SemiBold",
+  sansGras: "FG Inter Bold",
+  notes: "FG DM Sans",
+  notesGras: "FG DM Sans Bold",
+  tiktok: "FG TikTok Sans SemiBold",
+} as const;
+
+GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
+GlobalFonts.registerFromPath(join(DOSSIER, "GreatVibes-400.ttf"), POLICE.script);
+GlobalFonts.registerFromPath(join(DOSSIER, "Nunito-700.ttf"), POLICE.texte);
+GlobalFonts.registerFromPath(join(DOSSIER, "Nunito-600.ttf"), POLICE.texteLeger);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.appli);
+GlobalFonts.registerFromPath(join(DOSSIER, "PaytoneOne-400.ttf"), POLICE.rond);
+GlobalFonts.registerFromPath(join(DOSSIER, "Nunito-800.ttf"), POLICE.texteNoir);
+GlobalFonts.registerFromPath(join(DOSSIER, "SourceSerif4-900.ttf"), POLICE.serif);
+GlobalFonts.registerFromPath(join(DOSSIER, "SourceSerif4-Italic-600.ttf"), POLICE.italique);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-500.ttf"), POLICE.sans);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-600.ttf"), POLICE.sansDemi);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-700.ttf"), POLICE.sansGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-400.ttf"), POLICE.notes);
+GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-700.ttf"), POLICE.notesGras);
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-600.ttf"), POLICE.tiktok);

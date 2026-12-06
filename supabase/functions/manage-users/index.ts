@@ -42,7 +42,10 @@ import { filtrerPoolParApplication } from "../_shared/labels_repli.ts";
 import { choisirLabel, labelsFermesConnus } from "../_shared/choix_label_equilibre.ts";
 import {
   type ApplicationCandidate,
+  candidatsAllumes,
   classerApplications,
+  type EtatApplication,
+  gelOuvert,
   lireCibleApplications,
   type MarcheApplications,
   partsPourApplication,
@@ -436,11 +439,14 @@ async function gererRequete(request: Request): Promise<Response> {
         // historique ; ce sont les LABELS et `parts_applications` qui disent
         // ce que le compte promeut. Seule la File et le pool de labels
         // suivent l'application choisie.
+        //
+        // Vaut aussi pour une recrue du site (hub-posteurs) depuis le 19/11 :
+        // le site n'envoie plus d'application, son corps est celui d'un
+        // recruteur qui n'a rien coché.
         const auto = await choisirApplicationPourCompte(supabase, {
           langue,
           pays: paysSaisi(body),
           defaut: application,
-          horsMoteur: vientDuGuichet(acces, body),
         });
         const prep = await preparerFileEtPersona(
           supabase,
@@ -499,50 +505,13 @@ async function gererRequete(request: Request): Promise<Response> {
       return json({ error: detail || `Création refusée pour ${email}` }, 400);
     }
 
-    if (data.user) {
-      await supabase
-        .from("profiles")
-        .update({
-          prenom,
-          nom: nom || null,
-          is_active: true,
-          // 9/11 (Max) : 12345678 pour l'instant, pas de changement obligatoire.
-          must_change_password: false,
-          ...lectureContact.contact,
-          // 31/10 : relié au contrat tout de suite (plus d'attente de contrats_relier).
-          ...(contratId ? { upwork_contract_id: contratId } : {}),
-        })
-        .eq("id", data.user.id);
-      await libererContrat(data.user.id);
-
-      if (roleVoulu === "hiring_manager") {
-        await supabase.from("user_roles").delete().eq("user_id", data.user.id);
-        await supabase.from("user_roles").insert({ user_id: data.user.id, role: "hiring_manager" });
-        const ensemble = [
-          ...new Set(languesRecues.length > 0 ? languesRecues : (langue ? [langue] : [])),
-        ];
-        const patchHm: Record<string, unknown> = {};
-        if (ensemble.length > 0) {
-          patchHm.nationalite = ensemble[0];
-          patchHm.langues = ensemble;
-        }
-        const rattachement = rattachementNouvelHm(
-          acces.role,
-          acces.userId,
-          await managerDe(supabase, acces),
-        );
-        if (rattachement !== undefined) patchHm.manager_id = rattachement;
-        if (Object.keys(patchHm).length > 0) {
-          await supabase.from("profiles").update(patchHm).eq("id", data.user.id);
-        }
-      } else if (estRoleManager(acces.role) && acces.userId !== "cron") {
-        await supabase
-          .from("profiles")
-          .update({ manager_id: acces.userId })
-          .eq("id", data.user.id);
-      }
-    }
-
+    // 24/11 : tout ou rien. Du 23/11 au 24/11, l'étape identité plantait APRÈS createUser : la réponse était
+    // un 500, le login et le compte restaient, et l'appelant (hub-posteurs) recréait un posteur complet à chaque
+    // essai : 417 coquilles vides pour 32 recrues (0851). Désormais, une erreur après createUser annule ce que
+    // CETTE requête vient de créer (le login qu'elle a créé, rien d'autre), rend l'entrée de File et libère le
+    // contrat : un 500 avec `annule` veut dire « rien n'a été créé », et l'appelant peut réessayer sans risque.
+    // `fileARendre` : l'entrée de File est-elle encore à rendre si on annule (preparerCompte la rend lui-même
+    // quand son insert échoue, la branche « ni perso ni CM » plus bas aussi).
     let compte: {
       id: string;
       type_compte?: string;
@@ -551,56 +520,118 @@ async function gererRequete(request: Request): Promise<Response> {
       labelId: string | null;
       ugc: boolean;
     } | null = null;
-    if (data.user && creerPerso) {
-      const postsParJour = normaliserPostsParJour(body.posts_par_jour);
-      compte = {
-        ...(await preparerCompte(
-          supabase,
-          data.user.id,
-          langue,
-          referenceId,
-          fileItem,
-          postsParJour,
-          personaUgc,
-          fileItemQueue,
-          { application, partsApplications, pays: paysSaisi(body) },
-        )),
-        type_compte: "perso",
-      };
-      if (compte.id) await ajouterLangueProfil(supabase, data.user.id, langue);
-      const handlePerso = String(body.handle_tiktok ?? "").trim().replace(/^@+/, "");
-      if (compte.id && handlePerso) {
-        await supabase.from("comptes").update({ handle_tiktok: handlePerso }).eq("id", compte.id);
-      }
-    } else if (data.user && creerCm) {
-      const cm = await creerCompteCmPourPoster(supabase, acces, data.user.id, langue, body);
-      if (!cm.ok) return cm;
-      try {
-        const payload = await cm.clone().json() as { compteId?: string };
-        compte = {
-          id: payload.compteId ?? "",
-          type_compte: "cm",
-          reference: null,
-          persona: false,
-          labelId: null,
-          ugc: false,
-        };
-      } catch {
-        compte = {
-          id: "",
-          type_compte: "cm",
-          reference: null,
-          persona: false,
-          labelId: null,
-          ugc: false,
-        };
-      }
-    } else if (fileItemQueue) {
-      await unshiftLabelFile(supabase, fileItemQueue);
-    }
+    let fileARendre = Boolean(fileItemQueue);
+    try {
+      if (data.user) {
+        await supabase
+          .from("profiles")
+          .update({
+            prenom,
+            nom: nom || null,
+            is_active: true,
+            // 9/11 (Max) : 12345678 pour l'instant, pas de changement obligatoire.
+            must_change_password: false,
+            ...lectureContact.contact,
+            // 31/10 : relié au contrat tout de suite (plus d'attente de contrats_relier).
+            ...(contratId ? { upwork_contract_id: contratId } : {}),
+          })
+          .eq("id", data.user.id);
+        await libererContrat(data.user.id);
 
-    if (roleVoulu === "poster" && langue) {
-      await etendreLanguesManager(supabase, acces, langue);
+        if (roleVoulu === "hiring_manager") {
+          await supabase.from("user_roles").delete().eq("user_id", data.user.id);
+          await supabase.from("user_roles").insert({ user_id: data.user.id, role: "hiring_manager" });
+          const ensemble = [
+            ...new Set(languesRecues.length > 0 ? languesRecues : (langue ? [langue] : [])),
+          ];
+          const patchHm: Record<string, unknown> = {};
+          if (ensemble.length > 0) {
+            patchHm.nationalite = ensemble[0];
+            patchHm.langues = ensemble;
+          }
+          const rattachement = rattachementNouvelHm(
+            acces.role,
+            acces.userId,
+            await managerDe(supabase, acces),
+          );
+          if (rattachement !== undefined) patchHm.manager_id = rattachement;
+          if (Object.keys(patchHm).length > 0) {
+            await supabase.from("profiles").update(patchHm).eq("id", data.user.id);
+          }
+        } else if (estRoleManager(acces.role) && acces.userId !== "cron") {
+          await supabase
+            .from("profiles")
+            .update({ manager_id: acces.userId })
+            .eq("id", data.user.id);
+        }
+      }
+
+      if (data.user && creerPerso) {
+        const postsParJour = normaliserPostsParJour(body.posts_par_jour);
+        compte = {
+          ...(await preparerCompte(
+            supabase,
+            data.user.id,
+            langue,
+            referenceId,
+            fileItem,
+            postsParJour,
+            personaUgc,
+            fileItemQueue,
+            { application, partsApplications, pays: paysSaisi(body) },
+          )),
+          type_compte: "perso",
+        };
+        if (!compte.id) fileARendre = false;
+        if (compte.id) await ajouterLangueProfil(supabase, data.user.id, langue);
+        const handlePerso = String(body.handle_tiktok ?? "").trim().replace(/^@+/, "");
+        if (compte.id && handlePerso) {
+          await supabase.from("comptes").update({ handle_tiktok: handlePerso }).eq("id", compte.id);
+        }
+      } else if (data.user && creerCm) {
+        const cm = await creerCompteCmPourPoster(supabase, acces, data.user.id, langue, body);
+        if (!cm.ok) {
+          // Même règle : le login que cette requête vient de créer ne reste pas sans son compte.
+          const annule = await annulerCreation(supabase, data.user.id);
+          await libererContrat(null);
+          console.error(`[manage-users] create : compte CM refusé (${email}), création annulée (${annule})`);
+          return cm;
+        }
+        try {
+          const payload = await cm.clone().json() as { compteId?: string };
+          compte = {
+            id: payload.compteId ?? "",
+            type_compte: "cm",
+            reference: null,
+            persona: false,
+            labelId: null,
+            ugc: false,
+          };
+        } catch {
+          compte = {
+            id: "",
+            type_compte: "cm",
+            reference: null,
+            persona: false,
+            labelId: null,
+            ugc: false,
+          };
+        }
+      } else if (fileItemQueue) {
+        fileARendre = false;
+        await unshiftLabelFile(supabase, fileItemQueue);
+      }
+
+      if (roleVoulu === "poster" && langue) {
+        await etendreLanguesManager(supabase, acces, langue);
+      }
+    } catch (e) {
+      const cause = messageErreur(e);
+      const annule = data.user ? await annulerCreation(supabase, data.user.id) : "rien_cree";
+      await libererContrat(null);
+      if (fileItemQueue && fileARendre) await unshiftLabelFile(supabase, fileItemQueue);
+      console.error(`[manage-users] create : erreur après createUser (${email}), création annulée (${annule}) : ${cause}`);
+      return json({ error: `creation_annulee : ${cause}`, annule }, 500);
     }
 
     return json({
@@ -994,15 +1025,11 @@ async function creerComptePersoPourPoster(
     personaUgc = res.personaUgc;
     partsApplications = res.parts;
   } else {
-    // Même greffe que dans `create`. Le guichet du site ne passe jamais par
-    // ici (il appelle l'action `create`), d'où `horsMoteur: false` : un
-    // second compte ajouté à un poster du site est une décision de l'OS, pas
-    // du site, et le moteur a le droit de la prendre.
+    // Même greffe que dans `create` : le moteur choisit l'application.
     const auto = await choisirApplicationPourCompte(supabase, {
       langue,
       pays,
       defaut: application ?? await applicationSophia(supabase),
-      horsMoteur: false,
     });
     const prep = await preparerFileEtPersona(supabase, langue, auto.application, pays);
     if (!prep.ok) return json({ error: prep.error }, 409);
@@ -1346,27 +1373,6 @@ async function managerDe(
   return (data?.manager_id as string | null) ?? null;
 }
 
-/**
- * Consomme la file admin (langue > générale) + persona UGC si besoin.
- * `fileItemQueue` = entrée exacte à remettre dans LA MÊME file en cas d'échec.
- */
-/**
- * La recrue vient-elle du guichet du site ?
- *
- * Le site choisit l'application de ses candidats, candidat par candidat
- * (décision du 18/10), et le moteur doit lui laisser la main. On ne peut PAS
- * le déduire de l'absence de `parts_applications` : `partsPourApplications`
- * rend `null` quand le site demande Sophia seule, et le corps est alors
- * identique à celui d'un recruteur qui n'a rien coché. D'où le marqueur
- * explicite posé par hub-posteurs.
- *
- * `userId === "cron"` seul ne suffit pas non plus : il est partagé avec
- * pg_cron. Il faut les deux.
- */
-function vientDuGuichet(acces: { userId: string }, body: Record<string, unknown>): boolean {
-  return acces.userId === "cron" && String(body?.source ?? "") === "hub-posteurs";
-}
-
 /** `reglages.choix_application_auto` : l'interrupteur de la bascule. */
 const CLE_CHOIX_APPLICATION_AUTO = "choix_application_auto";
 /** `reglages.repartition_applications` : la cible posée par les admins. */
@@ -1418,6 +1424,30 @@ async function statsChoixApplication(
 }
 
 /**
+ * 26/11 : l'état des applications (allumée, gel ouvert), pour sauter une application gelée ou coupée
+ * (`candidatsAllumes`). Une lecture ratée lève : l'appelant rend alors l'application par défaut.
+ */
+async function etatsApplications(supabase: Supabase): Promise<EtatApplication[]> {
+  const [apps, gels] = await Promise.all([
+    supabase.from("applications").select("id, actif"),
+    // Un journal court (un gel par lancement gelé) : lu en entier, le tri des gels ouverts se fait ici.
+    supabase.from("applications_gels").select("application_id, debut, fin"),
+  ]);
+  if (apps.error) throw new Error(`applications : ${apps.error.message}`);
+  if (gels.error) throw new Error(`applications_gels : ${gels.error.message}`);
+  const gelees = new Set(
+    ((gels.data ?? []) as { application_id: string; debut: string | null; fin: string | null }[])
+      .filter((g) => gelOuvert(g, new Date()))
+      .map((g) => g.application_id),
+  );
+  return ((apps.data ?? []) as { id: string; actif: boolean | null }[]).map((a) => ({
+    id: a.id,
+    actif: a.actif === true,
+    gelee: gelees.has(a.id),
+  }));
+}
+
+/**
  * La File de cette application a-t-elle une entrée utilisable pour ce marché ?
  *
  * LECTURE SEULE, et c'est tout l'intérêt : `popLabelFile` consomme, lui. On ne
@@ -1447,16 +1477,20 @@ function fileAUneEntree(
 /**
  * L'application du nouveau compte, choisie par le moteur.
  *
- * TROIS RAISONS DE NE RIEN CHOISIR, et toutes rendent l'application par
+ * DEUX RAISONS DE NE RIEN CHOISIR, et toutes rendent l'application par
  * défaut (Sophia), c'est-à-dire le comportement d'avant la bascule :
  *
- *  1. `horsMoteur` : la recrue vient du site, qui a déjà choisi pour elle ;
- *  2. l'interrupteur est éteint ;
- *  3. aucune cible n'est posée. `lireCibleApplications` retombe alors sur des
+ *  1. l'interrupteur est éteint ;
+ *  2. aucune cible n'est posée. `lireCibleApplications` retombe alors sur des
  *     parts ÉGALES avec `source: "defaut"`, ce qui est un choix de PLAYGROUND
  *     destiné à montrer le manque à l'écran. Appliqué ici, il enverrait un
  *     compte sur trois vers Micabo dès la première création. Le moteur
  *     s'abstient donc tant que personne n'a décidé.
+ *
+ * LES RECRUES DU SITE Y PASSENT AUSSI (19/11). Jusque-là le site choisissait
+ * l'application de ses candidats et un marqueur (`source: "hub-posteurs"`)
+ * faisait sauter cette fonction : il demandait toujours Sophia, donc une
+ * recrue sur trois échappait à la cible. Le marqueur n'existe plus.
  *
  * ET LA FILE PASSE AVANT. Si une application a une entrée utilisable dans sa
  * File pour ce marché, c'est elle qui prend le compte, même si Sainte-Laguë
@@ -1472,19 +1506,22 @@ async function choisirApplicationPourCompte(
     langue: string;
     pays: string | null;
     defaut: ApplicationRow;
-    horsMoteur: boolean;
   },
 ): Promise<{ application: ApplicationRow; parts: PartsApplications | null }> {
   const rien = { application: args.defaut, parts: null };
-  if (args.horsMoteur) return rien;
 
   try {
     if (!(await choixApplicationAutoActif(supabase))) return rien;
 
-    const candidats = await statsChoixApplication(supabase, {
-      langue: args.langue,
-      pays: args.pays,
-    });
+    // 26/11 (Max) : jamais une application gelée ou coupée (même définition que le contrôle du lundi, 0859) :
+    // ses parts vont aux autres applications du marché, et elle reprend les siennes dès qu'elle est rallumée.
+    const candidats = candidatsAllumes(
+      await statsChoixApplication(supabase, {
+        langue: args.langue,
+        pays: args.pays,
+      }),
+      await etatsApplications(supabase),
+    );
     if (candidats.length === 0) return rien;
 
     const cible = lireCibleApplications(
@@ -1552,6 +1589,10 @@ async function choisirApplicationPourCompte(
   }
 }
 
+/**
+ * Consomme la file admin (langue > générale) + persona UGC si besoin.
+ * `fileItemQueue` = entrée exacte à remettre dans LA MÊME file en cas d'échec.
+ */
 async function preparerFileEtPersona(
   supabase: Supabase,
   langue: string,
@@ -2018,6 +2059,24 @@ function normaliserPostsParJour(n: unknown): number {
   return Math.min(3, Math.max(1, Math.round(v)));
 }
 
+/**
+ * 24/11 : annule une création qui a échoué en route (voir `create`). Ne touche QUE le login que la requête en
+ * cours vient de créer avec createUser : sa suppression emporte le profil, ses rôles et ses comptes (clés
+ * étrangères en cascade). Si la suppression est refusée (une ligne qui la bloque), le profil et ses comptes sont
+ * désactivés : un posteur inactif n'est compté nulle part (répartition, labels, accueils).
+ */
+async function annulerCreation(
+  supabase: Supabase,
+  userId: string,
+): Promise<"supprime" | "desactive" | "echec"> {
+  const { error } = await supabase.auth.admin.deleteUser(userId);
+  if (!error) return "supprime";
+  console.error(`[manage-users] annulerCreation ${userId} : suppression refusée (${error.message}), désactivation`);
+  const comptes = await supabase.from("comptes").update({ is_active: false }).eq("poster_id", userId);
+  const profil = await supabase.from("profiles").update({ is_active: false }).eq("id", userId);
+  return comptes.error || profil.error ? "echec" : "desactive";
+}
+
 async function preparerCompte(
   supabase: Supabase,
   posterId: string,
@@ -2159,12 +2218,17 @@ async function referenceLibre(
   const { data: refs } = await q;
   if (!refs || refs.length === 0) return null;
 
-  const { data: comptes } = await supabase
-    .from("comptes")
-    .select("compte_reference_id")
-    .eq("langue", langue)
-    .not("compte_reference_id", "is", null);
-  const prisDansCetteLangue = new Set((comptes ?? []).map((c) => c.compte_reference_id));
+  // 24/11 : lu par pages (keyset sur id) : une langue peut dépasser le plafond de 1000 lignes.
+  const comptes = await lireTout<{ id: string; compte_reference_id: string | null }>(
+    `références prises (${langue})`,
+    (curseur, taille) => {
+      let q = supabase.from("comptes").select("id, compte_reference_id").eq("langue", langue).not("compte_reference_id", "is", null);
+      if (curseur) q = q.gt("id", curseur.id);
+      return q.order("id", { ascending: true }).limit(taille);
+    },
+    { ancre: (c) => c.id },
+  );
+  const prisDansCetteLangue = new Set(comptes.map((c) => c.compte_reference_id));
 
   const libres = refs.filter((r) => !prisDansCetteLangue.has(r.id));
   if (libres.length === 0) return null;

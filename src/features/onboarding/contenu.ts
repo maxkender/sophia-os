@@ -11,6 +11,12 @@
  *
  * Les comptes UGC vidéo (pod 3) ne passent PAS par ici : ils gardent leur
  * pop-up d'étapes, inchangée (voir `OnboardingPopup`).
+ *
+ * L'accueil est le même pour toutes les applications. Une seule chose suit le
+ * compte (19/11) : la niche du warm-up, nommée d'après son label
+ * (`ContexteAccueil.niche`, règle dans `moteur/themeLabel.ts`, lue par
+ * `maNiche.ts`). L'étape 4 du dashboard et la checklist du 1er post la
+ * nomment de la même façon.
  */
 
 /** Lien d'intégration de la démo Loom (« How to Post TikTok Slide Shows »). */
@@ -47,12 +53,23 @@ export const LIEN_GUIDE = "https://star-water-a0e.notion.site/Vik-Studios-TikTok
  * Plus jamais #questions, #ruul-questions, « DM Lucia », « ask all your questions in a channel ».
  */
 export const SALON_POSTING_HELP = "#posting-help";
-export const SALON_RUUL = "#ruul-posters";
+/**
+ * 03/12 (Max, option A) : les posteurs US payés par Ruul ont leur propre petit salon, #us-payments (nouveau) ;
+ * l'ancien #ruul-posters devient #mellow-posters, le salon des posteurs payés par MELLOW (tous sauf les US).
+ * Un seul endroit à changer si un nom bouge (côté serveur : _shared/salons_slack.ts).
+ */
+export const SALON_RUUL = "#us-payments";
+export const SALON_MELLOW = "#mellow-posters";
 export const SALON_UPWORK = "#upwork-posters";
+/** Le salon de la plateforme de paie : Mellow, Ruul (US) ou Upwork. */
+export type PlateformeSalon = "ruul" | "mellow" | "upwork";
+export function salonPlateforme(p: PlateformeSalon): string {
+  return p === "mellow" ? SALON_MELLOW : p === "ruul" ? SALON_RUUL : SALON_UPWORK;
+}
 export const REGLE_HELP =
   "**Any question or problem?** Click **Help** on your dashboard. You get an answer right away, and if needed it goes to our team.";
-export const regleSlack = (ruul: boolean) =>
-  `**Slack**, in the right channel: **${SALON_POSTING_HELP}** for problems with your posts, **${ruul ? SALON_RUUL : SALON_UPWORK}** for your platform. Please make sure you join Slack.`;
+export const regleSlack = (ruul: boolean, mellow = false) =>
+  `**Slack**, in the right channel: **${SALON_POSTING_HELP}** for problems with your posts, **${salonPlateforme(mellow ? "mellow" : ruul ? "ruul" : "upwork")}** for your platform. Please make sure you join Slack.`;
 export const REGLE_ARGENT =
   "**Money**: ask **Help** first (it goes to our team if needed). If there is really a problem, DM **Maximilien Kender** on Slack, only if truly needed.";
 /** La règle n° 3 en texte simple (pages sans gras). */
@@ -61,6 +78,8 @@ export const QUESTIONS_PAIE =
 
 /** Le salon Slack de la plateforme d'un posteur Ruul (rejoindre Slack). */
 export const SALON_COHORTE_RUUL = SALON_RUUL;
+/** 03/12 : le même, pour un posteur payé par Mellow. */
+export const SALON_COHORTE_MELLOW = SALON_MELLOW;
 
 import type { EtatMico } from "./Mico";
 
@@ -97,8 +116,8 @@ export interface Ecran {
   attente: number;
 }
 
-/** Écran « Slack » (2/11) : la règle unique des questions, pour Ruul et Upwork. */
-export function ecranSlack(ruul: boolean): Ecran {
+/** Écran « Slack » (2/11) : la règle unique des questions, pour Ruul, Mellow (03/12) et Upwork. */
+export function ecranSlack(ruul: boolean, mellow = false): Ecran {
   return {
     cle: "slack",
     titre: "Questions & Slack",
@@ -106,7 +125,7 @@ export function ecranSlack(ruul: boolean): Ecran {
     attente: ATTENTE_TEXTE_S,
     blocs: [
       { type: "titre", texte: "1. A QUESTION OR A PROBLEM? CLICK HELP." },
-      { type: "liste", items: [REGLE_HELP, regleSlack(ruul), REGLE_ARGENT] },
+      { type: "liste", items: [REGLE_HELP, regleSlack(ruul, mellow), REGLE_ARGENT] },
       { type: "rejoindreSlack" },
       { type: "alerte", ton: "orange", items: ["**Please make sure you join Slack**, with your **full name**."] },
     ],
@@ -141,6 +160,10 @@ export interface PremiereSemaine {
   /** Le montant de SA semaine (sa zone), en dollars : seulement sur son propre dashboard. */
   montantSemaine?: number | null;
   ruul?: boolean;
+  /** 03/12 : payé par Mellow (cohorte du site hors US) : les étapes de paie version Mellow. */
+  mellow?: boolean;
+  /** 19/11 : la niche du label de son compte (« running », « study »…) ; inconnue : « your niche », sans la nommer. */
+  niche?: string | null;
 }
 
 /**
@@ -150,6 +173,7 @@ export interface PremiereSemaine {
  */
 export function ecranCompte(handle: string | null, premierPost: string | null, o: Omit<PremiereSemaine, "handle" | "premierPost"> = {}): Ecran {
   const arobase = handle ? `@${handle.replace(/^@/, "")}` : null;
+  const niche = (o.niche ?? "").trim() || null;
   const etapes: { quand: string; titre: string; texte?: string }[] = [
     { quand: "Done", titre: "Log in", texte: "You're in: your dashboard has everything you need." },
     {
@@ -166,14 +190,23 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
       quand: "Before Sunday midnight",
       titre: "Start warmup + follow 5 accounts",
       texte:
-        "Press **“Start warmup”** on your dashboard, then follow **5 accounts** in your niche. Until your first post, use TikTok every day and **do not post anything**.",
+        `Press **“Start warmup”** on your dashboard, then follow **5 accounts** in your niche${niche ? ` (**${niche}**)` : ""}. Until your first post, use TikTok every day and **do not post anything**.`,
     },
   ];
-  if (o.ruul) {
+  if (o.ruul && o.mellow) {
+    // 03/12 (Max) : payé par Mellow : l'invitation arrive par email de Mellow ; à faire avant la première paie.
     etapes.push({
-      quand: "Before Sunday midnight",
+      quand: "Before your first pay",
+      titre: "Prepare your Mellow account",
+      texte: "The **invitation email from Mellow** → create your account from its link, with that same email (don't sign up on my.mellow.io on your own) → complete your profile and confirm the SMS code (ID check only if your country requires it) → add your Visa or Mastercard. Mellow often refuses Outlook / Hotmail addresses: if your invitation went to one, send us another address in Help. You can do it later: it's not required to start.",
+    });
+  } else if (o.ruul) {
+    // 26/11 (Max) : textes seulement. Ruul n'envoie plus d'invitation (lien personnel par email et sur le dashboard),
+    // l'OS voit seul quand c'est prêt (plus de « It's done »), et Ruul peut attendre la première paie.
+    etapes.push({
+      quand: "Before your first pay",
       titre: "Prepare your Ruul account",
-      texte: "Invitation email from Ruul → verify your ID → add your bank account → click **It's done** on your dashboard.",
+      texte: "Your **personal Ruul link** (by email and on your dashboard) → create your account → verify your ID → add your bank account. You can do it later: it's not required to start.",
     });
   }
   etapes.push({
@@ -183,11 +216,22 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
   });
   const jourPaie = o.premierPaiement ?? null;
   etapes.push(
-    o.ruul
+    o.ruul && o.mellow
       ? {
+        // 03/12 (Max) : Mellow paie chaque lundi, sans minimum : le lundi après la première semaine de posts.
         quand: jourPaie ?? "The Monday after your first week",
-        titre: `Your first payment: ${jourPaie ?? "the Monday after your first week"}${o.montantSemaine ? `, ${o.montantSemaine} $ for your first week` : ""}`,
-        texte: "Through Ruul, for your first week of posts (Monday → Sunday). Nothing to submit.",
+        titre: `Your first payment${o.montantSemaine ? `: ${o.montantSemaine} $ per validated week` : ""}`,
+        texte: "Through Mellow, for your first week of posts (Monday → Sunday). Then every Monday, for the week before. Nothing to submit.",
+      }
+      : o.ruul
+      ? {
+        // 02/12 (Max) : Ruul impose 50 € au moins par paiement : le 1er paiement vient dès que les semaines validées
+        // atteignent ce minimum (au plus tôt le lundi après la 1re semaine). Textes seulement.
+        quand: jourPaie ? `${jourPaie} at the earliest` : "Once your validated weeks reach the minimum",
+        titre: `Your first payment${o.montantSemaine ? `: ${o.montantSemaine} $ per validated week` : ""}`,
+        texte: "Through Ruul. Your weekly rate doesn't change, but our payment provider requires a minimum of 50 € per payment: " +
+          "you're paid as soon as your validated weeks add up to it, so every few weeks. Your dashboard shows your next payment " +
+          "date and amount. With a 2nd account, you are paid more often. Nothing to submit.",
       }
       : {
         quand: jourPaie ?? "The Monday after your first week",
@@ -209,10 +253,56 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
         ton: "rouge",
         titre: "The warm-up, every day until your first posts",
         items: [
-          "Scroll **at least 10 minutes** of videos **in the niche you will post in**.",
+          `Scroll **at least 10 minutes** of videos **in the niche you will post in**${niche ? `: **${niche}**` : ""}.`,
           "**Follow at least 5 people**, like and comment.",
           "**Do not post anything yet.**",
         ],
+      },
+    ],
+  };
+}
+
+/**
+ * Écran « Your warm-up » (19/11) : la niche est nommée quand on connaît le
+ * label du compte, pour qu'un compte de running ne s'échauffe pas sur de la
+ * culture générale. Inconnue (aperçu admin, label illisible) : « your niche ».
+ */
+export function ecranWarmup(niche: string | null | undefined): Ecran {
+  const nommee = (niche ?? "").trim() || null;
+  return {
+    cle: "warmup",
+    titre: "Your warm-up: do it now",
+    mico: "surprise",
+    attente: ATTENTE_WARMUP_S,
+    blocs: [
+      {
+        type: "alerte",
+        ton: "vif",
+        titre: "VERY IMPORTANT: WARM UP YOUR ACCOUNT BEFORE YOU START POSTING!!!",
+        items: [
+          nommee
+            ? `**At least 10 minutes** of scrolling, in your niche: **${nommee}**.`
+            : "**At least 10 minutes** of scrolling, in your niche.",
+          "**Follow at least 5 people.**",
+          "**If you do not do it, you will not be paid.**",
+        ],
+      },
+      {
+        type: "p",
+        texte:
+          "**Do it as soon as possible**: today, right after creating your account. Then keep using TikTok like this **every day** until your first posts.",
+      },
+      {
+        type: "p",
+        texte: "You **start posting next Monday**, with your cohort. Your date is on your dashboard.",
+      },
+      { type: "titre", texte: "Watch: the warm-up, step by step" },
+      {
+        type: "video",
+        src: VIDEO_WARMUP,
+        image: VIDEO_WARMUP_IMAGE,
+        titre: "The warm-up, step by step",
+        fichier: true,
       },
     ],
   };
@@ -339,41 +429,7 @@ export const ECRANS: Ecran[] = [
       },
     ],
   },
-  {
-    cle: "warmup",
-    titre: "Your warm-up: do it now",
-    mico: "surprise",
-    attente: ATTENTE_WARMUP_S,
-    blocs: [
-      {
-        type: "alerte",
-        ton: "vif",
-        titre: "VERY IMPORTANT: WARM UP YOUR ACCOUNT BEFORE YOU START POSTING!!!",
-        items: [
-          "**At least 10 minutes** of scrolling, in your niche.",
-          "**Follow at least 5 people.**",
-          "**If you do not do it, you will not be paid.**",
-        ],
-      },
-      {
-        type: "p",
-        texte:
-          "**Do it as soon as possible**: today, right after creating your account. Then keep using TikTok like this **every day** until your first posts.",
-      },
-      {
-        type: "p",
-        texte: "You **start posting next Monday**, with your cohort. Your date is on your dashboard.",
-      },
-      { type: "titre", texte: "Watch: the warm-up, step by step" },
-      {
-        type: "video",
-        src: VIDEO_WARMUP,
-        image: VIDEO_WARMUP_IMAGE,
-        titre: "The warm-up, step by step",
-        fichier: true,
-      },
-    ],
-  },
+  ecranWarmup(null),
   {
     cle: "sans-warmup",
     titre: "No warm-up = no pay",
@@ -511,7 +567,7 @@ export const QUESTIONS: Question[] = [
 
 /**
  * Ce que l'accueil sait du créateur. Les posters venus du site (Sophia Culture
- * Hub) forment la « cohorte Ruul » : pas de HM, payés chaque semaine par Ruul,
+ * Hub) forment la « cohorte Ruul » : pas de HM, payés par Ruul (02/12 : toutes les N semaines, minimum de 50 €),
  * suivis dans un salon Slack à part. Leur accueil diffère sur deux écrans.
  */
 export interface ContexteAccueil {
@@ -528,6 +584,10 @@ export interface ContexteAccueil {
   /** 13/11 : le jour du 1er paiement et le montant de SA semaine (Ruul). */
   premierPaiement?: string | null;
   montantSemaine?: number | null;
+  /** 19/11 : la niche du label de son compte, nommée sur les écrans du warm-up. */
+  niche?: string | null;
+  /** 03/12 : son canal de paie (profiles.canal_paie) ; « mellow » : les écrans de paie version Mellow. */
+  paie?: "upwork" | "ruul" | "mellow" | null;
 }
 
 function ecransCohorteRuul(emailRuul: string | null): Record<string, Ecran> {
@@ -540,25 +600,79 @@ function ecransCohorteRuul(emailRuul: string | null): Record<string, Ecran> {
       attente: ATTENTE_TEXTE_S,
       blocs: [
         {
+          // 26/11 (Max, « cohérent avec Ruul ») : un seul paragraphe sur la paie (avant : « paid every Monday » deux
+          // fois), puis le nouveau parcours Ruul : plus d'invitation de Ruul, le lien personnel (API Ruul) par email,
+          // sur le dashboard et sur la page Join ; l'OS voit seul quand c'est prêt (le bouton « It's done » n'existe
+          // plus avec la lecture de l'API) ; Ruul peut attendre la première paie. Textes seulement.
           type: "p",
           texte:
-            "You are paid **every week** through **Ruul**, our payment partner. **Nothing to submit**: every Monday, we pay you for the week of posts that just ended (Monday → Sunday).",
+            // 02/12 (Max) : plus « every Monday » : Ruul impose 50 € au moins par paiement.
+            "You are paid through **Ruul**, our payment partner. **Your weekly rate doesn't change.** Because our payment provider requires a **minimum of 50 € per payment**, you are paid **every few weeks**: as soon as your validated weeks add up to the minimum. **Your dashboard shows your next payment date and amount.** With a 2nd account, you are paid more often. **Nothing to submit.** Because of bank validation, the money usually reaches your account **1 to 2 business days** after a payment is sent. **Ruul fees are paid by Vik Studios**: you receive the full amount, nothing is deducted.",
         },
-        { type: "titre", texte: "Before your first Monday" },
+        { type: "titre", texte: "Set up Ruul (you can do it later, before your first pay)" },
         {
           type: "etapes",
           items: [
-            `Within 24 hours you'll receive an **invitation email from Ruul**. Create your account **FROM that email**, with this address: **${emailRuul ?? "the email address you applied with"}**.`,
-            "Verify your **ID** (ID and selfie, about 10 minutes).",
+            "Open your **personal Ruul link**: we send it to you by email, and it's also on your dashboard and on your Join page (button **Open my Ruul setup**).",
+            `Create your account with this address: **${emailRuul ?? "the email address you applied with"}**.`,
+            "Verify your **identity** (ID and selfie, about 10 minutes).",
             "Add your **bank account**.",
-            "Then click **It's done** on your dashboard.",
           ],
         },
+        { type: "p", texte: "That's it: we see on our side when your Ruul account is ready, nothing else to click." },
         {
           type: "alerte",
           ton: "orange",
           titre: "Same email address",
           items: ["If you create your Ruul account with another email address, **we cannot pay you**."],
+        },
+        { type: "alerte", ton: "orange", items: [REGLE_ARGENT] },
+        { type: "identite" },
+      ],
+    },
+  };
+}
+
+/**
+ * 03/12 (Max) : la cohorte du site payée par MELLOW (tous sauf les US, qui restent sur Ruul) : le même écran
+ * « Payments », version Mellow (chaque lundi, sans frais de retrait ; l'invitation arrive par email de Mellow).
+ */
+function ecransCohorteMellow(email: string | null): Record<string, Ecran> {
+  return {
+    // 03/12 (Max) : son salon de paie est #mellow-posters (SALON_MELLOW), jamais #ruul-posters.
+    slack: ecranSlack(true, true),
+    paiements: {
+      cle: "paiements",
+      titre: "Payments",
+      mico: "happy",
+      attente: ATTENTE_TEXTE_S,
+      blocs: [
+        {
+          type: "p",
+          texte:
+            "You are paid through **Mellow**, our payment partner. **Every Monday, we pay your validated week.** The money lands on your Mellow balance and you withdraw it to your card (it usually arrives within minutes). **Nothing to submit.** **Mellow charges you no withdrawal fee**: you receive the full amount.",
+        },
+        { type: "titre", texte: "Set up Mellow (once, about 10 minutes, before your first pay)" },
+        {
+          type: "etapes",
+          items: [
+            `Open the **invitation email from Mellow**, sent to **${email ?? "the email address you applied with"}**. No email? Check your spam folder; still nothing, tell us in Help. **Mellow often refuses Outlook / Hotmail addresses**: if your invitation went to one, send us another address in Help.`,
+            "Create your account **from the link in that email**, with **that same email**: don't change it. Don't sign up on my.mellow.io on your own.",
+            "Complete your **profile** and confirm the **SMS code** sent to your phone. In most countries, your **tax number** is simply your national ID number.",
+            "**Identity check**: only if your country requires it (Mellow asks you in the app).",
+            "Add your **Visa or Mastercard** debit card (a card in your local currency works too, your bank converts; not Maestro, UnionPay, Payoneer, Swedbank or US cards).",
+          ],
+        },
+        { type: "p", texte: "That's it: we see on our side when your Mellow account is ready, nothing else to click." },
+        {
+          type: "alerte",
+          ton: "orange",
+          titre: "Same email address",
+          items: ["If you change the email address of the invitation, your account isn't linked to us and **we cannot pay you**."],
+        },
+        {
+          type: "p",
+          texte: "**For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.** Tell us in Help only if you got no invitation after checking your spam, or if Mellow refuses your email or says it already exists.",
         },
         { type: "alerte", ton: "orange", items: [REGLE_ARGENT] },
         { type: "identite" },
@@ -574,10 +688,17 @@ function ecransCohorteRuul(emailRuul: string | null): Record<string, Ecran> {
  */
 export function ecransPour(contexte: ContexteAccueil | null | undefined): Ecran[] {
   const ruul = Boolean(contexte?.cohorteRuul);
+  const mellow = ruul && contexte?.paie === "mellow";
+  const niche = (contexte?.niche ?? "").trim() || null;
   const compte = ecranCompte(contexte?.handle ?? null, contexte?.premierPost ?? null, {
-    ruul, premierPaiement: contexte?.premierPaiement ?? null, montantSemaine: contexte?.montantSemaine ?? null,
+    ruul, mellow, premierPaiement: contexte?.premierPaiement ?? null, montantSemaine: contexte?.montantSemaine ?? null, niche,
   });
-  const remplacants: Record<string, Ecran> = { compte, ...(ruul ? ecransCohorteRuul(contexte?.emailRuul ?? null) : {}) };
+  const remplacants: Record<string, Ecran> = {
+    compte,
+    // La niche connue : l'écran du warm-up la nomme ; sinon l'écran standard, tel quel.
+    ...(niche ? { warmup: ecranWarmup(niche) } : {}),
+    ...(mellow ? ecransCohorteMellow(contexte?.emailRuul ?? null) : ruul ? ecransCohorteRuul(contexte?.emailRuul ?? null) : {}),
+  };
   return ECRANS.map((e) => remplacants[e.cle] ?? e);
 }
 

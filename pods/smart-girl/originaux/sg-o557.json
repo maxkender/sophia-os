@@ -1,0 +1,57 @@
+{
+  "source_id": "sg-o557",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "01e32661-43f7-4d7b-be2b-360525ee4963",
+  "titre": "the art of being a café regular #cafe #slowliving #coffee #smartgirl #romanticizeyourlife",
+  "musique_titre": "salvatore",
+  "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta A. Déclinaison G2 de la ligne 3 de la boîte (parent 01e32661, langue source en) : accroche reformulée (« the art of being a café regular »), différente de sg-o255, sg-o462 et sg-o493 ; conseils neufs. Sophia à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "9565c66a",
+      "texte_overlay": "the art of being a café regular",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c593cc59",
+      "texte_overlay": "have your table",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a5a1ef7d",
+      "texte_overlay": "know the baker's schedule",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "763080cb",
+      "texte_overlay": "bring a notebook, not a laptop",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "7dc4859e",
+      "texte_overlay": "leave a tip in the jar",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "68a5115d",
+      "texte_overlay": "learn one thing with your coffee\n\ni read a short lesson every morning.",
+      "texte_sophia": "learn one thing with your coffee\n\ni read a short lesson on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "772262c2",
+      "texte_overlay": "save this",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

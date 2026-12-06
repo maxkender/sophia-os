@@ -5,10 +5,13 @@ fait sa livraison du jour **seul**, du début à la fin, puis s'arrête.
 Personne n'est là pour répondre : ne pose pas de question, décide avec ton
 `AGENT.md`, et note tes doutes dans le compte rendu.
 
+Les mots (label, podz, modèle, source, format) sont définis dans
+`pods/GLOSSAIRE.md`.
+
 Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 **comment** ; ce fichier dit **quand** et **combien**. Il a deux parties :
 
-- **Voie 1**, les podz d'originaux (2, 4, 5, 7, 8, 9, 12 et 14) : ils déclinent
+- **Voie 1**, les podz d'originaux (2, 4, 5, 7, 8, 9, 12, 14, 35 et 36) : ils déclinent
   les familles gagnantes de leur boîte BLEO et ajoutent des full tests (§4).
 - **Voie 2**, les podz de remakes (1, 10, 11 et 13 ; le 6 est arrêté) : ils
   refont les posts neufs de leur compte modèle, déclinent les familles
@@ -30,6 +33,18 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 3. Dans ton dossier, `npm install` si `node_modules` manque. Si `donnees/` est
    vide (nouvelle machine), relance les commandes qui le remplissent
    (`npm run label`, `npm run images`…).
+4. **Lis l'angle de placement de ton label** (30/11, Adrien), avant d'écrire
+   quoi que ce soit : depuis ton dossier, `node ../angle.mjs`. C'est l'angle
+   qu'Adrien et Max ont écrit dans l'OS pour ton label et son application
+   (« IF the post is about… ») : la façon dont l'appli entre dans le post selon
+   son sujet. Ça vaut pour tous les podz, labels 100 % podz ou non. Applique-le
+   à la slide ou au point de l'appli de chaque post du jour, dans le cadre de
+   ton `AGENT.md` : si l'angle contredit une règle de ton `AGENT.md` (place de
+   la slide, format, interdits), ton `AGENT.md` gagne, et tu le notes dans le
+   compte rendu. « Pas d'angle de placement » : fais exactement comme
+   d'habitude. Commande en erreur : fais comme s'il n'y avait pas d'angle et
+   dis-le dans le compte rendu. (La commande lit `pods/angles.json`, que le
+   chef des podz recopie de l'OS chaque matin : d'où le `git fetch` du 1.1.)
 
 ## 2. Combien livrer aujourd'hui
 
@@ -124,6 +139,9 @@ largement dans toute la banque.
    (déjà très diffusées cette semaine) sont en fin de boîte : ne les prends que
    s'il ne reste rien d'autre.
 4. **Boîte vide** : uniquement des full tests, et dis-le dans ton compte rendu.
+   Depuis BLEO V2 (5/12, 0976), dans un label mixte, tes full tests ont un
+   quota du jour (`npm run boite`, la jauge) : au-delà, le guichet refuse
+   (`quota_full_tests`). Boîte vide et quota fait : arrête-toi là pour le jour.
 
 ### 4.3 Écrire une déclinaison
 
@@ -189,6 +207,8 @@ prends la ligne suivante de la boîte.
 | `accroche_voisine` | Une livraison du jour de ton label a déjà un hook presque pareil (mêmes mots pour l'essentiel) | La ligne suivante de la boîte |
 | `famille_close`, `famille_non_gagnante` | La famille n'est plus dans la boîte | Relance `npm run boite`, la ligne suivante |
 | `famille_inconnue` | Le parent vient d'être validé, pas encore rattaché | Le décliner demain |
+| `quota_full_tests` | BLEO V2 : le quota de full tests du jour de ton label est fait (les imports remplissent la file à juger, ou tes derniers full tests n'ont pas fait 10 k) | Une déclinaison de la boîte à la place ; boîte vide : arrête-toi pour le jour |
+| `famille_sans_10k`, `parent_sans_10k` | BLEO V2 : dans un label mixte, on ne décline que les familles qui ont fait 10 k, et une G2 part d'une G1 qui a fait 10 k | La ligne suivante de la boîte (relance `npm run boite`) |
 | `generation_max`, `parent_non_gagnant` | Pas de G3, et une G2 se fait sur une G1 gagnante | Le parent de la ligne de la boîte, tel quel |
 | `accroche_differente` | G1 : l'accroche n'est pas celle du parent | Reprends-la mot pour mot |
 | `accroche_identique` | G2 : l'accroche n'a pas été reformulée | Reformule-la |
@@ -296,18 +316,47 @@ toute seule quand ses langues sont validées.
 - Une commande « déjà déposée, attend la validation » ne se refait pas.
 - Le rattrapage ne déclare pas de `type_bleo` : le post est déjà jugé.
 
-### 5.6 Les langues
+### 5.6 Les langues : ouvertes, prêtes, à préparer
 
 - **Tu livres seulement les langues où ton label a un compte** : `npm run
   boite` les donne (« Langues à livrer ») et `npm run livrer` s'y tient tout
   seul (il dit ce qu'il laisse de côté). La langue source part toujours avec
   un post neuf.
-- **Tes langues possibles sont ta déclaration** : la liste `LANGUES` de
-  `atelier/api.ts`, envoyée à l'OS à chaque `npm run boite`. L'attribution
-  des comptes la lit : une langue de la liste peut recevoir des comptes de
-  ton label, même sans post encore. N'y mets que ce que tu sais vraiment
-  faire (polices, captures de l'appli, vraies vidéos natives) ; pour en
-  ajouter une, modifie la liste dans ta PR et dis-le dans ton compte rendu.
+- **La liste des langues ouvertes est dans l'OS** (`pods.langues`, depuis le
+  20/11, 0781), plus dans ton atelier. Adrien, Max ou la soupape (le dimanche soir, jusqu'à trois
+  langues d'un coup) en ouvrent ; l'attribution des comptes la lit : une langue ouverte peut
+  recevoir des comptes de ton label, même sans post encore.
+- **`LANGUES` (`atelier/api.ts`) dit ce que ton atelier sait produire**
+  (polices, captures de l'appli, vraies vidéos natives). L'OS la note à
+  chaque `npm run boite` ; il ne s'en sert plus pour fermer une langue.
+- **« Langues à PRÉPARER »** dans `npm run boite` : une langue ouverte qui
+  n'est pas encore dans `LANGUES`. Un compte y attend peut-être déjà tes
+  posts. Prépare-la le jour même : les textes de l'atelier, les écrans et
+  cartes de l'appli dans cette langue, un essai de rendu que tu regardes.
+  Puis ajoute-la à `LANGUES` dans ta PR, dis-le dans ton compte rendu, et
+  livre-la comme les autres (le rattrapage du §5.5 te commande les posts
+  gagnants qui y manquent).
+- Une langue que tu ne sais vraiment pas mettre en page : ne l'ajoute pas,
+  dis-le dans ton compte rendu. Elle reste « à préparer » sur la page Podz,
+  et Adrien décide de la fermer.
+- Ajouter toi-même une langue à `LANGUES` l'ouvre, comme avant : ne le fais
+  que si Adrien ou Max l'ont demandé.
+- Retirer une langue de `LANGUES` ne la ferme pas. Fermer une langue, c'est
+  Adrien ou Max (page Podz, fiche du podz, bloc Langues).
+- **Les paliers (0874, depuis le 27/11)** : un label 100 % podz lancé depuis
+  le 27/11 (ou basculé par Adrien ou Max, page Allocation) monte par paliers :
+  **palier 1** = 7 langues × 1 compte, **palier 2** = 14 langues × 1 compte,
+  **palier 3** = 14 langues × 2 comptes. Une semaine à r > 0,9 (médiane des r
+  de tes passages mûrs, 14 au moins, 7 jours au palier) fait monter ; sous
+  0,9, ton label reste à son palier. Les langues du palier **s'ouvrent toutes
+  seules** (les plus recrutées d'abord) : elles arrivent dans « Langues à
+  PRÉPARER » de `npm run boite`. Prépare-les et livre-les **le jour même**,
+  comme ci-dessus : chaque langue ouverte reçoit un compte de ton label dès
+  la création suivante. Une langue que tu ne sais vraiment pas mettre en
+  page : dis-le dans ton compte rendu (Adrien décide de la fermer).
+  Un nouveau podz en images finies a ses 7 langues de palier 1 ouvertes dès
+  sa création (0875) : le pilote et les premiers posts partent dans les 7
+  (`pods/LANCEMENT.md`).
 
 ### 5.7 Le reste
 
@@ -341,7 +390,7 @@ Tu ne postes rien sur Slack : le chef des podz fait le point dans #podz.
 - **Tu ne publies jamais rien** : tout passe par la file de validation
   (Pilotage → Pods).
 - **Ton podz est « sûr »** (sauf la vidéo) : une livraison est validée toute
-  seule 5 h après son dépôt si personne ne la rejette. Relis-la
+  seule 1 h après son dépôt si personne ne la rejette. Relis-la
   comme si personne d'autre ne la relisait : faits vrais, aucune autre appli,
   aucune personne réelle sur la slide de l'app, chaque slide regardée.
 - **Un outil échoue deux fois**, le budget Apify est atteint, ou une règle de

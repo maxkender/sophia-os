@@ -1,5 +1,6 @@
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import type * as React from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const api = vi.hoisted(() => ({
@@ -22,11 +23,12 @@ const api = vi.hoisted(() => ({
 vi.mock("./api", () => api);
 
 import { descriptionLigneRuul, lignesCsvLot, lignesCsvRuul, lireExportRuul } from "./logique";
+import { AjouterSurRuul } from "./AjouterSurRuul";
 import { PaieRuul } from "./PaieRuul";
 
-function rendu() {
+function rendu(el: React.ReactElement = <PaieRuul />) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
-  return render(<QueryClientProvider client={qc}><PaieRuul /></QueryClientProvider>);
+  return render(<QueryClientProvider client={qc}>{el}</QueryClientProvider>);
 }
 
 const posteur = (o: Record<string, unknown>) => ({
@@ -48,16 +50,22 @@ beforeEach(() => {
 });
 
 describe("Paie Ruul", () => {
-  it("à ajouter : email modifiable, « Ajouté sur Ruul » ; invités : « Marquer prêt »", async () => {
-    api.lireLotRuul.mockResolvedValue({ semaine: "2026-11-02", lot: null, rapprochement: null, lignes: [], reportes: [] });
-    rendu();
+  it("à ajouter (page Ruul) : email modifiable, « Ajouté sur Ruul » ; invités : « Marquer prêt »", async () => {
+    rendu(<AjouterSurRuul />);
     const carte = await screen.findByTestId("ajouter-ruul");
     fireEvent.change(within(carte).getByLabelText("Email Ruul de Ana Test"), { target: { value: "ana.ruul@test.zz" } });
     fireEvent.click(within(carte).getByRole("button", { name: "Ajouté sur Ruul" }));
     await waitFor(() => expect(api.changerStatutRuul).toHaveBeenCalledWith("p1", "invite", "ana.ruul@test.zz"));
     fireEvent.click(within(screen.getByTestId("invites-ruul")).getByRole("button", { name: "Marquer prêt" }));
     await waitFor(() => expect(api.changerStatutRuul).toHaveBeenCalledWith("p2", "pret", undefined));
-    expect(screen.getByTestId("tableau-ruul")).toHaveTextContent("14.00 $");
+  });
+
+  it("30/11 (étape 2) : le bloc Ruul de Paie garde le tableau et le lot, sans la liste à ajouter (elle est sur la page Ruul)", async () => {
+    api.lireLotRuul.mockResolvedValue({ semaine: "2026-11-02", lot: null, rapprochement: null, lignes: [], reportes: [] });
+    rendu();
+    expect(await screen.findByTestId("tableau-ruul")).toHaveTextContent("14.00 $");
+    expect(screen.queryByTestId("ajouter-ruul")).toBeNull();
+    expect(api.lirePosteursRuul).not.toHaveBeenCalled();
   });
 
   it("le lot : alertes, saisie de la facture, reportés", async () => {
@@ -136,6 +144,54 @@ describe("Paie Ruul", () => {
     expect(within(p).getByTestId("virement-ruul")).toHaveTextContent("À virer depuis Qonto : 13.50 EUR · référence à mettre sur le virement : REF123");
     expect(within(p).getByTestId("virement-ruul")).toHaveTextContent("IBANXX00TEST");
     expect(screen.queryByTestId("creer-paiement-ruul")).toBeNull();
+  });
+
+  it("0884 : un gros lot part en 2 paiements Ruul : la confirmation le dit, puis 2 virements", async () => {
+    const base = {
+      semaine: "2026-11-23", rapprochement: null, reportes: [],
+      lignes: [{ poster_id: "p1", nom: "Ana Test", ruul_email: "ana@test.zz", pays: "IT", total: 14, alertes: [], ruul_onboarding: "READY", valide: true,
+        semaines: [{ id: "a", semaine: "2026-11-23", montant: 14, rattrapage: false, statut: "a_payer", nb_comptes: 1, faits: 14, prevus: 14, paye_at: null, ecart: null }] }],
+      totaux: { payable: 853, nb_payable: 85, en_attente: 0, nb_en_attente: 0, a_valider: 0, pret: 853, nb_pret: 85 },
+    };
+    api.lireLotRuul.mockResolvedValue({ ...base, lot: { id: "l", statut: "prepare", facture: null, total: 853, nb: 85, paye_at: null },
+      devis: { env: "prod", currency: "EUR", lignes: 85, net_usd: 853, payment: { total: 824.4 },
+        paquets: [{ numero: 1, lignes: 43, net_usd: 430, total: 415.6 }, { numero: 2, lignes: 42, net_usd: 423, total: 408.8 }] }, envois: [] });
+    api.creerPaiementRuul.mockResolvedValue({ ok: true, paquets: 2, crees: [1, 2] });
+    const confirmer = vi.spyOn(window, "confirm").mockReturnValue(true);
+    rendu();
+    expect(await screen.findByTestId("total-frais")).toHaveTextContent("en 2 paiements Ruul donc 2 virements");
+    fireEvent.click(await screen.findByTestId("creer-paiement-ruul"));
+    expect(confirmer.mock.calls[0]![0]).toContain("824.40 EUR à virer frais compris. Le lot part en 2 paiements Ruul : 2 virements à faire.");
+    await waitFor(() => expect(api.creerPaiementRuul).toHaveBeenCalledWith("2026-11-23"));
+    confirmer.mockRestore();
+  });
+
+  it("0884 : les paiements créés montrent chacun leur virement ; un paquet sans réponse se reprend", async () => {
+    const funding = (ref: string, montant: number) => ({ currency: "EUR", dueAmount: montant, reference: ref, accounts: [{ currency: "EUR", accountDetails: { iban: "XX00TEST" } }] });
+    api.lireLotRuul.mockResolvedValue({
+      semaine: "2026-11-23", rapprochement: null, reportes: [], lignes: [],
+      lot: { id: "l", statut: "saisi", facture: "Ruul 41", total: 853, nb: 85, paye_at: null, ruul_statut: "AWAITING_FUNDING" },
+      envois: [
+        { id: "e1", numero: 1, env: "prod", lignes: 43, net_usd: 430, resultat: "cree", essais: 1, batch_id: 41, statut_ruul: "AWAITING_FUNDING",
+          funding: funding("REF41", 415.6), resume: { byStatus: { AWAITING_FUNDING: 43 } } },
+        { id: "e2", numero: 2, env: "prod", lignes: 42, net_usd: 423, resultat: "inconnu", essais: 1 },
+      ],
+    });
+    api.creerPaiementRuul.mockResolvedValue({ ok: true, paquets: 2, crees: [42] });
+    const confirmer = vi.spyOn(window, "confirm").mockReturnValue(true);
+    rendu();
+    const paiements = await screen.findAllByTestId("paiement-ruul");
+    expect(paiements).toHaveLength(2);
+    expect(paiements[0]).toHaveTextContent("Paiement 1/2 · 43 posteur(s)");
+    expect(within(paiements[0]!).getByTestId("virement-ruul")).toHaveTextContent("415.60 EUR · référence à mettre sur le virement : REF41");
+    expect(paiements[1]).toHaveTextContent("pas encore de réponse claire de Ruul");
+    const bouton = screen.getByTestId("creer-paiement-ruul");
+    expect(bouton).toHaveTextContent("Reprendre l'envoi à Ruul");
+    fireEvent.click(bouton);
+    expect(confirmer).not.toHaveBeenCalled();
+    await waitFor(() => expect(api.creerPaiementRuul).toHaveBeenCalledWith("2026-11-23"));
+    expect(screen.getByRole("button", { name: "Relire chez Ruul" })).toBeInTheDocument();
+    confirmer.mockRestore();
   });
 
   it("0740 : une semaine à vérifier, l'historique Ruul, « Déjà payé »", async () => {

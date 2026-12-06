@@ -1,0 +1,604 @@
+{
+ "id": "mc-016",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Leave A Conversation Without It Being Awkward",
+  "de": "So verlässt du ein Gespräch, ohne dass es peinlich wird",
+  "it": "Come lasciare una conversazione senza imbarazzo",
+  "fr": "Comment quitter une conversation sans que ce soit gênant",
+  "pt-BR": "Como sair de uma conversa sem ficar estranho",
+  "es-419": "Cómo salir de una plática sin que sea incómodo",
+  "pl": "Jak skończyć rozmowę, żeby nie było niezręcznie",
+  "cs": "Jak odejít z rozhovoru, aniž by to bylo trapné"
+ },
+ "legendes": {
+  "en": "You don't need to stay longer to be liked. You need to leave better.\n\n#psychology #socialskills #socialanxiety #conversation #confidence",
+  "de": "Du musst nicht länger bleiben, um gemocht zu werden. Du musst besser gehen.\n\n#psychologie #socialskills #sozialeangst #kommunikation #selbstbewusstsein",
+  "it": "Non devi restare di più per piacere. Devi andartene meglio.\n\n#psicologia #socialskills #ansiasociale #comunicazione #autostima",
+  "fr": "Pas besoin de rester plus longtemps pour plaire. Il faut mieux partir.\n\n#psychologie #anxietesociale #confianceensoi #communication #comportementhumain",
+  "pt-BR": "Você não precisa ficar mais tempo pra agradar. Precisa sair melhor.\n\n#psicologia #habilidadessociais #ansiedadesocial #comunicacao #autoconfianca",
+  "es-419": "No necesitas quedarte más para caer bien. Necesitas irte mejor.\n\n#psicologia #habilidadessociales #ansiedadsocial #comunicacion #confianza",
+  "pl": "Nie musisz zostać dłużej, żeby cię lubili. Musisz lepiej wychodzić.\n\n#psychologia #umiejetnoscispoleczne #lekspoleczny #komunikacja #pewnoscsiebie",
+  "cs": "Nemusíš zůstat déle, aby tě měli rádi. Musíš líp odcházet.\n\n#psychologie #socialniinteligence #socialniuzkost #komunikace #sebevedomi"
+ },
+ "musique": {
+  "titre": "mafios_4 - super slowed - 77yolan",
+  "url": "https://www.tiktok.com/music/mafios_4-super-slowed-7537830129876142081"
+ },
+ "compte": {
+  "images/compte/colombes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 2
+  },
+  "images/compte/serpent.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 5
+  },
+  "images/compte/lions.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7697369614828801302",
+   "slide": 6
+  },
+  "images/compte/yeux-dessin.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 4
+  },
+  "images/compte/silhouette-portail.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 5
+  },
+  "images/compte/ange.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7703262649676516611",
+   "slide": 5
+  }
+ },
+ "notes": "Full test (accroche neuve) à son format exact : quitter une conversation sans gêne (partir sur un bon moment, dire pourquoi, finir sur un détail de l'autre). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (5) : « GIVE THEM SOMETHING TO KEEP » ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To {Leave A Conversation} Without It Being Awkward"
+   },
+   "image": "images/compte/colombes.jpg",
+   "de": {
+    "titre": "So {verlässt du ein Gespräch,} ohne dass es peinlich wird"
+   },
+   "it": {
+    "titre": "Come {lasciare una conversazione} senza imbarazzo"
+   },
+   "fr": {
+    "titre": "Comment {quitter une conversation} sans que ce soit gênant"
+   },
+   "pt-BR": {
+    "titre": "Como {sair de uma conversa} sem ficar estranho"
+   },
+   "es-419": {
+    "titre": "Cómo {salir de una plática} sin que sea incómodo"
+   },
+   "pl": {
+    "titre": "Jak {skończyć rozmowę,} żeby nie było niezręcznie"
+   },
+   "cs": {
+    "titre": "Jak {odejít z rozhovoru,} aniž by to bylo trapné"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOUR NEXT PARTY",
+    "avant": [
+     "Most awkward goodbyes come from waiting too long.",
+     "You both feel the energy drop and nobody knows who should end it.",
+     "[How it ends is half of how they remember you.]"
+    ]
+   },
+   "image": "images/compte/serpent.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS VOR DEINER NÄCHSTEN PARTY",
+    "avant": [
+     "Die meisten peinlichen Abschiede kommen davon, zu lange zu warten.",
+     "Ihr spürt beide, wie die Energie sinkt, und keiner weiß, wer es beenden soll.",
+     "[Wie es endet, ist die Hälfte davon, wie sie dich in Erinnerung behalten.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DELLA TUA PROSSIMA FESTA",
+    "avant": [
+     "La maggior parte dei saluti imbarazzanti nasce dall'aspettare troppo.",
+     "Sentite entrambi l'energia calare e nessuno sa chi deve chiudere.",
+     "[Come finisce è metà di come ti ricorderanno.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT TA PROCHAINE SOIRÉE",
+    "avant": [
+     "La plupart des au revoir gênants viennent du fait d'avoir trop attendu.",
+     "Vous sentez tous les deux l'énergie baisser et personne ne sait qui doit conclure.",
+     "[La fin, c'est la moitié de l'image qu'ils garderont de toi.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DA SUA PRÓXIMA FESTA",
+    "avant": [
+     "A maioria das despedidas estranhas vem de esperar demais.",
+     "Vocês dois sentem a energia cair e ninguém sabe quem deveria encerrar.",
+     "[O jeito que termina é metade de como vão lembrar de você.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE TU PRÓXIMA FIESTA",
+    "avant": [
+     "La mayoría de las despedidas incómodas vienen de esperar demasiado.",
+     "Los dos sienten que baja la energía y nadie sabe quién debería cerrarla.",
+     "[Cómo termina es la mitad de cómo te van a recordar.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ PRZED NASTĘPNĄ IMPREZĄ",
+    "avant": [
+     "Większość niezręcznych pożegnań bierze się z czekania za długo.",
+     "Oboje czujecie, że energia spada, i nikt nie wie, kto ma to skończyć.",
+     "[To, jak się kończy, to połowa tego, jak cię zapamiętają.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO PŘED DALŠÍ PÁRTY",
+    "avant": [
+     "Většina trapných loučení vzniká z toho, že se čeká moc dlouho.",
+     "Oba cítíte, jak energie klesá, a nikdo neví, kdo to má ukončit.",
+     "[Jak to skončí, je půlka toho, jak si tě zapamatují.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{LEAVE} ON A HIGH",
+    "avant": [
+     "Wait for a laugh or a good moment, not the third silence.",
+     "That moment is your exit."
+    ],
+    "apres": [
+     "{People remember the end of a conversation more than the middle.}"
+    ]
+   },
+   "image": "images/compte/lions.jpg",
+   "de": {
+    "titre": "{GEH} AUF DEM HÖHEPUNKT",
+    "avant": [
+     "Warte auf einen Lacher oder einen guten Moment, nicht auf die dritte Stille.",
+     "Dieser Moment ist dein Ausgang."
+    ],
+    "apres": [
+     "{Menschen erinnern sich an das Ende eines Gesprächs mehr als an die Mitte.}"
+    ]
+   },
+   "it": {
+    "titre": "{VAI VIA} SUL PIÙ BELLO",
+    "avant": [
+     "Aspetta una risata o un bel momento, non il terzo silenzio.",
+     "Quel momento è la tua uscita."
+    ],
+    "apres": [
+     "{Le persone ricordano la fine di una conversazione più della metà.}"
+    ]
+   },
+   "fr": {
+    "titre": "{PARS} SUR UN BON MOMENT",
+    "avant": [
+     "Attends un rire ou un bon moment, pas le troisième blanc.",
+     "Ce moment, c'est ta sortie."
+    ],
+    "apres": [
+     "{On se souvient plus de la fin d'une conversation que du milieu.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{SAIA} NO AUGE",
+    "avant": [
+     "Espere uma risada ou um momento bom, não o terceiro silêncio.",
+     "Esse momento é a sua saída."
+    ],
+    "apres": [
+     "{As pessoas lembram mais do fim de uma conversa do que do meio.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{VETE} EN LO MÁS ALTO",
+    "avant": [
+     "Espera una risa o un buen momento, no el tercer silencio.",
+     "Ese momento es tu salida."
+    ],
+    "apres": [
+     "{La gente recuerda el final de una plática más que la mitad.}"
+    ]
+   },
+   "pl": {
+    "titre": "{WYJDŹ} NA SZCZYCIE",
+    "avant": [
+     "Poczekaj na śmiech albo dobry moment, nie na trzecią ciszę.",
+     "Ten moment to twoje wyjście."
+    ],
+    "apres": [
+     "{Ludzie pamiętają koniec rozmowy bardziej niż środek.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ODEJDI} NA VRCHOLU",
+    "avant": [
+     "Počkej na smích nebo dobrou chvíli, ne na třetí ticho.",
+     "Ta chvíle je tvůj odchod."
+    ],
+    "apres": [
+     "{Lidé si pamatují konec rozhovoru víc než prostředek.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAY WHY {YOU'RE GOING}",
+    "avant": [
+     "“I'm gonna grab a drink.” “I promised I'd find my friend.”",
+     "A simple reason. No long apology."
+    ],
+    "apres": [
+     "{A clear reason never feels like rejection.}"
+    ]
+   },
+   "image": "images/compte/yeux-dessin.jpg",
+   "de": {
+    "titre": "SAG, {WARUM DU GEHST}",
+    "avant": [
+     "„Ich hol mir mal was zu trinken.“ „Ich hab versprochen, meinen Freund zu suchen.“",
+     "Ein einfacher Grund. Keine lange Entschuldigung."
+    ],
+    "apres": [
+     "{Ein klarer Grund fühlt sich nie wie Ablehnung an.}"
+    ]
+   },
+   "it": {
+    "titre": "DI' {PERCHÉ VAI}",
+    "avant": [
+     "“Vado a prendere da bere.” “Ho promesso di cercare il mio amico.”",
+     "Un motivo semplice. Niente scuse lunghe."
+    ],
+    "apres": [
+     "{Un motivo chiaro non sembra mai un rifiuto.}"
+    ]
+   },
+   "fr": {
+    "titre": "DIS {POURQUOI TU PARS}",
+    "avant": [
+     "« Je vais me chercher un verre. » « J'ai promis de retrouver mon pote. »",
+     "Une raison simple. Pas de longues excuses."
+    ],
+    "apres": [
+     "{Une raison claire ne ressemble jamais à un rejet.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DIGA {POR QUE ESTÁ INDO}",
+    "avant": [
+     "“Vou pegar uma bebida.” “Prometi que ia achar meu amigo.”",
+     "Um motivo simples. Sem pedido de desculpas longo."
+    ],
+    "apres": [
+     "{Um motivo claro nunca parece rejeição.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DI {POR QUÉ TE VAS}",
+    "avant": [
+     "“Voy por algo de tomar.” “Prometí buscar a mi amigo.”",
+     "Una razón simple. Sin disculpas largas."
+    ],
+    "apres": [
+     "{Una razón clara nunca se siente como rechazo.}"
+    ]
+   },
+   "pl": {
+    "titre": "POWIEDZ, {DLACZEGO IDZIESZ}",
+    "avant": [
+     "„Idę po coś do picia.” „Obiecałem, że znajdę kolegę.”",
+     "Prosty powód. Bez długich przeprosin."
+    ],
+    "apres": [
+     "{Jasny powód nigdy nie wygląda na odrzucenie.}"
+    ]
+   },
+   "cs": {
+    "titre": "ŘEKNI, {PROČ ODCHÁZÍŠ}",
+    "avant": [
+     "„Jdu si pro pití.“ „Slíbil jsem, že najdu kámoše.“",
+     "Jednoduchý důvod. Žádné dlouhé omlouvání."
+    ],
+    "apres": [
+     "{Jasný důvod nikdy nepůsobí jako odmítnutí.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{GIVE THEM} SOMETHING TO KEEP",
+    "avant": [
+     "Leave with one small thing they'll repeat later.",
+     "A weird fact. A story they'll tell someone else tonight."
+    ],
+    "apres": [
+     "Ten minutes on {Sophia} every morning, and I never run out of things to talk about.",
+     "{The best exits leave something behind.}"
+    ]
+   },
+   "de": {
+    "titre": "{GIB IHNEN} ETWAS MIT",
+    "avant": [
+     "Geh mit einer kleinen Sache, die sie später weitererzählen.",
+     "Ein schräger Fakt. Eine Geschichte, die sie heute Abend noch jemand anderem erzählen."
+    ],
+    "apres": [
+     "Zehn Minuten auf {Sophia} jeden Morgen, und mir gehen nie die Gesprächsthemen aus.",
+     "{Die besten Abgänge hinterlassen etwas.}"
+    ]
+   },
+   "it": {
+    "titre": "{LASCIAGLI} QUALCOSA",
+    "avant": [
+     "Vai via lasciando una piccola cosa che ripeteranno dopo.",
+     "Un fatto strano. Una storia che racconteranno a qualcun altro stasera."
+    ],
+    "apres": [
+     "Dieci minuti su {Sophia} ogni mattina, e non resto mai senza cose di cui parlare.",
+     "{Le uscite migliori lasciano qualcosa.}"
+    ]
+   },
+   "fr": {
+    "titre": "{LAISSE-LEUR} UN TRUC À GARDER",
+    "avant": [
+     "Pars en laissant un petit truc qu'ils répéteront plus tard.",
+     "Un fait bizarre. Une histoire qu'ils raconteront à quelqu'un d'autre ce soir."
+    ],
+    "apres": [
+     "Dix minutes sur {Sophia} chaque matin, et je ne suis jamais à court de sujets.",
+     "{Les meilleures sorties laissent quelque chose derrière elles.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{DEIXE ALGO} PRA ELAS",
+    "avant": [
+     "Saia deixando uma coisinha que elas vão repetir depois.",
+     "Um fato estranho. Uma história que vão contar pra outra pessoa hoje à noite."
+    ],
+    "apres": [
+     "Dez minutos no {Sophia} toda manhã, e nunca me faltam assuntos.",
+     "{As melhores saídas deixam algo pra trás.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{DÉJALES} ALGO",
+    "avant": [
+     "Vete dejando una cosita que van a repetir después.",
+     "Un dato raro. Una historia que le van a contar a alguien más esta noche."
+    ],
+    "apres": [
+     "Diez minutos en {Sophia} cada mañana, y nunca me quedo sin temas de conversación.",
+     "{Las mejores salidas dejan algo atrás.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZOSTAW IM} COŚ",
+    "avant": [
+     "Wyjdź, zostawiając jedną małą rzecz, którą potem powtórzą.",
+     "Dziwny fakt. Historię, którą jeszcze dziś opowiedzą komuś innemu."
+    ],
+    "apres": [
+     "Dziesięć minut w {Sophia} każdego ranka i nigdy nie brakuje mi tematów do rozmowy.",
+     "{Najlepsze wyjścia coś po sobie zostawiają.}"
+    ]
+   },
+   "cs": {
+    "titre": "{NECH JIM} NĚCO",
+    "avant": [
+     "Odejdi a nech po sobě jednu malou věc, kterou pak budou opakovat.",
+     "Zvláštní fakt. Příběh, který ještě dnes večer povědí někomu dalšímu."
+    ],
+    "apres": [
+     "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
+     "{Nejlepší odchody po sobě něco nechají.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "CLOSE {THE LOOP}",
+    "avant": [
+     "Mention something they said: “good luck with the move.”",
+     "It shows you were listening right until the end."
+    ],
+    "apres": [
+     "{A specific goodbye feels warm. A generic one feels like an escape.}"
+    ]
+   },
+   "image": "images/compte/silhouette-portail.jpg",
+   "de": {
+    "titre": "SCHLIESS {DEN KREIS}",
+    "avant": [
+     "Greif etwas auf, das sie gesagt haben: „Viel Glück beim Umzug.“",
+     "Das zeigt, dass du bis zum Schluss zugehört hast."
+    ],
+    "apres": [
+     "{Ein konkreter Abschied fühlt sich warm an. Ein allgemeiner wie eine Flucht.}"
+    ]
+   },
+   "it": {
+    "titre": "CHIUDI {IL CERCHIO}",
+    "avant": [
+     "Riprendi qualcosa che hanno detto: “in bocca al lupo per il trasloco.”",
+     "Mostra che hai ascoltato fino alla fine."
+    ],
+    "apres": [
+     "{Un saluto preciso sembra caldo. Uno generico sembra una fuga.}"
+    ]
+   },
+   "fr": {
+    "titre": "BOUCLE {LA BOUCLE}",
+    "avant": [
+     "Reprends un truc qu'ils ont dit : « bon courage pour le déménagement. »",
+     "Ça montre que tu as écouté jusqu'au bout."
+    ],
+    "apres": [
+     "{Un au revoir précis paraît chaleureux. Un au revoir vague ressemble à une fuite.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "FECHE {O CICLO}",
+    "avant": [
+     "Retome algo que a pessoa disse: “boa sorte com a mudança.”",
+     "Isso mostra que você ouviu até o final."
+    ],
+    "apres": [
+     "{Uma despedida específica parece calorosa. Uma genérica parece fuga.}"
+    ]
+   },
+   "es-419": {
+    "titre": "CIERRA {EL CÍRCULO}",
+    "avant": [
+     "Retoma algo que dijeron: “suerte con la mudanza.”",
+     "Demuestra que escuchaste hasta el final."
+    ],
+    "apres": [
+     "{Una despedida específica se siente cálida. Una genérica se siente como huida.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAMKNIJ {KLAMRĘ}",
+    "avant": [
+     "Nawiąż do czegoś, co powiedzieli: „powodzenia z przeprowadzką.”",
+     "To pokazuje, że słuchałeś do samego końca."
+    ],
+    "apres": [
+     "{Konkretne pożegnanie jest ciepłe. Ogólne wygląda jak ucieczka.}"
+    ]
+   },
+   "cs": {
+    "titre": "UZAVŘI {KRUH}",
+    "avant": [
+     "Navaž na něco, co řekli: „hodně štěstí se stěhováním.“",
+     "Ukazuje to, že jsi poslouchal až do konce."
+    ],
+    "apres": [
+     "{Konkrétní rozloučení působí vřele. Obecné působí jako útěk.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAVE THIS {FOR LATER}",
+    "avant": [
+     "Leave on a high.",
+     "Say why you're going.",
+     "Leave something behind.",
+     "Close the loop."
+    ],
+    "apres": [
+     "{You don't need to stay longer to be liked. You need to leave better.}"
+    ]
+   },
+   "image": "images/compte/ange.jpg",
+   "de": {
+    "titre": "SPEICHER DAS {FÜR SPÄTER}",
+    "avant": [
+     "Geh auf dem Höhepunkt.",
+     "Sag, warum du gehst.",
+     "Lass etwas da.",
+     "Schließ den Kreis."
+    ],
+    "apres": [
+     "{Du musst nicht länger bleiben, um gemocht zu werden. Du musst besser gehen.}"
+    ]
+   },
+   "it": {
+    "titre": "SALVALO {PER DOPO}",
+    "avant": [
+     "Vai via sul più bello.",
+     "Di' perché vai.",
+     "Lascia qualcosa.",
+     "Chiudi il cerchio."
+    ],
+    "apres": [
+     "{Non devi restare di più per piacere. Devi andartene meglio.}"
+    ]
+   },
+   "fr": {
+    "titre": "GARDE ÇA {POUR PLUS TARD}",
+    "avant": [
+     "Pars sur un bon moment.",
+     "Dis pourquoi tu pars.",
+     "Laisse un truc derrière toi.",
+     "Boucle la boucle."
+    ],
+    "apres": [
+     "{Pas besoin de rester plus longtemps pour plaire. Il faut mieux partir.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SALVA ISSO {PRA DEPOIS}",
+    "avant": [
+     "Saia no auge.",
+     "Diga por que está indo.",
+     "Deixe algo pra trás.",
+     "Feche o ciclo."
+    ],
+    "apres": [
+     "{Você não precisa ficar mais tempo pra agradar. Precisa sair melhor.}"
+    ]
+   },
+   "es-419": {
+    "titre": "GUARDA ESTO {PARA DESPUÉS}",
+    "avant": [
+     "Vete en lo más alto.",
+     "Di por qué te vas.",
+     "Deja algo atrás.",
+     "Cierra el círculo."
+    ],
+    "apres": [
+     "{No necesitas quedarte más para caer bien. Necesitas irte mejor.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPISZ TO {NA PÓŹNIEJ}",
+    "avant": [
+     "Wyjdź na szczycie.",
+     "Powiedz, dlaczego idziesz.",
+     "Zostaw coś po sobie.",
+     "Zamknij klamrę."
+    ],
+    "apres": [
+     "{Nie musisz zostać dłużej, żeby cię lubili. Musisz lepiej wychodzić.}"
+    ]
+   },
+   "cs": {
+    "titre": "ULOŽ SI TO {NA POTOM}",
+    "avant": [
+     "Odejdi na vrcholu.",
+     "Řekni, proč odcházíš.",
+     "Nech po sobě něco.",
+     "Uzavři kruh."
+    ],
+    "apres": [
+     "{Nemusíš zůstat déle, aby tě měli rádi. Musíš líp odcházet.}"
+    ]
+   }
+  }
+ ]
+}

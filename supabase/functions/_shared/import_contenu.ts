@@ -6,9 +6,10 @@ import {
   scrapePost,
   type ScrapedPost,
 } from "./apify.ts";
+import { octetsDepuisBase64 } from "./base64_octets.ts";
 import { deckLivre, estContenuLivre } from "./pods.ts";
 import { canoniserLangue, LANGUES_CIBLES } from "./langues_cibles.ts";
-import { positionConcurrent, sansConcurrent } from "./concurrents.ts";
+import { MOTIF_CONCURRENT, positionConcurrent, sansConcurrent } from "./concurrents.ts";
 import {
   baseDeTraduction,
   contientFrancaisResiduel,
@@ -42,6 +43,7 @@ import {
   tentativesSlide,
 } from "./nettoyage_file.ts";
 import { decisionStickerImport } from "./nettoyage_stickers.ts";
+import { chargerImagesObligatoires } from "./images_obligatoires.ts";
 import {
   incrementerTentativeSlide,
   patchSlideMediaId,
@@ -78,6 +80,12 @@ import {
   type PlacementSophia,
 } from "./pertinence_apps.ts";
 import { chargerBlocCorrectionsNatives, promptAvecRetoursApplication } from "./corrections_natives.ts";
+import {
+  deckTexteVideo,
+  estContenuVideo,
+  integrerApplicationTexte,
+  refusTexteVideo,
+} from "./placement_texte_video.ts";
 import { regleLocalisationScolaire } from "./localisation_scolaire.ts";
 import { lireParLots, lireTout } from "./lots.ts";
 import { ID_SOPHIA, SLUG_SOPHIA } from "./multi_app.ts";
@@ -1451,6 +1459,26 @@ async function rejeterSticker(
 }
 
 /**
+ * Label où l'image est le sujet (`reglages.nettoyage`, voir images_obligatoires.ts) : une slide restée sale après
+ * tous ses essais n'est ni remplacée ni gardée brute. Le slideshow est écarté.
+ */
+async function rejeterNettoyageRate(
+  supabase: Supabase,
+  contenuId: string,
+  position: number,
+  tentatives: number,
+): Promise<AvancerImportResultat> {
+  await marquer(supabase, contenuId, {
+    statut: "rejete",
+    import_statut: "done",
+    import_etape: "nettoyage_rate",
+    import_erreur: `Slide ${position} impossible à nettoyer après ${tentatives} essais ; image d'origine obligatoire dans ce label, pas de remplacement — TikTok non importé`,
+    import_tentatives: 0,
+  });
+  return { etape: "nettoyage_rate", progres: true };
+}
+
+/**
  * Un pas du pipeline. Ordre :
  * OCR hook → pertinence → OCR reste → ELO par langue (gate) → nettoyage (1×)
  * → caption visuelle (Florence → Moondream) → valide (texte OCR source uniquement).
@@ -1756,6 +1784,8 @@ async function executerPasImport(
     if (slides.some((s) => !s.media_id)) {
       const rapports: NettoyageSlideRapport[] = [];
       let progres = false;
+      // Label où l'image est le sujet : jamais d'image d'un autre post, jamais de slide brute.
+      const imagesOrigine = await chargerImagesObligatoires(supabase, contenu);
 
       // 5· — Slide promo d'une source autorisée : sa carte App Store ou sa
       // capture d'appli ne se nettoie pas. Son image est remplacée par une
@@ -1766,7 +1796,7 @@ async function executerPasImport(
           ok: false,
           lignes: [`slide #${slide.position} · slide promo (sticker pub)`],
         };
-        const remplacant = await tenterRemplacementLabel(supabase, contenu, slides, rapport);
+        const remplacant = imagesOrigine ? null : await tenterRemplacementLabel(supabase, contenu, slides, rapport);
         if (!remplacant) return await rejeterSticker(supabase, contenu.id, slide.position);
         rapport.motif = "slide promo : image remplacée (biblio même label)";
         slide.media_id = remplacant;
@@ -1786,9 +1816,11 @@ async function executerPasImport(
             `slide #${slide.position} · ${tentativesSlide(slide)} tentatives épuisées`,
           ],
         };
-        const secours =
-          (await trouverPropreExistant(supabase, contenu.id, slide.position))?.id ??
-            (await tenterRemplacementLabel(supabase, contenu, slides, rapport));
+        const propre = (await trouverPropreExistant(supabase, contenu.id, slide.position))?.id ?? null;
+        if (!propre && imagesOrigine) {
+          return await rejeterNettoyageRate(supabase, contenu.id, slide.position, tentativesSlide(slide));
+        }
+        const secours = propre ?? (await tenterRemplacementLabel(supabase, contenu, slides, rapport));
         slide.media_id = secours ?? (await stockerBrut(supabase, contenu, slide));
         slide.tentatives = undefined;
         rapport.ok = Boolean(secours);
@@ -1826,7 +1858,10 @@ async function executerPasImport(
               `→ propre deja en storage rattache media_id=${orphelin.id}`,
             );
           } else {
-            lie = await tenterRemplacementLabel(supabase, contenu, slides, r.rapport);
+            // 24/11 : plus de remplacement au premier échec. La slide repasse avec un autre chemin
+            // (chemins_nettoyage.ts) ; le remplacement n'arrive qu'à bout d'essais (5a), et jamais
+            // dans un label où l'image est le sujet.
+            r.rapport.lignes.push("⑥ pas de remplacement à ce stade : nouvel essai par un autre chemin");
           }
         }
 
@@ -1843,6 +1878,11 @@ async function executerPasImport(
               ? `→ tentatives épuisées (${r.tentatives}/${MAX_TENTATIVES_NETTOYAGE}) — repli brut au prochain passage`
               : `→ retry prévu (${r.tentatives}/${MAX_TENTATIVES_NETTOYAGE})`,
           );
+          // 25/11 : un essai raté a consommé un des 4 essais de la slide : ce n'est pas un passage stérile.
+          // Sinon les passages stériles du diaporama (8 au plus, `MAX_ECHECS_CONTENU`) s'épuisaient AVANT les
+          // essais de ses slides (3 slides × 3 essais), et le diaporama n'était plus jamais repris : ni fini, ni
+          // écarté (@jawpotential, 24/11). Les essais de chaque slide sont bornés : la fin (5a) arrive toujours.
+          if (r.tentatives > 0) progres = true;
         }
       }
 
@@ -1860,6 +1900,8 @@ async function executerPasImport(
                 ? "Fal"
                 : s.moteur === "replicate_text_removal"
                   ? "FALLBACK Replicate"
+                  : s.moteur === "effaceur_lama"
+                  ? "Effaceur (Gemini + LaMa)"
                   : s.moteur ?? "—";
             const head =
               `══ slide #${s.position} · ${s.ok ? "OK" : "ÉCHEC"} · moteur=${moteurLabel}` +
@@ -2067,6 +2109,44 @@ async function placerSophiaSurDeck(
 }
 
 /**
+ * Vidéo « fond + texte » (0951) : une seule slide, donc pas de slide à
+ * remplacer. Sophia se glisse DANS le texte, l'accroche intacte
+ * (placement_texte_video.ts). Renvoie la raison d'un refus, ou `null` une fois
+ * le deck écrit. Jamais de texte de repli : il écraserait le texte de la vidéo.
+ */
+async function placerSophiaDansTexteVideo(
+  supabase: Supabase,
+  contenu: { id: string; titre?: string | null },
+  contenuLangueId: string,
+  deck: SlideLangue[],
+  langue: string,
+): Promise<string | null> {
+  const texte = (deck[0]?.texte_overlay ?? "").trim();
+  const refus = refusTexteVideo(texte, "Sophia", MOTIF_CONCURRENT);
+  if (refus) return refus;
+  const angle = await chargerAnglePlacement(supabase, contenu.id, ID_SOPHIA);
+  const placement = await integrerApplicationTexte({
+    masterPrompt: await promptAvecRetoursApplication(
+      supabase,
+      (await chargerPrompt(supabase, clePromptPlacement("sophia"))) ?? "",
+      langue,
+      ID_SOPHIA,
+    ),
+    texte,
+    caption: contenu.titre ?? "",
+    langue,
+    application: { slug: SLUG_SOPHIA, nom: "Sophia" },
+    ...(angle ? { angle } : {}),
+  });
+  if (!placement) return "placement dans le texte impossible";
+  const slides = deckTexteVideo(deck, placement.variants[placement.bestIndex]) as SlideLangue[];
+  const { error } = await supabase.from("contenu_langues").update({ slides }).eq("id", contenuLangueId);
+  if (error) return `deck non écrit : ${messageErreur(error)}`;
+  if (angle) await tracerAngleSophia(supabase, { id: contenuLangueId }, angle);
+  return null;
+}
+
+/**
  * Garde l'angle qui a servi au placement Sophia de ce deck
  * (`contenu_langues.angle_placement`, migration 0279), pour comparer plus tard
  * les posts avec et sans angle. Écriture à part, après celle du deck : une
@@ -2237,7 +2317,7 @@ export async function assurerDeckPourLangue(
 
   const { data: contenu } = await supabase
     .from("contenus")
-    .select("id, titre, langue_source, compte_reference_id, structure_slides, pod")
+    .select("id, titre, langue_source, compte_reference_id, structure_slides, pod, creation_mode")
     .eq("id", contenuId)
     .single();
   if (!contenu) throw new Error("Contenu introuvable");
@@ -2342,7 +2422,12 @@ export async function assurerDeckPourLangue(
     await supabase.from("contenu_langues").update({ slides: deck }).eq("id", cl.id);
   }
 
-  if (!deck.some((s) => s.position_sophia)) {
+  if (!deck.some((s) => s.position_sophia) && estContenuVideo(contenu)) {
+    // Vidéo : Sophia va dans le texte. Un refus lève (l'assignation prend un
+    // autre contenu) : la traduction reste écrite, le placement sera retenté.
+    const refus = await placerSophiaDansTexteVideo(supabase, contenu, cl.id, deck, langue);
+    if (refus) throw new Error(`Vidéo ${langue} : Sophia non placée (${refus})`);
+  } else if (!deck.some((s) => s.position_sophia)) {
     const r = await placerSophiaSurDeck(supabase, contenu, cl.id, deck, langue, cibleConcurrent);
     if (r === "retry") {
       const derniere = deck[deck.length - 1];
@@ -2383,7 +2468,7 @@ async function prolongerLease(supabase: Supabase, contenuId: string): Promise<vo
 }
 
 /**
- * Stocke le résultat Fal/Replicate. verifyClean est en pause (pas d'appel Gemini).
+ * Stocke le résultat Fal/Replicate. Depuis le 24/11, `cleanImage` vérifie qu'il ne reste pas de texte (verif_texte.ts).
  *
  * Ne relance jamais : tout échec revient en `mediaId: null` avec le compteur de
  * tentatives à jour, pour que l'appelant décide (orphelin, biblio, brut).
@@ -2400,6 +2485,7 @@ async function nettoyerSlide(
   const labelEtape: Record<string, string> = {
     text_removal: "① Fal",
     replicate_text_removal: "② FALLBACK Replicate",
+    effaceur_lama: "Effaceur (Gemini + LaMa)",
     upscale: "③ Upscale SeedVR",
     c2pa: "④ Enlève clés C2PA",
     ready: "⑤ Ready",
@@ -2470,8 +2556,8 @@ async function nettoyerSlide(
           `[import nettoyage] contenu=${contenu.id} slide=${slide.position} ${line}`,
         );
       },
-      // Import TikTok slideshow : upscale Fal avant strip métadonnées.
-      { upscaleAvantStrip: true },
+      // Import TikTok slideshow : upscale Fal avant strip métadonnées ; chaque essai part d'un autre chemin.
+      { upscaleAvantStrip: true, essai: tentatives, verifierTexte: true },
     );
     propreBase64 = propre?.base64 ?? null;
     moteur = propre?.moteur;
@@ -2504,7 +2590,7 @@ async function nettoyerSlide(
   try {
     const { mime, ext } = mimeDepuisBase64(propreBase64, mimeDeclare);
     const path = `propre/${contenu.id}/${slide.position}.${ext}`;
-    const bytes = Uint8Array.from(atob(propreBase64), (c) => c.charCodeAt(0));
+    const bytes = octetsDepuisBase64(propreBase64);
     const { error: upErr } = await supabase.storage
       .from(BUCKET)
       .upload(path, bytes, {

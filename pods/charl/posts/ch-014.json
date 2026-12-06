@@ -1,0 +1,479 @@
+{
+  "id": "ch-014",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706621727106682144",
+    "vues": 403900,
+    "publie_le": "2026-11-10",
+    "accroche": "cómo arreglar tu DOPAMINA"
+  },
+  "titre": {
+    "es": "cómo dejar la multitarea (según la neurociencia)",
+    "fr": "comment arrêter le multitâche (selon les neurosciences)",
+    "it": "come smettere il multitasking (secondo le neuroscienze)",
+    "pt-BR": "como largar a multitarefa (segundo a neurociência)",
+    "de": "so hörst du auf mit multitasking (laut neurowissenschaft)",
+    "ro": "cum să renunți la multitasking (după neuroștiință)",
+    "hu": "hogyan hagyd abba a multitaskingot (az idegtudomány szerint)",
+    "es-419": "cómo dejar la multitarea (según la neurociencia)"
+  },
+  "legendes": {
+    "es": "#multitarea #concentracion #productividad #estudiar #detox",
+    "fr": "#multitache #concentration #productivite #etudier #detox",
+    "it": "#multitasking #concentrazione #produttivita #studiare #detox",
+    "pt-BR": "#multitarefa #foco #produtividade #estudos #detox",
+    "de": "#multitasking #fokus #produktivitaet #lernen #detox",
+    "ro": "#multitasking #concentrare #productivitate #invatat #detox",
+    "hu": "#multitasking #koncentracio #produktivitas #tanulas #detox",
+    "es-419": "#multitarea #concentracion #productividad #estudiar #detox"
+  },
+  "musique": {
+    "titre": "Pinegrove in the Rain",
+    "url": "https://www.tiktok.com/music/pinegrove-in-the-rain-7400988693842070277"
+  },
+  "notes": "Full test (jauge du 29/11) : accroche jamais faite chez nous. Faits vérifiés : Rubinstein, Meyer et Evans (2001, Journal of Experimental Psychology: Human Perception and Performance, université du Michigan) : chaque changement de tâche coûte du temps, d'autant plus que les tâches sont complexes ; Ophir, Nass et Wagner (2009, PNAS, Stanford) : les gros « multitâches » médiatiques sont plus distraits par l'inutile et changent moins bien de tâche ; Strayer et Johnston (2001, Psychological Science, université de l'Utah) : au téléphone, même en mains libres, on rate plus de feux et on réagit plus tard dans un simulateur. Rien de médical. Slide Sophia (4) : LOGO, cta B. Images : 3 IRM Seedream, le reste de @charl.focus ; la slide Sophia sans personne (un bureau).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s14-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7706621727106682144-1-couv1.jpg"
+        },
+        {
+          "image": "images/photos/s14-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/c-7706621727106682144-1-couv3.jpg"
+        },
+        {
+          "image": "images/photos/s14-coupes.jpg"
+        },
+        {
+          "image": "images/photos/c-7708847243444423969-1-couv4.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo dejar la",
+        "mot": "MULTITAREA",
+        "note": "(según la neurociencia)"
+      },
+      "fr": {
+        "haut": "comment arrêter le",
+        "mot": "MULTITÂCHE",
+        "note": "(selon les neurosciences)"
+      },
+      "it": {
+        "haut": "come smettere il",
+        "mot": "MULTITASKING",
+        "note": "(secondo le neuroscienze)"
+      },
+      "pt-BR": {
+        "haut": "como largar a",
+        "mot": "MULTITAREFA",
+        "note": "(segundo a neurociência)"
+      },
+      "de": {
+        "haut": "so hörst du auf mit",
+        "mot": "MULTITASKING",
+        "note": "(laut neurowissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să renunți la",
+        "mot": "MULTITASKING",
+        "note": "(după neuroștiință)"
+      },
+      "hu": {
+        "haut": "hogyan hagyd abba a",
+        "mot": "MULTITASKINGOT",
+        "note": "(az idegtudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo dejar la",
+        "mot": "MULTITAREA",
+        "note": "(según la neurociencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/c-7708438221717294358-1-couv0.jpg"
+        },
+        {
+          "image": "images/photos/c-7709180798422813974-4-p1.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no haces dos cosas.",
+        "paragraphes": [
+          "contestas un mensaje, miras un vídeo y estudias a la vez. y crees que **así rindes más**.",
+          "en 2001, unos investigadores de michigan midieron que cada cambio de tarea **cuesta tiempo**, y más cuanto más difícil es la tarea.",
+          "tu cerebro no hace dos cosas: **salta de una a otra**. y acabas cansado y con menos hecho."
+        ]
+      },
+      "fr": {
+        "titre": "pas deux choses.",
+        "paragraphes": [
+          "tu réponds à un message, regardes une vidéo et étudies en même temps. et tu crois **que tu es plus efficace**.",
+          "en 2001, des chercheurs du michigan ont mesuré que chaque changement de tâche **coûte du temps**, d'autant plus que la tâche est difficile.",
+          "ton cerveau ne fait pas deux choses: **il saute de l'une à l'autre**. et tu finis fatigué, avec moins de fait."
+        ]
+      },
+      "it": {
+        "titre": "non fai due cose.",
+        "paragraphes": [
+          "rispondi a un messaggio, guardi un video e studi insieme. e pensi di **rendere di più**.",
+          "nel 2001, alcuni ricercatori del michigan misurarono che ogni cambio di compito **costa tempo**, tanto più quanto il compito è difficile.",
+          "il cervello non fa due cose: **salta dall'una all'altra**. e finisci stanco e con meno fatto."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não são duas.",
+        "paragraphes": [
+          "responde uma mensagem, vê um vídeo e estuda ao mesmo tempo. e acha que **rende mais assim**.",
+          "em 2001, pesquisadores de michigan mediram que cada troca de tarefa **custa tempo**, e mais quanto mais difícil é a tarefa.",
+          "seu cérebro não faz duas coisas: **pula de uma pra outra**. e você termina cansado e com menos feito."
+        ]
+      },
+      "de": {
+        "titre": "nicht zwei dinge.",
+        "paragraphes": [
+          "du antwortest auf eine nachricht, schaust ein video und lernst gleichzeitig. und glaubst, **so schaffst du mehr**.",
+          "2001 maßen forschende in michigan, dass jeder aufgabenwechsel **zeit kostet**, umso mehr, je schwerer die aufgabe ist.",
+          "dein gehirn macht nicht zwei dinge: **es springt hin und her**. und am ende bist du müde und hast weniger geschafft."
+        ]
+      },
+      "ro": {
+        "titre": "nu faci două lucruri.",
+        "paragraphes": [
+          "răspunzi la un mesaj, te uiți la un video și înveți în același timp. și crezi că **așa randezi mai mult**.",
+          "în 2001, niște cercetători din michigan au măsurat că fiecare schimbare de sarcină **costă timp**, cu atât mai mult cu cât sarcina e mai grea.",
+          "creierul tău nu face două lucruri: **sare de la unul la altul**. și termini obosit și cu mai puțin făcut."
+        ]
+      },
+      "hu": {
+        "titre": "nem két dolog.",
+        "paragraphes": [
+          "válaszolsz egy üzenetre, nézel egy videót és tanulsz egyszerre. és azt hiszed, **így többet haladsz**.",
+          "2001-ben michigani kutatók megmérték, hogy minden feladatváltás **időbe kerül**, annál többe, minél nehezebb a feladat.",
+          "az agyad nem csinál két dolgot: **ugrál az egyikről a másikra**. a végén fáradt vagy, és kevesebb lett kész."
+        ]
+      },
+      "es-419": {
+        "titre": "no haces dos cosas.",
+        "paragraphes": [
+          "contestas un mensaje, miras un vídeo y estudias a la vez. y crees que **así rindes más**.",
+          "en 2001, unos investigadores de michigan midieron que cada cambio de tarea **cuesta tiempo**, y más cuanto más difícil es la tarea.",
+          "tu cerebro no hace dos cosas: **salta de una a otra**. y acabas cansado y con menos hecho."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/c-7709180798422813974-4-p0.jpg"
+        },
+        {
+          "image": "images/photos/c-7709180798422813974-1-couv2.jpg"
+        }
+      ],
+      "es": {
+        "titre": "los que más lo hacen",
+        "paragraphes": [
+          "en stanford compararon a gente que hace **muchas cosas a la vez** con pantallas con gente que casi no lo hace.",
+          "los multitarea se distraían **más con lo que no importaba** y les costaba más cambiar de tarea.",
+          "no te vuelves mejor: **te vuelves más distraído**."
+        ]
+      },
+      "fr": {
+        "titre": "ceux qui le font le plus",
+        "paragraphes": [
+          "à stanford, on a comparé des gens qui font **plein de choses à la fois** sur écran avec des gens qui ne le font presque jamais.",
+          "les multitâches étaient **plus distraits par l'inutile** et changeaient moins bien de tâche.",
+          "tu ne deviens pas meilleur: **tu deviens plus distrait**."
+        ]
+      },
+      "it": {
+        "titre": "chi lo fa di più",
+        "paragraphes": [
+          "a stanford hanno confrontato chi fa **tante cose insieme** con gli schermi con chi non lo fa quasi mai.",
+          "i multitasker si distraevano **di più con ciò che non conta** e facevano più fatica a cambiare compito.",
+          "non diventi più bravo: **diventi più distratto**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "quem mais faz",
+        "paragraphes": [
+          "em stanford compararam gente que faz **muitas coisas ao mesmo tempo** nas telas com gente que quase não faz.",
+          "os multitarefa se distraíam **mais com o que não importava** e tinham mais dificuldade de trocar de tarefa.",
+          "você não fica melhor: **fica mais distraído**."
+        ]
+      },
+      "de": {
+        "titre": "wer es am meisten tut",
+        "paragraphes": [
+          "in stanford verglich man menschen, die **ständig mehreres gleichzeitig** an bildschirmen machen, mit denen, die das kaum tun.",
+          "die multitasker ließen sich **stärker von unwichtigem ablenken** und wechselten schlechter zwischen aufgaben.",
+          "du wirst nicht besser: **du wirst zerstreuter**."
+        ]
+      },
+      "ro": {
+        "titre": "cei care o fac cel mai mult",
+        "paragraphes": [
+          "la stanford au comparat oameni care fac **multe lucruri deodată** pe ecrane cu oameni care aproape nu o fac.",
+          "cei multitasking erau **mai distrași de ce nu conta** și schimbau mai greu de la o sarcină la alta.",
+          "nu devii mai bun: **devii mai distras**."
+        ]
+      },
+      "hu": {
+        "titre": "akik a legtöbbet csinálják",
+        "paragraphes": [
+          "a stanfordon összehasonlították azokat, akik **sok mindent csinálnak egyszerre** képernyőkön, azokkal, akik szinte soha.",
+          "a multitaskerek **jobban elterelődtek a lényegtelen dolgokon**, és nehezebben váltottak feladatot.",
+          "nem leszel jobb: **szétszórtabb leszel**."
+        ]
+      },
+      "es-419": {
+        "titre": "los que más lo hacen",
+        "paragraphes": [
+          "en stanford compararon a gente que hace **muchas cosas a la vez** con pantallas con gente que casi no lo hace.",
+          "los multitarea se distraían **más con lo que no importaba** y les costaba más cambiar de tarea.",
+          "no te vuelves mejor: **te vuelves más distraído**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/c-7708438221717294358-4-p1.jpg"
+        }
+      ],
+      "es": {
+        "titre": "una sola cosa",
+        "paragraphes": [
+          "entrena lo contrario: **una sola cosa, de principio a fin**.",
+          "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: 10 minutos, un tema, un quiz al final.",
+          "**sin otra pestaña abierta**. al acabar, sé que la he hecho entera."
+        ]
+      },
+      "fr": {
+        "titre": "une seule chose",
+        "paragraphes": [
+          "entraîne l'inverse: **une seule chose, du début à la fin**.",
+          "le soir, au lieu d'ouvrir tiktok, je fais **la leçon du jour sur Sophia**: 10 minutes, un sujet, un quiz à la fin.",
+          "**aucun autre onglet ouvert**. à la fin, je sais que je l'ai faite en entier."
+        ]
+      },
+      "it": {
+        "titre": "una cosa sola",
+        "paragraphes": [
+          "allena il contrario: **una cosa sola, dall'inizio alla fine**.",
+          "la sera, invece di aprire tiktok, faccio **la lezione del giorno su Sophia**: 10 minuti, un tema, un quiz alla fine.",
+          "**nessun'altra scheda aperta**. alla fine so di averla fatta tutta."
+        ]
+      },
+      "pt-BR": {
+        "titre": "uma coisa só",
+        "paragraphes": [
+          "treina o contrário: **uma coisa só, do começo ao fim**.",
+          "à noite, em vez de abrir o tiktok, faço **a lição do dia no Sophia**: 10 minutos, um tema, um quiz no final.",
+          "**sem outra aba aberta**. no fim, sei que fiz inteira."
+        ]
+      },
+      "de": {
+        "titre": "nur eine sache",
+        "paragraphes": [
+          "trainier das gegenteil: **eine sache, von anfang bis ende**.",
+          "abends mache ich statt tiktok **die lektion des tages in Sophia**: 10 minuten, ein thema, ein quiz am ende.",
+          "**kein anderer tab offen**. am ende weiß ich, dass ich sie ganz gemacht habe."
+        ]
+      },
+      "ro": {
+        "titre": "un singur lucru",
+        "paragraphes": [
+          "antrenează opusul: **un singur lucru, de la început la sfârșit**.",
+          "seara, în loc să deschid tiktok, fac **lecția zilei în Sophia**: 10 minute, o temă, un quiz la final.",
+          "**fără alt tab deschis**. la final, știu că am făcut-o întreagă."
+        ]
+      },
+      "hu": {
+        "titre": "csak egy dolog",
+        "paragraphes": [
+          "az ellenkezőjét edzd: **egy dolgot, az elejétől a végéig**.",
+          "este a tiktok helyett **megcsinálom a napi leckét a Sophia appban**: 10 perc, egy téma, egy kvíz a végén.",
+          "**semmi más lap nincs nyitva**. a végén tudom, hogy végigcsináltam."
+        ]
+      },
+      "es-419": {
+        "titre": "una sola cosa",
+        "paragraphes": [
+          "entrena lo contrario: **una sola cosa, de principio a fin**.",
+          "por la noche, en vez de abrir tiktok, hago **la lección del día en Sophia**: 10 minutos, un tema, un quiz al final.",
+          "**sin otra pestaña abierta**. al acabar, sé que la he hecho entera."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/c-7710656896583142678-1-couv0.jpg"
+        },
+        {
+          "image": "images/photos/c-7706621727106682144-2-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "ni al volante.",
+        "paragraphes": [
+          "en la universidad de utah, unas personas condujeron en un simulador **hablando por teléfono**.",
+          "se saltaban más semáforos y frenaban más tarde, **aunque fuera con manos libres**.",
+          "si hasta conducir se resiente, imagina **estudiar con el móvil al lado**."
+        ]
+      },
+      "fr": {
+        "titre": "même pas au volant.",
+        "paragraphes": [
+          "à l'université de l'utah, des gens ont conduit dans un simulateur **en parlant au téléphone**.",
+          "ils grillaient plus de feux et freinaient plus tard, **même en mains libres**.",
+          "si même la conduite en pâtit, imagine **étudier avec le téléphone à côté**."
+        ]
+      },
+      "it": {
+        "titre": "nemmeno alla guida.",
+        "paragraphes": [
+          "all'università dello utah, alcune persone guidarono in un simulatore **parlando al telefono**.",
+          "passavano più rossi e frenavano più tardi, **anche col vivavoce**.",
+          "se ne risente perfino la guida, immagina **studiare col telefono accanto**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "nem no volante.",
+        "paragraphes": [
+          "na universidade de utah, pessoas dirigiram num simulador **falando ao telefone**.",
+          "passavam mais sinais vermelhos e freavam mais tarde, **mesmo no viva-voz**.",
+          "se até dirigir piora, imagina **estudar com o celular do lado**."
+        ]
+      },
+      "de": {
+        "titre": "nicht mal am steuer.",
+        "paragraphes": [
+          "an der university of utah fuhren menschen in einem simulator und **telefonierten dabei**.",
+          "sie übersahen mehr rote ampeln und bremsten später, **auch mit freisprechanlage**.",
+          "wenn schon das fahren leidet, stell dir **lernen mit dem handy daneben** vor."
+        ]
+      },
+      "ro": {
+        "titre": "nici la volan.",
+        "paragraphes": [
+          "la universitatea din utah, niște oameni au condus într-un simulator **vorbind la telefon**.",
+          "treceau mai des pe roșu și frânau mai târziu, **chiar și cu mâinile libere**.",
+          "dacă până și condusul are de suferit, imaginează-ți **învățatul cu telefonul lângă tine**."
+        ]
+      },
+      "hu": {
+        "titre": "volánnál sem.",
+        "paragraphes": [
+          "az utahi egyetemen emberek egy szimulátorban vezettek, **miközben telefonáltak**.",
+          "több piros lámpán hajtottak át és később fékeztek, **még kihangosítóval is**.",
+          "ha még a vezetés is romlik, képzeld el **a tanulást a telefon mellett**."
+        ]
+      },
+      "es-419": {
+        "titre": "ni al volante.",
+        "paragraphes": [
+          "en la universidad de utah, unas personas condujeron en un simulador **hablando por teléfono**.",
+          "se saltaban más semáforos y frenaban más tarde, **aunque fuera con manos libres**.",
+          "si hasta conducir se resiente, imagina **estudiar con el celular al lado**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/c-7706258701463653664-1-couv3.jpg"
+        }
+      ],
+      "es": {
+        "titre": "haz una cosa cada vez.",
+        "paragraphes": [
+          "terminarás antes y **con la cabeza más fresca**.",
+          "cierra todo lo demás y **empieza por una**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para tu próxima tarde **de estudio**."
+        ]
+      },
+      "fr": {
+        "titre": "une chose à la fois.",
+        "paragraphes": [
+          "tu finiras plus tôt et **la tête plus légère**.",
+          "ferme tout le reste et **commence par une**.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour ta prochaine après-midi **de révisions**."
+        ]
+      },
+      "it": {
+        "titre": "una cosa alla volta.",
+        "paragraphes": [
+          "finirai prima e **con la testa più fresca**.",
+          "chiudi tutto il resto e **inizia da una**.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per il tuo prossimo pomeriggio **di studio**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "uma coisa de cada vez.",
+        "paragraphes": [
+          "você vai terminar antes e **com a cabeça mais leve**.",
+          "fecha todo o resto e **começa por uma**.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pra sua próxima tarde **de estudo**."
+        ]
+      },
+      "de": {
+        "titre": "eins nach dem anderen.",
+        "paragraphes": [
+          "du bist früher fertig und **hast einen freieren kopf**.",
+          "schließ alles andere und **fang mit einem an**.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für deinen nächsten **lernnachmittag**."
+        ]
+      },
+      "ro": {
+        "titre": "un lucru pe rând.",
+        "paragraphes": [
+          "vei termina mai repede și **cu mintea mai limpede**.",
+          "închide tot restul și **începe cu unul**.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru următoarea ta după-amiază **de învățat**."
+        ]
+      },
+      "hu": {
+        "titre": "egyszerre egy dolgot.",
+        "paragraphes": [
+          "hamarabb végzel, és **frissebb lesz a fejed**.",
+          "zárj be minden mást, és **kezdd egyetlen dologgal**.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el a következő **tanulós délutánodra**."
+        ]
+      },
+      "es-419": {
+        "titre": "haz una cosa cada vez.",
+        "paragraphes": [
+          "terminarás antes y **con la cabeza más fresca**.",
+          "cierra todo lo demás y **empieza por una**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para tu próxima tarde **de estudio**."
+        ]
+      }
+    }
+  ]
+}

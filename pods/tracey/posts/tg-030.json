@@ -1,0 +1,730 @@
+{
+ "id": "tg-030",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies for adhd brains on a sunday",
+  "bg": "10/10 хобита за адхд мозъци в неделя",
+  "cs": "10/10 koníčků pro adhd mozek na neděli",
+  "de": "10/10 hobbys für adhs-köpfe am sonntag",
+  "el": "10/10 χόμπι για μυαλά με ΔΕΠΥ την κυριακή",
+  "es-419": "10/10 hobbies para cerebros con tdah un domingo",
+  "fr": "10/10 loisirs pour les tdah le dimanche",
+  "hu": "10/10 hobbi adhd-s agyaknak vasárnapra",
+  "it": "10/10 hobby per cervelli adhd la domenica",
+  "lv": "10/10 hobiji adhd smadzenēm svētdienā",
+  "pt-BR": "10/10 hobbies pra cérebros com tdah no domingo",
+  "ro": "10/10 hobby-uri pentru creiere cu adhd duminica",
+  "sr": "10/10 hobija za adhd mozak nedeljom",
+  "tr": "10/10 dehb'li beyinler için pazar hobileri"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #sunday #focus #brain",
+  "bg": "#адхд #хобита #неделя #фокус #мозък",
+  "cs": "#adhd #konicky #nedele #fokus #mozek",
+  "de": "#adhs #hobbys #sonntag #fokus #gehirn",
+  "el": "#δεπυ #χόμπι #κυριακή #συγκέντρωση #εγκέφαλος",
+  "es-419": "#tdah #hobbies #domingo #enfoque #cerebro",
+  "fr": "#tdah #loisirs #dimanche #concentration #cerveau",
+  "hu": "#adhd #hobbi #vasárnap #fókusz #agy",
+  "it": "#adhd #hobby #domenica #concentrazione #cervello",
+  "lv": "#adhd #hobiji #svētdiena #fokuss #smadzenes",
+  "pt-BR": "#tdah #hobbies #domingo #foco #cerebro",
+  "ro": "#adhd #hobbyuri #duminica #focus #creier",
+  "sr": "#adhd #hobi #nedelja #fokus #mozak",
+  "tr": "#dehb #hobi #pazar #odak #beyin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains on a sunday », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-030). Slide Atala sur une photo de course de la banque (1ee6c671), slide Artura sur un tableau ou un musée de la banque (b132d051), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« healthy sunday meal prep », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
+ "banque": {
+  "images/banque/a-statue-salle.jpg": "b132d051-8233-4044-b670-10b3a5c91170",
+  "images/banque/repas-030.jpg": "79c88fdd-5e7b-48e3-a42e-ac25976ec79b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-030.jpg",
+   "en": {
+    "titre": "10/10 hobbies for adhd brains\non a sunday",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита за адхд\nмозъци в неделя",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků pro adhd mozek\nna neděli",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 hobbys für adhs-\nköpfe am sonntag",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι για μυαλά με\nΔΕΠΥ την κυριακή",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies para cerebros\ncon tdah un domingo",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs pour les tdah\nle dimanche",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hobbi adhd-s agyaknak\nvasárnapra",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby per cervelli\nadhd la domenica",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji adhd smadzenēm\nsvētdienā",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies pra cérebros\ncom tdah no domingo",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri pentru\ncreiere cu adhd duminica",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 hobija za adhd mozak\nnedeljom",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'li beyinler için\npazar hobileri",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-fermier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "the farmers market",
+    "accroche": "colors, smells and _a small mission_",
+    "colonne": [
+     "picking fruit for the week is a mini treasure hunt that keeps your senses busy for an hour"
+    ],
+    "chute": "go early with a list of three things"
+   },
+   "bg": {
+    "nom": "фермерският пазар",
+    "accroche": "цветове, аромати и _малка мисия_",
+    "colonne": [
+     "изборът на плодове за седмицата е малък лов на съкровища, който държи сетивата ти заети цял час"
+    ],
+    "chute": "иди рано със списък от три неща"
+   },
+   "cs": {
+    "nom": "farmářský trh",
+    "accroche": "barvy, vůně a _malá mise_",
+    "colonne": [
+     "vybírat ovoce na celý týden je malý hon za pokladem, který na hodinu zaměstná smysly"
+    ],
+    "chute": "jdi brzy se seznamem tří věcí"
+   },
+   "de": {
+    "nom": "der bauernmarkt",
+    "accroche": "farben, gerüche und _eine kleine mission_",
+    "colonne": [
+     "obst für die woche auszusuchen ist eine kleine schatzsuche, die deine sinne eine stunde lang beschäftigt"
+    ],
+    "chute": "geh früh mit einer liste von drei dingen"
+   },
+   "el": {
+    "nom": "η λαϊκή αγορά",
+    "accroche": "χρώματα, μυρωδιές και _μια μικρή αποστολή_",
+    "colonne": [
+     "το να διαλέγεις φρούτα για την εβδομάδα είναι ένα μικρό κυνήγι θησαυρού για μια ώρα"
+    ],
+    "chute": "πήγαινε νωρίς με λίστα τριών πραγμάτων"
+   },
+   "es-419": {
+    "nom": "el mercado",
+    "accroche": "colores, olores y _una mini misión_",
+    "colonne": [
+     "elegir la fruta de la semana es una pequeña búsqueda del tesoro que ocupa tus sentidos una hora"
+    ],
+    "chute": "ve temprano con una lista de tres cosas"
+   },
+   "fr": {
+    "nom": "le marché",
+    "accroche": "des couleurs, des odeurs et _une petite mission_",
+    "colonne": [
+     "choisir les fruits de la semaine est une mini chasse au trésor qui occupe tes sens pendant une heure"
+    ],
+    "chute": "vas-y tôt avec une liste de trois choses"
+   },
+   "hu": {
+    "nom": "termelői piac",
+    "accroche": "színek, illatok és egy _kis küldetés_",
+    "colonne": [
+     "a heti gyümölcs kiválasztása mini kincsvadászat, ami egy órára lefoglalja az érzékeidet"
+    ],
+    "chute": "menj korán egy háromtételes listával"
+   },
+   "it": {
+    "nom": "il mercato contadino",
+    "accroche": "colori, profumi e _una piccola missione_",
+    "colonne": [
+     "scegliere la frutta della settimana è una mini caccia al tesoro che tiene occupati i sensi per un'ora"
+    ],
+    "chute": "vai presto con una lista di tre cose"
+   },
+   "lv": {
+    "nom": "zemnieku tirgus",
+    "accroche": "krāsas, smaržas un _maza misija_",
+    "colonne": [
+     "augļu izvēle nedēļai ir maza dārgumu meklēšana, kas stundu tur maņas aizņemtas"
+    ],
+    "chute": "ej agri ar trīs lietu sarakstu"
+   },
+   "pt-BR": {
+    "nom": "a feira",
+    "accroche": "cores, cheiros e _uma missão_",
+    "colonne": [
+     "escolher as frutas da semana é uma mini caça ao tesouro que ocupa seus sentidos por uma hora"
+    ],
+    "chute": "vá cedo com uma lista de três coisas"
+   },
+   "ro": {
+    "nom": "piața de legume",
+    "accroche": "culori, mirosuri și _o mică misiune_",
+    "colonne": [
+     "să alegi fructe pentru toată săptămâna e o mică vânătoare de comori care îți ține simțurile ocupate o oră"
+    ],
+    "chute": "mergi devreme cu o listă de trei lucruri"
+   },
+   "sr": {
+    "nom": "pijaca",
+    "accroche": "boje, mirisi i _mala misija_",
+    "colonne": [
+     "biranje voća za celu nedelju je mini lov na blago koji ti zaokupi čula na sat vremena"
+    ],
+    "chute": "idi rano sa spiskom od tri stvari"
+   },
+   "tr": {
+    "nom": "üretici pazarı",
+    "accroche": "renkler, kokular ve _küçük bir görev_",
+    "colonne": [
+     "haftalık meyve seçmek, duyularını bir saat meşgul eden küçük bir hazine avı"
+    ],
+    "chute": "erken git, üç şeylik bir listeyle"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-statue-salle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a quiet museum hour",
+    "accroche": "one room, _one statue_, _no rush_",
+    "colonne": [
+     "a calm sunday visit gives your brain something new to look at without any noise",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "go right when it opens"
+   },
+   "bg": {
+    "nom": "тих час в музея",
+    "accroche": "една зала, _една статуя_, _без бързане_",
+    "colonne": [
+     "спокойното неделно посещение дава на мозъка ти нещо ново за гледане, без никакъв шум",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "иди веднага щом отвори"
+   },
+   "cs": {
+    "nom": "klidná hodina v muzeu",
+    "accroche": "jeden sál, _jedna socha_, _žádný spěch_",
+    "colonne": [
+     "klidná nedělní návštěva dá mozku něco nového na pohled bez hluku",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jdi hned po otevření"
+   },
+   "de": {
+    "nom": "eine stille museumsstunde",
+    "accroche": "ein raum, _eine statue_, _keine eile_",
+    "colonne": [
+     "ein ruhiger sonntagsbesuch gibt deinem kopf etwas neues zum anschauen, ganz ohne lärm",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "geh gleich zur öffnung"
+   },
+   "el": {
+    "nom": "μια ήσυχη ώρα στο μουσείο",
+    "accroche": "μια αίθουσα, _ένα άγαλμα_, _καμία βιασύνη_",
+    "colonne": [
+     "μια ήρεμη κυριακάτικη επίσκεψη δίνει στο μυαλό κάτι νέο να δει χωρίς θόρυβο",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "πήγαινε μόλις ανοίξει"
+   },
+   "es-419": {
+    "nom": "una hora en el museo",
+    "accroche": "una sala, _una estatua_, _sin prisa_",
+    "colonne": [
+     "una visita tranquila de domingo le da a tu cerebro algo nuevo que ver sin nada de ruido",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "ve justo cuando abre"
+   },
+   "fr": {
+    "nom": "une heure au musée",
+    "accroche": "une salle, _une statue_, _aucune hâte_",
+    "colonne": [
+     "une visite calme le dimanche donne à ton cerveau du nouveau à regarder sans aucun bruit",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "vas-y dès l'ouverture"
+   },
+   "hu": {
+    "nom": "egy csendes múzeumi óra",
+    "accroche": "egy terem, _egy szobor_, _semmi rohanás_",
+    "colonne": [
+     "egy nyugodt vasárnapi látogatás valami újat ad az agynak, zaj nélkül",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "menj rögtön nyitáskor"
+   },
+   "it": {
+    "nom": "un'ora al museo",
+    "accroche": "una sala, _una statua_, _nessuna fretta_",
+    "colonne": [
+     "una visita tranquilla di domenica dà al cervello qualcosa di nuovo da guardare senza rumore",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "vai appena apre"
+   },
+   "lv": {
+    "nom": "mierīga stunda muzejā",
+    "accroche": "viena zāle, _viena statuja_, _bez steigas_",
+    "colonne": [
+     "mierīgs svētdienas apmeklējums dod prātam kaut ko jaunu, uz ko skatīties bez trokšņa",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "ej tieši pie atvēršanas"
+   },
+   "pt-BR": {
+    "nom": "uma hora tranquila no museu",
+    "accroche": "uma sala, _uma estátua_, _sem pressa_",
+    "colonne": [
+     "uma visita calma de domingo dá ao cérebro algo novo pra ver, sem barulho",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "vá assim que abrir"
+   },
+   "ro": {
+    "nom": "o oră liniștită la muzeu",
+    "accroche": "o sală, _o statuie_, _fără grabă_",
+    "colonne": [
+     "o vizită calmă de duminică îi dă creierului ceva nou de privit, fără niciun zgomot",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "mergi chiar la deschidere"
+   },
+   "sr": {
+    "nom": "mirni sat u muzeju",
+    "accroche": "jedna sala, _jedna statua_, _bez žurbe_",
+    "colonne": [
+     "mirna nedeljna poseta daje mozgu nešto novo da gleda, bez buke",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "idi čim se otvori"
+   },
+   "tr": {
+    "nom": "sakin bir müze saati",
+    "accroche": "bir salon, _bir heykel_, _acele yok_",
+    "colonne": [
+     "sakin bir pazar ziyareti, beynine gürültü olmadan bakacak yeni bir şey verir",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "tam açıldığında git"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cerf-volant.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "flying a kite",
+    "accroche": "the wind _changes_, so you _react_",
+    "colonne": [
+     "you watch, pull and adjust all the time, and the kite tells you instantly if you got it right"
+    ],
+    "chute": "a cheap kite and a windy hill"
+   },
+   "bg": {
+    "nom": "пускане на хвърчило",
+    "accroche": "вятърът _се мени_, затова _реагираш_",
+    "colonne": [
+     "гледаш, дърпаш и коригираш постоянно, а хвърчилото веднага ти казва дали си го направил правилно"
+    ],
+    "chute": "евтино хвърчило и ветровит хълм"
+   },
+   "cs": {
+    "nom": "pouštění draka",
+    "accroche": "vítr se _mění_, tak _reaguješ_",
+    "colonne": [
+     "pořád sleduješ, tahneš a upravuješ a drak ti hned ukáže, jestli to bylo správně"
+    ],
+    "chute": "levný drak a větrný kopec"
+   },
+   "de": {
+    "nom": "drachen steigen lassen",
+    "accroche": "der wind _ändert sich_, also _reagierst_ du",
+    "colonne": [
+     "du schaust, ziehst und korrigierst ständig, und der drachen zeigt dir sofort, ob es geklappt hat"
+    ],
+    "chute": "ein billiger drachen und ein windiger hügel"
+   },
+   "el": {
+    "nom": "χαρταετός",
+    "accroche": "ο αέρας _αλλάζει_, άρα _αντιδράς_",
+    "colonne": [
+     "κοιτάς, τραβάς και διορθώνεις συνέχεια, και ο χαρταετός σου δείχνει αμέσως αν τα πήγες καλά"
+    ],
+    "chute": "ένας φθηνός χαρταετός και ένας λόφος με αέρα"
+   },
+   "es-419": {
+    "nom": "volar un papalote",
+    "accroche": "el viento _cambia_, así que _reaccionas_",
+    "colonne": [
+     "miras, jalas y ajustas todo el tiempo, y el papalote te dice al instante si lo hiciste bien"
+    ],
+    "chute": "un papalote barato y una colina con viento"
+   },
+   "fr": {
+    "nom": "le cerf-volant",
+    "accroche": "le vent _change_, alors tu _réagis_",
+    "colonne": [
+     "tu regardes, tu tires, tu ajustes sans arrêt, et le cerf-volant te dit tout de suite si c'est bon"
+    ],
+    "chute": "un cerf-volant pas cher et une colline venteuse"
+   },
+   "hu": {
+    "nom": "sárkányeregetés",
+    "accroche": "a szél _változik_, te _reagálsz_",
+    "colonne": [
+     "folyton figyelsz, húzol és igazítasz, és a sárkány azonnal megmutatja, ha jól csináltad"
+    ],
+    "chute": "egy olcsó sárkány és egy szeles domb"
+   },
+   "it": {
+    "nom": "far volare un aquilone",
+    "accroche": "il vento _cambia_, quindi tu _reagisci_",
+    "colonne": [
+     "guardi, tiri e aggiusti di continuo, e l'aquilone ti dice subito se hai fatto bene"
+    ],
+    "chute": "un aquilone economico e una collina ventosa"
+   },
+   "lv": {
+    "nom": "pūķa laišana",
+    "accroche": "vējš _mainās_, un tu _reaģē_",
+    "colonne": [
+     "tu visu laiku vēro, velc un pielāgo, un pūķis uzreiz parāda, vai izdarīji pareizi"
+    ],
+    "chute": "lēts pūķis un vējains pakalns"
+   },
+   "pt-BR": {
+    "nom": "soltar pipa",
+    "accroche": "o vento _muda_, então você _reage_",
+    "colonne": [
+     "você observa, puxa e ajusta o tempo todo, e a pipa mostra na hora se você acertou"
+    ],
+    "chute": "uma pipa barata e um morro com vento"
+   },
+   "ro": {
+    "nom": "înălțat zmeul",
+    "accroche": "vântul _se schimbă_, așa că _reacționezi_",
+    "colonne": [
+     "privești, tragi și ajustezi tot timpul, iar zmeul îți arată imediat dacă ai făcut-o bine"
+    ],
+    "chute": "un zmeu ieftin și un deal cu vânt"
+   },
+   "sr": {
+    "nom": "puštanje zmaja",
+    "accroche": "vetar se _menja_, pa ti _reaguješ_",
+    "colonne": [
+     "stalno gledaš, vučeš i podešavaš, a zmaj ti odmah pokaže da li si dobro uradio"
+    ],
+    "chute": "jeftin zmaj i vetrovito brdo"
+   },
+   "tr": {
+    "nom": "uçurtma uçurmak",
+    "accroche": "rüzgar _değişir_, sen de _tepki verirsin_",
+    "colonne": [
+     "sürekli izler, çeker ve ayarlarsın; uçurtma doğru yapıp yapmadığını anında söyler"
+    ],
+    "chute": "ucuz bir uçurtma ve rüzgarlı bir tepe"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-030.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "healthy sunday meal prep",
+    "accroche": "cook once, _eat well_ all week",
+    "colonne": [
+     "a sunday batch means five fewer decisions on the days your brain is already tired",
+     "i check my prep boxes with the calyra app so each one has enough protein"
+    ],
+    "chute": "one tray of meat, one of vegetables, one pot of grains"
+   },
+   "de": {
+    "nom": "gesundes meal prep am sonntag",
+    "accroche": "einmal kochen, _gut essen_ die ganze woche",
+    "colonne": [
+     "eine sonntagsportion heißt fünf entscheidungen weniger an tagen, an denen dein gehirn schon müde ist",
+     "ich prüfe meine boxen mit der calyra-app, damit jede genug protein hat"
+    ],
+    "chute": "ein blech fleisch, ein blech gemüse, ein topf getreide"
+   },
+   "bg": {
+    "nom": "здравословно неделно meal prep",
+    "accroche": "готви веднъж, _яж добре_ цяла седмица",
+    "colonne": [
+     "неделното готвене значи пет решения по-малко в дните, когато мозъкът ти вече е уморен",
+     "проверявам кутиите си с приложението calyra, така че всяка да има достатъчно протеин"
+    ],
+    "chute": "тава месо, тава зеленчуци, тенджера зърнени"
+   },
+   "ro": {
+    "nom": "meal prep sănătos duminica",
+    "accroche": "gătești o dată, _mănânci bine_ toată săptămâna",
+    "colonne": [
+     "o tură de duminică înseamnă cinci decizii mai puțin în zilele în care creierul e deja obosit",
+     "îmi verific caserolele cu aplicația calyra ca fiecare să aibă destule proteine"
+    ],
+    "chute": "o tavă de carne, una de legume, o oală de cereale"
+   },
+   "hu": {
+    "nom": "egészséges vasárnapi meal prep",
+    "accroche": "főzz egyszer, _egyél jól_ egész héten",
+    "colonne": [
+     "egy vasárnapi adag öt döntéssel kevesebb azokon a napokon, amikor az agyad már fáradt",
+     "a calyra alkalmazással nézem meg a dobozaimat, hogy mindegyikben elég fehérje legyen"
+    ],
+    "chute": "egy tálca hús, egy zöldség, egy fazék gabona"
+   },
+   "sr": {
+    "nom": "zdrava nedeljna priprema",
+    "accroche": "skuvaj jednom, _jedi dobro_ celu nedelju",
+    "colonne": [
+     "nedeljna priprema znači pet odluka manje u danima kad je mozak već umoran",
+     "proverim kutije aplikacijom calyra da svaka ima dovoljno proteina"
+    ],
+    "chute": "pleh mesa, pleh povrća, lonac žitarica"
+   },
+   "pt-BR": {
+    "nom": "marmitas saudáveis de domingo",
+    "accroche": "cozinhe uma vez, _coma bem_ a semana",
+    "colonne": [
+     "as marmitas de domingo são cinco decisões a menos nos dias em que o cérebro já está cansado",
+     "confiro as marmitas com o app calyra pra cada uma ter proteína suficiente"
+    ],
+    "chute": "uma assadeira de carne, uma de legumes, uma panela de grãos"
+   },
+   "fr": {
+    "nom": "un meal prep sain le dimanche",
+    "accroche": "cuisine une fois, _mange bien_ toute la semaine",
+    "colonne": [
+     "une fournée le dimanche, c'est cinq décisions de moins les jours où ton cerveau est déjà fatigué",
+     "je vérifie mes boîtes avec l'appli calyra pour que chacune ait assez de protéines"
+    ],
+    "chute": "une plaque de viande, une de légumes, des céréales"
+   },
+   "it": {
+    "nom": "meal prep sano la domenica",
+    "accroche": "cucina una volta, _mangia bene_ tutta la settimana",
+    "colonne": [
+     "una preparazione la domenica sono cinque decisioni in meno nei giorni in cui il cervello è già stanco",
+     "controllo i contenitori con l'app calyra perché ognuno abbia abbastanza proteine"
+    ],
+    "chute": "una teglia di carne, una di verdure, cereali"
+   },
+   "es-419": {
+    "nom": "meal prep sano el domingo",
+    "accroche": "cocina una vez, _come bien_ toda la semana",
+    "colonne": [
+     "cocinar en tanda el domingo son cinco decisiones menos en los días en que tu cerebro ya está cansado",
+     "reviso mis tuppers con la app calyra para que cada uno tenga suficiente proteína"
+    ],
+    "chute": "una charola de carne, una de verduras, granos"
+   },
+   "el": {
+    "nom": "υγιεινό meal prep την κυριακή",
+    "accroche": "μαγείρεψε μία φορά, _φάε καλά_ όλη τη βδομάδα",
+    "colonne": [
+     "μια κυριακάτικη παρτίδα σημαίνει πέντε λιγότερες αποφάσεις τις μέρες που ο εγκέφαλος είναι ήδη κουρασμένος",
+     "ελέγχω τα ταπεράκια με την εφαρμογή calyra ώστε το καθένα να έχει αρκετή πρωτεΐνη"
+    ],
+    "chute": "ένα ταψί κρέας, ένα λαχανικά, ένα δημητριακά"
+   },
+   "tr": {
+    "nom": "sağlıklı pazar hazırlığı",
+    "accroche": "bir kez pişir, _bütün hafta_ iyi ye",
+    "colonne": [
+     "pazar günkü toplu pişirme, beyninin zaten yorgun olduğu günlerde beş karar eksik demek",
+     "hazırlık kutularımı calyra uygulamasıyla kontrol ediyorum, her birinde yeterli protein olsun"
+    ],
+    "chute": "bir tepsi et, bir tepsi sebze, bir tencere tahıl"
+   },
+   "lv": {
+    "nom": "veselīga svētdienas gatavošana",
+    "accroche": "gatavo reizi, _ēd labi_ visu nedēļu",
+    "colonne": [
+     "svētdienas gatavošana nozīmē piecus lēmumus mazāk dienās, kad smadzenes jau ir nogurušas",
+     "pārbaudu kastītes ar lietotni calyra, lai katrā pietiek olbaltumvielu"
+    ],
+    "chute": "panna gaļas, panna dārzeņu, katls graudu"
+   },
+   "cs": {
+    "nom": "zdravé nedělní předvaření",
+    "accroche": "uvař jednou, _jez dobře_ celý týden",
+    "colonne": [
+     "nedělní várka znamená o pět rozhodnutí míň ve dnech, kdy je mozek už unavený",
+     "krabičky si ověřím v aplikaci calyra, aby každá měla dost bílkovin"
+    ],
+    "chute": "plech masa, plech zeleniny, hrnec obilí"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/piquenique.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a picnic",
+    "accroche": "bread, fruit and _no phone_",
+    "colonne": [
+     "sitting outside with food and a friend is the easiest way to slow a busy brain down"
+    ],
+    "chute": "pack it the night before"
+   },
+   "bg": {
+    "nom": "пикник",
+    "accroche": "хляб, плодове и _без телефон_",
+    "colonne": [
+     "да седиш навън с храна и приятел е най-лесният начин да успокоиш претоварения мозък"
+    ],
+    "chute": "приготви всичко вечерта преди това"
+   },
+   "cs": {
+    "nom": "piknik",
+    "accroche": "chleba, ovoce a _žádný telefon_",
+    "colonne": [
+     "sedět venku s jídlem a kamarádem je nejjednodušší způsob, jak zpomalit zahlcený mozek"
+    ],
+    "chute": "sbal si ho večer předem"
+   },
+   "de": {
+    "nom": "ein picknick",
+    "accroche": "brot, obst und _kein handy_",
+    "colonne": [
+     "draußen sitzen mit essen und einer freundin ist der einfachste weg, einen vollen kopf zu beruhigen"
+    ],
+    "chute": "pack alles am abend vorher"
+   },
+   "el": {
+    "nom": "πικνίκ",
+    "accroche": "ψωμί, φρούτα και _καθόλου κινητό_",
+    "colonne": [
+     "το φαγητό έξω με κάποιον είναι ο πιο εύκολος τρόπος να ηρεμήσει ένα γεμάτο μυαλό"
+    ],
+    "chute": "ετοίμασέ το από το προηγούμενο βράδυ"
+   },
+   "es-419": {
+    "nom": "un picnic",
+    "accroche": "pan, fruta y _nada de celular_",
+    "colonne": [
+     "comer afuera con alguien es la forma más fácil de calmar un cerebro acelerado"
+    ],
+    "chute": "prepáralo la noche anterior"
+   },
+   "fr": {
+    "nom": "un pique-nique",
+    "accroche": "du pain, des fruits et _pas de téléphone_",
+    "colonne": [
+     "manger dehors avec quelqu'un, c'est la façon la plus simple de calmer un cerveau agité"
+    ],
+    "chute": "prépare-le la veille"
+   },
+   "hu": {
+    "nom": "piknik",
+    "accroche": "kenyér, gyümölcs és _semmi telefon_",
+    "colonne": [
+     "kint ülni étellel és egy baráttal a legkönnyebb módja lelassítani a pörgő agyat"
+    ],
+    "chute": "pakold össze előző este"
+   },
+   "it": {
+    "nom": "un picnic",
+    "accroche": "pane, frutta e _niente telefono_",
+    "colonne": [
+     "mangiare fuori con qualcuno è il modo più semplice per calmare un cervello in corsa"
+    ],
+    "chute": "preparalo la sera prima"
+   },
+   "lv": {
+    "nom": "pikniks",
+    "accroche": "maize, augļi un _bez telefona_",
+    "colonne": [
+     "sēdēt ārā ar ēdienu un draugu ir vieglākais veids, kā nomierināt aizņemtu prātu"
+    ],
+    "chute": "sakravā to iepriekšējā vakarā"
+   },
+   "pt-BR": {
+    "nom": "piquenique",
+    "accroche": "pão, fruta e _sem celular_",
+    "colonne": [
+     "sentar ao ar livre com comida e um amigo é o jeito mais fácil de desacelerar a cabeça"
+    ],
+    "chute": "arrume tudo na noite anterior"
+   },
+   "ro": {
+    "nom": "un picnic",
+    "accroche": "pâine, fructe și _fără telefon_",
+    "colonne": [
+     "să stai afară cu mâncare și o prietenă e cel mai simplu mod de a liniști o minte agitată"
+    ],
+    "chute": "pregătește totul de cu seară"
+   },
+   "sr": {
+    "nom": "piknik",
+    "accroche": "hleb, voće i _bez telefona_",
+    "colonne": [
+     "sedenje napolju sa hranom i prijateljem je najlakši način da usporiš zauzet mozak"
+    ],
+    "chute": "spakuj ga veče pre"
+   },
+   "tr": {
+    "nom": "piknik",
+    "accroche": "ekmek, meyve ve _telefon yok_",
+    "colonne": [
+     "bir arkadaşla dışarıda yemek, yoğun bir beyni yavaşlatmanın en kolay yolu"
+    ],
+    "chute": "bir gece önceden hazırla"
+   }
+  }
+ ]
+}

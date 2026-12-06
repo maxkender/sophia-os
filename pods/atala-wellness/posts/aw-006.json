@@ -1,0 +1,539 @@
+{
+ "id": "aw-006",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7690468134733597984",
+  "vues": 49300,
+  "publie_le": "2026-09-28",
+  "accroche": "ces secrets des parisiennes toujours parfaites <3"
+ },
+ "titre": {
+  "en": "secrets of french girls who always look effortless",
+  "fr": "secrets des françaises toujours chic sans effort",
+  "de": "geheimnisse von französinnen, die immer mühelos aussehen",
+  "it": "segreti delle francesi sempre chic senza sforzo",
+  "hu": "a mindig könnyed francia lányok titkai",
+  "ro": "secretele franțuzoaicelor mereu chic fără efort",
+  "el": "τα μυστικά των γαλλίδων που δείχνουν πάντα αβίαστα κομψές"
+ },
+ "legendes": {
+  "en": "steal one, thank me later 🤍 #wellness #healthyhabits #thatgirl #selfcare #frenchgirl",
+  "fr": "pique-en une, tu me remercieras 🤍 #wellness #healthyhabits #thatgirl #selfcare #frenchgirl",
+  "de": "klau eins, danke mir später 🤍 #wellness #healthyhabits #thatgirl #selfcare #frenchgirl",
+  "it": "rubane una, mi ringrazierai 🤍 #wellness #healthyhabits #thatgirl #selfcare #frenchgirl",
+  "hu": "lopj egyet, majd megköszönöd 🤍 #wellness #healthyhabits #thatgirl #selfcare #frenchgirl",
+  "ro": "fură unul, îmi mulțumești 🤍 #wellness #healthyhabits #thatgirl #selfcare #frenchgirl",
+  "el": "κλέψε ένα, μετά με ευχαριστείς 🤍 #wellness #healthyhabits #thatgirl #selfcare #frenchgirl"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide). Famille « ces secrets des parisiennes toujours parfaites » de @healthy_with_emma6 (49,3 k, et 6,5 k, 5,1 k, 3 k pour ses reprises), transposée en « french girls ». 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : un plan à son niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Fait vérifié : des fleurs offertes et une humeur plus positive, des « vrais » sourires (Haviland-Jones et al., Evolutionary Psychology 2005). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 3d423f1c (front de mer au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V6, photo de repas repas-06.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/fr-couv-a.jpg": "838c1f6b-0a9e-442e-a2e3-a9bb567bf1b0",
+  "images/banque/fr-couv-b.jpg": "fcb92183-ea0d-4c3b-a6c2-9321bd1662fc",
+  "images/banque/fr-marche.jpg": "1ff6149a-e8c9-48d4-a9f8-e6a19482f9c9",
+  "images/banque/fr-fleurs.jpg": "038e8184-c824-49a5-8ca7-fe116478f61b",
+  "images/banque/fr-cheveux.jpg": "22012ea9-2307-4f09-88dd-5be36673415a",
+  "images/banque/fr-dejeuner.jpg": "0c4d8fcc-c19a-41fe-83de-d32b596ce631",
+  "images/banque/fr-livre.jpg": "088ad524-dad1-402b-98e6-ddea75a4f37d",
+  "images/banque/repas-06.jpg": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/fr-couv-a.jpg",
+    "images/banque/fr-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "secrets of french girls who always look effortless",
+    "note": "(no effort required)"
+   },
+   "fr": {
+    "titre": "secrets des françaises toujours chic sans effort",
+    "note": "(aucun effort requis)"
+   },
+   "de": {
+    "titre": "geheimnisse von französinnen, die immer mühelos aussehen",
+    "note": "(ganz ohne mühe)"
+   },
+   "it": {
+    "titre": "segreti delle francesi sempre chic senza sforzo",
+    "note": "(sforzo non richiesto)"
+   },
+   "hu": {
+    "titre": "a mindig könnyed francia lányok titkai",
+    "note": "(semmi erőfeszítés)"
+   },
+   "ro": {
+    "titre": "secretele franțuzoaicelor mereu chic fără efort",
+    "note": "(fără niciun efort)"
+   },
+   "el": {
+    "titre": "τα μυστικά των γαλλίδων που δείχνουν πάντα αβίαστα κομψές",
+    "note": "(καμία προσπάθεια)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/fr-marche.jpg",
+   "en": {
+    "titre": "they _walk everywhere_",
+    "intro": "the metro only if it's _really far_",
+    "paragraphes": [
+     "they move all day _without a gym_, just their own two feet",
+     "flat shoes in the bag, _headphones in_"
+    ],
+    "chute": "the city is _the workout_"
+   },
+   "fr": {
+    "titre": "elles _marchent partout_",
+    "intro": "le métro, que si c'est _vraiment loin_",
+    "paragraphes": [
+     "elles bougent tout le jour _sans salle_, sur leurs deux pieds",
+     "ballerines dans le sac, _écouteurs vissés_"
+    ],
+    "chute": "la ville, _c'est leur sport_"
+   },
+   "de": {
+    "titre": "sie _gehen alles zu fuß_",
+    "intro": "metro nur, wenn's _richtig weit_ ist",
+    "paragraphes": [
+     "sie bewegen sich ständig _ohne gym_, nur auf zwei füßen",
+     "flats in der tasche, _kopfhörer drin_"
+    ],
+    "chute": "die stadt ist _das workout_"
+   },
+   "it": {
+    "titre": "vanno _ovunque a piedi_",
+    "intro": "la metro solo se è _davvero lontano_",
+    "paragraphes": [
+     "si muovono tutto il giorno _senza palestra_, solo a piedi",
+     "ballerine in borsa, _cuffie nelle orecchie_"
+    ],
+    "chute": "la città è _l'allenamento_"
+   },
+   "hu": {
+    "titre": "_mindenhol gyalogolnak_",
+    "intro": "metró csak, ha _tényleg messze_ van",
+    "paragraphes": [
+     "egész nap mozognak _edzőterem nélkül_, csak a saját lábukon",
+     "balerina a táskában, _fülhallgató be_"
+    ],
+    "chute": "a város _az edzés_"
+   },
+   "ro": {
+    "titre": "merg _peste tot pe jos_",
+    "intro": "metroul doar dacă e _foarte departe_",
+    "paragraphes": [
+     "se mișcă toată ziua _fără sală_, doar pe picioarele lor",
+     "balerini în geantă, _căștile în urechi_"
+    ],
+    "chute": "orașul e _antrenamentul_"
+   },
+   "el": {
+    "titre": "_περπατάνε παντού_",
+    "intro": "μετρό μόνο αν είναι _πολύ μακριά_",
+    "paragraphes": [
+     "κινούνται όλη μέρα _χωρίς γυμναστήριο_, μόνο με τα πόδια τους",
+     "μπαλαρίνες στην τσάντα, _ακουστικά μέσα_"
+    ],
+    "chute": "η πόλη είναι _η προπόνηση_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/fr-fleurs.jpg",
+   "en": {
+    "titre": "fresh flowers, _every week_",
+    "intro": "not for a date. _for themselves_",
+    "paragraphes": [
+     "a study found that receiving flowers put people in _a better mood_, with real smiles",
+     "one small bunch from the market, _a glass as a vase_"
+    ],
+    "chute": "pretty things make _pretty days_"
+   },
+   "fr": {
+    "titre": "des fleurs, _chaque semaine_",
+    "intro": "pas pour un date. _pour elles-mêmes_",
+    "paragraphes": [
+     "une étude a montré que recevoir des fleurs mettait _de meilleure humeur_, avec de vrais sourires",
+     "un petit bouquet du marché, _un verre en guise de vase_"
+    ],
+    "chute": "jolies choses, _jolies journées_"
+   },
+   "de": {
+    "titre": "frische blumen, _jede woche_",
+    "intro": "nicht fürs date. _für sich selbst_",
+    "paragraphes": [
+     "eine studie fand: blumen zu bekommen sorgte für _bessere laune_, mit echtem lächeln",
+     "ein kleiner strauß vom markt, _ein glas als vase_"
+    ],
+    "chute": "schöne dinge machen _schöne tage_"
+   },
+   "it": {
+    "titre": "fiori, _ogni settimana_",
+    "intro": "non per un date. _per sé stesse_",
+    "paragraphes": [
+     "uno studio: ricevere fiori metteva _di umore migliore_, con sorrisi veri",
+     "un mazzetto dal mercato, _un bicchiere come vaso_"
+    ],
+    "chute": "le cose belle fanno _giornate belle_"
+   },
+   "hu": {
+    "titre": "friss virág, _minden héten_",
+    "intro": "nem randira. _maguknak_",
+    "paragraphes": [
+     "egy kutatásban a virág ajándékba _jobb kedvre derítette_ az embereket, őszinte mosolyokkal",
+     "egy kis csokor a piacról, _egy pohár vázának_"
+    ],
+    "chute": "szép dolgok, _szép napok_"
+   },
+   "ro": {
+    "titre": "flori proaspete, _săptămânal_",
+    "intro": "nu pentru o întâlnire. _pentru ele_",
+    "paragraphes": [
+     "un studiu: florile primite aduceau _o stare mai bună_, cu zâmbete sincere",
+     "un buchețel de la piață, _un pahar drept vază_"
+    ],
+    "chute": "lucruri frumoase, _zile frumoase_"
+   },
+   "el": {
+    "titre": "λουλούδια, _κάθε εβδομάδα_",
+    "intro": "όχι για ραντεβού. _για εκείνες_",
+    "paragraphes": [
+     "μια έρευνα βρήκε ότι τα λουλούδια έφερναν _καλύτερη διάθεση_, με αληθινά χαμόγελα",
+     "ένα μικρό μπουκέτο από τη λαϊκή, _ένα ποτήρι για βάζο_"
+    ],
+    "chute": "όμορφα πράγματα, _όμορφες μέρες_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/fr-cheveux.jpg",
+   "en": {
+    "titre": "they let their hair _air dry_",
+    "intro": "less heat, _more texture_",
+    "paragraphes": [
+     "no straightener every morning, just _a good brush_ and time",
+     "wash at night, _braid it_, wake up with waves"
+    ],
+    "chute": "effortless is _the point_"
+   },
+   "fr": {
+    "titre": "cheveux _séchés à l'air libre_",
+    "intro": "moins de chaud, _plus de texture_",
+    "paragraphes": [
+     "pas de lisseur chaque matin, juste _une bonne brosse_ et du temps",
+     "lave le soir, _tresse-les_, réveille-toi ondulée"
+    ],
+    "chute": "sans effort, _c'est le but_"
+   },
+   "de": {
+    "titre": "haare _an der luft trocknen_",
+    "intro": "weniger hitze, _mehr textur_",
+    "paragraphes": [
+     "kein glätteisen jeden morgen, nur _eine gute bürste_ und zeit",
+     "abends waschen, _flechten_, mit wellen aufwachen"
+    ],
+    "chute": "mühelos ist _der sinn_"
+   },
+   "it": {
+    "titre": "capelli _asciugati all'aria_",
+    "intro": "meno calore, _più texture_",
+    "paragraphes": [
+     "niente piastra ogni mattina, solo _una buona spazzola_ e tempo",
+     "lavati la sera, _una treccia_, al risveglio onde"
+    ],
+    "chute": "senza sforzo _è il punto_"
+   },
+   "hu": {
+    "titre": "haj _levegőn szárítva_",
+    "intro": "kevesebb hő, _több textúra_",
+    "paragraphes": [
+     "nincs hajvasaló minden reggel, csak _egy jó kefe_ és idő",
+     "este mosás, _befonás_, reggel hullámok"
+    ],
+    "chute": "a könnyedség _a lényeg_"
+   },
+   "ro": {
+    "titre": "păr _uscat natural_",
+    "intro": "mai puțină căldură, _mai multă textură_",
+    "paragraphes": [
+     "fără placă în fiecare dimineață, doar _o perie bună_ și timp",
+     "spălat seara, _o împletitură_, dimineața valuri"
+    ],
+    "chute": "fără efort e _ideea_"
+   },
+   "el": {
+    "titre": "μαλλιά _στεγνωμένα στον αέρα_",
+    "intro": "λιγότερη ζέστη, _περισσότερη υφή_",
+    "paragraphes": [
+     "όχι πρέσα κάθε πρωί, μόνο _μια καλή βούρτσα_ και χρόνος",
+     "λούσιμο το βράδυ, _πλεξούδα_, ξυπνάς με κύματα"
+    ],
+    "chute": "το αβίαστο είναι _το νόημα_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-06.jpg",
+   "en": {
+    "titre": "a _balanced plate_, every meal",
+    "intro": "protein, veggies, _good carbs_",
+    "paragraphes": [
+     "a balanced plate keeps your energy _steady all afternoon_",
+     "my tip: the Calyra app shows me _the macros_ of my plate from a photo, so i see what's missing"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "_assiette équilibrée_, toujours",
+    "intro": "protéines, légumes, _féculents_",
+    "paragraphes": [
+     "une assiette équilibrée et ton énergie _tient bon_ tout l'aprèm",
+     "mon tip : l'appli Calyra me montre _les macros_ de mon assiette en photo, je vois ce qui manque"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_ausgewogener teller_, immer",
+    "intro": "protein, gemüse, _gute carbs_",
+    "paragraphes": [
+     "ein ausgewogener teller hält deine energie _stabil bis abends_",
+     "mein tipp: die Calyra-App zeigt mir per foto _die makros_ meines tellers, so seh ich, was fehlt"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "un _piatto bilanciato_, ogni pasto",
+    "intro": "proteine, verdure, _carbo buoni_",
+    "paragraphes": [
+     "un piatto bilanciato ti tiene _carica tutto il pomeriggio_",
+     "il mio consiglio: l'app Calyra mi mostra _i macro_ del piatto da una foto, così vedo cosa manca"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_kiegyensúlyozott tányér_, mindig",
+    "intro": "fehérje, zöldség, _jó szénhidrát_",
+    "paragraphes": [
+     "a kiegyensúlyozott tányértól _egész délután bírod_",
+     "a tippem: a Calyra alkalmazás fotóból mutatja a tányérom _makróit_, így látom, mi hiányzik"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_farfurie echilibrată_ mereu",
+    "intro": "proteine, legume, _carbo buni_",
+    "paragraphes": [
+     "o farfurie echilibrată îți ține energia _constantă până seara_",
+     "sfatul meu: aplicația Calyra îmi arată _macronutrienții_ din farfurie dintr-o poză, ca să văd ce lipsește"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_ισορροπημένο πιάτο_, πάντα",
+    "intro": "πρωτεΐνη, λαχανικά, _καλά carbs_",
+    "paragraphes": [
+     "το ισορροπημένο πιάτο σε κρατά _σταθερή όλο το απόγευμα_",
+     "το tip μου: η εφαρμογή Calyra μου δείχνει _τα macros_ του πιάτου από μια φωτό, και βλέπω τι λείπει"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/fr-dejeuner.jpg",
+   "en": {
+    "titre": "lunch _sitting down_",
+    "intro": "never at the desk, _never rushed_",
+    "paragraphes": [
+     "a real plate, a real chair, and _no phone_ on the table",
+     "even 20 minutes counts. _go outside_ if you can"
+    ],
+    "chute": "slow lunch, _calm afternoon_"
+   },
+   "fr": {
+    "titre": "déjeuner _assise_",
+    "intro": "jamais au bureau, _jamais pressées_",
+    "paragraphes": [
+     "vraie assiette, vraie chaise, _pas de tél_ sur la table",
+     "même 20 minutes, ça compte. _sors_ si tu peux"
+    ],
+    "chute": "déj lent, _aprèm calme_"
+   },
+   "de": {
+    "titre": "mittag _im sitzen_",
+    "intro": "nie am schreibtisch, _nie gehetzt_",
+    "paragraphes": [
+     "echter teller, echter stuhl, _kein handy_ auf dem tisch",
+     "auch 20 minuten zählen. _geh raus_, wenn du kannst"
+    ],
+    "chute": "slow lunch, _ruhiger nachmittag_"
+   },
+   "it": {
+    "titre": "pranzo _seduta_",
+    "intro": "mai alla scrivania, _mai di fretta_",
+    "paragraphes": [
+     "un piatto vero, una sedia vera, e _niente telefono_ sul tavolo",
+     "anche 20 minuti contano. _esci_ se puoi"
+    ],
+    "chute": "pranzo lento, _pomeriggio calmo_"
+   },
+   "hu": {
+    "titre": "ebéd _ülve_",
+    "intro": "sosem az asztalnál, _sosem sietve_",
+    "paragraphes": [
+     "rendes tányér, rendes szék, és _semmi telefon_ az asztalon",
+     "már 20 perc is számít. _menj ki_, ha tudsz"
+    ],
+    "chute": "lassú ebéd, _nyugodt délután_"
+   },
+   "ro": {
+    "titre": "prânzul _stând jos_",
+    "intro": "nu la birou, _nu pe fugă_",
+    "paragraphes": [
+     "farfurie, scaun adevărat, _fără telefon_ pe masă",
+     "și 20 de minute contează. _ieși_ dacă poți"
+    ],
+    "chute": "prânz lent, _după-amiază calmă_"
+   },
+   "el": {
+    "titre": "μεσημεριανό _καθιστή_",
+    "intro": "ποτέ στο γραφείο, _ποτέ βιαστικά_",
+    "paragraphes": [
+     "αληθινό πιάτο, αληθινή καρέκλα και _κανένα κινητό_ στο τραπέζι",
+     "και 20 λεπτά μετράνε. _βγες έξω_ αν μπορείς"
+    ],
+    "chute": "αργό γεύμα, _ήρεμο απόγευμα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/fr-livre.jpg",
+   "en": {
+    "titre": "a book _in the bag_",
+    "intro": "always. even for _a short trip_",
+    "paragraphes": [
+     "a few pages on the metro instead of _scrolling_",
+     "paperback, small, _a bit worn_"
+    ],
+    "chute": "that's the whole _aesthetic_"
+   },
+   "fr": {
+    "titre": "un livre _dans le sac_",
+    "intro": "toujours. même _un court trajet_",
+    "paragraphes": [
+     "quelques pages dans le métro au lieu de _scroller_",
+     "poche, petit, _un peu abîmé_"
+    ],
+    "chute": "c'est toute _l'esthétique_"
+   },
+   "de": {
+    "titre": "buch _in der tasche_",
+    "intro": "immer. auch für _kurze wege_",
+    "paragraphes": [
+     "ein paar seiten in der metro statt _scrollen_",
+     "klein, softcover, _etwas zerlesen_"
+    ],
+    "chute": "das ist _die ganze ästhetik_"
+   },
+   "it": {
+    "titre": "un libro _in borsa_",
+    "intro": "sempre, anche _per un giretto_",
+    "paragraphes": [
+     "qualche pagina in metro invece di _scrollare_",
+     "tascabile, mini, _un po' vissuto_"
+    ],
+    "chute": "è tutta _l'estetica_"
+   },
+   "hu": {
+    "titre": "könyv _a táskában_",
+    "intro": "mindig. még _egy rövid útra_ is",
+    "paragraphes": [
+     "pár oldal a metrón _görgetés_ helyett",
+     "zsebkönyv, kicsi, _kicsit kopott_"
+    ],
+    "chute": "ez _az egész esztétika_"
+   },
+   "ro": {
+    "titre": "o carte _în geantă_",
+    "intro": "mereu. și _pe drum scurt_",
+    "paragraphes": [
+     "câteva pagini în metrou în loc de _scroll_",
+     "de buzunar, mică, _puțin uzată_"
+    ],
+    "chute": "asta e _toată estetica_"
+   },
+   "el": {
+    "titre": "βιβλίο _στην τσάντα_",
+    "intro": "πάντα, και _σε μικρή διαδρομή_",
+    "paragraphes": [
+     "λίγες σελίδες στο μετρό αντί για _scroll_",
+     "τσέπης, μικρό, _λίγο φθαρμένο_"
+    ],
+    "chute": "αυτή είναι _όλη η αισθητική_"
+   }
+  }
+ ],
+ "calyra": "V6"
+}

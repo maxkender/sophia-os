@@ -1,0 +1,2753 @@
+{
+ "id": "sg-030",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0dfddb08-20b9-4bb9-8dec-8f4c371de0b2",
+ "titre": {
+  "fr": "Compétences 10/10 que l'école ne t'apprend pas",
+  "en": "10/10 skills school will never teach you",
+  "de": "10/10-Skills, die dir die Schule nie beibringt",
+  "it": "Abilità 10/10 che la scuola non ti insegna",
+  "pt-BR": "Habilidades 10/10 que a escola não te ensina",
+  "tr": "Okulun sana öğretmediği 10/10 beceriler",
+  "ro": "Abilități 10/10 pe care școala nu te învață",
+  "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí",
+  "sr": "Veštine 10/10 koje te škola neće naučiti",
+  "hu": "10/10-es készségek, amikre az iskola nem tanít meg",
+  "es": "Habilidades 10/10 que el colegio no te enseña",
+  "es-419": "Habilidades 10/10 que la escuela no te enseña",
+  "pl": "Umiejętności 10/10, których szkoła cię nie nauczy",
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí",
+  "hr": "Vještine 10/10 koje te škola neće naučiti",
+  "sv": "10/10-färdigheter som skolan aldrig lär dig",
+  "lv": "10/10 prasmes, ko skola tev nekad nemācīs"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 que l'école ne t'apprend pas #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills school will never teach you #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, die dir die Schule nie beibringt #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Abilità 10/10 che la scuola non ti insegna #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 que a escola não te ensina #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Okulun sana öğretmediği 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 pe care școala nu te învață #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "sr": "Veštine 10/10 koje te škola neće naučiti #učinatiktoku #samorazvoj #veštine",
+  "hu": "10/10-es készségek, amikre az iskola nem tanít meg #tanuljtiktokon #önfejlesztés #készségek",
+  "es": "Habilidades 10/10 que el colegio no te enseña #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 que la escuela no te enseña #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, których szkoła cię nie nauczy #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje te škola neće naučiti #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter som skolan aldrig lär dig #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, ko skola tev nekad nemācīs #mācītiestiktokā #pašattīstība #prasmes"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Déclinaison G1 de sg-008 (22/11) : titre, légende, couverture et musique de sg-008 mot pour mot ; 5 autres compétences que l'école n'apprend pas (écrire un CV, faire son budget, laver son linge, gérer un conflit, écouter vraiment), d'autres vraies vidéos natives ; Sophia en étape 4, cta A « APPRENDRE / POUR DE VRAI ». Deck sr ajouté le 25/11 (rattrapage). Decks es, es-419, pl, sk, hr, sv, lv ajoutés le 27/11 (ouverture des 7 langues), vidéos natives, cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 111
+     },
+     {
+      "t": "QUE L'ÉCOLE",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "NE T'APPREND",
+      "cap": 120
+     },
+     {
+      "t": "PAS",
+      "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 150
+     },
+     {
+      "t": "SCHOOL",
+      "cap": 230,
+      "couleur": "brun"
+     },
+     {
+      "t": "WILL NEVER",
+      "cap": 130
+     },
+     {
+      "t": "TEACH YOU",
+      "cap": 190,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS, DIE DIR",
+      "cap": 110
+     },
+     {
+      "t": "DIE SCHULE",
+      "cap": 180,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIE",
+      "cap": 150
+     },
+     {
+      "t": "BEIBRINGT",
+      "cap": 200,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "ABILITÀ",
+      "cap": 140
+     },
+     {
+      "t": "CHE LA SCUOLA",
+      "cap": 140,
+      "couleur": "brun"
+     },
+     {
+      "t": "NON TI",
+      "cap": 140
+     },
+     {
+      "t": "INSEGNA",
+      "cap": 240,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "t": "QUE A ESCOLA",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "NÃO TE",
+      "cap": 140
+     },
+     {
+      "t": "ENSINA",
+      "cap": 250,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "OKULUN SANA",
+      "cap": 120
+     },
+     {
+      "t": "ÖĞRETMEDİĞİ",
+      "cap": 170,
+      "couleur": "brun"
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 150
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 130
+     },
+     {
+      "t": "PE CARE ȘCOALA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NU TE",
+      "cap": 150
+     },
+     {
+      "t": "ÎNVAȚĂ",
+      "cap": 215,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 111
+     },
+     {
+      "t": "KTERÉ TĚ ŠKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIKDY",
+      "cap": 150
+     },
+     {
+      "t": "NENAUČÍ",
+      "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 111
+     },
+     {
+      "t": "KOJE TE ŠKOLA",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "NEĆE",
+      "cap": 120
+     },
+     {
+      "t": "NAUČITI",
+      "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 111
+     },
+     {
+      "t": "AMIKRE AZ ISKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NEM TANÍT",
+      "cap": 150
+     },
+     {
+      "t": "MEG",
+      "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "couleur": "brun",
+      "t": "QUE EL COLEGIO",
+      "cap": 150
+     },
+     {
+      "t": "NO TE",
+      "cap": 120
+     },
+     {
+      "couleur": "brun",
+      "t": "ENSEÑA",
+      "cap": 220
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "couleur": "brun",
+      "t": "QUE LA ESCUELA",
+      "cap": 150
+     },
+     {
+      "t": "NO TE",
+      "cap": 120
+     },
+     {
+      "couleur": "brun",
+      "t": "ENSEÑA",
+      "cap": 220
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 111
+     },
+     {
+      "couleur": "brun",
+      "t": "KTÓRYCH SZKOŁA",
+      "cap": 140
+     },
+     {
+      "t": "CIĘ NIE",
+      "cap": 130
+     },
+     {
+      "couleur": "brun",
+      "t": "NAUCZY",
+      "cap": 220
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 111
+     },
+     {
+      "couleur": "brun",
+      "t": "KTORÉ ŤA ŠKOLA",
+      "cap": 130
+     },
+     {
+      "t": "NIKDY",
+      "cap": 150
+     },
+     {
+      "couleur": "brun",
+      "t": "NENAUČÍ",
+      "cap": 220
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 111
+     },
+     {
+      "couleur": "brun",
+      "t": "KOJE TE ŠKOLA",
+      "cap": 150
+     },
+     {
+      "t": "NEĆE",
+      "cap": 150
+     },
+     {
+      "couleur": "brun",
+      "t": "NAUČITI",
+      "cap": 220
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 111
+     },
+     {
+      "couleur": "brun",
+      "t": "SOM SKOLAN",
+      "cap": 160
+     },
+     {
+      "t": "ALDRIG",
+      "cap": 150
+     },
+     {
+      "couleur": "brun",
+      "t": "LÄR DIG",
+      "cap": 220
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 111
+     },
+     {
+      "couleur": "brun",
+      "t": "KO SKOLA TEV",
+      "cap": 150
+     },
+     {
+      "t": "NEKAD",
+      "cap": 150
+     },
+     {
+      "couleur": "brun",
+      "t": "NEMĀCĪS",
+      "cap": 220
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "ÉCRIRE",
+     [
+      {
+       "t": "UN BON CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LWYoowR4ejw",
+     "titre": "Comment faire un CV qui passe TOUS les ATS ? (avec ou sans expérience)",
+     "chaine": "La Jobsetteuse",
+     "vues": "125 k vues",
+     "date": "il y a 1 an",
+     "duree": "12:30",
+     "avatar": "https://yt3.ggpht.com/j6GstXfljO5YlaL6FynXlWCJvTcl_9moI6ZUlTdzz-wIxN2kLVHHQw9XJYVm054LyB9lfS6AwA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "WRITE",
+     [
+      {
+       "t": "A GREAT RESUME",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Tt08KmFfIYQ",
+     "titre": "Write an Incredible Resume: 5 Golden Rules!",
+     "chaine": "Jeff Su",
+     "vues": "4.4M views",
+     "date": "5 years ago",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/fHDMaIjQYS0XTz17AL-iIxdfyrGJfLliAJTQmJE931P1OareLsLIvFeJDcDtI3QpkD9HLnvI7Gw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "LEBENSLAUF",
+       "couleur": "#2f6fb5"
+      }
+     ],
+     "SCHREIBEN"
+    ],
+    "video": {
+     "id": "9QgO9mIeC8o",
+     "titre": "LEBENSLAUF schreiben: Das gehört (NICHT) rein 📝",
+     "chaine": "StepUp! Coaching & Karrieretipps",
+     "vues": "526.094 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "4:29",
+     "avatar": "https://yt3.ggpht.com/qlWWHJRFiM8CDsMlJHrMULhyGkEIODG6yb402QR8Q_t8dP_qLs7e59t3GDphhaUJ5ITDXkJ9Ew=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SCRIVERE",
+     [
+      {
+       "t": "UN BUON CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QOhEFKouK4M",
+     "titre": "Il Curriculum PERFETTO: 10 Cose da Fare (e da non fare)",
+     "chaine": "Pietro Michelangeli",
+     "vues": "147K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "16:41",
+     "avatar": "https://yt3.ggpht.com/-rOrDMmEMFy_rkmzNnNiDA9EkBfBqdC5nuKzwufGV6dvKt5Yh_OxP2gGBTj0XHmpJWOqoFEF300=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER UM",
+     [
+      {
+       "t": "BOM CURRÍCULO",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FW0upUOjnTg",
+     "titre": "COMO MONTAR UM CURRÍCULO MATADOR! [FÁCIL E RÁPIDO]",
+     "chaine": "Nerds de Negócios",
+     "vues": "539 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "13:32",
+     "avatar": "https://yt3.ggpht.com/kWR6tINMMvP9J2_shYvBeojfWWdTW6Bs8Q1IBJ_TXU3_6ldt4MLvCWa6Ci3X5bjGhUW8GNrvZ3c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "İYİ BİR",
+     [
+      {
+       "t": "CV HAZIRLAMAK",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PMaaE6ZPK1c",
+     "titre": "Özgeçmiş nasıl hazırlanır?",
+     "chaine": "Baraneemo",
+     "vues": "248 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "12:32",
+     "avatar": "https://yt3.ggpht.com/r9g4Dmmovuf6grAbeRBleqnbmpERRHj_eUhEc1djR30wRHOy8XeOHhXBRgr4iweHLIk5cvHVn7M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "UN CV BUN",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q-kWeI0mvJM",
+     "titre": "Cum îți Faci un CV Bun pentru Angajare în 2025? | Un Recruiter Îți Dă Părerea Lui!",
+     "chaine": "Vlad Romuald",
+     "vues": "26 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "21:16",
+     "avatar": "https://yt3.ggpht.com/oDQCqZJlw1qCwAUaPFN9vZfp70VBUpb-bRy0ZtYPezglL_XF2ISjda2W09OU3fqKKmAFQv6AZw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "NAPSAT",
+     [
+      {
+       "t": "DOBRÝ ŽIVOTOPIS",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zLvD5NGS0L0",
+     "titre": "Životopis, který tě dostane kamkoliv! - Jak ho napsat?",
+     "chaine": "Karel Kuruc",
+     "vues": "24 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "7:50",
+     "avatar": "https://yt3.ggpht.com/gMtt0kyugb-g4joN4B3VkIGWexP4QZ1ZlbLKMMU8o9omL4itaY-9GFaDigkVfZ1CMEG1j5SW-eI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPISATI",
+     [
+      {
+       "t": "DOBAR CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 sat za učenje"
+    ],
+    "video": {
+     "id": "FyYOpcGFa-E",
+     "titre": "Kako napisati CV i prilagoditi ga poziciji na koju konkurišemo - Saveti za pronalaženje posla 2019",
+     "chaine": "Poslovi Infostud",
+     "vues": "68 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "4:30",
+     "avatar": "https://yt3.ggpht.com/TgFcrFHcHeZqKrWoUQJBkwe94Mx32RS_LTsu0lEbVlKfumgw2csOcdrnQz2OcGrY7TMLqh3PIA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "ÍRJ",
+     [
+      {
+       "t": "JÓ ÖNÉLETRAJZOT",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ijF4VYwvJSc",
+     "titre": "Az önéletrajzok 5 végzetes hibája",
+     "chaine": "CV Factory - Karrierpercek Ágival",
+     "vues": "38 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "6:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lhCmXwogkR9CPJW9PWxKhpq2RT8N1MNRsqUUoFo5J_qwI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ESCRIBIR",
+     [
+      {
+       "t": "UN BUEN CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hora para aprender"
+    ],
+    "video": {
+     "id": "Rl7a8LWM0L4",
+     "titre": "Cómo hacer un buen Curriculum Vitae en 5 minutos | 2026 | Plantillas gratis",
+     "chaine": "Eva Porto RRHH",
+     "vues": "511 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "4:54",
+     "avatar": "https://yt3.ggpht.com/FjIqYTpTeyfHp2Vjag73IAwvPRPaEAH_4ovYOlk6-TEE9HgBhSkUjj2Ym3qOjXK9wLAOV51hSXU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "ESCRIBIR",
+     [
+      {
+       "t": "UN BUEN CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hora para aprender"
+    ],
+    "video": {
+     "id": "WZW0B1y6b0g",
+     "titre": "Cómo Hacer un CURRICULUM ATRACTIVO en Word (Paso a Paso)",
+     "chaine": "EduProgramas",
+     "vues": "320 k vistas",
+     "date": "hace 3 años",
+     "duree": "11:23",
+     "avatar": "https://yt3.ggpht.com/k-5jGkgiCFz0nElAKO1UECibsP9ok5prNv2cX7tF2_VbYRvDdvvWoJsyS0EklQ3Tu9Dn0p373Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAPISAĆ",
+     [
+      {
+       "t": "DOBRE CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 godzina nauki"
+    ],
+    "video": {
+     "id": "yu2k9NzP-hk",
+     "titre": "7 BŁĘDÓW w CV - tego UNIKAJ! Jak napisać dobre CV?",
+     "chaine": "Agnieszka Bełz",
+     "vues": "78 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "6:23",
+     "avatar": "https://yt3.ggpht.com/VJhZ2skkJE3m7BnvbDbUP14zd2PXnhUIhtrAJXVg7Exleq_1JrqBpiyyLBseit-9AjA9d6ruVw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "NAPÍSAŤ",
+     [
+      {
+       "t": "DOBRÝ ŽIVOTOPIS",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hodina učenia"
+    ],
+    "video": {
+     "id": "MUG6t-Eqy6E",
+     "titre": "Ako napísať životopis, ktorý ťa predá? 🤑",
+     "chaine": "Zmudri G",
+     "vues": "30 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "9:08",
+     "avatar": "https://yt3.ggpht.com/p_CIV9QJWk3BYDivKbVfPd49CclbB9Z30XmJDq_PLh-1VI3Y9Y2J4Htld_2oE2Y1yB5cjMjlNFQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAPISATI",
+     [
+      {
+       "t": "DOBAR ŽIVOTOPIS",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 sat učenja"
+    ],
+    "video": {
+     "id": "boClvA28kxo",
+     "titre": "Molba i životopis",
+     "chaine": "HZZ - Hrvatski zavod za zapošljavanje",
+     "vues": "42 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nK4tyEeuO7uKa8DO8WFxMjqXvLIAnMWT2rY9NrDbsBhKM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SKRIVA",
+     [
+      {
+       "t": "ETT BRA CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 timme att lära sig"
+    ],
+    "video": {
+     "id": "puoHhnCUMtE",
+     "titre": "Tips när du skriver ett CV  | KORTFATTAT",
+     "chaine": "Hej Sverige",
+     "vues": "17 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "4:23",
+     "avatar": "https://yt3.ggpht.com/7GM0vod2XLyj67FQGzNhN7SJ6eOd-sCZAy39bZ3-3AKngT3t-7CkhVj6raBnZrMXWYKoXBne=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "UZRAKSTĪT",
+     [
+      {
+       "t": "LABU CV",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ],
+    "video": {
+     "id": "2cQ3wNxK9ik",
+     "titre": "Padomi un ieteikumi CV veidošanā",
+     "chaine": "Liepājas Jauniešu Māja",
+     "vues": "584 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "3:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kudUtC4OYi2F0YKNeRLwu9gug117ejkm3Ujstnun1KiWg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE",
+     [
+      {
+       "t": "SON BUDGET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ACsP1ulY8zs",
+     "titre": "COMMENT GÉRER SON BUDGET FACILEMENT ? (règle du 50/30/20)",
+     "chaine": "Rachel Finance",
+     "vues": "359 k vues",
+     "date": "il y a 4 ans",
+     "duree": "7:10",
+     "avatar": "https://yt3.ggpht.com/7xH1wAfJ_cfpOivjA1LYIQ-gU_mEFImNNW93_mwsKk1lNBPwLKWEP4VreOaTe8KLrYvJsafxJg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE",
+     [
+      {
+       "t": "A BUDGET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xfPbT7HPkKA",
+     "titre": "Budgeting For Beginners | The Only Budgeting Method You Need To Worry About!",
+     "chaine": "George Kamel",
+     "vues": "367K views",
+     "date": "3 years ago",
+     "duree": "13:50",
+     "avatar": "https://yt3.ggpht.com/OO7y6SPAmgnh6b58IBe8dybH3pYoSknF7VRc8I3ZMaQeFwYYXXY6gInHsHR3SCVBO3yhPJamyg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "BUDGET",
+       "couleur": "#3a9d5d"
+      }
+     ],
+     "PLANEN"
+    ],
+    "video": {
+     "id": "sYIDezW70ZU",
+     "titre": "Wie viel sollte ich sparen? | 50-30-20-Regel",
+     "chaine": "Finanztip",
+     "vues": "265.755 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "14:07",
+     "avatar": "https://yt3.ggpht.com/s0gDzCwRGYGR_1AgsHa2Xqy7MXeL_Bq74Twa65vIWCpvSf5ViqjwXCryRnXIB9abTRgcBYFTlA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE",
+     [
+      {
+       "t": "UN BUDGET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5o16injgsNU",
+     "titre": "COME FARE UN BUDGET SEMPLICE: FINANZA PERSONALE PER VIVERE MEGLIO",
+     "chaine": "Cristina Nolli",
+     "vues": "14K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "12:21",
+     "avatar": "https://yt3.ggpht.com/SrmLchN4nF8e3cdi0qH9czfIbic1AramMaQzF9vQSZ_CWaNFyC8hrmSx7Udppex1gJ3BzC_OBQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER UM",
+     [
+      {
+       "t": "ORÇAMENTO",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NbD9f4ntR8s",
+     "titre": "Como fazer um ORÇAMENTO MENSAL simples",
+     "chaine": "Gabi Teixeira",
+     "vues": "84 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "17:11",
+     "avatar": "https://yt3.ggpht.com/LCo8H61PK3qrfIMmUE91k1OcicVSuuzOI5siABT7fM24LEw7H-WcsAHptk4PnbQ_uhK7vB6S=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "BÜTÇE",
+       "couleur": "#3a9d5d"
+      }
+     ],
+     "YAPMAK"
+    ],
+    "video": {
+     "id": "mip-eBlBqfQ",
+     "titre": "Aylık Kişisel Bütçe Nasıl Hazırlanır? | Ücretsiz ve Otomatik Bütçe Takibi",
+     "chaine": "Burak Göç",
+     "vues": "23 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "14:43",
+     "avatar": "https://yt3.ggpht.com/ifekyx6NyK6B0siwBwS0gLnh7JTgu7WY8980ljAwvtq8R5bjevtsc5pkWjsX7aDxot0_ebnO_A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI FACI",
+     [
+      {
+       "t": "UN BUGET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "skjCJLLhz6A",
+     "titre": "Cum îmi planific bugetul lunar și de ce e important să faci și tu asta",
+     "chaine": "Cristian Florea",
+     "vues": "3,5 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/cvjBQ4CJ_RDxwenu6Z7LMy1fF_j1IE3TwcERBGnZlnJMeqEqB56rmwQpsTCxe7qO8guIcysj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SESTAVIT",
+     [
+      {
+       "t": "ROZPOČET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "S0y5J3gE8U8",
+     "titre": "💰 3. Jak si sestavit měsíční ROZPOČET❓",
+     "chaine": "Investuj! | Daniel Kostelecký",
+     "vues": "11 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/zcLRLRGqNCmwQBdAEah4VmNTtEBZClN6LlI6igFOcOEDonGLRdbgLOVNtYbhQzz6GooxAYVroww=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "BUDŽET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 sat za učenje"
+    ],
+    "video": {
+     "id": "-TBJgTN-I1o",
+     "titre": "Osnove Budžeta | Budžetiranje za početnike | Kako napraviti kućni budžet?",
+     "chaine": "Lične Finansije",
+     "vues": "8 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "7:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kY1aNdZ1f69JR35wXAEAJsJaHCMQRJcB6NIStnXcCHlw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "KÉSZÍTS",
+     [
+      {
+       "t": "KÖLTSÉGVETÉST",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "47TlNIWafJI",
+     "titre": "Háztartási kiadások tervezése lépésről lépésre (papírtól az Excelig)",
+     "chaine": "Hétköznapi anya",
+     "vues": "1 E megtekintés",
+     "date": "10 hónappal ezelőtt",
+     "duree": "9:52",
+     "avatar": "https://yt3.ggpht.com/gVRKV6-lomveDKUzXhMOs78Omtbug8CORT2mtsehXB3KDGrVlrS0nLYTDbjcD14Mm-cvhniwQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "TU PRESUPUESTO",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hora para aprender"
+    ],
+    "video": {
+     "id": "HTeJUNJtThI",
+     "titre": "Cómo hacer el Presupuesto Personal MUY FÁCIL | Guía para Principiantes",
+     "chaine": "Mis Propias Finanzas",
+     "vues": "82 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "11:14",
+     "avatar": "https://yt3.ggpht.com/yXdr9exmJw1qaEoMemgl8dEdueItQVYn2CDkRN91IftxOs7pG_966fUxvCZ1UEFeK3CmuSaw5Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "TU PRESUPUESTO",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hora para aprender"
+    ],
+    "video": {
+     "id": "Rir3GoHwgVs",
+     "titre": "Cómo organizo mi dinero 💰 | Ingresos, gastos, presupuesto | Finanzas personales",
+     "chaine": "Finanzas con Ross",
+     "vues": "623 k vistas",
+     "date": "hace 2 años",
+     "duree": "12:00",
+     "avatar": "https://yt3.ggpht.com/1YX1hbYKNFFEs-urMF0QCOzAVjJb_IrYS4e2_l8fB7n0YwsfOp2uvgCAIxe29cIbSlLYmG1sOg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "BUDŻET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 godzina nauki"
+    ],
+    "video": {
+     "id": "cfAdE13USHQ",
+     "titre": "Jak mądrze zaplanować wydatki? #wtorekzfinansami",
+     "chaine": "Marcin Iwuć",
+     "vues": "83 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "19:24",
+     "avatar": "https://yt3.ggpht.com/V_X6UN18NyRj4vNvL42SrCsKzK28yoAfTZjTxQo1yLavAiDY5UGq-ecffzq6CAeTMnmVCXMb_Zg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "UROBIŤ SI",
+     [
+      {
+       "t": "ROZPOČET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hodina učenia"
+    ],
+    "video": {
+     "id": "du0gTWD19gc",
+     "titre": "Ako urobiť jednoduchý rozpočet v 3 krokoch (animované)",
+     "chaine": "Peniaze_lepšie",
+     "vues": "510 zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "3:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nxX5yACPUhNvLLGT9X6ZE3ssrW6rTcDO9MKWi4JzlV8g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "BUDŽET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 sat učenja"
+    ],
+    "video": {
+     "id": "w1q52QjWfzw",
+     "titre": "Kako i zašto izraditi osobni budžet",
+     "chaine": "Osobne Financije",
+     "vues": "1,2 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "21:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l79Tgzk6U1VVkYNG9qRFhqeseSqwlmFJnMdYo60zFrXA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "GÖRA",
+     [
+      {
+       "t": "EN BUDGET",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 timme att lära sig"
+    ],
+    "video": {
+     "id": "TdJATn6NVkg",
+     "titre": "Så här gör du en budget",
+     "chaine": "Shoppa Lagom",
+     "vues": "31 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "4:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXQ45Wnt_ocNI5bt64iYmh8BqCuqb5FNCDwrgLfqYvSw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "SASTĀDĪT",
+     [
+      {
+       "t": "BUDŽETU",
+       "couleur": "#3a9d5d"
+      }
+     ]
+    ],
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ],
+    "video": {
+     "id": "-PYqa64BFjs",
+     "titre": "Kā plānot savu budžetu?",
+     "chaine": "LatvijasBanka",
+     "vues": "1,1 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "27:32",
+     "avatar": "https://yt3.ggpht.com/l45YpxXSaXaW7UURPnQdJ02-mT_4k8KlR_94VLs-cUsJ0XZybHAjG3T56LvNFhcfCvhlpBjI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "APPRENDRE",
+     [
+      {
+       "t": "POUR DE VRAI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "FOR REAL",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "WIRKLICH",
+     [
+      {
+       "t": "LERNEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kurze Kurse, geschrieben",
+      "von echten Lehrern."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "IMPARARE",
+     [
+      {
+       "t": "DAVVERO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "corsi brevi scritti",
+      "da veri professori."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "DE VERDADE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aulas curtas escritas",
+      "por professores de verdade."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "GERÇEKTEN",
+     [
+      {
+       "t": "ÖĞRENMEK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "gerçek öğretmenlerin",
+      "yazdığı kısa dersler."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNVEȚI",
+     [
+      {
+       "t": "CU ADEVĂRAT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lecții scurte scrise",
+      "de profesori adevărați."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UČIT SE",
+     [
+      {
+       "t": "NAOSTRO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátké lekce od",
+      "skutečných učitelů."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "NAISTINU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min dnevno"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ",
+     [
+      {
+       "t": "IGAZÁN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "EN SERIO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min al día"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "EN SERIO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min al día"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "clases cortas escritas",
+      "por profesores de verdad."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "UCZYĆ SIĘ",
+     [
+      {
+       "t": "NA SERIO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min dziennie"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    }
+   },
+   "sk": {
+    "titre": [
+     "UČIŤ SA",
+     [
+      {
+       "t": "PORIADNE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min denne"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátke lekcie od",
+      "skutočných učiteľov."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "OZBILJNO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min dnevno"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄRA DIG",
+     [
+      {
+       "t": "PÅ RIKTIGT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min om dagen"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    }
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "PA ĪSTAM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min dienā"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "īsas nodarbības, ko raksta",
+      "īsti skolotāji."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LAVER",
+     [
+      {
+       "t": "SON LINGE",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lmk3DahyWIU",
+     "titre": "Corvée de linge : 25 astuces pour mieux trier, laver, étendre/sécher, repasser, plier et ranger !",
+     "chaine": "Panda Productif",
+     "vues": "34 k vues",
+     "date": "il y a 5 ans",
+     "duree": "17:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_liXQiKFpfjmCIC87lFbrBOFJ4xWmMAB0f9FrgsOgpCKA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "DO YOUR",
+     [
+      {
+       "t": "LAUNDRY",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4QxmleZeu9s",
+     "titre": "How to Do Laundry",
+     "chaine": "How to Adult",
+     "vues": "1M views",
+     "date": "12 years ago",
+     "duree": "5:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMCnQ6Dh_45fBfklMTqcpJx1tZRU85t1ZuBRRPynXvrA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "WÄSCHE",
+       "couleur": "#2a9d8f"
+      }
+     ],
+     "RICHTIG WASCHEN"
+    ],
+    "video": {
+     "id": "oL-519DPk4Y",
+     "titre": "Wie wasche ich meine Wäsche eigentlich richtig?",
+     "chaine": "Daniel Korte",
+     "vues": "56.408 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "9:58",
+     "avatar": "https://yt3.ggpht.com/zFRgJY7iKJBjeZFgLGhS-WkWWr0Hbhl-okJA4kSl0b0ARCvapPQliP8vU3CkLuiks-V9i4kj-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE",
+     [
+      {
+       "t": "IL BUCATO",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GAy9j-eGBw0",
+     "titre": "I 10 ERRORI/ORRORI più comuni quando si fa il bucato! Tutti da evitare assolutamente!!",
+     "chaine": "La casa di Mattia",
+     "vues": "480K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "9:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNE020XGcHpKq08p131o_bs8SccslhTeoTYqg5_e4Wtf8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "LAVAR",
+     [
+      {
+       "t": "ROUPA DIREITO",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XyCe-bGS8tE",
+     "titre": "como LAVAR ROUPAS na máquina CORRETAMENTE | MORAR SOZINHO 007",
+     "chaine": "Manual do Homem Moderno",
+     "vues": "505 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "15:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mVTK_vK_onbT2udbgwbUQPecgJlYAooLxVGpd4Gk7kv2I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "ÇAMAŞIR",
+       "couleur": "#2a9d8f"
+      }
+     ],
+     "YIKAMAK"
+    ],
+    "video": {
+     "id": "V-95iiqoZqk",
+     "titre": "Renkliler Kaç Derecede Yıkanıyor? | Renkliler Hangi Programda Yıkanır? | Renkliler Nasıl Yıkanır?",
+     "chaine": "Sevilay ile Pratik Bilgiler",
+     "vues": "215 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "1:29",
+     "avatar": "https://yt3.ggpht.com/_qD0v_1ZOSpbaWZ4TJJRD_TKgcxmjG1fSV6AZoJyiAYmdHgMHduH7bL1Iw3Yq-bPmTQWkNvftNI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dk'da öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ SPELI",
+     [
+      {
+       "t": "RUFELE",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Gn9R5mKcv7s",
+     "titre": "Cum să speli rufele corect",
+     "chaine": "eMAG",
+     "vues": "363 K vizionări",
+     "date": "acum 10 ani",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOWBHSHM5_ntiLKbUgGrDV6RngRGSBcqtHp_ZyvOM4pYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SPRÁVNĚ",
+     [
+      {
+       "t": "PRÁT PRÁDLO",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RiJVB_4DaMY",
+     "titre": "Jak před praním třídit prádlo – Ariel",
+     "chaine": "Ariel Czech",
+     "vues": "5,4 tis. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "0:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l0WXISY4U6XZRWw7HFCSqdsDMZjzrDT7GQ1v8sDREU9w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRATI",
+     [
+      {
+       "t": "VEŠ",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min za učenje"
+    ],
+    "video": {
+     "id": "Fc9riTYI7Zg",
+     "titre": "Praktična žena - Kako prati šareni veš",
+     "chaine": "Prakticna zena",
+     "vues": "14 hilj. pregleda",
+     "date": "pre 9 godina",
+     "duree": "3:31",
+     "avatar": "https://yt3.ggpht.com/-E68F8tl3H22TyzHuukM4_cyu-2lPs0jhHFK0up4KmA-dBFqXmz0jM8m-l-9tRpsW9sI5v8G=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MOSS",
+     [
+      {
+       "t": "OKOSAN",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jkGC3RWztjA",
+     "titre": "Tippek a hatékony mosáshoz | Mosás a mindennapokban",
+     "chaine": "Kívül Belül Boldogság",
+     "vues": "65 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "7:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k08srqVyXDRNsWCykvpwfXZbYVE7jwESK2qlHw71c4Dw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LAVAR",
+     [
+      {
+       "t": "TU ROPA",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min para aprender"
+    ],
+    "video": {
+     "id": "T5SYNCrZwKg",
+     "titre": "Evita estos 9 Errores cuando Laves tu Ropa y conoce los Trucos para qué la ropa dure más tiempo.",
+     "chaine": "Vestir Bien",
+     "vues": "270 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "9:02",
+     "avatar": "https://yt3.ggpht.com/1C7uVdK7teneiYrh8uebMYqdTDYUInT-awunlBo_9mc-IEBnQDrA7QmN50WVy4frX9oGxPMNcg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "LAVAR",
+     [
+      {
+       "t": "TU ROPA",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min para aprender"
+    ],
+    "video": {
+     "id": "Kc8oUKtZ1qE",
+     "titre": "COMO LAVAR MEJOR TU ROPA! | Tips de Experta en Limpieza y Organización!",
+     "chaine": "Marcela Barraza",
+     "vues": "1.8 M de vistas",
+     "date": "hace 4 años",
+     "duree": "17:14",
+     "avatar": "https://yt3.ggpht.com/IM7yrztrWb4F9g4fNb51goj9BFWObQCqQJ-wQzsTOfARF40eR37aVlbHFkeqq--Agm6RpZ0SwO4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "PRAĆ",
+     [
+      {
+       "t": "UBRANIA",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min nauki"
+    ],
+    "video": {
+     "id": "2OcLljliyoE",
+     "titre": "Dom dla początkujących: jak zrobić pranie? | Ula Pedantula #102",
+     "chaine": "Ula Pedantula",
+     "vues": "368 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "7:27",
+     "avatar": "https://yt3.ggpht.com/ttih9JnLAn59lcaSTi1vtA6zINT_wX1vPU3VcXJh6tdvCmjwq1qxdh0tpB9X9HP7ARWZD_-LcQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "PRAŤ",
+     [
+      {
+       "t": "OBLEČENIE",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min učenia"
+    ],
+    "video": {
+     "id": "Sspbt9rFyJc",
+     "titre": "TOP Trik na Voňavé Prádlo 🧺 | Ako Použiť Esenciálny Olej pri Praní",
+     "chaine": "Môj život s dážďovkami",
+     "vues": "370 zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/aQRCfQlzDg8cuapnnESw7c_7HydvpGqPpJyzHCS-PkIHkmLm6dBHQ2CFHBiFoZn8jqHVb8Luvw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PRATI",
+     [
+      {
+       "t": "RUBLJE",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min učenja"
+    ],
+    "video": {
+     "id": "moscdwhKYXI",
+     "titre": "LAUNDRY ROUTINE- KAKO PRATI I ODRZAVATI RUBLJE- savjeti i trikovi",
+     "chaine": "just.katebake",
+     "vues": "126 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "20:39",
+     "avatar": "https://yt3.ggpht.com/KTsYK9uYmSLnQrZbNq3pSsRRtjLVIzOULf9IRe7gAGJZZpNxI6yOxhlORTikWFgGAoeCC0xdoQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "TVÄTTA",
+     [
+      {
+       "t": "KLÄDER",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min att lära sig"
+    ],
+    "video": {
+     "id": "ZoQEf5mz8eU",
+     "titre": "Såhär tvättar du kläder (Enkel guide)",
+     "chaine": "Ungmartha",
+     "vues": "20 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "2:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUZrscmT3PWvxpW21Ky1qMTcuSWpD6BTtBEameh5JsA9Y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "MAZGĀT",
+     [
+      {
+       "t": "VEĻU",
+       "couleur": "#2a9d8f"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min, lai iemācītos"
+    ],
+    "video": {
+     "id": "3hoolMKYNNk",
+     "titre": "Kā lietot veļasmašīnu?",
+     "chaine": "Herbis vēl te",
+     "vues": "4,4 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "6:18",
+     "avatar": "https://yt3.ggpht.com/_oUJfCKuPojUNXY6XsKb6SXlvpKtmuCyhOdMwnYXYhtzYG-ANS-d1a6mM-ObeT1_uV_ioV0F=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "GÉRER",
+     [
+      {
+       "t": "UN CONFLIT",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oJlLQU_cOd8",
+     "titre": "Gestion de Conflits | Comment mieux réagir au conflit",
+     "chaine": "Laetitia Valstar",
+     "vues": "28 k vues",
+     "date": "il y a 1 an",
+     "duree": "30:44",
+     "avatar": "https://yt3.ggpht.com/T4ekJ9CC5rF3i9qgauJ-xr2zOEW8AaiWGj5xj9nuMOKLJWfJL2NTJffQNtPAEIINEfu_orY3LnY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Entraînement sur plusieurs semaines"
+    ]
+   },
+   "en": {
+    "titre": [
+     "HANDLE",
+     [
+      {
+       "t": "A CONFLICT",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QLbGHQo4qnA",
+     "titre": "How To Deal With Conflict",
+     "chaine": "Litmos Heroes",
+     "vues": "713K views",
+     "date": "11 years ago",
+     "duree": "2:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBKNHmX8jHhPoZ55Wl4FJhJzo2jIgUcmS2EH3G74Qo0Ak=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "practice over several weeks"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "KONFLIKTE",
+       "couleur": "#e07b39"
+      }
+     ],
+     "LÖSEN"
+    ],
+    "video": {
+     "id": "7R_IVkLWreY",
+     "titre": "Konflikte lösen mit dem Harvard-Konzept | #gesundesmiteinander | DAK-Gesundheit",
+     "chaine": "DAK niceones",
+     "vues": "50.549 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "4:48",
+     "avatar": "https://yt3.ggpht.com/p9ZLPdzL9A_K0OPKZOt8oaOYHrLNUOFUQcSUt_pff3I9MM7zbuDfCKpxWT_CiD9v9ktto7UG7w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Übung über mehrere Wochen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "GESTIRE",
+     [
+      {
+       "t": "UN CONFLITTO",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8c4Btx21HZE",
+     "titre": "Come gestire i conflitti (esercizi pratici)",
+     "chaine": "Enrico Gamba",
+     "vues": "28K visualizzazioni",
+     "date": "10 anni fa",
+     "duree": "12:29",
+     "avatar": "https://yt3.ggpht.com/yxrHnMfik9Aqqv1mGT7cKj-jRg6iYNi-aBRd2lVrws83J5i9SDsHo5FCjlT_uyqUXcIj0QVhl28=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "allenamento in più settimane"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "RESOLVER",
+     [
+      {
+       "t": "CONFLITOS",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_ZQPa9F6Ubs",
+     "titre": "4 TÉCNICAS PARA RESOLVER CONFLITOS  (Em Casa, No Trabalho, Etc) - Dr. Cesar Vasconcellos Psiquiatra",
+     "chaine": "Dr. Cesar Vasconcellos Psiquiatra",
+     "vues": "637 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "9:19",
+     "avatar": "https://yt3.ggpht.com/scV_cculJU9KYwt6EGwHYnlto4PsHn9E1fj4GjzeB25UwZhWZqq6B_foHzlxbajK0fuJ-iGfEBU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "treino ao longo de várias semanas"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "ÇATIŞMA",
+       "couleur": "#e07b39"
+      }
+     ],
+     "YÖNETMEK"
+    ],
+    "video": {
+     "id": "fgsh8nJtZgA",
+     "titre": "5 Adımda Çatışma Yönetimi | Evren Bingöl | DenizBank Deniz Akademi",
+     "chaine": "Deniz Akademi",
+     "vues": "46 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "4:48",
+     "avatar": "https://yt3.ggpht.com/hImfrknsg9zezKmMckWQInciITJxbXRggUTdz9sEwjf_OEbE3yOUyFc3kukvR7L5AS6-ItMA2Cg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "birkaç hafta pratik"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ GESTIONEZI",
+     [
+      {
+       "t": "UN CONFLICT",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gqj4siGUJwU",
+     "titre": "CUM SĂ GESTIONEZI EFICIENT UN CONFLICT | 3 ABORDĂRI CONSTRUCTIVE",
+     "chaine": "Andy Szekely",
+     "vues": "2,5 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/66fteT0VlII6hGXD9r61btewDZpnws-UqmoWv0V6IUftap0db1QvPSpnOtzUEpQP3TqyEBDOpg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "exercițiu câteva săptămâni"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZVLÁDAT",
+     [
+      {
+       "t": "KONFLIKTY",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QXNyHwQGUIw",
+     "titre": "Konflikty ničí vztahy. Jak je zvládnout bez hádek?",
+     "chaine": "Pavel Procházka",
+     "vues": "102 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "15:42",
+     "avatar": "https://yt3.ggpht.com/7qkSLG6DKlK2W6XEWnTyvausSZCtVTpRyxtGC58uUFKYU4am-5ikSlkJePB6SUw6zlhL1aaK=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trénink několik týdnů"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "REŠITI",
+     [
+      {
+       "t": "KONFLIKT",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Vežbanje nekoliko nedelja"
+    ],
+    "video": {
+     "id": "qsg-W9lNVvU",
+     "titre": "6 saveta za rešavanje konflikata - Slavica Squire",
+     "chaine": "Slavica Squire",
+     "vues": "66 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "10:07",
+     "avatar": "https://yt3.ggpht.com/DYB78uYOJPT9SFzOnBlh40jfwsbyW04spG0qxPlP_lxhpMEGzU2IFGMg3P-kLw-UHISVJ-PiKYg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "KEZELD",
+     [
+      {
+       "t": "A KONFLIKTUST",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ruFOvfNCbVk",
+     "titre": "Oldjuk meg a munkahelyi konfliktusokat 4 lépésben! | C.S. Lazzar Podcast",
+     "chaine": "C.S. Lazzar",
+     "vues": "4,7 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "4:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKZCEIJTImuigyhv7Vq3kLLzuhujEP_noz_pRKy0qi6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "több hetes gyakorlás"
+    ]
+   },
+   "es": {
+    "titre": [
+     "GESTIONAR",
+     [
+      {
+       "t": "UN CONFLICTO",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Práctica durante varias semanas"
+    ],
+    "video": {
+     "id": "ubB1pemB5j4",
+     "titre": "5 estrategias infalibles para la resolución de conflictos",
+     "chaine": "Psicoactiva",
+     "vues": "175 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "7:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdwjz0zrvnH4U0t8RktEAAeQc9Ke8zdTpOWZiO-pPG_3Y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "MANEJAR",
+     [
+      {
+       "t": "UN CONFLICTO",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Práctica durante varias semanas"
+    ],
+    "video": {
+     "id": "xCGAbLga8Ac",
+     "titre": "Conflictos: ¿Cómo resolverlos?",
+     "chaine": "Supérate con Psicología",
+     "vues": "138 k vistas",
+     "date": "hace 5 años",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mXrZCbUKsJI9fuaeJ0-gHeSchVz0iq8wHHGC4YwNYWWA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ROZWIĄZAĆ",
+     [
+      {
+       "t": "KONFLIKT",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Trening przez kilka tygodni"
+    ],
+    "video": {
+     "id": "vyzv3pStjc4",
+     "titre": "Jak Rozwiązywać Konflikty - UCIEKAJ z Trójkąta Dramatycznego !",
+     "chaine": "Nieprzeciętne Życie",
+     "vues": "41 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "6:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCXIBRNek0fJpw899DDhvS7LSw-1uIHzAIbdDYvewSdfI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "RIEŠIŤ",
+     [
+      {
+       "t": "KONFLIKT",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Tréning počas niekoľkých týždňov"
+    ],
+    "video": {
+     "id": "MWsTtZqRXCw",
+     "titre": "Riešenie konfliktov",
+     "chaine": "Asociácia lektorov a kariérnych poradcov",
+     "vues": "9,8 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "2:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpZAj0Mw1b35APk1gOyY_kN7FwYjCJSW2-ejfbRD8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "RIJEŠITI",
+     [
+      {
+       "t": "SUKOB",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Vježba kroz nekoliko tjedana"
+    ],
+    "video": {
+     "id": "VDqSiNbJRi4",
+     "titre": "Kako efikasno riješiti konflikt?",
+     "chaine": "Tihana Fulir",
+     "vues": "427 pregleda",
+     "date": "prije 7 godina",
+     "duree": "5:32",
+     "avatar": "https://yt3.ggpht.com/HIvnx2mP5PXO0StoeNAgkOfW-f2ZzTHLwZ31MxNunj8IhS9vWP9mYicDSNz5lMfD6Q1VCVAc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "HANTERA",
+     [
+      {
+       "t": "EN KONFLIKT",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Träning i flera veckor"
+    ],
+    "video": {
+     "id": "ML1kjZzcSkI",
+     "titre": "Fem sätt att lösa konflikter - Konflikthanteringsstilar",
+     "chaine": "Medlingscentrum",
+     "vues": "69 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "4:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kIB5X9n-vuosUGQy3E9S666xSqBSqezOhR4SkqdzMNKw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "RISINĀT",
+     [
+      {
+       "t": "KONFLIKTU",
+       "couleur": "#e07b39"
+      }
+     ]
+    ],
+    "sous": [
+     "Treniņš vairāku nedēļu garumā"
+    ],
+    "video": {
+     "id": "hUhYCN-sybA",
+     "titre": "Konfliktu risināšanas algoritms",
+     "chaine": "atbalstslulv",
+     "vues": "13 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "3:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHjT2U2ftSDcqZZB-AiQsitvWDwJUOr9tvflIiZqb8Lw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "ÉCOUTER",
+     [
+      {
+       "t": "VRAIMENT",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N0UjYrJnLzM",
+     "titre": "Pratiquer l’écoute active au travail",
+     "chaine": "Aysseline de Lardemelle (AFTHONIOS)",
+     "vues": "187 k vues",
+     "date": "il y a 6 ans",
+     "duree": "9:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kPgDq_H175HrDOZMY3T5kRCjX8PX0XyG4TNOejrUa1NfY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Entraînement sur plusieurs jours"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BE A GOOD",
+     [
+      {
+       "t": "LISTENER",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "43e51vkffQE",
+     "titre": "How To Be A Good Listener",
+     "chaine": "The School of Life",
+     "vues": "679K views",
+     "date": "9 years ago",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "practice over several days"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "AKTIV",
+       "couleur": "#7a4fb3"
+      }
+     ],
+     "ZUHÖREN"
+    ],
+    "video": {
+     "id": "PJklq_88PPs",
+     "titre": "AKTIVES ZUHÖREN nach Carl Rogers - die 7 Techniken einfach erklärt mit Beispielen | ERZIEHERKANAL",
+     "chaine": "Erzieherkanal - Wissen, Theorien & Infos",
+     "vues": "243.640 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "6:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lTLIjj0tRulCXu8dOZJCvvuaczYEdjo3JXBxaSwDjdrRM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Übung über mehrere Tage"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SAPER",
+     [
+      {
+       "t": "ASCOLTARE",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q4GulLveB1Y",
+     "titre": "L'Ascolto Attivo: Esercizi Semplici Per Sviluppare La Comunicazione",
+     "chaine": "Anthony Smith",
+     "vues": "16K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "15:06",
+     "avatar": "https://yt3.ggpht.com/3YbVR_LQ5V5_em_L9IYIHLitrM33DYKf7xHkvtsEoaCqfJGHztp5xzle11GNqMsVCzyEKk0iaFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "allenamento in più giorni"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "SABER",
+     [
+      {
+       "t": "ESCUTAR",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "K5Kj-G7aVvY",
+     "titre": "Escuta Ativa: Essa técnica irá melhorar MUITO seus relacionamentos! com Dra Anahy",
+     "chaine": "Papo com Anahy D'Amico",
+     "vues": "60 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "7:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m6uUoU8EERjH4_o4awWuhQJn0XZ2W7_FN_iU8UzA2o9Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "treino ao longo de vários dias"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "ETKİLİ",
+       "couleur": "#7a4fb3"
+      }
+     ],
+     "DİNLEMEK"
+    ],
+    "video": {
+     "id": "4WgxPIsJo5U",
+     "titre": "Daha Etkili Bir Dinleyici Olmak [Aktif ve Verimli Dinlemek için 6 Tavsiye]",
+     "chaine": "Skop",
+     "vues": "19 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "8:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIdVe1zs4pfQ943TZDVvCnFfim0qC8cUc-ppgMPmlMN_4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "birkaç gün pratik"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ASCULȚI",
+     [
+      {
+       "t": "CU ADEVĂRAT",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RRhVzudaixM",
+     "titre": "5 Tehnici de ascultare activă",
+     "chaine": "Jassmine Glodeanu",
+     "vues": "8,6 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "6:34",
+     "avatar": "https://yt3.ggpht.com/uk5hn-FBWtVHkzEmQAVSBLYT7KUJpbSDsHTNNpmscH_6xNfV110COBWRReTaAU4_JJKwbIylag=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "exercițiu câteva zile"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UMĚT",
+     [
+      {
+       "t": "NASLOUCHAT",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "amz_C5wV7AI",
+     "titre": "UMĚNÍ NASLOUCHAT | Jak vnímat druhé SRDCEM, ne myslí",
+     "chaine": "BÝT ČLOVĚKEM",
+     "vues": "2,2 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "15:45",
+     "avatar": "https://yt3.ggpht.com/3syPS0kdJHx5Bv3zFryg30dYuJbOqJLOitNBwvgJJWZCbvoGRGBzIe4hIvSC_wA9kD21s8x41UY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trénink několik dní"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SLUŠATI",
+     [
+      {
+       "t": "ZAISTA",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Vežbanje nekoliko dana"
+    ],
+    "video": {
+     "id": "vHz9XhyJFLI",
+     "titre": "Slušanje kao najvažniji aspekt komunikacije - aktivno slušanje",
+     "chaine": "Boris Teodosijević",
+     "vues": "12 hilj. pregleda",
+     "date": "pre 9 godina",
+     "duree": "5:33",
+     "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "HALLGASD MEG",
+     [
+      {
+       "t": "A MÁSIKAT",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3ekzmibWBjk",
+     "titre": "Értő figyelem",
+     "chaine": "Szabó Orsi",
+     "vues": "5,5 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "12:21",
+     "avatar": "https://yt3.ggpht.com/Y57jKNrkS0W6SC1uWjp3hAM8FS0BwkBS7lAZAYK4EXgOpfQ--foQnzqibsLLyAIpb0Ee2-pW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "több napos gyakorlás"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ESCUCHAR",
+     [
+      {
+       "t": "DE VERDAD",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Práctica durante varios días"
+    ],
+    "video": {
+     "id": "VcIW9uUDx0c",
+     "titre": "Escucha Activa: 12 Técnicas (Imprescindibles)",
+     "chaine": "Fernando Miralles",
+     "vues": "314 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "18:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKRxIBJIfdJogx8ZfaWord-96w2CQvJiv1Z_At6ZN3iS4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "ESCUCHAR",
+     [
+      {
+       "t": "DE VERDAD",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Práctica durante varios días"
+    ],
+    "video": {
+     "id": "JLi7dLJAEuU",
+     "titre": "El poder de la escucha activa | Sana Mente",
+     "chaine": "CNN Chile",
+     "vues": "137 k vistas",
+     "date": "hace 3 años",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/_Yzud1GJYQIzqUk1FldZZF6fURyye1Mq1M-DdH3TSlhyKTFhaZMq8KrUWZwcXobj4opImtBfGQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "SŁUCHAĆ",
+     [
+      {
+       "t": "NAPRAWDĘ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Trening przez kilka dni"
+    ],
+    "video": {
+     "id": "uts_Z1ZouQM",
+     "titre": "Jak ćwiczyć aktywne słuchanie?",
+     "chaine": "Karolina Gorczyca - Barszczewska",
+     "vues": "20 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "11:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZKv_ca_9SeMzi81Xlw9605jFFOtwhIYtO4rBDgvnIK8cU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "POČÚVAŤ",
+     [
+      {
+       "t": "NAOZAJ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Tréning počas niekoľkých dní"
+    ],
+    "video": {
+     "id": "at-9ZDOF4ac",
+     "titre": "3 Najlepšie spôsoby | Ako zlepšiť komunikáciu a mať väčší vplyv",
+     "chaine": "Tomáš Vepi",
+     "vues": "32 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "19:10",
+     "avatar": "https://yt3.ggpht.com/Gll-rBV43edXEesNUFwJx4WgfpKOEMyRMY6rsQwfpJZ9LTWNEGID_VRskor7ffEuksDDYibN=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "SLUŠATI",
+     [
+      {
+       "t": "ISTINSKI",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Vježba kroz nekoliko dana"
+    ],
+    "video": {
+     "id": "7PIjy1CfAms",
+     "titre": "Važnost slušanja u komunikaciji",
+     "chaine": "Maja Stancetic",
+     "vues": "405 pregleda",
+     "date": "prije 7 godina",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWdAoSGV_ELwj3ZFbafy2mek6bp5xWiAAmnU3SJXsOuA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LYSSNA",
+     [
+      {
+       "t": "ORDENTLIGT",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Träning i flera dagar"
+    ],
+    "video": {
+     "id": "AhroJT9Acn0",
+     "titre": "Aktivt lyssnande, förklaring och övning",
+     "chaine": "Mentorcoach Jenny",
+     "vues": "15 tn visningar",
+     "date": "för 13 år sedan",
+     "duree": "6:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mp_UJ_dFeSfwUD-LyN8s4sSgv5DVr5OkmejUbpMLZ7Xq0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "KLAUSĪTIES",
+     [
+      {
+       "t": "UZMANĪGI",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "sous": [
+     "Treniņš vairāku dienu garumā"
+    ],
+    "video": {
+     "id": "ScMeGcYdiDE",
+     "titre": "Aktīvā klausīšanās. Lielisks  komunikācijas instruments.",
+     "chaine": "Nauris Svika Archive",
+     "vues": "289 skatījumi",
+     "date": "pirms 6 gadiem",
+     "duree": "1:49",
+     "avatar": "https://yt3.ggpht.com/-fhRjPxLLjk_FjIWvXalQD2mOa70p8uIIV85IZOJZoGTcU8SHj1SCtj2kRXOfKrI283L0p8tGcE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

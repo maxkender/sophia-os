@@ -3,6 +3,7 @@ import {
   blocsSlack,
   canalInutilisable,
   CLE_PROMPT,
+  modelePourAppli,
   cleSeuil,
   type DecisionReleve,
   decisionReleve,
@@ -28,6 +29,7 @@ import {
 } from "../_shared/comment_masters.ts";
 import { detecterDone, lireFil, nomSlack } from "../_shared/cm_suivi.ts";
 import { lireParLots } from "../_shared/lots.ts";
+import { recrutement } from "./recrutement.ts";
 import { trouverPosteur } from "../_shared/slack_posteur.ts";
 import { mapPool } from "../_shared/parallel.ts";
 import {
@@ -142,6 +144,15 @@ Deno.serve(async (request) => {
   const denied = await assertAuthorised(request);
   if (denied) return denied;
 
+  // 20/11 (Max) : le recrutement dans toutes les langues (cron toutes les 10 min) : offres traduites, installations.
+  if (corps.action === "recrutement") {
+    try {
+      return json(await recrutement(serviceClient(), Deno.env.get("SLACK_BOT_TOKEN") ?? null));
+    } catch (error) {
+      return json({ ok: false, error: messageErreur(error) }, 500);
+    }
+  }
+
   if (corps.action === "synchro_slack_planifiee") {
     // Le cron passe à 5 h et 6 h UTC : on ne garde que 7 h à Paris.
     const heure = Number(
@@ -161,8 +172,10 @@ Deno.serve(async (request) => {
       const supabase = serviceClient();
       const brouillon = typeof corps.prompt === "string" && corps.prompt.trim() ? corps.prompt : null;
       const modele = brouillon ?? await promptEnregistre(supabase);
+      // Un brouillon (bouton « Tester ») vaut pour toutes les applis ; sinon chaque appli garde son prompt.
+      const parAppli = brouillon ? new Map<string, string>() : await promptsParAppli(supabase);
       const langue = typeof corps.langue === "string" && corps.langue ? corps.langue : null;
-      return json({ ok: true, apercu: await apercuCommentaires(supabase, Math.min(apercu, 12), modele, langue) });
+      return json({ ok: true, apercu: await apercuCommentaires(supabase, Math.min(apercu, 12), modele, langue, parAppli) });
     } catch (error) {
       return json({ ok: false, error: messageErreur(error) }, 500);
     }
@@ -187,6 +200,13 @@ function jetonSlack(): string {
 
 async function promptEnregistre(supabase: Supabase): Promise<string> {
   return (await chargerPrompt(supabase, CLE_PROMPT)) ?? PROMPT_DEFAUT;
+}
+
+/** 1/12 : les prompts propres à une appli (`comment_master_artura`…), par clé. */
+async function promptsParAppli(supabase: Supabase): Promise<Map<string, string>> {
+  const { data, error } = await supabase.from("prompts").select("cle, contenu").like("cle", `${CLE_PROMPT}\\_%`);
+  if (error) throw error;
+  return new Map((data ?? []).map((r) => [r.cle as string, (r.contenu as string | null) ?? ""]));
 }
 
 // ---------------------------------------------------------------------------
@@ -224,6 +244,8 @@ interface Contexte {
   slack: string;
   config: Config;
   modele: string;
+  /** 1/12 : les prompts propres à une appli, par clé (`comment_master_artura`). */
+  parAppli: Map<string, string>;
   nomParId: Map<string, string>;
   debut: number;
 }
@@ -254,12 +276,13 @@ function cumuler(a: BilanLots, b: BilanLots): BilanLots {
 
 async function passage(supabase: Supabase, slack: string) {
   const debut = Date.now();
-  const [config, modele, nomParId] = await Promise.all([
+  const [config, modele, parAppli, nomParId] = await Promise.all([
     lireConfig(supabase),
     promptEnregistre(supabase),
+    promptsParAppli(supabase),
     nomsApplications(supabase),
   ]);
-  const ctx: Contexte = { supabase, slack, config, modele, nomParId, debut };
+  const ctx: Contexte = { supabase, slack, config, modele, parAppli, nomParId, debut };
   const erreurs: string[] = [];
 
   // Chaque étape est isolée : une mesure ratée n'empêche pas les relevés.
@@ -679,7 +702,7 @@ async function declencherCommentaire(
   const region = ctx.config.index.get(cleSeuil(suivi.langue, suivi.pays))!.region;
 
   const entree = entreeCommentaire(p, p.comptes, ctx.nomParId);
-  const { commentaire, traduction } = await genererCommentaire(entree, ctx.modele);
+  const { commentaire, traduction } = await genererCommentaire(entree, modelePourAppli(entree.appli, ctx.modele, ctx.parAppli));
 
   // Insertion AVANT l'envoi : l'unicité sur passage_id garantit qu'un post ne
   // part qu'une fois, même si deux passages se chevauchent.
@@ -751,7 +774,13 @@ function entreeCommentaire(
  * dans les régions actives — ou dans `langue` si elle est donnée, active ou
  * non, pour essayer le prompt avant d'ouvrir une région.
  */
-async function apercuCommentaires(supabase: Supabase, n: number, modele: string, langue: string | null) {
+async function apercuCommentaires(
+  supabase: Supabase,
+  n: number,
+  modele: string,
+  langue: string | null,
+  parAppli: Map<string, string> = new Map(),
+) {
   const [{ data: regions, error: errReg }, { data: pays, error: errPays }] = await Promise.all([
     supabase.from("comment_master_regions").select("langue, actif"),
     supabase.from("comment_master_pays").select("langue, pays, seuil_vues"),
@@ -800,7 +829,7 @@ async function apercuCommentaires(supabase: Supabase, n: number, modele: string,
       application_id: string | null;
     };
     const entree = entreeCommentaire(p, compte, nomParId);
-    const { commentaire, traduction } = await genererCommentaire(entree, modele);
+    const { commentaire, traduction } = await genererCommentaire(entree, modelePourAppli(entree.appli, modele, parAppli));
     return {
       lien: p.publie_url,
       handle: compte.handle_tiktok,

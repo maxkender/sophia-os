@@ -1,0 +1,55 @@
+{
+  "source_id": "ah-014",
+  "type_bleo": "full_test",
+  "titre": "Il a été acheté chez un antiquaire comme un tableau sans auteur. C'était l'un des derniers Caravage. 🕯️ #art #histoire #peinture #caravage",
+  "musique_titre": "Solitude ( Felsmann + Tiley Reinterpretation) - Slowed Down",
+  "musique_url": "https://www.tiktok.com/music/solitude-felsmann-tiley-reinterpretation-7050179691797433094",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : The Denial of Saint Peter, Caravage, 1610, The Met 1997.167, objet 437986, domaine public. Faits (Wikipédia en « The Denial of Saint Peter (Caravaggio) ») : Pierre renie Jésus trois fois après son arrestation, avant que le coq chante (Évangiles, Matthieu 26, 69-75) ; une servante l'accuse ; un soldat ; l'un des deux derniers tableaux du Caravage, probablement fini à Naples à l'été 1610 ; après la Seconde Guerre mondiale, acheté par Vincenzo Imparato Caracciolo chez un antiquaire comme œuvre anonyme ; restauré en 1959-1964 et attribué au Caravage par Roberto Longhi ; acheté par le Met en 1997. Citation « Je ne le connais pas » : Luc 22, 57. Accroches écartées : « IL A PEINT CE TABLEAU AVANT DE MOURIR », « TROIS FOIS ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "4e44cace",
+      "texte_overlay": "IL A ÉTÉ VENDU\nCOMME UN TABLEAU SANS AUTEUR\nET POURTANT ...",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "452f9f7f",
+      "texte_overlay": "Une servante le montre du doigt :\ncet homme était avec Jésus.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "6fb35e5a",
+      "texte_overlay": "Un soldat écoute.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "104cfdfd",
+      "texte_overlay": "Pierre se désigne lui-même :\n« Je ne le connais pas. »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "3b98f6f7",
+      "texte_overlay": "Trois fois, il renie Jésus,\navant que le coq chante.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "628bedb9",
+      "texte_overlay": "Après la guerre, il est acheté\nchez un antiquaire, sans nom de peintre.\nRestauré, c'est un Caravage.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5e9da628",
+      "texte_overlay": "Le Reniement de saint Pierre\nLe Caravage\n1610",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

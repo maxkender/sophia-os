@@ -1,0 +1,691 @@
+{
+ "id": "tg-011",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 weekend hobbies that actually work if you have adhd",
+  "bg": "10/10 хобита за уикенда, които наистина работят, ако имаш адхд",
+  "de": "10/10 wochenend-hobbys, die bei adhs wirklich funktionieren",
+  "el": "10/10 χόμπι σαββατοκύριακου που δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hobbies de fin de semana que sí funcionan si tienes tdah",
+  "fr": "10/10 loisirs du week-end qui marchent quand on a un tdah",
+  "hu": "10/10 hétvégi hobbi, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 hobby da weekend che funzionano se hai l'adhd",
+  "pt-BR": "10/10 hobbies de fim de semana que funcionam de verdade se você tem tdah",
+  "sr": "10/10 vikend hobija koji stvarno pomažu ako imaš adhd",
+  "cs": "10/10 víkendových koníčků, co fakt fungují s adhd",
+  "lv": "10/10 nedēļas nogales hobiji, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan hafta sonu hobileri"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #weekend #focus #brain",
+  "bg": "#адхд #хобита #уикенд #фокус #мозък",
+  "de": "#adhs #hobbys #wochenende #fokus #gehirn",
+  "el": "#δεπυ #χόμπι #σαββατοκύριακο #συγκέντρωση #εγκέφαλος",
+  "es-419": "#tdah #hobbies #findesemana #enfoque #cerebro",
+  "fr": "#tdah #loisirs #weekend #concentration #cerveau",
+  "hu": "#adhd #hobbi #hétvége #fókusz #agy",
+  "it": "#adhd #hobby #weekend #concentrazione #cervello",
+  "pt-BR": "#tdah #hobbies #fimdesemana #foco #cerebro",
+  "sr": "#adhd #hobi #vikend #fokus #mozak",
+  "cs": "#adhd #konicky #vikend #fokus #mozek",
+  "lv": "#adhd #hobiji #nedēļasnogale #fokuss #smadzenes",
+  "tr": "#dehb #hobi #haftasonu #odak #beyin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 weekend hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (3955cda1), slide Artura sur un tableau ou un musée de la banque (065c5865), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a healthier brunch », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
+ "banque": {
+  "images/banque/a-couloir.jpg": "065c5865-a1f1-46bb-b75b-d49000c4c8c3",
+  "images/banque/repas-011.jpg": "09128ee5-cafa-443a-96ff-e01cc87084c4"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/cerveau.jpg",
+   "en": {
+    "titre": "10/10 weekend hobbies that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита за уикенда, които\nнаистина работят при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "de": {
+    "titre": "10/10 wochenend-hobbys, die\nbei adhs wirklich funktionieren",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι σαββατοκύριακου\nπου δουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies de fin de semana\nque sí funcionan si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs du week-end qui\nmarchent quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hétvégi hobbi, ami\ntényleg működik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby da weekend che\nfunzionano se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies de fim de semana\nque funcionam com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 vikend hobija koji\nstvarno pomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 víkendových koníčků,\nco fakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 nedēļas nogales hobiji,\nkas tiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de işe yarayan\nhafta sonu hobileri",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/randonnee.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "hiking",
+    "accroche": "a _summit_ is the _clearest goal_ there is",
+    "colonne": [
+     "the trail changes every step, and reaching the top gives a scattered brain a _real finish line_"
+    ],
+    "chute": "start with a 2 hour loop near you"
+   },
+   "bg": {
+    "nom": "походи",
+    "accroche": "_върхът_ е _най-ясната цел_",
+    "colonne": [
+     "пътеката се мени с всяка стъпка, а горе разсеяният мозък получава _финална линия_"
+    ],
+    "chute": "започни с 2-часов маршрут близо до теб"
+   },
+   "de": {
+    "nom": "wandern",
+    "accroche": "ein _gipfel_ ist das _klarste ziel_ überhaupt",
+    "colonne": [
+     "der weg ändert sich mit jedem schritt, und oben anzukommen gibt einem zerstreuten kopf eine _ziellinie_"
+    ],
+    "chute": "fang mit einer 2-stunden-runde in deiner nähe an"
+   },
+   "el": {
+    "nom": "πεζοπορία",
+    "accroche": "μια _κορυφή_ είναι ο _πιο σαφής στόχος_",
+    "colonne": [
+     "το μονοπάτι αλλάζει σε κάθε βήμα, και η κορυφή δίνει στο σκόρπιο μυαλό _πραγματικό τερματισμό_"
+    ],
+    "chute": "ξεκίνα με μια διαδρομή 2 ωρών κοντά σου"
+   },
+   "es-419": {
+    "nom": "senderismo",
+    "accroche": "una _cima_ es la _meta más clara_",
+    "colonne": [
+     "el sendero cambia a cada paso, y llegar arriba le da a un cerebro disperso una _meta real_"
+    ],
+    "chute": "empieza con una ruta de 2 horas cerca de ti"
+   },
+   "fr": {
+    "nom": "la randonnée",
+    "accroche": "un _sommet_, c'est l'_objectif le plus clair_",
+    "colonne": [
+     "le sentier change à chaque pas, et atteindre le sommet donne à un cerveau dispersé une _vraie ligne d'arrivée_"
+    ],
+    "chute": "commence par une boucle de 2 heures près de chez toi"
+   },
+   "hu": {
+    "nom": "túrázás",
+    "accroche": "a _csúcs_ a _legtisztább cél_",
+    "colonne": [
+     "az ösvény minden lépésnél változik, a csúcs pedig _igazi célvonalat_ ad a szétszórt agynak"
+    ],
+    "chute": "kezdd egy 2 órás körrel a közeledben"
+   },
+   "it": {
+    "nom": "il trekking",
+    "accroche": "una _vetta_ è l'_obiettivo più chiaro_",
+    "colonne": [
+     "il sentiero cambia a ogni passo, e arrivare in cima dà a un cervello disperso un _vero traguardo_"
+    ],
+    "chute": "inizia con un giro di 2 ore vicino a casa"
+   },
+   "pt-BR": {
+    "nom": "trilha",
+    "accroche": "um _topo_ é a _meta mais clara_ que existe",
+    "colonne": [
+     "o caminho muda a cada passo, e chegar lá em cima dá a um cérebro disperso uma _linha de chegada_"
+    ],
+    "chute": "comece com uma trilha de 2 horas perto de você"
+   },
+   "sr": {
+    "nom": "planinarenje",
+    "accroche": "_vrh_ je _najjasniji cilj_ koji postoji",
+    "colonne": [
+     "staza se menja na svakom koraku, a vrh daje rasutom mozgu _pravu ciljnu liniju_"
+    ],
+    "chute": "počni sa krugom od 2 sata u blizini"
+   },
+   "cs": {
+    "nom": "turistika",
+    "accroche": "_vrchol_ je ten _nejjasnější cíl_",
+    "colonne": [
+     "stezka se mění s každým krokem a dojít nahoru dá roztěkanému mozku _opravdovou cílovou čáru_"
+    ],
+    "chute": "začni dvouhodinovým okruhem kousek od domu"
+   },
+   "lv": {
+    "nom": "pārgājieni",
+    "accroche": "_virsotne_ ir _skaidrākais mērķis_",
+    "colonne": [
+     "taka mainās ar katru soli, un nokļūšana augšā izklaidīgām smadzenēm dod _īstu finiša līniju_"
+    ],
+    "chute": "sāc ar 2 stundu apli netālu no mājām"
+   },
+   "tr": {
+    "nom": "yürüyüş",
+    "accroche": "_zirve_ en _net hedeftir_",
+    "colonne": [
+     "patika her adımda değişir, tepeye varmak dağınık bir beyne _gerçek bir bitiş çizgisi_ verir"
+    ],
+    "chute": "yakınında 2 saatlik bir parkurla başla"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-011.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a healthier brunch",
+    "accroche": "brunch that _keeps you_ going",
+    "colonne": [
+     "eggs, fruit and whole grains give the weekend a start without the sugar crash at 2pm",
+     "i snapped my brunch with the calyra app and swapped the pastry for eggs"
+    ],
+    "chute": "eggs, toast, fruit, and coffee in a real mug"
+   },
+   "de": {
+    "nom": "ein gesünderer brunch",
+    "accroche": "brunch, der _dich trägt_",
+    "colonne": [
+     "eier, obst und vollkorn geben dem wochenende einen start ohne zuckertief um 14 uhr",
+     "ich habe meinen brunch mit der calyra-app fotografiert und das gebäck gegen eier getauscht"
+    ],
+    "chute": "eier, toast, obst und kaffee in einer echten tasse"
+   },
+   "bg": {
+    "nom": "по-здравословен брънч",
+    "accroche": "брънч, който _те държи_",
+    "colonne": [
+     "яйца, плодове и пълнозърнести дават старт на уикенда без захарния срив следобед",
+     "снимах брънча си с приложението calyra и смених тестената закуска с яйца"
+    ],
+    "chute": "яйца, препечен хляб, плод и кафе в истинска чаша"
+   },
+   "ro": {
+    "nom": "un brunch mai sănătos",
+    "accroche": "un brunch care _te ține_",
+    "colonne": [
+     "ouăle, fructele și cerealele integrale dau weekendului un start fără căderea de zahăr de după-amiază",
+     "mi-am fotografiat brunchul cu aplicația calyra și am schimbat patiseria pe ouă"
+    ],
+    "chute": "ouă, pâine prăjită, fructe și cafea într-o cană adevărată"
+   },
+   "hu": {
+    "nom": "egészségesebb brunch",
+    "accroche": "brunch, ami _kitart_",
+    "colonne": [
+     "a tojás, a gyümölcs és a teljes kiőrlés cukorcsúcs nélkül indítja a hétvégét",
+     "a calyra alkalmazással lefotóztam a brunchom, és a péksüti helyett tojást eszem"
+    ],
+    "chute": "tojás, pirítós, gyümölcs és kávé igazi bögrében"
+   },
+   "sr": {
+    "nom": "zdraviji branč",
+    "accroche": "branč koji _drži dugo_",
+    "colonne": [
+     "jaja, voće i integralne žitarice započnu vikend bez pada šećera u dva",
+     "slikala sam branč aplikacijom calyra i zamenila pecivo jajima"
+    ],
+    "chute": "jaja, tost, voće i kafa u pravoj šolji"
+   },
+   "pt-BR": {
+    "nom": "um brunch mais saudável",
+    "accroche": "brunch que _segura_ o dia",
+    "colonne": [
+     "ovos, fruta e integrais começam o fim de semana sem a queda de açúcar das duas da tarde",
+     "fotografei meu brunch com o app calyra e troquei o doce por ovos"
+    ],
+    "chute": "ovos, torrada, fruta e café numa caneca de verdade"
+   },
+   "fr": {
+    "nom": "un brunch plus sain",
+    "accroche": "un brunch _qui tient_ la route",
+    "colonne": [
+     "œufs, fruits et céréales complètes lancent le week-end sans le coup de barre sucré de 14 h",
+     "j'ai pris mon brunch en photo avec l'appli calyra et j'ai remplacé la viennoiserie par des œufs"
+    ],
+    "chute": "œufs, pain, fruits et un vrai café"
+   },
+   "it": {
+    "nom": "un brunch più sano",
+    "accroche": "un brunch _che ti_ tiene in piedi",
+    "colonne": [
+     "uova, frutta e cereali integrali avviano il weekend senza il crollo di zuccheri delle 14",
+     "ho fotografato il brunch con l'app calyra e ho cambiato il cornetto con le uova"
+    ],
+    "chute": "uova, pane, frutta e caffè in una tazza vera"
+   },
+   "es-419": {
+    "nom": "un brunch más sano",
+    "accroche": "un brunch _que te_ sostiene",
+    "colonne": [
+     "huevos, fruta y granos integrales arrancan el fin de semana sin el bajón de azúcar de las 2",
+     "fotografié mi brunch con la app calyra y cambié el pan dulce por huevos"
+    ],
+    "chute": "huevos, pan, fruta y café en una taza de verdad"
+   },
+   "el": {
+    "nom": "ένα πιο υγιεινό brunch",
+    "accroche": "brunch _που σε_ κρατάει",
+    "colonne": [
+     "αυγά, φρούτα και δημητριακά ολικής ξεκινούν το σαββατοκύριακο χωρίς την πτώση ζάχαρης στις 2",
+     "φωτογράφισα το brunch με την εφαρμογή calyra και άλλαξα το γλυκό με αυγά"
+    ],
+    "chute": "αυγά, ψωμί, φρούτα και καφές σε κανονική κούπα"
+   },
+   "tr": {
+    "nom": "daha sağlıklı bir brunch",
+    "accroche": "seni _ayakta tutan_ brunch",
+    "colonne": [
+     "yumurta, meyve ve tam tahıl, saat ikideki şeker düşüşü olmadan hafta sonuna başlatır",
+     "brunch'ımı calyra uygulamasıyla çektim ve hamur işini yumurtayla değiştirdim"
+    ],
+    "chute": "yumurta, ekmek, meyve ve gerçek bir fincanda kahve"
+   },
+   "lv": {
+    "nom": "veselīgāks brančs",
+    "accroche": "brančs, kas _notur tevi_",
+    "colonne": [
+     "olas, augļi un pilngraudi dod nedēļas nogalei sākumu bez cukura krituma pēcpusdienā",
+     "nofotografēju branču ar lietotni calyra un nomainīju smalkmaizīti pret olām"
+    ],
+    "chute": "olas, grauzdiņš, augļi un kafija īstā krūzē"
+   },
+   "cs": {
+    "nom": "zdravější brunch",
+    "accroche": "brunch, který _tě udrží_",
+    "colonne": [
+     "vejce, ovoce a celozrnné pečivo nastartují víkend bez cukrového propadu ve dvě odpoledne",
+     "vyfotila jsem brunch v aplikaci calyra a vyměnila sladké pečivo za vejce"
+    ],
+    "chute": "vejce, toast, ovoce a káva v pořádném hrnku"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/brocante.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "flea markets",
+    "accroche": "a _treasure hunt_ every _single stall_",
+    "colonne": [
+     "your eyes keep scanning for the one thing worth finding, the same thrill as a feed, but _offline_"
+    ],
+    "chute": "go early with a little cash"
+   },
+   "bg": {
+    "nom": "битпазари",
+    "accroche": "_лов на съкровища_ на _всяка сергия_",
+    "colonne": [
+     "очите ти търсят единственото нещо, което си струва, същата тръпка като фийда, но _офлайн_"
+    ],
+    "chute": "иди рано с малко пари в брой"
+   },
+   "de": {
+    "nom": "flohmärkte",
+    "accroche": "eine _schatzsuche_ an _jedem stand_",
+    "colonne": [
+     "deine augen suchen das eine teil, das sich lohnt, derselbe kick wie im feed, nur _offline_"
+    ],
+    "chute": "geh früh und nimm etwas bargeld mit"
+   },
+   "el": {
+    "nom": "παζάρια",
+    "accroche": "ένα _κυνήγι θησαυρού_ σε _κάθε πάγκο_",
+    "colonne": [
+     "τα μάτια ψάχνουν συνέχεια το ένα πράγμα που αξίζει, η ίδια συγκίνηση με το feed, αλλά _offline_"
+    ],
+    "chute": "πήγαινε νωρίς με λίγα μετρητά"
+   },
+   "es-419": {
+    "nom": "los tianguis",
+    "accroche": "una _búsqueda del tesoro_ en _cada puesto_",
+    "colonne": [
+     "tus ojos buscan todo el tiempo la cosa que vale la pena, la misma emoción del feed, pero _offline_"
+    ],
+    "chute": "ve temprano y lleva algo de efectivo"
+   },
+   "fr": {
+    "nom": "les brocantes",
+    "accroche": "une _chasse au trésor_ à _chaque stand_",
+    "colonne": [
+     "tes yeux cherchent sans arrêt la pièce qui vaut le coup, le même frisson qu'un feed, mais _hors ligne_"
+    ],
+    "chute": "vas-y tôt avec un peu de liquide"
+   },
+   "hu": {
+    "nom": "bolhapiacok",
+    "accroche": "_kincsvadászat_ minden _egyes standnál_",
+    "colonne": [
+     "a szemed folyamatosan azt az egy dolgot keresi, ugyanaz az izgalom, mint a feedben, csak _offline_"
+    ],
+    "chute": "menj korán, kevés készpénzzel"
+   },
+   "it": {
+    "nom": "i mercatini dell'usato",
+    "accroche": "una _caccia al tesoro_ a _ogni banco_",
+    "colonne": [
+     "gli occhi cercano di continuo il pezzo giusto, lo stesso brivido del feed, ma _offline_"
+    ],
+    "chute": "vai presto con un po' di contanti"
+   },
+   "pt-BR": {
+    "nom": "feiras de antiguidades",
+    "accroche": "uma _caça ao tesouro_ em _cada barraca_",
+    "colonne": [
+     "seus olhos procuram aquela peça que vale a pena, a mesma emoção do feed, mas _offline_"
+    ],
+    "chute": "vá cedo e leve um pouco de dinheiro"
+   },
+   "sr": {
+    "nom": "buvljaci",
+    "accroche": "_lov na blago_ na _svakoj tezgi_",
+    "colonne": [
+     "oči stalno traže tu jednu stvar vrednu nalaska, isto uzbuđenje kao feed, ali _oflajn_"
+    ],
+    "chute": "idi rano, sa malo keša"
+   },
+   "cs": {
+    "nom": "bleší trhy",
+    "accroche": "_hon na poklad_ u _každého stánku_",
+    "colonne": [
+     "oči pořád hledají tu jednu věc, co stojí za to, stejné vzrušení jako feed, jen _offline_"
+    ],
+    "chute": "přijď brzy a s trochou hotovosti"
+   },
+   "lv": {
+    "nom": "blusu tirgi",
+    "accroche": "_dārgumu meklēšana_ pie _katra galda_",
+    "colonne": [
+     "acis visu laiku meklē to vienu vērtīgo lietu, tas pats saviļņojums kā lentē, tikai _bezsaistē_"
+    ],
+    "chute": "ej agri ar nedaudz skaidras naudas"
+   },
+   "tr": {
+    "nom": "bit pazarları",
+    "accroche": "her _tezgahta_ bir _hazine_ avı",
+    "colonne": [
+     "gözlerin bulmaya değer tek şeyi taramaya devam eder, akıştaki heyecanın aynısı ama _çevrimdışı_"
+    ],
+    "chute": "biraz nakitle erken git"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-couloir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a gallery morning",
+    "accroche": "coffee, _one exhibition_, _no phone_",
+    "colonne": [
+     "a quiet gallery on a weekend morning gives your brain something new to look at without the noise",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "check what's free this weekend"
+   },
+   "bg": {
+    "nom": "сутрин в галерията",
+    "accroche": "кафе, _една изложба_, _без телефон_",
+    "colonne": [
+     "тиха галерия в уикенда дава на мозъка ново нещо за гледане, без шум",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "виж какво е безплатно този уикенд"
+   },
+   "de": {
+    "nom": "ein morgen in der galerie",
+    "accroche": "kaffee, _eine ausstellung_, _kein handy_",
+    "colonne": [
+     "eine ruhige galerie am wochenende gibt deinem kopf neues zum schauen, ohne lärm",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "schau, was dieses wochenende gratis ist"
+   },
+   "el": {
+    "nom": "πρωινό σε γκαλερί",
+    "accroche": "καφές, _μία έκθεση_, _χωρίς κινητό_",
+    "colonne": [
+     "μια ήσυχη γκαλερί το σαββατοκύριακο δίνει στο μυαλό κάτι νέο χωρίς φασαρία",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "δες τι είναι δωρεάν αυτό το σαββατοκύριακο"
+   },
+   "es-419": {
+    "nom": "una mañana de galería",
+    "accroche": "café, _una expo_, _sin celular_",
+    "colonne": [
+     "una galería tranquila el fin de semana le da a tu cerebro algo nuevo que mirar, sin ruido",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "revisa qué está gratis este fin de semana"
+   },
+   "fr": {
+    "nom": "une matinée au musée",
+    "accroche": "un café, _une expo_, _pas de téléphone_",
+    "colonne": [
+     "une galerie calme le week-end donne à ton cerveau du neuf à regarder, sans le bruit",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "regarde ce qui est gratuit ce week-end"
+   },
+   "hu": {
+    "nom": "galériás délelőtt",
+    "accroche": "kávé, _egy kiállítás_, _semmi telefon_",
+    "colonne": [
+     "egy csendes galéria hétvége reggel újat ad az agyadnak zaj nélkül",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "nézd meg, mi ingyenes ezen a hétvégén"
+   },
+   "it": {
+    "nom": "una mattina in galleria",
+    "accroche": "caffè, _una mostra_, _niente telefono_",
+    "colonne": [
+     "una galleria tranquilla nel weekend dà al cervello qualcosa di nuovo da guardare, senza rumore",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "guarda cosa è gratis questo weekend"
+   },
+   "pt-BR": {
+    "nom": "uma manhã na galeria",
+    "accroche": "café, _uma exposição_, _sem celular_",
+    "colonne": [
+     "uma galeria calma no fim de semana dá ao cérebro algo novo pra olhar, sem barulho",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "veja o que tem de grátis nesse fim de semana"
+   },
+   "sr": {
+    "nom": "jutro u galeriji",
+    "accroche": "kafa, _jedna izložba_, _bez telefona_",
+    "colonne": [
+     "tiha galerija vikend jutrom daje mozgu nešto novo bez buke",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "proveri šta je besplatno ovog vikenda"
+   },
+   "cs": {
+    "nom": "ráno v galerii",
+    "accroche": "káva, _jedna výstava_, _bez telefonu_",
+    "colonne": [
+     "tichá galerie o víkendovém ránu dá mozku něco nového k dívání bez hluku",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "podívej se, co je tento víkend zdarma"
+   },
+   "lv": {
+    "nom": "rīts galerijā",
+    "accroche": "kafija, _viena izstāde_, _bez telefona_",
+    "colonne": [
+     "klusa galerija nedēļas nogales rītā dod smadzenēm ko jaunu, ko skatīt, bez trokšņa",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "paskaties, kas šajā nogalē ir bez maksas"
+   },
+   "tr": {
+    "nom": "galeri sabahı",
+    "accroche": "kahve, _bir sergi_, _telefon yok_",
+    "colonne": [
+     "hafta sonu sabahı sessiz bir galeri, beynine gürültü olmadan bakacak yeni bir şey verir",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bu hafta sonu neyin ücretsiz olduğuna bak"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/velo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cycling",
+    "accroche": "the road _keeps changing_, so you _stay with it_",
+    "colonne": [
+     "you steer, brake and look around all the time, and a new route every weekend keeps it _new_"
+    ],
+    "chute": "pick a river path and ride until you're halfway tired"
+   },
+   "bg": {
+    "nom": "колоездене",
+    "accroche": "пътят _постоянно се мени_, затова _оставаш в него_",
+    "colonne": [
+     "управляваш, спираш и гледаш наоколо през цялото време, а нов маршрут всеки уикенд го държи _ново_"
+    ],
+    "chute": "избери пътека край реката и карай"
+   },
+   "de": {
+    "nom": "radfahren",
+    "accroche": "die straße _ändert sich ständig_, also _bleibst du dran_",
+    "colonne": [
+     "du lenkst, bremst und schaust dich um, und eine neue route jedes wochenende hält es _neu_"
+    ],
+    "chute": "nimm einen weg am fluss und fahr los"
+   },
+   "el": {
+    "nom": "ποδήλατο",
+    "accroche": "ο δρόμος _αλλάζει συνέχεια_, άρα _μένεις εκεί_",
+    "colonne": [
+     "στρίβεις, φρενάρεις, κοιτάς γύρω, και μια νέα διαδρομή κάθε φορά το κρατά _καινούργιο_"
+    ],
+    "chute": "ακολούθα έναν δρόμο δίπλα στο ποτάμι"
+   },
+   "es-419": {
+    "nom": "andar en bici",
+    "accroche": "el camino _siempre cambia_, así que _sigues ahí_",
+    "colonne": [
+     "giras, frenas y miras alrededor todo el tiempo, y una ruta nueva cada fin lo mantiene _nuevo_"
+    ],
+    "chute": "sigue un camino junto al río hasta media cansada"
+   },
+   "fr": {
+    "nom": "le vélo",
+    "accroche": "la route _change sans cesse_, donc tu _restes dedans_",
+    "colonne": [
+     "tu diriges, tu freines, tu regardes partout, et un nouveau trajet chaque week-end garde tout _nouveau_"
+    ],
+    "chute": "suis une piste au bord de l'eau jusqu'à mi-fatigue"
+   },
+   "hu": {
+    "nom": "biciklizés",
+    "accroche": "az út _folyton változik_, így _veled marad_",
+    "colonne": [
+     "kormányzol, fékezel, nézelődsz, és minden hétvégén egy új útvonal _újdonság_ marad"
+    ],
+    "chute": "válassz egy folyóparti utat"
+   },
+   "it": {
+    "nom": "andare in bici",
+    "accroche": "la strada _cambia sempre_, quindi _resti presente_",
+    "colonne": [
+     "sterzi, freni e ti guardi intorno, e un percorso nuovo ogni weekend lo rende sempre _nuovo_"
+    ],
+    "chute": "segui una pista lungo il fiume fino a metà fatica"
+   },
+   "pt-BR": {
+    "nom": "pedalar",
+    "accroche": "a estrada _muda o tempo todo_, então você _fica nela_",
+    "colonne": [
+     "você dirige, freia e olha em volta o tempo todo, e uma rota nova por semana mantém tudo _novo_"
+    ],
+    "chute": "escolha uma ciclovia na beira do rio e vá"
+   },
+   "sr": {
+    "nom": "vožnja bicikla",
+    "accroche": "put se _stalno menja_, pa _ostaješ prisutan_",
+    "colonne": [
+     "upravljaš, kočiš, gledaš oko sebe, a nova ruta svakog vikenda ostaje _nova_"
+    ],
+    "chute": "izaberi stazu pored reke"
+   },
+   "cs": {
+    "nom": "cyklistika",
+    "accroche": "cesta _se pořád mění_, takže _zůstaneš u toho_",
+    "colonne": [
+     "pořád řídíš, brzdíš a rozhlížíš se a nová trasa každý víkend to drží _nové_"
+    ],
+    "chute": "vyber cestu podél řeky a jeď, dokud nejsi napůl unavený"
+   },
+   "lv": {
+    "nom": "riteņbraukšana",
+    "accroche": "ceļš _mainās_, tāpēc tu _paliec klāt_",
+    "colonne": [
+     "tu stūrē, bremzē un skaties apkārt visu laiku, un jauns maršruts katru nogali to notur _svaigu_"
+    ],
+    "chute": "izvēlies ceļu gar upi un brauc, līdz esi pusnoguris"
+   },
+   "tr": {
+    "nom": "bisiklet",
+    "accroche": "yol _sürekli değişir_, _onunla kalırsın_",
+    "colonne": [
+     "sürekli direksiyon kırar, fren yapar, etrafa bakarsın, her hafta sonu yeni bir rota onu _yeni_ tutar"
+    ],
+    "chute": "bir nehir yolu seç ve yarı yorulana kadar sür"
+   }
+  }
+ ]
+}

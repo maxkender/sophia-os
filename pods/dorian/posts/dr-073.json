@@ -1,0 +1,632 @@
+{
+ "id": "dr-073",
+ "format": "iceberg",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of old man hobbies",
+  "pt-BR": "Iceberg de hobbies de velhinho",
+  "de": "Eisberg der Hobbys alter Männer",
+  "hu": "Az öregúr-hobbik jéghegye",
+  "it": "Iceberg degli hobby da vecchietto",
+  "nl": "IJsberg van ouwe-heer-hobby's",
+  "tr": "Yaşlı amca hobileri buzdağı"
+ },
+ "legendes": {
+  "en": "#iceberg #hobbies #grandpa #oldsoul #selfimprovement",
+  "pt-BR": "#iceberg #hobbies #vovô #autodesenvolvimento",
+  "de": "#eisberg #hobbys #opa #selbstverbesserung",
+  "hu": "#jéghegy #hobbi #nagypapa #önfejlesztés",
+  "it": "#iceberg #hobby #nonno #crescitapersonale",
+  "nl": "#ijsberg #hobbys #opa #zelfontwikkeling",
+  "tr": "#buzdağı #hobi #dede #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "A Song of Ice and Fire - Ramin Djawadi",
+  "url": "https://www.tiktok.com/music/original-sound-6723045131219372033"
+ },
+ "notes": "Déclinaison G2 de dr-050 : accroche reformulée (« old man hobbies »), autres objets que le parent. Sophia au 2e étage (icône). Objets de la banque. En, pt-BR, de ; variantes 0, 1, 2.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "old man hobbies",
+    "variante": 0
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies de velhinho",
+    "variante": 1
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "Hobbys alter Männer",
+    "variante": 2
+   },
+   "hu": {
+    "haut": "Az öregúr",
+    "bas": "hobbik jéghegye",
+    "variante": 3
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby da vecchietto",
+    "variante": 4
+   },
+   "nl": {
+    "haut": "IJsberg van",
+    "bas": "ouwe-heer-hobby's",
+    "variante": 5
+   },
+   "tr": {
+    "haut": "Yaşlı amca",
+    "bas": "hobileri buzdağı",
+    "variante": 6
+   }
+  },
+  {
+   "type": "iceberg",
+   "app": "sophia",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "jazz records",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "birdwatching",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "baking bread",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "daily sophia lessons",
+       "image": "sophia"
+      },
+      {
+       "t": "harmonica",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "writing letters",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "horse riding",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "coin collecting",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "tin soldiers",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "film photography",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "morse code",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "sailing knots",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "old maps",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "writing your memoirs",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "golfe",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "discos de jazz",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "observar pássaros",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "fazer pão",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia todo dia",
+       "image": "sophia"
+      },
+      {
+       "t": "gaita",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "escrever cartas",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "andar a cavalo",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "colecionar moedas",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "soldadinhos",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "fotografia analógica",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "código morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "nós de marinheiro",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "mapas antigos",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "escrever memórias",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "jazzplatten",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "vögel beobachten",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "brot backen",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia jeden tag",
+       "image": "sophia"
+      },
+      {
+       "t": "mundharmonika",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "briefe schreiben",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "reiten",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "münzen sammeln",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "zinnsoldaten",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analoge fotos",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "morsen",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "seemannsknoten",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "alte karten",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "memoiren schreiben",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nicht einverstanden?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "jazzlemezek",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "madárlesés",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "kenyérsütés",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "harmonika",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "levélírás",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "lovaglás",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "érmék",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "ólomkatonák",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analóg fotó",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "morzeábécé",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "hajós csomók",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "régi térképek",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "emlékiratírás",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "dischi jazz",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "birdwatching",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "fare il pane",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia ogni giorno",
+       "image": "sophia"
+      },
+      {
+       "t": "armonica",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "scrivere lettere",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "equitazione",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "collezionare monete",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "soldatini",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "foto analogica",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "codice morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "nodi marinari",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "mappe antiche",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "scrivere le memorie",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "nl": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "jazzplaten",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "vogels kijken",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "brood bakken",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "elke dag sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "mondharmonica",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "brieven schrijven",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "paardrijden",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "munten verzamelen",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "tinnen soldaatjes",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analoge foto's",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "zeemansknopen",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "oude kaarten",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "memoires schrijven",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "oneens?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "caz plakları",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "kuş gözlemi",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "ekmek yapmak",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "her gün sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "mızıka",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "mektup yazmak",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "binicilik",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "para koleksiyonu",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "kurşun askerler",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analog fotoğraf",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "mors alfabesi",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "denizci düğümleri",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "eski haritalar",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "anı yazmak",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7c4ea5cc-cb7a-43cb-8fa5-42098a52e8f7"
+}

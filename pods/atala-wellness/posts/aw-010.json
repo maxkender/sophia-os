@@ -1,0 +1,538 @@
+{
+ "id": "aw-010",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7687141407273798944",
+  "vues": 5076,
+  "accroche": "Mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment)"
+ },
+ "titre": {
+  "en": "my weird little habits that actually help me sleep",
+  "fr": "mes habitudes bizarres qui m'aident vraiment à dormir",
+  "de": "meine komischen habits, die mir echt beim schlafen helfen",
+  "it": "le mie strane abitudini che mi aiutano davvero a dormire",
+  "hu": "a fura kis szokásaim, amik tényleg segítenek aludni",
+  "ro": "obiceiurile mele ciudate care chiar mă ajută să dorm",
+  "el": "οι περίεργες συνήθειές μου που με βοηθούν να κοιμηθώ"
+ },
+ "legendes": {
+  "en": "weird but they work 🌙 #wellness #healthyhabits #thatgirl #selfcare #sleep",
+  "fr": "bizarre mais ça marche 🌙 #wellness #healthyhabits #thatgirl #selfcare #sleep",
+  "de": "komisch, aber wirkt 🌙 #wellness #healthyhabits #thatgirl #selfcare #sleep",
+  "it": "strane ma funzionano 🌙 #wellness #healthyhabits #thatgirl #selfcare #sleep",
+  "hu": "furák, de működnek 🌙 #wellness #healthyhabits #thatgirl #selfcare #sleep",
+  "ro": "ciudate, dar merg 🌙 #wellness #healthyhabits #thatgirl #selfcare #sleep",
+  "el": "περίεργες, αλλά πιάνουν 🌙 #wellness #healthyhabits #thatgirl #selfcare #sleep"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide). Famille « mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment) » de @healthy_with_emma6 (5,1 k), sujet : le soir et le sommeil (aw-004 a fait la famille sans sujet). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : pieds chauds et endormissement plus rapide (Kräuchi et al., Nature 1999) ; écrire sur ses émotions et mieux-être (Pennebaker, Psychological Science 1997). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 30c0c456 (allée de parc, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V3, photo de repas repas-10.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/wd-couv-a.jpg": "12c5d705-6d55-4f18-8c7a-0a3f1c7b3aa4",
+  "images/banque/wd-couv-b.jpg": "349b9b00-6eb7-490b-af2b-51008e41babb",
+  "images/banque/wd-chaussettes.jpg": "85751175-5a44-4c51-8201-0e6774b0d319",
+  "images/banque/wd-journal.jpg": "97c7ca54-7284-47c0-b32f-dd9feddfe9d6",
+  "images/banque/wd-the.jpg": "5162c159-4516-442e-bda4-8fc6932b584c",
+  "images/banque/wd-lit.jpg": "8fc457c2-26d1-4542-ab67-8e760082fdaf",
+  "images/banque/wd-bougie.jpg": "23b38f8b-a995-4787-8ea1-2a5c46e8e07f",
+  "images/banque/repas-10.jpg": "55e23e16-2aa4-45cb-92ef-92595c277de9"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/wd-couv-a.jpg",
+    "images/banque/wd-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "my weird little habits that actually help me sleep",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "mes habitudes bizarres qui m'aident vraiment à dormir",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "meine komischen habits, die mir echt beim schlafen helfen",
+    "note": "(die echt wirken)"
+   },
+   "it": {
+    "titre": "le mie strane abitudini che mi aiutano davvero a dormire",
+    "note": "(funzionano davvero)"
+   },
+   "hu": {
+    "titre": "a fura kis szokásaim, amik tényleg segítenek aludni",
+    "note": "(tényleg működnek)"
+   },
+   "ro": {
+    "titre": "obiceiurile mele ciudate care chiar mă ajută să dorm",
+    "note": "(chiar funcționează)"
+   },
+   "el": {
+    "titre": "οι περίεργες συνήθειές μου που με βοηθούν να κοιμηθώ",
+    "note": "(που όντως πιάνουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wd-chaussettes.jpg",
+   "en": {
+    "titre": "i sleep _in socks_",
+    "intro": "yes, _every night_",
+    "paragraphes": [
+     "a study found that warm feet helped people _fall asleep faster_",
+     "fluffy ones, _clean ones_, no judgement"
+    ],
+    "chute": "cold feet are _the enemy_"
+   },
+   "fr": {
+    "titre": "je dors _en chaussettes_",
+    "intro": "oui, _chaque nuit_",
+    "paragraphes": [
+     "selon une étude, avoir les pieds au chaud aide à _s'endormir plus vite_",
+     "toutes douces, _propres_, sans jugement"
+    ],
+    "chute": "les pieds froids, _l'ennemi_"
+   },
+   "de": {
+    "titre": "schlafen _mit socken_",
+    "intro": "ja, _jede nacht_",
+    "paragraphes": [
+     "eine studie fand: warme füße halfen leuten, _schneller einzuschlafen_",
+     "flauschige, _saubere_, ohne urteil"
+    ],
+    "chute": "kalte füße sind _der feind_"
+   },
+   "it": {
+    "titre": "dormo _con i calzini_",
+    "intro": "sì, _ogni notte_",
+    "paragraphes": [
+     "uno studio: i piedi caldi aiutavano ad _addormentarsi prima_",
+     "morbidi, _puliti_, niente giudizi"
+    ],
+    "chute": "piedi freddi = _il nemico_"
+   },
+   "hu": {
+    "titre": "_zokniban_ alszom",
+    "intro": "igen, _minden éjjel_",
+    "paragraphes": [
+     "egy kutatás szerint a meleg láb segített _gyorsabban elaludni_",
+     "puhák, _tiszták_, semmi ítélkezés"
+    ],
+    "chute": "a hideg láb _az ellenség_"
+   },
+   "ro": {
+    "titre": "dorm _în șosete_",
+    "intro": "da, _în fiecare noapte_",
+    "paragraphes": [
+     "un studiu: picioarele calde ajutau _să adormi mai repede_",
+     "pufoase, _curate_, fără judecăți"
+    ],
+    "chute": "picioare reci = _inamicul_"
+   },
+   "el": {
+    "titre": "κοιμάμαι _με κάλτσες_",
+    "intro": "ναι, _κάθε βράδυ_",
+    "paragraphes": [
+     "μια έρευνα βρήκε ότι τα ζεστά πόδια βοηθούσαν _να κοιμηθείς πιο γρήγορα_",
+     "χνουδωτές, _καθαρές_, καμία κριτική"
+    ],
+    "chute": "κρύα πόδια = _ο εχθρός_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wd-journal.jpg",
+   "en": {
+    "titre": "i write my worries _on paper_",
+    "intro": "then i close the notebook. _done_",
+    "paragraphes": [
+     "research on writing about your feelings found it can _help you feel better_",
+     "3 lines, no rules, _no rereading_"
+    ],
+    "chute": "out of your head, _onto the page_"
+   },
+   "fr": {
+    "titre": "j'écris mes soucis _sur papier_",
+    "intro": "puis je ferme le carnet. _fini_",
+    "paragraphes": [
+     "la recherche sur l'écriture de ses émotions : ça peut _aider à se sentir mieux_",
+     "3 lignes, sans règles, _sans relire_"
+    ],
+    "chute": "hors de ta tête, _sur la page_"
+   },
+   "de": {
+    "titre": "sorgen _auf papier_ schreiben",
+    "intro": "dann klappe ich das heft zu. _fertig_",
+    "paragraphes": [
+     "forschung zum schreiben über gefühle zeigt: es kann _dir guttun_",
+     "3 zeilen, regellos, _kein nachlesen_"
+    ],
+    "chute": "raus aus dem kopf, _aufs papier_"
+   },
+   "it": {
+    "titre": "scrivo le ansie _su carta_",
+    "intro": "poi chiudo il quaderno. _fatto_",
+    "paragraphes": [
+     "la ricerca sullo scrivere le emozioni dice che può _farti stare meglio_",
+     "3 righe, zero regole, _non rileggere_"
+    ],
+    "chute": "fuori dalla testa, _sulla pagina_"
+   },
+   "hu": {
+    "titre": "_papírra_ írom a gondjaimat",
+    "intro": "aztán becsukom a füzetet. _kész_",
+    "paragraphes": [
+     "kutatások szerint az érzéseidről írni _segíthet jobban lenni_",
+     "3 sor, se szabály, _se újraolvasás_"
+    ],
+    "chute": "ki a fejedből, _a lapra_"
+   },
+   "ro": {
+    "titre": "îmi scriu grijile _pe hârtie_",
+    "intro": "apoi închid caietul. _gata_",
+    "paragraphes": [
+     "cercetările despre scrisul emoțiilor arată că te poate _ajuta să te simți mai bine_",
+     "3 rânduri, liber, _fără recitit_"
+    ],
+    "chute": "din cap, _pe hârtie_"
+   },
+   "el": {
+    "titre": "γράφω τις έγνοιες _σε χαρτί_",
+    "intro": "μετά κλείνω το τετράδιο. _τέλος_",
+    "paragraphes": [
+     "έρευνες: το γράψιμο των συναισθημάτων μπορεί _να σε κάνει να νιώσεις καλύτερα_",
+     "3 γραμμές, ελεύθερα, _δεν ξαναδιαβάζω_"
+    ],
+    "chute": "έξω από το κεφάλι, _πάνω στη σελίδα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wd-the.jpg",
+   "en": {
+    "titre": "herbal tea _at 9pm_",
+    "intro": "my brain knows it means _bedtime_",
+    "paragraphes": [
+     "chamomile or mint, never anything _with caffeine_",
+     "the same mug, _the same time_"
+    ],
+    "chute": "a cup that says _goodnight_"
+   },
+   "fr": {
+    "titre": "une tisane _à 21h_",
+    "intro": "pour mon cerveau, ça veut dire _dodo_",
+    "paragraphes": [
+     "camomille ou menthe, jamais rien _avec de la caféine_",
+     "le même mug, _la même heure_"
+    ],
+    "chute": "une tasse qui dit _bonne nuit_"
+   },
+   "de": {
+    "titre": "kräutertee _um 21 uhr_",
+    "intro": "mein kopf weiß: _jetzt ist bettzeit_",
+    "paragraphes": [
+     "kamille oder minze, nie etwas _mit koffein_",
+     "dieselbe tasse, _dieselbe zeit_"
+    ],
+    "chute": "ein tee, der _gute nacht_ sagt"
+   },
+   "it": {
+    "titre": "tisana _alle 21_",
+    "intro": "per il cervello vuol dire _nanna_",
+    "paragraphes": [
+     "camomilla o menta, mai niente _con caffeina_",
+     "la stessa tazza, _la stessa ora_"
+    ],
+    "chute": "una tazza che dice _buonanotte_"
+   },
+   "hu": {
+    "titre": "gyógytea _21-kor_",
+    "intro": "az agyam tudja, hogy ez _alvásidő_",
+    "paragraphes": [
+     "kamilla vagy menta, soha semmi _koffeines_",
+     "ugyanaz a bögre, _ugyanakkor_"
+    ],
+    "chute": "egy bögre, ami _jó éjt_ kíván"
+   },
+   "ro": {
+    "titre": "infuzie _la 21_",
+    "intro": "creierul meu știe că înseamnă _somn_",
+    "paragraphes": [
+     "mușețel sau mentă, niciodată ceva _cu cofeină_",
+     "aceeași cană, _aceeași oră_"
+    ],
+    "chute": "o cană care spune _noapte bună_"
+   },
+   "el": {
+    "titre": "αφέψημα _στις 9_",
+    "intro": "για το μυαλό μου σημαίνει _ύπνο_",
+    "paragraphes": [
+     "χαμομήλι ή μέντα, ποτέ κάτι _με καφεΐνη_",
+     "η ίδια κούπα, _η ίδια ώρα_"
+    ],
+    "chute": "μια κούπα που λέει _καληνύχτα_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-10.jpg",
+   "en": {
+    "titre": "eat out _without guessing_",
+    "intro": "a dinner out doesn't have to _ruin your week_",
+    "paragraphes": [
+     "i used to guess, then _feel lost_ about what i'd actually eaten",
+     "my tip: i take a photo of my plate with the Calyra app and _see the macros_, no scale needed"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "resto _sans deviner_",
+    "intro": "un resto n'a pas à _ruiner ta semaine_",
+    "paragraphes": [
+     "avant je devinais, puis _je me sentais perdue_ sur ce que j'avais mangé",
+     "mon tip : je prends mon assiette en photo avec l'appli Calyra et _je vois les macros_, sans balance"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "auswärts essen _ohne raten_",
+    "intro": "ein restaurantbesuch _ruiniert nicht deine woche_",
+    "paragraphes": [
+     "früher hab ich geraten und _wusste nie_, was ich wirklich gegessen hatte",
+     "mein tipp: ich fotografiere meinen teller mit der Calyra-App und _sehe die makros_, ganz ohne waage"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "fuori _senza indovinare_",
+    "intro": "una cena fuori non deve _rovinarti la settimana_",
+    "paragraphes": [
+     "tiravo a indovinare e poi _mi sentivo persa_ su cosa avevo mangiato",
+     "il mio consiglio: fotografo il piatto con l'app Calyra e _vedo i macro_, senza bilancia"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "étterem _találgatás nélkül_",
+    "intro": "egy vacsora étteremben nem _teszi tönkre a heted_",
+    "paragraphes": [
+     "régen találgattam, aztán _elveszettnek éreztem magam_, mit is ettem",
+     "a tippem: lefotózom a tányérom a Calyra alkalmazással, és _látom a makrókat_, mérleg nélkül"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "în oraș _fără să ghicești_",
+    "intro": "o cină în oraș nu trebuie să _îți strice săptămâna_",
+    "paragraphes": [
+     "ghiceam, apoi _mă simțeam pierdută_ cu ce mâncasem de fapt",
+     "sfatul meu: fac o poză farfuriei cu aplicația Calyra și _văd macronutrienții_, fără cântar"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "έξω _χωρίς μαντεψιές_",
+    "intro": "ένα δείπνο έξω δεν _σου χαλάει τη βδομάδα_",
+    "paragraphes": [
+     "μάντευα και μετά _ένιωθα χαμένη_ για το τι είχα φάει",
+     "το tip μου: βγάζω φωτό το πιάτο με την εφαρμογή Calyra και _βλέπω τα macros_, χωρίς ζυγαριά"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wd-lit.jpg",
+   "en": {
+    "titre": "i make my bed _before sleeping_",
+    "intro": "fluffing the pillows, _straightening the sheets_",
+    "paragraphes": [
+     "getting into a neat bed feels like _a hotel_ every night",
+     "2 minutes, _lights low_"
+    ],
+    "chute": "small luxury, _every night_"
+   },
+   "fr": {
+    "titre": "je fais mon lit _avant de dormir_",
+    "intro": "je gonfle les oreillers, _je tire les draps_",
+    "paragraphes": [
+     "se glisser dans un lit bien fait, c'est _l'hôtel_ tous les soirs",
+     "2 minutes, _lumière douce_"
+    ],
+    "chute": "petit luxe, _chaque soir_"
+   },
+   "de": {
+    "titre": "bett machen _vorm schlafen_",
+    "intro": "kissen aufschütteln, _laken glattziehen_",
+    "paragraphes": [
+     "ein gemachtes bett fühlt sich jede nacht an wie _hotel_",
+     "2 minuten, _licht gedimmt_"
+    ],
+    "chute": "kleiner luxus, _jede nacht_"
+   },
+   "it": {
+    "titre": "faccio il letto _prima di dormire_",
+    "intro": "sprimacciare i cuscini, _stirare le lenzuola_",
+    "paragraphes": [
+     "infilarsi in un letto in ordine sembra _un hotel_ ogni sera",
+     "2 minuti, _luci basse_"
+    ],
+    "chute": "piccolo lusso, _ogni sera_"
+   },
+   "hu": {
+    "titre": "beágyazok _lefekvés előtt_",
+    "intro": "felrázom a párnákat, _kisimítom a lepedőt_",
+    "paragraphes": [
+     "rendezett ágyba bújni olyan, mint _egy hotel_ minden este",
+     "2 perc, _tompa fény_"
+    ],
+    "chute": "kis luxus, _minden este_"
+   },
+   "ro": {
+    "titre": "îmi fac patul _înainte de somn_",
+    "intro": "pernele pufoase, _cearșafurile întinse_",
+    "paragraphes": [
+     "să intri într-un pat făcut e ca _la hotel_ în fiecare seară",
+     "2 minute, _lumină slabă_"
+    ],
+    "chute": "mic lux, _în fiecare seară_"
+   },
+   "el": {
+    "titre": "στρώνω το κρεβάτι _πριν κοιμηθώ_",
+    "intro": "φουσκώνω τα μαξιλάρια, _ισιώνω τα σεντόνια_",
+    "paragraphes": [
+     "ένα στρωμένο κρεβάτι είναι σαν _ξενοδοχείο_ κάθε βράδυ",
+     "2 λεπτά, _χαμηλό φως_"
+    ],
+    "chute": "μικρή πολυτέλεια, _κάθε βράδυ_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wd-bougie.jpg",
+   "en": {
+    "titre": "a candle _instead of the big light_",
+    "intro": "the last hour is _candles only_",
+    "paragraphes": [
+     "dim light feels like a signal that _the day is over_",
+     "blow it out when _you get into bed_"
+    ],
+    "chute": "soft light, _soft sleep_"
+   },
+   "fr": {
+    "titre": "une bougie _au lieu du plafonnier_",
+    "intro": "dernière heure : _que des bougies_",
+    "paragraphes": [
+     "une lumière douce signale que _la journée est finie_",
+     "souffle-la quand _tu te mets au lit_"
+    ],
+    "chute": "lumière douce, _sommeil doux_"
+   },
+   "de": {
+    "titre": "eine kerze _statt deckenlicht_",
+    "intro": "die letzte stunde _nur kerzen_",
+    "paragraphes": [
+     "dämmriges licht signalisiert: _der tag ist vorbei_",
+     "puste sie aus, wenn _du ins bett gehst_"
+    ],
+    "chute": "sanftes licht, _sanfter schlaf_"
+   },
+   "it": {
+    "titre": "una candela _al posto del lampadario_",
+    "intro": "l'ultima ora è _solo candele_",
+    "paragraphes": [
+     "la luce soffusa segnala che _la giornata è finita_",
+     "spegnila quando _vai a letto_"
+    ],
+    "chute": "luce soft, _sonno soft_"
+   },
+   "hu": {
+    "titre": "gyertya _a nagy villany helyett_",
+    "intro": "az utolsó óra _csak gyertya_",
+    "paragraphes": [
+     "a halvány fény jelzés, hogy _vége a napnak_",
+     "fújd el, amikor _ágyba bújsz_"
+    ],
+    "chute": "lágy fény, _lágy alvás_"
+   },
+   "ro": {
+    "titre": "o lumânare _în loc de lustră_",
+    "intro": "ultima oră e _doar cu lumânări_",
+    "paragraphes": [
+     "lumina slabă e ca un semnal că _ziua s-a terminat_",
+     "sting-o când _te bagi în pat_"
+    ],
+    "chute": "lumină blândă, _somn blând_"
+   },
+   "el": {
+    "titre": "ένα κερί _αντί για το μεγάλο φως_",
+    "intro": "η τελευταία ώρα είναι _μόνο κεριά_",
+    "paragraphes": [
+     "το χαμηλό φως λειτουργεί σαν σήμα ότι _η μέρα τελείωσε_",
+     "σβήσ' το όταν _μπαίνεις στο κρεβάτι_"
+    ],
+    "chute": "απαλό φως, _απαλός ύπνος_"
+   }
+  }
+ ],
+ "calyra": "V3"
+}

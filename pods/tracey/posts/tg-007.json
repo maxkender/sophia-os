@@ -1,0 +1,691 @@
+{
+ "id": "tg-007",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies that cost nothing if you have adhd",
+  "bg": "10/10 хобита, които не струват нищо, ако имаш адхд",
+  "de": "10/10 hobbys, die nichts kosten, wenn du adhs hast",
+  "el": "10/10 χόμπι που δεν κοστίζουν τίποτα αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hobbies que no cuestan nada si tienes tdah",
+  "fr": "10/10 loisirs qui ne coûtent rien quand on a un tdah",
+  "hu": "10/10 ingyenes hobbi, ha adhd-s vagy",
+  "it": "10/10 hobby che non costano nulla se hai l'adhd",
+  "pt-BR": "10/10 hobbies que não custam nada se você tem tdah",
+  "sr": "10/10 besplatnih hobija ako imaš adhd",
+  "cs": "10/10 koníčků zadarmo, co fakt fungují s adhd",
+  "lv": "10/10 hobiji, kas neko nemaksā, ja tev ir adhd",
+  "tr": "10/10 dehb'de hiç para gerektirmeyen hobiler"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #focus #brain #budget",
+  "bg": "#адхд #хобита #фокус #мозък #бюджет",
+  "de": "#adhs #hobbys #fokus #gehirn #sparen",
+  "el": "#δεπυ #χόμπι #συγκέντρωση #εγκέφαλος #δωρεάν",
+  "es-419": "#tdah #hobbies #enfoque #cerebro #gratis",
+  "fr": "#tdah #loisirs #concentration #cerveau #petitbudget",
+  "hu": "#adhd #hobbi #fókusz #agy #ingyen",
+  "it": "#adhd #hobby #concentrazione #cervello #gratis",
+  "pt-BR": "#tdah #hobbies #foco #cerebro #economia",
+  "sr": "#adhd #hobi #fokus #mozak #besplatno",
+  "cs": "#adhd #konicky #fokus #mozek #rozpocet",
+  "lv": "#adhd #hobiji #fokuss #smadzenes #budžets",
+  "tr": "#dehb #hobiler #odak #beyin #bütçe"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that cost nothing if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09fe9c5b), slide Artura sur un tableau ou un musée de la banque (316730b2), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating healthier for less », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
+ "banque": {
+  "images/banque/a-lune.jpg": "316730b2-c3b9-4e4d-b047-b02a2e6a024f",
+  "images/banque/repas-007.jpg": "0deeee71-aab6-4539-aae6-70bd9b190b41"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/cerveau.jpg",
+   "en": {
+    "titre": "10/10 hobbies that cost nothing\nif you have adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита, които не струват\nнищо, ако имаш адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "de": {
+    "titre": "10/10 hobbys, die nichts\nkosten, wenn du adhs hast",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι που δεν κοστίζουν\nτίποτα αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies que no cuestan\nnada si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs qui ne coûtent\nrien quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 ingyenes hobbi,\nha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby che non costano\nnulla se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies que não custam\nnada se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "sr": {
+    "titre": "10/10 besplatnih hobija\nako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků zadarmo, co\nfakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas neko\nnemaksā, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de hiç para\ngerektirmeyen hobiler",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bibliotheque.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "the library",
+    "accroche": "a _free_ building full of _new things_",
+    "colonne": [
+     "you can grab five books on five topics, drop the boring ones and keep the one your brain _won't let go_"
+    ],
+    "chute": "a library card costs nothing, ask at the desk"
+   },
+   "bg": {
+    "nom": "библиотеката",
+    "accroche": "_безплатна_ сграда, пълна с _нови неща_",
+    "colonne": [
+     "вземаш пет книги на пет теми, оставяш скучните и задържаш тази, която мозъкът ти _не пуска_"
+    ],
+    "chute": "картата е безплатна, питай на гишето"
+   },
+   "de": {
+    "nom": "die bibliothek",
+    "accroche": "ein _kostenloses_ haus voller _neuer dinge_",
+    "colonne": [
+     "du nimmst fünf bücher zu fünf themen, lässt die langweiligen liegen und behältst das, das dein gehirn _nicht loslässt_"
+    ],
+    "chute": "der ausweis kostet nichts, frag am tresen"
+   },
+   "el": {
+    "nom": "η βιβλιοθήκη",
+    "accroche": "ένα _δωρεάν_ κτίριο γεμάτο _καινούργια πράγματα_",
+    "colonne": [
+     "παίρνεις πέντε βιβλία, αφήνεις τα βαρετά και κρατάς αυτό που ο εγκέφαλός σου _δεν αφήνει_"
+    ],
+    "chute": "η κάρτα είναι δωρεάν, ρώτα στο γκισέ"
+   },
+   "es-419": {
+    "nom": "la biblioteca",
+    "accroche": "un edificio _gratis_ lleno de _cosas nuevas_",
+    "colonne": [
+     "agarras cinco libros de cinco temas, dejas los aburridos y te quedas con el que tu cerebro _no suelta_"
+    ],
+    "chute": "la credencial es gratis, pregunta en el mostrador"
+   },
+   "fr": {
+    "nom": "la bibliothèque",
+    "accroche": "un bâtiment _gratuit_ rempli de _nouveautés_",
+    "colonne": [
+     "tu prends cinq livres sur cinq sujets, tu lâches les ennuyeux et tu gardes celui que ton cerveau _ne lâche plus_"
+    ],
+    "chute": "la carte est gratuite, demande à l'accueil"
+   },
+   "hu": {
+    "nom": "a könyvtár",
+    "accroche": "egy _ingyenes_ épület tele _újdonsággal_",
+    "colonne": [
+     "kivehetsz öt könyvet öt témában, a unalmasakat visszaviszed, és megtartod azt, amit az agyad _nem enged el_"
+    ],
+    "chute": "a könyvtári tagság ingyenes, kérdezz rá a pultnál"
+   },
+   "it": {
+    "nom": "la biblioteca",
+    "accroche": "un edificio _gratis_ pieno di _cose nuove_",
+    "colonne": [
+     "prendi cinque libri su cinque temi, lasci quelli noiosi e tieni quello che il tuo cervello _non molla_"
+    ],
+    "chute": "la tessera è gratis, chiedi al banco"
+   },
+   "pt-BR": {
+    "nom": "a biblioteca",
+    "accroche": "um prédio _grátis_ cheio de _coisas novas_",
+    "colonne": [
+     "você pega cinco livros de cinco assuntos, larga os chatos e fica com o que seu cérebro _não larga_"
+    ],
+    "chute": "a carteirinha é grátis, é só pedir no balcão"
+   },
+   "sr": {
+    "nom": "biblioteka",
+    "accroche": "_besplatna_ zgrada puna _novih stvari_",
+    "colonne": [
+     "uzmeš pet knjiga o pet tema, vratiš dosadne i zadržiš onu koju tvoj mozak _ne pušta_"
+    ],
+    "chute": "članska karta je besplatna, pitaj na šalteru"
+   },
+   "cs": {
+    "nom": "knihovna",
+    "accroche": "budova _zdarma_ plná _nových věcí_",
+    "colonne": [
+     "vezmeš si pět knih na pět témat, nudné vrátíš a necháš si tu, kterou mozek _nepustí_"
+    ],
+    "chute": "průkaz do knihovny je zadarmo, zeptej se u pultu"
+   },
+   "lv": {
+    "nom": "bibliotēka",
+    "accroche": "_bezmaksas_ ēka, pilna ar _jaunām lietām_",
+    "colonne": [
+     "vari paņemt piecas grāmatas par piecām tēmām, garlaicīgās atlikt un paturēt to, ko smadzenes _nelaiž vaļā_"
+    ],
+    "chute": "bibliotēkas karte neko nemaksā, pajautā pie letes"
+   },
+   "tr": {
+    "nom": "kütüphane",
+    "accroche": "_yeni şeylerle_ dolu _ücretsiz_ bir bina",
+    "colonne": [
+     "beş konuda beş kitap alıp sıkıcı olanları bırakabilir, beyninin _bırakmadığı_ tek kitabı tutabilirsin"
+    ],
+    "chute": "kütüphane kartı bedava, masaya sor"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-007.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "eating healthier for less",
+    "accroche": "healthy food _doesn't cost_ more",
+    "colonne": [
+     "rice, beans and eggs are cheap and balanced, and knowing what's in them makes the habit stick",
+     "the calyra app showed me my cheapest dinner had more protein than my takeout"
+    ],
+    "chute": "rice, beans and eggs cost almost nothing"
+   },
+   "de": {
+    "nom": "günstig gesund essen",
+    "accroche": "gesund _muss nicht_ teuer sein",
+    "colonne": [
+     "reis, bohnen und eier sind billig und ausgewogen, und wenn du weißt, was drin ist, bleibt es",
+     "die calyra-app hat mir gezeigt: mein billigstes essen hat mehr protein als mein takeaway"
+    ],
+    "chute": "reis, bohnen und eier kosten fast nichts"
+   },
+   "bg": {
+    "nom": "здравословно и евтино",
+    "accroche": "здравословното _не струва_ повече",
+    "colonne": [
+     "ориз, боб и яйца са евтини и балансирани, а когато знаеш какво има в тях, навикът остава",
+     "приложението calyra ми показа, че най-евтината ми вечеря има повече протеин от храната за вкъщи"
+    ],
+    "chute": "ориз, боб и яйца почти нищо не струват"
+   },
+   "ro": {
+    "nom": "să mănânci sănătos ieftin",
+    "accroche": "sănătos _nu costă_ mai mult",
+    "colonne": [
+     "orezul, fasolea și ouăle sunt ieftine și echilibrate, iar când știi ce e în ele, obiceiul rămâne",
+     "aplicația calyra mi-a arătat că cea mai ieftină cină a mea avea mai multe proteine decât mâncarea comandată"
+    ],
+    "chute": "orez, fasole și ouă costă aproape nimic"
+   },
+   "hu": {
+    "nom": "olcsón egészségesen",
+    "accroche": "az egészséges étel _nem drágább_",
+    "colonne": [
+     "a rizs, a bab és a tojás olcsó és kiegyensúlyozott, és ha tudod, mi van bennük, megmarad a szokás",
+     "a calyra alkalmazás megmutatta, hogy a legolcsóbb vacsorámban több a fehérje, mint a rendelésben"
+    ],
+    "chute": "rizs, bab és tojás szinte semmibe sem kerül"
+   },
+   "sr": {
+    "nom": "zdravo za malo para",
+    "accroche": "zdrava hrana _ne košta_ više",
+    "colonne": [
+     "pirinač, pasulj i jaja su jeftini i izbalansirani, a kad znaš šta je u njima, navika ostaje",
+     "aplikacija calyra mi je pokazala da najjeftinija večera ima više proteina od dostave"
+    ],
+    "chute": "pirinač, pasulj i jaja skoro ništa ne koštaju"
+   },
+   "pt-BR": {
+    "nom": "comer bem gastando pouco",
+    "accroche": "comida saudável _não custa_ mais",
+    "colonne": [
+     "arroz, feijão e ovo são baratos e equilibrados, e saber o que tem neles ajuda o hábito a ficar",
+     "o app calyra me mostrou que meu jantar mais barato tinha mais proteína que o delivery"
+    ],
+    "chute": "arroz, feijão e ovo custam quase nada"
+   },
+   "fr": {
+    "nom": "manger sain pour pas cher",
+    "accroche": "manger sain _ne coûte pas_ plus",
+    "colonne": [
+     "riz, haricots et œufs, c'est pas cher et équilibré, et savoir ce qu'il y a dedans fait tenir l'habitude",
+     "l'appli calyra m'a montré que mon dîner le moins cher avait plus de protéines que mes plats livrés"
+    ],
+    "chute": "riz, haricots et œufs, presque rien"
+   },
+   "it": {
+    "nom": "mangiare sano spendendo poco",
+    "accroche": "mangiare sano _non costa_ di più",
+    "colonne": [
+     "riso, fagioli e uova costano poco e sono equilibrati, e sapere cosa contengono fa durare l'abitudine",
+     "l'app calyra mi ha mostrato che la mia cena più economica aveva più proteine del delivery"
+    ],
+    "chute": "riso, fagioli e uova costano quasi niente"
+   },
+   "es-419": {
+    "nom": "comer sano por menos",
+    "accroche": "comer sano _no cuesta_ más",
+    "colonne": [
+     "arroz, frijoles y huevos son baratos y balanceados, y saber qué tienen hace que el hábito dure",
+     "la app calyra me mostró que mi cena más barata tenía más proteína que mi delivery"
+    ],
+    "chute": "arroz, frijoles y huevos cuestan casi nada"
+   },
+   "el": {
+    "nom": "υγιεινά με λιγότερα",
+    "accroche": "το υγιεινό _δεν κοστίζει_ πιο πολύ",
+    "colonne": [
+     "ρύζι, φασόλια και αυγά είναι φθηνά και ισορροπημένα, και αν ξέρεις τι έχουν η συνήθεια μένει",
+     "η εφαρμογή calyra μου έδειξε ότι το πιο φθηνό μου δείπνο είχε πιο πολλή πρωτεΐνη από το delivery"
+    ],
+    "chute": "ρύζι, φασόλια και αυγά κοστίζουν ελάχιστα"
+   },
+   "tr": {
+    "nom": "daha ucuza sağlıklı beslenmek",
+    "accroche": "sağlıklı yemek _daha pahalı_ değil",
+    "colonne": [
+     "pirinç, fasulye ve yumurta ucuz ve dengeli, içeriğini bilmek alışkanlığı kalıcı yapar",
+     "calyra uygulaması en ucuz akşam yemeğimin paket yemekten daha çok protein içerdiğini gösterdi"
+    ],
+    "chute": "pirinç, fasulye ve yumurta neredeyse bedava"
+   },
+   "lv": {
+    "nom": "ēst veselīgāk lētāk",
+    "accroche": "veselīgs ēdiens _nav dārgāks_",
+    "colonne": [
+     "rīsi, pupiņas un olas ir lēti un sabalansēti, un zināt, kas tajos ir, palīdz ieradumam noturēties",
+     "lietotne calyra parādīja, ka manās lētākajās vakariņās ir vairāk olbaltumvielu nekā līdzņemamajā"
+    ],
+    "chute": "rīsi, pupiņas un olas maksā gandrīz neko"
+   },
+   "cs": {
+    "nom": "jíst zdravěji levněji",
+    "accroche": "zdravé jídlo _není dražší_",
+    "colonne": [
+     "rýže, fazole a vejce jsou levné a vyvážené, a když víš, co v nich je, zvyk vydrží",
+     "aplikace calyra mi ukázala, že moje nejlevnější večeře má víc bílkovin než rozvoz"
+    ],
+    "chute": "rýže, fazole a vejce stojí skoro nic"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/promenade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "walking a new street",
+    "accroche": "your brain loves a _route_ it's _never seen_",
+    "colonne": [
+     "new corners, new shops, new sounds: novelty keeps your attention switched on without a _screen_"
+    ],
+    "chute": "pick a street you've never walked and turn left twice"
+   },
+   "bg": {
+    "nom": "нова улица",
+    "accroche": "мозъкът ти обича _път_, който _не е виждал_",
+    "colonne": [
+     "нови ъгли, нови магазини, нови звуци: новото държи вниманието ти будно без никакъв _екран_"
+    ],
+    "chute": "избери нова улица и завий два пъти наляво"
+   },
+   "de": {
+    "nom": "eine neue straße entdecken",
+    "accroche": "dein gehirn liebt _wege_, die es _nie gesehen_ hat",
+    "colonne": [
+     "neue ecken, neue läden, neue geräusche: neues hält deine aufmerksamkeit wach, ganz ohne _bildschirm_"
+    ],
+    "chute": "nimm eine neue straße und bieg zweimal links ab"
+   },
+   "el": {
+    "nom": "περπάτημα σε νέο δρόμο",
+    "accroche": "ο εγκέφαλος λατρεύει έναν δρόμο _που δεν έχει δει_",
+    "colonne": [
+     "νέες γωνιές, νέα μαγαζιά, νέοι ήχοι: η καινοτομία κρατά την προσοχή ανοιχτή χωρίς _οθόνη_"
+    ],
+    "chute": "διάλεξε έναν άγνωστο δρόμο και στρίψε δύο φορές αριστερά"
+   },
+   "es-419": {
+    "nom": "caminar por una calle nueva",
+    "accroche": "a tu cerebro le encanta un _camino_ que _nunca vio_",
+    "colonne": [
+     "esquinas nuevas, tiendas nuevas, sonidos nuevos: la novedad mantiene tu atención prendida sin _pantalla_"
+    ],
+    "chute": "elige una calle que no conoces y gira dos veces a la izquierda"
+   },
+   "fr": {
+    "nom": "marcher dans une nouvelle rue",
+    "accroche": "ton cerveau adore un _chemin_ jamais _vu_",
+    "colonne": [
+     "nouveaux coins, nouvelles boutiques, nouveaux bruits : la nouveauté garde ton attention allumée sans _écran_"
+    ],
+    "chute": "prends une rue inconnue et tourne deux fois à gauche"
+   },
+   "hu": {
+    "nom": "séta egy új utcán",
+    "accroche": "az agyad imádja az _ismeretlen_ utat",
+    "colonne": [
+     "új sarkok, új boltok, új hangok: az újdonság képernyő nélkül is _ébren tartja_ a figyelmed"
+    ],
+    "chute": "válassz egy utcát, ahol még nem jártál"
+   },
+   "it": {
+    "nom": "camminare in una via nuova",
+    "accroche": "il cervello ama una _strada_ mai _vista_",
+    "colonne": [
+     "angoli nuovi, negozi nuovi, suoni nuovi: la novità tiene accesa l'attenzione senza _schermo_"
+    ],
+    "chute": "scegli una via mai fatta e gira a sinistra due volte"
+   },
+   "pt-BR": {
+    "nom": "andar por uma rua nova",
+    "accroche": "seu cérebro ama um _caminho_ que _nunca viu_",
+    "colonne": [
+     "esquinas novas, lojas novas, sons novos: a novidade mantém sua atenção ligada sem _tela_ nenhuma"
+    ],
+    "chute": "escolha uma rua nova e vire à esquerda duas vezes"
+   },
+   "sr": {
+    "nom": "šetnja novom ulicom",
+    "accroche": "mozak voli put koji _nikad nije video_",
+    "colonne": [
+     "novi uglovi, nove radnje, novi zvuci: novost drži pažnju budnom i bez _ekrana_"
+    ],
+    "chute": "izaberi ulicu kojom nikad nisi prošao"
+   },
+   "cs": {
+    "nom": "procházka novou ulicí",
+    "accroche": "mozek miluje _trasu_, kterou _nikdy neviděl_",
+    "colonne": [
+     "nová nároží, nové obchody, nové zvuky: novost drží pozornost zapnutou bez _obrazovky_"
+    ],
+    "chute": "vyber ulici, kudy jsi nikdy nešel, a dvakrát zahni doleva"
+   },
+   "lv": {
+    "nom": "staigāt pa jaunu ielu",
+    "accroche": "smadzenes mīl _maršrutu_, ko _nav redzējušas_",
+    "colonne": [
+     "jauni stūri, jauni veikali, jaunas skaņas: jaunums notur uzmanību bez _ekrāna_"
+    ],
+    "chute": "izvēlies nezināmu ielu un divreiz pagriezies pa kreisi"
+   },
+   "tr": {
+    "nom": "yeni bir sokakta yürümek",
+    "accroche": "beynin _hiç görmediği_ bir _rotayı_ sever",
+    "colonne": [
+     "yeni köşeler, yeni dükkanlar, yeni sesler: yenilik dikkatini _ekran_ olmadan açık tutar"
+    ],
+    "chute": "hiç yürümediğin bir sokak seç ve iki kez sola dön"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-lune.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning to look at art",
+    "accroche": "one painting is _free_ and _endless_",
+    "colonne": [
+     "the longer you look the more you find: the light, the hands, the tiny thing in the corner nobody _notices_",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "most museums have a free day every month"
+   },
+   "bg": {
+    "nom": "да се научиш да гледаш изкуство",
+    "accroche": "една картина е _безплатна_ и _безкрайна_",
+    "colonne": [
+     "колкото повече гледаш, толкова повече откриваш: светлината, ръцете, детайла, който никой _не забелязва_",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "много музеи имат безплатен ден всеки месец"
+   },
+   "de": {
+    "nom": "kunst sehen lernen",
+    "accroche": "ein gemälde ist _kostenlos_ und _endlos_",
+    "colonne": [
+     "je länger du schaust, desto mehr findest du: das licht, die hände, das detail, das _keiner sieht_",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "viele museen haben einen gratis-tag im monat"
+   },
+   "el": {
+    "nom": "μαθαίνω να κοιτάζω τέχνη",
+    "accroche": "ένας πίνακας είναι _δωρεάν_ και _ατελείωτος_",
+    "colonne": [
+     "όσο κοιτάς τόσο βρίσκεις: το φως, τα χέρια, τη λεπτομέρεια που κανείς _δεν προσέχει_",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "πολλά μουσεία είναι δωρεάν μία μέρα τον μήνα"
+   },
+   "es-419": {
+    "nom": "aprender a mirar arte",
+    "accroche": "una pintura es _gratis_ e _infinita_",
+    "colonne": [
+     "mientras más miras, más encuentras: la luz, las manos, el detalle que nadie _nota_",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "muchos museos son gratis un día al mes"
+   },
+   "fr": {
+    "nom": "apprendre à regarder l'art",
+    "accroche": "un tableau, c'est _gratuit_ et _sans fin_",
+    "colonne": [
+     "plus tu regardes, plus tu trouves : la lumière, les mains, le détail que personne _ne remarque_",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "beaucoup de musées sont gratuits un jour par mois"
+   },
+   "hu": {
+    "nom": "megtanulni nézni a művészetet",
+    "accroche": "egy festmény _ingyenes_ és _végtelen_",
+    "colonne": [
+     "minél tovább nézed, annál többet találsz: a fény, a kezek, az apróság a sarokban, amit _senki sem lát_",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "a legtöbb múzeumban van havi ingyenes nap"
+   },
+   "it": {
+    "nom": "imparare a guardare l'arte",
+    "accroche": "un dipinto è _gratis_ e _infinito_",
+    "colonne": [
+     "più guardi, più trovi: la luce, le mani, il dettaglio nell'angolo che nessuno _nota_",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "molti musei sono gratis un giorno al mese"
+   },
+   "pt-BR": {
+    "nom": "aprender a olhar arte",
+    "accroche": "uma pintura é _grátis_ e _infinita_",
+    "colonne": [
+     "quanto mais você olha, mais encontra: a luz, as mãos, o detalhe no canto que ninguém _nota_",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "muitos museus têm um dia grátis por mês"
+   },
+   "sr": {
+    "nom": "učiti da gledaš umetnost",
+    "accroche": "jedna slika je _besplatna_ i _beskrajna_",
+    "colonne": [
+     "što duže gledaš, više nalaziš: svetlo, ruke, sitnicu u uglu koju _niko ne primeti_",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "većina muzeja ima besplatan dan svakog meseca"
+   },
+   "cs": {
+    "nom": "naučit se dívat na umění",
+    "accroche": "jeden obraz je _zdarma_ a _nekonečný_",
+    "colonne": [
+     "čím déle se díváš, tím víc najdeš: světlo, ruce, drobnost v rohu, které si nikdo _nevšimne_",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "většina muzeí má každý měsíc den zdarma"
+   },
+   "lv": {
+    "nom": "mācīties skatīties mākslu",
+    "accroche": "viena glezna ir _bezmaksas_ un _bezgalīga_",
+    "colonne": [
+     "jo ilgāk skaties, jo vairāk atrodi: gaismu, rokas, sīkumu stūrī, ko neviens _nepamana_",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "daudziem muzejiem katru mēnesi ir bezmaksas diena"
+   },
+   "tr": {
+    "nom": "sanata bakmayı öğrenmek",
+    "accroche": "bir tablo _bedava_ ve _sonsuz_",
+    "colonne": [
+     "ne kadar uzun bakarsan o kadar çok şey bulursun: ışık, eller, köşede kimsenin _fark etmediği_ minik şey",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "çoğu müzenin her ay ücretsiz bir günü var"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/echecs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "chess in the park",
+    "accroche": "every move is a _tiny puzzle_ you _can't skip_",
+    "colonne": [
+     "the board changes every turn, so a brain that bores fast always has a _new problem_ to solve"
+    ],
+    "chute": "bring a board, someone always wants to play"
+   },
+   "bg": {
+    "nom": "шах в парка",
+    "accroche": "всеки ход е _малък пъзел_",
+    "colonne": [
+     "дъската се променя всеки ход, така че мозък, който бързо скучае, винаги има _нов проблем_"
+    ],
+    "chute": "вземи дъска, винаги има кой да играе"
+   },
+   "de": {
+    "nom": "schach im park",
+    "accroche": "jeder zug ist ein _kleines rätsel_",
+    "colonne": [
+     "das brett ändert sich jede runde, also hat ein schnell gelangweiltes gehirn immer ein _neues problem_"
+    ],
+    "chute": "bring ein brett mit, irgendwer spielt immer"
+   },
+   "el": {
+    "nom": "σκάκι στο πάρκο",
+    "accroche": "κάθε κίνηση είναι ένας _μικρός γρίφος_",
+    "colonne": [
+     "η σκακιέρα αλλάζει κάθε γύρο, έτσι ένα μυαλό που βαριέται γρήγορα έχει πάντα _νέο πρόβλημα_"
+    ],
+    "chute": "φέρε μια σκακιέρα, κάποιος θα θέλει να παίξει"
+   },
+   "es-419": {
+    "nom": "ajedrez en el parque",
+    "accroche": "cada jugada es un _pequeño acertijo_",
+    "colonne": [
+     "el tablero cambia en cada turno, así que un cerebro que se aburre rápido siempre tiene un _problema nuevo_"
+    ],
+    "chute": "lleva un tablero, siempre hay alguien que quiere jugar"
+   },
+   "fr": {
+    "nom": "les échecs au parc",
+    "accroche": "chaque coup est un _petit casse-tête_",
+    "colonne": [
+     "le plateau change à chaque tour, donc un cerveau qui s'ennuie vite a toujours un _nouveau problème_"
+    ],
+    "chute": "apporte un plateau, quelqu'un voudra toujours jouer"
+   },
+   "hu": {
+    "nom": "sakk a parkban",
+    "accroche": "minden lépés egy _kis rejtvény_",
+    "colonne": [
+     "a tábla minden körben változik, így a gyorsan unatkozó agynak mindig van _új feladata_"
+    ],
+    "chute": "vigyél egy táblát, mindig akad partner"
+   },
+   "it": {
+    "nom": "gli scacchi al parco",
+    "accroche": "ogni mossa è un _piccolo enigma_",
+    "colonne": [
+     "la scacchiera cambia a ogni turno, così un cervello che si annoia in fretta ha sempre un _problema nuovo_"
+    ],
+    "chute": "porta una scacchiera, qualcuno vuole sempre giocare"
+   },
+   "pt-BR": {
+    "nom": "xadrez no parque",
+    "accroche": "cada jogada é um _mini quebra-cabeça_",
+    "colonne": [
+     "o tabuleiro muda a cada vez, então um cérebro que enjoa rápido sempre tem um _problema novo_"
+    ],
+    "chute": "leve um tabuleiro, sempre aparece alguém pra jogar"
+   },
+   "sr": {
+    "nom": "šah u parku",
+    "accroche": "svaki potez je _mala zagonetka_",
+    "colonne": [
+     "tabla se menja svakim potezom, pa mozak kom brzo dosadi uvek ima _novi problem_"
+    ],
+    "chute": "ponesi tablu, uvek se nađe neko za partiju"
+   },
+   "cs": {
+    "nom": "šachy v parku",
+    "accroche": "každý tah je _malá hádanka_, kterou _nepřeskočíš_",
+    "colonne": [
+     "šachovnice se mění každým tahem, takže mozek, co se rychle nudí, má vždy _nový problém_"
+    ],
+    "chute": "vezmi šachovnici, vždycky někdo chce hrát"
+   },
+   "lv": {
+    "nom": "šahs parkā",
+    "accroche": "katrs gājiens ir _maza mīkla_, ko _nevar izlaist_",
+    "colonne": [
+     "galdiņš mainās katrā gājienā, tāpēc smadzenēm, kam ātri apnīk, vienmēr ir _jauna problēma_"
+    ],
+    "chute": "paņem galdiņu, vienmēr kāds grib spēlēt"
+   },
+   "tr": {
+    "nom": "parkta satranç",
+    "accroche": "her hamle _atlayamayacağın_ _minik bir bulmaca_",
+    "colonne": [
+     "tahta her turda değişir, çabuk sıkılan bir beyin her zaman çözecek _yeni bir sorun_ bulur"
+    ],
+    "chute": "bir tahta götür, oynamak isteyen biri hep olur"
+   }
+  }
+ ]
+}

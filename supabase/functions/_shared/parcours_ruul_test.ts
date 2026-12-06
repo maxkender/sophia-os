@@ -1,5 +1,5 @@
 import { assert, assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
-import { dansFenetre, echeance, emailParcours, type EtatParcours, jourLundi, lignesPointSoirRuul, prochainEnvoi } from "./parcours_ruul.ts";
+import { blocRuul, dansFenetre, echeance, emailParcours, type EtatParcours, FRAIS_RUUL, guideRuul, jourLundi, lignesPointSoirRuul, prochainEnvoi } from "./parcours_ruul.ts";
 
 const base = (x: Partial<EtatParcours> = {}): EtatParcours => ({
   poster_id: "p", prenom: "Eduarda", login: "eduardas@sophia.com", email: "e@gmail.com", cohorte_lundi: "2026-11-16",
@@ -163,8 +163,8 @@ Deno.test("13/11 : le samedi, « Invited » qui a posté → « Finish your Ruul
   assertEquals(prochainEnvoi(inv, jeudi, { bienvenue: false, v2: true })?.type === "samedi_ruul", false);
   const d = { prenom: "Ana", login: null, motDePasse: "x", dashboard: "https://os", handle: null, slack: "https://slack", cohorte_lundi: null, ruul_email: "a@b.c", abonnements: null };
   const e = emailParcours("samedi_ruul", d, "https://pret");
-  assertEquals(e.objet, "Finish your Ruul account before Monday to be paid this week");
-  assertStringIncludes(e.corps, "Finish your Ruul account before Monday to be paid this week.");
+  assertEquals(e.objet, "Finish your Ruul account so we can pay you");
+  assertStringIncludes(e.corps, "Finish your Ruul account before Monday so your next payment isn't held.");
   assertStringIncludes(e.corps, "Email: use exactly a@b.c (the one in your dashboard).");
   assert(!e.corps.includes("Do it before your first post"));
   assertEquals(e.bouton?.texte, "Open Ruul");
@@ -194,7 +194,7 @@ Deno.test("13/11 : « Active » dans Ruul = payable : plus de relance « Ruul pa
   // Email A il y a moins de 2 jours : pas encore de relance.
   assertEquals(prochainEnvoi(base({ ...co, ruul_compte: "invited", ruul_email_a_at: "2026-11-12T16:41:00Z" }), vendredi, { bienvenue: false, v2: true }), null);
   const d = { prenom: "Ana", login: null, motDePasse: "x", dashboard: "https://os", handle: null, slack: "https://slack", cohorte_lundi: "2026-11-16", ruul_email: "a@b.c", abonnements: null, ruul_compte: "invited" };
-  assertStringIncludes(emailParcours("ruul", d, "https://pret").corps, "You don't need Ruul to start posting — it's only to get paid. You're paid every Monday for the week you posted.");
+  assertStringIncludes(emailParcours("ruul", d, "https://pret").corps, "You don't need Ruul to start posting — it's only to get paid. Your weekly rate doesn't change.");
 });
 
 Deno.test("17/11 API Ruul : avec un lien, bouton « Open my Ruul setup » et la prochaine étape selon le statut", () => {
@@ -225,4 +225,31 @@ Deno.test("17/11 API Ruul : READY chez Ruul = plus de relance Ruul", () => {
   const e = base({ cohorte_lundi: "2026-11-16", ruul_compte: "invited", ruul_email_a_at: "2026-11-10T08:00:00Z", ruul_onboarding: "READY" });
   const d = prochainEnvoi(e, jeudi, { bienvenue: false, v2: true });
   assert(d?.type !== "ruul" && d?.type !== "invite_a" && d?.type !== "invite_b" && d?.type !== "carte_ruul");
+});
+
+Deno.test("21/11 : les frais Ruul payés par Vik Studios et le délai de 1 à 2 jours ouvrés, dans le guide et le bloc Ruul", () => {
+  assertStringIncludes(guideRuul("a@b.c"), FRAIS_RUUL);
+  assertStringIncludes(blocRuul({ ruul_email: "a@b.c", ruul_lien: "https://x" }, null), FRAIS_RUUL);
+  assertStringIncludes(FRAIS_RUUL, "1 to 2 business days");
+});
+
+Deno.test("25/11 une seule voix : un posteur dont Join fait les rappels n'a plus les étapes de la checklist ici", () => {
+  const voix = { bienvenue: false, v2: true, voixJoin: true };
+  // Invitation Ruul (A) puis TikTok : sautées ; il ne reste rien ce jour-là.
+  const invite = base({ ruul_compte: "invited", premiere_connexion_at: "2026-11-11T09:00:00Z" });
+  assertEquals(prochainEnvoi(invite, jeudi, voix), null);
+  // Relance Ruul : sautée, donc jamais de carte non plus.
+  const ruul = { premiere_connexion_at: "2026-11-01T10:00:00Z", tiktok_existe: true, warmup_started_at: "2026-11-01T11:00:00Z", abonnements: 5, slack_user_id: "U", ruul_email_a_at: "2026-11-09T10:00:00Z" };
+  assertEquals(prochainEnvoi(base(ruul), jeudi, { bienvenue: false })?.cle, "ruul_1");
+  assertEquals(prochainEnvoi(base(ruul), jeudi, voix), null);
+  // « you start tomorrow » : sauté ; le report du lundi (changement de date) reste à l'OS.
+  const pret = { premiere_connexion_at: "2026-11-12T10:00:00Z", tiktok_existe: true, warmup_started_at: "2026-11-12T11:00:00Z", abonnements: 5, slack_user_id: "U", ruul_statut: "pret" };
+  assertEquals(prochainEnvoi(base(pret), new Date("2026-11-15T19:30:00Z"), voix), null);
+  assertEquals(prochainEnvoi(base({ premiere_connexion_at: "2026-11-12T10:00:00Z" }), new Date("2026-11-16T05:00:00Z"), voix)?.type, "report");
+  // Ce qui n'est pas la checklist reste : jamais connecté, bienvenue (si Join ne l'a pas notée), désactivation.
+  assertEquals(prochainEnvoi(base(), jeudi, voix)?.type, "jamais_connecte");
+  assertEquals(prochainEnvoi(base(), jeudi, { ...voix, bienvenue: true, bienvenueDepuis: "2026-11-10T00:00:00Z" })?.type, "bienvenue");
+  assertEquals(prochainEnvoi(base({ cohorte_lundi: null, cree_at: "2026-10-18T08:00:00Z" }), jeudi, voix)?.type, "desactivation");
+  // Sans voixJoin : rien ne change.
+  assertEquals(prochainEnvoi(invite, jeudi, { bienvenue: false, v2: true })?.type, "invite_a");
 });

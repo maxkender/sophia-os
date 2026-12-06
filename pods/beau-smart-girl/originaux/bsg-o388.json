@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o388",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8e3dea7c-7097-4a4c-8125-9d6eccf5f1e7",
+  "titre": "les expressions latines qui rendent une conversation plus élégante #latin #culture #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [
+    "8e3dea7c-7097-4a4c-8125-9d6eccf5f1e7"
+  ],
+  "notes": "G2, déclinaison de 8e3dea7c (« les phrases latines à glisser dans une conversation », G1 gagnante, ma déclinaison bsg-o300, génération 1 en français ; meilleur passage it 22,2 k vues, r 33,28), en français, 1re déclinaison G2. Accroche reformulée : « les expressions latines qui rendent une conversation plus élégante ». cta A. Expressions neuves (rien de bsg-o225 ni bsg-o300) : sens usuels. Angle de placement : la fille cultivée, ton élégant. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "2f4a91ca",
+      "texte_overlay": "les expressions latines\nqui rendent une conversation plus élégante",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f73819b2",
+      "texte_overlay": "1. in extremis\n\nau tout dernier moment.\ncomme ton train ce matin.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a3a9fe32",
+      "texte_overlay": "2. a priori\n\navant de savoir.\nà dire avec un sourcil levé.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "c0b47420",
+      "texte_overlay": "3. de facto\n\ndans les faits.\npour avoir le dernier mot.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "ccf9a0e3",
+      "texte_overlay": "4. ad vitam aeternam\n\npour toujours.\nles bons livres, par exemple.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "a64f5122",
+      "texte_overlay": "5. et l'envie d'en savoir plus\n\navant, je n'osais pas citer quoi que ce soit.\nmaintenant, j'apprends un truc sur le monde chaque matin. et chaque expression a son histoire.",
+      "texte_sophia": "5. et l'envie d'en savoir plus\n\navant, je n'osais pas citer quoi que ce soit.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et chaque expression a son histoire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "bbaa6872",
+      "texte_overlay": "tu en connais une autre ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

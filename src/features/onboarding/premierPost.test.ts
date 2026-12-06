@@ -36,6 +36,13 @@ describe("checklist avant le premier post", () => {
     expect(sansLesNon(r)).toEqual({ warmup: "oui", scroll: "oui" });
   });
 
+  it("30/11 : la question des commentaires ne nomme pas la niche (elle peut changer au dernier moment)", () => {
+    const commentaires = QUESTIONS_PREMIER_POST.find((q) => q.cle === "commentaires")!;
+    expect(commentaires.question).toBe("Did you comment on at least 3 posts in the niche you're going to post in?");
+    expect(JSON.stringify(QUESTIONS_PREMIER_POST)).not.toMatch(/\(/);
+    expect(JSON.stringify(QUESTIONS_PREMIER_POST)).not.toMatch(/general knowledge/i);
+  });
+
   describe("mémoire du navigateur", () => {
     beforeEach(() => window.localStorage.clear());
 

@@ -2,6 +2,8 @@ import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
+import i18n from "@/locales";
+
 const aDejaPublie = vi.fn();
 const etatOnboarding = vi.fn();
 const mesReviewsNonVues = vi.fn();
@@ -15,6 +17,10 @@ vi.mock("@/features/moteur/api", () => ({
   mesNudges: () => mesNudges(),
 }));
 vi.mock("@/features/auth/AuthContext", () => ({ useAuth: () => ({ roleReel, user: { id: "u1" } }) }));
+const lireMonWarmup = vi.fn();
+vi.mock("./cinqEtapesApi", () => ({ lireMonWarmup: () => lireMonWarmup() }));
+
+const PRET = { compte_id: "c1", pret: true, abonnements: 7, existe: true, releve_at: null, warmup_started_at: "2026-11-28T10:00:00Z", pays: "FR" };
 
 import { ChecklistPremierPost } from "./ChecklistPremierPost";
 
@@ -48,7 +54,8 @@ const QUESTIONS = [
 ];
 
 describe("ChecklistPremierPost", () => {
-  beforeEach(() => {
+  beforeEach(async () => {
+    await i18n.changeLanguage("en");
     vi.clearAllMocks();
     window.localStorage.clear();
     roleReel = "poster";
@@ -56,6 +63,7 @@ describe("ChecklistPremierPost", () => {
     etatOnboarding.mockResolvedValue({ vu: true, etape: 0 });
     mesReviewsNonVues.mockResolvedValue([]);
     mesNudges.mockResolvedValue([]);
+    lireMonWarmup.mockResolvedValue(PRET);
   });
 
   it("un posteur qui a déjà publié (même sur un autre compte) ne la voit pas", async () => {
@@ -104,10 +112,51 @@ describe("ChecklistPremierPost", () => {
     expect(window.localStorage.getItem("checklist-premier-post:u1")).toBeTruthy();
   });
 
-  it("déjà passée sur ce navigateur : rien, sans même lire la base", () => {
+  it("30/11 : la niche n'est jamais nommée (elle peut changer au dernier moment), ni dans la question ni sur l'écran rouge", async () => {
+    rendre();
+    expect(await screen.findByText(TITRE)).toBeInTheDocument();
+    expect(screen.getByText(`4. ${QUESTIONS[3]}`)).toBeInTheDocument();
+    for (const q of QUESTIONS.slice(0, 3)) repondre(q, "Yes");
+    repondre(QUESTIONS[3], "No");
+    fireEvent.click(screen.getByRole("button", { name: "Continue" }));
+    expect(screen.getByText("Comment on at least 3 posts in the niche you're going to post in")).toBeInTheDocument();
+    expect(document.body.textContent).not.toMatch(/post in \(/);
+  });
+
+  it("déjà passée sur ce navigateur, installation finie : rien", async () => {
     window.localStorage.setItem("checklist-premier-post:u1", "2026-10-26T08:00:00Z");
     rendre();
-    expect(aDejaPublie).not.toHaveBeenCalled();
+    await pasDePopup();
+    expect(screen.queryByTestId("avant-premier-post")).toBeNull();
+  });
+
+  it("04/12 : installation pas finie : « Before starting » avec les follows qui manquent, puis la checklist", async () => {
+    lireMonWarmup.mockResolvedValue({ ...PRET, pret: false, abonnements: 2 });
+    rendre();
+    const avert = await screen.findByTestId("avant-premier-post");
+    expect(avert.textContent).toContain("Before starting");
+    expect(avert.textContent).toContain(
+      "You have not finished yet: you need to follow 3 more people, then scroll and repost for just 5 minutes before posting.",
+    );
     expect(screen.queryByText(TITRE)).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Got it, continue" }));
+    expect(await screen.findByText(TITRE)).toBeInTheDocument();
+  });
+
+  it("04/12 : l'avertissement revient même si la checklist a déjà été remplie ; jamais pour qui a déjà publié", async () => {
+    window.localStorage.setItem("checklist-premier-post:u1", "2026-10-26T08:00:00Z");
+    lireMonWarmup.mockResolvedValue({ ...PRET, pret: false, warmup_started_at: null, abonnements: null, existe: null });
+    const a = rendre();
+    expect((await screen.findByTestId("avant-premier-post")).textContent).toContain(
+      "You have not finished yet: scroll and repost for just 5 minutes before posting.",
+    );
+    fireEvent.click(screen.getByRole("button", { name: "Got it, continue" }));
+    await waitFor(() => expect(screen.queryByTestId("avant-premier-post")).toBeNull());
+    expect(screen.queryByText(TITRE)).toBeNull();
+    a.unmount();
+    aDejaPublie.mockResolvedValue(true);
+    rendre();
+    await pasDePopup();
+    expect(screen.queryByTestId("avant-premier-post")).toBeNull();
   });
 });

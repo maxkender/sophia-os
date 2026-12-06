@@ -1,0 +1,579 @@
+{
+ "id": "tg-005",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7710596831276993823",
+  "vues": 142100,
+  "publie_le": "2026-11-21",
+  "accroche": "10/10 hobbies for adhd brains that aren't the gym"
+ },
+ "titre": {
+  "en": "10/10 hobbies for adhd brains that aren't the gym",
+  "fr": "10/10 loisirs pour cerveaux tdah qui ne sont pas la salle de sport",
+  "hu": "10/10 hobbi adhd-s agyaknak, ami nem a konditerem",
+  "it": "10/10 hobby per cervelli adhd che non sono la palestra",
+  "sr": "10/10 hobija za adhd mozak koji nisu teretana",
+  "es-419": "10/10 hobbies para cerebros con tdah que no son el gym",
+  "el": "10/10 χόμπι για μυαλά με ΔΕΠΥ που δεν είναι το γυμναστήριο",
+  "bg": "10/10 хобита за адхд мозъци, които не са фитнес",
+  "de": "10/10 hobbys für adhs-gehirne, die kein fitnessstudio sind",
+  "pt-BR": "10/10 hobbies para cérebros com tdah que não são academia"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #20s #focus #brain",
+  "fr": "#tdah #loisirs #20ans #concentration #cerveau",
+  "hu": "#adhd #hobbi #húszasok #fókusz #agy",
+  "it": "#adhd #hobby #ventenni #concentrazione #cervello",
+  "sr": "#adhd #hobi #dvadesete #fokus #mozak",
+  "es-419": "#tdah #hobbies #veintes #enfoque #cerebro",
+  "el": "#δεπυ #χόμπι #20άρηδες #συγκέντρωση #εγκέφαλος",
+  "bg": "#адхд #хобита #20те #фокус #мозък",
+  "de": "#adhs #hobbys #20er #fokus #gehirn",
+  "pt-BR": "#tdah #hobbies #20anos #foco #cerebro"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Preuve : « 10/10 hobbies for adhd brains that aren't the gym » de @traceygreen589 (142,1 k vues, 21/11), même gabarit. Slide 3 « learning to look at art » : logo d'Artura sur une galerie sombre avec trois tableaux (banque, 03059ce2), cta A. Slide 5 « running on the beach » : logo d'Atala sur une coureuse de dos au coucher du soleil (banque, 3845bb15), cta A. Salsa, kayak et jardinage en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning nutrition », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
+ "banque": {
+  "images/banque/galerie.jpg": "03059ce2-fdd8-4e1f-b9ff-981d791c2523",
+  "images/banque/repas-005.jpg": "4eb536a4-6993-4c36-8dba-d741112a99b1"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/cerveau.jpg",
+   "en": {
+    "titre": "10/10 hobbies for adhd brains\nthat aren't the gym",
+    "note": "(neuroscience backed)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs pour cerveaux tdah\nqui ne sont pas la salle de sport",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hobbi adhd-s agyaknak,\nami nem a konditerem",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby per cervelli adhd\nche non sono la palestra",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "sr": {
+    "titre": "10/10 hobija za adhd mozak\nkoji nisu teretana",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies para cerebros con\ntdah que no son el gym",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι για μυαλά με ΔΕΠΥ\nπου δεν είναι το γυμναστήριο",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "bg": {
+    "titre": "10/10 хобита за адхд мозъци,\nкоито не са фитнес",
+    "note": "(подкрепено от невронауката)"
+   },
+   "de": {
+    "titre": "10/10 hobbys für adhs-gehirne,\ndie kein fitnessstudio sind",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies para cérebros\ncom tdah que não são academia",
+    "note": "(baseado em neurociência)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/salsa.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "salsa classes",
+    "accroche": "the music tells you _exactly_ when to _move_",
+    "colonne": [
+     "you count the beat, follow a partner and learn a new step every class, so there's no room to _drift off_"
+    ],
+    "chute": "most studios have a free first class"
+   },
+   "fr": {
+    "nom": "des cours de salsa",
+    "accroche": "la musique te dit _exactement_ quand _bouger_",
+    "colonne": [
+     "tu comptes les temps, tu suis un·e partenaire et tu apprends un pas à chaque cours, donc aucune place pour _décrocher_"
+    ],
+    "chute": "la plupart des écoles offrent le premier cours"
+   },
+   "hu": {
+    "nom": "salsaórák",
+    "accroche": "a zene _pontosan_ megmondja, mikor _lépj_",
+    "colonne": [
+     "számolod az ütemet, követed a partnered, és minden órán új lépést tanulsz, így nincs idő _elkalandozni_"
+    ],
+    "chute": "a legtöbb stúdióban ingyenes az első óra"
+   },
+   "it": {
+    "nom": "lezioni di salsa",
+    "accroche": "la musica ti dice _esattamente_ quando _muoverti_",
+    "colonne": [
+     "conti il tempo, segui chi balla con te e impari un passo nuovo a ogni lezione, quindi non c'è spazio per _distrarsi_"
+    ],
+    "chute": "quasi tutte le scuole offrono la prima lezione gratis"
+   },
+   "sr": {
+    "nom": "časovi salse",
+    "accroche": "muzika ti kaže _tačno_ kad da se _pomeriš_",
+    "colonne": [
+     "brojiš takt, pratiš partnera i na svakom času učiš novi korak, pa nema mesta da _odlutaš_"
+    ],
+    "chute": "većina studija ima besplatan prvi čas"
+   },
+   "es-419": {
+    "nom": "clases de salsa",
+    "accroche": "la música te dice _exactamente_ cuándo _moverte_",
+    "colonne": [
+     "cuentas el ritmo, sigues a tu pareja y aprendes un paso nuevo cada clase, así no hay espacio para _dispersarte_"
+    ],
+    "chute": "casi todas las academias tienen la primera clase gratis"
+   },
+   "el": {
+    "nom": "μαθήματα σάλσα",
+    "accroche": "η μουσική σου λέει _ακριβώς_ πότε να _κινηθείς_",
+    "colonne": [
+     "μετράς τον ρυθμό, ακολουθείς τον παρτενέρ και μαθαίνεις ένα νέο βήμα σε κάθε μάθημα, οπότε δεν υπάρχει χώρος να _αφαιρεθείς_"
+    ],
+    "chute": "οι περισσότερες σχολές έχουν δωρεάν πρώτο μάθημα"
+   },
+   "bg": {
+    "nom": "уроци по салса",
+    "accroche": "музиката ти казва _точно_ кога да _се движиш_",
+    "colonne": [
+     "броиш такта, следваш партньор и учиш нова стъпка всеки час, така че няма място да _се отнесеш_"
+    ],
+    "chute": "повечето студиа имат безплатен първи урок"
+   },
+   "de": {
+    "nom": "salsakurse",
+    "accroche": "die musik sagt dir _genau_, wann du dich _bewegst_",
+    "colonne": [
+     "du zählst den takt, folgst einem partner und lernst jede stunde einen neuen schritt, da bleibt kein platz zum _abschweifen_"
+    ],
+    "chute": "die meisten studios haben eine kostenlose probestunde"
+   },
+   "pt-BR": {
+    "nom": "aulas de salsa",
+    "accroche": "a música diz _exatamente_ quando se _mexer_",
+    "colonne": [
+     "você conta o tempo, segue um par e aprende um passo novo a cada aula, então não sobra espaço pra _viajar_"
+    ],
+    "chute": "a maioria dos estúdios tem a primeira aula grátis"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/galerie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning to look at art",
+    "accroche": "one painting is a _puzzle_, not a _wall_",
+    "colonne": [
+     "who is this, why that light, what's hidden in the corner: a curious brain locks in when there's a _story_ to find",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "then go see one in real life and count what you notice"
+   },
+   "fr": {
+    "nom": "apprendre à regarder l'art",
+    "accroche": "un tableau est une _énigme_, pas un _mur_",
+    "colonne": [
+     "qui est-ce, pourquoi cette lumière, qu'est-ce qui se cache dans le coin : un cerveau curieux se concentre quand il y a une _histoire_ à trouver",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "puis va en voir un en vrai et compte ce que tu remarques"
+   },
+   "hu": {
+    "nom": "megtanulni nézni a művészetet",
+    "accroche": "egy festmény _rejtvény_, nem _fal_",
+    "colonne": [
+     "ki ez, miért ez a fény, mi rejtőzik a sarokban: a kíváncsi agy bekapcsol, ha van egy _történet_, amit meg kell találni",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "aztán nézz meg egyet élőben, és számold, mit veszel észre"
+   },
+   "it": {
+    "nom": "imparare a guardare l'arte",
+    "accroche": "un dipinto è un _enigma_, non un _muro_",
+    "colonne": [
+     "chi è, perché quella luce, cosa si nasconde nell'angolo: un cervello curioso si concentra quando c'è una _storia_ da trovare",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "poi vai a vederne uno dal vivo e conta cosa noti"
+   },
+   "sr": {
+    "nom": "učiti da gledaš umetnost",
+    "accroche": "jedna slika je _zagonetka_, ne _zid_",
+    "colonne": [
+     "ko je ovo, zašto to svetlo, šta je skriveno u uglu: radoznao mozak se uključi kad ima _priču_ da otkrije",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "onda idi da vidiš jednu uživo i broj šta primetiš"
+   },
+   "es-419": {
+    "nom": "aprender a mirar arte",
+    "accroche": "una pintura es un _acertijo_, no una _pared_",
+    "colonne": [
+     "quién es, por qué esa luz, qué se esconde en la esquina: un cerebro curioso se enfoca cuando hay una _historia_ que encontrar",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "luego ve a ver una en persona y cuenta lo que notas"
+   },
+   "el": {
+    "nom": "μαθαίνω να κοιτάζω τέχνη",
+    "accroche": "ένας πίνακας είναι _γρίφος_, όχι _τοίχος_",
+    "colonne": [
+     "ποιος είναι, γιατί αυτό το φως, τι κρύβεται στη γωνία: ένα περίεργο μυαλό κλειδώνει όταν υπάρχει μια _ιστορία_ να βρει",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "μετά πήγαινε να δεις έναν από κοντά και μέτρα τι προσέχεις"
+   },
+   "bg": {
+    "nom": "да гледаш изкуство",
+    "accroche": "картината е _пъзел_, не _стена_",
+    "colonne": [
+     "кой е това, защо тази светлина, какво е скрито в ъгъла: любопитният мозък се фокусира, когато има _история_ за откриване",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "после иди да видиш една на живо и брой какво забелязваш"
+   },
+   "de": {
+    "nom": "kunst sehen lernen",
+    "accroche": "ein gemälde ist ein _rätsel_, keine _wand_",
+    "colonne": [
+     "wer, warum dieses licht, was versteckt sich da: ein neugieriges gehirn bleibt dran, wenn es eine _geschichte_ gibt",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "dann schau dir eins in echt an und zähl, was dir auffällt"
+   },
+   "pt-BR": {
+    "nom": "aprender a olhar arte",
+    "accroche": "uma pintura é um _quebra-cabeça_, não uma _parede_",
+    "colonne": [
+     "quem é essa pessoa, por que essa luz, o que está escondido no canto: um cérebro curioso se prende quando há uma _história_ pra descobrir",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "depois vá ver uma ao vivo e conte o que você nota"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/kayak.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "kayaking",
+    "accroche": "the river _keeps moving_, so you _do too_",
+    "colonne": [
+     "every stroke steers you, the water changes all the time, and you can't check your phone with a _paddle_ in your hands"
+    ],
+    "chute": "rent one for an hour at the nearest lake"
+   },
+   "fr": {
+    "nom": "le kayak",
+    "accroche": "la rivière _bouge sans cesse_, alors _toi aussi_",
+    "colonne": [
+     "chaque coup de pagaie te dirige, l'eau change tout le temps, et impossible de regarder ton téléphone avec une _pagaie_ dans les mains"
+    ],
+    "chute": "loue-en un pour une heure sur le lac le plus proche"
+   },
+   "hu": {
+    "nom": "kajakozás",
+    "accroche": "a folyó _folyton mozog_, így te _is_",
+    "colonne": [
+     "minden csapás irányít, a víz folyton változik, és nem nézheted a telefonod, ha _evező_ van a kezedben"
+    ],
+    "chute": "bérelj egyet egy órára a legközelebbi tavon"
+   },
+   "it": {
+    "nom": "il kayak",
+    "accroche": "il fiume _non si ferma_, e _nemmeno tu_",
+    "colonne": [
+     "ogni pagaiata ti guida, l'acqua cambia di continuo, e non puoi guardare il telefono con una _pagaia_ in mano"
+    ],
+    "chute": "noleggiane uno per un'ora al lago più vicino"
+   },
+   "sr": {
+    "nom": "kajak",
+    "accroche": "reka se _stalno kreće_, pa i _ti_",
+    "colonne": [
+     "svaki zaveslaj te usmerava, voda se stalno menja, i ne možeš da gledaš telefon sa _veslom_ u rukama"
+    ],
+    "chute": "iznajmi jedan na sat na najbližem jezeru"
+   },
+   "es-419": {
+    "nom": "kayak",
+    "accroche": "el río _no se detiene_, y _tú tampoco_",
+    "colonne": [
+     "cada remada te dirige, el agua cambia todo el tiempo, y no puedes ver el celular con un _remo_ en las manos"
+    ],
+    "chute": "renta uno por una hora en el lago más cercano"
+   },
+   "el": {
+    "nom": "καγιάκ",
+    "accroche": "το ποτάμι _κινείται συνέχεια_, οπότε _κι εσύ_",
+    "colonne": [
+     "κάθε κουπιά σε κατευθύνει, το νερό αλλάζει συνέχεια, και δεν κοιτάς κινητό με ένα _κουπί_ στα χέρια"
+    ],
+    "chute": "νοίκιασε ένα για μία ώρα στην πιο κοντινή λίμνη"
+   },
+   "bg": {
+    "nom": "каяк",
+    "accroche": "реката _не спира_, значи и _ти не_",
+    "colonne": [
+     "всеки замах те насочва, водата се мени постоянно и не можеш да гледаш телефона с _гребло_ в ръце"
+    ],
+    "chute": "наеми един за час на най-близкото езеро"
+   },
+   "de": {
+    "nom": "kajakfahren",
+    "accroche": "der fluss _bewegt sich_, also du _auch_",
+    "colonne": [
+     "jeder paddelschlag lenkt dich, das wasser ändert sich ständig, und mit einem _paddel_ in der hand checkst du kein handy"
+    ],
+    "chute": "leih dir eins für eine stunde am nächsten see"
+   },
+   "pt-BR": {
+    "nom": "caiaque",
+    "accroche": "o rio _não para_, então você _também não_",
+    "colonne": [
+     "cada remada te guia, a água muda o tempo todo, e não dá pra olhar o celular com um _remo_ nas mãos"
+    ],
+    "chute": "alugue um por uma hora no lago mais perto"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-005.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning nutrition",
+    "accroche": "the healthy habit that _isn't the gym_",
+    "colonne": [
+     "knowing which nutrients are on your plate changes how you feel more than one extra workout",
+     "i learned the most from the calyra app: one photo of my plate shows the calories, protein, carbs and fat"
+    ],
+    "chute": "notice which meals keep you full until the next one"
+   },
+   "de": {
+    "nom": "ernährung lernen",
+    "accroche": "die gesunde gewohnheit, die _kein gym ist_",
+    "colonne": [
+     "zu wissen, welche nährstoffe auf dem teller sind, verändert dein gefühl mehr als ein extra workout",
+     "am meisten gelernt habe ich mit der calyra-app: ein foto zeigt kalorien, protein, kohlenhydrate und fett"
+    ],
+    "chute": "merk dir, welche mahlzeiten lange satt machen"
+   },
+   "bg": {
+    "nom": "да учиш за храненето",
+    "accroche": "здравословният навик, който _не е фитнес_",
+    "colonne": [
+     "да знаеш кои вещества има в чинията ти променя как се чувстваш повече от още една тренировка",
+     "най-много научих от приложението calyra: една снимка показва калории, протеин, въглехидрати и мазнини"
+    ],
+    "chute": "забележи кои хранения те държат сит"
+   },
+   "ro": {
+    "nom": "să înveți despre nutriție",
+    "accroche": "obiceiul sănătos care _nu e sala_",
+    "colonne": [
+     "să știi ce nutrienți ai în farfurie schimbă cum te simți mai mult decât un antrenament în plus",
+     "cel mai mult am învățat din aplicația calyra: o poză a farfuriei arată caloriile, proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "observă ce mese te țin sătul"
+   },
+   "hu": {
+    "nom": "táplálkozás tanulása",
+    "accroche": "az egészséges szokás, ami _nem edzőterem_",
+    "colonne": [
+     "ha tudod, milyen tápanyagok vannak a tányérodon, az többet számít egy plusz edzésnél",
+     "a legtöbbet a calyra alkalmazásból tanultam: egy fotó, és mutatja a kalóriát és a makrókat"
+    ],
+    "chute": "figyeld, melyik étel tart jól a következőig"
+   },
+   "sr": {
+    "nom": "učenje o ishrani",
+    "accroche": "zdrava navika koja _nije teretana_",
+    "colonne": [
+     "znati koje su hranljive materije na tvom tanjiru menja kako se osećaš više od još jednog treninga",
+     "najviše sam naučila iz aplikacije calyra: jedna slika pokaže kalorije i makroe"
+    ],
+    "chute": "primeti koji obroci te drže sitom do sledećeg"
+   },
+   "pt-BR": {
+    "nom": "aprender nutrição",
+    "accroche": "o hábito saudável que _não é academia_",
+    "colonne": [
+     "saber quais nutrientes estão no prato muda como você se sente mais que um treino extra",
+     "aprendi mais com o app calyra: uma foto do prato mostra as calorias e os macros"
+    ],
+    "chute": "note quais refeições te deixam satisfeito até a próxima"
+   },
+   "fr": {
+    "nom": "apprendre la nutrition",
+    "accroche": "l'habitude saine _qui n'est pas_ la salle",
+    "colonne": [
+     "savoir quels nutriments sont dans ton assiette change plus ton énergie qu'une séance de sport en plus",
+     "c'est l'appli calyra qui m'a le plus appris : une photo et je vois calories, protéines, glucides et lipides"
+    ],
+    "chute": "note quels repas te tiennent jusqu'au suivant"
+   },
+   "it": {
+    "nom": "imparare la nutrizione",
+    "accroche": "l'abitudine sana _che non_ è la palestra",
+    "colonne": [
+     "sapere quali nutrienti hai nel piatto cambia come ti senti più di un allenamento in più",
+     "chi mi ha insegnato di più è l'app calyra: una foto mostra calorie, proteine, carboidrati e grassi"
+    ],
+    "chute": "nota quali pasti ti saziano fino al prossimo"
+   },
+   "es-419": {
+    "nom": "aprender nutrición",
+    "accroche": "el hábito sano _que no_ es el gym",
+    "colonne": [
+     "saber qué nutrientes hay en tu plato cambia cómo te sientes más que un entrenamiento extra",
+     "lo que más me enseñó fue la app calyra: una foto muestra calorías, proteína, carbohidratos y grasa"
+    ],
+    "chute": "nota qué comidas te llenan hasta la siguiente"
+   },
+   "el": {
+    "nom": "να μάθεις διατροφή",
+    "accroche": "η υγιεινή συνήθεια _που δεν_ είναι γυμναστήριο",
+    "colonne": [
+     "να ξέρεις ποια θρεπτικά έχει το πιάτο σου αλλάζει το πώς νιώθεις πιο πολύ από μια έξτρα προπόνηση",
+     "πιο πολλά έμαθα από την εφαρμογή calyra: μια φωτό δείχνει θερμίδες, πρωτεΐνη, υδατάνθρακες, λιπαρά"
+    ],
+    "chute": "πρόσεξε ποια γεύματα σε χορταίνουν ως το επόμενο"
+   },
+   "tr": {
+    "nom": "beslenmeyi öğrenmek",
+    "accroche": "_spor salonu_ olmayan sağlıklı alışkanlık",
+    "colonne": [
+     "tabağındaki besinleri bilmek, fazladan bir antrenmandan daha çok kendini nasıl hissettiğini değiştirir",
+     "en çok calyra uygulamasından öğrendim: tabağımın tek fotoğrafı kaloriyi, proteini, karbonhidratı ve yağı gösteriyor"
+    ],
+    "chute": "hangi öğünlerin seni tok tuttuğuna dikkat et"
+   },
+   "lv": {
+    "nom": "mācīties par uzturu",
+    "accroche": "veselīgs ieradums, kas _nav sporta zāle_",
+    "colonne": [
+     "zināt, kādas uzturvielas ir šķīvī, maina pašsajūtu vairāk nekā viens papildu treniņš",
+     "visvairāk iemācījos no lietotnes calyra: viena šķīvja bilde rāda kalorijas, olbaltumvielas, ogļhidrātus, taukus"
+    ],
+    "chute": "pamani, kuras maltītes notur sātu līdz nākamajai"
+   },
+   "cs": {
+    "nom": "učit se o výživě",
+    "accroche": "zdravý zvyk, který _není posilovna_",
+    "colonne": [
+     "vědět, jaké živiny máš na talíři, změní, jak se cítíš, víc než jeden trénink navíc",
+     "nejvíc mě naučila aplikace calyra: jedna fotka talíře ukáže kalorie, bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "všímej si, která jídla tě zasytí do dalšího"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jardin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "gardening",
+    "accroche": "something new _grows_ every _single day_",
+    "colonne": [
+     "watering, planting and checking the leaves are small daily tasks, and the results show up _fast_ enough to stay hooked"
+    ],
+    "chute": "start with herbs on a windowsill"
+   },
+   "fr": {
+    "nom": "le jardinage",
+    "accroche": "quelque chose de nouveau _pousse_ _chaque jour_",
+    "colonne": [
+     "arroser, planter, vérifier les feuilles : ce sont de petites tâches quotidiennes, et les résultats arrivent assez _vite_ pour rester accroché"
+    ],
+    "chute": "commence par des herbes sur le rebord de la fenêtre"
+   },
+   "hu": {
+    "nom": "kertészkedés",
+    "accroche": "_minden egyes nap_ nő valami új",
+    "colonne": [
+     "öntözés, ültetés, a levelek ellenőrzése: kis napi feladatok, és az eredmény elég _gyorsan_ jön ahhoz, hogy rákapj"
+    ],
+    "chute": "kezdd fűszernövényekkel az ablakpárkányon"
+   },
+   "it": {
+    "nom": "il giardinaggio",
+    "accroche": "qualcosa di nuovo _cresce_ _ogni giorno_",
+    "colonne": [
+     "annaffiare, piantare e controllare le foglie sono piccoli compiti quotidiani, e i risultati arrivano abbastanza _in fretta_ da restare presi"
+    ],
+    "chute": "inizia con delle erbe aromatiche sul davanzale"
+   },
+   "sr": {
+    "nom": "baštovanstvo",
+    "accroche": "nešto novo raste _svakog dana_",
+    "colonne": [
+     "zalivanje, sadnja i provera listova su mali dnevni zadaci, a rezultati stižu dovoljno _brzo_ da se navučeš"
+    ],
+    "chute": "počni sa začinskim biljem na prozoru"
+   },
+   "es-419": {
+    "nom": "jardinería",
+    "accroche": "algo nuevo _crece_ _cada día_",
+    "colonne": [
+     "regar, plantar y revisar las hojas son pequeñas tareas diarias, y los resultados se ven lo bastante _rápido_ para engancharte"
+    ],
+    "chute": "empieza con hierbas en la ventana"
+   },
+   "el": {
+    "nom": "κηπουρική",
+    "accroche": "κάτι νέο _μεγαλώνει_ _κάθε μέρα_",
+    "colonne": [
+     "πότισμα, φύτεμα και έλεγχος των φύλλων είναι μικρές καθημερινές δουλειές, και τα αποτελέσματα φαίνονται αρκετά _γρήγορα_ για να κολλήσεις"
+    ],
+    "chute": "ξεκίνα με μυρωδικά στο περβάζι"
+   },
+   "bg": {
+    "nom": "градинарство",
+    "accroche": "нещо ново _расте_ всеки _божи ден_",
+    "colonne": [
+     "поливане, садене и проверка на листата са малки ежедневни задачи, а резултатите идват _достатъчно бързо_, за да те запалят"
+    ],
+    "chute": "започни с подправки на перваза"
+   },
+   "de": {
+    "nom": "gärtnern",
+    "accroche": "jeden _einzelnen tag_ _wächst_ etwas neues",
+    "colonne": [
+     "gießen, pflanzen und blätter checken sind kleine tägliche aufgaben, und die ergebnisse kommen _schnell_ genug, um dranzubleiben"
+    ],
+    "chute": "fang mit kräutern auf der fensterbank an"
+   },
+   "pt-BR": {
+    "nom": "jardinagem",
+    "accroche": "algo novo _cresce_ todo _santo dia_",
+    "colonne": [
+     "regar, plantar e checar as folhas são pequenas tarefas diárias, e o resultado aparece _rápido_ o bastante pra te prender"
+    ],
+    "chute": "comece com ervas no parapeito da janela"
+   }
+  }
+ ]
+}

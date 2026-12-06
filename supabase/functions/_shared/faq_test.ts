@@ -24,6 +24,7 @@ import {
   estMoiAussi,
   estOnIt,
   lireReponseFaq,
+  mentionneEquipe,
   propositionDe,
   reponseDansFil,
   reponseEquipeDansFil,
@@ -201,6 +202,7 @@ Deno.test("Slack : une réponse dans un fil est une suite, même d'un admin", ()
     cas: "suite",
     canal: "C0BL56RJH7T",
     parentTs: "1.2",
+    ts: "2.0",
     auteur: "U0BL6E14JKH",
     texte: "Yes!",
   });
@@ -341,4 +343,13 @@ Deno.test("fil : avant que le bot poste, la réponse d'un autre poster l'arrête
   assert(estMoiAussi("Same problem :("));
   assert(estMoiAussi("+1"));
   assert(!estMoiAussi("Same for me, I just used a sound suggested by TikTok and it was fine"));
+});
+
+Deno.test("mentionneEquipe : « @Adrien something is not right » est pour l'équipe, pas pour le bot", () => {
+  const equipe = new Set(["U0BL5FRLBEU", "U0BMTK7BLCW"]);
+  assertEquals(mentionneEquipe("<@U0BMTK7BLCW> something is not right about this one. Fyi.", equipe), true);
+  assertEquals(mentionneEquipe("hey <@U0BL5FRLBEU|max> can you check", equipe), true);
+  assertEquals(mentionneEquipe("<@U0AUTREPOSTEUR> same problem here", equipe), false);
+  assertEquals(mentionneEquipe("I've just lost an account", equipe), false);
+  assertEquals(mentionneEquipe(null, equipe), false);
 });

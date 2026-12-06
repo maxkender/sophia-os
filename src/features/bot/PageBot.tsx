@@ -142,7 +142,7 @@ export function Tester() {
                 <option value="ruul">Ruul</option>
               </select>
               <select aria-label="Zone" className={SEL} value={profil.zone} onChange={(e) => setProfil({ ...profil, zone: e.target.value })}>
-                {["A", "B", "C"].map((z) => <option key={z} value={z}>Zone {z}</option>)}
+                {["A", "B", "C", "US"].map((z) => <option key={z} value={z}>Zone {z}</option>)}
               </select>
               <select aria-label="Étape" className={SEL} value={profil.etape} onChange={(e) => setProfil({ ...profil, etape: e.target.value })}>
                 {["inscription", "warmup", "posting"].map((x) => <option key={x} value={x}>{x}</option>)}
@@ -229,7 +229,8 @@ export function Catalogue() {
         <select aria-label="Plateforme" className={SEL} value={f.portee} onChange={(e) => setF({ ...f, portee: e.target.value as "" | Portee })}>
           <option value="">Plateforme : toutes</option>
           <option value="upwork">Upwork</option>
-          <option value="ruul">Ruul</option>
+          <option value="mellow">Mellow</option>
+          <option value="ruul">Ruul (US)</option>
           <option value="tous">Tous</option>
         </select>
         <select aria-label="Catégorie" className={SEL} value={f.categorie} onChange={(e) => setF({ ...f, categorie: e.target.value })}>
@@ -250,7 +251,7 @@ export function Catalogue() {
               <span className="flex flex-wrap items-center gap-1.5">
                 <span className="font-medium">{e.question}</span>
                 <BadgeNiveau n={e.niveau} />
-                <Badge variant="outline">{e.portee === "tous" ? "Tous" : e.portee === "ruul" ? "Ruul" : "Upwork"}</Badge>
+                <Badge variant="outline">{e.portee === "tous" ? "Tous" : e.portee === "ruul" ? "Ruul" : e.portee === "mellow" ? "Mellow" : "Upwork"}</Badge>
                 {e.action && <Badge variant="outline">{LIBELLE_ACTION[e.action] ?? e.action}</Badge>}
                 {!e.valide_at && <Badge variant="secondary">à valider</Badge>}
                 {!e.actif && <Badge variant="secondary">désactivée</Badge>}
@@ -330,7 +331,8 @@ function Edition({ e, onFini }: { e: EntreeCatalogue | null; onFini: () => void 
             <select className={`${SEL} w-full`} value={c.portee} onChange={(x) => setC({ ...c, portee: x.target.value as Portee })}>
               <option value="tous">Tous</option>
               <option value="upwork">Upwork</option>
-              <option value="ruul">Ruul</option>
+              <option value="mellow">Mellow</option>
+              <option value="ruul">Ruul (US)</option>
             </select>
           </label>
           <label className="space-y-1 text-sm">Catégorie

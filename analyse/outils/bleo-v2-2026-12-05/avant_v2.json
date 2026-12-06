@@ -1,0 +1,15 @@
+{
+  "lu_le": "2026-12-05T15:29:57Z",
+  "nuit_du_5_12": {"demarre_le": "2026-12-05T04:15:00Z", "verdicts_familles": {"gagnante": 1928, "en_attente": 4408, "non_gagnante": 2437}, "etats": {"juge": 7419, "a_juger": 5059}},
+  "run_du_6_12_remplace": {"id": "69180ded-82cd-4581-967b-70ae7af8c0a1", "demarre_le": "2026-12-05T13:00:01Z", "creneaux": 1274, "comptes": 637, "par_file": {"juger": 338, "rappel": 28, "valeur": 908}, "par_categorie": {"juger": 338, "rappel": 28, "recolte": 641, "gagnant_servi": 135, "non_gagnant_neuve": 129, "non_gagnant_servie": 3}, "tests_places": 257, "par_appli": {"artura": 186, "calyra": 74, "sophia": 1014}},
+  "reglages_bleo_avant": {
+    "classes.depart": {"podz": 2.7, "livre": 4, "import": 2, "accroche_gagnante": 2, "accroche_non_gagnante": 1.5},
+    "verdict": {"r": 2, "vues": 10000, "passages_min_non_gagnant": 2},
+    "valeur.fatigue_post": 0.6, "valeur.fatigue_post_gagnant_langues": {"en": 0.85},
+    "file_juger": {"part_max": 0.3, "passages_test": 2, "sortie_j2_vues": 10000, "langues_sans_test": ["en"], "age_max_import_jours": 30, "age_prioritaire_jours": 30, "attente_un_passage_jours": 7, "age_max_import_jours_labels": {"history": 60, "psychologiefaits": 60}},
+    "podz": {"repetition": {"musique_max": 6, "images_jours": 14, "musique_fenetre": 20}, "rythme_resultats": {"seuil_bas": 0.5, "seuil_haut": 1.25, "file_pleine": 0.9, "min_verdicts": 10, "fenetre_jours": 21}, "type_obligatoire": true},
+    "boite": {"voisine_seuil": 0.6, "generation_max": 2, "voisine_mots_min": 2, "fermeture_r_moyen": 1, "fermeture_min_passages": 4, "declinaisons_par_parent": 3},
+    "jauge": {"parts": [0.3, 0.3, 0.4, 0.5], "seuils_semaines": [6, 3, 1]}
+  },
+  "archives_a_faire": 505
+}

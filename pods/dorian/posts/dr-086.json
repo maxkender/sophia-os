@@ -1,0 +1,138 @@
+{
+ "id": "dr-086",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694420862384016660",
+  "vues": 205800,
+  "publie_le": "2026-10-08",
+  "accroche": "5 niche skills that'll boost your superiority complex"
+ },
+ "titre": {
+  "en": "5 niche skills nobody teaches you but everyone notices",
+  "it": "5 skill di nicchia che nessuno ti insegna ma tutti notano",
+  "nl": "5 niche skills die niemand je leert maar iedereen opmerkt"
+ },
+ "legendes": {
+  "en": "#niche #skills #selfimprovement #lockedin",
+  "it": "#skill #crescitapersonale #curiosità #nicchia",
+  "nl": "#skills #zelfontwikkeling #weetjes #leren"
+ },
+ "musique": {
+  "titre": "original sound - mel - mel",
+  "url": "https://www.tiktok.com/music/original-sound-7430692417982057249"
+ },
+ "notes": "Déclinaison G2 de dr-054 (3/3 ; passages tr 3,5 k, it 3 k, nl 1,1 k) : accroche reformulée (« nobody teaches you but everyone notices »), autres compétences. Faits : multiplication par 11 ; méthode des lieux (champions de mémoire) ; feuilles et écorces de cinq arbres ; règle du doigt ≈ 15 min avant le coucher du soleil (approximation aux latitudes moyennes). Images Seedream et objet de la banque. En, it, nl ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche skills nobody teaches you but everyone notices",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(all free)"
+   },
+   "it": {
+    "titre": "5 skill di nicchia che nessuno ti insegna ma tutti notano",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(tutte gratis)"
+   },
+   "nl": {
+    "titre": "5 niche skills die niemand je leert maar iedereen opmerkt",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(allemaal gratis)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The 11 trick",
+    "texte": "to multiply a two-digit number by 11, add its digits and put the sum in the middle: 43 × 11 = 473. if the sum is 10 or more, carry the 1",
+    "image": "images/objets/fiches.png"
+   },
+   "it": {
+    "titre": "Il trucco dell'11",
+    "texte": "per moltiplicare un numero di due cifre per 11, somma le cifre e metti il risultato in mezzo: 43 × 11 = 473. se la somma fa 10 o più, riporta l'1",
+    "image": "images/objets/fiches.png"
+   },
+   "nl": {
+    "titre": "De 11-truc",
+    "texte": "om een getal van twee cijfers met 11 te vermenigvuldigen, tel je de cijfers op en zet je de som in het midden: 43 × 11 = 473. is de som 10 of meer, tel dan 1 bij het eerste cijfer op",
+    "image": "images/objets/fiches.png"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The memory palace",
+    "texte": "picture a route through your home and leave each thing to remember in a room along the way. memory champions use it to memorise whole decks of cards",
+    "image": "images/couloir.jpg"
+   },
+   "it": {
+    "titre": "Il palazzo della memoria",
+    "texte": "immagina un percorso dentro casa tua e lascia ogni cosa da ricordare in una stanza lungo la strada. i campioni di memoria lo usano per memorizzare interi mazzi di carte",
+    "image": "images/couloir.jpg"
+   },
+   "nl": {
+    "titre": "Het geheugenpaleis",
+    "texte": "stel je een route door je huis voor en leg alles wat je wilt onthouden in een kamer langs de weg. geheugenkampioenen gebruiken het om hele stapels kaarten te onthouden",
+    "image": "images/couloir.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. always something new to bring up",
+    "telephone": "accueil"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "quello che apro invece di scrollare: una lezione, un quiz, fine. sempre qualcosa di nuovo da raccontare",
+    "telephone": "accueil"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. altijd iets nieuws om over te vertellen",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Naming trees",
+    "texte": "start with five: oak has lobed leaves, maple has hand-shaped ones, birch has white bark, pine has needles in bundles, beech has smooth grey bark",
+    "image": "images/feuilles.jpg"
+   },
+   "it": {
+    "titre": "Riconoscere gli alberi",
+    "texte": "parti da cinque: la quercia ha foglie lobate, l'acero foglie a forma di mano, la betulla la corteccia bianca, il pino aghi a ciuffi, il faggio una corteccia liscia e grigia",
+    "image": "images/feuilles.jpg"
+   },
+   "nl": {
+    "titre": "Bomen herkennen",
+    "texte": "begin met vijf: de eik heeft gelobde bladeren, de esdoorn handvormige, de berk witte schors, de den naalden in bundeltjes, de beuk gladde grijze schors",
+    "image": "images/feuilles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Daylight left",
+    "texte": "hold your hand out at arm's length: each finger between the sun and the horizon is roughly 15 minutes of daylight left",
+    "image": "images/main-soleil.jpg"
+   },
+   "it": {
+    "titre": "Quanto manca al tramonto",
+    "texte": "tendi il braccio: ogni dito tra il sole e l'orizzonte vale più o meno 15 minuti di luce",
+    "image": "images/main-soleil.jpg"
+   },
+   "nl": {
+    "titre": "Tijd tot zonsondergang",
+    "texte": "strek je arm uit: elke vinger tussen de zon en de horizon is ongeveer 15 minuten daglicht",
+    "image": "images/main-soleil.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "2280f640-85f2-4a5e-bd60-85c98aa2d10c"
+}

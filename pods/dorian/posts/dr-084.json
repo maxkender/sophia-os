@@ -1,0 +1,334 @@
+{
+ "id": "dr-084",
+ "format": "liste",
+ "titre": {
+  "en": "5 things that were genuinely invented by teenagers",
+  "hu": "5 dolog, amit tényleg tinédzserek találtak fel",
+  "pt-BR": "5 coisas que foram inventadas por adolescentes",
+  "de": "5 dinge, die wirklich von teenagern erfunden wurden",
+  "it": "5 cose inventate davvero da adolescenti",
+  "nl": "5 dingen die echt door tieners zijn uitgevonden",
+  "sr": "5 stvari koje su stvarno izmislili tinejdžeri",
+  "tr": "gerçekten gençlerin icat ettiği 5 şey"
+ },
+ "legendes": {
+  "en": "#history #inventions #facts #smarttok",
+  "hu": "#történelem #találmányok #érdekességek #tudás",
+  "pt-BR": "#história #invenções #curiosidades #aprender",
+  "de": "#geschichte #erfindungen #wissen #fakten",
+  "it": "#storia #invenzioni #curiosità #cultura",
+  "nl": "#geschiedenis #uitvindingen #weetjes #kennis",
+  "sr": "#istorija #izumi #zanimljivosti #znanje",
+  "tr": "#tarih #icatlar #bilgi #ilginç"
+ },
+ "musique": {
+  "titre": "original sound - LanguFilms",
+  "url": "https://www.tiktok.com/music/original-sound-7291278974100622112"
+ },
+ "notes": "Full test (accroche neuve) au format de ses listes à cerveau en IRM. Faits : Louis Braille (aveugle à 3-5 ans, système en 1824 à 15 ans) ; Chester Greenwood (15 ans, brevet 1877) ; George Nissen (16 ans, 1930) ; Frank Epperson (11 ans, 1905, brevet 1924, présenté comme une histoire) ; Joseph-Armand Bombardier (15 ans, 1922). Images Seedream. En, hu, pt-BR ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 things that were genuinely invented by teenagers",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(not a joke)"
+   },
+   "hu": {
+    "titre": "5 dolog, amit tényleg tinédzserek találtak fel",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(nem vicc)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que foram inventadas por adolescentes",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(não é piada)"
+   },
+   "de": {
+    "titre": "5 dinge, die wirklich von teenagern erfunden wurden",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(kein witz)"
+   },
+   "it": {
+    "titre": "5 cose inventate davvero da adolescenti",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(non è uno scherzo)"
+   },
+   "nl": {
+    "titre": "5 dingen die echt door tieners zijn uitgevonden",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(geen grap)"
+   },
+   "sr": {
+    "titre": "5 stvari koje su stvarno izmislili tinejdžeri",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(nije šala)"
+   },
+   "tr": {
+    "titre": "gerçekten gençlerin icat ettiği 5 şey",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(şaka değil)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Braille",
+    "texte": "louis braille lost his sight in an accident as a small child. at 15, in 1824, he created the raised-dot alphabet blind people still read today",
+    "image": "images/braille.jpg"
+   },
+   "hu": {
+    "titre": "A Braille-írás",
+    "texte": "louis braille kisgyerekként egy balesetben elvesztette a látását. 15 évesen, 1824-ben megalkotta a kidomborodó pontokból álló írást, amit a vakok ma is olvasnak",
+    "image": "images/braille.jpg"
+   },
+   "pt-BR": {
+    "titre": "O braille",
+    "texte": "louis braille perdeu a visão num acidente quando era pequeno. aos 15 anos, em 1824, criou o alfabeto de pontos em relevo que os cegos leem até hoje",
+    "image": "images/braille.jpg"
+   },
+   "de": {
+    "titre": "Die Brailleschrift",
+    "texte": "louis braille verlor als kleines kind bei einem unfall sein augenlicht. mit 15, im jahr 1824, schuf er die punktschrift, die blinde menschen bis heute lesen",
+    "image": "images/braille.jpg"
+   },
+   "it": {
+    "titre": "Il braille",
+    "texte": "louis braille perse la vista da piccolo in un incidente. a 15 anni, nel 1824, creò l'alfabeto a punti in rilievo che i ciechi leggono ancora oggi",
+    "image": "images/braille.jpg"
+   },
+   "nl": {
+    "titre": "Braille",
+    "texte": "louis braille verloor als klein kind zijn zicht door een ongeluk. op zijn 15e, in 1824, bedacht hij het puntschrift dat blinden nog steeds lezen",
+    "image": "images/braille.jpg"
+   },
+   "sr": {
+    "titre": "Brajevo pismo",
+    "texte": "louis braille je kao malo dete oslepeo u nesreći. sa 15 godina, 1824, napravio je pismo od ispupčenih tačaka koje slepi i danas čitaju",
+    "image": "images/braille.jpg"
+   },
+   "tr": {
+    "titre": "Braille alfabesi",
+    "texte": "louis braille küçük bir çocukken bir kazada görme yetisini kaybetti. 15 yaşında, 1824'te, görme engellilerin bugün hâlâ okuduğu kabartma nokta alfabesini yarattı",
+    "image": "images/braille.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Earmuffs",
+    "texte": "chester greenwood was 15 when he bent some wire and had his grandmother sew on fur, because his ears froze while skating. he patented them in 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "hu": {
+    "titre": "A fülvédő",
+    "texte": "chester greenwood 15 éves volt, amikor drótot hajlított, a nagymamája pedig szőrmét varrt rá, mert korcsolyázás közben fázott a füle. 1877-ben szabadalmaztatta",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "pt-BR": {
+    "titre": "O protetor de orelha",
+    "texte": "chester greenwood tinha 15 anos quando dobrou um arame e pediu pra avó costurar pele nele, porque as orelhas congelavam na patinação. ele patenteou em 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "de": {
+    "titre": "Ohrenschützer",
+    "texte": "chester greenwood war 15, als er draht bog und seine großmutter fell daraufnähen ließ, weil ihm beim schlittschuhlaufen die ohren froren. 1877 ließ er sie patentieren",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "it": {
+    "titre": "I paraorecchie",
+    "texte": "chester greenwood aveva 15 anni quando piegò un filo di ferro e ci fece cucire della pelliccia dalla nonna, perché pattinando gli si gelavano le orecchie. li brevettò nel 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "nl": {
+    "titre": "Oorwarmers",
+    "texte": "chester greenwood was 15 toen hij ijzerdraad boog en zijn oma er bont op liet naaien, omdat zijn oren bevroren tijdens het schaatsen. in 1877 kreeg hij er octrooi op",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "sr": {
+    "titre": "Štitnici za uši",
+    "texte": "chester greenwood je imao 15 godina kad je savio žicu i zamolio baku da na nju prišije krzno, jer su mu se uši smrzavale na klizanju. patentirao ih je 1877.",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "tr": {
+    "titre": "Kulak ısıtıcı",
+    "texte": "chester greenwood 15 yaşındayken bir teli büküp büyükannesine üzerine kürk diktirdi, çünkü paten yaparken kulakları donuyordu. 1877'de patentini aldı",
+    "image": "images/cache-oreilles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. history is full of people who started young",
+    "telephone": "accueil"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. a történelem tele van fiatalon kezdőkkel",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "o que eu abro em vez de rolar o feed: uma lição, um quiz, pronto. a história tá cheia de gente que começou cedo",
+    "telephone": "accueil"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. die geschichte ist voller leute, die jung angefangen haben",
+    "telephone": "accueil"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "quello che apro invece di scrollare: una lezione, un quiz, fine. la storia è piena di gente che ha iniziato giovane",
+    "telephone": "accueil"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. de geschiedenis zit vol mensen die jong begonnen",
+    "telephone": "accueil"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. istorija je puna ljudi koji su počeli mladi",
+    "telephone": "accueil"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "ekranı kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. tarih genç yaşta başlayan insanlarla dolu",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The trampoline",
+    "texte": "george nissen built the first modern trampoline at 16, in 1930, from scrap iron and canvas in his parents' garage",
+    "image": "images/trampoline.jpg"
+   },
+   "hu": {
+    "titre": "A trambulin",
+    "texte": "george nissen 16 évesen, 1930-ban építette az első modern trambulint ócskavasból és vászonból a szülei garázsában",
+    "image": "images/trampoline.jpg"
+   },
+   "pt-BR": {
+    "titre": "A cama elástica",
+    "texte": "george nissen construiu a primeira cama elástica moderna aos 16 anos, em 1930, com ferro velho e lona na garagem dos pais",
+    "image": "images/trampoline.jpg"
+   },
+   "de": {
+    "titre": "Das Trampolin",
+    "texte": "george nissen baute mit 16, im jahr 1930, das erste moderne trampolin aus altmetall und segeltuch in der garage seiner eltern",
+    "image": "images/trampoline.jpg"
+   },
+   "it": {
+    "titre": "Il trampolino elastico",
+    "texte": "george nissen costruì il primo trampolino elastico moderno a 16 anni, nel 1930, con ferro vecchio e tela nel garage dei genitori",
+    "image": "images/trampoline.jpg"
+   },
+   "nl": {
+    "titre": "De trampoline",
+    "texte": "george nissen bouwde op zijn 16e, in 1930, de eerste moderne trampoline van oud ijzer en canvas in de garage van zijn ouders",
+    "image": "images/trampoline.jpg"
+   },
+   "sr": {
+    "titre": "Trambolina",
+    "texte": "george nissen je sa 16 godina, 1930, napravio prvu modernu trambolinu od starog gvožđa i platna u garaži svojih roditelja",
+    "image": "images/trampoline.jpg"
+   },
+   "tr": {
+    "titre": "Trambolin",
+    "texte": "george nissen ilk modern trambolini 16 yaşında, 1930'da, ailesinin garajında hurda demir ve brandadan yaptı",
+    "image": "images/trampoline.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The popsicle",
+    "texte": "the story goes that frank epperson, 11, left a cup of soda with a stirring stick out on a cold night in 1905. he patented the idea in 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "hu": {
+    "titre": "A pálcikás jégkrém",
+    "texte": "a történet szerint a 11 éves frank epperson 1905-ben egy hideg éjszakán kint hagyott egy pohár üdítőt, benne egy keverőpálcával. 1924-ben szabadalmaztatta az ötletet",
+    "image": "images/glace-baton.jpg"
+   },
+   "pt-BR": {
+    "titre": "O picolé",
+    "texte": "dizem que frank epperson, de 11 anos, deixou um copo de refrigerante com um palitinho do lado de fora numa noite fria de 1905. ele patenteou a ideia em 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "de": {
+    "titre": "Das Eis am Stiel",
+    "texte": "der geschichte nach ließ der 11-jährige frank epperson 1905 in einer kalten nacht einen becher limonade mit einem rührstäbchen draußen stehen. 1924 ließ er die idee patentieren",
+    "image": "images/glace-baton.jpg"
+   },
+   "it": {
+    "titre": "Il ghiacciolo",
+    "texte": "si racconta che nel 1905 frank epperson, 11 anni, lasciò fuori in una notte fredda un bicchiere di bibita con un bastoncino dentro. brevettò l'idea nel 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "nl": {
+    "titre": "Het waterijsje",
+    "texte": "het verhaal gaat dat frank epperson (11) in 1905 een beker frisdrank met een roerstokje buiten liet staan in een koude nacht. in 1924 kreeg hij octrooi op het idee",
+    "image": "images/glace-baton.jpg"
+   },
+   "sr": {
+    "titre": "Sladoled na štapiću",
+    "texte": "kaže se da je frank epperson, sa 11 godina, 1905. ostavio napolju čašu soka sa štapićem za mešanje tokom hladne noći. ideju je patentirao 1924.",
+    "image": "images/glace-baton.jpg"
+   },
+   "tr": {
+    "titre": "Çubuklu dondurma",
+    "texte": "anlatılana göre 11 yaşındaki frank epperson 1905'te soğuk bir gecede içinde karıştırma çubuğu olan bir bardak gazozu dışarıda unuttu. fikrin patentini 1924'te aldı",
+    "image": "images/glace-baton.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The snowmobile",
+    "texte": "joseph-armand bombardier was 15 in 1922 when he built a sled pushed by a propeller and a car engine. his company later made snowmobiles famous",
+    "image": "images/motoneige.jpg"
+   },
+   "hu": {
+    "titre": "A motoros szán",
+    "texte": "joseph-armand bombardier 15 éves volt 1922-ben, amikor épített egy szánt, amit légcsavar és egy autómotor hajtott. a cége később a motoros szánt tette híressé",
+    "image": "images/motoneige.jpg"
+   },
+   "pt-BR": {
+    "titre": "O snowmobile",
+    "texte": "joseph-armand bombardier tinha 15 anos em 1922 quando construiu um trenó movido a hélice e motor de carro. depois, a empresa dele tornou o snowmobile famoso",
+    "image": "images/motoneige.jpg"
+   },
+   "de": {
+    "titre": "Das Schneemobil",
+    "texte": "joseph-armand bombardier war 1922 15 jahre alt, als er einen schlitten baute, der von einem propeller und einem automotor angetrieben wurde. seine firma machte später schneemobile berühmt",
+    "image": "images/motoneige.jpg"
+   },
+   "it": {
+    "titre": "La motoslitta",
+    "texte": "joseph-armand bombardier aveva 15 anni nel 1922 quando costruì una slitta spinta da un'elica e da un motore d'auto. la sua azienda in seguito rese famose le motoslitte",
+    "image": "images/motoneige.jpg"
+   },
+   "nl": {
+    "titre": "De sneeuwscooter",
+    "texte": "joseph-armand bombardier was 15 toen hij in 1922 een slee bouwde die werd voortgeduwd door een propeller en een automotor. zijn bedrijf maakte later sneeuwscooters beroemd",
+    "image": "images/motoneige.jpg"
+   },
+   "sr": {
+    "titre": "Motorne sanke",
+    "texte": "joseph-armand bombardier je 1922. imao 15 godina kad je napravio sanke koje su pokretali propeler i motor automobila. njegova firma je kasnije proslavila motorne sanke",
+    "image": "images/motoneige.jpg"
+   },
+   "tr": {
+    "titre": "Kar motosikleti",
+    "texte": "joseph-armand bombardier 1922'de 15 yaşındayken bir pervane ve bir araba motoruyla itilen bir kızak yaptı. şirketi daha sonra kar motosikletlerini ünlü yaptı",
+    "image": "images/motoneige.jpg"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

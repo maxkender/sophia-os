@@ -66,8 +66,10 @@ describe("Entraîner le bot (0707)", () => {
     fireEvent.click(within(carte).getByTestId("choix-corriger"));
     fireEvent.change(within(carte).getByLabelText("Version Upwork"), { target: { value: "Upwork answer" } });
     fireEvent.change(within(carte).getByLabelText("Version Ruul"), { target: { value: "Ruul answer" } });
+    // 03/12 : la version Mellow (portée mellow du catalogue).
+    fireEvent.change(within(carte).getByLabelText("Version Mellow"), { target: { value: "Mellow answer" } });
     fireEvent.click(within(within(carte).getByTestId("panneau-corriger")).getByRole("button", { name: "Enregistrer" }));
-    await waitFor(() => expect(e.decider).toHaveBeenCalledWith("t2", "corriger", { reponse_upwork: "Upwork answer", reponse_ruul: "Ruul answer", meme: false }));
+    await waitFor(() => expect(e.decider).toHaveBeenCalledWith("t2", "corriger", { reponse_upwork: "Upwork answer", reponse_ruul: "Ruul answer", reponse_mellow: "Mellow answer", meme: false }));
   });
 
   it("actions possibles : renvoie vers Contrôle ; en direct : compteurs et fil", async () => {

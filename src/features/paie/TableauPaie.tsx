@@ -5,6 +5,8 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { cn } from "@/lib/utils";
 
 import {
@@ -17,8 +19,6 @@ import {
 } from "./api";
 import { consigneSuivante, dollars, milestone, nomPosteur } from "./logique";
 
-const TH = "px-2 py-2 text-left text-xs font-medium text-muted-foreground whitespace-nowrap";
-const TD = "px-2 py-2 align-top";
 
 /** Le lien du contrat Upwork, ou « lien manquant » et un champ pour le coller. */
 export function CelluleContrat({ posterId, lien }: { posterId: string; lien: string | null | undefined }) {
@@ -51,7 +51,7 @@ export function CelluleContrat({ posterId, lien }: { posterId: string; lien: str
           {t("common.save")}
         </Button>
       </div>
-      {enregistrer.error && <p className="text-xs text-destructive">{(enregistrer.error as Error).message}</p>}
+      <ErreurChargement erreur={enregistrer.error} />
     </div>
   );
 }
@@ -130,10 +130,9 @@ export function TableauPaie({ lignes }: { lignes: LignePaie[] }) {
   });
   if (lignes.length === 0) return <p className="text-sm text-muted-foreground">{t("paie.vide")}</p>;
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full text-sm">
-        <thead>
-          <tr className="border-b">
+      <Table>
+        <THead>
+          <TRow>
             {[
               t("paie.colonnes.posteur"),
               t("paie.colonnes.contrat"),
@@ -149,35 +148,35 @@ export function TableauPaie({ lignes }: { lignes: LignePaie[] }) {
               t("paie.colonnes.suivante"),
               "",
             ].map((e, i) => (
-              <th key={i} className={TH}>
+              <TH key={i} className="whitespace-nowrap">
                 {e}
-              </th>
+              </TH>
             ))}
-          </tr>
-        </thead>
-        <tbody className="divide-y">
+          </TRow>
+        </THead>
+        <TBody className="divide-y">
           {lignes.map((l) => (
-            <tr key={l.id} className={l.paye_at && l.semaine_suivante_faite_at ? "opacity-60" : undefined}>
-              <td className={`${TD} whitespace-nowrap`}>{nomPosteur(l)}</td>
-              <td className={TD}>
+            <TRow key={l.id} className={l.paye_at && l.semaine_suivante_faite_at ? "opacity-60" : undefined}>
+              <TCell className="align-top whitespace-nowrap">{nomPosteur(l)}</TCell>
+              <TCell className="align-top">
                 <CelluleContrat posterId={l.poster_id} lien={l.poster?.upwork_contrat_url} />
-              </td>
-              <td className={`${TD} whitespace-nowrap`}>{l.comptes_payes > 0 ? milestone(l.semaine, l.comptes_payes) : "—"}</td>
-              <td className={TD}>{l.nb_comptes}</td>
-              <td className={TD}>{l.prevus}</td>
-              <td className={TD}>{l.faits}</td>
-              <td className={TD}>{l.manques}</td>
-              <td className={`${TD} whitespace-nowrap`}>{l.tarif === null ? "—" : dollars(l.tarif, langue)}</td>
-              <td className={`${TD} whitespace-nowrap`}>{l.retenue > 0 ? `−${dollars(l.retenue, langue)}` : "—"}</td>
-              <td className={`${TD} whitespace-nowrap font-semibold`}>{dollars(l.montant, langue)}</td>
-              <td className={`${TD} min-w-40`}>
+              </TCell>
+              <TCell className="align-top whitespace-nowrap">{l.comptes_payes > 0 ? milestone(l.semaine, l.comptes_payes) : "—"}</TCell>
+              <TCell className="align-top">{l.nb_comptes}</TCell>
+              <TCell className="align-top">{l.prevus}</TCell>
+              <TCell className="align-top">{l.faits}</TCell>
+              <TCell className="align-top">{l.manques}</TCell>
+              <TCell className="align-top whitespace-nowrap">{l.tarif === null ? "—" : dollars(l.tarif, langue)}</TCell>
+              <TCell className="align-top whitespace-nowrap">{l.retenue > 0 ? `−${dollars(l.retenue, langue)}` : "—"}</TCell>
+              <TCell className="align-top whitespace-nowrap font-semibold">{dollars(l.montant, langue)}</TCell>
+              <TCell className="align-top min-w-40">
                 <Badge variant={l.statut === "ok" ? "success" : "warning"}>{t(`paie.statuts.${l.statut}`)}</Badge>
                 {l.raison && <p className="mt-1 text-xs text-muted-foreground">{l.raison}</p>}
-              </td>
-              <td className={TD}>
+              </TCell>
+              <TCell className="align-top">
                 <CelluleSuivante ligne={l} suivante={suivantes.data?.get(l.poster_id)} />
-              </td>
-              <td className={TD}>
+              </TCell>
+              <TCell className="align-top">
                 <div className="flex flex-col gap-1">
                   <Case
                     coche={Boolean(l.paye_at)}
@@ -192,11 +191,10 @@ export function TableauPaie({ lignes }: { lignes: LignePaie[] }) {
                     basculer={(c) => marquerSemaineSuivante(l.id, c)}
                   />
                 </div>
-              </td>
-            </tr>
+              </TCell>
+            </TRow>
           ))}
-        </tbody>
-      </table>
-    </div>
+        </TBody>
+      </Table>
   );
 }

@@ -340,8 +340,12 @@ Deno.test("sonde : fetch qui n'est plus l'intercepteur — le test lève AVANT t
 });
 
 Deno.test("IA refusée la nuit (fenêtres UTC) et juste après un run de minuit", () => {
+  // 30/11 : la nuit commence à minuit heure de Paris (été : 22:00 UTC, hiver : 23:00 UTC) et finit à 1 h 30.
   assert(raisonRefusIA(new Date("2026-10-09T22:10:00Z"), null));
-  assert(raisonRefusIA(new Date("2026-10-09T00:10:00Z"), null));
+  assert(raisonRefusIA(new Date("2026-11-30T23:10:00Z"), null));
+  assert(raisonRefusIA(new Date("2026-12-01T00:25:00Z"), null));
+  assertEquals(raisonRefusIA(new Date("2026-11-30T21:55:00Z"), null), null);
+  assertEquals(raisonRefusIA(new Date("2026-12-01T00:35:00Z"), null), null);
   assert(raisonRefusIA(new Date("2026-10-09T04:30:00Z"), null));
   assertEquals(raisonRefusIA(new Date("2026-10-09T11:00:00Z"), null), null);
   assert(raisonRefusIA(new Date("2026-10-09T11:00:00Z"), "2026-10-09T10:45:00Z"));

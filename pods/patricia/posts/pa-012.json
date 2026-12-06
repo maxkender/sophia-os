@@ -1,0 +1,569 @@
+{
+ "id": "pa-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7461753100542528790",
+  "vues": 262300,
+  "publie_le": "2025-01-19",
+  "accroche": "Tu veux exploser tes pecs ? Alors essay cette séance >>>>"
+ },
+ "titre": {
+  "fr": "Tu veux exploser tes pecs ?",
+  "en": "Want to blow up your chest?",
+  "hu": "Erősebb mellizmot szeretnél?",
+  "sr": "Želiš da ti grudi eksplodiraju?",
+  "it": "Vuoi far esplodere il petto?",
+  "ro": "Vrei să-ți explodeze pieptul?",
+  "pt-BR": "Quer explodir o peitoral?"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance pecs 💪🏼\n\n#muscu #pecs #salledesport #musculationfemme #pourtoi",
+  "en": "save it for your next chest day 💪🏼\n\n#chestworkout #gymgirl #chest #gym #fyp",
+  "hu": "mentsd el a következő melledzésedre 💪🏼\n\n#mellizom #edzőterem #edzés #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening grudi 💪🏼\n\n#grudi #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento petto 💪🏼\n\n#petto #palestra #allenamento #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de piept 💪🏼\n\n#piept #sala #antrenament #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de peito 💪🏼\n\n#peitoral #academia #treino #fitness #fyp"
+ },
+ "musique": {
+  "titre": "NO FEAR!",
+  "url": "https://www.tiktok.com/music/NO-FEAR-7417850856500971521"
+ },
+ "notes": "Preuve : son 7e post le plus vu, « Tu veux exploser tes pecs ? Alors essay cette séance >>>> » (262,3 k vues, 19/01/2025). Remake SANS IA : sa couverture et 4 de ses 5 exercices au pixel près (images/source/7461753100542528790) ; sa slide 5 est laissée (ses répétitions sont posées sur la barre de la machine). Ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée ; le trait d’ascenseur de TikTok effacé. Page Calyra ajoutée en 4e (« Le muscle se nourrit ») : des pecs qui se développent demandent assez de protéines ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7461753100542528790/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7461753100542528790",
+   "slide": 1
+  },
+  "images/source/7461753100542528790/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7461753100542528790",
+   "slide": 2
+  },
+  "images/source/7461753100542528790/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7461753100542528790",
+   "slide": 3
+  },
+  "images/source/7461753100542528790/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7461753100542528790",
+   "slide": 4
+  },
+  "images/source/7461753100542528790/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7461753100542528790",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7461753100542528790/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      50,
+      950,
+      980,
+      100
+     ],
+     "taille": 72
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      150,
+      1105,
+      780,
+      145
+     ],
+     "taille": 58
+    }
+   ],
+   "fr": {
+    "q": "Tu veux exploser tes pecs ?",
+    "a": "Alors essaye cette séance\n>>>>"
+   },
+   "en": {
+    "q": "Want to blow up your chest?",
+    "a": "Then try this workout\n>>>>"
+   },
+   "hu": {
+    "q": "Erősebb mellizmot szeretnél?",
+    "a": "Akkor próbáld ki ezt az edzést\n>>>>"
+   },
+   "sr": {
+    "q": "Želiš da ti grudi eksplodiraju?",
+    "a": "Onda probaj ovaj trening\n>>>>"
+   },
+   "it": {
+    "q": "Vuoi far esplodere il petto?",
+    "a": "Allora prova questo allenamento\n>>>>"
+   },
+   "ro": {
+    "q": "Vrei să-ți explodeze pieptul?",
+    "a": "Atunci încearcă acest antrenament\n>>>>"
+   },
+   "pt-BR": {
+    "q": "Quer explodir o peitoral?",
+    "a": "Então tenta esse treino\n>>>>"
+   }
+  },
+  {
+   "image": "images/source/7461753100542528790/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      433,
+      960,
+      140
+     ],
+     "taille": 60
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      200,
+      592,
+      680,
+      74
+     ],
+     "taille": 60
+    }
+   ],
+   "fr": {
+    "t": "développé couché\nhaltères",
+    "r": "4x8-10 reps"
+   },
+   "en": {
+    "t": "Dumbbell bench\npress",
+    "r": "4x8-10 reps"
+   },
+   "hu": {
+    "t": "Fekvenyomás\nkézisúlyzóval",
+    "r": "4x8-10 ismétlés"
+   },
+   "sr": {
+    "t": "Potisak sa\nbučicama",
+    "r": "4x8-10 ponavljanja"
+   },
+   "it": {
+    "t": "Panca piana\ncon manubri",
+    "r": "4x8-10 ripetizioni"
+   },
+   "ro": {
+    "t": "Împins cu gantere\npe bancă",
+    "r": "4x8-10 repetări"
+   },
+   "pt-BR": {
+    "t": "Supino reto\ncom halteres",
+    "r": "4x8-10 repetições"
+   }
+  },
+  {
+   "image": "images/source/7461753100542528790/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      450,
+      1000,
+      76
+     ],
+     "taille": 64
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      200,
+      550,
+      680,
+      62
+     ],
+     "taille": 58
+    }
+   ],
+   "fr": {
+    "t": "développé incliné haltères",
+    "r": "4x8-10 reps"
+   },
+   "en": {
+    "t": "Incline dumbbell press",
+    "r": "4x8-10 reps"
+   },
+   "hu": {
+    "t": "Ferde nyomás kézisúlyzóval",
+    "r": "4x8-10 ismétlés"
+   },
+   "sr": {
+    "t": "Kosi potisak sa bučicama",
+    "r": "4x8-10 ponavljanja"
+   },
+   "it": {
+    "t": "Panca inclinata con manubri",
+    "r": "4x8-10 ripetizioni"
+   },
+   "ro": {
+    "t": "Împins înclinat cu gantere",
+    "r": "4x8-10 repetări"
+   },
+   "pt-BR": {
+    "t": "Supino inclinado com halteres",
+    "r": "4x8-10 repetições"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Le muscle se nourrit",
+    "c": "pour des pecs qui se développent, il faut assez de protéines dans tes repas : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Muscle needs fuel",
+    "c": "for a chest that grows, you need enough protein in your meals: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "Az izom táplálékból épül",
+    "c": "a fejlődő mellizomhoz elég fehérje kell az étkezéseidben: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Mišić se hrani",
+    "c": "da bi grudi rasle, treba ti dovoljno proteina u obrocima: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Il muscolo si nutre",
+    "c": "per un petto che cresce servono abbastanza proteine nei tuoi pasti: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Mușchiul se hrănește",
+    "c": "pentru un piept care crește ai nevoie de destule proteine în mese: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "O músculo precisa de comida",
+    "c": "pra um peitoral que cresce, você precisa de proteína suficiente nas refeições: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7461753100542528790/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      466,
+      960,
+      86
+     ],
+     "taille": 74
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      200,
+      552,
+      680,
+      62
+     ],
+     "taille": 62
+    }
+   ],
+   "fr": {
+    "t": "Écartés poulie haute",
+    "r": "4x12-15 reps"
+   },
+   "en": {
+    "t": "High cable flyes",
+    "r": "4x12-15 reps"
+   },
+   "hu": {
+    "t": "Kábeles tárogatás felülről",
+    "r": "4x12-15 ismétlés"
+   },
+   "sr": {
+    "t": "Razvlačenje na gornjoj sajli",
+    "r": "4x12-15 ponavljanja"
+   },
+   "it": {
+    "t": "Croci ai cavi alti",
+    "r": "4x12-15 ripetizioni"
+   },
+   "ro": {
+    "t": "Fluturări la helcometru, de sus",
+    "r": "4x12-15 repetări"
+   },
+   "pt-BR": {
+    "t": "Crucifixo na polia alta",
+    "r": "4x12-15 repetições"
+   }
+  },
+  {
+   "image": "images/source/7461753100542528790/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      1054,
+      425,
+      26,
+      195
+     ],
+     "efface": [
+      -40,
+      0
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      455,
+      1000,
+      86
+     ],
+     "taille": 74
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      200,
+      540,
+      680,
+      52
+     ],
+     "taille": 48
+    }
+   ],
+   "fr": {
+    "t": "développé à la machine",
+    "r": "4x10-12"
+   },
+   "en": {
+    "t": "Machine chest press",
+    "r": "4x10-12"
+   },
+   "hu": {
+    "t": "Gépi mellnyomás",
+    "r": "4x10-12"
+   },
+   "sr": {
+    "t": "Potisak na mašini",
+    "r": "4x10-12"
+   },
+   "it": {
+    "t": "Chest press",
+    "r": "4x10-12"
+   },
+   "ro": {
+    "t": "Împins la aparat",
+    "r": "4x10-12"
+   },
+   "pt-BR": {
+    "t": "Supino na máquina",
+    "r": "4x10-12"
+   }
+  }
+ ]
+}

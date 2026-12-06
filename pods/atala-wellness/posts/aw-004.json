@@ -1,0 +1,538 @@
+{
+ "id": "aw-004",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7687141407273798944",
+  "vues": 5076,
+  "accroche": "Mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment)"
+ },
+ "titre": {
+  "en": "my weird little habits that actually work",
+  "fr": "mes habitudes bizarres qui marchent vraiment",
+  "de": "meine komischen habits, die echt wirken",
+  "it": "le mie abitudini strane che funzionano",
+  "hu": "a fura kis szokásaim, amik tényleg működnek",
+  "ro": "obiceiurile mele ciudate care chiar merg",
+  "el": "οι περίεργες συνήθειές μου που πιάνουν"
+ },
+ "legendes": {
+  "en": "don't judge me, they work 🤍 #wellness #healthyhabits #thatgirl #selfcare #weirdhabits",
+  "fr": "me juge pas, ça marche 🤍 #wellness #healthyhabits #thatgirl #selfcare #weirdhabits",
+  "de": "nicht urteilen, sie wirken 🤍 #wellness #healthyhabits #thatgirl #selfcare #weirdhabits",
+  "it": "non giudicarmi, funzionano 🤍 #wellness #healthyhabits #thatgirl #selfcare #weirdhabits",
+  "hu": "ne ítélj el, működnek 🤍 #wellness #healthyhabits #thatgirl #selfcare #weirdhabits",
+  "ro": "nu mă judeca, funcționează 🤍 #wellness #healthyhabits #thatgirl #selfcare #weirdhabits",
+  "el": "μη με κρίνεις, πιάνουν 🤍 #wellness #healthyhabits #thatgirl #selfcare #weirdhabits"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide, jauge : 1 full test). Famille « mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment) » de @healthy_with_emma6 (5,1 k). 7 slides, Atala en 5e, texte selon placement_atala du 20/11 (un seul argument : l'allure ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : bain ou douche chaude 1 à 2 h avant le coucher et endormissement plus rapide (Haghayegh et al., Sleep Medicine Reviews 2019, méta-analyse) ; eau froide sur le visage et réflexe de plongée qui ralentit le cœur (réflexe physiologique connu, sans chiffre) ; téléphone dans une autre pièce et meilleurs scores d'attention qu'avec le téléphone sur la table, même en silencieux (Ward et al., Journal of the Association for Consumer Research 2017) ; se parler à soi-même avec son prénom et moins d'anxiété sous stress (Kross et al., Journal of Personality and Social Psychology 2014) ; « three good things » chaque soir pendant une semaine et plus de bonheur pendant des mois (Seligman et al., American Psychologist 2005). Photos : banque de l'OS ; Atala : 0b94faf1 (bord de mer au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V4, photo de repas repas-04.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/couverture-g.jpg": "0e2b3bab-f51a-4fba-bbc2-8d53e7ad0d7e",
+  "images/banque/couverture-h.jpg": "02d539e6-aea8-4097-a5ba-91e9a900dd07",
+  "images/banque/bain.jpg": "1ed25988-e2ed-4d33-a821-ffbea331cc32",
+  "images/banque/lavabo.jpg": "920592ef-6e73-4f40-a1b8-e68ca6eb4fa5",
+  "images/banque/miroir.jpg": "3740018e-55fb-4af3-aae1-e0786c1e41b7",
+  "images/banque/carnet.jpg": "d7002977-940b-42e9-bb74-ed5bac9a78dc",
+  "images/banque/tasse.jpg": "04b6c542-df00-44ed-9456-a7ea9dbd4e06",
+  "images/banque/repas-04.jpg": "45da8c3e-9f25-4f6b-84a9-8fe065dce6e1"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/couverture-h.jpg",
+    "images/banque/couverture-g.jpg"
+   ],
+   "en": {
+    "titre": "my weird little habits that actually work",
+    "note": "(backed by science)"
+   },
+   "fr": {
+    "titre": "mes habitudes bizarres qui marchent vraiment",
+    "note": "(validées par la science)"
+   },
+   "de": {
+    "titre": "meine komischen habits, die echt wirken",
+    "note": "(laut wissenschaft)"
+   },
+   "it": {
+    "titre": "le mie abitudini strane che funzionano",
+    "note": "(lo dice la scienza)"
+   },
+   "hu": {
+    "titre": "a fura kis szokásaim, amik tényleg működnek",
+    "note": "(a tudomány szerint)"
+   },
+   "ro": {
+    "titre": "obiceiurile mele ciudate care chiar merg",
+    "note": "(dovedite științific)"
+   },
+   "el": {
+    "titre": "οι περίεργες συνήθειές μου που πιάνουν",
+    "note": "(το λέει η επιστήμη)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/bain.jpg",
+   "en": {
+    "titre": "a _warm bath_ before bed",
+    "intro": "warm first, and your body _cools down_ right after",
+    "paragraphes": [
+     "a review found that a warm bath or shower 1 to 2 hours before bed helped people _fall asleep faster_",
+     "candle on, music low, _no phone_ in the bathroom"
+    ],
+    "chute": "my favorite part of _the whole day_"
+   },
+   "fr": {
+    "titre": "un _bain chaud_ le soir",
+    "intro": "d'abord le chaud, et ton corps _se refroidit_ juste après",
+    "paragraphes": [
+     "une revue d'études : un bain ou une douche chaude 1 à 2 heures avant le coucher aide à _s'endormir plus vite_",
+     "bougie, son bas, _pas de tél_ dans la salle de bain"
+    ],
+    "chute": "mon moment préféré de _toute la journée_"
+   },
+   "de": {
+    "titre": "_warm baden_ vorm schlafen",
+    "intro": "erst warm, dann _kühlt dein körper ab_",
+    "paragraphes": [
+     "eine review fand: warm baden oder duschen 1 bis 2 stunden vorm schlafen hilft, _schneller einzuschlafen_",
+     "kerze an, musik leise, _kein handy_ im bad"
+    ],
+    "chute": "mein lieblingsteil _des ganzen tages_"
+   },
+   "it": {
+    "titre": "_bagno caldo_ la sera",
+    "intro": "prima il caldo, e il tuo corpo _si raffredda_ subito dopo",
+    "paragraphes": [
+     "una review ha visto che un bagno o una doccia calda 1-2 ore prima di dormire aiuta ad _addormentarsi prima_",
+     "candela, musica bassa, _niente telefono_ in bagno"
+    ],
+    "chute": "il mio momento top _della giornata_"
+   },
+   "hu": {
+    "titre": "_meleg fürdő_ este",
+    "intro": "előbb meleg, aztán a tested _lehűl_",
+    "paragraphes": [
+     "egy áttekintés szerint az 1-2 órával lefekvés előtti meleg fürdő vagy zuhany segített _gyorsabban elaludni_",
+     "gyertya, halk zene, _telefon nélkül_ a fürdőben"
+    ],
+    "chute": "a kedvenc részem _az egész napból_"
+   },
+   "ro": {
+    "titre": "o _baie caldă_ seara",
+    "intro": "întâi cald, apoi corpul _se răcește_ imediat",
+    "paragraphes": [
+     "o analiză a găsit că o baie sau un duș cald cu 1-2 ore înainte de somn ajuta oamenii _să adoarmă mai repede_",
+     "lumânare, muzică încet, _fără telefon_ în baie"
+    ],
+    "chute": "partea mea preferată _din toată ziua_"
+   },
+   "el": {
+    "titre": "_ζεστό μπάνιο_ το βράδυ",
+    "intro": "πρώτα ζέστη, και μετά το σώμα _δροσίζεται_",
+    "paragraphes": [
+     "μια ανασκόπηση βρήκε ότι ζεστό μπάνιο ή ντους 1-2 ώρες πριν τον ύπνο βοηθούσε _να κοιμηθείς πιο γρήγορα_",
+     "κερί, χαμηλή μουσική, _χωρίς κινητό_ στο μπάνιο"
+    ],
+    "chute": "η αγαπημένη μου στιγμή _όλης της μέρας_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lavabo.jpg",
+   "en": {
+    "titre": "_cold water_ on my face",
+    "intro": "when i'm stressed, i go _straight to the sink_",
+    "paragraphes": [
+     "cold water on your face triggers a reflex that _slows your heart rate_",
+     "10 seconds, _very cold_, breathe out slowly"
+    ],
+    "chute": "weird? yes. _it works_"
+   },
+   "fr": {
+    "titre": "_eau froide_ sur le visage",
+    "intro": "quand je stresse, je file _direct au lavabo_",
+    "paragraphes": [
+     "l'eau froide sur le visage déclenche un réflexe qui _ralentit ton cœur_",
+     "10 secondes, _très froide_, expire lentement"
+    ],
+    "chute": "chelou ? oui. _ça marche_"
+   },
+   "de": {
+    "titre": "_kaltwasser_ ins gesicht",
+    "intro": "bin ich gestresst, geht's _direkt ans waschbecken_",
+    "paragraphes": [
+     "kaltes wasser im gesicht löst einen reflex aus, der _deinen puls senkt_",
+     "10 sekunden, _sehr kalt_, langsam ausatmen"
+    ],
+    "chute": "komisch? ja. _es wirkt_"
+   },
+   "it": {
+    "titre": "_acqua fredda_ sul viso",
+    "intro": "quando sono stressata, vado _dritta al lavandino_",
+    "paragraphes": [
+     "l'acqua fredda sul viso attiva un riflesso che _rallenta il battito_",
+     "10 secondi, _freddissima_, espira piano"
+    ],
+    "chute": "strano? sì. _funziona_"
+   },
+   "hu": {
+    "titre": "_hideg víz_ az arcomra",
+    "intro": "ha stresszes vagyok, _egyből a csaphoz_ megyek",
+    "paragraphes": [
+     "a hideg víz az arcon reflexet indít, ami _lassítja a szívverést_",
+     "10 másodperc, _nagyon hideg_, lassan fújd ki"
+    ],
+    "chute": "fura? igen. _működik_"
+   },
+   "ro": {
+    "titre": "_apă rece_ pe față",
+    "intro": "când sunt stresată, merg _direct la chiuvetă_",
+    "paragraphes": [
+     "apa rece pe față declanșează un reflex care _îți încetinește pulsul_",
+     "10 secunde, _foarte rece_, expiră încet"
+    ],
+    "chute": "ciudat? da. _merge_"
+   },
+   "el": {
+    "titre": "_κρύο νερό_ στο πρόσωπο",
+    "intro": "όταν αγχώνομαι, πάω _κατευθείαν στον νιπτήρα_",
+    "paragraphes": [
+     "το κρύο νερό στο πρόσωπο πυροδοτεί αντανακλαστικό που _ρίχνει τους παλμούς_",
+     "10 δευτερόλεπτα, _πολύ κρύο_, εκπνοή αργά"
+    ],
+    "chute": "περίεργο; ναι. _πιάνει_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/tasse.jpg",
+   "en": {
+    "titre": "my phone _in another room_",
+    "intro": "even on silent, it still _steals your focus_",
+    "paragraphes": [
+     "in a study, people with their phone in another room _did better on focus tests_ than with it on the desk, even on silent",
+     "kitchen, hallway, anywhere. _just not next to you_"
+    ],
+    "chute": "out of sight, _out of mind_. literally"
+   },
+   "fr": {
+    "titre": "mon tél _dans une autre pièce_",
+    "intro": "même en silencieux, il _vole ta concentration_",
+    "paragraphes": [
+     "dans une étude, tél dans une autre pièce, on _réussissait mieux les tests d'attention_ qu'avec lui sur le bureau, même en silencieux",
+     "cuisine, couloir, n'importe où. _juste pas à côté de toi_"
+    ],
+    "chute": "loin des yeux, _loin du cœur_. vraiment"
+   },
+   "de": {
+    "titre": "handy _im anderen raum_",
+    "intro": "selbst lautlos _klaut es deinen fokus_",
+    "paragraphes": [
+     "in einer studie _schnitten leute in fokustests besser ab_, wenn das handy in einem anderen raum lag statt auf dem tisch, selbst lautlos",
+     "küche, flur, egal. _nur nicht neben dir_"
+    ],
+    "chute": "aus den augen, _aus dem sinn_. wortwörtlich"
+   },
+   "it": {
+    "titre": "telefono _in un'altra stanza_",
+    "intro": "anche in silenzioso, _ti ruba la concentrazione_",
+    "paragraphes": [
+     "in uno studio, col telefono in un'altra stanza _si andava meglio nei test di attenzione_ che averlo sulla scrivania, anche silenzioso",
+     "cucina, corridoio, dove vuoi. _ma non accanto a te_"
+    ],
+    "chute": "occhio non vede, _cuore non duole_"
+   },
+   "hu": {
+    "titre": "a telefonom _másik szobában_",
+    "intro": "némítva is _elszívja a fókuszod_",
+    "paragraphes": [
+     "egy kutatásban a másik szobában hagyott telefonnal _jobban ment a fókuszteszt_, mint az asztalon, még némítva is",
+     "konyha, folyosó, bárhol. _csak ne melletted_"
+    ],
+    "chute": "nem látod, _nem gondolsz rá_. szó szerint"
+   },
+   "ro": {
+    "titre": "telefonul _în altă cameră_",
+    "intro": "chiar și pe silențios, _îți fură concentrarea_",
+    "paragraphes": [
+     "într-un studiu, cu telefonul în altă cameră _testele de atenție mergeau mai bine_ decât cu el pe birou, chiar pe silențios",
+     "bucătărie, hol, oriunde. _doar nu lângă tine_"
+    ],
+    "chute": "ochii ce nu se văd _se uită_. la propriu"
+   },
+   "el": {
+    "titre": "το κινητό _σε άλλο δωμάτιο_",
+    "intro": "ακόμα και στο αθόρυβο, _σου κλέβει τη συγκέντρωση_",
+    "paragraphes": [
+     "σε έρευνα, με το κινητό σε άλλο δωμάτιο _τα πήγαιναν καλύτερα σε τεστ προσοχής_ από ό,τι με αυτό στο γραφείο, ακόμα και στο αθόρυβο",
+     "κουζίνα, διάδρομος, οπουδήποτε. _απλώς όχι δίπλα σου_"
+    ],
+    "chute": "μακριά από τα μάτια, _μακριά από την καρδιά_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-04.jpg",
+   "en": {
+    "titre": "lose weight _without starving_",
+    "intro": "a deficit is just knowing _what's on your plate_",
+    "paragraphes": [
+     "i lost weight when i finally _knew what i was eating_, not by eating less and less",
+     "my tip: the Calyra app estimates _my calories_ from a photo, so i keep eating real meals"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "maigrir _sans te priver_",
+    "intro": "un déficit, c'est juste connaître _ton assiette_",
+    "paragraphes": [
+     "j'ai maigri quand j'ai enfin _su ce que je mangeais_, pas en mangeant toujours moins",
+     "mon tip : l'appli Calyra estime _mes calories_ sur une photo, alors je garde de vrais repas"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "abnehmen _ohne zu hungern_",
+    "intro": "ein defizit heißt nur, _deinen teller zu kennen_",
+    "paragraphes": [
+     "ich hab abgenommen, als ich endlich _mein essen kannte_, nicht durch immer weniger essen",
+     "mein tipp: die Calyra-App schätzt _meine kalorien_ per foto, so esse ich weiter echte mahlzeiten"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "dimagrire _senza fame_",
+    "intro": "un deficit è solo sapere _cosa hai nel piatto_",
+    "paragraphes": [
+     "ho perso peso quando ho finalmente _saputo cosa mangiavo_, non mangiando sempre meno",
+     "il mio consiglio: l'app Calyra stima _le mie calorie_ da una foto, così faccio pasti veri"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "fogyj _éhezés nélkül_",
+    "intro": "a deficit csak annyi: tudod, _mi van a tányérodon_",
+    "paragraphes": [
+     "akkor fogytam, amikor végre _átláttam az étkezésem_, nem az egyre kevesebb evéstől",
+     "a tippem: a Calyra alkalmazás fotóból becsli _a kalóriáimat_, így maradnak az igazi étkezések"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "slăbește _fără să flămânzești_",
+    "intro": "un deficit înseamnă doar să știi _ce ai în farfurie_",
+    "paragraphes": [
+     "am slăbit când am _știut în sfârșit ce mănânc_, nu mâncând tot mai puțin",
+     "sfatul meu: aplicația Calyra îmi estimează _caloriile_ dintr-o poză, așa că mănânc mese adevărate"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "χάσε κιλά _χωρίς πείνα_",
+    "intro": "έλλειμμα σημαίνει να ξέρεις _τι έχει το πιάτο σου_",
+    "paragraphes": [
+     "έχασα κιλά όταν επιτέλους _ήξερα τι τρώω_, όχι τρώγοντας όλο και λιγότερο",
+     "το tip μου: η εφαρμογή Calyra εκτιμά _τις θερμίδες μου_ από μια φωτό, κι εγώ τρώω κανονικά γεύματα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/miroir.jpg",
+   "en": {
+    "titre": "talk to myself _by my name_",
+    "intro": "yes, _out loud_. in the third person",
+    "paragraphes": [
+     "a study found that using your own name when you talk to yourself helps you _stay calmer_ under stress",
+     "\"okay, _your name_, you've got this\". it sounds crazy, i know"
+    ],
+    "chute": "be your own _best friend_"
+   },
+   "fr": {
+    "titre": "je me parle _avec mon prénom_",
+    "intro": "oui, _à voix haute_. à la 3e personne",
+    "paragraphes": [
+     "une étude a montré que se parler avec son prénom aide à _rester plus calme_ sous le stress",
+     "« ok, _ton prénom_, tu gères ». ça paraît fou, je sais"
+    ],
+    "chute": "sois _ta meilleure amie_"
+   },
+   "de": {
+    "titre": "ich rede mich _mit namen_ an",
+    "intro": "ja, _laut_. in der dritten person",
+    "paragraphes": [
+     "eine studie fand: wer sich beim selbstgespräch mit namen anspricht, _bleibt unter stress ruhiger_",
+     "\"okay, _dein name_, du schaffst das\". klingt verrückt, ich weiß"
+    ],
+    "chute": "sei _deine beste freundin_"
+   },
+   "it": {
+    "titre": "mi parlo _con il mio nome_",
+    "intro": "sì, _ad alta voce_. in terza persona",
+    "paragraphes": [
+     "uno studio ha visto che usare il tuo nome quando ti parli aiuta a _restare più calma_ sotto stress",
+     "\"ok, _tuo nome_, ce la fai\". sembra folle, lo so"
+    ],
+    "chute": "sii la tua _migliore amica_"
+   },
+   "hu": {
+    "titre": "_a nevemen_ szólítom magam",
+    "intro": "igen, _hangosan_. harmadik személyben",
+    "paragraphes": [
+     "egy kutatás szerint ha a saját neveden beszélsz magadhoz, _nyugodtabb maradsz_ stresszben",
+     "\"oké, _a neved_, menni fog\". őrültségnek hangzik, tudom"
+    ],
+    "chute": "légy _a legjobb barátnőd_"
+   },
+   "ro": {
+    "titre": "vorbesc cu mine _pe nume_",
+    "intro": "da, _cu voce tare_. la persoana a treia",
+    "paragraphes": [
+     "un studiu a arătat că dacă îți spui pe nume când vorbești cu tine, _rămâi mai calmă_ sub stres",
+     "\"ok, _numele tău_, poți\". sună nebunește, știu"
+    ],
+    "chute": "fii-ți _cea mai bună prietenă_"
+   },
+   "el": {
+    "titre": "μου μιλάω _με το όνομά μου_",
+    "intro": "ναι, _δυνατά_. σε τρίτο πρόσωπο",
+    "paragraphes": [
+     "μια έρευνα βρήκε ότι αν μιλάς στον εαυτό σου με το όνομά σου, _μένεις πιο ήρεμη_ στο άγχος",
+     "\"οκ, _το όνομά σου_, τα καταφέρνεις\". ακούγεται τρελό, το ξέρω"
+    ],
+    "chute": "γίνε η _καλύτερή σου φίλη_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/carnet.jpg",
+   "en": {
+    "titre": "_3 good things_ every night",
+    "intro": "before sleep, i write down _what went well_",
+    "paragraphes": [
+     "in a study, people who did it every night for one week were _happier for months_",
+     "a good coffee counts. _small wins count_"
+    ],
+    "chute": "end the day on _a good note_"
+   },
+   "fr": {
+    "titre": "_3 bonnes choses_ chaque soir",
+    "intro": "au coucher, j'écris _ce qui s'est bien passé_",
+    "paragraphes": [
+     "dans une étude, le faire chaque soir une semaine rendait _plus heureux pendant des mois_",
+     "un bon café compte. _les mini-victoires aussi_"
+    ],
+    "chute": "finis _sur une bonne note_"
+   },
+   "de": {
+    "titre": "_3 gute dinge_ jeden abend",
+    "intro": "vorm schlafen schreibe ich auf, _was gut lief_",
+    "paragraphes": [
+     "in einer studie machte es eine woche jeden abend _monatelang glücklicher_",
+     "ein guter kaffee zählt. _kleine siege zählen_"
+    ],
+    "chute": "tagesende _mit gutem gefühl_"
+   },
+   "it": {
+    "titre": "_3 cose belle_ ogni sera",
+    "intro": "prima di dormire, scrivo _cosa è andato bene_",
+    "paragraphes": [
+     "in uno studio, chi l'ha fatto ogni sera per una settimana era _più felice per mesi_",
+     "un buon caffè conta. _le mini vittorie pure_"
+    ],
+    "chute": "chiudi la giornata _in bellezza_"
+   },
+   "hu": {
+    "titre": "_3 jó dolog_ minden este",
+    "intro": "lefekvés előtt leírom, _mi ment jól_",
+    "paragraphes": [
+     "egy kutatásban, akik egy hétig minden este csinálták, _hónapokig boldogabbak_ voltak",
+     "egy jó kávé is számít. _minden kis győzelem_"
+    ],
+    "chute": "zárd a napot _valami jóval_"
+   },
+   "ro": {
+    "titre": "_3 lucruri bune_ pe seară",
+    "intro": "înainte de somn, notez _ce a mers bine_",
+    "paragraphes": [
+     "într-un studiu, o săptămână de seri așa i-a făcut _mai fericiți luni de zile_",
+     "o cafea bună contează. _și micile victorii_"
+    ],
+    "chute": "încheie ziua _frumos_"
+   },
+   "el": {
+    "titre": "_3 καλά πράγματα_ κάθε βράδυ",
+    "intro": "πριν τον ύπνο, γράφω _τι πήγε καλά_",
+    "paragraphes": [
+     "σε έρευνα, όσοι το έκαναν κάθε βράδυ για μια εβδομάδα ήταν _πιο χαρούμενοι για μήνες_",
+     "ο καλός καφές μετράει. _κάθε μικρή νίκη_"
+    ],
+    "chute": "κλείσε τη μέρα _με κάτι καλό_"
+   }
+  }
+ ],
+ "calyra": "V4"
+}

@@ -39,7 +39,7 @@ const angle = (id: string, label_id: string, statut: string, minute: number, app
 
 describe("angles de placement", () => {
   it("bornes identiques à celles du moteur", () => {
-    expect(ANGLE_LONGUEUR_MAX).toBe(500);
+    expect(ANGLE_LONGUEUR_MAX).toBe(2000);
     expect(MAX_ANGLES_TEST).toBe(4);
   });
 
@@ -110,5 +110,34 @@ describe("angles de placement", () => {
     expect(compares.map((x) => x.id)).toEqual(["t2", "t4", "t5", "t6"]);
     expect(Object.fromEntries(nonCompares)).toEqual({ t1: "identique_actif", t3: "doublon", t7: "au_dela_max" });
     expect(anglesTestCompares(null, [a("x", "y")]).compares.map((x) => x.id)).toEqual(["x"]);
+  });
+});
+
+describe("page Labels : « new » et « angles missing » (30/11)", () => {
+  it("un label est neuf moins de 7 jours après sa création", async () => {
+    const { estLabelNeuf } = await import("./angles");
+    const maintenant = Date.parse("2026-11-30T12:00:00Z");
+    expect(estLabelNeuf("2026-11-30T09:00:00Z", maintenant)).toBe(true);
+    expect(estLabelNeuf("2026-11-23T12:00:01Z", maintenant)).toBe(true);
+    expect(estLabelNeuf("2026-11-23T12:00:00Z", maintenant)).toBe(false);
+    expect(estLabelNeuf(null, maintenant)).toBe(false);
+    expect(estLabelNeuf("pas une date", maintenant)).toBe(false);
+  });
+
+  it("il manque un angle quand le label sert l'appli sans angle actif (sauf label manuel) ; slides finies : sans aucun angle", async () => {
+    const { anglesManquants } = await import("./angles");
+    const base = { labelId: "w", applicationId: SOPHIA, sert: true, manuel: false, slidesFinies: false, angles: [] as { label_id: string; application_id: string; statut: string }[] };
+    expect(anglesManquants(base)).toBe(true);
+    expect(anglesManquants({ ...base, angles: [{ label_id: "w", application_id: SOPHIA, statut: "actif" }] })).toBe(false);
+    // Un angle en test, ou actif pour une autre appli ou un autre label, ne compte pas.
+    expect(anglesManquants({ ...base, angles: [{ label_id: "w", application_id: SOPHIA, statut: "test" }] })).toBe(true);
+    expect(anglesManquants({ ...base, angles: [{ label_id: "w", application_id: UNSWIPE, statut: "actif" }, { label_id: "b", application_id: SOPHIA, statut: "actif" }] })).toBe(true);
+    expect(anglesManquants({ ...base, sert: false })).toBe(false);
+    expect(anglesManquants({ ...base, applicationId: null })).toBe(false);
+    expect(anglesManquants({ ...base, manuel: true })).toBe(false);
+    // Podz à slides finies : il manque un angle tant qu'il n'en a aucun ; un angle à blanc (statut test) suffit.
+    expect(anglesManquants({ ...base, slidesFinies: true })).toBe(true);
+    expect(anglesManquants({ ...base, slidesFinies: true, angles: [{ label_id: "w", application_id: SOPHIA, statut: "test" }] })).toBe(false);
+    expect(anglesManquants({ ...base, slidesFinies: true, angles: [{ label_id: "w", application_id: UNSWIPE, statut: "test" }] })).toBe(true);
   });
 });

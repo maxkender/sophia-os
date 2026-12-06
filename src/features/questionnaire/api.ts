@@ -32,11 +32,22 @@ async function appeler<T>(corps: Record<string, unknown>): Promise<T> {
   return data;
 }
 
-export function sauverReponses(slug: string, jeton: string, b: Brouillon, termine = false): Promise<{ ok: true }> {
+/**
+ * 20/11 : `bonus_lundi` : le lundi où le bonus est ajouté à la paie (questionnaire terminé, posteur ciblé).
+ * 05/12 : `bonus_montant` : son montant (celui du pop-up : 3 $ pour la 2e vague).
+ */
+export function sauverReponses(
+  slug: string, jeton: string, b: Brouillon, termine = false, langue = "en", jetonPopup: string | null = null,
+): Promise<{ ok: true; bonus_lundi?: string | null; bonus_montant?: number | null }> {
   return appeler({
-    action: "sauver", slug, jeton, nom: b.identite.nom, email: b.identite.email, tiktok: b.identite.tiktok,
+    action: "sauver", slug, jeton, nom: b.identite.nom, email: b.identite.email, tiktok: b.identite.tiktok, langue, t: jetonPopup,
     reponses: b.reponses, captures: b.captures, section: b.ecran, termine,
   });
+}
+
+/** 20/11 : les textes du questionnaire et du pop-up dans une langue (anglais si inconnue ou si la traduction échoue). */
+export function lireTextes(slug: string, langue: string): Promise<{ langue: string; textes: Record<string, string> }> {
+  return appeler({ action: "textes", slug, langue });
 }
 
 /** Une capture : lien d'envoi signé (serveur), puis envoi direct dans l'espace privé. */
@@ -111,6 +122,10 @@ export interface LigneReponse {
   termine_at: string | null;
   maj_at: string;
   os: DonneesOs | null;
+  /** 20/11 : la langue du formulaire, les réponses écrites traduites en français, le bonus. */
+  langue?: string | null;
+  reponses_fr?: Record<string, string> | null;
+  bonus?: { lundi: string; statut: string; canal: string; montant: number } | null;
 }
 
 export async function lireReponsesAdmin(slug: string): Promise<LigneReponse[]> {
@@ -149,10 +164,28 @@ export async function lienCapture(chemin: string): Promise<string | null> {
 
 // --- Pop-up posteur ----------------------------------------------------------------------------------
 
-export async function lireMonPopup(): Promise<{ slug: string; titre: string } | null> {
+export interface MonPopup {
+  slug: string;
+  titre: string;
+  /** 05/12 : le bonus de CE pop-up (3 $ pour la 2e vague), sinon celui du questionnaire. */
+  bonus?: number;
+  /** 20/11 : la langue de son compte (le pop-up et le questionnaire s'affichent dedans). */
+  langue?: string;
+  plus_tard_restants?: number;
+  /** 20/11 : le jeton du pop-up (relie la réponse à la fiche) et le nombre de comptes actifs. */
+  jeton?: string;
+  nb_comptes?: number;
+}
+
+/** 20/11 : le pop-up s'est affiché (statut « vu »). */
+export async function noterPopupVu(slug: string): Promise<void> {
+  await supabase.rpc("questionnaire_popup_vu", { p_slug: slug });
+}
+
+export async function lireMonPopup(): Promise<MonPopup | null> {
   const { data, error } = await supabase.rpc("questionnaire_popup_mien");
   if (error) throw new Error(error.message);
-  return (data ?? null) as { slug: string; titre: string } | null;
+  return (data ?? null) as MonPopup | null;
 }
 
 export async function fermerPopup(slug: string, ouvert: boolean): Promise<void> {
@@ -160,5 +193,90 @@ export async function fermerPopup(slug: string, ouvert: boolean): Promise<void> 
   if (error) throw new Error(error.message);
 }
 
-export const lienQuestionnaire = (slug: string, origine = typeof window !== "undefined" ? window.location.origin : "") =>
-  `${origine}/questionnaire/${slug}`;
+export function lienQuestionnaire(
+  slug: string, origine = typeof window !== "undefined" ? window.location.origin : "", langue?: string,
+  extra?: { t?: string; comptes?: number; bonus?: number },
+): string {
+  const q = new URLSearchParams();
+  if (langue && langue !== "en") q.set("lang", langue);
+  if (extra?.t) q.set("t", extra.t);
+  if (extra?.comptes && extra.comptes > 1) q.set("comptes", String(extra.comptes));
+  // 05/12 : le bonus promis par le pop-up (la première ligne du questionnaire le reprend).
+  if (extra?.bonus && Number.isFinite(extra.bonus) && extra.bonus > 0) q.set("b", String(extra.bonus));
+  const s = q.toString();
+  return `${origine}/questionnaire/${slug}${s ? `?${s}` : ""}`;
+}
+
+/** 20/11 : le suivi des posteurs ciblés (onglet « Top posters »). */
+export type StatutSuivi = "pas_vu" | "vu" | "plus_tard" | "en_cours" | "repondu" | "bonus_ajoute" | "bonus_paye";
+
+export interface LigneSuivi {
+  poster_id: string;
+  nom: string;
+  comptes: string | null;
+  canal_paie: string;
+  langue: string;
+  envoye_at: string;
+  vu_at: string | null;
+  plus_tard_n: number;
+  reponse_id: string | null;
+  en_cours: boolean;
+  termine_at: string | null;
+  bonus_statut: string | null;
+  bonus_lundi: string | null;
+  bonus_montant: number | null;
+  statut: StatutSuivi;
+}
+
+export async function lireSuivi(slug: string): Promise<LigneSuivi[]> {
+  const { data, error } = await supabase.rpc("questionnaire_suivi", { p_slug: slug });
+  if (error) throw new Error(error.message);
+  return (data ?? []) as LigneSuivi[];
+}
+
+// --- 20/11 : les cibles (star + 30 meilleurs sur 14 jours) et le bonus ---------------------------------
+
+export interface Cible {
+  poster_id: string;
+  nom: string;
+  canal_paie: string;
+  langue: string;
+  star: boolean;
+  rang: number | null;
+  vues_mediane: number | null;
+  pct_viraux: number | null;
+  posts: number | null;
+  popup: "envoye" | "repondu" | "plus_tard_3" | null;
+}
+
+export async function lireCibles(slug: string): Promise<Cible[]> {
+  const { data, error } = await supabase.rpc("questionnaire_cibles", { p_slug: slug });
+  if (error) throw new Error(error.message);
+  return (data ?? []) as Cible[];
+}
+
+/** Le pop-up aux cibles qui ne l'ont pas encore (au clic de Max seulement). */
+export async function envoyerCibles(slug: string): Promise<number> {
+  const { data, error } = await supabase.rpc("questionnaire_cibles_envoyer", { p_slug: slug });
+  if (error) throw new Error(error.message);
+  return Number((data as { envoyes?: number } | null)?.envoyes ?? 0);
+}
+
+export interface BonusQuestionnaire {
+  id: string;
+  poster_id: string;
+  nom: string;
+  canal_paie: "upwork" | "ruul" | "mellow";
+  lundi: string;
+  montant: number;
+  statut: "a_valider" | "a_payer" | "paye" | "retire";
+  envoi_at: string | null;
+  paye_at: string | null;
+  erreur: string | null;
+}
+
+export async function lireBonusQuestionnaire(): Promise<BonusQuestionnaire[]> {
+  const { data, error } = await supabase.rpc("questionnaire_bonus_lire");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as BonusQuestionnaire[]).map((b) => ({ ...b, montant: Number(b.montant) }));
+}

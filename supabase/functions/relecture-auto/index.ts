@@ -49,6 +49,8 @@ import {
   type RemarqueType,
   trier,
   choisirRetoursAEnvoyer,
+  estLangueRtl,
+  RAISON_RTL,
   DELAI_ENTRE_RETOURS_JOURS,
   ENVOI_MANUEL_JOURS_MAX,
   ERREUR_JETON_REFUSE,
@@ -59,6 +61,15 @@ import {
   postersEnPause,
   type Defaut,
 } from "../_shared/relecture.ts";
+import {
+  jugerQualite,
+  lireReglageQualite,
+  parserVerification,
+  promptVerification,
+  SAUTE_INCRUSTE,
+  type SlideAttendue,
+  slidesATexte,
+} from "../_shared/qualite_posts.ts";
 import {
   assertAuthorised,
   aujourdhuiParis,
@@ -383,6 +394,8 @@ interface SlideTexte {
   position: number;
   texte_overlay?: string | null;
   position_sophia?: boolean;
+  /** Image livrée finie (texte en dur), deck d'un podz. */
+  media_id?: string | null;
 }
 
 interface SlideStructure {
@@ -406,6 +419,51 @@ async function mesurerPaire(position: number, urlOriginal: string, urlPublie: st
   const original: MesureSlide = { blocs: mesure.a, largeurPx: a.largeur, hauteurPx: a.hauteur };
   const publie: MesureSlide = { blocs: mesure.b, largeurPx: b.largeur, hauteurPx: b.hauteur };
   return { position, original, publie, policeIdentique: mesure.policeIdentique };
+}
+
+// ---------------------------------------------------------------------------
+// Qualité v2 (réglage qualite_v2, « off » par défaut) : texte absent et sens, sur toutes les slides à texte
+// ---------------------------------------------------------------------------
+
+/** Mode du réglage `qualite_v2` ; en cas d'erreur de lecture : « off », rien ne change. */
+async function modeQualite(supabase: Client): Promise<"off" | "observer" | "on"> {
+  try {
+    const { data } = await supabase.from("reglages").select("valeur").eq("cle", "qualite_v2").maybeSingle();
+    return lireReglageQualite(data?.valeur).mode;
+  } catch {
+    return "off";
+  }
+}
+
+/**
+ * Vérifie chaque slide qui doit porter un texte (jamais un texte incrusté) : texte présent, et même sens que le
+ * texte attendu. Un seul appel Gemini pour le post. Ne lève jamais : une erreur est notée dans le résultat, la
+ * relecture continue comme avant.
+ */
+async function verifierQualite(
+  slides: SlideAttendue[],
+  contenuLivre: boolean,
+  publiees: string[],
+): Promise<Record<string, unknown>> {
+  const aVerifier = slidesATexte(slides, contenuLivre);
+  const base = { version: 1, verifie_at: new Date().toISOString() };
+  if (aVerifier.length === 0) {
+    return { ...base, cas: [], saute: contenuLivre || slides.some((s) => s.media_id) ? SAUTE_INCRUSTE : "aucune slide à texte" };
+  }
+  if (publiees.length !== slides.length) return { ...base, ...jugerQualite([], slides.length, publiees.length) };
+  try {
+    const presentes = aVerifier.filter((s) => publiees[s.position - 1]);
+    const images = await Promise.all(presentes.map((s) => chargerImage(publiees[s.position - 1])));
+    const parts: Part[] = [];
+    presentes.forEach((s, i) => parts.push({ text: `Slide ${s.position} — PUBLIÉE :` }, images[i].part));
+    parts.push({ text: promptVerification(presentes) });
+    const reponse = textOf(await callWithFallback(TEXT_MODELS, parts));
+    const verifs = parserVerification(reponse, presentes.map((s) => s.position));
+    if (!verifs) return { ...base, cas: [], erreur: "réponse Gemini illisible" };
+    return { ...base, ...jugerQualite(verifs, slides.length, publiees.length), slides: verifs };
+  } catch (error) {
+    return { ...base, cas: [], erreur: messageErreur(error).slice(0, 300) };
+  }
 }
 
 /** Le brouillon déterministe dit juste ; Gemini le rend plus humain. En cas de doute, on garde le brouillon. */
@@ -434,7 +492,7 @@ async function analyserLigne(
 
     const { data: passage, error } = await supabase
       .from("passages")
-      .select("slides, musique_url, vues, contenus(structure_slides)")
+      .select("slides, musique_url, vues, contenus(structure_slides, livre)")
       .eq("id", ligne.passage_id)
       .single();
     if (error) throw error;
@@ -444,6 +502,14 @@ async function analyserLigne(
     const structure = ((contenu as { structure_slides?: SlideStructure[] } | null)?.structure_slides ?? []);
     const brutDe = new Map(structure.map((s) => [s.position, s.raw_url?.trim() || null]));
     const publiees = (Array.isArray(ligne.slides_publiees) ? ligne.slides_publiees : []) as string[];
+    // Qualité v2 (réglage qualite_v2) : lancée en parallèle des mesures, ne fait jamais échouer la relecture.
+    const qualitePromise: Promise<Record<string, unknown> | null> = (await modeQualite(supabase)) === "off"
+      ? Promise.resolve(null)
+      : verifierQualite(slides, Boolean((contenu as { livre?: boolean } | null)?.livre), publiees);
+    const avecQualite = async (champs: Record<string, unknown>) => {
+      const qualite = await qualitePromise;
+      return qualite ? { ...champs, qualite } : champs;
+    };
 
     const candidates = slides
       .filter((s) => !s.position_sophia && (s.texte_overlay ?? "").trim() && brutDe.get(s.position) && publiees[s.position - 1])
@@ -458,12 +524,12 @@ async function analyserLigne(
     });
 
     if (positions.length === 0) {
-      await maj(supabase, [ligne.id], {
+      await maj(supabase, [ligne.id], await avecQualite({
         statut: "ignore",
         erreur: "aucune slide comparable (original sans image brute)",
         defauts: controles,
         analyse_at: new Date().toISOString(),
-      });
+      }));
       return "ignore";
     }
 
@@ -494,7 +560,7 @@ async function analyserLigne(
     const defauts = trier([...agreger(jugements), ...controles]);
     const vues = plusDeVues(ligne.vues, passage.vues);
     const brouillon = redigerBrouillon(defauts, remarquesTypes, { vues });
-    await maj(supabase, [ligne.id], {
+    await maj(supabase, [ligne.id], await avecQualite({
       statut: "fait",
       comparaisons,
       defauts,
@@ -504,7 +570,7 @@ async function analyserLigne(
       remarques: brouillon.remarques,
       erreur: echecs.length ? `mesures partielles : ${echecs.join(" | ").slice(0, 500)}` : null,
       analyse_at: new Date().toISOString(),
-    });
+    }));
     return "fait";
   } catch (error) {
     const fin = ligne.tentatives >= MAX_TENTATIVES;
@@ -628,7 +694,7 @@ interface LigneEnvoi {
   remarques: unknown;
   defauts: Defaut[];
   comptes: { handle_tiktok: string | null; persona_nom: string | null } | null;
-  passages: { contenus: { source_url: string | null; contenu_labels: Array<{ label_id: string }> | null } | null } | null;
+  passages: { langue?: string | null; contenus: { source_url: string | null; contenu_labels: Array<{ label_id: string }> | null } | null } | null;
 }
 
 /**
@@ -660,14 +726,19 @@ async function envoyerRetours(supabase: Client, types: RemarqueType[], jourManue
 
   const { data, error } = await supabase
     .from("relectures_auto")
-    .select("id, post_id, poster_id, publie_url, brouillon, remarques, defauts, comptes(handle_tiktok, persona_nom), passages(contenus(source_url, contenu_labels(label_id)))")
+    .select("id, post_id, poster_id, publie_url, brouillon, remarques, defauts, comptes(handle_tiktok, persona_nom), passages(langue, contenus(source_url, contenu_labels(label_id)))")
     .eq("jour", jour)
     .eq("origine", "cron")
     .eq("statut", "fait")
     .not("brouillon", "is", null)
     .is("envoi", null);
   if (error) throw error;
-  const lignes = (data ?? []) as unknown as LigneEnvoi[];
+  const toutes = (data ?? []) as unknown as LigneEnvoi[];
+  // 2/12 (Max) : pas de retour de mise en page pour l'hébreu, l'arabe… (droite à gauche) : noté, jamais envoyé.
+  const langueDe = (l: LigneEnvoi) => (Array.isArray(l.passages) ? l.passages[0] : l.passages)?.langue ?? null;
+  const rtl = toutes.filter((l) => estLangueRtl(langueDe(l))).map((l) => l.id);
+  for (let i = 0; i < rtl.length; i += 100) await maj(supabase, rtl.slice(i, i + 100), { envoi: RAISON_RTL, envoi_at: new Date().toISOString() });
+  const lignes = toutes.filter((l) => !estLangueRtl(langueDe(l)));
   if (lignes.length === 0) return 0;
 
   const postIds = [...new Set(lignes.map((l) => l.post_id).filter((x): x is string => Boolean(x)))];

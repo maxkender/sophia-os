@@ -1,0 +1,371 @@
+{
+ "id": "dr-074",
+ "format": "liste",
+ "titre": {
+  "en": "5 inventions genuinely discovered by accident",
+  "tr": "tamamen kazara bulunan 5 icat",
+  "sv": "5 uppfinningar som faktiskt upptäcktes av en slump",
+  "de": "5 erfindungen, die wirklich zufällig entdeckt wurden",
+  "hu": "5 találmány, amit tényleg véletlenül fedeztek fel",
+  "it": "5 invenzioni scoperte davvero per caso",
+  "nl": "5 uitvindingen die echt per toeval zijn ontdekt",
+  "pt-BR": "5 invenções descobertas totalmente por acaso",
+  "sr": "5 izuma koji su stvarno otkriveni slučajno"
+ },
+ "legendes": {
+  "en": "#history #science #inventions #smarttok",
+  "tr": "#tarih #bilim #icatlar #bilgi",
+  "sv": "#historia #vetenskap #uppfinningar #kunskap",
+  "de": "#geschichte #wissenschaft #erfindungen #wissen",
+  "hu": "#történelem #tudomány #találmányok #érdekességek",
+  "it": "#storia #scienza #invenzioni #curiosità",
+  "nl": "#geschiedenis #wetenschap #uitvindingen #weetjes",
+  "pt-BR": "#história #ciência #invenções #curiosidades",
+  "sr": "#istorija #nauka #izumi #zanimljivosti"
+ },
+ "musique": {
+  "titre": "original sound - LanguFilms",
+  "url": "https://www.tiktok.com/music/original-sound-7291278974100622112"
+ },
+ "notes": "Full test (accroche neuve) au format de ses listes à cerveau en IRM. Faits : Fleming, septembre 1928 ; Röntgen, 8/11/1895, radiographie de la main de sa femme le 22/12/1895 ; de Mestral 1941, brevet 1955 ; Percy Spencer 1945, brevet déposé en 1945 ; Fahlberg et la saccharine, 1879. Images Seedream et objet de la banque. En, tr, sv ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 inventions genuinely discovered by accident",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(all true)"
+   },
+   "tr": {
+    "titre": "tamamen kazara bulunan 5 icat",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(hepsi gerçek)"
+   },
+   "sv": {
+    "titre": "5 uppfinningar som faktiskt upptäcktes av en slump",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(allt är sant)"
+   },
+   "de": {
+    "titre": "5 erfindungen, die wirklich zufällig entdeckt wurden",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(alles wahr)"
+   },
+   "hu": {
+    "titre": "5 találmány, amit tényleg véletlenül fedeztek fel",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(mind igaz)"
+   },
+   "it": {
+    "titre": "5 invenzioni scoperte davvero per caso",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(tutto vero)"
+   },
+   "nl": {
+    "titre": "5 uitvindingen die echt per toeval zijn ontdekt",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(allemaal waar)"
+   },
+   "pt-BR": {
+    "titre": "5 invenções descobertas totalmente por acaso",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(tudo verdade)"
+   },
+   "sr": {
+    "titre": "5 izuma koji su stvarno otkriveni slučajno",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(sve je istina)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Penicillin",
+    "texte": "in 1928 alexander fleming came back from holiday to find that mould had killed the bacteria in one of his dishes. that mould became penicillin",
+    "image": "images/boite-petri.jpg"
+   },
+   "tr": {
+    "titre": "Penisilin",
+    "texte": "1928'de alexander fleming tatilden döndüğünde kaplarından birinde küfün bakterileri öldürdüğünü gördü. o küf penisilin oldu",
+    "image": "images/boite-petri.jpg"
+   },
+   "sv": {
+    "titre": "Penicillin",
+    "texte": "1928 kom alexander fleming hem från semestern och såg att mögel hade dödat bakterierna i en av hans skålar. det möglet blev penicillin",
+    "image": "images/boite-petri.jpg"
+   },
+   "de": {
+    "titre": "Penicillin",
+    "texte": "1928 kam alexander fleming aus dem urlaub zurück und sah, dass schimmel die bakterien in einer seiner schalen getötet hatte. aus diesem schimmel wurde penicillin",
+    "image": "images/boite-petri.jpg"
+   },
+   "hu": {
+    "titre": "Penicillin",
+    "texte": "1928-ban alexander fleming hazatért a szabadságról, és látta, hogy az egyik csészéjében a penész elpusztította a baktériumokat. abból a penészből lett a penicillin",
+    "image": "images/boite-petri.jpg"
+   },
+   "it": {
+    "titre": "La penicillina",
+    "texte": "nel 1928 alexander fleming tornò dalle vacanze e scoprì che una muffa aveva ucciso i batteri in una delle sue piastre. quella muffa diventò la penicillina",
+    "image": "images/boite-petri.jpg"
+   },
+   "nl": {
+    "titre": "Penicilline",
+    "texte": "in 1928 kwam alexander fleming terug van vakantie en zag dat schimmel de bacteriën in een van zijn schaaltjes had gedood. die schimmel werd penicilline",
+    "image": "images/boite-petri.jpg"
+   },
+   "pt-BR": {
+    "titre": "A penicilina",
+    "texte": "em 1928, alexander fleming voltou das férias e viu que um mofo tinha matado as bactérias de uma das suas placas. esse mofo virou a penicilina",
+    "image": "images/boite-petri.jpg"
+   },
+   "sr": {
+    "titre": "Penicilin",
+    "texte": "1928. alexander fleming se vratio s odmora i video da je buđ ubila bakterije u jednoj od njegovih posuda. od te buđi nastao je penicilin",
+    "image": "images/boite-petri.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "X-rays",
+    "texte": "in 1895 wilhelm röntgen noticed a screen glowing across his lab while testing a cathode tube. weeks later he x-rayed his wife's hand",
+    "image": "images/radiographie.jpg"
+   },
+   "tr": {
+    "titre": "Röntgen ışınları",
+    "texte": "1895'te wilhelm röntgen bir katot tüpünü denerken laboratuvarın öbür ucundaki bir ekranın parladığını fark etti. haftalar sonra karısının elinin röntgenini çekti",
+    "image": "images/radiographie.jpg"
+   },
+   "sv": {
+    "titre": "Röntgenstrålar",
+    "texte": "1895 märkte wilhelm röntgen att en skärm lyste på andra sidan labbet medan han testade ett katodrör. veckor senare röntgade han sin frus hand",
+    "image": "images/radiographie.jpg"
+   },
+   "de": {
+    "titre": "Röntgenstrahlen",
+    "texte": "1895 bemerkte wilhelm röntgen beim testen einer kathodenröhre einen leuchtenden schirm am anderen ende seines labors. wochen später röntgte er die hand seiner frau",
+    "image": "images/radiographie.jpg"
+   },
+   "hu": {
+    "titre": "Röntgensugarak",
+    "texte": "1895-ben wilhelm röntgen egy katódcső tesztelése közben észrevette, hogy a labor másik végében világít egy ernyő. hetekkel később megröntgenezte a felesége kezét",
+    "image": "images/radiographie.jpg"
+   },
+   "it": {
+    "titre": "I raggi X",
+    "texte": "nel 1895 wilhelm röntgen, mentre provava un tubo catodico, notò uno schermo che si illuminava dall'altra parte del laboratorio. settimane dopo fece una radiografia alla mano di sua moglie",
+    "image": "images/radiographie.jpg"
+   },
+   "nl": {
+    "titre": "Röntgenstraling",
+    "texte": "in 1895 merkte wilhelm röntgen tijdens het testen van een kathodebuis dat een scherm aan de andere kant van zijn lab oplichtte. weken later maakte hij een röntgenfoto van de hand van zijn vrouw",
+    "image": "images/radiographie.jpg"
+   },
+   "pt-BR": {
+    "titre": "O raio X",
+    "texte": "em 1895, wilhelm röntgen testava um tubo de raios catódicos quando viu uma tela brilhar do outro lado do laboratório. semanas depois, fez um raio x da mão da esposa",
+    "image": "images/radiographie.jpg"
+   },
+   "sr": {
+    "titre": "Rendgenski zraci",
+    "texte": "1895. wilhelm röntgen je, dok je testirao katodnu cev, primetio da svetli ekran na drugom kraju laboratorije. nekoliko nedelja kasnije snimio je ruku svoje žene",
+    "image": "images/radiographie.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes a day, a lesson written by an actual professor, then a quiz. the history of science is full of stories like these",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "günde 10 dakika, gerçek bir profesörün yazdığı bir ders, sonra bir quiz. bilim tarihi böyle hikâyelerle dolu",
+    "telephone": "cours"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "10 minuter om dagen, en lektion skriven av en riktig professor, sen ett quiz. vetenskapshistorien är full av sånt här",
+    "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "10 minuten am tag, eine lektion von einem echten professor, dann ein quiz. die wissenschaftsgeschichte ist voll von solchen geschichten",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "napi 10 perc, egy igazi professzor által írt lecke, aztán egy kvíz. a tudománytörténet tele van ilyen sztorikkal",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti al giorno, una lezione scritta da un vero professore, poi un quiz. la storia della scienza è piena di storie così",
+    "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "10 minuten per dag, een les geschreven door een echte professor, daarna een quiz. de geschiedenis van de wetenschap zit vol met dit soort verhalen",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "10 minutos por dia, uma lição escrita por um professor de verdade, e depois um quiz. a história da ciência é cheia de histórias assim",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. istorija nauke je puna ovakvih priča",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Velcro",
+    "texte": "in 1941 george de mestral came back from a walk with burrs stuck to his dog. under a microscope he saw tiny hooks. velcro was patented in 1955",
+    "image": "images/bardane.jpg"
+   },
+   "tr": {
+    "titre": "Cırt cırt",
+    "texte": "1941'de george de mestral bir yürüyüşten köpeğine yapışmış pıtraklarla döndü. mikroskopta minik kancalar gördü. cırt cırt 1955'te patentlendi",
+    "image": "images/bardane.jpg"
+   },
+   "sv": {
+    "titre": "Kardborreband",
+    "texte": "1941 kom george de mestral hem från en promenad med kardborrar fast i hundens päls. i mikroskop såg han små hullingar. kardborrebandet patenterades 1955",
+    "image": "images/bardane.jpg"
+   },
+   "de": {
+    "titre": "Klettverschluss",
+    "texte": "1941 kam george de mestral von einem spaziergang zurück, an seinem hund hingen kletten. unter dem mikroskop sah er winzige haken. 1955 wurde der klettverschluss patentiert",
+    "image": "images/bardane.jpg"
+   },
+   "hu": {
+    "titre": "Tépőzár",
+    "texte": "1941-ben george de mestral egy séta után bogáncsokkal a kutyáján ért haza. mikroszkóp alatt apró horgokat látott. a tépőzárat 1955-ben szabadalmaztatták",
+    "image": "images/bardane.jpg"
+   },
+   "it": {
+    "titre": "Il velcro",
+    "texte": "nel 1941 george de mestral tornò da una passeggiata con dei semi di bardana attaccati al cane. al microscopio vide minuscoli uncini. il velcro fu brevettato nel 1955",
+    "image": "images/bardane.jpg"
+   },
+   "nl": {
+    "titre": "Klittenband",
+    "texte": "in 1941 kwam george de mestral terug van een wandeling met klitten in de vacht van zijn hond. onder een microscoop zag hij piepkleine haakjes. klittenband werd in 1955 gepatenteerd",
+    "image": "images/bardane.jpg"
+   },
+   "pt-BR": {
+    "titre": "O velcro",
+    "texte": "em 1941, george de mestral voltou de um passeio com carrapichos grudados no cachorro. no microscópio, viu ganchinhos minúsculos. o velcro foi patenteado em 1955",
+    "image": "images/bardane.jpg"
+   },
+   "sr": {
+    "titre": "Čičak traka",
+    "texte": "1941. george de mestral se vratio iz šetnje sa čičkovima zalepljenim za psa. pod mikroskopom je video sićušne kukice. čičak traka je patentirana 1955.",
+    "image": "images/bardane.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The microwave oven",
+    "texte": "in 1945 percy spencer was working on radar equipment and noticed a chocolate bar melting in his pocket. a patent was filed that same year",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "tr": {
+    "titre": "Mikrodalga fırın",
+    "texte": "1945'te percy spencer radar ekipmanı üzerinde çalışırken cebindeki çikolatanın eridiğini fark etti. aynı yıl patent başvurusu yapıldı",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "sv": {
+    "titre": "Mikrovågsugnen",
+    "texte": "1945 jobbade percy spencer med radarutrustning och märkte att en chokladkaka smälte i hans ficka. samma år lämnades en patentansökan in",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "de": {
+    "titre": "Die mikrowelle",
+    "texte": "1945 arbeitete percy spencer an radargeräten und merkte, dass ein schokoriegel in seiner tasche schmolz. im selben jahr wurde ein patent angemeldet",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "hu": {
+    "titre": "A mikrohullámú sütő",
+    "texte": "1945-ben percy spencer radarberendezéseken dolgozott, és észrevette, hogy elolvadt a zsebében egy csokoládé. még abban az évben beadták a szabadalmat",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "it": {
+    "titre": "Il microonde",
+    "texte": "nel 1945 percy spencer lavorava a dei radar e si accorse che una barretta di cioccolato gli si era sciolta in tasca. lo stesso anno fu depositato un brevetto",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "nl": {
+    "titre": "De magnetron",
+    "texte": "in 1945 werkte percy spencer aan radarapparatuur en merkte dat een chocoladereep in zijn zak smolt. datzelfde jaar werd er octrooi aangevraagd",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "pt-BR": {
+    "titre": "O micro-ondas",
+    "texte": "em 1945, percy spencer trabalhava com radares e percebeu que uma barra de chocolate tinha derretido no bolso. no mesmo ano, pediram a patente",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "sr": {
+    "titre": "Mikrotalasna",
+    "texte": "1945. percy spencer je radio na radarima i primetio da mu se u džepu otopila čokoladica. iste godine podneta je prijava za patent",
+    "image": "images/chocolat-fondu.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Saccharin",
+    "texte": "in 1879 constantin fahlberg forgot to wash his hands after a day in the lab, and noticed his bread tasted sweet",
+    "image": "images/objets/pain.png"
+   },
+   "tr": {
+    "titre": "Sakarin",
+    "texte": "1879'da constantin fahlberg laboratuvarda geçen bir günün ardından ellerini yıkamayı unuttu ve ekmeğinin tatlı olduğunu fark etti",
+    "image": "images/objets/pain.png"
+   },
+   "sv": {
+    "titre": "Sackarin",
+    "texte": "1879 glömde constantin fahlberg att tvätta händerna efter en dag i labbet och märkte att brödet smakade sött",
+    "image": "images/objets/pain.png"
+   },
+   "de": {
+    "titre": "Saccharin",
+    "texte": "1879 vergaß constantin fahlberg nach einem tag im labor, sich die hände zu waschen, und merkte, dass sein brot süß schmeckte",
+    "image": "images/objets/pain.png"
+   },
+   "hu": {
+    "titre": "Szacharin",
+    "texte": "1879-ben constantin fahlberg egy laborban töltött nap után elfelejtett kezet mosni, és észrevette, hogy édes a kenyere",
+    "image": "images/objets/pain.png"
+   },
+   "it": {
+    "titre": "La saccarina",
+    "texte": "nel 1879 constantin fahlberg dimenticò di lavarsi le mani dopo una giornata in laboratorio e si accorse che il suo pane era dolce",
+    "image": "images/objets/pain.png"
+   },
+   "nl": {
+    "titre": "Sacharine",
+    "texte": "in 1879 vergat constantin fahlberg na een dag in het lab zijn handen te wassen en merkte dat zijn brood zoet smaakte",
+    "image": "images/objets/pain.png"
+   },
+   "pt-BR": {
+    "titre": "A sacarina",
+    "texte": "em 1879, constantin fahlberg esqueceu de lavar as mãos depois de um dia no laboratório e percebeu que o pão estava doce",
+    "image": "images/objets/pain.png"
+   },
+   "sr": {
+    "titre": "Saharin",
+    "texte": "1879. constantin fahlberg je posle dana u laboratoriji zaboravio da opere ruke i primetio da mu je hleb sladak",
+    "image": "images/objets/pain.png"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

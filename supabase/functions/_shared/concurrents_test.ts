@@ -1,10 +1,15 @@
 import { assertEquals, assertStrictEquals } from "jsr:@std/assert@1";
 
+import { CATALOGUE_APPLICATIONS } from "./catalogue_applications.ts";
 import {
   citeConcurrent,
   MOTIF_CONCURRENT,
+  MOTIF_CONCURRENT_ARTURA,
+  MOTIF_CONCURRENT_ATALA,
+  MOTIF_CONCURRENT_CALYRA,
   MOTIF_CONCURRENT_MICABO,
   MOTIF_CONCURRENT_UNSWIPE,
+  MOTIFS_PAR_APPLICATION,
   motifConcurrentApplication,
   positionConcurrent,
   retirerConcurrent,
@@ -335,4 +340,187 @@ Deno.test("citeConcurrent : Noctua (slide promo de @smarterhabitsdaily), pour to
   assertEquals(citeConcurrent("I use Noctua — quick insights", MOTIF_CONCURRENT_UNSWIPE), true);
   assertEquals(citeConcurrent("I use Noctua — quick insights", MOTIF_CONCURRENT_MICABO), true);
   assertEquals(citeConcurrent("a nocturnal routine"), false);
+});
+
+// ---------------------------------------------------------------------------
+// Atala : applis de plans de course (liste du 19/11, avant tout stock)
+// ---------------------------------------------------------------------------
+
+const ATALA = motifConcurrentApplication("atala");
+
+Deno.test("catalogue : chaque application hors Sophia a son motif de concurrents", () => {
+  for (const app of CATALOGUE_APPLICATIONS) {
+    if (app.slug === "sophia") continue;
+    assertEquals(app.slug in MOTIFS_PAR_APPLICATION, true, `${app.slug} : motif à écrire dans concurrents.ts`);
+    // Les concurrents de Sophia le sont de toutes les applications.
+    assertEquals(citeConcurrent("the vent now app", motifConcurrentApplication(app.slug)), true, app.slug);
+  }
+  assertStrictEquals(motifConcurrentApplication("sophia"), MOTIF_CONCURRENT);
+});
+
+Deno.test("atala : les applis de plans de course sont reconnues", () => {
+  assertStrictEquals(motifConcurrentApplication(" Atala "), MOTIF_CONCURRENT_ATALA);
+  for (const texte of [
+    "my training plan is from Runna",
+    "5. download runna and pick a plan",
+    "l'appli Runna m'a fait passer de 5 à 10 km",
+    "i started with the nike run club app",
+    "NRC guided runs saved me",
+    "couch to 5k changed everything",
+    "week 3 of couch 2 5k",
+    "c25k, then a 10k plan",
+    "RunKeeper",
+    "the adidas running app",
+    "mein plan kommt von Runtastic",
+    "mon plan vient de Campus Coach",
+    "Kiprun Pacer pour préparer mon semi",
+    "garmin coach plans are free",
+    "none to run is perfect for beginners",
+    "TrainingPeaks",
+    "zombies, run!",
+  ]) {
+    assertEquals(citeConcurrent(texte, ATALA), true, texte);
+  }
+});
+
+Deno.test("atala : pas de faux positif sur les chaussures, la montre ni les mots courants", () => {
+  for (const texte of [
+    "my nike running shoes",
+    "adidas running shorts",
+    "upload it on strava",
+    "my garmin says 5:30/km",
+    "run smart, not hard",
+    "your training peaks at week 10",
+    "a runner's high",
+    "i run with my dad every sunday",
+    "the Atala app",
+    "l'appli Atala",
+    "die Atala-App",
+  ]) {
+    assertEquals(citeConcurrent(texte, ATALA), false, texte);
+  }
+  // Motif Sophia par défaut : Runna n'y est pas, comportement d'avant.
+  assertEquals(citeConcurrent("my training plan is from Runna"), false);
+});
+
+Deno.test("atala : position imposée et nettoyage avec le motif de l'application", () => {
+  const slides = [
+    { position: 1, texte_overlay: "things that made me love running" },
+    { position: 2, texte_overlay: "1. slow down. most of your runs should feel easy." },
+    { position: 3, texte_overlay: "2. follow a plan\n\nmy training plan is from Runna." },
+    { position: 4, texte_overlay: "3. sleep 8h. (thanks runna for the rest days)" },
+  ];
+  assertEquals(positionConcurrent(slides, ATALA), 3);
+  assertEquals(positionConcurrent(slides), undefined);
+  const r = sansConcurrent(slides, ATALA);
+  assertEquals(r.modifie, true);
+  assertEquals(r.slides[3].texte_overlay, "3. sleep 8h.");
+  for (const s of r.slides) assertEquals(citeConcurrent(s.texte_overlay, ATALA), false);
+});
+
+// ---------------------------------------------------------------------------
+// Artura : applis d'art (liste du 23/11, avant tout stock)
+// ---------------------------------------------------------------------------
+
+const ARTURA = motifConcurrentApplication("artura");
+
+Deno.test("artura : les applis d'art sont reconnues", () => {
+  assertStrictEquals(motifConcurrentApplication(" Artura "), MOTIF_CONCURRENT_ARTURA);
+  for (const texte of [
+    "i learned it on DailyArt",
+    "the daily art app sends one painting a day",
+    "Smartify tells you the story of every painting",
+    "google arts & culture has a zoom on every brushstroke",
+    "l'appli Google Arts et Culture",
+    "the artsy app",
+    "artsy.net",
+    "l'app Artsy",
+    "magnus app tells you the price",
+    "artivive",
+    "the vent now app",
+  ]) {
+    assertEquals(citeConcurrent(texte, ARTURA), true, texte);
+  }
+});
+
+Deno.test("artura : pas de faux positif sur les mots courants ni les musées", () => {
+  for (const texte of [
+    "my daily art habit",
+    "an artsy girl's morning",
+    "artsy and cozy",
+    "magnus carlsen",
+    "google the painting's name",
+    "go to the Louvre on a wednesday night",
+    "the Artura app",
+    "l'appli Artura",
+  ]) {
+    assertEquals(citeConcurrent(texte, ARTURA), false, texte);
+  }
+  assertEquals(citeConcurrent("i learned it on DailyArt"), false);
+});
+
+// ---------------------------------------------------------------------------
+// Calyra : compteurs de calories (liste du 29/11, avant tout stock)
+// ---------------------------------------------------------------------------
+
+const CALYRA = motifConcurrentApplication("calyra");
+
+Deno.test("calyra : les compteurs de calories sont reconnus", () => {
+  assertStrictEquals(motifConcurrentApplication(" Calyra "), MOTIF_CONCURRENT_CALYRA);
+  for (const texte of [
+    "i track everything on cal ai",
+    "the CalAI app scans my plate",
+    "log it in MyFitnessPal",
+    "my fitness pal says 1800",
+    "i log my meals in MFP",
+    "Yazio App",
+    "the lose it app",
+    "Lose It! counts for me",
+    "lifesum",
+    "j'utilise Foodvisor",
+    "cronometer shows my iron",
+    "fatsecret",
+    "MacroFactor",
+    "noom",
+    "weight watchers points",
+    "the WW app",
+    "snapcalorie",
+    "bitepal",
+    "carb manager",
+    "i personally use \"Buffro\" app",
+    "just tell buffro app your goal",
+    "(uso l'app Ora-Calorie per tutto)",
+    "io uso l'app ora-calories",
+    "app : ora calorie",
+    "usé la app Ora-Calorías para apoyarme",
+    "con la app ora-calorias)",
+    "(j'utilise l'appli Micron)",
+    "moi je scanne avec l’appli micron...",
+    "yo uso la app de nutrikado, me dice exactamente",
+    "l'appli c'est \"countr ia\"",
+    "j’utilise l’app countr",
+    "the vent now app",
+  ]) {
+    assertEquals(citeConcurrent(texte, CALYRA), true, texte);
+  }
+});
+
+Deno.test("calyra : pas de faux positif sur les mots courants ni les outils", () => {
+  for (const texte of [
+    "i want to lose it for good",
+    "don't lose it, keep going",
+    "200 cal a day less",
+    "micronutriments : fer, magnésium",
+    "20+ micronutrients",
+    "in my country we eat late",
+    "my fitness journey",
+    "scan it with Yuka",
+    "apple health counts my steps",
+    "cronómetro de 20 minutos",
+    "the Calyra app",
+    "l'appli Calyra",
+  ]) {
+    assertEquals(citeConcurrent(texte, CALYRA), false, texte);
+  }
+  assertEquals(citeConcurrent("log it in MyFitnessPal"), false);
 });

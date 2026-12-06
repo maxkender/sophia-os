@@ -1,0 +1,539 @@
+{
+ "id": "aw-019",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7698680855316745505",
+  "vues": 12300,
+  "publie_le": "2026-10-20",
+  "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
+ },
+ "titre": {
+  "en": "6 wellness habits that boost your mood in just one week",
+  "fr": "6 habitudes wellness qui boostent ton humeur en une semaine",
+  "de": "6 wellness-habits, die in nur einer woche deine laune heben",
+  "it": "6 abitudini wellness che ti tirano su l'umore in una settimana",
+  "hu": "6 wellness szokás, ami már egy hét alatt feldobja a hangulatod",
+  "ro": "6 obiceiuri wellness care îți ridică moralul într-o săptămână",
+  "el": "6 wellness συνήθειες που φτιάχνουν τη διάθεση σε μια βδομάδα"
+ },
+ "legendes": {
+  "en": "tiny things, better days 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood",
+  "fr": "petits riens, meilleurs jours 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood",
+  "de": "kleine dinge, bessere tage 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood",
+  "it": "piccole cose, giorni migliori 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood",
+  "hu": "apró dolgok, jobb napok 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood",
+  "ro": "lucruri mici, zile mai bune 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood",
+  "el": "μικρά πράγματα, καλύτερες μέρες 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (jauge : 1, boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (12,3 k ; 167,9 k pour son post le plus vu), sujet : l'humeur. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : 10 minutes à caresser chats et chiens et cortisol plus bas chez des étudiants (Pendry et Vandagriff, AERA Open 2019) ; activité physique régulière et meilleure humeur (lien établi par de nombreuses études, sans chiffre). Photos : banque de l'OS (les photos de séries et de célébrités écartées) ; Atala : f4e2cafc (allée de parc, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V5, photo de repas repas-19.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/hu-couv-a.jpg": "4a4c6ecb-e8b7-4256-9b93-a2065b0bc6ba",
+  "images/banque/hu-couv-b.jpg": "02d539e6-aea8-4097-a5ba-91e9a900dd07",
+  "images/banque/hu-balade.jpg": "081c7bb9-16dc-4d4d-93e4-10f3e4015d9d",
+  "images/banque/hu-chat.jpg": "59c99f68-8e13-4905-b7e5-01bc257623ab",
+  "images/banque/hu-lys.jpg": "20298198-f19c-4491-971d-efd175e053f9",
+  "images/banque/hu-lune.jpg": "1d3ea3ca-ae1c-45fd-9437-4f6ab7b2b78f",
+  "images/banque/hu-coin.jpg": "08adffa7-cbf3-4941-8e15-344a99c89df4",
+  "images/banque/repas-19.jpg": "ce6e4dd3-5396-45ec-89ea-b138668b8122"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/hu-couv-a.jpg",
+    "images/banque/hu-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that boost your mood in just one week",
+    "note": "(backed by science)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness qui boostent ton humeur en une semaine",
+    "note": "(validées par la science)"
+   },
+   "de": {
+    "titre": "6 wellness-habits, die in nur einer woche deine laune heben",
+    "note": "(laut wissenschaft)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness che ti tirano su l'umore in una settimana",
+    "note": "(lo dice la scienza)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, ami már egy hét alatt feldobja a hangulatod",
+    "note": "(a tudomány szerint)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness care îți ridică moralul într-o săptămână",
+    "note": "(dovedite științific)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες που φτιάχνουν τη διάθεση σε μια βδομάδα",
+    "note": "(το λέει η επιστήμη)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-balade.jpg",
+   "en": {
+    "titre": "walk somewhere _pretty_",
+    "intro": "not the fastest way, _the prettiest one_",
+    "paragraphes": [
+     "blossoms, a park, a street you love. your mood _follows your eyes_",
+     "5 extra minutes, _every day_"
+    ],
+    "chute": "choose _the pretty route_"
+   },
+   "fr": {
+    "titre": "marche _là où c'est joli_",
+    "intro": "pas le chemin le plus rapide, _le plus joli_",
+    "paragraphes": [
+     "des fleurs, un parc, une rue que t'aimes. ton humeur _suit tes yeux_",
+     "5 minutes de plus, _chaque jour_"
+    ],
+    "chute": "prends _la jolie route_"
+   },
+   "de": {
+    "titre": "spazier _wo's schön ist_",
+    "intro": "nicht der schnellste weg, _der schönste_",
+    "paragraphes": [
+     "blüten, ein park, deine lieblingsstraße. deine laune _folgt deinen augen_",
+     "5 minuten extra, _jeden tag_"
+    ],
+    "chute": "nimm _den schönen weg_"
+   },
+   "it": {
+    "titre": "cammina _in posti belli_",
+    "intro": "non la strada più veloce, _la più bella_",
+    "paragraphes": [
+     "fiori, un parco, una via che ami. il tuo umore _segue i tuoi occhi_",
+     "5 minuti in più, _ogni giorno_"
+    ],
+    "chute": "scegli _la strada bella_"
+   },
+   "hu": {
+    "titre": "sétálj _szép helyen_",
+    "intro": "nem a leggyorsabb úton, _a legszebben_",
+    "paragraphes": [
+     "virágzó fák, park, kedvenc utcád. a hangulatod _követi a szemed_",
+     "plusz 5 perc, _minden nap_"
+    ],
+    "chute": "válaszd _a szép utat_"
+   },
+   "ro": {
+    "titre": "mergi _pe unde e frumos_",
+    "intro": "nu drumul cel mai rapid, _cel mai frumos_",
+    "paragraphes": [
+     "flori, un parc, o stradă pe care o iubești. starea ta _urmează ochii_",
+     "încă 5 minute, _în fiecare zi_"
+    ],
+    "chute": "alege _drumul frumos_"
+   },
+   "el": {
+    "titre": "περπάτα _κάπου όμορφα_",
+    "intro": "όχι τον πιο γρήγορο δρόμο, _τον πιο όμορφο_",
+    "paragraphes": [
+     "λουλούδια, ένα πάρκο, ο δρόμος που αγαπάς. η διάθεση _ακολουθεί τα μάτια_",
+     "5 λεπτά παραπάνω, _κάθε μέρα_"
+    ],
+    "chute": "διάλεξε _τον όμορφο δρόμο_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-chat.jpg",
+   "en": {
+    "titre": "cuddle your pet, _on purpose_",
+    "intro": "no pet? _borrow a friend's_",
+    "paragraphes": [
+     "in a study, students who spent 10 minutes petting cats and dogs had _lower stress hormone levels_",
+     "phone down, _just them_"
+    ],
+    "chute": "the best therapy _purrs_"
+   },
+   "fr": {
+    "titre": "câline ton animal, _exprès_",
+    "intro": "pas d'animal ? _emprunte-en un_",
+    "paragraphes": [
+     "dans une étude, des étudiants qui ont caressé chats et chiens 10 minutes avaient _moins d'hormones du stress_",
+     "tél posé, _juste eux_"
+    ],
+    "chute": "le meilleur psy _ronronne_"
+   },
+   "de": {
+    "titre": "kuschel dein tier, _ganz bewusst_",
+    "intro": "kein tier? _frag eine freundin_",
+    "paragraphes": [
+     "in einer studie hatten studierende nach 10 minuten katzen- und hundestreicheln _weniger stresshormone_",
+     "handy weg, _nur ihr_"
+    ],
+    "chute": "beste therapie? _schnurrt_"
+   },
+   "it": {
+    "titre": "coccola il tuo animale, _apposta_",
+    "intro": "zero pet? _quello di un'amica_",
+    "paragraphes": [
+     "in uno studio, studenti che hanno accarezzato gatti e cani per 10 minuti avevano _meno ormoni dello stress_",
+     "telefono giù, _solo loro_"
+    ],
+    "chute": "la terapia _fa le fusa_"
+   },
+   "hu": {
+    "titre": "simizd a kedvenced, _szándékosan_",
+    "intro": "nincs állatod? _jó a barátnődé_",
+    "paragraphes": [
+     "egy kutatásban a diákoknál, akik 10 percig simogattak cicákat és kutyákat, _alacsonyabb volt a stresszhormon_",
+     "telefon le, _csak ők_"
+    ],
+    "chute": "legjobb terápia? _dorombol_"
+   },
+   "ro": {
+    "titre": "alintă-ți animalul, _dinadins_",
+    "intro": "n-ai animal? _al unei prietene_",
+    "paragraphes": [
+     "într-un studiu, studenții care au mângâiat pisici și câini 10 minute aveau _mai puțini hormoni de stres_",
+     "telefonul jos, _doar ei_"
+    ],
+    "chute": "terapia ideală _toarce_"
+   },
+   "el": {
+    "titre": "χάιδεψε το ζωάκι σου, _επίτηδες_",
+    "intro": "χωρίς ζωάκι; _της φίλης σου_",
+    "paragraphes": [
+     "σε μια έρευνα, φοιτητές που χάιδεψαν γάτες και σκύλους 10 λεπτά είχαν _χαμηλότερα επίπεδα ορμόνης στρες_",
+     "κινητό κάτω, _μόνο αυτά_"
+    ],
+    "chute": "η θεραπεία _γουργουρίζει_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-lys.jpg",
+   "en": {
+    "titre": "flowers _in every room_",
+    "intro": "even the bathroom. _especially the bathroom_",
+    "paragraphes": [
+     "one stem in a glass makes a room feel _cared for_",
+     "the cheapest bunch, _split everywhere_"
+    ],
+    "chute": "little beauty, _everywhere_"
+   },
+   "fr": {
+    "titre": "fleurs _dans chaque pièce_",
+    "intro": "même la salle de bain. _surtout la salle de bain_",
+    "paragraphes": [
+     "une tige dans un verre, la pièce a l'air _choyée_",
+     "le bouquet le moins cher, _réparti partout_"
+    ],
+    "chute": "un peu de beauté, _partout_"
+   },
+   "de": {
+    "titre": "blumen _in jedem raum_",
+    "intro": "auch im bad. _gerade im bad_",
+    "paragraphes": [
+     "ein stiel im glas, und der raum wirkt _umsorgt_",
+     "der billigste strauß, _überall verteilt_"
+    ],
+    "chute": "kleine schönheit, _überall_"
+   },
+   "it": {
+    "titre": "fiori _in ogni stanza_",
+    "intro": "anche in bagno. _soprattutto in bagno_",
+    "paragraphes": [
+     "uno stelo in un bicchiere e la stanza sembra _coccolata_",
+     "il mazzo più economico, _sparso ovunque_"
+    ],
+    "chute": "un po' di bellezza, _ovunque_"
+   },
+   "hu": {
+    "titre": "virág _minden szobába_",
+    "intro": "még a fürdőbe is. _főleg a fürdőbe_",
+    "paragraphes": [
+     "egy szál egy pohárban, és a szoba _törődést sugároz_",
+     "a legolcsóbb csokor, _szétosztva mindenhol_"
+    ],
+    "chute": "kis szépség, _mindenhol_"
+   },
+   "ro": {
+    "titre": "flori _în fiecare cameră_",
+    "intro": "chiar și în baie. _mai ales în baie_",
+    "paragraphes": [
+     "o floare într-un pahar face camera să pară _îngrijită_",
+     "cel mai ieftin buchet, _împărțit prin casă_"
+    ],
+    "chute": "puțină frumusețe, _peste tot_"
+   },
+   "el": {
+    "titre": "λουλούδια _σε κάθε χώρο_",
+    "intro": "και στο μπάνιο. _ειδικά στο μπάνιο_",
+    "paragraphes": [
+     "ένα κλωνάρι σε ποτήρι, ο χώρος δείχνει _φροντισμένος_",
+     "το πιο φτηνό μπουκέτο, _μοιρασμένο παντού_"
+    ],
+    "chute": "λίγη ομορφιά, _παντού_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-19.jpg",
+   "en": {
+    "titre": "meal prep _on sunday_",
+    "intro": "a ready lunch is _the best gift_ for a busy week",
+    "paragraphes": [
+     "a few boxes in the fridge and you never end up _ordering junk_",
+     "my tip: i snap one box with the Calyra app, so i know _the macros_ of my whole week"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "meal prep _le dimanche_",
+    "intro": "un déj prêt, _le meilleur cadeau_ en semaine",
+    "paragraphes": [
+     "quelques boîtes au frigo, et fini de _commander de la malbouffe_",
+     "mon tip : je shoote une boîte avec l'appli Calyra et je connais _les macros_ de ma semaine"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "meal prep _am sonntag_",
+    "intro": "ein fertiger lunch ist _das beste geschenk_ der woche",
+    "paragraphes": [
+     "ein paar boxen im kühlschrank und du _bestellst nie wieder junkfood_",
+     "mein tipp: ich knipse eine box mit der Calyra-App und kenne _die makros_ meiner ganzen woche"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "meal prep _la domenica_",
+    "intro": "un pranzo pronto è _il regalo migliore_ in settimana",
+    "paragraphes": [
+     "qualche box in frigo e non finisci mai a _ordinare schifezze_",
+     "il mio consiglio: scatto un box con l'app Calyra e so _i macro_ di tutta la settimana"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "meal prep _vasárnap_",
+    "intro": "egy kész ebéd _a legjobb ajándék_ egy zsúfolt hétre",
+    "paragraphes": [
+     "pár doboz a hűtőben, és sosem _rendelsz gyorskaját_",
+     "a tippem: egy dobozt lefotózom a Calyra alkalmazással, így tudom az egész hetem _makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "meal prep _duminica_",
+    "intro": "un prânz gata e _cel mai bun cadou_ în săptămâni pline",
+    "paragraphes": [
+     "câteva cutii în frigider și nu mai ajungi să _comanzi junk food_",
+     "sfatul meu: pozez o cutie cu aplicația Calyra și știu _macronutrienții_ săptămânii"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "meal prep _την κυριακή_",
+    "intro": "ένα έτοιμο φαγητό, _το καλύτερο δώρο_ της βδομάδας",
+    "paragraphes": [
+     "λίγα δοχεία στο ψυγείο και δεν καταλήγεις ποτέ _να παραγγέλνεις junk_",
+     "το tip μου: φωτό σε ένα δοχείο με την εφαρμογή Calyra και ξέρω _τα macros_ όλης της βδομάδας"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-lune.jpg",
+   "en": {
+    "titre": "look at _the moon_",
+    "intro": "before bed, _just for a minute_",
+    "paragraphes": [
+     "step outside or open the window, and _look up_",
+     "no photo, _no story_. just look"
+    ],
+    "chute": "the sky _puts things in perspective_"
+   },
+   "fr": {
+    "titre": "regarde _la lune_",
+    "intro": "avant de dormir, _juste une minute_",
+    "paragraphes": [
+     "sors ou ouvre la fenêtre, et _lève les yeux_",
+     "zéro photo, _zéro story_. regarde"
+    ],
+    "chute": "le ciel _remet les choses à leur place_"
+   },
+   "de": {
+    "titre": "schau _den mond_ an",
+    "intro": "vorm schlafen, _nur eine minute_",
+    "paragraphes": [
+     "geh raus oder mach das fenster auf und _schau hoch_",
+     "kein foto, _keine story_. schau"
+    ],
+    "chute": "der himmel _rückt alles zurecht_"
+   },
+   "it": {
+    "titre": "guarda _la luna_",
+    "intro": "prima di dormire, _solo un minuto_",
+    "paragraphes": [
+     "esci o apri la finestra, e _guarda in alto_",
+     "zero foto, _zero storie_. guarda"
+    ],
+    "chute": "il cielo _rimette le cose in prospettiva_"
+   },
+   "hu": {
+    "titre": "nézd _a holdat_",
+    "intro": "lefekvés előtt, _csak egy percre_",
+    "paragraphes": [
+     "lépj ki, vagy nyisd ki az ablakot, és _nézz fel_",
+     "se fotó, _se story_. csak nézd"
+    ],
+    "chute": "az ég _helyre teszi a dolgokat_"
+   },
+   "ro": {
+    "titre": "uită-te _la lună_",
+    "intro": "înainte de culcare, _doar un minut_",
+    "paragraphes": [
+     "ieși afară sau deschide geamul și _privește în sus_",
+     "fără poză, _fără story_. privește"
+    ],
+    "chute": "cerul _pune lucrurile în perspectivă_"
+   },
+   "el": {
+    "titre": "κοίτα _το φεγγάρι_",
+    "intro": "πριν τον ύπνο, _για ένα λεπτό_",
+    "paragraphes": [
+     "βγες έξω ή άνοιξε το παράθυρο, και _κοίτα ψηλά_",
+     "ούτε φωτό, _ούτε story_. κοίτα"
+    ],
+    "chute": "ο ουρανός _τα βάζει όλα σε προοπτική_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-coin.jpg",
+   "en": {
+    "titre": "make _one corner_ pretty",
+    "intro": "not the whole house. _one corner_",
+    "paragraphes": [
+     "a window, a plant, a candle. a place that's _just nice to look at_",
+     "then sit there _with your coffee_"
+    ],
+    "chute": "small corner, _big mood_"
+   },
+   "fr": {
+    "titre": "rends _un coin_ joli",
+    "intro": "pas toute la maison. _un seul coin_",
+    "paragraphes": [
+     "une fenêtre, une plante, une bougie. un endroit _juste joli à regarder_",
+     "puis pose-toi là _avec ton café_"
+    ],
+    "chute": "petit coin, _gros mood_"
+   },
+   "de": {
+    "titre": "mach _eine ecke_ schön",
+    "intro": "nicht das ganze haus. _eine ecke_",
+    "paragraphes": [
+     "ein fenster, eine pflanze, eine kerze. ein ort, _einfach schön anzusehen_",
+     "dann sitz dort _mit deinem kaffee_"
+    ],
+    "chute": "kleine ecke, _große laune_"
+   },
+   "it": {
+    "titre": "rendi bello _un angolo_",
+    "intro": "non tutta la casa. _un angolo_",
+    "paragraphes": [
+     "una finestra, una pianta, una candela. un posto _bello da guardare e basta_",
+     "poi siediti lì _col tuo caffè_"
+    ],
+    "chute": "piccolo angolo, _gran mood_"
+   },
+   "hu": {
+    "titre": "tegyél szebbé _egy sarkot_",
+    "intro": "nem az egész lakást. _egy sarkot_",
+    "paragraphes": [
+     "egy ablak, egy növény, egy gyertya. egy hely, amit _jó csak úgy nézni_",
+     "aztán ülj oda _a kávéddal_"
+    ],
+    "chute": "kis sarok, _nagy hangulat_"
+   },
+   "ro": {
+    "titre": "fă _un colț_ frumos",
+    "intro": "nu toată casa. _un singur colț_",
+    "paragraphes": [
+     "o fereastră, o plantă, o lumânare. un loc _doar frumos de privit_",
+     "apoi stai acolo _cu cafeaua ta_"
+    ],
+    "chute": "colț mic, _mood mare_"
+   },
+   "el": {
+    "titre": "κάνε _μια γωνιά_ όμορφη",
+    "intro": "όχι όλο το σπίτι. _μία γωνιά_",
+    "paragraphes": [
+     "ένα παράθυρο, ένα φυτό, ένα κερί. ένα σημείο _απλώς όμορφο να το κοιτάς_",
+     "και κάτσε εκεί _με τον καφέ σου_"
+    ],
+    "chute": "μικρή γωνιά, _μεγάλο mood_"
+   }
+  }
+ ],
+ "calyra": "V5"
+}

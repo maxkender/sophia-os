@@ -1,0 +1,57 @@
+{
+  "source_id": "sg-o745",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "83b99ffc-a08a-40a4-bbea-5219c65499de",
+  "titre": "5 elegant words to make you sound well read #vocabulary #words #wellread #smartgirl #elegance",
+  "musique_titre": "i love this song",
+  "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+  "inspirations": [
+    "577cae13-0359-486e-ac83-6c2d0d347df6"
+  ],
+  "notes": "cta C. Déclinaison G2 de la ligne 3 de la boîte (parent 83b99ffc, langue source en) : accroche reformulée (« 5 elegant words to make you sound well read »), différente de sg-o708 ; mots neufs (ineffable, laconic, perspicacious, ebullient, ethereal). Sophia comme rituel (cta C). Angle de placement appliqué. CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "e85426a8",
+      "texte_overlay": "5 elegant words to make you\nsound well read",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "b9e039d0",
+      "texte_overlay": "ineffable\n\ntoo beautiful for words.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "de6e0829",
+      "texte_overlay": "laconic\n\nusing very few words.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "eba70e15",
+      "texte_overlay": "perspicacious\n\nquick to understand things.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "7d5560d2",
+      "texte_overlay": "ebullient\n\nfull of joyful energy.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "445de8dc",
+      "texte_overlay": "ethereal\n\ndelicate and light.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "1ca45a6f",
+      "texte_overlay": "one word a day instead of the morning\nscroll.",
+      "texte_sophia": "one word a day on an app like Sophia instead\nof the morning scroll.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+    }
+  ]
+}

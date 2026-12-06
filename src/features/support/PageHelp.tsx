@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
 import { useAuth } from "@/features/auth/AuthContext";
+import { useMonMellow } from "@/features/mellow/setup";
 
 import {
   actionPosteur,
@@ -59,7 +60,17 @@ export function PageHelp({ apercu }: { apercu?: ApercuHelp } = {}) {
     queryFn: () => (apercu ? (apercu.posterId ? lireDemandesDe(apercu.posterId) : Promise.resolve([])) : lireMesDemandes()),
     refetchInterval: apercu ? false : 30_000,
   });
-  const [probleme, setProbleme] = React.useState(false);
+  // 21/11 (Max) : « I have a problem with Ruul » (bloc Get paid) : le Help s'ouvre prérempli avec l'étape bloquée.
+  const ruulBloque = React.useMemo(() => etapeRuulDeLUrl(), []);
+  // 03/12 (Max) : « I have a problem with Mellow » (bloc Get paid Mellow) : pareil, avec l'étape Mellow bloquée.
+  const mellowBloque = React.useMemo(() => etapeMellowDeLUrl(), []);
+  const [probleme, setProbleme] = React.useState(Boolean(ruulBloque || mellowBloque));
+  // 03/12 : payé par Mellow : « Mellow account » à la place de « Ruul account » (le type Plateforme ne change pas).
+  const monMellow = useMonMellow(!apercu && !!userId);
+  const mellow = (!apercu && monMellow.data?.canal === "mellow") || apercu?.plateforme === "mellow";
+  const initialProbleme = mellowBloque
+    ? { categorie: "compte", texte: texteProblemeMellow(mellowBloque) }
+    : ruulBloque ? { categorie: "compte", texte: texteProblemeRuul(ruulBloque) } : undefined;
   const pf: Plateforme = apercu?.plateforme ?? plateforme.data ?? "upwork";
   const rafraichir = () => qc.invalidateQueries({ queryKey: cleDemandes });
   const liste = demandes.data ?? [];
@@ -70,7 +81,7 @@ export function PageHelp({ apercu }: { apercu?: ApercuHelp } = {}) {
       <PageHeader title={t(`${H}.titre`)} description={t(`${H}.description`)} />
       {demandes.error && <p className="text-sm text-destructive">{(demandes.error as Error).message}</p>}
       <Chat demandes={liste} onChange={rafraichir} onProbleme={() => setProbleme(true)} />
-      {probleme && <FormProbleme plateforme={pf} userId={userId} onFini={() => { setProbleme(false); void rafraichir(); }} />}
+      {probleme && <FormProbleme plateforme={pf} mellow={mellow} userId={userId} initial={initialProbleme} onFini={() => { setProbleme(false); void rafraichir(); }} />}
     </div>
     </ApercuContexte.Provider>
   );
@@ -190,11 +201,39 @@ function Bulle({ cote, texte, at }: { cote: "moi" | "eux"; texte: string; at?: s
   );
 }
 
-function FormProbleme({ plateforme, userId, onFini }: { plateforme: Plateforme; userId: string; onFini: () => void }) {
+/** 21/11 : l'étape Ruul bloquée, passée par le bloc « Get paid » (?ruul=inscrit|identite|banque). */
+function etapeRuulDeLUrl(): "inscrit" | "identite" | "banque" | null {
+  const v = new URLSearchParams(window.location.search).get("ruul");
+  return v === "inscrit" || v === "identite" || v === "banque" ? v : null;
+}
+
+const ETAPE_RUUL_TEXTE = { inscrit: "signing up on app.ruul.io", identite: "verifying my identity", banque: "adding my bank account" } as const;
+
+function texteProblemeRuul(e: keyof typeof ETAPE_RUUL_TEXTE): string {
+  return `I have a problem with Ruul, I'm stuck at: ${ETAPE_RUUL_TEXTE[e]}. `;
+}
+
+/** 03/12 : l'étape Mellow bloquée, passée par le bloc « Get paid » Mellow (?mellow=invitation|profil|carte). */
+function etapeMellowDeLUrl(): "invitation" | "profil" | "carte" | null {
+  const v = new URLSearchParams(window.location.search).get("mellow");
+  return v === "invitation" || v === "profil" || v === "carte" ? v : null;
+}
+
+const ETAPE_MELLOW_TEXTE = {
+  invitation: "creating my account from the Mellow invitation email",
+  profil: "completing my profile (tax number)",
+  carte: "adding my Visa or Mastercard",
+} as const;
+
+function texteProblemeMellow(e: keyof typeof ETAPE_MELLOW_TEXTE): string {
+  return `I have a problem with Mellow, I'm stuck at: ${ETAPE_MELLOW_TEXTE[e]}. `;
+}
+
+function FormProbleme({ plateforme, mellow = false, userId, onFini, initial }: { plateforme: Plateforme; mellow?: boolean; userId: string; onFini: () => void; initial?: { categorie: string; texte: string } }) {
   const { t } = useTranslation();
   const apercu = React.useContext(ApercuContexte);
-  const [categorie, setCategorie] = React.useState<string>("");
-  const [texte, setTexte] = React.useState("");
+  const [categorie, setCategorie] = React.useState<string>(initial?.categorie ?? "");
+  const [texte, setTexte] = React.useState(initial?.texte ?? "");
   const [fichier, setFichier] = React.useState<File | null>(null);
   const envoi = useMutation({
     mutationFn: async () => {
@@ -211,7 +250,7 @@ function FormProbleme({ plateforme, userId, onFini }: { plateforme: Plateforme; 
           <div className="flex flex-wrap gap-2">
             {CATEGORIES_PROBLEME.map((c) => (
               <Button key={c} size="sm" type="button" variant={categorie === c ? "default" : "outline"} onClick={() => setCategorie(c)} data-testid={`categorie-${c}`}>
-                {t(`${H}.categories.${cleCategorie(c, plateforme)}`)}
+                {t(`${H}.categories.${mellow && c === "compte" ? "compte_mellow" : cleCategorie(c, plateforme)}`)}
               </Button>
             ))}
           </div>

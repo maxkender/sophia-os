@@ -1,0 +1,604 @@
+{
+ "id": "mc-020",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Make People Open Up To You",
+  "fr": "Comment faire en sorte que les gens se confient à toi",
+  "pt-BR": "Como fazer as pessoas se abrirem com você",
+  "es-419": "Cómo hacer que la gente se abra contigo",
+  "pl": "Jak sprawić, żeby ludzie się przed tobą otwierali",
+  "cs": "Jak přimět lidi, aby se ti svěřovali",
+  "de": "So öffnen sich Menschen dir gegenüber",
+  "it": "Come far aprire le persone con te"
+ },
+ "legendes": {
+  "en": "People don't open up to good questions. They open up to safe people.\n\n#psychology #socialskills #communication #friendship #relationships",
+  "fr": "Les gens ne se confient pas aux bonnes questions. Ils se confient aux personnes sûres.\n\n#psychologie #socialskills #communication #amitie #relations",
+  "pt-BR": "As pessoas não se abrem pra boas perguntas. Elas se abrem pra pessoas seguras.\n\n#psicologia #habilidadessociais #comunicacao #amizade #relacionamentos",
+  "es-419": "La gente no se abre con buenas preguntas. Se abre con personas seguras.\n\n#psicologia #habilidadessociales #comunicacion #amistad #relaciones",
+  "pl": "Ludzie nie otwierają się przed dobrymi pytaniami. Otwierają się przed bezpiecznymi ludźmi.\n\n#psychologia #umiejetnoscispoleczne #komunikacja #przyjazn #relacje",
+  "cs": "Lidi se nesvěřují dobrým otázkám. Svěřují se bezpečným lidem.\n\n#psychologie #socialniskills #komunikace #pratelstvi #vztahy",
+  "de": "Menschen öffnen sich nicht guten Fragen. Sie öffnen sich sicheren Menschen.\n\n#psychologie #socialskills #kommunikation #freundschaft #beziehungen",
+  "it": "Le persone non si aprono alle buone domande. Si aprono alle persone sicure.\n\n#psicologia #socialskills #comunicazione #amicizia #relazioni"
+ },
+ "musique": {
+  "titre": "abandoned (Slowed) - ANGUISH & LMG & ily",
+  "url": "https://www.tiktok.com/music/abandoned-slowed-7375246696198260753"
+ },
+ "compte": {
+  "images/compte/femme-floue.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 2
+  },
+  "images/compte/masque-brise.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7692894810088148246",
+   "slide": 2
+  },
+  "images/compte/chouette.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7702878583785639190",
+   "slide": 3
+  },
+  "images/compte/visage-fragmente.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 2
+  },
+  "images/compte/orchidee.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 6
+  },
+  "images/compte/eclat.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 7
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : faire qu'on se confie (se livrer un peu d'abord, laisser le silence, ne pas juger). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (6) : « BRING SOMETHING REAL » ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Make People {Open Up To You}"
+   },
+   "image": "images/compte/femme-floue.jpg",
+   "fr": {
+    "titre": "Comment faire en sorte que les gens {se confient à toi}"
+   },
+   "pt-BR": {
+    "titre": "Como fazer as pessoas {se abrirem com você}"
+   },
+   "es-419": {
+    "titre": "Cómo hacer que la gente {se abra contigo}"
+   },
+   "pl": {
+    "titre": "Jak sprawić, żeby ludzie {się przed tobą otwierali}"
+   },
+   "cs": {
+    "titre": "Jak přimět lidi, {aby se ti svěřovali}"
+   },
+   "de": {
+    "titre": "So öffnen sich Menschen {dir gegenüber}"
+   },
+   "it": {
+    "titre": "Come far aprire le persone {con te}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOU USE IT",
+    "avant": [
+     "Most people never get past small talk with anyone.",
+     "Not because people are closed. Because nobody made it feel safe.",
+     "[What people tell you is a gift. Treat it like one.]"
+    ]
+   },
+   "image": "images/compte/masque-brise.jpg",
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT DE L'UTILISER",
+    "avant": [
+     "La plupart des gens ne dépassent jamais le small talk avec personne.",
+     "Pas parce que les gens sont fermés. Parce que personne ne les a mis en confiance.",
+     "[Ce qu'on te confie est un cadeau. Traite-le comme tel.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DE USAR",
+    "avant": [
+     "A maioria das pessoas nunca passa do papo raso com ninguém.",
+     "Não porque as pessoas são fechadas. Porque ninguém fez parecer seguro.",
+     "[O que te contam é um presente. Trate como um.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE USARLO",
+    "avant": [
+     "La mayoría de la gente nunca pasa de la plática superficial con nadie.",
+     "No porque la gente sea cerrada. Porque nadie lo hizo sentir seguro.",
+     "[Lo que te cuentan es un regalo. Trátalo como tal.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ, ZANIM TEGO UŻYJESZ",
+    "avant": [
+     "Większość ludzi z nikim nie wychodzi poza small talk.",
+     "Nie dlatego, że ludzie są zamknięci. Bo nikt nie sprawił, że poczuli się bezpiecznie.",
+     "[To, co ci mówią, to prezent. Traktuj to jak prezent.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO, NEŽ TO POUŽIJEŠ",
+    "avant": [
+     "Většina lidí se s nikým nikdy nedostane dál než k small talku.",
+     "Ne proto, že by lidi byli uzavření. Protože nikdo nevytvořil pocit bezpečí.",
+     "[Co ti lidi svěří, je dar. Tak s tím zacházej.]"
+    ]
+   },
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS, BEVOR DU ES BENUTZT",
+    "avant": [
+     "Die meisten Menschen kommen mit niemandem über Smalltalk hinaus.",
+     "Nicht weil Menschen verschlossen sind. Sondern weil niemand dafür gesorgt hat, dass es sich sicher anfühlt.",
+     "[Was dir jemand anvertraut, ist ein Geschenk. Behandle es auch so.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DI USARLO",
+    "avant": [
+     "La maggior parte delle persone non va mai oltre le chiacchiere con nessuno.",
+     "Non perché le persone siano chiuse. Perché nessuno le ha fatte sentire al sicuro.",
+     "[Quello che ti confidano è un regalo. Trattalo come tale.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "GO FIRST, {JUST A LITTLE}",
+    "avant": [
+     "Nobody wants to be the only one being honest.",
+     "So share something small and real first. “Honestly I almost stayed home tonight.”"
+    ],
+    "apres": [
+     "{People match the level of honesty you bring.}",
+     "Keep it small though. A confession too big makes them uncomfortable."
+    ]
+   },
+   "image": "images/compte/chouette.jpg",
+   "fr": {
+    "titre": "LANCE-TOI, {JUSTE UN PEU}",
+    "avant": [
+     "Personne ne veut être le seul à être honnête.",
+     "Alors partage d'abord un petit truc vrai. « Honnêtement, j'ai failli rester chez moi ce soir. »"
+    ],
+    "apres": [
+     "{Les gens s'alignent sur le niveau d'honnêteté que tu apportes.}",
+     "Mais reste léger. Une confidence trop lourde les met mal à l'aise."
+    ]
+   },
+   "pt-BR": {
+    "titre": "VÁ PRIMEIRO, {SÓ UM POUCO}",
+    "avant": [
+     "Ninguém quer ser o único sendo sincero.",
+     "Então compartilhe algo pequeno e verdadeiro primeiro. “Sinceramente, quase fiquei em casa hoje.”"
+    ],
+    "apres": [
+     "{As pessoas acompanham o nível de sinceridade que você traz.}",
+     "Mas mantenha pequeno. Uma confissão grande demais deixa a pessoa desconfortável."
+    ]
+   },
+   "es-419": {
+    "titre": "VE PRIMERO, {SOLO UN POCO}",
+    "avant": [
+     "Nadie quiere ser el único que está siendo honesto.",
+     "Así que comparte algo pequeño y real primero. “La neta, casi me quedo en casa hoy.”"
+    ],
+    "apres": [
+     "{La gente iguala el nivel de honestidad que tú traes.}",
+     "Pero que sea pequeño. Una confesión demasiado grande los incomoda."
+    ]
+   },
+   "pl": {
+    "titre": "ZACZNIJ PIERWSZY, {TYLKO TROCHĘ}",
+    "avant": [
+     "Nikt nie chce być jedyną szczerą osobą.",
+     "Więc najpierw podziel się czymś małym i prawdziwym. „Szczerze, prawie zostałem dziś w domu.”"
+    ],
+    "apres": [
+     "{Ludzie dopasowują się do poziomu szczerości, który wnosisz.}",
+     "Ale niech to będzie coś małego. Zbyt duże wyznanie ich krępuje."
+    ]
+   },
+   "cs": {
+    "titre": "ZAČNI PRVNÍ, {JEN TROCHU}",
+    "avant": [
+     "Nikdo nechce být jediný, kdo je upřímný.",
+     "Tak se nejdřív poděl o něco malého a skutečného. „Upřímně, skoro jsem dneska zůstal doma.“"
+    ],
+    "apres": [
+     "{Lidi se přizpůsobí míře upřímnosti, kterou přineseš.}",
+     "Ale ať je to malé. Moc velké přiznání je znejistí."
+    ]
+   },
+   "de": {
+    "titre": "FANG AN, {NUR EIN BISSCHEN}",
+    "avant": [
+     "Niemand will der Einzige sein, der ehrlich ist.",
+     "Also teil zuerst etwas Kleines und Echtes. „Ehrlich gesagt wär ich heute fast zu Hause geblieben.“"
+    ],
+    "apres": [
+     "{Menschen passen sich der Ehrlichkeit an, die du mitbringst.}",
+     "Aber halt es klein. Ein zu großes Geständnis macht sie unsicher."
+    ]
+   },
+   "it": {
+    "titre": "INIZIA TU, {SOLO UN PO'}",
+    "avant": [
+     "Nessuno vuole essere l'unico sincero.",
+     "Quindi condividi prima qualcosa di piccolo e vero. “Sinceramente, stasera stavo quasi per restare a casa.”"
+    ],
+    "apres": [
+     "{Le persone si adeguano al livello di sincerità che porti.}",
+     "Ma tienilo piccolo. Una confessione troppo grande li mette a disagio."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "LET THE {SILENCE} SIT",
+    "avant": [
+     "When they pause, don't rush to fill it.",
+     "The real answer usually comes right after the first one, if you give it two more seconds."
+    ],
+    "apres": [
+     "{Most people say the true thing after the pause, not before it.}"
+    ]
+   },
+   "image": "images/compte/visage-fragmente.jpg",
+   "fr": {
+    "titre": "LAISSE LE {SILENCE} DURER",
+    "avant": [
+     "Quand ils marquent une pause, ne te précipite pas pour la remplir.",
+     "La vraie réponse arrive souvent juste après la première, si tu leur laisses deux secondes de plus."
+    ],
+    "apres": [
+     "{La plupart des gens disent la vraie chose après la pause, pas avant.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DEIXE O {SILÊNCIO} FICAR",
+    "avant": [
+     "Quando a pessoa pausar, não corra pra preencher.",
+     "A resposta de verdade geralmente vem logo depois da primeira, se você der mais dois segundos."
+    ],
+    "apres": [
+     "{A maioria fala a coisa verdadeira depois da pausa, não antes.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DEJA QUE EL {SILENCIO} SE QUEDE",
+    "avant": [
+     "Cuando hagan una pausa, no te apresures a llenarla.",
+     "La respuesta real casi siempre llega justo después de la primera, si les das dos segundos más."
+    ],
+    "apres": [
+     "{La mayoría dice lo verdadero después de la pausa, no antes.}"
+    ]
+   },
+   "pl": {
+    "titre": "NIECH {CISZA} POTRWA",
+    "avant": [
+     "Kiedy robią pauzę, nie spiesz się, żeby ją wypełnić.",
+     "Prawdziwa odpowiedź zwykle przychodzi zaraz po pierwszej, jeśli dasz im jeszcze dwie sekundy."
+    ],
+    "apres": [
+     "{Większość ludzi mówi prawdę po pauzie, nie przed nią.}"
+    ]
+   },
+   "cs": {
+    "titre": "NECH {TICHO} CHVÍLI BÝT",
+    "avant": [
+     "Když se odmlčí, nespěchej ho vyplnit.",
+     "Skutečná odpověď obvykle přijde hned po té první, když jim dáš ještě dvě vteřiny."
+    ],
+    "apres": [
+     "{Většina lidí řekne pravdu až po pauze, ne před ní.}"
+    ]
+   },
+   "de": {
+    "titre": "LASS DIE {STILLE} STEHEN",
+    "avant": [
+     "Wenn sie eine Pause machen, beeil dich nicht, sie zu füllen.",
+     "Die echte Antwort kommt meistens direkt nach der ersten, wenn du ihnen zwei Sekunden mehr gibst."
+    ],
+    "apres": [
+     "{Die meisten sagen das Wahre nach der Pause, nicht davor.}"
+    ]
+   },
+   "it": {
+    "titre": "LASCIA STARE IL {SILENZIO}",
+    "avant": [
+     "Quando fanno una pausa, non correre a riempirla.",
+     "La risposta vera di solito arriva subito dopo la prima, se gli dai due secondi in più."
+    ],
+    "apres": [
+     "{Quasi tutti dicono la cosa vera dopo la pausa, non prima.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{NEVER} JUDGE THE FIRST THING",
+    "avant": [
+     "The first thing someone shares is a test.",
+     "React with a lecture or a face and they close for good. React with curiosity and they keep going."
+    ],
+    "apres": [
+     "{How you react to the small thing decides if you hear the big one.}"
+    ]
+   },
+   "image": "images/compte/orchidee.jpg",
+   "fr": {
+    "titre": "NE JUGE {JAMAIS} LA PREMIÈRE CHOSE",
+    "avant": [
+     "La première chose qu'on te confie est un test.",
+     "Réagis avec une leçon de morale ou une grimace et ils se ferment pour de bon. Réagis avec curiosité et ils continuent."
+    ],
+    "apres": [
+     "{Ta réaction à la petite chose décide si tu entendras la grande.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{NUNCA} JULGUE A PRIMEIRA COISA",
+    "avant": [
+     "A primeira coisa que alguém compartilha é um teste.",
+     "Reaja com sermão ou careta e ela se fecha de vez. Reaja com curiosidade e ela continua."
+    ],
+    "apres": [
+     "{Como você reage à coisa pequena decide se vai ouvir a grande.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{NUNCA} JUZGUES LO PRIMERO",
+    "avant": [
+     "Lo primero que alguien comparte es una prueba.",
+     "Reacciona con un sermón o una mueca y se cierran para siempre. Reacciona con curiosidad y siguen."
+    ],
+    "apres": [
+     "{Cómo reaccionas a lo pequeño decide si vas a escuchar lo grande.}"
+    ]
+   },
+   "pl": {
+    "titre": "{NIGDY} NIE OCENIAJ PIERWSZEJ RZECZY",
+    "avant": [
+     "Pierwsza rzecz, którą ktoś ci mówi, to test.",
+     "Zareaguj kazaniem albo miną, a zamkną się na dobre. Zareaguj ciekawością, a będą mówić dalej."
+    ],
+    "apres": [
+     "{Twoja reakcja na małą rzecz decyduje, czy usłyszysz dużą.}"
+    ]
+   },
+   "cs": {
+    "titre": "{NIKDY} NESUĎ TU PRVNÍ VĚC",
+    "avant": [
+     "První věc, kterou ti někdo svěří, je test.",
+     "Zareaguj kázáním nebo grimasou a zavřou se nadobro. Zareaguj zvědavě a pokračují."
+    ],
+    "apres": [
+     "{Jak zareaguješ na malou věc, rozhodne, jestli uslyšíš tu velkou.}"
+    ]
+   },
+   "de": {
+    "titre": "BEWERTE {NIE} DAS ERSTE",
+    "avant": [
+     "Das Erste, was jemand teilt, ist ein Test.",
+     "Reagier mit einer Belehrung oder einem Gesichtsausdruck, und sie machen für immer zu. Reagier neugierig, und sie reden weiter."
+    ],
+    "apres": [
+     "{Wie du auf das Kleine reagierst, entscheidet, ob du das Große hörst.}"
+    ]
+   },
+   "it": {
+    "titre": "{MAI} GIUDICARE LA PRIMA COSA",
+    "avant": [
+     "La prima cosa che qualcuno condivide è un test.",
+     "Reagisci con una predica o una smorfia e si chiudono per sempre. Reagisci con curiosità e vanno avanti."
+    ],
+    "apres": [
+     "{Come reagisci alla cosa piccola decide se sentirai quella grande.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{BRING} SOMETHING REAL",
+    "avant": [
+     "Going first is easier when you have something interesting to share.",
+     "A strange fact, a small story, something you learned this week. It gives them a door to walk through."
+    ],
+    "apres": [
+     "I read one lesson a day on {Sophia.} Curious people are easy to remember.",
+     "{Something real invites something real back.}"
+    ]
+   },
+   "fr": {
+    "titre": "{APPORTE} QUELQUE CHOSE DE VRAI",
+    "avant": [
+     "Se lancer en premier est plus facile quand tu as quelque chose d'intéressant à partager.",
+     "Un fait étrange, une petite histoire, un truc appris cette semaine. Ça leur ouvre une porte."
+    ],
+    "apres": [
+     "Je lis une leçon par jour sur {Sophia.} Les gens curieux, on s'en souvient.",
+     "{Le vrai appelle le vrai.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{TRAGA} ALGO DE VERDADE",
+    "avant": [
+     "Ir primeiro é mais fácil quando você tem algo interessante pra contar.",
+     "Um fato estranho, uma historinha, algo que você aprendeu essa semana. Isso abre uma porta pra ela."
+    ],
+    "apres": [
+     "Eu leio uma lição por dia no {Sophia.} Gente curiosa é fácil de lembrar.",
+     "{Algo verdadeiro chama algo verdadeiro de volta.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{TRAE} ALGO REAL",
+    "avant": [
+     "Ir primero es más fácil cuando tienes algo interesante que compartir.",
+     "Un dato raro, una pequeña historia, algo que aprendiste esta semana. Les abre una puerta."
+    ],
+    "apres": [
+     "Leo una lección al día en {Sophia.} La gente curiosa es fácil de recordar.",
+     "{Algo real invita a algo real de vuelta.}"
+    ]
+   },
+   "pl": {
+    "titre": "{WNIEŚ} COŚ PRAWDZIWEGO",
+    "avant": [
+     "Łatwiej zacząć pierwszemu, kiedy masz coś ciekawego do powiedzenia.",
+     "Dziwny fakt, krótka historia, coś, czego nauczyłeś się w tym tygodniu. To otwiera im drzwi."
+    ],
+    "apres": [
+     "Czytam jedną lekcję dziennie w {Sophia.} Ciekawskich ludzi łatwo zapamiętać.",
+     "{Coś prawdziwego przyciąga coś prawdziwego.}"
+    ]
+   },
+   "cs": {
+    "titre": "{PŘINES} NĚCO SKUTEČNÉHO",
+    "avant": [
+     "Začít první je snazší, když máš něco zajímavého, o co se podělit.",
+     "Zvláštní fakt, malý příběh, něco, co ses tento týden naučil. Otevře jim to dveře."
+    ],
+    "apres": [
+     "Každý den si přečtu jednu lekci na {Sophia.} Zvědaví lidé se snadno pamatují.",
+     "{Něco skutečného přitáhne zpátky něco skutečného.}"
+    ]
+   },
+   "de": {
+    "titre": "{BRING} ETWAS ECHTES MIT",
+    "avant": [
+     "Den Anfang zu machen ist leichter, wenn du etwas Interessantes zu erzählen hast.",
+     "Ein seltsamer Fakt, eine kleine Geschichte, etwas, das du diese Woche gelernt hast. Es öffnet ihnen eine Tür."
+    ],
+    "apres": [
+     "Ich lese jeden Tag eine Lektion auf {Sophia.} Neugierige Menschen bleiben im Kopf.",
+     "{Etwas Echtes lädt zu etwas Echtem ein.}"
+    ]
+   },
+   "it": {
+    "titre": "{PORTA} QUALCOSA DI VERO",
+    "avant": [
+     "Iniziare per primo è più facile se hai qualcosa di interessante da condividere.",
+     "Un fatto strano, una piccola storia, qualcosa che hai imparato questa settimana. Gli apre una porta."
+    ],
+    "apres": [
+     "Leggo una lezione al giorno su {Sophia.} Le persone curiose si ricordano.",
+     "{Qualcosa di vero chiama qualcosa di vero.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{SAVE THIS} FOR LATER",
+    "avant": [
+     "Go first, just a little.",
+     "Let the silence sit.",
+     "Never judge the first thing."
+    ],
+    "apres": [
+     "{People don't open up to good questions. They open up to safe people.}"
+    ]
+   },
+   "image": "images/compte/eclat.jpg",
+   "fr": {
+    "titre": "{GARDE ÇA} POUR PLUS TARD",
+    "avant": [
+     "Lance-toi, juste un peu.",
+     "Laisse le silence durer.",
+     "Ne juge jamais la première chose."
+    ],
+    "apres": [
+     "{Les gens ne se confient pas aux bonnes questions. Ils se confient aux personnes sûres.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{SALVA ISSO} PRA DEPOIS",
+    "avant": [
+     "Vá primeiro, só um pouco.",
+     "Deixe o silêncio ficar.",
+     "Nunca julgue a primeira coisa."
+    ],
+    "apres": [
+     "{As pessoas não se abrem pra boas perguntas. Elas se abrem pra pessoas seguras.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{GUARDA ESTO} PARA DESPUÉS",
+    "avant": [
+     "Ve primero, solo un poco.",
+     "Deja que el silencio se quede.",
+     "Nunca juzgues lo primero."
+    ],
+    "apres": [
+     "{La gente no se abre con buenas preguntas. Se abre con personas seguras.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZAPISZ TO} NA PÓŹNIEJ",
+    "avant": [
+     "Zacznij pierwszy, tylko trochę.",
+     "Niech cisza potrwa.",
+     "Nigdy nie oceniaj pierwszej rzeczy."
+    ],
+    "apres": [
+     "{Ludzie nie otwierają się przed dobrymi pytaniami. Otwierają się przed bezpiecznymi ludźmi.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ULOŽ SI TO} NA POTOM",
+    "avant": [
+     "Začni první, jen trochu.",
+     "Nech ticho chvíli být.",
+     "Nikdy nesuď tu první věc."
+    ],
+    "apres": [
+     "{Lidi se nesvěřují dobrým otázkám. Svěřují se bezpečným lidem.}"
+    ]
+   },
+   "de": {
+    "titre": "{SPEICHER DAS} FÜR SPÄTER",
+    "avant": [
+     "Fang an, nur ein bisschen.",
+     "Lass die Stille stehen.",
+     "Bewerte nie das Erste."
+    ],
+    "apres": [
+     "{Menschen öffnen sich nicht guten Fragen. Sie öffnen sich sicheren Menschen.}"
+    ]
+   },
+   "it": {
+    "titre": "{SALVALO} PER DOPO",
+    "avant": [
+     "Inizia tu, solo un po'.",
+     "Lascia stare il silenzio.",
+     "Mai giudicare la prima cosa."
+    ],
+    "apres": [
+     "{Le persone non si aprono alle buone domande. Si aprono alle persone sicure.}"
+    ]
+   }
+  }
+ ]
+}

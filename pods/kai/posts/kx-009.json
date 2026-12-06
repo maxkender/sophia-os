@@ -1,0 +1,382 @@
+{
+ "id": "kx-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7693639147113712914",
+  "vues": 50500,
+  "publie_le": "2026-10-06",
+  "accroche": "HOW TO ACTUALLY ASCEND AS A PRETTY BOY"
+ },
+ "titre": {
+  "en": "How to actually ascend as a pretty boy",
+  "sr": "Kako da stvarno napreduješ kao lep momak",
+  "hu": "Hogyan legyél végre igazán szép fiú",
+  "it": "Come diventare davvero un bel ragazzo",
+  "ro": "Cum să devii cu adevărat un băiat frumos",
+  "de": "Wie du wirklich zum Pretty Boy wirst",
+  "tr": "Nasıl gerçekten yakışıklı olunur"
+ },
+ "legendes": {
+  "en": "Level up your looks, one habit at a time 🔥 #glowup #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Podigni svoj izgled, navika po navika 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Fejleszd a kinézeted, szokásról szokásra 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Migliora il tuo look, un'abitudine alla volta 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Îmbunătățește-ți aspectul, obicei cu obicei 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Verbessere deinen Look, Gewohnheit für Gewohnheit 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Görünümünü adım adım geliştir 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/original-sound-7635807388319435538"
+ },
+ "notes": "Remake de son post « HOW TO ACTUALLY ASCEND AS A PRETTY BOY » (6/10, 50,5 k vues, rang 11 du manifeste), même musique. SES slides 1, 3, 4, 5 et 6 au pixel près, son personnage compris, dans son gabarit « astuces numérotées » (zones de kx-002 et kx-007). Retirée : sa slide 2 (« Nose Tape », conseil douteux) ; astuces renumérotées 1 à 4. « Fills the spaces in your patchy eyebrows » → « Brushes your brows into place for a neater look » ; « Drink Detox Water : helps reduce facial puffiness » → « Drink Infused Water : helps you drink more and stay hydrated ». Sa case Skinmaxx (captures, logo, « Download on App Store ») devient la case Calyra, comme kx-002 : la peau commence dans l'assiette, la carte calories et macros de l'appli, libellés traduits, et son logo. Rangs 9 et 10 laissés pour plus tard (gabarits à mesurer : annotations sous les visages, trois points par slide). Textes traduits à la main dans les 7 langues (4/12).",
+ "images": {
+  "images/source/7693639147113712914/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7693639147113712914",
+   "slide": 1
+  },
+  "images/source/7693639147113712914/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7693639147113712914",
+   "slide": 3
+  },
+  "images/source/7693639147113712914/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7693639147113712914",
+   "slide": 4
+  },
+  "images/source/7693639147113712914/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7693639147113712914",
+   "slide": 5
+  },
+  "images/source/7693639147113712914/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7693639147113712914",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7693639147113712914/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      232,
+      1320,
+      545
+     ],
+     "taille": 182
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nACTUALLY {ASCEND}\nAS A PRETTY BOY"
+   },
+   "sr": {
+    "t": "KAKO DA\nSTVARNO {NAPREDUJEŠ}\nKAO LEP MOMAK"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nVÉGRE IGAZÁN\n{SZÉP FIÚ}"
+   },
+   "it": {
+    "t": "COME DIVENTARE\nDAVVERO\n{UN BEL RAGAZZO}"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\nCU ADEVĂRAT\n{UN BĂIAT FRUMOS}"
+   },
+   "de": {
+    "t": "WIE DU WIRKLICH\nZUM {PRETTY BOY}\nWIRST"
+   },
+   "tr": {
+    "t": "NASIL\nGERÇEKTEN\n{YAKIŞIKLI} OLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7693639147113712914/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    }
+   ],
+   "en": {
+    "t": "1 . Brow Brush",
+    "c": "Brushes your brows into place for a neater look"
+   },
+   "sr": {
+    "t": "1 . Četkica za obrve",
+    "c": "Češlja obrve na mesto za uredniji izgled"
+   },
+   "hu": {
+    "t": "1 . Szemöldökkefe",
+    "c": "A helyére fésüli a szemöldököt a rendezettebb hatásért"
+   },
+   "it": {
+    "t": "1 . Spazzolino sopracciglia",
+    "c": "Pettina le sopracciglia per un look più ordinato"
+   },
+   "ro": {
+    "t": "1 . Periuță de sprâncene",
+    "c": "Aranjează sprâncenele pentru un aspect mai îngrijit"
+   },
+   "de": {
+    "t": "1 . Augenbrauenbürste",
+    "c": "Bringt die Brauen in Form für einen gepflegteren Look"
+   },
+   "tr": {
+    "t": "1 . Kaş Fırçası",
+    "c": "Kaşlarını tarayıp daha düzenli bir görünüm sağlar"
+   }
+  },
+  {
+   "image": "images/source/7693639147113712914/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      130,
+      380,
+      550,
+      500
+     ],
+     "taille": 47,
+     "lignes": 7
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      690,
+      365,
+      620,
+      470
+     ]
+    },
+    {
+     "id": "dl",
+     "type": "efface",
+     "box": [
+      765,
+      838,
+      595,
+      68
+     ]
+    }
+   ],
+   "en": {
+    "t": "2 . Skin Care",
+    "c": "Skin care starts on your plate. The Calyra app shows what's in your meal from one photo.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "2 . Nega kože",
+    "c": "Nega kože počinje u tanjiru. Aplikacija Calyra ti sa jedne slike pokaže šta jedeš.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "2 . Bőrápolás",
+    "c": "A bőrápolás a tányéron kezdődik. A Calyra alkalmazás egy fotóból megmutatja, mit eszel.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "2 . Cura della pelle",
+    "c": "La cura della pelle inizia nel piatto. L'app Calyra ti mostra cosa mangi da una foto.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "2 . Îngrijirea pielii",
+    "c": "Îngrijirea pielii începe în farfurie. Aplicația Calyra îți arată ce mănânci dintr-o poză.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "2 . Hautpflege",
+    "c": "Hautpflege beginnt auf dem Teller. Die Calyra-App zeigt dir per Foto, was du isst.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "2 . Cilt Bakımı",
+    "c": "Cilt bakımı tabakta başlar. Calyra uygulaması tek fotoğrafla ne yediğini gösterir.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7693639147113712914/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      150
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    }
+   ],
+   "en": {
+    "t": "3 . Lip Scrub",
+    "c": "Removes dry, flaky skin for smoother-looking lips"
+   },
+   "sr": {
+    "t": "3 . Piling za usne",
+    "c": "Uklanja suvu kožu za glađe usne"
+   },
+   "hu": {
+    "t": "3 . Ajakradír",
+    "c": "Eltávolítja a száraz bőrt a simább ajkakért"
+   },
+   "it": {
+    "t": "3 . Scrub labbra",
+    "c": "Elimina le pellicine secche per labbra più lisce"
+   },
+   "ro": {
+    "t": "3 . Exfoliant de buze",
+    "c": "Îndepărtează pielea uscată pentru buze mai fine"
+   },
+   "de": {
+    "t": "3 . Lippenpeeling",
+    "c": "Entfernt trockene Haut für glattere Lippen"
+   },
+   "tr": {
+    "t": "3 . Dudak Peelingi",
+    "c": "Kuru deriyi alır, dudakları daha pürüzsüz gösterir"
+   }
+  },
+  {
+   "image": "images/source/7693639147113712914/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      735,
+      1160,
+      160
+     ],
+     "taille": 54
+    }
+   ],
+   "en": {
+    "t": "4 . Drink Infused Water",
+    "c": "Helps you drink more and stay hydrated"
+   },
+   "sr": {
+    "t": "4 . Pij vodu s voćem",
+    "c": "Lakše piješ više vode i ostaješ hidriran"
+   },
+   "hu": {
+    "t": "4 . Igyál gyümölcsös vizet",
+    "c": "Így könnyebb többet inni és hidratált maradni"
+   },
+   "it": {
+    "t": "4 . Bevi acqua aromatizzata",
+    "c": "Ti aiuta a bere di più e a restare idratato"
+   },
+   "ro": {
+    "t": "4 . Bea apă cu fructe",
+    "c": "Te ajută să bei mai mult și să rămâi hidratat"
+   },
+   "de": {
+    "t": "4 . Trink Wasser mit Frucht",
+    "c": "So trinkst du mehr und bleibst hydriert"
+   },
+   "tr": {
+    "t": "4 . Meyveli Su İç",
+    "c": "Daha çok su içmeni ve susuz kalmamanı sağlar"
+   }
+  }
+ ]
+}

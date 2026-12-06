@@ -1,0 +1,560 @@
+{
+ "id": "bs-006",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+  "vues": 131300,
+  "publie_le": "2025-02-17",
+  "accroche": "how roblox games can help you stand out on college apps (son fond seulement)"
+ },
+ "titre": {
+  "en": "study habits of straight a students (steal them)",
+  "hu": "színjeles diákok tanulási szokásai (lopd el őket)",
+  "sr": "navike učenja odlikaša (ukradi ih)",
+  "it": "abitudini di studio dei primi della classe (rubale)",
+  "pt-BR": "hábitos de estudo dos melhores alunos (pode copiar)",
+  "ro": "obiceiurile de studiu ale elevilor de 10 (fură-le)",
+  "tr": "sınıf birincilerinin çalışma alışkanlıkları (hepsini al)"
+ },
+ "legendes": {
+  "en": "save this for exam season 📌\n\n#studytips #highschool #studytok #straightastudent #niche",
+  "hu": "mentsd el vizsgaidőszakra 📌\n\n#tanulásitippek #középiskola #tanulás #színjeles #ötletek",
+  "sr": "sačuvaj za ispitni rok 📌\n\n#savetizaucenje #srednjaskola #studytok #odlikas #ideje",
+  "it": "salvalo per il periodo delle verifiche 📌\n\n#metododistudio #liceo #studytok #studenti #consigli",
+  "pt-BR": "salva pra época de provas 📌\n\n#dicasdeestudo #ensinomedio #studytok #estudos #dicas",
+  "ro": "salvează pentru sesiune 📌\n\n#sfaturidestudiu #liceu #studytok #elevi #idei",
+  "tr": "sınav dönemi için kaydet 📌\n\n#dersçalışma #lise #studytok #öğrenci #ipuçları"
+ },
+ "musique": {
+  "titre": "BLICK SUM (le son de son post)",
+  "url": "https://www.tiktok.com/music/blick-sum-7442194564591945745"
+ },
+ "notes": "Full test (BLEO, voie 2 §5.4) : une accroche jamais faite chez nous, au format de @bittersheeps (ses listes pour lycéens, son « great for … » en italique sous chaque point, comme dans « how roblox games can help you stand out on college apps »). SANS IA : les 5 slides de son post Roblox (7472242238077013291), qui ne se refait pas (Roblox, Bloxburg, Royale High, YouTube : des marques), tout leur texte et leurs images effacés sur leur fond blanc, ses couleurs gardées (rouge, jaune, rose, bordeaux, bleu). Ses images (une pomme à visage, des personnages Roblox, un rat de jeu, une boule bleue) remplacées par des netsuke du Met : un hibou, une grenouille, un cerf, un garçon à la tortue. Le point Sophia est au milieu (4e sur 5, « a little every day ») : la phrase vraie (de courtes leçons écrites par des profs, un quiz après chacune, dix minutes par jour) et le LOGO de Sophia, jamais une capture. Conseils sans promesse de note.",
+ "images": {
+  "images/siennes/7472242238077013291/1.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post Roblox, tout en marques, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 1
+  },
+  "images/siennes/7472242238077013291/2.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post Roblox, tout en marques, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 2
+  },
+  "images/siennes/7472242238077013291/3.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post Roblox, tout en marques, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 3
+  },
+  "images/siennes/7472242238077013291/4.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post Roblox, tout en marques, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 4
+  },
+  "images/siennes/7472242238077013291/5.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post Roblox, tout en marques, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 5
+  },
+  "images/objets/hibou-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59044,
+   "titre": "Netsuke of Owl, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59044"
+  },
+  "images/objets/grenouille2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59229,
+   "titre": "Netsuke of Frog, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59229"
+  },
+  "images/objets/cerf-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59154,
+   "titre": "Netsuke of Deer, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59154"
+  },
+  "images/objets/tortue-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59863,
+   "titre": "Netsuke of Boy with Tortoise, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59863"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7472242238077013291/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      114,
+      860,
+      340
+     ],
+     "taille": 104,
+     "pas": 1.34,
+     "couleur": "#000000",
+     "accent": "#A02C2C"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      500,
+      560,
+      460,
+      470
+     ],
+     "src": "images/objets/hibou-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "study habits of *straight a* students (steal them)"
+   },
+   "hu": {
+    "t": "*színjeles* diákok tanulási szokásai (lopd el őket)"
+   },
+   "sr": {
+    "t": "navike učenja *odlikaša* (ukradi ih)"
+   },
+   "it": {
+    "t": "abitudini di studio dei *primi della classe* (rubale)"
+   },
+   "pt-BR": {
+    "t": "hábitos de estudo dos *melhores alunos* (pode copiar)"
+   },
+   "ro": {
+    "t": "obiceiurile de studiu ale elevilor *de 10* (fură-le)"
+   },
+   "tr": {
+    "t": "*sınıf birincilerinin* çalışma alışkanlıkları (hepsini al)"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      150,
+      860,
+      130
+     ],
+     "taille": 100,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      375,
+      760,
+      300
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#CDB85A"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      99,
+      740,
+      470,
+      140
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#CDB85A"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      620,
+      700,
+      420,
+      330
+     ],
+     "src": "images/objets/grenouille2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "same-day review",
+    "n": "look over your notes for a few minutes the *same day* you took them. it’s way easier than relearning everything the night before the test",
+    "p": "great for *memorization-heavy* classes"
+   },
+   "hu": {
+    "t": "aznapi ismétlés",
+    "n": "nézd át pár percre a jegyzeteidet *még aznap*, amikor írtad őket. sokkal könnyebb, mint a dolgozat előtti este mindent újratanulni",
+    "p": "jól jön a *sok magolással járó* tárgyaknál"
+   },
+   "sr": {
+    "t": "ponavljanje istog dana",
+    "n": "pregledaj beleške par minuta *istog dana* kad ih napišeš. mnogo je lakše nego da sve ponovo učiš veče pred test",
+    "p": "odlično za predmete sa *puno učenja napamet*"
+   },
+   "it": {
+    "t": "ripasso in giornata",
+    "n": "rileggi gli appunti per qualche minuto *lo stesso giorno* in cui li hai presi. è molto più facile che reimparare tutto la sera prima della verifica",
+    "p": "perfetto per le materie *da memorizzare*"
+   },
+   "pt-BR": {
+    "t": "revisão no mesmo dia",
+    "n": "dá uma olhada nas anotações por alguns minutos *no mesmo dia* em que você fez. é muito mais fácil do que reaprender tudo na véspera da prova",
+    "p": "ótimo pras matérias com *muita decoreba*"
+   },
+   "ro": {
+    "t": "recapitulare în aceeași zi",
+    "n": "uită-te câteva minute pe notițe *în aceeași zi* în care le-ai luat. e mult mai ușor decât să reînveți totul în seara dinaintea testului",
+    "p": "perfect pentru materiile cu *mult de memorat*"
+   },
+   "tr": {
+    "t": "aynı gün tekrar",
+    "n": "notlarına aldığın *gün içinde* birkaç dakika göz at. sınavdan önceki gece her şeyi yeniden öğrenmekten çok daha kolay",
+    "p": "*ezber gerektiren* dersler için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      101,
+      115,
+      860,
+      130
+     ],
+     "taille": 104,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      375,
+      760,
+      380
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#DD7FB9"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      102,
+      790,
+      560,
+      110
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#DD7FB9"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      700,
+      650,
+      330,
+      380
+     ],
+     "src": "images/objets/cerf-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "phone in another room",
+    "n": "not on silent, not face down: in *another room*. you’ll be surprised how much faster homework goes when your phone isn’t one reach away",
+    "p": "great for *procrastinators*"
+   },
+   "hu": {
+    "t": "telefon a másik szobában",
+    "n": "nem lenémítva, nem lefordítva: a *másik szobában*. meglepődsz, mennyivel gyorsabban megy a házi, ha a telefonod nincs karnyújtásnyira",
+    "p": "tökéletes a *halogatóknak*"
+   },
+   "sr": {
+    "t": "telefon u drugoj sobi",
+    "n": "ne na nečujnom, ne okrenut naopako: u *drugoj sobi*. iznenadićeš se koliko brže ide domaći kad ti telefon nije na dohvat ruke",
+    "p": "odlično za one koji *odlažu obaveze*"
+   },
+   "it": {
+    "t": "telefono in un’altra stanza",
+    "n": "non in silenzioso, non a faccia in giù: in *un’altra stanza*. ti stupirai di quanto vanno più veloci i compiti quando il telefono non è a portata di mano",
+    "p": "perfetto per chi *procrastina*"
+   },
+   "pt-BR": {
+    "t": "celular em outro cômodo",
+    "n": "nem no silencioso, nem virado pra baixo: em *outro cômodo*. você vai se surpreender com o quanto a lição anda mais rápido quando o celular não tá ao alcance da mão",
+    "p": "ótimo pra quem *procrastina*"
+   },
+   "ro": {
+    "t": "telefonul în altă cameră",
+    "n": "nu pe silențios, nu cu fața în jos: în *altă cameră*. o să te miri cât de repede merg temele când telefonul nu e la o mână distanță",
+    "p": "perfect pentru cei care *amână totul*"
+   },
+   "tr": {
+    "t": "telefon başka odada",
+    "n": "sessizde değil, ters çevrilmiş değil: *başka bir odada*. telefonun elinin altında olmadığında ödevlerin ne kadar hızlı bittiğine şaşıracaksın",
+    "p": "*erteleyenler* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      99,
+      110,
+      860,
+      120
+     ],
+     "taille": 90,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      102,
+      345,
+      520,
+      470
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#8F3739"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      840,
+      520,
+      100
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#8F3739"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      560,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "a little every day",
+    "n": "i do one short lesson a day in the *Sophia* app: history, philosophy, science… written by teachers, with a quiz after each one. ten minutes a day adds up fast",
+    "p": "great for *curious* people"
+   },
+   "hu": {
+    "t": "minden nap egy kicsit",
+    "n": "naponta egy rövid leckét veszek a *Sophia* appban: történelem, filozófia, tudomány… tanárok írják, és minden lecke után van egy kvíz. a napi tíz perc gyorsan összeadódik",
+    "p": "tökéletes a *kíváncsiaknak*"
+   },
+   "sr": {
+    "t": "svaki dan po malo",
+    "n": "svaki dan uradim jednu kratku lekciju u aplikaciji *Sophia*: istorija, filozofija, nauka… pišu ih profesori, a posle svake ide kviz. deset minuta dnevno brzo se sabere",
+    "p": "odlično za *radoznale*"
+   },
+   "it": {
+    "t": "un po’ ogni giorno",
+    "n": "faccio una breve lezione al giorno nell’app *Sophia*: storia, filosofia, scienze… scritte da professori, con un quiz dopo ognuna. dieci minuti al giorno si sommano in fretta",
+    "p": "perfetto per i *curiosi*"
+   },
+   "pt-BR": {
+    "t": "um pouco todo dia",
+    "n": "faço uma lição curta por dia no app *Sophia*: história, filosofia, ciência… escritas por professores, com um quiz depois de cada uma. dez minutos por dia somam rápido",
+    "p": "ótimo pros *curiosos*"
+   },
+   "ro": {
+    "t": "câte puțin în fiecare zi",
+    "n": "fac o lecție scurtă pe zi în aplicația *Sophia*: istorie, filozofie, științe… scrise de profesori, cu un quiz după fiecare. zece minute pe zi se adună repede",
+    "p": "perfect pentru cei *curioși*"
+   },
+   "tr": {
+    "t": "her gün biraz",
+    "n": "her gün *Sophia* uygulamasında kısa bir ders yapıyorum: tarih, felsefe, bilim… öğretmenler yazıyor ve her dersin ardından bir quiz var. günde on dakika çabucak birikiyor",
+    "p": "*meraklılar* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/5.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      98,
+      112,
+      860,
+      130
+     ],
+     "taille": 104,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      102,
+      370,
+      760,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#4E7288"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      102,
+      760,
+      540,
+      120
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#4E7288"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      640,
+      360,
+      410
+     ],
+     "src": "images/objets/tortue-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "teach it to someone",
+    "n": "explain the lesson out loud to a friend, a sibling or your cat. if you can’t explain it *simply*, you don’t fully get it yet",
+    "p": "great for *the week before a test*"
+   },
+   "hu": {
+    "t": "tanítsd meg valakinek",
+    "n": "magyarázd el hangosan a leckét egy barátodnak, a tesódnak vagy a macskádnak. ha nem tudod *egyszerűen* elmagyarázni, még nem érted igazán",
+    "p": "tökéletes *a dolgozat előtti héten*"
+   },
+   "sr": {
+    "t": "nauči nekog drugog",
+    "n": "objasni lekciju naglas drugu, bratu, sestri ili svojoj mački. ako ne možeš da je objasniš *jednostavno*, još je ne razumeš do kraja",
+    "p": "odlično *nedelju dana pred test*"
+   },
+   "it": {
+    "t": "spiegalo a qualcuno",
+    "n": "spiega la lezione ad alta voce a un amico, a tuo fratello o al tuo gatto. se non riesci a spiegarla in modo *semplice*, non l’hai ancora capita del tutto",
+    "p": "perfetto *la settimana prima della verifica*"
+   },
+   "pt-BR": {
+    "t": "ensine pra alguém",
+    "n": "explica a matéria em voz alta pra um amigo, um irmão ou seu gato. se você não consegue explicar de um jeito *simples*, ainda não entendeu de verdade",
+    "p": "ótimo *na semana antes da prova*"
+   },
+   "ro": {
+    "t": "explică-i cuiva",
+    "n": "explică lecția cu voce tare unui prieten, unui frate sau pisicii tale. dacă nu poți s-o explici *simplu*, încă n-ai înțeles-o de tot",
+    "p": "perfect *cu o săptămână înainte de test*"
+   },
+   "tr": {
+    "t": "birine anlat",
+    "n": "dersi yüksek sesle bir arkadaşına, kardeşine ya da kedine anlat. *basitçe* anlatamıyorsan henüz tam anlamamışsın demektir",
+    "p": "*sınavdan önceki hafta* için harika"
+   }
+  }
+ ]
+}

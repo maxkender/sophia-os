@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o662",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3d553a29-a71e-4428-9636-e429d2234e12",
+ "titre": "Weird Advice That 100% Works #advice #men #lifehacks #habits #selfimprovement",
+ "musique_titre": "boohoo",
+ "musique_url": "https://www.tiktok.com/music/boohoo-7228135360868649774",
+ "inspirations": [
+  "3d553a29-a71e-4428-9636-e429d2234e12"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO V2, 06/12. Déclinaison G1 de la ligne 97 de la boîte (parent 3d553a29, @selfsculpt_). Accroche du parent mot pour mot. Même format : le conseil + une ligne. Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 06/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "31c07a5e",
+   "texte_overlay": "Weird Advice That 100%\nWorks",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7634802068754042134/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "5a416cd0",
+   "texte_overlay": "1. Shower with your eyes closed\n\nYour other senses wake up.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7634802068754042134/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "2e693b9f",
+   "texte_overlay": "2. Change your phone wallpaper to your goal",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7634802068754042134/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "54951a43",
+   "texte_overlay": "3. Sleep in your gym clothes\n\nOne less excuse.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7634802068754042134/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "b7e2ea15",
+   "texte_overlay": "4. Learn one random fact every morning\n\nThe habit that changes how people see you.",
+   "texte_sophia": "4. Learn one random fact every morning.\nI use the Sophia app. People notice.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7634802068754042134/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "67a0811d",
+   "texte_overlay": "5. Walk while you think\n\nIdeas come faster.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7634802068754042134/6.jpg"
+  }
+ ]
+}

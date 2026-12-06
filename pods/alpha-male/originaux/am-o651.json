@@ -1,0 +1,57 @@
+{
+ "source_id": "am-o651",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "529befc0-352c-47cd-b55a-b5b2427f49fc",
+ "titre": "5 mærkelige facts om dit kropssprog #kropssprog #psykologi #fakta #selvtillid #mænd",
+ "musique_titre": "Interstellar",
+ "musique_url": "https://www.tiktok.com/music/interstellar-7396002037526710273",
+ "inspirations": [
+  "529befc0-352c-47cd-b55a-b5b2427f49fc"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO V2, 06/12. Déclinaison G1 de la ligne 51 de la boîte (parent 529befc0, @fremrag). Accroche du parent mot pour mot. Même format qu'am-o239 : un fait par slide, en danois (langue_source du parent). Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 7) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 06/12) appliqué à la slide Sophia — conversations : toujours avoir quelque chose d'intéressant à dire.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "293a4219",
+   "texte_overlay": "5 mærkelige facts om\ndit kropssprog",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7676196585339964675/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "4985e853",
+   "texte_overlay": "1:\nFolk læner sig mod det,\nde synes om.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7676196585339964675/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "7e3839fb",
+   "texte_overlay": "2:\nDu går hurtigere,\nnår du er nervøs.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7676196585339964675/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "247e6d6b",
+   "texte_overlay": "3:\nRolige hænder virker\nmere troværdige.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7676196585339964675/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "fa85d782",
+   "texte_overlay": "4:\nDen, der har noget interessant\nat sige, holder blikket længere.",
+   "texte_sophia": "4:\nDen, der har noget at sige, holder\nblikket. Jeg lærer lidt hver dag\npå Sophia-appen.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7676196585339964675/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "c286f26f",
+   "texte_overlay": "5:\nEn rank ryg ændrer\ndit humør.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7676196585339964675/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "a54a9538",
+   "texte_overlay": "Vi ses snart",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7676196585339964675/7.jpg"
+  }
+ ]
+}

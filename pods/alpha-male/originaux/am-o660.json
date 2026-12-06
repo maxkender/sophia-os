@@ -1,0 +1,45 @@
+{
+ "source_id": "am-o660",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "5ef499a7-d789-4d5f-83e2-d100b7262b4b",
+ "titre": "The 5 theories that actually change your life #life #theories #mindset #men #psychology",
+ "musique_titre": "realization",
+ "musique_url": "https://www.tiktok.com/music/realization-7489031318131918849",
+ "inspirations": [
+  "5ef499a7-d789-4d5f-83e2-d100b7262b4b"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO V2, 06/12. Déclinaison G1 de la ligne 78 de la boîte (parent 5ef499a7, @millyjhino). Accroche du parent mot pour mot. Même format : « N. The … Theory » + explication. Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 5) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 06/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "7719a10d",
+   "texte_overlay": "The 5 theories that actually\nchange your life",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7628304968021298440/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "4a18da24",
+   "texte_overlay": "1. The Two-Day Theory\n\nNever skip two days in a row.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7628304968021298440/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "2d487ddb",
+   "texte_overlay": "2. The Spotlight Theory\n\nNobody watches you as much as you think.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7628304968021298440/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "b5119c5e",
+   "texte_overlay": "3. The 1% Theory\n\nOne lesson a day. A different man in a year.",
+   "texte_sophia": "3. The 1% Theory\n\nOne lesson a day on the Sophia app.\nA different man in a year.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7628304968021298440/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "3747f2d9",
+   "texte_overlay": "4. The Last Time Theory\n\nYou never know which time is the last.\n\n5. Act like it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7628304968021298440/5.jpg"
+  }
+ ]
+}

@@ -12,7 +12,21 @@
   "it": "5 argomenti da approfondire",
   "es-419": "5 temas que vale la pena explorar",
   "fr": "5 sujets qui valent le détour",
-  "es": "5 temas que vale la pena explorar"
+  "es": "5 temas que vale la pena explorar",
+  "cs": "5 témat, do kterých se vyplatí ponořit",
+  "et": "5 teemat, millesse tasub sukelduda",
+  "fi": "5 kaninkoloa, joihin kannattaa pudota",
+  "hr": "5 tema u koje se isplati zaroniti",
+  "hu": "5 téma, amibe érdemes belemerülni",
+  "lt": "5 temos, į kurias verta pasinerti",
+  "nl": "5 rabbit holes die het waard zijn",
+  "no": "5 kaninhull verdt å falle ned i",
+  "pl": "5 tematów, w które warto się zagłębić",
+  "ro": "5 subiecte în care merită să te afunzi",
+  "sl": "5 tem, v katere se splača potopiti",
+  "sr": "5 tema u koje vredi zaroniti",
+  "sv": "5 ämnen som är värda att gräva ner sig i",
+  "tr": "İçine dalmaya değer 5 konu"
  },
  "legendes": {
   "en": "5 Rabbit Holes Worth Going Down #learnontiktok #selfmastery #curiosity",
@@ -21,13 +35,27 @@
   "it": "5 argomenti da approfondire #imparacontiktok #crescitapersonale #abilità",
   "es-419": "5 temas que vale la pena explorar #aprendeentiktok #desarrollopersonal #habilidades",
   "fr": "5 sujets qui valent le détour #apprendresurtiktok #curiosité #culture",
-  "es": "5 temas que vale la pena explorar #aprendeentiktok #curiosidades #cultura"
+  "es": "5 temas que vale la pena explorar #aprendeentiktok #curiosidades #cultura",
+  "cs": "5 témat, do kterých se vyplatí ponořit #dovednosti #seberozvoj #vzdělávání",
+  "et": "5 teemat, millesse tasub sukelduda #teadmised #uudishimu #õppimine",
+  "fi": "5 kaninkoloa, joihin kannattaa pudota #tiede #itsensäkehittäminen #oppiminen",
+  "hr": "5 tema u koje se isplati zaroniti #vještine #osobnirazvoj #učenje",
+  "hu": "5 téma, amibe érdemes belemerülni #készségek #önfejlesztés #tanulás",
+  "lt": "5 temos, į kurias verta pasinerti #žinios #smalsumas #mokymasis",
+  "nl": "5 rabbit holes die het waard zijn #skills #zelfontwikkeling #leren",
+  "no": "5 kaninhull verdt å falle ned i #vitenskap #selvutvikling #læring",
+  "pl": "5 tematów, w które warto się zagłębić #umiejętności #rozwójosobisty #nauka",
+  "ro": "5 subiecte în care merită să te afunzi #abilități #dezvoltarepersonală #învățare",
+  "sl": "5 tem, v katere se splača potopiti #veščine #osebnarast #učenje",
+  "sr": "5 tema u koje vredi zaroniti #veštine #ličnirazvoj #učenje",
+  "sv": "5 ämnen som är värda att gräva ner sig i #färdigheter #självutveckling #lärande",
+  "tr": "İçine dalmaya değer 5 konu #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta C. Variante de l'accroche de fa-011 : trois nouveaux sujets (manuscrit de Voynich, pyramides, ciel bleu), aucun commun avec fa-011 ou fa-023. Sophia à l'étape 3. en, de et pt (Portugal), vidéos natives par langue, miniatures vérifiées (pas de visage tiers).",
+ "notes": "cta C. Variante de l'accroche de fa-011 : trois nouveaux sujets (manuscrit de Voynich, pyramides, ciel bleu), aucun commun avec fa-011 ou fa-023. Sophia à l'étape 3. en, de et pt (Portugal), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 06/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr (couverture et titre de fa-023, CTA C de fa-018) ; vidéos natives sauf, en anglais : cs voynich; et pyramids; hr voynich; lt voynich; lt pyramids; nl voynich; no voynich; no pyramids; sl voynich; sl pyramids. (fi voynich : vidéo anglaise, la native était trop faible.) (lt sky : vidéo anglaise, la native était trop faible.) (nl pyramids : vidéo anglaise, la native était trop faible.) (sl sky : vidéo anglaise, la native était trop faible.)",
  "slides": [
   {
    "type": "couverture",
@@ -134,6 +162,172 @@
        "bronze": true
       }
      ]
+    ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "5 TÉMAT",
+       "bronze": true
+      }
+     ],
+     "DO KTERÝCH SE VYPLATÍ",
+     "PONOŘIT"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEEMAT",
+       "bronze": true
+      }
+     ],
+     "MILLESSE TASUB",
+     "SUKELDUDA"
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "5 KANINKOLOA",
+       "bronze": true
+      }
+     ],
+     "JOIHIN KANNATTAA",
+     "PUDOTA"
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMA",
+       "bronze": true
+      }
+     ],
+     "U KOJE SE ISPLATI",
+     "ZARONITI"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "5 TÉMA",
+       "bronze": true
+      }
+     ],
+     "AMIBE ÉRDEMES",
+     "BELEMERÜLNI"
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMOS",
+       "bronze": true
+      }
+     ],
+     "Į KURIAS VERTA",
+     "PASINERTI"
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "5 RABBIT HOLES",
+       "bronze": true
+      }
+     ],
+     "DIE HET",
+     "WAARD ZIJN"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "5 KANINHULL",
+       "bronze": true
+      }
+     ],
+     "VERDT Å FALLE NED I"
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMATÓW",
+       "bronze": true
+      }
+     ],
+     "W KTÓRE WARTO",
+     "SIĘ ZAGŁĘBIĆ"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "5 SUBIECTE",
+       "bronze": true
+      }
+     ],
+     "ÎN CARE MERITĂ",
+     "SĂ TE AFUNZI"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEM",
+       "bronze": true
+      }
+     ],
+     "V KATERE SE SPLAČA",
+     "POTOPITI"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMA",
+       "bronze": true
+      }
+     ],
+     "U KOJE VREDI",
+     "ZARONITI"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "5 ÄMNEN",
+       "bronze": true
+      }
+     ],
+     "SOM ÄR VÄRDA ATT",
+     "GRÄVA NER SIG I"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "5 KONU",
+       "bronze": true
+      }
+     ],
+     "İÇİNE DALMAYA DEĞER"
     ]
    }
   },
@@ -243,6 +437,216 @@
      "duree": "21:58",
      "avatar": "https://yt3.ggpht.com/jKmPIINdkcWaWSNuqW5WAyAmbZZq6tqUO3ii3NRwcCkaGddFITvXcvlj56dZZynRemqwiV6ObaU=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "VOYNICHŮV",
+     "RUKOPIS"
+    ],
+    "video": {
+     "id": "8NS4CbBJQ84",
+     "titre": "The world’s most mysterious book - Stephen Bax",
+     "chaine": "TED-Ed",
+     "vues": "10 mil. zhlédnutí",
+     "date": "před 9 lety",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "VOYNICHI",
+     "KÄSIKIRI"
+    ],
+    "video": {
+     "id": "LUGVXhZ4XE4",
+     "titre": "Voynichi käsikiri: raamat, mida keegi ei oska lugeda | SIREL Saladused S6",
+     "chaine": "SIREL Stuudio - Saladused",
+     "vues": "51 vaatamist",
+     "date": "1 kuu eest",
+     "duree": "4:37",
+     "avatar": "https://yt3.ggpht.com/gg6Koc7tWFR4WmxoWOCeaRdzR26gr5yJPabzdIHffIkMjRGZGDYUj-7e72ElgHzN2pFbLA1pxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "VOYNICHIN",
+     "KÄSIKIRJOITUS"
+    ],
+    "video": {
+     "id": "8NS4CbBJQ84",
+     "titre": "The world’s most mysterious book - Stephen Bax",
+     "chaine": "TED-Ed",
+     "vues": "10 milj. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "4.43",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "VOYNICHEV",
+     "RUKOPIS"
+    ],
+    "video": {
+     "id": "8NS4CbBJQ84",
+     "titre": "The world’s most mysterious book - Stephen Bax",
+     "chaine": "TED-Ed",
+     "vues": "10 mil. pregleda",
+     "date": "prije 9 godina",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "A VOYNICH-",
+     "KÉZIRAT"
+    ],
+    "video": {
+     "id": "5RAYPgB9p8c",
+     "titre": "A Voynich-kézirat: a történelem legdrágább semmilye?",
+     "chaine": "Nullhipotézis",
+     "vues": "209 megtekintés",
+     "date": "4 hónappal ezelőtt",
+     "duree": "11:40",
+     "avatar": "https://yt3.ggpht.com/Rgx7H04NsaQsUaX8saUgU2Igz_9AdOiPrBtSeNztll0JblsYk4BRtiTiE5X02PNkSIq7hqVT=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "VOYNICHO",
+     "RANKRAŠTIS"
+    ],
+    "video": {
+     "id": "8NS4CbBJQ84",
+     "titre": "The world’s most mysterious book - Stephen Bax",
+     "chaine": "TED-Ed",
+     "vues": "10 mln. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "04:43",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "HET VOYNICH-",
+     "MANUSCRIPT"
+    ],
+    "video": {
+     "id": "8NS4CbBJQ84",
+     "titre": "The world’s most mysterious book - Stephen Bax",
+     "chaine": "TED-Ed",
+     "vues": "10 mln. weergaven",
+     "date": "9 jaar geleden",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "VOYNICH-",
+     "MANUSKRIPTET"
+    ],
+    "video": {
+     "id": "8NS4CbBJQ84",
+     "titre": "The world’s most mysterious book - Stephen Bax",
+     "chaine": "TED-Ed",
+     "vues": "10 mill. avspillinger",
+     "date": "for 9 år siden",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "RĘKOPIS",
+     "WOYNICZA"
+    ],
+    "video": {
+     "id": "2aFWxuMekho",
+     "titre": "Sekretna księga, której nikt nie potrafi odczytać",
+     "chaine": "Odlewnia Opowieści",
+     "vues": "34 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "23:28",
+     "avatar": "https://yt3.ggpht.com/OtnSsQAczSewSV9gDCzlIx04nsl8vSSvf5AAOJvsb44MOR8EMnwjOJ9f0eYb3_IFUm7qftAA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "MANUSCRISUL",
+     "VOYNICH"
+    ],
+    "video": {
+     "id": "2_a4dH3AB0I",
+     "titre": "Cea Mai Misterioasa Carte \"Scrisa\" Vreodata - Manuscrisul VOYNICH",
+     "chaine": "Atentie, Cad Mere!",
+     "vues": "216 K de vizionări",
+     "date": "acum 5 ani",
+     "duree": "16:02",
+     "avatar": "https://yt3.ggpht.com/zoJ6u47CNZ3h2AoxeNviBtZGxgODDMxkyVr59bLn_GFCGyuCMFKgkQmrpbbPdSCiudWUXmFhnw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "VOYNICHEV",
+     "ROKOPIS"
+    ],
+    "video": {
+     "id": "8NS4CbBJQ84",
+     "titre": "The world’s most mysterious book - Stephen Bax",
+     "chaine": "TED-Ed",
+     "vues": "10 mio. ogledov",
+     "date": "pred 9 leti",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "VOJNIČEV",
+     "RUKOPIS"
+    ],
+    "video": {
+     "id": "WElQWJtc4A8",
+     "titre": "Vojničev Rukopis: Najmisterioznija Knjiga Na Svetu",
+     "chaine": "IDIOKRATIJA",
+     "vues": "168 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "12.10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbY6m_zrXLXoqW417-VLQjYLq_xrTsg92zthcHNuDffQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VOYNICH-",
+     "MANUSKRIPTET"
+    ],
+    "video": {
+     "id": "_l9LMXMrGDk",
+     "titre": "MYSTERIET MED VOYNICHMANUSKRIPTET",
+     "chaine": "Snabb Fakta",
+     "vues": "30 557 visningar",
+     "date": "för 1 mån. sen",
+     "duree": "16:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXuTvrL7G-6oIROTHMmpz3BucafAHW05UIWwouEf9hBQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "VOYNICH",
+     "EL YAZMASI"
+    ],
+    "video": {
+     "id": "MMUxyd8t8S0",
+     "titre": "Sırrı Çözülemeyen Kitap - Voynich El Yazması",
+     "chaine": "Bebar Bilim",
+     "vues": "421 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "7:46",
+     "avatar": "https://yt3.ggpht.com/nfAC8V1mw7gX-IHILZlGTxvUBIHf76jZELOvwkCLTRjcK_boTNY1BKLdvFgMx1nazYS_GhyH52Y=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -351,6 +755,216 @@
      "duree": "9:25",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM6wSYYyXw-uwi_URvB6vZr6rUr1uvtTghcmCnHyBa2kQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "JAK SE STAVĚLY",
+     "PYRAMIDY"
+    ],
+    "video": {
+     "id": "rghxcbOYw2I",
+     "titre": "jak Egypťané ve skutečnosti stavěli pyramidy?",
+     "chaine": "segment",
+     "vues": "347 tis. zhlédnutí",
+     "date": "před 1 měsícem",
+     "duree": "23:10",
+     "avatar": "https://yt3.ggpht.com/kQiZb-TVLqc9Mm8Kz6CppWLZLaz8i-fpXEZduDT3ghRBUtIJ8UBlfUv9byD6yvFYbjyTxqKXK8o=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KUIDAS EHITATI",
+     "PÜRAMIIDE"
+    ],
+    "video": {
+     "id": "lotbZQ55SgU",
+     "titre": "How Were the Pyramids Built?",
+     "chaine": "Veritasium",
+     "vues": "9,4 mln vaatamist",
+     "date": "12 aasta eest",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MITEN PYRAMIDIT",
+     "RAKENNETTIIN"
+    ],
+    "video": {
+     "id": "Ld4iLM-nbUA",
+     "titre": "Miten pyramidit rakennettiin?",
+     "chaine": "Yksi Suuri Kysymys",
+     "vues": "184 katselukertaa",
+     "date": "2 kuukautta sitten",
+     "duree": "10.14",
+     "avatar": "https://yt3.ggpht.com/tmEFJXmHf19NLdpk9yZzGDbaKaUc_KFj_X_wNfOCHZYILPfE07wIic9l8ODEBOREAjVeT7joGQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "KAKO SU IZGRAĐENE",
+     "PIRAMIDE"
+    ],
+    "video": {
+     "id": "WrhCdisxWIQ",
+     "titre": "Tko je Zapravo i Kako Izgradio Egipatske Piramide",
+     "chaine": "Pandora JUG",
+     "vues": "80 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "10:55",
+     "avatar": "https://yt3.ggpht.com/Qi1HNEBHWH8vw5ZFcAWgdbLmG6EZOj2dK35DDQgDRtGx4n10__I3SYmDpuSv7aOknsKgfK9H=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "HOGYAN ÉPÜLTEK",
+     "A PIRAMISOK"
+    ],
+    "video": {
+     "id": "dArHz2DIA5k",
+     "titre": "Így épültek az egyiptomi piramisok, libabőrös leszek tőle.",
+     "chaine": "Kíváncsi bolygó",
+     "vues": "5,9 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "34:13",
+     "avatar": "https://yt3.ggpht.com/ZkB9JJPderFEuig92aYJC-FuMRPJip9aYs-5YCg56THCysH7f4Zmdd0JIh0d3cD2yjZyUQ3I=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAIP PASTATYTOS",
+     "PIRAMIDĖS"
+    ],
+    "video": {
+     "id": "lotbZQ55SgU",
+     "titre": "How Were the Pyramids Built?",
+     "chaine": "Veritasium",
+     "vues": "9,4 mln. peržiūrų",
+     "date": "prieš 12 metų",
+     "duree": "06:31",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "HOE DE PIRAMIDES",
+     "ZIJN GEBOUWD"
+    ],
+    "video": {
+     "id": "lotbZQ55SgU",
+     "titre": "How Were the Pyramids Built?",
+     "chaine": "Veritasium",
+     "vues": "9,4 mln. weergaven",
+     "date": "12 jaar geleden",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORDAN PYRAMIDENE",
+     "BLE BYGGET"
+    ],
+    "video": {
+     "id": "lotbZQ55SgU",
+     "titre": "How Were the Pyramids Built?",
+     "chaine": "Veritasium",
+     "vues": "9,4 mill. avspillinger",
+     "date": "for 12 år siden",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "JAK ZBUDOWANO",
+     "PIRAMIDY"
+    ],
+    "video": {
+     "id": "1LDGf0Zesqg",
+     "titre": "Jak zbudowano piramidy",
+     "chaine": "Mateusz Araszkiewicz",
+     "vues": "631 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "32:24",
+     "avatar": "https://yt3.ggpht.com/ccjhkJS6EmKnbll6Gk685smNI39c35M-oQL91EWmWZglt73JAiz2uwt53H6XTiP_vdmuBCTb=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CUM AU FOST CONSTRUITE",
+     "PIRAMIDELE"
+    ],
+    "video": {
+     "id": "cyE1yZJJm6k",
+     "titre": "Cum Au Fost Construite De Fapt Piramidele din Egipt",
+     "chaine": "Doza De Istorie",
+     "vues": "405 K de vizionări",
+     "date": "acum 6 ani",
+     "duree": "12:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nhcPk0CatDK3kEWXhLZG6gsoAOMQ5CaoYBhNIbJHxmSw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAKO SO ZGRADILI",
+     "PIRAMIDE"
+    ],
+    "video": {
+     "id": "lotbZQ55SgU",
+     "titre": "How Were the Pyramids Built?",
+     "chaine": "Veritasium",
+     "vues": "9,4 mio. ogledov",
+     "date": "pred 12 leti",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO SU IZGRAĐENE",
+     "PIRAMIDE"
+    ],
+    "video": {
+     "id": "dfArydscDII",
+     "titre": "Kako je izgrađena Velika piramida u Gizi?",
+     "chaine": "Gravitacioni manevar",
+     "vues": "643 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "18.22",
+     "avatar": "https://yt3.ggpht.com/l9XLzoQ94RirGTVnR_FnN_g7EBSXbsIwrmA8OefdPgPqAC-_4XtzLt6oey1IBAdVUuZucTIGfU0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "HUR PYRAMIDERNA",
+     "BYGGDES"
+    ],
+    "video": {
+     "id": "F50CfoekvZ8",
+     "titre": "Hur byggdes pyramiderna för 4 500 år sedan?",
+     "chaine": "ENKEL",
+     "vues": "503 visningar",
+     "date": "för 3 mån. sen",
+     "duree": "10:17",
+     "avatar": "https://yt3.ggpht.com/8X3gjx9g3zbyqPnCDSSGDOhlVphjny_FPsll0zG8HWxTrdt1yu97eb6ImOT6a2GiFo_AjtazUg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "PİRAMİTLER NASIL",
+     "İNŞA EDİLDİ"
+    ],
+    "video": {
+     "id": "0RSEzvW2ck8",
+     "titre": "Piramitler Neden ve Nasıl İnşa Edildi? | Antik Mısır",
+     "chaine": "HERODOT",
+     "vues": "116 B görüntüleme",
+     "date": "10 ay önce",
+     "duree": "36:07",
+     "avatar": "https://yt3.ggpht.com/HwwO1PRlzdOCLqBA-qKCWpiT7hfnGOFK5AVLXstJxNtfwgs3ifyvV8ROB2oj37AMfVJVMoIoKQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -444,6 +1058,188 @@
      "texte": [
       "lo que abro",
       "en vez de hacer scroll."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "JDI ZA SVOU",
+     "ZVĚDAVOSTÍ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "JÄRGI OMA",
+     "UUDISHIMU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "SEURAA",
+     "UTELIAISUUTTASI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mitä avaan",
+      "selaamisen sijaan."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "SLIJEDI SVOJU",
+     "ZNATIŽELJU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umjesto skrolanja."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "KÖVESD A",
+     "KÍVÁNCSISÁGOD"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "SEK SAVO",
+     "SMALSUMĄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ką atidarau",
+      "vietoj naršymo."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "VOLG JE",
+     "NIEUWSGIERIGHEID"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van te scrollen."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "FØLG DIN",
+     "NYSGJERRIGHET"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "IDŹ ZA SWOJĄ",
+     "CIEKAWOŚCIĄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otwieram",
+      "zamiast scrollowania."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "URMEAZĂ-ȚI",
+     "CURIOZITATEA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "SLEDI SVOJI",
+     "RADOVEDNOSTI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kar odprem",
+      "namesto skrolanja."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "PRATI SVOJU",
+     "RADOZNALOST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umesto skrolovanja."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "FÖLJ DIN",
+     "NYFIKENHET"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "MERAKININ",
+     "PEŞİNDEN GİT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
      ]
     }
    }
@@ -553,6 +1349,216 @@
      "date": "hace 9 años",
      "duree": "1:51",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "PROČ JE NEBE",
+     "MODRÉ"
+    ],
+    "video": {
+     "id": "7xtONQEQr9U",
+     "titre": "Proč je nebe modré? | What the Fact?",
+     "chaine": "iVysílání",
+     "vues": "53 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/JjEa1rPjLKddbAY6_h6n87cJhmn3pMVwcT1q8gTAdr6hRfszGIl0LQcMMCJE78lYV9CUy0FqTyk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MIKS TAEVAS",
+     "ON SININE"
+    ],
+    "video": {
+     "id": "rQDE77fbgZU",
+     "titre": "Laps küsib, teadlane vastab: miks taevas on sinine?",
+     "chaine": "Eesti Teaduste Akadeemia",
+     "vues": "334 vaatamist",
+     "date": "6 aasta eest",
+     "duree": "5:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJXcWZzxlPM039s9JdQIYRk_tV9OL09aiD7Yl3WTvhMkY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MIKSI TAIVAS",
+     "ON SININEN"
+    ],
+    "video": {
+     "id": "ggPpLRioN1A",
+     "titre": "Miksi taivas on sininen?",
+     "chaine": "Ymmärrä muutamassa minuutissa",
+     "vues": "23 katselukertaa",
+     "date": "11 kuukautta sitten",
+     "duree": "2.19",
+     "avatar": "https://yt3.ggpht.com/zMbYb3Gy-lJXJN3-wOgujg1DrdIO9bZVg1sy6hvVXQF5WSrl59fYf0Zh81FsAr6BI8YFcv3q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ZAŠTO JE NEBO",
+     "PLAVO"
+    ],
+    "video": {
+     "id": "2KP8929GNG4",
+     "titre": "Zasto Je Nebo Plavo ?",
+     "chaine": "Gledaj Ovo",
+     "vues": "57 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "3:57",
+     "avatar": "https://yt3.ggpht.com/rvSxHomW-ARN4gImEbW4jnewCYzQJ-PyHr-2Xar9LT5sie6iuPrhSs389tiky6x5m_yUuIR_ovw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MIÉRT KÉK",
+     "AZ ÉG"
+    ],
+    "video": {
+     "id": "PtNRQufcZVI",
+     "titre": "MIÉRT? Kék Az ég?",
+     "chaine": "MIértek",
+     "vues": "883 megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/NUYsd97hH2fypWIHA69eWUagMmXTUVXY423t2BU-_HEPktw3rQqvPAZxovKacxddJyZC8_ks=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KODĖL DANGUS",
+     "MĖLYNAS"
+    ],
+    "video": {
+     "id": "ehUIlhKhzDA",
+     "titre": "Why Is the Sky Blue?",
+     "chaine": "NASA Space Place",
+     "vues": "943 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "02:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m5NUo88TvQPARQJVKLU-Te8tSue00rkj1DazSxu0IluLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "WAAROM DE LUCHT",
+     "BLAUW IS"
+    ],
+    "video": {
+     "id": "t-7ffSSciK4",
+     "titre": "Waarom is de lucht blauw?",
+     "chaine": "Clipphanger",
+     "vues": "20K weergaven",
+     "date": "13 jaar geleden",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxxIwZDguWdNA0eOuAKrxr9WaAPS2CdDh77Sm868TP9A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORFOR HIMMELEN",
+     "ER BLÅ"
+    ],
+    "video": {
+     "id": "uaTs9AciYPo",
+     "titre": "Hvorfor er himmelen blå og solnedgangen rød?",
+     "chaine": "Fysikk Sina",
+     "vues": "696 avspillinger",
+     "date": "for 13 år siden",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_moXy8Vha5QAhVMyuezZV2VWPSS6uTP4PVWTgNdA8E=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "DLACZEGO NIEBO",
+     "JEST NIEBIESKIE"
+    ],
+    "video": {
+     "id": "nAWwIUH5zac",
+     "titre": "Dlaczego niebo jest niebieskie? KŚ wyjaśnia",
+     "chaine": "Komputer Świat",
+     "vues": "7 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/pahScFH5zyUXpcrrJIPHWDwxQ9svJZ8wHjSLQGL_XVath0Wen4d0-DMTKA89CiFZoqxDM0I_Dfw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "DE CE CERUL",
+     "E ALBASTRU"
+    ],
+    "video": {
+     "id": "OcH6x44J67s",
+     "titre": "De Ce Este Cerul Albastru ?",
+     "chaine": "ScinapseRo",
+     "vues": "70 K de vizionări",
+     "date": "acum 13 ani",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kUCqUMhtGFttyRUdA3BHM7IPdlTtt-FhwQaQmjAolxnSs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAKAJ JE NEBO",
+     "MODRO"
+    ],
+    "video": {
+     "id": "ehUIlhKhzDA",
+     "titre": "Why Is the Sky Blue?",
+     "chaine": "NASA Space Place",
+     "vues": "943 tis. ogledov",
+     "date": "pred 6 leti",
+     "duree": "2:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m5NUo88TvQPARQJVKLU-Te8tSue00rkj1DazSxu0IluLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ZAŠTO JE NEBO",
+     "PLAVO"
+    ],
+    "video": {
+     "id": "2KP8929GNG4",
+     "titre": "Zasto Je Nebo Plavo ?",
+     "chaine": "Gledaj Ovo",
+     "vues": "57 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "3.57",
+     "avatar": "https://yt3.ggpht.com/rvSxHomW-ARN4gImEbW4jnewCYzQJ-PyHr-2Xar9LT5sie6iuPrhSs389tiky6x5m_yUuIR_ovw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VARFÖR HIMLEN",
+     "ÄR BLÅ"
+    ],
+    "video": {
+     "id": "wL7PVHs8OGk",
+     "titre": "Varför är himlen blå? - Nyhetsmorgon (TV4)",
+     "chaine": "Nyhetsmorgon",
+     "vues": "2 289 visningar",
+     "date": "för 10 år sen",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ni_Acw6H2FrRv6PAmcrAD5XVA98kc2rBIY4YgMvZ0cuw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "GÖKYÜZÜ",
+     "NEDEN MAVİ"
+    ],
+    "video": {
+     "id": "ZBAle_30R5o",
+     "titre": "Gökyüzü Neden Mavidir? - 90 Saniyede Bilim",
+     "chaine": "Uğurlu Bilim",
+     "vues": "73 B görüntüleme",
+     "date": "10 yıl önce",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/N_0fJhE0BzZuMvhJPJWOcry2pp-ZT1YusX4iKL7Fo4wrQ_kWt1MQG0PLaoZheZXvDyTRFQ-c=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

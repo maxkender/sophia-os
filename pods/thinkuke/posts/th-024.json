@@ -1,0 +1,463 @@
+{
+ "id": "th-024",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who are hard to fool)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who are hard to fool",
+  "sr": "5 neobičnih navika ljudi koje je teško prevariti",
+  "hu": "azok 5 különös szokása, akiket nehéz becsapni",
+  "it": "5 abitudini di nicchia di chi non si fa fregare",
+  "ro": "5 obiceiuri de nișă ale celor pe care greu îi păcălești",
+  "de": "5 Gewohnheiten von Menschen, die man schwer täuscht",
+  "tr": "kandırılması zor insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kurus grūti apmānīt",
+  "pt-BR": "5 hábitos de nicho de quem é difícil de enganar",
+  "sk": "5 netypických zvykov ľudí, ktorých je ťažké oklamať",
+  "cs": "5 netypických zvyků lidí, které je těžké oklamat",
+  "hr": "5 neobičnih navika ljudi koje je teško prevariti",
+  "lt": "5 neįprasti žmonių, kuriuos sunku apgauti, įpročiai",
+  "pl": "5 niszowych nawyków ludzi, których trudno oszukać"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (5/12) dans la famille prouvée « N niche habits of … », variante neuve « people who are hard to fool ». Habitudes à nous. Source : Han van Meegeren, faussaire néerlandais qui vendit de faux Vermeer dans les années 1930-1940 et trompa les experts (procès en 1947 ; Rijksmuseum, « Han van Meegeren » ; Encyclopaedia Britannica). Artura en dernière habitude (« knowing the real thing »). 14 langues traduites à la main (5/12).",
+ "oeuvres": {
+  "images/oeuvres/theorbe-ter-borch.jpg": {
+   "musee": "The Met",
+   "id": "435717",
+   "titre": "A Woman Playing the Theorbo-Lute and a Cavalier",
+   "artiste": "Gerard ter Borch the Younger",
+   "date": "ca. 1658",
+   "url": "https://www.metmuseum.org/art/collection/search/435717"
+  },
+  "images/oeuvres/roses-fruits-fantin.jpg": {
+   "musee": "The Met",
+   "id": "436292",
+   "titre": "Still Life with Roses and Fruit",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1863",
+   "url": "https://www.metmuseum.org/art/collection/search/436292"
+  },
+  "images/oeuvres/homme-assis-ter-borch.jpg": {
+   "musee": "The Met",
+   "id": "435715",
+   "titre": "Portrait of a Seated Man",
+   "artiste": "Gerard ter Borch the Younger",
+   "date": "late 1650s or early 1660s",
+   "url": "https://www.metmuseum.org/art/collection/search/435715"
+  },
+  "images/oeuvres/mer-courbet.jpg": {
+   "musee": "The Met",
+   "id": "436021",
+   "titre": "The Sea",
+   "artiste": "Gustave Courbet",
+   "date": "1865 or later",
+   "url": "https://www.metmuseum.org/art/collection/search/436021"
+  },
+  "images/oeuvres/beaulieu-boudin.jpg": {
+   "musee": "The Met",
+   "id": "435750",
+   "titre": "Beaulieu: The Bay of Fourmis",
+   "artiste": "Eugène Boudin",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/435750"
+  },
+  "images/oeuvres/margaretha-ter-borch.jpg": {
+   "musee": "The Met",
+   "id": "459084",
+   "titre": "Margaretha van Haexbergen (1614–1676)",
+   "artiste": "Gerard ter Borch the Younger",
+   "date": "ca. 1666–67",
+   "url": "https://www.metmuseum.org/art/collection/search/459084"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/theorbe-ter-borch.jpg",
+   "en": {
+    "titre": "5 niche habits of\npeople who are hard to fool",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika ljudi\nkoje je teško prevariti",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "azok 5 különös szokása,\nakiket nehéz becsapni",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndi chi non si fa fregare",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă ale celor\npe care greu îi păcălești",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 Gewohnheiten von Menschen,\ndie man schwer täuscht",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "kandırılması zor\ninsanların 5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi cilvēkiem,\nkurus grūti apmānīt",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde quem é difícil de enganar",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov ľudí,\nktorých je ťažké oklamať",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků lidí,\nkteré je těžké oklamat",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika ljudi\nkoje je teško prevariti",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti žmonių, kuriuos\nsunku apgauti, įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków ludzi,\nktórych trudno oszukać",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/roses-fruits-fantin.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "checking the date first",
+    "texte": "before sharing an article, they look at when it was written. a lot of shocking news is just old news going around again."
+   },
+   "sr": {
+    "titre": "prvo proveriti datum",
+    "texte": "pre nego što podele članak, pogledaju kad je napisan. mnogo šokantnih vesti su samo stare vesti koje ponovo kruže."
+   },
+   "hu": {
+    "titre": "először a dátum",
+    "texte": "mielőtt megosztanának egy cikket, megnézik, mikor írták. sok megdöbbentő hír csak egy régi hír, ami újra körbejár."
+   },
+   "it": {
+    "titre": "prima controllare la data",
+    "texte": "prima di condividere un articolo, guardano quando è stato scritto. tante notizie scioccanti sono solo notizie vecchie che girano di nuovo."
+   },
+   "ro": {
+    "titre": "întâi verifică data",
+    "texte": "înainte să distribuie un articol, se uită când a fost scris. multe știri șocante sunt doar știri vechi care circulă din nou."
+   },
+   "de": {
+    "titre": "zuerst das Datum",
+    "texte": "bevor sie einen Artikel teilen, schauen sie, wann er geschrieben wurde. viele schockierende Nachrichten sind nur alte Nachrichten, die wieder die Runde machen."
+   },
+   "tr": {
+    "titre": "önce tarihe bakmak",
+    "texte": "bir haberi paylaşmadan önce ne zaman yazıldığına bakarlar. şok edici haberlerin çoğu, yeniden dolaşıma giren eski haberlerdir."
+   },
+   "lv": {
+    "titre": "vispirms datums",
+    "texte": "pirms dalīties ar rakstu, viņi paskatās, kad tas uzrakstīts. daudzas šokējošas ziņas ir tikai vecas ziņas, kas atkal klīst apkārt."
+   },
+   "pt-BR": {
+    "titre": "ver a data primeiro",
+    "texte": "antes de compartilhar uma notícia, eles olham quando ela foi escrita. muita notícia chocante é só notícia velha circulando de novo."
+   },
+   "sk": {
+    "titre": "najprv dátum",
+    "texte": "skôr než zdieľajú článok, pozrú sa, kedy bol napísaný. veľa šokujúcich správ sú len staré správy, ktoré znova kolujú."
+   },
+   "cs": {
+    "titre": "nejdřív datum",
+    "texte": "než sdílejí článek, podívají se, kdy byl napsán. spousta šokujících zpráv jsou jen staré zprávy, které znovu kolují."
+   },
+   "hr": {
+    "titre": "prvo provjeriti datum",
+    "texte": "prije nego što podijele članak, pogledaju kad je napisan. mnogo šokantnih vijesti samo su stare vijesti koje ponovno kruže."
+   },
+   "lt": {
+    "titre": "pirmiausia data",
+    "texte": "prieš dalindamiesi straipsniu, jie pažiūri, kada jis parašytas. daug šokiruojančių naujienų yra tik senos naujienos, kurios vėl sklinda."
+   },
+   "pl": {
+    "titre": "najpierw data",
+    "texte": "zanim udostępnią artykuł, sprawdzają, kiedy został napisany. wiele szokujących wiadomości to po prostu stare wiadomości, które znów krążą."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/homme-assis-ter-borch.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "what would change their mind",
+    "texte": "when they believe something strongly, they ask themselves what evidence would make them drop it. if the answer is nothing, that's a warning sign."
+   },
+   "sr": {
+    "titre": "šta bi im promenilo mišljenje",
+    "texte": "kad u nešto čvrsto veruju, pitaju se koji dokaz bi ih naterao da odustanu. ako je odgovor nijedan, to je znak upozorenja."
+   },
+   "hu": {
+    "titre": "mi változtatná meg a véleményüket",
+    "texte": "ha valamiben erősen hisznek, megkérdezik magukat, milyen bizonyíték miatt adnák fel. ha a válasz az, hogy semmi, az figyelmeztető jel."
+   },
+   "it": {
+    "titre": "cosa gli farebbe cambiare idea",
+    "texte": "quando credono fortemente in qualcosa, si chiedono quale prova li farebbe ricredere. se la risposta è nessuna, è un campanello d'allarme."
+   },
+   "ro": {
+    "titre": "ce le-ar schimba părerea",
+    "texte": "când cred ceva cu tărie, se întreabă ce dovadă i-ar face să renunțe. dacă răspunsul e niciuna, e un semnal de alarmă."
+   },
+   "de": {
+    "titre": "was ihre Meinung ändern würde",
+    "texte": "wenn sie fest an etwas glauben, fragen sie sich, welcher Beweis sie umstimmen würde. lautet die Antwort keiner, ist das ein Warnsignal."
+   },
+   "tr": {
+    "titre": "fikirlerini ne değiştirirdi",
+    "texte": "bir şeye güçlü bir şekilde inandıklarında, hangi kanıtın onları vazgeçireceğini sorarlar. cevap hiçbiri ise bu bir uyarı işaretidir."
+   },
+   "lv": {
+    "titre": "kas mainītu viņu domas",
+    "texte": "ja viņi kaut kam stingri tic, viņi sev jautā, kādi pierādījumi liktu no tā atteikties. ja atbilde ir nekādi, tā ir brīdinājuma zīme."
+   },
+   "pt-BR": {
+    "titre": "o que mudaria a opinião deles",
+    "texte": "quando acreditam muito em algo, eles se perguntam que prova os faria mudar de ideia. se a resposta é nenhuma, é um sinal de alerta."
+   },
+   "sk": {
+    "titre": "čo by zmenilo ich názor",
+    "texte": "keď niečomu pevne veria, pýtajú sa sami seba, aký dôkaz by ich prinútil od toho upustiť. ak je odpoveď žiadny, je to varovný signál."
+   },
+   "cs": {
+    "titre": "co by změnilo jejich názor",
+    "texte": "když něčemu pevně věří, ptají se sami sebe, jaký důkaz by je přiměl od toho upustit. když je odpověď žádný, je to varovný signál."
+   },
+   "hr": {
+    "titre": "što bi im promijenilo mišljenje",
+    "texte": "kad u nešto čvrsto vjeruju, pitaju se koji bi ih dokaz natjerao da odustanu. ako je odgovor nijedan, to je znak upozorenja."
+   },
+   "lt": {
+    "titre": "kas pakeistų jų nuomonę",
+    "texte": "kai jie tvirtai kuo nors tiki, klausia savęs, koks įrodymas priverstų atsisakyti. jei atsakymas jokio, tai įspėjamasis ženklas."
+   },
+   "pl": {
+    "titre": "co zmieniłoby ich zdanie",
+    "texte": "kiedy mocno w coś wierzą, pytają siebie, jaki dowód sprawiłby, że to porzucą. jeśli odpowiedź brzmi żaden, to sygnał ostrzegawczy."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/mer-courbet.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the ten-minute pause",
+    "texte": "anything that makes them instantly furious or delighted waits ten minutes before they share it. strong feelings are exactly what fake stories are built for."
+   },
+   "sr": {
+    "titre": "pauza od deset minuta",
+    "texte": "sve što ih trenutno razbesni ili oduševi čeka deset minuta pre nego što to podele. jaka osećanja su upravo ono na čemu su lažne priče sagrađene."
+   },
+   "hu": {
+    "titre": "a tízperces szünet",
+    "texte": "ami azonnal feldühíti vagy elragadtatja őket, az vár tíz percet, mielőtt megosztják. a hamis történeteket pont az erős érzésekre építik."
+   },
+   "it": {
+    "titre": "la pausa di dieci minuti",
+    "texte": "tutto ciò che li fa infuriare o entusiasmare all'istante aspetta dieci minuti prima di essere condiviso. le storie false sono costruite proprio sulle emozioni forti."
+   },
+   "ro": {
+    "titre": "pauza de zece minute",
+    "texte": "orice îi înfurie sau îi încântă pe loc așteaptă zece minute înainte să-l distribuie. poveștile false sunt construite exact pe emoțiile puternice."
+   },
+   "de": {
+    "titre": "die Zehn-Minuten-Pause",
+    "texte": "alles, was sie sofort wütend oder begeistert macht, wartet zehn Minuten, bevor sie es teilen. genau für starke Gefühle werden falsche Geschichten gebaut."
+   },
+   "tr": {
+    "titre": "on dakikalık mola",
+    "texte": "onları anında öfkelendiren ya da sevindiren her şey paylaşılmadan önce on dakika bekler. sahte hikâyeler tam da güçlü duygular için kurulur."
+   },
+   "lv": {
+    "titre": "desmit minūšu pauze",
+    "texte": "viss, kas viņus acumirklī saniknoj vai sajūsmina, gaida desmit minūtes, pirms viņi ar to dalās. viltus stāsti tiek būvēti tieši uz spēcīgām emocijām."
+   },
+   "pt-BR": {
+    "titre": "a pausa de dez minutos",
+    "texte": "tudo o que os deixa furiosos ou encantados na hora espera dez minutos antes de ser compartilhado. histórias falsas são feitas justamente para emoções fortes."
+   },
+   "sk": {
+    "titre": "desaťminútová pauza",
+    "texte": "všetko, čo ich okamžite nahnevá alebo nadchne, počká desať minút, kým to zdieľajú. falošné príbehy sú postavené práve na silných emóciách."
+   },
+   "cs": {
+    "titre": "desetiminutová pauza",
+    "texte": "všechno, co je okamžitě rozzuří nebo nadchne, počká deset minut, než to sdílejí. falešné příběhy jsou postavené právě na silných emocích."
+   },
+   "hr": {
+    "titre": "pauza od deset minuta",
+    "texte": "sve što ih trenutačno razbjesni ili oduševi čeka deset minuta prije nego što to podijele. lažne priče građene su upravo na jakim osjećajima."
+   },
+   "lt": {
+    "titre": "dešimties minučių pauzė",
+    "texte": "viskas, kas juos akimirksniu įsiutina ar sužavi, palaukia dešimt minučių, kol jie tuo pasidalija. netikros istorijos kuriamos būtent stiprioms emocijoms."
+   },
+   "pl": {
+    "titre": "dziesięć minut przerwy",
+    "texte": "wszystko, co ich natychmiast rozwściecza albo zachwyca, czeka dziesięć minut, zanim to udostępnią. fałszywe historie są budowane właśnie na silnych emocjach."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/beaulieu-boudin.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "looking at the whole chart",
+    "texte": "they check where a chart's scale starts. a line that starts at 98 instead of 0 can make a tiny change look like a disaster."
+   },
+   "sr": {
+    "titre": "pogled na ceo grafikon",
+    "texte": "proveravaju odakle počinje skala na grafikonu. linija koja počinje od 98 umesto od 0 može sitnu promenu da prikaže kao katastrofu."
+   },
+   "hu": {
+    "titre": "az egész grafikon",
+    "texte": "megnézik, honnan indul egy grafikon skálája. ha 0 helyett 98-nál kezdődik, egy apró változás is katasztrófának tűnhet."
+   },
+   "it": {
+    "titre": "guardare tutto il grafico",
+    "texte": "controllano da dove parte la scala di un grafico. una linea che parte da 98 invece che da 0 può far sembrare un disastro un cambiamento minimo."
+   },
+   "ro": {
+    "titre": "tot graficul",
+    "texte": "verifică de unde începe scala unui grafic. o linie care pornește de la 98 în loc de 0 poate face ca o schimbare mică să pară un dezastru."
+   },
+   "de": {
+    "titre": "das ganze Diagramm",
+    "texte": "sie schauen, wo die Skala eines Diagramms beginnt. eine Linie, die bei 98 statt bei 0 anfängt, lässt eine winzige Änderung wie eine Katastrophe aussehen."
+   },
+   "tr": {
+    "titre": "grafiğin tamamına bakmak",
+    "texte": "bir grafiğin ölçeğinin nereden başladığına bakarlar. 0 yerine 98'den başlayan bir çizgi, küçücük bir değişimi felaket gibi gösterebilir."
+   },
+   "lv": {
+    "titre": "visa diagramma",
+    "texte": "viņi pārbauda, no kurienes sākas diagrammas skala. līnija, kas sākas no 98, nevis no 0, var sīku izmaiņu parādīt kā katastrofu."
+   },
+   "pt-BR": {
+    "titre": "olhar o gráfico inteiro",
+    "texte": "eles conferem onde começa a escala de um gráfico. uma linha que começa em 98 em vez de 0 pode fazer uma mudança mínima parecer um desastre."
+   },
+   "sk": {
+    "titre": "celý graf",
+    "texte": "pozrú sa, odkiaľ začína stupnica grafu. čiara, ktorá začína pri 98 namiesto 0, dokáže z drobnej zmeny urobiť katastrofu."
+   },
+   "cs": {
+    "titre": "celý graf",
+    "texte": "podívají se, odkud začíná stupnice grafu. čára, která začíná u 98 místo u 0, dokáže z drobné změny udělat katastrofu."
+   },
+   "hr": {
+    "titre": "pogled na cijeli grafikon",
+    "texte": "provjeravaju odakle počinje ljestvica grafikona. crta koja počinje od 98 umjesto od 0 može sitnu promjenu prikazati kao katastrofu."
+   },
+   "lt": {
+    "titre": "visas grafikas",
+    "texte": "jie patikrina, nuo kur prasideda grafiko skalė. linija, prasidedanti nuo 98, o ne nuo 0, gali mažytį pokytį parodyti kaip katastrofą."
+   },
+   "pl": {
+    "titre": "cały wykres",
+    "texte": "sprawdzają, od czego zaczyna się skala wykresu. linia, która zaczyna się od 98 zamiast od 0, potrafi zrobić z drobnej zmiany katastrofę."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/margaretha-ter-borch.jpg",
+   "en": {
+    "titre": "knowing the real thing",
+    "texte": "in the 1940s, han van meegeren sold fake vermeers that fooled experts. eyes that know the real thing spot what's off: one masterpiece and its story every morning."
+   },
+   "sr": {
+    "titre": "poznavati pravu stvar",
+    "texte": "četrdesetih godina han van megeren prodavao je lažne vermere koji su prevarili stručnjake. oko koje zna pravu stvar vidi šta ne štima: jedno remek-delo i njegova priča svakog jutra."
+   },
+   "hu": {
+    "titre": "ismerni az igazit",
+    "texte": "az 1940-es években han van meegeren hamis vermeereket adott el, amelyek a szakértőket is becsapták. az a szem, amely ismeri az igazit, észreveszi, mi nem stimmel: minden reggel egy mestermű és a története."
+   },
+   "it": {
+    "titre": "conoscere l'originale",
+    "texte": "negli anni '40, han van meegeren vendette falsi vermeer che ingannarono gli esperti. un occhio che conosce l'originale nota cosa non torna: un capolavoro e la sua storia ogni mattina."
+   },
+   "ro": {
+    "titre": "să cunoști originalul",
+    "texte": "în anii '40, han van meegeren a vândut falsuri după vermeer care i-au păcălit pe experți. ochiul care cunoaște originalul vede ce nu se potrivește: o capodoperă și povestea ei în fiecare dimineață."
+   },
+   "de": {
+    "titre": "das Echte kennen",
+    "texte": "in den 1940er-Jahren verkaufte Han van Meegeren gefälschte Vermeers, die Experten täuschten. ein Auge, das das Echte kennt, sieht, was nicht stimmt: jeden Morgen ein Meisterwerk und seine Geschichte."
+   },
+   "tr": {
+    "titre": "gerçeğini tanımak",
+    "texte": "1940'larda han van meegeren uzmanları kandıran sahte vermeer tabloları sattı. gerçeğini tanıyan göz neyin yanlış olduğunu görür: her sabah bir şaheser ve hikâyesi."
+   },
+   "lv": {
+    "titre": "pazīt īsto",
+    "texte": "1940. gados hans van mēgerens pārdeva viltotus vermēra darbus, kas apmānīja ekspertus. acs, kas pazīst īsto, pamana, kas nav kārtībā: katru rītu viens šedevrs un tā stāsts."
+   },
+   "pt-BR": {
+    "titre": "conhecer o original",
+    "texte": "nos anos 1940, han van meegeren vendeu vermeers falsos que enganaram especialistas. o olho que conhece o original percebe o que está errado: uma obra-prima e a sua história toda manhã."
+   },
+   "sk": {
+    "titre": "poznať originál",
+    "texte": "v 40. rokoch predával han van meegeren falošné vermeerove obrazy, ktoré oklamali odborníkov. oko, ktoré pozná originál, vidí, čo nesedí: každé ráno jedno majstrovské dielo a jeho príbeh."
+   },
+   "cs": {
+    "titre": "znát originál",
+    "texte": "ve 40. letech prodával han van meegeren falešné vermeery, které oklamaly odborníky. oko, které zná originál, vidí, co nesedí: každé ráno jedno mistrovské dílo a jeho příběh."
+   },
+   "hr": {
+    "titre": "poznavati original",
+    "texte": "četrdesetih godina han van meegeren prodavao je lažne vermeere koji su prevarili stručnjake. oko koje poznaje original vidi što ne štima: jedno remek-djelo i njegova priča svako jutro."
+   },
+   "lt": {
+    "titre": "pažinti tikrą",
+    "texte": "1940-aisiais hanas van meegerenas pardavinėjo netikrus vermeerio paveikslus, kurie apgavo ekspertus. akis, kuri pažįsta tikrą, pamato, kas ne taip: kiekvieną rytą vienas šedevras ir jo istorija."
+   },
+   "pl": {
+    "titre": "znać oryginał",
+    "texte": "w latach 40. han van meegeren sprzedawał fałszywe obrazy vermeera, które oszukały ekspertów. oko, które zna oryginał, widzi, co nie gra: co rano jedno arcydzieło i jego historia."
+   }
+  }
+ ]
+}

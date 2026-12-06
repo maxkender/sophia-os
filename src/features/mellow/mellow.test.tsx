@@ -113,7 +113,8 @@ describe("03/12 : Mellow, le bloc « Get paid »", () => {
   it("un ancien posteur Ruul : la ligne d'excuse, une seule fois", () => {
     avec(<VueGetPaidMellow m={{ ...base, ancienRuul: true }} />);
     expect(screen.getAllByText(/serious problem with our payment contractor/)).toHaveLength(1);
-    expect(screen.getByTestId("mellow-excuse").textContent).toMatch(/kept and paid on Mellow.*performance bonuses/);
+    expect(screen.getByTestId("mellow-excuse").textContent).toMatch(/kept and paid on Mellow\./);
+    expect(screen.getByTestId("mellow-excuse").textContent).not.toMatch(/performance/i);
   });
 
   it("03/12 : traduit par le serveur (langue du posteur) : ses textes, {email} et la ligne fiscale traduite", () => {

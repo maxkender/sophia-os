@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o326",
+  "type_bleo": "full_test",
+  "titre": "how i keep a reading journal for school #studytok #studytips #reading",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO V2, jauge du 6/12 : 2 full tests sur 4). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle par défaut : l'élève qui comprend les références. Gestes vrais : une page par livre, une phrase par chapitre, les personnages, deux citations avec la page, le contexte de l'auteur (slide Sophia, 5), ce que j'en pense en trois lignes. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné. BLEO V2 (5/12) : 4 par jour, 2 full tests au plus.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a5ca71fa",
+      "texte_overlay": "how i keep a reading journal\nfor school",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8846f21a",
+      "texte_overlay": "one page per book.\ntitle, author, the date i started.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "468a255d",
+      "texte_overlay": "one sentence per chapter.\nwhat happened, in my own words.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "4dcd4a95",
+      "texte_overlay": "a small list of characters.\nwho they are, in 3 words.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "ab63b0f2",
+      "texte_overlay": "i add a few lines on the author's life and times.\nthat's how i'm the one who gets the references in class.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i add a few lines on the author's life and times,\nfrom a micro-learning app like the Sophia app.\nthat's how i'm the one who gets the references in class."
+    },
+    {
+      "position": 6,
+      "media_id": "2d8bbb20",
+      "texte_overlay": "two quotes, with the page number.\nready for any essay.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "4b7ae0e9",
+      "texte_overlay": "and 3 lines on what i really thought.\nhonest, not polished.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

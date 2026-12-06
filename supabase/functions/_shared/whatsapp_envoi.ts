@@ -89,6 +89,8 @@ export interface EnvoiWhatsApp {
    * restreint) : l'envoi est noté « bloque », rien ne part. Pour les relances de l'OS (l'email, lui, part toujours).
    */
   sauterSiInjoignable?: boolean;
+  /** 04/12 : texte libre envoyé en réponse à ce message (wamid cité), dans le même fil. */
+  repondreA?: string | null;
 }
 
 /**
@@ -181,7 +183,7 @@ export async function envoyerWhatsApp(db: Db, envoi: EnvoiWhatsApp): Promise<{ o
     await db.from("whatsapp_envois").update({ statut: "echec", erreur: "WHATSAPP_PHONE_NUMBER_ID absent", echec_at: new Date().toISOString() }).eq("id", id);
     return { ok: false, id, statut: "echec", erreur: "WHATSAPP_PHONE_NUMBER_ID absent" };
   }
-  const corps = o.modele ? corpsModele(numero, o.modele.nom, o.modele.langue, o.modele.variables) : corpsTexte(numero, String(o.texte ?? ""));
+  const corps = o.modele ? corpsModele(numero, o.modele.nom, o.modele.langue, o.modele.variables) : corpsTexte(numero, String(o.texte ?? ""), o.repondreA ?? null);
   let r = await graph(`${phoneId}/messages`, { method: "POST", body: corps });
   // 30/11 : Meta refuse la version traduite quand le texte rempli dépasse sa limite (132005) : le même modèle part
   // en anglais, sur la même ligne (même clé, compté une seule fois), et la langue notée devient l'anglais.

@@ -1470,7 +1470,7 @@ async function boite(request: Request, supabase: Supabase, body: Record<string, 
     { data: rythmes },
   ] = await Promise.all([
     supabase.rpc("bleo_boite_posts", { p_label_id: pod.label_id, p_limite: limite }),
-    supabase.from("bleo_jauge").select("familles_en_boite, par_jour, semaines, part_full_test").eq("pod", pod.slug).maybeSingle(),
+    supabase.from("bleo_jauge").select("familles_en_boite, par_jour, semaines, part_full_test, full_tests_quota, quota_raison").eq("pod", pod.slug).maybeSingle(),
     supabase.from("reglages").select("valeur").eq("cle", "bleo").maybeSingle(),
     supabase
       .from("pod_livraisons")
@@ -1533,7 +1533,13 @@ async function boite(request: Request, supabase: Supabase, body: Record<string, 
       semaines: jauge?.semaines ?? null,
       part_full_test: part,
       par_jour: parJour,
-      full_tests_du_jour: fullTestsDuJour(parJour, part, jour, voie === 1 && enBoite === 0),
+      // 0976 (BLEO V2) : un podz d'un label mixte a un quota de full tests par jour ;
+      // le guichet refuse le full test de trop (quota_full_tests), boîte vide comprise.
+      full_tests_du_jour: jauge?.full_tests_quota != null
+        ? Math.min(Math.max(0, Math.round(parJour)), Number(jauge.full_tests_quota))
+        : fullTestsDuJour(parJour, part, jour, voie === 1 && enBoite === 0),
+      full_tests_quota: jauge?.full_tests_quota ?? null,
+      quota_raison: jauge?.quota_raison ?? null,
     },
     // 0654 (remakes) : langues déclarées, comptes du label par langue, langues
     // à livrer ; et les commandes de rattrapage, dans l'ordre où les faire.

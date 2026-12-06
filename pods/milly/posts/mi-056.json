@@ -1,0 +1,741 @@
+{
+ "id": "mi-056",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7704963048049495326",
+  "vues": 38000,
+  "publie_le": "2026-11-10",
+  "accroche": "How to / overcome / a Dopamine / Crash"
+ },
+ "fond": "gris_clair",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "66d8f1c1-f310-42d2-b141-9fdbef0a7659",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Déclinaison G2 de mi-036 « How to overcome a Dopamine Crash » (ligne 1 de la boîte du 06/12, 2/3 ; passages it 2,9 k vues r 5,55 et tr 2,6 k) : même promesse, autres mots (« How to bounce back when Nothing feels Fun »), autres conseils que mi-020, mi-036 et mi-053, autres images, autre fond, autre CTA. Rien de médical ni de produit ; pas de « dopamine detox ». Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : écouter une musique qu'on aime libère de la dopamine dans le striatum, pendant l'attente du passage préféré et à son sommet (Salimpoor et al., Nature Neuroscience 2011) ; attendre une expérience (un voyage, un concert) rend plus heureux et plus enthousiaste qu'attendre un objet (Kumar, Killingsworth et Gilovich, Psychological Science 2014) ; des clients à qui l'on demandait d'avoir un vrai petit échange avec le barista sortaient de bien meilleure humeur que ceux à qui l'on demandait d'être efficaces (Sandstrom et Dunn, Social Psychological and Personality Science 2014). 11 langues. Images : banque (irm-sagittale, synapse, cerveau-frontal), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to bounce back when Nothing feels Fun",
+  "fr": "Comment rebondir quand plus rien n'est fun",
+  "es": "Cómo recuperarte cuando nada te divierte",
+  "es-419": "Cómo recuperarte cuando nada te divierte",
+  "it": "Come ripartire quando niente ti diverte",
+  "tr": "Hiçbir şey eğlenceli gelmediğinde nasıl toparlanırsın",
+  "pt-BR": "Como se recuperar quando nada tem graça",
+  "sl": "Kako se pobrati, ko te nič ne veseli",
+  "hr": "Kako se oporaviti kad te ništa ne veseli",
+  "de": "Wie du wieder hochkommst, wenn nichts mehr Spaß macht",
+  "hu": "Hogyan állj talpra, ha semmi sem okoz örömet"
+ },
+ "legendes": {
+  "en": "when everything feels flat, start small #dopamine #motivation #brain #mentalhealth #neuroscience",
+  "fr": "quand tout paraît plat, commence petit #dopamine #motivation #cerveau #santémentale #neurosciences",
+  "es": "cuando todo parece plano, empieza por algo pequeño #dopamina #motivación #cerebro #saludmental #neurociencia",
+  "es-419": "cuando todo se siente plano, empieza por algo pequeño #dopamina #motivación #cerebro #saludmental #neurociencia",
+  "it": "quando tutto sembra piatto, inizia in piccolo #dopamina #motivazione #cervello #salutementale #neuroscienze",
+  "tr": "her şey yavan geldiğinde küçük başla #dopamin #motivasyon #beyin #ruhsağlığı #nörobilim",
+  "pt-BR": "quando tudo parece sem graça, comece pequeno #dopamina #motivacao #cerebro #saudemental #neurociencia",
+  "sl": "ko je vse plehko, začni z malim #dopamin #motivacija #možgani #duševnozdravje #nevroznanost",
+  "hr": "kad je sve bezvoljno, kreni od malog #dopamin #motivacija #mozak #mentalnozdravlje #neuroznanost",
+  "de": "wenn sich alles flach anfühlt, fang klein an #dopamin #motivation #gehirn #mentalegesundheit #neurowissenschaft",
+  "hu": "ha minden laposnak tűnik, kezdd kicsiben #dopamin #motiváció #agy #mentálisegészség #idegtudomány"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-sagittale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to bounce back when",
+      "taille": "petit"
+     },
+     {
+      "t": "Nothing",
+      "taille": "grand"
+     },
+     {
+      "t": "Feels Fun",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment rebondir quand",
+      "taille": "petit"
+     },
+     {
+      "t": "plus rien",
+      "taille": "grand"
+     },
+     {
+      "t": "n'est Fun",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo recuperarte cuando",
+      "taille": "petit"
+     },
+     {
+      "t": "Nada",
+      "taille": "grand"
+     },
+     {
+      "t": "te Divierte",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo recuperarte cuando",
+      "taille": "petit"
+     },
+     {
+      "t": "Nada",
+      "taille": "grand"
+     },
+     {
+      "t": "te Divierte",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come ripartire quando",
+      "taille": "petit"
+     },
+     {
+      "t": "Niente",
+      "taille": "grand"
+     },
+     {
+      "t": "ti Diverte",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Hiçbir Şey",
+      "taille": "grand"
+     },
+     {
+      "t": "eğlenceli gelmediğinde",
+      "taille": "petit"
+     },
+     {
+      "t": "Nasıl Toparlanırsın",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como se recuperar quando",
+      "taille": "petit"
+     },
+     {
+      "t": "Nada",
+      "taille": "grand"
+     },
+     {
+      "t": "tem Graça",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako se pobrati, ko te",
+      "taille": "petit"
+     },
+     {
+      "t": "Nič",
+      "taille": "grand"
+     },
+     {
+      "t": "ne Veseli",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako se oporaviti kad te",
+      "taille": "petit"
+     },
+     {
+      "t": "Ništa",
+      "taille": "grand"
+     },
+     {
+      "t": "ne Veseli",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du wieder hochkommst,",
+      "taille": "petit"
+     },
+     {
+      "t": "wenn Nichts",
+      "taille": "grand"
+     },
+     {
+      "t": "mehr Spaß macht",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan állj talpra, ha",
+      "taille": "petit"
+     },
+     {
+      "t": "Semmi sem",
+      "taille": "grand"
+     },
+     {
+      "t": "Okoz Örömet",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Listen To A Song You Love",
+    "blocs": [
+     {
+      "p": "Music is one of the cleanest rewards you have. Brain scans showed that listening to a favourite song releases dopamine in the striatum, both while you wait for the best part and when it arrives."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Play one song you love from start to finish, eyes closed, without scrolling at the same time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Écoute une chanson que tu aimes",
+    "blocs": [
+     {
+      "p": "La musique est l'une des récompenses les plus saines que tu aies. Des scanners ont montré qu'écouter une chanson préférée libère de la dopamine dans le striatum, pendant qu'on attend le meilleur passage et quand il arrive."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Mets une chanson que tu aimes du début à la fin, les yeux fermés, sans scroller en même temps."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Escucha una canción que te encante",
+    "blocs": [
+     {
+      "p": "La música es una de las recompensas más sanas que tienes. Los escáneres mostraron que escuchar una canción favorita libera dopamina en el estriado, mientras esperas la mejor parte y cuando llega."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Pon una canción que te encante de principio a fin, con los ojos cerrados y sin hacer scroll a la vez."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Escucha una canción que te encante",
+    "blocs": [
+     {
+      "p": "La música es una de las recompensas más sanas que tienes. Los escaneos mostraron que escuchar una canción favorita libera dopamina en el estriado, mientras esperas la mejor parte y cuando llega."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Pon una canción que te encante de principio a fin, con los ojos cerrados y sin hacer scroll al mismo tiempo."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Ascolta una canzone che ami",
+    "blocs": [
+     {
+      "p": "La musica è una delle ricompense più sane che hai. Le scansioni cerebrali hanno mostrato che ascoltare una canzone preferita libera dopamina nello striato, mentre aspetti il passaggio migliore e quando arriva."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Metti una canzone che ami dall'inizio alla fine, a occhi chiusi, senza scrollare nel frattempo."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Sevdiğin bir şarkıyı dinle",
+    "blocs": [
+     {
+      "p": "Müzik, elindeki en temiz ödüllerden biridir. Beyin taramaları, sevilen bir şarkıyı dinlemenin striatumda dopamin salgılattığını gösterdi: hem en güzel kısmı beklerken hem de o kısım geldiğinde."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Sevdiğin bir şarkıyı baştan sona, gözlerin kapalı ve aynı anda ekran kaydırmadan dinle."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Ouça uma música que você ama",
+    "blocs": [
+     {
+      "p": "A música é uma das recompensas mais saudáveis que você tem. Exames de imagem mostraram que ouvir uma música favorita libera dopamina no estriado, enquanto você espera a melhor parte e quando ela chega."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Coloque uma música que você ama do começo ao fim, de olhos fechados, sem rolar a tela ao mesmo tempo."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Poslušaj pesem, ki jo imaš rad",
+    "blocs": [
+     {
+      "p": "Glasba je ena najbolj zdravih nagrad, ki jih imaš. Slikanje možganov je pokazalo, da poslušanje najljubše pesmi sprošča dopamin v striatumu, ko čakaš na najboljši del in ko ta pride."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Zavrti pesem, ki jo imaš rad, od začetka do konca, z zaprtimi očmi in brez hkratnega brskanja po telefonu."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Poslušaj pjesmu koju voliš",
+    "blocs": [
+     {
+      "p": "Glazba je jedna od najzdravijih nagrada koje imaš. Snimanja mozga pokazala su da slušanje omiljene pjesme oslobađa dopamin u striatumu, dok čekaš najbolji dio i kad on stigne."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Pusti pjesmu koju voliš od početka do kraja, zatvorenih očiju i bez istodobnog listanja mobitela."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Hör einen Song, den du liebst",
+    "blocs": [
+     {
+      "p": "Musik ist eine der saubersten Belohnungen, die du hast. Hirnscans zeigten, dass ein Lieblingssong Dopamin im Striatum freisetzt, während du auf die beste Stelle wartest und wenn sie kommt."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Hör einen Song, den du liebst, von Anfang bis Ende, mit geschlossenen Augen und ohne nebenbei zu scrollen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Hallgass meg egy dalt, amit szeretsz",
+    "blocs": [
+     {
+      "p": "A zene az egyik legtisztább jutalom, ami a kezedben van. Agyi felvételek szerint egy kedvenc dal hallgatása dopamint szabadít fel a striatumban, miközben a legjobb részre vársz, és amikor megérkezik."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Hallgass meg egy dalt, amit szeretsz, az elejétől a végéig, csukott szemmel, közben görgetés nélkül."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Give Yourself Something To Look Forward To",
+    "blocs": [
+     {
+      "p": "Anticipation is a reward in itself. In studies, people waiting for an experience, like a trip or a concert, felt happier and more excited than people waiting for something they had bought."
+     },
+     {
+      "p": "A small plan works too. End each day with something you chose on purpose, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Offre-toi quelque chose à attendre",
+    "blocs": [
+     {
+      "p": "L'attente est une récompense en soi. Dans des études, les personnes qui attendaient une expérience, comme un voyage ou un concert, étaient plus heureuses et plus enthousiastes que celles qui attendaient un objet acheté."
+     },
+     {
+      "p": "Un petit projet marche aussi. Termine chaque journée par quelque chose que tu as choisi exprès, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Date algo que esperar",
+    "blocs": [
+     {
+      "p": "La espera es una recompensa en sí misma. En varios estudios, quienes esperaban una experiencia, como un viaje o un concierto, se sentían más felices e ilusionados que quienes esperaban algo que habían comprado."
+     },
+     {
+      "p": "Un plan pequeño también sirve. Termina cada día con algo que hayas elegido a propósito, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Date algo que esperar",
+    "blocs": [
+     {
+      "p": "La espera es una recompensa en sí misma. En varios estudios, las personas que esperaban una experiencia, como un viaje o un concierto, se sentían más felices y emocionadas que las que esperaban algo que habían comprado."
+     },
+     {
+      "p": "Un plan pequeño también funciona. Cierra cada día con algo que elegiste a propósito, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Datti qualcosa da aspettare",
+    "blocs": [
+     {
+      "p": "L'attesa è già una ricompensa. Negli studi, chi aspettava un'esperienza, come un viaggio o un concerto, si sentiva più felice ed entusiasta di chi aspettava un oggetto comprato."
+     },
+     {
+      "p": "Va bene anche un piccolo piano. Chiudi ogni giornata con qualcosa che hai scelto apposta, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Kendine dört gözle bekleyeceğin bir şey ver",
+    "blocs": [
+     {
+      "p": "Beklemek başlı başına bir ödüldür. Araştırmalarda bir deneyimi, örneğin bir geziyi ya da konseri bekleyenler, satın aldıkları bir eşyayı bekleyenlerden daha mutlu ve heyecanlı hissetti."
+     },
+     {
+      "p": "Küçük bir plan da işe yarar. Her günü bilerek seçtiğin bir şeyle bitir, bir antrenman gibi: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Tenha algo pelo que esperar",
+    "blocs": [
+     {
+      "p": "A expectativa já é uma recompensa. Em estudos, quem esperava uma experiência, como uma viagem ou um show, se sentia mais feliz e animado do que quem esperava algo que tinha comprado."
+     },
+     {
+      "p": "Um plano pequeno também funciona. Termine cada dia com algo que você escolheu de propósito, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Daj si nekaj, česar se veseliš",
+    "blocs": [
+     {
+      "p": "Pričakovanje je že samo nagrada. V raziskavah so bili ljudje, ki so čakali na doživetje, kot je izlet ali koncert, srečnejši in bolj navdušeni od tistih, ki so čakali na kupljeno stvar."
+     },
+     {
+      "p": "Deluje tudi majhen načrt. Vsak dan končaj z nečim, kar si izbral namenoma, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Daj si nešto čemu se veseliš",
+    "blocs": [
+     {
+      "p": "Iščekivanje je samo po sebi nagrada. U istraživanjima su ljudi koji su čekali neko iskustvo, poput putovanja ili koncerta, bili sretniji i uzbuđeniji od onih koji su čekali kupljenu stvar."
+     },
+     {
+      "p": "I mali plan vrijedi. Završi svaki dan nečim što si namjerno odabrao, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Gib dir etwas zum Vorfreuen",
+    "blocs": [
+     {
+      "p": "Vorfreude ist schon eine Belohnung. In Studien waren Menschen, die auf ein Erlebnis wie eine Reise oder ein Konzert warteten, glücklicher und aufgeregter als jene, die auf einen gekauften Gegenstand warteten."
+     },
+     {
+      "p": "Ein kleiner Plan reicht auch. Beende jeden Tag mit etwas, das du bewusst gewählt hast, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Legyen valami, amit várhatsz",
+    "blocs": [
+     {
+      "p": "A várakozás már önmagában jutalom. Vizsgálatokban azok, akik egy élményre, például egy utazásra vagy koncertre vártak, boldogabbak és izgatottabbak voltak, mint akik egy megvett tárgyra vártak."
+     },
+     {
+      "p": "Egy kis terv is működik. Minden napot zárj valamivel, amit szándékosan választottál, mint egy edzést: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Talk To Someone New",
+    "blocs": [
+     {
+      "p": "Tiny conversations lift your mood more than you expect. Customers asked to have a genuine little chat with the barista left a coffee shop in a much better mood than those asked to be quick and efficient."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Today, ask one person a real question and listen to the answer."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Parle à quelqu'un de nouveau",
+    "blocs": [
+     {
+      "p": "Les petites conversations remontent le moral plus qu'on ne le croit. Des clients à qui l'on demandait d'échanger vraiment quelques mots avec le barista sortaient du café de bien meilleure humeur que ceux à qui l'on demandait d'être rapides et efficaces."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Aujourd'hui, pose une vraie question à quelqu'un et écoute la réponse."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Habla con alguien nuevo",
+    "blocs": [
+     {
+      "p": "Las conversaciones pequeñas suben el ánimo más de lo que crees. A los clientes a los que se pidió charlar de verdad un momento con el barista salieron de la cafetería de mucho mejor humor que a los que se pidió ser rápidos y eficientes."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Hoy, hazle a alguien una pregunta de verdad y escucha la respuesta."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Habla con alguien nuevo",
+    "blocs": [
+     {
+      "p": "Las conversaciones pequeñas levantan el ánimo más de lo que crees. Los clientes a quienes se les pidió platicar de verdad un momento con el barista salieron de la cafetería de mucho mejor humor que aquellos a quienes se les pidió ser rápidos y eficientes."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Hoy, hazle a alguien una pregunta de verdad y escucha la respuesta."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Parla con qualcuno di nuovo",
+    "blocs": [
+     {
+      "p": "Le piccole conversazioni migliorano l'umore più di quanto pensi. I clienti a cui era stato chiesto di scambiare davvero due parole con il barista uscivano dal bar di umore molto migliore di quelli a cui era stato chiesto di essere rapidi ed efficienti."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Oggi fai a qualcuno una domanda vera e ascolta la risposta."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Yeni biriyle konuş",
+    "blocs": [
+     {
+      "p": "Küçük sohbetler ruh halini sandığından çok yükseltir. Baristayla gerçekten birkaç kelime sohbet etmeleri istenen müşteriler, hızlı ve verimli olmaları istenenlere göre kafeden çok daha iyi bir ruh haliyle çıktı."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Bugün birine gerçek bir soru sor ve cevabını dinle."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Converse com alguém novo",
+    "blocs": [
+     {
+      "p": "Pequenas conversas melhoram o humor mais do que você imagina. Clientes que foram orientados a conversar de verdade por um instante com o barista saíram da cafeteria de humor bem melhor do que os orientados a ser rápidos e eficientes."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Hoje, faça a alguém uma pergunta de verdade e ouça a resposta."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Pogovori se z nekom novim",
+    "blocs": [
+     {
+      "p": "Kratki pogovori izboljšajo razpoloženje bolj, kot bi pričakoval. Stranke, ki so jih prosili, naj z baristo res malo poklepetajo, so kavarno zapustile precej bolje razpoložene od tistih, ki so jih prosili, naj bodo hitre in učinkovite."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Danes nekomu postavi pravo vprašanje in prisluhni odgovoru."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Razgovaraj s nekim novim",
+    "blocs": [
+     {
+      "p": "Kratki razgovori podižu raspoloženje više nego što misliš. Kupci od kojih se tražilo da zaista malo popričaju s baristom izašli su iz kafića puno boljeg raspoloženja od onih od kojih se tražilo da budu brzi i učinkoviti."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Danas nekome postavi pravo pitanje i saslušaj odgovor."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Sprich mit jemand Neuem",
+    "blocs": [
+     {
+      "p": "Kleine Gespräche heben die Stimmung mehr, als du denkst. Kunden, die echt kurz mit dem Barista plaudern sollten, verließen das Café in deutlich besserer Stimmung als jene, die schnell und effizient sein sollten."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Stell heute jemandem eine echte Frage und hör dir die Antwort an."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Beszélgess valaki újjal",
+    "blocs": [
+     {
+      "p": "A rövid beszélgetések jobban feldobják a hangulatot, mint gondolnád. Azok a vendégek, akiket arra kértek, hogy tényleg váltsanak pár szót a baristával, sokkal jobb hangulatban hagyták el a kávézót, mint akiket arra kértek, hogy legyenek gyorsak és hatékonyak."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Ma tegyél fel valakinek egy igazi kérdést, és hallgasd meg a választ."
+     }
+    ]
+   }
+  }
+ ]
+}

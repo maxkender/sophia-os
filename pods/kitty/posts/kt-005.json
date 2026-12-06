@@ -1,0 +1,650 @@
+{
+  "id": "kt-005",
+  "format": "remake",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7703387011255717150",
+    "vues": 20100,
+    "publie_le": "2026-11-02",
+    "accroche": "top 4 disgusting habits making your face uglier: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "top 4 disgusting habits making your face uglier",
+    "hu": "4 gusztustalan szokás, ami csúnyítja az arcod",
+    "sr": "4 odvratne navike koje ti kvare lice",
+    "it": "4 abitudini disgustose che ti imbruttiscono il viso",
+    "ro": "4 obiceiuri dezgustătoare care îți urâțesc fața",
+    "pt-BR": "4 hábitos nojentos que deixam seu rosto mais feio",
+    "tr": "yüzünü çirkinleştiren 4 iğrenç alışkanlık"
+  },
+  "legendes": {
+    "en": "4 gross habits your face pays for (with the studies) 🥛\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "4 gusztustalan szokás, amit az arcod fizet meg (tanulmányokkal) 🥛\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "4 odvratne navike koje plaća tvoje lice (uz studije) 🥛\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "4 abitudini disgustose che il tuo viso paga (con gli studi) 🥛\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "4 obiceiuri dezgustătoare pe care le plătește fața ta (cu studiile) 🥛\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "4 hábitos nojentos que o seu rosto paga (com os estudos) 🥛\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "yüzünün bedelini ödediği 4 iğrenç alışkanlık (çalışmalarıyla) 🥛\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "Safe In Your Skin",
+    "url": "https://www.tiktok.com/music/safe-in-your-skin-6930727292118009857"
+  },
+  "notes": "FULL TEST (accroche jamais faite chez nous) fait SANS IA sur SES slides au pixel près : son post à 20 k du 02/11, « top 4 disgusting habits making your face uglier: (backed by actual research & studies) » (images/source/7703387011255717150, provenance de chaque slide dans `images`). Études vérifiées : Kwok et al., 2015, AJIC (23 contacts visage par heure) ; Chularojanamontri et al., 2014, J Clin Aesthet Dermatol (« Moisturizers for acne: what are their constituents? » : ses composants varient ; son « most products on shelves aren't formulated the way people assume » rendu exact) ; Juhl et al., 2018, Nutrients (méta-analyse, 78 529 personnes, lait et acné ; son « skim milk the biggest offender » adouci en « skim milk included ») ; Baldwin et al., 2021, Am J Clin Dermatol (50 ans de rétinoïdes topiques : l'irritation, cause d'abandon). Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : son conseil (acheter sans vérifier) garde son étude ; sa phrase d'appli (« i use the acnera app to check if a moisturizer is actually non comedogenic ») devient « i check my plate the same way: i use the Calyra app… », rien sur la peau ; sa carte App Store → la vraie carte calories et macros (libellés traduits) et le logo. Photos remplacées par la banque (toutes recadrées sans marque lisible ni visage) : couverture (Madison Beer) → un vase de tulipes ; slide 2 (une scène de film, un visage) → des mains autour d'une tasse, une fille cachée derrière un livre ; slide 3 (CeraVe, une joue) → des outils gua sha et une assiette saumon, riz, crudités ; slide 4 (deux visages) → des mains autour d'un latte, un verre de lait sur une petite table ; slide 5 (un tas de produits de marque) → un matcha latte sur un livre ouvert. Son ventre et son chaton restent. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7703387011255717150/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7703387011255717150",
+      "slide": 1
+    },
+    "images/source/7703387011255717150/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7703387011255717150",
+      "slide": 2
+    },
+    "images/source/7703387011255717150/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7703387011255717150",
+      "slide": 3
+    },
+    "images/source/7703387011255717150/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7703387011255717150",
+      "slide": 4
+    },
+    "images/source/7703387011255717150/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7703387011255717150",
+      "slide": 5
+    },
+    "images/source/7703387011255717150/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7703387011255717150",
+      "slide": 6
+    },
+    "images/banque/etagere-tulipes.jpg": {
+      "source": "banque",
+      "banque": "1b36e805-797f-4b91-a78c-29d9d1bd45f9"
+    },
+    "images/banque/mains-tasse.jpg": {
+      "source": "banque",
+      "banque": "00ba245c-5a73-430d-a879-afa72fb84841"
+    },
+    "images/banque/etagere-nuit.jpg": {
+      "source": "banque",
+      "banque": "26c5bf95-9306-409f-90d4-581b09f84e7d"
+    },
+    "images/banque/outils-gua-sha.jpg": {
+      "source": "banque",
+      "banque": "28059057-0b46-4c4b-b73c-bac8a4d8800c"
+    },
+    "images/banque/assiette-saumon.jpg": {
+      "source": "banque",
+      "banque": "234582ad-c356-4600-ad42-15f9c466b990"
+    },
+    "images/banque/mains-lunettes.jpg": {
+      "source": "banque",
+      "banque": "00c54044-7130-4b08-834d-c4f6ffc628b7"
+    },
+    "images/banque/matcha-livre.jpg": {
+      "source": "banque",
+      "banque": "2de7892a-57bb-445d-b25e-d147e2bd3205"
+    },
+    "images/banque/table-lait.jpg": {
+      "source": "banque",
+      "banque": "4dcd4a95-11f5-4597-a9dd-c9f08fdc8732"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7703387011255717150/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            562,
+            960,
+            206
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            798,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            936,
+            519,
+            422
+          ],
+          "src": "images/banque/etagere-tulipes.jpg",
+          "cadre": [
+            0,
+            560,
+            470,
+            382
+          ],
+          "garder": [
+            385,
+            930,
+            140,
+            120
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1372,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "top 4 disgusting habits\nmaking your face uglier:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 gusztustalan szokás,\nami csúnyítja az arcod:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 odvratne navike\nkoje ti kvare lice:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 abitudini disgustose\nche ti imbruttiscono il viso:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 obiceiuri dezgustătoare\ncare îți urâțesc fața:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 hábitos nojentos que\ndeixam seu rosto mais feio:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "yüzünü çirkinleştiren\n4 iğrenç alışkanlık:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7703387011255717150/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            300
+          ],
+          "taille": 56,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            584,
+            487,
+            408
+          ],
+          "src": "images/banque/mains-tasse.jpg",
+          "cadre": [
+            600,
+            386,
+            780,
+            655
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            567,
+            584,
+            348,
+            408
+          ],
+          "src": "images/banque/etagere-nuit.jpg",
+          "cadre": [
+            512,
+            0,
+            888,
+            1041
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1032,
+            857,
+            600
+          ]
+        }
+      ],
+      "en": {
+        "t": "your hands are basically a delivery service for bacteria",
+        "c": "one study filmed people and counted: the average came out to **23 face touches an hour**, way more than anyone would guess.\n\n**your hands pick up everything right before, and all of it rides straight onto your skin.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "hu": {
+        "t": "a kezed lényegében egy baktériumfutár",
+        "c": "egy vizsgálatban videóra vették az embereket és megszámolták: átlagosan **óránként 23-szor nyúltak az arcukhoz**, sokkal többször, mint bárki gondolná.\n\n**a kezed mindent felszed előtte, és mindez egyenesen a bőrödre utazik.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "sr": {
+        "t": "ruke su ti praktično dostava za bakterije",
+        "c": "jedna studija je snimala ljude i brojala: u proseku su **dodirivali lice 23 puta na sat**, mnogo više nego što bi iko pomislio.\n\n**ruke pokupe sve pre toga, i sve to putuje pravo na tvoju kožu.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "it": {
+        "t": "le tue mani sono un servizio di consegna per batteri",
+        "c": "uno studio ha filmato delle persone e ha contato: in media **si toccavano il viso 23 volte all'ora**, molto più di quanto chiunque immaginerebbe.\n\n**le tue mani raccolgono tutto prima, e tutto finisce dritto sulla tua pelle.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "ro": {
+        "t": "mâinile tale sunt practic un serviciu de livrare pentru bacterii",
+        "c": "un studiu a filmat oameni și a numărat: în medie **își atingeau fața de 23 de ori pe oră**, mult mai des decât ar crede oricine.\n\n**mâinile adună tot ce ating înainte, și totul ajunge direct pe pielea ta.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "pt-BR": {
+        "t": "suas mãos são praticamente um delivery de bactérias",
+        "c": "um estudo filmou pessoas e contou: em média elas **tocavam o rosto 23 vezes por hora**, muito mais do que qualquer um imaginaria.\n\n**suas mãos pegam tudo antes, e tudo isso pega carona direto pra sua pele.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "tr": {
+        "t": "ellerin resmen bir bakteri kuryesi",
+        "c": "bir çalışma insanları kameraya aldı ve saydı: ortalama **saatte 23 kez yüzlerine dokundular**, kimsenin tahmin edeceğinden çok daha fazla.\n\n**ellerin önce her şeyi toplar, sonra hepsi doğrudan cildine taşınır.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      }
+    },
+    {
+      "image": "images/source/7703387011255717150/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            222
+          ],
+          "taille": 58,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            513,
+            450,
+            408
+          ],
+          "src": "images/banque/outils-gua-sha.jpg",
+          "cadre": [
+            230,
+            590,
+            820,
+            745
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            513,
+            486,
+            404
+          ],
+          "src": "images/banque/assiette-saumon.jpg",
+          "cadre": [
+            0,
+            150,
+            756,
+            628
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            960,
+            860,
+            440
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1420,
+            960,
+            270
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1702,
+            856,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "t": "buying products without checking",
+        "c": "a review of moisturizers sold for acne-prone skin found **their ingredients vary a lot**, and whether one suits you comes down to **the full ingredient list**, not the claim on the front.\n\n**i check my plate the same way: i use the Calyra app, one photo and it estimates the calories and macros.**",
+        "src": "[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "termékeket veszel utánanézés nélkül",
+        "c": "egy áttekintés a pattanásos bőrre szánt hidratálókról azt találta, hogy **az összetevőik nagyon eltérőek**, és hogy neked való-e, az **a teljes összetevőlistán múlik**, nem az elején lévő ígéreten.\n\n**a tányéromat is így ellenőrzöm: a Calyra alkalmazással, egy fotó, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "kupuješ proizvode bez provere",
+        "c": "pregled hidratantnih krema za kožu sklonu aknama pokazao je da **im se sastojci mnogo razlikuju**, i da li ti neka odgovara zavisi od **celog spiska sastojaka**, a ne od obećanja na prednjoj strani.\n\n**i tanjir proveravam isto: koristim aplikaciju Calyra, jedna fotografija i ona proceni kalorije i makroe.**",
+        "src": "[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "compri prodotti senza controllare",
+        "c": "una revisione delle creme idratanti per pelli a tendenza acneica ha rilevato che **gli ingredienti variano molto**, e se una fa per te dipende dalla **lista completa degli ingredienti**, non dalla promessa sul davanti.\n\n**controllo il piatto allo stesso modo: uso l'app Calyra, una foto e stima le calorie e i macro.**",
+        "src": "[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "cumperi produse fără să verifici",
+        "c": "o analiză a cremelor hidratante pentru tenul predispus la acnee a arătat că **ingredientele lor diferă mult**, iar dacă una ți se potrivește depinde de **lista completă de ingrediente**, nu de promisiunea de pe ambalaj.\n\n**îmi verific farfuria la fel: folosesc aplicația Calyra, o poză și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "compra produto sem conferir",
+        "c": "uma revisão de hidratantes para pele com tendência à acne descobriu que **os ingredientes variam muito**, e se um combina com você depende da **lista completa de ingredientes**, não da promessa na frente.\n\n**confiro meu prato do mesmo jeito: uso o app Calyra, uma foto e ele estima as calorias e os macros.**",
+        "src": "[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "kontrol etmeden ürün alıyorsun",
+        "c": "akneye eğilimli ciltler için satılan nemlendiricileri inceleyen bir derleme, **içeriklerinin çok farklı olduğunu** ve birinin sana uyup uymadığının önündeki vaatte değil **tam içerik listesinde** saklı olduğunu buldu.\n\n**tabağımı da aynı şekilde kontrol ediyorum: Calyra uygulamasını kullanıyorum, bir fotoğraf yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7703387011255717150/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            63,
+            453,
+            487,
+            408
+          ],
+          "src": "images/banque/mains-lunettes.jpg",
+          "cadre": [
+            0,
+            0,
+            1240,
+            1041
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            567,
+            453,
+            348,
+            408
+          ],
+          "src": "images/banque/table-lait.jpg",
+          "cadre": [
+            720,
+            0,
+            512,
+            600
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            857,
+            600
+          ]
+        }
+      ],
+      "en": {
+        "t": "you drink milk like it's water",
+        "c": "a review pulling data from **over 78,000 people** found higher milk intake lined up with higher odds of breakouts, skim milk included.\n\nit's not proof for everyone, but it's **a pattern worth paying attention to**.\n\n[[(Juhl et al., 2018, Nutrients)]]"
+      },
+      "hu": {
+        "t": "úgy iszod a tejet, mintha víz lenne",
+        "c": "egy több mint **78 000 ember** adatait összesítő áttekintés szerint a több tejfogyasztás nagyobb eséllyel járt együtt pattanásokkal, a sovány tejet is beleértve.\n\nnem bizonyíték mindenkire, de **olyan minta, amire érdemes figyelni**.\n\n[[(Juhl et al., 2018, Nutrients)]]"
+      },
+      "sr": {
+        "t": "piješ mleko kao da je voda",
+        "c": "pregled podataka od **preko 78.000 ljudi** pokazao je da je više mleka išlo uz veće šanse za bubuljice, uključujući i obrano mleko.\n\nto nije dokaz za svakoga, ali je **obrazac na koji vredi obratiti pažnju**.\n\n[[(Juhl et al., 2018, Nutrients)]]"
+      },
+      "it": {
+        "t": "bevi latte come se fosse acqua",
+        "c": "una revisione che ha riunito i dati di **oltre 78.000 persone** ha trovato che più latte si accompagnava a più probabilità di brufoli, latte scremato compreso.\n\nnon è una prova per tutti, ma è **uno schema a cui vale la pena fare attenzione**.\n\n[[(Juhl et al., 2018, Nutrients)]]"
+      },
+      "ro": {
+        "t": "bei lapte ca și cum ar fi apă",
+        "c": "o analiză cu date de la **peste 78.000 de oameni** a arătat că mai mult lapte a mers mână în mână cu mai multe șanse de coșuri, inclusiv laptele degresat.\n\nnu e o dovadă pentru toată lumea, dar e **un tipar la care merită să fii atentă**.\n\n[[(Juhl et al., 2018, Nutrients)]]"
+      },
+      "pt-BR": {
+        "t": "bebe leite como se fosse água",
+        "c": "uma revisão com dados de **mais de 78.000 pessoas** encontrou que mais leite andava junto com mais chance de espinhas, leite desnatado incluído.\n\nnão é prova pra todo mundo, mas é **um padrão que vale a pena observar**.\n\n[[(Juhl et al., 2018, Nutrients)]]"
+      },
+      "tr": {
+        "t": "sütü su gibi içiyorsun",
+        "c": "**78.000'den fazla kişinin** verilerini bir araya getiren bir derleme, daha fazla süt tüketiminin, yağsız süt dahil, daha yüksek sivilce ihtimaliyle birlikte görüldüğünü buldu.\n\nherkes için kanıt değil ama **dikkat etmeye değer bir örüntü**.\n\n[[(Juhl et al., 2018, Nutrients)]]"
+      }
+    },
+    {
+      "image": "images/source/7703387011255717150/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            525,
+            486,
+            408
+          ],
+          "src": "images/banque/matcha-livre.jpg",
+          "cadre": [
+            0,
+            300,
+            756,
+            635
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you go all in on a strong product day one",
+        "c": "people use something strong every single night right away, hoping to catch up fast. a review covering decades of retinoid research found **irritation is one of the top reasons people quit treatment entirely**.\n\ngoing too hard too fast usually ends with you giving up **before it even had a chance**.\n\n[[(Baldwin et al., 2021, American Journal of Clinical Dermatology)]]"
+      },
+      "hu": {
+        "t": "első naptól mindent beleadsz egy erős termékkel",
+        "c": "az emberek rögtön minden este valami erőset használnak, hogy gyorsan behozzák a lemaradást. egy több évtizednyi retinoidkutatást átfogó áttekintés szerint **az irritáció az egyik fő oka annak, hogy valaki teljesen abbahagyja a kezelést**.\n\na túl gyors, túl erős kezdés általában azzal végződik, hogy feladod, **mielőtt esélye lett volna**.\n\n[[(Baldwin et al., 2021, American Journal of Clinical Dermatology)]]"
+      },
+      "sr": {
+        "t": "od prvog dana ideš na sve sa jakim proizvodom",
+        "c": "ljudi odmah koriste nešto jako svako veče, nadajući se da će brzo nadoknaditi. pregled decenija istraživanja retinoida pokazao je da je **iritacija jedan od glavnih razloga zbog kojih ljudi potpuno odustanu od tretmana**.\n\nprejako i prebrzo obično se završi tako što odustaneš **pre nego što je uopšte dobio šansu**.\n\n[[(Baldwin et al., 2021, American Journal of Clinical Dermatology)]]"
+      },
+      "it": {
+        "t": "parti a tutta con un prodotto forte dal primo giorno",
+        "c": "si usa subito qualcosa di forte ogni sera, sperando di recuperare in fretta. una revisione di decenni di ricerca sui retinoidi ha rilevato che **l'irritazione è uno dei motivi principali per cui si abbandona del tutto il trattamento**.\n\nandarci troppo pesante troppo in fretta di solito finisce con te che molli **prima che abbia avuto una possibilità**.\n\n[[(Baldwin et al., 2021, American Journal of Clinical Dermatology)]]"
+      },
+      "ro": {
+        "t": "dai totul pe un produs puternic din prima zi",
+        "c": "oamenii folosesc imediat ceva puternic în fiecare seară, sperând să recupereze repede. o analiză a decenii de cercetare despre retinoizi a arătat că **iritația e unul dintre principalele motive pentru care oamenii renunță complet la tratament**.\n\nprea tare, prea repede se termină de obicei cu tine renunțând **înainte să fi avut vreo șansă**.\n\n[[(Baldwin et al., 2021, American Journal of Clinical Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "vai com tudo num produto forte no primeiro dia",
+        "c": "a pessoa já começa usando algo forte toda noite, querendo correr atrás do prejuízo. uma revisão de décadas de pesquisa sobre retinoides descobriu que **a irritação é um dos principais motivos pra largar o tratamento de vez**.\n\nir pesado demais rápido demais geralmente termina com você desistindo **antes de ele ter qualquer chance**.\n\n[[(Baldwin et al., 2021, American Journal of Clinical Dermatology)]]"
+      },
+      "tr": {
+        "t": "güçlü bir ürüne ilk günden yükleniyorsun",
+        "c": "insanlar hemen her gece güçlü bir şey kullanıyor, çabuk yetişmeyi umarak. retinoidler üzerine on yılları kapsayan bir derleme, **tahrişin insanların tedaviyi tamamen bırakmasının başlıca nedenlerinden biri olduğunu** buldu.\n\nçok sert ve çok hızlı başlamak genelde **daha şansı bile olmadan** bırakmanla biter.\n\n[[(Baldwin et al., 2021, American Journal of Clinical Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7703387011255717150/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

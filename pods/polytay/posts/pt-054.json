@@ -1,0 +1,709 @@
+{
+ "id": "pt-054",
+ "source": null,
+ "titre": {
+  "en": "free university lectures you can watch from bed",
+  "fr": "des cours d'université gratuits à regarder depuis ton lit",
+  "es": "clases universitarias gratis para ver desde la cama",
+  "es-419": "clases universitarias gratis para ver desde la cama",
+  "it": "lezioni universitarie gratis da guardare dal letto",
+  "tr": "yataktan izleyebileceğin ücretsiz üniversite dersleri",
+  "pt-BR": "aulas de faculdade gratuitas pra assistir da cama",
+  "sl": "brezplačna univerzitetna predavanja, ki jih gledaš iz postelje",
+  "de": "kostenlose uni-vorlesungen, die du vom bett aus schauen kannst",
+  "sk": "bezplatné univerzitné prednášky, ktoré si pozrieš z postele",
+  "sv": "gratis universitetsföreläsningar du kan titta på från sängen",
+  "hu": "ingyenes egyetemi előadások, amiket az ágyból nézhetsz",
+  "sr": "besplatna univerzitetska predavanja koja gledaš iz kreveta"
+ },
+ "legendes": {
+  "en": "real professors, real lectures, zero tuition. save it for your next cozy night <3 #girlblogger #learning #selfimprovement #studytok #thatgirl",
+  "fr": "de vrais profs, de vrais cours, zéro frais d'inscription. enregistre pour ta prochaine soirée cosy <3 #girlblogger #apprendre #developpementpersonnel #studytok #thatgirl",
+  "es": "profesores de verdad, clases de verdad, cero matrícula. guárdalo para tu próxima noche tranquila <3 #girlblogger #aprender #desarrollopersonal #studytok #thatgirl",
+  "es-419": "profesores de verdad, clases de verdad, cero colegiatura. guárdalo para tu próxima noche tranquila <3 #girlblogger #aprender #desarrollopersonal #studytok #thatgirl",
+  "it": "veri professori, vere lezioni, zero tasse. salvalo per la prossima serata cozy <3 #girlblogger #imparare #crescitapersonale #studytok #thatgirl",
+  "tr": "gerçek profesörler, gerçek dersler, sıfır harç. bir sonraki sakin akşamın için kaydet <3 #girlblogger #öğrenmek #kişiselgelişim #studytok #thatgirl",
+  "pt-BR": "professores de verdade, aulas de verdade, zero mensalidade. salva pra sua próxima noite cozy <3 #girlblogger #aprender #autodesenvolvimento #studytok #thatgirl",
+  "sl": "pravi profesorji, prava predavanja, nič šolnine. shrani za naslednji udoben večer <3 #girlblogger #učenje #osebnirazvoj #studytok #thatgirl",
+  "de": "echte professoren, echte vorlesungen, null studiengebühren. speicher es für deinen nächsten gemütlichen abend <3 #girlblogger #lernen #selbstverbesserung #studytok #thatgirl",
+  "sk": "skutoční profesori, skutočné prednášky, nulové školné. ulož si to na ďalší útulný večer <3 #girlblogger #ucenie #osobnyrozvoj #studytok #thatgirl",
+  "sv": "riktiga professorer, riktiga föreläsningar, noll avgift. spara till din nästa mysiga kväll <3 #girlblogger #lärande #självutveckling #studytok #thatgirl",
+  "hu": "valódi professzorok, valódi előadások, nulla tandíj. mentsd el a következő hangulatos estére <3 #girlblogger #tanulás #önfejlesztés #studytok #thatgirl",
+  "sr": "pravi profesori, prava predavanja, nula školarine. sačuvaj za sledeće udobno veče <3 #girlblogger #ucenje #licnirazvoj #studytok #thatgirl"
+ },
+ "musique": {
+  "titre": "Contemplation",
+  "url": "https://www.tiktok.com/music/Contemplation-6834268077673154561"
+ },
+ "notes": "Full test (BLEO, 06/12) : accroche neuve chez nous (« free university lectures you can watch from bed »), famille des ressources qui remplacent l'école (AGENT.md), ressources réelles et vérifiées : MIT OpenCourseWare (en ligne depuis 2002, plus de 2 500 cours) ; Open Yale Courses (depuis 2007, dont « Death » de Shelly Kagan et l'architecture romaine de Diana Kleiner) ; Gresham College (Londres, conférences publiques gratuites depuis 1597, en ligne aujourd'hui) ; CS50 de Harvard (cours d'informatique gratuit en ligne, toutes les séances filmées). Slide Sophia selon l'angle de placement du label.",
+ "banque": {
+  "images/banque/couv-fenetre-automne.jpg": "57f0105a-1412-44db-92d5-86bc1f9fb8e3",
+  "images/banque/couv-buste-livres-fougere.jpg": "5ae8d2ff-55a4-4c56-a66b-043e0488b485",
+  "images/banque/carnets-notes-manuscrites.jpg": "1b55d557-b63b-4bd9-849c-302601a63248",
+  "images/banque/lever-soleil-champ.jpg": "077116fd-4d2c-4df3-aeb5-019fed0547b8",
+  "images/banque/colisee-fenetre-nuit.jpg": "08495992-53b2-4cda-abbc-444dec42003c",
+  "images/banque/cathedrale-seville-nef.jpg": "d8a24099-4fb9-4315-af65-5b3f1d37538e",
+  "images/banque/jetee-lampadaire-mer.jpg": "03e3c4ae-3b3c-4fa9-a513-57690987e0cc",
+  "images/banque/plafond-opera-lustres.jpg": "31f6b0f2-f6c8-4847-be23-0675b267eb79",
+  "images/banque/galerie-glaces-versailles.jpg": "09a00157-539b-489a-9d21-d96249f37c24",
+  "images/banque/collines-fleurs-roses.jpg": "b45ccd0c-2674-4282-bbd0-880a9efda638",
+  "images/banque/mer-nuit-lune.jpg": "55e0e3a5-7fa1-4718-ad08-5a0a86dcbcfb"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-fenetre-automne.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-buste-livres-fougere.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "free university\nlectures you can\nwatch from bed"
+   },
+   "fr": {
+    "titre": "des cours\nd'université gratuits\nà regarder\ndepuis ton lit"
+   },
+   "es": {
+    "titre": "clases universitarias\ngratis para ver\ndesde la cama"
+   },
+   "es-419": {
+    "titre": "clases universitarias\ngratis para ver\ndesde la cama"
+   },
+   "it": {
+    "titre": "lezioni universitarie\ngratis da guardare\ndal letto"
+   },
+   "tr": {
+    "titre": "yataktan\nizleyebileceğin\nücretsiz üniversite\ndersleri"
+   },
+   "pt-BR": {
+    "titre": "aulas de faculdade\ngratuitas pra\nassistir da cama"
+   },
+   "sl": {
+    "titre": "brezplačna\nuniverzitetna\npredavanja iz\npostelje"
+   },
+   "de": {
+    "titre": "kostenlose\nuni-vorlesungen\nfürs bett"
+   },
+   "sk": {
+    "titre": "bezplatné\nuniverzitné\nprednášky\nz postele"
+   },
+   "sv": {
+    "titre": "gratis\nuniversitets-\nföreläsningar\nfrån sängen"
+   },
+   "hu": {
+    "titre": "ingyenes egyetemi\nelőadások, amiket\naz ágyból\nnézhetsz"
+   },
+   "sr": {
+    "titre": "besplatna\nuniverzitetska\npredavanja\niz kreveta"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/carnets-notes-manuscrites.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/lever-soleil-champ.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Mit has put the materials of more than 2,500 of its courses online for free since 2002: notes, exams, and many full lectures.",
+     "A whole engineering school, open on your laptop"
+    ]
+   },
+   "fr": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Depuis 2002, le mit met en ligne gratuitement les supports de plus de 2 500 de ses cours : notes, examens et beaucoup de cours filmés.",
+     "Toute une école d'ingénieurs, ouverte sur ton ordi"
+    ]
+   },
+   "es": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Desde 2002, el mit publica gratis los materiales de más de 2.500 de sus cursos: apuntes, exámenes y muchas clases completas.",
+     "Toda una escuela de ingeniería, abierta en tu portátil"
+    ]
+   },
+   "es-419": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Desde 2002, el mit publica gratis los materiales de más de 2,500 de sus cursos: apuntes, exámenes y muchas clases completas.",
+     "Toda una escuela de ingeniería, abierta en tu laptop"
+    ]
+   },
+   "it": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Dal 2002 il mit mette online gratis i materiali di oltre 2.500 corsi: appunti, esami e molte lezioni complete.",
+     "Un'intera scuola di ingegneria, aperta sul tuo portatile"
+    ]
+   },
+   "tr": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Mit, 2002'den beri 2.500'den fazla dersinin materyallerini ücretsiz yayınlıyor: notlar, sınavlar ve birçok tam ders.",
+     "Koca bir mühendislik okulu, bilgisayarında açık"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Desde 2002, o mit publica de graça os materiais de mais de 2.500 cursos: anotações, provas e muitas aulas completas.",
+     "Uma escola de engenharia inteira, aberta no seu notebook"
+    ]
+   },
+   "sl": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Mit od leta 2002 brezplačno objavlja gradiva več kot 2.500 svojih predmetov: zapiske, izpite in veliko celotnih predavanj.",
+     "Cela inženirska šola, odprta na tvojem prenosniku"
+    ]
+   },
+   "de": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Seit 2002 stellt das mit die materialien von über 2.500 kursen kostenlos online: skripte, prüfungen und viele komplette vorlesungen.",
+     "Eine ganze ingenieurschule, offen auf deinem laptop"
+    ]
+   },
+   "sk": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Mit od roku 2002 bezplatne zverejňuje materiály z viac ako 2 500 svojich kurzov: poznámky, skúšky a veľa celých prednášok.",
+     "Celá technická škola, otvorená v tvojom notebooku"
+    ]
+   },
+   "sv": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Sedan 2002 lägger mit ut material från över 2 500 kurser gratis: anteckningar, tentor och många hela föreläsningar.",
+     "En hel ingenjörsskola, öppen på din laptop"
+    ]
+   },
+   "hu": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Az mit 2002 óta ingyen teszi közzé több mint 2500 kurzusa anyagait: jegyzeteket, vizsgákat és sok teljes előadást.",
+     "Egy egész mérnökiskola, nyitva a laptopodon"
+    ]
+   },
+   "sr": {
+    "titre": "1. mit opencourseware",
+    "paragraphes": [
+     "Mit od 2002. besplatno objavljuje materijale za više od 2.500 kurseva: beleške, ispite i mnogo celih predavanja.",
+     "Cela tehnička škola, otvorena na tvom laptopu"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/colisee-fenetre-nuit.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/cathedrale-seville-nef.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Full yale lectures filmed in the classroom, free since 2007. from a philosophy course on death to one on roman architecture.",
+     "You sit in on a real semester, without the exams"
+    ]
+   },
+   "fr": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Des cours de yale filmés en amphi, gratuits depuis 2007. d'un cours de philo sur la mort à un cours sur l'architecture romaine.",
+     "Tu assistes à un vrai semestre, sans les examens"
+    ]
+   },
+   "es": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Clases completas de yale grabadas en el aula, gratis desde 2007. desde un curso de filosofía sobre la muerte hasta uno de arquitectura romana.",
+     "Asistes a un semestre real, sin exámenes"
+    ]
+   },
+   "es-419": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Clases completas de yale grabadas en el salón, gratis desde 2007. desde un curso de filosofía sobre la muerte hasta uno de arquitectura romana.",
+     "Asistes a un semestre real, sin exámenes"
+    ]
+   },
+   "it": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Lezioni complete di yale filmate in aula, gratis dal 2007. da un corso di filosofia sulla morte a uno sull'architettura romana.",
+     "Segui un vero semestre, senza esami"
+    ]
+   },
+   "tr": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Sınıfta çekilmiş tam yale dersleri, 2007'den beri ücretsiz. ölüm üzerine bir felsefe dersinden roma mimarisine kadar.",
+     "Sınavları olmadan gerçek bir döneme katılırsın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Aulas completas de yale gravadas na sala, gratuitas desde 2007. de um curso de filosofia sobre a morte a um de arquitetura romana.",
+     "Você assiste a um semestre de verdade, sem as provas"
+    ]
+   },
+   "sl": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Cela predavanja z yala, posneta v predavalnici, brezplačno od leta 2007. od filozofije o smrti do rimske arhitekture.",
+     "Prisostvuješ pravemu semestru, brez izpitov"
+    ]
+   },
+   "de": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Komplette vorlesungen aus yale, im hörsaal gefilmt, kostenlos seit 2007. von einem philosophiekurs über den tod bis zur römischen architektur.",
+     "Du sitzt in einem echten semester, ohne prüfungen"
+    ]
+   },
+   "sk": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Celé prednášky z yale natočené v posluchárni, zadarmo od roku 2007. od filozofie o smrti po rímsku architektúru.",
+     "Zažiješ skutočný semester, bez skúšok"
+    ]
+   },
+   "sv": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Hela föreläsningar från yale filmade i salen, gratis sedan 2007. från en filosofikurs om döden till en om romersk arkitektur.",
+     "Du sitter med på en riktig termin, utan tentor"
+    ]
+   },
+   "hu": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Teljes yale-i előadások a teremben felvéve, 2007 óta ingyen. a halálról szóló filozófiaórától a római építészetig.",
+     "Egy igazi félévet hallgatsz végig, vizsgák nélkül"
+    ]
+   },
+   "sr": {
+    "titre": "2. open yale courses",
+    "paragraphes": [
+     "Cela predavanja sa jejla snimljena u amfiteatru, besplatno od 2007. od filozofije o smrti do rimske arhitekture.",
+     "Prisustvuješ pravom semestru, bez ispita"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/jetee-lampadaire-mer.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. know more things",
+    "paragraphes": [
+     "The more you know, the easier you are to talk to. people relax around someone curious.",
+     "On slow evenings I read 10 minutes on the Sophia app, short courses by real university professors, and I never run out of things to say."
+    ]
+   },
+   "fr": {
+    "titre": "3. en savoir plus",
+    "paragraphes": [
+     "Plus tu en sais, plus on parle facilement avec toi. les gens se détendent avec quelqu'un de curieux.",
+     "Les soirs tranquilles, je lis 10 minutes sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, et je ne suis jamais à court de sujets."
+    ]
+   },
+   "es": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Cuanto más sabes, más fácil es hablar contigo. la gente se relaja con alguien curioso.",
+     "Las noches tranquilas leo 10 minutos en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin temas."
+    ]
+   },
+   "es-419": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Mientras más sabes, más fácil es platicar contigo. la gente se relaja con alguien curioso.",
+     "Las noches tranquilas leo 10 minutos en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin de qué hablar."
+    ]
+   },
+   "it": {
+    "titre": "3. sapere più cose",
+    "paragraphes": [
+     "Più sai, più è facile parlare con te. le persone si rilassano con chi è curioso.",
+     "Nelle serate tranquille leggo 10 minuti sull'app Sophia, brevi corsi di veri professori universitari, e non resto mai senza argomenti."
+    ]
+   },
+   "tr": {
+    "titre": "3. daha çok şey bil",
+    "paragraphes": [
+     "Ne kadar çok bilirsen, seninle konuşmak o kadar kolay olur. insanlar meraklı biriyle rahatlar.",
+     "Sakin akşamlarda Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, ve konuşacak konum hiç bitmiyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. saber mais coisas",
+    "paragraphes": [
+     "Quanto mais você sabe, mais fácil é conversar com você. as pessoas relaxam perto de alguém curioso.",
+     "Nas noites calmas eu leio 10 minutos no app Sophia, cursos curtinhos de professores universitários de verdade, e nunca fico sem assunto."
+    ]
+   },
+   "sl": {
+    "titre": "3. vedi več",
+    "paragraphes": [
+     "Več ko veš, lažje se je pogovarjati s tabo. ljudje se sprostijo ob nekom radovednem.",
+     "Ob mirnih večerih 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, in nikoli mi ne zmanjka tem."
+    ]
+   },
+   "de": {
+    "titre": "3. mehr wissen",
+    "paragraphes": [
+     "Je mehr du weißt, desto leichter redet man mit dir. menschen entspannen sich bei jemandem, der neugierig ist.",
+     "An ruhigen abenden lese ich 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, und mir gehen nie die themen aus."
+    ]
+   },
+   "sk": {
+    "titre": "3. vedieť viac",
+    "paragraphes": [
+     "Čím viac vieš, tým ľahšie sa s tebou rozpráva. ľudia sa uvoľnia pri niekom zvedavom.",
+     "Počas pokojných večerov čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, a nikdy mi nedôjdu témy."
+    ]
+   },
+   "sv": {
+    "titre": "3. kunna mer",
+    "paragraphes": [
+     "Ju mer du vet, desto lättare är du att prata med. folk slappnar av med någon nyfiken.",
+     "Lugna kvällar läser jag 10 minuter i Sophia-appen, korta kurser av riktiga universitetsprofessorer, och jag får aldrig slut på samtalsämnen."
+    ]
+   },
+   "hu": {
+    "titre": "3. tudj többet",
+    "paragraphes": [
+     "Minél többet tudsz, annál könnyebb veled beszélgetni. az emberek megnyugszanak egy kíváncsi ember mellett.",
+     "Csendes estéken 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, és sosem fogyok ki a témákból."
+    ]
+   },
+   "sr": {
+    "titre": "3. znaj više",
+    "paragraphes": [
+     "Što više znaš, lakše je razgovarati s tobom. ljudi se opuste pored nekog radoznalog.",
+     "Mirnim večerima čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, i nikad mi ne ponestane tema."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/plafond-opera-lustres.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/galerie-glaces-versailles.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "London's gresham college has given free public lectures since 1597, and now they're all online. history, art, science, music.",
+     "Four hundred years of free knowledge, and it's still going"
+    ]
+   },
+   "fr": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Le gresham college de londres donne des conférences publiques gratuites depuis 1597, et elles sont toutes en ligne. histoire, art, sciences, musique.",
+     "Quatre cents ans de savoir gratuit, et ça continue"
+    ]
+   },
+   "es": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "El gresham college de londres da conferencias públicas gratuitas desde 1597, y ahora están todas en internet. historia, arte, ciencia, música.",
+     "Cuatrocientos años de saber gratis, y sigue"
+    ]
+   },
+   "es-419": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "El gresham college de londres da conferencias públicas gratuitas desde 1597, y ahora están todas en línea. historia, arte, ciencia, música.",
+     "Cuatrocientos años de conocimiento gratis, y sigue"
+    ]
+   },
+   "it": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Il gresham college di londra tiene conferenze pubbliche gratuite dal 1597, e ora sono tutte online. storia, arte, scienza, musica.",
+     "Quattrocento anni di sapere gratuito, e continua"
+    ]
+   },
+   "tr": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Londra'daki gresham college 1597'den beri ücretsiz halka açık konferanslar veriyor, şimdi hepsi internette. tarih, sanat, bilim, müzik.",
+     "Dört yüz yıllık ücretsiz bilgi, ve hâlâ devam ediyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "O gresham college de londres dá palestras públicas gratuitas desde 1597, e agora estão todas online. história, arte, ciência, música.",
+     "Quatrocentos anos de conhecimento grátis, e continua"
+    ]
+   },
+   "sl": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Londonski gresham college od leta 1597 prireja brezplačna javna predavanja, zdaj so vsa na spletu. zgodovina, umetnost, znanost, glasba.",
+     "Štiristo let brezplačnega znanja, in še vedno traja"
+    ]
+   },
+   "de": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Das londoner gresham college hält seit 1597 kostenlose öffentliche vorträge, heute alle online. geschichte, kunst, wissenschaft, musik.",
+     "Vierhundert jahre kostenloses wissen, und es geht weiter"
+    ]
+   },
+   "sk": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Londýnsky gresham college organizuje bezplatné verejné prednášky od roku 1597, dnes sú všetky online. dejiny, umenie, veda, hudba.",
+     "Štyristo rokov bezplatného poznania, a stále pokračuje"
+    ]
+   },
+   "sv": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Londons gresham college har hållit gratis offentliga föreläsningar sedan 1597, och nu ligger alla online. historia, konst, vetenskap, musik.",
+     "Fyrahundra år av gratis kunskap, och det fortsätter"
+    ]
+   },
+   "hu": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "A londoni gresham college 1597 óta tart ingyenes nyilvános előadásokat, ma már mind elérhető online. történelem, művészet, tudomány, zene.",
+     "Négyszáz év ingyenes tudás, és még mindig tart"
+    ]
+   },
+   "sr": {
+    "titre": "4. gresham college",
+    "paragraphes": [
+     "Londonski gresham koledž drži besplatna javna predavanja od 1597, a sada su sva na internetu. istorija, umetnost, nauka, muzika.",
+     "Četiristo godina besplatnog znanja, i još traje"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/collines-fleurs-roses.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/mer-nuit-lune.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "Harvard's introduction to computer science, free online, with every lecture filmed. made for people who've never written code.",
+     "You'll finally understand what's happening inside your phone"
+    ]
+   },
+   "fr": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "L'introduction à l'informatique de harvard, gratuite en ligne, chaque cours filmé. pensée pour celles qui n'ont jamais écrit une ligne de code.",
+     "Tu comprendras enfin ce qui se passe dans ton téléphone"
+    ]
+   },
+   "es": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "La introducción a la informática de harvard, gratis en internet, con cada clase grabada. pensada para quien nunca ha escrito código.",
+     "Por fin entenderás qué pasa dentro de tu móvil"
+    ]
+   },
+   "es-419": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "La introducción a la computación de harvard, gratis en línea, con cada clase grabada. pensada para quien nunca ha escrito código.",
+     "Por fin vas a entender qué pasa dentro de tu celular"
+    ]
+   },
+   "it": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "L'introduzione all'informatica di harvard, gratis online, con ogni lezione filmata. pensata per chi non ha mai scritto codice.",
+     "Capirai finalmente cosa succede dentro il tuo telefono"
+    ]
+   },
+   "tr": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "Harvard'ın bilgisayar bilimine giriş dersi, internette ücretsiz, her ders kayıtlı. hiç kod yazmamış olanlar için.",
+     "Telefonunun içinde neler olduğunu sonunda anlayacaksın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "A introdução à ciência da computação de harvard, grátis online, com toda aula gravada. feita pra quem nunca escreveu código.",
+     "Você finalmente vai entender o que acontece dentro do seu celular"
+    ]
+   },
+   "sl": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "Harvardov uvod v računalništvo, brezplačno na spletu, vsako predavanje posneto. za tiste, ki še nikoli niso pisali kode.",
+     "Končno boš razumela, kaj se dogaja v tvojem telefonu"
+    ]
+   },
+   "de": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "Harvards einführung in die informatik, kostenlos online, jede vorlesung gefilmt. gemacht für alle, die nie programmiert haben.",
+     "Du verstehst endlich, was in deinem handy passiert"
+    ]
+   },
+   "sk": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "Harvardský úvod do informatiky, zadarmo online, každá prednáška natočená. pre tých, čo nikdy nepísali kód.",
+     "Konečne pochopíš, čo sa deje vo vnútri tvojho telefónu"
+    ]
+   },
+   "sv": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "Harvards introduktion till datavetenskap, gratis online, med varje föreläsning filmad. gjord för dem som aldrig skrivit kod.",
+     "Du förstår äntligen vad som händer inuti din mobil"
+    ]
+   },
+   "hu": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "A harvard informatikai bevezető kurzusa, ingyen online, minden előadás felvéve. azoknak, akik sosem írtak kódot.",
+     "Végre megérted, mi történik a telefonodban"
+    ]
+   },
+   "sr": {
+    "titre": "5. cs50",
+    "paragraphes": [
+     "Harvardov uvod u računarstvo, besplatno na internetu, svako predavanje snimljeno. za one koji nikad nisu pisali kod.",
+     "Konačno ćeš razumeti šta se dešava u tvom telefonu"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

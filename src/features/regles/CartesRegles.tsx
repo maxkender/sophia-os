@@ -1,11 +1,11 @@
-import { Link2, Wallet } from "lucide-react";
+import { Clock, Link2, Wallet } from "lucide-react";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { QUESTIONS_PAIE } from "@/features/onboarding/contenu";
 import { cn } from "@/lib/utils";
 
 import { useRegles } from "./api";
-import { phrasesPaie, type Regle } from "./textes";
+import { phrasesPaie, REGLE_ESPACEMENT, type Regle } from "./textes";
 
 /**
  * Une règle aux posteurs (le lien, le warm-up), depuis son réglage. En
@@ -45,6 +45,13 @@ export function CarteCommentPaye() {
           ))}
         </ul>
         <RegleTexte regle="lien" />
+        <p
+          className="flex gap-2 rounded-lg border border-warning/50 bg-warning/10 p-3 text-sm leading-relaxed"
+          data-regle="espacement"
+        >
+          <Clock className="mt-0.5 size-4 shrink-0" aria-hidden />
+          <span>{REGLE_ESPACEMENT}</span>
+        </p>
         <p className="text-xs text-muted-foreground">{QUESTIONS_PAIE}</p>
       </CardContent>
     </Card>

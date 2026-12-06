@@ -8,7 +8,7 @@
 import { createCanvas, loadImage } from "@napi-rs/canvas";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { estSlideApp, H, L, languesCompletes, lirePost, RACINE, rendreSlide } from "./slides.ts";
+import { estSlideApp, L, languesCompletes, lirePost, RACINE, rendreSlide } from "./slides.ts";
 
 const args = process.argv.slice(2);
 const id = args[0];
@@ -31,7 +31,8 @@ for (const langue of langues) {
   // La planche : toutes les slides, 5 par rangée, numérotées.
   const col = 5;
   const lv = 360;
-  const hv = Math.round((lv * H) / L);
+  const hs = (await loadImage(fichiers[0])).height;
+  const hv = Math.round((lv * hs) / L);
   const rangees = Math.ceil(fichiers.length / col);
   const planche = createCanvas(col * (lv + 8) + 8, rangees * (hv + 40) + 8);
   const ctx = planche.getContext("2d");

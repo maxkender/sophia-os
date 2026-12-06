@@ -68,3 +68,20 @@ Deno.test("0683 : jamais « automatic » ni « automated » dans une réponse au
   assert(!/automat/i.test(d.reponse));
   assert(d.reponse.includes("keep posting"));
 });
+
+Deno.test("05/12 : exemples de Max proches du message (mots en commun, plateforme, refusés écartés)", async () => {
+  const { exemplesProches, motsCles } = await import("./support_sources.ts");
+  assert(motsCles("I still haven't received my Mellow payment!").has("mellow"));
+  assert(!motsCles("I still haven't received my Mellow payment!").has("still"));
+  const ex = [
+    { question: "My Mellow payment for last week has not arrived", reponse: "It was sent on Monday, it can take 2 days.", categorie: "paiement", plateforme: "mellow", statut: "a_relire" },
+    { question: "How do I add the link of my post?", reponse: "Click Mark as published.", categorie: "lien_post", plateforme: null, statut: "valide" },
+    { question: "Mellow payment never arrived last week", reponse: "x", categorie: "paiement", plateforme: "mellow", statut: "refuse" },
+    { question: "Ruul payment for last week has not arrived", reponse: "y", categorie: "paiement", plateforme: "ruul", statut: "valide" },
+  ];
+  const r = exemplesProches("Hi, my Mellow payment from last week hasn't arrived yet", ex, { plateforme: "mellow", categorie: "paiement" });
+  assertEquals(r.length, 1);
+  assertEquals(r[0].reponse, "It was sent on Monday, it can take 2 days.");
+  assertEquals(exemplesProches("hello", ex), []);
+  assertEquals(exemplesProches("payment", ex).length, 0);
+});

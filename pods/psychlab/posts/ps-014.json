@@ -1,0 +1,410 @@
+{
+ "id": "ps-014",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "what really keeps you motivated",
+  "hu": "mi tart igazán motiváltan",
+  "sr": "šta zaista održava tvoju motivaciju",
+  "it": "cosa tiene davvero viva la tua motivazione",
+  "ro": "ce îți menține cu adevărat motivația",
+  "pt-BR": "o que realmente mantém sua motivação",
+  "tr": "seni gerçekten motive eden şey"
+ },
+ "legendes": {
+  "en": "which one explains your motivation?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik magyarázza a te motivációdat?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "šta od ovoga objašnjava tvoju motivaciju?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale spiega la tua motivazione?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "care îți explică motivația?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual explica a sua motivação?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "hangisi senin motivasyonunu açıklıyor?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "Dove Doll ver. (sa musique du 16/10/2025)",
+  "url": "https://www.tiktok.com/music/dove-doll-ver-7394979456869501742"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  }
+ },
+ "notes": "Full test : « what really keeps you motivated », une accroche jamais faite chez nous, à son format (un point par slide, son titre suivi de deux-points, sa définition en serif blanc). Trois points (il n'a que quatre slides baroques). SANS IA : ses slides baroques du 6/10 sur son fond propre `baroque`, sa couverture du 8/11 (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés). Slide Sophia en 4e (cta B, le LOGO, la phrase vraie). Faits vérifiés, sans chiffres ni années (chiffres elzéviriens).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "what really keeps\nyou motivated"
+   },
+   "hu": {
+    "c": "mi tart igazán\nmotiváltan"
+   },
+   "sr": {
+    "c": "šta zaista održava\ntvoju motivaciju"
+   },
+   "it": {
+    "c": "cosa tiene davvero viva\nla tua motivazione"
+   },
+   "ro": {
+    "c": "ce îți menține cu\nadevărat motivația"
+   },
+   "pt-BR": {
+    "c": "o que realmente mantém\nsua motivação"
+   },
+   "tr": {
+    "c": "seni gerçekten\nmotive eden şey"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Intrinsic Motivation:",
+    "d": "Doing something because you enjoy it or find it meaningful, not for a reward. It tends to keep people going longer."
+   },
+   "hu": {
+    "t": "Belső motiváció:",
+    "d": "Amikor azért csinálunk valamit, mert élvezzük vagy értelmesnek tartjuk, nem jutalomért. Ez általában tovább kitart."
+   },
+   "sr": {
+    "t": "Unutrašnja motivacija:",
+    "d": "Kada nešto radimo zato što u tome uživamo ili nam ima smisla, a ne zbog nagrade. Ona obično duže traje."
+   },
+   "it": {
+    "t": "La motivazione intrinseca:",
+    "d": "Fare qualcosa perché ci piace o ci sembra importante, non per una ricompensa. Di solito dura più a lungo."
+   },
+   "ro": {
+    "t": "Motivația intrinsecă:",
+    "d": "Să faci ceva pentru că îți place sau are sens pentru tine, nu pentru o recompensă. De obicei ține mai mult."
+   },
+   "pt-BR": {
+    "t": "A motivação intrínseca:",
+    "d": "Fazer algo porque você gosta ou vê sentido nisso, não por uma recompensa. Ela costuma durar mais."
+   },
+   "tr": {
+    "t": "İçsel Motivasyon:",
+    "d": "Bir şeyi ödül için değil, keyif aldığın ya da anlamlı bulduğun için yapmak. Genellikle daha uzun süre devam ettirir."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Overjustification Effect:",
+    "d": "Rewarding people for something they already enjoy can sometimes make them less interested in it."
+   },
+   "hu": {
+    "t": "A túligazolási hatás:",
+    "d": "Ha valakit megjutalmazunk olyasmiért, amit amúgy is szeret csinálni, az néha csökkentheti az érdeklődését."
+   },
+   "sr": {
+    "t": "Efekat preteranog opravdanja:",
+    "d": "Nagrađivanje ljudi za nešto u čemu već uživaju ponekad može da smanji njihovo interesovanje."
+   },
+   "it": {
+    "t": "L'effetto sovragiustificazione:",
+    "d": "Premiare qualcuno per qualcosa che già gli piace fare può a volte ridurne l'interesse."
+   },
+   "ro": {
+    "t": "Efectul de suprajustificare:",
+    "d": "Recompensarea oamenilor pentru ceva ce le place deja poate uneori să le scadă interesul."
+   },
+   "pt-BR": {
+    "t": "O efeito da superjustificação:",
+    "d": "Recompensar alguém por algo de que já gosta às vezes pode diminuir o interesse dessa pessoa."
+   },
+   "tr": {
+    "t": "Aşırı Gerekçelendirme Etkisi:",
+    "d": "Zaten keyif aldıkları bir şey için insanları ödüllendirmek, bazen o şeye olan ilgilerini azaltabilir."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Where I keep learning:",
+    "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, economics), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Ahol tovább tanulok:",
+    "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, közgazdaságtan), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Gde nastavljam da učim:",
+    "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, ekonomija), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Dove continuo a imparare:",
+    "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, economia), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Unde continui să învăț:",
+    "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, economie), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Onde eu continuo aprendendo:",
+    "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, economia), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Öğrenmeye devam ettiğim yer:",
+    "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, ekonomi) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Goal Gradient Effect:",
+    "d": "We tend to speed up as we get closer to a goal, like running faster near the finish line."
+   },
+   "hu": {
+    "t": "A célgradiens-hatás:",
+    "d": "Hajlamosak vagyunk felgyorsulni, ahogy közeledünk a célhoz, például gyorsabban futunk a célvonal előtt."
+   },
+   "sr": {
+    "t": "Efekat gradijenta cilja:",
+    "d": "Skloni smo da ubrzamo kako se približavamo cilju, kao kada brže trčimo pred ciljnu liniju."
+   },
+   "it": {
+    "t": "L'effetto traguardo:",
+    "d": "Tendiamo ad accelerare man mano che ci avviciniamo a un obiettivo, come quando si corre più veloce vicino al traguardo."
+   },
+   "ro": {
+    "t": "Efectul gradientului scopului:",
+    "d": "Tindem să grăbim pasul pe măsură ce ne apropiem de un obiectiv, ca atunci când alergi mai repede aproape de linia de sosire."
+   },
+   "pt-BR": {
+    "t": "O efeito gradiente da meta:",
+    "d": "Tendemos a acelerar à medida que nos aproximamos de uma meta, como correr mais rápido perto da linha de chegada."
+   },
+   "tr": {
+    "t": "Hedef Gradyanı Etkisi:",
+    "d": "Bir hedefe yaklaştıkça hızlanma eğilimindeyiz; tıpkı bitiş çizgisine yaklaşınca daha hızlı koşmak gibi."
+   }
+  }
+ ]
+}

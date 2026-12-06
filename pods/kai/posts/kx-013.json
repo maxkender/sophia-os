@@ -1,0 +1,332 @@
+{
+ "id": "kx-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7697790558969826576",
+  "vues": 21000,
+  "publie_le": "2026-10-17",
+  "accroche": "HOW TO BECOME A 10/10 BEFORE 2027"
+ },
+ "titre": {
+  "en": "How to become a 10/10 before 2027",
+  "sr": "Kako da postaneš 10/10 pre 2027.",
+  "hu": "Hogyan legyél 10/10-es 2027 előtt",
+  "it": "Come diventare un 10/10 prima del 2027",
+  "ro": "Cum să devii un 10/10 înainte de 2027",
+  "de": "So wirst du eine 10/10 vor 2027",
+  "tr": "2027'den önce 10/10 nasıl olunur"
+ },
+ "legendes": {
+  "en": "Start now, thank yourself later 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Počni sada, zahvalićeš sebi kasnije 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Kezdd el most, később hálás leszel 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Inizia ora, ti ringrazierai dopo 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Începe acum, îți vei mulțumi mai târziu 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Fang jetzt an, du dankst dir später 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Şimdi başla, sonra kendine teşekkür edersin 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/original-sound-7504812006143970054"
+ },
+ "notes": "Remake de son post « HOW TO BECOME A 10/10 BEFORE 2027 » (2026-10-17, 21000 vues, rang 17 du manifeste), même musique. SES slides 1, 3, 4 et 5 au pixel près, son personnage compris, dans son gabarit « astuces numérotées » (zones de kx-002 et kx-007). Retirées : sa slide 2 (« Lemon for Blackheads » : citron sur la peau, et une légende fausse) et sa slide 6 (« Mouth Taping for Jawline »). « Vaseline for Lips » → « Lip Balm for Lips », la marque floutée (et celle du pot sur la couverture). Sa case LooksLab (« Fix your weak points », « Face analysis », « link in bio ») devient la case Calyra : « Know What You Eat », ce qu'on mange se voit sur le visage, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (6/12).",
+ "images": {
+  "images/source/7697790558969826576/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7697790558969826576",
+   "slide": 1
+  },
+  "images/source/7697790558969826576/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7697790558969826576",
+   "slide": 3
+  },
+  "images/source/7697790558969826576/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7697790558969826576",
+   "slide": 4
+  },
+  "images/source/7697790558969826576/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7697790558969826576",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7697790558969826576/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      120,
+      240,
+      1200,
+      560
+     ],
+     "taille": 190
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      78,
+      1648,
+      180,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nBECOME {A 10/10}\nBEFORE 2027"
+   },
+   "sr": {
+    "t": "KAKO DA\nPOSTANEŠ {10/10}\nPRE 2027."
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\n{10/10-ES}\n2027 ELŐTT"
+   },
+   "it": {
+    "t": "COME DIVENTARE\n{UN 10/10}\nPRIMA DEL 2027"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\n{UN 10/10}\nÎNAINTE DE 2027"
+   },
+   "de": {
+    "t": "SO WIRST DU\n{EINE 10/10}\nVOR 2027"
+   },
+   "tr": {
+    "t": "2027'DEN ÖNCE\n{10/10}\nNASIL OLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7697790558969826576/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    }
+   ],
+   "en": {
+    "t": "1 . Rice Water for Skin",
+    "c": "Helps support healthy-looking skin as part of your skincare routine"
+   },
+   "sr": {
+    "t": "1 . Pirinčana voda za kožu",
+    "c": "Pomaže zdravom izgledu kože kao deo tvoje rutine nege"
+   },
+   "hu": {
+    "t": "1 . Rizsvíz a bőrnek",
+    "c": "Az ápolási rutinod részeként segíti az egészséges külsőt"
+   },
+   "it": {
+    "t": "1 . Acqua di riso per la pelle",
+    "c": "Aiuta una pelle dall'aspetto sano nella tua routine"
+   },
+   "ro": {
+    "t": "1 . Apă de orez pentru piele",
+    "c": "Ajută pielea să arate sănătos, ca parte din rutina ta"
+   },
+   "de": {
+    "t": "1 . Reiswasser für die Haut",
+    "c": "Unterstützt gesund aussehende Haut in deiner Pflegeroutine"
+   },
+   "tr": {
+    "t": "1 . Cilt İçin Pirinç Suyu",
+    "c": "Bakım rutininde cildinin sağlıklı görünmesine yardım eder"
+   }
+  },
+  {
+   "image": "images/source/7697790558969826576/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      120,
+      322,
+      620,
+      540
+     ],
+     "taille": 50,
+     "lignes": 7
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      740,
+      330,
+      640,
+      560
+     ]
+    }
+   ],
+   "en": {
+    "t": "2 . Know What You Eat",
+    "c": "What you eat shows on your face. The Calyra app shows what's in your meal from one photo.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "2 . Znaj šta jedeš",
+    "c": "Ono što jedeš vidi se na licu. Aplikacija Calyra ti sa jedne slike pokaže šta jedeš.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "2 . Tudd, mit eszel",
+    "c": "Amit eszel, az arcodon is látszik. A Calyra alkalmazás egy fotóból megmutatja, mit eszel.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "2 . Sappi cosa mangi",
+    "c": "Quello che mangi si vede sul viso. L'app Calyra ti mostra cosa mangi da una foto.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "2 . Știi ce mănânci",
+    "c": "Ce mănânci se vede pe față. Aplicația Calyra îți arată ce mănânci dintr-o poză.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "2 . Wisse, was du isst",
+    "c": "Was du isst, sieht man im Gesicht. Die Calyra-App zeigt dir per Foto, was du isst.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "2 . Ne Yediğini Bil",
+    "c": "Ne yediğin yüzüne yansır. Calyra uygulaması tek fotoğrafla ne yediğini gösterir.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7697790558969826576/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      598,
+      402,
+      250,
+      172
+     ]
+    }
+   ],
+   "en": {
+    "t": "3 . Lip Balm for Lips",
+    "c": "Locks in moisture to keep dry lips soft and smooth"
+   },
+   "sr": {
+    "t": "3 . Balzam za usne",
+    "c": "Zadržava vlagu i čuva suve usne mekim"
+   },
+   "hu": {
+    "t": "3 . Ajakbalzsam",
+    "c": "Bezárja a nedvességet, puhán tartja a száraz ajkat"
+   },
+   "it": {
+    "t": "3 . Burrocacao per le labbra",
+    "c": "Trattiene l'idratazione e ammorbidisce le labbra secche"
+   },
+   "ro": {
+    "t": "3 . Balsam de buze",
+    "c": "Păstrează hidratarea și ține buzele uscate moi"
+   },
+   "de": {
+    "t": "3 . Lippenbalsam",
+    "c": "Hält Feuchtigkeit und macht trockene Lippen weich"
+   },
+   "tr": {
+    "t": "3 . Dudaklar İçin Balm",
+    "c": "Nemi hapseder, kuru dudakları yumuşak tutar"
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o327",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0ed9ab5f-cbc7-4064-8f24-d8427938925c",
+  "titre": "things the BEST student in class never says #studytok #studytips #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [
+    "0ed9ab5f-cbc7-4064-8f24-d8427938925c"
+  ],
+  "notes": "Déclinaison G1 de 0ed9ab5f (notre cs-o126), ligne 2 de la boîte, 3e et dernière déclinaison de la famille. Accroche du parent mot pour mot. Phrases neuves, aucune du parent, de cs-o021, cs-o126 ni cs-o322. Jamais de mépris des autres. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné. BLEO V2 (5/12) : 4 par jour, 2 full tests au plus.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3063b8f9",
+      "texte_overlay": "things the BEST student in class\nnever says",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "30c79889",
+      "texte_overlay": "\"i'll start after the holidays\"\nshe starts with 10 minutes today.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "7a4ed324",
+      "texte_overlay": "\"i don't need to check my answers\"\nshe always saves 5 minutes for that.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "310eff8a",
+      "texte_overlay": "\"i'm not a morning person\"\nshe just plans the hard things for when she's awake.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0a1811a8",
+      "texte_overlay": "\"everyone else is smarter\"\nshe compares with her own last test.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "abc588c2",
+      "texte_overlay": "\"i have nothing to say about this topic\"\nshe always has a reference ready.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "\"i have nothing to say about this topic\"\nshe always has a reference ready,\nfrom a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 7,
+      "media_id": "374ff9ac",
+      "texte_overlay": "\"i'll remember the date\"\nit's already in her planner.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

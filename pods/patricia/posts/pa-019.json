@@ -1,0 +1,1200 @@
+{
+ "id": "pa-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7486643025314123010",
+  "vues": 21700,
+  "publie_le": "2025-03-27",
+  "accroche": "Tu débute la salle et tu veux un programme pour perdre du poids et te tonifier ? Alors essayes ce programme sur 4 jours >>>"
+ },
+ "titre": {
+  "fr": "Tu débutes la salle et tu veux un programme pour perdre du poids et te tonifier ?",
+  "en": "Just started the gym and want a program to lose weight and tone up?",
+  "hu": "Most kezdted a termet, és fogyni, formásodni szeretnél?",
+  "sr": "Tek si počela teretanu i želiš program za mršavljenje i zatezanje?",
+  "it": "Hai appena iniziato in palestra e vuoi un programma per dimagrire e tonificarti?",
+  "ro": "Abia ai început sala și vrei un program ca să slăbești și să te tonifiezi?",
+  "pt-BR": "Começou na academia e quer um treino pra emagrecer e tonificar?"
+ },
+ "legendes": {
+  "fr": "enregistre ton programme de la semaine 📌\n\n#muscu #debutante #programme #salledesport #pourtoi",
+  "en": "save your program for the week 📌\n\n#gymbeginner #workoutplan #gymgirl #gym #fyp",
+  "hu": "mentsd el a heti edzéstervedet 📌\n\n#edzésterv #kezdő #edzőterem #fitness #fyp",
+  "sr": "sačuvaj program za ovu nedelju 📌\n\n#program #početnica #teretana #fitnes #fyp",
+  "it": "salva il tuo programma della settimana 📌\n\n#programma #principiante #palestra #fitness #perte",
+  "ro": "salvează-ți programul săptămânii 📌\n\n#program #incepatoare #sala #fitness #pentrutine",
+  "pt-BR": "salva seu treino da semana 📌\n\n#treino #iniciante #academia #fitness #fyp"
+ },
+ "musique": {
+  "titre": "suara asli",
+  "url": "https://www.tiktok.com/music/original-sound-7462851976929856262"
+ },
+ "notes": "Remake de son programme sur 4 jours (21,7 k vues, 27/03/2025) : ses séances illustrées encore propres sont faites ou écartées. SANS IA : ses 2 slides au pixel près (sa photo de salle, sa page de programme), ses textes effacés par retouche et réécrits ligne à ligne à leur place, en TikTok Sans, dans les 7 langues du palier 1 ; ses émojis ne sont pas repris ; la marque des disques floutée. Page Calyra ajoutée en 2e, au milieu (« Et dans l’assiette ? ») : pour perdre du poids, ça aide de savoir ce qu’on mange ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7486643025314123010/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486643025314123010",
+   "slide": 1
+  },
+  "images/source/7486643025314123010/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7486643025314123010",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7486643025314123010/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      380,
+      1205,
+      320,
+      30
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      130,
+      860,
+      820,
+      320
+     ],
+     "taille": 62
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      240,
+      1212,
+      600,
+      150
+     ],
+     "taille": 40
+    }
+   ],
+   "fr": {
+    "q": "Tu débutes la salle et tu veux un programme pour perdre du poids et te tonifier ?",
+    "a": "Alors essaye ce\nprogramme sur 4 jours\n>>>"
+   },
+   "en": {
+    "q": "Just started the gym and want a program to lose weight and tone up?",
+    "a": "Then try this\n4-day program\n>>>"
+   },
+   "hu": {
+    "q": "Most kezdted a termet, és fogyni, formásodni szeretnél?",
+    "a": "Akkor próbáld ki ezt\na 4 napos edzéstervet\n>>>"
+   },
+   "sr": {
+    "q": "Tek si počela teretanu i želiš program za mršavljenje i zatezanje?",
+    "a": "Onda probaj ovaj\nprogram od 4 dana\n>>>"
+   },
+   "it": {
+    "q": "Hai appena iniziato in palestra e vuoi un programma per dimagrire e tonificarti?",
+    "a": "Allora prova questo\nprogramma di 4 giorni\n>>>"
+   },
+   "ro": {
+    "q": "Abia ai început sala și vrei un program ca să slăbești și să te tonifiezi?",
+    "a": "Atunci încearcă acest\nprogram de 4 zile\n>>>"
+   },
+   "pt-BR": {
+    "q": "Começou na academia e quer um treino pra emagrecer e tonificar?",
+    "a": "Então tenta esse\ntreino de 4 dias\n>>>"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et dans l’assiette ?",
+    "c": "pour perdre du poids, ça aide de savoir ce que tu manges : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And on your plate?",
+    "c": "to lose weight, it helps to know what you eat: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És a tányérodon?",
+    "c": "a fogyáshoz segít, ha tudod, mit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A na tanjiru?",
+    "c": "za mršavljenje pomaže da znaš šta jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E nel piatto?",
+    "c": "per dimagrire aiuta sapere cosa mangi: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Și în farfurie?",
+    "c": "ca să slăbești, ajută să știi ce mănânci: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E no prato?",
+    "c": "pra emagrecer, ajuda saber o que você come: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7486643025314123010/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      205,
+      1010,
+      1505
+     ]
+    },
+    {
+     "id": "l0",
+     "type": "titre",
+     "box": [
+      73,
+      225,
+      967,
+      53
+     ],
+     "taille": 38,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      108,
+      281,
+      40,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      163,
+      281,
+      877,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      108,
+      335,
+      40,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      163,
+      335,
+      877,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      108,
+      388,
+      40,
+      48
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      163,
+      388,
+      877,
+      48
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d4",
+     "type": "texte",
+     "box": [
+      108,
+      441,
+      40,
+      42
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l4",
+     "type": "texte",
+     "box": [
+      163,
+      441,
+      877,
+      42
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d5",
+     "type": "texte",
+     "box": [
+      108,
+      495,
+      40,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l5",
+     "type": "texte",
+     "box": [
+      163,
+      495,
+      877,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l6",
+     "type": "titre",
+     "box": [
+      73,
+      610,
+      967,
+      51
+     ],
+     "taille": 38,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d7",
+     "type": "texte",
+     "box": [
+      108,
+      666,
+      40,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l7",
+     "type": "texte",
+     "box": [
+      163,
+      666,
+      877,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d8",
+     "type": "texte",
+     "box": [
+      108,
+      718,
+      40,
+      48
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l8",
+     "type": "texte",
+     "box": [
+      163,
+      718,
+      877,
+      48
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d9",
+     "type": "texte",
+     "box": [
+      108,
+      772,
+      40,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l9",
+     "type": "texte",
+     "box": [
+      163,
+      772,
+      877,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d10",
+     "type": "texte",
+     "box": [
+      108,
+      825,
+      40,
+      41
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l10",
+     "type": "texte",
+     "box": [
+      163,
+      825,
+      877,
+      41
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l11",
+     "type": "texte",
+     "box": [
+      73,
+      884,
+      967,
+      41
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l12",
+     "type": "titre",
+     "box": [
+      73,
+      1002,
+      967,
+      49
+     ],
+     "taille": 38,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d13",
+     "type": "texte",
+     "box": [
+      108,
+      1053,
+      40,
+      48
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l13",
+     "type": "texte",
+     "box": [
+      163,
+      1053,
+      877,
+      48
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d14",
+     "type": "texte",
+     "box": [
+      108,
+      1107,
+      40,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l14",
+     "type": "texte",
+     "box": [
+      163,
+      1107,
+      877,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d15",
+     "type": "texte",
+     "box": [
+      108,
+      1161,
+      40,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l15",
+     "type": "texte",
+     "box": [
+      163,
+      1161,
+      877,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d16",
+     "type": "texte",
+     "box": [
+      108,
+      1215,
+      40,
+      45
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l16",
+     "type": "texte",
+     "box": [
+      163,
+      1215,
+      877,
+      45
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d17",
+     "type": "texte",
+     "box": [
+      108,
+      1268,
+      40,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l17",
+     "type": "texte",
+     "box": [
+      163,
+      1268,
+      877,
+      46
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l18",
+     "type": "titre",
+     "box": [
+      73,
+      1380,
+      967,
+      54
+     ],
+     "taille": 38,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d19",
+     "type": "texte",
+     "box": [
+      108,
+      1437,
+      40,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l19",
+     "type": "texte",
+     "box": [
+      163,
+      1437,
+      877,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d20",
+     "type": "texte",
+     "box": [
+      108,
+      1490,
+      40,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l20",
+     "type": "texte",
+     "box": [
+      163,
+      1490,
+      877,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d21",
+     "type": "texte",
+     "box": [
+      108,
+      1545,
+      40,
+      45
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l21",
+     "type": "texte",
+     "box": [
+      163,
+      1545,
+      877,
+      45
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "d22",
+     "type": "texte",
+     "box": [
+      108,
+      1597,
+      40,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l22",
+     "type": "texte",
+     "box": [
+      163,
+      1597,
+      877,
+      47
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    },
+    {
+     "id": "l23",
+     "type": "texte",
+     "box": [
+      73,
+      1655,
+      967,
+      42
+     ],
+     "taille": 33,
+     "align": "gauche",
+     "couleur": "#454545"
+    }
+   ],
+   "fr": {
+    "l0": "Jour 1 : JAMBES & BOOTY",
+    "d1": "–",
+    "l1": "Hip thrust (montée explosive, descente contrôlée)",
+    "d2": "–",
+    "l2": "Squat sumo avec haltères",
+    "d3": "–",
+    "l3": "Fentes arrière (alternées ou bulgares)",
+    "d4": "–",
+    "l4": "Abduction à la machine",
+    "d5": "–",
+    "l5": "Leg curl allongé ou soulevé de terre jambes tendues",
+    "l6": "Jour 2 : ABDOS & CARDIO",
+    "d7": "–",
+    "l7": "Mountain climbers rapides",
+    "d8": "–",
+    "l8": "Planche dynamique (toucher d’épaules)",
+    "d9": "–",
+    "l9": "Russian twists (lestés)",
+    "d10": "–",
+    "l10": "Planche latérale",
+    "l11": "Cardio : 20-30 min d’escaliers",
+    "l12": "Jour 3 : HAUT DU CORPS",
+    "d13": "–",
+    "l13": "Tirage vertical à la poulie ou tractions assistées",
+    "d14": "–",
+    "l14": "Rowing haltères (unilatéral ou bilatéral)",
+    "d15": "–",
+    "l15": "Face pull",
+    "d16": "–",
+    "l16": "Curl marteau (bras + avant-bras)",
+    "d17": "–",
+    "l17": "Extensions triceps à la poulie ou dips",
+    "l18": "Jour 4 : BOOTY & CARDIO",
+    "d19": "–",
+    "l19": "Kickback à la poulie ou à l’élastique",
+    "d20": "–",
+    "l20": "Squat sumo haltères",
+    "d21": "–",
+    "l21": "Hip thrust (avec pause en haut)",
+    "d22": "–",
+    "l22": "Abduction à la poulie ou à l’élastique",
+    "l23": "Cardio : 20-30 min de marche inclinée"
+   },
+   "en": {
+    "l0": "Day 1: LEGS & GLUTES",
+    "d1": "–",
+    "l1": "Hip thrust (explosive up, controlled down)",
+    "d2": "–",
+    "l2": "Dumbbell sumo squat",
+    "d3": "–",
+    "l3": "Reverse lunges (alternating or Bulgarian)",
+    "d4": "–",
+    "l4": "Machine hip abduction",
+    "d5": "–",
+    "l5": "Lying leg curl or stiff-leg deadlift",
+    "l6": "Day 2: ABS & CARDIO",
+    "d7": "–",
+    "l7": "Fast mountain climbers",
+    "d8": "–",
+    "l8": "Plank shoulder taps",
+    "d9": "–",
+    "l9": "Russian twists (weighted)",
+    "d10": "–",
+    "l10": "Side plank",
+    "l11": "Cardio: 20-30 min on the stairs",
+    "l12": "Day 3: UPPER BODY",
+    "d13": "–",
+    "l13": "Lat pulldown or assisted pull-ups",
+    "d14": "–",
+    "l14": "Dumbbell row (one or both arms)",
+    "d15": "–",
+    "l15": "Face pull",
+    "d16": "–",
+    "l16": "Hammer curl (arms + forearms)",
+    "d17": "–",
+    "l17": "Cable triceps extensions or dips",
+    "l18": "Day 4: GLUTES & CARDIO",
+    "d19": "–",
+    "l19": "Cable or band kickbacks",
+    "d20": "–",
+    "l20": "Dumbbell sumo squat",
+    "d21": "–",
+    "l21": "Hip thrust (pause at the top)",
+    "d22": "–",
+    "l22": "Cable or band hip abduction",
+    "l23": "Cardio: 20-30 min incline walk"
+   },
+   "hu": {
+    "l0": "1. nap: LÁB & FENÉK",
+    "d1": "–",
+    "l1": "Csípőemelés (robbanékony fel, lassan le)",
+    "d2": "–",
+    "l2": "Szumó guggolás kézisúlyzóval",
+    "d3": "–",
+    "l3": "Hátrafelé kitörés (váltott vagy bolgár)",
+    "d4": "–",
+    "l4": "Gépi combtávolítás",
+    "d5": "–",
+    "l5": "Fekvő lábhajlítás vagy nyújtott lábas felhúzás",
+    "l6": "2. nap: HAS & KARDIÓ",
+    "d7": "–",
+    "l7": "Gyors hegymászó",
+    "d8": "–",
+    "l8": "Dinamikus plank (vállérintés)",
+    "d9": "–",
+    "l9": "Orosz csavarás (súllyal)",
+    "d10": "–",
+    "l10": "Oldalsó plank",
+    "l11": "Kardió: 20-30 perc lépcsőzés",
+    "l12": "3. nap: FELSŐTEST",
+    "d13": "–",
+    "l13": "Csigás lehúzás vagy segített húzódzkodás",
+    "d14": "–",
+    "l14": "Evezés kézisúlyzóval (egy vagy két karral)",
+    "d15": "–",
+    "l15": "Face pull",
+    "d16": "–",
+    "l16": "Kalapács bicepsz (kar + alkar)",
+    "d17": "–",
+    "l17": "Csigás tricepsznyújtás vagy tolódzkodás",
+    "l18": "4. nap: FENÉK & KARDIÓ",
+    "d19": "–",
+    "l19": "Hátrarúgás csigán vagy gumiszalaggal",
+    "d20": "–",
+    "l20": "Szumó guggolás kézisúlyzóval",
+    "d21": "–",
+    "l21": "Csípőemelés (szünettel fent)",
+    "d22": "–",
+    "l22": "Combtávolítás csigán vagy gumiszalaggal",
+    "l23": "Kardió: 20-30 perc emelkedős séta"
+   },
+   "sr": {
+    "l0": "Dan 1: NOGE I ZADNJICA",
+    "d1": "–",
+    "l1": "Hip thrust (eksplozivno gore, kontrolisano dole)",
+    "d2": "–",
+    "l2": "Sumo čučanj sa bučicama",
+    "d3": "–",
+    "l3": "Iskoraci unazad (naizmenično ili bugarski)",
+    "d4": "–",
+    "l4": "Abdukcija na mašini",
+    "d5": "–",
+    "l5": "Ležeći pregib nogu ili mrtvo dizanje opruženih nogu",
+    "l6": "Dan 2: STOMAK I KARDIO",
+    "d7": "–",
+    "l7": "Brzi penjači",
+    "d8": "–",
+    "l8": "Dinamički plank (dodir ramena)",
+    "d9": "–",
+    "l9": "Ruski tvist (sa tegom)",
+    "d10": "–",
+    "l10": "Bočni plank",
+    "l11": "Kardio: 20-30 min stepenica",
+    "l12": "Dan 3: GORNJI DEO TELA",
+    "d13": "–",
+    "l13": "Povlačenje na sajli ili potpomognuti zgibovi",
+    "d14": "–",
+    "l14": "Veslanje sa bučicom (jednom ili obe ruke)",
+    "d15": "–",
+    "l15": "Face pull",
+    "d16": "–",
+    "l16": "Čekić pregib (ruke + podlaktice)",
+    "d17": "–",
+    "l17": "Triceps na sajli ili propadanja",
+    "l18": "Dan 4: ZADNJICA I KARDIO",
+    "d19": "–",
+    "l19": "Zamah nogom unazad na sajli ili sa gumom",
+    "d20": "–",
+    "l20": "Sumo čučanj sa bučicama",
+    "d21": "–",
+    "l21": "Hip thrust (sa pauzom gore)",
+    "d22": "–",
+    "l22": "Abdukcija na sajli ili sa gumom",
+    "l23": "Kardio: 20-30 min hoda na usponu"
+   },
+   "it": {
+    "l0": "Giorno 1: GAMBE & GLUTEI",
+    "d1": "–",
+    "l1": "Hip thrust (salita esplosiva, discesa controllata)",
+    "d2": "–",
+    "l2": "Squat sumo con manubri",
+    "d3": "–",
+    "l3": "Affondi indietro (alternati o bulgari)",
+    "d4": "–",
+    "l4": "Abduzioni alla macchina",
+    "d5": "–",
+    "l5": "Leg curl sdraiato o stacco a gambe tese",
+    "l6": "Giorno 2: ADDOMINALI & CARDIO",
+    "d7": "–",
+    "l7": "Mountain climber veloci",
+    "d8": "–",
+    "l8": "Plank dinamico (tocco spalle)",
+    "d9": "–",
+    "l9": "Russian twist (con peso)",
+    "d10": "–",
+    "l10": "Plank laterale",
+    "l11": "Cardio: 20-30 min di scale",
+    "l12": "Giorno 3: PARTE ALTA",
+    "d13": "–",
+    "l13": "Lat machine o trazioni assistite",
+    "d14": "–",
+    "l14": "Rematore con manubri (uno o due braccia)",
+    "d15": "–",
+    "l15": "Face pull",
+    "d16": "–",
+    "l16": "Curl a martello (braccia + avambracci)",
+    "d17": "–",
+    "l17": "Tricipiti al cavo o dip",
+    "l18": "Giorno 4: GLUTEI & CARDIO",
+    "d19": "–",
+    "l19": "Slanci indietro al cavo o con elastico",
+    "d20": "–",
+    "l20": "Squat sumo con manubri",
+    "d21": "–",
+    "l21": "Hip thrust (con pausa in alto)",
+    "d22": "–",
+    "l22": "Abduzioni al cavo o con elastico",
+    "l23": "Cardio: 20-30 min di camminata in salita"
+   },
+   "ro": {
+    "l0": "Ziua 1: PICIOARE & FESIERI",
+    "d1": "–",
+    "l1": "Hip thrust (urcare explozivă, coborâre controlată)",
+    "d2": "–",
+    "l2": "Genuflexiuni sumo cu gantere",
+    "d3": "–",
+    "l3": "Fandări înapoi (alternate sau bulgărești)",
+    "d4": "–",
+    "l4": "Abducții la aparat",
+    "d5": "–",
+    "l5": "Flexii la aparat sau îndreptări cu picioarele întinse",
+    "l6": "Ziua 2: ABDOMEN & CARDIO",
+    "d7": "–",
+    "l7": "Mountain climbers rapide",
+    "d8": "–",
+    "l8": "Planșă dinamică (atingeri de umeri)",
+    "d9": "–",
+    "l9": "Russian twists (cu greutate)",
+    "d10": "–",
+    "l10": "Planșă laterală",
+    "l11": "Cardio: 20-30 min pe scări",
+    "l12": "Ziua 3: PARTEA DE SUS",
+    "d13": "–",
+    "l13": "Helcometru sau tracțiuni asistate",
+    "d14": "–",
+    "l14": "Ramat cu gantera (o mână sau ambele)",
+    "d15": "–",
+    "l15": "Face pull",
+    "d16": "–",
+    "l16": "Flexii ciocan (brațe + antebrațe)",
+    "d17": "–",
+    "l17": "Extensii triceps la helcometru sau dips",
+    "l18": "Ziua 4: FESIERI & CARDIO",
+    "d19": "–",
+    "l19": "Kickback la helcometru sau cu elastic",
+    "d20": "–",
+    "l20": "Genuflexiuni sumo cu gantere",
+    "d21": "–",
+    "l21": "Hip thrust (cu pauză sus)",
+    "d22": "–",
+    "l22": "Abducții la helcometru sau cu elastic",
+    "l23": "Cardio: 20-30 min mers în pantă"
+   },
+   "pt-BR": {
+    "l0": "Dia 1: PERNAS & GLÚTEOS",
+    "d1": "–",
+    "l1": "Elevação pélvica (subida explosiva, descida controlada)",
+    "d2": "–",
+    "l2": "Agachamento sumô com halteres",
+    "d3": "–",
+    "l3": "Afundo para trás (alternado ou búlgaro)",
+    "d4": "–",
+    "l4": "Abdução na máquina",
+    "d5": "–",
+    "l5": "Mesa flexora ou stiff",
+    "l6": "Dia 2: ABDÔMEN & CARDIO",
+    "d7": "–",
+    "l7": "Mountain climber rápido",
+    "d8": "–",
+    "l8": "Prancha dinâmica (toque no ombro)",
+    "d9": "–",
+    "l9": "Russian twist (com peso)",
+    "d10": "–",
+    "l10": "Prancha lateral",
+    "l11": "Cardio: 20-30 min de escada",
+    "l12": "Dia 3: PARTE DE CIMA",
+    "d13": "–",
+    "l13": "Puxada alta ou barra assistida",
+    "d14": "–",
+    "l14": "Remada com halteres (um ou dois braços)",
+    "d15": "–",
+    "l15": "Face pull",
+    "d16": "–",
+    "l16": "Rosca martelo (braço + antebraço)",
+    "d17": "–",
+    "l17": "Tríceps na polia ou paralelas",
+    "l18": "Dia 4: GLÚTEOS & CARDIO",
+    "d19": "–",
+    "l19": "Coice na polia ou com elástico",
+    "d20": "–",
+    "l20": "Agachamento sumô com halteres",
+    "d21": "–",
+    "l21": "Elevação pélvica (com pausa em cima)",
+    "d22": "–",
+    "l22": "Abdução na polia ou com elástico",
+    "l23": "Cardio: 20-30 min de caminhada inclinada"
+   }
+  }
+ ]
+}

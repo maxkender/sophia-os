@@ -1,0 +1,113 @@
+{
+ "id": "tg-052",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709561873267543327",
+  "vues": 169200,
+  "publie_le": "2026-11-18",
+  "accroche": "10/10 sports that actually work if you have adhd"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "81af0e20-c870-4efc-a923-7ee3d3af85a1",
+ "titre": {
+  "en": "10/10 sports that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #sports #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-004 (famille gagnante de la boîte du 06/12 : el 19 k, de 4,6 k, hu 1,1 k), titre du parent mot pour mot, autres loisirs, autres images. Couverture : IRM neuve (irm-052). Slide Calyra (« a pre-game snack », photo de repas 1ba3c9c0, sans logo ni « pro tip »), slide Artura sur une salle de statues de la banque (284f4005), cta Artura B. Les autres en Seedream.",
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-052.jpg",
+   "en": {
+    "titre": "10/10 sports that actually\nwork if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/squash.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "squash",
+    "accroche": "the ball comes back _faster_ every _time_",
+    "colonne": [
+     "four walls, one ball and no time to think about anything else, a busy brain finally gets quiet"
+    ],
+    "chute": "most sports centers rent a court for an hour"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-052.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a pre-game snack",
+    "accroche": "_fuel_ without feeling _heavy_",
+    "colonne": [
+     "a light snack with natural sugar an hour before playing gives you energy without slowing you down",
+     "i check my snack with the calyra app to see the carbs before a game"
+    ],
+    "chute": "a bowl of kiwi and a glass of water"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bloc.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "bouldering",
+    "accroche": "every wall is a _puzzle_",
+    "colonne": [
+     "each route is a short problem to solve with your hands, and you see right away if you cracked it"
+    ],
+    "chute": "most gyms rent shoes and give a free intro"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-statues.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "athletes in old sculpture",
+    "accroche": "the first _sports photos_",
+    "colonne": [
+     "ancient sculptors studied how bodies move and rest, and looking closely trains your eye like a slow replay",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at one statue and find where the weight is"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ultimate.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "ultimate frisbee",
+    "accroche": "no referee, _all_ _running_",
+    "colonne": [
+     "it's fast, social and full of quick decisions, and the disc keeps everyone moving the whole game"
+    ],
+    "chute": "look for a pickup game in a park near you"
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/repas-052.jpg": "1ba3c9c0-842e-4864-bcd5-fd9969777dca",
+  "images/banque/a-statues.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30"
+ }
+}

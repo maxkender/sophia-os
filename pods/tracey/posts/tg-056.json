@@ -1,0 +1,106 @@
+{
+ "id": "tg-056",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 calming things to do after a long day with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #evening #calm #brain #selfcare"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 calming things to do after a long day with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : IRM neuve (irm-056). Slide Calyra (« a warm homemade soup », photo de repas 572cf256 recadrée sur le bol, sans logo ni « pro tip »), slide Artura sur une salle de musée de la banque (1053aed0), cta Artura B. Les autres en Seedream.",
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-056.jpg",
+   "en": {
+    "titre": "5 calming things to do after\na long day with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-soir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a slow walk at sunset",
+    "accroche": "let the day _fall behind you_",
+    "colonne": [
+     "walking with nowhere to be gives your head time to sort the day, and the light slows everything down"
+    ],
+    "chute": "twenty minutes, no headphones"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-056.jpg",
+   "cadrage": {
+    "y": 0.85
+   },
+   "en": {
+    "nom": "a warm homemade soup",
+    "accroche": "dinner that _feels_ like a _blanket_",
+    "colonne": [
+     "a soup with chicken and vegetables is easy, warm and balanced, better than skipping dinner on a tired night",
+     "i snap my bowl with the calyra app and see the protein without doing any math"
+    ],
+    "chute": "chicken, carrots, potatoes and broth"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lampe-douce.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "dim the lights",
+    "accroche": "tell your brain _it's evening_",
+    "colonne": [
+     "soft, warm light in the evening is a quiet signal to slow down after a day of bright screens"
+    ],
+    "chute": "one lamp on, the big light off"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-pompei-nuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting to end the day",
+    "accroche": "a _quiet room_, one _frame_",
+    "colonne": [
+     "looking at a painting for a few minutes gives your mind one slow thing to hold before sleep",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting, then lights out"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carnet-soir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "write three good things",
+    "accroche": "end on _something good_",
+    "colonne": [
+     "writing three small good moments helps your brain stop replaying what went wrong today"
+    ],
+    "chute": "three lines, every night, same notebook"
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/repas-056.jpg": "572cf256-3e63-4ff9-beca-2b8853c79943",
+  "images/banque/a-pompei-nuit.jpg": "1053aed0-74d2-4875-91e3-062942b21709"
+ }
+}

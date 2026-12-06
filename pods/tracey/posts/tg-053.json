@@ -1,0 +1,107 @@
+{
+ "id": "tg-053",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "56ee00eb-83cf-4b3b-9c7e-d3a47263a1f9",
+ "titre": {
+  "en": "5 tiny things that quietly help an adhd brain focus"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-037 (famille gagnante de la boîte du 06/12 : es-419 3,6 k, bg 857, hu 737), titre du parent mot pour mot, autres loisirs, autres images. Couverture : IRM neuve (irm-053). Slide Calyra (« a steady lunch », photo de repas 10adf264, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (bc0ffcd0), cta Artura A. Les autres en Seedream.",
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-053.jpg",
+   "en": {
+    "titre": "5 tiny things that quietly help\nan adhd brain focus",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/plante-bureau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a plant on your desk",
+    "accroche": "something _alive_ to _look at_",
+    "colonne": [
+     "a bit of green where your eyes rest gives them a small break without pulling you away from the task"
+    ],
+    "chute": "one small plant, easy to keep alive"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-053.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a steady lunch",
+    "accroche": "no _3pm crash_",
+    "colonne": [
+     "a lunch with protein, vegetables and slow carbs keeps your focus flat instead of spiking and dropping",
+     "i snap my lunch with the calyra app and check the protein before the afternoon"
+    ],
+    "chute": "meat or eggs, greens and sweet potato"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tel-tiroir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "your phone in a drawer",
+    "accroche": "_out of sight_, _out of mind_",
+    "colonne": [
+     "just seeing your phone on the desk pulls at your attention, a closed drawer makes it easier to ignore"
+    ],
+    "chute": "one drawer, one hour, then check it"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-bouquet.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "one painting as a reward",
+    "accroche": "finish, _then_ _look_",
+    "colonne": [
+     "a painting waiting at the end of a task is a small, calm reward that doesn't eat your next hour",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one task done, one painting"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bougie-bureau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a candle while you work",
+    "accroche": "a _timer_ you can _see_",
+    "colonne": [
+     "lighting a candle marks the start of focus time, and your brain learns the signal after a few days"
+    ],
+    "chute": "light it when you start, blow it out when you stop"
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/repas-053.jpg": "10adf264-680c-41e0-96ea-c5af08226db6",
+  "images/banque/a-bouquet.jpg": "bc0ffcd0-9742-4669-8827-5aa1a77e854d"
+ }
+}

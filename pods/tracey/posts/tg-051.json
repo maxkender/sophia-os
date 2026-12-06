@@ -1,0 +1,113 @@
+{
+ "id": "tg-051",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "6609cdf9-4017-43ac-9f52-c7dac174bcd0",
+ "titre": {
+  "en": "5 signs your brain is finally unrotting"
+ },
+ "legendes": {
+  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-036 (famille gagnante de la boîte du 06/12 : sr 3,7 k, hu 3,5 k, bg 1,5 k), titre du parent mot pour mot, autres loisirs, autres images. Couverture : IRM neuve (irm-051). Slide Calyra (« you eat at the table », photo de repas 1276b26b, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (d9b107b4), cta Artura A. Les autres en Seedream.",
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-051.jpg",
+   "en": {
+    "titre": "5 signs your brain is\nfinally unrotting",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marque-page.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you remember what you read",
+    "accroche": "the _story_ is still _there_",
+    "colonne": [
+     "you can pick up a book after a few days and still know where you were, because your attention stayed with it"
+    ],
+    "chute": "ten pages a night, same bookmark"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-051.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "you eat at the table",
+    "accroche": "a meal, _not_ a _snack_ in bed",
+    "colonne": [
+     "sitting down for a real plate with protein instead of grazing all day means your energy stops crashing",
+     "i snap my plate with the calyra app and the protein, carbs and fat finally make sense to me"
+    ],
+    "chute": "steak, eggs and something green"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/file-attente.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you can wait in line",
+    "accroche": "no phone, _no panic_",
+    "colonne": [
+     "standing in a queue with nothing to do doesn't feel unbearable anymore, your head can just idle"
+    ],
+    "chute": "leave the phone in your pocket next time"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-jardin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting holds you",
+    "accroche": "a _garden_ for _five minutes_",
+    "colonne": [
+     "you can stand in front of one painting and keep finding new flowers, instead of swiping after two seconds",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one painting and count the colors"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/puzzle-fini.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you finish what you start",
+    "accroche": "the _last piece_ feels _good_",
+    "colonne": [
+     "the half-done projects pile is getting smaller, and finishing something feels better than starting ten"
+    ],
+    "chute": "pick one small project and close it this week"
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/repas-051.jpg": "1276b26b-c19c-4fa6-ba6f-6d1fcc2fe6fb",
+  "images/banque/a-jardin.jpg": "d9b107b4-270b-451d-8362-df9963909ad8"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "tg-054",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ae8f1edb-058e-4b3c-be06-c867fe01e808",
+ "titre": {
+  "en": "10/10 morning habits that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #morningroutine #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-018 (famille gagnante de la boîte du 06/12 : pt-BR 2,8 k, hu 2,2 k, bg 1,3 k), titre du parent mot pour mot, autres loisirs, autres images. Couverture : IRM neuve (irm-054). Slide Calyra (« a banana oat bowl », photo de repas 13caaa2c, sans logo ni « pro tip »), slide Artura sur un détail de tableau de la banque (0f9f4b02), cta Artura B. Les autres en Seedream.",
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-054.jpg",
+   "en": {
+    "titre": "10/10 morning habits that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etirement-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "stretch before you stand up",
+    "accroche": "wake your _body_ _first_",
+    "colonne": [
+     "thirty seconds of stretching tells a sleepy brain the day has started, before any screen does"
+    ],
+    "chute": "arms up, three slow breaths, then stand"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-054.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a banana oat bowl",
+    "accroche": "breakfast that _lasts_ till _lunch_",
+    "colonne": [
+     "oats and fruit give slow energy, and adding some protein keeps you full through the morning",
+     "i snapped my oat bowl with the calyra app and added yogurt for more protein"
+    ],
+    "chute": "oats, banana, milk, five minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/vetements-prets.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "clothes ready the night before",
+    "accroche": "_zero_ decisions at _7am_",
+    "colonne": [
+     "a morning brain is slow at choices, so having clothes ready removes the first one of the day"
+    ],
+    "chute": "lay them on a chair before bed"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-robe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting before your phone",
+    "accroche": "_brushstrokes_ before _notifications_",
+    "colonne": [
+     "looking at a calm painting first gives your brain something slow and beautiful before the feed starts",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting, then the phone"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/verre-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a glass of water first",
+    "accroche": "the _easiest_ morning _win_",
+    "colonne": [
+     "water right after waking is a tiny task you can always do, and small wins make the next step easier"
+    ],
+    "chute": "leave a glass on the counter tonight"
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/repas-054.jpg": "13caaa2c-7d60-42b0-97fd-2d4d857459a0",
+  "images/banque/a-robe.jpg": "0f9f4b02-6be8-4117-8d71-c3de647f06ea"
+ }
+}

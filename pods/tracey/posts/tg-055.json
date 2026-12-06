@@ -1,0 +1,106 @@
+{
+ "id": "tg-055",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 things that make cleaning your room easier with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #cleaning #roomreset #brain #productivity"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 things that make cleaning your room easier with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : IRM neuve (irm-055). Slide Calyra (« a snack break halfway », photo de repas 1150c4ad, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (be30dcac), cta Artura A. Les autres en Seedream.",
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-055.jpg",
+   "en": {
+    "titre": "5 things that make cleaning\nyour room easier with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/panier.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "nom": "one basket for everything",
+    "accroche": "_sort_ later, _clear_ now",
+    "colonne": [
+     "throwing everything into one basket clears the floor fast, and a clear floor makes the rest feel possible"
+    ],
+    "chute": "one basket, five minutes, then sort it"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-055.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a snack break halfway",
+    "accroche": "_refuel_, then _finish_",
+    "colonne": [
+     "cleaning burns energy, and a quick snack with fruit and protein stops you from quitting halfway",
+     "i snap my snack with the calyra app so i know what i'm actually eating"
+    ],
+    "chute": "berries and yogurt, then back to it"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/coin-range.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one corner at a time",
+    "accroche": "_small_ zones, _real_ progress",
+    "colonne": [
+     "a whole room is too much for an adhd brain, one corner has a clear end you can actually see"
+    ],
+    "chute": "start with the corner you see from bed"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nature-morte.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "a painting as your finish line",
+    "accroche": "a _clean shelf_, a _quiet frame_",
+    "colonne": [
+     "old still lifes are calm and ordered, and looking at one after cleaning is a small reward for your eyes",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "clean, then one painting with a tea"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cles-bol.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "a home for small things",
+    "accroche": "keys go _in the bowl_",
+    "colonne": [
+     "when small things have one spot, they stop piling up and you stop losing ten minutes looking for them"
+    ],
+    "chute": "one bowl by the door, starting today"
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/repas-055.jpg": "1150c4ad-7662-4af6-9659-ec953bf55f69",
+  "images/banque/a-nature-morte.jpg": "be30dcac-29d9-485a-8396-2e4e38c456b1"
+ }
+}

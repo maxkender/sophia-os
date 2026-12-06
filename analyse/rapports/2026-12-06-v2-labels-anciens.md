@@ -211,4 +211,48 @@ Imports qui pourraient être testés (moins de 2 passages, hors reprises) :
   - 0 en ro (15 jours), en tr et en lt.
 - La raison : dans une langue où il n'y a plus de bon gagnant à poster, un test ne prend la place que d'un post faible. Dans une langue riche en récolte, il prendrait celle d'un 10 k à 15-25 %.
 
+## 6. Vue d'ensemble du 6/12 : ce qui a baissé, ce qui l'a remplacé, combien de labels tiennent
+
+**Plan du 6/12, avant V2 (69180ded) et en V2 (756de2d7), puis plan du 7/12 (8b64378b), 7 labels anciens :**
+
+| Créneaux | 6/12 avant | 6/12 V2 | 7/12 V2 |
+| --- | --- | --- | --- |
+| Full tests des podz | 118 | 1 | 22 (11 full tests × 2 passages) |
+| Tests d'imports | 24 | 48 | 28 |
+| Déclinaisons servies comme gagnantes | 230 | 112 | 145 |
+| Autres gagnants sans 10 k | 113 | 60 | 60 |
+| 10 k en langue neuve | 116 | 172 | 170 |
+| 10 k resservis | 58 | 220 | 203 |
+| Perdants et rappels | 35 | 29 | 36 |
+| **Total** | **694** | **642** | **664** |
+
+- **Ce qui a baissé :** les full tests (118 → 1, puis 22) et les déclinaisons de familles sans 10 k (230 → 112-145).
+- **Ce qui les remplace : les gagnants à 10 k** (174 → 392-373). Pas les remakes : les podz des labels mixtes n'en font pas. Les remakes n'existent que dans les labels 100 % podz.
+  - Le 6/12, leurs créneaux de remake sont passés de 17 à 15.
+  - Le 7/12, ils passent à 77, parce que les comptes des nouveaux labels de remakes entrent au tirage. Ce n'est pas un effet de V2.
+- **Production des podz des labels mixtes :** environ 157 contenus par jour du 1er au 4/12 (71 full tests, 86 déclinaisons), 73 le 6/12 (13 full tests, 60 déclinaisons).
+- **Labels 100 % podz :** V2 n'y change presque rien (full tests 67 → 62 créneaux le 6/12).
+- **Le 7/12 :** 1 522 créneaux contre 1 206, avec 158 comptes de plus, dont le warm-up finit le 7/12 (surtout fitness, Calyra, adhd et art_analyse). Ce n'est pas lié à V2.
+
+**Combien de labels tiennent** (23 labels mixtes ou d'imports dans le plan du 7/12 ; les 39 labels 100 % podz vivent de leurs podz, voir P82 à P88) :
+
+| Situation | Labels | Ce qui les fait tenir |
+| --- | --- | --- |
+| Des semaines de récolte (5) | smart_girl (37 jours de stock de 10 k), weird_alpha (38), alpha_male (17, et son 10 k resservi fait 13 %), alpha_male_yellow (18,5, et 73 imports en 7 jours), beau_smart_girl (13,6, et 12 imports testables) | la récolte |
+| Récolte courte, mais des imports à tester (14) | art_analyse (230 testables), psychologiefaits (188), History (160), psycho_alpha_male (83), adhd (31, et 24 contenus de podz) ; 9 labels fitness et Calyra (male_fit, faceless_female_fit, classic_female_fit, go_muscu_1, weight_loss_girl, classic_girl_run, looksmaxxing_man, clean_girl_run, debloat_food_girl) | les tests d'imports. Les labels fitness tiennent en volume, mais leurs imports font peu de 10 k (0 à 5 % en test, P75) |
+| Rien à tester, récolte courte (3) | RH (47 % de ses créneaux dans des langues à moins de 7 jours de stock), clean_study (1,7 jour), psych_art (0 jour, 2 imports testables, aucun en 7 jours) | rien : ils ne tiennent pas |
+
+*become_sophia (4 créneaux) n'a ni stock ni import.*
+
+**À deux semaines, la boîte des podz.** Places de déclinaison restantes ÷ déclinaisons livrées le 6/12 :
+- smart_girl 233 ÷ 18, soit environ 13 jours ;
+- alpha_male 308 ÷ 16, environ 19 jours ;
+- alpha_male_yellow 125 ÷ 8, environ 16 jours ;
+- beau_smart_girl 180 ÷ 4, environ 45 jours ;
+- RH 61 ÷ 5, environ 12 jours ;
+- weird_alpha 54 ÷ 4, environ 13 jours ;
+- clean_study 18 ÷ 2, environ 9 jours.
+
+Sans nouvelles familles à 10 k, la plupart des podz des labels anciens n'auront plus rien à décliner vers le 20/12. Or les nouvelles familles viennent des tests, donc surtout des imports frais.
+
 Requêtes : celles de ce rapport sont dans `analyse/outils/v2-labels-anciens-2026-12-06/`.
